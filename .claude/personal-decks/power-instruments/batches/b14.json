@@ -37,7 +37,7 @@
  },
  {
   "n": 265,
-  "question": "The headline of the main section of Verdi's article is 'AI to amplify and insure'. Give one example of how the EU could use its indispensable assets to amplify its AI efforts and one example of how they could insure it.",
+  "question": "A section of Verdi's article is headed “AI to amplify and insure”. Give one example of how the EU could use its indispensable assets to amplify its AI efforts and one example of how they could insure it.",
   "answer": "<b>Amplify</b>: trade lithography exports for access to compute. <b>Insure</b>: manufacturing capacity guards against AI automation generating more economic value for non-EU firms.",
   "abstract": "Verdi adds that access to EU manufacturing could be made conditional on security benefits such as co-production arrangements for automated systems, and that leverage could secure access to cutting-edge models developed elsewhere and deter the export of downgraded versions. Access to data or manufacturing could also be made conditional on signing the AI Code of Practice. Exam use: shows how leverage is meant to turn into outcomes.",
   "sources": [
@@ -76,7 +76,7 @@
   "n": 269,
   "question": "How does the IISS dossier describe France's route to defence AI, and what did Prime Minister Lecornu announce in June about the DGSI?",
   "answer": "A <b>state-led</b> architecture: the AMIAD agency, EUR2 billion to 2030, and Arcadia, described as a sovereign equivalent to Project Maven. The DGSI is to move from Palantir to <b>ChapsVision</b>.",
-  "abstract": "AMIAD was established in May 2024 to coordinate AI experimentation. Arcadia was announced in April 2026 by the commander of France's 1st Army Corps and drawing on technology from French firms including Comand AI, ChapsVision, Mistral and Thales. The DGSI had renewed its Palantir contract in December 2025, due to run until 2028. Exam use: France as the sovereignty-first model; contrast it with the UK and Germany.",
+  "abstract": "AMIAD was established in May 2024 to coordinate AI experimentation. In April 2026 the commander of France's 1st Army Corps announced what was described as a sovereign equivalent to Project Maven, later named Arcadia, which draws on technology from French firms including Comand AI, ChapsVision, Mistral and Thales. The DGSI had renewed its Palantir contract in December 2025, due to run until 2028. Exam use: France as the sovereignty-first model; contrast it with the UK and Germany.",
   "sources": [
    "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.2 [Course material]"
   ]
@@ -94,7 +94,7 @@
  {
   "n": 271,
   "question": "What choice does the IISS dossier say European armed forces face over systems such as Palantir's, and what did Admiral Pierre Vandier of NATO say in May 2026?",
-  "answer": "Field <b>operationally ready, proven systems</b> or wait for European equivalents and accept a capability gap. Vandier said NATO had <b>no viable alternative</b> to Palantir's technology.",
+  "answer": "Field <b>operationally ready, proven systems</b> or wait for European equivalents and accept a <b>potential capability gap</b>. Vandier said NATO had <b>no viable alternative</b> to Palantir's technology.",
   "abstract": "Concerns include data sovereignty, Palantir's relationship with the Trump administration and a possible US-controlled 'kill switch'; Palantir answers that its solutions can run on-premises and air-gapped. Vandier added that Europe needs to do more and move faster. The UK's December 2025 Palantir deal was worth GBP240.6 million. Exam use: the dilemma between capability now and sovereignty later.",
   "sources": [
    "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.3 [Course material]"
@@ -139,9 +139,9 @@
  },
  {
   "n": 276,
-  "question": "How does the IISS dossier define quantum sensing, and for which two applications does it say quantum sensing offers the most significant long-term improvement?",
-  "answer": "Using <b>atomic-scale quantum effects</b> to measure motion, gravity, time and magnetic fields precisely. Two applications: <b>PNT in GNSS-denied environments</b> and <b>underwater detection</b>.",
-  "abstract": "Underwater, quantum gravimetry can detect minute gravity variations caused by submerged objects, and quantum magnetometry detects magnetic anomalies caused by metallic hulls. The dossier says quantum-PNT is unlikely to replace GNSS over the next five to seven years but likely to supplement it increasingly on platforms such as submarines. Exam use: an example of an EDT moving from laboratory towards fielded military use, as the dossier frames it.",
+  "question": "How does the IISS dossier define quantum sensing, and for which two applications does it say quantum sensing offers the possibility of the most significant long-term improvement?",
+  "answer": "Using <b>atomic-scale quantum effects</b> to measure motion, gravity, time and magnetic fields with a precision beyond traditional instruments. The two applications are <b>PNT in GNSS-denied environments</b> and <b>underwater detection</b>, though it is far from entry into service.",
+  "abstract": "Underwater, quantum gravimetry can detect minute gravity variations caused by submerged objects, and quantum magnetometry detects magnetic anomalies caused by metallic hulls. The dossier says quantum-PNT is unlikely to replace GNSS over the next five to seven years but likely to supplement it increasingly on platforms such as submarines. Exam use: an example of an EDT moving from laboratory towards fielded military use, though the dossier says quantum sensing is still far from entry into service.",
   "sources": [
    "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.8 [Course material]",
    "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.11 [Course material]",
@@ -169,8 +169,8 @@
  },
  {
   "n": 279,
-  "question": "According to the IISS dossier, what is Europe's lag in humanoid and ambulatory defence robotics not due to, and what does it say holds it back?",
-  "answer": "Not to a lack of technical expertise, but to <b>limited demand signals</b> and a <b>civilian focus</b> of European robotics companies.",
+  "question": "According to the IISS dossier, what is Europe's lag in humanoid and ambulatory defence robotics not due to, and which major factors does it say hold it back?",
+  "answer": "Not to a lack of technical expertise; the major factors it names include <b>limited demand signals</b> and a <b>civilian focus</b> among European robotics companies.",
   "abstract": "The dossier notes that three of the 25 finalists in DARPA's Robotics Challenge were European teams, and says the focus on civilian work is for commercial and ideological reasons. By contrast, uninhabited ground vehicles (UGVs) are already in large-scale operational use in Ukraine. Exam use: shows that technology gaps can come from demand rather than science.",
   "sources": [
    "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.13 [Course material]",
@@ -181,8 +181,8 @@
  {
   "n": 280,
   "question": "According to the conclusion of the IISS dossier, what is the strategic risk for Europe, and where does it say Europe's own leverage lies?",
-  "answer": "The risk is not exclusion but <b>entering a future conflict dependent on others for critical enablers</b>; its leverage lies in <b>unique global supply positions</b>, and consolidating demand signals may help.",
-  "abstract": "The dossier says the constraints lie in enabling conditions: compute and cloud for AI; cryogenics and purified materials for quantum; a defence-demand signal for robotics. It names unique supply positions in quantum gravimetry, NV-diamond synthesis, dilution refrigerators and isotope enrichment. Exam use: ties to Verdi's argument that indispensability is a source of leverage.",
+  "answer": "The risk is not exclusion but <b>entering a future conflict dependent on others for critical enablers</b>; Europe's own leverage lies in <b>unique global supply positions</b> and an agentic AI sector winning national programmes; consolidating demand signals may help.",
+  "abstract": "The dossier says the constraints lie in enabling conditions: compute and cloud for AI; cryogenics and purified materials for quantum; a defence-demand signal for robotics. Its unique supply positions are in quantum gravimetry, NV-diamond synthesis, dilution refrigerators and isotope enrichment, alongside an agentic AI sector now winning national programmes. Exam use: ties to Verdi's argument that indispensability is a source of leverage.",
   "sources": [
    "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.15 [Course material]"
   ]

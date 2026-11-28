@@ -4,14 +4,17 @@ The running order for a **personal 300-card deck** for the Leiden minor course *
 Global Affairs, Faculty of Governance and Global Affairs, 2026; instructor Anna van Zoest). Card numbers are
 `pi-001` to `pi-300`; they are plan numbers only — the deck's own card ids are made when it is built.
 
-**State: `pi-001`–`pi-200` WRITTEN (28 Nov 2026, Parts 1 and 2 of 3); `pi-201`–`pi-300` still to write.** The plan was drawn
-from text that was read: the five lecture decks (slide text, speaker notes and OCR of the slide pictures), 24
-readings and the syllabus. Part 1 covers all of deck 1 (62 cards) and the first 38 of deck 2; Part 2 the last 7 of
-deck 2, all 50 of deck 3 and the first 43 of deck 4. Each card was written from its source passage, then
-fact-checked against the text by a second reader (21 of Part 1's 100 and 12 of Part 2's 100 needed a correction, all
-applied), validated by `build.js`, and import-tested in a real browser (all 200 survive import → store → export
-unchanged). Cards, build script and the built files live in `.claude/personal-decks/power-instruments/`
-(`batches/`, `build.js`, `verify-import.js`, `power-instruments-part1.folio-deck.json`, `…part2…`).
+**State: ALL 300 CARDS WRITTEN (28 Nov 2026) — Parts 1, 2 and 3 of 3.** The plan was drawn from text that was read: the
+five lecture decks (slide text, speaker notes and OCR of the slide pictures), 24 readings and the syllabus. Part 1 =
+`pi-001`–`100` (all of deck 1, the first 38 of deck 2); Part 2 = `pi-101`–`200` (the last 7 of deck 2, all of deck 3, the
+first 43 of deck 4); Part 3 = `pi-201`–`300` (the last 7 of deck 4, all of decks 5, 6 and 0). Each card was written
+from its source passage, then fact-checked against the text by a second reader (21, 12 and 18 of the three parts'
+100 cards needed a correction; all applied), validated by `build.js` (which also refuses editing markers such as
+"CHECK:" in card text — three had slipped into Part 2 and were removed), and import-tested in a real browser (all
+300 survive import → store → export unchanged). Cards, build script and the built files live in
+`.claude/personal-decks/power-instruments/` (`batches/`, `build.js`, `verify-import.js`,
+`power-instruments-part1.folio-deck.json`, `…part2…`, `…part3…`). **Not covered, by design:** Lecture 7 and the
+Lecture 6 slides (not supplied), and the readings named on the syllabus but not in the folder (see "Source status").
 
 **The deck is handed over in three PARTS (1–100, 101–200, 201–300), each its own deck file** (`powerinstr1`…),
 because Folio's importer never overwrites: importing a longer file later would make a second copy with none of

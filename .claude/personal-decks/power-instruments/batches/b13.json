@@ -38,7 +38,7 @@
  {
   "n": 245,
   "question": "In the brief's scenario, how does the EU use the MiCA regulation against dollar-pegged stablecoins at the escalation stage, and which 2022 precedent does the brief recall?",
-  "answer": "MiCA requires the US Treasuries backing stablecoins marketed in the EU to be held in <b>EU-based custodians</b> such as Euroclear or Clearstream. Precedent: the 2022 <b>immobilisation of Russian central-bank reserves</b>.",
+  "answer": "In the scenario the Commission uses MiCA's licensing to require the US Treasuries backing stablecoins marketed in the EU to be held in <b>EU-based custodians</b> such as Euroclear or Clearstream. Precedent: the 2022 <b>immobilisation of part of Russia's central-bank reserves</b>.",
   "abstract": "The rule pressures stablecoin issuers while staying invisible to European consumers, and gives the EU leverage, in a \"worst-worst-case\", to freeze part of the reserves. MiCA applies to all stablecoins marketed to EU users wherever the issuer is incorporated. The authors accept that massive US retaliation is likely and that the US has escalation dominance. Exam use: link to the Euroclear case and to financial chokepoints as an instrument of statecraft.",
   "sources": [
    "Demarais, Gehrke &amp; Torreblanca, <i>Mitigate, Deter, Escalate: Europe's options against US economic coercion</i> (ECFR, 11 Jun 2026), PDF p.4–5 [Course material]"
@@ -65,7 +65,7 @@
  {
   "n": 248,
   "question": "In the brief's energy scenario, how does the EU deter Washington without making direct threats?",
-  "answer": "A coalition publicly stresses the costs of a row for the US AI economy, with an <b>interdependence map</b> (ASML, Ericsson and Nokia, Siemens Energy) and the frozen €93bn tariff package, calling it analysis, not coercion.",
+  "answer": "A coalition stresses the costs of a row to the US AI economy: an <b>interdependence map</b> (ASML, Ericsson and Nokia, Siemens Energy), framed as analysis not coercion, plus an indication that the frozen €93bn tariff package would follow a Turnberry breach.",
   "abstract": "The message is that without Europe, American AI ambitions will be slowed, helping China. The authors list ASML with Zeiss and Trumpf for AI chips, Ericsson and Nokia for most 5G equipment, and Siemens Energy as one of three firms able to build the gas turbines data centres need. The EU's role is to \"turn scattered industry noise into a coherent signal\". Exam use: deterrence by exposing mutual dependence.",
   "sources": [
    "Demarais, Gehrke &amp; Torreblanca, <i>Mitigate, Deter, Escalate: Europe's options against US economic coercion</i> (ECFR, 11 Jun 2026), PDF p.6–7 [Course material]"
@@ -73,8 +73,8 @@
  },
  {
   "n": 249,
-  "question": "In the ECFR brief, how do the authors describe the strengths and weaknesses of the EU's anti-coercion instrument (ACI)?",
-  "answer": "Its strength: flexibility to \"<b>escalate to negotiate</b>\", as restrictions are temporary and reversible. Its weakness: it is <b>untested, cumbersome and slow</b>, so procedure is only a second-best weapon.",
+  "question": "In the ECFR brief, what strength of the EU's anti-coercion instrument (ACI) do decision-makers note in the energy scenario, and what weakness do the authors give in their lessons?",
+  "answer": "Strength (energy scenario): flexibility to “<b>escalate to negotiate</b>”, as restrictions are temporary and reversible. Weakness (authors' Lesson 2): it is <b>untested, cumbersome and slow</b>, so procedure is only a second-best weapon.",
   "abstract": "In the brief's scenario, US decision-makers also note that the ACI has never been used and that its governance and qualified-majority voting are unwieldy enough to blunt any credible threat. What moves Washington, the authors say, is what markets would price in, not an EU vote. Exam use: evidence that a formal EU instrument is less effective than the market signals it can generate.",
   "sources": [
    "Demarais, Gehrke &amp; Torreblanca, <i>Mitigate, Deter, Escalate: Europe's options against US economic coercion</i> (ECFR, 11 Jun 2026), PDF p.7, 10, 12 [Course material]"
@@ -145,8 +145,8 @@
  },
  {
   "n": 257,
-  "question": "Which US government AI tools does the CSIS commentary name as examples of AI already entering national-security work?",
-  "answer": "The State Department's <b>StateChat</b>, the Defense Department's <b>NIPRGPT</b> and <b>CamoGPT</b>, and <b>ChatGPT Gov</b>, announced for broad use across government agencies.",
+  "question": "Which AI tools does the CSIS commentary name as examples of AI already entering national-security and government work?",
+  "answer": "The State Department's <b>StateChat</b>, the Defense Department's <b>NIPRGPT</b> and <b>CamoGPT</b>, and <b>ChatGPT Gov</b>, which OpenAI announced is for broad use across government agencies.",
   "abstract": "The authors describe such models as capable digital assistants able to summarise data and generate text. Their benchmarking found biases in critical foreign policy decisionmaking domains, which need further refinement. Exam use: shows that AI in statecraft is already a present reality, not a distant future, which is why its biases matter for decisions.",
   "sources": [
    "Atalan, Reynolds &amp; Jensen, <i>AI Biases in Critical Foreign Policy Decisions</i> (CSIS, 26 Feb 2025), PDF p.2 [Course material]"
@@ -163,9 +163,9 @@
  },
  {
   "n": 259,
-  "question": "What four recommendations do the authors of the CSIS commentary make to practitioners, and what principle runs through them?",
-  "answer": "<b>Benchmarking and evaluation</b>; <b>AI literacy</b>; <b>transparency and customisation</b>; <b>interdisciplinary research</b>. AI should augment, not replace, human judgment.",
-  "abstract": "Detail: routine testing and standardised evaluation frameworks such as the CFPD Benchmark; training for national security professionals; clearer explanation of how models are trained, and tailoring them to strategic needs; and funded research bridging AI, international relations and strategic studies. Exam use: a four-point list for essays on governing AI in foreign policy.",
+  "question": "What four recommendations do the authors of the CSIS commentary make to practitioners, and which one says AI should augment rather than replace human judgment?",
+  "answer": "<b>Benchmarking and evaluation</b>; <b>AI literacy</b>; <b>transparency and customisation</b>; <b>interdisciplinary research</b>. The AI-literacy recommendation says AI should augment, not replace, human judgment.",
+  "abstract": "Detail: routine testing and standardised evaluation frameworks such as the CFPD Benchmark; specialised training for national security professionals (the second recommendation, where the augment-not-replace point is made); clearer explanation of how models are trained, and tailoring them to strategic needs; and funded research bridging AI, international relations and strategic studies. Exam use: a four-point list for essays on governing AI in foreign policy.",
   "sources": [
    "Atalan, Reynolds &amp; Jensen, <i>AI Biases in Critical Foreign Policy Decisions</i> (CSIS, 26 Feb 2025), PDF p.4 [Course material]"
   ]

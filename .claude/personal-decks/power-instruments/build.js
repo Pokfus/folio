@@ -53,6 +53,7 @@ all.forEach((c) => {
     const tags = String(h || "").match(/<\/?[a-z][^>]*>/gi) || [];
     tags.forEach((t) => { if (!/^<\/?(b|i|br)\s*\/?>$/i.test(t)) bad("disallowed tag " + t); });
     if (/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u.test(h || "")) bad("emoji");
+    if (/\bCHECK:|\[CHECK|\bTODO\b|note to owner/i.test(h || "")) bad("editing marker in card text: " + String(h).slice(0, 50));
     if (/&(?!amp;|lt;|gt;|quot;|#\d+;)/.test(h || "")) bad("bare ampersand in: " + String(h).slice(0, 50));
   });
   const aw = words(c.answer), bw = words(c.abstract), qw = words(c.question);
