@@ -115,7 +115,7 @@ The nine sections below are the bullets as they stood in CLAUDE.md, verbatim.
     **A stub is a CARD-SHAPED object living in `UCARDS`**, deliberately not a second map beside it —
     everything that reads `.deckId`, `.sub` or `.type` off a note (the subdeck list, `cardEntryId`,
     `glossScopeForCard`, the browser's deck column) keeps working untouched, and only the places that read a
-    card's PROSE need a warm first. **`PAGES.study` warms its own queue** behind the placard; **`PAGES.home`
+    card's PROSE need a warm first. **`PAGES.study` warms its own queue** behind the placard, and **`renderCard` checks again before every card** (Nov 2026: a card that joins mid-session — Suspend's refill, "Study N now" — painted blank; `test-deck-lazy.js` §4b); **`PAGES.home`
     warms the day's review at idle**, so in ordinary use the placard is never seen. The bulk surfaces —
     the Studio with a deck open, `PAGES.browse` (it searches card TEXT, so it genuinely needs all of it),
     `uDeckExport`, `uDeckPublish` and the Studio's duplicate — call `uWarmDeck`, one read through the

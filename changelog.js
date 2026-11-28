@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1442", released: "2026-11-28T20:01Z" };
+window.FOLIO_VERSION = { v: "1.1443", released: "2026-11-28T20:20Z" };
 
 window.CHANGELOG = [
   {
@@ -54,6 +54,7 @@ window.CHANGELOG = [
       "The editor's live changes to <b>98 cards</b> in 14 collections, 5 glossary terms, the quotes and three games' questions are now part of the site's own files.",
       "The Russian stress-mark card shows the accent alone, and a speaker now says when the device has no voice for the card's language.",
       "<b>769 more glossary terms</b> for places — cities, rivers, seas, islands, regions, sites and buildings — now show a small Atlas map in their popup.",
+      "A card from a language deck no longer shows up <b>blank</b> after suspending a card or studying learning cards early.",
     ],
   },
   {
