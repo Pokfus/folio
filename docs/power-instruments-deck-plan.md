@@ -4,9 +4,18 @@ The running order for a **personal 300-card deck** for the Leiden minor course *
 Global Affairs, Faculty of Governance and Global Affairs, 2026; instructor Anna van Zoest). Card numbers are
 `pi-001` to `pi-300`; they are plan numbers only — the deck's own card ids are made when it is built.
 
-**State: PLANNED (28 Nov 2026) — no card written yet.** All 300 lines below were drafted from text that was
-read: the five lecture decks (slide text, speaker notes and OCR of the slide pictures) and 24 readings, plus the
-syllabus. The cards come next, in batches, in the order below.
+**State: `pi-001`–`pi-100` WRITTEN (28 Nov 2026, Part 1 of 3); `pi-101`–`pi-300` still to write.** The plan was drawn
+from text that was read: the five lecture decks (slide text, speaker notes and OCR of the slide pictures), 24
+readings and the syllabus. Part 1 covers all of deck 1 (62 cards) and the first 38 of deck 2. Each card was
+written from its source passage, then fact-checked against the text by a second reader (21 of the 100 needed a
+correction, all applied), validated by `build.js`, and import-tested in a real browser (all 100 survive import →
+store → export unchanged). Cards, build script and the built file live in
+`.claude/personal-decks/power-instruments/` (`batches/`, `build.js`, `verify-import.js`, `power-instruments-part1.folio-deck.json`).
+
+**The deck is handed over in three PARTS (1–100, 101–200, 201–300), each its own deck file** (`powerinstr1`…),
+because Folio's importer never overwrites: importing a longer file later would make a second copy with none of
+the first copy's study progress. Subdeck names are the same in every part, so a lecture can still be studied as
+one by choosing its subdecks.
 
 ## What this is — and what it is not
 
