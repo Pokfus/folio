@@ -2434,6 +2434,27 @@
     ["Battle_of_Artemisium", [5], "'the month of Artemisium', a Spartan month in the dating of the treaty"]
    ]
   },
+  "tocqueville-democracy-in-america": {
+   "off": [
+    ["Providence", "divine Providence throughout ('bestowed by Providence with an equal hand'); the Rhode Island town is named only in ch3 and its note, after Providence has already been God's twice there"],
+    ["Madison", "James Madison (Jefferson's letters to Madison, 'Washington, Jefferson, Madison, and Monroe') — not the capital of Wisconsin"],
+    ["Cambridge", "the University of Cambridge in Massachusetts (Harvard), so named in the appendix"],
+    ["Digest_(Roman_law)", "digests of American state laws ('the Digest of the Laws of Pennsylvania', Brevard's 'Digest of the Public Statute Law of South Carolina') — not Justinian's"],
+    ["Homo", "the Latin adage 'Homo puer robustus' (Hobbes's 'the wicked man is a sturdy boy') — not the genus"],
+    ["Geological_epoch", "'Epochs which produce them' (great parties) in a chapter summary — not a division of geological time"],
+    ["Taste", "'Tastes as well as actions' — preference, not the sense of gustation"],
+    ["American_System_(economic_plan)", "'The American System Of Townships And Municipal Bodies', a subhead — not Clay's tariff programme"],
+    ["Military_revolution", "'Military revolutions' are coups made by armies — not the early modern transformation of warfare"],
+    ["Plantations_in_the_American_South", "'this Plantation in New England' and 'the Plantation of New England': a colony in the seventeenth-century sense — not a Southern estate"],
+    ["Britannicus", "Racine's tragedy, 'the preface to the Britannicus' — not Claudius's son"],
+    ["Johannes_Gutenberg", "'Project Gutenberg', the source of the text — not the printer"]
+   ],
+   "offIn": [
+    ["Guangzhou", [9], "'the Canton of Uri and the Canton of Vaud' are Swiss cantons; ch19's Canton in China is right"],
+    ["Abraham", [97], "Abraham Small, the Philadelphia printer of an 1819 book cited in the appendix"],
+    ["Tyranny", [16], "'Tyranny Of The Majority' is Tocqueville's tyranny of a majority — not one person's rule outside the constitution"]
+   ]
+  },
   "treaty-of-versailles": {
    "off": [
     ["Grand_Duchy_of_Lithuania", "'the Grand Duchy' is the Grand Duchy of Luxemburg (Articles 40–41, 268) and once the Grand Duchy of Baden — not the Grand Duchy of Lithuania (1236–1795)"],
