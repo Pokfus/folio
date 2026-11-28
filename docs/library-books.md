@@ -94,6 +94,23 @@ book added later will meet the same traps.
   Speculative Philosophy, Socius, Coriolanus the play, Spencer's evolutionary psychology, Kant's transcendentalism);
   `glossOffIn` for Providence, Ethics, Logic and London where one section means a book or God. Excerpt: "Consciousness,
   then, does not appear to itself chopped up in bits" (IX). Not included: title pages, dedication, contents, index.
+  `tocqueville-democracy-in-america` (~1.9 MB, **97 sections** — the first volume's Introductory Chapter, chapters
+  I–XVIII and Conclusion; the Preface to the Second Part; the second volume's 75 chapters, numbered afresh in each of
+  its four parts; and the appendix A–Z as one section — **352 notes**, Tocqueville's and the translator's; Henry Reeve's
+  translation, no original). **From Project Gutenberg's etexts of 1997** (ebooks 815 and 816, typed by David Reed):
+  Wikisource has no full transcription. **Neither file names its printing**: Volume I's title page copies the 1835
+  Saunders and Otley one, but notes dated 1861, 1874 and 1875 and a census of 1890 show a later printing, so the
+  edition line says only that. Read by the new `tocqueville` layout (`docs/library-importer.md`, last section): the
+  etext's own "Part I/II…" splits joined back into 24 chapters, numerals checked as runs, the `*a` markers paired with
+  their letter-keyed notes (14 set inline, 36 running over several blocks, one printed before its marker), 12 chapter
+  summaries and 136 title-case subheads set as `bk-head`. Volume II's divisions keep the etext's names — "Book Two" in
+  two Sections, "Book Three", "Book Four" — as the `parts`, and the front matter says so. **Left out**: title pages,
+  contents, and the Constitution printed after the appendix (on the shelf as `us-constitution`). Eight emendations
+  (`enlighthned`, `numver` ×2, `obtects`, `jurisprudene`, `feeblerratio`, `changey`, a doubled "Of The" in a subhead).
+  Licence: Tocqueville d. 1859, Reeve d. 1895 — no limit. Colour `#3C1227` (13.3 from Beowulf; 19 or more from every
+  political book read beside it). Gloss-offs in `.claude/book-gloss-off.json` (12 book-wide — divine Providence,
+  James Madison, Cambridge MA, state law digests, Racine's *Britannicus* … — and Swiss cantons, Abraham Small and the
+  tyranny of the majority per section). Excerpt: the "immense and tutelary power" (Book Four, VI).
   `jerome-letters` (~1.8 MB, **150 letters**, one to a tab, Vallarsi's numbering — `chapterWord: "Letter"`, **~4,000
   notes**, the edition's; **no original**). W. H. Fremantle's translation, with G. Lewis and W. G. Martley, Nicene and
   Post-Nicene Fathers, Second Series, vol. VI, 1893, typed onto Wikisource one page per letter (`body: "plain"`, the

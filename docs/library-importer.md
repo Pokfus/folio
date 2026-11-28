@@ -3283,3 +3283,25 @@ blocks, 23 epitaph lines, 13 virtues, one caption left). What it settled, each a
 Re-run after touching: `node .claude/fetch-book.js franklin-autobiography` (reads the cache; check "19 divisions,
 117 notes … 16 head(s) inside a chapter, 3 table(s) kept, 30 figure(s) left out"), then `node .claude/book-checks.js
 franklin-autobiography`.
+
+## `layout: "tocqueville"` — two Gutenberg etexts of 1997, notes as starred letters (Nov 2026, Democracy in America)
+
+Ebooks 815 and 816 (cached as `en-vol1.html`, `en-vol2.html`) were typed as plain text in 1997 and marked up later by
+two different hands, so neither `pgchapters` (no `<hr class="chap">`, no `Footnote_N_N` anchors) nor `pglinknote` reads
+them. `extractTocqueville` cuts both files at their `<h2>` heads. What it settled, each a quiet failure if missed:
+- **The etext splits long chapters into "Chapter VIII: … —Part III"**, each under its own `<h2>`; parts of one numeral
+  are joined (24), and the numerals are checked as runs I..N in Volume I and in each Book of Volume II, which restart.
+- **A note's marker is a star and a letter in the prose** (`*b`, once `**`) and the note is a `<p class="footnote">`
+  (Vol. I) or `<p class="foot">` (Vol. II) opening "b <br /> [ …" — or, 14 times, set inline as "[Footnote b: …]". The
+  letters restart inside a chapter, so a note goes to the EARLIEST open marker of its letter; one note printed BEFORE
+  its marker's paragraph is matched at the end. **A note's bracket is the only reliable end of it**: 36 notes run on
+  through following blocks of either class (a note whose own `<p>` closes mid-sentence), and 10 notes are followed,
+  inside the same `<p class="footnote">`, by body text after the closing bracket — that text is put back as a
+  paragraph. Brackets are balanced, because a translator's note is itself bracketed ("[[…—Translator's Note.]]").
+- **Volume I's chapter summaries stand under an `<h2>` "Chapter Summary"** and its subheads are typed as plain
+  paragraphs in Title Case: both become `bk-head` lines (a short paragraph with no closing stop, three quarters of
+  its long words capitalised). Chapter IX's head runs over into a paragraph reading "States", which is dropped.
+- The entities are five typographic ones, written as characters; an unknown one is reported. Mather's two lines of
+  verse in the appendix are a `<pre>`, set as one paragraph with `<br>`. Everything after "Constitution Of The United
+  States Of America" in Volume II is left out (counted, and a missing head is reported).
+

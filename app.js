@@ -13461,6 +13461,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Confucius and Mencius; the blue, swept after it, 17.9, and 63 from both. */
   "Xunzi": "#C9002A",
   "Mozi": "#0060CC",
+  /* Nov 2026, adding Democracy in America, measured as the Xunzi's rows (a sweep of the cube at a step of 3 over
+     L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three light papers and cards, maximising the CIE76 distance from
+     the 92 inks in this table; the light-ink test not rerun). THE EURIPIDES TEST: held 19 or more from the books read
+     beside it — Jefferson, Hobbes, Rousseau, Voltaire, Paine, Washington, the Constitution, the Bill of Rights, Marx
+     and Engels, Douglass — the best is this deep wine, 13.3 from Beowulf, not a book read beside Tocqueville. It
+     reads 9.67:1 on the tightest light paper. */
+  "Alexis de Tocqueville": "#3C1227",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -18618,6 +18625,41 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          where he means divine Providence; MADISON the city in Wisconsin, on "Madison's draft"; and
          JOHANNES_GUTENBERG the printer, on "Project Gutenberg". */
       glossOff: ["General_Government", "Providence", "Madison", "Johannes_Gutenberg"],
+    },
+    {
+      id: "tocqueville-democracy-in-america",
+      title: "Democracy in America",
+      author: "Alexis de Tocqueville",
+      written: "1835–1840",
+      year: 1835,
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      translator: "Henry Reeve",
+      edition: "Henry Reeve's translation, in a later printing whose added notes are dated 1861, 1874 and 1875 (Project Gutenberg's etexts of 1997, which do not name it)",
+      /* No limit to state: Tocqueville d. 1859, Reeve d. 1895. Gutenberg's two etexts (815, 816) name no printing;
+         notes dated 1861, 1874 and 1875 and a census of 1890 show a later one. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Alexis de Tocqueville published Democracy in America in Paris in 1835 and 1840 " +
+        "and died in 1859; Henry Reeve's translation appeared in London in the same years, and Reeve died in " +
+        "1895. The text is Project Gutenberg's transcription of the two volumes, from a later printing of " +
+        "Reeve's translation.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/815",
+      /* NO `origLang`: the French is not set beside it. Ninety-seven sections — the first volume's Introductory
+         Chapter, eighteen chapters and Conclusion; the Preface to the Second Part and the second volume's 75
+         chapters, numbered afresh in each of its four parts; and the appendix — so each title opens with its
+         chapter's numeral in its part. The parts keep the etext's own names for Volume II's divisions. */
+      chapterWord: "Section",
+      count: 97,
+      total: 97,
+      parts: [
+        { n: 1, label: "Volume I", note: "1835 — the Introductory Chapter, chapters I–XVIII and the Conclusion: the township, the Constitution, the majority, the three races" },
+        { n: 2, label: "Book Two, Section I", note: "1840 — the Preface and chapters I–XXI: democracy and the intellect — belief, religion, science, the arts, literature, language" },
+        { n: 3, label: "Book Two, Section II", note: "Chapters I–XX: democracy and the feelings — equality, individualism, associations, interest rightly understood" },
+        { n: 4, label: "Book Three", note: "Chapters I–XXVI: democracy and manners — servants, the family, women, honour, ambition, armies and war" },
+        { n: 5, label: "Book Four", note: "Chapters I–VIII: democracy and political society — centralisation and the despotism democracies should fear" },
+        { n: 6, label: "Appendix", note: "The notes A–Z to the first volume" },
+      ],
     },
     {
       id: "marx-communist-manifesto",
@@ -28574,6 +28616,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       text: "“I have no more than twenty acres of ground,” he replied, “the whole of which I cultivate myself with the help of my children; and our labour keeps off from us three great evils, idleness, vice, and want.”" },
     { book: "paine-common-sense", n: 2, t: "I. Of the Origin and Design of Government in general, with concise Remarks on the English Constitution", p: 1,
       text: "Society in every state is a blessing, but government even in its best state is but a necessary evil; in its worst state an intolerable one." },
+    { book: "tocqueville-democracy-in-america", n: 94, t: "VI. What Sort of Despotism Democratic Nations Have to Fear", p: 3,
+      text: "Above this race of men stands an immense and tutelary power, which takes upon itself alone to secure their gratifications, and to watch over their fate. That power is absolute, minute, regular, provident, and mild. It would be like the authority of a parent, if, like that authority, its object was to prepare men for manhood; but it seeks on the contrary to keep them in perpetual childhood: it is well content that the people should rejoice, provided they think of nothing but rejoicing." },
     { book: "marx-communist-manifesto", n: 5, t: "IV. Position of the Communists in Relation to the Various Existing Opposition Parties", p: 10,
       text: "The Communists disdain to conceal their views and aims. They openly declare that their ends can be attained only by the forcible overthrow of all existing social conditions. Let the ruling classes tremble at a Communistic revolution. The proletarians have nothing to lose but their chains. They have a world to win." },
     { book: "us-constitution", n: 1, t: "Preamble", p: 0,
