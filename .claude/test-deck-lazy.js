@@ -219,6 +219,27 @@ async function importDeck(page, base, file) {
   check("…and the card has its words, not an empty frame",
     /The word for number/.test(studied.q), JSON.stringify(studied.q).slice(0, 120));
 
+  /* ---------- 4b. a card that joins the queue mid-session is warmed too (Nov 2026) ----------
+     Suspending a new card tops the queue up with the deck's next unseen card, which the session's opening
+     warm never saw. It painted as a stub — a frame holding only the card's id — until renderCard learnt to
+     warm whatever it is about to draw. The refill joins at the BACK, so five of the day's five are
+     suspended: the first refill (card 6) is then at the head of the queue, on screen. */
+  for (let k = 0; k < 5; k++) {
+    await page.evaluate(() => { const b = document.querySelector("#reveal-btn"); if (b) b.click(); });   // Suspend is on the grade bar
+    await page.waitForTimeout(400);
+    await page.evaluate(() => { const b = document.querySelector("#suspendBtn"); if (b) b.click(); });
+    await page.waitForTimeout(1200);
+  }
+  const refill = await page.evaluate(() => ({
+    suspended: Object.keys((JSON.parse(localStorage.getItem("folio_v1") || "{}").suspended) || {}).length,
+    placard: !!document.querySelector(".data-loading"),
+    q: (document.querySelector(".question") || {}).textContent || "",
+  }));
+  check("five cards were suspended from the grade bar", refill.suspended === 5, String(refill.suspended));
+  check("after Suspend, the card that tops the queue up has its words", /The word for number/.test(refill.q),
+    JSON.stringify(refill.q).slice(0, 120));
+  check("…with no loading placard left on screen", !refill.placard);
+
   /* ---------- 5. a fmt-1 record migrates ----------
      The one path that can lose somebody's deck. A record in the OLD shape — cards inline, no `fmt` — is
      planted directly in the store, and what is asserted is that after a boot it both MIGRATES and still

@@ -40263,6 +40263,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       revealed = false;
       hideGradeBar();
       const id = queue[0];
+      /* EVERY CARD IS WARM BEFORE IT PAINTS (Nov 2026, on a bug report: a language deck's card showing
+         only its id). The session warms its queue once, at the top, but cards join it later — the card
+         that tops up the queue after Suspend, the "Study N now" learning pile — and a community card
+         that was never warmed is a stub with no fields, so it painted blank under a working grade bar.
+         Checked here, at the one place every card passes, rather than at each place that adds one. */
+      if (!uWarmed(queue)) {
+        root.innerHTML = '<div class="page-head"><span class="eyebrow">' + t("Study") + '</span><h1>' + esc(sess.where || "") + "</h1></div>" +
+          '<div class="data-loading">' + t("Loading these cards…") + "</div>";
+        uWarm(queue.slice()).then(() => { if (root.isConnected && current && current.name === "study") renderCard(); });
+        return;
+      }
       /* The card in the selected site language, asking ONE of its phrasings. Which one is now STATE rather
          than a fresh coin toss per render (Aug 2026, on request): the reader can step through the pool with
          the ‹ › beside the Question label, and a reload comes back to the phrasing that was on screen. A
