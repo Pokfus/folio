@@ -3,6 +3,7 @@
  * docs/power-instruments-deck-plan.md) from its card batches into a `.folio-deck.json` file.
  *
  *   node .claude/personal-decks/power-instruments/build.js --from 1 --to 100 --part 1 --of 3 --out <file>
+ *   node .claude/personal-decks/power-instruments/build.js --full --from 1 --to 300 --out <file>   (one deck, all cards)
  *
  * Reads batches/*.json (arrays of {n, question, answer, abstract, sources[]}), keeps the cards whose plan
  * number n is in [from, to], validates them against the deck's own rules, and writes the deck file.
@@ -15,8 +16,9 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const arg = (k, d) => { const i = process.argv.indexOf("--" + k); return i > 0 ? process.argv[i + 1] : d; };
+const FULL = process.argv.indexOf("--full") > 0;
 const FROM = +arg("from", 1), TO = +arg("to", 300), PART = +arg("part", 1), OF = +arg("of", 3);
-const OUT = arg("out", path.join(__dirname, "power-instruments-part" + PART + ".folio-deck.json"));
+const OUT = arg("out", path.join(__dirname, FULL ? "power-instruments-all-300.folio-deck.json" : "power-instruments-part" + PART + ".folio-deck.json"));
 
 // plan number -> subdeck (the deck table in docs/power-instruments-deck-plan.md)
 const SUBS = [
@@ -72,15 +74,15 @@ const titles = ["", "Part 1", "Part 2", "Part 3"];
 const deck = {
   folioDeck: 1, exportedAt: stamp,
   meta: {
-    id: "powerinstr" + PART,
-    title: "Power Instruments · Part " + PART + " of " + OF,
-    subtitle: "Leiden · Minor Global Affairs · cards " + FROM + "–" + TO,
-    desc: "A personal study deck for the Leiden minor course Power Instruments (2026), written from the course's own lecture slides, speaker notes, set readings and syllabus only. Part " + PART + " of " + OF + " (plan numbers pi-" + String(FROM).padStart(3, "0") + " to pi-" + String(TO).padStart(3, "0") + "), filed under one subdeck per lecture. Lines the lecturer's AI-drafted speaker notes carry are worded as 'the lecture's reading of…'. Not an official Folio collection and not fact-checked beyond the course texts.",
+    id: FULL ? "powerinstr" : "powerinstr" + PART,
+    title: FULL ? "Power Instruments" : "Power Instruments · Part " + PART + " of " + OF,
+    subtitle: "Leiden · Minor Global Affairs · " + (FULL ? "all " + all.length + " cards" : "cards " + FROM + "–" + TO),
+    desc: "A personal study deck for the Leiden minor course Power Instruments (2026), written from the course's own lecture slides, speaker notes, set readings and syllabus only. " + (FULL ? "The whole deck" : "Part " + PART + " of " + OF) + " (plan numbers pi-" + String(FROM).padStart(3, "0") + " to pi-" + String(TO).padStart(3, "0") + "), filed under one subdeck per lecture. Lines the lecturer's AI-drafted speaker notes carry are worded as 'the lecture's reading of…'. Not an official Folio collection and not fact-checked beyond the course texts.",
     author: "", language: "en", color: "#2F5D8A", tags: ["power instruments", "international relations", "leiden"],
     glossMode: "off", version: 1, createdAt: stamp, updatedAt: stamp, forkedFrom: null,
   },
   cards: all.map((c) => ({
-    id: "u_powerinstr" + PART + "_" + c.n, sub: subOf(c.n),
+    id: "u_powerinstr" + (FULL ? "" : PART) + "_" + c.n, sub: subOf(c.n),
     question: c.question, answer: c.answer, abstract: c.abstract, sources: c.sources,
   })),
   gloss: {},
