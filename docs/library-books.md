@@ -407,6 +407,14 @@ book added later will meet the same traps.
   Archive's mirror of the ebook. New **`layout: "pgslice"`** (one Gutenberg HTML file, Latin-1, cut from the
   Address's `<h2>` to the signature). Colour `#002D84`. `glossOff`: 4 keys. Excerpt: "steer clear of permanent
   alliances".
+  `federalist-papers` (~1.1 MB, **84 parts**, 66 notes, no original). Henry B. Dawson's edition of 1863, reprinted
+  from the newspapers, VALIDATED on Wikisource (756 pages at level 4) — chosen over Gideon's 1818 (73 essay pages raw
+  OCR, Nos. 84–85 untranscluded), Ford's 1898 (not proofread) and Gutenberg's ebook 1404 (no printing named). Dawson's
+  ORDER AND NUMBERS are the newspapers': from his XXIX they differ from the modern (M'Lean's) numbers, his XXXI is modern
+  32 and 33 in one, and he has no LXXVII — so 84 parts, each titled with his number and the modern one where they
+  differ (`FEDERALIST_DAWSON` / `FEDERALIST_MODERN`, checked against Gutenberg's openings). New `prep: "federalist"`
+  (the navbox, the PUBLIUS signature, a reader's annotation) and a per-part `parseText` for No. XXXIV, whose wiki page
+  leaves out its own last paragraph (`library-importer.md`). Colour `#391518`. `glossOff`: 19 keys. No excerpt.
   `hobbes-leviathan` (~1.2 MB, **49 sections** — Hobbes's Introduction, chapters I–XLVII and the Review and
   Conclusion, so a tab runs one ahead of the chapter, whose numeral opens each title; `chapterWord: "Section"` —
   **no notes**, no original; the first edition, the 'Head' issue, Andrew Crooke, London, 1651, proofread on

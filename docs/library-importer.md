@@ -3229,6 +3229,25 @@ section heads over Articles I–IV), `node .claude/fetch-book.js us-bill-of-righ
 `node .claude/fetch-book.js washington-farewell-address --force` (51 paragraphs, 2 set to the right), then
 `node .claude/book-audit.js`.
 
+## `prep: "federalist"` and a per-part `parseText` — Dawson's Federalist (Nov 2026)
+
+The text is Henry B. Dawson's edition of 1863 (validated on Wikisource), in HIS order and under his numbers, which are
+the newspapers': `FEDERALIST_DAWSON` (I–LXXVI, then M'Lean's LXXVIII–LXXXV; he has no LXXVII) and beside it
+`FEDERALIST_MODERN`, the modern number each title gives where the two differ (his XXXI is modern 32 and 33 in one).
+The table was checked essay by essay against the opening words of Gutenberg's modern-numbered ebook 1404, and every
+part's length against it (the gaps are Gutenberg's inline footnotes and alternate readings, and one paragraph of No. 6
+that Dawson's newspaper text does not have — read off the scan).
+- `prep: "federalist"` (`federalistPrep`, raw page) cuts the `{{Federalist Papers}}` navbox at the foot of every page
+  (it follows an empty `<table class="ws-noexport">`; missed, it is a loose line "1 | 2 | … | 85"), sets the
+  right-aligned `PUBLIUS.` as a plain paragraph (expects one per part), and drops a Wikisource reader's annotation
+  (`<ref group="s">`, a marker "[s 1]" with no note — No. XIX).
+- **`parseText` may be a function of the part**: a string renders that wikitext in place of the part's page, `null`
+  fetches the page. Dawson's No. XXXIV page stops at section `XXXIV` and leaves out `XXXIVa` (its last paragraph and
+  signature), moved by the wiki's editors to suit the modern numbering; part 34 transcludes djvu pp. 366–374 whole.
+
+Re-run after touching: `node .claude/fetch-book.js federalist-papers --force` (84 parts, no warnings but "a reader's
+annotation [s N] dropped" on Part 19; Part 34 ends on PUBLIUS), then `node .claude/book-audit.js`.
+
 ## The `novgorod` layout — annals read off an ABBYY export's character boxes (Nov 2026, the Chronicle of Novgorod)
 
 `layout: "novgorod"` → `extractNovgorod` (with `novgorodPages`, `novgorodLineText`, `novgorodQuotes`).
