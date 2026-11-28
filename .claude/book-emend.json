@@ -1001,6 +1001,9 @@
   {"ch":11,"in":"text","from":"Ο, I cannot","to":"O, I cannot","kind":"scan misreading","why":"a Greek capital omicron stands for the Latin letter O"},
   {"ch":11,"in":"text","from":"far different fiom her former","to":"far different from her former","kind":"scan misreading","why":"non-word"}
  ],
+ "franklin-autobiography": [
+  {"ch":9,"in":"text","from":"or conversation.Examination of the day.","to":"or conversation. Examination of the day.","kind":"typo","why":"a space lost after the full stop; Gutenberg's Harvard Classics text (ebook 148) reads 'conversation. Examination of'"}
+ ],
  "freud-interpretation-of-dreams": [
   {"ch":6,"in":"text","from":"occur interruptions dsecribed in","to":"occur interruptions described in","kind":"typo","why":"transposed letters"},
   {"ch":7,"in":"text","from":"all subsequent psychicefforts a compulsion","to":"all subsequent psychic efforts a compulsion","kind":"run-together","why":"two words run together"},

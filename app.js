@@ -13387,6 +13387,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Freud stands 36.7 off, Descartes 37.4, Darwin 41.9 and James 66.3. It reads 4.62:1 on the tightest light
      paper. */
   "Edward L. Thorndike": "#724560",
+  /* Nov 2026, adding Franklin's Autobiography, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85,
+     4.5:1 on all forty-five light papers; a sweep of the cube at a step of 3, which tops out at 14.2). THE EURIPIDES
+     TEST: held 25 or more from the books read beside Franklin (Paine, Jefferson, Washington, Douglass, Rousseau,
+     Voltaire), the sweep's best is this deep navy, 13.3 from Pausanias, its nearest, not read beside him; the
+     nearest of those six stands 25.7 off. */
+  "Benjamin Franklin": "#00305D",
   /* Nov 2026, adding Memory, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-five light papers, cards and second papers, 22 or more from the fifteen light inks; a sweep of the cube
      at a step of 3). THE EURIPIDES TEST: first taken as a deep green, which Pavlov's row (merged the same day, the
@@ -18346,6 +18352,45 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       glossOff: ["Abraham", "Alfred_Jodl", "Maine", "Marcus_Antonius_Pallas", "Mora_(military_unit)", "Lyon",
         "St._Paul", "Jericho", "Anglo-Saxon_England", "Sexual_selection", "Israel", "Czech_Republic", "Turkey",
         "Sui_dynasty", "Evolution", "Taste", "Pathology", "Psychology"],
+    },
+    {
+      id: "franklin-autobiography",
+      title: "The Autobiography of Benjamin Franklin",
+      author: "Benjamin Franklin",
+      written: "1771–1790",
+      year: 1771,
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Pine's notes are of 1916
+      glossUntil: 1916,
+      /* NO `translator`: written in English. */
+      edition: "Autobiography of Benjamin Franklin, ed. Frank Woodworth Pine, Henry Holt and Company, New York, 1916",
+      /* Franklin's text is out of copyright everywhere; Pine's notes are public domain in the US (1916). See
+         .claude/fetch-book.js. */
+      rights:
+        "Public domain. Benjamin Franklin wrote the Autobiography between 1771 and 1790 and died in 1790, so his " +
+        "text is out of copyright everywhere; Frank Woodworth Pine's notes are public domain in the United States, " +
+        "where Henry Holt published this edition in 1916. The text is Project Gutenberg's transcription of it.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/20203",
+      /* NO `origLang`: the book is English. Pine's nineteen chapters, whose Roman numeral opens each title. */
+      chapterWord: "Chapter",
+      count: 19,
+      total: 19,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 19 chapters
+         (every `.ttip`, 95 keys, Nov 2026). NAMESAKES: Mr. Canton the electrician, Messrs. Onion and Russel, Lyons the
+         surgeon, Abram Taylor, Lord Baltimore, and William Bradford the Philadelphia printer, not the Plymouth
+         governor. PLACES OF THE SAME NAME: Alexandria and York are the towns in Virginia and Pennsylvania, the College
+         of Cambridge is Harvard's, the Jersey Market and Water-street are Philadelphia's, St. George's is the Channel.
+         WORDS OF TITLES AND ORDINARY WORDS: Plain Truth, Young's Satires, a China bowl, Natural Philosophy, the Royal
+         Academy of Sciences, the President of the (Privy) Council, a West India captain, and Providence, which in the
+         epitaph and elsewhere is God's, not the town. THE BIBLE'S AND THE 1700s': the flesh-pots of Egypt; Canada,
+         Germany, Italy and Holland are New France, the German and Italian lands and the Dutch Republic, and the
+         Commons of 1757 are Great Britain's, before the United Kingdom of 1801. */
+      glossOff: ["Guangzhou", "Onion", "Lyon", "Abraham", "Baltimore", "William_Bradford_(governor)", "Alexandria",
+        "York", "Cambridge", "Jersey", "Water", "Saint_George's", "Truth", "Satire", "China", "Philosophy", "Academy",
+        "Council", "India", "Providence", "Egypt", "Canada", "Germany", "Italy", "Netherlands",
+        "House_of_Commons_of_the_United_Kingdom"],
     },
     {
       id: "thorndike-animal-intelligence",
