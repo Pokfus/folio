@@ -653,7 +653,8 @@
      the baked twin of the editor's `ADMIN_EDITS.glossOff`, merged under it. A hand-written data-k still links. */
   /* …and us-375 (2026-11-19, on request): "Declaration of Independence" links site-wide, but its "Anti-Masonic Declaration of Independence" is another document */
   /* …and jp-234, jp-237, jp-239 (2026-11-22, on request): "Taira" links the Taira clan, but these cards' first Taira is Taira no Yoritsuna or Taira no Kagetaka, men with no term of their own, and no bare clan mention follows */
-  const GLOSS_OFF_CARD = { "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"] };   // gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province
+  /* …and 25 more cards (2026-11-28): the admin editor's own per-card removals (`ADMIN_EDITS.glossOff`), baked in from the published overlay */
+  const GLOSS_OFF_CARD = {"ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"]};   // gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [], sh = (id && GLOSS_OFF_CARD[id]) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
@@ -27675,8 +27676,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       o: { lang: "lzh", t: "千里之行，始於足下。", a: "老子", s: "《道德經》第六十四章" } },
     { t: "Life has a limit, but knowledge has none.", a: "Zhuangzi", s: "Zhuangzi, ch. 3",
       o: { lang: "lzh", t: "吾生也有涯，而知也無涯。", a: "莊子", s: "《莊子·養生主》" } },
-    { t: "If you know the enemy and know yourself, you need not fear the result of a hundred battles.", a: "Sun Tzu", s: "The Art of War, ch. 3",
-      o: { lang: "lzh", t: "知彼知己，百戰不殆。", a: "孫子", s: "《孫子兵法·謀攻》" } },
     { t: "The great man is he who does not lose his child's heart.", a: "Mencius", s: "Mencius IV.B.12",
       o: { lang: "lzh", t: "大人者，不失其赤子之心者也。", a: "孟子", s: "《孟子·離婁下》" } },
     { t: "A man has only one death; it may be as weighty as Mount Tai or as light as a goose feather.", a: "Sima Qian", s: "Letter to Ren An",
@@ -27687,8 +27686,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       o: { lang: "la", t: "Homines dum docent discunt.", a: "Lucius Annaeus Seneca", s: "Epistulae morales ad Lucilium 7.8" } },
     { t: "To be ignorant of what occurred before you were born is to remain forever a child.", a: "Cicero", s: "Orator 34.120",
       o: { lang: "la", t: "Nescire autem quid ante quam natus sis acciderit, id est semper esse puerum.", a: "Marcus Tullius Cicero", s: "Orator 34.120" } },
-    { t: "The life of the dead is set in the memory of the living.", a: "Cicero", s: "Philippics 9.5",
-      o: { lang: "la", t: "Vita enim mortuorum in memoria est posita vivorum.", a: "Marcus Tullius Cicero", s: "Philippicae IX.5" } },
     { t: "Look back over the past, with its changing empires that rose and fell, and you can foresee the future too.", a: "Marcus Aurelius", s: "Meditations VII.49",
       // The one quote whose Greek could not be verified when this pool was written, and it can be now:
       // the Library ships Leopold's Teubner text (1908) beside Haines, so 7.49 is read out of the
@@ -27700,8 +27697,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     { t: "It is impossible for a man to learn what he thinks he already knows.", a: "Epictetus", s: "Discourses II.17",
       o: { lang: "grc", t: "ἀμήχανον γάρ, ἅ τις οἴεται εἰδέναι, ταῦτα ἄρχεσθαι μανθάνειν.", a: "Ἐπίκτητος", s: "Διατριβαί Β΄.17" } },
     { t: "Histories make men wise.", a: "Francis Bacon", s: "Essays: Of Studies, 1625" },
-    { t: "There is no royal road to geometry.", a: "Euclid", s: "Reported by Proclus, Commentary on Euclid I",
-      o: { lang: "grc", t: "μὴ εἶναι βασιλικὴν ἀτραπὸν ἐπὶ γεωμετρίαν.", a: "Εὐκλείδης", s: "Πρόκλος, Εἰς τὸ πρῶτον τῶν Εὐκλείδου Στοιχείων" } },
     { t: "I grow old ever learning many things.", a: "Solon", s: "Quoted in Plutarch, Life of Solon 31",
       o: { lang: "grc", t: "γηράσκω δ' αἰεὶ πολλὰ διδασκόμενος.", a: "Σόλων", s: "Πλούταρχος, Σόλων 31" } },
     /* ---- Aug 2026, on request: twenty more, weighted towards the Indian and Arabic traditions, which the
@@ -27712,16 +27707,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        rather than approximated, which is what the missing `dq-flip` on Marcus Aurelius already meant.
        The running order (quoteRunningOrder) rebuilds itself from the pool, so nothing here needs balancing
        by hand; it only needs to stay solvable, and at forty quotes no author is near the 2n/7 ceiling. ---- */
-    { t: "You have a right to your actions, but never to the fruits of your actions.", a: "Bhagavad Gita", s: "Bhagavad Gita 2.47",
-      o: { lang: "sa", t: "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।", a: "श्रीमद्भगवद्गीता", s: "भगवद्गीता २.४७" } },
-    { t: "From the unreal lead me to the real; from darkness lead me to light; from death lead me to immortality.", a: "Brihadaranyaka Upanishad", s: "Brihadaranyaka Upanishad 1.3.28",
-      o: { lang: "sa", t: "असतो मा सद्गमय। तमसो मा ज्योतिर्गमय। मृत्योर्मा अमृतं गमय।", a: "बृहदारण्यकोपनिषद्", s: "बृहदारण्यकोपनिषद् १.३.२८" } },
-    { t: "All that we are is the result of what we have thought: it is founded on our thoughts, it is made up of our thoughts.", a: "The Buddha", s: "Dhammapada 1.1",
-      o: { lang: "pi", t: "Manopubbaṅgamā dhammā, manoseṭṭhā manomayā.", a: "Buddha", s: "Dhammapada, Yamakavagga 1" } },
-    { t: "In the happiness of his subjects lies the king's happiness; in their welfare, his welfare.", a: "Kautilya", s: "Arthashastra 1.19",
-      o: { lang: "sa", t: "प्रजासुखे सुखं राज्ञः प्रजानां च हिते हितम्।", a: "कौटिल्य", s: "अर्थशास्त्र १.१९" } },
-    { t: "Yoga is the stilling of the movements of the mind.", a: "Patanjali", s: "Yoga Sutras 1.2",
-      o: { lang: "sa", t: "योगश्चित्तवृत्तिनिरोधः।", a: "पतञ्जलि", s: "योगसूत्र १.२" } },
     // NO ORIGINAL, AND THE REASON IS THE DIACRITICS RATHER THAN THE TEXT (Aug 2026, looked for on
     // request), and it has one since Aug 2026, on the second — reported again on the day the edict came
     // up. THE ORIGINAL IS HULTZSCH'S GIRNAR TEXT of clause (H), Corpus Inscriptionum Indicarum I (1925),
@@ -27746,13 +27731,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // edict, in its own opening clause — the same rule every other original here follows.
     // There is no `o.s`: an inscription is not a book and carries no title in its own language, so the
     // one source line stays through the flip rather than blanking (see dailyQuoteHTML).
-    { t: "Whoever honours his own sect and disparages another's, thinking to do honour to his own sect, injures his own sect the more gravely.", a: "Ashoka", s: "Major Rock Edict XII (Girnar), c. 257 BCE",
-      o: { lang: "pra-Latn", t: "yo hi kochi ātpa-pāsaṁḍaṁ pūjayati para-pāsaṁḍaṁ va garahati savaṁ ātpa-pāsaṁḍa-bhatiyā kiṁti ātpa-pāsaṁḍaṁ dīpayema iti so cha puna tatha karāto ātpa-pāsaṁḍaṁ bāḍhataraṁ upahanāti", a: "Devānaṁpiye Piyadasi rājā" } },
-    { t: "Where the mind is without fear and the head is held high — into that heaven of freedom, let my country awake.", a: "Rabindranath Tagore", s: "Gitanjali 35, 1912",
-      // Tagore's own English of his Bengali poem, so the "original" is Naibedya 72 (1901) rather than
-      // anything in Gitanjali. Both ends of the sentence, as the English quotes them, with the same middle
-      // elided. Text from the scanned Naibedya on Bengali Wikisource.
-      o: { lang: "bn", t: "চিত্ত যেথা ভয়শূন্য, উচ্চ যেথা শির — ভারতেরে সেই স্বর্গে করো জাগরিত।", a: "রবীন্দ্রনাথ ঠাকুর", s: "নৈবেদ্য ৭২, ১৯০১" } },
     { t: "Education is the manifestation of the perfection already in man.", a: "Swami Vivekananda", s: "Complete Works, vol. IV; letter of 3 March 1894" },
     // Read off the Arabic text of the risāla on Arabic Wikisource rather than set down from memory, which is
     // the same rule the Marcus Aurelius Greek follows (that one is read out of the project's own Library).
@@ -27781,15 +27759,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // rather than what the search results say. And the Arabic keeps al-Biruni's own frame: the words are a
     // standing Arabic proverb, so he writes "the saying of him who said it is true" rather than claiming
     // the line for himself, which is worth a reader seeing when they flip it.
-    { t: "Hearsay does not equal eye-witness.", a: "Al-Biruni", s: "Preface to India (Tahqiq ma li-l-Hind), c. 1030", g: { "India": "" },
-      o: { lang: "ar", t: "إنما صدق قول القائل ليس الخبر كالعيان.", a: "البيروني", s: "تحقيق ما للهند، المقدمة" } },
     // TWO SOURCES WERE READ AND THEY DISAGREE BY ONE LETTER, WHICH IS WHY BOTH WERE READ. Arabic
     // Wikisource's Muqaddimah has "بطبعته" where the printed text has "بطبيعته" — the second is the
     // reading of every other copy checked and the one the sense requires (untruth afflicts a report BY
     // ITS NATURE), so the Wikisource form is a slip and is not what ships. The sentence opens on
     // "ولما كان" because it heads Ibn Khaldun's list of the causes of untruth, which is the point of it.
-    { t: "Untruth naturally afflicts historical information, and there are various reasons that make this unavoidable.", a: "Ibn Khaldun", s: "Muqaddimah I, 1377",
-      o: { lang: "ar", t: "ولما كان الكذب متطرقاً للخبر بطبيعته وله أسباب تقتضيه.", a: "ابن خلدون", s: "المقدمة" } },
     { t: "The noblest place in the world is the saddle of a swift horse, and the best companion of all time is a book.", a: "Al-Mutanabbi", s: "Diwan, 10th century",
       o: { lang: "ar", t: "أعزُّ مكانٍ في الدُّنَى سرجُ سابحٍ · وخيرُ جليسٍ في الزمانِ كتابُ", a: "المتنبي", s: "ديوان المتنبي" } },
     // RE-ATTRIBUTED RATHER THAN GIVEN AN ORIGINAL (Aug 2026, on a report that this quote would not flip).
@@ -27808,16 +27782,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // Changing `a` re-solves the running order, the no-repeat rule being keyed on the author.
     { t: "Teach thy tongue to say, \"I do not know,\" lest thou be led to falsehoods and be apprehended.", a: "The Talmud", s: "Babylonian Talmud, Berakhot 4a", g: { "Babylonian": "" },
       o: { lang: "he", t: "לַמֵּד לְשׁוֹנְךָ לוֹמַר ״אֵינִי יוֹדֵעַ״, שֶׁמָּא תִּתְבַּדֶּה וְתֵאָחֵז.", a: "התלמוד הבבלי", s: "בבלי, ברכות ד ע״א" } },
-    { t: "My work is meant to be a possession for all time, rather than a prize essay to be heard for the moment.", a: "Thucydides", s: "History of the Peloponnesian War 1.22",
-      o: { lang: "grc", t: "κτῆμα ἐς αἰεὶ μᾶλλον ἢ ἀγώνισμα ἐς τὸ παραχρῆμα ἀκούειν.", a: "Θουκυδίδης", s: "Ἱστορίαι Α΄.22" } },
-    { t: "This is the display of the inquiry of Herodotus, so that the deeds of men may not be erased by time.", a: "Herodotus", s: "Histories 1.1", g: { "Histories": "Histories_(Herodotus)" },
-      o: { lang: "grc", t: "ὡς μήτε τὰ γενόμενα ἐξ ἀνθρώπων τῷ χρόνῳ ἐξίτηλα γένηται.", a: "Ἡρόδοτος", s: "Ἱστορίαι Α΄.1" } },
     /* The German carried only the closing clause — "Er will bloß zeigen…" — against an English of two
        sentences, so flipping the quote over shrank it to a fragment (Aug 2026, on a report). Both halves
        now give Ranke's whole sentence, and the original is his 1824 spelling verbatim ("blos", "Aemter"),
        checked against the printed preface rather than the form the line is usually quoted in. */
-    { t: "History has been assigned the task of judging the past, of instructing the present for the benefit of future ages. To such high offices this work does not presume: it wants only to show what actually happened.", a: "Leopold von Ranke", s: "Preface to Histories of the Latin and Germanic Nations, 1824", g: { "Latin": "" },
-      o: { lang: "de", t: "Man hat der Historie das Amt, die Vergangenheit zu richten, die Mitwelt zum Nutzen zukünftiger Jahre zu belehren, beigemessen: so hoher Aemter unterwindet sich gegenwärtiger Versuch nicht: er will blos zeigen, wie es eigentlich gewesen.", a: "Leopold von Ranke", s: "Geschichten der romanischen und germanischen Völker, Vorrede, 1824" } },
     { t: "Misunderstanding of the present grows inevitably out of ignorance of the past.", a: "Marc Bloch", s: "The Historian's Craft, 1949",
       o: { lang: "fr", t: "L'incompréhension du présent naît fatalement de l'ignorance du passé.", a: "Marc Bloch", s: "Apologie pour l'histoire, 1949" } },
     /* ---- Nov 2026, on request: seventeen more, each checked against its work before it went in. The
@@ -27869,22 +27837,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        Westeros name George R. R. Martin and cite the A Song of Ice and Fire book it is in. Varys's riddle is in A Clash of Kings, his
        talk with Tyrion; the novel goes on "No more and no less." Tyrion's is now the NOVEL's wording (A Game of Thrones, said to Jon
        Snow), since the show's shorter "Wear it like armor" is not what the cited book prints. */
-    { t: "Power resides where men believe it resides.", a: "George R. R. Martin", s: "A Clash of Kings (1998), Varys" },
-    { t: "Never forget what you are, for surely the world will not. Make it your strength. Then it can never be your weakness. Armor yourself in it, and it will never be used to hurt you.", a: "George R. R. Martin", s: "A Game of Thrones (1996), Tyrion Lannister to Jon Snow" },
-    { t: "A mind needs books as a sword needs a whetstone, if it is to keep its edge.", a: "George R. R. Martin", s: "A Game of Thrones (1996), spoken by Tyrion Lannister" },
-    { t: "Understanding is the first step to acceptance, and only with acceptance can there be recovery.", a: "Albus Dumbledore", s: "J. K. Rowling, Harry Potter and the Goblet of Fire (2000)" },
-    { t: "Pride is not the opposite of shame, but its source. True humility is the only antidote to shame.", a: "Uncle Iroh", s: "Avatar: The Last Airbender, book 2, “Bitter Work” (2006)" },
+    { t: "Power resides where men believe it resides. It's a trick. A shadow on the wall. And a very small man can cast a very large shadow.", a: "George R. R. Martin", s: "A Clash of Kings (1998), Varys" },
+    { t: "A mind needs books as a sword needs a whetstone, if it is to keep its edge.", a: "George R. R. Martin", s: "A Game of Thrones (1996)" },
     { t: "Do. Or do not. There is no try.", a: "Yoda", s: "Star Wars: The Empire Strikes Back (1980)" },
     /* ---- Nov 2026, on request: more from the novels, credited to their AUTHOR (the owner: "cite these as George R. R. Martin quotes
        rather than their characters"; Tolkien likewise), the character named in `s`. Each wording was checked against quotations of the
        printed text. Syrio's line is Arya reporting him ("Syrio says that every hurt is a lesson…"). NOT ADDED: "A man must know how to
        look before he can hope to see" (the three-eyed crow) — no source for that wording could be found. ---- */
-    { t: "Laughter is poison to fear.", a: "George R. R. Martin", s: "A Game of Thrones (1996), Catelyn Stark" },
-    { t: "Every hurt is a lesson, and every lesson makes you better.", a: "George R. R. Martin", s: "A Game of Thrones (1996), Syrio Forel's saying, as Arya repeats it" },
-    { t: "I prefer my history dead. Dead history is writ in ink, the living sort in blood.", a: "George R. R. Martin", s: "A Feast for Crows (2005), Rodrik Harlaw" },
-    { t: "A reader lives a thousand lives before he dies. The man who never reads lives only one.", a: "George R. R. Martin", s: "A Dance with Dragons (2011), Jojen Reed" },
-    { t: "The man who does nothing also takes a risk.", a: "George R. R. Martin", s: "A Dance with Dragons (2011), Ser Richard Horpe" },
-    { t: "Not all those who wander are lost.", a: "J. R. R. Tolkien", s: "The Fellowship of the Ring (1954), Book II, ch. 2, Bilbo's verse on Aragorn" },
+    { t: "Laughter is poison to fear.", a: "George R. R. Martin", s: "A Game of Thrones (1996)" },
+    { t: "I prefer my history dead. Dead history is writ in ink, the living sort in blood.", a: "George R. R. Martin", s: "A Feast for Crows (2005)" },
+    { t: "A reader lives a thousand lives before he dies. The man who never reads lives only one.", a: "George R. R. Martin", s: "A Dance with Dragons (2011)" },
+    { t: "The man who does nothing also takes a risk.", a: "George R. R. Martin", s: "A Dance with Dragons (2011)" },
+    { t: "Not all those who wander are lost.", a: "J. R. R. Tolkien", s: "The Fellowship of the Ring (1954), Book II, ch. 2" },
     { t: "The praise of the praiseworthy is above all rewards.", a: "J. R. R. Tolkien", s: "The Two Towers (1954), Book IV, ch. 5, Faramir" },
     { t: "What is better — to be born good, or to overcome your evil nature through great effort?", a: "Paarthurnax", s: "The Elder Scrolls V: Skyrim (Bethesda, 2011)" },
   ];
@@ -55411,9 +55375,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                 '<span class="df-t">' + (f.t ? esc(fmtBytes(f.t)) : "cached") + "</span>" +
                 '<span class="df-ms">' + f.ms + " ms</span></div>").join("") + "</div>" : "") +
               '<div class="dsh-note">Measured on this page load through the browser\'s own Resource Timing, so it is what a reader on this machine really paid rather than what the files weigh on disk. A row reading <b>cached</b> cost nothing this time. Where readers connect FROM is deliberately not collected and is not guessed at.</div>') +
-            card("This device", s.overlay + " unsaved edits",
+            card("This device", s.overlay + " edits not yet in the files",
               '<div class="dsh-tiles">' +
-                tile(s.overlay, "Overlay edits", "Card, glossary and tree changes not yet baked into the data files") +
+                tile(s.overlay, "Live edits", "Card, glossary and tree changes readers already see, but not yet baked into the data files") +
                 tile(s.localDecks, "Community decks here", "Decks written or installed on this device") +
                 tile(d.tz || "—", "This machine's time zone", "Used for the day boundary; never sent anywhere") +
                 tile(d.locale || "—", "Browser language") +
