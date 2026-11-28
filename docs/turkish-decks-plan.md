@@ -202,7 +202,6 @@ The decisions of §8 stand. What the pass added, and where it is written down:
 The findings, the measurements and what was decided against: `docs/lang-decks.md`, "The Turkish beginner pass".
 
 **The Forms field is a TABLE (2026-11-28, on request: "conjugations should always be in table format").**
-It was a wrapping row of labelled words, which read as a paragraph. `card.css` now lays `.uc-forms` out
-as a two-column grid (label | form, one form a row; each `.uc-fi` is `display: contents`), since a real
-`<table>` is unwrapped by `SANITIZE_TAGS`. The markup is unchanged; the six decks' type CSS was patched
-in place to equal `card.css`, which a rebuild writes anyway.
+Since then every language deck's Forms row is laid out as a table by `.claude/decks/forms-table-fix.js`
+(see `docs/lang-decks.md`); run it after a rebuild, before `build-lang-decks.js`, which refuses a deck
+without it.
