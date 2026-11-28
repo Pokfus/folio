@@ -20,7 +20,7 @@ const server = http.createServer((q, r) => {
   const f = path.join(ROOT, p);
   fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); r.end(); return; } r.writeHead(200, { "Content-Type": T[path.extname(f)] || "application/octet-stream" }); r.end(d); });
 });
-const plain = (h) => String(h).replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+const plain = (h) => String(h).toLowerCase().replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
 let fail = 0; const bad = (m) => { fail++; console.log("FAIL  " + m); };
 (async () => {
   await new Promise((r) => server.listen(5661, r));

@@ -1,0 +1,190 @@
+[
+ {
+  "n": 261,
+  "question": "Verdi sets out the EU's weak starting position in AI. What share of the world's compute supply would the EU's €20bn gigafactories initiative plus France's data-centre ambitions make up, and which firm is the only EU frontier-model developer?",
+  "answer": "Only around <b>2%</b> of world compute; <b>Mistral</b> is the only EU frontier-model developer, and it remains dependent on US chips.",
+  "abstract": "Verdi contrasts this with the US, which contains about three-quarters of global AI supercomputer performance. Mistral is targeting a $10bn valuation, while OpenAI is reportedly on the verge of $500bn. Verdi concludes the EU enters from a position of weakness, so dominating the world in AI is unrealistic and should not be the aim. Exam use: the baseline for any argument that the EU must rely on leverage rather than AI leadership (see the dual approach in Verdi).",
+  "sources": [
+   "Verdi, <i>Why the EU needs an AI foreign policy</i> (ECFR, 3 Sep 2025), PDF p.1 [Course material]"
+  ]
+ },
+ {
+  "n": 262,
+  "question": "According to Verdi, an EU AI foreign policy requires a 'dual approach'. What are its two parts?",
+  "answer": "First, identify and boost the EU's <b>strategic indispensability</b> across the global AI value chain; second, be willing to use these assets as <b>leverage</b> for other AI inputs or for economic and security benefits.",
+  "abstract": "Verdi argues that the EU cannot lead the global AI race for the foreseeable future, so a successful policy should instead guarantee that the EU benefits from the security and economic advantages AI provides. The approach is Verdi's proposal for what the EU should do, not an existing policy. Exam use: a clear example of a middle power seeking influence through indispensability rather than scale; contrast it with the US strategy of full-stack AI export packages that Verdi describes.",
+  "sources": [
+   "Verdi, <i>Why the EU needs an AI foreign policy</i> (ECFR, 3 Sep 2025), PDF p.1 [Course material]"
+  ]
+ },
+ {
+  "n": 263,
+  "question": "Verdi says the EU's main area of indispensability in AI is currently chip-manufacturing equipment. Which Dutch firm, controlling what share of global lithography, is Verdi's example?",
+  "answer": "<b>ASML</b>, which controls <b>79%</b> of global lithography, the technology that produces the most advanced AI chips.",
+  "abstract": "Verdi reports that restrictions on exports of ASML's machines have limited China's AI progress: Huawei and its production partner SMIC have struggled to ramp up chips of seven nanometres or smaller for lack of sophisticated lithography systems. Verdi takes this to show how vital ASML is to China's and the global AI value chain. Exam use: a worked case of a chokepoint used as leverage; compare export controls as an instrument of economic statecraft in Lecture 5.",
+  "sources": [
+   "Verdi, <i>Why the EU needs an AI foreign policy</i> (ECFR, 3 Sep 2025), PDF p.2 [Course material]"
+  ]
+ },
+ {
+  "n": 264,
+  "question": "Beyond chip-manufacturing equipment, which two further examples does Verdi give of areas where the EU could become indispensable in the AI value chain?",
+  "answer": "<b>Sector-specific data</b> (EU Data Act, Common European Data Spaces) and <b>industrial manufacturing</b> capacity.",
+  "abstract": "Verdi calls these areas underexplored. On data, the real value of AI lies in vertical applications such as drug discovery or farming, and the Data Act (in force from September 2026) obliges data holders to enable sharing. On manufacturing, the EU's sector weighs more in its economy as a share of GDP than the US sector does. Exam use: shows that indispensability is not limited to chips; cite it when arguing that the EU has several potential levers.",
+  "sources": [
+   "Verdi, <i>Why the EU needs an AI foreign policy</i> (ECFR, 3 Sep 2025), PDF p.2 [Course material]"
+  ]
+ },
+ {
+  "n": 265,
+  "question": "The headline of the main section of Verdi's article is 'AI to amplify and insure'. Give one example of how the EU could use its indispensable assets to amplify its AI efforts and one example of how they could insure it.",
+  "answer": "<b>Amplify</b>: trade lithography exports for access to compute. <b>Insure</b>: manufacturing capacity guards against AI automation generating more economic value for non-EU firms.",
+  "abstract": "Verdi adds that access to EU manufacturing could be made conditional on security benefits such as co-production arrangements for automated systems, and that leverage could secure access to cutting-edge models developed elsewhere and deter the export of downgraded versions. Access to data or manufacturing could also be made conditional on signing the AI Code of Practice. Exam use: shows how leverage is meant to turn into outcomes.",
+  "sources": [
+   "Verdi, <i>Why the EU needs an AI foreign policy</i> (ECFR, 3 Sep 2025), PDF p.2 [Course material]"
+  ]
+ },
+ {
+  "n": 266,
+  "question": "What two things does Verdi say an EU AI foreign policy needs member states to agree on, and which event of January 2025 does Verdi cite as a cut-off scenario the EU must prepare for?",
+  "answer": "Broad consensus on its <b>means</b> and the <b>circumstances</b> of use. In January 2025 the Biden administration limited AI-chip exports to <b>18 EU member states</b>; the EU's reaction was muted.",
+  "abstract": "Verdi notes there may be unwillingness to use lithography because of the economic costs for the Netherlands. President Trump later rescinded the January 2025 policy, but Verdi thinks new US conditions are not unlikely, and says Trump has already used the threat to make the EU water down its digital regulation. Exam use: the weak point of the leverage strategy, since it needs EU-wide agreement.",
+  "sources": [
+   "Verdi, <i>Why the EU needs an AI foreign policy</i> (ECFR, 3 Sep 2025), PDF p.2 [Course material]"
+  ]
+ },
+ {
+  "n": 267,
+  "question": "The IISS dossier reports a senior BAE Systems technologist's view of what is new about agentic AI compared with earlier defence AI. What is the difference?",
+  "answer": "Earlier AI carried out defined tasks turn by turn with an operator; agentic AI is <b>goal-directed and self-executing</b>: LLM-powered, it plans, executes, tests and iterates towards a high-level goal.",
+  "abstract": "The dossier says BAE Systems has applied AI for defence since the 1970s, so what is new is the autonomy, not AI itself. It describes agentic applications as agents given tools to carry out complex tasks independently, albeit within guardrails. Exam use: use it to define agentic AI precisely when arguing that new technologies change how power is exercised on the battlefield.",
+  "sources": [
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.1 [Course material]",
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.2 [Course material]"
+  ]
+ },
+ {
+  "n": 268,
+  "question": "According to reports cited in the IISS dossier, what effect have the IDF's Lavender and Gospel systems had on the time from intelligence inputs to authorised targeting, and which decision cycle does the dossier say AI shortens?",
+  "answer": "From <b>days or weeks to minutes</b>; AI greatly shortens the <b>OODA loop</b> (observe, orient, decide, act), letting operators act inside an adversary's decision-making cycle.",
+  "abstract": "The dossier says these systems generate target sets and recommend strikes. It acknowledges wider questions about accuracy, oversight and proportionality but argues that operationally AI changes the pace of identifying, prioritising and acting on targets. European forces, it says, will increasingly be measured against this tempo, whether or not they adopt comparable systems. Exam use: evidence that EDTs change tempo.",
+  "sources": [
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.1 [Course material]"
+  ]
+ },
+ {
+  "n": 269,
+  "question": "How does the IISS dossier describe France's route to defence AI, and what did Prime Minister Lecornu announce in June about the DGSI?",
+  "answer": "A <b>state-led</b> architecture: the AMIAD agency, EUR2 billion to 2030, and Arcadia, described as a sovereign equivalent to Project Maven. The DGSI is to move from Palantir to <b>ChapsVision</b>.",
+  "abstract": "AMIAD was established in May 2024 to coordinate AI experimentation. Arcadia was announced in April 2026 by the commander of France's 1st Army Corps and drawing on technology from French firms including Comand AI, ChapsVision, Mistral and Thales. The DGSI had renewed its Palantir contract in December 2025, due to run until 2028. Exam use: France as the sovereignty-first model; contrast it with the UK and Germany.",
+  "sources": [
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.2 [Course material]"
+  ]
+ },
+ {
+  "n": 270,
+  "question": "How, according to the IISS dossier, do Germany and the UK differ in their AI partnerships, and which AI project does it describe for the Bundeswehr (its flagship) and for the British Army?",
+  "answer": "Germany's partnerships are <b>centred on Europe</b>; the UK is <b>more open to US-origin agentic AI</b>. Projects: the Bundeswehr's <b>Uranos KI</b>; the British Army's <b>Project ASGARD</b>.",
+  "abstract": "Both are developing national capability and working with firms from other countries. In May 2026 Germany's BfV announced plans to use ChapsVision's ArgonOS rather than Palantir, while Airbus and Helsing teams compete for Uranos KI. In January 2026 the UK Ministry of Defence awarded four-year ASGARD contracts to 26 firms from the UK, Europe and the US. Exam use: shows that European states weigh sovereignty differently.",
+  "sources": [
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.2 [Course material]",
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.3 [Course material]"
+  ]
+ },
+ {
+  "n": 271,
+  "question": "What choice does the IISS dossier say European armed forces face over systems such as Palantir's, and what did Admiral Pierre Vandier of NATO say in May 2026?",
+  "answer": "Field <b>operationally ready, proven systems</b> or wait for European equivalents and accept a capability gap. Vandier said NATO had <b>no viable alternative</b> to Palantir's technology.",
+  "abstract": "Concerns include data sovereignty, Palantir's relationship with the Trump administration and a possible US-controlled 'kill switch'; Palantir answers that its solutions can run on-premises and air-gapped. Vandier added that Europe needs to do more and move faster. The UK's December 2025 Palantir deal was worth GBP240.6 million. Exam use: the dilemma between capability now and sovereignty later.",
+  "sources": [
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.3 [Course material]"
+  ]
+ },
+ {
+  "n": 272,
+  "question": "The IISS dossier says industry points to 'runtime assurance' as the answer to the trust problem of 'black box' agentic AI. What does it do, and what is 'scalable autonomy'?",
+  "answer": "Runtime assurance puts a <b>safety wrapper</b> around AI mission systems to enforce human-defined rules; scalable autonomy is the ability to <b>dial</b> between a deterministic, safety-assured mode and an adaptive agentic mode.",
+  "abstract": "Defence customers are wary of non-deterministic AI because they require reliable, predictable and explainable systems. The UK firm SAIF is cited as a leading provider; users can bound autonomy by spatial, temporal and functional constraints, such as weapon-engagement zones. The deterministic mode suits peacetime or low risk appetite; the adaptive mode, operational necessity outweighing risk. Exam use: how control is kept over autonomous systems.",
+  "sources": [
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.7 [Course material]"
+  ]
+ },
+ {
+  "n": 273,
+  "question": "What share of the global cloud-infrastructure market did AWS, Microsoft Azure and Google Cloud hold in Q3 2025 according to the IISS dossier, and what is the EURO-3C project?",
+  "answer": "About <b>63%</b>. EURO-3C, backed by the European Commission, aims to build a <b>federated</b> cloud of more than 87 organisations rather than one new European cloud.",
+  "abstract": "The dossier notes that the dependency on non-European suppliers of graphical-processing units and other hardware also persists. It says EURO-3C is in its early stages, is unlikely to have an impact in the near term and faces technical and commercial challenges, not least the US vendors' lead in computational capacity. Exam use: concrete evidence that Europe's AI capability depends on non-European infrastructure; links to Verdi's compute figure.",
+  "sources": [
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.7 [Course material]"
+  ]
+ },
+ {
+  "n": 274,
+  "question": "Between 2024 and 2025, how much did venture-capital investment in European defence and security start-ups rise, according to the IISS dossier, and what is the 'valley of death' that start-ups still face?",
+  "answer": "From <b>USD5.2bn to USD8.7bn</b>. The 'valley of death' is the gap between technical promise and adoption: procurement timelines do not match start-up funding cycles.",
+  "abstract": "Start-ups say they need demand signals from customers to sustain investment. They call for reform in how defence organisations do business with them, faster procurement and a greater appetite for risk in investing in emerging technologies. Exam use: evidence that private technology firms matter in defence but depend on state demand.",
+  "sources": [
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.7 [Course material]",
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.8 [Course material]"
+  ]
+ },
+ {
+  "n": 275,
+  "question": "The IISS dossier reports Russian jamming and spoofing of satellite-navigation signals. What does it conclude about satellite-based PNT near the European theatre, and what does it say is now a procurement priority?",
+  "answer": "Satellite-based PNT <b>'can no longer be assured'</b> in or near the European theatre; more <b>resilient alternatives</b>, centred on quantum sensing, are a procurement priority for all European armed forces.",
+  "abstract": "The interference has spread from Ukraine to the Baltic Sea, the eastern Mediterranean and NATO airspace. One report cited puts cases in Poland at 1,908 in October 2024 and 2,732 in January 2025; on 31 August 2025 the aircraft carrying Ursula von der Leyen suffered GPS interference approaching Plovdiv, in a suspected Russian incident. Exam use: shows an enabling technology, satellite navigation, being contested in the European theatre.",
+  "sources": [
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.8 [Course material]"
+  ]
+ },
+ {
+  "n": 276,
+  "question": "How does the IISS dossier define quantum sensing, and for which two applications does it say quantum sensing offers the most significant long-term improvement?",
+  "answer": "Using <b>atomic-scale quantum effects</b> to measure motion, gravity, time and magnetic fields precisely. Two applications: <b>PNT in GNSS-denied environments</b> and <b>underwater detection</b>.",
+  "abstract": "Underwater, quantum gravimetry can detect minute gravity variations caused by submerged objects, and quantum magnetometry detects magnetic anomalies caused by metallic hulls. The dossier says quantum-PNT is unlikely to replace GNSS over the next five to seven years but likely to supplement it increasingly on platforms such as submarines. Exam use: an example of an EDT moving from laboratory towards fielded military use, as the dossier frames it.",
+  "sources": [
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.8 [Course material]",
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.11 [Course material]",
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.12 [Course material]"
+  ]
+ },
+ {
+  "n": 277,
+  "question": "The IISS dossier says Europe's quantum-sensing supply chain depends on materials in 'three directions'. What are they?",
+  "answer": "Over <b>90% of high-purity processing</b> is outside NATO; few <b>choke-point assets</b> (dilution refrigerators, silicon-28) sit in European hands; <b>helium-3</b> is scarce whatever the geography.",
+  "abstract": "The 90% figure is attributed to the Alliance's Transatlantic Quantum Community (May 2025). Helium-3 is produced almost exclusively as a tritium-decay by-product of nuclear-weapons programmes and has no synthetic substitute. These choke points sit outside the bulk inputs covered by EU and national critical-materials lists, so they are less visible in the policy instruments that follow. Exam use: shows how dependencies hide in enabling inputs.",
+  "sources": [
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.11 [Course material]",
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.13 [Course material]"
+  ]
+ },
+ {
+  "n": 278,
+  "question": "According to the IISS dossier, how does Europe's position in quantum sensing compare with those of the US and China?",
+  "answer": "<b>US</b>: scale and concentrated single-customer demand (about 44% of global private quantum investment in 2024, against roughly 12% for the EU). <b>China</b>: state-directed coordination. <b>Europe</b>: strong but <b>fragmented</b>.",
+  "abstract": "The dossier calls Europe's scientific and component base competitive, in places world-leading, but lacking the concentrated procurement pull that turns laboratory strength into fielded systems. It says the gap in investment widened further in 2025, and that the Western technical lead in undersea sensing is narrowing. Exam use: compare with Verdi's picture of the EU's weakness in AI.",
+  "sources": [
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.12 [Course material]"
+  ]
+ },
+ {
+  "n": 279,
+  "question": "According to the IISS dossier, what is Europe's lag in humanoid and ambulatory defence robotics not due to, and what does it say holds it back?",
+  "answer": "Not to a lack of technical expertise, but to <b>limited demand signals</b> and a <b>civilian focus</b> of European robotics companies.",
+  "abstract": "The dossier notes that three of the 25 finalists in DARPA's Robotics Challenge were European teams, and says the focus on civilian work is for commercial and ideological reasons. By contrast, uninhabited ground vehicles (UGVs) are already in large-scale operational use in Ukraine. Exam use: shows that technology gaps can come from demand rather than science.",
+  "sources": [
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.13 [Course material]",
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.14 [Course material]",
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.15 [Course material]"
+  ]
+ },
+ {
+  "n": 280,
+  "question": "According to the conclusion of the IISS dossier, what is the strategic risk for Europe, and where does it say Europe's own leverage lies?",
+  "answer": "The risk is not exclusion but <b>entering a future conflict dependent on others for critical enablers</b>; its leverage lies in <b>unique global supply positions</b>, and consolidating demand signals may help.",
+  "abstract": "The dossier says the constraints lie in enabling conditions: compute and cloud for AI; cryogenics and purified materials for quantum; a defence-demand signal for robotics. It names unique supply positions in quantum gravimetry, NV-diamond synthesis, dilution refrigerators and isotope enrichment. Exam use: ties to Verdi's argument that indispensability is a source of leverage.",
+  "sources": [
+   "IISS, <i>The Defence of Europe in a New Era</i>, ch. 5 (16 Sep 2026), PDF p.15 [Course material]"
+  ]
+ }
+]
