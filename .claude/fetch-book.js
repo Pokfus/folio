@@ -16416,7 +16416,7 @@ const BOOKS = {
         "age. That is what makes it strange and familiar at once: a reader four thousand years " +
         "later recognises the advice about not interrupting people and finds the reasoning behind " +
         "it completely foreign.",
-      "The dating is genuinely disputed and the banner above says so in five words. The poem " +
+      "The dating is genuinely disputed. The poem " +
         "presents itself as the work of <b>Ptahhotep</b>, vizier to King Isesi of the Fifth Dynasty, " +
         "which would put it around 2400 BCE; the four surviving copies are all several centuries " +
         "younger, the fullest of them the Papyrus Prisse in Paris, and the language they preserve is " +
