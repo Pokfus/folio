@@ -156,6 +156,7 @@ argument before writing for that collection — getting it wrong makes a claim w
 | `politics-east-asia-card-plan.md` | Politics: East Asia (`pea`) — a COURSE, planned a lecture at a time | `pea-` |
 | `eu-external-power-card-plan.md` | The EU as an External Power (`eep`) — a COURSE, 300 cards across six lectures and eight readings, declared up front | `eep-` |
 | `gateway-to-global-affairs-card-plan.md` | Gateway to Global Affairs (`gga`) — a COURSE (Leiden): 300 cards planned in full over 7 lectures and 14 set readings, with a locator on every line; wired Oct 2026 | `gga-` |
+| `power-instruments-deck-plan.md` | Power Instruments — a PERSONAL deck (not a Folio collection, never on the Collections page) for a Leiden course: 300 cards planned over the syllabus and five lectures, a locator on every line; delivered as a `.folio-deck.json` file, not wired into the tree | `pi-` |
 
 `china-card-findings.md` is China's per-card research log; the other thirty-three keep theirs in their own plan
 or in the citation plans. `node .claude/test-card-plans.js` checks every plan against `data.js`.
