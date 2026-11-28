@@ -28,9 +28,9 @@
  },
  {
   "n": 184,
-  "question": "On slides 23–24 the lecture discusses Article 4 consultations by Poland and Estonia. Which responses does slide 24 list at NATO, EU and national level, and what does the lecturer ask about their nature?",
+  "question": "In the speaker notes to slide 24 (following the slide 23 note on Article 4 consultations by Poland and Estonia), which responses are jotted down at NATO, EU and national level, and what does the lecturer ask about their nature?",
   "answer": "NATO: <b>Art 4</b>, Art 5?, <b>Eastern Sentry</b> air defences; EU: <b>drone wall</b>; national: <b>shooting down</b> the plane. The lecturer asks whether these are mainly hard-power, conventional responses.",
-  "abstract": "The slides name the responses only: they give no dates, countries’ details or drone facts for the incidents themselves. The notes ask what kind of power is being discussed (“Mainly hard power, right?”), whether hybrid responses should be discussed too, and why so little is heard about them. Slide 23 flags the escalation risk of shooting down a jet. Exam use: argue that visible responses to hybrid pressure tend to be hard-power ones, and link to the deterrence-versus-escalation dilemma (slide 20).",
+  "abstract": "Slide 24’s face carries only the headings NATO, EU and National level; the responses are the lecturer’s jottings in its speaker notes. The slide 23 notes name Article 4 consultations by Poland and Estonia and flag the escalation risk of shooting down a jet, but neither slide gives dates or facts about the drones. The notes ask “Mainly hard power, right?”, whether hybrid responses should be discussed too, and why so little is heard about them. Exam use: argue that visible responses to hybrid pressure tend to be hard-power ones; link to the deterrence-versus-escalation dilemma (slide 20).",
   "sources": [
    "Hybrid-warfare lecture (18 Nov), slide 23–24 [notes] [Course material]"
   ]
@@ -47,7 +47,7 @@
  {
   "n": 186,
   "question": "In Lasoen’s Clingendael brief, what is the EU Hybrid Toolbox, and how many tools and measures had been identified for it so far?",
-  "answer": "A framework gathering <b>all civilian and military instruments</b> to counter hybrid campaigns, available to member states that invoke EU help; <b>more than 200</b> tools and measures identified.",
+  "answer": "A toolbox that <b>intends to gather all civilian and military instruments</b> that can counter hybrid campaigns, to be put at member states’ disposal if they choose to invoke EU assistance; <b>more than 200</b> tools and measures had so far been identified.",
   "abstract": "Lasoen presents it as following from the EU Strategic Compass: it indexes all available countermeasures and facilitates new ones, and the EU supports a member state’s response if that state so desires. Operationalisation was intended by the end of 2022 but the brief says this no longer looked attainable. The Cyber Diplomacy Toolbox and the IPCR crisis mechanism stay autonomous from it. Exam use: the EU’s institutional answer to hybrid threats, to set beside NATO’s Article 5 route and national measures.",
   "sources": [
    "Lasoen, <i>Realising the EU Hybrid Toolbox</i> (Clingendael, 2022), PDF p.1, 3 [Course material]"
@@ -91,9 +91,9 @@
  },
  {
   "n": 191,
-  "question": "Lasoen says the EU treaties give no concrete legal basis for countering hybrid threats. Which two treaty articles does Lasoen name as options to consider?",
+  "question": "Lasoen says the EU treaties give no concrete legal basis for countering hybrid threats, but that “two articles come to mind”. Which two?",
   "answer": "<b>TEU Article 42.7</b> (the mutual assistance clause) and <b>TFEU Article 222</b> (the solidarity clause).",
-  "abstract": "Lasoen says both are options provided their conditions are met, but aside from arguably the solidarity clause their actual application remains vague, and without an implementing framework it is unclear how they could be used on their own. Under Article 42.7 a member state may call on the EU for aid, but the text points to other member states, and the leading role lies with them. Exam use: contrast the EU’s vague treaty basis with NATO’s explicit Article 5 pledge.",
+  "abstract": "Lasoen says both are options provided their conditions are met, but aside from arguably the solidarity clause their application remains vague, and without an implementing framework it is unclear how they could be used. Lasoen also mentions Article 329.2 TFEU (closer cooperation within the CSDP, if authorised by the Council) as another option. Under Article 42.7 a member state may call on the EU for aid, but the text points to other member states, and the leading role lies with them. Exam use: contrast the EU’s vague treaty basis with NATO’s explicit Article 5 pledge.",
   "sources": [
    "Lasoen, <i>Realising the EU Hybrid Toolbox</i> (Clingendael, 2022), PDF p.6–7 [Course material]"
   ]
@@ -122,7 +122,7 @@
   "answer": "Aim: to <b>erode Western support</b> and Ukrainian morale. Results so far are <b>partial</b> (delays in military deliveries) but have not stopped Ukraine’s ability to fight back.",
   "abstract": "The report says Russia is “playing the long game” to outlast allied unity and that decreasing Western material support is the clear goal of Putin’s information war. It leaves open whether Russian propaganda has played a decisive role in the wobbling of Western support. It adds that Ukraine devotes significant resources to countering Russian information operations. Exam use: evidence that information operations target will and support rather than territory, while their effect is hard to establish.",
   "sources": [
-   "DFRLab, <i>Undermining Ukraine</i> (2024), PDF p.1, 4 [Course material]"
+   "DFRLab, <i>Undermining Ukraine</i> (2024), PDF p.1, 2, 4 [Course material]"
   ]
  },
  {
@@ -147,7 +147,7 @@
   "n": 197,
   "question": "According to DFRLab, what did a 2023 campaign of more than fifty fake websites impersonating reputable European media outlets promote?",
   "answer": "The narrative that EU member states would face <b>hardship during the winter without Russian gas</b>.",
-  "abstract": "DFRLab calls it an extensive online influence campaign meant to undermine European support for Ukraine. In Moldova, it says, Russia engaged in energy blackmail and warmongering, amplifying the false narrative that Moldova, Ukraine or NATO was planning a military intervention in the Russian-backed breakaway region of Transnistria. Another recurring European claim was that Ukraine sold Western weapons on the black market. Exam use: a concrete case of impersonation and energy-themed disinformation as hybrid tools.",
+  "abstract": "DFRLab calls it an extensive online information influence campaign. In Moldova, it says, Russia engaged in energy blackmail and warmongering, amplifying the false narrative that Moldova, Ukraine or NATO was planning a military intervention in the Russian-backed breakaway region of Transnistria. Another recurring European claim, which DFRLab says was meant to undermine European support for Ukraine, was that Ukraine sold Western weapons on the black market. Exam use: a concrete case of impersonation and energy-themed disinformation as hybrid tools.",
   "sources": [
    "DFRLab, <i>Undermining Ukraine</i> (2024), PDF p.3 [Course material]"
   ]
