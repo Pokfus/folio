@@ -3078,7 +3078,9 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     `langDecksStale` / `langDeckUpdate` in app.js; Sep 2026). `langDeckDownload` returns early for a
     deck already in `UDECKS` and nothing compared the copy on the device against the shipped one, so
     **every content repair ever made to a language deck reached only readers who had not yet downloaded
-    it.** The catalogue row carries a CONTENT REVISION — a hash over the deck's cards and glossary,
+    it.** The catalogue row carries a CONTENT REVISION — a hash over the deck's cards and glossary (and,
+    since 2026-11-28, its note types' templates and CSS, so a layout-only release is offered too; the
+    popup then says "Card layout updated"),
     canonically keyed, so a re-serialisation that moves whitespace or key order cannot move it — a
     mounted deck records the one it was built from, and the two disagreeing puts an Update button on the
     deck's row in the daily study. **A deck downloaded before this carries no revision at all and counts

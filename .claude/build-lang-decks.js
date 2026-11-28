@@ -32,7 +32,8 @@
   on a bug report that a card repaired weeks earlier still read the old pinyin).  A deck file is fetched
   once and written to IndexedDB, and `langDeckDownload` returns early for a deck already mounted — so
   before this every content repair reached only readers who had not yet downloaded the deck.  `rev` is
-  the first 12 hex of a SHA-256 over the deck's CARDS and GLOSSARY, canonically keyed, and deliberately
+  the first 12 hex of a SHA-256 over the deck's CARDS, GLOSSARY and NOTE TYPES (the types since 2026-11-28,
+  so a change of layout alone is offered too), canonically keyed, and deliberately
   NOT over the file's bytes: `exportedAt`, key order and whitespace all move without a word changing,
   and a row that says "update available" when nothing has changed is one a reader learns to ignore.
   The site compares it against the copy it holds; see `langDeckStale` in app.js.
@@ -43,6 +44,7 @@
 */
 "use strict";
 const fs = require("fs");
+const formsTable = require("./decks/forms-table-fix.js");
 const path = require("path");
 const crypto = require("crypto");
 const ROOT = path.join(__dirname, "..");
@@ -241,12 +243,24 @@ for (const f of files) {
   const bytes = fs.statSync(path.join(DIR, f)).size;
   const d = JSON.parse(fs.readFileSync(path.join(DIR, f), "utf8"));
   // the content revision — see the header. Keys are sorted at every level so that a re-serialisation
-  // that moves them cannot move the hash, and nothing outside `cards` and `gloss` is in it.
+  // that moves them cannot move the hash. The note types (templates and CSS) are in it since
+  // 2026-11-28: a layout-only change (the forms table) reached nobody who already held the deck.
   const canon = (v) => Array.isArray(v) ? v.map(canon)
     : (v && typeof v === "object") ? Object.keys(v).sort().reduce((o, k) => (o[k] = canon(v[k]), o), {}) : v;
   const rev = crypto.createHash("sha256")
-    .update(JSON.stringify(canon({ cards: d.cards || [], gloss: d.gloss || {} }))).digest("hex").slice(0, 12);
+    .update(JSON.stringify(canon({ cards: d.cards || [], gloss: d.gloss || {}, types: (d.meta || {}).types || {} })))
+    .digest("hex").slice(0, 12);
   const m = d.meta || {};
+  /* A WORD'S FORMS ARE A TABLE (2026-11-28, on request). A generator re-run writes its own card CSS,
+     which lays the Forms row out as a wrapping line; refuse the deck until forms-table-fix.js has
+     appended the table block again. */
+  for (const t of Object.values(m.types || {})) {
+    const css = (t && t.css) || "";
+    if ((/\.uc-forms\b/.test(css) || /\.uc-cjl\b/.test(css)) && css.indexOf(formsTable.BEGIN) < 0) {
+      console.error("! " + f + " shows a word's forms without the table layout — run node .claude/decks/forms-table-fix.js");
+      process.exit(1);
+    }
+  }
   if (!m.id || !m.title) { console.error("! " + f + " has no meta.id or meta.title"); process.exit(1); }
   const notes = (d.cards || []).length;
   /* CARDS, NOT NOTES. A deck asks a word both ways from ONE note by giving its type two templates, so a

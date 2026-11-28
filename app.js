@@ -8689,7 +8689,7 @@
     return JSON.stringify(v === undefined ? null : v);
   }
   function langDeckChanges(cur, norm) {
-    const out = { added: 0, revised: 0, retired: 0, unread: 0, termsAdded: 0, termsRevised: 0, termsRemoved: 0, renamed: "" };
+    const out = { added: 0, revised: 0, retired: 0, unread: 0, termsAdded: 0, termsRevised: 0, termsRemoved: 0, renamed: "", layout: false };
     const had = new Set(cur.cardIds || []), fresh = new Set();
     const full = {};
     (norm.cards || []).forEach((c) => { full[c.id] = c; });
@@ -8709,6 +8709,8 @@
     });
     Object.keys(g0).forEach((k) => { if (!(k in g1)) out.termsRemoved++; });
     if (norm.meta && norm.meta.title && norm.meta.title !== cur.title) out.renamed = cur.title || "";
+    // the note types' templates and CSS — a layout-only release (the forms table, 2026-11-28) is a change too
+    if (norm.meta && langCanon(norm.meta.types || {}) !== langCanon(cur.types || {})) out.layout = true;
     return out;
   }
   /* The popup itself: one short line per kind of change, per deck, and the promise that matters most to
@@ -8720,6 +8722,7 @@
       const c = r.changes || {};
       const items =
         (c.renamed ? "<li>Renamed from \u201c" + esc(c.renamed) + "\u201d</li>" : "") +
+        (c.layout ? "<li>Card layout updated</li>" : "") +
         line(c.added, "new card", "new cards") +
         line(c.revised, "card corrected", "cards corrected") +
         line(c.retired, "card dropped from the list (kept here, with its progress)", "cards dropped from the list (kept here, with their progress)") +
