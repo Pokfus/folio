@@ -298,6 +298,20 @@ book added later will meet the same traps.
   (Thorndike d. 1949). Colour `#724560` (13.2: the Classic of Poetry and Plato nearest; James 66.3, Freud 36.7, Darwin
   41.9 — the sweep's joint-best violet stood 18.9 from James). `glossOff`: 8 keys (two box names, KKK and Delta; Stanley
   Hall; a stock John Smith; titles) — see the comment on the app.js entry. Excerpt: the cat in the box, chapter II.
+  `franklin-autobiography` (~370 KB, **19 chapters** — Pine's division and titles; Franklin's manuscript has none —
+  **117 notes**, Pine's, renumbered per chapter; no original). **From Project Gutenberg** (ebook 20203, Frank Woodworth
+  Pine's edition, Henry Holt, 1916, which prints Bigelow's text); Wikisource's copy is `{{no source}}`, cut into sixty
+  arbitrary sections (Nov 2026). Read from the pglaf mirror while gutenberg.org was down (the URL `urls` names). Read by
+  `pgchapters` after `prep: "franklin"` (`docs/library-importer.md`): drop caps restored from their pictures' alt
+  text, 30 figures and facsimiles left out with their captions, verse and the parents' epitaph as quotations, the
+  virtues as head lines, the scheme of the day rebuilt as one table, two slips in the camp-stores list put back
+  (checked against ebook 148). Pine leaves out the Abel James and Vaughan letters (his note says so); his
+  Introduction, the appendix and the bibliography are not imported (the front matter says so). One emendation
+  ("conversation.Examination"). Licence: Franklin's text everywhere; Pine's notes public domain in the US (1916) —
+  the rights box claims no more. Colour `#00305D` (13.3 from Pausanias; 25.7 or more from Paine, Jefferson,
+  Washington, Douglass, Rousseau and Voltaire). `glossOff`: 26 keys (namesakes — Mr. Canton, Mr. Onion, Lord
+  Baltimore, William Bradford the printer; Virginia's Alexandria and Pennsylvania's York; titles; pre-1801 states) —
+  see the comment on the app.js entry.
   `freud-interpretation-of-dreams` (~1.2 MB, **8 chapters**, `chapterWord: "Chapter"` — Freud's seven and his Literary
   Index — **182 notes**, Freud's and Brill's; **no original**: de.wikisource has no Die Traumdeutung, and Brill
   translated the third edition, 1911). A. A. Brill's first English translation, Macmillan, New York, 1913, validated on

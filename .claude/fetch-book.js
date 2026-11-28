@@ -23888,6 +23888,95 @@ const BOOKS = {
     minChars: 1500,
   },
 
+  "franklin-autobiography": {
+    title: "The Autobiography of Benjamin Franklin",
+    author: "Benjamin Franklin",
+    /* NO `translator`: written in English. */
+    edition: "Autobiography of Benjamin Franklin, ed. Frank Woodworth Pine, Henry Holt and Company, New York, 1916",
+    /* Franklin wrote it in four sittings: Twyford, 1771; Passy, 1784; Philadelphia, 1788; and the last pages
+       before his death in April 1790. `year` is the earliest year `written` states. */
+    written: "1771–1790",
+    year: 1771,
+    /* ---------- THE LICENCE ----------
+       Franklin died in 1790, so his text is out of copyright everywhere. Pine's edition, with its notes, was
+       published in New York in 1916 (the title page: "New York / Henry Holt and Company / 1916"), before 1931, so
+       it is public domain in the United States; the rights box claims no more for the notes than that. THE
+       SOURCE IS PROJECT GUTENBERG (ebook 20203, a Distributed Proofreaders transcription of the 1916 printing):
+       Wikisource's copy carries {{no source}} and is cut into sixty arbitrary "Sections" (looked at, Nov 2026).
+       gutenberg.org was down for maintenance when it was imported (Nov 2026), so `urls` names its pglaf mirror,
+       the same file. */
+    rights:
+      "Public domain. Benjamin Franklin wrote the Autobiography between 1771 and 1790 and died in 1790, so his " +
+      "text is out of copyright everywhere; Frank Woodworth Pine's notes are public domain in the United States, " +
+      "where Henry Holt published this edition in 1916. The text is Project Gutenberg's transcription of it.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/20203",
+    urls: ["https://gutenberg.pglaf.org/2/0/2/0/20203/20203-h/20203-h.htm"],
+    layout: "pgchapters",
+    /* the file's own heads, notes, pictures and tables are reshaped into James's form first — see `franklinPrep` */
+    prep: "franklin",
+    chapterHead: /<h5 id="CHAPTER_([IVX]+)">/,
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the history of the manuscript and of the edition is Pine's own Introduction
+       ("The Story of the Autobiography"), which is not reproduced. */
+    about: [
+      "<b>The Autobiography of Benjamin Franklin</b> opens as a letter to his son — <i>Dear Son: I have ever had " +
+        "pleasure in obtaining any little anecdotes of my ancestors</i> — written in 1771 at Twyford, the country " +
+        "seat of the Bishop of St. Asaph. Franklin says he would gladly live his life again, <i>only asking the " +
+        "advantages authors have in a second edition to correct some faults of the first</i>, and tells it from " +
+        "his boyhood in Boston and his apprenticeship to his brother James, a printer, through his flight to " +
+        "Philadelphia, where he landed at the Market-street wharf with a Dutch dollar in his pocket and walked " +
+        "through the town eating one of <i>three great puffy rolls</i>, to work as a journeyman printer in " +
+        "London, his own printing house and newspaper, and the club of tradesmen he called the Junto.",
+      "The Revolution interrupted it. He took it up again at Passy, near Paris, in 1784, and at home in " +
+        "Philadelphia from August 1788. The second part holds its best-known pages, <i>the bold and arduous " +
+        "project of arriving at moral perfection</i>: thirteen virtues, each with a precept, from Temperance to " +
+        "Humility (<i>Imitate Jesus and Socrates</i>), and a little book ruled with red ink in which he marked " +
+        "his faults day by day, to find himself <i>so much fuller of faults than I had imagined</i>. The rest is " +
+        "public life: the subscription library, <i>the mother of all the North American subscription " +
+        "libraries</i>; Poor Richard's Almanac; the Union Fire Company; the defence of Pennsylvania; the plan " +
+        "of union drawn up at Albany; the waggons he found for General Braddock in 1755; the electrical " +
+        "experiments for which the Royal Society gave him the gold medal of Sir Godfrey Copley; and his voyage " +
+        "to London in 1757 as the Assembly's agent, where the manuscript stops, unfinished.",
+      "The text is Frank Woodworth Pine's edition (Henry Holt, New York, 1916), which reprints John Bigelow's: " +
+        "Bigelow bought Franklin's manuscript in 1867 and published it the next year, correcting the " +
+        "changes Franklin's grandson had made in the version readers had known until then. The nineteen " +
+        "chapters and their titles are Pine's — Franklin's manuscript runs on without them — and so are the " +
+        "notes, a few of which he took from Bigelow. Pine leaves out the two letters, from Abel James and " +
+        "Benjamin Vaughan, which Franklin copied in between the first and second parts (his note in chapter " +
+        "VIII says so). Also left out: Pine's Introduction, the illustrations by E. Boyd Smith and the " +
+        "facsimiles, and the appendix (the kite letter, The Way to Wealth, The Whistle and a letter to Samuel " +
+        "Mather) and bibliography.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 19 }, (_, i) => i + 1),
+    /* Pine's chapter titles, transcribed (his contents and his heads agree); the numerals are his. Franklin's
+       own manuscript has no chapters — Pine divided it. */
+    titleOf: (n) => [null,
+      "I. Ancestry and Early Youth in Boston",
+      "II. Beginning Life as a Printer",
+      "III. Arrival in Philadelphia",
+      "IV. First Visit to Boston",
+      "V. Early Friends in Philadelphia",
+      "VI. First Visit to London",
+      "VII. Beginning Business in Philadelphia",
+      "VIII. Business Success and First Public Service",
+      "IX. Plan for Attaining Moral Perfection",
+      "X. Poor Richard's Almanac and Other Activities",
+      "XI. Interest in Public Affairs",
+      "XII. Defense of the Province",
+      "XIII. Public Services and Duties",
+      "XIV. Albany Plan of Union",
+      "XV. Quarrels with the Proprietary Governors",
+      "XVI. Braddock's Expedition",
+      "XVII. Franklin's Defense of the Frontier",
+      "XVIII. Scientific Experiments",
+      "XIX. Agent of Pennsylvania in London",
+    ][n],
+    minChars: 3000,
+  },
+
   "darwin-expression-of-emotions": {
     title: "The Expression of the Emotions in Man and Animals",
     author: "Charles Darwin",
@@ -38339,6 +38428,136 @@ function thorndikePrep(h, warn) {
   return h;
 }
 
+/* `prep: "franklin"` — Nov 2026, adding Franklin's Autobiography (Gutenberg ebook 20203, Frank Woodworth Pine's
+   edition, Henry Holt, 1916). An old Gutenberg file (2006, ASCII with named entities, attributes wrapped across
+   lines), put into the shape `extractPgChapters` reads before it runs, so the reader is unchanged. Every count
+   is checked and THROWS on a mismatch, so a change upstream cannot quietly move a note or drop a passage:
+   · the tags' wrapped attributes are collapsed (`id= "x"`), the typographic entities written as characters;
+   · the rule between divisions is `<hr style="width: 65%;" />`, made the reader's `<hr class="chap">`;
+   · a chapter head is two `<h4>`s, the numeral (anchored `name="IV"`) and Pine's title: the numeral becomes
+     the `<h5 id="CHAPTER_IV">` `chapterHead` finds, the title stays the `<h4>` the reader drops (the tab names
+     it). Chapter XIII's title is two centred bold lines instead ("PUBLIC SERVICES AND DUTIES", "(1749-1753)"),
+     made the same `<h4>`;
+   · THE DROP CAPS ARE PICTURES: each chapter opens on `<img alt="block-D">` and "EAR SON", so the letter is
+     read off the picture's alt text and put back — dropped with the other pictures it would open the book
+     on "EAR SON";
+   · the notes are James's shape but for their anchors (`Footnote_3`, self-closing `<a … />`), rewritten as
+     `Footnote_3_3`; the markers likewise. 119 of each, every note cited once;
+   · THE PICTURES: E. Boyd Smith's drawings and the facsimiles (the Courant, the Gazette, two almanac pages)
+     go, with their captions — a facsimile is a picture set in a TABLE, which is made a figure first. A
+     caption is a `center_caption` standing directly after its figure, or, for the almanac, directly before
+     it; the one `center_caption` that is not a caption, the heading of Franklin's address "To the
+     inhabitants of the Counties of Lancaster, York, and Cumberland", is kept as a head line;
+   · VERSE (`<div class="poem">`, a `<div>` per line) becomes a quotation with its lines kept, in the text
+     and in the notes; the parents' epitaph (one `center` line and 23 `center_small2` lines) likewise; the
+     virtues' names (`<p class="three">`), the heading "Advertisement." and "Form of the pages." become head
+     lines; a quotation set as `<p class="one">` (Cicero, Proverbs, the prayer) a quotation block;
+   · THE TWO TABLES OF CHAPTER IX are rebuilt: the chart of the virtues kept as it is; the scheme of the day,
+     which the transcriber set as six tables with pictures of braces between the columns, made ONE table of
+     three columns (the part of the day and its question, the hours, the business);
+   · THE STORES SENT TO BRADDOCK'S OFFICERS (chapter XVI) are a two-column list in which the transcriber split
+     "1 quart best white wine vinegar." across two rows of the left column, leaving "1 quart best white wine"
+     as an item of its own above it (Gutenberg's Harvard Classics text, ebook 148, wraps the same item over
+     two lines: one item), and wrote ½ as "1-2" (as ebook 148 does); both put back, so the list has its
+     eighteen items. */
+function franklinPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("franklin: expected " + n + " " + what + ", found " + k); };
+  h = h.replace(/<[^>]+>/g, (t) => t.replace(/\s+/g, " ").replace(/ ?= ?"/g, '="'));
+  const ENT = { mdash: "—", AElig: "Æ", aelig: "æ", OElig: "Œ", pound: "£", deg: "°",
+    acute: "´", eacute: "é", egrave: "è" };
+  h = h.replace(/&([A-Za-z]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("franklin: an entity the prep does not know: " + w);
+    return w;
+  });
+  /* the rules and the chapter heads */
+  want("division rules", 35, /<hr style="width: 65%;" ?\/>/g);
+  h = h.replace(/<hr style="width: 65%;" ?\/>/g, '<hr class="chap">');
+  h = h.replace(/<h4><a name="([IVX]+)" id="\1" ?\/>\1<\/h4>/g, (w, r) => '<h5 id="CHAPTER_' + r + '">' + r + "</h5>");
+  want("chapter heads", 19, /<h5 id="CHAPTER_[IVX]+">/g);
+  want("chapter XIII's title lines", 1, /<div class="center_medium1"><b>PUBLIC SERVICES AND DUTIES<\/b><\/div>\s*<div class="center_medium1"><b>\(1749-1753\)<\/b><\/div>/g);
+  h = h.replace(/<div class="center_medium1"><b>PUBLIC SERVICES AND DUTIES<\/b><\/div>\s*<div class="center_medium1"><b>\(1749-1753\)<\/b><\/div>/,
+    "<h4>PUBLIC SERVICES AND DUTIES</h4>");
+  /* the drop caps */
+  want("drop caps", 20, /<img src="images\/block-[a-z]\.jpg" class="floatLeft" alt="block-[A-Za-z]" ?\/>/g);
+  h = h.replace(/<img src="images\/block-[a-z]\.jpg" class="floatLeft" alt="block-([A-Za-z])" ?\/>\s*/g, (w, l) => l.toUpperCase());
+  /* the notes and their markers */
+  want("notes", 119, /<a name="Footnote_(\d+)" id="Footnote_\1" ?\/><a href="#FNanchor_\1"><span class="label">\[\1\]<\/span><\/a>/g);
+  h = h.replace(/<a name="Footnote_(\d+)" id="Footnote_\1" ?\/><a href="#FNanchor_\1"><span class="label">\[\1\]<\/span><\/a>/g,
+    (w, k) => '<a id="Footnote_' + k + "_" + k + '"></a><a href="#FNanchor_' + k + "_" + k + '"><span class="label">[' + k + "]</span></a>");
+  want("note markers", 119, /<a name="FNanchor_(\d+)" id="FNanchor_\1" ?\/>\s*<a href="#Footnote_\1" class="fnanchor">\[\1\]<\/a>/g);
+  h = h.replace(/<a name="FNanchor_(\d+)" id="FNanchor_\1" ?\/>\s*<a href="#Footnote_\1" class="fnanchor">\[\1\]<\/a>/g,
+    (w, k) => '<a href="#Footnote_' + k + "_" + k + '" class="fnanchor">[' + k + "]</a>");
+  /* the scheme of the day: six tables, one row each, made one */
+  const sched = /(?:<table class="inline" summary="schedule">[\s\S]*?<\/table>\s*){6}/.exec(h);
+  if (!sched) throw new Error("franklin: the six tables of the scheme of the day are not together");
+  want("schedule tables", 6, /<table class="inline" summary="schedule">/g);
+  const cellText = (x) => x.replace(/<img[^>]*>/g, "").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+  const rows = [...sched[0].matchAll(/<table class="inline" summary="schedule">([\s\S]*?)<\/table>/g)].map((m) => {
+    const t = m[1];
+    const p1 = /<td class="cell_para1"[^>]*>([\s\S]*?)<\/td>/.exec(t)[1];
+    const label = cellText((/<div class="smcapi">([\s\S]*?)<\/div>/.exec(p1) || ["", ""])[1]);
+    const q = cellText(p1.replace(/<div class="smcapi">[\s\S]*?<\/div>/, "").replace(/<br ?\/?>/g, ""));
+    const hours = [...t.matchAll(/<td class="cell_para3">([\s\S]*?)<\/td>/g)].map((x) => cellText(x[1])).filter(Boolean);
+    const task = cellText(/<td class="cell_para4"[^>]*>([\s\S]*?)<\/td>/.exec(t)[1]);
+    return "<tr><td>" + [label, q].filter(Boolean).join("<br>") + "</td><td>" + hours.join("<br>") + "</td><td>" + task + "</td></tr>";
+  });
+  /* the two rows of work (8–11, 2–5) name no part of the day: their first cell is the only empty one */
+  if (rows.join("").split("<td></td>").length - 1 !== 2) throw new Error("franklin: the scheme of the day does not have its two unnamed rows");
+  h = h.replace(sched[0], '<div class="center"><table>' + rows.join("") + "</table></div>\n");
+  /* the chart of the virtues */
+  want("virtue charts", 1, /<table width="80%" summary="Morality"[^>]*>/g);
+  h = h.replace(/<table width="80%" summary="Morality"[^>]*>[\s\S]*?<\/table>/, (t) => '<div class="center">' + t + "</div>");
+  /* the stores for the officers */
+  want("store lists", 1, /<table width="100%" summary="Food_stuff"[^>]*>/g);
+  h = h.replace(/<table width="100%" summary="Food_stuff"[^>]*>[\s\S]*?<\/table>/, (t) => {
+    const n0 = (t.match(/<tr>/g) || []).length;
+    t = t.replace(/<tr>\s*<td class="cell_si">1 quart best white wine<\/td>\s*<td class="cell_si">6 lbs\. raisins\.<\/td>\s*<\/tr>\s*<tr>\s*<td class="cell_si">1 quart best white wine vinegar\.<\/td>\s*<\/tr>/,
+      '<tr><td class="cell_si">1 quart best white wine vinegar.</td><td class="cell_si">6 lbs. raisins.</td></tr>');
+    t = t.replace(/<tr>\s*<td>&nbsp;<\/td>\s*<\/tr>/, "");
+    const halves = (t.match(/>1-2 /g) || []).length;
+    t = t.replace(/>1-2 /g, ">½ ");
+    if ((t.match(/<tr>/g) || []).length !== n0 - 2 || halves !== 3) throw new Error("franklin: the store list did not reshape (" + halves + " halves)");
+    if ((t.match(/<td class="cell_si">/g) || []).length !== 18) throw new Error("franklin: the store list does not hold eighteen items");
+    return '<div class="center">' + t + "</div>";
+  });
+  /* the facsimiles: a picture in a table becomes a figure; then the captions go with their figures */
+  let figTables = 0;
+  h = h.replace(/(?:<div class="center">\s*)?<table\b[^>]*>(?:(?!<\/table>)[\s\S])*?<img\b[\s\S]*?<\/table>(?:\s*<\/div>)?/g, (t) => {
+    if (/<div class="center">\s*<table\b/.test(t) !== /<\/table>\s*<\/div>$/.test(t)) throw new Error("franklin: a facsimile's centred wrapper is half-matched");
+    figTables++;
+    return '<div class="figcenter"></div>';
+  });
+  if (figTables !== 3) throw new Error("franklin: expected 3 facsimile tables, found " + figTables);
+  let caps = 0;
+  h = h.replace(/(<div class="fig(?:center|left|right)">[\s\S]*?<\/div>)\s*<div class="center_caption">[\s\S]*?<\/div>/g, (w, f) => { caps++; return f; });
+  h = h.replace(/<div class="center_caption">(?:(?!<\/div>)[\s\S])*?<\/div>\s*(<div class="figcenter"><\/div>)/g, (w, f) => { caps++; return f; });
+  want("captions left (the address's heading: every other follows or precedes its figure)", 1, /<div class="center_caption">/g);
+  h = h.replace(/<div class="center_caption">(<i>"To the inhabitants of the Counties[\s\S]*?)<\/div>/, (w, t) => { caps -= 1000; return "<h6>" + t + "</h6>"; });
+  if (caps > 0) throw new Error("franklin: the address's heading was not found among the captions");
+  /* verse, the epitaph, quotations and head lines */
+  const verse = (blk) => {
+    const lines = [...blk.matchAll(/<div class="i\d[a-z]?">([\s\S]*?)<\/div>/g)].map((m) => m[1].replace(/\s+/g, " ").trim());
+    if (!lines.length) throw new Error("franklin: a verse block with no lines: " + blk.slice(0, 80));
+    return "<blockquote><p>" + lines.join("<br>") + "</p></blockquote>";
+  };
+  want("verse blocks", 13, /<div class="poem2?">/g);
+  h = pgTakeDivs(h, "poem2?", verse);
+  want("epitaph lines", 23, /<div class="center_small2">/g);
+  h = h.replace(/<div class="center"><span class="smcap2">Josiah\s+Franklin<\/span>,<\/div>((?:\s*<div class="center_small2">[\s\S]*?<\/div>){23})/, (w, rest) =>
+    "<blockquote><p>" + ["Josiah Franklin,"].concat([...rest.matchAll(/<div class="center_small2">([\s\S]*?)<\/div>/g)]
+      .map((m) => m[1].replace(/\s+/g, " ").trim())).join("<br>") + "</p></blockquote>");
+  want("epitaph lines left over", 0, /<div class="center_small2">/g);
+  want("virtues' names", 13, /<p class="three"><span class="smcap">\d+\. [A-Z][a-z]+\.?<\/span>(?:<br ?\/?>\s*)?<\/p>/g);
+  h = h.replace(/<p class="three"><span class="smcap">(\d+\. [A-Z][a-z]+\.?)<\/span>(?:<br ?\/?>\s*)?<\/p>/g, "<h6>$1</h6>");
+  want("small centred heads", 2, /<div class="center">(?:<i>Form of the pages\.<\/i>|"<span class="smcap">Advertisement<\/span>\.)<\/div>/g);
+  h = h.replace(/<div class="center">(<i>Form of the pages\.<\/i>|"<span class="smcap">Advertisement<\/span>\.)<\/div>/g, "<h6>$1</h6>");
+  want("quotations set apart", 3, /<p class="one">/g);
+  h = h.replace(/<p class="one">([\s\S]*?)<\/p>/g, "<blockquote><p>$1</p></blockquote>");
+  return h;
+}
+
 /* ============================================================
    A GUTENBERG HTML EDITION WITH ITS NOTES COLLECTED AT THE END     (layout: "pglinknote")
    ============================================================
@@ -41716,7 +41935,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +

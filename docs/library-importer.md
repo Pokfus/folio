@@ -3261,3 +3261,25 @@ raised figures as `^`, `*`, `"`, `'`, a digit or nothing — so the importer rea
 - Re-run after touching: `node .claude/fetch-book.js novgorod-chronicle` (reads the cache) and
   `node .claude/test-library.js` (`novgorodChecks`). Any change to how body lines are read can renumber the
   candidates on a leaf and invalidate `marks` — the table-length check catches it.
+
+## `prep: "franklin"` — an old Gutenberg file reshaped into the `pgchapters` form (Nov 2026, Franklin's Autobiography)
+
+Pine's edition (Gutenberg ebook 20203, 1916) is a 2006 file: ASCII with named entities, attributes wrapped across
+lines, self-closing anchors. `franklinPrep` rewrites it into James's form before `extractPgChapters` runs, every
+rewrite counted and throwing on a mismatch (35 rules, 19 heads, 20 drop caps, 119 notes and markers, 13 verse
+blocks, 23 epitaph lines, 13 virtues, one caption left). What it settled, each a quiet failure if missed:
+- **The drop caps are pictures** (`<img alt="block-D">` then "EAR SON"): the letter is read off the alt text, or the
+  book opens on "EAR SON" and every chapter loses its first letter.
+- **A `center_caption` is not always a caption**: it is dropped only beside a figure (after it, or — the almanac —
+  before it); the heading of Franklin's address "To the inhabitants of the Counties…" is one too, and kept.
+- **A facsimile is a picture set in a TABLE** (the Courant, the Gazette, the almanac), made a figure first, or the
+  reader would keep it as a table of empty cells.
+- **The scheme of the day is six tables with brace pictures between the columns**, rebuilt as one three-column
+  table; the chart of the virtues is kept as it is.
+- **The camp-stores list carries two transcription slips**, checked against ebook 148 (the Harvard Classics):
+  one item split over two rows, and ½ written "1-2"; both put back (eighteen items).
+- Pine's Introduction, the appendix and the bibliography are not imported; chapter 0 is the authored `about`.
+
+Re-run after touching: `node .claude/fetch-book.js franklin-autobiography` (reads the cache; check "19 divisions,
+117 notes … 16 head(s) inside a chapter, 3 table(s) kept, 30 figure(s) left out"), then `node .claude/book-checks.js
+franklin-autobiography`.
