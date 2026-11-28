@@ -9741,3 +9741,16 @@ is greetings, whose sentences were not chosen for it.
   stored in the record.
 - **`inserts.py --check` and `sounds.py --verify` need the cache or the network and are not CI steps.**
 - **The whole shelf is 5,579 notes: 1,116 days at the default pace, 3.1 years.**
+
+## A word's forms are a table (2026-11-28)
+
+On request ("table formatting should be applied to conjugations in all language collections"): every
+deck's Forms row (`.uc-forms > .uc-fi > .uc-fl` + form) and the JLPT decks' Conj field (`.uc-conj > .uc-cj`)
+are laid out as a two-column table — label right-aligned on the left, the form (with any transliteration)
+on the right, one form a row. CSS only, no card edited: `node .claude/decks/forms-table-fix.js` appends one
+marked block to every note type whose CSS styles `.uc-forms` or `.uc-cjl` (idempotent; `--check`). It uses
+`display: table`, not a grid, so whatever follows the label falls into ONE cell. **After any generator
+re-run, run it before `node .claude/build-lang-decks.js`, which refuses a deck that shows forms without
+the block.** The catalogue `rev` now hashes the note types too, so readers who hold a deck are offered the
+layout as an update ("Card layout updated" in the popup).
+
