@@ -54,26 +54,45 @@
   padding-left: 18px;
   line-height: 1.5;
 }
-/* THE FORMS ROW.  A row rather than a table: a noun's plural and five cases, or a
-   verb's four third-person tenses, read better as labelled words in a line than
-   as a grid, and the line wraps on a narrow screen. */
+/* THE FORMS TABLE (Nov 2026, on request: "conjugations should always be in table
+   format").  It was a wrapping row of labelled words, which on a card read as a
+   paragraph.  Now a two-column table, one form a row: the label on the left, the
+   form on the right.  A real <table> cannot ship (SANITIZE_TAGS unwraps it), so
+   the markup stays the generator's spans and the grid is CSS: each `.uc-fi` is
+   `display: contents`, its label and form the grid's two cells. */
 .uc-forms {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 6px 16px;
-  margin-top: 12px;
+  display: grid;
+  grid-template-columns: auto auto;
+  width: fit-content;
+  max-width: 100%;
+  margin: 12px auto 0;
   font-size: 15px;
+  text-align: left;
+}
+.uc-fi {
+  display: contents;
+}
+.uc-fi > * {
+  padding: 3px 0;
+}
+.uc-fi + .uc-fi > * {
+  border-top: 1px solid var(--rule, rgba(0,0,0,0.10));
 }
 .uc-fi b {
   font-weight: 500;
+  overflow-wrap: anywhere;
 }
 .uc-fl {
-  margin-right: 5px;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 16px;
   font-size: 9.5px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  opacity: 0.5;
+  text-align: right;
+  color: var(--ink-faint, #6C6A63);
 }
 /* the form the card is actually asking for, so a reader can see at a glance
    which of the family is the headword */
