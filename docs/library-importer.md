@@ -3261,3 +3261,26 @@ raised figures as `^`, `*`, `"`, `'`, a digit or nothing — so the importer rea
 - Re-run after touching: `node .claude/fetch-book.js novgorod-chronicle` (reads the cache) and
   `node .claude/test-library.js` (`novgorodChecks`). Any change to how body lines are read can renumber the
   candidates on a leaf and invalidate `marks` — the table-length check catches it.
+
+## The `bradford` layout — a history from its manuscript, in a Gutenberg file of 1898 (Nov 2026, Of Plymouth Plantation)
+
+Wikisource has no transcription, so the text is Project Gutenberg 24950 (the Commonwealth of Massachusetts' 1898 printing
+"from the original manuscript"), one ISO-8859-1 file (`url`, `charset`, cached as `en-page.html`; `url` names PGLAF's
+mirror because gutenberg.org was down). `extractBradford` reads it; neither `pgchapters` nor `pglinknote` can. What it
+settled, each a quiet failure if missed:
+- **The file holds two books**: ninety pages of the 1897 proceedings (not carried; their one note, A, is reported as
+  uncited and nothing else may be), then the history from the `Of_Plimoth_Plantation` anchor to `INDEX`.
+- **The cuts are anchors, checked as a run**: Book I's ten `<h3>`s (`bookOne`), Book II's years (`years`, the year head a
+  centred paragraph, dropped), the Appendix's `<h2>`. The empty head "Anno 1647. And Anno 1648." stays at the foot of 1646.
+- **A page mark's tag breaks across lines** (`<span\n class="pagenum">`): matched with `\s+`, or 200-odd printed page
+  numbers survive as bare "[293]" and read as the manuscript's. The manuscript's own "[54]" (246) go too, checked to run
+  upwards ([16] stands twice — Bradford's numbering), and the space before a stop is closed.
+- **Letter furniture is divs** (`closing`, `center`, `ltr_sig*`, `ltr_dt_lt`, `left`, `right`, and three bare `style`
+  divs): each a paragraph; `blockquot` a blockquote; signature tables a paragraph per cell; the 1631 accounts a `bk-table`.
+  The Appendix's marginal household figures (`sidenote`) are set in bold at the head of their paragraph.
+- **A transcriber's placeholder is not the printing**: "[Greek: arsenokoitai]" is a `fixes` row to the Greek of page 470,
+  read off Gutenberg's own page images (`24950-page-images/p0470.png`).
+
+Re-run after touching: `node .claude/fetch-book.js bradford-plymouth-plantation` (cached), check "37 divisions, 158 notes
+(157 markers; 1 …)", "54 marginal figure(s)", "542 printed page mark(s) and 246 manuscript page number(s)", no warnings and
+`fix applied 1x`.

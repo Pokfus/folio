@@ -13438,6 +13438,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Breasted. It reads 6.73:1 on the tightest light paper. (A plum first taken for this row stood 9.2 from Petrie's
      tales, placed the same day.) */
   "James Henry Breasted": "#06451E",
+  /* Nov 2026, adding Bradford's Of Plymouth Plantation, measured as the rows above (CIE76 over L 12.3–47.8, chroma
+     18–85, 4.5:1 on all forty-three light papers, cards and second papers; a sweep of the cube at a step of 3
+     against the 92 colours placed, which tops out at 14.2). THE EURIPIDES TEST: the sweep's best is this dark
+     oxblood, 14.2 from Beowulf, not a book read beside Bradford, while the American books he is read beside stand
+     far off — Paine 45.7, Jefferson 47.7, Douglass 49.4, the King James Bible 54.9, Washington 59.8. It reads 9.77:1
+     on the tightest light paper. */
+  "William Bradford": "#391518",
   /* Nov 2026, adding the Constitution, the Bill of Rights and Washington's Farewell Address, measured as the rows
      above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three light papers, cards and second papers,
      22 or more from the fifteen light inks; a sweep of the cube at a step of 3, each row then counted as shelf for
@@ -18788,6 +18795,35 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          god; YUAN is a person's name, not the dynasty; SUI the pearl of Duke Sui; CHUANG King Chuang of Ch‘u, not the
          Zhuang people; the MIDDLE KINGDOM is China, not Egypt's; MICHIGAN is the university whose copy was scanned. */
       glossOff: ["Shu_(Egyptian_god)", "Yuan_dynasty", "Sui_dynasty", "Zhuang_people", "Middle_Kingdom_of_Egypt", "Michigan"],
+    },
+    {
+      id: "bradford-plymouth-plantation",
+      title: "Of Plymouth Plantation",
+      subtitle: "Bradford's History of the Plymouth Colony",
+      author: "William Bradford",
+      written: "1630–1651",
+      year: 1630,
+      tradition: "Renaissance and early modern",
+      form: "History",
+      /* NO `translator`: written in English. */
+      edition: "Bradford's History \"Of Plimoth Plantation\", from the original manuscript, Wright & Potter Printing Co., State Printers, Boston, 1898",
+      /* No limit to state: written 1630–1651 by a man who died in 1657, printed in 1898. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. William Bradford wrote this history between 1630 and 1651 and died in 1657, and " +
+        "this printing of it was made by the Commonwealth of Massachusetts in 1898. The text is Project " +
+        "Gutenberg's proofread transcription of the 1898 printing.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/24950",
+      /* NO `origLang`: the book is English. Book I's ten chapters, Book II's twenty-six years (1639 and 1640 are
+         one section, as Bradford heads them) and the Appendix. */
+      chapterWord: "Section",
+      count: 37,
+      total: 37,
+      parts: [
+        { n: 1, label: "Book I", note: "Chapters 1–10" },
+        { n: 2, label: "Book II", note: "The annals, 1620–1646" },
+        { n: 3, label: "Appendix" },
+      ],
     },
   ];
   const BOOK_BY_ID = {};
