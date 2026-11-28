@@ -24244,6 +24244,139 @@ const BOOKS = {
       [/"A PARODY\.<\/p>\n<\/blockquote>\n<blockquote>\n/g, '"A PARODY.</p>\n', "Appendix: the parody's title joined to its verses"],
     ],
   },
+  "lewis-clark-journals": {
+    title: "The Journals of Lewis and Clark",
+    subtitle: "1804–1806",
+    author: "Meriwether Lewis and William Clark",
+    /* NO `translator`: written in English. */
+    edition: "The Journals of Lewis and Clark, 1804–1806, Project Gutenberg ebook 8419 (transcribed by Bob Webster, 2003; revised 2012)",
+    written: "1804–1806",
+    year: 1804,
+    /* ---------- THE LICENCE, AND WHAT THE TRANSCRIPTION IS ----------
+       The journals were written on the expedition, 1804–1806. Lewis died in 1809 and Clark in 1838; the two
+       other writers given a few entries, Sergeant John Ordway and Private Joseph Whitehouse, were dead long
+       before 1900. The words are public domain everywhere.
+       THE TRANSCRIPTION IS PROJECT GUTENBERG'S #8419 (Bob Webster; first posted 2003, revised 2005 and 2012 —
+       the 2012 file, read here, restores the double-hyphen dashes and several stops the 2005 one dropped), and
+       IT NAMES NO PRINTED EDITION. Its own note says the notes and "most of the corrections of past editors"
+       were taken out, most courses and distances and celestial observations omitted, and a few OCR errors
+       left. It is NOT Reuben Gold Thwaites's Original Journals (1904–05), the one complete printed edition
+       that is out of copyright: its first entry is Clark's field note of 14 May 1804 ("Set out from Camp
+       River a Dubois … Colewater"), which the OCR of Thwaites's first volume (archive.org
+       `originaljournals01lewiuoft`) does not contain — Clark's field notes were found only in 1953 and
+       first published in 1964. So it was made from a later edition with that editor's apparatus removed.
+       Project Gutenberg cleared the file as public domain in the United States (a faithful transcription of
+       a public-domain manuscript adds no copyright there); the rights line says that and no more.
+       NOT TAKEN: the transcriber's note (its substance is in the About page) and Gutenberg's header and
+       licence. NO `fixes`: no printing was read against it; a slip is a `book-emend.json` row. */
+    rights:
+      "Public domain. Meriwether Lewis and William Clark wrote these journals on the expedition of 1804 to " +
+      "1806; Lewis died in 1809 and Clark in 1838, and the few entries by Sergeant John Ordway and Private " +
+      "Joseph Whitehouse are as old. The text is Project Gutenberg's transcription (ebook 8419, 2003, revised " +
+      "2012), which Project Gutenberg has cleared as public domain in the United States. It names no printed " +
+      "edition: it includes Clark's field notes, first published in 1964, and leaves out the notes of the " +
+      "modern editors from whose text it was made.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/8419",
+    /* Gutenberg's own mirror; www.gutenberg.org was down for maintenance when this was added (Nov 2026),
+       and the file was read from the pglaf mirror network (mirror.csclub.uwaterloo.ca, the same path). */
+    url: "https://gutenberg.pglaf.org/8/4/1/8419/8419-8.txt",
+    charset: "latin1",
+
+    /* THE FRONT MATTER. Every fact in it about the journey was read off this text (the dates of setting out,
+       of Floyd's death and its marker, of Fort Mandan's naming, of "in View of the Ocian", Fort Clatsop, the
+       split, Cruzatte's shot and Lewis's last entry, the arrival at St. Louis); the counts are the
+       extractor's; the rest is the part every account of the expedition agrees on. */
+    about: [
+      "<b>The Journals of Lewis and Clark</b> are the day-by-day record of the Corps of Discovery, the " +
+        "party the United States sent up the Missouri River, over the Rocky Mountains and down the Columbia " +
+        "to the Pacific Ocean, and back, between May 1804 and September 1806. President Thomas Jefferson " +
+        "chose his secretary, Captain Meriwether Lewis, to lead it, and Lewis asked William Clark, an " +
+        "old army friend, to share the command. Jefferson wanted a water route across the continent for " +
+        "trade, and an account of the country the United States had just bought from France in the " +
+        "Louisiana Purchase of 1803: its rivers, soils, plants and animals, and the nations who lived there.",
+      "The party set out from its winter camp on the River Dubois, opposite the mouth of the Missouri, on " +
+        "14 May 1804. On 20 August Sergeant Charles Floyd died, of what was probably appendicitis; he was the " +
+        "only member to die on the journey. The first winter was spent at Fort Mandan, beside the Mandan and " +
+        "Hidatsa villages in what is now North Dakota, where the captains hired the interpreter Toussaint " +
+        "Charbonneau and his Shoshone wife, Sacagawea, who gave birth to a son there in February 1805. In " +
+        "1805 the party climbed the Missouri to its head, crossed the mountains with horses bought from " +
+        "Sacagawea's people, and went down the Clearwater, the Snake and the Columbia by canoe; on 7 " +
+        "November Clark wrote <i>Great joy in camp we are in View of the Ocian</i>. They wintered at Fort " +
+        "Clatsop, near the mouth of the Columbia.",
+      "On the way home the captains divided the party in July 1806, Lewis to explore the Marias River and " +
+        "Clark the Yellowstone. On 11 August one of Lewis's men, Pierre Cruzatte, shot him through the " +
+        "thigh, mistaking him for an elk in the willows; the next day, the day the parties met again, " +
+        "Lewis wrote his last entry, ending that writing was <i>extreemly painfull</i> to him. Clark kept " +
+        "the journal from then on. The party reached St. Louis on 23 September 1806, where, Clark wrote, " +
+        "they were <i>met by all the village</i>. The last entry is three days later: <i>a fine morning we " +
+        "commenced wrighting &amp;c.</i>",
+      "The journals are not one book but many notebooks. Clark wrote far more than Lewis, who has long " +
+        "silences, and the two often wrote the same day twice — Clark especially, who kept rough field notes " +
+        "and copied them out fair, sometimes word for word from Lewis. All of it is given here, entry by " +
+        "entry: about 1,180 entries by Clark and 430 by Lewis, and a few by Sergeant John Ordway and Private " +
+        "Joseph Whitehouse, each under the transcriber's heading of writer and date. Each tab is a month. In " +
+        "July and August 1806, when the party was divided, Lewis's journal comes first and then Clark's for " +
+        "the same weeks, in two tabs.",
+      "The spelling is the writers' own — <i>Ocian</i>, <i>Musquetors</i>, <i>Sioux</i> as <i>Soux</i>, " +
+        "names of people and nations as each captain heard them — and the punctuation and capitals are as " +
+        "they wrote them; nothing has been corrected. A blank (<i>____</i>) is a word or a figure the " +
+        "writer left out to fill in later. The language about the American Indian nations is that of the " +
+        "time. Fractions run into a whole number in this transcription (it prints 4½ as <i>41/2</i>), so a " +
+        "space has been put between the two.",
+      "The text is Project Gutenberg's transcription, made in 2003 and revised in 2012. It names no printed " +
+        "edition, and its transcriber says that most of the courses and distances and the celestial " +
+        "observations were left out, with the notes and most of the corrections of past editors, and that " +
+        "a few errors of the scanning remain. It includes Clark's field notes, which were found in 1953 and " +
+        "first published in 1964, so it is fuller than the first complete edition, Reuben Gold Thwaites's " +
+        "<i>Original Journals</i> of 1904–1905. The journals were first told to the public in a narrative, " +
+        "not in the captains' words: the <i>History of the Expedition</i> edited by Nicholas Biddle in 1814.",
+    ],
+    layout: "lewisclark",
+    chapterWord: "Month",
+    chapters: Array.from({ length: 30 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "1804", from: 1, to: 8 },
+      { n: 2, label: "1805", from: 9, to: 20 },
+      { n: 3, label: "1806", from: 21, to: 30 },
+    ],
+    // the head of the entry that opens each tab; checked found, once, in order
+    lcCuts: [
+      "[Clark, May 14, 1804]", "[Clark, June 1, 1804]", "[Clark, July 1, 1804]", "[Clark, August 1, 1804]",
+      "[Clark, September 1, 1804]", "[Clark, October 1, 1804]", "[Clark, November 1, 1804]",
+      "[Clark, December 1, 1804]", "[Clark, January 1, 1805]", "[Clark, February 1, 1805]",
+      "[Clark, March 1, 1805]", "[Clark, April 1, 1805]", "[Lewis, May 1, 1805]", "[Lewis, June 1, 1805]",
+      "[Lewis, July 1, 1805]", "[Lewis, August 1, 1805]", "[Clark, September 1, 1805]",
+      "[Clark, October 1, 1805]", "[Clark, November 1, 1805]", "[Lewis, December 1, 1805]",
+      "[Lewis, January 1, 1806]", "[Lewis, February 1, 1806]", "[Lewis, March 1, 1806]",
+      "[Lewis, April 1, 1806]", "[Lewis, May 1, 1806]", "[Lewis, June 1, 1806]", "[Lewis, July 1, 1806]",
+      "[Clark, July 3, 1806]", "[Clark, August 13, 1806]", "[Clark, September 1, 1806]",
+    ],
+    // each tab's [year, first month, last month] (0 = January); an entry outside them is warned about
+    lcSpans: [
+      [1804, 4, 4], [1804, 5, 5], [1804, 6, 6], [1804, 7, 7], [1804, 8, 8], [1804, 9, 9], [1804, 10, 10],
+      [1804, 11, 11], [1805, 0, 0], [1805, 1, 1], [1805, 2, 2], [1805, 3, 3], [1805, 4, 4], [1805, 5, 5],
+      [1805, 6, 6], [1805, 7, 7], [1805, 8, 8], [1805, 9, 9], [1805, 10, 10], [1805, 11, 11], [1806, 0, 0],
+      [1806, 1, 1], [1806, 2, 2], [1806, 3, 3], [1806, 4, 4], [1806, 5, 5], [1806, 6, 7], [1806, 6, 7],
+      [1806, 7, 7], [1806, 8, 8],
+    ],
+    /* The journals have no chapters; a tab is named by its dates, which are the entries' own. */
+    titleOf: (n) => {
+      const M = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+        "October", "November", "December"];
+      if (n === 27) return "July–August 1806: Lewis";
+      if (n === 28) return "July–August 1806: Clark";
+      const s = [null, [4, 1804], [5, 1804], [6, 1804], [7, 1804], [8, 1804], [9, 1804], [10, 1804], [11, 1804],
+        [0, 1805], [1, 1805], [2, 1805], [3, 1805], [4, 1805], [5, 1805], [6, 1805], [7, 1805], [8, 1805],
+        [9, 1805], [10, 1805], [11, 1805], [0, 1806], [1, 1806], [2, 1806], [3, 1806], [4, 1806], [5, 1806],
+        null, null, [7, 1806], [8, 1806]][n];
+      return M[s[0]] + " " + s[1];
+    },
+    // September 1806, the shortest tab, is about 30,000 characters
+    minChars: 10000,
+    // every paragraph break is the source's own; see `keepParas` in writeEnglish
+    keepParas: true,
+  },
   "paine-common-sense": {
     title: "Common Sense",
     // the title page's own words (djvu p. 9)
@@ -32078,6 +32211,126 @@ function extractEgtales(text, book, warn) {
   const chapters = Object.keys(out).map(Number).sort((a, b) => a - b)
     .map((n) => ({ n: n, html: out[n].join("\n") }));
   chapters.forEach((ch) => { if (/_/.test(ch.html)) warn("tale " + ch.n + " still carries an underscore"); });
+  return { chapters: chapters, counts: c };
+}
+/* ---------- THE JOURNALS OF LEWIS AND CLARK — one plain-text Gutenberg file of dated entries ----------
+   (Nov 2026; `layout: "lewisclark"`.) Gutenberg ebook 8419 is ~1,630 journal entries, each opened by the
+   transcriber's bracketed head on a line of its own — "[Clark, May 14, 1804]" — and nothing else: no
+   chapters, no contents page, no notes. What it settled, each a quiet failure if missed:
+   · EVERY BRACKETED LINE MUST BE A HEAD of the one shape LC_HEAD reads (a writer or two, a month, a day, a
+     year); any other line opening on "[" is warned about, since a head misread as prose would run two
+     entries into one under the first one's date.
+   · THE TABS ARE THE MONTHS, cut at the heads the entry lists in `lcCuts`, which must each be found once
+     and in order. A month is not enough on its own: in July 1806 the party split at Travelers' Rest, and
+     the file gives Lewis's journal from 3 July to 12 August and THEN Clark's for the same weeks, so the
+     dates run backwards once — two tabs, each a stretch of one man's journal. An entry dated outside its
+     tab's months is warned about.
+   · A LINE CUT SHORT IS A HARD BREAK. The file is wrapped at about 70 characters, so a line under 50
+     that is followed by another in the same block ended where the writer ended it — the date line over
+     an entry ("May the 14th-Monday"), the lines of an order, a signature — and is kept as a <br>. Every
+     other line is joined to the next with a space.
+   · AN INDENTED BLOCK IS A LIST OR A TABLE (the messes of the order of 26 May 1804, the chiefs at the
+     Council Bluff, the measurements of a bird): one line to a line, the columns' runs of spaces as an em
+     space; an unindented line inside one is the transcriber's wrap of the line above, and is joined to it.
+   · A WHOLE NUMBER RUN INTO A FRACTION ("41/2 miles", "13/4 Ms") is the plain text's loss of the printed
+     4½ and 1¾, and read as it stands it is forty-one halves. It gets a no-break space ("4 1/2"), which is
+     right whichever the page meant — in a course ("N. 551/4 of a mile") the figure before the fraction is a
+     bearing, and "N. 55 1/4 of a mile" still reads truly. Only halves, thirds, quarters and eighths with
+     the numerator below the denominator; tenths (seconds of latitude) and every other figure are left.
+   · "____" (or a single "_", as in a latitude never filled in, "_° _' _\"") is a blank the writer left for
+     a word or a figure; it stays. `--` is a dash.
+   · EVERY PARAGRAPH BREAK IS KEPT (`keepParas`): the shared `joinBrokenParas` would join a paragraph ending
+     on a word to one opening on a lowercase word, which in these journals is most paragraphs. */
+const LC_HEAD = /^\[((?:Lewis|Clark|Ordway|Whitehouse)(?: and (?:Lewis|Clark|Whitehouse|Ordway))?), (January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2}), (180[3-6])\]$/;
+const LC_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+  "October", "November", "December"];
+function extractLewisClark(text, book, warn) {
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  let t = text.replace(/\r\n?/g, "\n");
+  const first = "\n" + book.lcCuts[0] + "\n";
+  const s = t.indexOf(first);
+  if (s < 0) throw new Error("the first entry's head " + book.lcCuts[0] + " was not found");
+  // the FIRST of Gutenberg's end lines: the 2012 file says "End of the Project Gutenberg EBook" above its "*** END"
+  const e = t.search(/\n(?:\*\*\* ?)?End of th(?:e|is) Project Gutenberg/i);
+  if (e < 0) throw new Error("the Gutenberg end line was not found");
+  t = t.slice(s + 1, e);
+  const c = { entries: 0, paras: 0, lists: 0, breaks: 0, fractions: 0, dashes: 0, blanks: 0, writers: {} };
+
+  // the entries, in the file's order
+  const entries = [];
+  for (const line of t.split("\n")) {
+    const m = line.match(LC_HEAD);
+    if (m) {
+      entries.push({ head: line, writer: m[1], month: LC_MONTHS.indexOf(m[2]), day: +m[3], year: +m[4], lines: [] });
+      c.writers[m[1]] = (c.writers[m[1]] || 0) + 1;
+      continue;
+    }
+    if (/^\s*\[/.test(line)) warn("a bracketed line that is no entry head: " + line.trim());
+    entries[entries.length - 1].lines.push(line);
+  }
+  c.entries = entries.length;
+
+  // the tabs: each cut is the head of the entry that opens it, found once, in order
+  let at = 0;
+  const starts = book.lcCuts.map((h) => {
+    const i = entries.findIndex((x, k) => k >= at && x.head === h);
+    if (i < 0) throw new Error("the cut " + h + " was not found after entry " + at);
+    at = i + 1;
+    return i;
+  });
+
+  const FRAC = /(\d)([1-7])\/([2348])(?![0-9\/])/g;
+  const fmt = (s) => {
+    let x = esc(s).replace(FRAC, (m, a, n, d) => {
+      if (+n >= +d) return m;
+      c.fractions++;
+      return a + " " + n + "/" + d;
+    });
+    x = x.replace(/-{2,}/g, () => { c.dashes++; return "—"; });
+    c.blanks += (x.match(/_+/g) || []).length;
+    return x;
+  };
+  const BRK = 50;
+  const entryHtml = (en) => {
+    const out = ['<p class="bk-head">' + esc(en.head.slice(1, -1)) + "</p>"];
+    for (const blk of en.lines.join("\n").split(/\n[^\S\n]*\n/)) {
+      const ls = blk.split("\n").filter((l) => l.trim());
+      if (!ls.length) continue;
+      const ind = ls.filter((l) => /^ {2,}\S/.test(l)).length;
+      if (ind && ind * 2 >= ls.length) {
+        // a list or a table: one line to a line, an unindented line the wrap of the one above
+        const rows = [];
+        ls.forEach((l, k) => {
+          if (k && !/^ /.test(l)) rows[rows.length - 1] += " " + l.trim();
+          else rows.push(l.trim());
+        });
+        c.lists++;
+        out.push("<p>" + rows.map((r) => fmt(r.replace(/ {2,}/g, " "))).join("<br>") + "</p>");
+        continue;
+      }
+      let p = "";
+      ls.forEach((l, k) => {
+        const lt = l.trim().replace(/ {2,}/g, " ");
+        if (k) {
+          if (ls[k - 1].trim().length < BRK) { p += "<br>"; c.breaks++; } else p += " ";
+        }
+        p += fmt(lt);
+      });
+      c.paras++;
+      out.push("<p>" + p + "</p>");
+    }
+    return out.join("\n");
+  };
+
+  const chapters = starts.map((i, k) => {
+    const j = k + 1 < starts.length ? starts[k + 1] : entries.length;
+    const span = book.lcSpans[k];   // [year, first month, last month] of the tab
+    entries.slice(i, j).forEach((en) => {
+      if (en.year !== span[0] || en.month < span[1] || en.month > span[2])
+        warn("tab " + (k + 1) + ": an entry outside its months, " + en.head);
+    });
+    return { n: k + 1, html: entries.slice(i, j).map(entryHtml).join("\n"), entries: j - i };
+  });
   return { chapters: chapters, counts: c };
 }
 function extractJourney(text, book, warn) {
@@ -42087,6 +42340,34 @@ async function fetchEnglish() {
       " italic passage(s); " + c.blank + " blank paragraph(s) dropped");
     return writeEnglish(chapters, warnings);
   }
+  /* THE JOURNALS OF LEWIS AND CLARK — one plain-text Gutenberg file of dated entries, decoded as Latin-1
+     (`charset`) and cached decoded; the tabs are its months. See the block above extractLewisClark. */
+  if (BOOK.layout === "lewisclark") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-text.txt");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else {
+      raw = new TextDecoder(BOOK.charset || "utf-8").decode(await fetchBuffer(BOOK.url));
+      fs.mkdirSync(CACHE, { recursive: true }); fs.writeFileSync(cf, raw);
+    }
+    raw = correctRaw(raw.replace(/\r\n?/g, "\n"));
+    const got = extractLewisClark(raw, BOOK, warn);
+    const c = got.counts;
+    if (got.chapters.length !== BOOK.chapters.length)
+      warn("the transcription yields " + got.chapters.length + " tabs; the entry expects " + BOOK.chapters.length);
+    got.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: [] });
+    });
+    console.log("  " + chapters.length + " tabs, " + c.entries + " entries (" +
+      Object.entries(c.writers).map(([w, n]) => w + " " + n).join(", ") + "), " + c.paras + " paragraphs, " +
+      c.lists + " list or table block(s), " + c.breaks + " line break(s) kept; " + c.fractions +
+      " run-together fraction(s) spaced, " + c.dashes + " dash(es), " + c.blanks + " blank(s) left by the writers");
+    return writeEnglish(chapters, warnings);
+  }
   if (BOOK.layout === "egtales") {
     const warn = (m) => warnings.push(m);
     const cf = path.join(CACHE, "en-text.txt");
@@ -42870,7 +43151,10 @@ function writeEnglish(chapters, warnings) {
   if (BOOK.verseNewlines) versifyNewlines(chapters);
   if (BOOK.lineBlocks) lineateBlocks(chapters);
   wrapLooseText(chapters);
-  joinBrokenParas(chapters);
+  /* `keepParas` (Nov 2026, the Journals of Lewis and Clark): every paragraph break in the source is a blank line
+     the writer's text put there, and journals that seldom close a sentence open half their paragraphs on a
+     lowercase word after one that ends on a word — exactly the seam this pass reads as a page-turn. */
+  if (!BOOK.keepParas) joinBrokenParas(chapters);
 
   /* THE LAST STEP: the audit's emendations and the shelf's house form (Nov 2026) — see
      .claude/book-emend.js, which owns both and is also the tool that brings an already-shipped

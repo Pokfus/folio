@@ -1024,6 +1024,54 @@
     ["Mount_Ararat", [796], "Jeremiah 51:27 'the kingdoms of Ararat, Minni, and Ashchenaz' is the kingdom of Urartu, not the volcano; Genesis 8 (the mountains of Ararat) can stand"]
    ]
   },
+  "lewis-clark-journals": {
+   "off": [
+    ["York", "York, Clark's servant, the one enslaved man on the expedition — not the English city"],
+    ["Goat", "the 'goats' of the plains are pronghorns, which the captains called goats or antelopes"],
+    ["Antelope", "the pronghorn of the plains, which the captains called the antelope — not the African antelopes"],
+    ["Cat", "'Cat fish' and the Cat river — not the domestic cat"],
+    ["Dog", "the Dog Plains, the 'Prarie Dog' and the expedition's dog — the entry is the domestication of the dog"],
+    ["Sound", "'found Sound and good' — sound as in unspoiled"],
+    ["Earth", "the White Earth River"],
+    ["Ring_shout", "'a Shout and a Song' — the party's New Year salute, not the African American ring shout"],
+    ["Montu", "'the Day of the Month' — read as the Egyptian god's name"],
+    ["Desert", "'a Desert of Cheries, Plumbs, Raspberries' — a dessert"],
+    ["Martial", "'a Court Martial of 7 of our party' — not the Roman poet"],
+    ["Human_eye", "'The One Eye is the principal Chief' — a Hidatsa chief's name"],
+    ["Shu_(Egyptian_god)", "part of a Clatsop word ('E cu-la a Creek Shu man')"],
+    ["Starets", "the elder tree of the woodlands — not the Russian spiritual elder"],
+    ["Nut_(goddess)", "'the Grass Nut', a plant — not the Egyptian goddess"],
+    ["Corvus_(boarding_device)", "a creek named Corvus after the crow genus — not the Roman boarding bridge"],
+    ["Cataracts_of_the_Nile", "the Great Falls of the Missouri ('the great Cataract') and the Columbia's"],
+    ["Sais,_Egypt", "'he Sais' — says"],
+    ["Jerusalem", "'the Jerusalem Artichoke', a plant"],
+    ["Tar", "the Tarkio, a creek's Indian name ('Tar-ki-o')"],
+    ["Patroon", "a boat's master (French patron) — not the Dutch landholder of New Netherland"],
+    ["Kansas_(state)", "the Kansas nation and river, half a century before the state"],
+    ["Arkansas", "the Arkansas River, thirty years before the state"],
+    ["Madison", "Madison's River and Madison's Cave, named for James Madison — not the Wisconsin city"],
+    ["Louisiana", "the Louisiana Territory under General Wilkinson — the state was admitted in 1812"],
+    ["Turkey", "the bird and Turkey Creek — not the country"],
+    ["Helen_of_Troy", "'Mt. St. Helens', the volcano"],
+    ["Hostis", "'my Hostis' — Clark's hostess, Mrs. Chouteau; not the Roman law term"],
+    ["Lyon", "Mr. Lyon, a supplier at St. Charles — not the French city"],
+    ["Gens", "'Gens de vash' (French, the people of the cow), a nation's name — not the Roman clan"],
+    ["Willow_Run", "a run of water called Willow Run in Montana — not the Michigan factory"],
+    ["Hyphasis", "'Beas wax' — beeswax; not the Indian river"],
+    ["Hungary", "Hungary Creek (hungry) on the Lolo Trail — not the country"],
+    ["Sumer", "'last Sumer' — summer"],
+    ["Slavery_in_ancient_Rome", "'Servis' — service"],
+    ["Plantations_in_the_American_South", "a farm on the lower Missouri — not a Southern plantation"],
+    ["Greece", "'Greece buffalow grease' — grease"],
+    ["Troy", "'oz 17 Grains Troy' — troy weight, not the city"],
+    ["The_Crown", "the crown of a bird's head"],
+    ["Johannes_Gutenberg", "Project Gutenberg, in the About page — not the printer"]
+   ],
+   "offIn": [
+    ["Gold", [0], "Reuben Gold Thwaites, the editor, in the About page; the Gold Cord of the text is right"],
+    ["Silver", [4], "'Silver fish', a fish; the silver ore and cord elsewhere are right"]
+   ]
+  },
   "livy-history-of-rome": {
    "off": [
     ["Claudius", "always a republican Claudius (Appius Claudius, Marcus Claudius Marcellus, Caius Claudius Nero and others, 495–167 BCE) — never the emperor (10 BCE – 54 CE)"],
