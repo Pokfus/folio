@@ -1,0 +1,439 @@
+# The Ancient Egypt refinement audit (Nov 2026)
+
+The Ancient Egypt collection (`egypt`, `eg-001`–`eg-1000`, plan in `docs/egypt-card-plan.md`) is complete, and
+was written quickly in bulk. This is the pass that audits and refines ALL of it, in batches of ten in plan
+order, to one set of rules — so expect unsourced claims, wrong dates, shaky citations and, Egypt's own faults,
+a construct chronology given as a record, the dynasties and the kings' reigns used as dates, Greek writers'
+stories told as history, and the dig told in place of the past; and record each one found.
+
+**The models are the China audit, `docs/china-refinement-audit.md`, and the Ancient Rome audit,
+`docs/rome-refinement-audit.md`, and behind both the Ancient Greece audit, `docs/greece-refinement-audit.md`,
+whose settled rules apply here unchanged** — read Greece's "The rules" section; they are summarised below,
+not restated in full. What is mechanical is measured by `node .claude/eg-audit.js` (report-only;
+`--range=eg-001:eg-010`, `--card=`, `--summary`, `--worst`), which is `greece-audit.js` run with an Egypt
+config, plus Egypt's date-line checks; the house spellings by `node .claude/check-eg-spellings.js`. What only a
+reader can judge is read by eye and recorded in the ledger at the foot of this file, batch by batch.
+
+## The rules
+
+### The Greece rules, as applied here
+
+- **Questions**: 3 phrasings, one sentence each, 20–34 words, blank mid-sentence; **no year, century,
+  millennium, decade or "years ago"**. Siblings are told apart by who, where and what. No modern scholar,
+  excavator or decipherer named, except on a card whose subject IS that person (the plan spends one such
+  slot, `eg-899`). None gives the answer away: not its own translation ("the Black Land" on Kemet, "the White
+  Walls" on Inebu-hedj), not a name inside the term.
+- **Background**: 10 sentences, 5 + 5, **270–285 words**; written for a 15-year-old new to the topic; complete
+  against the term's own Wikipedia article as a checklist (never cited); at most 2 sentences on modern
+  discovery and 3 on debate — the plan's "History, not archaeology" rule bites hardest here: the card is about
+  Egypt, not about Petrie, Amélineau or Quibell.
+- **Sources**: the tiered bar by difficulty (1 → 9, 2 → 8, 3 → 7, 4 → 6, 5 → 5); a modern author in at most
+  2 sources; an ancient text (Herodotus, Manetho, Diodorus, Plutarch, a papyrus or king list in translation) in
+  at most 2 (3 only on a card about that text); at least half modern scholarship (a museum record counts); at
+  most one source per non-English language, each with its chip; every URL curled; every key quote read on the
+  page fetched; every source pointed at by a marker.
+- **Think it through**: exactly 3 FAQs, written apart from the background (4-gram overlap aims under 25%, a
+  fault at 50%), each answer 12–60 words with explicit numbered markers into the card's own list. **No `eg-`
+  card had any before this pass** (`W.count` on all 1000): each batch writes them.
+- **Date line**: ≤ 4 rows, labels ≤ 16 characters naming no man, place, text, dynasty or state, era on every
+  year under 1000, `c.` in front of a range, only dates (no counts, sizes or populations), start and end as
+  completely as the sources allow; agrees with `docs/egypt-chronology.md` and its pins. **Except on a
+  PROTECTED card** (below), whose line is left as it stands.
+- **Picture**: depicts the whole term; PD, CC0, CC BY or CC BY-SA; a credit naming author and licence; a
+  description that names no source, licence or file; on no other card. **Paused while Wikimedia answers 429.**
+- **Locator**: through `add-locators.js`, never typed; a site with somewhere to stand gets one — the site, not
+  a modern city or the governorate, with the site as its label. A region (the Delta, the Western Desert), a
+  concept or a mythic place gets none. **Paused while Wikipedia answers 429**; each batch notes whether a site
+  card's point is the site.
+- **Glossary**: each card's answer term has an entry, and the entry and the card agree (date, figures, claims,
+  spelling). An entry is corrected in the same commit as its card; a slug is never renamed (a variant becomes
+  an alias). Grep `glossary.js` before every `add-glossary.js` run: it overwrites in silence.
+
+### What Egypt adds
+
+Hunt these first.
+
+1. **A construct chronology given as a record.** Egyptian dates before the Late Period are reconstructions
+   from king lists, regnal years, a few astronomical records and radiocarbon. The collection follows ONE
+   convention, the chronology of Shaw's *Oxford History of Ancient Egypt* (2000), says it is conventional,
+   and gives ranges (`docs/egypt-chronology.md`, "Conventions"). **No single year before 664 BCE without
+   `c.` or a range** (`D.eg-single`). A radiocarbon result is given with its range and whose model it is.
+   **No regnal year is converted to BCE by the writer**: every absolute date comes from the convention or
+   from a page that prints it, and the prose says whose chronology it is.
+2. **A dynasty, a kingdom or a reign used as a date.** "Old Kingdom c. 2685 – 2100 BCE" on a quarry,
+   "Djoser's serdab", "Sneferu's reign" on a pyramid, "1st Dynasty" as a label: the line dates the thing
+   itself, by its own making or first attestation, and the dynasty goes in prose (`D.eg-dynasty`,
+   `D.eg-name?`). A text, monument or object is never dated by a king's reign label or an excavation year;
+   a `Found` row comes only after its own date (`D.eg-found-first`).
+3. **Legend told as history.** Menes founding Memphis and turning the Nile, the gods and the Followers of Horus
+   reigning before the kings, Imhotep the god of medicine, Cheops the tyrant, Sneferu and the rowing girls,
+   Osiris buried at Abydos: these are what named texts report — Herodotus (c. 430 BCE), Manetho (c. 280 BCE,
+   known only through later excerpts), Diodorus (1st century BCE), Plutarch (c. 100 CE), the Turin King List
+   (13th century BCE), the Palermo Stone (Fifth Dynasty), the Westcar Papyrus (copied in the Second
+   Intermediate Period). The card says so in their voice ("Herodotus tells…", "Manetho's excerpts say…") with
+   the text's date, never in its own (the Myth register, below). What the archaeology shows (Narmer's
+   serekhs, Aha's tomb, the Abydos labels) is stated separately and never used to "prove" the story.
+4. **A modern label as ancient fact.** "Predynastic", "Dynasty 0", the culture names taken from type sites
+   (Badarian, Naqada, Maadi–Buto, Faiyum A, Merimde, El Omari), Kaiser's and Hendrickx's Naqada phases, the
+   Old/Middle/New Kingdom and "Intermediate Period" divisions, and the dynasties themselves (Manetho's
+   scheme) are flagged as modern where the card uses them. So is a modern theory told as a finding: the
+   "Dynastic Race", a "Seth rebellion" under Peribsen, the Narmer Palette as a record of one conquest.
+5. **A date belonging to another event.** An excavation year as a site's age; one site's radiocarbon dates
+   given to a whole culture; a king's reign given to an object found in his tomb; a 19th-century arrival in a
+   European museum as an object's date.
+6. **A figure no source gives.** Populations (pharaonic estimates vary by a factor of two — always a range and
+   whose), workforces, enclosure areas, boat lengths, label counts, numbers of sacrificed retainers. Modern
+   estimates are estimates, with a range and whose they are.
+7. **The dig in place of the past** (the plan's "History, not archaeology"). A background that tells Petrie's
+   season, Amélineau's methods or a museum's purchase at the expense of what the thing was and did is
+   rewritten; the two-sentence cap on modern discovery holds.
+8. **Mystification and race.** No lost civilisations, impossible construction or alignments that carry
+   messages; a card explains (`eg-114`, `eg-115`). Egypt's population and its place in Africa are stated from
+   the archaeology, the linguistics and the ancient DNA, with where the evidence runs out — never a
+   19th-century framing or its mirror (`docs/egypt-card-plan.md`).
+
+- **Inscriptions, labels, seal impressions and excavated objects are contemporary evidence**: cite the
+  holding museum's record or the corpus a reader can open, never a dealer.
+- **For a subject a `wh-` (`wh-201`–`wh-230`, the Ancient Egypt survey), `gr-` or `rm-` card also covers**
+  (`docs/egypt-card-plan.md`, "Living beside the other collections"), read that card and note any
+  disagreement in the ledger; never edit it from this audit.
+
+### Sources (Egypt's own rule)
+
+Egypt is exceptionally well served by open scholarship (`docs/egypt-card-plan.md`, "Sourcing"), and the old
+cards leaned on what is not open. The rule:
+
+- **No Wikipedia, Wikisource or Wikimedia** as a source (Wikipedia is a checklist only). **No Digital Library
+  of India, and no archive.org user upload or lending scan of a book in copyright** (Shaw's *Oxford History*,
+  Wilkinson's *Early Dynastic Egypt*, Kemp's *Ancient Egypt*): a book in copyright is cited only where its
+  publisher or author makes it open.
+- **Out of copyright and fine**, on archive.org or a library's own scan: Breasted's *Ancient Records of Egypt*
+  (1906–07), Petrie's excavation reports (*Royal Tombs*, *Abydos*, *Naqada and Ballas*, *Medum*), Lepsius's
+  *Denkmäler*, the *Description de l'Égypte*, Budge, Maspero, Erman, Herodotus in an old translation
+  (Rawlinson, Macaulay, Godley's Loeb of 1920–25), Diodorus in Oldfather's Loeb (1933). **Manetho in Waddell's
+  Loeb (1940)**: its US copyright status must be checked before citing (a 1940 book is in copyright unless it
+  was not renewed); until a batch records that check, Manetho is cited through Breasted, an open article, or a
+  pre-1927 translation (Cory's *Ancient Fragments*). **They are cited for what they record** — a wall now lost,
+  an object as found, what Herodotus says — **never for what they conclude** (Petrie's "New Race", Budge's
+  readings).
+- **Museum object records first, for objects**: the Metropolitan, the Petrie Museum and UCL Digital Egypt,
+  Cleveland, the Art Institute of Chicago, the Brooklyn Museum, Boston MFA, the Museo Egizio (Turin), the
+  Rijksmuseum van Oudheden (Leiden), Berlin's SMB, the Louvre. The British Museum answers 403 (test once a
+  session).
+- **Open scholarship**: the UCLA Encyclopedia of Egyptology (escholarship.org), BIFAO and other IFAO PDFs,
+  Persée, OpenEdition, J-STAGE, PMC and PLOS for radiocarbon and ancient DNA, *Antiquity* and the other
+  open-access journals, the Thesaurus Linguae Aegyptiae for words, Crossref for every DOI's authors and year.
+- **One source per non-English language**, every language counted (French, German, Arabic, Italian, Polish,
+  Dutch …), each chipped (`[in French]`, `[in German]`). The *Description de l'Égypte* counts as French and
+  Lepsius as German.
+- **Radiocarbon and ancient DNA** are cited from the paper that publishes the result, with its range and whose
+  model it is.
+
+### Protected date lines
+
+**The date lines of the cards about ONE human being are refined in another thread and are left alone here.**
+That thread covers `eg-`: `node .claude/person-cards.js --list` lists 136 Egyptian individuals, 45 of them
+already carrying the person template (checked 2026-11-29). The list is the tool's `individual` and `legendary`
+rows plus every card tagged `ruler` or `person` it does not catch, confirmed against main on 2026-11-29 for the
+first hundred (the snapshot of each line is the run's `protected.json`). `eg-audit.js` reads the block below: on
+these cards it sets the date line's own findings aside (one `P.protected` note counts them) but still checks
+that the background carries every year on the line (`D.not-in-prose`) and the pins; `precheck.js` fails a
+draft whose patch carries `answerDate`, `undatable` or `timeline` for one of them.
+
+```protected-cards
+eg-051 Narmer                 (ruler; person-cards misses it)
+eg-052 Menes                  (ruler, tradition; the line is empty)
+eg-058 Hor-Aha                (ruler; person-cards misses it)
+eg-059 Djer                   (ruler; person-cards misses it)
+eg-060 Den                    (ruler; person-cards misses it)
+eg-061 Merneith               (ruler; person-cards misses it)
+eg-062 Djet                   (ruler; person-cards misses it)
+eg-068 Peribsen               (ruler; person-cards misses it)
+eg-093 Djoser                 (individual)
+eg-095 Imhotep                (individual)
+eg-097 Sekhemkhet             (individual)
+eg-099 Sneferu                (individual)
+```
+
+- The draft's patch omits `answerDate`, `undatable` and `timeline`; its `pins` and `chronology` are read from
+  the line AS IT STANDS. The protected lines may carry labels that name men ("Aha succeeds", "Served Djoser")
+  and notes ("perhaps 6 years at most"): they are never "fixed" under this audit's rules and never moved with
+  `set-timeline.js`.
+- Everything else on these cards — questions, background, sources, why, glossary — is audited as usual, but
+  **the background carries every year on the protected line with the same digits and contradicts none of its
+  rows**. A protected row that looks wrong is reported in the ledger for the owner and left.
+- After every apply, and after every merge of main, each protected card's `answerDate`, `undatable` and
+  `timeline` are diffed against the snapshot; a change made here is reverted before committing; a change that
+  came from main is taken and re-snapshotted.
+
+### House spellings
+
+`docs/egypt-chronology.md`, "Spellings", is the table: the Egyptian head word (Khufu, Djoser, Amenhotep,
+Senusret, Ramesses), the Greek form where it IS the English (Thebes, Memphis, Osiris, Isis), the site names the
+scholarship uses, and the variants as glossary aliases. A Greek form may be named as Greek ("Herodotus calls
+him Cheops"); Breasted, Petrie and Budge are cited as printed; the card's own voice uses the house form.
+`check-eg-spellings.js` is run on the hundred before and after each batch, and on the drafts before applying
+(`--drafts=$S/out <ids>`); the ledger reports what it found.
+
+**The `eg-` cards carry no Chinese name**: `hanzi`, `traditional` and `pinyin` stay empty (China's `Z.*`
+checks are not carried).
+
+## Myth register
+
+One row per story the collection tells: the versions, the earliest text each is attested in (with its date as
+scholarship gives it), the card that tells it as its own subject, and the cards that only mention it. **Every
+card that touches a story agrees with its row**: the same version named the same way, the same earliest source
+and date, the same names, the same hedging ("Herodotus tells…", never the card's own voice). Where two cards
+tell different versions, each says it is one version and names its source. Where a card contradicts the
+register, the card is fixed — or the register is, with a source — in the same batch.
+
+**The attestations below were set in Batch 0 from the standard accounts and are PROVISIONAL**: each is
+confirmed or corrected, with its source, by the batch that drafts the row's own card (or the first card that
+tells it), and marked so.
+
+| story | versions and earliest attestation | own card | mentioned on | outside the hundred |
+|---|---|---|---|---|
+| Menes, the first king, and the founding of Memphis | Min/Menes damming the Nile above Memphis and founding the city (Herodotus 2.99, c. 430 BCE); Menes the first king of the First Dynasty, carried off by a hippopotamus (Manetho, c. 280 BCE, in the excerpts of Africanus and Eusebius); Diodorus's Menas as lawgiver (1st century BCE); Meni at the head of the New Kingdom king lists (the Turin King List, the Abydos list, 13th century BCE). Against them, the archaeology names Narmer and Aha, and whether *mn* on Aha's Naqada label is a name is argued — provisional | `eg-052` | `eg-025`, `eg-038`, `eg-051`, `eg-053`, `eg-054`, `eg-057`, `eg-058`, `eg-070`, `eg-071`, `eg-074` | — |
+| The Narmer Palette: unification or ritual | read since its finding as a record of the conquest of the north by a southern king; read now by many as a ceremonial object setting out kingship's order, whose scenes need not record one event; dedicated at Hierakonpolis (Naqada III) — provisional | `eg-050` | `eg-036`, `eg-037`, `eg-047`, `eg-048`, `eg-049`, `eg-051` | — |
+| The unification of the Two Lands as one event | one conquest by a southern king (the 19th- and early 20th-century model, after Menes); a long process of cultural spread and political consolidation through Naqada II–III (the current view); the *sema-tawy* emblem and the Two Lands as the kings' own ideology, not a record — provisional | `eg-004`, `eg-071` | `eg-025`, `eg-026`, `eg-028`, `eg-031`, `eg-051`, `eg-056`, `eg-072`, `eg-073`, `eg-074` | — |
+| Manetho's dynasties | thirty dynasties of kings in Greek, the *Aegyptiaca* written for Ptolemy II (c. 280 BCE); the original lost, known from Josephus (1st century CE), Africanus (3rd century CE), Eusebius (4th century CE) and Syncellus (c. 800 CE), whose figures disagree; the scheme the field still files by — provisional | `eg-055` | `eg-052`, `eg-054`, `eg-056`, `eg-057`, `eg-058`, `eg-059`, `eg-060`, `eg-067`, `eg-070`, `eg-074`, `eg-076`, `eg-091`, `eg-092`, `eg-093`, `eg-095`, `eg-098`, `eg-099` | — |
+| The gods, the spirits and the Followers of Horus before the kings | the Turin King List opens with gods, then spirits and "Followers of Horus", before Meni (13th century BCE); Manetho's gods, demigods and spirits of the dead before the first dynasty; the Palermo Stone's row of predynastic kings (Fifth Dynasty); distinct from the *šms Ḥr*, the royal progress the early annals record every second year — provisional | `eg-077` | `eg-054`, `eg-055`, `eg-082` | — |
+| Imhotep: architect and god | named with his titles on a statue base of Djoser from Saqqara (Third Dynasty, contemporary); Manetho credits "Imouthes" under Tosorthros with building in stone; the step pyramid's design given to him only by later tradition; deified as a healer by the Late Period, identified with the Greek Asclepius — provisional | `eg-095` | `eg-093`, `eg-091`, `eg-092` | — |
+| The Scorpion King(s) | a king "Scorpion" on the Scorpion Macehead from Hierakonpolis (Naqada III), called Scorpion II by some; a "Scorpion I" read by Dreyer from Tomb U-j's labels and pots, a reading others reject — provisional | `eg-048` | `eg-046`, `eg-050`, `eg-053` | — |
+| Osiris buried at Abydos | Djer's tomb at Umm el-Qa'ab taken as the tomb of Osiris from the Middle Kingdom on, with offerings left there for two thousand years (the pottery the site's Arabic name recalls); the Osiris bed found in it is a later, Thirteenth-Dynasty work — provisional | — | `eg-059`, `eg-063` | — |
+| Herodotus on the Nile and the Delta | the Delta "the gift of the river", land the Nile laid down (Herodotus 2.5, c. 430 BCE); his account of the flood and its causes (2.19–27) — provisional | — | `eg-001`, `eg-002`, `eg-003`, `eg-005` | — |
+| Herodotus on Cheops and the pyramids | Cheops closing the temples and driving the people to build his pyramid, a hundred thousand men in three-month shifts for twenty years (Herodotus 2.124–126, c. 430 BCE), a story told some two thousand years after Khufu; against it, the workers' town and the Diary of Merer — provisional | — | `eg-091`, `eg-098` | `eg-103`, `eg-114`, `eg-115` |
+| The Westcar Papyrus tales | Sneferu boated by twenty girls in fishnet, the lost pendant parted by the waters; Khufu and the magician Djedi; the birth of the Fifth Dynasty's first kings — told in a papyrus copied in the Second Intermediate Period (the Hyksos era), set in the Fourth Dynasty — provisional | — | `eg-098`, `eg-099` | `eg-103` |
+| Peribsen's Seth name | Peribsen's serekh topped by the Seth animal, not the falcon; explained as a "Seth rebellion" or a civil war (a modern hypothesis), as a religious or regional choice, or left open — provisional | `eg-068` | `eg-067`, `eg-073` | — |
+| The epagomenal days and the births of the gods | five days added to the 360, on which Osiris, Horus, Seth, Isis and Nephthys were born; Plutarch tells how Thoth won them from the moon at draughts (*On Isis and Osiris*, c. 100 CE); the days named as the gods' birthdays already in Egyptian texts (the Pyramid Texts' "five epagomenal days") — provisional | `eg-084` | — | — |
+| Djoser and the Famine Stela | a seven-year famine under Djoser ended by Khnum of Elephantine: an inscription on Sehel island carved under the Ptolemies, some two thousand years later, set in Djoser's reign — provisional | — | `eg-085` | — |
+| The "Dynastic Race" | a conquering elite from the east bringing kingship and writing (Petrie, Derry, early 20th century), read off the Gebel el-Arak knife's and the palettes' foreign motifs; abandoned — the motifs are borrowings within a Nile-valley development — provisional | — | `eg-043` | — |
+
+## Working a card
+
+Per card, in this order: questions → date line (non-protected) → background → sources → Think it through →
+spellings → register → locator note → glossary. Write with `node .claude/add-card.js <patch.json> --replace
+--no-image` (through `.claude/wh-refine/apply.js`); locators with `node .claude/add-locators.js` (paused).
+
+After each batch: `eg-audit.js --range=`, `check-eg-spellings.js --range=`, `check-questions.js`,
+`check-style.js`, `check-cards.js --prefix=eg-NNN` on each card, `check-docs.js`, `split-cards.js --check`,
+`test-card-plans.js` and `apply-wiki-links.js --check`; the protected diff; then the ledger entry, chronology
+rows and pins, pictures to redo and glossary candidates, all in one commit. The one changelog line ("N Ancient
+Egypt cards are rewritten", count and collection only) and the one version bump go in once per PR.
+
+## The tools (Batch 0)
+
+| tool | what it does |
+|---|---|
+| `.claude/eg-audit.js` | report-only per-card check of every mechanical rule — `greece-audit.js` under an Egypt config, as `cnh-audit.js` and `rm-audit.js` are: deep time in a question (`Q.date`, as `wh-audit.js`), state locators (`L.missing`), the card–glossary pairing (`G.none`, `G.date`), Egypt's date-line checks (`D.eg-single`, `D.eg-dynasty`, `D.eg-name?`, `D.eg-or`, `D.eg-found-first`, `D.eg-modern-row?`) and the protected date lines (`P.protected`). China's Chinese-name checks are not carried |
+| `.claude/check-eg-spellings.js` | report-only: the Spellings table's variants in a card's own voice and in the `egypt` glossary entries, skipping a variant named as Greek or as an ancient writer's form; `--drafts=<dir> <ids>` reads the drafts |
+| `.claude/wh-refine/` | the harness, run with `REFINE_PREFIX=eg-` (`cfg.js` pads to three digits; `precheck.js` picks `eg-audit.js` and reads its protected list; `prep.js`, `batch.sh` and `apply.js` needed no change) |
+| `.claude/wh-refine/ADDENDUM-eg.md` | what Egypt adds to `BRIEF.md`, for the drafting agents |
+| `docs/egypt-chronology.md` | the conventions, the Spellings table and the dates the collection commits to, with the `chronology-pins` block `eg-audit.js` checks |
+
+**The baseline, measured before any batch** (`node .claude/eg-audit.js --summary`, 2026-11-29):
+
+```
+eg-audit: 1000 card(s), 0 with no finding
+  B.length          2 card(s)
+  B.sentence-length 796 card(s)
+  D.eg-dynasty      40 card(s)
+  D.eg-found-first  1 card(s)
+  D.eg-modern-row?  4 card(s)
+  D.eg-name?        138 card(s)
+  D.eg-or           7 card(s)
+  D.eg-single       8 card(s)
+  D.era             22 card(s)
+  D.label           2 card(s)
+  D.not-a-date      24 card(s)
+  D.not-in-prose    553 card(s)
+  D.sort            1 card(s)
+  G.date            12 card(s)
+  G.none            2 card(s)
+  I.caption-source  1 card(s)
+  I.duplicate       1 card(s)
+  I.none            813 card(s)
+  L.missing         54 card(s)
+  Q.date            403 card(s)
+  Q.sibling         171 card(s)
+  S.bar             10 card(s)
+  S.chip?           85 card(s)
+  S.lang-cap        37 card(s)
+  S.modern-cap      50 card(s)
+  S.modern-half     46 card(s)
+  S.unreferenced    23 card(s)
+  W.count           1000 card(s)
+```
+
+The large real findings are `W.count` (no card has a Think it through), `Q.date` (dates in the questions),
+`D.not-in-prose`, the leads `D.eg-name?` and `D.eg-dynasty` (labels and values that date by a king or a
+dynasty), `S.lang-cap` and `Q.sibling`. As in the earlier audits, `B.sentence-length` and `S.bar` are the rules
+arriving rather than faults found, and `I.none` is the pictures' own pass. The spellings checker's baseline is in
+the Batch 0 ledger entry.
+
+## The batches
+
+Ten cards each, in plan order. "Sources" is the number of sources the ten cards carried before the batch;
+"findings" the baseline count from `eg-audit.js --worst` (findings summed over the ten cards, the `P.protected`
+notes not counted); batches are done in plan order unless the user says otherwise.
+
+| batch | deck | cards | n | sources | findings | state |
+|---|---|---|---|---|---|---|
+| B1 | The Nile before the pharaohs (`eg-prehistory`) | `eg-001`–`eg-010` | 10 | 53 | 41 | to do |
+| B2 | The Nile before the pharaohs (`eg-prehistory`) | `eg-011`–`eg-020` | 10 | 59 | 51 | to do |
+| B3 | The Nile before the pharaohs (`eg-prehistory`) / Predynastic Egypt (`eg-predynastic`) | `eg-021`–`eg-030` | 10 | 69 | 63 | to do |
+| B4 | Predynastic Egypt (`eg-predynastic`) | `eg-031`–`eg-040` | 10 | 68 | 45 | to do |
+| B5 | Predynastic Egypt (`eg-predynastic`) | `eg-041`–`eg-050` | 10 | 64 | 37 | to do |
+| B6 | Predynastic Egypt (`eg-predynastic`) / Early Dynastic Egypt (`eg-early-dynastic`) | `eg-051`–`eg-060` | 10 | 64 | 57 | to do |
+| B7 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-061`–`eg-070` | 10 | 60 | 40 | to do |
+| B8 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-071`–`eg-080` | 10 | 62 | 55 | to do |
+| B9 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-081`–`eg-090` | 10 | 62 | 55 | to do |
+| B10 | The Old Kingdom (`eg-old-kingdom`) | `eg-091`–`eg-100` | 10 | 72 | 49 | to do |
+| B11 | The Old Kingdom (`eg-old-kingdom`) | `eg-101`–`eg-110` | 10 | 72 | 51 | — |
+| B12 | The Old Kingdom (`eg-old-kingdom`) | `eg-111`–`eg-120` | 10 | 63 | 58 | — |
+| B13 | The Old Kingdom (`eg-old-kingdom`) | `eg-121`–`eg-130` | 10 | 61 | 52 | — |
+| B14 | The Old Kingdom (`eg-old-kingdom`) | `eg-131`–`eg-140` | 10 | 59 | 44 | — |
+| B15 | The First Intermediate Period (`eg-first-intermediate`) | `eg-141`–`eg-150` | 10 | 63 | 38 | — |
+| B16 | The First Intermediate Period (`eg-first-intermediate`) | `eg-151`–`eg-160` | 10 | 59 | 42 | — |
+| B17 | The First Intermediate Period (`eg-first-intermediate`) | `eg-161`–`eg-170` | 10 | 60 | 28 | — |
+| B18 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-171`–`eg-180` | 10 | 63 | 41 | — |
+| B19 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-181`–`eg-190` | 10 | 60 | 32 | — |
+| B20 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-191`–`eg-200` | 10 | 60 | 60 | — |
+| B21 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-201`–`eg-210` | 10 | 56 | 50 | — |
+| B22 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-211`–`eg-220` | 10 | 56 | 49 | — |
+| B23 | The Second Intermediate Period (`eg-second-intermediate`) | `eg-221`–`eg-230` | 10 | 58 | 48 | — |
+| B24 | The Second Intermediate Period (`eg-second-intermediate`) | `eg-231`–`eg-240` | 10 | 60 | 49 | — |
+| B25 | The Second Intermediate Period (`eg-second-intermediate`) | `eg-241`–`eg-250` | 10 | 62 | 59 | — |
+| B26 | The early Eighteenth Dynasty (`eg-early-18th`) | `eg-251`–`eg-260` | 10 | 63 | 57 | — |
+| B27 | The early Eighteenth Dynasty (`eg-early-18th`) | `eg-261`–`eg-270` | 10 | 61 | 55 | — |
+| B28 | The early Eighteenth Dynasty (`eg-early-18th`) | `eg-271`–`eg-280` | 10 | 62 | 58 | — |
+| B29 | The early Eighteenth Dynasty (`eg-early-18th`) | `eg-281`–`eg-290` | 10 | 58 | 47 | — |
+| B30 | The early Eighteenth Dynasty (`eg-early-18th`) / Akhenaten and Amarna (`eg-amarna`) | `eg-291`–`eg-300` | 10 | 61 | 49 | — |
+| B31 | Akhenaten and Amarna (`eg-amarna`) | `eg-301`–`eg-310` | 10 | 70 | 52 | — |
+| B32 | Akhenaten and Amarna (`eg-amarna`) | `eg-311`–`eg-320` | 10 | 63 | 59 | — |
+| B33 | Akhenaten and Amarna (`eg-amarna`) | `eg-321`–`eg-330` | 10 | 59 | 40 | — |
+| B34 | Akhenaten and Amarna (`eg-amarna`) / The Ramesside age (`eg-ramesside`) | `eg-331`–`eg-340` | 10 | 65 | 45 | — |
+| B35 | The Ramesside age (`eg-ramesside`) | `eg-341`–`eg-350` | 10 | 64 | 50 | — |
+| B36 | The Ramesside age (`eg-ramesside`) | `eg-351`–`eg-360` | 10 | 65 | 48 | — |
+| B37 | The Ramesside age (`eg-ramesside`) | `eg-361`–`eg-370` | 10 | 61 | 61 | — |
+| B38 | The Ramesside age (`eg-ramesside`) | `eg-371`–`eg-380` | 10 | 60 | 51 | — |
+| B39 | The Ramesside age (`eg-ramesside`) | `eg-381`–`eg-390` | 10 | 56 | 44 | — |
+| B40 | Thebes, Karnak and the royal tombs (`eg-thebes`) | `eg-391`–`eg-400` | 10 | 67 | 75 | — |
+| B41 | Thebes, Karnak and the royal tombs (`eg-thebes`) | `eg-401`–`eg-410` | 10 | 63 | 59 | — |
+| B42 | Thebes, Karnak and the royal tombs (`eg-thebes`) | `eg-411`–`eg-420` | 10 | 63 | 60 | — |
+| B43 | Thebes, Karnak and the royal tombs (`eg-thebes`) | `eg-421`–`eg-430` | 10 | 60 | 57 | — |
+| B44 | Thebes, Karnak and the royal tombs (`eg-thebes`) | `eg-431`–`eg-440` | 10 | 57 | 56 | — |
+| B45 | The Third Intermediate Period (`eg-third-intermediate`) | `eg-441`–`eg-450` | 10 | 59 | 64 | — |
+| B46 | The Third Intermediate Period (`eg-third-intermediate`) | `eg-451`–`eg-460` | 10 | 60 | 42 | — |
+| B47 | The Third Intermediate Period (`eg-third-intermediate`) | `eg-461`–`eg-470` | 10 | 60 | 56 | — |
+| B48 | The Third Intermediate Period (`eg-third-intermediate`) / Kush and the Twenty-fifth Dynasty (`eg-kush`) | `eg-471`–`eg-480` | 10 | 60 | 48 | — |
+| B49 | Kush and the Twenty-fifth Dynasty (`eg-kush`) | `eg-481`–`eg-490` | 10 | 59 | 50 | — |
+| B50 | Kush and the Twenty-fifth Dynasty (`eg-kush`) | `eg-491`–`eg-500` | 10 | 64 | 50 | — |
+| B51 | Kush and the Twenty-fifth Dynasty (`eg-kush`) / The Late Period (`eg-late-period`) | `eg-501`–`eg-510` | 10 | 64 | 56 | — |
+| B52 | The Late Period (`eg-late-period`) | `eg-511`–`eg-520` | 10 | 61 | 79 | — |
+| B53 | The Late Period (`eg-late-period`) | `eg-521`–`eg-530` | 10 | 61 | 51 | — |
+| B54 | The Late Period (`eg-late-period`) | `eg-531`–`eg-540` | 10 | 65 | 49 | — |
+| B55 | The Late Period (`eg-late-period`) | `eg-541`–`eg-550` | 10 | 62 | 46 | — |
+| B56 | The Late Period (`eg-late-period`) | `eg-551`–`eg-560` | 10 | 61 | 64 | — |
+| B57 | Ptolemaic Egypt (`eg-ptolemaic`) | `eg-561`–`eg-570` | 10 | 68 | 60 | — |
+| B58 | Ptolemaic Egypt (`eg-ptolemaic`) | `eg-571`–`eg-580` | 10 | 59 | 60 | — |
+| B59 | Ptolemaic Egypt (`eg-ptolemaic`) | `eg-581`–`eg-590` | 10 | 66 | 55 | — |
+| B60 | Ptolemaic Egypt (`eg-ptolemaic`) | `eg-591`–`eg-600` | 10 | 65 | 47 | — |
+| B61 | Ptolemaic Egypt (`eg-ptolemaic`) / Roman Egypt (`eg-roman`) | `eg-601`–`eg-610` | 10 | 61 | 58 | — |
+| B62 | Roman Egypt (`eg-roman`) | `eg-611`–`eg-620` | 10 | 63 | 51 | — |
+| B63 | Roman Egypt (`eg-roman`) | `eg-621`–`eg-630` | 10 | 68 | 64 | — |
+| B64 | Roman Egypt (`eg-roman`) | `eg-631`–`eg-640` | 10 | 63 | 60 | — |
+| B65 | Christian Egypt and the end (`eg-late-antique`) | `eg-641`–`eg-650` | 10 | 69 | 71 | — |
+| B66 | Christian Egypt and the end (`eg-late-antique`) | `eg-651`–`eg-660` | 10 | 65 | 64 | — |
+| B67 | Gods and religion (`eg-religion`) | `eg-661`–`eg-670` | 10 | 76 | 35 | — |
+| B68 | Gods and religion (`eg-religion`) | `eg-671`–`eg-680` | 10 | 72 | 44 | — |
+| B69 | Gods and religion (`eg-religion`) | `eg-681`–`eg-690` | 10 | 66 | 35 | — |
+| B70 | Gods and religion (`eg-religion`) | `eg-691`–`eg-700` | 10 | 63 | 44 | — |
+| B71 | Gods and religion (`eg-religion`) | `eg-701`–`eg-710` | 10 | 63 | 53 | — |
+| B72 | Myth and cosmology (`eg-myth`) | `eg-711`–`eg-720` | 10 | 65 | 36 | — |
+| B73 | Myth and cosmology (`eg-myth`) | `eg-721`–`eg-730` | 10 | 66 | 48 | — |
+| B74 | Myth and cosmology (`eg-myth`) | `eg-731`–`eg-740` | 10 | 60 | 40 | — |
+| B75 | Death, burial and the afterlife (`eg-death`) | `eg-741`–`eg-750` | 10 | 67 | 36 | — |
+| B76 | Death, burial and the afterlife (`eg-death`) | `eg-751`–`eg-760` | 10 | 64 | 41 | — |
+| B77 | Death, burial and the afterlife (`eg-death`) | `eg-761`–`eg-770` | 10 | 69 | 66 | — |
+| B78 | Death, burial and the afterlife (`eg-death`) | `eg-771`–`eg-780` | 10 | 58 | 50 | — |
+| B79 | Death, burial and the afterlife (`eg-death`) | `eg-781`–`eg-790` | 10 | 59 | 54 | — |
+| B80 | Kingship and the state (`eg-kingship`) | `eg-791`–`eg-800` | 10 | 69 | 62 | — |
+| B81 | Kingship and the state (`eg-kingship`) | `eg-801`–`eg-810` | 10 | 64 | 43 | — |
+| B82 | Kingship and the state (`eg-kingship`) | `eg-811`–`eg-820` | 10 | 59 | 48 | — |
+| B83 | Kingship and the state (`eg-kingship`) / Society and everyday life (`eg-society`) | `eg-821`–`eg-830` | 10 | 62 | 41 | — |
+| B84 | Society and everyday life (`eg-society`) | `eg-831`–`eg-840` | 10 | 61 | 50 | — |
+| B85 | Society and everyday life (`eg-society`) | `eg-841`–`eg-850` | 10 | 71 | 35 | — |
+| B86 | Society and everyday life (`eg-society`) | `eg-851`–`eg-860` | 10 | 69 | 45 | — |
+| B87 | Society and everyday life (`eg-society`) / Land, trade and the economy (`eg-economy`) | `eg-861`–`eg-870` | 10 | 63 | 55 | — |
+| B88 | Land, trade and the economy (`eg-economy`) | `eg-871`–`eg-880` | 10 | 58 | 40 | — |
+| B89 | Land, trade and the economy (`eg-economy`) | `eg-881`–`eg-890` | 10 | 64 | 55 | — |
+| B90 | Writing and literature (`eg-writing`) | `eg-891`–`eg-900` | 10 | 67 | 60 | — |
+| B91 | Writing and literature (`eg-writing`) | `eg-901`–`eg-910` | 10 | 68 | 37 | — |
+| B92 | Writing and literature (`eg-writing`) | `eg-911`–`eg-920` | 10 | 59 | 70 | — |
+| B93 | Writing and literature (`eg-writing`) | `eg-921`–`eg-930` | 10 | 60 | 38 | — |
+| B94 | Art and architecture (`eg-art`) | `eg-931`–`eg-940` | 10 | 66 | 59 | — |
+| B95 | Art and architecture (`eg-art`) | `eg-941`–`eg-950` | 10 | 62 | 45 | — |
+| B96 | Art and architecture (`eg-art`) | `eg-951`–`eg-960` | 10 | 68 | 53 | — |
+| B97 | Art and architecture (`eg-art`) | `eg-961`–`eg-970` | 10 | 61 | 55 | — |
+| B98 | Science, medicine and technology (`eg-science`) | `eg-971`–`eg-980` | 10 | 71 | 68 | — |
+| B99 | Science, medicine and technology (`eg-science`) | `eg-981`–`eg-990` | 10 | 70 | 67 | — |
+| B100 | Science, medicine and technology (`eg-science`) | `eg-991`–`eg-1000` | 10 | 65 | 46 | — |
+## Running a batch (the harness, `.claude/wh-refine/`)
+
+The World History harness, run with `REFINE_PREFIX=eg-`. It keeps its working files in a scratch directory
+**outside the repo** (`WH_S`).
+
+1. `REFINE_PREFIX=eg- WH_S=/path/to/scratch node .claude/wh-refine/prep.js 1 100` writes `cur/<id>.json` (the
+   card and its glossary entry as they stand), `index.tsv` (every `eg-` card's answer and question, for
+   sibling checks) and empty `out/` and `pages/`. Snapshot the protected cards' `answerDate`, `undatable` and
+   `timeline` to `$WH_S/protected.json` from main before any draft.
+2. Copy `.claude/wh-refine/ADDENDUM-eg.md` to `$WH_S/ADDENDUM.md` and add to it as lessons arrive; write one
+   `$WH_S/AGENT.md` (paths, reading order, the protected list, the spellings and the myth register, the hard
+   rules, the hunt list, the hosts, and a running USED CLUES list) and one notes file, one line per pair.
+3. One general-purpose agent per **two** cards, never more than ten at once (count the running ones before
+   every launch). An agent saves every cited page to `pages/<id>-s<N>.txt`, writes `out/<id>.json` and runs
+   `REFINE_PREFIX=eg- WH_S=… node .claude/wh-refine/precheck.js <id>` until it says OK.
+4. **Read every draft yourself before applying** (`node .claude/wh-refine/show.js $WH_S/out/<id>.json`):
+   questions, date line (none on a protected card; each year checked against the saved pages, not just the
+   quotes), the house spellings, the story told as the register tells it, and the glossary draft's footnote
+   numbers against its own source list (an overflow stops `apply.js` mid-batch).
+5. `REFINE_PREFIX=eg- WH_S=… .claude/wh-refine/batch.sh 1 10` applies the ten drafts and runs the audit,
+   `check-questions`, `check-cards` and `check-citations`. Never two `batch.sh` at once; confirm a stopped run
+   is gone before restarting. Then verify the batch field by field against its drafts, the protected diff, the
+   spellings checker, the ledger, chronology rows and pins, pictures to redo, `check-docs`, `split-cards
+   --check`, `test-card-plans`, `check-style`; commit and push.
+
+**Hosts on 2026-11-29** (one curl each): IFAO (BIFAO), Persée, archive.org, the Thesaurus Linguae Aegyptiae,
+the Museo Egizio's collection, the Louvre's collections, the Cleveland Museum, the Art Institute's API, Europe
+PMC and escholarship.org (202, a bot check to pass) answer. The British Museum, the Rijksmuseum van Oudheden's
+site, the Royal Society's journal pages and ctext.org answered 403; the Metropolitan's collection pages and the
+Brooklyn Museum answered 429; Wikimedia Commons answered 429 and 200 by turns and Wikipedia's API 429, so
+pictures and locators were paused.
+
+## Pictures to redo
+
+Wikimedia answered 429 to the session's test calls, so no picture was re-checked; each batch adds a line per
+card saying whether its current picture looks wrong from its title, description and credit, or that it has
+none.
+
+## Glossary candidates
+
+Terms a batch found it needed and did not write, for the owner.
+
+## Ledger
+
+Newest last. Each entry says what changed, what was refused and why, and which of the rules no checker can see
+were read by eye: confusability with siblings, legend told as legend, the dig against the past, the spellings,
+the myth register, and the protected lines.
+
+### Batch 0 — tooling (2026-11-29)
+
+Shipped `eg-audit.js`, `check-eg-spellings.js`, `ADDENDUM-eg.md`, this file and `docs/egypt-chronology.md`.
+`greece-audit.js`, `cnh-audit.js` and `rm-audit.js` are untouched. The harness runs with `REFINE_PREFIX=eg-`
+unchanged (`cfg.js`, `prep.js`, `precheck.js`, `batch.sh` and `apply.js` take the prefix as they are; `prep.js 1
+100` wrote 100 card files and an index of all 1000 cards). **The protected-lines decision**: the person-date
+thread covers `eg-` (136 individuals listed, 45 templated), so the first hundred's twelve individuals and
+rulers are protected as China's were. Nothing on any card changed.
+
+**The spellings baseline** (`check-eg-spellings.js`, 2026-11-29): 76 variants of the house forms; 1000 card(s) read, 45 with a variant; 89 hit(s) in all. Over `eg-001`–`eg-100`, 7 cards and 13 hits: "Tosorthros" (Manetho's form of Djoser) in `eg-092`'s and `eg-095`'s backgrounds, with "Mencheres" and "Imouthes" on `eg-095`; "Suphis" and "Soris" (Manetho's forms) in `eg-098`'s second phrasing and background and in `eg-099`'s background; "Snefru" and "Fayum" in titles not set in italics in the source lists of `eg-018`, `eg-096`, `eg-099` and `eg-100`. Eighteen `egypt` glossary entries carry a variant: some are legitimate and are left (`Sesostris` is Herodotus's legendary king; `Fayum_mummy_portraits` is the English name of the portraits), the rest are corrected when their cards' batches reach them.
