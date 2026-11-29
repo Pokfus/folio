@@ -279,7 +279,7 @@ notes not counted); batches are done in plan order unless the user says otherwis
 
 | batch | deck | cards | n | sources | findings | state |
 |---|---|---|---|---|---|---|
-| B1 | The Nile before the pharaohs (`eg-prehistory`) | `eg-001`–`eg-010` | 10 | 53 | 41 | to do |
+| B1 | The Nile before the pharaohs (`eg-prehistory`) | `eg-001`–`eg-010` | 10 | 53 | 41 | **done 2026-11-29** |
 | B2 | The Nile before the pharaohs (`eg-prehistory`) | `eg-011`–`eg-020` | 10 | 59 | 51 | to do |
 | B3 | The Nile before the pharaohs (`eg-prehistory`) / Predynastic Egypt (`eg-predynastic`) | `eg-021`–`eg-030` | 10 | 69 | 63 | to do |
 | B4 | Predynastic Egypt (`eg-predynastic`) | `eg-031`–`eg-040` | 10 | 68 | 45 | to do |
@@ -416,6 +416,7 @@ pictures and locators were paused.
 Wikimedia answered 429 to the session's test calls, so no picture was re-checked; each batch adds a line per
 card saying whether its current picture looks wrong from its title, description and credit, or that it has
 none.
+- B1: `eg-001` ok (MODIS view of the valley strip against the desert); `eg-002` ok (ISS night view of the Nile); `eg-003` **replace** (shows the Roda nilometer, `eg-085`'s subject, not the flood); `eg-004` **replace** (the Narmer Palette is `eg-050`'s subject; a *sema-tawy* relief or the double crown would show the term); `eg-005` ok; `eg-006` ok; `eg-007` ok; `eg-008` **replace** (one well in the Wadi Hammamat, `eg-088`'s subject); `eg-009` ok; `eg-010` ok (Gilf Kebir cattle paintings, acceptable).
 
 ## Glossary candidates
 
@@ -437,3 +438,45 @@ thread covers `eg-` (136 individuals listed, 45 templated), so the first hundred
 rulers are protected as China's were. Nothing on any card changed.
 
 **The spellings baseline** (`check-eg-spellings.js`, 2026-11-29): 76 variants of the house forms; 1000 card(s) read, 45 with a variant; 89 hit(s) in all. Over `eg-001`–`eg-100`, 7 cards and 13 hits: "Tosorthros" (Manetho's form of Djoser) in `eg-092`'s and `eg-095`'s backgrounds, with "Mencheres" and "Imouthes" on `eg-095`; "Suphis" and "Soris" (Manetho's forms) in `eg-098`'s second phrasing and background and in `eg-099`'s background; "Snefru" and "Fayum" in titles not set in italics in the source lists of `eg-018`, `eg-096`, `eg-099` and `eg-100`. Eighteen `egypt` glossary entries carry a variant: some are legitimate and are left (`Sesostris` is Herodotus's legendary king; `Fayum_mummy_portraits` is the English name of the portraits), the rest are corrected when their cards' batches reach them.
+
+### B1 — `eg-001`–`eg-010`, The Nile before the pharaohs: Kemet to the African humid period (2026-11-29)
+
+All ten re-researched from scratch by five agents, two cards each, under `.claude/wh-refine/BRIEF.md`, the Egypt
+addendum and the run's `AGENT.md` (which reached the first agents only mid-run: the lead had written it outside the
+scratch directory; each was sent it and brought its notes into line); every quoted passage was matched against its
+saved page by `precheck.js`, every draft went through `add-card.js --dry-run`, the audit and the spellings checker,
+and every draft was read by eye before `batch.sh` applied it. All 96 cited URLs (61 distinct) answered 2xx; every
+field of every card and glossary entry was compared with its draft after the apply and matched. **Pictures and
+locators were not touched** (Wikimedia and Wikipedia answered 429). Six glossary entries were rewritten (`Kemet`,
+`Nile`, `Flooding_of_the_Nile` — which gained the alias "inundation", the card's answer —, `Upper_and_Lower_Egypt`,
+`Faiyum_Oasis`, `Kharga_Oasis`). **The old cards leaned on Breasted's 1905 *History* for figures he never gave or
+that time has replaced, and dated places by other events**: `eg-004` dated the Two Lands by "Unification c. 3100
+BCE", `eg-006` the Faiyum by its first settlers, `eg-010` the humid period by a span no page prints and a row naming
+Mareotis.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-001` Kemet | 7 | 5 → 8 | Rewritten around the word: Kemet and Deshret (Ikram, Darnell), the name stretching to the whole country, Herodotus 2.12 and Plutarch's Chemia; Breasted's 1905 figures (26,000 km², 10–12 m of silt) and a Strabo line about Egypt's shape dropped |
+| `eg-002` Nile | 9 | 6 → 9 | Basin 2,870,000 km² in 11 countries (Abdelmohsen 2024) for Lyons 1906; the glossary's unhedged 'longest river in the world' dropped; Herodotus 2.5's 'the river's gift' given as his own verdict on the priests' account |
+| `eg-003` inundation | 8 | 5 → 8 | Breasted's unsourced flood heights replaced by those carved on Senusret I's jubilee kiosk at Karnak (Uphill); the season Akhet, flood-based tax and famine added; the nilometer left to eg-085; the glossary given the alias "inundation" |
+| `eg-004` Two Lands | 7 | 6 → 7 | The line "Unification c. 3100 BCE" emptied (a concept; `undatable`); Breasted's two predynastic kingdoms given as a superseded modern view (Campagno), the doubled crowns, treasuries and titles from Servajean, Kuhlmann and Katary |
+| `eg-005` Nile Delta | 8 | 5 → 8 | Herodotus 2.5's "the river's gift" for 2.17; the delta told as a place — the dried Pelusiac branch at Avaris, the 42% of Egyptians living on it, subsidence and erosion since the Aswan dam — rather than mainly as sediment budgets |
+| `eg-006` Faiyum | 7 | 5 → 7 | The line emptied (it dated the depression by its first settlers, with "from" values); three phrasings that clashed with `eg-020`, `eg-185` and `eg-579` replaced; the unsourced 238 km² lake area dropped; the Middle Kingdom reclamation hedged as one view |
+| `eg-007` Western Desert | 7 | 6 → 8 | Material belonging to siblings cut (the rainfall dispute and the dust to `eg-010`, Herodotus's salt ridge to `eg-009`); "much the larger desert" and Breasted's Nile-fed oases dropped; the oases' fossil groundwater, Strabo's "auases", rock art, the Abu Ballas depots and today's dunes added; Breasted cited from the 1905 first edition, not a renewed 1909 reprint |
+| `eg-008` Eastern Desert | 7 | 5 → 8 | The Turin map (`eg-389`), Breasted's Isesi and Punt and an "earliest mining anywhere" aside dropped; the hard stones, the Gold of Coptos, bekhen stone, the boat rock art (its nomad makers hedged), galena from Gebel el-Zeit and Strabo's Coptos road added |
+| `eg-009` Kharga Oasis | 6 | 5 → 6 | The Romans' Oasis Magna was Kharga and Dakhla together (Grimal [in French]), not Kharga alone, on the card and in its glossary; Herodotus's 'city of Oasis' as Kharga hedged as a modern reading; Breasted dropped; the Persian-army angle left to eg-563 |
+| `eg-010` African humid period | 6 | 5 → 8 | One row, c. 14,500 – 5,000 BP (Peeters 2026), for an unsourced 15,000 – 5,500 BP and a row naming Mareotis; agrees with wh-151 and the glossary; the Faiyum date given with its winter-rain caveat; an unsourced closing claim dropped |
+
+Read by eye. **Confusability**: material moved to its own card — the humid period's rainfall dispute and dust to
+`eg-010` (out of `eg-007`), Herodotus's salt ridge to `eg-009`, the Turin map to `eg-389` and Hammamat to `eg-088`
+(out of `eg-008`), the nilometer to `eg-085` (out of `eg-003`), the Cambyses story to `eg-563` (out of `eg-009`);
+`eg-006`'s three phrasings clashed with `eg-020`, `eg-185` and `eg-579` and were replaced. **The dig against the past**:
+`eg-001` is now about the word, not Breasted's survey figures. **Chronology**: only `eg-010` carries a line (the
+palaeoclimate range, not the conventional chronology); its timeline was moved to the new span with `set-timeline.js`
+(`-12550` to `-3050`). **Spellings**: no hit in the ten cards before or after. **Myth register**: Herodotus on the
+Nile and the Delta confirmed for 2.5 ("the river's gift", his own verdict endorsing the priests' account, Godley's
+Loeb 1920: `eg-002`, `eg-005`); `eg-003` cites 2.19 (the hundred days from the solstice), `eg-001` 2.12 (the black,
+crumbling earth). New rows proposed: Plutarch's "Chemia" (*On Isis and Osiris* 33, `eg-001`); Herodotus's "city of
+Oasis" as Kharga (a modern identification, `eg-009`). **Overlap**: `wh-151` (c. 14,500 – 5,000 BP) agrees with
+`eg-010`. **For the owner**: `eg-004` carries a region locator on a concept card (left; locators paused); Herodotus's
+own date (c. 430 BCE) is printed on none of the pages saved, so the cards name him without a year.

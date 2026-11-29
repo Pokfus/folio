@@ -185,6 +185,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 
 | event | the collection says | source |
 |---|---|---|
+| the African humid period (palaeoclimate, not the conventional chronology) | c. 14,500 – 5,000 BP | Peeters and others 2026 (`eg-010`); agrees with `wh-151` |
 
 ## Chronology pins
 
@@ -204,4 +205,5 @@ eg-093: 2686; 2667
 eg-095: 2686; 2667
 eg-097: 2667
 eg-099: 2613; 2589
+eg-010: 14,500; 5,000
 ```

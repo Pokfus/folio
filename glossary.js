@@ -22550,7 +22550,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Pompeia_Plotina": ["Plotina"],
 "Trajan's_Forum": ["Forum of Trajan"],
 "Kemet": ["Black Land"],
-"Flooding_of_the_Nile": ["Nile flood","Nile inundation","annual inundation"],
+"Flooding_of_the_Nile": ["Nile flood","Nile inundation","annual inundation","inundation"],
 "Upper_and_Lower_Egypt": ["Two Lands"],
 "Faiyum_Oasis": ["Faiyum","Fayum","Fayoum","Faiyum Depression"],
 "Western_Desert": ["Libyan Desert"],
