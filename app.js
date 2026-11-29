@@ -13387,6 +13387,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Freud stands 36.7 off, Descartes 37.4, Darwin 41.9 and James 66.3. It reads 4.62:1 on the tightest light
      paper. */
   "Edward L. Thorndike": "#724560",
+  /* Nov 2026, adding Franklin's Autobiography, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85,
+     4.5:1 on all forty-five light papers; a sweep of the cube at a step of 3, which tops out at 14.2). THE EURIPIDES
+     TEST: held 25 or more from the books read beside Franklin (Paine, Jefferson, Washington, Douglass, Rousseau,
+     Voltaire), the sweep's best is this deep navy, 13.3 from Pausanias, its nearest, not read beside him; the
+     nearest of those six stands 25.7 off. */
+  "Benjamin Franklin": "#00305D",
   /* Nov 2026, adding Memory, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-five light papers, cards and second papers, 22 or more from the fifteen light inks; a sweep of the cube
      at a step of 3). THE EURIPIDES TEST: first taken as a deep green, which Pavlov's row (merged the same day, the
@@ -13438,6 +13444,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Breasted. It reads 6.73:1 on the tightest light paper. (A plum first taken for this row stood 9.2 from Petrie's
      tales, placed the same day.) */
   "James Henry Breasted": "#06451E",
+  /* Nov 2026, adding Bradford's Of Plymouth Plantation, measured as the rows above (CIE76 over L 12.3–47.8, chroma
+     18–85, 4.5:1 on all forty-three light papers, cards and second papers; a sweep of the cube at a step of 3
+     against the 94 colours placed, which tops out at 13.8). THE EURIPIDES TEST: the sweep's best is this dark
+     brown, 13.8 from Bede, not a book read beside Bradford, while the American books he is read beside stand far
+     off — Tocqueville 28.5, Douglass 31.3, Jefferson 36.1, Franklin 48.1, Paine 53.2, the King James Bible 70.0.
+     (An oxblood first taken stood 11.6 from Tocqueville, placed the same day.) It reads 7.15:1 on the tightest
+     light paper. */
+  "William Bradford": "#48331E",
   /* Nov 2026, adding the Constitution, the Bill of Rights and Washington's Farewell Address, measured as the rows
      above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three light papers, cards and second papers,
      22 or more from the fifteen light inks; a sweep of the cube at a step of 3, each row then counted as shelf for
@@ -13455,10 +13469,26 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Confucius and Mencius; the blue, swept after it, 17.9, and 63 from both. */
   "Xunzi": "#C9002A",
   "Mozi": "#0060CC",
-  /* Nov 2026, adding the Journals of Lewis and Clark: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on
-     every light paper and card in styles.css), maximising the CIE76 distance from every ink above: 14.2 from its
-     nearest, 9.77:1 on the tightest light paper. */
-  "Meriwether Lewis and William Clark": "#391518",
+  /* Nov 2026, adding The Federalist Papers: a sweep of the cube at a step of 3 over L 12.3–47.8, chroma 18–85, 4.5:1
+     on all forty-three light papers, papers-2 and cards in styles.css, maximising the CIE76 distance from the 95 inks
+     in this table. (An oxblood first taken stood 11.6 from Tocqueville's wine, placed the same day.) THE EURIPIDES
+     TEST: held 19 or more from the books read beside it — Paine, Jefferson, Hobbes, Rousseau, Voltaire, Machiavelli,
+     More, Washington, the Constitution, the Bill of Rights, Marx and Engels, Douglass, Tocqueville, Franklin and
+     Bradford — the best is this crimson, 12.7 from Descartes, 12.8 from Aristophanes, none read beside it; its
+     nearest of those are More 24.4 and Paine 24.6. It reads 5.10:1 on the tightest light paper. */
+  "Alexander Hamilton, James Madison and John Jay": "#99151B",
+  /* Nov 2026, adding Democracy in America, measured as the Xunzi's rows (a sweep of the cube at a step of 3 over
+     L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three light papers and cards, maximising the CIE76 distance from
+     the 92 inks in this table; the light-ink test not rerun). THE EURIPIDES TEST: held 19 or more from the books read
+     beside it — Jefferson, Hobbes, Rousseau, Voltaire, Paine, Washington, the Constitution, the Bill of Rights, Marx
+     and Engels, Douglass — the best is this deep wine, 13.3 from Beowulf, not a book read beside Tocqueville. It
+     reads 9.67:1 on the tightest light paper. */
+  "Alexis de Tocqueville": "#3C1227",
+  /* Nov 2026, adding the Journals of Lewis and Clark: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 96 inks above
+     (a maroon first taken stood beside Tocqueville's wine, placed the same day): 13.6 from its nearest, 9.56:1 on the
+     tightest light paper. */
+  "Meriwether Lewis and William Clark": "#211B4B",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -18345,6 +18375,45 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "Sui_dynasty", "Evolution", "Taste", "Pathology", "Psychology"],
     },
     {
+      id: "franklin-autobiography",
+      title: "The Autobiography of Benjamin Franklin",
+      author: "Benjamin Franklin",
+      written: "1771–1790",
+      year: 1771,
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Pine's notes are of 1916
+      glossUntil: 1916,
+      /* NO `translator`: written in English. */
+      edition: "Autobiography of Benjamin Franklin, ed. Frank Woodworth Pine, Henry Holt and Company, New York, 1916",
+      /* Franklin's text is out of copyright everywhere; Pine's notes are public domain in the US (1916). See
+         .claude/fetch-book.js. */
+      rights:
+        "Public domain. Benjamin Franklin wrote the Autobiography between 1771 and 1790 and died in 1790, so his " +
+        "text is out of copyright everywhere; Frank Woodworth Pine's notes are public domain in the United States, " +
+        "where Henry Holt published this edition in 1916. The text is Project Gutenberg's transcription of it.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/20203",
+      /* NO `origLang`: the book is English. Pine's nineteen chapters, whose Roman numeral opens each title. */
+      chapterWord: "Chapter",
+      count: 19,
+      total: 19,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 19 chapters
+         (every `.ttip`, 95 keys, Nov 2026). NAMESAKES: Mr. Canton the electrician, Messrs. Onion and Russel, Lyons the
+         surgeon, Abram Taylor, Lord Baltimore, and William Bradford the Philadelphia printer, not the Plymouth
+         governor. PLACES OF THE SAME NAME: Alexandria and York are the towns in Virginia and Pennsylvania, the College
+         of Cambridge is Harvard's, the Jersey Market and Water-street are Philadelphia's, St. George's is the Channel.
+         WORDS OF TITLES AND ORDINARY WORDS: Plain Truth, Young's Satires, a China bowl, Natural Philosophy, the Royal
+         Academy of Sciences, the President of the (Privy) Council, a West India captain, and Providence, which in the
+         epitaph and elsewhere is God's, not the town. THE BIBLE'S AND THE 1700s': the flesh-pots of Egypt; Canada,
+         Germany, Italy and Holland are New France, the German and Italian lands and the Dutch Republic, and the
+         Commons of 1757 are Great Britain's, before the United Kingdom of 1801. */
+      glossOff: ["Guangzhou", "Onion", "Lyon", "Abraham", "Baltimore", "William_Bradford_(governor)", "Alexandria",
+        "York", "Cambridge", "Jersey", "Water", "Saint_George's", "Truth", "Satire", "China", "Philosophy", "Academy",
+        "Council", "India", "Providence", "Egypt", "Canada", "Germany", "Italy", "Netherlands",
+        "House_of_Commons_of_the_United_Kingdom"],
+    },
+    {
       id: "thorndike-animal-intelligence",
       title: "Animal Intelligence",
       subtitle: "Experimental Studies",
@@ -18614,6 +18683,81 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       glossOff: ["General_Government", "Providence", "Madison", "Johannes_Gutenberg"],
     },
     {
+      id: "federalist-papers",
+      title: "The Federalist Papers",
+      subtitle: "A Collection of Essays, Written in Favor of the New Constitution",
+      author: "Alexander Hamilton, James Madison and John Jay",
+      // printed in New York newspapers from 27 October 1787 into 1788; collected by M'Lean in 1788
+      written: "1787–1788",
+      year: 1787,
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator` — written in English, so the rights box names the printing instead. */
+      edition:
+        "The Fœderalist, reprinted from the original text, with an historical introduction and notes by Henry B. " +
+        "Dawson, vol. I, Charles Scribner, New York, 1863",
+      /* A LIMIT ON NOTHING: essays of 1787–88 in an edition of 1863 (Dawson d. 1889), validated on Wikisource.
+         Dawson's order and numbers are the newspapers'; each title gives the modern number where it differs.
+         See .claude/fetch-book.js. */
+      rights:
+        "Public domain. The Federalist was published in New York newspapers in 1787 and 1788 and its three authors " +
+        "died long ago; Henry B. Dawson's edition of it was printed in New York in 1863, and he died in 1889, so it " +
+        "is out of copyright everywhere. The text is the validated Wikisource transcription of Dawson's edition.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Federalist_(Dawson)",
+      /* NO `origLang`. 84 parts: Dawson prints as one essay what modern editions divide into Nos. 32 and 33. */
+      chapterWord: "Part",
+      count: 84,
+      total: 84,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 84 parts
+         (every `.ttip`, Nov 2026). NEW YORK is the State, to whose people every essay is addressed, not the city;
+         New-York's YORK is not the English city; the EXECUTIVE COUNCIL is a state's, not Hong Kong's; a COMMONWEALTH
+         is a republic, not the Commonwealth of Nations; a CANTON is Swiss, not the Chinese city; TALENTS are gifts and
+         TRUTH a virtue; WYOMING is the valley Connecticut and Pennsylvania disputed, and CAMBRIDGE a district of New
+         York, not the state or the English town; MADISON is the man, not the city in Wisconsin, and PROVIDENCE
+         divine. GERMANY, HOLLAND, ITALY, CANADA, TURKEY and INDIA are 1787's — the German lands, the Dutch Republic,
+         the Italian states, the British province, the Ottoman Empire and the Mughal Indies — and EGYPT and SYRIA the
+         Hellenistic kingdoms, not the modern states. */
+      glossOff: ["New_York_City", "York", "Executive_Council_of_Hong_Kong", "Commonwealth_of_Nations", "Guangzhou",
+        "Talent_(measurement)", "Truth", "Wyoming", "Cambridge", "Madison", "Providence", "Germany", "Netherlands",
+        "Italy", "Canada", "Turkey", "India", "Egypt", "Syria"],
+    },
+    {
+      id: "tocqueville-democracy-in-america",
+      title: "Democracy in America",
+      author: "Alexis de Tocqueville",
+      written: "1835–1840",
+      year: 1835,
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      translator: "Henry Reeve",
+      edition: "Henry Reeve's translation, in a later printing whose added notes are dated 1861, 1874 and 1875 (Project Gutenberg's etexts of 1997, which do not name it)",
+      /* No limit to state: Tocqueville d. 1859, Reeve d. 1895. Gutenberg's two etexts (815, 816) name no printing;
+         notes dated 1861, 1874 and 1875 and a census of 1890 show a later one. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Alexis de Tocqueville published Democracy in America in Paris in 1835 and 1840 " +
+        "and died in 1859; Henry Reeve's translation appeared in London in the same years, and Reeve died in " +
+        "1895. The text is Project Gutenberg's transcription of the two volumes, from a later printing of " +
+        "Reeve's translation.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/815",
+      /* NO `origLang`: the French is not set beside it. Ninety-seven sections — the first volume's Introductory
+         Chapter, eighteen chapters and Conclusion; the Preface to the Second Part and the second volume's 75
+         chapters, numbered afresh in each of its four parts; and the appendix — so each title opens with its
+         chapter's numeral in its part. The parts keep the etext's own names for Volume II's divisions. */
+      chapterWord: "Section",
+      count: 97,
+      total: 97,
+      parts: [
+        { n: 1, label: "Volume I", note: "1835 — the Introductory Chapter, chapters I–XVIII and the Conclusion: the township, the Constitution, the majority, the three races" },
+        { n: 2, label: "Book Two, Section I", note: "1840 — the Preface and chapters I–XXI: democracy and the intellect — belief, religion, science, the arts, literature, language" },
+        { n: 3, label: "Book Two, Section II", note: "Chapters I–XX: democracy and the feelings — equality, individualism, associations, interest rightly understood" },
+        { n: 4, label: "Book Three", note: "Chapters I–XXVI: democracy and manners — servants, the family, women, honour, ambition, armies and war" },
+        { n: 5, label: "Book Four", note: "Chapters I–VIII: democracy and political society — centralisation and the despotism democracies should fear" },
+        { n: 6, label: "Appendix", note: "The notes A–Z to the first volume" },
+      ],
+    },
+    {
       id: "marx-communist-manifesto",
       title: "The Communist Manifesto",
       subtitle: "Manifesto of the Communist Party",
@@ -18827,6 +18971,35 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          god; YUAN is a person's name, not the dynasty; SUI the pearl of Duke Sui; CHUANG King Chuang of Ch‘u, not the
          Zhuang people; the MIDDLE KINGDOM is China, not Egypt's; MICHIGAN is the university whose copy was scanned. */
       glossOff: ["Shu_(Egyptian_god)", "Yuan_dynasty", "Sui_dynasty", "Zhuang_people", "Middle_Kingdom_of_Egypt", "Michigan"],
+    },
+    {
+      id: "bradford-plymouth-plantation",
+      title: "Of Plymouth Plantation",
+      subtitle: "Bradford's History of the Plymouth Colony",
+      author: "William Bradford",
+      written: "1630–1651",
+      year: 1630,
+      tradition: "Renaissance and early modern",
+      form: "History",
+      /* NO `translator`: written in English. */
+      edition: "Bradford's History \"Of Plimoth Plantation\", from the original manuscript, Wright & Potter Printing Co., State Printers, Boston, 1898",
+      /* No limit to state: written 1630–1651 by a man who died in 1657, printed in 1898. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. William Bradford wrote this history between 1630 and 1651 and died in 1657, and " +
+        "this printing of it was made by the Commonwealth of Massachusetts in 1898. The text is Project " +
+        "Gutenberg's proofread transcription of the 1898 printing.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/24950",
+      /* NO `origLang`: the book is English. Book I's ten chapters, Book II's twenty-six years (1639 and 1640 are
+         one section, as Bradford heads them) and the Appendix. */
+      chapterWord: "Section",
+      count: 37,
+      total: 37,
+      parts: [
+        { n: 1, label: "Book I", note: "Chapters 1–10" },
+        { n: 2, label: "Book II", note: "The annals, 1620–1646" },
+        { n: 3, label: "Appendix" },
+      ],
     },
   ];
   const BOOK_BY_ID = {};
@@ -28568,6 +28741,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       text: "“I have no more than twenty acres of ground,” he replied, “the whole of which I cultivate myself with the help of my children; and our labour keeps off from us three great evils, idleness, vice, and want.”" },
     { book: "paine-common-sense", n: 2, t: "I. Of the Origin and Design of Government in general, with concise Remarks on the English Constitution", p: 1,
       text: "Society in every state is a blessing, but government even in its best state is but a necessary evil; in its worst state an intolerable one." },
+    { book: "tocqueville-democracy-in-america", n: 94, t: "VI. What Sort of Despotism Democratic Nations Have to Fear", p: 3,
+      text: "Above this race of men stands an immense and tutelary power, which takes upon itself alone to secure their gratifications, and to watch over their fate. That power is absolute, minute, regular, provident, and mild. It would be like the authority of a parent, if, like that authority, its object was to prepare men for manhood; but it seeks on the contrary to keep them in perpetual childhood: it is well content that the people should rejoice, provided they think of nothing but rejoicing." },
     { book: "marx-communist-manifesto", n: 5, t: "IV. Position of the Communists in Relation to the Various Existing Opposition Parties", p: 10,
       text: "The Communists disdain to conceal their views and aims. They openly declare that their ends can be attained only by the forcible overthrow of all existing social conditions. Let the ruling classes tremble at a Communistic revolution. The proletarians have nothing to lose but their chains. They have a world to win." },
     { book: "us-constitution", n: 1, t: "Preamble", p: 0,
