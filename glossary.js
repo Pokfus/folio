@@ -13516,7 +13516,21 @@ window.GLOSSARY = {
 "Tsushima_Island": "",
 "Ulleungdo": "",
 "Usan": "",
-"Veritable_Records_of_Sejong": ""
+"Veritable_Records_of_Sejong": "",
+"Anthemius_of_Tralles": "",
+"Classical_antiquity": "",
+"Indiana_Territory": "",
+"Isidore_of_Miletus": "",
+"Joseph_E._Johnston": "",
+"Madonna_(art)": "",
+"Paul_the_Silentiary": "",
+"Pendentive": "",
+"Quartzite": "",
+"Rappahannock_River": "",
+"Seokjang-ri": "",
+"Springfield,_Ohio": "",
+"Upland_South": "",
+"William_Berkeley_(governor)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20074,7 +20088,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Konstantin_Chernenko": "1911–1985",
 "Lev_Kamenev": "1883–1936",
 "Nobel_Peace_Prize": "1901–",
-"Veritable_Records_of_Sejong": "1454"
+"Veritable_Records_of_Sejong": "1454",
+"Anthemius_of_Tralles": "c. 474–534 CE",
+"Indiana_Territory": "1800–1816",
+"Joseph_E._Johnston": "1807–1891",
+"Paul_the_Silentiary": "6th century CE",
+"William_Berkeley_(governor)": "1605–1677"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29086,7 +29105,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Privolnoye,_Stavropol_Krai": ["Privolnoye"],
 "Takashima,_Nagasaki_(Kitamatsuura)": ["Takashima"],
 "Usan": ["Usan-guk"],
-"Veritable_Records_of_Sejong": ["Annals of King Sejong"]
+"Veritable_Records_of_Sejong": ["Annals of King Sejong"],
+"Joseph_E._Johnston": ["Joseph E. Johnston","Joseph Johnston"],
+"Madonna_(art)": ["Virgin and Child","Madonna and Child"],
+"Rappahannock_River": ["Rappahannock"],
+"Seokjang-ri": ["Seokjangni","Sokchangni"],
+"Upland_South": ["Upper South"],
+"William_Berkeley_(governor)": ["William Berkeley","Sir William Berkeley"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -42876,7 +42901,21 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Tsushima_Island": ["place","geography","japan","islands","korea","mongols"],
 "Ulleungdo": ["place","geography","korea","islands","silla","joseon"],
 "Usan": ["state","history","korea","silla","islands"],
-"Veritable_Records_of_Sejong": ["text","history","korea","joseon","chronicle"]
+"Veritable_Records_of_Sejong": ["text","history","korea","joseon","chronicle"],
+"Anthemius_of_Tralles": ["person","architecture","mathematics","history","byzantine empire","constantinople"],
+"Classical_antiquity": ["era","history","greece","rome","europe"],
+"Indiana_Territory": ["state","history","politics","indiana","united states"],
+"Isidore_of_Miletus": ["person","architecture","mathematics","history","byzantine empire","constantinople"],
+"Joseph_E._Johnston": ["person","history","warfare","civil war","united states"],
+"Madonna_(art)": ["concept","art","religion","christianity","history"],
+"Paul_the_Silentiary": ["person","literature","history","byzantine empire","constantinople"],
+"Pendentive": ["technology","architecture","building","history","byzantine empire"],
+"Quartzite": ["object","geology","science","archaeology"],
+"Rappahannock_River": ["place","geography","history","virginia","united states"],
+"Seokjang-ri": ["place","archaeology","prehistory","korea","asia"],
+"Springfield,_Ohio": ["city","history","geography","ohio","united states"],
+"Upland_South": ["place","history","politics","civil war","united states"],
+"William_Berkeley_(governor)": ["person","history","politics","colonial america","virginia","united states"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
