@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9304 | the title is the article |
+| `ok` | 9338 | the title is the article |
 | `redirect-variant` | 531 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 883 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 888 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 6 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 210 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 168 | only a disambiguation page; no link could be chosen |
+| `disambiguation` | 169 | only a disambiguation page; no link could be chosen |
 | `none` | 1308 | nothing matched; no link |
 
-**10854 of 12560 cards get a link.** The three "no link" rows are the honest state: a card whose
+**10893 of 12600 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (883)
+## Redirected to a differently named article — check each (888)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -402,7 +402,12 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-182` **Agrahara** → [Agraharam](https://en.wikipedia.org/wiki/Agraharam) (from `Agrahara`)
 - `in-190` **Abhijnanashakuntalam** → [Shakuntala (play)](https://en.wikipedia.org/wiki/Shakuntala_(play)) (from `Abhijnanashakuntalam`)
 - `in-200` **Maukhari dynasty** → [Maukharis of Kannauj](https://en.wikipedia.org/wiki/Maukharis_of_Kannauj) (from `Maukhari dynasty`)
+- `in-201` **Early medieval India** → [Middle kingdoms of India](https://en.wikipedia.org/wiki/Middle_kingdoms_of_India) (from `Early medieval India`)
+- `in-203` **Gurjara-Pratihara dynasty** → [Pratihara dynasty](https://en.wikipedia.org/wiki/Pratihara_dynasty) (from `Gurjara-Pratihara dynasty`)
+- `in-211` **Chandela dynasty** → [Chandela Empire](https://en.wikipedia.org/wiki/Chandela_Empire) (from `Chandela dynasty`)
 - `in-237` **Rashtrakuta dynasty** → [Rashtrakuta Empire](https://en.wikipedia.org/wiki/Rashtrakuta_Empire) (from `Rashtrakuta dynasty`)
+- `in-247` **Hoysala Empire** → [Hoysala Kingdom](https://en.wikipedia.org/wiki/Hoysala_Kingdom) (from `Hoysala Empire`)
+- `in-252` **Lingayatism** → [Lingayats](https://en.wikipedia.org/wiki/Lingayats) (from `Lingayatism`)
 - `in-280` **Chola bronzes** → [Chola art and architecture](https://en.wikipedia.org/wiki/Chola_art_and_architecture) (from `Chola bronze`)
 - `in-289` **Chola conquest of Anuradhapura** → [Chola conquest of the Anuradhapura Kingdom](https://en.wikipedia.org/wiki/Chola_conquest_of_the_Anuradhapura_Kingdom) (from `Chola conquest of Anuradhapura`)
 - `in-300` **Pandyan Civil War** → [Maravarman Kulasekara Pandyan I](https://en.wikipedia.org/wiki/Maravarman_Kulasekara_Pandyan_I) (from `Pandyan Civil War (1308-1323)`)
@@ -1067,7 +1072,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (168)
+## Disambiguation pages that could not be settled (169)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1158,6 +1163,7 @@ Pick the right article by hand, or leave the card without a link.
 - `gw-693` **Charlotte Amalie** — `Charlotte Amalie` is a disambiguation page; its links: `Charlotte Amalie of Hesse-Kassel`, `Princess Charlotte Amalie of Denmark`, `Charlotte Amalie, U.S. Virgin Islands`, `Charlotte Amalie High School`
 - `gw-697` **Saint John's** — `Saint John's` is a disambiguation page; its links: `St. John's, Antigua and Barbuda`, `Saint John, Antigua and Barbuda`, `St. Johns, Ontario`, `St. Johns, County Kildare`, `St. Johns, County Roscommon`, `St Johns Bush`
 - `in-048` **Jana** — `Jana` is a disambiguation page; its links: `Jana (Vedic period)`, `Jana of the Jungle`, `Bharatiya Jana Sangh`, `Jana Gana Mana (disambiguation)`, `Jana (brand)`, `Jana (film)`
+- `in-250` **Tagara** — `Tagara` is a disambiguation page
 - `in-283` **Sabha** — `Sabha` is a disambiguation page; its links: `Sabha District`, `Sabhā`, `Battle of Sabha`, `Lok Sabha`, `Pratinidhi Sabha`, `RBNS Sabha`
 - `in-287` **Nagaram** — `Nagaram` is a disambiguation page; its links: `Nagaram, Bapatla district`, `Nagaram, Medchal–Malkajgiri district`, `Nagaram, Suryapet district`, `Nagaram, Mamidikuduru mandal`, `Nagaram (2007 film)`, `Nagaram (2008 film)`
 - `jp-072` **Tenji** — `Tenji` is a disambiguation page; its links: `Emperor Tenji`
