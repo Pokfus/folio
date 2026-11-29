@@ -5,7 +5,7 @@
    centre, the registry kind ("coord" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e0dc2cbbcb3a07f5","counts":{"terms":1781,"points":1545,"countries":236,"windows":2582,"faces":445,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"359cf3485a3e3e1b","counts":{"terms":1782,"points":1546,"countries":236,"windows":2585,"faces":445,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -578,6 +578,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e0dc2cbbcb3a07f5","counts":
 "Haikou":"city:1159146977",
 "Hainan":"adm1:chn:cn-hi",
 "Haiti":"adm0:hti",
+"Hakata_Bay":"pl:q2344806",
 "Half_Dome":"pl:q925252",
 "Hall_of_Mental_Cultivation":"pl:q5642706",
 "Hamilton,_Bermuda":"city:1159151185",
@@ -2536,6 +2537,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e0dc2cbbcb3a07f5","counts":
 "Golden_Horde":[59.078,48.812,"polity","pol:golden_horde",1294,1.67],
 "Golden_Horn":[28.961,41.029,"gulf",0,0,0],
 "Gona,_Ethiopia":[39.233,12.233,"site",0,0,0],
+"Gori,_Georgia":[44.112,41.982,"coord",0,0,0],
 "Gorki_Leninskiye":[37.765,55.505,"coord",0,0,0],
 "Gorno-Altaysk":[85.96,51.96,"town",0,0,0],
 "Gortyn":[25.028,35.051,"town",0,0,0],
@@ -2601,6 +2603,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e0dc2cbbcb3a07f5","counts":
 "Haikou":[110.32,20.05,"city",0,0,0],
 "Hainan":[109.825,19.187,"admin1","adm1:chn:cn-hi",0,29.97],
 "Haiti":[-72.22,19.26,"country","adm0:hti",0,25.43],
+"Hakata_Bay":[130.373,33.632,"gulf",0,0,0],
 "Half_Dome":[-119.533,37.746,"mountain",0,0,0],
 "Hall_of_Mental_Cultivation":[116.389,39.918,"site",0,0,0],
 "Hall_of_Supreme_Harmony":[116.391,39.916,"coord",0,0,0],
@@ -3059,6 +3062,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e0dc2cbbcb3a07f5","counts":
 "Lucknow":[80.913,26.857,"city",0,0,0],
 "Ludus_Magnus":[12.495,41.89,"site",0,0,0],
 "Lugdunum":[4.819,45.76,"site",0,0,0],
+"Lumbini":[83.276,27.481,"coord",0,0,0],
 "Luoyang":[112.468,34.682,"city",0,0,0],
 "Lusaka":[28.281,-15.415,"capital",0,0,0],
 "Luxembourg":[6.08,49.73,"country","adm0:lux",0,40],
