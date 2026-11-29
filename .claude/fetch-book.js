@@ -24812,6 +24812,108 @@ const BOOKS = {
     // the base page cut in two, the cover and advertisements dropped, the centred heads — see manifestoPrep
     prep: "manifesto",
   },
+  "bradford-plymouth-plantation": {
+    title: "Of Plymouth Plantation",
+    // the manuscript's own head is "Of Plimoth Plantation"; the shelf uses the spelling every reader looks for
+    subtitle: "Bradford's History of the Plymouth Colony",
+    author: "William Bradford",
+    /* NO `translator`: written in English. */
+    edition: "Bradford's History \"Of Plimoth Plantation\", from the original manuscript, Wright & Potter Printing Co., State Printers, Boston, 1898",
+    written: "1630–1651",
+    year: 1630,
+    /* ---------- THE LICENCE, AND WHY THIS PRINTING ----------
+       Bradford wrote the history between 1630 and 1651 and died in 1657; this printing is the Commonwealth of
+       Massachusetts' of 1898, made "from the original manuscript" after its return from the Bishop of London's
+       library in 1897 (its own front matter). Public domain everywhere. English Wikisource has NO transcription
+       (searched, Nov 2026: its author page names only a scan of a schools edition), so the text is Project
+       Gutenberg's proofread transcription of the 1898 printing, ebook 24950 (Juliet Sutherland, Leonard Johnson
+       and the Online Distributed Proofreading Team). gutenberg.org was down for maintenance when it was added,
+       so `url` names the same file on PGLAF's own mirror. The file opens with ninety pages of the 1897
+       proceedings, which are not Bradford's and are not carried — see `extractBradford`. Its transcriber
+       notes that the spelling is the manuscript's and left unchanged; so it is here. */
+    rights:
+      "Public domain worldwide. William Bradford wrote this history between 1630 and 1651 and died in 1657, and " +
+      "this printing of it was made by the Commonwealth of Massachusetts in 1898. The text is Project " +
+      "Gutenberg's proofread transcription of the 1898 printing.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/24950",
+    url: "https://gutenberg.pglaf.org/2/4/9/5/24950/24950-h/24950-h.htm",
+    charset: "iso-8859-1",
+    layout: "bradford",
+    /* the anchors of Book I's ten chapter heads, and the years of Book II's heads, in order (checked) */
+    bookOne: ["Chapter_a", "Chap_b", "The_3_Chap", "The_4_Chap", "The_5_Chap", "The_6_Chap", "The_7_Chap",
+      "The_8_Chap", "The_9_Chap", "The_10_Chap"],
+    years: [1620, 1621, 1622, 1623, 1624, 1625, 1626, 1627, 1628, 1629, 1630, 1631, 1632, 1633, 1634, 1635,
+      1636, 1637, 1638, 1639, 1641, 1642, 1643, 1644, 1645, 1646],
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every fact in it
+       about the book was read off this text (the 11th of November at Cape Cod, the house begun on the 25th of
+       December, half the company dead in two or three months and "scarce 50" left, Samoset and Squanto, the
+       harvest and the wild turkeys, Bradford "chosen Gov[erno]r in his stead", Merry Mount, the empty head of
+       1647 and 1648, the Appendix's list, the note on the commission); the dates of the writing and the
+       manuscript's history are the record's and this printing's own front matter. */
+    about: [
+      "<b>Of Plymouth Plantation</b> is the history of the Plymouth Colony written by its governor, William " +
+        "Bradford. It follows a congregation of English Separatists — Protestants who had broken with the Church " +
+        "of England — from their persecution at home and their flight to Holland in 1608, through twelve years in " +
+        "Leiden, to the voyage of 1620 and the founding of Plymouth in New England, and then year by year to 1646. " +
+        "It is the fullest account of these settlers, known since as the Pilgrims, by one of themselves, and the " +
+        "source of most of what is told about them.",
+      "The book is in two parts. The first, ten chapters written as a continuous story, ends with the ship's " +
+        "arrival at Cape Cod on the 11th of November 1620 and the first house begun at Plymouth on the 25th of " +
+        "December. The second Bradford calls <i>annalls</i>, one section to a year. It opens with the agreement " +
+        "the men signed before they landed, known since as the Mayflower Compact, and the first winter, in which " +
+        "<i>halfe of their company dyed</i>, leaving <i>scarce 50</i>. Then come Samoset and Squanto, the treaty " +
+        "with Massasoit, the first harvest with its <i>wild Turkies</i>, the long quarrels with the London " +
+        "merchants who had paid for the voyage, Thomas Morton's maypole at Merry Mount, the arrival of the " +
+        "Massachusetts Bay colony, the Pequot War of 1637 and the slow scattering of the first settlers into " +
+        "new towns. Bradford copies many letters into the text whole. He writes of himself in the third person: " +
+        "after the first governor, John Carver, died in 1621, <i>William Bradford was chosen Gover in his " +
+        "stead</i>.",
+      "Bradford was born in Yorkshire in 1590, joined the Separatists as a boy and went with them to Holland. " +
+        "He was governor of Plymouth for most of the years from 1621 until his death in 1657. He began the history " +
+        "around 1630 and worked on it until about 1651. Under the heading for 1647 and 1648 he wrote nothing, and " +
+        "the history stops there. The Appendix is his list of the passengers of 1620, household by household, " +
+        "with what had become of each by 1651. He never published the book, and it was printed in full only in " +
+        "1856.",
+      "The manuscript has its own story. It was kept in the tower of the Old South Meeting House in Boston and " +
+        "disappeared when British troops occupied the building during the Revolution. It was found in the " +
+        "nineteenth century in the library of the Bishop of London at Fulham Palace, and in 1897 the bishop's " +
+        "court ordered it returned. On the 26th of May 1897 it was handed to the Governor of Massachusetts before " +
+        "the two houses of the legislature, and it is kept in the State Library of Massachusetts. The edition " +
+        "here was printed by order of the legislature the next year.",
+      "The text is the 1898 printing, in Bradford's own spelling, which is irregular even by the standards of " +
+        "his time: <i>y<sup>e</sup></i> is <i>the</i> (the <i>y</i> standing for an old letter for <i>th</i>), " +
+        "<i>y<sup>t</sup></i> <i>that</i> and <i>w<sup>ch</sup></i> <i>which</i>, and a line over a letter " +
+        "(<i>com̄one</i>) marks a letter left out. Book I is sections 1 to 10, Book II's years are sections 11 to " +
+        "36, and the Appendix, which also holds a royal commission of 1634 that Bradford copied onto the back of " +
+        "his pages, is section 37. In the list of passengers the figures in bold are Bradford's, in the margin: " +
+        "the number of people in each household. The notes are the 1898 edition's — Bradford's own references " +
+        "and later additions, and a few remarks by the editors on the manuscript — and a word in square " +
+        "brackets is one the editors supplied. The page numbers of the manuscript and of the printing are left " +
+        "out. Not included: the report of the proceedings of 1897 that opens the printed volume, its pictures and " +
+        "its index.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 37 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "Book I", from: 1, to: 10 },
+      { n: 2, label: "Book II", from: 11, to: 36 },
+      { n: 3, label: "Appendix", from: 37, to: 37 },
+    ],
+    /* Book I's chapters are headed with a numeral ("The 3. Chap.") and an argument the text keeps as its
+       first paragraph; Book II's sections by their year. Titles are transcribed, never composed. */
+    titleOf: (n) => n <= 10 ? "Chapter " + n : n === 37 ? "Appendix"
+      : n === 11 ? "The remainder of 1620" : n === 30 ? "1639 and 1640"
+      : String([1620, 1621, 1622, 1623, 1624, 1625, 1626, 1627, 1628, 1629, 1630, 1631, 1632, 1633, 1634, 1635,
+        1636, 1637, 1638, 1639, 1641, 1642, 1643, 1644, 1645, 1646][n - 11]),
+    minChars: 1500,
+    /* Read off Project Gutenberg's own page images of the 1898 printing (24950-page-images, p0470.png). */
+    fixes: [
+      ["[Greek: arsenokoitai]", "ἀρσενοκοῖται",
+        "the transcriber's placeholder for a Greek word; page 470 of the 1898 printing sets it in Greek letters"],
+    ],
+  },
   "breasted-ancient-records": {
     title: "Ancient Records of Egypt",
     subtitle: "Historical Documents from the Earliest Times to the Persian Conquest",
@@ -39118,6 +39220,181 @@ function extractPgLinknote(h, BOOK, warn) {
 }
 
 /* ============================================================
+   A HISTORY FROM ITS MANUSCRIPT, IN A GUTENBERG FILE OF 1898     (layout: "bradford")
+   ============================================================
+   Nov 2026, adding Bradford's Of Plymouth Plantation. Wikisource has no transcription (its author page
+   names only a scan), so the text is Project Gutenberg's proofread transcription (ebook 24950) of the
+   Commonwealth of Massachusetts' 1898 printing "from the original manuscript". One file (`url`, read as
+   `charset` — it is ISO-8859-1 — and cached as `en-page.html`), which neither `pgchapters` (no
+   `<hr class="chap">`, no numeral heads) nor `pglinknote` (no chapter divs) can read. What it settled,
+   each a quiet failure if missed:
+   · THE FILE IS TWO BOOKS. The first ninety pages are the 1897 proceedings of the manuscript's return
+     (the Senate journal, the Consistory Court's decree, three addresses); Bradford's history runs from
+     the `Of_Plimoth_Plantation` anchor to the `INDEX` anchor. Both must be found once, or it throws.
+   · THE DIVISIONS are the printed heads, checked as a run: Book I's ten chapter `<h3>`s (anchors
+     `BOOK.bookOne`), then Book II's years (`<a name="a1620">` …, `BOOK.years`), then the Appendix's
+     `<h2>`. A missing or reordered anchor THROWS. The year heads are dropped (the tab names them) — except
+     the last, "Anno 1647. And Anno 1648.", under which Bradford wrote nothing: it stands at the foot of
+     1646 as a head line, where the manuscript leaves it.
+   · THE NOTES are lettered A … FB and keyed by their serial (`Footnote_EZ_156` → 156), renumbered from 1
+     per division in citing order. A marker's `<a … href>` may break across a line, so it is matched over
+     whitespace.
+   · THE MANUSCRIPT'S PAGE NUMBERS stand in the text as bare "[54]" (the transcriber's note says so), 360
+     of them, besides the printed pages in `pagenum` spans. Both go, counted; the manuscript's are checked
+     to run upwards, and the space a removed number leaves before a stop is closed ("any [228]. But").
+     The square brackets the 1898 editors put round a supplied word ("[it]", "[children]") stay.
+   · LETTER FURNITURE is all `<div>`s, which the tag strip would unwrap into text outside every paragraph:
+     each closing (some set as a `center` div), signature, date line, `left` / `right` line and multi-name signature (its `<br>`s kept)
+     becomes a paragraph; a `blockquot` becomes a `<blockquote>`. The two signature TABLES (summary
+     "signature …") become a paragraph per cell; the accounts table of 1631 is kept as a `bk-table`.
+   · THE APPENDIX'S MARGINAL FIGURES (`sidenote`, the number of each household's people) are set in bold
+     at the head of the paragraph they stand beside; two in a row are kept together.
+   · ENTITIES: numeric ones (the combining overline of `com̄one`, the macrons of `ē` / `ā`) are written as
+     characters, named ones from `PG_ENTITIES`; an unknown one is REPORTED. `<ins title="hh">` (the
+     transcriber's note on a symbol) is unwrapped; the one `<sub>li</sub>` passes as "li". */
+function extractBradford(h, BOOK, warn) {
+  const c = { notes: 0, marks: 0, pages: 0, ms: 0, figures: 0, letters: 0, side: 0, sigCells: 0, tables: 0, quotes: 0 };
+  h = h.replace(/&#(\d+);/g, (w, d) => String.fromCharCode(+d)).replace(/&([a-z]+);/g, (m, e) => {
+    if (e === "amp" || e === "lt" || e === "gt" || e === "quot") return m;
+    if (PG_ENTITIES[e] !== undefined) return PG_ENTITIES[e];
+    if (e === "ntilde") return "ñ";
+    if (e === "uacute") return "ú";
+    warn("an entity the edition uses and this reader does not know: " + m);
+    return m;
+  });
+  const once = (needle, what) => {
+    const a = h.indexOf(needle);
+    if (a < 0 || h.indexOf(needle, a + 1) >= 0) throw new Error("bradford: " + what + " is not in the file exactly once");
+    return a;
+  };
+  const from = h.lastIndexOf("<h2", once('id="Of_Plimoth_Plantation"', "the history's anchor"));
+  const to = h.lastIndexOf("<h2", once('id="INDEX"', "the index's anchor"));
+  /* the notes, after the index, keyed by serial */
+  const notes = {};
+  const fnAt = h.indexOf('<div class="footnotes">');
+  if (fnAt < 0) throw new Error("bradford: the notes' division is missing");
+  pgTakeDivs(h.slice(fnAt), "footnote", (blk) => {
+    c.notes++;
+    const k = /id="Footnote_[A-Z]+_(\d+)"/.exec(blk);
+    if (!k) { warn("a note is printed without its anchor: " + pgFlat(blk).slice(0, 60)); return ""; }
+    const t = blk.replace(/<a (?:name="[^"]*" )?id="Footnote_[^"]*"[^>]*>\s*<\/a>\s*<a href="#FNanchor_[^"]*"[^>]*>\s*<span\s+class="label">[^<]*<\/span>\s*<\/a>/, "");
+    const paras = [...t.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map((m) => pgFlat(m[1])).filter(Boolean);
+    if (!paras.length) warn("note " + k[1] + " came back empty");
+    notes[k[1]] = paras.join("<br><br>");
+    return "";
+  });
+  const body = h.slice(from, to);
+  /* the cuts, each checked */
+  const at = (needle, what) => {
+    const a = body.indexOf(needle);
+    if (a < 0) throw new Error("bradford: " + what + " (" + needle + ") is not in the history");
+    return a;
+  };
+  const cuts = [{ at: 0 }];
+  BOOK.bookOne.slice(1).forEach((id) => cuts.push({ at: body.lastIndexOf("<h3", at('id="' + id + '"', "a chapter head")) }));
+  const book2 = body.lastIndexOf("<h2", at('id="The_2_Booke"', "Book II's head"));
+  BOOK.years.forEach((y, i) => cuts.push({ at: i ? body.lastIndexOf("<p", at('id="a' + y + '"', "a year head")) : book2, year: y }));
+  const app = body.lastIndexOf("<h2", at('id="APPENDIX"', "the Appendix's head"));
+  cuts.push({ at: app });
+  for (let i = 1; i < cuts.length; i++)
+    if (!(cuts[i].at > cuts[i - 1].at)) throw new Error("bradford: division " + (i + 1) + "'s head is out of order");
+  let lastMs = 0;
+  const out = cuts.map((cut, i) => {
+    const n = i + 1;
+    let s = body.slice(cut.at, i + 1 < cuts.length ? cuts[i + 1].at : body.length);
+    /* the markers first, before any link is unwrapped */
+    s = s.replace(/<a\s+name="FNanchor_[^"]*"\s+id="FNanchor_[^"]*"><\/a>\s*<a\s+href="#Footnote_[A-Z]+_(\d+)"\s+class="fnanchor">\[[A-Z]+\]<\/a>/g,
+      (w, k) => { c.marks++; return '<sup class="fn" data-fn="' + k + '"></sup>'; });
+    if (/fnanchor/.test(s)) warn("division " + n + ": a note marker was not recognised");
+    /* a page mark's tag may break across a line (`<span\n class="pagenum">`) */
+    c.pages += (s.match(/<span\s+class="pagenum">/g) || []).length;
+    s = s.replace(/<span\s+class="pagenum">[\s\S]*?<\/span>/g, "");
+    s = pgTakeDivs(s, "figcenter", () => { c.figures++; return ""; });
+    s = s.replace(/<hr\b[^>]*>/g, "");
+    /* the heads: every <h2>/<h3> goes (the tab names the division); a year head is the first paragraph */
+    s = s.replace(/<h([23])\b[^>]*>[\s\S]*?<\/h\1>/g, "");
+    s = s.replace(/<p class="center">\s*<b>Of Plimoth Plantation\.<\/b>\s*<\/p>/, "");
+    s = s.replace(/<p>\s*<\/p>/g, "");
+    if (cut.year && cut.year !== BOOK.years[0]) {
+      const y = /^\s*<p class="center(?: break)?">([\s\S]*?)<\/p>/.exec(s);
+      if (!y || !/id="a\d{4}"/.test(y[1])) throw new Error("bradford: the year head of " + cut.year + " is not a centred paragraph");
+      s = s.slice(y[0].length);
+    }
+    if (cut.year === BOOK.years[0]) {
+      const y = /<p class="center break">\s*<i><a name="a1620"[^>]*><\/a>[\s\S]*?<\/p>/.exec(s);
+      if (!y) throw new Error("bradford: the head of 1620 was not found");
+      s = s.replace(y[0], "");
+    }
+    s = s.replace(/<a\s+name="a1647"[^>]*><\/a>/, "@@LASTHEAD");
+    s = s.replace(/<\/?a\b[^>]*>/g, "");
+    /* the manuscript's page numbers */
+    s = s.replace(/(\s*)\[(\d{1,3})\](\s*)(?=(.))/g, (w, a, num, b, next) => {
+      c.ms++;
+      /* Bradford numbered his pages himself, not always accurately: [16] stands twice in chapter 4 */
+      if (+num < lastMs || (+num === lastMs && num !== "16")) warn("division " + n + ": the manuscript's page " + num + " follows page " + lastMs);
+      lastMs = +num;
+      if (/[.,;:)]/.test(next) && !b) return "";
+      return a || b ? " " : "";
+    });
+    /* the letters' furniture */
+    s = pgTakeDivs(s, "sidenote", (blk) => { c.side++; return "@@SIDE" + pgFlat(blk) + "@@"; });
+    s = s.replace(/(?:@@SIDE[^@]*@@\s*)+<p>/g, (w) => "<p><b>" + [...w.matchAll(/@@SIDE([^@]*)@@/g)].map((m) => m[1]).join(" ") + "</b> ");
+    if (/@@SIDE/.test(s)) warn("division " + n + ": a marginal figure stands beside no paragraph");
+    s = s.replace(/<table summary="signature[^"]*"[^>]*>([\s\S]*?)<\/table>/g, (w, t) =>
+      pgRows(t).map((r) => r.filter((x) => x.html).map((x) => { c.sigCells++; return "<p>" + x.html + "</p>"; }).join("")).join(""));
+    s = s.replace(/<table summary="accounts"[^>]*>[\s\S]*?<\/table>/g, (t) => {
+      c.tables++;
+      return "<p>@@BTAB" + Buffer.from('<div class="bk-table"><table>' + pgRows(t).map((r) => "<tr>" +
+        r.map((x) => "<td>" + x.html + "</td>").join("") + "</tr>").join("") + "</table></div>").toString("base64") + "@@</p>";
+    });
+    if (/<table\b/.test(s)) warn("division " + n + ": a table this reader does not know");
+    /* the commissioners' names of 1643 stand in an unclassed, indented block: a signature block like the rest */
+    s = s.replace(/<div style="margin:1em 10%;">/g, '<div class="ltr_sig_blk">');
+    /* and three closing lines of the letters of 1627 are indented by a bare style: lines like the rest */
+    s = s.replace(/<div style="margin-left:\d+em;">/g, '<div class="left">');
+    const line = "closing|center|ltr_sig|ltr_sig_multi|ltr_dt_lt|ltr_dp_lt|left|right";
+    s = pgTakeDivs(s, line, (blk) => {
+      const inner = blk.replace(/^<div[^>]*>/, "").replace(/<\/div>\s*$/, "");
+      if (/<div\b/.test(inner)) { warn("division " + n + ": a letter line holds a block: " + pgFlat(blk).slice(0, 60)); }
+      c.letters++;
+      return "<p>" + inner + "</p>";
+    });
+    s = pgTakeDivs(s, "ltr_sig_blk", (blk) => blk.replace(/^<div[^>]*>/, "").replace(/<\/div>\s*$/, ""));
+    s = pgTakeDivs(s, "blockquot", (blk) => { c.quotes++; return "<blockquote>" + blk.replace(/^<div[^>]*>/, "").replace(/<\/div>\s*$/, "") + "</blockquote>"; });
+    if (/<div\b/.test(s)) warn("division " + n + ": a block this reader does not know: " + (s.match(/<div\b[^>]*>/) || [""])[0]);
+    s = s.replace(/<!--[\s\S]*?-->/g, "");
+    if (/<img\b/.test(s)) warn("division " + n + ": a picture outside a figure block");
+    /* the blocks, whitespace collapsed, as `pgchapters` sets them */
+    s = stripTags(s);
+    s = s.replace(/\s+/g, " ").replace(/\s*<br>\s*/g, "<br>");
+    s = s.replace(/<p>(?:\s|<br>)*/g, "<p>").replace(/(?:\s|<br>)*<\/p>/g, "</p>").replace(/<p><\/p>/g, "");
+    s = s.replace(/\s*(<\/?(?:p|blockquote)\b[^>]*>)\s*/g, "$1");
+    s = s.replace(/<blockquote><\/blockquote>/g, "");
+    s = s.replace(/(<\/p>|<\/blockquote>)(?=<)/g, "$1\n").replace(/(<blockquote>)(?=<p)/g, "$1\n").trim();
+    s = s.replace(/<p>@@LASTHEAD/g, '<p class="bk-head">');
+    s = s.replace(/<p>@@BTAB([A-Za-z0-9+/=]+)@@<\/p>/g, (w, b) => Buffer.from(b, "base64").toString());
+    if (/@@/.test(s)) warn("division " + n + ": a placeholder was left in the text");
+    const loose = s.replace(/<p\b[^>]*>[\s\S]*?<\/p>|<div class="bk-table">[\s\S]*?<\/div>|<\/?blockquote>/g, "").trim();
+    if (loose) warn("division " + n + ": text outside every paragraph: " + loose.slice(0, 80));
+    /* the notes, renumbered from 1 per division */
+    const seen = [], map = {};
+    s = s.replace(/<sup class="fn" data-fn="([^"]+)"><\/sup>/g, (w, k) => {
+      if (!map[k]) {
+        if (notes[k] === undefined) { warn("division " + n + " cites a note " + k + " that is not printed"); return ""; }
+        seen.push(notes[k]); map[k] = seen.length; notes[k + "@"] = 1;
+      }
+      return '<sup class="fn" data-fn="' + map[k] + '"></sup>';
+    });
+    return { n, html: s, notes: seen };
+  });
+  /* note A (on Charles Francis Adams) belongs to the proceedings of 1897, which this book does not carry */
+  const orphan = Object.keys(notes).filter((k) => !/@$/.test(k) && !notes[k + "@"]);
+  c.uncited = orphan.length;
+  if (orphan.join() !== "1") warn("note(s) " + orphan.join(", ") + " printed but never cited (only note 1, the proceedings', should be)");
+  return { chapters: out, counts: c };
+}
+
+/* ============================================================
    A SCHOLAR'S CORPUS READ OFF THE SCANS' GLYPH BOXES              (layout: "breasted")
    ============================================================
    Nov 2026, adding James Henry Breasted's Ancient Records of Egypt (Chicago, 1906). Four volumes, some
@@ -42750,6 +43027,31 @@ async function fetchEnglish() {
   }
   /* PETRIE'S EGYPTIAN TALES — one plain-text file, cached whole; see the block above extractEgtales. */
   /* ONE PIECE OF A GUTENBERG HTML FILE — see the block above extractPgSlice. One part, one fetch, cached. */
+  if (BOOK.layout === "bradford") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-page.html");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else {
+      raw = new TextDecoder(BOOK.charset || "utf-8").decode(await fetchBuffer(BOOK.url));
+      fs.mkdirSync(CACHE, { recursive: true });
+      fs.writeFileSync(cf, raw);
+    }
+    const g = correctGot(extractBradford(raw.replace(/\r\n?/g, "\n"), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers; " + c.uncited +
+      " belonging to the 1897 proceedings left out), " + c.quotes + " quoted block(s), " + c.letters +
+      " letter line(s) and " + c.sigCells + " signature cell(s) set as paragraphs, " + c.tables + " table(s) kept, " +
+      c.side + " marginal figure(s) set in bold, " + c.figures + " figure(s) left out, " + c.pages +
+      " printed page mark(s) and " + c.ms + " manuscript page number(s) removed");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
   if (BOOK.layout === "pgslice") {
     const warn = (m) => warnings.push(m);
     const cf = path.join(CACHE, "en-page.html");
