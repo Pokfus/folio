@@ -13580,7 +13580,21 @@ window.GLOSSARY = {
 "Salsette_Island": "",
 "Siraj_ud-Daulah": "",
 "Sutanuti": "",
-"Western_Asia": ""
+"Western_Asia": "",
+"Aquaculture": "",
+"Herpestes_palustris": "",
+"Huayuankou": "",
+"Huzi_breach": "",
+"Jute": "",
+"Mangrove": "",
+"Mount_Lao": "",
+"Nanhai_One": "",
+"Nine-dash_line": "",
+"Paracel_Islands": "",
+"Spratly_Islands": "",
+"United_Nations_Convention_on_the_Law_of_the_Sea": "",
+"Yangjiang": "",
+"Zhao_Rukuo": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20162,7 +20176,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hornby_Vellard": "18th century",
 "Job_Charnock": "died 1693",
 "Ramsar_Convention": "1971",
-"Siraj_ud-Daulah": "c. 1733–1757"
+"Siraj_ud-Daulah": "c. 1733–1757",
+"Huzi_breach": "132–109 BCE",
+"United_Nations_Convention_on_the_Law_of_the_Sea": "1982"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29208,7 +29224,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ramsar_Convention": ["Ramsar Convention","Ramsar site"],
 "Salsette_Island": ["Salsette"],
 "Siraj_ud-Daulah": ["Siraj-ud-daula"],
-"Western_Asia": ["West Asia"]
+"Western_Asia": ["West Asia"],
+"Herpestes_palustris": ["marsh mongoose","Bengal mongoose"],
+"Huzi_breach": ["Huzi"],
+"Mount_Lao": ["Laoshan"],
+"Nanhai_One": ["Nanhai I","Nanhai No. 1"],
+"Paracel_Islands": ["Paracel","Paracels"],
+"Spratly_Islands": ["Spratlys"],
+"United_Nations_Convention_on_the_Law_of_the_Sea": ["UN Convention on the Law of the Sea","UNCLOS"],
+"Zhao_Rukuo": ["Zhao Rugua","Chau Ju-kua"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -43062,7 +43086,21 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Salsette_Island": ["place","island","geography","india"],
 "Siraj_ud-Daulah": ["person","ruler","history","india","bangladesh"],
 "Sutanuti": ["place","settlement","history","india","village"],
-"Western_Asia": ["place","region","geography","asia","middle east"]
+"Western_Asia": ["place","region","geography","asia","middle east"],
+"Aquaculture": ["practice","agriculture","economics","nature"],
+"Herpestes_palustris": ["animal","biology","nature","india"],
+"Huayuankou": ["place","geography","history","china","river","second world war"],
+"Huzi_breach": ["event","history","china","river","han"],
+"Jute": ["plant","agriculture","economics","trade","india"],
+"Mangrove": ["plant","nature","geography","biology"],
+"Mount_Lao": ["place","mountain","geography","religion","china"],
+"Nanhai_One": ["object","archaeology","trade","china","song dynasty"],
+"Nine-dash_line": ["concept","geography","sea","china","international law"],
+"Paracel_Islands": ["place","geography","sea","china","asia","international law"],
+"Spratly_Islands": ["place","geography","sea","china","asia","international law"],
+"United_Nations_Convention_on_the_Law_of_the_Sea": ["institution","law","international law","sea","diplomacy"],
+"Yangjiang": ["place","city","geography","china","asia"],
+"Zhao_Rukuo": ["person","history","trade","china","song dynasty"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
