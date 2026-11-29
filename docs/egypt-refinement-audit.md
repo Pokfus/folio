@@ -281,7 +281,7 @@ notes not counted); batches are done in plan order unless the user says otherwis
 |---|---|---|---|---|---|---|
 | B1 | The Nile before the pharaohs (`eg-prehistory`) | `eg-001`–`eg-010` | 10 | 53 | 41 | **done 2026-11-29** |
 | B2 | The Nile before the pharaohs (`eg-prehistory`) | `eg-011`–`eg-020` | 10 | 59 | 51 | **done 2026-11-29** |
-| B3 | The Nile before the pharaohs (`eg-prehistory`) / Predynastic Egypt (`eg-predynastic`) | `eg-021`–`eg-030` | 10 | 69 | 63 | to do |
+| B3 | The Nile before the pharaohs (`eg-prehistory`) / Predynastic Egypt (`eg-predynastic`) | `eg-021`–`eg-030` | 10 | 69 | 63 | **done 2026-11-29** |
 | B4 | Predynastic Egypt (`eg-predynastic`) | `eg-031`–`eg-040` | 10 | 68 | 45 | to do |
 | B5 | Predynastic Egypt (`eg-predynastic`) | `eg-041`–`eg-050` | 10 | 64 | 37 | to do |
 | B6 | Predynastic Egypt (`eg-predynastic`) / Early Dynastic Egypt (`eg-early-dynastic`) | `eg-051`–`eg-060` | 10 | 64 | 57 | to do |
@@ -418,6 +418,7 @@ card saying whether its current picture looks wrong from its title, description 
 none.
 - B1: `eg-001` ok (MODIS view of the valley strip against the desert); `eg-002` ok (ISS night view of the Nile); `eg-003` **replace** (shows the Roda nilometer, `eg-085`'s subject, not the flood); `eg-004` **replace** (the Narmer Palette is `eg-050`'s subject; a *sema-tawy* relief or the double crown would show the term); `eg-005` ok; `eg-006` ok; `eg-007` ok; `eg-008` **replace** (one well in the Wadi Hammamat, `eg-088`'s subject); `eg-009` ok; `eg-010` ok (Gilf Kebir cattle paintings, acceptable).
 - B2: `eg-011` ok (Apollo view of the Sahara); `eg-012` none; `eg-013` ok (the Nazlet Khater 2 skeleton; its description's age should read about 38,000 or go); `eg-014` ok (the Gilf Kebir into the Wadi Sura); `eg-015`–`eg-020` none (`eg-015`, `eg-016`, `eg-017`, `eg-018`, `eg-019`, `eg-020` have no picture).
+- B3: `eg-021` ok; `eg-022` none; `eg-023` none; `eg-024` none; `eg-025` none; `eg-026` none (a representative object would serve); `eg-027`–`eg-030` none on the cards drafted (the agents found no picture to judge).
 
 ## Glossary candidates
 
@@ -520,3 +521,42 @@ were told not to reuse it); `eg-020` owns the basket-lined pits and `eg-018` kee
 description says "about 35,000 years old" (the tooth-enamel date on the card is about 38,000); `eg-012`'s second
 row is three uncalibrated results from one site (WK26), labelled "Last camps"; `eg-016`'s 8600 – 7800 BCE is Brass's
 calibration of the excavators' phase.
+
+### B3 — `eg-021`–`eg-030`, The Nile before the pharaohs and Predynastic Egypt: barley to Naqada II (2026-11-29)
+
+Run as B1 and B2: five agents, two cards each; every draft prechecked, read by eye and spell-checked before
+`batch.sh` applied it; all cited URLs answered 2xx; every field compared with its draft after the apply. Ten glossary
+entries rewritten (`Barley`, `Donkey`, `Afroasiatic_languages`, `Levantine_corridor`, `State_formation`,
+`Predynastic_Period_of_Egypt`, `Badarian_culture`, `Naqada_expansion`, `Naqada_I`, `Naqada_II`). Two fixes after the
+apply, re-applied: an author's given name on `eg-022` (Crossref and the saved page say "Lindsay", the draft "Lee") and
+"fifth millennium" written as a numeral on `eg-027`. **The batch's one source, Stevenson's 2016 survey in the
+*Journal of Archaeological Research*, carried most of the old Predynastic cards and no longer opens from here**
+(Springer refused, no open copy): every claim that rested on it alone was re-sourced or dropped. **The old date lines
+mixed systems** — culture names as labels, a 68% bound beside a median, a king's name as a label — and now each says
+whose figure it is: the conventional Naqada I and II ranges (printed, as the Oxford History's, by the Ministry of
+Tourism and Antiquities' page, which does not name it), or Dee and colleagues' 2013 radiocarbon model.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-021` barley | 9 | 9 → 9 | A phrasing that was `eg-843`'s clue and one carrying a millennium replaced; the line's "c. 8000 BCE" (on no page) and its "In Egypt" label off — now one row, "Domesticated c. 10,000 BP" (Guo and others 2025); Herodotus 2.36 left to `eg-873`; the Desert Fayum volume and a Met record added |
+| `eg-022` donkey | 9 | 9 → 9 | A year out of a question and the Harkhuf phrasing (`eg-133`'s clue) out; the Abydos donkeys from Wang and others 2020 without the counts no page gave; the line "Domesticated c. 7000 – 5000 BP" (Zhu and others 2025); an author's name corrected to Crossref's ("Lindsay E. Babcock") after the apply |
+| `eg-023` Afroasiatic languages | 7 | 7 → 7 | Stevenson 2016 (would not open) and its archaeology sentence dropped, Hodgson 2014 added; the homeland told as two named views; the genomic "Middle East" result credited to its study, which sampled no Egyptian or Chadic speakers; the Egyptian–Chadic word link added |
+| `eg-024` Levantine corridor | 6 | 7 → 8 | "Oldest sapiens outside Africa" softened to "among the earliest"; a range printed nowhere (c. 6000 – 5000 BCE) is now "c. 6000 BCE" (Linseele 2014); labels naming places and a culture removed; Shriner and Keita's reply and Morez 2025 added |
+| `eg-025` state formation | 6 | 6 → 7 | Everything cited to Stevenson 2016 re-sourced or dropped; the line no longer names Aha or mixes a 68% bound with a median — "Began c. 3800 – 3667 BCE", "Completed c. 3111 – 3045 BCE" from Dee and colleagues' model, named in prose; phrasings off `eg-052`'s and `eg-058`'s clues |
+| `eg-026` Predynastic period | 7 | 7 → 7 | Culture names off the labels; the line "Began c. 4407 – 4308", "Ended c. 3111 – 3045 BCE" (Dee and colleagues, 68%), the timeline moved to match; claims cited only to Stevenson 2016 dropped |
+| `eg-027` Badarian culture | 6 | 6 → 7 | Brunton and Caton-Thompson 1928 dropped (a user upload of a book still in copyright) with the claims resting only on it; settled farming told as doubted (2 of 64 cereal specimens secure, Wengrow 2014) and Mahgar Dendera as a seasonal camp; each date range credited |
+| `eg-028` Naqada expansion | 6 | 6 → 6 | All six sources new; the line from Stevenson 2015's table of Dee's model (3450 – 3325 BCE); "ten new cemeteries", "to the Second Cataract" and the Tell el-Farkha donkeys dropped; the migration against assimilation debate, Kom el-Khilgan and Lower Nubia added |
+| `eg-029` Naqada I | 6 | 6 → 9 | Stevenson 2016's Hierakonpolis complex, sizes and Aswan villages dropped; the line one row, c. 4000 – 3500 BCE (the Ministry of Antiquities' page, the conventional figures), the radiocarbon start near 3800 BCE in prose, credited to Wengrow 2014 |
+| `eg-030` Naqada II | 6 | 6 → 10 | Two citations that did not support their claims removed (Jones 2014 on resin and linen; a 2025 Old Kingdom genome paper) and the Stevenson 2016 claims; the "Naqada IIC–D" row off; the line c. 3500 – 3200 BCE, the 3450 – 3325 radiocarbon range in prose, credited |
+
+Read by eye. **Confusability**: `eg-021` and `eg-022` gave up phrasings that were other cards' clues (`eg-843`
+zythos, `eg-873` emmer, `eg-133` Yam); `eg-025` and `eg-026` keep off `eg-027`, `eg-028`, `eg-052` and `eg-058`.
+**Modern labels**: "Predynastic", the Badarian (from el-Badari), the Amratian and Gerzean (older names of Naqada I and
+II) and the Naqada phases are named as modern. **Myth register**: Menes confirmed in Herodotus 2.99 (Godley's Loeb):
+the priests say Min was the first king and walled Memphis off from the river (`eg-025`, told in Herodotus's voice);
+the unification as one conquest given as the older reading on `eg-025` and `eg-026`. **Chronology**: the provisional
+Naqada I and II rows of `docs/egypt-chronology.md` are confirmed from the ministry's page; the Badarian's c. 4400 –
+4000 BCE from Köhler 2011 (after Hendrickx); `eg-026`'s timeline moved to its new line (`-4407` to `-3045`); `eg-025`
+is a concept and takes none. **Spellings**: no hit. **For the owner**: the ministry's page dates Naqada III c. 3500 –
+3100 BCE, overlapping its own Naqada II — not used; `eg-024`'s rows date events in the corridor at other sites
+(Skhul, the Early Ahmarian), as a corridor card must.

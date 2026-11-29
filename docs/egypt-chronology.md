@@ -77,9 +77,9 @@ from a page that prints it**, and is marked so with the batch and the source.
 
 | period | conventional dates | state |
 |---|---|---|
-| Badarian | c. 4400 – 4000 BCE | provisional |
-| Naqada I | c. 4000 – 3500 BCE | provisional |
-| Naqada II | c. 3500 – 3200 BCE | provisional |
+| Badarian | c. 4400 – 4000 BCE | confirmed B3 (Köhler 2011, after Hendrickx; `eg-027`) |
+| Naqada I | c. 4000 – 3500 BCE | confirmed B3 (the Ministry of Tourism and Antiquities' page; `eg-029`) |
+| Naqada II | c. 3500 – 3200 BCE | confirmed B3 (the same page; `eg-030`) |
 | Naqada III / "Dynasty 0" | c. 3200 – 3000 BCE | provisional |
 | Early Dynastic Period (First and Second Dynasties) | c. 3000 – 2686 BCE | provisional |
 | First Dynasty | c. 3000 – 2890 BCE | provisional |
@@ -195,6 +195,14 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Faiyum A culture | c. 5400 – 4400 BCE | Köhler 2011, after Hendrickx (`eg-018`) |
 | Merimde Beni Salama | c. 5000 – 4100 BCE | Tristant 2017 (`eg-019`) |
 | Kom K and Kom W | c. 4850 – 4250 BCE | Linseele and others 2014 (`eg-020`) |
+| barley first domesticated (south-west Asia) | c. 10,000 BP | Guo and others 2025 (`eg-021`) |
+| the donkey domesticated (north-east Africa, ancient DNA) | c. 7000 – 5000 BP | Zhu and others 2025 (`eg-022`) |
+| the Levantine corridor: Skhul / the Early Ahmarian / livestock reach north-east Africa | c. 120,000 – 90,000 years ago / 45,000 – 37,000 BP / c. 6000 BCE | Groucutt 2015; Richter 2020; Linseele 2014 (`eg-024`) |
+| state formation: the Badarian's end / Aha's accession (Dee and colleagues' model, 68%) | c. 3800 – 3667 BCE / c. 3111 – 3045 BCE | Dee and others 2013 (`eg-025`) |
+| the Predynastic: the Badarian's start / Aha's accession (the same model, 68%) | c. 4407 – 4308 BCE / c. 3111 – 3045 BCE | Dee and others 2013 (`eg-026`) |
+| the Badarian (Wengrow and colleagues' model) / Hendrickx's calibrated range | c. 4400 – 3800 BCE / c. 4400 – 4000 BCE | Wengrow 2014; Köhler 2011 (`eg-027`) |
+| the Naqada expansion (Naqada IIC–D, Dee's model) | c. 3450 – 3325 BCE | Stevenson 2015's table (`eg-028`) |
+| Naqada I / Naqada II (conventional) | c. 4000 – 3500 BCE / c. 3500 – 3200 BCE | Ministry of Tourism and Antiquities (`eg-029`, `eg-030`) |
 
 ## Chronology pins
 
@@ -224,4 +232,13 @@ eg-017: 4600; 4400
 eg-018: 5400; 4400
 eg-019: 5000; 4100
 eg-020: 4850; 4250
+eg-021: 10,000
+eg-022: 7000; 5000
+eg-024: 120,000; 90,000; 45,000; 37,000; 6000
+eg-025: 3800; 3667; 3111; 3045
+eg-026: 4407; 4308; 3111; 3045
+eg-027: 4400; 3800
+eg-028: 3450; 3325
+eg-029: 4000; 3500
+eg-030: 3500; 3200
 ```
