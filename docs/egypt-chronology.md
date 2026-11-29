@@ -208,6 +208,14 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Gebelein bodies, collective radiocarbon (68.2%) / the tattooed pair (95.4%) | c. 3932 – 3030 BCE / c. 3351 – 3017 BCE | Friedman and others 2018 (`eg-035`) |
 | Hierakonpolis inhabited / at its height | c. 4500 BCE / c. 3800 – 3500 BCE | Friedman 2011 (`eg-036`) |
 | Cemetery U in use (the German excavators' figure) | c. 3700 – 3050 BCE | Dreyer in *Before the Pyramids* (`eg-039`) |
+| Maadi: matched with Naqada I–II / radiocarbon | c. 3900 – 3400 BCE / c. 3700 – 3500 BCE | Tristant and Midant-Reynes 2011; Hartung 2013 (`eg-041`) |
+| Tell es-Sakan occupied | c. 3300 – 3000 BCE | de Miroschedji and others 2001 (`eg-042`) |
+| the Gebel el-Arak Knife made (the Louvre's stylistic date) | c. 3600 – 3200 BCE | the Louvre's record (`eg-043`) |
+| ripple-flaked knives made (the Oriental Institute catalogue) | c. 3400 – 3100 BCE | Hikade in *Before the Pyramids* (`eg-044`) |
+| Tomb U-j: the excavator's radiocarbon / Wengrow's date | c. 3200 – 3150 BCE / c. 3300 BCE | Dreyer; Wengrow, both in *Before the Pyramids* (`eg-046`) |
+| year labels in use (Naqada IIIC to early IIID) | c. 3085 – 2867 BCE | Piquette 2018 (`eg-047`) |
+| a carved ceremonial palette (the Met's date for 28.9.8) | c. 3200 – 3100 BCE | the Met's record (`eg-049`) |
+| the Narmer Palette: Anđelković's date / O'Connor's | c. 3150 BCE / c. 3000 BCE | *Before the Pyramids* (`eg-050`) |
 
 ## Chronology pins
 
@@ -251,4 +259,12 @@ eg-033: 4400; 3300; 3200; 3100
 eg-035: 3932; 3030; 3351; 3017
 eg-036: 4500; 3800; 3500
 eg-039: 3700; 3050
+eg-041: 3900; 3400; 3700; 3500
+eg-042: 3300; 3000
+eg-043: 3600; 3200
+eg-044: 3400; 3100
+eg-046: 3200; 3150; 3300
+eg-047: 3085; 2867
+eg-049: 3200; 3100
+eg-050: 3150; 3000
 ```

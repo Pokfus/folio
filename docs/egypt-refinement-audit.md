@@ -283,7 +283,7 @@ notes not counted); batches are done in plan order unless the user says otherwis
 | B2 | The Nile before the pharaohs (`eg-prehistory`) | `eg-011`–`eg-020` | 10 | 59 | 51 | **done 2026-11-29** |
 | B3 | The Nile before the pharaohs (`eg-prehistory`) / Predynastic Egypt (`eg-predynastic`) | `eg-021`–`eg-030` | 10 | 69 | 63 | **done 2026-11-29** |
 | B4 | Predynastic Egypt (`eg-predynastic`) | `eg-031`–`eg-040` | 10 | 68 | 45 | **done 2026-11-29** |
-| B5 | Predynastic Egypt (`eg-predynastic`) | `eg-041`–`eg-050` | 10 | 64 | 37 | to do |
+| B5 | Predynastic Egypt (`eg-predynastic`) | `eg-041`–`eg-050` | 10 | 64 | 37 | **done 2026-11-29** |
 | B6 | Predynastic Egypt (`eg-predynastic`) / Early Dynastic Egypt (`eg-early-dynastic`) | `eg-051`–`eg-060` | 10 | 64 | 57 | to do |
 | B7 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-061`–`eg-070` | 10 | 60 | 40 | to do |
 | B8 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-071`–`eg-080` | 10 | 62 | 55 | to do |
@@ -420,6 +420,7 @@ none.
 - B2: `eg-011` ok (Apollo view of the Sahara); `eg-012` none; `eg-013` ok (the Nazlet Khater 2 skeleton; its description's age should read about 38,000 or go); `eg-014` ok (the Gilf Kebir into the Wadi Sura); `eg-015`–`eg-020` none (`eg-015`, `eg-016`, `eg-017`, `eg-018`, `eg-019`, `eg-020` have no picture).
 - B3: `eg-021` ok; `eg-022` none; `eg-023` none; `eg-024` none; `eg-025` none; `eg-026` none (a representative object would serve); `eg-027`–`eg-030` none on the cards drafted (the agents found no picture to judge).
 - B4: `eg-031` none; `eg-032` none; `eg-033` ok (a Museo Egizio jar); `eg-034` none; `eg-035` ok; `eg-036` none; `eg-037` ok; `eg-038` none; `eg-039` none; `eg-040` ok.
+- B5: `eg-041` none; `eg-042` **replace** (shows a named archaeologist, not the site); `eg-043` ok; `eg-044` none; `eg-045` ok; `eg-046` none; `eg-047` none; `eg-048` none; `eg-049` none; `eg-050` ok.
 
 ## Glossary candidates
 
@@ -490,9 +491,8 @@ Run as B1: five agents, two cards each; every draft prechecked, read by eye and 
 applied it; all cited URLs answered 2xx; every field compared with its draft after the apply (the only
 differences are four `undatable: false` that the store keeps as absent). Two style slips caught after the apply
 (a phrasing opening "Twenty-two" on `eg-016`, "per cent" on `eg-019`) were fixed in the drafts and the two cards
-re-applied; `check-style.js` is back to main's count. Seven glossary entries rewritten (`Sahara`, `Wadi_Kubbaniya`,
-`Nazlet_Khater`, `Gebel_Ramlah`, `Bir_Kiseiba`, `El_Omari_culture`, `Merimde_Beni_Salama`, `Kom_K_and_Kom_W` —
-eight). **The prehistoric cards' date lines were the batch's main fault: nine of the ten carried a range printed on
+re-applied; `check-style.js` is back to main's count. Eight glossary entries rewritten (`Sahara`, `Wadi_Kubbaniya`,
+`Nazlet_Khater`, `Gebel_Ramlah`, `Bir_Kiseiba`, `El_Omari_culture`, `Merimde_Beni_Salama`, `Kom_K_and_Kom_W`). **The prehistoric cards' date lines were the batch's main fault: nine of the ten carried a range printed on
 no page an agent could open** (taken, it seems, from Persée first pages or a book review that do not carry it), and
 the lines are now each the range a saved page prints for the site itself, with whose it is: calibrated BCE, or
 uncalibrated radiocarbon BP where that is all the excavators publish, never converted. **Four cards carried two to
@@ -567,9 +567,8 @@ is a concept and takes none. **Spellings**: no hit. **For the owner**: the minis
 Run as the first three batches: five agents, two cards each; every draft prechecked, read by eye and spell-checked
 before `batch.sh` applied it; all cited URLs answered 2xx; every field compared with its draft after the apply. The
 lead rewrote one phrasing before the apply (`eg-031`'s "the closing phase of the Naqada pottery sequence" gave part
-of the answer away) and set one Radiocarbon paper's year to Crossref's after it (`eg-039`). Five glossary entries
-rewritten (`Predynastic_figurines`, `Tomb_100`, `Naqada`, `Cemetery_U`, `Buto`) and `Naqada_III` and
-`Contracted_burial` (seven). **The old Predynastic sites were dated by other things**: Naqada by the Badarian's start,
+of the answer away) and set one Radiocarbon paper's year to Crossref's after it (`eg-039`). Seven glossary entries
+rewritten (`Naqada_III`, `Contracted_burial`, `Predynastic_figurines`, `Tomb_100`, `Naqada`, `Cemetery_U`, `Buto`). **The old Predynastic sites were dated by other things**: Naqada by the Badarian's start,
 Tomb 100 by a range on no page, Buto by a culture, Naqada III by a tomb and a king's accession; four lines are now
 empty for want of a page that dates the site or tomb itself, the prose carrying the radiocarbon model's phase
 boundaries with whose they are.
@@ -598,3 +597,37 @@ the Cleveland Museum's record (`eg-031`, the timeline moved to `-3200` – `-300
 owner**: `eg-033`'s two rows are the Oriental Institute catalogue's own dating (its end of the ware at c. 3200 – 3100
 BCE against the convention's end of Naqada II at c. 3200); `check-citations.js` reads a duplicated author in Crossref's
 record of Ejsmond and others as a mismatch on `eg-035` (a false positive).
+
+### B5 — `eg-041`–`eg-050`, Predynastic Egypt: Maadi to the Narmer Palette (2026-11-29)
+
+Run as the earlier batches: five agents, two cards each; every draft prechecked, read by eye and spell-checked
+before `batch.sh` applied it; all cited URLs answered 2xx; every field compared with its draft after the apply. The
+lead rewrote one phrasing before the apply (`eg-049`'s "while ordinary palettes shrank back" gave the answer's word
+away). Eight glossary entries rewritten (`Maadi`, `Tell_es-Sakan`, `Gebel_el-Arak_Knife`, `Faience`, `Tomb_U-j`,
+`Year_label`, `Scorpion_Macehead`, `Cosmetic_palette`); the entries for the ripple-flaked knife and the Narmer Palette agreed and were left. **The
+objects were dated by guesses**: `eg-047`, `eg-048` and `eg-049` carried ranges on no page; each line now carries the
+holding museum's or a catalogue's own date with whose it is, or is empty where none dates the object (`eg-048`).
+**Figures were wrong**: the Gebel el-Arak handle's length was the whole knife's, Tell es-Sakan had one serekh not two,
+the year labels' count included another tomb's tags.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-041` Maadi | 6 | 6 → 7 | Stevenson 2016 dropped, Hartung 2013 and Campagno added; the line's 3900 – 3400 BCE given as a match against the Upper Egyptian phases, with Hartung's radiocarbon c. 3700 – 3500 BCE as a second row; the underground rooms given three readings (traders' homes, immigrants' homes or stores) |
+| `eg-042` Tell es-Sakan | 5 | 5 → 6 | Stevenson and an OpenEdition source that refuses bots dropped for the 2001 excavation report [in French]; "Ka and Narmer serekhs" corrected to one apparent Narmer serekh; the area 5 – 9 ha and the last wall 3.8 m, not 3.5 |
+| `eg-043` Gebel el-Arak Knife | 6 | 8 → 8 | The 25.5 cm "handle" is the Louvre's height for the whole knife — the handle is 9.5 × 4.2 cm (Czichon and Sievertsen 1993); Capart 1919, a second French source, dropped with its "Gilgamesh"; Petrie cited only for his "dynastic race" reading, told as abandoned; the line the Louvre's stylistic c. 3600 – 3200 BCE |
+| `eg-044` ripple-flaked knife | 6 | 6 → 7 | The dates, given as the conventional chronology, credited to the Oriental Institute catalogue (c. 3400 – 3100 BCE), with the Met's 3650 – 3100 BCE for one knife in prose; "found in every region", Azor's "late 4th millennium" and the fishtail-knife sentence dropped |
+| `eg-045` faience | 7 | 7 → 8 | Most of the old card came from Lucas, Petrie and Quibell: Petrie's doorway, the Main Deposit maces and Lucas's binder guess dropped; the name tjehenet, the three glazing methods and Djoser's moulded tiles added; "Predynastic" flagged as modern; the glossary's unmarked first sentence fixed |
+| `eg-046` Tomb U-j | 6 | 6 → 6 | Dee 2013 replaced by Campagno; the line's combined "c. 3300 – 3150" split into the excavator's radiocarbon c. 3200 – 3150 BCE and Wengrow's c. 3300 BCE; "700 imported jars" now a disputed 450 – 700; "Scorpion" hedged as the excavator's reading |
+| `eg-047` year label | 6 | 6 → 6 | The line's c. 3100 – 2870 BCE (no source) now c. 3085 – 2867 BCE (Piquette 2018); the old count of 427 labels, which wrongly took in the Tomb U-j tags, dropped; Den's accession given as Dee's model, 2928 – 2911 BCE (68%) |
+| `eg-048` Scorpion Macehead | 6 | 6 → 7 | The line's c. 3200 – 3100 BCE (no source; no page opened dates the object) emptied; Quibell 1900 and Heagy 2020 lead; phrasings no longer say "scorpion" or "mace"; Scorpion I hedged |
+| `eg-049` ceremonial palette | 7 | 7 → 8 | The line's 3300 (on no page) off: now "Made c. 3200 – 3100 BCE", the Met's date for one palette, given in prose as a museum's date for examples; Stevenson 2016 and Morris 2013 (would not open) dropped; a phrasing that said "palettes" rewritten by the lead; the glossary's third source replaced |
+| `eg-050` Narmer Palette | 7 | 7 → 8 | The line two rows, "Dated c. 3150 BCE" (Anđelković) and "Also dated c. 3000 BCE" (O'Connor), both in *Before the Pyramids*; phrasings no longer name Narmer; the palette told both ways, attributed — a record of victory and unification, or a symbolic, repeated royal ceremony |
+
+Read by eye. **Myth register**: the Narmer Palette row confirmed as told — the conquest reading and the ritual reading,
+each attributed (`eg-050`, O'Connor and Anđelković); the Scorpion Kings hedged (Scorpion I as the excavator's reading of
+Tomb U-j's tags, `eg-046`, `eg-048`); the "Dynastic Race" row confirmed on `eg-043` (Petrie's reading of the knife,
+abandoned for trade and local imitation). **The dig against the past**: `eg-043`'s purchase from a dealer kept to one
+clause. **Confusability**: `eg-049` and `eg-050` keep apart (the palettes' class against the one palette; the serpopards
+and the headless enemies are `eg-050`'s). **Spellings**: no hit. **For the owner**: `eg-043`'s and `eg-049`'s lines are
+museum dates for the objects, not the conventional chronology; `eg-045` stays undated (a material in use for three
+millennia).
