@@ -76,7 +76,7 @@ exists).
 | `sources` | 5 to 8 citations — see **Sources** |
 | `tags` | 3–8 lowercase tags — see **Tags** |
 | `difficulty` | integer 1–5 — see **Difficulty** |
-| `why` | 3 "think it through" questions with answers — see **Why** |
+| `why` | **leave it out** — only the owner's hand-curated sets ship (2026-11-29); see **Why** |
 | `undatable` | `true` or `false` — see **Undatable** (required in some cases) |
 | `locator` | optional — see **Locator** |
 | `places` | optional — see **Places**; normally derived, not written |
@@ -242,6 +242,11 @@ school of thought, technology, object, people, institution. Otherwise omit it.
 
 ### Why (`why`)
 
+**Do not write a `why` set for a new card (2026-11-29, on request: "only cards with personally curated TiT
+sections should have them").** Every generated set was removed; the only sets shipped are the owner's
+newcomer rewrite (`wh-001`–`wh-070`, below), and `add-card.js` no longer requires one. When the owner asks
+for a set on a card, it follows the shape and the newcomer rule below.
+
 Exactly 3 items `{ "q": "Why …?", "a": "Because …" }`. Each `q` is 4–24 words and ends in `?`; each
 `a` is 12–120 words and is not a question. The three ask about different things. **Answers say only
 what the card's own cited sources say**, each claim carrying a marker into the card's source list.
@@ -349,11 +354,6 @@ with no single country attached. Same style rules as cards.
       ],
       "tags": ["event", "religion", "history", "greece", "athens"],
       "difficulty": 2,
-      "why": [
-        { "q": "Why were the rites open to slaves and women?", "a": "Because what they offered was individual rather than civic. Initiation promised a better lot after death to the person initiated, and that promise did not depend on citizenship, property or sex." },
-        { "q": "Why did the secret hold for so long?", "a": "Because breaking it was a capital matter and everyone with knowledge had sworn. The prosecutions of 415, when men were accused of mocking the rites at private parties, show what the city was prepared to do about a breach." },
-        { "q": "Why does Herodotus tell the story of the cry from Eleusis?", "a": "Because it lets a divine intervention be reported at second hand. An exile hears the Iacchus shout rise from an empty country and reads it as the goddesses going to help their people." }
-      ],
       "locator": { "title": "Eleusis", "zoom": 8 },
       "traditional": "", "hanzi": "", "pinyin": "", "translations": "", "citation": ""
     }
@@ -385,7 +385,7 @@ with no single country attached. Same style rules as cards.
       Wikipedia; nothing invented.
 - [ ] Date line ≤4 rows, every year before 1000 marked BCE/CE, or `""`.
 - [ ] 3–8 tags, kind first; difficulty 1–5; `undatable` set where required.
-- [ ] 3 `why` items drawn only from the background.
+- [ ] No `why` set (only the owner's curated sets ship).
 - [ ] One glossary entry per answer term: 3 sentences, 90–110 words, ≥2 sources, markers.
 - [ ] British spelling, BCE/CE, metric first, numerals for centuries, no parentheses except
       measurements.

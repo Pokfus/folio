@@ -200,6 +200,16 @@
     };
   }
 
+  /* THE TINTS ONLY WHEN THEY CHANGE (2026-11-29; the owner: "shaded areas on historical atlas windows sometimes take a very long time to load in … and make the card very laggy"). The engine's
+     setTints re-uploads the history's style and calls invalidate(), which in a hub fires the onChange hook — and every window not yet settled redraws, whose draw set the same tints again:
+     a past-year window redrew back to back (a full draw and a mask pass every frame) for the whole of its wait, starving the worker's messages it was waiting for, and for ever if it never
+     settled. The same tints are now set once; a new history, year or war sets them again. */
+  function setTintsOnce(h, tm) {
+    let key = h.E.historyOK() + "|" + h.year + "|" + h.war + "|";
+    if (tm) for (const [id, c] of tm) key += id + ":" + c.join(",") + ";"; else key += "-";
+    if (h.tintKey === key) return;
+    h.tintKey = key; h.E.setTints(tm);
+  }
   function draw(h, spec, ctx, o) {
     if (h.disposed) return { settled: false, project: null };
     const ctl = h.ctl, R = ctl.renderer, v = ctl.view, E = h.E;
@@ -215,8 +225,8 @@
         for (const id of hl.ids || []) tm.set(id, col);
         if (hl.line || hl.glow) groups.push({ hl, faces: [], ids: hl.ids || [], hist: true });
       }
-      E.setTints(tm);
-    } else if (!h.canvas2d) E.setTints(null);
+      setTintsOnce(h, tm);
+    } else if (!h.canvas2d) setTintsOnce(h, null);
     let wantAdm1 = false; const a1Tints = new Map();
     for (const hl of histYear ? [] : spec.highlights || []) {
       const faces = [], fillFaces = [], a1 = []; for (const id of hl.ids || []) { for (const f of h.facesOf(id)) faces.push(f); for (const f of h.fillFacesOf(id)) fillFaces.push(f); if (!h.canvas2d && h.needsAdmin1(id)) { wantAdm1 = true; for (const f of h.admin1FacesOf(id)) a1.push(f); } }
@@ -411,6 +421,7 @@
         if (fast) { if (!w.fastTimer) w.fastTimer = setTimeout(() => { w.fastTimer = 0; dirty = true; schedule(); }, 140); }
         if (opts.onPaint) opts.onPaint(st, w.api);
         dirty = false;
+        if (w.retry) { clearTimeout(w.retry); w.retry = 0; }   // one safety net at a time: every unsettled draw armed a new one without clearing the last, and each that fired drew and armed another — the timers multiplied with the draws
         if (!settled && !fast) w.retry = setTimeout(() => { w.retry = 0; if (!stopped && !settled) schedule(); }, 2500);   // Phase 4b: a safety net, not the mechanism — the hub's onChange redraws on every arrival (a level, a tile, the water, the history); at 400 ms a CPU-throttled phone redrew back to back for the whole of the settle (a 600 ms full draw every 600 ms) and starved the worker's own messages
       });
     }

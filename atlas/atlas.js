@@ -121,7 +121,8 @@
   /* THE WHOLE-STATE SELECTION (2026-10-18; the owner: "like in Atlas v1"): the card windows' own gold (atlas-windows.js TINT_SEL) — the fill is the land blended with
      the gold at 0.24 (the history fill's own alpha does the blend), the outline 2.6 px and the glow 9 px are stroked on the label canvas from the face's rings */
   const SEL_GOLD = { rgb: [1, 178 / 255, 46 / 255], a: 0.24, line: "rgba(255,192,74,1)", glow: "rgba(255,184,60,0.75)", width: 2.6, blur: 9 };
-  const HIST_BORDER_W = 1.6;   // CSS px: a past year's borders (1.1 until 2026-10-25, too faint over the relief on a phone)
+  const HIST_BORDER_W = 1.1;   // CSS px: a past year's borders (1.6 from 2026-10-25 to 2026-11-29, when the owner found them "excessively thick" and asked for the darker empty land instead, HIST_DIM_MAP)
+  const HIST_DIM_MAP = 0.88;   // 2026-11-29, on request ("countries should be contrasted from stateless areas by those stateless areas being slightly darker on historical maps"): on Map and Full the land no state or people covers in a past year is slightly darker — the borders went back to 1.1 px at the same time; Personal keeps HIST_DIM
   const HIST_DIM = 0.5;   // 2026-10-18: the land no state or people covers in a past year is drawn at half its luminance (the owner's 50 %; v1's Full Atlas measured 0.78, outside the 10 points that would have kept its number), on the Atlas page only — a card window and Find it never darken; since 2026-10-25 the Personal Atlas only (its undiscovered ground), never Map or Full
   const WAR_FILL_BOOST = 1.3;   // a side's tint is read against a state's own colour: 30 % stronger than a state's fill (2d)
   const SPEEDS = [1, 5, 25, 100];                 // years per second (Q-T4 b: every year is played)
@@ -820,7 +821,7 @@
       view.admin1 = layers.provinces && k < (EMBED && layers.admin1Max ? layers.admin1Max : ADMIN1_KM_PER_PX) && (time.present || !!view.admin1Box);   // a card window shows a state's neighbours at its opening zoom (atlas-embed.js sets admin1Max)
       if (!EMBED && view.admin1 && !adm1.started && overAdmin1File()) ensureAdmin1();   // step 3: the page's Provinces lines over a country of admin1.bin fetch it (once)
       view.admin1Layer = view.admin1Box ? null : adm1Draw(k);   // the lazy admin-1 slot (none under a window's admin-1 box: its lines are the box's alone) (docs/atlas-v2-admin1-layer.md §3.2): null until a window, the Provinces lines or the Personal Atlas ask for it
-      view.history = time.view; view.historyLevel = histLevelNow(); if (view.history) { view.history.strokePx = view.level >= 3 ? (LOD_M_RESIDENT[2] / 1000) / k * 2 : 0; view.history.dim = !EMBED && !STATIC2D && !time.present && time.hist && time.hist.ready && personalOnly() ? HIST_DIM : 0; }   // 2026-10-25: Personal only — on Map and Full the empty land was mostly the source's gaps (Tibet and Indochina in 1943, notches in Italy), read as missing patches
+      view.history = time.view; view.historyLevel = histLevelNow(); if (view.history) { view.history.strokePx = view.level >= 3 ? (LOD_M_RESIDENT[2] / 1000) / k * 2 : 0; view.history.dim = !EMBED && !STATIC2D && !time.present && time.hist && time.hist.ready ? (personalOnly() ? HIST_DIM : HIST_DIM_MAP) : 0; }   // 2026-10-25: Personal only — on Map and Full the empty land was mostly the source's gaps (Tibet and Indochina in 1943, notches in Italy), read as missing patches
       view.landDim = !EMBED && time.present && ppKey ? HIST_DIM : 0;   // the Personal Atlas's present day: the countries the reader has not met, darker (refreshPersonalPresent)   // the coast stroke at the tile zooms: the resident level's tolerance, both sides; the empty-land darkening in a past year, the Atlas page only (atlas-gl.js drawHistoryDim)
       view.borders = layers.borders;
       const box = view.level >= 3 || (view.relief.on && k < RELIEF_L1_KM_PER_PX) ? viewBox() : null;
@@ -1568,7 +1569,7 @@
       warRGB = { victor: dark ? mix(hsl(138, 0.6, 0.55), paper, 0.08) : mix(hsl(138, 0.62, 0.34), ink, 0.1), loser: dark ? mix(hsl(4, 0.75, 0.6), paper, 0.08) : mix(hsl(4, 0.72, 0.44), ink, 0.1) };
       // the borders of a past year: 2026-10-25 (the owner's phone: "I do not see the borders between states") from 0.58 / 0.35 of the ink and 1.1 px to 0.8 / 0.6 and 1.6 px, so they
       // hold against the relief; the peoples' stipple keeps the old, lighter ink
-      histBorderCss = dark ? mix(paper, ink, 0.6) : mix(paper, ink, 0.8); presInk = dark ? mix(paper, ink, 0.35) : mix(paper, ink, 0.58); histBorderStyle();   // 2c: the presences' stipple follows the theme too (screen on a dark one, multiply on a light one)
+      histBorderCss = mix(paper, ink, 0.58);   /* 0.58 again (2026-11-29; 0.8, 0.6 dark, from 2026-10-25) */  presInk = dark ? mix(paper, ink, 0.35) : mix(paper, ink, 0.58); histBorderStyle();   // 2c: the presences' stipple follows the theme too (screen on a dark one, multiply on a light one)
       void paper;
     }
     /* Phase 2d: a side's ground is tinted by its ROLE in the year (victor green, loser red; the legend says so). The tint replaces the entity's own slot colour, so a
@@ -2112,7 +2113,12 @@
     }
     labelColours();
     const WATER_KINDS = { sea: 1, ocean: 1, gulf: 1, strait: 1, lake: 1, river: 1 };
-    const inkFor = (p) => (p.id === sel.id ? selCss : WATER_KINDS[p.kind] ? waterCss : inkCss);   // the reader's own places took the selection's accent (Phase 3b) until 2026-10-25: every name is the ink now (the owner: "the text black")
+    /* A HIGHLIGHTED AREA'S NAME IS HIGHLIGHTED TOO (2026-11-29, on request: "When an area is highlighted, its text label should also appear highlighted"). By day the
+       selected name was the ochre darkened toward the ink (selCss), which read as the black of every other name: it is now black on a halo of the selection's own gold
+       (SEL_GOLD.line), a highlighter stroke round the letters; in a dark theme it keeps the lightened ochre on the dark halo, which already stood out. */
+    const SEL_HALO_DAY = "#ffc04a";   // = SEL_GOLD.line, rgba(255,192,74)
+    const haloFor = (p) => (p.id === sel.id && !haloDark ? SEL_HALO_DAY : haloCss);
+    const inkFor = (p) => (p.id === sel.id ? (haloDark ? selCss : "#000000") : WATER_KINDS[p.kind] ? waterCss : inkCss);   // the reader's own places took the selection's accent (Phase 3b) until 2026-10-25: every name is the ink now (the owner: "the text black")
     const SPRITE_PAD = 4;   // CSS px of margin round a sprite's box (the halo's reach)
     const spriteCache = new Map(); let spriteGen = 0;   // key → sprite; spriteGen bumps on a theme or font change
     function spriteKey(p) { if (!p.glyphs || !p.glyphs.length) return null; const x0 = Math.floor(p.box[0]), y0 = Math.floor(p.box[1]); let g = ""; for (const q of p.glyphs) g += (Math.round((q[0] - x0) * 4) + "," + Math.round((q[1] - y0) * 4) + "," + (q[2] ? Math.round(q[2] * 100) : 0) + "," + (q[3] ? 1 : 0) + ";"); return p.id + "|" + p.style + "|" + p.text + "|" + (p.id === sel.id ? 1 : 0) + (p.st === 2 ? "m" : "") + "|" + dprNow + "|" + spriteGen + "|" + g; }
@@ -2130,7 +2136,7 @@
       const x = c.getContext("2d");
       x.scale(dprNow, dprNow); x.translate(-x0, -y0);
       x.textBaseline = "middle"; x.textAlign = "left"; x.lineJoin = "round"; x.lineCap = "round";
-      x.lineWidth = haloWidthFor(p) * LS; x.strokeStyle = haloCss; x.fillStyle = inkFor(p);   // one width for every style of the theme, the cap for the selected name (decision b, 2026-10-18)
+      x.lineWidth = haloWidthFor(p) * LS; x.strokeStyle = haloFor(p); x.fillStyle = inkFor(p);   // one width for every style of the theme, the cap for the selected name (decision b, 2026-10-18)
       const fontBig = fontOf(st, st.size * LS), fontSmall = st.caps ? fontOf(st, st.size * LS * SMALL_SCALE) : fontBig;
       for (const pass of [0, 1]) {   // every halo first, then every glyph, so a halo never bites a neighbour
         for (let i = 0; i < p.glyphs.length; i++) {
@@ -3517,7 +3523,7 @@
       frame: () => [cssW, cssH],
       drawSamples: () => ({ labels: stats.labelDraw.slice(), marks: (stats.markDraw || []).slice() }),
       labels: () => L.placed, labelScale: () => LS, labelsLive: () => L.live, layoutSeq: () => L.seq, layoutNow: () => new Promise((res) => { layoutWaiters.push(res); requestLayout("test", true); }), labelsReady: () => gazInWorker && metricsSent > 0,
-      gazetteer: () => G, styles: STYLES, palette: () => palette, colours: () => ({ halo: haloCss, ink: inkCss, water: waterCss, selected: selCss, accent: accentCss, dark: haloDark, haloWidth: haloDark ? HALO_W_DARK : HALO_W, mark: markCss, markFill: markCss, markOwnFill: markCss, markLine: haloCss, markLineWidth: haloDark ? HALO_W_DARK : HALO_W }),
+      gazetteer: () => G, styles: STYLES, palette: () => palette, colours: () => ({ halo: haloCss, ink: inkCss, water: waterCss, selected: selCss, selectedName: { ink: haloDark ? selCss : "#000000", halo: haloDark ? haloCss : SEL_HALO_DAY }, accent: accentCss, dark: haloDark, haloWidth: haloDark ? HALO_W_DARK : HALO_W, mark: markCss, markFill: markCss, markOwnFill: markCss, markLine: haloCss, markLineWidth: haloDark ? HALO_W_DARK : HALO_W }),
       select: selectById, selectedId: () => sel.id, stack: () => sel.stack.map((r) => r.id), selection: () => ({ id: sel.id, ent: time.selected, faces: selectedFaces(), rings: selRings && selRings.faces.every((f) => selectedFaces().indexOf(f) >= 0) ? selRings.rings.length : 0, points: selRings ? selRings.rings.reduce((n, r) => n + r.length / 3, 0) : 0, level: selRings ? selRings.level : null, gold: SEL_GOLD }), stackAt: (x, y) => stackAt(x, y).map((r) => r.id), pickAt, hitAt: (x, y) => hitAt(x, y).map((h) => h.p.id), clearSelection,
       card: () => ({ open: cardOpen, id: cardRow ? cardRow.id : null, title: cardTitle.textContent, snap: PHONE && cardOpen ? sheetSnap : null }), sheetSnap: (k) => setSnap(k), sheetHeights: () => (PHONE ? sheetHeights() : null),
       search: (q) => runSearch(q).map((r) => r.id), chooseResult, flyTo, flyToRow: (id, open) => { const r = G.byId.get(id); if (r) flyToRow(r, open); return !!r; }, flying: () => !!flying,

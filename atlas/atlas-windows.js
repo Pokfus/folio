@@ -649,7 +649,7 @@
             if (k >= 0) { sibAt.splice(k, 1); markBoxes.splice(i, 1); }
           }
         }
-        nameBoxes.push({ text, box: at.box, own: !!o.own }); plan.push({ text, font: font2, x: at.x, y: at.y, align: at.align, color: o.color || ink, lw: o.lw || 3 });
+        nameBoxes.push({ text, box: at.box, own: !!o.own }); plan.push({ text, font: font2, x: at.x, y: at.y, align: at.align, color: o.color || ink, lw: o.lw || 3, halo: o.halo || null });
         return at;
       };
       const droppedNames = [];
@@ -729,7 +729,7 @@
              beside a mark — a region, a range, a sea, a shelf, a water place, a glossary area or state — as the Atlas page sets its areas; a point's name beside its dot, and a wall's, stay upright */
           const ownFont = (!beside && !isWall ? "italic " : "") + "600 13px " + (beside || isWall ? font : areaFont);
           // beside a dot: to its right as always (10 px from its centre), then the other places round it; on an area or a range: centred on its label point, then above and below it
-          placeName(nm0, ownFont, (w) => beside ? around(p[0], p[1], 7, w, 8).map((c, n) => (n === 0 ? Object.assign(c, { x: p[0] + 10, box: [p[0] + 8, c.y - 8, p[0] + 12 + w, c.y + 8] }) : c)) : [centred(p[0], p[1], w, 8), centred(p[0], p[1] - 18, w, 8), centred(p[0], p[1] + 18, w, 8), centred(p[0] - w / 2 - 14, p[1], w, 8), centred(p[0] + w / 2 + 14, p[1], w, 8)], { must: true, own: true, color: isWater ? waterInk : ink });
+          placeName(nm0, ownFont, (w) => beside ? around(p[0], p[1], 7, w, 8).map((c, n) => (n === 0 ? Object.assign(c, { x: p[0] + 10, box: [p[0] + 8, c.y - 8, p[0] + 12 + w, c.y + 8] }) : c)) : [centred(p[0], p[1], w, 8), centred(p[0], p[1] - 18, w, 8), centred(p[0], p[1] + 18, w, 8), centred(p[0] - w / 2 - 14, p[1], w, 8), centred(p[0] + w / 2 + 14, p[1], w, 8)], Object.assign({ must: true, own: true, color: isWater ? waterInk : ink }, !beside && !isWater && !isWall && locKind !== "range" ? { color: "#000000", halo: "rgba(" + TINT_SEL.rgb + ",1)", lw: 3.4 } : {}));   // the shaded area's own name is highlighted with it: black on the selection's gold (2026-11-29, on request)
         }
       }
       if (anchorAt) placeName(anchor.n, "600 11.5px " + font, (w) => around(anchorAt[0], anchorAt[1], 5.6, w, 8), {});
@@ -788,7 +788,7 @@
       if (sb) paintScaleBar(ctx, sb);
       if (isWar) warMarks(st, ctx, api);
       ctx.textBaseline = "middle"; ctx.lineJoin = "round";
-      for (const n of plan) { ctx.font = n.font; ctx.textAlign = n.align; ctx.lineWidth = n.lw; ctx.strokeStyle = halo; ctx.strokeText(n.text, n.x, n.y); ctx.fillStyle = n.color; ctx.fillText(n.text, n.x, n.y); }
+      for (const n of plan) { ctx.font = n.font; ctx.textAlign = n.align; ctx.lineWidth = n.lw; ctx.strokeStyle = n.halo || halo; ctx.strokeText(n.text, n.x, n.y); ctx.fillStyle = n.color; ctx.fillText(n.text, n.x, n.y); }
       if (isWar || memHist || (pastOK && revealed)) {   // the other states' names, last: they give way to every mark and every name above (otherStateNames); on a state of the past only once the answer is shown
         const taken = markBoxes.map((m) => m.box).concat(nameBoxes.map((q) => q.box), (lastLabels || []).map((l) => [l.tx - l.w / 2 - 3, l.ty - 9, l.tx + l.w / 2 + 3, l.ty + 9]));
         if (ctlR) taken.push(ctlR); if (sbR) taken.push(sbR); if (scopeR) taken.push(scopeR);
@@ -1060,7 +1060,7 @@
       return;
     }
     if (loc.kind === "river" || loc.kind === "sea") { out.marks.push({ id: cid, title: loc.name || title, kind: "water", at: loc.at, area: loc.area || null, y0: y0 }); return; }
-    if (loc.kind === "range" || loc.kind === "wall") return;
+    if (loc.kind === "range" || loc.kind === "wall" || loc.kind === "route") return;   // a route is lines, not a place to tap (2026-11-29, on request: "'Silk Road' should not be in the Find It minigame")
     out.marks.push({ id: cid, title: loc.name || title, kind: "dot", at: loc.at, battle: loc.kind === "battle", y0: y0 });
   }
   let regCache = null;

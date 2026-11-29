@@ -83,7 +83,7 @@ const measure = (page) => A(page, (c) => {
     const own = marks.find((m) => m.id === e.p.id && meets(g, m.box)), useL = !own || own.box[0] >= r[2], useR = !own || own.box[2] <= r[0];
     if (!useL && !useR) continue;
     if (g[0] < 0 || g[1] < 0 || g[2] * dpr > cv.width || g[3] * dpr > cv.height) continue;
-    const ink = hex(e.p.selected || e.p.st === 2 ? col.selected : WATER[e.p.kind] ? col.water : col.ink), Hh = hex(col.halo);
+    const sn = e.p.selected && col.selectedName, ink = hex(sn ? sn.ink : e.p.selected || e.p.st === 2 ? col.selected : WATER[e.p.kind] ? col.water : col.ink), Hh = hex(sn ? sn.halo : col.halo);   // a selected name: black on the gold by day (2026-11-29)
     const ax = [ink[0] - Hh[0], ink[1] - Hh[1], ink[2] - Hh[2]], len = ax[0] * ax[0] + ax[1] * ax[1] + ax[2] * ax[2] || 1;
     const x0 = Math.floor((r[0] - 4) * dpr), y0 = Math.floor((r[1] - 4) * dpr), w = Math.ceil((r[2] + 4) * dpr) - x0, h = Math.ceil((r[3] + 4) * dpr) - y0;
     const d = x.getImageData(x0, y0, w, h).data;

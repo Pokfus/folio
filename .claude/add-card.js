@@ -991,7 +991,9 @@ if (card.answerFlag && String(card.answerFlag.src || "").trim() && !String(card.
    a card written from today ships with its Think-it-through set, and `add-card-links.js` stays the tool
    for the cards written before the rule. A MAP CARD and a FLAG CARD are the exemptions, for two
    different reasons — see `whyExempt`. */
-{ const e = checkWhy(card, { required: true }); if (e) { console.error("ERROR: " + e + " — see CLAUDE.md."); process.exit(1); } }
+/* NOT REQUIRED SINCE 2026-11-29 (on request: "only cards with personally curated TiT sections should have them"): every generated set was removed and a
+   new card ships with none; a set the owner curates is still checked for shape here. */
+{ const e = checkWhy(card, { required: false }); if (e) { console.error("ERROR: " + e + " — see CLAUDE.md."); process.exit(1); } }
 if (REQUIRE_TRANSLATIONS && !card.skipTranslations) {   // a new card ships in all 9 site languages (i18n block)
   const missing = [];
   for (const l of I18N_LANGS) {
