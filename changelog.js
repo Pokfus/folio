@@ -51,6 +51,7 @@ window.CHANGELOG = [
       "Three cards in Russia, Ancient Egypt and the United States have <b>new pictures</b>, one of them a chart.",
       "One Russia card has a clearer, chronological Background, and two cards in the United States and Ancient Egypt have fuller dates.",
       "A card about a part of a bigger event can stand on the <b>Timeline</b> as that event; one United States card now does.",
+      "A card's <b>historical map</b> no longer redraws itself over and over while its shading loads, so the card stays responsive.",
       "William Bradford's <b>Of Plymouth Plantation</b>, <b>The Federalist Papers</b> (all 85, in Dawson's 1863 edition) and <b>The Journals of Lewis and Clark</b> join the Library.",
       "<b>100 new cards</b> in the India collection, from the northern kingdoms and the Deccan to the Pallavas, the Cholas and the later Pandyas, with 99 new glossary terms.",
       "<b>205 cards gain a picture</b> across Ancient Egypt, Russia, Japan, India, Astronomy, the United States, Korea, Psychology, Biology and the Second World War.",
