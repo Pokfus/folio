@@ -13531,7 +13531,34 @@ window.GLOSSARY = {
 "Springfield,_Ohio": "",
 "Upland_South": "",
 "William_Berkeley_(governor)": "",
-"Isidore_the_Younger": ""
+"Isidore_the_Younger": "",
+"Begriffsschrift": "",
+"Chinese_room": "",
+"Edmund_Gettier": "",
+"Ernst_Mach": "",
+"Filippo_Salviati": "",
+"Gottlob_Frege": "",
+"Hans_Christian_Ørsted": "",
+"James_Robert_Brown": "",
+"John_D._Norton": "",
+"John_Searle": "",
+"Platonism": "",
+"Two_New_Sciences": "",
+"1994_Northridge_earthquake": "",
+"Art_Deco": "",
+"Central_Avenue_(Los_Angeles)": "",
+"Hollywood_Boulevard": "",
+"Indigenous_peoples_of_the_Americas": "",
+"Los_Angeles_County,_California": "",
+"Mission_San_Gabriel_Arcángel": "",
+"Neoclassical_architecture": "",
+"San_Francisco": "",
+"San_Pedro,_Los_Angeles": "",
+"San_Pedro_Bay_(California)": "",
+"Santa_Monica,_California": "",
+"Spanish_Colonial_Revival_architecture": "",
+"Spanish_colonial_pueblos_and_villas_in_North_America": "",
+"Yaanga": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20094,7 +20121,20 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Indiana_Territory": "1800–1816",
 "Joseph_E._Johnston": "1807–1891",
 "Paul_the_Silentiary": "6th century CE",
-"William_Berkeley_(governor)": "1605–1677"
+"William_Berkeley_(governor)": "1605–1677",
+"Begriffsschrift": "1879",
+"Chinese_room": "1980",
+"Edmund_Gettier": "1927–2021",
+"Ernst_Mach": "1838–1916",
+"Filippo_Salviati": "1582–1614",
+"Gottlob_Frege": "1848–1925",
+"Hans_Christian_Ørsted": "1777–1851",
+"John_Searle": "1932–2025",
+"Two_New_Sciences": "1638",
+"1994_Northridge_earthquake": "1994",
+"Los_Angeles_County,_California": "1850",
+"Mission_San_Gabriel_Arcángel": "1771",
+"Santa_Monica,_California": "1875"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29112,7 +29152,24 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Rappahannock_River": ["Rappahannock"],
 "Seokjang-ri": ["Seokjangni","Sokchangni"],
 "Upland_South": ["Upper South"],
-"William_Berkeley_(governor)": ["William Berkeley","Sir William Berkeley"]
+"William_Berkeley_(governor)": ["William Berkeley","Sir William Berkeley"],
+"Begriffsschrift": ["Concept Script"],
+"Chinese_room": ["Chinese room argument"],
+"Filippo_Salviati": ["Salviati"],
+"Gottlob_Frege": ["Frege"],
+"Hans_Christian_Ørsted": ["Ørsted","Oersted"],
+"John_D._Norton": ["John Norton"],
+"John_Searle": ["Searle"],
+"Two_New_Sciences": ["Discourses and Mathematical Demonstrations Concerning Two New Sciences","Dialogues Concerning Two New Sciences"],
+"1994_Northridge_earthquake": ["Northridge earthquake"],
+"Los_Angeles_County,_California": ["Los Angeles County"],
+"Mission_San_Gabriel_Arcángel": ["Mission San Gabriel"],
+"Neoclassical_architecture": ["Classical Revival"],
+"San_Pedro,_Los_Angeles": ["San Pedro"],
+"San_Pedro_Bay_(California)": ["San Pedro Bay"],
+"Santa_Monica,_California": ["Santa Monica"],
+"Spanish_Colonial_Revival_architecture": ["Spanish Colonial Revival"],
+"Yaanga": ["Yangna"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -42917,7 +42974,34 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Springfield,_Ohio": ["city","history","geography","ohio","united states"],
 "Upland_South": ["place","history","politics","civil war","united states"],
 "William_Berkeley_(governor)": ["person","history","politics","colonial america","virginia","united states"],
-"Isidore_the_Younger": ["person","history","architecture","byzantine empire","constantinople"]
+"Isidore_the_Younger": ["person","history","architecture","byzantine empire","constantinople"],
+"Begriffsschrift": ["text","logic","mathematics","philosophy","germany"],
+"Chinese_room": ["concept","philosophy","computing","language"],
+"Edmund_Gettier": ["person","philosophy","epistemology","united states"],
+"Ernst_Mach": ["person","science","physics","philosophy","austria"],
+"Filippo_Salviati": ["person","science","italy","renaissance"],
+"Gottlob_Frege": ["person","philosophy","logic","mathematics","germany"],
+"Hans_Christian_Ørsted": ["person","science","physics","chemistry","denmark"],
+"James_Robert_Brown": ["person","philosophy","science","mathematics","canada"],
+"John_D._Norton": ["person","philosophy","science","physics"],
+"John_Searle": ["person","philosophy","language","united states"],
+"Platonism": ["theory","philosophy","metaphysics"],
+"Two_New_Sciences": ["text","science","physics","italy"],
+"1994_Northridge_earthquake": ["event","geology","united states","20th century"],
+"Art_Deco": ["concept","architecture","art","20th century","europe"],
+"Central_Avenue_(Los_Angeles)": ["place","history","united states","20th century","society"],
+"Hollywood_Boulevard": ["place","architecture","united states","20th century"],
+"Indigenous_peoples_of_the_Americas": ["people","history","north america","south america","archaeology"],
+"Los_Angeles_County,_California": ["place","region","geography","united states"],
+"Mission_San_Gabriel_Arcángel": ["place","building","religion","history","united states","colonial america"],
+"Neoclassical_architecture": ["concept","architecture","art","europe","classical"],
+"San_Francisco": ["place","city","geography","united states"],
+"San_Pedro,_Los_Angeles": ["place","city","geography","united states","trade"],
+"San_Pedro_Bay_(California)": ["place","geography","united states","north america","trade"],
+"Santa_Monica,_California": ["place","city","geography","united states"],
+"Spanish_Colonial_Revival_architecture": ["concept","architecture","art","united states","20th century"],
+"Spanish_colonial_pueblos_and_villas_in_North_America": ["concept","history","colonial america","united states","society"],
+"Yaanga": ["place","people","history","united states","north america"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
