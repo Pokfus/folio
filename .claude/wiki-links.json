@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-28T04:10Z",
+ "generated": "2026-11-29T00:00Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9259,
-  "redirect-broader": 879,
+  "ok": 9304,
+  "redirect-broader": 883,
   "redirect-variant": 531,
   "section-redirect": 210,
-  "disambiguation": 166,
-  "none": 1300,
-  "disambig-resolved": 117,
+  "disambiguation": 168,
+  "none": 1308,
+  "disambig-resolved": 118,
   "list-page": 6,
   "search-match": 11,
   "no-article": 21
@@ -99145,6 +99145,498 @@
    "via": "answer",
    "status": "redirect-broader",
    "from": "Maukhari dynasty"
+  },
+  "in-261": {
+   "answer": "Shore Temple",
+   "title": "Shore Temple",
+   "url": "https://en.wikipedia.org/wiki/Shore_Temple",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-262": {
+   "answer": "Kanchipuram",
+   "title": "Kanchipuram",
+   "url": "https://en.wikipedia.org/wiki/Kanchipuram",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-263": {
+   "answer": "Pancha Rathas",
+   "title": "Pancha Rathas",
+   "url": "https://en.wikipedia.org/wiki/Pancha_Rathas",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-264": {
+   "answer": "Pallava–Chalukya wars",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Eastern Chalukyas",
+    "Chalukya dynasty",
+    "Battle of Pullalur",
+    "Middle kingdoms of India",
+    "Western Chalukya Empire"
+   ]
+  },
+  "in-265": {
+   "answer": "Pandya dynasty",
+   "title": "Pandya dynasty",
+   "url": "https://en.wikipedia.org/wiki/Pandya_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-266": {
+   "answer": "Madurai",
+   "title": "Madurai",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-267": {
+   "answer": "Tamil bhakti",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Bhakti movement",
+    "Tamils",
+    "Tamil Nadu",
+    "Bhakti",
+    "Bhakti yoga"
+   ]
+  },
+  "in-268": {
+   "answer": "Alvars",
+   "title": "Alvars",
+   "url": "https://en.wikipedia.org/wiki/Alvars",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-269": {
+   "answer": "Nayanars",
+   "title": "Nayanars",
+   "url": "https://en.wikipedia.org/wiki/Nayanars",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-270": {
+   "answer": "Tevaram",
+   "title": "Tevaram",
+   "url": "https://en.wikipedia.org/wiki/Tevaram",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-271": {
+   "answer": "Koon Pandiyan",
+   "title": "Koon Pandiyan",
+   "url": "https://en.wikipedia.org/wiki/Koon_Pandiyan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-272": {
+   "answer": "Chola dynasty",
+   "title": "Chola dynasty",
+   "url": "https://en.wikipedia.org/wiki/Chola_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-273": {
+   "answer": "Vijayalaya Chola",
+   "title": "Vijayalaya Chola",
+   "url": "https://en.wikipedia.org/wiki/Vijayalaya_Chola",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-274": {
+   "answer": "Rajaraja I",
+   "title": "Rajaraja I",
+   "url": "https://en.wikipedia.org/wiki/Rajaraja_I",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-275": {
+   "answer": "Brihadisvara Temple",
+   "title": "Brihadisvara Temple",
+   "url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-276": {
+   "answer": "Rajendra I",
+   "title": "Rajendra I",
+   "url": "https://en.wikipedia.org/wiki/Rajendra_I",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-277": {
+   "answer": "Chola expedition to the Ganges",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Chola Expedition of the Ganges",
+    "Chola Empire",
+    "Rajendra I",
+    "Chola dynasty",
+    "Arinjaya Chola"
+   ]
+  },
+  "in-278": {
+   "answer": "Chola invasion of Srivijaya",
+   "title": "Chola invasion of Srivijaya",
+   "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-279": {
+   "answer": "Gangaikonda Cholapuram",
+   "title": "Gangaikonda Cholapuram",
+   "url": "https://en.wikipedia.org/wiki/Gangaikonda_Cholapuram",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-280": {
+   "answer": "Chola bronzes",
+   "title": "Chola art and architecture",
+   "url": "https://en.wikipedia.org/wiki/Chola_art_and_architecture",
+   "via": "variant",
+   "status": "redirect-broader",
+   "from": "Chola bronze"
+  },
+  "in-221": {
+   "answer": "Indian feudalism",
+   "title": "Indian feudalism",
+   "url": "https://en.wikipedia.org/wiki/Indian_feudalism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-222": {
+   "answer": "Hindu temple",
+   "title": "Hindu temple",
+   "url": "https://en.wikipedia.org/wiki/Hindu_temple",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-223": {
+   "answer": "Brahmadeya",
+   "title": "Brahmadeya",
+   "url": "https://en.wikipedia.org/wiki/Brahmadeya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-224": {
+   "answer": "Kavirajamarga",
+   "title": "Kavirajamarga",
+   "url": "https://en.wikipedia.org/wiki/Kavirajamarga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-225": {
+   "answer": "Mahmud of Ghazni",
+   "title": "Mahmud of Ghazni",
+   "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-226": {
+   "answer": "Somnath temple",
+   "title": "Somnath Temple",
+   "url": "https://en.wikipedia.org/wiki/Somnath_Temple",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-227": {
+   "answer": "Al-Biruni",
+   "title": "Al-Biruni",
+   "url": "https://en.wikipedia.org/wiki/Al-Biruni",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-228": {
+   "answer": "Muhammad of Ghor",
+   "title": "Muhammad of Ghor",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-229": {
+   "answer": "Battles of Tarain",
+   "title": "Second Battle of Tarain",
+   "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Tarain",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Battle of Tarain"
+  },
+  "in-230": {
+   "answer": "Ahom kingdom",
+   "title": "Ahom kingdom",
+   "url": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-231": {
+   "answer": "Dakshinapatha",
+   "title": "Dakshinapatha",
+   "url": "https://en.wikipedia.org/wiki/Dakshinapatha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-232": {
+   "answer": "Vakataka dynasty",
+   "title": "Vakataka dynasty",
+   "url": "https://en.wikipedia.org/wiki/Vakataka_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-233": {
+   "answer": "Chalukya dynasty",
+   "title": "Chalukya dynasty",
+   "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-234": {
+   "answer": "Pulakeshin II",
+   "title": "Pulakeshin II",
+   "url": "https://en.wikipedia.org/wiki/Pulakeshin_II",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-235": {
+   "answer": "Badami cave temples",
+   "title": "Badami cave temples",
+   "url": "https://en.wikipedia.org/wiki/Badami_cave_temples",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-236": {
+   "answer": "Pattadakal",
+   "title": "Pattadakal",
+   "url": "https://en.wikipedia.org/wiki/Pattadakal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-237": {
+   "answer": "Rashtrakuta dynasty",
+   "title": "Rashtrakuta Empire",
+   "url": "https://en.wikipedia.org/wiki/Rashtrakuta_Empire",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Rashtrakuta dynasty"
+  },
+  "in-238": {
+   "answer": "Krishna I",
+   "title": "Krishna I",
+   "url": "https://en.wikipedia.org/wiki/Krishna_I",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-239": {
+   "answer": "Kailasa temple",
+   "title": "Kailasa Temple, Ellora",
+   "url": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-240": {
+   "answer": "Ellora Caves",
+   "title": "Ellora Caves",
+   "url": "https://en.wikipedia.org/wiki/Ellora_Caves",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-281": {
+   "answer": "Nataraja",
+   "title": "Nataraja",
+   "url": "https://en.wikipedia.org/wiki/Nataraja",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-282": {
+   "answer": "Chola administration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Chola Empire",
+    "Chola dynasty",
+    "Chola art and architecture",
+    "Rajendra I",
+    "Rajaraja I"
+   ]
+  },
+  "in-283": {
+   "answer": "Sabha",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Sabha",
+   "suggestions": [
+    "Sabha District",
+    "Sabhā",
+    "Battle of Sabha",
+    "Lok Sabha",
+    "Pratinidhi Sabha",
+    "RBNS Sabha"
+   ]
+  },
+  "in-284": {
+   "answer": "Uttiramerur inscriptions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Uthiramerur",
+    "Democracy in India",
+    "Tulabhara",
+    "List of Monuments of National Importance in Chennai circle"
+   ]
+  },
+  "in-285": {
+   "answer": "Devadana",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Chola Empire",
+    "Boothi Vikramakesari",
+    "Chikmagalur district",
+    "Rajendra I",
+    "Samse"
+   ]
+  },
+  "in-286": {
+   "answer": "Meykkirti",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "in-287": {
+   "answer": "Nagaram",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Nagaram",
+   "suggestions": [
+    "Nagaram, Bapatla district",
+    "Nagaram, Medchal–Malkajgiri district",
+    "Nagaram, Suryapet district",
+    "Nagaram, Mamidikuduru mandal",
+    "Nagaram (2007 film)",
+    "Nagaram (2008 film)"
+   ]
+  },
+  "in-288": {
+   "answer": "Ainnurruvar",
+   "title": "Ainnurruvar",
+   "url": "https://en.wikipedia.org/wiki/Ainnurruvar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-289": {
+   "answer": "Chola conquest of Anuradhapura",
+   "title": "Chola conquest of the Anuradhapura Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Chola_conquest_of_the_Anuradhapura_Kingdom",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Chola conquest of Anuradhapura"
+  },
+  "in-290": {
+   "answer": "Chudamani Vihara",
+   "title": "Chudamani Vihara",
+   "url": "https://en.wikipedia.org/wiki/Chudamani_Vihara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-291": {
+   "answer": "Greater India",
+   "title": "Greater India",
+   "url": "https://en.wikipedia.org/wiki/Greater_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-292": {
+   "answer": "Kopperunchinga I",
+   "title": "Kopperunchinga I",
+   "url": "https://en.wikipedia.org/wiki/Kopperunchinga_I",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-293": {
+   "answer": "Jatavarman Sundara Pandyan I",
+   "title": "Jatavarman Sundara Pandyan I",
+   "url": "https://en.wikipedia.org/wiki/Jatavarman_Sundara_Pandyan_I",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-294": {
+   "answer": "Ma'bar",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Madurai Sultanate",
+    "Coromandel Coast",
+    "India–North Korea relations",
+    "India–South Korea relations",
+    "Muslim conquests in the Indian subcontinent"
+   ]
+  },
+  "in-295": {
+   "answer": "Ramanuja",
+   "title": "Ramanuja",
+   "url": "https://en.wikipedia.org/wiki/Ramanuja",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-296": {
+   "answer": "Vishishtadvaita",
+   "title": "Vishishtadvaita",
+   "url": "https://en.wikipedia.org/wiki/Vishishtadvaita",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-297": {
+   "answer": "Madhvacharya",
+   "title": "Madhvacharya",
+   "url": "https://en.wikipedia.org/wiki/Madhvacharya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-298": {
+   "answer": "Sri Vaishnavism",
+   "title": "Sri Vaishnavism",
+   "url": "https://en.wikipedia.org/wiki/Sri_Vaishnavism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-299": {
+   "answer": "Srirangam",
+   "title": "Srirangam",
+   "url": "https://en.wikipedia.org/wiki/Srirangam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-300": {
+   "answer": "Pandyan Civil War",
+   "title": "Maravarman Kulasekara Pandyan I",
+   "url": "https://en.wikipedia.org/wiki/Maravarman_Kulasekara_Pandyan_I",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Pandyan Civil War (1308-1323)"
   }
  }
 }
