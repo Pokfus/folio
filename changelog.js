@@ -46,7 +46,7 @@ window.CHANGELOG = [
       "A highlighted area on the Atlas or in a card's map now has <b>its name highlighted too</b>, in black on gold.",
       "<b>Silk Road</b> no longer comes up in Find it: a route has no single spot to tap.",
       "<b>Think it through</b> now appears only on cards whose questions were chosen by hand; the 11,202 generated sets are gone.",
-      "<b>58 new glossary terms</b> now link from 15 cards in Korea, India, the United States, Japan, Ancient Rome, World History, Russia, China, Ancient Egypt and Ancient Greece.",
+      "<b>59 new glossary terms</b> now link from 15 cards in Korea, India, the United States, Japan, Ancient Rome, World History, Russia, China, Ancient Egypt and Ancient Greece.",
       "Three cards in Korea and Russia gained a map window, and one World History card lost one.",
       "Three cards in Russia, Ancient Egypt and the United States have <b>new pictures</b>, one of them a chart.",
       "One Russia card has a clearer, chronological Background, and two cards in the United States and Ancient Egypt have fuller dates.",
