@@ -35,13 +35,22 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1451", released: "2026-11-29T17:28Z" };
+window.FOLIO_VERSION = { v: "1.1452", released: "2026-11-29T18:20Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-11-29",
     t: "The Federalist Papers in the Library, and India to the Cholas",
     items: [
+      "On historical maps in the Atlas, <b>borders are thin again</b>, and land with no state is slightly darker so countries stand out.",
+      "A highlighted area on the Atlas or in a card's map now has <b>its name highlighted too</b>, in black on gold.",
+      "<b>Silk Road</b> no longer comes up in Find it: a route has no single spot to tap.",
+      "<b>Think it through</b> now appears only on cards whose questions were chosen by hand; the 11,202 generated sets are gone.",
+      "<b>58 new glossary terms</b> now link from 15 cards in Korea, India, the United States, Japan, Ancient Rome, World History, Russia, China, Ancient Egypt and Ancient Greece.",
+      "Three cards in Korea and Russia gained a map window, and one World History card lost one.",
+      "Three cards in Russia, Ancient Egypt and the United States have <b>new pictures</b>, one of them a chart.",
+      "One Russia card has a clearer, chronological Background, and two cards in the United States and Ancient Egypt have fuller dates.",
+      "A card about a part of a bigger event can stand on the <b>Timeline</b> as that event; one United States card now does.",
       "William Bradford's <b>Of Plymouth Plantation</b>, <b>The Federalist Papers</b> (all 85, in Dawson's 1863 edition) and <b>The Journals of Lewis and Clark</b> join the Library.",
       "<b>100 new cards</b> in the India collection, from the northern kingdoms and the Deccan to the Pallavas, the Cholas and the later Pandyas, with 99 new glossary terms.",
       "<b>205 cards gain a picture</b> across Ancient Egypt, Russia, Japan, India, Astronomy, the United States, Korea, Psychology, Biology and the Second World War.",
