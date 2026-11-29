@@ -553,31 +553,31 @@ description that must not be written from one tradition's usage alone.
 ### The northern kingdoms — `in-north-kingdoms`
 
     in-201  Early medieval India
-    in-202  The tripartite struggle for Kanauj
+    in-202  Tripartite Struggle
     in-203  Gurjara-Pratihara dynasty
     in-204  Pala Empire
-    in-205  Buddhism under the Palas
+    in-205  Somapura Mahavihara
     in-206  Vikramashila
-    in-207  Rashtrakuta intervention in the north
+    in-207  Govinda III
     in-208  Rajput
     in-209  Chahamanas of Shakambhari
     in-210  Prithviraj Chauhan
     in-211  Chandela dynasty
-    in-212  Khajuraho
+    in-212  Khajuraho Group of Monuments
     in-213  Paramara dynasty
     in-214  Chaulukya dynasty
     in-215  Dilwara Temples
-    in-216  Kashmir under the Karkotas and the Loharas
+    in-216  Karkota dynasty
     in-217  Rajatarangini
     in-218  Sena dynasty
     in-219  Eastern Ganga dynasty
     in-220  Konark Sun Temple
-    in-221  The feudalism debate in early medieval India
-    in-222  The temple as an institution
+    in-221  Indian feudalism
+    in-222  Hindu temple
     in-223  Brahmadeya
-    in-224  The vernacular turn
+    in-224  Kavirajamarga
     in-225  Mahmud of Ghazni
-    in-226  The raid on Somnath
+    in-226  Somnath temple
     in-227  Al-Biruni
     in-228  Muhammad of Ghor
     in-229  Battles of Tarain
@@ -585,14 +585,14 @@ description that must not be written from one tradition's usage alone.
 
 ### The Deccan: Chalukyas and Rashtrakutas — `in-deccan-early`
 
-    in-231  The Deccan in the early medieval period
+    in-231  Dakshinapatha
     in-232  Vakataka dynasty
     in-233  Chalukya dynasty
     in-234  Pulakeshin II
     in-235  Badami cave temples
-    in-236  Aihole and Pattadakal
+    in-236  Pattadakal
     in-237  Rashtrakuta dynasty
-    in-238  Krishna I of the Rashtrakutas
+    in-238  Krishna I
     in-239  Kailasa temple
     in-240  Ellora Caves
     in-241  Elephanta Caves
@@ -603,61 +603,61 @@ description that must not be written from one tradition's usage alone.
     in-246  Warangal
     in-247  Hoysala Empire
     in-248  Hoysala architecture
-    in-249  Belur and Halebidu
-    in-250  The trade routes of the Deccan
+    in-249  Chennakeshava Temple
+    in-250  Tagara
     in-251  Basava
     in-252  Lingayatism
-    in-253  The Deccan ports and the Indian Ocean
-    in-254  Jainism in the Deccan
-    in-255  The Deccan in 1300
+    in-253  Motupalli
+    in-254  Shravanabelagola
+    in-255  Malik Kafur
 
 ### The Tamil south and the Cholas — `in-south-early`
 
-    in-256  The Tamil country
+    in-256  Tamilakam
     in-257  Pallava dynasty
     in-258  Mahendravarman I
     in-259  Narasimhavarman I
     in-260  Mamallapuram
     in-261  Shore Temple
     in-262  Kanchipuram
-    in-263  Pallava rock-cut architecture
-    in-264  The Pallava–Chalukya wars
+    in-263  Pancha Rathas
+    in-264  Pallava–Chalukya wars
     in-265  Pandya dynasty
     in-266  Madurai
-    in-267  The bhakti movement in the Tamil country
+    in-267  Tamil bhakti
     in-268  Alvars
     in-269  Nayanars
     in-270  Tevaram
-    in-271  The decline of Buddhism and Jainism in the Tamil country
+    in-271  Koon Pandiyan
     in-272  Chola dynasty
     in-273  Vijayalaya Chola
     in-274  Rajaraja I
     in-275  Brihadisvara Temple
     in-276  Rajendra I
-    in-277  The Chola expedition to the Ganges
-    in-278  The Chola raid on Srivijaya
+    in-277  Chola expedition to the Ganges
+    in-278  Chola invasion of Srivijaya
     in-279  Gangaikonda Cholapuram
     in-280  Chola bronzes
     in-281  Nataraja
     in-282  Chola administration
-    in-283  The Chola village assembly
+    in-283  Sabha
     in-284  Uttiramerur inscriptions
-    in-285  The Chola temple economy
-    in-286  Chola inscriptions as a historical source
-    in-287  The nadu and the nagaram
-    in-288  Tamil merchant guilds overseas
-    in-289  The Cholas and Sri Lanka
-    in-290  The Cholas and Southeast Asia
-    in-291  Indian influence in Southeast Asia
-    in-292  The decline of the Cholas
-    in-293  The later Pandyas
-    in-294  Foreign travellers in south India
+    in-285  Devadana
+    in-286  Meykkirti
+    in-287  Nagaram
+    in-288  Ainnurruvar
+    in-289  Chola conquest of Anuradhapura
+    in-290  Chudamani Vihara
+    in-291  Greater India
+    in-292  Kopperunchinga I
+    in-293  Jatavarman Sundara Pandyan I
+    in-294  Ma'bar
     in-295  Ramanuja
     in-296  Vishishtadvaita
     in-297  Madhvacharya
     in-298  Sri Vaishnavism
-    in-299  The south Indian temple town
-    in-300  The south on the eve of the sultanates
+    in-299  Srirangam
+    in-300  Pandyan Civil War
 
 ## Sultanates and Successor States
 
