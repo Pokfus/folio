@@ -13558,7 +13558,29 @@ window.GLOSSARY = {
 "Santa_Monica,_California": "",
 "Spanish_Colonial_Revival_architecture": "",
 "Spanish_colonial_pueblos_and_villas_in_North_America": "",
-"Yaanga": ""
+"Yaanga": "",
+"Arabian_Sea": "",
+"Bania_(caste)": "",
+"Bengal": "",
+"Charles_II_of_England": "",
+"East_Kolkata_Wetlands": "",
+"Elephanta_Island": "",
+"Gerald_Aungier": "",
+"Gobindapur": "",
+"Governor-General_of_India": "",
+"Hooghly_River": "",
+"Hornby_Vellard": "",
+"Howrah": "",
+"Job_Charnock": "",
+"Konkan": "",
+"Nawab": "",
+"Parsis": "",
+"Rajarhat": "",
+"Ramsar_Convention": "",
+"Salsette_Island": "",
+"Siraj_ud-Daulah": "",
+"Sutanuti": "",
+"Western_Asia": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20134,7 +20156,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "1994_Northridge_earthquake": "1994",
 "Los_Angeles_County,_California": "1850",
 "Mission_San_Gabriel_Arcángel": "1771",
-"Santa_Monica,_California": "1875"
+"Santa_Monica,_California": "1875",
+"Charles_II_of_England": "1630–1685",
+"Gerald_Aungier": "died 1677",
+"Hornby_Vellard": "18th century",
+"Job_Charnock": "died 1693",
+"Ramsar_Convention": "1971",
+"Siraj_ud-Daulah": "c. 1733–1757"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29169,7 +29197,18 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "San_Pedro_Bay_(California)": ["San Pedro Bay"],
 "Santa_Monica,_California": ["Santa Monica"],
 "Spanish_Colonial_Revival_architecture": ["Spanish Colonial Revival"],
-"Yaanga": ["Yangna"]
+"Yaanga": ["Yangna"],
+"Bania_(caste)": ["Bania"],
+"East_Kolkata_Wetlands": ["East Calcutta Wetlands"],
+"Gobindapur": ["Gobindpur"],
+"Governor-General_of_India": ["Viceroy of India"],
+"Hooghly_River": ["Hooghly"],
+"Konkan": ["Konkan coast"],
+"Parsis": ["Parsi"],
+"Ramsar_Convention": ["Ramsar Convention","Ramsar site"],
+"Salsette_Island": ["Salsette"],
+"Siraj_ud-Daulah": ["Siraj-ud-daula"],
+"Western_Asia": ["West Asia"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -43001,7 +43040,29 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Santa_Monica,_California": ["place","city","geography","united states"],
 "Spanish_Colonial_Revival_architecture": ["concept","architecture","art","united states","20th century"],
 "Spanish_colonial_pueblos_and_villas_in_North_America": ["concept","history","colonial america","united states","society"],
-"Yaanga": ["place","people","history","united states","north america"]
+"Yaanga": ["place","people","history","united states","north america"],
+"Arabian_Sea": ["place","sea","geography","asia","indian ocean"],
+"Bania_(caste)": ["people","society","trade","india","hinduism"],
+"Bengal": ["place","region","history","india","bangladesh"],
+"Charles_II_of_England": ["person","ruler","history","england","britain"],
+"East_Kolkata_Wetlands": ["place","wetland","environment","india","agriculture"],
+"Elephanta_Island": ["place","island","archaeology","india","religion"],
+"Gerald_Aungier": ["person","history","india","britain","trade"],
+"Gobindapur": ["place","settlement","history","india","village"],
+"Governor-General_of_India": ["institution","politics","history","india","britain"],
+"Hooghly_River": ["place","river","geography","india"],
+"Hornby_Vellard": ["building","engineering","india","history","city"],
+"Howrah": ["place","city","geography","india"],
+"Job_Charnock": ["person","history","india","britain","trade"],
+"Konkan": ["place","region","geography","india","coast"],
+"Nawab": ["title","history","india","islam","politics"],
+"Parsis": ["people","religion","india","iran","zoroastrianism"],
+"Rajarhat": ["place","city","india","20th century","economy"],
+"Ramsar_Convention": ["treaty","environment","international law","conservation","wetland"],
+"Salsette_Island": ["place","island","geography","india"],
+"Siraj_ud-Daulah": ["person","ruler","history","india","bangladesh"],
+"Sutanuti": ["place","settlement","history","india","village"],
+"Western_Asia": ["place","region","geography","asia","middle east"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
