@@ -83,7 +83,7 @@ from a page that prints it**, and is marked so with the batch and the source.
 | Naqada III / "Dynasty 0" | c. 3200 – 3000 BCE | confirmed B4 (the Cleveland Museum of Art's record; `eg-031`) |
 | Early Dynastic Period (First and Second Dynasties) | c. 3000 – 2686 BCE | confirmed B6 (the Art Institute of Chicago, after Shaw; `eg-056`) |
 | First Dynasty | c. 3000 – 2890 BCE | confirmed B6 (a timeline that names Shaw; `eg-057`) |
-| Second Dynasty | c. 2890 – 2686 BCE | provisional |
+| Second Dynasty | c. 2890 – 2686 BCE | confirmed B7 (Muhs 2016, after Shaw; `eg-067`) |
 | Old Kingdom (Third to Eighth Dynasties) | c. 2686 – 2160 BCE | provisional |
 | Third Dynasty | c. 2686 – 2613 BCE | provisional |
 | Fourth Dynasty | c. 2613 – 2494 BCE | provisional |
@@ -221,6 +221,12 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the *Aegyptiaca* written: the Museo Egizio / Moyer | c. 282 – 246 BCE / c. 255 – 240 BCE | `eg-055` |
 | the Early Dynastic Period (conventional) | c. 3000 – 2686 BCE | the Art Institute of Chicago, after Shaw (`eg-056`) |
 | the First Dynasty (conventional) / Aha's accession / Qaa's accession (Dee's model, 68%) | c. 3000 – 2890 BCE / c. 3111 – 3045 BCE / c. 2906 – 2886 BCE | Hodgman 2022, after Shaw; Dee and others 2013 (`eg-057`) |
+| Umm el-Qa'ab in use (the German project's figure) | c. 3900 – 2700 BCE | the DAI project page (`eg-063`) |
+| retainer sacrifice: the first and last practising kings' accessions (Dee's model, 68%) | c. 3111 – 3045 BCE / c. 2906 – 2886 BCE | Dee and others 2013 (`eg-064`) |
+| the oldest known mastaba (Tell el-Farkha, Ciałowicz) | c. 3200 – 3100 BCE | `eg-065` |
+| the Second Dynasty (conventional) / Wilkinson's dates | c. 2890 – 2686 BCE / c. 2800 – 2670 BCE | Muhs 2016, after Shaw (`eg-067`) |
+| the Shunet el-Zebib built / reused for animal burials (the excavators) | c. 2700 – 2680 BCE / c. 1070 BCE | Adams and Doyon, ARCE (`eg-069`) |
+| Inebu-hedj (Memphis) as capital (one survey's round figures) | c. 3100 – 2100 BCE | Lopes 2016 (`eg-070`) |
 
 ## Chronology pins
 
@@ -277,4 +283,10 @@ eg-054: 1279; 1213
 eg-055: 282; 246; 255; 240
 eg-056: 3000; 2686
 eg-057: 3000; 2890; 3111; 3045; 2906; 2886
+eg-063: 3900; 2700
+eg-064: 3111; 3045; 2906; 2886
+eg-065: 3200; 3100
+eg-067: 2890; 2686; 2800; 2670
+eg-069: 2700; 2680; 1070
+eg-070: 3100; 2100
 ```

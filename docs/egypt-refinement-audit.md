@@ -285,7 +285,7 @@ notes not counted); batches are done in plan order unless the user says otherwis
 | B4 | Predynastic Egypt (`eg-predynastic`) | `eg-031`–`eg-040` | 10 | 68 | 45 | **done 2026-11-29** |
 | B5 | Predynastic Egypt (`eg-predynastic`) | `eg-041`–`eg-050` | 10 | 64 | 37 | **done 2026-11-29** |
 | B6 | Predynastic Egypt (`eg-predynastic`) / Early Dynastic Egypt (`eg-early-dynastic`) | `eg-051`–`eg-060` | 10 | 64 | 57 | **done 2026-11-29** |
-| B7 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-061`–`eg-070` | 10 | 60 | 40 | to do |
+| B7 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-061`–`eg-070` | 10 | 60 | 40 | **done 2026-11-29** |
 | B8 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-071`–`eg-080` | 10 | 62 | 55 | to do |
 | B9 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-081`–`eg-090` | 10 | 62 | 55 | to do |
 | B10 | The Old Kingdom (`eg-old-kingdom`) | `eg-091`–`eg-100` | 10 | 72 | 49 | to do |
@@ -422,6 +422,7 @@ none.
 - B4: `eg-031` none; `eg-032` none; `eg-033` ok (a Museo Egizio jar); `eg-034` none; `eg-035` ok; `eg-036` none; `eg-037` ok; `eg-038` none; `eg-039` none; `eg-040` ok.
 - B5: `eg-041` none; `eg-042` **replace** (shows a named archaeologist, not the site); `eg-043` ok; `eg-044` none; `eg-045` ok; `eg-046` none; `eg-047` none; `eg-048` none; `eg-049` none; `eg-050` ok.
 - B6: `eg-051` ok; `eg-052` none; `eg-053` none; `eg-054` ok; `eg-055` ok; `eg-056` ok; `eg-057` ok; `eg-058` ok; `eg-059` ok; `eg-060` ok.
+- B7: `eg-061` ok; `eg-062` ok; `eg-063` ok; `eg-064` none; `eg-065` ok; `eg-066` ok; `eg-067` ok; `eg-068` ok; `eg-069` ok; `eg-070` ok (as each agent judged from the title and description).
 
 ## Glossary candidates
 
@@ -672,3 +673,37 @@ that names Shaw — a weak page, noted); `eg-056`'s timeline moved to `-3000` �
 **Spellings**: no hit. **Protected rows, for the owner**: `eg-051`'s "Aha succeeds" names a man and dates Narmer by his
 successor's accession; `eg-060`'s Dee range is earlier in a 2023 model (Quiles and Tristant: 3011 – 2921 BCE at 1σ),
 given in prose; `eg-058`'s, `eg-059`'s and `eg-060`'s "Accession" rows read Dee's 68% ranges as stated.
+
+### B7 — `eg-061`–`eg-070`, Early Dynastic Egypt: Merneith to Inebu-hedj (2026-11-29)
+
+Run as the earlier batches: five agents, two cards each; every draft prechecked, read by eye and spell-checked
+before `batch.sh` applied it; all cited URLs answered 2xx; every field compared with its draft after the apply.
+Three of the ten are protected (`eg-061`, `062`, `068`): no date line in their patches, their lines diffed against the
+snapshot after the apply (unchanged). The lead struck one row before the apply (`eg-069`'s monastery of the 4th to 7th
+centuries CE, a later use of the enclosure, not its date). Six glossary entries rewritten (`Merneith`,
+`Umm_El_Qa'ab`, `Mastaba`, `Saqqara`, `Second_Dynasty_of_Egypt`, `Seth-Peribsen`); the rest agreed and were left. **The batch's fault was the dynasty's span reused as a thing's date**:
+Saqqara, Inebu-hedj, retainer sacrifice and the Second Dynasty all carried a First or Second Dynasty table row as their
+own; each line now dates the thing from a page that dates it, or is empty.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-061` Merneith | 6 | 6 → 7 | Protected line kept. The old card and glossary called c. 2950 BCE "the conventional chronology": it is the Oriental Institute catalogue's own date (its First Dynasty 3100 – 2890), and both now say so; the name's translation out of the questions; Den's seal listing her as king's mother, and Qaa's omitting her, added |
+| `eg-062` Djet | 6 | 6 → 8 | Protected line kept. The radiocarbon years out of the questions; the stela's 2.5 m height attributed as Vanhulle's estimate; "his wife Merneith" (on no page) dropped; the Den seal list, the ivory of the Servants of the Royal Beard and the Giza sealings added |
+| `eg-063` Umm el-Qa'ab | 6 | 6 → 7 | A phrasing that gave the translation "mother of pots" rewritten, with the other two; "90 km north of Luxor" (no source) dropped; the name explained by the offering pottery at Djer's tomb, honoured as Osiris's from at least the Middle Kingdom (Budka 2026); Djer's graves moved to `eg-064`; the line c. 3900 – 2700 BCE, the German project's figure |
+| `eg-064` retainer sacrifice | 6 | 6 → 8 | The line "In Egypt c. 3100 – 2890 BCE" (a state as label, years on no page) replaced by Dee's accession ranges for the first and last kings who practised it; every count attributed to the source that gives it; the 129/37 stelae figure and "buried alive" dropped |
+| `eg-065` mastaba | 7 | 7 → 8 | The empty line now "Earliest c. 3200 – 3100 BCE", Ciałowicz's date for the Tell el-Farkha tomb he calls the oldest known mastaba; Breasted gone; the Neithhotep claim and "the main source for daily life" dropped; small mastabas at Tarkhan, the royal mastabas of Shepseskaf and Raneferef and Middle Kingdom examples added |
+| `eg-066` Saqqara | 7 | 7 → 8 | The line "Elite mastabas c. 3100 – 2890 BCE" — the First Dynasty's span reused — emptied (no page dates the first burial); the glossary's First and Second Dynasty kings buried at Saqqara corrected (officials only until the Second); aliases Sakkara and Saqqarah added |
+| `eg-067` 2nd Dynasty of Egypt | 6 | 6 → 7 | The line, which used the Oriental Institute's end year 2685, now the conventional c. 2890 – 2686 BCE (Muhs 2016, who prints Shaw's table) and Wilkinson's c. 2800 – 2670 BCE; Waddell replaced by Cory; Manetho's stories told as his list's; the middle-dynasty civil war called speculative; two phrasings on Peribsen and Khasekhem replaced |
+| `eg-068` Peribsen | 5 | 5 → 7 | Protected line kept. The "Seth rebellion" now one modern reading beside a Horus–Seth balance reading; the stelae's placing corrected; Sekhemib-Peribsen added; the glossary redrafted |
+| `eg-069` Shunet el-Zebib | 5 | 5 → 6 | Engel 2008 replaces Petrie for the tomb (an unsourced 68 m length gone); Bestock 2008 and abydos.org added; the area, the height and a "from" value off the line, now "Built c. 2700 – 2680 BCE" and "Reused c. 1070 BCE" (ARCE) — the lead struck a third row, a monastery's centuries, a later use; "Second Dynasty" flagged as a later label |
+| `eg-070` Inebu-hedj | 6 | 6 → 7 | Waddell replaced by Cory and five ancient sources cut to two (Herodotus, Manetho); a phrasing that gave "White Walls" away rewritten; "Founding c. 3100 – 2890", a First Dynasty table row, now "Capital c. 3100 – 2100 BCE" (Lopes 2016's round figures, named in prose); Tallet and Laisney (Iry-Hor), Lopes and Bunbury added |
+
+Read by eye. **Myth register**: Menes founding Memphis told on `eg-070` in Herodotus's and Manetho's voices (via Cory),
+with the White Wall as Herodotus's fortified quarter of Persian times; Osiris at Abydos confirmed on `eg-063` (Budka
+2026: the pottery heaps behind the site's Arabic name); Peribsen's Seth name as one modern reading among others
+(`eg-068`, `eg-067`). **Confusability**: `eg-061` and `eg-051` both use an Abydos seal list (different kings, different
+clue); `eg-063` gave up Djer's graves to `eg-064`. **For the owner**: `eg-064`'s two rows are the first and last
+practising kings' accessions (Dee's model), labelled "Accession, first" and "Accession, last" — the practice bracketed
+by reigns, since no page dates it otherwise; `eg-068`'s protected "before c. 2700" rests on one project page's dates for
+Khasekhemwy; `check-citations.js` reads Crossref's misspelling "Trinidade" as a mismatch for Maria Helena Trindade Lopes
+on `eg-070` (the card keeps her name).

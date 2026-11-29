@@ -16359,7 +16359,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Merneith": "c. 2950 BCE",
 "Djet": "c. 2989–2941 BCE (accession)",
 "Umm_El_Qa'ab": "c. 3900–2700 BCE",
-"Second_Dynasty_of_Egypt": "c. 2890–2685 BCE",
+"Second_Dynasty_of_Egypt": "c. 2890–2686 BCE",
 "Shunet_El_Zebib": "c. 2700–2680 BCE",
 "Inebu-hedj": "c. 3100 BCE (founded)",
 "Tell_el-Farkha": "c. 3700–2600 BCE",
@@ -23115,7 +23115,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Merneith": ["Meritneith","Meretneith"],
 "Djet": ["Wadj","Uadji"],
 "Umm_El_Qa'ab": ["Umm el-Qa'ab","Umm el-Qaab"],
-"Seth-Peribsen": ["Peribsen","Perabsen"],
+"Seth-Peribsen": ["Peribsen","Perabsen","Sekhemib-Peribsen"],
 "Shunet_El_Zebib": ["Shunet el-Zebib","Shunet ez-Zebib"],
 "Inebu-hedj": ["Ineb-hedj","Inbu-hedj"],
 "Sema-tawy": ["Union of the Two Lands","sema-tawy","sma-tawy"],
@@ -24531,7 +24531,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Biennio_Rosso": ["biennio rosso"],
 "Fascism": ["Fascist","Fascists"],
 "First_Dynasty_of_Egypt": ["1st Dynasty","1st Dynasty of Egypt","First Dynasty"],
-"Second_Dynasty_of_Egypt": ["2nd Dynasty","2nd Dynasty of Egypt"],
+"Second_Dynasty_of_Egypt": ["2nd Dynasty","2nd Dynasty of Egypt","Second Dynasty"],
 "Siberia": ["Siberian"],
 "Battle_of_the_Kalka_River": ["Kalka"],
 "Korean_Peninsula": ["Korean peninsula"],
@@ -29113,7 +29113,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Seokjang-ri": ["Seokjangni","Sokchangni"],
 "Upland_South": ["Upper South"],
 "William_Berkeley_(governor)": ["William Berkeley","Sir William Berkeley"],
-"Aegyptiaca": ["Aigyptiaka","Aegyptiaka","Manetho's history of Egypt"]
+"Aegyptiaca": ["Aigyptiaka","Aegyptiaka","Manetho's history of Egypt"],
+"Mastaba": ["mastabas","mastaba tomb"],
+"Saqqara": ["Sakkara","Saqqarah"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
