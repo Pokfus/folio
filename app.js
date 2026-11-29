@@ -44873,7 +44873,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return a ? { start: a.t, end: null, label: tlLabel(a), period: false } : null;
   }
   // the five items around a card in its collection's timeline order, or null when it has no neighbour
+  /* A CARD MAY SHOW ANOTHER CARD'S PLACE ON THE TIMELINE (2026-11-29, on request: "Remove 'Slavery during the American Civil War' from the Timeline
+     sections of all cards. On its own card it should simply have 'American Civil War' as its timeline entry"): `timeline: { as: "<card id>" }` has no
+     span of its own (cardTimelineSpan is null, so it is nobody's neighbour and not on the whole timeline), and its section is that card's, with that
+     card as the marked item. */
+  function cardTimelineAs(c) {
+    const f = cardTimelineField(c), t = f && typeof f.as === "string" ? cardById(f.as) : null;
+    return t && t.id !== c.id && cardTimelineSpan(t) ? t : null;
+  }
   function cardTimelineItems(c) {
+    const as = c && cardTimelineAs(c); if (as) return cardTimelineItems(as);
     if (!c || !c.id || !cardTimelineSpan(c)) return null;
     const root = cardCollectionRoot(c.id);
     if (!root) return null;
@@ -44894,9 +44903,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!c || !c.id || isCommunityCard(c.id)) return "";
     const list = cardTimelineItems(c);
     if (!list) return "";
+    const selfId = (cardTimelineAs(c) || c).id;   // the card whose place this section marks (cardTimelineAs)
     return '<div class="tl" data-tl="' + esc(c.id) + '"><span class="label">Timeline</span><ol class="tl-list">' +
       list.map((x) => {
-        const self = x.c.id === c.id, lo = cardLocalized(x.c);
+        const self = x.c.id === selfId, lo = cardLocalized(x.c);
         const title = lo.answerText || String(lo.answer || "").replace(/<[^>]*>/g, "");
         return '<li class="tl-it' + (self ? " self" : "") + (x.outer ? " outer" : "") + (x.s.period ? " period" : " event") + '" data-card="' + esc(x.c.id) + '" data-s="' + x.s.start + '" data-e="' + (x.s.end == null ? "" : x.s.end) + '">' +
           '<i class="tl-mark" aria-hidden="true"></i>' +
