@@ -80,7 +80,7 @@ from a page that prints it**, and is marked so with the batch and the source.
 | Badarian | c. 4400 – 4000 BCE | confirmed B3 (Köhler 2011, after Hendrickx; `eg-027`) |
 | Naqada I | c. 4000 – 3500 BCE | confirmed B3 (the Ministry of Tourism and Antiquities' page; `eg-029`) |
 | Naqada II | c. 3500 – 3200 BCE | confirmed B3 (the same page; `eg-030`) |
-| Naqada III / "Dynasty 0" | c. 3200 – 3000 BCE | provisional |
+| Naqada III / "Dynasty 0" | c. 3200 – 3000 BCE | confirmed B4 (the Cleveland Museum of Art's record; `eg-031`) |
 | Early Dynastic Period (First and Second Dynasties) | c. 3000 – 2686 BCE | provisional |
 | First Dynasty | c. 3000 – 2890 BCE | provisional |
 | Second Dynasty | c. 2890 – 2686 BCE | provisional |
@@ -203,6 +203,11 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Badarian (Wengrow and colleagues' model) / Hendrickx's calibrated range | c. 4400 – 3800 BCE / c. 4400 – 4000 BCE | Wengrow 2014; Köhler 2011 (`eg-027`) |
 | the Naqada expansion (Naqada IIC–D, Dee's model) | c. 3450 – 3325 BCE | Stevenson 2015's table (`eg-028`) |
 | Naqada I / Naqada II (conventional) | c. 4000 – 3500 BCE / c. 3500 – 3200 BCE | Ministry of Tourism and Antiquities (`eg-029`, `eg-030`) |
+| Naqada III (conventional) | c. 3200 – 3000 BCE | the Cleveland Museum of Art's record 1920.1983 (`eg-031`) |
+| black-topped pottery made / ended (the Oriental Institute catalogue's dating) | c. 4400 – 3300 BCE / c. 3200 – 3100 BCE | Teeter in *Before the Pyramids* (`eg-033`) |
+| the Gebelein bodies, collective radiocarbon (68.2%) / the tattooed pair (95.4%) | c. 3932 – 3030 BCE / c. 3351 – 3017 BCE | Friedman and others 2018 (`eg-035`) |
+| Hierakonpolis inhabited / at its height | c. 4500 BCE / c. 3800 – 3500 BCE | Friedman 2011 (`eg-036`) |
+| Cemetery U in use (the German excavators' figure) | c. 3700 – 3050 BCE | Dreyer in *Before the Pyramids* (`eg-039`) |
 
 ## Chronology pins
 
@@ -241,4 +246,9 @@ eg-027: 4400; 3800
 eg-028: 3450; 3325
 eg-029: 4000; 3500
 eg-030: 3500; 3200
+eg-031: 3200; 3000
+eg-033: 4400; 3300; 3200; 3100
+eg-035: 3932; 3030; 3351; 3017
+eg-036: 4500; 3800; 3500
+eg-039: 3700; 3050
 ```

@@ -282,7 +282,7 @@ notes not counted); batches are done in plan order unless the user says otherwis
 | B1 | The Nile before the pharaohs (`eg-prehistory`) | `eg-001`–`eg-010` | 10 | 53 | 41 | **done 2026-11-29** |
 | B2 | The Nile before the pharaohs (`eg-prehistory`) | `eg-011`–`eg-020` | 10 | 59 | 51 | **done 2026-11-29** |
 | B3 | The Nile before the pharaohs (`eg-prehistory`) / Predynastic Egypt (`eg-predynastic`) | `eg-021`–`eg-030` | 10 | 69 | 63 | **done 2026-11-29** |
-| B4 | Predynastic Egypt (`eg-predynastic`) | `eg-031`–`eg-040` | 10 | 68 | 45 | to do |
+| B4 | Predynastic Egypt (`eg-predynastic`) | `eg-031`–`eg-040` | 10 | 68 | 45 | **done 2026-11-29** |
 | B5 | Predynastic Egypt (`eg-predynastic`) | `eg-041`–`eg-050` | 10 | 64 | 37 | to do |
 | B6 | Predynastic Egypt (`eg-predynastic`) / Early Dynastic Egypt (`eg-early-dynastic`) | `eg-051`–`eg-060` | 10 | 64 | 57 | to do |
 | B7 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-061`–`eg-070` | 10 | 60 | 40 | to do |
@@ -419,6 +419,7 @@ none.
 - B1: `eg-001` ok (MODIS view of the valley strip against the desert); `eg-002` ok (ISS night view of the Nile); `eg-003` **replace** (shows the Roda nilometer, `eg-085`'s subject, not the flood); `eg-004` **replace** (the Narmer Palette is `eg-050`'s subject; a *sema-tawy* relief or the double crown would show the term); `eg-005` ok; `eg-006` ok; `eg-007` ok; `eg-008` **replace** (one well in the Wadi Hammamat, `eg-088`'s subject); `eg-009` ok; `eg-010` ok (Gilf Kebir cattle paintings, acceptable).
 - B2: `eg-011` ok (Apollo view of the Sahara); `eg-012` none; `eg-013` ok (the Nazlet Khater 2 skeleton; its description's age should read about 38,000 or go); `eg-014` ok (the Gilf Kebir into the Wadi Sura); `eg-015`–`eg-020` none (`eg-015`, `eg-016`, `eg-017`, `eg-018`, `eg-019`, `eg-020` have no picture).
 - B3: `eg-021` ok; `eg-022` none; `eg-023` none; `eg-024` none; `eg-025` none; `eg-026` none (a representative object would serve); `eg-027`–`eg-030` none on the cards drafted (the agents found no picture to judge).
+- B4: `eg-031` none; `eg-032` none; `eg-033` ok (a Museo Egizio jar); `eg-034` none; `eg-035` ok; `eg-036` none; `eg-037` ok; `eg-038` none; `eg-039` none; `eg-040` ok.
 
 ## Glossary candidates
 
@@ -560,3 +561,40 @@ Naqada I and II rows of `docs/egypt-chronology.md` are confirmed from the minist
 is a concept and takes none. **Spellings**: no hit. **For the owner**: the ministry's page dates Naqada III c. 3500 –
 3100 BCE, overlapping its own Naqada II — not used; `eg-024`'s rows date events in the corridor at other sites
 (Skhul, the Early Ahmarian), as a corridor card must.
+
+### B4 — `eg-031`–`eg-040`, Predynastic Egypt: Naqada III to Buto (2026-11-29)
+
+Run as the first three batches: five agents, two cards each; every draft prechecked, read by eye and spell-checked
+before `batch.sh` applied it; all cited URLs answered 2xx; every field compared with its draft after the apply. The
+lead rewrote one phrasing before the apply (`eg-031`'s "the closing phase of the Naqada pottery sequence" gave part
+of the answer away) and set one Radiocarbon paper's year to Crossref's after it (`eg-039`). Five glossary entries
+rewritten (`Predynastic_figurines`, `Tomb_100`, `Naqada`, `Cemetery_U`, `Buto`) and `Naqada_III` and
+`Contracted_burial` (seven). **The old Predynastic sites were dated by other things**: Naqada by the Badarian's start,
+Tomb 100 by a range on no page, Buto by a culture, Naqada III by a tomb and a king's accession; four lines are now
+empty for want of a page that dates the site or tomb itself, the prose carrying the radiocarbon model's phase
+boundaries with whose they are.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-031` Naqada III | 6 | 7 → 7 | The line, which dated Tomb U-j and Aha's accession rather than the phase, is one row, c. 3200 – 3000 BCE (the conventional figure, printed by the Cleveland Museum); the newer start near 3350 BCE in prose (Campagno); the U-j, Tell es-Sakan and Tell el-Farkha material left to their cards; the phase given as a modern pottery scheme running into the Second Dynasty; a phrasing naming "Naqada" rewritten by the lead |
+| `eg-032` contracted burial | 7 | 8 → 7 | The line (a "from" value, place labels and other sites' dates) emptied, `undatable`; Breasted replaced by what Petrie and Quibell's 1896 report records; the looser Delta graves and Old Kingdom contracted burials at Ballas added |
+| `eg-033` black-topped pottery | 6 | 6 → 7 | The claim about Cemetery U dropped (no source supports it); Petrie cited only for what he records (the class letter B, the pot marks), not for his firing theory; the Hierakonpolis workshops and a Cleveland record added; the line's dates credited to the Oriental Institute catalogue, "Gone by" relabelled "Ended" |
+| `eg-034` Predynastic figurines | 6 | 6 → 8 | "Human figures are rare but show both sexes" (not in its source) replaced by Friedman and colleagues' count of about 250 clay figures, 16 decorated; the gold statues placed in a village treasure, not the Tell el-Farkha shrine; the fertility-magic against dancers readings added |
+| `eg-035` Gebelein predynastic mummies | 6 | 6 → 6 | The tattooed pair's "c. 3350 – 3020 BCE", printed nowhere, is now 3351 – 3017 cal BCE (95.4%, Friedman and others 2018); rows relabelled; the seventh body's doubtful provenance added; "Naqada I" and "Predynastic" flagged as modern; a phrasing carrying years rewritten |
+| `eg-036` Hierakonpolis | 7 | 7 → 7 | The "Population c. 5,000 – 10,000" row (no page gives it) and a brewery output on which two pages disagree dropped; Breasted cited only for the judges' title he records; a phrasing giving the translation "falcon city" rewritten; the town's later move to Elkab added |
+| `eg-037` Tomb 100 | 6 | 7 → 8 | The line "Built c. 3500 – 3300 BCE" (on no page) and the chamber-size row dropped; the line empty, Dee and colleagues' start of Naqada IIC (3498 – 3413 BCE, 68%) in prose; Friedman 2008 added for the tomb's size, place and royal reading |
+| `eg-038` Naqada | 7 | 7 → 8 | The line "Founding c. 4400 BCE", really the Badarian's start, emptied, Dee's start of the Naqada period in prose; Set written Seth; the Neithhotep tomb sourced from de Morgan 1897 [in French] |
+| `eg-039` Cemetery U | 6 | 6 → 6 | Three phrasings that repeated `eg-031`, `eg-046` and `eg-053` rewritten around the cemetery itself; the tombs "probably" royal; the U-j row off; the line c. 3700 – 3050 BCE credited to the German excavators; a Radiocarbon paper's year set to Crossref's (1997) after the apply |
+| `eg-040` Buto | 7 | 8 → 7 | The line "Founding … Buto-Maadi culture" emptied (no page dates Buto's oldest level); the Uruk-style clay cones no longer proof of Mesopotamian contact (Hartung 2003: similar cones at Helwan and Abydos); the unsourced Nekhbet pairing dropped |
+
+Read by eye. **Confusability**: `eg-039`'s three phrasings, which repeated `eg-031`, `eg-046` and `eg-053`, were
+rewritten around Cemetery U itself; `eg-037` keeps the smiting figure (the Narmer Palette's forerunner) and `eg-050`
+does not use it. **The dig against the past**: Petrie's firing theory (`eg-033`), the "foreign race" reading of the
+contracted burials (`eg-032`, given as a 19th-century mistake) and the Uruk cones as proof of contact (`eg-040`) are
+each told as what they were. **Modern labels**: the Semainean, Amratian and Gerzean, the Naqada phases and "Dynasty 0"
+named as modern. **Myth register**: Buto against Hierakonpolis as the capitals of two predynastic kingdoms told as
+later tradition and an old scholarly reading (`eg-040`). **Chronology**: the provisional Naqada III row confirmed from
+the Cleveland Museum's record (`eg-031`, the timeline moved to `-3200` – `-3000`). **Spellings**: no hit. **For the
+owner**: `eg-033`'s two rows are the Oriental Institute catalogue's own dating (its end of the ware at c. 3200 – 3100
+BCE against the convention's end of Naqada II at c. 3200); `check-citations.js` reads a duplicated author in Crossref's
+record of Ejsmond and others as a mismatch on `eg-035` (a false positive).
