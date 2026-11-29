@@ -13530,7 +13530,8 @@ window.GLOSSARY = {
 "Seokjang-ri": "",
 "Springfield,_Ohio": "",
 "Upland_South": "",
-"William_Berkeley_(governor)": ""
+"William_Berkeley_(governor)": "",
+"Isidore_the_Younger": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -42915,7 +42916,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Seokjang-ri": ["place","archaeology","prehistory","korea","asia"],
 "Springfield,_Ohio": ["city","history","geography","ohio","united states"],
 "Upland_South": ["place","history","politics","civil war","united states"],
-"William_Berkeley_(governor)": ["person","history","politics","colonial america","virginia","united states"]
+"William_Berkeley_(governor)": ["person","history","politics","colonial america","virginia","united states"],
+"Isidore_the_Younger": ["person","history","architecture","byzantine empire","constantinople"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
