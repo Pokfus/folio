@@ -280,7 +280,7 @@ notes not counted); batches are done in plan order unless the user says otherwis
 | batch | deck | cards | n | sources | findings | state |
 |---|---|---|---|---|---|---|
 | B1 | The Nile before the pharaohs (`eg-prehistory`) | `eg-001`–`eg-010` | 10 | 53 | 41 | **done 2026-11-29** |
-| B2 | The Nile before the pharaohs (`eg-prehistory`) | `eg-011`–`eg-020` | 10 | 59 | 51 | to do |
+| B2 | The Nile before the pharaohs (`eg-prehistory`) | `eg-011`–`eg-020` | 10 | 59 | 51 | **done 2026-11-29** |
 | B3 | The Nile before the pharaohs (`eg-prehistory`) / Predynastic Egypt (`eg-predynastic`) | `eg-021`–`eg-030` | 10 | 69 | 63 | to do |
 | B4 | Predynastic Egypt (`eg-predynastic`) | `eg-031`–`eg-040` | 10 | 68 | 45 | to do |
 | B5 | Predynastic Egypt (`eg-predynastic`) | `eg-041`–`eg-050` | 10 | 64 | 37 | to do |
@@ -417,6 +417,7 @@ Wikimedia answered 429 to the session's test calls, so no picture was re-checked
 card saying whether its current picture looks wrong from its title, description and credit, or that it has
 none.
 - B1: `eg-001` ok (MODIS view of the valley strip against the desert); `eg-002` ok (ISS night view of the Nile); `eg-003` **replace** (shows the Roda nilometer, `eg-085`'s subject, not the flood); `eg-004` **replace** (the Narmer Palette is `eg-050`'s subject; a *sema-tawy* relief or the double crown would show the term); `eg-005` ok; `eg-006` ok; `eg-007` ok; `eg-008` **replace** (one well in the Wadi Hammamat, `eg-088`'s subject); `eg-009` ok; `eg-010` ok (Gilf Kebir cattle paintings, acceptable).
+- B2: `eg-011` ok (Apollo view of the Sahara); `eg-012` none; `eg-013` ok (the Nazlet Khater 2 skeleton; its description's age should read about 38,000 or go); `eg-014` ok (the Gilf Kebir into the Wadi Sura); `eg-015`–`eg-020` none (`eg-015`, `eg-016`, `eg-017`, `eg-018`, `eg-019`, `eg-020` have no picture).
 
 ## Glossary candidates
 
@@ -480,3 +481,42 @@ crumbling earth). New rows proposed: Plutarch's "Chemia" (*On Isis and Osiris* 3
 Oasis" as Kharga (a modern identification, `eg-009`). **Overlap**: `wh-151` (c. 14,500 – 5,000 BP) agrees with
 `eg-010`. **For the owner**: `eg-004` carries a region locator on a concept card (left; locators paused); Herodotus's
 own date (c. 430 BCE) is printed on none of the pages saved, so the cards name him without a year.
+
+### B2 — `eg-011`–`eg-020`, The Nile before the pharaohs: the Sahara to Kom K and Kom W (2026-11-29)
+
+Run as B1: five agents, two cards each; every draft prechecked, read by eye and spell-checked before `batch.sh`
+applied it; all cited URLs answered 2xx; every field compared with its draft after the apply (the only
+differences are four `undatable: false` that the store keeps as absent). Two style slips caught after the apply
+(a phrasing opening "Twenty-two" on `eg-016`, "per cent" on `eg-019`) were fixed in the drafts and the two cards
+re-applied; `check-style.js` is back to main's count. Seven glossary entries rewritten (`Sahara`, `Wadi_Kubbaniya`,
+`Nazlet_Khater`, `Gebel_Ramlah`, `Bir_Kiseiba`, `El_Omari_culture`, `Merimde_Beni_Salama`, `Kom_K_and_Kom_W` —
+eight). **The prehistoric cards' date lines were the batch's main fault: nine of the ten carried a range printed on
+no page an agent could open** (taken, it seems, from Persée first pages or a book review that do not carry it), and
+the lines are now each the range a saved page prints for the site itself, with whose it is: calibrated BCE, or
+uncalibrated radiocarbon BP where that is all the excavators publish, never converted. **Four cards carried two to
+four French sources** (`eg-013` three, `eg-017` three, `eg-019` four, `eg-020` two); each now has at most one.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-011` Sahara | 9 | 9 → 9 | The line, which dated another event (the humid period), emptied (`undatable`); the abandonment waves of 5300, 4500 and 3500 BCE, the 100 mm limit and the 8,000-year dry spell, all from Persée first pages that do not carry them, dropped; years out of the questions; the glossary's unsourced sentence replaced |
+| `eg-012` Wadi Kubbaniya | 6 | 7 → 8 | The line's c. 20,000 – 12,000 BP, printed nowhere, is now c. 21,000 – 17,000 BP (Gambier [in French]) and the latest radiocarbon results, 13,553 – 13,100 BP uncalibrated (Banks 2015); fish at 96–99%, spawning catfish, toxic tubers and a face-down burial dropped as unverified |
+| `eg-013` Nazlet Khater | 5 | 5 → 6 | Three French sources cut to one; the line's 40,000 – 35,000 BP, taken from a French book review, is now the excavators' radiocarbon means, c. 33,370 – 31,980 BP uncalibrated (Vermeersch 1997); the axe in the grave dropped; the 1984 Nature report, the burial's tooth-enamel date and a 2026 inner-ear study added |
+| `eg-014` Gilf Kebir | 6 | 6 → 6 | The line dated by Riemer's phases (occupation c. 8500 – 3500 BCE, the Wadi Sora style c. 6500 – 4400, the herd paintings c. 4400 – 3500); the second French source and two sources about other places dropped for three chapters of the publisher's open Wadi Sura volume; the site count corrected to 402 engraved and 456 painted |
+| `eg-015` Gebel Ramlah | 5 | 5 → 5 | The line's c. 4940 – 4455 BCE (on no page opened) is now the excavators' c. 4500 – 4300 BCE; "a basin" is a lone mountain with a Holocene lake; "30 people in 13 pits" is nine grave clusters holding 30; Sudanese mica, Sinai turquoise and the family-graves reading dropped |
+| `eg-016` Bir Kiseiba | 5 | 5 → 6 | Rows of 9000 – 7600 and 8500 – 7800 BCE (on no page opened) now one, c. 8600 – 7800 BCE (Brass 2013); a whole-desert abandonment date kept off the line; "3–4 month camps" and "drink every other day" dropped; the critics of the early-cattle claim added |
+| `eg-017` El Omari | 5 | 5 → 6 | Three French sources cut to one (Dachy, for the grain pits); the crops corrected to hulled barley and a free-threshing wheat, not emmer; the unsourced "23 km from Cairo" dropped; Dachy's other span 4800 – 4500 BCE told in prose beside the line's c. 4600 – 4400 |
+| `eg-018` Faiyum A culture | 6 | 6 → 7 | The second French source dropped; the unsourced "1,000-year gap" removed; a phrasing naming "Faiyum" (part of the answer) and a date range rewritten; the A and B labels given as an excavator's modern sorting; Shirai and Madella added |
+| `eg-019` Merimde Beni Salama | 6 | 6 → 6 | Four French sources cut to one; Met records for the grain and a sickle insert and the open Fayum volume added; the 60 kg grain jars and "pigs suited the Delta pastures" dropped; the radiocarbon ranges and the excavators' phases given as modern |
+| `eg-020` Kom K and Kom W | 5 | 5 → 5 | Two French sources cut to none; "more than 165 pits" is 67 + 109; two-row barley removed; the settled-village against seasonal-camp debate added |
+
+Read by eye. **A date belonging to another event**: `eg-011`'s line dated the humid period, not the Sahara (now
+empty, `undatable`); `eg-016`'s draft carried "Abandoned c. 3000 BCE" from a page about the whole Western Desert —
+the lead struck the row before the apply (the prose keeps it as the desert's). **Converted dates**: none; the
+agents kept uncalibrated BP as printed (`eg-012`, `eg-013`). **Modern labels**: the Faiyum A and B groups, the
+Qarunian, the Kubbaniyan and the excavators' Merimde phases are each named as modern sortings. **Confusability**:
+`eg-017` and `eg-018` both use the Nubian R12 grain date in a Think-it-through answer (left; the agents after them
+were told not to reuse it); `eg-020` owns the basket-lined pits and `eg-018` keeps them out of its questions.
+**Spellings**: no hit. **Myth register**: no story told. **For the owner**: the Nazlet Khater skeleton's picture
+description says "about 35,000 years old" (the tooth-enamel date on the card is about 38,000); `eg-012`'s second
+row is three uncalibrated results from one site (WK26), labelled "Last camps"; `eg-016`'s 8600 – 7800 BCE is Brass's
+calibration of the excavators' phase.

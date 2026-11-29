@@ -186,6 +186,15 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | event | the collection says | source |
 |---|---|---|
 | the African humid period (palaeoclimate, not the conventional chronology) | c. 14,500 – 5,000 BP | Peeters and others 2026 (`eg-010`); agrees with `wh-151` |
+| Wadi Kubbaniya: the Kubbaniyan occupation / the latest radiocarbon results (WK26, uncalibrated) | c. 21,000 – 17,000 BP / 13,553 – 13,100 BP | Gambier 1992; Banks and others 2015 (`eg-012`) |
+| Nazlet Khater: the mining, weighted radiocarbon means (uncalibrated) | c. 33,370 – 31,980 BP | Vermeersch 1997 (`eg-013`) |
+| the Gilf Kebir: occupation / the Wadi Sora style / the herd paintings (Riemer's Gilf A–C, calibrated) | c. 8500 – 3500 BCE / c. 6500 – 4400 BCE / c. 4400 – 3500 BCE | Riemer 2013 (`eg-014`) |
+| Gebel Ramlah: the cemeteries | c. 4500 – 4300 BCE | Kabaciński and others 2020 (`eg-015`) |
+| Bir Kiseiba: the first camps (the El Adam phase, calibrated) | c. 8600 – 7800 BCE | Brass 2013 (`eg-016`) |
+| El Omari | c. 4600 – 4400 BCE | Köhler 2011 (`eg-017`); Dachy 2014's 4800 – 4500 BCE in prose |
+| the Faiyum A culture | c. 5400 – 4400 BCE | Köhler 2011, after Hendrickx (`eg-018`) |
+| Merimde Beni Salama | c. 5000 – 4100 BCE | Tristant 2017 (`eg-019`) |
+| Kom K and Kom W | c. 4850 – 4250 BCE | Linseele and others 2014 (`eg-020`) |
 
 ## Chronology pins
 
@@ -206,4 +215,13 @@ eg-095: 2686; 2667
 eg-097: 2667
 eg-099: 2613; 2589
 eg-010: 14,500; 5,000
+eg-012: 21,000; 17,000; 13,553; 13,100
+eg-013: 33,370; 31,980
+eg-014: 8500; 3500; 6500; 4400
+eg-015: 4500; 4300
+eg-016: 8600; 7800
+eg-017: 4600; 4400
+eg-018: 5400; 4400
+eg-019: 5000; 4100
+eg-020: 4850; 4250
 ```
