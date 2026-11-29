@@ -48,7 +48,7 @@ window.CHANGELOG = [
       "<b>Think it through</b> now appears only on cards whose questions were chosen by hand; the 11,202 generated sets are gone.",
       "<b>59 new glossary terms</b> now link from 15 cards in Korea, India, the United States, Japan, Ancient Rome, World History, Russia, China, Ancient Egypt and Ancient Greece.",
       "Three cards in Korea and Russia gained a map window, and one World History card lost one.",
-      "Three cards in Russia, Ancient Egypt and the United States have <b>new pictures</b>, one of them a chart.",
+      "Two cards in Russia and Ancient Egypt have <b>new pictures</b>.",
       "One Russia card has a clearer, chronological Background, and two cards in the United States and Ancient Egypt have fuller dates.",
       "A card about a part of a bigger event can stand on the <b>Timeline</b> as that event; one United States card now does.",
       "A card's <b>historical map</b> no longer redraws itself over and over while its shading loads, so the card stays responsive.",
