@@ -3262,6 +3262,49 @@ raised figures as `^`, `*`, `"`, `'`, a digit or nothing — so the importer rea
   `node .claude/test-library.js` (`novgorodChecks`). Any change to how body lines are read can renumber the
   candidates on a leaf and invalidate `marks` — the table-length check catches it.
 
+## `prep: "franklin"` — an old Gutenberg file reshaped into the `pgchapters` form (Nov 2026, Franklin's Autobiography)
+
+Pine's edition (Gutenberg ebook 20203, 1916) is a 2006 file: ASCII with named entities, attributes wrapped across
+lines, self-closing anchors. `franklinPrep` rewrites it into James's form before `extractPgChapters` runs, every
+rewrite counted and throwing on a mismatch (35 rules, 19 heads, 20 drop caps, 119 notes and markers, 13 verse
+blocks, 23 epitaph lines, 13 virtues, one caption left). What it settled, each a quiet failure if missed:
+- **The drop caps are pictures** (`<img alt="block-D">` then "EAR SON"): the letter is read off the alt text, or the
+  book opens on "EAR SON" and every chapter loses its first letter.
+- **A `center_caption` is not always a caption**: it is dropped only beside a figure (after it, or — the almanac —
+  before it); the heading of Franklin's address "To the inhabitants of the Counties…" is one too, and kept.
+- **A facsimile is a picture set in a TABLE** (the Courant, the Gazette, the almanac), made a figure first, or the
+  reader would keep it as a table of empty cells.
+- **The scheme of the day is six tables with brace pictures between the columns**, rebuilt as one three-column
+  table; the chart of the virtues is kept as it is.
+- **The camp-stores list carries two transcription slips**, checked against ebook 148 (the Harvard Classics):
+  one item split over two rows, and ½ written "1-2"; both put back (eighteen items).
+- Pine's Introduction, the appendix and the bibliography are not imported; chapter 0 is the authored `about`.
+
+Re-run after touching: `node .claude/fetch-book.js franklin-autobiography` (reads the cache; check "19 divisions,
+117 notes … 16 head(s) inside a chapter, 3 table(s) kept, 30 figure(s) left out"), then `node .claude/book-checks.js
+franklin-autobiography`.
+
+## `layout: "tocqueville"` — two Gutenberg etexts of 1997, notes as starred letters (Nov 2026, Democracy in America)
+
+Ebooks 815 and 816 (cached as `en-vol1.html`, `en-vol2.html`) were typed as plain text in 1997 and marked up later by
+two different hands, so neither `pgchapters` (no `<hr class="chap">`, no `Footnote_N_N` anchors) nor `pglinknote` reads
+them. `extractTocqueville` cuts both files at their `<h2>` heads. What it settled, each a quiet failure if missed:
+- **The etext splits long chapters into "Chapter VIII: … —Part III"**, each under its own `<h2>`; parts of one numeral
+  are joined (24), and the numerals are checked as runs I..N in Volume I and in each Book of Volume II, which restart.
+- **A note's marker is a star and a letter in the prose** (`*b`, once `**`) and the note is a `<p class="footnote">`
+  (Vol. I) or `<p class="foot">` (Vol. II) opening "b <br /> [ …" — or, 14 times, set inline as "[Footnote b: …]". The
+  letters restart inside a chapter, so a note goes to the EARLIEST open marker of its letter; one note printed BEFORE
+  its marker's paragraph is matched at the end. **A note's bracket is the only reliable end of it**: 36 notes run on
+  through following blocks of either class (a note whose own `<p>` closes mid-sentence), and 10 notes are followed,
+  inside the same `<p class="footnote">`, by body text after the closing bracket — that text is put back as a
+  paragraph. Brackets are balanced, because a translator's note is itself bracketed ("[[…—Translator's Note.]]").
+- **Volume I's chapter summaries stand under an `<h2>` "Chapter Summary"** and its subheads are typed as plain
+  paragraphs in Title Case: both become `bk-head` lines (a short paragraph with no closing stop, three quarters of
+  its long words capitalised). Chapter IX's head runs over into a paragraph reading "States", which is dropped.
+- The entities are five typographic ones, written as characters; an unknown one is reported. Mather's two lines of
+  verse in the appendix are a `<pre>`, set as one paragraph with `<br>`. Everything after "Constitution Of The United
+  States Of America" in Volume II is left out (counted, and a missing head is reported).
+
 ## The `bradford` layout — a history from its manuscript, in a Gutenberg file of 1898 (Nov 2026, Of Plymouth Plantation)
 
 Wikisource has no transcription, so the text is Project Gutenberg 24950 (the Commonwealth of Massachusetts' 1898 printing

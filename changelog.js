@@ -35,14 +35,20 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1444", released: "2026-11-28T23:19Z" };
+window.FOLIO_VERSION = { v: "1.1446", released: "2026-11-29T00:00Z" };
 
 window.CHANGELOG = [
+  {
+    d: "2026-11-29",
+    t: "Of Plymouth Plantation in the Library",
+    items: [
+      "William Bradford's <b>Of Plymouth Plantation</b>, the Pilgrims' history of the Plymouth Colony, joins the Library.",
+    ],
+  },
   {
     d: "2026-11-28",
     t: "India to the Guptas, portraits, glossary maps, four games resting",
     items: [
-      "William Bradford's <b>Of Plymouth Plantation</b>, the Pilgrims' history of the Plymouth Colony, joins the Library.",
       "<b>100 new cards</b> in the India collection, from the first sermon and Jainism through the Mauryas and Ashoka to the Gupta age, with 79 new glossary terms.",
       "<b>200 cards gain a picture</b>: portraits, places and objects across China, Russia, Ancient Egypt, Ancient Rome, the United States, India, Japan, Korea and more.",
       "<b>23 new glossary terms</b>, and new glossary links on 8 cards in World History, Philosophy and Palaeontology.",
@@ -56,6 +62,7 @@ window.CHANGELOG = [
       "The Russian stress-mark card shows the accent alone, and a speaker now says when the device has no voice for the card's language.",
       "<b>769 more glossary terms</b> for places — cities, rivers, seas, islands, regions, sites and buildings — now show a small Atlas map in their popup.",
       "A card from a language deck no longer shows up <b>blank</b> after suspending a card or studying learning cards early.",
+      "The Library adds <b>The Autobiography of Benjamin Franklin</b> (Pine's 1916 edition) and Tocqueville's <b>Democracy in America</b> (Reeve's translation, both volumes).",
     ],
   },
   {

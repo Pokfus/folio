@@ -23888,6 +23888,95 @@ const BOOKS = {
     minChars: 1500,
   },
 
+  "franklin-autobiography": {
+    title: "The Autobiography of Benjamin Franklin",
+    author: "Benjamin Franklin",
+    /* NO `translator`: written in English. */
+    edition: "Autobiography of Benjamin Franklin, ed. Frank Woodworth Pine, Henry Holt and Company, New York, 1916",
+    /* Franklin wrote it in four sittings: Twyford, 1771; Passy, 1784; Philadelphia, 1788; and the last pages
+       before his death in April 1790. `year` is the earliest year `written` states. */
+    written: "1771–1790",
+    year: 1771,
+    /* ---------- THE LICENCE ----------
+       Franklin died in 1790, so his text is out of copyright everywhere. Pine's edition, with its notes, was
+       published in New York in 1916 (the title page: "New York / Henry Holt and Company / 1916"), before 1931, so
+       it is public domain in the United States; the rights box claims no more for the notes than that. THE
+       SOURCE IS PROJECT GUTENBERG (ebook 20203, a Distributed Proofreaders transcription of the 1916 printing):
+       Wikisource's copy carries {{no source}} and is cut into sixty arbitrary "Sections" (looked at, Nov 2026).
+       gutenberg.org was down for maintenance when it was imported (Nov 2026), so `urls` names its pglaf mirror,
+       the same file. */
+    rights:
+      "Public domain. Benjamin Franklin wrote the Autobiography between 1771 and 1790 and died in 1790, so his " +
+      "text is out of copyright everywhere; Frank Woodworth Pine's notes are public domain in the United States, " +
+      "where Henry Holt published this edition in 1916. The text is Project Gutenberg's transcription of it.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/20203",
+    urls: ["https://gutenberg.pglaf.org/2/0/2/0/20203/20203-h/20203-h.htm"],
+    layout: "pgchapters",
+    /* the file's own heads, notes, pictures and tables are reshaped into James's form first — see `franklinPrep` */
+    prep: "franklin",
+    chapterHead: /<h5 id="CHAPTER_([IVX]+)">/,
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the history of the manuscript and of the edition is Pine's own Introduction
+       ("The Story of the Autobiography"), which is not reproduced. */
+    about: [
+      "<b>The Autobiography of Benjamin Franklin</b> opens as a letter to his son — <i>Dear Son: I have ever had " +
+        "pleasure in obtaining any little anecdotes of my ancestors</i> — written in 1771 at Twyford, the country " +
+        "seat of the Bishop of St. Asaph. Franklin says he would gladly live his life again, <i>only asking the " +
+        "advantages authors have in a second edition to correct some faults of the first</i>, and tells it from " +
+        "his boyhood in Boston and his apprenticeship to his brother James, a printer, through his flight to " +
+        "Philadelphia, where he landed at the Market-street wharf with a Dutch dollar in his pocket and walked " +
+        "through the town eating one of <i>three great puffy rolls</i>, to work as a journeyman printer in " +
+        "London, his own printing house and newspaper, and the club of tradesmen he called the Junto.",
+      "The Revolution interrupted it. He took it up again at Passy, near Paris, in 1784, and at home in " +
+        "Philadelphia from August 1788. The second part holds its best-known pages, <i>the bold and arduous " +
+        "project of arriving at moral perfection</i>: thirteen virtues, each with a precept, from Temperance to " +
+        "Humility (<i>Imitate Jesus and Socrates</i>), and a little book ruled with red ink in which he marked " +
+        "his faults day by day, to find himself <i>so much fuller of faults than I had imagined</i>. The rest is " +
+        "public life: the subscription library, <i>the mother of all the North American subscription " +
+        "libraries</i>; Poor Richard's Almanac; the Union Fire Company; the defence of Pennsylvania; the plan " +
+        "of union drawn up at Albany; the waggons he found for General Braddock in 1755; the electrical " +
+        "experiments for which the Royal Society gave him the gold medal of Sir Godfrey Copley; and his voyage " +
+        "to London in 1757 as the Assembly's agent, where the manuscript stops, unfinished.",
+      "The text is Frank Woodworth Pine's edition (Henry Holt, New York, 1916), which reprints John Bigelow's: " +
+        "Bigelow bought Franklin's manuscript in 1867 and published it the next year, correcting the " +
+        "changes Franklin's grandson had made in the version readers had known until then. The nineteen " +
+        "chapters and their titles are Pine's — Franklin's manuscript runs on without them — and so are the " +
+        "notes, a few of which he took from Bigelow. Pine leaves out the two letters, from Abel James and " +
+        "Benjamin Vaughan, which Franklin copied in between the first and second parts (his note in chapter " +
+        "VIII says so). Also left out: Pine's Introduction, the illustrations by E. Boyd Smith and the " +
+        "facsimiles, and the appendix (the kite letter, The Way to Wealth, The Whistle and a letter to Samuel " +
+        "Mather) and bibliography.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 19 }, (_, i) => i + 1),
+    /* Pine's chapter titles, transcribed (his contents and his heads agree); the numerals are his. Franklin's
+       own manuscript has no chapters — Pine divided it. */
+    titleOf: (n) => [null,
+      "I. Ancestry and Early Youth in Boston",
+      "II. Beginning Life as a Printer",
+      "III. Arrival in Philadelphia",
+      "IV. First Visit to Boston",
+      "V. Early Friends in Philadelphia",
+      "VI. First Visit to London",
+      "VII. Beginning Business in Philadelphia",
+      "VIII. Business Success and First Public Service",
+      "IX. Plan for Attaining Moral Perfection",
+      "X. Poor Richard's Almanac and Other Activities",
+      "XI. Interest in Public Affairs",
+      "XII. Defense of the Province",
+      "XIII. Public Services and Duties",
+      "XIV. Albany Plan of Union",
+      "XV. Quarrels with the Proprietary Governors",
+      "XVI. Braddock's Expedition",
+      "XVII. Franklin's Defense of the Frontier",
+      "XVIII. Scientific Experiments",
+      "XIX. Agent of Pennsylvania in London",
+    ][n],
+    minChars: 3000,
+  },
+
   "darwin-expression-of-emotions": {
     title: "The Expression of the Emotions in Man and Animals",
     author: "Charles Darwin",
@@ -25047,6 +25136,199 @@ const BOOKS = {
       [4, 984, "Reign of Apries"],
       [4, 996, "Reign of Amasis (Ahmose II)"],
     ],
+  },
+
+  "tocqueville-democracy-in-america": {
+    title: "Democracy in America",
+    author: "Alexis de Tocqueville",
+    translator: "Henry Reeve",
+    edition: "Henry Reeve's translation, in a later printing whose added notes are dated 1861, 1874 and 1875 (Project Gutenberg's etexts of 1997, which do not name it)",
+    written: "1835–1840",
+    year: 1835,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Tocqueville published the two volumes in Paris in 1835 and 1840 and died in 1859; Henry Reeve's
+       English appeared in London in the same years and Reeve died in 1895. Public domain everywhere.
+       THE SOURCE IS PROJECT GUTENBERG, ebooks 815 (Volume I) and 816 (Volume II), typed in 1997 by David
+       Reed and later marked up as HTML. NEITHER FILE NAMES THE PRINTING IT WAS TYPED FROM: Volume I's title
+       page copies the first edition's (London, Saunders and Otley, 1835), but its notes include
+       "Trans. Note (1861)", "Translator's Note, 1874" and "1875", and one gives the census of 1890, so the text is a later
+       printing of Reeve's translation — which is all the edition line claims. When gutenberg.org was down
+       for maintenance (Nov 2026) both files were read from the xmission mirror,
+       `mirrors.xmission.com/gutenberg/8/1/815/815-h/815-h.htm` and `…/816/816-h/816-h.htm` — the same
+       files `urls` names. */
+    rights:
+      "Public domain worldwide. Alexis de Tocqueville published Democracy in America in Paris in 1835 and 1840 " +
+      "and died in 1859; Henry Reeve's translation appeared in London in the same years, and Reeve died in " +
+      "1895. The text is Project Gutenberg's transcription of the two volumes, from a later printing of " +
+      "Reeve's translation.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/815",
+    urls: [
+      "https://www.gutenberg.org/files/815/815-h/815-h.htm",
+      "https://www.gutenberg.org/files/816/816-h/816-h.htm",
+    ],
+    layout: "tocqueville",
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every
+       quotation in it was found in this text; the life is the record's. */
+    about: [
+      "<b>Democracy in America</b> is the account a young French magistrate gave of the United States after " +
+        "travelling through it in 1831 and 1832, and it became one of the founding works of political science. " +
+        "Its first sentence names its subject: <i>nothing struck me more forcibly than the general equality of " +
+        "conditions</i>. Alexis de Tocqueville saw that equality advancing in France and across Europe as well — " +
+        "<i>a great democratic revolution is going on amongst us</i> — and went to America to learn what it " +
+        "would bring: <i>I confess that in America I saw more than America; I sought the image of democracy " +
+        "itself</i>. <i>A new science of politics is indispensable to a new world</i>, he writes, and the book " +
+        "sets out to supply one.",
+      "The first volume (1835) describes how American democracy works. After the land and the first settlers " +
+        "come the New England township — <i>Town-meetings are to liberty what primary schools are to " +
+        "science</i> — the states, the courts and the Federal Constitution (chapters I–VIII), then parties, the " +
+        "press and political associations, and the power of the majority, which can become <i>the tyranny of " +
+        "the majority</i>: <i>I know no country in which there is so little true independence of mind and " +
+        "freedom of discussion as in America</i> (IX–XV). Chapters XVI–XVII give what restrains it — local " +
+        "liberty, the lawyers, the jury, manners and religion — and the long chapter XVIII turns to the Native " +
+        "Americans, slavery and the future of the Union. Its last pages foresee two great nations, <i>the " +
+        "Russians and the Americans</i>, each <i>marked out by the will of Heaven to sway the destinies of half " +
+        "the globe</i>.",
+      "The second volume (1840) turns from institutions to the habits of mind and feeling that equality " +
+        "produces — in thought, religion, science, the arts and language; in the feelings, where " +
+        "<i>Individualism is a novel expression, to which a novel idea has given birth</i>; in manners, the " +
+        "family, the army and war — and to what Americans do against it: <i>Americans of all ages, all " +
+        "conditions, and all dispositions, constantly form associations</i>, and they practise <i>the principle " +
+        "of interest rightly understood</i>. Its last part asks what kind of despotism a democratic people should " +
+        "fear, and answers with <i>an immense and tutelary power</i> that leaves a nation <i>nothing better than " +
+        "a flock of timid and industrious animals, of which the government is the shepherd</i>.",
+      "Tocqueville was born in Paris in 1805 into a family of the old nobility. He went to America with his " +
+        "friend Gustave de Beaumont, officially to study its prisons, and after the book's success he sat in the " +
+        "Chamber of Deputies, served briefly as foreign minister in 1849, and wrote <i>The Old Regime and the " +
+        "Revolution</i> (1856). He died at Cannes in 1859. <b>Henry Reeve</b> (1813–1895), an English writer who " +
+        "knew him, translated each volume as it appeared, and his translation was for long the usual one in " +
+        "English.",
+      "The text here is Project Gutenberg's etext of 1997, from a later printing of Reeve's translation: its " +
+        "translator's notes, in square brackets, include some dated 1861, 1874 and 1875, and one gives American " +
+        "census figures to 1890. It is given in its own order, with the divisions the etext gives them: the " +
+        "Introductory Chapter, the eighteen chapters and the Conclusion of the first volume; then the Preface " +
+        "to the Second Part and the second volume's four parts, headed here Book Two (in two sections), Book " +
+        "Three and Book Four, whose chapters are numbered afresh; and the appendix to the first volume (A–Z). " +
+        "The summary of matters at the head of the first volume's chapters and the subheads inside them are " +
+        "set as head lines; the notes are kept under each chapter. Not included: the title pages, the contents, " +
+        "and the Constitution of the United States printed after the appendix, which is on Folio's shelf as a " +
+        "book of its own.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 97 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Introductory Chapter",
+      "I. Exterior Form of North America",
+      "II. Origin of the Anglo-Americans",
+      "III. Social Conditions of the Anglo-Americans",
+      "IV. The Principle of the Sovereignty of the People in America",
+      "V. Necessity of Examining the Condition of the States",
+      "VI. Judicial Power in the United States",
+      "VII. Political Jurisdiction in the United States",
+      "VIII. The Federal Constitution",
+      "IX. Why the People May Strictly Be Said to Govern in the United States",
+      "X. Parties in the United States",
+      "XI. Liberty of the Press in the United States",
+      "XII. Political Associations in the United States",
+      "XIII. Government of the Democracy in America",
+      "XIV. Advantages American Society Derive from Democracy",
+      "XV. Unlimited Power of Majority, and Its Consequences",
+      "XVI. Causes Mitigating Tyranny in the United States",
+      "XVII. Principal Causes Maintaining the Democratic Republic",
+      "XVIII. Future Condition of Three Races in the United States",
+      "Conclusion",
+      "Preface to the Second Part",
+      /* Book Two, Section I */
+      "I. Philosophical Method among the Americans",
+      "II. Of the Principal Source of Belief among Democratic Nations",
+      "III. Why the Americans Display More Readiness and More Taste for General Ideas than Their Forefathers, the English",
+      "IV. Why the Americans Have Never Been So Eager as the French for General Ideas in Political Matters",
+      "V. Of the Manner in Which Religion in the United States Avails Itself of Democratic Tendencies",
+      "VI. Of the Progress of Roman Catholicism in the United States",
+      "VII. Of the Cause of a Leaning to Pantheism amongst Democratic Nations",
+      "VIII. The Principle of Equality Suggests to the Americans the Idea of the Indefinite Perfectibility of Man",
+      "IX. The Example of the Americans Does Not Prove That a Democratic People Can Have No Aptitude and No Taste for Science, Literature, or Art",
+      "X. Why the Americans Are More Addicted to Practical than to Theoretical Science",
+      "XI. Of the Spirit in Which the Americans Cultivate the Arts",
+      "XII. Why the Americans Raise Some Monuments So Insignificant, and Others So Important",
+      "XIII. Literary Characteristics of Democratic Ages",
+      "XIV. The Trade of Literature",
+      "XV. The Study of Greek and Latin Literature Peculiarly Useful in Democratic Communities",
+      "XVI. The Effect of Democracy on Language",
+      "XVII. Of Some of the Sources of Poetry amongst Democratic Nations",
+      "XVIII. Of the Inflated Style of American Writers and Orators",
+      "XIX. Some Observations on the Drama amongst Democratic Nations",
+      "XX. Characteristics of Historians in Democratic Ages",
+      "XXI. Of Parliamentary Eloquence in the United States",
+      /* Book Two, Section II */
+      "I. Why Democratic Nations Show a More Ardent and Enduring Love of Equality than of Liberty",
+      "II. Of Individualism in Democratic Countries",
+      "III. Individualism Stronger at the Close of a Democratic Revolution than at Other Periods",
+      "IV. That the Americans Combat the Effects of Individualism by Free Institutions",
+      "V. Of the Use Which the Americans Make of Public Associations in Civil Life",
+      "VI. Of the Relation Between Public Associations and Newspapers",
+      "VII. Connection of Civil and Political Associations",
+      "VIII. The Americans Combat Individualism by the Principle of Interest Rightly Understood",
+      "IX. That the Americans Apply the Principle of Interest Rightly Understood to Religious Matters",
+      "X. Of the Taste for Physical Well-Being in America",
+      "XI. Peculiar Effects of the Love of Physical Gratifications in Democratic Ages",
+      "XII. Causes of Fanatical Enthusiasm in Some Americans",
+      "XIII. Causes of the Restless Spirit of Americans in the Midst of Their Prosperity",
+      "XIV. Taste for Physical Gratifications United in America to Love of Freedom and Attention to Public Affairs",
+      "XV. That Religious Belief Sometimes Turns the Thoughts of the Americans to Immaterial Pleasures",
+      "XVI. That Excessive Care of Worldly Welfare May Impair That Welfare",
+      "XVII. That in Times Marked by Equality of Conditions and Sceptical Opinions, It Is Important to Remove to a Distance the Objects of Human Actions",
+      "XVIII. That amongst the Americans All Honest Callings Are Honorable",
+      "XIX. That Almost All the Americans Follow Industrial Callings",
+      "XX. That Aristocracy May Be Engendered by Manufactures",
+      /* Book Three */
+      "I. That Manners Are Softened as Social Conditions Become More Equal",
+      "II. That Democracy Renders the Habitual Intercourse of the Americans Simple and Easy",
+      "III. Why the Americans Show So Little Sensitiveness in Their Own Country, and Are So Sensitive in Europe",
+      "IV. Consequences of the Three Preceding Chapters",
+      "V. How Democracy Affects the Relation of Masters and Servants",
+      "VI. That Democratic Institutions and Manners Tend to Raise Rents and Shorten the Terms of Leases",
+      "VII. Influence of Democracy on Wages",
+      "VIII. Influence of Democracy on Kindred",
+      "IX. Education of Young Women in the United States",
+      "X. The Young Woman in the Character of a Wife",
+      "XI. That the Equality of Conditions Contributes to the Maintenance of Good Morals in America",
+      "XII. How the Americans Understand the Equality of the Sexes",
+      "XIII. That the Principle of Equality Naturally Divides the Americans into a Number of Small Private Circles",
+      "XIV. Some Reflections on American Manners",
+      "XV. Of the Gravity of the Americans, and Why It Does Not Prevent Them from Often Committing Inconsiderate Actions",
+      "XVI. Why the National Vanity of the Americans Is More Restless and Captious than That of the English",
+      "XVII. That the Aspect of Society in the United States Is at Once Excited and Monotonous",
+      "XVIII. Of Honor in the United States and in Democratic Communities",
+      "XIX. Why So Many Ambitious Men and So Little Lofty Ambition Are to Be Found in the United States",
+      "XX. The Trade of Place-Hunting in Certain Democratic Countries",
+      "XXI. Why Great Revolutions Will Become More Rare",
+      "XXII. Why Democratic Nations Are Naturally Desirous of Peace, and Democratic Armies of War",
+      "XXIII. Which Is the Most Warlike and Most Revolutionary Class in Democratic Armies?",
+      "XXIV. Causes Which Render Democratic Armies Weaker than Other Armies at the Outset of a Campaign, and More Formidable in Protracted Warfare",
+      "XXV. Of Discipline in Democratic Armies",
+      "XXVI. Some Considerations on War in Democratic Communities",
+      /* Book Four */
+      "I. That Equality Naturally Gives Men a Taste for Free Institutions",
+      "II. That the Notions of Democratic Nations on Government Are Naturally Favorable to the Concentration of Power",
+      "III. That the Sentiments of Democratic Nations Accord with Their Opinions in Leading Them to Concentrate Political Power",
+      "IV. Of Certain Peculiar and Accidental Causes Which Either Lead a People to Complete Centralization of Government, or Which Divert Them from It",
+      "V. That amongst the European Nations of Our Time the Power of Governments Is Increasing, Although the Persons Who Govern Are Less Stable",
+      "VI. What Sort of Despotism Democratic Nations Have to Fear",
+      "VII. Continuation of the Preceding Chapters",
+      "VIII. General Survey of the Subject",
+      "Appendix",
+    ][n],
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 20 },
+      { n: 2, label: "Book Two, Section I", from: 21, to: 42 },
+      { n: 3, label: "Book Two, Section II", from: 43, to: 62 },
+      { n: 4, label: "Book Three", from: 63, to: 88 },
+      { n: 5, label: "Book Four", from: 89, to: 96 },
+      { n: 6, label: "Appendix", from: 97, to: 97 },
+    ],
+    /* chapter IX of the first volume is about 1,800 characters, Book Two's chapter XIV about 1,200 */
+    minChars: 1000,
   },
 };
 
@@ -38197,6 +38479,245 @@ function extractPgChapters(vols, BOOK, warn) {
 }
 
 /* ============================================================
+   TOCQUEVILLE'S DEMOCRACY IN AMERICA — two Gutenberg etexts of 1997     (layout: "tocqueville")
+   ============================================================
+   Nov 2026. Henry Reeve's translation in Project Gutenberg's ebooks 815 (Volume I, 1835) and 816 (Volume
+   II, 1840), each cached whole as `en-vol<N>.html`. Both were typed from a printing in 1997 and marked up
+   as HTML later by two different hands, so neither `pgchapters` nor `pglinknote` can read them:
+   · THE PRINTED CHAPTERS ARE CUT INTO "PARTS" that are the etext's, not the book's ("Chapter VIII: The
+     Federal Constitution—Part III"), each under its own <h2>; the parts of one numeral are joined, and the
+     numerals are checked to run I..N in Volume I and in each Book of Volume II (whose chapters restart).
+   · A NOTE IS MARKED IN THE TEXT AS A STAR AND A LETTER ("*b", once "**"), and the note itself is either a
+     `<p class="footnote">` / `<p class="foot">` opening on its letter, a `<br />` and a bracket, or — in a
+     few places — set inline as "[Footnote b: …]". The letters restart within a chapter, so a note goes to
+     the EARLIEST open marker of its letter before it; a note no marker opens is kept in the chapter's
+     notes and reported, and a marker no note answers is reported and dropped. A note's outer brackets
+     go; the inner ones of a translator's note ("[…—Translator's Note.]") are the edition's and stay.
+   · VOLUME I'S CHAPTER SUMMARIES stand under an <h2> "Chapter Summary" — the dash-separated list of a
+     chapter's matters that heads it in the edition — and are set as a `bk-head` line, as the Origin's
+     argument is; so are the subheads inside a chapter, which the etext types as paragraphs in title case
+     (and a few as <h2> or <h3>).
+   · VOLUME II'S DIVISIONS keep the etext's own names: "Book Two" in two Sections, "Book Three" and "Book
+     Four". The appendix to Volume I (A–Z) is one section; the Constitution of the United States printed
+     after it is not Tocqueville's and is left out (Folio shelves it as its own book). */
+const TOCQ_ENT = { mdash: "—", ldquo: "“", rdquo: "”", rsquo: "’", lsquo: "‘" };
+function tocqFlat(h, warn) {
+  return h.replace(/<!--[\s\S]*?-->/g, "").replace(/<br\s*\/?>/gi, " ").replace(/<\/?(?:a|big|b)\b[^>]*>/gi, "")
+    .replace(/&([a-z]+);/g, (m, e) => {
+      if (e === "amp" || e === "lt" || e === "gt") return m;
+      if (TOCQ_ENT[e]) return TOCQ_ENT[e];
+      warn("an entity the edition reader does not know: " + m);
+      return m;
+    }).replace(/\s+/g, " ").trim();
+}
+/* A subhead the etext typed as a paragraph: short, no closing stop, its words in title case. */
+function tocqIsHead(t) {
+  const bare = t.replace(/\s*@@M\d+@@/g, "").trim();
+  if (!bare || bare.length > 160 || /[.,;:!?\]"'”’—-]$/.test(bare)) return false;
+  const words = bare.split(/\s+/).filter((w) => /[A-Za-z]{2}/.test(w));
+  if (words.length < 2 || !/^[A-Z]/.test(bare)) return false;
+  const big = words.filter((w) => w.replace(/^[^A-Za-z]+/, "").length > 3);
+  return big.length > 0 && big.filter((w) => /^[^A-Za-z]*[A-Z]/.test(w)).length / big.length >= 0.75;
+}
+/* Read `t` with `depth` brackets open: the text inside, the depth left, and what follows the closing one. */
+function tocqClose(t, depth) {
+  for (let j = 0; j < t.length; j++) {
+    if (t[j] === "[") depth++;
+    else if (t[j] === "]" && !--depth) return { inside: t.slice(0, j), depth: 0, after: t.slice(j + 1) };
+  }
+  return { inside: t, depth: depth, after: "" };
+}
+function extractTocqueville(vols, BOOK, warn) {
+  const c = { parts: 0, summaries: 0, heads: 0, notes: 0, inline: 0, marks: 0, orphans: 0, dangling: 0, cut: 0, longNotes: 0, runOn: 0, verse: 0, late: 0, headRuns: 0 };
+  const divs = [];
+  let cur = null, book = 0, stopped = false;
+  const open = (d) => { cur = d; divs.push(d); };
+  vols.forEach((h, v) => {
+    const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
+    if (s0 < 0 || e0 < 0) throw new Error("volume " + (v + 1) + " lacks Gutenberg's START and END lines");
+    const body = h.slice(s0, e0);
+    const heads = [...body.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/g)];
+    cur = null; stopped = false;
+    heads.forEach((m, i) => {
+      if (stopped) return;
+      const t = tocqFlat(m[1], warn);
+      const seg = body.slice(m.index + m[0].length, i + 1 < heads.length ? heads[i + 1].index : body.length);
+      let k;
+      if (/^By Alexis De Tocqueville$/.test(t) || (v === 0 && /^(?:Contents|Book One)$/.test(t))) return;
+      if (v === 1 && /^Book Two: Influence Of Democracy On Progress Of Opinion/i.test(t)) return;
+      if (v === 0 && t === "Introductory Chapter") return open({ key: "intro", vol: 1, segs: [seg] });
+      if (v === 0 && t === "Conclusion") return open({ key: "conclusion", vol: 1, segs: [seg] });
+      if (v === 1 && /^De Tocqueville's Preface To The Second Part$/i.test(t)) return open({ key: "preface2", vol: 2, segs: [seg] });
+      if (v === 1 && /^(?:Section (?:I|2):|Book Three:|Book Four:)/.test(t)) { book++; cur = null; return; }
+      if (v === 1 && /^APPENDIX TO PARTS I\. AND II\.$/.test(t)) return open({ key: "appendix", vol: 2, segs: [seg] });
+      if (v === 1 && /^Constitution Of The United States Of America$/.test(t)) { stopped = true; c.cut++; return; }
+      if ((k = /^Chapter ([IVXL]+): ?(.*)$/.exec(t))) {
+        const title = k[2].replace(/\s*—Part [IVX]+$/, "");
+        if (cur && cur.roman === k[1] && cur.book === (v ? book : 0)) { c.parts++; cur.segs.push(seg); return; }
+        return open({ key: "ch", vol: v + 1, book: v ? book : 0, roman: k[1], title: title, segs: [seg] });
+      }
+      if (!cur) { warn("a head outside every division: " + t); return; }
+      if (t === "Chapter Summary") { c.summaries++; cur.segs.push("@@SUMMARY@@" + seg); return; }
+      if (/^(?:Summary Of The Federal Constitution|Parties In The United States|Part I\.|Part II\.|Appendix [A-Z])$/.test(t)) {
+        c.heads++; cur.segs.push('<p>@@HEAD@@' + t + "</p>" + seg); return;
+      }
+      if (/^(?:Article [IVX]+|Section \d+\.|Bill Of Rights)/.test(t)) return;
+      warn("an unrecognised head, kept as a head line: " + t);
+      c.heads++; cur.segs.push('<p>@@HEAD@@' + t + "</p>" + seg);
+    });
+  });
+  /* the numerals, I..N in Volume I and in each Book of Volume II */
+  const runs = {};
+  divs.filter((d) => d.key === "ch").forEach((d) => {
+    const r = (runs[d.book] = (runs[d.book] || 0) + 1);
+    if (d.roman !== toRoman(r)) warn("chapter " + r + " of " + (d.book ? "Book " + d.book : "Volume I") + " is headed " + d.roman);
+  });
+  if (divs.length !== BOOK.chapters.length)
+    warn(divs.length + " divisions read, " + BOOK.chapters.length + " expected");
+
+  const out = divs.map((d, di) => {
+    const n = di + 1;
+    let raw = d.segs.join("\n");
+    raw = raw.replace(/<!--[\s\S]*?-->/g, "").replace(/<a\b[^>]*>\s*<\/a>/g, "");
+    /* the blocks, in order: paragraphs, notes, the odd <h3> */
+    const blocks = [];
+    let summary = false, noteOpen = null;
+    /* a paragraph — unless an inline note opens in it and runs on into the blocks after it */
+    const pushP = (t) => {
+      for (const il of t.matchAll(/\[Footnote (\*|[a-z]{1,2}): ?/g)) {
+        const r = tocqClose(t.slice(il.index + il[0].length), 1);
+        if (!r.depth) continue;
+        c.inline++;
+        if (t.slice(0, il.index).trim()) blocks.push({ kind: "p", t: t.slice(0, il.index).trim() });
+        noteOpen = { key: il[1], depth: r.depth, parts: [r.inside.trim()], blocks: 1 };
+        return;
+      }
+      blocks.push({ kind: "p", t: t });
+    };
+    const rx = /@@SUMMARY@@|<p\b([^>]*)>([\s\S]*?)<\/p>|<h3\b[^>]*>([\s\S]*?)<\/h3>|<pre\b[^>]*>([\s\S]*?)<\/pre>/g;
+    let m, pos = 0;
+    while ((m = rx.exec(raw))) {
+      const gap = raw.slice(pos, m.index).replace(/<\/?(?:div|blockquote|hr)\b[^>]*>/g, "").replace(/<br\s*\/?>/g, "").trim();
+      if (gap) warn("section " + n + ": text outside every block: " + gap.slice(0, 80));
+      pos = rx.lastIndex;
+      if (m[0] === "@@SUMMARY@@") { summary = true; continue; }
+      if (m[3] !== undefined) {
+        const t = tocqFlat(m[3], warn);
+        if (t) blocks.push({ kind: /[:.—]$/.test(t) ? "p" : "head", t: t });
+        continue;
+      }
+      if (m[4] !== undefined) {
+        /* two lines of verse Mather quotes (Appendix), set as a <pre>: a paragraph, a line to a line */
+        const lines = m[4].split("\n").map((l) => tocqFlat(l, warn)).filter(Boolean);
+        if (lines.length) { c.verse++; blocks.push({ kind: "p", t: lines.join("<br>") }); }
+        continue;
+      }
+      const cls = m[1] || "", t = tocqFlat(m[2], warn);
+      if (!t || /class="toc"/.test(cls)) continue;
+      const isNote = /class="(?:footnote|foot)"/.test(cls);
+      /* a note whose bracket is still open takes this block, of either class, up to the bracket that
+         closes it; what follows that bracket is the text's again (the etext sometimes runs on) */
+      if (noteOpen) {
+        const r = tocqClose(t, noteOpen.depth);
+        noteOpen.parts.push(r.inside.trim());
+        if (r.depth) { noteOpen.depth = r.depth; if (++noteOpen.blocks > 12) warn("section " + n + ": a note runs on past twelve blocks: " + noteOpen.parts[0].slice(0, 60)); continue; }
+        blocks.push({ kind: "note", key: noteOpen.key, t: noteOpen.parts.filter(Boolean).join("<br><br>") });
+        c.longNotes++;
+        noteOpen = null;
+        if (r.after.trim()) { c.runOn++; pushP(r.after.trim()); }
+        continue;
+      }
+      if (isNote) {
+        const f = /^(\*|[a-z]{1,2})\s+\[\s*([\s\S]*)$/.exec(t);
+        if (!f) { warn("section " + n + ": a note not in the edition's form: " + t.slice(0, 60)); blocks.push({ kind: "note", key: "?", t: t }); continue; }
+        const r = tocqClose(f[2], 1);
+        if (r.depth) { noteOpen = { key: f[1], depth: r.depth, parts: [r.inside.trim()], blocks: 1 }; continue; }
+        blocks.push({ kind: "note", key: f[1], t: r.inside.trim() });
+        if (r.after.trim()) { c.runOn++; pushP(r.after.trim()); }
+        continue;
+      }
+      if (t.startsWith("@@HEAD@@")) { blocks.push({ kind: "head", t: t.slice(8) }); continue; }
+      if (summary) { summary = false; blocks.push({ kind: "head", t: t, summary: true }); continue; }
+      pushP(t);
+    }
+    if (noteOpen) { warn("section " + n + ": a note never closes its bracket: " + noteOpen.parts[0].slice(0, 60)); blocks.push({ kind: "note", key: noteOpen.key, t: noteOpen.parts.filter(Boolean).join("<br><br>") }); }
+    const tail = raw.slice(pos).replace(/<\/?(?:div|blockquote|hr)\b[^>]*>/g, "").replace(/<br\s*\/?>/g, "").trim();
+    if (tail) warn("section " + n + ": text outside every block: " + tail.slice(0, 80));
+
+    /* the etext ran chapter IX's head over into a paragraph ("…In The United" / "States") */
+    if (/ In The United$/.test(d.title || "") && blocks[0] && blocks[0].kind === "p" && blocks[0].t === "States") { blocks.shift(); c.headRuns++; }
+    /* markers and notes, paired in reading order */
+    const notes = [];            // { t, mark } — mark is the marker id or null
+    const pending = [];          // { key, id }
+    let mid = 0;
+    const markOf = {};           // marker id -> note index
+    const takeNote = (key, t) => {
+      c.notes++;
+      const at = pending.findIndex((p) => p.key === key);
+      if (at < 0) { c.orphans++; notes.push({ t: t, mark: null, key: key }); return; }
+      const p = pending.splice(at, 1)[0];
+      markOf[p.id] = notes.length;
+      notes.push({ t: t, mark: p.id });
+    };
+    const paras = [];
+    blocks.forEach((b) => {
+      if (b.kind === "note") return takeNote(b.key, b.t);
+      let t = b.t, o = "", i = 0;
+      const mrx = /\*(\*|[a-z]{1,2})(?![A-Za-z])|\[Footnote (\*|[a-z]{1,2}): ?/g;
+      let x;
+      while ((x = mrx.exec(t))) {
+        o += t.slice(i, x.index);
+        if (x[1]) { c.marks++; pending.push({ key: x[1], id: ++mid }); o += "@@M" + mid + "@@"; i = mrx.lastIndex; continue; }
+        /* an inline note: to its balancing bracket */
+        let depth = 1, j = mrx.lastIndex;
+        for (; j < t.length && depth; j++) { if (t[j] === "[") depth++; else if (t[j] === "]") depth--; }
+        if (depth) { warn("section " + n + ": an inline note does not close in its paragraph: " + t.slice(x.index, x.index + 60)); o += t.slice(x.index); i = t.length; break; }
+        c.inline++;
+        takeNote(x[2], t.slice(mrx.lastIndex, j - 1).trim());
+        i = mrx.lastIndex = j;
+      }
+      o += t.slice(i);
+      o = o.replace(/\s+/g, " ").replace(/\s+(@@M\d+@@)/g, "$1").replace(/\s+([.,;:])/g, "$1").trim();
+      if (!o.replace(/@@M\d+@@/g, "").trim()) { if (o) paras.push({ kind: "tail", t: o }); return; }
+      const head = b.kind === "head" || (b.kind === "p" && tocqIsHead(o));
+      if (head && !b.summary) c.heads++;
+      paras.push({ kind: head ? "head" : "p", t: o });
+    });
+    /* a note the etext printed BEFORE the paragraph holding its marker goes to that marker */
+    pending.slice().forEach((p) => {
+      const k = notes.findIndex((x) => x.mark === null && x.key === p.key);
+      if (k < 0) return;
+      c.late++; c.orphans--;
+      notes[k].mark = p.id; markOf[p.id] = k;
+      pending.splice(pending.indexOf(p), 1);
+    });
+    pending.forEach((p) => { c.dangling++; warn("section " + n + ": marker " + p.key + " opens no note"); });
+    notes.forEach((x) => { if (x.mark === null) warn("section " + n + ": note " + x.key + " is opened by no marker: " + x.t.slice(0, 60)); });
+    /* a marker left alone in its paragraph belongs to the paragraph before it */
+    for (let i = paras.length - 1; i > 0; i--)
+      if (paras[i].kind === "tail") { paras[i - 1].t += paras[i].t; paras.splice(i, 1); }
+    /* number the notes in citing order; an unmarked note keeps its place after the note before it */
+    const order = [];
+    let html = paras.map((p) => p.t).join("\n");
+    html.replace(/@@M(\d+)@@/g, (w, id) => { if (markOf[id] !== undefined) order.push(markOf[id]); return w; });
+    // cited notes in citing order, each unmarked note placed directly after the note printed before it
+    const final = [];
+    order.forEach((k) => {
+      final.push(k);
+      for (let q = k + 1; q < notes.length && notes[q].mark === null; q++) final.push(q);
+    });
+    notes.forEach((x, k) => { if (x.mark === null && !final.includes(k)) final.unshift(k); });
+    const num = {};
+    final.forEach((k, i) => { num[k] = i + 1; });
+    const fix = (s) => s.replace(/@@M(\d+)@@/g, (w, id) =>
+      markOf[id] === undefined ? "" : '<sup class="fn" data-fn="' + num[markOf[id]] + '"></sup>');
+    const body = paras.map((p) => (p.kind === "head" ? '<p class="bk-head">' : "<p>") + fix(p.t) + "</p>").join("\n");
+    return { n: n, html: body, notes: final.map((k) => fix(notes[k].t)), title: d.title, key: d.key };
+  });
+  return { chapters: out, counts: c };
+}
+
+/* ============================================================
    A TRANSCRIPTION IN CLASSICS IN THE HISTORY OF PSYCHOLOGY, ONE PAGE PER LECTURE     (layout: "york")
    ============================================================
    Nov 2026, adding Pavlov's Conditioned Reflexes — the first book from Christopher D. Green's site at York
@@ -38438,6 +38959,136 @@ function thorndikePrep(h, warn) {
   /* tables and quotations */
   h = h.replace(/<table\b[\s\S]*?<\/table>/g, (t) => '<div class="center">' + t + "</div>");
   h = pgTakeDivs(h, "blockquote", (b) => "<blockquote>" + b.replace(/^<div[^>]*>/, "").replace(/<\/div>\s*$/, "") + "</blockquote>");
+  return h;
+}
+
+/* `prep: "franklin"` — Nov 2026, adding Franklin's Autobiography (Gutenberg ebook 20203, Frank Woodworth Pine's
+   edition, Henry Holt, 1916). An old Gutenberg file (2006, ASCII with named entities, attributes wrapped across
+   lines), put into the shape `extractPgChapters` reads before it runs, so the reader is unchanged. Every count
+   is checked and THROWS on a mismatch, so a change upstream cannot quietly move a note or drop a passage:
+   · the tags' wrapped attributes are collapsed (`id= "x"`), the typographic entities written as characters;
+   · the rule between divisions is `<hr style="width: 65%;" />`, made the reader's `<hr class="chap">`;
+   · a chapter head is two `<h4>`s, the numeral (anchored `name="IV"`) and Pine's title: the numeral becomes
+     the `<h5 id="CHAPTER_IV">` `chapterHead` finds, the title stays the `<h4>` the reader drops (the tab names
+     it). Chapter XIII's title is two centred bold lines instead ("PUBLIC SERVICES AND DUTIES", "(1749-1753)"),
+     made the same `<h4>`;
+   · THE DROP CAPS ARE PICTURES: each chapter opens on `<img alt="block-D">` and "EAR SON", so the letter is
+     read off the picture's alt text and put back — dropped with the other pictures it would open the book
+     on "EAR SON";
+   · the notes are James's shape but for their anchors (`Footnote_3`, self-closing `<a … />`), rewritten as
+     `Footnote_3_3`; the markers likewise. 119 of each, every note cited once;
+   · THE PICTURES: E. Boyd Smith's drawings and the facsimiles (the Courant, the Gazette, two almanac pages)
+     go, with their captions — a facsimile is a picture set in a TABLE, which is made a figure first. A
+     caption is a `center_caption` standing directly after its figure, or, for the almanac, directly before
+     it; the one `center_caption` that is not a caption, the heading of Franklin's address "To the
+     inhabitants of the Counties of Lancaster, York, and Cumberland", is kept as a head line;
+   · VERSE (`<div class="poem">`, a `<div>` per line) becomes a quotation with its lines kept, in the text
+     and in the notes; the parents' epitaph (one `center` line and 23 `center_small2` lines) likewise; the
+     virtues' names (`<p class="three">`), the heading "Advertisement." and "Form of the pages." become head
+     lines; a quotation set as `<p class="one">` (Cicero, Proverbs, the prayer) a quotation block;
+   · THE TWO TABLES OF CHAPTER IX are rebuilt: the chart of the virtues kept as it is; the scheme of the day,
+     which the transcriber set as six tables with pictures of braces between the columns, made ONE table of
+     three columns (the part of the day and its question, the hours, the business);
+   · THE STORES SENT TO BRADDOCK'S OFFICERS (chapter XVI) are a two-column list in which the transcriber split
+     "1 quart best white wine vinegar." across two rows of the left column, leaving "1 quart best white wine"
+     as an item of its own above it (Gutenberg's Harvard Classics text, ebook 148, wraps the same item over
+     two lines: one item), and wrote ½ as "1-2" (as ebook 148 does); both put back, so the list has its
+     eighteen items. */
+function franklinPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("franklin: expected " + n + " " + what + ", found " + k); };
+  h = h.replace(/<[^>]+>/g, (t) => t.replace(/\s+/g, " ").replace(/ ?= ?"/g, '="'));
+  const ENT = { mdash: "—", AElig: "Æ", aelig: "æ", OElig: "Œ", pound: "£", deg: "°",
+    acute: "´", eacute: "é", egrave: "è" };
+  h = h.replace(/&([A-Za-z]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("franklin: an entity the prep does not know: " + w);
+    return w;
+  });
+  /* the rules and the chapter heads */
+  want("division rules", 35, /<hr style="width: 65%;" ?\/>/g);
+  h = h.replace(/<hr style="width: 65%;" ?\/>/g, '<hr class="chap">');
+  h = h.replace(/<h4><a name="([IVX]+)" id="\1" ?\/>\1<\/h4>/g, (w, r) => '<h5 id="CHAPTER_' + r + '">' + r + "</h5>");
+  want("chapter heads", 19, /<h5 id="CHAPTER_[IVX]+">/g);
+  want("chapter XIII's title lines", 1, /<div class="center_medium1"><b>PUBLIC SERVICES AND DUTIES<\/b><\/div>\s*<div class="center_medium1"><b>\(1749-1753\)<\/b><\/div>/g);
+  h = h.replace(/<div class="center_medium1"><b>PUBLIC SERVICES AND DUTIES<\/b><\/div>\s*<div class="center_medium1"><b>\(1749-1753\)<\/b><\/div>/,
+    "<h4>PUBLIC SERVICES AND DUTIES</h4>");
+  /* the drop caps */
+  want("drop caps", 20, /<img src="images\/block-[a-z]\.jpg" class="floatLeft" alt="block-[A-Za-z]" ?\/>/g);
+  h = h.replace(/<img src="images\/block-[a-z]\.jpg" class="floatLeft" alt="block-([A-Za-z])" ?\/>\s*/g, (w, l) => l.toUpperCase());
+  /* the notes and their markers */
+  want("notes", 119, /<a name="Footnote_(\d+)" id="Footnote_\1" ?\/><a href="#FNanchor_\1"><span class="label">\[\1\]<\/span><\/a>/g);
+  h = h.replace(/<a name="Footnote_(\d+)" id="Footnote_\1" ?\/><a href="#FNanchor_\1"><span class="label">\[\1\]<\/span><\/a>/g,
+    (w, k) => '<a id="Footnote_' + k + "_" + k + '"></a><a href="#FNanchor_' + k + "_" + k + '"><span class="label">[' + k + "]</span></a>");
+  want("note markers", 119, /<a name="FNanchor_(\d+)" id="FNanchor_\1" ?\/>\s*<a href="#Footnote_\1" class="fnanchor">\[\1\]<\/a>/g);
+  h = h.replace(/<a name="FNanchor_(\d+)" id="FNanchor_\1" ?\/>\s*<a href="#Footnote_\1" class="fnanchor">\[\1\]<\/a>/g,
+    (w, k) => '<a href="#Footnote_' + k + "_" + k + '" class="fnanchor">[' + k + "]</a>");
+  /* the scheme of the day: six tables, one row each, made one */
+  const sched = /(?:<table class="inline" summary="schedule">[\s\S]*?<\/table>\s*){6}/.exec(h);
+  if (!sched) throw new Error("franklin: the six tables of the scheme of the day are not together");
+  want("schedule tables", 6, /<table class="inline" summary="schedule">/g);
+  const cellText = (x) => x.replace(/<img[^>]*>/g, "").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+  const rows = [...sched[0].matchAll(/<table class="inline" summary="schedule">([\s\S]*?)<\/table>/g)].map((m) => {
+    const t = m[1];
+    const p1 = /<td class="cell_para1"[^>]*>([\s\S]*?)<\/td>/.exec(t)[1];
+    const label = cellText((/<div class="smcapi">([\s\S]*?)<\/div>/.exec(p1) || ["", ""])[1]);
+    const q = cellText(p1.replace(/<div class="smcapi">[\s\S]*?<\/div>/, "").replace(/<br ?\/?>/g, ""));
+    const hours = [...t.matchAll(/<td class="cell_para3">([\s\S]*?)<\/td>/g)].map((x) => cellText(x[1])).filter(Boolean);
+    const task = cellText(/<td class="cell_para4"[^>]*>([\s\S]*?)<\/td>/.exec(t)[1]);
+    return "<tr><td>" + [label, q].filter(Boolean).join("<br>") + "</td><td>" + hours.join("<br>") + "</td><td>" + task + "</td></tr>";
+  });
+  /* the two rows of work (8–11, 2–5) name no part of the day: their first cell is the only empty one */
+  if (rows.join("").split("<td></td>").length - 1 !== 2) throw new Error("franklin: the scheme of the day does not have its two unnamed rows");
+  h = h.replace(sched[0], '<div class="center"><table>' + rows.join("") + "</table></div>\n");
+  /* the chart of the virtues */
+  want("virtue charts", 1, /<table width="80%" summary="Morality"[^>]*>/g);
+  h = h.replace(/<table width="80%" summary="Morality"[^>]*>[\s\S]*?<\/table>/, (t) => '<div class="center">' + t + "</div>");
+  /* the stores for the officers */
+  want("store lists", 1, /<table width="100%" summary="Food_stuff"[^>]*>/g);
+  h = h.replace(/<table width="100%" summary="Food_stuff"[^>]*>[\s\S]*?<\/table>/, (t) => {
+    const n0 = (t.match(/<tr>/g) || []).length;
+    t = t.replace(/<tr>\s*<td class="cell_si">1 quart best white wine<\/td>\s*<td class="cell_si">6 lbs\. raisins\.<\/td>\s*<\/tr>\s*<tr>\s*<td class="cell_si">1 quart best white wine vinegar\.<\/td>\s*<\/tr>/,
+      '<tr><td class="cell_si">1 quart best white wine vinegar.</td><td class="cell_si">6 lbs. raisins.</td></tr>');
+    t = t.replace(/<tr>\s*<td>&nbsp;<\/td>\s*<\/tr>/, "");
+    const halves = (t.match(/>1-2 /g) || []).length;
+    t = t.replace(/>1-2 /g, ">½ ");
+    if ((t.match(/<tr>/g) || []).length !== n0 - 2 || halves !== 3) throw new Error("franklin: the store list did not reshape (" + halves + " halves)");
+    if ((t.match(/<td class="cell_si">/g) || []).length !== 18) throw new Error("franklin: the store list does not hold eighteen items");
+    return '<div class="center">' + t + "</div>";
+  });
+  /* the facsimiles: a picture in a table becomes a figure; then the captions go with their figures */
+  let figTables = 0;
+  h = h.replace(/(?:<div class="center">\s*)?<table\b[^>]*>(?:(?!<\/table>)[\s\S])*?<img\b[\s\S]*?<\/table>(?:\s*<\/div>)?/g, (t) => {
+    if (/<div class="center">\s*<table\b/.test(t) !== /<\/table>\s*<\/div>$/.test(t)) throw new Error("franklin: a facsimile's centred wrapper is half-matched");
+    figTables++;
+    return '<div class="figcenter"></div>';
+  });
+  if (figTables !== 3) throw new Error("franklin: expected 3 facsimile tables, found " + figTables);
+  let caps = 0;
+  h = h.replace(/(<div class="fig(?:center|left|right)">[\s\S]*?<\/div>)\s*<div class="center_caption">[\s\S]*?<\/div>/g, (w, f) => { caps++; return f; });
+  h = h.replace(/<div class="center_caption">(?:(?!<\/div>)[\s\S])*?<\/div>\s*(<div class="figcenter"><\/div>)/g, (w, f) => { caps++; return f; });
+  want("captions left (the address's heading: every other follows or precedes its figure)", 1, /<div class="center_caption">/g);
+  h = h.replace(/<div class="center_caption">(<i>"To the inhabitants of the Counties[\s\S]*?)<\/div>/, (w, t) => { caps -= 1000; return "<h6>" + t + "</h6>"; });
+  if (caps > 0) throw new Error("franklin: the address's heading was not found among the captions");
+  /* verse, the epitaph, quotations and head lines */
+  const verse = (blk) => {
+    const lines = [...blk.matchAll(/<div class="i\d[a-z]?">([\s\S]*?)<\/div>/g)].map((m) => m[1].replace(/\s+/g, " ").trim());
+    if (!lines.length) throw new Error("franklin: a verse block with no lines: " + blk.slice(0, 80));
+    return "<blockquote><p>" + lines.join("<br>") + "</p></blockquote>";
+  };
+  want("verse blocks", 13, /<div class="poem2?">/g);
+  h = pgTakeDivs(h, "poem2?", verse);
+  want("epitaph lines", 23, /<div class="center_small2">/g);
+  h = h.replace(/<div class="center"><span class="smcap2">Josiah\s+Franklin<\/span>,<\/div>((?:\s*<div class="center_small2">[\s\S]*?<\/div>){23})/, (w, rest) =>
+    "<blockquote><p>" + ["Josiah Franklin,"].concat([...rest.matchAll(/<div class="center_small2">([\s\S]*?)<\/div>/g)]
+      .map((m) => m[1].replace(/\s+/g, " ").trim())).join("<br>") + "</p></blockquote>");
+  want("epitaph lines left over", 0, /<div class="center_small2">/g);
+  want("virtues' names", 13, /<p class="three"><span class="smcap">\d+\. [A-Z][a-z]+\.?<\/span>(?:<br ?\/?>\s*)?<\/p>/g);
+  h = h.replace(/<p class="three"><span class="smcap">(\d+\. [A-Z][a-z]+\.?)<\/span>(?:<br ?\/?>\s*)?<\/p>/g, "<h6>$1</h6>");
+  want("small centred heads", 2, /<div class="center">(?:<i>Form of the pages\.<\/i>|"<span class="smcap">Advertisement<\/span>\.)<\/div>/g);
+  h = h.replace(/<div class="center">(<i>Form of the pages\.<\/i>|"<span class="smcap">Advertisement<\/span>\.)<\/div>/g, "<h6>$1</h6>");
+  want("quotations set apart", 3, /<p class="one">/g);
+  h = h.replace(/<p class="one">([\s\S]*?)<\/p>/g, "<blockquote><p>$1</p></blockquote>");
   return h;
 }
 
@@ -41978,6 +42629,37 @@ async function fetchEnglish() {
     return writeEnglish(chapters, warnings);
   }
 
+  /* Tocqueville's two etexts — see the block above extractTocqueville. Cached whole, a file per volume. */
+  if (BOOK.layout === "tocqueville") {
+    const warn = (m) => warnings.push(m);
+    const vols = [];
+    for (let v = 0; v < BOOK.urls.length; v++) {
+      const cf = path.join(CACHE, "en-vol" + (v + 1) + ".html");
+      if (!FORCE && fs.existsSync(cf)) vols.push(fs.readFileSync(cf, "utf8"));
+      else {
+        const raw = await fetchText(BOOK.urls[v]);
+        fs.mkdirSync(CACHE, { recursive: true });
+        fs.writeFileSync(cf, raw);
+        vols.push(raw);
+        await sleep(500);
+      }
+    }
+    const g = correctGot(extractTocqueville(vols.map((x) => x.replace(/\r\n?/g, "\n")), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " divisions (" + c.parts + " of the etext's parts joined to their chapters), " +
+      c.notes + " notes (" + c.marks + " markers, " + c.inline + " set inline, " + c.longNotes + " of several blocks, " +
+      c.late + " printed before its marker), " + c.summaries + " chapter summaries and " + c.heads + " subheads set as head " +
+      "lines, " + c.runOn + " run-on paragraph(s) taken back out of a note, " + c.verse + " verse block(s); the " +
+      "Constitution after the appendix " + (c.cut ? "left out" : "NOT FOUND"));
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
+
   if (BOOK.layout === "pgchapters") {
     const warn = (m) => warnings.push(m);
     const vols = [];
@@ -41993,7 +42675,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +
