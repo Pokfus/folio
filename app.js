@@ -13469,6 +13469,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Confucius and Mencius; the blue, swept after it, 17.9, and 63 from both. */
   "Xunzi": "#C9002A",
   "Mozi": "#0060CC",
+  /* Nov 2026, adding The Federalist Papers: a sweep of the cube at a step of 3 over L 12.3–47.8, chroma 18–85, 4.5:1
+     on all forty-three light papers, papers-2 and cards in styles.css, maximising the CIE76 distance from the 95 inks
+     in this table. (An oxblood first taken stood 11.6 from Tocqueville's wine, placed the same day.) THE EURIPIDES
+     TEST: held 19 or more from the books read beside it — Paine, Jefferson, Hobbes, Rousseau, Voltaire, Machiavelli,
+     More, Washington, the Constitution, the Bill of Rights, Marx and Engels, Douglass, Tocqueville, Franklin and
+     Bradford — the best is this crimson, 12.7 from Descartes, 12.8 from Aristophanes, none read beside it; its
+     nearest of those are More 24.4 and Paine 24.6. It reads 5.10:1 on the tightest light paper. */
+  "Alexander Hamilton, James Madison and John Jay": "#99151B",
   /* Nov 2026, adding Democracy in America, measured as the Xunzi's rows (a sweep of the cube at a step of 3 over
      L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three light papers and cards, maximising the CIE76 distance from
      the 92 inks in this table; the light-ink test not rerun). THE EURIPIDES TEST: held 19 or more from the books read
@@ -18633,6 +18641,46 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          where he means divine Providence; MADISON the city in Wisconsin, on "Madison's draft"; and
          JOHANNES_GUTENBERG the printer, on "Project Gutenberg". */
       glossOff: ["General_Government", "Providence", "Madison", "Johannes_Gutenberg"],
+    },
+    {
+      id: "federalist-papers",
+      title: "The Federalist Papers",
+      subtitle: "A Collection of Essays, Written in Favor of the New Constitution",
+      author: "Alexander Hamilton, James Madison and John Jay",
+      // printed in New York newspapers from 27 October 1787 into 1788; collected by M'Lean in 1788
+      written: "1787–1788",
+      year: 1787,
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator` — written in English, so the rights box names the printing instead. */
+      edition:
+        "The Fœderalist, reprinted from the original text, with an historical introduction and notes by Henry B. " +
+        "Dawson, vol. I, Charles Scribner, New York, 1863",
+      /* A LIMIT ON NOTHING: essays of 1787–88 in an edition of 1863 (Dawson d. 1889), validated on Wikisource.
+         Dawson's order and numbers are the newspapers'; each title gives the modern number where it differs.
+         See .claude/fetch-book.js. */
+      rights:
+        "Public domain. The Federalist was published in New York newspapers in 1787 and 1788 and its three authors " +
+        "died long ago; Henry B. Dawson's edition of it was printed in New York in 1863, and he died in 1889, so it " +
+        "is out of copyright everywhere. The text is the validated Wikisource transcription of Dawson's edition.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Federalist_(Dawson)",
+      /* NO `origLang`. 84 parts: Dawson prints as one essay what modern editions divide into Nos. 32 and 33. */
+      chapterWord: "Part",
+      count: 84,
+      total: 84,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 84 parts
+         (every `.ttip`, Nov 2026). NEW YORK is the State, to whose people every essay is addressed, not the city;
+         New-York's YORK is not the English city; the EXECUTIVE COUNCIL is a state's, not Hong Kong's; a COMMONWEALTH
+         is a republic, not the Commonwealth of Nations; a CANTON is Swiss, not the Chinese city; TALENTS are gifts and
+         TRUTH a virtue; WYOMING is the valley Connecticut and Pennsylvania disputed, and CAMBRIDGE a district of New
+         York, not the state or the English town; MADISON is the man, not the city in Wisconsin, and PROVIDENCE
+         divine. GERMANY, HOLLAND, ITALY, CANADA, TURKEY and INDIA are 1787's — the German lands, the Dutch Republic,
+         the Italian states, the British province, the Ottoman Empire and the Mughal Indies — and EGYPT and SYRIA the
+         Hellenistic kingdoms, not the modern states. */
+      glossOff: ["New_York_City", "York", "Executive_Council_of_Hong_Kong", "Commonwealth_of_Nations", "Guangzhou",
+        "Talent_(measurement)", "Truth", "Wyoming", "Cambridge", "Madison", "Providence", "Germany", "Netherlands",
+        "Italy", "Canada", "Turkey", "India", "Egypt", "Syria"],
     },
     {
       id: "tocqueville-democracy-in-america",

@@ -1562,6 +1562,13 @@ function apoTei(xml, k, type) {
   return x.slice(0, body) + b;
 }
 
+/* THE FEDERALIST'S TWO NUMBERINGS (Nov 2026) — see the `federalist-papers` entry. Dawson's numbers in his order
+   (the newspapers'), and beside each the modern (M'Lean's) number, checked against the opening words of Project
+   Gutenberg's modern-numbered ebook 1404. His XXXI is modern 32 and 33 in one; he has no LXXVII. */
+const FEDERALIST_DAWSON = [...Array.from({ length: 76 }, (_, i) => i + 1), 78, 79, 80, 81, 82, 83, 84, 85];
+const FEDERALIST_MODERN = FEDERALIST_DAWSON.map((d) =>
+  d <= 28 || d >= 78 ? String(d) : d === 29 ? "30" : d === 30 ? "31" : d === 31 ? "32–33" : d === 35 ? "29" : String(d + (d <= 34 ? 2 : 1)));
+
 const BOOKS = {
   "seneca-letters": {
     title: "Letters from a Stoic",
@@ -20914,6 +20921,102 @@ const BOOKS = {
     chapters: [1],
   },
 
+  "federalist-papers": {
+    title: "The Federalist Papers",
+    // the title page's own words (djvu p. 3), after the name every reader knows the essays by
+    subtitle: "A Collection of Essays, Written in Favor of the New Constitution",
+    author: "Alexander Hamilton, James Madison and John Jay",
+    /* NO `translator`: written in English, so the run header names the printing. */
+    edition:
+      "The Fœderalist, reprinted from the original text, with an historical introduction and notes by Henry B. " +
+      "Dawson, vol. I, Charles Scribner, New York, 1863",
+    written: "1787–1788",
+    year: 1787,
+
+    /* ---------- THE LICENCE, AND WHY THIS PRINTING ----------
+       The essays were printed in New York newspapers from October 1787 and collected by J. and A. M'Lean in 1788;
+       Hamilton died in 1804, Madison in 1836, Jay in 1829. Dawson's edition is of 1863 and he died in 1889. Public
+       domain everywhere.
+       English Wikisource has four editions (`The Federalist`, Nov 2026 survey): Gideon's of 1818 (its index is
+       "proofread", but 73 of the scan pages that carry the essays are raw OCR, and Nos. 84 and 85 have no page), an
+       1857 printing with no transcription, Ford's of 1898 (to be proofread), and HENRY B. DAWSON'S OF 1863, whose
+       index (`Federalist, Dawson edition, 1863.djvu`) is VALIDATED — 756 pages at level 4, February 2009. Dawson
+       reprinted the essays from the newspapers in which they first appeared (and the last eight from M'Lean's
+       book), with their own spelling (Fœderal, favor), so it is also the text closest to 1787–88. Project Gutenberg's
+       ebook 1404 names no printing at all. So Dawson.
+       ---------- WHAT IS TAKEN, AND IN WHAT ORDER ----------
+       The 84 essays, one wiki page each (`The Federalist (Dawson)/<No.>`), in DAWSON'S order and under his numbers,
+       which are the newspapers' order: they differ from the modern numbering (M'Lean's) from his No. XXIX, where
+       modern No. 29 (on the militia) stands later as his No. XXXV; his No. XXXI is the one essay modern editions
+       divide into Nos. 32 and 33; and his numbers run to LXXVI (modern No. 77) and then follow M'Lean's for the
+       last eight, LXXVIII to LXXXV, so he has no No. LXXVII. Each title is his printed number, with the modern
+       number beside it where the two differ — checked essay by essay against the opening words of Gutenberg's
+       modern-numbered text (Nov 2026). Dawson's historical introduction, his table of attributions and his
+       portraits are not parts: the front matter tells the story. The subpages transclude each essay's SECTION, so
+       the newspaper's date line and the printed head ("THE FŒDERALIST. No. L.") above it are not in the page. */
+    rights:
+      "Public domain. The Federalist was published in New York newspapers in 1787 and 1788 and its three authors " +
+      "died long ago; Henry B. Dawson's edition of it was printed in New York in 1863, and he died in 1889, so it " +
+      "is out of copyright everywhere. The text is the validated Wikisource transcription of Dawson's edition.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/The_Federalist_(Dawson)",
+    /* THE FRONT MATTER — chapter 0. Each fact is one of the record: the first essay's date and paper, the pen
+       name, the three authors and their shares as usually counted, the twelve disputed essays, M'Lean's two
+       volumes, New York's ratification. Where the record is disputed — who wrote the twelve — it says so. */
+    about: [
+      "<b>The Federalist Papers</b> are eighty-five essays written to persuade the people of New York to ratify " +
+        "the Constitution of the United States, which the Convention at Philadelphia had signed on 17 September " +
+        "1787 and sent to the states. The first appeared in a New York newspaper, the <i>Independent Journal</i>, " +
+        "on 27 October 1787, and the rest followed, several a week, in the city's papers into the spring of 1788. " +
+        "Each was addressed <i>To the People of the State of New York</i> and signed with the same pen name, " +
+        "<i>Publius</i>.",
+      "Behind the name were three men. <b>Alexander Hamilton</b>, a New York lawyer and delegate to the " +
+        "Convention, planned the series and wrote most of it. <b>James Madison</b> of Virginia, who had done more " +
+        "than anyone to shape the Constitution at Philadelphia, wrote some thirty essays, among them most of " +
+        "those on how the new government's powers were divided. <b>John Jay</b>, the Confederation's Secretary " +
+        "for Foreign Affairs, wrote five before illness stopped him. Who wrote twelve of the essays was disputed " +
+        "between Hamilton's and Madison's friends for a century and a half; most scholars now give them to Madison.",
+      "The essays argue that the Union under the Articles of Confederation was too weak to defend the country, " +
+        "pay its debts or keep peace among the states, and then go through the proposed Constitution part by " +
+        "part, answering its critics. Some have been read ever since as political philosophy. In No. 10 Madison " +
+        "argues that a large republic can control <i>the violence of faction</i> better than a small one; in " +
+        "his No. 51, as it is usually numbered, that <i>ambition must be made to counteract ambition</i>, " +
+        "since <i>if men were angels, no government would be necessary</i>; in No. 78 Hamilton calls the " +
+        "judiciary the <i>least dangerous</i> branch of the three.",
+      "In 1788 the essays were collected in two volumes by the New York printers J. and A. M'Lean, the second " +
+        "of which added the last eight before they had appeared in any newspaper. New York ratified the " +
+        "Constitution on 26 July 1788, by a narrow vote, after nine other states had already done so. The " +
+        "essays' numbers in most modern editions are M'Lean's.",
+      "The text here is the edition of the historian Henry B. Dawson, printed in New York in 1863, who went back " +
+        "to the newspapers and reprinted each essay as it first appeared, with its own spelling — " +
+        "<i>Fœderal</i>, <i>favor</i>, <i>æra</i>. So the essays stand in the order and under the numbers the " +
+        "newspapers gave them, which differ from the modern ones in places: the essay on the militia, No. 29 in " +
+        "modern editions, is Dawson's No. XXXV; his No. XXXI is printed whole where later editions divide it into " +
+        "Nos. 32 and 33; and after his No. LXXVI he takes the last eight from M'Lean's book, under its numbers " +
+        "LXXVIII to LXXXV. Where Dawson's number and the modern one differ, the title of each essay gives both. " +
+        "His notes, which record how the later editions changed the words, are kept. The text comes from " +
+        "Wikisource, where it has been proofread twice against the scan.",
+    ],
+    chapterWord: "Part",
+    chapters: Array.from({ length: 84 }, (_, i) => i + 1),
+    // Dawson's numbers, in his order: I–LXXVI, then M'Lean's LXXVIII–LXXXV (he has no LXXVII)
+    page: (n) => "The Federalist (Dawson)/" + FEDERALIST_DAWSON[n - 1],
+    titleOf: (n) => {
+      const d = FEDERALIST_DAWSON[n - 1], m = FEDERALIST_MODERN[n - 1];
+      return "No. " + romanNumeral(d) + (m === String(d) ? "" : " (No. " + m.replace("–", " and ") + " in modern editions)");
+    },
+    // the navbox at the foot of every page and the PUBLIUS signature — see federalistPrep
+    prep: "federalist",
+    /* DAWSON'S No. XXXIV, AS PRINTED. Its wiki page stops at section `XXXIV` on djvu p. 374 and leaves out the
+       section `XXXIVa` after it — the essay's last paragraph and its signature — which the wiki's editors moved to
+       suit the modern numbering (the page's own comment says so). Dawson prints it here, at the foot of the essay,
+       so for this part the scan pages are transcluded whole to the end of p. 374, with the page's own footer. */
+    parseText: (n) => FEDERALIST_DAWSON[n - 1] !== 34 ? null :
+      '<pages index="Federalist, Dawson edition, 1863.djvu" from=366 fromsection=XXXIV to=374 />\n{{smallrefs}}\n' +
+      "{{Federalist Papers|title=The Fœderalist}}",
+    dropBlankParas: true,
+  },
+
   "treaty-of-versailles": {
     title: "The Treaty of Versailles",
     subtitle: "Treaty of Peace between the Allied and Associated Powers and Germany",
@@ -28597,6 +28700,28 @@ function rightsPrep(h, warn) {
   h = h.replace(/<table style="width:100%">\s*<tbody>([\s\S]*?)<\/tbody><\/table>/, (w, inner) =>
     inner.replace(/<\/?(?:tr|td)>/g, ""));
   if (/class="article(?:_|&#95;)title/.test(h)) warn("an article label in a shape rightsPrep does not know was left as it stands");
+  return h;
+}
+
+/* THE FEDERALIST'S PAGE FURNITURE (Nov 2026, adding The Federalist Papers) — `prep: "federalist"`, on the raw page.
+   Each of Dawson's essay pages ends with the `{{Federalist Papers}}` navbox, a table of links "1 | 2 | … | 85",
+   which sits after the notes and outside every ws-noexport div, so cleanBody kept it as a loose line of 85
+   numbers at the foot of every essay that has no notes (the first trial). It always follows an empty
+   `<table class="ws-noexport">`, so the page is cut there; a page without it is reported. And the signature,
+   `{{right|PUBLIUS.}}`, is a right-aligned div, which the generic div pass would set as a one-word quotation:
+   it becomes a plain paragraph, as Washington's signature is (`pgslice`). Gated per book. */
+function federalistPrep(h, warn) {
+  const cut = h.indexOf('<table class="ws-noexport"');
+  if (cut < 0) warn("no navbox found to cut");
+  else h = h.slice(0, cut);
+  let sig = 0;
+  h = h.replace(/<div class="wst-right"[^>]*>\s*<p>\s*(PUBLIUS\.?)\s*<\/p>\s*<\/div>/g, (_, w) => { sig++; return "<p>" + w + "</p>"; });
+  if (sig !== 1) warn(sig + " PUBLIUS signatures (expected 1)");
+  /* A WIKISOURCE READER'S ANNOTATION, not Dawson's: `<ref group="s">{{User annotation|…}}</ref>` renders as a
+     marker labelled "[s 1]" whose note the notes pass does not take, so it stood as an empty marker (No. XIX, on
+     "the Suabian"). The marker goes; the wiki's own annotation is no part of the printed text. */
+  h = h.replace(/<sup[^>]*class="reference"[^>]*>\s*<a[^>]*>(?:(?!<\/sup>)[\s\S])*?>s \d+<(?:(?!<\/sup>)[\s\S])*<\/sup>/g,
+    () => { warn("a reader's annotation [s N] dropped"); return ""; });
   return h;
 }
 
@@ -43344,9 +43469,12 @@ async function fetchEnglish() {
        string still means exactly what it always did, so no shipped book's config is touched. */
     const pageNames = [].concat(BOOK.page(n));
     const warn = (m) => warnings.push(BOOK.chapterWord + " " + n + ": " + m);
-    /* A page cut into several parts is fetched once and kept for the run (see `cut`). */
+    /* A page cut into several parts is fetched once and kept for the run (see `cut`). `parseText` may also be a
+       FUNCTION of the part (Nov 2026, the Federalist): a string renders that wikitext in place of the part's page,
+       null fetches the page as usual — for a wiki page whose transclusion leaves out some of its own scan. */
+    const partText = typeof BOOK.parseText === "function" ? BOOK.parseText(n) : BOOK.parseText;
     let h = (BOOK.cut || BOOK.prep === "cotus") ? (CUT_PAGES[pageNames[0]] = CUT_PAGES[pageNames[0]] || await api(pageNames[0]))
-      : BOOK.parseText ? (CUT_PAGES[pageNames[0]] = CUT_PAGES[pageNames[0]] || await apiText(BOOK.parseText, pageNames[0]))
+      : partText ? (CUT_PAGES[pageNames[0]] = CUT_PAGES[pageNames[0]] || await apiText(partText, pageNames[0]))
       : await api(pageNames[0]);
     /* ONE RUN OF SCAN PAGES, SEVERAL CHAPTERS (Nov 2026, the Book of the Dead): see `cutAtHeadings`. */
     if (BOOK.cutHeads) h = cutAtHeadings(h, n, BOOK, warn);
@@ -43365,6 +43493,7 @@ async function fetchEnglish() {
     if (BOOK.prep === "kant") h = kantPrep(h, warn);
     if (BOOK.prep === "euclid") h = euclidPrep(h, warn);
     if (BOOK.prep === "paine") h = painePrep(h, warn);
+    if (BOOK.prep === "federalist") h = federalistPrep(h, warn);
     if (BOOK.prep === "cotus") h = cotusPrep(h, n, warn);
     if (BOOK.prep === "rights") h = rightsPrep(h, warn);
     if (BOOK.prep === "ebbinghaus") h = ebbinghausPrep(h, warn);
