@@ -13484,6 +13484,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      and Engels, Douglass — the best is this deep wine, 13.3 from Beowulf, not a book read beside Tocqueville. It
      reads 9.67:1 on the tightest light paper. */
   "Alexis de Tocqueville": "#3C1227",
+  /* Nov 2026, adding the Journals of Lewis and Clark: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 96 inks above
+     (a maroon first taken stood beside Tocqueville's wine, placed the same day): 13.6 from its nearest, 9.56:1 on the
+     tightest light paper. */
+  "Meriwether Lewis and William Clark": "#211B4B",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -18480,6 +18485,41 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          ETHIOPIAN temple is Kushite, not modern Ethiopia's; and KHEPER is the first part of the king's name
          Kheper-ka-ra, not the god. */
       glossOff: ["Johannes_Gutenberg", "Senenmut", "State_of_Palestine", "Ethiopia", "Khepri"],
+    },
+    {
+      id: "lewis-clark-journals",
+      title: "The Journals of Lewis and Clark",
+      subtitle: "1804–1806",
+      author: "Meriwether Lewis and William Clark",
+      written: "1804–1806",
+      year: 1804,
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the last entry is of 26 September 1806
+      glossUntil: 1806,
+      /* NO `translator`: written in English. */
+      edition: "The Journals of Lewis and Clark, 1804–1806, Project Gutenberg ebook 8419 (transcribed by Bob Webster, 2003; revised 2012)",
+      /* The transcription names no printed edition and is not Thwaites's (it has Clark's field notes, first
+         published 1964); Gutenberg cleared it as public domain in the US. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Meriwether Lewis and William Clark wrote these journals on the expedition of 1804 to " +
+        "1806; Lewis died in 1809 and Clark in 1838, and the few entries by Sergeant John Ordway and Private " +
+        "Joseph Whitehouse are as old. The text is Project Gutenberg's transcription (ebook 8419, 2003, revised " +
+        "2012), which Project Gutenberg has cleared as public domain in the United States. It names no printed " +
+        "edition: it includes Clark's field notes, first published in 1964, and leaves out the notes of the " +
+        "modern editors from whose text it was made.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/8419",
+      /* NO `origLang`. One tab per month, the entries under the transcriber's head of writer and date; July and
+         August 1806, when the party was divided, are two tabs, Lewis's journal and then Clark's. */
+      chapterWord: "Month",
+      count: 30,
+      total: 30,
+      parts: [
+        { n: 1, label: "1804", note: "May–December" },
+        { n: 2, label: "1805", note: "January–December" },
+        { n: 3, label: "1806", note: "January–September" },
+      ],
     },
     {
       id: "douglass-narrative",

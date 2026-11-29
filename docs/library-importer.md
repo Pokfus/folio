@@ -3346,3 +3346,30 @@ settled, each a quiet failure if missed:
 Re-run after touching: `node .claude/fetch-book.js bradford-plymouth-plantation` (cached), check "37 divisions, 158 notes
 (157 markers; 1 …)", "54 marginal figure(s)", "542 printed page mark(s) and 246 manuscript page number(s)", no warnings and
 `fix applied 1x`.
+
+## The `lewisclark` layout — a plain-text Gutenberg file of dated journal entries (Nov 2026, the Journals of Lewis and Clark)
+
+`layout: "lewisclark"` → `extractLewisClark` (with `LC_HEAD`). Gutenberg ebook 8419 (the 2012 file, `8419-8.txt`, Latin-1 —
+`charset`; the 2005 `lcjnl10.txt` on the Internet Archive drops the `--` dashes and several stops) is ~1,620 entries, each
+under the transcriber's bracketed head "[Clark, May 14, 1804]", with no chapters, contents or notes. **Provenance**: the file
+names no printed edition and is not Thwaites's (its first entry is Clark's field note, which Thwaites's vol. 1 lacks — the
+field notes were found in 1953); Gutenberg cleared it as public domain in the US, and the rights line says exactly that.
+What it settled, each a quiet failure if missed:
+- **Every bracketed line must be a head of `LC_HEAD`'s shape**; any other is warned about (a missed head runs two entries
+  into one under the first one's date).
+- **The tabs are months, cut at the heads listed in `lcCuts`** (found in order); `lcSpans` names each tab's months and an
+  entry outside them is warned about. July–August 1806 is TWO tabs: the file gives Lewis's journal from 3 July to 12 August
+  and then Clark's for the same weeks, so the dates run backwards once.
+- **A line under 50 characters followed by another in its block is a hard break** (`<br>`: the date line over an entry,
+  the lines of an order); an indented block is a list or table, a line to a line (its unindented lines are wraps).
+- **A whole number run into a fraction** ("41/2", "13/4") gets a no-break space ("4 1/2"), right whether the page meant 4½
+  or a bearing before a fraction ("N. 551/4 of a mile"); halves, thirds, quarters and eighths only (365 of them).
+- **`keepParas: true`** skips the shared `joinBrokenParas`: every break is a blank line of the source, and journals that
+  seldom close a sentence open most paragraphs on a lowercase word (the first run "joined 43 false breaks" that were real).
+- **The FIRST of Gutenberg's end lines** ("End of the Project Gutenberg EBook" stands above "*** END"); matching only the
+  second shipped the licence inside September 1806.
+- The writers' spelling, doubled words ("on on") and blanks (`____`, or `_° _' _"` for an unfilled latitude) are the
+  journals', not slips: `book-spell`'s 4,000 words are left. One emendation (an underscore keyed for a space).
+
+Re-run after touching: `node .claude/fetch-book.js lewis-clark-journals` (cached), check "30 tabs, 1620 entries (Clark
+1183, Lewis 431, …)", "42 list or table block(s)", "365 run-together fraction(s)" and no warnings, then `node .claude/book-audit.js`.

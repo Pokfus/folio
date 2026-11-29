@@ -374,6 +374,12 @@ book added later will meet the same traps.
   (Westcar_Papyrus, The_Eloquent_Peasant, Tale_of_the_Shipwrecked_Sailor, Story_of_Sinuhe) to it. Excerpt: the
   serpent's coming, the Shipwrecked Sailor. Not included: the introduction (it introduces both series), the index,
   Tristram Ellis's illustrations.
+  `lewis-clark-journals` (~3.5 MB, **30 tabs**, a month each — `chapterWord: "Month"`, `parts` = 1804 / 1805 / 1806;
+  July–August 1806 is two tabs, Lewis's journal and then Clark's, as the file gives them; ~1,620 entries under the
+  transcriber's "[Clark, May 14, 1804]" heads, set as a `bk-head`; no notes, no original). Project Gutenberg ebook 8419,
+  the 2012 file, which names no printed edition and is not Thwaites's (it has Clark's field notes, found 1953); cleared by
+  Gutenberg as public domain in the US, which is all the rights line claims. `layout: "lewisclark"` (docs/library-importer.md,
+  last section). The writers' spelling is the text: `book-spell`'s 4,000 words are theirs; one emendation.
   `douglass-narrative` (~224 KB, **14 sections** — Garrison's Preface, Phillips's Letter, chapters I–XI and the
   Appendix, so a tab runs two ahead of the chapter; `chapterWord: "Section"` — **4 notes**, Douglass's own; no original).
   The first edition, the Anti-Slavery Office, Boston, 1845, validated on Wikisource (Index `Progress=T`, every page

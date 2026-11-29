@@ -120,7 +120,7 @@ else {
   r = run("check-twins.js");
   { const mine = section(r.out, [/^\S.*\(\d+ chapters\)\s*$/]); step(11, "check-twins", "evidence", mine, mine ? "chapters sharing text" : "nothing (" + Math.round(r.ms / 1000) + " s)"); }
   r = run("book-gloss-sweep.js", [id], { timeout: 1800000 });
-  { const skipped = /not on NODE_PATH/.test(r.out); const wrong = /WRONG/.test(r.out);
+  { const skipped = /not on NODE_PATH/.test(r.out); const wrong = /^\s*WRONG —/m.test(r.out);   // the sweep's own heading; "LIKELY WRONG —" is a list to read, not a gate
     step(12, "book-gloss-sweep", "evidence", tail(r.out, 120), skipped ? "skipped (no Playwright on NODE_PATH)" : wrong ? "LINKS THE DATE RULE CALLS WRONG — the rule in app.js should have removed them" : "read the list"); if (wrong) failed++; }
 }
 r = run("book-gloss-candidates.js", ["--book=" + id, "--top=40"]);

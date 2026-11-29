@@ -1936,6 +1936,9 @@
   {"ch":1085,"in":"text","from":"took all uncleaness,","to":"took all uncleanness,","kind":"typo","why":"1 Maccabees 14:7: keying slip, as at 1 Esdras 1:42"},
   {"ch":1101,"in":"text","from":"of them aforersaid.","to":"of them aforesaid.","kind":"typo","why":"2 Maccabees 14:8: keying slip, non-word"}
  ],
+ "lewis-clark-journals": [
+  {"ch":19,"in":"text","from":"W. Brattin,_J. Colter","to":"W. Brattin, J. Colter","kind":"typo","why":"an underscore keyed for the space after a comma, in a list of the party's names"}
+ ],
  "livy-history-of-rome": [
   {"ch":1,"in":"text","from":"name, being de scended, if","to":"name, being descended, if","kind":"split word","why":"a letter dropped out and left a gap; 'descended' is the only word that fits"},
   {"ch":1,"in":"text","from":"Why do you stuffer yourself","to":"Why do you suffer yourself","kind":"typo","why":"'stuffer' is no word here; 'suffer yourself to be looked up to'"},
