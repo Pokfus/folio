@@ -1562,6 +1562,13 @@ function apoTei(xml, k, type) {
   return x.slice(0, body) + b;
 }
 
+/* THE FEDERALIST'S TWO NUMBERINGS (Nov 2026) — see the `federalist-papers` entry. Dawson's numbers in his order
+   (the newspapers'), and beside each the modern (M'Lean's) number, checked against the opening words of Project
+   Gutenberg's modern-numbered ebook 1404. His XXXI is modern 32 and 33 in one; he has no LXXVII. */
+const FEDERALIST_DAWSON = [...Array.from({ length: 76 }, (_, i) => i + 1), 78, 79, 80, 81, 82, 83, 84, 85];
+const FEDERALIST_MODERN = FEDERALIST_DAWSON.map((d) =>
+  d <= 28 || d >= 78 ? String(d) : d === 29 ? "30" : d === 30 ? "31" : d === 31 ? "32–33" : d === 35 ? "29" : String(d + (d <= 34 ? 2 : 1)));
+
 const BOOKS = {
   "seneca-letters": {
     title: "Letters from a Stoic",
@@ -20914,6 +20921,102 @@ const BOOKS = {
     chapters: [1],
   },
 
+  "federalist-papers": {
+    title: "The Federalist Papers",
+    // the title page's own words (djvu p. 3), after the name every reader knows the essays by
+    subtitle: "A Collection of Essays, Written in Favor of the New Constitution",
+    author: "Alexander Hamilton, James Madison and John Jay",
+    /* NO `translator`: written in English, so the run header names the printing. */
+    edition:
+      "The Fœderalist, reprinted from the original text, with an historical introduction and notes by Henry B. " +
+      "Dawson, vol. I, Charles Scribner, New York, 1863",
+    written: "1787–1788",
+    year: 1787,
+
+    /* ---------- THE LICENCE, AND WHY THIS PRINTING ----------
+       The essays were printed in New York newspapers from October 1787 and collected by J. and A. M'Lean in 1788;
+       Hamilton died in 1804, Madison in 1836, Jay in 1829. Dawson's edition is of 1863 and he died in 1889. Public
+       domain everywhere.
+       English Wikisource has four editions (`The Federalist`, Nov 2026 survey): Gideon's of 1818 (its index is
+       "proofread", but 73 of the scan pages that carry the essays are raw OCR, and Nos. 84 and 85 have no page), an
+       1857 printing with no transcription, Ford's of 1898 (to be proofread), and HENRY B. DAWSON'S OF 1863, whose
+       index (`Federalist, Dawson edition, 1863.djvu`) is VALIDATED — 756 pages at level 4, February 2009. Dawson
+       reprinted the essays from the newspapers in which they first appeared (and the last eight from M'Lean's
+       book), with their own spelling (Fœderal, favor), so it is also the text closest to 1787–88. Project Gutenberg's
+       ebook 1404 names no printing at all. So Dawson.
+       ---------- WHAT IS TAKEN, AND IN WHAT ORDER ----------
+       The 84 essays, one wiki page each (`The Federalist (Dawson)/<No.>`), in DAWSON'S order and under his numbers,
+       which are the newspapers' order: they differ from the modern numbering (M'Lean's) from his No. XXIX, where
+       modern No. 29 (on the militia) stands later as his No. XXXV; his No. XXXI is the one essay modern editions
+       divide into Nos. 32 and 33; and his numbers run to LXXVI (modern No. 77) and then follow M'Lean's for the
+       last eight, LXXVIII to LXXXV, so he has no No. LXXVII. Each title is his printed number, with the modern
+       number beside it where the two differ — checked essay by essay against the opening words of Gutenberg's
+       modern-numbered text (Nov 2026). Dawson's historical introduction, his table of attributions and his
+       portraits are not parts: the front matter tells the story. The subpages transclude each essay's SECTION, so
+       the newspaper's date line and the printed head ("THE FŒDERALIST. No. L.") above it are not in the page. */
+    rights:
+      "Public domain. The Federalist was published in New York newspapers in 1787 and 1788 and its three authors " +
+      "died long ago; Henry B. Dawson's edition of it was printed in New York in 1863, and he died in 1889, so it " +
+      "is out of copyright everywhere. The text is the validated Wikisource transcription of Dawson's edition.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/The_Federalist_(Dawson)",
+    /* THE FRONT MATTER — chapter 0. Each fact is one of the record: the first essay's date and paper, the pen
+       name, the three authors and their shares as usually counted, the twelve disputed essays, M'Lean's two
+       volumes, New York's ratification. Where the record is disputed — who wrote the twelve — it says so. */
+    about: [
+      "<b>The Federalist Papers</b> are eighty-five essays written to persuade the people of New York to ratify " +
+        "the Constitution of the United States, which the Convention at Philadelphia had signed on 17 September " +
+        "1787 and sent to the states. The first appeared in a New York newspaper, the <i>Independent Journal</i>, " +
+        "on 27 October 1787, and the rest followed, several a week, in the city's papers into the spring of 1788. " +
+        "Each was addressed <i>To the People of the State of New York</i> and signed with the same pen name, " +
+        "<i>Publius</i>.",
+      "Behind the name were three men. <b>Alexander Hamilton</b>, a New York lawyer and delegate to the " +
+        "Convention, planned the series and wrote most of it. <b>James Madison</b> of Virginia, who had done more " +
+        "than anyone to shape the Constitution at Philadelphia, wrote some thirty essays, among them most of " +
+        "those on how the new government's powers were divided. <b>John Jay</b>, the Confederation's Secretary " +
+        "for Foreign Affairs, wrote five before illness stopped him. Who wrote twelve of the essays was disputed " +
+        "between Hamilton's and Madison's friends for a century and a half; most scholars now give them to Madison.",
+      "The essays argue that the Union under the Articles of Confederation was too weak to defend the country, " +
+        "pay its debts or keep peace among the states, and then go through the proposed Constitution part by " +
+        "part, answering its critics. Some have been read ever since as political philosophy. In No. 10 Madison " +
+        "argues that a large republic can control <i>the violence of faction</i> better than a small one; in " +
+        "his No. 51, as it is usually numbered, that <i>ambition must be made to counteract ambition</i>, " +
+        "since <i>if men were angels, no government would be necessary</i>; in No. 78 Hamilton calls the " +
+        "judiciary the <i>least dangerous</i> branch of the three.",
+      "In 1788 the essays were collected in two volumes by the New York printers J. and A. M'Lean, the second " +
+        "of which added the last eight before they had appeared in any newspaper. New York ratified the " +
+        "Constitution on 26 July 1788, by a narrow vote, after nine other states had already done so. The " +
+        "essays' numbers in most modern editions are M'Lean's.",
+      "The text here is the edition of the historian Henry B. Dawson, printed in New York in 1863, who went back " +
+        "to the newspapers and reprinted each essay as it first appeared, with its own spelling — " +
+        "<i>Fœderal</i>, <i>favor</i>, <i>æra</i>. So the essays stand in the order and under the numbers the " +
+        "newspapers gave them, which differ from the modern ones in places: the essay on the militia, No. 29 in " +
+        "modern editions, is Dawson's No. XXXV; his No. XXXI is printed whole where later editions divide it into " +
+        "Nos. 32 and 33; and after his No. LXXVI he takes the last eight from M'Lean's book, under its numbers " +
+        "LXXVIII to LXXXV. Where Dawson's number and the modern one differ, the title of each essay gives both. " +
+        "His notes, which record how the later editions changed the words, are kept. The text comes from " +
+        "Wikisource, where it has been proofread twice against the scan.",
+    ],
+    chapterWord: "Part",
+    chapters: Array.from({ length: 84 }, (_, i) => i + 1),
+    // Dawson's numbers, in his order: I–LXXVI, then M'Lean's LXXVIII–LXXXV (he has no LXXVII)
+    page: (n) => "The Federalist (Dawson)/" + FEDERALIST_DAWSON[n - 1],
+    titleOf: (n) => {
+      const d = FEDERALIST_DAWSON[n - 1], m = FEDERALIST_MODERN[n - 1];
+      return "No. " + romanNumeral(d) + (m === String(d) ? "" : " (No. " + m.replace("–", " and ") + " in modern editions)");
+    },
+    // the navbox at the foot of every page and the PUBLIUS signature — see federalistPrep
+    prep: "federalist",
+    /* DAWSON'S No. XXXIV, AS PRINTED. Its wiki page stops at section `XXXIV` on djvu p. 374 and leaves out the
+       section `XXXIVa` after it — the essay's last paragraph and its signature — which the wiki's editors moved to
+       suit the modern numbering (the page's own comment says so). Dawson prints it here, at the foot of the essay,
+       so for this part the scan pages are transcluded whole to the end of p. 374, with the page's own footer. */
+    parseText: (n) => FEDERALIST_DAWSON[n - 1] !== 34 ? null :
+      '<pages index="Federalist, Dawson edition, 1863.djvu" from=366 fromsection=XXXIV to=374 />\n{{smallrefs}}\n' +
+      "{{Federalist Papers|title=The Fœderalist}}",
+    dropBlankParas: true,
+  },
+
   "treaty-of-versailles": {
     title: "The Treaty of Versailles",
     subtitle: "Treaty of Peace between the Allied and Associated Powers and Germany",
@@ -23888,6 +23991,95 @@ const BOOKS = {
     minChars: 1500,
   },
 
+  "franklin-autobiography": {
+    title: "The Autobiography of Benjamin Franklin",
+    author: "Benjamin Franklin",
+    /* NO `translator`: written in English. */
+    edition: "Autobiography of Benjamin Franklin, ed. Frank Woodworth Pine, Henry Holt and Company, New York, 1916",
+    /* Franklin wrote it in four sittings: Twyford, 1771; Passy, 1784; Philadelphia, 1788; and the last pages
+       before his death in April 1790. `year` is the earliest year `written` states. */
+    written: "1771–1790",
+    year: 1771,
+    /* ---------- THE LICENCE ----------
+       Franklin died in 1790, so his text is out of copyright everywhere. Pine's edition, with its notes, was
+       published in New York in 1916 (the title page: "New York / Henry Holt and Company / 1916"), before 1931, so
+       it is public domain in the United States; the rights box claims no more for the notes than that. THE
+       SOURCE IS PROJECT GUTENBERG (ebook 20203, a Distributed Proofreaders transcription of the 1916 printing):
+       Wikisource's copy carries {{no source}} and is cut into sixty arbitrary "Sections" (looked at, Nov 2026).
+       gutenberg.org was down for maintenance when it was imported (Nov 2026), so `urls` names its pglaf mirror,
+       the same file. */
+    rights:
+      "Public domain. Benjamin Franklin wrote the Autobiography between 1771 and 1790 and died in 1790, so his " +
+      "text is out of copyright everywhere; Frank Woodworth Pine's notes are public domain in the United States, " +
+      "where Henry Holt published this edition in 1916. The text is Project Gutenberg's transcription of it.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/20203",
+    urls: ["https://gutenberg.pglaf.org/2/0/2/0/20203/20203-h/20203-h.htm"],
+    layout: "pgchapters",
+    /* the file's own heads, notes, pictures and tables are reshaped into James's form first — see `franklinPrep` */
+    prep: "franklin",
+    chapterHead: /<h5 id="CHAPTER_([IVX]+)">/,
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the history of the manuscript and of the edition is Pine's own Introduction
+       ("The Story of the Autobiography"), which is not reproduced. */
+    about: [
+      "<b>The Autobiography of Benjamin Franklin</b> opens as a letter to his son — <i>Dear Son: I have ever had " +
+        "pleasure in obtaining any little anecdotes of my ancestors</i> — written in 1771 at Twyford, the country " +
+        "seat of the Bishop of St. Asaph. Franklin says he would gladly live his life again, <i>only asking the " +
+        "advantages authors have in a second edition to correct some faults of the first</i>, and tells it from " +
+        "his boyhood in Boston and his apprenticeship to his brother James, a printer, through his flight to " +
+        "Philadelphia, where he landed at the Market-street wharf with a Dutch dollar in his pocket and walked " +
+        "through the town eating one of <i>three great puffy rolls</i>, to work as a journeyman printer in " +
+        "London, his own printing house and newspaper, and the club of tradesmen he called the Junto.",
+      "The Revolution interrupted it. He took it up again at Passy, near Paris, in 1784, and at home in " +
+        "Philadelphia from August 1788. The second part holds its best-known pages, <i>the bold and arduous " +
+        "project of arriving at moral perfection</i>: thirteen virtues, each with a precept, from Temperance to " +
+        "Humility (<i>Imitate Jesus and Socrates</i>), and a little book ruled with red ink in which he marked " +
+        "his faults day by day, to find himself <i>so much fuller of faults than I had imagined</i>. The rest is " +
+        "public life: the subscription library, <i>the mother of all the North American subscription " +
+        "libraries</i>; Poor Richard's Almanac; the Union Fire Company; the defence of Pennsylvania; the plan " +
+        "of union drawn up at Albany; the waggons he found for General Braddock in 1755; the electrical " +
+        "experiments for which the Royal Society gave him the gold medal of Sir Godfrey Copley; and his voyage " +
+        "to London in 1757 as the Assembly's agent, where the manuscript stops, unfinished.",
+      "The text is Frank Woodworth Pine's edition (Henry Holt, New York, 1916), which reprints John Bigelow's: " +
+        "Bigelow bought Franklin's manuscript in 1867 and published it the next year, correcting the " +
+        "changes Franklin's grandson had made in the version readers had known until then. The nineteen " +
+        "chapters and their titles are Pine's — Franklin's manuscript runs on without them — and so are the " +
+        "notes, a few of which he took from Bigelow. Pine leaves out the two letters, from Abel James and " +
+        "Benjamin Vaughan, which Franklin copied in between the first and second parts (his note in chapter " +
+        "VIII says so). Also left out: Pine's Introduction, the illustrations by E. Boyd Smith and the " +
+        "facsimiles, and the appendix (the kite letter, The Way to Wealth, The Whistle and a letter to Samuel " +
+        "Mather) and bibliography.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 19 }, (_, i) => i + 1),
+    /* Pine's chapter titles, transcribed (his contents and his heads agree); the numerals are his. Franklin's
+       own manuscript has no chapters — Pine divided it. */
+    titleOf: (n) => [null,
+      "I. Ancestry and Early Youth in Boston",
+      "II. Beginning Life as a Printer",
+      "III. Arrival in Philadelphia",
+      "IV. First Visit to Boston",
+      "V. Early Friends in Philadelphia",
+      "VI. First Visit to London",
+      "VII. Beginning Business in Philadelphia",
+      "VIII. Business Success and First Public Service",
+      "IX. Plan for Attaining Moral Perfection",
+      "X. Poor Richard's Almanac and Other Activities",
+      "XI. Interest in Public Affairs",
+      "XII. Defense of the Province",
+      "XIII. Public Services and Duties",
+      "XIV. Albany Plan of Union",
+      "XV. Quarrels with the Proprietary Governors",
+      "XVI. Braddock's Expedition",
+      "XVII. Franklin's Defense of the Frontier",
+      "XVIII. Scientific Experiments",
+      "XIX. Agent of Pennsylvania in London",
+    ][n],
+    minChars: 3000,
+  },
+
   "darwin-expression-of-emotions": {
     title: "The Expression of the Emotions in Man and Animals",
     author: "Charles Darwin",
@@ -24243,6 +24435,139 @@ const BOOKS = {
       /* The Appendix's parody: its title and its verses in one quotation, as printed. */
       [/"A PARODY\.<\/p>\n<\/blockquote>\n<blockquote>\n/g, '"A PARODY.</p>\n', "Appendix: the parody's title joined to its verses"],
     ],
+  },
+  "lewis-clark-journals": {
+    title: "The Journals of Lewis and Clark",
+    subtitle: "1804–1806",
+    author: "Meriwether Lewis and William Clark",
+    /* NO `translator`: written in English. */
+    edition: "The Journals of Lewis and Clark, 1804–1806, Project Gutenberg ebook 8419 (transcribed by Bob Webster, 2003; revised 2012)",
+    written: "1804–1806",
+    year: 1804,
+    /* ---------- THE LICENCE, AND WHAT THE TRANSCRIPTION IS ----------
+       The journals were written on the expedition, 1804–1806. Lewis died in 1809 and Clark in 1838; the two
+       other writers given a few entries, Sergeant John Ordway and Private Joseph Whitehouse, were dead long
+       before 1900. The words are public domain everywhere.
+       THE TRANSCRIPTION IS PROJECT GUTENBERG'S #8419 (Bob Webster; first posted 2003, revised 2005 and 2012 —
+       the 2012 file, read here, restores the double-hyphen dashes and several stops the 2005 one dropped), and
+       IT NAMES NO PRINTED EDITION. Its own note says the notes and "most of the corrections of past editors"
+       were taken out, most courses and distances and celestial observations omitted, and a few OCR errors
+       left. It is NOT Reuben Gold Thwaites's Original Journals (1904–05), the one complete printed edition
+       that is out of copyright: its first entry is Clark's field note of 14 May 1804 ("Set out from Camp
+       River a Dubois … Colewater"), which the OCR of Thwaites's first volume (archive.org
+       `originaljournals01lewiuoft`) does not contain — Clark's field notes were found only in 1953 and
+       first published in 1964. So it was made from a later edition with that editor's apparatus removed.
+       Project Gutenberg cleared the file as public domain in the United States (a faithful transcription of
+       a public-domain manuscript adds no copyright there); the rights line says that and no more.
+       NOT TAKEN: the transcriber's note (its substance is in the About page) and Gutenberg's header and
+       licence. NO `fixes`: no printing was read against it; a slip is a `book-emend.json` row. */
+    rights:
+      "Public domain. Meriwether Lewis and William Clark wrote these journals on the expedition of 1804 to " +
+      "1806; Lewis died in 1809 and Clark in 1838, and the few entries by Sergeant John Ordway and Private " +
+      "Joseph Whitehouse are as old. The text is Project Gutenberg's transcription (ebook 8419, 2003, revised " +
+      "2012), which Project Gutenberg has cleared as public domain in the United States. It names no printed " +
+      "edition: it includes Clark's field notes, first published in 1964, and leaves out the notes of the " +
+      "modern editors from whose text it was made.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/8419",
+    /* Gutenberg's own mirror; www.gutenberg.org was down for maintenance when this was added (Nov 2026),
+       and the file was read from the pglaf mirror network (mirror.csclub.uwaterloo.ca, the same path). */
+    url: "https://gutenberg.pglaf.org/8/4/1/8419/8419-8.txt",
+    charset: "latin1",
+
+    /* THE FRONT MATTER. Every fact in it about the journey was read off this text (the dates of setting out,
+       of Floyd's death and its marker, of Fort Mandan's naming, of "in View of the Ocian", Fort Clatsop, the
+       split, Cruzatte's shot and Lewis's last entry, the arrival at St. Louis); the counts are the
+       extractor's; the rest is the part every account of the expedition agrees on. */
+    about: [
+      "<b>The Journals of Lewis and Clark</b> are the day-by-day record of the Corps of Discovery, the " +
+        "party the United States sent up the Missouri River, over the Rocky Mountains and down the Columbia " +
+        "to the Pacific Ocean, and back, between May 1804 and September 1806. President Thomas Jefferson " +
+        "chose his secretary, Captain Meriwether Lewis, to lead it, and Lewis asked William Clark, an " +
+        "old army friend, to share the command. Jefferson wanted a water route across the continent for " +
+        "trade, and an account of the country the United States had just bought from France in the " +
+        "Louisiana Purchase of 1803: its rivers, soils, plants and animals, and the nations who lived there.",
+      "The party set out from its winter camp on the River Dubois, opposite the mouth of the Missouri, on " +
+        "14 May 1804. On 20 August Sergeant Charles Floyd died, of what was probably appendicitis; he was the " +
+        "only member to die on the journey. The first winter was spent at Fort Mandan, beside the Mandan and " +
+        "Hidatsa villages in what is now North Dakota, where the captains hired the interpreter Toussaint " +
+        "Charbonneau and his Shoshone wife, Sacagawea, who gave birth to a son there in February 1805. In " +
+        "1805 the party climbed the Missouri to its head, crossed the mountains with horses bought from " +
+        "Sacagawea's people, and went down the Clearwater, the Snake and the Columbia by canoe; on 7 " +
+        "November Clark wrote <i>Great joy in camp we are in View of the Ocian</i>. They wintered at Fort " +
+        "Clatsop, near the mouth of the Columbia.",
+      "On the way home the captains divided the party in July 1806, Lewis to explore the Marias River and " +
+        "Clark the Yellowstone. On 11 August one of Lewis's men, Pierre Cruzatte, shot him through the " +
+        "thigh, mistaking him for an elk in the willows; the next day, the day the parties met again, " +
+        "Lewis wrote his last entry, ending that writing was <i>extreemly painfull</i> to him. Clark kept " +
+        "the journal from then on. The party reached St. Louis on 23 September 1806, where, Clark wrote, " +
+        "they were <i>met by all the village</i>. The last entry is three days later: <i>a fine morning we " +
+        "commenced wrighting &amp;c.</i>",
+      "The journals are not one book but many notebooks. Clark wrote far more than Lewis, who has long " +
+        "silences, and the two often wrote the same day twice — Clark especially, who kept rough field notes " +
+        "and copied them out fair, sometimes word for word from Lewis. All of it is given here, entry by " +
+        "entry: about 1,180 entries by Clark and 430 by Lewis, and a few by Sergeant John Ordway and Private " +
+        "Joseph Whitehouse, each under the transcriber's heading of writer and date. Each tab is a month. In " +
+        "July and August 1806, when the party was divided, Lewis's journal comes first and then Clark's for " +
+        "the same weeks, in two tabs.",
+      "The spelling is the writers' own — <i>Ocian</i>, <i>Musquetors</i>, <i>Sioux</i> as <i>Soux</i>, " +
+        "names of people and nations as each captain heard them — and the punctuation and capitals are as " +
+        "they wrote them; nothing has been corrected. A blank (<i>____</i>) is a word or a figure the " +
+        "writer left out to fill in later. The language about the American Indian nations is that of the " +
+        "time. Fractions run into a whole number in this transcription (it prints 4½ as <i>41/2</i>), so a " +
+        "space has been put between the two.",
+      "The text is Project Gutenberg's transcription, made in 2003 and revised in 2012. It names no printed " +
+        "edition, and its transcriber says that most of the courses and distances and the celestial " +
+        "observations were left out, with the notes and most of the corrections of past editors, and that " +
+        "a few errors of the scanning remain. It includes Clark's field notes, which were found in 1953 and " +
+        "first published in 1964, so it is fuller than the first complete edition, Reuben Gold Thwaites's " +
+        "<i>Original Journals</i> of 1904–1905. The journals were first told to the public in a narrative, " +
+        "not in the captains' words: the <i>History of the Expedition</i> edited by Nicholas Biddle in 1814.",
+    ],
+    layout: "lewisclark",
+    chapterWord: "Month",
+    chapters: Array.from({ length: 30 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "1804", from: 1, to: 8 },
+      { n: 2, label: "1805", from: 9, to: 20 },
+      { n: 3, label: "1806", from: 21, to: 30 },
+    ],
+    // the head of the entry that opens each tab; checked found, once, in order
+    lcCuts: [
+      "[Clark, May 14, 1804]", "[Clark, June 1, 1804]", "[Clark, July 1, 1804]", "[Clark, August 1, 1804]",
+      "[Clark, September 1, 1804]", "[Clark, October 1, 1804]", "[Clark, November 1, 1804]",
+      "[Clark, December 1, 1804]", "[Clark, January 1, 1805]", "[Clark, February 1, 1805]",
+      "[Clark, March 1, 1805]", "[Clark, April 1, 1805]", "[Lewis, May 1, 1805]", "[Lewis, June 1, 1805]",
+      "[Lewis, July 1, 1805]", "[Lewis, August 1, 1805]", "[Clark, September 1, 1805]",
+      "[Clark, October 1, 1805]", "[Clark, November 1, 1805]", "[Lewis, December 1, 1805]",
+      "[Lewis, January 1, 1806]", "[Lewis, February 1, 1806]", "[Lewis, March 1, 1806]",
+      "[Lewis, April 1, 1806]", "[Lewis, May 1, 1806]", "[Lewis, June 1, 1806]", "[Lewis, July 1, 1806]",
+      "[Clark, July 3, 1806]", "[Clark, August 13, 1806]", "[Clark, September 1, 1806]",
+    ],
+    // each tab's [year, first month, last month] (0 = January); an entry outside them is warned about
+    lcSpans: [
+      [1804, 4, 4], [1804, 5, 5], [1804, 6, 6], [1804, 7, 7], [1804, 8, 8], [1804, 9, 9], [1804, 10, 10],
+      [1804, 11, 11], [1805, 0, 0], [1805, 1, 1], [1805, 2, 2], [1805, 3, 3], [1805, 4, 4], [1805, 5, 5],
+      [1805, 6, 6], [1805, 7, 7], [1805, 8, 8], [1805, 9, 9], [1805, 10, 10], [1805, 11, 11], [1806, 0, 0],
+      [1806, 1, 1], [1806, 2, 2], [1806, 3, 3], [1806, 4, 4], [1806, 5, 5], [1806, 6, 7], [1806, 6, 7],
+      [1806, 7, 7], [1806, 8, 8],
+    ],
+    /* The journals have no chapters; a tab is named by its dates, which are the entries' own. */
+    titleOf: (n) => {
+      const M = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+        "October", "November", "December"];
+      if (n === 27) return "July–August 1806: Lewis";
+      if (n === 28) return "July–August 1806: Clark";
+      const s = [null, [4, 1804], [5, 1804], [6, 1804], [7, 1804], [8, 1804], [9, 1804], [10, 1804], [11, 1804],
+        [0, 1805], [1, 1805], [2, 1805], [3, 1805], [4, 1805], [5, 1805], [6, 1805], [7, 1805], [8, 1805],
+        [9, 1805], [10, 1805], [11, 1805], [0, 1806], [1, 1806], [2, 1806], [3, 1806], [4, 1806], [5, 1806],
+        null, null, [7, 1806], [8, 1806]][n];
+      return M[s[0]] + " " + s[1];
+    },
+    // September 1806, the shortest tab, is about 30,000 characters
+    minChars: 10000,
+    // every paragraph break is the source's own; see `keepParas` in writeEnglish
+    keepParas: true,
   },
   "paine-common-sense": {
     title: "Common Sense",
@@ -24723,6 +25048,108 @@ const BOOKS = {
     // the base page cut in two, the cover and advertisements dropped, the centred heads — see manifestoPrep
     prep: "manifesto",
   },
+  "bradford-plymouth-plantation": {
+    title: "Of Plymouth Plantation",
+    // the manuscript's own head is "Of Plimoth Plantation"; the shelf uses the spelling every reader looks for
+    subtitle: "Bradford's History of the Plymouth Colony",
+    author: "William Bradford",
+    /* NO `translator`: written in English. */
+    edition: "Bradford's History \"Of Plimoth Plantation\", from the original manuscript, Wright & Potter Printing Co., State Printers, Boston, 1898",
+    written: "1630–1651",
+    year: 1630,
+    /* ---------- THE LICENCE, AND WHY THIS PRINTING ----------
+       Bradford wrote the history between 1630 and 1651 and died in 1657; this printing is the Commonwealth of
+       Massachusetts' of 1898, made "from the original manuscript" after its return from the Bishop of London's
+       library in 1897 (its own front matter). Public domain everywhere. English Wikisource has NO transcription
+       (searched, Nov 2026: its author page names only a scan of a schools edition), so the text is Project
+       Gutenberg's proofread transcription of the 1898 printing, ebook 24950 (Juliet Sutherland, Leonard Johnson
+       and the Online Distributed Proofreading Team). gutenberg.org was down for maintenance when it was added,
+       so `url` names the same file on PGLAF's own mirror. The file opens with ninety pages of the 1897
+       proceedings, which are not Bradford's and are not carried — see `extractBradford`. Its transcriber
+       notes that the spelling is the manuscript's and left unchanged; so it is here. */
+    rights:
+      "Public domain worldwide. William Bradford wrote this history between 1630 and 1651 and died in 1657, and " +
+      "this printing of it was made by the Commonwealth of Massachusetts in 1898. The text is Project " +
+      "Gutenberg's proofread transcription of the 1898 printing.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/24950",
+    url: "https://gutenberg.pglaf.org/2/4/9/5/24950/24950-h/24950-h.htm",
+    charset: "iso-8859-1",
+    layout: "bradford",
+    /* the anchors of Book I's ten chapter heads, and the years of Book II's heads, in order (checked) */
+    bookOne: ["Chapter_a", "Chap_b", "The_3_Chap", "The_4_Chap", "The_5_Chap", "The_6_Chap", "The_7_Chap",
+      "The_8_Chap", "The_9_Chap", "The_10_Chap"],
+    years: [1620, 1621, 1622, 1623, 1624, 1625, 1626, 1627, 1628, 1629, 1630, 1631, 1632, 1633, 1634, 1635,
+      1636, 1637, 1638, 1639, 1641, 1642, 1643, 1644, 1645, 1646],
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every fact in it
+       about the book was read off this text (the 11th of November at Cape Cod, the house begun on the 25th of
+       December, half the company dead in two or three months and "scarce 50" left, Samoset and Squanto, the
+       harvest and the wild turkeys, Bradford "chosen Gov[erno]r in his stead", Merry Mount, the empty head of
+       1647 and 1648, the Appendix's list, the note on the commission); the dates of the writing and the
+       manuscript's history are the record's and this printing's own front matter. */
+    about: [
+      "<b>Of Plymouth Plantation</b> is the history of the Plymouth Colony written by its governor, William " +
+        "Bradford. It follows a congregation of English Separatists — Protestants who had broken with the Church " +
+        "of England — from their persecution at home and their flight to Holland in 1608, through twelve years in " +
+        "Leiden, to the voyage of 1620 and the founding of Plymouth in New England, and then year by year to 1646. " +
+        "It is the fullest account of these settlers, known since as the Pilgrims, by one of themselves, and the " +
+        "source of most of what is told about them.",
+      "The book is in two parts. The first, ten chapters written as a continuous story, ends with the ship's " +
+        "arrival at Cape Cod on the 11th of November 1620 and the first house begun at Plymouth on the 25th of " +
+        "December. The second Bradford calls <i>annalls</i>, one section to a year. It opens with the agreement " +
+        "the men signed before they landed, known since as the Mayflower Compact, and the first winter, in which " +
+        "<i>halfe of their company dyed</i>, leaving <i>scarce 50</i>. Then come Samoset and Squanto, the treaty " +
+        "with Massasoit, the first harvest with its <i>wild Turkies</i>, the long quarrels with the London " +
+        "merchants who had paid for the voyage, Thomas Morton's maypole at Merry Mount, the arrival of the " +
+        "Massachusetts Bay colony, the Pequot War of 1637 and the slow scattering of the first settlers into " +
+        "new towns. Bradford copies many letters into the text whole. He writes of himself in the third person: " +
+        "after the first governor, John Carver, died in 1621, <i>William Bradford was chosen Gover in his " +
+        "stead</i>.",
+      "Bradford was born in Yorkshire in 1590, joined the Separatists as a boy and went with them to Holland. " +
+        "He was governor of Plymouth for most of the years from 1621 until his death in 1657. He began the history " +
+        "around 1630 and worked on it until about 1651. Under the heading for 1647 and 1648 he wrote nothing, and " +
+        "the history stops there. The Appendix is his list of the passengers of 1620, household by household, " +
+        "with what had become of each by 1651. He never published the book, and it was printed in full only in " +
+        "1856.",
+      "The manuscript has its own story. It was kept in the tower of the Old South Meeting House in Boston and " +
+        "disappeared when British troops occupied the building during the Revolution. It was found in the " +
+        "nineteenth century in the library of the Bishop of London at Fulham Palace, and in 1897 the bishop's " +
+        "court ordered it returned. On the 26th of May 1897 it was handed to the Governor of Massachusetts before " +
+        "the two houses of the legislature, and it is kept in the State Library of Massachusetts. The edition " +
+        "here was printed by order of the legislature the next year.",
+      "The text is the 1898 printing, in Bradford's own spelling, which is irregular even by the standards of " +
+        "his time: <i>y<sup>e</sup></i> is <i>the</i> (the <i>y</i> standing for an old letter for <i>th</i>), " +
+        "<i>y<sup>t</sup></i> <i>that</i> and <i>w<sup>ch</sup></i> <i>which</i>, and a line over a letter " +
+        "(<i>com̄one</i>) marks a letter left out. Book I is sections 1 to 10, Book II's years are sections 11 to " +
+        "36, and the Appendix, which also holds a royal commission of 1634 that Bradford copied onto the back of " +
+        "his pages, is section 37. In the list of passengers the figures in bold are Bradford's, in the margin: " +
+        "the number of people in each household. The notes are the 1898 edition's — Bradford's own references " +
+        "and later additions, and a few remarks by the editors on the manuscript — and a word in square " +
+        "brackets is one the editors supplied. The page numbers of the manuscript and of the printing are left " +
+        "out. Not included: the report of the proceedings of 1897 that opens the printed volume, its pictures and " +
+        "its index.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 37 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "Book I", from: 1, to: 10 },
+      { n: 2, label: "Book II", from: 11, to: 36 },
+      { n: 3, label: "Appendix", from: 37, to: 37 },
+    ],
+    /* Book I's chapters are headed with a numeral ("The 3. Chap.") and an argument the text keeps as its
+       first paragraph; Book II's sections by their year. Titles are transcribed, never composed. */
+    titleOf: (n) => n <= 10 ? "Chapter " + n : n === 37 ? "Appendix"
+      : n === 11 ? "The remainder of 1620" : n === 30 ? "1639 and 1640"
+      : String([1620, 1621, 1622, 1623, 1624, 1625, 1626, 1627, 1628, 1629, 1630, 1631, 1632, 1633, 1634, 1635,
+        1636, 1637, 1638, 1639, 1641, 1642, 1643, 1644, 1645, 1646][n - 11]),
+    minChars: 1500,
+    /* Read off Project Gutenberg's own page images of the 1898 printing (24950-page-images, p0470.png). */
+    fixes: [
+      ["[Greek: arsenokoitai]", "ἀρσενοκοῖται",
+        "the transcriber's placeholder for a Greek word; page 470 of the 1898 printing sets it in Greek letters"],
+    ],
+  },
   "breasted-ancient-records": {
     title: "Ancient Records of Egypt",
     subtitle: "Historical Documents from the Earliest Times to the Persian Conquest",
@@ -24945,6 +25372,199 @@ const BOOKS = {
       [4, 984, "Reign of Apries"],
       [4, 996, "Reign of Amasis (Ahmose II)"],
     ],
+  },
+
+  "tocqueville-democracy-in-america": {
+    title: "Democracy in America",
+    author: "Alexis de Tocqueville",
+    translator: "Henry Reeve",
+    edition: "Henry Reeve's translation, in a later printing whose added notes are dated 1861, 1874 and 1875 (Project Gutenberg's etexts of 1997, which do not name it)",
+    written: "1835–1840",
+    year: 1835,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Tocqueville published the two volumes in Paris in 1835 and 1840 and died in 1859; Henry Reeve's
+       English appeared in London in the same years and Reeve died in 1895. Public domain everywhere.
+       THE SOURCE IS PROJECT GUTENBERG, ebooks 815 (Volume I) and 816 (Volume II), typed in 1997 by David
+       Reed and later marked up as HTML. NEITHER FILE NAMES THE PRINTING IT WAS TYPED FROM: Volume I's title
+       page copies the first edition's (London, Saunders and Otley, 1835), but its notes include
+       "Trans. Note (1861)", "Translator's Note, 1874" and "1875", and one gives the census of 1890, so the text is a later
+       printing of Reeve's translation — which is all the edition line claims. When gutenberg.org was down
+       for maintenance (Nov 2026) both files were read from the xmission mirror,
+       `mirrors.xmission.com/gutenberg/8/1/815/815-h/815-h.htm` and `…/816/816-h/816-h.htm` — the same
+       files `urls` names. */
+    rights:
+      "Public domain worldwide. Alexis de Tocqueville published Democracy in America in Paris in 1835 and 1840 " +
+      "and died in 1859; Henry Reeve's translation appeared in London in the same years, and Reeve died in " +
+      "1895. The text is Project Gutenberg's transcription of the two volumes, from a later printing of " +
+      "Reeve's translation.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/815",
+    urls: [
+      "https://www.gutenberg.org/files/815/815-h/815-h.htm",
+      "https://www.gutenberg.org/files/816/816-h/816-h.htm",
+    ],
+    layout: "tocqueville",
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every
+       quotation in it was found in this text; the life is the record's. */
+    about: [
+      "<b>Democracy in America</b> is the account a young French magistrate gave of the United States after " +
+        "travelling through it in 1831 and 1832, and it became one of the founding works of political science. " +
+        "Its first sentence names its subject: <i>nothing struck me more forcibly than the general equality of " +
+        "conditions</i>. Alexis de Tocqueville saw that equality advancing in France and across Europe as well — " +
+        "<i>a great democratic revolution is going on amongst us</i> — and went to America to learn what it " +
+        "would bring: <i>I confess that in America I saw more than America; I sought the image of democracy " +
+        "itself</i>. <i>A new science of politics is indispensable to a new world</i>, he writes, and the book " +
+        "sets out to supply one.",
+      "The first volume (1835) describes how American democracy works. After the land and the first settlers " +
+        "come the New England township — <i>Town-meetings are to liberty what primary schools are to " +
+        "science</i> — the states, the courts and the Federal Constitution (chapters I–VIII), then parties, the " +
+        "press and political associations, and the power of the majority, which can become <i>the tyranny of " +
+        "the majority</i>: <i>I know no country in which there is so little true independence of mind and " +
+        "freedom of discussion as in America</i> (IX–XV). Chapters XVI–XVII give what restrains it — local " +
+        "liberty, the lawyers, the jury, manners and religion — and the long chapter XVIII turns to the Native " +
+        "Americans, slavery and the future of the Union. Its last pages foresee two great nations, <i>the " +
+        "Russians and the Americans</i>, each <i>marked out by the will of Heaven to sway the destinies of half " +
+        "the globe</i>.",
+      "The second volume (1840) turns from institutions to the habits of mind and feeling that equality " +
+        "produces — in thought, religion, science, the arts and language; in the feelings, where " +
+        "<i>Individualism is a novel expression, to which a novel idea has given birth</i>; in manners, the " +
+        "family, the army and war — and to what Americans do against it: <i>Americans of all ages, all " +
+        "conditions, and all dispositions, constantly form associations</i>, and they practise <i>the principle " +
+        "of interest rightly understood</i>. Its last part asks what kind of despotism a democratic people should " +
+        "fear, and answers with <i>an immense and tutelary power</i> that leaves a nation <i>nothing better than " +
+        "a flock of timid and industrious animals, of which the government is the shepherd</i>.",
+      "Tocqueville was born in Paris in 1805 into a family of the old nobility. He went to America with his " +
+        "friend Gustave de Beaumont, officially to study its prisons, and after the book's success he sat in the " +
+        "Chamber of Deputies, served briefly as foreign minister in 1849, and wrote <i>The Old Regime and the " +
+        "Revolution</i> (1856). He died at Cannes in 1859. <b>Henry Reeve</b> (1813–1895), an English writer who " +
+        "knew him, translated each volume as it appeared, and his translation was for long the usual one in " +
+        "English.",
+      "The text here is Project Gutenberg's etext of 1997, from a later printing of Reeve's translation: its " +
+        "translator's notes, in square brackets, include some dated 1861, 1874 and 1875, and one gives American " +
+        "census figures to 1890. It is given in its own order, with the divisions the etext gives them: the " +
+        "Introductory Chapter, the eighteen chapters and the Conclusion of the first volume; then the Preface " +
+        "to the Second Part and the second volume's four parts, headed here Book Two (in two sections), Book " +
+        "Three and Book Four, whose chapters are numbered afresh; and the appendix to the first volume (A–Z). " +
+        "The summary of matters at the head of the first volume's chapters and the subheads inside them are " +
+        "set as head lines; the notes are kept under each chapter. Not included: the title pages, the contents, " +
+        "and the Constitution of the United States printed after the appendix, which is on Folio's shelf as a " +
+        "book of its own.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 97 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Introductory Chapter",
+      "I. Exterior Form of North America",
+      "II. Origin of the Anglo-Americans",
+      "III. Social Conditions of the Anglo-Americans",
+      "IV. The Principle of the Sovereignty of the People in America",
+      "V. Necessity of Examining the Condition of the States",
+      "VI. Judicial Power in the United States",
+      "VII. Political Jurisdiction in the United States",
+      "VIII. The Federal Constitution",
+      "IX. Why the People May Strictly Be Said to Govern in the United States",
+      "X. Parties in the United States",
+      "XI. Liberty of the Press in the United States",
+      "XII. Political Associations in the United States",
+      "XIII. Government of the Democracy in America",
+      "XIV. Advantages American Society Derive from Democracy",
+      "XV. Unlimited Power of Majority, and Its Consequences",
+      "XVI. Causes Mitigating Tyranny in the United States",
+      "XVII. Principal Causes Maintaining the Democratic Republic",
+      "XVIII. Future Condition of Three Races in the United States",
+      "Conclusion",
+      "Preface to the Second Part",
+      /* Book Two, Section I */
+      "I. Philosophical Method among the Americans",
+      "II. Of the Principal Source of Belief among Democratic Nations",
+      "III. Why the Americans Display More Readiness and More Taste for General Ideas than Their Forefathers, the English",
+      "IV. Why the Americans Have Never Been So Eager as the French for General Ideas in Political Matters",
+      "V. Of the Manner in Which Religion in the United States Avails Itself of Democratic Tendencies",
+      "VI. Of the Progress of Roman Catholicism in the United States",
+      "VII. Of the Cause of a Leaning to Pantheism amongst Democratic Nations",
+      "VIII. The Principle of Equality Suggests to the Americans the Idea of the Indefinite Perfectibility of Man",
+      "IX. The Example of the Americans Does Not Prove That a Democratic People Can Have No Aptitude and No Taste for Science, Literature, or Art",
+      "X. Why the Americans Are More Addicted to Practical than to Theoretical Science",
+      "XI. Of the Spirit in Which the Americans Cultivate the Arts",
+      "XII. Why the Americans Raise Some Monuments So Insignificant, and Others So Important",
+      "XIII. Literary Characteristics of Democratic Ages",
+      "XIV. The Trade of Literature",
+      "XV. The Study of Greek and Latin Literature Peculiarly Useful in Democratic Communities",
+      "XVI. The Effect of Democracy on Language",
+      "XVII. Of Some of the Sources of Poetry amongst Democratic Nations",
+      "XVIII. Of the Inflated Style of American Writers and Orators",
+      "XIX. Some Observations on the Drama amongst Democratic Nations",
+      "XX. Characteristics of Historians in Democratic Ages",
+      "XXI. Of Parliamentary Eloquence in the United States",
+      /* Book Two, Section II */
+      "I. Why Democratic Nations Show a More Ardent and Enduring Love of Equality than of Liberty",
+      "II. Of Individualism in Democratic Countries",
+      "III. Individualism Stronger at the Close of a Democratic Revolution than at Other Periods",
+      "IV. That the Americans Combat the Effects of Individualism by Free Institutions",
+      "V. Of the Use Which the Americans Make of Public Associations in Civil Life",
+      "VI. Of the Relation Between Public Associations and Newspapers",
+      "VII. Connection of Civil and Political Associations",
+      "VIII. The Americans Combat Individualism by the Principle of Interest Rightly Understood",
+      "IX. That the Americans Apply the Principle of Interest Rightly Understood to Religious Matters",
+      "X. Of the Taste for Physical Well-Being in America",
+      "XI. Peculiar Effects of the Love of Physical Gratifications in Democratic Ages",
+      "XII. Causes of Fanatical Enthusiasm in Some Americans",
+      "XIII. Causes of the Restless Spirit of Americans in the Midst of Their Prosperity",
+      "XIV. Taste for Physical Gratifications United in America to Love of Freedom and Attention to Public Affairs",
+      "XV. That Religious Belief Sometimes Turns the Thoughts of the Americans to Immaterial Pleasures",
+      "XVI. That Excessive Care of Worldly Welfare May Impair That Welfare",
+      "XVII. That in Times Marked by Equality of Conditions and Sceptical Opinions, It Is Important to Remove to a Distance the Objects of Human Actions",
+      "XVIII. That amongst the Americans All Honest Callings Are Honorable",
+      "XIX. That Almost All the Americans Follow Industrial Callings",
+      "XX. That Aristocracy May Be Engendered by Manufactures",
+      /* Book Three */
+      "I. That Manners Are Softened as Social Conditions Become More Equal",
+      "II. That Democracy Renders the Habitual Intercourse of the Americans Simple and Easy",
+      "III. Why the Americans Show So Little Sensitiveness in Their Own Country, and Are So Sensitive in Europe",
+      "IV. Consequences of the Three Preceding Chapters",
+      "V. How Democracy Affects the Relation of Masters and Servants",
+      "VI. That Democratic Institutions and Manners Tend to Raise Rents and Shorten the Terms of Leases",
+      "VII. Influence of Democracy on Wages",
+      "VIII. Influence of Democracy on Kindred",
+      "IX. Education of Young Women in the United States",
+      "X. The Young Woman in the Character of a Wife",
+      "XI. That the Equality of Conditions Contributes to the Maintenance of Good Morals in America",
+      "XII. How the Americans Understand the Equality of the Sexes",
+      "XIII. That the Principle of Equality Naturally Divides the Americans into a Number of Small Private Circles",
+      "XIV. Some Reflections on American Manners",
+      "XV. Of the Gravity of the Americans, and Why It Does Not Prevent Them from Often Committing Inconsiderate Actions",
+      "XVI. Why the National Vanity of the Americans Is More Restless and Captious than That of the English",
+      "XVII. That the Aspect of Society in the United States Is at Once Excited and Monotonous",
+      "XVIII. Of Honor in the United States and in Democratic Communities",
+      "XIX. Why So Many Ambitious Men and So Little Lofty Ambition Are to Be Found in the United States",
+      "XX. The Trade of Place-Hunting in Certain Democratic Countries",
+      "XXI. Why Great Revolutions Will Become More Rare",
+      "XXII. Why Democratic Nations Are Naturally Desirous of Peace, and Democratic Armies of War",
+      "XXIII. Which Is the Most Warlike and Most Revolutionary Class in Democratic Armies?",
+      "XXIV. Causes Which Render Democratic Armies Weaker than Other Armies at the Outset of a Campaign, and More Formidable in Protracted Warfare",
+      "XXV. Of Discipline in Democratic Armies",
+      "XXVI. Some Considerations on War in Democratic Communities",
+      /* Book Four */
+      "I. That Equality Naturally Gives Men a Taste for Free Institutions",
+      "II. That the Notions of Democratic Nations on Government Are Naturally Favorable to the Concentration of Power",
+      "III. That the Sentiments of Democratic Nations Accord with Their Opinions in Leading Them to Concentrate Political Power",
+      "IV. Of Certain Peculiar and Accidental Causes Which Either Lead a People to Complete Centralization of Government, or Which Divert Them from It",
+      "V. That amongst the European Nations of Our Time the Power of Governments Is Increasing, Although the Persons Who Govern Are Less Stable",
+      "VI. What Sort of Despotism Democratic Nations Have to Fear",
+      "VII. Continuation of the Preceding Chapters",
+      "VIII. General Survey of the Subject",
+      "Appendix",
+    ][n],
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 20 },
+      { n: 2, label: "Book Two, Section I", from: 21, to: 42 },
+      { n: 3, label: "Book Two, Section II", from: 43, to: 62 },
+      { n: 4, label: "Book Three", from: 63, to: 88 },
+      { n: 5, label: "Book Four", from: 89, to: 96 },
+      { n: 6, label: "Appendix", from: 97, to: 97 },
+    ],
+    /* chapter IX of the first volume is about 1,800 characters, Book Two's chapter XIV about 1,200 */
+    minChars: 1000,
   },
 };
 
@@ -28213,6 +28833,28 @@ function rightsPrep(h, warn) {
   h = h.replace(/<table style="width:100%">\s*<tbody>([\s\S]*?)<\/tbody><\/table>/, (w, inner) =>
     inner.replace(/<\/?(?:tr|td)>/g, ""));
   if (/class="article(?:_|&#95;)title/.test(h)) warn("an article label in a shape rightsPrep does not know was left as it stands");
+  return h;
+}
+
+/* THE FEDERALIST'S PAGE FURNITURE (Nov 2026, adding The Federalist Papers) — `prep: "federalist"`, on the raw page.
+   Each of Dawson's essay pages ends with the `{{Federalist Papers}}` navbox, a table of links "1 | 2 | … | 85",
+   which sits after the notes and outside every ws-noexport div, so cleanBody kept it as a loose line of 85
+   numbers at the foot of every essay that has no notes (the first trial). It always follows an empty
+   `<table class="ws-noexport">`, so the page is cut there; a page without it is reported. And the signature,
+   `{{right|PUBLIUS.}}`, is a right-aligned div, which the generic div pass would set as a one-word quotation:
+   it becomes a plain paragraph, as Washington's signature is (`pgslice`). Gated per book. */
+function federalistPrep(h, warn) {
+  const cut = h.indexOf('<table class="ws-noexport"');
+  if (cut < 0) warn("no navbox found to cut");
+  else h = h.slice(0, cut);
+  let sig = 0;
+  h = h.replace(/<div class="wst-right"[^>]*>\s*<p>\s*(PUBLIUS\.?)\s*<\/p>\s*<\/div>/g, (_, w) => { sig++; return "<p>" + w + "</p>"; });
+  if (sig !== 1) warn(sig + " PUBLIUS signatures (expected 1)");
+  /* A WIKISOURCE READER'S ANNOTATION, not Dawson's: `<ref group="s">{{User annotation|…}}</ref>` renders as a
+     marker labelled "[s 1]" whose note the notes pass does not take, so it stood as an empty marker (No. XIX, on
+     "the Suabian"). The marker goes; the wiki's own annotation is no part of the printed text. */
+  h = h.replace(/<sup[^>]*class="reference"[^>]*>\s*<a[^>]*>(?:(?!<\/sup>)[\s\S])*?>s \d+<(?:(?!<\/sup>)[\s\S])*<\/sup>/g,
+    () => { warn("a reader's annotation [s N] dropped"); return ""; });
   return h;
 }
 
@@ -32078,6 +32720,126 @@ function extractEgtales(text, book, warn) {
   const chapters = Object.keys(out).map(Number).sort((a, b) => a - b)
     .map((n) => ({ n: n, html: out[n].join("\n") }));
   chapters.forEach((ch) => { if (/_/.test(ch.html)) warn("tale " + ch.n + " still carries an underscore"); });
+  return { chapters: chapters, counts: c };
+}
+/* ---------- THE JOURNALS OF LEWIS AND CLARK — one plain-text Gutenberg file of dated entries ----------
+   (Nov 2026; `layout: "lewisclark"`.) Gutenberg ebook 8419 is ~1,630 journal entries, each opened by the
+   transcriber's bracketed head on a line of its own — "[Clark, May 14, 1804]" — and nothing else: no
+   chapters, no contents page, no notes. What it settled, each a quiet failure if missed:
+   · EVERY BRACKETED LINE MUST BE A HEAD of the one shape LC_HEAD reads (a writer or two, a month, a day, a
+     year); any other line opening on "[" is warned about, since a head misread as prose would run two
+     entries into one under the first one's date.
+   · THE TABS ARE THE MONTHS, cut at the heads the entry lists in `lcCuts`, which must each be found once
+     and in order. A month is not enough on its own: in July 1806 the party split at Travelers' Rest, and
+     the file gives Lewis's journal from 3 July to 12 August and THEN Clark's for the same weeks, so the
+     dates run backwards once — two tabs, each a stretch of one man's journal. An entry dated outside its
+     tab's months is warned about.
+   · A LINE CUT SHORT IS A HARD BREAK. The file is wrapped at about 70 characters, so a line under 50
+     that is followed by another in the same block ended where the writer ended it — the date line over
+     an entry ("May the 14th-Monday"), the lines of an order, a signature — and is kept as a <br>. Every
+     other line is joined to the next with a space.
+   · AN INDENTED BLOCK IS A LIST OR A TABLE (the messes of the order of 26 May 1804, the chiefs at the
+     Council Bluff, the measurements of a bird): one line to a line, the columns' runs of spaces as an em
+     space; an unindented line inside one is the transcriber's wrap of the line above, and is joined to it.
+   · A WHOLE NUMBER RUN INTO A FRACTION ("41/2 miles", "13/4 Ms") is the plain text's loss of the printed
+     4½ and 1¾, and read as it stands it is forty-one halves. It gets a no-break space ("4 1/2"), which is
+     right whichever the page meant — in a course ("N. 551/4 of a mile") the figure before the fraction is a
+     bearing, and "N. 55 1/4 of a mile" still reads truly. Only halves, thirds, quarters and eighths with
+     the numerator below the denominator; tenths (seconds of latitude) and every other figure are left.
+   · "____" (or a single "_", as in a latitude never filled in, "_° _' _\"") is a blank the writer left for
+     a word or a figure; it stays. `--` is a dash.
+   · EVERY PARAGRAPH BREAK IS KEPT (`keepParas`): the shared `joinBrokenParas` would join a paragraph ending
+     on a word to one opening on a lowercase word, which in these journals is most paragraphs. */
+const LC_HEAD = /^\[((?:Lewis|Clark|Ordway|Whitehouse)(?: and (?:Lewis|Clark|Whitehouse|Ordway))?), (January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2}), (180[3-6])\]$/;
+const LC_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+  "October", "November", "December"];
+function extractLewisClark(text, book, warn) {
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  let t = text.replace(/\r\n?/g, "\n");
+  const first = "\n" + book.lcCuts[0] + "\n";
+  const s = t.indexOf(first);
+  if (s < 0) throw new Error("the first entry's head " + book.lcCuts[0] + " was not found");
+  // the FIRST of Gutenberg's end lines: the 2012 file says "End of the Project Gutenberg EBook" above its "*** END"
+  const e = t.search(/\n(?:\*\*\* ?)?End of th(?:e|is) Project Gutenberg/i);
+  if (e < 0) throw new Error("the Gutenberg end line was not found");
+  t = t.slice(s + 1, e);
+  const c = { entries: 0, paras: 0, lists: 0, breaks: 0, fractions: 0, dashes: 0, blanks: 0, writers: {} };
+
+  // the entries, in the file's order
+  const entries = [];
+  for (const line of t.split("\n")) {
+    const m = line.match(LC_HEAD);
+    if (m) {
+      entries.push({ head: line, writer: m[1], month: LC_MONTHS.indexOf(m[2]), day: +m[3], year: +m[4], lines: [] });
+      c.writers[m[1]] = (c.writers[m[1]] || 0) + 1;
+      continue;
+    }
+    if (/^\s*\[/.test(line)) warn("a bracketed line that is no entry head: " + line.trim());
+    entries[entries.length - 1].lines.push(line);
+  }
+  c.entries = entries.length;
+
+  // the tabs: each cut is the head of the entry that opens it, found once, in order
+  let at = 0;
+  const starts = book.lcCuts.map((h) => {
+    const i = entries.findIndex((x, k) => k >= at && x.head === h);
+    if (i < 0) throw new Error("the cut " + h + " was not found after entry " + at);
+    at = i + 1;
+    return i;
+  });
+
+  const FRAC = /(\d)([1-7])\/([2348])(?![0-9\/])/g;
+  const fmt = (s) => {
+    let x = esc(s).replace(FRAC, (m, a, n, d) => {
+      if (+n >= +d) return m;
+      c.fractions++;
+      return a + " " + n + "/" + d;
+    });
+    x = x.replace(/-{2,}/g, () => { c.dashes++; return "—"; });
+    c.blanks += (x.match(/_+/g) || []).length;
+    return x;
+  };
+  const BRK = 50;
+  const entryHtml = (en) => {
+    const out = ['<p class="bk-head">' + esc(en.head.slice(1, -1)) + "</p>"];
+    for (const blk of en.lines.join("\n").split(/\n[^\S\n]*\n/)) {
+      const ls = blk.split("\n").filter((l) => l.trim());
+      if (!ls.length) continue;
+      const ind = ls.filter((l) => /^ {2,}\S/.test(l)).length;
+      if (ind && ind * 2 >= ls.length) {
+        // a list or a table: one line to a line, an unindented line the wrap of the one above
+        const rows = [];
+        ls.forEach((l, k) => {
+          if (k && !/^ /.test(l)) rows[rows.length - 1] += " " + l.trim();
+          else rows.push(l.trim());
+        });
+        c.lists++;
+        out.push("<p>" + rows.map((r) => fmt(r.replace(/ {2,}/g, " "))).join("<br>") + "</p>");
+        continue;
+      }
+      let p = "";
+      ls.forEach((l, k) => {
+        const lt = l.trim().replace(/ {2,}/g, " ");
+        if (k) {
+          if (ls[k - 1].trim().length < BRK) { p += "<br>"; c.breaks++; } else p += " ";
+        }
+        p += fmt(lt);
+      });
+      c.paras++;
+      out.push("<p>" + p + "</p>");
+    }
+    return out.join("\n");
+  };
+
+  const chapters = starts.map((i, k) => {
+    const j = k + 1 < starts.length ? starts[k + 1] : entries.length;
+    const span = book.lcSpans[k];   // [year, first month, last month] of the tab
+    entries.slice(i, j).forEach((en) => {
+      if (en.year !== span[0] || en.month < span[1] || en.month > span[2])
+        warn("tab " + (k + 1) + ": an entry outside its months, " + en.head);
+    });
+    return { n: k + 1, html: entries.slice(i, j).map(entryHtml).join("\n"), entries: j - i };
+  });
   return { chapters: chapters, counts: c };
 }
 function extractJourney(text, book, warn) {
@@ -38095,6 +38857,245 @@ function extractPgChapters(vols, BOOK, warn) {
 }
 
 /* ============================================================
+   TOCQUEVILLE'S DEMOCRACY IN AMERICA — two Gutenberg etexts of 1997     (layout: "tocqueville")
+   ============================================================
+   Nov 2026. Henry Reeve's translation in Project Gutenberg's ebooks 815 (Volume I, 1835) and 816 (Volume
+   II, 1840), each cached whole as `en-vol<N>.html`. Both were typed from a printing in 1997 and marked up
+   as HTML later by two different hands, so neither `pgchapters` nor `pglinknote` can read them:
+   · THE PRINTED CHAPTERS ARE CUT INTO "PARTS" that are the etext's, not the book's ("Chapter VIII: The
+     Federal Constitution—Part III"), each under its own <h2>; the parts of one numeral are joined, and the
+     numerals are checked to run I..N in Volume I and in each Book of Volume II (whose chapters restart).
+   · A NOTE IS MARKED IN THE TEXT AS A STAR AND A LETTER ("*b", once "**"), and the note itself is either a
+     `<p class="footnote">` / `<p class="foot">` opening on its letter, a `<br />` and a bracket, or — in a
+     few places — set inline as "[Footnote b: …]". The letters restart within a chapter, so a note goes to
+     the EARLIEST open marker of its letter before it; a note no marker opens is kept in the chapter's
+     notes and reported, and a marker no note answers is reported and dropped. A note's outer brackets
+     go; the inner ones of a translator's note ("[…—Translator's Note.]") are the edition's and stay.
+   · VOLUME I'S CHAPTER SUMMARIES stand under an <h2> "Chapter Summary" — the dash-separated list of a
+     chapter's matters that heads it in the edition — and are set as a `bk-head` line, as the Origin's
+     argument is; so are the subheads inside a chapter, which the etext types as paragraphs in title case
+     (and a few as <h2> or <h3>).
+   · VOLUME II'S DIVISIONS keep the etext's own names: "Book Two" in two Sections, "Book Three" and "Book
+     Four". The appendix to Volume I (A–Z) is one section; the Constitution of the United States printed
+     after it is not Tocqueville's and is left out (Folio shelves it as its own book). */
+const TOCQ_ENT = { mdash: "—", ldquo: "“", rdquo: "”", rsquo: "’", lsquo: "‘" };
+function tocqFlat(h, warn) {
+  return h.replace(/<!--[\s\S]*?-->/g, "").replace(/<br\s*\/?>/gi, " ").replace(/<\/?(?:a|big|b)\b[^>]*>/gi, "")
+    .replace(/&([a-z]+);/g, (m, e) => {
+      if (e === "amp" || e === "lt" || e === "gt") return m;
+      if (TOCQ_ENT[e]) return TOCQ_ENT[e];
+      warn("an entity the edition reader does not know: " + m);
+      return m;
+    }).replace(/\s+/g, " ").trim();
+}
+/* A subhead the etext typed as a paragraph: short, no closing stop, its words in title case. */
+function tocqIsHead(t) {
+  const bare = t.replace(/\s*@@M\d+@@/g, "").trim();
+  if (!bare || bare.length > 160 || /[.,;:!?\]"'”’—-]$/.test(bare)) return false;
+  const words = bare.split(/\s+/).filter((w) => /[A-Za-z]{2}/.test(w));
+  if (words.length < 2 || !/^[A-Z]/.test(bare)) return false;
+  const big = words.filter((w) => w.replace(/^[^A-Za-z]+/, "").length > 3);
+  return big.length > 0 && big.filter((w) => /^[^A-Za-z]*[A-Z]/.test(w)).length / big.length >= 0.75;
+}
+/* Read `t` with `depth` brackets open: the text inside, the depth left, and what follows the closing one. */
+function tocqClose(t, depth) {
+  for (let j = 0; j < t.length; j++) {
+    if (t[j] === "[") depth++;
+    else if (t[j] === "]" && !--depth) return { inside: t.slice(0, j), depth: 0, after: t.slice(j + 1) };
+  }
+  return { inside: t, depth: depth, after: "" };
+}
+function extractTocqueville(vols, BOOK, warn) {
+  const c = { parts: 0, summaries: 0, heads: 0, notes: 0, inline: 0, marks: 0, orphans: 0, dangling: 0, cut: 0, longNotes: 0, runOn: 0, verse: 0, late: 0, headRuns: 0 };
+  const divs = [];
+  let cur = null, book = 0, stopped = false;
+  const open = (d) => { cur = d; divs.push(d); };
+  vols.forEach((h, v) => {
+    const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
+    if (s0 < 0 || e0 < 0) throw new Error("volume " + (v + 1) + " lacks Gutenberg's START and END lines");
+    const body = h.slice(s0, e0);
+    const heads = [...body.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/g)];
+    cur = null; stopped = false;
+    heads.forEach((m, i) => {
+      if (stopped) return;
+      const t = tocqFlat(m[1], warn);
+      const seg = body.slice(m.index + m[0].length, i + 1 < heads.length ? heads[i + 1].index : body.length);
+      let k;
+      if (/^By Alexis De Tocqueville$/.test(t) || (v === 0 && /^(?:Contents|Book One)$/.test(t))) return;
+      if (v === 1 && /^Book Two: Influence Of Democracy On Progress Of Opinion/i.test(t)) return;
+      if (v === 0 && t === "Introductory Chapter") return open({ key: "intro", vol: 1, segs: [seg] });
+      if (v === 0 && t === "Conclusion") return open({ key: "conclusion", vol: 1, segs: [seg] });
+      if (v === 1 && /^De Tocqueville's Preface To The Second Part$/i.test(t)) return open({ key: "preface2", vol: 2, segs: [seg] });
+      if (v === 1 && /^(?:Section (?:I|2):|Book Three:|Book Four:)/.test(t)) { book++; cur = null; return; }
+      if (v === 1 && /^APPENDIX TO PARTS I\. AND II\.$/.test(t)) return open({ key: "appendix", vol: 2, segs: [seg] });
+      if (v === 1 && /^Constitution Of The United States Of America$/.test(t)) { stopped = true; c.cut++; return; }
+      if ((k = /^Chapter ([IVXL]+): ?(.*)$/.exec(t))) {
+        const title = k[2].replace(/\s*—Part [IVX]+$/, "");
+        if (cur && cur.roman === k[1] && cur.book === (v ? book : 0)) { c.parts++; cur.segs.push(seg); return; }
+        return open({ key: "ch", vol: v + 1, book: v ? book : 0, roman: k[1], title: title, segs: [seg] });
+      }
+      if (!cur) { warn("a head outside every division: " + t); return; }
+      if (t === "Chapter Summary") { c.summaries++; cur.segs.push("@@SUMMARY@@" + seg); return; }
+      if (/^(?:Summary Of The Federal Constitution|Parties In The United States|Part I\.|Part II\.|Appendix [A-Z])$/.test(t)) {
+        c.heads++; cur.segs.push('<p>@@HEAD@@' + t + "</p>" + seg); return;
+      }
+      if (/^(?:Article [IVX]+|Section \d+\.|Bill Of Rights)/.test(t)) return;
+      warn("an unrecognised head, kept as a head line: " + t);
+      c.heads++; cur.segs.push('<p>@@HEAD@@' + t + "</p>" + seg);
+    });
+  });
+  /* the numerals, I..N in Volume I and in each Book of Volume II */
+  const runs = {};
+  divs.filter((d) => d.key === "ch").forEach((d) => {
+    const r = (runs[d.book] = (runs[d.book] || 0) + 1);
+    if (d.roman !== toRoman(r)) warn("chapter " + r + " of " + (d.book ? "Book " + d.book : "Volume I") + " is headed " + d.roman);
+  });
+  if (divs.length !== BOOK.chapters.length)
+    warn(divs.length + " divisions read, " + BOOK.chapters.length + " expected");
+
+  const out = divs.map((d, di) => {
+    const n = di + 1;
+    let raw = d.segs.join("\n");
+    raw = raw.replace(/<!--[\s\S]*?-->/g, "").replace(/<a\b[^>]*>\s*<\/a>/g, "");
+    /* the blocks, in order: paragraphs, notes, the odd <h3> */
+    const blocks = [];
+    let summary = false, noteOpen = null;
+    /* a paragraph — unless an inline note opens in it and runs on into the blocks after it */
+    const pushP = (t) => {
+      for (const il of t.matchAll(/\[Footnote (\*|[a-z]{1,2}): ?/g)) {
+        const r = tocqClose(t.slice(il.index + il[0].length), 1);
+        if (!r.depth) continue;
+        c.inline++;
+        if (t.slice(0, il.index).trim()) blocks.push({ kind: "p", t: t.slice(0, il.index).trim() });
+        noteOpen = { key: il[1], depth: r.depth, parts: [r.inside.trim()], blocks: 1 };
+        return;
+      }
+      blocks.push({ kind: "p", t: t });
+    };
+    const rx = /@@SUMMARY@@|<p\b([^>]*)>([\s\S]*?)<\/p>|<h3\b[^>]*>([\s\S]*?)<\/h3>|<pre\b[^>]*>([\s\S]*?)<\/pre>/g;
+    let m, pos = 0;
+    while ((m = rx.exec(raw))) {
+      const gap = raw.slice(pos, m.index).replace(/<\/?(?:div|blockquote|hr)\b[^>]*>/g, "").replace(/<br\s*\/?>/g, "").trim();
+      if (gap) warn("section " + n + ": text outside every block: " + gap.slice(0, 80));
+      pos = rx.lastIndex;
+      if (m[0] === "@@SUMMARY@@") { summary = true; continue; }
+      if (m[3] !== undefined) {
+        const t = tocqFlat(m[3], warn);
+        if (t) blocks.push({ kind: /[:.—]$/.test(t) ? "p" : "head", t: t });
+        continue;
+      }
+      if (m[4] !== undefined) {
+        /* two lines of verse Mather quotes (Appendix), set as a <pre>: a paragraph, a line to a line */
+        const lines = m[4].split("\n").map((l) => tocqFlat(l, warn)).filter(Boolean);
+        if (lines.length) { c.verse++; blocks.push({ kind: "p", t: lines.join("<br>") }); }
+        continue;
+      }
+      const cls = m[1] || "", t = tocqFlat(m[2], warn);
+      if (!t || /class="toc"/.test(cls)) continue;
+      const isNote = /class="(?:footnote|foot)"/.test(cls);
+      /* a note whose bracket is still open takes this block, of either class, up to the bracket that
+         closes it; what follows that bracket is the text's again (the etext sometimes runs on) */
+      if (noteOpen) {
+        const r = tocqClose(t, noteOpen.depth);
+        noteOpen.parts.push(r.inside.trim());
+        if (r.depth) { noteOpen.depth = r.depth; if (++noteOpen.blocks > 12) warn("section " + n + ": a note runs on past twelve blocks: " + noteOpen.parts[0].slice(0, 60)); continue; }
+        blocks.push({ kind: "note", key: noteOpen.key, t: noteOpen.parts.filter(Boolean).join("<br><br>") });
+        c.longNotes++;
+        noteOpen = null;
+        if (r.after.trim()) { c.runOn++; pushP(r.after.trim()); }
+        continue;
+      }
+      if (isNote) {
+        const f = /^(\*|[a-z]{1,2})\s+\[\s*([\s\S]*)$/.exec(t);
+        if (!f) { warn("section " + n + ": a note not in the edition's form: " + t.slice(0, 60)); blocks.push({ kind: "note", key: "?", t: t }); continue; }
+        const r = tocqClose(f[2], 1);
+        if (r.depth) { noteOpen = { key: f[1], depth: r.depth, parts: [r.inside.trim()], blocks: 1 }; continue; }
+        blocks.push({ kind: "note", key: f[1], t: r.inside.trim() });
+        if (r.after.trim()) { c.runOn++; pushP(r.after.trim()); }
+        continue;
+      }
+      if (t.startsWith("@@HEAD@@")) { blocks.push({ kind: "head", t: t.slice(8) }); continue; }
+      if (summary) { summary = false; blocks.push({ kind: "head", t: t, summary: true }); continue; }
+      pushP(t);
+    }
+    if (noteOpen) { warn("section " + n + ": a note never closes its bracket: " + noteOpen.parts[0].slice(0, 60)); blocks.push({ kind: "note", key: noteOpen.key, t: noteOpen.parts.filter(Boolean).join("<br><br>") }); }
+    const tail = raw.slice(pos).replace(/<\/?(?:div|blockquote|hr)\b[^>]*>/g, "").replace(/<br\s*\/?>/g, "").trim();
+    if (tail) warn("section " + n + ": text outside every block: " + tail.slice(0, 80));
+
+    /* the etext ran chapter IX's head over into a paragraph ("…In The United" / "States") */
+    if (/ In The United$/.test(d.title || "") && blocks[0] && blocks[0].kind === "p" && blocks[0].t === "States") { blocks.shift(); c.headRuns++; }
+    /* markers and notes, paired in reading order */
+    const notes = [];            // { t, mark } — mark is the marker id or null
+    const pending = [];          // { key, id }
+    let mid = 0;
+    const markOf = {};           // marker id -> note index
+    const takeNote = (key, t) => {
+      c.notes++;
+      const at = pending.findIndex((p) => p.key === key);
+      if (at < 0) { c.orphans++; notes.push({ t: t, mark: null, key: key }); return; }
+      const p = pending.splice(at, 1)[0];
+      markOf[p.id] = notes.length;
+      notes.push({ t: t, mark: p.id });
+    };
+    const paras = [];
+    blocks.forEach((b) => {
+      if (b.kind === "note") return takeNote(b.key, b.t);
+      let t = b.t, o = "", i = 0;
+      const mrx = /\*(\*|[a-z]{1,2})(?![A-Za-z])|\[Footnote (\*|[a-z]{1,2}): ?/g;
+      let x;
+      while ((x = mrx.exec(t))) {
+        o += t.slice(i, x.index);
+        if (x[1]) { c.marks++; pending.push({ key: x[1], id: ++mid }); o += "@@M" + mid + "@@"; i = mrx.lastIndex; continue; }
+        /* an inline note: to its balancing bracket */
+        let depth = 1, j = mrx.lastIndex;
+        for (; j < t.length && depth; j++) { if (t[j] === "[") depth++; else if (t[j] === "]") depth--; }
+        if (depth) { warn("section " + n + ": an inline note does not close in its paragraph: " + t.slice(x.index, x.index + 60)); o += t.slice(x.index); i = t.length; break; }
+        c.inline++;
+        takeNote(x[2], t.slice(mrx.lastIndex, j - 1).trim());
+        i = mrx.lastIndex = j;
+      }
+      o += t.slice(i);
+      o = o.replace(/\s+/g, " ").replace(/\s+(@@M\d+@@)/g, "$1").replace(/\s+([.,;:])/g, "$1").trim();
+      if (!o.replace(/@@M\d+@@/g, "").trim()) { if (o) paras.push({ kind: "tail", t: o }); return; }
+      const head = b.kind === "head" || (b.kind === "p" && tocqIsHead(o));
+      if (head && !b.summary) c.heads++;
+      paras.push({ kind: head ? "head" : "p", t: o });
+    });
+    /* a note the etext printed BEFORE the paragraph holding its marker goes to that marker */
+    pending.slice().forEach((p) => {
+      const k = notes.findIndex((x) => x.mark === null && x.key === p.key);
+      if (k < 0) return;
+      c.late++; c.orphans--;
+      notes[k].mark = p.id; markOf[p.id] = k;
+      pending.splice(pending.indexOf(p), 1);
+    });
+    pending.forEach((p) => { c.dangling++; warn("section " + n + ": marker " + p.key + " opens no note"); });
+    notes.forEach((x) => { if (x.mark === null) warn("section " + n + ": note " + x.key + " is opened by no marker: " + x.t.slice(0, 60)); });
+    /* a marker left alone in its paragraph belongs to the paragraph before it */
+    for (let i = paras.length - 1; i > 0; i--)
+      if (paras[i].kind === "tail") { paras[i - 1].t += paras[i].t; paras.splice(i, 1); }
+    /* number the notes in citing order; an unmarked note keeps its place after the note before it */
+    const order = [];
+    let html = paras.map((p) => p.t).join("\n");
+    html.replace(/@@M(\d+)@@/g, (w, id) => { if (markOf[id] !== undefined) order.push(markOf[id]); return w; });
+    // cited notes in citing order, each unmarked note placed directly after the note printed before it
+    const final = [];
+    order.forEach((k) => {
+      final.push(k);
+      for (let q = k + 1; q < notes.length && notes[q].mark === null; q++) final.push(q);
+    });
+    notes.forEach((x, k) => { if (x.mark === null && !final.includes(k)) final.unshift(k); });
+    const num = {};
+    final.forEach((k, i) => { num[k] = i + 1; });
+    const fix = (s) => s.replace(/@@M(\d+)@@/g, (w, id) =>
+      markOf[id] === undefined ? "" : '<sup class="fn" data-fn="' + num[markOf[id]] + '"></sup>');
+    const body = paras.map((p) => (p.kind === "head" ? '<p class="bk-head">' : "<p>") + fix(p.t) + "</p>").join("\n");
+    return { n: n, html: body, notes: final.map((k) => fix(notes[k].t)), title: d.title, key: d.key };
+  });
+  return { chapters: out, counts: c };
+}
+
+/* ============================================================
    A TRANSCRIPTION IN CLASSICS IN THE HISTORY OF PSYCHOLOGY, ONE PAGE PER LECTURE     (layout: "york")
    ============================================================
    Nov 2026, adding Pavlov's Conditioned Reflexes — the first book from Christopher D. Green's site at York
@@ -38339,6 +39340,136 @@ function thorndikePrep(h, warn) {
   return h;
 }
 
+/* `prep: "franklin"` — Nov 2026, adding Franklin's Autobiography (Gutenberg ebook 20203, Frank Woodworth Pine's
+   edition, Henry Holt, 1916). An old Gutenberg file (2006, ASCII with named entities, attributes wrapped across
+   lines), put into the shape `extractPgChapters` reads before it runs, so the reader is unchanged. Every count
+   is checked and THROWS on a mismatch, so a change upstream cannot quietly move a note or drop a passage:
+   · the tags' wrapped attributes are collapsed (`id= "x"`), the typographic entities written as characters;
+   · the rule between divisions is `<hr style="width: 65%;" />`, made the reader's `<hr class="chap">`;
+   · a chapter head is two `<h4>`s, the numeral (anchored `name="IV"`) and Pine's title: the numeral becomes
+     the `<h5 id="CHAPTER_IV">` `chapterHead` finds, the title stays the `<h4>` the reader drops (the tab names
+     it). Chapter XIII's title is two centred bold lines instead ("PUBLIC SERVICES AND DUTIES", "(1749-1753)"),
+     made the same `<h4>`;
+   · THE DROP CAPS ARE PICTURES: each chapter opens on `<img alt="block-D">` and "EAR SON", so the letter is
+     read off the picture's alt text and put back — dropped with the other pictures it would open the book
+     on "EAR SON";
+   · the notes are James's shape but for their anchors (`Footnote_3`, self-closing `<a … />`), rewritten as
+     `Footnote_3_3`; the markers likewise. 119 of each, every note cited once;
+   · THE PICTURES: E. Boyd Smith's drawings and the facsimiles (the Courant, the Gazette, two almanac pages)
+     go, with their captions — a facsimile is a picture set in a TABLE, which is made a figure first. A
+     caption is a `center_caption` standing directly after its figure, or, for the almanac, directly before
+     it; the one `center_caption` that is not a caption, the heading of Franklin's address "To the
+     inhabitants of the Counties of Lancaster, York, and Cumberland", is kept as a head line;
+   · VERSE (`<div class="poem">`, a `<div>` per line) becomes a quotation with its lines kept, in the text
+     and in the notes; the parents' epitaph (one `center` line and 23 `center_small2` lines) likewise; the
+     virtues' names (`<p class="three">`), the heading "Advertisement." and "Form of the pages." become head
+     lines; a quotation set as `<p class="one">` (Cicero, Proverbs, the prayer) a quotation block;
+   · THE TWO TABLES OF CHAPTER IX are rebuilt: the chart of the virtues kept as it is; the scheme of the day,
+     which the transcriber set as six tables with pictures of braces between the columns, made ONE table of
+     three columns (the part of the day and its question, the hours, the business);
+   · THE STORES SENT TO BRADDOCK'S OFFICERS (chapter XVI) are a two-column list in which the transcriber split
+     "1 quart best white wine vinegar." across two rows of the left column, leaving "1 quart best white wine"
+     as an item of its own above it (Gutenberg's Harvard Classics text, ebook 148, wraps the same item over
+     two lines: one item), and wrote ½ as "1-2" (as ebook 148 does); both put back, so the list has its
+     eighteen items. */
+function franklinPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("franklin: expected " + n + " " + what + ", found " + k); };
+  h = h.replace(/<[^>]+>/g, (t) => t.replace(/\s+/g, " ").replace(/ ?= ?"/g, '="'));
+  const ENT = { mdash: "—", AElig: "Æ", aelig: "æ", OElig: "Œ", pound: "£", deg: "°",
+    acute: "´", eacute: "é", egrave: "è" };
+  h = h.replace(/&([A-Za-z]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("franklin: an entity the prep does not know: " + w);
+    return w;
+  });
+  /* the rules and the chapter heads */
+  want("division rules", 35, /<hr style="width: 65%;" ?\/>/g);
+  h = h.replace(/<hr style="width: 65%;" ?\/>/g, '<hr class="chap">');
+  h = h.replace(/<h4><a name="([IVX]+)" id="\1" ?\/>\1<\/h4>/g, (w, r) => '<h5 id="CHAPTER_' + r + '">' + r + "</h5>");
+  want("chapter heads", 19, /<h5 id="CHAPTER_[IVX]+">/g);
+  want("chapter XIII's title lines", 1, /<div class="center_medium1"><b>PUBLIC SERVICES AND DUTIES<\/b><\/div>\s*<div class="center_medium1"><b>\(1749-1753\)<\/b><\/div>/g);
+  h = h.replace(/<div class="center_medium1"><b>PUBLIC SERVICES AND DUTIES<\/b><\/div>\s*<div class="center_medium1"><b>\(1749-1753\)<\/b><\/div>/,
+    "<h4>PUBLIC SERVICES AND DUTIES</h4>");
+  /* the drop caps */
+  want("drop caps", 20, /<img src="images\/block-[a-z]\.jpg" class="floatLeft" alt="block-[A-Za-z]" ?\/>/g);
+  h = h.replace(/<img src="images\/block-[a-z]\.jpg" class="floatLeft" alt="block-([A-Za-z])" ?\/>\s*/g, (w, l) => l.toUpperCase());
+  /* the notes and their markers */
+  want("notes", 119, /<a name="Footnote_(\d+)" id="Footnote_\1" ?\/><a href="#FNanchor_\1"><span class="label">\[\1\]<\/span><\/a>/g);
+  h = h.replace(/<a name="Footnote_(\d+)" id="Footnote_\1" ?\/><a href="#FNanchor_\1"><span class="label">\[\1\]<\/span><\/a>/g,
+    (w, k) => '<a id="Footnote_' + k + "_" + k + '"></a><a href="#FNanchor_' + k + "_" + k + '"><span class="label">[' + k + "]</span></a>");
+  want("note markers", 119, /<a name="FNanchor_(\d+)" id="FNanchor_\1" ?\/>\s*<a href="#Footnote_\1" class="fnanchor">\[\1\]<\/a>/g);
+  h = h.replace(/<a name="FNanchor_(\d+)" id="FNanchor_\1" ?\/>\s*<a href="#Footnote_\1" class="fnanchor">\[\1\]<\/a>/g,
+    (w, k) => '<a href="#Footnote_' + k + "_" + k + '" class="fnanchor">[' + k + "]</a>");
+  /* the scheme of the day: six tables, one row each, made one */
+  const sched = /(?:<table class="inline" summary="schedule">[\s\S]*?<\/table>\s*){6}/.exec(h);
+  if (!sched) throw new Error("franklin: the six tables of the scheme of the day are not together");
+  want("schedule tables", 6, /<table class="inline" summary="schedule">/g);
+  const cellText = (x) => x.replace(/<img[^>]*>/g, "").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+  const rows = [...sched[0].matchAll(/<table class="inline" summary="schedule">([\s\S]*?)<\/table>/g)].map((m) => {
+    const t = m[1];
+    const p1 = /<td class="cell_para1"[^>]*>([\s\S]*?)<\/td>/.exec(t)[1];
+    const label = cellText((/<div class="smcapi">([\s\S]*?)<\/div>/.exec(p1) || ["", ""])[1]);
+    const q = cellText(p1.replace(/<div class="smcapi">[\s\S]*?<\/div>/, "").replace(/<br ?\/?>/g, ""));
+    const hours = [...t.matchAll(/<td class="cell_para3">([\s\S]*?)<\/td>/g)].map((x) => cellText(x[1])).filter(Boolean);
+    const task = cellText(/<td class="cell_para4"[^>]*>([\s\S]*?)<\/td>/.exec(t)[1]);
+    return "<tr><td>" + [label, q].filter(Boolean).join("<br>") + "</td><td>" + hours.join("<br>") + "</td><td>" + task + "</td></tr>";
+  });
+  /* the two rows of work (8–11, 2–5) name no part of the day: their first cell is the only empty one */
+  if (rows.join("").split("<td></td>").length - 1 !== 2) throw new Error("franklin: the scheme of the day does not have its two unnamed rows");
+  h = h.replace(sched[0], '<div class="center"><table>' + rows.join("") + "</table></div>\n");
+  /* the chart of the virtues */
+  want("virtue charts", 1, /<table width="80%" summary="Morality"[^>]*>/g);
+  h = h.replace(/<table width="80%" summary="Morality"[^>]*>[\s\S]*?<\/table>/, (t) => '<div class="center">' + t + "</div>");
+  /* the stores for the officers */
+  want("store lists", 1, /<table width="100%" summary="Food_stuff"[^>]*>/g);
+  h = h.replace(/<table width="100%" summary="Food_stuff"[^>]*>[\s\S]*?<\/table>/, (t) => {
+    const n0 = (t.match(/<tr>/g) || []).length;
+    t = t.replace(/<tr>\s*<td class="cell_si">1 quart best white wine<\/td>\s*<td class="cell_si">6 lbs\. raisins\.<\/td>\s*<\/tr>\s*<tr>\s*<td class="cell_si">1 quart best white wine vinegar\.<\/td>\s*<\/tr>/,
+      '<tr><td class="cell_si">1 quart best white wine vinegar.</td><td class="cell_si">6 lbs. raisins.</td></tr>');
+    t = t.replace(/<tr>\s*<td>&nbsp;<\/td>\s*<\/tr>/, "");
+    const halves = (t.match(/>1-2 /g) || []).length;
+    t = t.replace(/>1-2 /g, ">½ ");
+    if ((t.match(/<tr>/g) || []).length !== n0 - 2 || halves !== 3) throw new Error("franklin: the store list did not reshape (" + halves + " halves)");
+    if ((t.match(/<td class="cell_si">/g) || []).length !== 18) throw new Error("franklin: the store list does not hold eighteen items");
+    return '<div class="center">' + t + "</div>";
+  });
+  /* the facsimiles: a picture in a table becomes a figure; then the captions go with their figures */
+  let figTables = 0;
+  h = h.replace(/(?:<div class="center">\s*)?<table\b[^>]*>(?:(?!<\/table>)[\s\S])*?<img\b[\s\S]*?<\/table>(?:\s*<\/div>)?/g, (t) => {
+    if (/<div class="center">\s*<table\b/.test(t) !== /<\/table>\s*<\/div>$/.test(t)) throw new Error("franklin: a facsimile's centred wrapper is half-matched");
+    figTables++;
+    return '<div class="figcenter"></div>';
+  });
+  if (figTables !== 3) throw new Error("franklin: expected 3 facsimile tables, found " + figTables);
+  let caps = 0;
+  h = h.replace(/(<div class="fig(?:center|left|right)">[\s\S]*?<\/div>)\s*<div class="center_caption">[\s\S]*?<\/div>/g, (w, f) => { caps++; return f; });
+  h = h.replace(/<div class="center_caption">(?:(?!<\/div>)[\s\S])*?<\/div>\s*(<div class="figcenter"><\/div>)/g, (w, f) => { caps++; return f; });
+  want("captions left (the address's heading: every other follows or precedes its figure)", 1, /<div class="center_caption">/g);
+  h = h.replace(/<div class="center_caption">(<i>"To the inhabitants of the Counties[\s\S]*?)<\/div>/, (w, t) => { caps -= 1000; return "<h6>" + t + "</h6>"; });
+  if (caps > 0) throw new Error("franklin: the address's heading was not found among the captions");
+  /* verse, the epitaph, quotations and head lines */
+  const verse = (blk) => {
+    const lines = [...blk.matchAll(/<div class="i\d[a-z]?">([\s\S]*?)<\/div>/g)].map((m) => m[1].replace(/\s+/g, " ").trim());
+    if (!lines.length) throw new Error("franklin: a verse block with no lines: " + blk.slice(0, 80));
+    return "<blockquote><p>" + lines.join("<br>") + "</p></blockquote>";
+  };
+  want("verse blocks", 13, /<div class="poem2?">/g);
+  h = pgTakeDivs(h, "poem2?", verse);
+  want("epitaph lines", 23, /<div class="center_small2">/g);
+  h = h.replace(/<div class="center"><span class="smcap2">Josiah\s+Franklin<\/span>,<\/div>((?:\s*<div class="center_small2">[\s\S]*?<\/div>){23})/, (w, rest) =>
+    "<blockquote><p>" + ["Josiah Franklin,"].concat([...rest.matchAll(/<div class="center_small2">([\s\S]*?)<\/div>/g)]
+      .map((m) => m[1].replace(/\s+/g, " ").trim())).join("<br>") + "</p></blockquote>");
+  want("epitaph lines left over", 0, /<div class="center_small2">/g);
+  want("virtues' names", 13, /<p class="three"><span class="smcap">\d+\. [A-Z][a-z]+\.?<\/span>(?:<br ?\/?>\s*)?<\/p>/g);
+  h = h.replace(/<p class="three"><span class="smcap">(\d+\. [A-Z][a-z]+\.?)<\/span>(?:<br ?\/?>\s*)?<\/p>/g, "<h6>$1</h6>");
+  want("small centred heads", 2, /<div class="center">(?:<i>Form of the pages\.<\/i>|"<span class="smcap">Advertisement<\/span>\.)<\/div>/g);
+  h = h.replace(/<div class="center">(<i>Form of the pages\.<\/i>|"<span class="smcap">Advertisement<\/span>\.)<\/div>/g, "<h6>$1</h6>");
+  want("quotations set apart", 3, /<p class="one">/g);
+  h = h.replace(/<p class="one">([\s\S]*?)<\/p>/g, "<blockquote><p>$1</p></blockquote>");
+  return h;
+}
+
 /* ============================================================
    A GUTENBERG HTML EDITION WITH ITS NOTES COLLECTED AT THE END     (layout: "pglinknote")
    ============================================================
@@ -38463,6 +39594,181 @@ function extractPgLinknote(h, BOOK, warn) {
   });
   const orphan = Object.keys(notes).filter((k) => !cited.has(k));
   if (orphan.length) warn("note(s) " + orphan.join(", ") + " printed but never cited");
+  return { chapters: out, counts: c };
+}
+
+/* ============================================================
+   A HISTORY FROM ITS MANUSCRIPT, IN A GUTENBERG FILE OF 1898     (layout: "bradford")
+   ============================================================
+   Nov 2026, adding Bradford's Of Plymouth Plantation. Wikisource has no transcription (its author page
+   names only a scan), so the text is Project Gutenberg's proofread transcription (ebook 24950) of the
+   Commonwealth of Massachusetts' 1898 printing "from the original manuscript". One file (`url`, read as
+   `charset` — it is ISO-8859-1 — and cached as `en-page.html`), which neither `pgchapters` (no
+   `<hr class="chap">`, no numeral heads) nor `pglinknote` (no chapter divs) can read. What it settled,
+   each a quiet failure if missed:
+   · THE FILE IS TWO BOOKS. The first ninety pages are the 1897 proceedings of the manuscript's return
+     (the Senate journal, the Consistory Court's decree, three addresses); Bradford's history runs from
+     the `Of_Plimoth_Plantation` anchor to the `INDEX` anchor. Both must be found once, or it throws.
+   · THE DIVISIONS are the printed heads, checked as a run: Book I's ten chapter `<h3>`s (anchors
+     `BOOK.bookOne`), then Book II's years (`<a name="a1620">` …, `BOOK.years`), then the Appendix's
+     `<h2>`. A missing or reordered anchor THROWS. The year heads are dropped (the tab names them) — except
+     the last, "Anno 1647. And Anno 1648.", under which Bradford wrote nothing: it stands at the foot of
+     1646 as a head line, where the manuscript leaves it.
+   · THE NOTES are lettered A … FB and keyed by their serial (`Footnote_EZ_156` → 156), renumbered from 1
+     per division in citing order. A marker's `<a … href>` may break across a line, so it is matched over
+     whitespace.
+   · THE MANUSCRIPT'S PAGE NUMBERS stand in the text as bare "[54]" (the transcriber's note says so), 360
+     of them, besides the printed pages in `pagenum` spans. Both go, counted; the manuscript's are checked
+     to run upwards, and the space a removed number leaves before a stop is closed ("any [228]. But").
+     The square brackets the 1898 editors put round a supplied word ("[it]", "[children]") stay.
+   · LETTER FURNITURE is all `<div>`s, which the tag strip would unwrap into text outside every paragraph:
+     each closing (some set as a `center` div), signature, date line, `left` / `right` line and multi-name signature (its `<br>`s kept)
+     becomes a paragraph; a `blockquot` becomes a `<blockquote>`. The two signature TABLES (summary
+     "signature …") become a paragraph per cell; the accounts table of 1631 is kept as a `bk-table`.
+   · THE APPENDIX'S MARGINAL FIGURES (`sidenote`, the number of each household's people) are set in bold
+     at the head of the paragraph they stand beside; two in a row are kept together.
+   · ENTITIES: numeric ones (the combining overline of `com̄one`, the macrons of `ē` / `ā`) are written as
+     characters, named ones from `PG_ENTITIES`; an unknown one is REPORTED. `<ins title="hh">` (the
+     transcriber's note on a symbol) is unwrapped; the one `<sub>li</sub>` passes as "li". */
+function extractBradford(h, BOOK, warn) {
+  const c = { notes: 0, marks: 0, pages: 0, ms: 0, figures: 0, letters: 0, side: 0, sigCells: 0, tables: 0, quotes: 0 };
+  h = h.replace(/&#(\d+);/g, (w, d) => String.fromCharCode(+d)).replace(/&([a-z]+);/g, (m, e) => {
+    if (e === "amp" || e === "lt" || e === "gt" || e === "quot") return m;
+    if (PG_ENTITIES[e] !== undefined) return PG_ENTITIES[e];
+    if (e === "ntilde") return "ñ";
+    if (e === "uacute") return "ú";
+    warn("an entity the edition uses and this reader does not know: " + m);
+    return m;
+  });
+  const once = (needle, what) => {
+    const a = h.indexOf(needle);
+    if (a < 0 || h.indexOf(needle, a + 1) >= 0) throw new Error("bradford: " + what + " is not in the file exactly once");
+    return a;
+  };
+  const from = h.lastIndexOf("<h2", once('id="Of_Plimoth_Plantation"', "the history's anchor"));
+  const to = h.lastIndexOf("<h2", once('id="INDEX"', "the index's anchor"));
+  /* the notes, after the index, keyed by serial */
+  const notes = {};
+  const fnAt = h.indexOf('<div class="footnotes">');
+  if (fnAt < 0) throw new Error("bradford: the notes' division is missing");
+  pgTakeDivs(h.slice(fnAt), "footnote", (blk) => {
+    c.notes++;
+    const k = /id="Footnote_[A-Z]+_(\d+)"/.exec(blk);
+    if (!k) { warn("a note is printed without its anchor: " + pgFlat(blk).slice(0, 60)); return ""; }
+    const t = blk.replace(/<a (?:name="[^"]*" )?id="Footnote_[^"]*"[^>]*>\s*<\/a>\s*<a href="#FNanchor_[^"]*"[^>]*>\s*<span\s+class="label">[^<]*<\/span>\s*<\/a>/, "");
+    const paras = [...t.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map((m) => pgFlat(m[1])).filter(Boolean);
+    if (!paras.length) warn("note " + k[1] + " came back empty");
+    notes[k[1]] = paras.join("<br><br>");
+    return "";
+  });
+  const body = h.slice(from, to);
+  /* the cuts, each checked */
+  const at = (needle, what) => {
+    const a = body.indexOf(needle);
+    if (a < 0) throw new Error("bradford: " + what + " (" + needle + ") is not in the history");
+    return a;
+  };
+  const cuts = [{ at: 0 }];
+  BOOK.bookOne.slice(1).forEach((id) => cuts.push({ at: body.lastIndexOf("<h3", at('id="' + id + '"', "a chapter head")) }));
+  const book2 = body.lastIndexOf("<h2", at('id="The_2_Booke"', "Book II's head"));
+  BOOK.years.forEach((y, i) => cuts.push({ at: i ? body.lastIndexOf("<p", at('id="a' + y + '"', "a year head")) : book2, year: y }));
+  const app = body.lastIndexOf("<h2", at('id="APPENDIX"', "the Appendix's head"));
+  cuts.push({ at: app });
+  for (let i = 1; i < cuts.length; i++)
+    if (!(cuts[i].at > cuts[i - 1].at)) throw new Error("bradford: division " + (i + 1) + "'s head is out of order");
+  let lastMs = 0;
+  const out = cuts.map((cut, i) => {
+    const n = i + 1;
+    let s = body.slice(cut.at, i + 1 < cuts.length ? cuts[i + 1].at : body.length);
+    /* the markers first, before any link is unwrapped */
+    s = s.replace(/<a\s+name="FNanchor_[^"]*"\s+id="FNanchor_[^"]*"><\/a>\s*<a\s+href="#Footnote_[A-Z]+_(\d+)"\s+class="fnanchor">\[[A-Z]+\]<\/a>/g,
+      (w, k) => { c.marks++; return '<sup class="fn" data-fn="' + k + '"></sup>'; });
+    if (/fnanchor/.test(s)) warn("division " + n + ": a note marker was not recognised");
+    /* a page mark's tag may break across a line (`<span\n class="pagenum">`) */
+    c.pages += (s.match(/<span\s+class="pagenum">/g) || []).length;
+    s = s.replace(/<span\s+class="pagenum">[\s\S]*?<\/span>/g, "");
+    s = pgTakeDivs(s, "figcenter", () => { c.figures++; return ""; });
+    s = s.replace(/<hr\b[^>]*>/g, "");
+    /* the heads: every <h2>/<h3> goes (the tab names the division); a year head is the first paragraph */
+    s = s.replace(/<h([23])\b[^>]*>[\s\S]*?<\/h\1>/g, "");
+    s = s.replace(/<p class="center">\s*<b>Of Plimoth Plantation\.<\/b>\s*<\/p>/, "");
+    s = s.replace(/<p>\s*<\/p>/g, "");
+    if (cut.year && cut.year !== BOOK.years[0]) {
+      const y = /^\s*<p class="center(?: break)?">([\s\S]*?)<\/p>/.exec(s);
+      if (!y || !/id="a\d{4}"/.test(y[1])) throw new Error("bradford: the year head of " + cut.year + " is not a centred paragraph");
+      s = s.slice(y[0].length);
+    }
+    if (cut.year === BOOK.years[0]) {
+      const y = /<p class="center break">\s*<i><a name="a1620"[^>]*><\/a>[\s\S]*?<\/p>/.exec(s);
+      if (!y) throw new Error("bradford: the head of 1620 was not found");
+      s = s.replace(y[0], "");
+    }
+    s = s.replace(/<a\s+name="a1647"[^>]*><\/a>/, "@@LASTHEAD");
+    s = s.replace(/<\/?a\b[^>]*>/g, "");
+    /* the manuscript's page numbers */
+    s = s.replace(/(\s*)\[(\d{1,3})\](\s*)(?=(.))/g, (w, a, num, b, next) => {
+      c.ms++;
+      /* Bradford numbered his pages himself, not always accurately: [16] stands twice in chapter 4 */
+      if (+num < lastMs || (+num === lastMs && num !== "16")) warn("division " + n + ": the manuscript's page " + num + " follows page " + lastMs);
+      lastMs = +num;
+      if (/[.,;:)]/.test(next) && !b) return "";
+      return a || b ? " " : "";
+    });
+    /* the letters' furniture */
+    s = pgTakeDivs(s, "sidenote", (blk) => { c.side++; return "@@SIDE" + pgFlat(blk) + "@@"; });
+    s = s.replace(/(?:@@SIDE[^@]*@@\s*)+<p>/g, (w) => "<p><b>" + [...w.matchAll(/@@SIDE([^@]*)@@/g)].map((m) => m[1]).join(" ") + "</b> ");
+    if (/@@SIDE/.test(s)) warn("division " + n + ": a marginal figure stands beside no paragraph");
+    s = s.replace(/<table summary="signature[^"]*"[^>]*>([\s\S]*?)<\/table>/g, (w, t) =>
+      pgRows(t).map((r) => r.filter((x) => x.html).map((x) => { c.sigCells++; return "<p>" + x.html + "</p>"; }).join("")).join(""));
+    s = s.replace(/<table summary="accounts"[^>]*>[\s\S]*?<\/table>/g, (t) => {
+      c.tables++;
+      return "<p>@@BTAB" + Buffer.from('<div class="bk-table"><table>' + pgRows(t).map((r) => "<tr>" +
+        r.map((x) => "<td>" + x.html + "</td>").join("") + "</tr>").join("") + "</table></div>").toString("base64") + "@@</p>";
+    });
+    if (/<table\b/.test(s)) warn("division " + n + ": a table this reader does not know");
+    /* the commissioners' names of 1643 stand in an unclassed, indented block: a signature block like the rest */
+    s = s.replace(/<div style="margin:1em 10%;">/g, '<div class="ltr_sig_blk">');
+    /* and three closing lines of the letters of 1627 are indented by a bare style: lines like the rest */
+    s = s.replace(/<div style="margin-left:\d+em;">/g, '<div class="left">');
+    const line = "closing|center|ltr_sig|ltr_sig_multi|ltr_dt_lt|ltr_dp_lt|left|right";
+    s = pgTakeDivs(s, line, (blk) => {
+      const inner = blk.replace(/^<div[^>]*>/, "").replace(/<\/div>\s*$/, "");
+      if (/<div\b/.test(inner)) { warn("division " + n + ": a letter line holds a block: " + pgFlat(blk).slice(0, 60)); }
+      c.letters++;
+      return "<p>" + inner + "</p>";
+    });
+    s = pgTakeDivs(s, "ltr_sig_blk", (blk) => blk.replace(/^<div[^>]*>/, "").replace(/<\/div>\s*$/, ""));
+    s = pgTakeDivs(s, "blockquot", (blk) => { c.quotes++; return "<blockquote>" + blk.replace(/^<div[^>]*>/, "").replace(/<\/div>\s*$/, "") + "</blockquote>"; });
+    if (/<div\b/.test(s)) warn("division " + n + ": a block this reader does not know: " + (s.match(/<div\b[^>]*>/) || [""])[0]);
+    s = s.replace(/<!--[\s\S]*?-->/g, "");
+    if (/<img\b/.test(s)) warn("division " + n + ": a picture outside a figure block");
+    /* the blocks, whitespace collapsed, as `pgchapters` sets them */
+    s = stripTags(s);
+    s = s.replace(/\s+/g, " ").replace(/\s*<br>\s*/g, "<br>");
+    s = s.replace(/<p>(?:\s|<br>)*/g, "<p>").replace(/(?:\s|<br>)*<\/p>/g, "</p>").replace(/<p><\/p>/g, "");
+    s = s.replace(/\s*(<\/?(?:p|blockquote)\b[^>]*>)\s*/g, "$1");
+    s = s.replace(/<blockquote><\/blockquote>/g, "");
+    s = s.replace(/(<\/p>|<\/blockquote>)(?=<)/g, "$1\n").replace(/(<blockquote>)(?=<p)/g, "$1\n").trim();
+    s = s.replace(/<p>@@LASTHEAD/g, '<p class="bk-head">');
+    s = s.replace(/<p>@@BTAB([A-Za-z0-9+/=]+)@@<\/p>/g, (w, b) => Buffer.from(b, "base64").toString());
+    if (/@@/.test(s)) warn("division " + n + ": a placeholder was left in the text");
+    const loose = s.replace(/<p\b[^>]*>[\s\S]*?<\/p>|<div class="bk-table">[\s\S]*?<\/div>|<\/?blockquote>/g, "").trim();
+    if (loose) warn("division " + n + ": text outside every paragraph: " + loose.slice(0, 80));
+    /* the notes, renumbered from 1 per division */
+    const seen = [], map = {};
+    s = s.replace(/<sup class="fn" data-fn="([^"]+)"><\/sup>/g, (w, k) => {
+      if (!map[k]) {
+        if (notes[k] === undefined) { warn("division " + n + " cites a note " + k + " that is not printed"); return ""; }
+        seen.push(notes[k]); map[k] = seen.length; notes[k + "@"] = 1;
+      }
+      return '<sup class="fn" data-fn="' + map[k] + '"></sup>';
+    });
+    return { n, html: s, notes: seen };
+  });
+  /* note A (on Charles Francis Adams) belongs to the proceedings of 1897, which this book does not carry */
+  const orphan = Object.keys(notes).filter((k) => !/@$/.test(k) && !notes[k + "@"]);
+  c.uncited = orphan.length;
+  if (orphan.join() !== "1") warn("note(s) " + orphan.join(", ") + " printed but never cited (only note 1, the proceedings', should be)");
   return { chapters: out, counts: c };
 }
 
@@ -41701,6 +43007,37 @@ async function fetchEnglish() {
     return writeEnglish(chapters, warnings);
   }
 
+  /* Tocqueville's two etexts — see the block above extractTocqueville. Cached whole, a file per volume. */
+  if (BOOK.layout === "tocqueville") {
+    const warn = (m) => warnings.push(m);
+    const vols = [];
+    for (let v = 0; v < BOOK.urls.length; v++) {
+      const cf = path.join(CACHE, "en-vol" + (v + 1) + ".html");
+      if (!FORCE && fs.existsSync(cf)) vols.push(fs.readFileSync(cf, "utf8"));
+      else {
+        const raw = await fetchText(BOOK.urls[v]);
+        fs.mkdirSync(CACHE, { recursive: true });
+        fs.writeFileSync(cf, raw);
+        vols.push(raw);
+        await sleep(500);
+      }
+    }
+    const g = correctGot(extractTocqueville(vols.map((x) => x.replace(/\r\n?/g, "\n")), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " divisions (" + c.parts + " of the etext's parts joined to their chapters), " +
+      c.notes + " notes (" + c.marks + " markers, " + c.inline + " set inline, " + c.longNotes + " of several blocks, " +
+      c.late + " printed before its marker), " + c.summaries + " chapter summaries and " + c.heads + " subheads set as head " +
+      "lines, " + c.runOn + " run-on paragraph(s) taken back out of a note, " + c.verse + " verse block(s); the " +
+      "Constitution after the appendix " + (c.cut ? "left out" : "NOT FOUND"));
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
+
   if (BOOK.layout === "pgchapters") {
     const warn = (m) => warnings.push(m);
     const vols = [];
@@ -41716,7 +43053,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +
@@ -42068,6 +43405,31 @@ async function fetchEnglish() {
   }
   /* PETRIE'S EGYPTIAN TALES — one plain-text file, cached whole; see the block above extractEgtales. */
   /* ONE PIECE OF A GUTENBERG HTML FILE — see the block above extractPgSlice. One part, one fetch, cached. */
+  if (BOOK.layout === "bradford") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-page.html");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else {
+      raw = new TextDecoder(BOOK.charset || "utf-8").decode(await fetchBuffer(BOOK.url));
+      fs.mkdirSync(CACHE, { recursive: true });
+      fs.writeFileSync(cf, raw);
+    }
+    const g = correctGot(extractBradford(raw.replace(/\r\n?/g, "\n"), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers; " + c.uncited +
+      " belonging to the 1897 proceedings left out), " + c.quotes + " quoted block(s), " + c.letters +
+      " letter line(s) and " + c.sigCells + " signature cell(s) set as paragraphs, " + c.tables + " table(s) kept, " +
+      c.side + " marginal figure(s) set in bold, " + c.figures + " figure(s) left out, " + c.pages +
+      " printed page mark(s) and " + c.ms + " manuscript page number(s) removed");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
   if (BOOK.layout === "pgslice") {
     const warn = (m) => warnings.push(m);
     const cf = path.join(CACHE, "en-page.html");
@@ -42085,6 +43447,34 @@ async function fetchEnglish() {
     chapters.push({ n: 1, t: titles[1] || chapterTitle(1), p: partOf(1), html: got.html, notes: [] });
     console.log("  1 part, " + c.paras + " paragraphs (" + c.right + " set to the right), " + c.italics +
       " italic passage(s); " + c.blank + " blank paragraph(s) dropped");
+    return writeEnglish(chapters, warnings);
+  }
+  /* THE JOURNALS OF LEWIS AND CLARK — one plain-text Gutenberg file of dated entries, decoded as Latin-1
+     (`charset`) and cached decoded; the tabs are its months. See the block above extractLewisClark. */
+  if (BOOK.layout === "lewisclark") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-text.txt");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else {
+      raw = new TextDecoder(BOOK.charset || "utf-8").decode(await fetchBuffer(BOOK.url));
+      fs.mkdirSync(CACHE, { recursive: true }); fs.writeFileSync(cf, raw);
+    }
+    raw = correctRaw(raw.replace(/\r\n?/g, "\n"));
+    const got = extractLewisClark(raw, BOOK, warn);
+    const c = got.counts;
+    if (got.chapters.length !== BOOK.chapters.length)
+      warn("the transcription yields " + got.chapters.length + " tabs; the entry expects " + BOOK.chapters.length);
+    got.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: [] });
+    });
+    console.log("  " + chapters.length + " tabs, " + c.entries + " entries (" +
+      Object.entries(c.writers).map(([w, n]) => w + " " + n).join(", ") + "), " + c.paras + " paragraphs, " +
+      c.lists + " list or table block(s), " + c.breaks + " line break(s) kept; " + c.fractions +
+      " run-together fraction(s) spaced, " + c.dashes + " dash(es), " + c.blanks + " blank(s) left by the writers");
     return writeEnglish(chapters, warnings);
   }
   if (BOOK.layout === "egtales") {
@@ -42360,9 +43750,12 @@ async function fetchEnglish() {
        string still means exactly what it always did, so no shipped book's config is touched. */
     const pageNames = [].concat(BOOK.page(n));
     const warn = (m) => warnings.push(BOOK.chapterWord + " " + n + ": " + m);
-    /* A page cut into several parts is fetched once and kept for the run (see `cut`). */
+    /* A page cut into several parts is fetched once and kept for the run (see `cut`). `parseText` may also be a
+       FUNCTION of the part (Nov 2026, the Federalist): a string renders that wikitext in place of the part's page,
+       null fetches the page as usual — for a wiki page whose transclusion leaves out some of its own scan. */
+    const partText = typeof BOOK.parseText === "function" ? BOOK.parseText(n) : BOOK.parseText;
     let h = (BOOK.cut || BOOK.prep === "cotus") ? (CUT_PAGES[pageNames[0]] = CUT_PAGES[pageNames[0]] || await api(pageNames[0]))
-      : BOOK.parseText ? (CUT_PAGES[pageNames[0]] = CUT_PAGES[pageNames[0]] || await apiText(BOOK.parseText, pageNames[0]))
+      : partText ? (CUT_PAGES[pageNames[0]] = CUT_PAGES[pageNames[0]] || await apiText(partText, pageNames[0]))
       : await api(pageNames[0]);
     /* ONE RUN OF SCAN PAGES, SEVERAL CHAPTERS (Nov 2026, the Book of the Dead): see `cutAtHeadings`. */
     if (BOOK.cutHeads) h = cutAtHeadings(h, n, BOOK, warn);
@@ -42381,6 +43774,7 @@ async function fetchEnglish() {
     if (BOOK.prep === "kant") h = kantPrep(h, warn);
     if (BOOK.prep === "euclid") h = euclidPrep(h, warn);
     if (BOOK.prep === "paine") h = painePrep(h, warn);
+    if (BOOK.prep === "federalist") h = federalistPrep(h, warn);
     if (BOOK.prep === "cotus") h = cotusPrep(h, n, warn);
     if (BOOK.prep === "rights") h = rightsPrep(h, warn);
     if (BOOK.prep === "ebbinghaus") h = ebbinghausPrep(h, warn);
@@ -42870,7 +44264,10 @@ function writeEnglish(chapters, warnings) {
   if (BOOK.verseNewlines) versifyNewlines(chapters);
   if (BOOK.lineBlocks) lineateBlocks(chapters);
   wrapLooseText(chapters);
-  joinBrokenParas(chapters);
+  /* `keepParas` (Nov 2026, the Journals of Lewis and Clark): every paragraph break in the source is a blank line
+     the writer's text put there, and journals that seldom close a sentence open half their paragraphs on a
+     lowercase word after one that ends on a word — exactly the seam this pass reads as a page-turn. */
+  if (!BOOK.keepParas) joinBrokenParas(chapters);
 
   /* THE LAST STEP: the audit's emendations and the shelf's house form (Nov 2026) — see
      .claude/book-emend.js, which owns both and is also the tool that brings an already-shipped

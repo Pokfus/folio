@@ -94,6 +94,23 @@ book added later will meet the same traps.
   Speculative Philosophy, Socius, Coriolanus the play, Spencer's evolutionary psychology, Kant's transcendentalism);
   `glossOffIn` for Providence, Ethics, Logic and London where one section means a book or God. Excerpt: "Consciousness,
   then, does not appear to itself chopped up in bits" (IX). Not included: title pages, dedication, contents, index.
+  `tocqueville-democracy-in-america` (~1.9 MB, **97 sections** — the first volume's Introductory Chapter, chapters
+  I–XVIII and Conclusion; the Preface to the Second Part; the second volume's 75 chapters, numbered afresh in each of
+  its four parts; and the appendix A–Z as one section — **352 notes**, Tocqueville's and the translator's; Henry Reeve's
+  translation, no original). **From Project Gutenberg's etexts of 1997** (ebooks 815 and 816, typed by David Reed):
+  Wikisource has no full transcription. **Neither file names its printing**: Volume I's title page copies the 1835
+  Saunders and Otley one, but notes dated 1861, 1874 and 1875 and a census of 1890 show a later printing, so the
+  edition line says only that. Read by the new `tocqueville` layout (`docs/library-importer.md`, last section): the
+  etext's own "Part I/II…" splits joined back into 24 chapters, numerals checked as runs, the `*a` markers paired with
+  their letter-keyed notes (14 set inline, 36 running over several blocks, one printed before its marker), 12 chapter
+  summaries and 136 title-case subheads set as `bk-head`. Volume II's divisions keep the etext's names — "Book Two" in
+  two Sections, "Book Three", "Book Four" — as the `parts`, and the front matter says so. **Left out**: title pages,
+  contents, and the Constitution printed after the appendix (on the shelf as `us-constitution`). Eight emendations
+  (`enlighthned`, `numver` ×2, `obtects`, `jurisprudene`, `feeblerratio`, `changey`, a doubled "Of The" in a subhead).
+  Licence: Tocqueville d. 1859, Reeve d. 1895 — no limit. Colour `#3C1227` (13.3 from Beowulf; 19 or more from every
+  political book read beside it). Gloss-offs in `.claude/book-gloss-off.json` (12 book-wide — divine Providence,
+  James Madison, Cambridge MA, state law digests, Racine's *Britannicus* … — and Swiss cantons, Abraham Small and the
+  tyranny of the majority per section). Excerpt: the "immense and tutelary power" (Book Four, VI).
   `jerome-letters` (~1.8 MB, **150 letters**, one to a tab, Vallarsi's numbering — `chapterWord: "Letter"`, **~4,000
   notes**, the edition's; **no original**). W. H. Fremantle's translation, with G. Lewis and W. G. Martley, Nicene and
   Post-Nicene Fathers, Second Series, vol. VI, 1893, typed onto Wikisource one page per letter (`body: "plain"`, the
@@ -298,6 +315,20 @@ book added later will meet the same traps.
   (Thorndike d. 1949). Colour `#724560` (13.2: the Classic of Poetry and Plato nearest; James 66.3, Freud 36.7, Darwin
   41.9 — the sweep's joint-best violet stood 18.9 from James). `glossOff`: 8 keys (two box names, KKK and Delta; Stanley
   Hall; a stock John Smith; titles) — see the comment on the app.js entry. Excerpt: the cat in the box, chapter II.
+  `franklin-autobiography` (~370 KB, **19 chapters** — Pine's division and titles; Franklin's manuscript has none —
+  **117 notes**, Pine's, renumbered per chapter; no original). **From Project Gutenberg** (ebook 20203, Frank Woodworth
+  Pine's edition, Henry Holt, 1916, which prints Bigelow's text); Wikisource's copy is `{{no source}}`, cut into sixty
+  arbitrary sections (Nov 2026). Read from the pglaf mirror while gutenberg.org was down (the URL `urls` names). Read by
+  `pgchapters` after `prep: "franklin"` (`docs/library-importer.md`): drop caps restored from their pictures' alt
+  text, 30 figures and facsimiles left out with their captions, verse and the parents' epitaph as quotations, the
+  virtues as head lines, the scheme of the day rebuilt as one table, two slips in the camp-stores list put back
+  (checked against ebook 148). Pine leaves out the Abel James and Vaughan letters (his note says so); his
+  Introduction, the appendix and the bibliography are not imported (the front matter says so). One emendation
+  ("conversation.Examination"). Licence: Franklin's text everywhere; Pine's notes public domain in the US (1916) —
+  the rights box claims no more. Colour `#00305D` (13.3 from Pausanias; 25.7 or more from Paine, Jefferson,
+  Washington, Douglass, Rousseau and Voltaire). `glossOff`: 26 keys (namesakes — Mr. Canton, Mr. Onion, Lord
+  Baltimore, William Bradford the printer; Virginia's Alexandria and Pennsylvania's York; titles; pre-1801 states) —
+  see the comment on the app.js entry.
   `freud-interpretation-of-dreams` (~1.2 MB, **8 chapters**, `chapterWord: "Chapter"` — Freud's seven and his Literary
   Index — **182 notes**, Freud's and Brill's; **no original**: de.wikisource has no Die Traumdeutung, and Brill
   translated the third edition, 1911). A. A. Brill's first English translation, Macmillan, New York, 1913, validated on
@@ -343,6 +374,12 @@ book added later will meet the same traps.
   (Westcar_Papyrus, The_Eloquent_Peasant, Tale_of_the_Shipwrecked_Sailor, Story_of_Sinuhe) to it. Excerpt: the
   serpent's coming, the Shipwrecked Sailor. Not included: the introduction (it introduces both series), the index,
   Tristram Ellis's illustrations.
+  `lewis-clark-journals` (~3.5 MB, **30 tabs**, a month each — `chapterWord: "Month"`, `parts` = 1804 / 1805 / 1806;
+  July–August 1806 is two tabs, Lewis's journal and then Clark's, as the file gives them; ~1,620 entries under the
+  transcriber's "[Clark, May 14, 1804]" heads, set as a `bk-head`; no notes, no original). Project Gutenberg ebook 8419,
+  the 2012 file, which names no printed edition and is not Thwaites's (it has Clark's field notes, found 1953); cleared by
+  Gutenberg as public domain in the US, which is all the rights line claims. `layout: "lewisclark"` (docs/library-importer.md,
+  last section). The writers' spelling is the text: `book-spell`'s 4,000 words are theirs; one emendation.
   `douglass-narrative` (~224 KB, **14 sections** — Garrison's Preface, Phillips's Letter, chapters I–XI and the
   Appendix, so a tab runs two ahead of the chapter; `chapterWord: "Section"` — **4 notes**, Douglass's own; no original).
   The first edition, the Anti-Slavery Office, Boston, 1845, validated on Wikisource (Index `Progress=T`, every page
@@ -407,6 +444,14 @@ book added later will meet the same traps.
   Archive's mirror of the ebook. New **`layout: "pgslice"`** (one Gutenberg HTML file, Latin-1, cut from the
   Address's `<h2>` to the signature). Colour `#002D84`. `glossOff`: 4 keys. Excerpt: "steer clear of permanent
   alliances".
+  `federalist-papers` (~1.1 MB, **84 parts**, 66 notes, no original). Henry B. Dawson's edition of 1863, reprinted
+  from the newspapers, VALIDATED on Wikisource (756 pages at level 4) — chosen over Gideon's 1818 (73 essay pages raw
+  OCR, Nos. 84–85 untranscluded), Ford's 1898 (not proofread) and Gutenberg's ebook 1404 (no printing named). Dawson's
+  ORDER AND NUMBERS are the newspapers': from his XXIX they differ from the modern (M'Lean's) numbers, his XXXI is modern
+  32 and 33 in one, and he has no LXXVII — so 84 parts, each titled with his number and the modern one where they
+  differ (`FEDERALIST_DAWSON` / `FEDERALIST_MODERN`, checked against Gutenberg's openings). New `prep: "federalist"`
+  (the navbox, the PUBLIUS signature, a reader's annotation) and a per-part `parseText` for No. XXXIV, whose wiki page
+  leaves out its own last paragraph (`library-importer.md`). Colour `#99151B`. `glossOff`: 19 keys. No excerpt.
   `hobbes-leviathan` (~1.2 MB, **49 sections** — Hobbes's Introduction, chapters I–XLVII and the Review and
   Conclusion, so a tab runs one ahead of the chapter, whose numeral opens each title; `chapterWord: "Section"` —
   **no notes**, no original; the first edition, the 'Head' issue, Andrew Crooke, London, 1651, proofread on

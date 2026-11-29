@@ -3229,6 +3229,25 @@ section heads over Articles I–IV), `node .claude/fetch-book.js us-bill-of-righ
 `node .claude/fetch-book.js washington-farewell-address --force` (51 paragraphs, 2 set to the right), then
 `node .claude/book-audit.js`.
 
+## `prep: "federalist"` and a per-part `parseText` — Dawson's Federalist (Nov 2026)
+
+The text is Henry B. Dawson's edition of 1863 (validated on Wikisource), in HIS order and under his numbers, which are
+the newspapers': `FEDERALIST_DAWSON` (I–LXXVI, then M'Lean's LXXVIII–LXXXV; he has no LXXVII) and beside it
+`FEDERALIST_MODERN`, the modern number each title gives where the two differ (his XXXI is modern 32 and 33 in one).
+The table was checked essay by essay against the opening words of Gutenberg's modern-numbered ebook 1404, and every
+part's length against it (the gaps are Gutenberg's inline footnotes and alternate readings, and one paragraph of No. 6
+that Dawson's newspaper text does not have — read off the scan).
+- `prep: "federalist"` (`federalistPrep`, raw page) cuts the `{{Federalist Papers}}` navbox at the foot of every page
+  (it follows an empty `<table class="ws-noexport">`; missed, it is a loose line "1 | 2 | … | 85"), sets the
+  right-aligned `PUBLIUS.` as a plain paragraph (expects one per part), and drops a Wikisource reader's annotation
+  (`<ref group="s">`, a marker "[s 1]" with no note — No. XIX).
+- **`parseText` may be a function of the part**: a string renders that wikitext in place of the part's page, `null`
+  fetches the page. Dawson's No. XXXIV page stops at section `XXXIV` and leaves out `XXXIVa` (its last paragraph and
+  signature), moved by the wiki's editors to suit the modern numbering; part 34 transcludes djvu pp. 366–374 whole.
+
+Re-run after touching: `node .claude/fetch-book.js federalist-papers --force` (84 parts, no warnings but "a reader's
+annotation [s N] dropped" on Part 19; Part 34 ends on PUBLIUS), then `node .claude/book-audit.js`.
+
 ## The `novgorod` layout — annals read off an ABBYY export's character boxes (Nov 2026, the Chronicle of Novgorod)
 
 `layout: "novgorod"` → `extractNovgorod` (with `novgorodPages`, `novgorodLineText`, `novgorodQuotes`).
@@ -3261,3 +3280,96 @@ raised figures as `^`, `*`, `"`, `'`, a digit or nothing — so the importer rea
 - Re-run after touching: `node .claude/fetch-book.js novgorod-chronicle` (reads the cache) and
   `node .claude/test-library.js` (`novgorodChecks`). Any change to how body lines are read can renumber the
   candidates on a leaf and invalidate `marks` — the table-length check catches it.
+
+## `prep: "franklin"` — an old Gutenberg file reshaped into the `pgchapters` form (Nov 2026, Franklin's Autobiography)
+
+Pine's edition (Gutenberg ebook 20203, 1916) is a 2006 file: ASCII with named entities, attributes wrapped across
+lines, self-closing anchors. `franklinPrep` rewrites it into James's form before `extractPgChapters` runs, every
+rewrite counted and throwing on a mismatch (35 rules, 19 heads, 20 drop caps, 119 notes and markers, 13 verse
+blocks, 23 epitaph lines, 13 virtues, one caption left). What it settled, each a quiet failure if missed:
+- **The drop caps are pictures** (`<img alt="block-D">` then "EAR SON"): the letter is read off the alt text, or the
+  book opens on "EAR SON" and every chapter loses its first letter.
+- **A `center_caption` is not always a caption**: it is dropped only beside a figure (after it, or — the almanac —
+  before it); the heading of Franklin's address "To the inhabitants of the Counties…" is one too, and kept.
+- **A facsimile is a picture set in a TABLE** (the Courant, the Gazette, the almanac), made a figure first, or the
+  reader would keep it as a table of empty cells.
+- **The scheme of the day is six tables with brace pictures between the columns**, rebuilt as one three-column
+  table; the chart of the virtues is kept as it is.
+- **The camp-stores list carries two transcription slips**, checked against ebook 148 (the Harvard Classics):
+  one item split over two rows, and ½ written "1-2"; both put back (eighteen items).
+- Pine's Introduction, the appendix and the bibliography are not imported; chapter 0 is the authored `about`.
+
+Re-run after touching: `node .claude/fetch-book.js franklin-autobiography` (reads the cache; check "19 divisions,
+117 notes … 16 head(s) inside a chapter, 3 table(s) kept, 30 figure(s) left out"), then `node .claude/book-checks.js
+franklin-autobiography`.
+
+## `layout: "tocqueville"` — two Gutenberg etexts of 1997, notes as starred letters (Nov 2026, Democracy in America)
+
+Ebooks 815 and 816 (cached as `en-vol1.html`, `en-vol2.html`) were typed as plain text in 1997 and marked up later by
+two different hands, so neither `pgchapters` (no `<hr class="chap">`, no `Footnote_N_N` anchors) nor `pglinknote` reads
+them. `extractTocqueville` cuts both files at their `<h2>` heads. What it settled, each a quiet failure if missed:
+- **The etext splits long chapters into "Chapter VIII: … —Part III"**, each under its own `<h2>`; parts of one numeral
+  are joined (24), and the numerals are checked as runs I..N in Volume I and in each Book of Volume II, which restart.
+- **A note's marker is a star and a letter in the prose** (`*b`, once `**`) and the note is a `<p class="footnote">`
+  (Vol. I) or `<p class="foot">` (Vol. II) opening "b <br /> [ …" — or, 14 times, set inline as "[Footnote b: …]". The
+  letters restart inside a chapter, so a note goes to the EARLIEST open marker of its letter; one note printed BEFORE
+  its marker's paragraph is matched at the end. **A note's bracket is the only reliable end of it**: 36 notes run on
+  through following blocks of either class (a note whose own `<p>` closes mid-sentence), and 10 notes are followed,
+  inside the same `<p class="footnote">`, by body text after the closing bracket — that text is put back as a
+  paragraph. Brackets are balanced, because a translator's note is itself bracketed ("[[…—Translator's Note.]]").
+- **Volume I's chapter summaries stand under an `<h2>` "Chapter Summary"** and its subheads are typed as plain
+  paragraphs in Title Case: both become `bk-head` lines (a short paragraph with no closing stop, three quarters of
+  its long words capitalised). Chapter IX's head runs over into a paragraph reading "States", which is dropped.
+- The entities are five typographic ones, written as characters; an unknown one is reported. Mather's two lines of
+  verse in the appendix are a `<pre>`, set as one paragraph with `<br>`. Everything after "Constitution Of The United
+  States Of America" in Volume II is left out (counted, and a missing head is reported).
+
+## The `bradford` layout — a history from its manuscript, in a Gutenberg file of 1898 (Nov 2026, Of Plymouth Plantation)
+
+Wikisource has no transcription, so the text is Project Gutenberg 24950 (the Commonwealth of Massachusetts' 1898 printing
+"from the original manuscript"), one ISO-8859-1 file (`url`, `charset`, cached as `en-page.html`; `url` names PGLAF's
+mirror because gutenberg.org was down). `extractBradford` reads it; neither `pgchapters` nor `pglinknote` can. What it
+settled, each a quiet failure if missed:
+- **The file holds two books**: ninety pages of the 1897 proceedings (not carried; their one note, A, is reported as
+  uncited and nothing else may be), then the history from the `Of_Plimoth_Plantation` anchor to `INDEX`.
+- **The cuts are anchors, checked as a run**: Book I's ten `<h3>`s (`bookOne`), Book II's years (`years`, the year head a
+  centred paragraph, dropped), the Appendix's `<h2>`. The empty head "Anno 1647. And Anno 1648." stays at the foot of 1646.
+- **A page mark's tag breaks across lines** (`<span\n class="pagenum">`): matched with `\s+`, or 200-odd printed page
+  numbers survive as bare "[293]" and read as the manuscript's. The manuscript's own "[54]" (246) go too, checked to run
+  upwards ([16] stands twice — Bradford's numbering), and the space before a stop is closed.
+- **Letter furniture is divs** (`closing`, `center`, `ltr_sig*`, `ltr_dt_lt`, `left`, `right`, and three bare `style`
+  divs): each a paragraph; `blockquot` a blockquote; signature tables a paragraph per cell; the 1631 accounts a `bk-table`.
+  The Appendix's marginal household figures (`sidenote`) are set in bold at the head of their paragraph.
+- **A transcriber's placeholder is not the printing**: "[Greek: arsenokoitai]" is a `fixes` row to the Greek of page 470,
+  read off Gutenberg's own page images (`24950-page-images/p0470.png`).
+
+Re-run after touching: `node .claude/fetch-book.js bradford-plymouth-plantation` (cached), check "37 divisions, 158 notes
+(157 markers; 1 …)", "54 marginal figure(s)", "542 printed page mark(s) and 246 manuscript page number(s)", no warnings and
+`fix applied 1x`.
+
+## The `lewisclark` layout — a plain-text Gutenberg file of dated journal entries (Nov 2026, the Journals of Lewis and Clark)
+
+`layout: "lewisclark"` → `extractLewisClark` (with `LC_HEAD`). Gutenberg ebook 8419 (the 2012 file, `8419-8.txt`, Latin-1 —
+`charset`; the 2005 `lcjnl10.txt` on the Internet Archive drops the `--` dashes and several stops) is ~1,620 entries, each
+under the transcriber's bracketed head "[Clark, May 14, 1804]", with no chapters, contents or notes. **Provenance**: the file
+names no printed edition and is not Thwaites's (its first entry is Clark's field note, which Thwaites's vol. 1 lacks — the
+field notes were found in 1953); Gutenberg cleared it as public domain in the US, and the rights line says exactly that.
+What it settled, each a quiet failure if missed:
+- **Every bracketed line must be a head of `LC_HEAD`'s shape**; any other is warned about (a missed head runs two entries
+  into one under the first one's date).
+- **The tabs are months, cut at the heads listed in `lcCuts`** (found in order); `lcSpans` names each tab's months and an
+  entry outside them is warned about. July–August 1806 is TWO tabs: the file gives Lewis's journal from 3 July to 12 August
+  and then Clark's for the same weeks, so the dates run backwards once.
+- **A line under 50 characters followed by another in its block is a hard break** (`<br>`: the date line over an entry,
+  the lines of an order); an indented block is a list or table, a line to a line (its unindented lines are wraps).
+- **A whole number run into a fraction** ("41/2", "13/4") gets a no-break space ("4 1/2"), right whether the page meant 4½
+  or a bearing before a fraction ("N. 551/4 of a mile"); halves, thirds, quarters and eighths only (365 of them).
+- **`keepParas: true`** skips the shared `joinBrokenParas`: every break is a blank line of the source, and journals that
+  seldom close a sentence open most paragraphs on a lowercase word (the first run "joined 43 false breaks" that were real).
+- **The FIRST of Gutenberg's end lines** ("End of the Project Gutenberg EBook" stands above "*** END"); matching only the
+  second shipped the licence inside September 1806.
+- The writers' spelling, doubled words ("on on") and blanks (`____`, or `_° _' _"` for an unfilled latitude) are the
+  journals', not slips: `book-spell`'s 4,000 words are left. One emendation (an underscore keyed for a space).
+
+Re-run after touching: `node .claude/fetch-book.js lewis-clark-journals` (cached), check "30 tabs, 1620 entries (Clark
+1183, Lewis 431, …)", "42 list or table block(s)", "365 run-together fraction(s)" and no warnings, then `node .claude/book-audit.js`.

@@ -205,6 +205,22 @@
     ["Hierakonpolis", [53], "'Hail, thou Nekhen who art in thine egg, thou lord of the goddess Meh-urt' addresses a divine being (the babe in the egg), not the city; chapters 2, 86 and 87 ("]
    ]
   },
+  "bradford-plymouth-plantation": {
+   "off": [
+    ["Starets", "'Pastors, Teachers, & Elders', the ruling elders of a Separatist congregation (Brewster above all) — not the Orthodox spiritual father"],
+    ["Socrates", "'As witneseth Socrates in his 2. booke' on the Arians — Socrates Scholasticus, the church historian of the 5th century, not the philosopher"],
+    ["Plantations_in_the_American_South", "'Plantation' is a colony, Bradford's word for Plymouth and its neighbours ('all the Plantations and Colonies in New-England') — not a slave estate of the South"],
+    ["John_Smith_(explorer)", "'Mr. John Smith, a man of able gifts, & a good preacher', pastor of the Gainsborough church at Amsterdam — John Smyth the Separatist, not the captain of Jamestown"],
+    ["Verginia", "'to bring another parte of them to Verginia', 'cast away on yt coast, not farr from Virginia' — the colony, not the Roman maiden"],
+    ["Lyon", "'a ship caled ye Lyon', Mr. Peirce's ship — not the French city"],
+    ["Falcon", "'Ed: Wilkinson, master of ye Falcon' — a ship, not the bird"],
+    ["William_King_(geologist)", "'Poore William King & my selfe' in Cushman's letter from the ship of 1620 — a fellow passenger, not the Irish geologist of the 19th century"],
+    ["Wolf", "'Wolf: Muscu. loc: com:', Wolfgang Musculus's Loci communes in a list of divines — not the animal"]
+   ],
+   "offIn": [
+    ["Boston", [2, 21], "'passage at Boston in Lincoln-shire' (1607) and Mr. Cottington, 'a Boston man', on John Cotton's charge — Boston in Lincolnshire; the Boston of the later letters and the meetings of the commissioners is the Massachusetts town and stays linked"]
+   ]
+  },
   "breasted-ancient-records": {
    "off": [
     ["Buto", "in 7 of 11 linked chapters \"Buto\" is the goddess (Wadjet, whom Breasted calls Buto): \"beloved of Buto and the souls of Pe\" (ch14), \"Buto, mistress of Pe and Dep"],
@@ -1022,6 +1038,54 @@
     ["Antioch", [1205, 1301], "Antioch of Pisidia: Acts 14 ('Jews from Antioch and Iconium', 'to Lystra, and to Iconium, and Antioch' — the chapter's last mention is the Syrian city) and 2 Ti"],
     ["Lydia", [1207], "Acts 16:14 'a certain woman named Lydia, a seller of purple' — a woman, not the kingdom (the 'Lydians'/'Lydia' of Jeremiah 46 and Ezekiel 30 are the translators"],
     ["Mount_Ararat", [796], "Jeremiah 51:27 'the kingdoms of Ararat, Minni, and Ashchenaz' is the kingdom of Urartu, not the volcano; Genesis 8 (the mountains of Ararat) can stand"]
+   ]
+  },
+  "lewis-clark-journals": {
+   "off": [
+    ["York", "York, Clark's servant, the one enslaved man on the expedition — not the English city"],
+    ["Goat", "the 'goats' of the plains are pronghorns, which the captains called goats or antelopes"],
+    ["Antelope", "the pronghorn of the plains, which the captains called the antelope — not the African antelopes"],
+    ["Cat", "'Cat fish' and the Cat river — not the domestic cat"],
+    ["Dog", "the Dog Plains, the 'Prarie Dog' and the expedition's dog — the entry is the domestication of the dog"],
+    ["Sound", "'found Sound and good' — sound as in unspoiled"],
+    ["Earth", "the White Earth River"],
+    ["Ring_shout", "'a Shout and a Song' — the party's New Year salute, not the African American ring shout"],
+    ["Montu", "'the Day of the Month' — read as the Egyptian god's name"],
+    ["Desert", "'a Desert of Cheries, Plumbs, Raspberries' — a dessert"],
+    ["Martial", "'a Court Martial of 7 of our party' — not the Roman poet"],
+    ["Human_eye", "'The One Eye is the principal Chief' — a Hidatsa chief's name"],
+    ["Shu_(Egyptian_god)", "part of a Clatsop word ('E cu-la a Creek Shu man')"],
+    ["Starets", "the elder tree of the woodlands — not the Russian spiritual elder"],
+    ["Nut_(goddess)", "'the Grass Nut', a plant — not the Egyptian goddess"],
+    ["Corvus_(boarding_device)", "a creek named Corvus after the crow genus — not the Roman boarding bridge"],
+    ["Cataracts_of_the_Nile", "the Great Falls of the Missouri ('the great Cataract') and the Columbia's"],
+    ["Sais,_Egypt", "'he Sais' — says"],
+    ["Jerusalem", "'the Jerusalem Artichoke', a plant"],
+    ["Tar", "the Tarkio, a creek's Indian name ('Tar-ki-o')"],
+    ["Patroon", "a boat's master (French patron) — not the Dutch landholder of New Netherland"],
+    ["Kansas_(state)", "the Kansas nation and river, half a century before the state"],
+    ["Arkansas", "the Arkansas River, thirty years before the state"],
+    ["Madison", "Madison's River and Madison's Cave, named for James Madison — not the Wisconsin city"],
+    ["Louisiana", "the Louisiana Territory under General Wilkinson — the state was admitted in 1812"],
+    ["Turkey", "the bird and Turkey Creek — not the country"],
+    ["Helen_of_Troy", "'Mt. St. Helens', the volcano"],
+    ["Hostis", "'my Hostis' — Clark's hostess, Mrs. Chouteau; not the Roman law term"],
+    ["Lyon", "Mr. Lyon, a supplier at St. Charles — not the French city"],
+    ["Gens", "'Gens de vash' (French, the people of the cow), a nation's name — not the Roman clan"],
+    ["Willow_Run", "a run of water called Willow Run in Montana — not the Michigan factory"],
+    ["Hyphasis", "'Beas wax' — beeswax; not the Indian river"],
+    ["Hungary", "Hungary Creek (hungry) on the Lolo Trail — not the country"],
+    ["Sumer", "'last Sumer' — summer"],
+    ["Slavery_in_ancient_Rome", "'Servis' — service"],
+    ["Plantations_in_the_American_South", "a farm on the lower Missouri — not a Southern plantation"],
+    ["Greece", "'Greece buffalow grease' — grease"],
+    ["Troy", "'oz 17 Grains Troy' — troy weight, not the city"],
+    ["The_Crown", "the crown of a bird's head"],
+    ["Johannes_Gutenberg", "Project Gutenberg, in the About page — not the printer"]
+   ],
+   "offIn": [
+    ["Gold", [0], "Reuben Gold Thwaites, the editor, in the About page; the Gold Cord of the text is right"],
+    ["Silver", [4], "'Silver fish', a fish; the silver ore and cord elsewhere are right"]
    ]
   },
   "livy-history-of-rome": {
@@ -2432,6 +2496,27 @@
     ["Cyrus_the_Great", [2], "'the King's son, Cyrus' who funded the Peloponnesian navy is Cyrus the Younger"],
     ["Messapians", [3], "the Messapians of Book 3 are a tribe of the Ozolian Locrians, not the Iapygian people of Apulia"],
     ["Battle_of_Artemisium", [5], "'the month of Artemisium', a Spartan month in the dating of the treaty"]
+   ]
+  },
+  "tocqueville-democracy-in-america": {
+   "off": [
+    ["Providence", "divine Providence throughout ('bestowed by Providence with an equal hand'); the Rhode Island town is named only in ch3 and its note, after Providence has already been God's twice there"],
+    ["Madison", "James Madison (Jefferson's letters to Madison, 'Washington, Jefferson, Madison, and Monroe') — not the capital of Wisconsin"],
+    ["Cambridge", "the University of Cambridge in Massachusetts (Harvard), so named in the appendix"],
+    ["Digest_(Roman_law)", "digests of American state laws ('the Digest of the Laws of Pennsylvania', Brevard's 'Digest of the Public Statute Law of South Carolina') — not Justinian's"],
+    ["Homo", "the Latin adage 'Homo puer robustus' (Hobbes's 'the wicked man is a sturdy boy') — not the genus"],
+    ["Geological_epoch", "'Epochs which produce them' (great parties) in a chapter summary — not a division of geological time"],
+    ["Taste", "'Tastes as well as actions' — preference, not the sense of gustation"],
+    ["American_System_(economic_plan)", "'The American System Of Townships And Municipal Bodies', a subhead — not Clay's tariff programme"],
+    ["Military_revolution", "'Military revolutions' are coups made by armies — not the early modern transformation of warfare"],
+    ["Plantations_in_the_American_South", "'this Plantation in New England' and 'the Plantation of New England': a colony in the seventeenth-century sense — not a Southern estate"],
+    ["Britannicus", "Racine's tragedy, 'the preface to the Britannicus' — not Claudius's son"],
+    ["Johannes_Gutenberg", "'Project Gutenberg', the source of the text — not the printer"]
+   ],
+   "offIn": [
+    ["Guangzhou", [9], "'the Canton of Uri and the Canton of Vaud' are Swiss cantons; ch19's Canton in China is right"],
+    ["Abraham", [97], "Abraham Small, the Philadelphia printer of an 1819 book cited in the appendix"],
+    ["Tyranny", [16], "'Tyranny Of The Majority' is Tocqueville's tyranny of a majority — not one person's rule outside the constitution"]
    ]
   },
   "treaty-of-versailles": {
