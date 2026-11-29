@@ -1001,6 +1001,9 @@
   {"ch":11,"in":"text","from":"Ο, I cannot","to":"O, I cannot","kind":"scan misreading","why":"a Greek capital omicron stands for the Latin letter O"},
   {"ch":11,"in":"text","from":"far different fiom her former","to":"far different from her former","kind":"scan misreading","why":"non-word"}
  ],
+ "franklin-autobiography": [
+  {"ch":9,"in":"text","from":"or conversation.Examination of the day.","to":"or conversation. Examination of the day.","kind":"typo","why":"a space lost after the full stop; Gutenberg's Harvard Classics text (ebook 148) reads 'conversation. Examination of'"}
+ ],
  "freud-interpretation-of-dreams": [
   {"ch":6,"in":"text","from":"occur interruptions dsecribed in","to":"occur interruptions described in","kind":"typo","why":"transposed letters"},
   {"ch":7,"in":"text","from":"all subsequent psychicefforts a compulsion","to":"all subsequent psychic efforts a compulsion","kind":"run-together","why":"two words run together"},
@@ -4033,6 +4036,16 @@
   {"ch":7,"in":"text","from":"what was going on on on shore","to":"what was going on on shore","kind":"doubled word","why":"three 'on' where two are grammatical ('going on' + 'on shore') (7.30)"},
   {"ch":3,"in":"text","from":"unless it be dearly for the good","to":"unless it be clearly for the good","kind":"scan misreading","why":"Diodotus (3.48): 'unless it be clearly for the good of the country'; 'dearly' is senseless, cl read as d"},
   {"ch":8,"in":"text","from":"<p>Early in the spring of the summer following, Dercyllidas","to":"<p><span class=\"bk-n\" data-n=\"6100\">61</span>Early in the spring of the summer following, Dercyllidas","kind":"stray apparatus","why":"MISSING apparatus rather than stray: the section number 61 is absent (the numbers run 60, 62) and 8.61 begins with this paragraph; every other section of the eight books is numbered in sequence"}
+ ],
+ "tocqueville-democracy-in-america": [
+  {"ch": 79, "in": "text", "from": "nothing changey, but everything differs", "to": "nothing changes, but everything differs", "kind": "typo", "why": "non-word; 'changes' answers 'differs' in the same clause"},
+  {"ch": 19, "in": "text", "from": "they are more enlighthned than", "to": "they are more enlightened than", "kind": "typo", "why": "non-word, h for e; 'enlightened' throughout the book"},
+  {"ch": 19, "in": "note", "from": "to the old numver, on the one hand", "to": "to the old number, on the one hand", "kind": "typo", "why": "non-word, v for b; the same note says 'the new number' and 'the old number'"},
+  {"ch": 19, "in": "note", "from": "as the new numver of all the representatives", "to": "as the new number of all the representatives", "kind": "typo", "why": "non-word, v for b; the same note says 'the new number' and 'the old number'"},
+  {"ch": 19, "in": "note", "from": "in a feeblerratio than", "to": "in a feebler ratio than", "kind": "run-together", "why": "the space between two words lost"},
+  {"ch": 24, "in": "text", "from": "between certain obtects, inquiry", "to": "between certain objects, inquiry", "kind": "typo", "why": "non-word, t for j"},
+  {"ch": 9, "in": "text", "from": "uniform body of jurisprudene for", "to": "uniform body of jurisprudence for", "kind": "typo", "why": "non-word, a dropped c; 'jurisprudence' elsewhere in the book"},
+  {"ch": 19, "in": "text", "from": "Commercial Prosperity Of The Of The United States", "to": "Commercial Prosperity Of The United States", "kind": "doubled word", "why": "dittography in a subhead; 'Of The Of The' has no reading"}
  ],
  "treaty-of-versailles": [
   {"ch":1,"in":"text","from":"Commission shall be constitued to","to":"Commission shall be constituted to","kind":"typo","why":"non-word"},
