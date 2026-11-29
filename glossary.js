@@ -13594,7 +13594,22 @@ window.GLOSSARY = {
 "Spratly_Islands": "",
 "United_Nations_Convention_on_the_Law_of_the_Sea": "",
 "Yangjiang": "",
-"Zhao_Rukuo": ""
+"Zhao_Rukuo": "",
+"Baodun_culture": "",
+"Chongzhou": "",
+"Dayi_County": "",
+"Dujiangyan_City": "",
+"Giant_Panda_National_Park": "",
+"Jiaqing_Emperor": "",
+"Jinsha_site": "",
+"Linpan_in_Chengdu_Plain": "",
+"Loess": "",
+"Modi_River_(Sichuan)": "",
+"Pengzhou": "",
+"Qionglai_City": "",
+"Shantou": "",
+"Shi'erqiao_culture": "",
+"Zhuhai": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20178,7 +20193,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ramsar_Convention": "1971",
 "Siraj_ud-Daulah": "c. 1733–1757",
 "Huzi_breach": "132–109 BCE",
-"United_Nations_Convention_on_the_Law_of_the_Sea": "1982"
+"United_Nations_Convention_on_the_Law_of_the_Sea": "1982",
+"Giant_Panda_National_Park": "2021",
+"Jiaqing_Emperor": "r. 1796–1820",
+"Jinsha_site": "12th–7th century BCE",
+"Shi'erqiao_culture": "c. 1200–700 BCE",
+"Zhuhai": "1980"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29232,7 +29252,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Paracel_Islands": ["Paracel","Paracels"],
 "Spratly_Islands": ["Spratlys"],
 "United_Nations_Convention_on_the_Law_of_the_Sea": ["UN Convention on the Law of the Sea","UNCLOS"],
-"Zhao_Rukuo": ["Zhao Rugua","Chau Ju-kua"]
+"Zhao_Rukuo": ["Zhao Rugua","Chau Ju-kua"],
+"Baodun_culture": ["Baodun period","Baodun"],
+"Dujiangyan_City": ["Guanxian"],
+"Linpan_in_Chengdu_Plain": ["Linpan"],
+"Modi_River_(Sichuan)": ["Modi river"],
+"Shi'erqiao_culture": ["Shi'erqiao"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -43100,7 +43125,22 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Spratly_Islands": ["place","geography","sea","china","asia","international law"],
 "United_Nations_Convention_on_the_Law_of_the_Sea": ["institution","law","international law","sea","diplomacy"],
 "Yangjiang": ["place","city","geography","china","asia"],
-"Zhao_Rukuo": ["person","history","trade","china","song dynasty"]
+"Zhao_Rukuo": ["person","history","trade","china","song dynasty"],
+"Baodun_culture": ["culture","archaeology","prehistory","china","sichuan"],
+"Chongzhou": ["place","city","geography","china","sichuan"],
+"Dayi_County": ["place","geography","china","sichuan","nature"],
+"Dujiangyan_City": ["place","city","geography","china","sichuan"],
+"Giant_Panda_National_Park": ["place","nature","geography","china","sichuan"],
+"Jiaqing_Emperor": ["ruler","person","history","china","qing dynasty"],
+"Jinsha_site": ["place","archaeology","bronze age","china","sichuan"],
+"Linpan_in_Chengdu_Plain": ["place","agriculture","geography","china","sichuan"],
+"Loess": ["concept","geology","geography","science"],
+"Modi_River_(Sichuan)": ["place","river","geography","china","sichuan"],
+"Pengzhou": ["place","city","geography","china","sichuan"],
+"Qionglai_City": ["place","city","geography","china","sichuan"],
+"Shantou": ["place","city","china","trade","economics"],
+"Shi'erqiao_culture": ["culture","archaeology","bronze age","china","sichuan"],
+"Zhuhai": ["place","city","china","economics","geography"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
