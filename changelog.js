@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1454", released: "2026-11-29T19:30Z" };
+window.FOLIO_VERSION = { v: "1.1455", released: "2026-11-29T20:55Z" };
 
 window.CHANGELOG = [
   {
@@ -46,10 +46,12 @@ window.CHANGELOG = [
       "A highlighted area on the Atlas or in a card's map now has <b>its name highlighted too</b>, in black on gold.",
       "<b>Silk Road</b> no longer comes up in Find it: a route has no single spot to tap.",
       "<b>Think it through</b> now appears only on cards whose questions were chosen by hand; the 11,202 generated sets are gone.",
-      "<b>59 new glossary terms</b> now link from 15 cards in Korea, India, the United States, Japan, Ancient Rome, World History, Russia, China, Ancient Egypt and Ancient Greece.",
+      "<b>137 new glossary terms</b> now link from 27 cards in Korea, India, the United States, Japan, Ancient Rome, World History, Russia, China, Ancient Egypt, Ancient Greece, Philosophy and the Geography decks.",
       "Three cards in Korea and Russia gained a map window, and one World History card lost one.",
-      "Two cards in Russia and Ancient Egypt have <b>new pictures</b>.",
-      "One Russia card has a clearer, chronological Background, and two cards in the United States and Ancient Egypt have fuller dates.",
+      "Four cards in Russia, Ancient Egypt and the Geography decks have <b>new pictures</b>.",
+      "42 lake and sea cards in the Geography decks show an <b>Average depth</b> in place of their provinces and outlet boxes.",
+      "Two words that opened the wrong glossary term (an Egyptian god's name and Calcutta's Black Hole) no longer link outside their own subjects.",
+      "One Russia card has a clearer, chronological Background, three city cards (Xi'an, Shanghai, Columbus) now tell their whole history, and two cards in the United States and Ancient Egypt have fuller dates.",
       "A card about a part of a bigger event can stand on the <b>Timeline</b> as that event; one United States card now does.",
       "A card's <b>historical map</b> no longer redraws itself over and over while its shading loads, so the card stays responsive.",
       "William Bradford's <b>Of Plymouth Plantation</b>, <b>The Federalist Papers</b> (all 85, in Dawson's 1863 edition) and <b>The Journals of Lewis and Clark</b> join the Library.",
