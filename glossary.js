@@ -16349,10 +16349,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Year_label": "c. 3085–2867 BCE",
 "Scorpion_Macehead": "c. 3200–3100 BCE",
 "Narmer": "before c. 3111 – 3045 BCE",
-"Turin_King_List": "c. 1300 – 1200 BCE",
-"Aegyptiaca": "c. 255 – 240 BCE",
-"Early_Dynastic_Period_of_Egypt": "c. 3100 – 2686 BCE",
-"First_Dynasty_of_Egypt": "c. 3100 – 2900 BCE",
+"Turin_King_List": "c. 1279 – 1213 BCE",
+"Aegyptiaca": "c. 282 – 246 BCE",
+"Early_Dynastic_Period_of_Egypt": "c. 3000 – 2686 BCE",
+"First_Dynasty_of_Egypt": "c. 3000 – 2890 BCE",
 "Hor-Aha": "acceded c. 3111 – 3045 BCE",
 "Djer": "acceded c. 3073 – 3036 BCE",
 "Den_(pharaoh)": "acceded c. 2928 – 2911 BCE",
@@ -23108,7 +23108,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Menes": ["Menas","Meni"],
 "Dynasty_0": ["Dynasty Zero"],
 "Turin_King_List": ["Turin Royal Canon","Turin Canon","Royal Canon of Turin","Turin king list"],
-"Early_Dynastic_Period_of_Egypt": ["Thinite period"],
+"Early_Dynastic_Period_of_Egypt": ["Thinite period","Early Dynastic Egypt","Archaic Period of Egypt"],
 "Hor-Aha": ["Aha","Horus Aha"],
 "Djer": ["Zer"],
 "Den_(pharaoh)": ["Udimu"],
@@ -24530,7 +24530,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Virus": ["viruses"],
 "Biennio_Rosso": ["biennio rosso"],
 "Fascism": ["Fascist","Fascists"],
-"First_Dynasty_of_Egypt": ["1st Dynasty","1st Dynasty of Egypt"],
+"First_Dynasty_of_Egypt": ["1st Dynasty","1st Dynasty of Egypt","First Dynasty"],
 "Second_Dynasty_of_Egypt": ["2nd Dynasty","2nd Dynasty of Egypt"],
 "Siberia": ["Siberian"],
 "Battle_of_the_Kalka_River": ["Kalka"],
@@ -29112,7 +29112,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Rappahannock_River": ["Rappahannock"],
 "Seokjang-ri": ["Seokjangni","Sokchangni"],
 "Upland_South": ["Upper South"],
-"William_Berkeley_(governor)": ["William Berkeley","Sir William Berkeley"]
+"William_Berkeley_(governor)": ["William Berkeley","Sir William Berkeley"],
+"Aegyptiaca": ["Aigyptiaka","Aegyptiaka","Manetho's history of Egypt"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

@@ -284,7 +284,7 @@ notes not counted); batches are done in plan order unless the user says otherwis
 | B3 | The Nile before the pharaohs (`eg-prehistory`) / Predynastic Egypt (`eg-predynastic`) | `eg-021`–`eg-030` | 10 | 69 | 63 | **done 2026-11-29** |
 | B4 | Predynastic Egypt (`eg-predynastic`) | `eg-031`–`eg-040` | 10 | 68 | 45 | **done 2026-11-29** |
 | B5 | Predynastic Egypt (`eg-predynastic`) | `eg-041`–`eg-050` | 10 | 64 | 37 | **done 2026-11-29** |
-| B6 | Predynastic Egypt (`eg-predynastic`) / Early Dynastic Egypt (`eg-early-dynastic`) | `eg-051`–`eg-060` | 10 | 64 | 57 | to do |
+| B6 | Predynastic Egypt (`eg-predynastic`) / Early Dynastic Egypt (`eg-early-dynastic`) | `eg-051`–`eg-060` | 10 | 64 | 57 | **done 2026-11-29** |
 | B7 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-061`–`eg-070` | 10 | 60 | 40 | to do |
 | B8 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-071`–`eg-080` | 10 | 62 | 55 | to do |
 | B9 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-081`–`eg-090` | 10 | 62 | 55 | to do |
@@ -421,6 +421,7 @@ none.
 - B3: `eg-021` ok; `eg-022` none; `eg-023` none; `eg-024` none; `eg-025` none; `eg-026` none (a representative object would serve); `eg-027`–`eg-030` none on the cards drafted (the agents found no picture to judge).
 - B4: `eg-031` none; `eg-032` none; `eg-033` ok (a Museo Egizio jar); `eg-034` none; `eg-035` ok; `eg-036` none; `eg-037` ok; `eg-038` none; `eg-039` none; `eg-040` ok.
 - B5: `eg-041` none; `eg-042` **replace** (shows a named archaeologist, not the site); `eg-043` ok; `eg-044` none; `eg-045` ok; `eg-046` none; `eg-047` none; `eg-048` none; `eg-049` none; `eg-050` ok.
+- B6: `eg-051` ok; `eg-052` none; `eg-053` none; `eg-054` ok; `eg-055` ok; `eg-056` ok; `eg-057` ok; `eg-058` ok; `eg-059` ok; `eg-060` ok.
 
 ## Glossary candidates
 
@@ -631,3 +632,43 @@ clause. **Confusability**: `eg-049` and `eg-050` keep apart (the palettes' class
 and the headless enemies are `eg-050`'s). **Spellings**: no hit. **For the owner**: `eg-043`'s and `eg-049`'s lines are
 museum dates for the objects, not the conventional chronology; `eg-045` stays undated (a material in use for three
 millennia).
+
+### B6 — `eg-051`–`eg-060`, Predynastic and Early Dynastic Egypt: Narmer to Den (2026-11-29)
+
+Run as the earlier batches: five agents, two cards each; every draft prechecked, read by eye and spell-checked
+before `batch.sh` applied it; all cited URLs answered 2xx; every field compared with its draft after the apply. Five
+of the ten are protected (`eg-051`, `052`, `058`, `059`, `060`): none of their patches carried a date line, and their
+`answerDate`, `undatable` and `timeline` were diffed against the snapshot after the apply (unchanged). The lead
+rewrote one phrasing before the apply (`eg-057`'s Manetho phrasing repeated `eg-052`'s) and one word in `eg-054`'s.
+Eight glossary entries rewritten (`Menes`, `Dynasty_0`, `Turin_King_List`, `Aegyptiaca`,
+`Early_Dynastic_Period_of_Egypt`, `First_Dynasty_of_Egypt`, `Djer`, `Den_(pharaoh)`). **Waddell's 1940 Loeb Manetho
+carried five of the old cards; no agent could show its copyright lapsed** (the renewal database answered with a
+CAPTCHA), so every Manetho citation is now Cory's *Ancient Fragments* (1876). **Two Petrie scans came from the
+Digital Library of India**; both replaced by other copies.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-051` Narmer | 7 | 7 → 8 | Protected line kept. The Gebel Tjauti and Wadi el-Gash claim (on no cited page), Ryholt (not open) and a ministry page dropped; the Oriental Institute's Narmer sealing, Anđelković (the two Abydos seal lists; "Dynasty 0" a modern label) and Dreyer added; the tomb no longer called brick-lined; Narmer as Menes told only as a museum's identification beside the Aha view |
+| `eg-052` Menes | 7 | 7 → 8 | Protected (empty) line kept. Waddell's Manetho dropped, and with it the "foreign expedition"; Manetho and Diodorus read in Cory (1876), which adds Diodorus's Uchoreus as Memphis's founder; Herodotus, Manetho and Diodorus each in their own voice, the archaeology apart |
+| `eg-053` Dynasty 0 | 6 | 6 → 7 | A Petrie scan from the Digital Library of India replaced by the Cornell copy on archive.org; "known chiefly through later tradition" corrected — no king list names these kings, known from their own tombs and serekhs; the label said to be modern; the line, which named men, now "Dated c. 3200 – 3050 BCE" (Campagno) and "Ended c. 3111 – 3045 BCE" (Dee's model); the glossary's Iry-Hor serekh removed |
+| `eg-054` Turin King List | 6 | 6 → 6 | Waddell's Manetho replaced by the Museo Egizio's object record; the "Reached Turin" row and an unsourced c. 1300 – 1200 replaced by the museum's date for the papyrus, c. 1279 – 1213 BCE, the prose saying the list was copied then or later |
+| `eg-055` Aegyptiaca | 6 | 6 → 7 | Both Waddell citations dropped (the Loeb's renewal could not be checked: the Stanford database showed only a CAPTCHA); Manetho read in Cory; an unsourced Africanus–Eusebius comparison dropped; the line "Written c. 282 – 246 BCE" (the Museo Egizio) and "Also dated c. 255 – 240 BCE" (Moyer) |
+| `eg-056` Early Dynastic Period of Egypt | 7 | 7 → 8 | The line moved from c. 3100 – 2686 (a ministry page) to the conventional c. 3000 – 2686 BCE, as the Art Institute of Chicago prints Shaw's table; Waddell replaced by Cory; a phrasing carrying a year rewritten; the timeline moved to match |
+| `eg-057` 1st Dynasty of Egypt | 7 | 7 → 7 | The line, which named men and carried a "Traditional c. 3100 – 2900" on no page, now the conventional c. 3000 – 2890 BCE and Dee's first and last accessions; Waddell replaced by Cory; the dynasty given as a modern count; "338 graves" corrected to "at least 318"; a phrasing that repeated `eg-052`'s Manetho clue rewritten by the lead |
+| `eg-058` Hor-Aha | 6 | 6 → 6 | Protected line kept. A Petrie scan from the Digital Library of India and Waddell's Manetho removed; the Neithhotep claim (no open source) and the excavator's Aha-as-Menes equation dropped |
+| `eg-059` Djer | 6 | 6 → 8 | Protected line kept. Djer's tomb as the tomb of Osiris told as later Egyptians' belief, from the Middle Kingdom (Zinn 2020), the Osiris bed a Thirteenth Dynasty work — not "New Kingdom" and "26th Dynasty" (Petrie's opinion); the killing of the retainers resting on Campbell 2026 (18 of 46 skulls injured near death); Cory for Waddell; a Digital Library of India scan replaced |
+| `eg-060` Den | 6 | 6 → 8 | Protected line kept. "Red granite", "most costly" and the east stair (on no page) dropped; the first known nswt-bity title and double crown, the Palermo Stone's at least 16 years, the second Sed festival and a 2023 radiocarbon model beside Dee's added; the Sinai reliefs placed at Wadi el-Humur |
+
+Read by eye. **Myth register**: Menes confirmed and widened — Herodotus 2.99 (Min, the dam, Memphis), Manetho in Cory
+(Menes the Thinite, the hippopotamus) and a version the provisional row lacked, Diodorus's Uchoreus as the founder of
+Memphis (`eg-052`); the gods and spirits before Menes in the Turin list (`eg-054`, `eg-055`); Osiris at Abydos confirmed
+for the Middle Kingdom, the Osiris bed Thirteenth Dynasty (`eg-059`, Zinn 2020). **Manetho's date**: Moyer puts the
+*Aegyptiaca* c. 255 – 240 BCE and the Museo Egizio c. 282 – 246 BCE; the register's "c. 280 BCE" is kept as the
+common round figure and the card carries both rows. **Modern labels**: "Dynasty 0", the First Dynasty as Manetho's
+count, "Thinite" and "Protodynastic" named as such. **Chronology**: the provisional Early Dynastic and First Dynasty
+rows confirmed (`eg-056` from the Art Institute of Chicago, which prints Shaw's table; `eg-057` from a magazine timeline
+that names Shaw — a weak page, noted); `eg-056`'s timeline moved to `-3000` – `-2686`. **Confusability**: `eg-051`,
+`eg-058` and `eg-059` each own a different Abydos angle; the Sinai reliefs are split (`eg-059` Djer, `eg-060` Den).
+**Spellings**: no hit. **Protected rows, for the owner**: `eg-051`'s "Aha succeeds" names a man and dates Narmer by his
+successor's accession; `eg-060`'s Dee range is earlier in a 2023 model (Quiles and Tristant: 3011 – 2921 BCE at 1σ),
+given in prose; `eg-058`'s, `eg-059`'s and `eg-060`'s "Accession" rows read Dee's 68% ranges as stated.

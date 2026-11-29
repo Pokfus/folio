@@ -81,8 +81,8 @@ from a page that prints it**, and is marked so with the batch and the source.
 | Naqada I | c. 4000 – 3500 BCE | confirmed B3 (the Ministry of Tourism and Antiquities' page; `eg-029`) |
 | Naqada II | c. 3500 – 3200 BCE | confirmed B3 (the same page; `eg-030`) |
 | Naqada III / "Dynasty 0" | c. 3200 – 3000 BCE | confirmed B4 (the Cleveland Museum of Art's record; `eg-031`) |
-| Early Dynastic Period (First and Second Dynasties) | c. 3000 – 2686 BCE | provisional |
-| First Dynasty | c. 3000 – 2890 BCE | provisional |
+| Early Dynastic Period (First and Second Dynasties) | c. 3000 – 2686 BCE | confirmed B6 (the Art Institute of Chicago, after Shaw; `eg-056`) |
+| First Dynasty | c. 3000 – 2890 BCE | confirmed B6 (a timeline that names Shaw; `eg-057`) |
 | Second Dynasty | c. 2890 – 2686 BCE | provisional |
 | Old Kingdom (Third to Eighth Dynasties) | c. 2686 – 2160 BCE | provisional |
 | Third Dynasty | c. 2686 – 2613 BCE | provisional |
@@ -216,6 +216,11 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | year labels in use (Naqada IIIC to early IIID) | c. 3085 – 2867 BCE | Piquette 2018 (`eg-047`) |
 | a carved ceremonial palette (the Met's date for 28.9.8) | c. 3200 – 3100 BCE | the Met's record (`eg-049`) |
 | the Narmer Palette: Anđelković's date / O'Connor's | c. 3150 BCE / c. 3000 BCE | *Before the Pyramids* (`eg-050`) |
+| "Dynasty 0" (Naqada IIIa–b) / its end at Aha's accession (Dee's model) | c. 3200 – 3050 BCE / c. 3111 – 3045 BCE | Campagno; Dee and others 2013 (`eg-053`) |
+| the Turin King List papyrus (the Museo Egizio's date) | c. 1279 – 1213 BCE | the Museo Egizio's record Cat. 1874 (`eg-054`) |
+| the *Aegyptiaca* written: the Museo Egizio / Moyer | c. 282 – 246 BCE / c. 255 – 240 BCE | `eg-055` |
+| the Early Dynastic Period (conventional) | c. 3000 – 2686 BCE | the Art Institute of Chicago, after Shaw (`eg-056`) |
+| the First Dynasty (conventional) / Aha's accession / Qaa's accession (Dee's model, 68%) | c. 3000 – 2890 BCE / c. 3111 – 3045 BCE / c. 2906 – 2886 BCE | Hodgman 2022, after Shaw; Dee and others 2013 (`eg-057`) |
 
 ## Chronology pins
 
@@ -267,4 +272,9 @@ eg-046: 3200; 3150; 3300
 eg-047: 3085; 2867
 eg-049: 3200; 3100
 eg-050: 3150; 3000
+eg-053: 3200; 3050; 3111; 3045
+eg-054: 1279; 1213
+eg-055: 282; 246; 255; 240
+eg-056: 3000; 2686
+eg-057: 3000; 2890; 3111; 3045; 2906; 2886
 ```
