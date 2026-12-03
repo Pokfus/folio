@@ -35,13 +35,14 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1481", released: "2026-12-03T05:34Z" };
+window.FOLIO_VERSION = { v: "1.1484", released: "2026-12-03T05:47Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 18 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 19 new books; battle overviews",
     items: [
+      "Sorted by date, the Library now gives <b>every century BCE its own section</b>, as it already did for every century CE.",
       "In the Library, a text whose author is not known now names its author as <b>Unknown</b> rather than Anonymous.",
       "<b>Listen</b> to any book in the Library: your device's voice reads it sentence by sentence — pause, step back and forward, or tap a sentence to start there.",
       "Each date on a card's answer now carries <b>footnotes to the sources</b> that give it, wherever the card's background cites that date.",
@@ -50,6 +51,8 @@ window.CHANGELOG = [
       "<b>100 Ancient Egypt cards are rewritten</b>, with new sources, dates and Think-it-through questions.",
       "Aristotle's <b>Politics</b> (Ellis's translation, with Bekker page numbers) and Pliny the Elder's <b>Natural History</b> (all 37 books, Bostock and Riley) join the Library.",
       "Abraham Lincoln's <b>Speeches and Writings</b>, with his side of the Lincoln–Douglas debates, joins the Library.",
+      "Harriet Beecher Stowe's <b>Uncle Tom's Cabin</b> (1852), in its first edition, joins the Library.",
+      "Dates on <b>82 Ancient Egypt cards</b> now cite their sources, and dates no source backs are removed.",
       "Leo Tolstoy's <b>War and Peace</b>, in Louise and Aylmer Maude's translation, joins the Library.",
       "Gandhi's <b>Hind Swaraj</b>, in his own English translation of 1910, joins the Library.",
       "Josephus's <b>Jewish War</b> and <b>Antiquities of the Jews</b> join the Library, in William Whiston's translation of 1737 with his notes.",
