@@ -73,6 +73,17 @@ const REPUBLIC_TITLES = [
   "The Recompense of Life",
 ];
 
+/* Up from Slavery's seventeen chapter titles, TRANSCRIBED from the book's own contents page (djvu p. 16); the
+   case of each word is the contents page's. */
+const WASHINGTON_TITLES = [
+  "A Slave among Slaves", "Boyhood Days", "The Struggle for an Education", "Helping Others",
+  "The Reconstruction Period", "Black Race and Red Race", "Early Days at Tuskegee",
+  "Teaching School in a Stable and a Hen-House", "Anxious Days and Sleepless Nights",
+  "A Harder Task than making Bricks without Straw", "Making their Beds before they could lie on them",
+  "Raising Money", "Two Thousand Miles for a Five Minute Speech", "The Atlanta Exposition Address",
+  "The Secret of Success in Public Speaking", "Europe", "Last Words",
+];
+
 /* Incidents in the Life of a Slave Girl's forty-one chapter titles, TRANSCRIBED from the book's own contents
    page (djvu pp. 15–16, set in small capitals, so the case of each word is the printing's). */
 const JACOBS_TITLES = [
@@ -22277,6 +22288,136 @@ const BOOKS = {
     chapters: [1],
   },
 
+  "seneca-falls-declaration": {
+    title: "The Declaration of Sentiments",
+    subtitle: "Woman's Rights Convention, Seneca Falls, July 19–20, 1848",
+    /* THE NAME THE SHELF CAN PRINT, as Jefferson's is for the Declaration it rewrites: Elizabeth Cady Stanton
+       drafted it with Lucretia Mott, Mary Ann M'Clintock, Martha Coffin Wright and Jane Hunt, and the convention
+       amended and adopted it. Wikisource heads its own unsourced copy "Elizabeth Cady Stanton"; the front matter
+       says who else had a hand. */
+    author: "Elizabeth Cady Stanton",
+    /* NO `translator`: written in English, so the run header names the printing. */
+    edition:
+      "History of Woman Suffrage, ed. Elizabeth Cady Stanton, Susan B. Anthony and Matilda Joslyn Gage, vol. I, " +
+      "Charles Mann, Rochester, 1887",
+    written: "1848",
+    year: 1848,
+
+    /* ---------- WHY THIS PRINTING ----------
+       Wikisource's own "Declaration of Sentiments" has NO SCAN, names no printing and is marked 75 per cent
+       (asked of the wiki on 2026-12-03). The convention's own Report (Rochester, 1848, printed at the office of
+       The North Star) is not transcribed there. The scan-backed text is the one Stanton, Anthony and Gage
+       printed in the first volume of the History of Woman Suffrage, chapter IV, printed pp. 70–73 (djvu
+       82–85 of Index:History of Woman Suffrage Volume 1.djvu, Charles Mann's 1887 printing), every page
+       VALIDATED (Progress=T, July 2026). It gives the Declaration, the eleven resolutions with their preamble,
+       and Lucretia Mott's twelfth, each set of resolutions introduced by one line of the History's own
+       narrative, which is kept, because it says who moved them. It does NOT print the hundred signers' names,
+       and none are supplied. THE CUT: one part, from the head "DECLARATION OF SENTIMENTS." (dropped: the tab
+       carries the title) to the end of Mott's resolution; the History's account of the debate that follows on
+       p. 73 goes by a `reFixes` row.
+
+       THE TRANSCRIPTION WAS READ AGAINST THE SCAN (Commons, File:History of Woman Suffrage Volume 1.djvu,
+       pages 82–85 at 1920 px) before it was trusted, validated or not: it departs from the print in thirteen
+       places — a paragraph break set one sentence late (two rows) and two paragraphs run into one, three dashes
+       dropped and two spaced that the page sets close, an opening quotation mark dropped, `arid` for `and`
+       twice, `We Shall`, and Mott's resolution's `Resolved` in roman. Each is a row in `fixes`, the scan the
+       witness for every one. The page's small-capital WHEREAS is given as "Whereas". */
+    rights:
+      "Public domain. The Declaration of Sentiments was adopted at Seneca Falls in 1848, and this printing of " +
+      "it, in the first volume of the History of Woman Suffrage, was made in Rochester in 1887, so neither has " +
+      "been in copyright for a century. The text is the validated Wikisource transcription of that printing, " +
+      "corrected against a scan of the printed page wherever the two differ.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/History_of_Woman_Suffrage/Volume_1/Chapter_4",
+
+    /* THE FRONT MATTER — chapter 0, authored here. The document's content is read off it; the convention's
+       circumstances (the tea at Waterloo, the call in the Seneca County Courier, the M'Clintocks' parlour,
+       James Mott in the chair, the narrow vote on the ninth resolution, Douglass's support, the hundred
+       signers) are the History's own pp. 67–73 and the record every account gives. */
+    about: [
+      "<b>The Declaration of Sentiments</b> is the statement adopted by the first convention in the United " +
+        "States called to discuss the rights of women. It met in the Wesleyan chapel at <b>Seneca Falls</b>, a " +
+        "small mill town in western New York, on 19 and 20 July 1848. The call had gone out only days before, " +
+        "in a notice in the <i>Seneca County Courier</i>, and some three hundred people came.",
+      "The convention was the idea of five women who met over tea at a house near Waterloo, a few miles away: " +
+        "<b>Elizabeth Cady Stanton</b>, who lived in Seneca Falls; the Quaker preacher <b>Lucretia Mott</b>, " +
+        "who was visiting the district, and her sister Martha Coffin Wright; Mary Ann M'Clintock; and Jane " +
+        "Hunt. Stanton and Mott had met in London in 1840, at the World's Anti-Slavery Convention, where the " +
+        "women delegates from America were refused seats. Stanton wrote most of the Declaration, in the " +
+        "M'Clintocks' parlour, and is named as its author on this shelf; the convention discussed it and " +
+        "adopted it with some amendments.",
+      "Its form is borrowed, on purpose. It follows the <i>Declaration of Independence</i> sentence by " +
+        "sentence, and changes the words that matter: <i>We hold these truths to be self-evident: that all men " +
+        "and women are created equal</i>. Where the Declaration of 1776 sets out the wrongs done by King " +
+        "George, this one sets out <i>a history of repeated injuries and usurpations on the part of man toward " +
+        "woman</i>, each beginning <i>He has</i>: that women could not vote, had no say in the laws they lived " +
+        "under, lost their property and their wages to their husbands on marriage, were taxed without " +
+        "representation, were shut out of the colleges, of most profitable work and of the ministry, and were " +
+        "held to a different moral code from men. It ends with a promise to petition, publish and hold more " +
+        "conventions.",
+      "After the Declaration come the convention's <b>resolutions</b>, eleven adopted together and a twelfth " +
+        "moved by Lucretia Mott at the last session. All passed unanimously except the ninth, which said it " +
+        "was the duty of the women of the country to secure their right to the vote. Many who were present " +
+        "feared that demanding the vote would make the whole movement ridiculous. Stanton " +
+        "insisted on it, and <b>Frederick Douglass</b>, the escaped slave and abolitionist editor, who had " +
+        "come from Rochester, argued for it; it was carried by a small majority. The Declaration was signed " +
+        "by a hundred people, sixty-eight women and thirty-two men, and some of them took their names off it " +
+        "when the newspapers began to mock the convention.",
+      "Two weeks later a second convention met in Rochester, and others followed in Ohio, Massachusetts and " +
+        "elsewhere. Stanton spent the rest of her life on the cause, much of it beside Susan B. Anthony. The " +
+        "right the ninth resolution asked for was written into the Constitution by the Nineteenth Amendment " +
+        "in 1920, after Stanton, Mott, Anthony and Douglass were all dead.",
+      "The text here is the one printed in the first volume of the <i>History of Woman Suffrage</i>, which " +
+        "Stanton, Anthony and Matilda Joslyn Gage edited, in its Rochester printing of 1887. It gives the " +
+        "Declaration and all twelve resolutions, with the book's two short lines saying who moved them, but " +
+        "not the names of the signers. The spelling is American (<i>honorable</i>, <i>endeavored</i>). The " +
+        "text comes from Wikisource and was checked line by line against a photograph of the printed pages; " +
+        "where the two disagreed, in thirteen places, the printed page's reading is the one shown.",
+    ],
+
+    page: () => "History of Woman Suffrage/Volume 1/Chapter 4",
+    chapterWord: "Part",
+    titleOf: () => "Declaration of Sentiments",
+    chapters: [1],
+    // printed pp. 70–73: from the head of the Declaration to the end of Mott's resolution (cut by the reFix below)
+    parseText: () => '<pages index="History of Woman Suffrage Volume 1.djvu" from=82 to=85 />\n<references/>',
+    /* p. 85's footnote ("See Appendix.") is on the History's narrative, which the reFix below removes. */
+    dropNotes: true,
+    /* THE DOCUMENTS ARE SET IN SMALLER TYPE than the History's narrative (`{{fs85/s}}`), a `wst-font-size-85` div
+       round each run, which the generic div pass would set as a QUOTATION — the whole Declaration indented as if
+       quoted inside some other book. Here they are the book, so the divs go before anything reads the page. */
+    unwrapDivClass: /^wst-font-size-85$/,
+    // the printed head, centred; the tab carries it
+    dropHeads: [/^DECLARATION OF SENTIMENTS\.?$/],
+    reFixes: [
+      /* THE HISTORY'S ACCOUNT OF THE DEBATE, which follows Mott's resolution on p. 73 ("The only resolution that
+         was not unanimously adopted was the ninth…") and is the editors' narrative of 1881, not the
+         convention's. Everything from its first paragraph to the end of the transcluded page goes. */
+      [/<p>The only resolution that was not unanimously adopted[\s\S]*$/g, "",
+        "the History's narrative after the twelfth resolution, p. 73, cut"],
+      /* …which leaves Mott's resolution, a bare run after the line introducing it, at the very end of the part with
+         no paragraph round it: the `fixes` row on its "Resolved" opens one, and this closes it. */
+      [/(?<=trades, professions, and commerce\.)\n?$/g, "</p>\n", "the twelfth resolution's paragraph, closed"],
+    ],
+    /* THE PRINTED PAGE'S OWN READINGS, every row read off the scan (see above). The left side is the
+       transcription exactly as extracted; each carries enough context to match once. */
+    fixes: [
+      ["the forms to which they were accustomed.</p><p>But when a long train", "the forms to which they were accustomed. But when a long train"],
+      ["to which they are entitled. The history of mankind", "to which they are entitled.</p>\n<p>The history of mankind"],
+      ["degraded men both natives", "degraded men—both natives"],
+      ["civilly dead. He has taken", "civilly dead.</p>\n<p>He has taken"],
+      ["her master the law giving", "her master—the law giving"],
+      ["the happiness of women — the law", "the happiness of women—the law"],
+      ["religious degradation — in view", "religious degradation—in view"],
+      ["We Shall employ agents", "We shall employ agents"],
+      ["conceded to be, that man shall", "conceded to be, that \"man shall"],
+      ["the true arid substantial", "the true and substantial"],
+      ["woman is man's equal was intended", "woman is man's equal—was intended"],
+      ["both in private arid in public", "both in private and in public"],
+      ["\nResolved, That the speedy success", "\n<p><i>Resolved</i>, That the speedy success"],
+    ].map((row) => row.concat("read off the scan of the printed page (Commons, File:History of Woman Suffrage Volume 1.djvu, pp. 82–85)")),
+  },
+
   "federalist-papers": {
     title: "The Federalist Papers",
     // the title page's own words (djvu p. 3), after the name every reader knows the essays by
@@ -26588,6 +26729,720 @@ const BOOKS = {
       [/<p><br><\/p>\n/g, "", "XLIII: an empty paragraph under George's letter"],
     ],
   },
+  "washington-up-from-slavery": {
+    title: "Up from Slavery",
+    // the title page's own line under the title
+    subtitle: "An Autobiography",
+    author: "Booker T. Washington",
+    /* NO `translator`: written in English. */
+    edition: "The first edition, Doubleday, Page & Co., New York, 1901",
+    written: "1900–1901",
+    year: 1900,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Published in New York in 1901, after its serial run in the Outlook (1900–01). Booker T. Washington died
+       in 1915. So there is no copyright in it anywhere (the United States: published before 1929; elsewhere:
+       its author dead more than seventy years). The transcription is Wikisource's, of the scan
+       `Up From Slavery.djvu` (Index: Publisher "Doubleday, Page & Co.", New York, 1901, OCLC 1158086060,
+       Progress=V): every page fetched carries `pagequality level="4"`. The chapter titles are the contents
+       page's (djvu p. 16, `WASHINGTON_TITLES`). */
+    rights:
+      "Public domain worldwide. Booker T. Washington published Up from Slavery in New York in 1901 and died in " +
+      "1915. The text is the validated Wikisource transcription of the first edition, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Up_From_Slavery",
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every fact in it
+       about the book was read off this text (the Preface's Outlook and Thrasher, "1858 or 1859", Malden, the
+       salt-furnace and the coal-mine, "Booker Washington", the five hundred miles, the sidewalk in Richmond,
+       the swept room, Armstrong, July 4 1881, thirty students and one teacher, eleven hundred students and
+       twenty-three hundred acres, the Atlanta address in XIV, the Harvard degree of 1896, Windsor and Susan B.
+       Anthony, the last pages in Richmond); the later life and Du Bois's answer are the part every account of
+       him agrees on. */
+    about: [
+      "<b>Up from Slavery: An Autobiography</b> is Booker T. Washington's account of his life, from his birth " +
+        "as a slave on a plantation in Franklin County, Virginia, to the years when he was the best-known Black " +
+        "American of his day and the head of the Tuskegee Normal and Industrial Institute in Alabama, the school " +
+        "he had founded. It first ran as a series of articles in the <i>Outlook</i>, a New York weekly, and came " +
+        "out as a book in 1901. Much of it, Washington says in his Preface, was written <i>on board trains, or at " +
+        "hotels or railroad stations</i>, with the help of Max Bennett Thrasher.",
+      "He never knew his birthday — <i>the year was 1858 or 1859</i>, he writes — or his father, whom he had " +
+        "heard was a white man from a nearby plantation. Freedom came with the end of the Civil War, and the " +
+        "family moved to Malden, West Virginia, where the boy worked in a salt-furnace and then a coal-mine, and " +
+        "named himself <i>Booker Washington</i> on his first day at school. Hearing of a school for coloured " +
+        "people in Virginia, he set out for Hampton Institute, about five hundred miles away, walking and " +
+        "begging rides, and spent a night in Richmond sleeping under a board sidewalk. At Hampton he was told " +
+        "to sweep a room; he swept it three times and dusted it four, and was admitted. <i>The sweeping of that " +
+        "room was my college examination.</i> There he met General Samuel C. Armstrong, the man he admired " +
+        "above all others.",
+      "In 1881 he was sent to open a school at Tuskegee, Alabama. It began on July 4 of that year in a " +
+        "dilapidated shanty and a church, with thirty students and one teacher. Washington's idea was that his " +
+        "students should learn trades and do the school's work themselves, and the middle chapters tell how " +
+        "they cleared land, made their own bricks — after many failures — and put up their own buildings, " +
+        "while he travelled the North raising money. By the time he wrote, the school had eleven hundred " +
+        "students and twenty-three hundred acres of land.",
+      "The book's turning point is chapter XIV, the address Washington gave at the Atlanta Exposition in " +
+        "September 1895, printed there in full: <i>Cast down your bucket where you are</i>, and <i>In all things " +
+        "that are purely social we can be as separate as the fingers, yet one as the hand in all things " +
+        "essential to mutual progress.</i> It was cheered in the hall and praised in the press, and made him a national figure. " +
+        "The last chapters record the honours that followed — an honorary degree from Harvard in 1896, a " +
+        "journey to Europe in 1899 that included tea with Queen Victoria at Windsor, in a party with Susan B. " +
+        "Anthony — and the book ends in Richmond, the city where he had once slept under a sidewalk, where its " +
+        "coloured people had asked him to speak to both races. Its counsel of patience, work and property before political rights was " +
+        "answered two years later by W. E. B. Du Bois in <i>The Souls of Black Folk</i> (1903), who called the " +
+        "Atlanta speech a compromise. Washington led Tuskegee until his death there in 1915.",
+      "The text here is the first edition, published by Doubleday, Page &amp; Co. in New York in 1901, in its " +
+        "own spelling (<i>coloured</i>, <i>labour</i>): Washington's Preface and seventeen chapters, so a tab's " +
+        "number runs one ahead of the chapter's. Each chapter opens, as the book does, on a word in capitals. " +
+        "The letters and newspaper reports he quotes are given as he gives them. The book's language about race " +
+        "is that of 1900, and the speech of some Black people is spelled as he heard it. Not included: the " +
+        "portrait facing the title page, the title page, the dedication to his wife Margaret James Washington " +
+        "and his brother John H. Washington, the contents and the index.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 18 }, (_, i) => i + 1),
+    page: (n) => "Up From Slavery/" + (n === 1 ? "Preface" : "Chapter " + (n - 1)),
+    titleOf: (n) => n === 1 ? "Preface" : toRoman(n - 1) + ". " + WASHINGTON_TITLES[n - 2],
+    minChars: 1000,
+    /* The printed heads, which the tab already says: the Preface's, the half-title over chapter I, and every
+       chapter's "CHAPTER IV" and its title, each its own block (in capitals, but "Europe" and "Last Words" are
+       transcribed in lower case). XIII's printed head reads "FIVE-MINUTE"; the tab keeps the contents page's. */
+    /* THE TRANSCRIPTION'S SLIPS, READ AGAINST THE PAGE (Dec 2026). The Index says Progress=V, but the text
+       carries some two hundred keying slips — dropped words ("the attempt to educate failure", where the
+       page reads "to educate and civilize the red men at Hampton would be a failure"), wrong words ("fat
+       port"), a passage typed twice across a page break (XVII), misspellings. Found by a three-way word
+       alignment of the shipped text, Project Gutenberg's e-text 2376 and the scan's own OCR
+       (`upfromslavery02wash_djvu.txt`, the Internet Archive item this djvu was uploaded from). Gutenberg is a
+       LATER printing (it adds an Introduction and updates the figures: "fourteen hundred" students where
+       this printing has "eleven"), so it never decides alone: a row is made only where the OCR of THIS scan
+       reads the correction — 205 where the OCR and Gutenberg agree against the transcription, 25 read one by
+       one where the OCR is garbled or Gutenberg differs, two of them ("each year", the page image's
+       reading, and "white-man", unreadable) left as transcribed. The ~230 places where the transcription
+       and the OCR agree against Gutenberg are this printing's own words and are kept. Each row is the text
+       the importer caches (cleaned, before these tables), with enough context to stand once in the book. */
+    fixes: [
+      ["had only opening in", "had only openings in", "ch. 1: the transcription reads 'opening'; the scan's OCR reads the correction"],
+      ["since there was at", "since there were at", "ch. 1: the transcription reads 'was'; the scan's OCR reads the correction"],
+      ["would eat our of", "would eat out of", "ch. 1: the transcription reads 'our'; the scan's OCR reads the correction"],
+      ["that he know that", "that he knew that", "ch. 1: the transcription reads 'know'; the scan's OCR reads the correction"],
+      ["want freedom. That is", "want freedom. This is", "ch. 1: the transcription reads 'That'; the scan's OCR reads the correction"],
+      ["life upon my own", "life upon our own", "ch. 1: the transcription reads 'my'; the scan's OCR reads the correction"],
+      ["book-learning and the ownership", "book-learning and ownership", "ch. 1: words the transcription doubled or added; the scan's OCR has them"],
+      ["before the evenful day,", "before the eventful day,", "ch. 1: the transcription reads 'evenful'; the scan's OCR reads the correction"],
+      ["of other aves, I", "of other slaves, I", "ch. 1: the transcription reads 'aves,'; the scan's OCR reads the correction"],
+      ["and hear was", "and hear what was", "ch. 1: words lost in the transcription; the scan's OCR has them"],
+      ["boy as T once", "boy as I once", "ch. 2: the transcription reads 'T'; the scan's OCR reads the correction"],
+      ["what is knownvas a", "what is known as a", "ch. 2: the transcription reads 'knownvas'; the scan's OCR reads the correction"],
+      ["get much consola tion out", "get much consolation out", "ch. 2: the transcription reads 'consola tion'; the scan's OCR reads the correction"],
+      ["and eternal merit,", "and eternal that merit,", "ch. 2: words lost in the transcription; the scan's OCR has them"],
+      ["wanted absolute honestly and", "wanted absolute honesty and", "ch. 3: the transcription reads 'honestly'; the scan's OCR reads the correction"],
+      ["upon, and call it", "upon, and called it", "ch. 3: the transcription reads 'call'; the scan's OCR reads the correction"],
+      ["on a \"wild-good chase.\"", "on a \"wild-goose chase.\"", "ch. 3: the transcription reads '\"wild-good'; the scan's OCR reads the correction"],
+      ["had not though anything", "had not thought anything", "ch. 3: the transcription reads 'though'; the scan's OCR reads the correction"],
+      ["asking as whether", "asking as to whether", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["at several placed for", "at several places for", "ch. 3: the transcription reads 'placed'; the scan's OCR reads the correction"],
+      ["of these, not anything", "of these, nor anything", "ch. 3: the transcription reads 'not'; the scan's OCR reads the correction"],
+      ["my breakfast, to", "my breakfast, and it seems to me, as I remember it now, to", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["did she decided in", "did she decide in", "ch. 3: the transcription reads 'decided'; the scan's OCR reads the correction"],
+      ["by the building and", "by the buildings and", "ch. 3: the transcription reads 'building'; the scan's OCR reads the correction"],
+      ["upon me being", "upon me of being", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["have been compiled with.", "have been complied with.", "ch. 3: the transcription reads 'compiled'; the scan's OCR reads the correction"],
+      ["to push chair", "to push his chair", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["steep hill taxed", "steep hill that taxed", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["remedy the difficult, the", "remedy the difficulty, the", "ch. 3: the transcription reads 'difficult,'; the scan's OCR reads the correction"],
+      ["blowing, our ten was", "blowing, our tent was", "ch. 3: the transcription reads 'ten'; the scan's OCR reads the correction"],
+      ["any feeling despondency.", "any feeling of despondency.", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["the body health, but", "the body healthy, but", "ch. 3: the transcription reads 'health,'; the scan's OCR reads the correction"],
+      ["but in inspiriting self-respect", "but in inspiring self-respect", "ch. 3: the transcription reads 'inspiriting'; the scan's OCR reads the correction"],
+      ["need of an education.", "need of education.", "ch. 3: words the transcription doubled or added; the scan's OCR has them"],
+      ["one was prepare", "one was to prepare", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["not yet ben able", "not yet been able", "ch. 3: the transcription reads 'ben'; the scan's OCR reads the correction"],
+      ["that was a great—the noblest", "that was a great man—the noblest", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["end of first", "end of my first", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["the matter buying", "the matter of buying", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["in the restaurants, I", "in the restaurant, I", "ch. 4: the transcription reads 'restaurants,'; the scan's OCR reads the correction"],
+      ["over anything I", "over anything that I", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["with me every since.", "with me ever since.", "ch. 4: the transcription reads 'every'; the scan's OCR reads the correction"],
+      ["have as public", "have as a public", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["tell the store of", "tell the story of", "ch. 4: the transcription reads 'store'; the scan's OCR reads the correction"],
+      ["meal. Our clothes went", "meal. Our clothing went", "ch. 4: the transcription reads 'clothes'; the scan's OCR reads the correction"],
+      ["to Hampton, buy my", "to Hampton, but my", "ch. 4: the transcription reads 'buy'; the scan's OCR reads the correction"],
+      ["I was disappoined, except", "I was disappointed, except", "ch. 4: the transcription reads 'disappoined,'; the scan's OCR reads the correction"],
+      ["windows, dusting room, putting", "windows, dusting rooms, putting", "ch. 4: the transcription reads 'room,'; the scan's OCR reads the correction"],
+      ["for my face in", "for my race in", "ch. 4: the transcription reads 'face'; the scan's OCR reads the correction"],
+      ["unselfishness, my knowledge", "unselfishness, my first knowledge", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["borrow enough moeny with", "borrow enough money with", "ch. 4: the transcription reads 'moeny'; the scan's OCR reads the correction"],
+      ["scolded me in a", "scolded me in such a", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["of age, ot learn,", "of age, to learn,", "ch. 4: the transcription reads 'ot'; the scan's OCR reads the correction"],
+      ["ever existed almost", "ever existed is almost", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["all ages conditions,", "all ages and conditions,", "ch. 5: words lost in the transcription; the scan's OCR has them"],
+      ["Some of the, like", "Some of them, like", "ch. 5: the transcription reads 'the,'; the scan's OCR reads the correction"],
+      ["comfort, to work", "comfort, to take up work", "ch. 5: words lost in the transcription; the scan's OCR has them"],
+      ["over the quesiton of", "over the question of", "ch. 6: the transcription reads 'quesiton'; the scan's OCR reads the correction"],
+      ["number of person to", "number of persons to", "ch. 6: the transcription reads 'person'; the scan's OCR reads the correction"],
+      ["to educate failure.", "to educate and civilize the red men at Hampton would be a failure.", "ch. 6: words lost in the transcription; the scan's OCR has them"],
+      ["Douglass, that been", "Douglass, that you have been", "ch. 6: words lost in the transcription; the scan's OCR has them"],
+      ["be able pay", "be able to pay", "ch. 6: words lost in the transcription; the scan's OCR has them"],
+      ["Indians and the the", "Indians and the", "ch. 7: words the transcription doubled or added; the scan's OCR has them"],
+      ["from some gentleman in", "from some gentlemen in", "ch. 7: the transcription reads 'gentleman'; the scan's OCR reads the correction"],
+      ["proportion was far", "proportion was not far", "ch. 7: words lost in the transcription; the scan's OCR has them"],
+      ["is not suprassed by", "is not surpassed by", "ch. 7: the transcription reads 'suprassed'; the scan's OCR reads the correction"],
+      ["repair that, whenver it", "repair that, whenever it", "ch. 7: the transcription reads 'whenver'; the scan's OCR reads the correction"],
+      ["the people were fat port and", "the people was fat pork and", "ch. 7: the transcription reads 'were'; the scan's OCR reads the correction"],
+      ["I remember than on", "I remember that on", "ch. 7: the transcription reads 'than'; the scan's OCR reads the correction"],
+      ["when she finished", "when she had finished", "ch. 7: words lost in the transcription; the scan's OCR has them"],
+      ["about sixty year old,", "about sixty years old,", "ch. 7: the transcription reads 'year'; the scan's OCR reads the correction"],
+      ["wish my reader to", "wish my readers to", "ch. 7: the transcription reads 'reader'; the scan's OCR reads the correction"],
+      ["for its accomodation. The", "for its accommodation. The", "ch. 8: the transcription reads 'accomodation.'; the scan's OCR reads the correction"],
+      ["this new scchool had", "this new school had", "ch. 8: the transcription reads 'scchool'; the scan's OCR reads the correction"],
+      ["I have depnded constantly", "I have depended constantly", "ch. 8: the transcription reads 'depnded'; the scan's OCR reads the correction"],
+      ["plan of educaiton was,", "plan of education was,", "ch. 8: the transcription reads 'educaiton'; the scan's OCR reads the correction"],
+      ["in the preocess of", "in the process of", "ch. 8: the transcription reads 'preocess'; the scan's OCR reads the correction"],
+      ["known as coloured", "known as a coloured", "ch. 8: words lost in the transcription; the scan's OCR has them"],
+      ["for their bodes. With", "for their bodies. With", "ch. 8: the transcription reads 'bodes.'; the scan's OCR reads the correction"],
+      ["told of coloured", "told of a coloured", "ch. 8: words lost in the transcription; the scan's OCR has them"],
+      ["were in greatest", "were in the greatest", "ch. 8: words lost in the transcription; the scan's OCR has them"],
+      ["the place it we", "the place if we", "ch. 8: the transcription reads 'it'; the scan's OCR reads the correction"],
+      ["a great surprised to", "a great surprise to", "ch. 8: the transcription reads 'surprised'; the scan's OCR reads the correction"],
+      ["did not seems to", "did not seem to", "ch. 8: the transcription reads 'seems'; the scan's OCR reads the correction"],
+      ["sum of the money", "sum of money", "ch. 8: words the transcription doubled or added; the scan's OCR has them"],
+      ["for the far. She", "for the farm. She", "ch. 8: the transcription reads 'far.'; the scan's OCR reads the correction"],
+      ["I's ignorant an'poor; but,\"", "I's ignorant an' poor; but,\"", "ch. 8: the transcription reads \"an'poor;\"; the scan's OCR reads the correction"],
+      ["you to dese", "you to take dese", "ch. 8: words lost in the transcription; the scan's OCR has them"],
+      ["strong drink through it", "strong drink thought it", "ch. 9: the transcription reads 'through'; the scan's OCR reads the correction"],
+      ["it rather feely during", "it rather freely during", "ch. 9: the transcription reads 'feely'; the scan's OCR reads the correction"],
+      ["that was tree from", "that was free from", "ch. 9: the transcription reads 'tree'; the scan's OCR reads the correction"],
+      ["woman who is seventy-five", "woman who is about seventy-five", "ch. 9: the transcription reads 'is'; the scan's OCR reads the correction"],
+      ["I remember I", "I remember that I", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["it was foreign", "it was a foreign", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["made the people", "made the white people", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["was in direction", "was in the direction", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["students training agriculture.", "students training in agriculture.", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["Tuskegee have started", "Tuskegee have been started", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["deal of though to", "deal of thought to", "ch. 9: the transcription reads 'though'; the scan's OCR reads the correction"],
+      ["in various way small", "in various ways small", "ch. 9: the transcription reads 'way'; the scan's OCR reads the correction"],
+      ["volunteered to given several", "volunteered to give several", "ch. 9: the transcription reads 'given'; the scan's OCR reads the correction"],
+      ["The first gifts from", "The first gift from", "ch. 9: the transcription reads 'gifts'; the scan's OCR reads the correction"],
+      ["would be exhausted", "would be so exhausted", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["of Brooklyn, N. Y., who", "of Brooklyn, N.Y., who", "ch. 9: the transcription reads 'N. Y.,'; the scan's OCR reads the correction"],
+      ["describe our surprised, or", "describe our surprise, or", "ch. 9: the transcription reads 'surprised,'; the scan's OCR reads the correction"],
+      ["with satisfaction with a", "with satisfaction that a", "ch. 9: the transcription reads 'with'; the scan's OCR reads the correction"],
+      ["it is conspired that", "it is considered that", "ch. 9: the transcription reads 'conspired'; the scan's OCR reads the correction"],
+      ["My plan not", "My plan was not", "ch. 10: words lost in the transcription; the scan's OCR has them"],
+      ["more than com compensate", "more than compensate", "ch. 10: words the transcription doubled or added; the scan's OCR has them"],
+      ["in softening prejudice. The", "in softening prejudices. The", "ch. 10: the transcription reads 'prejudice.'; the scan's OCR reads the correction"],
+      ["One man my go", "One man may go", "ch. 10: the transcription reads 'my'; the scan's OCR reads the correction"],
+      ["the second of year the", "the second year of the", "ch. 10: words lost in the transcription; the scan's OCR has them"],
+      ["a satchel of any", "a satchel or any", "ch. 11: the transcription reads 'of'; the scan's OCR reads the correction"],
+      ["of providing ore rooms", "of providing more rooms", "ch. 12: the transcription reads 'ore'; the scan's OCR reads the correction"],
+      ["a larger bearding department", "a larger boarding department", "ch. 12: the transcription reads 'bearding'; the scan's OCR reads the correction"],
+      ["trades, and thes tudents would", "trades, and the students would", "ch. 12: the transcription reads 'thes tudents'; the scan's OCR reads the correction"],
+      ["far in uplifing a", "far in uplifting a", "ch. 12: the transcription reads 'uplifing'; the scan's OCR reads the correction"],
+      ["as would be of", "as would be approved of", "ch. 12: words lost in the transcription; the scan's OCR has them"],
+      ["of all denomiations in", "of all denominations in", "ch. 12: the transcription reads 'denomiations'; the scan's OCR reads the correction"],
+      ["made me Christian.", "made me a Christian.", "ch. 12: words lost in the transcription; the scan's OCR has them"],
+      ["that it was, and", "that it has, and", "ch. 12: the transcription reads 'was,'; the scan's OCR reads the correction"],
+      ["about a donzen students.", "about a dozen students.", "ch. 13: the transcription reads 'donzen'; the scan's OCR reads the correction"],
+      ["or two year of", "or two years of", "ch. 13: the transcription reads 'year'; the scan's OCR reads the correction"],
+      ["of their earning, except", "of their earnings, except", "ch. 13: the transcription reads 'earning,'; the scan's OCR reads the correction"],
+      ["say that never", "say that I never", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["no word in", "no word of abuse in", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["that she gratified,", "that she was gratified,", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["learned that is", "learned that it is", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["there is large", "there is a large", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["the community which", "the community in which", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["comfort of community", "comfort of the community", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["of a might railroad", "of a mighty railroad", "ch. 13: the transcription reads 'might'; the scan's OCR reads the correction"],
+      ["rare opportunity or me", "rare opportunity for me", "ch. 13: the transcription reads 'or'; the scan's OCR reads the correction"],
+      ["much has said", "much has been said", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["been asked he concerning", "been asked me concerning", "ch. 13: the transcription reads 'he'; the scan's OCR reads the correction"],
+      ["from prominent citizen in", "from prominent citizens in", "ch. 13: the transcription reads 'citizen'; the scan's OCR reads the correction"],
+      ["Negro mechanics. The plan", "Negro mechanics. This plan", "ch. 13: the transcription reads 'The'; the scan's OCR reads the correction"],
+      ["was large creditable.", "was large and creditable.", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["directors voted unianimously to", "directors voted unanimously to", "ch. 13: the transcription reads 'unianimously'; the scan's OCR reads the correction"],
+      ["South, the representative of", "South, the representatives of", "ch. 13: the transcription reads 'representative'; the scan's OCR reads the correction"],
+      ["Exposition to-morrow. I'sh sho'", "Exposition to-morrow. I'se sho'", "ch. 13: the transcription reads \"I'sh\"; the scan's OCR reads the correction"],
+      ["audience, and fair cheers", "audience, and faint cheers", "ch. 13: the transcription reads 'fair'; the scan's OCR reads the correction"],
+      ["out of curiousity, and", "out of curiosity, and", "ch. 13: the transcription reads 'curiousity,'; the scan's OCR reads the correction"],
+      ["with us to day a", "with us to-day a", "ch. 14: the transcription reads 'to day'; the scan's OCR reads the correction"],
+      ["my outward surrounding were", "my outward surroundings were", "ch. 14: the transcription reads 'surrounding'; the scan's OCR reads the correction"],
+      ["South, or one-thirds its", "South, or one-third its", "ch. 14: the transcription reads 'one-thirds'; the scan's OCR reads the correction"],
+      ["result of unindependent efforts,", "result of our independent efforts,", "ch. 14: the transcription reads 'unindependent'; the scan's OCR reads the correction"],
+      ["forest, of mind, of", "forest, of mine, of", "ch. 14: the transcription reads 'mind,'; the scan's OCR reads the correction"],
+      ["Grover Cleveland.</p>\n</blockquote>\n<p>Late I", "Grover Cleveland.</p>\n</blockquote>\n<p>Later I", "ch. 14: the transcription reads 'Late'; the scan's OCR reads the correction"],
+      ["then, both as public", "then, both at public", "ch. 14: the transcription reads 'as'; the scan's OCR reads the correction"],
+      ["are those do", "are those who do", "ch. 14: words lost in the transcription; the scan's OCR has them"],
+      ["in the Deparment of", "in the Department of", "ch. 14: the transcription reads 'Deparment'; the scan's OCR reads the correction"],
+      ["seems to be me,", "seems to me,", "ch. 14: words the transcription doubled or added; the scan's OCR has them"],
+      ["of the Audiotorium, with", "of the Auditorium, with", "ch. 15: the transcription reads 'Audiotorium,'; the scan's OCR reads the correction"],
+      ["A great should greeted", "A great shout greeted", "ch. 15: the transcription reads 'should'; the scan's OCR reads the correction"],
+      ["and I though at", "and I thought at", "ch. 15: the transcription reads 'though'; the scan's OCR reads the correction"],
+      ["be the case of", "be the cause of", "ch. 15: the transcription reads 'case'; the scan's OCR reads the correction"],
+      ["and the bset thing", "and the best thing", "ch. 15: the transcription reads 'bset'; the scan's OCR reads the correction"],
+      ["in his hear, he feel convinced", "in his heart, he feels convinced", "ch. 15: the transcription reads 'hear,'; the scan's OCR reads the correction"],
+      ["the rules of the", "the rules for the", "ch. 15: the transcription reads 'of'; the scan's OCR reads the correction"],
+      ["speaking before many of", "speaking before most of", "ch. 15: the transcription reads 'many'; the scan's OCR reads the correction"],
+      ["his speech in going", "his speech is going", "ch. 15: the transcription reads 'in'; the scan's OCR reads the correction"],
+      ["and that would", "and that it would", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["feasts that if would", "feasts that it would", "ch. 15: the transcription reads 'if'; the scan's OCR reads the correction"],
+      ["over the plat than", "over the plate than", "ch. 15: the transcription reads 'plat'; the scan's OCR reads the correction"],
+      ["speaker on his", "speaker on to his", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["the first they", "the first time they", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["the ex-slaveholding stats. Each", "the ex-slaveholding states. Each", "ch. 15: the transcription reads 'stats.'; the scan's OCR reads the correction"],
+      ["deceived by signs", "deceived by mere signs", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["I have takes pains", "I have taken pains", "ch. 15: the transcription reads 'takes'; the scan's OCR reads the correction"],
+      ["the race in constantly", "the race is constantly", "ch. 15: the transcription reads 'in'; the scan's OCR reads the correction"],
+      ["Roger Wolcott, the Governor", "Roger Wolcott, then Governor", "ch. 15: the transcription reads 'the'; the scan's OCR reads the correction"],
+      ["words of mind could", "words of mine could", "ch. 15: the transcription reads 'mind'; the scan's OCR reads the correction"],
+      ["his strong and thought", "his strong thought", "ch. 15: words the transcription doubled or added; the scan's OCR has them"],
+      ["of the Fifty-fouther, who,", "of the Fifty-fourth, who,", "ch. 15: the transcription reads 'Fifty-fouther,'; the scan's OCR reads the correction"],
+      ["a good man satisfactory", "a good many satisfactory", "ch. 15: the transcription reads 'man'; the scan's OCR reads the correction"],
+      ["rather sensational demonstration in", "rather sensational demonstrations in", "ch. 15: the transcription reads 'demonstration'; the scan's OCR reads the correction"],
+      ["seen or experience anything", "seen or experienced anything", "ch. 15: the transcription reads 'experience'; the scan's OCR reads the correction"],
+      ["evening, were Rabbit Emil", "evening, were Rabbi Emil", "ch. 15: the transcription reads 'Rabbit'; the scan's OCR reads the correction"],
+      ["lips of Norther soldier", "lips of Northern soldier", "ch. 15: the transcription reads 'Norther'; the scan's OCR reads the correction"],
+      ["and most sensation enthusiasm", "and most sensational enthusiasm", "ch. 15: the transcription reads 'sensation'; the scan's OCR reads the correction"],
+      ["was almost indescribably.</p>\n<p>One", "was almost indescribable.</p>\n<p>One", "ch. 15: the transcription reads 'indescribably.'; the scan's OCR reads the correction"],
+      ["out of the race", "out of race", "ch. 15: words the transcription doubled or added; the scan's OCR has them"],
+      ["and is comprised of", "and is composed of", "ch. 15: the transcription reads 'comprised'; the scan's OCR reads the correction"],
+      ["room were brought from", "room were bought from", "ch. 15: the transcription reads 'brought'; the scan's OCR reads the correction"],
+      ["weak, and nor performing", "weak, and not performing", "ch. 15: the transcription reads 'nor'; the scan's OCR reads the correction"],
+      ["get rest of the", "get rest on the", "ch. 15: the transcription reads 'of'; the scan's OCR reads the correction"],
+      ["lose sight o the", "lose sight of the", "ch. 15: the transcription reads 'o'; the scan's OCR reads the correction"],
+      ["enjoy nature to", "enjoy nature and to", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["Fisk University, Nashville,", "Fisk University, in Nashville,", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["me in casual", "me in a casual", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["to go Europe", "to go to Europe", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["in South Framinghan, Mass.,", "in South Framingham, Mass.,", "ch. 16: the transcription reads 'Framinghan,'; the scan's OCR reads the correction"],
+      ["in order than I", "in order that I", "ch. 16: the transcription reads 'than'; the scan's OCR reads the correction"],
+      ["feeling which possession", "feeling which took possession", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["of the text days'", "of the ten days'", "ch. 16: the transcription reads 'text'; the scan's OCR reads the correction"],
+      ["I really ways. These", "I really was. These", "ch. 16: the transcription reads 'ways.'; the scan's OCR reads the correction"],
+      ["saw the pictures for", "saw the picture for", "ch. 16: the transcription reads 'pictures'; the scan's OCR reads the correction"],
+      ["than I have ever", "than I had ever", "ch. 16: the transcription reads 'have'; the scan's OCR reads the correction"],
+      ["Hon. Joseph Coate, and", "Hon. Joseph Choate, and", "ch. 16: the transcription reads 'Coate,'; the scan's OCR reads the correction"],
+      ["lasting or satisfactory.", "lasting or so satisfactory.", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["sought us for", "sought us out for", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["especially interested Mr.", "especially interested in Mr.", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["during his firs or", "during his first or", "ch. 16: the transcription reads 'firs'; the scan's OCR reads the correction"],
+      ["so much your", "so much by your", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["and render that we were not permitted to hear you and render some", "and render some", "ch. 16: words the transcription doubled or added; the scan's OCR has them"],
+      ["races of community", "races of the community", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["presided over the", "presided over by the", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["me, during the visit,", "me, during this visit,", "ch. 17: the transcription reads 'the'; the scan's OCR reads the correction"],
+      ["not be wanted in", "not be wanting in", "ch. 17: the transcription reads 'wanted'; the scan's OCR reads the correction"],
+      ["Hollis B. Frissel, now", "Hollis B. Frissell, now", "ch. 17: the transcription reads 'Frissel,'; the scan's OCR reads the correction"],
+      ["the greatest surprised that", "the greatest surprise that", "ch. 17: the transcription reads 'surprised'; the scan's OCR reads the correction"],
+      ["sitting on veranda", "sitting on the veranda", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["with this litter in", "with this letter in", "ch. 17: the transcription reads 'litter'; the scan's OCR reads the correction"],
+      ["in the coal-min, the", "in the coal-mine, the", "ch. 17: the transcription reads 'coal-min,'; the scan's OCR reads the correction"],
+      ["genius and broad", "genius and a broad", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["in any many, whether", "in any man, whether", "ch. 17: the transcription reads 'many,'; the scan's OCR reads the correction"],
+      ["New England college, confers", "New England colleges, confers", "ch. 17: the transcription reads 'college,'; the scan's OCR reads the correction"],
+      ["of all kind, with", "of all kinds, with", "ch. 17: the transcription reads 'kind,'; the scan's OCR reads the correction"],
+      ["deeply as visit", "deeply as the visit", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["in a general manner.", "in a generous manner.", "ch. 17: the transcription reads 'general'; the scan's OCR reads the correction"],
+      ["stalk of sugar-can with", "stalk of sugar-cane with", "ch. 17: the transcription reads 'sugar-can'; the scan's OCR reads the correction"],
+      ["President returned the Washington", "President returned to Washington", "ch. 17: the transcription reads 'the'; the scan's OCR reads the correction"],
+      ["of land, over sever hundred of", "of land, over seven hundred of", "ch. 17: the transcription reads 'over sever hundred'; the scan's OCR reads the correction"],
+      ["building.</p><p>There was in", "building.</p><p>There are in", "ch. 17: the transcription reads 'was'; the scan's OCR reads the correction"],
+      ["the buildings not the", "the buildings nor the", "ch. 17: the transcription reads 'not'; the scan's OCR reads the correction"],
+      ["skill and love", "skill and the love", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["at present at $215,000, the", "at present is $215,000, the", "ch. 17: the transcription reads 'at $215,000,'; the scan's OCR reads the correction"],
+      ["The great merit", "The great human law that in the end recognizes and rewards merit", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["<p>4 A.M., rising bell", "<p>5 A.M., rising bell", "ch. 17: the transcription reads '4'; the scan's OCR reads the correction"],
+      ["One day day, when we", "One day, when we", "ch. 9: the transcription doubles the word; the scan's OCR reads it once"],
+      ["the audi- ence from", "the audience from", "ch. 15: the printed line-break hyphen of a newspaper report, kept in the transcription"],
+      ["splendid com- mon sense", "splendid common sense", "ch. 17: the printed line-break hyphen of a newspaper report, kept in the transcription"],
+    ],
+    dropHeads: [/^PREFACE$/, /^UP FROM SLAVERY$/, /^CHAPTER [IVX]+$/, /^[A-Z][A-Z' ,-]+$/, /^Europe$/, /^Last Words$/],
+    reFixes: [
+      /* RIGHT-ALIGNED LINES — the date lines, closings and signatures of the letters Washington copies in
+         (his own to Carnegie in XII, Cleveland's and Gilman's in XIV, Creelman's dateline in XV, his son
+         Baker's and the Charleston invitations in XVI, Eliot's and the White House's in XVII) — arrive as
+         blocks, i.e. blockquotes, which would read as quotations: set as plain lines (the Douglass entry's two
+         rows). The two quoted verses (Whittier in XIV, the Battle Hymn in XV) stay blocks. */
+      [/<blockquote>\n(?=<p>(?:December 15, 1900\.|Yours truly,|Booker T\. Washington, Principal\.|Gray Gables, Buzzard's Bay, Mass\.,<br>October 6, 1895\.|Yours very truly,|Grover Cleveland\.|Johns Hopkins University, Baltimore,|President's Office, September 30, 1895|D\. C\. Gilman\.|Atlanta, September 18|Tuskegee, Alabama\.|Baker\.|Charleston, W\. Va\., May 16, 1899|By W\. Herman Smith, Mayor\.|Yours very respectfully,|Harvard University, Cambridge, May 28, 1896|Very truly yours,|Charles W\. Eliot\.|Executive Mansion, Washington, Dec\. 23, 1899|Very sincerely yours,|John Addison Porter,|Secretary to the President\.)<\/p>\n<\/blockquote>)/g, "",
+       "a right-aligned date, closing or signature: unwrap it (the opening tag)"],
+      [/(?<=<p>(?:December 15, 1900\.|Yours truly,|Booker T\. Washington, Principal\.|Gray Gables, Buzzard's Bay, Mass\.,<br>October 6, 1895\.|Yours very truly,|Grover Cleveland\.|Johns Hopkins University, Baltimore,|President's Office, September 30, 1895|D\. C\. Gilman\.|Atlanta, September 18|Tuskegee, Alabama\.|Baker\.|Charleston, W\. Va\., May 16, 1899|By W\. Herman Smith, Mayor\.|Yours very respectfully,|Harvard University, Cambridge, May 28, 1896|Very truly yours,|Charles W\. Eliot\.|Executive Mansion, Washington, Dec\. 23, 1899|Very sincerely yours,|John Addison Porter,|Secretary to the President\.)<\/p>)\n<\/blockquote>/g, "",
+       "a right-aligned date, closing or signature: unwrap it (the closing tag)"],
+      /* Three such lines in XVI arrive as blocks with no paragraph inside: make each a paragraph. */
+      [/<blockquote>(?=(?:Your son,|We are,|Very truly yours,)<\/blockquote>)/g, "<p>",
+       "a bare right-aligned closing: open it as a paragraph"],
+      [/(?<=<p>(?:Your son,|We are,|Very truly yours,))<\/blockquote>/g, "</p>",
+       "a bare right-aligned closing: close it as a paragraph"],
+      /* The Charleston citizens' signatures in XVI, one list set right across a page break, arrive as two
+         blocks (the first bare): one paragraph. */
+      [/<blockquote>(?=The Charleston <i>Daily Gazette<\/i>)/g, "<p>", "the Charleston signatories: open one paragraph"],
+      [/(?<=Kanawha National Bank; ?)<\/blockquote>\n<blockquote>\n<p>(?=Ed\. Reid)/g, "",
+       "the Charleston signatories: join the two halves across the page break"],
+      [/(?<=and many others\.<\/p>)\n<\/blockquote>/g, "", "the Charleston signatories: close the paragraph"],
+      /* Two scan pages (in XII and XVII) are transcribed with the printed line ends kept; inside a paragraph
+         they are spaces. */
+      [/(?<=[A-Za-z0-9,;.:'"—-])\n(?=[A-Za-z0-9"'(])/g, " ", "a printed line end kept inside a paragraph: a space"],
+    ],
+  },
+  "thoreau-walden": {
+    title: "Walden",
+    // the title page's full title
+    subtitle: "Or, Life in the Woods",
+    author: "Henry David Thoreau",
+    /* NO `translator`: written in English. */
+    edition: "The first edition, Ticknor and Fields, Boston, 1854",
+    // begun at the pond (he moved there in July 1845; the drafts are dated from 1846) and published in August 1854
+    written: "1846–1854",
+    year: 1846,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Thoreau published Walden in Boston in August 1854 and died in 1862. There is no copyright in it anywhere.
+       The transcription is Wikisource's `Walden (1854) Thoreau`, of the scan `Walden, or, Life in the Woods.djvu`
+       (Ticknor and Fields, Boston, 1854), and VALIDATED: the index is marked done (Progress=T, February 2019) and
+       every page fetched carries `data-page-quality="4"`. One subpage per chapter, eighteen, titled from the contents
+       page (p. 3). No notes. Its spellings are the printing's own ("neighbor", "labor") and are left. The plate
+       facing p. 307 (the plan of the pond) is not taken. */
+    rights:
+      "Public domain worldwide. Henry David Thoreau published Walden in Boston in 1854 and died in 1862. The text " +
+      "is the validated Wikisource transcription of the first edition, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Walden_(1854)_Thoreau",
+
+    /* THE FRONT MATTER — chapter 0. The dates of the stay, the jail and the survey are the book's own (II, VIII, XVI,
+       XVII) and every quotation was found in this text; Thoreau's life, the essay of 1849 and the publisher are the
+       part every account agrees on. Sales figures and the book's later fame are left out. */
+    about: [
+      "<b>Walden; or, Life in the Woods</b> is Henry David Thoreau's account of the two years and two months he " +
+        "lived alone in a one-room house he built himself on the shore of Walden Pond, a mile and a half south of " +
+        "the village of Concord, Massachusetts, on land owned by his friend Ralph Waldo Emerson. He moved in, " +
+        "as he says, <i>by accident</i> on Independence Day, the fourth of July, 1845, and finally left on " +
+        "6 September 1847. The book was written and rewritten over the years after, and published in Boston in 1854.",
+      "It is not a diary. Thoreau puts <i>the experience of two years into one</i>, so that the chapters run from " +
+        "building the house in spring and summer through autumn and the frozen pond of winter to the thaw of " +
+        "<i>Spring</i>, followed by a <i>Conclusion</i>. The long first chapter, <i>Economy</i>, answers the " +
+        "questions his townsmen asked — what he ate, whether he was lonely, what it cost — with an account to the " +
+        "half-cent of what the house came to (<i>$28.12½</i>) and what he grew and spent, and with an attack on the " +
+        "way his neighbours live: <i>The mass of men lead lives of quiet desperation.</i> <i>Where I Lived, and " +
+        "What I Lived For</i> gives his reason: <i>I went to the woods because I wished to live deliberately, to " +
+        "front only the essential facts of life</i>.",
+      "The rest moves between argument and close watching. There are chapters on reading the classics, on the " +
+        "sounds of the woods and of the railroad that passed along the pond, on solitude and visitors, on hoeing " +
+        "his beans, on the ponds themselves, on an Irish labourer's family at Baker Farm, on hunting, diet and " +
+        "chastity in <i>Higher Laws</i>, a war between red and black ants in <i>Brute Neighbors</i>, the ice and " +
+        "the animals of winter, and the sand and clay flowing down a railroad cut in the thaw. In <i>The Village</i> " +
+        "he records that he was put in jail for a night because he would not pay a tax to <i>the state which buys " +
+        "and sells men, women, and children</i>; in <i>The Pond in Winter</i> he sounds the pond through the ice " +
+        "and finds its greatest depth <i>exactly one hundred and two feet</i>, against the local belief that it " +
+        "had no bottom. The book ends on its most quoted counsel, that a man out of step with his companions " +
+        "<i>hears a different drummer</i>.",
+      "Thoreau was born in Concord in 1817, studied at Harvard, and worked as a teacher, a pencil-maker in his " +
+        "family's business, a surveyor and a lecturer. He belonged to the circle of the Transcendentalists around " +
+        "Emerson. At the pond he wrote his first book, <i>A Week on the Concord and Merrimack Rivers</i> (1849); " +
+        "the night in jail became the lecture published in 1849 as <i>Resistance to Civil Government</i>, later " +
+        "known as <i>Civil Disobedience</i>. He died of tuberculosis in Concord in 1862.",
+      "The text here is the first edition, published by Ticknor and Fields of Boston in 1854, in its own American " +
+        "spelling (<i>neighbor</i>, <i>labor</i>). The chapter titles are the book's own. Thoreau's accounts in " +
+        "<i>Economy</i> are given as tables, every figure the printing's. Not included: the title page, with its " +
+        "motto from <i>Where I Lived</i> (<i>I do not propose to write an ode to dejection…</i>), the table of " +
+        "contents, and the plate of Thoreau's plan of the pond.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 18 }, (_, i) => i + 1),
+    titleOf: (n) => [
+      "Economy",
+      "Where I Lived, and What I Lived For",
+      "Reading",
+      "Sounds",
+      "Solitude",
+      "Visitors",
+      "The Bean-Field",
+      "The Village",
+      "The Ponds",
+      "Baker Farm",
+      "Higher Laws",
+      "Brute Neighbors",
+      "House-Warming",
+      "Former Inhabitants; and Winter Visitors",
+      "Winter Animals",
+      "The Pond in Winter",
+      "Spring",
+      "Conclusion",
+    ][n - 1],
+    // the wiki's subpages are named by the contents' titles, two of them spelled differently from the title case above
+    page: (n) => "Walden (1854) Thoreau/" + [
+      "Economy", "Where I Lived, and What I Lived for", "Reading", "Sounds", "Solitude", "Visitors",
+      "The Bean-Field", "The Village", "The Ponds", "Baker Farm", "Higher Laws", "Brute Neighbors",
+      "House-Warming", "Former Inhabitants; and Winter Visitors", "Winter Animals", "The Pond in Winter",
+      "Spring", "Conclusion",
+    ][n - 1],
+    minChars: 3000,
+    /* Each chapter's printed head (its title in capitals, over a short rule, which the tab already says). They
+       arrive as centred blocks, i.e. blockquotes. Matched whole, so the heads of Carew's poem in Economy
+       ("COMPLEMENTAL VERSES.", "THE PRETENSIONS OF POVERTY.") are kept. dropHeads reaches only the head of a
+       chapter, so the "THE END." under the Conclusion is a reFixes row below. */
+    dropHeads: [
+      /^(?:ECONOMY|WHERE I LIVED, AND WHAT I LIVED FOR|READING|SOUNDS|SOLITUDE|VISITORS|THE BEAN-FIELD|THE VILLAGE|THE PONDS|BAKER FARM|HIGHER LAWS|BRUTE NEIGHBORS|HOUSE-WARMING|FORMER INHABITANTS; AND WINTER VISITORS|WINTER ANIMALS|THE POND IN WINTER|SPRING|CONCLUSION)\.?$/,
+      /^—+$/,
+    ],
+    /* THE SIX ACCOUNTS IN ECONOMY (the house, the farm, the food, the clothing, the year, the income) are set in
+       the printing as columns with dot leaders; the transcription keeps each as lines of text in a centred block,
+       which the reader would run together into one line. Each is rebuilt as a `bk-table` (the Treaty of
+       Versailles' class): item, sum, Thoreau's remark. Every word and figure is the transcription's; only the dot
+       leaders, the rules above a total and the punctuation that ran the sum on into the sentence are left out. */
+    reFixes: (() => {
+      const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const AMT = /^(.*?)[,.\s]*?\s(\$?\d+[ .]\d+[½¾]?|\$?\d+ \d)(?=[,.]?(?:\s|$))[,.]?\s*(.*)$/;
+      const row = (l) => {
+        const m = l.match(/^(\$\d+ \d+[½¾]?)[,.]?$/) ? ["", "", l.replace(/[,.]$/, ""), ""] : l.match(AMT);
+        if (!m) return "<tr><td colspan=\"3\">" + l + "</td></tr>";
+        return "<tr><td>" + m[1].replace(/[,.\s]+$/, "") + "</td><td>" + m[2] + "</td><td>" + m[3] + "</td></tr>";
+      };
+      const table = (lines) => '<div class="bk-table"><table>' +
+        lines.filter((l) => !/^-+$/.test(l)).map(row).join("") + "</table></div>";
+      const frac = (x) => x.replace(/ \u2060(\d+)\+1\/2\u2060/g, " $1½");
+      // item, sum, item, sum …; a sum may carry a remark after a comma ("7 50, Too much.")
+      const pairs = (lines) => '<div class="bk-table"><table>' + lines.reduce((acc, l, i) => {
+        if (i % 2) {
+          const m = frac(l).match(/^(\$?\d+ [\d½]+)(?:, (.*))?$/);
+          acc.push("<tr><td>" + lines[i - 1].replace(/,$/, "") + "</td><td>" + m[1] + "</td><td>" + (m[2] || "") + "</td></tr>");
+        }
+        return acc;
+      }, []).join("") + "</table></div>";
+      const BEAN_OUT = ["For a hoe,", "$0 54", "Ploughing, harrowing, and furrowing,", "7 50, Too much.", "Beans for seed,",
+        "3 \u206012+1/2\u2060", "Potatoes for seed,", "1 33", "Peas for seed,", "0 40", "Turnip seed,", "0 06",
+        "White line for crow fence,", "0 02", "Horse cultivator and boy three hours,", "1 00", "Horse and cart to get crop,",
+        "0 75", "In all,", "$14 \u206072+1/2\u2060"];
+      const BEAN_IN = ["Nine bushels and twelve quarts of beans sold,", "$16 94", "Five bushels large potatoes,", "2 50",
+        "Nine bushels small,", "2 25", "Grass,", "1 00", "Stalks,", "0 75", "In all,", "$23 44"];
+      return [
+        ["Boards,............................ $8 03½, mostly shanty boards.", "Refuse shingles for roof and sides, 4 00",
+          "Laths,............................. 1 25", "Two second-hand windows with glass, 2 43",
+          "One thousand old brick,............ 4 00", "Two casks of lime,................. 2 40 That was high.",
+          "Hair,.............................. 0 31 More than I needed.", "Mantle-tree iron,.................. 0 15",
+          "Nails,............................. 3 90", "Hinges and screws,................. 0 14",
+          "Latch,............................. 0 10", "Chalk,............................. 0 01",
+          "Transportation,.................... 1 40 I carried a good part on my back.", "-----",
+          "In all,..................... $28.12½"],
+        ["$23 44.", "Deducting the outgoes,... 14 72½", "-------", "There are left,.......... $8 71½,"],
+        ["Rice,.......... $1 73½", "Molasses,...... 1 73 Cheapest form of the saccharine.", "Rye meal,...... 1 04¾",
+          "Indian meal,... 0 99¾ Cheaper than rye.", "Pork,.......... 0 22", "All experiments which failed:",
+          "Flour,......... 0 88 Costs more than Indian meal, both money and trouble.", "Sugar,......... 0 80",
+          "Lard,.......... 0 65", "Apples,........ 0 25", "Dried apple,... 0 22", "Sweet potatoes, 0 10",
+          "One pumpkin,... 0 6", "One watermelon, 0 2", "Salt,.......... 0 3"],
+        ["$8 40¾", "Oil and some household utensils,..... 2 00"],
+        ["House,.............................. $28 12½", "Farm one year,...................... 14 72½",
+          "Food eight months,.................. 8 74", "Clothing, &amp;c., eight months,........ 8 40¾",
+          "Oil, &amp;c., eight months,............. 2 00", "-------", "In all,............................. $61 99¾"],
+        ["$23 44", "Earned by day-labor,........ 13 34", "------", "In all,..................... $36 78,"],
+      ].map((lines, i) => [new RegExp(esc("<blockquote>\n" + lines.join("\n") + "\n</blockquote>"), "g"), table(lines),
+        "Economy: account " + (i + 1) + " of 6 made a table"]).concat([
+        /* THE TWO ACCOUNTS IN THE BEAN-FIELD (the outgoes, the income) arrive as bare lines between paragraphs, item and
+           sum alternating, the halves of a cent as {{frac}} ("3 ⁠12+1/2⁠"), which is the printing's "12½". Made tables
+           the same way; the line under the income that runs on into prose is given back its paragraph. */
+        [new RegExp(esc("my outgoes were,—</p>\n" + BEAN_OUT.join("\n") + "\n<p>"), "g"),
+          "my outgoes were,—</p>\n" + pairs(BEAN_OUT) + "\n<p>", "The Bean-Field: the outgoes made a table"],
+        [new RegExp(esc("oportet,) from</p>\n" + BEAN_IN.join("\n") + "\nLeaving a pecuniary profit, as I have elsewhere said, of $8 \u206071+1/2\u2060.\n<p>"), "g"),
+          "oportet,) from</p>\n" + pairs(BEAN_IN) + "\n<p>Leaving a pecuniary profit, as I have elsewhere said, of $8 71½.</p>\n<p>",
+          "The Bean-Field: the income made a table"],
+        /* A paragraph the wiki opened without a <p> (no blank line above it) and ran into the quotation after it: given
+           its <p> and closed before the quotation, or the reader's wrap of loose text stops at its first <i>. */
+        [/this means\.<\/p>\nThis further experience/g, "this means.</p>\n<p>This further experience",
+          "The Bean-Field: a paragraph opened"],
+        [/on the ground:— <blockquote>/g, "on the ground:—</p>\n<blockquote>", "The Bean-Field: the same paragraph closed before its quotation"],
+        /* The plate facing p. 307 (the plan of the pond) is not taken; its lithographer's line stays behind. */
+        [/<i>S\. W\. Chandler &amp; Bro\. Lith\. 204 Wash<sup>n<\/sup> St\. Boston<\/i>\n<i>To face page 307\.<\/i>\n/g, "",
+          "The Pond in Winter: the plate's credit lines"],
+        // the row of stars marking an omission in the verse stands on its own line, as printed
+        [/disaforested his mind!\n\*\*\*\*\*\n/g, "disaforested his mind!<br>\n*****<br>\n",
+          "Higher Laws: the omission's stars on their own line"],
+        [/<\/p>\n<blockquote>\n<p>THE END\.<\/p>\n<\/blockquote>$/g, "</p>", "Conclusion: the closing \"THE END.\""],
+      ]);
+    })(),
+  },
+  "sinclair-jungle": {
+    title: "The Jungle",
+    author: "Upton Sinclair",
+    /* NO `translator`: written in English. */
+    edition: "The first edition, Doubleday, Page & Company, New York, 1906",
+    written: "1905–1906",
+    year: 1905,
+    /* ---------- THE LICENCE, and its one limit ----------
+       Sinclair published the novel as a serial in the socialist weekly Appeal to Reason (February–November 1905) and
+       as a book with Doubleday, Page & Company in February 1906 (the colophon: "Copyright, 1905, 1906, by Upton
+       Sinclair. Published February, 1906."). Published before 1929, so it is out of copyright in the United States;
+       Sinclair died on 25 November 1968, so where the term is the author's life plus seventy years it stays in
+       copyright to the end of 2038. Said outright in `rights`, as the Art of War's and Ross's Aristotle's are.
+       The transcription is Wikisource's `The Jungle (Sinclair, 1906)`, of the scan `The Jungle (1906).djvu`
+       (Doubleday, Page & Co., New York, 1906), one subpage per chapter, each a plain page range (13–425), PROOFREAD
+       (the index's progress is C; every page of the 31 chapters carries `data-page-quality="3"`), not validated.
+       Not taken: the cover, the list of Sinclair's other books, the title page, the colophon and the dedication
+       "To the Workingmen of America" (the front matter quotes it). Two footnotes, both Sinclair's: the pronunciation of
+       Jurgis (I) and the Department of Agriculture's inspection rules (IX). The chapters have no titles: the scan
+       heads each with its numeral only ("CHAPTER I", under the half-title "THE JUNGLE" over the first). */
+    rights:
+      "Public domain in the United States: Upton Sinclair published The Jungle in 1906 — before 1929 — so its " +
+      "copyright has expired there. Sinclair died in 1968, so where the term is the author's life plus seventy " +
+      "years, including the United Kingdom and the European Union, the novel remains in copyright until the end " +
+      "of 2038. The text is the proofread Wikisource transcription of the first edition, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/The_Jungle_(Sinclair,_1906)",
+
+    /* THE FRONT MATTER — chapter 0. The plot is read off this text; the serial, the book, the stockyards visit, the
+       reception, the two Acts of 30 June 1906 and Sinclair's life are the part every account agrees on. The
+       "aimed at the public's heart" line is Sinclair's own, in Cosmopolitan, October 1906. */
+    about: [
+      "<b>The Jungle</b> is a novel about the immigrant workers of the Chicago stockyards, written by Upton " +
+        "Sinclair, a young socialist writer, after seven weeks spent among the packing houses in the autumn of " +
+        "1904, on a commission from the socialist weekly <i>Appeal to Reason</i>. It ran in the <i>Appeal</i> " +
+        "as a serial through 1905 and came out as a book in New York in February 1906, dedicated " +
+        "<i>To the Workingmen of America</i>.",
+      "It follows one family from Lithuania. The book opens on the wedding feast of Jurgis Rudkus and Ona " +
+        "Lukoszaite in the district behind the yards, and goes back to tell how Jurgis, Ona and her relations " +
+        "came to Chicago, sure that a man as young and strong as Jurgis could not fail there. They take work in " +
+        "the packing houses, and sign for a house that turns out to be a swindle. The chapters that follow are " +
+        "a slow undoing: injury, sickness, the speeding-up of the work, a foreman who forces Ona to submit to " +
+        "him, prison for Jurgis when he beats the man, and deaths in the family. Jurgis leaves the city, tramps " +
+        "the countryside, comes back as a beggar, a thief and a hired man of the machine politicians, and at " +
+        "last, at a political meeting, hears a socialist speaker; the last chapters are his conversion and the " +
+        "case for socialism, and the book ends on the cry of a speech on election night: <i>Chicago will be " +
+        "ours!</i>",
+      "Sinclair meant it to rouse its readers over the workers, and they were roused over the meat: its pages " +
+        "on diseased cattle, spoiled meat chemically disguised and men who fell into the rendering tanks caused " +
+        "an outcry in the United States and abroad. \"I aimed at the public's heart,\" Sinclair wrote that year, " +
+        "\"and by accident I hit it in the stomach.\" President Theodore Roosevelt sent two investigators to " +
+        "Chicago, whose report confirmed much of the book's account of the plants, and on 30 June 1906 he signed " +
+        "the Meat Inspection Act and the Pure Food and Drug Act.",
+      "Sinclair was born in Baltimore in 1878 and wrote some ninety books after this one. He spent its earnings " +
+        "on a short-lived cooperative house in New Jersey, ran for governor of California as the Democratic " +
+        "candidate in 1934 on his programme to End Poverty in California, won the Pulitzer Prize for fiction in " +
+        "1943 for <i>Dragon's Teeth</i>, and died in New Jersey in 1968.",
+      "The text here is the first edition, published by Doubleday, Page & Company in 1906, in its own spelling " +
+        "and with the Lithuanian words Sinclair gives his characters. The thirty-one chapters have no titles in " +
+        "the book, only their numerals. Its language about immigrants and about race is that of 1906; its " +
+        "account of the strike of 1904, in which Black strikebreakers are brought into the yards, draws on the " +
+        "racial prejudice of its time. Not included: the cover, the title page and the dedication page.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 31 }, (_, i) => i + 1),
+    page: (n) => "The Jungle (Sinclair, 1906)/Chapter " + n,
+    // the book gives its chapters no names, only their numerals: nothing is composed here
+    titleOf: (n) => "Chapter " + toRoman(n),
+    minChars: 3000,
+    /* The printed head of every chapter — "CHAPTER II", which the tab already says — and, over chapter I, the
+       half-title "THE JUNGLE". They arrive as one centred block, i.e. a blockquote. */
+    dropHeads: [/^(?:THE JUNGLE )?CHAPTER [IVXL]+\.?$/],
+    reFixes: [
+      // the printed "THE END" under chapter XXXI, a centred block, i.e. a quotation it is not
+      [/\n?<blockquote>\n<p>the end<\/p>\n<\/blockquote>\s*$/g, "", "XXXI: the printed THE END"],
+      // the blank line the transcription sets above the Lithuanian song in chapter I
+      [/<blockquote><br>\n/g, "<blockquote>\n", "I: a block opening on a blank line"],
+    ],
+  },
+  "dubois-souls-of-black-folk": {
+    title: "The Souls of Black Folk",
+    // the title page's own line under the title
+    subtitle: "Essays and Sketches",
+    author: "W. E. B. Du Bois",
+    /* NO `translator`: written in English. */
+    edition: "The second edition, A. C. McClurg & Co., Chicago, 1903",
+    written: "1897–1903",
+    year: 1897,
+    /* ---------- THE LICENCE, AND A LIMIT TO STATE ----------
+       Published in Chicago on 18 April 1903 (the copyright page: "Published April 18, 1903 / Second edition June 1,
+       1903"), so it is public domain in the United States. Du Bois died in Accra on 27 August 1963: where the term is
+       the author's life plus seventy years the book stays in copyright until the end of 2033, and the rights line
+       says so, as the Art of War's does for Giles. The transcription is Wikisource's `The Souls of Black Folk (2nd ed)`,
+       the transclusion of `Index:The Souls of Black Folk (2nd ed).djvu`, and VALIDATED (Progress=V; every page of the
+       sixteen sections fetched carries `data-page-quality="4"`). The first edition is on Wikisource only as a link to
+       an outside scan. Sixteen sections — the Forethought, the fourteen chapters and the After-thought — so a tab's
+       number runs one ahead of the chapter's. No notes in the printing. */
+    rights:
+      "Public domain in the United States: W. E. B. Du Bois published The Souls of Black Folk in Chicago in 1903. " +
+      "He died in 1963, so where the term is the author's life plus seventy years the book remains in copyright " +
+      "until 2034. The text is the validated Wikisource transcription of the second edition (June 1903), from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/The_Souls_of_Black_Folk_(2nd_ed)",
+
+    /* THE FRONT MATTER — chapter 0. What each chapter does is read off this text and its Forethought; the magazines
+       are the Forethought's list; the dedication is the printed page's (djvu page 11). Du Bois's life is the part every
+       account agrees on. The changes he made for the edition of 1953 are seen in Project Gutenberg 408, which carries
+       them (the Russian Jew of VII becomes "a foreigner"); they are named only in general. */
+    about: [
+      "<b>The Souls of Black Folk: Essays and Sketches</b> is a book of fourteen essays on the lives of Black " +
+        "Americans forty years after emancipation, by the historian and sociologist W. E. B. Du Bois, published in " +
+        "Chicago in April 1903. Its Forethought states the theme in a sentence much quoted since: " +
+        "<i>the problem of the Twentieth Century is the problem of the color-line</i>. Several of the essays had " +
+        "appeared in magazines, among them <i>The Atlantic Monthly</i>, and were revised and extended for the book.",
+      "The first chapter gives the book its two great images: the <i>Veil</i> that divides Black and white America, " +
+        "and the <i>double-consciousness</i> of living behind it, <i>this sense of always looking at one's self " +
+        "through the eyes of others</i>. Then come the history of the Freedmen's Bureau after the Civil War, and " +
+        "<i>Of Mr. Booker T. Washington and Others</i>, which praises Washington's work and rejects his bargain, set out in a speech at Atlanta in 1895, of industrial " +
+        "training and silence on civil and political rights. Du Bois remembers a summer teaching in a country " +
+        "school in Tennessee while a student at Fisk University, warns Atlanta against the worship of money, and " +
+        "argues that Black Americans need colleges as well as trade schools.",
+      "Two chapters travel through Dougherty County in the Black Belt of Georgia, among the sharecroppers of the " +
+        "cotton country; one weighs the relations of Black and white in the South. Then, in his own words, he steps " +
+        "within the Veil: the Black church and its music, the death of his infant son, a portrait of the priest " +
+        "Alexander Crummell, a short story, <i>Of the Coming of John</i>, and a last chapter on the spirituals he " +
+        "calls the Sorrow Songs, <i>the only American music which welled up from black souls in the dark past</i>. " +
+        "Every chapter opens on a verse epigraph and a bar of one of those songs. The book is dedicated <i>To " +
+        "Burghardt and Yolande, the Lost and the Found</i>, his son and his daughter.",
+      "Du Bois was born in Great Barrington, Massachusetts, in 1868. He studied at Fisk and at Harvard, where in 1895 " +
+        "he became the first Black American to take a doctorate, and he wrote this book as a professor at Atlanta " +
+        "University. In 1905 he helped to found the Niagara Movement, and in 1909 the National Association for the " +
+        "Advancement of Colored People, whose magazine, <i>The Crisis</i>, he edited from 1910 to 1934. He moved to " +
+        "Ghana in 1961 and died in Accra on 27 August 1963, the day before the March on Washington.",
+      "The text here is the second edition, printed by A. C. McClurg & Co. of Chicago on 1 June 1903, six weeks after " +
+        "the first, in its own spelling (<i>color</i>, <i>coöperation</i>, <i>to-day</i>). It is given in the book's " +
+        "own order: the Forethought, the fourteen chapters and a closing prayer, the After-thought, so a tab's " +
+        "number runs one ahead of the chapter's. A few passages Du Bois changed for an edition of 1953 stand here as " +
+        "he first printed them. The book's language is that of 1903, including <i>Negro</i> throughout and, in the " +
+        "mouths of white Southerners, a slur. Not included: the title page, the dedication, the contents and the " +
+        "music, a bar of which stands before each chapter in print; where one of the four bars inside the last " +
+        "chapter has words, the words are given.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 16 }, (_, i) => i + 1),
+    page: (n) => "The Souls of Black Folk (2nd ed)/" +
+      (n === 1 ? "The Forethought" : n === 16 ? "The After-thought" : "Chapter " + (n - 1)),
+    // the contents page, "Herein is Written" (small capitals there; the case is the printing's own)
+    titleOf: (n) => n === 1 ? "The Forethought" : n === 16 ? "The After-thought" : toRoman(n - 1) + ". " + [
+      "Of Our Spiritual Strivings",
+      "Of the Dawn of Freedom",
+      "Of Mr. Booker T. Washington and Others",
+      "Of the Meaning of Progress",
+      "Of the Wings of Atalanta",
+      "Of the Training of Black Men",
+      "Of the Black Belt",
+      "Of the Quest of the Golden Fleece",
+      "Of the Sons of Master and Man",
+      "Of the Faith of the Fathers",
+      "Of the Passing of the First-Born",
+      "Of Alexander Crummell",
+      "Of the Coming of John",
+      "Of the Sorrow Songs",
+    ][n - 2],
+    // the After-thought is one printed page
+    minChars: 500,
+    /* The printed head of every section, which the tab already says: the Forethought's and the After-thought's
+       title, and each chapter's numeral over its title in capitals (chapter I's under the half-title "THE SOULS OF
+       BLACK FOLK"). One centred block each. */
+    dropHeads: [/^The Forethought$/, /^THE AFTER-THOUGHT$/, /^(?:THE SOULS OF BLACK FOLK )?[IVX]+ OF [A-Z][A-Z. -]+$/],
+    /* THE BAR OF A SORROW SONG under every chapter's epigraph, and four more inside chapter XIV: see `dropScores` in
+       cleanBody (the words of a bar that has them are kept). The front matter says the music is not reproduced. */
+    dropScores: true,
+    reFixes: [
+      /* Two epigraphs (III's Byron, X's Fiona Macleod) mark lines left out with a row of asterisks, typed on a line of
+         its own with no break either side, so it ran into the verse. */
+      [/(?<!<br>)\n((?:&#42;|\*){8})\n/g, "<br>\n$1<br>\n", "an epigraph's row of asterisks, on a line of its own"],
+      /* The After-thought's prayer ends on the book's last words, "THE END", set as a small centred line under it:
+         a block, i.e. a quotation, which it is not. */
+      [/<blockquote>\n<p><i>THE END<\/i><\/p>\n<\/blockquote>\s*$/g, "<p><i>THE END</i></p>", "the After-thought's closing line"],
+      // the Forethought's signature, a right-aligned line: a block, i.e. a quotation, which it is not
+      [/<blockquote>\n<p>W\. E\. B\. Du B\.<\/p>\n<\/blockquote>\n/g, "<p>W. E. B. Du B.</p>\n", "the Forethought's signature"],
+      /* THE WORDS OF TWO OF XIV's BARS, as `dropScores` joined their syllables. In the last, "traveller" is set
+         "trav -- el ler" twice and "trav el ler" once (a syllable mark left out of the LilyPond, two out of the
+         third), so the joiner made "travel ler" and "trav el ler". In "Poor Rosy", "shall -- a -- be" is three
+         syllables of one sung phrase, which the joiner ran together; the hyphens are kept as the score sets them. */
+      [/\btrav ?el ler\b/g, "traveller", "XIV: the last bar's words, a syllable mark missing in its LilyPond"],
+      [/Heav'n shallabe my home/g, "Heav'n shall-a-be my home", "XIV: Poor Rosy's words, three syllables run together"],
+    ],
+  },
   "lewis-clark-journals": {
     title: "The Journals of Lewis and Clark",
     subtitle: "1804–1806",
@@ -26816,6 +27671,77 @@ const BOOKS = {
     dropTail: [/^Providence ?: Printed and Sold by John Carter ?\.$/],
     // the FINIS printed inside the text and the Addition's two tables — see painePrep
     prep: "paine",
+  },
+
+  "thoreau-civil-disobedience": {
+    /* THE TITLE READERS KNOW, AND THE ONE THOREAU PRINTED. The essay appeared in 1849 as "Resistance to Civil
+       Government"; "Civil Disobedience" is the title of the posthumous reprint of 1866 (A Yankee in Canada,
+       with Anti-Slavery and Reform Papers). The tile carries the familiar title, the subtitle and the part
+       the printed one, and the front matter says which is which. */
+    title: "Civil Disobedience",
+    subtitle: "Resistance to Civil Government",
+    author: "Henry David Thoreau",
+    /* NO `translator`: written in English. */
+    edition: "Æsthetic Papers, ed. Elizabeth P. Peabody, Boston and New York, 1849",
+    written: "1849",
+    year: 1849,
+    /* ---------- WHY THIS TEXT ----------
+       Wikisource's `Civil Disobedience` is a versions page listing four: the first printing in Æsthetic Papers
+       (1849), the Writings of 1906 (vol. IV, its Index only proofread, `Progress=C`), an abridged reprint of
+       1919, and one of 1946. The first is taken: Thoreau's own text in his lifetime, a featured page whose Index
+       (`Aesthetic Papers.djvu`) is VALIDATED (`Progress=V`), transcluded from djvu pp. 199–221 (section
+       `resistance`). The title page: "ÆSTHETIC PAPERS. EDITED BY ELIZABETH P. PEABODY. BOSTON: THE EDITOR,
+       13, WEST STREET. NEW YORK: G. P. PUTNAM, 155, BROADWAY. 1849." The volume's head "Art. X.—RESISTANCE TO
+       CIVIL GOVERNMENT." goes (`dropHeads`; the part's title says it). The printing sets the night in Concord
+       jail, and the three verse quotations, in smaller type, which Wikisource marks `wst-smaller-block`; the
+       generic div pass would make the jail narrative a QUOTATION, though it is Thoreau's own story, so the
+       block is unwrapped (`unwrapDivClass`) and the verse keeps its own `poem` div. Thoreau's one footnote, on
+       the extracts from Webster, is kept. No `fixes`: validated. */
+    rights:
+      "Public domain. Henry David Thoreau published this essay in 1849 and died in 1862, so it has never been " +
+      "in copyright anywhere. The text is the validated Wikisource transcription of its first printing, in " +
+      "Æsthetic Papers, edited by Elizabeth P. Peabody, 1849.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Aesthetic_Papers/Resistance_to_Civil_Government",
+    about: [
+      "<b>Civil Disobedience</b> is Henry David Thoreau's argument that a person's conscience comes before the " +
+        "law, and that when a government does a great wrong, the right course for an honest citizen is to refuse " +
+        "to take part in it — openly, and accepting the penalty. <i>Under a government which imprisons any " +
+        "unjustly, the true place for a just man is also a prison.</i> The wrongs he had in mind were slavery, " +
+        "still lawful across the southern United States, and the war with Mexico of 1846–1848, which he and many " +
+        "others in New England saw as a war to extend it.",
+      "It grew out of one night. Thoreau had paid no poll tax for several years, and in July 1846, while he was " +
+        "living in his cabin at Walden Pond, the town's tax collector arrested him in Concord, Massachusetts, and " +
+        "he spent a night in the jail before someone else paid the tax, against his wishes, and he was let go. " +
+        "He tells the story in the essay itself. In the winter of 1848 he gave the argument as a lecture at the " +
+        "Concord Lyceum, and in 1849 it was printed as <i>Resistance to Civil Government</i>, the tenth article " +
+        "of <i>Æsthetic Papers</i>, a volume edited by Elizabeth Palmer Peabody of which only one number ever " +
+        "appeared.",
+      "Thoreau was born in Concord in 1817 and lived there almost all his life, a surveyor, pencil-maker, " +
+        "lecturer and naturalist, and a friend of Ralph Waldo Emerson. He published <i>Walden</i>, the account " +
+        "of his two years at the pond, in 1854, and spoke in public for the abolitionist John Brown in 1859. He " +
+        "died in 1862. The title <i>Civil Disobedience</i> was given to the essay after his death, when it was " +
+        "reprinted in 1866, and it is the name it has been known by since.",
+      "The essay found its largest readers long after its author. Mohandas Gandhi read it in South Africa and " +
+        "wrote about it in his newspaper there, and Martin Luther King Jr. wrote that reading it as a student was " +
+        "his first introduction to the idea of nonviolent resistance.",
+      "The text here is the first printing of 1849, with its American spelling and its punctuation — " +
+        "<i>endeavor</i>, <i>neighbor</i>, the dash after a comma. That printing sets the account of the night " +
+        "in jail in smaller type, as it does the lines of verse Thoreau quotes; here the account is set as " +
+        "ordinary prose, because it is his own. The one footnote, on the speeches of Daniel Webster he quotes, " +
+        "is Thoreau's. The text comes from Wikisource, where it has been proofread twice against the scan.",
+    ],
+    page: () => "Aesthetic Papers/Resistance to Civil Government",
+    chapterWord: "Part",
+    titleOf: () => "Resistance to Civil Government",
+    chapters: [1],
+    dropHeads: [/^Art\. X\.\s*—\s*RESISTANCE TO CIVIL GOVERNMENT\.$/],
+    dropBlankParas: true,
+    unwrapDivClass: /^wst-size-block wst-smaller wst-smaller-block$/,
+    reFixes: [
+      /* The transcription's blank line after the night in jail, left as a <br> opening the next paragraph. */
+      [/<p><br>\n(?=[^<\s])/g, "<p>", "a <br> opening a paragraph: the transcription's blank line"],
+    ],
   },
 
   "xunzi": {
@@ -27499,6 +28425,84 @@ const BOOKS = {
     // the base page cut in two, the cover and advertisements dropped, the centred heads — see manifestoPrep
     prep: "manifesto",
   },
+  "turner-frontier": {
+    title: "The Significance of the Frontier in American History",
+    author: "Frederick Jackson Turner",
+    /* NO `translator`: written in English, so the run header names the printing. */
+    edition:
+      "The Frontier in American History, by Frederick Jackson Turner, chapter I, Henry Holt and Company, New York, " +
+      "1921 (copyright 1920)",
+    written: "1893",
+    year: 1893,
+    /* ---------- THE LICENCE, AND WHY THIS TEXT ----------
+       Turner read the paper to the American Historical Association in Chicago on 12 July 1893; it was printed in
+       the Proceedings of the State Historical Society of Wisconsin (14 December 1893) and in the Association's
+       Annual Report for 1893 (pp. 199–227). THE SOURCE IS PROJECT GUTENBERG EBOOK 22994, a proofread transcription
+       of Turner's own collection The Frontier in American History (Holt; title page 1921, copyright 1920), whose
+       chapter I is the essay. Turner's preface says the essays are issued "as they were originally printed, with
+       the exception of a few slight corrections of slips", and his first note says "The present text is that of
+       the Report of the American Historical Association for 1893" — so this is the 1893 text, in the author's
+       own reprint, with the printed page's 54 notes. Wikisource's "The Significance of the Frontier in American
+       History" redirects to "The Frontier in American History/Chapter I", which is Gutenberg 22994 again with no
+       scan behind it (its header says so), so it is no better witnessed. The AHA Report of 1893 is on the
+       Internet Archive as an uncorrected OCR only. Fetched from Gutenberg's pglaf mirror, the same file as
+       www.gutenberg.org's (compared byte for byte, Dec 2026). Published in 1920/1921, before 1929, so public
+       domain in the United States; Turner died in 1932. The file holds all thirteen essays; `prep: "turner"`
+       keeps only the first and reshapes it into the `pgchapters` form. One part. */
+    rights:
+      "Public domain in the United States: Turner read this paper in 1893, and the text here is his own reprint of " +
+      "it in The Frontier in American History, published in 1920, before 1929, so its copyright has expired. " +
+      "Turner died in 1932, so it is also public domain wherever the term is the author's life plus 90 years or " +
+      "less. The text is Project Gutenberg's transcription.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/22994",
+    urls: ["https://gutenberg.pglaf.org/2/2/9/9/22994/22994-h/22994-h.htm"],
+    layout: "pgchapters",
+    /* the collection's first essay, cut out and reshaped into James's form — see `turnerPrep` */
+    prep: "turner",
+    chapterHead: /<h3 class="won">([IVX]+)<\/h3>/,
+
+    about: [
+      "<b>The Significance of the Frontier in American History</b> is the paper in which Frederick Jackson " +
+        "Turner argued that the frontier, not Europe, had made America. He read it to the American Historical " +
+        "Association in Chicago on 12 July 1893, during the World's Columbian Exposition, and it became one " +
+        "of the most influential essays ever written on American history. Its starting point is a sentence in " +
+        "a bulletin of the census of 1890, which said that the unsettled area had been so broken into that " +
+        "<i>there can hardly be said to be a frontier line</i>. That, Turner wrote, <i>marks the closing of " +
+        "a great historic movement</i>.",
+      "His claim is that <i>the existence of an area of free land, its continuous recession, and the advance " +
+        "of American settlement westward, explain American development</i>. The frontier is <i>the outer edge " +
+        "of the wave—the meeting point between savagery and civilization</i>, and each time settlement moved " +
+        "west, society began again from the simple conditions of the wilderness. <i>The wilderness masters the " +
+        "colonist</i>: it strips him of Europe, and what he makes of it is something new. So the frontier was " +
+        "<i>the line of most rapid and effective Americanization</i>. <i>Stand at Cumberland Gap</i>, he " +
+        "writes, <i>and watch the procession of civilization, marching single file</i> — the buffalo, the " +
+        "Indian, the fur-trader and hunter, the cattle-raiser, the pioneer farmer.",
+      "From there the essay traces what the West did to the nation: it mixed the immigrants, who <i>in the " +
+        "crucible of the frontier</i> were <i>Americanized, liberated, and fused into a mixed race</i>; it " +
+        "drew the nation together through its laws on land, the tariff and internal improvements; and it bred individualism, " +
+        "which <i>from the beginning promoted democracy</i>. To it <i>the American intellect owes its striking " +
+        "characteristics</i>: <i>that coarseness and strength combined with acuteness and inquisitiveness</i>. " +
+        "<i>The true point of view in the history of this nation</i>, Turner says, <i>is not the Atlantic coast, " +
+        "it is the Great West</i>. The essay ends on the census's news: <i>the frontier has gone, and with its " +
+        "going has closed the first period of American history</i>.",
+      "Turner was born in Portage, Wisconsin, in 1861 and was teaching at the University of Wisconsin when he " +
+        "wrote it; he moved to Harvard in 1910 and died in 1932. His frontier thesis shaped the " +
+        "study of the American past for half a century. Later historians challenged it, above all for treating " +
+        "the West as <i>free land</i> and an empty wilderness and for leaving out the peoples who already lived " +
+        "there; it remains the starting point of that argument.",
+      "The text here is Turner's own reprint of the paper as the first chapter of <i>The Frontier in American " +
+        "History</i> (1920), where, his preface says, the essays are issued <i>as they were originally printed, " +
+        "with the exception of a few slight corrections of slips</i>; his first note gives it as the text of " +
+        "the Association's report for 1893. Its 54 notes are his. Its spelling is American (<i>colonization</i>, " +
+        "<i>travelers</i>). It is printed in one piece, so the book is one part.",
+    ],
+
+    chapterWord: "Part",
+    titleOf: () => "The Significance of the Frontier in American History",
+    chapters: [1],
+  },
+
   "lincoln-speeches-writings": {
     title: "Speeches and Writings",
     subtitle: "With the Lincoln–Douglas Debates of 1858",
@@ -27596,6 +28600,166 @@ const BOOKS = {
     /* a year, or the head of a speech or debate of 1858 as printed (LINCOLN_TABS) */
     titleOf: (n) => LINCOLN_TABS[n - 1].title || String(LINCOLN_TABS[n - 1].year),
     minChars: 1000,
+  },
+  "grant-personal-memoirs": {
+    title: "Personal Memoirs of U. S. Grant",
+    author: "Ulysses S. Grant",
+    /* NO `translator`: written in English. */
+    edition: "Personal Memoirs of U. S. Grant, Charles L. Webster & Company, New York, 1885–1886, in two volumes",
+    /* Grant began the book after the failure of Grant & Ward in May 1884 and finished it at Mount McGregor in July
+       1885, days before his death on 23 July; the Preface is dated 1 July 1885. `year` is the earliest year
+       `written` states. */
+    written: "1884–1885",
+    year: 1884,
+    /* ---------- THE LICENCE, AND WHY THIS SOURCE ----------
+       Grant died in 1885 and Webster published the two volumes in New York in 1885 and 1886 (Volume I's title page,
+       an image in the Gutenberg file: "NEW YORK: CHARLES L. WEBSTER & COMPANY. 1885."), so the book is out of
+       copyright everywhere. Wikisource's chapter pages are a plain text pasted from Gutenberg, not a scan-backed
+       transcription (read, Dec 2026), so the source is Project Gutenberg 4367 itself, David Widger's HTML of both
+       volumes. gutenberg.org answered 503 when it was added, so `urls` names the same file on PGLAF's mirror.
+       ---------- WHAT IS TAKEN ----------
+       The Preface, the seventy chapters, the Conclusion and the Appendix (Grant's report of 22 July 1865 to the
+       Secretary of War), which close Volume II. Left out: the contents, the list of maps and illustrations, the maps
+       and pictures themselves, and the "ORGANIZATION CHARTS—UNION AND CONFEDERATE" the transcriber appended under
+       the head "FOOTNOTE", which are marked "[COMPILED.]" and are not in Grant's volumes. See `grantPrep`. */
+    rights:
+      "Public domain. Ulysses S. Grant died in 1885, and Charles L. Webster & Company published the Personal Memoirs " +
+      "in New York in 1885 and 1886, so the book is out of copyright everywhere. The text is Project Gutenberg's " +
+      "transcription of both volumes.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/4367",
+    urls: ["https://gutenberg.pglaf.org/4/3/6/4367/4367-h/4367-h.htm"],
+    layout: "pgchapters",
+    /* the file's heads, figures and tables are reshaped into James's form first — see `grantPrep` */
+    prep: "grant",
+    chapterHead: /<h5 id="CHAPTER_([IVXL]+)">/,
+    front: [{ n: 1, vol: 1, anchor: 'id="PREFACE"' }],
+    back: [{ n: 72, vol: 1, anchor: 'id="CONCLUSION"' }, { n: 73, vol: 1, anchor: 'id="APPENDIX"' }],
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text. */
+    about: [
+      "<b>Personal Memoirs of U. S. Grant</b> is the story of the general who won the American Civil War, told by " +
+        "himself in the last year of his life. It opens plainly — <i>My family is American, and has been for " +
+        "generations, in all its branches, direct and collateral</i> — and follows him from his birth at Point " +
+        "Pleasant, Ohio, in 1822, through West Point, which he left in 1843, and the war with Mexico, where he served " +
+        "under Taylor and Scott and which he calls <i>one of the most unjust ever waged by a stronger against a weaker " +
+        "nation</i>. <i>The Southern rebellion</i>, he adds, <i>was largely the outgrowth of the Mexican war</i>. Then " +
+        "come garrison life on the Pacific coast, his resignation from the army in 1854 and hard years in civil life, " +
+        "ending as a clerk in his father's leather store at Galena, Illinois (chapters I–XVI).",
+      "The rest is the Civil War, from the colonelcy of a volunteer regiment in 1861 to the grand review of the " +
+        "armies in Washington in May 1865: Belmont; Fort Donelson, where he offered the Confederate commander " +
+        "<i>No terms except an unconditional and immediate surrender</i>; Shiloh; the long campaign that ended in " +
+        "the surrender of Vicksburg; the relief of Chattanooga; then, as lieutenant-general commanding all the armies " +
+        "of the United States, the campaign of 1864 in Virginia — the Wilderness, Spottsylvania, Cold Harbor and the " +
+        "siege of Petersburg — and the pursuit that ended at Appomattox. Of Lee's surrender he writes that his own " +
+        "feelings <i>were sad and depressed. I felt like anything rather than rejoicing at the downfall of a foe who " +
+        "had fought so long and valiantly</i>. The Conclusion begins: <i>The cause of the great War of the Rebellion " +
+        "against the United States will have to be attributed to slavery.</i> The book stops with the war; it does " +
+        "not reach his two terms as President (1869–1877).",
+      "Grant wrote it for money, as his Preface says: after the failure of the firm of Grant & Ward in 1884 left him " +
+        "ruined, the editor of the Century Magazine asked him for some articles, and <i>I consented for the money it " +
+        "gave me; for at that moment I was living upon borrowed money</i>. That autumn he learned that he had cancer " +
+        "of the throat. He went on writing, at his house in New York and from June 1885 at Mount McGregor, near " +
+        "Saratoga, where he finished the book in July and died on 23 July 1885. His friend Mark Twain's firm, Charles " +
+        "L. Webster & Company, sold it by subscription in two volumes, and it earned his widow, Julia Grant, a fortune. " +
+        "A note in chapter XLIV says that from that point the first volume was written <i>after his great illness in " +
+        "April</i>, and that he arranged it between the 10th and 18th of July, 1885.",
+      "The text is Project Gutenberg's transcription of Webster's two volumes (1885–1886), in their American spelling. " +
+        "It is given in its own order: the Preface, the seventy chapters, the Conclusion and the Appendix — Grant's " +
+        "official report of 22 July 1865 on the operations of the armies in 1864–65 — so a tab's number runs one " +
+        "ahead of the chapter's, whose Roman numeral opens each title; the two volumes are the two parts. The " +
+        "bracketed notes inside some chapters are the book's own, and so are the two tables of losses. Not " +
+        "included: the title pages, the contents, the list of maps and illustrations, the maps, portraits and " +
+        "pictures themselves, so where the text refers to a map there is none to see, and the organisation charts " +
+        "the transcriber appended, which are not in Grant's volumes. Where the transcription runs a long line of " +
+        "asterisks to mark an omission in a quoted order or letter, it is set here as five.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 73 }, (_, i) => i + 1),
+    /* Grant's chapter heads, transcribed from the file's own heads (they agree with its contents), set in title case
+       here because the house form's would give "M'clernand" and "Mcpherson"; a head's closing stop is dropped, and
+       chapter LXVI's head ends in a stray "&gt;" in the file, left off. The numerals are Grant's. */
+    titleOf: (n) => [null, "Preface",
+      "I. Ancestry—Birth—Boyhood",
+      "II. West Point—Graduation",
+      "III. Army Life—Causes of the Mexican War—Camp Salubrity",
+      "IV. Corpus Christi—Mexican Smuggling—Spanish Rule in Mexico—Supplying Transportation",
+      "V. Trip to Austin—Promotion to Full Second Lieutenant—Army of Occupation",
+      "VI. Advance of the Army—Crossing the Colorado—The Rio Grande",
+      "VII. The Mexican War—The Battle of Palo Alto—The Battle of Resaca de la Palma—Army of Invasion—General Taylor—Movement on Camargo",
+      "VIII. Advance on Monterey—The Black Fort—The Battle of Monterey—Surrender of the City",
+      "IX. Political Intrigue—Buena Vista—Movement Against Vera Cruz—Siege and Capture of Vera Cruz",
+      "X. March to Jalapa—Battle of Cerro Gordo—Perote—Puebla—Scott and Taylor",
+      "XI. Advance on the City of Mexico—Battle of Contreras—Assault at Churubusco—Negotiations for Peace—Battle of Molino del Rey—Storming of Chapultepec—San Cosme—Evacuation of the City—Halls of the Montezumas",
+      "XII. Promotion to First Lieutenant—Capture of the City of Mexico—The Army—Mexican Soldiers—Peace Negotiations",
+      "XIII. Treaty of Peace—Mexican Bull Fights—Regimental Quartermaster—Trip to Popocatapetl—Trip to the Caves of Mexico",
+      "XIV. Return of the Army—Marriage—Ordered to the Pacific Coast—Crossing the Isthmus—Arrival at San Francisco",
+      "XV. San Francisco—Early California Experiences—Life on the Pacific Coast—Promoted Captain—Flush Times in California",
+      "XVI. Resignation—Private Life—Life at Galena—The Coming Crisis",
+      "XVII. Outbreak of the Rebellion—Presiding at a Union Meeting—Mustering Officer of State Troops—Lyon at Camp Jackson—Services Tendered to the Government",
+      "XVIII. Appointed Colonel of the 21st Illinois—Personnel of the Regiment—General Logan—March to Missouri—Movement Against Harris at Florida, Mo.—General Pope in Command—Stationed at Mexico, Mo.",
+      "XIX. Commissioned Brigadier-General—Command at Ironton, Mo.—Jefferson City—Cape Girardeau—General Prentiss—Seizure of Paducah—Headquarters at Cairo",
+      "XX. General Fremont in Command—Movement Against Belmont—Battle of Belmont—A Narrow Escape—After the Battle",
+      "XXI. General Halleck in Command—Commanding the District of Cairo—Movement on Fort Henry—Capture of Fort Henry",
+      "XXII. Investment of Fort Donelson—The Naval Operations—Attack of the Enemy—Assaulting the Works—Surrender of the Fort",
+      "XXIII. Promoted Major-General of Volunteers—Unoccupied Territory—Advance upon Nashville—Situation of the Troops—Confederate Retreat—Relieved of the Command—Restored to the Command—General Smith",
+      "XXIV. The Army at Pittsburg Landing—Injured by a Fall—The Confederate Attack at Shiloh—The First Day's Fight at Shiloh—General Sherman—Condition of the Army—Close of the First Day's Fight—The Second Day's Fight—Retreat and Defeat of the Confederates",
+      "XXV. Struck by a Bullet—Precipitate Retreat of the Confederates—Intrenchments at Shiloh—General Buell—General Johnston—Remarks on Shiloh",
+      "XXVI. Halleck Assumes Command in the Field—The Advance upon Corinth—Occupation of Corinth—The Army Separated",
+      "XXVII. Headquarters Moved to Memphis—On the Road to Memphis—Escaping Jackson—Complaints and Requests—Halleck Appointed Commander-in-Chief—Return to Corinth—Movements of Bragg—Surrender of Clarksville—The Advance upon Chattanooga—Sheridan Colonel of a Michigan Regiment",
+      "XXVIII. Advance of Van Dorn and Price—Price Enters Iuka—Battle of Iuka",
+      "XXIX. Van Dorn's Movements—Battle of Corinth—Command of the Department of the Tennessee",
+      "XXX. The Campaign Against Vicksburg—Employing the Freedmen—Occupation of Holly Springs—Sherman Ordered to Memphis—Sherman's Movements Down the Mississippi—Van Dorn Captures Holly Springs—Collecting Forage and Food",
+      "XXXI. Headquarters Moved to Holly Springs—General M'Clernand in Command—Assuming Command at Young's Point—Operations Above Vicksburg—Fortifications About Vicksburg—The Canal—Lake Providence—Operations at Yazoo Pass",
+      "XXXII. The Bayous West of the Mississippi—Criticisms of the Northern Press—Running the Batteries—Loss of the Indianola—Disposition of the Troops",
+      "XXXIII. Attack on Grand Gulf—Operations Below Vicksburg",
+      "XXXIV. Capture of Port Gibson—Grierson's Raid—Occupation of Grand Gulf—Movement Up the Big Black—Battle of Raymond",
+      "XXXV. Movement Against Jackson—Fall of Jackson—Intercepting the Enemy—Battle of Champion's Hill",
+      "XXXVI. Battle of Black River Bridge—Crossing the Big Black—Investment of Vicksburg—Assaulting the Works",
+      "XXXVII. Siege of Vicksburg",
+      "XXXVIII. Johnston's Movements—Fortifications at Haines' Bluff—Explosion of the Mine—Explosion of the Second Mine—Preparing for the Assault—The Flag of Truce—Meeting with Pemberton—Negotiations for Surrender—Accepting the Terms—Surrender of Vicksburg",
+      "XXXIX. Retrospect of the Campaign—Sherman's Movements—Proposed Movement upon Mobile—A Painful Accident—Ordered to Report at Cairo",
+      "XL. First Meeting with Secretary Stanton—General Rosecrans—Commanding Military Division of Mississippi—Andrew Johnson's Address—Arrival at Chattanooga",
+      "XLI. Assuming the Command at Chattanooga—Opening a Line of Supplies—Battle of Wauhatchie—On the Picket Line",
+      "XLII. Condition of the Army—Rebuilding the Railroad—General Burnside's Situation—Orders for Battle—Plans for the Attack—Hooker's Position—Sherman's Movements",
+      "XLIII. Preparations for Battle—Thomas Carries the First Line of the Enemy—Sherman Carries Missionary Ridge—Battle of Lookout Mountain—General Hooker's Fight",
+      "XLIV. Battle of Chattanooga—A Gallant Charge—Complete Rout of the Enemy—Pursuit of the Confederates—General Bragg—Remarks on Chattanooga",
+      "XLV. The Relief of Knoxville—Headquarters Moved to Nashville—Visiting Knoxville—Cipher Dispatches—Withholding Orders",
+      "XLVI. Operations in Mississippi—Longstreet in East Tennessee—Commissioned Lieutenant-General—Commanding the Armies of the United States—First Interview with President Lincoln",
+      "XLVII. The Military Situation—Plans for the Campaign—Sheridan Assigned to Command of the Cavalry—Flank Movements—Forrest at Fort Pillow—General Banks's Expedition—Colonel Mosby—An Incident of the Wilderness Campaign",
+      "XLVIII. Commencement of the Grand Campaign—General Butler's Position—Sheridan's First Raid",
+      "XLIX. Sherman's Campaign in Georgia—Siege of Atlanta—Death of General McPherson—Attempt to Capture Andersonville—Capture of Atlanta",
+      "L. Grand Movement of the Army of the Potomac—Crossing the Rapidan—Entering the Wilderness—Battle of the Wilderness",
+      "LI. After the Battle—Telegraph and Signal Service—Movement by the Left Flank",
+      "LII. Battle of Spottsylvania—Hancock's Position—Assault of Warren's and Wright's Corps—Upton Promoted on the Field—Good News from Butler and Sheridan",
+      "LIII. Hancock's Assault—Losses of the Confederates—Promotions Recommended—Discomfiture of the Enemy—Ewell's Attack—Reducing the Artillery",
+      "LIV. Movement by the Left Flank—Battle of North Anna—An Incident of the March—Moving on Richmond—South of the Pamunkey—Position of the National Army",
+      "LV. Advance on Cold Harbor—An Anecdote of the War—Battle of Cold Harbor—Correspondence with Lee—Retrospective",
+      "LVI. Left Flank Movement Across the Chickahominy and James—General Lee—Visit to Butler—The Movement on Petersburg—The Investment of Petersburg",
+      "LVII. Raid on the Virginia Central Railroad—Raid on the Weldon Railroad—Early's Movement upon Washington—Mining the Works Before Petersburg—Explosion of the Mine Before Petersburg—Campaign in the Shenandoah Valley—Capture of the Weldon Railroad",
+      "LVIII. Sheridan's Advance—Visit to Sheridan—Sheridan's Victory in the Shenandoah—Sheridan's Ride to Winchester—Close of the Campaign for the Winter",
+      "LIX. The Campaign in Georgia—Sherman's March to the Sea—War Anecdotes—The March on Savannah—Investment of Savannah—Capture of Savannah",
+      "LX. The Battle of Franklin—The Battle of Nashville",
+      "LXI. Expedition Against Fort Fisher—Attack on the Fort—Failure of the Expedition—Second Expedition Against the Fort—Capture of Fort Fisher",
+      "LXII. Sherman's March North—Sheridan Ordered to Lynchburg—Canby Ordered to Move Against Mobile—Movements of Schofield and Thomas—Capture of Columbia, South Carolina—Sherman in the Carolinas",
+      "LXIII. Arrival of the Peace Commissioners—Lincoln and the Peace Commissioners—An Anecdote of Lincoln—The Winter Before Petersburg—Sheridan Destroys the Railroad—Gordon Carries the Picket Line—Parke Recaptures the Line—The Line of Battle of White Oak Road",
+      "LXIV. Interview with Sheridan—Grand Movement of the Army of the Potomac—Sheridan's Advance on Five Forks—Battle of Five Forks—Parke and Wright Storm the Enemy's Line—Battles Before Petersburg",
+      "LXV. The Capture of Petersburg—Meeting President Lincoln in Petersburg—The Capture of Richmond—Pursuing the Enemy—Visit to Sheridan and Meade",
+      "LXVI. Battle of Sailor's Creek—Engagement at Farmville—Correspondence with General Lee—Sheridan Intercepts the Enemy",
+      "LXVII. Negotiations at Appomattox—Interview with Lee at McLean's House—The Terms of Surrender—Lee's Surrender—Interview with Lee After the Surrender",
+      "LXVIII. Morale of the Two Armies—Relative Conditions of the North and South—President Lincoln Visits Richmond—Arrival at Washington—President Lincoln's Assassination—President Johnson's Policy",
+      "LXIX. Sherman and Johnston—Johnston's Surrender to Sherman—Capture of Mobile—Wilson's Expedition—Capture of Jefferson Davis—General Thomas's Qualities—Estimate of General Canby",
+      "LXX. The End of the War—The March to Washington—One of Lincoln's Anecdotes—Grand Review at Washington—Characteristics of Lincoln and Stanton—Estimate of the Different Corps Commanders",
+      "Conclusion",
+      "Appendix: Report of Lieutenant-General U. S. Grant, of the United States Armies, 1864–65",
+    ][n],
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 40 },
+      { n: 2, label: "Volume II", from: 41, to: 73 },
+    ],
+    /* the Preface is the shortest division, 2,867 characters */
+    minChars: 2500,
   },
   "bradford-plymouth-plantation": {
     title: "Of Plymouth Plantation",
@@ -29372,6 +30536,82 @@ const BOOKS = {
     ][n],
     minChars: 800,   // chapter X, on the forms of a commonwealth, is two sections
   },
+  "malthus-population": {
+    title: "An Essay on the Principle of Population",
+    subtitle: "As It Affects the Future Improvement of Society, with Remarks on the Speculations of Mr. Godwin, M. Condorcet, and Other Writers",
+    author: "Thomas Robert Malthus",
+    /* NO `translator`: written in English. */
+    edition: "The first edition, printed for J. Johnson, London, 1798",
+    written: "1798",
+    year: 1798,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Malthus published the Essay anonymously in London in 1798 and died in 1834, so there is no copyright in it
+       anywhere. THE SOURCE IS PROJECT GUTENBERG EBOOK 4239, the text of the FIRST edition (its title page,
+       "London, printed for J. Johnson, in St. Paul's Church-yard, 1798", and the Preface dated 7 June 1798 are
+       reproduced at the head of the file; the nineteen chapters, the last two on Providence and the problem of
+       evil, are the 1798 Essay's, which the enlarged edition of 1803 recast). The transcriber (Charles Aldarondo)
+       does not name the printing typed from, and the file numbers the chapters in Arabic figures. Wikisource was
+       not checked: its API refused the session (rate limit, 3 Dec 2026). Fetched from Gutenberg's pglaf mirror
+       (www.gutenberg.org was down for maintenance), which serves the same file at the same path. */
+    rights:
+      "Public domain worldwide. Thomas Robert Malthus published An Essay on the Principle of Population in London " +
+      "in 1798 and died in 1834, so it has never been in copyright anywhere since. The text is Project Gutenberg's " +
+      "transcription of the first edition of 1798.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/4239",
+    urls: ["https://gutenberg.pglaf.org/4/2/3/4239/4239-h/4239-h.htm"],
+    layout: "pgchapters",
+    /* the file's divisions, chapter summaries, verse and four tables are reshaped into James's form — see `malthusPrep` */
+    prep: "malthus",
+    chapterHead: /<h3 class="won">([IVX]+)<\/h3>/,
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the dates are the record's. */
+    about: [
+      "<b>An Essay on the Principle of Population</b> argues that the hopes of its age for a perfect society run " +
+        "into one hard limit: people multiply faster than food. Thomas Robert Malthus starts from two postulates — " +
+        "<i>That food is necessary to the existence of man</i>, and <i>That the passion between the sexes is " +
+        "necessary and will remain nearly in its present state</i> — and draws the conclusion that <i>the power of " +
+        "population is indefinitely greater than the power in the earth to produce subsistence for man</i>. " +
+        "<i>Population, when unchecked, increases in a geometrical ratio. Subsistence increases only in an " +
+        "arithmetical ratio.</i> The gap is closed, he argues, by <i>a strong and constantly operating check on " +
+        "population from the difficulty of subsistence</i>.",
+      "The first chapters follow those checks through the hunters of America, the shepherd peoples who overran " +
+        "Rome, and the nations of modern Europe. Malthus divides them in two: a <i>preventive check</i>, when the " +
+        "fear of being unable to feed a family delays marriage, and a <i>positive check</i>, when the poor cannot " +
+        "feed the children they have — and concludes that <i>All these checks may be fairly resolved into misery " +
+        "and vice.</i> He uses the point against England's poor laws, which, he argues, raise the number of people " +
+        "without raising the food, and he reads the growth of the American colonies and the tables of births and " +
+        "burials of Prussian provinces as evidence. The middle chapters answer the two writers named in the title: " +
+        "Condorcet's <i>Sketch</i> of the progress of the human mind and William Godwin's <i>Political Justice</i> " +
+        "and <i>Enquirer</i>, with their visions of a society of equals, the indefinite prolongation of life and the " +
+        "fading of the passion between the sexes. Chapters 16 and 17 dispute Adam Smith and the French economists on " +
+        "what wealth is and what makes the labouring poor better off, and the last two turn to theology: why a good Creator should have made a world under this law. " +
+        "Malthus answers that the world is <i>a mighty process for the creation and formation of mind</i>, in which " +
+        "want and difficulty rouse men to exertion.",
+      "Malthus was born in Surrey in 1766, studied at Jesus College, Cambridge, and became a clergyman of the Church " +
+        "of England. The Essay, his Preface says, <i>owes its origin to a conversation with a friend</i> on " +
+        "Godwin's essay on avarice and profusion; it appeared without his name in 1798. He spent the next years " +
+        "gathering evidence, and the second edition of 1803 was a much larger and largely new book, which added " +
+        "moral restraint to the checks and dropped the closing theology; he revised it through several more " +
+        "editions. From 1805 he taught history and political economy at the East India Company's college, later at " +
+        "Haileybury, and he died in 1834.",
+      "Few short books have been argued over so long. Its critics, Godwin among them, answered it for decades, and " +
+        "its name became an adjective. Charles Darwin, reading it in 1838, found in its struggle for existence the " +
+        "key to natural selection, and Alfred Russel Wallace came to the same idea through it. In the century " +
+        "after it Europe's food grew faster than its people, against the Essay's expectation, but the question it put — " +
+        "what happens when a population outgrows its resources — is still asked in its terms.",
+      "The text here is the first edition of 1798, the Essay as Malthus first published it, which later editions " +
+        "replaced. It is given in its own order: the Preface, then the nineteen chapters, so a tab's number runs " +
+        "one ahead of the chapter's; the chapters are numbered in figures, as the transcription numbers them. Each " +
+        "chapter opens with the edition's summary of its matters, set as a head line. The four tables of births, " +
+        "burials and marriages in chapter 7, which Malthus copies from Süssmilch through Richard Price, are kept, " +
+        "each followed by Price's remark on it. Not included: the title page.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 20 }, (_, i) => i + 1),
+    titleOf: (n) => (n === 1 ? "Preface" : "Chapter " + (n - 1)),
+  },
   "megasthenes-indica": {
     title: "Indica",
     subtitle: "Ancient India as Described by Megasthenês and Arrian",
@@ -29476,6 +30716,470 @@ const BOOKS = {
       { n: 6, label: "Doubtful Fragments", from: megAt("Frag. LII."), to: MEG_ARRIAN - 1 },
       { n: 7, label: "The Indika of Arrian", from: MEG_ARRIAN, to: MEG_PAGES.length },
     ],
+  },
+  "marx-capital": {
+    title: "Capital",
+    // the title page's own words (djvu p. 7)
+    subtitle: "A Critique of Political Economy. Volume I: The Process of Capitalist Production",
+    author: "Karl Marx",
+    /* The title page: "TRANSLATED FROM THE THIRD GERMAN EDITION BY SAMUEL MOORE AND EDWARD AVELING … EDITED BY
+       FREDERICK ENGELS … REVISED AND AMPLIFIED ACCORDING TO THE FOURTH GERMAN EDITION BY ERNEST UNTERMANN". Engels's
+       preface to the English translation says which parts each translated (Aveling: chapters X, XI, XIX–XXII, from
+       XXIV §4 to the end, and the two author's prefaces; Moore the rest). */
+    translator: "Samuel Moore and Edward Aveling",
+    edition: "Capital: A Critique of Political Economy, Volume I, The Process of Capitalist Production, translated from the third German edition by Samuel Moore and Edward Aveling, edited by Frederick Engels, revised and amplified according to the fourth German edition by Ernest Untermann, Charles H. Kerr & Company, Chicago, 1906, in the Modern Library reprint, Random House, New York",
+    written: "1867",
+    year: 1867,
+    /* ---------- THE LICENCE ----------
+       Marx published the volume in Hamburg in 1867 and died in 1883; Moore and Aveling's translation, edited by
+       Engels, was published in London in 1887; Untermann's revision is Kerr's of 1906 (Chicago). The scan is the
+       Modern Library reprint (Random House, New York), whose title page is undated and whose verso carries only
+       "COPYRIGHT, 1906, BY CHARLES H. KERR & COMPANY" — a reprint, adding nothing (the imprint names Robert K.
+       Haas, so it is of 1936 or later). Published 1906, so public domain in the United States. Engels d. 1895,
+       Aveling 1898, Moore 1911; UNTERMANN d. 1956, so in a life-plus-70 country his revisions are free only from
+       1 January 2027 — said in the `rights` line, not smoothed over. The Index (`Das Kapital (Moore, 1906).pdf`)
+       is marked proofread (`Progress=V`), not yet validated.
+       ---------- WHAT IS TAKEN ----------
+       The five prefaces (Untermann's note to the first American edition, Marx's to the first and second German
+       editions, Engels's to the English translation and to the fourth German edition) and the thirty-three
+       chapters. The title page, contents, the list of works and authors quoted and the index are not taken. The
+       notes come with the text. See `capitalPrep` for the tables and the heads. */
+    rights:
+      "Public domain in the United States. Karl Marx published the first volume of Capital in German in Hamburg in " +
+      "1867 and died in 1883. Samuel Moore and Edward Aveling's translation, edited by Frederick Engels, was " +
+      "published in London in 1887, and Ernest Untermann's revision of it in Chicago in 1906; the Modern Library " +
+      "printing transcribed here carries the copyright notice of 1906. Engels died in 1895, Aveling in 1898 and Moore " +
+      "in 1911. Untermann died in 1956, so where copyright runs for the author's life plus 70 years his revisions are " +
+      "free from 1 January 2027. The text is Wikisource's proofread transcription of the Modern Library printing.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Das_Kapital_(Moore,_1906)",
+    /* THE FRONT MATTER — chapter 0. Every quotation in it was found in this text (the opening sentence, the law of
+       motion, the vampire, the blood and dirt, the knell; Engels's account of the two translators); the dates are
+       the record's or the prefaces' own (Untermann's note gives Marx's death, and Volumes II and III). */
+    about: [
+      "<b>Capital</b> is Karl Marx's account of how the capitalist economy works: where profit comes from, why it " +
+        "drives the owners of capital to accumulate without end, and what that does to the people who work for " +
+        "them. This first volume, <i>The Process of Capitalist Production</i>, is the only one Marx finished. Its " +
+        "aim, he says in the preface, is <i>to lay bare the economic law of motion of modern society</i>.",
+      "It begins with the commodity, the unit of a society in which wealth <i>presents itself as \"an immense " +
+        "accumulation of commodities\"</i>. A commodity's value, Marx argues, is the labour socially necessary to " +
+        "make it. The worker sells not labour but labour-power, the capacity to work, and is paid its value — what " +
+        "it costs to keep him alive and working; but in a working day he produces more value than that. The " +
+        "difference is <b>surplus-value</b>, the source of profit, rent and interest. The middle of the book follows " +
+        "the struggle over the length of the working day and the change from handicraft to manufacture and machine " +
+        "industry, through the reports of the English factory inspectors: <i>Capital is dead labour, that " +
+        "vampire-like, only lives by sucking living labour.</i> Part VII shows accumulation creating a reserve army " +
+        "of the unemployed, and Part VIII tells how capital began — in the enclosure of common land, colonial " +
+        "plunder and the slave trade: <i>capital comes dripping from head to foot, from every pore, with blood and " +
+        "dirt.</i> Near the end Marx foresees its fall: <i>The knell of capitalist private property sounds. The " +
+        "expropriators are expropriated.</i>",
+      "Marx (1818–1883) was born in Trier and, after the revolutions of 1848, lived in exile in London, where he " +
+        "worked on the book for many years, much of it in the reading room of the British Museum. The first volume " +
+        "was published in German in Hamburg in 1867, and Marx revised it for a second edition, whose preface here " +
+        "is dated January 1873. He died in 1883, and his friend " +
+        "Friedrich Engels (1820–1895) edited the two further volumes from his manuscripts, published in 1885 and " +
+        "1894, as Ernest Untermann's note at the front of this edition recounts. Capital became the founding text " +
+        "of Marxism and has been argued over by economists, historians and political movements ever since.",
+      "The translation was made for Marx's literary executors after his death. Engels's preface tells how: " +
+        "<b>Samuel Moore</b>, a lawyer and a friend of both men, began it, and when his work kept him from finishing, " +
+        "<b>Edward Aveling</b> translated a portion, while Eleanor Marx, Marx's youngest daughter and Aveling's " +
+        "partner, restored the English of the many passages Marx had quoted from English books and parliamentary " +
+        "reports. It was published in London in 1887. Ernest Untermann revised it for the American edition of 1906 " +
+        "against the fourth German edition, which Engels had prepared in 1890.",
+      "The text here is that edition, as reprinted by the Modern Library. It is given in its own order: the five " +
+        "prefaces, then the thirty-three chapters in their eight parts; the English edition numbers its chapters " +
+        "differently from the German, which has twenty-five. The section heads inside a chapter are the edition's, " +
+        "and so are its tables of wages, prices and populations. Marx's and Engels's footnotes are kept under each " +
+        "chapter. Not included: the title page, the contents, the list of works and authors quoted, and the index.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 38 }, (_, i) => i + 1),
+    page: (n) => "Das Kapital (Moore, 1906)/" + (n <= 5 ? [null,
+      "Editor's Note to the First American Edition",
+      "Author's Preface to the First Edition",
+      "Author's Preface to the Second Edition",
+      "Editor's Preface to the First English Translation",
+      "Editor's Preface to the Fourth German Edition"][n] : "Chapter " + (n - 5)),
+    titleOf: (n) => [null,
+      "Editor's Note to the First American Edition",
+      "Author's Preface to the First Edition",
+      "Author's Preface to the Second Edition",
+      "Editor's Preface to the First English Translation",
+      "Editor's Preface to the Fourth German Edition",
+      "I. Commodities",
+      "II. Exchange",
+      "III. Money, or the Circulation of Commodities",
+      "IV. The General Formula for Capital",
+      "V. Contradictions in the General Formula of Capital",
+      "VI. The Buying and Selling of Labour-Power",
+      "VII. The Labour-Process and the Process of Producing Surplus-Value",
+      "VIII. Constant Capital and Variable Capital",
+      "IX. The Rate of Surplus-Value",
+      "X. The Working-Day",
+      "XI. Rate and Mass of Surplus-Value",
+      "XII. The Concept of Relative Surplus-Value",
+      "XIII. Co-operation",
+      "XIV. Division of Labour and Manufacture",
+      "XV. Machinery and Modern Industry",
+      "XVI. Absolute and Relative Surplus-Value",
+      "XVII. Changes of Magnitude in the Price of Labour-Power and in Surplus-Value",
+      "XVIII. Various Formulæ for the Rate of Surplus-Value",
+      "XIX. The Transformation of the Value (and Respectively the Price) of Labour-Power into Wages",
+      "XX. Time-Wages",
+      "XXI. Piece-Wages",
+      "XXII. National Differences of Wages",
+      "XXIII. Simple Reproduction",
+      "XXIV. Conversion of Surplus-Value into Capital",
+      "XXV. The General Law of Capitalist Accumulation",
+      "XXVI. The Secret of Primitive Accumulation",
+      "XXVII. Expropriation of the Agricultural Population from the Land",
+      "XXVIII. Bloody Legislation against the Expropriated, from the End of the 15th Century. Forcing Down of Wages by Acts of Parliament",
+      "XXIX. Genesis of the Capitalist Farmer",
+      "XXX. Reaction of the Agricultural Revolution on Industry. Creation of the Home-Market for Industrial Capital",
+      "XXXI. Genesis of the Industrial Capitalist",
+      "XXXII. Historical Tendency of Capitalist Accumulation",
+      "XXXIII. The Modern Theory of Colonisation",
+    ][n],
+    parts: [
+      { n: 1, label: "Prefaces", from: 1, to: 5 },
+      { n: 2, label: "Part I", from: 6, to: 8 },
+      { n: 3, label: "Part II", from: 9, to: 11 },
+      { n: 4, label: "Part III", from: 12, to: 16 },
+      { n: 5, label: "Part IV", from: 17, to: 20 },
+      { n: 6, label: "Part V", from: 21, to: 23 },
+      { n: 7, label: "Part VI", from: 24, to: 27 },
+      { n: 8, label: "Part VII", from: 28, to: 30 },
+      { n: 9, label: "Part VIII", from: 31, to: 38 },
+    ],
+    prep: "capital",
+    minChars: 3000,
+  },
+  "nietzsche-beyond-good-and-evil": {
+    title: "Beyond Good and Evil",
+    // the subtitle the first edition (Leipzig, 1886) prints, as this translation renders it
+    subtitle: "Prelude to a Philosophy of the Future",
+    author: "Friedrich Nietzsche",
+    translator: "Helen Zimmern",
+    edition: "The Macmillan Company, New York, 1907",
+    /* Written in 1885–86 (the Preface is dated June 1885) and published in Leipzig in 1886. `year` is the earliest
+       year `written` states. */
+    written: "1885–86",
+    year: 1885,
+    // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the translation of 1907
+    glossUntil: 1907,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Nietzsche died in 1900; Helen Zimmern, the translator, died in 1934, so the English is public domain under the
+       pre-1930 rule in the United States and under life plus seventy (2004) elsewhere — Wikisource's own
+       translation-licence tag on the work says both layers are public domain. THE SOURCE IS WIKISOURCE's
+       transcription of the Macmillan printing of 1907 (Index: "Beyond good and evil, prelude to a philosophy of the
+       future (IA beyondgoodevilpr00nie).pdf"), proofread page by page: every page fetched carries
+       `data-page-quality="3"`. Project Gutenberg's ebook 4363 is the same translation as reprinted in the Complete
+       Works (1909–13), but its transcriber set every italic in CAPITALS and altered the spelling (-ize for -ise,
+       "skeptic"), so the scan-backed text is the better witness; Gutenberg is used only to check it (`reFixes`).
+
+       ---------- WHAT IS TAKEN ----------
+       The Preface, the nine chapters and the closing poem, "From Lofty Mountains", which the printing heads
+       "EPODE." (the wiki page is named "Aftersong"). Not taken: the translator's Introduction (the part of the volume
+       that comments on the text), the title page, the contents and the publisher's advertisements. No German
+       original is given. */
+    rights:
+      "Public domain worldwide. Friedrich Nietzsche published Jenseits von Gut und Böse in Leipzig in 1886 and " +
+      "died in 1900. Helen Zimmern's translation was published in 1907; she died in 1934. The text is the " +
+      "proofread Wikisource transcription of the Macmillan printing of 1907.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Beyond_Good_and_Evil",
+
+    /* THE FRONT MATTER — chapter 0. Every quotation in it was found in this text; the dates are the record's. Where
+       the reading of the book is disputed it says so rather than picking a side. */
+    about: [
+      "<b>Beyond Good and Evil</b> is Friedrich Nietzsche's attack on the philosophers who came before him, and on " +
+        "the morality he believed they had all taken for granted. It opens with a joke and a challenge: " +
+        "<i>Supposing that Truth is a woman—what then?</i> The dogmatists, he suggests, have courted her clumsily " +
+        "and never won her. Its first chapter asks why we want truth at all — <i>why not rather untruth?</i> — and " +
+        "argues that every great philosophy has been <i>the confession of its originator, and a species of " +
+        "involuntary and unconscious auto-biography</i>.",
+      "The book is written in short numbered sections, 296 of them, gathered in nine chapters: on the prejudices " +
+        "of philosophers, the free spirit, religion, a chapter of aphorisms, the natural history of morals, " +
+        "scholars, our virtues, the peoples of Europe, and the question <i>What is noble?</i> Its best-known ideas " +
+        "are here: that the world seen from within would be <i>Will to Power</i>, <i>and nothing else</i>; that " +
+        "there is <i>master-morality and slave-morality</i>; and that the real philosopher is not one of the " +
+        "<i>philosophical workers</i> who fix and formalise the values already held, but one whose task " +
+        "<i>requires him to create values</i>. Its fourth chapter holds lines often quoted on " +
+        "their own, among them <i>He who fights with monsters should be careful lest he thereby become a " +
+        "monster</i>. It ends with a poem.",
+      "Nietzsche was born in 1844 at Röcken in Saxony, the son of a Lutheran pastor. At twenty-four he became " +
+        "professor of classical philology at Basel, and he left the post in 1879 because of illness. He spent the " +
+        "following decade moving between Switzerland, Italy and the south of France, writing a book or more a " +
+        "year; <i>Thus Spoke Zarathustra</i> came just before this one. <i>Beyond Good and Evil</i> was published " +
+        "in 1886 at his own expense and sold few copies; <i>On the Genealogy of Morality</i> followed it in 1887. " +
+        "He collapsed in Turin in January 1889 and never recovered; he died in Weimar in 1900.",
+      "His words about the strong and the weak, about Jews, Germans and women, have been read in very different " +
+        "ways — as a critique of the nationalism and anti-Semitism of his time, which he calls a <i>folly</i>, " +
+        "and as the source of ideas taken up after his death by people he could not have answered. " +
+        "How far either reading holds is still argued over.",
+      "Helen Zimmern's translation was published in 1907 and reprinted in the English collected edition of " +
+        "Nietzsche's works. It is given in the book's own order: the Preface, the nine chapters, and the closing " +
+        "poem, so a tab's number runs one ahead of the chapter's. Nietzsche's numbers are kept at the head of each " +
+        "section, since the book is cited by them; they run straight through the book, and the fourth chapter " +
+        "has two extra sections, 65a and 73a. The few notes are the English edition's. Not included: the translator's " +
+        "introduction, the title page and the contents.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 11 }, (_, i) => i + 1),
+    page: (n) => "Beyond Good and Evil/" + (n === 1 ? "Preface" : n === 11 ? "Aftersong" : "Chapter " + toRoman(n - 1)),
+    titleOf: (n) => [null, "Preface",
+      "I. Prejudices of Philosophers",
+      "II. The Free Spirit",
+      "III. The Religious Mood",
+      "IV. Apophthegms and Interludes",
+      "V. The Natural History of Morals",
+      "VI. We Scholars",
+      "VII. Our Virtues",
+      "VIII. Peoples and Countries",
+      "IX. What Is Noble?",
+      "From Lofty Mountains",
+    ][n],
+    // the aphorism numbers are centred lines of their own — see `nietzschePrep`
+    prep: "nietzsche",
+    aphorismSlips: [
+      [57, 53, 58, "III: the number over “Has it been observed to what extent outward idleness” is transcribed 53; " +
+        "the scan (p. 75, the PDF's page 95) prints 58, and the run is 57, 58, 59"],
+    ],
+    /* THE PRINTED PAGE READS X AND THE TRANSCRIPTION READS Y — each row read off the scan of the 1907 printing (the
+       PDF page beside it), and found by a word-by-word diff of the whole import against Gutenberg 4363 (whose text is
+       a later revision of this translation: where the two simply word a sentence differently, nothing is changed).
+       Slips that are not words at all (`charch`, `cails`, `tequires` …) are rows of `.claude/book-emend.json`. */
+    fixes: [
+      ["the grand style of it seems", "the grand style of architecture. It seems",
+        "Preface: a line lost at the page join; the scan (p. 2, PDF 22) prints “the grand style of architecture. It seems”"],
+      ["the joke Epicurus took, the liberty", "the joke Epicurus took the liberty", "§7: a stray comma; the scan (p. 12, PDF 32) has none"],
+      ["myself!}—and one", "myself!)—and one", "§27: a brace for the closing bracket; the scan (p. 40, PDF 60) prints “myself!)”"],
+      ["its “modern is\": all of them", "its “modern ideas”: all of them",
+        "§44: the word cut short and its closing quotation mark straight; the scan (p. 58, PDF 78) prints “modern ideas”"],
+      ["</span> What person <i>is</i> begins", "</span> What a person <i>is</i> begins", "§130: the scan (p. 94, PDF 114) prints “What a person is”"],
+      ["immediate personal vents", "immediate personal events", "§188: the scan (p. 108, PDF 128) prints “personal events”"],
+      ["the searing of a new ruling caste", "the rearing of a new ruling caste", "§251: the scan (p. 210, PDF 230) prints “rearing”"],
+      ["he as no doubt that the exchange", "he has no doubt that the exchange", "§265: the scan (p. 241, PDF 261) prints “has”"],
+      ["“the fight time”", "“the right time”", "§274: the scan (p. 250, PDF 270) prints “right time”, for καιρός"],
+      ["always rambling and mumbling", "always rumbling and mumbling", "§292: the scan (p. 259, PDF 279) prints “rumbling”"],
+    ],
+    /* The edition's own heads, which Folio prints above the text itself: the half-title "BEYOND GOOD AND EVIL." over
+       the First Chapter, "PREFACE.", "FIRST CHAPTER." … and each chapter's title in capitals, "EPODE." and "FROM
+       LOFTY MOUNTAINS." — every one a centred line in capitals. dropHeads strips blocks only from the START of a
+       section, so a capitalised line inside the text is never reached. */
+    dropHeads: [/^[-A-Z\s,.'?!;:—–]+$/],
+  },
+
+  "ricardo-principles": {
+    title: "On the Principles of Political Economy, and Taxation",
+    author: "David Ricardo",
+    /* NO `translator`: written in English. */
+    edition: "John Murray, London, 1817 (the first edition)",
+    written: "1817",
+    year: 1817,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Ricardo published the book in London in April 1817 and died in 1823, so there is no copyright in it anywhere.
+       THE SOURCE IS PROJECT GUTENBERG EBOOK 33310: Distributed Proofreaders' transcription of the FIRST EDITION
+       (title page: "LONDON: JOHN MURRAY, ALBEMARLE-STREET 1817", printed by J. McCreery), from the Posner Memorial
+       Collection's scans at Carnegie Mellon, with the printed errata already carried into the text by the
+       transcriber. It is the only edition Gutenberg has; the better-known third edition (1821, with the chapter
+       "On Machinery") has no open, proofread transcription that names its printing. Wikisource's copy is the same
+       1817 edition; its API was rate-limiting the session (3 Dec 2026), so it was not compared. Fetched from
+       Gutenberg's pglaf mirror, which serves the same file at the same path. The title page, contents, errata,
+       index and Murray's advertisements are not imported. */
+    rights:
+      "Public domain worldwide. David Ricardo published On the Principles of Political Economy, and Taxation " +
+      "in London in 1817 and died in 1823, so the book has never been in copyright anywhere since. The text is " +
+      "Project Gutenberg's transcription of John Murray's first edition of 1817.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/33310",
+    urls: ["https://gutenberg.pglaf.org/3/3/3/1/33310/33310-h/33310-h.htm"],
+    layout: "pgchapters",
+    /* the file's heads, tables and end-notes are reshaped into James's form first — see `ricardoPrep` */
+    prep: "ricardo",
+    chapterHead: /<h3 class="won">([IVXL]+)<\/h3>/,
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the dates are the record's. */
+    about: [
+      "<b>On the Principles of Political Economy, and Taxation</b> asks how what a country produces is shared " +
+        "out. The produce of the earth, its Preface begins, is divided among three classes — the landlord, the " +
+        "owner of capital and the labourers — as rent, profit and wages, and <i>To determine the laws which " +
+        "regulate this distribution, is the principal problem in Political Economy</i>. David Ricardo answers it " +
+        "with a few strict assumptions followed a long way, and the method, as much as any conclusion, made the " +
+        "book the foundation of what came to be called classical economics.",
+      "The first chapters set out the theory. A commodity's value in exchange depends on the quantity of labour " +
+        "needed to produce it. <i>Rent is that portion of the produce of the earth, which is paid to the landlord " +
+        "for the use of the original and indestructible powers of the soil</i>: as a growing population drives " +
+        "farming onto poorer land, corn costs more labour to raise, rents rise and profits fall. Wages tend to " +
+        "their natural price, the one <i>necessary to enable the labourers, one with another, to subsist and to " +
+        "perpetuate their race, without either increase or diminution</i>. The chapter on foreign trade holds the " +
+        "book's best-known argument, comparative advantage: if England needs the labour of 100 men to make its " +
+        "cloth and 120 to make its wine, while Portugal needs 90 and 80, both gain when England makes the cloth " +
+        "and Portugal the wine, though Portugal could make both more cheaply. <i>Under a system of perfectly free " +
+        "commerce, each country naturally devotes its capital and labour to such employments as are most " +
+        "beneficial to each.</i> The longer second half applies the theory to taxes — on raw produce, rent, " +
+        "tithes, land, gold, houses, profits and wages — and to the poor rates, bounties, colonial trade, money " +
+        "and banks, and ends with a long reply to Malthus on rent.",
+      "Ricardo was born in London in 1772, one of the many children of a Sephardic Jewish stockbroker from " +
+        "Amsterdam, and went to work beside his father at fourteen. He married a Quaker, broke with his family, " +
+        "and made a fortune of his own on the Stock Exchange. Reading Adam Smith's <i>Wealth of Nations</i> in " +
+        "1799 turned him to political economy; he wrote first on the currency, then, in 1815, an essay on the " +
+        "price of corn and the profits of stock, and his friend James Mill pressed him to work it into a book. " +
+        "John Murray published it in 1817. Ricardo revised it twice, in 1819 and 1821, the third edition adding " +
+        "a chapter on machinery. He sat in Parliament from 1819 and died at Gatcombe Park, his house in " +
+        "Gloucestershire, in 1823.",
+      "Much of the book argues with others. It corrects Smith wherever Ricardo thinks him wrong, and it is " +
+        "outspoken about where the landlords' gain comes from: <i>The interest of the landlord is always opposed " +
+        "to that of the consumer and manufacturer.</i> The free traders who fought the Corn Laws, which kept out " +
+        "cheap foreign grain until their repeal in 1846, drew on that case, and the labour theory of value set " +
+        "out here was taken up, and turned against the economists who held it, by Marx.",
+      "The text here is the first edition, as Murray printed it in 1817, with the corrections its list of errata " +
+        "asks for. It is given in its own order: the Preface, then the twenty-nine chapters, each title opening " +
+        "with its chapter's numeral. Ricardo's numbering repeats two chapters, marked with a star as in the " +
+        "printing (V and V*, VIII and VIII*), so a later edition's chapter numbers will not match these. The " +
+        "worked tables of prices and quantities are the edition's, and the footnotes are kept under each " +
+        "chapter. Not included: the title page, the contents, the errata, the index and the publisher's " +
+        "advertisements.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 32 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Preface",
+      "I. On Value",
+      "II. On Rent",
+      "III. On the Rent of Mines",
+      "IV. On Natural and Market Price",
+      "V. On Wages",
+      "V*. On Profits",
+      "VI. On Foreign Trade",
+      "VII. On Taxes",
+      "VIII. Taxes on Raw Produce",
+      "VIII*. Taxes on Rent",
+      "IX. Tithes",
+      "X. Land-Tax",
+      "XI. Taxes on Gold",
+      "XII. Taxes on Houses",
+      "XIII. Taxes on Profits",
+      "XIV. Taxes on Wages",
+      "XV. Taxes on Other Commodities than Raw Produce",
+      "XVI. Poor Rates",
+      "XVII. On Sudden Changes in the Channels of Trade",
+      "XVIII. Value and Riches, Their Distinctive Properties",
+      "XIX. Effects of Accumulation on Profits and Interest",
+      "XX. Bounties on Exportation, and Prohibitions of Importation",
+      "XXI. On Bounties on Production",
+      "XXII. Doctrine of Adam Smith Concerning the Rent of Land",
+      "XXIII. On Colonial Trade",
+      "XXIV. On Gross and Net Revenue",
+      "XXV. On Currency and Banks",
+      "XXVI. On the Comparative Value of Gold, Corn, and Labour, in Rich and in Poor Countries",
+      "XXVII. Taxes Paid by the Producer",
+      "XXVIII. On the Influence of Demand and Supply on Prices",
+      "XXIX. Mr. Malthus's Opinions on Rent",
+    ][n],
+    minChars: 800,
+  },
+  "riis-other-half": {
+    title: "How the Other Half Lives",
+    subtitle: "Studies Among the Tenements of New York",
+    author: "Jacob A. Riis",
+    /* NO `translator`: written in English. */
+    edition: "Charles Scribner's Sons, New York, 1890 (the first edition)",
+    written: "1890",
+    year: 1890,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Published in New York in 1890 (the copyright page: "Copyright, 1890, by CHARLES SCRIBNER'S SONS"); Riis died in
+       1914, so every life-plus term, a hundred years included, has run out. THE SOURCE IS PROJECT GUTENBERG EBOOK
+       45502, a proofread transcription of the first edition (title page: "NEW YORK / CHARLES SCRIBNER'S SONS / 1890",
+       printed by Trow's), whose transcriber moved the pictures to the nearest paragraph break and listed five
+       readings in a note (four left as printed, one corrected). gutenberg.org was down for maintenance (3 Dec 2026),
+       so the file was read from its pglaf mirror, which serves the same file at the same path. The frontispiece, the
+       title page, the contents, the list of illustrations and the transcriber's note are not imported. */
+    rights:
+      "Public domain worldwide. Jacob A. Riis published How the Other Half Lives in New York in 1890 and died in " +
+      "1914, so the book is out of copyright everywhere. The text is Project Gutenberg's transcription of Charles " +
+      "Scribner's Sons' first edition of 1890.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/45502",
+    urls: ["https://gutenberg.pglaf.org/4/5/5/0/45502/45502-h/45502-h.htm"],
+    layout: "pgchapters",
+    /* the file's heads, notes, pictures, tables and verse are reshaped into James's form first — see `riisPrep` */
+    prep: "riis",
+    chapterHead: /<h5 id="RIIS_([IVXL]+)">/,
+    front: [{ n: 1, vol: 1, anchor: 'id="PREFACE"' }],
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the dates are the record's. */
+    about: [
+      "<b>How the Other Half Lives</b> is Jacob A. Riis's report on the tenements of New York, the crowded rented " +
+        "houses in which, by his reckoning, three-fourths of the city's people lived. It opens on an old saying, " +
+        "that <i>one half of the world does not know how the other half lives</i>, and makes it the book's charge: " +
+        "the half on top did not know <i>because it did not care</i>. In New York, Riis writes, <i>the boundary " +
+        "line of the Other Half lies through the tenements</i>.",
+      "The first chapters tell how the tenement began — the old family houses along the East River let out room " +
+        "by room after the war of 1812, then the <i>rear house</i> and the barracks built for the purpose — and how " +
+        "the city woke to it, with a Board of Health and the Tenement-House Act of 1867. The middle of the book " +
+        "walks the districts one by one: the downtown back-alleys, the Italians and the Mulberry Bend, Chinatown, " +
+        "the Jewish quarter and its sweatshops, the Bohemian cigarmakers and the colour line, then the stale-beer " +
+        "dives and the cheap lodging-houses, the street children, the saloons, the working girls, pauperism and " +
+        "crime. The last chapters weigh what has been done — the model tenements built on a programme of " +
+        "<i>Philanthropy and five per cent.</i> — and set out in eight points how the case stands: the tenement " +
+        "<i>has come to stay, and must itself be the solution of the problem with which it confronts us</i>. An " +
+        "Appendix gives the statistics of population, deaths, crime and immigration.",
+      "Riis was born in Ribe, in Denmark, in 1849 and emigrated to the United States in 1870. After years of odd " +
+        "jobs and poverty he became a newspaper reporter, and from 1877 he covered the police headquarters in " +
+        "Mulberry Street, first for the <i>New York Tribune</i> and later for the <i>Evening Sun</i>; the <i>many " +
+        "and exacting duties of a newspaper man's life</i>, his Preface says, would hardly have let him finish the " +
+        "book without help. It grew out of an article of the same title " +
+        "in <i>Scribner's Magazine</i> in December 1889, and Charles Scribner's Sons published it the next year. " +
+        "Riis went on writing and campaigning against the slums for the rest of his life, and died in 1914.",
+      "The title page promises illustrations <i>chiefly from photographs taken by the author</i>, many of them made " +
+        "with the new magnesium flash in rooms and alleys too dark for an ordinary exposure; of one attic room he " +
+        "writes that it was <i>so small that I was unable to get a photograph of it even by placing the camera " +
+        "outside the open door</i>. He wrote as a reformer for readers who had never entered a tenement, and his " +
+        "portraits of the city's peoples — the Italians, the Chinese, the Jews, the Black tenants and others — deal " +
+        "in the racial and national stereotypes of his day, which a reader now will find harsh. They are given here " +
+        "as he printed them.",
+      "The text here is the first edition, as Scribner printed it in 1890, in its own American spelling. It is " +
+        "given in its own order: the Preface; the Introduction, headed by the lines of James Russell Lowell that " +
+        "stand on a page of their own before it; the twenty-five chapters, each title opening with its chapter's " +
+        "numeral, so a tab's number runs two ahead of the chapter's; and the Appendix. The tables are Riis's, and " +
+        "his footnotes are kept under each chapter. The photographs and plans are not reproduced, and neither are " +
+        "the two footnotes set on their captions. Not included: the title page, the contents and the list of " +
+        "illustrations.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 28 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Preface", "Introduction",
+      "I. Genesis of the Tenement",
+      "II. The Awakening",
+      "III. The Mixed Crowd",
+      "IV. The Down Town Back-alleys",
+      "V. The Italian in New York",
+      "VI. The Bend",
+      "VII. A Raid on the Stale-beer Dives",
+      "VIII. The Cheap Lodging-houses",
+      "IX. Chinatown",
+      "X. Jewtown",
+      "XI. The Sweaters of Jewtown",
+      "XII. The Bohemians—Tenement-house Cigarmaking",
+      "XIII. The Color Line in New York",
+      "XIV. The Common Herd",
+      "XV. The Problem of the Children",
+      "XVI. Waifs of the City’s Slums",
+      "XVII. The Street Arab",
+      "XVIII. The Reign of Rum",
+      "XIX. The Harvest of Tares",
+      "XX. The Working Girls of New York",
+      "XXI. Pauperism in the Tenements",
+      "XXII. The Wrecks and the Waste",
+      "XXIII. The Man with the Knife",
+      "XXIV. What Has Been Done",
+      "XXV. How the Case Stands",
+      "Appendix: Statistics Bearing on the Tenement Problem",
+    ][n],
+    /* the Preface is about 1,100 characters */
+    minChars: 800,
   },
 };
 
@@ -31046,6 +32750,37 @@ function cleanBody(h, noteIds, book, warn) {
   if (book && book.dropFigures) {
     b = b.replace(/<figure\b[\s\S]*?<\/figure>/g, () => { FIGS_DROPPED++; return ""; });
   }
+  /* A BAR OF MUSIC SET IN THE TEXT (Dec 2026, The Souls of Black Folk, which heads every chapter with a phrase of a
+     Sorrow Song). Wikisource sets it with `<score>`, which renders as a `mw-ext-score` div holding a picture whose
+     `alt` is the LilyPond source and an audio player. The tag strip cannot read an `alt` full of `<<` and `>>`: the
+     notes came through as a line of garbage and the player as the sentence "Audio playback is not supported". The
+     Library is text only, so the whole div goes, balanced, counted; gated per book. A bar that carries WORDS (the
+     LilyPond `\addlyrics` / `\lyricsto` block: three of the four bars inside chapter XIV, whose words the printed page
+     sets under the notes and nowhere else) leaves its words behind as an italic verse block, the syllables joined
+     ("ba -- na" → "bana", `_` a space, `__` an extender); where the transcription already types the same words
+     straight after the bar (XIV's "My soul wants something that's new"), nothing is left. */
+  if (book && book.dropScores) {
+    const unesc = (t) => t.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+    const norm = (t) => t.replace(/<[^>]*>/g, " ").replace(/&#?\w+;/g, " ").replace(/[^A-Za-z']+/g, " ").trim().toLowerCase();
+    for (let k = 0; k < 1000; k++) {
+      const i = b.search(/<div class="[^"]*\bmw-ext-score\b/);
+      if (i < 0) break;
+      const end = blockEnd(b, i, "div");
+      if (end < 0) { if (warn) warn("an unclosed mw-ext-score div left in place"); break; }
+      const alt = /\balt="([^"]*)"/.exec(b.slice(i, end));
+      const ly = alt ? /\\(?:addlyrics|lyricsto\s*"?\w*"?)\s*\{([^}]*)\}/.exec(unesc(alt[1])) : null;
+      let keep = "";
+      if (ly) {
+        const words = ly[1].replace(/\s__(?=\s|$)/g, " ").replace(/\s*--\s*/g, "").replace(/_/g, " ").replace(/\s+/g, " ").trim();
+        if (words && !norm(b.slice(end, end + 600)).startsWith(norm(words))) {
+          keep = "\n<blockquote>\n<p><i>" + words + "</i></p>\n</blockquote>\n";
+          SCORE_WORDS_KEPT++;
+        }
+      }
+      b = b.slice(0, i) + keep + b.slice(end);
+      SCORES_DROPPED++;
+    }
+  }
   /* A WOODCUT SET IN THE TEXT (Dec 2026, The Descent of Man, 78 of them). Wikisource's `{{FreedImg}}` wraps the
      picture AND its printed caption ("Fig. 10. Taphroderes distortus…") in one `wst-freedimg` div or span, set
      where the engraving interrupted the page — mid-sentence as often as not. `dropFigures` cannot see it (no
@@ -31883,6 +33618,7 @@ function applyGlyphs(h) {
 const FIX_HITS = Object.create(null);
 // the figures `dropFigures` removed, printed at the end of a run
 let FIGS_DROPPED = 0;
+let SCORES_DROPPED = 0, SCORE_WORDS_KEPT = 0;
 function applyFixes(h) {
   if (!BOOK || !BOOK.fixes) return h;
   for (const [from, to] of BOOK.fixes) {
@@ -33246,6 +34982,60 @@ let MANIFESTO_BASE_PART = "preface";
    nothing. Here every list on the page becomes one, its items in the order their markers stand in the text (the
    order `cleanBody` numbers them in), so each marker opens its own note. Counted; a page with one list is left
    alone. */
+/* `prep: "nietzsche"` — Zimmern's Beyond Good and Evil (Dec 2026). The 1907 printing numbers its 296 aphorisms
+   straight through the book (1–23 in the First Chapter, 24–44 in the Second … 257–296 in the Ninth, with 65a and
+   73a beside 65 and 73), each number a centred line OF ITS OWN above its paragraph: `<div class="wst-center"><p>24.
+   </p></div>`. None of the `sections` rules can read that — `leading` wants the figure inside the paragraph and
+   restarts its forward guard at 0 on every chapter, so the Second Chapter's 24 would be refused as a leap — so the
+   number is lifted here, on the raw page, into a `bk-n` marker at the head of the paragraph it stands over, which
+   `stripTags` keeps. Its `data-n` is ten times the number, plus one for an `a`, so 65a sorts between 65 and 66.
+   Read, never composed: every number is checked to move the run forward by one (or to be the `a` of the one before
+   it), and a number with no paragraph under it is reported. One printed number is set "29," with a comma; it is
+   read as 29. Two kinds of furniture go too: the ⟨ ⟩ that mark the two words of the First Chapter which Wikisource
+   supplied from other editions for a damaged page (`__reconstruct_bracket` spans — `ws-noexport`, but on a span,
+   which cleanBody's div rule does not reach; the words themselves stay), and the hidden spacer divs and the
+   centred rule under the half-title. The First Chapter's head and its first number share one paragraph
+   ("FIRST CHAPTER.<br>PREJUDICES OF PHILOSOPHERS.<br>1."); the number is taken off its end and the head left to
+   `dropHeads`; its paragraph sits in the same centred div as the half-title, so the head-and-number paragraph is
+   also read on its own. Aphorism 237 is verse: its number gets a paragraph of its own above the poem.
+   A number the transcription misreads is repaired only from the scan, by a row of the book's `aphorismSlips`
+   ([the number before, the transcription's, the print's, why]), each counted and reported when it does not fire. */
+const NIETZSCHE = { marks: 0, last: 0, slips: Object.create(null) };
+function nietzschePrep(h, warn) {
+  h = h.replace(/<span class="(?:&#95;|_){2}reconstruct(?:&#95;|_)bracket[^"]*">[^<]*<\/span>/g, "")
+    .replace(/<div class="wst-dhr"[^>]*>[\s\S]*?<\/div>/g, "")
+    .replace(/<hr class="wst-rule[^"]*"[^>]*\/?>/g, "");
+  const take = (m, inner, open, close) => {
+    const flat = inner.replace(/<(?!br\b)[^>]*>/g, "");
+    const got = /^([\s\S]*?)(?:<br\s*\/?>\s*)?(\d{1,3})(a?)\s*[.,]\s*$/.exec(flat.trim());
+    if (!got) return m;
+    let v = +got[2];
+    const a = got[3] === "a";
+    for (const [before, read, printed] of BOOK.aphorismSlips || []) {
+      if (!a && NIETZSCHE.last === before && v === read) {
+        v = printed; NIETZSCHE.slips[before + ">" + read] = (NIETZSCHE.slips[before + ">" + read] || 0) + 1;
+      }
+    }
+    if (a ? v !== NIETZSCHE.last : v !== Math.floor(NIETZSCHE.last) + 1)
+      warn("aphorism " + v + (a ? "a" : "") + " does not follow " + NIETZSCHE.last);
+    NIETZSCHE.last = a ? v + 0.5 : v;
+    NIETZSCHE.marks++;
+    const head = got[1].replace(/(?:<br\s*\/?>\s*)+$/, "").trim();
+    return (head ? open + "<p>" + head + "</p>" + close : "") +
+      "@@NZ" + (v * 10 + (a ? 1 : 0)) + ":" + v + (a ? "a" : "") + "@@";
+  };
+  /* ONE sweep, in reading order, so the forward check sees the numbers as they stand: the second alternative is the
+     First Chapter's head and number, in the half-title's div — a paragraph whose last line is the number. */
+  h = h.replace(/<div class="wst-center[^"]*">\s*<p>((?:(?!<\/p>)[\s\S])*?)<\/p>\s*<\/div>|<p>((?:(?!<\/?p\b)[^])*?<br\s*\/?>\s*\d{1,3}\.\s*)<\/p>/g,
+    (m, inner, bare) => inner !== undefined ? take(m, inner, '<div class="wst-center tiInherit">', "</div>") : take(m, bare, "", ""));
+  // the gap may close the half-title's div (aphorism 1), which is put back before the paragraph
+  h = h.replace(/@@NZ(\d+):(\w+)@@((?:\s|<link\b[^>]*>|&#32;|<\/div>)*)<p>/g,
+    (m, key, label, gap) => gap + '<p><span class="bk-n" data-n="' + key + '">' + label + "</span> ");
+  h = h.replace(/@@NZ(\d+):(\w+)@@((?:\s|<link\b[^>]*>|&#32;)*)(?=<div class="ws-poem)/g,
+    (m, key, label, gap) => '<p><span class="bk-n" data-n="' + key + '">' + label + "</span></p>" + gap);
+  for (const left of h.matchAll(/@@NZ\d+:(\w+)@@/g)) warn("aphorism " + left[1] + " has no paragraph under it");
+  return h.replace(/@@NZ\d+:\w+@@/g, "");
+}
 const MEG_LISTS = { pages: 0, notes: 0 };
 function megasthenesPrep(h, warn) {
   const lists = [...h.matchAll(/<ol class="references"[^>]*>([\s\S]*?)<\/ol>/g)];
@@ -33362,6 +35152,130 @@ function manifestoFinish(html, warn) {
   out = out.replace(/\n?<p>(?:\s|<br>)*<\/p>/g, "").replace(/(?:\s*<br>)+\s*<\/p>/g, "</p>")
     .replace(/<p class="bk-head">(?:\s*<br>)+/g, '<p class="bk-head">');
   return out;
+}
+/* ---------- `prep: "capital"` — Capital, Volume I: tables, printed heads, section heads (Dec 2026) ----------
+   The validated-in-part Wikisource transcription of the Modern Library reprint of Kerr's 1906 Capital (Moore and
+   Aveling, revised by Untermann), one wiki page per chapter. Two passes, both counted on every run:
+   · `capitalPrep`, on the RAW page: THE TABLES ARE THE EVIDENCE (the censuses, wages, rents and diets of chapters
+     X and XXV, the forms of value of chapter I). stripTags unwraps each into a loose run of figures, every column
+     lost, so each is rebuilt as a `bk-table` (the Treaty of Versailles' class) and put back after cleanBody through
+     the treaty's stash, as Common Sense's and Memory's are. A ditto mark is written as the words it stands for
+     (Common Sense's rule), a footnote marker in a cell is resolved by the same note ids cleanBody uses, the big
+     brace of chapter I's General and Money forms (a MathML stretchy brace in a cell of its own) is written "}".
+   · `capitalFinish`, on the cleaned chapter: every centred block arrives as a quotation. THE CHAPTER'S OWN PRINTED
+     HEAD (Book, Part, "CHAPTER IV.", the title — the opening block, two blocks in chapter XXX) goes: the tab names
+     the chapter. A section head inside it is kept. The one head that carries a note (chapter XXXIII's title, the
+     Manifesto's rule for Part I) is kept as a head line with its marker. Every other centred block is read a line
+     at a time: a SECTION HEAD ("section 2.—the medium of circulation", set in small capitals and transcribed in
+     lower case), an italic sub-head ("<i>a. Hoarding.</i>", "1. <i>The two poles…</i>"), a county of chapter
+     XXV's survey ("(3.) Buckinghamshire.") or a table's caption (in capitals, or one of `CAPITAL_CAPTIONS`) is a
+     `bk-head` line, in the house title case where it was set in small capitals or capitals; the signatures of the
+     prefaces are paragraphs; Part VII's head, which the transclusion of chapter XXII's last page carries at its
+     foot, goes; everything else — Dante, Shakespeare, Goethe, the formulas — stays a quotation. */
+const CAPITAL = { tables: 0, cells: 0, heads: 0, headLines: 0, sigs: 0, partHeads: 0 };
+const CAPITAL_CAPTIONS = new Set(["Population", "Average Number of Spindles per Factory.",
+  "Average Number of Persons Employed to Spindles.", "Average Weekly Cost per Head.",
+  "Number and Extent of Farms In Ireland in 1864.", "Year ending April 5th, 1864.Year ending April 5th, 1865.",
+  "Increase or decrease in the area under cultivation, product per acre, and total product of 1865 compared with 1864.",
+  "export of corn, &amp;c., from the united states to great britain."]);
+const CAPITAL_SIGS = /^(?:Ernest Untermann\.|KARL MARX\.|FREDERICK ENGELS\.|\(Translated by Ernest Untermann\.\))$/;
+function capitalPrep(h, warn) {
+  const ids = notesOf(h).ids;
+  h = h.replace(/<style[\s\S]*?<\/style>/g, "").replace(/<link\b[^>]*>/g, "");
+  const inline = (c) => {
+    let x = c.replace(/<sup id="cite[^"]*" class="reference">\s*<a href="#([^"]*)"[\s\S]*?<\/sup>/g, (m, tgt) => {
+      const k = ids.indexOf(tgt.replace(/&#95;/g, "_"));
+      if (k < 0) warn("a table's footnote marker points at no note: " + tgt);
+      return k < 0 ? "" : "\u0006" + (k + 1) + "\u0007";
+    });
+    x = x.replace(/<span class="pagenum[\s\S]*?<\/span><\/span>/g, "")
+      .replace(/<span class="__ditto"><span class="__ditto_hidden">([\s\S]*?)<\/span><span class="__ditto_text[^"]*">[\s\S]*?<\/span><\/span>/g, "$1")
+      .replace(/<math\b[\s\S]*?<\/math>/g, (m) => /}<\/mo>/.test(m) ? "}" : (warn("a formula in a table cell kept as its characters"), m))
+      .replace(/<span style="(?:visibility:hidden;)?color: ?transparent;?">[^<]*<\/span>/g, "")
+      .replace(/<span class="wst-gap[^"]*"[^>]*><\/span>/g, " ")
+      .replace(/<br\s*\/?>/g, "\u0001")
+      .replace(/<(\/?)(i|b|sup)\b[^>]*>/g, "\u0004$1$2\u0004")
+      .replace(/<[^>]*>/g, "")
+      .replace(/&#160;|&nbsp;|&#32;/g, " ").replace(/\s+/g, " ")
+      .replace(/\u0004(\/?)(i|b|sup)\u0004/g, "<$1$2>")
+      .replace(/\s*\u0001\s*/g, "<br>")
+      .replace(/\u0006(\d+)\u0007/g, '<sup class="fn" data-fn="$1"></sup>');
+    return x.replace(/^(?:<br>)+|(?:<br>)+$/g, "").trim();
+  };
+  // innermost first: a table never nests here, but a cell's math carries an <mtable>, which is not a <table>
+  h = h.replace(/<table\b[^>]*>([\s\S]*?)<\/table>/g, (m, inner) => {
+    CAPITAL.tables++;
+    const rows = (inner.match(/<tr\b[\s\S]*?<\/tr>/g) || []).map((tr) =>
+      [...tr.matchAll(/<(t[dh])\b([^>]*)>([\s\S]*?)<\/\1>/g)].map((c) => {
+        CAPITAL.cells++;
+        return { th: c[1] === "th", span: (c[2].match(/\b(?:col|row)span="\d+"/g) || []).join(" "), html: inline(c[3]) };
+      }));
+    if (!rows.length) { warn("a table with no rows"); return ""; }
+    TREATY_STASH.push('<div class="bk-table"><table>' + rows.map((r) => "<tr>" + r.map((c) => {
+      const tag = c.th ? "th" : "td";
+      return "<" + tag + (c.span ? " " + c.span : "") + ">" + c.html + "</" + tag + ">";
+    }).join("") + "</tr>").join("") + "</table></div>");
+    return "<p>" + TREATY_TABLE + (TREATY_STASH.length - 1) + "@@</p>";
+  });
+  if (/<\/?t(?:able|r|d|h)\b/.test(h)) warn("table markup left over after capitalPrep");
+  return h;
+}
+function capitalFinish(html, warn) {
+  html = html.replace(/<p>\s*@@TVT(\d+)@@\s*<\/p>/g, (m, k) => TREATY_STASH[+k]);
+  const plain = (s) => s.replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
+  const tc = (s) => require("./book-emend.js").titleCase(s);
+  const lines = (inner) => inner.replace(/<\/p>\s*<p>|<\/?p>/g, "\u0001").split("\u0001")
+    .map((x) => x.replace(/^(?:\s|<br>)+|(?:\s|<br>)+$/g, "")).filter((x) => plain(x) || /class="fn"/.test(x));
+  const SEC = /^(?:<i>)?section\s+(?:\d+|[ivx]+)\b/i;
+  const asHead = (l) => {
+    const t = plain(l);
+    // the title case leaves a small word small after the dash and after a stop ("Section 1.—the Limits…")
+    if (SEC.test(l)) return tc(t.replace(/\.$/, "").replace(/—-/, "—")).replace(/([—.] ?)([a-z])/g, (x, a, b) => a + b.toUpperCase());
+    if (CAPITAL_CAPTIONS.has(t)) return /[A-Z]/.test(t) ? l : tc(t).replace(/\.$/, "");
+    if (/^(?:\(?[\dA-Fa-f]{1,2}\.?\)?\.?\s*)?<i>[^<]*<\/i>(?:<sup class="fn" data-fn="\d+"><\/sup>\s*<i>[^<]*<\/i>)?\.?$/.test(l) ||
+      /^<i>\(?(?:\d+|[ivxIVX]+|[a-f])[.)][\s\S]*<\/i>$/.test(l)) return l;
+    if (/^\((?:\d+|f)\.\) [A-Z][a-z]+\.$/.test(t)) return t;
+    if (t.length < 120 && /[A-Z]{3}/.test(t) && !/[a-z]/.test(t)) return tc(t);
+    return null;
+  };
+  // the opening block (two in chapter XXX): the printed head
+  let first = true;
+  html = html.replace(/^(?:\s*<blockquote>[\s\S]*?<\/blockquote>){1,2}/, (m) => {
+    const blocks = m.match(/<blockquote>[\s\S]*?<\/blockquote>/g);
+    const keep = [];
+    blocks.forEach((b, i) => {
+      if (i === 1 && !/^CHAPTER [IVXL]+\.?$/.test(plain(blocks[0].replace(/<\/?blockquote>/g, "")).replace(/.*\s(?=CHAPTER)/, ""))) { keep.push(b); return; }
+      for (const l of lines(b.replace(/<\/?blockquote>/g, ""))) {
+        if (SEC.test(l) || /^<i>[a-f]\. /.test(l)) { keep.push('<p class="bk-head">' + asHead(l) + "</p>"); continue; }
+        if (/class="fn"/.test(l)) { keep.push('<p class="bk-head">' + l.replace(/^([^<]+)/, (x) => tc(x).replace(/\.$/, "")) + "</p>"); continue; }
+      }
+    });
+    CAPITAL.heads++;
+    return keep.join("\n");
+  });
+  first = false;
+  html = html.replace(/<blockquote>([\s\S]*?)<\/blockquote>/g, (m, inner) => {
+    // a bare run beside a head (chapter I's elementary form, one equation to a line): a paragraph, its lines kept
+    const bare = inner.replace(/(^|<\/p>)\s*([^<]*[^\s<][^<]*?)\s*(?=<p\b|$)/g, (x, a, b) => a + "<p>" + b.replace(/\s*\n\s*/g, "<br>") + "</p>");
+    const ls = lines(bare);
+    const t = plain(inner), joined = ls.map(plain).join(" ");
+    if (/^PART VII\. THE ACCUMULATION OF CAPITAL\.$/.test(joined)) { CAPITAL.partHeads++; return ""; }
+    if (ls.length === 1 && CAPITAL_SIGS.test(t)) { CAPITAL.sigs++; return "<p>" + ls[0] + "</p>"; }
+    // a line of several heads joined by <br> ("2. <i>The Relative form…</i><br>(a.) <i>The nature…</i>")
+    const parts = [];
+    ls.forEach((l) => { const sub = l.split(/<br>\s*/); if (sub.length > 1 && sub.every((x) => asHead(x))) parts.push(...sub); else parts.push(l); });
+    if (!parts.some((l) => asHead(l))) return m;
+    let out = "", quote = [];
+    const flush = () => { if (quote.length) out += "<blockquote>\n<p>" + quote.join("</p><p>") + "</p>\n</blockquote>\n"; quote = []; };
+    parts.forEach((l) => {
+      const hd = asHead(l);
+      if (hd) { flush(); CAPITAL.headLines++; out += '<p class="bk-head">' + hd + "</p>\n"; } else quote.push(l);
+    });
+    flush();
+    return out.trim();
+  });
+  if (!first && /^\s*<blockquote>/.test(html)) warn("a chapter still opens on a quotation");
+  return html;
 }
 
 const KANT_HEAD = "@@KNH@@", KANT_STARS = "@@KNA@@";
@@ -43358,6 +45272,13 @@ function extractPgChapters(vols, BOOK, warn) {
     }
     for (const m of body.matchAll(new RegExp(BOOK.chapterHead.source, "g")))
       divs.push({ roman: m[1], seg: cut(m.index) });
+    /* `back` (Dec 2026, Grant): a division after the numbered chapters, named by its anchor as `front` is */
+    for (const f of BOOK.back || []) {
+      if (f.vol !== v + 1) continue;
+      const at = body.indexOf(f.anchor);
+      if (at < 0) throw new Error("the back-matter anchor " + f.anchor + " is not in volume " + (v + 1));
+      divs.push({ n: f.n, seg: cut(body.lastIndexOf("<h", at)) });
+    }
   });
   const off = (BOOK.front || []).length;
   divs.filter((d) => d.roman).forEach((d, i) => {
@@ -44075,6 +45996,68 @@ function franklinPrep(h, warn) {
   h = h.replace(/<p class="one">([\s\S]*?)<\/p>/g, "<blockquote><p>$1</p></blockquote>");
   return h;
 }
+/* ============================================================
+   GRANT'S PERSONAL MEMOIRS — Widger's Gutenberg file reshaped into the `pgchapters` form    (prep: "grant")
+   ============================================================
+   Dec 2026. Project Gutenberg 4367 is both of Webster's volumes (1885–86) in one HTML file: the Preface, seventy
+   chapters, the Conclusion and the Appendix (Grant's report of 22 July 1865), every head an <h2> and its title an
+   <h3>, with no division rules, maps and pictures as `<div class="fig">`, two tables of losses as bare <table>s,
+   and after the Appendix "ORGANIZATION CHARTS" under an <h2> "FOOTNOTE" — orders of battle the transcriber
+   compiled, marked "[COMPILED.]", which Grant's volumes do not print. `grantPrep` rewrites it into James's form,
+   every rewrite counted and throwing on a mismatch:
+   · a `<hr class="chap">` before each of the 77 <h2>s, so a division runs to the next head and the contents, the
+     list of maps, the "VOLUME II." title with its frontispiece and the charts fall outside every division;
+   · the Preface, Conclusion and Appendix heads become `<h5 id="…">` (the entry's `front` and `back`), each chapter
+     head `<h5 id="CHAPTER_<roman>">`, and the title under it an <h4>, which `extractPgChapters` drops (the tab
+     carries it, from `titleOf`);
+   · the figures become `figcenter` blocks, dropped and counted; the tables are wrapped in a centred block and kept,
+     their first row set as heads, the rows of empty cells dropped and the dot leaders after a name taken off;
+   · a run of five or more asterisks — the transcriber's line for the printed row of stars that marks an omission
+     inside a quoted order or letter — is set as "* * * * *"; the shorter "* * *" runs are left as typed;
+   · the printer's "THE END" after the Appendix's signature goes. */
+function grantPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("grant: expected " + n + " " + what + ", found " + k); };
+  h = h.replace(/<br\s*\/?\s*>/g, "<br>");
+  h = h.replace(/&([A-Za-z]+);/g, (w, k) => {
+    if (k === "mdash") return "—";
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("grant: an entity the prep does not know: " + w);
+    return w;
+  });
+  want("<h2> heads", 77, /<h2>/g);
+  h = h.replace(/<h2>/g, '<hr class="chap"><h2>');
+  h = h.replace(/<h2>PREFACE\.<\/h2>/, '<h5 id="PREFACE">PREFACE.</h5>');
+  h = h.replace(/<h2><a id="conclusion"><\/a>CONCLUSION\.<\/h2>/, '<h5 id="CONCLUSION">CONCLUSION.</h5>');
+  h = h.replace(/<h2><a id="appendix"><\/a>APPENDIX<\/h2>(\s*)<h3>/, '<h5 id="APPENDIX">APPENDIX</h5>$1<h4>');
+  want("front and back heads", 3, /<h5 id="(?:PREFACE|CONCLUSION|APPENDIX)">/g);
+  let n = 0;
+  h = h.replace(/<h2><a id="ch(\d+)"><\/a>CHAPTER ([IVXL]+)\.<\/h2>((?:\s|<div class="fig"[^>]*>[\s\S]*?<\/div>)*)<h3>/g, (w, k, r, gap) => {
+    n++;
+    if (+k !== n || r !== toRoman(n)) warn("grant: chapter " + n + " is anchored ch" + k + " and headed " + r);
+    return '<h5 id="CHAPTER_' + r + '">CHAPTER ' + r + ".</h5>" + gap + "<h4>";
+  });
+  if (n !== 70) throw new Error("grant: expected 70 chapter heads and titles, found " + n);
+  h = h.replace(/(<h4>[\s\S]*?)<\/h3>/g, "$1</h4>");
+  want("chapter and appendix titles", 71, /<h4>/g);
+  want("figures", 94, /<div class="fig"/g);
+  h = h.replace(/<div class="fig"/g, '<div class="figcenter"');
+  want("tables", 2, /<table>/g);
+  let empty = 0, leaders = 0;
+  h = h.replace(/<table>([\s\S]*?)<\/table>/g, (w, t) => {
+    t = t.replace(/<tr>\s*(?:<td[^>]*>(?:\s|&nbsp;)*<\/td>\s*)+<\/tr>/g, () => { empty++; return ""; });
+    t = t.replace(/<tr>([\s\S]*?)<\/tr>/, (x, r) => "<tr>" + r.replace(/<(\/?)td\b/g, "<$1th") + "</tr>");
+    t = t.replace(/\s*\.{3,}(?:\s|&nbsp;)*<\/td>/g, () => { leaders++; return "</td>"; });
+    return '<div class="center"><table>' + t + "</table></div>";
+  });
+  if (empty !== 2) warn("grant: " + empty + " empty table row(s) dropped (2 expected)");
+  want("printer's closing line", 1, /<p>THE END<\/p>/g);
+  h = h.replace(/<p>THE END<\/p>/, "");
+  let stars = 0;
+  h = h.replace(/\*{5,}/g, () => { stars++; return "* * * * *"; });
+  console.log("  grant: 77 heads ruled, 70 chapter titles and the appendix's set as <h4>, 94 figures, 2 tables (" + empty +
+    " empty row(s), " + leaders + " dot leader(s) taken off), " + stars + " row(s) of asterisks set as five");
+  return h;
+}
 
 /* `prep: "smith"` — Dec 2026, adding The Wealth of Nations (Gutenberg ebook 38194: T. Nelson and Sons' one-volume
    printing, London and Edinburgh, 1852, proofread by Distributed Proofreaders from Google's scans). A DP file of
@@ -44182,6 +46165,48 @@ function titleCaseHead(t) {
 }
 
 /* ============================================================
+   TURNER'S FRONTIER ESSAY — one essay cut out of a Gutenberg collection, in the `pgchapters` form     (prep: "turner")
+   ============================================================
+   Dec 2026. Project Gutenberg's ebook 22994 is Turner's The Frontier in American History, thirteen essays; the
+   book is chapter I, from its `<h2>I</h2>` to chapter II's head. Three things differ from James's form and are
+   reshaped here: the rule between essays is `<hr style=…>`, not `<hr class="chap">` (one is written after the
+   essay); the notes are keyed by PAGE AND INDEX ("Footnote_25:1_41") with the file's serial last, which the
+   reader's `Footnote_(\d+)_\d+` cannot read, so every key becomes the serial twice (`Footnote_41_41`); and the
+   page marks are `<span class='pagenum'>` in single quotes. The title is an `<h3>` carrying note 1 (where the
+   paper was read and printed), so it becomes the `<h4>` James's reader carries a head note down onto. The four
+   quotations (`<div class="blockquot">`) become blockquotes, a transcriber's `<ins class="corr">` (one stop the
+   printing lacks) is unwrapped and counted, and every entity is written as a character. Counts are asserted. */
+function turnerPrep(h, warn) {
+  const ENT = { mdash: "—", AElig: "Æ", eacute: "é", euml: "ë", ouml: "ö" };
+  /* an old file: "***START OF" with no space, which the reader's own test would not see — written out in its form */
+  const s0 = h.search(/\*\*\* ?START OF/), e0 = h.search(/\*\*\* ?END OF/);
+  if (s0 < 0 || e0 < 0) throw new Error("turner: Gutenberg's START and END lines are missing");
+  const a = h.indexOf("<h2>I</h2>", s0), b = h.indexOf('<h2><a name="chapter_ii" id="chapter_ii"></a>II</h2>', s0);
+  if (a < 0 || b < 0 || b < a) throw new Error("turner: the heads of chapters I and II are not where expected");
+  let s = h.slice(a + "<h2>I</h2>".length, b);
+  const count = (rx) => (s.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("turner: expected " + n + " " + what + ", found " + k); };
+  want("titles", 1, /<h3><span class="smcap">The Significance of the Frontier in American History<\/span>/g);
+  want("notes", 54, /<div class="footnote">/g);
+  want("note markers", 54, /class="fnanchor"/g);
+  want("quotations", 4, /<div class="blockquot">/g);
+  want("transcriber's corrections", 1, /<ins class="corr"/g);
+  s = s.replace(/&([A-Za-z0-9]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("turner: an entity the prep does not know: " + w);
+    return w;
+  });
+  s = s.replace(/<h3><span class="smcap">([^<]+)<\/span>([\s\S]*?)<\/h3>/, "<h4>$1$2</h4>");
+  s = s.replace(/(Footnote|FNanchor)_\d+:\d+_(\d+)/g, "$1_$2_$2");
+  s = s.replace(/<span class='pagenum'>/g, '<span class="pagenum">');
+  s = s.replace(/<ins class="corr"[^>]*>([\s\S]*?)<\/ins>/g, "$1");
+  s = s.replace(/<div class="blockquot">([\s\S]*?)<\/div>/g, "<blockquote>$1</blockquote>");
+  if (/<div class="blockquot"|<ins\b|<h[1-35-6]\b(?![^>]*>FOOTNOTES)/.test(s.replace(/<h3>FOOTNOTES:<\/h3>/, "")))
+    warn("turner: markup the prep did not expect is left in the essay");
+  return h.slice(0, s0) + '*** START OF THE ESSAY\n<h3 class="won">I</h3>\n' + s + '<hr class="chap" />\n*** END OF THE ESSAY\n' + h.slice(e0);
+}
+
+/* ============================================================
    LOCKE'S SECOND TREATISE — a Gutenberg file reshaped into the `pgchapters` form     (prep: "locke")
    ============================================================
    Dec 2026. Gutenberg ebook 7370 is the Second Treatise in the text of the 1764 edition (the "sixth" printing
@@ -44258,6 +46283,342 @@ function lockePrep(h, warn) {
   b = b.slice(0, at0) + body;
   if (/<h[1-6]\b/.test(b.slice(b.indexOf('<h3 class="won">I</h3>') + 20).replace(/<h3 class="won">[IVX]+<\/h3>/g, "")))
     warn("locke: a head is left inside the text");
+  return h.slice(0, s0) + b + '<hr class="chap" />\n' + h.slice(e0);
+}
+
+/* ============================================================
+   RICARDO'S PRINCIPLES — a DP file with every note at the end, reshaped into the `pgchapters` form     (prep: "ricardo")
+   ============================================================
+   Dec 2026. Gutenberg ebook 33310 is Distributed Proofreaders' transcription of the first edition (John Murray,
+   London, 1817), the printed errata carried into the text, set line for line as printed. This rewrites it into the
+   shape `extractPgChapters` reads, every count checked and THROWING on a mismatch:
+   · THIRTY-TWO DIVISIONS: the Preface (`<h4>PREFACE.</h4>`) and the 29 chapters, each `<h4>CHAPTER N.</h4>` over an
+     `<h5>` title (a rule between them in chapter I). Ricardo's numbering repeats V and VIII — the printing marks the
+     second of each with a star ("V*.", "VIII.*") — so the printed numerals are checked as that run before they go,
+     and each division gets a `<hr class="chap">` and a sequential `<h3 class="won">` numeral for `chapterHead`. The
+     title becomes the division's `<h4>`, which the reader drops (the tab names it, from `titleOf`).
+   · THE CONTENTS, between the Preface and chapter I, go; so does everything after the last chapter (THE END, the
+     errata, the index, Murray's advertisements), once the notes are taken out of it.
+   · THE NOTES: 65, run 1–65 in one block after chapter XXIX, bare anchors (`Footnote_12`), the markers bare figures.
+     Each note goes to the foot of every division one of its markers stands in, in James's anchor form
+     (`Footnote_12_12`, a bracketed marker); two notes are cited twice, and one marker is mistyped "567" for 56.
+     Notes 29 and 34 are cited from inside notes 28 and 33 and are spliced into them in square brackets. A note's table (notes 8 and
+     12) is set a row to a line, as the reader does.
+   · THE TABLES (the worked sums of prices and quantities) are bare `<table>`s, some inside a bare `<div>`: each is
+     put in the `<div class="center">` the reader keeps whole, and the paragraph inside a cell is unwrapped. The two
+     centred captions of the account of Spain ("Formerly produced:") become paragraphs.
+   · Drop capitals (`<span class="smcap"><big><b>I</b></big>t</span>`) become plain text; the numbered lists set as
+     `<div class="blockquot">` become quotations. Page marks fall inside words in this file, so they are removed
+     with nothing put in their place, as `pgchapters` already does. */
+function ricardoPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("ricardo: expected " + n + " " + what + ", found " + k); };
+  h = h.replace(/class='([^']*)'/g, 'class="$1"');
+  const ENT = { mdash: "—", eacute: "é", egrave: "è", oelig: "œ", pound: "£", frac12: "½", frac14: "¼" };
+  h = h.replace(/&#(\d+);/g, (w, k) => String.fromCodePoint(+k));
+  h = h.replace(/&([A-Za-z0-9]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("ricardo: an entity the prep does not know: " + w);
+    return w;
+  });
+  const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
+  if (s0 < 0 || e0 < 0) throw new Error("ricardo: Gutenberg's START and END lines are missing");
+  let b = h.slice(s0, e0);
+  const bc = (rx) => (b.match(rx) || []).length;
+  const bwant = (what, n, rx) => { const k = bc(rx); if (k !== n) throw new Error("ricardo: expected " + n + " " + what + ", found " + k); };
+  /* the notes, out of their block after the last chapter */
+  bwant("THE END lines", 1, /<h5><span class="smcap">THE END\.<\/span><\/h5>/g);
+  const fs0 = b.indexOf('<div class="footnote">'), fs1 = b.indexOf('<h5><span class="smcap">THE END.</span></h5>');
+  if (fs0 < 0 || fs1 < fs0) throw new Error("ricardo: the notes do not stand before THE END");
+  const notes = [];
+  pgTakeDivs(b.slice(fs0, fs1), "footnote", (blk) => {
+    const k = /id="Footnote_(\d+)"/.exec(blk);
+    if (!k) throw new Error("ricardo: a note without its anchor: " + blk.slice(0, 80));
+    const n = k[1];
+    blk = blk.replace('id="Footnote_' + n + '"', 'id="Footnote_' + n + "_" + n + '"').replace('href="#FNanchor_' + n + '"', 'href="#FNanchor_' + n + "_" + n + '"');
+    notes.push({ n: +n, html: blk });
+    return "";
+  });
+  if (notes.length !== 65 || notes.some((x, i) => x.n !== i + 1)) throw new Error("ricardo: the notes do not run 1–65");
+  /* two notes are cited from inside another — 29 (a page reference, "Chap. iv. p. 31.") from 28's quotation of Say,
+     and 34 ("See Chap. 10. Book I.", its marker printed "34]") from the end of 33: each is spliced into its parent in
+     square brackets and dropped from the list, as the Kant prep does */
+  for (const [inner, parent] of [[34, 33], [29, 28]]) {
+    const at = notes.findIndex((x) => x.n === inner), pa = notes.findIndex((x) => x.n === parent);
+    const mk = new RegExp('<a name="FNanchor_' + inner + '" id="FNanchor_' + inner + '"></a><a href="#Footnote_' + inner + '" class="fnanchor">' + inner + "\\]?</a>");
+    const txt = /<span class="label">\[\d+\]<\/span><\/a>\s*([\s\S]*?)<\/p><\/div>\s*$/.exec(notes[at].html);
+    if (!mk.test(notes[pa].html) || !txt) throw new Error("ricardo: note " + inner + " is no longer cited from inside note " + parent);
+    notes[pa].html = notes[pa].html.replace(mk, " [" + txt[1].replace(/\s+/g, " ").trim() + "]");
+    notes.splice(at, 1);
+  }
+  if (notes.some((x) => /class="fnanchor"/.test(x.html))) throw new Error("ricardo: a note still cites a note");
+  b = b.slice(0, fs0);
+  /* the contents */
+  bwant("Contents heads", 1, /<h4>CONTENTS\.<\/h4>/g);
+  const c0 = b.indexOf("<h4>CONTENTS.</h4>"), c1 = b.indexOf("<h4>CHAPTER I.</h4>");
+  if (c1 < c0) throw new Error("ricardo: chapter I stands before the contents");
+  b = b.slice(0, c0) + b.slice(c1);
+  /* the divisions */
+  bwant("Preface heads", 1, /<h4>PREFACE\.<\/h4>/g);
+  const HEAD = /<h4>CHAPTER ([IVX]+)(\*?)\.(\*?)<\/h4>\s*(?:<hr \/>\s*)?<h5>([\s\S]*?)<\/h5>/g;
+  bwant("chapter heads", 29 + 2, HEAD);
+  let k = 0, printed = 0;
+  const mark = () => '<hr class="chap" />\n<h3 class="won">' + toRoman(++k) + "</h3>\n";
+  b = b.replace("<h4>PREFACE.</h4>", () => mark() + "<h4>Preface</h4>");
+  b = b.replace(HEAD, (w, r, s1, s2, t) => {
+    const star = !!(s1 || s2);
+    if (!star) printed++;
+    if (r !== toRoman(printed)) throw new Error("ricardo: the chapter after " + toRoman(printed - (star ? 0 : 1)) + " is headed " + r + (star ? "*" : ""));
+    return mark() + "<h4>" + t.replace(/\s+/g, " ").trim() + "</h4>";
+  });
+  if (k !== 32 || printed !== 29) throw new Error("ricardo: " + k + " divisions marked (32 expected), " + printed + " chapter numerals (29 expected)");
+  b += '<hr class="chap" />\n';
+  /* the markers, in James's form */
+  /* 63 anchored markers and two repeats with no anchor (notes 22 and 24, each cited again later in its chapter);
+     one marker's figure is mistyped ("567" for 56), so a marker is keyed by its link, and a figure that differs is counted */
+  const MARK = /(?:<a name="FNanchor_(\d+)" id="FNanchor_\1"><\/a>)?<a href="#Footnote_(\d+)" class="fnanchor">([^<]*)<\/a>/g;
+  bwant("note markers", 65, MARK);
+  let odd = 0;
+  b = b.replace(MARK, (w, a, n, fig) => {
+    if (a && a !== n) throw new Error("ricardo: marker " + n + " carries the anchor of note " + a);
+    if (fig !== n) odd++;
+    return '<a href="#Footnote_' + n + "_" + n + '" class="fnanchor">[' + n + "]</a>";
+  });
+  if (odd !== 1) throw new Error("ricardo: " + odd + " marker(s) whose figure is not its note's, 1 expected");
+  if (/FNanchor_\d+"|href="#Footnote_\d+"/.test(b)) throw new Error("ricardo: a note marker was not rewritten");
+  /* the tables */
+  bwant("centred captions", 2, /<div class="center"><i>[^<]*<\/i>:?<\/div>/g);
+  b = b.replace(/<div class="center">(<i>[^<]*<\/i>:?)<\/div>/g, "<p>$1</p>");
+  bwant("bare table wrappers", 5, /<div>\s*<table\b[\s\S]*?<\/table>\s*<\/div>/g);
+  b = b.replace(/<div>\s*(<table\b[\s\S]*?<\/table>)\s*<\/div>/g, "$1");
+  bwant("tables in the text", 30, /<table\b[\s\S]*?<\/table>/g);
+  b = ricardoTables(b);
+  const nt = notes.reduce((a, x) => a + (x.html.match(/<table\b/g) || []).length, 0);
+  if (nt !== 5) throw new Error("ricardo: " + nt + " tables in the notes, 5 expected");
+  notes.forEach((x) => (x.html = ricardoTables(x.html)));
+  /* each note to the foot of every division one of its markers stands in */
+  const first = b.indexOf('<h3 class="won">I</h3>');
+  const ins = new Map();
+  let twice = 0;
+  for (const x of notes) {
+    const tag = 'href="#Footnote_' + x.n + "_" + x.n + '"';
+    const rules = new Set();
+    for (let at = b.indexOf(tag); at >= 0; at = b.indexOf(tag, at + 1)) {
+      if (at < first) throw new Error("ricardo: note " + x.n + " is cited before the Preface");
+      rules.add(b.indexOf('<hr class="chap" />', at));
+    }
+    if (!rules.size) throw new Error("ricardo: note " + x.n + " is never cited");
+    if (b.split(tag).length > 2) twice++;
+    for (const hr of rules) ins.set(hr, (ins.get(hr) || "") + "\n" + x.html + "\n");
+  }
+  if (twice !== 2) throw new Error("ricardo: " + twice + " notes cited twice, 2 expected");
+  [...ins.keys()].sort((p, q) => q - p).forEach((at) => { b = b.slice(0, at) + ins.get(at) + b.slice(at); });
+  /* the quotations and the drop capitals */
+  bwant("numbered lists", 6, /<div class="blockquot">/g);
+  b = b.replace(/<div class="blockquot">([\s\S]*?)<\/div>/g, "<blockquote>$1</blockquote>");
+  bwant("drop capitals", 31, /<span class="smcap"><big>(?:<b>)?[A-Z](?:<\/b>)?<\/big>[^<]*<\/span>/g);
+  b = b.replace(/<span class="smcap"><big>(?:<b>)?([A-Z])(?:<\/b>)?<\/big>([^<]*)<\/span>/g, "$1$2");
+  b = b.replace(/<span class="smcap">([^<]*)<\/span>/g, "$1");
+  if (/<div\b(?! class="(?:center|footnote)")/.test(b.slice(first))) warn("ricardo: a block the prep does not know is left in the text");
+  return h.slice(0, s0) + b + h.slice(e0);
+}
+
+/* ============================================================
+   RIIS'S HOW THE OTHER HALF LIVES — one Gutenberg file reshaped into the `pgchapters` form     (prep: "riis")
+   ============================================================
+   Dec 2026. Gutenberg ebook 45502 is a proofread transcription of the first edition (Charles Scribner's Sons, New
+   York, 1890), its pictures moved by the transcriber to the nearest paragraph break. This rewrites it into the
+   shape `extractPgChapters` reads, every count checked and THROWING on a mismatch:
+   · TWENTY-EIGHT DIVISIONS: the Preface (`<h2>PREFACE.</h2>`), the Introduction, the 25 chapters and the Appendix,
+     each `<h2>` numeral over a `<span class="subtitle">` title. Every division but the Preface gets a sequential
+     `<h5 id="RIIS_N">` numeral for `chapterHead`, the printed numerals checked as I..XXV first, and its title an
+     `<h4>`, which the reader drops (the tab names it, from `titleOf`).
+   · LOWELL'S VERSES, the book's epigraph, stand on a page of their own between the Preface and page 1, as their
+     own division; they are made the head of the Introduction (Riis's last chapter quotes them back: "the poet,
+     with whose lines I prefaced this book"). The running title over the Introduction goes.
+   · THE NOTES: 27, run 1–27 in one block after the Appendix, bare anchors (`Footnote_12`). Each goes to the foot of
+     the division its marker stands in, in James's anchor form (`Footnote_12_12`). Notes 4 and 17 are cited from
+     pictures' captions — the plan of a tenement of 1863, and the coal-heaver's home in Poverty Gap ("The family in
+     the picture lived above …") — and go with the pictures, checked. Three markers stand in the
+     Appendix's table cells and are kept there.
+   · THE PICTURES (Riis's photographs and the plans) go with their captions: a `figcenter`, a `figleft`, a
+     `figure-container` of two halves, and one plain `<div>` holding the same picture twice (a full and a split
+     version for e-readers) are each made the bare `figcenter` the reader drops.
+   · THE TABLES (the death-rates of the Bend, the rents under white and coloured tenants, the Appendix's statistics)
+     are bare `<table>`s, put in the `<div class="center">` the reader keeps whole; a table's centred caption becomes
+     a head line, and the key under the Bend's table (a `<ul>`) a paragraph, a letter to a line.
+   · VERSE (`poetry-container`, a `<div>` per line) becomes a quotation, a stanza to a paragraph.
+   · PAGE MARKS are `<a class="pagenum">` here; 27 fall inside a word, so each is removed with nothing in its place —
+     but one (page 294) falls between two words with no space either side ("as" | "justly"), and gets one. */
+function riisPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("riis: expected " + n + " " + what + ", found " + k); };
+  const ENT = { mdash: "—", ldquo: "“", rdquo: "”", lsquo: "‘", rsquo: "’", frac12: "½" };
+  h = h.replace(/&([A-Za-z0-9]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("riis: an entity the prep does not know: " + w);
+    return w;
+  });
+  want("division rules", 31, /<hr class="chap" \/>/g);
+  /* the page marks, as the reader's spans; the one between two words keeps a space */
+  want("page marks", 303, /<a class="pagenum" id="Page_\d+" title="\d+"><\/a>/g);
+  want("page marks between two words", 1, /as<a class="pagenum" id="Page_294" title="294"><\/a>justly/g);
+  h = h.replace(/as(<a class="pagenum" id="Page_294" title="294"><\/a>)justly/, "as $1justly");
+  h = h.replace(/<a class="pagenum" id="Page_(\d+)" title="\d+"><\/a>/g, '<span class="pagenum">$1</span>');
+  /* the notes, out of their block; the block's place becomes the rule that closes the Appendix */
+  const fs0 = h.indexOf('<div class="footnotes">');
+  if (fs0 < 0) throw new Error("riis: no FOOTNOTES block");
+  const fs1 = pgDivEnd(h, fs0);
+  const notes = [];
+  for (const m of h.slice(fs0, fs1).matchAll(/<p><a id="Footnote_(\d+)" href="#FNanchor_\1"><span class="label">\[\1\]<\/span><\/a>([\s\S]*?)<\/p>/g))
+    notes.push({ n: +m[1], html: '<div class="footnote"><p><a id="Footnote_' + m[1] + "_" + m[1] + '"></a><a href="#FNanchor_' +
+      m[1] + "_" + m[1] + '"><span class="label">[' + m[1] + "]</span></a>" + m[2] + "</p></div>" });
+  if (notes.length !== 27 || notes.some((x, i) => x.n !== i + 1)) throw new Error("riis: the notes do not run 1–27");
+  h = h.slice(0, fs0) + '<hr class="chap" />\n' + h.slice(fs1);
+  want("note markers", 27, /<a id="FNanchor_(\d+)" href="#Footnote_\1" class="fnanchor">\[\1\]<\/a>/g);
+  /* notes 4 and 17 are on pictures' captions and go with the pictures */
+  const onCaption = [];
+  h = h.replace(/(<div class="caption">[^<]*)<a id="FNanchor_(\d+)" href="#Footnote_\2" class="fnanchor">\[\2\]<\/a>/g, (w, cap, k) => { onCaption.push(+k); return cap; });
+  if (onCaption.join() !== "4,17") throw new Error("riis: expected notes 4 and 17 on a caption, found " + (onCaption.join() || "none"));
+  h = h.replace(/<a id="FNanchor_(\d+)" href="#Footnote_\1" class="fnanchor">\[\1\]<\/a>/g,
+    (w, k) => '<a href="#Footnote_' + k + "_" + k + '" class="fnanchor">[' + k + "]</a>");
+  const ins = new Map();
+  for (const x of notes) {
+    if (onCaption.includes(x.n)) continue;
+    const at = h.indexOf('href="#Footnote_' + x.n + "_" + x.n + '"');
+    if (at < 0) throw new Error("riis: note " + x.n + " is never cited");
+    const hr = h.indexOf('<hr class="chap" />', at);
+    if (hr < 0) throw new Error("riis: no rule after note " + x.n + "'s marker");
+    ins.set(hr, (ins.get(hr) || "") + "\n" + x.html + "\n");
+  }
+  [...ins.keys()].sort((a, b) => b - a).forEach((at) => { h = h.slice(0, at) + ins.get(at) + h.slice(at); });
+  /* the heads */
+  want("Preface heads", 1, /<h2>PREFACE\.<\/h2>/g);
+  h = h.replace(/<h2>PREFACE\.<\/h2>/, '<h4 id="PREFACE">PREFACE</h4>');
+  const intro = /<hr class="chap" \/>\s*<p><span class="pagenum">1<\/span><\/p>\s*<p class="titlepage large">HOW THE OTHER HALF LIVES\.<\/p>\s*<h2><em>INTRODUCTION\.<\/em><\/h2>/;
+  if (!intro.test(h)) throw new Error("riis: the Introduction's head is not where it was");
+  h = h.replace(intro, "");
+  want("epigraphs", 1, /<hr class="chap" \/>\s*<div class="poetry-container">\s*<div class="poetry">\s*<div class="stanza">\s*<div class="line">“With gates of silver/g);
+  h = h.replace(/(<hr class="chap" \/>)(\s*<div class="poetry-container">\s*<div class="poetry">\s*<div class="stanza">\s*<div class="line">“With gates of silver)/,
+    '$1\n<h5 id="RIIS_I">I</h5>\n<h4>INTRODUCTION</h4>$2');
+  let k = 1, printed = 0;
+  h = h.replace(/<h2>(CHAPTER ([IVX]+)\.|APPENDIX\.)<br \/>\s*<span class="subtitle">([\s\S]*?)<\/span><\/h2>/g, (w, hd, r, t) => {
+    if (r && r !== toRoman(++printed)) throw new Error("riis: chapter " + printed + " is headed " + r);
+    return '<h5 id="RIIS_' + toRoman(++k) + '">' + toRoman(k) + "</h5>\n<h4>" + t.replace(/\s+/g, " ").trim() + "</h4>";
+  });
+  if (printed !== 25 || k !== 27) throw new Error("riis: " + printed + " chapters and " + (k - 1 - printed) + " appendix read, 25 and 1 expected");
+  want("heads left (the contents, the list of illustrations, the transcriber's note: outside every division)", 3, /<h2>/g);
+  /* the pictures */
+  want("figures", 41, /<div class="figcenter">/g);
+  want("pictures set twice", 1, /<div>\s*<a id="i\d+"><\/a>\s*<div class="fullimage">/g);
+  h = h.replace(/<div>(?=\s*<a id="i\d+"><\/a>\s*<div class="fullimage">)/, '<div class="riis-twice">');
+  h = pgTakeDivs(h, "riis-twice|figure-container|figleft", () => '<div class="figcenter"></div>');
+  want("figures after", 45, /<div class="figcenter">/g);
+  /* the tables, their captions and the key */
+  want("table captions", 4, /<p class="center(?: smcap)?">/g);
+  h = h.replace(/<p class="center(?: smcap)?">([\s\S]*?)<\/p>/g, (w, t) => "<h6>" + t.replace(/\s+/g, " ").trim() + "</h6>");
+  want("lists", 1, /<ul>/g);
+  h = h.replace(/<ul>([\s\S]*?)<\/ul>/g, (w, b) =>
+    "<p>" + [...b.matchAll(/<li>([\s\S]*?)<\/li>/g)].map((m) => m[1].trim()).join("<br>") + "</p>");
+  want("tables", 12, /<table\b/g);
+  h = h.replace(/<table\b[\s\S]*?<\/table>/g, (t) => '<div class="center">' + t + "</div>");
+  /* verse */
+  want("verse blocks", 4, /<div class="poetry-container">/g);
+  h = pgTakeDivs(h, "poetry-container", (blk) => {
+    const st = blk.includes('class="stanza"') ? blk.split('<div class="stanza">').slice(1) : [blk];
+    const paras = st.map((s) => [...s.matchAll(/<div class="line">([\s\S]*?)<\/div>/g)].map((m) => m[1].replace(/\s+/g, " ").trim()).join("<br>"));
+    if (paras.some((p) => !p)) throw new Error("riis: a verse block with an empty stanza: " + blk.slice(0, 80));
+    return "<blockquote>" + paras.map((p) => "<p>" + p + "</p>").join("") + "</blockquote>";
+  });
+  want("verse lines left", 0, /<div class="line">/g);
+  return h;
+}
+/* A bare table into the centred block `extractPgChapters` keeps (or, in a note, sets a row to a line), the paragraph
+   inside a cell unwrapped. */
+function ricardoTables(s) {
+  return s.replace(/<table\b[\s\S]*?<\/table>/g, (t) => '<div class="center">' +
+    t.replace(/<(td|th)\b([^>]*)>([\s\S]*?)<\/\1>/g, (w, tg, at, inner) => "<" + tg + at + ">" + inner.replace(/<\/?p\b[^>]*>/g, " ") + "</" + tg + ">") + "</div>");
+}
+
+/* ============================================================
+   MALTHUS'S ESSAY ON POPULATION — a Gutenberg file reshaped into the `pgchapters` form     (prep: "malthus")
+   ============================================================
+   Dec 2026. Gutenberg ebook 4239 is the first edition of 1798, in an old HTML file: upper-case tags, every
+   division an `<H3 ALIGN="center">` ("Preface", "CHAPTER 1" … "CHAPTER 19", the chapter numbers in figures),
+   a `<BR>` between paragraphs, and no notes. This rewrites it into the shape `extractPgChapters` reads, every
+   step counted and throwing on a mismatch:
+   · TWENTY DIVISIONS: the Preface and the nineteen chapters, each opened by `<hr class="chap" />` and a
+     sequential `<h3 class="won">` numeral; the chapter numbers are read as a run 1..19 before they go. The
+     title page above the Preface is left out.
+   · EACH CHAPTER'S SUMMARY — the dash-separated list of its matters, `<P CLASS="intro">` under its head — is
+     set as a head line (`<h6>`, which the reader keeps as `bk-head`), as the Origin's argument is.
+   · THE VERSE (two couplets, Shakespeare's and Pope's, `<P CLASS="poem">`) becomes a quotation, lines kept.
+   · THE FOUR TABLES of chapter 7 (Süssmilch's figures through Price) are `<PRE>` art aligned by spaces, each
+     with Price's remark in quotation marks under it inside the same block. Each becomes a `center` table —
+     its title row, its head row (the two "Proportion" columns joined from their three lines) and its rows,
+     every row read by one pattern and counted — and the remark a paragraph after it. */
+function malthusPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("malthus: expected " + n + " " + what + ", found " + k); };
+  h = h.replace(/<(\/?)([A-Za-z][A-Za-z0-9]*)/g, (w, sl, t) => "<" + sl + t.toLowerCase());
+  h = h.replace(/&([A-Za-z0-9]+);/g, (w, k) => {
+    if (k === "mdash") return "—";
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("malthus: an entity the prep does not know: " + w);
+    return w;
+  });
+  const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
+  if (s0 < 0 || e0 < 0) throw new Error("malthus: Gutenberg's START and END lines are missing");
+  let b = h.slice(s0, e0);
+  want("Preface heads", 1, /<h3 ALIGN="center">\s*Preface\s*<\/h3>/g);
+  want("chapter heads", 19, /<a NAME="chap\d+"><\/a>\s*<h3 ALIGN="center">\s*CHAPTER \d+\s*<\/h3>/g);
+  want("chapter summaries", 20, /<p CLASS="intro">/g);   // the title page's, and one per chapter
+  want("verse paragraphs", 2, /<p CLASS="poem">/g);
+  want("tables", 4, /<pre STYLE="margin-left: 5%">/g);
+  let k = 0;
+  const mark = () => '<hr class="chap" />\n<h3 class="won">' + toRoman(++k) + "</h3>\n";
+  b = b.replace(/<h3 ALIGN="center">\s*Preface\s*<\/h3>/, () => mark());
+  b = b.replace(/<a NAME="chap(\d+)"><\/a>\s*<h3 ALIGN="center">\s*CHAPTER (\d+)\s*<\/h3>\s*<p CLASS="intro">([\s\S]*?)<\/p>/g, (w, a, r, sum) => {
+    if (+a !== k || +r !== k) throw new Error("malthus: chapter " + k + " is headed " + r);
+    return mark() + "<h6>" + sum.replace(/\s+/g, " ").trim() + "</h6>\n";
+  });
+  if (k !== 20) throw new Error("malthus: " + k + " divisions marked, 20 expected");
+  /* the title page, which stands before the Preface, is outside every division; drop its block so no head is left */
+  const at0 = b.indexOf('<h3 class="won">I</h3>');
+  if (/<p CLASS="intro">/.test(b.slice(at0))) throw new Error("malthus: a chapter summary was not taken");
+  b = b.replace(/<p CLASS="poem">([\s\S]*?)<\/p>/g, (w, t) =>
+    "<blockquote><p>" + t.split(/<br>/).map((x) => x.replace(/\s+/g, " ").trim()).filter(Boolean).join("<br>") + "</p></blockquote>");
+  /* the tables */
+  let rows = 0;
+  b = b.replace(/<pre STYLE="margin-left: 5%">\n([\s\S]*?)<\/pre>/g, (w, t) => {
+    const lines = t.split("\n");
+    const title = lines.shift().trim();
+    const q = t.indexOf('"');
+    if (q < 0) throw new Error("malthus: the table " + title + " has no remark under it");
+    const remark = t.slice(q).replace(/\s+/g, " ").trim();
+    const grid = t.slice(0, q).split("\n").slice(1).filter((x) => x.trim());
+    const head = grid.filter((x) => !/\d{4}\s/.test(x)), data = grid.filter((x) => /\d{4}\s/.test(x));
+    if (head.length !== 3) throw new Error("malthus: the table " + title + " has " + head.length + " head lines, 3 expected");
+    const first = /Annual Average/.test(head[1]) ? "Annual Average" : "";
+    const tr = (cells, tag) => "<tr>" + cells.map((c) => "<" + tag + ">" + c + "</" + tag + ">").join("") + "</tr>";
+    const body = data.map((x) => {
+      const m = /^\s*(\d+ [Yy]rs to \d{4})\s+([\d,]+)\s+([\d,]+)\s+([\d,]+)\s+(\d+ to \d+)\s+(\d+ to \d+)\s*$/.exec(x);
+      if (!m) throw new Error("malthus: a row of " + title + " the pattern does not read: " + x);
+      rows++;
+      return tr(m.slice(1), "td");
+    });
+    return '<div class="center"><table>' +
+      '<tr><th colspan="6">' + title + "</th></tr>" +
+      tr([first, "Births", "Burials", "Marriages", "Proportion of Births to Marriages", "Proportion of Births to Burials"], "th") +
+      body.join("") + "</table></div>\n<p>" + remark + "</p>";
+  });
+  if (rows !== 13) throw new Error("malthus: " + rows + " table rows read, 13 expected");
+  /* the breaks between paragraphs and the date line's own break; then Gutenberg's closing lines, in a <pre> before the END line */
+  b = b.replace(/(?:<br>\s*)+(?=<p\b|<blockquote|<div|<hr|<a |$|<pre>)/g, "").replace(/<br>\s*<\/p>/g, "</p>");
+  want("closing lines", 1, /<pre>\s*End of the Project Gutenberg EBook/g);
+  b = b.slice(0, b.search(/<pre>\s*End of the Project Gutenberg EBook/));
+  b = b.replace(/<p CLASS="noindent">/g, "<p>").replace(/<a NAME="[^"]*"><\/a>/g, "");
+  if (/<(?:pre|h[1-5])\b/.test(b.slice(b.indexOf('<h3 class="won">I</h3>') + 20).replace(/<h3 class="won">[IVX]+<\/h3>/g, "")))
+    warn("malthus: a head or a <pre> is left inside the text");
   return h.slice(0, s0) + b + '<hr class="chap" />\n' + h.slice(e0);
 }
 
@@ -49227,7 +51588,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +
@@ -50193,6 +52554,8 @@ async function fetchEnglish() {
     if (BOOK.prep === "rights") h = rightsPrep(h, warn);
     if (BOOK.prep === "ebbinghaus") h = ebbinghausPrep(h, warn);
     if (BOOK.prep === "megasthenes") h = megasthenesPrep(h, warn);
+    if (BOOK.prep === "capital") h = capitalPrep(h, warn);
+    if (BOOK.prep === "nietzsche") h = nietzschePrep(h, warn);
     if (BOOK.prep === "manifesto") { MANIFESTO_BASE_PART = n === 1 ? "preface" : "opening"; h = manifestoPrep(h, pageNames[0], warn); }
     /* THE CHAPTER'S OWN PRINTED HEAD, read and then removed, for an edition whose titles are only on
        the chapter pages — see sanKuoHead for why the contents pages are the worse reading. It runs on
@@ -50256,6 +52619,7 @@ async function fetchEnglish() {
       // the tables painePrep stashed, put back after the tag stripper, which keeps no table tags
       if (BOOK.prep === "paine") html = html.replace(/<p>\s*@@TVT(\d+)@@\s*<\/p>/g, (m, k) => TREATY_STASH[+k]);
       if (BOOK.prep === "ebbinghaus") html = ebbinghausFinish(html);
+      if (BOOK.prep === "capital") html = capitalFinish(html, warn);
       if (keep) html = pruneNotes(html, keep);
       if (BOOK.prep === "leviathan") {
         const got = liftSidenotes(html, warn);
@@ -50796,6 +53160,13 @@ function writeEnglish(chapters, warnings) {
     }
   }
   if (BOOK.prep === "ebbinghaus") console.log("  ebbinghaus: " + JSON.stringify(EBB));
+  if (BOOK.prep === "capital") console.log("  capital: " + JSON.stringify(CAPITAL));
+  if (BOOK.prep === "nietzsche" && !NIETZSCHE.marks) console.log("  nietzsche: every page read from cache (the numbers were read when it was filled)");
+  else if (BOOK.prep === "nietzsche") {
+    console.log("  nietzsche: " + NIETZSCHE.marks + " aphorism number(s) read");
+    for (const [before, read, printed] of BOOK.aphorismSlips || [])
+      console.log("    slip " + read + " → " + printed + " (after " + before + "): " + (NIETZSCHE.slips[before + ">" + read] ? "fired" : "DID NOT FIRE"));
+  }
   if (BOOK.prep === "megasthenes" && MEG_LISTS.pages) console.log("  megasthenes: " + MEG_LISTS.pages + " page(s) with two note lists made one (" + MEG_LISTS.notes + " notes)");
   if (BOOK.prep === "megasthenes") console.log("  megasthenes: " + MEG_STAT.heads + " head line(s), " + MEG_STAT.prose +
     " indented paragraph(s) set as prose, " + MEG_STAT.num + " opening number line(s) and " + MEG_STAT.title + " repeated title(s) dropped, " + MEG_STAT.caps + " head(s) in capitals set in title case");
@@ -50803,6 +53174,8 @@ function writeEnglish(chapters, warnings) {
     console.log("  " + FIGS_DROPPED + " figure(s) dropped");
     if (!FIGS_DROPPED) warnings.push("dropFigures is declared and no figure was found");
   }
+  // counted only on a fetch: a cached run re-applies fixes/reFixes, not cleanBody
+  if (BOOK.dropScores) console.log("  " + SCORES_DROPPED + " bar(s) of music dropped, the words of " + SCORE_WORDS_KEPT + " kept");
   /* WHAT THE ESCAPED-TAG RULE TOOK OUT, named rather than counted (Sep 2026, batch E45). It is the
      one pass in this file that removes text from every book on the shelf without a row in any entry
      declaring it, so a run that removes something must say what: eight tags in three books when it

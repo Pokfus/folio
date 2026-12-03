@@ -35,15 +35,27 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1500", released: "2026-12-03T16:45Z" };
+window.FOLIO_VERSION = { v: "1.1516", released: "2026-12-03T17:42Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 28 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 41 new books; battle overviews",
     items: [
+      "W. E. B. Du Bois's <b>The Souls of Black Folk</b> joins the Library: the Forethought, all fourteen essays and the After-thought, in the edition of 1903.",
+      "Henry David Thoreau's <b>Walden</b> joins the Library, in its first edition of 1854, with his accounts set out as tables.",
+      "Henry David Thoreau's <b>Civil Disobedience</b> joins the Library, in its first printing of 1849 as <i>Resistance to Civil Government</i>.",
+      "Ulysses S. Grant's <b>Personal Memoirs</b> joins the Library: both volumes of 1885–86, from boyhood and the Mexican War to Appomattox.",
+      "The Seneca Falls <b>Declaration of Sentiments</b> of 1848 joins the Library, with the convention's twelve resolutions, checked against the printed page.",
+      "Frederick Jackson Turner's <b>The Significance of the Frontier in American History</b> (1893) joins the Library, with his 54 notes.",
+      "Upton Sinclair's <b>The Jungle</b>, his 1906 novel of the Chicago stockyards, joins the Library in its first edition.",
+      "Jacob A. Riis's <b>How the Other Half Lives</b> joins the Library: his 1890 study of New York's tenements, with its tables and notes.",
+      "Karl Marx's <b>Capital</b>, Volume I, joins the Library in Moore and Aveling's translation, edited by Engels, with its notes and tables.",
+      "The <b>Politics: East Asia</b> and <b>The EU as an External Power</b> collections have been removed, with their 512 cards; their glossary terms stay.",
+      "Thomas Robert Malthus's <b>Essay on the Principle of Population</b> joins the Library, in its first edition of 1798.",
       "Nietzsche's <b>Thus Spake Zarathustra</b> joins the Library: the Prologue and all eighty discourses, in Thomas Common's translation of 1909.",
       "Sorted by date, the Library now gives <b>every century BCE its own section</b>, as it already did for every century CE.",
+      "Nietzsche's <b>Beyond Good and Evil</b> joins the Library in Helen Zimmern's 1907 translation, its 296 numbered sections kept.",
       "Megasthenes' <b>Indica</b> joins the Library: the fragments of his account of Mauryan India, with Arrian's Indika, in McCrindle's translation of 1877.",
       "In the Library, a text whose author is not known now names its author as <b>Unknown</b> rather than Anonymous.",
       "Gregory of Tours' <b>History of the Franks</b> joins the Library in Ernest Brehaut's 1916 selections, checked against five scans of the printing.",
@@ -63,6 +75,7 @@ window.CHANGELOG = [
       "<b>The Code of Hammurabi</b>, the Babylonian king's laws with their prologue and epilogue, joins the Library in L. W. King's translation.",
       "Gandhi's <b>Hind Swaraj</b>, in his own English translation of 1910, joins the Library.",
       "Harriet Jacobs's <b>Incidents in the Life of a Slave Girl</b>, in its first edition of 1861, joins the Library.",
+      "Booker T. Washington's <b>Up from Slavery</b>, in its first edition of 1901, joins the Library.",
       "Josephus's <b>Jewish War</b> and <b>Antiquities of the Jews</b> join the Library, in William Whiston's translation of 1737 with his notes.",
       "Edward Gibbon's <b>Decline and Fall of the Roman Empire</b>, all six volumes in Milman's edition with its notes, joins the Library.",
       "<b>Ashoka's edicts</b> join the Library: 81 inscriptions in E. Hultzsch's 1925 translation, read off scans of the printing.",
@@ -78,6 +91,7 @@ window.CHANGELOG = [
       "Adam Smith's <b>The Wealth of Nations</b> joins the Library, complete in its five Books, from Nelson's one-volume edition of 1852.",
       "Einhard's <b>Life of Charlemagne</b>, by a courtier who knew the emperor, joins the Library in A. J. Grant's 1905 translation with his notes.",
       "John Locke's <b>Second Treatise of Government</b> joins the Library, in the text of the 1764 edition, with his Preface and notes.",
+      "David Ricardo's <b>On the Principles of Political Economy, and Taxation</b> joins the Library, in its first edition of 1817, with his notes.",
       "<b>59 new glossary terms</b> for World History, Ancient Greece, Rome and Egypt cards and the Romance of the Three Kingdoms, with links on 11 cards.",
       "Atlas windows no longer draw one place twice under two names, and events and objects now stand inside their city's dot.",
       "Seven cards get new pictures, map windows, wording or dating rows, and \u2018eyes\u2019 is glossed only in Biology.",
@@ -89,6 +103,7 @@ window.CHANGELOG = [
       "On vocabulary cards, the <b>forms and conjugation table</b> now sits right above the example sentences.",
       "Pinyin such as <b>xī</b> no longer shows the dot of the i under the tone mark.",
       "The <b>Collection / All</b> switch on card maps no longer cuts off the chosen option's outline at its corners.",
+      "<b>100 cards gain a picture</b> across Russia, India, the United States, Astronomy, Korea, Biology, Palaeontology, Japan, Psychology and the Second World War.",
     ],
   },
   {
@@ -109,7 +124,7 @@ window.CHANGELOG = [
       "A card's <b>historical map</b> no longer redraws itself over and over while its shading loads, so the card stays responsive.",
       "William Bradford's <b>Of Plymouth Plantation</b>, <b>The Federalist Papers</b> (all 85, in Dawson's 1863 edition) and <b>The Journals of Lewis and Clark</b> join the Library.",
       "<b>100 new cards</b> in the India collection, from the northern kingdoms and the Deccan to the Pallavas, the Cholas and the later Pandyas, with 99 new glossary terms.",
-      "<b>305 cards gain a picture</b> across Ancient Egypt, Russia, Japan, India, Astronomy, the United States, Korea, Psychology, Biology, Palaeontology and the Second World War.",
+      "<b>405 cards gain a picture</b> across Ancient Egypt, Russia, Japan, India, Astronomy, the United States, Korea, Psychology, Biology, Palaeontology and the Second World War.",
       "<b>100 glossary terms gain a picture</b>: pharaohs, gods, emperors, writers, battles, temples, planets and moons.",
     ],
   },

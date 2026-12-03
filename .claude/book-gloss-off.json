@@ -759,6 +759,18 @@
    "offIn": [
    ]
   },
+  "turner-frontier": {
+   "off": [
+    ["Palatine_Hill", "'the Palatine Germans' — the Rhineland Palatinate, not the Roman hill"],
+    ["Council", "'Council Bluffs', the Iowa city — not a state's council"],
+    ["Rhodes", "James Ford Rhodes, the historian, and his 'History of the United States' — not the island"],
+    ["Clay", "Henry Clay, 'Harry of the West' — not the sediment"],
+    ["Providence", "divine Providence — not the city in Rhode Island"],
+    ["Madison", "James Madison — not the city in Wisconsin"]
+   ],
+   "offIn": [
+   ]
+  },
   "fdr-fireside-chats-speeches": {
    "off": [
     ["Commonwealth_of_Nations", "the Commonwealth Club of San Francisco, and the Commonwealth of the Philippines (1941) — never the British Commonwealth"],
@@ -823,6 +835,86 @@
     ["Dover", "'stopped at Dover' — the English port, not the capital of Delaware (off in four books)"]
    ],
    "offIn": [
+   ]
+  },
+  "grant-personal-memoirs": {
+   "off": [
+    ["Providence", "God's providence ('Providence ruled differently'), not the city in Rhode Island"],
+    ["Augusta", "Augusta, Georgia — not the capital of Maine"],
+    ["Dover", "Dover, Tennessee, beside Fort Donelson — not Delaware's capital"],
+    ["Bird", "Bird's Point, Missouri, opposite Cairo"],
+    ["Concord", "the battles of Concord and Lexington — Concord, Massachusetts, not New Hampshire's capital"],
+    ["Castle", "the Castle of Perote, a fort"],
+    ["Lyon", "Captain Nathaniel Lyon, not the French city"],
+    ["Paris", "Paris, Tennessee"],
+    ["Silver", "the transport Silver Wave"],
+    ["Commonwealth_of_Nations", "the Commonwealth of Virginia"],
+    ["Water", "the Black Water (Blackwater River), Virginia"],
+    ["Georgetown,_Guyana", "Georgetown, Ohio, where Grant grew up"],
+    ["Constitution", "the Constitution of the United States, not the general idea of a constitution"],
+    ["Rome", "Rome, Georgia"],
+    ["Guangzhou", "the Canton road, Mississippi"],
+    ["Cedar", "Cedar Creek, Virginia"],
+    ["Santiago", "Brazos Santiago, at the mouth of the Rio Grande"],
+    ["Carthage", "Carthage, Louisiana, on the Mississippi"],
+    ["Athens", "Athens, Alabama"],
+    ["Dublin", "Dublin, Virginia, on the Virginia and Tennessee Railroad"],
+    ["Dallas", "Dallas, Georgia"],
+    ["Jericho", "Jericho Bridge on the North Anna, Virginia"],
+    ["Bernard_Montgomery", "Montgomery County, Pennsylvania, and Montgomery, Alabama — not the field marshal of 1887–1976"],
+    ["Bern", "New Bern, North Carolina"],
+    ["Manchester", "Manchester, Virginia, opposite Richmond"],
+    ["Noah", "Noah Grant, his great-grandfather"],
+    ["Greece", "'it was Greek to me', a saying"],
+    ["Academy", "the Military Academy at West Point, not Plato's"],
+    ["Augur", "General Christopher C. Augur"],
+    ["San_Juan", "San Juan de Ulloa, the fort at Vera Cruz"],
+    ["Kingdom_of_Judah", "Lieutenant Judah of the 4th infantry"],
+    ["Horace", "Captain Horace Brooks, not the Roman poet"],
+    ["Clay", "Mr. (Henry) Clay, the Whig statesman, not the sediment"],
+    ["Hannibal", "the Hannibal and St. Joe Railroad, Missouri"],
+    ["Palmyra", "Palmyra, Missouri"],
+    ["Madrid", "New Madrid, Missouri"],
+    ["Alps", "the steamer Alps"],
+    ["Moon", "Moon Lake, Mississippi"],
+    ["Hartford", "Farragut's flagship Hartford"],
+    ["New_Carthage", "New Carthage, Louisiana"],
+    ["Utica,_Tunisia", "Utica, Mississippi"],
+    ["Trenton", "Trenton, Georgia"],
+    ["Sparta", "Sparta, Tennessee"],
+    ["Cyrus_the_Great", "Captain Cyrus B. Comstock"],
+    ["Isaac_Newton", "General John Newton's division"],
+    ["Rice", "General J. C. Rice"],
+    ["Alexandria", "the Orange and Alexandria Railroad, Virginia"],
+    ["Powhatan_(Native_American_leader)", "Powhatan Station on the Danville Railroad"],
+    ["Battle_of_Waterloo", "Waterloo, Alabama"],
+    ["Jerusalem", "the Jerusalem Plank Road, Virginia"],
+    ["Iron", "Ironton, Missouri"],
+    ["York", "'NEW YORK' in a date line, and the York River, Virginia"],
+    ["Kingston", "Kingston, Tennessee and Georgia — not Jamaica's capital"],
+    ["Florence", "Florence, Alabama"],
+    ["Grenada", "Grenada, Mississippi"],
+    ["Wilmington_(Delaware)", "Wilmington, North Carolina"],
+    ["Bridgeport_(Connecticut)", "Bridgeport on the Big Black River, Mississippi, and Bridgeport, Alabama"],
+    ["Dalton_(unit)", "Dalton, Georgia"],
+    ["Stanley,_Falkland_Islands", "General David S. Stanley"],
+    ["Savanna", "Savannah, Tennessee and Georgia — not a grassland"],
+    ["Simón_Bolívar", "Bolivar, Tennessee"],
+    ["Christianity", "'Christian names', first names"],
+    ["Quakers", "'Quaker guns', logs mounted to look like cannon"],
+    ["Democracy", "the Free-Soil Democracy, a party"],
+    ["Autocracy", "the steamer Autocrat"],
+    ["Common_sunflower", "the Big Sunflower River, Mississippi"],
+    ["Hernando_de_Soto", "the boat De Soto"],
+    ["Chickasaw", "Chickasaw Bayou, Mississippi"],
+    ["Cairo", "Cairo, Illinois — not Egypt's capital"],
+    ["Corinth", "Corinth, Mississippi — not the Greek city"],
+    ["Johannes_Gutenberg", "Project Gutenberg, in the front matter"]
+   ],
+   "offIn": [
+    ["Napoleon", [32], "Napoleon, Arkansas, at the mouth of the Arkansas River; the Napoleon of chapters LIX and the Conclusion is right"],
+    ["Egypt", [73], "Egypt, Mississippi, a station; the Khedive of Egypt in chapter XIV is right"],
+    ["Richmond", [33], "Richmond, Louisiana, three of the chapter's four; the Virginia capital of every other chapter is right"]
    ]
   },
   "hamlet": {
@@ -957,7 +1049,34 @@
    "offIn": [
    ]
   },
-  "jacobs-incidents": {
+  "washington-up-from-slavery": {
+   "off": [
+    ["Providence", "divine providence ('how Providence so often uses men and institutions') — not the city in Rhode Island"],
+    ["Greece", "'Greek and Latin learning' is the language as a school subject — not the country"],
+    ["Council", "the Common Council and City Council of Charleston and Richmond — not a general entry on councils"],
+    ["Israel", "the 'Children of Israel' making bricks without straw, biblical — not the modern state"],
+    ["Augusta", "Augusta, Georgia — not the capital of Maine"],
+    ["Water", "'Water, water; we die of thirst!', a ship's signal in the Atlanta address — not the substance's entry"],
+    ["Bernard_Montgomery", "Montgomery, Alabama's capital — not the British field marshal"],
+    ["Anglo-Saxon_England", "'Anglo-Saxon' is 1900's word for white Americans of English descent — not the kingdoms before 1066"],
+    ["Santiago", "Santiago de Cuba, stormed in 1898 — not the capital of Chile"],
+    ["Ovation", "'Ovation after ovation', applause — not the Roman lesser triumph"],
+    ["Federation", "the Federation of Southern Coloured Women's Clubs — not a political union of states"],
+    ["Horace", "General Horace Porter, the American ambassador in Paris — not the Roman poet"],
+    ["Ireland", "Archbishop John Ireland of St Paul — not the country"],
+    ["Luxembourg", "the Luxembourg Palace's gallery in Paris — not the country"],
+    ["Crystal", "the Crystal Palace in London — not the solid"],
+    ["Stanley,_Falkland_Islands", "Sir Henry M. Stanley, the explorer — not the Falklands' capital"],
+    ["Overseer", "Harvard's Board of Overseers — not a plantation overseer"],
+    ["Chief_Executive_of_Hong_Kong", "'the Chief Executive of the Nation' is the President of the United States — not Hong Kong's office"],
+    ["Constitutional_Convention_(United_States)", "the Louisiana State Constitutional Convention of 1898 — not the federal convention of 1787"],
+    ["Academy", "the Academy of Music, a hall in Richmond — not Plato's school"],
+    ["Cambridge", "Cambridge, Massachusetts, Harvard's seat — not the English city"]
+   ],
+   "offIn": [
+   ]
+  },
+ "jacobs-incidents": {
    "off": [
     ["Flint", "Dr. Flint, Linda's master (the book's name for James Norcom) — not the stone"],
     ["Providence", "divine providence ('A kind Providence interposed') — not the city in Rhode Island"],
@@ -1592,6 +1711,15 @@
     ["Muses", [10], "\"Muse then on these things\" is the verb to muse at the head of a sentence; in ch11 the Muses are the goddesses and right"]
    ]
   },
+  "malthus-population": {
+   "off": [
+    ["Sound", "'Sound philosophy', 'Sound reasoning and truth' (Godwin's phrase) — the adjective, not sound waves"],
+    ["Providence", "'the ways of Providence' — God's providence, not the capital of Rhode Island"],
+    ["Turkey", "'Turkey' and 'the Turkish dominions' (1798) — the Ottoman Empire, not the republic of 1923"]
+   ],
+   "offIn": [
+   ]
+  },
   "megasthenes-indica": {
    "off": [
     ["India", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
@@ -1656,6 +1784,16 @@
    "offIn": [
     ["Yao", [3], "here it is Chih Po Yao (Zhi Bo Yao, the Jin minister destroyed in 453 BCE) — not the sage-king"],
     ["Shang_dynasty", [3, 46, 47], "'Shang of Chung Shan' (a ruler), the place 'Shang Yen' and the disciple 'Kung Shang Kuo' — not the dynasty"]
+   ]
+  },
+  "nietzsche-beyond-good-and-evil": {
+   "off": [
+    ["Latin", "'the Latin races' — the Romance-speaking peoples, not the language"],
+    ["Semitic_languages", "'the anti-Semitic folly', 'the anti-Semitic bawlers' — hostility to the Jews, not the language family"],
+    ["Stoa", "'Nature according to the Stoa' — the Stoic school, not the colonnade"],
+    ["Spring_and_Autumn_period", "'a portentous simultaneousness of Spring and Autumn' — the seasons, not the Chinese period"],
+    ["Helen_of_Troy", "'Helen Zimmern's translation' (the About page) — the translator, not Helen of Troy"],
+    ["Genealogy", "'On the Genealogy of Morality' (the About page) — Nietzsche's book, not a record of descent"]
    ]
   },
   "novgorod-chronicle": {
@@ -2382,6 +2520,24 @@
    "offIn": [
    ]
   },
+  "sinclair-jungle": {
+   "off": [
+    ["Commonwealth_of_Nations", "Lloyd's book 'Wealth versus Commonwealth' and the socialists' 'Coöperative Commonwealth' — not the association of states"],
+    ["Paris", "'plaster of Paris', the material — not the city"],
+    ["Horse", "'the One-Horse Shay', Holmes's poem of a carriage that falls to pieces all at once — not the animal"],
+    ["Castle", "'Dream Castles', a name painted on a dance hall — not a lord's fortified home"],
+    ["Goat", "'the Office Goat', a nickname in a socialist paper — not the animal"],
+    ["Hor-Aha", "'Aha!', a drunken exclamation — not the Egyptian king"],
+    ["Ka_(Egyptian_soul)", "'Kas yra?', Lithuanian for 'what is it?' — not the Egyptian life force"],
+    ["Providence", "'a merciful Providence', divine providence — not the city in Rhode Island"],
+    ["Troy", "'toiled like a Trojan', an idiom — not the ancient city"],
+    ["Greek_fire", "'liquid fire' leaping from the steel mill's caldrons — not the Byzantine weapon"],
+    ["Federation", "'a Civic Federation decoy-duck', the National Civic Federation, a body of employers and union leaders — not a union of states"]
+   ],
+   "offIn": [
+    ["Kansas_(state)", [2, 20, 23, 26], "'Kansas City', the packing centre on the Missouri — the city, not the state (chapters 30 and 31 name the state)"]
+   ]
+  },
   "stowe-uncle-toms-cabin": {
    "off": [
     ["Starets", "'old Elder Robbins', a preacher whose psalm a slave boy mimics — not the Orthodox elder"],
@@ -2788,6 +2944,30 @@
     ["Rhine", [18,51], "Rhine wine"]
    ]
   },
+  "thoreau-walden": {
+   "off": [
+    ["Concord", "Concord, Massachusetts, Thoreau's town, throughout — not the capital of New Hampshire"],
+    ["Cambridge", "'Cambridge College', Harvard, in Cambridge, Massachusetts — not the English university town"],
+    ["Salem", "'some Salem harbor', the port in Massachusetts — not the capital of Oregon"],
+    ["Providence", "Johnson's 'Wonder-Working Providence', a book's title — not the city in Rhode Island"],
+    ["Flint", "Flint's (or Flints') Pond, named for a family of Lincoln — not the stone"],
+    ["Raleigh", "'as Raleigh rhymes it', Sir Walter Raleigh — not the capital of North Carolina"],
+    ["Jersey", "'a Jersey shore', the coast of New Jersey — not the Channel Island"],
+    ["Guinea", "'a Guinea Negro', from the Guinea coast of West Africa — not the modern country"],
+    ["Gold", "'Gold Coast and Slave Coast', a coast's name — not the metal"],
+    ["Israel", "'this proverb in Israel', Ezekiel's ancient Israel — not the modern country"],
+    ["State_of_Palestine", "Palestine of the Bible and the Crusades — not the modern state"],
+    ["Vatican_City", "'when the Vaticans shall be filled', libraries like the Vatican's — not the city-state"],
+    ["John_Smith_(explorer)", "'John Smith, Cuttingsville, Vermont', any trader's name on a cask — not the explorer"],
+    ["Horse", "'That devilish Iron Horse', the locomotive — not the animal"],
+    ["Truth", "'Nature and Truth' as personifications — not the philosophical entry"],
+    ["Earth", "'the subtile powers of Heaven and of Earth', a saying of Confucius's school — not the planet"],
+    ["Manus_(anatomy)", "'Manus mortariumque bene lavato', Cato's Latin for 'hands' — not the anatomical term"]
+   ],
+   "offIn": [
+    ["Arabian_Peninsula", [2], "'the Arabian Nights' Entertainments', a book's title — not the peninsula; 'foreign as Arabia' in The Pond in Winter is right"]
+   ]
+  },
   "three-kingdoms": {
    "off": [
     ["Shu_(Egyptian_god)", "Shu is the kingdom of Shu (Shu Han, Sichuan) or the personal name of Yuan Shu — never the Egyptian god of the air"],
@@ -3066,6 +3246,62 @@
    "offIn": [
     ["Latin", [5], "the only Latin in this chapter is the Latin cross of a church's plan — not the language"],
     ["Turkey", [11], "a Turkey carpet — not the country"]
+   ]
+  },
+  "riis-other-half": {
+   "off": [
+    ["Sound", "Long Island Sound, 'the ride up the Sound to the Potter's Field' — not the wave"],
+    ["Council", "the Council of Hygiene, a body of New York physicians — not the political institution"],
+    ["Water", "Water Street, where Ellen Collins owned houses — not the compound"],
+    ["Castle", "Castle Garden, the immigrant landing depot at the Battery — not a fortified home"],
+    ["Cedar", "Cedar Street in lower Manhattan — not the tree"],
+    ["Houston", "Houston Street in lower Manhattan — not the Texan city"],
+    ["Madison", "Madison Street on the Lower East Side — not the capital of Wisconsin"],
+    ["Jersey", "Jersey City, New Jersey — not the Channel Island"],
+    ["Frog", "Frog Hollow, a slum across the Harlem River — not the amphibian"],
+    ["Philosophy", "'Philosophy … naturally inhabits the tenements': good humour, an ordinary word — not the discipline"],
+    ["Guild", "the Neighborhood Guilds, settlement houses — not the medieval trade association"],
+    ["St._Paul", "the apostle's 'description of the last days' — not the capital of Minnesota"],
+    ["Napoleon", "'a Napoleon III. to clean up' — the nephew, not Napoleon Bonaparte"],
+    ["Bernard_Montgomery", "the 'Montgomery Guards', a gang — not the British general"],
+    ["Israel", "'the outposts of Israel': the Jewish people, figuratively — not the modern state"],
+    ["State_of_Palestine", "Palestine as a missionary field of 1890 — not the modern state"],
+    ["Czech_Republic", "the Czechs vanquished in the Thirty Years' War, and the Bohemian immigrants — not the modern republic"]
+   ],
+   "offIn": [
+   ]
+  },
+  "dubois-souls-of-black-folk": {
+   "off": [
+    ["Truth", "Truth personified in Lowell's epigraph and in Du Bois's prose — not the entry on truth"],
+    ["Ring_shout", "'Shout, O children! Shout, you're free!', a song's words — not the dance"],
+    ["Salem", "'the fighting of Salem and Poor', the Revolutionary soldiers Peter Salem and Salem Poor — not the town"],
+    ["Amazon_River", "'a magnificent Amazon', a tall strong woman — not the river"],
+    ["Bird", "Uncle Bird Dowell, a farmer in Tennessee — not the animal"],
+    ["Taste", "'Patience, Humility, Manners, and Taste', a virtue in a list — not the sense"],
+    ["Water", "the Waters-Loring plantation, named for its owners — not water"],
+    ["Augusta", "Augusta, Georgia, where the masters moved — not the capital of Maine"],
+    ["Sound", "'Sounds, as if some fair city were one voice', Tennyson's epigraph — not the entry on sound"],
+    ["St._Paul", "old St. Paul's, the church where Crummell was ordained — not the apostle's entry"],
+    ["Council", "the Congregational Council at Oberlin, a church meeting — not the entry"],
+    ["Savanna", "Savannah, the city in Georgia — not the grassland"],
+    ["Cynicism", "'Cynic favors I will strew', Moody's epigraph, the adjective — not the Greek school"],
+    ["Common_Sense_(pamphlet)", "'said the Common Sense of the Nation', the nation's judgement — not Paine's pamphlet"],
+    ["Gold", "gold as a figure ('the Golden Fleece', the quest for wealth) — not the metal's entry"],
+    ["Stanley,_Falkland_Islands", "Stanley, an Englishman who welcomed Crummell — not the Falklands' capital"],
+    ["The_Valley,_Anguilla", "'The Valley of the Shadow of Death', the psalm — not Anguilla's capital"],
+    ["Lebanon", "Lebanon jail, a town in Tennessee — not the country"],
+    ["Alexandria", "the Dowells' farm 'over toward Alexandria', a place in Tennessee — not the Egyptian city"],
+    ["Corinth", "Corinth, Mississippi, a camp of freedmen in the Civil War — not the Greek city"],
+    ["Cairo", "Cairo, Illinois ('Cairo, Ill.') — not the Egyptian city"],
+    ["Prophet", "'the voice of the Prophet that was to rise within the Veil', a figure — not the entry"],
+    ["Academy", "the American Academy of Political and Social Science — not Plato's Academy"],
+    ["Sears", "Sears, a tenant met in Dougherty County — not the company"],
+    ["Jordan", "'Roll, Jordan, roll', the river of the spiritual — not the country"],
+    ["Moravia", "the Moravians of Ebenezer, Georgia, a Protestant church — not the region"],
+    ["Flint", "the Flint River in Georgia — not the stone"]
+   ],
+   "offIn": [
    ]
   }
  },

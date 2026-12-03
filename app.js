@@ -13440,6 +13440,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      12.1 from Augustus, 12.6 from Luther and 13.2 from Ebbinghaus, none read beside Jacobs; Paine stands 34.0
      off, Franklin 52.2, Bradford 64.1, Jefferson 85.8, Douglass 92.1. It reads 5.92:1 on the tightest light paper. */
   "Harriet Jacobs": "#810069",
+  /* Dec 2026, adding Up from Slavery, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three distinct light papers, cards and second papers, 22 or more from the fifteen light inks; a sweep of the
+     cube at a step of 3). THE EURIPIDES TEST: held 25 or more from Douglass, Jacobs, Du Bois, Turner, Franklin, Lincoln
+     and Jefferson, the sweep's best are indigos, the generic `--tile` fallback, so the blue-violets were left out: this
+     dark wine at 10.1, from Strabo, the Treaty of Versailles and Virgil, none read beside Washington; Du Bois, his
+     answer, stands 25.9 off, Turner 29.2, Jacobs 39.5, Douglass 64.2. It reads 8.01:1 on the tightest light paper. */
+  "Booker T. Washington": "#630621",
+  /* Dec 2026, adding Turner's frontier essay, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85,
+     4.5:1 on all forty-three distinct light papers, cards and second papers; a sweep of the cube at a step of 3, which
+     now tops out at 11.6). THE EURIPIDES TEST: held 25 or more from Tocqueville, Lincoln, Bradford, Franklin, Douglass,
+     Jefferson, Washington, Roosevelt, Lewis and Clark, Paine and Jacobs, the sweep's best still stands: this deep rust,
+     11.6 from Livy and 11.8 from the Poetic Edda and the Russian Primary Chronicle, none read beside Turner; Bradford
+     stands 36.5 off, Paine 37.8, Tocqueville 46.9. It reads 6.17:1 on the tightest light paper. */
+  "Frederick Jackson Turner": "#782400",
   /* Nov 2026, adding Common Sense, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three distinct light papers, cards and second papers, 22 or more from the fifteen light inks; a sweep of
      the cube at a step of 3, which tops out at 14.0). THE EURIPIDES TEST: the sweep's best sit 13.7–14.0 from
@@ -13461,6 +13475,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      16.9 and Jefferson 17.9, with Hobbes 25.5, Rousseau 41.2, Darwin 43.8 and Paine 78.9. It reads 9.37:1 on the
      tightest light paper. */
   "Karl Marx and Friedrich Engels": "#002A1E",
+  /* Dec 2026, adding Capital: Marx alone takes the Manifesto's ink, so his two books read as one author's on the
+     shelf, as Darwin's four and Josephus's two do. */
+  "Karl Marx": "#002A1E",
   /* Nov 2026, adding Ancient Records of Egypt, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on
      every light paper, card and second paper, 22 or more from the fifteen light inks; a sweep of the cube at a step
      of 3, against the 85 colours placed, which tops out at 12.3). THE EURIPIDES TEST: held 25 or more from the books
@@ -13586,6 +13603,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      TEST: held 19 or more from Douglass, Lincoln, Jefferson, Tolstoy and Voltaire, read beside it, this dark slate stands
      12.3 from its nearest and 23.7 from the nearest of those, and reads 6.95:1 on the tightest light paper. */
   "Harriet Beecher Stowe": "#393651",
+  /* Dec 2026, adding The Souls of Black Folk: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, at least 4.5:1 on
+     the tightest light paper, #DAD8CF), maximising the CIE76 distance from the 123 inks here. THE EURIPIDES TEST: held
+     19 or more from Douglass, Jacobs, Stowe, Lincoln and Roosevelt, read beside it, this dusky plum stands 12.5 from
+     its nearest, Plato, 30.0 from the nearest of those, and reads 4.55:1. */
+  "W. E. B. Du Bois": "#904566",
   /* Dec 2026, adding Einhard's Life of Charlemagne: the same sweep (L 12.3–47.8, chroma 18–85, at least 4.5:1 on the
      tightest light paper, #DAD8CF), maximising the CIE76 distance from the 110 inks above: this raspberry stands 13.3
      from its nearest and reads 4.65:1. */
@@ -13625,6 +13647,47 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      above: this deep blue stands 11.6 from its nearest, Herodotus, and reads 4.65:1 on the tightest light paper
      (#CBC9BF). THE EURIPIDES TEST: the philosophers read beside Nietzsche stand off — Kant 26.3, Seneca 29.3. */
   "Friedrich Nietzsche": "#0051A5",
+  /* Dec 2026, adding Malthus's Essay on the Principle of Population: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma
+     18–85, 4.5:1 on the tightest light paper, #DAD8CF), maximising the CIE76 distance from the 120 inks above (the blue
+     first taken here was 4.1 from Nietzsche's, placed the same day). THE EURIPIDES TEST: held 19 or more from the books
+     read beside it (Smith, Locke, Darwin): this violet stands 12.0 from its nearest, Martin Luther, 43.2 from Smith,
+     58.1 from Locke, 83.6 from Darwin, and reads 4.63:1. */
+  "Thomas Robert Malthus": "#962E9D",
+  /* Dec 2026, adding Ricardo's Principles: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the
+     tightest light paper, #DAD8CF), maximising the CIE76 distance from the 121 inks above (the blue first taken here
+     was too near Nietzsche's, placed the same day). THE EURIPIDES TEST: held 19 or more from the books read beside it
+     (Smith, Malthus, Locke): this dark olive stands 12.9 from its nearest, the Epic of Gilgamesh, 73.8 from Smith,
+     107.3 from Malthus, 66.8 from Locke, and reads 4.54:1. */
+  "David Ricardo": "#666000",
+  /* Dec 2026, adding Riis's How the Other Half Lives: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on
+     the tightest light paper, #DAD8CF), maximising the CIE76 distance from the 123 inks above. THE EURIPIDES TEST: held
+     19 or more from the books read beside it (Douglass, Jacobs, Stowe, Lincoln, Roosevelt, Franklin, Tocqueville): this
+     sepia brown stands 12.0 from its nearest, Sigmund Freud, 36.5 from the nearest companion, and reads 4.64:1. */
+  "Jacob A. Riis": "#815226",
+  /* Dec 2026, adding The Jungle: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest light
+     paper, #DAD8CF), maximising the CIE76 distance from the 123 inks above. THE EURIPIDES TEST: held 19 or more from
+     Stowe, Lincoln, Roosevelt, Marx and Douglass, read beside it, this dusky plum stands 12.2 from its nearest, Ashoka,
+     33.1 from the nearest of those, and reads 4.65:1. */
+  "Upton Sinclair": "#8E4464",
+  /* Dec 2026, adding the Declaration of Sentiments: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on
+     the tightest light paper, #DAD8CF), maximising the CIE76 distance from the 126 inks here (the dusky rose first taken
+     was Sinclair's, placed the same day). THE EURIPIDES TEST: held 19 or more from Douglass, Stowe, Lincoln, Jefferson,
+     Sinclair and Riis, read beside it, this muted violet stands 12.3 from its nearest, Jerome (not read beside Stanton),
+     19.4 from Sinclair, and reads 4.55:1. */
+  "Elizabeth Cady Stanton": "#75517E",
+  /* Dec 2026, adding Grant's Personal Memoirs: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css, the tightest #CBC9BF), maximising the CIE76 distance
+     from the 123 inks above. THE EURIPIDES TEST: held 19 or more from the American books read beside it (Lincoln,
+     Franklin, Douglass, Jefferson, Jacobs, Tocqueville): this slate violet stands 11.8 from its nearest, Luo Guanzhong,
+     35.7 from the nearest companion, Jacobs, 59.5 from Lincoln, and reads 4.60:1; the three inks placed the same day
+     above it stand off (Stanton 34.9, Sinclair 48.2, Riis 87.7). */
+  "Ulysses S. Grant": "#5742A8",
+  /* Dec 2026, adding Civil Disobedience: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the
+     tightest light paper, #DAD8CF), maximising the CIE76 distance from the 128 inks here (the mauve first taken was
+     4 from Sinclair's, placed the same day). THE EURIPIDES TEST: held 19 or more from the books read beside it
+     (Gandhi, Douglass, Lincoln, Paine, Tocqueville, Locke, Stowe, Jacobs, Sinclair, Riis, Stanton, Grant): this
+     brick brown stands 12.2 from its nearest, Rousseau, 19.1 from Riis, 23.1 from Sinclair, and reads 4.52:1. */
+  "Henry David Thoreau": "#8A4E45",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19145,6 +19208,29 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 44,
     },
     {
+      id: "thoreau-walden",
+      title: "Walden",
+      subtitle: "Or, Life in the Woods",
+      author: "Henry David Thoreau",
+      written: "1846–1854",
+      year: 1846,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: written in English. */
+      edition: "The first edition, Ticknor and Fields, Boston, 1854",
+      /* No limit to state: printed in 1854, its author dead since 1862. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Henry David Thoreau published Walden in Boston in 1854 and died in 1862. The text " +
+        "is the validated Wikisource transcription of the first edition, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Walden_(1854)_Thoreau",
+      /* NO `origLang`: the book is English. Eighteen chapters, no parts. */
+      chapterWord: "Chapter",
+      count: 18,
+      total: 18,
+    },
+    {
       id: "stowe-uncle-toms-cabin",
       title: "Uncle Tom's Cabin",
       subtitle: "Or, Life Among the Lowly",
@@ -19171,6 +19257,80 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 45,
       total: 45,
+    },
+    {
+      id: "washington-up-from-slavery",
+      title: "Up from Slavery",
+      subtitle: "An Autobiography",
+      author: "Booker T. Washington",
+      written: "1900–1901",
+      year: 1900,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: written in English. */
+      edition: "The first edition, Doubleday, Page & Co., New York, 1901",
+      /* No limit to state: printed in 1901, its author dead since 1915. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Booker T. Washington published Up from Slavery in New York in 1901 and died in " +
+        "1915. The text is the validated Wikisource transcription of the first edition, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Up_From_Slavery",
+      /* NO `origLang`: the book is English. Eighteen sections — Washington's Preface and his seventeen chapters —
+         so a tab's number runs one ahead of the chapter's (the front matter says so). No `parts`. */
+      chapterWord: "Section",
+      count: 18,
+      total: 18,
+    },
+    {
+      id: "sinclair-jungle",
+      title: "The Jungle",
+      author: "Upton Sinclair",
+      written: "1905–1906",
+      year: 1905,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Tales and fiction",
+      /* NO `translator`: written in English. */
+      edition: "The first edition, Doubleday, Page & Company, New York, 1906",
+      /* ONE LIMIT, stated: published in 1906, but Sinclair died in 1968. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States: Upton Sinclair published The Jungle in 1906 — before 1929 — so its " +
+        "copyright has expired there. Sinclair died in 1968, so where the term is the author's life plus seventy " +
+        "years, including the United Kingdom and the European Union, the novel remains in copyright until the end " +
+        "of 2038. The text is the proofread Wikisource transcription of the first edition, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Jungle_(Sinclair,_1906)",
+      /* NO `origLang`: the book is English. Thirty-one untitled chapters in one volume, so no `parts`. */
+      chapterWord: "Chapter",
+      count: 31,
+      total: 31,
+    },
+    {
+      id: "dubois-souls-of-black-folk",
+      title: "The Souls of Black Folk",
+      subtitle: "Essays and Sketches",
+      author: "W. E. B. Du Bois",
+      written: "1897–1903",
+      year: 1897,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "The second edition, A. C. McClurg & Co., Chicago, 1903",
+      /* A LIMIT TO STATE: published in 1903, so public domain in the United States; Du Bois died in 1963, so under
+         life plus seventy it stays in copyright until 2034. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States: W. E. B. Du Bois published The Souls of Black Folk in Chicago in 1903. " +
+        "He died in 1963, so where the term is the author's life plus seventy years the book remains in copyright " +
+        "until 2034. The text is the validated Wikisource transcription of the second edition (June 1903), from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Souls_of_Black_Folk_(2nd_ed)",
+      /* NO `origLang`: the book is English. Sixteen sections — the Forethought, the fourteen chapters and the
+         After-thought — so a tab's number runs one ahead of the chapter's (the front matter says so). No `parts`. */
+      chapterWord: "Section",
+      count: 16,
+      total: 16,
     },
     {
       id: "paine-common-sense",
@@ -19298,6 +19458,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          where he means divine Providence; MADISON the city in Wisconsin, on "Madison's draft"; and
          JOHANNES_GUTENBERG the printer, on "Project Gutenberg". */
       glossOff: ["General_Government", "Providence", "Madison", "Johannes_Gutenberg"],
+    },
+    {
+      id: "seneca-falls-declaration",
+      title: "The Declaration of Sentiments",
+      subtitle: "Woman's Rights Convention, Seneca Falls, July 19–20, 1848",
+      /* Stanton drafted it with four others and the convention amended it; the front matter says so. */
+      author: "Elizabeth Cady Stanton",
+      written: "1848",
+      year: 1848,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator` — written in English, so the rights box names the printing instead. */
+      edition:
+        "History of Woman Suffrage, ed. Elizabeth Cady Stanton, Susan B. Anthony and Matilda Joslyn Gage, vol. I, " +
+        "Charles Mann, Rochester, 1887",
+      /* A LIMIT ON NOTHING: a text of 1848 in a printing of 1887, validated on Wikisource and read against the
+         scan; see .claude/fetch-book.js. */
+      rights:
+        "Public domain. The Declaration of Sentiments was adopted at Seneca Falls in 1848, and this printing of " +
+        "it, in the first volume of the History of Woman Suffrage, was made in Rochester in 1887, so neither has " +
+        "been in copyright for a century. The text is the validated Wikisource transcription of that printing, " +
+        "corrected against a scan of the printed page wherever the two differ.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/History_of_Woman_Suffrage/Volume_1/Chapter_4",
+      /* NO `origLang`. The Declaration and its twelve resolutions are one part. */
+      chapterWord: "Part",
+      count: 1,
+      total: 1,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page (every `.ttip`, Dec 2026): LUCRETIA the Roman
+         woman of 509 BCE, on "Lucretia Mott"; NEW_YORK_CITY on "western New York", the state; BATTLE_OF_WATERLOO on
+         Waterloo, the town in Seneca County where the convention was planned. */
+      glossOff: ["Lucretia", "New_York_City", "Battle_of_Waterloo"],
     },
     {
       id: "federalist-papers",
@@ -19764,6 +19957,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ],
     },
     {
+      id: "turner-frontier",
+      title: "The Significance of the Frontier in American History",
+      author: "Frederick Jackson Turner",
+      // read to the American Historical Association in Chicago on 12 July 1893
+      written: "1893",
+      year: 1893,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the paper of 1893
+      glossUntil: 1893,
+      /* NO `translator`: written in English. */
+      edition:
+        "The Frontier in American History, by Frederick Jackson Turner, chapter I, Henry Holt and Company, New York, " +
+        "1921 (copyright 1920)",
+      /* Published 1920 (the pre-1929 rule), Turner d. 1932; Gutenberg 22994's transcription, the 1893 text in
+         Turner's own reprint. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States: Turner read this paper in 1893, and the text here is his own reprint of " +
+        "it in The Frontier in American History, published in 1920, before 1929, so its copyright has expired. " +
+        "Turner died in 1932, so it is also public domain wherever the term is the author's life plus 90 years or " +
+        "less. The text is Project Gutenberg's transcription.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/22994",
+      /* NO `origLang`. Printed in one piece, with Turner's 54 notes, so one part. */
+      chapterWord: "Part",
+      count: 1,
+      total: 1,
+    },
+    {
       id: "lincoln-speeches-writings",
       title: "Speeches and Writings",
       subtitle: "With the Lincoln–Douglas Debates of 1858",
@@ -19795,6 +20018,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 5, label: "Volume V", note: "1858–1862" },
         { n: 6, label: "Volume VI", note: "1862–1863" },
         { n: 7, label: "Volume VII", note: "1863–1865" },
+      ],
+    },
+    {
+      id: "grant-personal-memoirs",
+      title: "Personal Memoirs of U. S. Grant",
+      author: "Ulysses S. Grant",
+      written: "1884–1885",
+      year: 1884,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the Preface is of 1 July 1885
+      glossUntil: 1885,
+      /* NO `translator`: written in English. */
+      edition: "Personal Memoirs of U. S. Grant, Charles L. Webster & Company, New York, 1885–1886, in two volumes",
+      /* Grant d. 1885, the volumes 1885–86 (New York); Gutenberg 4367's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Ulysses S. Grant died in 1885, and Charles L. Webster & Company published the Personal Memoirs " +
+        "in New York in 1885 and 1886, so the book is out of copyright everywhere. The text is Project Gutenberg's " +
+        "transcription of both volumes.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/4367",
+      /* NO `origLang`. The Preface, Grant's seventy chapters, the Conclusion and the Appendix, each chapter's title
+         opening with its numeral; the two volumes are the two parts. */
+      chapterWord: "Section",
+      count: 73,
+      total: 73,
+      parts: [
+        { n: 1, label: "Volume I", note: "The Preface and chapters I–XXXIX — boyhood, West Point, the Mexican War, Fort Donelson, Shiloh, Vicksburg" },
+        { n: 2, label: "Volume II", note: "Chapters XL–LXX, the Conclusion and the Appendix — Chattanooga, the Virginia campaign of 1864, Appomattox" },
       ],
     },
     {
@@ -20089,6 +20342,32 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 20,
     },
     {
+      id: "malthus-population",
+      title: "An Essay on the Principle of Population",
+      subtitle: "As It Affects the Future Improvement of Society, with Remarks on the Speculations of Mr. Godwin, M. Condorcet, and Other Writers",
+      author: "Thomas Robert Malthus",
+      written: "1798",
+      year: 1798,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "The first edition, printed for J. Johnson, London, 1798",
+      /* No limit to state: published in 1798, its author dead since 1834. Gutenberg's ebook 4239, the first
+         edition's text. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Thomas Robert Malthus published An Essay on the Principle of Population in London " +
+        "in 1798 and died in 1834, so it has never been in copyright anywhere since. The text is Project Gutenberg's " +
+        "transcription of the first edition of 1798.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/4239",
+      /* NO `origLang`: the book is English. Twenty sections — the Preface, then the nineteen chapters — so a tab's
+         number runs one ahead of the chapter's. */
+      chapterWord: "Section",
+      count: 20,
+      total: 20,
+    },
+    {
       id: "megasthenes-indica",
       title: "Indica",
       subtitle: "Ancient India as Described by Megasthenês and Arrian",
@@ -20128,6 +20407,168 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 6, label: "Doubtful Fragments", note: "Fragments LII–LIX — passages Schwanbeck assigned to Megasthenes with less confidence" },
         { n: 7, label: "The Indika of Arrian", note: "Arrian's description of India, chapters I–XVII, drawn chiefly from Megasthenes" },
       ],
+    },
+    {
+      id: "marx-capital",
+      title: "Capital",
+      subtitle: "A Critique of Political Economy. Volume I: The Process of Capitalist Production",
+      author: "Karl Marx",
+      // published in German in Hamburg in 1867; the English translation in London in 1887
+      written: "1867",
+      year: 1867,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      // the title page: "TRANSLATED FROM THE THIRD GERMAN EDITION BY SAMUEL MOORE AND EDWARD AVELING"
+      translator: "Samuel Moore and Edward Aveling",
+      edition: "Capital: A Critique of Political Economy, Volume I, The Process of Capitalist Production, translated from the third German edition by Samuel Moore and Edward Aveling, edited by Frederick Engels, revised and amplified according to the fourth German edition by Ernest Untermann, Charles H. Kerr & Company, Chicago, 1906, in the Modern Library reprint, Random House, New York",
+      /* Public domain in the US (published 1906). Untermann, who revised the translation, died in 1956, so the
+         rights line says when a life-plus-70 country frees it. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States. Karl Marx published the first volume of Capital in German in Hamburg in " +
+        "1867 and died in 1883. Samuel Moore and Edward Aveling's translation, edited by Frederick Engels, was " +
+        "published in London in 1887, and Ernest Untermann's revision of it in Chicago in 1906; the Modern Library " +
+        "printing transcribed here carries the copyright notice of 1906. Engels died in 1895, Aveling in 1898 and Moore " +
+        "in 1911. Untermann died in 1956, so where copyright runs for the author's life plus 70 years his revisions are " +
+        "free from 1 January 2027. The text is Wikisource's proofread transcription of the Modern Library printing.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Das_Kapital_(Moore,_1906)",
+      /* NO `origLang`: the German is not set beside it. Thirty-eight sections: the five prefaces, then the
+         thirty-three chapters of the English edition (the German has twenty-five) in Marx's eight parts, each
+         title opening with its chapter's numeral. */
+      chapterWord: "Section",
+      count: 38,
+      total: 38,
+      parts: [
+        { n: 1, label: "Prefaces", note: "Untermann's note to the American edition, Marx's two prefaces, Engels's prefaces of 1886 and 1890" },
+        { n: 2, label: "Part I", note: "Chapters I–III — commodities and money: value, exchange, the circulation of commodities" },
+        { n: 3, label: "Part II", note: "Chapters IV–VI — the transformation of money into capital: the buying and selling of labour-power" },
+        { n: 4, label: "Part III", note: "Chapters VII–XI — the production of absolute surplus-value: the labour-process, the working-day" },
+        { n: 5, label: "Part IV", note: "Chapters XII–XV — the production of relative surplus-value: co-operation, manufacture, machinery" },
+        { n: 6, label: "Part V", note: "Chapters XVI–XVIII — the production of absolute and of relative surplus-value" },
+        { n: 7, label: "Part VI", note: "Chapters XIX–XXII — wages: time-wages, piece-wages and national differences" },
+        { n: 8, label: "Part VII", note: "Chapters XXIII–XXV — the accumulation of capital, and its general law" },
+        { n: 9, label: "Part VIII", note: "Chapters XXVI–XXXIII — the so-called primitive accumulation, and the modern theory of colonisation" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all thirty-eight
+         sections (`book-gloss-sweep.js`, Dec 2026). NAMESAKES: Nassau is Nassau W. Senior, the economist; the
+         Providence the operatives are told to thank is God's, not the city; a Saint Martin's summer is the saint's,
+         not the Caribbean island; Hegel's "Logic" is a book's title; the John Smith of chapter XXV is the governor of
+         the Edinburgh prison and its Hartford a Huntingdonshire parish; "the Zenith year of the English cotton
+         industry" is a figure; the Council is the Privy Council or the International's General Council. */
+      glossOff: ["Nassau", "Providence", "Saint_Martin", "Logic", "John_Smith_(explorer)", "Hartford", "Zenith", "Council"],
+    },
+    {
+      id: "nietzsche-beyond-good-and-evil",
+      title: "Beyond Good and Evil",
+      subtitle: "Prelude to a Philosophy of the Future",
+      author: "Friedrich Nietzsche",
+      written: "1885–86",
+      year: 1885,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Philosophy",
+      translator: "Helen Zimmern",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the translation of 1907
+      glossUntil: 1907,
+      edition: "The Macmillan Company, New York, 1907",
+      /* No limit to state: Nietzsche died in 1900 and Zimmern in 1934. Wikisource's proofread transcription of the
+         1907 printing, one page per chapter. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Friedrich Nietzsche published Jenseits von Gut und Böse in Leipzig in 1886 and " +
+        "died in 1900. Helen Zimmern's translation was published in 1907; she died in 1934. The text is the " +
+        "proofread Wikisource transcription of the Macmillan printing of 1907.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Beyond_Good_and_Evil",
+      /* NO `origLang`: no German original is given. Eleven tabs — the Preface, the nine chapters and the closing
+         poem — so a tab's number runs one ahead of the chapter's. Nietzsche's 296 numbered sections (and 65a, 73a)
+         are kept as section markers. */
+      chapterWord: "Section",
+      count: 11,
+      total: 11,
+    },
+    {
+      id: "ricardo-principles",
+      title: "On the Principles of Political Economy, and Taxation",
+      author: "David Ricardo",
+      written: "1817",
+      year: 1817,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "John Murray, London, 1817 (the first edition)",
+      /* No limit to state: published in 1817, its author dead since 1823. Gutenberg's ebook 33310, the first edition
+         (the only one with an open, proofread transcription), its errata carried in. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. David Ricardo published On the Principles of Political Economy, and Taxation " +
+        "in London in 1817 and died in 1823, so the book has never been in copyright anywhere since. The text is " +
+        "Project Gutenberg's transcription of John Murray's first edition of 1817.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/33310",
+      /* NO `origLang`: the book is English. Thirty-two sections — the Preface, then the twenty-nine chapters, two
+         numbers printed twice (V and V*, VIII and VIII*) — so each title opens with its chapter's numeral. */
+      chapterWord: "Section",
+      count: 32,
+      total: 32,
+    },
+    {
+      id: "riis-other-half",
+      title: "How the Other Half Lives",
+      subtitle: "Studies Among the Tenements of New York",
+      author: "Jacob A. Riis",
+      written: "1890",
+      year: 1890,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: written in English. */
+      edition: "Charles Scribner's Sons, New York, 1890 (the first edition)",
+      /* No limit to state: published in 1890, its author dead since 1914. Gutenberg's ebook 45502, the first edition.
+         See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Jacob A. Riis published How the Other Half Lives in New York in 1890 and died in " +
+        "1914, so the book is out of copyright everywhere. The text is Project Gutenberg's transcription of Charles " +
+        "Scribner's Sons' first edition of 1890.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/45502",
+      /* NO `origLang`: the book is English. Twenty-eight sections — the Preface, the Introduction, the twenty-five
+         chapters and the Appendix — so a tab's number runs two ahead of the chapter's, whose numeral opens each title. */
+      chapterWord: "Section",
+      count: 28,
+      total: 28,
+    },
+    {
+      id: "thoreau-civil-disobedience",
+      title: "Civil Disobedience",
+      /* The title the essay was first printed under; "Civil Disobedience" is the reprint's of 1866. */
+      subtitle: "Resistance to Civil Government",
+      author: "Henry David Thoreau",
+      written: "1849",
+      year: 1849,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "Æsthetic Papers, ed. Elizabeth P. Peabody, Boston and New York, 1849",
+      /* No limit to state: printed in 1849, its author dead since 1862. The validated Wikisource transcription of
+         the first printing. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Henry David Thoreau published this essay in 1849 and died in 1862, so it has never been " +
+        "in copyright anywhere. The text is the validated Wikisource transcription of its first printing, in " +
+        "Æsthetic Papers, edited by Elizabeth P. Peabody, 1849.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Aesthetic_Papers/Resistance_to_Civil_Government",
+      /* NO `origLang`: the English is the original. Printed in one piece, so one part. */
+      chapterWord: "Part",
+      count: 1,
+      total: 1,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered front matter and part (book-gloss-sweep.js,
+         Dec 2026). CONCORD is Thoreau's Massachusetts town, not New Hampshire's capital; the LYCEUM is Concord's
+         lecture society, not Aristotle's school; COUNCIL is South Carolina's "Council Chamber"; INDIA is India
+         rubber; TURKEY is 1849's, the Ottoman Empire; and the CÆSAR of "Render therefore to Cæsar" is the
+         Gospel's, not Julius. */
+      glossOff: ["Concord", "Lyceum", "Council", "India", "Turkey", "Julius_Caesar"],
     },
   ];
   const BOOK_BY_ID = {};
@@ -29892,6 +30333,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       text: "Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances." },
     { book: "washington-farewell-address", n: 1, t: "Farewell Address", p: 38,
       text: "It is our true policy to steer clear of permanent alliances with any portion of the foreign world, so far, I mean, as we are now at liberty to do it; for let me not be understood as capable of patronizing infidelity to existing engagements." },
+    { book: "thoreau-civil-disobedience", n: 1, t: "Resistance to Civil Government", p: 25,
+      text: "Under a government which imprisons any unjustly, the true place for a just man is also a prison. The proper place to-day, the only place which Massachusetts has provided for her freer and less desponding spirits, is in her prisons, to be put out and locked out of the State by her own act, as they have already put themselves out by their principles." },
     { book: "euclid-elements", n: 1, t: "Book I", p: 1,
       text: "1. A point is that which has no parts, or which has no magnitude. 2. A line is length without breadth. 3. The extremities of a line are points. 4. A straight line is that which lies evenly between its extreme points. 5. A superficies is that which has only length and breadth. 6. The extremities of a superficies are lines. 7. A plane superficies is that in which any two points being taken, the straight line between them lies wholly in that superficies." },
     { book: "luther-ninety-five-theses", n: 2, t: "Disputation on the Power and Efficacy of Indulgences", p: 87,
@@ -29908,6 +30351,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       text: "All sorts of ideas, if left to themselves, are gradually forgotten. This fact is generally known." },
     { book: "douglass-narrative", n: 12, t: "Chapter X", p: 11,
       text: "This battle with Mr. Covey was the turning-point in my career as a slave. It rekindled the few expiring embers of freedom, and revived within me a sense of my own manhood. It recalled the departed self-confidence, and inspired me again with a determination to be free. The gratification afforded by the triumph was a full compensation for whatever else might follow, even death itself. He only can understand the deep satisfaction which I experienced, who has himself repelled by force the bloody arm of slavery. I felt as I never felt before. It was a glorious resurrection, from the tomb of slavery, to the heaven of freedom. My long-crushed spirit rose, cowardice departed, bold defiance took its place; and I now resolved that, however long I might remain a slave in form, the day had passed forever when I could be a slave in fact." },
+    { book: "washington-up-from-slavery", n: 4, t: "III. The Struggle for an Education", p: 18,
+      text: "I was one of the happiest souls on earth. The sweeping of that room was my college examination, and never did any youth pass an examination for entrance into Harvard or Yale that gave him more genuine satisfaction. I have passed several examinations since then, but I have always felt that this was the best one I ever passed." },
     { book: "jacobs-incidents", n: 43, t: "XLI. Free at Last", p: 35,
       text: "Reader, my story ends with freedom; not in the usual way, with marriage. I and my children are now free! We are as free from the power of slaveholders as are the white people of the north; and though that, according to my ideas, is not saying a great deal, it is a vast improvement in my condition. The dream of my life is not yet realized. I do not sit with my children in a home of my own. I still long for a hearthstone of my own, however humble." },
     { book: "darwin-origin-of-species", n: 15, t: "XIV. Recapitulation and Conclusion", p: 48,
@@ -33774,12 +34219,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        read as the parent of the siblings that may join it. */
     { label: "The Arts", slot: "collection-list-arts" },
     /* THERE IS NO "Special" SECTION (Oct 2026, on request: "put the three special collections in the shared
-       decks section … remove the special collections section entirely"). The three courses — Politics: East
-       Asia, The EU as an External Power, Gateway to Global Affairs — are filed "Special" in COLLECTION_SECTION
+       decks section … remove the special collections section entirely"). The courses — Gateway to Global Affairs
+       (Politics: East Asia and The EU as an External Power were removed on 2026-12-03) — are filed "Special" in COLLECTION_SECTION
        below, which is what keeps them out of History and gives the daily-study list its mark for them, and
        the Collections page draws them at the head of the Shared decks section (`specialCollections`). */
   ];
-  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts", pea: "Special", eep: "Special", gga: "Special" };
+  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts", gga: "Special" };
   const sectionOf = (id) => COLLECTION_SECTION[id] || COLLECTION_SECTIONS[0].label;
   /* WHAT KIND OF CARDS ARE IN HERE — one mark per SECTION, for the daily-study list (Sep 2026, on
      request: "in the active decks section, instead of their golden collection icons on the left, they
@@ -34489,30 +34934,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     egypt:    { bg: "#1F6F5C" }, // malachite (Ancient Egypt)
     ww2:      { bg: "#4A4038" }, // dark iron (The Second World War)
     japan:    { bg: "#8A2E5C" }, // kuwazome red-purple (Japan)
-    /* muted periwinkle (Politics: East Asia, the Special section) — MEASURED, like every hue above it.
-       Swept in CIELAB against all 26 hues on the shelf: it stands 22.0 from its nearest neighbour
-       (Psychology plum) against a TIGHTEST EXISTING PAIR of 12.9 (China vermilion vs Russia lacquer).
-       The unconstrained peak is a hot magenta at 31.5 and chroma 61, rejected on the register the
-       Psychology and Philosophy notes below already state twice — this shelf reads muted, and chroma 34
-       sits below its own median of 44. L 53 and contrast 4.0:1 against white, inside the shelf's 3.7-10.4
-       range. It takes the one family absent here, the blue-violet between Greece's Aegean and Rome's
-       imperial purple, without being either. NOT looked at on a screen yet — see the note below. */
-    pea:      { bg: "#7A7AB5" },
-    /* dusty rose (The EU as an External Power, the Special section) — MEASURED in CIELAB against the 39
-       hues now on the shelf, the language decks included: median nearest-neighbour 19.8, median chroma 42.
-       The apt colour was tried and refused: the EU's own blue is the most crowded quarter left, and the best
-       blue inside the band stands 16.9 from the United States' navy and from Greece's Aegean at density 7.
-       Swept inside the shelf's band (L 28-55, 3.7-10.4:1 against white, chroma at or under the median) with
-       the hot magenta and the olive-brass left out on the standing notes above, the best-separated region is
-       this rose: 19.7 from the Mandarin deck's red and 19.8 from Flags' mauve, density 8 (hues within 30),
-       L 53, chroma 36, 4.0:1 against white.
-       19.7 IS AT THE SHELF'S MEDIAN, NOT ABOVE IT, AND THAT IS A STATED TRADE on Philosophy's and France's
-       precedent. The best colour that is not a rose is an emerald, #0E906E, at 17.1 with density 5 — below
-       the median, and in the green quarter, which is already crowded. Looked at as a banner and as its 20%
-       wash beside Korea, Psychology, Flags, the Mandarin deck and Politics: East Asia: it reads as a pink
-       between the Mandarin deck's coral and Flags' mauve, and its wash sits near Korea's and Psychology's,
-       which is the cost of the number. */
-    eep:      { bg: "#B66684" },
     /* olive (Gateway to Global Affairs, a third course in the Special section) — MEASURED, like every
        hue above it. Swept in CIELAB (L 36-60, chroma 24-52, every hue angle) against the 39 hues on the
        shelf (before The EU as an External Power joined it), keeping only candidates whose contrast against white stays inside the shelf's 3.7-10.4 range:
@@ -35277,7 +35698,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     china: "2026-07-11", "col-8": "2026-07-20", "col-13": "2026-08-03", "col-40": "2026-08-07",
     "geo-us": "2026-08-15", "geo-world": "2026-08-28", psych: "2026-08-28", "geo-china": "2026-08-29",
     ww2: "2026-09-05", bio: "2026-09-05", "col-42": "2026-09-05", korea: "2026-09-06", "col-41": "2026-09-06",
-    japan: "2026-09-06", art: "2026-09-06", "geo-russia": "2026-09-14", pea: "2026-09-17", egypt: "2026-09-18",
+    japan: "2026-09-06", art: "2026-09-06", "geo-russia": "2026-09-14", egypt: "2026-09-18",
     flags: "2026-09-18", gga: "2026-10-10", "geo-india": "2026-10-30", "geo-states": "2026-11-19",
   };
   function fmtYmd(s) {
@@ -44270,11 +44691,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // `.claude/set-grc-names.js`. Spoken by a MODERN Greek voice (`el-GR`) — no device ships an ancient one.
   const ANSWER_NAME_LANGS = [["jp-", { tag: "ja-JP", label: "Japanese", cls: "ja" }], ["ko-", { tag: "ko-KR", label: "Korean", cls: "ko" }], ["ru-", { tag: "ru-RU", label: "Russian", cls: "ru" }], ["gr-", { tag: "el-GR", label: "Ancient Greek", cls: "grc" }]];
   const ANSWER_NAME_ZH = { tag: "zh-CN", label: "Chinese", cls: "zh" };
-  /* …AND A PREFIX THAT HOLDS MORE THAN ONE COUNTRY SAYS IT BY TAG (Oct 2026, on request: Politics: East Asia's
-     Japan terms showed a Chinese translation). `pea-` is a course on China, Japan and the Koreas, so the
-     prefix alone cannot name the language; a `pea-` card tagged `japan` keeps its Japanese in the same
-     `hanzi` / `pinyin` fields (kana and kanji, Hepburn) and takes the Japanese row. */
-  const ANSWER_NAME_TAGGED = [["pea-", "japan", ANSWER_NAME_LANGS[0][1]]];
+  /* …AND A PREFIX THAT HOLDS MORE THAN ONE COUNTRY SAYS IT BY TAG: [prefix, tag, language row]. Its one
+     entry was Politics: East Asia's (`pea-` tagged `japan` → Japanese); that collection was removed on
+     2026-12-03, so the table is empty and kept for the next mixed-country prefix. */
+  const ANSWER_NAME_TAGGED = [];
   function answerNameLang(c) {
     const id = String((c && c.id) || "");
     for (let i = 0; i < ANSWER_NAME_LANGS.length; i++) if (id.indexOf(ANSWER_NAME_LANGS[i][0]) === 0) return ANSWER_NAME_LANGS[i][1];

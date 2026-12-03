@@ -1254,6 +1254,14 @@
   {"ch":57,"in":"note","from":"praise the the Franks","to":"praise the Franks","kind":"doubled word","why":"'the' twice"},
   {"ch":19,"in":"note","from":"See Lucian iu Peregrin","to":"See Lucian in Peregrin","kind":"scan misreading","why":"n read as u"}
  ],
+ "grant-personal-memoirs": [
+  {"ch":39,"in":"text","from":"night and dav without","to":"night and day without","kind":"typo","why":"y read as v; non-word, 'night and day'"},
+  {"ch":38,"in":"text","from":"and the subect was not","to":"and the subject was not","kind":"typo","why":"a letter lost; non-word"},
+  {"ch":73,"in":"text","from":"to leave mothing for the rebellion","to":"to leave nothing for the rebellion","kind":"typo","why":"n read as m; non-word"},
+  {"ch":47,"in":"text","from":"with me and and a few","to":"with me and a few","kind":"typo","why":"a doubled word"},
+  {"ch":72,"in":"text","from":"against the United Status will","to":"against the United States will","kind":"typo","why":"e read as u; 'the United States' throughout"},
+  {"ch":60,"in":"text","from":"devise a new on which","to":"devise a new one which","kind":"typo","why":"a letter lost; 'a new' wants its noun, 'one'"}
+ ],
  "hamlet": [
   {"ch":1,"in":"note","from":"unfleg'd: <i>immature</i>","to":"unfledg'd: <i>immature</i>","kind":"typo","why":"the lemma misquotes the line it glosses, which reads 'unfledg'd comrade'"},
   {"ch":1,"in":"note","from":"He. was the keeper of purgatory","to":"He was the keeper of purgatory","kind":"scan misreading","why":"stray full stop inside the sentence"},
@@ -2539,6 +2547,10 @@
   {"ch":8,"in":"text","from":"injury or inconviency,","to":"injury or inconveniency,","kind":"typo","why":"a syllable lost; the book writes 'inconveniency' twice elsewhere"},
   {"ch":20,"in":"text","from":"peace betwix the","to":"peace betwixt the","kind":"typo","why":"a letter lost; 'betwixt' nine times elsewhere in the book"}
  ],
+ "malthus-population": [
+  {"ch":6,"in":"text","from":"very disadvantagous exchange","to":"very disadvantageous exchange","kind":"typo","why":"non-word; 'disadvantageous' a letter short"},
+  {"ch":8,"in":"text","from":"immediately follow ing the","to":"immediately following the","kind":"split word","why":"a space inside 'following' in Price's remark under the Pomeranian table"}
+ ],
  "lucretius-nature-of-things": [
   {"ch":1,"in":"text","from":"From out the triped and the Delphian","to":"From out the tripod and the Delphian","kind":"typo","why":"the Pythia's tripod; the same line recurs in Book V as 'From out the tripod and the Delphian laurel'"},
   {"ch":3,"in":"text","from":"Wastest thy life- time's major part","to":"Wastest thy life-time's major part","kind":"line-break hyphen","why":"a space left inside the compound 'life-time' (hyphenated five times elsewhere); not one of the book's dashes"},
@@ -2651,6 +2663,70 @@
   {"ch":11,"in":"text","from":"if any break oceurs, the whole","to":"if any break occurs, the whole","kind":"scan misreading","why":"c read as e; non-word"},
   {"ch":11,"in":"text","from":"so it is more inasculine","to":"so it is more masculine","kind":"scan misreading","why":"'m' read as 'in': 'as it is more human, so it is more masculine'"},
   {"ch":12,"in":"text","from":"in its entirety and and its reality","to":"in its entirety and its reality","kind":"doubled word","why":"dittography"}
+ ],
+ "marx-capital": [
+  {"ch":22,"in":"text","from":"surplus-vatue","to":"surplus-value","kind":"scan misreading","why":"l read as t; non-word"},
+  {"ch":19,"in":"text","from":"the cther hand","to":"the other hand","kind":"scan misreading","why":"o read as c; non-word"},
+  {"ch":28,"in":"text","from":"The\neapitalist","to":"The\ncapitalist","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":28,"in":"text","from":"the clasyof labourers","to":"the class of labourers","kind":"typo","why":"s read as y, the space lost; non-word"},
+  {"ch":28,"in":"text","from":"the\nelass of","to":"the\nclass of","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":6,"in":"text","from":"a commodily","to":"a commodity","kind":"scan misreading","why":"t read as l; non-word"},
+  {"ch":30,"in":"note","from":"it wonld not","to":"it would not","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":20,"in":"note","from":"the labonrers employed","to":"the labourers employed","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":30,"in":"note","from":"surplus-popuiation","to":"surplus-population","kind":"scan misreading","why":"l read as i; non-word"},
+  {"ch":15,"in":"text","from":"the Sociely for","to":"the Society for","kind":"scan misreading","why":"t read as l; non-word"},
+  {"ch":19,"in":"note","from":"of mannfacture more","to":"of manufacture more","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":20,"in":"note","from":"Econ., Loudon, 1845","to":"Econ., London, 1845","kind":"scan misreading","why":"n read as u; non-word"},
+  {"ch":25,"in":"text","from":"the inereased number","to":"the increased number","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":33,"in":"note","from":"Varions Occurrences","to":"Various Occurrences","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":26,"in":"text","from":"and eommon labour","to":"and common labour","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":19,"in":"note","from":"the yonng persons","to":"the young persons","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":32,"in":"text","from":"colossal seale","to":"colossal scale","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":25,"in":"note","from":"the secoud case","to":"the second case","kind":"scan misreading","why":"n read as u; non-word"},
+  {"ch":20,"in":"text","from":"in those eases where","to":"in those cases where","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":20,"in":"note","from":"“Thon shalt","to":"“Thou shalt","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":20,"in":"note","from":"the mannfacturing period","to":"the manufacturing period","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":20,"in":"note","from":"Dr. Edward Smlth","to":"Dr. Edward Smith","kind":"scan misreading","why":"i read as l; non-word"},
+  {"ch":20,"in":"note","from":"can be brougbt","to":"can be brought","kind":"scan misreading","why":"h read as b; non-word"},
+  {"ch":23,"in":"text","from":"value\nereated","to":"value\ncreated","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":32,"in":"note","from":"An inguiry into","to":"An inquiry into","kind":"scan misreading","why":"q read as g; non-word"},
+  {"ch":24,"in":"note","from":"equal quantitles","to":"equal quantities","kind":"scan misreading","why":"i read as l; non-word"},
+  {"ch":25,"in":"note","from":"Trade and Commeree","to":"Trade and Commerce","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":29,"in":"note","from":"are hased on","to":"are based on","kind":"scan misreading","why":"b read as h; non-word"},
+  {"ch":20,"in":"note","from":"spring cames","to":"spring comes","kind":"scan misreading","why":"o read as a; non-word"},
+  {"ch":29,"in":"note","from":"stocking-mannfacturer","to":"stocking-manufacturer","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":20,"in":"note","from":"31st Octoher, 1856","to":"31st October, 1856","kind":"scan misreading","why":"b read as h; non-word"},
+  {"ch":20,"in":"text","from":"the\nclementary form","to":"the\nelementary form","kind":"scan misreading","why":"e read as c; non-word"},
+  {"ch":30,"in":"note","from":"Inland Revenne","to":"Inland Revenue","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":20,"in":"text","from":"also aequired","to":"also acquired","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":30,"in":"note","from":"Rogers helongs","to":"Rogers belongs","kind":"scan misreading","why":"b read as h; non-word"},
+  {"ch":30,"in":"text","from":"These\nstatisties","to":"These\nstatistics","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":30,"in":"note","from":"Joint-stack company","to":"Joint-stock company","kind":"scan misreading","why":"o read as a; non-word"},
+  {"ch":20,"in":"text","from":"(exelusive of","to":"(exclusive of","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":30,"in":"note","from":"10,960,998 inhahitants","to":"10,960,998 inhabitants","kind":"scan misreading","why":"b read as h; non-word"},
+  {"ch":27,"in":"text","from":"in suceession","to":"in succession","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":20,"in":"text","from":"is deseribed","to":"is described","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":28,"in":"text","from":"of\nmechanies employed","to":"of\nmechanics employed","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":20,"in":"text","from":"human museles","to":"human muscles","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":30,"in":"note","from":"a lahourer’s rent","to":"a labourer’s rent","kind":"scan misreading","why":"b read as h; non-word"},
+  {"ch":18,"in":"note","from":"Snperintendence is","to":"Superintendence is","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":20,"in":"note","from":"ceteris poribus","to":"ceteris paribus","kind":"scan misreading","why":"a read as o; non-word"},
+  {"ch":29,"in":"note","from":"his \"Logie,\"","to":"his \"Logic,\"","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":10,"in":"note","from":"ses marchandiscs","to":"ses marchandises","kind":"scan misreading","why":"e read as c; non-word"},
+  {"ch":19,"in":"note","from":"L’onvrier qui","to":"L’ouvrier qui","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":10,"in":"note","from":"soient tontes deux","to":"soient toutes deux","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":30,"in":"note","from":"à tout antre,","to":"à tout autre,","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":29,"in":"note","from":"peuvent prodnire","to":"peuvent produire","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":19,"in":"text","from":"serew makers","to":"screw makers","kind":"scan misreading","why":"c read as e; non-word"},
+  {"ch":19,"in":"note","from":"“Ohserve the","to":"“Observe the","kind":"scan misreading","why":"b read as h; non-word"},
+  {"ch":25,"in":"note","from":"an ahnormal lessening","to":"an abnormal lessening","kind":"scan misreading","why":"b read as h; non-word"},
+  {"ch":38,"in":"note","from":"il vaut mienx","to":"il vaut mieux","kind":"scan misreading","why":"u read as n; non-word"},
+  {"ch":8,"in":"text","from":"Troughout this work","to":"Throughout this work","kind":"typo","why":"letter lost; non-word"},
+  {"ch":9,"in":"text","from":"starting point of capita.","to":"starting point of capital.","kind":"typo","why":"letter lost; non-word"},
+  {"ch":30,"in":"text","from":"The accumulaton of","to":"The accumulation of","kind":"typo","why":"letter lost; non-word"},
+  {"ch":30,"in":"text","from":"<i>(6). The badly paid","to":"<i>(b). The badly paid","kind":"scan misreading","why":"b read as 6: the second of the sub-heads (a)–(f); non-word"},
+  {"ch":19,"in":"text","from":"Section 38.—The Two","to":"Section 3.—The Two","kind":"scan misreading","why":"the digit 3 read as 38, between Sections 2 and 4; non-word"},
+  {"ch":29,"in":"text","from":"Eeproduction","to":"Reproduction","kind":"scan misreading","why":"R read as E; non-word"}
  ],
  "megasthenes-indica": [
   {"ch":1,"in":"text","from":"the arms of Selenkos ever","to":"the arms of Seleukos ever","kind":"scan misreading","why":"n read for u; 'Seleukos' throughout"},
@@ -2789,6 +2865,27 @@
   {"ch":49,"in":"text","from":"consulted Motse, saying: b Now I have","to":"consulted Motse, saying: Now I have","kind":"stray apparatus","why":"a lone 'b' in mid-sentence"},
   {"ch":49,"in":"text","from":"praised Prince Tse Lii, saying","to":"praised Prince Tse Lü, saying","kind":"scan misreading","why":"the same prince is 'Prince Tse Lü' at the end of the anecdote"},
   {"ch":49,"in":"text","from":"Prince Tse Lii was held captive","to":"Prince Tse Lü was held captive","kind":"scan misreading","why":"the same prince is 'Prince Tse Lü' at the end of the anecdote"}
+ ],
+ "nietzsche-beyond-good-and-evil": [
+  {"ch":2,"in":"text","from":"of ail “Will to Power”","to":"of all “Will to Power”","kind":"scan misreading","why":"l read as i; non-word"},
+  {"ch":2,"in":"text","from":"<i>Dianysiokolakes</i>","to":"<i>Dionysiokolakes</i>","kind":"scan misreading","why":"o read as a: the Greek word (from Dionysius, the tyrant) is spelt Dionysiokolax four lines on"},
+  {"ch":3,"in":"text","from":"(which everleaps and","to":"(which overleaps and","kind":"scan misreading","why":"o read as e; non-word"},
+  {"ch":3,"in":"text","from":"that transguring, complementary","to":"that transfiguring, complementary","kind":"scan misreading","why":"the fi ligature lost; non-word"},
+  {"ch":3,"in":"text","from":"tempter’s art and develry of","to":"tempter’s art and devilry of","kind":"scan misreading","why":"i read as e; non-word"},
+  {"ch":4,"in":"text","from":"merely charch-going people","to":"merely church-going people","kind":"scan misreading","why":"u read as a; non-word"},
+  {"ch":5,"in":"text","from":"and cails it his pride","to":"and calls it his pride","kind":"scan misreading","why":"l read as i; non-word"},
+  {"ch":5,"in":"text","from":"genius for adomment, if","to":"genius for adornment, if","kind":"scan misreading","why":"'rn' read as 'm'; non-word"},
+  {"ch":5,"in":"text","from":"to drink; be did not die","to":"to drink; he did not die","kind":"scan misreading","why":"h read as b: the subject is Eros"},
+  {"ch":6,"in":"text","from":"the latter tequires more","to":"the latter requires more","kind":"scan misreading","why":"r read as t; non-word"},
+  {"ch":6,"in":"text","from":"intellectually, and fs far","to":"intellectually, and is far","kind":"scan misreading","why":"i read as f; non-word"},
+  {"ch":6,"in":"text","from":"<i>Grandprobleme der Ethik</i>","to":"<i>Grundprobleme der Ethik</i>","kind":"scan misreading","why":"u read as a: Schopenhauer's Die beiden Grundprobleme der Ethik; the letter is damaged in the scan"},
+  {"ch":7,"in":"text","from":"pride, ail tenacious will","to":"pride, all tenacious will","kind":"scan misreading","why":"l read as i; non-word"},
+  {"ch":7,"in":"text","from":"plebeian, who cat ruthlessly","to":"plebeian, who cut ruthlessly","kind":"scan misreading","why":"u read as a; non-word in context"},
+  {"ch":8,"in":"text","from":"concern is appeaance and","to":"concern is appearance and","kind":"typo","why":"letter lost; non-word"},
+  {"ch":9,"in":"text","from":"Jean Paul knew what be was doing","to":"Jean Paul knew what he was doing","kind":"scan misreading","why":"h read as b"},
+  {"ch":10,"in":"text","from":"for a man mot to have","to":"for a man not to have","kind":"scan misreading","why":"n read as m; non-word"},
+  {"ch":6,"in":"text","from":"an endowment~that","to":"an endowment—that","kind":"scan misreading","why":"a dash read as a tilde, which the printing does not use"},
+  {"ch":11,"in":"text","from":"<i>vicious!</i>~See","to":"<i>vicious!</i>—See","kind":"scan misreading","why":"a dash read as a tilde, which the printing does not use"}
  ],
  "novgorod-chronicle": [
   {"ch":1,"in":"text","from":"with the men ol Novgorod","to":"with the men of Novgorod","kind":"scan misreading","why":"l for f"},
@@ -4768,9 +4865,55 @@
   {"ch":33,"in":"text","from":"</sup>:> <q>Dost thou","to":"</sup>: <q>Dost thou","kind":"stray apparatus","why":"a stray '>' typed after the colon that introduces the epigram (4.20)"},
   {"ch":44,"in":"text","from":"also he is to be admired</p>","to":"also he is to be admired.</p>","kind":"typo","why":"the full stop missing at the end of the Life's last sentence (5.74)"}
  ],
+ "sinclair-jungle": [
+  {"ch":1,"in":"text","from":"developed a sill\nof his own","to":"developed a will\nof his own","kind":"scan misreading","why":"w read as s; 'a sill of his own' has no sense (Project Gutenberg 140 reads 'a will of his own')"},
+  {"ch":1,"in":"text","from":"over and over again with-\nout rest","to":"over and over again without rest","kind":"line-break hyphen","why":"a line break left inside the word (it prints as 'with- out'); Project Gutenberg 140 reads 'without'"},
+  {"ch":3,"in":"text","from":"curled-hair works fur the cattle tails","to":"curled-hair works for the cattle tails","kind":"scan misreading","why":"o read as u; Project Gutenberg 140 reads 'works for the cattle tails'"},
+  {"ch":5,"in":"text","from":"cleaning out themtraps","to":"cleaning out the traps","kind":"run-together","why":"a space lost and a letter added; non-word (Project Gutenberg 140 reads 'cleaning out the traps')"},
+  {"ch":5,"in":"text","from":"her—it it was doubtful","to":"her—it was doubtful","kind":"doubled word","why":"a doubled word (Project Gutenberg 140 reads 'her—it was doubtful')"},
+  {"ch":5,"in":"text","from":"the predecessor of Jones had been jammed","to":"the predecessor of Jonas had been jammed","kind":"scan misreading","why":"the chapter's truck-pusher is Jonas, not the packer Jones (Project Gutenberg 140 reads 'the predecessor of Jonas')"},
+  {"ch":5,"in":"text","from":"would have vanished; was Jurgis's task","to":"would have vanished; it was Jurgis's task","kind":"scan misreading","why":"a word lost: the clause has no subject (Project Gutenberg 140 reads 'it was Jurgis' task')"},
+  {"ch":10,"in":"text","from":"For long time Ona had seen","to":"For a long time Ona had seen","kind":"scan misreading","why":"a word lost (Project Gutenberg 140 reads 'For a long time Ona had seen')"},
+  {"ch":11,"in":"text","from":"household expenses once account more","to":"household expenses once more","kind":"scan misreading","why":"a stray word from the line above ('a bank account'); Project Gutenberg 140 reads 'once more'"},
+  {"ch":15,"in":"text","from":"Then he began to to make love to me","to":"Then he began to—to make love to me","kind":"scan misreading","why":"the dash of a broken-off phrase lost, leaving a doubled word (Project Gutenberg 140 reads 'began to—to make love')"},
+  {"ch":27,"in":"text","from":"in an agony of fear least some one","to":"in an agony of fear lest some one","kind":"wrong word","why":"'least' for 'lest' (Project Gutenberg 140 reads 'fear lest some one')"}
+ ],
  "stowe-uncle-toms-cabin": [
   {"ch":15,"in":"text","from":"said Miss Opheha, as she","to":"said Miss Ophelia, as she","kind":"scan misreading","why":"li read as h; non-word (Ophelia 306 times; Project Gutenberg 203 reads Ophelia)"},
   {"ch":34,"in":"text","from":"visiters lised to praise","to":"visiters used to praise","kind":"scan misreading","why":"u read as li; non-word (Project Gutenberg 203 reads 'used to praise me')"},
   {"ch":45,"in":"text","from":"sons of the free slates would","to":"sons of the free states would","kind":"scan misreading","why":"t read as l; 'free states' (Project Gutenberg 203 reads 'free states')"}
+ ],
+ "ricardo-principles": [
+  {"ch":7,"in":"note","from":"in the followng proportions","to":"in the following proportions","kind":"typo","why":"a letter dropped in the transcription; non-word"}
+ ],
+ "riis-other-half": [
+  {"ch":28,"in":"text","from":"New York in 1880(census)","to":"New York in 1880 (census)","kind":"run-together","why":"a space lost before the bracket; the four rows under it read \"in 1880 (census)\""}
+ ],
+ "thoreau-civil-disobedience": [
+  {"ch":1,"in":"text","from":"a better goverment. Let","to":"a better government. Let","kind":"typo","why":"a letter dropped by the printer; non-word, 'government' four times in the same sentence"}
+ ],
+ "thoreau-walden": [
+  {"ch":6,"in":"text","from":"though perhaps lie has not read","to":"though perhaps he has not read","kind":"scan misreading","why":"he read as lie; 'lie has' cannot be meant (the subject is the man of the sentence before)"},
+  {"ch":18,"in":"text","from":"Plus habet hie vitæ","to":"Plus habet hic vitæ","kind":"typo","why":"'hie' is no Latin word here; Claudian's line (De sene Veronensi) answers 'hic … ille'"}
+ ],
+ "dubois-souls-of-black-folk": [
+  {"ch":2,"in":"text","from":"shut out from their worn by a vast veil","to":"shut out from their world by a vast veil","kind":"scan misreading","why":"a letter lost; 'their worn by a vast veil' cannot be meant; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'their world'"},
+  {"ch":3,"in":"text","from":"and the_Negro. Some","to":"and the Negro. Some","kind":"typo","why":"an underscore typed for a space"},
+  {"ch":3,"in":"text","from":"was not wholly wrog;","to":"was not wholly wrong;","kind":"typo","why":"a letter dropped; non-word"},
+  {"ch":3,"in":"text","from":"conspicuous position, w as naturally","to":"conspicuous position, was naturally","kind":"typo","why":"a space inside a word; non-word"},
+  {"ch":7,"in":"text","from":"Civil War. Prom the close of the war","to":"Civil War. From the close of the war","kind":"scan misreading","why":"F read as P; non-word"},
+  {"ch":8,"in":"text","from":"buzzed. T hen came a change","to":"buzzed. Then came a change","kind":"typo","why":"a space inside a word; non-word"},
+  {"ch":8,"in":"text","from":"disgorges it self up on the place","to":"disgorges itself upon the place","kind":"typo","why":"two spaces inside two words"},
+  {"ch":8,"in":"text","from":"Bolton estate. Alter the war","to":"Bolton estate. After the war","kind":"scan misreading","why":"f read as l; 'Alter the war it was for many years worked' cannot be meant"},
+  {"ch":8,"in":"text","from":"the low wide-hailed \"big house,\"","to":"the low wide-halled \"big house,\"","kind":"scan misreading","why":"l read as i; 'wide-hailed' is no word, a big house of wide halls"},
+  {"ch":11,"in":"text","from":"the (to them) all-imporfcant question","to":"the (to them) all-important question","kind":"scan misreading","why":"t read as f and c; non-word"},
+  {"ch":11,"in":"text","from":"flattery, of cajoling and dying.","to":"flattery, of cajoling and lying.","kind":"scan misreading","why":"l read as d; 'deception and flattery, of cajoling and dying' cannot be meant; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'cajoling and lying'"},
+  {"ch":12,"in":"text","from":"away from the hard- voiced city","to":"away from the hard-voiced city","kind":"line-break hyphen","why":"a space left after a hyphen; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'hard-voiced'"},
+  {"ch":14,"in":"text","from":"beside his re-\nserved orchestra chairs","to":"beside his reserved orchestra chairs","kind":"line-break hyphen","why":"a line break left inside the word (it prints as 're- served')"},
+  {"ch":14,"in":"text","from":"we 'll try you awhile. Good -morning.","to":"we 'll try you awhile. Good-morning.","kind":"typo","why":"a space before a hyphen; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'Good-morning'"},
+  {"ch":14,"in":"text","from":"never left it again. When he game back","to":"never left it again. When he came back","kind":"scan misreading","why":"c read as g; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'came back'"},
+  {"ch":14,"in":"text","from":"reflectively, \"Too had, too bad","to":"reflectively, \"Too bad, too bad","kind":"scan misreading","why":"b read as h; the phrase is repeated; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'Too bad, too bad'"},
+  {"ch":16,"in":"text","from":"vouchsafe that this my hook fall not","to":"vouchsafe that this my book fall not","kind":"scan misreading","why":"b read as h; 'this my hook' cannot be meant; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'this my book'"},
+  {"ch":3,"in":"text","from":"The~annals of this Ninth Crusade","to":"The annals of this Ninth Crusade","kind":"typo","why":"a tilde typed for a space"}
  ]
 }
