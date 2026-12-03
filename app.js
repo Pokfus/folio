@@ -13591,6 +13591,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      above (the slate first taken here was Stowe's, placed the same day): this slate blue stands 12.1 from its nearest,
      Cassius Dio, and reads 4.58:1 on the tightest light paper. */
   "John Locke": "#455472",
+  /* Dec 2026, adding Brehaut's Gregory of Tours: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 115 inks above
+     (the slate first taken here was Stowe's, placed the same day): this dark oxblood stands 11.8 from its nearest and
+     reads 7.87:1 on the tightest light paper. */
+  "Gregory of Tours": "#571E1B",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19774,6 +19779,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Book",
       count: 20,
       total: 20,
+    },
+    {
+      id: "gregory-history-franks",
+      title: "History of the Franks",
+      subtitle: "Selections, with Summaries of the Chapters Left Out",
+      author: "Gregory of Tours",
+      /* Books I–IV come down to Sigibert's death in 575, the epilogue was written in 594 (Brehaut's Introduction) */
+      written: "c. 575–594 CE",
+      year: 575,
+      added: "2026-12-03",
+      tradition: "Medieval Europe",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the epilogue, 594
+      glossUntil: 594,
+      translator: "Ernest Brehaut",
+      edition: "History of the Franks, by Gregory, Bishop of Tours, selections translated with notes by Ernest Brehaut, Records of Civilization: Sources and Studies, Columbia University Press, New York, 1916",
+      /* Brehaut 1916, d. 1953; Halsall's Sourcebook transcription corrected against five scans of the printing.
+         See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where Ernest Brehaut's translation was published in 1916. Gregory of " +
+        "Tours wrote the History in Latin and died in 594; Brehaut died in 1953, so the translation is also out of " +
+        "copyright in countries where copyright lasts for the author's life plus seventy years or less. The text is " +
+        "Paul Halsall's transcription in the Internet Medieval Sourcebook, corrected word by word against five " +
+        "scans of the 1916 printing.",
+      sourceName: "Internet Medieval Sourcebook",
+      sourceUrl: "https://sourcebooks.fordham.edu/basis/gregory-hist.asp",
+      /* NO `origLang`: Gregory's Latin is not carried. Ten Books, Gregory's first preface heading the first. */
+      chapterWord: "Book",
+      count: 10,
+      total: 10,
     },
     {
       id: "kojiki",

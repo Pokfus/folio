@@ -28232,6 +28232,111 @@ const BOOKS = {
       "XV", "XVI", "XVII", "XVIII", "XIX", "XX"][n - 1],
     minChars: 1000,
   },
+  "gregory-history-franks": {
+    title: "History of the Franks",
+    subtitle: "Selections, with Summaries of the Chapters Left Out",
+    author: "Gregory of Tours",
+    translator: "Ernest Brehaut",
+    edition: "History of the Franks, by Gregory, Bishop of Tours, selections translated with notes by Ernest Brehaut, Records of Civilization: Sources and Studies, Columbia University Press, New York, 1916",
+    written: "c. 575–594 CE",
+    year: 575,
+    /* ---------- THE LICENCE, AND WHY THIS TRANSCRIPTION ----------
+       Gregory wrote in Latin and died in 594. Brehaut's translation was published in New York in 1916, so it is
+       public domain in the United States; Brehaut died in 1953 (the Library of Congress name authority, as
+       Internet Archive's records give it), so it is also out of copyright wherever the term is life plus seventy
+       years or less, and NOT yet where it is longer — the rights box says so.
+       English Wikisource has only `Index:History of the Franks.djvu`, unproofread (281 of 326 pages at
+       "not proofread", 2026-12-03) and transcluded nowhere, and Gutenberg has no copy. The text is therefore Paul
+       Halsall's transcription in the Internet Medieval Sourcebook (Fordham), dated 1997: the whole of Brehaut's
+       pp. 1–248, one HTML page. Its foot claims copyright in "the specific electronic form" and allows educational
+       and personal copying, not commercial use; the words are Brehaut's and public domain, and what is shipped is
+       that text re-read against the printing (below), not the page's markup. It was made by OCR and carries the
+       OCR's slips, Halsall's spell-checker's modernisations ("tonight" for the printing's "to-night",
+       "worshipped" for "worshiped") and dropped stops, so it is corrected by `fixes`
+       (`.claude/book-fixes/gregory-history-franks.json`, 408 rows), every word row read off FIVE Internet Archive
+       scans of the 1916 printing (`historyoffranks00greguoft`, `historyoffranks01greg`, `historyoffranks00greg_0`,
+       `historyoffranks0000greg_s5a2`, `historyoffranks0000greg_l0r9`): a position is taken only where at least two
+       scans resolve it by its three words either side, all that do agree, and none agrees with the transcription;
+       the scans' own misreadings of æ, è and ê were then struck out by hand, and so was the one place all five
+       scans keep a printer's slip the transcription had mended ("ot" for "of"). The punctuation rows were found the
+       same way, with three scans agreeing. The Greek letters Chilperic added to the alphabet (Book V, ch. 44),
+       which the transcription gives as "[omega]" placeholders, were read off the page image.
+       ---------- WHAT IS TAKEN ----------
+       Gregory's first preface and his ten Books as Brehaut selected them: Gregory's own contents of each Book,
+       the chapters Brehaut translated (whole or in part) and his bracketed summaries of the rest, with his
+       footnotes as far as the transcription carries them (it gave them inline; see `extractBrehaut`). Not taken:
+       Halsall's comments and bibliography, Brehaut's Introduction (as Morley's and Chamberlain's are not), and
+       the transcriber's own additions — the Latin and another translation of VIII.20 and a modern article cited
+       under it, and one note that is a modern year. Brehaut's endnotes (pp. 263–275), his selections from the
+       Miracles, genealogies and map are not in the transcription and not here. Two short footnotes the
+       transcription left out (a reference to Bonnet in Book X, and a long note on Bertram of Bordeaux in Book
+       VIII) are not supplied. */
+    rights:
+      "Public domain in the United States, where Ernest Brehaut's translation was published in 1916. Gregory of " +
+      "Tours wrote the History in Latin and died in 594; Brehaut died in 1953, so the translation is also out of " +
+      "copyright in countries where copyright lasts for the author's life plus seventy years or less. The text is " +
+      "Paul Halsall's transcription in the Internet Medieval Sourcebook, corrected word by word against five " +
+      "scans of the 1916 printing.",
+    sourceName: "Internet Medieval Sourcebook",
+    sourceUrl: "https://sourcebooks.fordham.edu/basis/gregory-hist.asp",
+    url: "https://sourcebooks.fordham.edu/basis/gregory-hist.asp",
+    charset: "iso-8859-1",
+    layout: "brehaut",
+    keepParas: true,
+    fixes: JSON.parse(fs.readFileSync(path.join(__dirname, "book-fixes", "gregory-history-franks.json"), "utf8")),
+    brehaut: {
+      start: /<p>\s*<center spry:hover="H_Subitle">\s*<b>PREFACE<\/b>/,
+      end: /HERE ENDS IN CHRIST'S NAME THE TENTH BOOK OF THE HISTORIES/,
+      // VIII.20: the chapter's head, its Latin, another translation, and the article cited under it — the transcriber's
+      drop: [/<p> <span class="H_body_text"><b>20\.<\/b> <\/span><\/p>\s*<p><span class="H_body_text"> Exstitit[\s\S]*?Myth of the Soulless Woman[\s\S]*?<\/p>/],
+      raw: [
+        // Halsall's inline Psalm reference is Brehaut's footnote "Psalms cxxxv. 13." (the scans)
+        ["the Red Sea in parts.'' [Ps. 135:13] But", "the Red Sea in parts.\" [<i><b>note:</b> Psalms cxxxv. 13.</i>] But"],
+        ["IN CHRIST'S NAWIE HERE", "IN CHRIST'S NAME HERE"],
+        // the scans: "IN THE NAME OF OUR LORD JESUS CHRIST HERE BEGINS THE TENTH BOOK"
+        ["THE NAME OF OUR LORD JESUS CHRIST <br />", "IN THE NAME OF OUR LORD JESUS CHRIST <br />"],
+        ["of the body.</i>]I He is overcome", "of the body.</i>] He is overcome"],
+      ],
+      // a note no scan prints: the transcriber's year for the total of Book IV
+      dropNotes: ["=590AD"],
+      // the words that keep their capital when an incipit or explicit is set in sentence case
+      names: ["Histories", "Christ's", "Christ", "Gregory's", "God", "Amen", "Lord", "Jesus", "Childebert", "Martin"],
+    },
+    /* THE FRONT MATTER — chapter 0. Gregory's life and the three parts of the History are Brehaut's Introduction
+       (Clermont, Tours after 573, 538–594, books I–IV to Sigibert's death in 575, V–VI to Chilperic's in 584, VII–X
+       to 591, the epilogue in 594); the rest was read off the text (the first preface, Clovis at Soissons and his
+       baptism, the closing chapter of Book VI on Chilperic, the list of bishops and works in Book X ch. 31). */
+    about: [
+      "The <b>History of the Franks</b> is the history of Gaul in the century after the fall of Roman rule, written " +
+        "by the bishop of Tours. Gregory called it simply his ten books of Histories. He begins, as the chronicles " +
+        "he had read began, with the creation of the world, and passes quickly through the Bible and the persecutions " +
+        "to the coming of Christianity into Gaul and the death of Saint Martin of Tours. The second book tells of the " +
+        "Franks and of Clovis: the vase broken at Soissons, his marriage to Clotilda, his baptism, and the wars in " +
+        "which he made himself master of Gaul and killed the kings of his own family who stood in his way.",
+      "From there the History follows the kings descended from Clovis — their partitions of the kingdom, their " +
+        "wars with one another and with their neighbours, their marriages and murders — and, as it comes down into " +
+        "Gregory's own lifetime, it grows into a record of what he saw and heard: the feud of the queens Brunhilda " +
+        "and Fredegunda, the reign of Chilperic, whom Gregory sums up without mercy at the close of the sixth book, " +
+        "Gundovald's attempt on the throne, plagues, portents and floods, quarrels of bishops and counts, and the " +
+        "revolt of the nuns of Poitiers. Miracles of the saints are told beside slaughters, because, as he says at " +
+        "the opening of the second book, it is the succession of the times that has furnished the arrangement.",
+      "Gregory, born of a noble family of Clermont in Auvergne, lived from 538 to 594 and was bishop of " +
+        "Tours from 573. By Brehaut's account he wrote the History in three parts: Books I–IV down to the death of " +
+        "King Sigibert in 575, Books V–VI down to the death of Chilperic in 584, and Books VII–X down to 591, with " +
+        "an epilogue written in 594. In that epilogue he lists the bishops of Tours, names himself the nineteenth, " +
+        "and counts up his own writings. His Latin is that of his time, and he asks pardon in his preface for the " +
+        "rudeness of his speech; for much of what he tells he is the only witness.",
+      "This is <b>Ernest Brehaut</b>'s translation of 1916, and it is a <i>selection</i>: Brehaut translated " +
+        "some chapters, whole or in part, and summarised the rest. Each book opens with Gregory's own list of its chapters; the " +
+        "chapters Brehaut translated stand under their numbers, and the ones he left out are summarised in square " +
+        "brackets. His notes are given as far as the transcription carries them. The text is Paul Halsall's " +
+        "transcription in the Internet Medieval Sourcebook, corrected against five scans of the printed book.",
+    ],
+    chapterWord: "Book",
+    chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    titleOf: (n) => "Book " + ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"][n - 1],
+    minChars: 1000,
+  },
   "kojiki": {
     title: "Kojiki",
     subtitle: "Records of Ancient Matters",
@@ -44410,6 +44515,280 @@ function whistonNum(s) {
 }
 
 /* ============================================================
+   BREHAUT'S GREGORY OF TOURS, OUT OF ONE SOURCEBOOK PAGE        (layout: "brehaut")
+   ============================================================
+   Dec 2026, adding Gregory of Tours's History of the Franks in Ernest Brehaut's abridged translation
+   (Records of Civilization, Columbia University Press, 1916). Wikisource has only an unproofread,
+   untranscluded Index of the scan, so the text is Paul Halsall's transcription in the Internet Medieval
+   Sourcebook (Fordham), one HTML page of the whole book, cached as `en-page.html`. What it settled, each
+   a quiet failure if missed:
+   · A TAB IS ONE OF GREGORY'S TEN BOOKS; Gregory's first preface opens tab 1. The page's own headings
+     ("BOOK II") are dropped and checked as a run I..X; the page's front matter (Halsall's comments,
+     Brehaut's introduction) and its bibliography are outside the slice (`start` / `end`, each found once).
+   · GREGORY'S OWN CONTENTS OPEN EVERY BOOK ("HERE BEGIN THE CHAPTERS OF THE SECOND BOOK" … "HERE END THE
+     CHAPTERS"). They are kept, one small paragraph a chapter, because they are the only place a reader
+     sees what Brehaut left out; the bold that marks the translated ones is the transcriber's and goes.
+     Their numbers are checked as a run 1..N in every Book.
+   · A TRANSLATED CHAPTER IS HEADED BY ITS BARE NUMBER ("<b>1.</b>"); it becomes Bede's form,
+     `<p><span class="bk-n">1</span> <b>title</b></p>`, the title transcribed from the same Book's
+     contents — never composed — and a number with no contents line throws.
+   · BREHAUT SUMMARISES THE CHAPTERS HE LEAVES OUT in a bracketed paragraph ("[<b>3.</b> Persecutions of
+     Catholics…]"); kept as printed, and every chapter number, translated or summarised, is checked to run
+     forward through the Book.
+   · THE NOTES are Brehaut's, which the transcription sets INLINE, in brackets and italic, at the word they
+     annotate ("[<i><b>note:</b> the Arians</i>]"). Each is lifted to the notes fold at that point,
+     numbered from 1 per Book, its label dropped and its italic turned back the right way round (the
+     transcription italicised the note and set the Latin in it roman); a note whose text is mostly roman
+     ("[<b>note:</b> June 14]") is left roman. A stray footnote figure at a note's head ("2 Reading…") goes.
+     A note in a summary paragraph is lifted the same way. The printed notes open on a capital and end on a
+     stop, which the transcription often drops, so a note is given both (counted, `noteForm`).
+   · THE TRANSCRIBER'S INSERTIONS go (`drop`, each a regex that must match once): the Latin and the other
+     translation of VIII.20 and the article cited under it. Brehaut's own bracketed summary of that
+     chapter stays. `dropNotes` names a note that is the transcriber's own (a year, "=590AD", which no scan
+     prints); it goes with its marker. `raw` is a short list of repairs that must be made BEFORE the page
+     is read (each must stand once): one that changes how a line is classed (an incipit read "NAWIE", one
+     that lost its "IN"), one that turns the transcriber's inline Psalm reference back into Brehaut's
+     note, and a stray letter after a note's bracket. Every correction of the WORDS is a `fixes` row, read
+     off five scans of the 1916 printing (see the entry).
+   · THE INCIPITS AND EXPLICITS ("HERE BEGINS THE SECOND BOOK") are Gregory's; they are kept as heads, in
+     sentence case (the names in `names` keep their capital). The rows of dashes go.
+   · A soft hyphen (&#173;) is the scan's hyphen between two letters, an en dash between two figures
+     ("23–25") and otherwise a dash. A <blockquote> (the treaty of Andelot, the bishops' decision) is set as
+     a quotation. Anything centred that this reader does not know is reported. */
+function extractBrehaut(h, BOOK, warn) {
+  const B = BOOK.brehaut;
+  const c = { books: 0, contents: 0, heads: 0, summaries: 0, notes: 0, flipped: 0, quotes: 0, incipits: 0, dropped: 0, figures: 0, stray: 0, raw: 0, noteDropped: 0, noteForm: 0, noteFigs: 0 };
+  const once = (rx, what, from) => {
+    const all = h.slice(from || 0).match(new RegExp(rx.source, "g")) || [];
+    if (all.length !== 1) throw new Error("brehaut: " + what + " stands " + all.length + " time(s), not once");
+    const m = new RegExp(rx.source).exec(h.slice(from || 0));
+    return { at: (from || 0) + m.index, end: (from || 0) + m.index + m[0].length };
+  };
+  const a = once(B.start, "the first preface's head");
+  const z = once(B.end, "the last Book's explicit", a.at);
+  let s = h.slice(a.at, z.end);
+  for (const rx of B.drop || []) {
+    const all = s.match(new RegExp(rx.source, "g")) || [];
+    if (all.length !== 1) throw new Error("brehaut: a transcriber's insertion (" + rx.source.slice(0, 40) + "…) stands " + all.length + " time(s), not once");
+    s = s.replace(rx, "");
+    c.dropped++;
+  }
+  for (const [from, to] of B.raw || []) {
+    const k = s.split(from).length - 1;
+    if (k !== 1) throw new Error("brehaut: a raw repair (" + from.slice(0, 40) + "…) stands " + k + " time(s), not once");
+    s = s.split(from).join(to);
+    c.raw++;
+  }
+  /* entities, and the soft hyphen read three ways */
+  const named = { nbsp: " ", quot: '"', amp: "&amp;", aelig: "æ", AElig: "Æ", egrave: "è", eacute: "é", Eacute: "É",
+    acirc: "â", ecirc: "ê", ocirc: "ô", iuml: "ï", iacute: "í", Aacute: "Á" };
+  s = s.replace(/&([a-zA-Z]+);/g, (w, k) => {
+    if (k in named) return named[k];
+    warn("an entity this reader does not know: " + w);
+    return w;
+  }).replace(/&#(\d+);/g, (w, d) => (+d === 156 ? "œ" : +d === 173 ? "\u00ad" : +d === 133 ? "…" : +d === 182 || +d === 187 ? (c.stray++, "") : (warn("a numeric entity this reader does not read: " + w), w)));
+  s = s.replace(/(\d)\s*\u00ad\s*(\d)/g, "$1–$2")
+    .replace(/([A-Za-zÀ-ÿœ])\u00ad(?=[A-Za-zÀ-ÿœ])/g, "$1-")
+    .replace(/\s*\u00ad\s*-?\s*/g, "—");
+  /* the page, read flat: every <p>, <center>, <blockquote> and table cell breaks a paragraph; <i> and <b>
+     are states, closed at every break, <i> always outside <b> */
+  const paras = [];
+  {
+    let cur = "", it = false, bd = false, center = false, quote = 0;
+    const open = () => (it ? "<i>" : "") + (bd ? "<b>" : "");
+    const brk = () => {
+      paras.push({ html: cur + (bd ? "</b>" : "") + (it ? "</i>" : ""), center, quote: quote > 0 });
+      cur = open();
+    };
+    const rx = /<(\/?)([a-zA-Z0-9]+)([^>]*)>/g;
+    let pos = 0, m;
+    while ((m = rx.exec(s))) {
+      cur += s.slice(pos, m.index);
+      pos = rx.lastIndex;
+      const close = !!m[1], name = m[2].toLowerCase();
+      if (/^(p|div|h[1-6]|hr|table|tr|td|li|ul)$/.test(name)) brk();
+      else if (name === "center") { brk(); center = !close; }
+      else if (name === "blockquote") { brk(); quote += close ? -1 : 1; }
+      else if (/^(i|em|b|strong)$/.test(name)) {
+        const was = (bd ? "</b>" : "") + (it ? "</i>" : "");
+        if (name === "i" || name === "em") it = !close; else bd = !close;
+        cur += was + open();
+      }
+      else if (name === "br") cur += " ";
+      else if (name === "img") { c.figures++; }
+    }
+    cur += s.slice(pos);
+    brk();
+  }
+  const tidy = (x) => {
+    let t = x.replace(/\s+/g, " ");
+    for (let k = 0; k < 3; k++) t = t.replace(/<(i|b)>(\s*)<\/\1>/g, "$2").replace(/<\/(i|b)>(\s*)<\1>/g, "$2");
+    return t.replace(/<(i|b)>(\s+)/g, "$2<$1>").replace(/(\s+)<\/(i|b)>/g, "</$2>$1").trim();
+  };
+  const text = (x) => x.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+  const names = new RegExp("\\b(" + B.names.join("|") + ")\\b", "gi");
+  const sentence = (t) => {
+    let x = t.replace(/[\s\-—']+$/, "").toLowerCase().replace(names, (w) => B.names.find((n) => n.toLowerCase() === w.toLowerCase()));
+    return x.replace(/(^|[.!?]\s+)([a-z])/g, (w, a, b) => a + b.toUpperCase());
+  };
+
+  /* the notes of one paragraph: the runs of text with their italic state, a note being the run from a
+     "[" whose text opens on "note:" to the "]" that closes it */
+  const liftNotes = (html, notes) => {
+    const runs = [];
+    let it = false, bd = false;
+    for (const part of html.split(/(<\/?[ib]>)/)) {
+      if (!part) continue;
+      const m = /^<(\/?)([ib])>$/.exec(part);
+      if (m) { if (m[2] === "i") it = !m[1]; else bd = !m[1]; continue; }
+      for (const ch of part) runs.push({ ch, it, bd });
+    }
+    const plain = runs.map((r) => r.ch).join("");
+    const out = [];
+    let i = 0;
+    while (i < runs.length) {
+      if (runs[i].ch === "[" && /^\[\s*note\s*:/i.test(plain.slice(i, i + 12))) {
+        let d = 0, j = i;
+        for (; j < runs.length; j++) {
+          if (runs[j].ch === "[") d++;
+          else if (runs[j].ch === "]" && --d === 0) break;
+        }
+        if (j >= runs.length) { warn("a note that never closes: " + plain.slice(i, i + 70)); out.push(runs[i++]); continue; }
+        let body = runs.slice(i + 1, j);
+        const lab = /^\s*note\s*:\s*/i.exec(plain.slice(i + 1, j))[0].length;
+        body = body.slice(lab);
+        const letters = body.filter((r) => /[A-Za-z]/.test(r.ch));
+        const flip = letters.filter((r) => r.it).length * 2 > letters.length;
+        if (flip) c.flipped++;
+        let nh = "", ni = false;
+        for (const r of body) {
+          const want = flip ? !r.it : r.it;
+          if (want !== ni) { nh += want ? "<i>" : "</i>"; ni = want; }
+          nh += r.ch === "<" ? "&lt;" : r.ch;
+        }
+        if (ni) nh += "</i>";
+        nh = tidy(nh).replace(/^(?:<i>)?\d+\s+(?=\S)/, (w) => { c.noteFigs++; return w.startsWith("<i>") ? "<i>" : ""; });
+        if ((B.dropNotes || []).includes(nh.replace(/<[^>]+>/g, ""))) {
+          c.noteDropped++;
+          while (out.length && /\s/.test(out[out.length - 1].ch)) out.pop();
+          i = j + 1;
+          continue;
+        }
+        /* the printed notes open on a capital (a Latin word in italic keeps its case) and end on a stop */
+        const n0 = nh;
+        nh = nh.replace(/^([a-z])/, (w) => w.toUpperCase());
+        if (!/[.?!]["')\]]?(?:<\/i>)?$/.test(nh)) nh += ".";
+        if (nh !== n0) c.noteForm++;
+        notes.push(nh);
+        c.notes++;
+        while (out.length && /\s/.test(out[out.length - 1].ch)) out.pop();
+        out.push({ marker: notes.length });
+        i = j + 1;
+        continue;
+      }
+      out.push(runs[i++]);
+    }
+    let res = "", oi = false, ob = false;
+    const setTo = (wi, wb) => {
+      if (ob && (!wb || wi !== oi)) { res += "</b>"; ob = false; }
+      if (oi !== wi) { res += wi ? "<i>" : "</i>"; oi = wi; }
+      if (wb && !ob) { res += "<b>"; ob = true; }
+    };
+    for (const r of out) {
+      if (r.marker) { setTo(oi, ob); res += "@@FN" + r.marker + "@@"; continue; }
+      setTo(r.it, r.bd);
+      res += r.ch;
+    }
+    setTo(false, false);
+    return tidy(res);
+  };
+
+  const chapters = [];
+  let book = null, state = "text", pending = [];
+  const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
+  const startBook = (n) => {
+    book = { n, out: pending, notes: [], titles: {}, last: 0, lastHead: 0, contents: 0 };
+    pending = [];
+    chapters.push(book);
+  };
+  pending = [];
+  const emit = (x) => (book ? book.out : pending).push(x);
+  for (const p of paras) {
+    const html = tidy(p.html), t = text(html);
+    if (!t) continue;
+    if (p.center) {
+      const bm = /^BOOK ([IVX]+)$/.exec(t);
+      if (bm) {
+        if (bm[1] !== ROMAN[chapters.length]) throw new Error("brehaut: the Book heads run out of order at " + t);
+        startBook(chapters.length + 1);
+        c.books++;
+        continue;
+      }
+      if (/^-+$/.test(t) || t === "PREFACE") continue;
+      if (/HERE BEGIN THE CHAPTERS/.test(t)) state = "contents";
+      else if (/HERE END THE CHAPTERS|HERE ENDS THE LIST OF CHAPTERS/.test(t)) state = "text";
+      else if (/^(?:IN CHRIST'S NAME|IN THE NAME OF OUR LORD|HERE BEGINS|HERE ENDS)/.test(t)) state = "text";
+      else { warn("a centred line this reader does not know: " + t.slice(0, 80)); emit("<p>" + html + "</p>"); continue; }
+      c.incipits++;
+      emit('<p class="bk-head">' + sentence(t.replace(/\s*-{3,}.*$/, "")) + "</p>");
+      continue;
+    }
+    if (state === "contents") {
+      const m = /^(\d+)[.,]*\s*—?\s*(.+)$/.exec(t);
+      if (!m || !book) { warn("a contents line this reader does not read: " + t.slice(0, 80)); continue; }
+      const n = +m[1];
+      if (n !== book.contents + 1) warn("Book " + book.n + ": contents line " + (book.contents + 1) + " is numbered " + n);
+      book.contents = n;
+      book.titles[n] = m[2].replace(/\s*\.$/, "");
+      c.contents++;
+      emit('<p class="bk-small">' + n + ". " + m[2] + "</p>");
+      continue;
+    }
+    if (!book) {
+      emit("<p>" + liftNotes(html, []) + "</p>");
+      continue;
+    }
+    const hm = /^(?:<b>)?(\d+)\.?\s*(?:<\/b>)?$/.exec(html);
+    if (hm) {
+      const n = +hm[1];
+      if (!book.titles[n]) throw new Error("brehaut: Book " + book.n + " heads a chapter " + n + " its contents do not list");
+      if (n < book.last || n === book.lastHead) warn("Book " + book.n + ": chapter " + n + " follows chapter " + book.last);
+      book.last = book.lastHead = n;
+      c.heads++;
+      emit("<p>@@CH" + n + "@@" + book.titles[n] + "</p>");
+      continue;
+    }
+    if (/^\[\s*<b>\d/.test(html)) {
+      for (const m of html.matchAll(/<b>\s*(\d+)(?:[–-](\d+))?\.?\s*<\/b>/g)) {
+        const n = +m[1];
+        if (n <= book.last) warn("Book " + book.n + ": a summary's chapter " + n + " follows chapter " + book.last);
+        book.last = +(m[2] || m[1]);
+      }
+      c.summaries++;
+      emit("<p>" + liftNotes(html, book.notes) + "</p>");
+      continue;
+    }
+    const body = liftNotes(html, book.notes);
+    if (p.quote) { c.quotes++; emit("<blockquote><p>" + body + "</p></blockquote>"); }
+    else emit("<p>" + body + "</p>");
+  }
+  if (chapters.length !== BOOK.chapters.length) throw new Error("brehaut: " + chapters.length + " Books found; " + BOOK.chapters.length + " expected");
+  /* Gregory's first preface stands before Book I's head */
+  return {
+    chapters: chapters.map((b, i) => {
+      let x = b.out.join("\n");
+      x = x.replace(/\s*@@FN(\d+)@@/g, '<sup class="fn" data-fn="$1"></sup>');
+      x = x.replace(/<p>@@CH(\d+)@@([\s\S]*?)<\/p>/g, '<p><span class="bk-n">$1</span> <b>$2</b></p>');
+      if (/@@/.test(x)) warn("Book " + b.n + ": a placeholder was left in the text");
+      const marks = (x.match(/class="fn"/g) || []).length;
+      if (marks !== b.notes.length) warn("Book " + b.n + ": " + marks + " markers for " + b.notes.length + " notes");
+      return { n: b.n, html: x, notes: b.notes };
+    }),
+    counts: c,
+  };
+}
+
+/* ============================================================
    GIBBON'S DECLINE AND FALL — one Gutenberg HTML file of six volumes     (layout: "gibbon")
    ============================================================
    Dec 2026. Project Gutenberg 25717, David Widger's assembly of ebooks 731–736 (David Reed's
@@ -48486,6 +48865,33 @@ async function fetchEnglish() {
     console.log("  " + g.chapters.length + " tabs, " + c.pieces + " piece heads, " + c.dates + " first line(s) set as paragraphs, " +
       c.pres + " preformatted block(s) set as " + c.preParas + " paragraph(s), " + c.breaks + " line break(s) kept; " +
       c.frontMatter + " volume title page(s) left out, " + c.dw + " transcriber's note(s) taken out");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
+  /* BREHAUT'S GREGORY OF TOURS — one Sourcebook page of the whole book, cut at its Books; see the block above
+     extractBrehaut. */
+  if (BOOK.layout === "brehaut") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-page.html");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else {
+      raw = new TextDecoder(BOOK.charset || "utf-8").decode(await fetchBuffer(BOOK.url));
+      fs.mkdirSync(CACHE, { recursive: true });
+      fs.writeFileSync(cf, raw);
+    }
+    const g = correctGot(extractBrehaut(raw.replace(/\r\n?/g, "\n"), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " Books, " + c.contents + " contents lines, " + c.heads + " chapter heads, " + c.summaries +
+      " bracketed summaries, " + c.notes + " notes (" + c.flipped + " with their italic turned back, " + c.noteForm +
+      " given a capital or a stop, " + c.noteFigs + " stray figure(s) dropped, " + c.noteDropped + " transcriber's note(s) left out), " +
+      c.quotes + " quoted block(s), " + c.incipits + " incipit(s) and explicit(s); " + c.dropped + " transcriber's insertion(s) and " +
+      c.stray + " stray mark(s) left out, " + c.raw + " raw repair(s)");
     g.chapters.forEach((ch) => {
       if (ch.n < FROM || ch.n > TO) return;
       if (ch.html.length < (BOOK.minChars || 200))
