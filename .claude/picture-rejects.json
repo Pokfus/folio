@@ -1,5 +1,5 @@
 {
- "about": "Commons files already LOOKED AT for a card and rejected, by the picture rounds of PRs #902, #905, #912, #919 and the round after them (Dec 2026). A later round skips these files for that card; a different file for the card may still be tried. Lead images of earlier rounds are included where the file name was known. Not part of the site.",
+ "about": "Commons files already LOOKED AT for a card and rejected, by the picture rounds of PRs #902, #905, #912, #919, #923 and the round after them (Dec 2026). A later round skips these files for that card; a different file for the card may still be tried. Lead images of earlier rounds are included where the file name was known. Not part of the site.",
  "rejected": {
   "astro-094": [
    "NASA-14114-HubbleSpaceTelescope-DebrisDisks-20140424.jpg",
@@ -379,6 +379,9 @@
   "ru-432": [
    "January Suchodolski - Akhaltsikhe siege.jpg"
   ],
+  "ru-435": [
+   "B pokrovsky kazn 1849.jpg"
+  ],
   "ru-510": [
    "May Laws (1898).jpg"
   ],
@@ -582,6 +585,9 @@
   ],
   "us-932": [
    "Tonkingunboats.jpg"
+  ],
+  "us-945": [
+   "My Lai massacre woman and children.jpg"
   ],
   "us-948": [
    "Helicopter evacuation of Saigon atop 22 Gia Long Street.webp"
