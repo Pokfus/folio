@@ -85,8 +85,8 @@ from a page that prints it**, and is marked so with the batch and the source.
 | First Dynasty | c. 3000 – 2890 BCE | confirmed B6 (a timeline that names Shaw; `eg-057`) |
 | Second Dynasty | c. 2890 – 2686 BCE | confirmed B7 (Muhs 2016, after Shaw; `eg-067`) |
 | Old Kingdom (Third to Eighth Dynasties) | c. 2686 – 2160 BCE | provisional |
-| Third Dynasty | c. 2686 – 2613 BCE | provisional |
-| Fourth Dynasty | c. 2613 – 2494 BCE | provisional |
+| Third Dynasty | c. 2686 – 2613 BCE | confirmed B10 (the Art Institute of Chicago, after Shaw; `eg-092`) |
+| Fourth Dynasty | c. 2613 – 2494 BCE | confirmed B10 (the same page; `eg-098`) |
 | Fifth Dynasty | c. 2494 – 2345 BCE | confirmed B9 (the Art Institute of Chicago, after Shaw; `eg-082`) |
 | Sixth Dynasty | c. 2345 – 2181 BCE | provisional |
 | First Intermediate Period | c. 2160 – 2055 BCE | provisional |
@@ -238,6 +238,11 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Edfu nilometer's temple built / the Islamic annual record | 237 – 57 BCE / 622 – 1902 CE | Bonneau 1986; Manning 2017 (`eg-085`) |
 | the Abydos boats built (the excavators) | c. 2950 – 2775 BCE | O'Connor and Adams 2001 (`eg-087`) |
 | the Wadi Hammamat quarry worked | c. 3000 BCE – 400 CE | Harrell (`eg-088`) |
+| the first pyramid (the Step Pyramid, the ministry's date) / the last royal one (Ahmose's) | c. 2686 – 2667 BCE / c. 1550 – 1525 BCE | the Ministry of Tourism and Antiquities (`eg-091`, `eg-094`, `eg-096`) |
+| the Third Dynasty (conventional) / Wilkinson's dates | c. 2686 – 2613 BCE / c. 2670 – 2600 BCE | the Art Institute of Chicago, after Shaw (`eg-092`) |
+| Djoser's reign on Shaw's table (beside the protected line's c. 2686 – 2667) | c. 2667 – 2648 BCE | the Art Institute of Chicago (`eg-093`, `eg-095`, in prose) |
+| the Fourth Dynasty (conventional) | c. 2613 – 2494 BCE | the Art Institute of Chicago, after Shaw (`eg-098`) |
+| the Meidum Pyramid built (the ministry's date) | c. 2613 – 2589 BCE | the Ministry of Tourism and Antiquities (`eg-100`) |
 
 ## Chronology pins
 
@@ -311,4 +316,10 @@ eg-084: 2937; 2821
 eg-085: 237; 57; 622; 1902
 eg-087: 2950; 2775
 eg-088: 3000; 400
+eg-091: 2686; 2667; 1550; 1525
+eg-092: 2686; 2613; 2670; 2600
+eg-094: 2686; 2667
+eg-096: 2686; 2667
+eg-098: 2613; 2494
+eg-100: 2613; 2589
 ```

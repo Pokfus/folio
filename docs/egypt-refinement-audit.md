@@ -288,7 +288,7 @@ notes not counted); batches are done in plan order unless the user says otherwis
 | B7 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-061`–`eg-070` | 10 | 60 | 40 | **done 2026-11-29** |
 | B8 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-071`–`eg-080` | 10 | 62 | 55 | **done 2026-11-29** |
 | B9 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-081`–`eg-090` | 10 | 62 | 55 | **done 2026-11-29** |
-| B10 | The Old Kingdom (`eg-old-kingdom`) | `eg-091`–`eg-100` | 10 | 72 | 49 | to do |
+| B10 | The Old Kingdom (`eg-old-kingdom`) | `eg-091`–`eg-100` | 10 | 72 | 49 | **done 2026-11-29** |
 | B11 | The Old Kingdom (`eg-old-kingdom`) | `eg-101`–`eg-110` | 10 | 72 | 51 | — |
 | B12 | The Old Kingdom (`eg-old-kingdom`) | `eg-111`–`eg-120` | 10 | 63 | 58 | — |
 | B13 | The Old Kingdom (`eg-old-kingdom`) | `eg-121`–`eg-130` | 10 | 61 | 52 | — |
@@ -425,6 +425,7 @@ none.
 - B7: `eg-061` ok; `eg-062` ok; `eg-063` ok; `eg-064` none; `eg-065` ok; `eg-066` ok; `eg-067` ok; `eg-068` ok; `eg-069` ok; `eg-070` ok (as each agent judged from the title and description).
 - B8: `eg-071` none; `eg-072` none; `eg-073` ok; `eg-074` none; `eg-075` none; `eg-076` **fix the description** (names a British Museum number); `eg-077` ok; `eg-078` none; `eg-079` ok; `eg-080` ok.
 - B9: `eg-081` none; `eg-082` ok; `eg-083` none; `eg-084` none; `eg-085` ok; `eg-086` none; `eg-087` none; `eg-088` none; `eg-089` none; `eg-090` none (as each agent judged).
+- B10: `eg-091` ok; `eg-092` none; `eg-093` ok; `eg-094` none; `eg-095` ok; `eg-096` none; `eg-097` **fix the description** (names its photographer); `eg-098` none; `eg-099` ok; `eg-100` none (as each agent judged).
 
 ## Glossary candidates
 
@@ -781,3 +782,43 @@ Plutarch's (`eg-086`, a new row). **Banned sources**: two more Digital Library o
 and `eg-089`) gone. **The dig against the past**: `eg-088`'s workforce figures set against what the quarries show. **Spellings**:
 no hit. **For the owner**: `eg-084` keeps Parker's 1950 reconstruction (c. 2937 – 2821 BCE) as the only dated row; `eg-085`'s
 first row is one nilometer's temple (Edfu), not the device's first use.
+
+### B10 — `eg-091`–`eg-100`, the Old Kingdom: the Egyptian pyramids to the Meidum Pyramid (2026-11-29 to 2026-12-03)
+
+Five agents, two cards each; four (`eg-093`–`094`, `095`–`096`, `097`–`098`, `099`–`100`) were stopped by the weekly usage
+limit on 2026-11-29 and resumed from their saved state on 2026-12-03. Every draft read by eye, prechecked and spell-checked
+before `batch.sh` applied it; all cited URLs answered 2xx; every field compared with its draft after the apply. Four of the
+ten are protected (`eg-093`, `095`, `097`, `099`): no date line in their patches, the lines diffed against the snapshot after
+the apply (unchanged). The lead struck one row (`eg-094`'s Sixth Dynasty span), set one spelling (`eg-097`) and rewrote two
+phrasings (`eg-098`'s Westcar clue, `eg-103`'s; `eg-100`'s "pyramid"). Ten glossary entries rewritten (`Egyptian_pyramids`,
+`Third_Dynasty_of_Egypt`, `Djoser`, `Serdab`, `Imhotep`, `Heb-sed_court`, `Sekhemkhet`, `Fourth_Dynasty_of_Egypt`, `Sneferu`,
+`Meidum`). **Six of the ten cited I. E. S. Edwards's *The Pyramids of Egypt* through the Digital Library of India** (a book in
+copyright) and five Waddell's Manetho; all gone, and with them the figures that rested only on them (Soris's 29 years, 9 million
+tonnes, Sekhemkhet's 132 storerooms and six years, the casing blocks' years).
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-091` Egyptian pyramids | 9 | 10 → 9 | Edwards (a Digital Library of India scan), Waddell's Manetho, a Live Science page and a hydraulics paper out; the pyramid count "80–118" dropped; the line from the first pyramid (c. 2686 – 2667 BCE, the ministry's date for the Step Pyramid) to the last royal one, Ahmose's (c. 1550 – 1525 BCE); the shape's meaning told as an open debate |
+| `eg-092` 3rd Dynasty of Egypt | 7 | 8 → 7 | The radiocarbon "X or Y" row gone: the line the conventional c. 2686 – 2613 BCE (the Art Institute, after Shaw) and Wilkinson's c. 2670 – 2600 BCE, the model in prose; Netjerikhet as first king and his mother Nimaathap from the remains, the Turin list's Nebka-first a copying slip in one view; Eusebius's "8 kings" dropped |
+| `eg-093` Djoser | 7 | 8 → 8 | Protected line kept. Waddell, Breasted, Petrie and Gardiner–Peet out; Cory's Manetho read rightly — it names no Imhotep and gives the medicine and the hewn stone to the king himself; the Famine Stela told from Budge's 1912 translation, as a Ptolemaic text |
+| `eg-094` serdab | 6 | 6 → 6 | Edwards (Digital Library of India) and Petrie's *Medum* dropped; the label no longer names a king — "First built c. 2686 – 2667 BCE"; the agent's second row (the Sixth Dynasty's span, "declining") struck by the lead; Barker 2023: the first private serdabs date to Djoser's reign, not the Fifth Dynasty |
+| `eg-095` Imhotep | 7 | 7 → 8 | Protected line kept. A phrasing that had Manetho name Imhotep corrected: the excerpts (Cory) give the fame to Tosorthros, and "Imouthes" there is a modern editor's insertion (Blomstedt 2014); the titles read from Gunn 1926 on the statue base; Waddell and Edwards dropped; the deified healer told as Late Period and Greek sources tell him |
+| `eg-096` Heb-sed court | 6 | 6 → 6 | Edwards dropped with his double coronation and province gods; the court described from Firth 1925, Lauer 1950 and Kuraszkiewicz 2022; the ritual run moved to the South Court, where Kuraszkiewicz puts it; the line the ministry's date for the Step Pyramid complex |
+| `eg-097` Sekhemkhet | 6 | 6 → 6 | Protected line kept. Edwards (Digital Library of India) gone, all six sources modern and open (Lauer 1954 [in French]); seven steps, 70 m, 132 storerooms, the Djoserteti identification and its six years dropped as unsourced; "Wadi Maghara" set to the house "Wadi Maghareh" by the lead |
+| `eg-098` 4th Dynasty of Egypt | 7 | 7 → 9 | Waddell, Edwards and Breasted replaced by Bárta, Moyer, Baud and Dobrev [in French], the 2022 Merer paper and the ministry; the "Khufu reigned" row dropped, the line the conventional c. 2613 – 2494 BCE; a Westcar phrasing that repeated `eg-103`'s clue rewritten by the lead |
+| `eg-099` Sneferu | 7 | 8 → 7 | Protected line kept (c. 2613 – 2589, confirmed by the ministry's Meidum page). Edwards and Waddell dropped, and with them Soris's "29 years", "9 million tonnes" and a 51 m cubit conversion; the Palermo Stone's figures given as compiled long after (Bussmann); the building order Meidum, Dahshur, Meidum cased; the Westcar tale "composed between the Middle Kingdom and the Second Intermediate Period" |
+| `eg-100` Meidum Pyramid | 6 | 6 → 7 | "Sneferu's reign" as a label replaced by "Built c. 2613 – 2589 BCE", the ministry's date for the pyramid; Edwards's casing-block years dropped for the Penn Museum's own report of "Year 16" and gang names in red paint, not converted; a phrasing that said "pyramid" rewritten by the lead |
+
+Read by eye. **Myth register — a correction**: the Imhotep row said Manetho credits "Imouthes" with building in stone; the
+excerpts as Cory prints them name no Imhotep and give the medical fame and the hewn stone to the king Tosorthros himself, the
+"Imouthes" being a modern editor's insertion (Blomstedt 2014; `eg-093`, `eg-095`) — the row is corrected below. Herodotus on
+Cheops and Chephren (the temples shut for 106 years, the shepherd Philitis) told in his voice (`eg-098`); the Westcar tales told as
+a literary text "composed between the Middle Kingdom and the Second Intermediate Period" (`eg-099`, the Garstang Museum's page;
+the copy date on no page reached, the Berlin record unreachable); the Famine Stela as a Ptolemaic inscription (`eg-093`, from
+Budge's 1912 translation). **Mystification**: `eg-091` explains the pyramid's form and leaves construction to `eg-114` and the
+Merer papyri to `eg-115`. **Chronology**: the provisional Third and Fourth Dynasty rows confirmed from the Art Institute's table
+(`eg-092`, `eg-098`). **Spellings**: no hit; Manetho's Necherophes, Tosorthros and Herodotus's Cheops and Chephren are named as
+theirs. **Protected rows, for the owner**: `eg-093`'s and `eg-095`'s "c. 2686 – 2667 BCE" is the ministry's date for the Step
+Pyramid, while Shaw's table (the Art Institute) dates Djoser's reign c. 2667 – 2648 BCE — both backgrounds give both, attributed;
+`eg-097`'s "c. 2667" is Djoser's accession on Shaw's table and its "perhaps 6 years" is on no saved page. `eg-093`'s Famine Stela
+phrasing and `eg-678`'s (Khnum) share a clue from opposite ends (a 50% lead, kept).

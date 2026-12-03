@@ -16441,7 +16441,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Inebu-hedj": "c. 3100 BCE (founded)",
 "Tell_el-Farkha": "c. 3700–2600 BCE",
 "Abydos_boats": "c. 2950–2775 BCE",
-"Egyptian_pyramids": "c. 2686 BCE onwards",
+"Egyptian_pyramids": "c. 2686 – 1525 BCE",
 "Third_Dynasty_of_Egypt": "c. 2686–2613 BCE",
 "Djoser": "c. 2686–2667 BCE",
 "Heb-sed_court": "c. 2686–2667 BCE",
