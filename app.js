@@ -13613,6 +13613,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Ibn Battuta): this dark mulberry stands 11.7 from its nearest, Plato, 24.3 from the nearest companion, Ashoka,
      and reads 7.04:1 on the tightest light paper. */
   "Megasthenes": "#631B4E",
+  /* Dec 2026, adding Beyond Good and Evil: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the
+     tightest light paper, #DAD8CF), maximising the CIE76 distance from the 119 inks above. THE EURIPIDES TEST: held 19
+     or more from the philosophers read beside it (Kant, Descartes, Plato, Aristotle, Seneca, Hobbes, Locke, Rousseau,
+     Voltaire, Machiavelli, Marx, Darwin, Freud, James): this dark olive gold stands 12.1 from its nearest, the Epic of
+     Gilgamesh, 27.2 from the nearest of those, Hobbes, and reads 4.66:1. */
+  "Friedrich Nietzsche": "#685D06",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -20083,6 +20089,35 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 6, label: "Doubtful Fragments", note: "Fragments LII–LIX — passages Schwanbeck assigned to Megasthenes with less confidence" },
         { n: 7, label: "The Indika of Arrian", note: "Arrian's description of India, chapters I–XVII, drawn chiefly from Megasthenes" },
       ],
+    },
+    {
+      id: "nietzsche-beyond-good-and-evil",
+      title: "Beyond Good and Evil",
+      subtitle: "Prelude to a Philosophy of the Future",
+      author: "Friedrich Nietzsche",
+      written: "1885–86",
+      year: 1885,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Philosophy",
+      translator: "Helen Zimmern",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the translation of 1907
+      glossUntil: 1907,
+      edition: "The Macmillan Company, New York, 1907",
+      /* No limit to state: Nietzsche died in 1900 and Zimmern in 1934. Wikisource's proofread transcription of the
+         1907 printing, one page per chapter. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Friedrich Nietzsche published Jenseits von Gut und Böse in Leipzig in 1886 and " +
+        "died in 1900. Helen Zimmern's translation was published in 1907; she died in 1934. The text is the " +
+        "proofread Wikisource transcription of the Macmillan printing of 1907.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Beyond_Good_and_Evil",
+      /* NO `origLang`: no German original is given. Eleven tabs — the Preface, the nine chapters and the closing
+         poem — so a tab's number runs one ahead of the chapter's. Nietzsche's 296 numbered sections (and 65a, 73a)
+         are kept as section markers. */
+      chapterWord: "Section",
+      count: 11,
+      total: 11,
     },
   ];
   const BOOK_BY_ID = {};

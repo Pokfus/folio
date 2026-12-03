@@ -1658,6 +1658,16 @@
     ["Shang_dynasty", [3, 46, 47], "'Shang of Chung Shan' (a ruler), the place 'Shang Yen' and the disciple 'Kung Shang Kuo' — not the dynasty"]
    ]
   },
+  "nietzsche-beyond-good-and-evil": {
+   "off": [
+    ["Latin", "'the Latin races' — the Romance-speaking peoples, not the language"],
+    ["Semitic_languages", "'the anti-Semitic folly', 'the anti-Semitic bawlers' — hostility to the Jews, not the language family"],
+    ["Stoa", "'Nature according to the Stoa' — the Stoic school, not the colonnade"],
+    ["Spring_and_Autumn_period", "'a portentous simultaneousness of Spring and Autumn' — the seasons, not the Chinese period"],
+    ["Helen_of_Troy", "'Helen Zimmern's translation' (the About page) — the translator, not Helen of Troy"],
+    ["Genealogy", "'On the Genealogy of Morality' (the About page) — Nietzsche's book, not a record of descent"]
+   ]
+  },
   "novgorod-chronicle": {
    "off": [
     ["Oleg_the_Wise", "the chronicle starts in 1016, after Oleg the Wise (d. 912): its Olegs are Oleg son of Svyatoslav (d. 977, reburied 1044), Oleg Svyatoslavich of Chernigov (1078–"],
