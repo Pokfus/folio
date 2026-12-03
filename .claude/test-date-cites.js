@@ -21,7 +21,7 @@ const ROOT = path.join(__dirname, "..");
 const { loadCards } = require("./card-io.js");
 
 // rows a background sentence or a source cannot vouch for: these need a source found by hand
-const UNCITED_CEILING = 2340;
+const UNCITED_CEILING = 2264;
 
 const src = fs.readFileSync(path.join(ROOT, "app.js"), "utf8");
 const a = src.indexOf("const DATE_CITE_STOP = ");
