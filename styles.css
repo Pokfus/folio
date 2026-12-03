@@ -8770,6 +8770,18 @@ body.night .bk-tocard{color:var(--paper);}   /* a night theme's indigo is light:
 .bk-prose{font-family:var(--serif); font-size:calc(17px * var(--fs)); line-height:1.78; color:var(--ink); max-width:68ch;}
 .bk-prose p{margin:0 0 1.05em;}
 .bk-prose blockquote{margin:1.2em 0; padding-left:18px; border-left:2px solid var(--rule); font-style:italic; color:var(--ink-soft);}
+/* The edition's own pictures (Dec 2026, `bookFigsApply`): a plate or a woodcut between paragraphs, centred,
+   never wider than the prose; a tall plate is held to 78% of the screen's height so it can be seen whole (the
+   width `bookFigsApply` sets from its stated size). The box is reserved from the width/height attributes, so the
+   page does not jump while a lazy image loads. */
+.bk-prose .bk-fig{margin:1.6em auto 1.7em; text-align:center; max-width:100%;}
+.bk-prose .bk-fig-img{display:block; line-height:0;}
+.bk-prose .bk-fig img{display:block; margin:0 auto; max-width:100%; height:auto; border-radius:4px; background:var(--paper, #f6f2ea); box-shadow:var(--shadow-sm);}
+.bk-prose .bk-fig figcaption{max-width:calc(30em / .86); margin:.6em auto 0; font-size:.86em; line-height:1.5; color:var(--ink-soft); font-style:normal;}
+.bk-prose .bk-fig figcaption b{font-weight:600; color:var(--ink);}
+.bk-prose .bk-fig-src{display:inline-block; margin-left:.35em; font-family:var(--mono); font-size:calc(10.5px * var(--fs)); letter-spacing:.04em; color:var(--ink-faint); text-decoration:none;}
+.bk-prose .bk-fig-src:hover{text-decoration:underline;}
+body.night .bk-prose .bk-fig img{filter:brightness(.86);}
 /* The leading unnumbered line of a chapter, in both columns: Seneca's salutation, and the chapter
    head of a book that prints one (the Art of War's "I. Laying Plans." beside its "I. 計篇."). Two
    names for one role — a line that belongs to the chapter rather than to any section of it, and that

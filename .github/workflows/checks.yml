@@ -328,6 +328,9 @@ jobs:
       - name: book-emend --check (emendations applied, the house form, the glossary switch-offs)
         if: ${{ !cancelled() }}
         run: node .claude/book-emend.js --check
+      - name: book-figures --check (a book's own pictures: every anchor resolves once, books/figures/ in step)
+        if: ${{ !cancelled() }}
+        run: node .claude/book-figures.js --check
       - name: test-book-quotes (the reader's quotation marks, on every paragraph of the shelf)
         if: ${{ !cancelled() }}
         run: node .claude/test-book-quotes.js

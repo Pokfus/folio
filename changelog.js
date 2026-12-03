@@ -35,13 +35,17 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1512", released: "2026-12-03T17:24Z" };
+window.FOLIO_VERSION = { v: "1.1519", released: "2026-12-03T17:51Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 37 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 42 new books; battle overviews",
     items: [
+      "Thomas Jefferson's <b>Notes on the State of Virginia</b> joins the Library, in the 1853 edition from his own annotated copy, its tables kept.",
+      "W. E. B. Du Bois's <b>The Souls of Black Folk</b> joins the Library: the Forethought, all fourteen essays and the After-thought, in the edition of 1903.",
+      "Henry David Thoreau's <b>Walden</b> joins the Library, in its first edition of 1854, with his accounts set out as tables.",
+      "Henry David Thoreau's <b>Civil Disobedience</b> joins the Library, in its first printing of 1849 as <i>Resistance to Civil Government</i>.",
       "Ulysses S. Grant's <b>Personal Memoirs</b> joins the Library: both volumes of 1885–86, from boyhood and the Mexican War to Appomattox.",
       "The Seneca Falls <b>Declaration of Sentiments</b> of 1848 joins the Library, with the convention's twelve resolutions, checked against the printed page.",
       "Frederick Jackson Turner's <b>The Significance of the Frontier in American History</b> (1893) joins the Library, with his 54 notes.",
@@ -72,6 +76,7 @@ window.CHANGELOG = [
       "<b>The Code of Hammurabi</b>, the Babylonian king's laws with their prologue and epilogue, joins the Library in L. W. King's translation.",
       "Gandhi's <b>Hind Swaraj</b>, in his own English translation of 1910, joins the Library.",
       "Harriet Jacobs's <b>Incidents in the Life of a Slave Girl</b>, in its first edition of 1861, joins the Library.",
+      "Booker T. Washington's <b>Up from Slavery</b>, in its first edition of 1901, joins the Library.",
       "Josephus's <b>Jewish War</b> and <b>Antiquities of the Jews</b> join the Library, in William Whiston's translation of 1737 with his notes.",
       "Edward Gibbon's <b>Decline and Fall of the Roman Empire</b>, all six volumes in Milman's edition with its notes, joins the Library.",
       "<b>Ashoka's edicts</b> join the Library: 81 inscriptions in E. Hultzsch's 1925 translation, read off scans of the printing.",
@@ -88,7 +93,7 @@ window.CHANGELOG = [
       "Einhard's <b>Life of Charlemagne</b>, by a courtier who knew the emperor, joins the Library in A. J. Grant's 1905 translation with his notes.",
       "John Locke's <b>Second Treatise of Government</b> joins the Library, in the text of the 1764 edition, with his Preface and notes.",
       "David Ricardo's <b>On the Principles of Political Economy, and Taxation</b> joins the Library, in its first edition of 1817, with his notes.",
-      "<b>36 new glossary terms</b> for World History, Ancient Greece, Ancient Rome and Ancient Egypt cards, with links on 11 cards.",
+      "<b>59 new glossary terms</b> for World History, Ancient Greece, Rome and Egypt cards and the Romance of the Three Kingdoms, with links on 11 cards.",
       "Atlas windows no longer draw one place twice under two names, and events and objects now stand inside their city's dot.",
       "Seven cards get new pictures, map windows, wording or dating rows, and \u2018eyes\u2019 is glossed only in Biology.",
       "The Library has a <b>Newly added</b> banner of its latest texts, right above the search box, which now sits directly over the list.",
@@ -100,6 +105,7 @@ window.CHANGELOG = [
       "Pinyin such as <b>xī</b> no longer shows the dot of the i under the tone mark.",
       "The <b>Collection / All</b> switch on card maps no longer cuts off the chosen option's outline at its corners.",
       "<b>200 cards gain a picture</b> across Russia, India, the United States, Astronomy, Korea, Biology, Palaeontology, Japan, Psychology and the Second World War.",
+      "Darwin's <b>Expression of the Emotions</b> in the Library now shows its 21 woodcuts and 7 photographic plates where the 1872 edition set them.",
     ],
   },
   {

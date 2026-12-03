@@ -1367,3 +1367,42 @@ voice, so `test-listen.js` installs a fake `speechSynthesis` (two English voices
 the player hands the engine and what the page does around it. **Re-run after touching `listen/listen.js`,
 `wireBookCtxMenu` or the book's Listen button: `node .claude/test-listen.js`** (`--shots` rewrites the two
 screenshots).
+
+## A book's own pictures (Dec 2026)
+
+On request ("texts that originally have images do not have them in our digital version"). The importer has always
+dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifted out on purpose
+(`dropUnnumberedPages`), so no book file holds a trace of its pictures. They are put back BESIDE the text, never into it.
+
+- **The table** is `.claude/book-figures.json`, one row a picture: the chapter `ch`, a phrase `after` that stands in
+  exactly one `<p>` of that chapter, the Wikimedia Commons `file` with its `w`/`h`, the printed `label` and `cap`, and
+  an `alt`. `node .claude/book-figures.js --write <id>` makes `books/figures/<id>.js` (the paragraph number `at`, the
+  960 px and 500 px addresses, computed offline from the file name's MD5 as Commons stores it); `--check` (CI) fails
+  when an anchor does not stand in exactly one paragraph, a generated file lags its table, or the book's catalogue
+  row lacks `figures: true`. Never hand-edit `books/figures/`.
+- **Why not in `books/<id>.js`**: that file's chapters are sealed by `book-emend.lock.json`, a reader's highlights are
+  offsets into its text and cards quote passages out of it. A picture in the chapter HTML would move all three; as a
+  list beside it, the prose is byte-for-byte what it was. A re-import that changes the anchored paragraph fails
+  `--check` instead of moving a plate.
+- **The page**: `figures: true` on the catalogue row puts `books/figures/<id>.js` in the book's bundle (`bookBundle`,
+  drained by `bookIngest` into `BOOK_FIGS`); `paint` calls `bookFigsApply` after the glossary, quotation and units
+  passes and before the highlights go back on. A picture stands after its paragraph (or after the block holding it,
+  never inside a quotation or a paired row), lazy, its box reserved from `w`/`h`; no wider than about a printed page (28em) and a tall plate held to 78vh (its width set from `w`/`h`); a
+  picture that cannot load removes its frame. `bkTextNodes` rejects `.bk-fig`, so no highlight offset runs through a
+  caption; `.ls-skip` keeps it from the read-aloud player; it holds no `<p>`, so paragraph addresses are unchanged.
+  The ink and the saved reading place are fractions of the chapter's height, so in a chapter that gains pictures they
+  shift by the pictures' share — once, when a book first gets them.
+- **What a picture may be**: the edition's own (plates, woodcuts, maps, diagrams), never a decoration a later printing
+  bound in; its licence read off its Commons page; hot-linked from upload.wikimedia.org like card and glossary
+  pictures (`img-src https:`), so nothing is committed but the table. A picture's caption is what the PRINTED book sets
+  under it; a plate the edition never titled carries its number alone, and its `alt` is written from what the text
+  says it shows. The book's front matter (`about` in `fetch-book.js`) says the pictures are there.
+- **Books so far**: *The Expression of the Emotions* (28: 21 woodcuts, 7 heliotype plates; placements from Gutenberg
+  #1227's layout, checked against Darwin's references and, for the plates, the pages the 1872 List of Illustrations
+  says each faces — which moves Plates IV and VI from where Gutenberg put them). Aesop's Fables, the book first
+  suggested, has only a frontispiece and a cover on Wikisource, no picture per fable.
+- **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
+  name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
+  uploaded first; a book read from an OCR scan has no separate picture file at all.
+- `node .claude/test-book-figures.js` guards it — re-run after touching `bookFigsApply`, `bookBundle`, `bookIngest`'s
+  figures queue, `bkTextNodes`, a `.bk-fig` rule or `book-figures.js`.
