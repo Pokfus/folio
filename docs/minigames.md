@@ -444,6 +444,11 @@ The five bullets below are as they stood in CLAUDE.md, verbatim.
     a year comes round about that often. The five events are drawn separately from however many that year
     has, so a repeat is at least a different puzzle — which is why a year already carrying five is still
     worth a sixth and a seventh — and the cycle lengthens with every year added to `whatyear.js`.
+  · **FIVE STATES, ONE-YEAR RAIL, 37 YEARS (Dec 2026, on request)**: every entry of `whatyear.js` lists the
+    states it names in `s`, and a round's five are the first five of the shuffled year whose lists share no
+    name (`wyDisjoint`; a year without such a five is not dealt, and `test-difficulty.js` fails on one); the rail
+    steps one year at a time in every round (`wyStep` returns 1 unless `WY_ANY_STEP`); a clue may run to about
+    thirty words, and the list's gap is 16px. The pool grew from 15 years to 37 (276 events).
   · `score` is the guesses left when it landed (3/2/1, `total` 3 — Common Thread's precedent for a total
     that is not 5); `won`, and the gold tile, is first go.
 

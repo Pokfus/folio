@@ -3135,7 +3135,7 @@ body.night .gshare-text{background:#ffffff0d;}
    Home/End all come from the browser. The two `.wy-out` bands are the spans a wrong guess has ruled out:
    they stay DRAWN rather than being cut off the rail, so the scale never changes under the reader between
    one guess and the next — only the reachable part of it does. */
-.wy-events{list-style:none; margin:0 0 22px; padding:0; display:flex; flex-direction:column; gap:9px;}
+.wy-events{list-style:none; margin:0 0 22px; padding:0; display:flex; flex-direction:column; gap:16px;}  /* 16px, not 9 (Dec 2026, on request: "put a little spacing between each event in the list"), now a clue may run to two or three lines */
 .wy-events li{display:flex; align-items:baseline; gap:11px; font-family:var(--serif); font-size:calc(17px * var(--fs)); line-height:1.4; color:var(--ink);}
 .wy-dot{flex:none; width:7px; height:7px; border-radius:99px; background:var(--tile, var(--indigo)); opacity:.75;}
 .wy-rail{background:var(--card); border:1px solid var(--rule); border-radius:14px; box-shadow:var(--shadow-md); padding:20px 22px 16px; margin-bottom:16px;}

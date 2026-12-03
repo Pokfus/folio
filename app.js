@@ -48652,11 +48652,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        around 2.6 Mya, and 32 years around a date given to the year. It also means a BCE answer's rail can
        never reach across 0, which is what stops a tick reading "0 CE" — a year the calendar has not got. */
   const WY_STEPS = [1, 5, 10, 25, 50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000, 250000, 500000, 1000000];
+  /* …AND SINCE DEC 2026 THE STEP IS ALWAYS ONE YEAR (on request: "in some questions, the timeline has 5 year
+     intervals instead of allowing the user to select any year; timelines should instead always have 1 year
+     intervals in this game"). Every year in `whatyear.js` is a calendar year of the last millennium, so a
+     32-year rail around it is the precise one; the lattice above is kept for a pool that ever reaches back
+     to round figures again, and is what `wyStep` answers only when `WY_ANY_STEP` is switched on. */
+  const WY_ANY_STEP = false;
   function wyStep(y, ticks) {
+    if (!WY_ANY_STEP) return 1;
     const a = Math.abs(y), span = Math.max(a, ticks - 1);
     let best = 1;
     for (const g of WY_STEPS) if (a % g === 0 && g * (ticks - 1) <= span) best = g;
     return best;
+  }
+  /* FIVE EVENTS FROM FIVE DIFFERENT STATES (Dec 2026, on request: "every state should be mentioned at most once
+     per question, so that every one of the five events of that year covers a different place and event").
+     Each entry's `s` lists the states it names; the first five of the shuffled year whose lists share no name
+     are the round (a small depth-first search, so a year with a set is never dealt short of one). An entry
+     with `s: []` fits beside anything. Returns null where the year holds no such five. */
+  function wyDisjoint(events, n) {
+    const used = new Map(), pick = [];
+    const sOf = (x) => (Array.isArray(x.s) ? x.s : []);
+    const go = (i) => {
+      if (pick.length === n) return true;
+      for (let j = i; j < events.length; j++) {
+        const s = sOf(events[j]);
+        if (s.some((k) => used.has(k))) continue;
+        s.forEach((k) => used.set(k, 1)); pick.push(events[j]);
+        if (go(j + 1)) return true;
+        pick.pop(); s.forEach((k) => used.delete(k));
+      }
+      return false;
+    };
+    return go(0) ? pick : null;
   }
   /* THE ANSWER ROTATES RATHER THAN BEING DRAWN AT RANDOM, and the reason is arithmetic rather than taste.
      The pool holds only so many years carrying five events — 15 as of 2026-08-10 — so a year is
@@ -48704,7 +48732,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const n = {};
     return gamePoolEdited("whatyear", window.WHATYEAR || [], (x) => x.e)
       .filter((x) => x && typeof x.y === "number" && x.e)
-      .map((x) => { n[x.y] = (n[x.y] || 0) + 1; return { id: "wy-" + x.y + "-" + n[x.y], name: String(x.e), year: x.y, d: typeof x.d === "string" ? x.d : "" }; });
+      .map((x) => { n[x.y] = (n[x.y] || 0) + 1; return { id: "wy-" + x.y + "-" + n[x.y], name: String(x.e), year: x.y, d: typeof x.d === "string" ? x.d : "", s: Array.isArray(x.s) ? x.s.map(String) : [] }; });
   }
   /* ---- THE FIVE ARE SHOWN IN ORDER (Aug 2026, on request: "the historical events should be listed in
      chronological order (where possible)") ----
@@ -48733,15 +48761,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rng = mulberry32(hashStr(key));
     // the shuffle chooses WHICH five (a repeated year must not be a repeated puzzle); the sort decides the
     // order they are read in, so the two do different jobs and both are needed
-    const five = seededShuffle(events, rng).slice(0, WY_EVENTS).sort(wyOrder);
+    const five = (wyDisjoint(seededShuffle(events, rng), WY_EVENTS) || []).sort(wyOrder);
     const step = wyStep(year, WY_TICKS);
-    const at = WY_EDGE + Math.floor(rng() * (WY_TICKS - WY_EDGE * 2));
+    let at = WY_EDGE + Math.floor(rng() * (WY_TICKS - WY_EDGE * 2));
+    // a one-year rail around a year near 0 must not reach across it (the calendar has no year 0)
+    if (year > 0) at = Math.min(at, Math.floor((year - 1) / step));
+    else at = Math.max(at, WY_TICKS - 1 - Math.floor((-year - 1) / step));
     return { year: year, step: step, at: at, ticks: WY_TICKS, from: year - at * step, events: five };
   }
   function dailyWhatYear() {
     const byYear = new Map();
     wyPool().forEach((x) => { const a = byYear.get(x.year) || []; a.push(x); byYear.set(x.year, a); });
-    const years = [...byYear.keys()].filter((y) => byYear.get(y).length >= WY_EVENTS).sort((a, b) => a - b);
+    const years = [...byYear.keys()].filter((y) => byYear.get(y).length >= WY_EVENTS && wyDisjoint(byYear.get(y), WY_EVENTS)).sort((a, b) => a - b);
     const n = years.length;
     if (n < WY_ROUNDS) return null;
     const day = gameDayStr().split("-").map(Number);
