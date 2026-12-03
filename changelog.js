@@ -35,14 +35,18 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1457", released: "2026-12-03T03:59Z" };
+window.FOLIO_VERSION = { v: "1.1462", released: "2026-12-03T04:03Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Ancient Egypt cards rewritten from fresh sources",
+    t: "Egypt rewritten; five new books in the Library",
     items: [
       "<b>100 Ancient Egypt cards are rewritten</b>, with new sources, dates and Think-it-through questions.",
+      "Aristotle's <b>Politics</b> (Ellis's translation, with Bekker page numbers) and Pliny the Elder's <b>Natural History</b> (all 37 books, Bostock and Riley) join the Library.",
+      "Leo Tolstoy's <b>War and Peace</b>, in Louise and Aylmer Maude's translation, joins the Library.",
+      "The Library has a new book: <b>The Travels of Ibn Battuta</b>, in H. A. R. Gibb's 1929 selection, read off three scans of the printing.",
+      "<b>The Mahabharata</b> is in the Library: Kisari Mohan Ganguli's complete prose translation, all eighteen books and their 2,108 sections, with his notes.",
       "<b>36 new glossary terms</b> for World History, Ancient Greece, Ancient Rome and Ancient Egypt cards, with links on 11 cards.",
       "Atlas windows no longer draw one place twice under two names, and events and objects now stand inside their city's dot.",
       "Seven cards get new pictures, map windows, wording or dating rows, and \u2018eyes\u2019 is glossed only in Biology.",
