@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1499", released: "2026-12-03T16:00Z" };
+window.FOLIO_VERSION = { v: "1.1500", released: "2026-12-03T16:45Z" };
 
 window.CHANGELOG = [
   {
@@ -78,7 +78,7 @@ window.CHANGELOG = [
       "Adam Smith's <b>The Wealth of Nations</b> joins the Library, complete in its five Books, from Nelson's one-volume edition of 1852.",
       "Einhard's <b>Life of Charlemagne</b>, by a courtier who knew the emperor, joins the Library in A. J. Grant's 1905 translation with his notes.",
       "John Locke's <b>Second Treatise of Government</b> joins the Library, in the text of the 1764 edition, with his Preface and notes.",
-      "<b>36 new glossary terms</b> for World History, Ancient Greece, Ancient Rome and Ancient Egypt cards, with links on 11 cards.",
+      "<b>59 new glossary terms</b> for World History, Ancient Greece, Rome and Egypt cards and the Romance of the Three Kingdoms, with links on 11 cards.",
       "Atlas windows no longer draw one place twice under two names, and events and objects now stand inside their city's dot.",
       "Seven cards get new pictures, map windows, wording or dating rows, and \u2018eyes\u2019 is glossed only in Biology.",
       "The Library has a <b>Newly added</b> banner of its latest texts, right above the search box, which now sits directly over the list.",
