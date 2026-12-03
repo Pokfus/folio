@@ -1254,6 +1254,14 @@
   {"ch":57,"in":"note","from":"praise the the Franks","to":"praise the Franks","kind":"doubled word","why":"'the' twice"},
   {"ch":19,"in":"note","from":"See Lucian iu Peregrin","to":"See Lucian in Peregrin","kind":"scan misreading","why":"n read as u"}
  ],
+ "grant-personal-memoirs": [
+  {"ch":39,"in":"text","from":"night and dav without","to":"night and day without","kind":"typo","why":"y read as v; non-word, 'night and day'"},
+  {"ch":38,"in":"text","from":"and the subect was not","to":"and the subject was not","kind":"typo","why":"a letter lost; non-word"},
+  {"ch":73,"in":"text","from":"to leave mothing for the rebellion","to":"to leave nothing for the rebellion","kind":"typo","why":"n read as m; non-word"},
+  {"ch":47,"in":"text","from":"with me and and a few","to":"with me and a few","kind":"typo","why":"a doubled word"},
+  {"ch":72,"in":"text","from":"against the United Status will","to":"against the United States will","kind":"typo","why":"e read as u; 'the United States' throughout"},
+  {"ch":60,"in":"text","from":"devise a new on which","to":"devise a new one which","kind":"typo","why":"a letter lost; 'a new' wants its noun, 'one'"}
+ ],
  "hamlet": [
   {"ch":1,"in":"note","from":"unfleg'd: <i>immature</i>","to":"unfledg'd: <i>immature</i>","kind":"typo","why":"the lemma misquotes the line it glosses, which reads 'unfledg'd comrade'"},
   {"ch":1,"in":"note","from":"He. was the keeper of purgatory","to":"He was the keeper of purgatory","kind":"scan misreading","why":"stray full stop inside the sentence"},

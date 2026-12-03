@@ -3890,3 +3890,24 @@ holds the finished chapter, so a change to either function needs `--force`.
 
 Re-run after touching: `node .claude/fetch-book.js marx-capital --force` (38 fetches), check "capital: {tables:46,
 heads:38, headLines:114, sigs:6, partHeads:1}" and 1105 notes, then `node .claude/book-emend.js --check`.
+
+## `prep: "grant"` and `back` — both of Grant's volumes in one Widger file (Dec 2026, the Personal Memoirs)
+
+Wikisource's "Personal Memoirs of U. S. Grant" is a plain text pasted from Gutenberg, not a scan-backed transcription, so the
+source is Project Gutenberg 4367 itself (Widger's HTML of Webster's two volumes, 1885–86; PGLAF's mirror, gutenberg.org answered
+503). `grantPrep` reshapes it into James's `pgchapters` form, every rewrite counted and throwing on a mismatch:
+- **The file has no division rules**: a `<hr class="chap">` goes before each of its 77 `<h2>`s, so the contents, the list of maps,
+  the "VOLUME II." title with its frontispiece and the transcriber's "ORGANIZATION CHARTS" (under an `<h2>` "FOOTNOTE", marked
+  "[COMPILED.]", not in Grant's volumes) fall outside every division and are left out.
+- **`back: [{ n, vol, anchor }]`** (new in `extractPgChapters`, `front`'s twin): a division after the numbered chapters — here the
+  Conclusion (72) and the Appendix, Grant's report of 22 July 1865 (73). `front` numbers shift the chapters; `back` ones do not.
+- The chapter titles (`<h3>`, the long dash-separated lists of the contents) become `<h4>`s and are dropped; the tabs carry them
+  from `titleOf`, title-cased in the entry because the house form's would give "M'clernand" and "Mcpherson". `houseTitle` now
+  keeps the stop of "Mo." (Missouri) as it keeps "&c." — no other shipped title ends so (`book-emend.js --check` stayed clean).
+- 94 `div.fig` blocks (maps and pictures) are dropped; the two tables of losses are kept, first row as heads, two empty rows and
+  eleven dot leaders taken off; seven runs of 5+ asterisks (an omission in a quoted order) are set as "* * * * *"; the printer's
+  "THE END" goes. Grant's bracketed "[NOTE.—…]" blocks are the book's own and stay as quotations. The file has no footnotes.
+
+Re-run after touching: `node .claude/fetch-book.js grant-personal-memoirs` (cached as `en-vol1.html`); check "77 heads ruled …
+94 figures, 2 tables (2 empty row(s), 11 dot leader(s) taken off), 7 row(s) of asterisks" and "73 divisions … 2 table(s) kept",
+no warnings, then `node .claude/book-checks.js grant-personal-memoirs`.
