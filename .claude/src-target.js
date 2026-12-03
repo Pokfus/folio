@@ -24,7 +24,7 @@ if (!m1 || !m2 || !m3) {
 const SRC_TARGET = +m1[1];
 // the literal is plain JS ({ 1: 9, … }), so evaluate it rather than JSON.parse it
 const SRC_TARGET_BY_DIFFICULTY = new Function("return " + m2[1])();
-// a course collection's own, lower bar, keyed by card-id prefix ("gga-" → 2) — see app.js
+// a course collection's own, lower bar, keyed by card-id prefix — see app.js (empty since Gateway to Global Affairs was removed, 2026-12-03)
 const SRC_TARGET_BY_PREFIX = new Function("return " + m3[1])();
 
 /* (The EU as an External Power, whose course-only bar once lived here, was removed on 2026-12-03.) */
