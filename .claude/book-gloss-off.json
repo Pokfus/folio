@@ -784,6 +784,29 @@
    "offIn": [
    ]
   },
+  "gibbon-decline-and-fall": {
+   "off": [
+    ["Great_Britain", "Gibbon's Britain is the Roman province and the island of the Britons and Saxons — not the kingdom of 1707–1800"],
+    ["Julius_Caesar", "'Caesar' and 'the Caesars' are mostly the title of the emperors and their heirs ('the rank of Cæsar', 'belong to Caesar') — not the dictator"],
+    ["Latins", "Gibbon's Latins are mostly the Western Christians of the Crusades and the Latin Empire — not the people of ancient Latium"],
+    ["Providence", "divine providence ('all-ruling Providence') — not the city in Rhode Island"],
+    ["St._Paul", "'St. Peter, St. Paul, and St. John Lateran' — the basilica and the apostle, not the city in Minnesota"],
+    ["Battle_of_Heraclea", "the city of Heraclea (in Thrace, and others of the name) — not the battle of 280 BCE"],
+    ["Vienna", "'Autun, Vienna, Lyons' — Vienne in Gaul (Vienna Allobrogum), not the Austrian capital"],
+    ["Augusta", "'the title of Augusta' — the title of an empress, not the American city"],
+    ["Earth", "'adoring Earth, Water, Fire, the Winds' — the element and goddess, not the planet's entry"],
+    ["Iberia", "Gibbon's Iberia is mostly the kingdom of the Caucasus ('the kings of Bosphorus, Colchos, Iberia, Albania') — not the Spanish peninsula"],
+    ["Ionians", "'the Ionian Sea' — the sea, not the people"],
+    ["Mount_Olympus", "'the springs of Mount Olympus' above the lake of Apollonia — the Bithynian Olympus, not the Thessalian mountain"],
+    ["Israel", "'the national God of Israel' — the biblical people, not the modern state (off in five other books)"],
+    ["Concord", "the virtue and its temple — not the town in Massachusetts"],
+    ["Hippopotamus", "'Hippo' is Augustine's city, Hippo Regius — not the animal"],
+    ["Starets", "'Justin The Elder' and the like — the epithet, not the Russian monastic elder"],
+    ["Dover", "'stopped at Dover' — the English port, not the capital of Delaware (off in four books)"]
+   ],
+   "offIn": [
+   ]
+  },
   "hamlet": {
    "off": [
     ["Laertes", "Laertes, son of Polonius — not the father of Odysseus"],

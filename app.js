@@ -13539,8 +13539,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* Dec 2026: searched over the band again, held to 4.5:1 on the tightest light paper (#DAD8CF): this slate
      violet stands 13.5 (CIELAB) from its nearest row and reads 4.79:1. */
   "Diogenes Laertius": "#545494",
+  /* Dec 2026, adding the Decline and Fall: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 105 inks above.
+     THE EURIPIDES TEST: held 19 or more from the books read beside it (Tacitus, Livy, Suetonius, Cassius Dio, Plutarch,
+     Polybius, Augustus, Jerome, Augustine, Voltaire, Rousseau, Kant …) — the first pick, a rose, stood 13.0 from
+     Tacitus — the best is this deep blue, 11.2 from Herodotus, and reads 5.23:1 on the tightest light paper. */
+  "Edward Gibbon": "#0045A8",
   /* Dec 2026, adding the Kojiki: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
-     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 105 inks above (the
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 106 inks above (the
      mulberry first taken here was Ashoka's, placed the same day): this blue stands 12.5 from its nearest, Luo
      Guanzhong, and reads 4.52:1 on the tightest light paper. */
   "Ō no Yasumaro": "#0048CC",
@@ -18615,6 +18621,48 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       glossOffIn: { Netherlands: [2, 14] },
     },
     {
+      id: "darwin-descent-of-man",
+      title: "The Descent of Man",
+      subtitle: "And Selection in Relation to Sex",
+      author: "Charles Darwin",
+      written: "1871",
+      year: 1871,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Science",
+      /* NO `translator`: written in English, like the Origin of Species. */
+      edition: "The second edition, revised and augmented (1874), in the New York reprint of D. Appleton, 1875",
+      /* No limit to state: printed in 1871 and 1874, its author dead since 1882. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Charles Darwin published The Descent of Man in London in 1871 and a " +
+        "revised second edition in 1874, and died in 1882, so the book has never been in copyright anywhere " +
+        "since. The text is the validated Wikisource transcription of the second edition, from a scan of " +
+        "its 1875 New York reprint.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Descent_of_Man_(Darwin)",
+      /* NO `origLang`: the book is English. Twenty-two sections — Darwin's Introduction and his twenty-one
+         chapters — so a tab's number runs one ahead of the chapter's, whose Roman numeral opens each title
+         (the Origin of Species' arrangement). No `parts`: Darwin's three Parts are named in the front matter. */
+      chapterWord: "Section",
+      count: 22,
+      total: 22,
+      /* The glossary sweep's wrong links (Dec 2026). PEOPLE who share a name with a term: Pallas is Peter
+         Simon Pallas the naturalist, Wolf the animal painter Joseph Wolf, Hermann Muller the botanist, Maine
+         Sir Henry Maine the jurist, Cambridge the Rev. O. P. Cambridge, York Minster a Fuegian on the Beagle;
+         a Colonel and an Ambassador are titles. GENUS NAMES: Corvus, Apis, Draco, Testudo, Ardea, Penelope,
+         Cebus Apella and "Ant." (Antilope). ORDINARY WORDS and names inside names: turkey-cocks, the Gold
+         pheasant, the Venus de' Medici, the "Bengali baboos", the "Semitic stock", the Ionian Islands, the
+         Guinea coast and the Palestine of 1871 (not the modern states), and "Birds" in a chapter's argument.
+         The Anglo-Saxons of Section 20 are right; the "Anglo-Saxon emigration to the west" of Section 6 is
+         the nineteenth century's, so that key is off there only. What stays is right in place: Lubbock,
+         Galton, Agassiz, Herbert Spencer, sexual selection, the genus Homo, and Darwin's countries and seas. */
+      glossOff: ["Marcus_Antonius_Pallas", "Wolf", "Hermann_M\u00fcller_(politician)", "Maine", "Cambridge", "York",
+        "Colonel", "Ambassador", "Corvus_(boarding_device)", "Apis_(deity)", "Draco", "Testudo_formation", "Ardea",
+        "Penelope", "Apella", "Ant", "Turkey", "Gold", "House_of_Medici", "Bengali_language", "Semitic_languages",
+        "Ionians", "Guinea", "State_of_Palestine", "Bird"],
+      glossOffIn: { "Anglo-Saxon_England": [6] },
+    },
+    {
       id: "darwin-voyage-of-the-beagle",
       title: "The Voyage of the Beagle",
       author: "Charles Darwin",
@@ -19556,6 +19604,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 181,
       total: 181,
+    },
+    {
+      id: "gibbon-decline-and-fall",
+      title: "The History of the Decline and Fall of the Roman Empire",
+      author: "Edward Gibbon",
+      written: "1776–1788",
+      year: 1776,
+      tradition: "Enlightenment and revolution",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Milman's preface, June 1845
+      glossUntil: 1845,
+      /* NO `translator`: written in English. */
+      edition: "With notes by the Rev. H. H. Milman, the revised edition of 1845",
+      /* Gibbon d. 1794, Milman d. 1868; Gutenberg 25717 (ebooks 731–736). See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Edward Gibbon published The Decline and Fall of the Roman Empire between 1776 and " +
+        "1788 and died in 1794; Henry Hart Milman, whose edition of 1845 this is, died in 1868. The text is Project " +
+        "Gutenberg's transcription of that edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/25717",
+      /* NO `origLang`. Milman's preface, Gibbon's three prefaces and his seventy-one chapters, in the six volumes of
+         the transcription. */
+      chapterWord: "Section",
+      count: 75,
+      total: 75,
+      parts: [
+        { n: 1, label: "Volume I", note: "Prefaces; Chapters I–XV" },
+        { n: 2, label: "Volume II", note: "Chapters XVI–XXVI" },
+        { n: 3, label: "Volume III", note: "Chapters XXVII–XXXVIII" },
+        { n: 4, label: "Volume IV", note: "Chapters XXXIX–XLVIII" },
+        { n: 5, label: "Volume V", note: "Chapters XLIX–LVIII" },
+        { n: 6, label: "Volume VI", note: "Chapters LIX–LXXI" },
+      ],
     },
   ];
   const BOOK_BY_ID = {};

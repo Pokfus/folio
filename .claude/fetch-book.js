@@ -25479,6 +25479,196 @@ const BOOKS = {
     minChars: 3000,
   },
 
+  "darwin-descent-of-man": {
+    title: "The Descent of Man",
+    // the title page's full title, after the short one every reader knows it by
+    subtitle: "And Selection in Relation to Sex",
+    author: "Charles Darwin",
+    /* NO `translator`: written in English, as the Origin of Species was. */
+    edition: "The second edition, revised and augmented (1874), in the New York reprint of D. Appleton, 1875",
+    written: "1871",
+    year: 1871,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Darwin published the book in London in 1871 and the second edition in 1874, and died in 1882, so
+       there is no copyright in it anywhere. The transcription is Wikisource's, of the scan
+       `Descent of Man 1875.djvu` — D. Appleton's New York printing of 1875, which reprints the second
+       edition unchanged — and the work is marked VALIDATED (proofread, then checked by a second
+       contributor). WHY THE SECOND EDITION AND NOT THE FIRST, when the Origin is shipped in its first:
+       Wikisource has no transcription of the 1871 edition (Author:Charles Darwin links this one only, Dec
+       2026), and the second is the text Darwin left — he revised the book throughout, and it is the one
+       reprinted ever since. Project Gutenberg's #2300 is the same edition but unproofread against a scan
+       (its heads alone read "DISUSE OF A PARTS" and "GENERAL A SUMMARY"), so it is not used. The 1875
+       transcription carries no preface, so none is shipped. */
+    rights:
+      "Public domain worldwide. Charles Darwin published The Descent of Man in London in 1871 and a " +
+      "revised second edition in 1874, and died in 1882, so the book has never been in copyright anywhere " +
+      "since. The text is the validated Wikisource transcription of the second edition, from a scan of " +
+      "its 1875 New York reprint.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/The_Descent_of_Man_(Darwin)",
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in it
+       was found in this text (the hairy, tailed quadruped, Africa, the definition of sexual selection, the moral
+       sense, man and woman, sub-species, the closing sentence, the Origin's one line); the dates are the record's. */
+    about: [
+      "<b>The Descent of Man</b> applies the theory of the <i>Origin of Species</i> to human beings. Charles " +
+        "Darwin argues that <i>man is the co-descendant with other mammals of a common progenitor</i>, and that " +
+        "the evidence of our bodies, our embryos and our rudimentary organs points to it: we are descended, he " +
+        "concludes, <i>from a hairy, tailed quadruped, probably arboreal in its habits, and an inhabitant of the " +
+        "Old World</i>, and it is <i>somewhat more probable that our early progenitors lived on the African " +
+        "continent than elsewhere</i>. The book's second subject, which takes up most of its length, is " +
+        "<i>sexual selection</i>, which <i>depends on the advantage which certain individuals have over others " +
+        "of the same sex and species solely in respect of reproduction</i>: the males' battles for the females, " +
+        "and the females' choice of the more attractive males.",
+      "Part I (chapters I–VII) sets out the evidence of man's descent from some lower form, the manner of his " +
+        "development, and a comparison of his mental powers with those of the animals, arguing that <i>the moral " +
+        "sense or conscience</i>, <i>by far the most important</i> of the differences, grew from the social " +
+        "instincts. It ends on the races of man, which Darwin argues are not separate species but <i>distinct " +
+        "races, or as they may be more fitly called, sub-species</i>, and on a note by T. H. Huxley on the brains of man and the apes. Part II " +
+        "(VIII–XVIII) lays out the principles of sexual selection and follows it through the animal kingdom, from " +
+        "crustaceans and insects to fishes, reptiles, birds and mammals; birds alone take four chapters. Part III " +
+        "(XIX–XXI) turns it back on man, and the last chapter sums up the whole.",
+      "In the first edition of the <i>Origin</i> Darwin had said of human beings only that <i>light would be " +
+        "thrown on the origin of man and his history</i>, and he quotes the line in his Introduction here: for " +
+        "many years he had collected notes on the subject <i>with the determination not to publish</i>. John " +
+        "Murray published <i>The Descent of Man</i> in London in February 1871, in two volumes. Darwin revised it " +
+        "throughout for a second edition in one volume in 1874, the text he left and the one reprinted since. His " +
+        "next book, <i>The Expression of the Emotions in Man and Animals</i> (1872), treats a subject he had " +
+        "meant to take up here.",
+      "The book is a Victorian naturalist's, and some of what it says about peoples and about women is the " +
+        "common opinion of its time and place. It ranks races as <i>higher</i> and <i>lower</i>, calls many " +
+        "peoples <i>savages</i>, and argues from the eminence of men in every field " +
+        "that <i>man has ultimately become superior to woman</i>. Darwin also insists on the unity of mankind, " +
+        "and on how much the most distinct races share in body and mind. The theory of sexual selection was " +
+        "neglected for decades after his death, and is now a major field of evolutionary biology.",
+      "The text here is the second edition, in its own spelling (<i>shewn</i>, <i>civilised</i>). It is given " +
+        "in the book's own order: the Introduction and the twenty-one chapters, so a tab's number runs one ahead " +
+        "of the chapter's, whose Roman numeral opens each title. The italic lines that open each chapter are " +
+        "Darwin's own summary of its contents, printed under the chapter heading, and the italic lines inside " +
+        "a chapter are its printed heads. Passages the edition sets in smaller type, such as the supplement on " +
+        "the numbers of the two sexes in chapter VIII, are given as ordinary paragraphs. His footnotes are kept " +
+        "under each chapter. The book's seventy-eight figures are not reproduced, so where Darwin writes " +
+        "<i>see fig. 65</i> there is no picture to see. Not included: the title page, the contents and the index.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 22 }, (_, i) => i + 1),
+    page: (n) => "The Descent of Man (Darwin)/" + (n === 1 ? "Introduction" : "Chapter " + toRoman(n - 1)),
+    titleOf: (n) => [null, "Introduction",
+      "I. The Evidence of the Descent of Man from some Lower Form",
+      "II. On the Manner of Development of Man from some Lower Form",
+      "III. Comparison of the Mental Powers of Man and the Lower Animals",
+      "IV. Comparison of the Mental Powers of Man and the Lower Animals — continued",
+      "V. On the Development of the Intellectual and Moral Faculties during Primeval and Civilised Times",
+      "VI. On the Affinities and Genealogy of Man",
+      "VII. On the Races of Man",
+      "VIII. Principles of Sexual Selection",
+      "IX. Secondary Sexual Characters in the Lower Classes of the Animal Kingdom",
+      "X. Secondary Sexual Characters of Insects",
+      "XI. Insects, continued — Order Lepidoptera",
+      "XII. Secondary Sexual Characters of Fishes, Amphibians, and Reptiles",
+      "XIII. Secondary Sexual Characters of Birds",
+      "XIV. Birds — continued",
+      "XV. Birds — continued",
+      "XVI. Birds — concluded",
+      "XVII. Secondary Sexual Characters of Mammals",
+      "XVIII. Secondary Sexual Characters of Mammals — continued",
+      "XIX. Secondary Sexual Characters of Man",
+      "XX. Secondary Sexual Characters of Man — continued",
+      "XXI. General Summary and Conclusion",
+    ][n],
+    dropFigures: true,
+    dropFreedImg: true,
+    unwrapDivClass: /^wst-size-block wst-smaller wst-smaller-block$/,
+    /* THE TEXT'S OWN FIGURES AND TABLES. `dropFreedImg` takes 69 of the 78 woodcuts with their captions; the
+       rows below are the nine set some other way (an unexpanded template, a caption typed into the paragraph,
+       a legend of lettered parts), each read in its place, and the two tables, which the tag strip flattens
+       into a column of loose figures. Each table keeps every word and figure, in the printed order. */
+    fixes: [
+      ["projects</p>\n<p><i>a</i>. Fore-brain, cerebral hemispheres, &amp;c.<br>\n<i>b</i>. Mid-brain, corpora quadrigemina.<br>\n<i>c</i>. Hind-brain, cerebellum, medulla oblongata.<br>\n<i>d</i>. Eye.<br>\n<i>e</i>. Ear.<br>\n<i>f</i>. First visceral arch.</p>\n<p><i>g</i>. Second visceral arch.<br>\nH. Vertebral columns and muscles process of development.<br></p>\n<i>i</i>. Anterior\n} extremities\nK. Posterior\n<p>L. Tail or os coccyx.</p>\nlike", "projects like", "I: the legend of fig. 1 (the embryos), set mid-sentence where the woodcut stood"],
+      ["<p>{{centerFig 28 Head of female salmon.}}</p>", "", "XII: fig. 28's caption, an unexpanded template in the transcription"],
+      ["part of <br>Fig 36. Chamæleon Owenii. Upper figure, male lower figure, female. the", "part of the", "XII: fig. 36's caption, mid-sentence"],
+      ["male</p>\n<br>\n<blockquote>\n<p>Fig. 42. Outer tail-feather of Scolopax frenata.</p>\n</blockquote>\n<br>\n<blockquote>\n<p>Fig. 43. Outer tail-feather of Scolopax javensis.</p>\n</blockquote>\n<p>than", "male than", "XIII: the captions of figs. 42 and 43, mid-sentence"],
+      ["and</p>\n<p>Fig. 45. Secondary wing-feathers of <i>Pipra deliciosa</i> (from Mr. Sclater, in 'Proc. Zool. Soc.' 1860). The three upper feathers, <i>a</i>, <i>b</i>, <i>c</i>, from the male; the three lower corresponding feathers, <i>d</i>, <i>e</i>, <i>f</i>, from the female.<br><i>a</i> and <i>d</i>, fifth secondary wing-feather of male and female, upper surface.<br><i>b</i> and <i>e</i>, sixth secondary, upper surface. <i>c</i> and <i>f</i>, seventh secondary, lower surface.]]</p><p>if", "and if", "XIII: fig. 45's caption and legend, mid-sentence"],
+      ["D,</p>\nFig. 59. Portion of one of the secondary wing-feathers near to the body, shewing the so-called elliptic ornaments. The right-hand figure is given merely as a diagram for the sake of the letters of reference.\nA, B, C, D, &amp;c. Rows of spots running down to and forming the elliptic ornaments.<br>\n<p><i>b</i>. Lowest spot or mark in row B.</p>\n<i>c</i>. The next succeeding spot or mark in the same row.<br>\n<p><i>d</i>. Apparently a broken prolongation of the spot <i>c</i> in the same row B</p>\n<p>&amp;c. (see", "D, &amp;c. (see", "XIV: fig. 59's caption and legend, mid-sentence"],
+      ["whole</p>\n<blockquote>\n<p>Fig. 61. Portion near summit of one of the secondary wing-feathers, bearing perfect ball-and-socket ocelli.</p><p><i>a</i>. Ornamented upper part.</p><p><i>b</i>. Uppermost, imperfect ball-and-socket ocellus. (The shading above the white mark on the summit of the ocellus is here a little too dark.)</p><p><i>c</i>. Perfect ocellus.</p>\n</blockquote>\n<p>upper", "whole upper", "XIV: fig. 61's caption and legend, mid-sentence"],
+      ["German <br>Fig. 65. Head of Common wild boar, in prime of life (from Brehm). hunters", "German hunters", "XVII: fig. 65's caption, mid-sentence"],
+      ["<p><br></p>\nYear.\n<blockquote>\n<p>Native Population</p>\n</blockquote>(Except during 1832 and 1836, when the few foreigners in the islands were included).\nAnnual rate of decrease per cent., assuming it to have been uniform between the successive censuses; these censuses being taken at irregular intervals.\n1832\n130,313\n}\n4.46\n1836\n108,579\n}\n2.47\n1853\n71,019\n}\n0.81\n1860\n67,084\n}\n2.18\n1866\n58,765\n}\n2.17\n1872\n51,531\n",
+       "\n<blockquote><p>Year. Native Population (except during 1832 and 1836, when the few foreigners in the islands were included).<br>1832: 130,313<br>1836: 108,579<br>1853: 71,019<br>1860: 67,084<br>1866: 58,765<br>1872: 51,531</p><p>Annual rate of decrease per cent., assuming it to have been uniform between the successive censuses; these censuses being taken at irregular intervals.<br>1832–1836: 4.46<br>1836–1853: 2.47<br>1853–1860: 0.81<br>1860–1866: 2.18<br>1866–1872: 2.17</p></blockquote>\n",
+       "VII: the table of the Sandwich Islands censuses, flattened by the tag strip into loose figures; one census to a line, the rates of decrease (printed between the rows they join) in a second list"],
+      ["<p><br></p>\nMales.\nFemales.\nThe Rev. J. Hellins<sup class=\"fn\" data-fn=\"83\"></sup> of Exeter reared, during 1868, imagos of 73 species, which consisted of\n153\n137\nMr. Albert Jones of Eltham reared, during 1868, imagos of 9 species, which consisted of\n159\n126\nDuring 1869 he reared imagos from 4 species consisting of\n114\n112\nMr. Buckler of Emsworth, Hants, during 1869, reared imagos from 74 species, consisting of\n180\n169\nDr. Wallace of Colchester reared from one brood of Bombyx cynthia\n52\n48\nDr. Wallace raised, from cocoons of Bombyx Pernyi sent from China, during 1869\n224\n123\nDr. Wallace raised, during 1868 and 1869, from two lots of cocoons of Bombyx yama-mai\n52\n46\n<blockquote>\n<p>Total</p>\n</blockquote>\n934\n761\n",
+       "\n<blockquote><p>Males. Females.<br>The Rev. J. Hellins<sup class=\"fn\" data-fn=\"83\"></sup> of Exeter reared, during 1868, imagos of 73 species, which consisted of: 153, 137<br>Mr. Albert Jones of Eltham reared, during 1868, imagos of 9 species, which consisted of: 159, 126<br>During 1869 he reared imagos from 4 species consisting of: 114, 112<br>Mr. Buckler of Emsworth, Hants, during 1869, reared imagos from 74 species, consisting of: 180, 169<br>Dr. Wallace of Colchester reared from one brood of Bombyx cynthia: 52, 48<br>Dr. Wallace raised, from cocoons of Bombyx Pernyi sent from China, during 1869: 224, 123<br>Dr. Wallace raised, during 1868 and 1869, from two lots of cocoons of Bombyx yama-mai: 52, 46<br>Total: 934, 761</p></blockquote>\n",
+       "VIII: the table of Lepidoptera reared, flattened into loose figures; one brood to a line, the males before the females as in the printed columns"],
+      ["So that in these eight lots of cocoons and eggs, males were produced in excess. Taken together the proportion of males is as 122.7 to 100 females. But the numbers are hardly large enough to be trustworthy.\n",
+       "<p>So that in these eight lots of cocoons and eggs, males were produced in excess. Taken together the proportion of males is as 122.7 to 100 females. But the numbers are hardly large enough to be trustworthy.</p>\n",
+       "VIII: the sentence under that table, a bare run"],
+      ["<p><br></p>\n<i>Horses.</i>",
+       "<p><i>Horses.</i>",
+       "VIII, the supplement: its first paragraph, a bare run once the small-type block is unwrapped (open it)"],
+      ["Report for 1866.\n<p><i>Dogs.</i>",
+       "Report for 1866.</p>\n<p><i>Dogs.</i>",
+       "VIII, the supplement: close its first paragraph"],
+      ["apes are to the dog.\"\n<p><br>\n<i>Rudiments</i>", "apes are to the dog.\"</p>\n<p><i>Rudiments</i>",
+       "I: close the paragraph the fig. 1 row rejoins, before the run-in head Rudiments"],
+      ["(Fig. 2.)</p>\nThese points not only", "(Fig. 2.)</p>\n<p>These points not only",
+       "I: the paragraph under fig. 2, left bare where the woodcut stood (open it)"],
+      ["vestiges of a former condition.\n<p>The nictitating", "vestiges of a former condition.</p>\n<p>The nictitating",
+       "I: close it, before fig. 3's place"],
+      ["have been</p>\n carried, as Mr. Gould", "have been carried, as Mr. Gould",
+       "XIII: a sentence broken where the two-figure woodcut (figs. 48, 49) stood"],
+      ["of the more beautiful males.\n<p>I will mention", "of the more beautiful males.</p>\n<p>I will mention",
+       "XIII: close the paragraph that row rejoins"],
+      ["on the side</p>\n which is opposite", "on the side which is opposite",
+       "XIII: a sentence broken where fig. 51 stood"],
+      ["exhibited at the same time.\n<p>The Argus pheasant", "exhibited at the same time.</p>\n<p>The Argus pheasant",
+       "XIII: close the paragraph that row rejoins"],
+      ["dotted with minute</p>\n white points", "dotted with minute white points",
+       "XIII: a sentence broken where fig. 52 stood"],
+      ["form the great fan or shield.\n<p>The case of the male Argus", "form the great fan or shield.</p>\n<p>The case of the male Argus",
+       "XIII: close the paragraph that row rejoins"],
+      ["The feathers</p>\nA. Specimen, from Mauritius, upper surface of fore-wing.<br>\n<p>A1. Specimen, from Natal, ditto.</p>\nB. Specimen, from Java, upper surface of hind-wing.<br>\n<p>B1. Specimen, from Mauritius, ditto.</p>\n<p>of the common guinea-fowl", "The feathers of the common guinea-fowl",
+       "XIV: the legend of fig. 53 (Cyllo leda), mid-sentence"],
+      ["</p>\nClass V. <i>When the adults", "</p>\n<p>Class V. <i>When the adults",
+       "XVI: a paragraph of the small-type list of classes left bare once its block is unwrapped (open it)"],
+      ["the young may\n<p>resemble the adults, firstly", "the young may resemble the adults, firstly",
+       "XVI: the same paragraph, broken at the page turn inside the small-type block"],
+      ["</p>\nIn <i>Aïthurus polytmus</i>", "</p>\n<p>In <i>Aïthurus polytmus</i>",
+       "XVI: a small-type paragraph left bare once its block is unwrapped (open it)"],
+      ["Now the young from the first\n<p>somewhat resemble", "Now the young from the first somewhat resemble",
+       "XVI: the same paragraph, broken at the page turn inside the small-type block"],
+      ["(figs. 72 to 76)</p>\n<p>serve to shew", "(figs. 72 to 76) serve to shew",
+       "XVIII: a sentence broken where the table of figs. 73–76 stood"],
+    ],
+    /* THE PRINTED HEADS. Every chapter's page opens on its centred head — the part's title over chapters I,
+       VIII and XIX, "CHAPTER IV.", the chapter's title — and the transcription sets it in five different
+       shapes of block, some left unclosed. The tab already says all of it, so the first row takes everything
+       before Darwin's ARGUMENT, the small-type list of the chapter's topics (the one opening block whose text
+       is a run of phrases joined by dashes), and the next two set the argument as the italic head line the
+       reader has for a printed rubric, as the Origin's are. The rows anchor on the chapter's start (`^`), so
+       nothing inside a chapter can match. */
+    reFixes: [
+      [/^<blockquote>\s*<p>THE DESCENT OF MAN;[\s\S]{0,200}?INTRODUCTION\.<\/p>\s*<\/blockquote>\s*<p><br>\n/g, "<p>",
+       "the Introduction: the half-title and head over it"],
+      [/^[\s\S]{0,700}?(?=<blockquote>\s*<p>[^<]*—[^<]*—[^<]*<\/p>\s*<\/blockquote>)/g, "",
+       "each chapter's printed head, up to its argument"],
+      [/^<blockquote>\s*<p>(?=[^<]*—[^<]*<\/p>\s*<\/blockquote>)/g, '<p class="bk-head">',
+       "each chapter's argument: open it as a head line rather than a quotation"],
+      [/(?<=^<p class="bk-head">[^<]*)<\/p>\s*<\/blockquote>/g, "</p>", "each chapter's argument: close it"],
+      /* THE HEADS INSIDE A CHAPTER, centred in the printing and so arriving as quotations: the sections of
+         VIII and its Supplement, the classes of XII, the rules of XVI. Set as head lines, as printed. The
+         asterism over the Supplement is the printer's divider and goes. */
+      [/<blockquote>\s*<p>(?=(?:LAWS OF INHERITANCE\.|BIRDS\.|FISH\.|INSECTS\.|Amphibians\.|Reptiles\.|RULES OR CLASSES OF CASES\.|<i>Supplement on the proportional numbers of the two sexes in animals belonging to various classes\.<\/i>|<i>The proportion of the sexes in relation to natural selection\.<\/i>)<\/p>\s*<\/blockquote>)/g,
+       '<p class="bk-head">', "the heads inside a chapter: open each as a head line"],
+      [/(?<=<p class="bk-head">(?:LAWS OF INHERITANCE\.|BIRDS\.|FISH\.|INSECTS\.|Amphibians\.|Reptiles\.|RULES OR CLASSES OF CASES\.|<i>Supplement on the proportional numbers of the two sexes in animals belonging to various classes\.<\/i>|<i>The proportion of the sexes in relation to natural selection\.<\/i>))<\/p>\s*<\/blockquote>/g,
+       "</p>", "the heads inside a chapter: close each"],
+      [/<blockquote>\s*<p>•<\/p>\s*<\/blockquote>\s*/g, "", "VIII: the asterism over the Supplement"],
+      /* HUXLEY'S NOTE, which the second edition appends to chapter VII: its title, centred. */
+      [/<blockquote>(?=Note on the Resemblances and Differences in the Structure and the Development of the Brain in Man and Apes\. By Professor Huxley, F\. R\. S\.<\/blockquote>)/g,
+       '<p class="bk-head">', "VII: the title of Huxley's appended note, as a head line"],
+      [/(?<=<p class="bk-head">Note on the Resemblances[^<]*)<\/blockquote>/g, "</p>", "VII: close it"],
+    ],
+    minChars: 3000,
+  },
+
   "darwin-voyage-of-the-beagle": {
     title: "The Voyage of the Beagle",
     author: "Charles Darwin",
@@ -27565,6 +27755,184 @@ const BOOKS = {
     ],
     minChars: 200,
   },
+  "gibbon-decline-and-fall": {
+    title: "The History of the Decline and Fall of the Roman Empire",
+    author: "Edward Gibbon",
+    /* NO `translator`: written in English. */
+    edition: "With notes by the Rev. H. H. Milman, the revised edition of 1845",
+    written: "1776–1788",
+    year: 1776,
+    /* ---------- THE LICENCE, AND WHY THIS TEXT ----------
+       Gibbon published the six volumes in London in 1776 (Volume I), 1781 (II–III) and 1788 (IV–VI) and died in
+       1794; Henry Hart Milman, whose notes and preface this edition carries, died in 1868. Public domain
+       everywhere. English Wikisource has the whole work only in pieces: its Bury edition is complete for Volume I
+       alone (the others marked 1/4 or 2/4, Dec 2026) and its Oxford edition of 1827 for thirteen chapters. So the
+       text is Project Gutenberg 25717, David Widger's assembly into one file of ebooks 731–736, David Reed's
+       transcription of Milman's edition; Milman's preface is dated June 1845 and says the text and notes of
+       "this new edition" were revised, and the file calls itself "1782 (Written), 1845 (Revised)". No printing is
+       named, so the edition line names the editor and the year only. gutenberg.org answered 503 when it was
+       added, so `url` names the same file on PGLAF's mirror.
+       ---------- WHAT IS TAKEN, AND WHAT IS REPAIRED (see `extractGibbon`, `gibbonLift`) ----------
+       Milman's preface, Gibbon's three prefaces and the seventy-one chapters, each chapter whole (the transcriber
+       cut every chapter into "Parts" of his own) and opened by Gibbon's printed argument. The notes — Gibbon's,
+       and those of Guizot (G.), Wenck (W.) and Milman (M.) that Milman printed with them — are kept under each
+       chapter. Where the transcription ran an editor's note into Gibbon's text, the note is lifted back out by
+       the rules in `gibbonLift` and the three spans of `lift` below, each checked by reading the two sides of the
+       cut: the text before and after runs on as one, and the lifted words are signed "—G." or "—M.". Left out:
+       the two maps and one illustration, the transcriber's "[See …]" picture lines, the contents and title pages. */
+    rights:
+      "Public domain worldwide. Edward Gibbon published The Decline and Fall of the Roman Empire between 1776 and " +
+      "1788 and died in 1794; Henry Hart Milman, whose edition of 1845 this is, died in 1868. The text is Project " +
+      "Gutenberg's transcription of that edition.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/25717",
+    url: "https://gutenberg.pglaf.org/2/5/7/1/25717/25717-h/25717-h.htm",
+    layout: "gibbon",
+    /* the four prefaces, by their heads in the file, in order */
+    front: ["Preface By The Editor", "Preface Of The Author", "Preface To The First Volume",
+      "Preface To The Fourth Volume Of The Original Quarto Edition"],
+    /* An editor's note the transcription runs into Gibbon's text, by its first and last words. XV: Guizot's
+       note on the intolerance of the ancient religions (with Milman's additions), run on after "of a torrent."
+       — Gibbon's paragraph resumes "This inflexible perseverance". XXXIV: Milman's note on the Latin poem of
+       Walther and the Nibelungen, four paragraphs across the transcriber's Parts II and III, between Gibbon's
+       "the two nations." and "But the Roman ambassador". XLIV: Milman's note on the books he used for the notes
+       to this chapter, standing between its argument and its first sentence. */
+    lift: [
+      { ch: "XV", from: "This facility has not always prevented intolerance", to: "less important uniformity of religion.—M." },
+      { ch: "XXXIV", from: "A Latin poem, de prima expeditione", to: "Herbert’s Attila, p. 510, et seq.—M.]" },
+      { ch: "XLIV", from: "Note: In the notes to this important chapter", to: "distinguished by the letter W.—M." },
+    ],
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text (the first sentence, "the register of the crimes, follies, and misfortunes of
+       mankind", "most happy and prosperous", "the triumph of barbarism and religion", "among the ruins of the
+       Capitol", "Lausanne, June 27 1787", the signatures G., W. and M.); the life and the dates of publication
+       are the record's. */
+    about: [
+      "<b>The History of the Decline and Fall of the Roman Empire</b> tells the story of thirteen centuries. It " +
+        "opens in the second century, when <i>the empire of Rome comprehended the fairest part of the earth, and the " +
+        "most civilized portion of mankind</i>, in the age of the Antonines, which Gibbon judged the time when " +
+        "<i>the condition of the human race was most happy and prosperous</i>. It ends with the fall of " +
+        "Constantinople to the Ottoman Turks in 1453 and a last look at the city of Rome in ruins in the fifteenth " +
+        "century. In between come the soldier emperors, Diocletian and Constantine, the rise of Christianity, " +
+        "Julian, the Goths, Attila and the Vandals, the end of the Western empire, Justinian and Belisarius, Roman " +
+        "law, Muhammad and the Arab conquests, Charlemagne, the Crusades, the Mongols and Tamerlane.",
+      "Gibbon writes as a historian of the Enlightenment: ironic, sceptical and grand. History, he remarks of a " +
+        "peaceful reign, <i>is, indeed, little more than the register of the crimes, follies, and misfortunes of " +
+        "mankind</i>. His two chapters on the early Church, XV and XVI, explain the spread of Christianity by human " +
+        "causes, and they caused an outcry when the first volume appeared; he answered his critics in print in " +
+        "1779. Near the end he sums up his subject in a phrase: <i>I have described the triumph of barbarism and " +
+        "religion</i>. His style, his long periods and his footnotes, often sharper than the text above them, " +
+        "made the book a classic of English prose as well as of history.",
+      "Edward Gibbon was born at Putney, near London, in 1737. He spent much of his youth at Lausanne, in " +
+        "Switzerland, and served as an officer in the Hampshire militia. On a visit to Rome in 1764, he says in " +
+        "the last chapter, <i>it was among the ruins of the Capitol that I first conceived the idea of a work</i>. " +
+        "The first volume was published in 1776, the second and third in 1781 and the last three in 1788; he " +
+        "finished writing at Lausanne, where the last page is dated <i>June 27 1787</i>. He sat in Parliament " +
+        "from 1774 to 1784, and died in London in 1794.",
+      "This is the edition of <b>Henry Hart Milman</b>, later Dean of St Paul's, revised in 1845. Milman checked " +
+        "Gibbon's references and added to his notes those of two earlier editors, the French historian François " +
+        "Guizot and the German translator Wenck, together with his own. They are signed: <i>G.</i> for Guizot, " +
+        "<i>W.</i> for Wenck and <i>M.</i> for Milman; a note without a signature is Gibbon's. Several of them " +
+        "correct Gibbon, and several, on the chapters about the Church, argue with him.",
+      "The text is Project Gutenberg's transcription of Milman's edition. It is given in its own order: Milman's " +
+        "preface, Gibbon's three prefaces and the seventy-one chapters, so a tab's number runs four ahead of the " +
+        "chapter's, whose Roman numeral opens each title. The six volumes are the six parts. Each chapter opens " +
+        "with Gibbon's own summary of it, and its title is that summary's first phrase. The notes are numbered " +
+        "afresh in each chapter. In a few places where the transcription had run an editor's note into Gibbon's " +
+        "text, it has been put back among the notes. The spelling is the transcription's, which is American " +
+        "(<i>honor</i>, <i>valor</i>). Not included: the maps, the one illustration, the title pages and the " +
+        "contents.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 75 }, (_, i) => i + 1),
+    titleOf: (n) => [null,
+      "Preface by the Editor",
+      "Preface of the Author",
+      "Preface to the First Volume",
+      "Preface to the Fourth Volume of the Original Quarto Edition",
+      "I. The Extent and Military Force of the Empire in the Age of the Antonines",
+      "II. Of the Union and Internal Prosperity of the Roman Empire, in the Age of the Antonines",
+      "III. Of the Constitution of the Roman Empire, in the Age of the Antonines",
+      "IV. The Cruelty, Follies, and Murder of Commodus",
+      "V. Public Sale of the Empire to Didius Julianus by the Prætorian Guards",
+      "VI. The Death of Severus",
+      "VII. The Elevation and Tyranny of Maximin",
+      "VIII. Of the State of Persia after the Restoration of the Monarchy by Artaxerxes",
+      "IX. The State of Germany till the Invasion of the Barbarians in the Time of the Emperor Decius",
+      "X. The Emperors Decius, Gallus, Æmilianus, Valerian, and Gallienus",
+      "XI. Reign of Claudius",
+      "XII. Conduct of the Army and Senate after the Death of Aurelian",
+      "XIII. The Reign of Diocletian and his Three Associates, Maximian, Galerius, and Constantius",
+      "XIV. Troubles after the Abdication of Diocletian",
+      "XV. The Progress of the Christian Religion, and the Sentiments, Manners, Numbers, and Condition of the Primitive Christians",
+      "XVI. The Conduct of the Roman Government towards the Christians, from the Reign of Nero to that of Constantine",
+      "XVII. Foundation of Constantinople",
+      "XVIII. Character of Constantine",
+      "XIX. Constantius Sole Emperor",
+      "XX. The Motives, Progress, and Effects of the Conversion of Constantine",
+      "XXI. Persecution of Heresy",
+      "XXII. Julian Is Declared Emperor by the Legions of Gaul",
+      "XXIII. The Religion of Julian",
+      "XXIV. Residence of Julian at Antioch",
+      "XXV. The Government and Death of Jovian",
+      "XXVI. Manners of the Pastoral Nations",
+      "XXVII. Death of Gratian",
+      "XXVIII. Final Destruction of Paganism",
+      "XXIX. Final Division of the Roman Empire between the Sons of Theodosius",
+      "XXX. Revolt of the Goths",
+      "XXXI. Invasion of Italy by Alaric",
+      "XXXII. Arcadius Emperor of the East",
+      "XXXIII. Death of Honorius",
+      "XXXIV. The Character, Conquests, and Court of Attila, King of the Huns",
+      "XXXV. Invasion of Gaul by Attila",
+      "XXXVI. Sack of Rome by Genseric, King of the Vandals",
+      "XXXVII. Origin, Progress, and Effects of the Monastic Life",
+      "XXXVIII. Reign and Conversion of Clovis",
+      "XXXIX. Zeno and Anastasius, Emperors of the East",
+      "XL. Elevation of Justin the Elder",
+      "XLI. Conquests of Justinian in the West",
+      "XLII. State of the Barbaric World",
+      "XLIII. Rebellions of Africa",
+      "XLIV. Idea of the Roman Jurisprudence",
+      "XLV. Reign of the Younger Justin",
+      "XLVI. Revolutions on Persia after the Death of Chosroes or Nushirvan",
+      "XLVII. Theological History of the Doctrine of the Incarnation",
+      "XLVIII. Plan of the Two Last Volumes",
+      "XLIX. Introduction, Worship, and Persecution of Images",
+      "L. Description of Arabia and its Inhabitants",
+      "LI. The Conquest of Persia, Syria, Egypt, Africa, and Spain, by the Arabs or Saracens",
+      "LII. The Two Sieges of Constantinople by the Arabs",
+      "LIII. Fate of the Eastern Empire in the Tenth Century",
+      "LIV. Origin and Doctrine of the Paulicians",
+      "LV. The Bulgarians",
+      "LVI. The Saracens, Franks, and Greeks, in Italy",
+      "LVII. The Turks of the House of Seljuk",
+      "LVIII. Origin and Numbers of the First Crusade",
+      "LIX. Preservation of the Greek Empire",
+      "LX. Schism of the Greeks and Latins",
+      "LXI. Partition of the Empire by the French and Venetians",
+      "LXII. The Greek Emperors of Nice and Constantinople",
+      "LXIII. Civil Wars, and Ruin of the Greek Empire",
+      "LXIV. Conquests of Zingis Khan and the Moguls from China to Poland",
+      "LXV. Elevation of Timour or Tamerlane to the Throne of Samarcand",
+      "LXVI. Applications of the Eastern Emperors to the Popes",
+      "LXVII. Schism of the Greeks and Latins",
+      "LXVIII. Reign and Character of Mahomet the Second",
+      "LXIX. State of Rome from the Twelfth Century",
+      "LXX. Character and Coronation of Petrarch",
+      "LXXI. Prospect of the Ruins of Rome in the Fifteenth Century",
+    ][n],
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 19 },
+      { n: 2, label: "Volume II", from: 20, to: 30 },
+      { n: 3, label: "Volume III", from: 31, to: 42 },
+      { n: 4, label: "Volume IV", from: 43, to: 52 },
+      { n: 5, label: "Volume V", from: 53, to: 62 },
+      { n: 6, label: "Volume VI", from: 63, to: 75 },
+    ],
+    minChars: 1000,
+  },
 };
 
 /* ---------- args ---------- */
@@ -29131,6 +29499,66 @@ function cleanBody(h, noteIds, book, warn) {
      says how many it took; gated per book, so it is inert on every book already shipped. */
   if (book && book.dropFigures) {
     b = b.replace(/<figure\b[\s\S]*?<\/figure>/g, () => { FIGS_DROPPED++; return ""; });
+  }
+  /* A WOODCUT SET IN THE TEXT (Dec 2026, The Descent of Man, 78 of them). Wikisource's `{{FreedImg}}` wraps the
+     picture AND its printed caption ("Fig. 10. Taphroderes distortus…") in one `wst-freedimg` div or span, set
+     where the engraving interrupted the page — mid-sentence as often as not. `dropFigures` cannot see it (no
+     `<figure>`), and the generic div pass would leave the caption standing as a quotation between the two halves
+     of a sentence. So the whole wrapper goes, balanced; and where the page closed the paragraph above the picture
+     and the text below it runs on in lower case, the `</p>` and `<p>` go too, so the sentence reads as printed.
+     Counted with the figures; gated per book. */
+  /* The same book also sets half its woodcuts the other way: a plain `[[File:]]` (a `<figure>`, which
+     `dropFigures` takes) with the caption in a centred block under it, or two captions side by side in a
+     `{{RunningHeader}}` row ("Fig. 17." | "Copris isidis."). A centred or running-header block whose text
+     opens on "Fig." is that caption, and goes the same way. */
+  if (book && book.dropFreedImg) {
+    const FIG = /<(div|span) class="(?:wst-freedimg|(?:wst-center|wst-block-center|wst-rh)\b[^"]*)"[^>]*>/g;
+    const SKIP = "(?:\\s|<span>\\s*<\\/span>|<link[^>]*\\/?>|<span><span class=\"pagenum[^>]*>(?:<span[^>]*>[^<]*<\\/span>)?<\\/span><\\/span>)*";
+    const GAP = new RegExp("<\\/p>" + SKIP + "$");
+    let at = 0;
+    for (let k = 0; k < 1000; k++) {
+      FIG.lastIndex = at;
+      const m = FIG.exec(b);
+      if (!m) break;
+      const end = blockEnd(b, m.index, m[1]);
+      if (end < 0) { if (warn) warn("an unclosed wst-freedimg " + m[1] + " left in place"); break; }
+      if (!/wst-freedimg/.test(m[0]) &&
+          !/^Fig\.? ?\d/.test(b.slice(m.index, end).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim())) {
+        at = m.index + m[0].length; continue;
+      }
+      /* The text either side of the picture may be a closed paragraph or a loose run (the page's text
+         before a woodcut is often left outside any <p>). Joined only where the text after it opens in lower
+         case, which no paragraph of the book does; the HTML is kept well formed in all four cases. */
+      let s = m.index, e = end, mid = "", open = "", close = "";
+      const LEAD = new RegExp("^" + SKIP);
+      const pre = GAP.exec(b.slice(Math.max(0, s - 400), s));
+      const preBare = !pre && new RegExp("(?:[^>\\s]|<\\/(?:i|b|a|sup|span)>)" + SKIP + "$").test(b.slice(Math.max(0, s - 400), s));
+      const lead = LEAD.exec(b.slice(e))[0];
+      const postP = /^<p\b[^>]*>\s*(?=[a-z])/.exec(b.slice(e + lead.length));
+      const postBare = !postP && /^[a-z]/.test(b.slice(e + lead.length));
+      if ((pre || preBare) && (postP || postBare)) {
+        if (pre) s -= pre[0].length;
+        e += lead.length + (postP ? postP[0].length : 0);
+        mid = " ";
+        if (pre && postBare) {
+          // the loose run now continues a closed paragraph: close it before the next block if nothing does
+          const t = b.slice(e), c = t.search(/<\/p>|<(?:p|div|blockquote|figure|table|ul|ol|dl|h\d)\b/);
+          if (c >= 0 && !t.startsWith("</p>", c)) close = String(c);
+        }
+        if (preBare && postP) {
+          // a loose run now ends on a paragraph's </p>: open it where it began if nothing does
+          const t = b.slice(0, s), o = Math.max(t.lastIndexOf("</p>"), t.lastIndexOf("</blockquote>"), t.lastIndexOf("</div>"));
+          const po = t.search(/<p\b[^>]*>(?![\s\S]*<\/p>)/);
+          if (o >= 0 && !(po > o)) open = String(o + t.slice(o).indexOf(">") + 1);
+        }
+      }
+      let out = b.slice(0, s) + mid + b.slice(e);
+      if (close) { const at2 = s + mid.length + +close; out = out.slice(0, at2) + "</p>\n" + out.slice(at2); }
+      if (open) { const o = +open; out = out.slice(0, o) + "\n<p>" + out.slice(o).replace(/^\s+/, ""); }
+      b = out;
+      at = s;
+      FIGS_DROPPED++;
+    }
   }
   if (book && book.dropAuxToc) {
     for (let k = 0; k < 8; k++) {
@@ -31645,8 +32073,11 @@ function pruneNotes(html, keep) {
    `text-indent:2em`. Left in place, the generic div pass sets every such page as a QUOTATION, and a cut at a
    chapter head inside one leaves it open across two parts (book-audit: "leaves <blockquote> open"). Each
    matching div loses its two tags, its content kept; one whose close cannot be found is reported and left. */
-function unwrapStyledDivs(h, rx, warn) {
-  const open = /<div style="([^"]*)">/g;
+/* `unwrapDivClass: /regex/` (Dec 2026, The Descent of Man) is the same pass keyed on a div's `class` instead: the
+   second edition prints its supplements in small type, which Wikisource marks `wst-size-block wst-smaller …` per
+   scan page, so every page of them read as a quotation that opened and closed at each page foot. */
+function unwrapStyledDivs(h, rx, warn, attr) {
+  const open = attr === "class" ? /<div class="([^"]*)">/g : /<div style="([^"]*)">/g;
   let out = h, at = 0, n = 0;
   for (;;) {
     open.lastIndex = at;
@@ -42517,6 +42948,307 @@ function extractLincoln(h, BOOK, warn) {
 }
 
 /* ============================================================
+   GIBBON'S DECLINE AND FALL — one Gutenberg HTML file of six volumes     (layout: "gibbon")
+   ============================================================
+   Dec 2026. Project Gutenberg 25717, David Widger's assembly of ebooks 731–736 (David Reed's
+   transcription of the edition with notes by H. H. Milman), cached whole as `en-page.html`. What it
+   settled, each a quiet failure if missed:
+   · THE PARTS ARE THE TRANSCRIBER'S, NOT GIBBON'S. Every chapter is cut into "Part I", "Part II"…, each
+     its own `<div class="chapter">` under a repeated head; Gibbon's chapters are whole, so the parts are
+     joined (checked as a run I..N per chapter, and the chapters as a run I..LXXI). The empty
+     "Introduction" division and the six "VOLUME …" divisions are dropped (each checked empty).
+   · THE PRINTED HEAD OF A CHAPTER — Gibbon's argument, "The Cruelty, Follies, And Murder Of Commodus—
+     Election Of Pertinax—…" — stands under the transcriber's short head as a `p.letter`, a `<pre>`, or
+     (chapter I) an `<h3>` "Introduction." and a `p.letter`. It is kept as the chapter's opening
+     `bk-head` line; the short head is dropped (the tab names the chapter, from the argument's first clause).
+   · THE NOTES stand after the paragraph that cites them, each an empty anchor paragraph
+     (`linknote-<ch>.<key>`) and a `p.foot` opening "<key> (return)" and a "[". A note runs on through
+     further `p.foot`s and `<pre>`s (a quoted verse) until its brackets CLOSE — so the bracket depth, not
+     the markup, says where a note ends. In twelve places the transcription ran the next sentence of the
+     text into the note's paragraph after its "]"; that remainder is put back as a paragraph of the text.
+     A chapter keeps its notes renumbered from 1 in citing order (the keys — "1a", "5911", "101" — are the
+     transcription's, not the printing's).
+   · A `<pre>` outside a note is a quoted verse in the text: a blockquote, its lines kept.
+   · Small capitals (`B<small>ENTINCK</small>`) are written as capitals; the one picture and its
+     wrapper go, counted; the numeric entities (a Greek word) are written as characters.
+   · THE TRANSCRIPTION BREAKS A FEW PARAGRAPHS MID-SENTENCE (a page turn, twice wrapped in a stray
+     `<b>`): a paragraph that opens lower-case after one that ends with no stop is joined to it, counted. */
+function extractGibbon(h, BOOK, warn) {
+  const c = { parts: 0, notes: 0, marks: 0, cont: 0, verses: 0, noteVerses: 0, spill: 0, joins: 0, small: 0,
+    figures: 0, heads: 0, footLabel: 0, noOpen: 0, noteParas: 0, nested: 0, lostFoot: 0, unclosed: 0, stray: 0, dupNote: 0, noteRun: 0, liftSpan: 0, liftPara: 0, liftStar: 0, seeFig: 0 };
+  const s0 = h.indexOf('<h2><a name="vol01"></a>'), e0 = h.indexOf("*** END OF");
+  if (s0 < 0 || e0 < 0) throw new Error("gibbon: the first volume's title or Gutenberg's END line is missing");
+  const body = h.slice(s0, e0);
+  const ent = (t) => t.replace(/&#(\d+);/g, (w, d) => String.fromCodePoint(+d))
+    .replace(/&ndash;/g, "–").replace(/&nbsp;/g, " ");
+  const flat = (t) => t.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+
+  /* the divisions, in order */
+  const secs = [];
+  let cur = null;
+  const front = BOOK.front.map((f) => f.toLowerCase());
+  const rx = /<div class="chapter">/g;
+  let m;
+  while ((m = rx.exec(body))) {
+    const end = pgDivEnd(body, m.index);
+    if (end < 0) throw new Error("gibbon: an unclosed division near " + body.slice(m.index, m.index + 80));
+    const blk = body.slice(m.index, end).replace(/^<div[^>]*>/, "").replace(/<\/div>\s*$/, "");
+    rx.lastIndex = end;
+    const hm = /^\s*<h2\b[^>]*>([\s\S]*?)<\/h2>/.exec(blk);
+    if (!hm) throw new Error("gibbon: a division without its head: " + flat(blk).slice(0, 60));
+    const head = flat(hm[1]), rest = blk.slice(hm[0].length);
+    if (/^(?:Introduction|VOLUME [A-Z]+)$/.test(head)) {
+      if (flat(rest)) warn("the division '" + head + "' is not empty: " + flat(rest).slice(0, 60));
+      continue;
+    }
+    const fi = front.indexOf(head.replace(/\.$/, "").toLowerCase());
+    if (fi >= 0) { secs.push(cur = { front: fi, html: rest }); continue; }
+    const cm = /^Chapter ([IVXL]+):.*?[.—]?\s*Part ([IVX]+)\.?$/.exec(head);
+    if (!cm) throw new Error("gibbon: a head this layout does not know: " + head);
+    c.parts++;
+    if (cm[2] === "I") secs.push(cur = { roman: cm[1], parts: 1, html: rest });
+    else {
+      if (!cur || cur.roman !== cm[1]) throw new Error("gibbon: " + head + " does not follow its chapter's Part I");
+      if (cm[2] !== toRoman(cur.parts + 1)) warn("chapter " + cm[1] + ": part " + cm[2] + " follows part " + toRoman(cur.parts));
+      cur.parts++;
+      cur.html += "\n" + rest;
+    }
+  }
+  const fronts = secs.filter((x) => x.front !== undefined);
+  if (fronts.length !== front.length || fronts.some((x, i) => x.front !== i)) warn("the prefaces are not the " + front.length + " named, in order");
+  const chs = secs.filter((x) => x.roman);
+  chs.forEach((x, i) => { if (x.roman !== toRoman(i + 1)) warn("chapter " + (i + 1) + " is headed " + x.roman); });
+  if (chs.length !== 71) warn(chs.length + " chapters, not 71");
+  secs.forEach((x, i) => (x.n = i + 1));
+
+  const out = secs.map((d) => {
+    let s = ent(d.html).replace(/<!--[\s\S]*?-->/g, "");
+    s = s.replace(/<div style='display:block; margin-top:4em'>\s*<img[^>]*>\s*<\/div>/g, () => { c.figures++; return ""; });
+    s = s.replace(/<div class="fig"[^>]*>[\s\S]*?<\/div>/g, () => { c.figures++; return ""; });
+    if (/<img\b/.test(s)) warn("section " + d.n + ": a picture is left");
+    s = s.replace(/<small>([^<]*)<\/small>/g, (w, t) => { c.small++; return t.toUpperCase(); });
+    s = s.replace(/<\/?b>/g, "");
+    s = s.replace(/<a\s+name="linknote-[^"]+"\s+id="[^"]+">(?:\s*<!-- Note -->)?\s*<\/a>/g, "");
+    /* the top-level blocks */
+    const toks = [];
+    const trx = /<(p|pre|h3|h4)\b([^>]*)>([\s\S]*?)<\/\1>/g;
+    let pos = 0, t;
+    while ((t = trx.exec(s))) {
+      const gap = s.slice(pos, t.index).replace(/<br\s*\/?>/g, "").trim();
+      if (gap) warn("section " + d.n + ": text between blocks: " + flat(gap).slice(0, 60));
+      toks.push({ tag: t[1], cls: (/class="([^"]*)"/.exec(t[2]) || [])[1] || "", inner: t[3] });
+      pos = trx.lastIndex;
+    }
+    if (s.slice(pos).trim()) warn("section " + d.n + ": text after the last block: " + flat(s.slice(pos)).slice(0, 60));
+
+    /* the argument: the blocks before the first plain paragraph of a chapter */
+    const blocks = [];
+    let k = 0;
+    if (d.roman) {
+      while (k < toks.length && (toks[k].tag === "h3" || toks[k].cls === "letter" || (toks[k].tag === "pre" && k === 0))) {
+        blocks.push({ kind: "head", html: toks[k].inner.replace(/<br\s*\/?>/g, " ") });
+        c.heads++;
+        k++;
+      }
+      if (!blocks.length) warn("chapter " + d.roman + " has no printed argument under its head");
+    }
+    /* the rest: text, notes, verses */
+    const notes = {};
+    let note = null, last = null; // { key, parts, depth, paras }
+    /* where the brackets opened before `x` (depth `d0`) close inside it, or -1 */
+    const closeAt = (x, d0) => {
+      let depth = d0, inTag = false;
+      for (let i = 0; i < x.length; i++) {
+        const ch = x[i];
+        if (ch === "<") inTag = true; else if (ch === ">") inTag = false;
+        if (inTag) continue;
+        if (ch === "[") depth++;
+        else if (ch === "]") { depth--; if (depth <= 0) return i + 1; }
+      }
+      note.depth = depth;
+      return -1;
+    };
+    const closeNote = () => {
+      if (!note) return;
+      if (note.depth > 0) {
+        /* closed by the next note's start: harmless unless it ran on through paragraphs of the text */
+        c.unclosed++;
+        if (note.paras) warn("section " + d.n + ": note " + note.key + " never closes its bracket and took " + note.paras + " paragraph(s)");
+      }
+      last = note;
+      if (note.paras) c.noteParas += note.paras;
+      notes[note.key] = note.parts.join("<br><br>").trim().replace(/^\[\s*/, "").replace(/\s*\]$/, "");
+      note = null;
+    };
+    /* `x` is the next run of an open note: take it until the brackets close, the rest is text */
+    const feed = (x) => {
+      const at = closeAt(x, note.depth);
+      if (at < 0) { note.parts.push(x); return; }
+      const r = x.slice(at), plain = r.replace(/<[^>]+>/g, "");
+      note.depth = 0;
+      /* what follows the "]": nothing; a stray mark ("?"); a copy of the next note, labelled "[Footnote 16:"
+         (dropped, the note is printed after it); a note's further text that ends on an unmatched "]"
+         (Guizot's or Milman's comment run on after Gibbon's note, or a stray "109]" inside it); or else the
+         next sentence of the text, run into the note's paragraph — put back as a paragraph of the text */
+      if (!/[A-Za-z0-9]/.test(plain)) { if (plain.trim()) c.stray++; note.parts.push(x.slice(0, at)); closeNote(); return; }
+      if (/^\s*\[\s*Footnote\s+\d+/.test(plain)) { c.dupNote++; note.parts.push(x.slice(0, at)); closeNote(); return; }
+      const bal = (plain.match(/\[/g) || []).length - (plain.match(/\]/g) || []).length;
+      if (bal < 0 && !/<a\s+href="#linknote-/.test(r)) { c.noteRun++; note.parts.push(x); closeNote(); return; }
+      note.parts.push(x.slice(0, at));
+      closeNote();
+      blocks.push({ kind: "p", html: r }); c.spill++;
+    };
+    const RET = /^\s*[^\s(<]*\s*\(\s*<a href="#linknoteref-([^"]+)">return<\/a>\s*\)\s*(?:<br\s*\/?>)?\s*/;
+    const verse = (inner) => {
+      const lines = inner.split("\n").map((l) => l.trim());
+      while (lines.length && !lines[0]) lines.shift();
+      while (lines.length && !lines[lines.length - 1]) lines.pop();
+      return lines.join("<br>").replace(/(?:<br>){2,}/g, "<br><br>");
+    };
+    for (; k < toks.length; k++) {
+      const tk = toks[k];
+      if (tk.tag === "p" && !tk.cls && !tk.inner.trim()) continue; // a note's anchor paragraph, its anchor taken
+      const ret = tk.cls === "foot" && RET.exec(tk.inner);
+      if (ret) {
+        closeNote();
+        let x = tk.inner.slice(ret[0].length).replace(/^\[\s*Footnote\s+\d+[a-z]?:\s*/, () => { c.footLabel++; return "["; });
+        if (!/^\[/.test(x)) { c.noOpen++; x = "[" + x; }
+        c.notes++;
+        note = { key: ret[1], parts: [], depth: 0, paras: 0 };
+        feed(x);
+        continue;
+      }
+      if (/href="#linknoteref/.test(tk.inner)) warn("section " + d.n + ": a return link out of place: " + flat(tk.inner).slice(0, 60));
+      if (note && tk.cls === "foot") { c.cont++; feed(tk.inner); continue; }
+      /* a note paragraph after a closed note, with no return line and no marker anywhere in the text (two):
+         printed with the note before it rather than lost */
+      if (tk.cls === "foot") {
+        if (!last) { warn("section " + d.n + ": a note paragraph with no note before it: " + flat(tk.inner).slice(0, 60)); continue; }
+        c.lostFoot++;
+        notes[last.key] += "<br><br>" + tk.inner.replace(/^\s*(?:<br\s*\/?>)?\s*\[?\s*/, "").replace(/\s*\]\s*$/, "");
+        continue;
+      }
+      if (tk.tag === "pre") {
+        if (note) { c.noteVerses++; feed(verse(tk.inner)); }
+        else { c.verses++; blocks.push({ kind: "verse", html: verse(tk.inner) }); }
+        continue;
+      }
+      /* a note whose bracket is still open runs on through plain paragraphs (Milman's longer notes) */
+      if (note && tk.tag === "p" && !tk.cls && !/<a\s+href="#linknote-/.test(tk.inner)) { note.paras++; feed(tk.inner); continue; }
+      closeNote();
+      if (tk.tag === "h3" || tk.tag === "h4" || tk.cls === "center") { blocks.push({ kind: "head", html: tk.inner }); c.heads++; continue; }
+      if (tk.cls === "poem") { blocks.push({ kind: "verse", html: tk.inner }); c.verses++; continue; }
+      if (tk.cls) warn("section " + d.n + ": a paragraph of class " + tk.cls);
+      blocks.push({ kind: "p", html: tk.inner });
+    }
+    closeNote();
+
+    /* markers, numbered in citing order */
+    const seen = [], map = {};
+    const mark = (x) => x.replace(/<a\s+href="#linknote-([^"]+)"[^>]*>[^<]*<\/a>/g, (w, key) => {
+      c.marks++;
+      if (!map[key]) {
+        if (notes[key] === undefined) { warn("section " + d.n + " cites a note " + key + " that is not printed in it"); return ""; }
+        seen.push(key); map[key] = seen.length;
+      }
+      return '<sup class="fn" data-fn="' + map[key] + '"></sup>';
+    });
+    const fl = (x) => stripTags(x).replace(/\s+/g, " ").replace(/\s*<br>\s*/g, "<br>").replace(/^(?:<br>|\s)+|(?:<br>|\s)+$/g, "");
+    let paras = blocks.map((b) => ({ kind: b.kind, html: fl(mark(b.html)) })).filter((b) => b.html);
+    /* a paragraph broken mid-sentence */
+    const joined = [];
+    for (const b of paras) {
+      const prev = joined[joined.length - 1];
+      if (prev && prev.kind === "p" && b.kind === "p" && /^[a-z]/.test(b.html.replace(/<[^>]+>/g, "")) &&
+          !/[.!?:;”’)\]]$/.test(prev.html.replace(/<sup class="fn"[^>]*><\/sup>$/, "").replace(/<[^>]+>/g, "").trim())) {
+        prev.html += " " + b.html; c.joins++; continue;
+      }
+      joined.push(b);
+    }
+    paras = joined;
+    let html = paras.map((b) => b.kind === "head" ? '<p class="bk-head">' + b.html + "</p>"
+      : b.kind === "verse" ? "<blockquote>\n<p>" + b.html + "</p>\n</blockquote>" : "<p>" + b.html + "</p>").join("\n");
+    /* a note on a note (Milman's on Gibbon's) is spliced in at its marker, in square brackets */
+    const inner = {};
+    const noteList = seen.map((key) => fl(notes[key].replace(/<a\s+href="#linknote-([^"]+)"[^>]*>[^<]*<\/a>/g, (w, k2) => {
+      if (notes[k2] === undefined) { warn("section " + d.n + ": note " + key + " cites a note " + k2 + " that is not printed"); return ""; }
+      inner[k2] = 1; c.nested++;
+      return " [" + notes[k2] + "]";
+    })));
+    const orphan = Object.keys(notes).filter((key) => !map[key] && !inner[key]);
+    if (orphan.length) warn("section " + d.n + ": note(s) " + orphan.join(", ") + " printed but never cited");
+    const lifted = gibbonLift(html, noteList, (BOOK.lift || []).filter((l) => l.ch === d.roman), (m2) => warn("section " + d.n + ": " + m2), c);
+    html = lifted.html.replace(/<p>\s+/g, "<p>"); noteList.length = 0; noteList.push(...lifted.notes);
+    if (/<a\b|<pre|<h\d|<div|<small|class="foot"/.test(html)) warn("section " + d.n + ": markup left in the text");
+    return { n: d.n, html, notes: noteList };
+  });
+  return { chapters: out, counts: c };
+}
+/* NOTES THE TRANSCRIPTION RAN INTO THE TEXT, lifted back out (Gibbon's editors' notes — Guizot's, Milman's —
+   signed "—G." / "—M."): a paragraph that is one bracketed note, "[ … —M.]"; an inline "* Note: … —M." to
+   the end of its paragraph; and the spans `BOOK.lift` names by their first and last words (`from` once in the
+   chapter, `to` after it). Each becomes a note whose marker stands where it was cut out — at the end of the
+   text before it — with any markers the span carried moved there in front of it; then every marker of the
+   chapter is renumbered in reading order. Also here: the transcriber's picture lines, "[See The Pantheon: …]",
+   which name an illustration this text does not carry, are taken out. */
+function gibbonLift(html, notes, lifts, warn, c) {
+  const MK = /<sup class="fn" data-fn="([^"]+)"><\/sup>/g;
+  const extra = [];
+  const cutOut = (i, j, starPrefix) => {
+    let span = html.slice(i, j);
+    const moved = span.match(MK) || [];
+    span = span.replace(MK, "");
+    const startsPara = /<p>\s*$/.test(html.slice(Math.max(0, i - 4), i)), endsPara = /^\s*<\/p>/.test(html.slice(j, j + 5));
+    let a = i, b = j, at;
+    if (startsPara && endsPara) { a = html.lastIndexOf("<p", i); b = html.indexOf("</p>", j) + 4; if (html[b] === "\n") b++; at = html.lastIndexOf("</p>", a); }
+    else if (startsPara) { at = html.lastIndexOf("</p>", i); }
+    else { while (a > 0 && html[a - 1] === " ") a--; at = a; }
+    if (at < 0) throw new Error("gibbon: nothing before a lifted note to hang its marker on");
+    let txt = span.replace(/<\/p>\s*(?:<blockquote>\s*)?<p[^>]*>/g, "<br><br>").replace(/<\/?(?:p|blockquote)[^>]*>/g, "")
+      .trim().replace(/^\*\s*/, "").replace(/^\[\s*/, "").replace(/\s*\]$/, "").trim();
+    extra.push(txt);
+    const ins = moved.join("") + '<sup class="fn" data-fn="L' + (extra.length - 1) + '"></sup>';
+    if (at === a) html = html.slice(0, a) + " " + ins + html.slice(b);
+    else html = html.slice(0, at) + " " + ins + html.slice(at, a) + html.slice(b);
+  };
+  for (const l of lifts) {
+    const i = html.indexOf(l.from);
+    if (i < 0 || html.indexOf(l.from, i + 1) >= 0) { warn("the lift starting '" + l.from + "' is not found once"); continue; }
+    const j0 = html.indexOf(l.to, i);
+    if (j0 < 0) { warn("the lift starting '" + l.from + "' has no end '" + l.to + "'"); continue; }
+    cutOut(i, j0 + l.to.length);
+    c.liftSpan++;
+  }
+  /* a paragraph that is one bracketed editor's note */
+  for (;;) {
+    const m = /<p>(\[ [^\]]*?—[MGW]\.\])<\/p>/.exec(html) || /<p>(\[ (?:(?!<\/p>)[\s\S])*?—[MGW]\.\])<\/p>/.exec(html);
+    if (!m) break;
+    cutOut(m.index + 3, m.index + 3 + m[1].length);
+    c.liftPara++;
+  }
+  /* an inline "* Note:" to the end of its paragraph */
+  for (;;) {
+    const m = / \* Note: (?:(?!<\/p>)[\s\S])*?—[MGW]\.(?=<\/p>)/.exec(html);
+    if (!m) break;
+    cutOut(m.index + 1, m.index + m[0].length);
+    c.liftStar++;
+  }
+  html = html.replace(/\s*\[See [A-Z][^\]]*\]/g, () => { c.seeFig++; return ""; }).replace(/<p><\/p>\n?/g, "");
+  /* renumber */
+  const out = [], map = {};
+  html = html.replace(MK, (w, k) => {
+    if (!(k in map)) {
+      const t = k[0] === "L" ? extra[+k.slice(1)] : notes[+k - 1];
+      if (t === undefined) { warn("a marker " + k + " with no note"); return ""; }
+      out.push(t); map[k] = out.length;
+    }
+    return '<sup class="fn" data-fn="' + map[k] + '"></sup>';
+  });
+  if (out.length !== notes.length + extra.length) warn((notes.length + extra.length - out.length) + " note(s) lost their marker in the lift");
+  return { html, notes: out };
+}
+
+/* ============================================================
    A SCHOLAR'S CORPUS READ OFF THE SCANS' GLYPH BOXES              (layout: "breasted")
    ============================================================
    Nov 2026, adding James Henry Breasted's Ancient Records of Egypt (Chicago, 1906). Four volumes, some
@@ -46220,6 +46952,37 @@ async function fetchEnglish() {
     });
     return writeEnglish(chapters, warnings);
   }
+  /* GIBBON'S DECLINE AND FALL — one Gutenberg HTML file of six volumes; see the block above extractGibbon. */
+  if (BOOK.layout === "gibbon") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-page.html");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else {
+      raw = new TextDecoder("utf-8").decode(await fetchBuffer(BOOK.url));
+      fs.mkdirSync(CACHE, { recursive: true });
+      fs.writeFileSync(cf, raw);
+    }
+    const g = correctGot(extractGibbon(raw.replace(/\r\n?/g, "\n"), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " sections from " + c.parts + " transcriber's parts; " + c.heads + " printed head(s); " +
+      c.notes + " notes (" + c.marks + " markers, " + c.cont + " run on through further note paragraphs, " + c.noteVerses +
+      " verse(s) in a note, " + c.noteParas + " plain paragraph(s) inside a note whose bracket was open, " + c.nested +
+      " note on a note spliced in, " + c.footLabel + " \"Footnote N:\" label(s) dropped, " + c.noOpen + " opening bracket(s) missing, " +
+      c.unclosed + " closing bracket(s) missing, " + c.noteRun + " editor's comment(s) run on after a note's bracket, " +
+      c.lostFoot + " note paragraph(s) with no return line kept with the note before, " + c.dupNote + " duplicate dropped, " +
+      c.stray + " stray mark dropped); " + c.spill + " paragraph(s) of text put back out of a note, " + c.liftSpan + " + " +
+      c.liftPara + " + " + c.liftStar + " editor's note(s) lifted out of the text; " + c.verses + " verse quotation(s) in the text, " +
+      c.joins + " broken paragraph(s) joined, " + c.small + " small-capital run(s), " + c.figures + " picture(s) and " + c.seeFig +
+      " picture line(s) left out");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
   /* LAPSLEY'S LINCOLN — one Gutenberg HTML file of seven volumes, cut at its year heads; see the block above
      extractLincoln. */
   if (BOOK.layout === "lincoln") {
@@ -46627,6 +47390,7 @@ async function fetchEnglish() {
       : await api(pageNames[0]);
     /* A PAGE'S STYLING DIV (Dec 2026, Hind Swaraj): see `unwrapStyledDivs`. Before any cut, which would split one. */
     if (BOOK.unwrapDivs) h = unwrapStyledDivs(h, BOOK.unwrapDivs, warn);
+    if (BOOK.unwrapDivClass) h = unwrapStyledDivs(h, BOOK.unwrapDivClass, warn, "class");
     /* ONE RUN OF SCAN PAGES, SEVERAL CHAPTERS (Nov 2026, the Book of the Dead): see `cutAtHeadings`. */
     if (BOOK.cutHeads) h = cutAtHeadings(h, n, BOOK, warn);
     /* ONE PAGE, SEVERAL PARTS (Nov 2026, the Ninety-five Theses): see `betweenAnchors`. */
@@ -47250,7 +48014,7 @@ function writeEnglish(chapters, warnings) {
     }
   }
   if (BOOK.prep === "ebbinghaus") console.log("  ebbinghaus: " + JSON.stringify(EBB));
-  if (BOOK.dropFigures) {
+  if (BOOK.dropFigures || BOOK.dropFreedImg) {
     console.log("  " + FIGS_DROPPED + " figure(s) dropped");
     if (!FIGS_DROPPED) warnings.push("dropFigures is declared and no figure was found");
   }
