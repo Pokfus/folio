@@ -35,12 +35,12 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1473", released: "2026-12-03T04:55Z" };
+window.FOLIO_VERSION = { v: "1.1474", released: "2026-12-03T04:58Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; twelve new books",
+    t: "Listen to the Library; Egypt rewritten; thirteen new books",
     items: [
       "<b>Listen</b> to any book in the Library: your device's voice reads it sentence by sentence — pause, step back and forward, or tap a sentence to start there.",
       "Each date on a card's answer now carries <b>footnotes to the sources</b> that give it, wherever the card's background cites that date.",
@@ -54,6 +54,7 @@ window.CHANGELOG = [
       "<b>Ashoka's edicts</b> join the Library: 81 inscriptions in E. Hultzsch's 1925 translation, read off scans of the printing.",
       "<b>The Journal of Christopher Columbus</b>, his day-by-day record of the first voyage of 1492–1493 in Markham's translation, joins the Library.",
       "Charles Darwin's <b>The Voyage of the Beagle</b>, in his revised edition of 1845 with his notes, joins the Library.",
+      "Charles Darwin's <b>The Descent of Man</b>, in his revised second edition of 1874, with his notes, joins the Library.",
       "The Library has a new book: <b>The Travels of Ibn Battuta</b>, in H. A. R. Gibb's 1929 selection, read off three scans of the printing.",
       "Diogenes Laertius's <b>Lives of Eminent Philosophers</b>, in R. D. Hicks's 1925 translation with the Greek beside it, joins the Library.",
       "<b>The Mahabharata</b> is in the Library: Kisari Mohan Ganguli's complete prose translation, all eighteen books and their 2,108 sections, with his notes.",
