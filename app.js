@@ -13525,6 +13525,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      first taken here was Ibn Battuta's, placed the same day): this deep teal stands 13.0 from its nearest, Ptahhotep,
      and reads 8.07:1 on the tightest light paper. */
   "Mohandas K. Gandhi": "#003348",
+  /* Dec 2026, adding Hultzsch's Inscriptions of Asoka: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1
+     on all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 102 inks
+     above (the olive first taken here was Ibn Battuta's, placed the same day): this mulberry, 13.0 from Tacitus, 4.68:1
+     on the tightest light paper. THE EURIPIDES TEST: held 19 or more from the Indian books read beside it — Vyasa 37.8,
+     Valmiki 39.1, Gandhi 44.8, Kalidasa 47.8, the Rigveda 67.1. */
+  "Ashoka": "#7E3F4B",
+  /* Dec 2026, adding Columbus's Journal: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 103 inks above (the dusky
+     rose first taken here stood beside Ashoka's mulberry, placed the same day): this deep plum stands 11.9 from its
+     nearest and reads 9.78:1 on the tightest light paper. */
+  "Christopher Columbus": "#3B083F",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -14203,6 +14214,54 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 10,
       /* No `parts`: the Oxford Translation gives this work a volume to itself and divides it no
          further, so app.js falls back to a single unlabelled group. */
+    },
+    {
+      id: "ashoka-edicts",
+      title: "Inscriptions of Asoka",
+      subtitle: "Corpus Inscriptionum Indicarum, Vol. I",
+      author: "Ashoka",
+      /* Ashoka's reign as the inscriptions' editors date it (about 268–232 BCE); the edicts were cut over his
+         reign, so `year` is its start, the single number the date sort needs. */
+      written: "c. 268–232 BCE; translated 1925",
+      year: -268,
+      tradition: "India",
+      form: "Law and politics",
+      translator: "E. Hultzsch",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the translations are Hultzsch's of 1925
+      glossUntil: 1925,
+      edition: "Inscriptions of Asoka, new edition by E. Hultzsch, Corpus Inscriptionum Indicarum, Vol. I, Clarendon Press, Oxford, 1925",
+      /* A LIMIT TO STATE, ON THE ONE MODERN LAYER: Hultzsch (1857–1927) published in 1925, so the text clears the
+         pre-1929 rule and cleared life plus seventy in 1997, not life plus a hundred (the end of 2027). READ BY
+         MACHINE FROM SCANS, as Breasted is — see the `hultzsch` layout (.claude/hultzsch.js) for the scans and
+         every measurement. Only the translations are taken. */
+      rights:
+        "Public domain in the United States, with one limit. The inscriptions are Ashoka's, some twenty-two " +
+        "centuries old; the modern layer is Eugen Hultzsch's translation, published at Oxford in 1925, so it is out " +
+        "of copyright in the United States under the rule for works published before 1929. Hultzsch lived from 1857 " +
+        "to 1927, so it also cleared the author's life plus seventy years in 1997; where the term is life plus a " +
+        "hundred it remains in copyright until the end of 2027. The text is read by machine from the Internet " +
+        "Archive's scans of the printing. Only the translations are reproduced: Hultzsch's texts of the " +
+        "inscriptions, his introduction, footnotes, plates, synoptic texts and index are not.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch",
+      /* NO `origLang`: the inscriptions are printed in Devanagari or Kharoshthi type and in transliteration, which
+         no OCR reads. A chapter is one translation, titled by the head above it; a part is a site (or a group of
+         sites, as the book groups the minor inscriptions), its note the book's pages. */
+      chapterWord: "Inscription",
+      count: 81,
+      total: 81,
+      parts: [
+        { n: 1, label: "The Girnar Rock", note: "pp. 1–26" },
+        { n: 2, label: "The Kalsi Rock", note: "pp. 27–49" },
+        { n: 3, label: "The Shahbazgarhi Rock", note: "pp. 50–70" },
+        { n: 4, label: "The Dhauli Rock", note: "pp. 84–100" },
+        { n: 5, label: "The Jaugada Rock", note: "pp. 101–117" },
+        { n: 6, label: "The Delhi-Topra Pillar", note: "pp. 119–136" },
+        { n: 7, label: "The Allahabad-Kosam Pillar", note: "pp. 155–159" },
+        { n: 8, label: "The Minor Pillar-Inscriptions", note: "pp. 160–165" },
+        { n: 9, label: "The Minor Rock-Inscriptions", note: "pp. 166–180" },
+        { n: 10, label: "The Barabar Hill Cave-Inscriptions", note: "pp. 181–182" },
+      ],
     },
     {
       id: "aristotle-politics",
@@ -19274,6 +19333,40 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 1, label: "Book I", note: "Chapters 1–10" },
         { n: 2, label: "Book II", note: "The annals, 1620–1646" },
         { n: 3, label: "Appendix" },
+      ],
+    },
+    {
+      id: "columbus-journal",
+      title: "The Journal of Christopher Columbus",
+      subtitle: "The First Voyage, 1492–1493",
+      author: "Christopher Columbus",
+      written: "1492–1493",
+      year: 1492,
+      added: "2026-12-03",
+      tradition: "Renaissance and early modern",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the last entry is of 15 March 1493
+      glossUntil: 1493,
+      translator: "Sir Clements R. Markham",
+      edition: "Markham's translation (Hakluyt Society, 1893), revised by Edward Gaylord Bourne, in The Northmen, Columbus and Cabot, 985–1503, edited by Julius E. Olson and Edward Gaylord Bourne, Charles Scribner's Sons, New York, 1906",
+      /* Las Casas's abridgement of the journal; Markham d. 1916, Bourne d. 1908, the volume New York 1906; Gutenberg
+         18571's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Columbus kept this journal in 1492 and 1493 and died in 1506; the text is the abridgement " +
+        "of it made by Bartolomé de Las Casas in the sixteenth century. Sir Clements Markham's translation was " +
+        "published in London in 1893 and revised by Edward Gaylord Bourne for a volume published in New York in " +
+        "1906; Markham died in 1916 and Bourne in 1908. The text is Project Gutenberg's transcription of the 1906 " +
+        "volume.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/18571",
+      /* NO `origLang`: Las Casas's Spanish is not carried. The prologue to the Sovereigns, then one section per month,
+         the entries under their own date heads. */
+      chapterWord: "Section",
+      count: 9,
+      total: 9,
+      parts: [
+        { n: 1, label: "1492", note: "The prologue; August–December" },
+        { n: 2, label: "1493", note: "January–March" },
       ],
     },
     {

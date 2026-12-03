@@ -4199,6 +4199,273 @@ const BOOKS = {
     },
   },
 
+  "ashoka-edicts": {
+    title: "Inscriptions of Asoka",
+    subtitle: "Corpus Inscriptionum Indicarum, Vol. I",
+    author: "Ashoka",
+    translator: "E. Hultzsch",
+    edition: "Inscriptions of Asoka, new edition by E. Hultzsch, Corpus Inscriptionum Indicarum, Vol. I, Clarendon Press, Oxford, 1925",
+    written: "c. 268–232 BCE; translated 1925",
+
+    /* ---------- THE LICENCE, WITH A LIMIT TO STATE ----------
+       Hultzsch's edition was published at Oxford in 1925, so it entered the American public domain on
+       1 January 2021 (published before 1929 + 95 years). Eugen Hultzsch lived from 1857 to 1927, so it cleared
+       life plus seventy in 1997 and stays in copyright to the end of 2027 where the term is life plus a hundred;
+       the rights line says so. The inscriptions are some twenty-two centuries old.
+
+       THERE IS NO TRANSCRIPTION ANYWHERE (Dec 2026): Wikisource has no copy of the edition, nor Gutenberg. The
+       text is read off the Internet Archive's OCRs of two scans of the 1925 printing by the `hultzsch` layout
+       (.claude/hultzsch.js): the Archive's own scan in two readings (ABBYY FineReader 9, the primary, and a
+       Tesseract 5 re-reading of the same images), and the scan of the Archaeological Survey of India's copy in
+       two readings (the IGNCA's and the Digital Library of India's). Only Hultzsch's TRANSLATIONS are taken:
+       the inscriptions themselves are printed in Devanagari or Kharoshthi type and in transliteration, which
+       every OCR reads as noise or strips of its diacritics, and his introduction, footnotes, plates, synoptic
+       texts and index are not reproduced. */
+    rights:
+      "Public domain in the United States, with one limit. The inscriptions are Ashoka's, some twenty-two " +
+      "centuries old; the modern layer is Eugen Hultzsch's translation, published at Oxford in 1925, so it is out " +
+      "of copyright in the United States under the rule for works published before 1929. Hultzsch lived from 1857 " +
+      "to 1927, so it also cleared the author's life plus seventy years in 1997; where the term is life plus a " +
+      "hundred it remains in copyright until the end of 2027. The text is read by machine from the Internet " +
+      "Archive's scans of the printing. Only the translations are reproduced: Hultzsch's texts of the " +
+      "inscriptions, his introduction, footnotes, plates, synoptic texts and index are not.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch",
+
+    /* THE FRONT MATTER — chapter 0, authored here. Every fact about Ashoka is one the book itself prints or a
+       matter of record (his years are the glossary's); every fact about the text is measured by the importer. */
+    about: [
+      "<b>The edicts of Ashoka</b> are the oldest surviving written documents of India that can be dated, and " +
+        "the first words of an Indian ruler that reach us in his own voice. Ashoka, the third emperor of the " +
+        "Maurya dynasty, ruled most of the subcontinent from about 268 to 232 BCE. He had his proclamations cut " +
+        "into rocks and polished stone pillars from the north-west frontier to Mysore, in the Prakrit spoken " +
+        "in each region, and in them he calls himself <i>Devānāṁpriya Priyadarśin</i>, 'the beloved of the " +
+        "gods, of gracious mien' — the name Ashoka appears in only one of the inscriptions printed here, the " +
+        "rock-inscription at Maski.",
+      "Their subject is what Hultzsch translates as <i>morality</i>: the king's <i>dharma</i>, a code of " +
+        "obedience to parents, liberality to Brahmanas and ascetics, truthfulness, restraint and above all " +
+        "the sparing of living beings, together with the officers he appointed to teach it and the rules he " +
+        "made to enforce it. The best known is the thirteenth rock-edict, in which the king counts the dead " +
+        "and deported of his conquest of Kalinga and declares his remorse for it, and names the Greek kings " +
+        "beyond his borders to whom his envoys of morality have gone. The minor rock-inscriptions and the " +
+        "Calcutta-Bairat inscription speak of his own adherence to the Buddhist community, and the pillar at " +
+        "Rummindei marks the place where, it says, the Buddha was born.",
+      "This is the edition by Eugen Hultzsch (1857–1927), the German Indologist who had served as Government " +
+        "Epigraphist for India, published in 1925 as the first volume of the <i>Corpus Inscriptionum " +
+        "Indicarum</i>, replacing Alexander Cunningham's volume of 1877. Hultzsch printed every version of each " +
+        "edict separately, site by site, and translated almost every one, so the same proclamation is read " +
+        "here several times — at Girnar, at Kalsi, at Shahbazgarhi — with its local differences. Where a " +
+        "version has no translation of its own (Mansehra, the Dhauli rock-edicts, which share Jaugada's, the " +
+        "pillars that repeat Delhi-Topra's six edicts, and a few minor inscriptions) Hultzsch printed none, " +
+        "and there is nothing here for it.",
+      "Hultzsch's signs are kept. The capital letters in brackets, (A), (B), (C), are his: they divide each " +
+        "edict into sections and are the same in every version, so that a passage can be compared from site " +
+        "to site. Words in round brackets are his own, supplied to make the English read; words in square " +
+        "brackets are his restorations of letters damaged on the stone, and his rows of dots, which mark what is " +
+        "lost, are each printed here as one ellipsis (…).",
+      "<b>How this text was made.</b> No one has transcribed Hultzsch's edition. The translations were read " +
+        "by a program from the Internet Archive's machine readings (OCR) of two scans of the 1925 printing, " +
+        "four readings in all, aligned word by word: where readings agree against another they win. Every " +
+        "word comes from one of the scans, but a misreading that is itself an English word in all of them " +
+        "cannot be caught, and the text has not been proofread by a person: only some sixty lines that every " +
+        "reading got wrong were set right against the page images. No machine reading keeps " +
+        "Hultzsch's diacritics, so the program restores them on the names and terms whose printed form was " +
+        "checked against the page images — <i>Brāhmaṇas</i>, <i>Śramaṇas</i>, <i>Mahāmātras</i>, " +
+        "<i>Kaliṅga</i> and about fifty more; a rarer name may still appear without its marks. The bold type " +
+        "in which Hultzsch set the king's names and the italics of his Sanskrit terms are lost, and so are his " +
+        "footnotes.",
+    ],
+
+    chapterWord: "Inscription",
+    chapters: Array.from({ length: 81 }, (_, i) => i + 1),
+    /* TRANSCRIBED from the heads above each text, in the order the book prints them, the capitals set in title
+       case. Two departures, both stated: the Dhauli and Jaugada rock-edicts II–X and XIV are printed under
+       Jaugada's head with one translation headed "(Dhauli and Jaugada)", so their titles name both; and the
+       short labels under the Girnar edict and beside the Kalsi elephant are titled by their heads, shortened. */
+    titleOf: (n) => BOOKS["ashoka-edicts"].ocr.units[n - 1],
+    // the shortest translation is the Kalsi elephant's label, "The best elephant."
+    minChars: 10,
+    /* READ OFF THE PAGE IMAGES (archive.org, the primary scan's leaves), each row against its line: the slips no
+       vote could settle because every witness misread the same damaged line, a footnote the geometry let in, or a
+       clause the stream split. Girnar XIII, the most broken text in the book, is set to the printed page row by row. */
+    fixes: [
+      ["Dévanath[priya]. ED poe mes what can be forgiven.", "Dēvānāṁ[priya].</p>\n<p>(L) … what can be forgiven.", "Girnar XIII (K)–(L), p. 25: the clause letter (L) and its lacuna read as specks"],
+      ["has been won by [Deva]nampriya here", "has been won by [Dēvā]nāṁpriya here", "Girnar XIII (Q), p. 25"],
+      ["(O) towards all beings", "(O) … towards all beings", "Girnar XIII (O), p. 25: the lacuna that opens the clause"],
+      ["impartiality, and kindness, has been won by", "impartiality, and kindness.</p>\n<p>(Q) … has been won by", "Girnar XIII (O)–(Q), p. 25: the clause letter (Q) lost"],
+      ["among all the Yōna king, and beyond", "among all … the Yōna king, and beyond", "Girnar XIII (Q), p. 25: a lacuna"],
+      ["Antekina, Iffaga …", "Antekina, Magā …", "Girnar XIII (Q), p. 25"],
+      ["(R) here in the king’s territory, [among] the Yōnas and Kambdj[jas] Hf ecc SBA … among the [A Indhras and Faxindas,—", "(R) … here in the king’s territory, [among] the Yōnas and Kambō[jas] … among the [A]ndhras and Pārindas,—", "Girnar XIII (R), p. 25"],
+      ["(S) Even where the envoys and the instruction", "(S) Even where the envoys … and the instruction", "Girnar XIII (S), p. 25"],
+      ["(W) [Devana]ihpriya.", "(W) … [Dēvānā]ṁpriya.", "Girnar XIII (W), p. 25"],
+      ["a master ought to say—! This is meritorious. This practice should be observed until the (desired) object is attained.</p>", "a master ought to say:—‘This is meritorious. This practice should be observed until the (desired) object is attained.’</p>", "Girnar IX (H): the quotation marks read as a speck and a slash"],
+      ["And it has been said also: Gifts are meritorious.</p>", "And it has been said also: ‘Gifts are meritorious.’</p>", "Girnar IX (I)"],
+      ["on such and such an occasion:—This ought to be done; this is meritorious. By this (practice) it is possible to attain heaven.</p>", "on such and such an occasion:—‘This ought to be done; this is meritorious. By this (practice) it is possible to attain heaven.’</p>", "Girnar IX (K)"],
+      ["<p>King Dēvānāṁpriya Priyadarśin speaks thus. “(R) On the roads", "<p>(Q) King Dēvānāṁpriya Priyadarśin speaks thus.</p>\n<p>(R) On the roads", "Delhi-Topra VII (Q)–(R), p. 134"],
+      ["it is indeed (more) difficult’' to accomplish", "it is indeed (more) difficult to accomplish", "a footnote mark read as two quotation marks"],
+      ["guarding (ones) speech,“(i.e.) that", "guarding (one’s) speech, (i.e.) that", "a footnote mark read as a quotation mark, and the apostrophe lost"],
+      ["moderation in possessions are meritorious.'</p>", "moderation in possessions are meritorious.’</p>", "the closing quotation mark read straight"],
+      ["ought to say:' ‘This is meritorious.", "ought to say: ‘This is meritorious.", "a footnote mark read as a quotation mark"],
+      ["his own sect,——if he is acting thus", "his own sect,—if he is acting thus", "one dash read twice"],
+      ["should not approve the neglect (of it),''</p>", "should not approve the neglect (of it).</p>", "a full stop and its footnote mark read as quotation marks"],
+      ["\n<p>BELOW THE FIGURE OF AN ELEPHANT ON THE NORTH FACE</p>", "", "Kalsi XIV: the head of the elephant's label, read as a line of the edict before it"],
+      ["to carry out (my orders). carry (my THE EIGHTH</p>", "to carry out (my orders).</p>", "Jaugada separate II (R): a line of the transliteration and a running head"],
+      ["ordered by me twenty-five (times). “</p>", "ordered by me twenty-five (times).</p>", "Delhi-Topra V (L): a footnote mark read as a quotation mark"],
+      ["Mahāmātras of morality (JDkarma-mahdmalrd)", "Mahāmātras of morality (Dharma-mahāmātra)", "Girnar V (H)"],
+      ["the Satiyaputra, the Kera aputra,", "the Satiyaputra, the Kēra . aputra,", "Shahbazgarhi II (A): the dot under the gap is the book's"],
+      ["the Ddvanantpriyas used to set out", "the Dēvānāṁpriyas used to set out", "Kalsi VIII (A)"],
+      ["the Dievanampriyas used to set out", "the Dēvānāṁpriyas used to set out", "Shahbazgarhi VIII (A)"],
+      ["the Yukias, the Rājūka,", "the Yuktas, the Rājūka,", "Shahbazgarhi III (C)"],
+      ["The councils (of Mahctntatrai) also shall order the Yukias", "The councils (of Mahāmātras) also shall order the Yuktas", "Shahbazgarhi III (E)"],
+      ["among the Yōnas, Kambdyas, and Gandhāras", "among the Yōnas, Kambōyas, and Gandhāras", "Shahbazgarhi V (J)"],
+      ["among the Yōnas and Kamboyas, among the Nabhakas and Nabhitis,! among the Bhōjas and Pitiiukas,", "among the Yōnas and Kambōyas, among the Nabhakas and Nabhitis, among the Bhōjas and Pitinikas,", "Shahbazgarhi XIII (R)"],
+      ["Andhras and Palidas—everywhere", "Andhras and Palidas,—everywhere", "Shahbazgarhi XIII (R)"],
+      ["six hundred yōjanas\\ where", "six hundred yōjanas, where", "Shahbazgarhi XIII (Q): a comma and its footnote mark read as a backslash"],
+      ["(the king) named Antikini, (the king) named Maha,", "(the king) named Antikini, (the king) named Maka,", "Shahbazgarhi XIII (Q)"],
+      ["named Antekina, (the king) named Maha, (and the king) named Alikyashudala,", "named Antekina, (the king) named Makā, (and the king) named Alikyashudala,", "Kalsi XIII (Q)"],
+      ["every five years [a Mahāmātra\\ who", "every five years [a Mahāmātra] who", "Dhauli separate I (Z)"],
+      ["the instruction of De vanampriy a", "the instruction of Dēvānāṁpriya.", "Jaugada separate I (B): the name broken by specks"],
+      ["on the Khepingala mountain", "on the Khēpiṅgala mountain", "Jaugada I (A)"],
+      ["he went out to SambodM.", "he went out to Saṁbōdhi.", "Dhauli and Jaugada VIII (C)"],
+      ["the nandlmukha, the geldta,", "the nandīmukha, the gelāṭa,", "Delhi-Topra V (A)"],
+      ["the Gahga-pufiutaka,", "the Gaṅgā-pupuṭaka,", "Delhi-Topra V (A)"],
+      ["squirrels the srimara? bulls set at liberty", "squirrels (?), the sṛimara, bulls set at liberty", "Delhi-Topra V (A)"],
+      ["in the presefves of the fishermen", "in the preserves of the fishermen", "Delhi-Topra V (I)"],
+      ["King DavanaApriya Priyadarśin speaks thus.", "King Dēvānāṁpriya Priyadarśin speaks thus.", "Delhi-Topra VI (A)"],
+      ["[Devanam]priya commands (thus).", "[Dēvānāṁ]priya commands (thus).", "Allahabad-Kosam, Kausambi edict (A)"],
+      ["he came himselfand worshipped", "he came himself and worshipped", "Rummindei (A)"],
+      ["</p>\n<p>Those gods who during that time", "</p>\n<p>(E) Those gods who during that time", "Rupnath (E): the clause letter lost"],
+      ["borderers may know</p>\n<p>(it), (and)", "borderers may know (it), (and)", "Rupnath (H): a paragraph broken at a line end"],
+      ["(B) years since I am a lay-worshipper (upasa&amp;a).", "(B) … years since I am a lay-worshipper (upāsaka).", "Sahasram (B), p. 171"],
+      ["has passed) since</p>", "has passed) since …</p>", "Sahasram (D), p. 171"],
+      ["(G) cannot be reached by", "(G) … cannot be reached by", "Sahasram (G), p. 171"],
+      ["spent on tour,—(in figures)</p>", "spent on tour,—(in figures) 256.</p>", "Sahasram (K), p. 171: the figures, set in bold, read as a footnote"],
+      ["having saluted the Saṁgha hopes", "having saluted the Saṁgha, hopes", "Calcutta-Bairat (A), p. 173"],
+      ["It is known to’you, Sirs,", "It is known to you, Sirs,", "Calcutta-Bairat (B), p. 173"],
+      ["the Dharma (and) the Saṁgha’ “':'”'':</p>", "the Dharma, (and) the Saṁgha.</p>", "Calcutta-Bairat (B), p. 173: footnote marks and a speck"],
+      ["what would indeed, appear to me (to be referred to by the words of the scripture): thus the. true Dharma will be of long duration, that", "what would indeed appear to me (to be referred to by the words of the scripture): ‘thus the true Dharma will be of long duration’, that", "Calcutta-Bairat (D), p. 173"],
+      ["(viz.) (1) the SE ea</p>\n<p>(2) the Aliya-vasas (3) the A (4) the Muni-gdthas, (5) the Moneya-suta,</p>\n<p>(6) the Upatisa-pasina,", "(viz.) (1) the Vinaya-samukasa, (2) the Aliya-vasas, (3) the Anāgata-bhayas, (4) the Muni-gāthās, (5) the Moneya-sūta, (6) the Upatisa-pasina,", "Calcutta-Bairat (E), pp. 173–174: the titles are italic and the stream broke the list at each number"],
+      ["may know my intention’</p>", "may know my intention.</p>", "Calcutta-Bairat (G), p. 174"],
+      ["since I am a Buddha-Sakya.s ig</p>", "since I am a Buddha-Śākya.</p>", "Maski (B), p. 174"],
+      ["must be told: ‘If you act thus, this matter", "must be told: ‘If you act thus,’ this matter", "Maski (G), p. 174"],
+      ["the prince (aryaputra) and of the. Mahāmātras,", "the prince (āryaputra) and of the Mahāmātras,", "Brahmagiri (A)"],
+      ["since I (am) a lay-worshipper</p>", "since I (am) a lay-worshipper (upāsaka).</p>", "Brahmagiri (C): the italic word read as a footnote row"],
+      ["<p>(E) And this proclamation was issued by (me) on tour.</p>\n<p>2S6 (nights", "<p>(K) And this proclamation was issued by (me) on tour.</p>\n<p>(L) 256 (nights", "Brahmagiri (K)–(L), p. 178"],
+      ["was given to the eT The bracketed letters are more or less injured. Evidently an attempt has</p>", "was given to the Ājīvikas.</p>", "Second Barabar cave, p. 181: footnote 1 ran into the last line"],
+      ["<p>been made to efface them.: this cave in the very pleasant Kha[latika mountain] was given Vy-m’?‘forXshdter during) the rainy season.</p>", "<p>When king Priyadarśin had been anointed nineteen years, this cave in the very pleasant Kha[latika mountain] was given by me for (shelter during) the rainy season.</p>", "Third Barabar cave: the end of the page before's footnote stood in for the opening line"],
+    ],
+    reFixes: [
+      [/(?<![A-Za-z])romanos(?![A-Za-z])/g, "Śramaṇas", "`Śramaṇas` taken by the single-confusion repair to a dictionary word, in five places"],
+    ],
+
+    layout: "hultzsch",
+    parts: [
+      { n: 1, label: "The Girnar Rock", from: 1, to: 15 },
+      { n: 2, label: "The Kalsi Rock", from: 16, to: 30 },
+      { n: 3, label: "The Shahbazgarhi Rock", from: 31, to: 44 },
+      { n: 4, label: "The Dhauli Rock", from: 45, to: 47 },
+      { n: 5, label: "The Jaugada Rock", from: 48, to: 60 },
+      { n: 6, label: "The Delhi-Topra Pillar", from: 61, to: 67 },
+      { n: 7, label: "The Allahabad-Kosam Pillar", from: 68, to: 69 },
+      { n: 8, label: "Minor Pillar-Inscriptions", from: 70, to: 73 },
+      { n: 9, label: "Minor Rock-Inscriptions", from: 74, to: 78 },
+      { n: 10, label: "The Barabar Hill Cave-Inscriptions", from: 79, to: 81 },
+    ],
+    ocr: {
+      // the FIRST is the primary: its paragraphs and its count of translations are the ones kept
+      witnesses: [
+        { url: "https://archive.org/download/InscriptionsOfAsoka.NewEditionByE.Hultzsch/HultzschCorpusAsokaSearchable_djvu.xml", from: 134, to: 366 },
+        { url: "https://archive.org/download/hultzsch-corpus-asoka-searchable/HultzschCorpusAsokaSearchable_djvu.xml", from: 134, to: 366 },
+        { url: "https://archive.org/download/in.gov.ignca.23132/23132_djvu.xml", from: 141, to: 412 },
+        { url: "https://archive.org/download/in.ernet.dli.2015.107103/2015.107103.Inscriptions-Of-Asoka-Vol-i_djvu.xml", from: 141, to: 412 },
+      ],
+      // a footnote row is under 0.92 of the body's row height; the heads that end a translation
+      noteRatio: 0.92,
+      structural: "EDICT|INSCRIPTION|PILLAR|ROCK|HILL|PART\\b|HALF",
+      curly: true,
+      units: [
+        ...["First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth", "Ninth", "Tenth", "Eleventh",
+          "Twelfth", "Thirteenth", "Fourteenth"].map((o) => o + " Rock-Edict: Girnar"),
+        "Below the Thirteenth Girnar Rock-Edict",
+        ...["First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth", "Ninth", "Tenth", "Eleventh",
+          "Twelfth", "Thirteenth", "Fourteenth"].map((o) => o + " Rock-Edict: Kalsi"),
+        "Below the Elephant on the Kalsi Rock",
+        ...["First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth", "Ninth", "Tenth", "Eleventh",
+          "Twelfth", "Thirteenth", "Fourteenth"].map((o) => o + " Rock-Edict: Shahbazgarhi"),
+        "At the End of the Sixth Dhauli Rock-Edict",
+        "First Separate Rock-Edict: Dhauli", "Second Separate Rock-Edict: Dhauli",
+        "First Rock-Edict: Jaugada",
+        ...["Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth", "Ninth", "Tenth", "Fourteenth"]
+          .map((o) => o + " Rock-Edict: Dhauli and Jaugada"),
+        "First Separate Rock-Edict: Jaugada", "Second Separate Rock-Edict: Jaugada",
+        ...["First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh"].map((o) => o + " Pillar-Edict: Delhi-Topra"),
+        "Queen's Pillar-Edict: Allahabad-Kosam", "Kausambi Pillar-Edict: Allahabad-Kosam",
+        "The Sanchi Pillar", "The Sarnath Pillar", "The Rummindei Pillar", "The Nigali Sagar Pillar",
+        "The Rupnath Rock-Inscription", "The Sahasram Rock-Inscription", "The Calcutta-Bairat Rock-Inscription",
+        "The Maski Rock-Inscription", "The Brahmagiri Rock-Inscription",
+        "First Cave-Inscription: Barabar Hill", "Second Cave-Inscription: Barabar Hill", "Third Cave-Inscription: Barabar Hill",
+      ],
+      /* THE NAMES, each READ OFF THE PAGE IMAGES (leaves 136–366 of the primary scan, Dec 2026): the pattern is
+         the letters the OCRs read, in every variant met (a Ś is read S, £, &, 6, 8 or fi; a ṁ ih, th or rn;
+         an ā d), the form is the printing's. A row restores marks, never a letter no reading has. Names printed
+         without marks (Antiyoka, Antiyaka, Antiyoga, Antekina, Antikini, Alikasudara, Alikyashudala, Satiyaputa,
+         Tishya, Ibhyas, Isila, Khalatika, Andhras, Nabhakas, Nabhitis, Pitinikas) need no row. NOT ROWED, because
+         the printing could not be read clearly or varies: Kētalaputa / Kēlalaputa's t, Maka, Tīvala, Lummini,
+         Kambōyas, and the Yōṇas of Girnar V (the other versions print Yōnas). */
+      names: [
+        ["[DBJ]j?[eéèë][vV][aāäe][nu][aāäHe][mṁ]?(?:m|ih|ixp|rix|ah|ik|aih|ft|A|H|rh|th|zh)?p[rl'][iIl1]?ya", "Dēvānāṁpriya"],
+        ["[DBJ]j?[eéèë][vV][aāä][nu][aāä][mṁ](?:ih)?", "Dēvānāṁ"],
+        ["[PFBE]r?[iy]?iyad[ae]r\\S{0,4}", "Priyadarśin"],
+        ["[BE]r[aā]hma[nṇ]a(s?)", "Brāhmaṇa$1"],
+        ["(?:[SŚ£&68]|fi)rama[nṇ]a(s?)", "Śramaṇa$1"],
+        ["Ma[hk][a-zA-Z&]{3,7}?[tilf]?ra(s?)", "Mahāmātra$1"],
+        ["La[jy][uūi]+[k&]a(s?)", "Lajūka$1"],
+        ["Ra[jy][uūi]+[k&]a(s?)", "Rājūka$1"],
+        ["Pr[aād]d?[eē]\\S{1,3}ika(s?)", "Prādēśika$1"],
+        ["Ch[oō][dḍ]a(s?)", "Chōḍa$1"],
+        ["[PF][aā][nṇ][dḍ]ya(s?)", "Pāṇḍya$1"],
+        ["T[aā]mrapa\\S{2,4}", "Tāmraparṇī"],
+        ["[YT][oōd]na(s?)", "Yōna$1"],
+        ["[KE]al[iI]ng(a|as|yas)", "Kaliṅg$1"],
+        ["(?:Samgha|Sathgha|Sarngha|Samgka|Samg/ia|Satkgha|Saniglia|Smhgha|Samglut)", "Saṁgha"],
+        ["[AĀ]j[iīl]vika(s?)", "Ājīvika$1"],
+        ["Sa(?:m|ih|th)b[oō]dh[iIlL]", "Saṁbōdhi"],
+        ["Turamaya", "Turamāya"],
+        ["Gand[hM][aā]ra(s?)", "Gandhāra$1"],
+        ["Gandhala(s?)", "Gandhāla$1"],
+        ["y[oōd]jana(s?)", "yōjana$1"],
+        ["Bh[oō]ja(s?)", "Bhōja$1"],
+        ["Jambudv[iīl]pa", "Jambudvīpa"],
+        ["[KE]a[mn][bh][oōd]ja(s?)", "Kambōja$1"],
+        ["Kamb[oō]cha(s?)", "Kambōcha$1"],
+        ["Ristika(s?)", "Risṭika$1"],
+        ["[PE]etenika(s?)", "Pētēṇika$1"],
+        ["Pitenika(s?)", "Pitēnika$1"],
+        ["[NK]abhapa\\S{1,3}tis", "Nābhapaṁktis"],
+        ["Palada(s?)", "Pālada$1"],
+        ["Parinda(s?)", "Pārinda$1"],
+        ["Rathika(s?)", "Raṭhika$1"],
+        ["Lathika(s?)", "Laṭhika$1"],
+        ["T[oō]sa[lJ][iIl]", "Tōsalī"],
+        ["Ujjayin[iIl]", "Ujjayinī"],
+        ["[TF]a[kt]sha\\S{1,2}[iIl][lJ]a", "Takshaśilā"],
+        ["Samapa", "Samāpā"],
+        ["Chaturmas[iIlT](s?)", "Chāturmāsī$1"],
+        ["Kaluvaki", "Kāluvākī"],
+        ["Kosambi", "Kōsambī"],
+        ["Kau\\S{1,2}ambi", "Kauśāmbī"],
+        ["Suvarnagiri", "Suvarṇagiri"],
+        ["Chapada", "Chapaḍa"],
+        ["As[oōd]ka", "Aśōka"],
+        ["P[aā][tṭ]a[lp]iputra", "Pāṭaliputra"],
+        ["Konakamana", "Kōnākamana"],
+        ["[SŚ£]akya", "Śākya"],
+        ["Laghulovada", "Lāghulovāda"],
+        ["Magadha", "Māgadha"],
+      ],
+    },
+  },
+
   "aristotle-politics": {
     title: "Politics",
     subtitle: "A Treatise on Government",
@@ -26084,6 +26351,93 @@ const BOOKS = {
         "the transcriber's placeholder for a Greek word; page 470 of the 1898 printing sets it in Greek letters"],
     ],
   },
+  "columbus-journal": {
+    title: "The Journal of Christopher Columbus",
+    subtitle: "The First Voyage, 1492–1493",
+    author: "Christopher Columbus",
+    translator: "Sir Clements R. Markham",
+    edition: "Markham's translation (Hakluyt Society, 1893), revised by Edward Gaylord Bourne, in The Northmen, Columbus and Cabot, 985–1503, edited by Julius E. Olson and Edward Gaylord Bourne, Charles Scribner's Sons, New York, 1906",
+    written: "1492–1493",
+    year: 1492,
+    /* ---------- THE LICENCE, AND WHAT THE TEXT IS ----------
+       Columbus kept the journal on the voyage, August 1492 to March 1493, and died in 1506. His own copy is lost;
+       the text is the abridgement Bartolomé de Las Casas made of it (d. 1566), which Navarrete published in 1825 —
+       the volume's own introduction says so, and that Las Casas gives the prologue "word for word" and many
+       passages in Columbus's first person. Markham's translation was published by the Hakluyt Society in London
+       in 1893; Bourne revised it slightly for this volume, published in New York in 1906. Markham lived
+       1830–1916 and Bourne 1860–1908, so the translation is public domain in the United States on the pre-1929
+       rule and cleared life plus a hundred in 2017. The text is Project Gutenberg 18571 (Robert J. Hall), read
+       on PGLAF's own mirror because gutenberg.org answered 503. Bourne's introduction, the map and the volume's
+       other documents are not carried; the notes are the volume's, Markham's marked "(Markham.)". */
+    rights:
+      "Public domain. Columbus kept this journal in 1492 and 1493 and died in 1506; the text is the abridgement " +
+      "of it made by Bartolomé de Las Casas in the sixteenth century. Sir Clements Markham's translation was " +
+      "published in London in 1893 and revised by Edward Gaylord Bourne for a volume published in New York in " +
+      "1906; Markham died in 1916 and Bourne in 1908. The text is Project Gutenberg's transcription of the 1906 " +
+      "volume.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/18571",
+    url: "https://gutenberg.pglaf.org/1/8/5/7/18571/18571-h/18571-h.htm",
+    charset: "iso-8859-1",
+    layout: "columbus",
+    // the date head that opens each month's tab (tab 1 is the prologue before the first); found once, in order
+    cuts: ["Friday, 3d of August", "Thursday, 6th of September", "Monday, 1st of October", "Thursday, November the 1st",
+      "Saturday, 1st of December", "Tuesday, 1st of January, 1493", "Friday, 1st of February", "Friday, 1st of March"],
+    // each tab's month (tab 1 has no head); a head outside it is warned about
+    months: [null, "August", "September", "October", "November", "December", "January", "February", "March"],
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every fact in it about
+       the voyage was read off this text (the departure from the bar of Saltes on the 3rd of August, the two
+       reckonings, Rodrigo de Triana, Guanahani and San Salvador, Cuba taken for Cipango, the ship lost on a
+       sand-bank on Christmas night with a boy at the tiller, the 39 men left with the fortress, the storm and the
+       pilgrimages by lot, Bartolomé Diaz at Rastelo, the king at Valparaiso, Saltes on the 15th of March); the
+       history of the text is Bourne's introduction in the same volume. */
+    about: [
+      "<b>The Journal of Christopher Columbus</b> is the day-by-day record of his first voyage across the Atlantic, " +
+        "from the bar of Saltes, by Palos in southern Spain, on the 3rd of August 1492, to the Caribbean islands, " +
+        "and back to the same port on the 15th of March 1493. Columbus kept it for Ferdinand and Isabella, the " +
+        "Catholic Sovereigns of Castile and Aragon, who had sent him west to reach the lands of India and the " +
+        "Great Khan, and it opens with his prologue addressed to them.",
+      "The entries follow the voyage: the stop in the Canaries to repair the <i>Pinta</i>'s rudder; five weeks " +
+        "on the open ocean, during which Columbus told the crews a shorter distance than the one he believed " +
+        "they had sailed, so that <i>two reckonings were kept</i>; the night of the 11th of October, when a sailor " +
+        "named Rodrigo de Triana first saw land; and the landing on an island of the Bahamas that its people " +
+        "called Guanahani and Columbus named San Salvador. He sails on to Cuba, which he takes at first for " +
+        "Cipango, the Japan of Marco Polo, and to the island he names Española, Hispaniola. On Christmas night " +
+        "his ship runs onto a sand-bank while a boy holds the tiller and is lost, and he leaves 39 men there with " +
+        "a fortress. On the way home a storm drives the two remaining caravels apart and he puts in at the " +
+        "Azores and then at Lisbon, where he is summoned to the king of Portugal before reaching Spain.",
+      "Columbus's own manuscript is lost. The text here is the " +
+        "abridgement made in the sixteenth century by Bartolomé de Las Casas, the friar and historian of the " +
+        "Indies, which was kept in the archives of the Duke del Infantado and printed by Martín Fernández de " +
+        "Navarrete in 1825. " +
+        "Las Casas copied the prologue word for word, as his heading says, and many other passages in " +
+        "Columbus's own first person, in quotation marks; elsewhere he summarises, and calls Columbus " +
+        "<i>the Admiral</i>.",
+      "Columbus was born in Genoa in 1451 and died in Spain in 1506. He made three more voyages to the " +
+        "Caribbean and the coasts of Central and South America, and never accepted that the lands he had " +
+        "reached were not Asia. The Journal shows him naming and claiming each island for the Sovereigns, " +
+        "searching everywhere for gold, and writing on the day of the landing that the people <i>should be good " +
+        "servants</i> and would easily be made Christians. Its language about the peoples of the islands is " +
+        "his and his time's.",
+      "The translation is Sir Clements Markham's, made for the Hakluyt Society in 1893, as revised slightly by " +
+        "Edward Gaylord Bourne for <i>The Northmen, Columbus and Cabot</i> (1906), a volume of the series " +
+        "<i>Original Narratives of Early American History</i>. The notes are that volume's: Bourne's, with " +
+        "Markham's and Navarrete's marked as theirs. Section 1 is the prologue, and each section after it a " +
+        "month, under the dates of the entries; the Journal has no entry between the 9th of August, which runs " +
+        "on to the 6th of September, and that day. A league was four Italian miles. Not included: Bourne's " +
+        "introduction, the map, and the volume's other documents.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 9 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "1492", from: 1, to: 6 },
+      { n: 2, label: "1493", from: 7, to: 9 },
+    ],
+    /* The Journal has no chapters; a tab is the prologue or a month, named by the entries' own dates. */
+    titleOf: (n) => ["The Prologue", "August 1492", "September 1492", "October 1492", "November 1492",
+      "December 1492", "January 1493", "February 1493", "March 1493"][n - 1],
+    minChars: 2000,
+  },
   "breasted-ancient-records": {
     title: "Ancient Records of Egypt",
     subtitle: "Historical Documents from the Earliest Times to the Persian Conquest",
@@ -41239,6 +41593,127 @@ function extractBradford(h, BOOK, warn) {
 }
 
 /* ============================================================
+   COLUMBUS'S JOURNAL, OUT OF ONE GUTENBERG HTML ANTHOLOGY        (layout: "columbus")
+   ============================================================
+   Dec 2026, adding the Journal of the First Voyage. The text is Markham's translation (Hakluyt Society, 1893)
+   as revised by Edward Gaylord Bourne for "The Northmen, Columbus and Cabot, 985-1503" (Original Narratives of
+   Early American History, Scribner's, 1906), Project Gutenberg 18571, one ISO-8859-1 HTML file (`url`, cached as
+   `en-page.html`). Neither `bradford` nor `pgchapters` reads it. What it settled, each a quiet failure if missed:
+   · THE FILE HOLDS A WHOLE VOLUME: the Vinland sagas, then the Journal, then Columbus's other letters, Chanca,
+     the third and fourth voyages and Cabot. The book is the `<h2>` anchored `JOURNAL_OF_THE_FIRST_VOYAGE` (the
+     Journal's own head, not the section label or Bourne's introduction above it) up to the Journal's notes
+     division, the first `<div class="footnotes">` after it; both must stand once, or it throws.
+   · THE TABS ARE MONTHS, cut at the date heads (`<p class="titlepage"><i>…</i></p>`) listed in `cuts`, found
+     once and in order; tab 1 is the prologue to the Sovereigns before the first head. Every head's month must
+     be its tab's (`months`); the entry of 9 August runs on to Gomera on 6 September, as the edition sets it. A
+     head becomes a `bk-head` line, its italic dropped; the bracketed "[Friday, 12th of October]" is the
+     edition's own bracket and stays.
+   · THE NOTES ARE ALL AT THE END, in one division, as `<p class="footnote">` paragraphs keyed by the printed
+     page ("89-1") and a serial; a paragraph with no anchor continues the note above (several are). Each tab's
+     notes are the ones its markers cite, renumbered from 1. A marker with no note, or a note nothing cites, is
+     reported.
+   · THE TRANSCRIBER'S THREE CORRECTIONS are `<ins class="correction" title="…">`: the title is the corrected
+     reading ("certain islands" for the printing's "certainis lands") and is taken; counted.
+   · A FRACTION IS SET AS TWO SPANS (`<span class="num">1</span>/<span class="den">2</span>`), with a hidden
+     no-break space before it after a whole number: written "2 1/2" with a no-break space, as the Journals of
+     Lewis and Clark are. Page marks go with nothing in their place (none falls inside a word: measured).
+   Named entities are written as characters; an unknown one is reported. */
+function extractColumbus(h, BOOK, warn) {
+  const c = { heads: 0, notes: 0, marks: 0, pages: 0, corrections: 0, fractions: 0 };
+  const LAT = { Aacute: "Á", Eacute: "É", aacute: "á", atilde: "ã", ccedil: "ç", deg: "°",
+    iacute: "í", ntilde: "ñ", oacute: "ó", otilde: "õ", ouml: "ö", pound: "£", uacute: "ú" };
+  /* the Journal alone, cut before the entities are written (the rest of the volume uses others) */
+  const once = (needle, what) => {
+    const a = h.indexOf(needle);
+    if (a < 0 || h.indexOf(needle, a + 1) >= 0) throw new Error("columbus: " + what + " is not in the file exactly once");
+    return a;
+  };
+  h = h.slice(h.lastIndexOf("<h2", once('id="JOURNAL_OF_THE_FIRST_VOYAGE"', "the Journal's head")),
+    once('id="LETTER_FROM_COLUMBUS_TO_LUIS_DE_SANTANGEL"', "the next section's anchor"));
+  h = h.replace(/&#(\d+);/g, (w, d) => String.fromCharCode(+d)).replace(/&([a-zA-Z]+);/g, (m, e) => {
+    if (e === "amp" || e === "lt" || e === "gt" || e === "quot") return m;
+    if (e === "nbsp") return " ";
+    if (PG_ENTITIES[e] !== undefined) return PG_ENTITIES[e];
+    if (LAT[e] !== undefined) return LAT[e];
+    warn("an entity the edition uses and this reader does not know: " + m);
+    return m;
+  });
+  const head = 0;
+  const fnAt = h.indexOf('<div class="footnotes">');
+  if (fnAt < 0) throw new Error("columbus: the Journal's notes division is missing");
+  /* the notes: a paragraph with an anchor opens a note, one without continues it */
+  const notes = {};
+  let cur = null;
+  const fnBlock = h.slice(fnAt, h.indexOf("</div>", fnAt));
+  for (const m of fnBlock.matchAll(/<p class="footnote">([\s\S]*?)<\/p>/g)) {
+    const k = /id="Footnote_[\d-]+_(\d+)"/.exec(m[1]);
+    const t = m[1].replace(/<a name="Footnote_[^"]*" id="Footnote_[^"]*"><\/a>\s*<a href="#FNanchor_[^"]*">\s*<span class="label">[^<]*<\/span>\s*<\/a>/, "");
+    const flat = pgFlat(t.replace(/<ins class="correction" title="([^"]*)">[\s\S]*?<\/ins>/g, (w, x) => { c.corrections++; return x; })
+      .replace(/<\/?a\b[^>]*>/g, ""));
+    if (k) { c.notes++; cur = k[1]; notes[cur] = flat; }
+    else if (cur) notes[cur] += "<br><br>" + flat;
+    else warn("a note paragraph stands before the first note: " + flat.slice(0, 60));
+  }
+  let body = h.slice(h.indexOf("</h2>", head) + 5, fnAt);
+  /* the cuts, each a date head found once and in order */
+  const heads = [...body.matchAll(/<p class="titlepage">([\s\S]*?)<\/p>/g)].map((m) => ({
+    at: m.index, end: m.index + m[0].length, t: pgFlat(m[1].replace(/<\/?a\b[^>]*>/g, "")).replace(/<\/?i>/g, "") }));
+  c.heads = heads.length;
+  const cuts = [0];
+  let from = 0;
+  BOOK.cuts.forEach((t) => {
+    const i = heads.findIndex((x, j) => j >= from && x.t === t);
+    if (i < 0) throw new Error("columbus: the head \"" + t + "\" is not found in order");
+    if (heads.filter((x) => x.t === t).length !== 1) throw new Error("columbus: the head \"" + t + "\" stands more than once");
+    cuts.push(heads[i].at);
+    from = i;
+  });
+  const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+    "November", "December"];
+  const out = cuts.map((at, i) => {
+    const n = i + 1;
+    let s = body.slice(at, i + 1 < cuts.length ? cuts[i + 1] : body.length);
+    s = s.replace(/<p class="titlepage">([\s\S]*?)<\/p>/g, (w, x) => {
+      const t = pgFlat(x.replace(/<\/?a\b[^>]*>/g, "")).replace(/<\/?i>/g, "");
+      const mo = MONTHS.find((m) => t.includes(m));
+      if (BOOK.months[i] !== mo) warn("tab " + n + ": the head \"" + t + "\" is not in " + BOOK.months[i]);
+      return "<p>@@CHEAD" + t + "</p>";
+    });
+    s = s.replace(/<a name="FNanchor_[^"]*" id="FNanchor_[^"]*"><\/a><a href="#Footnote_[\d-]+_(\d+)" class="fnanchor">[^<]*<\/a>/g,
+      (w, k) => { c.marks++; return '<sup class="fn" data-fn="' + k + '"></sup>'; });
+    if (/fnanchor/.test(s)) warn("tab " + n + ": a note marker was not recognised");
+    c.pages += (s.match(/<span\s+class='pagenum'>/g) || []).length;
+    s = s.replace(/<span\s+class='pagenum'>[\s\S]*?<\/span>/g, "");
+    s = s.replace(/<ins class="correction" title="([^"]*)">[\s\S]*?<\/ins>/g, (w, x) => { c.corrections++; return x; });
+    s = s.replace(/(?:<span class="hidespace"> <\/span>)?<span class="num">(\d+)<\/span>\/<span class="den">(\d+)<\/span>/g,
+      (w, a, b) => { c.fractions++; return (/^<span class="hidespace">/.test(w) ? " " : "") + a + "/" + b; });
+    if (/class="(?:num|den|hidespace)"/.test(s)) warn("tab " + n + ": a fraction this reader does not know");
+    s = s.replace(/<hr\b[^>]*>/g, "").replace(/<\/?a\b[^>]*>/g, "");
+    if (/<(?:div|table|img|h\d)\b/.test(s)) warn("tab " + n + ": a block this reader does not know: " + (s.match(/<(?:div|table|img|h\d)\b[^>]*>/) || [""])[0]);
+    s = stripTags(s);
+    s = s.replace(/[ \t\n\r]+/g, " ").replace(/\s*<br>\s*/g, "<br>");
+    s = s.replace(/<p>\s*/g, "<p>").replace(/\s*<\/p>/g, "</p>").replace(/<p><\/p>/g, "");
+    s = s.replace(/\s*(<\/?p\b[^>]*>)\s*/g, "$1").replace(/(<\/p>)(?=<)/g, "$1\n").trim();
+    s = s.replace(/<p>@@CHEAD/g, '<p class="bk-head">');
+    if (/@@/.test(s)) warn("tab " + n + ": a placeholder was left in the text");
+    const loose = s.replace(/<p\b[^>]*>[\s\S]*?<\/p>/g, "").trim();
+    if (loose) warn("tab " + n + ": text outside every paragraph: " + loose.slice(0, 80));
+    const seen = [], map = {};
+    s = s.replace(/<sup class="fn" data-fn="(\d+)"><\/sup>/g, (w, k) => {
+      if (!map[k]) {
+        if (notes[k] === undefined) { warn("tab " + n + " cites a note " + k + " that is not printed"); return ""; }
+        seen.push(notes[k]); map[k] = seen.length; notes[k + "@"] = 1;
+      }
+      return '<sup class="fn" data-fn="' + map[k] + '"></sup>';
+    });
+    return { n, html: s, notes: seen };
+  });
+  const orphan = Object.keys(notes).filter((k) => !/@$/.test(k) && !notes[k + "@"]);
+  if (orphan.length) warn("note(s) " + orphan.join(", ") + " printed but never cited");
+  return { chapters: out, counts: c };
+}
+
+/* ============================================================
    LAPSLEY'S LINCOLN, ONE GUTENBERG HTML FILE OF SEVEN VOLUMES      (layout: "lincoln")
    ============================================================
    Dec 2026, adding Lincoln's Speeches and Writings. Wikisource has no complete transcription of any edition
@@ -44549,6 +45024,19 @@ async function fetchEnglish() {
 
   /* SEVERAL OCRs OF ONE PRINTING, voted word by word — see .claude/ocr-vote.js and docs/library-importer.md,
      "The ocrvote layout". The witnesses are cached as served (w0.djvu.xml …, a PDF's as w0.pdf + w0.bbox.html). */
+  /* HULTZSCH'S TRANSLATIONS OF ASHOKA, read off four OCRs of the 1925 printing — see .claude/hultzsch.js and
+     docs/library-importer.md, "The hultzsch layout". The witnesses are cached as served (w0.djvu.xml …). */
+  if (BOOK.layout === "hultzsch") {
+    const got = await require("./hultzsch.js").hultzschBook(BOOK, { id, cache: CACHE, force: FORCE, fetchText, log: (m) => console.log(m), listUnknown: process.argv.includes("--list-unknown") });
+    correctGot(got).forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
+
   if (BOOK.layout === "ocrvote") {
     const got = await require("./ocr-vote.js").ocrVoteBook(BOOK, { id, cache: CACHE, force: FORCE, fetchText, fetchBuffer, log: (m) => console.log(m) });
     correctGot(got).forEach((ch) => {
@@ -45013,6 +45501,30 @@ async function fetchEnglish() {
   }
   /* PETRIE'S EGYPTIAN TALES — one plain-text file, cached whole; see the block above extractEgtales. */
   /* ONE PIECE OF A GUTENBERG HTML FILE — see the block above extractPgSlice. One part, one fetch, cached. */
+  /* COLUMBUS'S JOURNAL — one Gutenberg HTML anthology, cached whole; see the block above extractColumbus. */
+  if (BOOK.layout === "columbus") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-page.html");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else {
+      raw = new TextDecoder(BOOK.charset || "utf-8").decode(await fetchBuffer(BOOK.url));
+      fs.mkdirSync(CACHE, { recursive: true });
+      fs.writeFileSync(cf, raw);
+    }
+    const g = correctGot(extractColumbus(raw.replace(/\r\n?/g, "\n"), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " tabs, " + c.heads + " date heads, " + c.notes + " notes (" + c.marks +
+      " markers), " + c.corrections + " transcriber's correction(s) taken, " + c.fractions + " fraction(s), " + c.pages +
+      " printed page mark(s) removed");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
   if (BOOK.layout === "bradford") {
     const warn = (m) => warnings.push(m);
     const cf = path.join(CACHE, "en-page.html");
