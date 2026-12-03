@@ -29402,6 +29402,116 @@ const BOOKS = {
       { n: 7, label: "The Indika of Arrian", from: MEG_ARRIAN, to: MEG_PAGES.length },
     ],
   },
+
+  "ricardo-principles": {
+    title: "On the Principles of Political Economy, and Taxation",
+    author: "David Ricardo",
+    /* NO `translator`: written in English. */
+    edition: "John Murray, London, 1817 (the first edition)",
+    written: "1817",
+    year: 1817,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Ricardo published the book in London in April 1817 and died in 1823, so there is no copyright in it anywhere.
+       THE SOURCE IS PROJECT GUTENBERG EBOOK 33310: Distributed Proofreaders' transcription of the FIRST EDITION
+       (title page: "LONDON: JOHN MURRAY, ALBEMARLE-STREET 1817", printed by J. McCreery), from the Posner Memorial
+       Collection's scans at Carnegie Mellon, with the printed errata already carried into the text by the
+       transcriber. It is the only edition Gutenberg has; the better-known third edition (1821, with the chapter
+       "On Machinery") has no open, proofread transcription that names its printing. Wikisource's copy is the same
+       1817 edition; its API was rate-limiting the session (3 Dec 2026), so it was not compared. Fetched from
+       Gutenberg's pglaf mirror, which serves the same file at the same path. The title page, contents, errata,
+       index and Murray's advertisements are not imported. */
+    rights:
+      "Public domain worldwide. David Ricardo published On the Principles of Political Economy, and Taxation " +
+      "in London in 1817 and died in 1823, so the book has never been in copyright anywhere since. The text is " +
+      "Project Gutenberg's transcription of John Murray's first edition of 1817.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/33310",
+    urls: ["https://gutenberg.pglaf.org/3/3/3/1/33310/33310-h/33310-h.htm"],
+    layout: "pgchapters",
+    /* the file's heads, tables and end-notes are reshaped into James's form first — see `ricardoPrep` */
+    prep: "ricardo",
+    chapterHead: /<h3 class="won">([IVXL]+)<\/h3>/,
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the dates are the record's. */
+    about: [
+      "<b>On the Principles of Political Economy, and Taxation</b> asks how what a country produces is shared " +
+        "out. The produce of the earth, its Preface begins, is divided among three classes — the landlord, the " +
+        "owner of capital and the labourers — as rent, profit and wages, and <i>To determine the laws which " +
+        "regulate this distribution, is the principal problem in Political Economy</i>. David Ricardo answers it " +
+        "with a few strict assumptions followed a long way, and the method, as much as any conclusion, made the " +
+        "book the foundation of what came to be called classical economics.",
+      "The first chapters set out the theory. A commodity's value in exchange depends on the quantity of labour " +
+        "needed to produce it. <i>Rent is that portion of the produce of the earth, which is paid to the landlord " +
+        "for the use of the original and indestructible powers of the soil</i>: as a growing population drives " +
+        "farming onto poorer land, corn costs more labour to raise, rents rise and profits fall. Wages tend to " +
+        "their natural price, the one <i>necessary to enable the labourers, one with another, to subsist and to " +
+        "perpetuate their race, without either increase or diminution</i>. The chapter on foreign trade holds the " +
+        "book's best-known argument, comparative advantage: if England needs the labour of 100 men to make its " +
+        "cloth and 120 to make its wine, while Portugal needs 90 and 80, both gain when England makes the cloth " +
+        "and Portugal the wine, though Portugal could make both more cheaply. <i>Under a system of perfectly free " +
+        "commerce, each country naturally devotes its capital and labour to such employments as are most " +
+        "beneficial to each.</i> The longer second half applies the theory to taxes — on raw produce, rent, " +
+        "tithes, land, gold, houses, profits and wages — and to the poor rates, bounties, colonial trade, money " +
+        "and banks, and ends with a long reply to Malthus on rent.",
+      "Ricardo was born in London in 1772, one of the many children of a Sephardic Jewish stockbroker from " +
+        "Amsterdam, and went to work beside his father at fourteen. He married a Quaker, broke with his family, " +
+        "and made a fortune of his own on the Stock Exchange. Reading Adam Smith's <i>Wealth of Nations</i> in " +
+        "1799 turned him to political economy; he wrote first on the currency, then, in 1815, an essay on the " +
+        "price of corn and the profits of stock, and his friend James Mill pressed him to work it into a book. " +
+        "John Murray published it in 1817. Ricardo revised it twice, in 1819 and 1821, the third edition adding " +
+        "a chapter on machinery. He sat in Parliament from 1819 and died at Gatcombe Park, his house in " +
+        "Gloucestershire, in 1823.",
+      "Much of the book argues with others. It corrects Smith wherever Ricardo thinks him wrong, and it is " +
+        "outspoken about where the landlords' gain comes from: <i>The interest of the landlord is always opposed " +
+        "to that of the consumer and manufacturer.</i> The free traders who fought the Corn Laws, which kept out " +
+        "cheap foreign grain until their repeal in 1846, drew on that case, and the labour theory of value set " +
+        "out here was taken up, and turned against the economists who held it, by Marx.",
+      "The text here is the first edition, as Murray printed it in 1817, with the corrections its list of errata " +
+        "asks for. It is given in its own order: the Preface, then the twenty-nine chapters, each title opening " +
+        "with its chapter's numeral. Ricardo's numbering repeats two chapters, marked with a star as in the " +
+        "printing (V and V*, VIII and VIII*), so a later edition's chapter numbers will not match these. The " +
+        "worked tables of prices and quantities are the edition's, and the footnotes are kept under each " +
+        "chapter. Not included: the title page, the contents, the errata, the index and the publisher's " +
+        "advertisements.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 32 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Preface",
+      "I. On Value",
+      "II. On Rent",
+      "III. On the Rent of Mines",
+      "IV. On Natural and Market Price",
+      "V. On Wages",
+      "V*. On Profits",
+      "VI. On Foreign Trade",
+      "VII. On Taxes",
+      "VIII. Taxes on Raw Produce",
+      "VIII*. Taxes on Rent",
+      "IX. Tithes",
+      "X. Land-Tax",
+      "XI. Taxes on Gold",
+      "XII. Taxes on Houses",
+      "XIII. Taxes on Profits",
+      "XIV. Taxes on Wages",
+      "XV. Taxes on Other Commodities than Raw Produce",
+      "XVI. Poor Rates",
+      "XVII. On Sudden Changes in the Channels of Trade",
+      "XVIII. Value and Riches, Their Distinctive Properties",
+      "XIX. Effects of Accumulation on Profits and Interest",
+      "XX. Bounties on Exportation, and Prohibitions of Importation",
+      "XXI. On Bounties on Production",
+      "XXII. Doctrine of Adam Smith Concerning the Rent of Land",
+      "XXIII. On Colonial Trade",
+      "XXIV. On Gross and Net Revenue",
+      "XXV. On Currency and Banks",
+      "XXVI. On the Comparative Value of Gold, Corn, and Labour, in Rich and in Poor Countries",
+      "XXVII. Taxes Paid by the Producer",
+      "XXVIII. On the Influence of Demand and Supply on Prices",
+      "XXIX. Mr. Malthus's Opinions on Rent",
+    ][n],
+    minChars: 800,
+  },
 };
 
 /* ---------- args ---------- */
@@ -44187,6 +44297,149 @@ function lockePrep(h, warn) {
 }
 
 /* ============================================================
+   RICARDO'S PRINCIPLES — a DP file with every note at the end, reshaped into the `pgchapters` form     (prep: "ricardo")
+   ============================================================
+   Dec 2026. Gutenberg ebook 33310 is Distributed Proofreaders' transcription of the first edition (John Murray,
+   London, 1817), the printed errata carried into the text, set line for line as printed. This rewrites it into the
+   shape `extractPgChapters` reads, every count checked and THROWING on a mismatch:
+   · THIRTY-TWO DIVISIONS: the Preface (`<h4>PREFACE.</h4>`) and the 29 chapters, each `<h4>CHAPTER N.</h4>` over an
+     `<h5>` title (a rule between them in chapter I). Ricardo's numbering repeats V and VIII — the printing marks the
+     second of each with a star ("V*.", "VIII.*") — so the printed numerals are checked as that run before they go,
+     and each division gets a `<hr class="chap">` and a sequential `<h3 class="won">` numeral for `chapterHead`. The
+     title becomes the division's `<h4>`, which the reader drops (the tab names it, from `titleOf`).
+   · THE CONTENTS, between the Preface and chapter I, go; so does everything after the last chapter (THE END, the
+     errata, the index, Murray's advertisements), once the notes are taken out of it.
+   · THE NOTES: 65, run 1–65 in one block after chapter XXIX, bare anchors (`Footnote_12`), the markers bare figures.
+     Each note goes to the foot of every division one of its markers stands in, in James's anchor form
+     (`Footnote_12_12`, a bracketed marker); two notes are cited twice, and one marker is mistyped "567" for 56.
+     Notes 29 and 34 are cited from inside notes 28 and 33 and are spliced into them in square brackets. A note's table (notes 8 and
+     12) is set a row to a line, as the reader does.
+   · THE TABLES (the worked sums of prices and quantities) are bare `<table>`s, some inside a bare `<div>`: each is
+     put in the `<div class="center">` the reader keeps whole, and the paragraph inside a cell is unwrapped. The two
+     centred captions of the account of Spain ("Formerly produced:") become paragraphs.
+   · Drop capitals (`<span class="smcap"><big><b>I</b></big>t</span>`) become plain text; the numbered lists set as
+     `<div class="blockquot">` become quotations. Page marks fall inside words in this file, so they are removed
+     with nothing put in their place, as `pgchapters` already does. */
+function ricardoPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("ricardo: expected " + n + " " + what + ", found " + k); };
+  h = h.replace(/class='([^']*)'/g, 'class="$1"');
+  const ENT = { mdash: "—", eacute: "é", egrave: "è", oelig: "œ", pound: "£", frac12: "½", frac14: "¼" };
+  h = h.replace(/&#(\d+);/g, (w, k) => String.fromCodePoint(+k));
+  h = h.replace(/&([A-Za-z0-9]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("ricardo: an entity the prep does not know: " + w);
+    return w;
+  });
+  const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
+  if (s0 < 0 || e0 < 0) throw new Error("ricardo: Gutenberg's START and END lines are missing");
+  let b = h.slice(s0, e0);
+  const bc = (rx) => (b.match(rx) || []).length;
+  const bwant = (what, n, rx) => { const k = bc(rx); if (k !== n) throw new Error("ricardo: expected " + n + " " + what + ", found " + k); };
+  /* the notes, out of their block after the last chapter */
+  bwant("THE END lines", 1, /<h5><span class="smcap">THE END\.<\/span><\/h5>/g);
+  const fs0 = b.indexOf('<div class="footnote">'), fs1 = b.indexOf('<h5><span class="smcap">THE END.</span></h5>');
+  if (fs0 < 0 || fs1 < fs0) throw new Error("ricardo: the notes do not stand before THE END");
+  const notes = [];
+  pgTakeDivs(b.slice(fs0, fs1), "footnote", (blk) => {
+    const k = /id="Footnote_(\d+)"/.exec(blk);
+    if (!k) throw new Error("ricardo: a note without its anchor: " + blk.slice(0, 80));
+    const n = k[1];
+    blk = blk.replace('id="Footnote_' + n + '"', 'id="Footnote_' + n + "_" + n + '"').replace('href="#FNanchor_' + n + '"', 'href="#FNanchor_' + n + "_" + n + '"');
+    notes.push({ n: +n, html: blk });
+    return "";
+  });
+  if (notes.length !== 65 || notes.some((x, i) => x.n !== i + 1)) throw new Error("ricardo: the notes do not run 1–65");
+  /* two notes are cited from inside another — 29 (a page reference, "Chap. iv. p. 31.") from 28's quotation of Say,
+     and 34 ("See Chap. 10. Book I.", its marker printed "34]") from the end of 33: each is spliced into its parent in
+     square brackets and dropped from the list, as the Kant prep does */
+  for (const [inner, parent] of [[34, 33], [29, 28]]) {
+    const at = notes.findIndex((x) => x.n === inner), pa = notes.findIndex((x) => x.n === parent);
+    const mk = new RegExp('<a name="FNanchor_' + inner + '" id="FNanchor_' + inner + '"></a><a href="#Footnote_' + inner + '" class="fnanchor">' + inner + "\\]?</a>");
+    const txt = /<span class="label">\[\d+\]<\/span><\/a>\s*([\s\S]*?)<\/p><\/div>\s*$/.exec(notes[at].html);
+    if (!mk.test(notes[pa].html) || !txt) throw new Error("ricardo: note " + inner + " is no longer cited from inside note " + parent);
+    notes[pa].html = notes[pa].html.replace(mk, " [" + txt[1].replace(/\s+/g, " ").trim() + "]");
+    notes.splice(at, 1);
+  }
+  if (notes.some((x) => /class="fnanchor"/.test(x.html))) throw new Error("ricardo: a note still cites a note");
+  b = b.slice(0, fs0);
+  /* the contents */
+  bwant("Contents heads", 1, /<h4>CONTENTS\.<\/h4>/g);
+  const c0 = b.indexOf("<h4>CONTENTS.</h4>"), c1 = b.indexOf("<h4>CHAPTER I.</h4>");
+  if (c1 < c0) throw new Error("ricardo: chapter I stands before the contents");
+  b = b.slice(0, c0) + b.slice(c1);
+  /* the divisions */
+  bwant("Preface heads", 1, /<h4>PREFACE\.<\/h4>/g);
+  const HEAD = /<h4>CHAPTER ([IVX]+)(\*?)\.(\*?)<\/h4>\s*(?:<hr \/>\s*)?<h5>([\s\S]*?)<\/h5>/g;
+  bwant("chapter heads", 29 + 2, HEAD);
+  let k = 0, printed = 0;
+  const mark = () => '<hr class="chap" />\n<h3 class="won">' + toRoman(++k) + "</h3>\n";
+  b = b.replace("<h4>PREFACE.</h4>", () => mark() + "<h4>Preface</h4>");
+  b = b.replace(HEAD, (w, r, s1, s2, t) => {
+    const star = !!(s1 || s2);
+    if (!star) printed++;
+    if (r !== toRoman(printed)) throw new Error("ricardo: the chapter after " + toRoman(printed - (star ? 0 : 1)) + " is headed " + r + (star ? "*" : ""));
+    return mark() + "<h4>" + t.replace(/\s+/g, " ").trim() + "</h4>";
+  });
+  if (k !== 32 || printed !== 29) throw new Error("ricardo: " + k + " divisions marked (32 expected), " + printed + " chapter numerals (29 expected)");
+  b += '<hr class="chap" />\n';
+  /* the markers, in James's form */
+  /* 63 anchored markers and two repeats with no anchor (notes 22 and 24, each cited again later in its chapter);
+     one marker's figure is mistyped ("567" for 56), so a marker is keyed by its link, and a figure that differs is counted */
+  const MARK = /(?:<a name="FNanchor_(\d+)" id="FNanchor_\1"><\/a>)?<a href="#Footnote_(\d+)" class="fnanchor">([^<]*)<\/a>/g;
+  bwant("note markers", 65, MARK);
+  let odd = 0;
+  b = b.replace(MARK, (w, a, n, fig) => {
+    if (a && a !== n) throw new Error("ricardo: marker " + n + " carries the anchor of note " + a);
+    if (fig !== n) odd++;
+    return '<a href="#Footnote_' + n + "_" + n + '" class="fnanchor">[' + n + "]</a>";
+  });
+  if (odd !== 1) throw new Error("ricardo: " + odd + " marker(s) whose figure is not its note's, 1 expected");
+  if (/FNanchor_\d+"|href="#Footnote_\d+"/.test(b)) throw new Error("ricardo: a note marker was not rewritten");
+  /* the tables */
+  bwant("centred captions", 2, /<div class="center"><i>[^<]*<\/i>:?<\/div>/g);
+  b = b.replace(/<div class="center">(<i>[^<]*<\/i>:?)<\/div>/g, "<p>$1</p>");
+  bwant("bare table wrappers", 5, /<div>\s*<table\b[\s\S]*?<\/table>\s*<\/div>/g);
+  b = b.replace(/<div>\s*(<table\b[\s\S]*?<\/table>)\s*<\/div>/g, "$1");
+  bwant("tables in the text", 30, /<table\b[\s\S]*?<\/table>/g);
+  b = ricardoTables(b);
+  const nt = notes.reduce((a, x) => a + (x.html.match(/<table\b/g) || []).length, 0);
+  if (nt !== 5) throw new Error("ricardo: " + nt + " tables in the notes, 5 expected");
+  notes.forEach((x) => (x.html = ricardoTables(x.html)));
+  /* each note to the foot of every division one of its markers stands in */
+  const first = b.indexOf('<h3 class="won">I</h3>');
+  const ins = new Map();
+  let twice = 0;
+  for (const x of notes) {
+    const tag = 'href="#Footnote_' + x.n + "_" + x.n + '"';
+    const rules = new Set();
+    for (let at = b.indexOf(tag); at >= 0; at = b.indexOf(tag, at + 1)) {
+      if (at < first) throw new Error("ricardo: note " + x.n + " is cited before the Preface");
+      rules.add(b.indexOf('<hr class="chap" />', at));
+    }
+    if (!rules.size) throw new Error("ricardo: note " + x.n + " is never cited");
+    if (b.split(tag).length > 2) twice++;
+    for (const hr of rules) ins.set(hr, (ins.get(hr) || "") + "\n" + x.html + "\n");
+  }
+  if (twice !== 2) throw new Error("ricardo: " + twice + " notes cited twice, 2 expected");
+  [...ins.keys()].sort((p, q) => q - p).forEach((at) => { b = b.slice(0, at) + ins.get(at) + b.slice(at); });
+  /* the quotations and the drop capitals */
+  bwant("numbered lists", 6, /<div class="blockquot">/g);
+  b = b.replace(/<div class="blockquot">([\s\S]*?)<\/div>/g, "<blockquote>$1</blockquote>");
+  bwant("drop capitals", 31, /<span class="smcap"><big>(?:<b>)?[A-Z](?:<\/b>)?<\/big>[^<]*<\/span>/g);
+  b = b.replace(/<span class="smcap"><big>(?:<b>)?([A-Z])(?:<\/b>)?<\/big>([^<]*)<\/span>/g, "$1$2");
+  b = b.replace(/<span class="smcap">([^<]*)<\/span>/g, "$1");
+  if (/<div\b(?! class="(?:center|footnote)")/.test(b.slice(first))) warn("ricardo: a block the prep does not know is left in the text");
+  return h.slice(0, s0) + b + h.slice(e0);
+}
+/* A bare table into the centred block `extractPgChapters` keeps (or, in a note, sets a row to a line), the paragraph
+   inside a cell unwrapped. */
+function ricardoTables(s) {
+  return s.replace(/<table\b[\s\S]*?<\/table>/g, (t) => '<div class="center">' +
+    t.replace(/<(td|th)\b([^>]*)>([\s\S]*?)<\/\1>/g, (w, tg, at, inner) => "<" + tg + at + ">" + inner.replace(/<\/?p\b[^>]*>/g, " ") + "</" + tg + ">") + "</div>");
+}
+
+/* ============================================================
    A GUTENBERG HTML EDITION WITH ITS NOTES COLLECTED AT THE END     (layout: "pglinknote")
    ============================================================
    Nov 2026, adding Darwin's The Expression of the Emotions in Man and Animals (Gutenberg ebook 1227).
@@ -48990,7 +49243,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +

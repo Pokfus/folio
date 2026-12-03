@@ -13613,6 +13613,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Ibn Battuta): this dark mulberry stands 11.7 from its nearest, Plato, 24.3 from the nearest companion, Ashoka,
      and reads 7.04:1 on the tightest light paper. */
   "Megasthenes": "#631B4E",
+  /* Dec 2026, adding Ricardo's Principles: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the
+     tightest light paper, #DAD8CF), maximising the CIE76 distance from the 119 inks above: this mid blue stands 13.4
+     from its nearest, Machiavelli, 63.3 from Adam Smith, shelved beside it, and reads 4.50:1. */
+  "David Ricardo": "#215DB1",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -20083,6 +20087,31 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 6, label: "Doubtful Fragments", note: "Fragments LII–LIX — passages Schwanbeck assigned to Megasthenes with less confidence" },
         { n: 7, label: "The Indika of Arrian", note: "Arrian's description of India, chapters I–XVII, drawn chiefly from Megasthenes" },
       ],
+    },
+    {
+      id: "ricardo-principles",
+      title: "On the Principles of Political Economy, and Taxation",
+      author: "David Ricardo",
+      written: "1817",
+      year: 1817,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "John Murray, London, 1817 (the first edition)",
+      /* No limit to state: published in 1817, its author dead since 1823. Gutenberg's ebook 33310, the first edition
+         (the only one with an open, proofread transcription), its errata carried in. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. David Ricardo published On the Principles of Political Economy, and Taxation " +
+        "in London in 1817 and died in 1823, so the book has never been in copyright anywhere since. The text is " +
+        "Project Gutenberg's transcription of John Murray's first edition of 1817.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/33310",
+      /* NO `origLang`: the book is English. Thirty-two sections — the Preface, then the twenty-nine chapters, two
+         numbers printed twice (V and V*, VIII and VIII*) — so each title opens with its chapter's numeral. */
+      chapterWord: "Section",
+      count: 32,
+      total: 32,
     },
   ];
   const BOOK_BY_ID = {};
