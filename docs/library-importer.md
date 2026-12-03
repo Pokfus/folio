@@ -4056,3 +4056,13 @@ Gutenberg 2124 (the 1886 Clarendon edition; PGLAF's mirror, gutenberg.org answer
 
 Re-run after touching: `node .claude/fetch-book.js faxian-buddhistic-kingdoms` (reads the cache; check "40 divisions,
 413 notes (428 markers …)" and no warnings), then `node .claude/book-emend.js --apply faxian-buddhistic-kingdoms`.
+
+## `carryHeadNotes` — a footnote marker on a dropped chapter title (Dec 2026, the Classic of Filial Piety)
+
+Legge's Hsiâo King hangs a note off the printed title of chapters 7 and 9. `dropHeads` removes a head
+whole, so the marker went with it and the note sat in the fold with nothing opening it. `carryHeadNotes:
+true` carries every marker of a dropped head onto the opening of the chapter's first paragraph — the
+Summa's `takeMarkers` / `plant` rule, in the shared `dropHeads` loop. It is opt-in, so no book imported
+before it changes on a re-import. The book's own entry also shows the cheap way to drop a title block:
+its `dropHeads` are built from the same `HSIAO_TITLES` table `titleOf` reads, so only those exact lines
+can go. A re-run after editing `dropHeads` needs `--force`: the chapter cache holds the cleaned text.

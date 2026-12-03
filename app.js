@@ -12534,6 +12534,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        the tightest of the sixteen light papers, the highest of any swatch here, and 1.3–1.8 on the
        dark ones as every one of them does. Keyed by id, the documents being anonymous. */
     "book-of-documents": "#0F4503",
+    /* Dec 2026, adding the Classic of Filial Piety: the Xunzi row's sweep (RGB cube at a step of 3, L 12.3–47.8,
+       chroma 18–85, 4.5:1 on all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76
+       distance from the 131 inks in this table. This indigo stands 11.7 from Jerome, 12.0 from Dante and 12.1 from
+       Snorri, none of them read beside a Chinese classic, and reads 6.47:1 on the tightest light paper. Keyed by id,
+       the book being anonymous. */
+    "classic-of-filial-piety": "#3F3378",
     /* AND HERE THE BAND WAS WIDENED, which the Book of Documents' row said the next book would have
        to do — measured, and its warning was exactly right. Inside the shelf's own lightness and
        chroma band (L 24.8–47.8, C 18.3–64.1) a sweep of the whole RGB cube turns up NOTHING that
@@ -15699,6 +15705,34 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ],
     },
     {
+      id: "classic-of-filial-piety",
+      title: "The Classic of Filial Piety",
+      subtitle: "The Hsiao King",
+      author: "Unknown",
+      /* Credited by tradition to Confucius, to Zengzi or to their school; that is a tradition, not a fact.
+         `written` is the span usually given for its composition, and `year` its early end. */
+      written: "c. 4th–3rd century BCE",
+      year: -400,
+      tradition: "China",
+      form: "Philosophy",
+      translator: "James Legge",
+      edition:
+        "The Sacred Books of the East, Vol. III: The Sacred Books of China, Part I, " +
+        "Clarendon Press, Oxford, 1879",
+      rights:
+        "Public domain worldwide. James Legge published this translation in 1879 — before 1929, so " +
+        "its United States copyright has expired — and he died in 1897, so it is out of copyright " +
+        "wherever the term runs for the author's life plus seventy or even a hundred years. The " +
+        "Chinese classic itself is ancient and is in the public domain everywhere.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_3/The_Hsiao",
+      /* THE WHOLE OF IT: the eighteen chapters of the received text as Xuanzong published it in 722, so
+         `count` and `total` are equal. No `origLang` — the book ships in English only. */
+      chapterWord: "Chapter",
+      count: 18,
+      total: 18,
+    },
+    {
       id: "book-of-rites",
       title: "The Book of Rites",
       subtitle: "The Li Ji",
@@ -18449,6 +18483,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Section",
       count: 15,
       total: 15,
+      /* the edition's one illustration, the folding diagram of divergence, back in chapter IV (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of all 15 sections (every `.ttip`,
          93 keys, Nov 2026). NAMESAKES: Darwin's Pallas is Peter Simon Pallas the naturalist, not Mark Antony's
          freedman; his Philippi is the naturalist R. A. Philippi, not the Macedonian city; the Silla of Caracas
@@ -34297,12 +34334,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        read as the parent of the siblings that may join it. */
     { label: "The Arts", slot: "collection-list-arts" },
     /* THERE IS NO "Special" SECTION (Oct 2026, on request: "put the three special collections in the shared
-       decks section … remove the special collections section entirely"). The courses — Gateway to Global Affairs
-       (Politics: East Asia and The EU as an External Power were removed on 2026-12-03) — are filed "Special" in COLLECTION_SECTION
-       below, which is what keeps them out of History and gives the daily-study list its mark for them, and
+       decks section … remove the special collections section entirely"). The courses —
+       Politics: East Asia, The EU as an External Power and Gateway to Global Affairs — were all removed on 2026-12-03; a
+       course would be filed "Special" in COLLECTION_SECTION below, which is what keeps them out of History and gives the daily-study list its mark for them, and
        the Collections page draws them at the head of the Shared decks section (`specialCollections`). */
   ];
-  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts", gga: "Special" };
+  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts" };
   const sectionOf = (id) => COLLECTION_SECTION[id] || COLLECTION_SECTIONS[0].label;
   /* WHAT KIND OF CARDS ARE IN HERE — one mark per SECTION, for the daily-study list (Sep 2026, on
      request: "in the active decks section, instead of their golden collection icons on the left, they
@@ -35012,14 +35049,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     egypt:    { bg: "#1F6F5C" }, // malachite (Ancient Egypt)
     ww2:      { bg: "#4A4038" }, // dark iron (The Second World War)
     japan:    { bg: "#8A2E5C" }, // kuwazome red-purple (Japan)
-    /* olive (Gateway to Global Affairs, a third course in the Special section) — MEASURED, like every
-       hue above it. Swept in CIELAB (L 36-60, chroma 24-52, every hue angle) against the 39 hues on the
-       shelf (before The EU as an External Power joined it), keeping only candidates whose contrast against white stays inside the shelf's 3.7-10.4 range:
-       the freest region is the dark olive at hue angle 99, which stands 21.2 from its nearest neighbour
-       (Mesopotamia) against a TIGHTEST EXISTING PAIR of 4.0 (Mesopotamia against Russia's geography). It
-       reads 7.5:1 against white. The runner-up, a pink at 3.9:1, sat at the bottom of that range. It is
-       also the olive branch, which a course in diplomacy can carry. NOT looked at on a screen yet. */
-    gga:      { bg: "#5C5600" },
     /* muted plum (Psychology) — MEASURED, like every hue above it. Swept in CIELAB against all eighteen
        hues on the shelf inside its own band (L 28-55, chroma 7-62), the freest region of the whole wheel
        is the mauve/plum quadrant; the peak candidate stands 30.1 from its nearest neighbour against a
@@ -35656,7 +35685,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        shelf's band (L 28–55, chroma 7–62, 4.5:1 against white), the magenta band's standing rejection kept and the
        greens left out. Its first sweep chose a deep wine (#85063D), which Amharic's parallel sweep also chose; re-swept
        at the merge against all 72 other hues: a dark ochre, 14.6 from its nearest neighbour (World History's sepia),
-       14.6 from Gateway to Global Affairs and Palaeontology; 4.8:1 against white. Not a flag colour. */
+       14.6 from Palaeontology; 4.8:1 against white. Not a flag colour. */
     "lang-norwegian":  { bg: "#896F23" }, // measured ochre
     /* FINNISH (Nov 2026) was not named a colour, so it was MEASURED as Hebrew was: swept in CIELAB inside the
        shelf's band (L 28–55, chroma 7–62, 4.5:1 against white), the magenta band's standing rejection kept and the
@@ -35777,7 +35806,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "geo-us": "2026-08-15", "geo-world": "2026-08-28", psych: "2026-08-28", "geo-china": "2026-08-29",
     ww2: "2026-09-05", bio: "2026-09-05", "col-42": "2026-09-05", korea: "2026-09-06", "col-41": "2026-09-06",
     japan: "2026-09-06", art: "2026-09-06", "geo-russia": "2026-09-14", egypt: "2026-09-18",
-    flags: "2026-09-18", gga: "2026-10-10", "geo-india": "2026-10-30", "geo-states": "2026-11-19",
+    flags: "2026-09-18", "geo-india": "2026-10-30", "geo-states": "2026-11-19",
   };
   function fmtYmd(s) {
     const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || ""));
@@ -43320,13 +43349,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      so add-card.js, add-sources.js, source-audit.js and drop-candidates.js cannot disagree with the Edit
      page about what a given card's bar is. */
   const SRC_TARGET_BY_DIFFICULTY = { 1: 9, 2: 8, 3: 7, 4: 6, 5: 5 };
-  /* A COURSE COLLECTION CAN BE HELD TO A LOWER BAR (Oct 2026, on request). Gateway to Global Affairs is a
-     private study deck for one university course, and its owner asked that its cards rest on the course's own
-     slides and readings only. Those are a handful of works, cited at different slides and pages, so the tiered
-     bar (up to 9 outside works per card) cannot be met honestly and would be met by padding. A card whose id
-     starts with a key here is measured against that number instead; `.claude/src-target.js` slices this
-     literal out of the file too, so the helpers and the Edit page agree. */
-  const SRC_TARGET_BY_PREFIX = { "gga-": 2 };
+  /* A COURSE COLLECTION CAN BE HELD TO A LOWER BAR (Oct 2026, on request): a card whose id starts with a key
+     here is measured against that number instead of the tiered bar; `.claude/src-target.js` slices this literal
+     out of the file too, so the helpers and the Edit page agree. Its one entry was Gateway to Global Affairs
+     (`gga-`: 2), removed on 2026-12-03, so the table is empty and kept for the next course. */
+  const SRC_TARGET_BY_PREFIX = {};
   function srcTargetFor(c) {
     const id = c && typeof c.id === "string" ? c.id : "";
     for (const p in SRC_TARGET_BY_PREFIX) if (id.indexOf(p) === 0) return SRC_TARGET_BY_PREFIX[p];

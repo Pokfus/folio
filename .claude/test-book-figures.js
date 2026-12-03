@@ -18,6 +18,9 @@
 //   7. Ebbinghaus (Dec 2026): a ROW's own `pageWidth` wins over the book's — six figures cut from the scans at
 //      different scales, each drawn at its printed share, so a narrower FILE (Fig. 1, 491 px) can be drawn wider
 //      than a broader one (Fig. 3, 541 px); two figures after one paragraph (Figs. 3 and 4); no label or caption.
+//   8. The Origin (Dec 2026): a book's ONE picture, a folding plate wider than the printed page — no `pageWidth`, so
+//      drawn across the measure; it stands in Section 5 only, just before the paragraph that introduces it ("The
+//      accompanying diagram…"), with no label or caption (the plate prints none), and fits a phone's width.
 // --shots writes docs/mockups/library-figures/darwin-section-3.png (desktop) and -phone.png.
 //
 // Re-run after touching bookFigsApply, bookIngest's figures queue, bookBundle, bkTextNodes, any `.bk-fig` rule in
@@ -72,6 +75,8 @@ const EFIGS = window.FOLIO_BOOK_FIGS_IN.find((b) => b.id === "euclid-elements").
 require(path.join(ROOT, "books/figures/ebbinghaus-memory.js"));
 const MFIGS = window.FOLIO_BOOK_FIGS_IN.find((b) => b.id === "ebbinghaus-memory").figs;
 const MROWS = require(path.join(ROOT, ".claude/book-figures.json"))["ebbinghaus-memory"].figures;
+require(path.join(ROOT, "books/figures/darwin-origin-of-species.js"));
+const OFIGS = window.FOLIO_BOOK_FIGS_IN.find((b) => b.id === "darwin-origin-of-species").figs;
 
 async function open(ctx, hash, vp) {
   const page = await ctx.newPage();
@@ -274,6 +279,47 @@ const ready = (page) => page.waitForSelector(".bk-prose p", { timeout: 20000 });
   const f1 = msized.find((z) => /Fig\._1_of_Memory/.test(z.src)), f3 = msized.find((z) => /pg_43a/.test(z.src));
   check("…so Fig. 1 (a 491 px file, 0.80 of the page) is drawn wider than Fig. 3 (a 541 px file, 0.61)", !!f1 && !!f3 && f1.w > f3.w, JSON.stringify([f1 && f1.w, f3 && f3.w]));
   await pm.close();
+
+  /* ---- 8. the Origin: one folding plate, across the measure ---- */
+  check("Origin: one picture, in Section 5, with no printed share (`pw`) — a folding plate is drawn across the measure",
+    OFIGS.length === 1 && OFIGS[0].n === 5 && OFIGS[0].pw === undefined, JSON.stringify(OFIGS.map((f) => [f.n, f.at, f.pw])));
+  const po = await open(ctx, "#book/darwin-origin-of-species/4");
+  await ready(po);
+  await po.waitForTimeout(300);
+  check("Origin: Section 4 has no picture", (await po.$$(".bk-fig")).length === 0);
+  await po.evaluate(() => { location.hash = "#book/darwin-origin-of-species/5"; });
+  await po.waitForSelector(".bk-fig img", { timeout: 15000 });
+  const og = await po.evaluate(() => {
+    const prose = document.querySelector(".bk-prose");
+    const ps = Array.from(prose.querySelectorAll("p"));
+    return Array.from(prose.querySelectorAll("figure.bk-fig")).map((f) => {
+      const i = f.querySelector("img"), prev = f.previousElementSibling, next = f.nextElementSibling;
+      return { src: i.getAttribute("src"), after: ps.indexOf(prev) + 1, top: f.parentElement === prose,
+        next: next ? next.textContent.trim().slice(0, 40) : "", b: !!f.querySelector("figcaption b"),
+        cap: f.querySelector(".bk-fig-cap").textContent, alt: i.getAttribute("alt"),
+        w: i.getBoundingClientRect().width, em: parseFloat(getComputedStyle(i).fontSize), prose: prose.clientWidth };
+    });
+  });
+  const o = og[0] || {};
+  check("Origin Section 5: one picture, after the paragraph its row names, outside every paragraph",
+    og.length === 1 && o.src === OFIGS[0].src && o.after === OFIGS[0].at && o.top, JSON.stringify(og.map((g) => [g.after, g.top])));
+  check("…just before the paragraph that introduces it", /^The accompanying diagram/.test(o.next), JSON.stringify(o.next));
+  check("…with no label or caption, and its alt text", !o.b && o.cap === "" && o.alt === OFIGS[0].alt);
+  const owant = Math.min(o.prose, 28 * o.em, 0.78 * 900 * OFIGS[0].w / OFIGS[0].h);
+  check("…as wide as the measure (" + Math.round(o.w) + " px of " + Math.round(owant) + ")", Math.abs(o.w - owant) <= Math.max(1.5, owant * 0.015), JSON.stringify([o.w, owant]));
+  await po.evaluate(() => { location.hash = "#book/darwin-origin-of-species/6"; });
+  await po.waitForFunction(() => { const h = document.querySelector(".bk-ch-n"); return h && /6/.test(h.textContent); }, null, { timeout: 15000 }).catch(() => {});
+  await po.waitForTimeout(300);
+  check("Origin: Section 6 has no picture", (await po.$$(".bk-fig")).length === 0);
+  await po.close();
+  const pop = await open(ctx, "#book/darwin-origin-of-species/5", { width: 390, height: 844 });
+  await ready(pop);
+  await pop.waitForSelector(".bk-fig img");
+  await pop.evaluate(() => document.querySelector(".bk-fig").scrollIntoView());
+  await pop.waitForTimeout(300);
+  const obox = await pop.$eval(".bk-fig img", (i) => { const r = i.getBoundingClientRect(); return { l: r.left, r: r.right, w: r.width, h: r.height }; });
+  check("on a phone the folding plate fits the screen's width (" + Math.round(obox.w) + "×" + Math.round(obox.h) + ")", obox.l >= 0 && obox.r <= 390 && obox.w > 250, JSON.stringify(obox));
+  await pop.close();
 
   /* ---- the phone: a tall plate fits the screen ---- */
   const ph = await open(ctx, "#book/" + ID + "/7", { width: 390, height: 844 });

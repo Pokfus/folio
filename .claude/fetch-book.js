@@ -954,6 +954,30 @@ SHIJING.forEach((r) => { SHIJING_BY_MAO[r[0]] = r; });
    one document rather than an error: Legge prints the Tribute of Yü in two numbered sections, each
    restarting its paragraph count at 1, so joining them would put two paragraphs numbered 1 in one
    chapter. The edition's own division is followed and the front matter says so. */
+/* The eighteen chapter titles of the Classic of Filial Piety, as Legge prints them — the headings the
+   Tang emperor Xuanzong prefixed in 722 CE (Legge's own note after chapter 18). Transcribed from the
+   pages, never composed; they are also what `dropHeads` removes from the top of each page. */
+const HSIAO_TITLES = [
+  "The Scope and Meaning of the Treatise",
+  "Filial Piety in the Son of Heaven",
+  "Filial Piety in the Princes of States",
+  "Filial Piety in High Ministers and Great Officers",
+  "Filial Piety in Inferior Officers",
+  "Filial Piety in the Common People",
+  "Filial Piety in Relation to the Three Powers",
+  "Filial Piety in Government",
+  "The Government of the Sages",
+  "An Orderly Description of the Acts of Filial Piety",
+  "Filial Piety in Relation to the Five Punishments",
+  "Amplification of 'the All-embracing Rule of Conduct' in Chapter I",
+  "Amplification of 'the Perfect Virtue' in Chapter I",
+  "Amplification of 'Making our Name Famous' in Chapter I",
+  "Filial Piety in Relation to Reproof and Remonstrance",
+  "The Influence of Filial Piety and the Response to it",
+  "The Service of the Ruler",
+  "Filial Piety in Mourning for Parents",
+];
+
 const SHU = [
   [1, 1, ["Part 1/Book 1"], "The Canon of Yâo"],
 
@@ -9545,6 +9569,152 @@ const BOOKS = {
        which belongs to a different book altogether. And the received text's own titles are
        unambiguous, so a chapter list keyed on them is safe — but it has to be written out, since the
        page order on that index is not Legge's. */
+  },
+
+  "classic-of-filial-piety": {
+    title: "The Classic of Filial Piety",
+    subtitle: "The Hsiao King",
+    author: "Unknown",
+    translator: "James Legge",
+    edition:
+      "The Sacred Books of the East, Vol. III: The Sacred Books of China, Part I, " +
+      "Clarendon Press, Oxford, 1879",
+    written: "c. 4th–3rd century BCE",
+
+    /* ---------- THE LICENCE ----------
+       The same volume as the Book of Documents and the Classic of Poetry, so the same position: Legge
+       published in 1879, before 1929, and died in 1897 — out of copyright in the United States and on
+       life-plus-seventy or life-plus-a-hundred alike, with no modern editorial layer to declare. */
+    rights:
+      "Public domain worldwide. James Legge published this translation in 1879 — before 1929, so its " +
+      "United States copyright has expired — and he died in 1897, so it is out of copyright wherever " +
+      "the term runs for the author's life plus seventy or even a hundred years. The Chinese classic " +
+      "itself is ancient and is in the public domain everywhere.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_3/The_Hsiao",
+
+    /* THE FRONT MATTER — chapter 0. What a reader needs before chapter 1: who is speaking, that the
+       eighteen chapters and their titles are an eighth-century emperor's arrangement (Legge says so
+       himself at the foot of chapter 18), that the attribution is a tradition, and what has been
+       done to the names. Nothing here is asserted beyond what Legge's own pages and notes say. */
+    about: [
+      "<b>The Classic of Filial Piety</b> — the <i>Xiaojing</i>, which Legge spells Hsiâo King — is " +
+        "the shortest of the Chinese classics: eighteen brief chapters, most of them a few sentences " +
+        "long, in which Confucius explains to his disciple Zengzi what filial piety is and how it " +
+        "runs upward through every rank of society, from the common people to the Son of Heaven. Its " +
+        "claim is that the duty a child owes a parent is the root of all virtue, and that the same " +
+        "devotion, carried outward, becomes loyalty to a ruler and good government. Each chapter " +
+        "ends, as a rule, with a line quoted from the Classic of Poetry.",
+      "<b>Who wrote it is not known.</b> The book presents itself as Confucius's own words to " +
+        "Zengzi, and it was long credited to Confucius, to Zengzi or to their followers; that is a " +
+        "tradition rather than a fact, and Legge's notes weigh it rather than accept it. The text " +
+        "and the eighteen chapter titles are those of the edition the Tang emperor Xuanzong " +
+        "published in 722 CE, as Legge explains in a note of his own printed after the last " +
+        "chapter, which is kept here; it also gives the one extra chapter found in the older text " +
+        "Sima Guang published in the eleventh century.",
+      "Legge's footnotes are gathered under each chapter, and in this book they are much longer " +
+        "than the text: they say who is speaking, which ode is quoted, and where the later " +
+        "commentators — Zhu Xi above all, who thought much of the book an interpolation — disagree. " +
+        "Two of his notes hang off a chapter's title in the printed volume; here they open the " +
+        "chapter's first paragraph instead. His three-chapter introduction to the classic is not " +
+        "reproduced. The round brackets inside the translation are his: words he supplied to make " +
+        "a terse Chinese sentence run in English.",
+      "<b>The Chinese names have been converted to modern pinyin.</b> Legge spelled them in the " +
+        "romanisation of the Sacred Books of the East — <i>K</i>ung-nî for Zhongni, Zăng for Zeng, " +
+        "<i>K</i>âu for Zhou — which nobody has read for a century. Folio has rewritten them the " +
+        "way they are written today; nothing else in the translation is touched. A French " +
+        "quotation in the notes, from the Jesuit Pierre-Martial Cibot, keeps its own spellings, " +
+        "since it is a quotation.",
+      "This edition is in English only: the Chinese text is not set beside it.",
+    ],
+
+    /* ---------- ONE CHAPTER, ONE PAGE ----------
+       Wikisource gives each of the eighteen chapters a page of its own, so the ordinary wiki walk reads
+       it with no new extractor. No `sections`: there is no facing original to pair, and Legge does not
+       number paragraphs inside these chapters. */
+    layout: "wiki",
+    page: (n) => "Sacred Books of the East/Volume 3/The Hsiao/Chapter " + n,
+    chapters: HSIAO_TITLES.map((t, i) => i + 1),
+    chapterWord: "Chapter",
+    titleOf: (n) => HSIAO_TITLES[n - 1],
+
+    /* THE RUNNING HEADS, inventoried over all eighteen pages before this list was written: the
+       volume's half-title over the first chapter, then "Chapter N." either as a block of its own with
+       the title in a second block (chapters 1–3, 6, 7, 18) or with the title run on (the rest). The
+       title blocks are matched against the titles the tabs already carry, so nothing but those exact
+       lines can go. Two titles (chapters 7 and 9) carry a footnote marker of Legge's, which
+       `carryHeadNotes` moves onto the chapter's first paragraph rather than losing. */
+    dropHeads: [
+      /^THE\s*HSI[ÂA]O\s*KIN\s*G\s*\.?$/i,
+      /^Chapter\s+[IVXL]+\s*\.$/,
+      ...HSIAO_TITLES.map((t) =>
+        new RegExp("^(?:Chapter\\s+[IVXL]+\\s*\\.\\s+)?" + t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*\\.?$")),
+    ],
+    carryHeadNotes: true,
+
+    /* ---------- LEGGE'S ROMANISATION, CONVERTED TO PINYIN ----------
+       The Book of Documents' system and flags (see its entry): an italic letter marks a palatal, so
+       `<i>K</i>âu` is Zhou, and `romanItalic` / `romanApos` / `nameMarkup` let the rows see it. Every
+       row was read in context before it was written; the third column is the character, the witness
+       for the reading, never shipped.
+
+       ONE ROW CORRECTS LEGGE'S OWN LETTER. The duke under whose "twenty-fifth year" (B.C. 517) the Zuo
+       zhuan's discourse falls is Duke Zhao of Lu, 昭公 — the year fixes him — and 昭 is unaspirated, so
+       this system's spelling is an italic K; the page prints an italic Kh, which read literally would
+       be "Chao". The name is given as Zhao.
+
+       LEFT AS PRINTED, deliberately: "Tien", "Tsî" and "Tâo-teh King" inside the French quotation from
+       Cibot (a quotation keeps its spellings), and the names that are already pinyin — Shun, Shang, Yin,
+       Fan. "King" for 經 stays, as in the Documents. */
+    nameMarkup: true,
+    romanItalic: true,
+    romanApos: true,
+    roman: [
+      ["<i>K</i>âu", "Zhou", "周"],
+      ["Wăn", "Wen", "文"],
+      ["Shwo Wăn", "Shuowen", "說文"],
+      ["Hâu-<i>k</i>î", "Hou Ji", "后稷"],
+      ["Zăng", "Zeng", "曾"],
+      ["Zăng-zze", "Zengzi", "曾子"],
+      ["Shăn", "Shen", "參"],
+      ["Zze-yü", "Ziyu", "子輿"],
+      ["Zze-sze", "Zisi", "子思"],
+      ["<i>K</i>ung-nî", "Zhongni", "仲尼"],
+      ["<i>K</i>ün-zze", "junzi", "君子"],
+      ["<i>K</i>û Hsî", "Zhu Xi", "朱熹"],
+      ["<i>K</i>û", "Zhu", "朱"],
+      ["Wû <i>Kh</i>ăng", "Wu Cheng", "吳澄"],
+      ["Wû yü <i>z</i>ăn", "Wu yu ren", "惡於人"],
+      ["Wû", "Wu", "武"],
+      ["Hsiâ", "Xia", "夏"],
+      ["Hsiâo", "Xiao", "孝"],
+      ["Shang Tî", "Shang Di", "上帝"],
+      ["Tî", "Di", "帝"],
+      ["Tʽien", "Tian", "天"],
+      ["Pʽei", "Pei", "配"],
+      ["(Tien)", "(Tian)", "天"],
+      ["<i>Kh</i>ăn Hsiang-tâo", "Chen Xiangdao", "陳祥道"],
+      ["Hsiang-tâo", "Xiangdao", "祥道"],
+      ["Hsing Ping", "Xing Bing", "邢昺"],
+      ["Pan Kû", "Ban Gu", "班固"],
+      ["Liû Hin", "Liu Xin", "劉歆"],
+      ["Liû Shû Kû", "Liushu Gu", "六書故"],
+      ["Tâi Thung", "Dai Tong", "戴侗"],
+      ["Sze-mâ Kwang", "Sima Guang", "司馬光"],
+      ["Fan Zû-yü", "Fan Zuyu", "范祖禹"],
+      ["Hsüan Zung", "Xuanzong", "玄宗"],
+      ["Hsüan", "Xuan", "玄"],
+      ["Thang", "Tang", "唐"],
+      ["Sung", "Song", "宋"],
+      ["Zo <i>K</i>wan", "Zuo Zhuan", "左傳"],
+      ["<i>Kh</i>âo", "Zhao", "昭"],
+      ["Fû", "Fu", "甫"],
+      ["Lî <i>K</i>î", "Li Ji", "禮記"],
+      ["Shû", "Shu", "書"],
+      ["Shih", "Shi", "詩"],
+      ["Yî", "Yi", "易"],
+      ["Khang-hsî", "Kangxi", "康熙"],
+    ],
   },
 
   "book-of-rites": {
@@ -23811,7 +23981,9 @@ const BOOKS = {
         "title. The italic lines that open each chapter are Darwin's own summary of its contents, " +
         "printed under the chapter heading; the italic words that open some paragraphs are his " +
         "headings within the chapter. The book's one illustration, the folding diagram of branching " +
-        "descent described in chapter IV, is not reproduced here. Not included: the title page with " +
+        "descent described in chapter IV, stands before the paragraph that introduces it, near where the " +
+        "1859 binder was told to set it, facing page 117, from a scan on Wikimedia Commons; the plate " +
+        "bears no title. Not included: the title page with " +
         "its two epigraphs (from William Whewell and Francis Bacon), the contents and the index.",
     ],
     chapterWord: "Section",
@@ -23851,9 +24023,9 @@ const BOOKS = {
       /* THE ONE ILLUSTRATION. Darwin's folding diagram of divergence (the binder's instruction: "to front
          page 117") is transcribed as a picture and a bracketed caption that stand in the middle of a
          sentence on p. 116–117, and the transcription closes and reopens its page wrapper around it, which
-         breaks a second sentence on p. 117–118. The Library sets no pictures (as the Classic of Tea's
-         utensils), so the caption goes and both sentences are joined as printed; the front matter says the
-         diagram is not reproduced. */
+         breaks a second sentence on p. 117–118. A picture is never set inside the text, so the caption goes
+         and both sentences are joined as printed; the diagram itself is put back BESIDE the text (Dec 2026,
+         .claude/book-figures.json and books/figures/<id>.js), and the front matter says where it stands. */
       [/in the second chapter,<\/p>\s*<blockquote>\s*<p>\[DIAGRAM OF DIVERGENCE OF TAXA\]<\/p>\s*<\/blockquote> that on an average/g,
        "in the second chapter, that on an average", "IV: the diagram's caption, mid-sentence on p. 116–117"],
       [/worthy of record in a systematic work\.\n<p>The intervals between/g,
@@ -33569,19 +33741,28 @@ function cleanBody(h, noteIds, book, warn) {
        provably inert on the five older books that declare dropHeads — which is the check this
        file's own history says to run on any edit to cleanBody, the extractor being shared and its
        other callers already proof-read by readers. */
+    /* A DROPPED HEAD MAY CARRY A FOOTNOTE MARKER (Dec 2026, adding the Classic of Filial Piety, two of
+       whose eighteen chapter titles hang a note of Legge's off the title). Dropped with its head, the
+       marker leaves a note in the fold that no sentence opens. Opt-in, `carryHeadNotes`, so no book
+       imported before it changes: the markers are carried down onto the opening of the first
+       paragraph, the Summa's rule (`takeMarkers` / `plant`) in the shared path. */
+    const carried = [];
     for (let k = 0; k < 8; k++) {
       const before = b;
       b = b.replace(/^<p>\s*(?:<br>\s*)*<\/p>\s*/, "");
       for (const shape of HEAD_SHAPES) {
         b = b.replace(shape, (m, inner) => {
           const t = inner.replace(/<[^>]*>/g, " ").replace(/&#\d+;|&nbsp;/g, " ").replace(/\s+/g, " ").trim();
-          return book.dropHeads.some((rx) => rx.test(t)) ? "" : m;
+          if (!book.dropHeads.some((rx) => rx.test(t))) return m;
+          if (book.carryHeadNotes) carried.push(...(m.match(/<sup class="fn"(?: data-fn="\d+")?><\/sup>/g) || []));
+          return "";
         });
       }
       if (b === before) break;
     }
     // the line break the head used to sit above, now opening the first paragraph on a blank line
     b = b.replace(/^<p>\s*(?:<br>\s*)+/, "<p>");
+    if (carried.length) b = b.replace(/(<p[^>]*>)/, "$1" + carried.join(""));
   }
   /* THE SAME FURNITURE SET AS ORDINARY PARAGRAPHS (Aug 2026, adding The City of God). dropHeads above
      is anchored to a leading `<blockquote>`, because in every edition that has needed it the running
