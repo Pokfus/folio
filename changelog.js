@@ -35,14 +35,17 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1527", released: "2026-12-03T22:00Z" };
+window.FOLIO_VERSION = { v: "1.1530", released: "2026-12-03T23:53Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 44 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 47 new books; battle overviews",
     items: [
+      "The Daoist <b>Liezi</b> joins the Library, in Lionel Giles's selection of 1912 with his notes, read afresh off three scans of the printing.",
+      "Cao Xueqin's <b>Dream of the Red Chamber</b> joins the Library: Joly's 1892 translation of its first 56 chapters, beside the Chinese of 1791.",
       "Faxian's <b>A Record of Buddhistic Kingdoms</b>, a Chinese monk's journey to India and Ceylon around 400 CE, joins the Library in James Legge's 1886 translation, with his notes.",
+      "Laozi's <b>Tao Te Ching</b> joins the Library: all eighty-one chapters in James Legge's translation of 1891, checked against the printed page.",
       "Thomas Jefferson's <b>Notes on the State of Virginia</b> joins the Library, in the 1853 edition from his own annotated copy, its tables kept.",
       "W. E. B. Du Bois's <b>The Souls of Black Folk</b> joins the Library: the Forethought, all fourteen essays and the After-thought, in the edition of 1903.",
       "Henry David Thoreau's <b>Walden</b> joins the Library, in its first edition of 1854, with his accounts set out as tables.",
