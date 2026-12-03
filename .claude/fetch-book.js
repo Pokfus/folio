@@ -1620,6 +1620,92 @@ function apoTei(xml, k, type) {
   return x.slice(0, body) + b;
 }
 
+/* PLINY'S NATURAL HISTORY — Perseus's Bostock and Riley file, put into the form teiBookChapters reads
+   (Dec 2026). The entry's comment says why each step is there; the counts are printed every run. */
+const PLINY_ENT = { aelig: "æ", AElig: "Æ", oelig: "œ", OElig: "Œ", mdash: "—", ndash: "–", eacute: "é",
+  egrave: "è", ecirc: "ê", euml: "ë", Euml: "Ë", emacr: "ē", aacute: "á", agrave: "à", acirc: "â", auml: "ä",
+  iacute: "í", icirc: "î", iuml: "ï", Iuml: "Ï", oacute: "ó", ograve: "ò", ocirc: "ô", ouml: "ö", Ouml: "Ö",
+  uacute: "ú", ugrave: "ù", ucirc: "û", uuml: "ü", Uuml: "Ü", yuml: "ÿ", ccedil: "ç", ntilde: "ñ",
+  deg: "°", prime: "′", sect: "§", pound: "£", cdot: "·" };
+function plinyTei(xml) {
+  const c = { greek: 0, greekLeft: [], joined: 0, kept: 0, headNotes: 0, tables: 0 };
+  let x = xml.replace(/&([A-Za-z]+);/g, (w, n) => {
+    if (n === "amp" || n === "lt" || n === "gt" || n === "quot") return w;
+    if (!(n in PLINY_ENT)) throw new Error("plinyTei: an entity the table does not know, &" + n + ";");
+    return PLINY_ENT[n];
+  });
+  // the P4 tree, renamed to the CTS form
+  x = x.replace(/<div1 type="book" n="([^"]+)">/g, '<div type="textpart" subtype="book" n="$1">')
+    .replace(/<div2 type="chapter" n="([^"]+)">/g, '<div type="textpart" subtype="chapter" n="$1">')
+    .replace(/<\/div[12]>/g, "</div>");
+  if (/<div[12]\b/.test(x)) throw new Error("plinyTei: a P4 division of another kind is left");
+  /* FIVE CHAPTER NUMBERS THAT DROP A DIGIT, in the attribute and in the head alike — each stands
+     between its true neighbours (7.16, [17], 7.18), so the number is certain: [book, printed, true]. */
+  for (const [bk, from, to] of [[7, "7", 17], [16, "60", 66], [16, "8", 84], [27, "11", 111], [34, "3", 31]]) {
+    const at = x.indexOf('<div type="textpart" subtype="book" n="' + bk + '">');
+    const end = x.indexOf('subtype="book"', at + 40);
+    const re = new RegExp('<div type="textpart" subtype="chapter" n="' + (to - 1) + '">[\\s\\S]*?<div type="textpart" subtype="chapter" n="(' + from + ')">');
+    const seg = x.slice(at, end < 0 ? x.length : end);
+    const m = re.exec(seg);
+    if (!m) throw new Error("plinyTei: book " + bk + " has no chapter " + from + " after " + (to - 1) + " to renumber");
+    const fixed = seg.slice(0, m.index) + m[0].replace(/n="\d+">$/, 'n="' + to + '">') + seg.slice(m.index + m[0].length);
+    x = x.slice(0, at) + fixed + x.slice(at + seg.length);
+  }
+  // the Greek, out of beta code; a run that will not compose stays as it is
+  x = x.replace(/(<foreign lang="greek">)([^<]*)(?=<\/foreign>)/g, (w, open, t) => {
+    // a capital's marks stand BEFORE it here, starred (TLG) or not (")Afhliw/ths", "(Rw/mh")
+    const got = betaGreek(t.replace(/\*([()\/\\=|+]+)([a-z])/gi, "*$2$1").replace(/(^|[^A-Za-z])([()\/\\=|+]+)([A-Z])/g, "$1$3$2"));
+    if (got == null) { c.greekLeft.push(t.trim()); return w; }
+    c.greek++;
+    return open + got;
+  });
+  // the four tables: a row to a line, cells divided by a spaced en dash
+  x = x.replace(/<table>([\s\S]*?)<\/table>/g, (w, inner) => {
+    c.tables++;
+    const rows = [...inner.matchAll(/<row\b[^>]*>([\s\S]*?)<\/row>/g)].map((r) =>
+      [...r[1].matchAll(/<cell\b[^>]*>([\s\S]*?)<\/cell>/g)].map((m) => m[1].trim()).filter(Boolean).join(" – "));
+    return "<lb/>" + rows.filter(Boolean).join("<lb/>") + "<lb/>";
+  });
+  // a chapter head goes; a note it carries moves to the start of the next paragraph
+  let pending = "";
+  x = x.replace(/<head>([\s\S]*?)<\/head>|<p\b[^>]*>/g, (w, head) => {
+    if (head === undefined) { const out = w + pending; pending = ""; return out; }
+    const notes = head.match(/<note\b[^>]*>[\s\S]*?<\/note>/g) || [];
+    c.headNotes += notes.length;
+    pending += notes.join("");
+    return "";
+  });
+  if (pending) throw new Error("plinyTei: a head's note found no paragraph after it");
+  // the printer's line-end hyphens: the vocabulary is the file's own running text
+  const plain = x.slice(x.indexOf("<body")).replace(/<pb\b[^>]*>/g, "").replace(/<[^>]+>/g, " ");
+  const hy = new Map(), pl = new Map();
+  for (const line of plain.split("\n")) {
+    const ws = line.trim().split(/\s+/);
+    ws.forEach((w, k) => {
+      if (k === ws.length - 1 && /-$/.test(w)) return;
+      const t = w.toLowerCase().replace(/^[^a-zæœ]+|[^a-zæœ]+$/g, "");
+      if (/^[a-zæœ]+(-[a-zæœ]+)+$/.test(t)) hy.set(t, (hy.get(t) || 0) + 1);
+      else if (/^[a-zæœ]+$/.test(t)) pl.set(t, (pl.get(t) || 0) + 1);
+    });
+  }
+  // (an inline tag may open between the halves, "Dic-\n<hi rend="ital">tionary"; it is kept)
+  x = x.replace(/([A-Za-zæœÆŒ]+)-[ \t]*(?:\n\s*(?:<pb\b[^>]*>\s*)?|<pb\b[^>]*>\s*)((?:<(?:hi|foreign|placeName|date)\b[^>]*>)*)([a-zæœ]+)/g, (w, a, tags, b) => {
+    const al = a.toLowerCase(), h = hy.get(al + "-" + b) || 0, p = pl.get(al + b) || 0;
+    const keep = h > p || (p === 0 && al.length >= 3 && b.length >= 3 && (pl.get(al) || 0) >= 2 && (pl.get(b) || 0) >= 2);
+    if (keep) { c.kept++; return a + "-" + tags + b; }
+    c.joined++;
+    return a + tags + b;
+  });
+  // before a capital the hyphen is the compound's ("Liby-\nEgyptians", "Anti-\nLibanus"): only the break goes
+  x = x.replace(/([A-Za-zæœÆŒ]+)-[ \t]*(?:\n\s*(?:<pb\b[^>]*>\s*)?|<pb\b[^>]*>\s*)(?=[A-ZÆŒ])/g, (w, a) => { c.kept++; return a + "-"; });
+  console.log("  plinyTei: " + c.greek + " Greek run(s) decoded from beta code, " + c.greekLeft.length +
+    " left as they stand; " + c.joined + " line-end word(s) rejoined, " + c.kept + " compound hyphen(s) kept; " +
+    c.headNotes + " note(s) carried down from a chapter head; " + c.tables + " table(s) set as lines");
+  if (c.greekLeft.length) console.log("    beta code left: " + c.greekLeft.slice(0, 12).join(" | ") +
+    (c.greekLeft.length > 12 ? " …" : ""));
+  return x;
+}
+
 /* THE FEDERALIST'S TWO NUMBERINGS (Nov 2026) — see the `federalist-papers` entry. Dawson's numbers in his order
    (the newspapers'), and beside each the modern (M'Lean's) number, checked against the opening words of Project
    Gutenberg's modern-numbered ebook 1404. His XXXI is modern 32 and 33 in one; he has no LXXVII. */
@@ -1627,6 +1713,114 @@ const FEDERALIST_DAWSON = [...Array.from({ length: 76 }, (_, i) => i + 1), 78, 7
 const FEDERALIST_MODERN = FEDERALIST_DAWSON.map((d) =>
   d <= 28 || d >= 78 ? String(d) : d === 29 ? "30" : d === 30 ? "31" : d === 31 ? "32–33" : d === 35 ? "29" : String(d + (d <= 34 ? 2 : 1)));
 
+/* GIBB'S IBN BATTUTA (1929): the printing's own type, read before the vote (`ocr.tokenFix`, see .claude/ocr-vote.js).
+   1. THE st AND ct LIGATURES. Each scan misreads them its own way: the Internet Archive's as a capital St at the head
+      of a word ("Stay", "Still") or é & ¢ € before the t ("moét", "diari&t", "san¢tuaries", "distri€t") or tt
+      ("mutt"); Kerala's as Sl, ft, fl, dl ("Slay", "moft", "mufl", "Condlantine"); the Digital Library of India's as
+      Al, ^, ft, fr ("Alay", "^ill", "diftrift", "frreet"). A token that is not a word is read through every
+      combination of its candidate glyphs and taken only where EXACTLY ONE combination is a word; a capital St, Sl or
+      Al is lowered only mid-sentence (the token before ends no sentence) and only to a word.
+   2. THE ACCENTS on a name's long vowels ("qádí", "Abú"), which the scans read as a 4, an A inside a word, or ii:
+      read as the plain vowel; any other accented vowel the engines produce is stripped. */
+const BATTUTA_LIG = [["ft", ["st", "ct"]], ["fl", ["st"]], ["fr", ["st"]], ["^l", ["st"]], ["^", ["st", "ct"]],
+  ["é", ["s", "c"]], ["&", ["s", "c", "st", "ct"]], ["¢", ["c", "s"]], ["€", ["c", "s"]], ["£", ["s", "st"]], ["tt", ["st"]], ["dl", ["st"]]];
+function battutaToken(t, prev, isWord, lex) {
+  /* 0. A CHAPTER'S DROP CAPITAL, which the first scan alone misreads ("Arter", "Wuewn", "Tue"): left to the vote, the
+     other scans' reading was inserted after the token BEFORE it — the last word of the chapter before. */
+  const DROP = { Arter: "After", Arrer: "After", Wuewn: "When", WuEN: "When", Tur: "The", Tue: "The", Firreen: "Fifteen" };
+  if (!prev && DROP[t]) return DROP[t];
+  if (prev === "I" && t === "terr") return "left";
+  const m = /^([^A-Za-zÀ-ɏ^&¢€£]*)(.*?)([^A-Za-zÀ-ɏ&£]*)$/.exec(t);
+  if (!m || !m[2]) return t;
+  let c = m[2];
+  const word = (w) => /^[A-Za-z’'-]+$/.test(w) && w.split("-").every((p) => !p || isWord(p));
+  /* a word broken at a line end reaches here joined by "-" and a soft hyphen: read the ligature on the joined
+     word, and keep the break (for the engine's dehyphen to judge) unless a ligature was read */
+  const broken = c.includes("-\u00ad"), whole = c.replace(/-\u00ad/g, "");
+  if (broken && !word(whole)) c = whole;
+  if (!word(c)) {
+    // every combination of the candidate glyphs (at most 6 sites)
+    const sites = [];
+    for (let i = 0; i < c.length; i++) for (const [g, alts] of BATTUTA_LIG) if (c.startsWith(g, i)) sites.push({ i, g, alts });
+    if (sites.length && sites.length <= 6) {
+      const got = new Set();
+      const walk = (k, at, acc) => {
+        if (k === sites.length) { const w = acc + c.slice(at); if (word(w)) got.add(w); return; }
+        const s = sites[k];
+        if (s.i < at) return walk(k + 1, at, acc);
+        walk(k + 1, at, acc);                                  // this site read as printed
+        for (const a of s.alts) walk(k + 1, s.i + s.g.length, acc + c.slice(at, s.i) + a);
+      };
+      walk(0, 0, "");
+      got.delete(c);
+      if (got.size === 1) c = [...got][0];
+    }
+  }
+  if (broken && c === whole) c = m[2];
+  // the ligature read as a capital inside a capitalised word ("ConStantinople", "MoSt High", "WeStern")
+  if (/^[A-Z][a-z]+S[tl][a-z]/.test(c)) { const v = c.replace(/(?<=[a-z])S[tl](?=[a-z])/g, "st"); if (word(v) || !word(c)) c = v; }
+  // the ligature read as a capital INSIDE a word ("moSt", "firSl", "manufaCtured", "diSlrift")
+  if (/^[a-z]+[A-Z]/.test(c)) {
+    const low = c.replace(/S[lf](?=[a-z])/g, "st").toLowerCase(), low2 = low.replace(/ft/g, "ct");
+    if (word(low)) c = low; else if (word(low2)) c = low2;
+  }
+  // the article's hyphen lost before a capital ("alMarqab", "azZahir", "Abu’lHasan")
+  c = c.replace(/(^|[’'‘])(al|az|ar|as|an|ad|at|ash|l)(?=[A-Z][a-z])/, "$1$2-");
+  // a capital St / Sl / Al mid-sentence is the ligature at the head of a lower-case word
+  const mid = prev && !/[.!?]["”’)\]]*$/.test(prev) && !/^["“‘(]/.test(m[1]);
+  const cap = /^(St|Sl|Al)([a-z][a-z’']*)$/.exec(c);
+  if (cap && mid && isWord("st" + cap[2]) && !(cap[1] === "Al" && isWord(c))) c = "st" + cap[2];
+  else if (cap && cap[1] !== "St" && !isWord(c) && isWord("st" + cap[2])) c = "St" + cap[2];
+  // the accents
+  if (/[A-Za-z]/.test(c)) {
+    c = c.replace(/A4|4A/g, "a").replace(/(?<=[A-Za-z])4(?=[A-Za-z’']|$)/g, "a").replace(/^4(?=s-)/, "a").replace(/^4(?=[a-z]{2})/, "A")
+      // an italic l read as a slash ("a/-Fadgir", "maha/lla")
+      .replace(/^a\/-/, "al-").replace(/(?<=[a-z])\/(?=[a-z])/g, "l").replace(/(?<=[a-z])A(?=[a-z’']|$)/g, "a").replace(/^([A-Z])A(?=[a-z])/, "$1a");
+    if (/^[A-Z]/.test(c) && /ii/.test(c) && !isWord(c)) c = c.replace(/ii/g, "u");
+    c = c.normalize("NFD").replace(/[̀-ͯ]/g, "").normalize("NFC");
+  }
+  /* 3. AN ACCENT READ AS A CONSONANT (second pass, `lex` = every witness's tokens counted): the DLI's scan reads á
+     as d ("Hijdz", "qddi"), ī as f ("ad-Dfn"), Kerala's ī as l ("Dln"), any of them ū as ii, and now and then ā as e
+     ("Jalel"). Inside a token that is not a word, a d, f or l standing between two consonants, or an ii, becomes the
+     vowel where the scans print that form at least twice; an e only where they print the other form more often. */
+  if (lex && /[A-Za-z]/.test(c) && !word(c)) {
+    const cons = (ch) => !!ch && /[bcdfghjklmnpqrstvwxyz‘’']/i.test(ch);
+    const n = (w) => lex.get(w) || 0;
+    for (let round = 0; round < 3 && !word(c); round++) {
+      let best = null, bn = 0;
+      for (let i = 0; i < c.length; i++) {
+        const ch = c[i];
+        let v = null, need = 2;
+        if (/[dfl]/.test(ch) && i > 0 && cons(c[i - 1]) && (i === c.length - 1 || cons(c[i + 1]))) v = c.slice(0, i) + (ch === "d" ? "a" : "i") + c.slice(i + 1);
+        else if (ch === "d" && i > 0 && cons(c[i - 1]) && i < c.length - 1 && !cons(c[i + 1])) v = c.slice(0, i) + "a" + c.slice(i + 1), need = Math.max(2, n(c) + 1);
+        else if (ch === "i" && c[i + 1] === "i") v = c.slice(0, i) + "u" + c.slice(i + 2);
+        else if (ch === "e" && i > 0 && cons(c[i - 1]) && (i === c.length - 1 || cons(c[i + 1]))) v = c.slice(0, i) + "a" + c.slice(i + 1), need = n(c) + 1;
+        if (v && n(v) >= need && n(v) > bn) { best = v; bn = n(v); }
+      }
+      if (!best) break;
+      c = best;
+    }
+    /* a lower-case term (Gibb sets them in italic: "khdngah", "fitydn", "bdlisht") seldom recurs, so lex cannot vouch
+       for it: a d between two consonants of a lower-case token that is not a word is read as the vowel unsupported —
+       but not after n, r, l or d, where English joins a d to the next consonant ("hundredweights", "a land") */
+    if (/^[a-z]/.test(c) && !word(c)) c = c.replace(/(?<=[bcfghjkmpqstvwxyz])d(?=[bcfghjklmnpqrstvwxyz])/g, "a");
+  }
+  // a raised note figure read as ? after a comma or a stop ("Taashifin,?")
+  // and a note figure read as ^ ™ % _ or \ after a word or its stop ("among^", "Christians.™")
+  return m[1] + c + m[3].replace(/^([,;.:])\?$/, "$1").replace(/[\^™%_\\]+/g, "");
+}
+
+/* War and Peace's seventeen divisions, as the Gutenberg text heads them; the chapter counts were read off the text
+   and `extractWarPeace` checks them on every run. */
+const WP_PARTS = (() => {
+  const heads = ["Book One: 1805", "Book Two: 1805", "Book Three: 1805", "Book Four: 1806", "Book Five: 1806–07",
+    "Book Six: 1808–10", "Book Seven: 1810–11", "Book Eight: 1811–12", "Book Nine: 1812", "Book Ten: 1812",
+    "Book Eleven: 1812", "Book Twelve: 1812", "Book Thirteen: 1812", "Book Fourteen: 1812", "Book Fifteen: 1812–13",
+    "First Epilogue: 1813–20", "Second Epilogue"];
+  const counts = [28, 21, 19, 16, 22, 26, 13, 22, 23, 39, 34, 16, 19, 19, 20, 16, 12];
+  let from = 1;
+  return heads.map((label, i) => { const p = { n: i + 1, label, from, to: from + counts[i] - 1 }; from = p.to + 1; return p; });
+})();
 const BOOKS = {
   "seneca-letters": {
     title: "Letters from a Stoic",
@@ -3979,6 +4173,115 @@ const BOOKS = {
       sourceName: "Perseus Digital Library",
       sourceUrl: "https://scaife.perseus.org/library/urn:cts:greekLit:tlg0086.tlg010/",
     },
+  },
+
+  "aristotle-politics": {
+    title: "Politics",
+    subtitle: "A Treatise on Government",
+    author: "Aristotle",
+    translator: "William Ellis",
+    edition: "Everyman's Library, J. M. Dent & Sons, London, 1912",
+    written: "c. 335–323 BCE",
+
+    /* ---------- THE LICENCE, and why this translation rather than Jowett's ----------
+       Ellis's translation was first printed in 1776, so it is public domain on every rule there is, and
+       so is the work under it. JOWETT'S WAS THE ONE WANTED, and it is not complete anywhere this importer
+       can read: Wikisource's scan-backed copy (Index:Aristotle's Politics.djvu, the Clarendon printing of
+       1920) has its pages proofread through Book I only — 43 of the scan's 381 pages exist, and the work
+       page links no Book — and a second Jowett page, "The Politics (translated by Jowett)", has been
+       deleted. Asked of the wiki, not read off a banner, on 2026-12-03. Project Gutenberg was down for
+       maintenance the same day, so its copy could not be weighed either. When Jowett is whole on the wiki
+       this entry should be moved to him: he carries the chapter-and-section numbers in his margin.
+
+       THE PROVENANCE IS SECOND-HAND, and the wiki says so in its own banner: `Politics (Ellis)` was copied
+       from Project Gutenberg's ebook of the 1912 Everyman printing rather than transcribed from a scan.
+       The Everyman printing's introduction is A. D. Lindsay's (he died in 1952) and is not taken — the
+       front matter below is authored here, as every book's is.
+
+       NO GREEK. The Greek on Perseus is W. D. Ross's Oxford text, printed in 1957, which clears neither
+       the pre-1929 rule nor life-plus-seventy, so although both sides would state Bekker pages there is
+       no Greek here to set beside them. The modern translations — Rackham's Loeb (1932), Barker's (1946), Lord's (1984), Reeve's (1998) — are in
+       copyright and named for the reason the Ethics names Irwin, Crisp and Rowe. */
+    rights:
+      "Public domain everywhere: William Ellis's translation was first published in 1776, and the text " +
+      "here is that of the Everyman's Library printing of 1912, taken from Wikisource, which copied it " +
+      "from Project Gutenberg rather than from a scan. Aristotle's own text is some twenty-three centuries " +
+      "old. The introduction to the 1912 printing is not reproduced. (The modern translations by H. " +
+      "Rackham, 1932, Ernest Barker, 1946, Carnes Lord, 1984, and C. D. C. Reeve, 1998, are still in " +
+      "copyright and are not used here.)",
+    reFixes: [
+      /* Gutenberg set Homer's lines (Agamemnon to the Greeks) with a line break inside "To dogs and |
+         vultures", which the verse pass would keep as a <br>: joined into one line, as the book's other
+         loose quotations stand (Book II's "When good and bad do equal honours share."). A reFix returns
+         its text literally, so the passage is written out whole. */
+      [/(<\/p>)\s*("Whoe'er I know shall shun th' impending fight,)\s+To dogs and\s+(vultures soon shall be a prey;)\s+(For death is mine\.\s*\. \. \.")\s*(?=<p>)/g,
+       "</p>\n\"Whoe'er I know shall shun th' impending fight, To dogs and vultures soon shall be a prey; " +
+       "For death is mine. . . .\"\n",
+       "Homer's lines in Book III, a line break inside 'To dogs and vultures' joined"],
+      /* A Gutenberg transcriber's note, not Ellis's words: the gap is kept, as an ellipsis in brackets. */
+      [/\s*\[\*\*\*tr\.: text is\s+unintelligible here\*\*\*\]\s*/g, " [\u2026] ",
+       "the transcriber's note '[***tr.: text is unintelligible here***]' in Book V, kept as a marked gap"],
+    ],
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Politics_(Ellis)",
+
+    /* THE FRONT MATTER — chapter 0, authored here. What a reader should be told before Book I: what the
+       work asks and answers, that it is lecture material whose order is argued over, what the famous
+       sentences in it are, and that the translation is eighteenth-century English with its own words for
+       Aristotle's. */
+    about: [
+      "<b>Politics</b> is Aristotle's inquiry into the <i>polis</i>, the self-governing city-state of the " +
+        "Greek world, and into what makes one good. It opens by arguing that the city exists by nature: " +
+        "households join into villages and villages into a city, which comes into being for the sake of " +
+        "life and continues for the sake of the good life — and a human being, who has speech and so can " +
+        "share a sense of the just and the unjust, is by nature an animal made to live in one. The same " +
+        "book contains Aristotle's defence of slavery as natural for some people, the part of the work " +
+        "most often read now for what it shows about its author's world.",
+      "Aristotle was born at Stagira in northern Greece in 384 BCE, spent some twenty years in Plato's " +
+        "Academy at Athens, tutored the young Alexander of Macedon, and returned to Athens in 335 to found " +
+        "his own school at the Lyceum; he died in 322. The <i>Politics</i> is generally taken to be " +
+        "teaching material from those years, at least in the form it has come down in, and it reads like " +
+        "it: it promises discussions it never reaches, and it breaks off in the middle of Book VIII. It is " +
+        "the sequel to the <i>Nicomachean Ethics</i>, also on this shelf, whose last pages hand the reader " +
+        "on to it.",
+      "Book II examines the ideal states proposed before him — chiefly Plato's in the <i>Republic</i> " +
+        "and the <i>Laws</i> — and the constitutions most admired in practice, Sparta, Crete and Carthage. " +
+        "Book III asks who a citizen is and sorts constitutions by whether one, a few or the many rule, " +
+        "and whether they rule for the common good or for themselves: kingship, aristocracy and the " +
+        "constitution Aristotle calls simply <i>politeia</i> on the one side, tyranny, oligarchy and " +
+        "democracy on the other. Books IV to VI turn to states as they actually are — which constitution " +
+        "suits which people, why a large middle class steadies a city, and, in Book V, what causes " +
+        "revolutions and how each kind of government is preserved. Books VII and VIII describe the best " +
+        "state and the education of its citizens. Whether the eight books were meant to stand in this " +
+        "order has long been disputed, and some editors have moved the last two to follow Book III.",
+      "The translation is William Ellis's, first published in 1776. It is eighteenth-century English and has its own " +
+        "words for Aristotle's: the <i>polis</i> is a 'city', the rule of a master over slaves is " +
+        "'herile' government, and <i>politeia</i> — Aristotle's name both for the good rule of the many " +
+        "and for any constitution at all — is, in Book III's list of the six, simply 'a state'. " +
+        "The text was copied onto Wikisource from Project Gutenberg rather than read from a scan of the " +
+        "1912 printing, and it carries no footnotes. The numbers in the margin are <i>Bekker numbers</i>, " +
+        "the page and column of Bekker's Berlin edition of 1831 by which Aristotle is cited everywhere " +
+        "(the <i>Politics</i> runs from 1252a to 1342b); the transcription sets them in square brackets, " +
+        "and a few pages go unmarked. The bold figures running through each book are its chapter numbers, as this " +
+        "edition sets them. There is no Greek column: " +
+        "the freely available digital Greek is a 1957 edition still in copyright.",
+    ],
+
+    chapterWord: "Book",
+    /* The eight Books are headed "BOOK I" … "BOOK VIII" and nothing else; a title is never composed. */
+    titleOf: (n) => "Book " + toRoman(n),
+    /* Typed onto the wiki from Gutenberg, so there is no prp-pages-output — Thucydides' gate. */
+    body: "plain",
+    /* The sections are BEKKER PAGES, which the Gutenberg transcription sets in square brackets — the unit
+       Aristotle is cited by, as in the Ethics. 199 of them; a page marked twice (1259b in Book I) is
+       dropped by the forward-only guard, and the few pages the transcription skips are simply not marked. */
+    sections: "bekkerbracket",
+    /* Each Book's chapters are wiki headings, `===CHAPTER IV===`, kept as bold figures; see cleanBody. */
+    wikiChapters: true,
+    // the Book's own `==BOOK I==` heading, which repeats the tab — after the chapter heads are read
+    dropHeadings: true,
+    page: (n) => "Politics (Ellis)/Book " + n,
+    chapters: Array.from({ length: 8 }, (_, i) => i + 1),
   },
 
   "sophocles-oedipus-rex": {
@@ -20452,6 +20755,112 @@ const BOOKS = {
   },
 
 
+  "pliny-natural-history": {
+    title: "Natural History",
+    // the work's own Latin title, as the Perseus header gives it
+    subtitle: "Naturalis Historia",
+    author: "Pliny the Elder",
+    translator: "John Bostock and H. T. Riley",
+    edition: "The Natural History of Pliny, translated by John Bostock and H. T. Riley, Henry G. Bohn, London, 1855",
+    written: "c. 77–79 CE",
+
+    /* ---------- THE TEXT, AND WHY ONLY THE ENGLISH ----------
+       Bostock and Riley's is the only complete English Natural History out of copyright with a clean
+       transcription: Perseus's `perseus-eng1` file (TEI P4, 37 book divisions, 2,601 chapters, 21,020
+       footnotes). Philemon Holland's of 1601 is free too but is in an early spelling and not in an open
+       structured edition; the Loeb (Rackham, Jones and Eichholz) is not in the open repository and is
+       not claimed free. NO LATIN COLUMN, measured rather than assumed: Perseus's Latin (Mayhoff's Teubner,
+       `perseus-lat2`) divides the books into chapters that are NOT Bostock's — book 3 has 26 against
+       31, book 29 six against 39, and every book differs — so pairing on the chapter would set passage
+       beside unrelated passage, and the Latin carries no section key the English shares. Polybius's
+       "an original for some books only" is no help here either; no book pairs. So the book is English
+       only and the front matter says so.
+
+       THE LICENCE: the translation was published by Henry G. Bohn in London from 1855 (the Perseus
+       header's date) and both translators died in the nineteenth century (Bostock in 1846, Riley in
+       1878, Wikipedia), so it is public domain on every ground.
+       Perseus's digital edition is CC BY-SA 4.0 under the canonical-latinLit repository's README, as
+       for every Perseus book on the shelf.
+
+       WHAT `plinyTei` PUTS RIGHT, each a fault the shared reader would ship in silence:
+       · TEI P4 DIVISIONS. The file is Perseus's oldest encoding — `<div1 type="book">` and `<div2
+         type="chapter">` — which teiBookChapters (it reads `subtype=` on a `<div>`) would not see at
+         all. They are renamed to the CTS form; nothing else about the tree changes.
+       · NAMED ENTITIES (`&aelig;` 6,170 times, `&mdash;` 5,028, and 38 others) are decoded; the file
+         is the only Perseus book here that is not Unicode. `&cdot;`, not an HTML name, is the printed
+         decimal point in the four tables ("87·9705") and becomes "·".
+       · THE GREEK IS BETA CODE (750 `<foreign lang="greek">`), decoded with the Satyricon's
+         `betaGreek`, capitals' marks moved after the letter as Apollodorus's are; a run that will not
+         compose is left as it stands and counted.
+       · THE PRINTER'S LINE-END HYPHENS. The file keeps the printed lines, and 1,237 words are broken
+         across them ("hea-<pb/>vens", "fre-\nquently"). A word is rejoined unless the file prints the
+         compound with its hyphen mid-line more often than closed up, or both halves are words of the
+         file and the closed form is not ("grey-headed") — the Erman rule.
+       · THE CHAPTER HEADS ("CHAP. 1. (1.)—WHETHER THE WORLD BE FINITE…") are capitals in the file and
+         would read as shouting; they are dropped, as Hamilton's summaries are from Strabo, and the
+         front matter says so. Fifty of them carry a footnote, which is carried down into the first
+         paragraph after the head rather than lost with it (the Ramayana's rule).
+       · FOUR TABLES, all inside notes (the planets' periods, their latitudes, two wind cards): one row
+         to a line, cells divided by a spaced en dash, since the reader has no table. */
+    rights:
+      "Public domain on every ground. Pliny wrote the Natural History in Latin in the first century CE. " +
+      "The English is the translation by John Bostock and H. T. Riley, published by Henry G. Bohn in " +
+      "London from 1855, so it is public domain in the United States as a pre-1929 publication; Bostock died in " +
+      "1846 and Riley in 1878, so it is also public domain wherever copyright lasts for the author's " +
+      "life plus seventy or a hundred years. The digital edition is prepared by the Perseus Digital " +
+      "Library at Tufts University and is released under a Creative Commons Attribution-ShareAlike 4.0 " +
+      "International licence. (The Loeb translation by H. Rackham, W. H. S. Jones and D. E. Eichholz is not used here.)",
+    sourceName: "Perseus Digital Library",
+    sourceUrl: "https://scaife.perseus.org/library/urn:cts:latinLit:phi0978.phi001/",
+
+    /* THE FRONT MATTER — chapter 0. Pliny's birthplace, dates, career, night writing, death and the
+       publication of the first ten books in 77 are from Wikipedia's articles on him and on the work
+       (read Dec 2026); the two quotations are this translation's, from the dedication; the translators'
+       dates from their articles; the book's contents and its notes from the file itself. */
+    about: [
+      "<b>The Natural History</b> is the largest single work to survive from the Roman Empire: " +
+        "thirty-seven books on everything Pliny counted as nature — the heavens, the lands and peoples " +
+        "of the known world, the human body, animals, trees and crops, the medicines drawn from plants " +
+        "and animals, and metals and stones, with what Romans made of them. What it describes, Pliny " +
+        "tells Titus in the dedication, is “the nature of things, and life as it actually exists”. " +
+        "The book became the model for the encyclopedias that came after it.",
+      "Gaius Plinius Secundus was born at Como in 23 or 24 CE, commanded cavalry on the Rhine, and " +
+        "rose under the emperor Vespasian, whose friend he was, to a run of senior posts. He did his " +
+        "writing at night, around the day's official work — “life properly consists in being " +
+        "awake”, he says. The Natural History was the last of seven " +
+        "works and the only one to survive. He dedicated it to Vespasian's son Titus and published the " +
+        "first ten books in 77. He was commanding the fleet at Misenum when Vesuvius erupted in 79, " +
+        "crossed the bay to help those stranded under it, and died at Stabiae; the rest of the work " +
+        "was published after his death by his nephew, Pliny the Younger.",
+      "Book 1 in this edition is the dedication to Titus alone; the table of contents and the lists " +
+        "of authorities that follow it in the Latin are not translated. Books 2 to 6 cover the " +
+        "universe and the geography of the world; 7, human beings; 8 to 11, land animals, fish, birds " +
+        "and insects; 12 to 19, trees, vines, crops and gardens; 20 to 32, the medicines made from " +
+        "plants and animals; and 33 to 37, metals, painting, stone and sculpture, and gems. Pliny " +
+        "collects far more than he tests, and much of what he reports is hearsay, but he names the " +
+        "writers he took it from, many of whose books are lost.",
+      "The translation is John Bostock and H. T. Riley's, published by Henry G. Bohn in London from " +
+        "1855. The notes are theirs, many thousands of them, a few signed “B.” for Bostock; they " +
+        "measure Pliny against the science of their own day and against the French editors of the " +
+        "Latin, Lemaire and Ajasson. The small figures in the text are this edition's chapter " +
+        "numbers, an older division than the one modern scholars cite by. The short title the " +
+        "translators set at the head of each chapter is not carried, and there is no Latin column: the " +
+        "Latin text available to the shelf divides the books into different chapters and cannot be " +
+        "set beside this English. The translators quote Greek often; two dozen of those words are " +
+        "shown in the letters the digital transcription writes them in, because the accents it gives " +
+        "them correspond to no Greek that could be printed.",
+    ],
+
+    source: "tei",
+    url: "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-eng1.xml",
+    layout: "chaptered",
+    chapterWord: "Book",
+    chapters: Array.from({ length: 37 }, (_, i) => i + 1),
+    // the dedication that is the whole of book 1 here, kept as chapter 0 (Livy's `pr`)
+    preface: "dedication",
+    teiRaw: (xml) => plinyTei(xml),
+  },
+
   "diodorus-library": {
     title: "The Library of History",
     // the work's own Greek title, as Perseus's three editions give it
@@ -24256,6 +24665,80 @@ const BOOKS = {
     minChars: 3000,
   },
 
+  "tolstoy-war-and-peace": {
+    title: "War and Peace",
+    subtitle: "Война и мир",
+    author: "Leo Tolstoy",
+    translator: "Louise and Aylmer Maude",
+    edition:
+      "Translated by Louise and Aylmer Maude (first published by Oxford University Press, 1922–23); Project " +
+      "Gutenberg's transcription, which does not name the printing it was made from",
+    /* Tolstoy began the novel in 1863; it came out in parts in the Russian Messenger from 1865 and as a book in
+       1868–69. `year` is the earliest year `written` states. */
+    written: "1863–1869",
+    year: 1863,
+
+    /* ---------- THE LICENCE ----------
+       Tolstoy died in 1910, so the Russian has long been free. The Maudes' translation was first published by
+       Oxford University Press in 1922–23 (a CiNii record of the World's Classics edition says "first published in
+       this translation 1922-1923"; Wikisource dates it 1922) — before 1929, so public domain in the United States.
+       Aylmer Maude lived 1858–1938 and Louise Maude 1855–1939 (Wikipedia, Wikisource's author pages and VIAF agree),
+       so it is out of copyright wherever the term is life plus seventy (since 2010) and NOT where it is life plus a
+       hundred (2039). Gutenberg's ebook 2600 does not say which printing it transcribes; its spelling is American
+       ("honor", "favorite"), so it is probably not the Oxford setting, and a revised printing of 1933 is recorded.
+       The rights box claims no more than that. gutenberg.org was down for maintenance when this was imported
+       (Dec 2026), so `url` names its pglaf mirror, the same file. */
+    rights:
+      "Public domain in the United States. Leo Tolstoy died in 1910, so the novel itself has long been out of " +
+      "copyright. Louise and Aylmer Maude's English translation was first published by Oxford University Press in " +
+      "1922–23, before 1929; Aylmer Maude died in 1938 and Louise Maude in 1939, so it is also out of copyright " +
+      "where copyright lasts for the translator's life plus seventy years or less, though not where it lasts longer. " +
+      "The text is Project Gutenberg's transcription, which does not say which printing it was made from.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/2600",
+    url: "https://gutenberg.pglaf.org/cache/epub/2600/pg2600.txt",
+    layout: "warpeace",
+
+    /* THE FRONT MATTER — chapter 0. Every quotation in it was found in this text. */
+    about: [
+      "<b>War and Peace</b> opens in a St. Petersburg drawing room in July 1805 — <i>Well, Prince, so Genoa and " +
+        "Lucca are now just family estates of the Buonapartes</i> — and ends, fifteen books and two epilogues " +
+        "later, in 1820. Between them lie Napoleon's wars with Russia: Austerlitz in 1805, the peace of Tilsit, " +
+        "the invasion of 1812, the battle of Borodino, the burning of Moscow and the French retreat. Through them " +
+        "Tolstoy follows a few families of the Russian nobility — the Rostóvs, the Bolkónskis and the Kurágins — " +
+        "and Pierre Bezúkhov, the awkward illegitimate son of a rich count, who inherits a fortune in the first book " +
+        "and spends the rest of the novel trying to find out how to live.",
+      "Leo Tolstoy (1828–1910) had served as an artillery officer in the Crimean War and had written about the " +
+        "siege of Sevastopol before he settled on his estate at Yásnaya Polyána, married, and began the book in " +
+        "1863. It came out in instalments in the Moscow journal the Russian Messenger from 1865, and as a book in " +
+        "1868–69. Real people walk through it beside the invented ones — Napoleon, the Emperor Alexander, Kutúzov, " +
+        "Speránski — and as it goes on the story gives more and more of its room to Tolstoy's own argument about " +
+        "history: that the great men who seem to direct events are carried by them. The second epilogue is that " +
+        "argument alone, an essay on power and free will with no characters in it at all.",
+      "This is the translation of Louise and Aylmer Maude, an English couple who had lived in Moscow, knew Tolstoy " +
+        "well, and translated much of his work; Louise did most of the fiction. It was first published in 1922–23. " +
+        "The novel's Russian nobles speak a great deal of French, and Tolstoy printed it in French; the Maudes give " +
+        "most of it in English and keep some, with a translation in a note — those notes, and a few others of " +
+        "theirs, are the 136 in the note folds here. An accent over a vowel in a Russian name (Pávlovna, Vasíli) " +
+        "marks the syllable that carries the stress; it is the translators' own aid and not a Russian letter.",
+      "The tabs run from 1 to 365 straight through, which is not how the novel is cited: each of the fifteen books " +
+        "and the two epilogues numbers its chapters from one, so each tab's title gives the book and the chapter. " +
+        "The text is Project Gutenberg's transcription, which does not say which printing it was made from; its " +
+        "spelling is American. There is no Russian column beside it.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 365 }, (_, i) => i + 1),
+    /* The printed division and chapter heads, the citation a reader needs; the chapters have no titles. */
+    titleOf: (n) => {
+      const p = WP_PARTS.find((x) => n >= x.from && n <= x.to);
+      const roman = (k) => [["L", 50], ["XL", 40], ["X", 10], ["IX", 9], ["V", 5], ["IV", 4], ["I", 1]]
+        .reduce((s, [r, v]) => { while (k >= v) { s += r; k -= v; } return s; }, "");
+      return p.label.replace(/:.*/, "") + ", Chapter " + roman(n - p.from + 1);
+    },
+    parts: WP_PARTS,
+    minChars: 600,
+  },
+
   "darwin-expression-of-emotions": {
     title: "The Expression of the Emotions in Man and Animals",
     author: "Charles Darwin",
@@ -25138,6 +25621,159 @@ const BOOKS = {
         [76, 12], [87, 13], [95, 14], [98, 15], [104, 16], [115, 17], [118, 18], [124, 19], [134, 20], [137, 21],
         [140, 25], [152, 26], [158, 27], [168, 28], [177, 31], [192, 32], [199, 35], [206, 36], [211, 37], [217, 39],
         [229, 46], [239, 47], [247, 48], [260, 49], [274, 50]],
+    },
+  },
+
+  "ibn-battuta-travels": {
+    title: "The Travels of Ibn Battuta",
+    subtitle: "Travels in Asia and Africa, 1325–1354",
+    author: "Ibn Battuta",
+    translator: "H. A. R. Gibb",
+    edition: "Ibn Battuta: Travels in Asia and Africa, 1325–1354, translated and selected by H. A. R. Gibb, The Broadway Travellers, George Routledge & Sons, London, 1929",
+    // Ibn Juzayy's colophon: the dictation was finished on 3 Dhu'l-hijja 756, 9 December 1355 (p. 339 of the printing)
+    written: "1355",
+    year: 1355,
+
+    /* ---------- THE LICENCE, WITH A LIMIT TO STATE ----------
+       Gibb published this selection in London in 1929 (the Broadway Travellers; the title page of the 1963
+       impression reads "First published in this Series 1929", and two of the three scans are copies of 1929), so
+       it entered the United States public domain on 1 January 2025. Sir Hamilton Gibb died in 1971, so on life
+       plus seventy it is in copyright until the end of 2041 — the rights line says so, as Ross's Ethics does.
+       His COMPLETE translation for the Hakluyt Society (1958–1971, finished by C. F. Beckingham, 1994) and the
+       modern selections (Mackintosh-Smith, 2002) are in copyright and must not be used.
+
+       NO TRANSCRIPTION EXISTS (Dec 2026): neither Wikisource nor Gutenberg holds Gibb's 1929 volume. Read by the
+       `ocrvote` layout off THREE archive.org scans of the one setting: the Internet Archive's own copy of the
+       fifth impression (1963, Michigan State's) as the primary, Kerala's copy of 1929 and the Digital Library of
+       India's of 1929. The printing sets st and ct as LIGATURES, which every scan misreads its own way ("Stay",
+       "Slay", "Alay" for stay; "moét", "moft", "mo^" for most; "diftrift", "distri€t" for district), and puts an
+       accent on every long vowel of a name ("qádí", "Abú"), which the scans read as a, A, 4, d or ii. `tokenFix`
+       reads both before the vote: a ligature only where the token is not a word and exactly one reading of its
+       ligatures is; a capital St/Sl/Al only mid-sentence; an accented vowel as the plain one. Gibb's endnotes (pp.
+       341–384), his introduction and the two indexes are not taken; the raised note figures are dropped. */
+    rights:
+      "Public domain in the United States: H. A. R. Gibb published this translation in London in 1929, and " +
+      "works published that year entered the American public domain in 2025. Gibb died in 1971, so where " +
+      "copyright lasts for the author's life plus seventy years it remains in copyright until the end of 2041. " +
+      "Ibn Battuta's Arabic is nearly seven centuries old. Gibb's introduction, notes and indexes are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/travelsinasiaafr0000ibnb",
+
+    about: [
+      "<b>Ibn Battuta</b> — Abu Abdallah Muhammad ibn Battuta, born at Tangier in 1304 into a family of " +
+        "judges of the Berber tribe of the Luwata — set out alone in June 1325, aged twenty-one, to make the " +
+        "Pilgrimage to Mecca. He came home to Morocco twenty-four years later, having travelled through North " +
+        "Africa, Egypt, Syria, Arabia, Iraq and Persia, down the coast of East Africa, across Anatolia and the " +
+        "steppe of the Golden Horde to Constantinople, through Central Asia and Afghanistan to India, where he " +
+        "served the Sultan of Delhi as a judge for some eight years, and on to the Maldives, Ceylon, Bengal, " +
+        "Sumatra and China. After his return he crossed to Granada, and then the Sahara to the empire of Mali. " +
+        "He died in Morocco in 1368 or 1369.",
+      "<b>The book was dictated, not written.</b> At Fez his stories met with disbelief, but the Sultan of " +
+        "Morocco, Abu Inan, had a secretary of his court, Muhammad ibn Juzayy, take them down. Ibn Juzayy " +
+        "finished in December 1355. He added verses and ornate passages of his own, and in places borrowed from " +
+        "the twelfth-century traveller Ibn Jubayr. Where he speaks in his own voice the text says \"Ibn Juzayy " +
+        "adds\", and those passages are kept here. The result is a traveller's memoir more than a geography: a record of the courts, saints, " +
+        "scholars, markets and customs of the Islamic world at its widest extent, and of one generous, devout and " +
+        "restless man who moved through it.",
+      "<b>This is a selection, as Gibb made it.</b> He chose the passages for the Broadway Travellers series " +
+        "and left much of the work out. His two Books and fourteen chapters follow the journeys in order. Book I " +
+        "runs from Tangier through Arabia, Persia, Anatolia, the Golden Horde, Constantinople and Central Asia to " +
+        "the Indus, and Book II from India to the Maldives, China, Granada and Mali. Gibb's own words in square brackets gloss a name or supply a date: Tilimsan " +
+        "[Tlemsen], or 725 [14th June, 1325].",
+      "H. A. R. Gibb (1895–1971) was a Scottish scholar of Arabic, then a lecturer at the School of Oriental " +
+        "Studies in London and later a professor at Oxford and at Harvard. He made this translation afresh from " +
+        "the Arabic text edited by Defrémery and Sanguinetti and published it in 1929. He later began a " +
+        "translation of the whole work for the Hakluyt Society, which was completed after his death.",
+      "<b>How this text was made.</b> No transcription of Gibb's translation exists, so Folio read it off " +
+        "three scans of the printing, comparing their machine readings (OCR) word by word and taking, where they " +
+        "disagree, the reading that is an English word. Every word comes from one of the scans and none is " +
+        "supplied, but a misreading that is itself a real word can survive. The printing marks the long vowels " +
+        "of Arabic names with an accent (qádí, Abú), which the machine readings could not read reliably, so the " +
+        "names are given without them. Gibb's introduction, his notes and the indexes are not included.",
+    ],
+
+    /* WHAT THE VOTE COULD NOT SETTLE (Dec 2026), from book-spell's list and a scan for ligature residue, each read
+       against the three scans: a ligature all of them misread, or misread to two different words. */
+    reFixes: [
+      [/\breft\b/g, "rest", "the st ligature read as ft, which is also a word (all ten are rest)"],
+      [/\bfaft\b|\bfait\b(?= for ten)/g, "fast", "the st ligature; fast and fact are both words"],
+      [/\bcontraft\b/g, "contract", "the ct ligature"],
+      [/\bcleaneft\b/g, "cleanest", "the st ligature"],
+      [/\bpafturages\b/g, "pasturages", "the st ligature"],
+      [/\blarged\b/g, "largest", "the st ligature read as d"],
+      [/\bdistri[@d]/g, "district", "the ct ligature"],
+      [/\bfiril\b/g, "first", "the st ligature read as il"],
+      [/\binjuilice\b/g, "injustice", "the st ligature read as il"],
+      [/\bcuilom\b/g, "custom", "the st ligature read as il"],
+      [/\bseetarians\b/g, "sectarians", "c read as e"],
+      [/\badts\b/g, "acts", "the ct ligature read as dt"],
+      [/\bromenade\b/g, "promenade", "the first letter lost"],
+      [/\bterritiries\b/g, "territories", "o read as i"],
+      [/\bvogayes\b/g, "voyages", "letters transposed in the vote"],
+      [/\bourney\b/g, "journey", "the first letter lost"],
+      [/\boland of riotous\b/g, "a land of riotous", "a space lost (the scans read a land, aland, oland)"],
+      [/\buprig t\b/g, "upright", "a letter lost"],
+      [/\b3ist May\b/g, "31st May", "1 read as i"],
+      [/\bMaidive/g, "Maldive", "l read as i in two scans"],
+      [/\bMilidna\b/g, "Miliana", "the accent read as d"],
+      [/\bSard\b/g, "Sara", "Sará, the Golden Horde's capital: its accented a read as d, which makes a word (sard)"],
+      [/\bFrom Sar I set out\b/g, "From Sara I set out", "the accented a lost; the second scan reads Sara"],
+      [/\ba lately procession\b/g, "a stately procession", "the st ligature read as l; the first scan reads stately"],
+      [/\bcontra¢ted\b/g, "contracted", "the ct ligature: contracted and contrasted are both words (a debt)"],
+      [/\bsafecondu¢t\b/g, "safe-conduct", "the ct ligature in a compound broken at the line"],
+      [/\bfir&amp;(?= door)/g, "first", "the st ligature: first and firs are both words"],
+      [/\bfa&amp;(?= and then)/g, "fast", "the st ligature: fast and fact are both words"],
+      [/ _(?= )/g, "", "a speck read as an underscore"],
+      [/!_/g, "!", "a speck read as an underscore"],
+      [/ \\ (?=branches)/g, " ", "a speck read as a backslash"],
+      [/\[about \^d\.\]/g, "[about 5d.]", "the old-style 5 lost; read off the page image (p. 305)"],
+      [/\bU\^d Mahmud the Lun\b/g, "Usta Mahmud the Luri", "the st ligature and the accent; the first scan reads Usta Mahmid the Luri"],
+      [/\[#\.e\./g, "[i.e.", "i read as #"],
+      [/\bBatt(?:dta|fita|ita)\b/g, "Battuta", "the accent of Battúta read as d, fi or i"],
+      [/\bfun\/ \(/g, "funi (", "the italic i read as a slash; the third scan reads funi"],
+      [/\bqdadi\b/g, "qadi", "the accented a of qádí read as da"],
+      [/\bmithg(?:dd|dl)s\b/g, "mithqals", "q read as g, the accent as d"],
+      [/\bmahallla\b/g, "mahalla", "a doubled l"],
+      [/(\b|’)(al|az|l)(?=[A-Z][a-z])/g, "$1$2-", "the article's hyphen, lost where a line-end break was joined (Abu’l-Hasan, al-Marqab)"],
+      [/\b(under|flag|down)St(and|ones|ream)\b/g, "$1st$2", "the st ligature read as a capital after a line-end break"],
+      [/\bfirSl\b/g, "first", "the st ligature"],
+      [/\binJunctions\b/g, "injunctions", "a capital J inside the word"],
+      [/\btJzbeg\b/g, "Uzbeg", "U read as tJ"],
+      [/\bHarm ar-Rashid\b/g, "Harun ar-Rashid", "the accented u read as m, which makes a word"],
+      [/\bthe Nubo \[Nubians\]/g, "the Nuba [Nubians]", "a read as o"],
+      [/\bKhanBaliq\b/g, "Khan-Baliq", "the hyphen lost at a line end"],
+      [/\bmithgals\b/g, "mithqals", "q read as g"],
+      [/\bgumizz\b/g, "qumizz", "q read as g"],
+      [/\bKhan-Balig\b/g, "Khan-Baliq", "q read as g"],
+      [/\bal-Fagih\b/g, "al-Faqih", "q read as g"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 14 }, (_, i) => i + 1),
+    /* TRANSCRIBED: the contents page (p. v) names Gibb's chapters by their numerals alone, and so does each head;
+       no title is composed for them. */
+    titleOf: (n) => "Chapter " + ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV"][n - 1],
+    parts: [
+      { n: 1, from: 1, to: 5, t: "Book I" },
+      { n: 2, from: 6, to: 14, t: "Book II" },
+    ],
+    minChars: 1500,
+    ocr: {
+      witnesses: [
+        { url: "https://archive.org/download/travelsinasiaafr0000ibnb/travelsinasiaafr0000ibnb_djvu.xml", from: 57, to: 362 },
+        { url: "https://archive.org/download/pli.kerala.rare.27987/pli.kerala.rare.27987_djvu.xml", from: 49, to: 353 },
+        { url: "https://archive.org/download/dli.ernet.16353/16353-Ibn%20Battuta%20Travels%20In%20Asia%20And%20Africa_djvu.xml", from: 53, to: 358 },
+      ],
+      // notSign: Kerala's and the DLI's scans set a line-end hyphen as ¬; caretLig: the DLI's reads a ligature as ^
+      opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^(BOOK|CHAPTER)/i, notSign: true, caretLig: true },
+      // the dictionary knows these, and in this book each is only ever a misreading (Rajah is the month Rajab)
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs", "Rajah"],
+      tokenFix: (t, prev, isWord, lex) => battutaToken(t, prev, isWord, lex),
+      // a rare name one accent misreading from a frequent one of the book takes it (Bijdya → Bijaya, Abii → Abu)
+      subs: [["d", "a"], ["ii", "u"], ["i", "u"], ["f", "i"], ["e", "a"]],
+      // the first witness's leaf on which each chapter opens (BOOK I … CHAPTER XIV)
+      starts: [[57, 1], [96, 2], [124, 3], [141, 4], [189, 5], [205, 6], [236, 7], [263, 8], [283, 9], [294, 10],
+        [304, 11], [323, 12], [333, 13], [339, 14]],
     },
   },
 
@@ -27401,6 +28037,52 @@ function cleanBody(h, noteIds, book, warn) {
      composing a proper place for them would be building an apparatus this edition does not have.
      Removal is BALANCED, because the heading div wraps an h2 and an edit link. Gated per book, like
      dropHeads: a heading worth dropping in this transcription is a heading worth keeping in another. */
+  /* A CHAPTER HEAD THAT IS A WIKI HEADING (Dec 2026, adding Ellis's Politics). The page is one Book, typed
+     onto the wiki from Project Gutenberg, and its chapters are `===CHAPTER IV===` headings — `<h3>` in an
+     mw-heading div. Each becomes a bold figure at the head of the paragraph that follows it, which is how
+     the Ethics shows its chapter numbers beside its Bekker pages (an empty paragraph holding only the figure
+     would be a blank line). The numeral is READ, never counted: forward-only, and a head that is not
+     "CHAPTER <roman>" is reported and left for `dropHeadings`, which runs next and takes the Book's own
+     `<h2>`. Gated on `wikiChapters`. */
+  if (book && book.wikiChapters) {
+    /* The parser's own table of contents, which a page of four or more headings gets from `action=parse`
+       (index.php's render does not emit it): "Contents" over "1 BOOK I · 1.1 CHAPTER I …", which arrived
+       as a quotation above the first sentence. Removed balanced, keyed on its id. */
+    for (let k = 0; k < 4; k++) {
+      const m = /<div\b[^>]*\bid="toc"[^>]*>/.exec(b);
+      if (!m) break;
+      const end = blockEnd(b, m.index, "div");
+      if (end < 0) { warn && warn("the wiki's contents box is unbalanced and was left in place"); break; }
+      b = b.slice(0, m.index) + b.slice(end);
+    }
+    let seq = 0, got = 0;
+    // the heading may carry its edit link after the </h3>, a span with no div inside it
+    b = b.replace(/<div class="[^"]*\bmw-heading3\b[^"]*"[^>]*>\s*<h3[^>]*>([\s\S]*?)<\/h3>(?:(?!<\/?div\b)[\s\S])*<\/div>(\s*<p>)?/g,
+      (whole, t, p) => {
+        const m = /^\s*CHAPTER\s+([IVXLC]+)\.?\s*$/i.exec(t.replace(/<[^>]*>/g, ""));
+        if (!m) { warn && warn("a heading that is not a chapter head: " + JSON.stringify(t)); return whole; }
+        const v = romanValue(m[1].toUpperCase());
+        if (v <= seq) { warn && warn("chapter " + v + " repeats or goes backwards — dropped"); return p || ""; }
+        if (v !== seq + 1) warn && warn("chapter " + v + " follows chapter " + seq);
+        seq = v; got++;
+        return "<p><b>" + v + "</b>" + (p ? " " : "</p>");
+      });
+    if (!got && warn) warn("no chapter heads found");
+  }
+  /* BEKKER PAGES IN SQUARE BRACKETS (Dec 2026, Ellis's Politics): the Gutenberg transcription sets them in the
+     running text — "[1253a]", the first one "[Bekker 1252a]". Read as the Ethics' `bekker` rule reads its
+     margin: a `bk-n` marker with the `data-n` sort key (page × 10, + 1 for column b), accepted only where it
+     moves the sequence FORWARD, so a page marked twice reopens nothing. A bracket that is not a page is
+     left alone. Gated on `sections: "bekkerbracket"`. */
+  if (book && book.sections === "bekkerbracket") {
+    let seq = 0;
+    b = b.replace(/\s*\[(?:Bekker\s+)?(\d{4})([ab])\]\s*/g, (whole, pg, col) => {
+      const n = +pg * 10 + (col === "b" ? 1 : 0);
+      if (n <= seq) { warn && warn("Bekker " + pg + col + " repeats or goes backwards — dropped"); return " "; }
+      seq = n;
+      return ' <span class="bk-n" data-n="' + n + '">' + pg + col + "</span> ";
+    });
+  }
   if (book && book.dropHeadings) {
     for (let k = 0; k < 400; k++) {
       const m = /<div class="[^"]*\bmw-heading\b[^"]*"[^>]*>/.exec(b);
@@ -32837,6 +33519,120 @@ function extractQuixote(text, book, warn) {
     out.chapters.push({ n: i + 1, html: html.join("\n") });
   });
   return out;
+}
+/* ---------- WAR AND PEACE — one plain-text Gutenberg file, Books One to Fifteen and two Epilogues ----------
+   (Dec 2026; `layout: "warpeace"`.) Don Quixote's path, with three things of its own:
+   · THE DIVISIONS ARE TWO-LEVEL AND THE CHAPTER NUMBERS RESTART IN EACH. Seventeen division heads ("BOOK ONE:
+     1805" … "BOOK FIFTEEN: 1812 - 13", "FIRST EPILOGUE: 1813 - 20", "SECOND EPILOGUE") stand flush left in the
+     body; the contents page sets the same words indented, so only a flush-left line is a head. Every "CHAPTER N"
+     must run I..k within its division with no gap, and the per-division counts must equal the entry's `parts`,
+     or the run warns — a head the rule misses would fold a chapter into the one before with nothing shorter.
+   · THE MAUDES' NOTES (translations of the French and German, and a few glosses) are set as indented blocks that
+     open on "*" below the paragraph that cites them, and the marker in the text is a bare "*" or "*(2)", "*(3)".
+     They are paired IN ORDER within the chapter and each marker must find a note: the count of each is checked,
+     per chapter, and a mismatch is warned rather than guessed.
+   · EVERY OTHER INDENTED BLOCK IS VERSE OR A LIST (sixteen of them: songs, Julie's and Pierre's verses, the guns of
+     Napoleon's disposition at Borodino) and is set line for line in a blockquote; consecutive ones share it. One is a
+     table — the French alphabet with Hebrew numerical values that gives Pierre his 666 — and is set as one. */
+function extractWarPeace(text, book, warn) {
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  let t = text.replace(/\r\n?/g, "\n");
+  const end = t.indexOf("*** END OF THE PROJECT GUTENBERG");
+  if (end < 0) warn("the Gutenberg end line was not found");
+  const start = t.search(/\nBOOK ONE: 1805\n/);
+  if (start < 0) throw new Error("the body's first head, BOOK ONE: 1805, was not found");
+  t = t.slice(start, end > 0 ? end : t.length);
+
+  const roman = (s) => {
+    const R = { I: 1, V: 5, X: 10, L: 50, C: 100 };
+    let n = 0;
+    for (let i = 0; i < s.length; i++) { const v = R[s[i]], w = R[s[i + 1]]; n += w > v ? -v : v; }
+    return n;
+  };
+  const DIV = /^(BOOK [A-Z]+: [0-9 \-]+|FIRST EPILOGUE: [0-9 \-]+|SECOND EPILOGUE)$/;
+  const CH = /^CHAPTER ([IVXLC]+)$/;
+  const c = { divisions: 0, paras: 0, verse: 0, tables: 0, notes: 0, marks: 0 };
+  const out = [];
+  const perDiv = [];
+  let cur = null;      // the chapter being filled
+  let div = 0, expectCh = 0;
+
+  const blocks = t.split(/\n[^\S\n]*\n/);
+  for (const blk of blocks) {
+    const ls = blk.split("\n").filter((l) => l.trim());
+    if (!ls.length) continue;
+    const one = ls.length === 1 ? ls[0].trim() : null;
+    if (one && DIV.test(ls[0])) {
+      div++; c.divisions++; perDiv.push(0); expectCh = 1; cur = null;
+      continue;
+    }
+    const m = one && ls[0] === one && CH.exec(one);
+    if (m) {
+      const k = roman(m[1]);
+      if (!div) throw new Error("a chapter head before the first division head");
+      if (k !== expectCh) warn("division " + div + ": CHAPTER " + m[1] + " where chapter " + expectCh + " was expected");
+      expectCh = k + 1;
+      perDiv[div - 1]++;
+      cur = { n: out.length + 1, div, k, blocks: [], notes: [] };
+      out.push(cur);
+      continue;
+    }
+    if (!cur) { warn("text before the first chapter of division " + div + ": " + JSON.stringify(one || ls[0]).slice(0, 80)); continue; }
+    const indented = ls.every((l) => /^\s/.test(l));
+    if (indented && /^\s*\*/.test(ls[0])) {
+      // a note: the marker's own "*" or "* (2)" goes, the rest is the note's text
+      const body = ls.map((l) => l.trim()).join(" ").replace(/^\*\s*(\(\d+\)\s*)?/, "");
+      cur.notes.push(esc(body));
+      c.notes++;
+      continue;
+    }
+    if (indented) {
+      const cells = ls.map((l) => l.trim().split(/\s{2,}/));
+      const grid = ls.length >= 4 && cells.every((r) => r.every((x) => /^[a-z]$|^\d+$/.test(x)));
+      if (grid) {
+        c.tables++;
+        cur.blocks.push({ kind: "table", html: '<div class="bk-table"><table>' +
+          cells.map((r) => "<tr>" + r.map((x) => "<td>" + esc(x) + "</td>").join("") + "</tr>").join("") +
+          "</table></div>" });
+        continue;
+      }
+      c.verse++;
+      cur.blocks.push({ kind: "verse", html: "<p>" + ls.map((l) => esc(l.trim().replace(/\s{2,}/g, " "))).join("<br>") + "</p>" });
+      continue;
+    }
+    c.paras++;
+    cur.blocks.push({ kind: "p", html: "<p>" + esc(ls.map((l) => l.trim()).join(" ")) + "</p>" });
+  }
+
+  const chapters = out.map((ch) => {
+    // consecutive verse blocks share one blockquote
+    const html = [];
+    for (let i = 0; i < ch.blocks.length; i++) {
+      const b = ch.blocks[i];
+      if (b.kind !== "verse") { html.push(b.html); continue; }
+      const run = [b.html];
+      while (ch.blocks[i + 1] && ch.blocks[i + 1].kind === "verse") run.push(ch.blocks[++i].html);
+      html.push("<blockquote>" + run.join("") + "</blockquote>");
+    }
+    let s = html.join("\n");
+    // the markers, in order: "*" or "*(2)" after a word, a stop or a quotation mark, or opening a line
+    let k = 0;
+    s = s.replace(/ ?\*(\(\d+\))?/g, () => { k++; return '<sup class="fn" data-fn="' + k + '"></sup>'; });
+    c.marks += k;
+    if (k !== ch.notes.length)
+      warn("chapter " + ch.n + " (division " + ch.div + ", chapter " + ch.k + "): " + k + " marker(s) and " +
+        ch.notes.length + " note(s)");
+    return { n: ch.n, div: ch.div, k: ch.k, html: s, notes: ch.notes };
+  });
+  if (book.parts) {
+    book.parts.forEach((p, i) => {
+      if (perDiv[i] !== p.to - p.from + 1)
+        warn(p.label + ": the transcription has " + perDiv[i] + " chapters; the entry expects " + (p.to - p.from + 1));
+    });
+    if (perDiv.length !== book.parts.length)
+      warn("the transcription has " + perDiv.length + " divisions; the entry expects " + book.parts.length);
+  }
+  return { chapters, perDiv, counts: c };
 }
 /* ---------- PETRIE'S EGYPTIAN TALES — one plain-text Gutenberg file, cut at the contents page's heads ----------
    (Nov 2026; `layout: "egtales"`.) Don Quixote's path with three things of its own:
@@ -43850,6 +44646,28 @@ async function fetchEnglish() {
       " second marker(s) dropped: " + c.dupMarks.join(", ") + "), " + c.subs + " sub-parva title(s), " +
       c.italics + " italic passage(s), " + c.dashes + " dash(es); " + c.jbh + " transcriber's note(s) kept, " +
       c.dropped + " transcriber's mark(s) about the file dropped");
+    return writeEnglish(chapters, warnings);
+  }
+  /* WAR AND PEACE — one plain-text Gutenberg file, cached whole; see the block above extractWarPeace. */
+  if (BOOK.layout === "warpeace") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-text.txt");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else { raw = await fetchText(BOOK.url); fs.mkdirSync(CACHE, { recursive: true }); fs.writeFileSync(cf, raw); }
+    raw = correctRaw(raw);
+    const got = extractWarPeace(raw, BOOK, warn);
+    const c = got.counts;
+    if (got.chapters.length !== BOOK.chapters.length)
+      warn("the transcription yields " + got.chapters.length + " chapters; the entry expects " + BOOK.chapters.length);
+    got.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    console.log("  " + chapters.length + " chapters in " + c.divisions + " divisions, " + c.paras + " paragraphs, " +
+      c.notes + " notes (" + c.marks + " markers), " + c.verse + " verse/list block(s), " + c.tables + " table(s)");
     return writeEnglish(chapters, warnings);
   }
   if (BOOK.layout === "egtales") {

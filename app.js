@@ -13493,6 +13493,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (a maroon first taken stood beside Tocqueville's wine, placed the same day): 13.6 from its nearest, 9.56:1 on the
      tightest light paper. */
   "Meriwether Lewis and William Clark": "#211B4B",
+  /* Dec 2026, adding Pliny's Natural History: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 94 inks
+     above. THE EURIPIDES TEST: held 19 or more from the Greek and Roman books read beside it (Lucretius, Livy,
+     Tacitus, Suetonius, Seneca, Virgil, Ovid, Strabo, Plutarch …); the best is this violet, 12.0 from Lu Yu and
+     12.1 from Marco Polo, neither read beside Pliny; Seneca 25.4. It reads 4.51:1 on the tightest light paper. */
+  "Pliny the Elder": "#841EB1",
+  /* Dec 2026, adding War and Peace: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-five
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 98 inks above: 13.3 from
+     its nearest, 9.60:1 on the tightest light paper. */
+  "Leo Tolstoy": "#391818",
+  /* Dec 2026, adding Gibb's Ibn Battuta: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 99 inks above (the brown
+     first taken here was War and Peace's, placed the same day): 13.1 from its nearest, 5.09:1 on the tightest light paper. */
+  "Ibn Battuta": "#514E30",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -14171,6 +14185,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 10,
       /* No `parts`: the Oxford Translation gives this work a volume to itself and divides it no
          further, so app.js falls back to a single unlabelled group. */
+    },
+    {
+      id: "aristotle-politics",
+      title: "Politics",
+      // the title this translation's printings carry under the work's own
+      subtitle: "A Treatise on Government",
+      author: "Aristotle",
+      written: "c. 335–323 BCE",
+      year: -335,
+      tradition: "Greece",
+      form: "Philosophy",
+      translator: "William Ellis",
+      edition: "Everyman's Library, J. M. Dent & Sons, London, 1912",
+      /* Ellis rather than Jowett because Jowett is not whole anywhere the importer reads: Wikisource's
+         scan-backed Jowett is proofread through Book I only. Ellis (1776) is public domain everywhere;
+         the wiki copied it from Project Gutenberg. No Greek: the Perseus Greek is Ross's of 1957. See
+         .claude/fetch-book.js. */
+      rights:
+        "Public domain everywhere: William Ellis's translation was first published in 1776, and the text " +
+        "here is that of the Everyman's Library printing of 1912, taken from Wikisource, which copied it " +
+        "from Project Gutenberg rather than from a scan. Aristotle's own text is some twenty-three centuries " +
+        "old. The introduction to the 1912 printing is not reproduced. (The modern translations by H. " +
+        "Rackham, 1932, Ernest Barker, 1946, Carnes Lord, 1984, and C. D. C. Reeve, 1998, are still in " +
+        "copyright and are not used here.)",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Politics_(Ellis)",
+      chapterWord: "Book",
+      // eight books is the whole work
+      count: 8,
+      total: 8,
     },
     {
       id: "sophocles-oedipus-rex",
@@ -17265,6 +17309,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ],
     },
     {
+      id: "pliny-natural-history",
+      title: "Natural History",
+      // the work's own Latin title, as the Perseus header gives it
+      subtitle: "Naturalis Historia",
+      author: "Pliny the Elder",
+      // the first ten books published in 77, the rest after his death in 79 (Wikipedia)
+      written: "c. 77–79 CE",
+      year: 77,
+      tradition: "Rome",
+      form: "Science",
+      translator: "John Bostock and H. T. Riley",
+      edition: "Henry G. Bohn, London, 1855",
+      /* Expired on every ground: published from 1855, Bostock died in 1846 and Riley in 1878; Perseus's
+         digital edition is CC BY-SA 4.0. English only — Perseus's Latin (Mayhoff) divides the books into
+         other chapters, so nothing pairs. See .claude/fetch-book.js. */
+      rights:
+        "Public domain on every ground. Pliny wrote the Natural History in Latin in the first century CE. " +
+        "The English is the translation by John Bostock and H. T. Riley, published by Henry G. Bohn in " +
+        "London from 1855, so it is public domain in the United States as a pre-1929 publication; " +
+        "Bostock died in 1846 and Riley in 1878, so it is also public domain wherever copyright lasts for " +
+        "the author's life plus seventy or a hundred years. The digital edition is prepared by the Perseus " +
+        "Digital Library at Tufts University and is released under a Creative Commons " +
+        "Attribution-ShareAlike 4.0 International licence. (The Loeb translation by H. Rackham, " +
+        "W. H. S. Jones and D. E. Eichholz is not used here.)",
+      sourceName: "Perseus Digital Library",
+      sourceUrl: "https://scaife.perseus.org/library/urn:cts:latinLit:phi0978.phi001/",
+      chapterWord: "Book",
+      count: 37,
+      total: 37,
+    },
+    {
       id: "diodorus-library",
       title: "The Library of History",
       // the work's own Greek title, as Perseus's three editions of the Greek column give it
@@ -18473,6 +18548,56 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "House_of_Commons_of_the_United_Kingdom"],
     },
     {
+      id: "tolstoy-war-and-peace",
+      title: "War and Peace",
+      subtitle: "Война и мир",
+      author: "Leo Tolstoy",
+      written: "1863–1869",
+      year: 1863,
+      tradition: "Enlightenment and revolution",
+      form: "Tales and fiction",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the book of 1869
+      glossUntil: 1869,
+      translator: "Louise and Aylmer Maude",
+      edition:
+        "Translated by Louise and Aylmer Maude (first published by Oxford University Press, 1922–23); Project " +
+        "Gutenberg's transcription, which does not name the printing it was made from",
+      /* A LIMITED licence: public domain in the US (first published 1922–23) and wherever copyright runs life + 70 or
+         less, since the Maudes died in 1938 and 1939 — not where it runs longer. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States. Leo Tolstoy died in 1910, so the novel itself has long been out of " +
+        "copyright. Louise and Aylmer Maude's English translation was first published by Oxford University Press in " +
+        "1922–23, before 1929; Aylmer Maude died in 1938 and Louise Maude in 1939, so it is also out of copyright " +
+        "where copyright lasts for the translator's life plus seventy years or less, though not where it lasts longer. " +
+        "The text is Project Gutenberg's transcription, which does not say which printing it was made from.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/2600",
+      /* NO `origLang`: no Russian column. 365 chapters numbered straight through; each title names the book (or
+         epilogue) and its own chapter, which restarts at one in each. */
+      chapterWord: "Chapter",
+      count: 365,
+      total: 365,
+      parts: [
+        { n: 1, label: "Book One: 1805", note: "28 chapters — Anna Pávlovna's soirée, Moscow, Bald Hills" },
+        { n: 2, label: "Book Two: 1805", note: "21 — the army in Austria, Schön Grabern" },
+        { n: 3, label: "Book Three: 1805", note: "19 — Pierre's marriage, Austerlitz" },
+        { n: 4, label: "Book Four: 1806", note: "16" },
+        { n: 5, label: "Book Five: 1806–07", note: "22 — Pierre and the Freemasons, Tilsit" },
+        { n: 6, label: "Book Six: 1808–10", note: "26" },
+        { n: 7, label: "Book Seven: 1810–11", note: "13" },
+        { n: 8, label: "Book Eight: 1811–12", note: "22" },
+        { n: 9, label: "Book Nine: 1812", note: "23 — the invasion" },
+        { n: 10, label: "Book Ten: 1812", note: "39 — Smolensk, Borodino" },
+        { n: 11, label: "Book Eleven: 1812", note: "34 — the abandonment of Moscow" },
+        { n: 12, label: "Book Twelve: 1812", note: "16" },
+        { n: 13, label: "Book Thirteen: 1812", note: "19 — Tarútino, Pierre a prisoner" },
+        { n: 14, label: "Book Fourteen: 1812", note: "19 — the retreat" },
+        { n: 15, label: "Book Fifteen: 1812–13", note: "20" },
+        { n: 16, label: "First Epilogue: 1813–20", note: "16" },
+        { n: 17, label: "Second Epilogue", note: "12 — on history and free will" },
+      ],
+    },
+    {
       id: "thorndike-animal-intelligence",
       title: "Animal Intelligence",
       subtitle: "Experimental Studies",
@@ -19030,6 +19155,46 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          god; YUAN is a person's name, not the dynasty; SUI the pearl of Duke Sui; CHUANG King Chuang of Ch‘u, not the
          Zhuang people; the MIDDLE KINGDOM is China, not Egypt's; MICHIGAN is the university whose copy was scanned. */
       glossOff: ["Shu_(Egyptian_god)", "Yuan_dynasty", "Sui_dynasty", "Zhuang_people", "Middle_Kingdom_of_Egypt", "Michigan"],
+    },
+    {
+      id: "ibn-battuta-travels",
+      title: "The Travels of Ibn Battuta",
+      subtitle: "Travels in Asia and Africa, 1325–1354",
+      author: "Ibn Battuta",
+      /* Ibn Juzayy's colophon: the dictation was finished on 9 December 1355. */
+      written: "1355",
+      year: 1355,
+      tradition: "Medieval Europe",
+      form: "Travel and memoir",
+      translator: "H. A. R. Gibb",
+      edition: "Ibn Battuta: Travels in Asia and Africa, 1325–1354, The Broadway Travellers, George Routledge & Sons, London, 1929",
+      /* US public domain since 2025 (published 1929); Gibb d. 1971, so life plus seventy runs to 2041 — stated. */
+      rights:
+        "Public domain in the United States: H. A. R. Gibb published this translation in London in 1929, and " +
+        "works published that year entered the American public domain in 2025. Gibb died in 1971, so where " +
+        "copyright lasts for the author's life plus seventy years it remains in copyright until the end of 2041. " +
+        "Ibn Battuta's Arabic is nearly seven centuries old. Gibb's introduction, notes and indexes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/travelsinasiaafr0000ibnb",
+      /* NO TRANSCRIPTION EXISTS: read off three OCRs of the 1929 setting and voted word by word (the `ocrvote`
+         layout, .claude/ocr-vote.js, with the entry's tokenFix for the printing's st/ct ligatures and accents).
+         Gibb's selection: two Books, fourteen chapters, titled by their numerals alone. */
+      chapterWord: "Chapter",
+      count: 14,
+      total: 14,
+      parts: [
+        { n: 1, label: "Book I", note: "Tangier to the Indus" },
+        { n: 2, label: "Book II", note: "India, the Maldives, China, Granada and Mali" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered front matter and all fourteen chapters
+         (book-gloss-sweep, 131 keys, Dec 2026). MUHAMMAD is as often Sultan Muhammad ibn Tughluq or Ibn Battuta himself;
+         SHU is Shu‘ayb, JUDAH the patriarch, TIN Dayr at-Tin, SUSA the Tunisian port, ARDS a place near Mecca, DARA,
+         SIWAS (Sivas), RASHID (Harun ar-Rashid), MINA (by Mecca), KHADIJA (the queen of the Maldives), FIVE MOUNTAINS,
+         MANOR (Manor Mandali), PENINSULA (Spain) and TRIPOLI (two cities, neither the modern capital) are namesakes.
+         BADR is the battlefield on the pilgrim road in chapter I and a man's name after it. */
+      glossOff: ["Muhammad", "Shu_(Egyptian_god)", "Kingdom_of_Judah", "Tin", "Susa", "Plough", "Dara_(Gaya)", "Siwa_Oasis",
+        "Rashid", "Mina_(unit)", "Khadija_bint_Khuwaylid", "Five_Mountain_System", "Manorialism", "Peninsula", "Tripoli"],
+      glossOffIn: { "Battle_of_Badr": [[2, 14]] },
     },
     {
       id: "bradford-plymouth-plantation",

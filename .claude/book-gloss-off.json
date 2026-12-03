@@ -2445,6 +2445,43 @@
    "offIn": [
    ]
   },
+  "tolstoy-war-and-peace": {
+   "off": [
+    ["Providence", "God's providence, never the town in Rhode Island"],
+    ["Starets", "the village Elder, a peasant headman — not a monastic elder"],
+    ["Forgetting", "the ordinary word"],
+    ["Ring_shout", "shouts of a crowd, not the dance"],
+    ["Human_eye", "'Eyes front!', a word of command"],
+    ["Dog", "the Dogs' Square, a Moscow street name"],
+    ["Israel", "'Thy chosen Israel', a prayer's figure for Russia — not the modern state"],
+    ["Amazon_River", "Natásha's 'an Amazon', the warrior woman"],
+    ["Somatosensory_system", "'Touch me not!'"],
+    ["Sound", "the ordinary word"],
+    ["Nu_(mythology)", "Joshua the son of Nun, not the Egyptian god"],
+    ["Horse", "the Horse Guards, a regiment"],
+    ["Council", "the Austrian Council of War, a State Councilor, Russia's Council of State"],
+    ["Senate", "Russia's Governing Senate, not Rome's"],
+    ["Ice", "ice pudding"],
+    ["Water", "The Water-Carrier, Cherubini's opera"],
+    ["Mummy", "Natásha's 'Mummy!', her mother"],
+    ["Roman_legion", "the Legion of Honour"],
+    ["Iberia", "the Iberian shrine, the chapel of the Iberian Virgin in Moscow"],
+    ["Arabs", "an Arab horse"],
+    ["Cologne", "eau de Cologne"],
+    ["Olga_of_Kiev", "Olga, a servant"],
+    ["Czech_Republic", "the Czech language, 1805 — not the state of 1993"],
+    ["Black-figure_technique", "black figures flitting before a fire"],
+    ["Falcon", "the chestnut Falcon, a horse"],
+    ["Confederation", "the Confederation of the Rhine"],
+    ["Academy", "the (Russian) Academy, not Plato's"],
+    ["Consilium_principis", "Russia's Imperial Council"]
+   ],
+   "offIn": [
+    ["China", [252], "China-Town, Moscow's Kitái-górod"],
+    ["Paris", [51], "'a sort of Paris possessed of a Helen', the Trojan prince"],
+    ["Rhine", [18,51], "Rhine wine"]
+   ]
+  },
   "three-kingdoms": {
    "off": [
     ["Shu_(Egyptian_god)", "Shu is the kingdom of Shu (Shu Han, Sichuan) or the personal name of Yuan Shu — never the Egyptian god of the air"],
