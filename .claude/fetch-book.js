@@ -22517,7 +22517,7 @@ const BOOKS = {
       "The most famous are the laws of retaliation in kind: a man who puts out another man's eye loses his " +
         "own, and one who breaks another's bone has his own broken. The penalty depended on rank, and the " +
         "same injury done to a freed man or a slave was paid for in silver. It is not the oldest law " +
-        "collection to survive, since older ones are known from Ur-Nammu and Lipit-Ishtar, but it is the " +
+        "collection to survive, since an older one is known from the reign of Ur-Nammu of Ur, but it is the " +
         "fullest and the best preserved.",
       "The stele is thought to have been carried off as booty to Susa, in Elam, by the king Shutruk-Nakhunte " +
         "around 1150 BCE. It was dug up there by a French expedition between 1901 and 1902 and is now in the " +
