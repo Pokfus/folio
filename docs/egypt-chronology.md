@@ -1,0 +1,325 @@
+# Ancient Egypt — the chronology the collection commits to
+
+The dates, conventions and name spellings the Ancient Egypt collection (`egypt`, `eg-001`–`eg-1000`) uses, in
+ONE place, so that no two cards disagree about when something happened or how a name is spelled. Written in
+Nov 2026 as Batch 0 of the refinement audit (`docs/egypt-refinement-audit.md`), on the model of
+`docs/china-chronology.md` and `docs/rome-chronology.md`.
+
+**Every date line and every date in a background must agree with this file.** Where a card needs a date this
+file does not carry, add the row here in the same commit as the card, with the source it came from. Where a
+card's own research shows a row here is wrong, correct the row and grep the collection for the old figure on
+the day — a correction does not travel on its own. A row is only ever added from a source a batch actually
+read; nothing here is carried over from the bulk-written cards unchecked.
+
+`node .claude/eg-audit.js` reads the `chronology-pins` block at the foot of this file and reports any pinned
+card whose date line does not carry its pinned figures. `node .claude/check-eg-spellings.js` reads the
+Spellings table and reports any variant a card's own voice uses.
+
+**The date lines of the cards about one individual human are PROTECTED** (`docs/egypt-refinement-audit.md`,
+"Protected date lines"): they are refined in another thread, and this file pins them to their lines as they
+stand. A row below never moves a protected line.
+
+## Conventions
+
+**Egyptian chronology is a construct, not a record** (`docs/egypt-card-plan.md`, "Dates, names and
+spellings"). It is built from king lists, regnal-year notations, a handful of astronomical observations and
+radiocarbon, and reputable scholars date the Old Kingdom decades apart. So the collection follows ONE
+published conventional chronology, says that it is conventional, and gives ranges.
+
+**The convention is the chronology of Ian Shaw, ed., *The Oxford History of Ancient Egypt* (Oxford University
+Press, 2000)** — its period and dynasty table. It is chosen because the collection was written to its
+figures (the Third Dynasty from 2686 BCE, the Fourth from 2613, the Late Period from 664) and because its
+period names are the ones the plan's decks use. Its rivals are named where a card needs them: Erik Hornung,
+Rolf Krauss and David Warburton, eds., *Ancient Egyptian Chronology* (Brill, 2006), and the radiocarbon
+models (Bronk Ramsey and others 2010; Dee and others 2013 for the First Dynasty, open access in the
+*Proceedings of the Royal Society A*). The Oxford History is in copyright and is not cited from a scan:
+**a row below is taken from a page a batch read that prints the figure** — a museum or university page that
+reproduces the Oxford History's table, an open article that quotes it — and the prose says it is "the
+conventional chronology" or names whose figure it is when it is someone else's.
+
+| case | write | not | why |
+|---|---|---|---|
+| a year before 664 BCE | a range or `c.`: `c. 2686 – 2613 BCE`, `c. 2589 BCE` | `2589 BCE` bare | before the Twenty-sixth Dynasty no Egyptian year is fixed; a bare year claims a precision no one has |
+| a year from 664 BCE on | `664 BCE`, `525 BCE`, `332 BCE`, `30 BCE` | `c. 664 BCE` | 664 BCE, the accession of Psamtik I, is where Egyptian years are generally held to become secure; a batch confirms it from a page |
+| the era | `BCE` and `CE` | `BC`, `AD` | site-wide (`check-style.js` refuses "AD"); a quotation or a title keeps its own form |
+| an approximate range | `c. 3200 – 3000 BCE` | `c. 3200 – c. 3000 BCE` | a `c.` inside a range breaks the era's leftward carry |
+| a period or dynasty's dates | the conventional range, e.g. the Old Kingdom `c. 2686 – 2160 BCE`, with "on the conventional chronology" in prose | a dynasty's dates as if recorded | a dynasty is Manetho's scheme (c. 280 BCE) laid on a reckoning |
+| a dynasty or reign AS a date | the years themselves, with the dynasty in prose ("under Sneferu, c. 2613 – 2589 BCE on the conventional chronology") | `Sneferu's reign`, `Old Kingdom`, `Dynasty 2` as a label or a value | a label names no man, place, text, dynasty or state (`D.eg-dynasty`, `D.eg-name?`) |
+| a regnal year | the year as the source gives it ("year 13 of Den") in prose; a BCE year only where a page prints it | a BCE year computed by the writer | a conversion is a figure no source gives |
+| a radiocarbon result | the range as published, with its probability where given and whose model it is ("Dee and others' model, 68%"): `c. 3111 – 3045 BCE` on the line, the model named in prose | a modelled range as the conventional date; a mean as a year | radiocarbon is a measurement with an interval, not a year |
+| calibrated and uncalibrated | `BP` as the source prints it, or BCE as the source prints it — never converted by the writer | cal BP turned into BCE by subtraction | the China run's `cnh-042`, `cnh-047` fault |
+| deep time | the compact form: `c. 40,000 – 35,000 BP`, `c. 9000 – 7600 BCE`, `c. 15,000 – 5,500 BP` | "40,000 years ago" in a question | questions carry no dates at all |
+| a text, monument or object | its own making or first attestation (`Made`, `Carved`, `Written`, `Copied`, `Attested`) | a king's reign as its date; an excavation year | the date of the thing, not of its owner or its finder |
+| an excavation, purchase or arrival | a `Found` / `Acquired` row only AFTER the thing's own date | a discovery row first, or alone | a discovery year sorts the card into the modern period (`D.eg-found-first`) |
+| a modern edition, translation, reprint or listing | nothing on the line | `Published 1906` (Breasted), `Translated 1940` (Waddell) | the line dates the past (`D.eg-modern-row?`) |
+| a disputed date | two rows (`Dated` / `Also dated`), or in prose "X puts it…; Y puts it…" | `X or Y` in one value; `Or` as a label | one value a row (`D.eg-or`) |
+| legend | `Attested` with the text's date (Herodotus c. 430 BCE, Manetho c. 280 BCE) | Menes's "founding" as a year | a story is dated by the text that tells it |
+| no date a source gives | omit it | an estimate | never estimated |
+
+Questions carry **no dates at all** — no year, century, millennium, decade or "years ago". Period names (the
+Predynastic, the Old Kingdom, the First Dynasty) are fine in a question.
+
+A date line's label is ≤ 16 characters and names **no man, place, text, dynasty or state** (on a non-protected
+card): `Attested`, not `In Herodotus`; `Made`, not `Den's new title`; `In use`, not `Old Kingdom`. Its values
+only date: no counts, sizes or populations; no "before / after / from / to" values. Those go in prose.
+
+**Modern labels are flagged as modern** wherever a card uses them: "Predynastic", "Dynasty 0" (a modern
+scholars' term for the kings before the First Dynasty), the culture names taken from type sites (Badarian from el-Badari,
+Naqada from Naqada, Maadi–Buto from two sites, Faiyum A, Merimde, El Omari), "Naqada I–III" (Werner Kaiser's
+phases, refined by Stan Hendrickx), and the dynasties themselves (Manetho's scheme, c. 280 BCE). "Early Dynastic",
+"Old Kingdom", "Intermediate Period" are 19th- and 20th-century labels too; a card says so where the label is
+the subject.
+
+### The conventional periods (provisional)
+
+The Oxford History's table as the collection uses it. **Each row is PROVISIONAL until a batch confirms it
+from a page that prints it**, and is marked so with the batch and the source.
+
+| period | conventional dates | state |
+|---|---|---|
+| Badarian | c. 4400 – 4000 BCE | confirmed B3 (Köhler 2011, after Hendrickx; `eg-027`) |
+| Naqada I | c. 4000 – 3500 BCE | confirmed B3 (the Ministry of Tourism and Antiquities' page; `eg-029`) |
+| Naqada II | c. 3500 – 3200 BCE | confirmed B3 (the same page; `eg-030`) |
+| Naqada III / "Dynasty 0" | c. 3200 – 3000 BCE | confirmed B4 (the Cleveland Museum of Art's record; `eg-031`) |
+| Early Dynastic Period (First and Second Dynasties) | c. 3000 – 2686 BCE | confirmed B6 (the Art Institute of Chicago, after Shaw; `eg-056`) |
+| First Dynasty | c. 3000 – 2890 BCE | confirmed B6 (a timeline that names Shaw; `eg-057`) |
+| Second Dynasty | c. 2890 – 2686 BCE | confirmed B7 (Muhs 2016, after Shaw; `eg-067`) |
+| Old Kingdom (Third to Eighth Dynasties) | c. 2686 – 2160 BCE | provisional |
+| Third Dynasty | c. 2686 – 2613 BCE | confirmed B10 (the Art Institute of Chicago, after Shaw; `eg-092`) |
+| Fourth Dynasty | c. 2613 – 2494 BCE | confirmed B10 (the same page; `eg-098`) |
+| Fifth Dynasty | c. 2494 – 2345 BCE | confirmed B9 (the Art Institute of Chicago, after Shaw; `eg-082`) |
+| Sixth Dynasty | c. 2345 – 2181 BCE | provisional |
+| First Intermediate Period | c. 2160 – 2055 BCE | provisional |
+| Middle Kingdom | c. 2055 – 1650 BCE | provisional |
+| Second Intermediate Period | c. 1650 – 1550 BCE | provisional |
+| New Kingdom | c. 1550 – 1069 BCE | provisional |
+| Third Intermediate Period | c. 1069 – 664 BCE | provisional |
+| Late Period | 664 – 332 BCE | provisional |
+| Ptolemaic Period | 332 – 30 BCE | provisional |
+| Roman Egypt | 30 BCE – 395 CE | provisional |
+
+## Spellings
+
+Decided in Batch 0 (Nov 2026) from the plan's rule (`docs/egypt-card-plan.md`, "Dates, names and
+spellings"): **the Egyptian form is the head word and the Greek or Latin form a reported variant or an
+alias** — Khufu not Cheops, Djoser not Zoser, Amenhotep not Amenophis — **except where the Greek form IS the
+English** (Thebes, Memphis, Heliopolis, Osiris, Isis, Horus, the Nile). **Ramesses** is the house form, with
+Rameses and Ramses as aliases. **Sites take the name the scholarship uses** (Giza, Saqqara, Hierakonpolis,
+Umm el-Qa'ab, Amarna), and the card says which is which in a clause where it matters (Hierakonpolis is the
+Greek name of Nekhen; Inebu-hedj the Egyptian name behind Memphis). A Greek form may be NAMED as such in a
+sentence ("the Greek Cheops", "Herodotus calls him Cheops"): the checker does not report it there.
+
+**How it is checked.** `node .claude/check-eg-spellings.js [--range=eg-001:eg-100]` reads the table below and
+reports a **reported variant** wherever it stands in a card's question, background, Think it through or date
+line, or in the source list OUTSIDE a quoted or italic title (Breasted's *Ancient Records* and Petrie's reports
+are cited as printed), and in the description of every glossary entry tagged `egypt` — unless the 48
+characters before it name it as Greek, Latin or an ancient writer's form. Variants in the "aliases only" column
+are legitimate in some sentences (an Egyptian place name beside its Greek one; a Horus name beside the
+king's) and are not reported.
+
+**Where a glossary slug already exists, its form is the house form** (a slug is never renamed); a variant
+becomes an alias.
+
+| house form | reported variants | aliases only (not reported) | note |
+|---|---|---|---|
+| Khufu | Cheops, Kheops, Suphis | Khnum-Khufu | |
+| Khafre | Chephren, Khephren, Khafra | Ra-khaef | |
+| Menkaure | Mycerinus, Mykerinos, Menkaura, Mencheres | | |
+| Djoser | Zoser, Zozer, Djeser, Tosorthros | Netjerikhet | Netjerikhet is his Horus name, the one his monuments use; a card may give it |
+| Sneferu | Snefru, Snofru, Seneferu, Soris | | |
+| Djedefre | Radjedef, Dedefre, Radedef | | |
+| Sekhemkhet | | Djoserteti | |
+| Imhotep | Imouthes, Imuthes | | Imouthes is the Greek form of the deified Imhotep; named as Greek where used |
+| Hor-Aha | Horus Aha | Aha | Aha is the short form the scholarship uses |
+| Narmer | | | |
+| Menes | Menas | Meni, Min | Menes is the Greek form and IS the English one; Meni the king lists' |
+| Djer | Zer | Iti | |
+| Djet | Uadji, Zet | Wadj | |
+| Den | Udimu | Dewen | the slug is `Den_(pharaoh)` |
+| Merneith | | Meritneith, Meretneith | the slug's form |
+| Peribsen | | Seth-Peribsen | |
+| Khasekhemwy | Khasekhemui | Khasekhem | |
+| Unas | Wenis, Onnos, Onnus | Unis | |
+| Amenhotep | Amenophis | | each king numbered: Amenhotep III |
+| Thutmose | Tuthmosis, Thothmes, Thutmosis | | |
+| Senusret | Sesostris, Usertesen | Senwosret | |
+| Amenemhat | Amenemhet, Ammenemes | | |
+| Mentuhotep | Montuhotep, Mentuhotpe | Nebhepetre | |
+| Akhenaten | Akhenaton, Ikhnaton, Echnaton | Amenhotep IV | |
+| Tutankhamun | Tutankhamen, Tutankhamon | | |
+| Ramesses | Rameses, Ramses | | the plan's rule: Rameses and Ramses are aliases only, never the card's voice |
+| Amun | Amon | Ammon, Amun-Ra, Amun-Re | Ammon is the Greek god's name and may be named as Greek |
+| Aten | Aton | | |
+| Ra | | Re | Re is the scholarship's other form; "Re" is too common a word to report |
+| Thoth | Tehuti | Djehuty, Theuth | |
+| Maat | | Ma'at | the slug's form |
+| Osiris | | Wsir | Greek form, and the English one |
+| Isis | | Aset | Greek form, and the English one |
+| Seth | | Set | the slug is `Set_(deity)`; the card's voice says Seth, the scholarship's form; "Set" is too common to report |
+| Thebes | | Waset, Luxor | Luxor is the modern town |
+| Memphis | | Men-nefer, Inebu-hedj | |
+| Heliopolis | | Iunu, On | |
+| Hierakonpolis | Hieraconpolis | Nekhen | |
+| Buto | Butus | Pe, Dep, Tell el-Fara'in | |
+| Naqada | Nagada, Negadeh, Naqadah | Nubt | |
+| Saqqara | Sakkara, Sakkarah, Saqqarah | | |
+| Giza | Gizeh, Ghizeh | | |
+| Faiyum | Fayum, Fayoum, Fayyum | | the live answer's form |
+| Meidum | Maidum, Medum, Meydum | | |
+| Dahshur | Dashur, Dahshour | | |
+| Umm el-Qa'ab | Umm el-Qaab | | |
+| Amarna | | Tell el-Amarna, Akhetaten | |
+| Abydos | | Abdju | |
+| Manetho | Manethon | | |
+| Aegyptiaca | Aigyptiaka, Aegyptiaka | | |
+| Turin King List | | Turin Canon, Turin Royal Canon, Royal Canon of Turin | the scholarship says "Turin Canon" as often; both are fine in prose |
+| Palermo Stone | | Royal Annals | |
+| Pschent | | Double Crown, sekhemty | |
+| Sed festival | | heb-sed, Heb Sed | |
+| Kush | Cush | | |
+
+## The first hundred (`eg-001`–`eg-100`)
+
+Filled batch by batch, from the source each row names: the Nile and its land, the prehistoric sites, the
+Predynastic cultures, the Early Dynastic kings and institutions, the first pyramids.
+
+| event | the collection says | source |
+|---|---|---|
+| the African humid period (palaeoclimate, not the conventional chronology) | c. 14,500 – 5,000 BP | Peeters and others 2026 (`eg-010`); agrees with `wh-151` |
+| Wadi Kubbaniya: the Kubbaniyan occupation / the latest radiocarbon results (WK26, uncalibrated) | c. 21,000 – 17,000 BP / 13,553 – 13,100 BP | Gambier 1992; Banks and others 2015 (`eg-012`) |
+| Nazlet Khater: the mining, weighted radiocarbon means (uncalibrated) | c. 33,370 – 31,980 BP | Vermeersch 1997 (`eg-013`) |
+| the Gilf Kebir: occupation / the Wadi Sora style / the herd paintings (Riemer's Gilf A–C, calibrated) | c. 8500 – 3500 BCE / c. 6500 – 4400 BCE / c. 4400 – 3500 BCE | Riemer 2013 (`eg-014`) |
+| Gebel Ramlah: the cemeteries | c. 4500 – 4300 BCE | Kabaciński and others 2020 (`eg-015`) |
+| Bir Kiseiba: the first camps (the El Adam phase, calibrated) | c. 8600 – 7800 BCE | Brass 2013 (`eg-016`) |
+| El Omari | c. 4600 – 4400 BCE | Köhler 2011 (`eg-017`); Dachy 2014's 4800 – 4500 BCE in prose |
+| the Faiyum A culture | c. 5400 – 4400 BCE | Köhler 2011, after Hendrickx (`eg-018`) |
+| Merimde Beni Salama | c. 5000 – 4100 BCE | Tristant 2017 (`eg-019`) |
+| Kom K and Kom W | c. 4850 – 4250 BCE | Linseele and others 2014 (`eg-020`) |
+| barley first domesticated (south-west Asia) | c. 10,000 BP | Guo and others 2025 (`eg-021`) |
+| the donkey domesticated (north-east Africa, ancient DNA) | c. 7000 – 5000 BP | Zhu and others 2025 (`eg-022`) |
+| the Levantine corridor: Skhul / the Early Ahmarian / livestock reach north-east Africa | c. 120,000 – 90,000 years ago / 45,000 – 37,000 BP / c. 6000 BCE | Groucutt 2015; Richter 2020; Linseele 2014 (`eg-024`) |
+| state formation: the Badarian's end / Aha's accession (Dee and colleagues' model, 68%) | c. 3800 – 3667 BCE / c. 3111 – 3045 BCE | Dee and others 2013 (`eg-025`) |
+| the Predynastic: the Badarian's start / Aha's accession (the same model, 68%) | c. 4407 – 4308 BCE / c. 3111 – 3045 BCE | Dee and others 2013 (`eg-026`) |
+| the Badarian (Wengrow and colleagues' model) / Hendrickx's calibrated range | c. 4400 – 3800 BCE / c. 4400 – 4000 BCE | Wengrow 2014; Köhler 2011 (`eg-027`) |
+| the Naqada expansion (Naqada IIC–D, Dee's model) | c. 3450 – 3325 BCE | Stevenson 2015's table (`eg-028`) |
+| Naqada I / Naqada II (conventional) | c. 4000 – 3500 BCE / c. 3500 – 3200 BCE | Ministry of Tourism and Antiquities (`eg-029`, `eg-030`) |
+| Naqada III (conventional) | c. 3200 – 3000 BCE | the Cleveland Museum of Art's record 1920.1983 (`eg-031`) |
+| black-topped pottery made / ended (the Oriental Institute catalogue's dating) | c. 4400 – 3300 BCE / c. 3200 – 3100 BCE | Teeter in *Before the Pyramids* (`eg-033`) |
+| the Gebelein bodies, collective radiocarbon (68.2%) / the tattooed pair (95.4%) | c. 3932 – 3030 BCE / c. 3351 – 3017 BCE | Friedman and others 2018 (`eg-035`) |
+| Hierakonpolis inhabited / at its height | c. 4500 BCE / c. 3800 – 3500 BCE | Friedman 2011 (`eg-036`) |
+| Cemetery U in use (the German excavators' figure) | c. 3700 – 3050 BCE | Dreyer in *Before the Pyramids* (`eg-039`) |
+| Maadi: matched with Naqada I–II / radiocarbon | c. 3900 – 3400 BCE / c. 3700 – 3500 BCE | Tristant and Midant-Reynes 2011; Hartung 2013 (`eg-041`) |
+| Tell es-Sakan occupied | c. 3300 – 3000 BCE | de Miroschedji and others 2001 (`eg-042`) |
+| the Gebel el-Arak Knife made (the Louvre's stylistic date) | c. 3600 – 3200 BCE | the Louvre's record (`eg-043`) |
+| ripple-flaked knives made (the Oriental Institute catalogue) | c. 3400 – 3100 BCE | Hikade in *Before the Pyramids* (`eg-044`) |
+| Tomb U-j: the excavator's radiocarbon / Wengrow's date | c. 3200 – 3150 BCE / c. 3300 BCE | Dreyer; Wengrow, both in *Before the Pyramids* (`eg-046`) |
+| year labels in use (Naqada IIIC to early IIID) | c. 3085 – 2867 BCE | Piquette 2018 (`eg-047`) |
+| a carved ceremonial palette (the Met's date for 28.9.8) | c. 3200 – 3100 BCE | the Met's record (`eg-049`) |
+| the Narmer Palette: Anđelković's date / O'Connor's | c. 3150 BCE / c. 3000 BCE | *Before the Pyramids* (`eg-050`) |
+| "Dynasty 0" (Naqada IIIa–b) / its end at Aha's accession (Dee's model) | c. 3200 – 3050 BCE / c. 3111 – 3045 BCE | Campagno; Dee and others 2013 (`eg-053`) |
+| the Turin King List papyrus (the Museo Egizio's date) | c. 1279 – 1213 BCE | the Museo Egizio's record Cat. 1874 (`eg-054`) |
+| the *Aegyptiaca* written: the Museo Egizio / Moyer | c. 282 – 246 BCE / c. 255 – 240 BCE | `eg-055` |
+| the Early Dynastic Period (conventional) | c. 3000 – 2686 BCE | the Art Institute of Chicago, after Shaw (`eg-056`) |
+| the First Dynasty (conventional) / Aha's accession / Qaa's accession (Dee's model, 68%) | c. 3000 – 2890 BCE / c. 3111 – 3045 BCE / c. 2906 – 2886 BCE | Hodgman 2022, after Shaw; Dee and others 2013 (`eg-057`) |
+| Umm el-Qa'ab in use (the German project's figure) | c. 3900 – 2700 BCE | the DAI project page (`eg-063`) |
+| retainer sacrifice: the first and last practising kings' accessions (Dee's model, 68%) | c. 3111 – 3045 BCE / c. 2906 – 2886 BCE | Dee and others 2013 (`eg-064`) |
+| the oldest known mastaba (Tell el-Farkha, Ciałowicz) | c. 3200 – 3100 BCE | `eg-065` |
+| the Second Dynasty (conventional) / Wilkinson's dates | c. 2890 – 2686 BCE / c. 2800 – 2670 BCE | Muhs 2016, after Shaw (`eg-067`) |
+| the Shunet el-Zebib built / reused for animal burials (the excavators) | c. 2700 – 2680 BCE / c. 1070 BCE | Adams and Doyon, ARCE (`eg-069`) |
+| Inebu-hedj (Memphis) as capital (one survey's round figures) | c. 3100 – 2100 BCE | Lopes 2016 (`eg-070`) |
+| a second royal title first shown (the Den label, the catalogue's date) | c. 2950 BCE | the Oriental Institute catalogue (`eg-072`) |
+| the serekh first attested (Naqada IIIa–b) / late serekh amulets | c. 3200 – 3050 BCE / 525 – 30 BCE | Campagno, after Bard; the Met (`eg-073`) |
+| the Horus name first attested (Naqada IIIa–b) | c. 3200 – 3050 BCE | Campagno (`eg-074`) |
+| jar sealings: the earliest (Tomb U-j) / legible (Iry-Hor) | c. 3320 BCE / c. 3200 BCE | MacArthur (`eg-078`) |
+| an early stone vessel (a Naqada I basalt jar) | c. 4000 – 3800 BCE | a catalogue entry in *Before the Pyramids* (`eg-080`) |
+| Tell el-Farkha occupied / at its height | c. 3700 – 2600 BCE / c. 3200 – 2950 BCE | Ciałowicz 2010, 2011 (`eg-081`) |
+| the Palermo Stone carved (the Fifth Dynasty, conventional) | c. 2494 – 2345 BCE | the Art Institute of Chicago, after Shaw (`eg-082`) |
+| the civil calendar introduced (Parker's reconstruction) | c. 2937 – 2821 BCE | Parker 1950 (`eg-084`) |
+| the Edfu nilometer's temple built / the Islamic annual record | 237 – 57 BCE / 622 – 1902 CE | Bonneau 1986; Manning 2017 (`eg-085`) |
+| the Abydos boats built (the excavators) | c. 2950 – 2775 BCE | O'Connor and Adams 2001 (`eg-087`) |
+| the Wadi Hammamat quarry worked | c. 3000 BCE – 400 CE | Harrell (`eg-088`) |
+| the first pyramid (the Step Pyramid, the ministry's date) / the last royal one (Ahmose's) | c. 2686 – 2667 BCE / c. 1550 – 1525 BCE | the Ministry of Tourism and Antiquities (`eg-091`, `eg-094`, `eg-096`) |
+| the Third Dynasty (conventional) / Wilkinson's dates | c. 2686 – 2613 BCE / c. 2670 – 2600 BCE | the Art Institute of Chicago, after Shaw (`eg-092`) |
+| Djoser's reign on Shaw's table (beside the protected line's c. 2686 – 2667) | c. 2667 – 2648 BCE | the Art Institute of Chicago (`eg-093`, `eg-095`, in prose) |
+| the Fourth Dynasty (conventional) | c. 2613 – 2494 BCE | the Art Institute of Chicago, after Shaw (`eg-098`) |
+| the Meidum Pyramid built (the ministry's date) | c. 2613 – 2589 BCE | the Ministry of Tourism and Antiquities (`eg-100`) |
+
+## Chronology pins
+
+The figures each refined card's date line must carry. One line per card, `eg-NNN: figure; figure`. Only a
+figure that is on the date line is pinned. **A protected card is pinned to its line as it stands** — the pin
+records what the other thread wrote, so a draft that drops one of its figures from the line is caught.
+
+```chronology-pins
+eg-051: 3111; 3045
+eg-058: 3111; 3045
+eg-059: 3073; 3036
+eg-060: 2928; 2911
+eg-061: 2950; 2946; 2916
+eg-062: 2989; 2941
+eg-068: 2700
+eg-093: 2686; 2667
+eg-095: 2686; 2667
+eg-097: 2667
+eg-099: 2613; 2589
+eg-010: 14,500; 5,000
+eg-012: 21,000; 17,000; 13,553; 13,100
+eg-013: 33,370; 31,980
+eg-014: 8500; 3500; 6500; 4400
+eg-015: 4500; 4300
+eg-016: 8600; 7800
+eg-017: 4600; 4400
+eg-018: 5400; 4400
+eg-019: 5000; 4100
+eg-020: 4850; 4250
+eg-021: 10,000
+eg-022: 7000; 5000
+eg-024: 120,000; 90,000; 45,000; 37,000; 6000
+eg-025: 3800; 3667; 3111; 3045
+eg-026: 4407; 4308; 3111; 3045
+eg-027: 4400; 3800
+eg-028: 3450; 3325
+eg-029: 4000; 3500
+eg-030: 3500; 3200
+eg-031: 3200; 3000
+eg-033: 4400; 3300; 3200; 3100
+eg-035: 3932; 3030; 3351; 3017
+eg-036: 4500; 3800; 3500
+eg-039: 3700; 3050
+eg-041: 3900; 3400; 3700; 3500
+eg-042: 3300; 3000
+eg-043: 3600; 3200
+eg-044: 3400; 3100
+eg-046: 3200; 3150; 3300
+eg-047: 3085; 2867
+eg-049: 3200; 3100
+eg-050: 3150; 3000
+eg-053: 3200; 3050; 3111; 3045
+eg-054: 1279; 1213
+eg-055: 282; 246; 255; 240
+eg-056: 3000; 2686
+eg-057: 3000; 2890; 3111; 3045; 2906; 2886
+eg-063: 3900; 2700
+eg-064: 3111; 3045; 2906; 2886
+eg-065: 3200; 3100
+eg-067: 2890; 2686; 2800; 2670
+eg-069: 2700; 2680; 1070
+eg-070: 3100; 2100
+eg-072: 2950
+eg-073: 3200; 3050; 525; 30
+eg-074: 3200; 3050
+eg-078: 3320; 3200
+eg-080: 4000; 3800
+eg-081: 3700; 2600; 3200; 2950
+eg-082: 2494; 2345
+eg-084: 2937; 2821
+eg-085: 237; 57; 622; 1902
+eg-087: 2950; 2775
+eg-088: 3000; 400
+eg-091: 2686; 2667; 1550; 1525
+eg-092: 2686; 2613; 2670; 2600
+eg-094: 2686; 2667
+eg-096: 2686; 2667
+eg-098: 2613; 2494
+eg-100: 2613; 2589
+```
