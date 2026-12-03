@@ -13454,6 +13454,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      16.9 and Jefferson 17.9, with Hobbes 25.5, Rousseau 41.2, Darwin 43.8 and Paine 78.9. It reads 9.37:1 on the
      tightest light paper. */
   "Karl Marx and Friedrich Engels": "#002A1E",
+  /* Dec 2026, adding Capital: Marx alone takes the Manifesto's ink, so his two books read as one author's on the
+     shelf, as Darwin's four and Josephus's two do. */
+  "Karl Marx": "#002A1E",
   /* Nov 2026, adding Ancient Records of Egypt, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on
      every light paper, card and second paper, 22 or more from the fifteen light inks; a sweep of the cube at a step
      of 3, against the 85 colours placed, which tops out at 12.3). THE EURIPIDES TEST: held 25 or more from the books
@@ -20159,6 +20162,56 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 6, label: "Doubtful Fragments", note: "Fragments LII–LIX — passages Schwanbeck assigned to Megasthenes with less confidence" },
         { n: 7, label: "The Indika of Arrian", note: "Arrian's description of India, chapters I–XVII, drawn chiefly from Megasthenes" },
       ],
+    },
+    {
+      id: "marx-capital",
+      title: "Capital",
+      subtitle: "A Critique of Political Economy. Volume I: The Process of Capitalist Production",
+      author: "Karl Marx",
+      // published in German in Hamburg in 1867; the English translation in London in 1887
+      written: "1867",
+      year: 1867,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      // the title page: "TRANSLATED FROM THE THIRD GERMAN EDITION BY SAMUEL MOORE AND EDWARD AVELING"
+      translator: "Samuel Moore and Edward Aveling",
+      edition: "Capital: A Critique of Political Economy, Volume I, The Process of Capitalist Production, translated from the third German edition by Samuel Moore and Edward Aveling, edited by Frederick Engels, revised and amplified according to the fourth German edition by Ernest Untermann, Charles H. Kerr & Company, Chicago, 1906, in the Modern Library reprint, Random House, New York",
+      /* Public domain in the US (published 1906). Untermann, who revised the translation, died in 1956, so the
+         rights line says when a life-plus-70 country frees it. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States. Karl Marx published the first volume of Capital in German in Hamburg in " +
+        "1867 and died in 1883. Samuel Moore and Edward Aveling's translation, edited by Frederick Engels, was " +
+        "published in London in 1887, and Ernest Untermann's revision of it in Chicago in 1906; the Modern Library " +
+        "printing transcribed here carries the copyright notice of 1906. Engels died in 1895, Aveling in 1898 and Moore " +
+        "in 1911. Untermann died in 1956, so where copyright runs for the author's life plus 70 years his revisions are " +
+        "free from 1 January 2027. The text is Wikisource's proofread transcription of the Modern Library printing.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Das_Kapital_(Moore,_1906)",
+      /* NO `origLang`: the German is not set beside it. Thirty-eight sections: the five prefaces, then the
+         thirty-three chapters of the English edition (the German has twenty-five) in Marx's eight parts, each
+         title opening with its chapter's numeral. */
+      chapterWord: "Section",
+      count: 38,
+      total: 38,
+      parts: [
+        { n: 1, label: "Prefaces", note: "Untermann's note to the American edition, Marx's two prefaces, Engels's prefaces of 1886 and 1890" },
+        { n: 2, label: "Part I", note: "Chapters I–III — commodities and money: value, exchange, the circulation of commodities" },
+        { n: 3, label: "Part II", note: "Chapters IV–VI — the transformation of money into capital: the buying and selling of labour-power" },
+        { n: 4, label: "Part III", note: "Chapters VII–XI — the production of absolute surplus-value: the labour-process, the working-day" },
+        { n: 5, label: "Part IV", note: "Chapters XII–XV — the production of relative surplus-value: co-operation, manufacture, machinery" },
+        { n: 6, label: "Part V", note: "Chapters XVI–XVIII — the production of absolute and of relative surplus-value" },
+        { n: 7, label: "Part VI", note: "Chapters XIX–XXII — wages: time-wages, piece-wages and national differences" },
+        { n: 8, label: "Part VII", note: "Chapters XXIII–XXV — the accumulation of capital, and its general law" },
+        { n: 9, label: "Part VIII", note: "Chapters XXVI–XXXIII — the so-called primitive accumulation, and the modern theory of colonisation" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all thirty-eight
+         sections (`book-gloss-sweep.js`, Dec 2026). NAMESAKES: Nassau is Nassau W. Senior, the economist; the
+         Providence the operatives are told to thank is God's, not the city; a Saint Martin's summer is the saint's,
+         not the Caribbean island; Hegel's "Logic" is a book's title; the John Smith of chapter XXV is the governor of
+         the Edinburgh prison and its Hartford a Huntingdonshire parish; "the Zenith year of the English cotton
+         industry" is a figure; the Council is the Privy Council or the International's General Council. */
+      glossOff: ["Nassau", "Providence", "Saint_Martin", "Logic", "John_Smith_(explorer)", "Hartford", "Zenith", "Council"],
     },
     {
       id: "nietzsche-beyond-good-and-evil",
