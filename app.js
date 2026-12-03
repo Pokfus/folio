@@ -13525,6 +13525,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      first taken here was Ibn Battuta's, placed the same day): this deep teal stands 13.0 from its nearest, Ptahhotep,
      and reads 8.07:1 on the tightest light paper. */
   "Mohandas K. Gandhi": "#003348",
+  /* Dec 2026, adding Whiston's Jewish War and Antiquities: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85,
+     4.5:1 on all forty-three light papers, papers-2 and cards in styles.css), with the Euripides test: the books read
+     beside Josephus (Tacitus, Suetonius, Cassius Dio, Livy, Polybius, Diodorus, Plutarch, Herodotus and the King James
+     Bible) held 25 or more off — the unconstrained best, a plum, stood 13.0 from Tacitus. This deep teal stands 11.4
+     from its nearest, Jefferson, and 32.7 from the nearest companion, Cassius Dio; 4.52:1 on the tightest light paper. */
+  "Flavius Josephus": "#275D5A",
   /* Dec 2026, adding Hultzsch's Inscriptions of Asoka: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1
      on all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 102 inks
      above (the olive first taken here was Ibn Battuta's, placed the same day): this mulberry, 13.0 from Tacitus, 4.68:1
@@ -19570,6 +19576,56 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 21,
       total: 21,
+    },
+    {
+      id: "josephus-jewish-war",
+      title: "The Jewish War",
+      subtitle: "The Wars of the Jews, or the History of the Destruction of Jerusalem",
+      author: "Flavius Josephus",
+      /* between Vespasian's dedication of the Temple of Peace in 75, which Book VII describes, and his death in 79 */
+      written: "75–79 CE",
+      year: 75,
+      added: "2026-12-03",
+      tradition: "Rome",
+      form: "History",
+      translator: "William Whiston",
+      edition: "The Genuine Works of Flavius Josephus, the Jewish Historian, translated by William Whiston, London, 1737",
+      /* Whiston 1737, d. 1752; Gutenberg 2850's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Josephus wrote the Jewish War in Greek in the first century, and William Whiston's translation " +
+        "was published in London in 1737; Whiston died in 1752. The text is Project Gutenberg's transcription, with " +
+        "Whiston's notes.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/2850",
+      /* NO `origLang`: no Greek is shipped. Seven Books, the Preface heading the first. */
+      chapterWord: "Book",
+      count: 7,
+      total: 7,
+    },
+    {
+      id: "josephus-antiquities",
+      title: "Antiquities of the Jews",
+      subtitle: "From the Creation to the Eve of the Revolt",
+      author: "Flavius Josephus",
+      /* finished in Domitian's thirteenth year, when he was fifty-six (Antiquities 20.267) */
+      written: "93–94 CE",
+      year: 93,
+      added: "2026-12-03",
+      tradition: "Rome",
+      form: "History",
+      translator: "William Whiston",
+      edition: "The Genuine Works of Flavius Josephus, the Jewish Historian, translated by William Whiston, London, 1737",
+      /* Whiston 1737, d. 1752; Gutenberg 2848's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Josephus finished the Antiquities in Greek in 93 or 94 CE, and William Whiston's translation " +
+        "was published in London in 1737; Whiston died in 1752. The text is Project Gutenberg's transcription, with " +
+        "Whiston's notes.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/2848",
+      /* NO `origLang`. Twenty Books, the Preface heading the first. */
+      chapterWord: "Book",
+      count: 20,
+      total: 20,
     },
     {
       id: "kojiki",

@@ -27642,6 +27642,160 @@ const BOOKS = {
     ][n - 1],
     minChars: 1000,
   },
+  "josephus-jewish-war": {
+    title: "The Jewish War",
+    // Whiston's own title for it
+    subtitle: "The Wars of the Jews, or the History of the Destruction of Jerusalem",
+    author: "Flavius Josephus",
+    translator: "William Whiston",
+    edition: "The Genuine Works of Flavius Josephus, the Jewish Historian, translated by William Whiston, London, 1737",
+    written: "75–79 CE",
+    year: 75,
+    /* ---------- THE LICENCE, AND WHY THIS TRANSCRIPTION ----------
+       Josephus wrote in Greek in the 70s CE; Whiston's translation was published in 1737 and he died in 1752, so it
+       is public domain everywhere. English Wikisource has no transcription of Whiston's War and its "Antiquities of
+       the Jews" pages are empty book stubs (searched, 2026-12-03), so the text is Project Gutenberg 2850, David
+       Reed's and David Widger's transcription (it does not name the printing it was made from). gutenberg.org was
+       down for maintenance when this was added, so `url` names the same file on PGLAF's mirror.
+       ---------- WHAT IS TAKEN ----------
+       Josephus's Preface and seven Books, with Whiston's chapter summaries and his notes (see `extractWhiston`).
+       Not taken: the transcription's contents, and Whiston's dissertations, which this file does not carry. */
+    rights:
+      "Public domain. Josephus wrote the Jewish War in Greek in the first century, and William Whiston's translation " +
+      "was published in London in 1737; Whiston died in 1752. The text is Project Gutenberg's transcription, with " +
+      "Whiston's notes.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/2850",
+    url: "https://gutenberg.pglaf.org/2/8/5/2850/2850-h/2850-h.htm",
+    layout: "whiston",
+    keepParas: true,
+    whiston: {
+      preface: /<h2>\s*PREFACE\s*<\/h2>/,
+      // Books IV and V set their summary in two <pre>s
+      book: /<h1>\s*BOOK ([IVX]+)\.\s*<\/h1>((?:\s*<pre xml:space="preserve">[\s\S]*?<\/pre>)+)/,
+      // twice printed "CHAPTER V." (Books IV and VII)
+      chapter: /<h2>\s*CHAPTER (\d+|[IVX]+)\.\s*<\/h2>\s*<pre xml:space="preserve">([\s\S]*?)<\/pre>()/,
+      notes: /<p>\s*WAR (?:PREFACE|BOOK \d) FOOTNOTES/,
+      end: /<pre xml:space="preserve">\s*End of the Project Gutenberg/,
+      tocs: 0,
+    },
+    /* THE FRONT MATTER — chapter 0. Josephus's life is his own account (the War, Book III, and his Life); the
+       Aramaic first version is his Preface's; the dates of writing rest on Vespasian's death in 79 and the Temple
+       of Peace, dedicated in 75, which Book VII describes. */
+    about: [
+      "<b>The Jewish War</b> is the history of the great revolt of the Jews of Judaea against Rome, which broke out " +
+        "in 66 CE and ended with the burning of the Temple and the destruction of Jerusalem by Titus in 70, written " +
+        "by a man who fought on both sides. Its seven books begin two centuries earlier, with the sack of Jerusalem by " +
+        "the Seleucid king Antiochus Epiphanes and the rising of the Maccabees, and run through the Hasmonean kings, " +
+        "the long reign of Herod the Great and the Roman governors who followed, to the outbreak of the war. Then come " +
+        "Vespasian's campaign in Galilee, the factions that fought one another inside Jerusalem, the siege and the " +
+        "fall of the city, the triumph of Vespasian and Titus in Rome, and the last stand of the rebels at Masada.",
+      "Josephus, born Joseph son of Matthias, came of a priestly family of Jerusalem and was born in 37 or 38 CE. " +
+        "When the revolt began he was sent to command in Galilee. Besieged by Vespasian at Jotapata in 67, he held " +
+        "out for forty-seven days; when the town fell he survived the suicide of the men hiding with him, gave " +
+        "himself up and foretold to Vespasian that he would be emperor. When the legions proclaimed Vespasian in 69 " +
+        "he set Josephus free, and Josephus took his family name, Flavius. He was with Titus at the siege of " +
+        "Jerusalem, calling on the defenders to surrender, and afterwards lived in Rome as a Roman citizen on an " +
+        "imperial pension, writing the War, the twenty books of the <i>Antiquities of the Jews</i>, his " +
+        "<i>Life</i> and <i>Against Apion</i>. He died about the year 100.",
+      "He wrote the War in Greek, under Vespasian, between about 75 and 79 CE. His Preface says that he had first " +
+        "written it in his own language, Aramaic, for the Jews and other peoples beyond the Euphrates. It is almost " +
+        "the only full account of the war, and the reader should remember who wrote it: a rebel general who went " +
+        "over to the Romans, writing in their capital under the patronage of the men who had destroyed the city. He " +
+        "lays the blame on a few tyrants and brigands among his own people, and keeps the Romans, and Titus above " +
+        "all, as clear of it as he can.",
+      "The translation is <b>William Whiston</b>'s, published in 1737 in his <i>Genuine Works of Flavius " +
+        "Josephus</i>, and it has been the English Josephus ever since. Whiston (1667–1752) was a mathematician who " +
+        "succeeded Isaac Newton as Lucasian Professor at Cambridge and was deprived of the chair in 1710 for his " +
+        "unorthodox views on the Trinity. Each book here is divided, as he divided it, into chapters headed by his " +
+        "summaries and into numbered sections, a system older editions share; modern editions and scholars cite " +
+        "the War by book and a running section number instead, so Whiston's Book I, chapter 1, section 1 is War " +
+        "1.31, his Preface being 1.1–30. Whiston's notes are reproduced. They are a clergyman's of the eighteenth " +
+        "century: many argue that the events fulfilled the prophecies of the Gospels, and some speak of the Jews " +
+        "in the hostile terms of the Christian polemic of his day. The capitals in the chapter summaries are the " +
+        "transcription's.",
+    ],
+    chapterWord: "Book",
+    chapters: [1, 2, 3, 4, 5, 6, 7],
+    titleOf: (n) => "Book " + ["I", "II", "III", "IV", "V", "VI", "VII"][n - 1],
+    minChars: 1000,
+  },
+  "josephus-antiquities": {
+    title: "Antiquities of the Jews",
+    // what the twenty books span; Whiston's title is the bare "Antiquities of the Jews"
+    subtitle: "From the Creation to the Eve of the Revolt",
+    author: "Flavius Josephus",
+    translator: "William Whiston",
+    edition: "The Genuine Works of Flavius Josephus, the Jewish Historian, translated by William Whiston, London, 1737",
+    written: "93–94 CE",
+    year: 93,
+    /* ---------- THE LICENCE, AND WHY THIS TRANSCRIPTION ----------
+       As the Jewish War's above: Whiston 1737 (d. 1752), public domain everywhere. Wikisource's "The Antiquities of
+       the Jews" is a set of empty book pages (2026-12-03), so the text is Project Gutenberg 2848, David Widger's
+       transcription, from PGLAF's mirror (gutenberg.org was down for maintenance). The file says ISO-8859-1 and is
+       UTF-8 (CÆSAR is "Cæsar"); it is decoded as UTF-8.
+       ---------- WHAT IS TAKEN ----------
+       Josephus's Preface and twenty Books, with Whiston's chapter summaries and notes; the second copy of Book
+       VIII's contents that stands inside the text is left out (see `extractWhiston`). */
+    rights:
+      "Public domain. Josephus finished the Antiquities in Greek in 93 or 94 CE, and William Whiston's translation " +
+      "was published in London in 1737; Whiston died in 1752. The text is Project Gutenberg's transcription, with " +
+      "Whiston's notes.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/2848",
+    url: "https://gutenberg.pglaf.org/2/8/4/2848/2848-h/2848-h.htm",
+    layout: "whiston",
+    keepParas: true,
+    whiston: {
+      preface: /<h2>\s*PREFACE\.?\s*(?:<a [^>]*>[\s\S]*?<\/a>|@@FN\d+@@)?\s*<\/h2>/,
+      book: /<h3>\s*<big>BOOK ([IVX]+)\.([\s\S]*?)<\/big>\s*<\/h3>/,
+      // Book XVI's chapter 3 is headed over two <h3>s, the numeral and then the summary
+      chapter: /<h3>\s*CHAPTER (\d+)\.?\s*([\s\S]*?)<\/h3>(?:\s*<h3>(?!\s*CHAPTER)([\s\S]*?)<\/h3>)?/,
+      notes: /<h[23]>\s*FOOTNOTES:?\s*<\/h[23]>/,
+      end: /<div style='text-align:center'>\*\*\* END OF THE PROJECT GUTENBERG/,
+      // Book VIII's contents, a second time: its head and sixteen lines (fifteen chapters and "FOOTNOTES")
+      tocs: 17,
+      // notes the transcription opens with "[" and never closes (Book:note) — the bracket only is taken off
+      unclosed: ["6:20", "8:3", "17:6", "19:11"],
+    },
+    /* THE FRONT MATTER — chapter 0. The date, his age and Epaphroditus are Josephus's own (Antiquities 1.8,
+       20.267); the three passages are 18.63–64, 18.116–119 and 20.200 in the modern numbering. */
+    about: [
+      "<b>Antiquities of the Jews</b> is the history of the Jewish people from the creation of the world to the eve " +
+        "of the revolt against Rome in 66 CE, in twenty books. The first eleven retell the Hebrew Bible — the " +
+        "patriarchs, Moses and the law, the judges, the kings of Israel and Judah, the exile in Babylon and the " +
+        "return under the Persians — adding traditions and explanations of Josephus's own. The last nine carry the " +
+        "story on through Alexander the Great and his successors, the Maccabees and the Hasmonean kings, Pompey's " +
+        "capture of Jerusalem, the reign of Herod the Great, told at length, and the Roman governors of Judaea, " +
+        "ending with Gessius Florus, whose government drove the Jews to war.",
+      "Josephus wrote it in Rome for Greek-speaking readers who were not Jews, to show them the antiquity of his " +
+        "people and the excellence of its laws, at the urging of a patron named Epaphroditus. He finished it, he " +
+        "says, in the thirteenth year of the emperor Domitian, 93 or 94 CE, when he was fifty-six. Born Joseph son " +
+        "of Matthias, of a priestly family of Jerusalem, he had commanded the rebels in Galilee in 67, surrendered " +
+        "to Vespasian and lived on in Rome as a pensioner of the Flavian emperors; his account of the war itself is " +
+        "the <i>Jewish War</i>, written some fifteen years before.",
+      "For the centuries after the Bible ends it is often the only continuous history that survives. It is also read " +
+        "for three short passages on figures of the Gospels: John the Baptist (Book XVIII, chapter 5), James, " +
+        "\"the brother of Jesus, who was called Christ\" (Book XX, chapter 9), and Jesus himself (Book XVIII, " +
+        "chapter 3). The last, known as the <i>Testimonium Flavianum</i>, calls Jesus the Christ and tells of his " +
+        "appearing alive on the third day; most scholars hold that Christian copyists added to it, and many that " +
+        "Josephus wrote some shorter notice of Jesus at that point.",
+      "The translation is <b>William Whiston</b>'s, published in 1737 in his <i>Genuine Works of Flavius " +
+        "Josephus</i>. Whiston (1667–1752) was a mathematician who succeeded Isaac Newton as Lucasian Professor at " +
+        "Cambridge and lost the chair in 1710 for his unorthodox views on the Trinity. Each book is divided, as he " +
+        "divided it, into chapters headed by his summaries and into numbered sections; modern editions and scholars " +
+        "cite the Antiquities by book and a running section number instead, so the passage on Jesus, Whiston's " +
+        "Book XVIII, chapter 3, section 3, is Antiquities 18.63–64. Whiston's notes are reproduced. They are a " +
+        "clergyman's of the eighteenth century: many weigh Josephus against the Bible or argue for prophecy " +
+        "fulfilled, and some speak of the Jews in the hostile terms of the Christian polemic of his day. The " +
+        "capitals in the chapter summaries are the transcription's.",
+    ],
+    chapterWord: "Book",
+    chapters: Array.from({ length: 20 }, (_, i) => i + 1),
+    titleOf: (n) => "Book " + ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV",
+      "XV", "XVI", "XVII", "XVIII", "XIX", "XX"][n - 1],
+    minChars: 1000,
+  },
   "kojiki": {
     title: "Kojiki",
     subtitle: "Records of Ancient Matters",
@@ -42948,6 +43102,171 @@ function extractLincoln(h, BOOK, warn) {
 }
 
 /* ============================================================
+   WHISTON'S JOSEPHUS, ONE GUTENBERG HTML FILE PER WORK              (layout: "whiston")
+   ============================================================
+   Dec 2026, adding The Jewish War (Gutenberg 2850) and the Antiquities of the Jews (Gutenberg 2848), both
+   William Whiston's translation of 1737 in David Widger's transcriptions. Wikisource's Antiquities is a set of
+   empty book pages and its Wars has none, so the text is Gutenberg's. The two files were made by one producer
+   and share a shape, so one reader serves both; the entry's `whiston` block names what differs (the heads of the
+   Books, of the chapters and of the note blocks). What it settled, each a quiet failure if missed:
+   · A TAB IS ONE OF JOSEPHUS'S BOOKS. Whiston prints the Preface apart, but in the Greek it is the opening of
+     Book I (War 1.1–30, Antiquities 1.1–26), so it heads tab 1 under a `bk-head` "Preface"; the Books are
+     checked as a run I..N.
+   · A CHAPTER HEAD IS WHISTON'S CHAPTER AND HIS SUMMARY OF IT: in the War an `<h2>` "CHAPTER 1." and a `<pre>`
+     summary, in the Antiquities one `<h3>` "CHAPTER 1. The Constitution…" (once, Book XVI chapter 3, split over
+     two `<h3>`s). Both become the City of God's form, `<p><span class="bk-n">1</span> <b>summary</b></p>`; the
+     numerals (Arabic, twice a Roman "V." in the War) are checked as a run 1..N in every Book. A Book's own
+     summary ("Containing the interval of…") is its first paragraph, in italics.
+   · THE NOTES ARE WHISTON'S, set after each Book (and after each Preface) as `<p class="foot">` blocks opening on
+     their number and a "return" link to their marker. A note is keyed by that return link, which names the
+     marker's own id — not by its anchor, which the War's Book VII note 1 lacks — and renumbered from 1 per tab in
+     the order cited; a note cited nowhere, or a marker with no note, is reported. Widger's square brackets round
+     each note are taken off.
+   · THE ANTIQUITIES REPEATS BOOK VIII'S CONTENTS inside the text, after Book VII's notes (an `<h3>` linking to
+     the Book and sixteen `toc` paragraphs): dropped, counted (`tocs`). Four of its notes open a bracket the
+     transcription never closes (`unclosed`, checked); a note that runs over a second `foot` block with no number
+     (the War's Book III note 7) is joined to the one before. Books IV and V of the War set their summary in two
+     `<pre>`s.
+   · The section numbers ("1. At the same time…") stay as printed, at the head of their paragraphs. The files
+     have no italics, tables or pictures; an `<img>`, `<table>`, `<pre>` or heading this reader did not place,
+     or text outside every paragraph, is reported. Entities are written as characters (`PG_ENTITIES`). */
+function extractWhiston(h, BOOK, warn) {
+  const W = BOOK.whiston;
+  const c = { books: 0, chapters: 0, notes: 0, markers: 0, tocs: 0, runOn: 0, unclosed: [] };
+  const ents = (x) => x.replace(/&#(\d+);/g, (w, d) => String.fromCharCode(+d)).replace(/&([a-z]+);/g, (m, e) => {
+    if (e === "amp" || e === "lt" || e === "gt" || e === "quot") return m;
+    if (PG_ENTITIES[e] !== undefined) return PG_ENTITIES[e];
+    warn("an entity the edition uses and this reader does not know: " + m);
+    return m;
+  });
+  const flat = (x) => pgFlat(x.replace(/<br\s*\/?>/g, " ")).replace(/<[^>]+>/g, "").trim();
+  const once = (rx, what) => {
+    const all = h.match(new RegExp(rx.source, "g")) || [];
+    if (all.length !== 1) throw new Error("whiston: " + what + " stands " + all.length + " time(s), not once");
+    return h.search(rx);
+  };
+  const from = once(W.preface, "the Preface's head");
+  const to = once(W.end, "the end of the text");
+  let body = ents(h.slice(from, to));
+  /* the Antiquities' second contents of Book VIII */
+  body = body.replace(/<h3>\s*<b><a href="#[^"]*">[\s\S]*?<\/h3>/g, () => { c.tocs++; return ""; });
+  body = body.replace(/<p class="toc">[\s\S]*?<\/p>/g, () => { c.tocs++; return ""; });
+  if (c.tocs !== (W.tocs || 0)) warn(c.tocs + " contents line(s) found inside the text; " + (W.tocs || 0) + " expected");
+  /* the notes: every block from a notes head to the next Book (or the end) */
+  const bookRx = new RegExp(W.book.source, "g");
+  const books = [...body.matchAll(bookRx)].map((m) => ({ at: m.index, end: m.index + m[0].length, num: m[1], sum: flat(m[2] || "") }));
+  books.forEach((b, i) => {
+    if (whistonNum(b.num) !== i + 1) throw new Error("whiston: the Book heads run out of order at " + b.num);
+  });
+  if (books.length !== BOOK.chapters.length) throw new Error("whiston: " + books.length + " Books found; " + BOOK.chapters.length + " expected");
+  c.books = books.length;
+  const out = [];
+  const tabs = books.map((b, i) => ({ b, start: i ? b.at : 0, stop: i + 1 < books.length ? books[i + 1].at : body.length }));
+  tabs.forEach(({ b, start, stop }, ti) => {
+    const n = ti + 1;
+    let seg = body.slice(start, stop);
+    /* the note blocks, out of the segment */
+    const notes = {};
+    let cut = "";
+    const nRx = new RegExp(W.notes.source, "g");
+    const heads = [...seg.matchAll(nRx)].map((m) => m.index);
+    if (!heads.length) warn("Book " + n + ": no block of notes");
+    for (let k = heads.length - 1; k >= 0; k--) {
+      const a = heads[k];
+      const bh = new RegExp(W.book.source).exec(seg.slice(a));
+      const e = bh ? a + bh.index : seg.length;
+      cut = seg.slice(a, e) + cut;
+      seg = seg.slice(0, a) + seg.slice(e);
+    }
+    /* a block that does not open on a number continues the note before it (the War's Book III note 7) */
+    let last = null;
+    const left = cut.replace(nRx, "").replace(/<p class="foot">([\s\S]*?)<\/p>/g, (w, x) => {
+      const m = /^\s*(\d+)\s*\(<a href="#([^"]+)">return<\/a>\)\s*<br \/>\s*([\s\S]*)$/.exec(x);
+      if (!m) {
+        if (!last) warn("Book " + n + ": a note that does not open on its number and return link: " + flat(x).slice(0, 60));
+        else { notes[last] += " " + pgFlat(x); c.runOn++; }
+        return "";
+      }
+      if (notes[m[2]] !== undefined) warn("Book " + n + ": two notes return to " + m[2]);
+      notes[m[2]] = pgFlat(m[3]);
+      last = m[2];
+      c.notes++;
+      return "";
+    });
+    for (const key of Object.keys(notes)) {
+      const t = notes[key];
+      if (/^\[/.test(t) && /\]$/.test(t)) notes[key] = t.slice(1, -1).trim();
+      else if (/^\[/.test(t)) { notes[key] = t.slice(1).trim(); c.unclosed.push(n + ":" + key.replace(/^.*-/, "")); }
+      else warn("Book " + n + ": the note returning to " + key + " is not set in square brackets");
+    }
+    const debris = left.replace(/<p>\s*(?:<br \/>\s*)*(?:<a [^>]*>\s*(?:<!--[^>]*-->)?\s*<\/a>\s*)*(?:<br \/>\s*)*<\/p>|<div style="height: 4em;">\s*(?:<br \/>)*\s*<\/div>|<hr \/>|<p>|<\/p>|<a [^>]*>\s*(?:<!--[^>]*-->)?\s*<\/a>|\s/g, "");
+    if (debris) warn("Book " + n + ": text among the notes: " + debris.slice(0, 80));
+    /* the markers, numbered from 1 per tab in the order cited */
+    const seen = [], map = {};
+    seg = seg.replace(/<a\s+href="#([^"]*note-\d+)"\s+name="([^"]+)"\s+id="[^"]*"\s*>\s*(?:<small>)?\s*\d+\s*(?:<\/small>)?\s*<\/a>/g, (w, href, name) => {
+      c.markers++;
+      if (notes[name] === undefined) { warn("Book " + n + " cites a note " + name + " that is not printed"); return ""; }
+      if (!map[name]) { seen.push(notes[name]); map[name] = seen.length; }
+      return "@@FN" + map[name] + "@@";
+    });
+    const unused = Object.keys(notes).filter((k) => !map[k]);
+    if (unused.length) warn("Book " + n + ": note(s) printed but never cited: " + unused.join(", "));
+    /* the Book's head and summary, and the Preface's */
+    const bh = new RegExp(W.book.source).exec(seg);
+    seg = seg.slice(0, bh.index) + "<p>@@SUM" + b.sum + "</p>" + seg.slice(bh.index + bh[0].length);
+    if (n === 1) seg = seg.replace(new RegExp(W.preface.source), (w) => {
+      const fn = (w.match(/@@FN\d+@@/) || [""])[0];
+      return "<p>@@HEADPreface" + fn + "</p>";
+    });
+    /* the chapters */
+    let k = 0;
+    seg = seg.replace(new RegExp(W.chapter.source, "g"), (w, num, sum, sum2) => {
+      k++;
+      const v = /^\d+$/.test(num) ? +num : whistonNum(num);
+      if (v !== k) warn("Book " + n + ": chapter " + k + " is headed " + num);
+      let s = flat((sum || "") + " " + (sum2 || "")).replace(/^\.\s*/, "");
+      if (!s) warn("Book " + n + ": chapter " + k + " has no summary");
+      c.chapters++;
+      return "<p>@@CH" + k + "@@" + s + "</p>";
+    });
+    if (!k) warn("Book " + n + ": no chapter heads");
+    seg = seg.replace(/<!--[\s\S]*?-->/g, "");
+    seg = seg.replace(/<div style="height: 4em;">\s*(?:<br \/>)*\s*<\/div>/g, "").replace(/<hr \/>/g, "");
+    seg = seg.replace(/<\/?a\b[^>]*>/g, "");
+    if (/<(?:img|table|pre|div|h[1-6]|blockquote)\b/.test(seg))
+      warn("Book " + n + ": markup this reader does not know: " + seg.match(/<(?:img|table|pre|div|h[1-6]|blockquote)\b[^>]*>/)[0]);
+    let x = stripTags(seg);
+    x = x.replace(/\s+/g, " ").replace(/\s*<br>\s*/g, "<br>");
+    x = x.replace(/<p>(?:\s|<br>)*/g, "<p>").replace(/(?:\s|<br>)*<\/p>/g, "</p>").replace(/<p><\/p>/g, "");
+    x = x.replace(/\s*(<\/?p\b[^>]*>)\s*/g, "$1");
+    x = x.replace(/\s*@@FN(\d+)@@/g, '<sup class="fn" data-fn="$1"></sup>');
+    x = x.replace(/<p>@@SUM([^<]*)<\/p>/, (w, t) => (t ? "<p><i>" + t + "</i></p>" : ""));
+    x = x.replace(/<p>@@HEAD/g, '<p class="bk-head">');
+    x = x.replace(/<p>@@CH(\d+)@@([\s\S]*?)<\/p>/g, '<p><span class="bk-n">$1</span> <b>$2</b></p>');
+    x = x.replace(/<\/p>(?=<)/g, "</p>\n").trim();
+    if (/@@/.test(x)) warn("Book " + n + ": a placeholder was left in the text");
+    if (/<br>/.test(x)) warn("Book " + n + ": a line break inside a paragraph");
+    const loose = x.replace(/<p\b[^>]*>[\s\S]*?<\/p>/g, "").trim();
+    if (loose) warn("Book " + n + ": text outside every paragraph: " + loose.slice(0, 80));
+    out.push({ n, html: x, notes: seen });
+  });
+  if (c.unclosed.join() !== (W.unclosed || []).join())
+    warn("notes whose closing bracket the transcription leaves out (Book:note): " + (c.unclosed.join(", ") || "none") +
+      "; expected " + ((W.unclosed || []).join(", ") || "none"));
+  return { chapters: out, counts: c };
+}
+function whistonNum(s) {
+  const V = { I: 1, V: 5, X: 10, L: 50 };
+  let n = 0;
+  for (let i = 0; i < s.length; i++) {
+    const v = V[s[i]], nx = V[s[i + 1]];
+    if (!v) return 0;
+    n += nx && nx > v ? -v : v;
+  }
+  return n;
+}
+
+/* ============================================================
    GIBBON'S DECLINE AND FALL — one Gutenberg HTML file of six volumes     (layout: "gibbon")
    ============================================================
    Dec 2026. Project Gutenberg 25717, David Widger's assembly of ebooks 731–736 (David Reed's
@@ -47000,6 +47319,29 @@ async function fetchEnglish() {
     console.log("  " + g.chapters.length + " tabs, " + c.pieces + " piece heads, " + c.dates + " first line(s) set as paragraphs, " +
       c.pres + " preformatted block(s) set as " + c.preParas + " paragraph(s), " + c.breaks + " line break(s) kept; " +
       c.frontMatter + " volume title page(s) left out, " + c.dw + " transcriber's note(s) taken out");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
+  /* WHISTON'S JOSEPHUS — one Gutenberg HTML file per work, cut at its Books; see the block above extractWhiston. */
+  if (BOOK.layout === "whiston") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-page.html");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else {
+      raw = new TextDecoder(BOOK.charset || "utf-8").decode(await fetchBuffer(BOOK.url));
+      fs.mkdirSync(CACHE, { recursive: true });
+      fs.writeFileSync(cf, raw);
+    }
+    const g = correctGot(extractWhiston(raw.replace(/\r\n?/g, "\n"), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " Books, " + c.chapters + " chapter heads, " + c.notes + " notes (" + c.markers +
+      " markers, " + c.runOn + " note(s) run on over a second block); " + c.tocs + " contents line(s) inside the text left out");
     g.chapters.forEach((ch) => {
       if (ch.n < FROM || ch.n > TO) return;
       if (ch.html.length < (BOOK.minChars || 200))
