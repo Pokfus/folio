@@ -654,7 +654,9 @@
   /* …and us-375 (2026-11-19, on request): "Declaration of Independence" links site-wide, but its "Anti-Masonic Declaration of Independence" is another document */
   /* …and jp-234, jp-237, jp-239 (2026-11-22, on request): "Taira" links the Taira clan, but these cards' first Taira is Taira no Yoritsuna or Taira no Kagetaka, men with no term of their own, and no bare clan mention follows */
   /* …and 25 more cards (2026-11-28): the admin editor's own per-card removals (`ADMIN_EDITS.glossOff`), baked in from the published overlay */
-  const GLOSS_OFF_CARD = {"ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"]};   // gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province
+  /* …and three China cards (2026-12-03, with the Three Kingdoms glossary terms): cnh-339 and cnh-344's "Emperor Jing" is the boy emperor of
+     Northern Zhou who abdicated to Yang Jian in 581, and cnh-381's "Lu Zhi" the Tang minister of the 790s — not the Han men of those names */
+  const GLOSS_OFF_CARD = {"cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"]};   // gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [], sh = (id && GLOSS_OFF_CARD[id]) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
@@ -4274,6 +4276,11 @@
        and the astronomer's black hole took Calcutta's "Black Hole" (gin-504); each now links by itself only where it belongs */
     "Shu_(Egyptian_god)": { roots: ["egypt"], text: /Egypt/, tags: ["egypt"] },
     Black_hole: { roots: ["astro"], text: /\bblack holes?\b|\bBlack holes?\b/, tags: ["astronomy", "physics"] },
+    /* 2026-12-03: Zhang Jue's two brothers carry their bare names, which are also the Han founder's strategist Zhang Liang (cnh-216, 217, 219,
+       gc-915, the Hongmen banquet) and Zhang Fei's son Zhang Bao; they link only where the Yellow Turbans are in the text (the Romance's
+       later chapters are switched off in .claude/book-gloss-off.json) */
+    "Zhang_Liang_(Yellow_Turban)": { roots: [], text: /Yellow Turban|Zhang Jue|Zhang Jiao/, tags: ["yellow turban rebellion"] },
+    "Zhang_Bao_(Yellow_Turban)": { roots: [], text: /Yellow Turban|Zhang Jue|Zhang Jiao/, tags: ["yellow turban rebellion"] },
   };
   /* A TERM THAT MEANS SOMETHING ELSE INSIDE A COLLECTION (2026-11-16, on request: "in the Ancient Egypt collection,
      whenever the word Egypt is a gloss link, it should refer to the Ancient Egypt gloss, not the modern country").
