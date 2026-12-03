@@ -29297,6 +29297,82 @@ const BOOKS = {
     ][n],
     minChars: 800,   // chapter X, on the forms of a commonwealth, is two sections
   },
+  "malthus-population": {
+    title: "An Essay on the Principle of Population",
+    subtitle: "As It Affects the Future Improvement of Society, with Remarks on the Speculations of Mr. Godwin, M. Condorcet, and Other Writers",
+    author: "Thomas Robert Malthus",
+    /* NO `translator`: written in English. */
+    edition: "The first edition, printed for J. Johnson, London, 1798",
+    written: "1798",
+    year: 1798,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Malthus published the Essay anonymously in London in 1798 and died in 1834, so there is no copyright in it
+       anywhere. THE SOURCE IS PROJECT GUTENBERG EBOOK 4239, the text of the FIRST edition (its title page,
+       "London, printed for J. Johnson, in St. Paul's Church-yard, 1798", and the Preface dated 7 June 1798 are
+       reproduced at the head of the file; the nineteen chapters, the last two on Providence and the problem of
+       evil, are the 1798 Essay's, which the enlarged edition of 1803 recast). The transcriber (Charles Aldarondo)
+       does not name the printing typed from, and the file numbers the chapters in Arabic figures. Wikisource was
+       not checked: its API refused the session (rate limit, 3 Dec 2026). Fetched from Gutenberg's pglaf mirror
+       (www.gutenberg.org was down for maintenance), which serves the same file at the same path. */
+    rights:
+      "Public domain worldwide. Thomas Robert Malthus published An Essay on the Principle of Population in London " +
+      "in 1798 and died in 1834, so it has never been in copyright anywhere since. The text is Project Gutenberg's " +
+      "transcription of the first edition of 1798.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/4239",
+    urls: ["https://gutenberg.pglaf.org/4/2/3/4239/4239-h/4239-h.htm"],
+    layout: "pgchapters",
+    /* the file's divisions, chapter summaries, verse and four tables are reshaped into James's form — see `malthusPrep` */
+    prep: "malthus",
+    chapterHead: /<h3 class="won">([IVX]+)<\/h3>/,
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the dates are the record's. */
+    about: [
+      "<b>An Essay on the Principle of Population</b> argues that the hopes of its age for a perfect society run " +
+        "into one hard limit: people multiply faster than food. Thomas Robert Malthus starts from two postulates — " +
+        "<i>That food is necessary to the existence of man</i>, and <i>That the passion between the sexes is " +
+        "necessary and will remain nearly in its present state</i> — and draws the conclusion that <i>the power of " +
+        "population is indefinitely greater than the power in the earth to produce subsistence for man</i>. " +
+        "<i>Population, when unchecked, increases in a geometrical ratio. Subsistence increases only in an " +
+        "arithmetical ratio.</i> The gap is closed, he argues, by <i>a strong and constantly operating check on " +
+        "population from the difficulty of subsistence</i>.",
+      "The first chapters follow those checks through the hunters of America, the shepherd peoples who overran " +
+        "Rome, and the nations of modern Europe. Malthus divides them in two: a <i>preventive check</i>, when the " +
+        "fear of being unable to feed a family delays marriage, and a <i>positive check</i>, when the poor cannot " +
+        "feed the children they have — and concludes that <i>All these checks may be fairly resolved into misery " +
+        "and vice.</i> He uses the point against England's poor laws, which, he argues, raise the number of people " +
+        "without raising the food, and he reads the growth of the American colonies and the tables of births and " +
+        "burials of Prussian provinces as evidence. The middle chapters answer the two writers named in the title: " +
+        "Condorcet's <i>Sketch</i> of the progress of the human mind and William Godwin's <i>Political Justice</i> " +
+        "and <i>Enquirer</i>, with their visions of a society of equals, the indefinite prolongation of life and the " +
+        "fading of the passion between the sexes. Chapters 16 and 17 dispute Adam Smith and the French economists on " +
+        "what wealth is and what makes the labouring poor better off, and the last two turn to theology: why a good Creator should have made a world under this law. " +
+        "Malthus answers that the world is <i>a mighty process for the creation and formation of mind</i>, in which " +
+        "want and difficulty rouse men to exertion.",
+      "Malthus was born in Surrey in 1766, studied at Jesus College, Cambridge, and became a clergyman of the Church " +
+        "of England. The Essay, his Preface says, <i>owes its origin to a conversation with a friend</i> on " +
+        "Godwin's essay on avarice and profusion; it appeared without his name in 1798. He spent the next years " +
+        "gathering evidence, and the second edition of 1803 was a much larger and largely new book, which added " +
+        "moral restraint to the checks and dropped the closing theology; he revised it through several more " +
+        "editions. From 1805 he taught history and political economy at the East India Company's college, later at " +
+        "Haileybury, and he died in 1834.",
+      "Few short books have been argued over so long. Its critics, Godwin among them, answered it for decades, and " +
+        "its name became an adjective. Charles Darwin, reading it in 1838, found in its struggle for existence the " +
+        "key to natural selection, and Alfred Russel Wallace came to the same idea through it. In the century " +
+        "after it Europe's food grew faster than its people, against the Essay's expectation, but the question it put — " +
+        "what happens when a population outgrows its resources — is still asked in its terms.",
+      "The text here is the first edition of 1798, the Essay as Malthus first published it, which later editions " +
+        "replaced. It is given in its own order: the Preface, then the nineteen chapters, so a tab's number runs " +
+        "one ahead of the chapter's; the chapters are numbered in figures, as the transcription numbers them. Each " +
+        "chapter opens with the edition's summary of its matters, set as a head line. The four tables of births, " +
+        "burials and marriages in chapter 7, which Malthus copies from Süssmilch through Richard Price, are kept, " +
+        "each followed by Price's remark on it. Not included: the title page.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 20 }, (_, i) => i + 1),
+    titleOf: (n) => (n === 1 ? "Preface" : "Chapter " + (n - 1)),
+  },
   "megasthenes-indica": {
     title: "Indica",
     subtitle: "Ancient India as Described by Megasthenês and Arrian",
@@ -44187,6 +44263,88 @@ function lockePrep(h, warn) {
 }
 
 /* ============================================================
+   MALTHUS'S ESSAY ON POPULATION — a Gutenberg file reshaped into the `pgchapters` form     (prep: "malthus")
+   ============================================================
+   Dec 2026. Gutenberg ebook 4239 is the first edition of 1798, in an old HTML file: upper-case tags, every
+   division an `<H3 ALIGN="center">` ("Preface", "CHAPTER 1" … "CHAPTER 19", the chapter numbers in figures),
+   a `<BR>` between paragraphs, and no notes. This rewrites it into the shape `extractPgChapters` reads, every
+   step counted and throwing on a mismatch:
+   · TWENTY DIVISIONS: the Preface and the nineteen chapters, each opened by `<hr class="chap" />` and a
+     sequential `<h3 class="won">` numeral; the chapter numbers are read as a run 1..19 before they go. The
+     title page above the Preface is left out.
+   · EACH CHAPTER'S SUMMARY — the dash-separated list of its matters, `<P CLASS="intro">` under its head — is
+     set as a head line (`<h6>`, which the reader keeps as `bk-head`), as the Origin's argument is.
+   · THE VERSE (two couplets, Shakespeare's and Pope's, `<P CLASS="poem">`) becomes a quotation, lines kept.
+   · THE FOUR TABLES of chapter 7 (Süssmilch's figures through Price) are `<PRE>` art aligned by spaces, each
+     with Price's remark in quotation marks under it inside the same block. Each becomes a `center` table —
+     its title row, its head row (the two "Proportion" columns joined from their three lines) and its rows,
+     every row read by one pattern and counted — and the remark a paragraph after it. */
+function malthusPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("malthus: expected " + n + " " + what + ", found " + k); };
+  h = h.replace(/<(\/?)([A-Za-z][A-Za-z0-9]*)/g, (w, sl, t) => "<" + sl + t.toLowerCase());
+  h = h.replace(/&([A-Za-z0-9]+);/g, (w, k) => {
+    if (k === "mdash") return "—";
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("malthus: an entity the prep does not know: " + w);
+    return w;
+  });
+  const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
+  if (s0 < 0 || e0 < 0) throw new Error("malthus: Gutenberg's START and END lines are missing");
+  let b = h.slice(s0, e0);
+  want("Preface heads", 1, /<h3 ALIGN="center">\s*Preface\s*<\/h3>/g);
+  want("chapter heads", 19, /<a NAME="chap\d+"><\/a>\s*<h3 ALIGN="center">\s*CHAPTER \d+\s*<\/h3>/g);
+  want("chapter summaries", 20, /<p CLASS="intro">/g);   // the title page's, and one per chapter
+  want("verse paragraphs", 2, /<p CLASS="poem">/g);
+  want("tables", 4, /<pre STYLE="margin-left: 5%">/g);
+  let k = 0;
+  const mark = () => '<hr class="chap" />\n<h3 class="won">' + toRoman(++k) + "</h3>\n";
+  b = b.replace(/<h3 ALIGN="center">\s*Preface\s*<\/h3>/, () => mark());
+  b = b.replace(/<a NAME="chap(\d+)"><\/a>\s*<h3 ALIGN="center">\s*CHAPTER (\d+)\s*<\/h3>\s*<p CLASS="intro">([\s\S]*?)<\/p>/g, (w, a, r, sum) => {
+    if (+a !== k || +r !== k) throw new Error("malthus: chapter " + k + " is headed " + r);
+    return mark() + "<h6>" + sum.replace(/\s+/g, " ").trim() + "</h6>\n";
+  });
+  if (k !== 20) throw new Error("malthus: " + k + " divisions marked, 20 expected");
+  /* the title page, which stands before the Preface, is outside every division; drop its block so no head is left */
+  const at0 = b.indexOf('<h3 class="won">I</h3>');
+  if (/<p CLASS="intro">/.test(b.slice(at0))) throw new Error("malthus: a chapter summary was not taken");
+  b = b.replace(/<p CLASS="poem">([\s\S]*?)<\/p>/g, (w, t) =>
+    "<blockquote><p>" + t.split(/<br>/).map((x) => x.replace(/\s+/g, " ").trim()).filter(Boolean).join("<br>") + "</p></blockquote>");
+  /* the tables */
+  let rows = 0;
+  b = b.replace(/<pre STYLE="margin-left: 5%">\n([\s\S]*?)<\/pre>/g, (w, t) => {
+    const lines = t.split("\n");
+    const title = lines.shift().trim();
+    const q = t.indexOf('"');
+    if (q < 0) throw new Error("malthus: the table " + title + " has no remark under it");
+    const remark = t.slice(q).replace(/\s+/g, " ").trim();
+    const grid = t.slice(0, q).split("\n").slice(1).filter((x) => x.trim());
+    const head = grid.filter((x) => !/\d{4}\s/.test(x)), data = grid.filter((x) => /\d{4}\s/.test(x));
+    if (head.length !== 3) throw new Error("malthus: the table " + title + " has " + head.length + " head lines, 3 expected");
+    const first = /Annual Average/.test(head[1]) ? "Annual Average" : "";
+    const tr = (cells, tag) => "<tr>" + cells.map((c) => "<" + tag + ">" + c + "</" + tag + ">").join("") + "</tr>";
+    const body = data.map((x) => {
+      const m = /^\s*(\d+ [Yy]rs to \d{4})\s+([\d,]+)\s+([\d,]+)\s+([\d,]+)\s+(\d+ to \d+)\s+(\d+ to \d+)\s*$/.exec(x);
+      if (!m) throw new Error("malthus: a row of " + title + " the pattern does not read: " + x);
+      rows++;
+      return tr(m.slice(1), "td");
+    });
+    return '<div class="center"><table>' +
+      '<tr><th colspan="6">' + title + "</th></tr>" +
+      tr([first, "Births", "Burials", "Marriages", "Proportion of Births to Marriages", "Proportion of Births to Burials"], "th") +
+      body.join("") + "</table></div>\n<p>" + remark + "</p>";
+  });
+  if (rows !== 13) throw new Error("malthus: " + rows + " table rows read, 13 expected");
+  /* the breaks between paragraphs and the date line's own break; then Gutenberg's closing lines, in a <pre> before the END line */
+  b = b.replace(/(?:<br>\s*)+(?=<p\b|<blockquote|<div|<hr|<a |$|<pre>)/g, "").replace(/<br>\s*<\/p>/g, "</p>");
+  want("closing lines", 1, /<pre>\s*End of the Project Gutenberg EBook/g);
+  b = b.slice(0, b.search(/<pre>\s*End of the Project Gutenberg EBook/));
+  b = b.replace(/<p CLASS="noindent">/g, "<p>").replace(/<a NAME="[^"]*"><\/a>/g, "");
+  if (/<(?:pre|h[1-5])\b/.test(b.slice(b.indexOf('<h3 class="won">I</h3>') + 20).replace(/<h3 class="won">[IVX]+<\/h3>/g, "")))
+    warn("malthus: a head or a <pre> is left inside the text");
+  return h.slice(0, s0) + b + '<hr class="chap" />\n' + h.slice(e0);
+}
+
+/* ============================================================
    A GUTENBERG HTML EDITION WITH ITS NOTES COLLECTED AT THE END     (layout: "pglinknote")
    ============================================================
    Nov 2026, adding Darwin's The Expression of the Emotions in Man and Animals (Gutenberg ebook 1227).
@@ -48990,7 +49148,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +
