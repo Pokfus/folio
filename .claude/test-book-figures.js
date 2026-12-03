@@ -12,7 +12,9 @@
 //      outside the offsets (`bkTextNodes`); the read-aloud player skips a picture (`.ls-skip`);
 //   3. two pictures after one paragraph keep the table's order (Plate V before Plate VI in Section 12);
 //   4. a broken picture is removed, not left as a broken box;
-//   5. a book with no pictures asks for no figures file.
+//   5. a book with no pictures asks for no figures file;
+//   6. Euclid (Dec 2026): every figure of the eight books after its paragraph, with no label or caption (the edition
+//      prints none), each drawn at its printed share of a 28em measure (`pw`, the table's `pageWidth`).
 // --shots writes docs/mockups/library-figures/darwin-section-3.png (desktop) and -phone.png.
 //
 // Re-run after touching bookFigsApply, bookIngest's figures queue, bookBundle, bkTextNodes, any `.bk-fig` rule in
@@ -62,6 +64,8 @@ require(path.join(ROOT, "books/figures/darwin-expression-of-emotions.js"));
 const FIGS = window.FOLIO_BOOK_FIGS_IN[0].figs;
 const ID = "darwin-expression-of-emotions";
 const BROKEN = FIGS.find((f) => f.label === "Fig. 21.");
+require(path.join(ROOT, "books/figures/euclid-elements.js"));
+const EFIGS = window.FOLIO_BOOK_FIGS_IN.find((b) => b.id === "euclid-elements").figs;
 
 async function open(ctx, hash, vp) {
   const page = await ctx.newPage();
@@ -184,6 +188,48 @@ const ready = (page) => page.waitForSelector(".bk-prose p", { timeout: 20000 });
   check("a book with no pictures asks for no figures file", !asked.some((u) => u.startsWith("/books/figures/")), JSON.stringify(asked.filter((u) => u.startsWith("/books"))));
   check("…and draws none", (await p2.$$(".bk-fig")).length === 0);
   await p2.close();
+
+  /* ---- 6. Euclid: 277 unlabelled figures, each its printed share of the page (`pw`) ---- */
+  const EID = "euclid-elements";
+  const pe = await open(ctx, "#book/" + EID + "/1");
+  await ready(pe);
+  for (const n of [1, 2, 3, 4, 5, 6, 7, 8]) {
+    const tabName = "Book " + n;   // the head counts tabs: Book XI is "Book 7"
+    await pe.evaluate((n) => { location.hash = "#book/euclid-elements/" + n; }, n);
+    await pe.waitForFunction((t) => { const h = document.querySelector(".bk-ch-n"); return h && h.textContent.trim() === t; }, tabName, { timeout: 15000 });
+    await pe.waitForTimeout(150);
+    const want = EFIGS.filter((f) => f.n === n);
+    const got = await pe.evaluate(() => {
+      const prose = document.querySelector(".bk-prose");
+      const ps = Array.from(prose.querySelectorAll("p"));
+      return Array.from(prose.querySelectorAll("figure.bk-fig")).map((f) => {
+        let prev = f.previousElementSibling; while (prev && prev.matches("figure.bk-fig")) prev = prev.previousElementSibling;
+        return { src: f.querySelector("img").getAttribute("src"), after: prev ? ps.indexOf(prev) + 1 : -1,
+          top: f.parentElement === prose, b: !!f.querySelector("figcaption b"), cap: f.querySelector(".bk-fig-cap").textContent };
+      });
+    });
+    check(tabName + ": " + want.length + " figures, in order, each after the paragraph its row names",
+      got.length === want.length && got.every((g, i) => g.src === want[i].src && g.after === want[i].at && g.top),
+      JSON.stringify(got.slice(0, 3)) + " vs " + JSON.stringify(want.slice(0, 3).map((f) => [f.src, f.at])));
+    check(tabName + ": no label and no caption, as the 1872 page prints none", got.every((g) => !g.b && g.cap === ""));
+  }
+  // Book I: a small diagram is drawn at its share of a 28em measure, not across it
+  await pe.evaluate(() => { location.hash = "#book/euclid-elements/1"; });
+  await pe.waitForFunction(() => document.querySelector(".bk-ch-n").textContent.trim() === "Book 1");
+  const sized = await pe.evaluate(() => Array.from(document.querySelectorAll(".bk-fig img")).map((i) => {
+    const em = parseFloat(getComputedStyle(i).fontSize);
+    return { src: i.getAttribute("src"), w: i.getBoundingClientRect().width, em, prose: document.querySelector(".bk-prose").clientWidth };
+  }));
+  const pwOk = sized.every((z) => {
+    const f = EFIGS.find((x) => x.src === z.src);
+    const want = Math.min(z.prose, 28 * f.pw * z.em, 0.78 * 900 * f.w / f.h);
+    return Math.abs(z.w - want) <= Math.max(1.5, want * 0.015);   // the computed em is rounded
+  });
+  check("Book I: every figure is its printed share of the measure (28em × w / pageWidth)", pwOk && sized.length > 0,
+    JSON.stringify(sized.slice(0, 3)));
+  const one = EFIGS.find((f) => f.n === 1 && f.pw < 0.5);
+  check("…so a small diagram is narrower than half the measure", !!one && sized.some((z) => z.src === one.src && z.w < 14 * z.em + 1));
+  await pe.close();
 
   /* ---- the phone: a tall plate fits the screen ---- */
   const ph = await open(ctx, "#book/" + ID + "/7", { width: 390, height: 844 });

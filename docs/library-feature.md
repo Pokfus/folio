@@ -1388,7 +1388,8 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   drained by `bookIngest` into `BOOK_FIGS`); `paint` calls `bookFigsApply` after the glossary, quotation and units
   passes and before the highlights go back on. A picture stands after its paragraph (or after the block holding it,
   never inside a quotation or a paired row), lazy, its box reserved from `w`/`h`; no wider than about a printed page (28em) and a tall plate held to 78vh (its width set from `w`/`h`); a
-  picture that cannot load removes its frame. `bkTextNodes` rejects `.bk-fig`, so no highlight offset runs through a
+  picture that cannot load removes its frame. With the table's `pageWidth`, a picture is held to its printed
+  share of the 28em measure instead (`pw`). `bkTextNodes` rejects `.bk-fig`, so no highlight offset runs through a
   caption; `.ls-skip` keeps it from the read-aloud player; it holds no `<p>`, so paragraph addresses are unchanged.
   The ink and the saved reading place are fractions of the chapter's height, so in a chapter that gains pictures they
   shift by the pictures' share — once, when a book first gets them.
@@ -1400,7 +1401,13 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
 - **Books so far**: *The Expression of the Emotions* (28: 21 woodcuts, 7 heliotype plates; placements from Gutenberg
   #1227's layout, checked against Darwin's references and, for the plates, the pages the 1872 List of Illustrations
   says each faces — which moves Plates IV and VI from where Gutenberg put them). Aesop's Fables, the book first
-  suggested, has only a frontispiece and a cover on Wikisource, no picture per fable.
+  suggested, has only a frontispiece and a cover on Wikisource, no picture per fable. *The Elements* (Euclid, Dec 2026;
+  277 figures, every one the Commons file the Wikisource transcription shows; each placed after the paragraph whose
+  text stands just before it in the transcription, a figure inside a long paragraph going to its nearer end; no
+  label or caption, since Todhunter prints none). It added two things to the table: `label: ""` for a figure printed
+  with neither, and the book's optional `pageWidth` (the scans' printed measure in pixels), which draws each
+  picture at its printed share of a 28em measure (`pw`) instead of across it — a small diagram stood beside the
+  proof, not over the page. Chosen over the Origin (one folding diagram) and Candide (26 decorative plates).
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.

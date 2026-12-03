@@ -24270,9 +24270,10 @@ const BOOKS = {
         "argument begins a new line, with the definition, postulate, axiom or proposition it rests on named " +
         "at the end of the line in square brackets, as in <i>[Postulate 3.</i>; those references are kept, " +
         "and so are the short notes in square brackets within the books. His preface, introductory remarks, " +
-        "the notes after the text, the appendix and the exercises are not included. <b>Nor are the " +
-        "diagrams</b>: the Library is text only, and the edition's figures are pictures. Every proposition " +
-        "names its points by letters, so it can still be followed with a pencil and paper.",
+        "the notes after the text, the appendix and the exercises are not included. The edition's figures " +
+        "stand beside the propositions they belong to, from the scans on Wikimedia Commons, after the paragraph " +
+        "nearest to where the 1872 page set each one. Todhunter printed no caption or number under a figure, " +
+        "so they carry none here: each proposition names its points by letters, and so does its figure.",
     ],
 
     /* One tab per book of the Elements, as the edition heads it ("BOOK I."); "Book" so that each tab is the
