@@ -18721,6 +18721,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Section",
       count: 15,
       total: 15,
+      /* the 21 woodcuts and 7 photographic plates, back beside the text (Dec 2026): books/figures/<id>.js, from
+         .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 15 sections
          (every `.ttip`, 88 keys, Nov 2026). NAMESAKES: Darwin's Anubis is the baboon, not the god; his Christian is
          Christian Gaika, a man; his Gloucester is Shakespeare's Duke, not the city; his Titus is Titus Andronicus, his
@@ -20319,6 +20322,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      every link the reader drew in all 101 books, about 11,700 of them, read against its sentence). They
      ride in the LAZY file because nobody needs them before the book is open. */
   const BOOK_GLOSS_OFF = {};
+  /* The edition's own pictures (Dec 2026, on request: "texts that originally have images do not have them") —
+     id -> [{ n, at, src, src500, w, h, label, cap, alt, href }], from books/figures/<id>.js, which
+     .claude/book-figures.js generates from .claude/book-figures.json. Loaded in the same bundle as the
+     text when the catalogue row says `figures: true`; placed after the prose by `bookFigsApply`. */
+  const BOOK_FIGS = {};
   /* …overlaid with the admin's own edits (Aug 2026, on request: an admin should be able to edit the text
      of a book's opening About chapter). It follows the QUOTES pattern rather than the Mission's, and the
      difference is where the words end up living. The Mission's prose has mission.js to be baked back into;
@@ -20359,6 +20367,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (inc.emended) BOOK_EMENDED[inc.id] = inc.emended | 0;
       if (inc.glossOff || inc.glossOffIn) BOOK_GLOSS_OFF[inc.id] = { off: inc.glossOff || [], offIn: inc.glossOffIn || {} };
     });
+    const fq = window.FOLIO_BOOK_FIGS_IN || [];
+    window.FOLIO_BOOK_FIGS_IN = [];
+    fq.forEach((inc) => { if (inc && inc.id) BOOK_FIGS[inc.id] = inc.figs || []; });
   }
   function bookOrigIngest() {
     const q = window.FOLIO_BOOK_ORIG_IN || [];
@@ -20376,7 +20387,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function bookBundle(id) {
     const name = "book:" + id;
-    if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: ["books/" + id + ".js"], after: bookIngest };
+    /* a book with pictures brings its small list of them in the same bundle: the text and its plates arrive together */
+    const files = ["books/" + id + ".js"].concat(BOOK_BY_ID[id] && BOOK_BY_ID[id].figures ? ["books/figures/" + id + ".js"] : []);
+    if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: files, after: bookIngest };
     return name;
   }
   // a book's read-aloud lexicon, only where listen/pron/index.js lists one (null otherwise: nothing to fetch)
@@ -36789,7 +36802,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const roots = pageEl.querySelectorAll(col === "or" ? ".bk-col-or" : (pageEl.querySelector(".bk-bi") ? ".bk-col-en" : ".bk-prose"));
     const out = [];
     roots.forEach((r) => {
-      const w = document.createTreeWalker(r, NodeFilter.SHOW_TEXT, null);
+      // a picture's caption is not the book's text: no offset is measured through it (bookFigsApply)
+      const w = document.createTreeWalker(r, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.parentNode.closest(".bk-fig") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT) });
       let n; while ((n = w.nextNode())) if (n.nodeValue) out.push(n);
     });
     return out;
@@ -36840,6 +36854,46 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     });
   }
   // Put a chapter's highlights back on the page, after everything else that rewrites the prose has run.
+  /* THE EDITION'S OWN PICTURES (Dec 2026, on request), placed after the prose is finished — glossary links,
+     quotation marks and units all done — and before the reader's highlights go back on. Each one stands after
+     the `at`-th <p> of the chapter (counted as `bookParaTexts` counts), or after the block holding it, so a
+     picture never lands inside a quotation or a paired row. It is outside every text the page measures: the
+     highlight offsets (`bkTextNodes` rejects `.bk-fig`), the paragraph addresses (it holds no <p>), and the
+     read-aloud player (`.ls-skip`). The image is Wikimedia Commons' own file, lazy, its box reserved from
+     the stated size so the page does not jump while it loads; the caption is what the printed book sets
+     under it, and links to the file's page, which is its credit and its licence. A picture that cannot load
+     takes its frame away rather than leave a broken box in the prose. */
+  function bookFigsApply(pageEl, id, ch) {
+    const figs = (BOOK_FIGS[id] || []).filter((f) => f.n === ch);
+    if (!figs.length) return;
+    const host = pageEl.querySelector(".bk-bi") || pageEl.querySelector(".bk-prose");
+    if (!host) return;
+    const ps = Array.from(host.querySelectorAll(pageEl.querySelector(".bk-bi") ? ".bk-col-en p" : "p"));
+    let last = null, lastAt = -1;
+    figs.forEach((f) => {
+      const p = ps[f.at - 1];
+      if (!p) return;
+      let anchor = p;
+      while (anchor.parentElement && anchor.parentElement !== host) anchor = anchor.parentElement;
+      const fig = document.createElement("figure");
+      fig.className = "bk-fig ls-skip";
+      const cap = (f.label ? "<b>" + esc(f.label) + "</b>" + (f.cap ? " " : "") : "") + esc(f.cap || "");
+      fig.innerHTML =
+        `<a class="bk-fig-img" href="${esc(f.href)}" target="_blank" rel="noopener" aria-label="${esc((f.label || "Picture") + " on Wikimedia Commons")}">` +
+          `<img src="${esc(f.src)}" srcset="${esc(f.src500)} 500w, ${esc(f.src)} 960w" sizes="(max-width: 640px) 92vw, 600px"` +
+          ` width="${f.w}" height="${f.h}" alt="${esc(f.alt || "")}" loading="lazy" decoding="async"></a>` +
+        `<figcaption><span class="bk-fig-cap">${cap}</span> <a class="bk-fig-src" href="${esc(f.href)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>`;
+      const img = fig.querySelector("img");
+      // as wide as the prose up to about a printed page (28em), or as wide as keeps it within 78% of the screen's
+      // height — from the stated size, so a tall plate is seen whole and the box is right before the image arrives
+      img.style.width = "min(100%, 28em, " + (78 * f.w / f.h).toFixed(2) + "vh)";
+      img.addEventListener("error", () => fig.remove(), { once: true });
+      // two pictures after the same paragraph keep the book's order
+      const after = last && lastAt === f.at ? last : anchor;
+      after.after(fig);
+      last = fig; lastAt = f.at;
+    });
+  }
   function bookHlApply(pageEl, id, ch) {
     const list = bookHlGet(id, ch);
     if (!list.length) return;
@@ -37929,6 +37983,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* The reader's own marks go on LAST, over the finished prose — the offsets they are stored as are
          measured against the text after the glossary links and the units pass have rewritten it, so
          putting them back any earlier would put them back against a different string. */
+      if (!c.intro) bookFigsApply(pageEl, b.id, c.n);
       bookHlApply(pageEl, b.id, c.n);
       if (c.intro) wireIntroEdit(pageEl.querySelector(".bk-intro-essay"));
       applyLangMode();
