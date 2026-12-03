@@ -35,12 +35,12 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1514", released: "2026-12-03T17:33Z" };
+window.FOLIO_VERSION = { v: "1.1515", released: "2026-12-03T17:38Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 40 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 41 new books; battle overviews",
     items: [
       "W. E. B. Du Bois's <b>The Souls of Black Folk</b> joins the Library: the Forethought, all fourteen essays and the After-thought, in the edition of 1903.",
       "Henry David Thoreau's <b>Walden</b> joins the Library, in its first edition of 1854, with his accounts set out as tables.",
@@ -75,6 +75,7 @@ window.CHANGELOG = [
       "<b>The Code of Hammurabi</b>, the Babylonian king's laws with their prologue and epilogue, joins the Library in L. W. King's translation.",
       "Gandhi's <b>Hind Swaraj</b>, in his own English translation of 1910, joins the Library.",
       "Harriet Jacobs's <b>Incidents in the Life of a Slave Girl</b>, in its first edition of 1861, joins the Library.",
+      "Booker T. Washington's <b>Up from Slavery</b>, in its first edition of 1901, joins the Library.",
       "Josephus's <b>Jewish War</b> and <b>Antiquities of the Jews</b> join the Library, in William Whiston's translation of 1737 with his notes.",
       "Edward Gibbon's <b>Decline and Fall of the Roman Empire</b>, all six volumes in Milman's edition with its notes, joins the Library.",
       "<b>Ashoka's edicts</b> join the Library: 81 inscriptions in E. Hultzsch's 1925 translation, read off scans of the printing.",

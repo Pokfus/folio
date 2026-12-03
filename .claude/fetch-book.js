@@ -73,6 +73,17 @@ const REPUBLIC_TITLES = [
   "The Recompense of Life",
 ];
 
+/* Up from Slavery's seventeen chapter titles, TRANSCRIBED from the book's own contents page (djvu p. 16); the
+   case of each word is the contents page's. */
+const WASHINGTON_TITLES = [
+  "A Slave among Slaves", "Boyhood Days", "The Struggle for an Education", "Helping Others",
+  "The Reconstruction Period", "Black Race and Red Race", "Early Days at Tuskegee",
+  "Teaching School in a Stable and a Hen-House", "Anxious Days and Sleepless Nights",
+  "A Harder Task than making Bricks without Straw", "Making their Beds before they could lie on them",
+  "Raising Money", "Two Thousand Miles for a Five Minute Speech", "The Atlanta Exposition Address",
+  "The Secret of Success in Public Speaking", "Europe", "Last Words",
+];
+
 /* Incidents in the Life of a Slave Girl's forty-one chapter titles, TRANSCRIBED from the book's own contents
    page (djvu pp. 15–16, set in small capitals, so the case of each word is the printing's). */
 const JACOBS_TITLES = [
@@ -26716,6 +26727,357 @@ const BOOKS = {
       /* The blank line the transcription keeps under an epigraph, an advertisement and a letter's signature. */
       [/<p><br>\n/g, "<p>", "a paragraph opening on a blank line"],
       [/<p><br><\/p>\n/g, "", "XLIII: an empty paragraph under George's letter"],
+    ],
+  },
+  "washington-up-from-slavery": {
+    title: "Up from Slavery",
+    // the title page's own line under the title
+    subtitle: "An Autobiography",
+    author: "Booker T. Washington",
+    /* NO `translator`: written in English. */
+    edition: "The first edition, Doubleday, Page & Co., New York, 1901",
+    written: "1900–1901",
+    year: 1900,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Published in New York in 1901, after its serial run in the Outlook (1900–01). Booker T. Washington died
+       in 1915. So there is no copyright in it anywhere (the United States: published before 1929; elsewhere:
+       its author dead more than seventy years). The transcription is Wikisource's, of the scan
+       `Up From Slavery.djvu` (Index: Publisher "Doubleday, Page & Co.", New York, 1901, OCLC 1158086060,
+       Progress=V): every page fetched carries `pagequality level="4"`. The chapter titles are the contents
+       page's (djvu p. 16, `WASHINGTON_TITLES`). */
+    rights:
+      "Public domain worldwide. Booker T. Washington published Up from Slavery in New York in 1901 and died in " +
+      "1915. The text is the validated Wikisource transcription of the first edition, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Up_From_Slavery",
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every fact in it
+       about the book was read off this text (the Preface's Outlook and Thrasher, "1858 or 1859", Malden, the
+       salt-furnace and the coal-mine, "Booker Washington", the five hundred miles, the sidewalk in Richmond,
+       the swept room, Armstrong, July 4 1881, thirty students and one teacher, eleven hundred students and
+       twenty-three hundred acres, the Atlanta address in XIV, the Harvard degree of 1896, Windsor and Susan B.
+       Anthony, the last pages in Richmond); the later life and Du Bois's answer are the part every account of
+       him agrees on. */
+    about: [
+      "<b>Up from Slavery: An Autobiography</b> is Booker T. Washington's account of his life, from his birth " +
+        "as a slave on a plantation in Franklin County, Virginia, to the years when he was the best-known Black " +
+        "American of his day and the head of the Tuskegee Normal and Industrial Institute in Alabama, the school " +
+        "he had founded. It first ran as a series of articles in the <i>Outlook</i>, a New York weekly, and came " +
+        "out as a book in 1901. Much of it, Washington says in his Preface, was written <i>on board trains, or at " +
+        "hotels or railroad stations</i>, with the help of Max Bennett Thrasher.",
+      "He never knew his birthday — <i>the year was 1858 or 1859</i>, he writes — or his father, whom he had " +
+        "heard was a white man from a nearby plantation. Freedom came with the end of the Civil War, and the " +
+        "family moved to Malden, West Virginia, where the boy worked in a salt-furnace and then a coal-mine, and " +
+        "named himself <i>Booker Washington</i> on his first day at school. Hearing of a school for coloured " +
+        "people in Virginia, he set out for Hampton Institute, about five hundred miles away, walking and " +
+        "begging rides, and spent a night in Richmond sleeping under a board sidewalk. At Hampton he was told " +
+        "to sweep a room; he swept it three times and dusted it four, and was admitted. <i>The sweeping of that " +
+        "room was my college examination.</i> There he met General Samuel C. Armstrong, the man he admired " +
+        "above all others.",
+      "In 1881 he was sent to open a school at Tuskegee, Alabama. It began on July 4 of that year in a " +
+        "dilapidated shanty and a church, with thirty students and one teacher. Washington's idea was that his " +
+        "students should learn trades and do the school's work themselves, and the middle chapters tell how " +
+        "they cleared land, made their own bricks — after many failures — and put up their own buildings, " +
+        "while he travelled the North raising money. By the time he wrote, the school had eleven hundred " +
+        "students and twenty-three hundred acres of land.",
+      "The book's turning point is chapter XIV, the address Washington gave at the Atlanta Exposition in " +
+        "September 1895, printed there in full: <i>Cast down your bucket where you are</i>, and <i>In all things " +
+        "that are purely social we can be as separate as the fingers, yet one as the hand in all things " +
+        "essential to mutual progress.</i> It was cheered in the hall and praised in the press, and made him a national figure. " +
+        "The last chapters record the honours that followed — an honorary degree from Harvard in 1896, a " +
+        "journey to Europe in 1899 that included tea with Queen Victoria at Windsor, in a party with Susan B. " +
+        "Anthony — and the book ends in Richmond, the city where he had once slept under a sidewalk, where its " +
+        "coloured people had asked him to speak to both races. Its counsel of patience, work and property before political rights was " +
+        "answered two years later by W. E. B. Du Bois in <i>The Souls of Black Folk</i> (1903), who called the " +
+        "Atlanta speech a compromise. Washington led Tuskegee until his death there in 1915.",
+      "The text here is the first edition, published by Doubleday, Page &amp; Co. in New York in 1901, in its " +
+        "own spelling (<i>coloured</i>, <i>labour</i>): Washington's Preface and seventeen chapters, so a tab's " +
+        "number runs one ahead of the chapter's. Each chapter opens, as the book does, on a word in capitals. " +
+        "The letters and newspaper reports he quotes are given as he gives them. The book's language about race " +
+        "is that of 1900, and the speech of some Black people is spelled as he heard it. Not included: the " +
+        "portrait facing the title page, the title page, the dedication to his wife Margaret James Washington " +
+        "and his brother John H. Washington, the contents and the index.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 18 }, (_, i) => i + 1),
+    page: (n) => "Up From Slavery/" + (n === 1 ? "Preface" : "Chapter " + (n - 1)),
+    titleOf: (n) => n === 1 ? "Preface" : toRoman(n - 1) + ". " + WASHINGTON_TITLES[n - 2],
+    minChars: 1000,
+    /* The printed heads, which the tab already says: the Preface's, the half-title over chapter I, and every
+       chapter's "CHAPTER IV" and its title, each its own block (in capitals, but "Europe" and "Last Words" are
+       transcribed in lower case). XIII's printed head reads "FIVE-MINUTE"; the tab keeps the contents page's. */
+    /* THE TRANSCRIPTION'S SLIPS, READ AGAINST THE PAGE (Dec 2026). The Index says Progress=V, but the text
+       carries some two hundred keying slips — dropped words ("the attempt to educate failure", where the
+       page reads "to educate and civilize the red men at Hampton would be a failure"), wrong words ("fat
+       port"), a passage typed twice across a page break (XVII), misspellings. Found by a three-way word
+       alignment of the shipped text, Project Gutenberg's e-text 2376 and the scan's own OCR
+       (`upfromslavery02wash_djvu.txt`, the Internet Archive item this djvu was uploaded from). Gutenberg is a
+       LATER printing (it adds an Introduction and updates the figures: "fourteen hundred" students where
+       this printing has "eleven"), so it never decides alone: a row is made only where the OCR of THIS scan
+       reads the correction — 205 where the OCR and Gutenberg agree against the transcription, 25 read one by
+       one where the OCR is garbled or Gutenberg differs, two of them ("each year", the page image's
+       reading, and "white-man", unreadable) left as transcribed. The ~230 places where the transcription
+       and the OCR agree against Gutenberg are this printing's own words and are kept. Each row is the text
+       the importer caches (cleaned, before these tables), with enough context to stand once in the book. */
+    fixes: [
+      ["had only opening in", "had only openings in", "ch. 1: the transcription reads 'opening'; the scan's OCR reads the correction"],
+      ["since there was at", "since there were at", "ch. 1: the transcription reads 'was'; the scan's OCR reads the correction"],
+      ["would eat our of", "would eat out of", "ch. 1: the transcription reads 'our'; the scan's OCR reads the correction"],
+      ["that he know that", "that he knew that", "ch. 1: the transcription reads 'know'; the scan's OCR reads the correction"],
+      ["want freedom. That is", "want freedom. This is", "ch. 1: the transcription reads 'That'; the scan's OCR reads the correction"],
+      ["life upon my own", "life upon our own", "ch. 1: the transcription reads 'my'; the scan's OCR reads the correction"],
+      ["book-learning and the ownership", "book-learning and ownership", "ch. 1: words the transcription doubled or added; the scan's OCR has them"],
+      ["before the evenful day,", "before the eventful day,", "ch. 1: the transcription reads 'evenful'; the scan's OCR reads the correction"],
+      ["of other aves, I", "of other slaves, I", "ch. 1: the transcription reads 'aves,'; the scan's OCR reads the correction"],
+      ["and hear was", "and hear what was", "ch. 1: words lost in the transcription; the scan's OCR has them"],
+      ["boy as T once", "boy as I once", "ch. 2: the transcription reads 'T'; the scan's OCR reads the correction"],
+      ["what is knownvas a", "what is known as a", "ch. 2: the transcription reads 'knownvas'; the scan's OCR reads the correction"],
+      ["get much consola tion out", "get much consolation out", "ch. 2: the transcription reads 'consola tion'; the scan's OCR reads the correction"],
+      ["and eternal merit,", "and eternal that merit,", "ch. 2: words lost in the transcription; the scan's OCR has them"],
+      ["wanted absolute honestly and", "wanted absolute honesty and", "ch. 3: the transcription reads 'honestly'; the scan's OCR reads the correction"],
+      ["upon, and call it", "upon, and called it", "ch. 3: the transcription reads 'call'; the scan's OCR reads the correction"],
+      ["on a \"wild-good chase.\"", "on a \"wild-goose chase.\"", "ch. 3: the transcription reads '\"wild-good'; the scan's OCR reads the correction"],
+      ["had not though anything", "had not thought anything", "ch. 3: the transcription reads 'though'; the scan's OCR reads the correction"],
+      ["asking as whether", "asking as to whether", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["at several placed for", "at several places for", "ch. 3: the transcription reads 'placed'; the scan's OCR reads the correction"],
+      ["of these, not anything", "of these, nor anything", "ch. 3: the transcription reads 'not'; the scan's OCR reads the correction"],
+      ["my breakfast, to", "my breakfast, and it seems to me, as I remember it now, to", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["did she decided in", "did she decide in", "ch. 3: the transcription reads 'decided'; the scan's OCR reads the correction"],
+      ["by the building and", "by the buildings and", "ch. 3: the transcription reads 'building'; the scan's OCR reads the correction"],
+      ["upon me being", "upon me of being", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["have been compiled with.", "have been complied with.", "ch. 3: the transcription reads 'compiled'; the scan's OCR reads the correction"],
+      ["to push chair", "to push his chair", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["steep hill taxed", "steep hill that taxed", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["remedy the difficult, the", "remedy the difficulty, the", "ch. 3: the transcription reads 'difficult,'; the scan's OCR reads the correction"],
+      ["blowing, our ten was", "blowing, our tent was", "ch. 3: the transcription reads 'ten'; the scan's OCR reads the correction"],
+      ["any feeling despondency.", "any feeling of despondency.", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["the body health, but", "the body healthy, but", "ch. 3: the transcription reads 'health,'; the scan's OCR reads the correction"],
+      ["but in inspiriting self-respect", "but in inspiring self-respect", "ch. 3: the transcription reads 'inspiriting'; the scan's OCR reads the correction"],
+      ["need of an education.", "need of education.", "ch. 3: words the transcription doubled or added; the scan's OCR has them"],
+      ["one was prepare", "one was to prepare", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["not yet ben able", "not yet been able", "ch. 3: the transcription reads 'ben'; the scan's OCR reads the correction"],
+      ["that was a great—the noblest", "that was a great man—the noblest", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["end of first", "end of my first", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["the matter buying", "the matter of buying", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["in the restaurants, I", "in the restaurant, I", "ch. 4: the transcription reads 'restaurants,'; the scan's OCR reads the correction"],
+      ["over anything I", "over anything that I", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["with me every since.", "with me ever since.", "ch. 4: the transcription reads 'every'; the scan's OCR reads the correction"],
+      ["have as public", "have as a public", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["tell the store of", "tell the story of", "ch. 4: the transcription reads 'store'; the scan's OCR reads the correction"],
+      ["meal. Our clothes went", "meal. Our clothing went", "ch. 4: the transcription reads 'clothes'; the scan's OCR reads the correction"],
+      ["to Hampton, buy my", "to Hampton, but my", "ch. 4: the transcription reads 'buy'; the scan's OCR reads the correction"],
+      ["I was disappoined, except", "I was disappointed, except", "ch. 4: the transcription reads 'disappoined,'; the scan's OCR reads the correction"],
+      ["windows, dusting room, putting", "windows, dusting rooms, putting", "ch. 4: the transcription reads 'room,'; the scan's OCR reads the correction"],
+      ["for my face in", "for my race in", "ch. 4: the transcription reads 'face'; the scan's OCR reads the correction"],
+      ["unselfishness, my knowledge", "unselfishness, my first knowledge", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["borrow enough moeny with", "borrow enough money with", "ch. 4: the transcription reads 'moeny'; the scan's OCR reads the correction"],
+      ["scolded me in a", "scolded me in such a", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["of age, ot learn,", "of age, to learn,", "ch. 4: the transcription reads 'ot'; the scan's OCR reads the correction"],
+      ["ever existed almost", "ever existed is almost", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["all ages conditions,", "all ages and conditions,", "ch. 5: words lost in the transcription; the scan's OCR has them"],
+      ["Some of the, like", "Some of them, like", "ch. 5: the transcription reads 'the,'; the scan's OCR reads the correction"],
+      ["comfort, to work", "comfort, to take up work", "ch. 5: words lost in the transcription; the scan's OCR has them"],
+      ["over the quesiton of", "over the question of", "ch. 6: the transcription reads 'quesiton'; the scan's OCR reads the correction"],
+      ["number of person to", "number of persons to", "ch. 6: the transcription reads 'person'; the scan's OCR reads the correction"],
+      ["to educate failure.", "to educate and civilize the red men at Hampton would be a failure.", "ch. 6: words lost in the transcription; the scan's OCR has them"],
+      ["Douglass, that been", "Douglass, that you have been", "ch. 6: words lost in the transcription; the scan's OCR has them"],
+      ["be able pay", "be able to pay", "ch. 6: words lost in the transcription; the scan's OCR has them"],
+      ["Indians and the the", "Indians and the", "ch. 7: words the transcription doubled or added; the scan's OCR has them"],
+      ["from some gentleman in", "from some gentlemen in", "ch. 7: the transcription reads 'gentleman'; the scan's OCR reads the correction"],
+      ["proportion was far", "proportion was not far", "ch. 7: words lost in the transcription; the scan's OCR has them"],
+      ["is not suprassed by", "is not surpassed by", "ch. 7: the transcription reads 'suprassed'; the scan's OCR reads the correction"],
+      ["repair that, whenver it", "repair that, whenever it", "ch. 7: the transcription reads 'whenver'; the scan's OCR reads the correction"],
+      ["the people were fat port and", "the people was fat pork and", "ch. 7: the transcription reads 'were'; the scan's OCR reads the correction"],
+      ["I remember than on", "I remember that on", "ch. 7: the transcription reads 'than'; the scan's OCR reads the correction"],
+      ["when she finished", "when she had finished", "ch. 7: words lost in the transcription; the scan's OCR has them"],
+      ["about sixty year old,", "about sixty years old,", "ch. 7: the transcription reads 'year'; the scan's OCR reads the correction"],
+      ["wish my reader to", "wish my readers to", "ch. 7: the transcription reads 'reader'; the scan's OCR reads the correction"],
+      ["for its accomodation. The", "for its accommodation. The", "ch. 8: the transcription reads 'accomodation.'; the scan's OCR reads the correction"],
+      ["this new scchool had", "this new school had", "ch. 8: the transcription reads 'scchool'; the scan's OCR reads the correction"],
+      ["I have depnded constantly", "I have depended constantly", "ch. 8: the transcription reads 'depnded'; the scan's OCR reads the correction"],
+      ["plan of educaiton was,", "plan of education was,", "ch. 8: the transcription reads 'educaiton'; the scan's OCR reads the correction"],
+      ["in the preocess of", "in the process of", "ch. 8: the transcription reads 'preocess'; the scan's OCR reads the correction"],
+      ["known as coloured", "known as a coloured", "ch. 8: words lost in the transcription; the scan's OCR has them"],
+      ["for their bodes. With", "for their bodies. With", "ch. 8: the transcription reads 'bodes.'; the scan's OCR reads the correction"],
+      ["told of coloured", "told of a coloured", "ch. 8: words lost in the transcription; the scan's OCR has them"],
+      ["were in greatest", "were in the greatest", "ch. 8: words lost in the transcription; the scan's OCR has them"],
+      ["the place it we", "the place if we", "ch. 8: the transcription reads 'it'; the scan's OCR reads the correction"],
+      ["a great surprised to", "a great surprise to", "ch. 8: the transcription reads 'surprised'; the scan's OCR reads the correction"],
+      ["did not seems to", "did not seem to", "ch. 8: the transcription reads 'seems'; the scan's OCR reads the correction"],
+      ["sum of the money", "sum of money", "ch. 8: words the transcription doubled or added; the scan's OCR has them"],
+      ["for the far. She", "for the farm. She", "ch. 8: the transcription reads 'far.'; the scan's OCR reads the correction"],
+      ["I's ignorant an'poor; but,\"", "I's ignorant an' poor; but,\"", "ch. 8: the transcription reads \"an'poor;\"; the scan's OCR reads the correction"],
+      ["you to dese", "you to take dese", "ch. 8: words lost in the transcription; the scan's OCR has them"],
+      ["strong drink through it", "strong drink thought it", "ch. 9: the transcription reads 'through'; the scan's OCR reads the correction"],
+      ["it rather feely during", "it rather freely during", "ch. 9: the transcription reads 'feely'; the scan's OCR reads the correction"],
+      ["that was tree from", "that was free from", "ch. 9: the transcription reads 'tree'; the scan's OCR reads the correction"],
+      ["woman who is seventy-five", "woman who is about seventy-five", "ch. 9: the transcription reads 'is'; the scan's OCR reads the correction"],
+      ["I remember I", "I remember that I", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["it was foreign", "it was a foreign", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["made the people", "made the white people", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["was in direction", "was in the direction", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["students training agriculture.", "students training in agriculture.", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["Tuskegee have started", "Tuskegee have been started", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["deal of though to", "deal of thought to", "ch. 9: the transcription reads 'though'; the scan's OCR reads the correction"],
+      ["in various way small", "in various ways small", "ch. 9: the transcription reads 'way'; the scan's OCR reads the correction"],
+      ["volunteered to given several", "volunteered to give several", "ch. 9: the transcription reads 'given'; the scan's OCR reads the correction"],
+      ["The first gifts from", "The first gift from", "ch. 9: the transcription reads 'gifts'; the scan's OCR reads the correction"],
+      ["would be exhausted", "would be so exhausted", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["of Brooklyn, N. Y., who", "of Brooklyn, N.Y., who", "ch. 9: the transcription reads 'N. Y.,'; the scan's OCR reads the correction"],
+      ["describe our surprised, or", "describe our surprise, or", "ch. 9: the transcription reads 'surprised,'; the scan's OCR reads the correction"],
+      ["with satisfaction with a", "with satisfaction that a", "ch. 9: the transcription reads 'with'; the scan's OCR reads the correction"],
+      ["it is conspired that", "it is considered that", "ch. 9: the transcription reads 'conspired'; the scan's OCR reads the correction"],
+      ["My plan not", "My plan was not", "ch. 10: words lost in the transcription; the scan's OCR has them"],
+      ["more than com compensate", "more than compensate", "ch. 10: words the transcription doubled or added; the scan's OCR has them"],
+      ["in softening prejudice. The", "in softening prejudices. The", "ch. 10: the transcription reads 'prejudice.'; the scan's OCR reads the correction"],
+      ["One man my go", "One man may go", "ch. 10: the transcription reads 'my'; the scan's OCR reads the correction"],
+      ["the second of year the", "the second year of the", "ch. 10: words lost in the transcription; the scan's OCR has them"],
+      ["a satchel of any", "a satchel or any", "ch. 11: the transcription reads 'of'; the scan's OCR reads the correction"],
+      ["of providing ore rooms", "of providing more rooms", "ch. 12: the transcription reads 'ore'; the scan's OCR reads the correction"],
+      ["a larger bearding department", "a larger boarding department", "ch. 12: the transcription reads 'bearding'; the scan's OCR reads the correction"],
+      ["trades, and thes tudents would", "trades, and the students would", "ch. 12: the transcription reads 'thes tudents'; the scan's OCR reads the correction"],
+      ["far in uplifing a", "far in uplifting a", "ch. 12: the transcription reads 'uplifing'; the scan's OCR reads the correction"],
+      ["as would be of", "as would be approved of", "ch. 12: words lost in the transcription; the scan's OCR has them"],
+      ["of all denomiations in", "of all denominations in", "ch. 12: the transcription reads 'denomiations'; the scan's OCR reads the correction"],
+      ["made me Christian.", "made me a Christian.", "ch. 12: words lost in the transcription; the scan's OCR has them"],
+      ["that it was, and", "that it has, and", "ch. 12: the transcription reads 'was,'; the scan's OCR reads the correction"],
+      ["about a donzen students.", "about a dozen students.", "ch. 13: the transcription reads 'donzen'; the scan's OCR reads the correction"],
+      ["or two year of", "or two years of", "ch. 13: the transcription reads 'year'; the scan's OCR reads the correction"],
+      ["of their earning, except", "of their earnings, except", "ch. 13: the transcription reads 'earning,'; the scan's OCR reads the correction"],
+      ["say that never", "say that I never", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["no word in", "no word of abuse in", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["that she gratified,", "that she was gratified,", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["learned that is", "learned that it is", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["there is large", "there is a large", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["the community which", "the community in which", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["comfort of community", "comfort of the community", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["of a might railroad", "of a mighty railroad", "ch. 13: the transcription reads 'might'; the scan's OCR reads the correction"],
+      ["rare opportunity or me", "rare opportunity for me", "ch. 13: the transcription reads 'or'; the scan's OCR reads the correction"],
+      ["much has said", "much has been said", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["been asked he concerning", "been asked me concerning", "ch. 13: the transcription reads 'he'; the scan's OCR reads the correction"],
+      ["from prominent citizen in", "from prominent citizens in", "ch. 13: the transcription reads 'citizen'; the scan's OCR reads the correction"],
+      ["Negro mechanics. The plan", "Negro mechanics. This plan", "ch. 13: the transcription reads 'The'; the scan's OCR reads the correction"],
+      ["was large creditable.", "was large and creditable.", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["directors voted unianimously to", "directors voted unanimously to", "ch. 13: the transcription reads 'unianimously'; the scan's OCR reads the correction"],
+      ["South, the representative of", "South, the representatives of", "ch. 13: the transcription reads 'representative'; the scan's OCR reads the correction"],
+      ["Exposition to-morrow. I'sh sho'", "Exposition to-morrow. I'se sho'", "ch. 13: the transcription reads \"I'sh\"; the scan's OCR reads the correction"],
+      ["audience, and fair cheers", "audience, and faint cheers", "ch. 13: the transcription reads 'fair'; the scan's OCR reads the correction"],
+      ["out of curiousity, and", "out of curiosity, and", "ch. 13: the transcription reads 'curiousity,'; the scan's OCR reads the correction"],
+      ["with us to day a", "with us to-day a", "ch. 14: the transcription reads 'to day'; the scan's OCR reads the correction"],
+      ["my outward surrounding were", "my outward surroundings were", "ch. 14: the transcription reads 'surrounding'; the scan's OCR reads the correction"],
+      ["South, or one-thirds its", "South, or one-third its", "ch. 14: the transcription reads 'one-thirds'; the scan's OCR reads the correction"],
+      ["result of unindependent efforts,", "result of our independent efforts,", "ch. 14: the transcription reads 'unindependent'; the scan's OCR reads the correction"],
+      ["forest, of mind, of", "forest, of mine, of", "ch. 14: the transcription reads 'mind,'; the scan's OCR reads the correction"],
+      ["Grover Cleveland.</p>\n</blockquote>\n<p>Late I", "Grover Cleveland.</p>\n</blockquote>\n<p>Later I", "ch. 14: the transcription reads 'Late'; the scan's OCR reads the correction"],
+      ["then, both as public", "then, both at public", "ch. 14: the transcription reads 'as'; the scan's OCR reads the correction"],
+      ["are those do", "are those who do", "ch. 14: words lost in the transcription; the scan's OCR has them"],
+      ["in the Deparment of", "in the Department of", "ch. 14: the transcription reads 'Deparment'; the scan's OCR reads the correction"],
+      ["seems to be me,", "seems to me,", "ch. 14: words the transcription doubled or added; the scan's OCR has them"],
+      ["of the Audiotorium, with", "of the Auditorium, with", "ch. 15: the transcription reads 'Audiotorium,'; the scan's OCR reads the correction"],
+      ["A great should greeted", "A great shout greeted", "ch. 15: the transcription reads 'should'; the scan's OCR reads the correction"],
+      ["and I though at", "and I thought at", "ch. 15: the transcription reads 'though'; the scan's OCR reads the correction"],
+      ["be the case of", "be the cause of", "ch. 15: the transcription reads 'case'; the scan's OCR reads the correction"],
+      ["and the bset thing", "and the best thing", "ch. 15: the transcription reads 'bset'; the scan's OCR reads the correction"],
+      ["in his hear, he feel convinced", "in his heart, he feels convinced", "ch. 15: the transcription reads 'hear,'; the scan's OCR reads the correction"],
+      ["the rules of the", "the rules for the", "ch. 15: the transcription reads 'of'; the scan's OCR reads the correction"],
+      ["speaking before many of", "speaking before most of", "ch. 15: the transcription reads 'many'; the scan's OCR reads the correction"],
+      ["his speech in going", "his speech is going", "ch. 15: the transcription reads 'in'; the scan's OCR reads the correction"],
+      ["and that would", "and that it would", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["feasts that if would", "feasts that it would", "ch. 15: the transcription reads 'if'; the scan's OCR reads the correction"],
+      ["over the plat than", "over the plate than", "ch. 15: the transcription reads 'plat'; the scan's OCR reads the correction"],
+      ["speaker on his", "speaker on to his", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["the first they", "the first time they", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["the ex-slaveholding stats. Each", "the ex-slaveholding states. Each", "ch. 15: the transcription reads 'stats.'; the scan's OCR reads the correction"],
+      ["deceived by signs", "deceived by mere signs", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["I have takes pains", "I have taken pains", "ch. 15: the transcription reads 'takes'; the scan's OCR reads the correction"],
+      ["the race in constantly", "the race is constantly", "ch. 15: the transcription reads 'in'; the scan's OCR reads the correction"],
+      ["Roger Wolcott, the Governor", "Roger Wolcott, then Governor", "ch. 15: the transcription reads 'the'; the scan's OCR reads the correction"],
+      ["words of mind could", "words of mine could", "ch. 15: the transcription reads 'mind'; the scan's OCR reads the correction"],
+      ["his strong and thought", "his strong thought", "ch. 15: words the transcription doubled or added; the scan's OCR has them"],
+      ["of the Fifty-fouther, who,", "of the Fifty-fourth, who,", "ch. 15: the transcription reads 'Fifty-fouther,'; the scan's OCR reads the correction"],
+      ["a good man satisfactory", "a good many satisfactory", "ch. 15: the transcription reads 'man'; the scan's OCR reads the correction"],
+      ["rather sensational demonstration in", "rather sensational demonstrations in", "ch. 15: the transcription reads 'demonstration'; the scan's OCR reads the correction"],
+      ["seen or experience anything", "seen or experienced anything", "ch. 15: the transcription reads 'experience'; the scan's OCR reads the correction"],
+      ["evening, were Rabbit Emil", "evening, were Rabbi Emil", "ch. 15: the transcription reads 'Rabbit'; the scan's OCR reads the correction"],
+      ["lips of Norther soldier", "lips of Northern soldier", "ch. 15: the transcription reads 'Norther'; the scan's OCR reads the correction"],
+      ["and most sensation enthusiasm", "and most sensational enthusiasm", "ch. 15: the transcription reads 'sensation'; the scan's OCR reads the correction"],
+      ["was almost indescribably.</p>\n<p>One", "was almost indescribable.</p>\n<p>One", "ch. 15: the transcription reads 'indescribably.'; the scan's OCR reads the correction"],
+      ["out of the race", "out of race", "ch. 15: words the transcription doubled or added; the scan's OCR has them"],
+      ["and is comprised of", "and is composed of", "ch. 15: the transcription reads 'comprised'; the scan's OCR reads the correction"],
+      ["room were brought from", "room were bought from", "ch. 15: the transcription reads 'brought'; the scan's OCR reads the correction"],
+      ["weak, and nor performing", "weak, and not performing", "ch. 15: the transcription reads 'nor'; the scan's OCR reads the correction"],
+      ["get rest of the", "get rest on the", "ch. 15: the transcription reads 'of'; the scan's OCR reads the correction"],
+      ["lose sight o the", "lose sight of the", "ch. 15: the transcription reads 'o'; the scan's OCR reads the correction"],
+      ["enjoy nature to", "enjoy nature and to", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["Fisk University, Nashville,", "Fisk University, in Nashville,", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["me in casual", "me in a casual", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["to go Europe", "to go to Europe", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["in South Framinghan, Mass.,", "in South Framingham, Mass.,", "ch. 16: the transcription reads 'Framinghan,'; the scan's OCR reads the correction"],
+      ["in order than I", "in order that I", "ch. 16: the transcription reads 'than'; the scan's OCR reads the correction"],
+      ["feeling which possession", "feeling which took possession", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["of the text days'", "of the ten days'", "ch. 16: the transcription reads 'text'; the scan's OCR reads the correction"],
+      ["I really ways. These", "I really was. These", "ch. 16: the transcription reads 'ways.'; the scan's OCR reads the correction"],
+      ["saw the pictures for", "saw the picture for", "ch. 16: the transcription reads 'pictures'; the scan's OCR reads the correction"],
+      ["than I have ever", "than I had ever", "ch. 16: the transcription reads 'have'; the scan's OCR reads the correction"],
+      ["Hon. Joseph Coate, and", "Hon. Joseph Choate, and", "ch. 16: the transcription reads 'Coate,'; the scan's OCR reads the correction"],
+      ["lasting or satisfactory.", "lasting or so satisfactory.", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["sought us for", "sought us out for", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["especially interested Mr.", "especially interested in Mr.", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["during his firs or", "during his first or", "ch. 16: the transcription reads 'firs'; the scan's OCR reads the correction"],
+      ["so much your", "so much by your", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["and render that we were not permitted to hear you and render some", "and render some", "ch. 16: words the transcription doubled or added; the scan's OCR has them"],
+      ["races of community", "races of the community", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["presided over the", "presided over by the", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["me, during the visit,", "me, during this visit,", "ch. 17: the transcription reads 'the'; the scan's OCR reads the correction"],
+      ["not be wanted in", "not be wanting in", "ch. 17: the transcription reads 'wanted'; the scan's OCR reads the correction"],
+      ["Hollis B. Frissel, now", "Hollis B. Frissell, now", "ch. 17: the transcription reads 'Frissel,'; the scan's OCR reads the correction"],
+      ["the greatest surprised that", "the greatest surprise that", "ch. 17: the transcription reads 'surprised'; the scan's OCR reads the correction"],
+      ["sitting on veranda", "sitting on the veranda", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["with this litter in", "with this letter in", "ch. 17: the transcription reads 'litter'; the scan's OCR reads the correction"],
+      ["in the coal-min, the", "in the coal-mine, the", "ch. 17: the transcription reads 'coal-min,'; the scan's OCR reads the correction"],
+      ["genius and broad", "genius and a broad", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["in any many, whether", "in any man, whether", "ch. 17: the transcription reads 'many,'; the scan's OCR reads the correction"],
+      ["New England college, confers", "New England colleges, confers", "ch. 17: the transcription reads 'college,'; the scan's OCR reads the correction"],
+      ["of all kind, with", "of all kinds, with", "ch. 17: the transcription reads 'kind,'; the scan's OCR reads the correction"],
+      ["deeply as visit", "deeply as the visit", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["in a general manner.", "in a generous manner.", "ch. 17: the transcription reads 'general'; the scan's OCR reads the correction"],
+      ["stalk of sugar-can with", "stalk of sugar-cane with", "ch. 17: the transcription reads 'sugar-can'; the scan's OCR reads the correction"],
+      ["President returned the Washington", "President returned to Washington", "ch. 17: the transcription reads 'the'; the scan's OCR reads the correction"],
+      ["of land, over sever hundred of", "of land, over seven hundred of", "ch. 17: the transcription reads 'over sever hundred'; the scan's OCR reads the correction"],
+      ["building.</p><p>There was in", "building.</p><p>There are in", "ch. 17: the transcription reads 'was'; the scan's OCR reads the correction"],
+      ["the buildings not the", "the buildings nor the", "ch. 17: the transcription reads 'not'; the scan's OCR reads the correction"],
+      ["skill and love", "skill and the love", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["at present at $215,000, the", "at present is $215,000, the", "ch. 17: the transcription reads 'at $215,000,'; the scan's OCR reads the correction"],
+      ["The great merit", "The great human law that in the end recognizes and rewards merit", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["<p>4 A.M., rising bell", "<p>5 A.M., rising bell", "ch. 17: the transcription reads '4'; the scan's OCR reads the correction"],
+      ["One day day, when we", "One day, when we", "ch. 9: the transcription doubles the word; the scan's OCR reads it once"],
+      ["the audi- ence from", "the audience from", "ch. 15: the printed line-break hyphen of a newspaper report, kept in the transcription"],
+      ["splendid com- mon sense", "splendid common sense", "ch. 17: the printed line-break hyphen of a newspaper report, kept in the transcription"],
+    ],
+    dropHeads: [/^PREFACE$/, /^UP FROM SLAVERY$/, /^CHAPTER [IVX]+$/, /^[A-Z][A-Z' ,-]+$/, /^Europe$/, /^Last Words$/],
+    reFixes: [
+      /* RIGHT-ALIGNED LINES — the date lines, closings and signatures of the letters Washington copies in
+         (his own to Carnegie in XII, Cleveland's and Gilman's in XIV, Creelman's dateline in XV, his son
+         Baker's and the Charleston invitations in XVI, Eliot's and the White House's in XVII) — arrive as
+         blocks, i.e. blockquotes, which would read as quotations: set as plain lines (the Douglass entry's two
+         rows). The two quoted verses (Whittier in XIV, the Battle Hymn in XV) stay blocks. */
+      [/<blockquote>\n(?=<p>(?:December 15, 1900\.|Yours truly,|Booker T\. Washington, Principal\.|Gray Gables, Buzzard's Bay, Mass\.,<br>October 6, 1895\.|Yours very truly,|Grover Cleveland\.|Johns Hopkins University, Baltimore,|President's Office, September 30, 1895|D\. C\. Gilman\.|Atlanta, September 18|Tuskegee, Alabama\.|Baker\.|Charleston, W\. Va\., May 16, 1899|By W\. Herman Smith, Mayor\.|Yours very respectfully,|Harvard University, Cambridge, May 28, 1896|Very truly yours,|Charles W\. Eliot\.|Executive Mansion, Washington, Dec\. 23, 1899|Very sincerely yours,|John Addison Porter,|Secretary to the President\.)<\/p>\n<\/blockquote>)/g, "",
+       "a right-aligned date, closing or signature: unwrap it (the opening tag)"],
+      [/(?<=<p>(?:December 15, 1900\.|Yours truly,|Booker T\. Washington, Principal\.|Gray Gables, Buzzard's Bay, Mass\.,<br>October 6, 1895\.|Yours very truly,|Grover Cleveland\.|Johns Hopkins University, Baltimore,|President's Office, September 30, 1895|D\. C\. Gilman\.|Atlanta, September 18|Tuskegee, Alabama\.|Baker\.|Charleston, W\. Va\., May 16, 1899|By W\. Herman Smith, Mayor\.|Yours very respectfully,|Harvard University, Cambridge, May 28, 1896|Very truly yours,|Charles W\. Eliot\.|Executive Mansion, Washington, Dec\. 23, 1899|Very sincerely yours,|John Addison Porter,|Secretary to the President\.)<\/p>)\n<\/blockquote>/g, "",
+       "a right-aligned date, closing or signature: unwrap it (the closing tag)"],
+      /* Three such lines in XVI arrive as blocks with no paragraph inside: make each a paragraph. */
+      [/<blockquote>(?=(?:Your son,|We are,|Very truly yours,)<\/blockquote>)/g, "<p>",
+       "a bare right-aligned closing: open it as a paragraph"],
+      [/(?<=<p>(?:Your son,|We are,|Very truly yours,))<\/blockquote>/g, "</p>",
+       "a bare right-aligned closing: close it as a paragraph"],
+      /* The Charleston citizens' signatures in XVI, one list set right across a page break, arrive as two
+         blocks (the first bare): one paragraph. */
+      [/<blockquote>(?=The Charleston <i>Daily Gazette<\/i>)/g, "<p>", "the Charleston signatories: open one paragraph"],
+      [/(?<=Kanawha National Bank; ?)<\/blockquote>\n<blockquote>\n<p>(?=Ed\. Reid)/g, "",
+       "the Charleston signatories: join the two halves across the page break"],
+      [/(?<=and many others\.<\/p>)\n<\/blockquote>/g, "", "the Charleston signatories: close the paragraph"],
+      /* Two scan pages (in XII and XVII) are transcribed with the printed line ends kept; inside a paragraph
+         they are spaces. */
+      [/(?<=[A-Za-z0-9,;.:'"—-])\n(?=[A-Za-z0-9"'(])/g, " ", "a printed line end kept inside a paragraph: a space"],
     ],
   },
   "thoreau-walden": {

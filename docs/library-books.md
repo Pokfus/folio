@@ -418,6 +418,19 @@ book added later will meet the same traps.
   `book-emend.json`. Colour `#810069` (12.1: Augustus, Luther, Ebbinghaus nearest; Paine 34.0, Douglass 92.1).
   Excerpt: "Reader, my story ends with freedom", chapter XLI. Not included: the title page with its two epigraphs, and
   the contents.
+  `washington-up-from-slavery` (~403 KB, **18 sections** — Washington's Preface and chapters I–XVII, so a tab runs one
+  ahead of the chapter; `chapterWord: "Section"` — no notes, no original). The first edition, Doubleday, Page & Co., New
+  York, 1901, on Wikisource (Index `Up From Slavery.djvu`, `Progress=V`, every page quality 4), from the Internet Archive
+  scan `upfromslavery02wash`. Public domain worldwide (Washington d. 1915). Generic extractor: `dropHeads` takes the
+  Preface's head, the half-title over chapter I and every chapter's numeral and title; `reFixes` unwrap the right-aligned
+  dates, closings and signatures of the letters he quotes, join the Charleston signatories split across a page break,
+  and turn the printed line ends two pages keep into spaces. **"Validated" was not enough**: a three-way word alignment
+  of the transcription, Gutenberg 2376 (a LATER printing, so never decisive alone) and the scan's own OCR found 231
+  keying slips — dropped words, wrong words, a passage typed twice — now `fixes` rows, each read off the OCR of this
+  scan; the transcription's ~230 agreements with the OCR against Gutenberg are this printing's words and stay. Chapter
+  titles are the contents page's (`WASHINGTON_TITLES`; XIII's printed head reads "Five-Minute"). Colour `#630621` (10.1:
+  Strabo, Versailles, Virgil nearest; Du Bois 25.9, Turner 29.2). Excerpt: the swept room, chapter III.
+  Not included: the frontispiece, title page, dedication, contents and index.
   `paine-common-sense` (~127 KB, **6 parts** — the Introduction, Sections I–IV and the Appendix, `chapterWord: "Part"`
   — **3 notes**, the edition's; **no original**). John Carter's Providence reprint of 1776 ("The Sixth EDITION"), the
   ONE transcription on en.wikisource (`Common Sense (1776)`; `Common Sense (Paine)` redirects), validated (Index

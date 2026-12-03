@@ -1049,7 +1049,34 @@
    "offIn": [
    ]
   },
-  "jacobs-incidents": {
+  "washington-up-from-slavery": {
+   "off": [
+    ["Providence", "divine providence ('how Providence so often uses men and institutions') — not the city in Rhode Island"],
+    ["Greece", "'Greek and Latin learning' is the language as a school subject — not the country"],
+    ["Council", "the Common Council and City Council of Charleston and Richmond — not a general entry on councils"],
+    ["Israel", "the 'Children of Israel' making bricks without straw, biblical — not the modern state"],
+    ["Augusta", "Augusta, Georgia — not the capital of Maine"],
+    ["Water", "'Water, water; we die of thirst!', a ship's signal in the Atlanta address — not the substance's entry"],
+    ["Bernard_Montgomery", "Montgomery, Alabama's capital — not the British field marshal"],
+    ["Anglo-Saxon_England", "'Anglo-Saxon' is 1900's word for white Americans of English descent — not the kingdoms before 1066"],
+    ["Santiago", "Santiago de Cuba, stormed in 1898 — not the capital of Chile"],
+    ["Ovation", "'Ovation after ovation', applause — not the Roman lesser triumph"],
+    ["Federation", "the Federation of Southern Coloured Women's Clubs — not a political union of states"],
+    ["Horace", "General Horace Porter, the American ambassador in Paris — not the Roman poet"],
+    ["Ireland", "Archbishop John Ireland of St Paul — not the country"],
+    ["Luxembourg", "the Luxembourg Palace's gallery in Paris — not the country"],
+    ["Crystal", "the Crystal Palace in London — not the solid"],
+    ["Stanley,_Falkland_Islands", "Sir Henry M. Stanley, the explorer — not the Falklands' capital"],
+    ["Overseer", "Harvard's Board of Overseers — not a plantation overseer"],
+    ["Chief_Executive_of_Hong_Kong", "'the Chief Executive of the Nation' is the President of the United States — not Hong Kong's office"],
+    ["Constitutional_Convention_(United_States)", "the Louisiana State Constitutional Convention of 1898 — not the federal convention of 1787"],
+    ["Academy", "the Academy of Music, a hall in Richmond — not Plato's school"],
+    ["Cambridge", "Cambridge, Massachusetts, Harvard's seat — not the English city"]
+   ],
+   "offIn": [
+   ]
+  },
+ "jacobs-incidents": {
    "off": [
     ["Flint", "Dr. Flint, Linda's master (the book's name for James Norcom) — not the stone"],
     ["Providence", "divine providence ('A kind Providence interposed') — not the city in Rhode Island"],
