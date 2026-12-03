@@ -470,6 +470,15 @@
    "offIn": [
    ]
   },
+  "columbus-journal": {
+   "off": [
+    ["Mina_(unit)", "'La Mina', the Portuguese fort of São Jorge da Mina on the coast of Guinea — not the ancient unit of weight"],
+    ["Emperor_Taizu_of_Jin", "'Punta Aguda', a headland of Española — not Aguda, the Jurchen founder of the Jin dynasty"],
+    ["San_Antonio", "'a monastery of San Antonio, near a place called Villafranca' in Portugal — not the city in Texas"]
+   ],
+   "offIn": [
+   ]
+  },
   "confessions": {
    "off": [
     ["Mark_Antony", "Antony the Egyptian monk, 'the founder of monachism' (St Antony, d. 356 CE) — not the triumvir"],
@@ -2728,6 +2737,33 @@
   "voltaire-candide": {
    "off": [
     ["Guinea", "'when my mother sold me for ten pattacoons on the coast of Guinea' — the Guinea coast of the slave trade, the whole West African shore, not the modern Republic "]
+   ],
+   "offIn": [
+   ]
+  },
+  "diogenes-laertius-lives": {
+   "off": [
+    ["Archelaus_(general)", "Archelaus the physicist, Anaxagoras's pupil and Socrates's teacher (Life of his own, 2.16–17) — not Mithridates's general"],
+    ["Diodorus_Siculus", "Diodorus son of Xenophon, Diodorus Cronus the dialectician and other namesakes — not the historian of Sicily"],
+    ["Battle_of_Heraclea", "Heraclea the town (Anytus expelled from it, 2.43; Heraclides 'of Heraclea in Pontus') — not Pyrrhus's battle of 280 BCE"],
+    ["Hipparchus_(son_of_Peisistratus)", "the Platonic dialogue Hipparchus in the catalogue, and Hipparchus the Pythagorean — not the tyrant's son"],
+    ["Hippias_(tyrant)", "Hippias of Elis the sophist (and Plato's two dialogues named for him) — not the tyrant of Athens"],
+    ["Battle_of_the_Eurymedon", "Eurymedon of Myrrhinus, a neighbour named in Plato's will (3.41), and Eurymedon the hierophant who accused Aristotle — not the battle"],
+    ["Dog", "titles in the lists of works ('Of Odysseus, Penelope and the Dog') and the Cynics' nickname — not the glossary's animal entry"],
+    ["Paris", "Paris of Troy, who carried off the tripod with Helen (1.32) — not the capital of France"],
+    ["Shun", "the verb ('Shun ill-gotten gains') — not the Chinese sage-king"],
+    ["Pisa", "Pisa in Elis, beside Olympia, where Chilon died (1.72) — not the city on the Arno"],
+    ["Phrynichus_(tragic_poet)", "'Phrynichus', a dialogue of Simmias in the list of his works (2.124), and the comic poet — not the tragedian"],
+    ["Pythia", "Pythias, Aristotle's wife and his daughter, in his will (5.12–16) — not the priestess of Delphi"],
+    ["Wheel", "'Wheel-like, his pillars bore his soul on high' in the epigram on Solon (1.63) — an image, not the invention"],
+    ["Battle_of_Pharsalus", "Meno of Pharsalus, the mercenary general Xenophon quarrelled with (2.50) — not the battle of 48 BCE"],
+    ["Starets", "'The Elders', a doubtful dialogue of Aeschines (2.61) — not the Russian Orthodox spiritual elder"],
+    ["Concord", "'On Concord', a title in the lists of works — not the capital of New Hampshire"],
+    ["Berenice_Troglodytica", "Berenice, Ptolemy I's queen (5.78) — not the Red Sea port named after her"],
+    ["Ganymede_(moon)", "'Ganymedes', a dialogue title in a list of works (6.80) — not Jupiter's moon"],
+    ["Hippopotamus", "Hippo son of Cratistoteles, a president of the assembly in the decree for Zeno (7.10) — not the animal"],
+    ["Montu", "'sacred to the Month', the moon-god of the Pythagorean precept (8.34) — not the Egyptian war god"],
+    ["Titus_Annius_Milo", "Milo of Croton, in whose house Pythagoras sat (8.39) — not the Roman politician"]
    ],
    "offIn": [
    ]
