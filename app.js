@@ -19636,6 +19636,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 9,
       total: 9,
+      /* the edition's six figures, back beside the text (Dec 2026): books/figures/<id>.js, from
+         .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 9 chapters
          (every `.ttip`, 10 keys, Nov 2026): the series "designated with Roman numbers and the separate syllables
          with Arabic" are numerals, not the language. */

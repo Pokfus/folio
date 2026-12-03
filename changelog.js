@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1521", released: "2026-12-03T20:00Z" };
+window.FOLIO_VERSION = { v: "1.1522", released: "2026-12-03T20:41Z" };
 
 window.CHANGELOG = [
   {
@@ -106,7 +106,7 @@ window.CHANGELOG = [
       "The <b>Collection / All</b> switch on card maps no longer cuts off the chosen option's outline at its corners.",
       "<b>300 cards gain a picture</b> across Russia, India, the United States, Astronomy, Korea, Biology, Palaeontology, Japan, Psychology and the Second World War.",
       "Darwin's <b>Expression of the Emotions</b> in the Library now shows its 21 woodcuts and 7 photographic plates where the 1872 edition set them.",
-      "Euclid's <b>Elements</b> in the Library now shows the 277 figures of its 1872 edition beside the propositions they illustrate.",
+      "Euclid's <b>Elements</b> and Ebbinghaus's <b>Memory</b> in the Library now show their editions' own figures, 277 and 6, beside the text they illustrate.",
     ],
   },
   {

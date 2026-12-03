@@ -8,8 +8,10 @@
    `pageWidth` (optional) is the width in pixels of the printed measure in the scans the files were cut
    from: given, each picture is drawn at its printed share of the page (`pw` = w / pageWidth of a 28em
    measure) rather than as wide as the page — Euclid's small diagrams stood beside the text, not across
-   it. Without it a picture may fill the measure (Darwin's woodcuts and plates). One row a
-   picture: `{ ch, after, file, w, h, label, cap, alt }`.
+   it. Without it a picture may fill the measure (Darwin's woodcuts and plates). A ROW may carry its own
+   `pageWidth`, which wins over the book's: Ebbinghaus's six figures were cut from the scans at different
+   scales (the printed measure is 610 px in one file and 960 in another), so each row states its own. One
+   row a picture: `{ ch, after, file, w, h, label, cap, alt, pageWidth? }`.
      · `ch` is the chapter's `n` in books/<id>.js; `after` a phrase that stands in exactly ONE <p>
        of that chapter (tags and note markers ignored) — the picture is drawn after that paragraph.
        A phrase rather than a paragraph number, so a re-import that splits or joins a paragraph
@@ -105,10 +107,11 @@ function build(id, entry) {
   rows.sort((a, z) => a.n - z.n || a.at - z.at || a.k - z.k);
   const pw = entry.pageWidth || 0;
   if (pw && !(pw > 0)) fail(id, "`pageWidth` is not a number of pixels");
-  const lines = rows.map(({ n, at, f }) =>
+  rows.forEach(({ k, f }) => { if (f.pageWidth != null && !(f.pageWidth > 0)) fail(id, "row " + (k + 1) + ": `pageWidth` is not a number of pixels"); });
+  const lines = rows.map(({ n, at, f }) => { const rpw = f.pageWidth || pw; return (
     "    { n: " + n + ", at: " + at + ', src: "' + esc(commonsUrl(f.file, 960, f.w)) + '", src500: "' + esc(commonsUrl(f.file, 500, f.w)) +
-    '", w: ' + f.w + ", h: " + f.h + (pw ? ", pw: " + Math.min(1, f.w / pw).toFixed(3) : "") + ', label: "' + esc(f.label) + '", cap: "' + esc(f.cap || "") + '", alt: "' + esc(f.alt) +
-    '", href: "' + esc(pageUrl(f.file)) + '" },');
+    '", w: ' + f.w + ", h: " + f.h + (rpw ? ", pw: " + Math.min(1, f.w / rpw).toFixed(3) : "") + ', label: "' + esc(f.label) + '", cap: "' + esc(f.cap || "") + '", alt: "' + esc(f.alt) +
+    '", href: "' + esc(pageUrl(f.file)) + '" },'); });
   return "/* " + b.title + " — the edition's own pictures, " + rows.length + " of them.\n" +
     "   " + (entry.note || "").replace(/\*\//g, "* /") + "\n" +
     "   Source: Wikimedia Commons (each picture's file page, linked from its caption), public domain.\n\n" +
