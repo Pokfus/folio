@@ -1439,6 +1439,19 @@
     ["Silver", [4], "'Silver fish', a fish; the silver ore and cord elsewhere are right"]
    ]
   },
+  "liezi": {
+   "off": [
+    ["Shang_dynasty", "the teacher Lao Shang, the state Giles calls Shang (Song) in Confucius's day and the minister Lu Shang; the one note naming the dynasty loses its link with them"],
+    ["Zhuang_people", "Chuang Tzu (Zhuangzi) and Duke Chuang — never the Zhuang people of Guangxi"],
+    ["Gaozi", "'Po Kao Tzu', Lieh Tzu's friend — not Mencius's opponent Gaozi"],
+    ["Somatosensory_system", "the 'Touch-the-sky Pavilion' of King Mu"],
+    ["Evolution", "the Taoist name for what underlies the workings of Destiny — not biological evolution"],
+    ["Earth", "'Heaven and Earth', the cosmological pair — not the planet"],
+    ["Water", "'Water had no power to drown them' — the ordinary word"]
+   ],
+   "offIn": [
+   ]
+  },
   "livy-history-of-rome": {
    "off": [
     ["Claudius", "always a republican Claudius (Appius Claudius, Marcus Claudius Marcellus, Caius Claudius Nero and others, 495–167 BCE) — never the emperor (10 BCE – 54 CE)"],

@@ -13688,6 +13688,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (Gandhi, Douglass, Lincoln, Paine, Tocqueville, Locke, Stowe, Jacobs, Sinclair, Riis, Stanton, Grant): this
      brick brown stands 12.2 from its nearest, Rousseau, 19.1 from Riis, 23.1 from Sinclair, and reads 4.52:1. */
   "Henry David Thoreau": "#8A4E45",
+  /* Dec 2026, adding the Liezi: the Xunzi's sweep (a cube at a step of 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css, maximising the CIE76 distance from the 131 inks in
+     this table). THE EURIPIDES TEST: held 19 or more from the Chinese books it is read beside (Confucius, Mencius,
+     the Xunzi, the Mozi, Sun Tzu, the Classic of Poetry, the Documents, the Rites, the Classic of Tea, Journey to the
+     West, the Three Kingdoms), the best is this deep indigo, 11.7 from Jerome, 12.0 from Dante, 12.1 from Snorri and
+     12.3 from Herodotus, none read beside it; its nearest Chinese ink is the Three Kingdoms' at 26.1, the Mozi's
+     29.7. It reads 6.47:1 on the tightest light paper. */
+  "Liezi": "#3F3378",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19797,6 +19805,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          god; YUAN is a person's name, not the dynasty; SUI the pearl of Duke Sui; CHUANG King Chuang of Ch‘u, not the
          Zhuang people; the MIDDLE KINGDOM is China, not Egypt's; MICHIGAN is the university whose copy was scanned. */
       glossOff: ["Shu_(Egyptian_god)", "Yuan_dynasty", "Sui_dynasty", "Zhuang_people", "Middle_Kingdom_of_Egypt", "Michigan"],
+    },
+    {
+      id: "liezi",
+      title: "Liezi",
+      subtitle: "Taoist Teachings from the Book of Lieh Tzŭ",
+      author: "Liezi",
+      /* Disputed: Giles puts Lie Yukou shortly before 398 BCE; the received text is Zhang Zhan's edition of about
+         370 CE. `year` is the early end, the shelf's rule. See .claude/fetch-book.js. */
+      written: "c. 4th century BCE – c. 370 CE",
+      year: -400,
+      added: "2026-12-03",
+      tradition: "China",
+      form: "Philosophy",
+      translator: "Lionel Giles",
+      edition: "Taoist Teachings from the Book of Lieh Tzŭ, The Wisdom of the East Series, John Murray, London, 1912",
+      /* US public domain (published 1912); Giles d. 1958, so life plus seventy runs to 2028 — stated. */
+      rights:
+        "Public domain in the United States: Lionel Giles's translation was published in London in 1912. Giles died " +
+        "in 1958, so where copyright lasts for the author's life plus seventy years it remains in copyright until the " +
+        "end of 2028. The Chinese work is at least sixteen centuries old. The text is read off three scans of the 1912 " +
+        "printing. Giles's introduction is not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/taoistteachingsf00lieh",
+      /* NOT WIKISOURCE'S TEXT, which rewords Giles in some 270 places: read off three scans of the 1912 printing by the
+         `ocrvote` layout, his notes lifted from the small type. NO `origLang`: no Chinese text is shipped. Giles's seven
+         Books, his selection from the work's eight (he left out the seventh, on Yang Zhu, so his Book VII is the work's
+         eighth). */
+      chapterWord: "Book",
+      count: 7,
+      total: 7,
     },
     {
       id: "ibn-battuta-travels",

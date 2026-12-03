@@ -31313,6 +31313,159 @@ const BOOKS = {
        "each Query's question: close it"],
     ],
   },
+
+  "liezi": {
+    title: "Liezi",
+    subtitle: "Taoist Teachings from the Book of Lieh Tzŭ",
+    author: "Liezi",
+    translator: "Lionel Giles",
+    edition: "Taoist Teachings from the Book of Lieh Tzŭ, translated from the Chinese, with introduction and notes, by Lionel Giles, The Wisdom of the East Series, John Murray, London, 1912",
+    /* THE DATE IS DISPUTED, and `written` says so by its span. Giles's introduction places Lie Yukou ("Lieh
+       Yü-k'ou") in the state of Zheng not long before 398 BCE and holds that a nucleus of the book was written down
+       by his disciples; the received text is Zhang Zhan's annotated edition of about 370 CE (the IEP, as the
+       glossary's `Liezi` and docs/china-refinement-audit.md "The Liezi's age" have it), which many scholars take to
+       be when it was compiled. `year` is the early end, the shelf's rule. */
+    written: "c. 4th century BCE – c. 370 CE",
+    year: -400,
+    /* ---------- THE LICENCE ----------
+       The Chinese is some sixteen centuries old at the least. Giles's selection was published in London in 1912,
+       so it is in the public domain in the United States (published before 1931). Lionel Giles died in 1958, so
+       where the term is the author's life plus 70 years it is in copyright until the end of 2028 — stated, as the
+       Xunzi's row states Dubs's.
+
+       ---------- THE TEXT, AND WHY NOT WIKISOURCE'S ----------
+       Wikisource has a typed "Taoist teachings from the book of Lieh Tzŭ" (Dec 2026), headed as Giles's of 1912. It
+       is NOT his wording: aligned word by word with three scans of the 1912 printing, it departs from them in some
+       270 places where the three scans agree, most of them whole phrases reworded ("the disease amnesia" → "loss of
+       memory", "moral culture" → "cultural attainments", "Providence" → "Nature", the king "has been leading you to
+       expect some mysterious secret" → "thinks I am hiding something from you"), and one of Giles's notes is
+       replaced by another. sacred-texts.com, which has a transcription of the 1912 scan, refuses this session. So
+       the text is read off the three scans and voted word by word (the `ocrvote` layout, .claude/ocr-vote.js, as the
+       Xunzi's and the Mozi's): Princeton Theological Seminary's copy first (its quotation marks are the cleanest),
+       the Smithsonian's and the University of California's after it. The wiki's text served as a fourth witness only
+       to find the vote's mistakes: every place where it agrees with a scan against the vote was read, and the
+       scans' reading is a row of `reFixes` below.
+
+       TWO OPTIONS OF THE ENGINE ARE THIS BOOK'S (docs/library-importer.md, the ocrvote section). `inlineNotes`: Giles
+       sets every note in small type straight after the sentence it belongs to, not at the page's foot; a run of rows
+       set close together between two wider gaps is a note, lifted into the notes fold with its marker after the text
+       it follows (117 notes, as many as the wiki's text has; counted on every run). Under it a note set straight under
+       a page's running head is not taken for a second head. `starRow`: the breaks between passages, three spaced stars which the Smithsonian's scan reads as
+       米, 水 or 来.
+
+       THE MARKS OVER GILES'S ŭ AND ê (Tzŭ, Wên, Chêng) ARE NOT PRINTED: one scan shows the breve in some places, the
+       other two read a plain u, so no occurrence could be settled by the vote; every name is given in the plain
+       letters, and the front matter says so.
+
+       ---------- WHAT IS TAKEN ----------
+       Giles's seven Books, his selection from the work's eight (he leaves out the seventh, on Yang Zhu, and his
+       Book VII is the work's eighth), each with his title from the contents. His notes — his own and the extracts
+       from Zhang Zhan's commentary he sets in inverted commas — go to the notes fold. Not taken: his Introduction (a
+       translator's essay, left out as Chamberlain's and Morley's are), the series' Editorial Note, the running heads
+       (Giles's topic for each right-hand page) and the plates. */
+    rights:
+      "Public domain in the United States: Lionel Giles's translation was published in London in 1912. Giles died in " +
+      "1958, so where copyright lasts for the author's life plus seventy years it remains in copyright until the end " +
+      "of 2028. The Chinese work is at least sixteen centuries old. The text is read off three scans of the 1912 " +
+      "printing. Giles's introduction is not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/taoistteachingsf00lieh",
+    /* THE FRONT MATTER — chapter 0. Lie Yukou, Zheng, 398 BCE, riding the wind, the eight books, the Yang Zhu book
+       left out, the parables and Zhang Zhan's commentary are Giles's introduction; the received text of c. 370 CE,
+       the dispute and the shared matter are the glossary's `Liezi` (the IEP); the stories are this text's. */
+    about: [
+      "<b>The Liezi</b> is a Daoist book named after Lie Yukou, a master whom it places in the state of Zheng, and " +
+        "whom the <i>Zhuangzi</i> describes as able to ride upon the wind. Lionel Giles, whose selection this is, " +
+        "thought him alive not long before 398 BCE. The book, he wrote, \"has evidently passed through the hands of " +
+        "many editors and gathered numerous accretions\". The text that survives is Zhang Zhan's annotated edition " +
+        "of about 370 CE, and how much of it is older has long been disputed; many scholars have judged it a " +
+        "forgery of that age.",
+      "It is a book of stories more than of arguments. A man of Qi is so afraid the universe will collapse that he " +
+        "can neither sleep nor eat; a woodcutter kills a deer, hides it, forgets where, and decides he dreamt it; the Simpleton " +
+        "of the North Mountain, an old man of ninety, sets his family to dig away two mountains that block " +
+        "his road. Confucius appears often, and is treated with more respect than in the <i>Zhuangzi</i>, with " +
+        "which the <i>Liezi</i> shares some of its matter.",
+      "Giles translated the work's eight books in part, and left out the seventh, on the egoist Yang Zhu. His seven " +
+        "Books are Cosmogony, The Yellow Emperor, Dreams, Confucius, The Questions of T‘ang, Effort and Destiny, " +
+        "and Causality. His notes, in the notes fold, include extracts from Zhang Zhan's commentary, which he set " +
+        "between inverted commas. The names are in his Wade–Giles spelling and are not converted: Lieh Tzu is Liezi, " +
+        "Chuang Tzu Zhuangzi, Lao Tzu Laozi, and Ch‘i and Cheng are the states of Qi and Zheng.",
+      "Lionel Giles was the son of the sinologist Herbert Giles, whose translation of the <i>Zhuangzi</i> he names " +
+        "in the dedication as what first awakened his love of Taoist lore. His <i>Art of War</i> of Sun Tzu is also " +
+        "on this shelf.",
+      "<b>How this text was made.</b> The transcription of this book on Wikisource is not Giles's wording — it " +
+        "rewords him in some 270 places — so Folio read the book off three scans of the 1912 printing, each with its " +
+        "own machine reading (OCR), and aligned the three word by word: where two agree against the third they win, " +
+        "and where they cannot agree the reading that is an English word wins. Every word comes from one of the scans " +
+        "and none is supplied, but a misreading that is itself a real word can survive. Giles's notes, printed in " +
+        "small type after the passage they explain, are in the notes fold. The scans cannot read the marks over his " +
+        "ŭ and ê, so Tzŭ, Wên and Chêng are printed here Tzu, Wen and Cheng.",
+    ],
+    chapterWord: "Book",
+    chapters: [1, 2, 3, 4, 5, 6, 7],
+    titleOf: (n) => ["Cosmogony", "The Yellow Emperor", "Dreams", "Confucius", "The Questions of T‘ang",
+      "Effort and Destiny", "Causality"][n - 1],
+    layout: "ocrvote",
+    ocr: {
+      witnesses: [
+        { url: "https://archive.org/download/taoistteachingsf00lieh/taoistteachingsf00lieh_djvu.xml", from: 21, to: 125, opt: { notSign: true } },
+        { url: "https://archive.org/download/taoistteachings00liez/taoistteachings00liez_djvu.xml", from: 21, to: 125 },
+        { url: "https://archive.org/download/taoistteachingsf00liezrich/taoistteachingsf00liezrich_djvu.xml", from: 23, to: 127 },
+      ],
+      opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^BOOK/i, inlineNotes: true, starRow: true },
+      never: ["Ms", "Mm", "Hm", "bis", "bim", "tke", "hia", "tbe", "tlie", "ie", "lias", "wMch", "tMs", "Tbe", "Hs"],
+      // Giles's turned comma for aspiration (Ch‘i), which the scans read as ' ’ or ‘
+      aspiration: "‘",
+      // the first witness's leaf on which each Book opens
+      starts: [[21, 1], [40, 2], [62, 3], [77, 4], [86, 5], [101, 6], [108, 7]],
+    },
+    /* WHAT THE VOTE LEAVES, each read off the three scans (every row is counted; a row that stops firing is reported). */
+    reFixes: [
+      // a running head with its page number, which one page's rows let through as a head
+      [/<p class="bk-head">\d+ (?:Cosmogony|The Yellow Emperor|Dreams|Confucius|The Questions of T‘ang|Effort and Destiny|Causality)<\/p>\n?/g, "", "a running head and its page number"],
+      // the first scan's speck for a note's place, which neither other scan has
+      [/\s*%\/?(?=\s|”|<sup)/g, "", "a speck read as %"],
+      // a T read as the Chinese 工
+      [/Mount 工 ai\b/g, "Mount T‘ai", "T‘ai read as 工 ai"],
+      // B.C. in small capitals, read b.c., B.c., B.o.
+      [/\b(?:B\.c|b\.c|B\.o)\.(?:j\b)?/g, "B.C.", "B.C. in small capitals"],
+      // the one French line, with its accents; the scans read é as 6
+      [/" La propri6te c’est le vol\./g, "“La propriété c’est le vol.", "Proudhon's French"],
+      /* THE BREVE OF GILES'S ŭ, which the scans read as ii, ti or i. No mark is printed on any name here (see the front
+         matter), so a half-read one is given the plain u the scans read everywhere else. */
+      [/\bHua-hs(?:ii|tii)\b/g, "Hua-hsu", "Hua-hsŭ read with ii"],
+      [/\bHsiian\b/g, "Hsuan", "Hsŭan read with ii"],
+      [/\bNii\b/g, "Nu", "Nŭ read as Nii"],
+      [/\bHsii\b/g, "Hsu", "Hsŭ read as Hsii"],
+      [/\bYii-k‘ou\b/g, "Yu-k‘ou", "Yŭ-k‘ou read with ii"],
+      [/\bLii\b/g, "Lu", "Lŭ read as Lii"],
+      // a straight double quote one scan reads where the printing has a curled one: closing after a stop, opening before a word
+      [/(?<=[.,;:!?])"(?=\s|<|$)/g, "”", "a straight closing quote"],
+      [/(?<=^|\s|>)" ?(?=[A-Z‘“])/g, "“", "a straight opening quote"],
+      // a stray quote one scan reads after a stop at a paragraph's end, which the others do not have
+      [/(?<=2205 B\.C\.) "$/g, "", "V, a note: a stray quote"],
+      [/(?<=asked T‘ang\.) "(?=<\/p>)/g, "", "V: a stray quote"],
+      /* WORDS THE VOTE GOT WRONG, found by aligning the output with the three scans and the wiki's text: in each, all
+         the scans that read the word clearly agree on the reading given. */
+      [/\bthe Cbd State\b/g, "the Ch‘i State", "I: Ch‘i read as Cbd"],
+      [/\bgrab-bing\b/g, "grabbing", "I: a line-end hyphen kept"],
+      [/\bTzu Huc’s\b/g, "Tzu Hua’s", "II: Hua read as Huc"],
+      [/\bK‘ua 0\b/g, "K‘ua O", "V: O read as a nought"],
+      [/\bP‘eng Tan’s wisdom\b/g, "P‘eng Tsu’s wisdom", "VI: P‘eng Tsu, which two scans read"],
+      [/\bby Huch‘iu Tzu-lin\b/g, "by Hu-ch‘iu Tzu-lin", "VII: the line-end hyphen of Hu-ch‘iu"],
+      [/\bMr\. Tfien’s\b/g, "Mr. T‘ien’s", "VII: T‘ien read as Tfien"],
+      [/\bSha-clTiu\b/g, "Sha-ch‘iu", "VII: ch‘iu read as clTiu"],
+      [/\ba defective for catching\b/g, "a detective for catching", "VII: detective, which every scan reads"],
+      [/(?<=Hu-fu, (?:of the name of|and my name is) )Ch‘in\b/g, "Ch‘iu", "VII: the robber Ch‘iu, which two scans read"],
+      [/(?<=my name is Ch‘iu\.” )““/g, "“", "VII: a doubled quote"],
+      [/surnamed “The Completer or The Successful,”/g, "surnamed “The Completer” or “The Successful,”", "IV, a note: the inner quotes, which two scans read"],
+      // nêng (能), whose ê two scans read as i and the third as é; given in the plain letters, as every name here
+      [/\band ning \(power\)/g, "and neng (power)", "IV, a note: nêng read as ning"],
+      [/(?<=the Great Secret is\?” )Secret I have none,/g, "“Secret I have none,", "II: the opening quote, which two scans read"],
+      [/(?<=“Who are you\?) (?=“I am a native of Hu-fu)/g, "” ", "VII: the closing quote, which two scans read"],
+    ],
+    minChars: 1000,
+  },
 };
 
 /* ---------- args ---------- */

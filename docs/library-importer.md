@@ -3093,13 +3093,23 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   only at a row opening with * † ‡ §. `markNote` accepts a marked note of three rows or fewer at the foot.
   `signature` drops a gathering mark ("VOL. I. C", "D 4") in the foot row. An identity `tokenFix` (`(t) => t`)
   switches on the frequent-token protection alone, without which `mkFixer` made Neva "Nova" 45 times.
+- **Giles's *Liezi* (Dec 2026)** added three options, inert for the books above. Giles prints his notes INLINE, in
+  smaller type under the paragraph they gloss, not at the foot. `opt.inlineNotes` stops treating the foot as notes and
+  marks note rows by LINE SPACING (`markNoteRows`): a page's rows split into runs at any gap over 1.18 × the median
+  spacing; a run of two rows or more is a note when its own median gap is under 0.85 ×, a single row when it is short
+  (`noteRatio` × the body height) or narrow-lettered (letter width under `noteCW`, default 0.86, of the page's). Height
+  alone misread short body lines; a note right under a running head is no second head (only a row in capitals is). Each
+  note becomes a footnote of the paragraph above it, the paragraph it interrupted is rejoined, and a note with nothing
+  before it throws. `opt.starRow` takes a row of two to four short, spread, indented tokens with one star-like glyph
+  (the scans read his asterisks as `♦ 米 水 % *`) as a section break — and a star row always ends a note run, or the note
+  swallowed the body after it. The wiki's transcription (it rewords Giles in about 270 places) was used only to audit.
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 
 Re-run after touching: `node .claude/fetch-book.js xunzi`, `node .claude/fetch-book.js mozi` and
-`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` (cached; the output should be byte-identical to the committed files —
+`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` and `node .claude/fetch-book.js liezi` (cached; the output should be byte-identical to the committed files —
 see the Xunzi note above), check that every `refix`
-fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters" / "37 chapters" (14 + 12 + 11 over the three volumes), "18 row(s) of asterisks", and `node .claude/book-audit.js`.
+fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters" / "37 chapters" (14 + 12 + 11 over the three volumes), "7 chapters" with "117 note(s) lifted from the small type" and 50 star breaks, "18 row(s) of asterisks", and `node .claude/book-audit.js`.
 
 
 ## `prep: "ebbinghaus"` — a report of experiments: tables, formulas, numbered sections (Nov 2026, Ebbinghaus's Memory)
