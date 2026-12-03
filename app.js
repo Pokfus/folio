@@ -11931,6 +11931,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      start — without them a late-arriving file silently clobbers the admin overlay.
      ============================================================ */
   const DATA_BUNDLES = {
+    /* THE LIBRARY'S READ-ALOUD PLAYER (Dec 2026, docs/library-audiobook-plan.md): the sentence arithmetic, the index of
+       the books with a pronunciation lexicon, and the player. Asked for by the book's Listen button and its "Read from
+       here" only; a book's own lexicon is its own bundle (`pronBundle`). */
+    listen: { files: ["listen/segment.js", "listen/pron/index.js", "listen/listen.js"] },
     /* HI-RES RIVERS for the Roman and Greek frames (Sep 2026, on request): the river locator's own river, drawn in gold by the engine's window (atlas/atlas-windows.js). Their own bundles beside rivers.js: a reader on a thin
        connection who gets one and not the other still has a better map. Asked for by the locator windows of the collection that frames it, never waited for past the window. ~89 KB and ~47 KB. (The hi-res COAST bundles that used to
        sit beside them went in Phase 5 with v1's window: the engine draws its own coast at every level.) */
@@ -13521,6 +13525,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      first taken here was Ibn Battuta's, placed the same day): this deep teal stands 13.0 from its nearest, Ptahhotep,
      and reads 8.07:1 on the tightest light paper. */
   "Mohandas K. Gandhi": "#003348",
+  /* Dec 2026, adding Hultzsch's Inscriptions of Asoka: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1
+     on all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 102 inks
+     above (the olive first taken here was Ibn Battuta's, placed the same day): this mulberry, 13.0 from Tacitus, 4.68:1
+     on the tightest light paper. THE EURIPIDES TEST: held 19 or more from the Indian books read beside it — Vyasa 37.8,
+     Valmiki 39.1, Gandhi 44.8, Kalidasa 47.8, the Rigveda 67.1. */
+  "Ashoka": "#7E3F4B",
+  /* Dec 2026, adding Columbus's Journal: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 103 inks above (the dusky
+     rose first taken here stood beside Ashoka's mulberry, placed the same day): this deep plum stands 11.9 from its
+     nearest and reads 9.78:1 on the tightest light paper. */
+  "Christopher Columbus": "#3B083F",
   /* Dec 2026: searched over the band again, held to 4.5:1 on the tightest light paper (#DAD8CF): this slate
      violet stands 13.5 (CIELAB) from its nearest row and reads 4.79:1. */
   "Diogenes Laertius": "#545494",
@@ -14248,6 +14263,54 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 10,
       /* No `parts`: the Oxford Translation gives this work a volume to itself and divides it no
          further, so app.js falls back to a single unlabelled group. */
+    },
+    {
+      id: "ashoka-edicts",
+      title: "Inscriptions of Asoka",
+      subtitle: "Corpus Inscriptionum Indicarum, Vol. I",
+      author: "Ashoka",
+      /* Ashoka's reign as the inscriptions' editors date it (about 268–232 BCE); the edicts were cut over his
+         reign, so `year` is its start, the single number the date sort needs. */
+      written: "c. 268–232 BCE; translated 1925",
+      year: -268,
+      tradition: "India",
+      form: "Law and politics",
+      translator: "E. Hultzsch",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the translations are Hultzsch's of 1925
+      glossUntil: 1925,
+      edition: "Inscriptions of Asoka, new edition by E. Hultzsch, Corpus Inscriptionum Indicarum, Vol. I, Clarendon Press, Oxford, 1925",
+      /* A LIMIT TO STATE, ON THE ONE MODERN LAYER: Hultzsch (1857–1927) published in 1925, so the text clears the
+         pre-1929 rule and cleared life plus seventy in 1997, not life plus a hundred (the end of 2027). READ BY
+         MACHINE FROM SCANS, as Breasted is — see the `hultzsch` layout (.claude/hultzsch.js) for the scans and
+         every measurement. Only the translations are taken. */
+      rights:
+        "Public domain in the United States, with one limit. The inscriptions are Ashoka's, some twenty-two " +
+        "centuries old; the modern layer is Eugen Hultzsch's translation, published at Oxford in 1925, so it is out " +
+        "of copyright in the United States under the rule for works published before 1929. Hultzsch lived from 1857 " +
+        "to 1927, so it also cleared the author's life plus seventy years in 1997; where the term is life plus a " +
+        "hundred it remains in copyright until the end of 2027. The text is read by machine from the Internet " +
+        "Archive's scans of the printing. Only the translations are reproduced: Hultzsch's texts of the " +
+        "inscriptions, his introduction, footnotes, plates, synoptic texts and index are not.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch",
+      /* NO `origLang`: the inscriptions are printed in Devanagari or Kharoshthi type and in transliteration, which
+         no OCR reads. A chapter is one translation, titled by the head above it; a part is a site (or a group of
+         sites, as the book groups the minor inscriptions), its note the book's pages. */
+      chapterWord: "Inscription",
+      count: 81,
+      total: 81,
+      parts: [
+        { n: 1, label: "The Girnar Rock", note: "pp. 1–26" },
+        { n: 2, label: "The Kalsi Rock", note: "pp. 27–49" },
+        { n: 3, label: "The Shahbazgarhi Rock", note: "pp. 50–70" },
+        { n: 4, label: "The Dhauli Rock", note: "pp. 84–100" },
+        { n: 5, label: "The Jaugada Rock", note: "pp. 101–117" },
+        { n: 6, label: "The Delhi-Topra Pillar", note: "pp. 119–136" },
+        { n: 7, label: "The Allahabad-Kosam Pillar", note: "pp. 155–159" },
+        { n: 8, label: "The Minor Pillar-Inscriptions", note: "pp. 160–165" },
+        { n: 9, label: "The Minor Rock-Inscriptions", note: "pp. 166–180" },
+        { n: 10, label: "The Barabar Hill Cave-Inscriptions", note: "pp. 181–182" },
+      ],
     },
     {
       id: "aristotle-politics",
@@ -18547,6 +18610,46 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       glossOffIn: { Netherlands: [2, 14] },
     },
     {
+      id: "darwin-voyage-of-the-beagle",
+      title: "The Voyage of the Beagle",
+      author: "Charles Darwin",
+      written: "1839–1845",
+      year: 1839,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Science",
+      /* NO `translator`: written in English. */
+      edition: "Second edition, John Murray, London, 1845",
+      /* No limit to state: printed in 1839 and 1845, its author dead since 1882. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Charles Darwin published his Journal of Researches in London in 1839 and its " +
+        "revised second edition in 1845, and he died in 1882, so the book has never been in copyright anywhere " +
+        "since. The text is Project Gutenberg's transcription of the second edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/944",
+      /* NO `origLang`: the book is English. Twenty-two sections — Darwin's Preface and his twenty-one chapters —
+         so a tab's number runs one ahead of the chapter's, whose Roman numeral opens each title (the
+         Expression of the Emotions' arrangement). No `parts`: the book has none. */
+      chapterWord: "Section",
+      count: 22,
+      total: 22,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 22 sections
+         (every `.ttip`, 163 keys, Dec 2026). PLACES OF THE SAME NAME: Berkeley and Ponsonby Sounds, St. Paul's Rocks,
+         the village of Las Minas, the Uruguayan streams St. Lucia, San Jose and San Juan, Colonia in the Banda
+         Oriental, San Pedro in Chiloe, Mount Wellington in Van Diemen's Land, the East and West Furies off Tierra del
+         Fuego and Whitsunday Island in the Pacific. NAMESAKES: his Rhea is the bird, not the goddess; his Pallas the
+         naturalist, not the freedman; York is York Minster, a Fuegian; Aquinas a fruit-tree's Indian name; Uji a word
+         for a boa; Testudo and Indica the tortoise's genus and old name; the Turkey a buzzard, the Tyrant a
+         flycatcher, the Sedge a warbler; Providence is God's, not the city. ORDINARY WORDS: water, a wolf-like fox, a
+         Cyclopean scene, an epithet, the Chinese character of some women's faces, and an American Indian, who is any native
+         of the Americas, not of the United States. */
+      glossOff: ["Sound", "St._Paul", "Mina_(unit)", "Saint_Lucia", "San_José", "San_Juan", "Colonia_(Roman)",
+        "San_Pedro,_Los_Angeles", "Wellington", "Erinyes", "Pentecost", "Rhea_(mythology)", "Marcus_Antonius_Pallas",
+        "York", "Thomas_Aquinas", "Uji_(clan)", "Testudo_formation", "Indica_(Megasthenes)", "Turkey", "Tyranny",
+        "Cyperaceae", "Providence", "Water", "Wolf", "Cyclopean_masonry", "Epithet", "Chinese_characters",
+        "Native_Americans_in_the_United_States"],
+    },
+    {
       id: "freud-interpretation-of-dreams",
       title: "The Interpretation of Dreams",
       subtitle: "Die Traumdeutung",
@@ -19322,6 +19425,40 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ],
     },
     {
+      id: "columbus-journal",
+      title: "The Journal of Christopher Columbus",
+      subtitle: "The First Voyage, 1492–1493",
+      author: "Christopher Columbus",
+      written: "1492–1493",
+      year: 1492,
+      added: "2026-12-03",
+      tradition: "Renaissance and early modern",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the last entry is of 15 March 1493
+      glossUntil: 1493,
+      translator: "Sir Clements R. Markham",
+      edition: "Markham's translation (Hakluyt Society, 1893), revised by Edward Gaylord Bourne, in The Northmen, Columbus and Cabot, 985–1503, edited by Julius E. Olson and Edward Gaylord Bourne, Charles Scribner's Sons, New York, 1906",
+      /* Las Casas's abridgement of the journal; Markham d. 1916, Bourne d. 1908, the volume New York 1906; Gutenberg
+         18571's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Columbus kept this journal in 1492 and 1493 and died in 1506; the text is the abridgement " +
+        "of it made by Bartolomé de Las Casas in the sixteenth century. Sir Clements Markham's translation was " +
+        "published in London in 1893 and revised by Edward Gaylord Bourne for a volume published in New York in " +
+        "1906; Markham died in 1916 and Bourne in 1908. The text is Project Gutenberg's transcription of the 1906 " +
+        "volume.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/18571",
+      /* NO `origLang`: Las Casas's Spanish is not carried. The prologue to the Sovereigns, then one section per month,
+         the entries under their own date heads. */
+      chapterWord: "Section",
+      count: 9,
+      total: 9,
+      parts: [
+        { n: 1, label: "1492", note: "The prologue; August–December" },
+        { n: 2, label: "1493", note: "January–March" },
+      ],
+    },
+    {
       id: "lincoln-speeches-writings",
       title: "Speeches and Writings",
       subtitle: "With the Lincoln–Douglas Debates of 1858",
@@ -19462,6 +19599,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function bookBundle(id) {
     const name = "book:" + id;
     if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: ["books/" + id + ".js"], after: bookIngest };
+    return name;
+  }
+  // a book's read-aloud lexicon, only where listen/pron/index.js lists one (null otherwise: nothing to fetch)
+  function pronBundle(id) {
+    if ((window.FOLIO_PRON_BOOKS || []).indexOf(id) < 0) return null;
+    const name = "pron:" + id;
+    if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: ["listen/pron/" + id + ".js"] };
     return name;
   }
   function bookOrigBundle(b) {
@@ -19850,6 +19994,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     hideWBTools();
     hideAdminEditBtn();
     ttsStop();        // navigating away silences any in-progress read-aloud
+    if (window.FolioListen) FolioListen.stop();   // …and the Library's player, whose dock lives on <body>
     /* …and drops the outgoing page's keyboard handler. `attachKeys` detaches the previous one, so two
        pages could never both be listening — but a page with no shortcuts of its own attaches nothing, and
        the last handler stayed live over it. Pressing Space on the Library after a study session therefore
@@ -25925,7 +26070,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the menu is BUILT from what is actually there — a row that would do nothing is not shown. Remove is
      here because Highlight writes something permanent: an item that can only ever be added is a trap
      the first time a reader mis-drags. */
-  function wireBookCtxMenu(pageEl, onHighlight, onRemoveHighlight) {
+  function wireBookCtxMenu(pageEl, onHighlight, onRemoveHighlight, onReadFrom) {
     if (!pageEl || pageEl._bkCtxWired) return;
     pageEl._bkCtxWired = true;
     pageEl.addEventListener("contextmenu", (e) => {
@@ -25936,6 +26081,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (!text && !hl) return;                    // nothing to act on → leave the browser's own menu alone
       e.preventDefault();
       const items = [];
+      /* READ FROM HERE (Dec 2026) opens the player at the sentence holding the selection's start, so it is first;
+         "Read just this" is the old Read aloud, the selected words and nothing after them. The range is cloned
+         now: the menu's own click can collapse the selection before the lazy player arrives. */
+      const fromRange = text && inProse && onReadFrom && ttsSupported() ? sel.getRangeAt(0).cloneRange() : null;
+      if (fromRange) items.push({ label: "Read from here", act: () => onReadFrom(fromRange) });
       if (text && inProse) items.push({ label: "Highlight", colors: WB_HL_COLORS, act: (c) => onHighlight(c) });
       if (hl) items.push({ label: "Remove highlight", act: () => onRemoveHighlight(hl) });
       if (text) items.push({ label: "Copy", act: () => copySelText(text) });
@@ -25953,7 +26103,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       } });
       // shown only where the device can actually speak — an item that toasts "not available" is worse
       // than one that is not offered
-      if (text && ttsSupported()) items.push({ label: "Read aloud", act: () => ttsSay([{ text: text }], 0) });
+      if (text && ttsSupported()) items.push({ label: "Read just this", act: () => { if (window.FolioListen) FolioListen.stop(); ttsSay([{ text: text }], 0); } });
       showCtxMenu(e.clientX, e.clientY, items);
     });
   }
@@ -36908,6 +37058,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${/* the way back to the first-open card, exactly as the shelf's "?" and the Atlas's are — a page
               that explains itself once and then never again is a page whose explanation cannot be
               re-read. It sits at the end of the bar, past the controls it describes. */""}
+        ${/* LISTEN (Dec 2026): the read-aloud player (listen/listen.js, lazy). Drawn wherever the Speech API exists; a
+              device with the API and no voice is told why on the press (ttsSilentNote) rather than shown nothing. */""}
+        ${ttsSupported() ? `<button class="bk-nav bk-listen-btn" type="button" id="bkListen" aria-pressed="false" aria-label="Listen: read the book aloud" title="Listen (read aloud)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><span class="bk-listen-lbl">Listen</span></button>` : ""}
         <button class="bk-nav bk-help-btn" type="button" id="bkHelp" aria-label="How to read a book here" title="How to read a book here">?</button>
       </div>
       <div class="bk-toc" id="bkTocPanel" hidden></div>
@@ -36927,6 +37081,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     const pageEl = root.querySelector("#bkPage");
     const tabsEl = root.querySelector("#bkTabs");
+    let listenPaint = null;   // the read-aloud player's hook, called once a chapter has painted and been laid out
     const tocEl = root.querySelector("#bkTocPanel");
 
     /* THE READING CLOCK (Aug 2026, on request). The study page's own ticker, shared — see
@@ -37056,6 +37211,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           window.scrollTo({ top: Math.max(0, top - 80), behavior: "auto" });
         }
         markPos();
+        if (listenPaint) listenPaint(c);
       });
     }
 
@@ -37356,6 +37512,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        fiftieth of the chapter. */
     let posT = 0;
     function markPos() {
+      // while the read-aloud player is playing, the VOICE owns the place (it writes the sentence it reads)
+      if (window.FolioListen && FolioListen.owns()) return;
       const h = pageEl.offsetHeight || 1;
       // measured a third of the way down the viewport, not at its top edge: that is roughly where a
       // reader's eye is, and it means reopening the book puts the line they stopped on back in front of
@@ -37558,6 +37716,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const ae = document.activeElement;
       if (ae && (ae.isContentEditable || ae.tagName === "INPUT" || ae.tagName === "TEXTAREA" || ae.tagName === "SELECT")) return;
+      if (window.FolioListen && FolioListen.key(e)) return;   // the player's keys, only while it is open
       if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
       else if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
     });
@@ -37636,7 +37795,45 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         p.normalize();
       });
     }
-    wireBookCtxMenu(pageEl, addHighlight, removeHighlight);
+    /* ---- LISTEN: the read-aloud player (Dec 2026; listen/listen.js, docs/library-feature.md "The read-aloud player") ----
+       app.js keeps the button, the selection menu's "Read from here" and this context; the player is lazy. */
+    function listenEnsureOrig() {
+      if (pageEl.querySelector(".bk-bi")) { if (!bookOrigOn()) toggleOrig(); return Promise.resolve(true); }
+      if (!b.origLang || cur.intro) return Promise.resolve(false);
+      return ensureData(bookOrigBundle(b)).then((ok) => {
+        if (!ok || !pageEl.isConnected || !bookOriginal(b.id)) return false;
+        const h = pageEl.offsetHeight || 1;
+        const frac = Math.max(0, Math.min(1, (window.scrollY + window.innerHeight * 0.35 - pageEl.offsetTop) / h));
+        setBookOrigOn(true); paint(cur, frac);
+        return !!pageEl.querySelector(".bk-bi");
+      });
+    }
+    const listenBtn = root.querySelector("#bkListen");
+    const listenCtx = () => ({
+      b, chapters, pageEl, root, setReadingPos, bookPhone, ttsEnVoices, ttsVoiceEn, speechVoiceFor, prefersReducedMotion,
+      getCur: () => cur, go: (c) => go(c, true), getPos: () => readingPos(b.id), ensureOriginal: listenEnsureOrig,
+      toast: (m) => toast(m), onPaint: (fn) => { listenPaint = fn; },
+      onState: (on) => {
+        if (!listenBtn) return;
+        listenBtn.classList.toggle("on", on);
+        listenBtn.setAttribute("aria-pressed", on ? "true" : "false");
+        const l = listenBtn.querySelector(".bk-listen-lbl"); if (l) l.textContent = on ? "Listening" : "Listen";
+      },
+    });
+    function listenOpen(range) {
+      if (!ttsCanSpeak()) { toast(ttsSilentNote(), TTS_NOTE_MS); return; }
+      ensureData("listen").then((ok) => {
+        if (!pageEl.isConnected) return;
+        if (!ok || !window.FolioListen) { toast("The player could not be loaded. Check your connection and try again."); return; }
+        const pb = pronBundle(b.id);
+        // a lexicon that fails to load costs the names their pronunciation, not the book its voice
+        (pb ? ensureData(pb) : Promise.resolve(true)).then(() => { if (pageEl.isConnected) FolioListen.open(listenCtx(), { range: range }); });
+      });
+    }
+    if (listenBtn) listenBtn.addEventListener("click", () => {
+      if (window.FolioListen && FolioListen.isOpen()) FolioListen.stop(); else listenOpen(null);
+    });
+    wireBookCtxMenu(pageEl, addHighlight, removeHighlight, (range) => listenOpen(range));
 
     // …and an ADDRESSED section starts at the top even when it happens to be the chapter the reader left,
     // which is the "a deliberate move starts at the top; only a resume restores a depth" rule again
@@ -44913,6 +45110,101 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     clearTimeout(_noteT);
     setCardNote(box.getAttribute("data-cardnote"), ta.value);
   }, true);
+  /* ---------- DATE LINE CITATIONS ----------
+     THE DATE LINE CITES ITS SOURCES (Dec 2026, on request: "ensure the dating sections on all cards have
+     source citation"). Each row of the date line gets a footnote marker that points into the card's own
+     source list, the same apparatus the background uses.
+
+     THE MARKERS ARE DERIVED AT RENDER TIME, NEVER STORED. The citation for a date is already in the card:
+     the background repeats the date line's figures (card-authoring.md) and every sentence of it carries
+     its markers. So a row cites the sentence that states its year, and nothing new is claimed. Storing
+     the markers in `answerDate` instead would have put them on every other surface that prints the date
+     line (Timeline, the place panel, the editor, an export), where no source list stands behind them and
+     `sup.fn:empty::before` would print bare numbers, and would have broken every parser of the field.
+
+     Three tiers, strictest first, and a row that none of them reaches is LEFT UNCITED, never given the
+     card's main source on trust (a citation the source does not carry is a fabricated one):
+       1. "year"   — the background sentence sharing the most of the row's years (ordinals, decades and
+                     small numbers count only with an era or unit beside them); a tie goes to the sentence
+                     naming more of the row's own words, label and value (the month of "August 1839"). The row takes that sentence's markers.
+       2. "source" — a source whose own TITLE or address states every year of the row (a constitution's "1983 (rev.
+                     2014)", a charter's date); never its publication year, volume or pages.
+       3. "words"  — a row that holds NO figure at all (Result, Location): the sentence naming most of the
+                     row's own longer words. A row with a figure that tiers 1–2 miss (a birth year the
+                     background never states) is not given a sentence that merely names its place.
+     `node .claude/test-date-cites.js` slices this block out by its markers, runs it over every card and
+     lists the rows still uncited. Re-run it after touching this block. */
+  const DATE_CITE_STOP = ["about", "after", "before", "under", "until", "since", "victory", "their", "which", "first",
+    "century", "centuries", "years", "later", "early", "between", "around"];
+  function dateLineCites(answerDate, abstract, sources) {
+    const plain = (h) => String(h || "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/gi, " ").replace(/&amp;/gi, "&")
+      .replace(/[‐-―−]/g, "-").replace(/(\d),(?=\d{3}\b)/g, "$1").replace(/\s+/g, " ");
+    const ERA = /^\s*(?:-\s*\d+(?:\.\d+)?\s*)?(?:BCE|BC|CE|AD|BP|Mya|Myr|Ma|kya|ka|Gya|Ga|million|billion|thousand)\b/i;
+    const toks = (h) => {
+      const t = plain(h), out = new Set(), rx = /(\d+(?:\.\d+)?)(st|nd|rd|th|s)?\b/gi;
+      let m;
+      while ((m = rx.exec(t))) {
+        const n = m[1], suf = m[2], after = t.slice(rx.lastIndex, rx.lastIndex + 16);
+        if (suf) out.add(n + suf.toLowerCase());
+        else if (+n >= 100 || n.indexOf(".") >= 0 || ERA.test(after)) out.add(n);
+      }
+      return out;
+    };
+    const words = (h, min) => plain(h).toLowerCase().split(/[^a-zÀ-ɏ]+/).filter((w) => w.length >= min);
+    const units = [], urx = /([\s\S]*?)((?:<sup class="fn" data-fn="\d+"><\/sup>\s*)+)/g;
+    let m;
+    while ((m = urx.exec(String(abstract || "")))) {
+      const nums = [];
+      m[2].replace(/data-fn="(\d+)"/g, (x, d) => { if (nums.indexOf(+d) < 0) nums.push(+d); return x; });
+      units.push({ text: plain(m[1]).toLowerCase(), words: new Set(words(m[1], 3)), toks: toks(m[1]), nums });
+    }
+    // only a source's TITLE and address are read: its publication year, volume and pages say nothing of the date
+    const srcToks = (sources || []).map((s) => {
+      const t = String(s || ""), parts = [];
+      t.replace(/<i>([\s\S]*?)<\/i>|[\u201c"]([^\u201d"]*)[\u201d"]|(https?:\/\/\S+)/g, (x, i, q, u) => { parts.push(i || q || String(u).replace(/[_\/.-]/g, " ")); return x; });
+      return toks(parts.join(" "));
+    });
+    const rows = [], rrx = /<span class="dt-k">([^<]*)<\/span>\s*<span class="dt-v">([\s\S]*?)<\/span>|<span class="dt-v dt-sub">([\s\S]*?)<\/span>/g;
+    String(answerDate || "").replace(rrx, (all, k, v, sub) => {
+      if (sub != null) { if (rows.length) rows[rows.length - 1].v += " " + sub; }
+      else rows.push({ k: k || "", v: v || "" });
+      return all;
+    });
+    return rows.map((r) => {
+      const T = toks(r.v), lw = words(r.k, 4).concat(words(r.v, 3));
+      let best = null, bs = 0, bl = 0;
+      units.forEach((u) => {
+        let s = 0;
+        T.forEach((x) => { if (u.toks.has(x)) s++; });
+        if (!s) return;
+        const l = lw.filter((w) => u.words.has(w)).length;
+        if (s > bs || (s === bs && l > bl)) { best = u; bs = s; bl = l; }
+      });
+      if (best) return { label: r.k, value: r.v, nums: best.nums, how: "year" };
+      const src = [];
+      srcToks.forEach((st, i) => { let all = T.size > 0; T.forEach((x) => { if (!st.has(x)) all = false; }); if (all) src.push(i + 1); });
+      if (src.length) return { label: r.k, value: r.v, nums: src.slice(0, 3), how: "source" };
+      if (T.size) return { label: r.k, value: r.v, nums: [], how: "" };   // a figure no sentence states stays uncited
+      const vw = words(r.v, 5).filter((w) => DATE_CITE_STOP.indexOf(w) < 0);
+      let bw = null, bn = 0;
+      units.forEach((u) => { let s = 0; vw.forEach((w) => { if (u.text.indexOf(w) >= 0) s++; }); if (s > bn) { bw = u; bn = s; } });
+      if (bw) return { label: r.k, value: r.v, nums: bw.nums, how: "words" };
+      return { label: r.k, value: r.v, nums: [], how: "" };
+    });
+  }
+  // the date line as the card back prints it: each row's value closed by its markers (wireFootnotes numbers them)
+  function dateLineCitedHTML(c) {
+    const html = String((c && c.answerDate) || "");
+    if (!html || html.indexOf('<sup class="fn"') >= 0) return html;
+    let cites;
+    try { cites = dateLineCites(html, c.abstract, cardSources(c)); } catch (e) { return html; }
+    let i = 0;
+    return html.replace(/(<span class="dt-k">[^<]*<\/span>\s*<span class="dt-v">[\s\S]*?)(<\/span>)/g, (all, head, close) => {
+      const r = cites[i++];
+      return r && r.nums.length ? head + r.nums.map((n) => '<sup class="fn" data-fn="' + n + '"></sup>').join("") + close : all;
+    });
+  }
+  /* ---------- END DATE LINE CITATIONS ---------- */
   function buildBack(c) {
     c = cardFillExtra(c);   // the lazy half may have landed after this card was drawn — see cardFillExtra
     // a custom type owns the whole of the back — but keeps the site's own source apparatus below it, since
@@ -44941,7 +45233,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       html += '<div class="answer-av">' +
         (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>" + cnHTML + flagHTML + "</div>"
                             : '<span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>");
-      html += '<div class="av-row">' + (c.answerDate || "") + "</div></div>";
+      html += '<div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";   // each row cites its source (dateLineCites)
       // (how many separate days this card has been recalled on used to close `.answer-main` here; it is in
       // the study card's header row now — see critPipsHTML)
       html += "</div>";

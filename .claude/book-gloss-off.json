@@ -470,6 +470,15 @@
    "offIn": [
    ]
   },
+  "columbus-journal": {
+   "off": [
+    ["Mina_(unit)", "'La Mina', the Portuguese fort of São Jorge da Mina on the coast of Guinea — not the ancient unit of weight"],
+    ["Emperor_Taizu_of_Jin", "'Punta Aguda', a headland of Española — not Aguda, the Jurchen founder of the Jin dynasty"],
+    ["San_Antonio", "'a monastery of San Antonio, near a place called Villafranca' in Portugal — not the city in Texas"]
+   ],
+   "offIn": [
+   ]
+  },
   "confessions": {
    "off": [
     ["Mark_Antony", "Antony the Egyptian monk, 'the founder of monachism' (St Antony, d. 356 CE) — not the triumvir"],
