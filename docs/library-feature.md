@@ -1291,7 +1291,7 @@ and the pane (`#lrDet`). The rail and the pane are sticky under the top bar and 
 
 ### The Desk over the shelf (below 1100px)
 
-The timeline shelf is the page it was. Between the Newly added banner and the tools stands `#bkDesk.lib-desk`:
+The timeline shelf is the page it was. Between the page head and the Newly added banner stands `#bkDesk.lib-desk`:
 
 - **On your desk** (`.ld-hero`): the in-progress text last read — "read today / 3 days ago", author, title,
   subtitle, date, length, original chip, the percentage read as a large figure, a strip of one segment to
@@ -1304,13 +1304,13 @@ The timeline shelf is the page it was. Between the Newly added banner and the to
   your books in progress. Four in a row from 760px, two by two on a phone.
 - The hero and the list stand side by side from 760px and one under the other below it. A reader who has
   opened nothing sees the four figures alone.
-- **It stands ABOVE the tools** (Dec 2026, on request): head, Newly added, the desk, then the search and sort
-  directly over the shelf they act on. It no longer steps aside while a search is typed — hiding it would pull
+- **It stands ABOVE the tools** (Dec 2026, on request): head, the desk, Newly added (right above the search box,
+  on request), then the search and sort directly over the shelf they act on. It no longer steps aside while a search is typed — hiding it would pull
   the box out from under the caret. Every book on the desk is still in the shelf below.
 
 ### Newly added (Dec 2026, both pages)
 
-`.lib-new`, under the page head (in `.lr-main` on the wide page, above the desk on the narrow one): the texts
+`.lib-new`, directly above the search box on both pages (under the head in `.lr-main` on the wide page, under the desk on the narrow one — Dec 2026, on request): the texts
 whose catalogue row carries the LATEST `added` date, up to four, alphabetical, each a button that opens it
 (`newHTML` in `PAGES.library`). `added` is the UTC day (`YYYY-MM-DD`) the text's `books/<id>.js` first
 reached the repository, read off git — **a new text's row gets `added: "$(date -u +%F)"` in the commit
