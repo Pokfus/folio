@@ -13433,6 +13433,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      12.1 from Augustus, 12.6 from Luther and 13.2 from Ebbinghaus, none read beside Jacobs; Paine stands 34.0
      off, Franklin 52.2, Bradford 64.1, Jefferson 85.8, Douglass 92.1. It reads 5.92:1 on the tightest light paper. */
   "Harriet Jacobs": "#810069",
+  /* Dec 2026, adding Turner's frontier essay, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85,
+     4.5:1 on all forty-three distinct light papers, cards and second papers; a sweep of the cube at a step of 3, which
+     now tops out at 11.6). THE EURIPIDES TEST: held 25 or more from Tocqueville, Lincoln, Bradford, Franklin, Douglass,
+     Jefferson, Washington, Roosevelt, Lewis and Clark, Paine and Jacobs, the sweep's best still stands: this deep rust,
+     11.6 from Livy and 11.8 from the Poetic Edda and the Russian Primary Chronicle, none read beside Turner; Bradford
+     stands 36.5 off, Paine 37.8, Tocqueville 46.9. It reads 6.17:1 on the tightest light paper. */
+  "Frederick Jackson Turner": "#782400",
   /* Nov 2026, adding Common Sense, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three distinct light papers, cards and second papers, 22 or more from the fifteen light inks; a sweep of
      the cube at a step of 3, which tops out at 14.0). THE EURIPIDES TEST: the sweep's best sit 13.7–14.0 from
@@ -19770,6 +19777,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 2, label: "New Spain and Central America", note: "The Continent to Yucatán" },
         { n: 3, label: "South America and Florida", note: "St. Martha to New Granada" },
       ],
+    },
+    {
+      id: "turner-frontier",
+      title: "The Significance of the Frontier in American History",
+      author: "Frederick Jackson Turner",
+      // read to the American Historical Association in Chicago on 12 July 1893
+      written: "1893",
+      year: 1893,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the paper of 1893
+      glossUntil: 1893,
+      /* NO `translator`: written in English. */
+      edition:
+        "The Frontier in American History, by Frederick Jackson Turner, chapter I, Henry Holt and Company, New York, " +
+        "1921 (copyright 1920)",
+      /* Published 1920 (the pre-1929 rule), Turner d. 1932; Gutenberg 22994's transcription, the 1893 text in
+         Turner's own reprint. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States: Turner read this paper in 1893, and the text here is his own reprint of " +
+        "it in The Frontier in American History, published in 1920, before 1929, so its copyright has expired. " +
+        "Turner died in 1932, so it is also public domain wherever the term is the author's life plus 90 years or " +
+        "less. The text is Project Gutenberg's transcription.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/22994",
+      /* NO `origLang`. Printed in one piece, with Turner's 54 notes, so one part. */
+      chapterWord: "Part",
+      count: 1,
+      total: 1,
     },
     {
       id: "lincoln-speeches-writings",

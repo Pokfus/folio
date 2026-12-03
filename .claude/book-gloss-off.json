@@ -759,6 +759,18 @@
    "offIn": [
    ]
   },
+  "turner-frontier": {
+   "off": [
+    ["Palatine_Hill", "'the Palatine Germans' — the Rhineland Palatinate, not the Roman hill"],
+    ["Council", "'Council Bluffs', the Iowa city — not a state's council"],
+    ["Rhodes", "James Ford Rhodes, the historian, and his 'History of the United States' — not the island"],
+    ["Clay", "Henry Clay, 'Harry of the West' — not the sediment"],
+    ["Providence", "divine Providence — not the city in Rhode Island"],
+    ["Madison", "James Madison — not the city in Wisconsin"]
+   ],
+   "offIn": [
+   ]
+  },
   "fdr-fireside-chats-speeches": {
    "off": [
     ["Commonwealth_of_Nations", "the Commonwealth Club of San Francisco, and the Commonwealth of the Philippines (1941) — never the British Commonwealth"],

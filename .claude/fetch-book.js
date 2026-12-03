@@ -27499,6 +27499,84 @@ const BOOKS = {
     // the base page cut in two, the cover and advertisements dropped, the centred heads — see manifestoPrep
     prep: "manifesto",
   },
+  "turner-frontier": {
+    title: "The Significance of the Frontier in American History",
+    author: "Frederick Jackson Turner",
+    /* NO `translator`: written in English, so the run header names the printing. */
+    edition:
+      "The Frontier in American History, by Frederick Jackson Turner, chapter I, Henry Holt and Company, New York, " +
+      "1921 (copyright 1920)",
+    written: "1893",
+    year: 1893,
+    /* ---------- THE LICENCE, AND WHY THIS TEXT ----------
+       Turner read the paper to the American Historical Association in Chicago on 12 July 1893; it was printed in
+       the Proceedings of the State Historical Society of Wisconsin (14 December 1893) and in the Association's
+       Annual Report for 1893 (pp. 199–227). THE SOURCE IS PROJECT GUTENBERG EBOOK 22994, a proofread transcription
+       of Turner's own collection The Frontier in American History (Holt; title page 1921, copyright 1920), whose
+       chapter I is the essay. Turner's preface says the essays are issued "as they were originally printed, with
+       the exception of a few slight corrections of slips", and his first note says "The present text is that of
+       the Report of the American Historical Association for 1893" — so this is the 1893 text, in the author's
+       own reprint, with the printed page's 54 notes. Wikisource's "The Significance of the Frontier in American
+       History" redirects to "The Frontier in American History/Chapter I", which is Gutenberg 22994 again with no
+       scan behind it (its header says so), so it is no better witnessed. The AHA Report of 1893 is on the
+       Internet Archive as an uncorrected OCR only. Fetched from Gutenberg's pglaf mirror, the same file as
+       www.gutenberg.org's (compared byte for byte, Dec 2026). Published in 1920/1921, before 1929, so public
+       domain in the United States; Turner died in 1932. The file holds all thirteen essays; `prep: "turner"`
+       keeps only the first and reshapes it into the `pgchapters` form. One part. */
+    rights:
+      "Public domain in the United States: Turner read this paper in 1893, and the text here is his own reprint of " +
+      "it in The Frontier in American History, published in 1920, before 1929, so its copyright has expired. " +
+      "Turner died in 1932, so it is also public domain wherever the term is the author's life plus 90 years or " +
+      "less. The text is Project Gutenberg's transcription.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/22994",
+    urls: ["https://gutenberg.pglaf.org/2/2/9/9/22994/22994-h/22994-h.htm"],
+    layout: "pgchapters",
+    /* the collection's first essay, cut out and reshaped into James's form — see `turnerPrep` */
+    prep: "turner",
+    chapterHead: /<h3 class="won">([IVX]+)<\/h3>/,
+
+    about: [
+      "<b>The Significance of the Frontier in American History</b> is the paper in which Frederick Jackson " +
+        "Turner argued that the frontier, not Europe, had made America. He read it to the American Historical " +
+        "Association in Chicago on 12 July 1893, during the World's Columbian Exposition, and it became one " +
+        "of the most influential essays ever written on American history. Its starting point is a sentence in " +
+        "a bulletin of the census of 1890, which said that the unsettled area had been so broken into that " +
+        "<i>there can hardly be said to be a frontier line</i>. That, Turner wrote, <i>marks the closing of " +
+        "a great historic movement</i>.",
+      "His claim is that <i>the existence of an area of free land, its continuous recession, and the advance " +
+        "of American settlement westward, explain American development</i>. The frontier is <i>the outer edge " +
+        "of the wave—the meeting point between savagery and civilization</i>, and each time settlement moved " +
+        "west, society began again from the simple conditions of the wilderness. <i>The wilderness masters the " +
+        "colonist</i>: it strips him of Europe, and what he makes of it is something new. So the frontier was " +
+        "<i>the line of most rapid and effective Americanization</i>. <i>Stand at Cumberland Gap</i>, he " +
+        "writes, <i>and watch the procession of civilization, marching single file</i> — the buffalo, the " +
+        "Indian, the fur-trader and hunter, the cattle-raiser, the pioneer farmer.",
+      "From there the essay traces what the West did to the nation: it mixed the immigrants, who <i>in the " +
+        "crucible of the frontier</i> were <i>Americanized, liberated, and fused into a mixed race</i>; it " +
+        "drew the nation together through its laws on land, the tariff and internal improvements; and it bred individualism, " +
+        "which <i>from the beginning promoted democracy</i>. To it <i>the American intellect owes its striking " +
+        "characteristics</i>: <i>that coarseness and strength combined with acuteness and inquisitiveness</i>. " +
+        "<i>The true point of view in the history of this nation</i>, Turner says, <i>is not the Atlantic coast, " +
+        "it is the Great West</i>. The essay ends on the census's news: <i>the frontier has gone, and with its " +
+        "going has closed the first period of American history</i>.",
+      "Turner was born in Portage, Wisconsin, in 1861 and was teaching at the University of Wisconsin when he " +
+        "wrote it; he moved to Harvard in 1910 and died in 1932. His frontier thesis shaped the " +
+        "study of the American past for half a century. Later historians challenged it, above all for treating " +
+        "the West as <i>free land</i> and an empty wilderness and for leaving out the peoples who already lived " +
+        "there; it remains the starting point of that argument.",
+      "The text here is Turner's own reprint of the paper as the first chapter of <i>The Frontier in American " +
+        "History</i> (1920), where, his preface says, the essays are issued <i>as they were originally printed, " +
+        "with the exception of a few slight corrections of slips</i>; his first note gives it as the text of " +
+        "the Association's report for 1893. Its 54 notes are his. Its spelling is American (<i>colonization</i>, " +
+        "<i>travelers</i>). It is printed in one piece, so the book is one part.",
+    ],
+
+    chapterWord: "Part",
+    titleOf: () => "The Significance of the Frontier in American History",
+    chapters: [1],
+  },
+
   "lincoln-speeches-writings": {
     title: "Speeches and Writings",
     subtitle: "With the Lincoln–Douglas Debates of 1858",
@@ -44798,6 +44876,48 @@ function titleCaseHead(t) {
 }
 
 /* ============================================================
+   TURNER'S FRONTIER ESSAY — one essay cut out of a Gutenberg collection, in the `pgchapters` form     (prep: "turner")
+   ============================================================
+   Dec 2026. Project Gutenberg's ebook 22994 is Turner's The Frontier in American History, thirteen essays; the
+   book is chapter I, from its `<h2>I</h2>` to chapter II's head. Three things differ from James's form and are
+   reshaped here: the rule between essays is `<hr style=…>`, not `<hr class="chap">` (one is written after the
+   essay); the notes are keyed by PAGE AND INDEX ("Footnote_25:1_41") with the file's serial last, which the
+   reader's `Footnote_(\d+)_\d+` cannot read, so every key becomes the serial twice (`Footnote_41_41`); and the
+   page marks are `<span class='pagenum'>` in single quotes. The title is an `<h3>` carrying note 1 (where the
+   paper was read and printed), so it becomes the `<h4>` James's reader carries a head note down onto. The four
+   quotations (`<div class="blockquot">`) become blockquotes, a transcriber's `<ins class="corr">` (one stop the
+   printing lacks) is unwrapped and counted, and every entity is written as a character. Counts are asserted. */
+function turnerPrep(h, warn) {
+  const ENT = { mdash: "—", AElig: "Æ", eacute: "é", euml: "ë", ouml: "ö" };
+  /* an old file: "***START OF" with no space, which the reader's own test would not see — written out in its form */
+  const s0 = h.search(/\*\*\* ?START OF/), e0 = h.search(/\*\*\* ?END OF/);
+  if (s0 < 0 || e0 < 0) throw new Error("turner: Gutenberg's START and END lines are missing");
+  const a = h.indexOf("<h2>I</h2>", s0), b = h.indexOf('<h2><a name="chapter_ii" id="chapter_ii"></a>II</h2>', s0);
+  if (a < 0 || b < 0 || b < a) throw new Error("turner: the heads of chapters I and II are not where expected");
+  let s = h.slice(a + "<h2>I</h2>".length, b);
+  const count = (rx) => (s.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("turner: expected " + n + " " + what + ", found " + k); };
+  want("titles", 1, /<h3><span class="smcap">The Significance of the Frontier in American History<\/span>/g);
+  want("notes", 54, /<div class="footnote">/g);
+  want("note markers", 54, /class="fnanchor"/g);
+  want("quotations", 4, /<div class="blockquot">/g);
+  want("transcriber's corrections", 1, /<ins class="corr"/g);
+  s = s.replace(/&([A-Za-z0-9]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("turner: an entity the prep does not know: " + w);
+    return w;
+  });
+  s = s.replace(/<h3><span class="smcap">([^<]+)<\/span>([\s\S]*?)<\/h3>/, "<h4>$1$2</h4>");
+  s = s.replace(/(Footnote|FNanchor)_\d+:\d+_(\d+)/g, "$1_$2_$2");
+  s = s.replace(/<span class='pagenum'>/g, '<span class="pagenum">');
+  s = s.replace(/<ins class="corr"[^>]*>([\s\S]*?)<\/ins>/g, "$1");
+  s = s.replace(/<div class="blockquot">([\s\S]*?)<\/div>/g, "<blockquote>$1</blockquote>");
+  if (/<div class="blockquot"|<ins\b|<h[1-35-6]\b(?![^>]*>FOOTNOTES)/.test(s.replace(/<h3>FOOTNOTES:<\/h3>/, "")))
+    warn("turner: markup the prep did not expect is left in the essay");
+  return h.slice(0, s0) + '*** START OF THE ESSAY\n<h3 class="won">I</h3>\n' + s + '<hr class="chap" />\n*** END OF THE ESSAY\n' + h.slice(e0);
+}
+
+/* ============================================================
    LOCKE'S SECOND TREATISE — a Gutenberg file reshaped into the `pgchapters` form     (prep: "locke")
    ============================================================
    Dec 2026. Gutenberg ebook 7370 is the Second Treatise in the text of the 1764 edition (the "sixth" printing
@@ -50068,7 +50188,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +
