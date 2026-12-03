@@ -287,7 +287,7 @@ notes not counted); batches are done in plan order unless the user says otherwis
 | B6 | Predynastic Egypt (`eg-predynastic`) / Early Dynastic Egypt (`eg-early-dynastic`) | `eg-051`–`eg-060` | 10 | 64 | 57 | **done 2026-11-29** |
 | B7 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-061`–`eg-070` | 10 | 60 | 40 | **done 2026-11-29** |
 | B8 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-071`–`eg-080` | 10 | 62 | 55 | **done 2026-11-29** |
-| B9 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-081`–`eg-090` | 10 | 62 | 55 | to do |
+| B9 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-081`–`eg-090` | 10 | 62 | 55 | **done 2026-11-29** |
 | B10 | The Old Kingdom (`eg-old-kingdom`) | `eg-091`–`eg-100` | 10 | 72 | 49 | to do |
 | B11 | The Old Kingdom (`eg-old-kingdom`) | `eg-101`–`eg-110` | 10 | 72 | 51 | — |
 | B12 | The Old Kingdom (`eg-old-kingdom`) | `eg-111`–`eg-120` | 10 | 63 | 58 | — |
@@ -424,6 +424,7 @@ none.
 - B6: `eg-051` ok; `eg-052` none; `eg-053` none; `eg-054` ok; `eg-055` ok; `eg-056` ok; `eg-057` ok; `eg-058` ok; `eg-059` ok; `eg-060` ok.
 - B7: `eg-061` ok; `eg-062` ok; `eg-063` ok; `eg-064` none; `eg-065` ok; `eg-066` ok; `eg-067` ok; `eg-068` ok; `eg-069` ok; `eg-070` ok (as each agent judged from the title and description).
 - B8: `eg-071` none; `eg-072` none; `eg-073` ok; `eg-074` none; `eg-075` none; `eg-076` **fix the description** (names a British Museum number); `eg-077` ok; `eg-078` none; `eg-079` ok; `eg-080` ok.
+- B9: `eg-081` none; `eg-082` ok; `eg-083` none; `eg-084` none; `eg-085` ok; `eg-086` none; `eg-087` none; `eg-088` none; `eg-089` none; `eg-090` none (as each agent judged).
 
 ## Glossary candidates
 
@@ -744,3 +745,39 @@ as modern. **Confusability**: `eg-071`, `eg-072`, `eg-073` and `eg-074` share th
 (`eg-071` with `eg-077`, `eg-072` with `eg-071`) were read and kept. **Spellings**: no hit. **For the owner**: `eg-072`'s
 one row is a museum's date for the Den label; `eg-073`'s second row dates late amulets, not the serekh's first use; the
 Den-label picture on `eg-076` names a British Museum number in its description.
+
+### B9 — `eg-081`–`eg-090`, Early Dynastic Egypt: Tell el-Farkha to Gisr el-Mudir (2026-11-29 to 2026-12-03)
+
+Five agents, two cards each. **The account's weekly usage limit stopped three of them mid-draft on 2026-11-29**
+(`eg-083`–`084`, `085`–`086`, `089`–`090`); each was resumed from its saved state when the limit reset on 2026-12-03 and
+finished its own drafts, re-running precheck. Every draft was read by eye and spell-checked before `batch.sh` applied
+it; all cited URLs answered 2xx. **The apply stopped on `eg-087`'s glossary** (a source no marker pointed at — the
+footnote check the lead runs counted the markers but not the unused sources); the lead dropped the source, renumbered
+the markers and applied `eg-087`–`090` alone; every field was then compared with its draft. Ten glossary entries
+rewritten (`Tell_el-Farkha`, `Palermo_Stone`, `Cattle_count`, `Epagomenal_days`, `Nilometer`, `Reed_boat`,
+`Abydos_boats`, `Wadi_Hammamat`, `Wadi_Maghareh`, `Gisr_el-Mudir`). **The lead emptied three lines whose drafts still
+dated the thing by a dynasty or a kingdom** (`eg-083` the Second Dynasty's span, `eg-089` the Old and Middle Kingdoms',
+`eg-090` the Old Kingdom's start), as on `eg-075` and `eg-076`. **One kept**: `eg-082`'s "Carved c. 2494 – 2345 BCE" is
+the Fifth Dynasty's conventional span, because the scholarship dates the carving of the annals to that dynasty and no
+closer — the stone's own making, where the struck lines had only an attestation that fell inside a dynasty.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-081` Tell el-Farkha | 5 | 5 → 6 | The old card leaned on one edited volume and Petrie cited for an opinion; now the excavator's 2010 and 2011 work, Hendrickx, Stevenson and Tristant and Midant-Reynes; the line "Occupied c. 3700 – 2600 BCE", "Height c. 3200 – 2950 BCE" (Ciałowicz); the glossary corrected (only one of the two deposits mostly hippopotamus tusk); a number word made a numeral by the lead |
+| `eg-082` Palermo Stone | 7 | 7 → 9 | The "Early lines" reign row and the "Old Kingdom" carving label gone; the line "Carved c. 2494 – 2345 BCE", the Fifth Dynasty on the Art Institute's table of the convention, the scholarship dating the carving no closer; a Digital Library of India Petrie scan gone, a paywalled DOI replaced by the author's open copy |
+| `eg-083` cattle count | 6 | 6 → 7 | The line emptied by the lead: the agent's "First attested c. 2890 – 2686 BCE" was the Second Dynasty's span; the Second Dynasty entries said to read only "count", the Sinai tablet "fourth" not "third"; "biennial, then annual" replaced by the South Saqqara annals, the Turin conflict and the Djedkare radiocarbon study; a 1955 user upload dropped |
+| `eg-084` epagomenal days | 6 | 6 → 8 | Ancient texts cut from four to two (Strabo and Diodorus out), Herodotus and Plutarch each in their own voice with dates; the calendar papyri re-dated to the 14th–13th centuries BCE; Parker's c. 2937 – 2821 BCE kept, called one reconstruction |
+| `eg-085` nilometer | 7 | 7 → 7 | Ancient texts cut from five to two (Strabo, Pliny), led now by Bonneau 1986 [in French]; "Annal cubits c. 3100 – 2685 BCE", a dynasty range, replaced by "Example built 237 – 57 BCE" (Edfu) and "Annual record 622 – 1902 CE" (Manning 2017); no phrasing names the Nile, part of the answer |
+| `eg-086` reed boat | 7 | 7 → 7 | Breasted 1917 (a Digital Library of India scan) dropped with what rested on it, including "reeds were the only craft before cedar": Vinson's encyclopedia entries say early pictures show no material and wooden boats are certain by the First Dynasty; the line left empty, `undatable` |
+| `eg-087` Abydos boats | 6 | 6 → 7 | "1st Dynasty c. 3100 – 2890 BCE" replaced by the excavators' "Built c. 2950 – 2775 BCE", with the later dating (Bestock; Vanhulle 2024) in prose; Breasted 1917 (a banned scan) and Herodotus on the baris (`eg-856`'s) dropped; lengths Vanhulle's 19 – 29 m; a glossary source no marker used dropped by the lead after the apply stopped on it |
+| `eg-088` Wadi Hammamat | 7 | 7 → 7 | "c. 4000 BCE – 500 CE", printed by no source, and a "Ramesses IV" row now "Worked c. 3000 BCE – 400 CE" (Harrell); phrasings off `eg-174`, `eg-211` and `eg-389`'s angles; Bloxam's point that quarry remains show no workforce above about 200, against inscriptions listing thousands, added |
+| `eg-089` Wadi Maghareh | 6 | 6 → 7 | The line ("Old Kingdom c. 2685 – 2100"; the agent's replacement, the Old and Middle Kingdom spans) emptied by the lead; the 1955 *Inscriptions of Sinai* (an in-copyright user upload) dropped; the earliest tablets Djoser's, Sekhemkhet's and Sanakht's, not Semerkhet's; the 150 m cliffs, Hathor's title and the Predynastic beads dropped |
+| `eg-090` Gisr el-Mudir | 5 | 5 → 6 | The line ("Dynasty 2 ends" and a size row; the agent's replacement, the Old Kingdom's conventional start) emptied by the lead — the sources date the enclosure only to the late Second or early Third Dynasty; Reader 2017 (never read) and an unsupported Palermo Stone link dropped; the Khasekhemwy view added |
+
+Read by eye. **Myth register**: the epagomenal births told in Plutarch's voice, the Pyramid Texts and the calendar papyri
+(`eg-084`); the Famine Stela not told on `eg-085` (it is `eg-093`'s); Isis searching the swamps in a papyrus boat told as
+Plutarch's (`eg-086`, a new row). **Banned sources**: two more Digital Library of India scans (Breasted 1917 on `eg-086` and
+`eg-087`, Petrie 1916 on `eg-082`) and two in-copyright archive.org uploads (the 1955 *Inscriptions of Sinai* on `eg-083`
+and `eg-089`) gone. **The dig against the past**: `eg-088`'s workforce figures set against what the quarries show. **Spellings**:
+no hit. **For the owner**: `eg-084` keeps Parker's 1950 reconstruction (c. 2937 – 2821 BCE) as the only dated row; `eg-085`'s
+first row is one nilometer's temple (Edfu), not the device's first use.

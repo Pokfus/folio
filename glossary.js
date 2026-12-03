@@ -16440,7 +16440,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Shunet_El_Zebib": "c. 2700–2680 BCE",
 "Inebu-hedj": "c. 3100 BCE (founded)",
 "Tell_el-Farkha": "c. 3700–2600 BCE",
-"Abydos_boats": "c. 3100–2890 BCE",
+"Abydos_boats": "c. 2950–2775 BCE",
 "Egyptian_pyramids": "c. 2686 BCE onwards",
 "Third_Dynasty_of_Egypt": "c. 2686–2613 BCE",
 "Djoser": "c. 2686–2667 BCE",
@@ -20197,7 +20197,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Jiaqing_Emperor": "r. 1796–1820",
 "Jinsha_site": "12th–7th century BCE",
 "Shi'erqiao_culture": "c. 1200–700 BCE",
-"Zhuhai": "1980"
+"Zhuhai": "1980",
+"Palermo_Stone": "c. 2494–2345 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -23232,7 +23233,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Nome_(Egypt)": ["nome","nomes"],
 "Ancient_Egyptian_stone_vessels": ["Egyptian stone vessels","Egyptian stone vessel"],
 "Tell_el-Farkha": ["Tell el-Farkha","Tell el Farkha","Tell al-Farkha"],
-"Palermo_Stone": ["Palermo stone"],
+"Palermo_Stone": ["Palermo stone","Royal Annals"],
 "Cattle_count": ["cattle count","cattle counts","cattle census","numbering of the cattle"],
 "Epagomenal_days": ["epagomenal days","epagomenal day","epagomenae"],
 "Nilometer": ["nilometer","nilometers"],
@@ -23240,7 +23241,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Abydos_boats": ["Abydos boats","Abydos boat graves"],
 "Wadi_Hammamat": ["Wadi Hammamat","Hammamat"],
 "Wadi_Maghareh": ["Wadi Maghareh","Wadi Maghara","Wady Maghareh","Magharah","Gebel Maghara"],
-"Gisr_el-Mudir": ["Gisr el-Mudir","Gisr al-Mudir"],
+"Gisr_el-Mudir": ["Gisr el-Mudir","Gisr al-Mudir","Great Enclosure"],
 "Egyptian_pyramids": ["Egyptian pyramid"],
 "Third_Dynasty_of_Egypt": ["Egyptian Third Dynasty","3rd Dynasty","3rd Dynasty of Egypt"],
 "Djoser": ["Netjerikhet","Zoser","Tosorthros"],

@@ -87,7 +87,7 @@ from a page that prints it**, and is marked so with the batch and the source.
 | Old Kingdom (Third to Eighth Dynasties) | c. 2686 – 2160 BCE | provisional |
 | Third Dynasty | c. 2686 – 2613 BCE | provisional |
 | Fourth Dynasty | c. 2613 – 2494 BCE | provisional |
-| Fifth Dynasty | c. 2494 – 2345 BCE | provisional |
+| Fifth Dynasty | c. 2494 – 2345 BCE | confirmed B9 (the Art Institute of Chicago, after Shaw; `eg-082`) |
 | Sixth Dynasty | c. 2345 – 2181 BCE | provisional |
 | First Intermediate Period | c. 2160 – 2055 BCE | provisional |
 | Middle Kingdom | c. 2055 – 1650 BCE | provisional |
@@ -232,6 +232,12 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Horus name first attested (Naqada IIIa–b) | c. 3200 – 3050 BCE | Campagno (`eg-074`) |
 | jar sealings: the earliest (Tomb U-j) / legible (Iry-Hor) | c. 3320 BCE / c. 3200 BCE | MacArthur (`eg-078`) |
 | an early stone vessel (a Naqada I basalt jar) | c. 4000 – 3800 BCE | a catalogue entry in *Before the Pyramids* (`eg-080`) |
+| Tell el-Farkha occupied / at its height | c. 3700 – 2600 BCE / c. 3200 – 2950 BCE | Ciałowicz 2010, 2011 (`eg-081`) |
+| the Palermo Stone carved (the Fifth Dynasty, conventional) | c. 2494 – 2345 BCE | the Art Institute of Chicago, after Shaw (`eg-082`) |
+| the civil calendar introduced (Parker's reconstruction) | c. 2937 – 2821 BCE | Parker 1950 (`eg-084`) |
+| the Edfu nilometer's temple built / the Islamic annual record | 237 – 57 BCE / 622 – 1902 CE | Bonneau 1986; Manning 2017 (`eg-085`) |
+| the Abydos boats built (the excavators) | c. 2950 – 2775 BCE | O'Connor and Adams 2001 (`eg-087`) |
+| the Wadi Hammamat quarry worked | c. 3000 BCE – 400 CE | Harrell (`eg-088`) |
 
 ## Chronology pins
 
@@ -299,4 +305,10 @@ eg-073: 3200; 3050; 525; 30
 eg-074: 3200; 3050
 eg-078: 3320; 3200
 eg-080: 4000; 3800
+eg-081: 3700; 2600; 3200; 2950
+eg-082: 2494; 2345
+eg-084: 2937; 2821
+eg-085: 237; 57; 622; 1902
+eg-087: 2950; 2775
+eg-088: 3000; 400
 ```
