@@ -695,3 +695,33 @@ polygon; `enclave` forts keep their ground inside the other side's land, other o
 `war-sides.json` entries are `extentOnly` so Sparta's side is no longer Cliopatria's single Peloponnesian League polygon.
 After editing the table: `build-war-extents.js`, then `build-history.js --no-cache --install`, `build-wars.js --install`,
 `build-war-slice.js --install`, `build-ww2-slice.js --install`, `audit-seats.js --write-known`, `check-history.js`.
+
+---
+
+## The Overview (Dec 2026)
+
+> "When a card is about a battle or war, between the main answer box and the background section, add an 'Overview'
+> section. On the left side it should show one side of the war: its states, main leaders/generals, estimated total troop
+> numbers throughout the war, estimated casualty numbers throughout the war. On the right side it should display the
+> same info for the other side of the war, with each subsection aligned with the one on the left. Below the two sides
+> info should be a full width subsection stating the treaty that ended the war and the consequences of the war. After
+> adding these sections you can remove the troop estimates from the dating sections of these cards."
+
+The heavy field `overview` (`data-extra/`), drawn by `cardOverviewHTML` between the answer box and the Background:
+`{ sides: [{ name, states: [..], leaders: [..], troops, casualties }, { … }], ended, consequences }`, plain text,
+escaped on render. The two sides are ONE two-column grid filled row by row, which is what keeps each subsection level
+with its partner. It is NOT the `war` block: that one is the map's question (victors and losers, extents), this one is
+prose, and a battle has an overview without having a war window. The sides' colours are the site's two neutral inks
+(indigo and red-brown), never the war window's green and red, because the block does not say who won.
+
+**Written only by `node .claude/set-overview.js <file.json>`**, which refuses a card not tagged `battle` or `war` and an
+entry missing any part, and removes the card's date-line `Troops` / `Forces` row in the same write (the estimate now
+lives per side). A card's own sourced figures come first: the Troops line is the card's former Troops row split by
+side, and a casualty figure the card's background already gives is used as given. A figure nobody can source is
+"Unknown" or a stated range, never a guess. `node .claude/test-card-overview.js` guards the layout.
+
+**Coverage, Dec 2026: 24 of the 545 battle and war cards** (Marathon, Thermopylae and Cannae in both their
+collections, Gaugamela, Waterloo, Borodino, Poltava, Stalingrad ×3, Kursk ×2, the Normandy landings ×2, Gettysburg,
+Yorktown, the American Civil War, the Vietnam War, the Gulf War, Okinawa, the Mexican–American War). The other 521
+carry no overview yet and keep their Troops rows; they are to be written in batches, each figure checked.
+

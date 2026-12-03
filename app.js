@@ -476,7 +476,7 @@
      Keep this list in step with EXTRA_FIELDS in .claude/card-io.js — split-cards.js --check slices
      this declaration out by text and fails if the two have drifted, because a field app.js expects
      lazily and the splitter leaves eager is a field that ships twice. */
-  const CARD_EXTRA_FIELDS = ["abstract", "sources", "why", "quote", "image", "wiki", "questions", "places", "example"];   // `places` (Atlas v2 Phase 3a): the registry ids a card points at; nothing reads it until 3b
+  const CARD_EXTRA_FIELDS = ["abstract", "sources", "why", "quote", "image", "wiki", "questions", "places", "example", "overview"];   // `places` (Atlas v2 Phase 3a): the registry ids a card points at; nothing reads it until 3b
   const cardExtraPrefix = (id) => String(id || "").replace(/-\d+$/, "");
   /* Has this card's heavy half arrived? A community card never has one (its whole record is in the
      deck file), and a card with no prefix we ship simply answers yes so nothing waits for ever. */
@@ -44562,6 +44562,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       html += "</div>";
     }
     html += cardNoteHTML(c);   // the reader's own line about this card, under the answer it is about
+    html += cardOverviewHTML(c);   // a battle's or a war's two sides, between the answer box and the Background
     const hasImg = !!(c.image && c.image.src);
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
     // that carries both — and there the picture wins, so existing cards keep rendering as they always did.
@@ -45078,6 +45079,43 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       h += "<tbody>" + t.rows.map((r) => "<tr>" + (Array.isArray(r) ? r : []).map((x) => "<td" + tv(x) + ">" + esc(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
     }
     if (ex.note) h += prose(ex.note);
+    return h + "</div>";
+  }
+  /* THE OVERVIEW OF A BATTLE OR A WAR (Dec 2026, on request: "when a card is about a battle or war, between the
+     main answer box and the background section, add an 'Overview' section. On the left side it should show one side
+     of the war: its states, main leaders/generals, estimated total troop numbers throughout the war, estimated
+     casualty numbers throughout the war. On the right side … the same info for the other side … with each
+     subsection aligned with the one on the left. Below the two sides … a full width subsection stating the treaty
+     that ended the war and the consequences of the war"). An optional HEAVY field, DATA rather than markup, written
+     by `.claude/set-overview.js` (which also lifts the old "Troops" row out of the date line):
+       overview: { sides: [ { name, states: [..], leaders: [..], troops: "…", casualties: "…" }, { …the other… } ],
+                   ended?: "…", consequences?: "…" }
+     THE TWO SIDES ARE ONE GRID, row by row — a header row, then States, Leaders, Troops, Casualties, each row a
+     left cell and a right cell — so a long list on one side pushes its row down on BOTH, which is what keeps the
+     subsections level. A subsection both sides leave empty is not drawn. Every string is escaped; a card without
+     the field renders exactly as before. Guarded by .claude/test-card-overview.js. */
+  const OV_ROWS = [["states", "States"], ["leaders", "Leaders"], ["troops", "Troops"], ["casualties", "Casualties"]];
+  function cardOverviewHTML(c) {
+    const ov = c && c.overview;
+    if (!ov || typeof ov !== "object" || !Array.isArray(ov.sides) || ov.sides.length !== 2) return "";
+    const e = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const val = (side, k) => {
+      const v = side && side[k];
+      if (Array.isArray(v)) return v.filter((x) => String(x || "").trim()).map(e).join("<br>");
+      return String(v == null ? "" : v).trim() ? e(v) : "";
+    };
+    const [a, b] = ov.sides;
+    let h = '<div class="card-overview"><span class="label">Overview</span><div class="ov-sides">' +
+      '<div class="ov-name ov-l">' + e(a && a.name) + '</div><div class="ov-name ov-r">' + e(b && b.name) + "</div>";
+    for (const [k, lbl] of OV_ROWS) {
+      const l = val(a, k), r = val(b, k);
+      if (!l && !r) continue;
+      h += '<div class="ov-cell ov-l"><span class="ov-k">' + lbl + '</span><span class="ov-v">' + (l || "—") + "</span></div>" +
+           '<div class="ov-cell ov-r"><span class="ov-k">' + lbl + '</span><span class="ov-v">' + (r || "—") + "</span></div>";
+    }
+    h += "</div>";
+    if (String(ov.ended || "").trim()) h += '<div class="ov-full"><span class="ov-k">Ended by</span><span class="ov-v">' + e(ov.ended) + "</span></div>";
+    if (String(ov.consequences || "").trim()) h += '<div class="ov-full"><span class="ov-k">Consequences</span><span class="ov-v">' + e(ov.consequences) + "</span></div>";
     return h + "</div>";
   }
   function cardLeadsToHTML(c) {

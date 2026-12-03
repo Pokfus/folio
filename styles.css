@@ -9627,6 +9627,22 @@ body[data-theme="carnelian"].night .collection-deco{
 .card-example .ex-table td.ex-f{background:#d6453d33; color:inherit; font-weight:600;}
 .card-example .ex-table th,.card-example .ex-table td{border:1px solid var(--rule); padding:6px 14px; text-align:center;}
 .card-example .ex-table th{font-weight:600; color:var(--indigo); background:var(--indigo-wash);}
+/* THE OVERVIEW OF A BATTLE OR A WAR (Dec 2026; see cardOverviewHTML in app.js): between the answer box and the
+   Background. The two sides are ONE two-column grid filled row by row, so a subsection on the left always stands
+   level with the same subsection on the right however long either list runs; each side keeps a thin rule in its own
+   colour down its inner edge (the victors' green and the losers' red of a war window would claim an outcome the
+   block does not state, so the two are the site's two neutral inks). The treaty and the consequences span both. */
+.card-overview{margin:0 0 22px; padding:13px 16px 12px; border:1px solid var(--rule); border-radius:10px; background:var(--card); font-size:calc(14.5px * var(--fs));}
+.card-overview > .label{display:block; margin-bottom:9px;}
+.ov-sides{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:18px;}
+.ov-name{font-family:var(--display); font-weight:600; font-size:calc(16px * var(--fs)); line-height:1.25; color:var(--ink); padding:0 0 7px 10px;}
+.ov-l{border-left:3px solid var(--indigo);}
+.ov-r{border-left:3px solid var(--zh);}
+.ov-cell{display:flex; flex-direction:column; gap:2px; padding:6px 0 7px 10px; border-top:1px solid var(--rule);}
+.ov-k{font-family:var(--mono); font-size:calc(9.5px * var(--fs)); letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint);}
+.ov-v{line-height:1.45; color:var(--ink); overflow-wrap:anywhere;}
+.ov-full{display:flex; flex-direction:column; gap:2px; margin-top:10px; padding-top:9px; border-top:1px solid var(--rule);}
+@media (max-width:420px){ .ov-sides{column-gap:10px;} .card-overview{padding:12px 12px 10px;} .ov-cell,.ov-name{padding-left:8px;} }
 .leadsto{margin-top:18px;}
 .lt-list{list-style:none; margin:8px 0 0; padding:0; display:flex; flex-direction:column; gap:2px;}
 .lt-row{margin:0;}

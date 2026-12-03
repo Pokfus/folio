@@ -218,7 +218,7 @@ have not this session.
 - Other writers: `add-sources.js` (citations onto existing content), `set-date-line.js`,
   `fix-field.js`, `add-questions.js`, `add-card-links.js` (why / leadsTo), `add-locators.js`,
   `add-card-wars.js`, `add-card-difficulty.js`, `add-card-tags.js`, `mark-undatable.js`,
-  `set-facts.js`, `add-images.js`, `add-places.js` (the Atlas v2 `places` ids on one card; `migrate-places.js` derives
+  `set-facts.js`, `add-images.js`, `set-overview.js` (a battle's or war's Overview — two sides, the end, the consequences — the heavy field `overview`; lifts the date line's Troops row; docs/war-cards.md "The Overview"), `add-places.js` (the Atlas v2 `places` ids on one card; `migrate-places.js` derives
   them from `locator` / `war` / `map`, `atlas-build/add-place.js` adds a place to the registry) — each documents itself in its header.
 - After a batch: `check-style.js`, `check-questions.js`, `node .claude/check-cards.js --prefix=<p>`
   (report only), `test-card-plans.js`.
