@@ -3544,3 +3544,38 @@ Re-run after touching: `node .claude/fetch-book.js columbus-journal` (cached), c
   under which a slice is taken to have no `<body>` (default 500).
 - Defaults leave every shipped book's output unchanged. Re-run after touching: `node .claude/fetch-book.js
   diogenes-laertius-lives`, then `node .claude/check-pairing.js` (no row for the book).
+
+## The `gibbon` layout — six volumes in one Gutenberg HTML file, notes told apart by their brackets (Dec 2026, the Decline and Fall)
+
+Wikisource's Bury edition is complete for Volume I only (the rest at 1/4–2/4) and its Oxford edition for thirteen chapters,
+so the text is Project Gutenberg 25717, Widger's one-file assembly of ebooks 731–736 (David Reed's transcription of Milman's
+edition, revised 1845), `url` on PGLAF's mirror. `extractGibbon` and `gibbonLift` read it. What it settled:
+- **The "Parts" are the transcriber's**: every chapter is cut into Part I, II… each its own `<div class="chapter">` under a
+  repeated head. They are joined (a run I..N per chapter, chapters I..LXXI); the empty "Introduction" and "VOLUME …"
+  divisions are dropped, checked empty. The four prefaces are found by their heads (`front`). Sections 1–4 are the prefaces,
+  5–75 chapters I–LXXI.
+- **Gibbon's printed argument** stands under the short head as a `p.letter`, a `<pre>` or (chapter I) an `<h3>` and a
+  `p.letter`; it opens the chapter as a `bk-head`, and the tab is its first clause (`titleOf`, transcribed, small words
+  lower-cased; "Chosroes on Nushirvan" → "or", the book's own form everywhere else).
+- **A note ends where its brackets close, not where its markup does.** A note is a `p.foot` opening "<key> (return)" and
+  "[" (its anchor paragraph is taken first; the anchor can sit inside the previous note's paragraph, and once the label is
+  "611] (return)"). It runs on through further `p.foot`s, `<pre>` verses and — while the bracket is still open — plain
+  paragraphs (32: Milman's numbered lists, a quoted verse). After the "]": nothing; a stray "?"; a duplicate labelled
+  "[Footnote 16:" (dropped); text ending on an unmatched "]" (an editor's comment run on, or a stray "109]" — kept in
+  the note); otherwise the next sentence of Gibbon's text, run into the note's paragraph (13), put back as a paragraph —
+  checked against Reed's note-less transcription (ebook 890), which starts a paragraph at each. One note cites a note
+  (Milman's 1981 on Gibbon's 198): spliced in, in brackets. Two `p.foot`s with no return line and no marker anywhere are
+  kept with the note before them. Keys ("1a", "5911") are renumbered from 1 per chapter.
+- **Editors' notes run into the text** (`gibbonLift`): a paragraph that is one bracketed note signed "—G." / "—M."
+  (2), an inline "* Note: … —M." (1), and the three spans of `lift` (Guizot's essay on ancient intolerance in XV,
+  Milman's Nibelungen note across Parts II–III of XXXIV, Milman's list of books at the head of XLIV), each lifted to a
+  note whose marker stands at the cut, the markers the span carried moved in front of it, the chapter renumbered. Found
+  by listing every text paragraph holding "Note:", "—M.", "—G." or "—W.", or opening on "[": what is left are
+  Gibbon's marginal dates ("[A. D. 665-689.]", chapter LI). The transcriber's "[See The Pantheon: …]" picture lines go.
+- Also: small capitals written as capitals, HTML comments dropped (one split "<!-- Not --> <!-- e -->" left a paragraph),
+  five paragraphs broken at a page turn joined (a lower-case opening after a paragraph with no stop; two wrapped in a
+  stray `<b>`).
+
+Re-run after touching: `node .claude/fetch-book.js gibbon-decline-and-fall` (cached), check "75 sections from 296
+transcriber's parts; 73 printed head(s); 8548 notes (8547 markers … 13 paragraph(s) of text put back out of a note, 3 + 2 + 1
+editor's note(s) lifted out of the text" and no warnings; the book file reports 8553 notes.
