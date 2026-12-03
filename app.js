@@ -19189,6 +19189,29 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 44,
     },
     {
+      id: "thoreau-walden",
+      title: "Walden",
+      subtitle: "Or, Life in the Woods",
+      author: "Henry David Thoreau",
+      written: "1846–1854",
+      year: 1846,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: written in English. */
+      edition: "The first edition, Ticknor and Fields, Boston, 1854",
+      /* No limit to state: printed in 1854, its author dead since 1862. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Henry David Thoreau published Walden in Boston in 1854 and died in 1862. The text " +
+        "is the validated Wikisource transcription of the first edition, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Walden_(1854)_Thoreau",
+      /* NO `origLang`: the book is English. Eighteen chapters, no parts. */
+      chapterWord: "Chapter",
+      count: 18,
+      total: 18,
+    },
+    {
       id: "stowe-uncle-toms-cabin",
       title: "Uncle Tom's Cabin",
       subtitle: "Or, Life Among the Lowly",

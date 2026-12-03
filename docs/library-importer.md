@@ -3967,3 +3967,20 @@ source is Project Gutenberg 4367 itself (Widger's HTML of Webster's two volumes,
 Re-run after touching: `node .claude/fetch-book.js grant-personal-memoirs` (cached as `en-vol1.html`); check "77 heads ruled …
 94 figures, 2 tables (2 empty row(s), 11 dot leader(s) taken off), 7 row(s) of asterisks" and "73 divisions … 2 table(s) kept",
 no warnings, then `node .claude/book-checks.js grant-personal-memoirs`.
+
+## Walden — a plain scan-backed transclusion, six accounts made tables (Dec 2026, Thoreau, first edition 1854)
+
+`Walden (1854) Thoreau` on Wikisource is the validated transclusion (index `Walden, or, Life in the Woods.djvu`,
+Progress=T) of the Ticknor and Fields first edition, one subpage per chapter named by its contents title, so the entry
+needs no layout; `page(n)` keeps the wiki's spelling ("…What I Lived for"), `titleOf(n)` the title-cased one. What it needed:
+- **`dropHeads`** takes each chapter's head (the title in capitals) and the short rule under it, matched whole so the
+  heads of Carew's poem inside Economy stay. "THE END." closes the last chapter, out of dropHeads' reach: a `reFixes` row.
+- **The six accounts in Economy** arrive as lines of text in a centred block, which the reader runs into one line. Each is
+  a `reFixes` row built in the entry (the literal block → a `bk-table` of item, sum, remark); only the dot leaders, the
+  rules over a total and the punctuation running the sum into the sentence go.
+- The plate facing p. 307 is not taken; its lithographer's two lines are a `reFixes` row. Higher Laws' omission stars get
+  their own line.
+
+Re-run after touching: `node .claude/fetch-book.js thoreau-walden` (a dropHeads change needs `--force`, 18 fetches);
+check 18 chapters, 0 notes, 9 refixes applied 1x each, 6 tables in chapter 1, no blockquote holding a chapter's title,
+and about 106,500 words.

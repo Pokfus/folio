@@ -26718,6 +26718,180 @@ const BOOKS = {
       [/<p><br><\/p>\n/g, "", "XLIII: an empty paragraph under George's letter"],
     ],
   },
+  "thoreau-walden": {
+    title: "Walden",
+    // the title page's full title
+    subtitle: "Or, Life in the Woods",
+    author: "Henry David Thoreau",
+    /* NO `translator`: written in English. */
+    edition: "The first edition, Ticknor and Fields, Boston, 1854",
+    // begun at the pond (he moved there in July 1845; the drafts are dated from 1846) and published in August 1854
+    written: "1846–1854",
+    year: 1846,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Thoreau published Walden in Boston in August 1854 and died in 1862. There is no copyright in it anywhere.
+       The transcription is Wikisource's `Walden (1854) Thoreau`, of the scan `Walden, or, Life in the Woods.djvu`
+       (Ticknor and Fields, Boston, 1854), and VALIDATED: the index is marked done (Progress=T, February 2019) and
+       every page fetched carries `data-page-quality="4"`. One subpage per chapter, eighteen, titled from the contents
+       page (p. 3). No notes. Its spellings are the printing's own ("neighbor", "labor") and are left. The plate
+       facing p. 307 (the plan of the pond) is not taken. */
+    rights:
+      "Public domain worldwide. Henry David Thoreau published Walden in Boston in 1854 and died in 1862. The text " +
+      "is the validated Wikisource transcription of the first edition, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Walden_(1854)_Thoreau",
+
+    /* THE FRONT MATTER — chapter 0. The dates of the stay, the jail and the survey are the book's own (II, VIII, XVI,
+       XVII) and every quotation was found in this text; Thoreau's life, the essay of 1849 and the publisher are the
+       part every account agrees on. Sales figures and the book's later fame are left out. */
+    about: [
+      "<b>Walden; or, Life in the Woods</b> is Henry David Thoreau's account of the two years and two months he " +
+        "lived alone in a one-room house he built himself on the shore of Walden Pond, a mile and a half south of " +
+        "the village of Concord, Massachusetts, on land owned by his friend Ralph Waldo Emerson. He moved in, " +
+        "as he says, <i>by accident</i> on Independence Day, the fourth of July, 1845, and finally left on " +
+        "6 September 1847. The book was written and rewritten over the years after, and published in Boston in 1854.",
+      "It is not a diary. Thoreau puts <i>the experience of two years into one</i>, so that the chapters run from " +
+        "building the house in spring and summer through autumn and the frozen pond of winter to the thaw of " +
+        "<i>Spring</i>, followed by a <i>Conclusion</i>. The long first chapter, <i>Economy</i>, answers the " +
+        "questions his townsmen asked — what he ate, whether he was lonely, what it cost — with an account to the " +
+        "half-cent of what the house came to (<i>$28.12½</i>) and what he grew and spent, and with an attack on the " +
+        "way his neighbours live: <i>The mass of men lead lives of quiet desperation.</i> <i>Where I Lived, and " +
+        "What I Lived For</i> gives his reason: <i>I went to the woods because I wished to live deliberately, to " +
+        "front only the essential facts of life</i>.",
+      "The rest moves between argument and close watching. There are chapters on reading the classics, on the " +
+        "sounds of the woods and of the railroad that passed along the pond, on solitude and visitors, on hoeing " +
+        "his beans, on the ponds themselves, on an Irish labourer's family at Baker Farm, on hunting, diet and " +
+        "chastity in <i>Higher Laws</i>, a war between red and black ants in <i>Brute Neighbors</i>, the ice and " +
+        "the animals of winter, and the sand and clay flowing down a railroad cut in the thaw. In <i>The Village</i> " +
+        "he records that he was put in jail for a night because he would not pay a tax to <i>the state which buys " +
+        "and sells men, women, and children</i>; in <i>The Pond in Winter</i> he sounds the pond through the ice " +
+        "and finds its greatest depth <i>exactly one hundred and two feet</i>, against the local belief that it " +
+        "had no bottom. The book ends on its most quoted counsel, that a man out of step with his companions " +
+        "<i>hears a different drummer</i>.",
+      "Thoreau was born in Concord in 1817, studied at Harvard, and worked as a teacher, a pencil-maker in his " +
+        "family's business, a surveyor and a lecturer. He belonged to the circle of the Transcendentalists around " +
+        "Emerson. At the pond he wrote his first book, <i>A Week on the Concord and Merrimack Rivers</i> (1849); " +
+        "the night in jail became the lecture published in 1849 as <i>Resistance to Civil Government</i>, later " +
+        "known as <i>Civil Disobedience</i>. He died of tuberculosis in Concord in 1862.",
+      "The text here is the first edition, published by Ticknor and Fields of Boston in 1854, in its own American " +
+        "spelling (<i>neighbor</i>, <i>labor</i>). The chapter titles are the book's own. Thoreau's accounts in " +
+        "<i>Economy</i> are given as tables, every figure the printing's. Not included: the title page, with its " +
+        "motto from <i>Where I Lived</i> (<i>I do not propose to write an ode to dejection…</i>), the table of " +
+        "contents, and the plate of Thoreau's plan of the pond.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 18 }, (_, i) => i + 1),
+    titleOf: (n) => [
+      "Economy",
+      "Where I Lived, and What I Lived For",
+      "Reading",
+      "Sounds",
+      "Solitude",
+      "Visitors",
+      "The Bean-Field",
+      "The Village",
+      "The Ponds",
+      "Baker Farm",
+      "Higher Laws",
+      "Brute Neighbors",
+      "House-Warming",
+      "Former Inhabitants; and Winter Visitors",
+      "Winter Animals",
+      "The Pond in Winter",
+      "Spring",
+      "Conclusion",
+    ][n - 1],
+    // the wiki's subpages are named by the contents' titles, two of them spelled differently from the title case above
+    page: (n) => "Walden (1854) Thoreau/" + [
+      "Economy", "Where I Lived, and What I Lived for", "Reading", "Sounds", "Solitude", "Visitors",
+      "The Bean-Field", "The Village", "The Ponds", "Baker Farm", "Higher Laws", "Brute Neighbors",
+      "House-Warming", "Former Inhabitants; and Winter Visitors", "Winter Animals", "The Pond in Winter",
+      "Spring", "Conclusion",
+    ][n - 1],
+    minChars: 3000,
+    /* Each chapter's printed head (its title in capitals, over a short rule, which the tab already says). They
+       arrive as centred blocks, i.e. blockquotes. Matched whole, so the heads of Carew's poem in Economy
+       ("COMPLEMENTAL VERSES.", "THE PRETENSIONS OF POVERTY.") are kept. dropHeads reaches only the head of a
+       chapter, so the "THE END." under the Conclusion is a reFixes row below. */
+    dropHeads: [
+      /^(?:ECONOMY|WHERE I LIVED, AND WHAT I LIVED FOR|READING|SOUNDS|SOLITUDE|VISITORS|THE BEAN-FIELD|THE VILLAGE|THE PONDS|BAKER FARM|HIGHER LAWS|BRUTE NEIGHBORS|HOUSE-WARMING|FORMER INHABITANTS; AND WINTER VISITORS|WINTER ANIMALS|THE POND IN WINTER|SPRING|CONCLUSION)\.?$/,
+      /^—+$/,
+    ],
+    /* THE SIX ACCOUNTS IN ECONOMY (the house, the farm, the food, the clothing, the year, the income) are set in
+       the printing as columns with dot leaders; the transcription keeps each as lines of text in a centred block,
+       which the reader would run together into one line. Each is rebuilt as a `bk-table` (the Treaty of
+       Versailles' class): item, sum, Thoreau's remark. Every word and figure is the transcription's; only the dot
+       leaders, the rules above a total and the punctuation that ran the sum on into the sentence are left out. */
+    reFixes: (() => {
+      const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const AMT = /^(.*?)[,.\s]*?\s(\$?\d+[ .]\d+[½¾]?|\$?\d+ \d)(?=[,.]?(?:\s|$))[,.]?\s*(.*)$/;
+      const row = (l) => {
+        const m = l.match(/^(\$\d+ \d+[½¾]?)[,.]?$/) ? ["", "", l.replace(/[,.]$/, ""), ""] : l.match(AMT);
+        if (!m) return "<tr><td colspan=\"3\">" + l + "</td></tr>";
+        return "<tr><td>" + m[1].replace(/[,.\s]+$/, "") + "</td><td>" + m[2] + "</td><td>" + m[3] + "</td></tr>";
+      };
+      const table = (lines) => '<div class="bk-table"><table>' +
+        lines.filter((l) => !/^-+$/.test(l)).map(row).join("") + "</table></div>";
+      const frac = (x) => x.replace(/ \u2060(\d+)\+1\/2\u2060/g, " $1½");
+      // item, sum, item, sum …; a sum may carry a remark after a comma ("7 50, Too much.")
+      const pairs = (lines) => '<div class="bk-table"><table>' + lines.reduce((acc, l, i) => {
+        if (i % 2) {
+          const m = frac(l).match(/^(\$?\d+ [\d½]+)(?:, (.*))?$/);
+          acc.push("<tr><td>" + lines[i - 1].replace(/,$/, "") + "</td><td>" + m[1] + "</td><td>" + (m[2] || "") + "</td></tr>");
+        }
+        return acc;
+      }, []).join("") + "</table></div>";
+      const BEAN_OUT = ["For a hoe,", "$0 54", "Ploughing, harrowing, and furrowing,", "7 50, Too much.", "Beans for seed,",
+        "3 \u206012+1/2\u2060", "Potatoes for seed,", "1 33", "Peas for seed,", "0 40", "Turnip seed,", "0 06",
+        "White line for crow fence,", "0 02", "Horse cultivator and boy three hours,", "1 00", "Horse and cart to get crop,",
+        "0 75", "In all,", "$14 \u206072+1/2\u2060"];
+      const BEAN_IN = ["Nine bushels and twelve quarts of beans sold,", "$16 94", "Five bushels large potatoes,", "2 50",
+        "Nine bushels small,", "2 25", "Grass,", "1 00", "Stalks,", "0 75", "In all,", "$23 44"];
+      return [
+        ["Boards,............................ $8 03½, mostly shanty boards.", "Refuse shingles for roof and sides, 4 00",
+          "Laths,............................. 1 25", "Two second-hand windows with glass, 2 43",
+          "One thousand old brick,............ 4 00", "Two casks of lime,................. 2 40 That was high.",
+          "Hair,.............................. 0 31 More than I needed.", "Mantle-tree iron,.................. 0 15",
+          "Nails,............................. 3 90", "Hinges and screws,................. 0 14",
+          "Latch,............................. 0 10", "Chalk,............................. 0 01",
+          "Transportation,.................... 1 40 I carried a good part on my back.", "-----",
+          "In all,..................... $28.12½"],
+        ["$23 44.", "Deducting the outgoes,... 14 72½", "-------", "There are left,.......... $8 71½,"],
+        ["Rice,.......... $1 73½", "Molasses,...... 1 73 Cheapest form of the saccharine.", "Rye meal,...... 1 04¾",
+          "Indian meal,... 0 99¾ Cheaper than rye.", "Pork,.......... 0 22", "All experiments which failed:",
+          "Flour,......... 0 88 Costs more than Indian meal, both money and trouble.", "Sugar,......... 0 80",
+          "Lard,.......... 0 65", "Apples,........ 0 25", "Dried apple,... 0 22", "Sweet potatoes, 0 10",
+          "One pumpkin,... 0 6", "One watermelon, 0 2", "Salt,.......... 0 3"],
+        ["$8 40¾", "Oil and some household utensils,..... 2 00"],
+        ["House,.............................. $28 12½", "Farm one year,...................... 14 72½",
+          "Food eight months,.................. 8 74", "Clothing, &amp;c., eight months,........ 8 40¾",
+          "Oil, &amp;c., eight months,............. 2 00", "-------", "In all,............................. $61 99¾"],
+        ["$23 44", "Earned by day-labor,........ 13 34", "------", "In all,..................... $36 78,"],
+      ].map((lines, i) => [new RegExp(esc("<blockquote>\n" + lines.join("\n") + "\n</blockquote>"), "g"), table(lines),
+        "Economy: account " + (i + 1) + " of 6 made a table"]).concat([
+        /* THE TWO ACCOUNTS IN THE BEAN-FIELD (the outgoes, the income) arrive as bare lines between paragraphs, item and
+           sum alternating, the halves of a cent as {{frac}} ("3 ⁠12+1/2⁠"), which is the printing's "12½". Made tables
+           the same way; the line under the income that runs on into prose is given back its paragraph. */
+        [new RegExp(esc("my outgoes were,—</p>\n" + BEAN_OUT.join("\n") + "\n<p>"), "g"),
+          "my outgoes were,—</p>\n" + pairs(BEAN_OUT) + "\n<p>", "The Bean-Field: the outgoes made a table"],
+        [new RegExp(esc("oportet,) from</p>\n" + BEAN_IN.join("\n") + "\nLeaving a pecuniary profit, as I have elsewhere said, of $8 \u206071+1/2\u2060.\n<p>"), "g"),
+          "oportet,) from</p>\n" + pairs(BEAN_IN) + "\n<p>Leaving a pecuniary profit, as I have elsewhere said, of $8 71½.</p>\n<p>",
+          "The Bean-Field: the income made a table"],
+        /* A paragraph the wiki opened without a <p> (no blank line above it) and ran into the quotation after it: given
+           its <p> and closed before the quotation, or the reader's wrap of loose text stops at its first <i>. */
+        [/this means\.<\/p>\nThis further experience/g, "this means.</p>\n<p>This further experience",
+          "The Bean-Field: a paragraph opened"],
+        [/on the ground:— <blockquote>/g, "on the ground:—</p>\n<blockquote>", "The Bean-Field: the same paragraph closed before its quotation"],
+        /* The plate facing p. 307 (the plan of the pond) is not taken; its lithographer's line stays behind. */
+        [/<i>S\. W\. Chandler &amp; Bro\. Lith\. 204 Wash<sup>n<\/sup> St\. Boston<\/i>\n<i>To face page 307\.<\/i>\n/g, "",
+          "The Pond in Winter: the plate's credit lines"],
+        // the row of stars marking an omission in the verse stands on its own line, as printed
+        [/disaforested his mind!\n\*\*\*\*\*\n/g, "disaforested his mind!<br>\n*****<br>\n",
+          "Higher Laws: the omission's stars on their own line"],
+        [/<\/p>\n<blockquote>\n<p>THE END\.<\/p>\n<\/blockquote>$/g, "</p>", "Conclusion: the closing \"THE END.\""],
+      ]);
+    })(),
+  },
   "sinclair-jungle": {
     title: "The Jungle",
     author: "Upton Sinclair",

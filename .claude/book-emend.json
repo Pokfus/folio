@@ -4891,5 +4891,9 @@
  ],
  "thoreau-civil-disobedience": [
   {"ch":1,"in":"text","from":"a better goverment. Let","to":"a better government. Let","kind":"typo","why":"a letter dropped by the printer; non-word, 'government' four times in the same sentence"}
+ ],
+ "thoreau-walden": [
+  {"ch":6,"in":"text","from":"though perhaps lie has not read","to":"though perhaps he has not read","kind":"scan misreading","why":"he read as lie; 'lie has' cannot be meant (the subject is the man of the sentence before)"},
+  {"ch":18,"in":"text","from":"Plus habet hie vitæ","to":"Plus habet hic vitæ","kind":"typo","why":"'hie' is no Latin word here; Claudian's line (De sene Veronensi) answers 'hic … ille'"}
  ]
 }
