@@ -2149,7 +2149,8 @@
   {"ch":20,"in":"text","from":"anxiety lost I should","to":"anxiety lest I should","kind":"scan misreading","why":"e read as o: 'in great anxiety lest I should implicate'"},
   {"ch":40,"in":"text","from":"insulted to lie thought stupid","to":"insulted to be thought stupid","kind":"scan misreading","why":"b read as li"},
   {"ch":40,"in":"text","from":"ever yon did spy","to":"ever you did spy","kind":"scan misreading","why":"u read as n: Mary Howitt's 'The Spider and the Fly', 'that ever you did spy'"},
-  {"ch":43,"in":"text","from":"slaveholders as arc the white","to":"slaveholders as are the white","kind":"scan misreading","why":"e read as c: 'as free … as are the white people of the north'"}
+  {"ch":43,"in":"text","from":"slaveholders as arc the white","to":"slaveholders as are the white","kind":"scan misreading","why":"e read as c: 'as free … as are the white people of the north'"},
+  {"ch":28,"in":"text","from":"William^s plate","to":"William's plate","kind":"scan misreading","why":"the apostrophe read as a caret"}
  ],
  "lewis-clark-journals": [
   {"ch":19,"in":"text","from":"W. Brattin,_J. Colter","to":"W. Brattin, J. Colter","kind":"typo","why":"an underscore keyed for the space after a comma, in a list of the party's names"}
