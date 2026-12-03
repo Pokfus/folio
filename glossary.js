@@ -16425,7 +16425,6 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ripple-flaked_knife": "c. 3400–3100 BCE",
 "Tomb_U-j": "c. 3200 – 3150 BCE",
 "Year_label": "c. 3085–2867 BCE",
-"Scorpion_Macehead": "c. 3200–3100 BCE",
 "Narmer": "before c. 3111 – 3045 BCE",
 "Turin_King_List": "c. 1279 – 1213 BCE",
 "Aegyptiaca": "c. 282 – 246 BCE",
