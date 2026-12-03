@@ -35,12 +35,12 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1466", released: "2026-12-03T04:20Z" };
+window.FOLIO_VERSION = { v: "1.1467", released: "2026-12-03T04:45Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Egypt rewritten; seven new books in the Library",
+    t: "Egypt rewritten; eight new books in the Library",
     items: [
       "The home page's <b>On this day</b> box lists every event of the day, and a tap opens its glossary entry rather than the card.",
       "<b>100 Ancient Egypt cards are rewritten</b>, with new sources, dates and Think-it-through questions.",
@@ -48,6 +48,7 @@ window.CHANGELOG = [
       "Abraham Lincoln's <b>Speeches and Writings</b>, with his side of the Lincoln–Douglas debates, joins the Library.",
       "Leo Tolstoy's <b>War and Peace</b>, in Louise and Aylmer Maude's translation, joins the Library.",
       "Gandhi's <b>Hind Swaraj</b>, in his own English translation of 1910, joins the Library.",
+      "Charles Darwin's <b>The Voyage of the Beagle</b>, in his revised edition of 1845 with his notes, joins the Library.",
       "The Library has a new book: <b>The Travels of Ibn Battuta</b>, in H. A. R. Gibb's 1929 selection, read off three scans of the printing.",
       "<b>The Mahabharata</b> is in the Library: Kisari Mohan Ganguli's complete prose translation, all eighteen books and their 2,108 sections, with his notes.",
       "<b>36 new glossary terms</b> for World History, Ancient Greece, Ancient Rome and Ancient Egypt cards, with links on 11 cards.",

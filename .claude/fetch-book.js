@@ -24874,6 +24874,129 @@ const BOOKS = {
     minChars: 3000,
   },
 
+  "darwin-voyage-of-the-beagle": {
+    title: "The Voyage of the Beagle",
+    author: "Charles Darwin",
+    /* NO `translator`: written in English. */
+    edition: "Second edition, John Murray, London, 1845",
+    written: "1839–1845",
+    year: 1839,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Darwin published the Journal in London in 1839 and revised it in 1845, and he died in 1882, so there is
+       no copyright in it anywhere. THE SOURCE IS PROJECT GUTENBERG (ebook 944), as for the Expression of the
+       Emotions: Wikisource has only a scan of an 1860 printing, not proofread (Dec 2026). Gutenberg's text is
+       the SECOND EDITION's — its Preface is dated "Down, Bromley, Kent, June 9, 1845" and says "I have in this
+       edition largely condensed and corrected some parts" — which is the text every later "Voyage of the
+       Beagle" reprints; the first edition of 1839 is a different book in many places. Fetched from Gutenberg's
+       own mirror, gutenberg.pglaf.org. The file is the same transcriber's layout as ebook 1227 in a newer
+       encoding (`pgIdAnchors`, see the block above extractPgLinknote). */
+    rights:
+      "Public domain worldwide. Charles Darwin published his Journal of Researches in London in 1839 and its " +
+      "revised second edition in 1845, and he died in 1882, so the book has never been in copyright anywhere " +
+      "since. The text is Project Gutenberg's transcription of the second edition.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/944",
+    url: "https://gutenberg.pglaf.org/9/4/944/944-h/944-h.htm",
+    layout: "pglinknote",
+    pgIdAnchors: true,
+    pgAnchors: ["link2H_PREF"].concat(Array.from({ length: 21 }, (_, i) => "link2HCH" + String(i + 1).padStart(4, "0"))),
+    pgSkip: ["link2H_4_0002"],
+    pgNotes: "link2H_FOOT",
+    pgArgument: true,
+    /* One woodcut (the fungus of Tierra del Fuego, XI) stands inside its sentence. */
+    pgJoins: 1,
+    /* The three tables, which the transcription sets as `<pre>` art, in order: the temperatures of Tierra del
+       Fuego, the Falklands and Dublin (XI); the snow-line (XI), whose wrapped columns the transcription runs
+       into the next row ("Humboldt. Bolivia,") — each row here is Darwin's latitude, height and observer, read
+       off that art; and the flora of the Galapagos islands (XVII). Every figure is the transcription's. */
+    pgTables: [
+      "<tr><th></th><th>Latitude</th><th>Summer Temp.</th><th>Winter Temp.</th><th>Mean of Summer and Winter</th></tr>" +
+        "<tr><td>Tierra del Fuego</td><td>53 38' S.</td><td>50</td><td>33.08</td><td>41.54</td></tr>" +
+        "<tr><td>Falkland Islands</td><td>51 38' S.</td><td>51</td><td>—</td><td>—</td></tr>" +
+        "<tr><td>Dublin</td><td>53 21' N.</td><td>59.54</td><td>39.2</td><td>49.37</td></tr>",
+      "<tr><th>Latitude</th><th>Height in feet of Snow-line</th><th>Observer</th></tr>" +
+        "<tr><td>Equatorial region; mean result</td><td>15,748</td><td>Humboldt.</td></tr>" +
+        "<tr><td>Bolivia, lat. 16 to 18° S.</td><td>17,000</td><td>Pentland.</td></tr>" +
+        "<tr><td>Central Chile, lat. 33° S.</td><td>14,500 - 15,000</td><td>Gillies, and the Author.</td></tr>" +
+        "<tr><td>Chiloe, lat. 41 to 43° S.</td><td>6,000</td><td>Officers of the Beagle and the Author.</td></tr>" +
+        "<tr><td>Tierra del Fuego, 54° S.</td><td>3,500 - 4,000</td><td>King.</td></tr>",
+      "<tr><th>Name of Island</th><th>Total Number of Species</th><th>Number of species found in other parts of the world</th>" +
+        "<th>Number of species confined to the Galapagos Archipelago</th><th>Number confined to the one island</th>" +
+        "<th>Number of Species confined to the Galapagos Archipelago but found on more than the one island</th></tr>" +
+        "<tr><td>James</td><td>71</td><td>33</td><td>38</td><td>30</td><td>8</td></tr>" +
+        "<tr><td>Albemarle</td><td>46</td><td>18</td><td>26</td><td>22</td><td>4</td></tr>" +
+        "<tr><td>Chatham</td><td>32</td><td>16</td><td>16</td><td>12</td><td>4</td></tr>" +
+        "<tr><td>Charles</td><td>68</td><td>39 (or 29, if the probably imported plants be subtracted.)</td><td>29</td><td>21</td><td>8</td></tr>",
+    ],
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every
+       quotation in it was found in this text; the dates are the text's own or the record's. */
+    about: [
+      "<b>The Voyage of the Beagle</b> is Charles Darwin's account of the five years he spent as naturalist " +
+        "on a surveying voyage round the world. Her Majesty's ship Beagle, under Captain FitzRoy, sailed from " +
+        "Devonport on 27 December 1831 to survey the coasts of South America, and Darwin, who had volunteered " +
+        "for the post, left her at Falmouth in October 1836. The book is written, in his words, <i>in the form " +
+        "of a Journal, a history of our voyage</i>, with the observations in natural history and geology he " +
+        "thought would interest a general reader.",
+      "Most of the voyage was spent on the coasts of South America: Brazil, the Banda Oriental and the plains " +
+        "of the Rio de la Plata, Patagonia, Tierra del Fuego and the Falkland Islands, then Chile and Peru, with " +
+        "long journeys inland on horseback and across the Andes. Darwin digs up the bones of huge extinct " +
+        "animals such as the Megatherium, lives among the gauchos, meets the people of Tierra del Fuego, and " +
+        "sees Concepcion destroyed by the great earthquake of 20 February 1835. He writes with anger about the " +
+        "slavery he saw in Brazil: <i>It makes one's blood boil, yet heart tremble</i>.",
+      "The ship then crossed the Pacific by the Galapagos Islands, Tahiti and New Zealand to Australia, the " +
+        "Keeling Islands and Mauritius, and came home by the Cape of Good Hope. The Galapagos archipelago, Darwin " +
+        "writes, is <i>a little world within itself</i>, where each island has its own kinds of tortoise, mocking-thrush " +
+        "and plant, and where the finches made him fancy <i>that from an original paucity of birds in this " +
+        "archipelago, one species had been taken and modified for different ends</i>. Here, he says, <i>we " +
+        "seem to be brought somewhat near to that great fact—that mystery of mysteries—the first appearance " +
+        "of new beings on this earth</i>. His theory of how coral reefs and atolls are formed is set out in " +
+        "the chapter on the Keeling Islands.",
+      "The book first appeared in 1839, as the third volume of FitzRoy's account of the voyages of the " +
+        "Adventure and the Beagle, and the same year on its own as Darwin's <i>Journal of Researches</i>. In " +
+        "1845 he published a second edition, in which he had <i>largely condensed and corrected some parts, " +
+        "and have added a little to others, in order to render the volume more fitted for popular reading</i>. " +
+        "It was this edition that was reprinted for the general reader, later under the title <i>The Voyage " +
+        "of the Beagle</i>. <i>On the Origin of Species</i> followed in 1859.",
+      "The text here is the second edition's, in its own spelling (Bahia Blanca, Buenos Ayres, Chiloe). It is " +
+        "given in the book's own order: Darwin's Preface and his twenty-one chapters, so a tab's number runs " +
+        "one ahead of the chapter's, whose Roman numeral opens each title. The italic line that opens each " +
+        "chapter is Darwin's own list of its contents. His footnotes are kept under each chapter, and the three " +
+        "tables are given as tables. The transcription writes the degree sign as \"degs.\"; it is printed here " +
+        "as °. The book's woodcuts and its frontispiece are not reproduced, so where Darwin writes of <i>the " +
+        "accompanying woodcut</i> there is no picture to see. Not included: the title page and the contents.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 22 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Preface",
+      "I. St. Jago — Cape de Verd Islands",
+      "II. Rio de Janeiro",
+      "III. Maldonado",
+      "IV. Rio Negro to Bahia Blanca",
+      "V. Bahia Blanca",
+      "VI. Bahia Blanca to Buenos Ayres",
+      "VII. Buenos Ayres and St. Fe",
+      "VIII. Banda Oriental and Patagonia",
+      "IX. Santa Cruz, Patagonia, and the Falkland Islands",
+      "X. Tierra del Fuego",
+      "XI. Strait of Magellan — Climate of the Southern Coasts",
+      "XII. Central Chile",
+      "XIII. Chiloe and Chonos Islands",
+      "XIV. Chiloe and Concepcion: Great Earthquake",
+      "XV. Passage of the Cordillera",
+      "XVI. Northern Chile and Peru",
+      "XVII. Galapagos Archipelago",
+      "XVIII. Tahiti and New Zealand",
+      "XIX. Australia",
+      "XX. Keeling Island: Coral Formations",
+      "XXI. Mauritius to England",
+    ][n],
+    fixes: [
+      ["we made the shore, of England", "we made the shores of England", "XXI: a comma typed for a letter"],
+    ],
+    minChars: 3000,
+  },
+
   "petrie-egyptian-tales": {
     title: "Egyptian Tales",
     subtitle: "Translated from the Papyri · First Series, IVth to XIIth Dynasty",
@@ -40962,13 +41085,73 @@ function franklinPrep(h, warn) {
      never closing its brace), counted — the Library sets no pictures.
    · VERSE (`<p class="poem">`) becomes a quotation block with its lines kept; the thematic rules and
      every link and anchor go. */
+/* THE NEWER SPELLING OF THE SAME SHAPE     (`pgIdAnchors: true`, Dec 2026, The Voyage of the Beagle, ebook 944)
+   The same transcriber's layout as ebook 1227 re-encoded: no `<div class="chapter">` at all — a division is
+   only an anchor paragraph `<p><a id="link2HCH0001"> </a></p>` before its `<h2>` — every anchor is an `id`
+   where 1227 has a `name`, a marker's number is `<small>11</small>` where 1227 has `[11]`, and the heads read
+   "CHAPTER I — ST. JAGO…" (the run check accepts the dash). This rewrites it into 1227's shape and hands it
+   on, so extractPgLinknote reads both and 1227's text cannot move. Each step is counted against the entry:
+   · THE FIGURES: an anchor paragraph, the picture's `fig` / `figleft` div and the "enlarge" link's centred
+     div all go. One picture stands INSIDE a sentence ("has its | a smooth surface"), so a paragraph left
+     ending on a word and followed by one opening in lower case is joined — exactly `pgJoins` of them.
+   · THE TABLES are `<pre>` art, columns aligned by spaces and one column wrapped over lines; each is
+     replaced, in order, by the entry's `pgTables` (the same figures as a table's rows) — the count must
+     agree. A table cannot pass the tag strip, so it goes through as a placeholder paragraph and
+     extractPgLinknote sets it, after the strip, as the `bk-table` block other books carry.
+   · THE DEGREE SIGN: the transcriber wrote "°" as "degs." (the file's own note says so). It is put back;
+     where the stop also ended the sentence (a capital, a tag or the end of the paragraph follows, and it
+     is not a compass point's own "S." or "N.") the stop is kept: "84 degs. The" → "84°. The". */
+function pgLinknoteFromIds(body, BOOK, warn) {
+  let b = body;
+  const nT = (BOOK.pgTables || []).length;
+  let ti = 0;
+  b = b.replace(/<pre>[\s\S]*?<\/pre>/g, () => (ti < nT ? "<p>@@PGT" + ti++ + "</p>" : (ti++, "")));
+  if (ti !== nT) warn("the edition has " + ti + " <pre> table(s), the entry gives " + nT);
+  let figs = 0;
+  b = b.replace(/<p>\s*(?:<br\s*\/?>\s*)*<a id="linkimage-\d+">\s*<\/a>\s*<\/p>/g, () => { figs++; return ""; });
+  b = pgTakeDivs(b, "fig|figleft", () => "");
+  b = b.replace(/<div class="center">\s*<a href="images\/[^"]+">\s*<img [^>]*>\s*<\/a>\s*<\/div>/g, "");
+  if (/<img\b/.test(b.slice(b.indexOf('id="' + BOOK.pgAnchors[0] + '"')))) warn("a picture survived the figure pass");
+  let joins = 0;
+  b = b.replace(/([a-z,])\s*<\/p>\s*<p>(\s*[a-z])/g, (w, a, z) => { joins++; return a + " " + z.trim(); });
+  if (joins !== (BOOK.pgJoins || 0)) warn(joins + " paragraph(s) joined across a picture, the entry expects " + (BOOK.pgJoins || 0));
+  let degs = 0;
+  b = b.replace(/[\s\u00a0]*degs\.(?=([\s\u00a0]*)([\s\S]?)([\s\S]?))/g, (w, sp, c1, c2) => {
+    degs++;
+    if (/[,;:)]/.test(c1) && !sp) return "\u00b0";
+    if (sp && /[a-z0-9]/.test(c1)) return "\u00b0";
+    if (sp && /[NSEW]/.test(c1) && c2 === ".") return "\u00b0";
+    if (sp && c1 === "&") return "\u00b0";
+    return "\u00b0.";
+  });
+  if (/\bdegs\b/.test(b)) warn("a \"degs\" the degree pass did not read");
+  b = b.replace(/<a id="(linknote-\d+)">/g, '<a name="$1">');
+  b = b.replace(/(<a\s+href="#linknote-\d+"[^>]*>)\s*<small>(\d+)<\/small>\s*<\/a>/g, "$1[$2]</a>");
+  const ids = BOOK.pgAnchors.concat(BOOK.pgSkip || [], [BOOK.pgNotes]);
+  const rx = /<p>\s*<a id="(link2H[^"]+)">\s*<\/a>\s*<\/p>/g;
+  const cuts = [...b.matchAll(rx)];
+  let out = b.slice(0, cuts.length ? cuts[0].index : b.length);
+  cuts.forEach((m, i) => {
+    if (!ids.includes(m[1])) warn("an anchor the entry does not name (" + m[1] + ")");
+    let seg = b.slice(m.index + m[0].length, i + 1 < cuts.length ? cuts[i + 1].index : b.length);
+    seg = seg.replace(/^\s*<div style="height: 4em;">[\s\S]*?<\/div>/, "");
+    if (m[1] === BOOK.pgNotes) seg = seg.replace(/<div>\s*$/, "");
+    else if (!/^\s*<h2\b/.test(seg)) warn("the division " + m[1] + " does not open on its head");
+    seg = seg.replace(/<h2\b[^>]*>/, (w) => w + '<a name="' + m[1] + '"></a>');
+    out += '<div class="chapter">' + seg + "</div>\n";
+  });
+  console.log("  pgIdAnchors: " + cuts.length + " divisions, " + figs + " figure(s), " + ti + " table(s), " + joins +
+    " paragraph(s) joined, " + degs + " degree sign(s) restored");
+  return out;
+}
 function extractPgLinknote(h, BOOK, warn) {
   const c = { notes: 0, marks: 0, figures: 0, captions: 0, verse: 0, heads: 0, breaks: 0 };
   const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
   if (s0 < 0 || e0 < 0) throw new Error("the edition lacks Gutenberg's START and END lines");
   /* The typographic entities, written as the characters every other book carries (`&amp;` stays). */
   const ENT = { mdash: "\u2014", rsquo: "\u2019", lsquo: "\u2018", ldquo: "\u201c", rdquo: "\u201d" };
-  const body = h.slice(s0, e0).replace(/&(mdash|rsquo|lsquo|ldquo|rdquo);/g, (w, k) => ENT[k]);
+  let body = h.slice(s0, e0).replace(/&(mdash|rsquo|lsquo|ldquo|rdquo);/g, (w, k) => ENT[k]);
+  if (BOOK.pgIdAnchors) body = pgLinknoteFromIds(body, BOOK, warn);
   const segs = {};
   let notesSeg = null;
   for (const m of body.matchAll(/<div class="chapter"[^>]*>/g)) {
@@ -41012,7 +41195,7 @@ function extractPgLinknote(h, BOOK, warn) {
     /* the head: checked, then dropped — the tab names the chapter */
     const hd = /<h2\b[^>]*>([\s\S]*?)<\/h2>/.exec(s);
     const htext = pgFlat(hd[1].replace(/<\/?a\b[^>]*>/g, "")).replace(/<br>/g, " ");
-    if (n > 1 && !new RegExp("^CHAPTER " + toRoman(n - 1) + "\\.").test(htext))
+    if (n > 1 && !new RegExp("^CHAPTER " + toRoman(n - 1) + "(?:\\.|\\s\u2014)").test(htext))
       warn("section " + n + " is headed " + JSON.stringify(htext.slice(0, 40)));
     s = s.slice(hd.index + hd[0].length).replace(/<\/div>(?:<!--[^>]*-->)?\s*$/, "");
     /* the figures, their anchors and their captions */
@@ -41042,8 +41225,9 @@ function extractPgLinknote(h, BOOK, warn) {
     s = s.replace(/\s*(<\/?(?:p|blockquote)\b[^>]*>)\s*/g, "$1");
     s = s.replace(/(<\/p>|<\/blockquote>)(?=<)/g, "$1\n").replace(/(<blockquote>)(?=<p)/g, "$1\n").trim();
     s = s.replace(/<p>@@PGH\s*/g, '<p class="bk-head">');
+    s = s.replace(/<p>@@PGT(\d+)<\/p>\n?/g, (w, k) => '<div class="bk-table"><table>' + BOOK.pgTables[+k] + "</table></div>\n");
     if (/@@PG/.test(s)) warn("section " + n + ": a placeholder was left in the text");
-    const loose = s.replace(/<p\b[^>]*>[\s\S]*?<\/p>|<\/?blockquote>/g, "").trim();
+    const loose = s.replace(/<p\b[^>]*>[\s\S]*?<\/p>|<\/?blockquote>|<div class="bk-table">[\s\S]*?<\/div>/g, "").trim();
     if (loose) warn("section " + n + ": text outside every paragraph: " + loose.slice(0, 80));
 
     const seen = [], map = {};

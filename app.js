@@ -18498,6 +18498,46 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       glossOffIn: { Netherlands: [2, 14] },
     },
     {
+      id: "darwin-voyage-of-the-beagle",
+      title: "The Voyage of the Beagle",
+      author: "Charles Darwin",
+      written: "1839–1845",
+      year: 1839,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Science",
+      /* NO `translator`: written in English. */
+      edition: "Second edition, John Murray, London, 1845",
+      /* No limit to state: printed in 1839 and 1845, its author dead since 1882. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Charles Darwin published his Journal of Researches in London in 1839 and its " +
+        "revised second edition in 1845, and he died in 1882, so the book has never been in copyright anywhere " +
+        "since. The text is Project Gutenberg's transcription of the second edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/944",
+      /* NO `origLang`: the book is English. Twenty-two sections — Darwin's Preface and his twenty-one chapters —
+         so a tab's number runs one ahead of the chapter's, whose Roman numeral opens each title (the
+         Expression of the Emotions' arrangement). No `parts`: the book has none. */
+      chapterWord: "Section",
+      count: 22,
+      total: 22,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 22 sections
+         (every `.ttip`, 163 keys, Dec 2026). PLACES OF THE SAME NAME: Berkeley and Ponsonby Sounds, St. Paul's Rocks,
+         the village of Las Minas, the Uruguayan streams St. Lucia, San Jose and San Juan, Colonia in the Banda
+         Oriental, San Pedro in Chiloe, Mount Wellington in Van Diemen's Land, the East and West Furies off Tierra del
+         Fuego and Whitsunday Island in the Pacific. NAMESAKES: his Rhea is the bird, not the goddess; his Pallas the
+         naturalist, not the freedman; York is York Minster, a Fuegian; Aquinas a fruit-tree's Indian name; Uji a word
+         for a boa; Testudo and Indica the tortoise's genus and old name; the Turkey a buzzard, the Tyrant a
+         flycatcher, the Sedge a warbler; Providence is God's, not the city. ORDINARY WORDS: water, a wolf-like fox, a
+         Cyclopean scene, an epithet, the Chinese character of some women's faces, and an American Indian, who is any native
+         of the Americas, not of the United States. */
+      glossOff: ["Sound", "St._Paul", "Mina_(unit)", "Saint_Lucia", "San_José", "San_Juan", "Colonia_(Roman)",
+        "San_Pedro,_Los_Angeles", "Wellington", "Erinyes", "Pentecost", "Rhea_(mythology)", "Marcus_Antonius_Pallas",
+        "York", "Thomas_Aquinas", "Uji_(clan)", "Testudo_formation", "Indica_(Megasthenes)", "Turkey", "Tyranny",
+        "Cyperaceae", "Providence", "Water", "Wolf", "Cyclopean_masonry", "Epithet", "Chinese_characters",
+        "Native_Americans_in_the_United_States"],
+    },
+    {
       id: "freud-interpretation-of-dreams",
       title: "The Interpretation of Dreams",
       subtitle: "Die Traumdeutung",
