@@ -13516,6 +13516,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 99 inks above (the brown
      first taken here was War and Peace's, placed the same day): 13.1 from its nearest, 5.09:1 on the tightest light paper. */
   "Ibn Battuta": "#514E30",
+  /* Dec 2026, adding Hind Swaraj: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 101 inks above (the khaki
+     first taken here was Ibn Battuta's, placed the same day): this deep teal stands 13.0 from its nearest, Ptahhotep,
+     and reads 8.07:1 on the tightest light paper. */
+  "Mohandas K. Gandhi": "#003348",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -19300,6 +19305,32 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 6, label: "Volume VI", note: "1862–1863" },
         { n: 7, label: "Volume VII", note: "1863–1865" },
       ],
+    },
+    {
+      id: "gandhi-hind-swaraj",
+      title: "Hind Swaraj",
+      subtitle: "Indian Home Rule",
+      author: "Mohandas K. Gandhi",
+      written: "1909",
+      year: 1909,
+      tradition: "India",
+      form: "Law and politics",
+      // his own English: the Gujarati of 1909, translated by Gandhi and published in 1910
+      translator: "Mohandas K. Gandhi",
+      edition: "Hind Swaraj or Indian Home Rule, Ganesh & Co., Madras, 1919 (the 1910 translation reprinted)",
+      /* Wikisource has no 1910 printing; the 1919 Madras reprint is scan-backed and validated, and Gandhi's
+         foreword to it says it reprints the book "as it is". See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Mohandas K. Gandhi wrote Hind Swaraj in Gujarati in 1909, published his own English " +
+        "translation in 1910 and died in 1948. The text is the validated Wikisource transcription of the " +
+        "Madras reprint of 1919, which gives the 1910 translation unrevised. That printing's prefatory note by " +
+        "C. Rajagopalachari is not reproduced.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Indian_Home_Rule_(1919_edition)",
+      /* NO `origLang`: no Gujarati text is shipped. Twenty chapters and the Appendices. */
+      chapterWord: "Chapter",
+      count: 21,
+      total: 21,
     },
   ];
   const BOOK_BY_ID = {};
