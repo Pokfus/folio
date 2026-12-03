@@ -13435,12 +13435,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   "Harriet Jacobs": "#810069",
   /* Dec 2026, adding Up from Slavery, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three distinct light papers, cards and second papers, 22 or more from the fifteen light inks; a sweep of the
-     cube at a step of 3, which now tops out at 11.8). THE EURIPIDES TEST: held 25 or more from Douglass, Jacobs,
-     Franklin, Lincoln and Jefferson, the sweep's best are indigos, the generic `--tile` fallback, so not those: this dark
-     rust at 11.6, from Livy 11.6, the Poetic Edda 11.8 and the Russian Primary Chronicle 11.8, none read beside
-     Washington; Douglass stands 57.4 off, Jacobs 66.1, Jefferson 71.2, Lincoln 75.5, Franklin 76.8. It reads 6.17:1 on
-     the tightest light paper. */
-  "Booker T. Washington": "#782400",
+     cube at a step of 3). THE EURIPIDES TEST: held 25 or more from Douglass, Jacobs, Du Bois, Turner, Franklin, Lincoln
+     and Jefferson, the sweep's best are indigos, the generic `--tile` fallback, so the blue-violets were left out: this
+     dark wine at 10.1, from Strabo, the Treaty of Versailles and Virgil, none read beside Washington; Du Bois, his
+     answer, stands 25.9 off, Turner 29.2, Jacobs 39.5, Douglass 64.2. It reads 8.01:1 on the tightest light paper. */
+  "Booker T. Washington": "#630621",
+  /* Dec 2026, adding Turner's frontier essay, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85,
+     4.5:1 on all forty-three distinct light papers, cards and second papers; a sweep of the cube at a step of 3, which
+     now tops out at 11.6). THE EURIPIDES TEST: held 25 or more from Tocqueville, Lincoln, Bradford, Franklin, Douglass,
+     Jefferson, Washington, Roosevelt, Lewis and Clark, Paine and Jacobs, the sweep's best still stands: this deep rust,
+     11.6 from Livy and 11.8 from the Poetic Edda and the Russian Primary Chronicle, none read beside Turner; Bradford
+     stands 36.5 off, Paine 37.8, Tocqueville 46.9. It reads 6.17:1 on the tightest light paper. */
+  "Frederick Jackson Turner": "#782400",
   /* Nov 2026, adding Common Sense, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three distinct light papers, cards and second papers, 22 or more from the fifteen light inks; a sweep of
      the cube at a step of 3, which tops out at 14.0). THE EURIPIDES TEST: the sweep's best sit 13.7–14.0 from
@@ -13590,6 +13596,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      TEST: held 19 or more from Douglass, Lincoln, Jefferson, Tolstoy and Voltaire, read beside it, this dark slate stands
      12.3 from its nearest and 23.7 from the nearest of those, and reads 6.95:1 on the tightest light paper. */
   "Harriet Beecher Stowe": "#393651",
+  /* Dec 2026, adding The Souls of Black Folk: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, at least 4.5:1 on
+     the tightest light paper, #DAD8CF), maximising the CIE76 distance from the 123 inks here. THE EURIPIDES TEST: held
+     19 or more from Douglass, Jacobs, Stowe, Lincoln and Roosevelt, read beside it, this dusky plum stands 12.5 from
+     its nearest, Plato, 30.0 from the nearest of those, and reads 4.55:1. */
+  "W. E. B. Du Bois": "#904566",
   /* Dec 2026, adding Einhard's Life of Charlemagne: the same sweep (L 12.3–47.8, chroma 18–85, at least 4.5:1 on the
      tightest light paper, #DAD8CF), maximising the CIE76 distance from the 110 inks above: this raspberry stands 13.3
      from its nearest and reads 4.65:1. */
@@ -13641,6 +13652,35 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (Smith, Malthus, Locke): this dark olive stands 12.9 from its nearest, the Epic of Gilgamesh, 73.8 from Smith,
      107.3 from Malthus, 66.8 from Locke, and reads 4.54:1. */
   "David Ricardo": "#666000",
+  /* Dec 2026, adding Riis's How the Other Half Lives: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on
+     the tightest light paper, #DAD8CF), maximising the CIE76 distance from the 123 inks above. THE EURIPIDES TEST: held
+     19 or more from the books read beside it (Douglass, Jacobs, Stowe, Lincoln, Roosevelt, Franklin, Tocqueville): this
+     sepia brown stands 12.0 from its nearest, Sigmund Freud, 36.5 from the nearest companion, and reads 4.64:1. */
+  "Jacob A. Riis": "#815226",
+  /* Dec 2026, adding The Jungle: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest light
+     paper, #DAD8CF), maximising the CIE76 distance from the 123 inks above. THE EURIPIDES TEST: held 19 or more from
+     Stowe, Lincoln, Roosevelt, Marx and Douglass, read beside it, this dusky plum stands 12.2 from its nearest, Ashoka,
+     33.1 from the nearest of those, and reads 4.65:1. */
+  "Upton Sinclair": "#8E4464",
+  /* Dec 2026, adding the Declaration of Sentiments: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on
+     the tightest light paper, #DAD8CF), maximising the CIE76 distance from the 126 inks here (the dusky rose first taken
+     was Sinclair's, placed the same day). THE EURIPIDES TEST: held 19 or more from Douglass, Stowe, Lincoln, Jefferson,
+     Sinclair and Riis, read beside it, this muted violet stands 12.3 from its nearest, Jerome (not read beside Stanton),
+     19.4 from Sinclair, and reads 4.55:1. */
+  "Elizabeth Cady Stanton": "#75517E",
+  /* Dec 2026, adding Grant's Personal Memoirs: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css, the tightest #CBC9BF), maximising the CIE76 distance
+     from the 123 inks above. THE EURIPIDES TEST: held 19 or more from the American books read beside it (Lincoln,
+     Franklin, Douglass, Jefferson, Jacobs, Tocqueville): this slate violet stands 11.8 from its nearest, Luo Guanzhong,
+     35.7 from the nearest companion, Jacobs, 59.5 from Lincoln, and reads 4.60:1; the three inks placed the same day
+     above it stand off (Stanton 34.9, Sinclair 48.2, Riis 87.7). */
+  "Ulysses S. Grant": "#5742A8",
+  /* Dec 2026, adding Civil Disobedience: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the
+     tightest light paper, #DAD8CF), maximising the CIE76 distance from the 128 inks here (the mauve first taken was
+     4 from Sinclair's, placed the same day). THE EURIPIDES TEST: held 19 or more from the books read beside it
+     (Gandhi, Douglass, Lincoln, Paine, Tocqueville, Locke, Stowe, Jacobs, Sinclair, Riis, Stanton, Grant): this
+     brick brown stands 12.2 from its nearest, Rousseau, 19.1 from Riis, 23.1 from Sinclair, and reads 4.52:1. */
+  "Henry David Thoreau": "#8A4E45",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19161,6 +19201,29 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 44,
     },
     {
+      id: "thoreau-walden",
+      title: "Walden",
+      subtitle: "Or, Life in the Woods",
+      author: "Henry David Thoreau",
+      written: "1846–1854",
+      year: 1846,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: written in English. */
+      edition: "The first edition, Ticknor and Fields, Boston, 1854",
+      /* No limit to state: printed in 1854, its author dead since 1862. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Henry David Thoreau published Walden in Boston in 1854 and died in 1862. The text " +
+        "is the validated Wikisource transcription of the first edition, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Walden_(1854)_Thoreau",
+      /* NO `origLang`: the book is English. Eighteen chapters, no parts. */
+      chapterWord: "Chapter",
+      count: 18,
+      total: 18,
+    },
+    {
       id: "stowe-uncle-toms-cabin",
       title: "Uncle Tom's Cabin",
       subtitle: "Or, Life Among the Lowly",
@@ -19211,6 +19274,56 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Section",
       count: 18,
       total: 18,
+    },
+    {
+      id: "sinclair-jungle",
+      title: "The Jungle",
+      author: "Upton Sinclair",
+      written: "1905–1906",
+      year: 1905,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Tales and fiction",
+      /* NO `translator`: written in English. */
+      edition: "The first edition, Doubleday, Page & Company, New York, 1906",
+      /* ONE LIMIT, stated: published in 1906, but Sinclair died in 1968. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States: Upton Sinclair published The Jungle in 1906 — before 1929 — so its " +
+        "copyright has expired there. Sinclair died in 1968, so where the term is the author's life plus seventy " +
+        "years, including the United Kingdom and the European Union, the novel remains in copyright until the end " +
+        "of 2038. The text is the proofread Wikisource transcription of the first edition, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Jungle_(Sinclair,_1906)",
+      /* NO `origLang`: the book is English. Thirty-one untitled chapters in one volume, so no `parts`. */
+      chapterWord: "Chapter",
+      count: 31,
+      total: 31,
+    },
+    {
+      id: "dubois-souls-of-black-folk",
+      title: "The Souls of Black Folk",
+      subtitle: "Essays and Sketches",
+      author: "W. E. B. Du Bois",
+      written: "1897–1903",
+      year: 1897,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "The second edition, A. C. McClurg & Co., Chicago, 1903",
+      /* A LIMIT TO STATE: published in 1903, so public domain in the United States; Du Bois died in 1963, so under
+         life plus seventy it stays in copyright until 2034. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States: W. E. B. Du Bois published The Souls of Black Folk in Chicago in 1903. " +
+        "He died in 1963, so where the term is the author's life plus seventy years the book remains in copyright " +
+        "until 2034. The text is the validated Wikisource transcription of the second edition (June 1903), from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Souls_of_Black_Folk_(2nd_ed)",
+      /* NO `origLang`: the book is English. Sixteen sections — the Forethought, the fourteen chapters and the
+         After-thought — so a tab's number runs one ahead of the chapter's (the front matter says so). No `parts`. */
+      chapterWord: "Section",
+      count: 16,
+      total: 16,
     },
     {
       id: "paine-common-sense",
@@ -19338,6 +19451,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          where he means divine Providence; MADISON the city in Wisconsin, on "Madison's draft"; and
          JOHANNES_GUTENBERG the printer, on "Project Gutenberg". */
       glossOff: ["General_Government", "Providence", "Madison", "Johannes_Gutenberg"],
+    },
+    {
+      id: "seneca-falls-declaration",
+      title: "The Declaration of Sentiments",
+      subtitle: "Woman's Rights Convention, Seneca Falls, July 19–20, 1848",
+      /* Stanton drafted it with four others and the convention amended it; the front matter says so. */
+      author: "Elizabeth Cady Stanton",
+      written: "1848",
+      year: 1848,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator` — written in English, so the rights box names the printing instead. */
+      edition:
+        "History of Woman Suffrage, ed. Elizabeth Cady Stanton, Susan B. Anthony and Matilda Joslyn Gage, vol. I, " +
+        "Charles Mann, Rochester, 1887",
+      /* A LIMIT ON NOTHING: a text of 1848 in a printing of 1887, validated on Wikisource and read against the
+         scan; see .claude/fetch-book.js. */
+      rights:
+        "Public domain. The Declaration of Sentiments was adopted at Seneca Falls in 1848, and this printing of " +
+        "it, in the first volume of the History of Woman Suffrage, was made in Rochester in 1887, so neither has " +
+        "been in copyright for a century. The text is the validated Wikisource transcription of that printing, " +
+        "corrected against a scan of the printed page wherever the two differ.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/History_of_Woman_Suffrage/Volume_1/Chapter_4",
+      /* NO `origLang`. The Declaration and its twelve resolutions are one part. */
+      chapterWord: "Part",
+      count: 1,
+      total: 1,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page (every `.ttip`, Dec 2026): LUCRETIA the Roman
+         woman of 509 BCE, on "Lucretia Mott"; NEW_YORK_CITY on "western New York", the state; BATTLE_OF_WATERLOO on
+         Waterloo, the town in Seneca County where the convention was planned. */
+      glossOff: ["Lucretia", "New_York_City", "Battle_of_Waterloo"],
     },
     {
       id: "federalist-papers",
@@ -19804,6 +19950,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ],
     },
     {
+      id: "turner-frontier",
+      title: "The Significance of the Frontier in American History",
+      author: "Frederick Jackson Turner",
+      // read to the American Historical Association in Chicago on 12 July 1893
+      written: "1893",
+      year: 1893,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the paper of 1893
+      glossUntil: 1893,
+      /* NO `translator`: written in English. */
+      edition:
+        "The Frontier in American History, by Frederick Jackson Turner, chapter I, Henry Holt and Company, New York, " +
+        "1921 (copyright 1920)",
+      /* Published 1920 (the pre-1929 rule), Turner d. 1932; Gutenberg 22994's transcription, the 1893 text in
+         Turner's own reprint. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States: Turner read this paper in 1893, and the text here is his own reprint of " +
+        "it in The Frontier in American History, published in 1920, before 1929, so its copyright has expired. " +
+        "Turner died in 1932, so it is also public domain wherever the term is the author's life plus 90 years or " +
+        "less. The text is Project Gutenberg's transcription.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/22994",
+      /* NO `origLang`. Printed in one piece, with Turner's 54 notes, so one part. */
+      chapterWord: "Part",
+      count: 1,
+      total: 1,
+    },
+    {
       id: "lincoln-speeches-writings",
       title: "Speeches and Writings",
       subtitle: "With the Lincoln–Douglas Debates of 1858",
@@ -19835,6 +20011,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 5, label: "Volume V", note: "1858–1862" },
         { n: 6, label: "Volume VI", note: "1862–1863" },
         { n: 7, label: "Volume VII", note: "1863–1865" },
+      ],
+    },
+    {
+      id: "grant-personal-memoirs",
+      title: "Personal Memoirs of U. S. Grant",
+      author: "Ulysses S. Grant",
+      written: "1884–1885",
+      year: 1884,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the Preface is of 1 July 1885
+      glossUntil: 1885,
+      /* NO `translator`: written in English. */
+      edition: "Personal Memoirs of U. S. Grant, Charles L. Webster & Company, New York, 1885–1886, in two volumes",
+      /* Grant d. 1885, the volumes 1885–86 (New York); Gutenberg 4367's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Ulysses S. Grant died in 1885, and Charles L. Webster & Company published the Personal Memoirs " +
+        "in New York in 1885 and 1886, so the book is out of copyright everywhere. The text is Project Gutenberg's " +
+        "transcription of both volumes.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/4367",
+      /* NO `origLang`. The Preface, Grant's seventy chapters, the Conclusion and the Appendix, each chapter's title
+         opening with its numeral; the two volumes are the two parts. */
+      chapterWord: "Section",
+      count: 73,
+      total: 73,
+      parts: [
+        { n: 1, label: "Volume I", note: "The Preface and chapters I–XXXIX — boyhood, West Point, the Mexican War, Fort Donelson, Shiloh, Vicksburg" },
+        { n: 2, label: "Volume II", note: "Chapters XL–LXX, the Conclusion and the Appendix — Chattanooga, the Virginia campaign of 1864, Appomattox" },
       ],
     },
     {
@@ -20298,6 +20504,64 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Section",
       count: 32,
       total: 32,
+    },
+    {
+      id: "riis-other-half",
+      title: "How the Other Half Lives",
+      subtitle: "Studies Among the Tenements of New York",
+      author: "Jacob A. Riis",
+      written: "1890",
+      year: 1890,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: written in English. */
+      edition: "Charles Scribner's Sons, New York, 1890 (the first edition)",
+      /* No limit to state: published in 1890, its author dead since 1914. Gutenberg's ebook 45502, the first edition.
+         See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Jacob A. Riis published How the Other Half Lives in New York in 1890 and died in " +
+        "1914, so the book is out of copyright everywhere. The text is Project Gutenberg's transcription of Charles " +
+        "Scribner's Sons' first edition of 1890.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/45502",
+      /* NO `origLang`: the book is English. Twenty-eight sections — the Preface, the Introduction, the twenty-five
+         chapters and the Appendix — so a tab's number runs two ahead of the chapter's, whose numeral opens each title. */
+      chapterWord: "Section",
+      count: 28,
+      total: 28,
+    },
+    {
+      id: "thoreau-civil-disobedience",
+      title: "Civil Disobedience",
+      /* The title the essay was first printed under; "Civil Disobedience" is the reprint's of 1866. */
+      subtitle: "Resistance to Civil Government",
+      author: "Henry David Thoreau",
+      written: "1849",
+      year: 1849,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "Æsthetic Papers, ed. Elizabeth P. Peabody, Boston and New York, 1849",
+      /* No limit to state: printed in 1849, its author dead since 1862. The validated Wikisource transcription of
+         the first printing. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Henry David Thoreau published this essay in 1849 and died in 1862, so it has never been " +
+        "in copyright anywhere. The text is the validated Wikisource transcription of its first printing, in " +
+        "Æsthetic Papers, edited by Elizabeth P. Peabody, 1849.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Aesthetic_Papers/Resistance_to_Civil_Government",
+      /* NO `origLang`: the English is the original. Printed in one piece, so one part. */
+      chapterWord: "Part",
+      count: 1,
+      total: 1,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered front matter and part (book-gloss-sweep.js,
+         Dec 2026). CONCORD is Thoreau's Massachusetts town, not New Hampshire's capital; the LYCEUM is Concord's
+         lecture society, not Aristotle's school; COUNCIL is South Carolina's "Council Chamber"; INDIA is India
+         rubber; TURKEY is 1849's, the Ottoman Empire; and the CÆSAR of "Render therefore to Cæsar" is the
+         Gospel's, not Julius. */
+      glossOff: ["Concord", "Lyceum", "Council", "India", "Turkey", "Julius_Caesar"],
     },
   ];
   const BOOK_BY_ID = {};
@@ -30062,6 +30326,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       text: "Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances." },
     { book: "washington-farewell-address", n: 1, t: "Farewell Address", p: 38,
       text: "It is our true policy to steer clear of permanent alliances with any portion of the foreign world, so far, I mean, as we are now at liberty to do it; for let me not be understood as capable of patronizing infidelity to existing engagements." },
+    { book: "thoreau-civil-disobedience", n: 1, t: "Resistance to Civil Government", p: 25,
+      text: "Under a government which imprisons any unjustly, the true place for a just man is also a prison. The proper place to-day, the only place which Massachusetts has provided for her freer and less desponding spirits, is in her prisons, to be put out and locked out of the State by her own act, as they have already put themselves out by their principles." },
     { book: "euclid-elements", n: 1, t: "Book I", p: 1,
       text: "1. A point is that which has no parts, or which has no magnitude. 2. A line is length without breadth. 3. The extremities of a line are points. 4. A straight line is that which lies evenly between its extreme points. 5. A superficies is that which has only length and breadth. 6. The extremities of a superficies are lines. 7. A plane superficies is that in which any two points being taken, the straight line between them lies wholly in that superficies." },
     { book: "luther-ninety-five-theses", n: 2, t: "Disputation on the Power and Efficacy of Indulgences", p: 87,

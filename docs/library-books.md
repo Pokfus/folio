@@ -428,8 +428,8 @@ book added later will meet the same traps.
   of the transcription, Gutenberg 2376 (a LATER printing, so never decisive alone) and the scan's own OCR found 231
   keying slips — dropped words, wrong words, a passage typed twice — now `fixes` rows, each read off the OCR of this
   scan; the transcription's ~230 agreements with the OCR against Gutenberg are this printing's words and stay. Chapter
-  titles are the contents page's (`WASHINGTON_TITLES`; XIII's printed head reads "Five-Minute"). Colour `#782400` (11.6:
-  Livy, the Poetic Edda, the Russian Primary Chronicle nearest; Douglass 57.4). Excerpt: the swept room, chapter III.
+  titles are the contents page's (`WASHINGTON_TITLES`; XIII's printed head reads "Five-Minute"). Colour `#630621` (10.1:
+  Strabo, Versailles, Virgil nearest; Du Bois 25.9, Turner 29.2). Excerpt: the swept room, chapter III.
   Not included: the frontispiece, title page, dedication, contents and index.
   `paine-common-sense` (~127 KB, **6 parts** — the Introduction, Sections I–IV and the Appendix, `chapterWord: "Part"`
   — **3 notes**, the edition's; **no original**). John Carter's Providence reprint of 1776 ("The Sixth EDITION"), the

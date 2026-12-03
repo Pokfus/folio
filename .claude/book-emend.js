@@ -76,8 +76,8 @@ function houseTitle(t) {
   const letters = s.replace(/[^A-Za-z]/g, "");
   // set in capitals: at least four letters and none of them small (a prefix such as "I.1" has none)
   if (letters.length >= 4 && letters === letters.toUpperCase()) s = titleCase(s);
-  // a heading's closing stop — but not an abbreviation's ("&c.", "etc.") and not an ellipsis
-  if (/[^.]\.$/.test(s) && !/(?:&c|etc|[A-Z])\.$/.test(s)) s = s.slice(0, -1);
+  // a heading's closing stop — but not an abbreviation's ("&c.", "etc.", Grant's "Mexico, Mo.") and not an ellipsis
+  if (/[^.]\.$/.test(s) && !/(?:&c|etc|\bMo|[A-Z])\.$/.test(s)) s = s.slice(0, -1);
   return s;
 }
 /* `--` between words is a dash typed on a machine with none. Only in text, never inside a tag. */
