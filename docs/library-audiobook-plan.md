@@ -259,7 +259,7 @@ Each phase that reaches readers gets its changelog line and version bump (CLAUDE
    recommendation is sentence timings in the repo and word timings beside the audio.
 2. **Narrator voices** for the Studio tier: chosen after the blind test, ideally one male and one female voice.
 3. **Codec**, after the iOS test.
-4. **Listening moves the reading place** (recommended: one place, not two).
+4. **Listening moves the reading place** — **DECIDED (2026-12-03, the owner): yes**, one place, not two.
 5. **Phase 1 scope**: the stage (design 3) in phase 1 or later. The recommendation is phase 1, since the phone is
    where people listen.
 6. **The narration budget**: whole shelf, or the top N books by openings.
