@@ -470,6 +470,15 @@
    "offIn": [
    ]
   },
+  "columbus-journal": {
+   "off": [
+    ["Mina_(unit)", "'La Mina', the Portuguese fort of São Jorge da Mina on the coast of Guinea — not the ancient unit of weight"],
+    ["Emperor_Taizu_of_Jin", "'Punta Aguda', a headland of Española — not Aguda, the Jurchen founder of the Jin dynasty"],
+    ["San_Antonio", "'a monastery of San Antonio, near a place called Villafranca' in Portugal — not the city in Texas"]
+   ],
+   "offIn": [
+   ]
+  },
   "confessions": {
    "off": [
     ["Mark_Antony", "Antony the Egyptian monk, 'the founder of monachism' (St Antony, d. 356 CE) — not the triumvir"],
@@ -775,6 +784,29 @@
    "offIn": [
    ]
   },
+  "gibbon-decline-and-fall": {
+   "off": [
+    ["Great_Britain", "Gibbon's Britain is the Roman province and the island of the Britons and Saxons — not the kingdom of 1707–1800"],
+    ["Julius_Caesar", "'Caesar' and 'the Caesars' are mostly the title of the emperors and their heirs ('the rank of Cæsar', 'belong to Caesar') — not the dictator"],
+    ["Latins", "Gibbon's Latins are mostly the Western Christians of the Crusades and the Latin Empire — not the people of ancient Latium"],
+    ["Providence", "divine providence ('all-ruling Providence') — not the city in Rhode Island"],
+    ["St._Paul", "'St. Peter, St. Paul, and St. John Lateran' — the basilica and the apostle, not the city in Minnesota"],
+    ["Battle_of_Heraclea", "the city of Heraclea (in Thrace, and others of the name) — not the battle of 280 BCE"],
+    ["Vienna", "'Autun, Vienna, Lyons' — Vienne in Gaul (Vienna Allobrogum), not the Austrian capital"],
+    ["Augusta", "'the title of Augusta' — the title of an empress, not the American city"],
+    ["Earth", "'adoring Earth, Water, Fire, the Winds' — the element and goddess, not the planet's entry"],
+    ["Iberia", "Gibbon's Iberia is mostly the kingdom of the Caucasus ('the kings of Bosphorus, Colchos, Iberia, Albania') — not the Spanish peninsula"],
+    ["Ionians", "'the Ionian Sea' — the sea, not the people"],
+    ["Mount_Olympus", "'the springs of Mount Olympus' above the lake of Apollonia — the Bithynian Olympus, not the Thessalian mountain"],
+    ["Israel", "'the national God of Israel' — the biblical people, not the modern state (off in five other books)"],
+    ["Concord", "the virtue and its temple — not the town in Massachusetts"],
+    ["Hippopotamus", "'Hippo' is Augustine's city, Hippo Regius — not the animal"],
+    ["Starets", "'Justin The Elder' and the like — the epithet, not the Russian monastic elder"],
+    ["Dover", "'stopped at Dover' — the English port, not the capital of Delaware (off in four books)"]
+   ],
+   "offIn": [
+   ]
+  },
   "hamlet": {
    "off": [
     ["Laertes", "Laertes, son of Polonius — not the father of Odysseus"],
@@ -964,6 +996,104 @@
     ["Kingdom_of_Judah", [123], "\"Judah went in to Tamar thinking her to be a harlot\" — the patriarch, son of Jacob; elsewhere the land, tribe or kingdom"]
    ]
   },
+  "josephus-antiquities": {
+   "off": [
+    ["Ammonoidea", "the Ammonites, Lot's descendants — not the fossil molluscs"],
+    ["Archelaus_(general)", "Archelaus king of Cappadocia and Archelaus son of Herod — not Mithridates' general"],
+    ["Red_Sea", "Josephus's Red Sea is the whole Erythraean Sea, into which 'Euphrates also, as well as Tigris' flows — not the modern Red Sea"],
+    ["Antipater", "Antipater the Idumaean, and Antipater son of Jason the envoy — not Alexander's regent of Macedonia"],
+    ["Florus", "Gessius Florus, the procurator — not the historian of the 2nd century"],
+    ["Lucius_Appuleius_Saturninus", "Sentius Saturninus, governor of Syria under Herod — not the tribune of 100 BCE"],
+    ["Lysias", "Lysias, the Seleucid regent who fought Judas Maccabeus — not the Athenian orator"],
+    ["Tripoli", "Tripolis, a city of Syria (Phoenicia) — not the capital of Libya"],
+    ["Hippopotamus", "Hippos, a city of the Decapolis — not the animal"],
+    ["Set_(deity)", "Seth, the son of Adam — not the Egyptian god"],
+    ["Diodorus_Siculus", "Diodorus son of Hercules in Malchus's genealogy, and Diodorus son of Jason the envoy — not the historian"],
+    ["Ionians", "'beyond the Ionian Sea' — the sea, not the people"],
+    ["Persian_Gulf", "Josephus's Arabian Gulf, where the quails came, is the Red Sea — not the Persian Gulf"],
+    ["Nu_(mythology)", "Joshua, the son of Nun — not the Egyptian god"],
+    ["Dominion", "'retained the dominion eighty years' — rule, not a self-governing dominion"],
+    ["Berenice_Troglodytica", "Ezion-geber 'now called Berenice', near Eloth on the Gulf of Aqaba — not the port on Egypt's coast"],
+    ["Concord", "the temple of Concord at Rome — not the town"],
+    ["Servius_Tullius", "Servius Papinius Potitus, a witness to a decree — not the king of Rome"],
+    ["Hermes", "'Prytanes, the son of Hermes', a Milesian — not the god"],
+    ["Antigone", "Sosius 'called him Antigone', mocking Antigonus as a woman — not Sophocles's heroine"],
+    ["Marcus_Terentius_Varro", "Varro, governor of Syria under Herod — not the scholar"],
+    ["Bosporus", "Agrippa's campaign 'at the Bosphorus' — the Cimmerian kingdom, not the strait at Byzantium"],
+    ["Mount_Olympus", "Olympus, Herod's envoy — not the mountain"],
+    ["Vienna", "Vienne in Gaul, Archelaus's place of exile — not the Austrian capital"],
+    ["Juba", "Juba, king of Libya (Mauretania), Glaphyra's husband — not the capital of South Sudan"],
+    ["Marcus_Atilius_Regulus", "Memmius Regulus, governor under Caius — not the consul of the First Punic War"],
+    ["Oracle_of_Ammon", "Ammon, Lot's son, father of the Ammonites — not the oracle in the Libyan desert"],
+    ["Pausanias", "Pausanias who killed Philip of Macedon, and later namesakes — not the travel writer of the 2nd century CE"],
+    ["Salem", "Melchisedec's city Salem — Jerusalem, not the capital of Oregon"],
+    ["Four_Hundred", "'during four hundred years' — a number, not the Athenian oligarchy"],
+    ["The_Valley,_Anguilla", "'the Valley of the Giants' near Jerusalem — not the town on Anguilla"],
+    ["Battle_of_Gaugamela", "Arbela, a village of Galilee — not the battlefield of 331 BCE"],
+    ["Battle_of_Raphia", "Raphia, a town on the coast — not the battle of 217 BCE"],
+    ["Olympias", "Olympias, Herod's daughter — not Alexander's mother"],
+    ["Roxana", "Roxana, Herod's daughter — not Alexander's wife"],
+    ["Silla", "Silla (Zillah), Lamech's wife — not the Korean kingdom"],
+    ["Sineus_and_Truvor", "Sineus, a son of Canaan — not the Varangian brothers"],
+    ["Tunis", "'Tanis of Egypt', older than Hebron — not the capital of Tunisia"],
+    ["Abar_(queen)", "Abar, a son of Keturah's line — not the Nubian queen"],
+    ["Aroura", "a place called Aroura, by Saul's palace — not the Egyptian land measure"],
+    ["Hippodrome_of_Constantinople", "the hippodrome at Damascus — not Constantinople's"],
+    ["Onion", "the country called Onion in Egypt, after Onias's temple — not the vegetable"],
+    ["Patroclus", "Patroclus son of Chereas, an envoy — not Achilles's friend"],
+    ["Pappus_of_Alexandria", "Pappus, Antigonus's general — not the mathematician"],
+    ["Aesop", "Aesop, Mariamne's servant — not the fabulist"],
+    ["Aeneas", "Aeneas, 'whose name was afterward changed to Aretas' — not the Trojan"],
+    ["Hannibal", "Hannibal, a Jewish rebel slain by Fadus — not the Carthaginian"],
+    ["Fabi_(currency)", "'Ismael, who was the son of Fabi' — a man's name, not the coin"],
+    ["Egyptian_expedition", "Antiochus Grypus's or Cleopatra's son's Egyptian expedition — not Napoleon's"],
+    ["Dionysus", "Antiochus, 'who was called Dionysus' — a king's surname, not the god"],
+    ["Diadochi", "Nebuchadnezzar 'and his successors' — the Babylonian kings, not Alexander's"],
+    ["Trinity_(nuclear_test)", "'his unorthodox views on the Trinity' in the front matter — the doctrine, not the test of 1945"]
+   ],
+   "offIn": [
+    ["Cleopatra_VII", [12,13], "the Cleopatras of Books XII and XIII are Antiochus III's daughter and the later Ptolemaic queens; from Book XIV she is Antony's queen and right"],
+    ["Marcus_Antonius_Pallas", [17], "Book XVII's Pallas is Herod's wife; in Books XVIII and XX he is the freedman and right"],
+    ["Kingdom_of_Judah", [1,2,3,4,5,6,7], "before Book VIII Judah is the patriarch or his tribe, not the kingdom"],
+    ["Lysimachus", [13,14,15,16,17,18,19,20], "Book XII's Lysimachus is Alexander's successor and right; later ones are envoys and namesakes"]
+   ]
+  },
+  "josephus-jewish-war": {
+   "off": [
+    ["Julius_Caesar", "'Caesar' is the reigning emperor or the house — 'Titus Caesar', 'Caesar's letters' — far oftener than Julius"],
+    ["Antipater", "Antipater the Idumaean, Herod's father — not Alexander's regent of Macedonia"],
+    ["Hippopotamus", "Hippos, a city of the Decapolis — not the animal"],
+    ["Archelaus_(general)", "Archelaus king of Cappadocia and Archelaus son of Herod — not Mithridates' general"],
+    ["Lucius_Appuleius_Saturninus", "Sentius Saturninus, governor of Syria under Herod — not the tribune of 100 BCE"],
+    ["Priscus", "Tyrannius Priscus, commander of the sixth legion — not the historian"],
+    ["Ionians", "'beyond the Ionian Sea' — the sea, not the people"],
+    ["Marcus_Terentius_Varro", "Varro, governor of Syria under Herod — not the scholar"],
+    ["Tripoli", "Tripolis in Phoenicia, where Herod built — not the capital of Libya"],
+    ["Mount_Olympus", "Olympus, Herod's friend and envoy — not the mountain"],
+    ["Vienna", "Vienne in Gaul, Archelaus's place of exile — not the Austrian capital"],
+    ["Juba", "Juba, king of Libya (Mauretania), Glaphyra's husband — not the capital of South Sudan"],
+    ["Bosporus", "the nations 'that inhabit the Bosphorus' — the Cimmerian kingdom on the Black Sea's north, not the strait at Byzantium"],
+    ["Montu", "'the interval of about one month' — the word month, not the Egyptian god"],
+    ["Battle_of_Raphia", "Raphia, a town on the coast taken by Alexander Jannaeus — not the battle of 217 BCE"],
+    ["Battle_of_Panium", "Panium, the grotto at the springs of the Jordan — not the battle of 200 BCE"],
+    ["Hippodrome_of_Constantinople", "the hippodromes of Jerusalem and Jericho — not Constantinople's"],
+    ["Pappus_of_Alexandria", "Pappus, Antigonus's general — not the mathematician"],
+    ["Colossus_of_Rhodes", "'a Colossus of Caesar' at Caesarea — not the statue at Rhodes"],
+    ["Olympias", "Olympias, Herod's daughter — not Alexander's mother"],
+    ["Roxana", "Roxana, Herod's daughter — not Alexander's wife"],
+    ["Salem", "'formerly called Salem' — the old name of Jerusalem, not the capital of Oregon"],
+    ["Onion", "the region called Onion in Egypt, after Onias's temple — not the vegetable"],
+    ["Catullus", "Catullus, governor of Libyan Pentapolis — not the poet"],
+    ["Great_Britain", "'British islands' in Agrippa's speech — Roman Britain, not the modern state"],
+    ["Janus", "'Bernie Janus' — the transcription's garbling of a son's name (Berenicianus), not the god"],
+    ["The_Crown", "'receded from his claim to the crown' — the kingship of Judaea, not the British monarchy"],
+    ["Trinity_(nuclear_test)", "'his unorthodox views on the Trinity' in the front matter — the doctrine, not the test of 1945"]
+   ],
+   "offIn": [
+    ["Cleopatra_VII", [1], "Book I's first Cleopatra is Cleopatra III, Alexander Jannaeus's ally; Book VII's is Antony's queen and right"],
+    ["Marcus_Antonius_Pallas", [1], "Book I's Pallas is Herod's wife; Book II's, Felix's brother, is right"]
+   ]
+  },
   "journey-to-the-west": {
    "off": [
     ["Hades", "the translator's word for the Chinese underworld of Yanluo and the Ten Judges ('The World of Hades', 'the judge in Hades') — the entry is the Greek god of the d"],
@@ -1053,6 +1183,38 @@
     ["Antioch", [1205, 1301], "Antioch of Pisidia: Acts 14 ('Jews from Antioch and Iconium', 'to Lystra, and to Iconium, and Antioch' — the chapter's last mention is the Syrian city) and 2 Ti"],
     ["Lydia", [1207], "Acts 16:14 'a certain woman named Lydia, a seller of purple' — a woman, not the kingdom (the 'Lydians'/'Lydia' of Jeremiah 46 and Ezekiel 30 are the translators"],
     ["Mount_Ararat", [796], "Jeremiah 51:27 'the kingdoms of Ararat, Minni, and Ashchenaz' is the kingdom of Urartu, not the volcano; Genesis 8 (the mountains of Ararat) can stand"]
+   ]
+  },
+  "kojiki": {
+   "off": [
+    ["Starets", "'Elder' inside a deity's English name (Pleasant-Reed-Shoot-Prince-Elder Deity) and 'elder brother' — not the Russian monastic elder"],
+    ["Earth", "'Heaven and Earth', 'the Earthly Deities' — the earth of Japanese cosmogony, not the planet"],
+    ["Hor-Aha", "'the Island of Aha', 'the Land of Aha' — the Japanese island and province (Awa), not the pharaoh"],
+    ["Water", "'the Deity of the Water-Gates' and other deity names — part of a name"],
+    ["Bird", "'the Deity Bird's-Rock-Camphor-tree-Boat', 'the Heavenly-Bird-Boat' — part of a deity's name"],
+    ["Augusta", "'Augusta Femina-Quæ-Invitat' — Chamberlain's Latin for 'Her Augustness', not a name"],
+    ["Augustus", "'Augustus Mas-Qui-Invitat' — Chamberlain's Latin for 'His Augustness', not the Roman emperor"],
+    ["Dominion", "'rule the Dominion of the Night' — a realm in the myth, not a self-governing dominion"],
+    ["Mina_(unit)", "'the Rulers of the Mina Tribe' — a Japanese kinship group, not the weight"],
+    ["Waka_(poetry)", "'Waka-yamato-ne-ko-hiko', 'waka-' in personal names — 'young', part of a name, not the verse form"],
+    ["Rice", "'Prince-Good-Boiled-Rice', 'Princess-of-Great-Food' and the like — part of a deity's name"],
+    ["Uji_(clan)", "'Uji-no-waki-iratsuko', 'King Uji' — a personal name (after the place Uji), not the clan system"],
+    ["Hera", "'Quamobrem Hera Yakami' — Latin hera, 'the lady', in Chamberlain's Latin passage, not the Greek goddess"],
+    ["Great_Palace_of_Constantinople", "'the Great Palace of Kiyomihara at Asuka' — the Japanese court, not Constantinople"],
+    ["Hades", "'the Land of Hades' — Chamberlain's word for Yomi, the Japanese land of the dead, not the Greek underworld or its god"],
+    ["Japanese_tea_ceremony", "'the Island of Sado' — the island, not the tea ceremony (sadō)"],
+    ["Azuki_bean", "'the Island of Adzuki' — Shōdoshima, an island, not the bean"],
+    ["Clay", "'the Deity Clay-Viscid-Prince' — part of a deity's name"],
+    ["Takashima,_Nagasaki_(Kitamatsuura)", "'the palace of Takashima in Kibi' — a place in Kibi, not the island off Nagasaki"],
+    ["Chita", "'the Grandees of Chita' — a Japanese kinship group, not the Siberian city"],
+    ["Kamakura", "'the Lords of Kamakura' — an ancient kinship group, centuries before the city of the shogunate"],
+    ["Toga", "'the moor of Toga' — a Japanese place, not the Roman garment"],
+    ["Falcon", "'the high-going Falcon-Lord' — the prince Hayabusa-wake's name, not the bird in general"],
+    ["Indo-Scythians", "'King Saka-nobori' — part of a Japanese name, not the Saka people"]
+   ],
+   "offIn": [
+    ["Ise_Grand_Shrine", [50, 54, 59, 63, 110, 161, 178], "'the sea of Ise', 'Funaki in Ise', 'the Ise Tribe' — the province or a kinship group; the shrine ('the temple of the Great Deity of Ise', ch 64, 70, 83, 174) keeps its link"],
+    ["Wani_(scholar)", [63, 67, 101, 105, 107, 121, 137, 160, 172], "'the Grandees of Wani', 'the Pool of Wani' — the Wani kinship group and places; the scholar Wani-kishi of ch 111 keeps his link"]
    ]
   },
   "lewis-clark-journals": {
@@ -2720,6 +2882,33 @@
   "voltaire-candide": {
    "off": [
     ["Guinea", "'when my mother sold me for ten pattacoons on the coast of Guinea' — the Guinea coast of the slave trade, the whole West African shore, not the modern Republic "]
+   ],
+   "offIn": [
+   ]
+  },
+  "diogenes-laertius-lives": {
+   "off": [
+    ["Archelaus_(general)", "Archelaus the physicist, Anaxagoras's pupil and Socrates's teacher (Life of his own, 2.16–17) — not Mithridates's general"],
+    ["Diodorus_Siculus", "Diodorus son of Xenophon, Diodorus Cronus the dialectician and other namesakes — not the historian of Sicily"],
+    ["Battle_of_Heraclea", "Heraclea the town (Anytus expelled from it, 2.43; Heraclides 'of Heraclea in Pontus') — not Pyrrhus's battle of 280 BCE"],
+    ["Hipparchus_(son_of_Peisistratus)", "the Platonic dialogue Hipparchus in the catalogue, and Hipparchus the Pythagorean — not the tyrant's son"],
+    ["Hippias_(tyrant)", "Hippias of Elis the sophist (and Plato's two dialogues named for him) — not the tyrant of Athens"],
+    ["Battle_of_the_Eurymedon", "Eurymedon of Myrrhinus, a neighbour named in Plato's will (3.41), and Eurymedon the hierophant who accused Aristotle — not the battle"],
+    ["Dog", "titles in the lists of works ('Of Odysseus, Penelope and the Dog') and the Cynics' nickname — not the glossary's animal entry"],
+    ["Paris", "Paris of Troy, who carried off the tripod with Helen (1.32) — not the capital of France"],
+    ["Shun", "the verb ('Shun ill-gotten gains') — not the Chinese sage-king"],
+    ["Pisa", "Pisa in Elis, beside Olympia, where Chilon died (1.72) — not the city on the Arno"],
+    ["Phrynichus_(tragic_poet)", "'Phrynichus', a dialogue of Simmias in the list of his works (2.124), and the comic poet — not the tragedian"],
+    ["Pythia", "Pythias, Aristotle's wife and his daughter, in his will (5.12–16) — not the priestess of Delphi"],
+    ["Wheel", "'Wheel-like, his pillars bore his soul on high' in the epigram on Solon (1.63) — an image, not the invention"],
+    ["Battle_of_Pharsalus", "Meno of Pharsalus, the mercenary general Xenophon quarrelled with (2.50) — not the battle of 48 BCE"],
+    ["Starets", "'The Elders', a doubtful dialogue of Aeschines (2.61) — not the Russian Orthodox spiritual elder"],
+    ["Concord", "'On Concord', a title in the lists of works — not the capital of New Hampshire"],
+    ["Berenice_Troglodytica", "Berenice, Ptolemy I's queen (5.78) — not the Red Sea port named after her"],
+    ["Ganymede_(moon)", "'Ganymedes', a dialogue title in a list of works (6.80) — not Jupiter's moon"],
+    ["Hippopotamus", "Hippo son of Cratistoteles, a president of the assembly in the decree for Zeno (7.10) — not the animal"],
+    ["Montu", "'sacred to the Month', the moon-god of the Pythagorean precept (8.34) — not the Egyptian war god"],
+    ["Titus_Annius_Milo", "Milo of Croton, in whose house Pythagoras sat (8.39) — not the Roman politician"]
    ],
    "offIn": [
    ]
