@@ -1944,6 +1944,15 @@
  "lewis-clark-journals": [
   {"ch":19,"in":"text","from":"W. Brattin,_J. Colter","to":"W. Brattin, J. Colter","kind":"typo","why":"an underscore keyed for the space after a comma, in a list of the party's names"}
  ],
+ "lincoln-speeches-writings": [
+  {"ch":45,"in":"text","from":"it is deeemd advisable","to":"it is deemed advisable","kind":"typo","why":"a letter doubled; non-word"},
+  {"ch":36,"in":"text","from":"apply it in all eases.","to":"apply it in all cases.","kind":"scan misreading","why":"c read as e; 'all cases' is the sense"},
+  {"ch":27,"in":"text","from":"As this is dearly and unquestionably","to":"As this is clearly and unquestionably","kind":"scan misreading","why":"cl read as d; 'clearly and unquestionably'"},
+  {"ch":40,"in":"text","from":"no one on hoard can wish","to":"no one on board can wish","kind":"scan misreading","why":"b read as h; 'In a storm at sea no one on board'"},
+  {"ch":44,"in":"text","from":"voting an estoppe against","to":"voting an estoppel against","kind":"typo","why":"a letter lost; non-word (the legal term estoppel)"},
+  {"ch":36,"in":"text","from":"the rights of the Sates.","to":"the rights of the States.","kind":"typo","why":"a letter lost; non-word"},
+  {"ch":43,"in":"text","from":"of the United Sates,","to":"of the United States,","kind":"typo","why":"a letter lost; non-word"}
+ ],
  "livy-history-of-rome": [
   {"ch":1,"in":"text","from":"name, being de scended, if","to":"name, being descended, if","kind":"split word","why":"a letter dropped out and left a gap; 'descended' is the only word that fits"},
   {"ch":1,"in":"text","from":"Why do you stuffer yourself","to":"Why do you suffer yourself","kind":"typo","why":"'stuffer' is no word here; 'suffer yourself to be looked up to'"},

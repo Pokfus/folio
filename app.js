@@ -13499,6 +13499,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Tacitus, Suetonius, Seneca, Virgil, Ovid, Strabo, Plutarch …); the best is this violet, 12.0 from Lu Yu and
      12.1 from Marco Polo, neither read beside Pliny; Seneca 25.4. It reads 4.51:1 on the tightest light paper. */
   "Pliny the Elder": "#841EB1",
+  /* Dec 2026, adding Lincoln's Speeches and Writings: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 98 inks above.
+     THE EURIPIDES TEST: held 19 or more from the American and political books read beside it (Jefferson, Douglass,
+     the Federalist, Tocqueville, the Constitution, the Bill of Rights, Washington, Paine, Franklin, Bradford, Lewis
+     and Clark, Marx and Engels), the best is this deep teal, 12.4 from Kalidasa, not read beside Lincoln; Jefferson,
+     the nearest of those, stands 24.5 off. It reads 5.12:1 on the tightest light paper. */
+  "Abraham Lincoln": "#005469",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -19070,6 +19077,40 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 1, label: "Book I", note: "Chapters 1–10" },
         { n: 2, label: "Book II", note: "The annals, 1620–1646" },
         { n: 3, label: "Appendix" },
+      ],
+    },
+    {
+      id: "lincoln-speeches-writings",
+      title: "Speeches and Writings",
+      subtitle: "With the Lincoln–Douglas Debates of 1858",
+      author: "Abraham Lincoln",
+      written: "1832–1865",
+      year: 1832,
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the last piece is of 14 April 1865
+      glossUntil: 1865,
+      /* NO `translator`: written in English. */
+      edition: "The Writings of Abraham Lincoln, edited by Arthur Brooks Lapsley, G. P. Putnam's Sons, New York and London, 1905–1906",
+      /* Lincoln d. 1865, the edition 1905 (New York); Gutenberg 3253's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Abraham Lincoln died in 1865, and this edition of his writings was published in New York in " +
+        "1905, so it is in the public domain in the United States. The text is Project Gutenberg's transcription.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/3253",
+      /* NO `origLang`. Lapsley's seven volumes as the transcription divides them; a section is a year, or in
+         Volumes III and IV a speech or debate of 1858. */
+      chapterWord: "Section",
+      count: 46,
+      total: 46,
+      parts: [
+        { n: 1, label: "Volume I", note: "1832–1843" },
+        { n: 2, label: "Volume II", note: "1843–1858" },
+        { n: 3, label: "Volume III", note: "The Lincoln–Douglas Debates I" },
+        { n: 4, label: "Volume IV", note: "The Lincoln–Douglas Debates II" },
+        { n: 5, label: "Volume V", note: "1858–1862" },
+        { n: 6, label: "Volume VI", note: "1862–1863" },
+        { n: 7, label: "Volume VII", note: "1863–1865" },
       ],
     },
   ];
