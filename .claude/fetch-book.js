@@ -1562,6 +1562,92 @@ function apoTei(xml, k, type) {
   return x.slice(0, body) + b;
 }
 
+/* PLINY'S NATURAL HISTORY — Perseus's Bostock and Riley file, put into the form teiBookChapters reads
+   (Dec 2026). The entry's comment says why each step is there; the counts are printed every run. */
+const PLINY_ENT = { aelig: "æ", AElig: "Æ", oelig: "œ", OElig: "Œ", mdash: "—", ndash: "–", eacute: "é",
+  egrave: "è", ecirc: "ê", euml: "ë", Euml: "Ë", emacr: "ē", aacute: "á", agrave: "à", acirc: "â", auml: "ä",
+  iacute: "í", icirc: "î", iuml: "ï", Iuml: "Ï", oacute: "ó", ograve: "ò", ocirc: "ô", ouml: "ö", Ouml: "Ö",
+  uacute: "ú", ugrave: "ù", ucirc: "û", uuml: "ü", Uuml: "Ü", yuml: "ÿ", ccedil: "ç", ntilde: "ñ",
+  deg: "°", prime: "′", sect: "§", pound: "£", cdot: "·" };
+function plinyTei(xml) {
+  const c = { greek: 0, greekLeft: [], joined: 0, kept: 0, headNotes: 0, tables: 0 };
+  let x = xml.replace(/&([A-Za-z]+);/g, (w, n) => {
+    if (n === "amp" || n === "lt" || n === "gt" || n === "quot") return w;
+    if (!(n in PLINY_ENT)) throw new Error("plinyTei: an entity the table does not know, &" + n + ";");
+    return PLINY_ENT[n];
+  });
+  // the P4 tree, renamed to the CTS form
+  x = x.replace(/<div1 type="book" n="([^"]+)">/g, '<div type="textpart" subtype="book" n="$1">')
+    .replace(/<div2 type="chapter" n="([^"]+)">/g, '<div type="textpart" subtype="chapter" n="$1">')
+    .replace(/<\/div[12]>/g, "</div>");
+  if (/<div[12]\b/.test(x)) throw new Error("plinyTei: a P4 division of another kind is left");
+  /* FIVE CHAPTER NUMBERS THAT DROP A DIGIT, in the attribute and in the head alike — each stands
+     between its true neighbours (7.16, [17], 7.18), so the number is certain: [book, printed, true]. */
+  for (const [bk, from, to] of [[7, "7", 17], [16, "60", 66], [16, "8", 84], [27, "11", 111], [34, "3", 31]]) {
+    const at = x.indexOf('<div type="textpart" subtype="book" n="' + bk + '">');
+    const end = x.indexOf('subtype="book"', at + 40);
+    const re = new RegExp('<div type="textpart" subtype="chapter" n="' + (to - 1) + '">[\\s\\S]*?<div type="textpart" subtype="chapter" n="(' + from + ')">');
+    const seg = x.slice(at, end < 0 ? x.length : end);
+    const m = re.exec(seg);
+    if (!m) throw new Error("plinyTei: book " + bk + " has no chapter " + from + " after " + (to - 1) + " to renumber");
+    const fixed = seg.slice(0, m.index) + m[0].replace(/n="\d+">$/, 'n="' + to + '">') + seg.slice(m.index + m[0].length);
+    x = x.slice(0, at) + fixed + x.slice(at + seg.length);
+  }
+  // the Greek, out of beta code; a run that will not compose stays as it is
+  x = x.replace(/(<foreign lang="greek">)([^<]*)(?=<\/foreign>)/g, (w, open, t) => {
+    // a capital's marks stand BEFORE it here, starred (TLG) or not (")Afhliw/ths", "(Rw/mh")
+    const got = betaGreek(t.replace(/\*([()\/\\=|+]+)([a-z])/gi, "*$2$1").replace(/(^|[^A-Za-z])([()\/\\=|+]+)([A-Z])/g, "$1$3$2"));
+    if (got == null) { c.greekLeft.push(t.trim()); return w; }
+    c.greek++;
+    return open + got;
+  });
+  // the four tables: a row to a line, cells divided by a spaced en dash
+  x = x.replace(/<table>([\s\S]*?)<\/table>/g, (w, inner) => {
+    c.tables++;
+    const rows = [...inner.matchAll(/<row\b[^>]*>([\s\S]*?)<\/row>/g)].map((r) =>
+      [...r[1].matchAll(/<cell\b[^>]*>([\s\S]*?)<\/cell>/g)].map((m) => m[1].trim()).filter(Boolean).join(" – "));
+    return "<lb/>" + rows.filter(Boolean).join("<lb/>") + "<lb/>";
+  });
+  // a chapter head goes; a note it carries moves to the start of the next paragraph
+  let pending = "";
+  x = x.replace(/<head>([\s\S]*?)<\/head>|<p\b[^>]*>/g, (w, head) => {
+    if (head === undefined) { const out = w + pending; pending = ""; return out; }
+    const notes = head.match(/<note\b[^>]*>[\s\S]*?<\/note>/g) || [];
+    c.headNotes += notes.length;
+    pending += notes.join("");
+    return "";
+  });
+  if (pending) throw new Error("plinyTei: a head's note found no paragraph after it");
+  // the printer's line-end hyphens: the vocabulary is the file's own running text
+  const plain = x.slice(x.indexOf("<body")).replace(/<pb\b[^>]*>/g, "").replace(/<[^>]+>/g, " ");
+  const hy = new Map(), pl = new Map();
+  for (const line of plain.split("\n")) {
+    const ws = line.trim().split(/\s+/);
+    ws.forEach((w, k) => {
+      if (k === ws.length - 1 && /-$/.test(w)) return;
+      const t = w.toLowerCase().replace(/^[^a-zæœ]+|[^a-zæœ]+$/g, "");
+      if (/^[a-zæœ]+(-[a-zæœ]+)+$/.test(t)) hy.set(t, (hy.get(t) || 0) + 1);
+      else if (/^[a-zæœ]+$/.test(t)) pl.set(t, (pl.get(t) || 0) + 1);
+    });
+  }
+  // (an inline tag may open between the halves, "Dic-\n<hi rend="ital">tionary"; it is kept)
+  x = x.replace(/([A-Za-zæœÆŒ]+)-[ \t]*(?:\n\s*(?:<pb\b[^>]*>\s*)?|<pb\b[^>]*>\s*)((?:<(?:hi|foreign|placeName|date)\b[^>]*>)*)([a-zæœ]+)/g, (w, a, tags, b) => {
+    const al = a.toLowerCase(), h = hy.get(al + "-" + b) || 0, p = pl.get(al + b) || 0;
+    const keep = h > p || (p === 0 && al.length >= 3 && b.length >= 3 && (pl.get(al) || 0) >= 2 && (pl.get(b) || 0) >= 2);
+    if (keep) { c.kept++; return a + "-" + tags + b; }
+    c.joined++;
+    return a + tags + b;
+  });
+  // before a capital the hyphen is the compound's ("Liby-\nEgyptians", "Anti-\nLibanus"): only the break goes
+  x = x.replace(/([A-Za-zæœÆŒ]+)-[ \t]*(?:\n\s*(?:<pb\b[^>]*>\s*)?|<pb\b[^>]*>\s*)(?=[A-ZÆŒ])/g, (w, a) => { c.kept++; return a + "-"; });
+  console.log("  plinyTei: " + c.greek + " Greek run(s) decoded from beta code, " + c.greekLeft.length +
+    " left as they stand; " + c.joined + " line-end word(s) rejoined, " + c.kept + " compound hyphen(s) kept; " +
+    c.headNotes + " note(s) carried down from a chapter head; " + c.tables + " table(s) set as lines");
+  if (c.greekLeft.length) console.log("    beta code left: " + c.greekLeft.slice(0, 12).join(" | ") +
+    (c.greekLeft.length > 12 ? " …" : ""));
+  return x;
+}
+
 /* THE FEDERALIST'S TWO NUMBERINGS (Nov 2026) — see the `federalist-papers` entry. Dawson's numbers in his order
    (the newspapers'), and beside each the modern (M'Lean's) number, checked against the opening words of Project
    Gutenberg's modern-numbered ebook 1404. His XXXI is modern 32 and 33 in one; he has no LXXVII. */
@@ -3932,6 +4018,115 @@ const BOOKS = {
       sourceName: "Perseus Digital Library",
       sourceUrl: "https://scaife.perseus.org/library/urn:cts:greekLit:tlg0086.tlg010/",
     },
+  },
+
+  "aristotle-politics": {
+    title: "Politics",
+    subtitle: "A Treatise on Government",
+    author: "Aristotle",
+    translator: "William Ellis",
+    edition: "Everyman's Library, J. M. Dent & Sons, London, 1912",
+    written: "c. 335–323 BCE",
+
+    /* ---------- THE LICENCE, and why this translation rather than Jowett's ----------
+       Ellis's translation was first printed in 1776, so it is public domain on every rule there is, and
+       so is the work under it. JOWETT'S WAS THE ONE WANTED, and it is not complete anywhere this importer
+       can read: Wikisource's scan-backed copy (Index:Aristotle's Politics.djvu, the Clarendon printing of
+       1920) has its pages proofread through Book I only — 43 of the scan's 381 pages exist, and the work
+       page links no Book — and a second Jowett page, "The Politics (translated by Jowett)", has been
+       deleted. Asked of the wiki, not read off a banner, on 2026-12-03. Project Gutenberg was down for
+       maintenance the same day, so its copy could not be weighed either. When Jowett is whole on the wiki
+       this entry should be moved to him: he carries the chapter-and-section numbers in his margin.
+
+       THE PROVENANCE IS SECOND-HAND, and the wiki says so in its own banner: `Politics (Ellis)` was copied
+       from Project Gutenberg's ebook of the 1912 Everyman printing rather than transcribed from a scan.
+       The Everyman printing's introduction is A. D. Lindsay's (he died in 1952) and is not taken — the
+       front matter below is authored here, as every book's is.
+
+       NO GREEK. The Greek on Perseus is W. D. Ross's Oxford text, printed in 1957, which clears neither
+       the pre-1929 rule nor life-plus-seventy, so although both sides would state Bekker pages there is
+       no Greek here to set beside them. The modern translations — Rackham's Loeb (1932), Barker's (1946), Lord's (1984), Reeve's (1998) — are in
+       copyright and named for the reason the Ethics names Irwin, Crisp and Rowe. */
+    rights:
+      "Public domain everywhere: William Ellis's translation was first published in 1776, and the text " +
+      "here is that of the Everyman's Library printing of 1912, taken from Wikisource, which copied it " +
+      "from Project Gutenberg rather than from a scan. Aristotle's own text is some twenty-three centuries " +
+      "old. The introduction to the 1912 printing is not reproduced. (The modern translations by H. " +
+      "Rackham, 1932, Ernest Barker, 1946, Carnes Lord, 1984, and C. D. C. Reeve, 1998, are still in " +
+      "copyright and are not used here.)",
+    reFixes: [
+      /* Gutenberg set Homer's lines (Agamemnon to the Greeks) with a line break inside "To dogs and |
+         vultures", which the verse pass would keep as a <br>: joined into one line, as the book's other
+         loose quotations stand (Book II's "When good and bad do equal honours share."). A reFix returns
+         its text literally, so the passage is written out whole. */
+      [/(<\/p>)\s*("Whoe'er I know shall shun th' impending fight,)\s+To dogs and\s+(vultures soon shall be a prey;)\s+(For death is mine\.\s*\. \. \.")\s*(?=<p>)/g,
+       "</p>\n\"Whoe'er I know shall shun th' impending fight, To dogs and vultures soon shall be a prey; " +
+       "For death is mine. . . .\"\n",
+       "Homer's lines in Book III, a line break inside 'To dogs and vultures' joined"],
+      /* A Gutenberg transcriber's note, not Ellis's words: the gap is kept, as an ellipsis in brackets. */
+      [/\s*\[\*\*\*tr\.: text is\s+unintelligible here\*\*\*\]\s*/g, " [\u2026] ",
+       "the transcriber's note '[***tr.: text is unintelligible here***]' in Book V, kept as a marked gap"],
+    ],
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Politics_(Ellis)",
+
+    /* THE FRONT MATTER — chapter 0, authored here. What a reader should be told before Book I: what the
+       work asks and answers, that it is lecture material whose order is argued over, what the famous
+       sentences in it are, and that the translation is eighteenth-century English with its own words for
+       Aristotle's. */
+    about: [
+      "<b>Politics</b> is Aristotle's inquiry into the <i>polis</i>, the self-governing city-state of the " +
+        "Greek world, and into what makes one good. It opens by arguing that the city exists by nature: " +
+        "households join into villages and villages into a city, which comes into being for the sake of " +
+        "life and continues for the sake of the good life — and a human being, who has speech and so can " +
+        "share a sense of the just and the unjust, is by nature an animal made to live in one. The same " +
+        "book contains Aristotle's defence of slavery as natural for some people, the part of the work " +
+        "most often read now for what it shows about its author's world.",
+      "Aristotle was born at Stagira in northern Greece in 384 BCE, spent some twenty years in Plato's " +
+        "Academy at Athens, tutored the young Alexander of Macedon, and returned to Athens in 335 to found " +
+        "his own school at the Lyceum; he died in 322. The <i>Politics</i> is generally taken to be " +
+        "teaching material from those years, at least in the form it has come down in, and it reads like " +
+        "it: it promises discussions it never reaches, and it breaks off in the middle of Book VIII. It is " +
+        "the sequel to the <i>Nicomachean Ethics</i>, also on this shelf, whose last pages hand the reader " +
+        "on to it.",
+      "Book II examines the ideal states proposed before him — chiefly Plato's in the <i>Republic</i> " +
+        "and the <i>Laws</i> — and the constitutions most admired in practice, Sparta, Crete and Carthage. " +
+        "Book III asks who a citizen is and sorts constitutions by whether one, a few or the many rule, " +
+        "and whether they rule for the common good or for themselves: kingship, aristocracy and the " +
+        "constitution Aristotle calls simply <i>politeia</i> on the one side, tyranny, oligarchy and " +
+        "democracy on the other. Books IV to VI turn to states as they actually are — which constitution " +
+        "suits which people, why a large middle class steadies a city, and, in Book V, what causes " +
+        "revolutions and how each kind of government is preserved. Books VII and VIII describe the best " +
+        "state and the education of its citizens. Whether the eight books were meant to stand in this " +
+        "order has long been disputed, and some editors have moved the last two to follow Book III.",
+      "The translation is William Ellis's, first published in 1776. It is eighteenth-century English and has its own " +
+        "words for Aristotle's: the <i>polis</i> is a 'city', the rule of a master over slaves is " +
+        "'herile' government, and <i>politeia</i> — Aristotle's name both for the good rule of the many " +
+        "and for any constitution at all — is, in Book III's list of the six, simply 'a state'. " +
+        "The text was copied onto Wikisource from Project Gutenberg rather than read from a scan of the " +
+        "1912 printing, and it carries no footnotes. The numbers in the margin are <i>Bekker numbers</i>, " +
+        "the page and column of Bekker's Berlin edition of 1831 by which Aristotle is cited everywhere " +
+        "(the <i>Politics</i> runs from 1252a to 1342b); the transcription sets them in square brackets, " +
+        "and a few pages go unmarked. The bold figures running through each book are its chapter numbers, as this " +
+        "edition sets them. There is no Greek column: " +
+        "the freely available digital Greek is a 1957 edition still in copyright.",
+    ],
+
+    chapterWord: "Book",
+    /* The eight Books are headed "BOOK I" … "BOOK VIII" and nothing else; a title is never composed. */
+    titleOf: (n) => "Book " + toRoman(n),
+    /* Typed onto the wiki from Gutenberg, so there is no prp-pages-output — Thucydides' gate. */
+    body: "plain",
+    /* The sections are BEKKER PAGES, which the Gutenberg transcription sets in square brackets — the unit
+       Aristotle is cited by, as in the Ethics. 199 of them; a page marked twice (1259b in Book I) is
+       dropped by the forward-only guard, and the few pages the transcription skips are simply not marked. */
+    sections: "bekkerbracket",
+    /* Each Book's chapters are wiki headings, `===CHAPTER IV===`, kept as bold figures; see cleanBody. */
+    wikiChapters: true,
+    // the Book's own `==BOOK I==` heading, which repeats the tab — after the chapter heads are read
+    dropHeadings: true,
+    page: (n) => "Politics (Ellis)/Book " + n,
+    chapters: Array.from({ length: 8 }, (_, i) => i + 1),
   },
 
   "sophocles-oedipus-rex": {
@@ -20287,6 +20482,112 @@ const BOOKS = {
   },
 
 
+  "pliny-natural-history": {
+    title: "Natural History",
+    // the work's own Latin title, as the Perseus header gives it
+    subtitle: "Naturalis Historia",
+    author: "Pliny the Elder",
+    translator: "John Bostock and H. T. Riley",
+    edition: "The Natural History of Pliny, translated by John Bostock and H. T. Riley, Henry G. Bohn, London, 1855",
+    written: "c. 77–79 CE",
+
+    /* ---------- THE TEXT, AND WHY ONLY THE ENGLISH ----------
+       Bostock and Riley's is the only complete English Natural History out of copyright with a clean
+       transcription: Perseus's `perseus-eng1` file (TEI P4, 37 book divisions, 2,601 chapters, 21,020
+       footnotes). Philemon Holland's of 1601 is free too but is in an early spelling and not in an open
+       structured edition; the Loeb (Rackham, Jones and Eichholz) is not in the open repository and is
+       not claimed free. NO LATIN COLUMN, measured rather than assumed: Perseus's Latin (Mayhoff's Teubner,
+       `perseus-lat2`) divides the books into chapters that are NOT Bostock's — book 3 has 26 against
+       31, book 29 six against 39, and every book differs — so pairing on the chapter would set passage
+       beside unrelated passage, and the Latin carries no section key the English shares. Polybius's
+       "an original for some books only" is no help here either; no book pairs. So the book is English
+       only and the front matter says so.
+
+       THE LICENCE: the translation was published by Henry G. Bohn in London from 1855 (the Perseus
+       header's date) and both translators died in the nineteenth century (Bostock in 1846, Riley in
+       1878, Wikipedia), so it is public domain on every ground.
+       Perseus's digital edition is CC BY-SA 4.0 under the canonical-latinLit repository's README, as
+       for every Perseus book on the shelf.
+
+       WHAT `plinyTei` PUTS RIGHT, each a fault the shared reader would ship in silence:
+       · TEI P4 DIVISIONS. The file is Perseus's oldest encoding — `<div1 type="book">` and `<div2
+         type="chapter">` — which teiBookChapters (it reads `subtype=` on a `<div>`) would not see at
+         all. They are renamed to the CTS form; nothing else about the tree changes.
+       · NAMED ENTITIES (`&aelig;` 6,170 times, `&mdash;` 5,028, and 38 others) are decoded; the file
+         is the only Perseus book here that is not Unicode. `&cdot;`, not an HTML name, is the printed
+         decimal point in the four tables ("87·9705") and becomes "·".
+       · THE GREEK IS BETA CODE (750 `<foreign lang="greek">`), decoded with the Satyricon's
+         `betaGreek`, capitals' marks moved after the letter as Apollodorus's are; a run that will not
+         compose is left as it stands and counted.
+       · THE PRINTER'S LINE-END HYPHENS. The file keeps the printed lines, and 1,237 words are broken
+         across them ("hea-<pb/>vens", "fre-\nquently"). A word is rejoined unless the file prints the
+         compound with its hyphen mid-line more often than closed up, or both halves are words of the
+         file and the closed form is not ("grey-headed") — the Erman rule.
+       · THE CHAPTER HEADS ("CHAP. 1. (1.)—WHETHER THE WORLD BE FINITE…") are capitals in the file and
+         would read as shouting; they are dropped, as Hamilton's summaries are from Strabo, and the
+         front matter says so. Fifty of them carry a footnote, which is carried down into the first
+         paragraph after the head rather than lost with it (the Ramayana's rule).
+       · FOUR TABLES, all inside notes (the planets' periods, their latitudes, two wind cards): one row
+         to a line, cells divided by a spaced en dash, since the reader has no table. */
+    rights:
+      "Public domain on every ground. Pliny wrote the Natural History in Latin in the first century CE. " +
+      "The English is the translation by John Bostock and H. T. Riley, published by Henry G. Bohn in " +
+      "London from 1855, so it is public domain in the United States as a pre-1929 publication; Bostock died in " +
+      "1846 and Riley in 1878, so it is also public domain wherever copyright lasts for the author's " +
+      "life plus seventy or a hundred years. The digital edition is prepared by the Perseus Digital " +
+      "Library at Tufts University and is released under a Creative Commons Attribution-ShareAlike 4.0 " +
+      "International licence. (The Loeb translation by H. Rackham, W. H. S. Jones and D. E. Eichholz is not used here.)",
+    sourceName: "Perseus Digital Library",
+    sourceUrl: "https://scaife.perseus.org/library/urn:cts:latinLit:phi0978.phi001/",
+
+    /* THE FRONT MATTER — chapter 0. Pliny's birthplace, dates, career, night writing, death and the
+       publication of the first ten books in 77 are from Wikipedia's articles on him and on the work
+       (read Dec 2026); the two quotations are this translation's, from the dedication; the translators'
+       dates from their articles; the book's contents and its notes from the file itself. */
+    about: [
+      "<b>The Natural History</b> is the largest single work to survive from the Roman Empire: " +
+        "thirty-seven books on everything Pliny counted as nature — the heavens, the lands and peoples " +
+        "of the known world, the human body, animals, trees and crops, the medicines drawn from plants " +
+        "and animals, and metals and stones, with what Romans made of them. What it describes, Pliny " +
+        "tells Titus in the dedication, is “the nature of things, and life as it actually exists”. " +
+        "The book became the model for the encyclopedias that came after it.",
+      "Gaius Plinius Secundus was born at Como in 23 or 24 CE, commanded cavalry on the Rhine, and " +
+        "rose under the emperor Vespasian, whose friend he was, to a run of senior posts. He did his " +
+        "writing at night, around the day's official work — “life properly consists in being " +
+        "awake”, he says. The Natural History was the last of seven " +
+        "works and the only one to survive. He dedicated it to Vespasian's son Titus and published the " +
+        "first ten books in 77. He was commanding the fleet at Misenum when Vesuvius erupted in 79, " +
+        "crossed the bay to help those stranded under it, and died at Stabiae; the rest of the work " +
+        "was published after his death by his nephew, Pliny the Younger.",
+      "Book 1 in this edition is the dedication to Titus alone; the table of contents and the lists " +
+        "of authorities that follow it in the Latin are not translated. Books 2 to 6 cover the " +
+        "universe and the geography of the world; 7, human beings; 8 to 11, land animals, fish, birds " +
+        "and insects; 12 to 19, trees, vines, crops and gardens; 20 to 32, the medicines made from " +
+        "plants and animals; and 33 to 37, metals, painting, stone and sculpture, and gems. Pliny " +
+        "collects far more than he tests, and much of what he reports is hearsay, but he names the " +
+        "writers he took it from, many of whose books are lost.",
+      "The translation is John Bostock and H. T. Riley's, published by Henry G. Bohn in London from " +
+        "1855. The notes are theirs, many thousands of them, a few signed “B.” for Bostock; they " +
+        "measure Pliny against the science of their own day and against the French editors of the " +
+        "Latin, Lemaire and Ajasson. The small figures in the text are this edition's chapter " +
+        "numbers, an older division than the one modern scholars cite by. The short title the " +
+        "translators set at the head of each chapter is not carried, and there is no Latin column: the " +
+        "Latin text available to the shelf divides the books into different chapters and cannot be " +
+        "set beside this English. The translators quote Greek often; two dozen of those words are " +
+        "shown in the letters the digital transcription writes them in, because the accents it gives " +
+        "them correspond to no Greek that could be printed.",
+    ],
+
+    source: "tei",
+    url: "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-eng1.xml",
+    layout: "chaptered",
+    chapterWord: "Book",
+    chapters: Array.from({ length: 37 }, (_, i) => i + 1),
+    // the dedication that is the whole of book 1 here, kept as chapter 0 (Livy's `pr`)
+    preface: "dedication",
+    teiRaw: (xml) => plinyTei(xml),
+  },
+
   "diodorus-library": {
     title: "The Library of History",
     // the work's own Greek title, as Perseus's three editions give it
@@ -27310,6 +27611,52 @@ function cleanBody(h, noteIds, book, warn) {
      composing a proper place for them would be building an apparatus this edition does not have.
      Removal is BALANCED, because the heading div wraps an h2 and an edit link. Gated per book, like
      dropHeads: a heading worth dropping in this transcription is a heading worth keeping in another. */
+  /* A CHAPTER HEAD THAT IS A WIKI HEADING (Dec 2026, adding Ellis's Politics). The page is one Book, typed
+     onto the wiki from Project Gutenberg, and its chapters are `===CHAPTER IV===` headings — `<h3>` in an
+     mw-heading div. Each becomes a bold figure at the head of the paragraph that follows it, which is how
+     the Ethics shows its chapter numbers beside its Bekker pages (an empty paragraph holding only the figure
+     would be a blank line). The numeral is READ, never counted: forward-only, and a head that is not
+     "CHAPTER <roman>" is reported and left for `dropHeadings`, which runs next and takes the Book's own
+     `<h2>`. Gated on `wikiChapters`. */
+  if (book && book.wikiChapters) {
+    /* The parser's own table of contents, which a page of four or more headings gets from `action=parse`
+       (index.php's render does not emit it): "Contents" over "1 BOOK I · 1.1 CHAPTER I …", which arrived
+       as a quotation above the first sentence. Removed balanced, keyed on its id. */
+    for (let k = 0; k < 4; k++) {
+      const m = /<div\b[^>]*\bid="toc"[^>]*>/.exec(b);
+      if (!m) break;
+      const end = blockEnd(b, m.index, "div");
+      if (end < 0) { warn && warn("the wiki's contents box is unbalanced and was left in place"); break; }
+      b = b.slice(0, m.index) + b.slice(end);
+    }
+    let seq = 0, got = 0;
+    // the heading may carry its edit link after the </h3>, a span with no div inside it
+    b = b.replace(/<div class="[^"]*\bmw-heading3\b[^"]*"[^>]*>\s*<h3[^>]*>([\s\S]*?)<\/h3>(?:(?!<\/?div\b)[\s\S])*<\/div>(\s*<p>)?/g,
+      (whole, t, p) => {
+        const m = /^\s*CHAPTER\s+([IVXLC]+)\.?\s*$/i.exec(t.replace(/<[^>]*>/g, ""));
+        if (!m) { warn && warn("a heading that is not a chapter head: " + JSON.stringify(t)); return whole; }
+        const v = romanValue(m[1].toUpperCase());
+        if (v <= seq) { warn && warn("chapter " + v + " repeats or goes backwards — dropped"); return p || ""; }
+        if (v !== seq + 1) warn && warn("chapter " + v + " follows chapter " + seq);
+        seq = v; got++;
+        return "<p><b>" + v + "</b>" + (p ? " " : "</p>");
+      });
+    if (!got && warn) warn("no chapter heads found");
+  }
+  /* BEKKER PAGES IN SQUARE BRACKETS (Dec 2026, Ellis's Politics): the Gutenberg transcription sets them in the
+     running text — "[1253a]", the first one "[Bekker 1252a]". Read as the Ethics' `bekker` rule reads its
+     margin: a `bk-n` marker with the `data-n` sort key (page × 10, + 1 for column b), accepted only where it
+     moves the sequence FORWARD, so a page marked twice reopens nothing. A bracket that is not a page is
+     left alone. Gated on `sections: "bekkerbracket"`. */
+  if (book && book.sections === "bekkerbracket") {
+    let seq = 0;
+    b = b.replace(/\s*\[(?:Bekker\s+)?(\d{4})([ab])\]\s*/g, (whole, pg, col) => {
+      const n = +pg * 10 + (col === "b" ? 1 : 0);
+      if (n <= seq) { warn && warn("Bekker " + pg + col + " repeats or goes backwards — dropped"); return " "; }
+      seq = n;
+      return ' <span class="bk-n" data-n="' + n + '">' + pg + col + "</span> ";
+    });
+  }
   if (book && book.dropHeadings) {
     for (let k = 0; k < 400; k++) {
       const m = /<div class="[^"]*\bmw-heading\b[^"]*"[^>]*>/.exec(b);

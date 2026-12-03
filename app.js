@@ -13493,8 +13493,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (a maroon first taken stood beside Tocqueville's wine, placed the same day): 13.6 from its nearest, 9.56:1 on the
      tightest light paper. */
   "Meriwether Lewis and William Clark": "#211B4B",
+  /* Dec 2026, adding Pliny's Natural History: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 94 inks
+     above. THE EURIPIDES TEST: held 19 or more from the Greek and Roman books read beside it (Lucretius, Livy,
+     Tacitus, Suetonius, Seneca, Virgil, Ovid, Strabo, Plutarch …); the best is this violet, 12.0 from Lu Yu and
+     12.1 from Marco Polo, neither read beside Pliny; Seneca 25.4. It reads 4.51:1 on the tightest light paper. */
+  "Pliny the Elder": "#841EB1",
   /* Dec 2026, adding War and Peace: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-five
-     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 97 inks above: 13.3 from
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 98 inks above: 13.3 from
      its nearest, 9.60:1 on the tightest light paper. */
   "Leo Tolstoy": "#391818",
   };
@@ -14175,6 +14181,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 10,
       /* No `parts`: the Oxford Translation gives this work a volume to itself and divides it no
          further, so app.js falls back to a single unlabelled group. */
+    },
+    {
+      id: "aristotle-politics",
+      title: "Politics",
+      // the title this translation's printings carry under the work's own
+      subtitle: "A Treatise on Government",
+      author: "Aristotle",
+      written: "c. 335–323 BCE",
+      year: -335,
+      tradition: "Greece",
+      form: "Philosophy",
+      translator: "William Ellis",
+      edition: "Everyman's Library, J. M. Dent & Sons, London, 1912",
+      /* Ellis rather than Jowett because Jowett is not whole anywhere the importer reads: Wikisource's
+         scan-backed Jowett is proofread through Book I only. Ellis (1776) is public domain everywhere;
+         the wiki copied it from Project Gutenberg. No Greek: the Perseus Greek is Ross's of 1957. See
+         .claude/fetch-book.js. */
+      rights:
+        "Public domain everywhere: William Ellis's translation was first published in 1776, and the text " +
+        "here is that of the Everyman's Library printing of 1912, taken from Wikisource, which copied it " +
+        "from Project Gutenberg rather than from a scan. Aristotle's own text is some twenty-three centuries " +
+        "old. The introduction to the 1912 printing is not reproduced. (The modern translations by H. " +
+        "Rackham, 1932, Ernest Barker, 1946, Carnes Lord, 1984, and C. D. C. Reeve, 1998, are still in " +
+        "copyright and are not used here.)",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Politics_(Ellis)",
+      chapterWord: "Book",
+      // eight books is the whole work
+      count: 8,
+      total: 8,
     },
     {
       id: "sophocles-oedipus-rex",
@@ -17212,6 +17248,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 2, label: "Volume II", note: "Books 8–13" },
         { n: 3, label: "Volume III", note: "Books 14–17" },
       ],
+    },
+    {
+      id: "pliny-natural-history",
+      title: "Natural History",
+      // the work's own Latin title, as the Perseus header gives it
+      subtitle: "Naturalis Historia",
+      author: "Pliny the Elder",
+      // the first ten books published in 77, the rest after his death in 79 (Wikipedia)
+      written: "c. 77–79 CE",
+      year: 77,
+      tradition: "Rome",
+      form: "Science",
+      translator: "John Bostock and H. T. Riley",
+      edition: "Henry G. Bohn, London, 1855",
+      /* Expired on every ground: published from 1855, Bostock died in 1846 and Riley in 1878; Perseus's
+         digital edition is CC BY-SA 4.0. English only — Perseus's Latin (Mayhoff) divides the books into
+         other chapters, so nothing pairs. See .claude/fetch-book.js. */
+      rights:
+        "Public domain on every ground. Pliny wrote the Natural History in Latin in the first century CE. " +
+        "The English is the translation by John Bostock and H. T. Riley, published by Henry G. Bohn in " +
+        "London from 1855, so it is public domain in the United States as a pre-1929 publication; " +
+        "Bostock died in 1846 and Riley in 1878, so it is also public domain wherever copyright lasts for " +
+        "the author's life plus seventy or a hundred years. The digital edition is prepared by the Perseus " +
+        "Digital Library at Tufts University and is released under a Creative Commons " +
+        "Attribution-ShareAlike 4.0 International licence. (The Loeb translation by H. Rackham, " +
+        "W. H. S. Jones and D. E. Eichholz is not used here.)",
+      sourceName: "Perseus Digital Library",
+      sourceUrl: "https://scaife.perseus.org/library/urn:cts:latinLit:phi0978.phi001/",
+      chapterWord: "Book",
+      count: 37,
+      total: 37,
     },
     {
       id: "diodorus-library",
