@@ -9632,20 +9632,20 @@ body[data-theme="carnelian"].night .collection-deco{
    level with the same subsection on the right however long either list runs; each side keeps a thin rule in its own
    colour down its inner edge (the victors' green and the losers' red of a war window would claim an outcome the
    block does not state, so the two are the site's two neutral inks). The treaty and the consequences span both. */
-.card-overview{margin:0 0 22px; padding:13px 16px 12px; border:1px solid var(--rule); border-radius:10px; background:var(--card); font-size:calc(14.5px * var(--fs));}
+.card-overview{margin:0 0 22px; padding:13px 16px 12px; border:1px solid var(--rule); border-radius:10px; background:var(--card); font-size:calc(11.5px * var(--fs));   /* the date line's size (.dt-v), on request 2026-12-03 */}
 .card-overview > .label{display:block; margin-bottom:9px;}
 .ov-sides{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:18px;}
-.ov-name{font-family:var(--display); font-weight:600; font-size:calc(16px * var(--fs)); line-height:1.25; color:var(--ink); padding:0 0 7px 10px;}
+.ov-name{font-family:var(--display); font-weight:600; font-size:calc(13px * var(--fs)); line-height:1.25; color:var(--ink); padding:0 0 7px 10px;}
 .ov-l{border-left:3px solid var(--indigo);}
 .ov-r{border-left:3px solid var(--zh);}
 .ov-cell{display:flex; flex-direction:column; gap:2px; padding:6px 0 7px 10px; border-top:1px solid var(--rule);}
-.ov-k{font-family:var(--mono); font-size:calc(9.5px * var(--fs)); letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint);}
+.ov-k{font-family:var(--mono); font-size:calc(9px * var(--fs)); letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint);}
 .ov-v{line-height:1.45; color:var(--ink); overflow-wrap:anywhere;}
 .ov-full{display:flex; flex-direction:column; gap:2px; margin-top:10px; padding-top:9px; border-top:1px solid var(--rule);}
 /* flags before the states' names, the share bars under Troops and Casualties (2026-12-03) */
 .ov-st{display:flex; align-items:center; gap:6px; line-height:1.4;}
 .ov-st + .ov-st{margin-top:3px;}
-.ov-flag{flex:none; width:auto; height:calc(13px * var(--fs)); max-width:calc(26px * var(--fs)); border-radius:2px; box-shadow:0 0 0 1px var(--rule); cursor:zoom-in; object-fit:contain;}
+.ov-flag{flex:none; width:auto; height:calc(11px * var(--fs)); max-width:calc(22px * var(--fs)); border-radius:2px; box-shadow:0 0 0 1px var(--rule); cursor:zoom-in; object-fit:contain;}
 .ov-v sup.fn{margin-left:1px;}
 .ov-bar{grid-column:1 / -1; display:flex; align-items:center; gap:8px; padding:2px 0 8px;}
 .ov-bar-n{flex:none; min-width:3.2ch; font-family:var(--mono); font-size:calc(10.5px * var(--fs)); color:var(--ink-faint); text-align:center;}
