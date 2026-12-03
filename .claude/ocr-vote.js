@@ -173,7 +173,12 @@ function pageBody(p, opt = {}) {
 /* Marks that are never text in these books: footnote marks the engine reads as these glyphs. */
 function cleanTok(t, opt) {
   // glued marker chars
-  t = t.replace(/[\^®©■•°¤¶§†‡¹²³⁴⁵⁶⁷⁸⁹⁰*♦»«]+/g, "");
+  // a scan that prints the line-end hyphen as ¬ (`notSign`, Gibb's Ibn Battuta), read before the hyphen join
+  if (opt.notSign) t = t.replace(/¬$/, "-");
+  /* a scan that reads a LIGATURE as ^ (`caretLig`, the DLI's Gibb: "^ill", "mo^"): a ^ touching a letter is kept for
+     the entry's tokenFix; one after punctuation, or alone, is still a footnote mark */
+  if (opt.caretLig) t = t.replace(/([^A-Za-z^])\^+/g, "$1").replace(/^\^+$/, "").replace(/[®©■•°¤¶§†‡¹²³⁴⁵⁶⁷⁸⁹⁰*♦»«]+/g, "");
+  else t = t.replace(/[\^®©■•°¤¶§†‡¹²³⁴⁵⁶⁷⁸⁹⁰*♦»«]+/g, "");
   if (opt.digitMarks) t = t.replace(/([A-Za-zÀ-ɏ][.,;:!?)”’"']*)\d{1,2}$/, "$1").replace(/([.,;:!?)”’"])\d{1,2}$/, "$1");
   return t;
 }
@@ -462,7 +467,7 @@ function internalFix(texts, dict, opt = {}) {
   for (const [c, n] of freq) {
     if (known(c) || n > (opt.maxRare || 2)) continue;
     const cands = new Map();
-    for (const [x, y] of SUBS) { let k = c.indexOf(x); while (k >= 0) { const v = c.slice(0, k) + y + c.slice(k + x.length); const f = freq.get(v) || 0; if (f >= (opt.minAnchor || 4) && v !== c) cands.set(v, f); k = c.indexOf(x, k + 1); } }
+    for (const [x, y] of (opt.subs ? SUBS.concat(opt.subs) : SUBS)) { let k = c.indexOf(x); while (k >= 0) { const v = c.slice(0, k) + y + c.slice(k + x.length); const f = freq.get(v) || 0; if (f >= (opt.minAnchor || 4) && v !== c) cands.set(v, f); k = c.indexOf(x, k + 1); } }
     if (cands.size === 1) map.set(c, [...cands.keys()][0]);
   }
   const apply = (t) => t.replace(/[A-Za-zÀ-ɏ‘’'*4]+/g, (w) => { const c = core(w); return map.has(c) ? w.replace(c, map.get(c)) : w; });
@@ -596,16 +601,42 @@ async function ocrVoteBook(BOOK, ctx) {
   const dict = shelfDict();
   const never = new Set(o.never || []); for (const w of never) dict.delete(w.toLowerCase());
   const fix = mkFixer(dict, never);
-  let prefixed = 0;
-  const ws = o.witnesses.map((w, k) => {
+  const isWord = (c) => { const l = c.toLowerCase().replace(/’/g, "'"); return dict.has(l) && !never.has(c); };
+  let prefixed = 0, tokFixed = 0;
+  const streams = o.witnesses.map((w, k) => {
     const pages = w.kind === "pdf" ? bboxPages(files[k]) : djvuPages(files[k]);
-    const st = bookStream(pages, Object.assign({}, o.opt, w.opt || {}, { from: w.from, to: w.to }));
+    return bookStream(pages, Object.assign({}, o.opt, w.opt || {}, { from: w.from, to: w.to }));
+  });
+  /* `tokenFix(t, prev, isWord, lex)`, when the entry declares one, reads a misreading the printing's own type causes
+     (Gibb's st and ct ligatures, his macrons) before the single-confusion repair; it sees the token before, and
+     `lex` — how often each token stands in ALL the witnesses after a first pass of the same function (null then).
+     With a tokenFix, a token printed identically in two witnesses or more, three times or more in all, is a word
+     of the book and is not "repaired" (`mkFixer` had made Madina Medina, Hims Huns and dirham dirhem). */
+  const coreOf = (x) => x.replace(/­/g, "").replace(/^[^A-Za-z]+|[^A-Za-z]+$/g, "");
+  let lex = null, lexW = null;
+  const kept = (t) => { if (!lexW) return false; const c = coreOf(t); return !never.has(c) && (lex.get(c) || 0) >= 3 && (lexW.get(c) || 0) >= 2; };
+  const tokens = (st, lexIn, count, k) => {
     const toks = [], pos = [];
     st.blocks.forEach((b, bi) => {
       if (b.k === "h" || b.k === "o") return;
       let ln = 0;
-      b.words.forEach((t) => { if (t === "\n") { ln++; return; } const v = fix(t); if (v !== t) prefixed++; toks.push(v); pos.push([bi, ln]); });
+      b.words.forEach((t) => {
+        if (t === "\n") { ln++; return; }
+        const t1 = o.tokenFix ? o.tokenFix(t, toks.length && pos[pos.length - 1][0] === bi ? toks[toks.length - 1] : "", isWord, lexIn) : t;
+        if (count && t1 !== t) tokFixed++;
+        const v = lexIn === null && o.tokenFix ? t1 : kept(t1) ? t1 : fix(t1);
+        if (count && v !== t1) prefixed++;
+        toks.push(v); pos.push([bi, ln]);
+      });
     });
+    return { toks, pos };
+  };
+  if (o.tokenFix) {
+    lex = new Map(); lexW = new Map();
+    streams.forEach((st) => { const seen = new Set(); for (const t of tokens(st, null, false).toks) { const c = coreOf(t); if (!c) continue; lex.set(c, (lex.get(c) || 0) + 1); if (!seen.has(c)) { seen.add(c); lexW.set(c, (lexW.get(c) || 0) + 1); } } });
+  }
+  const ws = streams.map((st, k) => {
+    const { toks, pos } = tokens(st, lex, true);
     log("  witness " + (k + 1) + ": " + st.stats.pages + " pages, " + toks.length + " words; dropped " + st.stats.heads +
       " running head(s), " + st.stats.notes + " footnote row(s), " + st.stats.margin + " margin row(s), " + st.stats.marks + " footnote mark(s); " + (st.stats.omissions || 0) + " row(s) of asterisks kept as omission marks");
     return { st, toks, pos };
@@ -619,6 +650,7 @@ async function ocrVoteBook(BOOK, ctx) {
   const words = new Set(); r.ties.forEach((t) => t.cands.forEach((c) => c.forEach((x) => words.add(lw(x)))));
   extra.bigram = shelfBigrams([...words]);
   r = vote(A.toks, others, dict, extra);
+  if (o.tokenFix) log("  " + tokFixed + " token(s) read through the entry's tokenFix");
   log("  " + prefixed + " token(s) repaired by a single confusion; " + r.log.sub + " punctuation reading(s) and " + r.log.blocks +
     " disagreement(s) settled for another witness, " + (r.log.ties || 0) + " of them by the shelf's word pairs");
   const blocks = A.st.blocks.map((b) => ({ k: b.k, leaf: b.leaf, open: b.open, lines: b.k === "h" ? [b.words.slice()] : b.k === "o" ? [["*"]] : [[]] }));
@@ -630,7 +662,7 @@ async function ocrVoteBook(BOOK, ctx) {
   }
   const R = render(blocks, o, dict);
   const counts = { specks: 0, spaces: 0, quotes: 0, oddQuotes: 0 };
-  const I = internalFix(R.blocks.filter((b) => b.k !== "h").map((b) => b.lines.join(" ")), dict);
+  const I = internalFix(R.blocks.filter((b) => b.k !== "h").map((b) => b.lines.join(" ")), dict, o.subs ? { subs: o.subs } : {});
   log("  " + R.counts.joined + " paragraph(s) rejoined, " + R.counts.prosed + " stray indented line(s) returned to prose, " +
     R.counts.junk + " speck block(s) dropped; " + I.map.size + " rare word(s) taken to a frequent one of the book: " +
     [...I.map].map(([a, b]) => a + "→" + b).join(", "));

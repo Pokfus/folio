@@ -3040,7 +3040,7 @@ later chapter by one. If it throws, re-measure the table by the same alignment; 
 by hand to make it pass. The transcription's names were already in pinyin (not Legge's spelling); the
 entry's `fixes` convert the five the conversion missed.
 
-## `layout: "ocrvote"` — a book read off several OCRs of one printing, voted word by word (Nov 2026, the Xunzi and the Mozi)
+## `layout: "ocrvote"` — a book read off several OCRs of one printing, voted word by word (Nov 2026, the Xunzi and the Mozi; Dec 2026, Ibn Battuta)
 
 For a book with **no transcription anywhere**. The engine is its own file, `.claude/ocr-vote.js` (zero deps; a
 `kind: "pdf"` witness needs poppler's `pdftotext`), called from the one `ocrvote` branch; the entry's `ocr` block lists
@@ -3070,9 +3070,24 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   omission mark and is kept as `* * * * *` — stripped with the footnote marks, it would hide where Dubs left text out.
 - **The dictionary is PINNED** (`DICT_SHELF`, the 87 English books of Nov 2026 plus the other ocrvote book): read off
   the live shelf, a re-run after a merge that brought books with OCR noise of their own turned "Yu" into "Yh".
-Re-run after touching: `node .claude/fetch-book.js xunzi` and `node .claude/fetch-book.js mozi` (cached; the output
-should be byte-identical to the committed files), check that every `refix`
-fired, "20 chapters; 4 head(s)" / "36 chapters", "18 row(s) of asterisks", and `node .claude/book-audit.js`.
+- **A printing whose TYPE misleads every scan** (Dec 2026, Gibb's Ibn Battuta, the third book): four entry options, each
+  inert unless declared. `ocr.tokenFix(t, prev, isWord, lex)` reads each token before the single-confusion repair —
+  Gibb's st/ct LIGATURES (each scan misreads them its own way: "Stay"/"Slay"/"Alay", "moét"/"moft"/"mo^"; a token that is
+  not a word takes the ONE combination of its ligature glyphs that is, a capital St/Sl/Al is lowered only mid-sentence)
+  and his ACCENTED long vowels (á read as a, A, 4 or d; `lex` counts every token in all the witnesses, so "Hijdz" takes
+  "Hijaz" only where the scans print it). With a tokenFix, **a token printed identically in two witnesses or more, three
+  times or more, is never "repaired"**: `mkFixer`'s two-step search had made Madina Medina, Hims Huns and dirham dirhem in
+  every witness alike, where no vote could undo it. `opt.notSign` reads a line-end `¬` as the hyphen, `opt.caretLig` keeps
+  a `^` touching a letter (the DLI's ligature) instead of dropping it as a footnote mark, and `ocr.subs` adds confusions to
+  `internalFix`. A drop capital the primary alone misreads must be mapped in the tokenFix: left to the vote, the other
+  scans' word is inserted after the token before it — the last word of the previous chapter.
+- **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
+  the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
+
+Re-run after touching: `node .claude/fetch-book.js xunzi`, `node .claude/fetch-book.js mozi` and
+`node .claude/fetch-book.js ibn-battuta-travels` (cached; the output should be byte-identical to the committed files —
+see the Xunzi note above), check that every `refix`
+fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters", "18 row(s) of asterisks", and `node .claude/book-audit.js`.
 
 
 ## `prep: "ebbinghaus"` — a report of experiments: tables, formulas, numbered sections (Nov 2026, Ebbinghaus's Memory)
@@ -3373,3 +3388,48 @@ What it settled, each a quiet failure if missed:
 
 Re-run after touching: `node .claude/fetch-book.js lewis-clark-journals` (cached), check "30 tabs, 1620 entries (Clark
 1183, Lewis 431, …)", "42 list or table block(s)", "365 run-together fraction(s)" and no warnings, then `node .claude/book-audit.js`.
+
+## The `ganguli` layout — four plain-text Gutenberg files, cut at their section heads (Dec 2026, the Mahabharata)
+
+`layout: "ganguli"` → `extractGanguli` (with `MAHA_BOOKS`, `MAHA_SECTIONS`, `gangRepair`). Gutenberg ebooks 15474–15477 are
+John Bruno Hare's sacred-texts transcription of Ganguli in four volumes (`urls`, each cached as `en-<ebook>.txt`); 18 books,
+2,108 sections, plain prose. What it settled, each a quiet failure if missed:
+- **Heads in three spellings** ("SECTION LXIV", one with a leading space, "Section CLXXVII") and as a bare figure between
+  blank lines in books 8–11 and 16–18 (`numeric`). Every book's heads must equal `MAHA_BOOKS` (`last`, `skip`, Santi's one
+  `combined` head "XXXIV-XXXV", which the printing also combines); the first difference is warned about.
+- **The transcription's numbering is kept**, though it departs from the printing: every section's opening words were searched
+  for in the IA OCR of two printings (`mahabharataofkri0Nroyp`, `mahabharataofkriNNroypuoft`) and the printed head above read —
+  Sabha 27–80 run one behind, Drona 24–53 two and 89–178 one, Santi 355–363 one, each closed by a skipped number. Renumbering
+  would part the text from every sacred-texts and Gutenberg link; the front matter says it instead.
+- **Adi 175–177 had pages out of order** (the transcriber's "(???--JBH)"). `gangRepair` finds five anchors once each and
+  puts the four pieces back in the 1884 printing's order, adding nothing.
+- **Notes are per book, at its end** under FOOTNOTES; each goes to the section citing it, renumbered there. A paragraph not
+  opening on the next number continues the note above (and a "8." inside a note is no note: only a block's first line counts).
+  Two numbers cited twice (Santi 384, Anusasana 414) keep the first marker.
+- **The transcriber's brackets** stay, set `bk-small` as "[Note in the transcription: …]" — not "[Transcriber", which
+  `book-audit.js` reads as Gutenberg furniture; his Gita chapter heads in Bhishma 25–42, their explanation, "[End of the
+  Bhagavad Gita]", a note on the scan's italics and "no section CCLXIV" are dropped, counted (19).
+
+Re-run after touching: `node .claude/fetch-book.js mahabharata` (cached), check "2109 tabs (the preface and 2108 sections)",
+"3820 notes (3820 cited; 2 second marker(s) dropped: 12.384, 13.414)", "282 sub-parva title(s)", "8 transcriber's note(s)
+kept, 19 … dropped", no warnings, and that the digest still matches `book-emend.lock.json`.
+
+## `wikiChapters` and `sections: "bekkerbracket"` — a Gutenberg text typed onto the wiki, one page per Book (Dec 2026, Aristotle's Politics)
+
+Ellis's translation (`Politics (Ellis)/Book N`, `body: "plain"`) came from Project Gutenberg. Each Book is one page, its
+chapters are `===CHAPTER IV===` wiki headings, and its Bekker pages stand in the prose in square brackets (`[1253a]`,
+the first `[Bekker 1252a]`). Two gated passes in `cleanBody`, both running before `dropHeadings`:
+- **`wikiChapters: true`** removes the parser's `<div id="toc">` (`action=parse` emits one on a page with four or more
+  headings; index.php's render does not, so a test against a rendered page will not show it) and turns each `mw-heading3`
+  "CHAPTER <roman>" into a bold figure at the head of the next paragraph, as the Ethics shows its chapters. The heading may
+  carry an edit-link span after `</h3>`. The numeral is read and must move forward; a heading that is not a chapter head is
+  reported and left for `dropHeadings`.
+- **`sections: "bekkerbracket"`** turns each bracket into a `bk-n` with the Ethics' `data-n` key (page × 10, + 1 for b),
+  forward-only (Book I marks 1259b twice; the second is dropped and reported).
+
+Why Ellis and not Jowett: on 2026-12-03 Wikisource's scan-backed Jowett (`Index:Aristotle's Politics.djvu`) had only Book I
+proofread and the other Jowett page was deleted; Gutenberg was down. A `reFixes` row returns its text LITERALLY (no `$1`); a
+`book-emend.json` rule (`re`) does take `$1`, which is how Gutenberg's `_italic_` underscores became `<i>`.
+
+Re-run after touching: `node .claude/fetch-book.js aristotle-politics --force` (eight fetches), check chapters 13, 12, 18,
+16, 12, 8, 17, 7 and 161 section numbers, then `node .claude/book-emend.js --apply aristotle-politics`.
