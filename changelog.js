@@ -106,6 +106,7 @@ window.CHANGELOG = [
       "The <b>Collection / All</b> switch on card maps no longer cuts off the chosen option's outline at its corners.",
       "<b>100 cards gain a picture</b> across Russia, India, the United States, Astronomy, Korea, Biology, Palaeontology, Japan, Psychology and the Second World War.",
       "Darwin's <b>Expression of the Emotions</b> in the Library now shows its 21 woodcuts and 7 photographic plates where the 1872 edition set them.",
+      "Euclid's <b>Elements</b> in the Library now shows the 277 figures of its 1872 edition beside the propositions they illustrate.",
     ],
   },
   {

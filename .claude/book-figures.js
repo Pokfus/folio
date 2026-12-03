@@ -4,7 +4,11 @@
      node .claude/book-figures.js --write [<id>…]     # (re)generate books/figures/<id>.js from the table
      node .claude/book-figures.js --check             # CI: every anchor resolves once, every file in step
 
-   THE TABLE IS `.claude/book-figures.json`, `{ "<bookId>": { note, figures: [ … ] } }`, one row a
+   THE TABLE IS `.claude/book-figures.json`, `{ "<bookId>": { note, pageWidth?, figures: [ … ] } }`.
+   `pageWidth` (optional) is the width in pixels of the printed measure in the scans the files were cut
+   from: given, each picture is drawn at its printed share of the page (`pw` = w / pageWidth of a 28em
+   measure) rather than as wide as the page — Euclid's small diagrams stood beside the text, not across
+   it. Without it a picture may fill the measure (Darwin's woodcuts and plates). One row a
    picture: `{ ch, after, file, w, h, label, cap, alt }`.
      · `ch` is the chapter's `n` in books/<id>.js; `after` a phrase that stands in exactly ONE <p>
        of that chapter (tags and note markers ignored) — the picture is drawn after that paragraph.
@@ -15,7 +19,8 @@
        it. The picture is hot-linked from upload.wikimedia.org exactly as card and glossary pictures
        are (`img-src https:` in _headers); no image is committed to this repository.
      · `label` and `cap` are what the PRINTED book sets under the picture (a plate the edition never
-       titled has `cap: ""`); `alt` says what the picture shows, for a reader who cannot see it.
+       titled has `cap: ""`; a figure printed with neither, as every one of Euclid's, has both "");
+       `alt` says what the picture shows, for a reader who cannot see it.
 
    WHY A SEPARATE FILE, never a field in books/<id>.js: the book file is sealed by
    `book-emend.lock.json` (its chapters' digest), every highlight a reader has made is an offset into
@@ -86,7 +91,9 @@ function build(id, entry) {
   const rows = [];
   (entry.figures || []).forEach((f, k) => {
     const where = "row " + (k + 1) + " (" + (f.label || f.file) + ")";
-    for (const key of ["ch", "after", "file", "w", "h", "label", "alt"]) if (f[key] == null || f[key] === "") fail(id, where + ": no `" + key + "`");
+    for (const key of ["ch", "after", "file", "w", "h", "alt"]) if (f[key] == null || f[key] === "") fail(id, where + ": no `" + key + "`");
+    // a figure the edition printed with no label or caption (Euclid's) says so with `label: ""` — never left out
+    if (typeof f.label !== "string") fail(id, where + ": no `label` (\"\" where the edition printed none)");
     if (!/\.(png|jpe?g|gif|svg|tiff?|webp)$/i.test(f.file || "")) fail(id, where + ": `file` is not an image file name");
     const c = b.chapters.find((c) => c.n === f.ch);
     if (!c) { fail(id, where + ": the book has no chapter " + f.ch); return; }
@@ -96,9 +103,11 @@ function build(id, entry) {
     rows.push({ k, n: f.ch, at: hits[0] + 1, f });
   });
   rows.sort((a, z) => a.n - z.n || a.at - z.at || a.k - z.k);
+  const pw = entry.pageWidth || 0;
+  if (pw && !(pw > 0)) fail(id, "`pageWidth` is not a number of pixels");
   const lines = rows.map(({ n, at, f }) =>
     "    { n: " + n + ", at: " + at + ', src: "' + esc(commonsUrl(f.file, 960, f.w)) + '", src500: "' + esc(commonsUrl(f.file, 500, f.w)) +
-    '", w: ' + f.w + ", h: " + f.h + ', label: "' + esc(f.label) + '", cap: "' + esc(f.cap || "") + '", alt: "' + esc(f.alt) +
+    '", w: ' + f.w + ", h: " + f.h + (pw ? ", pw: " + Math.min(1, f.w / pw).toFixed(3) : "") + ', label: "' + esc(f.label) + '", cap: "' + esc(f.cap || "") + '", alt: "' + esc(f.alt) +
     '", href: "' + esc(pageUrl(f.file)) + '" },');
   return "/* " + b.title + " — the edition's own pictures, " + rows.length + " of them.\n" +
     "   " + (entry.note || "").replace(/\*\//g, "* /") + "\n" +

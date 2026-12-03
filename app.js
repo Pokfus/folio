@@ -18520,11 +18520,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       sourceName: "Wikisource",
       sourceUrl: "https://en.wikisource.org/wiki/The_Elements_of_Euclid_for_the_Use_of_Schools_and_Colleges",
       /* NO `origLang`. The eight books Todhunter's school edition prints, one tab each; his notes, appendix
-         and exercises are not imported, and the figures (pictures) are dropped — the propositions name their
-         points by letters. */
+         and exercises are not imported. The importer drops the figures (pictures); they are put back beside the
+         text (Dec 2026, below). */
       chapterWord: "Book",
       count: 8,
       total: 8,
+      /* the edition's 277 figures, back beside the propositions (Dec 2026): books/figures/<id>.js, from
+         .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       parts: [
         { n: 1, label: "Plane geometry", note: "Books I–IV — triangles and parallels, areas, the circle, figures in and about circles" },
         { n: 2, label: "Proportion", note: "Books V–VI — the theory of ratio between magnitudes, and similar figures" },
@@ -37189,7 +37192,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const img = fig.querySelector("img");
       // as wide as the prose up to about a printed page (28em), or as wide as keeps it within 78% of the screen's
       // height — from the stated size, so a tall plate is seen whole and the box is right before the image arrives
-      img.style.width = "min(100%, 28em, " + (78 * f.w / f.h).toFixed(2) + "vh)";
+      // `pw`, where the table gives the scans' page width, is the picture's printed share of that measure
+      const measure = f.pw ? (28 * f.pw).toFixed(2) + "em" : "28em";
+      img.style.width = "min(100%, " + measure + ", " + (78 * f.w / f.h).toFixed(2) + "vh)";
       img.addEventListener("error", () => fig.remove(), { once: true });
       // two pictures after the same paragraph keep the book's order
       const after = last && lastAt === f.at ? last : anchor;
