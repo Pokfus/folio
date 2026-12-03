@@ -13650,6 +13650,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Stowe, Lincoln, Roosevelt, Marx and Douglass, read beside it, this dusky plum stands 12.2 from its nearest, Ashoka,
      33.1 from the nearest of those, and reads 4.65:1. */
   "Upton Sinclair": "#8E4464",
+  /* Dec 2026, adding the Declaration of Sentiments: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on
+     the tightest light paper, #DAD8CF), maximising the CIE76 distance from the 126 inks here (the dusky rose first taken
+     was Sinclair's, placed the same day). THE EURIPIDES TEST: held 19 or more from Douglass, Stowe, Lincoln, Jefferson,
+     Sinclair and Riis, read beside it, this muted violet stands 12.3 from its nearest, Jerome (not read beside Stanton),
+     19.4 from Sinclair, and reads 4.55:1. */
+  "Elizabeth Cady Stanton": "#75517E",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19347,6 +19353,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          where he means divine Providence; MADISON the city in Wisconsin, on "Madison's draft"; and
          JOHANNES_GUTENBERG the printer, on "Project Gutenberg". */
       glossOff: ["General_Government", "Providence", "Madison", "Johannes_Gutenberg"],
+    },
+    {
+      id: "seneca-falls-declaration",
+      title: "The Declaration of Sentiments",
+      subtitle: "Woman's Rights Convention, Seneca Falls, July 19–20, 1848",
+      /* Stanton drafted it with four others and the convention amended it; the front matter says so. */
+      author: "Elizabeth Cady Stanton",
+      written: "1848",
+      year: 1848,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator` — written in English, so the rights box names the printing instead. */
+      edition:
+        "History of Woman Suffrage, ed. Elizabeth Cady Stanton, Susan B. Anthony and Matilda Joslyn Gage, vol. I, " +
+        "Charles Mann, Rochester, 1887",
+      /* A LIMIT ON NOTHING: a text of 1848 in a printing of 1887, validated on Wikisource and read against the
+         scan; see .claude/fetch-book.js. */
+      rights:
+        "Public domain. The Declaration of Sentiments was adopted at Seneca Falls in 1848, and this printing of " +
+        "it, in the first volume of the History of Woman Suffrage, was made in Rochester in 1887, so neither has " +
+        "been in copyright for a century. The text is the validated Wikisource transcription of that printing, " +
+        "corrected against a scan of the printed page wherever the two differ.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/History_of_Woman_Suffrage/Volume_1/Chapter_4",
+      /* NO `origLang`. The Declaration and its twelve resolutions are one part. */
+      chapterWord: "Part",
+      count: 1,
+      total: 1,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page (every `.ttip`, Dec 2026): LUCRETIA the Roman
+         woman of 509 BCE, on "Lucretia Mott"; NEW_YORK_CITY on "western New York", the state; BATTLE_OF_WATERLOO on
+         Waterloo, the town in Seneca County where the convention was planned. */
+      glossOff: ["Lucretia", "New_York_City", "Battle_of_Waterloo"],
     },
     {
       id: "federalist-papers",
