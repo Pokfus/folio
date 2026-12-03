@@ -73,6 +73,17 @@ const REPUBLIC_TITLES = [
   "The Recompense of Life",
 ];
 
+/* Up from Slavery's seventeen chapter titles, TRANSCRIBED from the book's own contents page (djvu p. 16); the
+   case of each word is the contents page's. */
+const WASHINGTON_TITLES = [
+  "A Slave among Slaves", "Boyhood Days", "The Struggle for an Education", "Helping Others",
+  "The Reconstruction Period", "Black Race and Red Race", "Early Days at Tuskegee",
+  "Teaching School in a Stable and a Hen-House", "Anxious Days and Sleepless Nights",
+  "A Harder Task than making Bricks without Straw", "Making their Beds before they could lie on them",
+  "Raising Money", "Two Thousand Miles for a Five Minute Speech", "The Atlanta Exposition Address",
+  "The Secret of Success in Public Speaking", "Europe", "Last Words",
+];
+
 /* Incidents in the Life of a Slave Girl's forty-one chapter titles, TRANSCRIBED from the book's own contents
    page (djvu pp. 15–16, set in small capitals, so the case of each word is the printing's). */
 const JACOBS_TITLES = [
@@ -26718,6 +26729,531 @@ const BOOKS = {
       [/<p><br><\/p>\n/g, "", "XLIII: an empty paragraph under George's letter"],
     ],
   },
+  "washington-up-from-slavery": {
+    title: "Up from Slavery",
+    // the title page's own line under the title
+    subtitle: "An Autobiography",
+    author: "Booker T. Washington",
+    /* NO `translator`: written in English. */
+    edition: "The first edition, Doubleday, Page & Co., New York, 1901",
+    written: "1900–1901",
+    year: 1900,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Published in New York in 1901, after its serial run in the Outlook (1900–01). Booker T. Washington died
+       in 1915. So there is no copyright in it anywhere (the United States: published before 1929; elsewhere:
+       its author dead more than seventy years). The transcription is Wikisource's, of the scan
+       `Up From Slavery.djvu` (Index: Publisher "Doubleday, Page & Co.", New York, 1901, OCLC 1158086060,
+       Progress=V): every page fetched carries `pagequality level="4"`. The chapter titles are the contents
+       page's (djvu p. 16, `WASHINGTON_TITLES`). */
+    rights:
+      "Public domain worldwide. Booker T. Washington published Up from Slavery in New York in 1901 and died in " +
+      "1915. The text is the validated Wikisource transcription of the first edition, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Up_From_Slavery",
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every fact in it
+       about the book was read off this text (the Preface's Outlook and Thrasher, "1858 or 1859", Malden, the
+       salt-furnace and the coal-mine, "Booker Washington", the five hundred miles, the sidewalk in Richmond,
+       the swept room, Armstrong, July 4 1881, thirty students and one teacher, eleven hundred students and
+       twenty-three hundred acres, the Atlanta address in XIV, the Harvard degree of 1896, Windsor and Susan B.
+       Anthony, the last pages in Richmond); the later life and Du Bois's answer are the part every account of
+       him agrees on. */
+    about: [
+      "<b>Up from Slavery: An Autobiography</b> is Booker T. Washington's account of his life, from his birth " +
+        "as a slave on a plantation in Franklin County, Virginia, to the years when he was the best-known Black " +
+        "American of his day and the head of the Tuskegee Normal and Industrial Institute in Alabama, the school " +
+        "he had founded. It first ran as a series of articles in the <i>Outlook</i>, a New York weekly, and came " +
+        "out as a book in 1901. Much of it, Washington says in his Preface, was written <i>on board trains, or at " +
+        "hotels or railroad stations</i>, with the help of Max Bennett Thrasher.",
+      "He never knew his birthday — <i>the year was 1858 or 1859</i>, he writes — or his father, whom he had " +
+        "heard was a white man from a nearby plantation. Freedom came with the end of the Civil War, and the " +
+        "family moved to Malden, West Virginia, where the boy worked in a salt-furnace and then a coal-mine, and " +
+        "named himself <i>Booker Washington</i> on his first day at school. Hearing of a school for coloured " +
+        "people in Virginia, he set out for Hampton Institute, about five hundred miles away, walking and " +
+        "begging rides, and spent a night in Richmond sleeping under a board sidewalk. At Hampton he was told " +
+        "to sweep a room; he swept it three times and dusted it four, and was admitted. <i>The sweeping of that " +
+        "room was my college examination.</i> There he met General Samuel C. Armstrong, the man he admired " +
+        "above all others.",
+      "In 1881 he was sent to open a school at Tuskegee, Alabama. It began on July 4 of that year in a " +
+        "dilapidated shanty and a church, with thirty students and one teacher. Washington's idea was that his " +
+        "students should learn trades and do the school's work themselves, and the middle chapters tell how " +
+        "they cleared land, made their own bricks — after many failures — and put up their own buildings, " +
+        "while he travelled the North raising money. By the time he wrote, the school had eleven hundred " +
+        "students and twenty-three hundred acres of land.",
+      "The book's turning point is chapter XIV, the address Washington gave at the Atlanta Exposition in " +
+        "September 1895, printed there in full: <i>Cast down your bucket where you are</i>, and <i>In all things " +
+        "that are purely social we can be as separate as the fingers, yet one as the hand in all things " +
+        "essential to mutual progress.</i> It was cheered in the hall and praised in the press, and made him a national figure. " +
+        "The last chapters record the honours that followed — an honorary degree from Harvard in 1896, a " +
+        "journey to Europe in 1899 that included tea with Queen Victoria at Windsor, in a party with Susan B. " +
+        "Anthony — and the book ends in Richmond, the city where he had once slept under a sidewalk, where its " +
+        "coloured people had asked him to speak to both races. Its counsel of patience, work and property before political rights was " +
+        "answered two years later by W. E. B. Du Bois in <i>The Souls of Black Folk</i> (1903), who called the " +
+        "Atlanta speech a compromise. Washington led Tuskegee until his death there in 1915.",
+      "The text here is the first edition, published by Doubleday, Page &amp; Co. in New York in 1901, in its " +
+        "own spelling (<i>coloured</i>, <i>labour</i>): Washington's Preface and seventeen chapters, so a tab's " +
+        "number runs one ahead of the chapter's. Each chapter opens, as the book does, on a word in capitals. " +
+        "The letters and newspaper reports he quotes are given as he gives them. The book's language about race " +
+        "is that of 1900, and the speech of some Black people is spelled as he heard it. Not included: the " +
+        "portrait facing the title page, the title page, the dedication to his wife Margaret James Washington " +
+        "and his brother John H. Washington, the contents and the index.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 18 }, (_, i) => i + 1),
+    page: (n) => "Up From Slavery/" + (n === 1 ? "Preface" : "Chapter " + (n - 1)),
+    titleOf: (n) => n === 1 ? "Preface" : toRoman(n - 1) + ". " + WASHINGTON_TITLES[n - 2],
+    minChars: 1000,
+    /* The printed heads, which the tab already says: the Preface's, the half-title over chapter I, and every
+       chapter's "CHAPTER IV" and its title, each its own block (in capitals, but "Europe" and "Last Words" are
+       transcribed in lower case). XIII's printed head reads "FIVE-MINUTE"; the tab keeps the contents page's. */
+    /* THE TRANSCRIPTION'S SLIPS, READ AGAINST THE PAGE (Dec 2026). The Index says Progress=V, but the text
+       carries some two hundred keying slips — dropped words ("the attempt to educate failure", where the
+       page reads "to educate and civilize the red men at Hampton would be a failure"), wrong words ("fat
+       port"), a passage typed twice across a page break (XVII), misspellings. Found by a three-way word
+       alignment of the shipped text, Project Gutenberg's e-text 2376 and the scan's own OCR
+       (`upfromslavery02wash_djvu.txt`, the Internet Archive item this djvu was uploaded from). Gutenberg is a
+       LATER printing (it adds an Introduction and updates the figures: "fourteen hundred" students where
+       this printing has "eleven"), so it never decides alone: a row is made only where the OCR of THIS scan
+       reads the correction — 205 where the OCR and Gutenberg agree against the transcription, 25 read one by
+       one where the OCR is garbled or Gutenberg differs, two of them ("each year", the page image's
+       reading, and "white-man", unreadable) left as transcribed. The ~230 places where the transcription
+       and the OCR agree against Gutenberg are this printing's own words and are kept. Each row is the text
+       the importer caches (cleaned, before these tables), with enough context to stand once in the book. */
+    fixes: [
+      ["had only opening in", "had only openings in", "ch. 1: the transcription reads 'opening'; the scan's OCR reads the correction"],
+      ["since there was at", "since there were at", "ch. 1: the transcription reads 'was'; the scan's OCR reads the correction"],
+      ["would eat our of", "would eat out of", "ch. 1: the transcription reads 'our'; the scan's OCR reads the correction"],
+      ["that he know that", "that he knew that", "ch. 1: the transcription reads 'know'; the scan's OCR reads the correction"],
+      ["want freedom. That is", "want freedom. This is", "ch. 1: the transcription reads 'That'; the scan's OCR reads the correction"],
+      ["life upon my own", "life upon our own", "ch. 1: the transcription reads 'my'; the scan's OCR reads the correction"],
+      ["book-learning and the ownership", "book-learning and ownership", "ch. 1: words the transcription doubled or added; the scan's OCR has them"],
+      ["before the evenful day,", "before the eventful day,", "ch. 1: the transcription reads 'evenful'; the scan's OCR reads the correction"],
+      ["of other aves, I", "of other slaves, I", "ch. 1: the transcription reads 'aves,'; the scan's OCR reads the correction"],
+      ["and hear was", "and hear what was", "ch. 1: words lost in the transcription; the scan's OCR has them"],
+      ["boy as T once", "boy as I once", "ch. 2: the transcription reads 'T'; the scan's OCR reads the correction"],
+      ["what is knownvas a", "what is known as a", "ch. 2: the transcription reads 'knownvas'; the scan's OCR reads the correction"],
+      ["get much consola tion out", "get much consolation out", "ch. 2: the transcription reads 'consola tion'; the scan's OCR reads the correction"],
+      ["and eternal merit,", "and eternal that merit,", "ch. 2: words lost in the transcription; the scan's OCR has them"],
+      ["wanted absolute honestly and", "wanted absolute honesty and", "ch. 3: the transcription reads 'honestly'; the scan's OCR reads the correction"],
+      ["upon, and call it", "upon, and called it", "ch. 3: the transcription reads 'call'; the scan's OCR reads the correction"],
+      ["on a \"wild-good chase.\"", "on a \"wild-goose chase.\"", "ch. 3: the transcription reads '\"wild-good'; the scan's OCR reads the correction"],
+      ["had not though anything", "had not thought anything", "ch. 3: the transcription reads 'though'; the scan's OCR reads the correction"],
+      ["asking as whether", "asking as to whether", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["at several placed for", "at several places for", "ch. 3: the transcription reads 'placed'; the scan's OCR reads the correction"],
+      ["of these, not anything", "of these, nor anything", "ch. 3: the transcription reads 'not'; the scan's OCR reads the correction"],
+      ["my breakfast, to", "my breakfast, and it seems to me, as I remember it now, to", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["did she decided in", "did she decide in", "ch. 3: the transcription reads 'decided'; the scan's OCR reads the correction"],
+      ["by the building and", "by the buildings and", "ch. 3: the transcription reads 'building'; the scan's OCR reads the correction"],
+      ["upon me being", "upon me of being", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["have been compiled with.", "have been complied with.", "ch. 3: the transcription reads 'compiled'; the scan's OCR reads the correction"],
+      ["to push chair", "to push his chair", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["steep hill taxed", "steep hill that taxed", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["remedy the difficult, the", "remedy the difficulty, the", "ch. 3: the transcription reads 'difficult,'; the scan's OCR reads the correction"],
+      ["blowing, our ten was", "blowing, our tent was", "ch. 3: the transcription reads 'ten'; the scan's OCR reads the correction"],
+      ["any feeling despondency.", "any feeling of despondency.", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["the body health, but", "the body healthy, but", "ch. 3: the transcription reads 'health,'; the scan's OCR reads the correction"],
+      ["but in inspiriting self-respect", "but in inspiring self-respect", "ch. 3: the transcription reads 'inspiriting'; the scan's OCR reads the correction"],
+      ["need of an education.", "need of education.", "ch. 3: words the transcription doubled or added; the scan's OCR has them"],
+      ["one was prepare", "one was to prepare", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["not yet ben able", "not yet been able", "ch. 3: the transcription reads 'ben'; the scan's OCR reads the correction"],
+      ["that was a great—the noblest", "that was a great man—the noblest", "ch. 3: words lost in the transcription; the scan's OCR has them"],
+      ["end of first", "end of my first", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["the matter buying", "the matter of buying", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["in the restaurants, I", "in the restaurant, I", "ch. 4: the transcription reads 'restaurants,'; the scan's OCR reads the correction"],
+      ["over anything I", "over anything that I", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["with me every since.", "with me ever since.", "ch. 4: the transcription reads 'every'; the scan's OCR reads the correction"],
+      ["have as public", "have as a public", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["tell the store of", "tell the story of", "ch. 4: the transcription reads 'store'; the scan's OCR reads the correction"],
+      ["meal. Our clothes went", "meal. Our clothing went", "ch. 4: the transcription reads 'clothes'; the scan's OCR reads the correction"],
+      ["to Hampton, buy my", "to Hampton, but my", "ch. 4: the transcription reads 'buy'; the scan's OCR reads the correction"],
+      ["I was disappoined, except", "I was disappointed, except", "ch. 4: the transcription reads 'disappoined,'; the scan's OCR reads the correction"],
+      ["windows, dusting room, putting", "windows, dusting rooms, putting", "ch. 4: the transcription reads 'room,'; the scan's OCR reads the correction"],
+      ["for my face in", "for my race in", "ch. 4: the transcription reads 'face'; the scan's OCR reads the correction"],
+      ["unselfishness, my knowledge", "unselfishness, my first knowledge", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["borrow enough moeny with", "borrow enough money with", "ch. 4: the transcription reads 'moeny'; the scan's OCR reads the correction"],
+      ["scolded me in a", "scolded me in such a", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["of age, ot learn,", "of age, to learn,", "ch. 4: the transcription reads 'ot'; the scan's OCR reads the correction"],
+      ["ever existed almost", "ever existed is almost", "ch. 4: words lost in the transcription; the scan's OCR has them"],
+      ["all ages conditions,", "all ages and conditions,", "ch. 5: words lost in the transcription; the scan's OCR has them"],
+      ["Some of the, like", "Some of them, like", "ch. 5: the transcription reads 'the,'; the scan's OCR reads the correction"],
+      ["comfort, to work", "comfort, to take up work", "ch. 5: words lost in the transcription; the scan's OCR has them"],
+      ["over the quesiton of", "over the question of", "ch. 6: the transcription reads 'quesiton'; the scan's OCR reads the correction"],
+      ["number of person to", "number of persons to", "ch. 6: the transcription reads 'person'; the scan's OCR reads the correction"],
+      ["to educate failure.", "to educate and civilize the red men at Hampton would be a failure.", "ch. 6: words lost in the transcription; the scan's OCR has them"],
+      ["Douglass, that been", "Douglass, that you have been", "ch. 6: words lost in the transcription; the scan's OCR has them"],
+      ["be able pay", "be able to pay", "ch. 6: words lost in the transcription; the scan's OCR has them"],
+      ["Indians and the the", "Indians and the", "ch. 7: words the transcription doubled or added; the scan's OCR has them"],
+      ["from some gentleman in", "from some gentlemen in", "ch. 7: the transcription reads 'gentleman'; the scan's OCR reads the correction"],
+      ["proportion was far", "proportion was not far", "ch. 7: words lost in the transcription; the scan's OCR has them"],
+      ["is not suprassed by", "is not surpassed by", "ch. 7: the transcription reads 'suprassed'; the scan's OCR reads the correction"],
+      ["repair that, whenver it", "repair that, whenever it", "ch. 7: the transcription reads 'whenver'; the scan's OCR reads the correction"],
+      ["the people were fat port and", "the people was fat pork and", "ch. 7: the transcription reads 'were'; the scan's OCR reads the correction"],
+      ["I remember than on", "I remember that on", "ch. 7: the transcription reads 'than'; the scan's OCR reads the correction"],
+      ["when she finished", "when she had finished", "ch. 7: words lost in the transcription; the scan's OCR has them"],
+      ["about sixty year old,", "about sixty years old,", "ch. 7: the transcription reads 'year'; the scan's OCR reads the correction"],
+      ["wish my reader to", "wish my readers to", "ch. 7: the transcription reads 'reader'; the scan's OCR reads the correction"],
+      ["for its accomodation. The", "for its accommodation. The", "ch. 8: the transcription reads 'accomodation.'; the scan's OCR reads the correction"],
+      ["this new scchool had", "this new school had", "ch. 8: the transcription reads 'scchool'; the scan's OCR reads the correction"],
+      ["I have depnded constantly", "I have depended constantly", "ch. 8: the transcription reads 'depnded'; the scan's OCR reads the correction"],
+      ["plan of educaiton was,", "plan of education was,", "ch. 8: the transcription reads 'educaiton'; the scan's OCR reads the correction"],
+      ["in the preocess of", "in the process of", "ch. 8: the transcription reads 'preocess'; the scan's OCR reads the correction"],
+      ["known as coloured", "known as a coloured", "ch. 8: words lost in the transcription; the scan's OCR has them"],
+      ["for their bodes. With", "for their bodies. With", "ch. 8: the transcription reads 'bodes.'; the scan's OCR reads the correction"],
+      ["told of coloured", "told of a coloured", "ch. 8: words lost in the transcription; the scan's OCR has them"],
+      ["were in greatest", "were in the greatest", "ch. 8: words lost in the transcription; the scan's OCR has them"],
+      ["the place it we", "the place if we", "ch. 8: the transcription reads 'it'; the scan's OCR reads the correction"],
+      ["a great surprised to", "a great surprise to", "ch. 8: the transcription reads 'surprised'; the scan's OCR reads the correction"],
+      ["did not seems to", "did not seem to", "ch. 8: the transcription reads 'seems'; the scan's OCR reads the correction"],
+      ["sum of the money", "sum of money", "ch. 8: words the transcription doubled or added; the scan's OCR has them"],
+      ["for the far. She", "for the farm. She", "ch. 8: the transcription reads 'far.'; the scan's OCR reads the correction"],
+      ["I's ignorant an'poor; but,\"", "I's ignorant an' poor; but,\"", "ch. 8: the transcription reads \"an'poor;\"; the scan's OCR reads the correction"],
+      ["you to dese", "you to take dese", "ch. 8: words lost in the transcription; the scan's OCR has them"],
+      ["strong drink through it", "strong drink thought it", "ch. 9: the transcription reads 'through'; the scan's OCR reads the correction"],
+      ["it rather feely during", "it rather freely during", "ch. 9: the transcription reads 'feely'; the scan's OCR reads the correction"],
+      ["that was tree from", "that was free from", "ch. 9: the transcription reads 'tree'; the scan's OCR reads the correction"],
+      ["woman who is seventy-five", "woman who is about seventy-five", "ch. 9: the transcription reads 'is'; the scan's OCR reads the correction"],
+      ["I remember I", "I remember that I", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["it was foreign", "it was a foreign", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["made the people", "made the white people", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["was in direction", "was in the direction", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["students training agriculture.", "students training in agriculture.", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["Tuskegee have started", "Tuskegee have been started", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["deal of though to", "deal of thought to", "ch. 9: the transcription reads 'though'; the scan's OCR reads the correction"],
+      ["in various way small", "in various ways small", "ch. 9: the transcription reads 'way'; the scan's OCR reads the correction"],
+      ["volunteered to given several", "volunteered to give several", "ch. 9: the transcription reads 'given'; the scan's OCR reads the correction"],
+      ["The first gifts from", "The first gift from", "ch. 9: the transcription reads 'gifts'; the scan's OCR reads the correction"],
+      ["would be exhausted", "would be so exhausted", "ch. 9: words lost in the transcription; the scan's OCR has them"],
+      ["of Brooklyn, N. Y., who", "of Brooklyn, N.Y., who", "ch. 9: the transcription reads 'N. Y.,'; the scan's OCR reads the correction"],
+      ["describe our surprised, or", "describe our surprise, or", "ch. 9: the transcription reads 'surprised,'; the scan's OCR reads the correction"],
+      ["with satisfaction with a", "with satisfaction that a", "ch. 9: the transcription reads 'with'; the scan's OCR reads the correction"],
+      ["it is conspired that", "it is considered that", "ch. 9: the transcription reads 'conspired'; the scan's OCR reads the correction"],
+      ["My plan not", "My plan was not", "ch. 10: words lost in the transcription; the scan's OCR has them"],
+      ["more than com compensate", "more than compensate", "ch. 10: words the transcription doubled or added; the scan's OCR has them"],
+      ["in softening prejudice. The", "in softening prejudices. The", "ch. 10: the transcription reads 'prejudice.'; the scan's OCR reads the correction"],
+      ["One man my go", "One man may go", "ch. 10: the transcription reads 'my'; the scan's OCR reads the correction"],
+      ["the second of year the", "the second year of the", "ch. 10: words lost in the transcription; the scan's OCR has them"],
+      ["a satchel of any", "a satchel or any", "ch. 11: the transcription reads 'of'; the scan's OCR reads the correction"],
+      ["of providing ore rooms", "of providing more rooms", "ch. 12: the transcription reads 'ore'; the scan's OCR reads the correction"],
+      ["a larger bearding department", "a larger boarding department", "ch. 12: the transcription reads 'bearding'; the scan's OCR reads the correction"],
+      ["trades, and thes tudents would", "trades, and the students would", "ch. 12: the transcription reads 'thes tudents'; the scan's OCR reads the correction"],
+      ["far in uplifing a", "far in uplifting a", "ch. 12: the transcription reads 'uplifing'; the scan's OCR reads the correction"],
+      ["as would be of", "as would be approved of", "ch. 12: words lost in the transcription; the scan's OCR has them"],
+      ["of all denomiations in", "of all denominations in", "ch. 12: the transcription reads 'denomiations'; the scan's OCR reads the correction"],
+      ["made me Christian.", "made me a Christian.", "ch. 12: words lost in the transcription; the scan's OCR has them"],
+      ["that it was, and", "that it has, and", "ch. 12: the transcription reads 'was,'; the scan's OCR reads the correction"],
+      ["about a donzen students.", "about a dozen students.", "ch. 13: the transcription reads 'donzen'; the scan's OCR reads the correction"],
+      ["or two year of", "or two years of", "ch. 13: the transcription reads 'year'; the scan's OCR reads the correction"],
+      ["of their earning, except", "of their earnings, except", "ch. 13: the transcription reads 'earning,'; the scan's OCR reads the correction"],
+      ["say that never", "say that I never", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["no word in", "no word of abuse in", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["that she gratified,", "that she was gratified,", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["learned that is", "learned that it is", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["there is large", "there is a large", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["the community which", "the community in which", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["comfort of community", "comfort of the community", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["of a might railroad", "of a mighty railroad", "ch. 13: the transcription reads 'might'; the scan's OCR reads the correction"],
+      ["rare opportunity or me", "rare opportunity for me", "ch. 13: the transcription reads 'or'; the scan's OCR reads the correction"],
+      ["much has said", "much has been said", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["been asked he concerning", "been asked me concerning", "ch. 13: the transcription reads 'he'; the scan's OCR reads the correction"],
+      ["from prominent citizen in", "from prominent citizens in", "ch. 13: the transcription reads 'citizen'; the scan's OCR reads the correction"],
+      ["Negro mechanics. The plan", "Negro mechanics. This plan", "ch. 13: the transcription reads 'The'; the scan's OCR reads the correction"],
+      ["was large creditable.", "was large and creditable.", "ch. 13: words lost in the transcription; the scan's OCR has them"],
+      ["directors voted unianimously to", "directors voted unanimously to", "ch. 13: the transcription reads 'unianimously'; the scan's OCR reads the correction"],
+      ["South, the representative of", "South, the representatives of", "ch. 13: the transcription reads 'representative'; the scan's OCR reads the correction"],
+      ["Exposition to-morrow. I'sh sho'", "Exposition to-morrow. I'se sho'", "ch. 13: the transcription reads \"I'sh\"; the scan's OCR reads the correction"],
+      ["audience, and fair cheers", "audience, and faint cheers", "ch. 13: the transcription reads 'fair'; the scan's OCR reads the correction"],
+      ["out of curiousity, and", "out of curiosity, and", "ch. 13: the transcription reads 'curiousity,'; the scan's OCR reads the correction"],
+      ["with us to day a", "with us to-day a", "ch. 14: the transcription reads 'to day'; the scan's OCR reads the correction"],
+      ["my outward surrounding were", "my outward surroundings were", "ch. 14: the transcription reads 'surrounding'; the scan's OCR reads the correction"],
+      ["South, or one-thirds its", "South, or one-third its", "ch. 14: the transcription reads 'one-thirds'; the scan's OCR reads the correction"],
+      ["result of unindependent efforts,", "result of our independent efforts,", "ch. 14: the transcription reads 'unindependent'; the scan's OCR reads the correction"],
+      ["forest, of mind, of", "forest, of mine, of", "ch. 14: the transcription reads 'mind,'; the scan's OCR reads the correction"],
+      ["Grover Cleveland.</p>\n</blockquote>\n<p>Late I", "Grover Cleveland.</p>\n</blockquote>\n<p>Later I", "ch. 14: the transcription reads 'Late'; the scan's OCR reads the correction"],
+      ["then, both as public", "then, both at public", "ch. 14: the transcription reads 'as'; the scan's OCR reads the correction"],
+      ["are those do", "are those who do", "ch. 14: words lost in the transcription; the scan's OCR has them"],
+      ["in the Deparment of", "in the Department of", "ch. 14: the transcription reads 'Deparment'; the scan's OCR reads the correction"],
+      ["seems to be me,", "seems to me,", "ch. 14: words the transcription doubled or added; the scan's OCR has them"],
+      ["of the Audiotorium, with", "of the Auditorium, with", "ch. 15: the transcription reads 'Audiotorium,'; the scan's OCR reads the correction"],
+      ["A great should greeted", "A great shout greeted", "ch. 15: the transcription reads 'should'; the scan's OCR reads the correction"],
+      ["and I though at", "and I thought at", "ch. 15: the transcription reads 'though'; the scan's OCR reads the correction"],
+      ["be the case of", "be the cause of", "ch. 15: the transcription reads 'case'; the scan's OCR reads the correction"],
+      ["and the bset thing", "and the best thing", "ch. 15: the transcription reads 'bset'; the scan's OCR reads the correction"],
+      ["in his hear, he feel convinced", "in his heart, he feels convinced", "ch. 15: the transcription reads 'hear,'; the scan's OCR reads the correction"],
+      ["the rules of the", "the rules for the", "ch. 15: the transcription reads 'of'; the scan's OCR reads the correction"],
+      ["speaking before many of", "speaking before most of", "ch. 15: the transcription reads 'many'; the scan's OCR reads the correction"],
+      ["his speech in going", "his speech is going", "ch. 15: the transcription reads 'in'; the scan's OCR reads the correction"],
+      ["and that would", "and that it would", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["feasts that if would", "feasts that it would", "ch. 15: the transcription reads 'if'; the scan's OCR reads the correction"],
+      ["over the plat than", "over the plate than", "ch. 15: the transcription reads 'plat'; the scan's OCR reads the correction"],
+      ["speaker on his", "speaker on to his", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["the first they", "the first time they", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["the ex-slaveholding stats. Each", "the ex-slaveholding states. Each", "ch. 15: the transcription reads 'stats.'; the scan's OCR reads the correction"],
+      ["deceived by signs", "deceived by mere signs", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["I have takes pains", "I have taken pains", "ch. 15: the transcription reads 'takes'; the scan's OCR reads the correction"],
+      ["the race in constantly", "the race is constantly", "ch. 15: the transcription reads 'in'; the scan's OCR reads the correction"],
+      ["Roger Wolcott, the Governor", "Roger Wolcott, then Governor", "ch. 15: the transcription reads 'the'; the scan's OCR reads the correction"],
+      ["words of mind could", "words of mine could", "ch. 15: the transcription reads 'mind'; the scan's OCR reads the correction"],
+      ["his strong and thought", "his strong thought", "ch. 15: words the transcription doubled or added; the scan's OCR has them"],
+      ["of the Fifty-fouther, who,", "of the Fifty-fourth, who,", "ch. 15: the transcription reads 'Fifty-fouther,'; the scan's OCR reads the correction"],
+      ["a good man satisfactory", "a good many satisfactory", "ch. 15: the transcription reads 'man'; the scan's OCR reads the correction"],
+      ["rather sensational demonstration in", "rather sensational demonstrations in", "ch. 15: the transcription reads 'demonstration'; the scan's OCR reads the correction"],
+      ["seen or experience anything", "seen or experienced anything", "ch. 15: the transcription reads 'experience'; the scan's OCR reads the correction"],
+      ["evening, were Rabbit Emil", "evening, were Rabbi Emil", "ch. 15: the transcription reads 'Rabbit'; the scan's OCR reads the correction"],
+      ["lips of Norther soldier", "lips of Northern soldier", "ch. 15: the transcription reads 'Norther'; the scan's OCR reads the correction"],
+      ["and most sensation enthusiasm", "and most sensational enthusiasm", "ch. 15: the transcription reads 'sensation'; the scan's OCR reads the correction"],
+      ["was almost indescribably.</p>\n<p>One", "was almost indescribable.</p>\n<p>One", "ch. 15: the transcription reads 'indescribably.'; the scan's OCR reads the correction"],
+      ["out of the race", "out of race", "ch. 15: words the transcription doubled or added; the scan's OCR has them"],
+      ["and is comprised of", "and is composed of", "ch. 15: the transcription reads 'comprised'; the scan's OCR reads the correction"],
+      ["room were brought from", "room were bought from", "ch. 15: the transcription reads 'brought'; the scan's OCR reads the correction"],
+      ["weak, and nor performing", "weak, and not performing", "ch. 15: the transcription reads 'nor'; the scan's OCR reads the correction"],
+      ["get rest of the", "get rest on the", "ch. 15: the transcription reads 'of'; the scan's OCR reads the correction"],
+      ["lose sight o the", "lose sight of the", "ch. 15: the transcription reads 'o'; the scan's OCR reads the correction"],
+      ["enjoy nature to", "enjoy nature and to", "ch. 15: words lost in the transcription; the scan's OCR has them"],
+      ["Fisk University, Nashville,", "Fisk University, in Nashville,", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["me in casual", "me in a casual", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["to go Europe", "to go to Europe", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["in South Framinghan, Mass.,", "in South Framingham, Mass.,", "ch. 16: the transcription reads 'Framinghan,'; the scan's OCR reads the correction"],
+      ["in order than I", "in order that I", "ch. 16: the transcription reads 'than'; the scan's OCR reads the correction"],
+      ["feeling which possession", "feeling which took possession", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["of the text days'", "of the ten days'", "ch. 16: the transcription reads 'text'; the scan's OCR reads the correction"],
+      ["I really ways. These", "I really was. These", "ch. 16: the transcription reads 'ways.'; the scan's OCR reads the correction"],
+      ["saw the pictures for", "saw the picture for", "ch. 16: the transcription reads 'pictures'; the scan's OCR reads the correction"],
+      ["than I have ever", "than I had ever", "ch. 16: the transcription reads 'have'; the scan's OCR reads the correction"],
+      ["Hon. Joseph Coate, and", "Hon. Joseph Choate, and", "ch. 16: the transcription reads 'Coate,'; the scan's OCR reads the correction"],
+      ["lasting or satisfactory.", "lasting or so satisfactory.", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["sought us for", "sought us out for", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["especially interested Mr.", "especially interested in Mr.", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["during his firs or", "during his first or", "ch. 16: the transcription reads 'firs'; the scan's OCR reads the correction"],
+      ["so much your", "so much by your", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["and render that we were not permitted to hear you and render some", "and render some", "ch. 16: words the transcription doubled or added; the scan's OCR has them"],
+      ["races of community", "races of the community", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["presided over the", "presided over by the", "ch. 16: words lost in the transcription; the scan's OCR has them"],
+      ["me, during the visit,", "me, during this visit,", "ch. 17: the transcription reads 'the'; the scan's OCR reads the correction"],
+      ["not be wanted in", "not be wanting in", "ch. 17: the transcription reads 'wanted'; the scan's OCR reads the correction"],
+      ["Hollis B. Frissel, now", "Hollis B. Frissell, now", "ch. 17: the transcription reads 'Frissel,'; the scan's OCR reads the correction"],
+      ["the greatest surprised that", "the greatest surprise that", "ch. 17: the transcription reads 'surprised'; the scan's OCR reads the correction"],
+      ["sitting on veranda", "sitting on the veranda", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["with this litter in", "with this letter in", "ch. 17: the transcription reads 'litter'; the scan's OCR reads the correction"],
+      ["in the coal-min, the", "in the coal-mine, the", "ch. 17: the transcription reads 'coal-min,'; the scan's OCR reads the correction"],
+      ["genius and broad", "genius and a broad", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["in any many, whether", "in any man, whether", "ch. 17: the transcription reads 'many,'; the scan's OCR reads the correction"],
+      ["New England college, confers", "New England colleges, confers", "ch. 17: the transcription reads 'college,'; the scan's OCR reads the correction"],
+      ["of all kind, with", "of all kinds, with", "ch. 17: the transcription reads 'kind,'; the scan's OCR reads the correction"],
+      ["deeply as visit", "deeply as the visit", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["in a general manner.", "in a generous manner.", "ch. 17: the transcription reads 'general'; the scan's OCR reads the correction"],
+      ["stalk of sugar-can with", "stalk of sugar-cane with", "ch. 17: the transcription reads 'sugar-can'; the scan's OCR reads the correction"],
+      ["President returned the Washington", "President returned to Washington", "ch. 17: the transcription reads 'the'; the scan's OCR reads the correction"],
+      ["of land, over sever hundred of", "of land, over seven hundred of", "ch. 17: the transcription reads 'over sever hundred'; the scan's OCR reads the correction"],
+      ["building.</p><p>There was in", "building.</p><p>There are in", "ch. 17: the transcription reads 'was'; the scan's OCR reads the correction"],
+      ["the buildings not the", "the buildings nor the", "ch. 17: the transcription reads 'not'; the scan's OCR reads the correction"],
+      ["skill and love", "skill and the love", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["at present at $215,000, the", "at present is $215,000, the", "ch. 17: the transcription reads 'at $215,000,'; the scan's OCR reads the correction"],
+      ["The great merit", "The great human law that in the end recognizes and rewards merit", "ch. 17: words lost in the transcription; the scan's OCR has them"],
+      ["<p>4 A.M., rising bell", "<p>5 A.M., rising bell", "ch. 17: the transcription reads '4'; the scan's OCR reads the correction"],
+      ["One day day, when we", "One day, when we", "ch. 9: the transcription doubles the word; the scan's OCR reads it once"],
+      ["the audi- ence from", "the audience from", "ch. 15: the printed line-break hyphen of a newspaper report, kept in the transcription"],
+      ["splendid com- mon sense", "splendid common sense", "ch. 17: the printed line-break hyphen of a newspaper report, kept in the transcription"],
+    ],
+    dropHeads: [/^PREFACE$/, /^UP FROM SLAVERY$/, /^CHAPTER [IVX]+$/, /^[A-Z][A-Z' ,-]+$/, /^Europe$/, /^Last Words$/],
+    reFixes: [
+      /* RIGHT-ALIGNED LINES — the date lines, closings and signatures of the letters Washington copies in
+         (his own to Carnegie in XII, Cleveland's and Gilman's in XIV, Creelman's dateline in XV, his son
+         Baker's and the Charleston invitations in XVI, Eliot's and the White House's in XVII) — arrive as
+         blocks, i.e. blockquotes, which would read as quotations: set as plain lines (the Douglass entry's two
+         rows). The two quoted verses (Whittier in XIV, the Battle Hymn in XV) stay blocks. */
+      [/<blockquote>\n(?=<p>(?:December 15, 1900\.|Yours truly,|Booker T\. Washington, Principal\.|Gray Gables, Buzzard's Bay, Mass\.,<br>October 6, 1895\.|Yours very truly,|Grover Cleveland\.|Johns Hopkins University, Baltimore,|President's Office, September 30, 1895|D\. C\. Gilman\.|Atlanta, September 18|Tuskegee, Alabama\.|Baker\.|Charleston, W\. Va\., May 16, 1899|By W\. Herman Smith, Mayor\.|Yours very respectfully,|Harvard University, Cambridge, May 28, 1896|Very truly yours,|Charles W\. Eliot\.|Executive Mansion, Washington, Dec\. 23, 1899|Very sincerely yours,|John Addison Porter,|Secretary to the President\.)<\/p>\n<\/blockquote>)/g, "",
+       "a right-aligned date, closing or signature: unwrap it (the opening tag)"],
+      [/(?<=<p>(?:December 15, 1900\.|Yours truly,|Booker T\. Washington, Principal\.|Gray Gables, Buzzard's Bay, Mass\.,<br>October 6, 1895\.|Yours very truly,|Grover Cleveland\.|Johns Hopkins University, Baltimore,|President's Office, September 30, 1895|D\. C\. Gilman\.|Atlanta, September 18|Tuskegee, Alabama\.|Baker\.|Charleston, W\. Va\., May 16, 1899|By W\. Herman Smith, Mayor\.|Yours very respectfully,|Harvard University, Cambridge, May 28, 1896|Very truly yours,|Charles W\. Eliot\.|Executive Mansion, Washington, Dec\. 23, 1899|Very sincerely yours,|John Addison Porter,|Secretary to the President\.)<\/p>)\n<\/blockquote>/g, "",
+       "a right-aligned date, closing or signature: unwrap it (the closing tag)"],
+      /* Three such lines in XVI arrive as blocks with no paragraph inside: make each a paragraph. */
+      [/<blockquote>(?=(?:Your son,|We are,|Very truly yours,)<\/blockquote>)/g, "<p>",
+       "a bare right-aligned closing: open it as a paragraph"],
+      [/(?<=<p>(?:Your son,|We are,|Very truly yours,))<\/blockquote>/g, "</p>",
+       "a bare right-aligned closing: close it as a paragraph"],
+      /* The Charleston citizens' signatures in XVI, one list set right across a page break, arrive as two
+         blocks (the first bare): one paragraph. */
+      [/<blockquote>(?=The Charleston <i>Daily Gazette<\/i>)/g, "<p>", "the Charleston signatories: open one paragraph"],
+      [/(?<=Kanawha National Bank; ?)<\/blockquote>\n<blockquote>\n<p>(?=Ed\. Reid)/g, "",
+       "the Charleston signatories: join the two halves across the page break"],
+      [/(?<=and many others\.<\/p>)\n<\/blockquote>/g, "", "the Charleston signatories: close the paragraph"],
+      /* Two scan pages (in XII and XVII) are transcribed with the printed line ends kept; inside a paragraph
+         they are spaces. */
+      [/(?<=[A-Za-z0-9,;.:'"—-])\n(?=[A-Za-z0-9"'(])/g, " ", "a printed line end kept inside a paragraph: a space"],
+    ],
+  },
+  "thoreau-walden": {
+    title: "Walden",
+    // the title page's full title
+    subtitle: "Or, Life in the Woods",
+    author: "Henry David Thoreau",
+    /* NO `translator`: written in English. */
+    edition: "The first edition, Ticknor and Fields, Boston, 1854",
+    // begun at the pond (he moved there in July 1845; the drafts are dated from 1846) and published in August 1854
+    written: "1846–1854",
+    year: 1846,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Thoreau published Walden in Boston in August 1854 and died in 1862. There is no copyright in it anywhere.
+       The transcription is Wikisource's `Walden (1854) Thoreau`, of the scan `Walden, or, Life in the Woods.djvu`
+       (Ticknor and Fields, Boston, 1854), and VALIDATED: the index is marked done (Progress=T, February 2019) and
+       every page fetched carries `data-page-quality="4"`. One subpage per chapter, eighteen, titled from the contents
+       page (p. 3). No notes. Its spellings are the printing's own ("neighbor", "labor") and are left. The plate
+       facing p. 307 (the plan of the pond) is not taken. */
+    rights:
+      "Public domain worldwide. Henry David Thoreau published Walden in Boston in 1854 and died in 1862. The text " +
+      "is the validated Wikisource transcription of the first edition, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Walden_(1854)_Thoreau",
+
+    /* THE FRONT MATTER — chapter 0. The dates of the stay, the jail and the survey are the book's own (II, VIII, XVI,
+       XVII) and every quotation was found in this text; Thoreau's life, the essay of 1849 and the publisher are the
+       part every account agrees on. Sales figures and the book's later fame are left out. */
+    about: [
+      "<b>Walden; or, Life in the Woods</b> is Henry David Thoreau's account of the two years and two months he " +
+        "lived alone in a one-room house he built himself on the shore of Walden Pond, a mile and a half south of " +
+        "the village of Concord, Massachusetts, on land owned by his friend Ralph Waldo Emerson. He moved in, " +
+        "as he says, <i>by accident</i> on Independence Day, the fourth of July, 1845, and finally left on " +
+        "6 September 1847. The book was written and rewritten over the years after, and published in Boston in 1854.",
+      "It is not a diary. Thoreau puts <i>the experience of two years into one</i>, so that the chapters run from " +
+        "building the house in spring and summer through autumn and the frozen pond of winter to the thaw of " +
+        "<i>Spring</i>, followed by a <i>Conclusion</i>. The long first chapter, <i>Economy</i>, answers the " +
+        "questions his townsmen asked — what he ate, whether he was lonely, what it cost — with an account to the " +
+        "half-cent of what the house came to (<i>$28.12½</i>) and what he grew and spent, and with an attack on the " +
+        "way his neighbours live: <i>The mass of men lead lives of quiet desperation.</i> <i>Where I Lived, and " +
+        "What I Lived For</i> gives his reason: <i>I went to the woods because I wished to live deliberately, to " +
+        "front only the essential facts of life</i>.",
+      "The rest moves between argument and close watching. There are chapters on reading the classics, on the " +
+        "sounds of the woods and of the railroad that passed along the pond, on solitude and visitors, on hoeing " +
+        "his beans, on the ponds themselves, on an Irish labourer's family at Baker Farm, on hunting, diet and " +
+        "chastity in <i>Higher Laws</i>, a war between red and black ants in <i>Brute Neighbors</i>, the ice and " +
+        "the animals of winter, and the sand and clay flowing down a railroad cut in the thaw. In <i>The Village</i> " +
+        "he records that he was put in jail for a night because he would not pay a tax to <i>the state which buys " +
+        "and sells men, women, and children</i>; in <i>The Pond in Winter</i> he sounds the pond through the ice " +
+        "and finds its greatest depth <i>exactly one hundred and two feet</i>, against the local belief that it " +
+        "had no bottom. The book ends on its most quoted counsel, that a man out of step with his companions " +
+        "<i>hears a different drummer</i>.",
+      "Thoreau was born in Concord in 1817, studied at Harvard, and worked as a teacher, a pencil-maker in his " +
+        "family's business, a surveyor and a lecturer. He belonged to the circle of the Transcendentalists around " +
+        "Emerson. At the pond he wrote his first book, <i>A Week on the Concord and Merrimack Rivers</i> (1849); " +
+        "the night in jail became the lecture published in 1849 as <i>Resistance to Civil Government</i>, later " +
+        "known as <i>Civil Disobedience</i>. He died of tuberculosis in Concord in 1862.",
+      "The text here is the first edition, published by Ticknor and Fields of Boston in 1854, in its own American " +
+        "spelling (<i>neighbor</i>, <i>labor</i>). The chapter titles are the book's own. Thoreau's accounts in " +
+        "<i>Economy</i> are given as tables, every figure the printing's. Not included: the title page, with its " +
+        "motto from <i>Where I Lived</i> (<i>I do not propose to write an ode to dejection…</i>), the table of " +
+        "contents, and the plate of Thoreau's plan of the pond.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 18 }, (_, i) => i + 1),
+    titleOf: (n) => [
+      "Economy",
+      "Where I Lived, and What I Lived For",
+      "Reading",
+      "Sounds",
+      "Solitude",
+      "Visitors",
+      "The Bean-Field",
+      "The Village",
+      "The Ponds",
+      "Baker Farm",
+      "Higher Laws",
+      "Brute Neighbors",
+      "House-Warming",
+      "Former Inhabitants; and Winter Visitors",
+      "Winter Animals",
+      "The Pond in Winter",
+      "Spring",
+      "Conclusion",
+    ][n - 1],
+    // the wiki's subpages are named by the contents' titles, two of them spelled differently from the title case above
+    page: (n) => "Walden (1854) Thoreau/" + [
+      "Economy", "Where I Lived, and What I Lived for", "Reading", "Sounds", "Solitude", "Visitors",
+      "The Bean-Field", "The Village", "The Ponds", "Baker Farm", "Higher Laws", "Brute Neighbors",
+      "House-Warming", "Former Inhabitants; and Winter Visitors", "Winter Animals", "The Pond in Winter",
+      "Spring", "Conclusion",
+    ][n - 1],
+    minChars: 3000,
+    /* Each chapter's printed head (its title in capitals, over a short rule, which the tab already says). They
+       arrive as centred blocks, i.e. blockquotes. Matched whole, so the heads of Carew's poem in Economy
+       ("COMPLEMENTAL VERSES.", "THE PRETENSIONS OF POVERTY.") are kept. dropHeads reaches only the head of a
+       chapter, so the "THE END." under the Conclusion is a reFixes row below. */
+    dropHeads: [
+      /^(?:ECONOMY|WHERE I LIVED, AND WHAT I LIVED FOR|READING|SOUNDS|SOLITUDE|VISITORS|THE BEAN-FIELD|THE VILLAGE|THE PONDS|BAKER FARM|HIGHER LAWS|BRUTE NEIGHBORS|HOUSE-WARMING|FORMER INHABITANTS; AND WINTER VISITORS|WINTER ANIMALS|THE POND IN WINTER|SPRING|CONCLUSION)\.?$/,
+      /^—+$/,
+    ],
+    /* THE SIX ACCOUNTS IN ECONOMY (the house, the farm, the food, the clothing, the year, the income) are set in
+       the printing as columns with dot leaders; the transcription keeps each as lines of text in a centred block,
+       which the reader would run together into one line. Each is rebuilt as a `bk-table` (the Treaty of
+       Versailles' class): item, sum, Thoreau's remark. Every word and figure is the transcription's; only the dot
+       leaders, the rules above a total and the punctuation that ran the sum on into the sentence are left out. */
+    reFixes: (() => {
+      const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const AMT = /^(.*?)[,.\s]*?\s(\$?\d+[ .]\d+[½¾]?|\$?\d+ \d)(?=[,.]?(?:\s|$))[,.]?\s*(.*)$/;
+      const row = (l) => {
+        const m = l.match(/^(\$\d+ \d+[½¾]?)[,.]?$/) ? ["", "", l.replace(/[,.]$/, ""), ""] : l.match(AMT);
+        if (!m) return "<tr><td colspan=\"3\">" + l + "</td></tr>";
+        return "<tr><td>" + m[1].replace(/[,.\s]+$/, "") + "</td><td>" + m[2] + "</td><td>" + m[3] + "</td></tr>";
+      };
+      const table = (lines) => '<div class="bk-table"><table>' +
+        lines.filter((l) => !/^-+$/.test(l)).map(row).join("") + "</table></div>";
+      const frac = (x) => x.replace(/ \u2060(\d+)\+1\/2\u2060/g, " $1½");
+      // item, sum, item, sum …; a sum may carry a remark after a comma ("7 50, Too much.")
+      const pairs = (lines) => '<div class="bk-table"><table>' + lines.reduce((acc, l, i) => {
+        if (i % 2) {
+          const m = frac(l).match(/^(\$?\d+ [\d½]+)(?:, (.*))?$/);
+          acc.push("<tr><td>" + lines[i - 1].replace(/,$/, "") + "</td><td>" + m[1] + "</td><td>" + (m[2] || "") + "</td></tr>");
+        }
+        return acc;
+      }, []).join("") + "</table></div>";
+      const BEAN_OUT = ["For a hoe,", "$0 54", "Ploughing, harrowing, and furrowing,", "7 50, Too much.", "Beans for seed,",
+        "3 \u206012+1/2\u2060", "Potatoes for seed,", "1 33", "Peas for seed,", "0 40", "Turnip seed,", "0 06",
+        "White line for crow fence,", "0 02", "Horse cultivator and boy three hours,", "1 00", "Horse and cart to get crop,",
+        "0 75", "In all,", "$14 \u206072+1/2\u2060"];
+      const BEAN_IN = ["Nine bushels and twelve quarts of beans sold,", "$16 94", "Five bushels large potatoes,", "2 50",
+        "Nine bushels small,", "2 25", "Grass,", "1 00", "Stalks,", "0 75", "In all,", "$23 44"];
+      return [
+        ["Boards,............................ $8 03½, mostly shanty boards.", "Refuse shingles for roof and sides, 4 00",
+          "Laths,............................. 1 25", "Two second-hand windows with glass, 2 43",
+          "One thousand old brick,............ 4 00", "Two casks of lime,................. 2 40 That was high.",
+          "Hair,.............................. 0 31 More than I needed.", "Mantle-tree iron,.................. 0 15",
+          "Nails,............................. 3 90", "Hinges and screws,................. 0 14",
+          "Latch,............................. 0 10", "Chalk,............................. 0 01",
+          "Transportation,.................... 1 40 I carried a good part on my back.", "-----",
+          "In all,..................... $28.12½"],
+        ["$23 44.", "Deducting the outgoes,... 14 72½", "-------", "There are left,.......... $8 71½,"],
+        ["Rice,.......... $1 73½", "Molasses,...... 1 73 Cheapest form of the saccharine.", "Rye meal,...... 1 04¾",
+          "Indian meal,... 0 99¾ Cheaper than rye.", "Pork,.......... 0 22", "All experiments which failed:",
+          "Flour,......... 0 88 Costs more than Indian meal, both money and trouble.", "Sugar,......... 0 80",
+          "Lard,.......... 0 65", "Apples,........ 0 25", "Dried apple,... 0 22", "Sweet potatoes, 0 10",
+          "One pumpkin,... 0 6", "One watermelon, 0 2", "Salt,.......... 0 3"],
+        ["$8 40¾", "Oil and some household utensils,..... 2 00"],
+        ["House,.............................. $28 12½", "Farm one year,...................... 14 72½",
+          "Food eight months,.................. 8 74", "Clothing, &amp;c., eight months,........ 8 40¾",
+          "Oil, &amp;c., eight months,............. 2 00", "-------", "In all,............................. $61 99¾"],
+        ["$23 44", "Earned by day-labor,........ 13 34", "------", "In all,..................... $36 78,"],
+      ].map((lines, i) => [new RegExp(esc("<blockquote>\n" + lines.join("\n") + "\n</blockquote>"), "g"), table(lines),
+        "Economy: account " + (i + 1) + " of 6 made a table"]).concat([
+        /* THE TWO ACCOUNTS IN THE BEAN-FIELD (the outgoes, the income) arrive as bare lines between paragraphs, item and
+           sum alternating, the halves of a cent as {{frac}} ("3 ⁠12+1/2⁠"), which is the printing's "12½". Made tables
+           the same way; the line under the income that runs on into prose is given back its paragraph. */
+        [new RegExp(esc("my outgoes were,—</p>\n" + BEAN_OUT.join("\n") + "\n<p>"), "g"),
+          "my outgoes were,—</p>\n" + pairs(BEAN_OUT) + "\n<p>", "The Bean-Field: the outgoes made a table"],
+        [new RegExp(esc("oportet,) from</p>\n" + BEAN_IN.join("\n") + "\nLeaving a pecuniary profit, as I have elsewhere said, of $8 \u206071+1/2\u2060.\n<p>"), "g"),
+          "oportet,) from</p>\n" + pairs(BEAN_IN) + "\n<p>Leaving a pecuniary profit, as I have elsewhere said, of $8 71½.</p>\n<p>",
+          "The Bean-Field: the income made a table"],
+        /* A paragraph the wiki opened without a <p> (no blank line above it) and ran into the quotation after it: given
+           its <p> and closed before the quotation, or the reader's wrap of loose text stops at its first <i>. */
+        [/this means\.<\/p>\nThis further experience/g, "this means.</p>\n<p>This further experience",
+          "The Bean-Field: a paragraph opened"],
+        [/on the ground:— <blockquote>/g, "on the ground:—</p>\n<blockquote>", "The Bean-Field: the same paragraph closed before its quotation"],
+        /* The plate facing p. 307 (the plan of the pond) is not taken; its lithographer's line stays behind. */
+        [/<i>S\. W\. Chandler &amp; Bro\. Lith\. 204 Wash<sup>n<\/sup> St\. Boston<\/i>\n<i>To face page 307\.<\/i>\n/g, "",
+          "The Pond in Winter: the plate's credit lines"],
+        // the row of stars marking an omission in the verse stands on its own line, as printed
+        [/disaforested his mind!\n\*\*\*\*\*\n/g, "disaforested his mind!<br>\n*****<br>\n",
+          "Higher Laws: the omission's stars on their own line"],
+        [/<\/p>\n<blockquote>\n<p>THE END\.<\/p>\n<\/blockquote>$/g, "</p>", "Conclusion: the closing \"THE END.\""],
+      ]);
+    })(),
+  },
   "sinclair-jungle": {
     title: "The Jungle",
     author: "Upton Sinclair",
@@ -26795,6 +27331,116 @@ const BOOKS = {
       [/\n?<blockquote>\n<p>the end<\/p>\n<\/blockquote>\s*$/g, "", "XXXI: the printed THE END"],
       // the blank line the transcription sets above the Lithuanian song in chapter I
       [/<blockquote><br>\n/g, "<blockquote>\n", "I: a block opening on a blank line"],
+    ],
+  },
+  "dubois-souls-of-black-folk": {
+    title: "The Souls of Black Folk",
+    // the title page's own line under the title
+    subtitle: "Essays and Sketches",
+    author: "W. E. B. Du Bois",
+    /* NO `translator`: written in English. */
+    edition: "The second edition, A. C. McClurg & Co., Chicago, 1903",
+    written: "1897–1903",
+    year: 1897,
+    /* ---------- THE LICENCE, AND A LIMIT TO STATE ----------
+       Published in Chicago on 18 April 1903 (the copyright page: "Published April 18, 1903 / Second edition June 1,
+       1903"), so it is public domain in the United States. Du Bois died in Accra on 27 August 1963: where the term is
+       the author's life plus seventy years the book stays in copyright until the end of 2033, and the rights line
+       says so, as the Art of War's does for Giles. The transcription is Wikisource's `The Souls of Black Folk (2nd ed)`,
+       the transclusion of `Index:The Souls of Black Folk (2nd ed).djvu`, and VALIDATED (Progress=V; every page of the
+       sixteen sections fetched carries `data-page-quality="4"`). The first edition is on Wikisource only as a link to
+       an outside scan. Sixteen sections — the Forethought, the fourteen chapters and the After-thought — so a tab's
+       number runs one ahead of the chapter's. No notes in the printing. */
+    rights:
+      "Public domain in the United States: W. E. B. Du Bois published The Souls of Black Folk in Chicago in 1903. " +
+      "He died in 1963, so where the term is the author's life plus seventy years the book remains in copyright " +
+      "until 2034. The text is the validated Wikisource transcription of the second edition (June 1903), from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/The_Souls_of_Black_Folk_(2nd_ed)",
+
+    /* THE FRONT MATTER — chapter 0. What each chapter does is read off this text and its Forethought; the magazines
+       are the Forethought's list; the dedication is the printed page's (djvu page 11). Du Bois's life is the part every
+       account agrees on. The changes he made for the edition of 1953 are seen in Project Gutenberg 408, which carries
+       them (the Russian Jew of VII becomes "a foreigner"); they are named only in general. */
+    about: [
+      "<b>The Souls of Black Folk: Essays and Sketches</b> is a book of fourteen essays on the lives of Black " +
+        "Americans forty years after emancipation, by the historian and sociologist W. E. B. Du Bois, published in " +
+        "Chicago in April 1903. Its Forethought states the theme in a sentence much quoted since: " +
+        "<i>the problem of the Twentieth Century is the problem of the color-line</i>. Several of the essays had " +
+        "appeared in magazines, among them <i>The Atlantic Monthly</i>, and were revised and extended for the book.",
+      "The first chapter gives the book its two great images: the <i>Veil</i> that divides Black and white America, " +
+        "and the <i>double-consciousness</i> of living behind it, <i>this sense of always looking at one's self " +
+        "through the eyes of others</i>. Then come the history of the Freedmen's Bureau after the Civil War, and " +
+        "<i>Of Mr. Booker T. Washington and Others</i>, which praises Washington's work and rejects his bargain, set out in a speech at Atlanta in 1895, of industrial " +
+        "training and silence on civil and political rights. Du Bois remembers a summer teaching in a country " +
+        "school in Tennessee while a student at Fisk University, warns Atlanta against the worship of money, and " +
+        "argues that Black Americans need colleges as well as trade schools.",
+      "Two chapters travel through Dougherty County in the Black Belt of Georgia, among the sharecroppers of the " +
+        "cotton country; one weighs the relations of Black and white in the South. Then, in his own words, he steps " +
+        "within the Veil: the Black church and its music, the death of his infant son, a portrait of the priest " +
+        "Alexander Crummell, a short story, <i>Of the Coming of John</i>, and a last chapter on the spirituals he " +
+        "calls the Sorrow Songs, <i>the only American music which welled up from black souls in the dark past</i>. " +
+        "Every chapter opens on a verse epigraph and a bar of one of those songs. The book is dedicated <i>To " +
+        "Burghardt and Yolande, the Lost and the Found</i>, his son and his daughter.",
+      "Du Bois was born in Great Barrington, Massachusetts, in 1868. He studied at Fisk and at Harvard, where in 1895 " +
+        "he became the first Black American to take a doctorate, and he wrote this book as a professor at Atlanta " +
+        "University. In 1905 he helped to found the Niagara Movement, and in 1909 the National Association for the " +
+        "Advancement of Colored People, whose magazine, <i>The Crisis</i>, he edited from 1910 to 1934. He moved to " +
+        "Ghana in 1961 and died in Accra on 27 August 1963, the day before the March on Washington.",
+      "The text here is the second edition, printed by A. C. McClurg & Co. of Chicago on 1 June 1903, six weeks after " +
+        "the first, in its own spelling (<i>color</i>, <i>coöperation</i>, <i>to-day</i>). It is given in the book's " +
+        "own order: the Forethought, the fourteen chapters and a closing prayer, the After-thought, so a tab's " +
+        "number runs one ahead of the chapter's. A few passages Du Bois changed for an edition of 1953 stand here as " +
+        "he first printed them. The book's language is that of 1903, including <i>Negro</i> throughout and, in the " +
+        "mouths of white Southerners, a slur. Not included: the title page, the dedication, the contents and the " +
+        "music, a bar of which stands before each chapter in print; where one of the four bars inside the last " +
+        "chapter has words, the words are given.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 16 }, (_, i) => i + 1),
+    page: (n) => "The Souls of Black Folk (2nd ed)/" +
+      (n === 1 ? "The Forethought" : n === 16 ? "The After-thought" : "Chapter " + (n - 1)),
+    // the contents page, "Herein is Written" (small capitals there; the case is the printing's own)
+    titleOf: (n) => n === 1 ? "The Forethought" : n === 16 ? "The After-thought" : toRoman(n - 1) + ". " + [
+      "Of Our Spiritual Strivings",
+      "Of the Dawn of Freedom",
+      "Of Mr. Booker T. Washington and Others",
+      "Of the Meaning of Progress",
+      "Of the Wings of Atalanta",
+      "Of the Training of Black Men",
+      "Of the Black Belt",
+      "Of the Quest of the Golden Fleece",
+      "Of the Sons of Master and Man",
+      "Of the Faith of the Fathers",
+      "Of the Passing of the First-Born",
+      "Of Alexander Crummell",
+      "Of the Coming of John",
+      "Of the Sorrow Songs",
+    ][n - 2],
+    // the After-thought is one printed page
+    minChars: 500,
+    /* The printed head of every section, which the tab already says: the Forethought's and the After-thought's
+       title, and each chapter's numeral over its title in capitals (chapter I's under the half-title "THE SOULS OF
+       BLACK FOLK"). One centred block each. */
+    dropHeads: [/^The Forethought$/, /^THE AFTER-THOUGHT$/, /^(?:THE SOULS OF BLACK FOLK )?[IVX]+ OF [A-Z][A-Z. -]+$/],
+    /* THE BAR OF A SORROW SONG under every chapter's epigraph, and four more inside chapter XIV: see `dropScores` in
+       cleanBody (the words of a bar that has them are kept). The front matter says the music is not reproduced. */
+    dropScores: true,
+    reFixes: [
+      /* Two epigraphs (III's Byron, X's Fiona Macleod) mark lines left out with a row of asterisks, typed on a line of
+         its own with no break either side, so it ran into the verse. */
+      [/(?<!<br>)\n((?:&#42;|\*){8})\n/g, "<br>\n$1<br>\n", "an epigraph's row of asterisks, on a line of its own"],
+      /* The After-thought's prayer ends on the book's last words, "THE END", set as a small centred line under it:
+         a block, i.e. a quotation, which it is not. */
+      [/<blockquote>\n<p><i>THE END<\/i><\/p>\n<\/blockquote>\s*$/g, "<p><i>THE END</i></p>", "the After-thought's closing line"],
+      // the Forethought's signature, a right-aligned line: a block, i.e. a quotation, which it is not
+      [/<blockquote>\n<p>W\. E\. B\. Du B\.<\/p>\n<\/blockquote>\n/g, "<p>W. E. B. Du B.</p>\n", "the Forethought's signature"],
+      /* THE WORDS OF TWO OF XIV's BARS, as `dropScores` joined their syllables. In the last, "traveller" is set
+         "trav -- el ler" twice and "trav el ler" once (a syllable mark left out of the LilyPond, two out of the
+         third), so the joiner made "travel ler" and "trav el ler". In "Poor Rosy", "shall -- a -- be" is three
+         syllables of one sung phrase, which the joiner ran together; the hyphens are kept as the score sets them. */
+      [/\btrav ?el ler\b/g, "traveller", "XIV: the last bar's words, a syllable mark missing in its LilyPond"],
+      [/Heav'n shallabe my home/g, "Heav'n shall-a-be my home", "XIV: Poor Rosy's words, three syllables run together"],
     ],
   },
   "lewis-clark-journals": {
@@ -27025,6 +27671,77 @@ const BOOKS = {
     dropTail: [/^Providence ?: Printed and Sold by John Carter ?\.$/],
     // the FINIS printed inside the text and the Addition's two tables — see painePrep
     prep: "paine",
+  },
+
+  "thoreau-civil-disobedience": {
+    /* THE TITLE READERS KNOW, AND THE ONE THOREAU PRINTED. The essay appeared in 1849 as "Resistance to Civil
+       Government"; "Civil Disobedience" is the title of the posthumous reprint of 1866 (A Yankee in Canada,
+       with Anti-Slavery and Reform Papers). The tile carries the familiar title, the subtitle and the part
+       the printed one, and the front matter says which is which. */
+    title: "Civil Disobedience",
+    subtitle: "Resistance to Civil Government",
+    author: "Henry David Thoreau",
+    /* NO `translator`: written in English. */
+    edition: "Æsthetic Papers, ed. Elizabeth P. Peabody, Boston and New York, 1849",
+    written: "1849",
+    year: 1849,
+    /* ---------- WHY THIS TEXT ----------
+       Wikisource's `Civil Disobedience` is a versions page listing four: the first printing in Æsthetic Papers
+       (1849), the Writings of 1906 (vol. IV, its Index only proofread, `Progress=C`), an abridged reprint of
+       1919, and one of 1946. The first is taken: Thoreau's own text in his lifetime, a featured page whose Index
+       (`Aesthetic Papers.djvu`) is VALIDATED (`Progress=V`), transcluded from djvu pp. 199–221 (section
+       `resistance`). The title page: "ÆSTHETIC PAPERS. EDITED BY ELIZABETH P. PEABODY. BOSTON: THE EDITOR,
+       13, WEST STREET. NEW YORK: G. P. PUTNAM, 155, BROADWAY. 1849." The volume's head "Art. X.—RESISTANCE TO
+       CIVIL GOVERNMENT." goes (`dropHeads`; the part's title says it). The printing sets the night in Concord
+       jail, and the three verse quotations, in smaller type, which Wikisource marks `wst-smaller-block`; the
+       generic div pass would make the jail narrative a QUOTATION, though it is Thoreau's own story, so the
+       block is unwrapped (`unwrapDivClass`) and the verse keeps its own `poem` div. Thoreau's one footnote, on
+       the extracts from Webster, is kept. No `fixes`: validated. */
+    rights:
+      "Public domain. Henry David Thoreau published this essay in 1849 and died in 1862, so it has never been " +
+      "in copyright anywhere. The text is the validated Wikisource transcription of its first printing, in " +
+      "Æsthetic Papers, edited by Elizabeth P. Peabody, 1849.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Aesthetic_Papers/Resistance_to_Civil_Government",
+    about: [
+      "<b>Civil Disobedience</b> is Henry David Thoreau's argument that a person's conscience comes before the " +
+        "law, and that when a government does a great wrong, the right course for an honest citizen is to refuse " +
+        "to take part in it — openly, and accepting the penalty. <i>Under a government which imprisons any " +
+        "unjustly, the true place for a just man is also a prison.</i> The wrongs he had in mind were slavery, " +
+        "still lawful across the southern United States, and the war with Mexico of 1846–1848, which he and many " +
+        "others in New England saw as a war to extend it.",
+      "It grew out of one night. Thoreau had paid no poll tax for several years, and in July 1846, while he was " +
+        "living in his cabin at Walden Pond, the town's tax collector arrested him in Concord, Massachusetts, and " +
+        "he spent a night in the jail before someone else paid the tax, against his wishes, and he was let go. " +
+        "He tells the story in the essay itself. In the winter of 1848 he gave the argument as a lecture at the " +
+        "Concord Lyceum, and in 1849 it was printed as <i>Resistance to Civil Government</i>, the tenth article " +
+        "of <i>Æsthetic Papers</i>, a volume edited by Elizabeth Palmer Peabody of which only one number ever " +
+        "appeared.",
+      "Thoreau was born in Concord in 1817 and lived there almost all his life, a surveyor, pencil-maker, " +
+        "lecturer and naturalist, and a friend of Ralph Waldo Emerson. He published <i>Walden</i>, the account " +
+        "of his two years at the pond, in 1854, and spoke in public for the abolitionist John Brown in 1859. He " +
+        "died in 1862. The title <i>Civil Disobedience</i> was given to the essay after his death, when it was " +
+        "reprinted in 1866, and it is the name it has been known by since.",
+      "The essay found its largest readers long after its author. Mohandas Gandhi read it in South Africa and " +
+        "wrote about it in his newspaper there, and Martin Luther King Jr. wrote that reading it as a student was " +
+        "his first introduction to the idea of nonviolent resistance.",
+      "The text here is the first printing of 1849, with its American spelling and its punctuation — " +
+        "<i>endeavor</i>, <i>neighbor</i>, the dash after a comma. That printing sets the account of the night " +
+        "in jail in smaller type, as it does the lines of verse Thoreau quotes; here the account is set as " +
+        "ordinary prose, because it is his own. The one footnote, on the speeches of Daniel Webster he quotes, " +
+        "is Thoreau's. The text comes from Wikisource, where it has been proofread twice against the scan.",
+    ],
+    page: () => "Aesthetic Papers/Resistance to Civil Government",
+    chapterWord: "Part",
+    titleOf: () => "Resistance to Civil Government",
+    chapters: [1],
+    dropHeads: [/^Art\. X\.\s*—\s*RESISTANCE TO CIVIL GOVERNMENT\.$/],
+    dropBlankParas: true,
+    unwrapDivClass: /^wst-size-block wst-smaller wst-smaller-block$/,
+    reFixes: [
+      /* The transcription's blank line after the night in jail, left as a <br> opening the next paragraph. */
+      [/<p><br>\n(?=[^<\s])/g, "<p>", "a <br> opening a paragraph: the transcription's blank line"],
+    ],
   },
 
   "xunzi": {
@@ -32163,6 +32880,37 @@ function cleanBody(h, noteIds, book, warn) {
   if (book && book.dropFigures) {
     b = b.replace(/<figure\b[\s\S]*?<\/figure>/g, () => { FIGS_DROPPED++; return ""; });
   }
+  /* A BAR OF MUSIC SET IN THE TEXT (Dec 2026, The Souls of Black Folk, which heads every chapter with a phrase of a
+     Sorrow Song). Wikisource sets it with `<score>`, which renders as a `mw-ext-score` div holding a picture whose
+     `alt` is the LilyPond source and an audio player. The tag strip cannot read an `alt` full of `<<` and `>>`: the
+     notes came through as a line of garbage and the player as the sentence "Audio playback is not supported". The
+     Library is text only, so the whole div goes, balanced, counted; gated per book. A bar that carries WORDS (the
+     LilyPond `\addlyrics` / `\lyricsto` block: three of the four bars inside chapter XIV, whose words the printed page
+     sets under the notes and nowhere else) leaves its words behind as an italic verse block, the syllables joined
+     ("ba -- na" → "bana", `_` a space, `__` an extender); where the transcription already types the same words
+     straight after the bar (XIV's "My soul wants something that's new"), nothing is left. */
+  if (book && book.dropScores) {
+    const unesc = (t) => t.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+    const norm = (t) => t.replace(/<[^>]*>/g, " ").replace(/&#?\w+;/g, " ").replace(/[^A-Za-z']+/g, " ").trim().toLowerCase();
+    for (let k = 0; k < 1000; k++) {
+      const i = b.search(/<div class="[^"]*\bmw-ext-score\b/);
+      if (i < 0) break;
+      const end = blockEnd(b, i, "div");
+      if (end < 0) { if (warn) warn("an unclosed mw-ext-score div left in place"); break; }
+      const alt = /\balt="([^"]*)"/.exec(b.slice(i, end));
+      const ly = alt ? /\\(?:addlyrics|lyricsto\s*"?\w*"?)\s*\{([^}]*)\}/.exec(unesc(alt[1])) : null;
+      let keep = "";
+      if (ly) {
+        const words = ly[1].replace(/\s__(?=\s|$)/g, " ").replace(/\s*--\s*/g, "").replace(/_/g, " ").replace(/\s+/g, " ").trim();
+        if (words && !norm(b.slice(end, end + 600)).startsWith(norm(words))) {
+          keep = "\n<blockquote>\n<p><i>" + words + "</i></p>\n</blockquote>\n";
+          SCORE_WORDS_KEPT++;
+        }
+      }
+      b = b.slice(0, i) + keep + b.slice(end);
+      SCORES_DROPPED++;
+    }
+  }
   /* A WOODCUT SET IN THE TEXT (Dec 2026, The Descent of Man, 78 of them). Wikisource's `{{FreedImg}}` wraps the
      picture AND its printed caption ("Fig. 10. Taphroderes distortus…") in one `wst-freedimg` div or span, set
      where the engraving interrupted the page — mid-sentence as often as not. `dropFigures` cannot see it (no
@@ -33000,6 +33748,7 @@ function applyGlyphs(h) {
 const FIX_HITS = Object.create(null);
 // the figures `dropFigures` removed, printed at the end of a run
 let FIGS_DROPPED = 0;
+let SCORES_DROPPED = 0, SCORE_WORDS_KEPT = 0;
 function applyFixes(h) {
   if (!BOOK || !BOOK.fixes) return h;
   for (const [from, to] of BOOK.fixes) {
@@ -52736,6 +53485,8 @@ function writeEnglish(chapters, warnings) {
     console.log("  " + FIGS_DROPPED + " figure(s) dropped");
     if (!FIGS_DROPPED) warnings.push("dropFigures is declared and no figure was found");
   }
+  // counted only on a fetch: a cached run re-applies fixes/reFixes, not cleanBody
+  if (BOOK.dropScores) console.log("  " + SCORES_DROPPED + " bar(s) of music dropped, the words of " + SCORE_WORDS_KEPT + " kept");
   /* WHAT THE ESCAPED-TAG RULE TOOK OUT, named rather than counted (Sep 2026, batch E45). It is the
      one pass in this file that removes text from every book on the shelf without a row in any entry
      declaring it, so a run that removes something must say what: eight tags in three books when it
