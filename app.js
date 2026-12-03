@@ -4253,6 +4253,8 @@
        Jupiter and Saturn carry their bare names as aliases of the PLANETS here only — in a Roman card they are the gods. */
     /* "recite its Vedic hymns from memory" in a history card is not the cognitive faculty (2026-11-22, on request: "memory should be a collection-specific gloss for psychology") */
     Memory: { roots: ["psych"], tags: ["psychology", "neuroscience"] },
+    /* "no god stood higher in Egyptian eyes" is not the organ (2026-12-03, on request, eg-663: "'eyes' should never be glossed outside of the Biology collection") */
+    Human_eye: { roots: ["bio"], tags: ["biology", "anatomy"] },
     /* the inference, not the kidnapping: "abduction" links by itself only in Philosophy (2026-11-26, on request, phi-026) */
     Abductive_reasoning: { roots: ["phil"], tags: ["philosophy", "logic", "epistemology"] },
     /* 2026-11-26, on request: the Roman auxilia link by themselves only in Ancient Rome ("auxiliaries" in a Chinese or
@@ -13497,6 +13499,32 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (a maroon first taken stood beside Tocqueville's wine, placed the same day): 13.6 from its nearest, 9.56:1 on the
      tightest light paper. */
   "Meriwether Lewis and William Clark": "#211B4B",
+  /* Dec 2026, adding Pliny's Natural History: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 94 inks
+     above. THE EURIPIDES TEST: held 19 or more from the Greek and Roman books read beside it (Lucretius, Livy,
+     Tacitus, Suetonius, Seneca, Virgil, Ovid, Strabo, Plutarch …); the best is this violet, 12.0 from Lu Yu and
+     12.1 from Marco Polo, neither read beside Pliny; Seneca 25.4. It reads 4.51:1 on the tightest light paper. */
+  "Pliny the Elder": "#841EB1",
+  /* Dec 2026, adding Lincoln's Speeches and Writings: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 98 inks above.
+     THE EURIPIDES TEST: held 19 or more from the American and political books read beside it (Jefferson, Douglass,
+     the Federalist, Tocqueville, the Constitution, the Bill of Rights, Washington, Paine, Franklin, Bradford, Lewis
+     and Clark, Marx and Engels), the best is this deep teal, 12.4 from Kalidasa, not read beside Lincoln; Jefferson,
+     the nearest of those, stands 24.5 off. It reads 5.12:1 on the tightest light paper. */
+  "Abraham Lincoln": "#005469",
+  /* Dec 2026, adding War and Peace: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-five
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 98 inks above: 13.3 from
+     its nearest, 9.60:1 on the tightest light paper. */
+  "Leo Tolstoy": "#391818",
+  /* Dec 2026, adding Gibb's Ibn Battuta: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 99 inks above (the brown
+     first taken here was War and Peace's, placed the same day): 13.1 from its nearest, 5.09:1 on the tightest light paper. */
+  "Ibn Battuta": "#514E30",
+  /* Dec 2026, adding Hind Swaraj: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 101 inks above (the khaki
+     first taken here was Ibn Battuta's, placed the same day): this deep teal stands 13.0 from its nearest, Ptahhotep,
+     and reads 8.07:1 on the tightest light paper. */
+  "Mohandas K. Gandhi": "#003348",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -14177,6 +14205,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          further, so app.js falls back to a single unlabelled group. */
     },
     {
+      id: "aristotle-politics",
+      title: "Politics",
+      // the title this translation's printings carry under the work's own
+      subtitle: "A Treatise on Government",
+      author: "Aristotle",
+      written: "c. 335–323 BCE",
+      year: -335,
+      added: "2026-12-03",
+      tradition: "Greece",
+      form: "Philosophy",
+      translator: "William Ellis",
+      edition: "Everyman's Library, J. M. Dent & Sons, London, 1912",
+      /* Ellis rather than Jowett because Jowett is not whole anywhere the importer reads: Wikisource's
+         scan-backed Jowett is proofread through Book I only. Ellis (1776) is public domain everywhere;
+         the wiki copied it from Project Gutenberg. No Greek: the Perseus Greek is Ross's of 1957. See
+         .claude/fetch-book.js. */
+      rights:
+        "Public domain everywhere: William Ellis's translation was first published in 1776, and the text " +
+        "here is that of the Everyman's Library printing of 1912, taken from Wikisource, which copied it " +
+        "from Project Gutenberg rather than from a scan. Aristotle's own text is some twenty-three centuries " +
+        "old. The introduction to the 1912 printing is not reproduced. (The modern translations by H. " +
+        "Rackham, 1932, Ernest Barker, 1946, Carnes Lord, 1984, and C. D. C. Reeve, 1998, are still in " +
+        "copyright and are not used here.)",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Politics_(Ellis)",
+      chapterWord: "Book",
+      // eight books is the whole work
+      count: 8,
+      total: 8,
+    },
+    {
       id: "sophocles-oedipus-rex",
       title: "Oedipus Rex",
       // the play's own Greek title, which is what its Greek column is an edition of — the pattern
@@ -14706,6 +14765,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          says the century. */
       written: "c. 4th century BCE",
       year: -301,
+      added: "2026-11-27",
       tradition: "China",
       form: "Philosophy",
       translator: "James Legge",
@@ -15753,6 +15813,62 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 4, label: "Kishkindhá Káṇḍa", note: "The alliance with the vánars · all 67" },
         { n: 5, label: "Sundara Káṇḍa", note: "Hanumán's leap to Lanká · 55 of 66" },
         { n: 6, label: "Yuddha Káṇḍa", note: "The war · 101 of 130" },
+      ],
+    },
+    {
+      id: "mahabharata",
+      title: "The Mahabharata",
+      subtitle: "महाभारतम्",
+      author: "Vyasa",
+      /* Grown over many centuries; `year` is the early end of the usual range, the Ramayana's rule
+         (the shelf sorts by a book's earliest date). The prose carries the hedge. */
+      written: "c. 400 BCE – 400 CE",
+      year: -400,
+      added: "2026-12-03",
+      tradition: "India",
+      form: "Epic and poetry",
+      translator: "Kisari Mohan Ganguli",
+      edition:
+        "The Mahabharata of Krishna-Dwaipayana Vyasa, translated into English prose from the original " +
+        "Sanskrit text, published by Pratap Chandra Roy, Bharata Press, Calcutta, 1883–1896",
+      /* PUBLISHED 1883–96, so public domain in the US as pre-1929 — the ground Gutenberg cleared it on.
+         Ganguli's death year is stated by no source reached, so no life-plus term is asserted (the Lewis
+         and Clark rule). See .claude/fetch-book.js. */
+      rights:
+        "Public domain. The poem is many centuries old, so the work itself has never been in copyright. " +
+        "Kisari Mohan Ganguli's English translation was published at Calcutta by Pratap Chandra Roy in " +
+        "parts between 1883 and 1896, so it is out of copyright in the United States as a work published " +
+        "before 1929, which is the ground on which Project Gutenberg distributes it. The text is John " +
+        "Bruno Hare's transcription for the Internet Sacred Text Archive (2003–2005), as published by " +
+        "Project Gutenberg in four volumes. The modern translations — J. A. B. van Buitenen's, begun in " +
+        "1973, and Bibek Debroy's of 2010–2014 among them — are in copyright and are not used.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/15474",
+      /* THE TAB IS THE CITATION, as in the Ramayana: "2.68" is Sabha Parva, Section LXVIII. The first
+         tab is Ganguli's preface. `chapterWord` is "Chapter" because the reader prints it before the
+         RUNNING number, and "Section 1500" would be a section Ganguli never numbered. */
+      chapterWord: "Chapter",
+      count: 2109,
+      total: 2109,
+      parts: [
+        { n: 1, label: "Adi Parva", note: "The beginning · the preface and 236 sections" },
+        { n: 2, label: "Sabha Parva", note: "The assembly hall and the game of dice · 79 sections" },
+        { n: 3, label: "Vana Parva", note: "The forest · 313 sections" },
+        { n: 4, label: "Virata Parva", note: "The year in disguise at Virata's court · 72 sections" },
+        { n: 5, label: "Udyoga Parva", note: "The preparations for war · 199 sections" },
+        { n: 6, label: "Bhishma Parva", note: "Bhishma's command, and the Bhagavad Gita · 124 sections" },
+        { n: 7, label: "Drona Parva", note: "Drona's command · 200 sections" },
+        { n: 8, label: "Karna Parva", note: "Karna's command · 96 sections" },
+        { n: 9, label: "Shalya Parva", note: "Shalya's command, and the last day · 65 sections" },
+        { n: 10, label: "Sauptika Parva", note: "The night raid · 18 sections" },
+        { n: 11, label: "Stri Parva", note: "The women's lament · 27 sections" },
+        { n: 12, label: "Santi Parva", note: "Peace: Bhishma's teaching · 363 sections" },
+        { n: 13, label: "Anusasana Parva", note: "Instruction · 168 sections" },
+        { n: 14, label: "Aswamedha Parva", note: "The horse sacrifice · 92 sections" },
+        { n: 15, label: "Asramavasika Parva", note: "The retreat to the forest · 39 sections" },
+        { n: 16, label: "Mausala Parva", note: "The clubs · 8 sections" },
+        { n: 17, label: "Mahaprasthanika Parva", note: "The great journey · 3 sections" },
+        { n: 18, label: "Svargarohanika Parva", note: "The ascent to heaven · 6 sections" },
       ],
     },
     {
@@ -16937,6 +17053,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          shortly before; first printed in the Folio of 1623, where it stands first. */
       written: "c. 1611",
       year: 1611,
+      added: "2026-11-27",
       tradition: "Renaissance and early modern",
       form: "Drama",
       // NO `translator`, as Macbeth: written in English, so the rights box names the edition.
@@ -17214,6 +17331,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ],
     },
     {
+      id: "pliny-natural-history",
+      title: "Natural History",
+      // the work's own Latin title, as the Perseus header gives it
+      subtitle: "Naturalis Historia",
+      author: "Pliny the Elder",
+      // the first ten books published in 77, the rest after his death in 79 (Wikipedia)
+      written: "c. 77–79 CE",
+      year: 77,
+      added: "2026-12-03",
+      tradition: "Rome",
+      form: "Science",
+      translator: "John Bostock and H. T. Riley",
+      edition: "Henry G. Bohn, London, 1855",
+      /* Expired on every ground: published from 1855, Bostock died in 1846 and Riley in 1878; Perseus's
+         digital edition is CC BY-SA 4.0. English only — Perseus's Latin (Mayhoff) divides the books into
+         other chapters, so nothing pairs. See .claude/fetch-book.js. */
+      rights:
+        "Public domain on every ground. Pliny wrote the Natural History in Latin in the first century CE. " +
+        "The English is the translation by John Bostock and H. T. Riley, published by Henry G. Bohn in " +
+        "London from 1855, so it is public domain in the United States as a pre-1929 publication; " +
+        "Bostock died in 1846 and Riley in 1878, so it is also public domain wherever copyright lasts for " +
+        "the author's life plus seventy or a hundred years. The digital edition is prepared by the Perseus " +
+        "Digital Library at Tufts University and is released under a Creative Commons " +
+        "Attribution-ShareAlike 4.0 International licence. (The Loeb translation by H. Rackham, " +
+        "W. H. S. Jones and D. E. Eichholz is not used here.)",
+      sourceName: "Perseus Digital Library",
+      sourceUrl: "https://scaife.perseus.org/library/urn:cts:latinLit:phi0978.phi001/",
+      chapterWord: "Book",
+      count: 37,
+      total: 37,
+    },
+    {
       id: "diodorus-library",
       title: "The Library of History",
       // the work's own Greek title, as Perseus's three editions of the Greek column give it
@@ -17475,6 +17624,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          1330, the Commission transcript rearranged in the 1450s. The key is the earlier of the two. */
       written: "c. 1330–1450s",
       year: 1330,
+      added: "2026-11-27",
       tradition: "Medieval Europe",
       form: "History",
       translator: "Robert Michell and Nevill Forbes",
@@ -18072,6 +18222,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Euclid",
       written: "c. 300 BCE",
       year: -300,
+      added: "2026-11-26",
       tradition: "Greece",
       form: "Science",
       translator: "Robert Simson, revised by Isaac Todhunter",
@@ -18108,6 +18259,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Voltaire",
       written: "1759",
       year: 1759,
+      added: "2026-11-26",
       tradition: "Enlightenment and revolution",
       form: "Tales and fiction",
       translator: "Tobias Smollett, revised by James Thornton",
@@ -18153,6 +18305,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          Turin papyrus). `year` is the start of that span, the one number the shelf's sort needs. */
       written: "c. 1550–50 BCE",
       year: -1550,
+      added: "2026-11-27",
       tradition: "Egypt and Mesopotamia",
       form: "Scripture and religion",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the rubrics name the papyri and the museums that hold them
@@ -18197,6 +18350,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          run from the Old Kingdom to the end of the New: it is a scholar's book, and its notes and dates are his. */
       written: "1923",
       year: 1923,
+      added: "2026-11-27",
       tradition: "Egypt and Mesopotamia",
       form: "Tales and fiction",
       translator: "Aylward M. Blackman",
@@ -18231,6 +18385,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "William James",
       written: "1890",
       year: 1890,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       /* NO `translator`: written in English, like the Origin of Species. */
@@ -18277,6 +18432,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Ivan Pavlov",
       written: "1926",
       year: 1926,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       translator: "G. V. Anrep",
@@ -18312,6 +18468,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Charles Darwin",
       written: "1872",
       year: 1872,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       /* NO `translator`: written in English, like the Origin of Species. */
@@ -18351,6 +18508,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Sigmund Freud",
       written: "1899",
       year: 1899,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       translator: "A. A. Brill",
@@ -18388,6 +18546,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Benjamin Franklin",
       written: "1771–1790",
       year: 1771,
+      added: "2026-11-28",
       tradition: "Enlightenment and revolution",
       form: "Travel and memoir",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Pine's notes are of 1916
@@ -18422,12 +18581,64 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "House_of_Commons_of_the_United_Kingdom"],
     },
     {
+      id: "tolstoy-war-and-peace",
+      title: "War and Peace",
+      subtitle: "Война и мир",
+      author: "Leo Tolstoy",
+      written: "1863–1869",
+      year: 1863,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Tales and fiction",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the book of 1869
+      glossUntil: 1869,
+      translator: "Louise and Aylmer Maude",
+      edition:
+        "Translated by Louise and Aylmer Maude (first published by Oxford University Press, 1922–23); Project " +
+        "Gutenberg's transcription, which does not name the printing it was made from",
+      /* A LIMITED licence: public domain in the US (first published 1922–23) and wherever copyright runs life + 70 or
+         less, since the Maudes died in 1938 and 1939 — not where it runs longer. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States. Leo Tolstoy died in 1910, so the novel itself has long been out of " +
+        "copyright. Louise and Aylmer Maude's English translation was first published by Oxford University Press in " +
+        "1922–23, before 1929; Aylmer Maude died in 1938 and Louise Maude in 1939, so it is also out of copyright " +
+        "where copyright lasts for the translator's life plus seventy years or less, though not where it lasts longer. " +
+        "The text is Project Gutenberg's transcription, which does not say which printing it was made from.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/2600",
+      /* NO `origLang`: no Russian column. 365 chapters numbered straight through; each title names the book (or
+         epilogue) and its own chapter, which restarts at one in each. */
+      chapterWord: "Chapter",
+      count: 365,
+      total: 365,
+      parts: [
+        { n: 1, label: "Book One: 1805", note: "28 chapters — Anna Pávlovna's soirée, Moscow, Bald Hills" },
+        { n: 2, label: "Book Two: 1805", note: "21 — the army in Austria, Schön Grabern" },
+        { n: 3, label: "Book Three: 1805", note: "19 — Pierre's marriage, Austerlitz" },
+        { n: 4, label: "Book Four: 1806", note: "16" },
+        { n: 5, label: "Book Five: 1806–07", note: "22 — Pierre and the Freemasons, Tilsit" },
+        { n: 6, label: "Book Six: 1808–10", note: "26" },
+        { n: 7, label: "Book Seven: 1810–11", note: "13" },
+        { n: 8, label: "Book Eight: 1811–12", note: "22" },
+        { n: 9, label: "Book Nine: 1812", note: "23 — the invasion" },
+        { n: 10, label: "Book Ten: 1812", note: "39 — Smolensk, Borodino" },
+        { n: 11, label: "Book Eleven: 1812", note: "34 — the abandonment of Moscow" },
+        { n: 12, label: "Book Twelve: 1812", note: "16" },
+        { n: 13, label: "Book Thirteen: 1812", note: "19 — Tarútino, Pierre a prisoner" },
+        { n: 14, label: "Book Fourteen: 1812", note: "19 — the retreat" },
+        { n: 15, label: "Book Fifteen: 1812–13", note: "20" },
+        { n: 16, label: "First Epilogue: 1813–20", note: "16" },
+        { n: 17, label: "Second Epilogue", note: "12 — on history and free will" },
+      ],
+    },
+    {
       id: "thorndike-animal-intelligence",
       title: "Animal Intelligence",
       subtitle: "Experimental Studies",
       author: "Edward L. Thorndike",
       written: "1911",
       year: 1911,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       /* NO `translator`: written in English. */
@@ -18465,6 +18676,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          number; the prose carries the range. */
       written: "c. 2000–1600 BCE (the papyri)",
       year: -2000,
+      added: "2026-11-27",
       tradition: "Egypt and Mesopotamia",
       form: "Tales and fiction",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Petrie's Remarks follow each tale
@@ -18501,6 +18713,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Meriwether Lewis and William Clark",
       written: "1804–1806",
       year: 1804,
+      added: "2026-11-28",
       tradition: "Enlightenment and revolution",
       form: "Travel and memoir",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the last entry is of 26 September 1806
@@ -18536,6 +18749,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Frederick Douglass",
       written: "1845",
       year: 1845,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Travel and memoir",
       /* NO `translator`: written in English. */
@@ -18574,6 +18788,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Thomas Paine",
       written: "1776",
       year: 1776,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       /* NO `translator` — written in English, so the rights box names the printing instead. */
@@ -18608,6 +18823,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "The Constitutional Convention",
       written: "1787",
       year: 1787,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       /* NO `translator` — written in English, so the rights box names the document instead. */
@@ -18640,6 +18856,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "The First Congress of the United States",
       written: "1789",
       year: 1789,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       edition: "The engrossed joint resolution of 25 September 1789, the federal government's copy, in the National Archives",
@@ -18666,6 +18883,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "George Washington",
       written: "1796",
       year: 1796,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       edition:
@@ -18698,6 +18916,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // printed in New York newspapers from 27 October 1787 into 1788; collected by M'Lean in 1788
       written: "1787–1788",
       year: 1787,
+      added: "2026-11-28",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       /* NO `translator` — written in English, so the rights box names the printing instead. */
@@ -18736,6 +18955,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Alexis de Tocqueville",
       written: "1835–1840",
       year: 1835,
+      added: "2026-11-28",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       translator: "Henry Reeve",
@@ -18773,6 +18993,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // written in German in January 1848 and published in London that February
       written: "1848",
       year: 1848,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       // the title page: "AUTHORIZED ENGLISH TRANSLATION: EDITED AND ANNOTATED BY FREDERICK ENGELS"
@@ -18806,6 +19027,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Hermann Ebbinghaus",
       written: "1885",
       year: 1885,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       translator: "Henry A. Ruger and Clara E. Bussenius",
@@ -18838,6 +19060,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          before the Persian conquest of 525 BCE; `year` is the start, the single number the date sort needs. */
       written: "c. 2600–525 BCE; translated 1906",
       year: -2600,
+      added: "2026-11-27",
       tradition: "Egypt and Mesopotamia",
       form: "History",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Breasted's own introductions are part of every chapter
@@ -18906,6 +19129,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* Xun Kuang taught in the third century BCE; `year` is the single number the shelf's date sort needs. */
       written: "3rd century BCE",
       year: -250,
+      added: "2026-11-27",
       tradition: "China",
       form: "Philosophy",
       translator: "Homer H. Dubs",
@@ -18939,6 +19163,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* Mo Di taught in the fifth century BCE and the book is his school's, over the next two centuries. */
       written: "5th–3rd century BCE",
       year: -500,
+      added: "2026-11-27",
       tradition: "China",
       form: "Philosophy",
       translator: "Yi-Pao Mei",
@@ -18981,12 +19206,54 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       glossOff: ["Shu_(Egyptian_god)", "Yuan_dynasty", "Sui_dynasty", "Zhuang_people", "Middle_Kingdom_of_Egypt", "Michigan"],
     },
     {
+      id: "ibn-battuta-travels",
+      title: "The Travels of Ibn Battuta",
+      subtitle: "Travels in Asia and Africa, 1325–1354",
+      author: "Ibn Battuta",
+      /* Ibn Juzayy's colophon: the dictation was finished on 9 December 1355. */
+      written: "1355",
+      year: 1355,
+      added: "2026-12-03",
+      tradition: "Medieval Europe",
+      form: "Travel and memoir",
+      translator: "H. A. R. Gibb",
+      edition: "Ibn Battuta: Travels in Asia and Africa, 1325–1354, The Broadway Travellers, George Routledge & Sons, London, 1929",
+      /* US public domain since 2025 (published 1929); Gibb d. 1971, so life plus seventy runs to 2041 — stated. */
+      rights:
+        "Public domain in the United States: H. A. R. Gibb published this translation in London in 1929, and " +
+        "works published that year entered the American public domain in 2025. Gibb died in 1971, so where " +
+        "copyright lasts for the author's life plus seventy years it remains in copyright until the end of 2041. " +
+        "Ibn Battuta's Arabic is nearly seven centuries old. Gibb's introduction, notes and indexes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/travelsinasiaafr0000ibnb",
+      /* NO TRANSCRIPTION EXISTS: read off three OCRs of the 1929 setting and voted word by word (the `ocrvote`
+         layout, .claude/ocr-vote.js, with the entry's tokenFix for the printing's st/ct ligatures and accents).
+         Gibb's selection: two Books, fourteen chapters, titled by their numerals alone. */
+      chapterWord: "Chapter",
+      count: 14,
+      total: 14,
+      parts: [
+        { n: 1, label: "Book I", note: "Tangier to the Indus" },
+        { n: 2, label: "Book II", note: "India, the Maldives, China, Granada and Mali" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered front matter and all fourteen chapters
+         (book-gloss-sweep, 131 keys, Dec 2026). MUHAMMAD is as often Sultan Muhammad ibn Tughluq or Ibn Battuta himself;
+         SHU is Shu‘ayb, JUDAH the patriarch, TIN Dayr at-Tin, SUSA the Tunisian port, ARDS a place near Mecca, DARA,
+         SIWAS (Sivas), RASHID (Harun ar-Rashid), MINA (by Mecca), KHADIJA (the queen of the Maldives), FIVE MOUNTAINS,
+         MANOR (Manor Mandali), PENINSULA (Spain) and TRIPOLI (two cities, neither the modern capital) are namesakes.
+         BADR is the battlefield on the pilgrim road in chapter I and a man's name after it. */
+      glossOff: ["Muhammad", "Shu_(Egyptian_god)", "Kingdom_of_Judah", "Tin", "Susa", "Plough", "Dara_(Gaya)", "Siwa_Oasis",
+        "Rashid", "Mina_(unit)", "Khadija_bint_Khuwaylid", "Five_Mountain_System", "Manorialism", "Peninsula", "Tripoli"],
+      glossOffIn: { "Battle_of_Badr": [[2, 14]] },
+    },
+    {
       id: "bradford-plymouth-plantation",
       title: "Of Plymouth Plantation",
       subtitle: "Bradford's History of the Plymouth Colony",
       author: "William Bradford",
       written: "1630–1651",
       year: 1630,
+      added: "2026-11-28",
       tradition: "Renaissance and early modern",
       form: "History",
       /* NO `translator`: written in English. */
@@ -19008,6 +19275,66 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 2, label: "Book II", note: "The annals, 1620–1646" },
         { n: 3, label: "Appendix" },
       ],
+    },
+    {
+      id: "lincoln-speeches-writings",
+      title: "Speeches and Writings",
+      subtitle: "With the Lincoln–Douglas Debates of 1858",
+      author: "Abraham Lincoln",
+      written: "1832–1865",
+      year: 1832,
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the last piece is of 14 April 1865
+      glossUntil: 1865,
+      /* NO `translator`: written in English. */
+      edition: "The Writings of Abraham Lincoln, edited by Arthur Brooks Lapsley, G. P. Putnam's Sons, New York and London, 1905–1906",
+      /* Lincoln d. 1865, the edition 1905 (New York); Gutenberg 3253's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Abraham Lincoln died in 1865, and this edition of his writings was published in New York in " +
+        "1905, so it is in the public domain in the United States. The text is Project Gutenberg's transcription.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/3253",
+      /* NO `origLang`. Lapsley's seven volumes as the transcription divides them; a section is a year, or in
+         Volumes III and IV a speech or debate of 1858. */
+      chapterWord: "Section",
+      count: 46,
+      total: 46,
+      parts: [
+        { n: 1, label: "Volume I", note: "1832–1843" },
+        { n: 2, label: "Volume II", note: "1843–1858" },
+        { n: 3, label: "Volume III", note: "The Lincoln–Douglas Debates I" },
+        { n: 4, label: "Volume IV", note: "The Lincoln–Douglas Debates II" },
+        { n: 5, label: "Volume V", note: "1858–1862" },
+        { n: 6, label: "Volume VI", note: "1862–1863" },
+        { n: 7, label: "Volume VII", note: "1863–1865" },
+      ],
+    },
+    {
+      id: "gandhi-hind-swaraj",
+      title: "Hind Swaraj",
+      subtitle: "Indian Home Rule",
+      author: "Mohandas K. Gandhi",
+      written: "1909",
+      year: 1909,
+      tradition: "India",
+      form: "Law and politics",
+      // his own English: the Gujarati of 1909, translated by Gandhi and published in 1910
+      translator: "Mohandas K. Gandhi",
+      edition: "Hind Swaraj or Indian Home Rule, Ganesh & Co., Madras, 1919 (the 1910 translation reprinted)",
+      /* Wikisource has no 1910 printing; the 1919 Madras reprint is scan-backed and validated, and Gandhi's
+         foreword to it says it reprints the book "as it is". See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Mohandas K. Gandhi wrote Hind Swaraj in Gujarati in 1909, published his own English " +
+        "translation in 1910 and died in 1948. The text is the validated Wikisource transcription of the " +
+        "Madras reprint of 1919, which gives the 1910 translation unrevised. That printing's prefatory note by " +
+        "C. Rajagopalachari is not reproduced.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Indian_Home_Rule_(1919_edition)",
+      /* NO `origLang`: no Gujarati text is shipped. Twenty chapters and the Appendices. */
+      chapterWord: "Chapter",
+      count: 21,
+      total: 21,
     },
   ];
   const BOOK_BY_ID = {};
@@ -29047,8 +29374,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      day counts (`tlParse` with a `d`), so a year-only card is never placed on a day it does not claim. An event's `at`
      reads "happened", a period's `from` "began" and its `to` "ended". The date is the one the card states, as authored
      (a date before 1582 is the Julian one the sources give). Today is the reader's local calendar day; the pool is the
-     cards a reader can see (`availableCardIdSet`), up to three, the oldest first, the reader's own studied cards ahead
-     of the rest. On a day no card claims the box is not drawn. */
+     cards a reader can see (`availableCardIdSet`), every one of the day, the oldest first (up to three until 2026-12-03);
+     a row opens its glossary term's popup where the card has one, else the card. On a day no card claims the box is not drawn. */
   let _otdIndex = null;
   function otdIndex() {
     if (_otdIndex) return _otdIndex;
@@ -29074,7 +29401,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rows = (otdIndex()[k] || []).slice();
     const studied = (id) => !!(S.cards && S.cards[id]);
     rows.sort((a, b) => (studied(b.id) - studied(a.id)) || (a.p.t - b.p.t));
-    return { key: k, all: rows, top: rows.slice(0, 3).sort((a, b) => a.p.t - b.p.t) };
+    return { key: k, all: rows, top: rows.slice().sort((a, b) => a.p.t - b.p.t) };   // every card of the day (2026-12-03, on request; was the first three)
   }
   function otdYear(p) { const y = Math.abs(p.y); return y + (p.y < 0 ? " BCE" : (p.y < 1000 ? " CE" : "")); }
   function homeOnThisDayHTML() {
@@ -29084,7 +29411,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rows = o.top.map((r) => {
       const t = cardTitle(r.id, 110), col = cardCollectionRoot(r.id);
       const title = t.charAt(0).toUpperCase() + t.slice(1);
-      return '<li><button class="otd-row" type="button" data-card="' + esc(r.id) + '"><span class="otd-y">' + esc(otdYear(r.p)) + "</span>" +
+      const gk = cardTimelineTermKey(cardById(r.id));
+      return '<li><button class="otd-row" type="button" data-card="' + esc(r.id) + '"' + (gk ? ' data-k="' + esc(gk) + '" title="' + esc(title) + ' in the glossary"' : "") + '><span class="otd-y">' + esc(otdYear(r.p)) + "</span>" +
         '<span class="otd-t"><b>' + esc(title) + (r.verb ? " " + r.verb : "") + "</b>" + (col ? "<span>" + esc(nodeTitle(col)) + "</span>" : "") + "</span></button></li>";
     }).join("");
     const more = o.all.length > o.top.length ? " · " + (o.all.length - o.top.length) + " more" : "";
@@ -29093,7 +29421,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<a class="otd-more" href="#timeline/day-' + o.key + '">See ' + esc(day) + " on the timeline" + esc(more) + " →</a></section>";
   }
   function homeOnThisDayWire(root) {
-    root.querySelectorAll(".home-otd .otd-row").forEach((b) => b.addEventListener("click", () => route("card", { id: b.dataset.card })));
+    // a row opens its glossary term's popup (2026-12-03, on request — `cardTimelineTermKey`, as a card timeline's neighbour does); a card with no term opens the card
+    root.querySelectorAll(".home-otd .otd-row").forEach((b) => b.addEventListener("click", () => { if (b.dataset.k) openGlossWin(b.dataset.k, b); else route("card", { id: b.dataset.card }); }));
   }
   function homeWeekHTML(trio) {
     const now = Date.now(), today = dayKey(now);
@@ -35854,8 +36183,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        not drawn (`bk-c2`), since the line is on the first column's side. The column is counted in JS
        because CSS cannot tell which column an auto-placed item landed in once a full-width mark has
        reset the row. */
-    const ERAS = [["Before 500 BCE", (y) => y < -500], ["500 BCE to 1 CE", (y) => y < 1], ["1 CE to 500", (y) => y < 500], ["500 to 1300", (y) => y < 1300], ["After 1300", () => true]];
-    const eraOf = (b) => (b.year == null ? "Undated" : ERAS.find((e) => e[1](b.year))[0]);
+    /* ONE MARK PER CENTURY FROM 1 CE (Dec 2026, on request — it was 1 CE to 500, 500 to 1300, After
+       1300): "1st century CE" holds 1–100, "5th century CE" 401–500, by the row's `year` (its earliest
+       year). Before 1 CE the two broad marks stay. */
+    const ordinal = (n) => n + ((n % 100 >= 11 && n % 100 <= 13) ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+    const eraOf = (b) => (b.year == null ? "Undated" : b.year < -500 ? "Before 500 BCE" : b.year < 1 ? "500 BCE to 1 CE"
+      : ordinal(Math.floor((b.year - 1) / 100) + 1) + " century CE");
     const timelineHTML = (list) => {
       const marks = key === "written";
       const counts = {};
@@ -35930,6 +36263,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         <button class="gz-btn lib-help-btn" id="libHelpBtn" type="button" aria-label="How to use the Library">?</button>
       </div>
       <p class="lib-sortnote" id="bkSortNote" hidden></p>`;
+    /* NEWLY ADDED (Dec 2026, on request: "near the top of the page should also be a banner showcasing the
+       most recently added text(s)"). The texts carrying the LATEST `added` date on their catalogue row, all of
+       them up to four (alphabetical), each a button that opens it. `added` is the UTC day the text's file first
+       reached the repository, read off its git history — never typed from memory. The rows shelved before
+       20 Nov 2026 have no `added`: the clone's history does not reach their arrival, so they are simply never
+       "new". A new text's row gets `added` (`date -u +%F`) in the commit that shelves it. No dated row, no
+       banner. It stands under the page head on both layouts, above the desk and the tools. */
+    const newHTML = (() => {
+      const dated = BOOKS.filter((b) => b.added);
+      if (!dated.length) return "";
+      const last = dated.reduce((m, b) => (b.added > m ? b.added : m), "");
+      const fresh = dated.filter((b) => b.added === last).sort((a, b) => a.title.localeCompare(b.title));
+      const SHOW = 4, d = new Date(last + "T00:00:00Z");
+      const when = isNaN(d) ? "" : d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+      const card = (b) => `<button type="button" class="ln-book bk-tint" data-go="${esc(b.id)}" style="--tile:${bookColor(b)}"
+          aria-label="${esc("Newly added: " + b.title + " by " + b.author)}">
+          <span class="ld-au">${esc(b.author)}</span><span class="ln-t">${esc(b.title)}</span>
+          <span class="ln-s"><span>${esc(b.written)}</span><span>${bookLenText(b)}</span></span></button>`;
+      return `<section class="lib-new${fresh.length === 1 ? " one" : ""}" aria-label="Newly added to the Library">
+          <div class="ln-k"><i aria-hidden="true"></i>Newly added${when ? " · " + esc(when) : ""}</div>
+          <div class="ln-list">${fresh.slice(0, SHOW).map(card).join("")}</div>
+          ${fresh.length > SHOW ? `<p class="ln-more">and ${fresh.length - SHOW} more on the shelf below</p>` : ""}
+        </section>`;
+    })();
     const starBtn = (b, cls) => {
       const fav = isBookFav(b.id);
       return `<button type="button" class="lb-star${cls ? " " + cls : ""}${fav ? " on" : ""}" data-star="${esc(b.id)}" aria-pressed="${fav ? "true" : "false"}"` +
@@ -36009,7 +36366,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       root.innerHTML = `
         <div class="lib-room">
           <aside class="lr-rail" id="lrRail" aria-label="Filter the shelf"></aside>
-          <section class="lr-main">${headHTML}${toolsHTML}<div id="bkShelf" class="lr-list"></div></section>
+          <section class="lr-main">${headHTML}${newHTML}${toolsHTML}<div id="bkShelf" class="lr-list"></div></section>
           <aside class="lr-det bk-tint" id="lrDet" aria-label="The selected text"></aside>
         </div>`;
       const room = root.querySelector(".lib-room"), rail = root.querySelector("#lrRail"), det = root.querySelector("#lrDet");
@@ -36124,8 +36481,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          with how far through it they are and the one button back into it; the others in progress beside
          or under it; and four figures about the shelf. The shelf below is the page it always was, and every
          book on the desk is still in it — the desk is a way in, not a place a book moves to.
-         It stands between the tools and the shelf and steps aside while a search is being typed, so the
-         answer to a search is directly under the box that asked it and the box never moves. */
+         It stands ABOVE the tools (Dec 2026, on request: the search and the sort sit directly over the list
+         they act on) and no longer steps aside while a search is typed — the answer is under the box already,
+         and hiding the desk above it would pull the box out from under the caret. */
       const deskHTML = () => {
         const on = BOOKS.filter((b) => bookState(b) === "on").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
         const done = BOOKS.filter((b) => bookState(b) === "done").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
@@ -36172,8 +36530,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           </section>`;
         return `<div class="ld-top${hero && also ? "" : " solo"}">${hero}${also}</div>${figs}`;
       };
-      root.innerHTML = headHTML + toolsHTML +
-        `<div class="lib-desk" id="bkDesk"${bookQuery.trim() ? " hidden" : ""}>${deskHTML()}</div>` +
+      root.innerHTML = headHTML + newHTML +
+        `<div class="lib-desk" id="bkDesk">${deskHTML()}</div>` + toolsHTML +
         `<div id="bkShelf">${shelfHTML(bookQuery)}</div>`;
       const desk = root.querySelector("#bkDesk"), list = root.querySelector("#bkShelf");
       /* HOLD a banner for its options — share it, or star it (Aug 2026, on request). Same gesture, same
@@ -36190,7 +36548,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       );
       wireShelf();
       repaint = () => {
-        desk.hidden = !!bookQuery.trim();
         desk.innerHTML = deskHTML();
         list.innerHTML = shelfHTML(bookQuery);
         const c = root.querySelector("#bkCount"); if (c) c.textContent = countLine(bookQuery);
@@ -36204,6 +36561,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       });
     }
     const shelf = root.querySelector("#bkShelf");
+    const nb = root.querySelector(".lib-new");
+    if (nb) nb.addEventListener("click", (e) => { const go = e.target.closest("[data-go]"); if (go && bookOf(go.dataset.go)) route("book", { id: go.dataset.go }); });
     /* THE WINDOW CROSSING THE SEAM between the two pages redraws this one as the other — once, and only
        while it is still the page on screen. */
     if (_libMqOff) _libMqOff();

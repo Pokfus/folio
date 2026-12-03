@@ -380,6 +380,17 @@ book added later will meet the same traps.
   the 2012 file, which names no printed edition and is not Thwaites's (it has Clark's field notes, found 1953); cleared by
   Gutenberg as public domain in the US, which is all the rights line claims. `layout: "lewisclark"` (docs/library-importer.md,
   last section). The writers' spelling is the text: `book-spell`'s 4,000 words are theirs; one emendation.
+  `mahabharata` (~15 MB, **2,109 tabs** — Ganguli's preface, then every section, titled as cited, "2.68", with the
+  printed sub-parva name where the transcription gives one; `parts` = the eighteen parvas; `chapterWord: "Chapter"`, since the
+  reader prints it before the running number and "Section 1500" would be a section Ganguli never numbered; **3,820 notes**,
+  Ganguli's, each moved from its book's end to the section that cites it; no original). Kisari Mohan Ganguli's prose, Bharata
+  Press, Calcutta, 1883–1896, in John Bruno Hare's sacred-texts transcription as Project Gutenberg's ebooks 15474–15477 (fetched
+  from the pglaf.org mirror: Gutenberg was down that day). Public domain in the US as published before 1929 — Ganguli's death
+  year is in no source reached, so no life-plus term is claimed. `layout: "ganguli"` (docs/library-importer.md, last section):
+  the section heads checked against `MAHA_BOOKS`; the transcription's numbering is kept and its four departures from the
+  printing (measured against two IA printings) are stated in the front matter; Adi 175–177 put back in printed order
+  (`gangRepair`, on the 1884 page's evidence). 18 emendations, 59 glossary keys switched off (Brahmana is the priest, Nara the
+  sage, Maya the asura, Hansa the swan…). Author `Vyasa`, so the Gita's colour.
   `douglass-narrative` (~224 KB, **14 sections** — Garrison's Preface, Phillips's Letter, chapters I–XI and the
   Appendix, so a tab runs two ahead of the chapter; `chapterWord: "Section"` — **4 notes**, Douglass's own; no original).
   The first edition, the Anti-Slavery Office, Boston, 1845, validated on Wikisource (Index `Progress=T`, every page
