@@ -2539,6 +2539,10 @@
   {"ch":8,"in":"text","from":"injury or inconviency,","to":"injury or inconveniency,","kind":"typo","why":"a syllable lost; the book writes 'inconveniency' twice elsewhere"},
   {"ch":20,"in":"text","from":"peace betwix the","to":"peace betwixt the","kind":"typo","why":"a letter lost; 'betwixt' nine times elsewhere in the book"}
  ],
+ "malthus-population": [
+  {"ch":6,"in":"text","from":"very disadvantagous exchange","to":"very disadvantageous exchange","kind":"typo","why":"non-word; 'disadvantageous' a letter short"},
+  {"ch":8,"in":"text","from":"immediately follow ing the","to":"immediately following the","kind":"split word","why":"a space inside 'following' in Price's remark under the Pomeranian table"}
+ ],
  "lucretius-nature-of-things": [
   {"ch":1,"in":"text","from":"From out the triped and the Delphian","to":"From out the tripod and the Delphian","kind":"typo","why":"the Pythia's tripod; the same line recurs in Book V as 'From out the tripod and the Delphian laurel'"},
   {"ch":3,"in":"text","from":"Wastest thy life- time's major part","to":"Wastest thy life-time's major part","kind":"line-break hyphen","why":"a space left inside the compound 'life-time' (hyphenated five times elsewhere); not one of the book's dashes"},
@@ -4772,5 +4776,8 @@
   {"ch":15,"in":"text","from":"said Miss Opheha, as she","to":"said Miss Ophelia, as she","kind":"scan misreading","why":"li read as h; non-word (Ophelia 306 times; Project Gutenberg 203 reads Ophelia)"},
   {"ch":34,"in":"text","from":"visiters lised to praise","to":"visiters used to praise","kind":"scan misreading","why":"u read as li; non-word (Project Gutenberg 203 reads 'used to praise me')"},
   {"ch":45,"in":"text","from":"sons of the free slates would","to":"sons of the free states would","kind":"scan misreading","why":"t read as l; 'free states' (Project Gutenberg 203 reads 'free states')"}
+ ],
+ "ricardo-principles": [
+  {"ch":7,"in":"note","from":"in the followng proportions","to":"in the following proportions","kind":"typo","why":"a letter dropped in the transcription; non-word"}
  ]
 }

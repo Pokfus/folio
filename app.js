@@ -13613,6 +13613,23 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Ibn Battuta): this dark mulberry stands 11.7 from its nearest, Plato, 24.3 from the nearest companion, Ashoka,
      and reads 7.04:1 on the tightest light paper. */
   "Megasthenes": "#631B4E",
+  /* Dec 2026, adding Thus Spake Zarathustra: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 119 inks
+     above: this deep blue stands 11.6 from its nearest, Herodotus, and reads 4.65:1 on the tightest light paper
+     (#CBC9BF). THE EURIPIDES TEST: the philosophers read beside Nietzsche stand off — Kant 26.3, Seneca 29.3. */
+  "Friedrich Nietzsche": "#0051A5",
+  /* Dec 2026, adding Malthus's Essay on the Principle of Population: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma
+     18–85, 4.5:1 on the tightest light paper, #DAD8CF), maximising the CIE76 distance from the 120 inks above (the blue
+     first taken here was 4.1 from Nietzsche's, placed the same day). THE EURIPIDES TEST: held 19 or more from the books
+     read beside it (Smith, Locke, Darwin): this violet stands 12.0 from its nearest, Martin Luther, 43.2 from Smith,
+     58.1 from Locke, 83.6 from Darwin, and reads 4.63:1. */
+  "Thomas Robert Malthus": "#962E9D",
+  /* Dec 2026, adding Ricardo's Principles: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the
+     tightest light paper, #DAD8CF), maximising the CIE76 distance from the 121 inks above (the blue first taken here
+     was too near Nietzsche's, placed the same day). THE EURIPIDES TEST: held 19 or more from the books read beside it
+     (Smith, Malthus, Locke): this dark olive stands 12.9 from its nearest, the Epic of Gilgamesh, 73.8 from Smith,
+     107.3 from Malthus, 66.8 from Locke, and reads 4.54:1. */
+  "David Ricardo": "#666000",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -18959,6 +18976,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "Johannes_Gutenberg", "Psychology", "Comparative_psychology", "Unconscious_mind"],
     },
     {
+      id: "nietzsche-zarathustra",
+      title: "Thus Spake Zarathustra",
+      subtitle: "A Book for All and None",
+      author: "Friedrich Nietzsche",
+      written: "1883–1885",
+      year: 1883,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Philosophy",
+      translator: "Thomas Common",
+      edition: "Thomas Common's translation, first published in Oscar Levy's edition of The Complete Works of Friedrich Nietzsche, 1909",
+      /* No limit to state: Nietzsche died in 1900 and Common in 1919. Förster-Nietzsche's introduction and
+         Ludovici's notes (he died in 1971) are left out. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Friedrich Nietzsche died in 1900 and his translator, Thomas Common, in 1919; " +
+        "Common's translation was first published in 1909. The text is Project Gutenberg's transcription of it. " +
+        "Elisabeth Förster-Nietzsche's introduction and Anthony M. Ludovici's notes, printed with it there, are not included.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/1998",
+      /* NO `origLang`: no German column. Eighty-one sections — the Prologue and the eighty discourses — so a
+         tab's number runs one ahead of the discourse's, whose Roman numeral opens each title (Thorndike's
+         arrangement). */
+      chapterWord: "Section",
+      count: 81,
+      total: 81,
+      parts: [
+        { n: 1, label: "First Part", note: "The Prologue and 22 discourses — the Superman, the three metamorphoses" },
+        { n: 2, label: "Second Part", note: "22 — the Happy Isles, the songs, self-surpassing" },
+        { n: 3, label: "Third Part", note: "16 — the vision and the enigma, the eternal return, the seven seals" },
+        { n: 4, label: "Fourth and Last Part", note: "20 — the higher men in Zarathustra's cave" },
+      ],
+    },
+    {
       id: "petrie-egyptian-tales",
       title: "Egyptian Tales",
       subtitle: "Translated from the Papyri · First Series, IVth to XIIth Dynasty",
@@ -20044,6 +20094,32 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 20,
     },
     {
+      id: "malthus-population",
+      title: "An Essay on the Principle of Population",
+      subtitle: "As It Affects the Future Improvement of Society, with Remarks on the Speculations of Mr. Godwin, M. Condorcet, and Other Writers",
+      author: "Thomas Robert Malthus",
+      written: "1798",
+      year: 1798,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "The first edition, printed for J. Johnson, London, 1798",
+      /* No limit to state: published in 1798, its author dead since 1834. Gutenberg's ebook 4239, the first
+         edition's text. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Thomas Robert Malthus published An Essay on the Principle of Population in London " +
+        "in 1798 and died in 1834, so it has never been in copyright anywhere since. The text is Project Gutenberg's " +
+        "transcription of the first edition of 1798.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/4239",
+      /* NO `origLang`: the book is English. Twenty sections — the Preface, then the nineteen chapters — so a tab's
+         number runs one ahead of the chapter's. */
+      chapterWord: "Section",
+      count: 20,
+      total: 20,
+    },
+    {
       id: "megasthenes-indica",
       title: "Indica",
       subtitle: "Ancient India as Described by Megasthenês and Arrian",
@@ -20083,6 +20159,31 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 6, label: "Doubtful Fragments", note: "Fragments LII–LIX — passages Schwanbeck assigned to Megasthenes with less confidence" },
         { n: 7, label: "The Indika of Arrian", note: "Arrian's description of India, chapters I–XVII, drawn chiefly from Megasthenes" },
       ],
+    },
+    {
+      id: "ricardo-principles",
+      title: "On the Principles of Political Economy, and Taxation",
+      author: "David Ricardo",
+      written: "1817",
+      year: 1817,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "John Murray, London, 1817 (the first edition)",
+      /* No limit to state: published in 1817, its author dead since 1823. Gutenberg's ebook 33310, the first edition
+         (the only one with an open, proofread transcription), its errata carried in. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. David Ricardo published On the Principles of Political Economy, and Taxation " +
+        "in London in 1817 and died in 1823, so the book has never been in copyright anywhere since. The text is " +
+        "Project Gutenberg's transcription of John Murray's first edition of 1817.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/33310",
+      /* NO `origLang`: the book is English. Thirty-two sections — the Preface, then the twenty-nine chapters, two
+         numbers printed twice (V and V*, VIII and VIII*) — so each title opens with its chapter's numeral. */
+      chapterWord: "Section",
+      count: 32,
+      total: 32,
     },
   ];
   const BOOK_BY_ID = {};
@@ -33729,12 +33830,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        read as the parent of the siblings that may join it. */
     { label: "The Arts", slot: "collection-list-arts" },
     /* THERE IS NO "Special" SECTION (Oct 2026, on request: "put the three special collections in the shared
-       decks section … remove the special collections section entirely"). The three courses — Politics: East
-       Asia, The EU as an External Power, Gateway to Global Affairs — are filed "Special" in COLLECTION_SECTION
+       decks section … remove the special collections section entirely"). The courses — Gateway to Global Affairs
+       (Politics: East Asia and The EU as an External Power were removed on 2026-12-03) — are filed "Special" in COLLECTION_SECTION
        below, which is what keeps them out of History and gives the daily-study list its mark for them, and
        the Collections page draws them at the head of the Shared decks section (`specialCollections`). */
   ];
-  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts", pea: "Special", eep: "Special", gga: "Special" };
+  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts", gga: "Special" };
   const sectionOf = (id) => COLLECTION_SECTION[id] || COLLECTION_SECTIONS[0].label;
   /* WHAT KIND OF CARDS ARE IN HERE — one mark per SECTION, for the daily-study list (Sep 2026, on
      request: "in the active decks section, instead of their golden collection icons on the left, they
@@ -34444,30 +34545,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     egypt:    { bg: "#1F6F5C" }, // malachite (Ancient Egypt)
     ww2:      { bg: "#4A4038" }, // dark iron (The Second World War)
     japan:    { bg: "#8A2E5C" }, // kuwazome red-purple (Japan)
-    /* muted periwinkle (Politics: East Asia, the Special section) — MEASURED, like every hue above it.
-       Swept in CIELAB against all 26 hues on the shelf: it stands 22.0 from its nearest neighbour
-       (Psychology plum) against a TIGHTEST EXISTING PAIR of 12.9 (China vermilion vs Russia lacquer).
-       The unconstrained peak is a hot magenta at 31.5 and chroma 61, rejected on the register the
-       Psychology and Philosophy notes below already state twice — this shelf reads muted, and chroma 34
-       sits below its own median of 44. L 53 and contrast 4.0:1 against white, inside the shelf's 3.7-10.4
-       range. It takes the one family absent here, the blue-violet between Greece's Aegean and Rome's
-       imperial purple, without being either. NOT looked at on a screen yet — see the note below. */
-    pea:      { bg: "#7A7AB5" },
-    /* dusty rose (The EU as an External Power, the Special section) — MEASURED in CIELAB against the 39
-       hues now on the shelf, the language decks included: median nearest-neighbour 19.8, median chroma 42.
-       The apt colour was tried and refused: the EU's own blue is the most crowded quarter left, and the best
-       blue inside the band stands 16.9 from the United States' navy and from Greece's Aegean at density 7.
-       Swept inside the shelf's band (L 28-55, 3.7-10.4:1 against white, chroma at or under the median) with
-       the hot magenta and the olive-brass left out on the standing notes above, the best-separated region is
-       this rose: 19.7 from the Mandarin deck's red and 19.8 from Flags' mauve, density 8 (hues within 30),
-       L 53, chroma 36, 4.0:1 against white.
-       19.7 IS AT THE SHELF'S MEDIAN, NOT ABOVE IT, AND THAT IS A STATED TRADE on Philosophy's and France's
-       precedent. The best colour that is not a rose is an emerald, #0E906E, at 17.1 with density 5 — below
-       the median, and in the green quarter, which is already crowded. Looked at as a banner and as its 20%
-       wash beside Korea, Psychology, Flags, the Mandarin deck and Politics: East Asia: it reads as a pink
-       between the Mandarin deck's coral and Flags' mauve, and its wash sits near Korea's and Psychology's,
-       which is the cost of the number. */
-    eep:      { bg: "#B66684" },
     /* olive (Gateway to Global Affairs, a third course in the Special section) — MEASURED, like every
        hue above it. Swept in CIELAB (L 36-60, chroma 24-52, every hue angle) against the 39 hues on the
        shelf (before The EU as an External Power joined it), keeping only candidates whose contrast against white stays inside the shelf's 3.7-10.4 range:
@@ -35232,7 +35309,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     china: "2026-07-11", "col-8": "2026-07-20", "col-13": "2026-08-03", "col-40": "2026-08-07",
     "geo-us": "2026-08-15", "geo-world": "2026-08-28", psych: "2026-08-28", "geo-china": "2026-08-29",
     ww2: "2026-09-05", bio: "2026-09-05", "col-42": "2026-09-05", korea: "2026-09-06", "col-41": "2026-09-06",
-    japan: "2026-09-06", art: "2026-09-06", "geo-russia": "2026-09-14", pea: "2026-09-17", egypt: "2026-09-18",
+    japan: "2026-09-06", art: "2026-09-06", "geo-russia": "2026-09-14", egypt: "2026-09-18",
     flags: "2026-09-18", gga: "2026-10-10", "geo-india": "2026-10-30", "geo-states": "2026-11-19",
   };
   function fmtYmd(s) {
@@ -44225,11 +44302,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // `.claude/set-grc-names.js`. Spoken by a MODERN Greek voice (`el-GR`) — no device ships an ancient one.
   const ANSWER_NAME_LANGS = [["jp-", { tag: "ja-JP", label: "Japanese", cls: "ja" }], ["ko-", { tag: "ko-KR", label: "Korean", cls: "ko" }], ["ru-", { tag: "ru-RU", label: "Russian", cls: "ru" }], ["gr-", { tag: "el-GR", label: "Ancient Greek", cls: "grc" }]];
   const ANSWER_NAME_ZH = { tag: "zh-CN", label: "Chinese", cls: "zh" };
-  /* …AND A PREFIX THAT HOLDS MORE THAN ONE COUNTRY SAYS IT BY TAG (Oct 2026, on request: Politics: East Asia's
-     Japan terms showed a Chinese translation). `pea-` is a course on China, Japan and the Koreas, so the
-     prefix alone cannot name the language; a `pea-` card tagged `japan` keeps its Japanese in the same
-     `hanzi` / `pinyin` fields (kana and kanji, Hepburn) and takes the Japanese row. */
-  const ANSWER_NAME_TAGGED = [["pea-", "japan", ANSWER_NAME_LANGS[0][1]]];
+  /* …AND A PREFIX THAT HOLDS MORE THAN ONE COUNTRY SAYS IT BY TAG: [prefix, tag, language row]. Its one
+     entry was Politics: East Asia's (`pea-` tagged `japan` → Japanese); that collection was removed on
+     2026-12-03, so the table is empty and kept for the next mixed-country prefix. */
+  const ANSWER_NAME_TAGGED = [];
   function answerNameLang(c) {
     const id = String((c && c.id) || "");
     for (let i = 0; i < ANSWER_NAME_LANGS.length; i++) if (id.indexOf(ANSWER_NAME_LANGS[i][0]) === 0) return ANSWER_NAME_LANGS[i][1];
