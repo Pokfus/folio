@@ -13566,6 +13566,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      TEST: held 19 or more from Douglass, Lincoln, Jefferson, Tolstoy and Voltaire, read beside it, this dark slate stands
      12.3 from its nearest and 23.7 from the nearest of those, and reads 6.95:1 on the tightest light paper. */
   "Harriet Beecher Stowe": "#393651",
+  /* Dec 2026, adding Einhard's Life of Charlemagne: the same sweep (L 12.3–47.8, chroma 18–85, at least 4.5:1 on the
+     tightest light paper, #DAD8CF), maximising the CIE76 distance from the 110 inks above: this raspberry stands 13.3
+     from its nearest and reads 4.65:1. */
+  "Einhard": "#9B376E",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19765,6 +19769,33 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 4, label: "Book IV", note: "The Introduction, chapters I–IX and the Appendix — the mercantile system, bounties, colonies, the French economists" },
         { n: 5, label: "Book V", note: "Chapters I–III — the revenue of the sovereign: defence, justice, public works, education, taxes and public debts" },
       ],
+    },
+    {
+      id: "einhard-life-of-charlemagne",
+      title: "The Life of Charlemagne",
+      author: "Einhard",
+      written: "c. 817–833 CE",
+      year: 817,
+      added: "2026-12-03",
+      tradition: "Medieval Europe",
+      form: "History",
+      translator: "A. J. Grant",
+      edition: "Early Lives of Charlemagne by Eginhard and the Monk of St Gall, translated and edited by A. J. Grant, The King's Classics, Alexander Moring, The De La More Press, London, 1905",
+      /* Einhard d. 840; Grant's translation London 1905, Grant d. 1948; Gutenberg 48870's transcription, the
+         Monk of St Gall's Life and Grant's introduction left out. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Einhard wrote the Life of Charlemagne in Latin in the decades after the emperor's death in " +
+        "814, and died in 840. A. J. Grant's translation was published in London in 1905 and Grant died in 1948, so " +
+        "it is out of copyright in the United States and wherever the term is the author's life plus 70 years. The " +
+        "text is Project Gutenberg's transcription of the 1905 volume; Grant's introduction and the Monk of St " +
+        "Gall's Life, printed with it, are not reproduced.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/48870",
+      /* NO `origLang`: no Latin is shipped. Walafrid's prologue, Einhard's preface, then the 33 sections in the
+         three divisions of Grant's contents (1–4, Part I 5–17, Part II 18–33). */
+      chapterWord: "Section",
+      count: 5,
+      total: 5,
     },
   ];
   const BOOK_BY_ID = {};
