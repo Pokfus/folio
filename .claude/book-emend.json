@@ -4877,5 +4877,8 @@
  ],
  "ricardo-principles": [
   {"ch":7,"in":"note","from":"in the followng proportions","to":"in the following proportions","kind":"typo","why":"a letter dropped in the transcription; non-word"}
+ ],
+ "riis-other-half": [
+  {"ch":28,"in":"text","from":"New York in 1880(census)","to":"New York in 1880 (census)","kind":"run-together","why":"a space lost before the bracket; the four rows under it read \"in 1880 (census)\""}
  ]
 }

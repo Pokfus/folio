@@ -3908,3 +3908,26 @@ numeral, as the Meditations' does). Not in copyright in the United States; in li
 
 Re-run after touching: `node .claude/fetch-book.js sinclair-jungle --force` (31 fetches). Then check for 31 chapters, 2
 notes, about 148,000 words, no blockquote holding "CHAPTER" or "the end".
+
+## `prep: "riis"` — pictures, verse and tables in a proofread Gutenberg file (Dec 2026, How the Other Half Lives)
+
+Gutenberg ebook 45502 (Scribner's first edition, New York, 1890), read from the pglaf mirror while gutenberg.org was
+down. `riisPrep` rewrites it for `extractPgChapters`, every count checked and throwing on a mismatch:
+- **28 divisions**: the Preface (front, `id="PREFACE"`), then the Introduction, the 25 chapters and the Appendix, each
+  given a sequential `<h5 id="RIIS_N">` numeral (`chapterHead`) after the printed I..XXV are checked, its subtitle the
+  `<h4>` the reader drops. The footnote block's place becomes the rule that closes the Appendix.
+- **Lowell's epigraph** stands on a page of its own as a division of its own; it is made the head of the Introduction
+  (the last chapter quotes it back), and the running title over page 1 goes.
+- **27 notes in one block at the end**, each moved to the foot of its marker's division in James's anchor form.
+  **Notes 4 and 17 are cited from pictures' captions** and describe the pictures, so they go with them (checked: the
+  extractor would otherwise report note 17 "printed but never cited"). Three markers in the Appendix's table cells stay.
+- **Pictures in four wrappers** (`figcenter`, `figleft`, a two-half `figure-container`, and one plain `<div>` holding a
+  picture twice for e-readers) all become the bare `figcenter` the reader drops with its caption.
+- **Page marks are `<a class="pagenum">`**, 303 in the text (six roman ones in the front matter are not); 27 fall inside a
+  word and go with nothing in their place, one (page 294, "as|justly") falls between words with no space and gets one.
+- Tables are bare (wrapped for the reader), their centred captions become head lines, the key under the Bend's table
+  a paragraph, verse a quotation a stanza to a paragraph; typographic entities are written as characters.
+
+Re-run after touching: `node .claude/fetch-book.js riis-other-half` (reads the cache; check "28 divisions, 25 notes (25
+markers …), 4 head(s) inside a chapter, 9 table(s) kept, 44 figure(s) left out, 259 printed page mark(s)" and no
+warnings), then `node .claude/book-checks.js riis-other-half`.

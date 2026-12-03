@@ -13633,6 +13633,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (Smith, Malthus, Locke): this dark olive stands 12.9 from its nearest, the Epic of Gilgamesh, 73.8 from Smith,
      107.3 from Malthus, 66.8 from Locke, and reads 4.54:1. */
   "David Ricardo": "#666000",
+  /* Dec 2026, adding Riis's How the Other Half Lives: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on
+     the tightest light paper, #DAD8CF), maximising the CIE76 distance from the 123 inks above. THE EURIPIDES TEST: held
+     19 or more from the books read beside it (Douglass, Jacobs, Stowe, Lincoln, Roosevelt, Franklin, Tocqueville): this
+     sepia brown stands 12.0 from its nearest, Sigmund Freud, 36.5 from the nearest companion, and reads 4.64:1. */
+  "Jacob A. Riis": "#815226",
   /* Dec 2026, adding The Jungle: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest light
      paper, #DAD8CF), maximising the CIE76 distance from the 123 inks above. THE EURIPIDES TEST: held 19 or more from
      Stowe, Lincoln, Roosevelt, Marx and Douglass, read beside it, this dusky plum stands 12.2 from its nearest, Ashoka,
@@ -20295,6 +20300,32 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Section",
       count: 32,
       total: 32,
+    },
+    {
+      id: "riis-other-half",
+      title: "How the Other Half Lives",
+      subtitle: "Studies Among the Tenements of New York",
+      author: "Jacob A. Riis",
+      written: "1890",
+      year: 1890,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: written in English. */
+      edition: "Charles Scribner's Sons, New York, 1890 (the first edition)",
+      /* No limit to state: published in 1890, its author dead since 1914. Gutenberg's ebook 45502, the first edition.
+         See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Jacob A. Riis published How the Other Half Lives in New York in 1890 and died in " +
+        "1914, so the book is out of copyright everywhere. The text is Project Gutenberg's transcription of Charles " +
+        "Scribner's Sons' first edition of 1890.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/45502",
+      /* NO `origLang`: the book is English. Twenty-eight sections — the Preface, the Introduction, the twenty-five
+         chapters and the Appendix — so a tab's number runs two ahead of the chapter's, whose numeral opens each title. */
+      chapterWord: "Section",
+      count: 28,
+      total: 28,
     },
   ];
   const BOOK_BY_ID = {};
