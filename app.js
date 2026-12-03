@@ -36593,9 +36593,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        reset the row. */
     /* ONE MARK PER CENTURY FROM 1 CE (Dec 2026, on request — it was 1 CE to 500, 500 to 1300, After
        1300): "1st century CE" holds 1–100, "5th century CE" 401–500, by the row's `year` (its earliest
-       year). Before 1 CE the two broad marks stay. */
+       year). AND ONE PER CENTURY BCE (Dec 2026, on request — it was Before 500 BCE, 500 BCE to 1 CE):
+       "1st century BCE" holds 100–1 BCE (year -100 to -1), "5th century BCE" 500–401 BCE. */
     const ordinal = (n) => n + ((n % 100 >= 11 && n % 100 <= 13) ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
-    const eraOf = (b) => (b.year == null ? "Undated" : b.year < -500 ? "Before 500 BCE" : b.year < 1 ? "500 BCE to 1 CE"
+    const eraOf = (b) => (b.year == null ? "Undated"
+      : b.year < 1 ? ordinal(Math.floor((-b.year - 1) / 100) + 1) + " century BCE"
       : ordinal(Math.floor((b.year - 1) / 100) + 1) + " century CE");
     const timelineHTML = (list) => {
       const marks = key === "written";
