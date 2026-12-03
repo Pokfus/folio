@@ -26718,6 +26718,85 @@ const BOOKS = {
       [/<p><br><\/p>\n/g, "", "XLIII: an empty paragraph under George's letter"],
     ],
   },
+  "sinclair-jungle": {
+    title: "The Jungle",
+    author: "Upton Sinclair",
+    /* NO `translator`: written in English. */
+    edition: "The first edition, Doubleday, Page & Company, New York, 1906",
+    written: "1905–1906",
+    year: 1905,
+    /* ---------- THE LICENCE, and its one limit ----------
+       Sinclair published the novel as a serial in the socialist weekly Appeal to Reason (February–November 1905) and
+       as a book with Doubleday, Page & Company in February 1906 (the colophon: "Copyright, 1905, 1906, by Upton
+       Sinclair. Published February, 1906."). Published before 1929, so it is out of copyright in the United States;
+       Sinclair died on 25 November 1968, so where the term is the author's life plus seventy years it stays in
+       copyright to the end of 2038. Said outright in `rights`, as the Art of War's and Ross's Aristotle's are.
+       The transcription is Wikisource's `The Jungle (Sinclair, 1906)`, of the scan `The Jungle (1906).djvu`
+       (Doubleday, Page & Co., New York, 1906), one subpage per chapter, each a plain page range (13–425), PROOFREAD
+       (the index's progress is C; every page of the 31 chapters carries `data-page-quality="3"`), not validated.
+       Not taken: the cover, the list of Sinclair's other books, the title page, the colophon and the dedication
+       "To the Workingmen of America" (the front matter quotes it). Two footnotes, both Sinclair's: the pronunciation of
+       Jurgis (I) and the Department of Agriculture's inspection rules (IX). The chapters have no titles: the scan
+       heads each with its numeral only ("CHAPTER I", under the half-title "THE JUNGLE" over the first). */
+    rights:
+      "Public domain in the United States: Upton Sinclair published The Jungle in 1906 — before 1929 — so its " +
+      "copyright has expired there. Sinclair died in 1968, so where the term is the author's life plus seventy " +
+      "years, including the United Kingdom and the European Union, the novel remains in copyright until the end " +
+      "of 2038. The text is the proofread Wikisource transcription of the first edition, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/The_Jungle_(Sinclair,_1906)",
+
+    /* THE FRONT MATTER — chapter 0. The plot is read off this text; the serial, the book, the stockyards visit, the
+       reception, the two Acts of 30 June 1906 and Sinclair's life are the part every account agrees on. The
+       "aimed at the public's heart" line is Sinclair's own, in Cosmopolitan, October 1906. */
+    about: [
+      "<b>The Jungle</b> is a novel about the immigrant workers of the Chicago stockyards, written by Upton " +
+        "Sinclair, a young socialist writer, after seven weeks spent among the packing houses in the autumn of " +
+        "1904, on a commission from the socialist weekly <i>Appeal to Reason</i>. It ran in the <i>Appeal</i> " +
+        "as a serial through 1905 and came out as a book in New York in February 1906, dedicated " +
+        "<i>To the Workingmen of America</i>.",
+      "It follows one family from Lithuania. The book opens on the wedding feast of Jurgis Rudkus and Ona " +
+        "Lukoszaite in the district behind the yards, and goes back to tell how Jurgis, Ona and her relations " +
+        "came to Chicago, sure that a man as young and strong as Jurgis could not fail there. They take work in " +
+        "the packing houses, and sign for a house that turns out to be a swindle. The chapters that follow are " +
+        "a slow undoing: injury, sickness, the speeding-up of the work, a foreman who forces Ona to submit to " +
+        "him, prison for Jurgis when he beats the man, and deaths in the family. Jurgis leaves the city, tramps " +
+        "the countryside, comes back as a beggar, a thief and a hired man of the machine politicians, and at " +
+        "last, at a political meeting, hears a socialist speaker; the last chapters are his conversion and the " +
+        "case for socialism, and the book ends on the cry of a speech on election night: <i>Chicago will be " +
+        "ours!</i>",
+      "Sinclair meant it to rouse its readers over the workers, and they were roused over the meat: its pages " +
+        "on diseased cattle, spoiled meat chemically disguised and men who fell into the rendering tanks caused " +
+        "an outcry in the United States and abroad. \"I aimed at the public's heart,\" Sinclair wrote that year, " +
+        "\"and by accident I hit it in the stomach.\" President Theodore Roosevelt sent two investigators to " +
+        "Chicago, whose report confirmed much of the book's account of the plants, and on 30 June 1906 he signed " +
+        "the Meat Inspection Act and the Pure Food and Drug Act.",
+      "Sinclair was born in Baltimore in 1878 and wrote some ninety books after this one. He spent its earnings " +
+        "on a short-lived cooperative house in New Jersey, ran for governor of California as the Democratic " +
+        "candidate in 1934 on his programme to End Poverty in California, won the Pulitzer Prize for fiction in " +
+        "1943 for <i>Dragon's Teeth</i>, and died in New Jersey in 1968.",
+      "The text here is the first edition, published by Doubleday, Page & Company in 1906, in its own spelling " +
+        "and with the Lithuanian words Sinclair gives his characters. The thirty-one chapters have no titles in " +
+        "the book, only their numerals. Its language about immigrants and about race is that of 1906; its " +
+        "account of the strike of 1904, in which Black strikebreakers are brought into the yards, draws on the " +
+        "racial prejudice of its time. Not included: the cover, the title page and the dedication page.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 31 }, (_, i) => i + 1),
+    page: (n) => "The Jungle (Sinclair, 1906)/Chapter " + n,
+    // the book gives its chapters no names, only their numerals: nothing is composed here
+    titleOf: (n) => "Chapter " + toRoman(n),
+    minChars: 3000,
+    /* The printed head of every chapter — "CHAPTER II", which the tab already says — and, over chapter I, the
+       half-title "THE JUNGLE". They arrive as one centred block, i.e. a blockquote. */
+    dropHeads: [/^(?:THE JUNGLE )?CHAPTER [IVXL]+\.?$/],
+    reFixes: [
+      // the printed "THE END" under chapter XXXI, a centred block, i.e. a quotation it is not
+      [/\n?<blockquote>\n<p>the end<\/p>\n<\/blockquote>\s*$/g, "", "XXXI: the printed THE END"],
+      // the blank line the transcription sets above the Lithuanian song in chapter I
+      [/<blockquote><br>\n/g, "<blockquote>\n", "I: a block opening on a blank line"],
+    ],
+  },
   "lewis-clark-journals": {
     title: "The Journals of Lewis and Clark",
     subtitle: "1804–1806",
@@ -27629,6 +27708,84 @@ const BOOKS = {
     // the base page cut in two, the cover and advertisements dropped, the centred heads — see manifestoPrep
     prep: "manifesto",
   },
+  "turner-frontier": {
+    title: "The Significance of the Frontier in American History",
+    author: "Frederick Jackson Turner",
+    /* NO `translator`: written in English, so the run header names the printing. */
+    edition:
+      "The Frontier in American History, by Frederick Jackson Turner, chapter I, Henry Holt and Company, New York, " +
+      "1921 (copyright 1920)",
+    written: "1893",
+    year: 1893,
+    /* ---------- THE LICENCE, AND WHY THIS TEXT ----------
+       Turner read the paper to the American Historical Association in Chicago on 12 July 1893; it was printed in
+       the Proceedings of the State Historical Society of Wisconsin (14 December 1893) and in the Association's
+       Annual Report for 1893 (pp. 199–227). THE SOURCE IS PROJECT GUTENBERG EBOOK 22994, a proofread transcription
+       of Turner's own collection The Frontier in American History (Holt; title page 1921, copyright 1920), whose
+       chapter I is the essay. Turner's preface says the essays are issued "as they were originally printed, with
+       the exception of a few slight corrections of slips", and his first note says "The present text is that of
+       the Report of the American Historical Association for 1893" — so this is the 1893 text, in the author's
+       own reprint, with the printed page's 54 notes. Wikisource's "The Significance of the Frontier in American
+       History" redirects to "The Frontier in American History/Chapter I", which is Gutenberg 22994 again with no
+       scan behind it (its header says so), so it is no better witnessed. The AHA Report of 1893 is on the
+       Internet Archive as an uncorrected OCR only. Fetched from Gutenberg's pglaf mirror, the same file as
+       www.gutenberg.org's (compared byte for byte, Dec 2026). Published in 1920/1921, before 1929, so public
+       domain in the United States; Turner died in 1932. The file holds all thirteen essays; `prep: "turner"`
+       keeps only the first and reshapes it into the `pgchapters` form. One part. */
+    rights:
+      "Public domain in the United States: Turner read this paper in 1893, and the text here is his own reprint of " +
+      "it in The Frontier in American History, published in 1920, before 1929, so its copyright has expired. " +
+      "Turner died in 1932, so it is also public domain wherever the term is the author's life plus 90 years or " +
+      "less. The text is Project Gutenberg's transcription.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/22994",
+    urls: ["https://gutenberg.pglaf.org/2/2/9/9/22994/22994-h/22994-h.htm"],
+    layout: "pgchapters",
+    /* the collection's first essay, cut out and reshaped into James's form — see `turnerPrep` */
+    prep: "turner",
+    chapterHead: /<h3 class="won">([IVX]+)<\/h3>/,
+
+    about: [
+      "<b>The Significance of the Frontier in American History</b> is the paper in which Frederick Jackson " +
+        "Turner argued that the frontier, not Europe, had made America. He read it to the American Historical " +
+        "Association in Chicago on 12 July 1893, during the World's Columbian Exposition, and it became one " +
+        "of the most influential essays ever written on American history. Its starting point is a sentence in " +
+        "a bulletin of the census of 1890, which said that the unsettled area had been so broken into that " +
+        "<i>there can hardly be said to be a frontier line</i>. That, Turner wrote, <i>marks the closing of " +
+        "a great historic movement</i>.",
+      "His claim is that <i>the existence of an area of free land, its continuous recession, and the advance " +
+        "of American settlement westward, explain American development</i>. The frontier is <i>the outer edge " +
+        "of the wave—the meeting point between savagery and civilization</i>, and each time settlement moved " +
+        "west, society began again from the simple conditions of the wilderness. <i>The wilderness masters the " +
+        "colonist</i>: it strips him of Europe, and what he makes of it is something new. So the frontier was " +
+        "<i>the line of most rapid and effective Americanization</i>. <i>Stand at Cumberland Gap</i>, he " +
+        "writes, <i>and watch the procession of civilization, marching single file</i> — the buffalo, the " +
+        "Indian, the fur-trader and hunter, the cattle-raiser, the pioneer farmer.",
+      "From there the essay traces what the West did to the nation: it mixed the immigrants, who <i>in the " +
+        "crucible of the frontier</i> were <i>Americanized, liberated, and fused into a mixed race</i>; it " +
+        "drew the nation together through its laws on land, the tariff and internal improvements; and it bred individualism, " +
+        "which <i>from the beginning promoted democracy</i>. To it <i>the American intellect owes its striking " +
+        "characteristics</i>: <i>that coarseness and strength combined with acuteness and inquisitiveness</i>. " +
+        "<i>The true point of view in the history of this nation</i>, Turner says, <i>is not the Atlantic coast, " +
+        "it is the Great West</i>. The essay ends on the census's news: <i>the frontier has gone, and with its " +
+        "going has closed the first period of American history</i>.",
+      "Turner was born in Portage, Wisconsin, in 1861 and was teaching at the University of Wisconsin when he " +
+        "wrote it; he moved to Harvard in 1910 and died in 1932. His frontier thesis shaped the " +
+        "study of the American past for half a century. Later historians challenged it, above all for treating " +
+        "the West as <i>free land</i> and an empty wilderness and for leaving out the peoples who already lived " +
+        "there; it remains the starting point of that argument.",
+      "The text here is Turner's own reprint of the paper as the first chapter of <i>The Frontier in American " +
+        "History</i> (1920), where, his preface says, the essays are issued <i>as they were originally printed, " +
+        "with the exception of a few slight corrections of slips</i>; his first note gives it as the text of " +
+        "the Association's report for 1893. Its 54 notes are his. Its spelling is American (<i>colonization</i>, " +
+        "<i>travelers</i>). It is printed in one piece, so the book is one part.",
+    ],
+
+    chapterWord: "Part",
+    titleOf: () => "The Significance of the Frontier in American History",
+    chapters: [1],
+  },
+
   "lincoln-speeches-writings": {
     title: "Speeches and Writings",
     subtitle: "With the Lincoln–Douglas Debates of 1858",
@@ -30043,6 +30200,108 @@ const BOOKS = {
       "XXVIII. On the Influence of Demand and Supply on Prices",
       "XXIX. Mr. Malthus's Opinions on Rent",
     ][n],
+    minChars: 800,
+  },
+  "riis-other-half": {
+    title: "How the Other Half Lives",
+    subtitle: "Studies Among the Tenements of New York",
+    author: "Jacob A. Riis",
+    /* NO `translator`: written in English. */
+    edition: "Charles Scribner's Sons, New York, 1890 (the first edition)",
+    written: "1890",
+    year: 1890,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Published in New York in 1890 (the copyright page: "Copyright, 1890, by CHARLES SCRIBNER'S SONS"); Riis died in
+       1914, so every life-plus term, a hundred years included, has run out. THE SOURCE IS PROJECT GUTENBERG EBOOK
+       45502, a proofread transcription of the first edition (title page: "NEW YORK / CHARLES SCRIBNER'S SONS / 1890",
+       printed by Trow's), whose transcriber moved the pictures to the nearest paragraph break and listed five
+       readings in a note (four left as printed, one corrected). gutenberg.org was down for maintenance (3 Dec 2026),
+       so the file was read from its pglaf mirror, which serves the same file at the same path. The frontispiece, the
+       title page, the contents, the list of illustrations and the transcriber's note are not imported. */
+    rights:
+      "Public domain worldwide. Jacob A. Riis published How the Other Half Lives in New York in 1890 and died in " +
+      "1914, so the book is out of copyright everywhere. The text is Project Gutenberg's transcription of Charles " +
+      "Scribner's Sons' first edition of 1890.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/45502",
+    urls: ["https://gutenberg.pglaf.org/4/5/5/0/45502/45502-h/45502-h.htm"],
+    layout: "pgchapters",
+    /* the file's heads, notes, pictures, tables and verse are reshaped into James's form first — see `riisPrep` */
+    prep: "riis",
+    chapterHead: /<h5 id="RIIS_([IVXL]+)">/,
+    front: [{ n: 1, vol: 1, anchor: 'id="PREFACE"' }],
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the dates are the record's. */
+    about: [
+      "<b>How the Other Half Lives</b> is Jacob A. Riis's report on the tenements of New York, the crowded rented " +
+        "houses in which, by his reckoning, three-fourths of the city's people lived. It opens on an old saying, " +
+        "that <i>one half of the world does not know how the other half lives</i>, and makes it the book's charge: " +
+        "the half on top did not know <i>because it did not care</i>. In New York, Riis writes, <i>the boundary " +
+        "line of the Other Half lies through the tenements</i>.",
+      "The first chapters tell how the tenement began — the old family houses along the East River let out room " +
+        "by room after the war of 1812, then the <i>rear house</i> and the barracks built for the purpose — and how " +
+        "the city woke to it, with a Board of Health and the Tenement-House Act of 1867. The middle of the book " +
+        "walks the districts one by one: the downtown back-alleys, the Italians and the Mulberry Bend, Chinatown, " +
+        "the Jewish quarter and its sweatshops, the Bohemian cigarmakers and the colour line, then the stale-beer " +
+        "dives and the cheap lodging-houses, the street children, the saloons, the working girls, pauperism and " +
+        "crime. The last chapters weigh what has been done — the model tenements built on a programme of " +
+        "<i>Philanthropy and five per cent.</i> — and set out in eight points how the case stands: the tenement " +
+        "<i>has come to stay, and must itself be the solution of the problem with which it confronts us</i>. An " +
+        "Appendix gives the statistics of population, deaths, crime and immigration.",
+      "Riis was born in Ribe, in Denmark, in 1849 and emigrated to the United States in 1870. After years of odd " +
+        "jobs and poverty he became a newspaper reporter, and from 1877 he covered the police headquarters in " +
+        "Mulberry Street, first for the <i>New York Tribune</i> and later for the <i>Evening Sun</i>; the <i>many " +
+        "and exacting duties of a newspaper man's life</i>, his Preface says, would hardly have let him finish the " +
+        "book without help. It grew out of an article of the same title " +
+        "in <i>Scribner's Magazine</i> in December 1889, and Charles Scribner's Sons published it the next year. " +
+        "Riis went on writing and campaigning against the slums for the rest of his life, and died in 1914.",
+      "The title page promises illustrations <i>chiefly from photographs taken by the author</i>, many of them made " +
+        "with the new magnesium flash in rooms and alleys too dark for an ordinary exposure; of one attic room he " +
+        "writes that it was <i>so small that I was unable to get a photograph of it even by placing the camera " +
+        "outside the open door</i>. He wrote as a reformer for readers who had never entered a tenement, and his " +
+        "portraits of the city's peoples — the Italians, the Chinese, the Jews, the Black tenants and others — deal " +
+        "in the racial and national stereotypes of his day, which a reader now will find harsh. They are given here " +
+        "as he printed them.",
+      "The text here is the first edition, as Scribner printed it in 1890, in its own American spelling. It is " +
+        "given in its own order: the Preface; the Introduction, headed by the lines of James Russell Lowell that " +
+        "stand on a page of their own before it; the twenty-five chapters, each title opening with its chapter's " +
+        "numeral, so a tab's number runs two ahead of the chapter's; and the Appendix. The tables are Riis's, and " +
+        "his footnotes are kept under each chapter. The photographs and plans are not reproduced, and neither are " +
+        "the two footnotes set on their captions. Not included: the title page, the contents and the list of " +
+        "illustrations.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 28 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Preface", "Introduction",
+      "I. Genesis of the Tenement",
+      "II. The Awakening",
+      "III. The Mixed Crowd",
+      "IV. The Down Town Back-alleys",
+      "V. The Italian in New York",
+      "VI. The Bend",
+      "VII. A Raid on the Stale-beer Dives",
+      "VIII. The Cheap Lodging-houses",
+      "IX. Chinatown",
+      "X. Jewtown",
+      "XI. The Sweaters of Jewtown",
+      "XII. The Bohemians—Tenement-house Cigarmaking",
+      "XIII. The Color Line in New York",
+      "XIV. The Common Herd",
+      "XV. The Problem of the Children",
+      "XVI. Waifs of the City’s Slums",
+      "XVII. The Street Arab",
+      "XVIII. The Reign of Rum",
+      "XIX. The Harvest of Tares",
+      "XX. The Working Girls of New York",
+      "XXI. Pauperism in the Tenements",
+      "XXII. The Wrecks and the Waste",
+      "XXIII. The Man with the Knife",
+      "XXIV. What Has Been Done",
+      "XXV. How the Case Stands",
+      "Appendix: Statistics Bearing on the Tenement Problem",
+    ][n],
+    /* the Preface is about 1,100 characters */
     minChars: 800,
   },
 };
@@ -44928,6 +45187,48 @@ function titleCaseHead(t) {
 }
 
 /* ============================================================
+   TURNER'S FRONTIER ESSAY — one essay cut out of a Gutenberg collection, in the `pgchapters` form     (prep: "turner")
+   ============================================================
+   Dec 2026. Project Gutenberg's ebook 22994 is Turner's The Frontier in American History, thirteen essays; the
+   book is chapter I, from its `<h2>I</h2>` to chapter II's head. Three things differ from James's form and are
+   reshaped here: the rule between essays is `<hr style=…>`, not `<hr class="chap">` (one is written after the
+   essay); the notes are keyed by PAGE AND INDEX ("Footnote_25:1_41") with the file's serial last, which the
+   reader's `Footnote_(\d+)_\d+` cannot read, so every key becomes the serial twice (`Footnote_41_41`); and the
+   page marks are `<span class='pagenum'>` in single quotes. The title is an `<h3>` carrying note 1 (where the
+   paper was read and printed), so it becomes the `<h4>` James's reader carries a head note down onto. The four
+   quotations (`<div class="blockquot">`) become blockquotes, a transcriber's `<ins class="corr">` (one stop the
+   printing lacks) is unwrapped and counted, and every entity is written as a character. Counts are asserted. */
+function turnerPrep(h, warn) {
+  const ENT = { mdash: "—", AElig: "Æ", eacute: "é", euml: "ë", ouml: "ö" };
+  /* an old file: "***START OF" with no space, which the reader's own test would not see — written out in its form */
+  const s0 = h.search(/\*\*\* ?START OF/), e0 = h.search(/\*\*\* ?END OF/);
+  if (s0 < 0 || e0 < 0) throw new Error("turner: Gutenberg's START and END lines are missing");
+  const a = h.indexOf("<h2>I</h2>", s0), b = h.indexOf('<h2><a name="chapter_ii" id="chapter_ii"></a>II</h2>', s0);
+  if (a < 0 || b < 0 || b < a) throw new Error("turner: the heads of chapters I and II are not where expected");
+  let s = h.slice(a + "<h2>I</h2>".length, b);
+  const count = (rx) => (s.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("turner: expected " + n + " " + what + ", found " + k); };
+  want("titles", 1, /<h3><span class="smcap">The Significance of the Frontier in American History<\/span>/g);
+  want("notes", 54, /<div class="footnote">/g);
+  want("note markers", 54, /class="fnanchor"/g);
+  want("quotations", 4, /<div class="blockquot">/g);
+  want("transcriber's corrections", 1, /<ins class="corr"/g);
+  s = s.replace(/&([A-Za-z0-9]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("turner: an entity the prep does not know: " + w);
+    return w;
+  });
+  s = s.replace(/<h3><span class="smcap">([^<]+)<\/span>([\s\S]*?)<\/h3>/, "<h4>$1$2</h4>");
+  s = s.replace(/(Footnote|FNanchor)_\d+:\d+_(\d+)/g, "$1_$2_$2");
+  s = s.replace(/<span class='pagenum'>/g, '<span class="pagenum">');
+  s = s.replace(/<ins class="corr"[^>]*>([\s\S]*?)<\/ins>/g, "$1");
+  s = s.replace(/<div class="blockquot">([\s\S]*?)<\/div>/g, "<blockquote>$1</blockquote>");
+  if (/<div class="blockquot"|<ins\b|<h[1-35-6]\b(?![^>]*>FOOTNOTES)/.test(s.replace(/<h3>FOOTNOTES:<\/h3>/, "")))
+    warn("turner: markup the prep did not expect is left in the essay");
+  return h.slice(0, s0) + '*** START OF THE ESSAY\n<h3 class="won">I</h3>\n' + s + '<hr class="chap" />\n*** END OF THE ESSAY\n' + h.slice(e0);
+}
+
+/* ============================================================
    LOCKE'S SECOND TREATISE — a Gutenberg file reshaped into the `pgchapters` form     (prep: "locke")
    ============================================================
    Dec 2026. Gutenberg ebook 7370 is the Second Treatise in the text of the 1764 edition (the "sixth" printing
@@ -45142,6 +45443,117 @@ function ricardoPrep(h, warn) {
   b = b.replace(/<span class="smcap">([^<]*)<\/span>/g, "$1");
   if (/<div\b(?! class="(?:center|footnote)")/.test(b.slice(first))) warn("ricardo: a block the prep does not know is left in the text");
   return h.slice(0, s0) + b + h.slice(e0);
+}
+
+/* ============================================================
+   RIIS'S HOW THE OTHER HALF LIVES — one Gutenberg file reshaped into the `pgchapters` form     (prep: "riis")
+   ============================================================
+   Dec 2026. Gutenberg ebook 45502 is a proofread transcription of the first edition (Charles Scribner's Sons, New
+   York, 1890), its pictures moved by the transcriber to the nearest paragraph break. This rewrites it into the
+   shape `extractPgChapters` reads, every count checked and THROWING on a mismatch:
+   · TWENTY-EIGHT DIVISIONS: the Preface (`<h2>PREFACE.</h2>`), the Introduction, the 25 chapters and the Appendix,
+     each `<h2>` numeral over a `<span class="subtitle">` title. Every division but the Preface gets a sequential
+     `<h5 id="RIIS_N">` numeral for `chapterHead`, the printed numerals checked as I..XXV first, and its title an
+     `<h4>`, which the reader drops (the tab names it, from `titleOf`).
+   · LOWELL'S VERSES, the book's epigraph, stand on a page of their own between the Preface and page 1, as their
+     own division; they are made the head of the Introduction (Riis's last chapter quotes them back: "the poet,
+     with whose lines I prefaced this book"). The running title over the Introduction goes.
+   · THE NOTES: 27, run 1–27 in one block after the Appendix, bare anchors (`Footnote_12`). Each goes to the foot of
+     the division its marker stands in, in James's anchor form (`Footnote_12_12`). Notes 4 and 17 are cited from
+     pictures' captions — the plan of a tenement of 1863, and the coal-heaver's home in Poverty Gap ("The family in
+     the picture lived above …") — and go with the pictures, checked. Three markers stand in the
+     Appendix's table cells and are kept there.
+   · THE PICTURES (Riis's photographs and the plans) go with their captions: a `figcenter`, a `figleft`, a
+     `figure-container` of two halves, and one plain `<div>` holding the same picture twice (a full and a split
+     version for e-readers) are each made the bare `figcenter` the reader drops.
+   · THE TABLES (the death-rates of the Bend, the rents under white and coloured tenants, the Appendix's statistics)
+     are bare `<table>`s, put in the `<div class="center">` the reader keeps whole; a table's centred caption becomes
+     a head line, and the key under the Bend's table (a `<ul>`) a paragraph, a letter to a line.
+   · VERSE (`poetry-container`, a `<div>` per line) becomes a quotation, a stanza to a paragraph.
+   · PAGE MARKS are `<a class="pagenum">` here; 27 fall inside a word, so each is removed with nothing in its place —
+     but one (page 294) falls between two words with no space either side ("as" | "justly"), and gets one. */
+function riisPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("riis: expected " + n + " " + what + ", found " + k); };
+  const ENT = { mdash: "—", ldquo: "“", rdquo: "”", lsquo: "‘", rsquo: "’", frac12: "½" };
+  h = h.replace(/&([A-Za-z0-9]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("riis: an entity the prep does not know: " + w);
+    return w;
+  });
+  want("division rules", 31, /<hr class="chap" \/>/g);
+  /* the page marks, as the reader's spans; the one between two words keeps a space */
+  want("page marks", 303, /<a class="pagenum" id="Page_\d+" title="\d+"><\/a>/g);
+  want("page marks between two words", 1, /as<a class="pagenum" id="Page_294" title="294"><\/a>justly/g);
+  h = h.replace(/as(<a class="pagenum" id="Page_294" title="294"><\/a>)justly/, "as $1justly");
+  h = h.replace(/<a class="pagenum" id="Page_(\d+)" title="\d+"><\/a>/g, '<span class="pagenum">$1</span>');
+  /* the notes, out of their block; the block's place becomes the rule that closes the Appendix */
+  const fs0 = h.indexOf('<div class="footnotes">');
+  if (fs0 < 0) throw new Error("riis: no FOOTNOTES block");
+  const fs1 = pgDivEnd(h, fs0);
+  const notes = [];
+  for (const m of h.slice(fs0, fs1).matchAll(/<p><a id="Footnote_(\d+)" href="#FNanchor_\1"><span class="label">\[\1\]<\/span><\/a>([\s\S]*?)<\/p>/g))
+    notes.push({ n: +m[1], html: '<div class="footnote"><p><a id="Footnote_' + m[1] + "_" + m[1] + '"></a><a href="#FNanchor_' +
+      m[1] + "_" + m[1] + '"><span class="label">[' + m[1] + "]</span></a>" + m[2] + "</p></div>" });
+  if (notes.length !== 27 || notes.some((x, i) => x.n !== i + 1)) throw new Error("riis: the notes do not run 1–27");
+  h = h.slice(0, fs0) + '<hr class="chap" />\n' + h.slice(fs1);
+  want("note markers", 27, /<a id="FNanchor_(\d+)" href="#Footnote_\1" class="fnanchor">\[\1\]<\/a>/g);
+  /* notes 4 and 17 are on pictures' captions and go with the pictures */
+  const onCaption = [];
+  h = h.replace(/(<div class="caption">[^<]*)<a id="FNanchor_(\d+)" href="#Footnote_\2" class="fnanchor">\[\2\]<\/a>/g, (w, cap, k) => { onCaption.push(+k); return cap; });
+  if (onCaption.join() !== "4,17") throw new Error("riis: expected notes 4 and 17 on a caption, found " + (onCaption.join() || "none"));
+  h = h.replace(/<a id="FNanchor_(\d+)" href="#Footnote_\1" class="fnanchor">\[\1\]<\/a>/g,
+    (w, k) => '<a href="#Footnote_' + k + "_" + k + '" class="fnanchor">[' + k + "]</a>");
+  const ins = new Map();
+  for (const x of notes) {
+    if (onCaption.includes(x.n)) continue;
+    const at = h.indexOf('href="#Footnote_' + x.n + "_" + x.n + '"');
+    if (at < 0) throw new Error("riis: note " + x.n + " is never cited");
+    const hr = h.indexOf('<hr class="chap" />', at);
+    if (hr < 0) throw new Error("riis: no rule after note " + x.n + "'s marker");
+    ins.set(hr, (ins.get(hr) || "") + "\n" + x.html + "\n");
+  }
+  [...ins.keys()].sort((a, b) => b - a).forEach((at) => { h = h.slice(0, at) + ins.get(at) + h.slice(at); });
+  /* the heads */
+  want("Preface heads", 1, /<h2>PREFACE\.<\/h2>/g);
+  h = h.replace(/<h2>PREFACE\.<\/h2>/, '<h4 id="PREFACE">PREFACE</h4>');
+  const intro = /<hr class="chap" \/>\s*<p><span class="pagenum">1<\/span><\/p>\s*<p class="titlepage large">HOW THE OTHER HALF LIVES\.<\/p>\s*<h2><em>INTRODUCTION\.<\/em><\/h2>/;
+  if (!intro.test(h)) throw new Error("riis: the Introduction's head is not where it was");
+  h = h.replace(intro, "");
+  want("epigraphs", 1, /<hr class="chap" \/>\s*<div class="poetry-container">\s*<div class="poetry">\s*<div class="stanza">\s*<div class="line">“With gates of silver/g);
+  h = h.replace(/(<hr class="chap" \/>)(\s*<div class="poetry-container">\s*<div class="poetry">\s*<div class="stanza">\s*<div class="line">“With gates of silver)/,
+    '$1\n<h5 id="RIIS_I">I</h5>\n<h4>INTRODUCTION</h4>$2');
+  let k = 1, printed = 0;
+  h = h.replace(/<h2>(CHAPTER ([IVX]+)\.|APPENDIX\.)<br \/>\s*<span class="subtitle">([\s\S]*?)<\/span><\/h2>/g, (w, hd, r, t) => {
+    if (r && r !== toRoman(++printed)) throw new Error("riis: chapter " + printed + " is headed " + r);
+    return '<h5 id="RIIS_' + toRoman(++k) + '">' + toRoman(k) + "</h5>\n<h4>" + t.replace(/\s+/g, " ").trim() + "</h4>";
+  });
+  if (printed !== 25 || k !== 27) throw new Error("riis: " + printed + " chapters and " + (k - 1 - printed) + " appendix read, 25 and 1 expected");
+  want("heads left (the contents, the list of illustrations, the transcriber's note: outside every division)", 3, /<h2>/g);
+  /* the pictures */
+  want("figures", 41, /<div class="figcenter">/g);
+  want("pictures set twice", 1, /<div>\s*<a id="i\d+"><\/a>\s*<div class="fullimage">/g);
+  h = h.replace(/<div>(?=\s*<a id="i\d+"><\/a>\s*<div class="fullimage">)/, '<div class="riis-twice">');
+  h = pgTakeDivs(h, "riis-twice|figure-container|figleft", () => '<div class="figcenter"></div>');
+  want("figures after", 45, /<div class="figcenter">/g);
+  /* the tables, their captions and the key */
+  want("table captions", 4, /<p class="center(?: smcap)?">/g);
+  h = h.replace(/<p class="center(?: smcap)?">([\s\S]*?)<\/p>/g, (w, t) => "<h6>" + t.replace(/\s+/g, " ").trim() + "</h6>");
+  want("lists", 1, /<ul>/g);
+  h = h.replace(/<ul>([\s\S]*?)<\/ul>/g, (w, b) =>
+    "<p>" + [...b.matchAll(/<li>([\s\S]*?)<\/li>/g)].map((m) => m[1].trim()).join("<br>") + "</p>");
+  want("tables", 12, /<table\b/g);
+  h = h.replace(/<table\b[\s\S]*?<\/table>/g, (t) => '<div class="center">' + t + "</div>");
+  /* verse */
+  want("verse blocks", 4, /<div class="poetry-container">/g);
+  h = pgTakeDivs(h, "poetry-container", (blk) => {
+    const st = blk.includes('class="stanza"') ? blk.split('<div class="stanza">').slice(1) : [blk];
+    const paras = st.map((s) => [...s.matchAll(/<div class="line">([\s\S]*?)<\/div>/g)].map((m) => m[1].replace(/\s+/g, " ").trim()).join("<br>"));
+    if (paras.some((p) => !p)) throw new Error("riis: a verse block with an empty stanza: " + blk.slice(0, 80));
+    return "<blockquote>" + paras.map((p) => "<p>" + p + "</p>").join("") + "</blockquote>";
+  });
+  want("verse lines left", 0, /<div class="line">/g);
+  return h;
 }
 /* A bare table into the centred block `extractPgChapters` keeps (or, in a note, sets a row to a line), the paragraph
    inside a cell unwrapped. */
@@ -50198,7 +50610,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +
