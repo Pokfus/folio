@@ -13582,6 +13582,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      TEST: held 19 or more from Douglass, Lincoln, Jefferson, Tolstoy and Voltaire, read beside it, this dark slate stands
      12.3 from its nearest and 23.7 from the nearest of those, and reads 6.95:1 on the tightest light paper. */
   "Harriet Beecher Stowe": "#393651",
+  /* Dec 2026, adding The Souls of Black Folk: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, at least 4.5:1 on
+     the tightest light paper, #DAD8CF), maximising the CIE76 distance from the 123 inks here. THE EURIPIDES TEST: held
+     19 or more from Douglass, Jacobs, Stowe, Lincoln and Roosevelt, read beside it, this dusky plum stands 12.5 from
+     its nearest, Plato, 30.0 from the nearest of those, and reads 4.55:1. */
+  "W. E. B. Du Bois": "#904566",
   /* Dec 2026, adding Einhard's Life of Charlemagne: the same sweep (L 12.3–47.8, chroma 18–85, at least 4.5:1 on the
      tightest light paper, #DAD8CF), maximising the CIE76 distance from the 110 inks above: this raspberry stands 13.3
      from its nearest and reads 4.65:1. */
@@ -19179,6 +19184,32 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 45,
       total: 45,
+    },
+    {
+      id: "dubois-souls-of-black-folk",
+      title: "The Souls of Black Folk",
+      subtitle: "Essays and Sketches",
+      author: "W. E. B. Du Bois",
+      written: "1897–1903",
+      year: 1897,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "The second edition, A. C. McClurg & Co., Chicago, 1903",
+      /* A LIMIT TO STATE: published in 1903, so public domain in the United States; Du Bois died in 1963, so under
+         life plus seventy it stays in copyright until 2034. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States: W. E. B. Du Bois published The Souls of Black Folk in Chicago in 1903. " +
+        "He died in 1963, so where the term is the author's life plus seventy years the book remains in copyright " +
+        "until 2034. The text is the validated Wikisource transcription of the second edition (June 1903), from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Souls_of_Black_Folk_(2nd_ed)",
+      /* NO `origLang`: the book is English. Sixteen sections — the Forethought, the fourteen chapters and the
+         After-thought — so a tab's number runs one ahead of the chapter's (the front matter says so). No `parts`. */
+      chapterWord: "Section",
+      count: 16,
+      total: 16,
     },
     {
       id: "paine-common-sense",

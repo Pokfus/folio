@@ -3080,6 +3080,39 @@
     ["Latin", [5], "the only Latin in this chapter is the Latin cross of a church's plan — not the language"],
     ["Turkey", [11], "a Turkey carpet — not the country"]
    ]
+  },
+  "dubois-souls-of-black-folk": {
+   "off": [
+    ["Truth", "Truth personified in Lowell's epigraph and in Du Bois's prose — not the entry on truth"],
+    ["Ring_shout", "'Shout, O children! Shout, you're free!', a song's words — not the dance"],
+    ["Salem", "'the fighting of Salem and Poor', the Revolutionary soldiers Peter Salem and Salem Poor — not the town"],
+    ["Amazon_River", "'a magnificent Amazon', a tall strong woman — not the river"],
+    ["Bird", "Uncle Bird Dowell, a farmer in Tennessee — not the animal"],
+    ["Taste", "'Patience, Humility, Manners, and Taste', a virtue in a list — not the sense"],
+    ["Water", "the Waters-Loring plantation, named for its owners — not water"],
+    ["Augusta", "Augusta, Georgia, where the masters moved — not the capital of Maine"],
+    ["Sound", "'Sounds, as if some fair city were one voice', Tennyson's epigraph — not the entry on sound"],
+    ["St._Paul", "old St. Paul's, the church where Crummell was ordained — not the apostle's entry"],
+    ["Council", "the Congregational Council at Oberlin, a church meeting — not the entry"],
+    ["Savanna", "Savannah, the city in Georgia — not the grassland"],
+    ["Cynicism", "'Cynic favors I will strew', Moody's epigraph, the adjective — not the Greek school"],
+    ["Common_Sense_(pamphlet)", "'said the Common Sense of the Nation', the nation's judgement — not Paine's pamphlet"],
+    ["Gold", "gold as a figure ('the Golden Fleece', the quest for wealth) — not the metal's entry"],
+    ["Stanley,_Falkland_Islands", "Stanley, an Englishman who welcomed Crummell — not the Falklands' capital"],
+    ["The_Valley,_Anguilla", "'The Valley of the Shadow of Death', the psalm — not Anguilla's capital"],
+    ["Lebanon", "Lebanon jail, a town in Tennessee — not the country"],
+    ["Alexandria", "the Dowells' farm 'over toward Alexandria', a place in Tennessee — not the Egyptian city"],
+    ["Corinth", "Corinth, Mississippi, a camp of freedmen in the Civil War — not the Greek city"],
+    ["Cairo", "Cairo, Illinois ('Cairo, Ill.') — not the Egyptian city"],
+    ["Prophet", "'the voice of the Prophet that was to rise within the Veil', a figure — not the entry"],
+    ["Academy", "the American Academy of Political and Social Science — not Plato's Academy"],
+    ["Sears", "Sears, a tenant met in Dougherty County — not the company"],
+    ["Jordan", "'Roll, Jordan, roll', the river of the spiritual — not the country"],
+    ["Moravia", "the Moravians of Ebenezer, Georgia, a Protestant church — not the region"],
+    ["Flint", "the Flint River in Georgia — not the stone"]
+   ],
+   "offIn": [
+   ]
   }
  },
  "doubtful": {
