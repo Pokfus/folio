@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1523", released: "2026-12-03T21:32Z" };
+window.FOLIO_VERSION = { v: "1.1524", released: "2026-12-03T21:43Z" };
 
 window.CHANGELOG = [
   {
@@ -52,7 +52,7 @@ window.CHANGELOG = [
       "Upton Sinclair's <b>The Jungle</b>, his 1906 novel of the Chicago stockyards, joins the Library in its first edition.",
       "Jacob A. Riis's <b>How the Other Half Lives</b> joins the Library: his 1890 study of New York's tenements, with its tables and notes.",
       "Karl Marx's <b>Capital</b>, Volume I, joins the Library in Moore and Aveling's translation, edited by Engels, with its notes and tables.",
-      "The <b>Politics: East Asia</b> and <b>The EU as an External Power</b> collections have been removed, with their 512 cards; their glossary terms stay.",
+      "The <b>Politics: East Asia</b>, <b>The EU as an External Power</b> and <b>Gateway to Global Affairs</b> collections have been removed, with their 809 cards; their glossary terms stay.",
       "Thomas Robert Malthus's <b>Essay on the Principle of Population</b> joins the Library, in its first edition of 1798.",
       "Nietzsche's <b>Thus Spake Zarathustra</b> joins the Library: the Prologue and all eighty discourses, in Thomas Common's translation of 1909.",
       "Sorted by date, the Library now gives <b>every century BCE its own section</b>, as it already did for every century CE.",
@@ -104,7 +104,7 @@ window.CHANGELOG = [
       "On vocabulary cards, the <b>forms and conjugation table</b> now sits right above the example sentences.",
       "Pinyin such as <b>xī</b> no longer shows the dot of the i under the tone mark.",
       "The <b>Collection / All</b> switch on card maps no longer cuts off the chosen option's outline at its corners.",
-      "<b>300 cards gain a picture</b> across Russia, India, the United States, Astronomy, Korea, Biology, Palaeontology, Japan, Psychology and the Second World War.",
+      "<b>399 cards gain a picture</b> across Russia, India, the United States, Astronomy, Korea, Biology, Palaeontology, Japan, Psychology and the Second World War.",
       "Darwin's <b>Expression of the Emotions</b> in the Library now shows its 21 woodcuts and 7 photographic plates where the 1872 edition set them.",
       "Euclid's <b>Elements</b>, Ebbinghaus's <b>Memory</b> and Darwin's <b>Origin of Species</b> in the Library now show their editions' own figures, 277, 6 and 1, beside their text.",
     ],
