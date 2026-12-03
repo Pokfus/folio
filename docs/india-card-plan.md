@@ -665,79 +665,79 @@ description that must not be written from one tradition's usage alone.
 
     in-301  Delhi Sultanate
     in-302  Qutb al-Din Aibak
-    in-303  Mamluk dynasty of Delhi
+    in-303  Mamluk dynasty
     in-304  Qutb Minar
     in-305  Quwwat-ul-Islam Mosque
     in-306  Iltutmish
     in-307  Razia Sultana
-    in-308  The Forty
+    in-308  Chihalgani
     in-309  Balban
-    in-310  The Mongol threat to the Delhi Sultanate
+    in-310  Mongol invasions of India
     in-311  Khalji dynasty
     in-312  Alauddin Khalji
-    in-313  Alauddin Khalji's market controls
-    in-314  Alauddin Khalji's revenue reforms
-    in-315  The Khalji conquests in Gujarat and Rajasthan
-    in-316  The siege of Chittorgarh, 1303
-    in-317  Malik Kafur's southern campaigns
+    in-313  Market reforms of Alauddin Khalji
+    in-314  Revenue reforms of Alauddin Khalji
+    in-315  Khalji conquest of Gujarat
+    in-316  Siege of Chittorgarh
+    in-317  Malik Kafur's invasion of the Pandya kingdom
     in-318  Tughlaq dynasty
     in-319  Muhammad bin Tughlaq
-    in-320  The transfer of the capital to Daulatabad
-    in-321  The token currency of Muhammad bin Tughlaq
+    in-320  Transfer of the capital to Daulatabad
+    in-321  Token currency of Muhammad bin Tughlaq
     in-322  Firuz Shah Tughlaq
     in-323  Iqta
-    in-324  The administration of the Delhi Sultanate
-    in-325  The army of the Delhi Sultanate
-    in-326  The coinage of the Delhi Sultanate
+    in-324  Administration of the Delhi Sultanate
+    in-325  Army of the Delhi Sultanate
+    in-326  Tanka
     in-327  Indo-Islamic architecture
     in-328  Amir Khusrau
-    in-329  Persian in India
-    in-330  The Sufi orders in India
+    in-329  Persian language in the Indian subcontinent
+    in-330  Silsila
     in-331  Chishti order
     in-332  Nizamuddin Auliya
     in-333  Timur's invasion of India
-    in-334  The sack of Delhi in 1398
+    in-334  Timur's sack of Delhi
     in-335  Sayyid dynasty
     in-336  Lodi dynasty
     in-337  Ibrahim Lodi
-    in-338  The regional sultanates
+    in-338  Jaunpur Sultanate
     in-339  Bengal Sultanate
-    in-340  The Gujarat and Malwa sultanates
+    in-340  Gujarat Sultanate
 
 ### Vijayanagara — `in-vijayanagara`
 
     in-341  Vijayanagara Empire
-    in-342  The founding of Vijayanagara
+    in-342  Sangama dynasty
     in-343  Hampi
-    in-344  The city of Vijayanagara
+    in-344  Vijayanagara
     in-345  Vijayanagara architecture
     in-346  Virupaksha Temple
     in-347  Vittala Temple
-    in-348  Vijayanagara kingship
-    in-349  The nayaka system
-    in-350  Amara-nayaka
+    in-348  Mahanavami
+    in-349  Nayankara system
+    in-350  Amaranayaka
     in-351  Deva Raya II
     in-352  Krishnadevaraya
     in-353  Amuktamalyada
-    in-354  Vijayanagara and the horse trade
-    in-355  The Vijayanagara army
-    in-356  Foreign travellers at Vijayanagara
-    in-357  Domingo Paes and Abdur Razzaq
-    in-358  Vijayanagara and the Deccan sultanates
+    in-354  Vijayanagara horse trade
+    in-355  Vijayanagara army
+    in-356  Niccolo de' Conti
+    in-357  Domingo Paes
+    in-358  Raichur Doab
     in-359  Battle of Talikota
-    in-360  The sack of Vijayanagara
+    in-360  Sack of Vijayanagara
     in-361  Aravidu dynasty
-    in-362  The nayaka kingdoms
+    in-362  Thanjavur Nayak kingdom
     in-363  Madurai Nayak dynasty
-    in-364  The Ashtadiggajas
-    in-365  The Vijayanagara legacy
+    in-364  Ashtadiggajas
+    in-365  Mysore Dasara
 
 ### The Deccan sultanates and the regional kingdoms — `in-deccan-sultanates`
 
     in-366  Bahmani Sultanate
     in-367  Mahmud Gawan
-    in-368  Gulbarga and Bidar
-    in-369  The breakup of the Bahmani Sultanate
+    in-368  Gulbarga
+    in-369  Bidar Sultanate
     in-370  Deccan sultanates
     in-371  Ahmadnagar Sultanate
     in-372  Adil Shahi dynasty
@@ -749,26 +749,26 @@ description that must not be written from one tradition's usage alone.
     in-378  Malik Ambar
     in-379  Deccani painting
     in-380  Dakhini
-    in-381  The Rajput states
+    in-381  Rajputana
     in-382  Mewar
     in-383  Rana Kumbha
     in-384  Rana Sanga
-    in-385  Marwar and Amber
-    in-386  Kashmir under Zain-ul-Abidin
-    in-387  The Gajapati kingdom
-    in-388  The Ahom expansion in Assam
-    in-389  Kerala before the Portuguese
-    in-390  Zamorin of Calicut
-    in-391  The Malabar pepper trade
-    in-392  The Jewish and Christian communities of Kerala
-    in-393  The arrival of Vasco da Gama
-    in-394  Portuguese India
-    in-395  Goa under the Portuguese
+    in-385  Marwar
+    in-386  Zain-ul-Abidin
+    in-387  Gajapati Empire
+    in-388  Suhungmung
+    in-389  Malabar Coast
+    in-390  Zamorin
+    in-391  Black pepper
+    in-392  Cochin Jews
+    in-393  Vasco da Gama
+    in-394  Carreira da India
+    in-395  Old Goa
     in-396  Afonso de Albuquerque
-    in-397  The cartaz system
+    in-397  Cartaz
     in-398  Estado da India
-    in-399  The Indian Ocean in the sixteenth century
-    in-400  India on the eve of the Mughals
+    in-399  Battle of Diu
+    in-400  Daulat Khan Lodi
 
 ## The Mughals
 

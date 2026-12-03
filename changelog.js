@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1489", released: "2026-12-03T06:08Z" };
+window.FOLIO_VERSION = { v: "1.1490", released: "2026-12-03T07:20Z" };
 
 window.CHANGELOG = [
   {
@@ -50,6 +50,7 @@ window.CHANGELOG = [
       "The home page's <b>On this day</b> box lists every event of the day, and a tap opens its glossary entry rather than the card.",
       "More <b>On this day</b> events now open their glossary entry, where its name differs from the card's answer.",
       "<b>100 Ancient Egypt cards are rewritten</b>, with new sources, dates and Think-it-through questions.",
+      "<b>100 new India cards</b>, from the Delhi Sultanate and Vijayanagara to the Deccan sultanates and the Portuguese, with 81 new glossary terms.",
       "Aristotle's <b>Politics</b> (Ellis's translation, with Bekker page numbers) and Pliny the Elder's <b>Natural History</b> (all 37 books, Bostock and Riley) join the Library.",
       "Abraham Lincoln's <b>Speeches and Writings</b>, with his side of the Lincoln–Douglas debates, joins the Library.",
       "Harriet Beecher Stowe's <b>Uncle Tom's Cabin</b> (1852), in its first edition, joins the Library.",
