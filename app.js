@@ -4253,6 +4253,8 @@
        Jupiter and Saturn carry their bare names as aliases of the PLANETS here only — in a Roman card they are the gods. */
     /* "recite its Vedic hymns from memory" in a history card is not the cognitive faculty (2026-11-22, on request: "memory should be a collection-specific gloss for psychology") */
     Memory: { roots: ["psych"], tags: ["psychology", "neuroscience"] },
+    /* "no god stood higher in Egyptian eyes" is not the organ (2026-12-03, on request, eg-663: "'eyes' should never be glossed outside of the Biology collection") */
+    Human_eye: { roots: ["bio"], tags: ["biology", "anatomy"] },
     /* the inference, not the kidnapping: "abduction" links by itself only in Philosophy (2026-11-26, on request, phi-026) */
     Abductive_reasoning: { roots: ["phil"], tags: ["philosophy", "logic", "epistemology"] },
     /* 2026-11-26, on request: the Roman auxilia link by themselves only in Ancient Rome ("auxiliaries" in a Chinese or

@@ -13609,7 +13609,43 @@ window.GLOSSARY = {
 "Qionglai_City": "",
 "Shantou": "",
 "Shi'erqiao_culture": "",
-"Zhuhai": ""
+"Zhuhai": "",
+"Abu_Bakr": "",
+"Abu_Bakr_Ibn_Mujāhid": "",
+"Akhmim": "",
+"Archelaus_of_Macedon": "",
+"Baboon": "",
+"Basmala": "",
+"Birmingham_Quran_manuscript": "",
+"Callistratus_(comic_poet)": "",
+"Codex": "",
+"Colchis": "",
+"Dung_beetle": "",
+"Erechtheus_(play)": "",
+"God": "",
+"Göttingen": "",
+"Hera_Akraia": "",
+"Hermopolis": "",
+"Hijazi_script": "",
+"Idyia": "",
+"Khonsu": "",
+"Malla_(tribe)": "",
+"Marcus_Cornelius_Fronto": "",
+"Meccan_surah": "",
+"Medinan_surah": "",
+"Mermerus_and_Pheres": "",
+"Mixolydian_mode": "",
+"Mut": "",
+"Nefertem": "",
+"Papremis": "",
+"Pella": "",
+"Richard_Gombrich": "",
+"Sanaa_manuscript": "",
+"Satyrus_the_Peripatetic": "",
+"Shorea_robusta": "",
+"Surah": "",
+"Uthman": "",
+"Varanasi": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20198,7 +20234,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Jinsha_site": "12th–7th century BCE",
 "Shi'erqiao_culture": "c. 1200–700 BCE",
 "Zhuhai": "1980",
-"Palermo_Stone": "c. 2494–2345 BCE"
+"Palermo_Stone": "c. 2494–2345 BCE",
+"Abu_Bakr": "r. 632–634 CE",
+"Abu_Bakr_Ibn_Mujāhid": "died 936 CE",
+"Archelaus_of_Macedon": "r. 413–399 BCE",
+"Marcus_Cornelius_Fronto": "c. 100–c. 167 CE",
+"Uthman": "r. 644–656 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29260,7 +29301,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Dujiangyan_City": ["Guanxian"],
 "Linpan_in_Chengdu_Plain": ["Linpan"],
 "Modi_River_(Sichuan)": ["Modi river"],
-"Shi'erqiao_culture": ["Shi'erqiao"]
+"Shi'erqiao_culture": ["Shi'erqiao"],
+"Abu_Bakr_Ibn_Mujāhid": ["Ibn Mujahid"],
+"Basmala": ["basmalah"],
+"Codex": ["codices"],
+"Marcus_Cornelius_Fronto": ["Fronto"],
+"Mixolydian_mode": ["mixed Lydian mode","mixed Lydian"],
+"Sanaa_manuscript": ["Sanaa palimpsest"],
+"Satyrus_the_Peripatetic": ["Satyrus the biographer"],
+"Shorea_robusta": ["sal tree"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -29530,7 +29579,9 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Mayakovskaya_(Moscow_Metro)": true,
 "Indica_(Megasthenes)": true,
 "Golden_age_(metaphor)": true,
-"Ilium_(bone)": true
+"Ilium_(bone)": true,
+"God": true,
+"Mut": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -43143,7 +43194,43 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Qionglai_City": ["place","city","geography","china","sichuan"],
 "Shantou": ["place","city","china","trade","economics"],
 "Shi'erqiao_culture": ["culture","archaeology","bronze age","china","sichuan"],
-"Zhuhai": ["place","city","china","economics","geography"]
+"Zhuhai": ["place","city","china","economics","geography"],
+"Abu_Bakr": ["ruler","person","history","religion","islam"],
+"Abu_Bakr_Ibn_Mujāhid": ["person","religion","islam","history","iraq"],
+"Akhmim": ["city","history","archaeology","egypt"],
+"Archelaus_of_Macedon": ["person","ruler","history","macedonia","greece"],
+"Baboon": ["animal","biology","nature","zoology","africa","egypt"],
+"Basmala": ["text","religion","islam","language"],
+"Birmingham_Quran_manuscript": ["text","religion","history","islam","archaeology"],
+"Callistratus_(comic_poet)": ["person","theatre","literature","greece","athens"],
+"Codex": ["object","history","writing","literature"],
+"Colchis": ["place","history","mythology","colchis","georgia","greece"],
+"Dung_beetle": ["animal","biology","nature","zoology","egypt"],
+"Erechtheus_(play)": ["text","literature","art","greece","athens"],
+"God": ["concept","religion","philosophy","judaism","christianity","islam"],
+"Göttingen": ["city","history","education","germany","europe"],
+"Hera_Akraia": ["deity","religion","mythology","greece","corinth"],
+"Hermopolis": ["city","religion","archaeology","egypt"],
+"Hijazi_script": ["script","writing","history","islam"],
+"Idyia": ["deity","mythology","greece","colchis"],
+"Khonsu": ["deity","religion","mythology","egypt"],
+"Malla_(tribe)": ["people","history","religion","india","buddhism","iron age"],
+"Marcus_Cornelius_Fronto": ["person","history","literature","rome"],
+"Meccan_surah": ["text","religion","islam","history"],
+"Medinan_surah": ["text","religion","islam","history"],
+"Mermerus_and_Pheres": ["person","mythology","greece","corinth","religion"],
+"Mixolydian_mode": ["concept","music","art","greece"],
+"Mut": ["deity","religion","mythology","egypt"],
+"Nefertem": ["deity","religion","mythology","egypt"],
+"Papremis": ["place","history","religion","egypt"],
+"Pella": ["city","archaeology","history","greece","classical","hellenistic"],
+"Richard_Gombrich": ["person","religion","history","buddhism","india","britain"],
+"Sanaa_manuscript": ["text","religion","history","islam","archaeology"],
+"Satyrus_the_Peripatetic": ["person","literature","history","greece","egypt"],
+"Shorea_robusta": ["plant","biology","nature","india","asia","buddhism"],
+"Surah": ["text","religion","literature","islam"],
+"Uthman": ["ruler","person","history","religion","islam"],
+"Varanasi": ["city","religion","history","india","hinduism","buddhism"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
