@@ -24874,6 +24874,196 @@ const BOOKS = {
     minChars: 3000,
   },
 
+  "darwin-descent-of-man": {
+    title: "The Descent of Man",
+    // the title page's full title, after the short one every reader knows it by
+    subtitle: "And Selection in Relation to Sex",
+    author: "Charles Darwin",
+    /* NO `translator`: written in English, as the Origin of Species was. */
+    edition: "The second edition, revised and augmented (1874), in the New York reprint of D. Appleton, 1875",
+    written: "1871",
+    year: 1871,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Darwin published the book in London in 1871 and the second edition in 1874, and died in 1882, so
+       there is no copyright in it anywhere. The transcription is Wikisource's, of the scan
+       `Descent of Man 1875.djvu` — D. Appleton's New York printing of 1875, which reprints the second
+       edition unchanged — and the work is marked VALIDATED (proofread, then checked by a second
+       contributor). WHY THE SECOND EDITION AND NOT THE FIRST, when the Origin is shipped in its first:
+       Wikisource has no transcription of the 1871 edition (Author:Charles Darwin links this one only, Dec
+       2026), and the second is the text Darwin left — he revised the book throughout, and it is the one
+       reprinted ever since. Project Gutenberg's #2300 is the same edition but unproofread against a scan
+       (its heads alone read "DISUSE OF A PARTS" and "GENERAL A SUMMARY"), so it is not used. The 1875
+       transcription carries no preface, so none is shipped. */
+    rights:
+      "Public domain worldwide. Charles Darwin published The Descent of Man in London in 1871 and a " +
+      "revised second edition in 1874, and died in 1882, so the book has never been in copyright anywhere " +
+      "since. The text is the validated Wikisource transcription of the second edition, from a scan of " +
+      "its 1875 New York reprint.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/The_Descent_of_Man_(Darwin)",
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in it
+       was found in this text (the hairy, tailed quadruped, Africa, the definition of sexual selection, the moral
+       sense, man and woman, sub-species, the closing sentence, the Origin's one line); the dates are the record's. */
+    about: [
+      "<b>The Descent of Man</b> applies the theory of the <i>Origin of Species</i> to human beings. Charles " +
+        "Darwin argues that <i>man is the co-descendant with other mammals of a common progenitor</i>, and that " +
+        "the evidence of our bodies, our embryos and our rudimentary organs points to it: we are descended, he " +
+        "concludes, <i>from a hairy, tailed quadruped, probably arboreal in its habits, and an inhabitant of the " +
+        "Old World</i>, and it is <i>somewhat more probable that our early progenitors lived on the African " +
+        "continent than elsewhere</i>. The book's second subject, which takes up most of its length, is " +
+        "<i>sexual selection</i>, which <i>depends on the advantage which certain individuals have over others " +
+        "of the same sex and species solely in respect of reproduction</i>: the males' battles for the females, " +
+        "and the females' choice of the more attractive males.",
+      "Part I (chapters I–VII) sets out the evidence of man's descent from some lower form, the manner of his " +
+        "development, and a comparison of his mental powers with those of the animals, arguing that <i>the moral " +
+        "sense or conscience</i>, <i>by far the most important</i> of the differences, grew from the social " +
+        "instincts. It ends on the races of man, which Darwin argues are not separate species but <i>distinct " +
+        "races, or as they may be more fitly called, sub-species</i>, and on a note by T. H. Huxley on the brains of man and the apes. Part II " +
+        "(VIII–XVIII) lays out the principles of sexual selection and follows it through the animal kingdom, from " +
+        "crustaceans and insects to fishes, reptiles, birds and mammals; birds alone take four chapters. Part III " +
+        "(XIX–XXI) turns it back on man, and the last chapter sums up the whole.",
+      "In the first edition of the <i>Origin</i> Darwin had said of human beings only that <i>light would be " +
+        "thrown on the origin of man and his history</i>, and he quotes the line in his Introduction here: for " +
+        "many years he had collected notes on the subject <i>with the determination not to publish</i>. John " +
+        "Murray published <i>The Descent of Man</i> in London in February 1871, in two volumes. Darwin revised it " +
+        "throughout for a second edition in one volume in 1874, the text he left and the one reprinted since. His " +
+        "next book, <i>The Expression of the Emotions in Man and Animals</i> (1872), treats a subject he had " +
+        "meant to take up here.",
+      "The book is a Victorian naturalist's, and some of what it says about peoples and about women is the " +
+        "common opinion of its time and place. It ranks races as <i>higher</i> and <i>lower</i>, calls many " +
+        "peoples <i>savages</i>, and argues from the eminence of men in every field " +
+        "that <i>man has ultimately become superior to woman</i>. Darwin also insists on the unity of mankind, " +
+        "and on how much the most distinct races share in body and mind. The theory of sexual selection was " +
+        "neglected for decades after his death, and is now a major field of evolutionary biology.",
+      "The text here is the second edition, in its own spelling (<i>shewn</i>, <i>civilised</i>). It is given " +
+        "in the book's own order: the Introduction and the twenty-one chapters, so a tab's number runs one ahead " +
+        "of the chapter's, whose Roman numeral opens each title. The italic lines that open each chapter are " +
+        "Darwin's own summary of its contents, printed under the chapter heading, and the italic lines inside " +
+        "a chapter are its printed heads. Passages the edition sets in smaller type, such as the supplement on " +
+        "the numbers of the two sexes in chapter VIII, are given as ordinary paragraphs. His footnotes are kept " +
+        "under each chapter. The book's seventy-eight figures are not reproduced, so where Darwin writes " +
+        "<i>see fig. 65</i> there is no picture to see. Not included: the title page, the contents and the index.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 22 }, (_, i) => i + 1),
+    page: (n) => "The Descent of Man (Darwin)/" + (n === 1 ? "Introduction" : "Chapter " + toRoman(n - 1)),
+    titleOf: (n) => [null, "Introduction",
+      "I. The Evidence of the Descent of Man from some Lower Form",
+      "II. On the Manner of Development of Man from some Lower Form",
+      "III. Comparison of the Mental Powers of Man and the Lower Animals",
+      "IV. Comparison of the Mental Powers of Man and the Lower Animals — continued",
+      "V. On the Development of the Intellectual and Moral Faculties during Primeval and Civilised Times",
+      "VI. On the Affinities and Genealogy of Man",
+      "VII. On the Races of Man",
+      "VIII. Principles of Sexual Selection",
+      "IX. Secondary Sexual Characters in the Lower Classes of the Animal Kingdom",
+      "X. Secondary Sexual Characters of Insects",
+      "XI. Insects, continued — Order Lepidoptera",
+      "XII. Secondary Sexual Characters of Fishes, Amphibians, and Reptiles",
+      "XIII. Secondary Sexual Characters of Birds",
+      "XIV. Birds — continued",
+      "XV. Birds — continued",
+      "XVI. Birds — concluded",
+      "XVII. Secondary Sexual Characters of Mammals",
+      "XVIII. Secondary Sexual Characters of Mammals — continued",
+      "XIX. Secondary Sexual Characters of Man",
+      "XX. Secondary Sexual Characters of Man — continued",
+      "XXI. General Summary and Conclusion",
+    ][n],
+    dropFigures: true,
+    dropFreedImg: true,
+    unwrapDivClass: /^wst-size-block wst-smaller wst-smaller-block$/,
+    /* THE TEXT'S OWN FIGURES AND TABLES. `dropFreedImg` takes 69 of the 78 woodcuts with their captions; the
+       rows below are the nine set some other way (an unexpanded template, a caption typed into the paragraph,
+       a legend of lettered parts), each read in its place, and the two tables, which the tag strip flattens
+       into a column of loose figures. Each table keeps every word and figure, in the printed order. */
+    fixes: [
+      ["projects</p>\n<p><i>a</i>. Fore-brain, cerebral hemispheres, &amp;c.<br>\n<i>b</i>. Mid-brain, corpora quadrigemina.<br>\n<i>c</i>. Hind-brain, cerebellum, medulla oblongata.<br>\n<i>d</i>. Eye.<br>\n<i>e</i>. Ear.<br>\n<i>f</i>. First visceral arch.</p>\n<p><i>g</i>. Second visceral arch.<br>\nH. Vertebral columns and muscles process of development.<br></p>\n<i>i</i>. Anterior\n} extremities\nK. Posterior\n<p>L. Tail or os coccyx.</p>\nlike", "projects like", "I: the legend of fig. 1 (the embryos), set mid-sentence where the woodcut stood"],
+      ["<p>{{centerFig 28 Head of female salmon.}}</p>", "", "XII: fig. 28's caption, an unexpanded template in the transcription"],
+      ["part of <br>Fig 36. Chamæleon Owenii. Upper figure, male lower figure, female. the", "part of the", "XII: fig. 36's caption, mid-sentence"],
+      ["male</p>\n<br>\n<blockquote>\n<p>Fig. 42. Outer tail-feather of Scolopax frenata.</p>\n</blockquote>\n<br>\n<blockquote>\n<p>Fig. 43. Outer tail-feather of Scolopax javensis.</p>\n</blockquote>\n<p>than", "male than", "XIII: the captions of figs. 42 and 43, mid-sentence"],
+      ["and</p>\n<p>Fig. 45. Secondary wing-feathers of <i>Pipra deliciosa</i> (from Mr. Sclater, in 'Proc. Zool. Soc.' 1860). The three upper feathers, <i>a</i>, <i>b</i>, <i>c</i>, from the male; the three lower corresponding feathers, <i>d</i>, <i>e</i>, <i>f</i>, from the female.<br><i>a</i> and <i>d</i>, fifth secondary wing-feather of male and female, upper surface.<br><i>b</i> and <i>e</i>, sixth secondary, upper surface. <i>c</i> and <i>f</i>, seventh secondary, lower surface.]]</p><p>if", "and if", "XIII: fig. 45's caption and legend, mid-sentence"],
+      ["D,</p>\nFig. 59. Portion of one of the secondary wing-feathers near to the body, shewing the so-called elliptic ornaments. The right-hand figure is given merely as a diagram for the sake of the letters of reference.\nA, B, C, D, &amp;c. Rows of spots running down to and forming the elliptic ornaments.<br>\n<p><i>b</i>. Lowest spot or mark in row B.</p>\n<i>c</i>. The next succeeding spot or mark in the same row.<br>\n<p><i>d</i>. Apparently a broken prolongation of the spot <i>c</i> in the same row B</p>\n<p>&amp;c. (see", "D, &amp;c. (see", "XIV: fig. 59's caption and legend, mid-sentence"],
+      ["whole</p>\n<blockquote>\n<p>Fig. 61. Portion near summit of one of the secondary wing-feathers, bearing perfect ball-and-socket ocelli.</p><p><i>a</i>. Ornamented upper part.</p><p><i>b</i>. Uppermost, imperfect ball-and-socket ocellus. (The shading above the white mark on the summit of the ocellus is here a little too dark.)</p><p><i>c</i>. Perfect ocellus.</p>\n</blockquote>\n<p>upper", "whole upper", "XIV: fig. 61's caption and legend, mid-sentence"],
+      ["German <br>Fig. 65. Head of Common wild boar, in prime of life (from Brehm). hunters", "German hunters", "XVII: fig. 65's caption, mid-sentence"],
+      ["<p><br></p>\nYear.\n<blockquote>\n<p>Native Population</p>\n</blockquote>(Except during 1832 and 1836, when the few foreigners in the islands were included).\nAnnual rate of decrease per cent., assuming it to have been uniform between the successive censuses; these censuses being taken at irregular intervals.\n1832\n130,313\n}\n4.46\n1836\n108,579\n}\n2.47\n1853\n71,019\n}\n0.81\n1860\n67,084\n}\n2.18\n1866\n58,765\n}\n2.17\n1872\n51,531\n",
+       "\n<blockquote><p>Year. Native Population (except during 1832 and 1836, when the few foreigners in the islands were included).<br>1832: 130,313<br>1836: 108,579<br>1853: 71,019<br>1860: 67,084<br>1866: 58,765<br>1872: 51,531</p><p>Annual rate of decrease per cent., assuming it to have been uniform between the successive censuses; these censuses being taken at irregular intervals.<br>1832–1836: 4.46<br>1836–1853: 2.47<br>1853–1860: 0.81<br>1860–1866: 2.18<br>1866–1872: 2.17</p></blockquote>\n",
+       "VII: the table of the Sandwich Islands censuses, flattened by the tag strip into loose figures; one census to a line, the rates of decrease (printed between the rows they join) in a second list"],
+      ["<p><br></p>\nMales.\nFemales.\nThe Rev. J. Hellins<sup class=\"fn\" data-fn=\"83\"></sup> of Exeter reared, during 1868, imagos of 73 species, which consisted of\n153\n137\nMr. Albert Jones of Eltham reared, during 1868, imagos of 9 species, which consisted of\n159\n126\nDuring 1869 he reared imagos from 4 species consisting of\n114\n112\nMr. Buckler of Emsworth, Hants, during 1869, reared imagos from 74 species, consisting of\n180\n169\nDr. Wallace of Colchester reared from one brood of Bombyx cynthia\n52\n48\nDr. Wallace raised, from cocoons of Bombyx Pernyi sent from China, during 1869\n224\n123\nDr. Wallace raised, during 1868 and 1869, from two lots of cocoons of Bombyx yama-mai\n52\n46\n<blockquote>\n<p>Total</p>\n</blockquote>\n934\n761\n",
+       "\n<blockquote><p>Males. Females.<br>The Rev. J. Hellins<sup class=\"fn\" data-fn=\"83\"></sup> of Exeter reared, during 1868, imagos of 73 species, which consisted of: 153, 137<br>Mr. Albert Jones of Eltham reared, during 1868, imagos of 9 species, which consisted of: 159, 126<br>During 1869 he reared imagos from 4 species consisting of: 114, 112<br>Mr. Buckler of Emsworth, Hants, during 1869, reared imagos from 74 species, consisting of: 180, 169<br>Dr. Wallace of Colchester reared from one brood of Bombyx cynthia: 52, 48<br>Dr. Wallace raised, from cocoons of Bombyx Pernyi sent from China, during 1869: 224, 123<br>Dr. Wallace raised, during 1868 and 1869, from two lots of cocoons of Bombyx yama-mai: 52, 46<br>Total: 934, 761</p></blockquote>\n",
+       "VIII: the table of Lepidoptera reared, flattened into loose figures; one brood to a line, the males before the females as in the printed columns"],
+      ["So that in these eight lots of cocoons and eggs, males were produced in excess. Taken together the proportion of males is as 122.7 to 100 females. But the numbers are hardly large enough to be trustworthy.\n",
+       "<p>So that in these eight lots of cocoons and eggs, males were produced in excess. Taken together the proportion of males is as 122.7 to 100 females. But the numbers are hardly large enough to be trustworthy.</p>\n",
+       "VIII: the sentence under that table, a bare run"],
+      ["<p><br></p>\n<i>Horses.</i>",
+       "<p><i>Horses.</i>",
+       "VIII, the supplement: its first paragraph, a bare run once the small-type block is unwrapped (open it)"],
+      ["Report for 1866.\n<p><i>Dogs.</i>",
+       "Report for 1866.</p>\n<p><i>Dogs.</i>",
+       "VIII, the supplement: close its first paragraph"],
+      ["apes are to the dog.\"\n<p><br>\n<i>Rudiments</i>", "apes are to the dog.\"</p>\n<p><i>Rudiments</i>",
+       "I: close the paragraph the fig. 1 row rejoins, before the run-in head Rudiments"],
+      ["(Fig. 2.)</p>\nThese points not only", "(Fig. 2.)</p>\n<p>These points not only",
+       "I: the paragraph under fig. 2, left bare where the woodcut stood (open it)"],
+      ["vestiges of a former condition.\n<p>The nictitating", "vestiges of a former condition.</p>\n<p>The nictitating",
+       "I: close it, before fig. 3's place"],
+      ["have been</p>\n carried, as Mr. Gould", "have been carried, as Mr. Gould",
+       "XIII: a sentence broken where the two-figure woodcut (figs. 48, 49) stood"],
+      ["of the more beautiful males.\n<p>I will mention", "of the more beautiful males.</p>\n<p>I will mention",
+       "XIII: close the paragraph that row rejoins"],
+      ["on the side</p>\n which is opposite", "on the side which is opposite",
+       "XIII: a sentence broken where fig. 51 stood"],
+      ["exhibited at the same time.\n<p>The Argus pheasant", "exhibited at the same time.</p>\n<p>The Argus pheasant",
+       "XIII: close the paragraph that row rejoins"],
+      ["dotted with minute</p>\n white points", "dotted with minute white points",
+       "XIII: a sentence broken where fig. 52 stood"],
+      ["form the great fan or shield.\n<p>The case of the male Argus", "form the great fan or shield.</p>\n<p>The case of the male Argus",
+       "XIII: close the paragraph that row rejoins"],
+      ["The feathers</p>\nA. Specimen, from Mauritius, upper surface of fore-wing.<br>\n<p>A1. Specimen, from Natal, ditto.</p>\nB. Specimen, from Java, upper surface of hind-wing.<br>\n<p>B1. Specimen, from Mauritius, ditto.</p>\n<p>of the common guinea-fowl", "The feathers of the common guinea-fowl",
+       "XIV: the legend of fig. 53 (Cyllo leda), mid-sentence"],
+      ["</p>\nClass V. <i>When the adults", "</p>\n<p>Class V. <i>When the adults",
+       "XVI: a paragraph of the small-type list of classes left bare once its block is unwrapped (open it)"],
+      ["the young may\n<p>resemble the adults, firstly", "the young may resemble the adults, firstly",
+       "XVI: the same paragraph, broken at the page turn inside the small-type block"],
+      ["</p>\nIn <i>Aïthurus polytmus</i>", "</p>\n<p>In <i>Aïthurus polytmus</i>",
+       "XVI: a small-type paragraph left bare once its block is unwrapped (open it)"],
+      ["Now the young from the first\n<p>somewhat resemble", "Now the young from the first somewhat resemble",
+       "XVI: the same paragraph, broken at the page turn inside the small-type block"],
+      ["(figs. 72 to 76)</p>\n<p>serve to shew", "(figs. 72 to 76) serve to shew",
+       "XVIII: a sentence broken where the table of figs. 73–76 stood"],
+    ],
+    /* THE PRINTED HEADS. Every chapter's page opens on its centred head — the part's title over chapters I,
+       VIII and XIX, "CHAPTER IV.", the chapter's title — and the transcription sets it in five different
+       shapes of block, some left unclosed. The tab already says all of it, so the first row takes everything
+       before Darwin's ARGUMENT, the small-type list of the chapter's topics (the one opening block whose text
+       is a run of phrases joined by dashes), and the next two set the argument as the italic head line the
+       reader has for a printed rubric, as the Origin's are. The rows anchor on the chapter's start (`^`), so
+       nothing inside a chapter can match. */
+    reFixes: [
+      [/^<blockquote>\s*<p>THE DESCENT OF MAN;[\s\S]{0,200}?INTRODUCTION\.<\/p>\s*<\/blockquote>\s*<p><br>\n/g, "<p>",
+       "the Introduction: the half-title and head over it"],
+      [/^[\s\S]{0,700}?(?=<blockquote>\s*<p>[^<]*—[^<]*—[^<]*<\/p>\s*<\/blockquote>)/g, "",
+       "each chapter's printed head, up to its argument"],
+      [/^<blockquote>\s*<p>(?=[^<]*—[^<]*<\/p>\s*<\/blockquote>)/g, '<p class="bk-head">',
+       "each chapter's argument: open it as a head line rather than a quotation"],
+      [/(?<=^<p class="bk-head">[^<]*)<\/p>\s*<\/blockquote>/g, "</p>", "each chapter's argument: close it"],
+      /* THE HEADS INSIDE A CHAPTER, centred in the printing and so arriving as quotations: the sections of
+         VIII and its Supplement, the classes of XII, the rules of XVI. Set as head lines, as printed. The
+         asterism over the Supplement is the printer's divider and goes. */
+      [/<blockquote>\s*<p>(?=(?:LAWS OF INHERITANCE\.|BIRDS\.|FISH\.|INSECTS\.|Amphibians\.|Reptiles\.|RULES OR CLASSES OF CASES\.|<i>Supplement on the proportional numbers of the two sexes in animals belonging to various classes\.<\/i>|<i>The proportion of the sexes in relation to natural selection\.<\/i>)<\/p>\s*<\/blockquote>)/g,
+       '<p class="bk-head">', "the heads inside a chapter: open each as a head line"],
+      [/(?<=<p class="bk-head">(?:LAWS OF INHERITANCE\.|BIRDS\.|FISH\.|INSECTS\.|Amphibians\.|Reptiles\.|RULES OR CLASSES OF CASES\.|<i>Supplement on the proportional numbers of the two sexes in animals belonging to various classes\.<\/i>|<i>The proportion of the sexes in relation to natural selection\.<\/i>))<\/p>\s*<\/blockquote>/g,
+       "</p>", "the heads inside a chapter: close each"],
+      [/<blockquote>\s*<p>•<\/p>\s*<\/blockquote>\s*/g, "", "VIII: the asterism over the Supplement"],
+      /* HUXLEY'S NOTE, which the second edition appends to chapter VII: its title, centred. */
+      [/<blockquote>(?=Note on the Resemblances and Differences in the Structure and the Development of the Brain in Man and Apes\. By Professor Huxley, F\. R\. S\.<\/blockquote>)/g,
+       '<p class="bk-head">', "VII: the title of Huxley's appended note, as a head line"],
+      [/(?<=<p class="bk-head">Note on the Resemblances[^<]*)<\/blockquote>/g, "</p>", "VII: close it"],
+    ],
+    minChars: 3000,
+  },
+
   "petrie-egyptian-tales": {
     title: "Egyptian Tales",
     subtitle: "Translated from the Papyri · First Series, IVth to XIIth Dynasty",
@@ -28204,6 +28394,66 @@ function cleanBody(h, noteIds, book, warn) {
   if (book && book.dropFigures) {
     b = b.replace(/<figure\b[\s\S]*?<\/figure>/g, () => { FIGS_DROPPED++; return ""; });
   }
+  /* A WOODCUT SET IN THE TEXT (Dec 2026, The Descent of Man, 78 of them). Wikisource's `{{FreedImg}}` wraps the
+     picture AND its printed caption ("Fig. 10. Taphroderes distortus…") in one `wst-freedimg` div or span, set
+     where the engraving interrupted the page — mid-sentence as often as not. `dropFigures` cannot see it (no
+     `<figure>`), and the generic div pass would leave the caption standing as a quotation between the two halves
+     of a sentence. So the whole wrapper goes, balanced; and where the page closed the paragraph above the picture
+     and the text below it runs on in lower case, the `</p>` and `<p>` go too, so the sentence reads as printed.
+     Counted with the figures; gated per book. */
+  /* The same book also sets half its woodcuts the other way: a plain `[[File:]]` (a `<figure>`, which
+     `dropFigures` takes) with the caption in a centred block under it, or two captions side by side in a
+     `{{RunningHeader}}` row ("Fig. 17." | "Copris isidis."). A centred or running-header block whose text
+     opens on "Fig." is that caption, and goes the same way. */
+  if (book && book.dropFreedImg) {
+    const FIG = /<(div|span) class="(?:wst-freedimg|(?:wst-center|wst-block-center|wst-rh)\b[^"]*)"[^>]*>/g;
+    const SKIP = "(?:\\s|<span>\\s*<\\/span>|<link[^>]*\\/?>|<span><span class=\"pagenum[^>]*>(?:<span[^>]*>[^<]*<\\/span>)?<\\/span><\\/span>)*";
+    const GAP = new RegExp("<\\/p>" + SKIP + "$");
+    let at = 0;
+    for (let k = 0; k < 1000; k++) {
+      FIG.lastIndex = at;
+      const m = FIG.exec(b);
+      if (!m) break;
+      const end = blockEnd(b, m.index, m[1]);
+      if (end < 0) { if (warn) warn("an unclosed wst-freedimg " + m[1] + " left in place"); break; }
+      if (!/wst-freedimg/.test(m[0]) &&
+          !/^Fig\.? ?\d/.test(b.slice(m.index, end).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim())) {
+        at = m.index + m[0].length; continue;
+      }
+      /* The text either side of the picture may be a closed paragraph or a loose run (the page's text
+         before a woodcut is often left outside any <p>). Joined only where the text after it opens in lower
+         case, which no paragraph of the book does; the HTML is kept well formed in all four cases. */
+      let s = m.index, e = end, mid = "", open = "", close = "";
+      const LEAD = new RegExp("^" + SKIP);
+      const pre = GAP.exec(b.slice(Math.max(0, s - 400), s));
+      const preBare = !pre && new RegExp("(?:[^>\\s]|<\\/(?:i|b|a|sup|span)>)" + SKIP + "$").test(b.slice(Math.max(0, s - 400), s));
+      const lead = LEAD.exec(b.slice(e))[0];
+      const postP = /^<p\b[^>]*>\s*(?=[a-z])/.exec(b.slice(e + lead.length));
+      const postBare = !postP && /^[a-z]/.test(b.slice(e + lead.length));
+      if ((pre || preBare) && (postP || postBare)) {
+        if (pre) s -= pre[0].length;
+        e += lead.length + (postP ? postP[0].length : 0);
+        mid = " ";
+        if (pre && postBare) {
+          // the loose run now continues a closed paragraph: close it before the next block if nothing does
+          const t = b.slice(e), c = t.search(/<\/p>|<(?:p|div|blockquote|figure|table|ul|ol|dl|h\d)\b/);
+          if (c >= 0 && !t.startsWith("</p>", c)) close = String(c);
+        }
+        if (preBare && postP) {
+          // a loose run now ends on a paragraph's </p>: open it where it began if nothing does
+          const t = b.slice(0, s), o = Math.max(t.lastIndexOf("</p>"), t.lastIndexOf("</blockquote>"), t.lastIndexOf("</div>"));
+          const po = t.search(/<p\b[^>]*>(?![\s\S]*<\/p>)/);
+          if (o >= 0 && !(po > o)) open = String(o + t.slice(o).indexOf(">") + 1);
+        }
+      }
+      let out = b.slice(0, s) + mid + b.slice(e);
+      if (close) { const at2 = s + mid.length + +close; out = out.slice(0, at2) + "</p>\n" + out.slice(at2); }
+      if (open) { const o = +open; out = out.slice(0, o) + "\n<p>" + out.slice(o).replace(/^\s+/, ""); }
+      b = out;
+      at = s;
+      FIGS_DROPPED++;
+    }
+  }
   if (book && book.dropAuxToc) {
     for (let k = 0; k < 8; k++) {
       const m = /<div class="[^"]*\bwst-auxtoc\b[^"]*"[^>]*>/.exec(b);
@@ -30717,8 +30967,11 @@ function pruneNotes(html, keep) {
    `text-indent:2em`. Left in place, the generic div pass sets every such page as a QUOTATION, and a cut at a
    chapter head inside one leaves it open across two parts (book-audit: "leaves <blockquote> open"). Each
    matching div loses its two tags, its content kept; one whose close cannot be found is reported and left. */
-function unwrapStyledDivs(h, rx, warn) {
-  const open = /<div style="([^"]*)">/g;
+/* `unwrapDivClass: /regex/` (Dec 2026, The Descent of Man) is the same pass keyed on a div's `class` instead: the
+   second edition prints its supplements in small type, which Wikisource marks `wst-size-block wst-smaller …` per
+   scan page, so every page of them read as a quotation that opened and closed at each page foot. */
+function unwrapStyledDivs(h, rx, warn, attr) {
+  const open = attr === "class" ? /<div class="([^"]*)">/g : /<div style="([^"]*)">/g;
   let out = h, at = 0, n = 0;
   for (;;) {
     open.lastIndex = at;
@@ -45445,6 +45698,7 @@ async function fetchEnglish() {
       : await api(pageNames[0]);
     /* A PAGE'S STYLING DIV (Dec 2026, Hind Swaraj): see `unwrapStyledDivs`. Before any cut, which would split one. */
     if (BOOK.unwrapDivs) h = unwrapStyledDivs(h, BOOK.unwrapDivs, warn);
+    if (BOOK.unwrapDivClass) h = unwrapStyledDivs(h, BOOK.unwrapDivClass, warn, "class");
     /* ONE RUN OF SCAN PAGES, SEVERAL CHAPTERS (Nov 2026, the Book of the Dead): see `cutAtHeadings`. */
     if (BOOK.cutHeads) h = cutAtHeadings(h, n, BOOK, warn);
     /* ONE PAGE, SEVERAL PARTS (Nov 2026, the Ninety-five Theses): see `betweenAnchors`. */
@@ -46068,7 +46322,7 @@ function writeEnglish(chapters, warnings) {
     }
   }
   if (BOOK.prep === "ebbinghaus") console.log("  ebbinghaus: " + JSON.stringify(EBB));
-  if (BOOK.dropFigures) {
+  if (BOOK.dropFigures || BOOK.dropFreedImg) {
     console.log("  " + FIGS_DROPPED + " figure(s) dropped");
     if (!FIGS_DROPPED) warnings.push("dropFigures is declared and no figure was found");
   }

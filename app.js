@@ -18498,6 +18498,48 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       glossOffIn: { Netherlands: [2, 14] },
     },
     {
+      id: "darwin-descent-of-man",
+      title: "The Descent of Man",
+      subtitle: "And Selection in Relation to Sex",
+      author: "Charles Darwin",
+      written: "1871",
+      year: 1871,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Science",
+      /* NO `translator`: written in English, like the Origin of Species. */
+      edition: "The second edition, revised and augmented (1874), in the New York reprint of D. Appleton, 1875",
+      /* No limit to state: printed in 1871 and 1874, its author dead since 1882. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Charles Darwin published The Descent of Man in London in 1871 and a " +
+        "revised second edition in 1874, and died in 1882, so the book has never been in copyright anywhere " +
+        "since. The text is the validated Wikisource transcription of the second edition, from a scan of " +
+        "its 1875 New York reprint.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Descent_of_Man_(Darwin)",
+      /* NO `origLang`: the book is English. Twenty-two sections — Darwin's Introduction and his twenty-one
+         chapters — so a tab's number runs one ahead of the chapter's, whose Roman numeral opens each title
+         (the Origin of Species' arrangement). No `parts`: Darwin's three Parts are named in the front matter. */
+      chapterWord: "Section",
+      count: 22,
+      total: 22,
+      /* The glossary sweep's wrong links (Dec 2026). PEOPLE who share a name with a term: Pallas is Peter
+         Simon Pallas the naturalist, Wolf the animal painter Joseph Wolf, Hermann Muller the botanist, Maine
+         Sir Henry Maine the jurist, Cambridge the Rev. O. P. Cambridge, York Minster a Fuegian on the Beagle;
+         a Colonel and an Ambassador are titles. GENUS NAMES: Corvus, Apis, Draco, Testudo, Ardea, Penelope,
+         Cebus Apella and "Ant." (Antilope). ORDINARY WORDS and names inside names: turkey-cocks, the Gold
+         pheasant, the Venus de' Medici, the "Bengali baboos", the "Semitic stock", the Ionian Islands, the
+         Guinea coast and the Palestine of 1871 (not the modern states), and "Birds" in a chapter's argument.
+         The Anglo-Saxons of Section 20 are right; the "Anglo-Saxon emigration to the west" of Section 6 is
+         the nineteenth century's, so that key is off there only. What stays is right in place: Lubbock,
+         Galton, Agassiz, Herbert Spencer, sexual selection, the genus Homo, and Darwin's countries and seas. */
+      glossOff: ["Marcus_Antonius_Pallas", "Wolf", "Hermann_M\u00fcller_(politician)", "Maine", "Cambridge", "York",
+        "Colonel", "Ambassador", "Corvus_(boarding_device)", "Apis_(deity)", "Draco", "Testudo_formation", "Ardea",
+        "Penelope", "Apella", "Ant", "Turkey", "Gold", "House_of_Medici", "Bengali_language", "Semitic_languages",
+        "Ionians", "Guinea", "State_of_Palestine", "Bird"],
+      glossOffIn: { "Anglo-Saxon_England": [6] },
+    },
+    {
       id: "freud-interpretation-of-dreams",
       title: "The Interpretation of Dreams",
       subtitle: "Die Traumdeutung",

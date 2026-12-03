@@ -3486,3 +3486,25 @@ Wikisource has no 1910 printing of Hind Swaraj; the scan-backed, validated one i
 Re-run after touching: `node .claude/fetch-book.js gandhi-hind-swaraj --force` (two parse requests), check 21 chapters, no
 paragraph opening lower-case except the Appendices' "(Within recent years.)", no paragraph holding two speakers, then
 `node .claude/book-emend.js --apply gandhi-hind-swaraj`.
+
+## `dropFreedImg` and `unwrapDivClass` — an illustrated science book in small type (Dec 2026, The Descent of Man)
+
+Wikisource's validated transcription of the second edition (`Index:Descent of Man 1875.djvu`, Appleton's 1875 reprint),
+one wiki page per chapter as the Origin. Two things the shared extractor could not read, each a new per-book option:
+- **`dropFreedImg: true`** — 78 woodcuts, set where the engraving interrupted the page, mid-sentence as often as not.
+  Most are `{{FreedImg}}` (a `wst-freedimg` div or span holding picture AND printed caption); the rest a `<figure>`
+  (`dropFigures`, declared beside it) with the caption in a centred block under it, or two captions in a
+  `{{RunningHeader}}` row. The pass removes the wrapper, and any `wst-center` / `wst-block-center` / `wst-rh` block whose
+  text opens on "Fig.", balanced; where the text after it opens in lower case it rejoins the sentence across the gap,
+  closing or opening the paragraph so the HTML stays balanced whether each side was a `<p>` or a loose run. 69 of 78
+  go this way; the other nine (an unexpanded `{{centerFig}}`, captions typed into the paragraph, lettered legends) and
+  the paragraph ends they leave are `fixes` rows.
+- **`unwrapDivClass: /class regex/`** — `unwrapDivs`' sibling keyed on the div's `class` (same function,
+  `unwrapStyledDivs(h, rx, warn, "class")`): the edition's small-type supplements are `wst-smaller-block` divs, one per
+  scan page, which the generic div pass set as quotations opening and closing at every page foot.
+Also: each chapter's head (five shapes, some unclosed) is taken by one `^`-anchored `reFixes` row up to Darwin's
+argument, which is set as `bk-head` like the Origin's; the inner section heads, Huxley's appended note's title, and the
+two flattened tables (the Sandwich Islands censuses, the Lepidoptera reared) are rows too.
+
+Re-run after touching: `node .claude/fetch-book.js darwin-descent-of-man --force` (22 requests), check every row fires,
+69 figures dropped, no paragraph opening lower-case, then `node .claude/book-emend.js --apply darwin-descent-of-man`.
