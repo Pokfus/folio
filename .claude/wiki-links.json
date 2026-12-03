@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-29T00:09Z",
+ "generated": "2026-12-03T07:11Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9338,
-  "redirect-broader": 888,
-  "redirect-variant": 531,
-  "section-redirect": 210,
-  "disambiguation": 169,
-  "none": 1308,
+  "ok": 9410,
+  "redirect-broader": 899,
+  "redirect-variant": 533,
+  "section-redirect": 211,
+  "disambiguation": 170,
+  "none": 1321,
   "disambig-resolved": 118,
   "list-page": 6,
   "search-match": 11,
@@ -99922,6 +99922,811 @@
    "answer": "Mamallapuram",
    "title": "Mamallapuram",
    "url": "https://en.wikipedia.org/wiki/Mamallapuram",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-301": {
+   "answer": "Delhi Sultanate",
+   "title": "Delhi Sultanate",
+   "url": "https://en.wikipedia.org/wiki/Delhi_Sultanate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-302": {
+   "answer": "Qutb al-Din Aibak",
+   "title": "Qutb ud-Din Aibak",
+   "url": "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Qutb al-Din Aibak"
+  },
+  "in-303": {
+   "answer": "Mamluk dynasty",
+   "title": "Mamluk dynasty (Delhi)",
+   "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-304": {
+   "answer": "Qutb Minar",
+   "title": "Qutb Minar",
+   "url": "https://en.wikipedia.org/wiki/Qutb_Minar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-305": {
+   "answer": "Quwwat-ul-Islam Mosque",
+   "title": "Qutb Minar complex",
+   "url": "https://en.wikipedia.org/wiki/Qutb_Minar_complex",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Quwwat-ul-Islam Mosque"
+  },
+  "in-306": {
+   "answer": "Iltutmish",
+   "title": "Iltutmish",
+   "url": "https://en.wikipedia.org/wiki/Iltutmish",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-307": {
+   "answer": "Razia Sultana",
+   "title": "Razia Sultan",
+   "url": "https://en.wikipedia.org/wiki/Razia_Sultan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Razia Sultana"
+  },
+  "in-308": {
+   "answer": "Chihalgani",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Chihalgani",
+   "target": "Mamluk dynasty (Delhi)#Sultans"
+  },
+  "in-309": {
+   "answer": "Balban",
+   "title": "Balban",
+   "url": "https://en.wikipedia.org/wiki/Balban",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-310": {
+   "answer": "Mongol invasions of India",
+   "title": "Mongol invasions of India",
+   "url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-311": {
+   "answer": "Khalji dynasty",
+   "title": "Khalji dynasty",
+   "url": "https://en.wikipedia.org/wiki/Khalji_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-312": {
+   "answer": "Alauddin Khalji",
+   "title": "Alauddin Khalji",
+   "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-313": {
+   "answer": "Market reforms of Alauddin Khalji",
+   "title": "Market reforms of Alauddin Khalji",
+   "url": "https://en.wikipedia.org/wiki/Market_reforms_of_Alauddin_Khalji",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-314": {
+   "answer": "Revenue reforms of Alauddin Khalji",
+   "title": "Revenue reforms of Alauddin Khalji",
+   "url": "https://en.wikipedia.org/wiki/Revenue_reforms_of_Alauddin_Khalji",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-315": {
+   "answer": "Khalji conquest of Gujarat",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Alauddin Khalji's conquest of Gujarat",
+    "Alauddin Khalji",
+    "Muslim conquests in the Indian subcontinent",
+    "Alauddin Khalji's conquest of Ranthambore",
+    "Malwa Sultanate"
+   ]
+  },
+  "in-316": {
+   "answer": "Siege of Chittorgarh",
+   "title": "Siege of Chittorgarh (1303)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Chittorgarh_(1303)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-317": {
+   "answer": "Malik Kafur's invasion of the Pandya kingdom",
+   "title": "Malik Kafur's invasion of the Pandya kingdom",
+   "url": "https://en.wikipedia.org/wiki/Malik_Kafur's_invasion_of_the_Pandya_kingdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-318": {
+   "answer": "Tughlaq dynasty",
+   "title": "Tughlaq dynasty",
+   "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-319": {
+   "answer": "Muhammad bin Tughlaq",
+   "title": "Muhammad bin Tughluq",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Muhammad bin Tughlaq"
+  },
+  "in-320": {
+   "answer": "Transfer of the capital to Daulatabad",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Daulatabad Fort",
+    "List of capitals of India",
+    "Delhi",
+    "Aurangabad",
+    "Andhra Pradesh"
+   ]
+  },
+  "in-321": {
+   "answer": "Token currency of Muhammad bin Tughlaq",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Tughlaq dynasty",
+    "Muhammad bin Tughluq",
+    "History of the taka",
+    "Madurai Sultanate",
+    "Coinage of India"
+   ]
+  },
+  "in-322": {
+   "answer": "Firuz Shah Tughlaq",
+   "title": "Firuz Shah Tughlaq",
+   "url": "https://en.wikipedia.org/wiki/Firuz_Shah_Tughlaq",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-323": {
+   "answer": "Iqta",
+   "title": "Iqta'",
+   "url": "https://en.wikipedia.org/wiki/Iqta'",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-324": {
+   "answer": "Administration of the Delhi Sultanate",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Delhi Sultanate",
+    "Muslim period in the Indian subcontinent",
+    "Mamluk dynasty (Delhi)",
+    "Golconda Sultanate",
+    "Gujarat Sultanate"
+   ]
+  },
+  "in-325": {
+   "answer": "Army of the Delhi Sultanate",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Delhi Sultanate",
+    "Malwa Sultanate",
+    "Mongol invasion of India (1306)",
+    "Jaunpur Sultanate",
+    "Gujarat Sultanate"
+   ]
+  },
+  "in-326": {
+   "answer": "Tanka",
+   "title": "Tanka",
+   "url": "https://en.wikipedia.org/wiki/Tanka",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-327": {
+   "answer": "Indo-Islamic architecture",
+   "title": "Indo-Islamic architecture",
+   "url": "https://en.wikipedia.org/wiki/Indo-Islamic_architecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-328": {
+   "answer": "Amir Khusrau",
+   "title": "Amir Khusrau",
+   "url": "https://en.wikipedia.org/wiki/Amir_Khusrau",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-329": {
+   "answer": "Persian language in the Indian subcontinent",
+   "title": "Persian language in the Indian subcontinent",
+   "url": "https://en.wikipedia.org/wiki/Persian_language_in_the_Indian_subcontinent",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-330": {
+   "answer": "Silsila",
+   "title": "Silsila",
+   "url": "https://en.wikipedia.org/wiki/Silsila",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-331": {
+   "answer": "Chishti order",
+   "title": "Chishti Order",
+   "url": "https://en.wikipedia.org/wiki/Chishti_Order",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-332": {
+   "answer": "Nizamuddin Auliya",
+   "title": "Nizamuddin Auliya",
+   "url": "https://en.wikipedia.org/wiki/Nizamuddin_Auliya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-333": {
+   "answer": "Timur's invasion of India",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mongol invasions of India",
+    "Timurid conquests and invasions",
+    "Muslim conquests in the Indian subcontinent",
+    "Sack of Delhi (1398)",
+    "History of India"
+   ]
+  },
+  "in-334": {
+   "answer": "Timur's sack of Delhi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sack of Delhi (1398)",
+    "Timur",
+    "Sack of Delhi (1757)",
+    "Delhi",
+    "History of Delhi"
+   ]
+  },
+  "in-335": {
+   "answer": "Sayyid dynasty",
+   "title": "Sayyid dynasty",
+   "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-336": {
+   "answer": "Lodi dynasty",
+   "title": "Lodi dynasty",
+   "url": "https://en.wikipedia.org/wiki/Lodi_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-337": {
+   "answer": "Ibrahim Lodi",
+   "title": "Ibrahim Khan Lodi",
+   "url": "https://en.wikipedia.org/wiki/Ibrahim_Khan_Lodi",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Ibrahim Lodi"
+  },
+  "in-338": {
+   "answer": "Jaunpur Sultanate",
+   "title": "Jaunpur Sultanate",
+   "url": "https://en.wikipedia.org/wiki/Jaunpur_Sultanate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-339": {
+   "answer": "Bengal Sultanate",
+   "title": "Bengal Sultanate",
+   "url": "https://en.wikipedia.org/wiki/Bengal_Sultanate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-340": {
+   "answer": "Gujarat Sultanate",
+   "title": "Gujarat Sultanate",
+   "url": "https://en.wikipedia.org/wiki/Gujarat_Sultanate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-341": {
+   "answer": "Vijayanagara Empire",
+   "title": "Vijayanagara Empire",
+   "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-342": {
+   "answer": "Sangama dynasty",
+   "title": "Sangama dynasty",
+   "url": "https://en.wikipedia.org/wiki/Sangama_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-343": {
+   "answer": "Hampi",
+   "title": "Hampi",
+   "url": "https://en.wikipedia.org/wiki/Hampi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-344": {
+   "answer": "Vijayanagara",
+   "title": "Vijayanagara",
+   "url": "https://en.wikipedia.org/wiki/Vijayanagara",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-345": {
+   "answer": "Vijayanagara architecture",
+   "title": "Vijayanagara architecture",
+   "url": "https://en.wikipedia.org/wiki/Vijayanagara_architecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-346": {
+   "answer": "Virupaksha Temple",
+   "title": "Virupaksha Temple, Hampi",
+   "url": "https://en.wikipedia.org/wiki/Virupaksha_Temple,_Hampi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-347": {
+   "answer": "Vittala Temple",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Vithoba",
+    "Vishnu",
+    "Sri Lakshmi Narasimha Temple, Thalassery",
+    "Hampi",
+    "Vaishnava Nambi and Thirukurungudivalli Nachiar temple"
+   ]
+  },
+  "in-348": {
+   "answer": "Mahanavami",
+   "title": "Navaratri",
+   "url": "https://en.wikipedia.org/wiki/Navaratri",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Mahanavami"
+  },
+  "in-349": {
+   "answer": "Nayankara system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Nayaka dynasties",
+    "Harihara I",
+    "Vijayanagara Army",
+    "Balija"
+   ]
+  },
+  "in-350": {
+   "answer": "Amaranayaka",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Vijayanagara Army",
+    "Philadelphia",
+    "Pennsylvania"
+   ]
+  },
+  "in-351": {
+   "answer": "Deva Raya II",
+   "title": "Deva Raya II",
+   "url": "https://en.wikipedia.org/wiki/Deva_Raya_II",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-352": {
+   "answer": "Krishnadevaraya",
+   "title": "Krishnadevaraya",
+   "url": "https://en.wikipedia.org/wiki/Krishnadevaraya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-353": {
+   "answer": "Amuktamalyada",
+   "title": "Amuktamalyada",
+   "url": "https://en.wikipedia.org/wiki/Amuktamalyada",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-354": {
+   "answer": "Vijayanagara horse trade",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Vijayanagara Empire",
+    "Krishnadevaraya",
+    "Society of the Vijayanagara Empire",
+    "State Emblem of India",
+    "Battle of Raichur"
+   ]
+  },
+  "in-355": {
+   "answer": "Vijayanagara army",
+   "title": "Vijayanagara Army",
+   "url": "https://en.wikipedia.org/wiki/Vijayanagara_Army",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-356": {
+   "answer": "Niccolo de' Conti",
+   "title": "Niccolò de' Conti",
+   "url": "https://en.wikipedia.org/wiki/Niccol%C3%B2_de'_Conti",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-357": {
+   "answer": "Domingo Paes",
+   "title": "Domingo Paes",
+   "url": "https://en.wikipedia.org/wiki/Domingo_Paes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-358": {
+   "answer": "Raichur Doab",
+   "title": "Raichur Doab",
+   "url": "https://en.wikipedia.org/wiki/Raichur_Doab",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-359": {
+   "answer": "Battle of Talikota",
+   "title": "Battle of Talikota",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Talikota",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-360": {
+   "answer": "Sack of Vijayanagara",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Vijayanagara",
+    "Vijayanagara Empire",
+    "Hampi",
+    "India",
+    "Nader Shah's invasion of India"
+   ]
+  },
+  "in-361": {
+   "answer": "Aravidu dynasty",
+   "title": "Aravidu dynasty",
+   "url": "https://en.wikipedia.org/wiki/Aravidu_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-362": {
+   "answer": "Thanjavur Nayak kingdom",
+   "title": "Thanjavur Nayak kingdom",
+   "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-363": {
+   "answer": "Madurai Nayak dynasty",
+   "title": "Madurai Nayak dynasty",
+   "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-364": {
+   "answer": "Ashtadiggajas",
+   "title": "Ashtadiggajas",
+   "url": "https://en.wikipedia.org/wiki/Ashtadiggajas",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-365": {
+   "answer": "Mysore Dasara",
+   "title": "Mysore Dasara",
+   "url": "https://en.wikipedia.org/wiki/Mysore_Dasara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-366": {
+   "answer": "Bahmani Sultanate",
+   "title": "Bahmani Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Bahmani_Kingdom",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Bahmani Sultanate"
+  },
+  "in-367": {
+   "answer": "Mahmud Gawan",
+   "title": "Mahmud Gawan",
+   "url": "https://en.wikipedia.org/wiki/Mahmud_Gawan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-368": {
+   "answer": "Gulbarga",
+   "title": "Kalaburagi",
+   "url": "https://en.wikipedia.org/wiki/Kalaburagi",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gulbarga"
+  },
+  "in-369": {
+   "answer": "Bidar Sultanate",
+   "title": "Bidar Sultanate",
+   "url": "https://en.wikipedia.org/wiki/Bidar_Sultanate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-370": {
+   "answer": "Deccan sultanates",
+   "title": "Deccan sultanates",
+   "url": "https://en.wikipedia.org/wiki/Deccan_sultanates",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-371": {
+   "answer": "Ahmadnagar Sultanate",
+   "title": "Ahmadnagar Sultanate",
+   "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-372": {
+   "answer": "Adil Shahi dynasty",
+   "title": "Bijapur Sultanate",
+   "url": "https://en.wikipedia.org/wiki/Bijapur_Sultanate",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Adil Shahi dynasty"
+  },
+  "in-373": {
+   "answer": "Gol Gumbaz",
+   "title": "Gol Gumbaz",
+   "url": "https://en.wikipedia.org/wiki/Gol_Gumbaz",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-374": {
+   "answer": "Golconda",
+   "title": "Golconda",
+   "url": "https://en.wikipedia.org/wiki/Golconda",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-375": {
+   "answer": "Qutb Shahi dynasty",
+   "title": "Golconda Sultanate",
+   "url": "https://en.wikipedia.org/wiki/Golconda_Sultanate",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Qutb Shahi dynasty"
+  },
+  "in-376": {
+   "answer": "Charminar",
+   "title": "Charminar",
+   "url": "https://en.wikipedia.org/wiki/Charminar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-377": {
+   "answer": "Chand Bibi",
+   "title": "Chand Bibi",
+   "url": "https://en.wikipedia.org/wiki/Chand_Bibi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-378": {
+   "answer": "Malik Ambar",
+   "title": "Malik Ambar",
+   "url": "https://en.wikipedia.org/wiki/Malik_Ambar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-379": {
+   "answer": "Deccani painting",
+   "title": "Deccan painting",
+   "url": "https://en.wikipedia.org/wiki/Deccan_painting",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Deccani painting"
+  },
+  "in-380": {
+   "answer": "Dakhini",
+   "title": "Deccani language",
+   "url": "https://en.wikipedia.org/wiki/Deccani_language",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Dakhini"
+  },
+  "in-381": {
+   "answer": "Rajputana",
+   "title": "Rajputana",
+   "url": "https://en.wikipedia.org/wiki/Rajputana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-382": {
+   "answer": "Mewar",
+   "title": "Mewar",
+   "url": "https://en.wikipedia.org/wiki/Mewar",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-383": {
+   "answer": "Rana Kumbha",
+   "title": "Rana Kumbha",
+   "url": "https://en.wikipedia.org/wiki/Rana_Kumbha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-384": {
+   "answer": "Rana Sanga",
+   "title": "Rana Sanga",
+   "url": "https://en.wikipedia.org/wiki/Rana_Sanga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-385": {
+   "answer": "Marwar",
+   "title": "Marwar",
+   "url": "https://en.wikipedia.org/wiki/Marwar",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-386": {
+   "answer": "Zain-ul-Abidin",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Zayn al-Abidin",
+   "suggestions": []
+  },
+  "in-387": {
+   "answer": "Gajapati Empire",
+   "title": "Gajapati Empire",
+   "url": "https://en.wikipedia.org/wiki/Gajapati_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-388": {
+   "answer": "Suhungmung",
+   "title": "Suhungmung",
+   "url": "https://en.wikipedia.org/wiki/Suhungmung",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-389": {
+   "answer": "Malabar Coast",
+   "title": "Malabar Coast",
+   "url": "https://en.wikipedia.org/wiki/Malabar_Coast",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-390": {
+   "answer": "Zamorin",
+   "title": "Zamorin",
+   "url": "https://en.wikipedia.org/wiki/Zamorin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-391": {
+   "answer": "Black pepper",
+   "title": "Black pepper",
+   "url": "https://en.wikipedia.org/wiki/Black_pepper",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-392": {
+   "answer": "Cochin Jews",
+   "title": "Cochin Jews",
+   "url": "https://en.wikipedia.org/wiki/Cochin_Jews",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-393": {
+   "answer": "Vasco da Gama",
+   "title": "Vasco da Gama",
+   "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-394": {
+   "answer": "Carreira da India",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Casa da Índia",
+    "Portuguese India Armadas",
+    "Vasco da Gama",
+    "Portuguese India",
+    "Portuguese frigate Dom Fernando II e Glória"
+   ]
+  },
+  "in-395": {
+   "answer": "Old Goa",
+   "title": "Old Goa",
+   "url": "https://en.wikipedia.org/wiki/Old_Goa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-396": {
+   "answer": "Afonso de Albuquerque",
+   "title": "Afonso de Albuquerque",
+   "url": "https://en.wikipedia.org/wiki/Afonso_de_Albuquerque",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-397": {
+   "answer": "Cartaz",
+   "title": "Cartaz",
+   "url": "https://en.wikipedia.org/wiki/Cartaz",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-398": {
+   "answer": "Estado da India",
+   "title": "Portuguese India",
+   "url": "https://en.wikipedia.org/wiki/Portuguese_India",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Estado da India"
+  },
+  "in-399": {
+   "answer": "Battle of Diu",
+   "title": "Battle of Diu",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Diu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-400": {
+   "answer": "Daulat Khan Lodi",
+   "title": "Daulat Khan Lodi",
+   "url": "https://en.wikipedia.org/wiki/Daulat_Khan_Lodi",
    "via": "glossary",
    "status": "ok"
   }
