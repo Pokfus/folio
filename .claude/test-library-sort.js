@@ -74,6 +74,7 @@ const pick = (page, key) => page.evaluate(async (k) => {
     titles: [...document.querySelectorAll(".bk-tile-title")].map((t) => t.textContent),
     note: (() => { const n = document.querySelector("#bkSortNote"); return n ? !n.hidden : null; })(),
     marks: [...document.querySelectorAll(".bk-mark")].length,
+    markText: [...document.querySelectorAll(".bk-mark")].map((m) => m.firstChild.textContent.trim()),
   };
 }, key);
 
@@ -131,6 +132,12 @@ const pick = (page, key) => page.evaluate(async (k) => {
   check("...the Rigveda (c. 1500–1000 BCE) before Gilgamesh (c. 1200 BCE)", at("rigveda") < at("epic-of-gilgamesh"), at("rigveda") + "," + at("epic-of-gilgamesh"));
   check("...the Bhagavad Gita (2nd century BCE – 2nd century CE) before Caesar", at("bhagavad-gita") < at("caesar-gallic-war"), at("bhagavad-gita") + "," + at("caesar-gallic-war"));
   check("...and the era marks are drawn", d.marks >= 4, String(d.marks));
+  // one mark per century from 1 CE (Dec 2026); the two broad marks before it
+  const cent = d.markText.filter((t) => / century CE$/.test(t));
+  check("...one mark per century from 1 CE, in order, none repeated, no old broad CE group",
+    d.markText[0] === "Before 500 BCE" && d.markText.includes("500 BCE to 1 CE") && cent.length >= 10 && cent[0] === "1st century CE" &&
+    cent.every((t, i) => i === 0 || parseInt(t) > parseInt(cent[i - 1])) && !d.markText.some((t) => /^(1 CE to 500|500 to 1300|After 1300)$/.test(t)),
+    d.markText.join(" | "));
   await ctx.close();
 
   /* ---- 3. popularity, on a database that counts readers and not yet openings ---- */

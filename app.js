@@ -14196,6 +14196,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Aristotle",
       written: "c. 335–323 BCE",
       year: -335,
+      added: "2026-12-03",
       tradition: "Greece",
       form: "Philosophy",
       translator: "William Ellis",
@@ -14748,6 +14749,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          says the century. */
       written: "c. 4th century BCE",
       year: -301,
+      added: "2026-11-27",
       tradition: "China",
       form: "Philosophy",
       translator: "James Legge",
@@ -15806,6 +15808,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          (the shelf sorts by a book's earliest date). The prose carries the hedge. */
       written: "c. 400 BCE – 400 CE",
       year: -400,
+      added: "2026-12-03",
       tradition: "India",
       form: "Epic and poetry",
       translator: "Kisari Mohan Ganguli",
@@ -17034,6 +17037,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          shortly before; first printed in the Folio of 1623, where it stands first. */
       written: "c. 1611",
       year: 1611,
+      added: "2026-11-27",
       tradition: "Renaissance and early modern",
       form: "Drama",
       // NO `translator`, as Macbeth: written in English, so the rights box names the edition.
@@ -17319,6 +17323,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // the first ten books published in 77, the rest after his death in 79 (Wikipedia)
       written: "c. 77–79 CE",
       year: 77,
+      added: "2026-12-03",
       tradition: "Rome",
       form: "Science",
       translator: "John Bostock and H. T. Riley",
@@ -17603,6 +17608,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          1330, the Commission transcript rearranged in the 1450s. The key is the earlier of the two. */
       written: "c. 1330–1450s",
       year: 1330,
+      added: "2026-11-27",
       tradition: "Medieval Europe",
       form: "History",
       translator: "Robert Michell and Nevill Forbes",
@@ -18200,6 +18206,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Euclid",
       written: "c. 300 BCE",
       year: -300,
+      added: "2026-11-26",
       tradition: "Greece",
       form: "Science",
       translator: "Robert Simson, revised by Isaac Todhunter",
@@ -18236,6 +18243,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Voltaire",
       written: "1759",
       year: 1759,
+      added: "2026-11-26",
       tradition: "Enlightenment and revolution",
       form: "Tales and fiction",
       translator: "Tobias Smollett, revised by James Thornton",
@@ -18281,6 +18289,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          Turin papyrus). `year` is the start of that span, the one number the shelf's sort needs. */
       written: "c. 1550–50 BCE",
       year: -1550,
+      added: "2026-11-27",
       tradition: "Egypt and Mesopotamia",
       form: "Scripture and religion",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the rubrics name the papyri and the museums that hold them
@@ -18325,6 +18334,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          run from the Old Kingdom to the end of the New: it is a scholar's book, and its notes and dates are his. */
       written: "1923",
       year: 1923,
+      added: "2026-11-27",
       tradition: "Egypt and Mesopotamia",
       form: "Tales and fiction",
       translator: "Aylward M. Blackman",
@@ -18359,6 +18369,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "William James",
       written: "1890",
       year: 1890,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       /* NO `translator`: written in English, like the Origin of Species. */
@@ -18405,6 +18416,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Ivan Pavlov",
       written: "1926",
       year: 1926,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       translator: "G. V. Anrep",
@@ -18440,6 +18452,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Charles Darwin",
       written: "1872",
       year: 1872,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       /* NO `translator`: written in English, like the Origin of Species. */
@@ -18479,6 +18492,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Sigmund Freud",
       written: "1899",
       year: 1899,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       translator: "A. A. Brill",
@@ -18516,6 +18530,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Benjamin Franklin",
       written: "1771–1790",
       year: 1771,
+      added: "2026-11-28",
       tradition: "Enlightenment and revolution",
       form: "Travel and memoir",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Pine's notes are of 1916
@@ -18556,6 +18571,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Leo Tolstoy",
       written: "1863–1869",
       year: 1863,
+      added: "2026-12-03",
       tradition: "Enlightenment and revolution",
       form: "Tales and fiction",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the book of 1869
@@ -18606,6 +18622,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Edward L. Thorndike",
       written: "1911",
       year: 1911,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       /* NO `translator`: written in English. */
@@ -18643,6 +18660,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          number; the prose carries the range. */
       written: "c. 2000–1600 BCE (the papyri)",
       year: -2000,
+      added: "2026-11-27",
       tradition: "Egypt and Mesopotamia",
       form: "Tales and fiction",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Petrie's Remarks follow each tale
@@ -18679,6 +18697,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Meriwether Lewis and William Clark",
       written: "1804–1806",
       year: 1804,
+      added: "2026-11-28",
       tradition: "Enlightenment and revolution",
       form: "Travel and memoir",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the last entry is of 26 September 1806
@@ -18714,6 +18733,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Frederick Douglass",
       written: "1845",
       year: 1845,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Travel and memoir",
       /* NO `translator`: written in English. */
@@ -18752,6 +18772,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Thomas Paine",
       written: "1776",
       year: 1776,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       /* NO `translator` — written in English, so the rights box names the printing instead. */
@@ -18786,6 +18807,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "The Constitutional Convention",
       written: "1787",
       year: 1787,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       /* NO `translator` — written in English, so the rights box names the document instead. */
@@ -18818,6 +18840,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "The First Congress of the United States",
       written: "1789",
       year: 1789,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       edition: "The engrossed joint resolution of 25 September 1789, the federal government's copy, in the National Archives",
@@ -18844,6 +18867,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "George Washington",
       written: "1796",
       year: 1796,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       edition:
@@ -18876,6 +18900,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // printed in New York newspapers from 27 October 1787 into 1788; collected by M'Lean in 1788
       written: "1787–1788",
       year: 1787,
+      added: "2026-11-28",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       /* NO `translator` — written in English, so the rights box names the printing instead. */
@@ -18914,6 +18939,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Alexis de Tocqueville",
       written: "1835–1840",
       year: 1835,
+      added: "2026-11-28",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       translator: "Henry Reeve",
@@ -18951,6 +18977,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // written in German in January 1848 and published in London that February
       written: "1848",
       year: 1848,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       // the title page: "AUTHORIZED ENGLISH TRANSLATION: EDITED AND ANNOTATED BY FREDERICK ENGELS"
@@ -18984,6 +19011,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Hermann Ebbinghaus",
       written: "1885",
       year: 1885,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       translator: "Henry A. Ruger and Clara E. Bussenius",
@@ -19016,6 +19044,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          before the Persian conquest of 525 BCE; `year` is the start, the single number the date sort needs. */
       written: "c. 2600–525 BCE; translated 1906",
       year: -2600,
+      added: "2026-11-27",
       tradition: "Egypt and Mesopotamia",
       form: "History",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Breasted's own introductions are part of every chapter
@@ -19084,6 +19113,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* Xun Kuang taught in the third century BCE; `year` is the single number the shelf's date sort needs. */
       written: "3rd century BCE",
       year: -250,
+      added: "2026-11-27",
       tradition: "China",
       form: "Philosophy",
       translator: "Homer H. Dubs",
@@ -19117,6 +19147,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* Mo Di taught in the fifth century BCE and the book is his school's, over the next two centuries. */
       written: "5th–3rd century BCE",
       year: -500,
+      added: "2026-11-27",
       tradition: "China",
       form: "Philosophy",
       translator: "Yi-Pao Mei",
@@ -19166,6 +19197,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* Ibn Juzayy's colophon: the dictation was finished on 9 December 1355. */
       written: "1355",
       year: 1355,
+      added: "2026-12-03",
       tradition: "Medieval Europe",
       form: "Travel and memoir",
       translator: "H. A. R. Gibb",
@@ -19205,6 +19237,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "William Bradford",
       written: "1630–1651",
       year: 1630,
+      added: "2026-11-28",
       tradition: "Renaissance and early modern",
       form: "History",
       /* NO `translator`: written in English. */
@@ -36059,8 +36092,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        not drawn (`bk-c2`), since the line is on the first column's side. The column is counted in JS
        because CSS cannot tell which column an auto-placed item landed in once a full-width mark has
        reset the row. */
-    const ERAS = [["Before 500 BCE", (y) => y < -500], ["500 BCE to 1 CE", (y) => y < 1], ["1 CE to 500", (y) => y < 500], ["500 to 1300", (y) => y < 1300], ["After 1300", () => true]];
-    const eraOf = (b) => (b.year == null ? "Undated" : ERAS.find((e) => e[1](b.year))[0]);
+    /* ONE MARK PER CENTURY FROM 1 CE (Dec 2026, on request — it was 1 CE to 500, 500 to 1300, After
+       1300): "1st century CE" holds 1–100, "5th century CE" 401–500, by the row's `year` (its earliest
+       year). Before 1 CE the two broad marks stay. */
+    const ordinal = (n) => n + ((n % 100 >= 11 && n % 100 <= 13) ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+    const eraOf = (b) => (b.year == null ? "Undated" : b.year < -500 ? "Before 500 BCE" : b.year < 1 ? "500 BCE to 1 CE"
+      : ordinal(Math.floor((b.year - 1) / 100) + 1) + " century CE");
     const timelineHTML = (list) => {
       const marks = key === "written";
       const counts = {};
@@ -36135,6 +36172,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         <button class="gz-btn lib-help-btn" id="libHelpBtn" type="button" aria-label="How to use the Library">?</button>
       </div>
       <p class="lib-sortnote" id="bkSortNote" hidden></p>`;
+    /* NEWLY ADDED (Dec 2026, on request: "near the top of the page should also be a banner showcasing the
+       most recently added text(s)"). The texts carrying the LATEST `added` date on their catalogue row, all of
+       them up to four (alphabetical), each a button that opens it. `added` is the UTC day the text's file first
+       reached the repository, read off its git history — never typed from memory. The rows shelved before
+       20 Nov 2026 have no `added`: the clone's history does not reach their arrival, so they are simply never
+       "new". A new text's row gets `added` (`date -u +%F`) in the commit that shelves it. No dated row, no
+       banner. It stands under the page head on both layouts, above the desk and the tools. */
+    const newHTML = (() => {
+      const dated = BOOKS.filter((b) => b.added);
+      if (!dated.length) return "";
+      const last = dated.reduce((m, b) => (b.added > m ? b.added : m), "");
+      const fresh = dated.filter((b) => b.added === last).sort((a, b) => a.title.localeCompare(b.title));
+      const SHOW = 4, d = new Date(last + "T00:00:00Z");
+      const when = isNaN(d) ? "" : d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+      const card = (b) => `<button type="button" class="ln-book bk-tint" data-go="${esc(b.id)}" style="--tile:${bookColor(b)}"
+          aria-label="${esc("Newly added: " + b.title + " by " + b.author)}">
+          <span class="ld-au">${esc(b.author)}</span><span class="ln-t">${esc(b.title)}</span>
+          <span class="ln-s"><span>${esc(b.written)}</span><span>${bookLenText(b)}</span></span></button>`;
+      return `<section class="lib-new${fresh.length === 1 ? " one" : ""}" aria-label="Newly added to the Library">
+          <div class="ln-k"><i aria-hidden="true"></i>Newly added${when ? " · " + esc(when) : ""}</div>
+          <div class="ln-list">${fresh.slice(0, SHOW).map(card).join("")}</div>
+          ${fresh.length > SHOW ? `<p class="ln-more">and ${fresh.length - SHOW} more on the shelf below</p>` : ""}
+        </section>`;
+    })();
     const starBtn = (b, cls) => {
       const fav = isBookFav(b.id);
       return `<button type="button" class="lb-star${cls ? " " + cls : ""}${fav ? " on" : ""}" data-star="${esc(b.id)}" aria-pressed="${fav ? "true" : "false"}"` +
@@ -36214,7 +36275,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       root.innerHTML = `
         <div class="lib-room">
           <aside class="lr-rail" id="lrRail" aria-label="Filter the shelf"></aside>
-          <section class="lr-main">${headHTML}${toolsHTML}<div id="bkShelf" class="lr-list"></div></section>
+          <section class="lr-main">${headHTML}${newHTML}${toolsHTML}<div id="bkShelf" class="lr-list"></div></section>
           <aside class="lr-det bk-tint" id="lrDet" aria-label="The selected text"></aside>
         </div>`;
       const room = root.querySelector(".lib-room"), rail = root.querySelector("#lrRail"), det = root.querySelector("#lrDet");
@@ -36329,8 +36390,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          with how far through it they are and the one button back into it; the others in progress beside
          or under it; and four figures about the shelf. The shelf below is the page it always was, and every
          book on the desk is still in it — the desk is a way in, not a place a book moves to.
-         It stands between the tools and the shelf and steps aside while a search is being typed, so the
-         answer to a search is directly under the box that asked it and the box never moves. */
+         It stands ABOVE the tools (Dec 2026, on request: the search and the sort sit directly over the list
+         they act on) and no longer steps aside while a search is typed — the answer is under the box already,
+         and hiding the desk above it would pull the box out from under the caret. */
       const deskHTML = () => {
         const on = BOOKS.filter((b) => bookState(b) === "on").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
         const done = BOOKS.filter((b) => bookState(b) === "done").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
@@ -36377,8 +36439,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           </section>`;
         return `<div class="ld-top${hero && also ? "" : " solo"}">${hero}${also}</div>${figs}`;
       };
-      root.innerHTML = headHTML + toolsHTML +
-        `<div class="lib-desk" id="bkDesk"${bookQuery.trim() ? " hidden" : ""}>${deskHTML()}</div>` +
+      root.innerHTML = headHTML + newHTML +
+        `<div class="lib-desk" id="bkDesk">${deskHTML()}</div>` + toolsHTML +
         `<div id="bkShelf">${shelfHTML(bookQuery)}</div>`;
       const desk = root.querySelector("#bkDesk"), list = root.querySelector("#bkShelf");
       /* HOLD a banner for its options — share it, or star it (Aug 2026, on request). Same gesture, same
@@ -36395,7 +36457,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       );
       wireShelf();
       repaint = () => {
-        desk.hidden = !!bookQuery.trim();
         desk.innerHTML = deskHTML();
         list.innerHTML = shelfHTML(bookQuery);
         const c = root.querySelector("#bkCount"); if (c) c.textContent = countLine(bookQuery);
@@ -36409,6 +36470,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       });
     }
     const shelf = root.querySelector("#bkShelf");
+    const nb = root.querySelector(".lib-new");
+    if (nb) nb.addEventListener("click", (e) => { const go = e.target.closest("[data-go]"); if (go && bookOf(go.dataset.go)) route("book", { id: go.dataset.go }); });
     /* THE WINDOW CROSSING THE SEAM between the two pages redraws this one as the other — once, and only
        while it is still the page on screen. */
     if (_libMqOff) _libMqOff();
