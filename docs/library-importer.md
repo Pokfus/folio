@@ -3433,3 +3433,56 @@ proofread and the other Jowett page was deleted; Gutenberg was down. A `reFixes`
 
 Re-run after touching: `node .claude/fetch-book.js aristotle-politics --force` (eight fetches), check chapters 13, 12, 18,
 16, 12, 8, 17, 7 and 161 section numbers, then `node .claude/book-emend.js --apply aristotle-politics`.
+
+## The `lincoln` layout — Lapsley's seven volumes in one Gutenberg HTML file (Dec 2026, Lincoln's Speeches and Writings)
+
+Wikisource has no complete Lincoln (its "Lincoln–Douglas debates of 1858" pages are stubs), so the text is Project
+Gutenberg 3253, Widger's transcription of Lapsley's *Writings of Abraham Lincoln* (Putnam's, 1905), which it calls the
+"Constitutional Edition" in seven volumes (`url` on PGLAF's mirror; gutenberg.org answered 503). `extractLincoln` reads
+it, with `LINCOLN_TABS` (the tabs, in order) and `LINCOLN_VOLS` (the volume titles, checked as a run). What it settled:
+- **The file holds more than Lincoln**: Roosevelt, an introductory note, Schurz and Choate before, McClure's *Yarns and
+  Stories* after. The book runs from the `<h2>` "THE WRITINGS OF ABRAHAM LINCOLN, 1832-1843" to the paragraph holding the
+  `yarns` anchor (cut before that `<p>` opens, or a bare `<p>` is left at the end of 1865); both must stand once.
+- **Each later volume repeats a title page and contents**: cut from its `<h1>` "THE PAPERS AND WRITINGS…" to the next
+  `<h1>`, six counted. The entities are written only after the slice, so the licence's `&bull;` is not reported.
+- **Tabs**: the year heads of each volume (`<h2>1843</h2>`, every one must be listed), and in Volumes III–IV the heads of
+  the speeches and debates (`head`, matched as the start of the `<h2>`; `drop`, a date `<h3>` the title carries).
+  Volume III's first speech has a paragraph for a head, not an `<h2>`; it is dropped. A year printed in two volumes
+  is a tab in each.
+- **A piece is an `<h2>` and an `<h3>`**: the `<h2>` a `bk-head`; the `<h3>` is the transcriber's first line —
+  date line, subtitle, salutation, once a sentence — so a plain paragraph. A few pieces (the Cooper Institute
+  speech) have a paragraph for a head and keep it.
+- **The headings are the transcription's, not the printing's where they name a subject** ("FIRST CHILD",
+  "—ON MARRIAGE", "OPPOSITION TO MOB-RULE"): checked against the Internet Archive's scans of Putnam's Volumes One
+  and Two (`writingsofabraha01linc_0`, `writingsofabraha01link`), which head them with the addressee or occasion
+  alone. Kept, and the About page says so. Lapsley prints only Lincoln's side of the debates.
+- **The transcriber's own notes**, twelve brackets signed "D.W." (1861–1864), are taken out and counted; two say he left
+  out many telegrams and most of the suspended executions, and his note on Lapsley's preface that he moved the late-found
+  papers of the last volume into date order. The About page says all three.
+- `<pre>` blocks become paragraphs of lines; `keepParas: true` (every paragraph is the HTML's own).
+
+Re-run after touching: `node .claude/fetch-book.js lincoln-speeches-writings` (cached), check "46 tabs, 1448 piece heads,
+1361 first line(s) … 59 preformatted block(s) set as 90 paragraph(s) … 6 volume title page(s) left out, 12 transcriber's note(s) taken out" and no warnings;
+the shipped words (514,501) should stay within a few hundred of the plain-text ebook's 514,812 (the heads dropped).
+
+## `parseText` + `cut`, and `unwrapDivs` — a scan the wiki never transcluded (Dec 2026, Gandhi's Hind Swaraj)
+
+Wikisource has no 1910 printing of Hind Swaraj; the scan-backed, validated one is Ganesh & Co.'s Madras reprint of 1919
+(`Index:Hind Swaraj or Indian Home Rule.djvu`), whose foreword says it reprints the book "as it is". Its Index says
+`Transclusion=no` and the work page has subpages for chapters I–VI only, so the book is read off the Page namespace:
+- **`parseText` now takes precedence over `cut`** in the fetch, so one rendered run of scan pages (djvu 13–148) can be cut at
+  its printed "CHAPTER <roman>" heads by `cutAtChapterHeads` (numerals checked in order; the `{{csc}}` title block under each
+  head is a `wst-center` div and goes with it). The Appendices (djvu 149–156) are a second `parseText` under a different
+  `page(n)` title, since `CUT_PAGES` is keyed by it. No other book declares both.
+- **`unwrapDivs: /style regex/`** → `unwrapStyledDivs`: from chapter VI on, each scan page's prose sits in a bare
+  `<div style="text-align:justify;">` or `text-indent:2em`, which the generic div pass set as a quotation and which a cut
+  left open across two parts. Both tags go before the cut. It then runs **`joinPageTurns`**: where the text after a page
+  number opens lower-case, the `</p>` before it and the `<p>` after it go (79 page turns); a bare run after a `</p>` (a
+  speaker's small capitals at a page's foot) gets its own `<p>` (12). `<link>` (TemplateStyles, e.g. a `{{SIC}}` tooltip)
+  is inline there, never a block.
+- Its two notes say "Wikisource contributor note": `dropNotes`. The Appendices' centred names are unwrapped by `reFixes`,
+  Mulhall's prison figures set as a table.
+
+Re-run after touching: `node .claude/fetch-book.js gandhi-hind-swaraj --force` (two parse requests), check 21 chapters, no
+paragraph opening lower-case except the Appendices' "(Within recent years.)", no paragraph holding two speakers, then
+`node .claude/book-emend.js --apply gandhi-hind-swaraj`.

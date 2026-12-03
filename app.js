@@ -11931,6 +11931,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      start — without them a late-arriving file silently clobbers the admin overlay.
      ============================================================ */
   const DATA_BUNDLES = {
+    /* THE LIBRARY'S READ-ALOUD PLAYER (Dec 2026, docs/library-audiobook-plan.md): the sentence arithmetic, the index of
+       the books with a pronunciation lexicon, and the player. Asked for by the book's Listen button and its "Read from
+       here" only; a book's own lexicon is its own bundle (`pronBundle`). */
+    listen: { files: ["listen/segment.js", "listen/pron/index.js", "listen/listen.js"] },
     /* HI-RES RIVERS for the Roman and Greek frames (Sep 2026, on request): the river locator's own river, drawn in gold by the engine's window (atlas/atlas-windows.js). Their own bundles beside rivers.js: a reader on a thin
        connection who gets one and not the other still has a better map. Asked for by the locator windows of the collection that frames it, never waited for past the window. ~89 KB and ~47 KB. (The hi-res COAST bundles that used to
        sit beside them went in Phase 5 with v1's window: the engine draws its own coast at every level.) */
@@ -13501,6 +13505,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Tacitus, Suetonius, Seneca, Virgil, Ovid, Strabo, Plutarch …); the best is this violet, 12.0 from Lu Yu and
      12.1 from Marco Polo, neither read beside Pliny; Seneca 25.4. It reads 4.51:1 on the tightest light paper. */
   "Pliny the Elder": "#841EB1",
+  /* Dec 2026, adding Lincoln's Speeches and Writings: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 98 inks above.
+     THE EURIPIDES TEST: held 19 or more from the American and political books read beside it (Jefferson, Douglass,
+     the Federalist, Tocqueville, the Constitution, the Bill of Rights, Washington, Paine, Franklin, Bradford, Lewis
+     and Clark, Marx and Engels), the best is this deep teal, 12.4 from Kalidasa, not read beside Lincoln; Jefferson,
+     the nearest of those, stands 24.5 off. It reads 5.12:1 on the tightest light paper. */
+  "Abraham Lincoln": "#005469",
   /* Dec 2026, adding War and Peace: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-five
      light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 98 inks above: 13.3 from
      its nearest, 9.60:1 on the tightest light paper. */
@@ -13509,6 +13520,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 99 inks above (the brown
      first taken here was War and Peace's, placed the same day): 13.1 from its nearest, 5.09:1 on the tightest light paper. */
   "Ibn Battuta": "#514E30",
+  /* Dec 2026, adding Hind Swaraj: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 101 inks above (the khaki
+     first taken here was Ibn Battuta's, placed the same day): this deep teal stands 13.0 from its nearest, Ptahhotep,
+     and reads 8.07:1 on the tightest light paper. */
+  "Mohandas K. Gandhi": "#003348",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -19260,6 +19276,66 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 3, label: "Appendix" },
       ],
     },
+    {
+      id: "lincoln-speeches-writings",
+      title: "Speeches and Writings",
+      subtitle: "With the Lincoln–Douglas Debates of 1858",
+      author: "Abraham Lincoln",
+      written: "1832–1865",
+      year: 1832,
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the last piece is of 14 April 1865
+      glossUntil: 1865,
+      /* NO `translator`: written in English. */
+      edition: "The Writings of Abraham Lincoln, edited by Arthur Brooks Lapsley, G. P. Putnam's Sons, New York and London, 1905–1906",
+      /* Lincoln d. 1865, the edition 1905 (New York); Gutenberg 3253's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Abraham Lincoln died in 1865, and this edition of his writings was published in New York in " +
+        "1905, so it is in the public domain in the United States. The text is Project Gutenberg's transcription.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/3253",
+      /* NO `origLang`. Lapsley's seven volumes as the transcription divides them; a section is a year, or in
+         Volumes III and IV a speech or debate of 1858. */
+      chapterWord: "Section",
+      count: 46,
+      total: 46,
+      parts: [
+        { n: 1, label: "Volume I", note: "1832–1843" },
+        { n: 2, label: "Volume II", note: "1843–1858" },
+        { n: 3, label: "Volume III", note: "The Lincoln–Douglas Debates I" },
+        { n: 4, label: "Volume IV", note: "The Lincoln–Douglas Debates II" },
+        { n: 5, label: "Volume V", note: "1858–1862" },
+        { n: 6, label: "Volume VI", note: "1862–1863" },
+        { n: 7, label: "Volume VII", note: "1863–1865" },
+      ],
+    },
+    {
+      id: "gandhi-hind-swaraj",
+      title: "Hind Swaraj",
+      subtitle: "Indian Home Rule",
+      author: "Mohandas K. Gandhi",
+      written: "1909",
+      year: 1909,
+      tradition: "India",
+      form: "Law and politics",
+      // his own English: the Gujarati of 1909, translated by Gandhi and published in 1910
+      translator: "Mohandas K. Gandhi",
+      edition: "Hind Swaraj or Indian Home Rule, Ganesh & Co., Madras, 1919 (the 1910 translation reprinted)",
+      /* Wikisource has no 1910 printing; the 1919 Madras reprint is scan-backed and validated, and Gandhi's
+         foreword to it says it reprints the book "as it is". See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Mohandas K. Gandhi wrote Hind Swaraj in Gujarati in 1909, published his own English " +
+        "translation in 1910 and died in 1948. The text is the validated Wikisource transcription of the " +
+        "Madras reprint of 1919, which gives the 1910 translation unrevised. That printing's prefatory note by " +
+        "C. Rajagopalachari is not reproduced.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Indian_Home_Rule_(1919_edition)",
+      /* NO `origLang`: no Gujarati text is shipped. Twenty chapters and the Appendices. */
+      chapterWord: "Chapter",
+      count: 21,
+      total: 21,
+    },
   ];
   const BOOK_BY_ID = {};
   BOOKS.forEach((b) => (BOOK_BY_ID[b.id] = b));
@@ -19341,6 +19417,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function bookBundle(id) {
     const name = "book:" + id;
     if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: ["books/" + id + ".js"], after: bookIngest };
+    return name;
+  }
+  // a book's read-aloud lexicon, only where listen/pron/index.js lists one (null otherwise: nothing to fetch)
+  function pronBundle(id) {
+    if ((window.FOLIO_PRON_BOOKS || []).indexOf(id) < 0) return null;
+    const name = "pron:" + id;
+    if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: ["listen/pron/" + id + ".js"] };
     return name;
   }
   function bookOrigBundle(b) {
@@ -19729,6 +19812,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     hideWBTools();
     hideAdminEditBtn();
     ttsStop();        // navigating away silences any in-progress read-aloud
+    if (window.FolioListen) FolioListen.stop();   // …and the Library's player, whose dock lives on <body>
     /* …and drops the outgoing page's keyboard handler. `attachKeys` detaches the previous one, so two
        pages could never both be listening — but a page with no shortcuts of its own attaches nothing, and
        the last handler stayed live over it. Pressing Space on the Library after a study session therefore
@@ -25804,7 +25888,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the menu is BUILT from what is actually there — a row that would do nothing is not shown. Remove is
      here because Highlight writes something permanent: an item that can only ever be added is a trap
      the first time a reader mis-drags. */
-  function wireBookCtxMenu(pageEl, onHighlight, onRemoveHighlight) {
+  function wireBookCtxMenu(pageEl, onHighlight, onRemoveHighlight, onReadFrom) {
     if (!pageEl || pageEl._bkCtxWired) return;
     pageEl._bkCtxWired = true;
     pageEl.addEventListener("contextmenu", (e) => {
@@ -25815,6 +25899,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (!text && !hl) return;                    // nothing to act on → leave the browser's own menu alone
       e.preventDefault();
       const items = [];
+      /* READ FROM HERE (Dec 2026) opens the player at the sentence holding the selection's start, so it is first;
+         "Read just this" is the old Read aloud, the selected words and nothing after them. The range is cloned
+         now: the menu's own click can collapse the selection before the lazy player arrives. */
+      const fromRange = text && inProse && onReadFrom && ttsSupported() ? sel.getRangeAt(0).cloneRange() : null;
+      if (fromRange) items.push({ label: "Read from here", act: () => onReadFrom(fromRange) });
       if (text && inProse) items.push({ label: "Highlight", colors: WB_HL_COLORS, act: (c) => onHighlight(c) });
       if (hl) items.push({ label: "Remove highlight", act: () => onRemoveHighlight(hl) });
       if (text) items.push({ label: "Copy", act: () => copySelText(text) });
@@ -25832,7 +25921,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       } });
       // shown only where the device can actually speak — an item that toasts "not available" is worse
       // than one that is not offered
-      if (text && ttsSupported()) items.push({ label: "Read aloud", act: () => ttsSay([{ text: text }], 0) });
+      if (text && ttsSupported()) items.push({ label: "Read just this", act: () => { if (window.FolioListen) FolioListen.stop(); ttsSay([{ text: text }], 0); } });
       showCtxMenu(e.clientX, e.clientY, items);
     });
   }
@@ -29285,8 +29374,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      day counts (`tlParse` with a `d`), so a year-only card is never placed on a day it does not claim. An event's `at`
      reads "happened", a period's `from` "began" and its `to` "ended". The date is the one the card states, as authored
      (a date before 1582 is the Julian one the sources give). Today is the reader's local calendar day; the pool is the
-     cards a reader can see (`availableCardIdSet`), up to three, the oldest first, the reader's own studied cards ahead
-     of the rest. On a day no card claims the box is not drawn. */
+     cards a reader can see (`availableCardIdSet`), every one of the day, the oldest first (up to three until 2026-12-03);
+     a row opens its glossary term's popup where the card has one, else the card. On a day no card claims the box is not drawn. */
   let _otdIndex = null;
   function otdIndex() {
     if (_otdIndex) return _otdIndex;
@@ -29312,7 +29401,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rows = (otdIndex()[k] || []).slice();
     const studied = (id) => !!(S.cards && S.cards[id]);
     rows.sort((a, b) => (studied(b.id) - studied(a.id)) || (a.p.t - b.p.t));
-    return { key: k, all: rows, top: rows.slice(0, 3).sort((a, b) => a.p.t - b.p.t) };
+    return { key: k, all: rows, top: rows.slice().sort((a, b) => a.p.t - b.p.t) };   // every card of the day (2026-12-03, on request; was the first three)
   }
   function otdYear(p) { const y = Math.abs(p.y); return y + (p.y < 0 ? " BCE" : (p.y < 1000 ? " CE" : "")); }
   function homeOnThisDayHTML() {
@@ -29322,7 +29411,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rows = o.top.map((r) => {
       const t = cardTitle(r.id, 110), col = cardCollectionRoot(r.id);
       const title = t.charAt(0).toUpperCase() + t.slice(1);
-      return '<li><button class="otd-row" type="button" data-card="' + esc(r.id) + '"><span class="otd-y">' + esc(otdYear(r.p)) + "</span>" +
+      const gk = cardTimelineTermKey(cardById(r.id));
+      return '<li><button class="otd-row" type="button" data-card="' + esc(r.id) + '"' + (gk ? ' data-k="' + esc(gk) + '" title="' + esc(title) + ' in the glossary"' : "") + '><span class="otd-y">' + esc(otdYear(r.p)) + "</span>" +
         '<span class="otd-t"><b>' + esc(title) + (r.verb ? " " + r.verb : "") + "</b>" + (col ? "<span>" + esc(nodeTitle(col)) + "</span>" : "") + "</span></button></li>";
     }).join("");
     const more = o.all.length > o.top.length ? " · " + (o.all.length - o.top.length) + " more" : "";
@@ -29331,7 +29421,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<a class="otd-more" href="#timeline/day-' + o.key + '">See ' + esc(day) + " on the timeline" + esc(more) + " →</a></section>";
   }
   function homeOnThisDayWire(root) {
-    root.querySelectorAll(".home-otd .otd-row").forEach((b) => b.addEventListener("click", () => route("card", { id: b.dataset.card })));
+    // a row opens its glossary term's popup (2026-12-03, on request — `cardTimelineTermKey`, as a card timeline's neighbour does); a card with no term opens the card
+    root.querySelectorAll(".home-otd .otd-row").forEach((b) => b.addEventListener("click", () => { if (b.dataset.k) openGlossWin(b.dataset.k, b); else route("card", { id: b.dataset.card }); }));
   }
   function homeWeekHTML(trio) {
     const now = Date.now(), today = dayKey(now);
@@ -36785,6 +36876,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${/* the way back to the first-open card, exactly as the shelf's "?" and the Atlas's are — a page
               that explains itself once and then never again is a page whose explanation cannot be
               re-read. It sits at the end of the bar, past the controls it describes. */""}
+        ${/* LISTEN (Dec 2026): the read-aloud player (listen/listen.js, lazy). Drawn wherever the Speech API exists; a
+              device with the API and no voice is told why on the press (ttsSilentNote) rather than shown nothing. */""}
+        ${ttsSupported() ? `<button class="bk-nav bk-listen-btn" type="button" id="bkListen" aria-pressed="false" aria-label="Listen: read the book aloud" title="Listen (read aloud)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><span class="bk-listen-lbl">Listen</span></button>` : ""}
         <button class="bk-nav bk-help-btn" type="button" id="bkHelp" aria-label="How to read a book here" title="How to read a book here">?</button>
       </div>
       <div class="bk-toc" id="bkTocPanel" hidden></div>
@@ -36804,6 +36899,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     const pageEl = root.querySelector("#bkPage");
     const tabsEl = root.querySelector("#bkTabs");
+    let listenPaint = null;   // the read-aloud player's hook, called once a chapter has painted and been laid out
     const tocEl = root.querySelector("#bkTocPanel");
 
     /* THE READING CLOCK (Aug 2026, on request). The study page's own ticker, shared — see
@@ -36933,6 +37029,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           window.scrollTo({ top: Math.max(0, top - 80), behavior: "auto" });
         }
         markPos();
+        if (listenPaint) listenPaint(c);
       });
     }
 
@@ -37233,6 +37330,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        fiftieth of the chapter. */
     let posT = 0;
     function markPos() {
+      // while the read-aloud player is playing, the VOICE owns the place (it writes the sentence it reads)
+      if (window.FolioListen && FolioListen.owns()) return;
       const h = pageEl.offsetHeight || 1;
       // measured a third of the way down the viewport, not at its top edge: that is roughly where a
       // reader's eye is, and it means reopening the book puts the line they stopped on back in front of
@@ -37435,6 +37534,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const ae = document.activeElement;
       if (ae && (ae.isContentEditable || ae.tagName === "INPUT" || ae.tagName === "TEXTAREA" || ae.tagName === "SELECT")) return;
+      if (window.FolioListen && FolioListen.key(e)) return;   // the player's keys, only while it is open
       if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
       else if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
     });
@@ -37513,7 +37613,45 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         p.normalize();
       });
     }
-    wireBookCtxMenu(pageEl, addHighlight, removeHighlight);
+    /* ---- LISTEN: the read-aloud player (Dec 2026; listen/listen.js, docs/library-feature.md "The read-aloud player") ----
+       app.js keeps the button, the selection menu's "Read from here" and this context; the player is lazy. */
+    function listenEnsureOrig() {
+      if (pageEl.querySelector(".bk-bi")) { if (!bookOrigOn()) toggleOrig(); return Promise.resolve(true); }
+      if (!b.origLang || cur.intro) return Promise.resolve(false);
+      return ensureData(bookOrigBundle(b)).then((ok) => {
+        if (!ok || !pageEl.isConnected || !bookOriginal(b.id)) return false;
+        const h = pageEl.offsetHeight || 1;
+        const frac = Math.max(0, Math.min(1, (window.scrollY + window.innerHeight * 0.35 - pageEl.offsetTop) / h));
+        setBookOrigOn(true); paint(cur, frac);
+        return !!pageEl.querySelector(".bk-bi");
+      });
+    }
+    const listenBtn = root.querySelector("#bkListen");
+    const listenCtx = () => ({
+      b, chapters, pageEl, root, setReadingPos, bookPhone, ttsEnVoices, ttsVoiceEn, speechVoiceFor, prefersReducedMotion,
+      getCur: () => cur, go: (c) => go(c, true), getPos: () => readingPos(b.id), ensureOriginal: listenEnsureOrig,
+      toast: (m) => toast(m), onPaint: (fn) => { listenPaint = fn; },
+      onState: (on) => {
+        if (!listenBtn) return;
+        listenBtn.classList.toggle("on", on);
+        listenBtn.setAttribute("aria-pressed", on ? "true" : "false");
+        const l = listenBtn.querySelector(".bk-listen-lbl"); if (l) l.textContent = on ? "Listening" : "Listen";
+      },
+    });
+    function listenOpen(range) {
+      if (!ttsCanSpeak()) { toast(ttsSilentNote(), TTS_NOTE_MS); return; }
+      ensureData("listen").then((ok) => {
+        if (!pageEl.isConnected) return;
+        if (!ok || !window.FolioListen) { toast("The player could not be loaded. Check your connection and try again."); return; }
+        const pb = pronBundle(b.id);
+        // a lexicon that fails to load costs the names their pronunciation, not the book its voice
+        (pb ? ensureData(pb) : Promise.resolve(true)).then(() => { if (pageEl.isConnected) FolioListen.open(listenCtx(), { range: range }); });
+      });
+    }
+    if (listenBtn) listenBtn.addEventListener("click", () => {
+      if (window.FolioListen && FolioListen.isOpen()) FolioListen.stop(); else listenOpen(null);
+    });
+    wireBookCtxMenu(pageEl, addHighlight, removeHighlight, (range) => listenOpen(range));
 
     // …and an ADDRESSED section starts at the top even when it happens to be the chapter the reader left,
     // which is the "a deliberate move starts at the top; only a resume restores a depth" rule again
