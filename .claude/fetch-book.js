@@ -31485,6 +31485,126 @@ const BOOKS = {
        "each Query's question: close it"],
     ],
   },
+  "faxian-buddhistic-kingdoms": {
+    title: "A Record of Buddhistic Kingdoms",
+    subtitle: "Being an Account by the Chinese Monk Fâ-Hien of His Travels in India and Ceylon (A.D. 399–414) in Search of the Buddhist Books of Discipline",
+    author: "Faxian",
+    translator: "James Legge",
+    edition: "A Record of Buddhistic Kingdoms, translated and annotated with a Corean recension of the Chinese text by James Legge, Clarendon Press, Oxford, 1886",
+    /* The envoy that closes chapter XL dates its writer's meeting with Faxian to "the year Keah-yin, the twelfth
+       year of the period E-he" — two dates that disagree, 414 and 416, as Legge's note 16 says. `year` is the
+       earliest year `written` states. */
+    written: "c. 414–416 CE",
+    year: 414,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Legge published this translation at Oxford in 1886 and died in 1897; Faxian's record is of the fifth
+       century. Public domain everywhere. THE SOURCE IS PROJECT GUTENBERG EBOOK 2124 (John Bickers; Dagny and
+       David Widger), the 1886 edition's preface, introduction and forty chapters with Legge's notes under each
+       chapter. Wikisource has no Legge: its "Record of the Buddhistic Kingdoms" is Giles's translation of 1877
+       (looked at, Dec 2026). Fetched from Gutenberg's pglaf mirror (www.gutenberg.org answered 503).
+       ---------- WHAT IS NOT IN IT ----------
+       The transcription drops every CHINESE CHARACTER, printing "{.}" for each — 191 of them, all in Legge's notes
+       (none in Faxian's text). They are not guessed back: each run becomes "[Chinese]" (see `faxianPrep`), and the
+       About page says so. The "Corean recension of the Chinese text" printed at the back of the book is not in the
+       file either, so no original is shipped; nor are the edition's plates. */
+    rights:
+      "Public domain worldwide. Faxian wrote this record in the early fifth century, and James Legge published " +
+      "his translation at Oxford in 1886 and died in 1897, so it has never been in copyright anywhere since. The " +
+      "text is Project Gutenberg's transcription of that edition.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/2124",
+    urls: ["https://gutenberg.pglaf.org/2/1/2/2124/2124-h/2124-h.htm"],
+    layout: "pgchapters",
+    /* the chapters, their notes and the lost characters are reshaped into James's form first — see `faxianPrep` */
+    prep: "faxian",
+    chapterHead: /<h3 class="won">([IVXL]+)<\/h3>/,
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the dates and the facts are the record's and Legge's. */
+    about: [
+      "<b>A Record of Buddhistic Kingdoms</b> is the earliest surviving account by a Chinese pilgrim of the journey to " +
+        "India. Its author, Faxian (Fâ-Hien in this translation), was a Buddhist monk living in Ch’ang-gan who, " +
+        "<i>deploring the mutilated and imperfect state of the collection of the Books of Discipline</i>, set out " +
+        "with four companions to find the rules of the monastic order, the Vinaya, in the land where they had been " +
+        "given. He crossed the desert beyond T’un-hwang, where <i>the only mark and indication</i> of the way was " +
+        "<i>the dry bones of the dead</i>, passed through Khoten and over the Onion mountains, and came down into " +
+        "North India.",
+      "From there the record follows him from kingdom to kingdom down the Ganges plain, to the places of the " +
+        "Buddha's life — Kapilavastu, Sravasti, Vaisali, Rajagriha, Gaya and Benares — telling the legends each " +
+        "place keeps and describing its monasteries, its relics and its festivals. Of the country he calls the " +
+        "Middle Kingdom he writes that <i>the people are numerous and happy</i> and that <i>criminals are simply " +
+        "fined</i>. At Pataliputtra he found a copy of the Vinaya and stayed three years, <i>learning Sanskrit books " +
+        "and the Sanskrit speech</i>, and copying; then he went down the Ganges to Tamalipti, took ship to Ceylon, " +
+        "where the sight of a merchant offering a fan of white silk at a jade image made him think of home, and " +
+        "after two years there sailed for China by way of Java. Blown far off course, the ship came ashore not at " +
+        "Kwang-chow but on the coast of Shan-tung. He had been travelling for fifteen years.",
+      "The narrative is written of Faxian in the third person and closes with an envoy by another hand, a writer " +
+        "who lodged him and asked him again and again about his travels; its date is the year Legge reads as 414 " +
+        "CE. James Legge (1815–1897), a Scottish missionary who had worked for most of his life in Malacca and Hong " +
+        "Kong and was by then Professor of the Chinese Language and Literature at Oxford, published this translation in 1886, with notes on nearly every line and a Korean " +
+        "text of the Chinese.",
+      "The text here is the edition of 1886, its forty chapters in Legge's order and under Legge's titles, his " +
+        "notes kept under each chapter. Where Legge's notes print Chinese characters, the transcription this text " +
+        "comes from leaves them out; each such place is marked <i>[Chinese]</i>. Legge's spelling of names " +
+        "(Fâ-Hien, Ch’ang-gan, Pataliputtra) is kept as he printed it. Not included: the title page, Legge's preface " +
+        "and introduction, the Chinese text, and the plates.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 40 }, (_, i) => i + 1),
+    titleOf: (n) => [null,
+      "I. From Ch’ang-gan to the Sandy Desert",
+      "II. On to Shen-shen and Thence to Khoten",
+      "III. Khoten. Processions of Images. The King’s New Monastery",
+      "IV. Through the Ts’ung or “Onion” Mountains to K’eeh-ch’a;—Probably Skardo, or Some City More to the East in Ladak",
+      "V. Great Quinquennial Assembly of Monks. Relics of Buddha. Productions of the Country",
+      "VI. On Towards North India. Darada. Image of Maitreya Bodhisattva",
+      "VII. Crossing of the Indus. When Buddhism First Crossed the River for the East",
+      "VIII. Woo-chang, or Udyana. Monasteries, and Their Ways. Traces of Buddha",
+      "IX. Soo-ho-to. Legend of Buddha",
+      "X. Gandhara. Legends of Buddha",
+      "XI. Takshasila. Legends. The Four Great Topes",
+      "XII. Purushapura, or Peshawur. Prophecy about King Kanishka and His Tope. Buddha’s Alms-bowl. Death of Hwuy-ying",
+      "XIII. Nagara. Festival of Buddha’s Skull-bone. Other Relics, and His Shadow",
+      "XIV. Death of Hwuy-king in the Little Snowy Mountains. Lo-e. Pohna. Crossing the Indus to the East",
+      "XV. Bhida. Sympathy of Monks with the Pilgrims",
+      "XVI. On to Mathura or Muttra. Condition and Customs of Central India; of the Monks, Viharas, and Monasteries",
+      "XVII. Sankasya. Buddha’s Ascent to and Descent from the Trayastrimsas Heaven, and Other Legends",
+      "XVIII. Kanyakubja, or Canouge. Buddha’s Preaching",
+      "XIX. Sha-che. Legend of Buddha’s Danta-kashtha",
+      "XX. Kosala and Sravasti. The Jetavana Vihara and Other Memorials and Legends of Buddha. Sympathy of the Monks with the Pilgrims",
+      "XXI. The Three Predecessors of Sakyamuni in the Buddhaship",
+      "XXII. Kapilavastu. Its Desolation. Legends of Buddha’s Birth, and Other Incidents in Connexion with It",
+      "XXIII. Rama, and Its Tope",
+      "XXIV. Where Buddha Finally Renounced the World, and Where He Died",
+      "XXV. Vaisali. The Tope Called “Weapons Laid Down.” The Council of Vaisali",
+      "XXVI. Remarkable Death of Ananda",
+      "XXVII. Pataliputtra or Patna, in Magadha. King Asoka’s Spirit-built Palace and Halls. The Buddhist Brahman, Radha-sami. Dispensaries and Hospitals",
+      "XXVIII. Rajagriha, New and Old. Legends and Incidents Connected with It",
+      "XXIX. Gridhra-kuta Hill, and Legends. Fâ-Hien Passes a Night on It. His Reflections",
+      "XXX. The Srataparna Cave, or Cave of the First Council. Legends. Suicide of a Bhikshu",
+      "XXXI. Gaya. Sakyamuni’s Attaining to the Buddhaship; and Other Legends",
+      "XXXII. Legend of King Asoka in a Former Birth, and His Naraka",
+      "XXXIII. Mount Gurupada, Where Kasyapa Buddha’s Entire Skeleton Is",
+      "XXXIV. On the Way Back to Patna. Varanasi, or Benares. Sakyamuni’s First Doings After Becoming Buddha",
+      "XXXV. Dakshina, and the Pigeon Monastery",
+      "XXXVI. In Patna. Fâ-Hien’s Labours in Transcription of Manuscripts, and Indian Studies for Three Years",
+      "XXXVII. To Champa and Tamalipti. Stay and Labours There for Three Years. Takes Ship to Singhala, or Ceylon",
+      "XXXVIII. At Ceylon. Rise of the Kingdom. Feats of Buddha. Topes and Monasteries. Statue of Buddha in Jade. Bo Tree. Festival of Buddha’s Tooth",
+      "XXXIX. Cremation of an Arhat. Sermon of a Devotee",
+      "XL. After Two Years Takes Ship for China. Disastrous Passage to Java; and Thence to China; Arrives at Shan-tung; and Goes to Nanking. Conclusion or L’envoi by Another Writer",
+    ][n],
+    /* THE PRINTED PAGE READS X AND THE TRANSCRIPTION READS Y — each row read off the 1886 scan (archive.org
+       recordofbuddhist00fahsuoft, its OCR text and the page image), found by book-spell and book-scan. */
+    fixes: [
+      ["spitoon which belonged", "spittoon which belonged", "ch. V: the scan (p. 23) prints “spittoon”, as its index does"],
+      ["les Nomes Sanscrits", "les Noms Sanscrits", "ch. XI note 1: the title of Julien's Méthode; the scan (p. 32) prints “Noms”"],
+      ["Buddhist idolatory,", "Buddhist idolatry,", "ch. XX note: the scan (p. 55) prints “idolatry”"],
+      ["meditation and ascetism,", "meditation and asceticism,", "ch. XXXIV note: the scan (p. 110) prints “asceticism”"],
+      ["supernatural footsteps,“=”a body", "supernatural footsteps,”=“a body",
+        "ch. VI note 3: the two quotation marks turned the wrong way; the scan (p. 25) closes the one and opens the other"],
+    ],
+    minChars: 450,   // chapter X, Gandhara, is one paragraph of four legends
+  },
 };
 
 /* ---------- args ---------- */
@@ -46779,6 +46899,107 @@ function lockePrep(h, warn) {
 }
 
 /* ============================================================
+   FAXIAN'S RECORD OF BUDDHISTIC KINGDOMS — a Gutenberg file reshaped into the `pgchapters` form     (prep: "faxian")
+   ============================================================
+   Dec 2026. Gutenberg ebook 2124 is Legge's translation (Clarendon Press, Oxford, 1886): one `<div class="chapter">`
+   per division — the Preface, the Introduction, a half-title, then forty chapters, each headed by an `<h2>` ("CHAPTER
+   I.<br />FROM CH’ANG-GAN TO THE SANDY DESERT"), its text in plain `<p>`s with the note numbers typed in round
+   brackets, "(1)", then a centred "NOTES" and one `<p class="footnote">` per note, "(1) Ch’ang-gan is still …".
+   This rewrites it into the shape `extractPgChapters` reads, every count checked and THROWING on a mismatch:
+   · FORTY DIVISIONS, the chapters only: Legge's Preface, Introduction and the half-title go (the About page says
+     so). Each `<h2>` is read as the run I..XL before it goes; the title goes with it (the tab names it, `titleOf`).
+   · THE MARKERS are every "(N)" in the text paragraphs, and only there (a note's own "(1) … (2)" lists stay text).
+     Legge prints one note's figure at two or three places where it covers them all ("Too-wei,(1) the birthplace
+     of Kasyapa Buddha.(1)", chapter XXI; the scan has them so), so a figure may repeat; it may not go backwards or
+     skip, and every note must be cited. (The printing numbers its notes by the PAGE; the transcriber renumbered them
+     by the chapter, which is the form kept.) ONE MARKER IS MISSING from the transcription: chapter VI prints six
+     notes and its text five figures, the one on "Tushita" dropped and the next two numbered one short. The 1886
+     scan (archive.org recordofbuddhist00fahsuoft, p. 25) sets it after "Tushita", before "heaven"; it is put back
+     and the two after it renumbered.
+   · ONE GREEK PHRASE, in chapter IX's note 1, is typed in Latin letters inside braces, "{to euaggelion Xristou}";
+     the printing (p. 30) sets "τὸ εὐαγγέλιον Χριστοῦ", which replaces it. No other brace is left, or it throws.
+   · THE NOTES become James's `<div class="footnote">`, one per printed note, under their chapter.
+   · THE CHINESE CHARACTERS Legge prints in his notes were not transcribed: Gutenberg prints "{.}" for each, 191 of
+     them, all in the notes. Nothing can be read back from the file, so each run of them (a word is often two or
+     three characters, "{.} {.}") becomes one "[Chinese]", counted. */
+function faxianPrep(h, warn) {
+  const count = (rx, x) => ((x === undefined ? h : x).match(rx) || []).length;
+  const want = (what, n, rx, x) => { const k = count(rx, x); if (k !== n) throw new Error("faxian: expected " + n + " " + what + ", found " + k); };
+  const ENT = { rsquo: "’", lsquo: "‘", ldquo: "“", rdquo: "”", mdash: "—" };
+  h = h.replace(/\r\n?/g, "\n");   // the file is CRLF
+  const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
+  if (s0 < 0 || e0 < 0) throw new Error("faxian: Gutenberg's START and END lines are missing");
+  /* the record: chapter I's division to the close of chapter XL's (the END line sits in a <div> of its own) */
+  const c1 = h.lastIndexOf('<div class="chapter">', h.indexOf('<a name="chap01">'));
+  const c2 = h.lastIndexOf("</div><!--end chapter-->", e0);
+  if (c1 < s0 || c2 < c1) throw new Error("faxian: the chapters' divisions are missing");
+  let b = h.slice(c1, c2 + "</div><!--end chapter-->".length).replace(/&([A-Za-z0-9]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("faxian: an entity the prep does not know: " + w);
+    return w;
+  });
+  if (!/^<div class="chapter">\s*<h2><a name="chap01">/.test(b)) throw new Error("faxian: chapter I does not open the text");
+  want("chapter heads", 40, /<h2><a name="chap\d\d"><\/a>CHAPTER [IVXL]+\.<br \/>[\s\S]*?<\/h2>/g, b);
+  want("NOTES heads", 40, /<p class="center">\s*NOTES\s*<\/p>/g, b);
+  want("lost characters", 191, /\{\.\}/g, b);
+  if (/<(?:h[1-6]|div|table|img|blockquote|pre)\b/.test(b.replace(/<h2><a name="chap\d\d"><\/a>CHAPTER [\s\S]*?<\/h2>/g, "")
+    .replace(/<div class="chapter">|<\/div><!--end chapter-->/g, "")))
+    warn("faxian: markup the prep did not expect is in the chapters");
+  let k = 0, lost = 0, notes = 0, marks = 0;
+  const chs = b.split(/<div class="chapter">/).filter((x) => x.trim());
+  if (chs.length !== 40) throw new Error("faxian: " + chs.length + " chapter divisions, 40 expected");
+  b = chs.map((ch) => {
+    k++;
+    const hm = /^\s*<h2><a name="chap(\d\d)"><\/a>CHAPTER ([IVXL]+)\.<br \/>[\s\S]*?<\/h2>/.exec(ch);
+    if (!hm || +hm[1] !== k || hm[2] !== toRoman(k)) throw new Error("faxian: chapter " + k + " is headed " + (hm ? hm[2] : "nothing"));
+    let t = ch.slice(hm[0].length).replace(/<\/div><!--end chapter-->\s*$/, "");
+    const at = t.search(/<p class="center">\s*NOTES\s*<\/p>/);
+    let text = t.slice(0, at), foot = t.slice(at).replace(/<p class="center">\s*NOTES\s*<\/p>/, "");
+    if (/<p class="footnote">/.test(text)) throw new Error("faxian: chapter " + k + " has a note above its NOTES head");
+    if (k === 6) {
+      /* the figure the transcription dropped — placed off the 1886 scan, p. 25 */
+      const was = text;
+      text = text.replace("Bodhisattva,(4)", "Bodhisattva,(5)").replace("as of old.(5)", "as of old.(6)")
+        .replace("up to the Tushita heaven", "up to the Tushita(4) heaven");
+      if (count(/\(\d\)/g, text) !== 6 || text === was) throw new Error("faxian: chapter VI's missing figure could not be put back");
+    }
+    /* the notes */
+    const nn = [];
+    foot = foot.replace(/<p class="footnote">\s*\((\d+)\)\s*([\s\S]*?)<\/p>/g, (w, n, body) => {
+      nn.push(+n);
+      notes++;
+      return '<div class="footnote"><a id="Footnote_' + n + "_" + n + '"></a><a href="#FNanchor_' + n + "_" + n +
+        '"><span class="label">[' + n + "]</span></a><p>" + body.trim() + "</p></div>\n";
+    });
+    if (/<p\b/.test(foot.replace(/<div class="footnote">[\s\S]*?<\/div>\n/g, ""))) throw new Error("faxian: chapter " + k + " has a paragraph under NOTES that is not a numbered note: " + foot.slice(foot.search(/<p\b/), foot.search(/<p\b/) + 80));
+    nn.forEach((n, i) => { if (n !== i + 1) throw new Error("faxian: chapter " + k + "'s notes run " + nn.join(",")); });
+    /* the markers: a figure may repeat (one note cited at several places), never skip or go back */
+    let last = 0;
+    text = text.replace(/\((\d+)\)/g, (w, n) => {
+      n = +n;
+      if (n !== last && n !== last + 1) throw new Error("faxian: chapter " + k + " cites note " + n + " after note " + last);
+      last = n;
+      marks++;
+      return '<a href="#Footnote_' + n + "_" + n + '" class="fnanchor">[' + n + "]</a>";
+    });
+    if (last !== nn.length) throw new Error("faxian: chapter " + k + " cites " + last + " notes and prints " + nn.length);
+    /* the lost characters, in the notes only */
+    if (/\{\.\}/.test(text)) throw new Error("faxian: a lost character in chapter " + k + "'s text");
+    foot = foot.replace(/\{\.\}(?:\s*\{\.\})*/g, (w) => { lost += count(/\{\.\}/g, w); return "[Chinese]"; });
+    if (k === 9) {
+      const was = foot;
+      foot = foot.replace("{to euaggelion Xristou}", "τὸ εὐαγγέλιον Χριστοῦ");   // the printing, p. 30
+      if (foot === was) throw new Error("faxian: chapter IX's Greek phrase is not where it was");
+    }
+    return '<hr class="chap" />\n<h3 class="won">' + toRoman(k) + "</h3>\n" + text + foot;
+  }).join("\n");
+  if (lost !== 191) throw new Error("faxian: " + lost + " lost characters marked, 191 expected");
+  if (notes !== 413) throw new Error("faxian: " + notes + " notes, 413 expected");
+  if (/[{}]/.test(b)) throw new Error("faxian: a brace is left in the text: " + b.slice(b.search(/[{}]/) - 40, b.search(/[{}]/) + 40));
+  return h.slice(0, s0) + "*** START OF THE RECORD\n" + b + '<hr class="chap" />\n' + h.slice(e0);
+}
+
+/* ============================================================
    RICARDO'S PRINCIPLES — a DP file with every note at the end, reshaped into the `pgchapters` form     (prep: "ricardo")
    ============================================================
    Dec 2026. Gutenberg ebook 33310 is Distributed Proofreaders' transcription of the first edition (John Murray,
@@ -52080,7 +52301,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +

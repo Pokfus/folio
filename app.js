@@ -13694,6 +13694,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (Gandhi, Douglass, Lincoln, Paine, Tocqueville, Locke, Stowe, Jacobs, Sinclair, Riis, Stanton, Grant): this
      brick brown stands 12.2 from its nearest, Rousseau, 19.1 from Riis, 23.1 from Sinclair, and reads 4.52:1. */
   "Henry David Thoreau": "#8A4E45",
+  /* Dec 2026, adding Legge's Faxian: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest
+     light paper, #CBC9BF), maximising the CIE76 distance from the 131 inks here. THE EURIPIDES TEST: held 19 or more
+     from the Chinese, Indian and travel books read beside it (Marco Polo, Ibn Battuta, Megasthenes, Ashoka, Mencius,
+     the Xunzi, the Mozi and the rest): this deep crimson stands 11.4 from its nearest, Adam Smith (not read beside
+     Faxian), 22.8 from the nearest companion, and reads 5.53:1. */
+  "Faxian": "#90004B",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -20640,6 +20646,34 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Part",
       count: 29,
       total: 29,
+    },
+    {
+      id: "faxian-buddhistic-kingdoms",
+      title: "A Record of Buddhistic Kingdoms",
+      subtitle: "Being an Account by the Chinese Monk Fâ-Hien of His Travels in India and Ceylon (A.D. 399–414) in Search of the Buddhist Books of Discipline",
+      author: "Faxian",
+      /* The closing envoy dates the writer's meeting with Faxian to the year Keah-yin, "the twelfth year of E-he":
+         414 and 416, which Legge's note says disagree. `year` is the earliest year `written` states. */
+      written: "c. 414–416 CE",
+      year: 414,
+      added: "2026-12-03",
+      tradition: "China",
+      form: "Travel and memoir",
+      translator: "James Legge",
+      edition: "A Record of Buddhistic Kingdoms, translated and annotated with a Corean recension of the Chinese text by James Legge, Clarendon Press, Oxford, 1886",
+      /* No limit to state: published in 1886, its translator dead since 1897. Gutenberg's ebook 2124; Wikisource has
+         only Giles's translation (1877). See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Faxian wrote this record in the early fifth century, and James Legge published " +
+        "his translation at Oxford in 1886 and died in 1897, so it has never been in copyright anywhere since. The " +
+        "text is Project Gutenberg's transcription of that edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/2124",
+      /* NO `origLang`: the Chinese text the edition prints at the back is not in the transcription, nor are the
+         Chinese characters of Legge's notes (each marked "[Chinese]"). Forty chapters under Legge's titles. */
+      chapterWord: "Chapter",
+      count: 40,
+      total: 40,
     },
   ];
   const BOOK_BY_ID = {};
