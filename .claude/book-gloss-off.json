@@ -1574,6 +1574,30 @@
     ["Muses", [10], "\"Muse then on these things\" is the verb to muse at the head of a sentence; in ch11 the Muses are the goddesses and right"]
    ]
   },
+  "megasthenes-indica": {
+   "off": [
+    ["India", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
+    ["Greece", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off); 'Greek', 'Greeks' are Megasthenes' and Arrian's Hellenes"],
+    ["Egypt", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
+    ["Ethiopia", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off); Herodotus's and Arrian's Ethiopians"],
+    ["Libya", "the modern state; the Greek writers' Libya is Africa west of Egypt"],
+    ["Armenia", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
+    ["Syria", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
+    ["Malta", "the modern state: 'a little Maltese dog' (Aelian) is the Melitaean lapdog"],
+    ["Silla", "the Korean kingdom: 'the Sillas' is Megasthenes' Indian river Silas, in which nothing floats"],
+    ["Overseer", "the plantation overseer of slaveholding societies: here Megasthenes' sixth caste, the Overseers who report to the king"],
+    ["Earth", "the planet: here the earth personified as a mother, in Dandamis's answer to Alexander's envoy"],
+    ["Battle_of_the_Hydaspes", "the battle of 326 BCE: here the river Hydaspes, in Pliny's list of the Indus's tributaries"],
+    ["Anabasis", "Xenophon's Anabasis: here Arrian's own Anabasis of Alexander, of which his Indika is a continuation"],
+    ["Southern_Ocean", "the Antarctic ocean: Arrian's Southern Ocean is the sea south of India"],
+    ["Royal_Road", "the Persian road from Sardis to Susa: here the Indian royal road whose stages Megasthenes measured (Strabo XV. 1. 11)"],
+    ["Atlantic_Ocean", "Strabo's 'Atlantic Ocean' here is the outer sea east and south of India, not the Atlantic"]
+   ],
+   "offIn": [
+    ["Ant", [2], "'Ind. Ant.' in Fragment I's concordance list is the Indian Antiquary, not the insect"],
+    ["Indica_(Megasthenes)", [4, 9, 39, 44, 48, 56, 58, 64, 78, 79], "Arrian's Indika (a head's 'Arr. Indica', 'the translation of Arrian's Indika', Arrian's introduction and his chapter I), not the lost work of Megasthenes"]
+   ]
+  },
   "mencius": {
    "off": [
     ["Middle_Kingdom_of_Egypt", "'the Middle Kingdom' is China (Zhongguo) — not Egypt's Middle Kingdom (already off in Mozi)"],
