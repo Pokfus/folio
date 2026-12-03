@@ -1221,7 +1221,7 @@ Chosen from the six Library designs in `docs/mockups/library-redesigns/` (the "T
 request. `PAGES.library` draws each section's shelf as `timelineHTML(list)`: a `.book-timeline` with a
 rule down its left, and inside it the `.book-grid` of `.bk-slot`s, each holding one `.book-tile` and
 hung off the rule by a dot in the book's colour (`--tile` on the slot) and a short tie. **Era marks**
-(`.bk-mark`: Before 500 BCE · 500 BCE to 1 CE · 1 CE to 500 · 500 to 1300 · After 1300) are emitted
+(`.bk-mark`: Before 500 BCE · 500 BCE to 1 CE · then one per century from 1 CE — "1st century CE" is 1–100, by the row's `year` — since Dec 2026; it was 1 CE to 500 · 500 to 1300 · After 1300) are emitted
 only when the sort is by date, wherever the era changes in the sorted list — so they follow the
 direction, and no other sort gets a heading that would lie about the order. Two banners to a row from
 1025px (the second column's dot and tie are not drawn: `bk-c2`, counted in JS because CSS cannot tell
