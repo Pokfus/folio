@@ -27027,6 +27027,77 @@ const BOOKS = {
     prep: "paine",
   },
 
+  "thoreau-civil-disobedience": {
+    /* THE TITLE READERS KNOW, AND THE ONE THOREAU PRINTED. The essay appeared in 1849 as "Resistance to Civil
+       Government"; "Civil Disobedience" is the title of the posthumous reprint of 1866 (A Yankee in Canada,
+       with Anti-Slavery and Reform Papers). The tile carries the familiar title, the subtitle and the part
+       the printed one, and the front matter says which is which. */
+    title: "Civil Disobedience",
+    subtitle: "Resistance to Civil Government",
+    author: "Henry David Thoreau",
+    /* NO `translator`: written in English. */
+    edition: "Æsthetic Papers, ed. Elizabeth P. Peabody, Boston and New York, 1849",
+    written: "1849",
+    year: 1849,
+    /* ---------- WHY THIS TEXT ----------
+       Wikisource's `Civil Disobedience` is a versions page listing four: the first printing in Æsthetic Papers
+       (1849), the Writings of 1906 (vol. IV, its Index only proofread, `Progress=C`), an abridged reprint of
+       1919, and one of 1946. The first is taken: Thoreau's own text in his lifetime, a featured page whose Index
+       (`Aesthetic Papers.djvu`) is VALIDATED (`Progress=V`), transcluded from djvu pp. 199–221 (section
+       `resistance`). The title page: "ÆSTHETIC PAPERS. EDITED BY ELIZABETH P. PEABODY. BOSTON: THE EDITOR,
+       13, WEST STREET. NEW YORK: G. P. PUTNAM, 155, BROADWAY. 1849." The volume's head "Art. X.—RESISTANCE TO
+       CIVIL GOVERNMENT." goes (`dropHeads`; the part's title says it). The printing sets the night in Concord
+       jail, and the three verse quotations, in smaller type, which Wikisource marks `wst-smaller-block`; the
+       generic div pass would make the jail narrative a QUOTATION, though it is Thoreau's own story, so the
+       block is unwrapped (`unwrapDivClass`) and the verse keeps its own `poem` div. Thoreau's one footnote, on
+       the extracts from Webster, is kept. No `fixes`: validated. */
+    rights:
+      "Public domain. Henry David Thoreau published this essay in 1849 and died in 1862, so it has never been " +
+      "in copyright anywhere. The text is the validated Wikisource transcription of its first printing, in " +
+      "Æsthetic Papers, edited by Elizabeth P. Peabody, 1849.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Aesthetic_Papers/Resistance_to_Civil_Government",
+    about: [
+      "<b>Civil Disobedience</b> is Henry David Thoreau's argument that a person's conscience comes before the " +
+        "law, and that when a government does a great wrong, the right course for an honest citizen is to refuse " +
+        "to take part in it — openly, and accepting the penalty. <i>Under a government which imprisons any " +
+        "unjustly, the true place for a just man is also a prison.</i> The wrongs he had in mind were slavery, " +
+        "still lawful across the southern United States, and the war with Mexico of 1846–1848, which he and many " +
+        "others in New England saw as a war to extend it.",
+      "It grew out of one night. Thoreau had paid no poll tax for several years, and in July 1846, while he was " +
+        "living in his cabin at Walden Pond, the town's tax collector arrested him in Concord, Massachusetts, and " +
+        "he spent a night in the jail before someone else paid the tax, against his wishes, and he was let go. " +
+        "He tells the story in the essay itself. In the winter of 1848 he gave the argument as a lecture at the " +
+        "Concord Lyceum, and in 1849 it was printed as <i>Resistance to Civil Government</i>, the tenth article " +
+        "of <i>Æsthetic Papers</i>, a volume edited by Elizabeth Palmer Peabody of which only one number ever " +
+        "appeared.",
+      "Thoreau was born in Concord in 1817 and lived there almost all his life, a surveyor, pencil-maker, " +
+        "lecturer and naturalist, and a friend of Ralph Waldo Emerson. He published <i>Walden</i>, the account " +
+        "of his two years at the pond, in 1854, and spoke in public for the abolitionist John Brown in 1859. He " +
+        "died in 1862. The title <i>Civil Disobedience</i> was given to the essay after his death, when it was " +
+        "reprinted in 1866, and it is the name it has been known by since.",
+      "The essay found its largest readers long after its author. Mohandas Gandhi read it in South Africa and " +
+        "wrote about it in his newspaper there, and Martin Luther King Jr. wrote that reading it as a student was " +
+        "his first introduction to the idea of nonviolent resistance.",
+      "The text here is the first printing of 1849, with its American spelling and its punctuation — " +
+        "<i>endeavor</i>, <i>neighbor</i>, the dash after a comma. That printing sets the account of the night " +
+        "in jail in smaller type, as it does the lines of verse Thoreau quotes; here the account is set as " +
+        "ordinary prose, because it is his own. The one footnote, on the speeches of Daniel Webster he quotes, " +
+        "is Thoreau's. The text comes from Wikisource, where it has been proofread twice against the scan.",
+    ],
+    page: () => "Aesthetic Papers/Resistance to Civil Government",
+    chapterWord: "Part",
+    titleOf: () => "Resistance to Civil Government",
+    chapters: [1],
+    dropHeads: [/^Art\. X\.\s*—\s*RESISTANCE TO CIVIL GOVERNMENT\.$/],
+    dropBlankParas: true,
+    unwrapDivClass: /^wst-size-block wst-smaller wst-smaller-block$/,
+    reFixes: [
+      /* The transcription's blank line after the night in jail, left as a <br> opening the next paragraph. */
+      [/<p><br>\n(?=[^<\s])/g, "<p>", "a <br> opening a paragraph: the transcription's blank line"],
+    ],
+  },
+
   "xunzi": {
     title: "Xunzi",
     subtitle: "The Works of Hsüntze",

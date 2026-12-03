@@ -13663,6 +13663,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      35.7 from the nearest companion, Jacobs, 59.5 from Lincoln, and reads 4.60:1; the three inks placed the same day
      above it stand off (Stanton 34.9, Sinclair 48.2, Riis 87.7). */
   "Ulysses S. Grant": "#5742A8",
+  /* Dec 2026, adding Civil Disobedience: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the
+     tightest light paper, #DAD8CF), maximising the CIE76 distance from the 128 inks here (the mauve first taken was
+     4 from Sinclair's, placed the same day). THE EURIPIDES TEST: held 19 or more from the books read beside it
+     (Gandhi, Douglass, Lincoln, Paine, Tocqueville, Locke, Stowe, Jacobs, Sinclair, Riis, Stanton, Grant): this
+     brick brown stands 12.2 from its nearest, Rousseau, 19.1 from Riis, 23.1 from Sinclair, and reads 4.52:1. */
+  "Henry David Thoreau": "#8A4E45",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -20439,6 +20445,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Section",
       count: 28,
       total: 28,
+    },
+    {
+      id: "thoreau-civil-disobedience",
+      title: "Civil Disobedience",
+      /* The title the essay was first printed under; "Civil Disobedience" is the reprint's of 1866. */
+      subtitle: "Resistance to Civil Government",
+      author: "Henry David Thoreau",
+      written: "1849",
+      year: 1849,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "Æsthetic Papers, ed. Elizabeth P. Peabody, Boston and New York, 1849",
+      /* No limit to state: printed in 1849, its author dead since 1862. The validated Wikisource transcription of
+         the first printing. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Henry David Thoreau published this essay in 1849 and died in 1862, so it has never been " +
+        "in copyright anywhere. The text is the validated Wikisource transcription of its first printing, in " +
+        "Æsthetic Papers, edited by Elizabeth P. Peabody, 1849.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Aesthetic_Papers/Resistance_to_Civil_Government",
+      /* NO `origLang`: the English is the original. Printed in one piece, so one part. */
+      chapterWord: "Part",
+      count: 1,
+      total: 1,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered front matter and part (book-gloss-sweep.js,
+         Dec 2026). CONCORD is Thoreau's Massachusetts town, not New Hampshire's capital; the LYCEUM is Concord's
+         lecture society, not Aristotle's school; COUNCIL is South Carolina's "Council Chamber"; INDIA is India
+         rubber; TURKEY is 1849's, the Ottoman Empire; and the CÆSAR of "Render therefore to Cæsar" is the
+         Gospel's, not Julius. */
+      glossOff: ["Concord", "Lyceum", "Council", "India", "Turkey", "Julius_Caesar"],
     },
   ];
   const BOOK_BY_ID = {};
@@ -30203,6 +30241,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       text: "Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances." },
     { book: "washington-farewell-address", n: 1, t: "Farewell Address", p: 38,
       text: "It is our true policy to steer clear of permanent alliances with any portion of the foreign world, so far, I mean, as we are now at liberty to do it; for let me not be understood as capable of patronizing infidelity to existing engagements." },
+    { book: "thoreau-civil-disobedience", n: 1, t: "Resistance to Civil Government", p: 25,
+      text: "Under a government which imprisons any unjustly, the true place for a just man is also a prison. The proper place to-day, the only place which Massachusetts has provided for her freer and less desponding spirits, is in her prisons, to be put out and locked out of the State by her own act, as they have already put themselves out by their principles." },
     { book: "euclid-elements", n: 1, t: "Book I", p: 1,
       text: "1. A point is that which has no parts, or which has no magnitude. 2. A line is length without breadth. 3. The extremities of a line are points. 4. A straight line is that which lies evenly between its extreme points. 5. A superficies is that which has only length and breadth. 6. The extremities of a superficies are lines. 7. A plane superficies is that in which any two points being taken, the straight line between them lies wholly in that superficies." },
     { book: "luther-ninety-five-theses", n: 2, t: "Disputation on the Power and Efficacy of Indulgences", p: 87,
