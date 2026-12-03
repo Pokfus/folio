@@ -18443,6 +18443,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Section",
       count: 15,
       total: 15,
+      /* the edition's one illustration, the folding diagram of divergence, back in chapter IV (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of all 15 sections (every `.ttip`,
          93 keys, Nov 2026). NAMESAKES: Darwin's Pallas is Peter Simon Pallas the naturalist, not Mark Antony's
          freedman; his Philippi is the naturalist R. A. Philippi, not the Macedonian city; the Silla of Caracas
