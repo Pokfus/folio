@@ -73,6 +73,23 @@ const REPUBLIC_TITLES = [
   "The Recompense of Life",
 ];
 
+/* Incidents in the Life of a Slave Girl's forty-one chapter titles, TRANSCRIBED from the book's own contents
+   page (djvu pp. 15–16, set in small capitals, so the case of each word is the printing's). */
+const JACOBS_TITLES = [
+  "Childhood", "The New Master and Mistress", "The Slaves' New Year's Day",
+  "The Slave who dared to feel like a Man", "The Trials of Girlhood", "The Jealous Mistress", "The Lover",
+  "What Slaves are taught to think of the North", "Sketches of neighboring Slaveholders",
+  "A Perilous Passage in the Slave Girl's Life", "The new Tie to Life", "Fear of Insurrection",
+  "The Church and Slavery", "Another Link to Life", "Continued Persecutions", "Scenes at the Plantation",
+  "The Flight", "Months of Peril", "The Children Sold", "New Perils", "The Loophole of Retreat",
+  "Christmas Festivities", "Still in Prison", "The Candidate for Congress", "Competition in Cunning",
+  "Important Era in my Brother's Life", "New Destination for the Children", "Aunt Nancy",
+  "Preparations for Escape", "Northward Bound", "Incidents in Philadelphia",
+  "The Meeting of Mother and Daughter", "A Home Found", "The Old Enemy again", "Prejudice against Color",
+  "The Hair-breadth Escape", "A Visit to England", "Renewed Invitation to go South", "The Confession",
+  "The Fugitive Slave Law", "Free at Last",
+];
+
 /* The Analects' twenty book-titles, TRANSCRIBED from the headings this edition prints at the head of
    each book ("BOOK I. HSIO R.") and from its own contents list, which gives the same names. They are
    Legge's transliterations of the Chinese book names, and those names are not descriptions: a book of
@@ -26035,6 +26052,111 @@ const BOOKS = {
        '<p>"I am going away to the Great House Farm!<br>\nO, yea! O, yea! O!"</p>', "II: the song's indented second line"],
       /* The Appendix's parody: its title and its verses in one quotation, as printed. */
       [/"A PARODY\.<\/p>\n<\/blockquote>\n<blockquote>\n/g, '"A PARODY.</p>\n', "Appendix: the parody's title joined to its verses"],
+    ],
+  },
+  "jacobs-incidents": {
+    title: "Incidents in the Life of a Slave Girl",
+    // the title page's own line under the title
+    subtitle: "Written by Herself",
+    author: "Harriet Jacobs",
+    /* NO `translator`: written in English. The title page names no author — the Preface is signed "Linda
+       Brent", the name the narrator goes by — and Lydia Maria Child as editor. */
+    edition: "The first edition, published for the author, Boston, 1861 (edited by L. Maria Child)",
+    written: "1861",
+    year: 1861,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Published in Boston in 1861. Harriet Jacobs died in 1897; Lydia Maria Child, whose Introduction and
+       initials are in it, in 1880. The Appendix's two testimonials are by Amy Post and George W. Lowther,
+       both nineteenth-century writers. So there is no copyright in any of it anywhere (the United States:
+       published before 1929). The transcription is Wikisource's, of the scan
+       `Incidents in the life of a slave girl.djvu` (Index: Publisher "Published for the Author", Boston,
+       1861, OCLC 01172152, Progress=T, validated February 2022): every page fetched carries
+       `pagequality level="4"`. The chapter titles are the contents page's (djvu pp. 15–16). */
+    rights:
+      "Public domain worldwide. Harriet Jacobs published Incidents in the Life of a Slave Girl in Boston in " +
+      "1861 and died in 1897; Lydia Maria Child, who edited it and wrote its Introduction, died in 1880. The " +
+      "text is the validated Wikisource transcription of the first edition, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Incidents_in_the_Life_of_a_Slave_Girl",
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every fact in it
+       about the book was read off this text (twenty-seven years in a Slave State, the fifteenth year, the
+       garret nine feet by seven and three feet high, the gimlet, "nearly seven years", the Fugitive Slave Law,
+       the three hundred dollars, "my story ends with freedom; not in the usual way, with marriage", Amy Post's
+       letter dated Rochester, 30 October 1859, the Editor's one note); the real names behind the book's and
+       the later life are the record every account of Jacobs gives since Jean Fagan Yellin's work. */
+    about: [
+      "<b>Incidents in the Life of a Slave Girl, Written by Herself</b> is the story of a woman born into " +
+        "slavery in North Carolina, of the years she spent fighting off the man who owned her, and of the " +
+        "nearly seven years she lived hidden in a crawl space under a roof before she escaped to the North. " +
+        "It was published in Boston in 1861 under the name of its narrator, <i>Linda Brent</i>. Its author was " +
+        "Harriet Jacobs, and in its Preface she tells the reader that she has <i>concealed the names of " +
+        "places, and given persons fictitious names</i>, but that the story <i>is no fiction</i>.",
+      "Linda is a child of six before she learns that she is a slave. At twelve, on the death of a kind " +
+        "mistress who had taught her to read, she becomes the property of a little girl, and so in practice " +
+        "of the girl's father, Dr. Flint. From her fifteenth year he pursues her, and the book says plainly " +
+        "what most narratives of slavery left unsaid: what slavery meant for a girl, and what the jealousy of " +
+        "a slaveholder's wife added to it. To put herself beyond his reach she takes a white lover, Mr. " +
+        "Sands, and has two children by him, Benny and Ellen; she writes that <i>the " +
+        "slave woman ought not to be judged by the same standard as others</i>. When Flint threatens to make her children plantation " +
+        "hands, she runs away, hoping that he will sell them; their father buys them through a trader.",
+      "Her hiding place is the heart of the book. Her grandmother, a free woman, had a small shed built " +
+        "against her house in the town, and above it, under the sloping roof, was a garret <i>only nine feet " +
+        "long and seven wide</i>, and three feet high at its highest. Linda lies there for nearly seven years, " +
+        "with no light or air until she bores a peephole with a gimlet, through which she watches her " +
+        "children in the street; they do not know she is there. Flint, meanwhile, travels to New York to look " +
+        "for her. At last she escapes north by ship. In New York she finds work as a nurse with a family she " +
+        "calls the Bruces, but she is never safe: after the Fugitive Slave Law of 1850 Flint's family hunt " +
+        "her there, and in the last chapter her employer buys her freedom for three hundred dollars. The book " +
+        "ends: <i>Reader, my story ends with freedom; not in the usual way, with marriage.</i>",
+      "Harriet Jacobs was born a slave in Edenton, North Carolina, around 1813. Dr. Flint was Dr. James " +
+        "Norcom, Mr. Sands was Samuel Tredwell Sawyer, later a member of Congress, and the Bruces were the " +
+        "family of the writer Nathaniel Parker Willis; it was his second wife, Cornelia, who bought Jacobs in " +
+        "1852. Jacobs wrote the book in New York in the hours her work left her, and published it in Boston herself, " +
+        "with an introduction by the abolitionist Lydia Maria Child, who wrote that her editing added nothing " +
+        "to the incidents and that, <i>with trifling exceptions, both the ideas and the language are her own</i>. During and after " +
+        "the Civil War Jacobs worked for freed refugees in Virginia and Georgia, and she died in Washington, " +
+        "D.C., in 1897. For a century afterwards the book was often taken for a novel, or for Child's own " +
+        "work; letters found by the historian Jean Fagan Yellin, published in the 1980s, proved that Jacobs " +
+        "wrote it and that its events are true.",
+      "The text here is the first edition, published <i>for the Author</i> in Boston in 1861, in its own " +
+        "spelling (<i>neighboring</i>, <i>staid</i>). It is given in the book's own order: the author's " +
+        "Preface, signed Linda Brent, the editor's Introduction, the forty-one chapters and an Appendix of two " +
+        "testimonials, from Amy Post, the Quaker in whose house in Rochester Linda lived for most of 1849, and " +
+        "from George W. Lowther of Boston, who knew her from boyhood; so a tab's number runs two ahead of the " +
+        "chapter's. The one footnote is Child's. The book's language about race is that of 1861, including a " +
+        "slur it quotes from the mouths of slaveholders, and the speech of enslaved people is spelled as Jacobs " +
+        "heard it. Not included: the title page, with its two epigraphs, and the contents.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 44 }, (_, i) => i + 1),
+    page: (n) => "Incidents in the Life of a Slave Girl/" +
+      (n === 1 ? "Preface By The Author" : n === 2 ? "Introduction By The Editor" :
+       n === 44 ? "Appendix" : "Chapter " + toRoman(n - 2)),
+    /* The contents page's titles (small capitals there, so the case is the printing's own); each chapter
+       is printed under its numeral and title in capitals, which the tab already says. */
+    titleOf: (n) => n === 1 ? "Preface by the Author" : n === 2 ? "Introduction by the Editor" : n === 44 ? "Appendix"
+      : toRoman(n - 2) + ". " + JACOBS_TITLES[n - 3],
+    minChars: 1500,
+    /* The printed heads, which the tab already says: the Preface's, the Introduction's and the Appendix's;
+       the half-title over chapter I with its numeral and title in one block; and every other chapter's
+       numeral and capitals title, in one block or two. Only a leading block can go (dropHeads). Two of the
+       printed titles differ from the contents page's: XXXVI's "THE HAIRBREADTH ESCAPE" and XXXVIII's
+       "RENEWED INVITATIONS TO GO SOUTH"; the tab keeps the contents page's. */
+    dropHeads: [/^Preface by the Author\.$/, /^Introduction by the Editor\.$/, /^Appendix\.$/,
+      /^INCIDENTS IN THE LIFE OF A SLAVE GIRL, SEVEN YEARS CONCEALED\. I\. CHILDHOOD\.$/,
+      /^[IVXL]+\.$/, /^(?:[IVXL]+\. )?[A-Z][A-Z' ,-]+\.$/],
+    reFixes: [
+      /* The wiki pages' `{{default layout|Layout 2}}` arrives as the words "Layout 2" after the text. */
+      [/\n?<p>Layout 2<\/p>\s*$/g, "", "the wiki's layout switch, which is no part of the book"],
+      /* RIGHT-ALIGNED SIGNATURES — the Preface's, the Introduction's, Dr. Flint's advertisement in XVII and the
+         Appendix's (Child's initials over each testimonial, Amy Post's and Lowther's names) — arrive as blocks,
+         i.e. blockquotes, which would read as quotations: set as plain lines (the Douglass entry's two rows; the
+       closing row is not anchored to a line start, because Child's second "L. M. C." follows a bare run that
+       is only wrapped in a paragraph later). */
+      [/<blockquote>\n(?=<p>(?:Linda Brent\.|L\. Maria Child\.|Dr\. Flint\."|L\. M\. C\.|Amy Post\.|George W\. Lowther\.")<\/p>\n<\/blockquote>)/g, "",
+       "a right-aligned signature: unwrap it (the opening tag)"],
+      [/(?<=<p>(?:Linda Brent\.|L\. Maria Child\.|Dr\. Flint\."|L\. M\. C\.|Amy Post\.|George W\. Lowther\.")<\/p>)\n<\/blockquote>/g, "",
+       "a right-aligned signature: unwrap it (the closing tag)"],
     ],
   },
   "lewis-clark-journals": {

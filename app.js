@@ -13425,6 +13425,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Aesop, none read beside Douglass; Jefferson stands 25.9 off, Darwin 36.8, Rousseau 41.9, the King James
      Bible 96.6. It reads 4.69:1 on the tightest light paper. */
   "Frederick Douglass": "#3F5A24",
+  /* Dec 2026, adding Incidents in the Life of a Slave Girl, measured as the rows above (CIE76 over L 12.3–47.8,
+     chroma 18–85, 4.5:1 on all forty-three distinct light papers, cards and second papers, 22 or more from the
+     fifteen light inks; a sweep of the cube at a step of 3, which now tops out at 12.1). THE EURIPIDES TEST: held 25
+     or more from Douglass, Franklin, Jefferson, Paine and Bradford, the sweep's best still stands: this deep plum,
+     12.1 from Augustus, 12.6 from Luther and 13.2 from Ebbinghaus, none read beside Jacobs; Paine stands 34.0
+     off, Franklin 52.2, Bradford 64.1, Jefferson 85.8, Douglass 92.1. It reads 5.92:1 on the tightest light paper. */
+  "Harriet Jacobs": "#810069",
   /* Nov 2026, adding Common Sense, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three distinct light papers, cards and second papers, 22 or more from the fifteen light inks; a sweep of
      the cube at a step of 3, which tops out at 14.0). THE EURIPIDES TEST: the sweep's best sit 13.7–14.0 from
@@ -18992,6 +18999,32 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          and Newport. */
       glossOff: ["Lucretia", "Noah", "Austin", "Augustus", "Stanley,_Falkland_Islands", "Richmond", "Cat", "Water",
         "Providence", "Italic_peoples", "Sparta", "Israel", "India"],
+    },
+    {
+      id: "jacobs-incidents",
+      title: "Incidents in the Life of a Slave Girl",
+      subtitle: "Written by Herself",
+      author: "Harriet Jacobs",
+      written: "1861",
+      year: 1861,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: written in English. Published under the narrator's name, Linda Brent. */
+      edition: "The first edition, published for the author, Boston, 1861 (edited by L. Maria Child)",
+      /* No limit to state: printed in 1861, its author dead since 1897, Child since 1880. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Harriet Jacobs published Incidents in the Life of a Slave Girl in Boston in " +
+        "1861 and died in 1897; Lydia Maria Child, who edited it and wrote its Introduction, died in 1880. The " +
+        "text is the validated Wikisource transcription of the first edition, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Incidents_in_the_Life_of_a_Slave_Girl",
+      /* NO `origLang`: the book is English. Forty-four sections — the author's Preface, the editor's Introduction,
+         the forty-one chapters and the Appendix — so a tab's number runs two ahead of the chapter's (the front
+         matter says so). No `parts`. */
+      chapterWord: "Section",
+      count: 44,
+      total: 44,
     },
     {
       id: "paine-common-sense",
@@ -29512,6 +29545,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       text: "All sorts of ideas, if left to themselves, are gradually forgotten. This fact is generally known." },
     { book: "douglass-narrative", n: 12, t: "Chapter X", p: 11,
       text: "This battle with Mr. Covey was the turning-point in my career as a slave. It rekindled the few expiring embers of freedom, and revived within me a sense of my own manhood. It recalled the departed self-confidence, and inspired me again with a determination to be free. The gratification afforded by the triumph was a full compensation for whatever else might follow, even death itself. He only can understand the deep satisfaction which I experienced, who has himself repelled by force the bloody arm of slavery. I felt as I never felt before. It was a glorious resurrection, from the tomb of slavery, to the heaven of freedom. My long-crushed spirit rose, cowardice departed, bold defiance took its place; and I now resolved that, however long I might remain a slave in form, the day had passed forever when I could be a slave in fact." },
+    { book: "jacobs-incidents", n: 43, t: "XLI. Free at Last", p: 35,
+      text: "Reader, my story ends with freedom; not in the usual way, with marriage. I and my children are now free! We are as free from the power of slaveholders as are the white people of the north; and though that, according to my ideas, is not saying a great deal, it is a vast improvement in my condition. The dream of my life is not yet realized. I do not sit with my children in a home of my own. I still long for a hearthstone of my own, however humble." },
     { book: "darwin-origin-of-species", n: 15, t: "XIV. Recapitulation and Conclusion", p: 48,
       text: "It is interesting to contemplate an entangled bank, clothed with many plants of many kinds, with birds singing on the bushes, with various insects flitting about, and with worms crawling through the damp earth, and to reflect that these elaborately constructed forms, so different from each other, and dependent on each other in so complex a manner, have all been produced by laws acting around us. These laws, taken in the largest sense, being Growth with Reproduction; Inheritance which is almost implied by reproduction; Variability from the indirect and direct action of the external conditions of life, and from use and disuse; a Ratio of Increase so high as to lead to a Struggle for Life, and as a consequence to Natural Selection, entailing Divergence of Character and the Extinction of less-improved forms. Thus, from the war of nature, from famine and death, the most exalted object which we are capable of conceiving, namely, the production of the higher animals, directly follows. There is grandeur in this view of life, with its several powers, having been originally breathed into a few forms or into one; and that, whilst this planet has gone cycling on according to the fixed law of gravity, from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved." },
     { book: "darwin-expression-of-emotions", n: 15, t: "XIV. Concluding Remarks and Summary", p: 29,
