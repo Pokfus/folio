@@ -13569,6 +13569,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (the dusky rose first taken here was Ashoka's, placed the same day): this deep wine stands 12.4 from its nearest,
      Wu Cheng'en, and reads 7.13:1 on the tightest light paper. */
   "Adam Smith": "#720039",
+  /* Dec 2026, adding Roosevelt's Fireside Chats and Speeches: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85,
+     4.5:1 on the tightest light paper, #DAD8CF), maximising the CIE76 distance from the other 117 inks here (the
+     raspberry first taken was Einhard's, placed the same day): this violet stands 12.5 from its nearest, Euripides
+     (not read beside Roosevelt), 62.9 from Lincoln, and reads 4.65:1. */
+  "Franklin D. Roosevelt": "#823F9F",
   /* Dec 2026, adding Uncle Tom's Cabin: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
      light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 109 inks above. THE EURIPIDES
      TEST: held 19 or more from Douglass, Lincoln, Jefferson, Tolstoy and Voltaire, read beside it, this dark slate stands
@@ -19745,6 +19750,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 5, label: "Volume V", note: "1858–1862" },
         { n: 6, label: "Volume VI", note: "1862–1863" },
         { n: 7, label: "Volume VII", note: "1863–1865" },
+      ],
+    },
+    {
+      id: "fdr-fireside-chats-speeches",
+      title: "Fireside Chats and Speeches",
+      subtitle: "Radio Addresses to the American People, 1933–1944, and Twelve Speeches",
+      author: "Franklin D. Roosevelt",
+      written: "1932–1945",
+      year: 1932,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Law and politics",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the last piece is of 20 January 1945
+      glossUntil: 1945,
+      /* NO `translator`: written in English. */
+      edition: "Wikisource's transcriptions of the broadcasts and speeches, 1932–1945",
+      /* US government works (the three of 1932 published without notice); Roosevelt d. 1945. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Franklin D. Roosevelt gave these broadcasts and speeches between 1932 and 1945 and died in 1945. " +
+        "Those he gave as President are works of the United States government; the three of 1932 were published " +
+        "without a copyright notice. The texts are Wikisource's transcriptions.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Author:Franklin_Delano_Roosevelt",
+      /* NO `origLang`. The thirty fireside chats, then twelve speeches in order of date. */
+      chapterWord: "Section",
+      count: 42,
+      total: 42,
+      parts: [
+        { n: 1, label: "The Fireside Chats", note: "1933–1944" },
+        { n: 2, label: "Speeches", note: "1932–1945" },
       ],
     },
     {

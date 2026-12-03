@@ -1955,6 +1955,31 @@ const FEDERALIST_DAWSON = [...Array.from({ length: 76 }, (_, i) => i + 1), 78, 7
 const FEDERALIST_MODERN = FEDERALIST_DAWSON.map((d) =>
   d <= 28 || d >= 78 ? String(d) : d === 29 ? "30" : d === 30 ? "31" : d === 31 ? "32–33" : d === 35 ? "29" : String(d + (d <= 34 ? 2 : 1)));
 
+/* ROOSEVELT'S PIECES (Dec 2026) — see the `fdr-fireside-chats-speeches` entry. One Wikisource page each: the thirty
+   fireside chats as the author page lists them (`Author:Franklin Delano Roosevelt`, "Fireside chats"), then twelve
+   speeches in order of date. `title` is the section's name: the date for a chat, the occasion and date for a speech
+   (Wikisource heads every chat "Fireside Chat" and nothing else, so no subject is composed for one). */
+const FDR_CHATS = ["12 March 1933", "7 May 1933", "24 July 1933", "22 October 1933", "28 June 1934", "30 September 1934",
+  "28 April 1935", "6 September 1936", "9 March 1937", "12 October 1937", "14 November 1937", "14 April 1938",
+  "24 June 1938", "3 September 1939", "26 May 1940", "29 December 1940", "27 May 1941", "11 September 1941",
+  "9 December 1941", "23 February 1942", "28 April 1942", "7 September 1942", "12 October 1942", "2 May 1943",
+  "28 July 1943", "8 September 1943", "24 December 1943", "11 January 1944", "5 June 1944", "12 June 1944"];
+const FDR_PIECES = [
+  ...FDR_CHATS.map((d) => ({ page: "Roosevelt's Fireside Chat, " + d, title: d })),
+  { page: "1932 Oglethorpe University commencement address", title: "Commencement Address at Oglethorpe University, 22 May 1932" },
+  { page: "Franklin Delano Roosevelt's First Presidential Nomination Acceptance Speech", title: "Speech Accepting the Nomination, Chicago, 2 July 1932" },
+  { page: "Campaign Address on Progressive Government at the Commonwealth Club in San Francisco, California", title: "Address at the Commonwealth Club, San Francisco, 23 September 1932" },
+  { page: "Franklin D. Roosevelt's First Inaugural Address", title: "First Inaugural Address, 4 March 1933" },
+  { page: "Address Announcing the Second New Deal", title: "Address at Madison Square Garden, New York, 31 October 1936" },
+  { page: "Franklin D. Roosevelt's Second Inaugural Address", title: "Second Inaugural Address, 20 January 1937" },
+  { page: "Quarantine the Aggressor", title: "Address at Chicago (the Quarantine Speech), 5 October 1937" },
+  { page: "Franklin Delano Roosevelt's Eighth State of the Union Address", title: "Annual Message to Congress (the Four Freedoms), 6 January 1941" },
+  { page: "Franklin D. Roosevelt's Third Inaugural Address", title: "Third Inaugural Address, 20 January 1941" },
+  { page: "Pearl Harbor speech", title: "Address to Congress, 8 December 1941" },
+  { page: "Let Our Hearts Be Stout", title: "Prayer on D-Day, 6 June 1944" },
+  { page: "Franklin D. Roosevelt's Fourth Inaugural Address", title: "Fourth Inaugural Address, 20 January 1945" },
+];
+
 /* LINCOLN'S TABS (Dec 2026) — see the `lincoln-speeches-writings` entry and `extractLincoln`. Lapsley's seven volumes in
    Project Gutenberg's file, each cut at its printed year heads, in order; Volumes III and IV (the campaign of 1858) at
    the heads of their speeches and debates instead (`head` is the start of the printed `<h2>`, `title` the tab's name,
@@ -28996,6 +29021,104 @@ const BOOKS = {
     ],
     minChars: 800,   // the Introduction to Book IV is one short page
   },
+
+  "fdr-fireside-chats-speeches": {
+    title: "Fireside Chats and Speeches",
+    subtitle: "Radio Addresses to the American People, 1933–1944, and Twelve Speeches",
+    author: "Franklin D. Roosevelt",
+    /* NO `translator`: written in English. */
+    edition: "Wikisource's transcriptions of the broadcasts and speeches, 1932–1945",
+    written: "1932–1945",
+    year: 1932,
+    /* ---------- THE LICENCE, AND WHY THIS TEXT ----------
+       Every piece but the three of 1932 was given by Roosevelt as President, so it is a work of the United States
+       government and was never in copyright there; the three of 1932 (Oglethorpe, Chicago, the Commonwealth Club),
+       given as Governor of New York and candidate, were printed without a copyright notice, and Wikisource tags them
+       so. He died in 1945. There is no single printing to take: the scholarly witness is Rosenman's Public Papers and
+       Addresses (1938–1950), whose scans are on Commons with no transcription. Project Gutenberg's ebook 5767 (Steve
+       Bonner's "Fireside Chats", 2002) names no source and lacks five of the thirty chats (14 November 1937,
+       29 December 1940, 27 May 1941, 11 January 1944, 12 June 1944). Wikisource has every chat and each speech as a
+       page of its own (`Author:Franklin Delano Roosevelt`, Dec 2026), mostly marked unsourced. So the text is
+       Wikisource's, one page per section (FDR_PIECES), and the chats Gutenberg also has were compared with it word by
+       word (Dec 2026): the two differ in wording in hundreds of places (Gutenberg's often carries words the Wikisource
+       text lacks — "My Friends", "of course" — as if taken from the broadcast), which are versions, not slips, and are
+       left; the plain slips it exposed (non-words, hyphens typed for dashes) are rows in `.claude/book-emend.json`,
+       not `fixes`, since no printed page was read.
+       ---------- WHAT IS TAKEN ----------
+       The thirty fireside chats, then twelve speeches in order of date (FDR_PIECES). The 11 January 1944 chat is the
+       radio reading of that year's Annual Message, so the Message itself is not a second section. Each page's header,
+       its picture and its licence banner are not text; the acceptance speech's "Sources" list is dropped (dropTail). */
+    rights:
+      "Public domain. Franklin D. Roosevelt gave these broadcasts and speeches between 1932 and 1945 and died in 1945. " +
+      "Those he gave as President are works of the United States government; the three of 1932 were published " +
+      "without a copyright notice. The texts are Wikisource's transcriptions.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Author:Franklin_Delano_Roosevelt",
+    /* THE FRONT MATTER — chapter 0. The dates and occasions are the record's; every quoted phrase is in this text. */
+    about: [
+      "<b>Fireside Chats and Speeches</b> is Franklin D. Roosevelt speaking to Americans through the twelve years of " +
+        "his presidency, from the Depression to the last year of the Second World War. The first part is the " +
+        "thirty <b>fireside chats</b>, the radio talks he gave from the White House between March 1933 and June " +
+        "1944. The second is twelve speeches, from his campaign of 1932 to his fourth inauguration in January 1945.",
+      "Roosevelt took office on 4 March 1933 with the country's banks failing; he had closed every one of them by " +
+        "proclamation. Eight days later, on the evening of Sunday 12 March, he spoke on the radio to explain " +
+        "in plain words what a bank does with a deposit, what the government had done and why the banks that " +
+        "reopened would be safe. The chats that followed came a few times a year, never on a fixed timetable, " +
+        "each on one subject: the programmes of the New Deal, relief and work for the unemployed, social " +
+        "security, his plan of 1937 to enlarge the Supreme Court, the drought, the outbreak of war in Europe in " +
+        "September 1939. They came to be called fireside chats, and many of them open with <i>My friends</i>.",
+      "From 1940 the subject was the war. On 29 December 1940, with Britain fighting alone, he asked that the " +
+        "United States become <i>the great arsenal of democracy</i>; in September 1941, after a German submarine " +
+        "fired on the destroyer <i>Greer</i>, he said the Navy would no longer wait to be attacked — <i>when you see " +
+        "a rattlesnake poised to strike, you do not wait until he has struck before you crush him</i>; on 9 " +
+        "December 1941, two days after " +
+        "Pearl Harbor, he told the country it was at war. In February 1942 he asked listeners to have a map of " +
+        "the world in front of them while he explained the war's geography. On 11 January 1944, kept at the White " +
+        "House by the flu, he read his Annual Message to Congress on the radio, with its list of economic rights — " +
+        "a job, a decent home, medical care, education — that he called a second Bill of Rights.",
+      "The speeches are the ones most often quoted. At Oglethorpe University in May 1932 he asked for " +
+        "<i>bold, persistent experimentation</i>, and accepting the Democratic nomination at Chicago in July he " +
+        "pledged <i>a new deal for the American people</i>. The first inaugural address holds <i>the only thing we " +
+        "have to fear is fear itself</i>; the second sees <i>one-third of a nation ill-housed, ill-clad, " +
+        "ill-nourished</i>. At Chicago in October 1937 he proposed a <i>quarantine</i> of aggressor nations; in the " +
+        "Annual Message of January 1941 he named the four freedoms; on 8 December 1941 he asked Congress to " +
+        "declare war on Japan after <i>a date which will live in infamy</i>; and on the evening of 6 June 1944 " +
+        "he read on the radio the prayer he had written for the landings in Normandy.",
+      "Roosevelt was born at Hyde Park, New York, on 30 January 1882. He was Assistant Secretary of the Navy in the " +
+        "First World War and the Democrats' candidate for Vice President in 1920. In 1921 he was struck by polio, " +
+        "and he never walked again unaided. He was Governor of New York from 1929, and was elected President in " +
+        "1932, 1936, 1940 and 1944, the only President elected more than twice. He died at Warm Springs, " +
+        "Georgia, on 12 April 1945, less than a month before the war in Europe ended.",
+      "The texts are Wikisource's transcriptions, one page for each chat and speech; most give no printed source. " +
+        "Each section is headed with its date, or for a speech with its occasion and date; those headings are " +
+        "Folio's. The address at the Commonwealth Club was drafted with Roosevelt's adviser Adolf A. Berle. " +
+        "The texts were compared word by word with Project Gutenberg's independent transcription of twenty-five " +
+        "of the chats, which differs from them in wording in many places. Only plain slips have been corrected " +
+        "— a misspelt word, a hyphen typed for a dash — and nothing has been reworded.",
+    ],
+    chapterWord: "Section",
+    chapters: FDR_PIECES.map((p, i) => i + 1),
+    parts: [
+      { n: 1, label: "The Fireside Chats", from: 1, to: FDR_CHATS.length },
+      { n: 2, label: "Speeches", from: FDR_CHATS.length + 1, to: FDR_PIECES.length },
+    ],
+    page: (n) => FDR_PIECES[n - 1].page,
+    titleOf: (n) => FDR_PIECES[n - 1].title,
+    // typed onto the wiki, no scan behind any page: the parser's container is the body
+    body: "plain",
+    /* THE WIKI'S FURNITURE, which lands inside the parser's container on these typed pages: the "source document of
+       this text is not known" box at the head of most chats, the licence box at the head of the D-Day prayer, the
+       first inaugural's picture caption, and the acceptance speech's "Sources" line (where the wiki found it). Each
+       is counted (REFIX_HITS); none is text. */
+    reFixes: [
+      [/<blockquote><b>The source document of this text is not known\.<\/b><br>\s*<blockquote>[\s\S]*?<\/blockquote><\/blockquote>\s*/g, ""],
+      [/<blockquote>\s*<p>This work is in the <b>public domain<\/b>[\s\S]*?<\/blockquote>\s*<blockquote>\s*<p>Public domainPublic domainfalsefalse<\/p>\s*<\/blockquote>\s*/g, ""],
+      [/^Franklin and Eleanor Roosevelt during the presidential parade with Joseph Robinson\s*/g, ""],
+      [/\s*<blockquote>Sources<\/blockquote>\s*New Deal Network\s*$/g, ""],
+    ],
+    minChars: 1000,
+  },
+
   "einhard-life-of-charlemagne": {
     title: "The Life of Charlemagne",
     author: "Einhard",

@@ -759,6 +759,24 @@
    "offIn": [
    ]
   },
+  "fdr-fireside-chats-speeches": {
+   "off": [
+    ["Commonwealth_of_Nations", "the Commonwealth Club of San Francisco, and the Commonwealth of the Philippines (1941) — never the British Commonwealth"],
+    ["Latin", "'Latin American nations', 'Latin America' — the region, not the language"],
+    ["Providence", "'a kind Providence', 'the protection of divine Providence' — God's care, not the city in Rhode Island"],
+    ["Chief_Executive_of_Hong_Kong", "'the President, as Chief Executive' — the American President, not Hong Kong's office"],
+    ["Johannes_Gutenberg", "Project Gutenberg, named in the front matter — not the printer"],
+    ["James_Oglethorpe", "Oglethorpe University, where he spoke in 1932 — not the founder of Georgia"],
+    ["Allotment", "'an Allotment Division' of the works programme of 1935 — not the Indian allotment policy"],
+    ["Ancient_Egypt", "'bound for an Egyptian port' (1941) — modern Egypt"],
+    ["Titans", "'a group of financial Titans' — a figure of speech, not the Greek gods"],
+    ["State_of_Palestine", "'Bethlehem, in Palestine' (1943) — Mandatory Palestine, not the modern state"],
+    ["Great_power", "'Great power must be used for great purposes' — the words at the head of a sentence, not the term of international relations"]
+   ],
+   "offIn": [
+    ["Battle_of_Midway", [19, 40], "'Wake and Midway islands', 'attacked Midway Island' (December 1941) — the atoll, six months before the battle"]
+   ]
+  },
   "freud-interpretation-of-dreams": {
    "off": [
     ["Florence", "\"Sarah Weed and Florence Hallam\" — a woman's first name (an American dream researcher), not the Tuscan city"],
