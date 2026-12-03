@@ -13521,6 +13521,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      first taken here was Ibn Battuta's, placed the same day): this deep teal stands 13.0 from its nearest, Ptahhotep,
      and reads 8.07:1 on the tightest light paper. */
   "Mohandas K. Gandhi": "#003348",
+  /* Dec 2026: searched over the band again, held to 4.5:1 on the tightest light paper (#DAD8CF): this slate
+     violet stands 13.5 (CIELAB) from its nearest row and reads 4.79:1. */
+  "Diogenes Laertius": "#545494",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -14046,6 +14049,52 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 21, label: "Demetrius and Antony" },
         { n: 22, label: "Dion and Brutus" },
         { n: 23, label: "The single Lives" },
+      ],
+    },
+    {
+      id: "diogenes-laertius-lives",
+      title: "Lives of Eminent Philosophers",
+      author: "Diogenes Laertius",
+      added: "2026-12-03",
+      written: "early 3rd century CE",
+      // files just before Cassius Dio (229): usually dated to the first half of the century
+      year: 225,
+      tradition: "Greece",
+      form: "Philosophy",
+      translator: "R. D. Hicks",
+      edition: "Loeb Classical Library, Harvard University Press and William Heinemann, 1925",
+      /* Two layers on both columns, the Plutarch position: both Perseus files name Hicks's two-volume
+         Loeb of 1925 as their source, and the Greek is the text he printed facing his translation. The
+         ground is the publication date alone. See .claude/fetch-book.js. */
+      rights:
+        "Two layers, both stated. R. D. Hicks's translation, and the Greek text printed beside it in the " +
+        "same edition, were published in two volumes of the Loeb Classical Library in 1925 — before 1929 — " +
+        "so their copyright has expired in the United States. The digital editions both columns are taken " +
+        "from are prepared by the Perseus Digital Library at Tufts University and are released under a " +
+        "Creative Commons Attribution-ShareAlike 4.0 International licence. (Pamela Mensch's translation " +
+        "of 2018 is still in copyright and is not used here.)",
+      sourceName: "Perseus Digital Library",
+      sourceUrl: "https://scaife.perseus.org/library/urn:cts:greekLit:tlg0004.tlg001/",
+      /* Both columns come from one publisher's encoding of one edition and pair on its section numbers,
+         which run on through each Book (1,211 on each side). */
+      origLang: "grc",
+      origName: "Greek",
+      chapterWord: "Life",
+      chapterWordPlural: "Lives",
+      // eighty-two Lives and Book I's prologue
+      count: 83,
+      total: 83,
+      parts: [
+        { n: 1, label: "Book I", note: "The prologue and the Sages" },
+        { n: 2, label: "Book II", note: "The Ionians, Socrates and the Socratics" },
+        { n: 3, label: "Book III", note: "Plato" },
+        { n: 4, label: "Book IV", note: "The Academy" },
+        { n: 5, label: "Book V", note: "Aristotle and the Peripatetics" },
+        { n: 6, label: "Book VI", note: "The Cynics" },
+        { n: 7, label: "Book VII", note: "The Stoics" },
+        { n: 8, label: "Book VIII", note: "Pythagoras and the Pythagoreans" },
+        { n: 9, label: "Book IX", note: "Heraclitus, the Eleatics, the atomists and the Sceptics" },
+        { n: 10, label: "Book X", note: "Epicurus" },
       ],
     },
     {

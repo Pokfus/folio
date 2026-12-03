@@ -3486,3 +3486,16 @@ Wikisource has no 1910 printing of Hind Swaraj; the scan-backed, validated one i
 Re-run after touching: `node .claude/fetch-book.js gandhi-hind-swaraj --force` (two parse requests), check 21 chapters, no
 paragraph opening lower-case except the Appendices' "(Within recent years.)", no paragraph holding two speakers, then
 `node .claude/book-emend.js --apply gandhi-hind-swaraj`.
+
+## `teiChapter` — one chapter division of one TEI file, per Folio chapter (Dec 2026, Diogenes Laertius)
+
+- **`teiChapter: (n) => ({ b, c })`** (BOOK and/or `original`, with `perChapter`) — Folio chapter `n` is the
+  `chapter` division `c` of the numbered `book` division `b` (`teiChapterOf`, which throws when it is missing). The
+  whole file is fetched and cached ONCE per side (`en-tei.xml` / `tei.xml`, held in `teiWholeMemo`), and the English
+  is put through `correctRaw` once before slicing, so a `reFixes` row reports its real hit count rather than one per
+  chapter. Before it, `perChapter` cached one copy of the file per chapter.
+- **`minChars`** (BOOK) — the floor under which an English chapter "came back short" (default 200); Diogenes's
+  Cebes is two sentences. `teiSections` also takes `minBody` (passed as 100 by the `teiChapter` paths), the size
+  under which a slice is taken to have no `<body>` (default 500).
+- Defaults leave every shipped book's output unchanged. Re-run after touching: `node .claude/fetch-book.js
+  diogenes-laertius-lives`, then `node .claude/check-pairing.js` (no row for the book).
