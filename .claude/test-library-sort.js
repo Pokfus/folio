@@ -132,11 +132,16 @@ const pick = (page, key) => page.evaluate(async (k) => {
   check("...the Rigveda (c. 1500–1000 BCE) before Gilgamesh (c. 1200 BCE)", at("rigveda") < at("epic-of-gilgamesh"), at("rigveda") + "," + at("epic-of-gilgamesh"));
   check("...the Bhagavad Gita (2nd century BCE – 2nd century CE) before Caesar", at("bhagavad-gita") < at("caesar-gallic-war"), at("bhagavad-gita") + "," + at("caesar-gallic-war"));
   check("...and the era marks are drawn", d.marks >= 4, String(d.marks));
-  // one mark per century from 1 CE (Dec 2026); the two broad marks before it
+  // one mark per century, BCE and CE (Dec 2026); no old broad group
   const cent = d.markText.filter((t) => / century CE$/.test(t));
-  check("...one mark per century from 1 CE, in order, none repeated, no old broad CE group",
-    d.markText[0] === "Before 500 BCE" && d.markText.includes("500 BCE to 1 CE") && cent.length >= 10 && cent[0] === "1st century CE" &&
-    cent.every((t, i) => i === 0 || parseInt(t) > parseInt(cent[i - 1])) && !d.markText.some((t) => /^(1 CE to 500|500 to 1300|After 1300)$/.test(t)),
+  const bce = d.markText.filter((t) => / century BCE$/.test(t));
+  check("...one mark per century BCE then CE, in order, none repeated, no old broad group",
+    d.markText.length === bce.length + cent.length + (d.markText.includes("Undated") ? 1 : 0) &&
+    bce.length >= 5 && d.markText.includes("1st century BCE") && cent.length >= 10 && cent[0] === "1st century CE" &&
+    d.markText.indexOf(bce[bce.length - 1]) < d.markText.indexOf(cent[0]) &&
+    bce.every((t, i) => i === 0 || parseInt(t) < parseInt(bce[i - 1])) &&
+    cent.every((t, i) => i === 0 || parseInt(t) > parseInt(cent[i - 1])) &&
+    !d.markText.some((t) => /^(Before 500 BCE|500 BCE to 1 CE|1 CE to 500|500 to 1300|After 1300)$/.test(t)),
     d.markText.join(" | "));
   await ctx.close();
 
