@@ -3081,13 +3081,25 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   a `^` touching a letter (the DLI's ligature) instead of dropping it as a footnote mark, and `ocr.subs` adds confusions to
   `internalFix`. A drop capital the primary alone misreads must be mapped in the tokenFix: left to the vote, the other
   scans' word is inserted after the token before it — the last word of the previous chapter.
+- **Custine's *Empire of the Czar* (Dec 2026)** added options, every one opt-in and inert for the books above.
+  `ocr.volumes` is a list of per-volume `ocr` blocks (witnesses, leaf ranges, `starts`), voted one after another into
+  one chapter stream, each with its own cache folder `v<k>/`. In `opt`: `hyphenRun` makes a row after a line-end
+  hyphen a continuation (not verse, not a new paragraph) and splits a token the OCR fused across the break.
+  `argument` classes a chapter's printed argument (the caps or small-type rows after its head) as heads, and drops
+  them at the cut, except a head matching `keepHead` ("NOTE."). Under `argument`, `colRows` takes the column's edges
+  from full-height rows only, or a chapter-opening page loses its first words to the margin. `Hq` is the height
+  quantile (default 0.75; 0.5 here, or body rows were filed as footnotes). `smallBody` (per witness, leaf ranges)
+  marks pages whose small type is BODY (a ballad, a song, the author's notes, the appendices): there the notes start
+  only at a row opening with * † ‡ §. `markNote` accepts a marked note of three rows or fewer at the foot.
+  `signature` drops a gathering mark ("VOL. I. C", "D 4") in the foot row. An identity `tokenFix` (`(t) => t`)
+  switches on the frequent-token protection alone, without which `mkFixer` made Neva "Nova" 45 times.
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 
 Re-run after touching: `node .claude/fetch-book.js xunzi`, `node .claude/fetch-book.js mozi` and
-`node .claude/fetch-book.js ibn-battuta-travels` (cached; the output should be byte-identical to the committed files —
+`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` (cached; the output should be byte-identical to the committed files —
 see the Xunzi note above), check that every `refix`
-fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters", "18 row(s) of asterisks", and `node .claude/book-audit.js`.
+fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters" / "37 chapters" (14 + 12 + 11 over the three volumes), "18 row(s) of asterisks", and `node .claude/book-audit.js`.
 
 
 ## `prep: "ebbinghaus"` — a report of experiments: tables, formulas, numbered sections (Nov 2026, Ebbinghaus's Memory)
@@ -3665,6 +3677,26 @@ Re-run after touching: `node .claude/fetch-book.js smith-wealth-of-nations` (rea
 notes (78 markers …), 53 head(s) inside a chapter, 13 table(s) kept … 403 printed page mark(s)" and no warnings). The
 shipped words (379,230) should stay close to ebook 3300's ~383,500, which includes Gutenberg's licence.
 
+## Typed pages, one per piece, and a second transcription as witness (Dec 2026, Roosevelt's Fireside Chats and Speeches)
+
+No printing to take: the scholarly witness (Rosenman's *Public Papers and Addresses*) is on Commons with no transcription,
+and Project Gutenberg 5767 names no source and lacks five of the thirty chats. So the book is Wikisource's typed pages, one
+per section (`FDR_PIECES`: the thirty chats as the author page lists them, then twelve speeches by date), with
+`body: "plain"` (no `prp-pages-output` on a typed page — without it every page throws "no body"). What it settled:
+- **On a typed page the wiki's furniture is inside the parser's container**: the "source document of this text is not
+  known" box (30 pages), a licence box, a picture caption, a "Sources" line. Four `reFixes`, each counted; `dropTail`
+  cannot reach a box at the HEAD of a page.
+- **Gutenberg's independent transcription is a witness for slips, not for wording**: compared word by word over the 25
+  chats both have, they differ in hundreds of places (Gutenberg's carries "My Friends", "of course" and the like, as if
+  taken off the broadcast) — versions, left alone. What the comparison exposed that no printing can have meant
+  (`uderstood`, "take card of", "the Nazis to sing a … warship", a hyphen typed for a dash 140 times) is in
+  `book-emend.json`, not `fixes`, since no page was read.
+- **A new emendation row goes at the END of the book's list**: the lock (`book-emend.lock.json`) seals the first N entries
+  by position, so a row inserted before the last sealed one is reported "already in" and never applied.
+
+Re-run after touching: `node .claude/fetch-book.js fdr-fireside-chats-speeches` (cached), check "refix applied 30x … 1x …
+1x … 1x", "29 of 29 emendation(s) fired" and that the import lands on the lock's digest.
+
 ## Uncle Tom's Cabin — a plain scan-backed transclusion, six plates' captions (Dec 2026, Stowe, first edition 1852)
 
 `Uncle Tom's Cabin (1852)` on Wikisource is the validated transclusion of the two scans of the Jewett first edition
@@ -3761,3 +3793,27 @@ Internet Medieval Sourcebook (`gregory-hist.asp`, ISO-8859-1), so the entry read
 Re-run after touching: `node .claude/fetch-book.js gregory-history-franks --force` — 10 Books, 443 contents lines,
 177 chapter heads, 89 bracketed summaries, 44 notes, 4 raw repairs, 408 fixes each applied once — then
 `node .claude/book-checks.js gregory-history-franks`.
+
+## `prep: "megasthenes"` — one wiki page per fragment, each opening on a printed head (Dec 2026, Megasthenes' Indica)
+
+McCrindle's *Ancient India as Described by Megasthenês and Arrian* (1877) is transcluded on Wikisource one subpage per
+fragment, from a proofread scan. `MEG_PAGES` (above `BOOKS`) is the tab list — `[wiki subpage, title]` in the order and
+wording of the printed contents, because the wiki's previous/next chain skips pages (it breaks at XXVII.B). Fragments I.B
+and XIII.B have no page of their own: the printing sets them as notes to I and XIII, and they arrive there. The parts are
+Schwanbeck's four Books, the Doubtful Fragments and Arrian (`megAt`). Three passes:
+- **`megasthenesPrep`, on the raw page**: Fragment I's page carries two note lists — McCrindle's twelve as a named group
+  (`<ol class="references" data-mw-group="ref">`) and I.B as a plain one. `notesOf` reads only an exact
+  `<ol class="references">`, so it read I.B alone and twelve markers opened nothing (`book-audit`'s "a footnote marker
+  carrying no target"). The lists are merged in marker order. The API writes the item ids as `cite&#95;note-N`; the
+  hrefs are `#cite_note-N`.
+- **`megasthenesFinish`, on the record (cached and fetched alike)**: every centred head arrives from `cleanBody` as a
+  `<blockquote>`. A paragraph that stood in one becomes a `bk-head` line when it is 300 characters or shorter, and plain
+  prose otherwise (three fragments are indented whole). The opening number line ("Fragm. XV.B.") goes unless a note is
+  anchored on it, and so does an opening italic title identical to the tab's. A number line later in a tab stays: XLV's
+  text is printed after L C. Heads set in capitals are given in title case.
+- **`megasthenesNotes`**: Fragment XLIII's note 3 is cited inside note 2. It is spliced into note 2 in square brackets
+  at its "[3]".
+
+`check-twins` reports Fragment XXVI and Arrian's chapter X sharing 61%. That is right: the fragment *is* Arrian's chapter
+X, printed twice in the book. Re-run after touching: `node .claude/fetch-book.js megasthenes-indica` (reads the cache;
+check "1 page(s) with two note lists made one (13 notes)", 228 notes, no warning, and no "does not reproduce").

@@ -13569,6 +13569,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (the dusky rose first taken here was Ashoka's, placed the same day): this deep wine stands 12.4 from its nearest,
      Wu Cheng'en, and reads 7.13:1 on the tightest light paper. */
   "Adam Smith": "#720039",
+  /* Dec 2026, adding Roosevelt's Fireside Chats and Speeches: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85,
+     4.5:1 on the tightest light paper, #DAD8CF), maximising the CIE76 distance from the other 117 inks here (the
+     raspberry first taken was Einhard's, placed the same day): this violet stands 12.5 from its nearest, Euripides
+     (not read beside Roosevelt), 62.9 from Lincoln, and reads 4.65:1. */
+  "Franklin D. Roosevelt": "#823F9F",
   /* Dec 2026, adding Uncle Tom's Cabin: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
      light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 109 inks above. THE EURIPIDES
      TEST: held 19 or more from Douglass, Lincoln, Jefferson, Tolstoy and Voltaire, read beside it, this dark slate stands
@@ -13596,6 +13601,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (the slate first taken here was Stowe's, placed the same day): this dark oxblood stands 11.8 from its nearest and
      reads 7.87:1 on the tightest light paper. */
   "Gregory of Tours": "#571E1B",
+  /* Dec 2026, adding Custine's Empire of the Czar: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 116 inks above
+     (the dusky violet first taken here was too near Stowe's, placed the same day): this dark olive stands 11.6 from its
+     nearest and reads 4.97:1 on the tightest light paper. */
+  "Marquis de Custine": "#5A4E1D",
+  /* Dec 2026, adding Megasthenes' Indica: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 117 inks above
+     (the deep magenta first taken here was Harriet Jacobs's, placed the same day). THE EURIPIDES TEST: held 19 or more
+     from the books read beside it (Ashoka, Vyasa, Valmiki, Kalidasa, Gandhi, Herodotus, Strabo, Diodorus, Plutarch,
+     Ibn Battuta): this dark mulberry stands 11.7 from its nearest, Plato, 24.3 from the nearest companion, Ashoka,
+     and reads 7.04:1 on the tightest light paper. */
+  "Megasthenes": "#631B4E",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19576,6 +19593,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       glossOffIn: { "Battle_of_Badr": [[2, 14]] },
     },
     {
+      id: "custine-empire-of-the-czar",
+      title: "The Empire of the Czar",
+      subtitle: "Observations on the Social, Political, and Religious State and Prospects of Russia",
+      author: "Marquis de Custine",
+      /* the journey of summer 1839 and its letters; published in Paris and London in 1843 */
+      written: "1839–1843",
+      year: 1839,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: the title page says "Translated from the French" and names no one. */
+      edition: "The Empire of the Czar, translated from the French, in three volumes, Longman, Brown, Green, and Longmans, London, 1843",
+      rights:
+        "Public domain. The Marquis de Custine published La Russie en 1839 in Paris in 1843, and this anonymous English " +
+        "translation was printed in London the same year. Custine died in 1857, so the text is out of copyright " +
+        "everywhere. Custine's preface, the translator's preface and the footnotes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/empireofczarorob01custuoft",
+      /* NO TRANSCRIPTION EXISTS: read off three OCRs of each of the three volumes and voted word by word (the `ocrvote`
+         layout with `ocr.volumes`, .claude/ocr-vote.js). The translator's chapters are Custine's letters, I–XXXVII;
+         the tab carries the first topic of each chapter's printed argument. NO `origLang`: the French is not paired. */
+      chapterWord: "Chapter",
+      count: 37,
+      total: 37,
+      parts: [
+        { n: 1, label: "Volume I", note: "Ems, Berlin, the Baltic and St Petersburg" },
+        { n: 2, label: "Volume II", note: "Peterhoff, Petersburg and the road to Moscow" },
+        { n: 3, label: "Volume III", note: "Moscow, the Volga, Nijni-Novgorod and the return" },
+      ],
+    },
+    {
       id: "bradford-plymouth-plantation",
       title: "Of Plymouth Plantation",
       subtitle: "Bradford's History of the Plymouth Colony",
@@ -19702,6 +19750,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 5, label: "Volume V", note: "1858–1862" },
         { n: 6, label: "Volume VI", note: "1862–1863" },
         { n: 7, label: "Volume VII", note: "1863–1865" },
+      ],
+    },
+    {
+      id: "fdr-fireside-chats-speeches",
+      title: "Fireside Chats and Speeches",
+      subtitle: "Radio Addresses to the American People, 1933–1944, and Twelve Speeches",
+      author: "Franklin D. Roosevelt",
+      written: "1932–1945",
+      year: 1932,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Law and politics",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the last piece is of 20 January 1945
+      glossUntil: 1945,
+      /* NO `translator`: written in English. */
+      edition: "Wikisource's transcriptions of the broadcasts and speeches, 1932–1945",
+      /* US government works (the three of 1932 published without notice); Roosevelt d. 1945. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Franklin D. Roosevelt gave these broadcasts and speeches between 1932 and 1945 and died in 1945. " +
+        "Those he gave as President are works of the United States government; the three of 1932 were published " +
+        "without a copyright notice. The texts are Wikisource's transcriptions.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Author:Franklin_Delano_Roosevelt",
+      /* NO `origLang`. The thirty fireside chats, then twelve speeches in order of date. */
+      chapterWord: "Section",
+      count: 42,
+      total: 42,
+      parts: [
+        { n: 1, label: "The Fireside Chats", note: "1933–1944" },
+        { n: 2, label: "Speeches", note: "1932–1945" },
       ],
     },
     {
@@ -19964,6 +20042,47 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Section",
       count: 20,
       total: 20,
+    },
+    {
+      id: "megasthenes-indica",
+      title: "Indica",
+      subtitle: "Ancient India as Described by Megasthenês and Arrian",
+      author: "Megasthenes",
+      written: "c. 300 BCE; translated 1877",
+      year: -300,
+      added: "2026-12-03",
+      /* Shelved by its author's tradition, as Strabo and Pausanias are: a Greek envoy's account of India. */
+      tradition: "Greece",
+      form: "Travel and memoir",
+      translator: "J. W. McCrindle",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): McCrindle's introduction and notes of 1877
+      glossUntil: 1877,
+      edition: "Thacker, Spink & Co., Calcutta; Trübner & Co., London, 1877, reprinted with additions from the Indian Antiquary, 1876–77",
+      /* No limit to state: McCrindle (1825–1913) published in 1877. Wikisource's proofread transcription of the
+         printing, one page per fragment. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Megasthenes wrote about 300 BCE and Arrian in the second century CE; the " +
+        "translation, introduction and notes are J. W. McCrindle's, published in 1877, and McCrindle died in " +
+        "1913, so the book is out of copyright everywhere. The text is Wikisource's proofread transcription " +
+        "of the 1877 printing. The title page, preface, contents and map are not reproduced.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Ancient_India_as_described_by_Megasth%C3%AAn%C3%AAs_and_Arrian",
+      /* NO `origLang`: the fragments are excerpts from a dozen Greek and Latin authors, collected by Schwanbeck in
+         1846; McCrindle prints no original. Ninety-two tabs: McCrindle's Introduction, Schwanbeck's fragments one
+         to a tab (with their B, C and D fragments), and Arrian's Introduction and chapters I–XVII. The parts are
+         the book's own: Schwanbeck's four Books, the Doubtful Fragments, and Arrian. */
+      chapterWord: "Section",
+      count: 92,
+      total: 92,
+      parts: [
+        { n: 1, label: "Introduction and Epitome", note: "McCrindle's Introduction, and Diodorus's epitome of the whole work (Fragment I)" },
+        { n: 2, label: "Book I", note: "Fragments II–XXIV — the boundaries, size and fertility of India, its beasts and its rivers" },
+        { n: 3, label: "Book II", note: "Fragments XXV–XXXI — Pâṭaliputra, the manners of the Indians, and the fabulous races" },
+        { n: 4, label: "Book III", note: "Fragments XXXII–XLV — the seven castes, public affairs, elephants, gold-digging ants and the philosophers" },
+        { n: 5, label: "Book IV", note: "Fragments XLVI–LI — the ancient history of the Indians, Nabuchodrosor, pearls and the Pandaian land" },
+        { n: 6, label: "Doubtful Fragments", note: "Fragments LII–LIX — passages Schwanbeck assigned to Megasthenes with less confidence" },
+        { n: 7, label: "The Indika of Arrian", note: "Arrian's description of India, chapters I–XVII, drawn chiefly from Megasthenes" },
+      ],
     },
   ];
   const BOOK_BY_ID = {};

@@ -35,14 +35,15 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1490", released: "2026-12-03T07:20Z" };
+window.FOLIO_VERSION = { v: "1.1494", released: "2026-12-03T12:38Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 24 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 27 new books; battle overviews",
     items: [
       "Sorted by date, the Library now gives <b>every century BCE its own section</b>, as it already did for every century CE.",
+      "Megasthenes' <b>Indica</b> joins the Library: the fragments of his account of Mauryan India, with Arrian's Indika, in McCrindle's translation of 1877.",
       "In the Library, a text whose author is not known now names its author as <b>Unknown</b> rather than Anonymous.",
       "Gregory of Tours' <b>History of the Franks</b> joins the Library in Ernest Brehaut's 1916 selections, checked against five scans of the printing.",
       "<b>Listen</b> to any book in the Library: your device's voice reads it sentence by sentence — pause, step back and forward, or tap a sentence to start there.",
@@ -53,8 +54,9 @@ window.CHANGELOG = [
       "<b>100 new India cards</b>, from the Delhi Sultanate and Vijayanagara to the Deccan sultanates and the Portuguese, with 81 new glossary terms.",
       "Aristotle's <b>Politics</b> (Ellis's translation, with Bekker page numbers) and Pliny the Elder's <b>Natural History</b> (all 37 books, Bostock and Riley) join the Library.",
       "Abraham Lincoln's <b>Speeches and Writings</b>, with his side of the Lincoln–Douglas debates, joins the Library.",
+      "Franklin D. Roosevelt's <b>Fireside Chats and Speeches</b> joins the Library: all thirty radio chats and twelve speeches, 1932–1945.",
       "Harriet Beecher Stowe's <b>Uncle Tom's Cabin</b> (1852), in its first edition, joins the Library.",
-      "Dates on <b>82 Ancient Egypt cards</b> now cite their sources, and dates no source backs are removed.",
+      "Dates on <b>480 Ancient Egypt cards</b> now cite their sources, and dates no source backs are removed.",
       "Leo Tolstoy's <b>War and Peace</b>, in Louise and Aylmer Maude's translation, joins the Library.",
       "<b>The Code of Hammurabi</b>, the Babylonian king's laws with their prologue and epilogue, joins the Library in L. W. King's translation.",
       "Gandhi's <b>Hind Swaraj</b>, in his own English translation of 1910, joins the Library.",
@@ -68,6 +70,7 @@ window.CHANGELOG = [
       "Charles Darwin's <b>The Voyage of the Beagle</b>, in his revised edition of 1845 with his notes, joins the Library.",
       "Charles Darwin's <b>The Descent of Man</b>, in his revised second edition of 1874, with his notes, joins the Library.",
       "The Library has a new book: <b>The Travels of Ibn Battuta</b>, in H. A. R. Gibb's 1929 selection, read off three scans of the printing.",
+      "The Marquis de Custine's <b>The Empire of the Czar</b>, his journey through Russia in 1839, joins the Library in the English translation of 1843.",
       "Diogenes Laertius's <b>Lives of Eminent Philosophers</b>, in R. D. Hicks's 1925 translation with the Greek beside it, joins the Library.",
       "<b>The Mahabharata</b> is in the Library: Kisari Mohan Ganguli's complete prose translation, all eighteen books and their 2,108 sections, with his notes.",
       "Adam Smith's <b>The Wealth of Nations</b> joins the Library, complete in its five Books, from Nelson's one-volume edition of 1852.",
