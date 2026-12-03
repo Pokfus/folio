@@ -35,14 +35,20 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1456", released: "2026-12-03T03:23Z" };
+window.FOLIO_VERSION = { v: "1.1457", released: "2026-12-03T03:59Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Ancient Egypt cards rewritten from fresh sources",
+    t: "Ancient Egypt rewritten, battle overviews and a bigger What year?",
     items: [
       "<b>100 Ancient Egypt cards are rewritten</b>, with new sources, dates and Think-it-through questions.",
+      "Battle and war cards gain an <b>Overview</b>: both sides' states, leaders, troops and losses, how it ended and what followed (24 cards so far).",
+      "<b>What year?</b> has 37 years instead of 15, five events from five different countries per round, and a timeline in single years.",
+      "A played minigame now turns <b>green with a tick</b> like a finished deck, and gold when perfect.",
+      "On vocabulary cards, the <b>forms and conjugation table</b> now sits right above the example sentences.",
+      "Pinyin such as <b>xī</b> no longer shows the dot of the i under the tone mark.",
+      "The <b>Collection / All</b> switch on card maps no longer cuts off the chosen option's outline at its corners.",
     ],
   },
   {
