@@ -1655,6 +1655,17 @@ const FEDERALIST_DAWSON = [...Array.from({ length: 76 }, (_, i) => i + 1), 78, 7
 const FEDERALIST_MODERN = FEDERALIST_DAWSON.map((d) =>
   d <= 28 || d >= 78 ? String(d) : d === 29 ? "30" : d === 30 ? "31" : d === 31 ? "32–33" : d === 35 ? "29" : String(d + (d <= 34 ? 2 : 1)));
 
+/* War and Peace's seventeen divisions, as the Gutenberg text heads them; the chapter counts were read off the text
+   and `extractWarPeace` checks them on every run. */
+const WP_PARTS = (() => {
+  const heads = ["Book One: 1805", "Book Two: 1805", "Book Three: 1805", "Book Four: 1806", "Book Five: 1806–07",
+    "Book Six: 1808–10", "Book Seven: 1810–11", "Book Eight: 1811–12", "Book Nine: 1812", "Book Ten: 1812",
+    "Book Eleven: 1812", "Book Twelve: 1812", "Book Thirteen: 1812", "Book Fourteen: 1812", "Book Fifteen: 1812–13",
+    "First Epilogue: 1813–20", "Second Epilogue"];
+  const counts = [28, 21, 19, 16, 22, 26, 13, 22, 23, 39, 34, 16, 19, 19, 20, 16, 12];
+  let from = 1;
+  return heads.map((label, i) => { const p = { n: i + 1, label, from, to: from + counts[i] - 1 }; from = p.to + 1; return p; });
+})();
 const BOOKS = {
   "seneca-letters": {
     title: "Letters from a Stoic",
@@ -24381,6 +24392,80 @@ const BOOKS = {
     minChars: 3000,
   },
 
+  "tolstoy-war-and-peace": {
+    title: "War and Peace",
+    subtitle: "Война и мир",
+    author: "Leo Tolstoy",
+    translator: "Louise and Aylmer Maude",
+    edition:
+      "Translated by Louise and Aylmer Maude (first published by Oxford University Press, 1922–23); Project " +
+      "Gutenberg's transcription, which does not name the printing it was made from",
+    /* Tolstoy began the novel in 1863; it came out in parts in the Russian Messenger from 1865 and as a book in
+       1868–69. `year` is the earliest year `written` states. */
+    written: "1863–1869",
+    year: 1863,
+
+    /* ---------- THE LICENCE ----------
+       Tolstoy died in 1910, so the Russian has long been free. The Maudes' translation was first published by
+       Oxford University Press in 1922–23 (a CiNii record of the World's Classics edition says "first published in
+       this translation 1922-1923"; Wikisource dates it 1922) — before 1929, so public domain in the United States.
+       Aylmer Maude lived 1858–1938 and Louise Maude 1855–1939 (Wikipedia, Wikisource's author pages and VIAF agree),
+       so it is out of copyright wherever the term is life plus seventy (since 2010) and NOT where it is life plus a
+       hundred (2039). Gutenberg's ebook 2600 does not say which printing it transcribes; its spelling is American
+       ("honor", "favorite"), so it is probably not the Oxford setting, and a revised printing of 1933 is recorded.
+       The rights box claims no more than that. gutenberg.org was down for maintenance when this was imported
+       (Dec 2026), so `url` names its pglaf mirror, the same file. */
+    rights:
+      "Public domain in the United States. Leo Tolstoy died in 1910, so the novel itself has long been out of " +
+      "copyright. Louise and Aylmer Maude's English translation was first published by Oxford University Press in " +
+      "1922–23, before 1929; Aylmer Maude died in 1938 and Louise Maude in 1939, so it is also out of copyright " +
+      "where copyright lasts for the translator's life plus seventy years or less, though not where it lasts longer. " +
+      "The text is Project Gutenberg's transcription, which does not say which printing it was made from.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/2600",
+    url: "https://gutenberg.pglaf.org/cache/epub/2600/pg2600.txt",
+    layout: "warpeace",
+
+    /* THE FRONT MATTER — chapter 0. Every quotation in it was found in this text. */
+    about: [
+      "<b>War and Peace</b> opens in a St. Petersburg drawing room in July 1805 — <i>Well, Prince, so Genoa and " +
+        "Lucca are now just family estates of the Buonapartes</i> — and ends, fifteen books and two epilogues " +
+        "later, in 1820. Between them lie Napoleon's wars with Russia: Austerlitz in 1805, the peace of Tilsit, " +
+        "the invasion of 1812, the battle of Borodino, the burning of Moscow and the French retreat. Through them " +
+        "Tolstoy follows a few families of the Russian nobility — the Rostóvs, the Bolkónskis and the Kurágins — " +
+        "and Pierre Bezúkhov, the awkward illegitimate son of a rich count, who inherits a fortune in the first book " +
+        "and spends the rest of the novel trying to find out how to live.",
+      "Leo Tolstoy (1828–1910) had served as an artillery officer in the Crimean War and had written about the " +
+        "siege of Sevastopol before he settled on his estate at Yásnaya Polyána, married, and began the book in " +
+        "1863. It came out in instalments in the Moscow journal the Russian Messenger from 1865, and as a book in " +
+        "1868–69. Real people walk through it beside the invented ones — Napoleon, the Emperor Alexander, Kutúzov, " +
+        "Speránski — and as it goes on the story gives more and more of its room to Tolstoy's own argument about " +
+        "history: that the great men who seem to direct events are carried by them. The second epilogue is that " +
+        "argument alone, an essay on power and free will with no characters in it at all.",
+      "This is the translation of Louise and Aylmer Maude, an English couple who had lived in Moscow, knew Tolstoy " +
+        "well, and translated much of his work; Louise did most of the fiction. It was first published in 1922–23. " +
+        "The novel's Russian nobles speak a great deal of French, and Tolstoy printed it in French; the Maudes give " +
+        "most of it in English and keep some, with a translation in a note — those notes, and a few others of " +
+        "theirs, are the 136 in the note folds here. An accent over a vowel in a Russian name (Pávlovna, Vasíli) " +
+        "marks the syllable that carries the stress; it is the translators' own aid and not a Russian letter.",
+      "The tabs run from 1 to 365 straight through, which is not how the novel is cited: each of the fifteen books " +
+        "and the two epilogues numbers its chapters from one, so each tab's title gives the book and the chapter. " +
+        "The text is Project Gutenberg's transcription, which does not say which printing it was made from; its " +
+        "spelling is American. There is no Russian column beside it.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 365 }, (_, i) => i + 1),
+    /* The printed division and chapter heads, the citation a reader needs; the chapters have no titles. */
+    titleOf: (n) => {
+      const p = WP_PARTS.find((x) => n >= x.from && n <= x.to);
+      const roman = (k) => [["L", 50], ["XL", 40], ["X", 10], ["IX", 9], ["V", 5], ["IV", 4], ["I", 1]]
+        .reduce((s, [r, v]) => { while (k >= v) { s += r; k -= v; } return s; }, "");
+      return p.label.replace(/:.*/, "") + ", Chapter " + roman(n - p.from + 1);
+    },
+    parts: WP_PARTS,
+    minChars: 600,
+  },
+
   "darwin-expression-of-emotions": {
     title: "The Expression of the Emotions in Man and Animals",
     author: "Charles Darwin",
@@ -33008,6 +33093,120 @@ function extractQuixote(text, book, warn) {
     out.chapters.push({ n: i + 1, html: html.join("\n") });
   });
   return out;
+}
+/* ---------- WAR AND PEACE — one plain-text Gutenberg file, Books One to Fifteen and two Epilogues ----------
+   (Dec 2026; `layout: "warpeace"`.) Don Quixote's path, with three things of its own:
+   · THE DIVISIONS ARE TWO-LEVEL AND THE CHAPTER NUMBERS RESTART IN EACH. Seventeen division heads ("BOOK ONE:
+     1805" … "BOOK FIFTEEN: 1812 - 13", "FIRST EPILOGUE: 1813 - 20", "SECOND EPILOGUE") stand flush left in the
+     body; the contents page sets the same words indented, so only a flush-left line is a head. Every "CHAPTER N"
+     must run I..k within its division with no gap, and the per-division counts must equal the entry's `parts`,
+     or the run warns — a head the rule misses would fold a chapter into the one before with nothing shorter.
+   · THE MAUDES' NOTES (translations of the French and German, and a few glosses) are set as indented blocks that
+     open on "*" below the paragraph that cites them, and the marker in the text is a bare "*" or "*(2)", "*(3)".
+     They are paired IN ORDER within the chapter and each marker must find a note: the count of each is checked,
+     per chapter, and a mismatch is warned rather than guessed.
+   · EVERY OTHER INDENTED BLOCK IS VERSE OR A LIST (sixteen of them: songs, Julie's and Pierre's verses, the guns of
+     Napoleon's disposition at Borodino) and is set line for line in a blockquote; consecutive ones share it. One is a
+     table — the French alphabet with Hebrew numerical values that gives Pierre his 666 — and is set as one. */
+function extractWarPeace(text, book, warn) {
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  let t = text.replace(/\r\n?/g, "\n");
+  const end = t.indexOf("*** END OF THE PROJECT GUTENBERG");
+  if (end < 0) warn("the Gutenberg end line was not found");
+  const start = t.search(/\nBOOK ONE: 1805\n/);
+  if (start < 0) throw new Error("the body's first head, BOOK ONE: 1805, was not found");
+  t = t.slice(start, end > 0 ? end : t.length);
+
+  const roman = (s) => {
+    const R = { I: 1, V: 5, X: 10, L: 50, C: 100 };
+    let n = 0;
+    for (let i = 0; i < s.length; i++) { const v = R[s[i]], w = R[s[i + 1]]; n += w > v ? -v : v; }
+    return n;
+  };
+  const DIV = /^(BOOK [A-Z]+: [0-9 \-]+|FIRST EPILOGUE: [0-9 \-]+|SECOND EPILOGUE)$/;
+  const CH = /^CHAPTER ([IVXLC]+)$/;
+  const c = { divisions: 0, paras: 0, verse: 0, tables: 0, notes: 0, marks: 0 };
+  const out = [];
+  const perDiv = [];
+  let cur = null;      // the chapter being filled
+  let div = 0, expectCh = 0;
+
+  const blocks = t.split(/\n[^\S\n]*\n/);
+  for (const blk of blocks) {
+    const ls = blk.split("\n").filter((l) => l.trim());
+    if (!ls.length) continue;
+    const one = ls.length === 1 ? ls[0].trim() : null;
+    if (one && DIV.test(ls[0])) {
+      div++; c.divisions++; perDiv.push(0); expectCh = 1; cur = null;
+      continue;
+    }
+    const m = one && ls[0] === one && CH.exec(one);
+    if (m) {
+      const k = roman(m[1]);
+      if (!div) throw new Error("a chapter head before the first division head");
+      if (k !== expectCh) warn("division " + div + ": CHAPTER " + m[1] + " where chapter " + expectCh + " was expected");
+      expectCh = k + 1;
+      perDiv[div - 1]++;
+      cur = { n: out.length + 1, div, k, blocks: [], notes: [] };
+      out.push(cur);
+      continue;
+    }
+    if (!cur) { warn("text before the first chapter of division " + div + ": " + JSON.stringify(one || ls[0]).slice(0, 80)); continue; }
+    const indented = ls.every((l) => /^\s/.test(l));
+    if (indented && /^\s*\*/.test(ls[0])) {
+      // a note: the marker's own "*" or "* (2)" goes, the rest is the note's text
+      const body = ls.map((l) => l.trim()).join(" ").replace(/^\*\s*(\(\d+\)\s*)?/, "");
+      cur.notes.push(esc(body));
+      c.notes++;
+      continue;
+    }
+    if (indented) {
+      const cells = ls.map((l) => l.trim().split(/\s{2,}/));
+      const grid = ls.length >= 4 && cells.every((r) => r.every((x) => /^[a-z]$|^\d+$/.test(x)));
+      if (grid) {
+        c.tables++;
+        cur.blocks.push({ kind: "table", html: '<div class="bk-table"><table>' +
+          cells.map((r) => "<tr>" + r.map((x) => "<td>" + esc(x) + "</td>").join("") + "</tr>").join("") +
+          "</table></div>" });
+        continue;
+      }
+      c.verse++;
+      cur.blocks.push({ kind: "verse", html: "<p>" + ls.map((l) => esc(l.trim().replace(/\s{2,}/g, " "))).join("<br>") + "</p>" });
+      continue;
+    }
+    c.paras++;
+    cur.blocks.push({ kind: "p", html: "<p>" + esc(ls.map((l) => l.trim()).join(" ")) + "</p>" });
+  }
+
+  const chapters = out.map((ch) => {
+    // consecutive verse blocks share one blockquote
+    const html = [];
+    for (let i = 0; i < ch.blocks.length; i++) {
+      const b = ch.blocks[i];
+      if (b.kind !== "verse") { html.push(b.html); continue; }
+      const run = [b.html];
+      while (ch.blocks[i + 1] && ch.blocks[i + 1].kind === "verse") run.push(ch.blocks[++i].html);
+      html.push("<blockquote>" + run.join("") + "</blockquote>");
+    }
+    let s = html.join("\n");
+    // the markers, in order: "*" or "*(2)" after a word, a stop or a quotation mark, or opening a line
+    let k = 0;
+    s = s.replace(/ ?\*(\(\d+\))?/g, () => { k++; return '<sup class="fn" data-fn="' + k + '"></sup>'; });
+    c.marks += k;
+    if (k !== ch.notes.length)
+      warn("chapter " + ch.n + " (division " + ch.div + ", chapter " + ch.k + "): " + k + " marker(s) and " +
+        ch.notes.length + " note(s)");
+    return { n: ch.n, div: ch.div, k: ch.k, html: s, notes: ch.notes };
+  });
+  if (book.parts) {
+    book.parts.forEach((p, i) => {
+      if (perDiv[i] !== p.to - p.from + 1)
+        warn(p.label + ": the transcription has " + perDiv[i] + " chapters; the entry expects " + (p.to - p.from + 1));
+    });
+    if (perDiv.length !== book.parts.length)
+      warn("the transcription has " + perDiv.length + " divisions; the entry expects " + book.parts.length);
+  }
+  return { chapters, perDiv, counts: c };
 }
 /* ---------- PETRIE'S EGYPTIAN TALES — one plain-text Gutenberg file, cut at the contents page's heads ----------
    (Nov 2026; `layout: "egtales"`.) Don Quixote's path with three things of its own:
@@ -43822,6 +44021,28 @@ async function fetchEnglish() {
       Object.entries(c.writers).map(([w, n]) => w + " " + n).join(", ") + "), " + c.paras + " paragraphs, " +
       c.lists + " list or table block(s), " + c.breaks + " line break(s) kept; " + c.fractions +
       " run-together fraction(s) spaced, " + c.dashes + " dash(es), " + c.blanks + " blank(s) left by the writers");
+    return writeEnglish(chapters, warnings);
+  }
+  /* WAR AND PEACE — one plain-text Gutenberg file, cached whole; see the block above extractWarPeace. */
+  if (BOOK.layout === "warpeace") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-text.txt");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else { raw = await fetchText(BOOK.url); fs.mkdirSync(CACHE, { recursive: true }); fs.writeFileSync(cf, raw); }
+    raw = correctRaw(raw);
+    const got = extractWarPeace(raw, BOOK, warn);
+    const c = got.counts;
+    if (got.chapters.length !== BOOK.chapters.length)
+      warn("the transcription yields " + got.chapters.length + " chapters; the entry expects " + BOOK.chapters.length);
+    got.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    console.log("  " + chapters.length + " chapters in " + c.divisions + " divisions, " + c.paras + " paragraphs, " +
+      c.notes + " notes (" + c.marks + " markers), " + c.verse + " verse/list block(s), " + c.tables + " table(s)");
     return writeEnglish(chapters, warnings);
   }
   if (BOOK.layout === "egtales") {

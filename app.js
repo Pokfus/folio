@@ -13499,6 +13499,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Tacitus, Suetonius, Seneca, Virgil, Ovid, Strabo, Plutarch …); the best is this violet, 12.0 from Lu Yu and
      12.1 from Marco Polo, neither read beside Pliny; Seneca 25.4. It reads 4.51:1 on the tightest light paper. */
   "Pliny the Elder": "#841EB1",
+  /* Dec 2026, adding War and Peace: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-five
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 98 inks above: 13.3 from
+     its nearest, 9.60:1 on the tightest light paper. */
+  "Leo Tolstoy": "#391818",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -18483,6 +18487,56 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "York", "Cambridge", "Jersey", "Water", "Saint_George's", "Truth", "Satire", "China", "Philosophy", "Academy",
         "Council", "India", "Providence", "Egypt", "Canada", "Germany", "Italy", "Netherlands",
         "House_of_Commons_of_the_United_Kingdom"],
+    },
+    {
+      id: "tolstoy-war-and-peace",
+      title: "War and Peace",
+      subtitle: "Война и мир",
+      author: "Leo Tolstoy",
+      written: "1863–1869",
+      year: 1863,
+      tradition: "Enlightenment and revolution",
+      form: "Tales and fiction",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the book of 1869
+      glossUntil: 1869,
+      translator: "Louise and Aylmer Maude",
+      edition:
+        "Translated by Louise and Aylmer Maude (first published by Oxford University Press, 1922–23); Project " +
+        "Gutenberg's transcription, which does not name the printing it was made from",
+      /* A LIMITED licence: public domain in the US (first published 1922–23) and wherever copyright runs life + 70 or
+         less, since the Maudes died in 1938 and 1939 — not where it runs longer. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States. Leo Tolstoy died in 1910, so the novel itself has long been out of " +
+        "copyright. Louise and Aylmer Maude's English translation was first published by Oxford University Press in " +
+        "1922–23, before 1929; Aylmer Maude died in 1938 and Louise Maude in 1939, so it is also out of copyright " +
+        "where copyright lasts for the translator's life plus seventy years or less, though not where it lasts longer. " +
+        "The text is Project Gutenberg's transcription, which does not say which printing it was made from.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/2600",
+      /* NO `origLang`: no Russian column. 365 chapters numbered straight through; each title names the book (or
+         epilogue) and its own chapter, which restarts at one in each. */
+      chapterWord: "Chapter",
+      count: 365,
+      total: 365,
+      parts: [
+        { n: 1, label: "Book One: 1805", note: "28 chapters — Anna Pávlovna's soirée, Moscow, Bald Hills" },
+        { n: 2, label: "Book Two: 1805", note: "21 — the army in Austria, Schön Grabern" },
+        { n: 3, label: "Book Three: 1805", note: "19 — Pierre's marriage, Austerlitz" },
+        { n: 4, label: "Book Four: 1806", note: "16" },
+        { n: 5, label: "Book Five: 1806–07", note: "22 — Pierre and the Freemasons, Tilsit" },
+        { n: 6, label: "Book Six: 1808–10", note: "26" },
+        { n: 7, label: "Book Seven: 1810–11", note: "13" },
+        { n: 8, label: "Book Eight: 1811–12", note: "22" },
+        { n: 9, label: "Book Nine: 1812", note: "23 — the invasion" },
+        { n: 10, label: "Book Ten: 1812", note: "39 — Smolensk, Borodino" },
+        { n: 11, label: "Book Eleven: 1812", note: "34 — the abandonment of Moscow" },
+        { n: 12, label: "Book Twelve: 1812", note: "16" },
+        { n: 13, label: "Book Thirteen: 1812", note: "19 — Tarútino, Pierre a prisoner" },
+        { n: 14, label: "Book Fourteen: 1812", note: "19 — the retreat" },
+        { n: 15, label: "Book Fifteen: 1812–13", note: "20" },
+        { n: 16, label: "First Epilogue: 1813–20", note: "16" },
+        { n: 17, label: "Second Epilogue", note: "12 — on history and free will" },
+      ],
     },
     {
       id: "thorndike-animal-intelligence",
