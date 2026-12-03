@@ -98,28 +98,35 @@ function pageBody(p, opt = {}) {
   let rows = rowsOf(p);
   const longRows = rows.filter((r) => r.ws.length >= 5);
   if (!longRows.length) return { body: [], notes: [], margin: [], drop: rows.map((r) => r.ws.map((w) => w.t).join(" ")) };
-  const hs0 = longRows.map((r) => r.h).sort((a, b) => a - b); let H = opt.H || hs0[Math.floor(hs0.length * 0.75)];
+  const hs0 = longRows.map((r) => r.h).sort((a, b) => a - b); let H = opt.H || hs0[Math.floor(hs0.length * (opt.Hq || 0.75))];
   /* A page that is mostly footnote (a chapter opening with a long note) has the NOTES' size as its commonest
      row height; the book's body size, measured over the full pages, is the floor. */
+  /* `Hq` (Dec 2026, Custine) is the quantile of the long rows' heights taken as the page's body size: 0.75 by
+     default; Custine's Toronto boxes run tall on a quarter of the rows, which made the body rows "small", so 0.5. */
   if (opt.Hglob && H < opt.Hglob * 0.9) H = opt.Hglob;
+  /* `argument` (Custine): a chapter's opening page carries a dozen rows of the argument in small capitals, set on
+     their own measure; read with the body they moved the column's left edge, and every row's first word fell into the
+     margin. The column is found from the full-size rows. */
+  const colRows0 = opt.argument ? longRows.filter((r) => r.h >= H * 0.75) : longRows;
+  const colRows = colRows0.length >= 3 ? colRows0 : longRows;
   rows = rows.filter((r) => r.h >= H * 0.45 || /[A-Za-z]{2}/.test(r.ws.map((w) => w.t).join("")) && r.h >= H * 0.3);
   // column: right edge = median x1 of the long rows, after removing margin words estimated from the page centre
-  const x1s = longRows.map((r) => r.ws.filter((w) => w.x1 < p.w * 0.97)).filter((a) => a.length).map((a) => a[a.length - 1].x1);
+  const x1s = colRows.map((r) => r.ws.filter((w) => w.x1 < p.w * 0.97)).filter((a) => a.length).map((a) => a[a.length - 1].x1);
   let R = med(x1s);
   // lower bound on the column's right: use 60th percentile of row ends that are near R
-  const x0s = longRows.map((r) => r.ws[0].x0);
+  const x0s = colRows.map((r) => r.ws[0].x0);
   let L = med(x0s);
   const gap = H * 0.6;
   const margin = [], out = [];
   // the justified edges: the most populated cluster of row ends / row starts
   const cluster = (vals, prefer) => { let best = null, bc = -1; for (const e of vals) { const c = vals.filter((v) => Math.abs(v - e) <= H * 0.4).length; if (c > bc || (c === bc && (prefer < 0 ? e < best : e > best))) { bc = c; best = e; } } return best; };
-  R = cluster(longRows.map((r) => r.x1), -1);
+  R = cluster(colRows.map((r) => r.x1), -1);
   // a row's end may be a margin word: use, for each row, the last word whose x1 <= cluster+0.4H if one exists
-  L = cluster(longRows.map((r) => r.x0), 1);
+  L = cluster(colRows.map((r) => r.x0), 1);
   // L: rows mostly start at L (unindented); margin words on the left make some starts smaller, indents larger.
-  const st = longRows.map((r) => { const w = r.ws.find((w) => w.x0 >= L - H * 0.4); return w ? w.x0 : r.x0; });
+  const st = colRows.map((r) => { const w = r.ws.find((w) => w.x0 >= L - H * 0.4); return w ? w.x0 : r.x0; });
   L = cluster(st, -1);
-  const en = longRows.map((r) => { const ws = r.ws.filter((w) => w.x1 <= R + H * 0.4); return ws.length ? ws[ws.length - 1].x1 : r.x1; });
+  const en = colRows.map((r) => { const ws = r.ws.filter((w) => w.x1 <= R + H * 0.4); return ws.length ? ws[ws.length - 1].x1 : r.x1; });
   R = cluster(en, 1);
   if (opt.Wpx && Math.abs(L - (R - opt.Wpx)) > H * 1.5) L = R - opt.Wpx;
   for (const r of rows) {
@@ -147,21 +154,30 @@ function pageBody(p, opt = {}) {
     ((out[1].c - out[0].c) > S * 1.3 || capsy(out[0].t) || /W\S{1,3}KS\s+O/i.test(out[0].t) || out[0].h < H * 0.5)) { head = (head ? head + " | " : "") + out.shift().t; }
   // page number alone at the bottom
   if (out.length && /^[\divxlcIVXLC.,'’]{1,5}$/.test(out[out.length - 1].t.replace(/\s/g, "")) && out[out.length - 1].c > p.h * 0.85) drop.push(out.pop().t);
+  // `signature` (Dec 2026, Custine): the printer's gathering mark alone at the foot ("VOL. I. C", "D 4")
+  if (opt.signature && out.length > 1 && opt.signature.test(out[out.length - 1].t.trim()) && out[out.length - 1].c > p.h * 0.8) drop.push(out.pop().t);
   // footnotes: the first row (after at least one body row) that is small and set off by a gap, or small and opening on a marker
   let fi = out.length;
   /* the notes cannot begin above the last full-size row of four words or more (a section head in small capitals
      above body text is not the start of the notes) */
   let lastBig = 0;
   out.forEach((r, i) => { if (r.h >= H * 0.97 && r.ws.length >= 4 && i < out.length - 1 && out[i + 1].h >= H * 0.97) lastBig = i; });
-  for (let i = Math.max(1, lastBig + 1); i < out.length; i++) {
+  /* `smallBody` (Dec 2026, Custine): leaves [[a, b], …] where the BODY is set in the small type — a quoted ballad or
+     fable, an author's note, an appendix — so size says nothing; there the notes begin at a row opening on a mark. */
+  const smallBody = opt.smallBody && opt.smallBody.some(([a, b]) => p.leaf >= a && p.leaf <= b);
+  if (smallBody) { const k = out.findIndex((r, i) => i > 0 && /^[*†‡§]/.test(r.t)); fi = k < 0 ? out.length : k; }
+  else for (let i = Math.max(1, lastBig + 1); i < out.length; i++) {
     const r = out[i];
-    const small = r.h < H * opt.noteRatio;
+    /* `markNote` (Dec 2026, Custine): a note's first row, its mark making the box tall, is not small; a row opening on
+       a mark with a small row under it starts the notes all the same */
+    const small = r.h < H * opt.noteRatio || (opt.markNote && /^[*†‡§]\s*\S*[A-Za-z]{3}/.test(r.t) && (i + 1 >= out.length || out[i + 1].h < H * opt.noteRatio));
     const gapAbove = r.c - out[i - 1].c > S * 1.25;
     if (small && !capsy(r.t) && (gapAbove || i === out.length - 1 || out[i + 1].h < H * opt.noteRatio)) {
       // all following rows mostly small?
       const rest = out.slice(i);
       const nsmall = rest.filter((x) => x.h < H * opt.noteRatio).length;
-      if (nsmall >= rest.length * 0.6) { fi = i; break; }
+      // `markNote`: a marked note of three rows or fewer at the foot is the notes, whatever its boxes' heights
+      if (nsmall >= rest.length * 0.6 || (opt.markNote && rest.length <= 3 && /^[*†‡§]\s*\S*[A-Za-z]{3}/.test(r.t))) { fi = i; break; }
     }
   }
   const notes = out.slice(fi).map((r) => r.t);
@@ -231,16 +247,29 @@ function bookStream(pages, opt) {
         else if (/^[(\[“‘]+$/.test(words[k]) && k < words.length - 1) { words[k + 1] = words[k] + words[k + 1]; words.splice(k, 1); k--; }
       }
       if (!words.length) return;
+      /* `hyphenRun` (Dec 2026, Custine): a scan whose OCR fuses the second half of a word broken at the line end to
+         the next word, with that word's box ("thing more;" at the indent of "more;"), makes the row look indented —
+         a verse line or a new paragraph. A row after a line-end hyphen is a continuation, and the fused token is
+         split at its space. */
+      const afterHyphen = opt.hyphenRun && cur && cur.k === "p" && /[A-Za-z]-$/.test(cur.words[cur.words.length - 1] || "");
+      if (opt.hyphenRun) for (let k = 0; k < words.length; k++) if (/\s/.test(words[k])) { words.splice(k, 1, ...words[k].split(/\s+/).filter(Boolean)); }
       const txt = words.join(" ");
       /* A HEAD is a row set in capitals (eighty per cent of its letters or more) that does not run to the column's
          end, or a centred BOOK / CHAPTER line. Heads are not voted on: the tab's title is the entry's own. */
       const letters = txt.replace(/[^A-Za-z]/g, "");
-      const isHead = (letters.length > 3 && r.short > 1 && letters.replace(/[^A-Z]/g, "").length / letters.length > 0.8) ||
+      const upper = letters.length ? letters.replace(/[^A-Z]/g, "").length / letters.length : 0;
+      /* `argument` (Dec 2026, Custine): each chapter's printed argument, a paragraph of topics in capitals under
+         the CHAP. head, runs to the column's end, so the row rule below reads it as prose; a row in capitals
+         straight after a head is part of the head. And the half-title's centred "THE" is a head. */
+      const prevHead = blocks.length && !cur && blocks[blocks.length - 1].k === "h";
+      const argRow = opt.argument && !afterHyphen && letters.length >= 3 && !(opt.keepHead && opt.keepHead.test(txt)) &&
+        (prevHead && (upper > 0.8 || r.h < b.H * 0.7) || (upper > 0.8 && r.ind > 2 && r.short > 2));
+      const isHead = argRow || (letters.length > 3 && r.short > 1 && letters.replace(/[^A-Z]/g, "").length / letters.length > 0.8) ||
         (/^(BOOK|CHAPTER)\b/i.test(txt) && r.ind > 2) ||
         // a centred line straight after a BOOK / CHAPTER head is its title, whatever case the OCR read it in
         (r.ind > 2 && r.short > 2 && blocks.length && !cur && blocks[blocks.length - 1].k === "h" && opt.headExempt && opt.headExempt.test(blocks[blocks.length - 1].words.join(" ")));
-      const verse = !isHead && ((r.ind >= opt.verseInd && r.short > 1.0) || r.ind >= opt.verseInd + 1.2);
-      const paraStart = !verse && r.ind >= 0.7 && r.ind < opt.verseInd + 1.2;
+      const verse = !isHead && !afterHyphen && ((r.ind >= opt.verseInd && r.short > 1.0) || r.ind >= opt.verseInd + 1.2);
+      const paraStart = !verse && !afterHyphen && r.ind >= 0.7 && r.ind < opt.verseInd + 1.2;
       if (isHead) { flush(); blocks.push({ k: "h", words, leaf: p.leaf }); return; }
       if (verse) {
         if (!cur || cur.k !== "v") flush(), cur = { k: "v", lines: [], words: [], leaf: p.leaf };
@@ -685,6 +714,9 @@ async function ocrVoteBook(BOOK, ctx) {
         const t = b.lines.join(" ");
         if (o.opt.headExempt.test(t)) { cur.needTitle = !/^A GLOSS/i.test(t) && t.replace(/^\s*(?:A PARA\S* \S+ )?(?:BOOK|CHAPTER)\s+\S+\s*/i, "").trim().split(/\s+/).filter(Boolean).length < 2; continue; }
         if (cur.needTitle) { cur.needTitle = false; continue; }
+        // `argument`: the whole argument is part of the chapter's head; the tab carries the entry's title. A head
+        // `keepHead` names (Custine's "NOTE." before his note at a chapter's opening) stays.
+        if (o.opt.argument && !(o.opt.keepHead && o.opt.keepHead.test(b.lines.join(" ")))) continue;
       }
       const prev = cur.parts[cur.parts.length - 1];
       const t = tidy(I.apply(b.lines.join(" ")), o, counts);
