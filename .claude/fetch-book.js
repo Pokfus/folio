@@ -7028,7 +7028,7 @@ const BOOKS = {
     title: "The Song of Roland",
     /* No subtitle. The volume's title page carries none, and the work has no second name — the two
        words are what it has been called in every language for nine hundred years. */
-    author: "Anonymous",
+    author: "Unknown",
     translator: "Charles Kenneth Scott Moncrieff",
     edition: "The Song of Roland, translated by Charles Scott Moncrieff, Chapman & Hall, London, 1919",
     written: "c. 1100",
@@ -7629,7 +7629,7 @@ const BOOKS = {
     /* No subtitle. Thompson's title page reads "The Epic of Gilgamish", with his transliteration of
        the name, and the entry keeps his spelling wherever it quotes his edition — but the book is
        shelved under the spelling every reader will look for. Both are on its own first page. */
-    author: "Anonymous",
+    author: "Unknown",
     translator: "R. Campbell Thompson",
     edition:
       "The Epic of Gilgamish: A New Translation from a Collation of the Cuneiform Tablets in the " +
@@ -8421,7 +8421,7 @@ const BOOKS = {
     title: "Beowulf",
     /* No subtitle. The poem is untitled in its manuscript — it is called Beowulf because Sharon
        Turner and the editors after him named it for its hero, and it has had no other name since. */
-    author: "Anonymous",
+    author: "Unknown",
     translator: "Francis Barton Gummere",
     edition: "The Oldest English Epic, translated by Francis Barton Gummere, Macmillan, New York, 1909",
     written: "c. 700–1000 CE",
@@ -8620,7 +8620,7 @@ const BOOKS = {
   "classic-of-poetry": {
     title: "The Classic of Poetry",
     subtitle: "The Shih King",
-    author: "Anonymous",
+    author: "Unknown",
     translator: "James Legge",
     edition:
       "The Sacred Books of the East, Vol. III: The Sacred Books of China, Part I, " +
@@ -8754,7 +8754,7 @@ const BOOKS = {
   "book-of-documents": {
     title: "The Book of Documents",
     subtitle: "The Shu King",
-    author: "Anonymous",
+    author: "Unknown",
     translator: "James Legge",
     edition:
       "The Sacred Books of the East, Vol. III: The Sacred Books of China, Part I, " +
@@ -9397,7 +9397,7 @@ const BOOKS = {
   "book-of-rites": {
     title: "The Book of Rites",
     subtitle: "The Li Ji",
-    author: "Anonymous",
+    author: "Unknown",
     translator: "James Legge",
     edition:
       "The Sacred Books of the East, Vol. XXVII: The Texts of Confucianism, Part III, " +
@@ -10333,7 +10333,7 @@ const BOOKS = {
     /* No subtitle. It is also called the Elder Edda and the Sæmundar Edda, and both are said in the
        front matter; putting either on the banner would assert a name the book itself never had —
        the second of them being an attribution modern scholarship rejects outright. */
-    author: "Anonymous",
+    author: "Unknown",
     translator: "Henry Adams Bellows",
     edition:
       "The Poetic Edda, translated by Henry Adams Bellows, " +
@@ -17707,7 +17707,7 @@ const BOOKS = {
   "rigveda": {
     title: "The Rigveda",
     subtitle: "ऋग्वेदः",
-    author: "Anonymous",
+    author: "Unknown",
     translator: "Ralph T. H. Griffith",
     edition:
       "The Hymns of the Rigveda, translated with a popular commentary, second edition, " +
@@ -19720,7 +19720,7 @@ const BOOKS = {
   "russian-primary-chronicle": {
     title: "The Russian Primary Chronicle",
     subtitle: "The Tale of Bygone Years",
-    author: "Anonymous",
+    author: "Unknown",
     translator: "Samuel Hazzard Cross",
     edition: "Harvard Studies and Notes in Philology and Literature, vol. 12, Harvard University Press, Cambridge, Mass., 1930, pp. 136–320",
     /* A RANGE, on Cross's own account of the redactions (Introduction, pp. 90–91, after Shakhmatov): a
@@ -20017,7 +20017,7 @@ const BOOKS = {
   "novgorod-chronicle": {
     title: "The Chronicle of Novgorod",
     subtitle: "1016–1471",
-    author: "Anonymous",
+    author: "Unknown",
     translator: "Robert Michell and Nevill Forbes",
     edition: "Camden Third Series, vol. 25, Offices of the Royal Historical Society, London, 1914, pp. 1–221",
     /* A RANGE, on A. A. Shakhmatov's account of the text printed in this volume (pp. xxxvii–xli): the
@@ -20851,7 +20851,7 @@ const BOOKS = {
 
   "anglo-saxon-chronicle": {
     title: "The Anglo-Saxon Chronicle",
-    author: "Anonymous",
+    author: "Unknown",
     translator: "J. A. Giles",
     edition: "Edited from the translation in Monumenta Historica Britannica and other versions, new edition, G. Bell and Sons, London, 1914",
     written: "c. 890–1154 CE",
@@ -20947,7 +20947,7 @@ const BOOKS = {
        England …") and he did not write it: it is a settlement drafted between the king's side and the
        rebel barons, with Stephen Langton among the mediators, and no drafter is named in it. So it is
        shelved as the Song of Roland and the Gilgamesh are, and keyed by its id for its colour. */
-    author: "Anonymous",
+    author: "Unknown",
     translator: "William Sharp McKechnie",
     edition:
       "Magna Carta: A Commentary on the Great Charter of King John, with an Historical Introduction, " +
@@ -22472,7 +22472,7 @@ const BOOKS = {
        tradition's attributions (Moses, David, Solomon, the evangelists, Paul) cover only part of it and
        are argued over for most of what they cover. So it is shelved as the Rigveda and the Epic of
        Gilgamesh are, and its colour keys on its id. */
-    author: "Anonymous",
+    author: "Unknown",
     /* The translators are a company of about fifty scholars, not one name, so the byline names them
        as a body, as the Summa's names the English Dominicans. */
     translator: "the King James translators",
@@ -22579,7 +22579,7 @@ const BOOKS = {
        one thing about it that its readers most deny; library catalogues enter it under its title. So it
        is shelved as the King James Bible is, and its colour keys on its id. The front matter says who
        received it and how it was gathered. */
-    author: "Anonymous",
+    author: "Unknown",
     translator: "Marmaduke Pickthall",
     edition: "The Meaning of the Glorious Koran: An Explanatory Translation, London, 1930 — the printed text, " +
       "restored from scans of it over Project Gutenberg's transcription (eBook #16955)",
@@ -24113,7 +24113,7 @@ const BOOKS = {
   "book-of-the-dead": {
     title: "The Book of the Dead",
     subtitle: "According to the Theban Recension",
-    author: "Anonymous",
+    author: "Unknown",
     translator: "E. A. Wallis Budge",
     edition: "Egyptian Literature, The World's Great Classics, The Colonial Press, New York, 1901",
     written: "c. 1550–50 BCE",
@@ -25795,7 +25795,7 @@ const BOOKS = {
   "petrie-egyptian-tales": {
     title: "Egyptian Tales",
     subtitle: "Translated from the Papyri · First Series, IVth to XIIth Dynasty",
-    author: "Anonymous",
+    author: "Unknown",
     translator: "W. M. Flinders Petrie",
     edition: "Egyptian Tales, Translated from the Papyri, First Series, ed. W. M. Flinders Petrie, " +
       "Methuen, London, second edition, 1899 (first published 1895)",

@@ -133,7 +133,7 @@ for (const b of BOOKS) {
   if (TRADITIONS.indexOf(b.tradition) < 0) fail(id, "`tradition` is " + JSON.stringify(b.tradition) + " — the Library's filters need one of: " + TRADITIONS.join(" | "));
   if (FORMS.indexOf(b.form) < 0) fail(id, "`form` is " + JSON.stringify(b.form) + " — the Library's filters need one of: " + FORMS.join(" | "));
   if (typeof b.year !== "number") fail(id, "the row has no numeric `year` — the Date order has nothing to sort it by");
-  if (!colour[b.author === "Anonymous" ? id : b.author]) fail(id, "no BOOK_AUTHOR_COLOR row for " + JSON.stringify(b.author === "Anonymous" ? id : b.author) + " — the tile falls back to the generic indigo");
+  if (!colour[b.author === "Unknown" ? id : b.author]) fail(id, "no BOOK_AUTHOR_COLOR row for " + JSON.stringify(b.author === "Unknown" ? id : b.author) + " — the tile falls back to the generic indigo");
   if (typeof t.intro !== "string" || t.intro.length < 200) fail(id, "the book ships no About essay (`intro`)");
   // chapters
   const ch = t.chapters || [];

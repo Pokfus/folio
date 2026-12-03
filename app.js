@@ -13563,9 +13563,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   "Adam Smith": "#720039",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
-     row above for why — "Anonymous" is not an author two books can share. */
+     row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
   const bookColor = (b) =>
-    BOOK_AUTHOR_COLOR[b.author === "Anonymous" ? b.id : b.author] || "var(--indigo)";
+    BOOK_AUTHOR_COLOR[b.author === "Unknown" ? b.id : b.author] || "var(--indigo)";
 
   const BOOKS = [
     {
@@ -14704,7 +14704,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       title: "Beowulf",
       /* No subtitle. The poem is untitled in its manuscript and has been called Beowulf, after its
          hero, since its first editors named it; there is no second name to carry. */
-      author: "Anonymous",
+      author: "Unknown",
       /* THE DATE IS THE OPEN QUESTION OF THE FIELD, and the shelf still needs one number to sort on.
          Only the manuscript is fixed, at about the year 1000; when the poem behind it was composed has
          been argued from its language, its metre and its politics for two centuries, with answers
@@ -15263,7 +15263,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       title: "The Song of Roland",
       /* No subtitle: the volume's title page carries none, and the work has had these three words
          for its name in every language for nine hundred years. */
-      author: "Anonymous",
+      author: "Unknown",
       written: "c. 1100",
       /* The poem is conventionally put around 1100 — argued from its language and from what it seems
          to know of the First Crusade, not stated anywhere by the text — and the Oxford manuscript
@@ -15325,7 +15325,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* No subtitle. Thompson's title page spells the name "Gilgamish" and the entry keeps his
          spelling wherever it quotes his edition, but the book is shelved under the spelling a reader
          will look for. Both are on its own first page. */
-      author: "Anonymous",
+      author: "Unknown",
       written: "c. 1200 BCE",
       /* The twelve-tablet version translated here was assembled around 1200 BCE out of Sumerian poems
          already six or seven centuries older, and the copies it is read from were written later
@@ -15445,7 +15445,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       id: "classic-of-poetry",
       title: "The Classic of Poetry",
       subtitle: "The Shih King",
-      author: "Anonymous",
+      author: "Unknown",
       /* The poems were composed over some four centuries by people whose names are not recorded, and
          the tradition that Confucius selected them from a larger body is a tradition rather than a
          fact. `written` says the span; `year` is the single number a shelf that sorts by date must
@@ -15512,7 +15512,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       id: "book-of-documents",
       title: "The Book of Documents",
       subtitle: "The Shu King",
-      author: "Anonymous",
+      author: "Unknown",
       /* The documents are speeches and charges set down by scribes whose names are not recorded, and
          the tradition that Confucius compiled them is a tradition rather than a fact. `written` gives
          the span the genuinely ancient layer covers; `year` is the single number a shelf that sorts
@@ -15569,7 +15569,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       id: "book-of-rites",
       title: "The Book of Rites",
       subtitle: "The Li Ji",
-      author: "Anonymous",
+      author: "Unknown",
       /* Forty-six treatises by many hands, gathered under the Han out of Warring States material and
          edited into this collection in the first century BCE. The tradition names Tâi Shăng as the
          compiler, which is a tradition rather than a fact and is not asserted here. `written` gives
@@ -15690,7 +15690,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          putting either on the banner would assert a name the book never had — the second being an
          attribution to a twelfth-century priest that no modern editor defends. Both are explained in
          the front matter, which is where a naming quarrel belongs. */
-      author: "Anonymous",
+      author: "Unknown",
       /* THE DATE IS THIRTY-FIVE OPEN QUESTIONS RATHER THAN ONE, which is worse than the usual case of
          a single undated work: a collection is only as datable as its parts, and these were made by
          different hands over something like three centuries. The one fixed point is the manuscript,
@@ -16338,7 +16338,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       id: "rigveda",
       title: "The Rigveda",
       subtitle: "ऋग्वेदः",
-      author: "Anonymous",
+      author: "Unknown",
       /* A composite of many hands over centuries, and the dating is argued at both ends. `year` is
          the single number the shelf's date sort needs and is the early end of the usual range (Nov 2026,
          on request); the prose carries the hedge, which is where a contested date belongs. */
@@ -17304,7 +17304,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* NO AUTHOR TO NAME. The charter speaks in John's voice and he did not write it: it is a
          settlement between the king's side and the rebel barons, and no drafter is named in it. So it is
          shelved as the Song of Roland is, and its colour keys on its id. */
-      author: "Anonymous",
+      author: "Unknown",
       // the date the charter gives itself, at its foot: Runnymede, 15 June, the seventeenth year of John
       written: "1215",
       year: 1215,
@@ -17582,7 +17582,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       id: "anglo-saxon-chronicle",
       title: "The Anglo-Saxon Chronicle",
       /* Annals kept by many anonymous hands, so the colour row keys on the id — see song-of-roland. */
-      author: "Anonymous",
+      author: "Unknown",
       /* Begun in Alfred's reign around 890, the last entry written at Peterborough in 1154. `year` is
          the start, the single number the shelf's date sort needs; the span is in `written`. */
       written: "c. 890–1154 CE",
@@ -17679,7 +17679,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* ANONYMOUS, as Beowulf and the Song of Roland are: the old ascription to Nestor is doubted, and the
          prior Sylvester, who signs the redaction translated here in 1116, says that he wrote the book
          out, not that he composed it. Keyed for colour by id — see bookColor. */
-      author: "Anonymous",
+      author: "Unknown",
       /* A RANGE: a first compilation of 1111 and Sylvester's redaction of 1116, on Cross's account of the
          redactions after Shakhmatov. The key is the first compilation's year, the early end. */
       written: "c. 1111–1116",
@@ -17749,7 +17749,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       subtitle: "1016–1471",
       /* ANONYMOUS, kept by many hands at the archbishop's court and in the city's churches. Keyed for
          colour by id — see bookColor. */
-      author: "Anonymous",
+      author: "Unknown",
       /* A RANGE, on Shakhmatov's account of the text in this volume: the Synodal transcript copied about
          1330, the Commission transcript rearranged in the 1450s. The key is the earlier of the two. */
       written: "c. 1330–1450s",
@@ -17818,7 +17818,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       subtitle: "The Holy Bible, Authorized Version, 1611",
       /* Many hands over more than a thousand years; tradition's attributions cover only part of it.
          Shelved as the Rigveda is, and keyed for colour by id — see bookColor. */
-      author: "Anonymous",
+      author: "Unknown",
       /* The span the books were written in, hedged at both ends: the oldest poetry may be older, and the
          latest piece is the last two chapters of 2 Esdras, usually put in the third century CE. */
       written: "c. 1000 BCE – c. 300 CE",
@@ -17973,7 +17973,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       subtitle: "The Meaning of the Glorious Koran",
       /* Muslims hold it to be God's word revealed to Muhammad, not a book he wrote, and catalogues enter it
          under its title; so it is shelved as the King James Bible is, and keyed for colour by id. */
-      author: "Anonymous",
+      author: "Unknown",
       // the years of the revelation as Islamic tradition dates them; the sort key is the first year of the span
       written: "c. 610–632 CE",
       year: 610,
@@ -18429,7 +18429,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       id: "book-of-the-dead",
       title: "The Book of the Dead",
       subtitle: "According to the Theban Recension",
-      author: "Anonymous",
+      author: "Unknown",
       /* The spells were copied into tombs from the start of the New Kingdom to the Roman conquest; the papyri
          Budge translates from here are mostly of the New Kingdom (Nu, Ani, Nebseni), a few Ptolemaic (Lepsius's
          Turin papyrus). `year` is the start of that span, the one number the shelf's sort needs. */
@@ -18882,7 +18882,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       id: "petrie-egyptian-tales",
       title: "Egyptian Tales",
       subtitle: "Translated from the Papyri · First Series, IVth to XIIth Dynasty",
-      author: "Anonymous",
+      author: "Unknown",
       /* The papyri are Middle Kingdom or a little later (the Westcar copy is the latest); Petrie set the tales
          in the Fourth to the Twelfth Dynasty, which the subtitle keeps as his. `year` is the date sort's one
          number; the prose carries the range. */
