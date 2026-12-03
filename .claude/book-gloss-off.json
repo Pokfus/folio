@@ -769,6 +769,18 @@
    "offIn": [
    ]
   },
+  "faxian-buddhistic-kingdoms": {
+   "off": [
+    ["Middle_Kingdom_of_Egypt", "'what we should call the Middle Kingdom' — Faxian's name for Central India, not Egypt's"],
+    ["Tao", "'Tao-ching' — one of Faxian's fellow monks, not the Way"],
+    ["Desert", "'the Sandy Desert' — the desert west of Tun-huang the pilgrims crossed, a proper name, not the general entry"],
+    ["Council", "'the first Great Council' — the Buddhist council after the Buddha's death, not a city's standing council"],
+    ["Onion", "'the Onion mountains' — the Ts'ung-ling (the Pamirs), not the vegetable"],
+    ["Charcoal", "'the Charcoal tope' — a stupa over the ashes of the Buddha's pyre, not the fuel"],
+    ["Brahmana", "'Sramanas … Brahmanas' — the Brahmans, a class of men, not the Vedic prose texts"],
+    ["Dharma", "'Dharma-vivardhana', 'Dharma-gupta' — parts of personal names"]
+   ]
+  },
   "turner-frontier": {
    "off": [
     ["Palatine_Hill", "'the Palatine Germans' — the Rhineland Palatinate, not the Roman hill"],

@@ -4035,6 +4035,38 @@ Counted on every run (`JEFF`). Re-run after touching: `node .claude/fetch-book.j
 --skip-original` (29 fetches) and check `jefferson: {"tables":34,"zipped":2,"spacers":8,"flattened":45,"stacked":4,
 "nested":1,"lines":10,"braces":56,"markers":9}`.
 
+## `prep: "faxian"` — Legge's Faxian, notes in round brackets and characters the transcription lost (Dec 2026)
+
+Wikisource's *Record of the Buddhistic Kingdoms* is Giles's translation (1877), not Legge's, so the text is Project
+Gutenberg 2124 (the 1886 Clarendon edition; PGLAF's mirror, gutenberg.org answered 503). `faxianPrep` rewrites it for
+`extractPgChapters`, every count throwing on a mismatch:
+- **40 divisions**, the chapters only (Legge's Preface, Introduction and the half-title go). Each `<h2>` ("CHAPTER
+  I.<br />FROM CH’ANG-GAN …") is read as the run I..XL and dropped; `titleOf` holds Legge's titles in title case.
+- **Notes are typed, not linked**: "(N)" in a text paragraph, "(N) …" as a `<p class="footnote">` under a centred
+  "NOTES". Legge prints one note's figure at two or three places when it covers them all (the scan has them so), so a
+  figure may repeat but never skip or go back, and every note must be cited: 413 notes, 428 markers. The printing
+  numbers notes by the page; the transcriber renumbered them by the chapter. **Chapter VI's "Tushita" marker is
+  missing** from the transcription; placed off the scan (archive.org `recordofbuddhist00fahsuoft`, p. 25) and the two
+  after it renumbered.
+- **The Chinese characters of Legge's notes were never transcribed**: Gutenberg prints `{.}` for each, 191, all in the
+  notes. Each run becomes one `[Chinese]` (counted) and the About page says so. The scan's characters are legible
+  (pp. 25, 30 were looked at), so they could be restored by reading the page images — not done; a guess is not a reading.
+  One Greek phrase typed in Latin letters in braces (chapter IX, note 1) is replaced by the printing's Greek.
+- The CRLF file is normalised first; the entity pass stops at Gutenberg's END line (its licence uses `&bull;`).
+
+Re-run after touching: `node .claude/fetch-book.js faxian-buddhistic-kingdoms` (reads the cache; check "40 divisions,
+413 notes (428 markers …)" and no warnings), then `node .claude/book-emend.js --apply faxian-buddhistic-kingdoms`.
+
+## `carryHeadNotes` — a footnote marker on a dropped chapter title (Dec 2026, the Classic of Filial Piety)
+
+Legge's Hsiâo King hangs a note off the printed title of chapters 7 and 9. `dropHeads` removes a head
+whole, so the marker went with it and the note sat in the fold with nothing opening it. `carryHeadNotes:
+true` carries every marker of a dropped head onto the opening of the chapter's first paragraph — the
+Summa's `takeMarkers` / `plant` rule, in the shared `dropHeads` loop. It is opt-in, so no book imported
+before it changes on a re-import. The book's own entry also shows the cheap way to drop a title block:
+its `dropHeads` are built from the same `HSIAO_TITLES` table `titleOf` reads, so only those exact lines
+can go. A re-run after editing `dropHeads` needs `--force`: the chapter cache holds the cleaned text.
+
 ## `layout: "taote"` — Legge's Tao Te Ching in one plain-text Gutenberg file (Dec 2026)
 
 `extractTaote`. **Wikisource was measured and refused**: its only Legge text (`Tâo Teh King`, a typed page) is not the

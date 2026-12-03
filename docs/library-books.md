@@ -2841,3 +2841,16 @@ book added later will meet the same traps.
   (~1.37 MB, **all 124 letters**, 1,065 translator notes — completed Aug 2026 on request; it was 65 and
   ~445 KB). The size is why the split exists: it is nearly as large as every eagerly-loaded file put
   together, and a visitor who never opens the book pays none of it.
+
+## Asked for and not shelved
+
+- **Sun Yat-sen, *The Three Principles of the People* (三民主義)** — asked for Dec 2026, parked on request. The one
+  public-domain English is **Frank W. Price's translation (Shanghai, 1927; US public domain as pre-1929 publication,
+  Price d. 1974)**, and no copy this session could reach holds it: en.wikisource has no transcription (Author:Sun
+  Yat-sen lists none), Gutenberg has only Linebarger's *Political Doctrines of Sun Yat-sen* (an exposition, not the
+  text), and the Internet Archive's copies (Chungking 1943, Taipei 1970, `bwb_` reprints) are lending-only. Commons'
+  `File:San min chu i.pdf` (1951) is **Azinar Ibrahim's Indonesian translation made from Price**, not English.
+  HathiTrust (the likeliest full-view 1927 scan) answers a cloud session with a Cloudflare challenge. The Chinese is
+  complete on zh.wikisource (`三民主義`: `自序` and sixteen lectures, `民族主義` / `民權主義` / `民生主義第N講`). To shelve
+  it: the owner supplies a scan of Price's 1927 printing, read by OCR (`layout: "ocrvote"` territory), the Chinese as
+  the original column.
