@@ -13613,6 +13613,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Ibn Battuta): this dark mulberry stands 11.7 from its nearest, Plato, 24.3 from the nearest companion, Ashoka,
      and reads 7.04:1 on the tightest light paper. */
   "Megasthenes": "#631B4E",
+  /* Dec 2026, adding Thus Spake Zarathustra: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 119 inks
+     above: this deep blue stands 11.6 from its nearest, Herodotus, and reads 4.65:1 on the tightest light paper
+     (#CBC9BF). THE EURIPIDES TEST: the philosophers read beside Nietzsche stand off — Kant 26.3, Seneca 29.3. */
+  "Friedrich Nietzsche": "#0051A5",
+  /* Dec 2026, adding Malthus's Essay on the Principle of Population: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma
+     18–85, 4.5:1 on the tightest light paper, #DAD8CF), maximising the CIE76 distance from the 120 inks above (the blue
+     first taken here was 4.1 from Nietzsche's, placed the same day). THE EURIPIDES TEST: held 19 or more from the books
+     read beside it (Smith, Locke, Darwin): this violet stands 12.0 from its nearest, Martin Luther, 43.2 from Smith,
+     58.1 from Locke, 83.6 from Darwin, and reads 4.63:1. */
+  "Thomas Robert Malthus": "#962E9D",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -18959,6 +18970,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "Johannes_Gutenberg", "Psychology", "Comparative_psychology", "Unconscious_mind"],
     },
     {
+      id: "nietzsche-zarathustra",
+      title: "Thus Spake Zarathustra",
+      subtitle: "A Book for All and None",
+      author: "Friedrich Nietzsche",
+      written: "1883–1885",
+      year: 1883,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Philosophy",
+      translator: "Thomas Common",
+      edition: "Thomas Common's translation, first published in Oscar Levy's edition of The Complete Works of Friedrich Nietzsche, 1909",
+      /* No limit to state: Nietzsche died in 1900 and Common in 1919. Förster-Nietzsche's introduction and
+         Ludovici's notes (he died in 1971) are left out. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Friedrich Nietzsche died in 1900 and his translator, Thomas Common, in 1919; " +
+        "Common's translation was first published in 1909. The text is Project Gutenberg's transcription of it. " +
+        "Elisabeth Förster-Nietzsche's introduction and Anthony M. Ludovici's notes, printed with it there, are not included.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/1998",
+      /* NO `origLang`: no German column. Eighty-one sections — the Prologue and the eighty discourses — so a
+         tab's number runs one ahead of the discourse's, whose Roman numeral opens each title (Thorndike's
+         arrangement). */
+      chapterWord: "Section",
+      count: 81,
+      total: 81,
+      parts: [
+        { n: 1, label: "First Part", note: "The Prologue and 22 discourses — the Superman, the three metamorphoses" },
+        { n: 2, label: "Second Part", note: "22 — the Happy Isles, the songs, self-surpassing" },
+        { n: 3, label: "Third Part", note: "16 — the vision and the enigma, the eternal return, the seven seals" },
+        { n: 4, label: "Fourth and Last Part", note: "20 — the higher men in Zarathustra's cave" },
+      ],
+    },
+    {
       id: "petrie-egyptian-tales",
       title: "Egyptian Tales",
       subtitle: "Translated from the Papyri · First Series, IVth to XIIth Dynasty",
@@ -20039,6 +20083,32 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* NO `origLang`: the book is English. Twenty sections — Locke's Preface to the Two Treatises, then the
          nineteen chapters of the Second — so a tab's number runs one ahead of the chapter's, whose Roman numeral
          opens each title. */
+      chapterWord: "Section",
+      count: 20,
+      total: 20,
+    },
+    {
+      id: "malthus-population",
+      title: "An Essay on the Principle of Population",
+      subtitle: "As It Affects the Future Improvement of Society, with Remarks on the Speculations of Mr. Godwin, M. Condorcet, and Other Writers",
+      author: "Thomas Robert Malthus",
+      written: "1798",
+      year: 1798,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "The first edition, printed for J. Johnson, London, 1798",
+      /* No limit to state: published in 1798, its author dead since 1834. Gutenberg's ebook 4239, the first
+         edition's text. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Thomas Robert Malthus published An Essay on the Principle of Population in London " +
+        "in 1798 and died in 1834, so it has never been in copyright anywhere since. The text is Project Gutenberg's " +
+        "transcription of the first edition of 1798.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/4239",
+      /* NO `origLang`: the book is English. Twenty sections — the Preface, then the nineteen chapters — so a tab's
+         number runs one ahead of the chapter's. */
       chapterWord: "Section",
       count: 20,
       total: 20,
