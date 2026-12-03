@@ -244,7 +244,14 @@ async function build() {
       if (f.stretch) lines.push("  font-stretch: " + f.stretch.trim() + ";");
       lines.push("  font-display: swap;");
       lines.push("  src: url('fonts/" + f.local + "') format('woff2');");
-      if (f.range) lines.push("  unicode-range: " + f.range.trim() + ";");
+      /* THE LATIN SUBSET GIVES UP THE THREE COMBINING MARKS (Dec 2026, on request: "the pinyin 'xī' displays both
+         the tone line and the dot of the i"). Google lists U+0304, U+0308 and U+0329 in BOTH the latin and the
+         latin-ext range. Chromium matches a precomposed letter the latin file lacks (ī, ǖ) by its decomposition,
+         i + U+0304, which the latin range then covers entirely — and the latin face, declared last, wins — so it
+         drew a dotted i with a loose macron instead of latin-ext's own ī. Dropping the marks here sends those
+         letters to latin-ext, which carries both the letter and the marks. */
+      const range = f.range && f.subset === "latin" ? f.range.replace(/,\s*U\+0304, U\+0308, U\+0329/, "") : f.range;
+      if (range) lines.push("  unicode-range: " + range.trim() + ";");
       lines.push("}");
       return "/* " + f.family + " — " + f.subset + " */\n" + lines.join("\n");
     })

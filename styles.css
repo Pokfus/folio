@@ -2065,6 +2065,9 @@ body.no-tts .ans-cn .ac-say{display:none;}
 .mc-scope button.on{background:var(--ink); color:var(--card);}
 /* at night the chosen half is the relief button's pressed look (.mc-relief[aria-pressed="true"]), not a slab of near-white ink (2026-11-19, on request) */
 .night .mc-scope button.on{background:var(--card); color:var(--indigo); box-shadow:inset 0 0 0 1px var(--indigo);}
+/* the halves round their own outer corners to the frame's inner radius (8px less the 1px border), so the chosen half's inset ring follows the curve instead of being shaved off by the frame's overflow:hidden (Dec 2026, on request) */
+.mc-scope button:first-child{border-radius:7px 0 0 7px;}
+.mc-scope button:last-child{border-radius:0 7px 7px 0;}
 .mc-scope button:focus-visible{outline:2px solid var(--accent, #b8862b); outline-offset:-2px;}
 .map-card.mc-loading .mc-scope, .map-card.mc-failed .mc-scope, .map-card.mc-plain .mc-scope{display:none;}
 .mc-btn{
@@ -3132,7 +3135,7 @@ body.night .gshare-text{background:#ffffff0d;}
    Home/End all come from the browser. The two `.wy-out` bands are the spans a wrong guess has ruled out:
    they stay DRAWN rather than being cut off the rail, so the scale never changes under the reader between
    one guess and the next — only the reachable part of it does. */
-.wy-events{list-style:none; margin:0 0 22px; padding:0; display:flex; flex-direction:column; gap:9px;}
+.wy-events{list-style:none; margin:0 0 22px; padding:0; display:flex; flex-direction:column; gap:16px;}  /* 16px, not 9 (Dec 2026, on request: "put a little spacing between each event in the list"), now a clue may run to two or three lines */
 .wy-events li{display:flex; align-items:baseline; gap:11px; font-family:var(--serif); font-size:calc(17px * var(--fs)); line-height:1.4; color:var(--ink);}
 .wy-dot{flex:none; width:7px; height:7px; border-radius:99px; background:var(--tile, var(--indigo)); opacity:.75;}
 .wy-rail{background:var(--card); border:1px solid var(--rule); border-radius:14px; box-shadow:var(--shadow-md); padding:20px 22px 16px; margin-bottom:16px;}
@@ -9624,6 +9627,32 @@ body[data-theme="carnelian"].night .collection-deco{
 .card-example .ex-table td.ex-f{background:#d6453d33; color:inherit; font-weight:600;}
 .card-example .ex-table th,.card-example .ex-table td{border:1px solid var(--rule); padding:6px 14px; text-align:center;}
 .card-example .ex-table th{font-weight:600; color:var(--indigo); background:var(--indigo-wash);}
+/* THE OVERVIEW OF A BATTLE OR A WAR (Dec 2026; see cardOverviewHTML in app.js): between the answer box and the
+   Background. The two sides are ONE two-column grid filled row by row, so a subsection on the left always stands
+   level with the same subsection on the right however long either list runs; each side keeps a thin rule in its own
+   colour down its inner edge (the victors' green and the losers' red of a war window would claim an outcome the
+   block does not state, so the two are the site's two neutral inks). The treaty and the consequences span both. */
+.card-overview{margin:0 0 22px; padding:13px 16px 12px; border:1px solid var(--rule); border-radius:10px; background:var(--card); font-size:calc(11.5px * var(--fs));   /* the date line's size (.dt-v), on request 2026-12-03 */}
+.card-overview > .label{display:block; margin-bottom:9px;}
+.ov-sides{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:18px;}
+.ov-name{font-family:var(--display); font-weight:600; font-size:calc(13px * var(--fs)); line-height:1.25; color:var(--ink); padding:0 0 7px 10px;}
+.ov-l{border-left:3px solid var(--indigo);}
+.ov-r{border-left:3px solid var(--zh);}
+.ov-cell{display:flex; flex-direction:column; gap:2px; padding:6px 0 7px 10px; border-top:1px solid var(--rule);}
+.ov-k{font-family:var(--mono); font-size:calc(9px * var(--fs)); letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint);}
+.ov-v{line-height:1.45; color:var(--ink); overflow-wrap:anywhere;}
+.ov-full{display:flex; flex-direction:column; gap:2px; margin-top:10px; padding-top:9px; border-top:1px solid var(--rule);}
+/* flags before the states' names, the share bars under Troops and Casualties (2026-12-03) */
+.ov-st{display:flex; align-items:center; gap:6px; line-height:1.4;}
+.ov-st + .ov-st{margin-top:3px;}
+.ov-flag{flex:none; width:auto; height:calc(11px * var(--fs)); max-width:calc(22px * var(--fs)); border-radius:2px; box-shadow:0 0 0 1px var(--rule); cursor:zoom-in; object-fit:contain;}
+.ov-v sup.fn{margin-left:1px;}
+.ov-bar{grid-column:1 / -1; display:flex; align-items:center; gap:8px; padding:2px 0 8px;}
+.ov-bar-n{flex:none; min-width:3.2ch; font-family:var(--mono); font-size:calc(10.5px * var(--fs)); color:var(--ink-faint); text-align:center;}
+.ov-bar-track{flex:1; display:flex; height:8px; border-radius:4px; overflow:hidden; background:var(--zh);}
+.ov-bar-l{display:block; height:100%; background:var(--indigo); border-right:2px solid var(--card);}
+.ov-bar-r{flex:1;}
+@media (max-width:420px){ .ov-sides{column-gap:10px;} .card-overview{padding:12px 12px 10px;} .ov-cell,.ov-name{padding-left:8px;} }
 .leadsto{margin-top:18px;}
 .lt-list{list-style:none; margin:8px 0 0; padding:0; display:flex; flex-direction:column; gap:2px;}
 .lt-row{margin:0;}
@@ -10212,6 +10241,37 @@ button.rv-week:hover .rvw-day:not(.rvw-heavy):not(.rvw-zero) b{background:color-
 body.night .games-sec .game-tile.done .gt-check, body.night .games-sec .game-tile.won .gt-seal{color:var(--paper);}
 .games-sec .game-tile .gt-check svg, .games-sec .game-tile .gt-seal-face svg{width:12px; height:12px; display:block;}
 .games-sec .game-tile .gt-seal-face{color:inherit; filter:none;}
+/* …AND SINCE DEC 2026 A FINISHED GAME WEARS A FINISHED DECK'S LOOK, NOT A CHIP (on request: "when a minigame has
+   been played, its banner appears with a chip on the right and a highlighted circle on the left. Instead, give them the
+   same completion style (= green hue and checkmark) as completed decks and collections (with a gold variant for
+   perfected games)"). So this is `.active-deck.dk-done` / `.dk-won` transposed back onto the tile: the green or gold
+   (`--gt-accent`, already re-set by `.game-tile.done` / `.won`) washes in from the left at the deck row's 30% (22% at
+   night) and stands in the left bar, the icon takes it with NO disc behind it, and a large faint tick is drawn at the
+   right as a watermark the row is read across — the deck row's own mask, opacity .18 (.30 gold). The pill is gone;
+   its mark is clipped to 1px again rather than hidden, since its aria-label is the only thing that SAYS the state. The
+   rules above stay as the history of the chip; these win by coming later at the same or higher specificity. */
+.games-sec .game-tile.done, .games-sec .game-tile.won{
+  background:linear-gradient(105deg, color-mix(in srgb, var(--gt-accent) 30%, transparent), transparent 64%) var(--card);
+}
+body.night .games-sec .game-tile.done, body.night .games-sec .game-tile.won{
+  background:linear-gradient(105deg, color-mix(in srgb, var(--gt-accent) 22%, transparent), transparent 64%) var(--card);
+}
+.games-sec .game-tile.done .gt-glyph, .games-sec .game-tile.won .gt-glyph{background:none; color:var(--gt-accent);}
+.games-sec .game-tile.done .gt-title, .games-sec .game-tile.won .gt-title{color:color-mix(in srgb, var(--gt-accent) 40%, var(--ink));}
+.games-sec .game-tile.done .gt-check, .games-sec .game-tile.won .gt-seal{
+  position:absolute; width:1px; height:1px; min-width:0; padding:0; border:0; overflow:hidden;
+  clip-path:inset(50%); background:none; box-shadow:none;
+}
+.games-sec .game-tile.done .gt-check::after, .games-sec .game-tile.won .gt-seal::after{content:none;}
+.games-sec .game-tile.done .gt-face::after, .games-sec .game-tile.won .gt-face::after{
+  display:block; content:""; position:absolute; z-index:0; pointer-events:none;
+  left:auto; bottom:auto; right:18px; top:50%; transform:translateY(-50%); width:auto; height:152%; aspect-ratio:1;
+  background:var(--gt-accent); opacity:.18;
+  -webkit-mask:var(--gt-tick) no-repeat center/contain; mask:var(--gt-tick) no-repeat center/contain;
+}
+.games-sec .game-tile.won .gt-face::after{opacity:.30;}
+.games-sec .game-tile.done .gt-glyph, .games-sec .game-tile.won .gt-glyph,
+.games-sec .game-tile.done .gt-body, .games-sec .game-tile.won .gt-body{position:relative; z-index:2; top:auto; right:auto;}
 /* reading beside the week */
 .home-two{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
 /* DESIGN D3 (2026-11-13, on request; docs/mockups/home-week-placement): on a tablet and a desktop the Today / This week box is a row of

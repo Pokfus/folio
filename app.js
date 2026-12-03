@@ -476,7 +476,7 @@
      Keep this list in step with EXTRA_FIELDS in .claude/card-io.js — split-cards.js --check slices
      this declaration out by text and fails if the two have drifted, because a field app.js expects
      lazily and the splitter leaves eager is a field that ships twice. */
-  const CARD_EXTRA_FIELDS = ["abstract", "sources", "why", "quote", "image", "wiki", "questions", "places", "example"];   // `places` (Atlas v2 Phase 3a): the registry ids a card points at; nothing reads it until 3b
+  const CARD_EXTRA_FIELDS = ["abstract", "sources", "why", "quote", "image", "wiki", "questions", "places", "example", "overview"];   // `places` (Atlas v2 Phase 3a): the registry ids a card points at; nothing reads it until 3b
   const cardExtraPrefix = (id) => String(id || "").replace(/-\d+$/, "");
   /* Has this card's heavy half arrived? A community card never has one (its whole record is in the
      deck file), and a card with no prefix we ship simply answers yes so nothing waits for ever. */
@@ -13556,6 +13556,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      mulberry first taken here was Ashoka's, placed the same day): this blue stands 12.5 from its nearest, Luo
      Guanzhong, and reads 4.52:1 on the tightest light paper. */
   "Ō no Yasumaro": "#0048CC",
+  /* Dec 2026, adding The Wealth of Nations: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 108 inks above
+     (the dusky rose first taken here was Ashoka's, placed the same day): this deep wine stands 12.4 from its nearest,
+     Wu Cheng'en, and reads 7.13:1 on the tightest light paper. */
+  "Adam Smith": "#720039",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19694,6 +19699,40 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 6, label: "Volume VI", note: "Chapters LIX–LXXI" },
       ],
     },
+    {
+      id: "smith-wealth-of-nations",
+      title: "The Wealth of Nations",
+      subtitle: "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      author: "Adam Smith",
+      written: "1776",
+      year: 1776,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "T. Nelson and Sons, London and Edinburgh, 1852, complete in one volume",
+      /* No limit to state: published in 1776, its author dead since 1790, this printing of 1852. Gutenberg's
+         ebook 38194, not 3300, which names no printing and has none of the notes. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Adam Smith published The Wealth of Nations in London in 1776 and died in " +
+        "1790, and this printing was made in 1852, so the book has never been in copyright anywhere since. The " +
+        "text is Project Gutenberg's transcription of T. Nelson and Sons' one-volume edition of 1852.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/38194",
+      /* NO `origLang`: the book is English. Thirty-six sections — the Introduction and Plan of the Work, then
+         Smith's five Books as the parts, chapters numbered afresh in each (Books II and IV open with an
+         introduction, Book IV closes with its Appendix) — so each title opens with its chapter's numeral. */
+      chapterWord: "Section",
+      count: 36,
+      total: 36,
+      parts: [
+        { n: 1, label: "Book I", note: "The Introduction and Plan, and chapters I–XI — the division of labour, money, prices, wages, profit and rent" },
+        { n: 2, label: "Book II", note: "The Introduction and chapters I–V — stock: how capital is divided, saved, lent and employed" },
+        { n: 3, label: "Book III", note: "Chapters I–IV — the different progress of opulence in different nations: town and country in Europe after Rome" },
+        { n: 4, label: "Book IV", note: "The Introduction, chapters I–IX and the Appendix — the mercantile system, bounties, colonies, the French economists" },
+        { n: 5, label: "Book V", note: "Chapters I–III — the revenue of the sovereign: defence, justice, public works, education, taxes and public debts" },
+      ],
+    },
   ];
   const BOOK_BY_ID = {};
   BOOKS.forEach((b) => (BOOK_BY_ID[b.id] = b));
@@ -25128,7 +25167,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        closely is the one picture they could not open — a `<figure>` promoted with `role="button"`, which
        CTL_SEL deliberately cannot see. Here, as everywhere else in this list, a tap opens it and a line
        drawn across it is a line drawn across it. */
-    const TIP_SEL = ".ttip, .uc-tts, sup.fn, .src-n.src-back, .card-img, .av-flag, .dp-answer";
+    const TIP_SEL = ".ttip, .uc-tts, sup.fn, .src-n.src-back, .card-img, .av-flag, .ov-flag, .dp-answer";
     const hitUnder = (e, sel) => {
       const prev = canvas.style.pointerEvents;
       canvas.style.pointerEvents = "none";
@@ -42113,6 +42152,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     container.querySelectorAll(".elab .elab-a").forEach((p) => {
       autoLinkGlossary(p, card && card.answer, off, scope, card && card.id);
     });
+    linkOverviewGloss(container, card, off, scope);   // the Overview's cells, one pass each (2026-12-03)
   }
 
   /* Turn each cloze blank in a question into a typed-answer field. Focuses the first one.
@@ -43000,6 +43040,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return list[(c && c._tpl) || 0] || list[0];
   }
   // the card's front or back as HTML, or null when the card is a Basic one (which every caller falls back on)
+  /* THE FORMS TABLE COMES RIGHT ABOVE THE EXAMPLE SENTENCES (Dec 2026, on request: "in vocabulary cards, the
+     conjugation tables section should be right above the example sentences"). Every language deck's back ends
+     "In a sentence" fold, then the table fold ("All forms", "Conjugation", "Tenses" — a `{{#Table}}` or
+     `{{#Conjugation}}` section around a `.uc-conj`). The swap is made on the TEMPLATE at render time rather than
+     in ninety deck files and their generators, so a deck a reader downloaded before today is drawn the same way
+     and a regenerated deck cannot bring the old order back. Only a section holding `.uc-conj` moves, and only
+     when it follows `{{#Examples}}`; any other template is returned untouched. */
+  function ucTablesFirst(back) {
+    const s = String(back || "");
+    const ex = s.indexOf("{{#Examples}}");
+    if (ex < 0) return s;
+    const m = /\{\{#(Table|Conjugation)\}\}(?:(?!\{\{\/\1\}\})[\s\S])*?class="uc-conj"[\s\S]*?\{\{\/\1\}\}/.exec(s);
+    if (!m || m.index < ex) return s;
+    const rest = s.slice(0, m.index) + s.slice(m.index + m[0].length);
+    return rest.slice(0, ex) + m[0] + rest.slice(ex);
+  }
   function cardTypeSideHTML(c, side) {
     const t = cardTypeOf(c);
     if (!t) return null;
@@ -43015,7 +43071,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        which is what makes clozeMark behave for them exactly as it always did. */
     const ord = t.cloze ? (((c && c._tpl) || 0) + 1) : 0;
     const front = clozeMark(tplRender(tpl.front, cardTypeFieldGetter(c, null)), false, ord);
-    const html = side === "front" ? front : clozeMark(tplRender(tpl.back, cardTypeFieldGetter(c, front, seen)), true, ord);
+    const html = side === "front" ? front : clozeMark(tplRender(ucTablesFirst(tpl.back), cardTypeFieldGetter(c, front, seen)), true, ord);
     /* A back that renders the front OWNS it, and says so on the wrapper: the study card and the previews all
        keep their own question block above the answer — right for a Basic card, where the answer is a new
        block — and it would otherwise print the word, its part of speech and its blanks a second time under
@@ -45434,6 +45490,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       html += "</div>";
     }
     html += cardNoteHTML(c);   // the reader's own line about this card, under the answer it is about
+    html += cardOverviewHTML(c);   // a battle's or a war's two sides, between the answer box and the Background
     const hasImg = !!(c.image && c.image.src);
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
     // that carries both — and there the picture wins, so existing cards keep rendering as they always did.
@@ -45951,6 +46008,111 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     if (ex.note) h += prose(ex.note);
     return h + "</div>";
+  }
+  /* THE OVERVIEW OF A BATTLE OR A WAR (Dec 2026, on request: "when a card is about a battle or war, between the
+     main answer box and the background section, add an 'Overview' section. On the left side it should show one side
+     of the war: its states, main leaders/generals, estimated total troop numbers throughout the war, estimated
+     casualty numbers throughout the war. On the right side … the same info for the other side … with each
+     subsection aligned with the one on the left. Below the two sides … a full width subsection stating the treaty
+     that ended the war and the consequences of the war"). An optional HEAVY field, DATA rather than markup, written
+     by `.claude/set-overview.js` (which also lifts the old "Troops" row out of the date line):
+       overview: { sides: [ { name, states: [..], leaders: [..], troops: "…", casualties: "…" }, { …the other… } ],
+                   ended?: "…", consequences?: "…" }
+     THE TWO SIDES ARE ONE GRID, row by row — a header row, then States, Leaders, Troops, Casualties, each row a
+     left cell and a right cell — so a long list on one side pushes its row down on BOTH, which is what keeps the
+     subsections level. A subsection both sides leave empty is not drawn. Every string is escaped; a card without
+     the field renders exactly as before. Guarded by .claude/test-card-overview.js. */
+  /* …AND SINCE 2026-12-03 (on request: "the terms are gloss linked … a balance of power between the troop counts and
+     casualty counts … small flags in front of the names of the states … source citations for the information in the
+     tables"):
+     · every cell, both names and the two full-width rows are glossary-linked — `linkOverviewGloss`, one pass PER CELL
+       (a term is linked at its first occurrence under the root it is given, so one pass over the table would link
+       "Germany" on the left and leave it plain on the right);
+     · a Troops or Casualties row is followed by a bar across both columns, each side's share of the two figures
+       (`troopsN` / `casualtiesN`, the number the bar is drawn from — the midpoint of a stated range; a side whose
+       number is null, an Unknown, draws no bar);
+     · a state with an entry in `ov.flags` ({src, credit}, a period flag off Wikimedia Commons) wears it before its
+       name, enlargeable like the answer box's `.av-flag`, whose viewer carries the credit; a state with none (an
+       ancient polis, a group of allies) shows its name alone;
+     · each cell ends with the footnote markers of `side.cite[k]` / `ov.cite.ended|consequences`, source numbers in
+       the card's own list — `wireFootnotes` numbers them with the Background's. */
+  const OV_ROWS = [["states", "States"], ["leaders", "Leaders"], ["troops", "Troops"], ["casualties", "Casualties"]];
+  function ovFns(list) {
+    return (Array.isArray(list) ? list : []).filter((n) => Number.isInteger(n) && n > 0)
+      .map((n) => '<sup class="fn" data-fn="' + n + '"></sup>').join("");
+  }
+  function ovFlagHTML(f, name) {
+    if (!f || typeof f !== "object") return "";
+    const src = sanitizeUrl(String(f.src || "").trim(), ["https"]);
+    const credit = String(f.credit || "").trim();
+    if (!src || !credit) return "";   // uncredited is the same as absent, as for every picture
+    const alt = "The flag of " + name;
+    return '<img class="ov-flag" role="button" tabindex="0" src="' + esc(src) + '" alt="' + esc(alt) + '" title="' + esc(credit) + '" loading="lazy"' +
+      ' data-img-src="' + esc(src) + '" data-img-title="' + esc(alt) + '" data-img-desc="" data-img-credit="' + esc(credit) + '">';
+  }
+  function ovBarHTML(kind, a, b, an, bn) {
+    const x = Number(a), y = Number(b);
+    if (!(x > 0) || !(y > 0)) return "";
+    const pa = Math.round((x / (x + y)) * 100), pb = 100 - pa;
+    return '<div class="ov-bar" role="img" aria-label="' + esc(kind + " share: " + an + " " + pa + "%, " + bn + " " + pb + "%") + '">' +
+      '<span class="ov-bar-n">' + pa + '%</span><span class="ov-bar-track"><span class="ov-bar-l" style="width:' + pa + '%"></span>' +
+      '<span class="ov-bar-r"></span></span><span class="ov-bar-n">' + pb + "%</span></div>";
+  }
+  function cardOverviewHTML(c) {
+    const ov = c && c.overview;
+    if (!ov || typeof ov !== "object" || !Array.isArray(ov.sides) || ov.sides.length !== 2) return "";
+    const e = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const flags = (ov.flags && typeof ov.flags === "object") ? ov.flags : {};
+    const val = (side, k) => {
+      const v = side && side[k];
+      const cite = ovFns(side && side.cite && side.cite[k]);
+      if (Array.isArray(v)) {
+        const items = v.filter((x) => String(x || "").trim());
+        if (!items.length) return "";
+        // the markers go INSIDE the last row: after the rows they stood on a line of their own
+        if (k === "states") return items.map((x, i) => '<span class="ov-st">' + ovFlagHTML(flags[x], x) + "<span>" + e(x) + (i === items.length - 1 ? cite : "") + "</span></span>").join("");
+        /* A LEADER WEARS THE FLAG OF THE STATE HE FOUGHT FOR (2026-12-03, on request): `ov.leaderStates[leader]` names
+           it where a side has several states (Wellington Britain, Blücher Prussia); a side of ONE state lends it to all
+           its leaders. A state with no flag, or a leader with no state, shows the name alone. */
+        if (k === "leaders") {
+          const ls = (ov.leaderStates && typeof ov.leaderStates === "object") ? ov.leaderStates : {};
+          const sts = (side.states || []).filter((x) => String(x || "").trim());
+          return items.map((x, i) => {
+            const st = ls[x] || (sts.length === 1 ? sts[0] : "");
+            return '<span class="ov-st">' + (st ? ovFlagHTML(flags[st], st) : "") + "<span>" + e(x) + (i === items.length - 1 ? cite : "") + "</span></span>";
+          }).join("");
+        }
+        return items.map(e).join("<br>") + cite;
+      }
+      return String(v == null ? "" : v).trim() ? e(v) + cite : "";
+    };
+    const [a, b] = ov.sides;
+    const an = String((a && a.name) || ""), bn = String((b && b.name) || "");
+    let h = '<div class="card-overview"><span class="label">Overview</span><div class="ov-sides">' +
+      '<div class="ov-name ov-l">' + e(an) + '</div><div class="ov-name ov-r">' + e(bn) + "</div>";
+    for (const [k, lbl] of OV_ROWS) {
+      const l = val(a, k), r = val(b, k);
+      if (!l && !r) continue;
+      h += '<div class="ov-cell ov-l"><span class="ov-k">' + lbl + '</span><span class="ov-v">' + (l || "—") + "</span></div>" +
+           '<div class="ov-cell ov-r"><span class="ov-k">' + lbl + '</span><span class="ov-v">' + (r || "—") + "</span></div>";
+      if (k === "troops" || k === "casualties") h += ovBarHTML(lbl, a && a[k + "N"], b && b[k + "N"], an, bn);
+    }
+    h += "</div>";
+    const cite = ov.cite || {};
+    if (String(ov.ended || "").trim()) h += '<div class="ov-full"><span class="ov-k">Ended by</span><span class="ov-v">' + e(ov.ended) + ovFns(cite.ended) + "</span></div>";
+    if (String(ov.consequences || "").trim()) h += '<div class="ov-full"><span class="ov-k">Consequences</span><span class="ov-v">' + e(ov.consequences) + ovFns(cite.consequences) + "</span></div>";
+    return h + "</div>";
+  }
+  /* The glossary pass over the Overview, from `enhanceCardBack` beside the Background's and the Think-it-through's.
+     One pass per cell (see above); the card's own answer is never linked, as in the Background. */
+  /* `ov.glossOff` lists the glossary keys a namesake would wrongly reach from THIS table only — the Duke of Wellington is
+     not New Zealand's capital, Pyotr Bagration not the 1944 operation, the consul Varro not the scholar. */
+  function linkOverviewGloss(container, card, off, scope) {
+    const ov = card && card.overview, own = (ov && Array.isArray(ov.glossOff)) ? ov.glossOff : [];
+    const offAll = (off || []).concat(own);
+    container.querySelectorAll(".card-overview .ov-v, .card-overview .ov-name").forEach((el) => {
+      try { autoLinkGlossary(el, card && card.answer, offAll, scope, card && card.id); } catch (err) {}
+    });
   }
   function cardLeadsToHTML(c) {
     const edges = cardLeadsTo(c);
@@ -49524,11 +49686,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        around 2.6 Mya, and 32 years around a date given to the year. It also means a BCE answer's rail can
        never reach across 0, which is what stops a tick reading "0 CE" — a year the calendar has not got. */
   const WY_STEPS = [1, 5, 10, 25, 50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000, 250000, 500000, 1000000];
+  /* …AND SINCE DEC 2026 THE STEP IS ALWAYS ONE YEAR (on request: "in some questions, the timeline has 5 year
+     intervals instead of allowing the user to select any year; timelines should instead always have 1 year
+     intervals in this game"). Every year in `whatyear.js` is a calendar year of the last millennium, so a
+     32-year rail around it is the precise one; the lattice above is kept for a pool that ever reaches back
+     to round figures again, and is what `wyStep` answers only when `WY_ANY_STEP` is switched on. */
+  const WY_ANY_STEP = false;
   function wyStep(y, ticks) {
+    if (!WY_ANY_STEP) return 1;
     const a = Math.abs(y), span = Math.max(a, ticks - 1);
     let best = 1;
     for (const g of WY_STEPS) if (a % g === 0 && g * (ticks - 1) <= span) best = g;
     return best;
+  }
+  /* FIVE EVENTS FROM FIVE DIFFERENT STATES (Dec 2026, on request: "every state should be mentioned at most once
+     per question, so that every one of the five events of that year covers a different place and event").
+     Each entry's `s` lists the states it names; the first five of the shuffled year whose lists share no name
+     are the round (a small depth-first search, so a year with a set is never dealt short of one). An entry
+     with `s: []` fits beside anything. Returns null where the year holds no such five. */
+  function wyDisjoint(events, n) {
+    const used = new Map(), pick = [];
+    const sOf = (x) => (Array.isArray(x.s) ? x.s : []);
+    const go = (i) => {
+      if (pick.length === n) return true;
+      for (let j = i; j < events.length; j++) {
+        const s = sOf(events[j]);
+        if (s.some((k) => used.has(k))) continue;
+        s.forEach((k) => used.set(k, 1)); pick.push(events[j]);
+        if (go(j + 1)) return true;
+        pick.pop(); s.forEach((k) => used.delete(k));
+      }
+      return false;
+    };
+    return go(0) ? pick : null;
   }
   /* THE ANSWER ROTATES RATHER THAN BEING DRAWN AT RANDOM, and the reason is arithmetic rather than taste.
      The pool holds only so many years carrying five events — 15 as of 2026-08-10 — so a year is
@@ -49576,7 +49766,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const n = {};
     return gamePoolEdited("whatyear", window.WHATYEAR || [], (x) => x.e)
       .filter((x) => x && typeof x.y === "number" && x.e)
-      .map((x) => { n[x.y] = (n[x.y] || 0) + 1; return { id: "wy-" + x.y + "-" + n[x.y], name: String(x.e), year: x.y, d: typeof x.d === "string" ? x.d : "" }; });
+      .map((x) => { n[x.y] = (n[x.y] || 0) + 1; return { id: "wy-" + x.y + "-" + n[x.y], name: String(x.e), year: x.y, d: typeof x.d === "string" ? x.d : "", s: Array.isArray(x.s) ? x.s.map(String) : [] }; });
   }
   /* ---- THE FIVE ARE SHOWN IN ORDER (Aug 2026, on request: "the historical events should be listed in
      chronological order (where possible)") ----
@@ -49605,15 +49795,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rng = mulberry32(hashStr(key));
     // the shuffle chooses WHICH five (a repeated year must not be a repeated puzzle); the sort decides the
     // order they are read in, so the two do different jobs and both are needed
-    const five = seededShuffle(events, rng).slice(0, WY_EVENTS).sort(wyOrder);
+    const five = (wyDisjoint(seededShuffle(events, rng), WY_EVENTS) || []).sort(wyOrder);
     const step = wyStep(year, WY_TICKS);
-    const at = WY_EDGE + Math.floor(rng() * (WY_TICKS - WY_EDGE * 2));
+    let at = WY_EDGE + Math.floor(rng() * (WY_TICKS - WY_EDGE * 2));
+    // a one-year rail around a year near 0 must not reach across it (the calendar has no year 0)
+    if (year > 0) at = Math.min(at, Math.floor((year - 1) / step));
+    else at = Math.max(at, WY_TICKS - 1 - Math.floor((-year - 1) / step));
     return { year: year, step: step, at: at, ticks: WY_TICKS, from: year - at * step, events: five };
   }
   function dailyWhatYear() {
     const byYear = new Map();
     wyPool().forEach((x) => { const a = byYear.get(x.year) || []; a.push(x); byYear.set(x.year, a); });
-    const years = [...byYear.keys()].filter((y) => byYear.get(y).length >= WY_EVENTS).sort((a, b) => a - b);
+    const years = [...byYear.keys()].filter((y) => byYear.get(y).length >= WY_EVENTS && wyDisjoint(byYear.get(y), WY_EVENTS)).sort((a, b) => a - b);
     const n = years.length;
     if (n < WY_ROUNDS) return null;
     const day = gameDayStr().split("-").map(Number);
@@ -57994,7 +58187,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      geography card's answer box, which is deliberately NOT given that class — see answerFlagHTML;
      `.flag-shot.revealed` is a FLAG card's own front, which carries no credit and cannot be enlarged
      until the answer is out, since the caption bar would print the country's name — see cardFlagReveal. */
-  const IMG_OPEN_SEL = ".card-img, .av-flag, .art-shot.revealed, .flag-shot.revealed, .dp-answer.revealed";
+  const IMG_OPEN_SEL = ".card-img, .av-flag, .ov-flag, .art-shot.revealed, .flag-shot.revealed, .dp-answer.revealed";
   // card images: one delegated listener opens the fullscreen viewer from any .card-img (study, previews, editor).
   // A .card-vid wears the same frame but plays in place, so only its corner expand control opens the viewer —
   // every other click inside it belongs to the player.
