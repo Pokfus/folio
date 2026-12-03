@@ -4776,5 +4776,8 @@
   {"ch":15,"in":"text","from":"said Miss Opheha, as she","to":"said Miss Ophelia, as she","kind":"scan misreading","why":"li read as h; non-word (Ophelia 306 times; Project Gutenberg 203 reads Ophelia)"},
   {"ch":34,"in":"text","from":"visiters lised to praise","to":"visiters used to praise","kind":"scan misreading","why":"u read as li; non-word (Project Gutenberg 203 reads 'used to praise me')"},
   {"ch":45,"in":"text","from":"sons of the free slates would","to":"sons of the free states would","kind":"scan misreading","why":"t read as l; 'free states' (Project Gutenberg 203 reads 'free states')"}
+ ],
+ "ricardo-principles": [
+  {"ch":7,"in":"note","from":"in the followng proportions","to":"in the following proportions","kind":"typo","why":"a letter dropped in the transcription; non-word"}
  ]
 }
