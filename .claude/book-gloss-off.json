@@ -957,6 +957,20 @@
    "offIn": [
    ]
   },
+  "jacobs-incidents": {
+   "off": [
+    ["Flint", "Dr. Flint, Linda's master (the book's name for James Norcom) — not the stone"],
+    ["Providence", "divine providence ('A kind Providence interposed') — not the city in Rhode Island"],
+    ["Commonwealth_of_Nations", "'the old Commonwealth' is Massachusetts — not the association of states"],
+    ["Lydia", "Lydia Maria Child, the editor, in the About essay — not the ancient kingdom"],
+    ["Anglo-Saxon_England", "'Anglo-Saxon ancestors' is English descent, 1861's usage — not the kingdoms before 1066"],
+    ["Troy", "Troy, New York, a breakfast stop on the way from Albany — not the ancient city"],
+    ["Jim_Crow_laws", "the 'Jim Crow car' of an 1840s railway — not the segregation laws of the late nineteenth and twentieth centuries"],
+    ["Savanna", "Savannah, the city in Georgia — not the grassland"]
+   ],
+   "offIn": [
+   ]
+  },
   "james-principles-of-psychology": {
    "off": [
     ["Latins", "'which the Latins called sagacitas, and sollertia' (a quotation from Hobbes) means Latin writers, the Romans — not the people of Latium vetus before 338 BCE"]
@@ -1235,6 +1249,29 @@
     ["Wani_(scholar)", [63, 67, 101, 105, 107, 121, 137, 160, 172], "'the Grandees of Wani', 'the Pool of Wani' — the Wani kinship group and places; the scholar Wani-kishi of ch 111 keeps his link"]
    ]
   },
+  "las-casas-destruction-indies": {
+   "off": [
+    ["New_Policies_(Song_dynasty)", "the New Laws of 1542 for the Indies, which the front matter names — not Wang Anshi's reforms"],
+    ["Romani_people", "'Roma como se ardia' in the Spanish song of Nero — Rome burning, not the Romani"],
+    ["Paris", "Paris, a cacique near Panama 'very Rich in Gold' — not the French city"],
+    ["Jade", "'as they used to serve a tired Jade' — a worn-out horse, not the stone"],
+    ["Four_Hundred", "'Four Hundred miles of most Fertile Land' — a number, not the Athenian oligarchy"],
+    ["Five_Thousand", "a count of people — not the Athenian body of 411 BCE"],
+    ["Hispania", "'Hispania nova', New Spain — not the Roman provinces"],
+    ["Montu", "'Month', the month — not the Egyptian war god"],
+    ["Lyon", "'Lyons', lions — not the French city"],
+    ["Latitude", "'a greater Latitude and Liberty' — freedom, not the angle"],
+    ["Possessors", "'whose Possessors slay them' (Zechariah 11:5) — owners, not the Russian Josephites"],
+    ["Mediterranean", "'from the Septentrional to the Mediterranean Sea' across New Spain — the sea between the lands, not the Mediterranean"],
+    ["Dominion", "a king's dominions — not a self-governing member of the British Empire"],
+    ["Amplitude", "'both in Amplitude and Fertility' — size, not the wave's displacement"],
+    ["Genus", "'subalternate things to the Genus' — the logician's genus of the two kinds of tyranny, not the biological rank"],
+    ["Constitution", "'certain Laws and Constitutions' — ordinances (the New Laws), not a state's constitution"]
+   ],
+   "offIn": [
+    ["Compass", [3, 12], "'within the Compass of his Dominions', 'Three Hundred Miles in Compass' — extent; the instrument in ch. 15 is right"]
+   ]
+  },
   "lewis-clark-journals": {
    "off": [
     ["York", "York, Clark's servant, the one enslaved man on the expedition — not the English city"],
@@ -1410,6 +1447,18 @@
     ["Velia", [26], "ch26 'Rhegium, Velia, and Paestum' is the Greek city Velia (Elea) in Lucania; ch2 is the ridge at Rome"]
    ]
   },
+  "locke-second-treatise": {
+   "off": [
+    ["Ammonoidea", "'Jephtha and the Ammonites' — the biblical people of Ammon, not the fossil cephalopods"],
+    ["Oracle_of_Ammon", "'the children of Ammon' (Judges xi. 27) — the biblical people, not the Egyptian god's oracle at Siwa"],
+    ["Israel", "'the children of Israel' (Judges) — the biblical people, not the state of 1948"],
+    ["Josephus", "'if Josephus Acosta's word may be taken' — José de Acosta, the Jesuit historian of the Indies, not Flavius Josephus"],
+    ["Libertus", "'Libertas pauperis haec est' (Juvenal) — liberty, not a Roman freedman"],
+    ["Turkey", "'cast off the Turkish yoke' (1689) — the Ottoman Empire, not the republic of 1923"],
+    ["Latins", "'that which the Latins called piety' — the Romans and their language, not the Latin League's peoples of Latium"],
+    ["Hypothesis", "'so thoroughly confuted his Hypothesis' — Filmer's system, the ordinary word, not the scientific term"]
+   ]
+  },
   "lucretius-nature-of-things": {
    "off": [
     ["Immortals", "the immortal gods (and souls 'waiting for their mortal limbs'), not the Persian corps of ten thousand"],
@@ -1541,6 +1590,30 @@
     ["Julius_Caesar", [10], "\"bring to mind one of the Caesars\" means the emperors in general; in ch3 \"Gaius Caesar\" is Julius Caesar and right"],
     ["Pompeii", [8], "\"the death not of individuals but of a clan, as of the Pompeii\" is the family of the Pompeys, not the town; in ch4 (with Helice and Herculaneum) it is the town "],
     ["Muses", [10], "\"Muse then on these things\" is the verb to muse at the head of a sentence; in ch11 the Muses are the goddesses and right"]
+   ]
+  },
+  "megasthenes-indica": {
+   "off": [
+    ["India", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
+    ["Greece", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off); 'Greek', 'Greeks' are Megasthenes' and Arrian's Hellenes"],
+    ["Egypt", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
+    ["Ethiopia", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off); Herodotus's and Arrian's Ethiopians"],
+    ["Libya", "the modern state; the Greek writers' Libya is Africa west of Egypt"],
+    ["Armenia", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
+    ["Syria", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
+    ["Malta", "the modern state: 'a little Maltese dog' (Aelian) is the Melitaean lapdog"],
+    ["Silla", "the Korean kingdom: 'the Sillas' is Megasthenes' Indian river Silas, in which nothing floats"],
+    ["Overseer", "the plantation overseer of slaveholding societies: here Megasthenes' sixth caste, the Overseers who report to the king"],
+    ["Earth", "the planet: here the earth personified as a mother, in Dandamis's answer to Alexander's envoy"],
+    ["Battle_of_the_Hydaspes", "the battle of 326 BCE: here the river Hydaspes, in Pliny's list of the Indus's tributaries"],
+    ["Anabasis", "Xenophon's Anabasis: here Arrian's own Anabasis of Alexander, of which his Indika is a continuation"],
+    ["Southern_Ocean", "the Antarctic ocean: Arrian's Southern Ocean is the sea south of India"],
+    ["Royal_Road", "the Persian road from Sardis to Susa: here the Indian royal road whose stages Megasthenes measured (Strabo XV. 1. 11)"],
+    ["Atlantic_Ocean", "Strabo's 'Atlantic Ocean' here is the outer sea east and south of India, not the Atlantic"]
+   ],
+   "offIn": [
+    ["Ant", [2], "'Ind. Ant.' in Fragment I's concordance list is the Indian Antiquary, not the insect"],
+    ["Indica_(Megasthenes)", [4, 9, 39, 44, 48, 56, 58, 64, 78, 79], "Arrian's Indika (a head's 'Arr. Indica', 'the translation of Arrian's Indika', Arrian's introduction and his chapter I), not the lost work of Megasthenes"]
    ]
   },
   "mencius": {
@@ -2309,6 +2382,29 @@
    "offIn": [
    ]
   },
+  "stowe-uncle-toms-cabin": {
+   "off": [
+    ["Starets", "'old Elder Robbins', a preacher whose psalm a slave boy mimics — not the Orthodox elder"],
+    ["Mina_(unit)", "Mina, the woman George's master orders him to take as a wife — not the ancient weight"],
+    ["Bird", "Senator Bird and his wife, who shelter Eliza — not the animal"],
+    ["Onesimus_(Bostonian)", "'the apostle sent back Onesimus to his master' — Paul's Onesimus of the Epistle to Philemon, not the man enslaved in Boston"],
+    ["Zaporozhian_Sich", "'sich' is dialect for 'such' — not the Cossack host"],
+    ["Thar_Desert", "'Thar' is dialect for 'there' — not the desert"],
+    ["Talent_(measurement)", "'talents', a person's abilities — not the ancient weight"],
+    ["Providence", "divine Providence, 'the decrees of Providence' — not the city in Rhode Island"],
+    ["Jim_Crow_laws", "'Jim Crow', the nickname Mr. Shelby gives Harry and a minstrel figure of the 1830s — not the segregation laws, which came later"],
+    ["Flint", "Thomas Flint, an executor who signs a notice of sale — not the stone"],
+    ["Newfoundland_(island)", "'a great Newfoundland', Bruno the dog — the breed, not the island"],
+    ["China", "'China trees', the chinaberry trees of the South — not the country"],
+    ["India", "'India rubber' and 'India Canton crape' — names of materials, not the country"],
+    ["Arabian_Peninsula", "'Arabian jessamines' and Henrique's 'small black Arabian', a horse — names of a plant and a breed"],
+    ["Dog", "'Dog!', Cassy's insult to Legree — not the animal's entry"],
+    ["Earth", "'Earth was past, and earthly pain' at Eva's death — this world, not the planet"],
+    ["Anglo-Saxon_England", "'the Anglo-Saxon' as a race, in George Harris's letter — not the kingdoms of 449–1066"]
+   ],
+   "offIn": [
+   ]
+  },
   "strabo-geography": {
    "off": [
     ["Hipparchus_(son_of_Peisistratus)", "Hipparchus of Nicaea, the astronomer Strabo argues with throughout Books 1–2 — never the son of Peisistratus"],
@@ -2938,6 +3034,32 @@
    ],
    "offIn": [
     ["Tao", [5], "the only Tao in this chapter is in the name Shen Tao (Shen Dao), one of the twelve philosophers Xunzi attacks — not the Way"]
+   ]
+  },
+  "custine-empire-of-the-czar": {
+   "off": [
+    ["Providence", "the divine Providence of the traveller's reflections — not the city in Rhode Island"],
+    ["Colossus_of_Rhodes", "'colossus' as a figure for the Russian empire — not the statue"],
+    ["Tin", "Fouquier-Tinville, the Revolution's public prosecutor, split across a line — not the metal"],
+    ["Boreal", "the boreal (northern) sky and climate as an adjective — not the forest term"],
+    ["Bird", "the Bird Mountain of the Moscow passage — not the animal class"],
+    ["Horse", "the Master of the Horse, a court office — not the animal"],
+    ["Prodigium", "'prodigy' in the ordinary sense — not the Roman omen"],
+    ["Academy", "the Academy of Painting (of Arts) at St Petersburg — not Plato's school"],
+    ["Arabian_Peninsula", "the Arabian Nights, the tales — not the peninsula"],
+    ["Ancient_Greek_religion", "'the Greek religion' is Russian Orthodoxy, the Greek church — not the pagan religion"],
+    ["St._Paul", "the apostle Paul — not the city in Minnesota"],
+    ["Nassau", "the Duke of Nassau, a German prince — not the capital of the Bahamas"],
+    ["Julius_Caesar", "'Caesar' as the title of an emperor — not Julius Caesar"],
+    ["House_of_Medici", "the Venus de' Medici, the statue — not the family"],
+    ["Council", "the Council of Trent and councils of the church — not the glossary's council"],
+    ["Vatican_City", "the Holy See and the papal court of 1839 — the state of Vatican City dates from 1929"],
+    ["Mongolia", "the Mongols and their yoke over medieval Russia — not the modern country"],
+    ["Greek_altar", "the altar of an Orthodox (Greek) church — not an altar of ancient Greece"]
+   ],
+   "offIn": [
+    ["Latin", [5], "the only Latin in this chapter is the Latin cross of a church's plan — not the language"],
+    ["Turkey", [11], "a Turkey carpet — not the country"]
    ]
   }
  },

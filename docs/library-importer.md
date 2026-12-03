@@ -3081,13 +3081,25 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   a `^` touching a letter (the DLI's ligature) instead of dropping it as a footnote mark, and `ocr.subs` adds confusions to
   `internalFix`. A drop capital the primary alone misreads must be mapped in the tokenFix: left to the vote, the other
   scans' word is inserted after the token before it — the last word of the previous chapter.
+- **Custine's *Empire of the Czar* (Dec 2026)** added options, every one opt-in and inert for the books above.
+  `ocr.volumes` is a list of per-volume `ocr` blocks (witnesses, leaf ranges, `starts`), voted one after another into
+  one chapter stream, each with its own cache folder `v<k>/`. In `opt`: `hyphenRun` makes a row after a line-end
+  hyphen a continuation (not verse, not a new paragraph) and splits a token the OCR fused across the break.
+  `argument` classes a chapter's printed argument (the caps or small-type rows after its head) as heads, and drops
+  them at the cut, except a head matching `keepHead` ("NOTE."). Under `argument`, `colRows` takes the column's edges
+  from full-height rows only, or a chapter-opening page loses its first words to the margin. `Hq` is the height
+  quantile (default 0.75; 0.5 here, or body rows were filed as footnotes). `smallBody` (per witness, leaf ranges)
+  marks pages whose small type is BODY (a ballad, a song, the author's notes, the appendices): there the notes start
+  only at a row opening with * † ‡ §. `markNote` accepts a marked note of three rows or fewer at the foot.
+  `signature` drops a gathering mark ("VOL. I. C", "D 4") in the foot row. An identity `tokenFix` (`(t) => t`)
+  switches on the frequent-token protection alone, without which `mkFixer` made Neva "Nova" 45 times.
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 
 Re-run after touching: `node .claude/fetch-book.js xunzi`, `node .claude/fetch-book.js mozi` and
-`node .claude/fetch-book.js ibn-battuta-travels` (cached; the output should be byte-identical to the committed files —
+`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` (cached; the output should be byte-identical to the committed files —
 see the Xunzi note above), check that every `refix`
-fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters", "18 row(s) of asterisks", and `node .claude/book-audit.js`.
+fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters" / "37 chapters" (14 + 12 + 11 over the three volumes), "18 row(s) of asterisks", and `node .claude/book-audit.js`.
 
 
 ## `prep: "ebbinghaus"` — a report of experiments: tables, formulas, numbered sections (Nov 2026, Ebbinghaus's Memory)
@@ -3684,3 +3696,124 @@ per section (`FDR_PIECES`: the thirty chats as the author page lists them, then 
 
 Re-run after touching: `node .claude/fetch-book.js fdr-fireside-chats-speeches` (cached), check "refix applied 30x … 1x …
 1x … 1x", "29 of 29 emendation(s) fired" and that the import lands on the lock's digest.
+
+## Uncle Tom's Cabin — a plain scan-backed transclusion, six plates' captions (Dec 2026, Stowe, first edition 1852)
+
+`Uncle Tom's Cabin (1852)` on Wikisource is the validated transclusion of the two scans of the Jewett first edition
+(`… (1852 Volume 1 Original).djvu`, `… Volume 2 Original).djvu`), one subpage per chapter (`/Volume 1/Chapter 1` …
+`/Volume 2/Chapter 45`), so the entry needs no layout. Titles are the two contents pages', except where the chapter's own
+head differs (XXVIII "Reunion", XXXIX "The Stratagem"). The scan has no preface; another 1852 scan on Wikisource does, and
+it is not taken. What it needed:
+- **`dropHeads`** takes each centred head ("CHAPTER IV." over the title in capitals) and the half-title over chapter I. Over
+  chapter XIX the half-title nests a second block, which no head shape reaches, so a `reFixes` row takes it whole.
+- **The six plates' captions** survive as blocks between scan pages. Where a plate fell inside a paragraph (V, XVII, XXXIV)
+  the row also joins the two halves. In XXXIV the first half is still a bare run when the rows apply, so that row gives
+  it its `<p>`.
+- Paragraphs opening on `<br>` (under epigraphs, the advertisement in XI, George's letter in XLIII) are trimmed.
+
+**dropHeads only runs on a fetch**: a cached run re-applies `fixes`/`reFixes` but not `cleanBody`, so a new `dropHeads`
+row needs `--force`. Re-run after touching: `node .claude/fetch-book.js stowe-uncle-toms-cabin --force` (45 fetches).
+Then check for 45 chapters, 3 notes, every refix applied, no blockquote holding "CHAPTER" or "Page N", balanced
+`<p>`/`<blockquote>`, and about 180,000 words.
+
+## `headings` and `leapsOk` — one typed page cut at its own `==` headings (Dec 2026, the Code of Hammurabi)
+
+`headings: (n) => [id, nextId | null]` → `betweenHeadings`, applied to the fetched page like `between`. King's
+translation is typed straight onto one wiki page (`body: "plain"`, no scan) under three `==` headings, which the
+parser renders as `<div class="mw-heading …"><h2 id="…">`. A part runs from the end of its heading's div to the
+next heading's, or for the last part to the licence block, and is re-wrapped in `mw-parser-output` so cleanBody's
+plain slice still finds it. A missing or out-of-order heading THROWS.
+
+`leapsOk: { from: to }` lets `markLeadingSections` accept a leap the edition really makes: King's laws run
+1–12, 14–65, 100–282, and the guard's six-step limit stopped the numbering at 65 (64 of 247 numbered, no warning).
+
+Re-run after touching: `node .claude/fetch-book.js code-of-hammurabi --force`, then count the laws (247, 1–282
+without 13 and 66–99).
+
+## The `lascasas` layout — a plain-text Gutenberg file cut at its printed heads (Dec 2026, the Destruction of the Indies)
+
+Wikisource's "A Short Account of the Destruction of the Indies" is the anonymous English translation of 1689 tagged
+`{{no source}}`; Project Gutenberg 20321 is the same translation from the London printing (R. Hewson, 1689), so it is the
+witness (`url` on PGLAF's mirror, the ISO-8859-1 file, `charset`; gutenberg.org answered 503). `extractLasCasas` reads it:
+- **The cuts are the printed heads** (`heads`: the exact first line of each, alone in its block, found once, in order);
+  chapter 1's head is a centred five-line block opening "THE CRUELTIES". The tab names the head (`titleOf`, the
+  printing's spellings kept), and the head is dropped from the text. The title page and the 1689 translator's
+  "Argument … by way of Preface" are not carried; the text stops at "FINIS.".
+- **An indented block is a quotation** (Hatuey's speech, the Requirement, the letters, the Franciscan's testimony), set
+  as verse where every line is ≤ 60 characters (the song of Nero at Tepeaca); the verse is formatted whole and split
+  after, as its italics cross a line end. A compound broken at a line end keeps its hyphen; rule lines go.
+- 35 keying slips ("decalre", "shoudl", "servent Zeal") are rows in `book-emend.json`; the period spellings stay.
+
+Re-run after touching: `node .claude/fetch-book.js las-casas-destruction-indies` (cached as `en-text.txt`), check "21
+chapters, 140 paragraphs, 12 quoted block(s) (2 in verse) … 2 compound(s) … 12 rule line(s) dropped", no warnings, and
+that the emendations land on the lock's digest.
+
+## `prep: "locke"` — one Gutenberg file of `<div class="chapter">`s and starred notes, reshaped into the `pgchapters` form (Dec 2026, the Second Treatise)
+
+Gutenberg ebook 7370 is the Second Treatise in the text of the 1764 edition (its title page and editor's note head the
+file), typed from Macpherson's Hackett reprint with nothing of his. Wikisource's "Two Treatises of Government
+(1764)/Book II" is the same edition with `{{no scan}}`, on one page, so it is no better witnessed. www.gutenberg.org did
+not answer; the file is read from `gutenberg.pglaf.org`. `lockePrep` rewrites it for `extractPgChapters`, and every
+count throws on a mismatch:
+- **20 divisions**: Locke's Preface to the Two Treatises and the 19 chapter `<h2>`s ("CHAPTER. I."), read as a run
+  I..XIX; each gets a `<hr class="chap">` and a sequential `<h3 class="won">` numeral, and the chapter's `<h3>` title goes
+  with its head (the tab names it, from `titleOf`). Chapter I's `<h3>` is the treatise's own title, which the edition
+  prints over chapter I in place of a chapter title; `titleOf` uses it. The empty "Book II" division and "FINIS." go;
+  a closing rule is put before Gutenberg's END line.
+- **10 notes**, eight of them Hooker: a star after a word (two stars for a second note in one place) and the note as
+  the next paragraph, `(*…)`. Each note goes to the earliest open marker with its own number of stars, in James's anchor
+  form, and lands under its chapter.
+- **6 quotations** are `<div class="blockquot">`, made `<blockquote>`; Juvenal's three lines (chapter XIX) are a
+  borderless table, made one quotation, a row to a line. The 243 "Sect. N." paragraph numbers stay as
+  printed (two misprints, "Sect, 10." and "Sec. 219.", are emendation rows).
+
+Re-run after touching: `node .claude/fetch-book.js locke-second-treatise` (reads the cache; check "20 divisions, 10 notes
+(10 markers …)" and no warnings), then `node .claude/book-emend.js --apply locke-second-treatise`.
+
+## The `brehaut` layout — the Internet Medieval Sourcebook's one-page transcription (Dec 2026, Gregory of Tours)
+
+Brehaut's *History of the Franks* (Columbia, 1916) is a book of selections: he translated chapters whole or in part
+and summarised the rest in square brackets. The only full transcription is Paul Halsall's single HTML page on the
+Internet Medieval Sourcebook (`gregory-hist.asp`, ISO-8859-1), so the entry reads that page with its own extractor,
+`extractBrehaut`. What was settled:
+- The page is read flat. A centred "BOOK N" starts a Folio chapter (they must run I–X); "HERE BEGIN THE CHAPTERS" opens
+  Gregory's contents, whose lines go out as `bk-small`; the incipits and explicits ("HERE ENDS…", "IN CHRIST'S NAME…",
+  "IN THE NAME OF OUR LORD…") become `bk-head` in sentence case, with `brehaut.names` restored to capitals.
+- A chapter head `<b>N.</b>` takes its title from the contents (it throws when the number is not there), Bede's
+  `bk-n` form. A bracketed summary `[<b>N.</b> …]` is kept as Brehaut printed it.
+- Halsall's `[note: …]` are Brehaut's footnotes, lifted into the notes fold; a note set in italic with roman for emphasis
+  is flipped. `brehaut.drop` removes Halsall's own additions (the Latin of VIII.20 with a modern article); `brehaut.raw`
+  are four repairs of the transcription that must each match once (a bracketed Psalm reference made a note, "NAWIE").
+- The transcription was corrected against five Internet Archive scans of the 1916 printing, by context, words and
+  punctuation apart; a reading the scans split on was read off the page image. The 408 corrections are
+  `.claude/book-fixes/gregory-history-franks.json` (`[from, to, why]`), each applied once. "Pappalus" (once, against
+  four "Pappolus") is the printing's own and stays.
+- Not taken: Brehaut's introduction and endnotes, and the selections from Gregory's *Miracles*.
+
+Re-run after touching: `node .claude/fetch-book.js gregory-history-franks --force` — 10 Books, 443 contents lines,
+177 chapter heads, 89 bracketed summaries, 44 notes, 4 raw repairs, 408 fixes each applied once — then
+`node .claude/book-checks.js gregory-history-franks`.
+
+## `prep: "megasthenes"` — one wiki page per fragment, each opening on a printed head (Dec 2026, Megasthenes' Indica)
+
+McCrindle's *Ancient India as Described by Megasthenês and Arrian* (1877) is transcluded on Wikisource one subpage per
+fragment, from a proofread scan. `MEG_PAGES` (above `BOOKS`) is the tab list — `[wiki subpage, title]` in the order and
+wording of the printed contents, because the wiki's previous/next chain skips pages (it breaks at XXVII.B). Fragments I.B
+and XIII.B have no page of their own: the printing sets them as notes to I and XIII, and they arrive there. The parts are
+Schwanbeck's four Books, the Doubtful Fragments and Arrian (`megAt`). Three passes:
+- **`megasthenesPrep`, on the raw page**: Fragment I's page carries two note lists — McCrindle's twelve as a named group
+  (`<ol class="references" data-mw-group="ref">`) and I.B as a plain one. `notesOf` reads only an exact
+  `<ol class="references">`, so it read I.B alone and twelve markers opened nothing (`book-audit`'s "a footnote marker
+  carrying no target"). The lists are merged in marker order. The API writes the item ids as `cite&#95;note-N`; the
+  hrefs are `#cite_note-N`.
+- **`megasthenesFinish`, on the record (cached and fetched alike)**: every centred head arrives from `cleanBody` as a
+  `<blockquote>`. A paragraph that stood in one becomes a `bk-head` line when it is 300 characters or shorter, and plain
+  prose otherwise (three fragments are indented whole). The opening number line ("Fragm. XV.B.") goes unless a note is
+  anchored on it, and so does an opening italic title identical to the tab's. A number line later in a tab stays: XLV's
+  text is printed after L C. Heads set in capitals are given in title case.
+- **`megasthenesNotes`**: Fragment XLIII's note 3 is cited inside note 2. It is spliced into note 2 in square brackets
+  at its "[3]".
+
+`check-twins` reports Fragment XXVI and Arrian's chapter X sharing 61%. That is right: the fragment *is* Arrian's chapter
+X, printed twice in the book. Re-run after touching: `node .claude/fetch-book.js megasthenes-indica` (reads the cache;
+check "1 page(s) with two note lists made one (13 notes)", 228 notes, no warning, and no "does not reproduce").
