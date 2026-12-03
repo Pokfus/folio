@@ -35,17 +35,18 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1503", released: "2026-12-03T16:17Z" };
+window.FOLIO_VERSION = { v: "1.1504", released: "2026-12-03T16:23Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 30 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 31 new books; battle overviews",
     items: [
       "The <b>Politics: East Asia</b> and <b>The EU as an External Power</b> collections have been removed, with their 512 cards; their glossary terms stay.",
       "Thomas Robert Malthus's <b>Essay on the Principle of Population</b> joins the Library, in its first edition of 1798.",
       "Nietzsche's <b>Thus Spake Zarathustra</b> joins the Library: the Prologue and all eighty discourses, in Thomas Common's translation of 1909.",
       "Sorted by date, the Library now gives <b>every century BCE its own section</b>, as it already did for every century CE.",
+      "Nietzsche's <b>Beyond Good and Evil</b> joins the Library in Helen Zimmern's 1907 translation, its 296 numbered sections kept.",
       "Megasthenes' <b>Indica</b> joins the Library: the fragments of his account of Mauryan India, with Arrian's Indika, in McCrindle's translation of 1877.",
       "In the Library, a text whose author is not known now names its author as <b>Unknown</b> rather than Anonymous.",
       "Gregory of Tours' <b>History of the Franks</b> joins the Library in Ernest Brehaut's 1916 selections, checked against five scans of the printing.",

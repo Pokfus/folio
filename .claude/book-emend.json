@@ -2794,6 +2794,27 @@
   {"ch":49,"in":"text","from":"praised Prince Tse Lii, saying","to":"praised Prince Tse Lü, saying","kind":"scan misreading","why":"the same prince is 'Prince Tse Lü' at the end of the anecdote"},
   {"ch":49,"in":"text","from":"Prince Tse Lii was held captive","to":"Prince Tse Lü was held captive","kind":"scan misreading","why":"the same prince is 'Prince Tse Lü' at the end of the anecdote"}
  ],
+ "nietzsche-beyond-good-and-evil": [
+  {"ch":2,"in":"text","from":"of ail “Will to Power”","to":"of all “Will to Power”","kind":"scan misreading","why":"l read as i; non-word"},
+  {"ch":2,"in":"text","from":"<i>Dianysiokolakes</i>","to":"<i>Dionysiokolakes</i>","kind":"scan misreading","why":"o read as a: the Greek word (from Dionysius, the tyrant) is spelt Dionysiokolax four lines on"},
+  {"ch":3,"in":"text","from":"(which everleaps and","to":"(which overleaps and","kind":"scan misreading","why":"o read as e; non-word"},
+  {"ch":3,"in":"text","from":"that transguring, complementary","to":"that transfiguring, complementary","kind":"scan misreading","why":"the fi ligature lost; non-word"},
+  {"ch":3,"in":"text","from":"tempter’s art and develry of","to":"tempter’s art and devilry of","kind":"scan misreading","why":"i read as e; non-word"},
+  {"ch":4,"in":"text","from":"merely charch-going people","to":"merely church-going people","kind":"scan misreading","why":"u read as a; non-word"},
+  {"ch":5,"in":"text","from":"and cails it his pride","to":"and calls it his pride","kind":"scan misreading","why":"l read as i; non-word"},
+  {"ch":5,"in":"text","from":"genius for adomment, if","to":"genius for adornment, if","kind":"scan misreading","why":"'rn' read as 'm'; non-word"},
+  {"ch":5,"in":"text","from":"to drink; be did not die","to":"to drink; he did not die","kind":"scan misreading","why":"h read as b: the subject is Eros"},
+  {"ch":6,"in":"text","from":"the latter tequires more","to":"the latter requires more","kind":"scan misreading","why":"r read as t; non-word"},
+  {"ch":6,"in":"text","from":"intellectually, and fs far","to":"intellectually, and is far","kind":"scan misreading","why":"i read as f; non-word"},
+  {"ch":6,"in":"text","from":"<i>Grandprobleme der Ethik</i>","to":"<i>Grundprobleme der Ethik</i>","kind":"scan misreading","why":"u read as a: Schopenhauer's Die beiden Grundprobleme der Ethik; the letter is damaged in the scan"},
+  {"ch":7,"in":"text","from":"pride, ail tenacious will","to":"pride, all tenacious will","kind":"scan misreading","why":"l read as i; non-word"},
+  {"ch":7,"in":"text","from":"plebeian, who cat ruthlessly","to":"plebeian, who cut ruthlessly","kind":"scan misreading","why":"u read as a; non-word in context"},
+  {"ch":8,"in":"text","from":"concern is appeaance and","to":"concern is appearance and","kind":"typo","why":"letter lost; non-word"},
+  {"ch":9,"in":"text","from":"Jean Paul knew what be was doing","to":"Jean Paul knew what he was doing","kind":"scan misreading","why":"h read as b"},
+  {"ch":10,"in":"text","from":"for a man mot to have","to":"for a man not to have","kind":"scan misreading","why":"n read as m; non-word"},
+  {"ch":6,"in":"text","from":"an endowment~that","to":"an endowment—that","kind":"scan misreading","why":"a dash read as a tilde, which the printing does not use"},
+  {"ch":11,"in":"text","from":"<i>vicious!</i>~See","to":"<i>vicious!</i>—See","kind":"scan misreading","why":"a dash read as a tilde, which the printing does not use"}
+ ],
  "novgorod-chronicle": [
   {"ch":1,"in":"text","from":"with the men ol Novgorod","to":"with the men of Novgorod","kind":"scan misreading","why":"l for f"},
   {"ch":1,"in":"text","from":"died at Nov-1 gorod,","to":"died at Novgorod,","kind":"line-break hyphen","why":"line-break hyphen and a stray figure left inside the name"},

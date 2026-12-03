@@ -29553,6 +29553,121 @@ const BOOKS = {
       { n: 7, label: "The Indika of Arrian", from: MEG_ARRIAN, to: MEG_PAGES.length },
     ],
   },
+  "nietzsche-beyond-good-and-evil": {
+    title: "Beyond Good and Evil",
+    // the subtitle the first edition (Leipzig, 1886) prints, as this translation renders it
+    subtitle: "Prelude to a Philosophy of the Future",
+    author: "Friedrich Nietzsche",
+    translator: "Helen Zimmern",
+    edition: "The Macmillan Company, New York, 1907",
+    /* Written in 1885–86 (the Preface is dated June 1885) and published in Leipzig in 1886. `year` is the earliest
+       year `written` states. */
+    written: "1885–86",
+    year: 1885,
+    // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the translation of 1907
+    glossUntil: 1907,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Nietzsche died in 1900; Helen Zimmern, the translator, died in 1934, so the English is public domain under the
+       pre-1930 rule in the United States and under life plus seventy (2004) elsewhere — Wikisource's own
+       translation-licence tag on the work says both layers are public domain. THE SOURCE IS WIKISOURCE's
+       transcription of the Macmillan printing of 1907 (Index: "Beyond good and evil, prelude to a philosophy of the
+       future (IA beyondgoodevilpr00nie).pdf"), proofread page by page: every page fetched carries
+       `data-page-quality="3"`. Project Gutenberg's ebook 4363 is the same translation as reprinted in the Complete
+       Works (1909–13), but its transcriber set every italic in CAPITALS and altered the spelling (-ize for -ise,
+       "skeptic"), so the scan-backed text is the better witness; Gutenberg is used only to check it (`reFixes`).
+
+       ---------- WHAT IS TAKEN ----------
+       The Preface, the nine chapters and the closing poem, "From Lofty Mountains", which the printing heads
+       "EPODE." (the wiki page is named "Aftersong"). Not taken: the translator's Introduction (the part of the volume
+       that comments on the text), the title page, the contents and the publisher's advertisements. No German
+       original is given. */
+    rights:
+      "Public domain worldwide. Friedrich Nietzsche published Jenseits von Gut und Böse in Leipzig in 1886 and " +
+      "died in 1900. Helen Zimmern's translation was published in 1907; she died in 1934. The text is the " +
+      "proofread Wikisource transcription of the Macmillan printing of 1907.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Beyond_Good_and_Evil",
+
+    /* THE FRONT MATTER — chapter 0. Every quotation in it was found in this text; the dates are the record's. Where
+       the reading of the book is disputed it says so rather than picking a side. */
+    about: [
+      "<b>Beyond Good and Evil</b> is Friedrich Nietzsche's attack on the philosophers who came before him, and on " +
+        "the morality he believed they had all taken for granted. It opens with a joke and a challenge: " +
+        "<i>Supposing that Truth is a woman—what then?</i> The dogmatists, he suggests, have courted her clumsily " +
+        "and never won her. Its first chapter asks why we want truth at all — <i>why not rather untruth?</i> — and " +
+        "argues that every great philosophy has been <i>the confession of its originator, and a species of " +
+        "involuntary and unconscious auto-biography</i>.",
+      "The book is written in short numbered sections, 296 of them, gathered in nine chapters: on the prejudices " +
+        "of philosophers, the free spirit, religion, a chapter of aphorisms, the natural history of morals, " +
+        "scholars, our virtues, the peoples of Europe, and the question <i>What is noble?</i> Its best-known ideas " +
+        "are here: that the world seen from within would be <i>Will to Power</i>, <i>and nothing else</i>; that " +
+        "there is <i>master-morality and slave-morality</i>; and that the real philosopher is not one of the " +
+        "<i>philosophical workers</i> who fix and formalise the values already held, but one whose task " +
+        "<i>requires him to create values</i>. Its fourth chapter holds lines often quoted on " +
+        "their own, among them <i>He who fights with monsters should be careful lest he thereby become a " +
+        "monster</i>. It ends with a poem.",
+      "Nietzsche was born in 1844 at Röcken in Saxony, the son of a Lutheran pastor. At twenty-four he became " +
+        "professor of classical philology at Basel, and he left the post in 1879 because of illness. He spent the " +
+        "following decade moving between Switzerland, Italy and the south of France, writing a book or more a " +
+        "year; <i>Thus Spoke Zarathustra</i> came just before this one. <i>Beyond Good and Evil</i> was published " +
+        "in 1886 at his own expense and sold few copies; <i>On the Genealogy of Morality</i> followed it in 1887. " +
+        "He collapsed in Turin in January 1889 and never recovered; he died in Weimar in 1900.",
+      "His words about the strong and the weak, about Jews, Germans and women, have been read in very different " +
+        "ways — as a critique of the nationalism and anti-Semitism of his time, which he calls a <i>folly</i>, " +
+        "and as the source of ideas taken up after his death by people he could not have answered. " +
+        "How far either reading holds is still argued over.",
+      "Helen Zimmern's translation was published in 1907 and reprinted in the English collected edition of " +
+        "Nietzsche's works. It is given in the book's own order: the Preface, the nine chapters, and the closing " +
+        "poem, so a tab's number runs one ahead of the chapter's. Nietzsche's numbers are kept at the head of each " +
+        "section, since the book is cited by them; they run straight through the book, and the fourth chapter " +
+        "has two extra sections, 65a and 73a. The few notes are the English edition's. Not included: the translator's " +
+        "introduction, the title page and the contents.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 11 }, (_, i) => i + 1),
+    page: (n) => "Beyond Good and Evil/" + (n === 1 ? "Preface" : n === 11 ? "Aftersong" : "Chapter " + toRoman(n - 1)),
+    titleOf: (n) => [null, "Preface",
+      "I. Prejudices of Philosophers",
+      "II. The Free Spirit",
+      "III. The Religious Mood",
+      "IV. Apophthegms and Interludes",
+      "V. The Natural History of Morals",
+      "VI. We Scholars",
+      "VII. Our Virtues",
+      "VIII. Peoples and Countries",
+      "IX. What Is Noble?",
+      "From Lofty Mountains",
+    ][n],
+    // the aphorism numbers are centred lines of their own — see `nietzschePrep`
+    prep: "nietzsche",
+    aphorismSlips: [
+      [57, 53, 58, "III: the number over “Has it been observed to what extent outward idleness” is transcribed 53; " +
+        "the scan (p. 75, the PDF's page 95) prints 58, and the run is 57, 58, 59"],
+    ],
+    /* THE PRINTED PAGE READS X AND THE TRANSCRIPTION READS Y — each row read off the scan of the 1907 printing (the
+       PDF page beside it), and found by a word-by-word diff of the whole import against Gutenberg 4363 (whose text is
+       a later revision of this translation: where the two simply word a sentence differently, nothing is changed).
+       Slips that are not words at all (`charch`, `cails`, `tequires` …) are rows of `.claude/book-emend.json`. */
+    fixes: [
+      ["the grand style of it seems", "the grand style of architecture. It seems",
+        "Preface: a line lost at the page join; the scan (p. 2, PDF 22) prints “the grand style of architecture. It seems”"],
+      ["the joke Epicurus took, the liberty", "the joke Epicurus took the liberty", "§7: a stray comma; the scan (p. 12, PDF 32) has none"],
+      ["myself!}—and one", "myself!)—and one", "§27: a brace for the closing bracket; the scan (p. 40, PDF 60) prints “myself!)”"],
+      ["its “modern is\": all of them", "its “modern ideas”: all of them",
+        "§44: the word cut short and its closing quotation mark straight; the scan (p. 58, PDF 78) prints “modern ideas”"],
+      ["</span> What person <i>is</i> begins", "</span> What a person <i>is</i> begins", "§130: the scan (p. 94, PDF 114) prints “What a person is”"],
+      ["immediate personal vents", "immediate personal events", "§188: the scan (p. 108, PDF 128) prints “personal events”"],
+      ["the searing of a new ruling caste", "the rearing of a new ruling caste", "§251: the scan (p. 210, PDF 230) prints “rearing”"],
+      ["he as no doubt that the exchange", "he has no doubt that the exchange", "§265: the scan (p. 241, PDF 261) prints “has”"],
+      ["“the fight time”", "“the right time”", "§274: the scan (p. 250, PDF 270) prints “right time”, for καιρός"],
+      ["always rambling and mumbling", "always rumbling and mumbling", "§292: the scan (p. 259, PDF 279) prints “rumbling”"],
+    ],
+    /* The edition's own heads, which Folio prints above the text itself: the half-title "BEYOND GOOD AND EVIL." over
+       the First Chapter, "PREFACE.", "FIRST CHAPTER." … and each chapter's title in capitals, "EPODE." and "FROM
+       LOFTY MOUNTAINS." — every one a centred line in capitals. dropHeads strips blocks only from the START of a
+       section, so a capitalised line inside the text is never reached. */
+    dropHeads: [/^[-A-Z\s,.'?!;:—–]+$/],
+  },
 
   "ricardo-principles": {
     title: "On the Principles of Political Economy, and Taxation",
@@ -33432,6 +33547,60 @@ let MANIFESTO_BASE_PART = "preface";
    nothing. Here every list on the page becomes one, its items in the order their markers stand in the text (the
    order `cleanBody` numbers them in), so each marker opens its own note. Counted; a page with one list is left
    alone. */
+/* `prep: "nietzsche"` — Zimmern's Beyond Good and Evil (Dec 2026). The 1907 printing numbers its 296 aphorisms
+   straight through the book (1–23 in the First Chapter, 24–44 in the Second … 257–296 in the Ninth, with 65a and
+   73a beside 65 and 73), each number a centred line OF ITS OWN above its paragraph: `<div class="wst-center"><p>24.
+   </p></div>`. None of the `sections` rules can read that — `leading` wants the figure inside the paragraph and
+   restarts its forward guard at 0 on every chapter, so the Second Chapter's 24 would be refused as a leap — so the
+   number is lifted here, on the raw page, into a `bk-n` marker at the head of the paragraph it stands over, which
+   `stripTags` keeps. Its `data-n` is ten times the number, plus one for an `a`, so 65a sorts between 65 and 66.
+   Read, never composed: every number is checked to move the run forward by one (or to be the `a` of the one before
+   it), and a number with no paragraph under it is reported. One printed number is set "29," with a comma; it is
+   read as 29. Two kinds of furniture go too: the ⟨ ⟩ that mark the two words of the First Chapter which Wikisource
+   supplied from other editions for a damaged page (`__reconstruct_bracket` spans — `ws-noexport`, but on a span,
+   which cleanBody's div rule does not reach; the words themselves stay), and the hidden spacer divs and the
+   centred rule under the half-title. The First Chapter's head and its first number share one paragraph
+   ("FIRST CHAPTER.<br>PREJUDICES OF PHILOSOPHERS.<br>1."); the number is taken off its end and the head left to
+   `dropHeads`; its paragraph sits in the same centred div as the half-title, so the head-and-number paragraph is
+   also read on its own. Aphorism 237 is verse: its number gets a paragraph of its own above the poem.
+   A number the transcription misreads is repaired only from the scan, by a row of the book's `aphorismSlips`
+   ([the number before, the transcription's, the print's, why]), each counted and reported when it does not fire. */
+const NIETZSCHE = { marks: 0, last: 0, slips: Object.create(null) };
+function nietzschePrep(h, warn) {
+  h = h.replace(/<span class="(?:&#95;|_){2}reconstruct(?:&#95;|_)bracket[^"]*">[^<]*<\/span>/g, "")
+    .replace(/<div class="wst-dhr"[^>]*>[\s\S]*?<\/div>/g, "")
+    .replace(/<hr class="wst-rule[^"]*"[^>]*\/?>/g, "");
+  const take = (m, inner, open, close) => {
+    const flat = inner.replace(/<(?!br\b)[^>]*>/g, "");
+    const got = /^([\s\S]*?)(?:<br\s*\/?>\s*)?(\d{1,3})(a?)\s*[.,]\s*$/.exec(flat.trim());
+    if (!got) return m;
+    let v = +got[2];
+    const a = got[3] === "a";
+    for (const [before, read, printed] of BOOK.aphorismSlips || []) {
+      if (!a && NIETZSCHE.last === before && v === read) {
+        v = printed; NIETZSCHE.slips[before + ">" + read] = (NIETZSCHE.slips[before + ">" + read] || 0) + 1;
+      }
+    }
+    if (a ? v !== NIETZSCHE.last : v !== Math.floor(NIETZSCHE.last) + 1)
+      warn("aphorism " + v + (a ? "a" : "") + " does not follow " + NIETZSCHE.last);
+    NIETZSCHE.last = a ? v + 0.5 : v;
+    NIETZSCHE.marks++;
+    const head = got[1].replace(/(?:<br\s*\/?>\s*)+$/, "").trim();
+    return (head ? open + "<p>" + head + "</p>" + close : "") +
+      "@@NZ" + (v * 10 + (a ? 1 : 0)) + ":" + v + (a ? "a" : "") + "@@";
+  };
+  /* ONE sweep, in reading order, so the forward check sees the numbers as they stand: the second alternative is the
+     First Chapter's head and number, in the half-title's div — a paragraph whose last line is the number. */
+  h = h.replace(/<div class="wst-center[^"]*">\s*<p>((?:(?!<\/p>)[\s\S])*?)<\/p>\s*<\/div>|<p>((?:(?!<\/?p\b)[^])*?<br\s*\/?>\s*\d{1,3}\.\s*)<\/p>/g,
+    (m, inner, bare) => inner !== undefined ? take(m, inner, '<div class="wst-center tiInherit">', "</div>") : take(m, bare, "", ""));
+  // the gap may close the half-title's div (aphorism 1), which is put back before the paragraph
+  h = h.replace(/@@NZ(\d+):(\w+)@@((?:\s|<link\b[^>]*>|&#32;|<\/div>)*)<p>/g,
+    (m, key, label, gap) => gap + '<p><span class="bk-n" data-n="' + key + '">' + label + "</span> ");
+  h = h.replace(/@@NZ(\d+):(\w+)@@((?:\s|<link\b[^>]*>|&#32;)*)(?=<div class="ws-poem)/g,
+    (m, key, label, gap) => '<p><span class="bk-n" data-n="' + key + '">' + label + "</span></p>" + gap);
+  for (const left of h.matchAll(/@@NZ\d+:(\w+)@@/g)) warn("aphorism " + left[1] + " has no paragraph under it");
+  return h.replace(/@@NZ\d+:\w+@@/g, "");
+}
 const MEG_LISTS = { pages: 0, notes: 0 };
 function megasthenesPrep(h, warn) {
   const lists = [...h.matchAll(/<ol class="references"[^>]*>([\s\S]*?)<\/ol>/g)];
@@ -50604,6 +50773,7 @@ async function fetchEnglish() {
     if (BOOK.prep === "rights") h = rightsPrep(h, warn);
     if (BOOK.prep === "ebbinghaus") h = ebbinghausPrep(h, warn);
     if (BOOK.prep === "megasthenes") h = megasthenesPrep(h, warn);
+    if (BOOK.prep === "nietzsche") h = nietzschePrep(h, warn);
     if (BOOK.prep === "manifesto") { MANIFESTO_BASE_PART = n === 1 ? "preface" : "opening"; h = manifestoPrep(h, pageNames[0], warn); }
     /* THE CHAPTER'S OWN PRINTED HEAD, read and then removed, for an edition whose titles are only on
        the chapter pages — see sanKuoHead for why the contents pages are the worse reading. It runs on
@@ -51207,6 +51377,12 @@ function writeEnglish(chapters, warnings) {
     }
   }
   if (BOOK.prep === "ebbinghaus") console.log("  ebbinghaus: " + JSON.stringify(EBB));
+  if (BOOK.prep === "nietzsche" && !NIETZSCHE.marks) console.log("  nietzsche: every page read from cache (the numbers were read when it was filled)");
+  else if (BOOK.prep === "nietzsche") {
+    console.log("  nietzsche: " + NIETZSCHE.marks + " aphorism number(s) read");
+    for (const [before, read, printed] of BOOK.aphorismSlips || [])
+      console.log("    slip " + read + " → " + printed + " (after " + before + "): " + (NIETZSCHE.slips[before + ">" + read] ? "fired" : "DID NOT FIRE"));
+  }
   if (BOOK.prep === "megasthenes" && MEG_LISTS.pages) console.log("  megasthenes: " + MEG_LISTS.pages + " page(s) with two note lists made one (" + MEG_LISTS.notes + " notes)");
   if (BOOK.prep === "megasthenes") console.log("  megasthenes: " + MEG_STAT.heads + " head line(s), " + MEG_STAT.prose +
     " indented paragraph(s) set as prose, " + MEG_STAT.num + " opening number line(s) and " + MEG_STAT.title + " repeated title(s) dropped, " + MEG_STAT.caps + " head(s) in capitals set in title case");

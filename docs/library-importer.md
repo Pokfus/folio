@@ -3818,6 +3818,37 @@ Schwanbeck's four Books, the Doubtful Fragments and Arrian (`megAt`). Three pass
 X, printed twice in the book. Re-run after touching: `node .claude/fetch-book.js megasthenes-indica` (reads the cache;
 check "1 page(s) with two note lists made one (13 notes)", 228 notes, no warning, and no "does not reproduce").
 
+## `prep: "nietzsche"` — numbered sections set as centred lines of their own (Dec 2026, Beyond Good and Evil)
+
+Zimmern's translation (Macmillan, New York, 1907) is transcluded on Wikisource one page per chapter from a proofread scan
+(every page `data-page-quality="3"`): the Preface, Chapters I–IX and "Aftersong" (the printing's "EPODE. FROM LOFTY
+MOUNTAINS."). Nietzsche's 296 aphorisms are numbered straight through the book, plus 65a and 73a, and each number is a
+centred paragraph of its own above its text (`<div class="wst-center"><p>24.</p></div>`). No `sections` rule reads that —
+`leading` wants the figure inside the paragraph and restarts its forward guard at 0 on every page, so chapter II's 24 is
+refused as a leap. `nietzschePrep`, on the raw page:
+- **lifts each number into a `bk-n` marker at the head of the paragraph under it** (`data-n` = 10 × the number, + 1 for an
+  `a`). One sweep, in reading order, checked forward by one (or the `a` of the one before), each failure reported. The
+  `a` arrives in a `wst-asc` span or a small-caps one; inner tags are stripped before the number is read. One number is
+  printed "29," and read as 29.
+- **Aphorism 1 shares a paragraph with the chapter head** ("FIRST CHAPTER.<br>PREJUDICES OF PHILOSOPHERS.<br>1."), inside
+  the half-title's div with a rule between, so the div-anchored form cannot see it; a second alternative of the SAME
+  regex reads a paragraph whose last line is the number (as two passes the forward check met 1 after 23). The head is
+  left to `dropHeads` (one all-capitals pattern, as for The Prince).
+- **Aphorism 237 is verse**: its marker gets a paragraph of its own above the `ws-poem` block.
+- Drops the `__reconstruct_bracket` spans (the ⟨ ⟩ round two words Wikisource supplied for a damaged page — `ws-noexport`,
+  but on a span, which cleanBody's div rule does not reach), the hidden `wst-dhr` spacers and the half-title's rule.
+- **`aphorismSlips`** repairs a misread number from the scan: chapter III's 58 is transcribed 53 (PDF page 95). Counted;
+  "DID NOT FIRE" is printed when a row stops matching (and the tally is skipped on a cached run, where the prep never runs).
+
+Ten `fixes` were read off the scan after a word-by-word diff against Gutenberg 4363 — which is the Complete Works reprint,
+a later revision of the translation with italics in capitals and -ize spellings, so most differences are the revision
+and were left; the closing poem there is a different translator's. The lost words: "architecture. It" at the Preface's
+page join, "modern ideas" cut to "modern is", "What a person is". Seventeen non-word slips are rows of `book-emend.json`.
+
+Re-run after touching: `node .claude/fetch-book.js nietzsche-beyond-good-and-evil --force` (check "298 aphorism
+number(s) read", "slip 53 → 58 (after 57): fired", ten fixes each applied once, no warning), then
+`node .claude/book-checks.js nietzsche-beyond-good-and-evil`.
+
 ## `prep: "ricardo"` — a DP file with its notes at the end and notes cited from notes (Dec 2026, Ricardo's Principles)
 
 Gutenberg ebook 33310 is Distributed Proofreaders' transcription of the FIRST edition (John Murray, 1817), the

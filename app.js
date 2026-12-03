@@ -20161,6 +20161,35 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ],
     },
     {
+      id: "nietzsche-beyond-good-and-evil",
+      title: "Beyond Good and Evil",
+      subtitle: "Prelude to a Philosophy of the Future",
+      author: "Friedrich Nietzsche",
+      written: "1885–86",
+      year: 1885,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Philosophy",
+      translator: "Helen Zimmern",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the translation of 1907
+      glossUntil: 1907,
+      edition: "The Macmillan Company, New York, 1907",
+      /* No limit to state: Nietzsche died in 1900 and Zimmern in 1934. Wikisource's proofread transcription of the
+         1907 printing, one page per chapter. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Friedrich Nietzsche published Jenseits von Gut und Böse in Leipzig in 1886 and " +
+        "died in 1900. Helen Zimmern's translation was published in 1907; she died in 1934. The text is the " +
+        "proofread Wikisource transcription of the Macmillan printing of 1907.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Beyond_Good_and_Evil",
+      /* NO `origLang`: no German original is given. Eleven tabs — the Preface, the nine chapters and the closing
+         poem — so a tab's number runs one ahead of the chapter's. Nietzsche's 296 numbered sections (and 65a, 73a)
+         are kept as section markers. */
+      chapterWord: "Section",
+      count: 11,
+      total: 11,
+    },
+    {
       id: "ricardo-principles",
       title: "On the Principles of Political Economy, and Taxation",
       author: "David Ricardo",
