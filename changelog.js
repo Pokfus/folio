@@ -35,14 +35,18 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1506", released: "2026-12-03T16:55Z" };
+window.FOLIO_VERSION = { v: "1.1511", released: "2026-12-03T17:16Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 33 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 37 new books; battle overviews",
     items: [
       "Ulysses S. Grant's <b>Personal Memoirs</b> joins the Library: both volumes of 1885–86, from boyhood and the Mexican War to Appomattox.",
+      "The Seneca Falls <b>Declaration of Sentiments</b> of 1848 joins the Library, with the convention's twelve resolutions, checked against the printed page.",
+      "Frederick Jackson Turner's <b>The Significance of the Frontier in American History</b> (1893) joins the Library, with his 54 notes.",
+      "Upton Sinclair's <b>The Jungle</b>, his 1906 novel of the Chicago stockyards, joins the Library in its first edition.",
+      "Jacob A. Riis's <b>How the Other Half Lives</b> joins the Library: his 1890 study of New York's tenements, with its tables and notes.",
       "Karl Marx's <b>Capital</b>, Volume I, joins the Library in Moore and Aveling's translation, edited by Engels, with its notes and tables.",
       "The <b>Politics: East Asia</b> and <b>The EU as an External Power</b> collections have been removed, with their 512 cards; their glossary terms stay.",
       "Thomas Robert Malthus's <b>Essay on the Principle of Population</b> joins the Library, in its first edition of 1798.",
@@ -95,6 +99,7 @@ window.CHANGELOG = [
       "On vocabulary cards, the <b>forms and conjugation table</b> now sits right above the example sentences.",
       "Pinyin such as <b>xī</b> no longer shows the dot of the i under the tone mark.",
       "The <b>Collection / All</b> switch on card maps no longer cuts off the chosen option's outline at its corners.",
+      "<b>100 cards gain a picture</b> across Russia, India, the United States, Astronomy, Korea, Biology, Palaeontology, Japan, Psychology and the Second World War.",
     ],
   },
   {

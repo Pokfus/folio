@@ -3891,6 +3891,62 @@ holds the finished chapter, so a change to either function needs `--force`.
 Re-run after touching: `node .claude/fetch-book.js marx-capital --force` (38 fetches), check "capital: {tables:46,
 heads:38, headLines:114, sigs:6, partHeads:1}" and 1105 notes, then `node .claude/book-emend.js --check`.
 
+## The Jungle — a plain scan-backed transclusion, proofread, a second printing as witness (Dec 2026, Sinclair, first edition 1906)
+
+`The Jungle (Sinclair, 1906)` on Wikisource is the transclusion of `The Jungle (1906).djvu` (Doubleday, Page & Co., New York),
+one subpage per chapter (`/Chapter 1` … `/Chapter 31`), each a plain page range, so the entry needs no layout. The index is
+PROOFREAD (progress C), not validated — the rights line says "proofread". The chapters have no titles (`titleOf` gives the
+numeral, as the Meditations' does). Not in copyright in the United States; in life-plus-seventy countries until the end of
+2038 (Sinclair died in 1968), and `rights` says so. What it needed:
+- **`dropHeads`** takes each centred "CHAPTER II" and, over chapter I, "THE JUNGLE CHAPTER I"; two `reFixes` rows take the
+  printed THE END under XXXI and a blank line opening the Lithuanian song's block in I.
+- **Project Gutenberg 140 is a different printing** (American spelling where this scan has *centre*, *travelled*), so it is a
+  witness for slips, never a source of readings: a word-by-word diff gave the eleven emendations in `book-emend.json`, each
+  a reading the scan cannot mean (*a sill of his own*, *themtraps*, *fear least*), with Gutenberg's reading named. Its
+  editorial variants (*afterward*, *Jurgis'*, figures for numbers) are not taken.
+- Two footnotes, both Sinclair's. Eleven wrong glossary links are off (`book-gloss-off.json`), and Kansas in *Kansas City*.
+
+Re-run after touching: `node .claude/fetch-book.js sinclair-jungle --force` (31 fetches). Then check for 31 chapters, 2
+notes, about 148,000 words, no blockquote holding "CHAPTER" or "the end".
+
+## `prep: "riis"` — pictures, verse and tables in a proofread Gutenberg file (Dec 2026, How the Other Half Lives)
+
+Gutenberg ebook 45502 (Scribner's first edition, New York, 1890), read from the pglaf mirror while gutenberg.org was
+down. `riisPrep` rewrites it for `extractPgChapters`, every count checked and throwing on a mismatch:
+- **28 divisions**: the Preface (front, `id="PREFACE"`), then the Introduction, the 25 chapters and the Appendix, each
+  given a sequential `<h5 id="RIIS_N">` numeral (`chapterHead`) after the printed I..XXV are checked, its subtitle the
+  `<h4>` the reader drops. The footnote block's place becomes the rule that closes the Appendix.
+- **Lowell's epigraph** stands on a page of its own as a division of its own; it is made the head of the Introduction
+  (the last chapter quotes it back), and the running title over page 1 goes.
+- **27 notes in one block at the end**, each moved to the foot of its marker's division in James's anchor form.
+  **Notes 4 and 17 are cited from pictures' captions** and describe the pictures, so they go with them (checked: the
+  extractor would otherwise report note 17 "printed but never cited"). Three markers in the Appendix's table cells stay.
+- **Pictures in four wrappers** (`figcenter`, `figleft`, a two-half `figure-container`, and one plain `<div>` holding a
+  picture twice for e-readers) all become the bare `figcenter` the reader drops with its caption.
+- **Page marks are `<a class="pagenum">`**, 303 in the text (six roman ones in the front matter are not); 27 fall inside a
+  word and go with nothing in their place, one (page 294, "as|justly") falls between words with no space and gets one.
+- Tables are bare (wrapped for the reader), their centred captions become head lines, the key under the Bend's table
+  a paragraph, verse a quotation a stanza to a paragraph; typographic entities are written as characters.
+
+Re-run after touching: `node .claude/fetch-book.js riis-other-half` (reads the cache; check "28 divisions, 25 notes (25
+markers …), 4 head(s) inside a chapter, 9 table(s) kept, 44 figure(s) left out, 259 printed page mark(s)" and no
+warnings), then `node .claude/book-checks.js riis-other-half`.
+
+## `prep: "turner"` — one essay cut out of a Gutenberg collection (Dec 2026, Turner's frontier essay)
+
+Gutenberg 22994 is Turner's *The Frontier in American History* (Holt, 1920); the book is its chapter I, the 1893 paper in
+Turner's own reprint (his first note: "The present text is that of the Report of the American Historical Association for
+1893"). Wikisource's page redirects to a no-scan copy of the same ebook. `turnerPrep` reshapes the file for `pgchapters`:
+the old file writes `***START OF` with no space (so the prep finds it by regex and writes the form the reader wants); the
+essay runs from `<h2>I</h2>` to chapter II's head and gets the `<hr class="chap">` the file lacks; note keys are page and
+index with the serial last (`Footnote_25:1_41`) and become the serial twice; `pagenum` spans are in single quotes; the
+title `<h3>` carries note 1 and becomes the `<h4>` the reader carries a head note onto; four `blockquot` divs become
+blockquotes; one transcriber's `<ins class="corr">` stop is unwrapped. 54 notes, 54 markers, 4 quotations and 1 correction
+are asserted.
+
+Re-run after touching: `node .claude/fetch-book.js turner-frontier --force` (check 1 division, 54 notes, 54 markers, 1 on a
+chapter head, 38 page marks), then `node .claude/book-emend.js --apply turner-frontier`.
+
 ## `prep: "grant"` and `back` — both of Grant's volumes in one Widger file (Dec 2026, the Personal Memoirs)
 
 Wikisource's "Personal Memoirs of U. S. Grant" is a plain text pasted from Gutenberg, not a scan-backed transcription, so the

@@ -759,6 +759,18 @@
    "offIn": [
    ]
   },
+  "turner-frontier": {
+   "off": [
+    ["Palatine_Hill", "'the Palatine Germans' — the Rhineland Palatinate, not the Roman hill"],
+    ["Council", "'Council Bluffs', the Iowa city — not a state's council"],
+    ["Rhodes", "James Ford Rhodes, the historian, and his 'History of the United States' — not the island"],
+    ["Clay", "Henry Clay, 'Harry of the West' — not the sediment"],
+    ["Providence", "divine Providence — not the city in Rhode Island"],
+    ["Madison", "James Madison — not the city in Wisconsin"]
+   ],
+   "offIn": [
+   ]
+  },
   "fdr-fireside-chats-speeches": {
    "off": [
     ["Commonwealth_of_Nations", "the Commonwealth Club of San Francisco, and the Commonwealth of the Philippines (1941) — never the British Commonwealth"],
@@ -2481,6 +2493,24 @@
    "offIn": [
    ]
   },
+  "sinclair-jungle": {
+   "off": [
+    ["Commonwealth_of_Nations", "Lloyd's book 'Wealth versus Commonwealth' and the socialists' 'Coöperative Commonwealth' — not the association of states"],
+    ["Paris", "'plaster of Paris', the material — not the city"],
+    ["Horse", "'the One-Horse Shay', Holmes's poem of a carriage that falls to pieces all at once — not the animal"],
+    ["Castle", "'Dream Castles', a name painted on a dance hall — not a lord's fortified home"],
+    ["Goat", "'the Office Goat', a nickname in a socialist paper — not the animal"],
+    ["Hor-Aha", "'Aha!', a drunken exclamation — not the Egyptian king"],
+    ["Ka_(Egyptian_soul)", "'Kas yra?', Lithuanian for 'what is it?' — not the Egyptian life force"],
+    ["Providence", "'a merciful Providence', divine providence — not the city in Rhode Island"],
+    ["Troy", "'toiled like a Trojan', an idiom — not the ancient city"],
+    ["Greek_fire", "'liquid fire' leaping from the steel mill's caldrons — not the Byzantine weapon"],
+    ["Federation", "'a Civic Federation decoy-duck', the National Civic Federation, a body of employers and union leaders — not a union of states"]
+   ],
+   "offIn": [
+    ["Kansas_(state)", [2, 20, 23, 26], "'Kansas City', the packing centre on the Missouri — the city, not the state (chapters 30 and 31 name the state)"]
+   ]
+  },
   "stowe-uncle-toms-cabin": {
    "off": [
     ["Starets", "'old Elder Robbins', a preacher whose psalm a slave boy mimics — not the Orthodox elder"],
@@ -3159,6 +3189,29 @@
    "offIn": [
     ["Latin", [5], "the only Latin in this chapter is the Latin cross of a church's plan — not the language"],
     ["Turkey", [11], "a Turkey carpet — not the country"]
+   ]
+  },
+  "riis-other-half": {
+   "off": [
+    ["Sound", "Long Island Sound, 'the ride up the Sound to the Potter's Field' — not the wave"],
+    ["Council", "the Council of Hygiene, a body of New York physicians — not the political institution"],
+    ["Water", "Water Street, where Ellen Collins owned houses — not the compound"],
+    ["Castle", "Castle Garden, the immigrant landing depot at the Battery — not a fortified home"],
+    ["Cedar", "Cedar Street in lower Manhattan — not the tree"],
+    ["Houston", "Houston Street in lower Manhattan — not the Texan city"],
+    ["Madison", "Madison Street on the Lower East Side — not the capital of Wisconsin"],
+    ["Jersey", "Jersey City, New Jersey — not the Channel Island"],
+    ["Frog", "Frog Hollow, a slum across the Harlem River — not the amphibian"],
+    ["Philosophy", "'Philosophy … naturally inhabits the tenements': good humour, an ordinary word — not the discipline"],
+    ["Guild", "the Neighborhood Guilds, settlement houses — not the medieval trade association"],
+    ["St._Paul", "the apostle's 'description of the last days' — not the capital of Minnesota"],
+    ["Napoleon", "'a Napoleon III. to clean up' — the nephew, not Napoleon Bonaparte"],
+    ["Bernard_Montgomery", "the 'Montgomery Guards', a gang — not the British general"],
+    ["Israel", "'the outposts of Israel': the Jewish people, figuratively — not the modern state"],
+    ["State_of_Palestine", "Palestine as a missionary field of 1890 — not the modern state"],
+    ["Czech_Republic", "the Czechs vanquished in the Thirty Years' War, and the Bohemian immigrants — not the modern republic"]
+   ],
+   "offIn": [
    ]
   }
  },
