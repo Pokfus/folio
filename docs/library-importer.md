@@ -3848,3 +3848,29 @@ page join, "modern ideas" cut to "modern is", "What a person is". Seventeen non-
 Re-run after touching: `node .claude/fetch-book.js nietzsche-beyond-good-and-evil --force` (check "298 aphorism
 number(s) read", "slip 53 → 58 (after 57): fired", ten fixes each applied once, no warning), then
 `node .claude/book-checks.js nietzsche-beyond-good-and-evil`.
+
+## `prep: "ricardo"` — a DP file with its notes at the end and notes cited from notes (Dec 2026, Ricardo's Principles)
+
+Gutenberg ebook 33310 is Distributed Proofreaders' transcription of the FIRST edition (John Murray, 1817), the
+printed errata already carried in. It is the only open, proofread edition found; the third (1821, with "On
+Machinery") numbers its chapters differently, so the About page says so. Wikisource has the same 1817 edition; its
+API was rate-limiting the session, so it was not compared. `ricardoPrep` rewrites the file for `extractPgChapters`,
+and every count throws on a mismatch:
+- **32 divisions**: the Preface and 29 chapters, each `<h4>CHAPTER N.</h4>` over an `<h5>` title. The printing
+  repeats two numbers and stars the second ("V*.", "VIII.*"), so the printed numerals are checked as that run, then
+  each division gets `<hr class="chap">` and a sequential `<h3 class="won">` numeral. The titles in `titleOf` keep
+  the stars. The contents go, and so does everything after chapter XXIX (errata, index, advertisements).
+- **The 65 notes** sit in one block at the end, with bare anchors (`Footnote_12`) and bare-figure markers. They are
+  moved to every division one of their markers stands in, in James's anchor form. Notes 22 and 24 are each cited
+  twice, the second time without an anchor. Marker 56 is typed "567", so a marker is read by its link, and the
+  one figure that differs is counted. **Notes 29 and 34 are cited from inside notes 28 and 33**. As in the Kant
+  prep, each is spliced into its parent in square brackets and dropped, leaving 63 notes and 65 markers.
+- **Tables are bare `<table>`s**, five of them inside a bare `<div>`. Each is put in a `<div class="center">` with the
+  paragraph inside its cells unwrapped (30 in the text, 5 in notes 8 and 12, set a row to a line). The two
+  centred captions of the Spain account become paragraphs. Drop capitals are unwrapped, and the six numbered lists
+  in `blockquot` divs become quotations. Page marks fall inside words, so they are removed with nothing in their
+  place.
+
+Re-run after touching: `node .claude/fetch-book.js ricardo-principles` (reads the cache; check "32 divisions, 63
+notes (65 markers …), 0 head(s) inside a chapter, 30 table(s) kept … 586 printed page mark(s)" and no warnings),
+then `node .claude/book-emend.js --apply ricardo-principles`.
