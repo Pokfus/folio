@@ -35,15 +35,19 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1499", released: "2026-12-03T16:11Z" };
+window.FOLIO_VERSION = { v: "1.1505", released: "2026-12-03T16:28Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 28 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 32 new books; battle overviews",
     items: [
       "Karl Marx's <b>Capital</b>, Volume I, joins the Library in Moore and Aveling's translation, edited by Engels, with its notes and tables.",
+      "The <b>Politics: East Asia</b> and <b>The EU as an External Power</b> collections have been removed, with their 512 cards; their glossary terms stay.",
+      "Thomas Robert Malthus's <b>Essay on the Principle of Population</b> joins the Library, in its first edition of 1798.",
+      "Nietzsche's <b>Thus Spake Zarathustra</b> joins the Library: the Prologue and all eighty discourses, in Thomas Common's translation of 1909.",
       "Sorted by date, the Library now gives <b>every century BCE its own section</b>, as it already did for every century CE.",
+      "Nietzsche's <b>Beyond Good and Evil</b> joins the Library in Helen Zimmern's 1907 translation, its 296 numbered sections kept.",
       "Megasthenes' <b>Indica</b> joins the Library: the fragments of his account of Mauryan India, with Arrian's Indika, in McCrindle's translation of 1877.",
       "In the Library, a text whose author is not known now names its author as <b>Unknown</b> rather than Anonymous.",
       "Gregory of Tours' <b>History of the Franks</b> joins the Library in Ernest Brehaut's 1916 selections, checked against five scans of the printing.",
@@ -78,6 +82,7 @@ window.CHANGELOG = [
       "Adam Smith's <b>The Wealth of Nations</b> joins the Library, complete in its five Books, from Nelson's one-volume edition of 1852.",
       "Einhard's <b>Life of Charlemagne</b>, by a courtier who knew the emperor, joins the Library in A. J. Grant's 1905 translation with his notes.",
       "John Locke's <b>Second Treatise of Government</b> joins the Library, in the text of the 1764 edition, with his Preface and notes.",
+      "David Ricardo's <b>On the Principles of Political Economy, and Taxation</b> joins the Library, in its first edition of 1817, with his notes.",
       "<b>36 new glossary terms</b> for World History, Ancient Greece, Ancient Rome and Ancient Egypt cards, with links on 11 cards.",
       "Atlas windows no longer draw one place twice under two names, and events and objects now stand inside their city's dot.",
       "Seven cards get new pictures, map windows, wording or dating rows, and \u2018eyes\u2019 is glossed only in Biology.",
@@ -109,7 +114,7 @@ window.CHANGELOG = [
       "A card's <b>historical map</b> no longer redraws itself over and over while its shading loads, so the card stays responsive.",
       "William Bradford's <b>Of Plymouth Plantation</b>, <b>The Federalist Papers</b> (all 85, in Dawson's 1863 edition) and <b>The Journals of Lewis and Clark</b> join the Library.",
       "<b>100 new cards</b> in the India collection, from the northern kingdoms and the Deccan to the Pallavas, the Cholas and the later Pandyas, with 99 new glossary terms.",
-      "<b>305 cards gain a picture</b> across Ancient Egypt, Russia, Japan, India, Astronomy, the United States, Korea, Psychology, Biology, Palaeontology and the Second World War.",
+      "<b>405 cards gain a picture</b> across Ancient Egypt, Russia, Japan, India, Astronomy, the United States, Korea, Psychology, Biology, Palaeontology and the Second World War.",
       "<b>100 glossary terms gain a picture</b>: pharaohs, gods, emperors, writers, battles, temples, planets and moons.",
     ],
   },

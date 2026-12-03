@@ -2539,6 +2539,10 @@
   {"ch":8,"in":"text","from":"injury or inconviency,","to":"injury or inconveniency,","kind":"typo","why":"a syllable lost; the book writes 'inconveniency' twice elsewhere"},
   {"ch":20,"in":"text","from":"peace betwix the","to":"peace betwixt the","kind":"typo","why":"a letter lost; 'betwixt' nine times elsewhere in the book"}
  ],
+ "malthus-population": [
+  {"ch":6,"in":"text","from":"very disadvantagous exchange","to":"very disadvantageous exchange","kind":"typo","why":"non-word; 'disadvantageous' a letter short"},
+  {"ch":8,"in":"text","from":"immediately follow ing the","to":"immediately following the","kind":"split word","why":"a space inside 'following' in Price's remark under the Pomeranian table"}
+ ],
  "lucretius-nature-of-things": [
   {"ch":1,"in":"text","from":"From out the triped and the Delphian","to":"From out the tripod and the Delphian","kind":"typo","why":"the Pythia's tripod; the same line recurs in Book V as 'From out the tripod and the Delphian laurel'"},
   {"ch":3,"in":"text","from":"Wastest thy life- time's major part","to":"Wastest thy life-time's major part","kind":"line-break hyphen","why":"a space left inside the compound 'life-time' (hyphenated five times elsewhere); not one of the book's dashes"},
@@ -2853,6 +2857,27 @@
   {"ch":49,"in":"text","from":"consulted Motse, saying: b Now I have","to":"consulted Motse, saying: Now I have","kind":"stray apparatus","why":"a lone 'b' in mid-sentence"},
   {"ch":49,"in":"text","from":"praised Prince Tse Lii, saying","to":"praised Prince Tse Lü, saying","kind":"scan misreading","why":"the same prince is 'Prince Tse Lü' at the end of the anecdote"},
   {"ch":49,"in":"text","from":"Prince Tse Lii was held captive","to":"Prince Tse Lü was held captive","kind":"scan misreading","why":"the same prince is 'Prince Tse Lü' at the end of the anecdote"}
+ ],
+ "nietzsche-beyond-good-and-evil": [
+  {"ch":2,"in":"text","from":"of ail “Will to Power”","to":"of all “Will to Power”","kind":"scan misreading","why":"l read as i; non-word"},
+  {"ch":2,"in":"text","from":"<i>Dianysiokolakes</i>","to":"<i>Dionysiokolakes</i>","kind":"scan misreading","why":"o read as a: the Greek word (from Dionysius, the tyrant) is spelt Dionysiokolax four lines on"},
+  {"ch":3,"in":"text","from":"(which everleaps and","to":"(which overleaps and","kind":"scan misreading","why":"o read as e; non-word"},
+  {"ch":3,"in":"text","from":"that transguring, complementary","to":"that transfiguring, complementary","kind":"scan misreading","why":"the fi ligature lost; non-word"},
+  {"ch":3,"in":"text","from":"tempter’s art and develry of","to":"tempter’s art and devilry of","kind":"scan misreading","why":"i read as e; non-word"},
+  {"ch":4,"in":"text","from":"merely charch-going people","to":"merely church-going people","kind":"scan misreading","why":"u read as a; non-word"},
+  {"ch":5,"in":"text","from":"and cails it his pride","to":"and calls it his pride","kind":"scan misreading","why":"l read as i; non-word"},
+  {"ch":5,"in":"text","from":"genius for adomment, if","to":"genius for adornment, if","kind":"scan misreading","why":"'rn' read as 'm'; non-word"},
+  {"ch":5,"in":"text","from":"to drink; be did not die","to":"to drink; he did not die","kind":"scan misreading","why":"h read as b: the subject is Eros"},
+  {"ch":6,"in":"text","from":"the latter tequires more","to":"the latter requires more","kind":"scan misreading","why":"r read as t; non-word"},
+  {"ch":6,"in":"text","from":"intellectually, and fs far","to":"intellectually, and is far","kind":"scan misreading","why":"i read as f; non-word"},
+  {"ch":6,"in":"text","from":"<i>Grandprobleme der Ethik</i>","to":"<i>Grundprobleme der Ethik</i>","kind":"scan misreading","why":"u read as a: Schopenhauer's Die beiden Grundprobleme der Ethik; the letter is damaged in the scan"},
+  {"ch":7,"in":"text","from":"pride, ail tenacious will","to":"pride, all tenacious will","kind":"scan misreading","why":"l read as i; non-word"},
+  {"ch":7,"in":"text","from":"plebeian, who cat ruthlessly","to":"plebeian, who cut ruthlessly","kind":"scan misreading","why":"u read as a; non-word in context"},
+  {"ch":8,"in":"text","from":"concern is appeaance and","to":"concern is appearance and","kind":"typo","why":"letter lost; non-word"},
+  {"ch":9,"in":"text","from":"Jean Paul knew what be was doing","to":"Jean Paul knew what he was doing","kind":"scan misreading","why":"h read as b"},
+  {"ch":10,"in":"text","from":"for a man mot to have","to":"for a man not to have","kind":"scan misreading","why":"n read as m; non-word"},
+  {"ch":6,"in":"text","from":"an endowment~that","to":"an endowment—that","kind":"scan misreading","why":"a dash read as a tilde, which the printing does not use"},
+  {"ch":11,"in":"text","from":"<i>vicious!</i>~See","to":"<i>vicious!</i>—See","kind":"scan misreading","why":"a dash read as a tilde, which the printing does not use"}
  ],
  "novgorod-chronicle": [
   {"ch":1,"in":"text","from":"with the men ol Novgorod","to":"with the men of Novgorod","kind":"scan misreading","why":"l for f"},
@@ -4836,5 +4861,8 @@
   {"ch":15,"in":"text","from":"said Miss Opheha, as she","to":"said Miss Ophelia, as she","kind":"scan misreading","why":"li read as h; non-word (Ophelia 306 times; Project Gutenberg 203 reads Ophelia)"},
   {"ch":34,"in":"text","from":"visiters lised to praise","to":"visiters used to praise","kind":"scan misreading","why":"u read as li; non-word (Project Gutenberg 203 reads 'used to praise me')"},
   {"ch":45,"in":"text","from":"sons of the free slates would","to":"sons of the free states would","kind":"scan misreading","why":"t read as l; 'free states' (Project Gutenberg 203 reads 'free states')"}
+ ],
+ "ricardo-principles": [
+  {"ch":7,"in":"note","from":"in the followng proportions","to":"in the following proportions","kind":"typo","why":"a letter dropped in the transcription; non-word"}
  ]
 }

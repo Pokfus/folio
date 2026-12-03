@@ -1592,6 +1592,15 @@
     ["Muses", [10], "\"Muse then on these things\" is the verb to muse at the head of a sentence; in ch11 the Muses are the goddesses and right"]
    ]
   },
+  "malthus-population": {
+   "off": [
+    ["Sound", "'Sound philosophy', 'Sound reasoning and truth' (Godwin's phrase) — the adjective, not sound waves"],
+    ["Providence", "'the ways of Providence' — God's providence, not the capital of Rhode Island"],
+    ["Turkey", "'Turkey' and 'the Turkish dominions' (1798) — the Ottoman Empire, not the republic of 1923"]
+   ],
+   "offIn": [
+   ]
+  },
   "megasthenes-indica": {
    "off": [
     ["India", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
@@ -1656,6 +1665,16 @@
    "offIn": [
     ["Yao", [3], "here it is Chih Po Yao (Zhi Bo Yao, the Jin minister destroyed in 453 BCE) — not the sage-king"],
     ["Shang_dynasty", [3, 46, 47], "'Shang of Chung Shan' (a ruler), the place 'Shang Yen' and the disciple 'Kung Shang Kuo' — not the dynasty"]
+   ]
+  },
+  "nietzsche-beyond-good-and-evil": {
+   "off": [
+    ["Latin", "'the Latin races' — the Romance-speaking peoples, not the language"],
+    ["Semitic_languages", "'the anti-Semitic folly', 'the anti-Semitic bawlers' — hostility to the Jews, not the language family"],
+    ["Stoa", "'Nature according to the Stoa' — the Stoic school, not the colonnade"],
+    ["Spring_and_Autumn_period", "'a portentous simultaneousness of Spring and Autumn' — the seasons, not the Chinese period"],
+    ["Helen_of_Troy", "'Helen Zimmern's translation' (the About page) — the translator, not Helen of Troy"],
+    ["Genealogy", "'On the Genealogy of Morality' (the About page) — Nietzsche's book, not a record of descent"]
    ]
   },
   "novgorod-chronicle": {
