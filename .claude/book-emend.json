@@ -2131,6 +2131,27 @@
   {"ch":99,"in":"note","from":"In Sonth-Western Japan.","to":"In South-Western Japan.","kind":"typo","why":"u set as n; non-word"},
   {"ch":11,"in":"note","from":"It is inpossible to translate","to":"It is impossible to translate","kind":"typo","why":"m set as n; non-word"}
  ],
+ "jacobs-incidents": [
+  {"ch":8,"in":"text","from":"language as lie saw fit","to":"language as he saw fit","kind":"scan misreading","why":"h read as li: 'such language as he saw fit to address to me'"},
+  {"ch":11,"in":"text","from":"may he exceedingly odious","to":"may be exceedingly odious","kind":"scan misreading","why":"b read as h: 'his power over her may be exceedingly odious to her'"},
+  {"ch":34,"in":"text","from":"formerly heen wealthy","to":"formerly been wealthy","kind":"scan misreading","why":"b read as h; 'heen' is no word"},
+  {"ch":18,"in":"text","from":"unprincipled mastor","to":"unprincipled master","kind":"scan misreading","why":"'mastor' is no word; the book writes 'master' everywhere else"},
+  {"ch":31,"in":"text","from":"any further paticulars","to":"any further particulars","kind":"typo","why":"a letter dropped; 'paticulars' is no word"},
+  {"ch":30,"in":"text","from":"being eprived of rest","to":"being deprived of rest","kind":"scan misreading","why":"the initial d lost; 'eprived' is no word"},
+  {"ch":19,"in":"text","from":"night, e fthollowing advertisement","to":"night, the following advertisement","kind":"scan misreading","why":"'e fthollowing' is no reading: the letters of 'the following' scrambled"},
+  {"ch":18,"in":"text","from":"their uperabundance of heart","to":"their superabundance of heart","kind":"scan misreading","why":"the initial s lost; 'uperabundance' is no word"},
+  {"ch":25,"in":"text","from":"coming to the bouse at","to":"coming to the house at","kind":"scan misreading","why":"h read as b: 'coming to the house at all hours'"},
+  {"ch":29,"in":"text","from":"slip clown into","to":"slip down into","kind":"scan misreading","why":"d read as cl: 'to slip down into the storeroom'"},
+  {"ch":25,"in":"text","from":"the United Slates","to":"the United States","kind":"scan misreading","why":"t read as l: the Congress of the United States"},
+  {"ch":27,"in":"text","from":"not to percieve","to":"not to perceive","kind":"typo","why":"i and e transposed; 'percieve' is no word"},
+  {"ch":18,"in":"text","from":"Remember pour Benjamin","to":"Remember poor Benjamin","kind":"scan misreading","why":"o read as u: the grandmother's 'poor Benjamin', her son"},
+  {"ch":18,"in":"text","from":"turn out bettor than","to":"turn out better than","kind":"scan misreading","why":"e read as o; the grandmother's speech is otherwise standard here"},
+  {"ch":20,"in":"text","from":"anxiety lost I should","to":"anxiety lest I should","kind":"scan misreading","why":"e read as o: 'in great anxiety lest I should implicate'"},
+  {"ch":40,"in":"text","from":"insulted to lie thought stupid","to":"insulted to be thought stupid","kind":"scan misreading","why":"b read as li"},
+  {"ch":40,"in":"text","from":"ever yon did spy","to":"ever you did spy","kind":"scan misreading","why":"u read as n: Mary Howitt's 'The Spider and the Fly', 'that ever you did spy'"},
+  {"ch":43,"in":"text","from":"slaveholders as arc the white","to":"slaveholders as are the white","kind":"scan misreading","why":"e read as c: 'as free … as are the white people of the north'"},
+  {"ch":28,"in":"text","from":"William^s plate","to":"William's plate","kind":"scan misreading","why":"the apostrophe read as a caret"}
+ ],
  "las-casas-destruction-indies": [
   {"ch":1,"in":"text","from":"more effminate","to":"more effeminate","kind":"typo","why":"letter lost; 'effeminate' in the next sentence"},
   {"ch":3,"in":"text","from":"help and assisstance","to":"help and assistance","kind":"typo","why":"letter doubled; non-word"},
@@ -4529,5 +4550,10 @@
   {"ch":3,"in":"text","from":"couplet of Mimnermus:> <q>","to":"couplet of Mimnermus: <q>","kind":"stray apparatus","why":"a stray '>' typed after the colon that introduces the verse (1.60)"},
   {"ch":33,"in":"text","from":"</sup>:> <q>Dost thou","to":"</sup>: <q>Dost thou","kind":"stray apparatus","why":"a stray '>' typed after the colon that introduces the epigram (4.20)"},
   {"ch":44,"in":"text","from":"also he is to be admired</p>","to":"also he is to be admired.</p>","kind":"typo","why":"the full stop missing at the end of the Life's last sentence (5.74)"}
+ ],
+ "stowe-uncle-toms-cabin": [
+  {"ch":15,"in":"text","from":"said Miss Opheha, as she","to":"said Miss Ophelia, as she","kind":"scan misreading","why":"li read as h; non-word (Ophelia 306 times; Project Gutenberg 203 reads Ophelia)"},
+  {"ch":34,"in":"text","from":"visiters lised to praise","to":"visiters used to praise","kind":"scan misreading","why":"u read as li; non-word (Project Gutenberg 203 reads 'used to praise me')"},
+  {"ch":45,"in":"text","from":"sons of the free slates would","to":"sons of the free states would","kind":"scan misreading","why":"t read as l; 'free states' (Project Gutenberg 203 reads 'free states')"}
  ]
 }

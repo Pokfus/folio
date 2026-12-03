@@ -404,6 +404,20 @@ book added later will meet the same traps.
   Colour `#3F5A24` (14.0: Lucretius, Petronius, Aesop nearest; Jefferson 25.9). `glossOff`: 13 keys — see the comment on
   the app.js entry. Excerpt: the turning-point paragraph after the fight with Covey, chapter X. Not included: the title
   page and the frontispiece portrait.
+  `jacobs-incidents` (~440 KB, **44 sections** — the author's Preface, the editor's Introduction, chapters I–XLI and
+  the Appendix, so a tab runs two ahead of the chapter; `chapterWord: "Section"` — **1 note**, Child's; no original).
+  The first edition, "Published for the Author", Boston, 1861, edited by L. Maria Child, validated on Wikisource (Index
+  `Incidents in the life of a slave girl.djvu`, `Progress=T`, February 2022, every page quality 4). Public domain
+  worldwide (Jacobs d. 1897, Child 1880). Generic extractor: `dropHeads` takes the Preface's, the Introduction's and the
+  Appendix's heads, the half-title over chapter I and every chapter's numeral and capitals title; `reFixes` drop the
+  wiki's `{{default layout|Layout 2}}`, which arrives as the words "Layout 2" after every section, and unwrap the
+  right-aligned signatures (Linda Brent, L. Maria Child, Dr. Flint's advertisement in XVII, the Appendix's "L. M. C.",
+  Amy Post, George W. Lowther). Chapter titles are the contents page's (`JACOBS_TITLES`); two printed heads differ from
+  it (XXXVI "The Hairbreadth Escape", XXXVIII "Renewed Invitations") and the tab keeps the contents page's. The
+  validated transcription still carries a few scan slips (`he` read as `lie`, `you` as `yon`): rows in
+  `book-emend.json`. Colour `#810069` (12.1: Augustus, Luther, Ebbinghaus nearest; Paine 34.0, Douglass 92.1).
+  Excerpt: "Reader, my story ends with freedom", chapter XLI. Not included: the title page with its two epigraphs, and
+  the contents.
   `paine-common-sense` (~127 KB, **6 parts** — the Introduction, Sections I–IV and the Appendix, `chapterWord: "Part"`
   — **3 notes**, the edition's; **no original**). John Carter's Providence reprint of 1776 ("The Sixth EDITION"), the
   ONE transcription on en.wikisource (`Common Sense (1776)`; `Common Sense (Paine)` redirects), validated (Index
