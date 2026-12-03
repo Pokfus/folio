@@ -2097,6 +2097,21 @@
     ["Marcus_Licinius_Crassus", [114], "'Gracchus, Crassus, and Curio' as models of oratory — Lucius Licinius Crassus the orator (consul 95 BCE), not the triumvir"]
    ]
   },
+  "smith-wealth-of-nations": {
+   "off": [
+    ["Commonwealth_of_Nations", "'the Revenue of the Sovereign or Commonwealth' (1776) — the state in general, not the association of 1931 on"],
+    ["Raleigh", "'The dream of Sir Walter Raleigh, concerning the golden city … of El Dorado' — the man, not the capital of North Carolina"],
+    ["John_Smith_(explorer)", "'the Reverend Mr. John Smith', author of the Memoirs of Wool — not the captain of Jamestown"],
+    ["Castle", "'the reparation of Cape Coast Castle, on the coast of Guinea' — a trading fort's name, not the lord's castle"],
+    ["Chronology", "'Historical and Chronological Deduction of Commerce' — Anderson's title, not the archaeologist's ordering of events"],
+    ["Hippias_(tyrant)", "'Hippias and Protagoras, two other eminent teachers' — Hippias of Elis, the sophist, not the tyrant of Athens"],
+    ["St._Augustine,_Florida", "'prior of St. Augustine's, Canterbury' — the abbey at Canterbury, not the town in Florida"],
+    ["Sound", "'all merchant ships which pass through the Sound' — the Øresund, where Denmark levied its toll, not sound waves"]
+   ],
+   "offIn": [
+    ["Academy", [11], "'the French Academy of Sciences' — not Plato's Academy, which is right in Book V's chapter on education"]
+   ]
+  },
   "song-of-roland": {
    "off": [
     ["Barbarian", "the Old French is 'Barbarins': King Corsablis is a Berber, of Barbary — not the Greek notion of the barbaros"],
