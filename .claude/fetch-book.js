@@ -4199,6 +4199,273 @@ const BOOKS = {
     },
   },
 
+  "ashoka-edicts": {
+    title: "Inscriptions of Asoka",
+    subtitle: "Corpus Inscriptionum Indicarum, Vol. I",
+    author: "Ashoka",
+    translator: "E. Hultzsch",
+    edition: "Inscriptions of Asoka, new edition by E. Hultzsch, Corpus Inscriptionum Indicarum, Vol. I, Clarendon Press, Oxford, 1925",
+    written: "c. 268–232 BCE; translated 1925",
+
+    /* ---------- THE LICENCE, WITH A LIMIT TO STATE ----------
+       Hultzsch's edition was published at Oxford in 1925, so it entered the American public domain on
+       1 January 2021 (published before 1929 + 95 years). Eugen Hultzsch lived from 1857 to 1927, so it cleared
+       life plus seventy in 1997 and stays in copyright to the end of 2027 where the term is life plus a hundred;
+       the rights line says so. The inscriptions are some twenty-two centuries old.
+
+       THERE IS NO TRANSCRIPTION ANYWHERE (Dec 2026): Wikisource has no copy of the edition, nor Gutenberg. The
+       text is read off the Internet Archive's OCRs of two scans of the 1925 printing by the `hultzsch` layout
+       (.claude/hultzsch.js): the Archive's own scan in two readings (ABBYY FineReader 9, the primary, and a
+       Tesseract 5 re-reading of the same images), and the scan of the Archaeological Survey of India's copy in
+       two readings (the IGNCA's and the Digital Library of India's). Only Hultzsch's TRANSLATIONS are taken:
+       the inscriptions themselves are printed in Devanagari or Kharoshthi type and in transliteration, which
+       every OCR reads as noise or strips of its diacritics, and his introduction, footnotes, plates, synoptic
+       texts and index are not reproduced. */
+    rights:
+      "Public domain in the United States, with one limit. The inscriptions are Ashoka's, some twenty-two " +
+      "centuries old; the modern layer is Eugen Hultzsch's translation, published at Oxford in 1925, so it is out " +
+      "of copyright in the United States under the rule for works published before 1929. Hultzsch lived from 1857 " +
+      "to 1927, so it also cleared the author's life plus seventy years in 1997; where the term is life plus a " +
+      "hundred it remains in copyright until the end of 2027. The text is read by machine from the Internet " +
+      "Archive's scans of the printing. Only the translations are reproduced: Hultzsch's texts of the " +
+      "inscriptions, his introduction, footnotes, plates, synoptic texts and index are not.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch",
+
+    /* THE FRONT MATTER — chapter 0, authored here. Every fact about Ashoka is one the book itself prints or a
+       matter of record (his years are the glossary's); every fact about the text is measured by the importer. */
+    about: [
+      "<b>The edicts of Ashoka</b> are the oldest surviving written documents of India that can be dated, and " +
+        "the first words of an Indian ruler that reach us in his own voice. Ashoka, the third emperor of the " +
+        "Maurya dynasty, ruled most of the subcontinent from about 268 to 232 BCE. He had his proclamations cut " +
+        "into rocks and polished stone pillars from the north-west frontier to Mysore, in the Prakrit spoken " +
+        "in each region, and in them he calls himself <i>Devānāṁpriya Priyadarśin</i>, 'the beloved of the " +
+        "gods, of gracious mien' — the name Ashoka appears in only one of the inscriptions printed here, the " +
+        "rock-inscription at Maski.",
+      "Their subject is what Hultzsch translates as <i>morality</i>: the king's <i>dharma</i>, a code of " +
+        "obedience to parents, liberality to Brahmanas and ascetics, truthfulness, restraint and above all " +
+        "the sparing of living beings, together with the officers he appointed to teach it and the rules he " +
+        "made to enforce it. The best known is the thirteenth rock-edict, in which the king counts the dead " +
+        "and deported of his conquest of Kalinga and declares his remorse for it, and names the Greek kings " +
+        "beyond his borders to whom his envoys of morality have gone. The minor rock-inscriptions and the " +
+        "Calcutta-Bairat inscription speak of his own adherence to the Buddhist community, and the pillar at " +
+        "Rummindei marks the place where, it says, the Buddha was born.",
+      "This is the edition by Eugen Hultzsch (1857–1927), the German Indologist who had served as Government " +
+        "Epigraphist for India, published in 1925 as the first volume of the <i>Corpus Inscriptionum " +
+        "Indicarum</i>, replacing Alexander Cunningham's volume of 1877. Hultzsch printed every version of each " +
+        "edict separately, site by site, and translated almost every one, so the same proclamation is read " +
+        "here several times — at Girnar, at Kalsi, at Shahbazgarhi — with its local differences. Where a " +
+        "version has no translation of its own (Mansehra, the Dhauli rock-edicts, which share Jaugada's, the " +
+        "pillars that repeat Delhi-Topra's six edicts, and a few minor inscriptions) Hultzsch printed none, " +
+        "and there is nothing here for it.",
+      "Hultzsch's signs are kept. The capital letters in brackets, (A), (B), (C), are his: they divide each " +
+        "edict into sections and are the same in every version, so that a passage can be compared from site " +
+        "to site. Words in round brackets are his own, supplied to make the English read; words in square " +
+        "brackets are his restorations of letters damaged on the stone, and his rows of dots, which mark what is " +
+        "lost, are each printed here as one ellipsis (…).",
+      "<b>How this text was made.</b> No one has transcribed Hultzsch's edition. The translations were read " +
+        "by a program from the Internet Archive's machine readings (OCR) of two scans of the 1925 printing, " +
+        "four readings in all, aligned word by word: where readings agree against another they win. Every " +
+        "word comes from one of the scans, but a misreading that is itself an English word in all of them " +
+        "cannot be caught, and the text has not been proofread by a person: only some sixty lines that every " +
+        "reading got wrong were set right against the page images. No machine reading keeps " +
+        "Hultzsch's diacritics, so the program restores them on the names and terms whose printed form was " +
+        "checked against the page images — <i>Brāhmaṇas</i>, <i>Śramaṇas</i>, <i>Mahāmātras</i>, " +
+        "<i>Kaliṅga</i> and about fifty more; a rarer name may still appear without its marks. The bold type " +
+        "in which Hultzsch set the king's names and the italics of his Sanskrit terms are lost, and so are his " +
+        "footnotes.",
+    ],
+
+    chapterWord: "Inscription",
+    chapters: Array.from({ length: 81 }, (_, i) => i + 1),
+    /* TRANSCRIBED from the heads above each text, in the order the book prints them, the capitals set in title
+       case. Two departures, both stated: the Dhauli and Jaugada rock-edicts II–X and XIV are printed under
+       Jaugada's head with one translation headed "(Dhauli and Jaugada)", so their titles name both; and the
+       short labels under the Girnar edict and beside the Kalsi elephant are titled by their heads, shortened. */
+    titleOf: (n) => BOOKS["ashoka-edicts"].ocr.units[n - 1],
+    // the shortest translation is the Kalsi elephant's label, "The best elephant."
+    minChars: 10,
+    /* READ OFF THE PAGE IMAGES (archive.org, the primary scan's leaves), each row against its line: the slips no
+       vote could settle because every witness misread the same damaged line, a footnote the geometry let in, or a
+       clause the stream split. Girnar XIII, the most broken text in the book, is set to the printed page row by row. */
+    fixes: [
+      ["Dévanath[priya]. ED poe mes what can be forgiven.", "Dēvānāṁ[priya].</p>\n<p>(L) … what can be forgiven.", "Girnar XIII (K)–(L), p. 25: the clause letter (L) and its lacuna read as specks"],
+      ["has been won by [Deva]nampriya here", "has been won by [Dēvā]nāṁpriya here", "Girnar XIII (Q), p. 25"],
+      ["(O) towards all beings", "(O) … towards all beings", "Girnar XIII (O), p. 25: the lacuna that opens the clause"],
+      ["impartiality, and kindness, has been won by", "impartiality, and kindness.</p>\n<p>(Q) … has been won by", "Girnar XIII (O)–(Q), p. 25: the clause letter (Q) lost"],
+      ["among all the Yōna king, and beyond", "among all … the Yōna king, and beyond", "Girnar XIII (Q), p. 25: a lacuna"],
+      ["Antekina, Iffaga …", "Antekina, Magā …", "Girnar XIII (Q), p. 25"],
+      ["(R) here in the king’s territory, [among] the Yōnas and Kambdj[jas] Hf ecc SBA … among the [A Indhras and Faxindas,—", "(R) … here in the king’s territory, [among] the Yōnas and Kambō[jas] … among the [A]ndhras and Pārindas,—", "Girnar XIII (R), p. 25"],
+      ["(S) Even where the envoys and the instruction", "(S) Even where the envoys … and the instruction", "Girnar XIII (S), p. 25"],
+      ["(W) [Devana]ihpriya.", "(W) … [Dēvānā]ṁpriya.", "Girnar XIII (W), p. 25"],
+      ["a master ought to say—! This is meritorious. This practice should be observed until the (desired) object is attained.</p>", "a master ought to say:—‘This is meritorious. This practice should be observed until the (desired) object is attained.’</p>", "Girnar IX (H): the quotation marks read as a speck and a slash"],
+      ["And it has been said also: Gifts are meritorious.</p>", "And it has been said also: ‘Gifts are meritorious.’</p>", "Girnar IX (I)"],
+      ["on such and such an occasion:—This ought to be done; this is meritorious. By this (practice) it is possible to attain heaven.</p>", "on such and such an occasion:—‘This ought to be done; this is meritorious. By this (practice) it is possible to attain heaven.’</p>", "Girnar IX (K)"],
+      ["<p>King Dēvānāṁpriya Priyadarśin speaks thus. “(R) On the roads", "<p>(Q) King Dēvānāṁpriya Priyadarśin speaks thus.</p>\n<p>(R) On the roads", "Delhi-Topra VII (Q)–(R), p. 134"],
+      ["it is indeed (more) difficult’' to accomplish", "it is indeed (more) difficult to accomplish", "a footnote mark read as two quotation marks"],
+      ["guarding (ones) speech,“(i.e.) that", "guarding (one’s) speech, (i.e.) that", "a footnote mark read as a quotation mark, and the apostrophe lost"],
+      ["moderation in possessions are meritorious.'</p>", "moderation in possessions are meritorious.’</p>", "the closing quotation mark read straight"],
+      ["ought to say:' ‘This is meritorious.", "ought to say: ‘This is meritorious.", "a footnote mark read as a quotation mark"],
+      ["his own sect,——if he is acting thus", "his own sect,—if he is acting thus", "one dash read twice"],
+      ["should not approve the neglect (of it),''</p>", "should not approve the neglect (of it).</p>", "a full stop and its footnote mark read as quotation marks"],
+      ["\n<p>BELOW THE FIGURE OF AN ELEPHANT ON THE NORTH FACE</p>", "", "Kalsi XIV: the head of the elephant's label, read as a line of the edict before it"],
+      ["to carry out (my orders). carry (my THE EIGHTH</p>", "to carry out (my orders).</p>", "Jaugada separate II (R): a line of the transliteration and a running head"],
+      ["ordered by me twenty-five (times). “</p>", "ordered by me twenty-five (times).</p>", "Delhi-Topra V (L): a footnote mark read as a quotation mark"],
+      ["Mahāmātras of morality (JDkarma-mahdmalrd)", "Mahāmātras of morality (Dharma-mahāmātra)", "Girnar V (H)"],
+      ["the Satiyaputra, the Kera aputra,", "the Satiyaputra, the Kēra . aputra,", "Shahbazgarhi II (A): the dot under the gap is the book's"],
+      ["the Ddvanantpriyas used to set out", "the Dēvānāṁpriyas used to set out", "Kalsi VIII (A)"],
+      ["the Dievanampriyas used to set out", "the Dēvānāṁpriyas used to set out", "Shahbazgarhi VIII (A)"],
+      ["the Yukias, the Rājūka,", "the Yuktas, the Rājūka,", "Shahbazgarhi III (C)"],
+      ["The councils (of Mahctntatrai) also shall order the Yukias", "The councils (of Mahāmātras) also shall order the Yuktas", "Shahbazgarhi III (E)"],
+      ["among the Yōnas, Kambdyas, and Gandhāras", "among the Yōnas, Kambōyas, and Gandhāras", "Shahbazgarhi V (J)"],
+      ["among the Yōnas and Kamboyas, among the Nabhakas and Nabhitis,! among the Bhōjas and Pitiiukas,", "among the Yōnas and Kambōyas, among the Nabhakas and Nabhitis, among the Bhōjas and Pitinikas,", "Shahbazgarhi XIII (R)"],
+      ["Andhras and Palidas—everywhere", "Andhras and Palidas,—everywhere", "Shahbazgarhi XIII (R)"],
+      ["six hundred yōjanas\\ where", "six hundred yōjanas, where", "Shahbazgarhi XIII (Q): a comma and its footnote mark read as a backslash"],
+      ["(the king) named Antikini, (the king) named Maha,", "(the king) named Antikini, (the king) named Maka,", "Shahbazgarhi XIII (Q)"],
+      ["named Antekina, (the king) named Maha, (and the king) named Alikyashudala,", "named Antekina, (the king) named Makā, (and the king) named Alikyashudala,", "Kalsi XIII (Q)"],
+      ["every five years [a Mahāmātra\\ who", "every five years [a Mahāmātra] who", "Dhauli separate I (Z)"],
+      ["the instruction of De vanampriy a", "the instruction of Dēvānāṁpriya.", "Jaugada separate I (B): the name broken by specks"],
+      ["on the Khepingala mountain", "on the Khēpiṅgala mountain", "Jaugada I (A)"],
+      ["he went out to SambodM.", "he went out to Saṁbōdhi.", "Dhauli and Jaugada VIII (C)"],
+      ["the nandlmukha, the geldta,", "the nandīmukha, the gelāṭa,", "Delhi-Topra V (A)"],
+      ["the Gahga-pufiutaka,", "the Gaṅgā-pupuṭaka,", "Delhi-Topra V (A)"],
+      ["squirrels the srimara? bulls set at liberty", "squirrels (?), the sṛimara, bulls set at liberty", "Delhi-Topra V (A)"],
+      ["in the presefves of the fishermen", "in the preserves of the fishermen", "Delhi-Topra V (I)"],
+      ["King DavanaApriya Priyadarśin speaks thus.", "King Dēvānāṁpriya Priyadarśin speaks thus.", "Delhi-Topra VI (A)"],
+      ["[Devanam]priya commands (thus).", "[Dēvānāṁ]priya commands (thus).", "Allahabad-Kosam, Kausambi edict (A)"],
+      ["he came himselfand worshipped", "he came himself and worshipped", "Rummindei (A)"],
+      ["</p>\n<p>Those gods who during that time", "</p>\n<p>(E) Those gods who during that time", "Rupnath (E): the clause letter lost"],
+      ["borderers may know</p>\n<p>(it), (and)", "borderers may know (it), (and)", "Rupnath (H): a paragraph broken at a line end"],
+      ["(B) years since I am a lay-worshipper (upasa&amp;a).", "(B) … years since I am a lay-worshipper (upāsaka).", "Sahasram (B), p. 171"],
+      ["has passed) since</p>", "has passed) since …</p>", "Sahasram (D), p. 171"],
+      ["(G) cannot be reached by", "(G) … cannot be reached by", "Sahasram (G), p. 171"],
+      ["spent on tour,—(in figures)</p>", "spent on tour,—(in figures) 256.</p>", "Sahasram (K), p. 171: the figures, set in bold, read as a footnote"],
+      ["having saluted the Saṁgha hopes", "having saluted the Saṁgha, hopes", "Calcutta-Bairat (A), p. 173"],
+      ["It is known to’you, Sirs,", "It is known to you, Sirs,", "Calcutta-Bairat (B), p. 173"],
+      ["the Dharma (and) the Saṁgha’ “':'”'':</p>", "the Dharma, (and) the Saṁgha.</p>", "Calcutta-Bairat (B), p. 173: footnote marks and a speck"],
+      ["what would indeed, appear to me (to be referred to by the words of the scripture): thus the. true Dharma will be of long duration, that", "what would indeed appear to me (to be referred to by the words of the scripture): ‘thus the true Dharma will be of long duration’, that", "Calcutta-Bairat (D), p. 173"],
+      ["(viz.) (1) the SE ea</p>\n<p>(2) the Aliya-vasas (3) the A (4) the Muni-gdthas, (5) the Moneya-suta,</p>\n<p>(6) the Upatisa-pasina,", "(viz.) (1) the Vinaya-samukasa, (2) the Aliya-vasas, (3) the Anāgata-bhayas, (4) the Muni-gāthās, (5) the Moneya-sūta, (6) the Upatisa-pasina,", "Calcutta-Bairat (E), pp. 173–174: the titles are italic and the stream broke the list at each number"],
+      ["may know my intention’</p>", "may know my intention.</p>", "Calcutta-Bairat (G), p. 174"],
+      ["since I am a Buddha-Sakya.s ig</p>", "since I am a Buddha-Śākya.</p>", "Maski (B), p. 174"],
+      ["must be told: ‘If you act thus, this matter", "must be told: ‘If you act thus,’ this matter", "Maski (G), p. 174"],
+      ["the prince (aryaputra) and of the. Mahāmātras,", "the prince (āryaputra) and of the Mahāmātras,", "Brahmagiri (A)"],
+      ["since I (am) a lay-worshipper</p>", "since I (am) a lay-worshipper (upāsaka).</p>", "Brahmagiri (C): the italic word read as a footnote row"],
+      ["<p>(E) And this proclamation was issued by (me) on tour.</p>\n<p>2S6 (nights", "<p>(K) And this proclamation was issued by (me) on tour.</p>\n<p>(L) 256 (nights", "Brahmagiri (K)–(L), p. 178"],
+      ["was given to the eT The bracketed letters are more or less injured. Evidently an attempt has</p>", "was given to the Ājīvikas.</p>", "Second Barabar cave, p. 181: footnote 1 ran into the last line"],
+      ["<p>been made to efface them.: this cave in the very pleasant Kha[latika mountain] was given Vy-m’?‘forXshdter during) the rainy season.</p>", "<p>When king Priyadarśin had been anointed nineteen years, this cave in the very pleasant Kha[latika mountain] was given by me for (shelter during) the rainy season.</p>", "Third Barabar cave: the end of the page before's footnote stood in for the opening line"],
+    ],
+    reFixes: [
+      [/(?<![A-Za-z])romanos(?![A-Za-z])/g, "Śramaṇas", "`Śramaṇas` taken by the single-confusion repair to a dictionary word, in five places"],
+    ],
+
+    layout: "hultzsch",
+    parts: [
+      { n: 1, label: "The Girnar Rock", from: 1, to: 15 },
+      { n: 2, label: "The Kalsi Rock", from: 16, to: 30 },
+      { n: 3, label: "The Shahbazgarhi Rock", from: 31, to: 44 },
+      { n: 4, label: "The Dhauli Rock", from: 45, to: 47 },
+      { n: 5, label: "The Jaugada Rock", from: 48, to: 60 },
+      { n: 6, label: "The Delhi-Topra Pillar", from: 61, to: 67 },
+      { n: 7, label: "The Allahabad-Kosam Pillar", from: 68, to: 69 },
+      { n: 8, label: "Minor Pillar-Inscriptions", from: 70, to: 73 },
+      { n: 9, label: "Minor Rock-Inscriptions", from: 74, to: 78 },
+      { n: 10, label: "The Barabar Hill Cave-Inscriptions", from: 79, to: 81 },
+    ],
+    ocr: {
+      // the FIRST is the primary: its paragraphs and its count of translations are the ones kept
+      witnesses: [
+        { url: "https://archive.org/download/InscriptionsOfAsoka.NewEditionByE.Hultzsch/HultzschCorpusAsokaSearchable_djvu.xml", from: 134, to: 366 },
+        { url: "https://archive.org/download/hultzsch-corpus-asoka-searchable/HultzschCorpusAsokaSearchable_djvu.xml", from: 134, to: 366 },
+        { url: "https://archive.org/download/in.gov.ignca.23132/23132_djvu.xml", from: 141, to: 412 },
+        { url: "https://archive.org/download/in.ernet.dli.2015.107103/2015.107103.Inscriptions-Of-Asoka-Vol-i_djvu.xml", from: 141, to: 412 },
+      ],
+      // a footnote row is under 0.92 of the body's row height; the heads that end a translation
+      noteRatio: 0.92,
+      structural: "EDICT|INSCRIPTION|PILLAR|ROCK|HILL|PART\\b|HALF",
+      curly: true,
+      units: [
+        ...["First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth", "Ninth", "Tenth", "Eleventh",
+          "Twelfth", "Thirteenth", "Fourteenth"].map((o) => o + " Rock-Edict: Girnar"),
+        "Below the Thirteenth Girnar Rock-Edict",
+        ...["First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth", "Ninth", "Tenth", "Eleventh",
+          "Twelfth", "Thirteenth", "Fourteenth"].map((o) => o + " Rock-Edict: Kalsi"),
+        "Below the Elephant on the Kalsi Rock",
+        ...["First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth", "Ninth", "Tenth", "Eleventh",
+          "Twelfth", "Thirteenth", "Fourteenth"].map((o) => o + " Rock-Edict: Shahbazgarhi"),
+        "At the End of the Sixth Dhauli Rock-Edict",
+        "First Separate Rock-Edict: Dhauli", "Second Separate Rock-Edict: Dhauli",
+        "First Rock-Edict: Jaugada",
+        ...["Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth", "Ninth", "Tenth", "Fourteenth"]
+          .map((o) => o + " Rock-Edict: Dhauli and Jaugada"),
+        "First Separate Rock-Edict: Jaugada", "Second Separate Rock-Edict: Jaugada",
+        ...["First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh"].map((o) => o + " Pillar-Edict: Delhi-Topra"),
+        "Queen's Pillar-Edict: Allahabad-Kosam", "Kausambi Pillar-Edict: Allahabad-Kosam",
+        "The Sanchi Pillar", "The Sarnath Pillar", "The Rummindei Pillar", "The Nigali Sagar Pillar",
+        "The Rupnath Rock-Inscription", "The Sahasram Rock-Inscription", "The Calcutta-Bairat Rock-Inscription",
+        "The Maski Rock-Inscription", "The Brahmagiri Rock-Inscription",
+        "First Cave-Inscription: Barabar Hill", "Second Cave-Inscription: Barabar Hill", "Third Cave-Inscription: Barabar Hill",
+      ],
+      /* THE NAMES, each READ OFF THE PAGE IMAGES (leaves 136–366 of the primary scan, Dec 2026): the pattern is
+         the letters the OCRs read, in every variant met (a Ś is read S, £, &, 6, 8 or fi; a ṁ ih, th or rn;
+         an ā d), the form is the printing's. A row restores marks, never a letter no reading has. Names printed
+         without marks (Antiyoka, Antiyaka, Antiyoga, Antekina, Antikini, Alikasudara, Alikyashudala, Satiyaputa,
+         Tishya, Ibhyas, Isila, Khalatika, Andhras, Nabhakas, Nabhitis, Pitinikas) need no row. NOT ROWED, because
+         the printing could not be read clearly or varies: Kētalaputa / Kēlalaputa's t, Maka, Tīvala, Lummini,
+         Kambōyas, and the Yōṇas of Girnar V (the other versions print Yōnas). */
+      names: [
+        ["[DBJ]j?[eéèë][vV][aāäe][nu][aāäHe][mṁ]?(?:m|ih|ixp|rix|ah|ik|aih|ft|A|H|rh|th|zh)?p[rl'][iIl1]?ya", "Dēvānāṁpriya"],
+        ["[DBJ]j?[eéèë][vV][aāä][nu][aāä][mṁ](?:ih)?", "Dēvānāṁ"],
+        ["[PFBE]r?[iy]?iyad[ae]r\\S{0,4}", "Priyadarśin"],
+        ["[BE]r[aā]hma[nṇ]a(s?)", "Brāhmaṇa$1"],
+        ["(?:[SŚ£&68]|fi)rama[nṇ]a(s?)", "Śramaṇa$1"],
+        ["Ma[hk][a-zA-Z&]{3,7}?[tilf]?ra(s?)", "Mahāmātra$1"],
+        ["La[jy][uūi]+[k&]a(s?)", "Lajūka$1"],
+        ["Ra[jy][uūi]+[k&]a(s?)", "Rājūka$1"],
+        ["Pr[aād]d?[eē]\\S{1,3}ika(s?)", "Prādēśika$1"],
+        ["Ch[oō][dḍ]a(s?)", "Chōḍa$1"],
+        ["[PF][aā][nṇ][dḍ]ya(s?)", "Pāṇḍya$1"],
+        ["T[aā]mrapa\\S{2,4}", "Tāmraparṇī"],
+        ["[YT][oōd]na(s?)", "Yōna$1"],
+        ["[KE]al[iI]ng(a|as|yas)", "Kaliṅg$1"],
+        ["(?:Samgha|Sathgha|Sarngha|Samgka|Samg/ia|Satkgha|Saniglia|Smhgha|Samglut)", "Saṁgha"],
+        ["[AĀ]j[iīl]vika(s?)", "Ājīvika$1"],
+        ["Sa(?:m|ih|th)b[oō]dh[iIlL]", "Saṁbōdhi"],
+        ["Turamaya", "Turamāya"],
+        ["Gand[hM][aā]ra(s?)", "Gandhāra$1"],
+        ["Gandhala(s?)", "Gandhāla$1"],
+        ["y[oōd]jana(s?)", "yōjana$1"],
+        ["Bh[oō]ja(s?)", "Bhōja$1"],
+        ["Jambudv[iīl]pa", "Jambudvīpa"],
+        ["[KE]a[mn][bh][oōd]ja(s?)", "Kambōja$1"],
+        ["Kamb[oō]cha(s?)", "Kambōcha$1"],
+        ["Ristika(s?)", "Risṭika$1"],
+        ["[PE]etenika(s?)", "Pētēṇika$1"],
+        ["Pitenika(s?)", "Pitēnika$1"],
+        ["[NK]abhapa\\S{1,3}tis", "Nābhapaṁktis"],
+        ["Palada(s?)", "Pālada$1"],
+        ["Parinda(s?)", "Pārinda$1"],
+        ["Rathika(s?)", "Raṭhika$1"],
+        ["Lathika(s?)", "Laṭhika$1"],
+        ["T[oō]sa[lJ][iIl]", "Tōsalī"],
+        ["Ujjayin[iIl]", "Ujjayinī"],
+        ["[TF]a[kt]sha\\S{1,2}[iIl][lJ]a", "Takshaśilā"],
+        ["Samapa", "Samāpā"],
+        ["Chaturmas[iIlT](s?)", "Chāturmāsī$1"],
+        ["Kaluvaki", "Kāluvākī"],
+        ["Kosambi", "Kōsambī"],
+        ["Kau\\S{1,2}ambi", "Kauśāmbī"],
+        ["Suvarnagiri", "Suvarṇagiri"],
+        ["Chapada", "Chapaḍa"],
+        ["As[oōd]ka", "Aśōka"],
+        ["P[aā][tṭ]a[lp]iputra", "Pāṭaliputra"],
+        ["Konakamana", "Kōnākamana"],
+        ["[SŚ£]akya", "Śākya"],
+        ["Laghulovada", "Lāghulovāda"],
+        ["Magadha", "Māgadha"],
+      ],
+    },
+  },
+
   "aristotle-politics": {
     title: "Politics",
     subtitle: "A Treatise on Government",
@@ -44757,6 +45024,19 @@ async function fetchEnglish() {
 
   /* SEVERAL OCRs OF ONE PRINTING, voted word by word — see .claude/ocr-vote.js and docs/library-importer.md,
      "The ocrvote layout". The witnesses are cached as served (w0.djvu.xml …, a PDF's as w0.pdf + w0.bbox.html). */
+  /* HULTZSCH'S TRANSLATIONS OF ASHOKA, read off four OCRs of the 1925 printing — see .claude/hultzsch.js and
+     docs/library-importer.md, "The hultzsch layout". The witnesses are cached as served (w0.djvu.xml …). */
+  if (BOOK.layout === "hultzsch") {
+    const got = await require("./hultzsch.js").hultzschBook(BOOK, { id, cache: CACHE, force: FORCE, fetchText, log: (m) => console.log(m), listUnknown: process.argv.includes("--list-unknown") });
+    correctGot(got).forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
+
   if (BOOK.layout === "ocrvote") {
     const got = await require("./ocr-vote.js").ocrVoteBook(BOOK, { id, cache: CACHE, force: FORCE, fetchText, fetchBuffer, log: (m) => console.log(m) });
     correctGot(got).forEach((ch) => {

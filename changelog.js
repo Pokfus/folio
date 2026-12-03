@@ -35,19 +35,22 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1467", released: "2026-12-03T04:37Z" };
+window.FOLIO_VERSION = { v: "1.1470", released: "2026-12-03T04:44Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Egypt rewritten; eight new books in the Library",
+    t: "Listen to the Library; Egypt rewritten; nine new books",
     items: [
+      "<b>Listen</b> to any book in the Library: your device's voice reads it sentence by sentence — pause, step back and forward, or tap a sentence to start there.",
+      "Each date on a card's answer now carries <b>footnotes to the sources</b> that give it, wherever the card's background cites that date.",
       "The home page's <b>On this day</b> box lists every event of the day, and a tap opens its glossary entry rather than the card.",
       "<b>100 Ancient Egypt cards are rewritten</b>, with new sources, dates and Think-it-through questions.",
       "Aristotle's <b>Politics</b> (Ellis's translation, with Bekker page numbers) and Pliny the Elder's <b>Natural History</b> (all 37 books, Bostock and Riley) join the Library.",
       "Abraham Lincoln's <b>Speeches and Writings</b>, with his side of the Lincoln–Douglas debates, joins the Library.",
       "Leo Tolstoy's <b>War and Peace</b>, in Louise and Aylmer Maude's translation, joins the Library.",
       "Gandhi's <b>Hind Swaraj</b>, in his own English translation of 1910, joins the Library.",
+      "<b>Ashoka's edicts</b> join the Library: 81 inscriptions in E. Hultzsch's 1925 translation, read off scans of the printing.",
       "<b>The Journal of Christopher Columbus</b>, his day-by-day record of the first voyage of 1492–1493 in Markham's translation, joins the Library.",
       "The Library has a new book: <b>The Travels of Ibn Battuta</b>, in H. A. R. Gibb's 1929 selection, read off three scans of the printing.",
       "<b>The Mahabharata</b> is in the Library: Kisari Mohan Ganguli's complete prose translation, all eighteen books and their 2,108 sections, with his notes.",
