@@ -2396,6 +2396,16 @@
   {"re":"\\b(four-and|lieutenant|devoting|well|senate|twenty|first|body|commander-in|new|battering|scaling)- (twenty|general|laws|merited|house|two|fruits|politic|chief|raised|rams|ladders)\\b","to":"$1-$2","n":15,"kind":"line-break hyphen","why":"a real compound broken at a line end: the hyphen is the word's, only the space goes (15 when written)"},
   {"re":"(?<=[a-z])(?<!Pop)- (?=[a-z])(?!(?:and|or|nor|to) )","to":"","n":615,"kind":"line-break hyphen","why":"a printed line ended inside the word and the transcription kept the hyphen and the space (obliter- ated, accus- tomed): 624 read, every one a fault (615 when written)"}
  ],
+ "locke-second-treatise": [
+  {"ch":3,"in":"text","from":"Sect, 10. Besides","to":"Sect. 10. Besides","kind":"typo","why":"a comma for the stop in a section number; every other section reads 'Sect. N.'"},
+  {"ch":20,"in":"text","from":"Sec. 219.There","to":"Sect. 219. There","kind":"typo","why":"'Sec.' and a lost space in a section number; every other section reads 'Sect. N. '"},
+  {"ch":8,"in":"note","from":"kind of govemment public","to":"kind of government public","kind":"scan misreading","why":"'rn' read as 'm' in Hooker's quotation"},
+  {"ch":8,"in":"note","from":"rule and govem,","to":"rule and govern,","kind":"scan misreading","why":"'rn' read as 'm' in Hooker's quotation"},
+  {"ch":8,"in":"note","from":"manner of goveming,","to":"manner of governing,","kind":"scan misreading","why":"'rn' read as 'm' in Hooker's quotation"},
+  {"ch":12,"in":"text","from":"men’s propperties","to":"men’s properties","kind":"typo","why":"non-word; 'properties' everywhere else in the book"},
+  {"ch":8,"in":"text","from":"injury or inconviency,","to":"injury or inconveniency,","kind":"typo","why":"a syllable lost; the book writes 'inconveniency' twice elsewhere"},
+  {"ch":20,"in":"text","from":"peace betwix the","to":"peace betwixt the","kind":"typo","why":"a letter lost; 'betwixt' nine times elsewhere in the book"}
+ ],
  "lucretius-nature-of-things": [
   {"ch":1,"in":"text","from":"From out the triped and the Delphian","to":"From out the tripod and the Delphian","kind":"typo","why":"the Pythia's tripod; the same line recurs in Book V as 'From out the tripod and the Delphian laurel'"},
   {"ch":3,"in":"text","from":"Wastest thy life- time's major part","to":"Wastest thy life-time's major part","kind":"line-break hyphen","why":"a space left inside the compound 'life-time' (hyphenated five times elsewhere); not one of the book's dashes"},
