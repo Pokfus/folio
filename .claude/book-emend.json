@@ -86,6 +86,11 @@
  "aristophanes-lysistrata": [
   {"ch":2,"in":"note","from":"commanded a Laccdæmonian expedition","to":"commanded a Lacedæmonian expedition","kind":"scan misreading","why":"'c' for 'e'; Lacedæmon is spelled rightly elsewhere"}
  ],
+ "aristotle-politics": [
+  {"ch":2,"in":"text","from":"obliged to natter them","to":"obliged to flatter them","kind":"scan misreading","why":"the fl ligature read as n ('natter'); the kings had to court the ephors' favour"},
+  {"re":"_([A-Za-z][A-Za-z ]{0,38}[A-Za-z])_","to":"<i>$1</i>","in":"text","n":13,"kind":"stray apparatus","why":"Project Gutenberg's underscores for italic, around the transliterated Greek words (kosmoi, aesumnetes) (13 when written)"},
+  {"ch":8,"in":"text","from":"chiefly to\nbe-These then","to":"chiefly to\nbe—These then","kind":"typo","why":"a dash set as a single hyphen ('be-These'); the transcription's other dashes are doubled hyphens, which the house form sets as dashes"}
+ ],
  "aristotle-nicomachean-ethics": [
   {"ch":4,"in":"text","from":"a man of refinement wc uld say","to":"a man of refinement would say","kind":"scan misreading","why":"'wc uld' is a broken 'would'; the clause continues 'and to some of which he would not even listen'"},
   {"ch":6,"in":"text","from":"the same state political to and phranic of mind","to":"the same state of mind","kind":"stray apparatus","why":"a garbled marginal gloss (politike and phronesis) dropped into the sentence; Ross reads 'are the same state of mind, but their essence is not the same'"},
