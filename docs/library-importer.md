@@ -3931,3 +3931,18 @@ down. `riisPrep` rewrites it for `extractPgChapters`, every count checked and th
 Re-run after touching: `node .claude/fetch-book.js riis-other-half` (reads the cache; check "28 divisions, 25 notes (25
 markers …), 4 head(s) inside a chapter, 9 table(s) kept, 44 figure(s) left out, 259 printed page mark(s)" and no
 warnings), then `node .claude/book-checks.js riis-other-half`.
+
+## `prep: "turner"` — one essay cut out of a Gutenberg collection (Dec 2026, Turner's frontier essay)
+
+Gutenberg 22994 is Turner's *The Frontier in American History* (Holt, 1920); the book is its chapter I, the 1893 paper in
+Turner's own reprint (his first note: "The present text is that of the Report of the American Historical Association for
+1893"). Wikisource's page redirects to a no-scan copy of the same ebook. `turnerPrep` reshapes the file for `pgchapters`:
+the old file writes `***START OF` with no space (so the prep finds it by regex and writes the form the reader wants); the
+essay runs from `<h2>I</h2>` to chapter II's head and gets the `<hr class="chap">` the file lacks; note keys are page and
+index with the serial last (`Footnote_25:1_41`) and become the serial twice; `pagenum` spans are in single quotes; the
+title `<h3>` carries note 1 and becomes the `<h4>` the reader carries a head note onto; four `blockquot` divs become
+blockquotes; one transcriber's `<ins class="corr">` stop is unwrapped. 54 notes, 54 markers, 4 quotations and 1 correction
+are asserted.
+
+Re-run after touching: `node .claude/fetch-book.js turner-frontier --force` (check 1 division, 54 notes, 54 markers, 1 on a
+chapter head, 38 page marks), then `node .claude/book-emend.js --apply turner-frontier`.
