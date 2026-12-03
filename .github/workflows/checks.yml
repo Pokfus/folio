@@ -89,6 +89,9 @@ jobs:
       - name: test-date-line
         if: ${{ !cancelled() }}
         run: node .claude/test-date-line.js
+      - name: test-date-cites
+        if: ${{ !cancelled() }}
+        run: node .claude/test-date-cites.js
       - name: test-difficulty
         if: ${{ !cancelled() }}
         run: node .claude/test-difficulty.js
