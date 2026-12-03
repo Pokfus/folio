@@ -3817,3 +3817,19 @@ Schwanbeck's four Books, the Doubtful Fragments and Arrian (`megAt`). Three pass
 `check-twins` reports Fragment XXVI and Arrian's chapter X sharing 61%. That is right: the fragment *is* Arrian's chapter
 X, printed twice in the book. Re-run after touching: `node .claude/fetch-book.js megasthenes-indica` (reads the cache;
 check "1 page(s) with two note lists made one (13 notes)", 228 notes, no warning, and no "does not reproduce").
+
+## `prep: "capital"` — tables, printed heads and small-capital section heads (Dec 2026, Marx's Capital)
+
+Wikisource's transcription of the Modern Library reprint of Kerr's 1906 *Capital* (Moore and Aveling, revised by
+Untermann), one page per preface and chapter. `capitalPrep(h, warn)` runs on the raw page and rebuilds every `<table>`
+as a `bk-table` through the treaty's stash (a ditto written as its words, a note marker in a cell resolved by the page's
+own note ids, chapter I's stretchy MathML brace written "}"); `capitalFinish(html, warn)` runs on the cleaned chapter:
+the opening centred block (two in chapter XXX) is the printed head and goes, except a section head inside it and the
+one title that carries a note (XXXIII); every other centred block is read a line at a time — a section head (set in
+small capitals, transcribed in lower case, given in the house title case), an italic sub-head, a county of chapter
+XXV's survey, or a caption (in capitals, or one of `CAPITAL_CAPTIONS`) becomes a `bk-head`, the prefaces' signatures
+become paragraphs, Part VII's head left at the foot of chapter XXII goes, and the rest stays a quotation. The cache
+holds the finished chapter, so a change to either function needs `--force`.
+
+Re-run after touching: `node .claude/fetch-book.js marx-capital --force` (38 fetches), check "capital: {tables:46,
+heads:38, headLines:114, sigs:6, partHeads:1}" and 1105 notes, then `node .claude/book-emend.js --check`.
