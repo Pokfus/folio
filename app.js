@@ -13503,6 +13503,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 98 inks above: 13.3 from
      its nearest, 9.60:1 on the tightest light paper. */
   "Leo Tolstoy": "#391818",
+  /* Dec 2026, adding Hultzsch's Inscriptions of Asoka: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1
+     on all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 99 inks
+     above: this olive, 13.1 from Aesop, 5.09:1 on the tightest light paper. THE EURIPIDES TEST: held 19 or more from
+     the Indian books read beside it — Kalidasa 30.7, Vyasa 34.5, the Rigveda 37.2, Valmiki 64.8. */
+  "Ashoka": "#514E30",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -14181,6 +14186,54 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 10,
       /* No `parts`: the Oxford Translation gives this work a volume to itself and divides it no
          further, so app.js falls back to a single unlabelled group. */
+    },
+    {
+      id: "ashoka-edicts",
+      title: "Inscriptions of Asoka",
+      subtitle: "Corpus Inscriptionum Indicarum, Vol. I",
+      author: "Ashoka",
+      /* Ashoka's reign as the inscriptions' editors date it (about 268–232 BCE); the edicts were cut over his
+         reign, so `year` is its start, the single number the date sort needs. */
+      written: "c. 268–232 BCE; translated 1925",
+      year: -268,
+      tradition: "India",
+      form: "Law and politics",
+      translator: "E. Hultzsch",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the translations are Hultzsch's of 1925
+      glossUntil: 1925,
+      edition: "Inscriptions of Asoka, new edition by E. Hultzsch, Corpus Inscriptionum Indicarum, Vol. I, Clarendon Press, Oxford, 1925",
+      /* A LIMIT TO STATE, ON THE ONE MODERN LAYER: Hultzsch (1857–1927) published in 1925, so the text clears the
+         pre-1929 rule and cleared life plus seventy in 1997, not life plus a hundred (the end of 2027). READ BY
+         MACHINE FROM SCANS, as Breasted is — see the `hultzsch` layout (.claude/hultzsch.js) for the scans and
+         every measurement. Only the translations are taken. */
+      rights:
+        "Public domain in the United States, with one limit. The inscriptions are Ashoka's, some twenty-two " +
+        "centuries old; the modern layer is Eugen Hultzsch's translation, published at Oxford in 1925, so it is out " +
+        "of copyright in the United States under the rule for works published before 1929. Hultzsch lived from 1857 " +
+        "to 1927, so it also cleared the author's life plus seventy years in 1997; where the term is life plus a " +
+        "hundred it remains in copyright until the end of 2027. The text is read by machine from the Internet " +
+        "Archive's scans of the printing. Only the translations are reproduced: Hultzsch's texts of the " +
+        "inscriptions, his introduction, footnotes, plates, synoptic texts and index are not.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch",
+      /* NO `origLang`: the inscriptions are printed in Devanagari or Kharoshthi type and in transliteration, which
+         no OCR reads. A chapter is one translation, titled by the head above it; a part is a site (or a group of
+         sites, as the book groups the minor inscriptions), its note the book's pages. */
+      chapterWord: "Inscription",
+      count: 81,
+      total: 81,
+      parts: [
+        { n: 1, label: "The Girnar Rock", note: "pp. 1–26" },
+        { n: 2, label: "The Kalsi Rock", note: "pp. 27–49" },
+        { n: 3, label: "The Shahbazgarhi Rock", note: "pp. 50–70" },
+        { n: 4, label: "The Dhauli Rock", note: "pp. 84–100" },
+        { n: 5, label: "The Jaugada Rock", note: "pp. 101–117" },
+        { n: 6, label: "The Delhi-Topra Pillar", note: "pp. 119–136" },
+        { n: 7, label: "The Allahabad-Kosam Pillar", note: "pp. 155–159" },
+        { n: 8, label: "The Minor Pillar-Inscriptions", note: "pp. 160–165" },
+        { n: 9, label: "The Minor Rock-Inscriptions", note: "pp. 166–180" },
+        { n: 10, label: "The Barabar Hill Cave-Inscriptions", note: "pp. 181–182" },
+      ],
     },
     {
       id: "aristotle-politics",

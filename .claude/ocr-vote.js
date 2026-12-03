@@ -679,4 +679,6 @@ async function ocrVoteBook(BOOK, ctx) {
   return out;
 }
 const escH = (s) => s.replace(/&(?!amp;|lt;|gt;)/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-module.exports = { ocrVoteBook, djvuPages, bboxPages, pageBody, align };
+module.exports = { ocrVoteBook, djvuPages, bboxPages, pageBody, align,
+  // the pieces, for a layout that drives the steps itself (the `hultzsch` layout, Dec 2026)
+  rowsOf, bookStream, vote, mkFixer, shelfDict, shelfBigrams, internalFix, render, tidy, spacing, titleCase, SHELF, DICT_SHELF };
