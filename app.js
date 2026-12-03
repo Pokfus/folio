@@ -14173,6 +14173,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          further, so app.js falls back to a single unlabelled group. */
     },
     {
+      id: "aristotle-politics",
+      title: "Politics",
+      // the title this translation's printings carry under the work's own
+      subtitle: "A Treatise on Government",
+      author: "Aristotle",
+      written: "c. 335–323 BCE",
+      year: -335,
+      tradition: "Greece",
+      form: "Philosophy",
+      translator: "William Ellis",
+      edition: "Everyman's Library, J. M. Dent & Sons, London, 1912",
+      /* Ellis rather than Jowett because Jowett is not whole anywhere the importer reads: Wikisource's
+         scan-backed Jowett is proofread through Book I only. Ellis (1776) is public domain everywhere;
+         the wiki copied it from Project Gutenberg. No Greek: the Perseus Greek is Ross's of 1957. See
+         .claude/fetch-book.js. */
+      rights:
+        "Public domain everywhere: William Ellis's translation was first published in 1776, and the text " +
+        "here is that of the Everyman's Library printing of 1912, taken from Wikisource, which copied it " +
+        "from Project Gutenberg rather than from a scan. Aristotle's own text is some twenty-three centuries " +
+        "old. The introduction to the 1912 printing is not reproduced. (The modern translations by H. " +
+        "Rackham, 1932, Ernest Barker, 1946, Carnes Lord, 1984, and C. D. C. Reeve, 1998, are still in " +
+        "copyright and are not used here.)",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Politics_(Ellis)",
+      chapterWord: "Book",
+      // eight books is the whole work
+      count: 8,
+      total: 8,
+    },
+    {
       id: "sophocles-oedipus-rex",
       title: "Oedipus Rex",
       // the play's own Greek title, which is what its Greek column is an edition of — the pattern

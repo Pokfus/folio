@@ -3923,6 +3923,115 @@ const BOOKS = {
     },
   },
 
+  "aristotle-politics": {
+    title: "Politics",
+    subtitle: "A Treatise on Government",
+    author: "Aristotle",
+    translator: "William Ellis",
+    edition: "Everyman's Library, J. M. Dent & Sons, London, 1912",
+    written: "c. 335–323 BCE",
+
+    /* ---------- THE LICENCE, and why this translation rather than Jowett's ----------
+       Ellis's translation was first printed in 1776, so it is public domain on every rule there is, and
+       so is the work under it. JOWETT'S WAS THE ONE WANTED, and it is not complete anywhere this importer
+       can read: Wikisource's scan-backed copy (Index:Aristotle's Politics.djvu, the Clarendon printing of
+       1920) has its pages proofread through Book I only — 43 of the scan's 381 pages exist, and the work
+       page links no Book — and a second Jowett page, "The Politics (translated by Jowett)", has been
+       deleted. Asked of the wiki, not read off a banner, on 2026-12-03. Project Gutenberg was down for
+       maintenance the same day, so its copy could not be weighed either. When Jowett is whole on the wiki
+       this entry should be moved to him: he carries the chapter-and-section numbers in his margin.
+
+       THE PROVENANCE IS SECOND-HAND, and the wiki says so in its own banner: `Politics (Ellis)` was copied
+       from Project Gutenberg's ebook of the 1912 Everyman printing rather than transcribed from a scan.
+       The Everyman printing's introduction is A. D. Lindsay's (he died in 1952) and is not taken — the
+       front matter below is authored here, as every book's is.
+
+       NO GREEK. The Greek on Perseus is W. D. Ross's Oxford text, printed in 1957, which clears neither
+       the pre-1929 rule nor life-plus-seventy, so although both sides would state Bekker pages there is
+       no Greek here to set beside them. The modern translations — Rackham's Loeb (1932), Barker's (1946), Lord's (1984), Reeve's (1998) — are in
+       copyright and named for the reason the Ethics names Irwin, Crisp and Rowe. */
+    rights:
+      "Public domain everywhere: William Ellis's translation was first published in 1776, and the text " +
+      "here is that of the Everyman's Library printing of 1912, taken from Wikisource, which copied it " +
+      "from Project Gutenberg rather than from a scan. Aristotle's own text is some twenty-three centuries " +
+      "old. The introduction to the 1912 printing is not reproduced. (The modern translations by H. " +
+      "Rackham, 1932, Ernest Barker, 1946, Carnes Lord, 1984, and C. D. C. Reeve, 1998, are still in " +
+      "copyright and are not used here.)",
+    reFixes: [
+      /* Gutenberg set Homer's lines (Agamemnon to the Greeks) with a line break inside "To dogs and |
+         vultures", which the verse pass would keep as a <br>: joined into one line, as the book's other
+         loose quotations stand (Book II's "When good and bad do equal honours share."). A reFix returns
+         its text literally, so the passage is written out whole. */
+      [/(<\/p>)\s*("Whoe'er I know shall shun th' impending fight,)\s+To dogs and\s+(vultures soon shall be a prey;)\s+(For death is mine\.\s*\. \. \.")\s*(?=<p>)/g,
+       "</p>\n\"Whoe'er I know shall shun th' impending fight, To dogs and vultures soon shall be a prey; " +
+       "For death is mine. . . .\"\n",
+       "Homer's lines in Book III, a line break inside 'To dogs and vultures' joined"],
+      /* A Gutenberg transcriber's note, not Ellis's words: the gap is kept, as an ellipsis in brackets. */
+      [/\s*\[\*\*\*tr\.: text is\s+unintelligible here\*\*\*\]\s*/g, " [\u2026] ",
+       "the transcriber's note '[***tr.: text is unintelligible here***]' in Book V, kept as a marked gap"],
+    ],
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Politics_(Ellis)",
+
+    /* THE FRONT MATTER — chapter 0, authored here. What a reader should be told before Book I: what the
+       work asks and answers, that it is lecture material whose order is argued over, what the famous
+       sentences in it are, and that the translation is eighteenth-century English with its own words for
+       Aristotle's. */
+    about: [
+      "<b>Politics</b> is Aristotle's inquiry into the <i>polis</i>, the self-governing city-state of the " +
+        "Greek world, and into what makes one good. It opens by arguing that the city exists by nature: " +
+        "households join into villages and villages into a city, which comes into being for the sake of " +
+        "life and continues for the sake of the good life — and a human being, who has speech and so can " +
+        "share a sense of the just and the unjust, is by nature an animal made to live in one. The same " +
+        "book contains Aristotle's defence of slavery as natural for some people, the part of the work " +
+        "most often read now for what it shows about its author's world.",
+      "Aristotle was born at Stagira in northern Greece in 384 BCE, spent some twenty years in Plato's " +
+        "Academy at Athens, tutored the young Alexander of Macedon, and returned to Athens in 335 to found " +
+        "his own school at the Lyceum; he died in 322. The <i>Politics</i> is generally taken to be " +
+        "teaching material from those years, at least in the form it has come down in, and it reads like " +
+        "it: it promises discussions it never reaches, and it breaks off in the middle of Book VIII. It is " +
+        "the sequel to the <i>Nicomachean Ethics</i>, also on this shelf, whose last pages hand the reader " +
+        "on to it.",
+      "Book II examines the ideal states proposed before him — chiefly Plato's in the <i>Republic</i> " +
+        "and the <i>Laws</i> — and the constitutions most admired in practice, Sparta, Crete and Carthage. " +
+        "Book III asks who a citizen is and sorts constitutions by whether one, a few or the many rule, " +
+        "and whether they rule for the common good or for themselves: kingship, aristocracy and the " +
+        "constitution Aristotle calls simply <i>politeia</i> on the one side, tyranny, oligarchy and " +
+        "democracy on the other. Books IV to VI turn to states as they actually are — which constitution " +
+        "suits which people, why a large middle class steadies a city, and, in Book V, what causes " +
+        "revolutions and how each kind of government is preserved. Books VII and VIII describe the best " +
+        "state and the education of its citizens. Whether the eight books were meant to stand in this " +
+        "order has long been disputed, and some editors have moved the last two to follow Book III.",
+      "The translation is William Ellis's, first published in 1776. It is eighteenth-century English and has its own " +
+        "words for Aristotle's: the <i>polis</i> is a 'city', the rule of a master over slaves is " +
+        "'herile' government, and <i>politeia</i> — Aristotle's name both for the good rule of the many " +
+        "and for any constitution at all — is, in Book III's list of the six, simply 'a state'. " +
+        "The text was copied onto Wikisource from Project Gutenberg rather than read from a scan of the " +
+        "1912 printing, and it carries no footnotes. The numbers in the margin are <i>Bekker numbers</i>, " +
+        "the page and column of Bekker's Berlin edition of 1831 by which Aristotle is cited everywhere " +
+        "(the <i>Politics</i> runs from 1252a to 1342b); the transcription sets them in square brackets, " +
+        "and a few pages go unmarked. The bold figures running through each book are its chapter numbers, as this " +
+        "edition sets them. There is no Greek column: " +
+        "the freely available digital Greek is a 1957 edition still in copyright.",
+    ],
+
+    chapterWord: "Book",
+    /* The eight Books are headed "BOOK I" … "BOOK VIII" and nothing else; a title is never composed. */
+    titleOf: (n) => "Book " + toRoman(n),
+    /* Typed onto the wiki from Gutenberg, so there is no prp-pages-output — Thucydides' gate. */
+    body: "plain",
+    /* The sections are BEKKER PAGES, which the Gutenberg transcription sets in square brackets — the unit
+       Aristotle is cited by, as in the Ethics. 199 of them; a page marked twice (1259b in Book I) is
+       dropped by the forward-only guard, and the few pages the transcription skips are simply not marked. */
+    sections: "bekkerbracket",
+    /* Each Book's chapters are wiki headings, `===CHAPTER IV===`, kept as bold figures; see cleanBody. */
+    wikiChapters: true,
+    // the Book's own `==BOOK I==` heading, which repeats the tab — after the chapter heads are read
+    dropHeadings: true,
+    page: (n) => "Politics (Ellis)/Book " + n,
+    chapters: Array.from({ length: 8 }, (_, i) => i + 1),
+  },
+
   "sophocles-oedipus-rex": {
     title: "Oedipus Rex",
     // the play's own Greek title, which is what its Greek column is an edition of — the Lucretius
@@ -27225,6 +27334,52 @@ function cleanBody(h, noteIds, book, warn) {
      composing a proper place for them would be building an apparatus this edition does not have.
      Removal is BALANCED, because the heading div wraps an h2 and an edit link. Gated per book, like
      dropHeads: a heading worth dropping in this transcription is a heading worth keeping in another. */
+  /* A CHAPTER HEAD THAT IS A WIKI HEADING (Dec 2026, adding Ellis's Politics). The page is one Book, typed
+     onto the wiki from Project Gutenberg, and its chapters are `===CHAPTER IV===` headings — `<h3>` in an
+     mw-heading div. Each becomes a bold figure at the head of the paragraph that follows it, which is how
+     the Ethics shows its chapter numbers beside its Bekker pages (an empty paragraph holding only the figure
+     would be a blank line). The numeral is READ, never counted: forward-only, and a head that is not
+     "CHAPTER <roman>" is reported and left for `dropHeadings`, which runs next and takes the Book's own
+     `<h2>`. Gated on `wikiChapters`. */
+  if (book && book.wikiChapters) {
+    /* The parser's own table of contents, which a page of four or more headings gets from `action=parse`
+       (index.php's render does not emit it): "Contents" over "1 BOOK I · 1.1 CHAPTER I …", which arrived
+       as a quotation above the first sentence. Removed balanced, keyed on its id. */
+    for (let k = 0; k < 4; k++) {
+      const m = /<div\b[^>]*\bid="toc"[^>]*>/.exec(b);
+      if (!m) break;
+      const end = blockEnd(b, m.index, "div");
+      if (end < 0) { warn && warn("the wiki's contents box is unbalanced and was left in place"); break; }
+      b = b.slice(0, m.index) + b.slice(end);
+    }
+    let seq = 0, got = 0;
+    // the heading may carry its edit link after the </h3>, a span with no div inside it
+    b = b.replace(/<div class="[^"]*\bmw-heading3\b[^"]*"[^>]*>\s*<h3[^>]*>([\s\S]*?)<\/h3>(?:(?!<\/?div\b)[\s\S])*<\/div>(\s*<p>)?/g,
+      (whole, t, p) => {
+        const m = /^\s*CHAPTER\s+([IVXLC]+)\.?\s*$/i.exec(t.replace(/<[^>]*>/g, ""));
+        if (!m) { warn && warn("a heading that is not a chapter head: " + JSON.stringify(t)); return whole; }
+        const v = romanValue(m[1].toUpperCase());
+        if (v <= seq) { warn && warn("chapter " + v + " repeats or goes backwards — dropped"); return p || ""; }
+        if (v !== seq + 1) warn && warn("chapter " + v + " follows chapter " + seq);
+        seq = v; got++;
+        return "<p><b>" + v + "</b>" + (p ? " " : "</p>");
+      });
+    if (!got && warn) warn("no chapter heads found");
+  }
+  /* BEKKER PAGES IN SQUARE BRACKETS (Dec 2026, Ellis's Politics): the Gutenberg transcription sets them in the
+     running text — "[1253a]", the first one "[Bekker 1252a]". Read as the Ethics' `bekker` rule reads its
+     margin: a `bk-n` marker with the `data-n` sort key (page × 10, + 1 for column b), accepted only where it
+     moves the sequence FORWARD, so a page marked twice reopens nothing. A bracket that is not a page is
+     left alone. Gated on `sections: "bekkerbracket"`. */
+  if (book && book.sections === "bekkerbracket") {
+    let seq = 0;
+    b = b.replace(/\s*\[(?:Bekker\s+)?(\d{4})([ab])\]\s*/g, (whole, pg, col) => {
+      const n = +pg * 10 + (col === "b" ? 1 : 0);
+      if (n <= seq) { warn && warn("Bekker " + pg + col + " repeats or goes backwards — dropped"); return " "; }
+      seq = n;
+      return ' <span class="bk-n" data-n="' + n + '">' + pg + col + "</span> ";
+    });
+  }
   if (book && book.dropHeadings) {
     for (let k = 0; k < 400; k++) {
       const m = /<div class="[^"]*\bmw-heading\b[^"]*"[^>]*>/.exec(b);
