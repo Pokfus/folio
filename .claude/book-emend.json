@@ -4864,5 +4864,9 @@
  ],
  "ricardo-principles": [
   {"ch":7,"in":"note","from":"in the followng proportions","to":"in the following proportions","kind":"typo","why":"a letter dropped in the transcription; non-word"}
+ ],
+ "thoreau-walden": [
+  {"ch":6,"in":"text","from":"though perhaps lie has not read","to":"though perhaps he has not read","kind":"scan misreading","why":"he read as lie; 'lie has' cannot be meant (the subject is the man of the sentence before)"},
+  {"ch":18,"in":"text","from":"Plus habet hie vitæ","to":"Plus habet hic vitæ","kind":"typo","why":"'hie' is no Latin word here; Claudian's line (De sene Veronensi) answers 'hic … ille'"}
  ]
 }

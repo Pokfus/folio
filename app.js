@@ -13582,6 +13582,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      TEST: held 19 or more from Douglass, Lincoln, Jefferson, Tolstoy and Voltaire, read beside it, this dark slate stands
      12.3 from its nearest and 23.7 from the nearest of those, and reads 6.95:1 on the tightest light paper. */
   "Harriet Beecher Stowe": "#393651",
+  /* Dec 2026, adding Walden: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest light paper,
+     #DAD8CF), maximising the CIE76 distance from the other 123 inks here: this dusky rose stands 12.2 from its nearest,
+     Ashoka (not read beside Thoreau), 33.1 from Stowe, 64.1 from Douglass and 51.2 from Lincoln, and reads 4.65:1. */
+  "Henry David Thoreau": "#8E4464",
   /* Dec 2026, adding Einhard's Life of Charlemagne: the same sweep (L 12.3–47.8, chroma 18–85, at least 4.5:1 on the
      tightest light paper, #DAD8CF), maximising the CIE76 distance from the 110 inks above: this raspberry stands 13.3
      from its nearest and reads 4.65:1. */
@@ -19151,6 +19155,29 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Section",
       count: 44,
       total: 44,
+    },
+    {
+      id: "thoreau-walden",
+      title: "Walden",
+      subtitle: "Or, Life in the Woods",
+      author: "Henry David Thoreau",
+      written: "1846–1854",
+      year: 1846,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: written in English. */
+      edition: "The first edition, Ticknor and Fields, Boston, 1854",
+      /* No limit to state: printed in 1854, its author dead since 1862. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Henry David Thoreau published Walden in Boston in 1854 and died in 1862. The text " +
+        "is the validated Wikisource transcription of the first edition, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Walden_(1854)_Thoreau",
+      /* NO `origLang`: the book is English. Eighteen chapters, no parts. */
+      chapterWord: "Chapter",
+      count: 18,
+      total: 18,
     },
     {
       id: "stowe-uncle-toms-cabin",

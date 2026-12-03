@@ -2807,6 +2807,30 @@
     ["Rhine", [18,51], "Rhine wine"]
    ]
   },
+  "thoreau-walden": {
+   "off": [
+    ["Concord", "Concord, Massachusetts, Thoreau's town, throughout — not the capital of New Hampshire"],
+    ["Cambridge", "'Cambridge College', Harvard, in Cambridge, Massachusetts — not the English university town"],
+    ["Salem", "'some Salem harbor', the port in Massachusetts — not the capital of Oregon"],
+    ["Providence", "Johnson's 'Wonder-Working Providence', a book's title — not the city in Rhode Island"],
+    ["Flint", "Flint's (or Flints') Pond, named for a family of Lincoln — not the stone"],
+    ["Raleigh", "'as Raleigh rhymes it', Sir Walter Raleigh — not the capital of North Carolina"],
+    ["Jersey", "'a Jersey shore', the coast of New Jersey — not the Channel Island"],
+    ["Guinea", "'a Guinea Negro', from the Guinea coast of West Africa — not the modern country"],
+    ["Gold", "'Gold Coast and Slave Coast', a coast's name — not the metal"],
+    ["Israel", "'this proverb in Israel', Ezekiel's ancient Israel — not the modern country"],
+    ["State_of_Palestine", "Palestine of the Bible and the Crusades — not the modern state"],
+    ["Vatican_City", "'when the Vaticans shall be filled', libraries like the Vatican's — not the city-state"],
+    ["John_Smith_(explorer)", "'John Smith, Cuttingsville, Vermont', any trader's name on a cask — not the explorer"],
+    ["Horse", "'That devilish Iron Horse', the locomotive — not the animal"],
+    ["Truth", "'Nature and Truth' as personifications — not the philosophical entry"],
+    ["Earth", "'the subtile powers of Heaven and of Earth', a saying of Confucius's school — not the planet"],
+    ["Manus_(anatomy)", "'Manus mortariumque bene lavato', Cato's Latin for 'hands' — not the anatomical term"]
+   ],
+   "offIn": [
+    ["Arabian_Peninsula", [2], "'the Arabian Nights' Entertainments', a book's title — not the peninsula; 'foreign as Arabia' in The Pond in Winter is right"]
+   ]
+  },
   "three-kingdoms": {
    "off": [
     ["Shu_(Egyptian_god)", "Shu is the kingdom of Shu (Shu Han, Sichuan) or the personal name of Yuan Shu — never the Egyptian god of the air"],
