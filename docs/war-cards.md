@@ -757,3 +757,11 @@ carry no overview yet and keep their Troops rows; they are to be written in batc
   the Mexican army and the Normandy German garrison (Unknown). Never append a second or third entry of a work the card
   already cites: fold the new chapter into its entry (`check-cards.js` fails a card citing one author three times).
   The only uncited cells are an "Unknown" (the Normandy and Vietnam troop figures of one side).
+- **A battle's "Ended by" is the battle's own end** (2026-12-03, on request: "the Ended By section of battles does not
+  need to mention any treaties"): how the fighting stopped (the surrender, the retreat, the rout), never "no treaty was
+  made" or the treaty and the surrender that ended the WAR. A war card's row still names its treaty. Any source that
+  only backed the dropped clause left the cell, and the sources this pass had appended for it alone left the card.
+- **Leaders wear flags too**: `ov.leaderStates[leader] = state` names whose flag a leader wears where a side has
+  several states (Wellington Britain, Blücher Prussia, Khalid bin Sultan Saudi Arabia); a side of one state lends its
+  flag to all its leaders. A state with no flag leaves its leaders unflagged (Rochambeau and de Grasse; France in 1781
+  has none). Lafayette wears the United States' flag: he commanded a Continental division at Yorktown.

@@ -14,6 +14,8 @@
    · every cell of us-575 ends in a numbered footnote marker, and the markers point into the card's sources;
    · a Troops and a Casualties share bar span both columns, the two shares summing to 100 %;
    · each side's state wears its flag, before its name;
+   · every leader wears the flag of the state he fought for (a one-state side lends its own), and a battle's
+     "Ended by" says how the battle ended, naming no treaty (both 2026-12-03, on request);
    · the section carries at least one glossary link, and no cell links the card's own answer.
        NODE_PATH=<scratch>/node_modules node .claude/test-card-overview.js
    Re-run after touching `cardOverviewHTML`, `.claude/set-overview.js`, the `overview` field in card-io.js /
@@ -46,11 +48,14 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
         const r = b.getBoundingClientRect();
         return { sum: n[0] + n[1], wide: r.width >= box.width * 0.85 };
       });
-      const flagFirst = [...ov.querySelectorAll(".ov-st")].filter((st) => st.firstElementChild && st.firstElementChild.classList.contains("ov-flag")).length;
+      const rowsOf = (key) => [...ov.querySelectorAll(".ov-cell")].filter((c) => (c.querySelector(".ov-k") || {}).textContent === key).flatMap((c) => [...c.querySelectorAll(".ov-st")]);
+      const flagged = (rows) => rows.filter((st) => st.firstElementChild && st.firstElementChild.classList.contains("ov-flag")).length;
+      const flagFirst = flagged(rowsOf("States")), leaderRows = rowsOf("Leaders"), leaderFlags = flagged(leaderRows);
+      const endedTxt = ((full.find((f) => (f.querySelector(".ov-k") || {}).textContent === "Ended by") || {}).textContent || "");
       return { has: true, troopsRow,
         cited: cells.length > 0 && cells.every((v) => [...v.querySelectorAll("sup.fn")].some((f) => /\d/.test(f.textContent))),
         uncited: cells.filter((v) => ![...v.querySelectorAll("sup.fn")].some((f) => /\d/.test(f.textContent))).map((v) => v.previousElementSibling && v.previousElementSibling.textContent),
-        nSrc, bars, flagFirst, gloss: ov.querySelectorAll(".ttip[data-k]").length, label: (ov.querySelector(".label") || {}).textContent,
+        nSrc, bars, flagFirst, leaderFlags, leaders: leaderRows.length, treaty: /\btreat(y|ies)\b/i.test(endedTxt), gloss: ov.querySelectorAll(".ttip[data-k]").length, label: (ov.querySelector(".label") || {}).textContent,
         names: [...ov.querySelectorAll(".ov-name")].map((n) => n.textContent),
         keys: L.map((l) => (l.querySelector(".ov-k") || {}).textContent),
         level: tops.length > 0 && tops.every((d) => d < 1.5), worst: Math.max(0, ...tops),
@@ -78,6 +83,8 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...every cell ends in a numbered footnote marker", t.cited, "uncited: " + JSON.stringify(t.uncited));
     check("...two share bars (Troops, Casualties) across both columns, summing to 100", t.bars && t.bars.length === 2 && t.bars.every((b) => b.sum === 100 && b.wide), JSON.stringify(t.bars));
     check("...each side's state wears a flag before its name", t.flagFirst === 2, "flags first: " + t.flagFirst);
+    check("...every leader wears his side's flag before his name", t.leaders > 0 && t.leaderFlags === t.leaders, t.leaderFlags + " of " + t.leaders);
+    check("...and a battle's Ended by names no treaty", !t.treaty);
     check("...and the section is glossary-linked", t.gloss > 0, t.gloss + " links");
     const n = await open(page, "us-238");
     check("us-238 (no overview field) has no section", !n.has);

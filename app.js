@@ -45753,8 +45753,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (Array.isArray(v)) {
         const items = v.filter((x) => String(x || "").trim());
         if (!items.length) return "";
-        // the markers go INSIDE the last state's row: after the rows they stood on a line of their own
+        // the markers go INSIDE the last row: after the rows they stood on a line of their own
         if (k === "states") return items.map((x, i) => '<span class="ov-st">' + ovFlagHTML(flags[x], x) + "<span>" + e(x) + (i === items.length - 1 ? cite : "") + "</span></span>").join("");
+        /* A LEADER WEARS THE FLAG OF THE STATE HE FOUGHT FOR (2026-12-03, on request): `ov.leaderStates[leader]` names
+           it where a side has several states (Wellington Britain, Blücher Prussia); a side of ONE state lends it to all
+           its leaders. A state with no flag, or a leader with no state, shows the name alone. */
+        if (k === "leaders") {
+          const ls = (ov.leaderStates && typeof ov.leaderStates === "object") ? ov.leaderStates : {};
+          const sts = (side.states || []).filter((x) => String(x || "").trim());
+          return items.map((x, i) => {
+            const st = ls[x] || (sts.length === 1 ? sts[0] : "");
+            return '<span class="ov-st">' + (st ? ovFlagHTML(flags[st], st) : "") + "<span>" + e(x) + (i === items.length - 1 ? cite : "") + "</span></span>";
+          }).join("");
+        }
         return items.map(e).join("<br>") + cite;
       }
       return String(v == null ? "" : v).trim() ? e(v) + cite : "";

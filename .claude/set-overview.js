@@ -20,6 +20,8 @@
      side.troopsN, side.casualtiesN                                              the number a share bar is drawn from
                                                                                  (a range's midpoint; null = no bar)
      ov.cite = { ended: [n], consequences: [n] }
+     ov.leaderStates = { "<leader as written>": "<state as written>" }   whose flag a leader wears, where a side has
+                                                                          several states (a one-state side lends its own)
      ov.glossOff = ["<glossary key>", …]   keys this table must not link (a namesake: Wellington the city, not the Duke)
      ov.flags = { "<state as written in states>": { src: "https://upload.wikimedia.org/…", credit: "…" } }
    and an entry may bring `newSources: ["<Chicago citation>", …]`, APPENDED to the card's `sources` before the cite
@@ -101,7 +103,15 @@ function check(id, ov, nSrc) {
       }
     }
   }
-  const extra = Object.keys(ov).filter((k) => !["sides", "ended", "consequences", "cite", "flags", "newSources", "glossOff"].includes(k));
+  const extra = Object.keys(ov).filter((k) => !["sides", "ended", "consequences", "cite", "flags", "newSources", "glossOff", "leaderStates"].includes(k));
+  if (ov.leaderStates != null) {
+    if (typeof ov.leaderStates !== "object") errs.push("leaderStates must be an object");
+    else (ov.sides || []).length === 2 && Object.entries(ov.leaderStates).forEach(([l, st]) => {
+      const side = ov.sides.find((sd) => (sd.leaders || []).includes(l));
+      if (!side) errs.push("leaderStates names " + l + ", whom no side lists");
+      else if (!(side.states || []).includes(st)) errs.push("leaderStates gives " + l + " the state " + st + ", which his side does not list");
+    });
+  }
   if (ov.glossOff != null && !list(ov.glossOff)) errs.push("glossOff must be a list of glossary keys");
   if (extra.length) errs.push("unknown keys " + extra.join(", "));
   return errs;
@@ -134,6 +144,7 @@ for (const [id, ov] of Object.entries(input)) {
     consequences: ov.consequences.trim(),
   };
   if (ov.cite) { c.overview.cite = {}; for (const k of ["ended", "consequences"]) if (ov.cite[k] && ov.cite[k].length) c.overview.cite[k] = trimList(ov.cite[k]); }
+  if (ov.leaderStates && Object.keys(ov.leaderStates).length) c.overview.leaderStates = Object.assign({}, ov.leaderStates);
   if (ov.glossOff && ov.glossOff.length) c.overview.glossOff = ov.glossOff.slice();
   if (ov.flags && Object.keys(ov.flags).length) c.overview.flags = Object.fromEntries(Object.entries(ov.flags).map(([k, f]) => [k, { src: f.src.trim(), credit: f.credit.trim() }]));
   const uncited = [];
