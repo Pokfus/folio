@@ -13711,6 +13711,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Cheng'en, Luo Guanzhong, Faxian, Laozi, Confucius, Sun Tzu, Mencius, Xunzi, Mozi): this deep wine stands 10.8 from
      its nearest, Sophocles, 19.4 from the nearest companion, and reads 5.57:1. */
   "Cao Xueqin": "#7E293D",
+  /* Dec 2026, adding the Liezi: the Xunzi's sweep (a cube at a step of 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css, maximising the CIE76 distance from the 135 inks in
+     this table; the indigo first taken, #3F3378, was Laozi's own, placed the same day). THE EURIPIDES TEST: held 19 or
+     more from the Chinese books it is read beside (Confucius, Mencius, the Xunzi, the Mozi, Sun Tzu, Laozi, Faxian, Cao
+     Xueqin, the Classic of Poetry, the Documents, the Rites, Lu Yu, Journey to the West, the Three Kingdoms), the best is
+     this deep plum, 10.9 from Polybius, 11.0 from the King James Bible and 11.1 from Euripides, none read beside it; its
+     nearest Chinese ink is Laozi's at 19.4, Wu Cheng'en's 24.1. It reads 7.24:1 on the tightest light paper. */
+  "Liezi": "#5A1569",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19924,6 +19932,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          god; YUAN is a person's name, not the dynasty; SUI the pearl of Duke Sui; CHUANG King Chuang of Ch‘u, not the
          Zhuang people; the MIDDLE KINGDOM is China, not Egypt's; MICHIGAN is the university whose copy was scanned. */
       glossOff: ["Shu_(Egyptian_god)", "Yuan_dynasty", "Sui_dynasty", "Zhuang_people", "Middle_Kingdom_of_Egypt", "Michigan"],
+    },
+    {
+      id: "liezi",
+      title: "Liezi",
+      subtitle: "Taoist Teachings from the Book of Lieh Tzŭ",
+      author: "Liezi",
+      /* Disputed: Giles puts Lie Yukou shortly before 398 BCE; the received text is Zhang Zhan's edition of about
+         370 CE. `year` is the early end, the shelf's rule. See .claude/fetch-book.js. */
+      written: "c. 4th century BCE – c. 370 CE",
+      year: -400,
+      added: "2026-12-03",
+      tradition: "China",
+      form: "Philosophy",
+      translator: "Lionel Giles",
+      edition: "Taoist Teachings from the Book of Lieh Tzŭ, The Wisdom of the East Series, John Murray, London, 1912",
+      /* US public domain (published 1912); Giles d. 1958, so life plus seventy runs to 2028 — stated. */
+      rights:
+        "Public domain in the United States: Lionel Giles's translation was published in London in 1912. Giles died " +
+        "in 1958, so where copyright lasts for the author's life plus seventy years it remains in copyright until the " +
+        "end of 2028. The Chinese work is at least sixteen centuries old. The text is read off three scans of the 1912 " +
+        "printing. Giles's introduction is not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/taoistteachingsf00lieh",
+      /* NOT WIKISOURCE'S TEXT, which rewords Giles in some 270 places: read off three scans of the 1912 printing by the
+         `ocrvote` layout, his notes lifted from the small type. NO `origLang`: no Chinese text is shipped. Giles's seven
+         Books, his selection from the work's eight (he left out the seventh, on Yang Zhu, so his Book VII is the work's
+         eighth). */
+      chapterWord: "Book",
+      count: 7,
+      total: 7,
     },
     {
       id: "ibn-battuta-travels",
