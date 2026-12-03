@@ -27440,6 +27440,91 @@ const BOOKS = {
       "December 1492", "January 1493", "February 1493", "March 1493"][n - 1],
     minChars: 2000,
   },
+  "las-casas-destruction-indies": {
+    title: "A Short Account of the Destruction of the Indies",
+    subtitle: "The 1689 English Translation",
+    author: "Bartolomé de las Casas",
+    translator: "an anonymous translator (1689)",
+    edition: "Popery Truly Display'd in its Bloody Colours: or, a Faithful Narrative of the Horrid and Unexampled Massacres … committed by the Popish Spanish Party on the Inhabitants of West-India, printed for R. Hewson, London, 1689",
+    written: "1542, printed 1552",
+    year: 1542,
+    /* ---------- THE LICENCE, AND WHAT THE TEXT IS ----------
+       Las Casas wrote the Brevísima relación de la destrucción de las Indias in 1542 and had it printed in Seville
+       in 1552; he died in 1566. The English is an anonymous translation printed in London for R. Hewson in 1689,
+       public domain everywhere. Its title page (transcribed in the Gutenberg file) says the work was "Composed
+       first in Spanish … afterward Translated by him into Latin, then by other hands, into High-Dutch, Low-Dutch,
+       French, and now Taught to Speak Modern English" — that is the printer's claim, and the front matter repeats
+       it as the title page's, not as fact. The text is Project Gutenberg 20321 (released 9 January 2007; its
+       preparer notes the old spelling and punctuation are kept), read in its ISO-8859-1 file on PGLAF's mirror
+       because gutenberg.org answered 503. Wikisource's "A Short Account of the Destruction of the Indies" is the
+       same translation, tagged {{no source}}, so Gutenberg's is the witness. NOT TAKEN: the title page and the
+       translator's "Argument of this Narrative by way of Preface to the Reader", which are the 1689 publisher's,
+       not Las Casas's. */
+    rights:
+      "Public domain. Bartolomé de las Casas wrote this account in 1542, had it printed in Seville in 1552, and " +
+      "died in 1566. This anonymous English translation was printed in London in 1689. The text is Project " +
+      "Gutenberg's transcription of the 1689 printing.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/20321",
+    url: "https://gutenberg.pglaf.org/2/0/3/2/20321/20321-8.txt",
+    charset: "iso-8859-1",
+    layout: "lascasas",
+    // the first line of each printed head, as the transcription has it; each alone in its block, once, in order
+    heads: ["THE CRUELTIES", "Of the Island HISPANIOLA.", "_Of the Kingdoms contained in_ Hispaniola.",
+      "_Of the Isles of St._ John _and_ Jamaica.", "_Of the Isle of _Cuba.", "_Of the_ CONTINENT.",
+      "_Of the Province of_ NICARAQUA.", "_Of new_ SPAIN.", "_Of_ New Spain _in Particular_.",
+      "_Of the Kingdom and Province of_ GUATIMALA.", "_A farther Discourse of_ New Spain: _And some Account of_ Panuco",
+      "_Of the Kingdom of _JUCATAN.", "_Of the Province of St. _MARTHA.", "_Of the Province of_ CARTHAGENA.",
+      "_Of the _Pearl-Coast, PARIA, _and_ TRINITY-ISLE.", "_Of the River_ Yuya Pari.", "_Of the Kingdom of _Venecuela.",
+      "_Of the Provinces of_ FLORIDA", "_Of the_ Plate-River, _that is, the _Silver-River.",
+      "_Of the vast Kingdoms and Spatious Provinces of _PERUSIA.", "_Of the New Kingdom of_ Granada"],
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every fact in it about
+       the account was read off this text (the forty-two years, the twelve millions, the cacique called Hathney here
+       and his answer at the stake, the edict read at night, the Lucayan pearl divers, the Franciscan's
+       testimony, the debates at Valladolid and the laws, the closing words); the title page is the Gutenberg
+       file's. The facts of Las Casas's life are the standard ones (Wikipedia's article and its sources). */
+    about: [
+      "<b>A Short Account of the Destruction of the Indies</b> — in Spanish the <i>Brevísima relación de la " +
+        "destrucción de las Indias</i> — is Bartolomé de las Casas's indictment of the Spanish conquest of the " +
+        "Americas, written in 1542 for the Emperor Charles V and printed in Seville in 1552. Region by region, " +
+        "from Hispaniola and Cuba to New Spain, Guatemala, Venezuela, Florida, Peru and New Granada, it sets " +
+        "down what the conquerors did to the peoples of the Indies in the forty-two years after 1492, and it " +
+        "reckons that above twelve millions of them had died.",
+      "Las Casas went to Hispaniola as a settler early in the sixteenth century and held Indians in " +
+        "<i>encomienda</i> before he gave them up, in 1514, and spent the rest of his long life arguing their " +
+        "cause at the Spanish court. He became a Dominican friar and, in the 1540s, bishop of Chiapas; he died " +
+        "in Madrid in 1566. The account was part of the campaign that led to the New Laws of 1542, which it " +
+        "describes being drawn up after debates at Valladolid, and which forbade the enslaving of the Indians.",
+      "Among the scenes it records are the cacique of Hispaniola, called <i>Hathney</i> here (Hatuey), who " +
+        "fled to Cuba and was burned there, and who answered the friar at the stake that he would rather go to " +
+        "Hell than to a Heaven where there were Spaniards; the edict summoning the Indians to submit, read " +
+        "by night outside villages about to be attacked; the Lucayan pearl divers; and the sworn " +
+        "testimony of a Franciscan friar from Peru. Its numbers are an advocate's, and historians still " +
+        "debate them; its picture of the conquest was taken up across Europe.",
+      "This translation was printed in London in 1689 under the title <i>Popery Truly Display'd in its " +
+        "Bloody Colours</i>, at a time when the book served Protestant writers as an attack on Catholic Spain; " +
+        "its title page says that Las Casas's Spanish had passed into English by way of Latin, Dutch and " +
+        "French. It keeps the printing's spelling — <i>Guatimala</i>, <i>Venecuela</i>, <i>Perusia</i> for " +
+        "Peru, <i>Ataliba</i> for Atahualpa — and its italics. Not included: the title page and the " +
+        "translator's preface addressed to the reader. The chapters are the printing's own heads.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 21 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "The Islands", from: 1, to: 5 },
+      { n: 2, label: "New Spain and Central America", from: 6, to: 12 },
+      { n: 3, label: "South America and Florida", from: 13, to: 21 },
+    ],
+    /* The printing's own heads, transcribed (its spellings kept, its capitals and italics not). */
+    titleOf: (n) => ["The Cruelties of the Spaniards Committed in America", "Of the Island Hispaniola",
+      "Of the Kingdoms Contained in Hispaniola", "Of the Isles of St. John and Jamaica", "Of the Isle of Cuba",
+      "Of the Continent", "Of the Province of Nicaraqua", "Of New Spain", "Of New Spain in Particular",
+      "Of the Kingdom and Province of Guatimala", "A Farther Discourse of New Spain: And Some Account of Panuco and Xalisco",
+      "Of the Kingdom of Jucatan", "Of the Province of St. Martha", "Of the Province of Carthagena",
+      "Of the Pearl-Coast, Paria, and Trinity-Isle", "Of the River Yuya Pari", "Of the Kingdom of Venecuela",
+      "Of the Provinces of Florida", "Of the Plate-River, That Is, the Silver-River",
+      "Of the Vast Kingdoms and Spatious Provinces of Perusia", "Of the New Kingdom of Granada"][n - 1],
+  },
   "breasted-ancient-records": {
     title: "Ancient Records of Egypt",
     subtitle: "Historical Documents from the Earliest Times to the Persian Conquest",
@@ -36116,6 +36201,73 @@ function extractEgtales(text, book, warn) {
     .map((n) => ({ n: n, html: out[n].join("\n") }));
   chapters.forEach((ch) => { if (/_/.test(ch.html)) warn("tale " + ch.n + " still carries an underscore"); });
   return { chapters: chapters, counts: c };
+}
+/* ---------- LAS CASAS'S DESTRUCTION OF THE INDIES — one plain-text Gutenberg file, cut at its printed heads ----------
+   (Dec 2026; `layout: "lascasas"`.) Gutenberg 20321 is a transcription of the London printing of 1689 (R. Hewson),
+   in plain text with the printing's italics as underscores. What it settled, each a quiet failure if missed:
+   · THE CUTS ARE THE PRINTED HEADS, given in the entry (`heads`) as the exact first line of each, each alone in its
+     block and found exactly once, in order; the head of chapter 1 is a five-line centred block whose first line is
+     "THE CRUELTIES". The text before it (the title page and the translator's "Argument … by way of Preface") is
+     not carried, nor the "FINIS." and the licence after the last chapter. A head is dropped from the text: the tab
+     names it (`titleOf`).
+   · RULE LINES ("-----") are the transcriber's section breaks and go.
+   · A BLOCK WHOSE EVERY LINE IS INDENTED is a quotation (the cacique Hatuey's speech, the Requirement, the letters
+     and the Franciscan's testimony): a `<blockquote>`, verse (every line ≤ 60 characters — the soldiers' song of
+     Nero at Tepeaca and its English) with its line breaks kept. Counted.
+   · A line ending on a letter and a hyphen is a compound broken at the line end ("hunger-|starv'd", "West-|Indians"):
+     joined with the hyphen and no space.
+   · Underscores are italic and `--` a dash; a paragraph left with an odd underscore is warned about. */
+function extractLasCasas(text, book, warn) {
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  let t = text.replace(/\r\n?/g, "\n");
+  const end = t.indexOf("\n*** END OF THIS PROJECT GUTENBERG");
+  if (end < 0) warn("the Gutenberg end line was not found");
+  t = t.slice(0, end > 0 ? end : t.length);
+  const c = { paras: 0, quotes: 0, verse: 0, italics: 0, dashes: 0, joins: 0, rules: 0 };
+  const blocks = t.split(/\n[^\S\n]*\n/).map((b) => b.split("\n").filter((l) => l.trim())).filter((ls) => ls.length);
+  // find each head's block, in order, exactly once
+  const at = book.heads.map((h) => {
+    const hits = blocks.map((ls, i) => (ls[0].trim() === h ? i : -1)).filter((i) => i >= 0);
+    if (hits.length !== 1) throw new Error("lascasas: the head " + JSON.stringify(h) + " is in " + hits.length + " block(s), not 1");
+    return hits[0];
+  });
+  at.forEach((i, k) => { if (k && i <= at[k - 1]) throw new Error("lascasas: the head " + JSON.stringify(book.heads[k]) + " is out of order"); });
+  const fin = blocks.findIndex((ls) => ls.length === 1 && ls[0].trim() === "FINIS.");
+  if (fin < at[at.length - 1]) throw new Error("lascasas: no FINIS. after the last head");
+  const fmt = (s) => esc(s).replace(/-{2,}/g, () => { c.dashes++; return "—"; }).replace(/ {2,}/g, " ")
+    .replace(/_([^_]+)_/g, (m, x) => { c.italics++; return "<i>" + x + "</i>"; });
+  const join = (ls) => ls.map((l) => l.trim()).reduce((a, l) => {
+    if (!a) return l;
+    if (/[A-Za-z]-$/.test(a)) { c.joins++; return a + l; }
+    return a + " " + l;
+  }, "");
+  const chapters = at.map((from, k) => {
+    const to = k + 1 < at.length ? at[k + 1] : fin;
+    const html = [];
+    for (let i = from + 1; i < to; i++) {
+      let ls = blocks[i];
+      if (ls.every((l) => /^-{20,}$/.test(l.trim()))) { c.rules++; continue; }
+      const r = ls.filter((l) => /^-{20,}$/.test(l.trim())).length;
+      if (r) { c.rules += r; ls = ls.filter((l) => !/^-{20,}$/.test(l.trim())); }
+      let p;
+      if (ls.every((l) => /^ \S|^ {2}\S/.test(l))) {
+        c.quotes++;
+        if (ls.every((l) => l.trim().length <= 60)) {
+          c.verse++;
+          // formatted whole and split after: an italic run crosses the line end in the Spanish song
+          p = "<blockquote><p>" + fmt(ls.map((l) => l.trim()).join("\u0001")).replace(/\u0001/g, "<br>") + "</p></blockquote>";
+        } else p = "<blockquote><p>" + fmt(join(ls)) + "</p></blockquote>";
+      } else {
+        if (ls.some((l) => /^ {6,}\S/.test(l))) warn("chapter " + (k + 1) + ": a centred line in the text: " + ls[0].trim());
+        c.paras++;
+        p = "<p>" + fmt(join(ls)) + "</p>";
+      }
+      if (/_/.test(p)) warn("chapter " + (k + 1) + ": a paragraph left with an underscore: " + p.slice(0, 90));
+      html.push(p);
+    }
+    return { n: k + 1, html: html.join("\n") };
+  });
+  return { chapters, counts: c };
 }
 /* ---------- THE MAHABHARATA (Ganguli) — four plain-text Gutenberg files, cut at the section heads ----------
    (Dec 2026; `layout: "ganguli"`.) Gutenberg ebooks 15474–15477 are John Bruno Hare's transcription for
@@ -48286,6 +48438,33 @@ async function fetchEnglish() {
     });
     console.log("  " + chapters.length + " chapters in " + c.divisions + " divisions, " + c.paras + " paragraphs, " +
       c.notes + " notes (" + c.marks + " markers), " + c.verse + " verse/list block(s), " + c.tables + " table(s)");
+    return writeEnglish(chapters, warnings);
+  }
+  /* LAS CASAS'S DESTRUCTION OF THE INDIES — one plain-text Gutenberg file, decoded as Latin-1 (`charset`) and cached
+     decoded; cut at its printed heads. See the block above extractLasCasas. */
+  if (BOOK.layout === "lascasas") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-text.txt");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else {
+      raw = new TextDecoder(BOOK.charset || "utf-8").decode(await fetchBuffer(BOOK.url));
+      fs.mkdirSync(CACHE, { recursive: true }); fs.writeFileSync(cf, raw);
+    }
+    raw = correctRaw(raw.replace(/\r\n?/g, "\n"));
+    const got = extractLasCasas(raw, BOOK, warn);
+    const c = got.counts;
+    if (got.chapters.length !== BOOK.chapters.length)
+      warn("the transcription yields " + got.chapters.length + " chapters; the entry expects " + BOOK.chapters.length);
+    got.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: [] });
+    });
+    console.log("  " + chapters.length + " chapters, " + c.paras + " paragraphs, " + c.quotes + " quoted block(s) (" +
+      c.verse + " in verse), " + c.italics + " italic passage(s), " + c.dashes + " dash(es), " + c.joins +
+      " compound(s) broken at a line end joined; " + c.rules + " rule line(s) dropped");
     return writeEnglish(chapters, warnings);
   }
   if (BOOK.layout === "egtales") {

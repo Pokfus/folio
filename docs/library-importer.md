@@ -3697,3 +3697,21 @@ plain slice still finds it. A missing or out-of-order heading THROWS.
 
 Re-run after touching: `node .claude/fetch-book.js code-of-hammurabi --force`, then count the laws (247, 1–282
 without 13 and 66–99).
+
+## The `lascasas` layout — a plain-text Gutenberg file cut at its printed heads (Dec 2026, the Destruction of the Indies)
+
+Wikisource's "A Short Account of the Destruction of the Indies" is the anonymous English translation of 1689 tagged
+`{{no source}}`; Project Gutenberg 20321 is the same translation from the London printing (R. Hewson, 1689), so it is the
+witness (`url` on PGLAF's mirror, the ISO-8859-1 file, `charset`; gutenberg.org answered 503). `extractLasCasas` reads it:
+- **The cuts are the printed heads** (`heads`: the exact first line of each, alone in its block, found once, in order);
+  chapter 1's head is a centred five-line block opening "THE CRUELTIES". The tab names the head (`titleOf`, the
+  printing's spellings kept), and the head is dropped from the text. The title page and the 1689 translator's
+  "Argument … by way of Preface" are not carried; the text stops at "FINIS.".
+- **An indented block is a quotation** (Hatuey's speech, the Requirement, the letters, the Franciscan's testimony), set
+  as verse where every line is ≤ 60 characters (the song of Nero at Tepeaca); the verse is formatted whole and split
+  after, as its italics cross a line end. A compound broken at a line end keeps its hyphen; rule lines go.
+- 35 keying slips ("decalre", "shoudl", "servent Zeal") are rows in `book-emend.json`; the period spellings stay.
+
+Re-run after touching: `node .claude/fetch-book.js las-casas-destruction-indies` (cached as `en-text.txt`), check "21
+chapters, 140 paragraphs, 12 quoted block(s) (2 in verse) … 2 compound(s) … 12 rule line(s) dropped", no warnings, and
+that the emendations land on the lock's digest.

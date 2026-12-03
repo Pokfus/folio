@@ -35,12 +35,12 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1486", released: "2026-12-03T05:56Z" };
+window.FOLIO_VERSION = { v: "1.1487", released: "2026-12-03T06:00Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 21 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 22 new books; battle overviews",
     items: [
       "Sorted by date, the Library now gives <b>every century BCE its own section</b>, as it already did for every century CE.",
       "In the Library, a text whose author is not known now names its author as <b>Unknown</b> rather than Anonymous.",
@@ -60,6 +60,7 @@ window.CHANGELOG = [
       "Josephus's <b>Jewish War</b> and <b>Antiquities of the Jews</b> join the Library, in William Whiston's translation of 1737 with his notes.",
       "Edward Gibbon's <b>Decline and Fall of the Roman Empire</b>, all six volumes in Milman's edition with its notes, joins the Library.",
       "<b>Ashoka's edicts</b> join the Library: 81 inscriptions in E. Hultzsch's 1925 translation, read off scans of the printing.",
+      "Bartolomé de las Casas's <b>A Short Account of the Destruction of the Indies</b> (1542) joins the Library, in the English translation of 1689.",
       "<b>The Journal of Christopher Columbus</b>, his day-by-day record of the first voyage of 1492–1493 in Markham's translation, joins the Library.",
       "The <b>Kojiki</b>, Japan's oldest book, joins the Library in Basil Hall Chamberlain's translation of 1882, with his notes.",
       "Charles Darwin's <b>The Voyage of the Beagle</b>, in his revised edition of 1845 with his notes, joins the Library.",
