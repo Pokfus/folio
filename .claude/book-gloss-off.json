@@ -759,6 +759,24 @@
    "offIn": [
    ]
   },
+  "fdr-fireside-chats-speeches": {
+   "off": [
+    ["Commonwealth_of_Nations", "the Commonwealth Club of San Francisco, and the Commonwealth of the Philippines (1941) — never the British Commonwealth"],
+    ["Latin", "'Latin American nations', 'Latin America' — the region, not the language"],
+    ["Providence", "'a kind Providence', 'the protection of divine Providence' — God's care, not the city in Rhode Island"],
+    ["Chief_Executive_of_Hong_Kong", "'the President, as Chief Executive' — the American President, not Hong Kong's office"],
+    ["Johannes_Gutenberg", "Project Gutenberg, named in the front matter — not the printer"],
+    ["James_Oglethorpe", "Oglethorpe University, where he spoke in 1932 — not the founder of Georgia"],
+    ["Allotment", "'an Allotment Division' of the works programme of 1935 — not the Indian allotment policy"],
+    ["Ancient_Egypt", "'bound for an Egyptian port' (1941) — modern Egypt"],
+    ["Titans", "'a group of financial Titans' — a figure of speech, not the Greek gods"],
+    ["State_of_Palestine", "'Bethlehem, in Palestine' (1943) — Mandatory Palestine, not the modern state"],
+    ["Great_power", "'Great power must be used for great purposes' — the words at the head of a sentence, not the term of international relations"]
+   ],
+   "offIn": [
+    ["Battle_of_Midway", [19, 40], "'Wake and Midway islands', 'attacked Midway Island' (December 1941) — the atoll, six months before the battle"]
+   ]
+  },
   "freud-interpretation-of-dreams": {
    "off": [
     ["Florence", "\"Sarah Weed and Florence Hallam\" — a woman's first name (an American dream researcher), not the Tuscan city"],
@@ -1572,6 +1590,30 @@
     ["Julius_Caesar", [10], "\"bring to mind one of the Caesars\" means the emperors in general; in ch3 \"Gaius Caesar\" is Julius Caesar and right"],
     ["Pompeii", [8], "\"the death not of individuals but of a clan, as of the Pompeii\" is the family of the Pompeys, not the town; in ch4 (with Helice and Herculaneum) it is the town "],
     ["Muses", [10], "\"Muse then on these things\" is the verb to muse at the head of a sentence; in ch11 the Muses are the goddesses and right"]
+   ]
+  },
+  "megasthenes-indica": {
+   "off": [
+    ["India", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
+    ["Greece", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off); 'Greek', 'Greeks' are Megasthenes' and Arrian's Hellenes"],
+    ["Egypt", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
+    ["Ethiopia", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off); Herodotus's and Arrian's Ethiopians"],
+    ["Libya", "the modern state; the Greek writers' Libya is Africa west of Egypt"],
+    ["Armenia", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
+    ["Syria", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
+    ["Malta", "the modern state: 'a little Maltese dog' (Aelian) is the Melitaean lapdog"],
+    ["Silla", "the Korean kingdom: 'the Sillas' is Megasthenes' Indian river Silas, in which nothing floats"],
+    ["Overseer", "the plantation overseer of slaveholding societies: here Megasthenes' sixth caste, the Overseers who report to the king"],
+    ["Earth", "the planet: here the earth personified as a mother, in Dandamis's answer to Alexander's envoy"],
+    ["Battle_of_the_Hydaspes", "the battle of 326 BCE: here the river Hydaspes, in Pliny's list of the Indus's tributaries"],
+    ["Anabasis", "Xenophon's Anabasis: here Arrian's own Anabasis of Alexander, of which his Indika is a continuation"],
+    ["Southern_Ocean", "the Antarctic ocean: Arrian's Southern Ocean is the sea south of India"],
+    ["Royal_Road", "the Persian road from Sardis to Susa: here the Indian royal road whose stages Megasthenes measured (Strabo XV. 1. 11)"],
+    ["Atlantic_Ocean", "Strabo's 'Atlantic Ocean' here is the outer sea east and south of India, not the Atlantic"]
+   ],
+   "offIn": [
+    ["Ant", [2], "'Ind. Ant.' in Fragment I's concordance list is the Indian Antiquary, not the insect"],
+    ["Indica_(Megasthenes)", [4, 9, 39, 44, 48, 56, 58, 64, 78, 79], "Arrian's Indika (a head's 'Arr. Indica', 'the translation of Arrian's Indika', Arrian's introduction and his chapter I), not the lost work of Megasthenes"]
    ]
   },
   "mencius": {
