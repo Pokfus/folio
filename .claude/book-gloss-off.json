@@ -784,6 +784,29 @@
    "offIn": [
    ]
   },
+  "gibbon-decline-and-fall": {
+   "off": [
+    ["Great_Britain", "Gibbon's Britain is the Roman province and the island of the Britons and Saxons — not the kingdom of 1707–1800"],
+    ["Julius_Caesar", "'Caesar' and 'the Caesars' are mostly the title of the emperors and their heirs ('the rank of Cæsar', 'belong to Caesar') — not the dictator"],
+    ["Latins", "Gibbon's Latins are mostly the Western Christians of the Crusades and the Latin Empire — not the people of ancient Latium"],
+    ["Providence", "divine providence ('all-ruling Providence') — not the city in Rhode Island"],
+    ["St._Paul", "'St. Peter, St. Paul, and St. John Lateran' — the basilica and the apostle, not the city in Minnesota"],
+    ["Battle_of_Heraclea", "the city of Heraclea (in Thrace, and others of the name) — not the battle of 280 BCE"],
+    ["Vienna", "'Autun, Vienna, Lyons' — Vienne in Gaul (Vienna Allobrogum), not the Austrian capital"],
+    ["Augusta", "'the title of Augusta' — the title of an empress, not the American city"],
+    ["Earth", "'adoring Earth, Water, Fire, the Winds' — the element and goddess, not the planet's entry"],
+    ["Iberia", "Gibbon's Iberia is mostly the kingdom of the Caucasus ('the kings of Bosphorus, Colchos, Iberia, Albania') — not the Spanish peninsula"],
+    ["Ionians", "'the Ionian Sea' — the sea, not the people"],
+    ["Mount_Olympus", "'the springs of Mount Olympus' above the lake of Apollonia — the Bithynian Olympus, not the Thessalian mountain"],
+    ["Israel", "'the national God of Israel' — the biblical people, not the modern state (off in five other books)"],
+    ["Concord", "the virtue and its temple — not the town in Massachusetts"],
+    ["Hippopotamus", "'Hippo' is Augustine's city, Hippo Regius — not the animal"],
+    ["Starets", "'Justin The Elder' and the like — the epithet, not the Russian monastic elder"],
+    ["Dover", "'stopped at Dover' — the English port, not the capital of Delaware (off in four books)"]
+   ],
+   "offIn": [
+   ]
+  },
   "hamlet": {
    "off": [
     ["Laertes", "Laertes, son of Polonius — not the father of Odysseus"],
@@ -1062,6 +1085,38 @@
     ["Antioch", [1205, 1301], "Antioch of Pisidia: Acts 14 ('Jews from Antioch and Iconium', 'to Lystra, and to Iconium, and Antioch' — the chapter's last mention is the Syrian city) and 2 Ti"],
     ["Lydia", [1207], "Acts 16:14 'a certain woman named Lydia, a seller of purple' — a woman, not the kingdom (the 'Lydians'/'Lydia' of Jeremiah 46 and Ezekiel 30 are the translators"],
     ["Mount_Ararat", [796], "Jeremiah 51:27 'the kingdoms of Ararat, Minni, and Ashchenaz' is the kingdom of Urartu, not the volcano; Genesis 8 (the mountains of Ararat) can stand"]
+   ]
+  },
+  "kojiki": {
+   "off": [
+    ["Starets", "'Elder' inside a deity's English name (Pleasant-Reed-Shoot-Prince-Elder Deity) and 'elder brother' — not the Russian monastic elder"],
+    ["Earth", "'Heaven and Earth', 'the Earthly Deities' — the earth of Japanese cosmogony, not the planet"],
+    ["Hor-Aha", "'the Island of Aha', 'the Land of Aha' — the Japanese island and province (Awa), not the pharaoh"],
+    ["Water", "'the Deity of the Water-Gates' and other deity names — part of a name"],
+    ["Bird", "'the Deity Bird's-Rock-Camphor-tree-Boat', 'the Heavenly-Bird-Boat' — part of a deity's name"],
+    ["Augusta", "'Augusta Femina-Quæ-Invitat' — Chamberlain's Latin for 'Her Augustness', not a name"],
+    ["Augustus", "'Augustus Mas-Qui-Invitat' — Chamberlain's Latin for 'His Augustness', not the Roman emperor"],
+    ["Dominion", "'rule the Dominion of the Night' — a realm in the myth, not a self-governing dominion"],
+    ["Mina_(unit)", "'the Rulers of the Mina Tribe' — a Japanese kinship group, not the weight"],
+    ["Waka_(poetry)", "'Waka-yamato-ne-ko-hiko', 'waka-' in personal names — 'young', part of a name, not the verse form"],
+    ["Rice", "'Prince-Good-Boiled-Rice', 'Princess-of-Great-Food' and the like — part of a deity's name"],
+    ["Uji_(clan)", "'Uji-no-waki-iratsuko', 'King Uji' — a personal name (after the place Uji), not the clan system"],
+    ["Hera", "'Quamobrem Hera Yakami' — Latin hera, 'the lady', in Chamberlain's Latin passage, not the Greek goddess"],
+    ["Great_Palace_of_Constantinople", "'the Great Palace of Kiyomihara at Asuka' — the Japanese court, not Constantinople"],
+    ["Hades", "'the Land of Hades' — Chamberlain's word for Yomi, the Japanese land of the dead, not the Greek underworld or its god"],
+    ["Japanese_tea_ceremony", "'the Island of Sado' — the island, not the tea ceremony (sadō)"],
+    ["Azuki_bean", "'the Island of Adzuki' — Shōdoshima, an island, not the bean"],
+    ["Clay", "'the Deity Clay-Viscid-Prince' — part of a deity's name"],
+    ["Takashima,_Nagasaki_(Kitamatsuura)", "'the palace of Takashima in Kibi' — a place in Kibi, not the island off Nagasaki"],
+    ["Chita", "'the Grandees of Chita' — a Japanese kinship group, not the Siberian city"],
+    ["Kamakura", "'the Lords of Kamakura' — an ancient kinship group, centuries before the city of the shogunate"],
+    ["Toga", "'the moor of Toga' — a Japanese place, not the Roman garment"],
+    ["Falcon", "'the high-going Falcon-Lord' — the prince Hayabusa-wake's name, not the bird in general"],
+    ["Indo-Scythians", "'King Saka-nobori' — part of a Japanese name, not the Saka people"]
+   ],
+   "offIn": [
+    ["Ise_Grand_Shrine", [50, 54, 59, 63, 110, 161, 178], "'the sea of Ise', 'Funaki in Ise', 'the Ise Tribe' — the province or a kinship group; the shrine ('the temple of the Great Deity of Ise', ch 64, 70, 83, 174) keeps its link"],
+    ["Wani_(scholar)", [63, 67, 101, 105, 107, 121, 137, 160, 172], "'the Grandees of Wani', 'the Pool of Wani' — the Wani kinship group and places; the scholar Wani-kishi of ch 111 keeps his link"]
    ]
   },
   "lewis-clark-journals": {

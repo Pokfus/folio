@@ -299,7 +299,7 @@ async function open(browser, base, viewport, opts) {
     check("[" + label + "] ...the place in words, and the one button back into it", /Book 9 of 24/.test(d.w) && /^Continue reading$/.test(d.go), d.w + " / " + d.go);
     check("[" + label + "] Also on your desk: the others in progress, most recent first", d.alsoHead === "Also on your desk" && d.alsoRows === "plato-republic,herodotus-histories", d.alsoHead + ": " + d.alsoRows);
     check("[" + label + "] ...and the finished one named under them", /Finished/.test(d.done) && /Meditations/.test(d.done), d.done);
-    check("[" + label + "] four figures about the shelf", d.figs.length === 4 && d.figs[0] === TOTAL + " texts on the shelf" && /with the original beside the English$/.test(d.figs[1]) && /^10 traditions$/.test(d.figs[2]) && d.figs[3] === "3 of your books in progress", JSON.stringify(d.figs));
+    check("[" + label + "] four figures about the shelf", d.figs.length === 4 && d.figs[0] === TOTAL + " texts on the shelf" && /with the original beside the English$/.test(d.figs[1]) && /^11 traditions$/.test(d.figs[2]) && d.figs[3] === "3 of your books in progress", JSON.stringify(d.figs));
     if (label === "phone") {
       check("[phone] ...two by two", d.figTops[0] === d.figTops[1] && d.figTops[2] === d.figTops[3] && d.figTops[2] > d.figTops[0] && d.figLefts[0] === d.figLefts[2] && d.figLefts[1] === d.figLefts[3], JSON.stringify({ t: d.figTops, l: d.figLefts }));
       check("[phone] the desk's parts stand one under another", d.also.t >= d.hero.b && d.figsBox.t >= d.also.b, JSON.stringify({ hero: d.hero, also: d.also, figs: d.figsBox }));
@@ -357,7 +357,7 @@ async function open(browser, base, viewport, opts) {
     const { ctx, page } = await open(browser, base, { width: 390, height: 844 }, { fresh: true, touch: true });
     const d = await page.evaluate(() => ({ hero: !!document.querySelector(".ld-hero"), also: !!document.querySelector(".ld-also"),
       figs: [...document.querySelectorAll(".ld-figs b")].map((b) => b.textContent).join(","), top: getComputedStyle(document.querySelector(".ld-top")).display }));
-    check("with no text begun the desk is the four figures alone", !d.hero && !d.also && d.top === "none" && new RegExp("^" + TOTAL + ",\\d+,10,0$").test(d.figs), JSON.stringify(d));
+    check("with no text begun the desk is the four figures alone", !d.hero && !d.also && d.top === "none" && new RegExp("^" + TOTAL + ",\\d+,11,0$").test(d.figs), JSON.stringify(d));
     await ctx.close();
     const w = await open(browser, base, { width: 1440, height: 900 }, { fresh: true });
     const r = await w.page.evaluate(() => ({ go: document.querySelector(".lr-open").textContent.trim(), place: !!document.querySelector(".lr-place"), st: document.querySelector(".lr-row .lb-st").textContent }));
