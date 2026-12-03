@@ -29357,8 +29357,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      day counts (`tlParse` with a `d`), so a year-only card is never placed on a day it does not claim. An event's `at`
      reads "happened", a period's `from` "began" and its `to` "ended". The date is the one the card states, as authored
      (a date before 1582 is the Julian one the sources give). Today is the reader's local calendar day; the pool is the
-     cards a reader can see (`availableCardIdSet`), up to three, the oldest first, the reader's own studied cards ahead
-     of the rest. On a day no card claims the box is not drawn. */
+     cards a reader can see (`availableCardIdSet`), every one of the day, the oldest first (up to three until 2026-12-03);
+     a row opens its glossary term's popup where the card has one, else the card. On a day no card claims the box is not drawn. */
   let _otdIndex = null;
   function otdIndex() {
     if (_otdIndex) return _otdIndex;
@@ -29384,7 +29384,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rows = (otdIndex()[k] || []).slice();
     const studied = (id) => !!(S.cards && S.cards[id]);
     rows.sort((a, b) => (studied(b.id) - studied(a.id)) || (a.p.t - b.p.t));
-    return { key: k, all: rows, top: rows.slice(0, 3).sort((a, b) => a.p.t - b.p.t) };
+    return { key: k, all: rows, top: rows.slice().sort((a, b) => a.p.t - b.p.t) };   // every card of the day (2026-12-03, on request; was the first three)
   }
   function otdYear(p) { const y = Math.abs(p.y); return y + (p.y < 0 ? " BCE" : (p.y < 1000 ? " CE" : "")); }
   function homeOnThisDayHTML() {
@@ -29394,7 +29394,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rows = o.top.map((r) => {
       const t = cardTitle(r.id, 110), col = cardCollectionRoot(r.id);
       const title = t.charAt(0).toUpperCase() + t.slice(1);
-      return '<li><button class="otd-row" type="button" data-card="' + esc(r.id) + '"><span class="otd-y">' + esc(otdYear(r.p)) + "</span>" +
+      const gk = cardTimelineTermKey(cardById(r.id));
+      return '<li><button class="otd-row" type="button" data-card="' + esc(r.id) + '"' + (gk ? ' data-k="' + esc(gk) + '" title="' + esc(title) + ' in the glossary"' : "") + '><span class="otd-y">' + esc(otdYear(r.p)) + "</span>" +
         '<span class="otd-t"><b>' + esc(title) + (r.verb ? " " + r.verb : "") + "</b>" + (col ? "<span>" + esc(nodeTitle(col)) + "</span>" : "") + "</span></button></li>";
     }).join("");
     const more = o.all.length > o.top.length ? " · " + (o.all.length - o.top.length) + " more" : "";
@@ -29403,7 +29404,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<a class="otd-more" href="#timeline/day-' + o.key + '">See ' + esc(day) + " on the timeline" + esc(more) + " →</a></section>";
   }
   function homeOnThisDayWire(root) {
-    root.querySelectorAll(".home-otd .otd-row").forEach((b) => b.addEventListener("click", () => route("card", { id: b.dataset.card })));
+    // a row opens its glossary term's popup (2026-12-03, on request — `cardTimelineTermKey`, as a card timeline's neighbour does); a card with no term opens the card
+    root.querySelectorAll(".home-otd .otd-row").forEach((b) => b.addEventListener("click", () => { if (b.dataset.k) openGlossWin(b.dataset.k, b); else route("card", { id: b.dataset.card }); }));
   }
   function homeWeekHTML(trio) {
     const now = Date.now(), today = dayKey(now);
