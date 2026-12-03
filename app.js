@@ -29604,7 +29604,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function homeOnThisDayWire(root) {
     // a row opens its glossary term's popup (2026-12-03, on request — `cardTimelineTermKey`, as a card timeline's neighbour does); a card with no term opens the card
-    root.querySelectorAll(".home-otd .otd-row").forEach((b) => b.addEventListener("click", () => { if (b.dataset.k) openGlossWin(b.dataset.k, b); else route("card", { id: b.dataset.card }); }));
+    /* …and where the answer names no term (`Social War`, `Perseus`, `Theodora`: the term's key is a disambiguated
+       Wikipedia slug), the card's own Wikipedia article (the heavy `wiki`) is tried as a glossary key before
+       the row falls back to the card (2026-12-03, on a report — 27 dated cards were reached that way). */
+    root.querySelectorAll(".home-otd .otd-row").forEach((b) => b.addEventListener("click", () => {
+      if (b.dataset.k) { openGlossWin(b.dataset.k, b); return; }
+      const id = b.dataset.card;
+      ensureCardExtra(id).then(() => {
+        const c = cardById(id), w = c && typeof c.wiki === "string" ? c.wiki.trim().replace(/ /g, "_") : "";
+        if (w && !isDeckGlossKey(w) && w in window.GLOSSARY) { b.dataset.k = w; openGlossWin(w, b); }
+        else route("card", { id: id });
+      });
+    }));
   }
   function homeWeekHTML(trio) {
     const now = Date.now(), today = dayKey(now);
@@ -36451,7 +36462,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        reached the repository, read off its git history — never typed from memory. The rows shelved before
        20 Nov 2026 have no `added`: the clone's history does not reach their arrival, so they are simply never
        "new". A new text's row gets `added` (`date -u +%F`) in the commit that shelves it. No dated row, no
-       banner. It stands under the page head on both layouts, above the desk and the tools. */
+       banner. It stands directly above the search box on both layouts (Dec 2026, on request: on the narrow
+       page it was over the desk) — under the head in the Reading room, under the desk on the Desk. */
     const newHTML = (() => {
       const dated = BOOKS.filter((b) => b.added);
       if (!dated.length) return "";
@@ -36712,8 +36724,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           </section>`;
         return `<div class="ld-top${hero && also ? "" : " solo"}">${hero}${also}</div>${figs}`;
       };
-      root.innerHTML = headHTML + newHTML +
-        `<div class="lib-desk" id="bkDesk">${deskHTML()}</div>` + toolsHTML +
+      root.innerHTML = headHTML +
+        `<div class="lib-desk" id="bkDesk">${deskHTML()}</div>` + newHTML + toolsHTML +
         `<div id="bkShelf">${shelfHTML(bookQuery)}</div>`;
       const desk = root.querySelector("#bkDesk"), list = root.querySelector("#bkShelf");
       /* HOLD a banner for its options — share it, or star it (Aug 2026, on request). Same gesture, same

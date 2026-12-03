@@ -307,14 +307,14 @@ async function open(browser, base, viewport, opts) {
       check("[tablet] ...four in a row", new Set(d.figTops).size === 1, JSON.stringify(d.figTops));
       check("[tablet] the text in hand and the others stand side by side", d.hero.r <= d.also.l && Math.abs(d.hero.t - d.also.t) < 4, JSON.stringify({ hero: d.hero, also: d.also }));
     }
-    /* the order down the page: the newly-added banner, the desk, then the tools directly over the shelf
+    /* the order down the page: the desk, the newly-added banner directly over the tools, then the shelf
        (Dec 2026); a search leaves the desk where it is, so the box never moves under the caret */
     const ord = await page.evaluate(() => {
       const y = (sel) => { const el = document.querySelector(sel); return el ? Math.round(el.getBoundingClientRect().top) : null; };
       return { head: y(".page-head"), nw: y(".lib-new"), desk: y(".lib-desk"), tools: y(".lib-tools"), shelf: y("#bkShelf"),
         newest: [...document.querySelectorAll(".ln-book")].map((b) => b.dataset.go) };
     });
-    check("[" + label + "] head, newly added, desk, tools, shelf — in that order down the page", ord.head < ord.nw && ord.nw < ord.desk && ord.desk < ord.tools && ord.tools < ord.shelf && ord.newest.length >= 1, JSON.stringify(ord));
+    check("[" + label + "] head, desk, newly added, tools, shelf — in that order down the page", ord.head < ord.desk && ord.desk < ord.nw && ord.nw < ord.tools && ord.tools < ord.shelf && ord.newest.length >= 1, JSON.stringify(ord));
     const boxY = await page.evaluate(() => document.querySelector("#bkFilter").getBoundingClientRect().top + scrollY);
     await page.fill("#bkFilter", "republic");
     await wait(page, 200);
