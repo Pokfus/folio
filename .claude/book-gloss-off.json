@@ -939,6 +939,20 @@
    "offIn": [
    ]
   },
+  "jacobs-incidents": {
+   "off": [
+    ["Flint", "Dr. Flint, Linda's master (the book's name for James Norcom) — not the stone"],
+    ["Providence", "divine providence ('A kind Providence interposed') — not the city in Rhode Island"],
+    ["Commonwealth_of_Nations", "'the old Commonwealth' is Massachusetts — not the association of states"],
+    ["Lydia", "Lydia Maria Child, the editor, in the About essay — not the ancient kingdom"],
+    ["Anglo-Saxon_England", "'Anglo-Saxon ancestors' is English descent, 1861's usage — not the kingdoms before 1066"],
+    ["Troy", "Troy, New York, a breakfast stop on the way from Albany — not the ancient city"],
+    ["Jim_Crow_laws", "the 'Jim Crow car' of an 1840s railway — not the segregation laws of the late nineteenth and twentieth centuries"],
+    ["Savanna", "Savannah, the city in Georgia — not the grassland"]
+   ],
+   "offIn": [
+   ]
+  },
   "james-principles-of-psychology": {
    "off": [
     ["Latins", "'which the Latins called sagacitas, and sollertia' (a quotation from Hobbes) means Latin writers, the Romans — not the people of Latium vetus before 338 BCE"]

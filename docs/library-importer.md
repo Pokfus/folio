@@ -3683,3 +3683,17 @@ it is not taken. What it needed:
 row needs `--force`. Re-run after touching: `node .claude/fetch-book.js stowe-uncle-toms-cabin --force` (45 fetches).
 Then check for 45 chapters, 3 notes, every refix applied, no blockquote holding "CHAPTER" or "Page N", balanced
 `<p>`/`<blockquote>`, and about 180,000 words.
+
+## `headings` and `leapsOk` — one typed page cut at its own `==` headings (Dec 2026, the Code of Hammurabi)
+
+`headings: (n) => [id, nextId | null]` → `betweenHeadings`, applied to the fetched page like `between`. King's
+translation is typed straight onto one wiki page (`body: "plain"`, no scan) under three `==` headings, which the
+parser renders as `<div class="mw-heading …"><h2 id="…">`. A part runs from the end of its heading's div to the
+next heading's, or for the last part to the licence block, and is re-wrapped in `mw-parser-output` so cleanBody's
+plain slice still finds it. A missing or out-of-order heading THROWS.
+
+`leapsOk: { from: to }` lets `markLeadingSections` accept a leap the edition really makes: King's laws run
+1–12, 14–65, 100–282, and the guard's six-step limit stopped the numbering at 65 (64 of 247 numbered, no warning).
+
+Re-run after touching: `node .claude/fetch-book.js code-of-hammurabi --force`, then count the laws (247, 1–282
+without 13 and 66–99).

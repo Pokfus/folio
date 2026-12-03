@@ -73,6 +73,23 @@ const REPUBLIC_TITLES = [
   "The Recompense of Life",
 ];
 
+/* Incidents in the Life of a Slave Girl's forty-one chapter titles, TRANSCRIBED from the book's own contents
+   page (djvu pp. 15–16, set in small capitals, so the case of each word is the printing's). */
+const JACOBS_TITLES = [
+  "Childhood", "The New Master and Mistress", "The Slaves' New Year's Day",
+  "The Slave who dared to feel like a Man", "The Trials of Girlhood", "The Jealous Mistress", "The Lover",
+  "What Slaves are taught to think of the North", "Sketches of neighboring Slaveholders",
+  "A Perilous Passage in the Slave Girl's Life", "The new Tie to Life", "Fear of Insurrection",
+  "The Church and Slavery", "Another Link to Life", "Continued Persecutions", "Scenes at the Plantation",
+  "The Flight", "Months of Peril", "The Children Sold", "New Perils", "The Loophole of Retreat",
+  "Christmas Festivities", "Still in Prison", "The Candidate for Congress", "Competition in Cunning",
+  "Important Era in my Brother's Life", "New Destination for the Children", "Aunt Nancy",
+  "Preparations for Escape", "Northward Bound", "Incidents in Philadelphia",
+  "The Meeting of Mother and Daughter", "A Home Found", "The Old Enemy again", "Prejudice against Color",
+  "The Hair-breadth Escape", "A Visit to England", "Renewed Invitation to go South", "The Confession",
+  "The Fugitive Slave Law", "Free at Last",
+];
+
 /* The Analects' twenty book-titles, TRANSCRIBED from the headings this edition prints at the head of
    each book ("BOOK I. HSIO R.") and from its own contents list, which gives the same names. They are
    Legge's transliterations of the Chinese book names, and those names are not descriptions: a book of
@@ -22465,6 +22482,85 @@ const BOOKS = {
     chapters: [1, 2],
   },
 
+  "code-of-hammurabi": {
+    title: "The Code of Hammurabi",
+    author: "Hammurabi",
+    /* Leonard William King (1869–1919), Assyriologist at the British Museum, by his Wikisource author page. */
+    translator: "L. W. King",
+    /* THE DATE OF THE TRANSLATION IS THE WIKI'S, AND THE WIKI DISAGREES WITH ITSELF. The versions page
+       ("The Code of Hammurabi") lists this as "translated in 1910 by Leonard William King"; the page's own
+       header says 1903. Neither names a publisher or a printed book, and the page is typed rather than
+       transcribed from a scan, so there is no title page to read. The shelf takes 1910, the date it is
+       usually given and the one the request named, and says on the About page where the date comes from. */
+    edition: "The Code of Hammurabi, translated by L. W. King (1910), as typed on Wikisource",
+    /* "one museum account dates it to about 1750 BCE" — wh-190; Hammurabi reigned 1792–1750 BCE on the
+       middle chronology (docs/wh-chronology.md). */
+    written: "c. 1750 BCE",
+    year: -1750,
+
+    /* ---------- THE LICENCE ----------
+       The Akkadian is nearly four thousand years old. King died in 1919 (the page's licence block,
+       {{PD/US|1919}}), so his English has cleared life plus a hundred, and a translation of 1910 is in
+       the public domain in the United States as published before 1931.
+
+       ---------- WHAT IS TAKEN ----------
+       The one page, cut at its three `==` headings (`headings`, `betweenHeadings`): the Prologue, the
+       laws, the Epilogue. The wiki's links to Wikipedia are dropped with every other tag; the photograph
+       stands before the first heading and is not taken. King's numbering is kept as the page has it: it
+       runs 1–282 and skips 13 and 66–99. A lost passage is printed "[...]" in italics, as on the page.
+
+       NO ORIGINAL. Wikisource carries the transliteration column of Kohler and Ungnad on its multilingual
+       site, but no facing text is set here. */
+    rights:
+      "Public domain. The laws were inscribed in Akkadian in Hammurabi's reign, nearly four thousand " +
+      "years ago, so the work itself has never been in copyright. L. W. King's English translation is " +
+      "dated 1910 and King died in 1919, so it is in the public domain in the United States and in " +
+      "countries that protect a work for up to a hundred years after its author's death. The text is the " +
+      "Wikisource transcription, which was typed onto the page rather than proofread against a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Codex_Hammurabi_(King_translation)",
+
+    about: [
+      "<b>The Code of Hammurabi</b> is a collection of laws made for Hammurabi, king of Babylon from 1792 " +
+        "to 1750 BCE on the middle chronology. It is written in cuneiform, in the Babylonian dialect of " +
+        "Akkadian, on a basalt stele about 2.25 metres tall. A relief at the top shows the king standing " +
+        "before the seated sun god Shamash.",
+      "The laws are framed by a <b>prologue</b>, in which Hammurabi says the gods Anu and Bel called him " +
+        "to bring righteousness to the land, “so that the strong should not harm the weak”, and an " +
+        "<b>epilogue</b> that heaps curses on any later ruler who alters his words. Between them are the laws " +
+        "themselves, each in the same shape: <i>if</i> a man does this, <i>then</i> this shall be done. They " +
+        "deal with trade and loans, wages and prices, marriage and inheritance, theft, injury and the work " +
+        "of builders, boatmen and surgeons.",
+      "The most famous are the laws of retaliation in kind: a man who puts out another man's eye loses his " +
+        "own, and one who breaks another's bone has his own broken. The penalty depended on rank, and the " +
+        "same injury done to a freed man or a slave was paid for in silver. It is not the oldest law " +
+        "collection to survive, since an older one is known from the reign of Ur-Nammu of Ur, but it is the " +
+        "fullest and the best preserved.",
+      "The stele is thought to have been carried off as booty to Susa, in Elam, by the king Shutruk-Nakhunte " +
+        "around 1150 BCE. It was dug up there by a French expedition between 1901 and 1902 and is now in the " +
+        "Louvre in Paris.",
+      "The translation is by <b>L. W. King</b> (1869–1919), of the British Museum. Wikisource lists it " +
+        "as translated in 1910, though its own page header says 1903, and the transcription was typed " +
+        "onto the wiki rather than read from a printed page. The book has three parts: the Prologue, the " +
+        "Code of Laws and the Epilogue. King numbers the laws from 1 to 282 and leaves out 13 and 66 to 99; " +
+        "a gap in the stele's text has lost what seem to be about thirty-four of them, and where words are " +
+        "lost the text prints <i>[...]</i>. Words in round brackets are King's explanations.",
+    ],
+
+    page: () => "Codex Hammurabi (King translation)",
+    // typed onto the page, no scan behind it — see cleanBody
+    body: "plain",
+    headings: (n) => [["Prologue", "The_Code_of_Laws"], ["The_Code_of_Laws", "The_Epilogue"], ["The_Epilogue", null]][n - 1],
+    // the laws are numbered at the head of their paragraphs, "1. If any one ensnare another …"
+    sections: "leading",
+    // King's numbering leaps from 65 to 100 over the lost laws (see markLeadingSections)
+    leapsOk: { 65: 100 },
+    chapterWord: "Part",
+    // the page's own three headings
+    titleOf: (n) => ["Prologue", "The Code of Laws", "The Epilogue"][n - 1],
+    chapters: [1, 2, 3],
+  },
+
   "king-james-bible": {
     title: "The Bible",
     subtitle: "The Holy Bible, Authorized Version, 1611",
@@ -26037,6 +26133,111 @@ const BOOKS = {
       [/"A PARODY\.<\/p>\n<\/blockquote>\n<blockquote>\n/g, '"A PARODY.</p>\n', "Appendix: the parody's title joined to its verses"],
     ],
   },
+  "jacobs-incidents": {
+    title: "Incidents in the Life of a Slave Girl",
+    // the title page's own line under the title
+    subtitle: "Written by Herself",
+    author: "Harriet Jacobs",
+    /* NO `translator`: written in English. The title page names no author — the Preface is signed "Linda
+       Brent", the name the narrator goes by — and Lydia Maria Child as editor. */
+    edition: "The first edition, published for the author, Boston, 1861 (edited by L. Maria Child)",
+    written: "1861",
+    year: 1861,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Published in Boston in 1861. Harriet Jacobs died in 1897; Lydia Maria Child, whose Introduction and
+       initials are in it, in 1880. The Appendix's two testimonials are by Amy Post and George W. Lowther,
+       both nineteenth-century writers. So there is no copyright in any of it anywhere (the United States:
+       published before 1929). The transcription is Wikisource's, of the scan
+       `Incidents in the life of a slave girl.djvu` (Index: Publisher "Published for the Author", Boston,
+       1861, OCLC 01172152, Progress=T, validated February 2022): every page fetched carries
+       `pagequality level="4"`. The chapter titles are the contents page's (djvu pp. 15–16). */
+    rights:
+      "Public domain worldwide. Harriet Jacobs published Incidents in the Life of a Slave Girl in Boston in " +
+      "1861 and died in 1897; Lydia Maria Child, who edited it and wrote its Introduction, died in 1880. The " +
+      "text is the validated Wikisource transcription of the first edition, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Incidents_in_the_Life_of_a_Slave_Girl",
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every fact in it
+       about the book was read off this text (twenty-seven years in a Slave State, the fifteenth year, the
+       garret nine feet by seven and three feet high, the gimlet, "nearly seven years", the Fugitive Slave Law,
+       the three hundred dollars, "my story ends with freedom; not in the usual way, with marriage", Amy Post's
+       letter dated Rochester, 30 October 1859, the Editor's one note); the real names behind the book's and
+       the later life are the record every account of Jacobs gives since Jean Fagan Yellin's work. */
+    about: [
+      "<b>Incidents in the Life of a Slave Girl, Written by Herself</b> is the story of a woman born into " +
+        "slavery in North Carolina, of the years she spent fighting off the man who owned her, and of the " +
+        "nearly seven years she lived hidden in a crawl space under a roof before she escaped to the North. " +
+        "It was published in Boston in 1861 under the name of its narrator, <i>Linda Brent</i>. Its author was " +
+        "Harriet Jacobs, and in its Preface she tells the reader that she has <i>concealed the names of " +
+        "places, and given persons fictitious names</i>, but that the story <i>is no fiction</i>.",
+      "Linda is a child of six before she learns that she is a slave. At twelve, on the death of a kind " +
+        "mistress who had taught her to read, she becomes the property of a little girl, and so in practice " +
+        "of the girl's father, Dr. Flint. From her fifteenth year he pursues her, and the book says plainly " +
+        "what most narratives of slavery left unsaid: what slavery meant for a girl, and what the jealousy of " +
+        "a slaveholder's wife added to it. To put herself beyond his reach she takes a white lover, Mr. " +
+        "Sands, and has two children by him, Benny and Ellen; she writes that <i>the " +
+        "slave woman ought not to be judged by the same standard as others</i>. When Flint threatens to make her children plantation " +
+        "hands, she runs away, hoping that he will sell them; their father buys them through a trader.",
+      "Her hiding place is the heart of the book. Her grandmother, a free woman, had a small shed built " +
+        "against her house in the town, and above it, under the sloping roof, was a garret <i>only nine feet " +
+        "long and seven wide</i>, and three feet high at its highest. Linda lies there for nearly seven years, " +
+        "with no light or air until she bores a peephole with a gimlet, through which she watches her " +
+        "children in the street; they do not know she is there. Flint, meanwhile, travels to New York to look " +
+        "for her. At last she escapes north by ship. In New York she finds work as a nurse with a family she " +
+        "calls the Bruces, but she is never safe: after the Fugitive Slave Law of 1850 Flint's family hunt " +
+        "her there, and in the last chapter her employer buys her freedom for three hundred dollars. The book " +
+        "ends: <i>Reader, my story ends with freedom; not in the usual way, with marriage.</i>",
+      "Harriet Jacobs was born a slave in Edenton, North Carolina, around 1813. Dr. Flint was Dr. James " +
+        "Norcom, Mr. Sands was Samuel Tredwell Sawyer, later a member of Congress, and the Bruces were the " +
+        "family of the writer Nathaniel Parker Willis; it was his second wife, Cornelia, who bought Jacobs in " +
+        "1852. Jacobs wrote the book in New York in the hours her work left her, and published it in Boston herself, " +
+        "with an introduction by the abolitionist Lydia Maria Child, who wrote that her editing added nothing " +
+        "to the incidents and that, <i>with trifling exceptions, both the ideas and the language are her own</i>. During and after " +
+        "the Civil War Jacobs worked for freed refugees in Virginia and Georgia, and she died in Washington, " +
+        "D.C., in 1897. For a century afterwards the book was often taken for a novel, or for Child's own " +
+        "work; letters found by the historian Jean Fagan Yellin, published in the 1980s, proved that Jacobs " +
+        "wrote it and that its events are true.",
+      "The text here is the first edition, published <i>for the Author</i> in Boston in 1861, in its own " +
+        "spelling (<i>neighboring</i>, <i>staid</i>). It is given in the book's own order: the author's " +
+        "Preface, signed Linda Brent, the editor's Introduction, the forty-one chapters and an Appendix of two " +
+        "testimonials, from Amy Post, the Quaker in whose house in Rochester Linda lived for most of 1849, and " +
+        "from George W. Lowther of Boston, who knew her from boyhood; so a tab's number runs two ahead of the " +
+        "chapter's. The one footnote is Child's. The book's language about race is that of 1861, including a " +
+        "slur it quotes from the mouths of slaveholders, and the speech of enslaved people is spelled as Jacobs " +
+        "heard it. Not included: the title page, with its two epigraphs, and the contents.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 44 }, (_, i) => i + 1),
+    page: (n) => "Incidents in the Life of a Slave Girl/" +
+      (n === 1 ? "Preface By The Author" : n === 2 ? "Introduction By The Editor" :
+       n === 44 ? "Appendix" : "Chapter " + toRoman(n - 2)),
+    /* The contents page's titles (small capitals there, so the case is the printing's own); each chapter
+       is printed under its numeral and title in capitals, which the tab already says. */
+    titleOf: (n) => n === 1 ? "Preface by the Author" : n === 2 ? "Introduction by the Editor" : n === 44 ? "Appendix"
+      : toRoman(n - 2) + ". " + JACOBS_TITLES[n - 3],
+    minChars: 1500,
+    /* The printed heads, which the tab already says: the Preface's, the Introduction's and the Appendix's;
+       the half-title over chapter I with its numeral and title in one block; and every other chapter's
+       numeral and capitals title, in one block or two. Only a leading block can go (dropHeads). Two of the
+       printed titles differ from the contents page's: XXXVI's "THE HAIRBREADTH ESCAPE" and XXXVIII's
+       "RENEWED INVITATIONS TO GO SOUTH"; the tab keeps the contents page's. */
+    dropHeads: [/^Preface by the Author\.$/, /^Introduction by the Editor\.$/, /^Appendix\.$/,
+      /^INCIDENTS IN THE LIFE OF A SLAVE GIRL, SEVEN YEARS CONCEALED\. I\. CHILDHOOD\.$/,
+      /^[IVXL]+\.$/, /^(?:[IVXL]+\. )?[A-Z][A-Z' ,-]+\.$/],
+    reFixes: [
+      /* The wiki pages' `{{default layout|Layout 2}}` arrives as the words "Layout 2" after the text. */
+      [/\n?<p>Layout 2<\/p>\s*$/g, "", "the wiki's layout switch, which is no part of the book"],
+      /* RIGHT-ALIGNED SIGNATURES — the Preface's, the Introduction's, Dr. Flint's advertisement in XVII and the
+         Appendix's (Child's initials over each testimonial, Amy Post's and Lowther's names) — arrive as blocks,
+         i.e. blockquotes, which would read as quotations: set as plain lines (the Douglass entry's two rows; the
+       closing row is not anchored to a line start, because Child's second "L. M. C." follows a bare run that
+       is only wrapped in a paragraph later). */
+      [/<blockquote>\n(?=<p>(?:Linda Brent\.|L\. Maria Child\.|Dr\. Flint\."|L\. M\. C\.|Amy Post\.|George W\. Lowther\.")<\/p>\n<\/blockquote>)/g, "",
+       "a right-aligned signature: unwrap it (the opening tag)"],
+      [/(?<=<p>(?:Linda Brent\.|L\. Maria Child\.|Dr\. Flint\."|L\. M\. C\.|Amy Post\.|George W\. Lowther\.")<\/p>)\n<\/blockquote>/g, "",
+       "a right-aligned signature: unwrap it (the closing tag)"],
+    ],
+  },
   "stowe-uncle-toms-cabin": {
     title: "Uncle Tom's Cabin",
     // the title page's full title
@@ -28765,7 +28966,9 @@ function stripTags(b) {
      `(15.)` — because Haines runs that section on rather than breaking it out, while keeping the
      traditional number so the passage can still be cited. It is kept for that reason: these markers
      are the citation apparatus, and dropping it would leave book 12 numbered 14, 16, 17. */
-function markLeadingSections(b, warn) {
+/* `leapsOk: { from: to }` (Dec 2026, the Code of Hammurabi): a leap the edition really makes, declared per book —
+   King's numbering runs 65, 100, past the stele's erased columns, a step the guard below would refuse. */
+function markLeadingSections(b, warn, leapsOk) {
   let seq = 0, found = 0;
   /* ONE pass over both forms, in document order, and that matters: run as two passes the paragraph
      rule reaches the end of the book and leaves `seq` at the last section, after which the
@@ -28774,7 +28977,7 @@ function markLeadingSections(b, warn) {
      READING order, which means the alternatives have to be matched in one sweep. */
   b = b.replace(/<p>(\s*(?:<br>\s*)?)(\d{1,3})\.\s+|\((\d{1,3})\.\)\s*/g, (m, lead, d, paren) => {
     const v = +(d === undefined ? paren : d);
-    if (v <= seq || v > seq + 6) return m;
+    if (v <= seq || (v > seq + 6 && !(leapsOk && leapsOk[seq] === v))) return m;
     seq = v; found++;
     const mark = '<span class="bk-n">' + v + "</span> ";
     return d === undefined ? mark : "<p>" + lead + mark;
@@ -30663,7 +30866,7 @@ function cleanBody(h, noteIds, book, warn) {
      between two paragraphs, which the leading-number pass, anchored on <p>, cannot see — the Art of
      War's lesson (see wrapBareRuns) met on the single-column path. Gated per book. */
   if (book && book.wrapBareRuns) b = wrapBareRuns(b);
-  if (book && book.sections === "leading") b = markLeadingSections(b, warn);
+  if (book && book.sections === "leading") b = markLeadingSections(b, warn, book.leapsOk);
   if (book && book.sections === "shu") b = markShuSections(b, warn);
   if (book && book.sections === "liki") b = markLikiSections(b, warn);
   if (book && book.sections === "edda") b = markEddaSections(b, warn);
@@ -31487,6 +31690,34 @@ function betweenAnchors(h, span) {
   const k = h.lastIndexOf("<p>", j);
   const refs = h.match(/<ol class="references">[\s\S]*?<\/ol>/);
   return h.slice(i, k > i ? k : j) + (refs ? "\n" + refs[0] : "");
+}
+
+/* ---------- ONE TYPED PAGE, CUT AT ITS OWN SECTION HEADINGS (Dec 2026, the Code of Hammurabi) ----------
+   `headings: (n) => [id, nextId | null]` → `betweenHeadings(h, ids)`, applied to the fetched page before anything
+   else reads it, like `between`. King's translation is typed straight onto one wiki page (no scan, so
+   `body: "plain"`) under three `==` headings — Prologue, The Code of Laws, The Epilogue — which the parser renders as
+   `<div class="mw-heading …"><h2 id="…">`. The part runs from the end of its heading's div to the start of the next
+   heading's, or for the last part to the page's licence block, and is re-wrapped in the parser's container so that
+   cleanBody's `body: "plain"` slice still finds it. A missing or out-of-order heading THROWS. */
+function betweenHeadings(h, ids) {
+  const head = (id) => {
+    const m = new RegExp('<div class="mw-heading[^"]*"[^>]*>\\s*<h[2-6] id="' + id + '"').exec(h);
+    if (!m) throw new Error("heading not found: " + id);
+    const e = blockEnd(h, m.index, "div");
+    if (e < 0) throw new Error("heading block unbalanced: " + id);
+    return { at: m.index, end: e };
+  };
+  const a = head(ids[0]);
+  let stop;
+  if (ids[1]) {
+    stop = head(ids[1]).at;
+    if (stop <= a.end) throw new Error("headings out of order: " + ids.join(" before "));
+  } else {
+    const rest = h.slice(a.end);
+    const k = rest.search(/<style[^>]*>[^<]*\.licenseContainer|<div class="licenseContainer|<table class="wst-license-tags/);
+    stop = k < 0 ? h.length : a.end + k;
+  }
+  return '<div class="mw-parser-output">' + h.slice(a.end, stop) + "</div>";
 }
 
 /* ---------- ONE PAGE PER BOOK, CUT AT ITS CHAPTER HEADS (Nov 2026, The Social Contract) ----------
@@ -48346,6 +48577,8 @@ async function fetchEnglish() {
     if (BOOK.cutHeads) h = cutAtHeadings(h, n, BOOK, warn);
     /* ONE PAGE, SEVERAL PARTS (Nov 2026, the Ninety-five Theses): see `betweenAnchors`. */
     if (BOOK.between) h = betweenAnchors(h, BOOK.between(n));
+    /* ONE TYPED PAGE, SEVERAL PARTS AT ITS OWN HEADINGS (Dec 2026, the Code of Hammurabi): see `betweenHeadings`. */
+    if (BOOK.headings) h = betweenHeadings(h, BOOK.headings(n));
     /* ONE PAGE PER BOOK, CUT AT ITS CHAPTER HEADS (Nov 2026, The Social Contract): see `cutAtChapterHeads`. */
     /* `cut(n)` may return null for a part that is a page of its own (Common Sense's Introduction and Appendix). */
     const cutK = BOOK.cut ? BOOK.cut(n) : null;
@@ -48435,7 +48668,7 @@ async function fetchEnglish() {
          its notes 1–84 straight through the introduction and four documents — so only the notes this
          part's own markers open are kept, renumbered from 1 by pruneNotes. */
       if (BOOK.cut || BOOK.cutHeads) html = liftChapterFence(html);
-      if (BOOK.between || BOOK.cut || BOOK.cutHeads) {
+      if (BOOK.between || BOOK.headings || BOOK.cut || BOOK.cutHeads) {
         const used = [...new Set([...html.matchAll(/<sup class="fn" data-fn="(\d+)"><\/sup>/g)].map((m) => +m[1]))]
           .sort((x, y) => x - y);
         notes = used.map((u) => notes[u - 1]);
