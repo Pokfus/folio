@@ -4267,6 +4267,10 @@
     "Jupiter_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     "Saturn_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     "Theme_(Byzantine_district)": { roots: [], text: /Byzantine (?:Empire|empire|emperors?|state|army|provinces?)|Byzantium|Eastern Roman Empire/, tags: ["byzantium", "byzantine", "byzantine empire"] },
+    /* 2026-11-29: the Egyptian god's bare alias "Shu" took the Shu Wang Fu, a Ming prince's residence in Chengdu (gc-505),
+       and the astronomer's black hole took Calcutta's "Black Hole" (gin-504); each now links by itself only where it belongs */
+    "Shu_(Egyptian_god)": { roots: ["egypt"], text: /Egypt/, tags: ["egypt"] },
+    Black_hole: { roots: ["astro"], text: /\bblack holes?\b|\bBlack holes?\b/, tags: ["astronomy", "physics"] },
   };
   /* A TERM THAT MEANS SOMETHING ELSE INSIDE A COLLECTION (2026-11-16, on request: "in the Ancient Egypt collection,
      whenever the word Egypt is a gloss link, it should refer to the Ancient Egypt gloss, not the modern country").
