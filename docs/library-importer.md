@@ -3665,6 +3665,57 @@ Re-run after touching: `node .claude/fetch-book.js smith-wealth-of-nations` (rea
 notes (78 markers …), 53 head(s) inside a chapter, 13 table(s) kept … 403 printed page mark(s)" and no warnings). The
 shipped words (379,230) should stay close to ebook 3300's ~383,500, which includes Gutenberg's licence.
 
+## Uncle Tom's Cabin — a plain scan-backed transclusion, six plates' captions (Dec 2026, Stowe, first edition 1852)
+
+`Uncle Tom's Cabin (1852)` on Wikisource is the validated transclusion of the two scans of the Jewett first edition
+(`… (1852 Volume 1 Original).djvu`, `… Volume 2 Original).djvu`), one subpage per chapter (`/Volume 1/Chapter 1` …
+`/Volume 2/Chapter 45`), so the entry needs no layout. Titles are the two contents pages', except where the chapter's own
+head differs (XXVIII "Reunion", XXXIX "The Stratagem"). The scan has no preface; another 1852 scan on Wikisource does, and
+it is not taken. What it needed:
+- **`dropHeads`** takes each centred head ("CHAPTER IV." over the title in capitals) and the half-title over chapter I. Over
+  chapter XIX the half-title nests a second block, which no head shape reaches, so a `reFixes` row takes it whole.
+- **The six plates' captions** survive as blocks between scan pages. Where a plate fell inside a paragraph (V, XVII, XXXIV)
+  the row also joins the two halves. In XXXIV the first half is still a bare run when the rows apply, so that row gives
+  it its `<p>`.
+- Paragraphs opening on `<br>` (under epigraphs, the advertisement in XI, George's letter in XLIII) are trimmed.
+
+**dropHeads only runs on a fetch**: a cached run re-applies `fixes`/`reFixes` but not `cleanBody`, so a new `dropHeads`
+row needs `--force`. Re-run after touching: `node .claude/fetch-book.js stowe-uncle-toms-cabin --force` (45 fetches).
+Then check for 45 chapters, 3 notes, every refix applied, no blockquote holding "CHAPTER" or "Page N", balanced
+`<p>`/`<blockquote>`, and about 180,000 words.
+
+## `headings` and `leapsOk` — one typed page cut at its own `==` headings (Dec 2026, the Code of Hammurabi)
+
+`headings: (n) => [id, nextId | null]` → `betweenHeadings`, applied to the fetched page like `between`. King's
+translation is typed straight onto one wiki page (`body: "plain"`, no scan) under three `==` headings, which the
+parser renders as `<div class="mw-heading …"><h2 id="…">`. A part runs from the end of its heading's div to the
+next heading's, or for the last part to the licence block, and is re-wrapped in `mw-parser-output` so cleanBody's
+plain slice still finds it. A missing or out-of-order heading THROWS.
+
+`leapsOk: { from: to }` lets `markLeadingSections` accept a leap the edition really makes: King's laws run
+1–12, 14–65, 100–282, and the guard's six-step limit stopped the numbering at 65 (64 of 247 numbered, no warning).
+
+Re-run after touching: `node .claude/fetch-book.js code-of-hammurabi --force`, then count the laws (247, 1–282
+without 13 and 66–99).
+
+## The `lascasas` layout — a plain-text Gutenberg file cut at its printed heads (Dec 2026, the Destruction of the Indies)
+
+Wikisource's "A Short Account of the Destruction of the Indies" is the anonymous English translation of 1689 tagged
+`{{no source}}`; Project Gutenberg 20321 is the same translation from the London printing (R. Hewson, 1689), so it is the
+witness (`url` on PGLAF's mirror, the ISO-8859-1 file, `charset`; gutenberg.org answered 503). `extractLasCasas` reads it:
+- **The cuts are the printed heads** (`heads`: the exact first line of each, alone in its block, found once, in order);
+  chapter 1's head is a centred five-line block opening "THE CRUELTIES". The tab names the head (`titleOf`, the
+  printing's spellings kept), and the head is dropped from the text. The title page and the 1689 translator's
+  "Argument … by way of Preface" are not carried; the text stops at "FINIS.".
+- **An indented block is a quotation** (Hatuey's speech, the Requirement, the letters, the Franciscan's testimony), set
+  as verse where every line is ≤ 60 characters (the song of Nero at Tepeaca); the verse is formatted whole and split
+  after, as its italics cross a line end. A compound broken at a line end keeps its hyphen; rule lines go.
+- 35 keying slips ("decalre", "shoudl", "servent Zeal") are rows in `book-emend.json`; the period spellings stay.
+
+Re-run after touching: `node .claude/fetch-book.js las-casas-destruction-indies` (cached as `en-text.txt`), check "21
+chapters, 140 paragraphs, 12 quoted block(s) (2 in verse) … 2 compound(s) … 12 rule line(s) dropped", no warnings, and
+that the emendations land on the lock's digest.
+
 ## `prep: "locke"` — one Gutenberg file of `<div class="chapter">`s and starred notes, reshaped into the `pgchapters` form (Dec 2026, the Second Treatise)
 
 Gutenberg ebook 7370 is the Second Treatise in the text of the 1764 edition (its title page and editor's note head the

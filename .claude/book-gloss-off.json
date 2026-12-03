@@ -939,6 +939,20 @@
    "offIn": [
    ]
   },
+  "jacobs-incidents": {
+   "off": [
+    ["Flint", "Dr. Flint, Linda's master (the book's name for James Norcom) — not the stone"],
+    ["Providence", "divine providence ('A kind Providence interposed') — not the city in Rhode Island"],
+    ["Commonwealth_of_Nations", "'the old Commonwealth' is Massachusetts — not the association of states"],
+    ["Lydia", "Lydia Maria Child, the editor, in the About essay — not the ancient kingdom"],
+    ["Anglo-Saxon_England", "'Anglo-Saxon ancestors' is English descent, 1861's usage — not the kingdoms before 1066"],
+    ["Troy", "Troy, New York, a breakfast stop on the way from Albany — not the ancient city"],
+    ["Jim_Crow_laws", "the 'Jim Crow car' of an 1840s railway — not the segregation laws of the late nineteenth and twentieth centuries"],
+    ["Savanna", "Savannah, the city in Georgia — not the grassland"]
+   ],
+   "offIn": [
+   ]
+  },
   "james-principles-of-psychology": {
    "off": [
     ["Latins", "'which the Latins called sagacitas, and sollertia' (a quotation from Hobbes) means Latin writers, the Romans — not the people of Latium vetus before 338 BCE"]
@@ -1215,6 +1229,29 @@
    "offIn": [
     ["Ise_Grand_Shrine", [50, 54, 59, 63, 110, 161, 178], "'the sea of Ise', 'Funaki in Ise', 'the Ise Tribe' — the province or a kinship group; the shrine ('the temple of the Great Deity of Ise', ch 64, 70, 83, 174) keeps its link"],
     ["Wani_(scholar)", [63, 67, 101, 105, 107, 121, 137, 160, 172], "'the Grandees of Wani', 'the Pool of Wani' — the Wani kinship group and places; the scholar Wani-kishi of ch 111 keeps his link"]
+   ]
+  },
+  "las-casas-destruction-indies": {
+   "off": [
+    ["New_Policies_(Song_dynasty)", "the New Laws of 1542 for the Indies, which the front matter names — not Wang Anshi's reforms"],
+    ["Romani_people", "'Roma como se ardia' in the Spanish song of Nero — Rome burning, not the Romani"],
+    ["Paris", "Paris, a cacique near Panama 'very Rich in Gold' — not the French city"],
+    ["Jade", "'as they used to serve a tired Jade' — a worn-out horse, not the stone"],
+    ["Four_Hundred", "'Four Hundred miles of most Fertile Land' — a number, not the Athenian oligarchy"],
+    ["Five_Thousand", "a count of people — not the Athenian body of 411 BCE"],
+    ["Hispania", "'Hispania nova', New Spain — not the Roman provinces"],
+    ["Montu", "'Month', the month — not the Egyptian war god"],
+    ["Lyon", "'Lyons', lions — not the French city"],
+    ["Latitude", "'a greater Latitude and Liberty' — freedom, not the angle"],
+    ["Possessors", "'whose Possessors slay them' (Zechariah 11:5) — owners, not the Russian Josephites"],
+    ["Mediterranean", "'from the Septentrional to the Mediterranean Sea' across New Spain — the sea between the lands, not the Mediterranean"],
+    ["Dominion", "a king's dominions — not a self-governing member of the British Empire"],
+    ["Amplitude", "'both in Amplitude and Fertility' — size, not the wave's displacement"],
+    ["Genus", "'subalternate things to the Genus' — the logician's genus of the two kinds of tyranny, not the biological rank"],
+    ["Constitution", "'certain Laws and Constitutions' — ordinances (the New Laws), not a state's constitution"]
+   ],
+   "offIn": [
+    ["Compass", [3, 12], "'within the Compass of his Dominions', 'Three Hundred Miles in Compass' — extent; the instrument in ch. 15 is right"]
    ]
   },
   "lewis-clark-journals": {
@@ -2299,6 +2336,29 @@
    "off": [
     ["Antigone", "'my children, Antigone and Ismene' is the daughter — the entry is the later tragedy named after her"],
     ["Starets", "'Elders', Oedipus addressing the Theban chorus — not the Russian Orthodox monk"]
+   ],
+   "offIn": [
+   ]
+  },
+  "stowe-uncle-toms-cabin": {
+   "off": [
+    ["Starets", "'old Elder Robbins', a preacher whose psalm a slave boy mimics — not the Orthodox elder"],
+    ["Mina_(unit)", "Mina, the woman George's master orders him to take as a wife — not the ancient weight"],
+    ["Bird", "Senator Bird and his wife, who shelter Eliza — not the animal"],
+    ["Onesimus_(Bostonian)", "'the apostle sent back Onesimus to his master' — Paul's Onesimus of the Epistle to Philemon, not the man enslaved in Boston"],
+    ["Zaporozhian_Sich", "'sich' is dialect for 'such' — not the Cossack host"],
+    ["Thar_Desert", "'Thar' is dialect for 'there' — not the desert"],
+    ["Talent_(measurement)", "'talents', a person's abilities — not the ancient weight"],
+    ["Providence", "divine Providence, 'the decrees of Providence' — not the city in Rhode Island"],
+    ["Jim_Crow_laws", "'Jim Crow', the nickname Mr. Shelby gives Harry and a minstrel figure of the 1830s — not the segregation laws, which came later"],
+    ["Flint", "Thomas Flint, an executor who signs a notice of sale — not the stone"],
+    ["Newfoundland_(island)", "'a great Newfoundland', Bruno the dog — the breed, not the island"],
+    ["China", "'China trees', the chinaberry trees of the South — not the country"],
+    ["India", "'India rubber' and 'India Canton crape' — names of materials, not the country"],
+    ["Arabian_Peninsula", "'Arabian jessamines' and Henrique's 'small black Arabian', a horse — names of a plant and a breed"],
+    ["Dog", "'Dog!', Cassy's insult to Legree — not the animal's entry"],
+    ["Earth", "'Earth was past, and earthly pain' at Eva's death — this world, not the planet"],
+    ["Anglo-Saxon_England", "'the Anglo-Saxon' as a race, in George Harris's letter — not the kingdoms of 449–1066"]
    ],
    "offIn": [
    ]
