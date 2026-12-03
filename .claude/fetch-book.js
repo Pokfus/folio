@@ -5919,6 +5919,81 @@ const BOOKS = {
     },
   },
 
+  "tao-te-ching": {
+    title: "Tao Te Ching",
+    subtitle: "The Tâo Teh King",
+    author: "Laozi",
+    translator: "James Legge",
+    edition: "The Sacred Books of the East, Vol. XXXIX: The Texts of Tâoism, Part I, Clarendon Press, Oxford, 1891",
+    written: "c. 4th–3rd century BCE",
+    year: -400,
+
+    /* ---------- THE LICENCE, AND WHICH TEXT (Dec 2026) ----------
+       Legge published this translation in 1891 and died in 1897: public domain in the United States as published
+       before 1931, and out of copyright on life-plus-seventy and life-plus-a-hundred alike.
+       WIKISOURCE WAS MEASURED AND REFUSED. Its one Legge text, the typed page "Tâo Teh King", is not the 1891 English:
+       its first sentence reads "The Tao that can be described", where the printing reads "trodden", and it carries
+       neither Legge's paragraph numbers nor his Parts. The scan behind it (Index:Sacred Books of the East - Volume
+       39.djvu, `Progress=L`, `Transclusion=no`) has a page for djvu 71, 147 and 148 only; the rest were never created.
+       So the text is Project Gutenberg #216 (Gregory Walker's e-text), read from Gutenberg's pglaf.org mirror because
+       gutenberg.org was down for maintenance on the day this was imported. It was COMPARED WORD BY WORD against the
+       Internet Archive's OCR of two copies of the 1891 printing (`sacredbooksofchi01oxfo`, `sacredbookschin00legggoog`):
+       no word the printing has is missing, and the one word both OCRs read otherwise ("bests" for "hests", ch. 68)
+       reads "hests" on the page image (`sacredbooksofchi01oxfo`, leaf n138). Every other difference was a dash or a
+       paragraph numeral the OCR read as "I". So no `fixes`.
+       WHAT THE E-TEXT LEAVES OUT, said on the About page: Legge's introduction, his notes after each chapter (which
+       open on an English rendering of its traditional title, so the tabs carry the number alone — a title is
+       transcribed, never composed), and his circumflex — the printing's Tâo is typed Tao throughout. */
+    rights:
+      "Public domain worldwide. James Legge published this translation at Oxford in 1891 — before 1931, so its " +
+      "United States copyright has expired — and he died in 1897, so it is out of copyright wherever the term runs " +
+      "for the author's life plus seventy or even a hundred years. The Chinese text is well over two thousand years " +
+      "old. (The modern translations by Arthur Waley, 1934, and D. C. Lau, 1963, are still in copyright in many " +
+      "countries and are not used here.)",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/216",
+    url: "https://gutenberg.pglaf.org/2/1/216/216.txt",
+
+    about: [
+      "The <b>Tao Te Ching</b> is a short book of eighty-one chapters, about five thousand Chinese characters in all, " +
+        "on the Tao, the 'Way', and on <i>te</i>, the power or virtue of whoever follows it. It is written in compressed, " +
+        "often rhyming lines that say much by paradox: the soft overcomes the hard, the sage acts by not acting, the " +
+        "ruler governs best when the people hardly know he is there. It became the founding text of Taoism, in both " +
+        "its philosophical and its religious forms, and it is among the most translated books in the world.",
+      "Tradition names its author Laozi, the 'Old Master', and makes him an archivist of the Zhou court and an older " +
+        "contemporary of Confucius in the 6th century BCE. The earliest account of him, in the historian Sima Qian's " +
+        "<i>Records of the Grand Historian</i> of about 100 BCE, is already unsure who he was. Most scholars now think " +
+        "the book grew over time and took its received shape in the 4th or 3rd century BCE. Bamboo slips from a tomb " +
+        "at Guodian, buried around 300 BCE, carry parts of it, and two silk copies from Mawangdui, sealed in 168 BCE, " +
+        "carry the whole, with its two halves in the opposite order.",
+      "Those two halves are the Parts of this edition. Chapters 1 to 37 open with the Tao and are called the " +
+        "<i>Dao jing</i>; chapters 38 to 81 open with <i>te</i> and are called the <i>De jing</i>. The book's Chinese " +
+        "name, <i>Daodejing</i>, is the two joined: the classic of the Way and its virtue. The chapter numbers are the " +
+        "traditional ones by which any line is cited, and the numbers inside each chapter are Legge's own paragraphs.",
+      "James Legge was a Scottish missionary who spent three decades in Malacca and Hong Kong and became the first " +
+        "Professor of Chinese at Oxford in 1876. This translation was published in 1891 in Max Müller's Sacred Books " +
+        "of the East, beside his version of the Zhuangzi. Where the Chinese rhymes, Legge rhymes too, and those " +
+        "passages are set as verse. Words in round brackets are his own, added to make the sense plain in English. " +
+        "His English is Victorian and his reading is a missionary scholar's, so read it as one careful man's account " +
+        "of a text that every translator renders differently.",
+      "The text is Project Gutenberg's transcription, checked word by word against two scans of the 1891 printing. " +
+        "Three things in the printed volume are not here: Legge's introduction, the notes he prints after each " +
+        "chapter, and the circumflex in his spelling <i>Tâo</i>, which this transcription types as <i>Tao</i>. His " +
+        "notes give each chapter an English title; without them the chapters are known here by their numbers alone.",
+    ],
+
+    layout: "taote",
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 81 }, (_, i) => i + 1),
+    // the e-text's own two heads, PART 1. and PART II.
+    parts: [
+      { n: 1, from: 1, to: 37, t: "Part I" },
+      { n: 2, from: 38, to: 81, t: "Part II" },
+    ],
+    // chapter 6, the shortest, is one four-line poem of about 300 characters
+    minChars: 200,
+  },
+
   "machiavelli-prince": {
     title: "The Prince",
     // the work's own Italian title, which is what every edition of it in any language is called after
@@ -39290,6 +39365,75 @@ function extractEgtales(text, book, warn) {
   chapters.forEach((ch) => { if (/_/.test(ch.html)) warn("tale " + ch.n + " still carries an underscore"); });
   return { chapters: chapters, counts: c };
 }
+/* ---------- THE TAO TE CHING — Legge's 1891 version in one plain-text Gutenberg file (Dec 2026; `layout: "taote"`) ----------
+   Gutenberg #216 types the book as the printing sets it: two heads, "PART 1." and "PART II.", and 81 chapters, each
+   opening on its number ("Ch. 1. 1. The Tao …", then "2. 1. All in the world …") and separated by TWO blank lines;
+   inside a chapter, blocks are separated by one. What it settled, each a quiet failure if missed:
+   · THE CHAPTERS ARE COUNTED AND THEIR NUMBERS CHECKED IN ORDER — a chunk that does not open on the next number
+     THROWS, since a join would ship two chapters as one with nothing short to say so.
+   · LEGGE'S PARAGRAPH NUMBERS are a block's leading "N." and are taken only where N is the next in the chapter, so
+     a sentence opening on a figure cannot become one; they become `bk-n` marks, restarting in every chapter. A number
+     alone on its line ("3.") marks the verse block under it (Zarathustra's and Seneca's form: the mark inside the
+     quotation's first line). Five chapters number nothing (6, 11, 21, 24, 68): one paragraph, or one poem.
+   · A BLOCK WHOSE LINES ARE INDENTED IS VERSE — Legge rhymes where the Chinese rhymes — and is set as a quotation
+     with its line breaks; a block that opens in prose and turns to indented lines is cut there. The deeper indent
+     of alternate lines is the e-text's, not a reading, and is not kept.
+   · `--` is a dash. The e-text is ASCII: Legge's circumflex is gone (Tâo → Tao) and is not restored. */
+function extractTaote(text, book, warn) {
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  let t = text.replace(/\r\n?/g, "\n");
+  const a = t.indexOf("\nPART 1.\n");
+  if (a < 0) throw new Error("taote: no PART 1. head");
+  let e = t.indexOf("\nEnd of the Project Gutenberg", a);
+  if (e < 0) e = t.indexOf("\n*** END OF", a);
+  if (e < 0) throw new Error("taote: the Gutenberg end line was not found");
+  t = t.slice(a, e);
+  const c = { paras: 0, verse: 0, sections: 0, dashes: 0, unnumbered: 0 };
+  const fmt = (s) => esc(s).replace(/-{2,}/g, () => { c.dashes++; return "—"; }).replace(/ {2,}/g, " ");
+  const chunks = t.split(/\n[ \t]*\n[ \t]*\n+/).map((x) => x.replace(/^\n+|\s+$/g, "")).filter((x) => x.trim());
+  const chapters = [];
+  let partTwoBefore = 0;
+  for (const ch of chunks) {
+    if (/^PART 1\.$/.test(ch.trim())) continue;
+    if (/^PART II\.$/.test(ch.trim())) { partTwoBefore = chapters.length + 1; continue; }
+    const n = chapters.length + 1;
+    const m = /^(?:Ch\. )?(\d+)\.(?=\s)/.exec(ch);
+    if (!m || +m[1] !== n) throw new Error("taote: chapter " + n + " expected, found " + JSON.stringify(ch.slice(0, 40)));
+    const body = ch.slice(m[0].length).replace(/^[ \t]+/, "");
+    const out = [];
+    let sec = 0, pend = null;
+    const mark = (v) => '<span class="bk-n">' + v + "</span> ";
+    for (const blk of body.split(/\n[ \t]*\n/)) {
+      let ls = blk.split("\n").filter((l) => l.trim());
+      if (!ls.length) continue;
+      const lead = /^\s*(\d+)\.(?:\s+|$)/.exec(ls[0]);
+      if (lead && +lead[1] === sec + 1) {
+        sec++; c.sections++;
+        const rest = ls[0].slice(lead[0].length);
+        if (!rest.trim()) { pend = sec; ls = ls.slice(1); if (!ls.length) continue; }
+        else { pend = sec; ls[0] = rest; }
+      }
+      // runs of prose lines and of indented (verse) lines
+      const runs = [];
+      ls.forEach((l) => {
+        const v = /^\s/.test(l);
+        const last = runs[runs.length - 1];
+        if (last && last.v === v) last.ls.push(l.trim()); else runs.push({ v, ls: [l.trim()] });
+      });
+      for (const r of runs) {
+        const mk = pend ? mark(pend) : "";
+        pend = null;
+        if (r.v) { c.verse++; out.push("<blockquote>\n<p>" + mk + r.ls.map(fmt).join("<br>") + "</p></blockquote>"); }
+        else { c.paras++; out.push("<p>" + mk + fmt(r.ls.join(" ")) + "</p>"); }
+      }
+    }
+    if (pend) warn("chapter " + n + ": paragraph " + pend + " has nothing under it");
+    if (!sec) c.unnumbered++;
+    chapters.push({ n, html: out.join("\n") });
+  }
+  if (partTwoBefore !== 38) warn("PART II. stands before chapter " + partTwoBefore + ", not 38");
+  return { chapters, counts: c };
+}
 /* ---------- LAS CASAS'S DESTRUCTION OF THE INDIES — one plain-text Gutenberg file, cut at its printed heads ----------
    (Dec 2026; `layout: "lascasas"`.) Gutenberg 20321 is a transcription of the London printing of 1689 (R. Hewson),
    in plain text with the printing's italics as underscores. What it settled, each a quiet failure if missed:
@@ -52553,6 +52697,28 @@ async function fetchEnglish() {
     console.log("  " + chapters.length + " chapters, " + c.paras + " paragraphs, " + c.quotes + " quoted block(s) (" +
       c.verse + " in verse), " + c.italics + " italic passage(s), " + c.dashes + " dash(es), " + c.joins +
       " compound(s) broken at a line end joined; " + c.rules + " rule line(s) dropped");
+    return writeEnglish(chapters, warnings);
+  }
+  /* THE TAO TE CHING — one plain-text Gutenberg file, cut at its chapter numbers (see extractTaote). */
+  if (BOOK.layout === "taote") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-text.txt");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else { raw = await fetchText(BOOK.url); fs.mkdirSync(CACHE, { recursive: true }); fs.writeFileSync(cf, raw); }
+    raw = correctRaw(raw);
+    const got = extractTaote(raw, BOOK, warn);
+    const c = got.counts;
+    if (got.chapters.length !== BOOK.chapters.length)
+      throw new Error("the transcription yields " + got.chapters.length + " chapters; the entry expects " + BOOK.chapters.length);
+    got.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: [] });
+    });
+    console.log("  " + chapters.length + " chapters, " + c.sections + " numbered paragraphs (" + c.unnumbered +
+      " chapters number none), " + c.paras + " prose paragraph(s), " + c.verse + " verse block(s), " + c.dashes + " dash(es)");
     return writeEnglish(chapters, warnings);
   }
   if (BOOK.layout === "egtales") {

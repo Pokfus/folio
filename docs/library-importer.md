@@ -4034,3 +4034,24 @@ cells**. Kept nested they did not line up row for row (the climate table, first 
 Counted on every run (`JEFF`). Re-run after touching: `node .claude/fetch-book.js jefferson-notes-virginia --force
 --skip-original` (29 fetches) and check `jefferson: {"tables":34,"zipped":2,"spacers":8,"flattened":45,"stacked":4,
 "nested":1,"lines":10,"braces":56,"markers":9}`.
+
+## `layout: "taote"` — Legge's Tao Te Ching in one plain-text Gutenberg file (Dec 2026)
+
+`extractTaote`. **Wikisource was measured and refused**: its only Legge text (`Tâo Teh King`, a typed page) is not the
+1891 English — chapter 1 reads "described" where the printing reads "trodden" — and has no paragraph numbers or Parts;
+the scan's Index (`Sacred Books of the East - Volume 39.djvu`) is `Transclusion=no` with pages for djvu 71, 147, 148
+only (the rest 404). Gutenberg #216 is read from the pglaf.org mirror (gutenberg.org was down for maintenance).
+- **Chapters** are the chunks between two blank lines, each opening on its number (`Ch. 1. 1.`, then `2. 1.`), counted
+  and checked in order — a chunk off the sequence THROWS. `PART II.` must stand before chapter 38.
+- **Legge's paragraph numbers** (a block's leading `N.`, taken only as the chapter's next) become `bk-n` marks; a number
+  alone on its line marks the verse block under it, inside the quotation (Zarathustra's form). Five chapters number none.
+- **Indented lines are verse** (Legge rhymes where the Chinese rhymes): a `<blockquote>` with `<br>`; a block that turns
+  from prose to indented lines is cut there. `--` is a dash. The circumflex (Tâo) is not in the e-text and not restored.
+- **Checked word by word** against the Internet Archive OCR of two copies of the 1891 printing
+  (`sacredbooksofchi01oxfo`, `sacredbookschin00legggoog`): no word missing; the one disagreement both OCRs share
+  ("bests", ch. 68) reads "hests" on the page image, as Gutenberg has it. No `fixes`.
+- Not carried: Legge's introduction and his notes after each chapter (which hold the chapters' English titles, so the
+  tabs are numbers). No read-aloud lexicon: the text names almost no one.
+
+Re-run after touching: `node .claude/fetch-book.js tao-te-ching --force` (one request), then check 81 chapters, 231
+paragraph marks, 2 Parts, and `node .claude/book-checks.js tao-te-ching`.

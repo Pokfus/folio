@@ -13688,6 +13688,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (Gandhi, Douglass, Lincoln, Paine, Tocqueville, Locke, Stowe, Jacobs, Sinclair, Riis, Stanton, Grant): this
      brick brown stands 12.2 from its nearest, Rousseau, 19.1 from Riis, 23.1 from Sinclair, and reads 4.52:1. */
   "Henry David Thoreau": "#8A4E45",
+  /* Dec 2026, adding the Tao Te Ching: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest
+     light paper, #CBC9BF), maximising the CIE76 distance from the 131 inks above. THE EURIPIDES TEST: held 19 or more from
+     the Chinese books read beside it (Confucius, Mencius, Xunzi, Mozi, Sun Tzu, Lu Yu, the Documents, the Rites, the
+     Poetry): this deep indigo stands 11.7 from its nearest, Jerome, 29.7 from Mozi, 53.7 from Mencius, and reads 6.47:1. */
+  "Laozi": "#3F3378",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -15059,6 +15064,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 5, label: "Book V — Wan Zhang", note: "2 parts" },
         { n: 6, label: "Book VI — Gaozi", note: "2 parts" },
         { n: 7, label: "Book VII — Jin Xin", note: "2 parts" },
+      ],
+    },
+    {
+      id: "tao-te-ching",
+      title: "Tao Te Ching",
+      subtitle: "The Tâo Teh King",
+      author: "Laozi",
+      /* Tradition puts Laozi in the 6th century BCE; the book took its received shape over the 4th and 3rd (the
+         Guodian slips, c. 300 BCE, carry parts of it). `year` is the early end of the span the prose states. */
+      written: "c. 4th–3rd century BCE",
+      year: -400,
+      added: "2026-12-03",
+      tradition: "China",
+      form: "Philosophy",
+      translator: "James Legge",
+      edition: "The Sacred Books of the East, Vol. XXXIX: The Texts of Tâoism, Part I, Clarendon Press, Oxford, 1891",
+      // Legge published in 1891 and died in 1897; see .claude/fetch-book.js for the text and why not Wikisource's
+      rights:
+        "Public domain worldwide. James Legge published this translation at Oxford in 1891 — before 1931, so its " +
+        "United States copyright has expired — and he died in 1897, so it is out of copyright wherever the term runs " +
+        "for the author's life plus seventy or even a hundred years. The Chinese text is well over two thousand years " +
+        "old. (The modern translations by Arthur Waley, 1934, and D. C. Lau, 1963, are still in copyright in many " +
+        "countries and are not used here.)",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/216",
+      chapterWord: "Chapter",
+      // the whole work: eighty-one chapters in two Parts, come down entire
+      count: 81,
+      total: 81,
+      parts: [
+        { n: 1, label: "Part I", note: "37 chapters · the Dao jing" },
+        { n: 2, label: "Part II", note: "44 chapters · the De jing" },
       ],
     },
     {

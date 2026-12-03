@@ -759,6 +759,16 @@
    "offIn": [
    ]
   },
+  "tao-te-ching": {
+   "off": [
+    ["Earth", "'Heaven and Earth', the pair of Chinese cosmology, and earth as the ground — not the planet"],
+    ["Clay", "'Clay is fashioned into vessels' (ch. 11) — the potter's material, not a person or place"],
+    ["Lanzón", "'the Great Image (of the invisible Tao)', ch. 35 — Legge's rendering of the Tao itself, not the Peruvian stela"],
+    ["Johannes_Gutenberg", "Project Gutenberg, in the About page — not the printer"]
+   ],
+   "offIn": [
+   ]
+  },
   "turner-frontier": {
    "off": [
     ["Palatine_Hill", "'the Palatine Germans' — the Rhineland Palatinate, not the Roman hill"],
