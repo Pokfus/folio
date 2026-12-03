@@ -25869,9 +25869,10 @@ const BOOKS = {
         "Introduction and the fourteen chapters, so a tab's number runs one ahead of the chapter's, whose " +
         "Roman numeral opens each title. The italic lines that open each chapter are Darwin's own summary " +
         "of its contents, printed under the chapter heading. His footnotes are kept under each chapter. The " +
-        "book's figures and its seven plates of photographs are not reproduced, so where Darwin writes " +
-        "<i>see fig. 5</i> or <i>Plate I.</i> there is no picture to see. Not included: the title page, the " +
-        "contents and the list of illustrations, and the index.",
+        "book's twenty-one woodcuts and its seven plates of photographs stand where the 1872 printing set " +
+        "them, from scans on Wikimedia Commons: a figure carries its printed caption, and a plate, which the " +
+        "first edition never titled, only its number. Not included: the title page, the contents and the " +
+        "list of illustrations, and the index.",
     ],
     chapterWord: "Section",
     chapters: Array.from({ length: 15 }, (_, i) => i + 1),

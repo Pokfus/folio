@@ -1,0 +1,203 @@
+// A BOOK'S OWN PICTURES (Dec 2026, `bookFigsApply` in app.js; books/figures/<id>.js from .claude/book-figures.json;
+// docs/library-feature.md "A book's own pictures").
+//
+//   NODE_PATH=<scratch>/node_modules node .claude/test-book-figures.js [--shots]
+//
+// Wikimedia is never reached: every upload.wikimedia.org request is answered here with a small grey PNG, and one
+// picture's address is answered 404 to prove a picture that cannot load takes its frame away. Asserted:
+//   1. the pictures land in their chapters, in the book's order, each after the paragraph its row names, never
+//      inside a <p>, a quotation or the front matter; a figure carries its printed label and caption and links
+//      to its Commons page;
+//   2. a reader's highlight made AFTER a picture is put back on exactly the words it was made on — the caption is
+//      outside the offsets (`bkTextNodes`); the read-aloud player skips a picture (`.ls-skip`);
+//   3. two pictures after one paragraph keep the table's order (Plate V before Plate VI in Section 12);
+//   4. a broken picture is removed, not left as a broken box;
+//   5. a book with no pictures asks for no figures file.
+// --shots writes docs/mockups/library-figures/darwin-section-3.png (desktop) and -phone.png.
+//
+// Re-run after touching bookFigsApply, bookIngest's figures queue, bookBundle, bkTextNodes, any `.bk-fig` rule in
+// styles.css, or .claude/book-figures.js.
+const http = require("http");
+const fs = require("fs");
+const path = require("path");
+const zlib = require("zlib");
+const { chromium } = require("playwright");
+
+const ROOT = path.resolve(__dirname, "..");
+const SHOTS = process.argv.includes("--shots");
+const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml" };
+const SUPA = /^https:\/\/[a-z0-9]+\.supabase\.co/;
+const asked = [];
+const server = http.createServer((req, res) => {
+  let p = decodeURIComponent(req.url.split("?")[0]);
+  if (p === "/") p = "/index.html";
+  asked.push(p);
+  const file = path.join(ROOT, p);
+  if (!file.startsWith(ROOT)) { res.writeHead(403); res.end(); return; }
+  fs.readFile(file, (err, data) => {
+    if (err) { res.writeHead(404); res.end("not found"); return; }
+    res.writeHead(200, { "Content-Type": TYPES[path.extname(file)] || "application/octet-stream" });
+    res.end(data);
+  });
+});
+let pass = 0, fail = 0;
+function check(name, ok, extra) {
+  if (ok) { pass++; console.log("ok    " + name); }
+  else { fail++; console.log("FAIL  " + name + (extra ? "  " + extra : "")); }
+}
+
+/* a w×h grey PNG, built here so the suite needs no image file */
+function png(w, h) {
+  const crcT = []; for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; crcT[n] = c >>> 0; }
+  const crc = (b) => { let c = 0xffffffff; for (const x of b) c = crcT[(c ^ x) & 0xff] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
+  const chunk = (t, d) => { const l = Buffer.alloc(4); l.writeUInt32BE(d.length); const td = Buffer.concat([Buffer.from(t), d]); const c = Buffer.alloc(4); c.writeUInt32BE(crc(td)); return Buffer.concat([l, td, c]); };
+  const ihdr = Buffer.alloc(13); ihdr.writeUInt32BE(w, 0); ihdr.writeUInt32BE(h, 4); ihdr[8] = 8; ihdr[9] = 0;
+  const raw = Buffer.alloc((w + 1) * h, 0xc8); for (let y = 0; y < h; y++) raw[y * (w + 1)] = 0;
+  return Buffer.concat([Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]), chunk("IHDR", ihdr), chunk("IDAT", zlib.deflateSync(raw)), chunk("IEND", Buffer.alloc(0))]);
+}
+const GREY = png(60, 80);
+
+global.window = {};
+require(path.join(ROOT, "books/figures/darwin-expression-of-emotions.js"));
+const FIGS = window.FOLIO_BOOK_FIGS_IN[0].figs;
+const ID = "darwin-expression-of-emotions";
+const BROKEN = FIGS.find((f) => f.label === "Fig. 21.");
+
+async function open(ctx, hash, vp) {
+  const page = await ctx.newPage();
+  if (vp) await page.setViewportSize(vp);
+  await page.route(SUPA, (r) => r.abort());
+  await page.route(/^https:\/\/upload\.wikimedia\.org\//, (r) => {
+    const u = r.request().url();
+    if (u === BROKEN.src || u === BROKEN.src500) return r.fulfill({ status: 404, body: "" });
+    return r.fulfill({ status: 200, contentType: "image/png", body: GREY });
+  });
+  await page.addInitScript(() => {
+    try { ["folio_library_tour_v1", "folio_book_tour_v1", "folio_marker_tour_v1"].forEach((k) => localStorage.setItem(k, "1")); } catch (e) {}
+  });
+  await page.goto("http://127.0.0.1:" + server.address().port + "/" + hash);
+  return page;
+}
+const ready = (page) => page.waitForSelector(".bk-prose p", { timeout: 20000 });
+
+(async () => {
+  await new Promise((r) => server.listen(0, "127.0.0.1", r));
+  const browser = await chromium.launch();
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+
+  /* ---- 1. placement, chapter by chapter ---- */
+  const page = await open(ctx, "#book/" + ID + "/1");
+  await ready(page);
+  const chs = [...new Set(FIGS.map((f) => f.n))];
+  for (const n of chs) {
+    await page.evaluate((n) => { location.hash = "#book/darwin-expression-of-emotions/" + n; }, n);
+    await page.waitForFunction((n) => { const h = document.querySelector(".bk-ch-n"); return h && h.textContent.trim() === "Section " + n; }, n, { timeout: 15000 });
+    await page.waitForTimeout(150);
+    const want = FIGS.filter((f) => f.n === n);
+    const got = await page.evaluate(() => {
+      const prose = document.querySelector(".bk-prose");
+      const ps = Array.from(prose.querySelectorAll("p"));
+      return Array.from(prose.querySelectorAll("figure.bk-fig")).map((f) => {
+        let prev = f.previousElementSibling; while (prev && prev.matches("figure.bk-fig")) prev = prev.previousElementSibling;
+        return {
+          label: (f.querySelector("figcaption b") || {}).textContent || "",
+          cap: (f.querySelector(".bk-fig-cap") || {}).textContent || "",
+          href: (f.querySelector(".bk-fig-src") || {}).href || "",
+          after: prev ? ps.indexOf(prev) + 1 : -1,
+          nested: !!f.parentElement.closest("p, blockquote"),
+          top: f.parentElement === prose,
+          skip: f.classList.contains("ls-skip"),
+          alt: (f.querySelector("img") || {}).alt || "",
+        };
+      });
+    });
+    // the broken picture is lazy and may not have been asked for yet; its removal is checked in part 4
+    const expect = want.filter((f) => f !== BROKEN);
+    for (let i = got.length - 1; i >= 0; i--) if (got[i].label === BROKEN.label) got.splice(i, 1);
+    check("Section " + n + ": " + expect.length + " picture(s), in the book's order",
+      got.map((g) => g.label).join("|") === expect.map((f) => f.label).join("|"), JSON.stringify(got.map((g) => g.label)));
+    check("Section " + n + ": each after the paragraph its row names", got.every((g, i) => expect[i] && g.after === expect[i].at),
+      JSON.stringify(got.map((g) => g.after)) + " vs " + JSON.stringify(expect.map((f) => f.at)));
+    check("Section " + n + ": never inside a paragraph or a quotation", got.every((g) => !g.nested && g.top));
+    check("Section " + n + ": label, caption, Commons link, alt and .ls-skip", got.every((g, i) =>
+      g.cap.startsWith(expect[i].label) && g.cap.includes(expect[i].cap) && g.href === expect[i].href && g.alt === expect[i].alt && g.skip));
+  }
+  // the front matter and a section with no picture carry none
+  await page.evaluate(() => { location.hash = "#book/darwin-expression-of-emotions/4"; });
+  await page.waitForFunction(() => document.querySelector(".bk-ch-n").textContent.trim() === "Section 4");
+  check("a section with no picture has none", (await page.$$(".bk-fig")).length === 0);
+
+  /* ---- 3. two plates after… : Plate V (p. 255) before Plate VI (p. 264) in Section 12 ---- */
+  const s12 = FIGS.filter((f) => f.n === 12).map((f) => f.label);
+  check("Section 12: Plate V comes before Plate VI, as the 1872 pages put them", s12.join("|") === "Plate V.|Plate VI.");
+
+  /* ---- 4. the broken picture went ---- */
+  await page.evaluate(() => { location.hash = "#book/darwin-expression-of-emotions/13"; });
+  await page.waitForFunction(() => document.querySelector(".bk-ch-n").textContent.trim() === "Section 13");
+  await page.evaluate(() => Array.from(document.querySelectorAll(".bk-fig img")).forEach((i) => i.scrollIntoView()));
+  await page.waitForTimeout(800);
+  const labels13 = await page.$$eval(".bk-fig figcaption b", (bs) => bs.map((b) => b.textContent));
+  check("a picture that cannot load takes its frame away (Fig. 21 answered 404)", !labels13.includes("Fig. 21.") && labels13.includes("Fig. 20."), JSON.stringify(labels13));
+
+  /* ---- 2. a highlight after a picture lands on its own words ---- */
+  const PHRASE = "These actions, as will hereafter be explained";
+  await page.evaluate(() => { location.hash = "#book/darwin-expression-of-emotions/3"; });
+  await page.waitForFunction(() => document.querySelector(".bk-ch-n").textContent.trim() === "Section 3");
+  const off = await page.evaluate((phrase) => {
+    const prose = document.querySelector(".bk-prose");
+    const w = document.createTreeWalker(prose, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.parentNode.closest(".bk-fig") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT) });
+    let t = "", n; while ((n = w.nextNode())) t += n.nodeValue;
+    const firstFig = prose.querySelector(".bk-fig"), a = t.indexOf(phrase);
+    // the phrase must stand AFTER the first picture, or the test proves nothing
+    const pos = firstFig && a >= 0 ? firstFig.compareDocumentPosition(Array.from(prose.querySelectorAll("p")).find((p) => p.textContent.includes(phrase))) : 0;
+    return { a, after: !!(pos & Node.DOCUMENT_POSITION_FOLLOWING) };
+  }, PHRASE);
+  check("the test phrase stands after a picture", off.a > 0 && off.after, JSON.stringify(off));
+  await page.evaluate(([id, a, len]) => {
+    const all = JSON.parse(localStorage.getItem("folio_book_hl_v1") || "{}");
+    all[id + "|3"] = [{ a: a, b: a + len, c: "y", i: "figtest" }];
+    localStorage.setItem("folio_book_hl_v1", JSON.stringify(all));
+  }, [ID, off.a, PHRASE.length]);
+  await page.reload();
+  await ready(page);
+  await page.waitForSelector(".bk-fig");
+  const hlText = await page.$$eval('.bk-hl[data-hl="figtest"]', (s) => s.map((x) => x.textContent).join(""));
+  check("a highlight made after a picture is put back on exactly its words", hlText === PHRASE, JSON.stringify(hlText));
+  const capHl = await page.$$eval(".bk-fig .bk-hl", (s) => s.length);
+  check("no highlight lands inside a caption", capHl === 0);
+
+  if (SHOTS) {
+    const dir = path.join(ROOT, "docs/mockups/library-figures");
+    fs.mkdirSync(dir, { recursive: true });
+    const fig = await page.$(".bk-fig");
+    await fig.scrollIntoViewIfNeeded();
+    await page.evaluate(() => window.scrollBy(0, -160));
+    await page.waitForTimeout(300);
+    await page.screenshot({ path: path.join(dir, "darwin-section-3.png") });
+  }
+  await page.close();
+
+  /* ---- 5. a book with no pictures asks for no figures file ---- */
+  asked.length = 0;
+  const p2 = await open(ctx, "#book/aesop-fables/1");
+  await ready(p2);
+  check("a book with no pictures asks for no figures file", !asked.some((u) => u.startsWith("/books/figures/")), JSON.stringify(asked.filter((u) => u.startsWith("/books"))));
+  check("…and draws none", (await p2.$$(".bk-fig")).length === 0);
+  await p2.close();
+
+  /* ---- the phone: a tall plate fits the screen ---- */
+  const ph = await open(ctx, "#book/" + ID + "/7", { width: 390, height: 844 });
+  await ready(ph);
+  await ph.waitForSelector(".bk-fig img");
+  await ph.evaluate(() => document.querySelector(".bk-fig").scrollIntoView());
+  await ph.waitForTimeout(400);
+  const box = await ph.$eval(".bk-fig img", (i) => { const r = i.getBoundingClientRect(); return { w: r.width, h: r.height }; });
+  check("on a phone Plate I fits the screen (" + Math.round(box.w) + "×" + Math.round(box.h) + ")", box.w <= 390 && box.h <= 844 * 0.8 && box.h > 200, JSON.stringify(box));
+  if (SHOTS) await ph.screenshot({ path: path.join(ROOT, "docs/mockups/library-figures/darwin-section-7-phone.png") });
+  await ph.close();
+
+  await browser.close();
+  server.close();
+  console.log("\n" + pass + " passed, " + fail + " failed");
+  process.exit(fail ? 1 : 0);
+})().catch((e) => { console.error(e); server.close(); process.exit(1); });
