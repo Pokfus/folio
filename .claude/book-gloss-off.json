@@ -470,6 +470,15 @@
    "offIn": [
    ]
   },
+  "columbus-journal": {
+   "off": [
+    ["Mina_(unit)", "'La Mina', the Portuguese fort of São Jorge da Mina on the coast of Guinea — not the ancient unit of weight"],
+    ["Emperor_Taizu_of_Jin", "'Punta Aguda', a headland of Española — not Aguda, the Jurchen founder of the Jin dynasty"],
+    ["San_Antonio", "'a monastery of San Antonio, near a place called Villafranca' in Portugal — not the city in Texas"]
+   ],
+   "offIn": [
+   ]
+  },
   "confessions": {
    "off": [
     ["Mark_Antony", "Antony the Egyptian monk, 'the founder of monachism' (St Antony, d. 356 CE) — not the triumvir"],
@@ -771,6 +780,29 @@
     ["Bengali_language", "'Many leading Bengalis were ready to lose their all' — the people of Bengal, not their language"],
     ["Africa", "'the Canadians and the South Africans' — the white self-governing colonists of South Africa, not the continent"],
     ["Bible", "'To the English voters their newspaper is their Bible' — a figure"]
+   ],
+   "offIn": [
+   ]
+  },
+  "gibbon-decline-and-fall": {
+   "off": [
+    ["Great_Britain", "Gibbon's Britain is the Roman province and the island of the Britons and Saxons — not the kingdom of 1707–1800"],
+    ["Julius_Caesar", "'Caesar' and 'the Caesars' are mostly the title of the emperors and their heirs ('the rank of Cæsar', 'belong to Caesar') — not the dictator"],
+    ["Latins", "Gibbon's Latins are mostly the Western Christians of the Crusades and the Latin Empire — not the people of ancient Latium"],
+    ["Providence", "divine providence ('all-ruling Providence') — not the city in Rhode Island"],
+    ["St._Paul", "'St. Peter, St. Paul, and St. John Lateran' — the basilica and the apostle, not the city in Minnesota"],
+    ["Battle_of_Heraclea", "the city of Heraclea (in Thrace, and others of the name) — not the battle of 280 BCE"],
+    ["Vienna", "'Autun, Vienna, Lyons' — Vienne in Gaul (Vienna Allobrogum), not the Austrian capital"],
+    ["Augusta", "'the title of Augusta' — the title of an empress, not the American city"],
+    ["Earth", "'adoring Earth, Water, Fire, the Winds' — the element and goddess, not the planet's entry"],
+    ["Iberia", "Gibbon's Iberia is mostly the kingdom of the Caucasus ('the kings of Bosphorus, Colchos, Iberia, Albania') — not the Spanish peninsula"],
+    ["Ionians", "'the Ionian Sea' — the sea, not the people"],
+    ["Mount_Olympus", "'the springs of Mount Olympus' above the lake of Apollonia — the Bithynian Olympus, not the Thessalian mountain"],
+    ["Israel", "'the national God of Israel' — the biblical people, not the modern state (off in five other books)"],
+    ["Concord", "the virtue and its temple — not the town in Massachusetts"],
+    ["Hippopotamus", "'Hippo' is Augustine's city, Hippo Regius — not the animal"],
+    ["Starets", "'Justin The Elder' and the like — the epithet, not the Russian monastic elder"],
+    ["Dover", "'stopped at Dover' — the English port, not the capital of Delaware (off in four books)"]
    ],
    "offIn": [
    ]
@@ -2705,6 +2737,33 @@
   "voltaire-candide": {
    "off": [
     ["Guinea", "'when my mother sold me for ten pattacoons on the coast of Guinea' — the Guinea coast of the slave trade, the whole West African shore, not the modern Republic "]
+   ],
+   "offIn": [
+   ]
+  },
+  "diogenes-laertius-lives": {
+   "off": [
+    ["Archelaus_(general)", "Archelaus the physicist, Anaxagoras's pupil and Socrates's teacher (Life of his own, 2.16–17) — not Mithridates's general"],
+    ["Diodorus_Siculus", "Diodorus son of Xenophon, Diodorus Cronus the dialectician and other namesakes — not the historian of Sicily"],
+    ["Battle_of_Heraclea", "Heraclea the town (Anytus expelled from it, 2.43; Heraclides 'of Heraclea in Pontus') — not Pyrrhus's battle of 280 BCE"],
+    ["Hipparchus_(son_of_Peisistratus)", "the Platonic dialogue Hipparchus in the catalogue, and Hipparchus the Pythagorean — not the tyrant's son"],
+    ["Hippias_(tyrant)", "Hippias of Elis the sophist (and Plato's two dialogues named for him) — not the tyrant of Athens"],
+    ["Battle_of_the_Eurymedon", "Eurymedon of Myrrhinus, a neighbour named in Plato's will (3.41), and Eurymedon the hierophant who accused Aristotle — not the battle"],
+    ["Dog", "titles in the lists of works ('Of Odysseus, Penelope and the Dog') and the Cynics' nickname — not the glossary's animal entry"],
+    ["Paris", "Paris of Troy, who carried off the tripod with Helen (1.32) — not the capital of France"],
+    ["Shun", "the verb ('Shun ill-gotten gains') — not the Chinese sage-king"],
+    ["Pisa", "Pisa in Elis, beside Olympia, where Chilon died (1.72) — not the city on the Arno"],
+    ["Phrynichus_(tragic_poet)", "'Phrynichus', a dialogue of Simmias in the list of his works (2.124), and the comic poet — not the tragedian"],
+    ["Pythia", "Pythias, Aristotle's wife and his daughter, in his will (5.12–16) — not the priestess of Delphi"],
+    ["Wheel", "'Wheel-like, his pillars bore his soul on high' in the epigram on Solon (1.63) — an image, not the invention"],
+    ["Battle_of_Pharsalus", "Meno of Pharsalus, the mercenary general Xenophon quarrelled with (2.50) — not the battle of 48 BCE"],
+    ["Starets", "'The Elders', a doubtful dialogue of Aeschines (2.61) — not the Russian Orthodox spiritual elder"],
+    ["Concord", "'On Concord', a title in the lists of works — not the capital of New Hampshire"],
+    ["Berenice_Troglodytica", "Berenice, Ptolemy I's queen (5.78) — not the Red Sea port named after her"],
+    ["Ganymede_(moon)", "'Ganymedes', a dialogue title in a list of works (6.80) — not Jupiter's moon"],
+    ["Hippopotamus", "Hippo son of Cratistoteles, a president of the assembly in the decree for Zeno (7.10) — not the animal"],
+    ["Montu", "'sacred to the Month', the moon-god of the Pythagorean precept (8.34) — not the Egyptian war god"],
+    ["Titus_Annius_Milo", "Milo of Croton, in whose house Pythagoras sat (8.39) — not the Roman politician"]
    ],
    "offIn": [
    ]

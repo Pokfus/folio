@@ -3508,3 +3508,96 @@ two flattened tables (the Sandwich Islands censuses, the Lepidoptera reared) are
 
 Re-run after touching: `node .claude/fetch-book.js darwin-descent-of-man --force` (22 requests), check every row fires,
 69 figures dropped, no paragraph opening lower-case, then `node .claude/book-emend.js --apply darwin-descent-of-man`.
+
+## The `hultzsch` layout — the translations of a corpus, read off four OCRs and voted (Dec 2026, the Inscriptions of Asoka)
+
+Hultzsch's *Inscriptions of Asoka* (1925) prints each edict site by site: a head, the text in Devanagari or Kharoshthi,
+a transliteration, then a **TRANSLATION** head, the English and its footnotes. No transcription exists. The layout is its
+own file, `.claude/hultzsch.js` (its header walks every step); it reuses `ocr-vote.js`'s pieces (`align`, `vote`,
+`mkFixer`, the pinned shelf dictionary, `tidy`) but reads the page itself, because `pageBody` took a TRANSLATION head at
+the top of a page for a running head and let the footnotes through. The four witnesses (two readings each of two scans)
+are cached as `w<k>.djvu.xml`; only the translations are kept, 81 of them, and the run throws if the primary finds
+any other number. What each step settled:
+- **Measure a row's height as a share of the page width**: the primary scan changes resolution at leaf 165, and a
+  height in pixels lost Kalsi I–III to the footnote test.
+- **A row that is not English ends the PAGE, not the translation** (`dead`): a translation runs on over the page turn,
+  and a head below the leak still opens the next unit. A row opening on a line number is the inscription.
+- **The footnotes** begin at the first small row after a wide gap where the rest is mostly small or closer set.
+- **The names take their diacritics from a table read off the page images** (`ocr.names`, anchored, applied to each
+  part of a compound and to a name broken over a line end), never a letter the OCR did not read.
+- **Hultzsch's rows of dots** are read as dots, bullets, stars or commas; a run with two dots, or the single glyph after
+  a clause letter, becomes one `…`, and the primary's lacuna is never voted away (dots are not a reading).
+- **The clause letters** run (A)…(Z), (AA)…: a letter that breaks the run is set back when the letters either side
+  agree ("(P)" for "(F)", 27 of them); a clause the vote ran into the one before is split off again.
+- **Footnote marks** read as a figure, "™", "/" or a stray quotation mark are dropped or set right by rule; what no rule
+  could reach (Girnar XIII, the Bairat list, the Barabar caves) is a `fixes` row, each read off the page image.
+
+Re-run after touching: `node .claude/fetch-book.js ashoka-edicts` (cached; `--force` refetches the four XMLs), check
+"81 translations" for witness 1 and the primary, every `fixes` row fired, then `node .claude/check-library.js ashoka-edicts`.
+
+## The `columbus` layout — one document out of a Gutenberg anthology (Dec 2026, the Journal of Columbus)
+
+Wikisource was rate-limiting (429) and has no scan-backed Journal; the text is Project Gutenberg 18571, *The Northmen,
+Columbus and Cabot, 985–1503* (Scribner's, 1906), whose Journal is Markham's translation of Las Casas's abridgement
+(Hakluyt Society, 1893) "with some slight revisions" by Bourne (`url` on PGLAF's mirror; gutenberg.org answered 503).
+`extractColumbus` reads it. What it settled, each a quiet failure if missed:
+- **The file is a whole volume**: the Journal is cut from its own `<h2>` (`JOURNAL_OF_THE_FIRST_VOYAGE`, not the section
+  label or Bourne's introduction above it) to the next document's anchor, BEFORE the entities are written — the sagas
+  and the later letters use a dozen entities the Journal does not, and decoding the whole file reported them all.
+- **The tabs are months** cut at the date heads in `cuts` (each found once, in order); every head's month must be its
+  tab's (`months`). Tab 1 is the prologue. The entry of 9 August runs on to 6 September, as printed.
+- **All 325 notes stand in one division at the end**, `<p class="footnote">`, keyed by the anchor's serial; a paragraph
+  with no anchor continues the note above. Each tab gets the notes its markers cite, renumbered from 1.
+- **Three `<ins class="correction" title>`**: the title is the transcriber's corrected reading and is taken.
+- **Fractions are two spans** after a hidden no-break space: written "2 1/2" with a no-break space, as Lewis and Clark.
+
+Re-run after touching: `node .claude/fetch-book.js columbus-journal` (cached), check "9 tabs, 192 date heads, 325 notes
+(325 markers), 3 transcriber's correction(s) taken, 34 fraction(s), 169 printed page mark(s) removed" and no warnings.
+
+## `teiChapter` — one chapter division of one TEI file, per Folio chapter (Dec 2026, Diogenes Laertius)
+
+- **`teiChapter: (n) => ({ b, c })`** (BOOK and/or `original`, with `perChapter`) — Folio chapter `n` is the
+  `chapter` division `c` of the numbered `book` division `b` (`teiChapterOf`, which throws when it is missing). The
+  whole file is fetched and cached ONCE per side (`en-tei.xml` / `tei.xml`, held in `teiWholeMemo`), and the English
+  is put through `correctRaw` once before slicing, so a `reFixes` row reports its real hit count rather than one per
+  chapter. Before it, `perChapter` cached one copy of the file per chapter.
+- **`minChars`** (BOOK) — the floor under which an English chapter "came back short" (default 200); Diogenes's
+  Cebes is two sentences. `teiSections` also takes `minBody` (passed as 100 by the `teiChapter` paths), the size
+  under which a slice is taken to have no `<body>` (default 500).
+- Defaults leave every shipped book's output unchanged. Re-run after touching: `node .claude/fetch-book.js
+  diogenes-laertius-lives`, then `node .claude/check-pairing.js` (no row for the book).
+
+## The `gibbon` layout — six volumes in one Gutenberg HTML file, notes told apart by their brackets (Dec 2026, the Decline and Fall)
+
+Wikisource's Bury edition is complete for Volume I only (the rest at 1/4–2/4) and its Oxford edition for thirteen chapters,
+so the text is Project Gutenberg 25717, Widger's one-file assembly of ebooks 731–736 (David Reed's transcription of Milman's
+edition, revised 1845), `url` on PGLAF's mirror. `extractGibbon` and `gibbonLift` read it. What it settled:
+- **The "Parts" are the transcriber's**: every chapter is cut into Part I, II… each its own `<div class="chapter">` under a
+  repeated head. They are joined (a run I..N per chapter, chapters I..LXXI); the empty "Introduction" and "VOLUME …"
+  divisions are dropped, checked empty. The four prefaces are found by their heads (`front`). Sections 1–4 are the prefaces,
+  5–75 chapters I–LXXI.
+- **Gibbon's printed argument** stands under the short head as a `p.letter`, a `<pre>` or (chapter I) an `<h3>` and a
+  `p.letter`; it opens the chapter as a `bk-head`, and the tab is its first clause (`titleOf`, transcribed, small words
+  lower-cased; "Chosroes on Nushirvan" → "or", the book's own form everywhere else).
+- **A note ends where its brackets close, not where its markup does.** A note is a `p.foot` opening "<key> (return)" and
+  "[" (its anchor paragraph is taken first; the anchor can sit inside the previous note's paragraph, and once the label is
+  "611] (return)"). It runs on through further `p.foot`s, `<pre>` verses and — while the bracket is still open — plain
+  paragraphs (32: Milman's numbered lists, a quoted verse). After the "]": nothing; a stray "?"; a duplicate labelled
+  "[Footnote 16:" (dropped); text ending on an unmatched "]" (an editor's comment run on, or a stray "109]" — kept in
+  the note); otherwise the next sentence of Gibbon's text, run into the note's paragraph (13), put back as a paragraph —
+  checked against Reed's note-less transcription (ebook 890), which starts a paragraph at each. One note cites a note
+  (Milman's 1981 on Gibbon's 198): spliced in, in brackets. Two `p.foot`s with no return line and no marker anywhere are
+  kept with the note before them. Keys ("1a", "5911") are renumbered from 1 per chapter.
+- **Editors' notes run into the text** (`gibbonLift`): a paragraph that is one bracketed note signed "—G." / "—M."
+  (2), an inline "* Note: … —M." (1), and the three spans of `lift` (Guizot's essay on ancient intolerance in XV,
+  Milman's Nibelungen note across Parts II–III of XXXIV, Milman's list of books at the head of XLIV), each lifted to a
+  note whose marker stands at the cut, the markers the span carried moved in front of it, the chapter renumbered. Found
+  by listing every text paragraph holding "Note:", "—M.", "—G." or "—W.", or opening on "[": what is left are
+  Gibbon's marginal dates ("[A. D. 665-689.]", chapter LI). The transcriber's "[See The Pantheon: …]" picture lines go.
+- Also: small capitals written as capitals, HTML comments dropped (one split "<!-- Not --> <!-- e -->" left a paragraph),
+  five paragraphs broken at a page turn joined (a lower-case opening after a paragraph with no stop; two wrapped in a
+  stray `<b>`).
+
+Re-run after touching: `node .claude/fetch-book.js gibbon-decline-and-fall` (cached), check "75 sections from 296
+transcriber's parts; 73 printed head(s); 8548 notes (8547 markers … 13 paragraph(s) of text put back out of a note, 3 + 2 + 1
+editor's note(s) lifted out of the text" and no warnings; the book file reports 8553 notes.
