@@ -3664,3 +3664,23 @@ mismatch:
 Re-run after touching: `node .claude/fetch-book.js smith-wealth-of-nations` (reads the cache; check "36 divisions, 75
 notes (78 markers …), 53 head(s) inside a chapter, 13 table(s) kept … 403 printed page mark(s)" and no warnings). The
 shipped words (379,230) should stay close to ebook 3300's ~383,500, which includes Gutenberg's licence.
+
+## Typed pages, one per piece, and a second transcription as witness (Dec 2026, Roosevelt's Fireside Chats and Speeches)
+
+No printing to take: the scholarly witness (Rosenman's *Public Papers and Addresses*) is on Commons with no transcription,
+and Project Gutenberg 5767 names no source and lacks five of the thirty chats. So the book is Wikisource's typed pages, one
+per section (`FDR_PIECES`: the thirty chats as the author page lists them, then twelve speeches by date), with
+`body: "plain"` (no `prp-pages-output` on a typed page — without it every page throws "no body"). What it settled:
+- **On a typed page the wiki's furniture is inside the parser's container**: the "source document of this text is not
+  known" box (30 pages), a licence box, a picture caption, a "Sources" line. Four `reFixes`, each counted; `dropTail`
+  cannot reach a box at the HEAD of a page.
+- **Gutenberg's independent transcription is a witness for slips, not for wording**: compared word by word over the 25
+  chats both have, they differ in hundreds of places (Gutenberg's carries "My Friends", "of course" and the like, as if
+  taken off the broadcast) — versions, left alone. What the comparison exposed that no printing can have meant
+  (`uderstood`, "take card of", "the Nazis to sing a … warship", a hyphen typed for a dash 140 times) is in
+  `book-emend.json`, not `fixes`, since no page was read.
+- **A new emendation row goes at the END of the book's list**: the lock (`book-emend.lock.json`) seals the first N entries
+  by position, so a row inserted before the last sealed one is reported "already in" and never applied.
+
+Re-run after touching: `node .claude/fetch-book.js fdr-fireside-chats-speeches` (cached), check "refix applied 30x … 1x …
+1x … 1x", "29 of 29 emendation(s) fired" and that the import lands on the lock's digest.
