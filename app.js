@@ -42207,6 +42207,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return list[(c && c._tpl) || 0] || list[0];
   }
   // the card's front or back as HTML, or null when the card is a Basic one (which every caller falls back on)
+  /* THE FORMS TABLE COMES RIGHT ABOVE THE EXAMPLE SENTENCES (Dec 2026, on request: "in vocabulary cards, the
+     conjugation tables section should be right above the example sentences"). Every language deck's back ends
+     "In a sentence" fold, then the table fold ("All forms", "Conjugation", "Tenses" — a `{{#Table}}` or
+     `{{#Conjugation}}` section around a `.uc-conj`). The swap is made on the TEMPLATE at render time rather than
+     in ninety deck files and their generators, so a deck a reader downloaded before today is drawn the same way
+     and a regenerated deck cannot bring the old order back. Only a section holding `.uc-conj` moves, and only
+     when it follows `{{#Examples}}`; any other template is returned untouched. */
+  function ucTablesFirst(back) {
+    const s = String(back || "");
+    const ex = s.indexOf("{{#Examples}}");
+    if (ex < 0) return s;
+    const m = /\{\{#(Table|Conjugation)\}\}(?:(?!\{\{\/\1\}\})[\s\S])*?class="uc-conj"[\s\S]*?\{\{\/\1\}\}/.exec(s);
+    if (!m || m.index < ex) return s;
+    const rest = s.slice(0, m.index) + s.slice(m.index + m[0].length);
+    return rest.slice(0, ex) + m[0] + rest.slice(ex);
+  }
   function cardTypeSideHTML(c, side) {
     const t = cardTypeOf(c);
     if (!t) return null;
@@ -42222,7 +42238,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        which is what makes clozeMark behave for them exactly as it always did. */
     const ord = t.cloze ? (((c && c._tpl) || 0) + 1) : 0;
     const front = clozeMark(tplRender(tpl.front, cardTypeFieldGetter(c, null)), false, ord);
-    const html = side === "front" ? front : clozeMark(tplRender(tpl.back, cardTypeFieldGetter(c, front, seen)), true, ord);
+    const html = side === "front" ? front : clozeMark(tplRender(ucTablesFirst(tpl.back), cardTypeFieldGetter(c, front, seen)), true, ord);
     /* A back that renders the front OWNS it, and says so on the wrapper: the study card and the previews all
        keep their own question block above the answer — right for a Basic card, where the answer is a new
        block — and it would otherwise print the word, its part of speech and its blanks a second time under
