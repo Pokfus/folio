@@ -22277,6 +22277,136 @@ const BOOKS = {
     chapters: [1],
   },
 
+  "seneca-falls-declaration": {
+    title: "The Declaration of Sentiments",
+    subtitle: "Woman's Rights Convention, Seneca Falls, July 19–20, 1848",
+    /* THE NAME THE SHELF CAN PRINT, as Jefferson's is for the Declaration it rewrites: Elizabeth Cady Stanton
+       drafted it with Lucretia Mott, Mary Ann M'Clintock, Martha Coffin Wright and Jane Hunt, and the convention
+       amended and adopted it. Wikisource heads its own unsourced copy "Elizabeth Cady Stanton"; the front matter
+       says who else had a hand. */
+    author: "Elizabeth Cady Stanton",
+    /* NO `translator`: written in English, so the run header names the printing. */
+    edition:
+      "History of Woman Suffrage, ed. Elizabeth Cady Stanton, Susan B. Anthony and Matilda Joslyn Gage, vol. I, " +
+      "Charles Mann, Rochester, 1887",
+    written: "1848",
+    year: 1848,
+
+    /* ---------- WHY THIS PRINTING ----------
+       Wikisource's own "Declaration of Sentiments" has NO SCAN, names no printing and is marked 75 per cent
+       (asked of the wiki on 2026-12-03). The convention's own Report (Rochester, 1848, printed at the office of
+       The North Star) is not transcribed there. The scan-backed text is the one Stanton, Anthony and Gage
+       printed in the first volume of the History of Woman Suffrage, chapter IV, printed pp. 70–73 (djvu
+       82–85 of Index:History of Woman Suffrage Volume 1.djvu, Charles Mann's 1887 printing), every page
+       VALIDATED (Progress=T, July 2026). It gives the Declaration, the eleven resolutions with their preamble,
+       and Lucretia Mott's twelfth, each set of resolutions introduced by one line of the History's own
+       narrative, which is kept, because it says who moved them. It does NOT print the hundred signers' names,
+       and none are supplied. THE CUT: one part, from the head "DECLARATION OF SENTIMENTS." (dropped: the tab
+       carries the title) to the end of Mott's resolution; the History's account of the debate that follows on
+       p. 73 goes by a `reFixes` row.
+
+       THE TRANSCRIPTION WAS READ AGAINST THE SCAN (Commons, File:History of Woman Suffrage Volume 1.djvu,
+       pages 82–85 at 1920 px) before it was trusted, validated or not: it departs from the print in thirteen
+       places — a paragraph break set one sentence late (two rows) and two paragraphs run into one, three dashes
+       dropped and two spaced that the page sets close, an opening quotation mark dropped, `arid` for `and`
+       twice, `We Shall`, and Mott's resolution's `Resolved` in roman. Each is a row in `fixes`, the scan the
+       witness for every one. The page's small-capital WHEREAS is given as "Whereas". */
+    rights:
+      "Public domain. The Declaration of Sentiments was adopted at Seneca Falls in 1848, and this printing of " +
+      "it, in the first volume of the History of Woman Suffrage, was made in Rochester in 1887, so neither has " +
+      "been in copyright for a century. The text is the validated Wikisource transcription of that printing, " +
+      "corrected against a scan of the printed page wherever the two differ.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/History_of_Woman_Suffrage/Volume_1/Chapter_4",
+
+    /* THE FRONT MATTER — chapter 0, authored here. The document's content is read off it; the convention's
+       circumstances (the tea at Waterloo, the call in the Seneca County Courier, the M'Clintocks' parlour,
+       James Mott in the chair, the narrow vote on the ninth resolution, Douglass's support, the hundred
+       signers) are the History's own pp. 67–73 and the record every account gives. */
+    about: [
+      "<b>The Declaration of Sentiments</b> is the statement adopted by the first convention in the United " +
+        "States called to discuss the rights of women. It met in the Wesleyan chapel at <b>Seneca Falls</b>, a " +
+        "small mill town in western New York, on 19 and 20 July 1848. The call had gone out only days before, " +
+        "in a notice in the <i>Seneca County Courier</i>, and some three hundred people came.",
+      "The convention was the idea of five women who met over tea at a house near Waterloo, a few miles away: " +
+        "<b>Elizabeth Cady Stanton</b>, who lived in Seneca Falls; the Quaker preacher <b>Lucretia Mott</b>, " +
+        "who was visiting the district, and her sister Martha Coffin Wright; Mary Ann M'Clintock; and Jane " +
+        "Hunt. Stanton and Mott had met in London in 1840, at the World's Anti-Slavery Convention, where the " +
+        "women delegates from America were refused seats. Stanton wrote most of the Declaration, in the " +
+        "M'Clintocks' parlour, and is named as its author on this shelf; the convention discussed it and " +
+        "adopted it with some amendments.",
+      "Its form is borrowed, on purpose. It follows the <i>Declaration of Independence</i> sentence by " +
+        "sentence, and changes the words that matter: <i>We hold these truths to be self-evident: that all men " +
+        "and women are created equal</i>. Where the Declaration of 1776 sets out the wrongs done by King " +
+        "George, this one sets out <i>a history of repeated injuries and usurpations on the part of man toward " +
+        "woman</i>, each beginning <i>He has</i>: that women could not vote, had no say in the laws they lived " +
+        "under, lost their property and their wages to their husbands on marriage, were taxed without " +
+        "representation, were shut out of the colleges, of most profitable work and of the ministry, and were " +
+        "held to a different moral code from men. It ends with a promise to petition, publish and hold more " +
+        "conventions.",
+      "After the Declaration come the convention's <b>resolutions</b>, eleven adopted together and a twelfth " +
+        "moved by Lucretia Mott at the last session. All passed unanimously except the ninth, which said it " +
+        "was the duty of the women of the country to secure their right to the vote. Many who were present " +
+        "feared that demanding the vote would make the whole movement ridiculous. Stanton " +
+        "insisted on it, and <b>Frederick Douglass</b>, the escaped slave and abolitionist editor, who had " +
+        "come from Rochester, argued for it; it was carried by a small majority. The Declaration was signed " +
+        "by a hundred people, sixty-eight women and thirty-two men, and some of them took their names off it " +
+        "when the newspapers began to mock the convention.",
+      "Two weeks later a second convention met in Rochester, and others followed in Ohio, Massachusetts and " +
+        "elsewhere. Stanton spent the rest of her life on the cause, much of it beside Susan B. Anthony. The " +
+        "right the ninth resolution asked for was written into the Constitution by the Nineteenth Amendment " +
+        "in 1920, after Stanton, Mott, Anthony and Douglass were all dead.",
+      "The text here is the one printed in the first volume of the <i>History of Woman Suffrage</i>, which " +
+        "Stanton, Anthony and Matilda Joslyn Gage edited, in its Rochester printing of 1887. It gives the " +
+        "Declaration and all twelve resolutions, with the book's two short lines saying who moved them, but " +
+        "not the names of the signers. The spelling is American (<i>honorable</i>, <i>endeavored</i>). The " +
+        "text comes from Wikisource and was checked line by line against a photograph of the printed pages; " +
+        "where the two disagreed, in thirteen places, the printed page's reading is the one shown.",
+    ],
+
+    page: () => "History of Woman Suffrage/Volume 1/Chapter 4",
+    chapterWord: "Part",
+    titleOf: () => "Declaration of Sentiments",
+    chapters: [1],
+    // printed pp. 70–73: from the head of the Declaration to the end of Mott's resolution (cut by the reFix below)
+    parseText: () => '<pages index="History of Woman Suffrage Volume 1.djvu" from=82 to=85 />\n<references/>',
+    /* p. 85's footnote ("See Appendix.") is on the History's narrative, which the reFix below removes. */
+    dropNotes: true,
+    /* THE DOCUMENTS ARE SET IN SMALLER TYPE than the History's narrative (`{{fs85/s}}`), a `wst-font-size-85` div
+       round each run, which the generic div pass would set as a QUOTATION — the whole Declaration indented as if
+       quoted inside some other book. Here they are the book, so the divs go before anything reads the page. */
+    unwrapDivClass: /^wst-font-size-85$/,
+    // the printed head, centred; the tab carries it
+    dropHeads: [/^DECLARATION OF SENTIMENTS\.?$/],
+    reFixes: [
+      /* THE HISTORY'S ACCOUNT OF THE DEBATE, which follows Mott's resolution on p. 73 ("The only resolution that
+         was not unanimously adopted was the ninth…") and is the editors' narrative of 1881, not the
+         convention's. Everything from its first paragraph to the end of the transcluded page goes. */
+      [/<p>The only resolution that was not unanimously adopted[\s\S]*$/g, "",
+        "the History's narrative after the twelfth resolution, p. 73, cut"],
+      /* …which leaves Mott's resolution, a bare run after the line introducing it, at the very end of the part with
+         no paragraph round it: the `fixes` row on its "Resolved" opens one, and this closes it. */
+      [/(?<=trades, professions, and commerce\.)\n?$/g, "</p>\n", "the twelfth resolution's paragraph, closed"],
+    ],
+    /* THE PRINTED PAGE'S OWN READINGS, every row read off the scan (see above). The left side is the
+       transcription exactly as extracted; each carries enough context to match once. */
+    fixes: [
+      ["the forms to which they were accustomed.</p><p>But when a long train", "the forms to which they were accustomed. But when a long train"],
+      ["to which they are entitled. The history of mankind", "to which they are entitled.</p>\n<p>The history of mankind"],
+      ["degraded men both natives", "degraded men—both natives"],
+      ["civilly dead. He has taken", "civilly dead.</p>\n<p>He has taken"],
+      ["her master the law giving", "her master—the law giving"],
+      ["the happiness of women — the law", "the happiness of women—the law"],
+      ["religious degradation — in view", "religious degradation—in view"],
+      ["We Shall employ agents", "We shall employ agents"],
+      ["conceded to be, that man shall", "conceded to be, that \"man shall"],
+      ["the true arid substantial", "the true and substantial"],
+      ["woman is man's equal was intended", "woman is man's equal—was intended"],
+      ["both in private arid in public", "both in private and in public"],
+      ["\nResolved, That the speedy success", "\n<p><i>Resolved</i>, That the speedy success"],
+    ].map((row) => row.concat("read off the scan of the printed page (Commons, File:History of Woman Suffrage Volume 1.djvu, pp. 82–85)")),
+  },
+
   "federalist-papers": {
     title: "The Federalist Papers",
     // the title page's own words (djvu p. 3), after the name every reader knows the essays by
