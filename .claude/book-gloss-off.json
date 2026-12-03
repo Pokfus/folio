@@ -2305,6 +2305,29 @@
    "offIn": [
    ]
   },
+  "stowe-uncle-toms-cabin": {
+   "off": [
+    ["Starets", "'old Elder Robbins', a preacher whose psalm a slave boy mimics — not the Orthodox elder"],
+    ["Mina_(unit)", "Mina, the woman George's master orders him to take as a wife — not the ancient weight"],
+    ["Bird", "Senator Bird and his wife, who shelter Eliza — not the animal"],
+    ["Onesimus_(Bostonian)", "'the apostle sent back Onesimus to his master' — Paul's Onesimus of the Epistle to Philemon, not the man enslaved in Boston"],
+    ["Zaporozhian_Sich", "'sich' is dialect for 'such' — not the Cossack host"],
+    ["Thar_Desert", "'Thar' is dialect for 'there' — not the desert"],
+    ["Talent_(measurement)", "'talents', a person's abilities — not the ancient weight"],
+    ["Providence", "divine Providence, 'the decrees of Providence' — not the city in Rhode Island"],
+    ["Jim_Crow_laws", "'Jim Crow', the nickname Mr. Shelby gives Harry and a minstrel figure of the 1830s — not the segregation laws, which came later"],
+    ["Flint", "Thomas Flint, an executor who signs a notice of sale — not the stone"],
+    ["Newfoundland_(island)", "'a great Newfoundland', Bruno the dog — the breed, not the island"],
+    ["China", "'China trees', the chinaberry trees of the South — not the country"],
+    ["India", "'India rubber' and 'India Canton crape' — names of materials, not the country"],
+    ["Arabian_Peninsula", "'Arabian jessamines' and Henrique's 'small black Arabian', a horse — names of a plant and a breed"],
+    ["Dog", "'Dog!', Cassy's insult to Legree — not the animal's entry"],
+    ["Earth", "'Earth was past, and earthly pain' at Eva's death — this world, not the planet"],
+    ["Anglo-Saxon_England", "'the Anglo-Saxon' as a race, in George Harris's letter — not the kingdoms of 449–1066"]
+   ],
+   "offIn": [
+   ]
+  },
   "strabo-geography": {
    "off": [
     ["Hipparchus_(son_of_Peisistratus)", "Hipparchus of Nicaea, the astronomer Strabo argues with throughout Books 1–2 — never the son of Peisistratus"],
