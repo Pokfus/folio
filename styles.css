@@ -10215,6 +10215,37 @@ button.rv-week:hover .rvw-day:not(.rvw-heavy):not(.rvw-zero) b{background:color-
 body.night .games-sec .game-tile.done .gt-check, body.night .games-sec .game-tile.won .gt-seal{color:var(--paper);}
 .games-sec .game-tile .gt-check svg, .games-sec .game-tile .gt-seal-face svg{width:12px; height:12px; display:block;}
 .games-sec .game-tile .gt-seal-face{color:inherit; filter:none;}
+/* …AND SINCE DEC 2026 A FINISHED GAME WEARS A FINISHED DECK'S LOOK, NOT A CHIP (on request: "when a minigame has
+   been played, its banner appears with a chip on the right and a highlighted circle on the left. Instead, give them the
+   same completion style (= green hue and checkmark) as completed decks and collections (with a gold variant for
+   perfected games)"). So this is `.active-deck.dk-done` / `.dk-won` transposed back onto the tile: the green or gold
+   (`--gt-accent`, already re-set by `.game-tile.done` / `.won`) washes in from the left at the deck row's 30% (22% at
+   night) and stands in the left bar, the icon takes it with NO disc behind it, and a large faint tick is drawn at the
+   right as a watermark the row is read across — the deck row's own mask, opacity .18 (.30 gold). The pill is gone;
+   its mark is clipped to 1px again rather than hidden, since its aria-label is the only thing that SAYS the state. The
+   rules above stay as the history of the chip; these win by coming later at the same or higher specificity. */
+.games-sec .game-tile.done, .games-sec .game-tile.won{
+  background:linear-gradient(105deg, color-mix(in srgb, var(--gt-accent) 30%, transparent), transparent 64%) var(--card);
+}
+body.night .games-sec .game-tile.done, body.night .games-sec .game-tile.won{
+  background:linear-gradient(105deg, color-mix(in srgb, var(--gt-accent) 22%, transparent), transparent 64%) var(--card);
+}
+.games-sec .game-tile.done .gt-glyph, .games-sec .game-tile.won .gt-glyph{background:none; color:var(--gt-accent);}
+.games-sec .game-tile.done .gt-title, .games-sec .game-tile.won .gt-title{color:color-mix(in srgb, var(--gt-accent) 40%, var(--ink));}
+.games-sec .game-tile.done .gt-check, .games-sec .game-tile.won .gt-seal{
+  position:absolute; width:1px; height:1px; min-width:0; padding:0; border:0; overflow:hidden;
+  clip-path:inset(50%); background:none; box-shadow:none;
+}
+.games-sec .game-tile.done .gt-check::after, .games-sec .game-tile.won .gt-seal::after{content:none;}
+.games-sec .game-tile.done .gt-face::after, .games-sec .game-tile.won .gt-face::after{
+  display:block; content:""; position:absolute; z-index:0; pointer-events:none;
+  left:auto; bottom:auto; right:18px; top:50%; transform:translateY(-50%); width:auto; height:152%; aspect-ratio:1;
+  background:var(--gt-accent); opacity:.18;
+  -webkit-mask:var(--gt-tick) no-repeat center/contain; mask:var(--gt-tick) no-repeat center/contain;
+}
+.games-sec .game-tile.won .gt-face::after{opacity:.30;}
+.games-sec .game-tile.done .gt-glyph, .games-sec .game-tile.won .gt-glyph,
+.games-sec .game-tile.done .gt-body, .games-sec .game-tile.won .gt-body{position:relative; z-index:2; top:auto; right:auto;}
 /* reading beside the week */
 .home-two{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
 /* DESIGN D3 (2026-11-13, on request; docs/mockups/home-week-placement): on a tablet and a desktop the Today / This week box is a row of
