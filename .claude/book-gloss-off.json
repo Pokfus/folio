@@ -3293,6 +3293,35 @@
    "offIn": [
    ]
   },
+  "dream-of-the-red-chamber": {
+   "off": [
+    ["Iron", "the Temple of the Iron Fence (鐵檻寺), a name — not the element"],
+    ["Tao", "Tao the magistrate, Tao Yuanming, named in the chrysanthemum poems — not the Way of Taoism's entry"],
+    ["Water", "always part of a name — the Water Moon Convent — not the compound H2O"],
+    ["Tian_(Chinese_religion)", "a syllable of a play's title, the 'Bei Tien Peng Chun' — not Heaven of Chinese religion"],
+    ["Earth", "the cosmological pair Heaven and Earth in the novel's verse — not the planet"],
+    ["Providence", "the translator's word for heaven's favour — the entry is the city in Rhode Island"],
+    ["Overseer", "part of a eunuch's title, 'Palace Overseer' — not the entry's office"],
+    ["Shang_dynasty", "Ma Shang, grandson of Ma Kui, a name — never the dynasty"],
+    ["Academy", "the Imperial Academy (the Hanlin) — the entry is Plato's"],
+    ["Hades", "the translator's word for the Buddhist underworld — the entry is the Greek god"],
+    ["Yuan_dynasty", "Jia Yuan, the first Duke of Rongguo, and other names carrying the syllable — never the dynasty"],
+    ["Beijing", "Prince Beijing (北靜王), a title — the novel's capital is never named so"],
+    ["Ziying", "Feng Ziying, Baoyu's friend — not the last ruler of Qin"],
+    ["Xia_dynasty", "Mr. Xia, the head eunuch, a surname — never the dynasty"],
+    ["Perception", "the gem and the temple of Spiritual Perception, names — not the entry's faculty"],
+    ["Xining", "Prince Xining, one of the four princes — not the city"],
+    ["Xi'an", "the consort of Prince Xi'an, a title — not the city"],
+    ["Liu_Biao", "Liu Biao, duke of Liguo, grandfather of a mourner at Keqing's funeral — a namesake of the Han warlord"],
+    ["Shang_Yang", "the Wei Yang district (維揚, Yangzhou) — not the Qin reformer"],
+    ["Roman_censor", "the Chinese censors of the Qing court — not Rome's magistrates"],
+    ["Moon", "part of a name, the Water Moon Convent"],
+    ["Cat", "'cat-tail', the plant hung over the doors at the dragon-boat festival — not the animal"],
+    ["Johannes_Gutenberg", "the front matter names Project Gutenberg, not the printer"]
+   ],
+   "offIn": [
+   ]
+  },
   "dubois-souls-of-black-folk": {
    "off": [
     ["Truth", "Truth personified in Lowell's epigraph and in Du Bois's prose — not the entry on truth"],
