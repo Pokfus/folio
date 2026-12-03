@@ -28209,6 +28209,101 @@ const BOOKS = {
     ],
     minChars: 800,   // the Introduction to Book IV is one short page
   },
+
+  "locke-second-treatise": {
+    title: "Second Treatise of Government",
+    subtitle: "An Essay Concerning the True Original, Extent and End of Civil Government",
+    author: "John Locke",
+    /* NO `translator`: written in English. */
+    edition: "Two Treatises of Government, the edition of 1764 (printed for A. Millar and others, London)",
+    /* Published anonymously in London late in 1689, its title page dated 1690. `year` is the earliest year
+       `written` states. */
+    written: "1689",
+    year: 1689,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Locke died in 1704 and the edition is of 1764, so there is no copyright in the text anywhere. THE SOURCE
+       IS PROJECT GUTENBERG EBOOK 7370: the Second Treatise in the text of the 1764 edition (its title page and
+       editor's note are reproduced at the head of the file), typed from C. B. Macpherson's Hackett reprint of
+       that text (1980) with, the transcriber says, none of Macpherson's matter. Wikisource's "Two Treatises of
+       Government (1764)/Book II" is the same edition but carries {{no scan}}, so it is no better witnessed, and
+       has the book on one page (looked at, Dec 2026). Fetched from Gutenberg's pglaf mirror (www.gutenberg.org
+       did not answer the session), which serves the same file at the same path. The First Treatise is not
+       imported. */
+    rights:
+      "Public domain worldwide. John Locke published the Two Treatises of Government in London in 1689 and " +
+      "died in 1704, and this text is the edition of 1764, so it has never been in copyright anywhere since. " +
+      "The text is Project Gutenberg's transcription of the Second Treatise in that edition.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/7370",
+    urls: ["https://gutenberg.pglaf.org/7/3/7/7370/7370-h/7370-h.htm"],
+    layout: "pgchapters",
+    /* the file's divisions and its starred notes are reshaped into James's form first — see `lockePrep` */
+    prep: "locke",
+    chapterHead: /<h3 class="won">([IVX]+)<\/h3>/,
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the dates are the record's. */
+    about: [
+      "<b>The Second Treatise of Government</b> asks where a government's power comes from and when it may be " +
+        "resisted. John Locke begins before government, in the <i>state of nature</i>, where all men are free " +
+        "and equal and bound only by the law of nature, which is reason: <i>no one ought to harm another in his " +
+        "life, health, liberty, or possessions</i>. It is <i>a state of liberty, yet it is not a state of " +
+        "licence</i>; but with no common judge each man must punish wrongs himself, and so men agree to leave " +
+        "it. <i>The great and chief end, therefore, of men’s uniting into commonwealths, and putting themselves " +
+        "under government, is the preservation of their property</i> — by which Locke means their <i>lives, " +
+        "liberties and estates</i>.",
+      "Its most famous chapter is on property. God gave the world to mankind in common, but <i>every man has a " +
+        "property in his own person</i>, and whatever he takes out of the common and has <i>mixed his labour " +
+        "with</i> becomes his own. <i>In the beginning all the world was America</i>, Locke writes: land had " +
+        "no worth until labour improved it, and it was money that let men own more than they could use. The " +
+        "later chapters build the state on consent. No one can be subjected to another's power <i>without his " +
+        "own consent</i>; the majority then acts for the whole; and the legislative, the supreme power, holds it " +
+        "only in trust. Absolute monarchy, Locke argues, <i>is indeed inconsistent with civil society</i>, and " +
+        "the last chapters, on tyranny and the dissolution of government, answer the question <i>Who shall be " +
+        "judge</i> whether rulers have broken that trust: <i>The people shall be judge</i>.",
+      "Locke was born in Somerset in 1632, studied at Christ Church, Oxford, and practised as a physician. As " +
+        "secretary and doctor to the Earl of Shaftesbury, the leader of the opposition to Charles II, he was " +
+        "drawn into the politics of the Exclusion Crisis, and he spent the years 1683–89 in exile in the " +
+        "Netherlands. The Two Treatises were most probably written in the early 1680s, against the defence of " +
+        "absolute royal power in Sir Robert Filmer's <i>Patriarcha</i>, which the First Treatise answers line " +
+        "by line. They appeared without his name after the Revolution of 1688, the same season as his " +
+        "<i>Essay Concerning Human Understanding</i>, and his Preface presents them as a defence of " +
+        "<i>our great restorer, our present King William</i>. He died in 1704.",
+      "The text here is the edition of 1764, whose editor collated it with the three printed in Locke's life " +
+        "and with a copy Locke corrected and gave to Pierre Coste. It is given in its own " +
+        "order: Locke's Preface to the Two Treatises, then the nineteen chapters of the Second, so a tab's " +
+        "number runs one ahead of the chapter's, whose Roman numeral opens each title; chapter I, which the " +
+        "edition prints under the treatise's own title and no other, is titled with it. Locke numbers his " +
+        "paragraphs as sections (<i>Sect. 1.</i> to <i>Sect. 243.</i>) through the whole book, and they are " +
+        "kept, since the Treatise is cited by them. His notes, most of them quotations from Richard Hooker, " +
+        "are kept under their chapters. Words set in capitals stand as the transcription prints them. Not " +
+        "included: the title page, the First Treatise and the contents.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 20 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Preface",
+      "I. An Essay Concerning the True Original, Extent and End of Civil Government",
+      "II. Of the State of Nature",
+      "III. Of the State of War",
+      "IV. Of Slavery",
+      "V. Of Property",
+      "VI. Of Paternal Power",
+      "VII. Of Political or Civil Society",
+      "VIII. Of the Beginning of Political Societies",
+      "IX. Of the Ends of Political Society and Government",
+      "X. Of the Forms of a Common-wealth",
+      "XI. Of the Extent of the Legislative Power",
+      "XII. Of the Legislative, Executive, and Federative Power of the Common-wealth",
+      "XIII. Of the Subordination of the Powers of the Common-wealth",
+      "XIV. Of Prerogative",
+      "XV. Of Paternal, Political, and Despotical Power, Considered Together",
+      "XVI. Of Conquest",
+      "XVII. Of Usurpation",
+      "XVIII. Of Tyranny",
+      "XIX. Of the Dissolution of Government",
+    ][n],
+    minChars: 800,   // chapter X, on the forms of a commonwealth, is two sections
+  },
 };
 
 /* ---------- args ---------- */
@@ -42703,6 +42798,86 @@ function titleCaseHead(t) {
 }
 
 /* ============================================================
+   LOCKE'S SECOND TREATISE — a Gutenberg file reshaped into the `pgchapters` form     (prep: "locke")
+   ============================================================
+   Dec 2026. Gutenberg ebook 7370 is the Second Treatise in the text of the 1764 edition (the "sixth" printing
+   for A. Millar and others, the edition Thomas Hollis saw through the press from Locke's own corrected copy),
+   typed by its transcriber from C. B. Macpherson's Hackett reprint of that text, with nothing of Macpherson's.
+   It is one `<div class="chapter">` per division, headed by an `<h2>` ("PREFACE", "CHAPTER. I." … "CHAPTER.
+   XIX."), each chapter's title an `<h3>`, and no notes. This rewrites it into the shape `extractPgChapters`
+   reads, every step counted and throwing on a mismatch:
+   · TWENTY DIVISIONS: Locke's Preface to the Two Treatises (which is about both, and is the book's only preface)
+     and the nineteen chapters, each opened by `<hr class="chap" />` and a sequential `<h3 class="won">` numeral.
+     The chapter `<h2>`s are read as a run I..XIX before they go; the empty "Book II" division goes.
+   · THE TITLES are dropped (the tab names a chapter, from `titleOf`); chapter I's `<h3>` is the treatise's own
+     title, "An Essay Concerning the True Original, Extent and End of Civil Government", which the 1764 edition
+     prints above chapter I in place of a chapter title. "FINIS." goes.
+   · THE QUOTATIONS (Hooker, and the others) are `<div class="blockquot">`, made `<blockquote>`; three lines of Juvenal
+     in chapter XIX are a borderless table, a row to a line, made one quotation with its lines kept.
+   · THE NOTES are ten, eight of them quotations from Hooker's Ecclesiastical Polity and one the 1764 editor's
+     reading from another copy Locke corrected: a star (two for a second note in one place) after a word, the
+     note as the next paragraph in round brackets. Each becomes a note under its chapter.
+   · THE SECTION NUMBERS are Locke's, printed "Sect. 1." at the head of a paragraph, and stay as the edition prints
+     them; they are counted (1–243, two misprinted "Sect, 10." and "Sec. 219.", which book-emend.json puts right). */
+function lockePrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("locke: expected " + n + " " + what + ", found " + k); };
+  const ENT = { rsquo: "’", lsquo: "‘", ldquo: "“", rdquo: "”", mdash: "—" };
+  h = h.replace(/&([A-Za-z0-9]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("locke: an entity the prep does not know: " + w);
+    return w;
+  });
+  const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
+  if (s0 < 0 || e0 < 0) throw new Error("locke: Gutenberg's START and END lines are missing");
+  let b = h.slice(s0, e0);
+  want("Preface heads", 1, /<h2>PREFACE<\/h2>/g);
+  want("Book II heads", 1, /<div class="chapter">\s*<h2>Book II<\/h2>\s*<\/div><!--end chapter-->/g);
+  want("chapter heads", 19, /<h2><a id="CHAPTER_[IVX]+"><\/a>CHAPTER\. [IVX]+\.<\/h2>/g);
+  want("quotations", 6, /<div class="blockquot">/g);
+  want("section numbers", 243, /<p>\s*Sect?[.,] \d+\./g);
+  b = b.replace(/<div class="chapter">\s*<h2>Book II<\/h2>\s*<\/div><!--end chapter-->/, "");
+  let k = 0;
+  const mark = () => '<hr class="chap" />\n<h3 class="won">' + toRoman(++k) + "</h3>\n";
+  b = b.replace(/<h2>PREFACE<\/h2>/, () => mark());
+  b = b.replace(/<h2><a id="CHAPTER_([IVX]+)"><\/a>CHAPTER\. ([IVX]+)\.<\/h2>\s*<h3>[\s\S]*?<\/h3>/g, (w, a, r) => {
+    if (a !== r || r !== toRoman(k)) throw new Error("locke: chapter " + k + " is headed " + r);
+    return mark();
+  });
+  if (k !== 20) throw new Error("locke: " + k + " divisions marked, 20 expected");
+  want("FINIS lines", 1, /<h3>FINIS\.<\/h3>/g);
+  b = b.replace(/<h3>FINIS\.<\/h3>/, "");
+  b = b.replace(/<div class="blockquot">([\s\S]*?)<\/div>/g, "<blockquote>$1</blockquote>");
+  /* Juvenal's three lines (chapter XIX) are a borderless table, a row to a line */
+  want("verse tables", 1, /<table style="border: none;[^"]*">[\s\S]*?<\/table>/g);
+  b = b.replace(/<table style="border: none;[^"]*">([\s\S]*?)<\/table>/, (w, rows) =>
+    "<blockquote><p>" + [...rows.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((m) => m[1].replace(/<\/?span[^>]*>/g, "").replace(/\s+/g, " ").trim()).join("<br>") + "</p></blockquote>");
+  b = b.replace(/<div class="chapter">|<\/div><!--end chapter-->/g, "");
+  /* the notes: a star (or two) in the text, and the note as the paragraph after it, "(*It is no improbable
+     opinion …)". Each note goes to the EARLIEST open marker with its own number of stars, in James's anchor form. */
+  const at0 = b.indexOf('<h3 class="won">I</h3>');
+  let body = b.slice(at0), n = 0;
+  const open = [];
+  body = body.replace(/<p>\s*\((\*+)([\s\S]*?)<\/p>|(\*+)/g, (w, ns, text, ms) => {
+    if (ms) { open.push({ stars: ms.length, id: "@@LM" + open.length + "@@" }); return open[open.length - 1].id; }
+    const i = open.findIndex((x) => x.stars === ns.length && !x.n);
+    if (i < 0) throw new Error("locke: a note no marker opens: " + text.slice(0, 60));
+    open[i].n = ++n;
+    return '<div class="footnote"><a id="Footnote_' + n + "_" + n + '"></a><a href="#FNanchor_' + n + "_" + n +
+      '"><span class="label">[' + n + "]</span></a><p>" + text.trim().replace(/\)\s*$/, "") + "</p></div>";
+  });
+  for (const x of open) {
+    if (!x.n) throw new Error("locke: a marker no note answers");
+    body = body.replace(x.id, '<a href="#Footnote_' + x.n + "_" + x.n + '" class="fnanchor">[' + x.n + "]</a>");
+  }
+  if (n !== 10) throw new Error("locke: " + n + " notes, 10 expected");
+  b = b.slice(0, at0) + body;
+  if (/<h[1-6]\b/.test(b.slice(b.indexOf('<h3 class="won">I</h3>') + 20).replace(/<h3 class="won">[IVX]+<\/h3>/g, "")))
+    warn("locke: a head is left inside the text");
+  return h.slice(0, s0) + b + '<hr class="chap" />\n' + h.slice(e0);
+}
+
+/* ============================================================
    A GUTENBERG HTML EDITION WITH ITS NOTES COLLECTED AT THE END     (layout: "pglinknote")
    ============================================================
    Nov 2026, adding Darwin's The Expression of the Emotions in Man and Animals (Gutenberg ebook 1227).
@@ -47097,7 +47272,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +

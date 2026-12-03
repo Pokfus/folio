@@ -3664,3 +3664,25 @@ mismatch:
 Re-run after touching: `node .claude/fetch-book.js smith-wealth-of-nations` (reads the cache; check "36 divisions, 75
 notes (78 markers …), 53 head(s) inside a chapter, 13 table(s) kept … 403 printed page mark(s)" and no warnings). The
 shipped words (379,230) should stay close to ebook 3300's ~383,500, which includes Gutenberg's licence.
+
+## `prep: "locke"` — one Gutenberg file of `<div class="chapter">`s and starred notes, reshaped into the `pgchapters` form (Dec 2026, the Second Treatise)
+
+Gutenberg ebook 7370 is the Second Treatise in the text of the 1764 edition (its title page and editor's note head the
+file), typed from Macpherson's Hackett reprint with nothing of his. Wikisource's "Two Treatises of Government
+(1764)/Book II" is the same edition with `{{no scan}}`, on one page, so it is no better witnessed. www.gutenberg.org did
+not answer; the file is read from `gutenberg.pglaf.org`. `lockePrep` rewrites it for `extractPgChapters`, and every
+count throws on a mismatch:
+- **20 divisions**: Locke's Preface to the Two Treatises and the 19 chapter `<h2>`s ("CHAPTER. I."), read as a run
+  I..XIX; each gets a `<hr class="chap">` and a sequential `<h3 class="won">` numeral, and the chapter's `<h3>` title goes
+  with its head (the tab names it, from `titleOf`). Chapter I's `<h3>` is the treatise's own title, which the edition
+  prints over chapter I in place of a chapter title; `titleOf` uses it. The empty "Book II" division and "FINIS." go;
+  a closing rule is put before Gutenberg's END line.
+- **10 notes**, eight of them Hooker: a star after a word (two stars for a second note in one place) and the note as
+  the next paragraph, `(*…)`. Each note goes to the earliest open marker with its own number of stars, in James's anchor
+  form, and lands under its chapter.
+- **6 quotations** are `<div class="blockquot">`, made `<blockquote>`; Juvenal's three lines (chapter XIX) are a
+  borderless table, made one quotation, a row to a line. The 243 "Sect. N." paragraph numbers stay as
+  printed (two misprints, "Sect, 10." and "Sec. 219.", are emendation rows).
+
+Re-run after touching: `node .claude/fetch-book.js locke-second-treatise` (reads the cache; check "20 divisions, 10 notes
+(10 markers …)" and no warnings), then `node .claude/book-emend.js --apply locke-second-treatise`.

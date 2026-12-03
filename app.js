@@ -13561,6 +13561,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (the dusky rose first taken here was Ashoka's, placed the same day): this deep wine stands 12.4 from its nearest,
      Wu Cheng'en, and reads 7.13:1 on the tightest light paper. */
   "Adam Smith": "#720039",
+  /* Dec 2026, adding the Second Treatise of Government: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on
+     all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 109 inks
+     above: this slate violet stands 12.3 from its nearest, Pausanias, and reads 6.95:1 on the tightest light paper. */
+  "John Locke": "#393651",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19732,6 +19736,33 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 4, label: "Book IV", note: "The Introduction, chapters I–IX and the Appendix — the mercantile system, bounties, colonies, the French economists" },
         { n: 5, label: "Book V", note: "Chapters I–III — the revenue of the sovereign: defence, justice, public works, education, taxes and public debts" },
       ],
+    },
+    {
+      id: "locke-second-treatise",
+      title: "Second Treatise of Government",
+      subtitle: "An Essay Concerning the True Original, Extent and End of Civil Government",
+      author: "John Locke",
+      written: "1689",
+      year: 1689,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "Two Treatises of Government, the edition of 1764 (printed for A. Millar and others, London)",
+      /* No limit to state: published in 1689, its author dead since 1704, this text the edition of 1764. Gutenberg's
+         ebook 7370; Wikisource's copy of the same edition has no scan. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. John Locke published the Two Treatises of Government in London in 1689 and " +
+        "died in 1704, and this text is the edition of 1764, so it has never been in copyright anywhere since. " +
+        "The text is Project Gutenberg's transcription of the Second Treatise in that edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/7370",
+      /* NO `origLang`: the book is English. Twenty sections — Locke's Preface to the Two Treatises, then the
+         nineteen chapters of the Second — so a tab's number runs one ahead of the chapter's, whose Roman numeral
+         opens each title. */
+      chapterWord: "Section",
+      count: 20,
+      total: 20,
     },
   ];
   const BOOK_BY_ID = {};
