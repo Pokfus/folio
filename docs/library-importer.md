@@ -3984,3 +3984,31 @@ needs no layout; `page(n)` keeps the wiki's spelling ("…What I Lived for"), `t
 Re-run after touching: `node .claude/fetch-book.js thoreau-walden` (a dropHeads change needs `--force`, 18 fetches);
 check 18 chapters, 0 notes, 9 refixes applied 1x each, 6 tables in chapter 1, no blockquote holding a chapter's title,
 and about 106,500 words.
+
+## `dropScores` — the bars of music in a scan-backed transclusion (Dec 2026, The Souls of Black Folk)
+
+`The Souls of Black Folk (2nd ed)` on Wikisource is the validated transclusion of `Index:The Souls of Black Folk (2nd
+ed).djvu` (McClurg, Chicago, June 1903), one subpage per section (`/The Forethought`, `/Chapter 1`–`/Chapter 14`,
+`/The After-thought`), so the entry needs no layout; titles are the contents page's. The first edition is on Wikisource
+only as an outside scan link. Public domain in the United States; Du Bois died in 1963, so the rights line states the
+life-plus-seventy limit (2034), as the Art of War's does. What it needed:
+- **`dropScores: true`** (new, in `cleanBody`, beside `dropFigures`): every chapter opens on a bar of a Sorrow Song set
+  with `<score>`, which renders as a `mw-ext-score` div whose picture's `alt` is the LilyPond source. The tag strip cannot
+  read an `alt` full of `<<` and `>>`: the notes came through as a garbage line and the player as "Audio playback is not
+  supported". The div goes whole (balanced, counted: "18 bar(s) of music dropped"). A bar with a `\addlyrics` /
+  `\lyricsto` block leaves its words as an italic verse block, syllables joined, unless the transcription types the same
+  words straight after it (three of XIV's four inner bars keep words; "My soul wants something that's new" does not).
+  Two joins are corrected by `reFixes` ("travel ler", "shallabe").
+- **`dropHeads`** takes the centred heads (the numeral over the title in capitals; chapter I's under the half-title).
+  `reFixes`: two epigraphs' rows of asterisks (they arrive as `&#42;`), the Forethought's signature and the After-thought's
+  closing "THE END", each a block that is not a quotation.
+- **Witnesses**: Project Gutenberg 408 is the text of Du Bois's 1953 revision ("Russian Jew" → "a foreigner"), so it is a
+  witness for slips only, never wording; archive.org `soulsblackfolke01boisgoog` (the first edition's OCR) settled the
+  real-word cases ("cajoling and lying", "Too bad", "this my book"). It also prints "half-maze", "Throughout history" and
+  "wide-hailed" as OCR, so the first two stand; the third is emended. 18 rows in `book-emend.json`; 27 glossary
+  switch-offs in `book-gloss-off.json` (Corinth and Cairo are the Mississippi and Illinois towns, Savannah the city,
+  Salem the soldier Salem Poor, and so on).
+
+`dropScores` counts only on a fetch: a cached run re-applies `fixes`/`reFixes`, not `cleanBody`. Re-run after touching:
+`node .claude/fetch-book.js dubois-souls-of-black-folk --force` (16 fetches), check 16 sections, "18 bar(s) of music
+dropped, the words of 3 kept", every refix applied, "18 of 18 emendation(s) fired" and the lock's digest.

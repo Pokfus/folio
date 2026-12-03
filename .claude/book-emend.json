@@ -4895,5 +4895,25 @@
  "thoreau-walden": [
   {"ch":6,"in":"text","from":"though perhaps lie has not read","to":"though perhaps he has not read","kind":"scan misreading","why":"he read as lie; 'lie has' cannot be meant (the subject is the man of the sentence before)"},
   {"ch":18,"in":"text","from":"Plus habet hie vitæ","to":"Plus habet hic vitæ","kind":"typo","why":"'hie' is no Latin word here; Claudian's line (De sene Veronensi) answers 'hic … ille'"}
+ ],
+ "dubois-souls-of-black-folk": [
+  {"ch":2,"in":"text","from":"shut out from their worn by a vast veil","to":"shut out from their world by a vast veil","kind":"scan misreading","why":"a letter lost; 'their worn by a vast veil' cannot be meant; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'their world'"},
+  {"ch":3,"in":"text","from":"and the_Negro. Some","to":"and the Negro. Some","kind":"typo","why":"an underscore typed for a space"},
+  {"ch":3,"in":"text","from":"was not wholly wrog;","to":"was not wholly wrong;","kind":"typo","why":"a letter dropped; non-word"},
+  {"ch":3,"in":"text","from":"conspicuous position, w as naturally","to":"conspicuous position, was naturally","kind":"typo","why":"a space inside a word; non-word"},
+  {"ch":7,"in":"text","from":"Civil War. Prom the close of the war","to":"Civil War. From the close of the war","kind":"scan misreading","why":"F read as P; non-word"},
+  {"ch":8,"in":"text","from":"buzzed. T hen came a change","to":"buzzed. Then came a change","kind":"typo","why":"a space inside a word; non-word"},
+  {"ch":8,"in":"text","from":"disgorges it self up on the place","to":"disgorges itself upon the place","kind":"typo","why":"two spaces inside two words"},
+  {"ch":8,"in":"text","from":"Bolton estate. Alter the war","to":"Bolton estate. After the war","kind":"scan misreading","why":"f read as l; 'Alter the war it was for many years worked' cannot be meant"},
+  {"ch":8,"in":"text","from":"the low wide-hailed \"big house,\"","to":"the low wide-halled \"big house,\"","kind":"scan misreading","why":"l read as i; 'wide-hailed' is no word, a big house of wide halls"},
+  {"ch":11,"in":"text","from":"the (to them) all-imporfcant question","to":"the (to them) all-important question","kind":"scan misreading","why":"t read as f and c; non-word"},
+  {"ch":11,"in":"text","from":"flattery, of cajoling and dying.","to":"flattery, of cajoling and lying.","kind":"scan misreading","why":"l read as d; 'deception and flattery, of cajoling and dying' cannot be meant; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'cajoling and lying'"},
+  {"ch":12,"in":"text","from":"away from the hard- voiced city","to":"away from the hard-voiced city","kind":"line-break hyphen","why":"a space left after a hyphen; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'hard-voiced'"},
+  {"ch":14,"in":"text","from":"beside his re-\nserved orchestra chairs","to":"beside his reserved orchestra chairs","kind":"line-break hyphen","why":"a line break left inside the word (it prints as 're- served')"},
+  {"ch":14,"in":"text","from":"we 'll try you awhile. Good -morning.","to":"we 'll try you awhile. Good-morning.","kind":"typo","why":"a space before a hyphen; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'Good-morning'"},
+  {"ch":14,"in":"text","from":"never left it again. When he game back","to":"never left it again. When he came back","kind":"scan misreading","why":"c read as g; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'came back'"},
+  {"ch":14,"in":"text","from":"reflectively, \"Too had, too bad","to":"reflectively, \"Too bad, too bad","kind":"scan misreading","why":"b read as h; the phrase is repeated; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'Too bad, too bad'"},
+  {"ch":16,"in":"text","from":"vouchsafe that this my hook fall not","to":"vouchsafe that this my book fall not","kind":"scan misreading","why":"b read as h; 'this my hook' cannot be meant; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'this my book'"},
+  {"ch":3,"in":"text","from":"The~annals of this Ninth Crusade","to":"The annals of this Ninth Crusade","kind":"typo","why":"a tilde typed for a space"}
  ]
 }

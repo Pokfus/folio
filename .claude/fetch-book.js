@@ -26971,6 +26971,116 @@ const BOOKS = {
       [/<blockquote><br>\n/g, "<blockquote>\n", "I: a block opening on a blank line"],
     ],
   },
+  "dubois-souls-of-black-folk": {
+    title: "The Souls of Black Folk",
+    // the title page's own line under the title
+    subtitle: "Essays and Sketches",
+    author: "W. E. B. Du Bois",
+    /* NO `translator`: written in English. */
+    edition: "The second edition, A. C. McClurg & Co., Chicago, 1903",
+    written: "1897–1903",
+    year: 1897,
+    /* ---------- THE LICENCE, AND A LIMIT TO STATE ----------
+       Published in Chicago on 18 April 1903 (the copyright page: "Published April 18, 1903 / Second edition June 1,
+       1903"), so it is public domain in the United States. Du Bois died in Accra on 27 August 1963: where the term is
+       the author's life plus seventy years the book stays in copyright until the end of 2033, and the rights line
+       says so, as the Art of War's does for Giles. The transcription is Wikisource's `The Souls of Black Folk (2nd ed)`,
+       the transclusion of `Index:The Souls of Black Folk (2nd ed).djvu`, and VALIDATED (Progress=V; every page of the
+       sixteen sections fetched carries `data-page-quality="4"`). The first edition is on Wikisource only as a link to
+       an outside scan. Sixteen sections — the Forethought, the fourteen chapters and the After-thought — so a tab's
+       number runs one ahead of the chapter's. No notes in the printing. */
+    rights:
+      "Public domain in the United States: W. E. B. Du Bois published The Souls of Black Folk in Chicago in 1903. " +
+      "He died in 1963, so where the term is the author's life plus seventy years the book remains in copyright " +
+      "until 2034. The text is the validated Wikisource transcription of the second edition (June 1903), from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/The_Souls_of_Black_Folk_(2nd_ed)",
+
+    /* THE FRONT MATTER — chapter 0. What each chapter does is read off this text and its Forethought; the magazines
+       are the Forethought's list; the dedication is the printed page's (djvu page 11). Du Bois's life is the part every
+       account agrees on. The changes he made for the edition of 1953 are seen in Project Gutenberg 408, which carries
+       them (the Russian Jew of VII becomes "a foreigner"); they are named only in general. */
+    about: [
+      "<b>The Souls of Black Folk: Essays and Sketches</b> is a book of fourteen essays on the lives of Black " +
+        "Americans forty years after emancipation, by the historian and sociologist W. E. B. Du Bois, published in " +
+        "Chicago in April 1903. Its Forethought states the theme in a sentence much quoted since: " +
+        "<i>the problem of the Twentieth Century is the problem of the color-line</i>. Several of the essays had " +
+        "appeared in magazines, among them <i>The Atlantic Monthly</i>, and were revised and extended for the book.",
+      "The first chapter gives the book its two great images: the <i>Veil</i> that divides Black and white America, " +
+        "and the <i>double-consciousness</i> of living behind it, <i>this sense of always looking at one's self " +
+        "through the eyes of others</i>. Then come the history of the Freedmen's Bureau after the Civil War, and " +
+        "<i>Of Mr. Booker T. Washington and Others</i>, which praises Washington's work and rejects his bargain, set out in a speech at Atlanta in 1895, of industrial " +
+        "training and silence on civil and political rights. Du Bois remembers a summer teaching in a country " +
+        "school in Tennessee while a student at Fisk University, warns Atlanta against the worship of money, and " +
+        "argues that Black Americans need colleges as well as trade schools.",
+      "Two chapters travel through Dougherty County in the Black Belt of Georgia, among the sharecroppers of the " +
+        "cotton country; one weighs the relations of Black and white in the South. Then, in his own words, he steps " +
+        "within the Veil: the Black church and its music, the death of his infant son, a portrait of the priest " +
+        "Alexander Crummell, a short story, <i>Of the Coming of John</i>, and a last chapter on the spirituals he " +
+        "calls the Sorrow Songs, <i>the only American music which welled up from black souls in the dark past</i>. " +
+        "Every chapter opens on a verse epigraph and a bar of one of those songs. The book is dedicated <i>To " +
+        "Burghardt and Yolande, the Lost and the Found</i>, his son and his daughter.",
+      "Du Bois was born in Great Barrington, Massachusetts, in 1868. He studied at Fisk and at Harvard, where in 1895 " +
+        "he became the first Black American to take a doctorate, and he wrote this book as a professor at Atlanta " +
+        "University. In 1905 he helped to found the Niagara Movement, and in 1909 the National Association for the " +
+        "Advancement of Colored People, whose magazine, <i>The Crisis</i>, he edited from 1910 to 1934. He moved to " +
+        "Ghana in 1961 and died in Accra on 27 August 1963, the day before the March on Washington.",
+      "The text here is the second edition, printed by A. C. McClurg & Co. of Chicago on 1 June 1903, six weeks after " +
+        "the first, in its own spelling (<i>color</i>, <i>coöperation</i>, <i>to-day</i>). It is given in the book's " +
+        "own order: the Forethought, the fourteen chapters and a closing prayer, the After-thought, so a tab's " +
+        "number runs one ahead of the chapter's. A few passages Du Bois changed for an edition of 1953 stand here as " +
+        "he first printed them. The book's language is that of 1903, including <i>Negro</i> throughout and, in the " +
+        "mouths of white Southerners, a slur. Not included: the title page, the dedication, the contents and the " +
+        "music, a bar of which stands before each chapter in print; where one of the four bars inside the last " +
+        "chapter has words, the words are given.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 16 }, (_, i) => i + 1),
+    page: (n) => "The Souls of Black Folk (2nd ed)/" +
+      (n === 1 ? "The Forethought" : n === 16 ? "The After-thought" : "Chapter " + (n - 1)),
+    // the contents page, "Herein is Written" (small capitals there; the case is the printing's own)
+    titleOf: (n) => n === 1 ? "The Forethought" : n === 16 ? "The After-thought" : toRoman(n - 1) + ". " + [
+      "Of Our Spiritual Strivings",
+      "Of the Dawn of Freedom",
+      "Of Mr. Booker T. Washington and Others",
+      "Of the Meaning of Progress",
+      "Of the Wings of Atalanta",
+      "Of the Training of Black Men",
+      "Of the Black Belt",
+      "Of the Quest of the Golden Fleece",
+      "Of the Sons of Master and Man",
+      "Of the Faith of the Fathers",
+      "Of the Passing of the First-Born",
+      "Of Alexander Crummell",
+      "Of the Coming of John",
+      "Of the Sorrow Songs",
+    ][n - 2],
+    // the After-thought is one printed page
+    minChars: 500,
+    /* The printed head of every section, which the tab already says: the Forethought's and the After-thought's
+       title, and each chapter's numeral over its title in capitals (chapter I's under the half-title "THE SOULS OF
+       BLACK FOLK"). One centred block each. */
+    dropHeads: [/^The Forethought$/, /^THE AFTER-THOUGHT$/, /^(?:THE SOULS OF BLACK FOLK )?[IVX]+ OF [A-Z][A-Z. -]+$/],
+    /* THE BAR OF A SORROW SONG under every chapter's epigraph, and four more inside chapter XIV: see `dropScores` in
+       cleanBody (the words of a bar that has them are kept). The front matter says the music is not reproduced. */
+    dropScores: true,
+    reFixes: [
+      /* Two epigraphs (III's Byron, X's Fiona Macleod) mark lines left out with a row of asterisks, typed on a line of
+         its own with no break either side, so it ran into the verse. */
+      [/(?<!<br>)\n((?:&#42;|\*){8})\n/g, "<br>\n$1<br>\n", "an epigraph's row of asterisks, on a line of its own"],
+      /* The After-thought's prayer ends on the book's last words, "THE END", set as a small centred line under it:
+         a block, i.e. a quotation, which it is not. */
+      [/<blockquote>\n<p><i>THE END<\/i><\/p>\n<\/blockquote>\s*$/g, "<p><i>THE END</i></p>", "the After-thought's closing line"],
+      // the Forethought's signature, a right-aligned line: a block, i.e. a quotation, which it is not
+      [/<blockquote>\n<p>W\. E\. B\. Du B\.<\/p>\n<\/blockquote>\n/g, "<p>W. E. B. Du B.</p>\n", "the Forethought's signature"],
+      /* THE WORDS OF TWO OF XIV's BARS, as `dropScores` joined their syllables. In the last, "traveller" is set
+         "trav -- el ler" twice and "trav el ler" once (a syllable mark left out of the LilyPond, two out of the
+         third), so the joiner made "travel ler" and "trav el ler". In "Poor Rosy", "shall -- a -- be" is three
+         syllables of one sung phrase, which the joiner ran together; the hyphens are kept as the score sets them. */
+      [/\btrav ?el ler\b/g, "traveller", "XIV: the last bar's words, a syllable mark missing in its LilyPond"],
+      [/Heav'n shallabe my home/g, "Heav'n shall-a-be my home", "XIV: Poor Rosy's words, three syllables run together"],
+    ],
+  },
   "lewis-clark-journals": {
     title: "The Journals of Lewis and Clark",
     subtitle: "1804–1806",
@@ -32278,6 +32388,37 @@ function cleanBody(h, noteIds, book, warn) {
   if (book && book.dropFigures) {
     b = b.replace(/<figure\b[\s\S]*?<\/figure>/g, () => { FIGS_DROPPED++; return ""; });
   }
+  /* A BAR OF MUSIC SET IN THE TEXT (Dec 2026, The Souls of Black Folk, which heads every chapter with a phrase of a
+     Sorrow Song). Wikisource sets it with `<score>`, which renders as a `mw-ext-score` div holding a picture whose
+     `alt` is the LilyPond source and an audio player. The tag strip cannot read an `alt` full of `<<` and `>>`: the
+     notes came through as a line of garbage and the player as the sentence "Audio playback is not supported". The
+     Library is text only, so the whole div goes, balanced, counted; gated per book. A bar that carries WORDS (the
+     LilyPond `\addlyrics` / `\lyricsto` block: three of the four bars inside chapter XIV, whose words the printed page
+     sets under the notes and nowhere else) leaves its words behind as an italic verse block, the syllables joined
+     ("ba -- na" → "bana", `_` a space, `__` an extender); where the transcription already types the same words
+     straight after the bar (XIV's "My soul wants something that's new"), nothing is left. */
+  if (book && book.dropScores) {
+    const unesc = (t) => t.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+    const norm = (t) => t.replace(/<[^>]*>/g, " ").replace(/&#?\w+;/g, " ").replace(/[^A-Za-z']+/g, " ").trim().toLowerCase();
+    for (let k = 0; k < 1000; k++) {
+      const i = b.search(/<div class="[^"]*\bmw-ext-score\b/);
+      if (i < 0) break;
+      const end = blockEnd(b, i, "div");
+      if (end < 0) { if (warn) warn("an unclosed mw-ext-score div left in place"); break; }
+      const alt = /\balt="([^"]*)"/.exec(b.slice(i, end));
+      const ly = alt ? /\\(?:addlyrics|lyricsto\s*"?\w*"?)\s*\{([^}]*)\}/.exec(unesc(alt[1])) : null;
+      let keep = "";
+      if (ly) {
+        const words = ly[1].replace(/\s__(?=\s|$)/g, " ").replace(/\s*--\s*/g, "").replace(/_/g, " ").replace(/\s+/g, " ").trim();
+        if (words && !norm(b.slice(end, end + 600)).startsWith(norm(words))) {
+          keep = "\n<blockquote>\n<p><i>" + words + "</i></p>\n</blockquote>\n";
+          SCORE_WORDS_KEPT++;
+        }
+      }
+      b = b.slice(0, i) + keep + b.slice(end);
+      SCORES_DROPPED++;
+    }
+  }
   /* A WOODCUT SET IN THE TEXT (Dec 2026, The Descent of Man, 78 of them). Wikisource's `{{FreedImg}}` wraps the
      picture AND its printed caption ("Fig. 10. Taphroderes distortus…") in one `wst-freedimg` div or span, set
      where the engraving interrupted the page — mid-sentence as often as not. `dropFigures` cannot see it (no
@@ -33115,6 +33256,7 @@ function applyGlyphs(h) {
 const FIX_HITS = Object.create(null);
 // the figures `dropFigures` removed, printed at the end of a run
 let FIGS_DROPPED = 0;
+let SCORES_DROPPED = 0, SCORE_WORDS_KEPT = 0;
 function applyFixes(h) {
   if (!BOOK || !BOOK.fixes) return h;
   for (const [from, to] of BOOK.fixes) {
@@ -52670,6 +52812,8 @@ function writeEnglish(chapters, warnings) {
     console.log("  " + FIGS_DROPPED + " figure(s) dropped");
     if (!FIGS_DROPPED) warnings.push("dropFigures is declared and no figure was found");
   }
+  // counted only on a fetch: a cached run re-applies fixes/reFixes, not cleanBody
+  if (BOOK.dropScores) console.log("  " + SCORES_DROPPED + " bar(s) of music dropped, the words of " + SCORE_WORDS_KEPT + " kept");
   /* WHAT THE ESCAPED-TAG RULE TOOK OUT, named rather than counted (Sep 2026, batch E45). It is the
      one pass in this file that removes text from every book on the shelf without a row in any entry
      declaring it, so a run that removes something must say what: eight tags in three books when it
