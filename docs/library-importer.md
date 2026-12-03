@@ -4034,3 +4034,28 @@ cells**. Kept nested they did not line up row for row (the climate table, first 
 Counted on every run (`JEFF`). Re-run after touching: `node .claude/fetch-book.js jefferson-notes-virginia --force
 --skip-original` (29 fetches) and check `jefferson: {"tables":34,"zipped":2,"spacers":8,"flattened":45,"stacked":4,
 "nested":1,"lines":10,"braces":56,"markers":9}`.
+
+## `layout: "joly"` and `original.dropZwsp` — two plain-text volumes, and a scan-backed Chinese column (Dec 2026, Dream of the Red Chamber)
+
+Joly's translation (chapters 1–56, all he published) is two Gutenberg plain-text files, read as one book by
+`extractJoly`: Book I (9603) exists only as 8-bit Latin-1, Book II (9604) as UTF-8, so `urls` gives each its own
+`charset`; both come from Gutenberg's own archive host (gutenberg.pglaf.org — www.gutenberg.org was down on the day).
+- **The cuts are the "CHAPTER N." lines**, numerals checked I..LVI across both files (XXVII has no stop). The text runs
+  from the first head to "END OF BOOK"; the preface, errata lists (already applied by Distributed Proofreaders) and
+  transcribers' notes are left behind.
+- **The indented lines under a head are Joly's argument** (the chapter's printed couplet) and become the tab's title.
+  Chapter XXV sets it flush left — declared in `flushArgs: [25]`, not guessed.
+- **Every other indented block is verse**; a line indented 3+ deeper, or opening lower-case, continues the line above
+  (Book II wraps some sixty long verse lines at the block's own indent).
+- **Pinyin**: 648 `roman` rows, made by a scratch pass that converted every run of capitalised Wade-Giles syllables and
+  kept a row only where the converted syllables stand in the Cheng Jia Chinese of a chapter the name is in (pinyin-pro,
+  every reading of each character); rows that failed were dropped unless looked up by hand (those carry the characters
+  as their note). `titlesCorrected: true` — the titles are read off the corrected raw.
+- **The Chinese is the Cheng Jia printing of 1791** (`紅樓夢（程甲本）/一` …), whose chapter titles Joly's arguments
+  translate (the Gengchen-based `紅樓夢` on the same wiki divides 17/18 differently). `sections: "whole"` puts one
+  marker on each side. The scan-backed pages set a zero-width space at every page join (642 in 56 chapters), often
+  followed by a newline that draws as a space in Chinese: `original.dropZwsp` removes both, and a paragraph's leading
+  `<br>`. `originalChapter` already drops the 125 variant tooltips.
+
+Re-run after touching: `node .claude/fetch-book.js dream-of-the-red-chamber` (cached), check "56 chapters from 2 files",
+"373 wrapped line(s) joined", "648 of 648 declared names", no warning, and "2 of 2 emendation(s) fired".

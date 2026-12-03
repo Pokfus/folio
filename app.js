@@ -13688,6 +13688,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (Gandhi, Douglass, Lincoln, Paine, Tocqueville, Locke, Stowe, Jacobs, Sinclair, Riis, Stanton, Grant): this
      brick brown stands 12.2 from its nearest, Rousseau, 19.1 from Riis, 23.1 from Sinclair, and reads 4.52:1. */
   "Henry David Thoreau": "#8A4E45",
+  /* Dec 2026, adding the Dream of the Red Chamber: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on
+     #DAD8CF and #CBC9BF), maximising the CIE76 distance from the 131 inks above. THE EURIPIDES TEST: held 19 or more
+     from the Chinese books read beside it (Wu Cheng'en, Luo Guanzhong, Confucius, Sun Tzu, Mencius, Xunzi, Mozi): this
+     deep indigo stands 11.4 from its nearest, Snorri Sturluson, 23.7 from the nearest companion, and reads 6.88:1. */
+  "Cao Xueqin": "#3A2E77",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -16969,6 +16974,47 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          three movements a reader may have met elsewhere — Monkey's origin, Tripitaka's, and the
          pilgrimage — are not this edition's divisions, and putting them on the bar would be composing
          an apparatus, which is what the Aeneid's row declines to do for its own two halves. */
+    },
+    {
+      id: "dream-of-the-red-chamber",
+      title: "Dream of the Red Chamber",
+      subtitle: "紅樓夢",
+      author: "Cao Xueqin",
+      /* The first eighty chapters are Cao's; he died in 1763 or 1764 with the novel unfinished, and Cheng Weiyuan
+         and Gao E printed it complete in 120 chapters in 1791. Joly's fifty-six all fall inside Cao's eighty. */
+      written: "c. 1740s–1763, first printed 1791",
+      year: 1740,
+      tradition: "China",
+      form: "Tales and fiction",
+      translator: "H. Bencraft Joly",
+      edition: "Kelly & Walsh, Hongkong, 1892–",
+      /* Joly lived 1857–1898 (Wikidata, from the Library of Congress authority); HathiTrust's record 100513909
+         reads "Hongkong, Kelly & Walsh, 1892-". The year of Book II was not verified and is not stated.
+         See .claude/fetch-book.js. */
+      rights:
+        "Public domain. The novel is a Chinese work of the eighteenth century. The only modern layer is the " +
+        "translation: H. Bencraft Joly published it with Kelly & Walsh in Hongkong from 1892 and lived from " +
+        "1857 to 1898, so it is public domain in the United States, where the term for a work published " +
+        "before 1929 has expired, and out of copyright wherever the term is the translator's life plus " +
+        "seventy years or plus a hundred. The title pages, Joly's short preface and the errata lists are " +
+        "not reproduced; what is taken is the fifty-six chapters. (The complete English translations, " +
+        "David Hawkes and John Minford's of 1973–1986 and Gladys Yang and Yang Xianyi's of 1978–1980, are " +
+        "still in copyright and are not used.)",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/9603",
+      origLang: "zh",
+      origName: "Chinese",
+      /* THE CHAPTER IS THE PAIRING UNIT: the Chinese is the 1791 Cheng Jia printing (程甲本), whose chapter titles
+         Joly's arguments translate (chapters 17 and 18 included, where the manuscripts divide differently), so the
+         two columns pair chapter by chapter, one marker each side. */
+      chapterWord: "Chapter",
+      count: 56,
+      /* 56 of the novel's 120 chapters: Joly stopped after his second volume and no third appeared. */
+      total: 120,
+      parts: [
+        { n: 1, label: "Book I", from: 1, to: 24 },
+        { n: 2, label: "Book II", from: 25, to: 56 },
+      ],
     },
     {
       id: "three-kingdoms",
