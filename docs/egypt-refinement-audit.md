@@ -286,7 +286,7 @@ notes not counted); batches are done in plan order unless the user says otherwis
 | B5 | Predynastic Egypt (`eg-predynastic`) | `eg-041`–`eg-050` | 10 | 64 | 37 | **done 2026-11-29** |
 | B6 | Predynastic Egypt (`eg-predynastic`) / Early Dynastic Egypt (`eg-early-dynastic`) | `eg-051`–`eg-060` | 10 | 64 | 57 | **done 2026-11-29** |
 | B7 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-061`–`eg-070` | 10 | 60 | 40 | **done 2026-11-29** |
-| B8 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-071`–`eg-080` | 10 | 62 | 55 | to do |
+| B8 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-071`–`eg-080` | 10 | 62 | 55 | **done 2026-11-29** |
 | B9 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-081`–`eg-090` | 10 | 62 | 55 | to do |
 | B10 | The Old Kingdom (`eg-old-kingdom`) | `eg-091`–`eg-100` | 10 | 72 | 49 | to do |
 | B11 | The Old Kingdom (`eg-old-kingdom`) | `eg-101`–`eg-110` | 10 | 72 | 51 | — |
@@ -423,6 +423,7 @@ none.
 - B5: `eg-041` none; `eg-042` **replace** (shows a named archaeologist, not the site); `eg-043` ok; `eg-044` none; `eg-045` ok; `eg-046` none; `eg-047` none; `eg-048` none; `eg-049` none; `eg-050` ok.
 - B6: `eg-051` ok; `eg-052` none; `eg-053` none; `eg-054` ok; `eg-055` ok; `eg-056` ok; `eg-057` ok; `eg-058` ok; `eg-059` ok; `eg-060` ok.
 - B7: `eg-061` ok; `eg-062` ok; `eg-063` ok; `eg-064` none; `eg-065` ok; `eg-066` ok; `eg-067` ok; `eg-068` ok; `eg-069` ok; `eg-070` ok (as each agent judged from the title and description).
+- B8: `eg-071` none; `eg-072` none; `eg-073` ok; `eg-074` none; `eg-075` none; `eg-076` **fix the description** (names a British Museum number); `eg-077` ok; `eg-078` none; `eg-079` ok; `eg-080` ok.
 
 ## Glossary candidates
 
@@ -707,3 +708,39 @@ practising kings' accessions (Dee's model), labelled "Accession, first" and "Acc
 by reigns, since no page dates it otherwise; `eg-068`'s protected "before c. 2700" rests on one project page's dates for
 Khasekhemwy; `check-citations.js` reads Crossref's misspelling "Trinidade" as a mismatch for Maria Helena Trindade Lopes
 on `eg-070` (the card keeps her name).
+
+### B8 — `eg-071`–`eg-080`, Early Dynastic Egypt: Sema-tawy to stone vessels (2026-11-29)
+
+Run as the earlier batches: five agents, two cards each; every draft prechecked, read by eye and spell-checked before
+`batch.sh` applied it; all cited URLs answered 2xx; every field compared with its draft after the apply (re-checked
+after the session restarted, before this commit). Ten glossary entries rewritten (`Sema-tawy`,
+`Ancient_Egyptian_royal_titulary`, `Serekh`, `Horus_name`, `Pschent`, `Sed_festival`, `Following_of_Horus`,
+`Jar_sealing`, `Nome_(Egypt)`, `Ancient_Egyptian_stone_vessels`). **The batch's fault, again, was the dynasty's span as
+a thing's date**: "In the annals c. 3100 – 2685" (`eg-077`, `eg-079`), "Height of craft c. 3200 – 2685" (`eg-080`),
+"Seth on top c. 2890 – 2685" (`eg-073`). **Two agents repeated it in their drafts** — `eg-075` and `eg-076` dated the
+crown and the festival "Attested c. 3000 – 2890 BCE", the First Dynasty's conventional span, because Den's label falls in
+it — and the lead emptied both lines rather than ship a dynasty as a date. The lead also rewrote one phrasing (`eg-074`'s
+Mentuhotep II clue, which `eg-071` uses) and relabelled one row (`eg-072`).
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-071` Sema-tawy | 6 | 6 → 7 | Erman, Breasted's *History* and O'Connor out, four UCLA Encyclopedia entries in; "the earliest annals" now the Palermo Stone, compiled in the Fifth Dynasty; the two treasuries and granaries (Erman's view, and `eg-004`'s clue) dropped; "every king re-enacted the founding" hedged; the line empty (no page dates the motif's first appearance) |
+| `eg-072` royal titulary | 6 | 6 → 7 | "Five titles from the Fifth Dynasty" corrected: the Son of Ra name goes back to Djedefre by tradition, the standard form came under Pepi I; the line one row, the museum catalogue's c. 2950 BCE for the Den label that first shows the second title (relabelled "Title added" by the lead); Breasted's recorded Isesi titulary added |
+| `eg-073` serekh | 6 | 6 → 8 | The "Seth on top" row with a dynasty range gone; the line "First attested c. 3200 – 3050 BCE" (Campagno, citing the Oxford History) and "Late amulets 525 – 30 BCE" (a Met record); Breasted's conclusions dropped; the Narmer-in-the-Levant and Peribsen phrasings, which were `eg-051`'s and `eg-068`'s, replaced; Merneith's Neith-topped serekhs hedged |
+| `eg-074` Horus name | 6 | 6 → 8 | Breasted's and Petrie and Griffith's king-list identifications (conclusions, not records) and the unsourced "always stood first" dropped; what the early names meant and how kings changed them added (Leprohon), Khasekhemwy's change as one modern reading; a phrasing that shared `eg-071`'s Mentuhotep II clue rewritten by the lead |
+| `eg-075` Pschent | 7 | 7 → 9 | The line, "Worn by Den" and a "Rosetta decree 196 BCE" row, emptied: the agent's replacement was the First Dynasty's whole span, a dynasty used as a date, and the lead struck it; the Egyptian name sekhemty added; Budge's opinions dropped; no phrasing uses the two crowns worn together (`eg-004`'s clue) |
+| `eg-076` Sed festival | 7 | 7 → 9 | The line emptied for the same reason (the First Dynasty's span reused); Breasted's conclusions (the 30-year count, Ramesses II's nine jubilees) and Petrie's calendar theory dropped; the "festival of the tail", the double pavilion and the jubilee robe added |
+| `eg-077` Following of Horus | 5 | 5 → 7 | The line "In the annals c. 3100 – 2685", a dynasty range, emptied; Muhs's reading of the Palermo Stone replaces "every other year for 15 years"; the link to taxes framed as a debate; the legendary Followers of Horus given their own sentences in the Turin list's and Manetho's voices |
+| `eg-078` jar sealing | 6 | 6 → 6 | The line now "Earliest c. 3320 BCE" (Tomb U-j's seal impressions) and "Legible from c. 3200 BCE" (Iry-Hor), both printed by MacArthur; the "wooden seal", a "royal wine jar" and Breasted's "revenue diverted to feed the dead king" dropped |
+| `eg-079` nome | 7 | 7 → 9 | The line "In the annals c. 3100 – 2890", a dynasty range, emptied; Erman's and Breasted's conclusions gone; the count now 22 Upper and 20 Lower Egyptian nomes (Butzer); "nome" given as the Greek nomos, first a pasture |
+| `eg-080` Egyptian stone vessels | 6 | 6 → 7 | "Height of craft" replaced by "Early example c. 4000 – 3800 BCE", printed for one Naqada I basalt jar; Petrie's 10,000 – 20,000 corrected to fragments of vases, not whole vessels; the translucent diorite bowls dropped; when the craft peaked given as a debate |
+
+Read by eye. **Myth register**: the gods, spirits and Followers of Horus before the kings confirmed and split (`eg-077`):
+the royal progress of the early annals in Muhs's reading, the predynastic spirits in the Turin list's (13,420 years and
+more, as Meyer 1904 reads it) and Manetho's voices; Peribsen's Seth serekh kept to `eg-068`, `eg-073` telling
+Khasekhemwy's Horus-and-Seth seals instead. **Modern labels**: "nome" as Greek, the Naqada phases and the dynasties named
+as modern. **Confusability**: `eg-071`, `eg-072`, `eg-073` and `eg-074` share the royal names; each now has its own clues
+(the throne emblem; the five-part titulary; the palace-front frame; the name inside it), and the audit's two 43% leads
+(`eg-071` with `eg-077`, `eg-072` with `eg-071`) were read and kept. **Spellings**: no hit. **For the owner**: `eg-072`'s
+one row is a museum's date for the Den label; `eg-073`'s second row dates late amulets, not the serekh's first use; the
+Den-label picture on `eg-076` names a British Museum number in its description.

@@ -227,6 +227,11 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Second Dynasty (conventional) / Wilkinson's dates | c. 2890 – 2686 BCE / c. 2800 – 2670 BCE | Muhs 2016, after Shaw (`eg-067`) |
 | the Shunet el-Zebib built / reused for animal burials (the excavators) | c. 2700 – 2680 BCE / c. 1070 BCE | Adams and Doyon, ARCE (`eg-069`) |
 | Inebu-hedj (Memphis) as capital (one survey's round figures) | c. 3100 – 2100 BCE | Lopes 2016 (`eg-070`) |
+| a second royal title first shown (the Den label, the catalogue's date) | c. 2950 BCE | the Oriental Institute catalogue (`eg-072`) |
+| the serekh first attested (Naqada IIIa–b) / late serekh amulets | c. 3200 – 3050 BCE / 525 – 30 BCE | Campagno, after Bard; the Met (`eg-073`) |
+| the Horus name first attested (Naqada IIIa–b) | c. 3200 – 3050 BCE | Campagno (`eg-074`) |
+| jar sealings: the earliest (Tomb U-j) / legible (Iry-Hor) | c. 3320 BCE / c. 3200 BCE | MacArthur (`eg-078`) |
+| an early stone vessel (a Naqada I basalt jar) | c. 4000 – 3800 BCE | a catalogue entry in *Before the Pyramids* (`eg-080`) |
 
 ## Chronology pins
 
@@ -289,4 +294,9 @@ eg-065: 3200; 3100
 eg-067: 2890; 2686; 2800; 2670
 eg-069: 2700; 2680; 1070
 eg-070: 3100; 2100
+eg-072: 2950
+eg-073: 3200; 3050; 525; 30
+eg-074: 3200; 3050
+eg-078: 3320; 3200
+eg-080: 4000; 3800
 ```
