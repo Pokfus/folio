@@ -3664,3 +3664,27 @@ mismatch:
 Re-run after touching: `node .claude/fetch-book.js smith-wealth-of-nations` (reads the cache; check "36 divisions, 75
 notes (78 markers …), 53 head(s) inside a chapter, 13 table(s) kept … 403 printed page mark(s)" and no warnings). The
 shipped words (379,230) should stay close to ebook 3300's ~383,500, which includes Gutenberg's licence.
+
+## `prep: "megasthenes"` — one wiki page per fragment, each opening on a printed head (Dec 2026, Megasthenes' Indica)
+
+McCrindle's *Ancient India as Described by Megasthenês and Arrian* (1877) is transcluded on Wikisource one subpage per
+fragment, from a proofread scan. `MEG_PAGES` (above `BOOKS`) is the tab list — `[wiki subpage, title]` in the order and
+wording of the printed contents, because the wiki's previous/next chain skips pages (it breaks at XXVII.B). Fragments I.B
+and XIII.B have no page of their own: the printing sets them as notes to I and XIII, and they arrive there. The parts are
+Schwanbeck's four Books, the Doubtful Fragments and Arrian (`megAt`). Three passes:
+- **`megasthenesPrep`, on the raw page**: Fragment I's page carries two note lists — McCrindle's twelve as a named group
+  (`<ol class="references" data-mw-group="ref">`) and I.B as a plain one. `notesOf` reads only an exact
+  `<ol class="references">`, so it read I.B alone and twelve markers opened nothing (`book-audit`'s "a footnote marker
+  carrying no target"). The lists are merged in marker order. The API writes the item ids as `cite&#95;note-N`; the
+  hrefs are `#cite_note-N`.
+- **`megasthenesFinish`, on the record (cached and fetched alike)**: every centred head arrives from `cleanBody` as a
+  `<blockquote>`. A paragraph that stood in one becomes a `bk-head` line when it is 300 characters or shorter, and plain
+  prose otherwise (three fragments are indented whole). The opening number line ("Fragm. XV.B.") goes unless a note is
+  anchored on it, and so does an opening italic title identical to the tab's. A number line later in a tab stays: XLV's
+  text is printed after L C. Heads set in capitals are given in title case.
+- **`megasthenesNotes`**: Fragment XLIII's note 3 is cited inside note 2. It is spliced into note 2 in square brackets
+  at its "[3]".
+
+`check-twins` reports Fragment XXVI and Arrian's chapter X sharing 61%. That is right: the fragment *is* Arrian's chapter
+X, printed twice in the book. Re-run after touching: `node .claude/fetch-book.js megasthenes-indica` (reads the cache;
+check "1 page(s) with two note lists made one (13 notes)", 228 notes, no warning, and no "does not reproduce").

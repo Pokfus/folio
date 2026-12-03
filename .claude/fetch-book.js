@@ -2070,6 +2070,106 @@ const WP_PARTS = (() => {
   let from = 1;
   return heads.map((label, i) => { const p = { n: i + 1, label, from, to: from + counts[i] - 1 }; from = p.to + 1; return p; });
 })();
+/* Megasthenes' Indica (McCrindle, 1877): [wiki subpage, tab title], in the order of the printed contents
+   (pp. v–vii), the titles as printed there. A fragment the contents gives no title is named by its number
+   alone. Arrian's tabs begin at MEG_ARRIAN. See the "megasthenes-indica" entry. */
+const MEG_PAGES = [
+  ["Introduction", "Introduction"],
+  ["Frag. I.", "Fragment I. An Epitome of Megasthenês"],
+  ["Frag. II.", "Fragment II. Of the Boundaries of India, its General Character, and its Rivers"],
+  ["Frag. III.", "Fragment III. Of the Boundaries of India"],
+  ["Frag. IV.", "Fragment IV. Of the Boundaries and Extent of India"],
+  ["Frag. V.", "Fragment V. Of the Size of India"],
+  ["Frag. VI.", "Fragment VI. Of the Size of India"],
+  ["Frag. VII.", "Fragment VII. Of the Size of India"],
+  ["Frag. VIII.", "Fragment VIII. Of the Size of India"],
+  ["Frag. IX.", "Fragment IX. Of the Setting of the Bear, and Shadows Falling in Contrary Directions"],
+  ["Frag. X.", "Fragment X. Of the Setting of the Bear"],
+  ["Frag. XI.", "Fragment XI. Of the Fertility of India"],
+  ["Frag. XII.", "Fragment XII. Of Some Wild Beasts of India"],
+  ["Frag. XIII.", "Fragment XIII. Of Indian Apes"],
+  ["Frag. XIV.", "Fragment XIV. Of Winged Scorpions and Serpents"],
+  ["Frag. XV.", "Fragment XV. Of the Beasts of India, and the Reed"],
+  ["Frag. XV.B.", "Fragment XV B. Of Some Beasts of India"],
+  ["Frag. XVI.", "Fragment XVI. Of the Boa-Constrictor"],
+  ["Frag. XVII.", "Fragment XVII. Of the Electric Eel"],
+  ["Frag. XVIII.", "Fragment XVIII. Of Taprobanê"],
+  ["Frag. XIX.", "Fragment XIX. Of Marine Trees"],
+  ["Frag. XX.", "Fragment XX. Of the Indus and the Ganges"],
+  ["Frag. XX. B", "Fragment XX B"],
+  ["Frag. XXI.", "Fragment XXI. Of the River Silas"],
+  ["Frag. XXII.", "Fragment XXII. Of the River Silas"],
+  ["Frag. XXIII.", "Fragment XXIII. Of the River Silas"],
+  ["Frag. XXIV.", "Fragment XXIV. Of the Number of Indian Rivers"],
+  ["Frag. XXV.", "Fragment XXV. Of the City Pâṭaliputra"],
+  ["Frag. XXVI.", "Fragment XXVI. Of Pâṭaliputra, and the Manners of the Indians"],
+  ["Frag. XXVII.", "Fragment XXVII. Of the Manners of the Indians"],
+  ["Frag. XXVII. B", "Fragment XXVII B"],
+  ["Frag. XXVII. C", "Fragment XXVII C"],
+  ["Frag. XXVII. D", "Fragment XXVII D"],
+  ["Frag. XXVIII.", "Fragment XXVIII. Of the Suppers of the Indians"],
+  ["Frag. XXIX.", "Fragment XXIX. Of Fabulous Tribes"],
+  ["Frag. XXX.", "Fragment XXX. Of Fabulous Races"],
+  ["Frag. XXX. B", "Fragment XXX B"],
+  ["Frag. XXXI.", "Fragment XXXI. Of the Race of Men without Mouths"],
+  ["Frag. XXXII.", "Fragment XXXII. Of the Seven Castes among the Indians"],
+  ["Frag. XXXIII.", "Fragment XXXIII. Of the Seven Castes among the Indians"],
+  ["Frag. XXXIV.", "Fragment XXXIV. Of the Administration of Public Affairs — of the Use of Horses and Elephants"],
+  ["Frag. XXXV.", "Fragment XXXV. Of the Use of Horses and Elephants"],
+  ["Frag. XXXVI.", "Fragment XXXVI. Of Elephants"],
+  ["Frag. XXXVII.", "Fragment XXXVII. Of Elephants"],
+  ["Frag. XXXVII. B", "Fragment XXXVII B"],
+  ["Frag. XXXVIII.", "Fragment XXXVIII. Of the Diseases of Elephants"],
+  ["Frag. XXXIX.", "Fragment XXXIX. Of Gold-digging Ants"],
+  ["Frag. XL.", "Fragment XL. Of Gold-digging Ants"],
+  ["Frag. XL. B", "Fragment XL B"],
+  ["Frag. XLI.", "Fragment XLI. Of the Indian Philosophers"],
+  ["Frag. XLII.", "Fragment XLII. Of the Indian Philosophers"],
+  ["Frag. XLII. B", "Fragment XLII B"],
+  ["Frag. XLII. C", "Fragment XLII C"],
+  ["Frag. XLIII.", "Fragment XLIII. Of the Indian Philosophers"],
+  ["Frag. XLIV.", "Fragment XLIV. Of Kalanos and Mandanis"],
+  ["Frag. XLV.", "Fragment XLV. Of Kalanos and Mandanis"],
+  ["Frag. XLVI.", "Fragment XLVI. That the Indians Had Never Been Attacked by Others, nor Had Themselves Attacked Others"],
+  ["Frag. XLVII.", "Fragment XLVII. That the Indians Had Never Been Attacked by Others, nor Had Themselves Attacked Others"],
+  ["Frag. XLVIII.", "Fragment XLVIII. Of Nabuchodrosor"],
+  ["Frag. XLVIII. B", "Fragment XLVIII B"],
+  ["Frag. XLVIII. C", "Fragment XLVIII C"],
+  ["Frag. XLVIII. D", "Fragment XLVIII D"],
+  ["Frag. XLIX.", "Fragment XLIX. Of Nabukodrosor"],
+  ["Frag. L.", "Fragment L. Of the Indian Races — of Dionysos — of Herakles — of Pearls — of the Pandaian Land — of the Ancient History of the Indians"],
+  ["Frag. L. B", "Fragment L B. Of Pearls"],
+  ["Frag. LI.", "Fragment LI. Of the Pandaian Land"],
+  ["Frag. L. C", "Fragment L C. Of the Ancient History of the Indians"],
+  ["Frag. LII.", "Fragment LII. Of Elephants"],
+  ["Frag. LIII.", "Fragment LIII. Of a White Elephant"],
+  ["Frag. LIV.", "Fragment LIV. Of the Brahmans and Their Philosophy"],
+  ["Frag. LV.", "Fragment LV. Of Kalanos and Mandanis"],
+  ["Frag. LV. B", "Fragment LV B"],
+  ["Frag. LVI.", "Fragment LVI. List of the Indian Races"],
+  ["Frag. LVI. B", "Fragment LVI B"],
+  ["Frag. LVII.", "Fragment LVII. Of Dionysos"],
+  ["Frag. LVIII.", "Fragment LVIII. Of Hercules and Pandæa"],
+  ["Frag. LIX.", "Fragment LIX. Of the Beasts of India"],
+  ["Introduction (Arrian)", "Introduction to the Indika of Arrian"],
+  ["Cap. I.", "Chapter I. Of Indian Tribes West of the Indus"],
+  ["Cap. II.", "Chapter II. Of the Boundaries of India"],
+  ["Cap. III.", "Chapter III. Of the Size of India"],
+  ["Cap. IV.", "Chapter IV. Of the Indus and Ganges and Their Tributaries"],
+  ["Cap. V.", "Chapter V. Of the Legendary History of India"],
+  ["Cap. VI.", "Chapter VI. Of the River Silas — of the Rains in India, and Inundations of the Rivers — of the Likeness between the Indians and the Ethiopians"],
+  ["Cap. VII.-IX.", "Chapters VII–IX. Of Dionysos and Heraklês"],
+  ["Cap. X.", "Chapter X. Of Indian Cities, Especially Palimbothra"],
+  ["Cap. XI. XII.", "Chapters XI–XII. Of the Seven Indian Castes"],
+  ["Cap. XIII.", "Chapter XIII. Of the Indian Mode of Hunting the Elephant"],
+  ["Cap. XIV.", "Chapter XIV. Of the Docility of the Elephant, Its Habits, Diseases, &c."],
+  ["Cap. XV.", "Chapter XV. Of Tigers, of Ants That Dig for Gold, and Serpents"],
+  ["Cap. XVI.", "Chapter XVI. Of the Dress of the Indians, and How They Equip Themselves for War, and Manage Their Horses"],
+  ["Cap. XVII.", "Chapter XVII. Of the Modes of Travelling in India — of Female Unchastity — of the Marriage Customs of the Indians, and the Nature of Their Food. Concluding Remark"],
+];
+const megAt = (page) => MEG_PAGES.findIndex((p) => p[0] === page) + 1;
+const MEG_ARRIAN = megAt("Introduction (Arrian)");
+
 const BOOKS = {
   "seneca-letters": {
     title: "Letters from a Stoic",
@@ -28209,6 +28309,111 @@ const BOOKS = {
     ],
     minChars: 800,   // the Introduction to Book IV is one short page
   },
+  "megasthenes-indica": {
+    title: "Indica",
+    subtitle: "Ancient India as Described by Megasthenês and Arrian",
+    author: "Megasthenes",
+    translator: "J. W. McCrindle",
+    edition: "Thacker, Spink & Co., Calcutta; Trübner & Co., London, 1877, reprinted with additions from the Indian Antiquary, 1876–77",
+    written: "c. 300 BCE; translated 1877",
+    year: -300,
+
+    /* ---------- THE LICENCE ----------
+       Megasthenes wrote about 300 BCE; Arrian in the second century CE. The modern layer is J. W.
+       McCrindle's translation, introduction and notes, printed at Bombay for Thacker, Spink & Co. (Calcutta),
+       Thacker & Co. (Bombay) and Trübner & Co. (London) in 1877 — the title page and imprint, read off the
+       transcription's front matter. McCrindle lived 1825–1913 (English Wikipedia, citing Buckland's
+       Dictionary of Indian Biography, 1906), so the text is out of copyright everywhere: before 1929 for the
+       United States and past life plus a hundred years. Wikisource tags it {{PD-old}}.
+
+       WHAT IS TAKEN. Everything between the contents and the end of Arrian's chapter XVII, which is the whole
+       of the book: McCrindle's Introduction, Schwanbeck's fifty-nine fragments as he numbers them (with the
+       B, C and D fragments that the contents lists after their parents), and the Introduction to and first
+       seventeen chapters of Arrian's Indika. The title page, preface, contents and the map are not. The
+       notes are McCrindle's (some marked "Ed.", the Indian Antiquary's editor's), folded under each tab. Two
+       fragments the contents lists have no page of their own on the wiki because the printing sets them
+       inside another — I.B, "Concerning Dionysos", printed as a long note on p. 36 of Fragment I, and XIII.B,
+       a note on Fragment XIII — and they arrive in those tabs' notes, as printed.
+
+       NO GREEK. The fragments are excerpts from a dozen authors (Diodorus, Strabo, Arrian, Pliny, Aelian,
+       Clement, Josephus …) collected by Schwanbeck in 1846; there is no single Greek text to set beside
+       them, and McCrindle prints none. */
+    rights:
+      "Public domain worldwide. Megasthenes wrote about 300 BCE and Arrian in the second century CE; the " +
+      "translation, introduction and notes are J. W. McCrindle's, published in 1877, and McCrindle died in " +
+      "1913, so the book is out of copyright everywhere. The text is Wikisource's proofread transcription " +
+      "of the 1877 printing. The title page, preface, contents and map are not reproduced.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Ancient_India_as_described_by_Megasth%C3%AAn%C3%AAs_and_Arrian",
+
+    /* ---------- THE FRONT MATTER — chapter 0 ----------
+       Every fact here is read off the book itself: the embassy and the lost work off McCrindle's Introduction
+       and Fragment II, Palibothra off Fragment XXV, the castes off Fragment I (40.), the philosophers off
+       Fragment XLIII, Arrian off McCrindle's Introduction to him, the translator's purpose, his post and
+       Grote's spelling off the Preface and the title page. */
+    about: [
+      "<b>Megasthenes</b> was a Greek sent by <b>Seleukos Nikator</b>, one of Alexander's generals, who " +
+        "after his death made himself king of the eastern provinces, on an embassy to <b>Sandrakottos</b> — " +
+        "Chandragupta, king of the Prasii — at his capital, <b>Palibothra</b>, Pâṭaliputra, the modern " +
+        "Patna, about 300 BCE. Arrian says that he lived with Siburtios, the satrap of Arachôsia, and often visited the " +
+        "Indian king. Out of what he saw and heard he wrote a book on India, the <i>Indika</i>, which " +
+        "became the principal source from which later Greek and Roman writers drew their accounts of the " +
+        "country.",
+      "The book itself is lost. What survives is what others copied out of it: an epitome in Diodorus, " +
+        "long passages in Strabo and in Arrian, and shorter ones in Pliny, Aelian, Clement of Alexandria, " +
+        "Josephus and others. In 1846 E. A. Schwanbeck of Bonn gathered every one he could find and set " +
+        "them in the order of the original as far as it can be recovered, in four Books, with a last group " +
+        "of fragments he thought doubtful; those are the parts here. Each fragment opens with the " +
+        "passage it is taken from — “Strab. XV. i. 35” is Strabo, book 15 — and where two authors " +
+        "report the same passage both are given, one after the other.",
+      "It is one of the earliest descriptions of India by an outsider who had lived there, and much of " +
+        "it survives: the great rivers and the rains; Palibothra itself, eighty stadia long and fifteen " +
+        "broad, girded with a wooden wall pierced with loopholes; the officials who ran the city and the " +
+        "army; the <b>seven castes</b>, with the philosophers first; the hunting and taming of elephants; " +
+        "and two sects of philosophers, the Brachmânai and the Sarmânai. Here too are gold-digging ants, " +
+        "men without mouths and other fabulous races, which earned Megasthenes a name as a liar among " +
+        "ancient critics; McCrindle's Introduction translates the defence Schwanbeck made of him.",
+      "The translation is <b>J. W. McCrindle's</b>. He was Principal of the Government College at Patna, so " +
+        "the work went out, as his preface says, from the very birthplace of the original. It first " +
+        "appeared in the <i>Indian Antiquary</i> in 1876–77 and was reprinted with additions as a book in " +
+        "1877. To it he added the first part of the <b>Indika of Arrian</b> (chapters I–XVII), written in " +
+        "the second century CE, because it gives a connected description of India drawn chiefly from " +
+        "Megasthenes; it is the last part here, after McCrindle's own introduction to Arrian.",
+      "McCrindle spells Greek names as the historian George Grote did — Megasthenês, Seleukos, Kalanos — " +
+        "except where he translates from Latin. The numbered notes folded under each tab are his, a few of " +
+        "them signed “Ed.”; they identify Greek names with their Sanskrit originals and gather what the " +
+        "scholars of his day thought. In the Epitome (Fragment I) the small raised numbers are his " +
+        "numbering of its sentences, which the list at its end matches to the other fragments; Fragment " +
+        "I.B, on Dionysos, he printed as a note to it, and so it is here. The title page, preface, " +
+        "contents and map are not included, and there is no Greek beside the text: the fragments come " +
+        "from a dozen different authors, and McCrindle prints none of them.",
+    ],
+
+    /* ---------- ONE PAGE PER FRAGMENT ----------
+       The wiki gives every fragment its own page, transcluded from the proofread scan, and a page is a tab.
+       The order and the titles are the printed contents' (pp. v–vii), which the wiki's own previous/next
+       chain does not follow faithfully (it breaks at XXVII.B). L.C follows LI because the contents and the
+       printed pages put it there. `MEG_PAGES` is [wiki subpage, title]. */
+    source: "wiki",
+    prep: "megasthenes",
+    chapterWord: "Section",
+    chapters: Array.from({ length: MEG_PAGES.length }, (_, i) => i + 1),
+    page: (n) => "Ancient India as described by Megasthenês and Arrian/" + MEG_PAGES[n - 1][0],
+    titleOf: (n) => MEG_PAGES[n - 1][1],
+    minChars: 150,
+    /* The parts are the book's own: Schwanbeck's four Books, whose heads ("BOOK I." … "BOOK IV.") stand over
+       Fragments II, XXV, XXXII and XLVI; the "Doubtful Fragments" head over LII; Arrian's half-title over his
+       Introduction. The Introduction and the Epitome (Fragment I) come before Book I. */
+    parts: [
+      { n: 1, label: "Introduction and Epitome", from: 1, to: megAt("Frag. II.") - 1 },
+      { n: 2, label: "Book I", from: megAt("Frag. II."), to: megAt("Frag. XXV.") - 1 },
+      { n: 3, label: "Book II", from: megAt("Frag. XXV."), to: megAt("Frag. XXXII.") - 1 },
+      { n: 4, label: "Book III", from: megAt("Frag. XXXII."), to: megAt("Frag. XLVI.") - 1 },
+      { n: 5, label: "Book IV", from: megAt("Frag. XLVI."), to: megAt("Frag. LII.") - 1 },
+      { n: 6, label: "Doubtful Fragments", from: megAt("Frag. LII."), to: MEG_ARRIAN - 1 },
+      { n: 7, label: "The Indika of Arrian", from: MEG_ARRIAN, to: MEG_PAGES.length },
+    ],
+  },
 };
 
 /* ---------- args ---------- */
@@ -31941,6 +32146,120 @@ function manifestoPrep(h, page, warn) {
   return h;
 }
 let MANIFESTO_BASE_PART = "preface";
+/* …and on the RAW page, before the notes are read: TWO NOTE LISTS ON ONE PAGE. Fragment I's page sets McCrindle's
+   twelve footnotes as a named reference group (`<ol class="references" data-mw-group="ref">`, under the wiki's
+   own heading "References") and Fragment I.B — printed as a note on p. 36 — as a second, plain list. `notesOf`
+   reads the first `<ol class="references">` exactly, so it found only I.B and the twelve markers pointed at
+   nothing. Here every list on the page becomes one, its items in the order their markers stand in the text (the
+   order `cleanBody` numbers them in), so each marker opens its own note. Counted; a page with one list is left
+   alone. */
+const MEG_LISTS = { pages: 0, notes: 0 };
+function megasthenesPrep(h, warn) {
+  const lists = [...h.matchAll(/<ol class="references"[^>]*>([\s\S]*?)<\/ol>/g)];
+  if (lists.length < 2) return h;
+  const items = [];
+  for (const l of lists) for (const li of l[1].matchAll(/<li id="(cite[^"]*)"[\s\S]*?<\/li>/g)) items.push({ id: li[1], html: li[0] });
+  // the API escapes the underscore in an item's id (`cite&#95;note-3`) and not in the marker's href
+  const at = (id) => { const i = h.search(new RegExp('href="#' + id.replace(/&#95;/g, "(?:_|&#95;)") + '"')); return i < 0 ? Infinity : i; };
+  const lost = items.filter((x) => at(x.id) === Infinity);
+  if (lost.length) warn("a note no marker points at: " + lost.map((x) => x.id).join(", "));
+  items.sort((x, y) => at(x.id) - at(y.id));
+  MEG_LISTS.pages++; MEG_LISTS.notes += items.length;
+  let k = 0;
+  return h.replace(/<ol class="references"[^>]*>[\s\S]*?<\/ol>/g, () =>
+    k++ ? "" : '<ol class="references">\n' + items.map((x) => x.html).join("\n") + "\n</ol>");
+}
+/* `prep: "megasthenes"` — McCrindle's Megasthenes (Dec 2026). Every fragment opens with a centred head of
+   two to four lines — its number ("Fragm. XV.B."), the ancient author who quotes it ("Ælian, Hist. Anim.
+   XVI. 20. 21. Conf. Fragm. XV. 2. 1."), its title — and the cross-references ("Fragm. XXXVI. follows
+   here", "Solin. 52. 33.") are set the same way mid-fragment. cleanBody makes every centred div a
+   <blockquote>, which reads as a QUOTATION, and three fragments (XXXVII B, XL B, XLIII) are indented
+   whole. So, after the corrections, on the cleaned chapter:
+   · every blockquote tag goes; a paragraph that stood inside one becomes a head line (`bk-head`, the
+     italic rubric the reader already styles) when it is short — 300 characters of text — and plain prose
+     when it is longer (those three fragments, and Fragment I's list of concordances);
+   · the chapter's OPENING number line is dropped, because the tab says it ("Fragment XV B. …"), unless a
+     note is anchored on it (XIII and XXIX), and so is an opening italic title identical to the tab's;
+     a number line later in a tab is another fragment's head and stays (XLV's text, printed after L C);
+   · the wiki's "↑" back-arrows in Fragment I's concordance list go, and so do the part heads ("BOOK II.").
+   Counted per run, and a chapter whose opening head yields no number line is reported. */
+const MEG_STAT = { heads: 0, prose: 0, num: 0, title: 0, caps: 0 };
+function megasthenesFinish(rec, n, warn) {
+  rec.notes = megasthenesNotes(rec.notes || [], n, warn);
+  let html = rec.html;
+  const text = (s) => s.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+  const norm = (s) => text(s).toLowerCase().replace(/[^a-zâêîôûṭāīū ]+/g, " ").replace(/\s+/g, " ").trim();
+  let depth = 0;
+  html = html.replace(/<cite>↑<\/cite>\s*/g, "");
+  html = html.replace(/<\/?blockquote>|<p>([\s\S]*?)<\/p>/g, (m, body) => {
+    if (m === "<blockquote>") { depth++; return ""; }
+    if (m === "</blockquote>") { depth = Math.max(0, depth - 1); return ""; }
+    if (!depth) return m;
+    if (text(body).length <= 300) { MEG_STAT.heads++; return '<p class="bk-head">' + body + "</p>"; }
+    MEG_STAT.prose++;
+    return "<p>" + body + "</p>";
+  });
+  html = html.replace(/^\s+/, "");
+  const tab = MEG_PAGES[n - 1][1].replace(/^(?:Fragment|Chapters?)\s+[IVXLC]+(?:[–-][IVXLC]+)?\.?(?:\s*[A-D]\b\.?)?\s*/, "");
+  const lead = /^(?:<p class="bk-head">[\s\S]*?<\/p>\s*)+/.exec(html);
+  if (lead && n > 1 && n < MEG_ARRIAN) {
+    let block = lead[0], sawNum = false;
+    block = block.replace(/<p class="bk-head">([\s\S]*?)<\/p>\s*/g, (m, body) => {
+      const tx = text(body);
+      if (!sawNum && /^\[?(?:Fragm?\.|FRAGMENT)\s*[IVXLC]+\.?\s*(?:[A-D]\.?)?\]?,?$/.test(tx)) {
+        sawNum = true;
+        if (/class="fn"/.test(body)) return m;
+        MEG_STAT.num++; return "";
+      }
+      if (tab && /^<i>[\s\S]*<\/i>\.?$/.test(body.trim()) && norm(body) === norm(tab)) { MEG_STAT.title++; return ""; }
+      // Fragment I's title runs on from its number line: "FRAGMENT I., / or an Epitome of Megasthenês."
+      if (n === 2 && /^or an Epitome of Megasthen/.test(tx)) { MEG_STAT.title++; return ""; }
+      return m;
+    });
+    if (!sawNum) warn("its opening head carries no fragment number");
+    html = block + html.slice(lead[0].length);
+  }
+  /* The Introduction's half-title over the whole book and its own "Introduction." (the tab says both), and
+     the three lines of Arrian's half-title and his "INTRODUCTION." (likewise); the edition line under it stays. */
+  if (n === 1 && lead) { html = html.slice(lead[0].length); MEG_STAT.title += 2; }
+  /* The heads of Schwanbeck's Books, of the Doubtful Fragments and of Arrian's text: each opens a part, and the
+     reader already prints the part's label over the tab's title, so a second "Book I." under it is a repeat. */
+  html = html.replace(/<p class="bk-head">(?:BOOK [IVX]+\.|DOUBTFUL FRAGMENTS\.|THE INDIKA OF ARRIAN\.)<\/p>\s*/g,
+    () => { MEG_STAT.title++; return ""; });
+  if (n === MEG_ARRIAN)
+    html = html.replace(/<p class="bk-head">(?:TRANSLATION|OF THE|FIRST PART OF THE INDIKA <br> OF ARRIAN\.|INTRODUCTION\.)<\/p>\s*/g,
+      () => { MEG_STAT.title++; return ""; });
+  /* A head set in capitals ("BOOK II.", "DOUBTFUL FRAGMENTS.", "FROM TEUBNER'S EDITION,") in the house's
+     title case, as the house form does for a chapter title; a Roman numeral keeps its capitals. */
+  html = html.replace(/(<p class="bk-head">)([^<]*[A-Z][^<]*)(<\/p>)/g, (m, a, s, z) => {
+    if (/[a-z]/.test(s)) return m;
+    MEG_STAT.caps++;
+    return a + s.toLowerCase().replace(/[a-zâêîôû']+/g, (w, at) =>
+      /^[ivxlc]+$/.test(w) && w !== "civil" ? w.toUpperCase()
+        : at && /^(?:of|the|and|in|on)$/.test(w) ? w : w[0].toUpperCase() + w.slice(1)) + z;
+  });
+  // the blank lines the transcription keeps between the half-title's lines, and before Arrian's first paragraph
+  html = html.replace(/<p>\s*(?:<br>\s*)*<\/p>\s*/g, "").replace(/<p><br>\s*/g, "<p>");
+  /* Fragment I's concordance list closes on the word "References", the wiki's own heading over a note list
+     the importer has already lifted out — furniture, not the book. */
+  if (n === 2) html = html.replace(/\n*References\s*$/, () => { MEG_STAT.title++; return ""; });
+  rec.html = html;
+}
+/* A NOTE CANNOT CONTAIN A NOTE (the Art of War's rule). In Fragment XLIII McCrindle's note 3 — "Samana is the
+   Pâli form of the older Ṡramana" — is cited inside his long note 2 on Colebrooke, after "from the Sarmanes",
+   and the importer keeps no marker inside a note, so it would hang in the fold with nothing opening it. It is
+   spliced into note 2 at that point in square brackets. Said when it no longer applies. */
+function megasthenesNotes(notes, n, warn) {
+  if (MEG_PAGES[n - 1][0] !== "Frag. XLIII.") return notes;
+  // the importer leaves the inner marker in the text of the outer note as "[3]"
+  const mark = "from the Sarmanes [3]";
+  if (notes.length !== 3 || notes[1].split(mark).length !== 2 || !/^<i>Samana<\/i> is the Pâli form/.test(notes[2])) {
+    warn("Fragment XLIII's nested note was not where it was: check note 2 and note 3 by hand");
+    return notes;
+  }
+  return [notes[0], notes[1].replace(mark, "from the Sarmanes [" + notes[2].replace(/\s+$/, "") + "]")];
+}
+
 function manifestoFinish(html, warn) {
   let out = html.replace(new RegExp("<p>\\s*" + MANIFESTO_HEAD + "([\\s\\S]*?)" + MANIFESTO_HEAD + "\\s*</p>", "g"),
     (m, x) => { MANIFESTO.lifted++; return '<p class="bk-head">' + x.trim() + "</p>"; });
@@ -47932,6 +48251,7 @@ async function fetchEnglish() {
       if (BOOK.supplied) cached.html = insertArticle(cached, BOOK, (m) => warnings.push(m));
       if (BOOK.supplied) cached.html = completeTail(cached, BOOK, (m) => warnings.push(m));
       if (BOOK.dedupe) cached.html = dedupeArticles(cached, BOOK, (m) => warnings.push(m));
+      if (BOOK.prep === "megasthenes") megasthenesFinish(cached, n, (m) => warnings.push(m));
       chapters.push(cached);
       continue;
     }
@@ -47981,6 +48301,7 @@ async function fetchEnglish() {
     if (BOOK.prep === "cotus") h = cotusPrep(h, n, warn);
     if (BOOK.prep === "rights") h = rightsPrep(h, warn);
     if (BOOK.prep === "ebbinghaus") h = ebbinghausPrep(h, warn);
+    if (BOOK.prep === "megasthenes") h = megasthenesPrep(h, warn);
     if (BOOK.prep === "manifesto") { MANIFESTO_BASE_PART = n === 1 ? "preface" : "opening"; h = manifestoPrep(h, pageNames[0], warn); }
     /* THE CHAPTER'S OWN PRINTED HEAD, read and then removed, for an edition whose titles are only on
        the chapter pages — see sanKuoHead for why the contents pages are the worse reading. It runs on
@@ -48179,6 +48500,7 @@ async function fetchEnglish() {
     if (BOOK.supplied) rec.html = insertArticle(rec, BOOK, (m) => warnings.push(m));
     if (BOOK.supplied) rec.html = completeTail(rec, BOOK, (m) => warnings.push(m));
     if (BOOK.dedupe) rec.html = dedupeArticles(rec, BOOK, (m) => warnings.push(m));
+    if (BOOK.prep === "megasthenes") megasthenesFinish(rec, n, (m) => warnings.push(m));
     chapters.push(rec);
     console.log("  " + BOOK.chapterWord + " " + n + " — " + rec.t + " (" + html.length + " chars, " + notes.length + " notes)");
     await sleep(700);
@@ -48583,6 +48905,9 @@ function writeEnglish(chapters, warnings) {
     }
   }
   if (BOOK.prep === "ebbinghaus") console.log("  ebbinghaus: " + JSON.stringify(EBB));
+  if (BOOK.prep === "megasthenes" && MEG_LISTS.pages) console.log("  megasthenes: " + MEG_LISTS.pages + " page(s) with two note lists made one (" + MEG_LISTS.notes + " notes)");
+  if (BOOK.prep === "megasthenes") console.log("  megasthenes: " + MEG_STAT.heads + " head line(s), " + MEG_STAT.prose +
+    " indented paragraph(s) set as prose, " + MEG_STAT.num + " opening number line(s) and " + MEG_STAT.title + " repeated title(s) dropped, " + MEG_STAT.caps + " head(s) in capitals set in title case");
   if (BOOK.dropFigures || BOOK.dropFreedImg) {
     console.log("  " + FIGS_DROPPED + " figure(s) dropped");
     if (!FIGS_DROPPED) warnings.push("dropFigures is declared and no figure was found");
