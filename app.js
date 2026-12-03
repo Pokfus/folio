@@ -11929,6 +11929,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      start — without them a late-arriving file silently clobbers the admin overlay.
      ============================================================ */
   const DATA_BUNDLES = {
+    /* THE LIBRARY'S READ-ALOUD PLAYER (Dec 2026, docs/library-audiobook-plan.md): the sentence arithmetic, the index of
+       the books with a pronunciation lexicon, and the player. Asked for by the book's Listen button and its "Read from
+       here" only; a book's own lexicon is its own bundle (`pronBundle`). */
+    listen: { files: ["listen/segment.js", "listen/pron/index.js", "listen/listen.js"] },
     /* HI-RES RIVERS for the Roman and Greek frames (Sep 2026, on request): the river locator's own river, drawn in gold by the engine's window (atlas/atlas-windows.js). Their own bundles beside rivers.js: a reader on a thin
        connection who gets one and not the other still has a better map. Asked for by the locator windows of the collection that frames it, never waited for past the window. ~89 KB and ~47 KB. (The hi-res COAST bundles that used to
        sit beside them went in Phase 5 with v1's window: the engine draws its own coast at every level.) */
@@ -19088,6 +19092,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: ["books/" + id + ".js"], after: bookIngest };
     return name;
   }
+  // a book's read-aloud lexicon, only where listen/pron/index.js lists one (null otherwise: nothing to fetch)
+  function pronBundle(id) {
+    if ((window.FOLIO_PRON_BOOKS || []).indexOf(id) < 0) return null;
+    const name = "pron:" + id;
+    if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: ["listen/pron/" + id + ".js"] };
+    return name;
+  }
   function bookOrigBundle(b) {
     const name = "bookOrig:" + b.id;
     if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: ["books/" + b.id + "." + b.origLang + ".js"], after: bookOrigIngest };
@@ -19474,6 +19485,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     hideWBTools();
     hideAdminEditBtn();
     ttsStop();        // navigating away silences any in-progress read-aloud
+    if (window.FolioListen) FolioListen.stop();   // …and the Library's player, whose dock lives on <body>
     /* …and drops the outgoing page's keyboard handler. `attachKeys` detaches the previous one, so two
        pages could never both be listening — but a page with no shortcuts of its own attaches nothing, and
        the last handler stayed live over it. Pressing Space on the Library after a study session therefore
@@ -25549,7 +25561,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the menu is BUILT from what is actually there — a row that would do nothing is not shown. Remove is
      here because Highlight writes something permanent: an item that can only ever be added is a trap
      the first time a reader mis-drags. */
-  function wireBookCtxMenu(pageEl, onHighlight, onRemoveHighlight) {
+  function wireBookCtxMenu(pageEl, onHighlight, onRemoveHighlight, onReadFrom) {
     if (!pageEl || pageEl._bkCtxWired) return;
     pageEl._bkCtxWired = true;
     pageEl.addEventListener("contextmenu", (e) => {
@@ -25560,6 +25572,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (!text && !hl) return;                    // nothing to act on → leave the browser's own menu alone
       e.preventDefault();
       const items = [];
+      /* READ FROM HERE (Dec 2026) opens the player at the sentence holding the selection's start, so it is first;
+         "Read just this" is the old Read aloud, the selected words and nothing after them. The range is cloned
+         now: the menu's own click can collapse the selection before the lazy player arrives. */
+      const fromRange = text && inProse && onReadFrom && ttsSupported() ? sel.getRangeAt(0).cloneRange() : null;
+      if (fromRange) items.push({ label: "Read from here", act: () => onReadFrom(fromRange) });
       if (text && inProse) items.push({ label: "Highlight", colors: WB_HL_COLORS, act: (c) => onHighlight(c) });
       if (hl) items.push({ label: "Remove highlight", act: () => onRemoveHighlight(hl) });
       if (text) items.push({ label: "Copy", act: () => copySelText(text) });
@@ -25577,7 +25594,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       } });
       // shown only where the device can actually speak — an item that toasts "not available" is worse
       // than one that is not offered
-      if (text && ttsSupported()) items.push({ label: "Read aloud", act: () => ttsSay([{ text: text }], 0) });
+      if (text && ttsSupported()) items.push({ label: "Read just this", act: () => { if (window.FolioListen) FolioListen.stop(); ttsSay([{ text: text }], 0); } });
       showCtxMenu(e.clientX, e.clientY, items);
     });
   }
@@ -36500,6 +36517,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${/* the way back to the first-open card, exactly as the shelf's "?" and the Atlas's are — a page
               that explains itself once and then never again is a page whose explanation cannot be
               re-read. It sits at the end of the bar, past the controls it describes. */""}
+        ${/* LISTEN (Dec 2026): the read-aloud player (listen/listen.js, lazy). Drawn wherever the Speech API exists; a
+              device with the API and no voice is told why on the press (ttsSilentNote) rather than shown nothing. */""}
+        ${ttsSupported() ? `<button class="bk-nav bk-listen-btn" type="button" id="bkListen" aria-pressed="false" aria-label="Listen: read the book aloud" title="Listen (read aloud)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><span class="bk-listen-lbl">Listen</span></button>` : ""}
         <button class="bk-nav bk-help-btn" type="button" id="bkHelp" aria-label="How to read a book here" title="How to read a book here">?</button>
       </div>
       <div class="bk-toc" id="bkTocPanel" hidden></div>
@@ -36519,6 +36540,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     const pageEl = root.querySelector("#bkPage");
     const tabsEl = root.querySelector("#bkTabs");
+    let listenPaint = null;   // the read-aloud player's hook, called once a chapter has painted and been laid out
     const tocEl = root.querySelector("#bkTocPanel");
 
     /* THE READING CLOCK (Aug 2026, on request). The study page's own ticker, shared — see
@@ -36648,6 +36670,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           window.scrollTo({ top: Math.max(0, top - 80), behavior: "auto" });
         }
         markPos();
+        if (listenPaint) listenPaint(c);
       });
     }
 
@@ -36948,6 +36971,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        fiftieth of the chapter. */
     let posT = 0;
     function markPos() {
+      // while the read-aloud player is playing, the VOICE owns the place (it writes the sentence it reads)
+      if (window.FolioListen && FolioListen.owns()) return;
       const h = pageEl.offsetHeight || 1;
       // measured a third of the way down the viewport, not at its top edge: that is roughly where a
       // reader's eye is, and it means reopening the book puts the line they stopped on back in front of
@@ -37150,6 +37175,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const ae = document.activeElement;
       if (ae && (ae.isContentEditable || ae.tagName === "INPUT" || ae.tagName === "TEXTAREA" || ae.tagName === "SELECT")) return;
+      if (window.FolioListen && FolioListen.key(e)) return;   // the player's keys, only while it is open
       if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
       else if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
     });
@@ -37228,7 +37254,45 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         p.normalize();
       });
     }
-    wireBookCtxMenu(pageEl, addHighlight, removeHighlight);
+    /* ---- LISTEN: the read-aloud player (Dec 2026; listen/listen.js, docs/library-feature.md "The read-aloud player") ----
+       app.js keeps the button, the selection menu's "Read from here" and this context; the player is lazy. */
+    function listenEnsureOrig() {
+      if (pageEl.querySelector(".bk-bi")) { if (!bookOrigOn()) toggleOrig(); return Promise.resolve(true); }
+      if (!b.origLang || cur.intro) return Promise.resolve(false);
+      return ensureData(bookOrigBundle(b)).then((ok) => {
+        if (!ok || !pageEl.isConnected || !bookOriginal(b.id)) return false;
+        const h = pageEl.offsetHeight || 1;
+        const frac = Math.max(0, Math.min(1, (window.scrollY + window.innerHeight * 0.35 - pageEl.offsetTop) / h));
+        setBookOrigOn(true); paint(cur, frac);
+        return !!pageEl.querySelector(".bk-bi");
+      });
+    }
+    const listenBtn = root.querySelector("#bkListen");
+    const listenCtx = () => ({
+      b, chapters, pageEl, root, setReadingPos, bookPhone, ttsEnVoices, ttsVoiceEn, speechVoiceFor, prefersReducedMotion,
+      getCur: () => cur, go: (c) => go(c, true), getPos: () => readingPos(b.id), ensureOriginal: listenEnsureOrig,
+      toast: (m) => toast(m), onPaint: (fn) => { listenPaint = fn; },
+      onState: (on) => {
+        if (!listenBtn) return;
+        listenBtn.classList.toggle("on", on);
+        listenBtn.setAttribute("aria-pressed", on ? "true" : "false");
+        const l = listenBtn.querySelector(".bk-listen-lbl"); if (l) l.textContent = on ? "Listening" : "Listen";
+      },
+    });
+    function listenOpen(range) {
+      if (!ttsCanSpeak()) { toast(ttsSilentNote(), TTS_NOTE_MS); return; }
+      ensureData("listen").then((ok) => {
+        if (!pageEl.isConnected) return;
+        if (!ok || !window.FolioListen) { toast("The player could not be loaded. Check your connection and try again."); return; }
+        const pb = pronBundle(b.id);
+        // a lexicon that fails to load costs the names their pronunciation, not the book its voice
+        (pb ? ensureData(pb) : Promise.resolve(true)).then(() => { if (pageEl.isConnected) FolioListen.open(listenCtx(), { range: range }); });
+      });
+    }
+    if (listenBtn) listenBtn.addEventListener("click", () => {
+      if (window.FolioListen && FolioListen.isOpen()) FolioListen.stop(); else listenOpen(null);
+    });
+    wireBookCtxMenu(pageEl, addHighlight, removeHighlight, (range) => listenOpen(range));
 
     // …and an ADDRESSED section starts at the top even when it happens to be the chapter the reader left,
     // which is the "a deliberate move starts at the top; only a resume restores a depth" rule again
