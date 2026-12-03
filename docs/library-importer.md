@@ -4034,3 +4034,25 @@ cells**. Kept nested they did not line up row for row (the climate table, first 
 Counted on every run (`JEFF`). Re-run after touching: `node .claude/fetch-book.js jefferson-notes-virginia --force
 --skip-original` (29 fetches) and check `jefferson: {"tables":34,"zipped":2,"spacers":8,"flattened":45,"stacked":4,
 "nested":1,"lines":10,"braces":56,"markers":9}`.
+
+## `prep: "faxian"` — Legge's Faxian, notes in round brackets and characters the transcription lost (Dec 2026)
+
+Wikisource's *Record of the Buddhistic Kingdoms* is Giles's translation (1877), not Legge's, so the text is Project
+Gutenberg 2124 (the 1886 Clarendon edition; PGLAF's mirror, gutenberg.org answered 503). `faxianPrep` rewrites it for
+`extractPgChapters`, every count throwing on a mismatch:
+- **40 divisions**, the chapters only (Legge's Preface, Introduction and the half-title go). Each `<h2>` ("CHAPTER
+  I.<br />FROM CH’ANG-GAN …") is read as the run I..XL and dropped; `titleOf` holds Legge's titles in title case.
+- **Notes are typed, not linked**: "(N)" in a text paragraph, "(N) …" as a `<p class="footnote">` under a centred
+  "NOTES". Legge prints one note's figure at two or three places when it covers them all (the scan has them so), so a
+  figure may repeat but never skip or go back, and every note must be cited: 413 notes, 428 markers. The printing
+  numbers notes by the page; the transcriber renumbered them by the chapter. **Chapter VI's "Tushita" marker is
+  missing** from the transcription; placed off the scan (archive.org `recordofbuddhist00fahsuoft`, p. 25) and the two
+  after it renumbered.
+- **The Chinese characters of Legge's notes were never transcribed**: Gutenberg prints `{.}` for each, 191, all in the
+  notes. Each run becomes one `[Chinese]` (counted) and the About page says so. The scan's characters are legible
+  (pp. 25, 30 were looked at), so they could be restored by reading the page images — not done; a guess is not a reading.
+  One Greek phrase typed in Latin letters in braces (chapter IX, note 1) is replaced by the printing's Greek.
+- The CRLF file is normalised first; the entity pass stops at Gutenberg's END line (its licence uses `&bull;`).
+
+Re-run after touching: `node .claude/fetch-book.js faxian-buddhistic-kingdoms` (reads the cache; check "40 divisions,
+413 notes (428 markers …)" and no warnings), then `node .claude/book-emend.js --apply faxian-buddhistic-kingdoms`.
