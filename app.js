@@ -13503,6 +13503,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 98 inks above: 13.3 from
      its nearest, 9.60:1 on the tightest light paper. */
   "Leo Tolstoy": "#391818",
+  /* Dec 2026, adding Gibb's Ibn Battuta: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 99 inks above (the brown
+     first taken here was War and Peace's, placed the same day): 13.1 from its nearest, 5.09:1 on the tightest light paper. */
+  "Ibn Battuta": "#514E30",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -19096,6 +19100,46 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          god; YUAN is a person's name, not the dynasty; SUI the pearl of Duke Sui; CHUANG King Chuang of Ch‘u, not the
          Zhuang people; the MIDDLE KINGDOM is China, not Egypt's; MICHIGAN is the university whose copy was scanned. */
       glossOff: ["Shu_(Egyptian_god)", "Yuan_dynasty", "Sui_dynasty", "Zhuang_people", "Middle_Kingdom_of_Egypt", "Michigan"],
+    },
+    {
+      id: "ibn-battuta-travels",
+      title: "The Travels of Ibn Battuta",
+      subtitle: "Travels in Asia and Africa, 1325–1354",
+      author: "Ibn Battuta",
+      /* Ibn Juzayy's colophon: the dictation was finished on 9 December 1355. */
+      written: "1355",
+      year: 1355,
+      tradition: "Medieval Europe",
+      form: "Travel and memoir",
+      translator: "H. A. R. Gibb",
+      edition: "Ibn Battuta: Travels in Asia and Africa, 1325–1354, The Broadway Travellers, George Routledge & Sons, London, 1929",
+      /* US public domain since 2025 (published 1929); Gibb d. 1971, so life plus seventy runs to 2041 — stated. */
+      rights:
+        "Public domain in the United States: H. A. R. Gibb published this translation in London in 1929, and " +
+        "works published that year entered the American public domain in 2025. Gibb died in 1971, so where " +
+        "copyright lasts for the author's life plus seventy years it remains in copyright until the end of 2041. " +
+        "Ibn Battuta's Arabic is nearly seven centuries old. Gibb's introduction, notes and indexes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/travelsinasiaafr0000ibnb",
+      /* NO TRANSCRIPTION EXISTS: read off three OCRs of the 1929 setting and voted word by word (the `ocrvote`
+         layout, .claude/ocr-vote.js, with the entry's tokenFix for the printing's st/ct ligatures and accents).
+         Gibb's selection: two Books, fourteen chapters, titled by their numerals alone. */
+      chapterWord: "Chapter",
+      count: 14,
+      total: 14,
+      parts: [
+        { n: 1, label: "Book I", note: "Tangier to the Indus" },
+        { n: 2, label: "Book II", note: "India, the Maldives, China, Granada and Mali" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered front matter and all fourteen chapters
+         (book-gloss-sweep, 131 keys, Dec 2026). MUHAMMAD is as often Sultan Muhammad ibn Tughluq or Ibn Battuta himself;
+         SHU is Shu‘ayb, JUDAH the patriarch, TIN Dayr at-Tin, SUSA the Tunisian port, ARDS a place near Mecca, DARA,
+         SIWAS (Sivas), RASHID (Harun ar-Rashid), MINA (by Mecca), KHADIJA (the queen of the Maldives), FIVE MOUNTAINS,
+         MANOR (Manor Mandali), PENINSULA (Spain) and TRIPOLI (two cities, neither the modern capital) are namesakes.
+         BADR is the battlefield on the pilgrim road in chapter I and a man's name after it. */
+      glossOff: ["Muhammad", "Shu_(Egyptian_god)", "Kingdom_of_Judah", "Tin", "Susa", "Plough", "Dara_(Gaya)", "Siwa_Oasis",
+        "Rashid", "Mina_(unit)", "Khadija_bint_Khuwaylid", "Five_Mountain_System", "Manorialism", "Peninsula", "Tripoli"],
+      glossOffIn: { "Battle_of_Badr": [[2, 14]] },
     },
     {
       id: "bradford-plymouth-plantation",

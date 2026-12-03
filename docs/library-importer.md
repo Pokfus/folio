@@ -3040,7 +3040,7 @@ later chapter by one. If it throws, re-measure the table by the same alignment; 
 by hand to make it pass. The transcription's names were already in pinyin (not Legge's spelling); the
 entry's `fixes` convert the five the conversion missed.
 
-## `layout: "ocrvote"` — a book read off several OCRs of one printing, voted word by word (Nov 2026, the Xunzi and the Mozi)
+## `layout: "ocrvote"` — a book read off several OCRs of one printing, voted word by word (Nov 2026, the Xunzi and the Mozi; Dec 2026, Ibn Battuta)
 
 For a book with **no transcription anywhere**. The engine is its own file, `.claude/ocr-vote.js` (zero deps; a
 `kind: "pdf"` witness needs poppler's `pdftotext`), called from the one `ocrvote` branch; the entry's `ocr` block lists
@@ -3070,9 +3070,24 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   omission mark and is kept as `* * * * *` — stripped with the footnote marks, it would hide where Dubs left text out.
 - **The dictionary is PINNED** (`DICT_SHELF`, the 87 English books of Nov 2026 plus the other ocrvote book): read off
   the live shelf, a re-run after a merge that brought books with OCR noise of their own turned "Yu" into "Yh".
-Re-run after touching: `node .claude/fetch-book.js xunzi` and `node .claude/fetch-book.js mozi` (cached; the output
-should be byte-identical to the committed files), check that every `refix`
-fired, "20 chapters; 4 head(s)" / "36 chapters", "18 row(s) of asterisks", and `node .claude/book-audit.js`.
+- **A printing whose TYPE misleads every scan** (Dec 2026, Gibb's Ibn Battuta, the third book): four entry options, each
+  inert unless declared. `ocr.tokenFix(t, prev, isWord, lex)` reads each token before the single-confusion repair —
+  Gibb's st/ct LIGATURES (each scan misreads them its own way: "Stay"/"Slay"/"Alay", "moét"/"moft"/"mo^"; a token that is
+  not a word takes the ONE combination of its ligature glyphs that is, a capital St/Sl/Al is lowered only mid-sentence)
+  and his ACCENTED long vowels (á read as a, A, 4 or d; `lex` counts every token in all the witnesses, so "Hijdz" takes
+  "Hijaz" only where the scans print it). With a tokenFix, **a token printed identically in two witnesses or more, three
+  times or more, is never "repaired"**: `mkFixer`'s two-step search had made Madina Medina, Hims Huns and dirham dirhem in
+  every witness alike, where no vote could undo it. `opt.notSign` reads a line-end `¬` as the hyphen, `opt.caretLig` keeps
+  a `^` touching a letter (the DLI's ligature) instead of dropping it as a footnote mark, and `ocr.subs` adds confusions to
+  `internalFix`. A drop capital the primary alone misreads must be mapped in the tokenFix: left to the vote, the other
+  scans' word is inserted after the token before it — the last word of the previous chapter.
+- **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
+  the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
+
+Re-run after touching: `node .claude/fetch-book.js xunzi`, `node .claude/fetch-book.js mozi` and
+`node .claude/fetch-book.js ibn-battuta-travels` (cached; the output should be byte-identical to the committed files —
+see the Xunzi note above), check that every `refix`
+fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters", "18 row(s) of asterisks", and `node .claude/book-audit.js`.
 
 
 ## `prep: "ebbinghaus"` — a report of experiments: tables, formulas, numbered sections (Nov 2026, Ebbinghaus's Memory)
