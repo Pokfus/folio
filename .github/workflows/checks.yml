@@ -314,6 +314,14 @@ jobs:
       - name: check-library (the Library's three tables agree)
         if: ${{ !cancelled() }}
         run: node .claude/check-library.js
+      - name: build-pron --check (the read-aloud's pronunciation lexicons are current)
+        if: ${{ !cancelled() }}
+        run: |
+          node .claude/build-pron.js --self-test
+          node .claude/build-pron.js --check
+      - name: test-listen-segment (the read-aloud's sentence splitter)
+        if: ${{ !cancelled() }}
+        run: node .claude/test-listen-segment.js
       - name: book-emend --check (emendations applied, the house form, the glossary switch-offs)
         if: ${{ !cancelled() }}
         run: node .claude/book-emend.js --check
