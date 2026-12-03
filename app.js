@@ -13433,6 +13433,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      12.1 from Augustus, 12.6 from Luther and 13.2 from Ebbinghaus, none read beside Jacobs; Paine stands 34.0
      off, Franklin 52.2, Bradford 64.1, Jefferson 85.8, Douglass 92.1. It reads 5.92:1 on the tightest light paper. */
   "Harriet Jacobs": "#810069",
+  /* Dec 2026, adding Up from Slavery, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three distinct light papers, cards and second papers, 22 or more from the fifteen light inks; a sweep of the
+     cube at a step of 3, which now tops out at 11.8). THE EURIPIDES TEST: held 25 or more from Douglass, Jacobs,
+     Franklin, Lincoln and Jefferson, the sweep's best are indigos, the generic `--tile` fallback, so not those: this dark
+     rust at 11.6, from Livy 11.6, the Poetic Edda 11.8 and the Russian Primary Chronicle 11.8, none read beside
+     Washington; Douglass stands 57.4 off, Jacobs 66.1, Jefferson 71.2, Lincoln 75.5, Franklin 76.8. It reads 6.17:1 on
+     the tightest light paper. */
+  "Booker T. Washington": "#782400",
   /* Nov 2026, adding Common Sense, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three distinct light papers, cards and second papers, 22 or more from the fifteen light inks; a sweep of
      the cube at a step of 3, which tops out at 14.0). THE EURIPIDES TEST: the sweep's best sit 13.7–14.0 from
@@ -19179,6 +19187,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 45,
       total: 45,
+    },
+    {
+      id: "washington-up-from-slavery",
+      title: "Up from Slavery",
+      subtitle: "An Autobiography",
+      author: "Booker T. Washington",
+      written: "1900–1901",
+      year: 1900,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: written in English. */
+      edition: "The first edition, Doubleday, Page & Co., New York, 1901",
+      /* No limit to state: printed in 1901, its author dead since 1915. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Booker T. Washington published Up from Slavery in New York in 1901 and died in " +
+        "1915. The text is the validated Wikisource transcription of the first edition, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Up_From_Slavery",
+      /* NO `origLang`: the book is English. Eighteen sections — Washington's Preface and his seventeen chapters —
+         so a tab's number runs one ahead of the chapter's (the front matter says so). No `parts`. */
+      chapterWord: "Section",
+      count: 18,
+      total: 18,
     },
     {
       id: "paine-common-sense",
@@ -30046,6 +30078,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       text: "All sorts of ideas, if left to themselves, are gradually forgotten. This fact is generally known." },
     { book: "douglass-narrative", n: 12, t: "Chapter X", p: 11,
       text: "This battle with Mr. Covey was the turning-point in my career as a slave. It rekindled the few expiring embers of freedom, and revived within me a sense of my own manhood. It recalled the departed self-confidence, and inspired me again with a determination to be free. The gratification afforded by the triumph was a full compensation for whatever else might follow, even death itself. He only can understand the deep satisfaction which I experienced, who has himself repelled by force the bloody arm of slavery. I felt as I never felt before. It was a glorious resurrection, from the tomb of slavery, to the heaven of freedom. My long-crushed spirit rose, cowardice departed, bold defiance took its place; and I now resolved that, however long I might remain a slave in form, the day had passed forever when I could be a slave in fact." },
+    { book: "washington-up-from-slavery", n: 4, t: "III. The Struggle for an Education", p: 18,
+      text: "I was one of the happiest souls on earth. The sweeping of that room was my college examination, and never did any youth pass an examination for entrance into Harvard or Yale that gave him more genuine satisfaction. I have passed several examinations since then, but I have always felt that this was the best one I ever passed." },
     { book: "jacobs-incidents", n: 43, t: "XLI. Free at Last", p: 35,
       text: "Reader, my story ends with freedom; not in the usual way, with marriage. I and my children are now free! We are as free from the power of slaveholders as are the white people of the north; and though that, according to my ideas, is not saying a great deal, it is a vast improvement in my condition. The dream of my life is not yet realized. I do not sit with my children in a home of my own. I still long for a hearthstone of my own, however humble." },
     { book: "darwin-origin-of-species", n: 15, t: "XIV. Recapitulation and Conclusion", p: 48,
