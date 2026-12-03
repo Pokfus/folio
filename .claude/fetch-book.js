@@ -26037,6 +26037,156 @@ const BOOKS = {
       [/"A PARODY\.<\/p>\n<\/blockquote>\n<blockquote>\n/g, '"A PARODY.</p>\n', "Appendix: the parody's title joined to its verses"],
     ],
   },
+  "stowe-uncle-toms-cabin": {
+    title: "Uncle Tom's Cabin",
+    // the title page's full title
+    subtitle: "Or, Life Among the Lowly",
+    author: "Harriet Beecher Stowe",
+    /* NO `translator`: written in English. */
+    edition: "The first edition, John P. Jewett & Company, Boston, 1852, in two volumes",
+    written: "1851–1852",
+    year: 1851,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Stowe published the novel as a serial in The National Era (1851–52) and as a book in Boston in March 1852;
+       she died in 1896. There is no copyright in it anywhere. The transcription is Wikisource's
+       `Uncle Tom's Cabin (1852)`, of the two scans `Uncle Tom's cabin, or, Life among the lowly (1852 Volume 1
+       Original).djvu` and `(… Volume 2 Original).djvu` (title pages: John P. Jewett & Company, Boston; Jewett,
+       Proctor & Worthington, Cleveland, 1852), and VALIDATED: every page of the 45 chapters fetched carries
+       `data-page-quality="4"`. This scan has no preface (its pagelist runs title, colophon, contents ix–x, then
+       p. 13); Wikisource's `Uncle Tom's Cabin (1851 Prefaced)`, from another 1852 scan, carries Stowe's short
+       Preface, which is not taken. No notes. Its spellings are the printing's own ("would n't",
+       "Reässured") and are left; the chapter titles are the contents', but where the
+       chapter's own head differs (XXVIII "Reunion", XXXIX "The Stratagem", the contents "Re-union", "Strategem") the
+       head's. */
+    rights:
+      "Public domain worldwide. Harriet Beecher Stowe published Uncle Tom's Cabin as a serial in 1851–52 and " +
+      "as a book in Boston in 1852, and died in 1896. The text is the validated Wikisource transcription of the " +
+      "first edition, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Uncle_Tom%27s_Cabin_(1852)",
+
+    /* THE FRONT MATTER — chapter 0. The plot is read off this text; the dates of the serial and the book, the
+       Fugitive Slave Act, Stowe's life and the book's sales are the part every account of it agrees on. The
+       remark attributed to Lincoln on meeting her is left out: it is not recorded at the time. */
+    about: [
+      "<b>Uncle Tom's Cabin; or, Life Among the Lowly</b> is a novel about American slavery, written by " +
+        "Harriet Beecher Stowe in answer to the Fugitive Slave Act of 1850, which required the people of the " +
+        "free states to help return escaped slaves to their owners. It ran first as a weekly serial in " +
+        "<i>The National Era</i>, an anti-slavery paper in Washington, from June 1851 to April 1852, and came " +
+        "out as a book in Boston in March 1852. It was the best-selling novel of the century in the United " +
+        "States, and the most influential book of the argument over slavery that ended in the Civil War.",
+      "It follows two lines out of one sale. Mr. Shelby, a Kentucky planter in debt, sells two slaves to a " +
+        "trader, Haley: Tom, his most trusted man, and Harry, the small son of Eliza, his wife's maid. Eliza " +
+        "takes the boy and runs that night, crossing the Ohio River on the breaking ice, and with the help of " +
+        "a senator's household and a settlement of Quakers she is joined by her husband, George Harris, who " +
+        "has escaped from his own master; the family is hunted north towards Canada. Tom, who will not run, " +
+        "is taken down the Mississippi. On the steamboat he saves a little girl, Eva St. Clare, from drowning, " +
+        "and her father, Augustine St. Clare, buys him and takes him to New Orleans.",
+      "In the St. Clare house the novel sets out its arguments: St. Clare, who condemns slavery and lives on it; " +
+        "his cousin from Vermont, Miss Ophelia, who opposes it and recoils from the people it holds; the slave " +
+        "child Topsy; and Eva, whose death is the book's most famous scene. St. Clare is killed before he has " +
+        "signed Tom's freedom, and Tom is sold at auction to Simon Legree, who works a cotton plantation on the " +
+        "Red River. There, among the enslaved women Cassy and Emmeline, the last part of the book plays out. " +
+        "The final chapters bring the lines together, and a closing address in the author's own voice, " +
+        "<i>Concluding Remarks</i>, tells the reader that the separate incidents of the story are, for the most " +
+        "part, drawn from fact, and asks what every Christian in the free states can do.",
+      "Stowe was born in Litchfield, Connecticut, in 1811, a daughter of the preacher Lyman Beecher, and lived " +
+        "for eighteen years in Cincinnati, across the Ohio from the slave state of Kentucky, before moving to " +
+        "Maine in 1850, where she wrote the book. It sold some three hundred thousand copies in the United States " +
+        "in its first year, and many more in Britain. It was attacked as false by defenders of slavery, and in " +
+        "1853 she answered with <i>A Key to Uncle Tom's Cabin</i>, setting out the documents behind it. She died " +
+        "in Hartford, Connecticut, in 1896. The stage versions that toured for decades after, which she did not " +
+        "control, turned Tom into the meek figure whose name became an insult; the Tom of the book is a man who " +
+        "dies rather than betray two women to their master.",
+      "The text here is the first edition, published by John P. Jewett & Company of Boston in two volumes in " +
+        "1852, in its own spelling (<i>would n't</i>, <i>reässured</i>). Volume I holds chapters I–XVIII and " +
+        "Volume II chapters XIX–XLV. The chapter titles are the book's own. Its dialect speech is Stowe's " +
+        "rendering of how her characters talked, and its language about race is that of 1852, including a slur " +
+        "put in the mouths of slaveholders and traders, and ideas about race that the book shares with its time. " +
+        "Not included: the title pages, the tables of contents and the illustrations. Another printing of " +
+        "1852 opens on a short preface by Stowe; the scan of this one has none, and it is not included.",
+    ],
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 18 },
+      { n: 2, label: "Volume II", from: 19, to: 45 },
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 45 }, (_, i) => i + 1),
+    page: (n) => "Uncle Tom's Cabin (1852)/Volume " + (n <= 18 ? 1 : 2) + "/Chapter " + n,
+    // the two tables of contents' titles, transcribed (the wiki's page names carry none)
+    titleOf: (n) => [
+      "In Which the Reader Is Introduced to a Man of Humanity",
+      "The Mother",
+      "The Husband and Father",
+      "An Evening in Uncle Tom's Cabin",
+      "Showing the Feelings of Living Property on Changing Owners",
+      "Discovery",
+      "The Mother's Struggle",
+      "Eliza's Escape",
+      "In Which It Appears That a Senator Is but a Man",
+      "The Property Is Carried Off",
+      "In Which Property Gets into an Improper State of Mind",
+      "Select Incident of Lawful Trade",
+      "The Quaker Settlement",
+      "Evangeline",
+      "Of Tom's New Master, and Various Other Matters",
+      "Tom's Mistress and Her Opinions",
+      "The Freeman's Defence",
+      "Miss Ophelia's Experiences and Opinions",
+      "Miss Ophelia's Experiences and Opinions, Continued",
+      "Topsy",
+      "Kentuck",
+      "\"The Grass Withereth—The Flower Fadeth\"",
+      "Henrique",
+      "Foreshadowings",
+      "The Little Evangelist",
+      "Death",
+      "\"This Is the Last of Earth\"",
+      "Reunion",
+      "The Unprotected",
+      "The Slave Warehouse",
+      "The Middle Passage",
+      "Dark Places",
+      "Cassy",
+      "The Quadroon's Story",
+      "The Tokens",
+      "Emmeline and Cassy",
+      "Liberty",
+      "The Victory",
+      // the chapter's own head; the contents misprints it "Strategem"
+      "The Stratagem",
+      "The Martyr",
+      "The Young Master",
+      "An Authentic Ghost Story",
+      "Results",
+      "The Liberator",
+      "Concluding Remarks",
+    ][n - 1],
+    minChars: 3000,
+    /* The printed head of every chapter — "CHAPTER IV." over its title in capitals, which the tab already says — and,
+       over chapters I and XIX, the volume's half-title. They arrive as one centred block, i.e. a blockquote. Chapter
+       VIII's head has its numeral only. Chapter XIX's half-title nests a second block, which no head shape reaches:
+       a reFixes row below takes that one. */
+    dropHeads: [/^(?:UNCLE TOM'S CABIN: OR, LIFE AMONG THE LOWLY\. )?CHAPTER [IVXL]+\.(?: .*)?$/],
+    reFixes: [
+      [/^<blockquote>\n<p>UNCLE TOM'S CABIN<\/p><p>OR,<\/p>\n<blockquote>\n<p>LIFE AMONG THE LOWLY\.<\/p>\n<\/blockquote>\n<p>CHAPTER XIX\.<\/p><p>MISS OHPELIA'S EXPERIENCES AND OPINIONS, CONTINUED\.<\/p>\n<\/blockquote>\n/g, "",
+       "XIX: the half-title and the chapter head, a block nested in a block"],
+      /* THE SIX ILLUSTRATIONS (Hammatt Billings's plates) are not taken; their captions survive as blocks between
+         two scan pages. Where the plate fell inside a paragraph (V, XVII, XXXIV) the two halves are joined again. */
+      [/<\/p>\n<blockquote>Eliza comes to tell Uncle Tom that he is sold, and that she is running away to save her child\. Page 62\.<\/blockquote>\n<p>/g, " ",
+       "V: the plate's caption, inside a paragraph"],
+      [/<\/p>\n<blockquote>the freeman's defence\. page 284\.<\/blockquote>\n<p>/g, " ",
+       "XVII: the plate's caption, inside a paragraph"],
+      // here the paragraph's first half is still a bare run when the rows apply, so it is given its <p> as well
+      [/\n"Drink all ye want," she said; "I knew how it would be\.\n<blockquote>\n<p>CASSY MINISTERING TO UNCLE TOM AFTER HIS WHIPPING Page 198\.<\/p>\n<\/blockquote>\n<p>/g,
+       '\n<p>"Drink all ye want," she said; "I knew how it would be. ', "XXXIV: the plate's caption, inside a paragraph"],
+      [/\n<blockquote>(?:the auction sale\. page 174\.|little eva reading the bible to uncle tom in the arbor\.|the fugitives are safe in a free land)<\/blockquote> ?/g, "\n",
+       "XII, XXII, XXXVII: a plate's caption between paragraphs"],
+      /* The blank line the transcription keeps under an epigraph, an advertisement and a letter's signature. */
+      [/<p><br>\n/g, "<p>", "a paragraph opening on a blank line"],
+      [/<p><br><\/p>\n/g, "", "XLIII: an empty paragraph under George's letter"],
+    ],
+  },
   "lewis-clark-journals": {
     title: "The Journals of Lewis and Clark",
     subtitle: "1804–1806",

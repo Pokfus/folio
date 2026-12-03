@@ -13561,6 +13561,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (the dusky rose first taken here was Ashoka's, placed the same day): this deep wine stands 12.4 from its nearest,
      Wu Cheng'en, and reads 7.13:1 on the tightest light paper. */
   "Adam Smith": "#720039",
+  /* Dec 2026, adding Uncle Tom's Cabin: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 109 inks above. THE EURIPIDES
+     TEST: held 19 or more from Douglass, Lincoln, Jefferson, Tolstoy and Voltaire, read beside it, this dark slate stands
+     12.3 from its nearest and 23.7 from the nearest of those, and reads 6.95:1 on the tightest light paper. */
+  "Harriet Beecher Stowe": "#393651",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -18992,6 +18997,34 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          and Newport. */
       glossOff: ["Lucretia", "Noah", "Austin", "Augustus", "Stanley,_Falkland_Islands", "Richmond", "Cat", "Water",
         "Providence", "Italic_peoples", "Sparta", "Israel", "India"],
+    },
+    {
+      id: "stowe-uncle-toms-cabin",
+      title: "Uncle Tom's Cabin",
+      subtitle: "Or, Life Among the Lowly",
+      author: "Harriet Beecher Stowe",
+      written: "1851–1852",
+      year: 1851,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Tales and fiction",
+      /* NO `translator`: written in English. */
+      edition: "The first edition, John P. Jewett & Company, Boston, 1852, in two volumes",
+      /* No limit to state: printed in 1852, its author dead since 1896. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Harriet Beecher Stowe published Uncle Tom's Cabin as a serial in 1851–52 and " +
+        "as a book in Boston in 1852, and died in 1896. The text is the validated Wikisource transcription of the " +
+        "first edition, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Uncle_Tom%27s_Cabin_(1852)",
+      /* NO `origLang`: the book is English. Forty-five chapters in the first edition's two volumes. */
+      parts: [
+        { n: 1, label: "Volume I", note: "Chapters I–XVIII" },
+        { n: 2, label: "Volume II", note: "Chapters XIX–XLV" },
+      ],
+      chapterWord: "Chapter",
+      count: 45,
+      total: 45,
     },
     {
       id: "paine-common-sense",
