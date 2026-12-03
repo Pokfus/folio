@@ -35,12 +35,12 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1478", released: "2026-12-03T05:09Z" };
+window.FOLIO_VERSION = { v: "1.1479", released: "2026-12-03T05:12Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; seventeen new books",
+    t: "Listen to the Library; Egypt rewritten; 17 new books; battle overviews",
     items: [
       "<b>Listen</b> to any book in the Library: your device's voice reads it sentence by sentence — pause, step back and forward, or tap a sentence to start there.",
       "Each date on a card's answer now carries <b>footnotes to the sources</b> that give it, wherever the card's background cites that date.",
@@ -67,6 +67,12 @@ window.CHANGELOG = [
       "Seven cards get new pictures, map windows, wording or dating rows, and \u2018eyes\u2019 is glossed only in Biology.",
       "The Library has a <b>Newly added</b> banner of its latest texts, right above the search box, which now sits directly over the list.",
       "Sorted by date, the Library's shelf now marks <b>each century from 1 CE</b> on its own instead of grouping several together.",
+      "Battle and war cards gain a cited <b>Overview</b>: each side's states and leaders with flags, troops and losses with share bars, and how it ended (24 cards).",
+      "<b>What year?</b> has 37 years instead of 15, five events from five different countries per round, and a timeline in single years.",
+      "A played minigame now turns <b>green with a tick</b> like a finished deck, and gold when perfect.",
+      "On vocabulary cards, the <b>forms and conjugation table</b> now sits right above the example sentences.",
+      "Pinyin such as <b>xī</b> no longer shows the dot of the i under the tone mark.",
+      "The <b>Collection / All</b> switch on card maps no longer cuts off the chosen option's outline at its corners.",
     ],
   },
   {
