@@ -268,7 +268,10 @@ function bookStream(pages, opt) {
         (/^(BOOK|CHAPTER)\b/i.test(txt) && r.ind > 2) ||
         // a centred line straight after a BOOK / CHAPTER head is its title, whatever case the OCR read it in
         (r.ind > 2 && r.short > 2 && blocks.length && !cur && blocks[blocks.length - 1].k === "h" && opt.headExempt && opt.headExempt.test(blocks[blocks.length - 1].words.join(" ")));
-      const verse = !isHead && !afterHyphen && ((r.ind >= opt.verseInd && r.short > 1.0) || r.ind >= opt.verseInd + 1.2);
+      /* `verseShort` (Dec 2026, Legge's Zhuangzi): a verse line is a SHORT line. A row that runs to the column's end
+         and still measures deeply indented is a page whose column the OCR placed off its true edge; without this the
+         Zhuangzi had some forty mid-sentence rows set as verse. */
+      const verse = !isHead && !afterHyphen && ((r.ind >= opt.verseInd && r.short > 1.0) || (!opt.verseShort && r.ind >= opt.verseInd + 1.2));
       const paraStart = !verse && !afterHyphen && r.ind >= 0.7 && r.ind < opt.verseInd + 1.2;
       if (isHead) { flush(); blocks.push({ k: "h", words, leaf: p.leaf }); return; }
       if (verse) {
@@ -700,6 +703,9 @@ async function ocrVoteBook(BOOK, ctx) {
   const chapters = [];
   let si = -1, cur = null;
   for (const b of R.blocks) {
+    /* `opt.preHead` (Dec 2026, Legge's Zhuangzi): a block on a chapter's opening leaf, above its head, that is the
+       work's own title set once over its first chapter ("THE WRITINGS OF KWANG-ȜZE") — dropped, not a chapter. */
+    if (o.opt.preHead && b.k !== "h" && si + 1 < starts.length && b.leaf >= starts[si + 1][0] && o.opt.preHead.test(b.lines.join(" "))) continue;
     while (si + 1 < starts.length && b.leaf >= starts[si + 1][0]) {
       si++;
       if (b.k !== "h") throw new Error("ocrvote: chapter " + starts[si][1] + " should open on a head at leaf " + starts[si][0] + ", found: " + b.lines.join(" ").slice(0, 60));

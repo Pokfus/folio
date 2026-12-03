@@ -35,12 +35,12 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1522", released: "2026-12-03T20:41Z" };
+window.FOLIO_VERSION = { v: "1.1523", released: "2026-12-03T22:10Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 42 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 43 new books; battle overviews",
     items: [
       "Thomas Jefferson's <b>Notes on the State of Virginia</b> joins the Library, in the 1853 edition from his own annotated copy, its tables kept.",
       "W. E. B. Du Bois's <b>The Souls of Black Folk</b> joins the Library: the Forethought, all fourteen essays and the After-thought, in the edition of 1903.",
@@ -107,6 +107,7 @@ window.CHANGELOG = [
       "<b>300 cards gain a picture</b> across Russia, India, the United States, Astronomy, Korea, Biology, Palaeontology, Japan, Psychology and the Second World War.",
       "Darwin's <b>Expression of the Emotions</b> in the Library now shows its 21 woodcuts and 7 photographic plates where the 1872 edition set them.",
       "Euclid's <b>Elements</b> and Ebbinghaus's <b>Memory</b> in the Library now show their editions' own figures, 277 and 6, beside the text they illustrate.",
+      "The <b>Zhuangzi</b> joins the Library: all thirty-three Books of the Daoist classic, in James Legge's translation of 1891.",
     ],
   },
   {
