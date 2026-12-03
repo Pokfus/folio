@@ -476,7 +476,7 @@
      Keep this list in step with EXTRA_FIELDS in .claude/card-io.js — split-cards.js --check slices
      this declaration out by text and fails if the two have drifted, because a field app.js expects
      lazily and the splitter leaves eager is a field that ships twice. */
-  const CARD_EXTRA_FIELDS = ["abstract", "sources", "why", "quote", "image", "wiki", "questions", "places", "example"];   // `places` (Atlas v2 Phase 3a): the registry ids a card points at; nothing reads it until 3b
+  const CARD_EXTRA_FIELDS = ["abstract", "sources", "why", "quote", "image", "wiki", "questions", "places", "example", "overview"];   // `places` (Atlas v2 Phase 3a): the registry ids a card points at; nothing reads it until 3b
   const cardExtraPrefix = (id) => String(id || "").replace(/-\d+$/, "");
   /* Has this card's heavy half arrived? A community card never has one (its whole record is in the
      deck file), and a card with no prefix we ship simply answers yes so nothing waits for ever. */
@@ -13525,11 +13525,47 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      first taken here was Ibn Battuta's, placed the same day): this deep teal stands 13.0 from its nearest, Ptahhotep,
      and reads 8.07:1 on the tightest light paper. */
   "Mohandas K. Gandhi": "#003348",
+  /* Dec 2026, adding Whiston's Jewish War and Antiquities: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85,
+     4.5:1 on all forty-three light papers, papers-2 and cards in styles.css), with the Euripides test: the books read
+     beside Josephus (Tacitus, Suetonius, Cassius Dio, Livy, Polybius, Diodorus, Plutarch, Herodotus and the King James
+     Bible) held 25 or more off — the unconstrained best, a plum, stood 13.0 from Tacitus. This deep teal stands 11.4
+     from its nearest, Jefferson, and 32.7 from the nearest companion, Cassius Dio; 4.52:1 on the tightest light paper. */
+  "Flavius Josephus": "#275D5A",
+  /* Dec 2026, adding Hultzsch's Inscriptions of Asoka: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1
+     on all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 102 inks
+     above (the olive first taken here was Ibn Battuta's, placed the same day): this mulberry, 13.0 from Tacitus, 4.68:1
+     on the tightest light paper. THE EURIPIDES TEST: held 19 or more from the Indian books read beside it — Vyasa 37.8,
+     Valmiki 39.1, Gandhi 44.8, Kalidasa 47.8, the Rigveda 67.1. */
+  "Ashoka": "#7E3F4B",
+  /* Dec 2026, adding Columbus's Journal: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 103 inks above (the dusky
+     rose first taken here stood beside Ashoka's mulberry, placed the same day): this deep plum stands 11.9 from its
+     nearest and reads 9.78:1 on the tightest light paper. */
+  "Christopher Columbus": "#3B083F",
+  /* Dec 2026: searched over the band again, held to 4.5:1 on the tightest light paper (#DAD8CF): this slate
+     violet stands 13.5 (CIELAB) from its nearest row and reads 4.79:1. */
+  "Diogenes Laertius": "#545494",
+  /* Dec 2026, adding the Decline and Fall: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 105 inks above.
+     THE EURIPIDES TEST: held 19 or more from the books read beside it (Tacitus, Livy, Suetonius, Cassius Dio, Plutarch,
+     Polybius, Augustus, Jerome, Augustine, Voltaire, Rousseau, Kant …) — the first pick, a rose, stood 13.0 from
+     Tacitus — the best is this deep blue, 11.2 from Herodotus, and reads 5.23:1 on the tightest light paper. */
+  "Edward Gibbon": "#0045A8",
+  /* Dec 2026, adding the Kojiki: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 106 inks above (the
+     mulberry first taken here was Ashoka's, placed the same day): this blue stands 12.5 from its nearest, Luo
+     Guanzhong, and reads 4.52:1 on the tightest light paper. */
+  "Ō no Yasumaro": "#0048CC",
+  /* Dec 2026, adding The Wealth of Nations: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 108 inks above
+     (the dusky rose first taken here was Ashoka's, placed the same day): this deep wine stands 12.4 from its nearest,
+     Wu Cheng'en, and reads 7.13:1 on the tightest light paper. */
+  "Adam Smith": "#720039",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
-     row above for why — "Anonymous" is not an author two books can share. */
+     row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
   const bookColor = (b) =>
-    BOOK_AUTHOR_COLOR[b.author === "Anonymous" ? b.id : b.author] || "var(--indigo)";
+    BOOK_AUTHOR_COLOR[b.author === "Unknown" ? b.id : b.author] || "var(--indigo)";
 
   const BOOKS = [
     {
@@ -14053,6 +14089,52 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ],
     },
     {
+      id: "diogenes-laertius-lives",
+      title: "Lives of Eminent Philosophers",
+      author: "Diogenes Laertius",
+      added: "2026-12-03",
+      written: "early 3rd century CE",
+      // files just before Cassius Dio (229): usually dated to the first half of the century
+      year: 225,
+      tradition: "Greece",
+      form: "Philosophy",
+      translator: "R. D. Hicks",
+      edition: "Loeb Classical Library, Harvard University Press and William Heinemann, 1925",
+      /* Two layers on both columns, the Plutarch position: both Perseus files name Hicks's two-volume
+         Loeb of 1925 as their source, and the Greek is the text he printed facing his translation. The
+         ground is the publication date alone. See .claude/fetch-book.js. */
+      rights:
+        "Two layers, both stated. R. D. Hicks's translation, and the Greek text printed beside it in the " +
+        "same edition, were published in two volumes of the Loeb Classical Library in 1925 — before 1929 — " +
+        "so their copyright has expired in the United States. The digital editions both columns are taken " +
+        "from are prepared by the Perseus Digital Library at Tufts University and are released under a " +
+        "Creative Commons Attribution-ShareAlike 4.0 International licence. (Pamela Mensch's translation " +
+        "of 2018 is still in copyright and is not used here.)",
+      sourceName: "Perseus Digital Library",
+      sourceUrl: "https://scaife.perseus.org/library/urn:cts:greekLit:tlg0004.tlg001/",
+      /* Both columns come from one publisher's encoding of one edition and pair on its section numbers,
+         which run on through each Book (1,211 on each side). */
+      origLang: "grc",
+      origName: "Greek",
+      chapterWord: "Life",
+      chapterWordPlural: "Lives",
+      // eighty-two Lives and Book I's prologue
+      count: 83,
+      total: 83,
+      parts: [
+        { n: 1, label: "Book I", note: "The prologue and the Sages" },
+        { n: 2, label: "Book II", note: "The Ionians, Socrates and the Socratics" },
+        { n: 3, label: "Book III", note: "Plato" },
+        { n: 4, label: "Book IV", note: "The Academy" },
+        { n: 5, label: "Book V", note: "Aristotle and the Peripatetics" },
+        { n: 6, label: "Book VI", note: "The Cynics" },
+        { n: 7, label: "Book VII", note: "The Stoics" },
+        { n: 8, label: "Book VIII", note: "Pythagoras and the Pythagoreans" },
+        { n: 9, label: "Book IX", note: "Heraclitus, the Eleatics, the atomists and the Sceptics" },
+        { n: 10, label: "Book X", note: "Epicurus" },
+      ],
+    },
+    {
       id: "cassius-dio-roman-history",
       title: "Roman History",
       author: "Cassius Dio",
@@ -14203,6 +14285,54 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 10,
       /* No `parts`: the Oxford Translation gives this work a volume to itself and divides it no
          further, so app.js falls back to a single unlabelled group. */
+    },
+    {
+      id: "ashoka-edicts",
+      title: "Inscriptions of Asoka",
+      subtitle: "Corpus Inscriptionum Indicarum, Vol. I",
+      author: "Ashoka",
+      /* Ashoka's reign as the inscriptions' editors date it (about 268–232 BCE); the edicts were cut over his
+         reign, so `year` is its start, the single number the date sort needs. */
+      written: "c. 268–232 BCE; translated 1925",
+      year: -268,
+      tradition: "India",
+      form: "Law and politics",
+      translator: "E. Hultzsch",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the translations are Hultzsch's of 1925
+      glossUntil: 1925,
+      edition: "Inscriptions of Asoka, new edition by E. Hultzsch, Corpus Inscriptionum Indicarum, Vol. I, Clarendon Press, Oxford, 1925",
+      /* A LIMIT TO STATE, ON THE ONE MODERN LAYER: Hultzsch (1857–1927) published in 1925, so the text clears the
+         pre-1929 rule and cleared life plus seventy in 1997, not life plus a hundred (the end of 2027). READ BY
+         MACHINE FROM SCANS, as Breasted is — see the `hultzsch` layout (.claude/hultzsch.js) for the scans and
+         every measurement. Only the translations are taken. */
+      rights:
+        "Public domain in the United States, with one limit. The inscriptions are Ashoka's, some twenty-two " +
+        "centuries old; the modern layer is Eugen Hultzsch's translation, published at Oxford in 1925, so it is out " +
+        "of copyright in the United States under the rule for works published before 1929. Hultzsch lived from 1857 " +
+        "to 1927, so it also cleared the author's life plus seventy years in 1997; where the term is life plus a " +
+        "hundred it remains in copyright until the end of 2027. The text is read by machine from the Internet " +
+        "Archive's scans of the printing. Only the translations are reproduced: Hultzsch's texts of the " +
+        "inscriptions, his introduction, footnotes, plates, synoptic texts and index are not.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch",
+      /* NO `origLang`: the inscriptions are printed in Devanagari or Kharoshthi type and in transliteration, which
+         no OCR reads. A chapter is one translation, titled by the head above it; a part is a site (or a group of
+         sites, as the book groups the minor inscriptions), its note the book's pages. */
+      chapterWord: "Inscription",
+      count: 81,
+      total: 81,
+      parts: [
+        { n: 1, label: "The Girnar Rock", note: "pp. 1–26" },
+        { n: 2, label: "The Kalsi Rock", note: "pp. 27–49" },
+        { n: 3, label: "The Shahbazgarhi Rock", note: "pp. 50–70" },
+        { n: 4, label: "The Dhauli Rock", note: "pp. 84–100" },
+        { n: 5, label: "The Jaugada Rock", note: "pp. 101–117" },
+        { n: 6, label: "The Delhi-Topra Pillar", note: "pp. 119–136" },
+        { n: 7, label: "The Allahabad-Kosam Pillar", note: "pp. 155–159" },
+        { n: 8, label: "The Minor Pillar-Inscriptions", note: "pp. 160–165" },
+        { n: 9, label: "The Minor Rock-Inscriptions", note: "pp. 166–180" },
+        { n: 10, label: "The Barabar Hill Cave-Inscriptions", note: "pp. 181–182" },
+      ],
     },
     {
       id: "aristotle-politics",
@@ -14574,7 +14704,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       title: "Beowulf",
       /* No subtitle. The poem is untitled in its manuscript and has been called Beowulf, after its
          hero, since its first editors named it; there is no second name to carry. */
-      author: "Anonymous",
+      author: "Unknown",
       /* THE DATE IS THE OPEN QUESTION OF THE FIELD, and the shelf still needs one number to sort on.
          Only the manuscript is fixed, at about the year 1000; when the poem behind it was composed has
          been argued from its language, its metre and its politics for two centuries, with answers
@@ -15133,7 +15263,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       title: "The Song of Roland",
       /* No subtitle: the volume's title page carries none, and the work has had these three words
          for its name in every language for nine hundred years. */
-      author: "Anonymous",
+      author: "Unknown",
       written: "c. 1100",
       /* The poem is conventionally put around 1100 — argued from its language and from what it seems
          to know of the First Crusade, not stated anywhere by the text — and the Oxford manuscript
@@ -15195,7 +15325,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* No subtitle. Thompson's title page spells the name "Gilgamish" and the entry keeps his
          spelling wherever it quotes his edition, but the book is shelved under the spelling a reader
          will look for. Both are on its own first page. */
-      author: "Anonymous",
+      author: "Unknown",
       written: "c. 1200 BCE",
       /* The twelve-tablet version translated here was assembled around 1200 BCE out of Sumerian poems
          already six or seven centuries older, and the copies it is read from were written later
@@ -15315,7 +15445,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       id: "classic-of-poetry",
       title: "The Classic of Poetry",
       subtitle: "The Shih King",
-      author: "Anonymous",
+      author: "Unknown",
       /* The poems were composed over some four centuries by people whose names are not recorded, and
          the tradition that Confucius selected them from a larger body is a tradition rather than a
          fact. `written` says the span; `year` is the single number a shelf that sorts by date must
@@ -15382,7 +15512,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       id: "book-of-documents",
       title: "The Book of Documents",
       subtitle: "The Shu King",
-      author: "Anonymous",
+      author: "Unknown",
       /* The documents are speeches and charges set down by scribes whose names are not recorded, and
          the tradition that Confucius compiled them is a tradition rather than a fact. `written` gives
          the span the genuinely ancient layer covers; `year` is the single number a shelf that sorts
@@ -15439,7 +15569,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       id: "book-of-rites",
       title: "The Book of Rites",
       subtitle: "The Li Ji",
-      author: "Anonymous",
+      author: "Unknown",
       /* Forty-six treatises by many hands, gathered under the Han out of Warring States material and
          edited into this collection in the first century BCE. The tradition names Tâi Shăng as the
          compiler, which is a tradition rather than a fact and is not asserted here. `written` gives
@@ -15560,7 +15690,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          putting either on the banner would assert a name the book never had — the second being an
          attribution to a twelfth-century priest that no modern editor defends. Both are explained in
          the front matter, which is where a naming quarrel belongs. */
-      author: "Anonymous",
+      author: "Unknown",
       /* THE DATE IS THIRTY-FIVE OPEN QUESTIONS RATHER THAN ONE, which is worse than the usual case of
          a single undated work: a collection is only as datable as its parts, and these were made by
          different hands over something like three centuries. The one fixed point is the manuscript,
@@ -16208,7 +16338,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       id: "rigveda",
       title: "The Rigveda",
       subtitle: "ऋग्वेदः",
-      author: "Anonymous",
+      author: "Unknown",
       /* A composite of many hands over centuries, and the dating is argued at both ends. `year` is
          the single number the shelf's date sort needs and is the early end of the usual range (Nov 2026,
          on request); the prose carries the hedge, which is where a contested date belongs. */
@@ -17174,7 +17304,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* NO AUTHOR TO NAME. The charter speaks in John's voice and he did not write it: it is a
          settlement between the king's side and the rebel barons, and no drafter is named in it. So it is
          shelved as the Song of Roland is, and its colour keys on its id. */
-      author: "Anonymous",
+      author: "Unknown",
       // the date the charter gives itself, at its foot: Runnymede, 15 June, the seventeenth year of John
       written: "1215",
       year: 1215,
@@ -17452,7 +17582,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       id: "anglo-saxon-chronicle",
       title: "The Anglo-Saxon Chronicle",
       /* Annals kept by many anonymous hands, so the colour row keys on the id — see song-of-roland. */
-      author: "Anonymous",
+      author: "Unknown",
       /* Begun in Alfred's reign around 890, the last entry written at Peterborough in 1154. `year` is
          the start, the single number the shelf's date sort needs; the span is in `written`. */
       written: "c. 890–1154 CE",
@@ -17549,7 +17679,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* ANONYMOUS, as Beowulf and the Song of Roland are: the old ascription to Nestor is doubted, and the
          prior Sylvester, who signs the redaction translated here in 1116, says that he wrote the book
          out, not that he composed it. Keyed for colour by id — see bookColor. */
-      author: "Anonymous",
+      author: "Unknown",
       /* A RANGE: a first compilation of 1111 and Sylvester's redaction of 1116, on Cross's account of the
          redactions after Shakhmatov. The key is the first compilation's year, the early end. */
       written: "c. 1111–1116",
@@ -17619,7 +17749,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       subtitle: "1016–1471",
       /* ANONYMOUS, kept by many hands at the archbishop's court and in the city's churches. Keyed for
          colour by id — see bookColor. */
-      author: "Anonymous",
+      author: "Unknown",
       /* A RANGE, on Shakhmatov's account of the text in this volume: the Synodal transcript copied about
          1330, the Commission transcript rearranged in the 1450s. The key is the earlier of the two. */
       written: "c. 1330–1450s",
@@ -17688,7 +17818,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       subtitle: "The Holy Bible, Authorized Version, 1611",
       /* Many hands over more than a thousand years; tradition's attributions cover only part of it.
          Shelved as the Rigveda is, and keyed for colour by id — see bookColor. */
-      author: "Anonymous",
+      author: "Unknown",
       /* The span the books were written in, hedged at both ends: the oldest poetry may be older, and the
          latest piece is the last two chapters of 2 Esdras, usually put in the third century CE. */
       written: "c. 1000 BCE – c. 300 CE",
@@ -17843,7 +17973,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       subtitle: "The Meaning of the Glorious Koran",
       /* Muslims hold it to be God's word revealed to Muhammad, not a book he wrote, and catalogues enter it
          under its title; so it is shelved as the King James Bible is, and keyed for colour by id. */
-      author: "Anonymous",
+      author: "Unknown",
       // the years of the revelation as Islamic tradition dates them; the sort key is the first year of the span
       written: "c. 610–632 CE",
       year: 610,
@@ -18299,7 +18429,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       id: "book-of-the-dead",
       title: "The Book of the Dead",
       subtitle: "According to the Theban Recension",
-      author: "Anonymous",
+      author: "Unknown",
       /* The spells were copied into tombs from the start of the New Kingdom to the Roman conquest; the papyri
          Budge translates from here are mostly of the New Kingdom (Nu, Ani, Nebseni), a few Ptolemaic (Lepsius's
          Turin papyrus). `year` is the start of that span, the one number the shelf's sort needs. */
@@ -18502,6 +18632,88 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       glossOffIn: { Netherlands: [2, 14] },
     },
     {
+      id: "darwin-descent-of-man",
+      title: "The Descent of Man",
+      subtitle: "And Selection in Relation to Sex",
+      author: "Charles Darwin",
+      written: "1871",
+      year: 1871,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Science",
+      /* NO `translator`: written in English, like the Origin of Species. */
+      edition: "The second edition, revised and augmented (1874), in the New York reprint of D. Appleton, 1875",
+      /* No limit to state: printed in 1871 and 1874, its author dead since 1882. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Charles Darwin published The Descent of Man in London in 1871 and a " +
+        "revised second edition in 1874, and died in 1882, so the book has never been in copyright anywhere " +
+        "since. The text is the validated Wikisource transcription of the second edition, from a scan of " +
+        "its 1875 New York reprint.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Descent_of_Man_(Darwin)",
+      /* NO `origLang`: the book is English. Twenty-two sections — Darwin's Introduction and his twenty-one
+         chapters — so a tab's number runs one ahead of the chapter's, whose Roman numeral opens each title
+         (the Origin of Species' arrangement). No `parts`: Darwin's three Parts are named in the front matter. */
+      chapterWord: "Section",
+      count: 22,
+      total: 22,
+      /* The glossary sweep's wrong links (Dec 2026). PEOPLE who share a name with a term: Pallas is Peter
+         Simon Pallas the naturalist, Wolf the animal painter Joseph Wolf, Hermann Muller the botanist, Maine
+         Sir Henry Maine the jurist, Cambridge the Rev. O. P. Cambridge, York Minster a Fuegian on the Beagle;
+         a Colonel and an Ambassador are titles. GENUS NAMES: Corvus, Apis, Draco, Testudo, Ardea, Penelope,
+         Cebus Apella and "Ant." (Antilope). ORDINARY WORDS and names inside names: turkey-cocks, the Gold
+         pheasant, the Venus de' Medici, the "Bengali baboos", the "Semitic stock", the Ionian Islands, the
+         Guinea coast and the Palestine of 1871 (not the modern states), and "Birds" in a chapter's argument.
+         The Anglo-Saxons of Section 20 are right; the "Anglo-Saxon emigration to the west" of Section 6 is
+         the nineteenth century's, so that key is off there only. What stays is right in place: Lubbock,
+         Galton, Agassiz, Herbert Spencer, sexual selection, the genus Homo, and Darwin's countries and seas. */
+      glossOff: ["Marcus_Antonius_Pallas", "Wolf", "Hermann_M\u00fcller_(politician)", "Maine", "Cambridge", "York",
+        "Colonel", "Ambassador", "Corvus_(boarding_device)", "Apis_(deity)", "Draco", "Testudo_formation", "Ardea",
+        "Penelope", "Apella", "Ant", "Turkey", "Gold", "House_of_Medici", "Bengali_language", "Semitic_languages",
+        "Ionians", "Guinea", "State_of_Palestine", "Bird"],
+      glossOffIn: { "Anglo-Saxon_England": [6] },
+    },
+    {
+      id: "darwin-voyage-of-the-beagle",
+      title: "The Voyage of the Beagle",
+      author: "Charles Darwin",
+      written: "1839–1845",
+      year: 1839,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Science",
+      /* NO `translator`: written in English. */
+      edition: "Second edition, John Murray, London, 1845",
+      /* No limit to state: printed in 1839 and 1845, its author dead since 1882. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Charles Darwin published his Journal of Researches in London in 1839 and its " +
+        "revised second edition in 1845, and he died in 1882, so the book has never been in copyright anywhere " +
+        "since. The text is Project Gutenberg's transcription of the second edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/944",
+      /* NO `origLang`: the book is English. Twenty-two sections — Darwin's Preface and his twenty-one chapters —
+         so a tab's number runs one ahead of the chapter's, whose Roman numeral opens each title (the
+         Expression of the Emotions' arrangement). No `parts`: the book has none. */
+      chapterWord: "Section",
+      count: 22,
+      total: 22,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 22 sections
+         (every `.ttip`, 163 keys, Dec 2026). PLACES OF THE SAME NAME: Berkeley and Ponsonby Sounds, St. Paul's Rocks,
+         the village of Las Minas, the Uruguayan streams St. Lucia, San Jose and San Juan, Colonia in the Banda
+         Oriental, San Pedro in Chiloe, Mount Wellington in Van Diemen's Land, the East and West Furies off Tierra del
+         Fuego and Whitsunday Island in the Pacific. NAMESAKES: his Rhea is the bird, not the goddess; his Pallas the
+         naturalist, not the freedman; York is York Minster, a Fuegian; Aquinas a fruit-tree's Indian name; Uji a word
+         for a boa; Testudo and Indica the tortoise's genus and old name; the Turkey a buzzard, the Tyrant a
+         flycatcher, the Sedge a warbler; Providence is God's, not the city. ORDINARY WORDS: water, a wolf-like fox, a
+         Cyclopean scene, an epithet, the Chinese character of some women's faces, and an American Indian, who is any native
+         of the Americas, not of the United States. */
+      glossOff: ["Sound", "St._Paul", "Mina_(unit)", "Saint_Lucia", "San_José", "San_Juan", "Colonia_(Roman)",
+        "San_Pedro,_Los_Angeles", "Wellington", "Erinyes", "Pentecost", "Rhea_(mythology)", "Marcus_Antonius_Pallas",
+        "York", "Thomas_Aquinas", "Uji_(clan)", "Testudo_formation", "Indica_(Megasthenes)", "Turkey", "Tyranny",
+        "Cyperaceae", "Providence", "Water", "Wolf", "Cyclopean_masonry", "Epithet", "Chinese_characters",
+        "Native_Americans_in_the_United_States"],
+    },
+    {
       id: "freud-interpretation-of-dreams",
       title: "The Interpretation of Dreams",
       subtitle: "Die Traumdeutung",
@@ -18670,7 +18882,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       id: "petrie-egyptian-tales",
       title: "Egyptian Tales",
       subtitle: "Translated from the Papyri · First Series, IVth to XIIth Dynasty",
-      author: "Anonymous",
+      author: "Unknown",
       /* The papyri are Middle Kingdom or a little later (the Westcar copy is the latest); Petrie set the tales
          in the Fourth to the Twelfth Dynasty, which the subtitle keeps as his. `year` is the date sort's one
          number; the prose carries the range. */
@@ -19277,6 +19489,40 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ],
     },
     {
+      id: "columbus-journal",
+      title: "The Journal of Christopher Columbus",
+      subtitle: "The First Voyage, 1492–1493",
+      author: "Christopher Columbus",
+      written: "1492–1493",
+      year: 1492,
+      added: "2026-12-03",
+      tradition: "Renaissance and early modern",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the last entry is of 15 March 1493
+      glossUntil: 1493,
+      translator: "Sir Clements R. Markham",
+      edition: "Markham's translation (Hakluyt Society, 1893), revised by Edward Gaylord Bourne, in The Northmen, Columbus and Cabot, 985–1503, edited by Julius E. Olson and Edward Gaylord Bourne, Charles Scribner's Sons, New York, 1906",
+      /* Las Casas's abridgement of the journal; Markham d. 1916, Bourne d. 1908, the volume New York 1906; Gutenberg
+         18571's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Columbus kept this journal in 1492 and 1493 and died in 1506; the text is the abridgement " +
+        "of it made by Bartolomé de Las Casas in the sixteenth century. Sir Clements Markham's translation was " +
+        "published in London in 1893 and revised by Edward Gaylord Bourne for a volume published in New York in " +
+        "1906; Markham died in 1916 and Bourne in 1908. The text is Project Gutenberg's transcription of the 1906 " +
+        "volume.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/18571",
+      /* NO `origLang`: Las Casas's Spanish is not carried. The prologue to the Sovereigns, then one section per month,
+         the entries under their own date heads. */
+      chapterWord: "Section",
+      count: 9,
+      total: 9,
+      parts: [
+        { n: 1, label: "1492", note: "The prologue; August–December" },
+        { n: 2, label: "1493", note: "January–March" },
+      ],
+    },
+    {
       id: "lincoln-speeches-writings",
       title: "Speeches and Writings",
       subtitle: "With the Lincoln–Douglas Debates of 1858",
@@ -19335,6 +19581,157 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 21,
       total: 21,
+    },
+    {
+      id: "josephus-jewish-war",
+      title: "The Jewish War",
+      subtitle: "The Wars of the Jews, or the History of the Destruction of Jerusalem",
+      author: "Flavius Josephus",
+      /* between Vespasian's dedication of the Temple of Peace in 75, which Book VII describes, and his death in 79 */
+      written: "75–79 CE",
+      year: 75,
+      added: "2026-12-03",
+      tradition: "Rome",
+      form: "History",
+      translator: "William Whiston",
+      edition: "The Genuine Works of Flavius Josephus, the Jewish Historian, translated by William Whiston, London, 1737",
+      /* Whiston 1737, d. 1752; Gutenberg 2850's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Josephus wrote the Jewish War in Greek in the first century, and William Whiston's translation " +
+        "was published in London in 1737; Whiston died in 1752. The text is Project Gutenberg's transcription, with " +
+        "Whiston's notes.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/2850",
+      /* NO `origLang`: no Greek is shipped. Seven Books, the Preface heading the first. */
+      chapterWord: "Book",
+      count: 7,
+      total: 7,
+    },
+    {
+      id: "josephus-antiquities",
+      title: "Antiquities of the Jews",
+      subtitle: "From the Creation to the Eve of the Revolt",
+      author: "Flavius Josephus",
+      /* finished in Domitian's thirteenth year, when he was fifty-six (Antiquities 20.267) */
+      written: "93–94 CE",
+      year: 93,
+      added: "2026-12-03",
+      tradition: "Rome",
+      form: "History",
+      translator: "William Whiston",
+      edition: "The Genuine Works of Flavius Josephus, the Jewish Historian, translated by William Whiston, London, 1737",
+      /* Whiston 1737, d. 1752; Gutenberg 2848's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Josephus finished the Antiquities in Greek in 93 or 94 CE, and William Whiston's translation " +
+        "was published in London in 1737; Whiston died in 1752. The text is Project Gutenberg's transcription, with " +
+        "Whiston's notes.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/2848",
+      /* NO `origLang`. Twenty Books, the Preface heading the first. */
+      chapterWord: "Book",
+      count: 20,
+      total: 20,
+    },
+    {
+      id: "kojiki",
+      title: "Kojiki",
+      subtitle: "Records of Ancient Matters",
+      author: "Ō no Yasumaro",
+      written: "712 CE",
+      year: 712,
+      tradition: "Japan",
+      form: "History",
+      translator: "Basil Hall Chamberlain",
+      edition: "Kojiki, or Records of Ancient Matters, Transactions of the Asiatic Society of Japan, vol. X, supplement, Yokohama, 1882",
+      /* Ō no Yasumaro presented the work in 712; Chamberlain's translation was printed in 1882 and he died in 1935.
+         See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Ō no Yasumaro presented the Kojiki to the Empress Genmei in 712. Basil Hall Chamberlain's " +
+        "translation was printed at Yokohama in 1882 and Chamberlain died in 1935, so it is out of copyright in " +
+        "the United States and wherever the term is the author's life plus 70 or 80 years. The text is the " +
+        "validated Wikisource transcription of the 1882 printing. Chamberlain's introduction and his two " +
+        "appendices are not reproduced.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Kojiki_(Chamberlain,_1882)",
+      /* NO `origLang`: no Japanese text is shipped. Yasumaro's Preface and the 180 sections, in the three volumes
+         the work is printed in. */
+      parts: [
+        { n: 1, label: "Volume I", note: "The Preface and sections I–XLIII: the age of the gods" },
+        { n: 2, label: "Volume II", note: "Sections XLIV–CXVIII: Jim-mu to Ō-jin" },
+        { n: 3, label: "Volume III", note: "Sections CXIX–CLXXX: Nin-toku to Sui-ko" },
+      ],
+      /* "Chapter", not "Section": the reader prints it before the RUNNING number, which is one ahead of
+         Chamberlain's section numeral (the Preface is the first tab) — the Mahabharata's rule. */
+      chapterWord: "Chapter",
+      count: 181,
+      total: 181,
+    },
+    {
+      id: "gibbon-decline-and-fall",
+      title: "The History of the Decline and Fall of the Roman Empire",
+      author: "Edward Gibbon",
+      written: "1776–1788",
+      year: 1776,
+      tradition: "Enlightenment and revolution",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Milman's preface, June 1845
+      glossUntil: 1845,
+      /* NO `translator`: written in English. */
+      edition: "With notes by the Rev. H. H. Milman, the revised edition of 1845",
+      /* Gibbon d. 1794, Milman d. 1868; Gutenberg 25717 (ebooks 731–736). See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Edward Gibbon published The Decline and Fall of the Roman Empire between 1776 and " +
+        "1788 and died in 1794; Henry Hart Milman, whose edition of 1845 this is, died in 1868. The text is Project " +
+        "Gutenberg's transcription of that edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/25717",
+      /* NO `origLang`. Milman's preface, Gibbon's three prefaces and his seventy-one chapters, in the six volumes of
+         the transcription. */
+      chapterWord: "Section",
+      count: 75,
+      total: 75,
+      parts: [
+        { n: 1, label: "Volume I", note: "Prefaces; Chapters I–XV" },
+        { n: 2, label: "Volume II", note: "Chapters XVI–XXVI" },
+        { n: 3, label: "Volume III", note: "Chapters XXVII–XXXVIII" },
+        { n: 4, label: "Volume IV", note: "Chapters XXXIX–XLVIII" },
+        { n: 5, label: "Volume V", note: "Chapters XLIX–LVIII" },
+        { n: 6, label: "Volume VI", note: "Chapters LIX–LXXI" },
+      ],
+    },
+    {
+      id: "smith-wealth-of-nations",
+      title: "The Wealth of Nations",
+      subtitle: "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      author: "Adam Smith",
+      written: "1776",
+      year: 1776,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "T. Nelson and Sons, London and Edinburgh, 1852, complete in one volume",
+      /* No limit to state: published in 1776, its author dead since 1790, this printing of 1852. Gutenberg's
+         ebook 38194, not 3300, which names no printing and has none of the notes. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Adam Smith published The Wealth of Nations in London in 1776 and died in " +
+        "1790, and this printing was made in 1852, so the book has never been in copyright anywhere since. The " +
+        "text is Project Gutenberg's transcription of T. Nelson and Sons' one-volume edition of 1852.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/38194",
+      /* NO `origLang`: the book is English. Thirty-six sections — the Introduction and Plan of the Work, then
+         Smith's five Books as the parts, chapters numbered afresh in each (Books II and IV open with an
+         introduction, Book IV closes with its Appendix) — so each title opens with its chapter's numeral. */
+      chapterWord: "Section",
+      count: 36,
+      total: 36,
+      parts: [
+        { n: 1, label: "Book I", note: "The Introduction and Plan, and chapters I–XI — the division of labour, money, prices, wages, profit and rent" },
+        { n: 2, label: "Book II", note: "The Introduction and chapters I–V — stock: how capital is divided, saved, lent and employed" },
+        { n: 3, label: "Book III", note: "Chapters I–IV — the different progress of opulence in different nations: town and country in Europe after Rome" },
+        { n: 4, label: "Book IV", note: "The Introduction, chapters I–IX and the Appendix — the mercantile system, bounties, colonies, the French economists" },
+        { n: 5, label: "Book V", note: "Chapters I–III — the revenue of the sovereign: defence, justice, public works, education, taxes and public debts" },
+      ],
     },
   ];
   const BOOK_BY_ID = {};
@@ -24770,7 +25167,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        closely is the one picture they could not open — a `<figure>` promoted with `role="button"`, which
        CTL_SEL deliberately cannot see. Here, as everywhere else in this list, a tap opens it and a line
        drawn across it is a line drawn across it. */
-    const TIP_SEL = ".ttip, .uc-tts, sup.fn, .src-n.src-back, .card-img, .av-flag, .dp-answer";
+    const TIP_SEL = ".ttip, .uc-tts, sup.fn, .src-n.src-back, .card-img, .av-flag, .ov-flag, .dp-answer";
     const hitUnder = (e, sel) => {
       const prev = canvas.style.pointerEvents;
       canvas.style.pointerEvents = "none";
@@ -29422,7 +29819,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function homeOnThisDayWire(root) {
     // a row opens its glossary term's popup (2026-12-03, on request — `cardTimelineTermKey`, as a card timeline's neighbour does); a card with no term opens the card
-    root.querySelectorAll(".home-otd .otd-row").forEach((b) => b.addEventListener("click", () => { if (b.dataset.k) openGlossWin(b.dataset.k, b); else route("card", { id: b.dataset.card }); }));
+    /* …and where the answer names no term (`Social War`, `Perseus`, `Theodora`: the term's key is a disambiguated
+       Wikipedia slug), the card's own Wikipedia article (the heavy `wiki`) is tried as a glossary key before
+       the row falls back to the card (2026-12-03, on a report — 27 dated cards were reached that way). */
+    root.querySelectorAll(".home-otd .otd-row").forEach((b) => b.addEventListener("click", () => {
+      if (b.dataset.k) { openGlossWin(b.dataset.k, b); return; }
+      const id = b.dataset.card;
+      ensureCardExtra(id).then(() => {
+        const c = cardById(id), w = c && typeof c.wiki === "string" ? c.wiki.trim().replace(/ /g, "_") : "";
+        if (w && !isDeckGlossKey(w) && w in window.GLOSSARY) { b.dataset.k = w; openGlossWin(w, b); }
+        else route("card", { id: id });
+      });
+    }));
   }
   function homeWeekHTML(trio) {
     const now = Date.now(), today = dayKey(now);
@@ -36005,7 +36413,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      other three facets are read off what the row already says. The choice is module-level, like the search
      box's query and for its reason: a way of looking at the shelf, kept while the reader moves about and
      gone on reload. */
-  const BOOK_TRADITIONS = ["Egypt and Mesopotamia", "Greece", "Rome", "China", "India", "Scripture and the Church",
+  const BOOK_TRADITIONS = ["Egypt and Mesopotamia", "Greece", "Rome", "China", "India", "Japan", "Scripture and the Church",
     "Medieval Europe", "Renaissance and early modern", "Enlightenment and revolution", "Modern science and thought"];
   const BOOK_FORMS = ["Epic and poetry", "History", "Philosophy", "Drama", "Law and politics", "Tales and fiction",
     "Scripture and religion", "Travel and memoir", "Science"];
@@ -36269,7 +36677,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        reached the repository, read off its git history — never typed from memory. The rows shelved before
        20 Nov 2026 have no `added`: the clone's history does not reach their arrival, so they are simply never
        "new". A new text's row gets `added` (`date -u +%F`) in the commit that shelves it. No dated row, no
-       banner. It stands under the page head on both layouts, above the desk and the tools. */
+       banner. It stands directly above the search box on both layouts (Dec 2026, on request: on the narrow
+       page it was over the desk) — under the head in the Reading room, under the desk on the Desk. */
     const newHTML = (() => {
       const dated = BOOKS.filter((b) => b.added);
       if (!dated.length) return "";
@@ -36530,8 +36939,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           </section>`;
         return `<div class="ld-top${hero && also ? "" : " solo"}">${hero}${also}</div>${figs}`;
       };
-      root.innerHTML = headHTML + newHTML +
-        `<div class="lib-desk" id="bkDesk">${deskHTML()}</div>` + toolsHTML +
+      root.innerHTML = headHTML +
+        `<div class="lib-desk" id="bkDesk">${deskHTML()}</div>` + newHTML + toolsHTML +
         `<div id="bkShelf">${shelfHTML(bookQuery)}</div>`;
       const desk = root.querySelector("#bkDesk"), list = root.querySelector("#bkShelf");
       /* HOLD a banner for its options — share it, or star it (Aug 2026, on request). Same gesture, same
@@ -41743,6 +42152,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     container.querySelectorAll(".elab .elab-a").forEach((p) => {
       autoLinkGlossary(p, card && card.answer, off, scope, card && card.id);
     });
+    linkOverviewGloss(container, card, off, scope);   // the Overview's cells, one pass each (2026-12-03)
   }
 
   /* Turn each cloze blank in a question into a typed-answer field. Focuses the first one.
@@ -42630,6 +43040,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return list[(c && c._tpl) || 0] || list[0];
   }
   // the card's front or back as HTML, or null when the card is a Basic one (which every caller falls back on)
+  /* THE FORMS TABLE COMES RIGHT ABOVE THE EXAMPLE SENTENCES (Dec 2026, on request: "in vocabulary cards, the
+     conjugation tables section should be right above the example sentences"). Every language deck's back ends
+     "In a sentence" fold, then the table fold ("All forms", "Conjugation", "Tenses" — a `{{#Table}}` or
+     `{{#Conjugation}}` section around a `.uc-conj`). The swap is made on the TEMPLATE at render time rather than
+     in ninety deck files and their generators, so a deck a reader downloaded before today is drawn the same way
+     and a regenerated deck cannot bring the old order back. Only a section holding `.uc-conj` moves, and only
+     when it follows `{{#Examples}}`; any other template is returned untouched. */
+  function ucTablesFirst(back) {
+    const s = String(back || "");
+    const ex = s.indexOf("{{#Examples}}");
+    if (ex < 0) return s;
+    const m = /\{\{#(Table|Conjugation)\}\}(?:(?!\{\{\/\1\}\})[\s\S])*?class="uc-conj"[\s\S]*?\{\{\/\1\}\}/.exec(s);
+    if (!m || m.index < ex) return s;
+    const rest = s.slice(0, m.index) + s.slice(m.index + m[0].length);
+    return rest.slice(0, ex) + m[0] + rest.slice(ex);
+  }
   function cardTypeSideHTML(c, side) {
     const t = cardTypeOf(c);
     if (!t) return null;
@@ -42645,7 +43071,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        which is what makes clozeMark behave for them exactly as it always did. */
     const ord = t.cloze ? (((c && c._tpl) || 0) + 1) : 0;
     const front = clozeMark(tplRender(tpl.front, cardTypeFieldGetter(c, null)), false, ord);
-    const html = side === "front" ? front : clozeMark(tplRender(tpl.back, cardTypeFieldGetter(c, front, seen)), true, ord);
+    const html = side === "front" ? front : clozeMark(tplRender(ucTablesFirst(tpl.back), cardTypeFieldGetter(c, front, seen)), true, ord);
     /* A back that renders the front OWNS it, and says so on the wrapper: the study card and the previews all
        keep their own question block above the answer — right for a Basic card, where the answer is a new
        block — and it would otherwise print the word, its part of speech and its blanks a second time under
@@ -45064,6 +45490,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       html += "</div>";
     }
     html += cardNoteHTML(c);   // the reader's own line about this card, under the answer it is about
+    html += cardOverviewHTML(c);   // a battle's or a war's two sides, between the answer box and the Background
     const hasImg = !!(c.image && c.image.src);
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
     // that carries both — and there the picture wins, so existing cards keep rendering as they always did.
@@ -45581,6 +46008,111 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     if (ex.note) h += prose(ex.note);
     return h + "</div>";
+  }
+  /* THE OVERVIEW OF A BATTLE OR A WAR (Dec 2026, on request: "when a card is about a battle or war, between the
+     main answer box and the background section, add an 'Overview' section. On the left side it should show one side
+     of the war: its states, main leaders/generals, estimated total troop numbers throughout the war, estimated
+     casualty numbers throughout the war. On the right side … the same info for the other side … with each
+     subsection aligned with the one on the left. Below the two sides … a full width subsection stating the treaty
+     that ended the war and the consequences of the war"). An optional HEAVY field, DATA rather than markup, written
+     by `.claude/set-overview.js` (which also lifts the old "Troops" row out of the date line):
+       overview: { sides: [ { name, states: [..], leaders: [..], troops: "…", casualties: "…" }, { …the other… } ],
+                   ended?: "…", consequences?: "…" }
+     THE TWO SIDES ARE ONE GRID, row by row — a header row, then States, Leaders, Troops, Casualties, each row a
+     left cell and a right cell — so a long list on one side pushes its row down on BOTH, which is what keeps the
+     subsections level. A subsection both sides leave empty is not drawn. Every string is escaped; a card without
+     the field renders exactly as before. Guarded by .claude/test-card-overview.js. */
+  /* …AND SINCE 2026-12-03 (on request: "the terms are gloss linked … a balance of power between the troop counts and
+     casualty counts … small flags in front of the names of the states … source citations for the information in the
+     tables"):
+     · every cell, both names and the two full-width rows are glossary-linked — `linkOverviewGloss`, one pass PER CELL
+       (a term is linked at its first occurrence under the root it is given, so one pass over the table would link
+       "Germany" on the left and leave it plain on the right);
+     · a Troops or Casualties row is followed by a bar across both columns, each side's share of the two figures
+       (`troopsN` / `casualtiesN`, the number the bar is drawn from — the midpoint of a stated range; a side whose
+       number is null, an Unknown, draws no bar);
+     · a state with an entry in `ov.flags` ({src, credit}, a period flag off Wikimedia Commons) wears it before its
+       name, enlargeable like the answer box's `.av-flag`, whose viewer carries the credit; a state with none (an
+       ancient polis, a group of allies) shows its name alone;
+     · each cell ends with the footnote markers of `side.cite[k]` / `ov.cite.ended|consequences`, source numbers in
+       the card's own list — `wireFootnotes` numbers them with the Background's. */
+  const OV_ROWS = [["states", "States"], ["leaders", "Leaders"], ["troops", "Troops"], ["casualties", "Casualties"]];
+  function ovFns(list) {
+    return (Array.isArray(list) ? list : []).filter((n) => Number.isInteger(n) && n > 0)
+      .map((n) => '<sup class="fn" data-fn="' + n + '"></sup>').join("");
+  }
+  function ovFlagHTML(f, name) {
+    if (!f || typeof f !== "object") return "";
+    const src = sanitizeUrl(String(f.src || "").trim(), ["https"]);
+    const credit = String(f.credit || "").trim();
+    if (!src || !credit) return "";   // uncredited is the same as absent, as for every picture
+    const alt = "The flag of " + name;
+    return '<img class="ov-flag" role="button" tabindex="0" src="' + esc(src) + '" alt="' + esc(alt) + '" title="' + esc(credit) + '" loading="lazy"' +
+      ' data-img-src="' + esc(src) + '" data-img-title="' + esc(alt) + '" data-img-desc="" data-img-credit="' + esc(credit) + '">';
+  }
+  function ovBarHTML(kind, a, b, an, bn) {
+    const x = Number(a), y = Number(b);
+    if (!(x > 0) || !(y > 0)) return "";
+    const pa = Math.round((x / (x + y)) * 100), pb = 100 - pa;
+    return '<div class="ov-bar" role="img" aria-label="' + esc(kind + " share: " + an + " " + pa + "%, " + bn + " " + pb + "%") + '">' +
+      '<span class="ov-bar-n">' + pa + '%</span><span class="ov-bar-track"><span class="ov-bar-l" style="width:' + pa + '%"></span>' +
+      '<span class="ov-bar-r"></span></span><span class="ov-bar-n">' + pb + "%</span></div>";
+  }
+  function cardOverviewHTML(c) {
+    const ov = c && c.overview;
+    if (!ov || typeof ov !== "object" || !Array.isArray(ov.sides) || ov.sides.length !== 2) return "";
+    const e = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const flags = (ov.flags && typeof ov.flags === "object") ? ov.flags : {};
+    const val = (side, k) => {
+      const v = side && side[k];
+      const cite = ovFns(side && side.cite && side.cite[k]);
+      if (Array.isArray(v)) {
+        const items = v.filter((x) => String(x || "").trim());
+        if (!items.length) return "";
+        // the markers go INSIDE the last row: after the rows they stood on a line of their own
+        if (k === "states") return items.map((x, i) => '<span class="ov-st">' + ovFlagHTML(flags[x], x) + "<span>" + e(x) + (i === items.length - 1 ? cite : "") + "</span></span>").join("");
+        /* A LEADER WEARS THE FLAG OF THE STATE HE FOUGHT FOR (2026-12-03, on request): `ov.leaderStates[leader]` names
+           it where a side has several states (Wellington Britain, Blücher Prussia); a side of ONE state lends it to all
+           its leaders. A state with no flag, or a leader with no state, shows the name alone. */
+        if (k === "leaders") {
+          const ls = (ov.leaderStates && typeof ov.leaderStates === "object") ? ov.leaderStates : {};
+          const sts = (side.states || []).filter((x) => String(x || "").trim());
+          return items.map((x, i) => {
+            const st = ls[x] || (sts.length === 1 ? sts[0] : "");
+            return '<span class="ov-st">' + (st ? ovFlagHTML(flags[st], st) : "") + "<span>" + e(x) + (i === items.length - 1 ? cite : "") + "</span></span>";
+          }).join("");
+        }
+        return items.map(e).join("<br>") + cite;
+      }
+      return String(v == null ? "" : v).trim() ? e(v) + cite : "";
+    };
+    const [a, b] = ov.sides;
+    const an = String((a && a.name) || ""), bn = String((b && b.name) || "");
+    let h = '<div class="card-overview"><span class="label">Overview</span><div class="ov-sides">' +
+      '<div class="ov-name ov-l">' + e(an) + '</div><div class="ov-name ov-r">' + e(bn) + "</div>";
+    for (const [k, lbl] of OV_ROWS) {
+      const l = val(a, k), r = val(b, k);
+      if (!l && !r) continue;
+      h += '<div class="ov-cell ov-l"><span class="ov-k">' + lbl + '</span><span class="ov-v">' + (l || "—") + "</span></div>" +
+           '<div class="ov-cell ov-r"><span class="ov-k">' + lbl + '</span><span class="ov-v">' + (r || "—") + "</span></div>";
+      if (k === "troops" || k === "casualties") h += ovBarHTML(lbl, a && a[k + "N"], b && b[k + "N"], an, bn);
+    }
+    h += "</div>";
+    const cite = ov.cite || {};
+    if (String(ov.ended || "").trim()) h += '<div class="ov-full"><span class="ov-k">Ended by</span><span class="ov-v">' + e(ov.ended) + ovFns(cite.ended) + "</span></div>";
+    if (String(ov.consequences || "").trim()) h += '<div class="ov-full"><span class="ov-k">Consequences</span><span class="ov-v">' + e(ov.consequences) + ovFns(cite.consequences) + "</span></div>";
+    return h + "</div>";
+  }
+  /* The glossary pass over the Overview, from `enhanceCardBack` beside the Background's and the Think-it-through's.
+     One pass per cell (see above); the card's own answer is never linked, as in the Background. */
+  /* `ov.glossOff` lists the glossary keys a namesake would wrongly reach from THIS table only — the Duke of Wellington is
+     not New Zealand's capital, Pyotr Bagration not the 1944 operation, the consul Varro not the scholar. */
+  function linkOverviewGloss(container, card, off, scope) {
+    const ov = card && card.overview, own = (ov && Array.isArray(ov.glossOff)) ? ov.glossOff : [];
+    const offAll = (off || []).concat(own);
+    container.querySelectorAll(".card-overview .ov-v, .card-overview .ov-name").forEach((el) => {
+      try { autoLinkGlossary(el, card && card.answer, offAll, scope, card && card.id); } catch (err) {}
+    });
   }
   function cardLeadsToHTML(c) {
     const edges = cardLeadsTo(c);
@@ -49154,11 +49686,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        around 2.6 Mya, and 32 years around a date given to the year. It also means a BCE answer's rail can
        never reach across 0, which is what stops a tick reading "0 CE" — a year the calendar has not got. */
   const WY_STEPS = [1, 5, 10, 25, 50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000, 250000, 500000, 1000000];
+  /* …AND SINCE DEC 2026 THE STEP IS ALWAYS ONE YEAR (on request: "in some questions, the timeline has 5 year
+     intervals instead of allowing the user to select any year; timelines should instead always have 1 year
+     intervals in this game"). Every year in `whatyear.js` is a calendar year of the last millennium, so a
+     32-year rail around it is the precise one; the lattice above is kept for a pool that ever reaches back
+     to round figures again, and is what `wyStep` answers only when `WY_ANY_STEP` is switched on. */
+  const WY_ANY_STEP = false;
   function wyStep(y, ticks) {
+    if (!WY_ANY_STEP) return 1;
     const a = Math.abs(y), span = Math.max(a, ticks - 1);
     let best = 1;
     for (const g of WY_STEPS) if (a % g === 0 && g * (ticks - 1) <= span) best = g;
     return best;
+  }
+  /* FIVE EVENTS FROM FIVE DIFFERENT STATES (Dec 2026, on request: "every state should be mentioned at most once
+     per question, so that every one of the five events of that year covers a different place and event").
+     Each entry's `s` lists the states it names; the first five of the shuffled year whose lists share no name
+     are the round (a small depth-first search, so a year with a set is never dealt short of one). An entry
+     with `s: []` fits beside anything. Returns null where the year holds no such five. */
+  function wyDisjoint(events, n) {
+    const used = new Map(), pick = [];
+    const sOf = (x) => (Array.isArray(x.s) ? x.s : []);
+    const go = (i) => {
+      if (pick.length === n) return true;
+      for (let j = i; j < events.length; j++) {
+        const s = sOf(events[j]);
+        if (s.some((k) => used.has(k))) continue;
+        s.forEach((k) => used.set(k, 1)); pick.push(events[j]);
+        if (go(j + 1)) return true;
+        pick.pop(); s.forEach((k) => used.delete(k));
+      }
+      return false;
+    };
+    return go(0) ? pick : null;
   }
   /* THE ANSWER ROTATES RATHER THAN BEING DRAWN AT RANDOM, and the reason is arithmetic rather than taste.
      The pool holds only so many years carrying five events — 15 as of 2026-08-10 — so a year is
@@ -49206,7 +49766,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const n = {};
     return gamePoolEdited("whatyear", window.WHATYEAR || [], (x) => x.e)
       .filter((x) => x && typeof x.y === "number" && x.e)
-      .map((x) => { n[x.y] = (n[x.y] || 0) + 1; return { id: "wy-" + x.y + "-" + n[x.y], name: String(x.e), year: x.y, d: typeof x.d === "string" ? x.d : "" }; });
+      .map((x) => { n[x.y] = (n[x.y] || 0) + 1; return { id: "wy-" + x.y + "-" + n[x.y], name: String(x.e), year: x.y, d: typeof x.d === "string" ? x.d : "", s: Array.isArray(x.s) ? x.s.map(String) : [] }; });
   }
   /* ---- THE FIVE ARE SHOWN IN ORDER (Aug 2026, on request: "the historical events should be listed in
      chronological order (where possible)") ----
@@ -49235,15 +49795,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rng = mulberry32(hashStr(key));
     // the shuffle chooses WHICH five (a repeated year must not be a repeated puzzle); the sort decides the
     // order they are read in, so the two do different jobs and both are needed
-    const five = seededShuffle(events, rng).slice(0, WY_EVENTS).sort(wyOrder);
+    const five = (wyDisjoint(seededShuffle(events, rng), WY_EVENTS) || []).sort(wyOrder);
     const step = wyStep(year, WY_TICKS);
-    const at = WY_EDGE + Math.floor(rng() * (WY_TICKS - WY_EDGE * 2));
+    let at = WY_EDGE + Math.floor(rng() * (WY_TICKS - WY_EDGE * 2));
+    // a one-year rail around a year near 0 must not reach across it (the calendar has no year 0)
+    if (year > 0) at = Math.min(at, Math.floor((year - 1) / step));
+    else at = Math.max(at, WY_TICKS - 1 - Math.floor((-year - 1) / step));
     return { year: year, step: step, at: at, ticks: WY_TICKS, from: year - at * step, events: five };
   }
   function dailyWhatYear() {
     const byYear = new Map();
     wyPool().forEach((x) => { const a = byYear.get(x.year) || []; a.push(x); byYear.set(x.year, a); });
-    const years = [...byYear.keys()].filter((y) => byYear.get(y).length >= WY_EVENTS).sort((a, b) => a - b);
+    const years = [...byYear.keys()].filter((y) => byYear.get(y).length >= WY_EVENTS && wyDisjoint(byYear.get(y), WY_EVENTS)).sort((a, b) => a - b);
     const n = years.length;
     if (n < WY_ROUNDS) return null;
     const day = gameDayStr().split("-").map(Number);
@@ -57624,7 +58187,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      geography card's answer box, which is deliberately NOT given that class — see answerFlagHTML;
      `.flag-shot.revealed` is a FLAG card's own front, which carries no credit and cannot be enlarged
      until the answer is out, since the caption bar would print the country's name — see cardFlagReveal. */
-  const IMG_OPEN_SEL = ".card-img, .av-flag, .art-shot.revealed, .flag-shot.revealed, .dp-answer.revealed";
+  const IMG_OPEN_SEL = ".card-img, .av-flag, .ov-flag, .art-shot.revealed, .flag-shot.revealed, .dp-answer.revealed";
   // card images: one delegated listener opens the fullscreen viewer from any .card-img (study, previews, editor).
   // A .card-vid wears the same frame but plays in place, so only its corner expand control opens the viewer —
   // every other click inside it belongs to the player.

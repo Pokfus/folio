@@ -298,6 +298,10 @@ function crosswordForPage(cells) {
     check("[sim] …and never reaching across year 0",
       wys.every((p) => p.year >= 0 || p.from + (p.ticks - 1) * p.step < 0));
     check("[sim] …five distinct things every time", wys.every((p) => p.events.length === 5 && new Set(p.events.map((e) => e.id)).size === 5));
+    // Dec 2026, on request: a one-year rail every round, and no state named by two of a round's five events
+    check("[sim] …a rail of one-year steps every round", wys.every((p) => p.step === 1), [...new Set(wys.map((p) => p.step))].join(","));
+    check("[sim] …and no state named twice in a round", wys.every((p) => { const all = [].concat(...p.events.map((e) => e.s || [])); return new Set(all).size === all.length; }),
+      (() => { const b = wys.find((p) => { const all = [].concat(...p.events.map((e) => e.s || [])); return new Set(all).size !== all.length; }); return b ? b.year + ": " + b.events.map((e) => (e.s || []).join("/")).join(" | ") : ""; })());
     /* THE ROTATION'S WHOLE POINT: no answer may come round again inside half a cycle. Random selection put
        two of them two days apart, and a guard on the cycle JOIN alone did not fix it — see wyRotation. */
     const seq = wys.map((p) => p.year), pool = new Set(seq).size;

@@ -695,3 +695,73 @@ polygon; `enclave` forts keep their ground inside the other side's land, other o
 `war-sides.json` entries are `extentOnly` so Sparta's side is no longer Cliopatria's single Peloponnesian League polygon.
 After editing the table: `build-war-extents.js`, then `build-history.js --no-cache --install`, `build-wars.js --install`,
 `build-war-slice.js --install`, `build-ww2-slice.js --install`, `audit-seats.js --write-known`, `check-history.js`.
+
+---
+
+## The Overview (Dec 2026)
+
+> "When a card is about a battle or war, between the main answer box and the background section, add an 'Overview'
+> section. On the left side it should show one side of the war: its states, main leaders/generals, estimated total troop
+> numbers throughout the war, estimated casualty numbers throughout the war. On the right side it should display the
+> same info for the other side of the war, with each subsection aligned with the one on the left. Below the two sides
+> info should be a full width subsection stating the treaty that ended the war and the consequences of the war. After
+> adding these sections you can remove the troop estimates from the dating sections of these cards."
+
+The heavy field `overview` (`data-extra/`), drawn by `cardOverviewHTML` between the answer box and the Background:
+`{ sides: [{ name, states: [..], leaders: [..], troops, casualties }, { … }], ended, consequences }`, plain text,
+escaped on render. The two sides are ONE two-column grid filled row by row, which is what keeps each subsection level
+with its partner. It is NOT the `war` block: that one is the map's question (victors and losers, extents), this one is
+prose, and a battle has an overview without having a war window. The sides' colours are the site's two neutral inks
+(indigo and red-brown), never the war window's green and red, because the block does not say who won.
+
+**Written only by `node .claude/set-overview.js <file.json>`**, which refuses a card not tagged `battle` or `war` and an
+entry missing any part, and removes the card's date-line `Troops` / `Forces` row in the same write (the estimate now
+lives per side). A card's own sourced figures come first: the Troops line is the card's former Troops row split by
+side, and a casualty figure the card's background already gives is used as given. A figure nobody can source is
+"Unknown" or a stated range, never a guess. `node .claude/test-card-overview.js` guards the layout.
+
+**Coverage, Dec 2026: 24 of the 545 battle and war cards** (Marathon, Thermopylae and Cannae in both their
+collections, Gaugamela, Waterloo, Borodino, Poltava, Stalingrad ×3, Kursk ×2, the Normandy landings ×2, Gettysburg,
+Yorktown, the American Civil War, the Vietnam War, the Gulf War, Okinawa, the Mexican–American War). The other 521
+carry no overview yet and keep their Troops rows; they are to be written in batches, each figure checked.
+
+
+### Glossary links, share bars, flags and citations (2026-12-03)
+
+> "Make it so that the newly added overview section on battle and war cards, the terms are gloss linked. Also add a
+> balance of power between the troop counts and casualty counts of both sides … a horizontal bar showing which portion
+> of the total was held or suffered by each side. Add small flags in front of the names of the states. Ensure you add
+> source citations for the information in the tables."
+
+- **Glossary links**: `linkOverviewGloss` runs from `processAbstract`, ONE `autoLinkGlossary` pass per cell. A pass
+  links a term at its first occurrence only, so one pass over the whole table would link "Germany" on the left and
+  leave it plain on the right. `ov.glossOff` lists the keys a namesake would wrongly reach from that table alone, and
+  only the table obeys it: Wellington the city for the Duke, `Operation_Bagration` for Pyotr Bagration, the scholar
+  Varro for the consul, and York, Gloucester, Nassau and Omaha the modern towns. **After writing an overview, read its
+  links** (each `.ttip` text → `data-k`); twelve cards needed a `glossOff`.
+- **Share bars**: a Troops or a Casualties row is followed by a bar across both columns, drawn from `side.troopsN` /
+  `side.casualtiesN`, each side's share in per cent. The number is a range's midpoint. **It is null, and no bar is
+  drawn, when either side's figure is Unknown or the two count different things**: Normandy's day against the whole
+  campaign, 148 American dead against every Iraqi soldier killed, Herodotus's millions against a modern estimate. Two
+  ancient figures by the SAME writer (Herodotus's 192 and 6,400, Polybius's 70,000 and 5,700) are compared.
+- **Flags**: `ov.flags[state] = { src, credit }`, a period flag off Wikimedia Commons (public domain, CC BY or
+  CC BY-SA only, each checked through the Commons API). It is enlargeable like `.av-flag`, and its viewer carries the
+  credit. A state with no flag in the modern sense has none: the poleis, Persia, Carthage, Rome, Macedon, groups of
+  allies, and the Duchy of Warsaw, whose only image is a 2024 drawing of a standard. The flag is the one in use at the
+  date (the US star count, Great Britain before 1801, the 1935–45 German flag as Wikipedia's infoboxes show it).
+- **Citations**: `side.cite[k]` and `ov.cite.ended|consequences` are lists of source numbers in the card's own
+  `sources`, drawn as empty `sup.fn` markers that `wireFootnotes` numbers with the Background's. A source the table
+  needed and the card lacked was appended (`newSources` in `set-overview.js`). Every figure was checked against the
+  source's text, and the check corrected several: Gettysburg's Union strength (c. 94,000–97,000), Thermopylae's Greeks
+  (6,000–7,000), Stalingrad's Soviet strength (c. 1,103,000), Union and Confederate dead (the Park Service's counts),
+  the Mexican army and the Normandy German garrison (Unknown). Never append a second or third entry of a work the card
+  already cites: fold the new chapter into its entry (`check-cards.js` fails a card citing one author three times).
+  The only uncited cells are an "Unknown" (the Normandy and Vietnam troop figures of one side).
+- **A battle's "Ended by" is the battle's own end** (2026-12-03, on request: "the Ended By section of battles does not
+  need to mention any treaties"): how the fighting stopped (the surrender, the retreat, the rout), never "no treaty was
+  made" or the treaty and the surrender that ended the WAR. A war card's row still names its treaty. Any source that
+  only backed the dropped clause left the cell, and the sources this pass had appended for it alone left the card.
+- **Leaders wear flags too**: `ov.leaderStates[leader] = state` names whose flag a leader wears where a side has
+  several states (Wellington Britain, Blücher Prussia, Khalid bin Sultan Saudi Arabia); a side of one state lends its
+  flag to all its leaders. A state with no flag leaves its leaders unflagged (Rochambeau and de Grasse; France in 1781
+  has none). Lafayette wears the United States' flag: he commanded a Continental division at Yorktown.

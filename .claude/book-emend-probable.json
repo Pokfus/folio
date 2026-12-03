@@ -363,6 +363,14 @@
   {"ch":1058,"in":"text","from":"Who annointedst kings","to":"Who anointedst kings","kind":"typo","why":"Ecclesiasticus 48:8: the only 'annoint-' in the book; 'annoint' was a 17th-century spelling, so probable"},
   {"ch":1101,"in":"text","from":"seeing knowest all","to":"seeing thou knowest all","kind":"typo","why":"2 Maccabees 14:9: the pronoun is dropped and the clause has no subject; the Authorized Version reads 'seeing thou knowest all these things'. Probable because not checked against a printed copy here"}
  ],
+ "kojiki": [
+  {"ch":50,"in":"note","from":"turned round again to tight with the Prince","to":"turned round again to fight with the Prince","kind":"scan misreading","why":"f read as t; 'tight with' cannot be construed — probable, a real word, waiting for the page"},
+  {"ch":17,"in":"text","from":"and taking and banging upon its lower branches","to":"and taking and hanging upon its lower branches","kind":"scan misreading","why":"h read as b; the gods hang the mirror and the offerings on the tree — probable, a real word"},
+  {"ch":113,"in":"text","from":"his hones, the younger King","to":"his bones, the younger King","kind":"scan misreading","why":"b read as h; the drowned prince's bones are hooked up — probable, a real word"},
+  {"ch":48,"in":"note","from":"to proceed from the months of the Imperial soldiers","to":"to proceed from the mouths of the Imperial soldiers","kind":"scan misreading","why":"u read as n; the song is spoken by the soldiers — probable, a real word"},
+  {"ch":174,"in":"text","from":"Tsubura-no-iratsnme","to":"Tsubura-no-iratsume","kind":"typo","why":"u set as n in -iratsume, 73 times elsewhere — a name, so not applied without the page"},
+  {"ch":14,"in":"note","from":"Moiibe’s interpretation","to":"Moribe’s interpretation","kind":"scan misreading","why":"r read as i; Tachibana no Moribe, cited by name elsewhere in the notes — a name, so not applied without the page"}
+ ],
  "livy-history-of-rome": [
   {"ch":2,"in":"text","from":"Titius Largius was of opinion","to":"Titus Largius was of opinion","kind":"typo","why":"the praenomen is Titus (T. Largius); 'Titius' is a slip"},
   {"ch":3,"in":"text","from":"as if it were actual necessary","to":"as if it were actually necessary","kind":"typo","why":"adverb required; 'actual necessary' is not grammatical"},
