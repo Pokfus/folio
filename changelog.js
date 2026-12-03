@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1498", released: "2026-12-03T13:11Z" };
+window.FOLIO_VERSION = { v: "1.1499", released: "2026-12-03T16:12Z" };
 
 window.CHANGELOG = [
   {
@@ -108,7 +108,7 @@ window.CHANGELOG = [
       "A card's <b>historical map</b> no longer redraws itself over and over while its shading loads, so the card stays responsive.",
       "William Bradford's <b>Of Plymouth Plantation</b>, <b>The Federalist Papers</b> (all 85, in Dawson's 1863 edition) and <b>The Journals of Lewis and Clark</b> join the Library.",
       "<b>100 new cards</b> in the India collection, from the northern kingdoms and the Deccan to the Pallavas, the Cholas and the later Pandyas, with 99 new glossary terms.",
-      "<b>305 cards gain a picture</b> across Ancient Egypt, Russia, Japan, India, Astronomy, the United States, Korea, Psychology, Biology, Palaeontology and the Second World War.",
+      "<b>405 cards gain a picture</b> across Ancient Egypt, Russia, Japan, India, Astronomy, the United States, Korea, Psychology, Biology, Palaeontology and the Second World War.",
       "<b>100 glossary terms gain a picture</b>: pharaohs, gods, emperors, writers, battles, temples, planets and moons.",
     ],
   },
