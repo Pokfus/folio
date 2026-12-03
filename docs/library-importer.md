@@ -3737,3 +3737,27 @@ count throws on a mismatch:
 
 Re-run after touching: `node .claude/fetch-book.js locke-second-treatise` (reads the cache; check "20 divisions, 10 notes
 (10 markers …)" and no warnings), then `node .claude/book-emend.js --apply locke-second-treatise`.
+
+## The `brehaut` layout — the Internet Medieval Sourcebook's one-page transcription (Dec 2026, Gregory of Tours)
+
+Brehaut's *History of the Franks* (Columbia, 1916) is a book of selections: he translated chapters whole or in part
+and summarised the rest in square brackets. The only full transcription is Paul Halsall's single HTML page on the
+Internet Medieval Sourcebook (`gregory-hist.asp`, ISO-8859-1), so the entry reads that page with its own extractor,
+`extractBrehaut`. What was settled:
+- The page is read flat. A centred "BOOK N" starts a Folio chapter (they must run I–X); "HERE BEGIN THE CHAPTERS" opens
+  Gregory's contents, whose lines go out as `bk-small`; the incipits and explicits ("HERE ENDS…", "IN CHRIST'S NAME…",
+  "IN THE NAME OF OUR LORD…") become `bk-head` in sentence case, with `brehaut.names` restored to capitals.
+- A chapter head `<b>N.</b>` takes its title from the contents (it throws when the number is not there), Bede's
+  `bk-n` form. A bracketed summary `[<b>N.</b> …]` is kept as Brehaut printed it.
+- Halsall's `[note: …]` are Brehaut's footnotes, lifted into the notes fold; a note set in italic with roman for emphasis
+  is flipped. `brehaut.drop` removes Halsall's own additions (the Latin of VIII.20 with a modern article); `brehaut.raw`
+  are four repairs of the transcription that must each match once (a bracketed Psalm reference made a note, "NAWIE").
+- The transcription was corrected against five Internet Archive scans of the 1916 printing, by context, words and
+  punctuation apart; a reading the scans split on was read off the page image. The 408 corrections are
+  `.claude/book-fixes/gregory-history-franks.json` (`[from, to, why]`), each applied once. "Pappalus" (once, against
+  four "Pappolus") is the printing's own and stays.
+- Not taken: Brehaut's introduction and endnotes, and the selections from Gregory's *Miracles*.
+
+Re-run after touching: `node .claude/fetch-book.js gregory-history-franks --force` — 10 Books, 443 contents lines,
+177 chapter heads, 89 bracketed summaries, 44 notes, 4 raw repairs, 408 fixes each applied once — then
+`node .claude/book-checks.js gregory-history-franks`.
