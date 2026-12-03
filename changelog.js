@@ -40,7 +40,7 @@ window.FOLIO_VERSION = { v: "1.1489", released: "2026-12-03T06:08Z" };
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 21 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 23 new books; battle overviews",
     items: [
       "Sorted by date, the Library now gives <b>every century BCE its own section</b>, as it already did for every century CE.",
       "In the Library, a text whose author is not known now names its author as <b>Unknown</b> rather than Anonymous.",
@@ -60,6 +60,7 @@ window.CHANGELOG = [
       "Josephus's <b>Jewish War</b> and <b>Antiquities of the Jews</b> join the Library, in William Whiston's translation of 1737 with his notes.",
       "Edward Gibbon's <b>Decline and Fall of the Roman Empire</b>, all six volumes in Milman's edition with its notes, joins the Library.",
       "<b>Ashoka's edicts</b> join the Library: 81 inscriptions in E. Hultzsch's 1925 translation, read off scans of the printing.",
+      "Bartolomé de las Casas's <b>A Short Account of the Destruction of the Indies</b> (1542) joins the Library, in the English translation of 1689.",
       "<b>The Journal of Christopher Columbus</b>, his day-by-day record of the first voyage of 1492–1493 in Markham's translation, joins the Library.",
       "The <b>Kojiki</b>, Japan's oldest book, joins the Library in Basil Hall Chamberlain's translation of 1882, with his notes.",
       "Charles Darwin's <b>The Voyage of the Beagle</b>, in his revised edition of 1845 with his notes, joins the Library.",
@@ -69,6 +70,7 @@ window.CHANGELOG = [
       "<b>The Mahabharata</b> is in the Library: Kisari Mohan Ganguli's complete prose translation, all eighteen books and their 2,108 sections, with his notes.",
       "Adam Smith's <b>The Wealth of Nations</b> joins the Library, complete in its five Books, from Nelson's one-volume edition of 1852.",
       "Einhard's <b>Life of Charlemagne</b>, by a courtier who knew the emperor, joins the Library in A. J. Grant's 1905 translation with his notes.",
+      "John Locke's <b>Second Treatise of Government</b> joins the Library, in the text of the 1764 edition, with his Preface and notes.",
       "<b>36 new glossary terms</b> for World History, Ancient Greece, Ancient Rome and Ancient Egypt cards, with links on 11 cards.",
       "Atlas windows no longer draw one place twice under two names, and events and objects now stand inside their city's dot.",
       "Seven cards get new pictures, map windows, wording or dating rows, and \u2018eyes\u2019 is glossed only in Biology.",

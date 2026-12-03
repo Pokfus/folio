@@ -13582,6 +13582,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      tightest light paper, #DAD8CF), maximising the CIE76 distance from the 111 inks above: this deep teal blue stands
      13.8 from its nearest and reads 4.56:1. Far from the olive and green of Gilgamesh and Breasted beside it. */
   "Hammurabi": "#006396",
+  /* Dec 2026, adding the Destruction of the Indies: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85),
+     maximising the CIE76 distance from the 112 inks above (the rose first taken here was Einhard's, placed the same
+     day): this dark green stands 12.8 from its nearest and reads 4.63:1 on the tightest light paper (#DAD8CF). */
+  "Bartolomé de las Casas": "#3E654E",
+  /* Dec 2026, adding the Second Treatise of Government: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on
+     all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 114 inks
+     above (the slate first taken here was Stowe's, placed the same day): this slate blue stands 12.1 from its nearest,
+     Cassius Dio, and reads 4.58:1 on the tightest light paper. */
+  "John Locke": "#455472",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19626,6 +19635,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ],
     },
     {
+      id: "las-casas-destruction-indies",
+      title: "A Short Account of the Destruction of the Indies",
+      subtitle: "The 1689 English Translation",
+      author: "Bartolomé de las Casas",
+      written: "1542, printed 1552",
+      year: 1542,
+      added: "2026-12-03",
+      tradition: "Renaissance and early modern",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): written 1542, printed 1552
+      glossUntil: 1552,
+      translator: "an anonymous translator (1689)",
+      edition: "Popery Truly Display'd in its Bloody Colours: or, a Faithful Narrative of the Horrid and Unexampled Massacres … committed by the Popish Spanish Party on the Inhabitants of West-India, printed for R. Hewson, London, 1689",
+      /* Las Casas d. 1566; the translation London 1689; Gutenberg 20321's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Bartolomé de las Casas wrote this account in 1542, had it printed in Seville in 1552, and " +
+        "died in 1566. This anonymous English translation was printed in London in 1689. The text is Project " +
+        "Gutenberg's transcription of the 1689 printing.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/20321",
+      /* NO `origLang`: Las Casas's Spanish is not carried. One chapter per printed head. */
+      chapterWord: "Chapter",
+      count: 21,
+      total: 21,
+      parts: [
+        { n: 1, label: "The Islands", note: "Hispaniola, St. John, Jamaica, Cuba" },
+        { n: 2, label: "New Spain and Central America", note: "The Continent to Yucatán" },
+        { n: 3, label: "South America and Florida", note: "St. Martha to New Granada" },
+      ],
+    },
+    {
       id: "lincoln-speeches-writings",
       title: "Speeches and Writings",
       subtitle: "With the Lincoln–Douglas Debates of 1858",
@@ -19862,6 +19902,33 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Section",
       count: 5,
       total: 5,
+    },
+    {
+      id: "locke-second-treatise",
+      title: "Second Treatise of Government",
+      subtitle: "An Essay Concerning the True Original, Extent and End of Civil Government",
+      author: "John Locke",
+      written: "1689",
+      year: 1689,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "Two Treatises of Government, the edition of 1764 (printed for A. Millar and others, London)",
+      /* No limit to state: published in 1689, its author dead since 1704, this text the edition of 1764. Gutenberg's
+         ebook 7370; Wikisource's copy of the same edition has no scan. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. John Locke published the Two Treatises of Government in London in 1689 and " +
+        "died in 1704, and this text is the edition of 1764, so it has never been in copyright anywhere since. " +
+        "The text is Project Gutenberg's transcription of the Second Treatise in that edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/7370",
+      /* NO `origLang`: the book is English. Twenty sections — Locke's Preface to the Two Treatises, then the
+         nineteen chapters of the Second — so a tab's number runs one ahead of the chapter's, whose Roman numeral
+         opens each title. */
+      chapterWord: "Section",
+      count: 20,
+      total: 20,
     },
   ];
   const BOOK_BY_ID = {};

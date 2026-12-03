@@ -1231,6 +1231,29 @@
     ["Wani_(scholar)", [63, 67, 101, 105, 107, 121, 137, 160, 172], "'the Grandees of Wani', 'the Pool of Wani' — the Wani kinship group and places; the scholar Wani-kishi of ch 111 keeps his link"]
    ]
   },
+  "las-casas-destruction-indies": {
+   "off": [
+    ["New_Policies_(Song_dynasty)", "the New Laws of 1542 for the Indies, which the front matter names — not Wang Anshi's reforms"],
+    ["Romani_people", "'Roma como se ardia' in the Spanish song of Nero — Rome burning, not the Romani"],
+    ["Paris", "Paris, a cacique near Panama 'very Rich in Gold' — not the French city"],
+    ["Jade", "'as they used to serve a tired Jade' — a worn-out horse, not the stone"],
+    ["Four_Hundred", "'Four Hundred miles of most Fertile Land' — a number, not the Athenian oligarchy"],
+    ["Five_Thousand", "a count of people — not the Athenian body of 411 BCE"],
+    ["Hispania", "'Hispania nova', New Spain — not the Roman provinces"],
+    ["Montu", "'Month', the month — not the Egyptian war god"],
+    ["Lyon", "'Lyons', lions — not the French city"],
+    ["Latitude", "'a greater Latitude and Liberty' — freedom, not the angle"],
+    ["Possessors", "'whose Possessors slay them' (Zechariah 11:5) — owners, not the Russian Josephites"],
+    ["Mediterranean", "'from the Septentrional to the Mediterranean Sea' across New Spain — the sea between the lands, not the Mediterranean"],
+    ["Dominion", "a king's dominions — not a self-governing member of the British Empire"],
+    ["Amplitude", "'both in Amplitude and Fertility' — size, not the wave's displacement"],
+    ["Genus", "'subalternate things to the Genus' — the logician's genus of the two kinds of tyranny, not the biological rank"],
+    ["Constitution", "'certain Laws and Constitutions' — ordinances (the New Laws), not a state's constitution"]
+   ],
+   "offIn": [
+    ["Compass", [3, 12], "'within the Compass of his Dominions', 'Three Hundred Miles in Compass' — extent; the instrument in ch. 15 is right"]
+   ]
+  },
   "lewis-clark-journals": {
    "off": [
     ["York", "York, Clark's servant, the one enslaved man on the expedition — not the English city"],
@@ -1404,6 +1427,18 @@
     ["Celeres", [23], "ch23 'the Ninii Celeres' is a Capuan family name"],
     ["Horatii", [3], "ch3 'the Valerii and Horatii' are the consular families of 509 and 449 BCE, not the triplets"],
     ["Velia", [26], "ch26 'Rhegium, Velia, and Paestum' is the Greek city Velia (Elea) in Lucania; ch2 is the ridge at Rome"]
+   ]
+  },
+  "locke-second-treatise": {
+   "off": [
+    ["Ammonoidea", "'Jephtha and the Ammonites' — the biblical people of Ammon, not the fossil cephalopods"],
+    ["Oracle_of_Ammon", "'the children of Ammon' (Judges xi. 27) — the biblical people, not the Egyptian god's oracle at Siwa"],
+    ["Israel", "'the children of Israel' (Judges) — the biblical people, not the state of 1948"],
+    ["Josephus", "'if Josephus Acosta's word may be taken' — José de Acosta, the Jesuit historian of the Indies, not Flavius Josephus"],
+    ["Libertus", "'Libertas pauperis haec est' (Juvenal) — liberty, not a Roman freedman"],
+    ["Turkey", "'cast off the Turkish yoke' (1689) — the Ottoman Empire, not the republic of 1923"],
+    ["Latins", "'that which the Latins called piety' — the Romans and their language, not the Latin League's peoples of Latium"],
+    ["Hypothesis", "'so thoroughly confuted his Hypothesis' — Filmer's system, the ordinary word, not the scientific term"]
    ]
   },
   "lucretius-nature-of-things": {

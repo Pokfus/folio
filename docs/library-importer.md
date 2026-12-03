@@ -3697,3 +3697,43 @@ plain slice still finds it. A missing or out-of-order heading THROWS.
 
 Re-run after touching: `node .claude/fetch-book.js code-of-hammurabi --force`, then count the laws (247, 1–282
 without 13 and 66–99).
+
+## The `lascasas` layout — a plain-text Gutenberg file cut at its printed heads (Dec 2026, the Destruction of the Indies)
+
+Wikisource's "A Short Account of the Destruction of the Indies" is the anonymous English translation of 1689 tagged
+`{{no source}}`; Project Gutenberg 20321 is the same translation from the London printing (R. Hewson, 1689), so it is the
+witness (`url` on PGLAF's mirror, the ISO-8859-1 file, `charset`; gutenberg.org answered 503). `extractLasCasas` reads it:
+- **The cuts are the printed heads** (`heads`: the exact first line of each, alone in its block, found once, in order);
+  chapter 1's head is a centred five-line block opening "THE CRUELTIES". The tab names the head (`titleOf`, the
+  printing's spellings kept), and the head is dropped from the text. The title page and the 1689 translator's
+  "Argument … by way of Preface" are not carried; the text stops at "FINIS.".
+- **An indented block is a quotation** (Hatuey's speech, the Requirement, the letters, the Franciscan's testimony), set
+  as verse where every line is ≤ 60 characters (the song of Nero at Tepeaca); the verse is formatted whole and split
+  after, as its italics cross a line end. A compound broken at a line end keeps its hyphen; rule lines go.
+- 35 keying slips ("decalre", "shoudl", "servent Zeal") are rows in `book-emend.json`; the period spellings stay.
+
+Re-run after touching: `node .claude/fetch-book.js las-casas-destruction-indies` (cached as `en-text.txt`), check "21
+chapters, 140 paragraphs, 12 quoted block(s) (2 in verse) … 2 compound(s) … 12 rule line(s) dropped", no warnings, and
+that the emendations land on the lock's digest.
+
+## `prep: "locke"` — one Gutenberg file of `<div class="chapter">`s and starred notes, reshaped into the `pgchapters` form (Dec 2026, the Second Treatise)
+
+Gutenberg ebook 7370 is the Second Treatise in the text of the 1764 edition (its title page and editor's note head the
+file), typed from Macpherson's Hackett reprint with nothing of his. Wikisource's "Two Treatises of Government
+(1764)/Book II" is the same edition with `{{no scan}}`, on one page, so it is no better witnessed. www.gutenberg.org did
+not answer; the file is read from `gutenberg.pglaf.org`. `lockePrep` rewrites it for `extractPgChapters`, and every
+count throws on a mismatch:
+- **20 divisions**: Locke's Preface to the Two Treatises and the 19 chapter `<h2>`s ("CHAPTER. I."), read as a run
+  I..XIX; each gets a `<hr class="chap">` and a sequential `<h3 class="won">` numeral, and the chapter's `<h3>` title goes
+  with its head (the tab names it, from `titleOf`). Chapter I's `<h3>` is the treatise's own title, which the edition
+  prints over chapter I in place of a chapter title; `titleOf` uses it. The empty "Book II" division and "FINIS." go;
+  a closing rule is put before Gutenberg's END line.
+- **10 notes**, eight of them Hooker: a star after a word (two stars for a second note in one place) and the note as
+  the next paragraph, `(*…)`. Each note goes to the earliest open marker with its own number of stars, in James's anchor
+  form, and lands under its chapter.
+- **6 quotations** are `<div class="blockquot">`, made `<blockquote>`; Juvenal's three lines (chapter XIX) are a
+  borderless table, made one quotation, a row to a line. The 243 "Sect. N." paragraph numbers stay as
+  printed (two misprints, "Sect, 10." and "Sec. 219.", are emendation rows).
+
+Re-run after touching: `node .claude/fetch-book.js locke-second-treatise` (reads the cache; check "20 divisions, 10 notes
+(10 markers …)" and no warnings), then `node .claude/book-emend.js --apply locke-second-treatise`.

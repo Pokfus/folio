@@ -27440,6 +27440,91 @@ const BOOKS = {
       "December 1492", "January 1493", "February 1493", "March 1493"][n - 1],
     minChars: 2000,
   },
+  "las-casas-destruction-indies": {
+    title: "A Short Account of the Destruction of the Indies",
+    subtitle: "The 1689 English Translation",
+    author: "Bartolomé de las Casas",
+    translator: "an anonymous translator (1689)",
+    edition: "Popery Truly Display'd in its Bloody Colours: or, a Faithful Narrative of the Horrid and Unexampled Massacres … committed by the Popish Spanish Party on the Inhabitants of West-India, printed for R. Hewson, London, 1689",
+    written: "1542, printed 1552",
+    year: 1542,
+    /* ---------- THE LICENCE, AND WHAT THE TEXT IS ----------
+       Las Casas wrote the Brevísima relación de la destrucción de las Indias in 1542 and had it printed in Seville
+       in 1552; he died in 1566. The English is an anonymous translation printed in London for R. Hewson in 1689,
+       public domain everywhere. Its title page (transcribed in the Gutenberg file) says the work was "Composed
+       first in Spanish … afterward Translated by him into Latin, then by other hands, into High-Dutch, Low-Dutch,
+       French, and now Taught to Speak Modern English" — that is the printer's claim, and the front matter repeats
+       it as the title page's, not as fact. The text is Project Gutenberg 20321 (released 9 January 2007; its
+       preparer notes the old spelling and punctuation are kept), read in its ISO-8859-1 file on PGLAF's mirror
+       because gutenberg.org answered 503. Wikisource's "A Short Account of the Destruction of the Indies" is the
+       same translation, tagged {{no source}}, so Gutenberg's is the witness. NOT TAKEN: the title page and the
+       translator's "Argument of this Narrative by way of Preface to the Reader", which are the 1689 publisher's,
+       not Las Casas's. */
+    rights:
+      "Public domain. Bartolomé de las Casas wrote this account in 1542, had it printed in Seville in 1552, and " +
+      "died in 1566. This anonymous English translation was printed in London in 1689. The text is Project " +
+      "Gutenberg's transcription of the 1689 printing.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/20321",
+    url: "https://gutenberg.pglaf.org/2/0/3/2/20321/20321-8.txt",
+    charset: "iso-8859-1",
+    layout: "lascasas",
+    // the first line of each printed head, as the transcription has it; each alone in its block, once, in order
+    heads: ["THE CRUELTIES", "Of the Island HISPANIOLA.", "_Of the Kingdoms contained in_ Hispaniola.",
+      "_Of the Isles of St._ John _and_ Jamaica.", "_Of the Isle of _Cuba.", "_Of the_ CONTINENT.",
+      "_Of the Province of_ NICARAQUA.", "_Of new_ SPAIN.", "_Of_ New Spain _in Particular_.",
+      "_Of the Kingdom and Province of_ GUATIMALA.", "_A farther Discourse of_ New Spain: _And some Account of_ Panuco",
+      "_Of the Kingdom of _JUCATAN.", "_Of the Province of St. _MARTHA.", "_Of the Province of_ CARTHAGENA.",
+      "_Of the _Pearl-Coast, PARIA, _and_ TRINITY-ISLE.", "_Of the River_ Yuya Pari.", "_Of the Kingdom of _Venecuela.",
+      "_Of the Provinces of_ FLORIDA", "_Of the_ Plate-River, _that is, the _Silver-River.",
+      "_Of the vast Kingdoms and Spatious Provinces of _PERUSIA.", "_Of the New Kingdom of_ Granada"],
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every fact in it about
+       the account was read off this text (the forty-two years, the twelve millions, the cacique called Hathney here
+       and his answer at the stake, the edict read at night, the Lucayan pearl divers, the Franciscan's
+       testimony, the debates at Valladolid and the laws, the closing words); the title page is the Gutenberg
+       file's. The facts of Las Casas's life are the standard ones (Wikipedia's article and its sources). */
+    about: [
+      "<b>A Short Account of the Destruction of the Indies</b> — in Spanish the <i>Brevísima relación de la " +
+        "destrucción de las Indias</i> — is Bartolomé de las Casas's indictment of the Spanish conquest of the " +
+        "Americas, written in 1542 for the Emperor Charles V and printed in Seville in 1552. Region by region, " +
+        "from Hispaniola and Cuba to New Spain, Guatemala, Venezuela, Florida, Peru and New Granada, it sets " +
+        "down what the conquerors did to the peoples of the Indies in the forty-two years after 1492, and it " +
+        "reckons that above twelve millions of them had died.",
+      "Las Casas went to Hispaniola as a settler early in the sixteenth century and held Indians in " +
+        "<i>encomienda</i> before he gave them up, in 1514, and spent the rest of his long life arguing their " +
+        "cause at the Spanish court. He became a Dominican friar and, in the 1540s, bishop of Chiapas; he died " +
+        "in Madrid in 1566. The account was part of the campaign that led to the New Laws of 1542, which it " +
+        "describes being drawn up after debates at Valladolid, and which forbade the enslaving of the Indians.",
+      "Among the scenes it records are the cacique of Hispaniola, called <i>Hathney</i> here (Hatuey), who " +
+        "fled to Cuba and was burned there, and who answered the friar at the stake that he would rather go to " +
+        "Hell than to a Heaven where there were Spaniards; the edict summoning the Indians to submit, read " +
+        "by night outside villages about to be attacked; the Lucayan pearl divers; and the sworn " +
+        "testimony of a Franciscan friar from Peru. Its numbers are an advocate's, and historians still " +
+        "debate them; its picture of the conquest was taken up across Europe.",
+      "This translation was printed in London in 1689 under the title <i>Popery Truly Display'd in its " +
+        "Bloody Colours</i>, at a time when the book served Protestant writers as an attack on Catholic Spain; " +
+        "its title page says that Las Casas's Spanish had passed into English by way of Latin, Dutch and " +
+        "French. It keeps the printing's spelling — <i>Guatimala</i>, <i>Venecuela</i>, <i>Perusia</i> for " +
+        "Peru, <i>Ataliba</i> for Atahualpa — and its italics. Not included: the title page and the " +
+        "translator's preface addressed to the reader. The chapters are the printing's own heads.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 21 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "The Islands", from: 1, to: 5 },
+      { n: 2, label: "New Spain and Central America", from: 6, to: 12 },
+      { n: 3, label: "South America and Florida", from: 13, to: 21 },
+    ],
+    /* The printing's own heads, transcribed (its spellings kept, its capitals and italics not). */
+    titleOf: (n) => ["The Cruelties of the Spaniards Committed in America", "Of the Island Hispaniola",
+      "Of the Kingdoms Contained in Hispaniola", "Of the Isles of St. John and Jamaica", "Of the Isle of Cuba",
+      "Of the Continent", "Of the Province of Nicaraqua", "Of New Spain", "Of New Spain in Particular",
+      "Of the Kingdom and Province of Guatimala", "A Farther Discourse of New Spain: And Some Account of Panuco and Xalisco",
+      "Of the Kingdom of Jucatan", "Of the Province of St. Martha", "Of the Province of Carthagena",
+      "Of the Pearl-Coast, Paria, and Trinity-Isle", "Of the River Yuya Pari", "Of the Kingdom of Venecuela",
+      "Of the Provinces of Florida", "Of the Plate-River, That Is, the Silver-River",
+      "Of the Vast Kingdoms and Spatious Provinces of Perusia", "Of the New Kingdom of Granada"][n - 1],
+  },
   "breasted-ancient-records": {
     title: "Ancient Records of Egypt",
     subtitle: "Historical Documents from the Earliest Times to the Persian Conquest",
@@ -28642,6 +28727,101 @@ const BOOKS = {
       tables: 3,       // the witnesses to the will: bishops, abbots, counts
     },
     minChars: 1500,
+  },
+
+  "locke-second-treatise": {
+    title: "Second Treatise of Government",
+    subtitle: "An Essay Concerning the True Original, Extent and End of Civil Government",
+    author: "John Locke",
+    /* NO `translator`: written in English. */
+    edition: "Two Treatises of Government, the edition of 1764 (printed for A. Millar and others, London)",
+    /* Published anonymously in London late in 1689, its title page dated 1690. `year` is the earliest year
+       `written` states. */
+    written: "1689",
+    year: 1689,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Locke died in 1704 and the edition is of 1764, so there is no copyright in the text anywhere. THE SOURCE
+       IS PROJECT GUTENBERG EBOOK 7370: the Second Treatise in the text of the 1764 edition (its title page and
+       editor's note are reproduced at the head of the file), typed from C. B. Macpherson's Hackett reprint of
+       that text (1980) with, the transcriber says, none of Macpherson's matter. Wikisource's "Two Treatises of
+       Government (1764)/Book II" is the same edition but carries {{no scan}}, so it is no better witnessed, and
+       has the book on one page (looked at, Dec 2026). Fetched from Gutenberg's pglaf mirror (www.gutenberg.org
+       did not answer the session), which serves the same file at the same path. The First Treatise is not
+       imported. */
+    rights:
+      "Public domain worldwide. John Locke published the Two Treatises of Government in London in 1689 and " +
+      "died in 1704, and this text is the edition of 1764, so it has never been in copyright anywhere since. " +
+      "The text is Project Gutenberg's transcription of the Second Treatise in that edition.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/7370",
+    urls: ["https://gutenberg.pglaf.org/7/3/7/7370/7370-h/7370-h.htm"],
+    layout: "pgchapters",
+    /* the file's divisions and its starred notes are reshaped into James's form first — see `lockePrep` */
+    prep: "locke",
+    chapterHead: /<h3 class="won">([IVX]+)<\/h3>/,
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the dates are the record's. */
+    about: [
+      "<b>The Second Treatise of Government</b> asks where a government's power comes from and when it may be " +
+        "resisted. John Locke begins before government, in the <i>state of nature</i>, where all men are free " +
+        "and equal and bound only by the law of nature, which is reason: <i>no one ought to harm another in his " +
+        "life, health, liberty, or possessions</i>. It is <i>a state of liberty, yet it is not a state of " +
+        "licence</i>; but with no common judge each man must punish wrongs himself, and so men agree to leave " +
+        "it. <i>The great and chief end, therefore, of men’s uniting into commonwealths, and putting themselves " +
+        "under government, is the preservation of their property</i> — by which Locke means their <i>lives, " +
+        "liberties and estates</i>.",
+      "Its most famous chapter is on property. God gave the world to mankind in common, but <i>every man has a " +
+        "property in his own person</i>, and whatever he takes out of the common and has <i>mixed his labour " +
+        "with</i> becomes his own. <i>In the beginning all the world was America</i>, Locke writes: land had " +
+        "no worth until labour improved it, and it was money that let men own more than they could use. The " +
+        "later chapters build the state on consent. No one can be subjected to another's power <i>without his " +
+        "own consent</i>; the majority then acts for the whole; and the legislative, the supreme power, holds it " +
+        "only in trust. Absolute monarchy, Locke argues, <i>is indeed inconsistent with civil society</i>, and " +
+        "the last chapters, on tyranny and the dissolution of government, answer the question <i>Who shall be " +
+        "judge</i> whether rulers have broken that trust: <i>The people shall be judge</i>.",
+      "Locke was born in Somerset in 1632, studied at Christ Church, Oxford, and practised as a physician. As " +
+        "secretary and doctor to the Earl of Shaftesbury, the leader of the opposition to Charles II, he was " +
+        "drawn into the politics of the Exclusion Crisis, and he spent the years 1683–89 in exile in the " +
+        "Netherlands. The Two Treatises were most probably written in the early 1680s, against the defence of " +
+        "absolute royal power in Sir Robert Filmer's <i>Patriarcha</i>, which the First Treatise answers line " +
+        "by line. They appeared without his name after the Revolution of 1688, the same season as his " +
+        "<i>Essay Concerning Human Understanding</i>, and his Preface presents them as a defence of " +
+        "<i>our great restorer, our present King William</i>. He died in 1704.",
+      "The text here is the edition of 1764, whose editor collated it with the three printed in Locke's life " +
+        "and with a copy Locke corrected and gave to Pierre Coste. It is given in its own " +
+        "order: Locke's Preface to the Two Treatises, then the nineteen chapters of the Second, so a tab's " +
+        "number runs one ahead of the chapter's, whose Roman numeral opens each title; chapter I, which the " +
+        "edition prints under the treatise's own title and no other, is titled with it. Locke numbers his " +
+        "paragraphs as sections (<i>Sect. 1.</i> to <i>Sect. 243.</i>) through the whole book, and they are " +
+        "kept, since the Treatise is cited by them. His notes, most of them quotations from Richard Hooker, " +
+        "are kept under their chapters. Words set in capitals stand as the transcription prints them. Not " +
+        "included: the title page, the First Treatise and the contents.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 20 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Preface",
+      "I. An Essay Concerning the True Original, Extent and End of Civil Government",
+      "II. Of the State of Nature",
+      "III. Of the State of War",
+      "IV. Of Slavery",
+      "V. Of Property",
+      "VI. Of Paternal Power",
+      "VII. Of Political or Civil Society",
+      "VIII. Of the Beginning of Political Societies",
+      "IX. Of the Ends of Political Society and Government",
+      "X. Of the Forms of a Common-wealth",
+      "XI. Of the Extent of the Legislative Power",
+      "XII. Of the Legislative, Executive, and Federative Power of the Common-wealth",
+      "XIII. Of the Subordination of the Powers of the Common-wealth",
+      "XIV. Of Prerogative",
+      "XV. Of Paternal, Political, and Despotical Power, Considered Together",
+      "XVI. Of Conquest",
+      "XVII. Of Usurpation",
+      "XVIII. Of Tyranny",
+      "XIX. Of the Dissolution of Government",
+    ][n],
+    minChars: 800,   // chapter X, on the forms of a commonwealth, is two sections
   },
 };
 
@@ -36117,6 +36297,73 @@ function extractEgtales(text, book, warn) {
   chapters.forEach((ch) => { if (/_/.test(ch.html)) warn("tale " + ch.n + " still carries an underscore"); });
   return { chapters: chapters, counts: c };
 }
+/* ---------- LAS CASAS'S DESTRUCTION OF THE INDIES — one plain-text Gutenberg file, cut at its printed heads ----------
+   (Dec 2026; `layout: "lascasas"`.) Gutenberg 20321 is a transcription of the London printing of 1689 (R. Hewson),
+   in plain text with the printing's italics as underscores. What it settled, each a quiet failure if missed:
+   · THE CUTS ARE THE PRINTED HEADS, given in the entry (`heads`) as the exact first line of each, each alone in its
+     block and found exactly once, in order; the head of chapter 1 is a five-line centred block whose first line is
+     "THE CRUELTIES". The text before it (the title page and the translator's "Argument … by way of Preface") is
+     not carried, nor the "FINIS." and the licence after the last chapter. A head is dropped from the text: the tab
+     names it (`titleOf`).
+   · RULE LINES ("-----") are the transcriber's section breaks and go.
+   · A BLOCK WHOSE EVERY LINE IS INDENTED is a quotation (the cacique Hatuey's speech, the Requirement, the letters
+     and the Franciscan's testimony): a `<blockquote>`, verse (every line ≤ 60 characters — the soldiers' song of
+     Nero at Tepeaca and its English) with its line breaks kept. Counted.
+   · A line ending on a letter and a hyphen is a compound broken at the line end ("hunger-|starv'd", "West-|Indians"):
+     joined with the hyphen and no space.
+   · Underscores are italic and `--` a dash; a paragraph left with an odd underscore is warned about. */
+function extractLasCasas(text, book, warn) {
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  let t = text.replace(/\r\n?/g, "\n");
+  const end = t.indexOf("\n*** END OF THIS PROJECT GUTENBERG");
+  if (end < 0) warn("the Gutenberg end line was not found");
+  t = t.slice(0, end > 0 ? end : t.length);
+  const c = { paras: 0, quotes: 0, verse: 0, italics: 0, dashes: 0, joins: 0, rules: 0 };
+  const blocks = t.split(/\n[^\S\n]*\n/).map((b) => b.split("\n").filter((l) => l.trim())).filter((ls) => ls.length);
+  // find each head's block, in order, exactly once
+  const at = book.heads.map((h) => {
+    const hits = blocks.map((ls, i) => (ls[0].trim() === h ? i : -1)).filter((i) => i >= 0);
+    if (hits.length !== 1) throw new Error("lascasas: the head " + JSON.stringify(h) + " is in " + hits.length + " block(s), not 1");
+    return hits[0];
+  });
+  at.forEach((i, k) => { if (k && i <= at[k - 1]) throw new Error("lascasas: the head " + JSON.stringify(book.heads[k]) + " is out of order"); });
+  const fin = blocks.findIndex((ls) => ls.length === 1 && ls[0].trim() === "FINIS.");
+  if (fin < at[at.length - 1]) throw new Error("lascasas: no FINIS. after the last head");
+  const fmt = (s) => esc(s).replace(/-{2,}/g, () => { c.dashes++; return "—"; }).replace(/ {2,}/g, " ")
+    .replace(/_([^_]+)_/g, (m, x) => { c.italics++; return "<i>" + x + "</i>"; });
+  const join = (ls) => ls.map((l) => l.trim()).reduce((a, l) => {
+    if (!a) return l;
+    if (/[A-Za-z]-$/.test(a)) { c.joins++; return a + l; }
+    return a + " " + l;
+  }, "");
+  const chapters = at.map((from, k) => {
+    const to = k + 1 < at.length ? at[k + 1] : fin;
+    const html = [];
+    for (let i = from + 1; i < to; i++) {
+      let ls = blocks[i];
+      if (ls.every((l) => /^-{20,}$/.test(l.trim()))) { c.rules++; continue; }
+      const r = ls.filter((l) => /^-{20,}$/.test(l.trim())).length;
+      if (r) { c.rules += r; ls = ls.filter((l) => !/^-{20,}$/.test(l.trim())); }
+      let p;
+      if (ls.every((l) => /^ \S|^ {2}\S/.test(l))) {
+        c.quotes++;
+        if (ls.every((l) => l.trim().length <= 60)) {
+          c.verse++;
+          // formatted whole and split after: an italic run crosses the line end in the Spanish song
+          p = "<blockquote><p>" + fmt(ls.map((l) => l.trim()).join("\u0001")).replace(/\u0001/g, "<br>") + "</p></blockquote>";
+        } else p = "<blockquote><p>" + fmt(join(ls)) + "</p></blockquote>";
+      } else {
+        if (ls.some((l) => /^ {6,}\S/.test(l))) warn("chapter " + (k + 1) + ": a centred line in the text: " + ls[0].trim());
+        c.paras++;
+        p = "<p>" + fmt(join(ls)) + "</p>";
+      }
+      if (/_/.test(p)) warn("chapter " + (k + 1) + ": a paragraph left with an underscore: " + p.slice(0, 90));
+      html.push(p);
+    }
+    return { n: k + 1, html: html.join("\n") };
+  });
+  return { chapters, counts: c };
+}
 /* ---------- THE MAHABHARATA (Ganguli) — four plain-text Gutenberg files, cut at the section heads ----------
    (Dec 2026; `layout: "ganguli"`.) Gutenberg ebooks 15474–15477 are John Bruno Hare's transcription for
    sacred-texts.com of Kisari Mohan Ganguli's prose translation, eighteen books in four volumes; every
@@ -43167,6 +43414,86 @@ function titleCaseHead(t) {
 }
 
 /* ============================================================
+   LOCKE'S SECOND TREATISE — a Gutenberg file reshaped into the `pgchapters` form     (prep: "locke")
+   ============================================================
+   Dec 2026. Gutenberg ebook 7370 is the Second Treatise in the text of the 1764 edition (the "sixth" printing
+   for A. Millar and others, the edition Thomas Hollis saw through the press from Locke's own corrected copy),
+   typed by its transcriber from C. B. Macpherson's Hackett reprint of that text, with nothing of Macpherson's.
+   It is one `<div class="chapter">` per division, headed by an `<h2>` ("PREFACE", "CHAPTER. I." … "CHAPTER.
+   XIX."), each chapter's title an `<h3>`, and no notes. This rewrites it into the shape `extractPgChapters`
+   reads, every step counted and throwing on a mismatch:
+   · TWENTY DIVISIONS: Locke's Preface to the Two Treatises (which is about both, and is the book's only preface)
+     and the nineteen chapters, each opened by `<hr class="chap" />` and a sequential `<h3 class="won">` numeral.
+     The chapter `<h2>`s are read as a run I..XIX before they go; the empty "Book II" division goes.
+   · THE TITLES are dropped (the tab names a chapter, from `titleOf`); chapter I's `<h3>` is the treatise's own
+     title, "An Essay Concerning the True Original, Extent and End of Civil Government", which the 1764 edition
+     prints above chapter I in place of a chapter title. "FINIS." goes.
+   · THE QUOTATIONS (Hooker, and the others) are `<div class="blockquot">`, made `<blockquote>`; three lines of Juvenal
+     in chapter XIX are a borderless table, a row to a line, made one quotation with its lines kept.
+   · THE NOTES are ten, eight of them quotations from Hooker's Ecclesiastical Polity and one the 1764 editor's
+     reading from another copy Locke corrected: a star (two for a second note in one place) after a word, the
+     note as the next paragraph in round brackets. Each becomes a note under its chapter.
+   · THE SECTION NUMBERS are Locke's, printed "Sect. 1." at the head of a paragraph, and stay as the edition prints
+     them; they are counted (1–243, two misprinted "Sect, 10." and "Sec. 219.", which book-emend.json puts right). */
+function lockePrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("locke: expected " + n + " " + what + ", found " + k); };
+  const ENT = { rsquo: "’", lsquo: "‘", ldquo: "“", rdquo: "”", mdash: "—" };
+  h = h.replace(/&([A-Za-z0-9]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("locke: an entity the prep does not know: " + w);
+    return w;
+  });
+  const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
+  if (s0 < 0 || e0 < 0) throw new Error("locke: Gutenberg's START and END lines are missing");
+  let b = h.slice(s0, e0);
+  want("Preface heads", 1, /<h2>PREFACE<\/h2>/g);
+  want("Book II heads", 1, /<div class="chapter">\s*<h2>Book II<\/h2>\s*<\/div><!--end chapter-->/g);
+  want("chapter heads", 19, /<h2><a id="CHAPTER_[IVX]+"><\/a>CHAPTER\. [IVX]+\.<\/h2>/g);
+  want("quotations", 6, /<div class="blockquot">/g);
+  want("section numbers", 243, /<p>\s*Sect?[.,] \d+\./g);
+  b = b.replace(/<div class="chapter">\s*<h2>Book II<\/h2>\s*<\/div><!--end chapter-->/, "");
+  let k = 0;
+  const mark = () => '<hr class="chap" />\n<h3 class="won">' + toRoman(++k) + "</h3>\n";
+  b = b.replace(/<h2>PREFACE<\/h2>/, () => mark());
+  b = b.replace(/<h2><a id="CHAPTER_([IVX]+)"><\/a>CHAPTER\. ([IVX]+)\.<\/h2>\s*<h3>[\s\S]*?<\/h3>/g, (w, a, r) => {
+    if (a !== r || r !== toRoman(k)) throw new Error("locke: chapter " + k + " is headed " + r);
+    return mark();
+  });
+  if (k !== 20) throw new Error("locke: " + k + " divisions marked, 20 expected");
+  want("FINIS lines", 1, /<h3>FINIS\.<\/h3>/g);
+  b = b.replace(/<h3>FINIS\.<\/h3>/, "");
+  b = b.replace(/<div class="blockquot">([\s\S]*?)<\/div>/g, "<blockquote>$1</blockquote>");
+  /* Juvenal's three lines (chapter XIX) are a borderless table, a row to a line */
+  want("verse tables", 1, /<table style="border: none;[^"]*">[\s\S]*?<\/table>/g);
+  b = b.replace(/<table style="border: none;[^"]*">([\s\S]*?)<\/table>/, (w, rows) =>
+    "<blockquote><p>" + [...rows.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((m) => m[1].replace(/<\/?span[^>]*>/g, "").replace(/\s+/g, " ").trim()).join("<br>") + "</p></blockquote>");
+  b = b.replace(/<div class="chapter">|<\/div><!--end chapter-->/g, "");
+  /* the notes: a star (or two) in the text, and the note as the paragraph after it, "(*It is no improbable
+     opinion …)". Each note goes to the EARLIEST open marker with its own number of stars, in James's anchor form. */
+  const at0 = b.indexOf('<h3 class="won">I</h3>');
+  let body = b.slice(at0), n = 0;
+  const open = [];
+  body = body.replace(/<p>\s*\((\*+)([\s\S]*?)<\/p>|(\*+)/g, (w, ns, text, ms) => {
+    if (ms) { open.push({ stars: ms.length, id: "@@LM" + open.length + "@@" }); return open[open.length - 1].id; }
+    const i = open.findIndex((x) => x.stars === ns.length && !x.n);
+    if (i < 0) throw new Error("locke: a note no marker opens: " + text.slice(0, 60));
+    open[i].n = ++n;
+    return '<div class="footnote"><a id="Footnote_' + n + "_" + n + '"></a><a href="#FNanchor_' + n + "_" + n +
+      '"><span class="label">[' + n + "]</span></a><p>" + text.trim().replace(/\)\s*$/, "") + "</p></div>";
+  });
+  for (const x of open) {
+    if (!x.n) throw new Error("locke: a marker no note answers");
+    body = body.replace(x.id, '<a href="#Footnote_' + x.n + "_" + x.n + '" class="fnanchor">[' + x.n + "]</a>");
+  }
+  if (n !== 10) throw new Error("locke: " + n + " notes, 10 expected");
+  b = b.slice(0, at0) + body;
+  if (/<h[1-6]\b/.test(b.slice(b.indexOf('<h3 class="won">I</h3>') + 20).replace(/<h3 class="won">[IVX]+<\/h3>/g, "")))
+    warn("locke: a head is left inside the text");
+  return h.slice(0, s0) + b + '<hr class="chap" />\n' + h.slice(e0);
+}
+
+/* ============================================================
    A GUTENBERG HTML EDITION WITH ITS NOTES COLLECTED AT THE END     (layout: "pglinknote")
    ============================================================
    Nov 2026, adding Darwin's The Expression of the Emotions in Man and Animals (Gutenberg ebook 1227).
@@ -47686,7 +48013,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +
@@ -48286,6 +48613,33 @@ async function fetchEnglish() {
     });
     console.log("  " + chapters.length + " chapters in " + c.divisions + " divisions, " + c.paras + " paragraphs, " +
       c.notes + " notes (" + c.marks + " markers), " + c.verse + " verse/list block(s), " + c.tables + " table(s)");
+    return writeEnglish(chapters, warnings);
+  }
+  /* LAS CASAS'S DESTRUCTION OF THE INDIES — one plain-text Gutenberg file, decoded as Latin-1 (`charset`) and cached
+     decoded; cut at its printed heads. See the block above extractLasCasas. */
+  if (BOOK.layout === "lascasas") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-text.txt");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else {
+      raw = new TextDecoder(BOOK.charset || "utf-8").decode(await fetchBuffer(BOOK.url));
+      fs.mkdirSync(CACHE, { recursive: true }); fs.writeFileSync(cf, raw);
+    }
+    raw = correctRaw(raw.replace(/\r\n?/g, "\n"));
+    const got = extractLasCasas(raw, BOOK, warn);
+    const c = got.counts;
+    if (got.chapters.length !== BOOK.chapters.length)
+      warn("the transcription yields " + got.chapters.length + " chapters; the entry expects " + BOOK.chapters.length);
+    got.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: [] });
+    });
+    console.log("  " + chapters.length + " chapters, " + c.paras + " paragraphs, " + c.quotes + " quoted block(s) (" +
+      c.verse + " in verse), " + c.italics + " italic passage(s), " + c.dashes + " dash(es), " + c.joins +
+      " compound(s) broken at a line end joined; " + c.rules + " rule line(s) dropped");
     return writeEnglish(chapters, warnings);
   }
   if (BOOK.layout === "egtales") {
