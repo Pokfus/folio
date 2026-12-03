@@ -1254,6 +1254,14 @@
   {"ch":57,"in":"note","from":"praise the the Franks","to":"praise the Franks","kind":"doubled word","why":"'the' twice"},
   {"ch":19,"in":"note","from":"See Lucian iu Peregrin","to":"See Lucian in Peregrin","kind":"scan misreading","why":"n read as u"}
  ],
+ "grant-personal-memoirs": [
+  {"ch":39,"in":"text","from":"night and dav without","to":"night and day without","kind":"typo","why":"y read as v; non-word, 'night and day'"},
+  {"ch":38,"in":"text","from":"and the subect was not","to":"and the subject was not","kind":"typo","why":"a letter lost; non-word"},
+  {"ch":73,"in":"text","from":"to leave mothing for the rebellion","to":"to leave nothing for the rebellion","kind":"typo","why":"n read as m; non-word"},
+  {"ch":47,"in":"text","from":"with me and and a few","to":"with me and a few","kind":"typo","why":"a doubled word"},
+  {"ch":72,"in":"text","from":"against the United Status will","to":"against the United States will","kind":"typo","why":"e read as u; 'the United States' throughout"},
+  {"ch":60,"in":"text","from":"devise a new on which","to":"devise a new one which","kind":"typo","why":"a letter lost; 'a new' wants its noun, 'one'"}
+ ],
  "hamlet": [
   {"ch":1,"in":"note","from":"unfleg'd: <i>immature</i>","to":"unfledg'd: <i>immature</i>","kind":"typo","why":"the lemma misquotes the line it glosses, which reads 'unfledg'd comrade'"},
   {"ch":1,"in":"note","from":"He. was the keeper of purgatory","to":"He was the keeper of purgatory","kind":"scan misreading","why":"stray full stop inside the sentence"},
@@ -4877,5 +4885,35 @@
  ],
  "ricardo-principles": [
   {"ch":7,"in":"note","from":"in the followng proportions","to":"in the following proportions","kind":"typo","why":"a letter dropped in the transcription; non-word"}
+ ],
+ "riis-other-half": [
+  {"ch":28,"in":"text","from":"New York in 1880(census)","to":"New York in 1880 (census)","kind":"run-together","why":"a space lost before the bracket; the four rows under it read \"in 1880 (census)\""}
+ ],
+ "thoreau-civil-disobedience": [
+  {"ch":1,"in":"text","from":"a better goverment. Let","to":"a better government. Let","kind":"typo","why":"a letter dropped by the printer; non-word, 'government' four times in the same sentence"}
+ ],
+ "thoreau-walden": [
+  {"ch":6,"in":"text","from":"though perhaps lie has not read","to":"though perhaps he has not read","kind":"scan misreading","why":"he read as lie; 'lie has' cannot be meant (the subject is the man of the sentence before)"},
+  {"ch":18,"in":"text","from":"Plus habet hie vitæ","to":"Plus habet hic vitæ","kind":"typo","why":"'hie' is no Latin word here; Claudian's line (De sene Veronensi) answers 'hic … ille'"}
+ ],
+ "dubois-souls-of-black-folk": [
+  {"ch":2,"in":"text","from":"shut out from their worn by a vast veil","to":"shut out from their world by a vast veil","kind":"scan misreading","why":"a letter lost; 'their worn by a vast veil' cannot be meant; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'their world'"},
+  {"ch":3,"in":"text","from":"and the_Negro. Some","to":"and the Negro. Some","kind":"typo","why":"an underscore typed for a space"},
+  {"ch":3,"in":"text","from":"was not wholly wrog;","to":"was not wholly wrong;","kind":"typo","why":"a letter dropped; non-word"},
+  {"ch":3,"in":"text","from":"conspicuous position, w as naturally","to":"conspicuous position, was naturally","kind":"typo","why":"a space inside a word; non-word"},
+  {"ch":7,"in":"text","from":"Civil War. Prom the close of the war","to":"Civil War. From the close of the war","kind":"scan misreading","why":"F read as P; non-word"},
+  {"ch":8,"in":"text","from":"buzzed. T hen came a change","to":"buzzed. Then came a change","kind":"typo","why":"a space inside a word; non-word"},
+  {"ch":8,"in":"text","from":"disgorges it self up on the place","to":"disgorges itself upon the place","kind":"typo","why":"two spaces inside two words"},
+  {"ch":8,"in":"text","from":"Bolton estate. Alter the war","to":"Bolton estate. After the war","kind":"scan misreading","why":"f read as l; 'Alter the war it was for many years worked' cannot be meant"},
+  {"ch":8,"in":"text","from":"the low wide-hailed \"big house,\"","to":"the low wide-halled \"big house,\"","kind":"scan misreading","why":"l read as i; 'wide-hailed' is no word, a big house of wide halls"},
+  {"ch":11,"in":"text","from":"the (to them) all-imporfcant question","to":"the (to them) all-important question","kind":"scan misreading","why":"t read as f and c; non-word"},
+  {"ch":11,"in":"text","from":"flattery, of cajoling and dying.","to":"flattery, of cajoling and lying.","kind":"scan misreading","why":"l read as d; 'deception and flattery, of cajoling and dying' cannot be meant; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'cajoling and lying'"},
+  {"ch":12,"in":"text","from":"away from the hard- voiced city","to":"away from the hard-voiced city","kind":"line-break hyphen","why":"a space left after a hyphen; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'hard-voiced'"},
+  {"ch":14,"in":"text","from":"beside his re-\nserved orchestra chairs","to":"beside his reserved orchestra chairs","kind":"line-break hyphen","why":"a line break left inside the word (it prints as 're- served')"},
+  {"ch":14,"in":"text","from":"we 'll try you awhile. Good -morning.","to":"we 'll try you awhile. Good-morning.","kind":"typo","why":"a space before a hyphen; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'Good-morning'"},
+  {"ch":14,"in":"text","from":"never left it again. When he game back","to":"never left it again. When he came back","kind":"scan misreading","why":"c read as g; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'came back'"},
+  {"ch":14,"in":"text","from":"reflectively, \"Too had, too bad","to":"reflectively, \"Too bad, too bad","kind":"scan misreading","why":"b read as h; the phrase is repeated; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'Too bad, too bad'"},
+  {"ch":16,"in":"text","from":"vouchsafe that this my hook fall not","to":"vouchsafe that this my book fall not","kind":"scan misreading","why":"b read as h; 'this my hook' cannot be meant; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'this my book'"},
+  {"ch":3,"in":"text","from":"The~annals of this Ninth Crusade","to":"The annals of this Ninth Crusade","kind":"typo","why":"a tilde typed for a space"}
  ]
 }

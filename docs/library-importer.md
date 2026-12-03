@@ -3908,3 +3908,129 @@ numeral, as the Meditations' does). Not in copyright in the United States; in li
 
 Re-run after touching: `node .claude/fetch-book.js sinclair-jungle --force` (31 fetches). Then check for 31 chapters, 2
 notes, about 148,000 words, no blockquote holding "CHAPTER" or "the end".
+
+## `prep: "riis"` — pictures, verse and tables in a proofread Gutenberg file (Dec 2026, How the Other Half Lives)
+
+Gutenberg ebook 45502 (Scribner's first edition, New York, 1890), read from the pglaf mirror while gutenberg.org was
+down. `riisPrep` rewrites it for `extractPgChapters`, every count checked and throwing on a mismatch:
+- **28 divisions**: the Preface (front, `id="PREFACE"`), then the Introduction, the 25 chapters and the Appendix, each
+  given a sequential `<h5 id="RIIS_N">` numeral (`chapterHead`) after the printed I..XXV are checked, its subtitle the
+  `<h4>` the reader drops. The footnote block's place becomes the rule that closes the Appendix.
+- **Lowell's epigraph** stands on a page of its own as a division of its own; it is made the head of the Introduction
+  (the last chapter quotes it back), and the running title over page 1 goes.
+- **27 notes in one block at the end**, each moved to the foot of its marker's division in James's anchor form.
+  **Notes 4 and 17 are cited from pictures' captions** and describe the pictures, so they go with them (checked: the
+  extractor would otherwise report note 17 "printed but never cited"). Three markers in the Appendix's table cells stay.
+- **Pictures in four wrappers** (`figcenter`, `figleft`, a two-half `figure-container`, and one plain `<div>` holding a
+  picture twice for e-readers) all become the bare `figcenter` the reader drops with its caption.
+- **Page marks are `<a class="pagenum">`**, 303 in the text (six roman ones in the front matter are not); 27 fall inside a
+  word and go with nothing in their place, one (page 294, "as|justly") falls between words with no space and gets one.
+- Tables are bare (wrapped for the reader), their centred captions become head lines, the key under the Bend's table
+  a paragraph, verse a quotation a stanza to a paragraph; typographic entities are written as characters.
+
+Re-run after touching: `node .claude/fetch-book.js riis-other-half` (reads the cache; check "28 divisions, 25 notes (25
+markers …), 4 head(s) inside a chapter, 9 table(s) kept, 44 figure(s) left out, 259 printed page mark(s)" and no
+warnings), then `node .claude/book-checks.js riis-other-half`.
+
+## `prep: "turner"` — one essay cut out of a Gutenberg collection (Dec 2026, Turner's frontier essay)
+
+Gutenberg 22994 is Turner's *The Frontier in American History* (Holt, 1920); the book is its chapter I, the 1893 paper in
+Turner's own reprint (his first note: "The present text is that of the Report of the American Historical Association for
+1893"). Wikisource's page redirects to a no-scan copy of the same ebook. `turnerPrep` reshapes the file for `pgchapters`:
+the old file writes `***START OF` with no space (so the prep finds it by regex and writes the form the reader wants); the
+essay runs from `<h2>I</h2>` to chapter II's head and gets the `<hr class="chap">` the file lacks; note keys are page and
+index with the serial last (`Footnote_25:1_41`) and become the serial twice; `pagenum` spans are in single quotes; the
+title `<h3>` carries note 1 and becomes the `<h4>` the reader carries a head note onto; four `blockquot` divs become
+blockquotes; one transcriber's `<ins class="corr">` stop is unwrapped. 54 notes, 54 markers, 4 quotations and 1 correction
+are asserted.
+
+Re-run after touching: `node .claude/fetch-book.js turner-frontier --force` (check 1 division, 54 notes, 54 markers, 1 on a
+chapter head, 38 page marks), then `node .claude/book-emend.js --apply turner-frontier`.
+
+## `prep: "grant"` and `back` — both of Grant's volumes in one Widger file (Dec 2026, the Personal Memoirs)
+
+Wikisource's "Personal Memoirs of U. S. Grant" is a plain text pasted from Gutenberg, not a scan-backed transcription, so the
+source is Project Gutenberg 4367 itself (Widger's HTML of Webster's two volumes, 1885–86; PGLAF's mirror, gutenberg.org answered
+503). `grantPrep` reshapes it into James's `pgchapters` form, every rewrite counted and throwing on a mismatch:
+- **The file has no division rules**: a `<hr class="chap">` goes before each of its 77 `<h2>`s, so the contents, the list of maps,
+  the "VOLUME II." title with its frontispiece and the transcriber's "ORGANIZATION CHARTS" (under an `<h2>` "FOOTNOTE", marked
+  "[COMPILED.]", not in Grant's volumes) fall outside every division and are left out.
+- **`back: [{ n, vol, anchor }]`** (new in `extractPgChapters`, `front`'s twin): a division after the numbered chapters — here the
+  Conclusion (72) and the Appendix, Grant's report of 22 July 1865 (73). `front` numbers shift the chapters; `back` ones do not.
+- The chapter titles (`<h3>`, the long dash-separated lists of the contents) become `<h4>`s and are dropped; the tabs carry them
+  from `titleOf`, title-cased in the entry because the house form's would give "M'clernand" and "Mcpherson". `houseTitle` now
+  keeps the stop of "Mo." (Missouri) as it keeps "&c." — no other shipped title ends so (`book-emend.js --check` stayed clean).
+- 94 `div.fig` blocks (maps and pictures) are dropped; the two tables of losses are kept, first row as heads, two empty rows and
+  eleven dot leaders taken off; seven runs of 5+ asterisks (an omission in a quoted order) are set as "* * * * *"; the printer's
+  "THE END" goes. Grant's bracketed "[NOTE.—…]" blocks are the book's own and stay as quotations. The file has no footnotes.
+
+Re-run after touching: `node .claude/fetch-book.js grant-personal-memoirs` (cached as `en-vol1.html`); check "77 heads ruled …
+94 figures, 2 tables (2 empty row(s), 11 dot leader(s) taken off), 7 row(s) of asterisks" and "73 divisions … 2 table(s) kept",
+no warnings, then `node .claude/book-checks.js grant-personal-memoirs`.
+
+## Walden — a plain scan-backed transclusion, six accounts made tables (Dec 2026, Thoreau, first edition 1854)
+
+`Walden (1854) Thoreau` on Wikisource is the validated transclusion (index `Walden, or, Life in the Woods.djvu`,
+Progress=T) of the Ticknor and Fields first edition, one subpage per chapter named by its contents title, so the entry
+needs no layout; `page(n)` keeps the wiki's spelling ("…What I Lived for"), `titleOf(n)` the title-cased one. What it needed:
+- **`dropHeads`** takes each chapter's head (the title in capitals) and the short rule under it, matched whole so the
+  heads of Carew's poem inside Economy stay. "THE END." closes the last chapter, out of dropHeads' reach: a `reFixes` row.
+- **The six accounts in Economy** arrive as lines of text in a centred block, which the reader runs into one line. Each is
+  a `reFixes` row built in the entry (the literal block → a `bk-table` of item, sum, remark); only the dot leaders, the
+  rules over a total and the punctuation running the sum into the sentence go.
+- The plate facing p. 307 is not taken; its lithographer's two lines are a `reFixes` row. Higher Laws' omission stars get
+  their own line.
+
+Re-run after touching: `node .claude/fetch-book.js thoreau-walden` (a dropHeads change needs `--force`, 18 fetches);
+check 18 chapters, 0 notes, 9 refixes applied 1x each, 6 tables in chapter 1, no blockquote holding a chapter's title,
+and about 106,500 words.
+
+## `dropScores` — the bars of music in a scan-backed transclusion (Dec 2026, The Souls of Black Folk)
+
+`The Souls of Black Folk (2nd ed)` on Wikisource is the validated transclusion of `Index:The Souls of Black Folk (2nd
+ed).djvu` (McClurg, Chicago, June 1903), one subpage per section (`/The Forethought`, `/Chapter 1`–`/Chapter 14`,
+`/The After-thought`), so the entry needs no layout; titles are the contents page's. The first edition is on Wikisource
+only as an outside scan link. Public domain in the United States; Du Bois died in 1963, so the rights line states the
+life-plus-seventy limit (2034), as the Art of War's does. What it needed:
+- **`dropScores: true`** (new, in `cleanBody`, beside `dropFigures`): every chapter opens on a bar of a Sorrow Song set
+  with `<score>`, which renders as a `mw-ext-score` div whose picture's `alt` is the LilyPond source. The tag strip cannot
+  read an `alt` full of `<<` and `>>`: the notes came through as a garbage line and the player as "Audio playback is not
+  supported". The div goes whole (balanced, counted: "18 bar(s) of music dropped"). A bar with a `\addlyrics` /
+  `\lyricsto` block leaves its words as an italic verse block, syllables joined, unless the transcription types the same
+  words straight after it (three of XIV's four inner bars keep words; "My soul wants something that's new" does not).
+  Two joins are corrected by `reFixes` ("travel ler", "shallabe").
+- **`dropHeads`** takes the centred heads (the numeral over the title in capitals; chapter I's under the half-title).
+  `reFixes`: two epigraphs' rows of asterisks (they arrive as `&#42;`), the Forethought's signature and the After-thought's
+  closing "THE END", each a block that is not a quotation.
+- **Witnesses**: Project Gutenberg 408 is the text of Du Bois's 1953 revision ("Russian Jew" → "a foreigner"), so it is a
+  witness for slips only, never wording; archive.org `soulsblackfolke01boisgoog` (the first edition's OCR) settled the
+  real-word cases ("cajoling and lying", "Too bad", "this my book"). It also prints "half-maze", "Throughout history" and
+  "wide-hailed" as OCR, so the first two stand; the third is emended. 18 rows in `book-emend.json`; 27 glossary
+  switch-offs in `book-gloss-off.json` (Corinth and Cairo are the Mississippi and Illinois towns, Savannah the city,
+  Salem the soldier Salem Poor, and so on).
+
+`dropScores` counts only on a fetch: a cached run re-applies `fixes`/`reFixes`, not `cleanBody`. Re-run after touching:
+`node .claude/fetch-book.js dubois-souls-of-black-folk --force` (16 fetches), check 16 sections, "18 bar(s) of music
+dropped, the words of 3 kept", every refix applied, "18 of 18 emendation(s) fired" and the lock's digest.
+
+## `prep: "jefferson"` — a scanned edition's tables, nested and side by side (Dec 2026, Notes on the State of Virginia)
+
+`jeffersonPrep`, run on the raw page like `painePrep`, its tables put back through the treaty's stash after cleanBody.
+Randolph's 1853 edition sets 48 tables over sixteen pages, and Wikisource lays many of them out as **tables inside
+cells**. Kept nested they did not line up row for row (the climate table, first trial), so `grid` rebuilds each one:
+- **A row made only of nested tables** is a set of column groups side by side (the climate's four, Buffon's Europe
+  beside America): their rows are **zipped** into the outer table, each group padded to its own width, a group's
+  blank spacer columns dropped, and a head cell over the groups widened to the columns its outer column became
+  (walked with the rowspans).
+- **A small nested table beside ordinary cells** (≤ 12 rows: a region label spanning its counties, a stack of names
+  under one brace) becomes lines in its cell; a run of one-word lines with a lower-case word among them is a
+  vertically set label and becomes a phrase. Query XI's long list stays a table in a cell.
+- **A one-column table** (quoted verse, the list of birds, the scale of punishments) is a quotation block of lines.
+- **An empty row** (a printed rule) goes, and a cell above that spanned it spans one row fewer.
+- **MathML** here is only tall braces joining rows: dropped, after a check that it holds nothing else.
+- A cell's en/em-space alignment padding is trimmed at its ends (a narrow column broke the line before the figure);
+  a footnote marker in a cell is resolved by cleanBody's note ids.
+
+Counted on every run (`JEFF`). Re-run after touching: `node .claude/fetch-book.js jefferson-notes-virginia --force
+--skip-original` (29 fetches) and check `jefferson: {"tables":34,"zipped":2,"spacers":8,"flattened":45,"stacked":4,
+"nested":1,"lines":10,"braces":56,"markers":9}`.

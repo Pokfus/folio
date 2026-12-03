@@ -13726,7 +13726,30 @@ window.GLOSSARY = {
 "Cartaz": "",
 "Portuguese_India": "",
 "Battle_of_Diu": "",
-"Daulat_Khan_Lodi": ""
+"Daulat_Khan_Lodi": "",
+"Cai_Yong": "",
+"Cao_Teng": "",
+"Chen_Fan": "",
+"Dou_Wu": "",
+"Emperor_Huan_of_Han": "",
+"Emperor_Ling_of_Han": "",
+"Gongsun_Zan": "",
+"He_Jin": "",
+"Huangfu_Song": "",
+"Jianning_(era)": "",
+"Julu_Commandery": "",
+"Lu_Zhi_(Han_dynasty)": "",
+"Nanyang_Commandery": "",
+"Oath_of_the_Peach_Garden": "",
+"Taipingjing": "",
+"Ten_Attendants": "",
+"Way_of_the_Taiping": "",
+"Yingchuan_Commandery": "",
+"Youzhou_(ancient_China)": "",
+"Zhang_Bao_(Yellow_Turban)": "",
+"Zhang_Liang_(Yellow_Turban)": "",
+"Zheng_Xuan": "",
+"Zhu_Jun": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20375,7 +20398,21 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Portuguese_India_Armadas": "1497–1612",
 "Afonso_de_Albuquerque": "c. 1453–1515",
 "Battle_of_Diu": "1509",
-"Daulat_Khan_Lodi": "died 1526"
+"Daulat_Khan_Lodi": "died 1526",
+"Cai_Yong": "133–192 CE",
+"Chen_Fan": "d. 168 CE",
+"Dou_Wu": "d. 168 CE",
+"Emperor_Huan_of_Han": "132–168 CE",
+"Emperor_Ling_of_Han": "156–189 CE",
+"Gongsun_Zan": "d. 199 CE",
+"He_Jin": "d. 189 CE",
+"Jianning_(era)": "168–172 CE",
+"Lu_Zhi_(Han_dynasty)": "d. 192 CE",
+"Ten_Attendants": "168–189 CE",
+"Zhang_Bao_(Yellow_Turban)": "d. 184 CE",
+"Zhang_Liang_(Yellow_Turban)": "d. 184 CE",
+"Zheng_Xuan": "127–200 CE",
+"Zhu_Jun": "d. 195 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -22398,7 +22435,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Xu_Fu": ["Hsü Fu","Xu Shi","Hsü Shih"],
 "Shaqiu_plot": ["Sand Dune plot","Shaqiu conspiracy"],
 "Fall_of_the_Qin": ["collapse of the Qin","Qin collapse"],
-"Chu–Han_Contention": ["Chu-Han Contention","Chu–Han war","Chu-Han war"],
+"Chu–Han_Contention": ["Chu-Han Contention","Chu–Han war","Chu-Han war","Chu and Han"],
 "Xiang_Yu": ["Xiang Ji","Hsiang Yü","Hsiang Chi"],
 "Emperor_Gaozu_of_Han": ["Liu Bang","Gaozu of Han","Han Gaozu"],
 "Feast_at_Hong_Gate": ["Hongmen Banquet","Banquet at Hongmen","Hong Gate banquet"],
@@ -27870,7 +27907,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Huang_Gai": ["Huang Kai"],
 "Huarong_Road": ["Huarong road","Huarong Trail"],
 "Jia_Yi": ["Chia I"],
-"Jing_Province": ["Jing province","Jingzhou province"],
+"Jing_Province": ["Jing province","Jingzhou province","Jingzhou"],
 "Liye_Qin_slips": ["Liye slips","Liye Qin bamboo slips","Liye archive"],
 "Mount_Li": ["Lishan","Li Mountain"],
 "Qin_Er_Shi": ["Huhai","Hu Hai","Second Emperor of Qin"],
@@ -28788,8 +28825,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Book_of_Liang": ["Liangshu"],
 "Gyeongju_Kim_clan": ["Kim lineage"],
 "Hall_of_Supreme_Harmony": ["Fengtian Hall","Taihedian","Taihe Dian","Huangji Hall"],
-"Zhuozhou": ["Zhuo commandery","Zhuo County"],
-"Emperor_Jing_of_Han": ["emperor Jing","Han Jingdi"],
+"Zhuozhou": ["Zhuo commandery","Zhuo County","Zhuo district"],
+"Emperor_Jing_of_Han": ["emperor Jing","Han Jingdi","Emperor Jing"],
 "Zhang_Fei": ["Zhang Yide"],
 "Liu_Zhang": ["Liu Jiyu"],
 "Battle_of_Xiaoting": ["Battle of Yiling","invasion of Wu"],
@@ -29524,7 +29561,21 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Cartaz": ["cartazes","cartaz system"],
 "Portuguese_India": ["Estado da India","Estado da Índia"],
 "Battle_of_Diu": ["Battle of Diu (1509)"],
-"Daulat_Khan_Lodi": ["Dowlut Khan Lody","Daulat Khan Lodhi"]
+"Daulat_Khan_Lodi": ["Dowlut Khan Lody","Daulat Khan Lodhi"],
+"Emperor_Huan_of_Han": ["Emperor Huan"],
+"Emperor_Ling_of_Han": ["Emperor Ling"],
+"Jianning_(era)": ["Jianning"],
+"Julu_Commandery": ["Julu"],
+"Lu_Zhi_(Han_dynasty)": ["Lu Zhi"],
+"Nanyang_Commandery": ["Nanyang"],
+"Oath_of_the_Peach_Garden": ["Peach Garden","Peach Garden Oath"],
+"Taipingjing": ["Taiping jing","Book of Heaven","Scripture of Great Peace"],
+"Ten_Attendants": ["Zhang Rang","Ten Regular Attendants"],
+"Way_of_the_Taiping": ["Way of Peace","Way of Great Peace","Taiping Dao","Way of Supreme Peace"],
+"Yingchuan_Commandery": ["Yingchuan"],
+"Youzhou_(ancient_China)": ["Youzhou","You province"],
+"Zhang_Bao_(Yellow_Turban)": ["Zhang Bao"],
+"Zhang_Liang_(Yellow_Turban)": ["Zhang Liang"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -43526,7 +43577,30 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Cartaz": ["institution","trade","navigation","history","portugal"],
 "Portuguese_India": ["state","history","politics","portugal","india"],
 "Battle_of_Diu": ["battle","warfare","history","portugal","india"],
-"Daulat_Khan_Lodi": ["person","history","politics","punjab","india"]
+"Daulat_Khan_Lodi": ["person","history","politics","punjab","india"],
+"Cai_Yong": ["person","literature","history","china","han dynasty"],
+"Cao_Teng": ["person","history","politics","china","han dynasty","three kingdoms"],
+"Chen_Fan": ["person","history","politics","china","han dynasty"],
+"Dou_Wu": ["person","history","politics","china","han dynasty"],
+"Emperor_Huan_of_Han": ["ruler","history","politics","china","han dynasty"],
+"Emperor_Ling_of_Han": ["ruler","history","politics","china","han dynasty"],
+"Gongsun_Zan": ["person","history","warfare","china","han dynasty","three kingdoms"],
+"He_Jin": ["person","history","politics","warfare","china","han dynasty"],
+"Huangfu_Song": ["person","history","warfare","china","han dynasty"],
+"Jianning_(era)": ["era","history","politics","china","han dynasty"],
+"Julu_Commandery": ["place","history","geography","china","han dynasty"],
+"Lu_Zhi_(Han_dynasty)": ["person","history","warfare","politics","china","han dynasty"],
+"Nanyang_Commandery": ["place","history","geography","china","han dynasty"],
+"Oath_of_the_Peach_Garden": ["event","literature","history","china","three kingdoms"],
+"Taipingjing": ["text","religion","history","china","han dynasty"],
+"Ten_Attendants": ["institution","history","politics","china","han dynasty"],
+"Way_of_the_Taiping": ["religion","history","china","han dynasty"],
+"Yingchuan_Commandery": ["place","history","geography","china","han dynasty"],
+"Youzhou_(ancient_China)": ["place","history","geography","china","han dynasty"],
+"Zhang_Bao_(Yellow_Turban)": ["person","religion","history","warfare","china","han dynasty"],
+"Zhang_Liang_(Yellow_Turban)": ["person","religion","history","warfare","china","han dynasty"],
+"Zheng_Xuan": ["person","literature","philosophy","china","han dynasty"],
+"Zhu_Jun": ["person","history","warfare","china","han dynasty"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
