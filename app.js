@@ -1461,6 +1461,7 @@
     Iliad: "homer-iliad",
     Odyssey: "homer-odyssey",
     Epic_of_Gilgamesh: "epic-of-gilgamesh",
+    Code_of_Hammurabi: "code-of-hammurabi",
     Book_of_the_Dead: "book-of-the-dead",
     // the four works Petrie's first series holds (Nov 2026)
     Westcar_Papyrus: "petrie-egyptian-tales",
@@ -13561,6 +13562,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (the dusky rose first taken here was Ashoka's, placed the same day): this deep wine stands 12.4 from its nearest,
      Wu Cheng'en, and reads 7.13:1 on the tightest light paper. */
   "Adam Smith": "#720039",
+  /* Dec 2026, adding the Code of Hammurabi: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the
+     tightest light paper, #DAD8CF), maximising the CIE76 distance from the 109 inks above: this deep teal blue stands
+     13.8 from its nearest and reads 4.56:1. Far from the olive and green of Gilgamesh and Breasted beside it. */
+  "Hammurabi": "#006396",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -17811,6 +17816,34 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page (every `.ttip`). `Corinth` is
          the city, reached through Thesis 78's "I. Corinthians xii", which is Paul's epistle. */
       glossOff: ["Corinth"],
+    },
+    {
+      id: "code-of-hammurabi",
+      title: "The Code of Hammurabi",
+      author: "Hammurabi",
+      // "one museum account dates it to about 1750 BCE" (wh-190); Hammurabi reigned 1792–1750 BCE, middle chronology
+      written: "c. 1750 BCE",
+      year: -1750,
+      tradition: "Egypt and Mesopotamia",
+      form: "Law and politics",
+      // Leonard William King (1869–1919), of the British Museum
+      translator: "L. W. King",
+      /* Wikisource's versions page dates the translation 1910, the page's own header 1903; neither names a printed
+         book, and the page is typed, not transcribed from a scan. See .claude/fetch-book.js. */
+      edition: "The Code of Hammurabi, translated by L. W. King (1910), as typed on Wikisource",
+      rights:
+        "Public domain. The laws were inscribed in Akkadian in Hammurabi's reign, nearly four thousand " +
+        "years ago, so the work itself has never been in copyright. L. W. King's English translation is " +
+        "dated 1910 and King died in 1919, so it is in the public domain in the United States and in " +
+        "countries that protect a work for up to a hundred years after its author's death. The text is the " +
+        "Wikisource transcription, which was typed onto the page rather than proofread against a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Codex_Hammurabi_(King_translation)",
+      /* NO `origLang`. Three parts, the page's own headings: the Prologue, the laws (King's numbers, 1–282 without
+         13 and 66–99), the Epilogue. */
+      chapterWord: "Part",
+      count: 3,
+      total: 3,
     },
     {
       id: "king-james-bible",

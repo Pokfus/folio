@@ -22465,6 +22465,85 @@ const BOOKS = {
     chapters: [1, 2],
   },
 
+  "code-of-hammurabi": {
+    title: "The Code of Hammurabi",
+    author: "Hammurabi",
+    /* Leonard William King (1869–1919), Assyriologist at the British Museum, by his Wikisource author page. */
+    translator: "L. W. King",
+    /* THE DATE OF THE TRANSLATION IS THE WIKI'S, AND THE WIKI DISAGREES WITH ITSELF. The versions page
+       ("The Code of Hammurabi") lists this as "translated in 1910 by Leonard William King"; the page's own
+       header says 1903. Neither names a publisher or a printed book, and the page is typed rather than
+       transcribed from a scan, so there is no title page to read. The shelf takes 1910, the date it is
+       usually given and the one the request named, and says on the About page where the date comes from. */
+    edition: "The Code of Hammurabi, translated by L. W. King (1910), as typed on Wikisource",
+    /* "one museum account dates it to about 1750 BCE" — wh-190; Hammurabi reigned 1792–1750 BCE on the
+       middle chronology (docs/wh-chronology.md). */
+    written: "c. 1750 BCE",
+    year: -1750,
+
+    /* ---------- THE LICENCE ----------
+       The Akkadian is nearly four thousand years old. King died in 1919 (the page's licence block,
+       {{PD/US|1919}}), so his English has cleared life plus a hundred, and a translation of 1910 is in
+       the public domain in the United States as published before 1931.
+
+       ---------- WHAT IS TAKEN ----------
+       The one page, cut at its three `==` headings (`headings`, `betweenHeadings`): the Prologue, the
+       laws, the Epilogue. The wiki's links to Wikipedia are dropped with every other tag; the photograph
+       stands before the first heading and is not taken. King's numbering is kept as the page has it: it
+       runs 1–282 and skips 13 and 66–99. A lost passage is printed "[...]" in italics, as on the page.
+
+       NO ORIGINAL. Wikisource carries the transliteration column of Kohler and Ungnad on its multilingual
+       site, but no facing text is set here. */
+    rights:
+      "Public domain. The laws were inscribed in Akkadian in Hammurabi's reign, nearly four thousand " +
+      "years ago, so the work itself has never been in copyright. L. W. King's English translation is " +
+      "dated 1910 and King died in 1919, so it is in the public domain in the United States and in " +
+      "countries that protect a work for up to a hundred years after its author's death. The text is the " +
+      "Wikisource transcription, which was typed onto the page rather than proofread against a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Codex_Hammurabi_(King_translation)",
+
+    about: [
+      "<b>The Code of Hammurabi</b> is a collection of laws made for Hammurabi, king of Babylon from 1792 " +
+        "to 1750 BCE on the middle chronology. It is written in cuneiform, in the Babylonian dialect of " +
+        "Akkadian, on a basalt stele about 2.25 metres tall. A relief at the top shows the king standing " +
+        "before the seated sun god Shamash.",
+      "The laws are framed by a <b>prologue</b>, in which Hammurabi says the gods Anu and Bel called him " +
+        "to bring righteousness to the land, “so that the strong should not harm the weak”, and an " +
+        "<b>epilogue</b> that heaps curses on any later ruler who alters his words. Between them are the laws " +
+        "themselves, each in the same shape: <i>if</i> a man does this, <i>then</i> this shall be done. They " +
+        "deal with trade and loans, wages and prices, marriage and inheritance, theft, injury and the work " +
+        "of builders, boatmen and surgeons.",
+      "The most famous are the laws of retaliation in kind: a man who puts out another man's eye loses his " +
+        "own, and one who breaks another's bone has his own broken. The penalty depended on rank, and the " +
+        "same injury done to a freed man or a slave was paid for in silver. It is not the oldest law " +
+        "collection to survive, since older ones are known from Ur-Nammu and Lipit-Ishtar, but it is the " +
+        "fullest and the best preserved.",
+      "The stele is thought to have been carried off as booty to Susa, in Elam, by the king Shutruk-Nakhunte " +
+        "around 1150 BCE. It was dug up there by a French expedition between 1901 and 1902 and is now in the " +
+        "Louvre in Paris.",
+      "The translation is by <b>L. W. King</b> (1869–1919), of the British Museum. Wikisource lists it " +
+        "as translated in 1910, though its own page header says 1903, and the transcription was typed " +
+        "onto the wiki rather than read from a printed page. The book has three parts: the Prologue, the " +
+        "Code of Laws and the Epilogue. King numbers the laws from 1 to 282 and leaves out 13 and 66 to 99; " +
+        "a gap in the stele's text has lost what seem to be about thirty-four of them, and where words are " +
+        "lost the text prints <i>[...]</i>. Words in round brackets are King's explanations.",
+    ],
+
+    page: () => "Codex Hammurabi (King translation)",
+    // typed onto the page, no scan behind it — see cleanBody
+    body: "plain",
+    headings: (n) => [["Prologue", "The_Code_of_Laws"], ["The_Code_of_Laws", "The_Epilogue"], ["The_Epilogue", null]][n - 1],
+    // the laws are numbered at the head of their paragraphs, "1. If any one ensnare another …"
+    sections: "leading",
+    // King's numbering leaps from 65 to 100 over the lost laws (see markLeadingSections)
+    leapsOk: { 65: 100 },
+    chapterWord: "Part",
+    // the page's own three headings
+    titleOf: (n) => ["Prologue", "The Code of Laws", "The Epilogue"][n - 1],
+    chapters: [1, 2, 3],
+  },
+
   "king-james-bible": {
     title: "The Bible",
     subtitle: "The Holy Bible, Authorized Version, 1611",
@@ -28532,7 +28611,9 @@ function stripTags(b) {
      `(15.)` — because Haines runs that section on rather than breaking it out, while keeping the
      traditional number so the passage can still be cited. It is kept for that reason: these markers
      are the citation apparatus, and dropping it would leave book 12 numbered 14, 16, 17. */
-function markLeadingSections(b, warn) {
+/* `leapsOk: { from: to }` (Dec 2026, the Code of Hammurabi): a leap the edition really makes, declared per book —
+   King's numbering runs 65, 100, past the stele's erased columns, a step the guard below would refuse. */
+function markLeadingSections(b, warn, leapsOk) {
   let seq = 0, found = 0;
   /* ONE pass over both forms, in document order, and that matters: run as two passes the paragraph
      rule reaches the end of the book and leaves `seq` at the last section, after which the
@@ -28541,7 +28622,7 @@ function markLeadingSections(b, warn) {
      READING order, which means the alternatives have to be matched in one sweep. */
   b = b.replace(/<p>(\s*(?:<br>\s*)?)(\d{1,3})\.\s+|\((\d{1,3})\.\)\s*/g, (m, lead, d, paren) => {
     const v = +(d === undefined ? paren : d);
-    if (v <= seq || v > seq + 6) return m;
+    if (v <= seq || (v > seq + 6 && !(leapsOk && leapsOk[seq] === v))) return m;
     seq = v; found++;
     const mark = '<span class="bk-n">' + v + "</span> ";
     return d === undefined ? mark : "<p>" + lead + mark;
@@ -30430,7 +30511,7 @@ function cleanBody(h, noteIds, book, warn) {
      between two paragraphs, which the leading-number pass, anchored on <p>, cannot see — the Art of
      War's lesson (see wrapBareRuns) met on the single-column path. Gated per book. */
   if (book && book.wrapBareRuns) b = wrapBareRuns(b);
-  if (book && book.sections === "leading") b = markLeadingSections(b, warn);
+  if (book && book.sections === "leading") b = markLeadingSections(b, warn, book.leapsOk);
   if (book && book.sections === "shu") b = markShuSections(b, warn);
   if (book && book.sections === "liki") b = markLikiSections(b, warn);
   if (book && book.sections === "edda") b = markEddaSections(b, warn);
@@ -31254,6 +31335,34 @@ function betweenAnchors(h, span) {
   const k = h.lastIndexOf("<p>", j);
   const refs = h.match(/<ol class="references">[\s\S]*?<\/ol>/);
   return h.slice(i, k > i ? k : j) + (refs ? "\n" + refs[0] : "");
+}
+
+/* ---------- ONE TYPED PAGE, CUT AT ITS OWN SECTION HEADINGS (Dec 2026, the Code of Hammurabi) ----------
+   `headings: (n) => [id, nextId | null]` → `betweenHeadings(h, ids)`, applied to the fetched page before anything
+   else reads it, like `between`. King's translation is typed straight onto one wiki page (no scan, so
+   `body: "plain"`) under three `==` headings — Prologue, The Code of Laws, The Epilogue — which the parser renders as
+   `<div class="mw-heading …"><h2 id="…">`. The part runs from the end of its heading's div to the start of the next
+   heading's, or for the last part to the page's licence block, and is re-wrapped in the parser's container so that
+   cleanBody's `body: "plain"` slice still finds it. A missing or out-of-order heading THROWS. */
+function betweenHeadings(h, ids) {
+  const head = (id) => {
+    const m = new RegExp('<div class="mw-heading[^"]*"[^>]*>\\s*<h[2-6] id="' + id + '"').exec(h);
+    if (!m) throw new Error("heading not found: " + id);
+    const e = blockEnd(h, m.index, "div");
+    if (e < 0) throw new Error("heading block unbalanced: " + id);
+    return { at: m.index, end: e };
+  };
+  const a = head(ids[0]);
+  let stop;
+  if (ids[1]) {
+    stop = head(ids[1]).at;
+    if (stop <= a.end) throw new Error("headings out of order: " + ids.join(" before "));
+  } else {
+    const rest = h.slice(a.end);
+    const k = rest.search(/<style[^>]*>[^<]*\.licenseContainer|<div class="licenseContainer|<table class="wst-license-tags/);
+    stop = k < 0 ? h.length : a.end + k;
+  }
+  return '<div class="mw-parser-output">' + h.slice(a.end, stop) + "</div>";
 }
 
 /* ---------- ONE PAGE PER BOOK, CUT AT ITS CHAPTER HEADS (Nov 2026, The Social Contract) ----------
@@ -47964,6 +48073,8 @@ async function fetchEnglish() {
     if (BOOK.cutHeads) h = cutAtHeadings(h, n, BOOK, warn);
     /* ONE PAGE, SEVERAL PARTS (Nov 2026, the Ninety-five Theses): see `betweenAnchors`. */
     if (BOOK.between) h = betweenAnchors(h, BOOK.between(n));
+    /* ONE TYPED PAGE, SEVERAL PARTS AT ITS OWN HEADINGS (Dec 2026, the Code of Hammurabi): see `betweenHeadings`. */
+    if (BOOK.headings) h = betweenHeadings(h, BOOK.headings(n));
     /* ONE PAGE PER BOOK, CUT AT ITS CHAPTER HEADS (Nov 2026, The Social Contract): see `cutAtChapterHeads`. */
     /* `cut(n)` may return null for a part that is a page of its own (Common Sense's Introduction and Appendix). */
     const cutK = BOOK.cut ? BOOK.cut(n) : null;
@@ -48053,7 +48164,7 @@ async function fetchEnglish() {
          its notes 1–84 straight through the introduction and four documents — so only the notes this
          part's own markers open are kept, renumbered from 1 by pruneNotes. */
       if (BOOK.cut || BOOK.cutHeads) html = liftChapterFence(html);
-      if (BOOK.between || BOOK.cut || BOOK.cutHeads) {
+      if (BOOK.between || BOOK.headings || BOOK.cut || BOOK.cutHeads) {
         const used = [...new Set([...html.matchAll(/<sup class="fn" data-fn="(\d+)"><\/sup>/g)].map((m) => +m[1]))]
           .sort((x, y) => x - y);
         notes = used.map((u) => notes[u - 1]);
