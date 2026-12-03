@@ -35,12 +35,12 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1477", released: "2026-12-03T05:05Z" };
+window.FOLIO_VERSION = { v: "1.1478", released: "2026-12-03T05:09Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; sixteen new books",
+    t: "Listen to the Library; Egypt rewritten; seventeen new books",
     items: [
       "<b>Listen</b> to any book in the Library: your device's voice reads it sentence by sentence — pause, step back and forward, or tap a sentence to start there.",
       "Each date on a card's answer now carries <b>footnotes to the sources</b> that give it, wherever the card's background cites that date.",
@@ -61,6 +61,7 @@ window.CHANGELOG = [
       "The Library has a new book: <b>The Travels of Ibn Battuta</b>, in H. A. R. Gibb's 1929 selection, read off three scans of the printing.",
       "Diogenes Laertius's <b>Lives of Eminent Philosophers</b>, in R. D. Hicks's 1925 translation with the Greek beside it, joins the Library.",
       "<b>The Mahabharata</b> is in the Library: Kisari Mohan Ganguli's complete prose translation, all eighteen books and their 2,108 sections, with his notes.",
+      "Adam Smith's <b>The Wealth of Nations</b> joins the Library, complete in its five Books, from Nelson's one-volume edition of 1852.",
       "<b>36 new glossary terms</b> for World History, Ancient Greece, Ancient Rome and Ancient Egypt cards, with links on 11 cards.",
       "Atlas windows no longer draw one place twice under two names, and events and objects now stand inside their city's dot.",
       "Seven cards get new pictures, map windows, wording or dating rows, and \u2018eyes\u2019 is glossed only in Biology.",

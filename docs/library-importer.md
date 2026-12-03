@@ -3639,3 +3639,28 @@ the two appendices. Its `reFixes`:
 
 Re-run after touching: `node .claude/fetch-book.js kojiki --force` (181 fetches), check 181 chapters, 2,324 notes and the
 balance above, then `node .claude/book-emend.js --apply kojiki`.
+
+## `prep: "smith"` — a DP file with every note at the end, reshaped into the `pgchapters` form (Dec 2026, The Wealth of Nations)
+
+Gutenberg ebook 38194 is Distributed Proofreaders' transcription of T. Nelson and Sons' one-volume printing (1852). It was
+chosen over the better-known ebook 3300, which names no printing and carries none of the notes. Wikisource was not
+checked because its API was rate-limiting the session. The file was fetched from `gutenberg.pglaf.org`, as
+www.gutenberg.org was down for maintenance. `smithPrep` rewrites it for `extractPgChapters`, and every count throws on a
+mismatch:
+- **36 divisions**: the Introduction and Plan, 32 `CHAP.` heads (one printed "CHAP II." without the stop), the
+  Introductions to Books II and IV, and the Appendix to Book IV. The transcription heads the Appendix "INDEX." under an
+  anchor named APPENDIX, which is a slip. Each division gets a `<hr class="chap">` and a sequential `<h3 class="won">`
+  numeral (`chapterHead`). The Appendix has no title `<h4>`, so it is given one; otherwise its first table caption
+  would be taken as the title and dropped.
+- **A Book's `<h2>` and descriptive `<h4>`** become one head line at the top of the Book's first division.
+- **The 80 notes** sit in one FOOTNOTES division and run 1–80. The first five are cited from the Life and from
+  Garnier's View, which are not imported, and are dropped (counted). The rest go to the foot of their marker's
+  division. Note 26 is cited from four rows of the Windsor wheat table.
+- A part printed as two `<h4>`s ("PART I." over an italic title) is joined (9 of them). Capitals become title case. A
+  typed fraction becomes ⁵⁄₁₁. The `ft30` brace pictures go (2).
+- Page marks fall INSIDE words in this file ("sil[Pg 121]ver"), so they are removed with nothing put in their place, as
+  `pgchapters` already does.
+
+Re-run after touching: `node .claude/fetch-book.js smith-wealth-of-nations` (reads the cache; check "36 divisions, 75
+notes (78 markers …), 53 head(s) inside a chapter, 13 table(s) kept … 403 printed page mark(s)" and no warnings). The
+shipped words (379,230) should stay close to ebook 3300's ~383,500, which includes Gutenberg's licence.

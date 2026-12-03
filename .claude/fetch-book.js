@@ -28087,6 +28087,128 @@ const BOOKS = {
     ],
     minChars: 1000,
   },
+
+  "smith-wealth-of-nations": {
+    title: "The Wealth of Nations",
+    subtitle: "An Inquiry into the Nature and Causes of the Wealth of Nations",
+    author: "Adam Smith",
+    /* NO `translator`: written in English. */
+    edition: "T. Nelson and Sons, London and Edinburgh, 1852, complete in one volume",
+    written: "1776",
+    year: 1776,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Smith published the book in London in 1776 and died in 1790; this printing was made in 1852, and the
+       Garnier whose essay it adds died in 1821 — so there is no copyright in it anywhere. THE SOURCE IS
+       PROJECT GUTENBERG EBOOK 38194, not ebook 3300 (the better-known file): 3300 names no printing it was
+       typed from and carries none of Smith's notes, while 38194 is Distributed Proofreaders' transcription
+       of a named printing, Nelson's one-volume edition of 1852 (title page: "COMPLETE IN ONE VOLUME. London:
+       T. Nelson and Sons … MDCCCLII"), from Google's scans of the Harvard copy, with the edition's notes.
+       Wikisource was not checked: its API refused the session (rate limit, 3 Dec 2026). Fetched from
+       Gutenberg's own mirror, gutenberg.pglaf.org (www.gutenberg.org was down for maintenance), which serves
+       the same files at the same paths. The edition's prefatory Life of Smith and Garnier's "Short View of
+       the Doctrine of Smith" are not imported, nor the Index. */
+    rights:
+      "Public domain worldwide. Adam Smith published The Wealth of Nations in London in 1776 and died in " +
+      "1790, and this printing was made in 1852, so the book has never been in copyright anywhere since. The " +
+      "text is Project Gutenberg's transcription of T. Nelson and Sons' one-volume edition of 1852.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/38194",
+    urls: ["https://gutenberg.pglaf.org/3/8/1/9/38194/38194-h/38194-h.htm"],
+    layout: "pgchapters",
+    prep: "smith",
+    chapterHead: /<h3 class="won">([IVXL]+)<\/h3>/,
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every
+       quotation in it was found in this text; the dates are the record's. */
+    about: [
+      "<b>The Wealth of Nations</b> asks what makes a country rich. Not gold and silver, Adam Smith answers, " +
+        "but what its people produce: <i>The annual labour of every nation is the fund which originally " +
+        "supplies it with all the necessaries and conveniencies of life</i>, its first sentence says. A nation " +
+        "grows richer as its labour grows more productive, and the book follows that idea through prices, " +
+        "wages, capital and trade to the policies of governments, most of which, Smith argues, hinder it.",
+      "Book I begins with the division of labour, and with a pin factory where making a pin is " +
+        "<i>divided into about eighteen distinct operations</i>, so that ten workers make more than forty-eight " +
+        "thousand pins a day. The division of labour, Smith says, comes from <i>the propensity to truck, " +
+        "barter, and exchange one thing for another</i>, and exchange runs on self-interest: <i>It is not from " +
+        "the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their " +
+        "regard to their own interest.</i> The rest of Book I treats money, prices, wages, profit and rent. Book " +
+        "II is on capital — <i>stock</i> — and how it is saved and employed; Book III on how wealth grew in " +
+        "Europe after the fall of Rome. Book IV attacks the <i>mercantile system</i>, the belief that a nation " +
+        "should hoard bullion and protect its trades, and examines the French economists who held that land " +
+        "is the only source of wealth. Book V turns to what the state should pay for — defence, justice, " +
+        "public works and education — and how it should raise the money, by taxes or by debt.",
+      "Smith was born in Kirkcaldy, in Fife, in 1723, and studied at Glasgow and at Balliol College, Oxford. " +
+        "He became professor of moral philosophy at Glasgow and made his name with <i>The Theory of Moral " +
+        "Sentiments</i> (1759). In 1764 he left the university to travel in France as tutor to the young Duke " +
+        "of Buccleuch, and there met the French economists whose system Book IV discusses. He spent most of " +
+        "the next ten years writing the book at home in Kirkcaldy, and it was published in London in two " +
+        "volumes in 1776. He revised it through several editions, became a commissioner of customs in " +
+        "Edinburgh in 1778, and died there in 1790.",
+      "Few books have been quoted so often. A man pursuing his own gain, Smith writes in Book IV, is " +
+        "<i>led by an invisible hand to promote an end which was no part of his intention</i>; it is the " +
+        "book's most famous phrase, though it appears only once. He is just as quick to distrust merchants: " +
+        "<i>People of the same trade seldom meet together, even for merriment and diversion, but the " +
+        "conversation ends in a conspiracy against the public, or in some contrivance to raise prices.</i> " +
+        "And he puts the reader first: <i>Consumption is the sole end and purpose of all production.</i> " +
+        "Much of the detail — corn bounties, colonial monopolies, the price of silver over four centuries — " +
+        "belongs to its time, but the book is still where economics is usually said to begin.",
+      "The text here is the book as Nelson printed it in 1852, in one volume, from Smith's revised text. It " +
+        "is given in its own order: the Introduction and Plan of the Work, then the five Books as the five " +
+        "parts, each chapter's Roman numeral opening its title; Books II and IV open with an introduction of " +
+        "their own. The head lines inside a chapter are the edition's, and so are the tables of prices and " +
+        "accounts. The footnotes are kept under each chapter. The Appendix to Book IV is headed " +
+        "<i>Index</i> in the transcription, which is a slip; it is titled Appendix here. Not included: the " +
+        "title page, the contents, the Life of Smith and the comparison of his doctrine with the French " +
+        "economists' that this edition prints before the book, and the index.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 36 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Introduction and Plan of the Work",
+      "I. Of the Division of Labour",
+      "II. Of the Principle Which Gives Occasion to the Division of Labour",
+      "III. That the Division of Labour Is Limited by the Extent of the Market",
+      "IV. Of the Origin and Use of Money",
+      "V. Of the Real and Nominal Price of Commodities, or of Their Price in Labour, and Their Price in Money",
+      "VI. Of the Component Part of the Price of Commodities",
+      "VII. Of the Natural and Market Price of Commodities",
+      "VIII. Of the Wages of Labour",
+      "IX. Of the Profits of Stock",
+      "X. Of Wages and Profit in the Different Employments of Labour and Stock",
+      "XI. Of the Rent of Land",
+      "Introduction",
+      "I. Of the Division of Stock",
+      "II. Of Money, Considered as a Particular Branch of the General Stock of the Society, or of the Expense of Maintaining the National Capital",
+      "III. Of the Accumulation of Capital, or of Productive and Unproductive Labour",
+      "IV. Of Stock Lent at Interest",
+      "V. Of the Different Employments of Capitals",
+      "I. Of the Natural Progress of Opulence",
+      "II. Of the Discouragement of Agriculture in the Ancient State of Europe, after the Fall of the Roman Empire",
+      "III. Of the Rise and Progress of Cities and Towns, after the Fall of the Roman Empire",
+      "IV. How the Commerce of Towns Contributed to the Improvement of the Country",
+      "Introduction",
+      "I. Of the Principle of the Commercial or Mercantile System",
+      "II. Of Restraints upon Importation from Foreign Countries of Such Goods as Can Be Produced at Home",
+      "III. Of the Extraordinary Restraints upon the Importation of Goods of Almost All Kinds, from Those Countries with Which the Balance Is Supposed to Be Disadvantageous",
+      "IV. Of Drawbacks",
+      "V. Of Bounties",
+      "VI. Of Treaties of Commerce",
+      "VII. Of Colonies",
+      "VIII. Conclusion of the Mercantile System",
+      "IX. Of the Agricultural Systems, or of Those Systems of Political Economy Which Represent the Produce of Land as Either the Sole or the Principal Source of the Revenue and Wealth of Every Country",
+      "Appendix",
+      "I. Of the Expenses of the Sovereign or Commonwealth",
+      "II. Of the Sources of the General or Public Revenue of the Society",
+      "III. Of Public Debts",
+    ][n],
+    parts: [
+      { n: 1, label: "Book I", from: 1, to: 12 },
+      { n: 2, label: "Book II", from: 13, to: 18 },
+      { n: 3, label: "Book III", from: 19, to: 22 },
+      { n: 4, label: "Book IV", from: 23, to: 33 },
+      { n: 5, label: "Book V", from: 34, to: 36 },
+    ],
+    minChars: 800,   // the Introduction to Book IV is one short page
+  },
 };
 
 /* ---------- args ---------- */
@@ -42475,6 +42597,111 @@ function franklinPrep(h, warn) {
   return h;
 }
 
+/* `prep: "smith"` — Dec 2026, adding The Wealth of Nations (Gutenberg ebook 38194: T. Nelson and Sons' one-volume
+   printing, London and Edinburgh, 1852, proofread by Distributed Proofreaders from Google's scans). A DP file of
+   2011 — ASCII with named entities, single-quoted classes, every note moved to one FOOTNOTES division at the end —
+   put into the shape `extractPgChapters` reads, every count checked and THROWING on a mismatch:
+   · THE DIVISIONS: the Introduction and Plan, each chapter's `<h3>CHAP. N.</h3>`, the Introductions to Books II
+     and IV (`<h4>INTRODUCTION.</h4>`) and the Appendix to Book IV — which the transcription heads "INDEX." under an
+     anchor named APPENDIX, a slip (the Index is at the back) — each get a `<hr class="chap">` and a sequential
+     `<h3 class="won">` numeral for `chapterHead`; FOOTNOTES closes the last. The first <h4> of a division is its
+     title and is dropped by the reader (the tab carries it), so the Appendix, which has none, is given one.
+   · A BOOK'S HEAD (`<h2>BOOK I.</h2>` and the <h4> of its title) is lifted onto the top of the book's first
+     division as one head line, "Book I. Of the Causes …", so the descriptive title Smith gave each Book is kept.
+   · THE NOTES: 80 in the edition, run 1–80; each goes to the foot of the division its marker stands in. The
+     first five are cited from the editor's Life of Smith and Garnier's View, which are not imported, and go
+     with them (counted).
+   · Heads: a part printed as two <h4>s ("PART I." over "Of the Expense of Defence.") is joined; a head in
+     capitals is set in title case; the small-capital span on "Part" goes. The brace graphics in the Bank of
+     Amsterdam note's tables (`ft30`) go: the cell's rowspan already groups the coins.
+   · A fraction typed `<sup>5</sup>&frasl;<sub>11</sub>` becomes ⁵⁄₁₁ (the tag strip keeps no <sub>). */
+function smithPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("smith: expected " + n + " " + what + ", found " + k); };
+  h = h.replace(/class='([^']*)'/g, 'class="$1"');
+  /* fractions first, while &frasl; is still an entity */
+  const SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹", SUB = "₀₁₂₃₄₅₆₇₈₉";
+  want("typed fractions", 40, /<sup>\d+<\/sup>&frasl;<sub>\d+<\/sub>/g);
+  h = h.replace(/<sup>(\d+)<\/sup>&frasl;<sub>(\d+)<\/sub>/g, (w, a, b) =>
+    [...a].map((d) => SUP[+d]).join("") + "⁄" + [...b].map((d) => SUB[+d]).join(""));
+  const ENT = { mdash: "—", aelig: "æ", AElig: "Æ", agrave: "à", ccedil: "ç", eacute: "é", ucirc: "û", pound: "£",
+    frac12: "½", frac14: "¼", frac34: "¾" };
+  h = h.replace(/&#(\d+);/g, (w, k) => String.fromCodePoint(+k));
+  h = h.replace(/&([A-Za-z0-9]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("smith: an entity the prep does not know: " + w);
+    return w;
+  });
+  /* the notes, out of their division */
+  want("FOOTNOTES heads", 1, /<h2>FOOTNOTES:<\/h2>/g);
+  want("INDEX heads", 1, /<h2>INDEX\.<\/h2>/g);
+  const fs0 = h.indexOf("<h2>FOOTNOTES:</h2>"), fs1 = h.indexOf("<h2>INDEX.</h2>");
+  if (fs1 < fs0) throw new Error("smith: the Index stands before the notes");
+  const notes = [];
+  pgTakeDivs(h.slice(fs0, fs1), "footnote", (blk) => {
+    const k = /id="Footnote_(\d+)_\d+"/.exec(blk);
+    if (!k) throw new Error("smith: a note without its anchor: " + blk.slice(0, 80));
+    notes.push({ n: +k[1], html: blk });
+    return "";
+  });
+  if (notes.length !== 80 || notes.some((x, i) => x.n !== i + 1)) throw new Error("smith: the notes do not run 1–80");
+  h = h.slice(0, fs0) + '<hr class="chap" />\n' + h.slice(fs1);
+  /* the divisions, in reading order */
+  let k = 0;
+  const mark = () => '<hr class="chap" />\n<h3 class="won">' + toRoman(++k) + "</h3>\n";
+  want("Introductions and Plans", 1, /<h4>INTRODUCTION AND PLAN OF THE WORK\.<\/h4>/g);
+  want("chapter heads", 32, /<h3>CHAP\.? [IVX]+\.<\/h3>/g);
+  want("Book Introductions", 2, /<h4>INTRODUCTION\.<\/h4>/g);
+  want("Appendix heads", 1, /<h3><a name="APPENDIX" id="APPENDIX"><\/a>INDEX\.<\/h3>/g);
+  want("Book heads", 5, /<h2><a name="BOOK_[IV]+" id="BOOK_[IV]+"><\/a>BOOK [IV]+\.<\/h2>\s*<h4>[\s\S]*?<\/h4>/g);
+  const bookHead = {};
+  h = h.replace(/<h2><a name="BOOK_([IV]+)" id="BOOK_\1"><\/a>BOOK \1\.<\/h2>\s*<h4>([\s\S]*?)<\/h4>/g, (w, r, t) => {
+    bookHead[r] = "Book " + r + ". " + titleCaseHead(t.replace(/\s+/g, " ").trim().replace(/\.$/, ""));
+    return "<!--BOOKHEAD " + r + "-->";
+  });
+  h = h.replace(/<h4>INTRODUCTION AND PLAN OF THE WORK\.<\/h4>|<h3>CHAP\.? [IVX]+\.<\/h3>|<h4>INTRODUCTION\.<\/h4>|<h3><a name="APPENDIX" id="APPENDIX"><\/a>INDEX\.<\/h3>/g,
+    (w) => mark() + (/^<h4>/.test(w) ? w : /APPENDIX/.test(w) ? "<h4>APPENDIX</h4>" : ""));
+  if (k !== 36) throw new Error("smith: " + k + " divisions marked, 36 expected");
+  /* each Book's head onto the top of its first division, after the division's own title */
+  for (const r of Object.keys(bookHead)) {
+    const at = h.indexOf("<!--BOOKHEAD " + r + "-->");
+    const hd = h.indexOf('<h3 class="won">', at);
+    const t0 = h.indexOf("<h4>", hd), t1 = h.indexOf("</h4>", t0);
+    if (at < 0 || hd < 0 || t0 < 0 || t1 < 0) throw new Error("smith: Book " + r + " has no division to head");
+    h = h.slice(0, t1 + 5) + "\n<h6>" + bookHead[r] + "</h6>" + h.slice(t1 + 5);
+    h = h.replace("<!--BOOKHEAD " + r + "-->", "");
+  }
+  /* each note to the foot of the division its marker stands in; the first five belong to the front matter */
+  const first = h.indexOf('<h3 class="won">I</h3>');
+  const ins = new Map();
+  let front = 0;
+  for (const x of notes) {
+    const at = h.indexOf('href="#Footnote_' + x.n + "_" + x.n + '"');
+    if (at < 0) throw new Error("smith: note " + x.n + " is never cited");
+    if (at < first) { front++; continue; }
+    const hr = h.indexOf('<hr class="chap" />', at);
+    if (hr < 0) throw new Error("smith: no rule after note " + x.n + "'s marker");
+    ins.set(hr, (ins.get(hr) || "") + "\n" + x.html + "\n");
+  }
+  if (front !== 5) throw new Error("smith: " + front + " notes cited from the front matter, 5 expected");
+  [...ins.keys()].sort((a, b) => b - a).forEach((at) => { h = h.slice(0, at) + ins.get(at) + h.slice(at); });
+  /* the heads */
+  h = h.replace(/<span class="smcap">([^<]*)<\/span>/g, "$1");
+  want("parts set as two heads", 9, /<h4>PART [IV]+\.<\/h4>\s*<h4>(?:<i>)?[^<]*(?:<\/i>)?<\/h4>/g);
+  h = h.replace(/<h4>PART ([IV]+)\.<\/h4>\s*<h4>(?:<i>)?([^<]*)(?:<\/i>)?<\/h4>/g, (w, r, t) => "<h4>Part " + r + ". — " + t.replace(/\s+/g, " ").trim() + "</h4>");
+  h = h.replace(/<h4>([^<]*)<\/h4>/g, (w, t) => {
+    const s = t.replace(/\s+/g, " ").trim(), letters = s.replace(/[^A-Za-z]/g, "");
+    return "<h4>" + (letters.length >= 4 && letters === letters.toUpperCase() ? titleCaseHead(s) : s) + "</h4>";
+  });
+  want("brace graphics", 2, /<span class="ft30">\}<\/span>\s*/g);
+  h = h.replace(/<span class="ft30">\}<\/span>\s*/g, "");
+  return h;
+}
+/* A head set in capitals, in title case — the house form's own rule (book-emend.js), a numeral kept. */
+function titleCaseHead(t) {
+  return require("./book-emend.js").titleCase(t).replace(/\bArt\b\./g, "Art.");
+}
+
 /* ============================================================
    A GUTENBERG HTML EDITION WITH ITS NOTES COLLECTED AT THE END     (layout: "pglinknote")
    ============================================================
@@ -46870,7 +47097,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +

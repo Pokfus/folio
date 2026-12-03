@@ -13556,6 +13556,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      mulberry first taken here was Ashoka's, placed the same day): this blue stands 12.5 from its nearest, Luo
      Guanzhong, and reads 4.52:1 on the tightest light paper. */
   "Ō no Yasumaro": "#0048CC",
+  /* Dec 2026, adding The Wealth of Nations: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 108 inks above
+     (the dusky rose first taken here was Ashoka's, placed the same day): this deep wine stands 12.4 from its nearest,
+     Wu Cheng'en, and reads 7.13:1 on the tightest light paper. */
+  "Adam Smith": "#720039",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -19692,6 +19697,40 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 4, label: "Volume IV", note: "Chapters XXXIX–XLVIII" },
         { n: 5, label: "Volume V", note: "Chapters XLIX–LVIII" },
         { n: 6, label: "Volume VI", note: "Chapters LIX–LXXI" },
+      ],
+    },
+    {
+      id: "smith-wealth-of-nations",
+      title: "The Wealth of Nations",
+      subtitle: "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      author: "Adam Smith",
+      written: "1776",
+      year: 1776,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "T. Nelson and Sons, London and Edinburgh, 1852, complete in one volume",
+      /* No limit to state: published in 1776, its author dead since 1790, this printing of 1852. Gutenberg's
+         ebook 38194, not 3300, which names no printing and has none of the notes. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Adam Smith published The Wealth of Nations in London in 1776 and died in " +
+        "1790, and this printing was made in 1852, so the book has never been in copyright anywhere since. The " +
+        "text is Project Gutenberg's transcription of T. Nelson and Sons' one-volume edition of 1852.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/38194",
+      /* NO `origLang`: the book is English. Thirty-six sections — the Introduction and Plan of the Work, then
+         Smith's five Books as the parts, chapters numbered afresh in each (Books II and IV open with an
+         introduction, Book IV closes with its Appendix) — so each title opens with its chapter's numeral. */
+      chapterWord: "Section",
+      count: 36,
+      total: 36,
+      parts: [
+        { n: 1, label: "Book I", note: "The Introduction and Plan, and chapters I–XI — the division of labour, money, prices, wages, profit and rent" },
+        { n: 2, label: "Book II", note: "The Introduction and chapters I–V — stock: how capital is divided, saved, lent and employed" },
+        { n: 3, label: "Book III", note: "Chapters I–IV — the different progress of opulence in different nations: town and country in Europe after Rome" },
+        { n: 4, label: "Book IV", note: "The Introduction, chapters I–IX and the Appendix — the mercantile system, bounties, colonies, the French economists" },
+        { n: 5, label: "Book V", note: "Chapters I–III — the revenue of the sovereign: defence, justice, public works, education, taxes and public debts" },
       ],
     },
   ];
