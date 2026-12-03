@@ -3664,3 +3664,22 @@ mismatch:
 Re-run after touching: `node .claude/fetch-book.js smith-wealth-of-nations` (reads the cache; check "36 divisions, 75
 notes (78 markers …), 53 head(s) inside a chapter, 13 table(s) kept … 403 printed page mark(s)" and no warnings). The
 shipped words (379,230) should stay close to ebook 3300's ~383,500, which includes Gutenberg's licence.
+
+## Uncle Tom's Cabin — a plain scan-backed transclusion, six plates' captions (Dec 2026, Stowe, first edition 1852)
+
+`Uncle Tom's Cabin (1852)` on Wikisource is the validated transclusion of the two scans of the Jewett first edition
+(`… (1852 Volume 1 Original).djvu`, `… Volume 2 Original).djvu`), one subpage per chapter (`/Volume 1/Chapter 1` …
+`/Volume 2/Chapter 45`), so the entry needs no layout. Titles are the two contents pages', except where the chapter's own
+head differs (XXVIII "Reunion", XXXIX "The Stratagem"). The scan has no preface; another 1852 scan on Wikisource does, and
+it is not taken. What it needed:
+- **`dropHeads`** takes each centred head ("CHAPTER IV." over the title in capitals) and the half-title over chapter I. Over
+  chapter XIX the half-title nests a second block, which no head shape reaches, so a `reFixes` row takes it whole.
+- **The six plates' captions** survive as blocks between scan pages. Where a plate fell inside a paragraph (V, XVII, XXXIV)
+  the row also joins the two halves. In XXXIV the first half is still a bare run when the rows apply, so that row gives
+  it its `<p>`.
+- Paragraphs opening on `<br>` (under epigraphs, the advertisement in XI, George's letter in XLIII) are trimmed.
+
+**dropHeads only runs on a fetch**: a cached run re-applies `fixes`/`reFixes` but not `cleanBody`, so a new `dropHeads`
+row needs `--force`. Re-run after touching: `node .claude/fetch-book.js stowe-uncle-toms-cabin --force` (45 fetches).
+Then check for 45 chapters, 3 notes, every refix applied, no blockquote holding "CHAPTER" or "Page N", balanced
+`<p>`/`<blockquote>`, and about 180,000 words.

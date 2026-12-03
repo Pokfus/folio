@@ -26037,6 +26037,156 @@ const BOOKS = {
       [/"A PARODY\.<\/p>\n<\/blockquote>\n<blockquote>\n/g, '"A PARODY.</p>\n', "Appendix: the parody's title joined to its verses"],
     ],
   },
+  "stowe-uncle-toms-cabin": {
+    title: "Uncle Tom's Cabin",
+    // the title page's full title
+    subtitle: "Or, Life Among the Lowly",
+    author: "Harriet Beecher Stowe",
+    /* NO `translator`: written in English. */
+    edition: "The first edition, John P. Jewett & Company, Boston, 1852, in two volumes",
+    written: "1851–1852",
+    year: 1851,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Stowe published the novel as a serial in The National Era (1851–52) and as a book in Boston in March 1852;
+       she died in 1896. There is no copyright in it anywhere. The transcription is Wikisource's
+       `Uncle Tom's Cabin (1852)`, of the two scans `Uncle Tom's cabin, or, Life among the lowly (1852 Volume 1
+       Original).djvu` and `(… Volume 2 Original).djvu` (title pages: John P. Jewett & Company, Boston; Jewett,
+       Proctor & Worthington, Cleveland, 1852), and VALIDATED: every page of the 45 chapters fetched carries
+       `data-page-quality="4"`. This scan has no preface (its pagelist runs title, colophon, contents ix–x, then
+       p. 13); Wikisource's `Uncle Tom's Cabin (1851 Prefaced)`, from another 1852 scan, carries Stowe's short
+       Preface, which is not taken. No notes. Its spellings are the printing's own ("would n't",
+       "Reässured") and are left; the chapter titles are the contents', but where the
+       chapter's own head differs (XXVIII "Reunion", XXXIX "The Stratagem", the contents "Re-union", "Strategem") the
+       head's. */
+    rights:
+      "Public domain worldwide. Harriet Beecher Stowe published Uncle Tom's Cabin as a serial in 1851–52 and " +
+      "as a book in Boston in 1852, and died in 1896. The text is the validated Wikisource transcription of the " +
+      "first edition, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Uncle_Tom%27s_Cabin_(1852)",
+
+    /* THE FRONT MATTER — chapter 0. The plot is read off this text; the dates of the serial and the book, the
+       Fugitive Slave Act, Stowe's life and the book's sales are the part every account of it agrees on. The
+       remark attributed to Lincoln on meeting her is left out: it is not recorded at the time. */
+    about: [
+      "<b>Uncle Tom's Cabin; or, Life Among the Lowly</b> is a novel about American slavery, written by " +
+        "Harriet Beecher Stowe in answer to the Fugitive Slave Act of 1850, which required the people of the " +
+        "free states to help return escaped slaves to their owners. It ran first as a weekly serial in " +
+        "<i>The National Era</i>, an anti-slavery paper in Washington, from June 1851 to April 1852, and came " +
+        "out as a book in Boston in March 1852. It was the best-selling novel of the century in the United " +
+        "States, and the most influential book of the argument over slavery that ended in the Civil War.",
+      "It follows two lines out of one sale. Mr. Shelby, a Kentucky planter in debt, sells two slaves to a " +
+        "trader, Haley: Tom, his most trusted man, and Harry, the small son of Eliza, his wife's maid. Eliza " +
+        "takes the boy and runs that night, crossing the Ohio River on the breaking ice, and with the help of " +
+        "a senator's household and a settlement of Quakers she is joined by her husband, George Harris, who " +
+        "has escaped from his own master; the family is hunted north towards Canada. Tom, who will not run, " +
+        "is taken down the Mississippi. On the steamboat he saves a little girl, Eva St. Clare, from drowning, " +
+        "and her father, Augustine St. Clare, buys him and takes him to New Orleans.",
+      "In the St. Clare house the novel sets out its arguments: St. Clare, who condemns slavery and lives on it; " +
+        "his cousin from Vermont, Miss Ophelia, who opposes it and recoils from the people it holds; the slave " +
+        "child Topsy; and Eva, whose death is the book's most famous scene. St. Clare is killed before he has " +
+        "signed Tom's freedom, and Tom is sold at auction to Simon Legree, who works a cotton plantation on the " +
+        "Red River. There, among the enslaved women Cassy and Emmeline, the last part of the book plays out. " +
+        "The final chapters bring the lines together, and a closing address in the author's own voice, " +
+        "<i>Concluding Remarks</i>, tells the reader that the separate incidents of the story are, for the most " +
+        "part, drawn from fact, and asks what every Christian in the free states can do.",
+      "Stowe was born in Litchfield, Connecticut, in 1811, a daughter of the preacher Lyman Beecher, and lived " +
+        "for eighteen years in Cincinnati, across the Ohio from the slave state of Kentucky, before moving to " +
+        "Maine in 1850, where she wrote the book. It sold some three hundred thousand copies in the United States " +
+        "in its first year, and many more in Britain. It was attacked as false by defenders of slavery, and in " +
+        "1853 she answered with <i>A Key to Uncle Tom's Cabin</i>, setting out the documents behind it. She died " +
+        "in Hartford, Connecticut, in 1896. The stage versions that toured for decades after, which she did not " +
+        "control, turned Tom into the meek figure whose name became an insult; the Tom of the book is a man who " +
+        "dies rather than betray two women to their master.",
+      "The text here is the first edition, published by John P. Jewett & Company of Boston in two volumes in " +
+        "1852, in its own spelling (<i>would n't</i>, <i>reässured</i>). Volume I holds chapters I–XVIII and " +
+        "Volume II chapters XIX–XLV. The chapter titles are the book's own. Its dialect speech is Stowe's " +
+        "rendering of how her characters talked, and its language about race is that of 1852, including a slur " +
+        "put in the mouths of slaveholders and traders, and ideas about race that the book shares with its time. " +
+        "Not included: the title pages, the tables of contents and the illustrations. Another printing of " +
+        "1852 opens on a short preface by Stowe; the scan of this one has none, and it is not included.",
+    ],
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 18 },
+      { n: 2, label: "Volume II", from: 19, to: 45 },
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 45 }, (_, i) => i + 1),
+    page: (n) => "Uncle Tom's Cabin (1852)/Volume " + (n <= 18 ? 1 : 2) + "/Chapter " + n,
+    // the two tables of contents' titles, transcribed (the wiki's page names carry none)
+    titleOf: (n) => [
+      "In Which the Reader Is Introduced to a Man of Humanity",
+      "The Mother",
+      "The Husband and Father",
+      "An Evening in Uncle Tom's Cabin",
+      "Showing the Feelings of Living Property on Changing Owners",
+      "Discovery",
+      "The Mother's Struggle",
+      "Eliza's Escape",
+      "In Which It Appears That a Senator Is but a Man",
+      "The Property Is Carried Off",
+      "In Which Property Gets into an Improper State of Mind",
+      "Select Incident of Lawful Trade",
+      "The Quaker Settlement",
+      "Evangeline",
+      "Of Tom's New Master, and Various Other Matters",
+      "Tom's Mistress and Her Opinions",
+      "The Freeman's Defence",
+      "Miss Ophelia's Experiences and Opinions",
+      "Miss Ophelia's Experiences and Opinions, Continued",
+      "Topsy",
+      "Kentuck",
+      "\"The Grass Withereth—The Flower Fadeth\"",
+      "Henrique",
+      "Foreshadowings",
+      "The Little Evangelist",
+      "Death",
+      "\"This Is the Last of Earth\"",
+      "Reunion",
+      "The Unprotected",
+      "The Slave Warehouse",
+      "The Middle Passage",
+      "Dark Places",
+      "Cassy",
+      "The Quadroon's Story",
+      "The Tokens",
+      "Emmeline and Cassy",
+      "Liberty",
+      "The Victory",
+      // the chapter's own head; the contents misprints it "Strategem"
+      "The Stratagem",
+      "The Martyr",
+      "The Young Master",
+      "An Authentic Ghost Story",
+      "Results",
+      "The Liberator",
+      "Concluding Remarks",
+    ][n - 1],
+    minChars: 3000,
+    /* The printed head of every chapter — "CHAPTER IV." over its title in capitals, which the tab already says — and,
+       over chapters I and XIX, the volume's half-title. They arrive as one centred block, i.e. a blockquote. Chapter
+       VIII's head has its numeral only. Chapter XIX's half-title nests a second block, which no head shape reaches:
+       a reFixes row below takes that one. */
+    dropHeads: [/^(?:UNCLE TOM'S CABIN: OR, LIFE AMONG THE LOWLY\. )?CHAPTER [IVXL]+\.(?: .*)?$/],
+    reFixes: [
+      [/^<blockquote>\n<p>UNCLE TOM'S CABIN<\/p><p>OR,<\/p>\n<blockquote>\n<p>LIFE AMONG THE LOWLY\.<\/p>\n<\/blockquote>\n<p>CHAPTER XIX\.<\/p><p>MISS OHPELIA'S EXPERIENCES AND OPINIONS, CONTINUED\.<\/p>\n<\/blockquote>\n/g, "",
+       "XIX: the half-title and the chapter head, a block nested in a block"],
+      /* THE SIX ILLUSTRATIONS (Hammatt Billings's plates) are not taken; their captions survive as blocks between
+         two scan pages. Where the plate fell inside a paragraph (V, XVII, XXXIV) the two halves are joined again. */
+      [/<\/p>\n<blockquote>Eliza comes to tell Uncle Tom that he is sold, and that she is running away to save her child\. Page 62\.<\/blockquote>\n<p>/g, " ",
+       "V: the plate's caption, inside a paragraph"],
+      [/<\/p>\n<blockquote>the freeman's defence\. page 284\.<\/blockquote>\n<p>/g, " ",
+       "XVII: the plate's caption, inside a paragraph"],
+      // here the paragraph's first half is still a bare run when the rows apply, so it is given its <p> as well
+      [/\n"Drink all ye want," she said; "I knew how it would be\.\n<blockquote>\n<p>CASSY MINISTERING TO UNCLE TOM AFTER HIS WHIPPING Page 198\.<\/p>\n<\/blockquote>\n<p>/g,
+       '\n<p>"Drink all ye want," she said; "I knew how it would be. ', "XXXIV: the plate's caption, inside a paragraph"],
+      [/\n<blockquote>(?:the auction sale\. page 174\.|little eva reading the bible to uncle tom in the arbor\.|the fugitives are safe in a free land)<\/blockquote> ?/g, "\n",
+       "XII, XXII, XXXVII: a plate's caption between paragraphs"],
+      /* The blank line the transcription keeps under an epigraph, an advertisement and a letter's signature. */
+      [/<p><br>\n/g, "<p>", "a paragraph opening on a blank line"],
+      [/<p><br><\/p>\n/g, "", "XLIII: an empty paragraph under George's letter"],
+    ],
+  },
   "lewis-clark-journals": {
     title: "The Journals of Lewis and Clark",
     subtitle: "1804–1806",
@@ -28208,6 +28358,89 @@ const BOOKS = {
       { n: 5, label: "Book V", from: 34, to: 36 },
     ],
     minChars: 800,   // the Introduction to Book IV is one short page
+  },
+  "einhard-life-of-charlemagne": {
+    title: "The Life of Charlemagne",
+    author: "Einhard",
+    translator: "A. J. Grant",
+    edition: "Early Lives of Charlemagne by Eginhard and the Monk of St Gall, translated and edited by A. J. Grant, The King's Classics, Alexander Moring, The De La More Press, London, 1905",
+    /* The date is uncertain: after Charlemagne's death in 814 (the will and the burial are in it), and the
+       suggestions run from about 817 to 833 (McKitterick, History and Memory in the Carolingian World, 2004,
+       p. 30, as cited by Wikipedia's "Vita Karoli Magni"); Grant's introduction calls 820 "a not impossible
+       date". `year` is the early end, the shelf's rule. */
+    written: "c. 817–833 CE",
+    year: 817,
+    /* ---------- THE LICENCE ----------
+       Einhard died in 840. Grant's translation (from Jaffé's Bibliotheca Rerum Germanicarum) was published in
+       London in 1905, and Arthur James Grant lived 1862–1948, so it is out of copyright in the United States
+       (published before 1931) and under any term of life plus 70 years. The text is Project Gutenberg 48870,
+       read on PGLAF's mirror because gutenberg.org answered 503, and Wikisource's API was refusing requests
+       (429) the day it was added.
+
+       ---------- WHAT IS TAKEN ----------
+       Einhard's Life alone, out of a volume that also holds the Monk of St Gall's: Walafrid Strabo's prologue
+       (which Grant prints, as the manuscripts do, though it is not Einhard's), Einhard's preface, and the 33
+       sections, in the three divisions of Grant's contents (sections 1–4, Part I 5–17, Part II 18–33). Not
+       taken: Grant's introduction, the frontispiece, the Monk's Life, and the index. The notes are Grant's (53
+       of them, in the volume's closing NOTES division); the transcriber moved them to the foot of the page and
+       the reader's note fold carries them. Walafrid's chapter headings were never printed by Grant (his note
+       3 says so). */
+    rights:
+      "Public domain. Einhard wrote the Life of Charlemagne in Latin in the decades after the emperor's death in " +
+      "814, and died in 840. A. J. Grant's translation was published in London in 1905 and Grant died in 1948, so " +
+      "it is out of copyright in the United States and wherever the term is the author's life plus 70 years. The " +
+      "text is Project Gutenberg's transcription of the 1905 volume; Grant's introduction and the Monk of St " +
+      "Gall's Life, printed with it, are not reproduced.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/48870",
+    url: "https://gutenberg.pglaf.org/4/8/8/7/48870/48870-h/48870-h.htm",
+    layout: "einhard",
+    /* THE FRONT MATTER — chapter 0. Every fact about the work is read off this text or Grant's introduction in
+       the same volume (Fulda and Baugolf, the small stature, the Suetonius model, the sixty manuscripts, the
+       translation from Jaffé), except Einhard's dates (c. 775–840) and the date range of the work, which are
+       Wikipedia's ("Einhard", "Vita Karoli Magni") where Grant's are older guesses (born about 770, died
+       "probably in 844"). */
+    about: [
+      "<b>The Life of Charlemagne</b> is traditionally counted the first biography of a medieval European " +
+        "king, and the nearest thing we have to a portrait of Charlemagne by someone who knew him. Its author, Einhard, " +
+        "lived at Charles's court from the early 790s, and wrote the book in Latin some years after the " +
+        "emperor's death in 814, because, as his preface says, <i>no one could write of these events more " +
+        "truthfully than I could, since I was myself an actor in them</i>.",
+      "After a few sections on the end of the Merovingian kings and on Charles's father Pippin, the book " +
+        "falls into the two halves Einhard announces. The first is his wars: Aquitaine, the Lombards, the " +
+        "Saxons, fought for thirty-three years, the expedition into Spain and the ambush in the Pyrenees in " +
+        "which Roland, prefect of the Breton frontier, was killed, the Bretons, the Bavarians, the Slavs, the " +
+        "Avars and the Danes, and then his friendships with other rulers, among them Harun al-Rashid (his \"Aaron, the King of the Persians\"), and his " +
+        "buildings. The second is the man: his wives and children, his height and his voice, his dress, his " +
+        "meals, his love of swimming, his attempt to learn to write, begun too late in life, his piety, the " +
+        "imperial coronation at Rome, his death in January 814 and his burial, and, to close, the text of the " +
+        "division of his treasure that he made three years before he died.",
+      "Einhard was born in the east of the Frankish kingdom about 775, was schooled at the monastery of " +
+        "Fulda, and was sent by its abbot Baugolf to the palace, where he became one of the circle of " +
+        "scholars around Charles. He was famously small. Under Charles's son Lewis the Pious he held several " +
+        "abbeys, and he died at Seligenstadt in 840. He modelled the book closely on Suetonius's Lives of the " +
+        "Caesars, above all the Life of Augustus, sometimes borrowing whole sentences, and its brevity is " +
+        "Suetonius's too. It was copied throughout the Middle Ages; Grant counts sixty manuscripts.",
+      "The prologue is not Einhard's. It was written a generation later by Walafrid Strabo, abbot of " +
+        "Reichenau, who divided the book into headed chapters; Grant prints his prologue but not the " +
+        "headings. The section numbers are the ones used to cite the Life (section 1 carries no number on " +
+        "the printed page). The translation is A. J. Grant's, made from Jaffé's Latin text for <i>Early " +
+        "Lives of Charlemagne</i> (1905), with his notes. Grant spells the name Eginhard. Not included: his " +
+        "introduction and the Monk of St Gall's Life printed with it.",
+    ],
+    chapterWord: "Section",
+    chapters: [1, 2, 3, 4, 5],
+    /* Grant's contents names the five; transcribed, in the house form */
+    titleOf: (n) => ["The Prologue of Walafrid", "The Preface of Eginhard", "Eginhard’s Book Begins",
+      "Part I. His Exploits at Home and Abroad", "Part II. Private Life and Character of Charlemagne"][n - 1],
+    einhard: {
+      start: 'id="the-life-of-charlemagne-by-eginhard"',
+      end: 'id="the-life-of-charlemagne-by-the-monk-of-st-gall"',
+      sections: 33,    // printed 2..33; section 1 opens on a drop capital with no number
+      notes: 53,
+      tables: 3,       // the witnesses to the will: bishops, abbots, counts
+    },
+    minChars: 1500,
   },
 };
 
@@ -43187,6 +43420,131 @@ function extractColumbus(h, BOOK, warn) {
 }
 
 /* ============================================================
+   EINHARD'S LIFE OF CHARLEMAGNE, OUT OF ONE GUTENBERG PG-RST FILE      (layout: "einhard")
+   ============================================================
+   Dec 2026. Project Gutenberg 48870 is Grant's "Early Lives of Charlemagne" (1905), set in the PG-RST markup
+   (docutils: `<div class="level-3 section">`, `<a class="footnote-reference">`, every note a
+   `<table class="docutils footnote">`), which none of `pgchapters`, `pglinknote` or `columbus` reads. One UTF-8
+   file (`url`, cached as `en-page.html`). What it settled, each a quiet failure if missed:
+   · THE FILE HOLDS TWO LIVES. The book is the `level-2` division `einhard.start` up to `einhard.end` (the Monk of
+     St Gall's); both must stand once, or it throws. Grant's introduction before it and the index after go.
+   · FIVE TABS, cut at the four `<h3>` heads and at the one `noindent` paragraph (section 1, opening on a drop
+     capital after the colophon "The Preface ends: the Book begins"). Each head goes (the tab names it) unless it
+     carries a note — only Walafrid's prologue's does, kept as a `bk-head` line with its marker, as the Kojiki's.
+     The two printed colophons stay, as italic lines.
+   · THE SECTION NUMBERS are plain text at a paragraph's head ("12. When these troubles …"), set as `bk-n` and
+     checked as ONE run 2..N over the whole book: section 1 has no printed number, and a number missed would run
+     its section into the one before with nothing to show it.
+   · THE NOTES are all in the volume's NOTES division, keyed by the table's id, which the marker's href names
+     (not the printed label). Each tab gets the ones its markers cite, renumbered from 1; the count is checked
+     (`einhard.notes`), and a marker with no note is reported. A note of two paragraphs is joined with
+     `<br><br>`; its `<em>` becomes `<i>`.
+   · THE WILL'S WITNESSES are three two-column tables of names under a caption (Bishops, Abbots, Counts), kept as
+     tables (`bk-table`), the caption a header row across both columns; counted (`einhard.tables`). The epitaph
+     and the will stay as quotations.
+   · A drop capital is two spans ("T" + "he") and joins by itself; the page marks are empty spans between words,
+     removed with nothing in their place. `&nbsp;` is the only entity in the stretch; another is reported.
+   · TWO HTML COMMENTS record the printing's punctuation where the transcriber emended it ("Original: ‘black
+     coloured’"); the emended reading is kept, as the file's Transcriber's Note says, and the comments go. */
+function extractEinhard(h, BOOK, warn) {
+  const E = BOOK.einhard;
+  const c = { heads: 0, sections: 0, notes: 0, marks: 0, pages: 0, tables: 0, colophons: 0, originals: 0 };
+  const once = (needle, what) => {
+    const a = h.indexOf(needle);
+    if (a < 0 || h.indexOf(needle, a + 1) >= 0) throw new Error("einhard: " + what + " is not in the file exactly once");
+    return a;
+  };
+  /* the notes, before the cut: the NOTES division, one table per note */
+  const nA = once("<span>NOTES</span>", "the notes' head"), nB = once("<span>INDEX</span>", "the index's head");
+  const notes = {};
+  for (const m of h.slice(nA, nB).matchAll(/<table class="docutils footnote"[^>]*\bid="id(\d+)"[^>]*>([\s\S]*?)<\/table>/g)) {
+    const cell = /<td class="label">[\s\S]*?<\/td>\s*<td>([\s\S]*?)<\/td>/.exec(m[2]);
+    if (!cell) { warn("note id" + m[1] + " has no text cell"); continue; }
+    notes[m[1]] = [...cell[1].matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)]
+      .map((p) => pgFlat(p[1].replace(/<(\/?)em\b[^>]*>/g, "<$1i>"))).join("<br><br>");
+  }
+  let b = h.slice(once(E.start, "the Life's division"), h.lastIndexOf("<div", once(E.end, "the next Life's division")));
+  /* the transcriber's record of the printing's reading where the punctuation was emended ("Original: ‘black
+     coloured’"), as the file's Transcriber's Note says it was: the emended reading is taken, the comment goes */
+  b = b.replace(/<!--[\s\S]*?-->/g, () => { c.originals++; return ""; });
+  b = b.replace(/&([a-zA-Z]+|#\d+);/g, (m, e) => {
+    if (e === "nbsp") return " ";
+    if (e === "amp" || e === "lt" || e === "gt" || e === "quot") return m;
+    warn("an entity this reader does not know: " + m);
+    return m;
+  });
+  /* the cuts: four heads and the opening of section 1 */
+  const heads = [...b.matchAll(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g)];
+  if (heads.length !== 4) throw new Error("einhard: " + heads.length + " <h3> heads, not 4");
+  const one = [...b.matchAll(/<div class="align-None container">\s*<p class="noindent pfirst">/g)];
+  if (one.length !== 1) throw new Error("einhard: the opening of section 1 is not found exactly once");
+  const cuts = [heads[0].index, heads[1].index, one[0].index, heads[2].index, heads[3].index].sort((x, y) => x - y);
+  if (cuts[2] !== one[0].index) throw new Error("einhard: section 1 does not stand between the second and third heads");
+  let seq = 1;
+  const out = cuts.map((at, i) => {
+    const n = i + 1;
+    let s = b.slice(at, i + 1 < cuts.length ? cuts[i + 1] : b.length);
+    s = s.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g, (w, x) => {
+      c.heads++;
+      if (!/footnote-reference/.test(x)) return "";
+      /* the tab's own title, in the house case, with the head's marker after it */
+      const mk = (x.match(/<a class="footnote-reference"[\s\S]*?<\/a>/g) || []).join("");
+      return "<p>@@HEAD" + (BOOK.titleOf(i + 1)) + mk + "</p>";
+    });
+    s = s.replace(/<a class="footnote-reference" href="#id(\d+)"[^>]*><sup>\d+<\/sup><\/a>/g,
+      (w, k) => { c.marks++; return '<sup class="fn" data-fn="' + k + '"></sup>'; });
+    if (/footnote-reference/.test(s)) warn("tab " + n + ": a note marker was not recognised");
+    c.pages += (s.match(/<span class="pageno target"[^>]*><\/span>/g) || []).length;
+    s = s.replace(/<span class="pageno target"[^>]*><\/span>/g, "");
+    s = s.replace(/<p class="center pfirst"><em class="italics">([^<]*)<\/em><\/p>/g,
+      (w, x) => { c.colophons++; return "<p><i>" + x + "</i></p>"; });
+    /* the will's witnesses */
+    s = s.replace(/<table class="align-center table"[^>]*>([\s\S]*?)<\/table>/g, (w, t) => {
+      c.tables++;
+      const cap = /<caption\b[^>]*>([\s\S]*?)<\/caption>/.exec(t);
+      const rows = pgRows(t);
+      if (!cap || !rows.length || rows.some((r) => r.length !== 2)) warn("tab " + n + ": a witness table of an unexpected shape");
+      return "<p>@@TAB" + JSON.stringify({ cap: cap ? pgFlat(cap[1]) : "", rows: rows.map((r) => r.map((x) => x.html.replace(/<\/?p>/g, ""))) }) + "@@</p>";
+    });
+    if (/<(?:table|img|h\d)\b/.test(s)) warn("tab " + n + ": a block this reader does not know: " + (s.match(/<(?:table|img|h\d)\b[^>]*>/) || [""])[0]);
+    s = s.replace(/<(\/?)em\b[^>]*>/g, "<$1i>");
+    s = stripTags(s);
+    s = s.replace(/[ \t\n\r]+/g, " ").replace(/\s*<br>\s*/g, "<br>");
+    s = s.replace(/<p>\s*/g, "<p>").replace(/\s*<\/p>/g, "</p>").replace(/<p><\/p>/g, "");
+    s = s.replace(/\s*(<\/?(?:p|blockquote)\b[^>]*>)\s*/g, "$1").replace(/(<\/(?:p|blockquote)>|<blockquote>)(?=<)/g, "$1\n").trim();
+    s = s.replace(/<p>@@HEAD/g, '<p class="bk-head">');
+    s = s.replace(/<p>@@TAB([\s\S]*?)@@<\/p>/g, (w, j) => {
+      const t = JSON.parse(j);
+      return '<div class="bk-table"><table><tr><th colspan="2">' + t.cap + "</th></tr>" +
+        t.rows.map((r) => "<tr>" + r.map((x) => "<td>" + x + "</td>").join("") + "</tr>").join("") + "</table></div>";
+    });
+    /* the section numbers, one run over the whole book */
+    s = s.replace(/<p>(\d{1,2})\. /g, (w, d) => {
+      if (+d !== seq + 1) { warn("tab " + n + ": section " + d + " where " + (seq + 1) + " was due"); return w; }
+      seq = +d; c.sections++;
+      return '<p><span class="bk-n">' + d + "</span> ";
+    });
+    if (/@@/.test(s)) warn("tab " + n + ": a placeholder was left in the text");
+    const loose = s.replace(/<div class="bk-table">[\s\S]*?<\/div>/g, "").replace(/<p\b[^>]*>[\s\S]*?<\/p>/g, "")
+      .replace(/<\/?blockquote>/g, "").trim();
+    if (loose) warn("tab " + n + ": text outside every paragraph: " + loose.slice(0, 80));
+    const seen = [], map = {};
+    s = s.replace(/<sup class="fn" data-fn="(\d+)"><\/sup>/g, (w, k) => {
+      if (!map[k]) {
+        if (notes[k] === undefined) { warn("tab " + n + " cites a note id" + k + " that is not printed"); return ""; }
+        seen.push(notes[k]); map[k] = seen.length; c.notes++;
+      }
+      return '<sup class="fn" data-fn="' + map[k] + '"></sup>';
+    });
+    return { n, html: s, notes: seen };
+  });
+  if (seq !== E.sections) warn("the sections run to " + seq + ", not " + E.sections);
+  if (c.notes !== E.notes || c.marks !== E.notes) warn(c.notes + " notes and " + c.marks + " markers, not " + E.notes);
+  if (c.tables !== E.tables) warn(c.tables + " witness table(s), not " + E.tables);
+  return { chapters: out, counts: c };
+}
+
+/* ============================================================
    LAPSLEY'S LINCOLN, ONE GUTENBERG HTML FILE OF SEVEN VOLUMES      (layout: "lincoln")
    ============================================================
    Dec 2026, adding Lincoln's Speeches and Writings. Wikisource has no complete transcription of any edition
@@ -47465,6 +47823,30 @@ async function fetchEnglish() {
     console.log("  " + g.chapters.length + " tabs, " + c.heads + " date heads, " + c.notes + " notes (" + c.marks +
       " markers), " + c.corrections + " transcriber's correction(s) taken, " + c.fractions + " fraction(s), " + c.pages +
       " printed page mark(s) removed");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
+  /* EINHARD'S LIFE OF CHARLEMAGNE — one Gutenberg PG-RST file, cached whole; see the block above extractEinhard. */
+  if (BOOK.layout === "einhard") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-page.html");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else {
+      raw = new TextDecoder("utf-8").decode(await fetchBuffer(BOOK.url));
+      fs.mkdirSync(CACHE, { recursive: true });
+      fs.writeFileSync(cf, raw);
+    }
+    const g = correctGot(extractEinhard(raw.replace(/\r\n?/g, "\n"), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " tabs, " + c.heads + " heads (" + c.colophons + " colophon(s) kept), " +
+      c.sections + " section numbers, " + c.notes + " notes (" + c.marks + " markers), " + c.tables +
+      " witness table(s), " + c.pages + " printed page mark(s) removed, " + c.originals + " transcriber's note(s) of the original reading dropped");
     g.chapters.forEach((ch) => {
       if (ch.n < FROM || ch.n > TO) return;
       if (ch.html.length < (BOOK.minChars || 200))
