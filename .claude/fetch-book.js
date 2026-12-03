@@ -27070,6 +27070,152 @@ const BOOKS = {
     },
   },
 
+  "custine-empire-of-the-czar": {
+    title: "The Empire of the Czar",
+    // the title page's own words (vol. I, leaf 7 of the Toronto scan)
+    subtitle: "Observations on the Social, Political, and Religious State and Prospects of Russia",
+    author: "Marquis de Custine",
+    /* NO `translator`: the title page says only "TRANSLATED FROM THE FRENCH", and the translator's preface is unsigned.
+       No name is supplied for it. */
+    edition: "The Empire of the Czar; or, Observations on the Social, Political, and Religious State and Prospects of Russia, made during a Journey through that Empire, translated from the French, in three volumes, Longman, Brown, Green, and Longmans, London, 1843",
+    // the journey of summer 1839, the letters written on it, and the book published in Paris and London in 1843
+    written: "1839–1843",
+    year: 1839,
+
+    /* ---------- THE LICENCE ----------
+       Custine published La Russie en 1839 in Paris in 1843; this anonymous English translation was printed for
+       Longman the same year (the title page; the publishers' notice is dated July 1843). Custine died in 1857. A
+       printing of 1843 is public domain everywhere. Phyllis Penn Kohler's abridgement (Journey for Our Time, 1951)
+       and the later selections are in copyright and are not used.
+
+       NO TRANSCRIPTION EXISTS (Dec 2026): neither Wikisource nor Gutenberg holds the English (Gutenberg has the
+       French, La Russie en 1839, in four volumes). Read by the `ocrvote` layout off THREE archive.org scans of each of
+       the three volumes, one setting (the Spottiswoode imprint, the same pages): the University of Toronto's copy as
+       the primary, a Google scan, and the Digital Library of India's (india.history.resource.40120–40122). `ocr.volumes`
+       votes each volume on its own. The translator made the letters CHAPTERS (his preface: "the division of the
+       chapters still corresponds with that of the original epistles"), I to XXXVII, run on across the volumes.
+       ---------- WHAT IS TAKEN ----------
+       The thirty-seven chapters, with the translator's appendix to chapter XXVI (Karamzin on Ivan IV) and Custine's
+       Appendix of November 1842 (the French prisoner's story), each at the end of the chapter it follows, under its
+       own head. Not taken: the translator's preface (its substance is in the About page), the publishers' notice,
+       Custine's preface (eighteen pages before chapter I: the reader numbers a tab by its chapter, and the chapter
+       number is the letter's), the contents, and the footnotes, which the engine drops with their marks. Each
+       chapter's printed argument (a paragraph of topics in small capitals under the head) is dropped with the head;
+       the tab carries the first topic of it. */
+    rights:
+      "Public domain. The Marquis de Custine published La Russie en 1839 in Paris in 1843, and this anonymous English " +
+      "translation was printed in London the same year. Custine died in 1857, so the text is out of copyright " +
+      "everywhere. Custine's preface, the translator's preface and the footnotes are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/empireofczarorob01custuoft",
+
+    about: [
+      "<b>Astolphe, Marquis de Custine</b> (1790–1857), was a French aristocrat and man of letters whose family " +
+        "the Revolution had destroyed: his grandfather, the general Adam Philippe de Custine, and his father were " +
+        "both guillotined during the Terror, and his mother, Delphine, was imprisoned and only narrowly escaped " +
+        "the same fate. He tells her story himself in the second and third chapters. A traveller by temperament, he " +
+        "had already written on England, Switzerland, Italy and Spain when, in the summer of 1839, he went to Russia.",
+      "<b>The journey.</b> He sailed from Lübeck to Kronstadt and St Petersburg, was received at court by the " +
+        "Emperor Nicholas I and the Empress during the festivities for the marriage of their daughter, the Grand " +
+        "Duchess Maria, to the Duke of Leuchtenberg, and talked with the Emperor more than once. He then travelled " +
+        "to Moscow, along the Volga by Yaroslavl to the great fair of Nizhny Novgorod, and back by Vladimir and " +
+        "Moscow, before returning to Germany in the autumn. The book follows the journey in order, as letters " +
+        "written along the way.",
+      "<b>The book.</b> Custine published his letters in Paris in 1843 as <i>La Russie en 1839</i>. What he " +
+        "described — an autocracy that rests on fear and silence, a court of uniforms and ceremony, a nobility made " +
+        "into ranks of service, a police that watches every foreigner, and a people he found gentle, graceful and " +
+        "oppressed — made the book a sensation in Europe and an offence in Russia, where it was banned. It is still " +
+        "one of the most quoted accounts of Russia by an outsider, because so much of what he saw seemed to later " +
+        "readers to describe the Russia of their own time.",
+      "<b>This translation</b> appeared in London in 1843, the same year as the French, in three volumes, without " +
+        "the translator's name. The translator's preface explains that the letters became chapters, one chapter to " +
+        "each letter, and that some French paragraphs were slightly shortened, without, the translator says, " +
+        "omitting any detail likely to interest the reader. The names are spelt as in 1843: Yaroslaf, Nijni, " +
+        "Peterhoff, Schlusselburg. The three Parts here are the three volumes.",
+      "<b>How this text was made.</b> No transcription of this translation exists, so Folio read it off three " +
+        "scans of each volume of the 1843 printing, comparing their machine readings (OCR) word by word and taking, " +
+        "where they disagree, the reading that is an English word. Every word comes from one of the scans and none " +
+        "is supplied, but a misreading that is itself a real word can survive. Custine's preface, the translator's " +
+        "preface, the contents and the footnotes are not included. Each chapter is headed in the printing by a " +
+        "summary of its topics; the tab carries the first of them.",
+    ],
+
+    /* WHAT THE ENGINE LEAVES (Dec 2026) */
+    reFixes: [
+      [/\n?<p class="bk-head">End of the (?:First|Second|Third) Volume<\/p>/g, "", "the printer's line at the end of a volume"],
+      [/<p>emperor's\.<\/p>\n(?=<p class="bk-head">Note<\/p>)/g, "", "chapter XII's argument: its last row, in lower case"],
+      [/\n<p class="bk-head">Vol, I\. M<\/p>/g, "", "a gathering mark the OCR set above a footnote, not at the foot"],
+      [/\bKussia/g, "Russia", "R read as K by two of the scans, so the vote kept it; the DLI's reads Russia"],
+      [/shall soon be on<\/p>/g, "shall soon be on the road to Nijni.</p>", "chapter XXXI's last line, lost in the vote; all three scans read it (Toronto Xijni)"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 37 }, (_, i) => i + 1),
+    /* TRANSCRIBED: the first topic of each chapter's argument in the contents (vol. I pp. xxiii–xxviii, vol. II and III
+       pp. iii–viii). Chapter XII's argument opens with "Note." (a pointer to a footnote), so its second topic is
+       taken. Fête: the DLI's scan reads the circumflex as Féte, the others drop it. */
+    titleOf: (n) => [
+      "Arrival of the Hereditary Grand Duke of Russia at Ems", "Character and Progress of German Civilisation",
+      "Continuation of the Life of Madame de Custine", "Conversation at Lubeck on Peculiarities in the Russian Character",
+      "Polar Nights", "Tragedy of Baron de Sternberg", "The Russian Marine", "Approach to Petersburg by the Neva",
+      "The Drowska", "Visit to the Islands", "Coincidence of Dates", "Excitement of a Petersburg Life",
+      "The Ladies of the Court", "The Population of Petersburg",
+      "Fête of Peterhoff", "Cottage of Peterhoff", "Responsibility of the Emperor", "Disturbances in Russia",
+      "Petersburg in the Absence of the Emperor", "The Minister of War", "Philosophy of Adieus",
+      "Road from Petersburg to Moscow", "The Countess O'Donnell", "First View of Moscow", "The Kremlin by Daylight",
+      "History of Ivan IV",
+      "English Club", "Oriental Aspect of Moscow", "The Tartar Mosque", "Roads in the Interior",
+      "Commercial Importance of Yaroslaf", "The Banks of the Volga", "Site of Nijni-Novgorod", "Financial Phenomenon",
+      "Assassination of a German Landholder", "Return from Moscow to Petersburg", "Return to Ems",
+    ][n - 1],
+    parts: [
+      { n: 1, from: 1, to: 14, t: "Volume I" },
+      { n: 2, from: 15, to: 26, t: "Volume II" },
+      { n: 3, from: 27, to: 37, t: "Volume III" },
+    ],
+    minChars: 1500,
+    ocr: {
+      /* the engine's options for this printing (docs/library-importer.md, "ocrvote"): hyphenRun — Toronto's OCR fuses
+         a broken word's second half to the next word; argument — the chapters' arguments are part of the head, and
+         keepHead the author's "NOTE." that follows two of them; Hq — the body size is the median row, not the 75th
+         percentile; markNote — a note's tall first row; signature — the gathering marks at the foot ("VOL. I. C",
+         "D 4"). Each witness's `smallBody` lists the leaves whose body is in the small type: the ballad of Le Rosier
+         (ch. III), the notes before chapters XII and XXIII, the Cossack song and the Polish fable (ch. XXVII), the
+         sequel of Pernet's story (ch. XXXVI) and the two appendices. */
+      opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^CHAP/i, hyphenRun: true, argument: true, keepHead: /^NOTE\.?$/,
+        Hq: 0.5, markNote: true, signature: /^(?:[VT]o[l1][.,]?\s*[IVXLl1n]+[.,]?\s*)?[A-Za-z]\s?\d?$/i },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      /* An identity tokenFix, for what declaring one switches on: a token printed alike in two scans or more, three times
+         or more, is a word of the book and is not "repaired". Without it the single-confusion repair made every Neva
+         Nova (45 times; all nine scans print Neva), the dictionary not knowing the river. */
+      tokenFix: (t) => t,
+      /* each volume: Toronto (primary), Google, the DLI; `starts` is the primary's leaf on which each chapter opens */
+      volumes: [
+        { witnesses: [
+            { url: "https://archive.org/download/empireofczarorob01custuoft/empireofczarorob01custuoft_djvu.xml", from: 35, to: 345, opt: { smallBody: [[79, 80], [278, 278]] } },
+            { url: "https://archive.org/download/empireczarorobs01custgoog/empireczarorobs01custgoog_djvu.xml", from: 34, to: 344, opt: { smallBody: [[78, 79], [277, 277]] } },
+            { url: "https://archive.org/download/india.history.resource.40120/40120_djvu.xml", from: 32, to: 342, opt: { smallBody: [[76, 77], [275, 275]] } },
+          ],
+          starts: [[35, 1], [41, 2], [59, 3], [83, 4], [95, 5], [131, 6], [147, 7], [162, 8], [176, 9], [197, 10],
+            [224, 11], [278, 12], [296, 13], [322, 14]] },
+        { witnesses: [
+            { url: "https://archive.org/download/empireofczarorob02custuoft/empireofczarorob02custuoft_djvu.xml", from: 15, to: 363, opt: { smallBody: [[265, 267], [359, 363]] } },
+            { url: "https://archive.org/download/empireczarorobs00custgoog/empireczarorobs00custgoog_djvu.xml", from: 14, to: 360, opt: { smallBody: [[262, 264], [356, 360]] } },
+            { url: "https://archive.org/download/india.history.resource.40121/40121_djvu.xml", from: 11, to: 359, opt: { smallBody: [[261, 263], [355, 359]] } },
+          ],
+          starts: [[15, 15], [53, 16], [70, 17], [105, 18], [151, 19], [183, 20], [215, 21], [243, 22], [265, 23],
+            [297, 24], [316, 25], [326, 26]] },
+        { witnesses: [
+            { url: "https://archive.org/download/empireofczarorob03custuoft/empireofczarorob03custuoft_djvu.xml", from: 15, to: 383, opt: { smallBody: [[65, 66], [68, 69], [302, 306], [375, 383]] } },
+            { url: "https://archive.org/download/empireczarorobs02custgoog/empireczarorobs02custgoog_djvu.xml", from: 13, to: 375, opt: { smallBody: [[63, 64], [66, 67], [294, 297], [367, 375]] } },
+            { url: "https://archive.org/download/india.history.resource.40122/40122_djvu.xml", from: 12, to: 374, opt: { smallBody: [[62, 63], [65, 66], [293, 297], [366, 374]] } },
+          ],
+          starts: [[15, 27], [48, 28], [72, 29], [120, 30], [142, 31], [176, 32], [194, 33], [223, 34], [256, 35],
+            [290, 36], [320, 37]] },
+      ],
+    },
+  },
+
   "marx-communist-manifesto": {
     title: "The Communist Manifesto",
     // the title page's own words (djvu p. 5)
@@ -48281,7 +48427,17 @@ async function fetchEnglish() {
   }
 
   if (BOOK.layout === "ocrvote") {
-    const got = await require("./ocr-vote.js").ocrVoteBook(BOOK, { id, cache: CACHE, force: FORCE, fetchText, fetchBuffer, log: (m) => console.log(m) });
+    /* A printing in SEVERAL VOLUMES, each scanned as its own file (Dec 2026, Custine's Empire of the Czar): the entry's
+       `ocr.volumes` lists, per volume, the witnesses and starts, and everything else of `ocr` is shared. Each volume
+       is voted on its own, cached in v<k>/, and the chapters are put end to end. */
+    const vote1 = (ocr, cache) => require("./ocr-vote.js").ocrVoteBook(Object.assign({}, BOOK, { ocr }), { id, cache, force: FORCE, fetchText, fetchBuffer, log: (m) => console.log(m) });
+    let got = [];
+    if (BOOK.ocr.volumes) {
+      for (let k = 0; k < BOOK.ocr.volumes.length; k++) {
+        console.log("  volume " + (k + 1) + ":");
+        got = got.concat(await vote1(Object.assign({}, BOOK.ocr, BOOK.ocr.volumes[k], { volumes: undefined }), path.join(CACHE, "v" + k)));
+      }
+    } else got = await vote1(BOOK.ocr, CACHE);
     correctGot(got).forEach((ch) => {
       if (ch.n < FROM || ch.n > TO) return;
       if (ch.html.length < (BOOK.minChars || 200))

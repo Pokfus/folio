@@ -3081,13 +3081,25 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   a `^` touching a letter (the DLI's ligature) instead of dropping it as a footnote mark, and `ocr.subs` adds confusions to
   `internalFix`. A drop capital the primary alone misreads must be mapped in the tokenFix: left to the vote, the other
   scans' word is inserted after the token before it — the last word of the previous chapter.
+- **Custine's *Empire of the Czar* (Dec 2026)** added options, every one opt-in and inert for the books above.
+  `ocr.volumes` is a list of per-volume `ocr` blocks (witnesses, leaf ranges, `starts`), voted one after another into
+  one chapter stream, each with its own cache folder `v<k>/`. In `opt`: `hyphenRun` makes a row after a line-end
+  hyphen a continuation (not verse, not a new paragraph) and splits a token the OCR fused across the break.
+  `argument` classes a chapter's printed argument (the caps or small-type rows after its head) as heads, and drops
+  them at the cut, except a head matching `keepHead` ("NOTE."). Under `argument`, `colRows` takes the column's edges
+  from full-height rows only, or a chapter-opening page loses its first words to the margin. `Hq` is the height
+  quantile (default 0.75; 0.5 here, or body rows were filed as footnotes). `smallBody` (per witness, leaf ranges)
+  marks pages whose small type is BODY (a ballad, a song, the author's notes, the appendices): there the notes start
+  only at a row opening with * † ‡ §. `markNote` accepts a marked note of three rows or fewer at the foot.
+  `signature` drops a gathering mark ("VOL. I. C", "D 4") in the foot row. An identity `tokenFix` (`(t) => t`)
+  switches on the frequent-token protection alone, without which `mkFixer` made Neva "Nova" 45 times.
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 
 Re-run after touching: `node .claude/fetch-book.js xunzi`, `node .claude/fetch-book.js mozi` and
-`node .claude/fetch-book.js ibn-battuta-travels` (cached; the output should be byte-identical to the committed files —
+`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` (cached; the output should be byte-identical to the committed files —
 see the Xunzi note above), check that every `refix`
-fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters", "18 row(s) of asterisks", and `node .claude/book-audit.js`.
+fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters" / "37 chapters" (14 + 12 + 11 over the three volumes), "18 row(s) of asterisks", and `node .claude/book-audit.js`.
 
 
 ## `prep: "ebbinghaus"` — a report of experiments: tables, formulas, numbered sections (Nov 2026, Ebbinghaus's Memory)

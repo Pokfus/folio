@@ -2993,6 +2993,32 @@
    "offIn": [
     ["Tao", [5], "the only Tao in this chapter is in the name Shen Tao (Shen Dao), one of the twelve philosophers Xunzi attacks — not the Way"]
    ]
+  },
+  "custine-empire-of-the-czar": {
+   "off": [
+    ["Providence", "the divine Providence of the traveller's reflections — not the city in Rhode Island"],
+    ["Colossus_of_Rhodes", "'colossus' as a figure for the Russian empire — not the statue"],
+    ["Tin", "Fouquier-Tinville, the Revolution's public prosecutor, split across a line — not the metal"],
+    ["Boreal", "the boreal (northern) sky and climate as an adjective — not the forest term"],
+    ["Bird", "the Bird Mountain of the Moscow passage — not the animal class"],
+    ["Horse", "the Master of the Horse, a court office — not the animal"],
+    ["Prodigium", "'prodigy' in the ordinary sense — not the Roman omen"],
+    ["Academy", "the Academy of Painting (of Arts) at St Petersburg — not Plato's school"],
+    ["Arabian_Peninsula", "the Arabian Nights, the tales — not the peninsula"],
+    ["Ancient_Greek_religion", "'the Greek religion' is Russian Orthodoxy, the Greek church — not the pagan religion"],
+    ["St._Paul", "the apostle Paul — not the city in Minnesota"],
+    ["Nassau", "the Duke of Nassau, a German prince — not the capital of the Bahamas"],
+    ["Julius_Caesar", "'Caesar' as the title of an emperor — not Julius Caesar"],
+    ["House_of_Medici", "the Venus de' Medici, the statue — not the family"],
+    ["Council", "the Council of Trent and councils of the church — not the glossary's council"],
+    ["Vatican_City", "the Holy See and the papal court of 1839 — the state of Vatican City dates from 1929"],
+    ["Mongolia", "the Mongols and their yoke over medieval Russia — not the modern country"],
+    ["Greek_altar", "the altar of an Orthodox (Greek) church — not an altar of ancient Greece"]
+   ],
+   "offIn": [
+    ["Latin", [5], "the only Latin in this chapter is the Latin cross of a church's plan — not the language"],
+    ["Turkey", [11], "a Turkey carpet — not the country"]
+   ]
   }
  },
  "doubtful": {
