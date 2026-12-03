@@ -19266,6 +19266,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 45,
       total: 45,
+      /* the first edition's six plates, three to a volume, back where it bound them (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
     },
     {
       id: "washington-up-from-slavery",

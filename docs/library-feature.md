@@ -1425,6 +1425,13 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   The plate prints no title or number, so label and caption are empty. No `pageWidth`: a folding plate wider than
   the page is drawn across the measure. Chosen over Candide (Klee's 26 decorative pictures, which the text never
   names); Freud, Pavlov, Thorndike, Franklin and James have no cropped pictures on Commons.
+  *Uncle Tom's Cabin* (Stowe, Dec 2026; 6 plates — the full-page plates of the 1852 first edition, three to a
+  volume, in chapters V, XII, XVII, XXII, XXXIV and XXXVII). The Commons files are cut from the very scans Wikisource
+  proofreads (Volume I by Wikisource, Volume II from the same Internet Archive copy). Each plate is a leaf bound after
+  the page its caption names ("Page 62."), read on the scans, and an independent copy of the edition (IA
+  `uncletomscabin01/02stowrich`) has its plate leaves at the same six places. It added a printed CAPTION with no label:
+  the plates are unnumbered, so `label` is "" and `cap` is the line printed under the plate, without its page
+  reference. No `pageWidth`: printed sideways, each fills its page.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.

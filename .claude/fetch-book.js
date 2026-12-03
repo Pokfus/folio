@@ -26649,7 +26649,9 @@ const BOOKS = {
         "Volume II chapters XIX–XLV. The chapter titles are the book's own. Its dialect speech is Stowe's " +
         "rendering of how her characters talked, and its language about race is that of 1852, including a slur " +
         "put in the mouths of slaveholders and traders, and ideas about race that the book shares with its time. " +
-        "Not included: the title pages, the tables of contents and the illustrations. Another printing of " +
+        "The edition's six full-page plates stand where its binder set them, each with the line printed " +
+        "under it, from scans on Wikimedia Commons. Not included: the title pages and " +
+        "the tables of contents. Another printing of " +
         "1852 opens on a short preface by Stowe; the scan of this one has none, and it is not included.",
     ],
     parts: [
