@@ -35,12 +35,12 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1484", released: "2026-12-03T05:47Z" };
+window.FOLIO_VERSION = { v: "1.1485", released: "2026-12-03T05:50Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 19 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 20 new books; battle overviews",
     items: [
       "Sorted by date, the Library now gives <b>every century BCE its own section</b>, as it already did for every century CE.",
       "In the Library, a text whose author is not known now names its author as <b>Unknown</b> rather than Anonymous.",
@@ -55,6 +55,7 @@ window.CHANGELOG = [
       "Dates on <b>82 Ancient Egypt cards</b> now cite their sources, and dates no source backs are removed.",
       "Leo Tolstoy's <b>War and Peace</b>, in Louise and Aylmer Maude's translation, joins the Library.",
       "Gandhi's <b>Hind Swaraj</b>, in his own English translation of 1910, joins the Library.",
+      "Harriet Jacobs's <b>Incidents in the Life of a Slave Girl</b>, in its first edition of 1861, joins the Library.",
       "Josephus's <b>Jewish War</b> and <b>Antiquities of the Jews</b> join the Library, in William Whiston's translation of 1737 with his notes.",
       "Edward Gibbon's <b>Decline and Fall of the Roman Empire</b>, all six volumes in Milman's edition with its notes, joins the Library.",
       "<b>Ashoka's edicts</b> join the Library: 81 inscriptions in E. Hultzsch's 1925 translation, read off scans of the printing.",
