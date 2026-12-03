@@ -669,6 +669,18 @@ book added later will meet the same traps.
   back by two `reFixes`. Timoleon opens on a chapter 0 (Plutarch's preface) in both columns. Checked: word counts
   against the source within 0.003 % (English) and exact (Greek). The order is the printed editions', not Plutarch's
   (the Pericles calls itself his tenth book), and the front matter says so.
+  `diogenes-laertius-lives` (~1.1 MB English, ~0.75 MB Greek, **83 chapters** — the eighty-two Lives and Book I's
+  prologue — **914 notes**, original **Greek**; R. D. Hicks's two-volume Loeb, 1925, both columns from Perseus's TEI
+  `tlg0004.tlg001`, one file per language; parts are the ten Books). Dec 2026. Perseus encodes the whole work as
+  book → chapter (a Life; the prologue is `n="prol"`) → section, so a Folio chapter is one Life read out of the one
+  file (`teiChapter`, `teiChapterOf`) and the columns **pair on the SECTION numbers, which run on through each Book**
+  (1,211 a side, none unmatched — `check-pairing`). Hicks's paragraphs are the Loeb's (several per section), so no
+  `joinParagraphs`. Three `reFixes`: a `</note >` at 7.64 that made a note swallow the next sentence and note, an
+  `</emph >` in a note at 1.8, and a `<p>` opened and closed inside the verse of 1.97. The notes on eight chapter
+  HEADS (Diels's doxographical parallels) stand outside every section and are not read; the front matter says so.
+  25 emendations (scan slips, lost hyphens with the hyphenated form elsewhere in the book as witness, two stray `>`,
+  a missing full stop).
+  Licence: the publication date alone (1925) plus Perseus's CC BY-SA; no death year is claimed for Hicks.
   `pausanias-description-of-greece` (~1.6 MB English, ~1.4 MB Greek, all ten books, **811 notes**, original
   **Greek** — W. H. S. Jones's Loeb translation, Volume II with H. A. Ormerod, 1918–1935, beside Spiro's Teubner
   text of 1903, both from Perseus; `layout: "chaptered"`, Herodotus's). Paired on the CHAPTER: 357 on each side,

@@ -3487,6 +3487,49 @@ Re-run after touching: `node .claude/fetch-book.js gandhi-hind-swaraj --force` (
 paragraph opening lower-case except the Appendices' "(Within recent years.)", no paragraph holding two speakers, then
 `node .claude/book-emend.js --apply gandhi-hind-swaraj`.
 
+## `layout: "whiston"` — Whiston's Josephus, one Gutenberg HTML file per work (Dec 2026, the Jewish War and the Antiquities)
+
+Wikisource has no transcription of Whiston's War, and its "The Antiquities of the Jews" is a set of empty book pages, so
+both are Project Gutenberg's (2850 and 2848, from PGLAF's mirror: gutenberg.org was down for maintenance). One producer
+made both files, so `extractWhiston` reads them both; the entry's `whiston` block holds the regexes that differ (`preface`,
+`book`, `chapter`, `notes`, `end`) and the counts it checks (`tocs`, `unclosed`). What it settled:
+- **A tab is a Book of Josephus**, the Preface heading tab 1 (in the Greek it is the opening of Book I); the Book heads are
+  checked as a run I..N and the Book's own summary is the tab's first, italic paragraph.
+- **A chapter head is the City of God's form**, `<p><span class="bk-n">N</span> <b>summary</b></p>`: the War's `<h2>` numeral
+  plus a `<pre>` summary, the Antiquities' one `<h3>` (Book XVI ch. 3 split over two `<h3>`s); numerals checked 1..N per Book
+  (the War prints "CHAPTER V." twice). The section numbers ("1. …") stay as printed text.
+- **A note is keyed by its "return" link** (which names its marker's id), not its anchor — the War's Book VII note 1 has
+  none — and renumbered per tab in citing order. A `foot` block with no number continues the note before it (War III.7);
+  four Antiquities notes open a bracket the transcription never closes (`unclosed`, listed).
+- **The Antiquities prints Book VIII's contents a second time inside the text**: an `<h3>` and sixteen `toc` lines, dropped
+  (`tocs: 17`). Its file declares ISO-8859-1 and is UTF-8 ("Cæsar").
+
+Re-run after touching: `node .claude/fetch-book.js josephus-jewish-war` and `josephus-antiquities` (cached as `en-page.html`);
+check "7 Books, 110 chapter heads, 196 notes (196 markers, 1 note(s) run on …)" and "20 Books, 256 chapter heads, 592 notes
+(592 markers, 0 …); 17 contents line(s)", no warnings.
+
+## `dropFreedImg` and `unwrapDivClass` — an illustrated science book in small type (Dec 2026, The Descent of Man)
+
+Wikisource's validated transcription of the second edition (`Index:Descent of Man 1875.djvu`, Appleton's 1875 reprint),
+one wiki page per chapter as the Origin. Two things the shared extractor could not read, each a new per-book option:
+- **`dropFreedImg: true`** — 78 woodcuts, set where the engraving interrupted the page, mid-sentence as often as not.
+  Most are `{{FreedImg}}` (a `wst-freedimg` div or span holding picture AND printed caption); the rest a `<figure>`
+  (`dropFigures`, declared beside it) with the caption in a centred block under it, or two captions in a
+  `{{RunningHeader}}` row. The pass removes the wrapper, and any `wst-center` / `wst-block-center` / `wst-rh` block whose
+  text opens on "Fig.", balanced; where the text after it opens in lower case it rejoins the sentence across the gap,
+  closing or opening the paragraph so the HTML stays balanced whether each side was a `<p>` or a loose run. 69 of 78
+  go this way; the other nine (an unexpanded `{{centerFig}}`, captions typed into the paragraph, lettered legends) and
+  the paragraph ends they leave are `fixes` rows.
+- **`unwrapDivClass: /class regex/`** — `unwrapDivs`' sibling keyed on the div's `class` (same function,
+  `unwrapStyledDivs(h, rx, warn, "class")`): the edition's small-type supplements are `wst-smaller-block` divs, one per
+  scan page, which the generic div pass set as quotations opening and closing at every page foot.
+Also: each chapter's head (five shapes, some unclosed) is taken by one `^`-anchored `reFixes` row up to Darwin's
+argument, which is set as `bk-head` like the Origin's; the inner section heads, Huxley's appended note's title, and the
+two flattened tables (the Sandwich Islands censuses, the Lepidoptera reared) are rows too.
+
+Re-run after touching: `node .claude/fetch-book.js darwin-descent-of-man --force` (22 requests), check every row fires,
+69 figures dropped, no paragraph opening lower-case, then `node .claude/book-emend.js --apply darwin-descent-of-man`.
+
 ## The `hultzsch` layout — the translations of a corpus, read off four OCRs and voted (Dec 2026, the Inscriptions of Asoka)
 
 Hultzsch's *Inscriptions of Asoka* (1925) prints each edict site by site: a head, the text in Devanagari or Kharoshthi,
@@ -3531,3 +3574,93 @@ Columbus and Cabot, 985–1503* (Scribner's, 1906), whose Journal is Markham's t
 
 Re-run after touching: `node .claude/fetch-book.js columbus-journal` (cached), check "9 tabs, 192 date heads, 325 notes
 (325 markers), 3 transcriber's correction(s) taken, 34 fraction(s), 169 printed page mark(s) removed" and no warnings.
+
+## `teiChapter` — one chapter division of one TEI file, per Folio chapter (Dec 2026, Diogenes Laertius)
+
+- **`teiChapter: (n) => ({ b, c })`** (BOOK and/or `original`, with `perChapter`) — Folio chapter `n` is the
+  `chapter` division `c` of the numbered `book` division `b` (`teiChapterOf`, which throws when it is missing). The
+  whole file is fetched and cached ONCE per side (`en-tei.xml` / `tei.xml`, held in `teiWholeMemo`), and the English
+  is put through `correctRaw` once before slicing, so a `reFixes` row reports its real hit count rather than one per
+  chapter. Before it, `perChapter` cached one copy of the file per chapter.
+- **`minChars`** (BOOK) — the floor under which an English chapter "came back short" (default 200); Diogenes's
+  Cebes is two sentences. `teiSections` also takes `minBody` (passed as 100 by the `teiChapter` paths), the size
+  under which a slice is taken to have no `<body>` (default 500).
+- Defaults leave every shipped book's output unchanged. Re-run after touching: `node .claude/fetch-book.js
+  diogenes-laertius-lives`, then `node .claude/check-pairing.js` (no row for the book).
+
+## The `gibbon` layout — six volumes in one Gutenberg HTML file, notes told apart by their brackets (Dec 2026, the Decline and Fall)
+
+Wikisource's Bury edition is complete for Volume I only (the rest at 1/4–2/4) and its Oxford edition for thirteen chapters,
+so the text is Project Gutenberg 25717, Widger's one-file assembly of ebooks 731–736 (David Reed's transcription of Milman's
+edition, revised 1845), `url` on PGLAF's mirror. `extractGibbon` and `gibbonLift` read it. What it settled:
+- **The "Parts" are the transcriber's**: every chapter is cut into Part I, II… each its own `<div class="chapter">` under a
+  repeated head. They are joined (a run I..N per chapter, chapters I..LXXI); the empty "Introduction" and "VOLUME …"
+  divisions are dropped, checked empty. The four prefaces are found by their heads (`front`). Sections 1–4 are the prefaces,
+  5–75 chapters I–LXXI.
+- **Gibbon's printed argument** stands under the short head as a `p.letter`, a `<pre>` or (chapter I) an `<h3>` and a
+  `p.letter`; it opens the chapter as a `bk-head`, and the tab is its first clause (`titleOf`, transcribed, small words
+  lower-cased; "Chosroes on Nushirvan" → "or", the book's own form everywhere else).
+- **A note ends where its brackets close, not where its markup does.** A note is a `p.foot` opening "<key> (return)" and
+  "[" (its anchor paragraph is taken first; the anchor can sit inside the previous note's paragraph, and once the label is
+  "611] (return)"). It runs on through further `p.foot`s, `<pre>` verses and — while the bracket is still open — plain
+  paragraphs (32: Milman's numbered lists, a quoted verse). After the "]": nothing; a stray "?"; a duplicate labelled
+  "[Footnote 16:" (dropped); text ending on an unmatched "]" (an editor's comment run on, or a stray "109]" — kept in
+  the note); otherwise the next sentence of Gibbon's text, run into the note's paragraph (13), put back as a paragraph —
+  checked against Reed's note-less transcription (ebook 890), which starts a paragraph at each. One note cites a note
+  (Milman's 1981 on Gibbon's 198): spliced in, in brackets. Two `p.foot`s with no return line and no marker anywhere are
+  kept with the note before them. Keys ("1a", "5911") are renumbered from 1 per chapter.
+- **Editors' notes run into the text** (`gibbonLift`): a paragraph that is one bracketed note signed "—G." / "—M."
+  (2), an inline "* Note: … —M." (1), and the three spans of `lift` (Guizot's essay on ancient intolerance in XV,
+  Milman's Nibelungen note across Parts II–III of XXXIV, Milman's list of books at the head of XLIV), each lifted to a
+  note whose marker stands at the cut, the markers the span carried moved in front of it, the chapter renumbered. Found
+  by listing every text paragraph holding "Note:", "—M.", "—G." or "—W.", or opening on "[": what is left are
+  Gibbon's marginal dates ("[A. D. 665-689.]", chapter LI). The transcriber's "[See The Pantheon: …]" picture lines go.
+- Also: small capitals written as capitals, HTML comments dropped (one split "<!-- Not --> <!-- e -->" left a paragraph),
+  five paragraphs broken at a page turn joined (a lower-case opening after a paragraph with no stop; two wrapped in a
+  stray `<b>`).
+
+Re-run after touching: `node .claude/fetch-book.js gibbon-decline-and-fall` (cached), check "75 sections from 296
+transcriber's parts; 73 printed head(s); 8548 notes (8547 markers … 13 paragraph(s) of text put back out of a note, 3 + 2 + 1
+editor's note(s) lifted out of the text" and no warnings; the book file reports 8553 notes.
+
+## The Kojiki — a plain scan-backed transclusion, heads with notes kept (Dec 2026, Chamberlain 1882)
+
+`Kojiki (Chamberlain, 1882)` on Wikisource is the validated, transcluded `Index:Kojiki by Chamberlain.djvu`, one subpage per
+section, so the entry needs no layout: chapter 1 is `/Preface`, chapters 2–181 are `/Section 1`–`/Section 180`, titled from
+the contents (`KOJIKI_SECTIONS`, the dittoes written out), in the work's three volumes (`parts`). Chamberlain's ~2,300 notes
+go to the notes fold by the default path; his Latin passages are his translation and stay. Not taken: his Introduction and
+the two appendices. Its `reFixes`:
+- Every section opens on its centred head "[Sect. IV.—…]": dropped where it carries no note (174), and **kept as a
+  `bk-head` where Chamberlain hung a note on it** (six sections, the three "Vol." heads and "PREFACE.") — the Freud rule,
+  since a dropped head takes its marker with it and `wireFootnotes` then pairs every later marker with the wrong note.
+  The drop row is not anchored at the chapter's start: in section CXIX the head stands under "Vol. III.".
+- Section CXXXII opens on a bare run, and four songs (XXV ×2, CLIII, CLX) are bare text in their block: `<p>` rows.
+  Checked by counting `<p>` against `</p>` and markers against notes in every chapter.
+
+Re-run after touching: `node .claude/fetch-book.js kojiki --force` (181 fetches), check 181 chapters, 2,324 notes and the
+balance above, then `node .claude/book-emend.js --apply kojiki`.
+
+## `prep: "smith"` — a DP file with every note at the end, reshaped into the `pgchapters` form (Dec 2026, The Wealth of Nations)
+
+Gutenberg ebook 38194 is Distributed Proofreaders' transcription of T. Nelson and Sons' one-volume printing (1852). It was
+chosen over the better-known ebook 3300, which names no printing and carries none of the notes. Wikisource was not
+checked because its API was rate-limiting the session. The file was fetched from `gutenberg.pglaf.org`, as
+www.gutenberg.org was down for maintenance. `smithPrep` rewrites it for `extractPgChapters`, and every count throws on a
+mismatch:
+- **36 divisions**: the Introduction and Plan, 32 `CHAP.` heads (one printed "CHAP II." without the stop), the
+  Introductions to Books II and IV, and the Appendix to Book IV. The transcription heads the Appendix "INDEX." under an
+  anchor named APPENDIX, which is a slip. Each division gets a `<hr class="chap">` and a sequential `<h3 class="won">`
+  numeral (`chapterHead`). The Appendix has no title `<h4>`, so it is given one; otherwise its first table caption
+  would be taken as the title and dropped.
+- **A Book's `<h2>` and descriptive `<h4>`** become one head line at the top of the Book's first division.
+- **The 80 notes** sit in one FOOTNOTES division and run 1–80. The first five are cited from the Life and from
+  Garnier's View, which are not imported, and are dropped (counted). The rest go to the foot of their marker's
+  division. Note 26 is cited from four rows of the Windsor wheat table.
+- A part printed as two `<h4>`s ("PART I." over an italic title) is joined (9 of them). Capitals become title case. A
+  typed fraction becomes ⁵⁄₁₁. The `ft30` brace pictures go (2).
+- Page marks fall INSIDE words in this file ("sil[Pg 121]ver"), so they are removed with nothing put in their place, as
+  `pgchapters` already does.
+
+Re-run after touching: `node .claude/fetch-book.js smith-wealth-of-nations` (reads the cache; check "36 divisions, 75
+notes (78 markers …), 53 head(s) inside a chapter, 13 table(s) kept … 403 printed page mark(s)" and no warnings). The
+shipped words (379,230) should stay close to ebook 3300's ~383,500, which includes Gutenberg's licence.

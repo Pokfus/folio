@@ -13525,6 +13525,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      first taken here was Ibn Battuta's, placed the same day): this deep teal stands 13.0 from its nearest, Ptahhotep,
      and reads 8.07:1 on the tightest light paper. */
   "Mohandas K. Gandhi": "#003348",
+  /* Dec 2026, adding Whiston's Jewish War and Antiquities: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85,
+     4.5:1 on all forty-three light papers, papers-2 and cards in styles.css), with the Euripides test: the books read
+     beside Josephus (Tacitus, Suetonius, Cassius Dio, Livy, Polybius, Diodorus, Plutarch, Herodotus and the King James
+     Bible) held 25 or more off — the unconstrained best, a plum, stood 13.0 from Tacitus. This deep teal stands 11.4
+     from its nearest, Jefferson, and 32.7 from the nearest companion, Cassius Dio; 4.52:1 on the tightest light paper. */
+  "Flavius Josephus": "#275D5A",
   /* Dec 2026, adding Hultzsch's Inscriptions of Asoka: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1
      on all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 102 inks
      above (the olive first taken here was Ibn Battuta's, placed the same day): this mulberry, 13.0 from Tacitus, 4.68:1
@@ -13536,6 +13542,25 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      rose first taken here stood beside Ashoka's mulberry, placed the same day): this deep plum stands 11.9 from its
      nearest and reads 9.78:1 on the tightest light paper. */
   "Christopher Columbus": "#3B083F",
+  /* Dec 2026: searched over the band again, held to 4.5:1 on the tightest light paper (#DAD8CF): this slate
+     violet stands 13.5 (CIELAB) from its nearest row and reads 4.79:1. */
+  "Diogenes Laertius": "#545494",
+  /* Dec 2026, adding the Decline and Fall: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 105 inks above.
+     THE EURIPIDES TEST: held 19 or more from the books read beside it (Tacitus, Livy, Suetonius, Cassius Dio, Plutarch,
+     Polybius, Augustus, Jerome, Augustine, Voltaire, Rousseau, Kant …) — the first pick, a rose, stood 13.0 from
+     Tacitus — the best is this deep blue, 11.2 from Herodotus, and reads 5.23:1 on the tightest light paper. */
+  "Edward Gibbon": "#0045A8",
+  /* Dec 2026, adding the Kojiki: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 106 inks above (the
+     mulberry first taken here was Ashoka's, placed the same day): this blue stands 12.5 from its nearest, Luo
+     Guanzhong, and reads 4.52:1 on the tightest light paper. */
+  "Ō no Yasumaro": "#0048CC",
+  /* Dec 2026, adding The Wealth of Nations: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 108 inks above
+     (the dusky rose first taken here was Ashoka's, placed the same day): this deep wine stands 12.4 from its nearest,
+     Wu Cheng'en, and reads 7.13:1 on the tightest light paper. */
+  "Adam Smith": "#720039",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -14061,6 +14086,52 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 21, label: "Demetrius and Antony" },
         { n: 22, label: "Dion and Brutus" },
         { n: 23, label: "The single Lives" },
+      ],
+    },
+    {
+      id: "diogenes-laertius-lives",
+      title: "Lives of Eminent Philosophers",
+      author: "Diogenes Laertius",
+      added: "2026-12-03",
+      written: "early 3rd century CE",
+      // files just before Cassius Dio (229): usually dated to the first half of the century
+      year: 225,
+      tradition: "Greece",
+      form: "Philosophy",
+      translator: "R. D. Hicks",
+      edition: "Loeb Classical Library, Harvard University Press and William Heinemann, 1925",
+      /* Two layers on both columns, the Plutarch position: both Perseus files name Hicks's two-volume
+         Loeb of 1925 as their source, and the Greek is the text he printed facing his translation. The
+         ground is the publication date alone. See .claude/fetch-book.js. */
+      rights:
+        "Two layers, both stated. R. D. Hicks's translation, and the Greek text printed beside it in the " +
+        "same edition, were published in two volumes of the Loeb Classical Library in 1925 — before 1929 — " +
+        "so their copyright has expired in the United States. The digital editions both columns are taken " +
+        "from are prepared by the Perseus Digital Library at Tufts University and are released under a " +
+        "Creative Commons Attribution-ShareAlike 4.0 International licence. (Pamela Mensch's translation " +
+        "of 2018 is still in copyright and is not used here.)",
+      sourceName: "Perseus Digital Library",
+      sourceUrl: "https://scaife.perseus.org/library/urn:cts:greekLit:tlg0004.tlg001/",
+      /* Both columns come from one publisher's encoding of one edition and pair on its section numbers,
+         which run on through each Book (1,211 on each side). */
+      origLang: "grc",
+      origName: "Greek",
+      chapterWord: "Life",
+      chapterWordPlural: "Lives",
+      // eighty-two Lives and Book I's prologue
+      count: 83,
+      total: 83,
+      parts: [
+        { n: 1, label: "Book I", note: "The prologue and the Sages" },
+        { n: 2, label: "Book II", note: "The Ionians, Socrates and the Socratics" },
+        { n: 3, label: "Book III", note: "Plato" },
+        { n: 4, label: "Book IV", note: "The Academy" },
+        { n: 5, label: "Book V", note: "Aristotle and the Peripatetics" },
+        { n: 6, label: "Book VI", note: "The Cynics" },
+        { n: 7, label: "Book VII", note: "The Stoics" },
+        { n: 8, label: "Book VIII", note: "Pythagoras and the Pythagoreans" },
+        { n: 9, label: "Book IX", note: "Heraclitus, the Eleatics, the atomists and the Sceptics" },
+        { n: 10, label: "Book X", note: "Epicurus" },
       ],
     },
     {
@@ -18561,6 +18632,48 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       glossOffIn: { Netherlands: [2, 14] },
     },
     {
+      id: "darwin-descent-of-man",
+      title: "The Descent of Man",
+      subtitle: "And Selection in Relation to Sex",
+      author: "Charles Darwin",
+      written: "1871",
+      year: 1871,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Science",
+      /* NO `translator`: written in English, like the Origin of Species. */
+      edition: "The second edition, revised and augmented (1874), in the New York reprint of D. Appleton, 1875",
+      /* No limit to state: printed in 1871 and 1874, its author dead since 1882. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Charles Darwin published The Descent of Man in London in 1871 and a " +
+        "revised second edition in 1874, and died in 1882, so the book has never been in copyright anywhere " +
+        "since. The text is the validated Wikisource transcription of the second edition, from a scan of " +
+        "its 1875 New York reprint.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Descent_of_Man_(Darwin)",
+      /* NO `origLang`: the book is English. Twenty-two sections — Darwin's Introduction and his twenty-one
+         chapters — so a tab's number runs one ahead of the chapter's, whose Roman numeral opens each title
+         (the Origin of Species' arrangement). No `parts`: Darwin's three Parts are named in the front matter. */
+      chapterWord: "Section",
+      count: 22,
+      total: 22,
+      /* The glossary sweep's wrong links (Dec 2026). PEOPLE who share a name with a term: Pallas is Peter
+         Simon Pallas the naturalist, Wolf the animal painter Joseph Wolf, Hermann Muller the botanist, Maine
+         Sir Henry Maine the jurist, Cambridge the Rev. O. P. Cambridge, York Minster a Fuegian on the Beagle;
+         a Colonel and an Ambassador are titles. GENUS NAMES: Corvus, Apis, Draco, Testudo, Ardea, Penelope,
+         Cebus Apella and "Ant." (Antilope). ORDINARY WORDS and names inside names: turkey-cocks, the Gold
+         pheasant, the Venus de' Medici, the "Bengali baboos", the "Semitic stock", the Ionian Islands, the
+         Guinea coast and the Palestine of 1871 (not the modern states), and "Birds" in a chapter's argument.
+         The Anglo-Saxons of Section 20 are right; the "Anglo-Saxon emigration to the west" of Section 6 is
+         the nineteenth century's, so that key is off there only. What stays is right in place: Lubbock,
+         Galton, Agassiz, Herbert Spencer, sexual selection, the genus Homo, and Darwin's countries and seas. */
+      glossOff: ["Marcus_Antonius_Pallas", "Wolf", "Hermann_M\u00fcller_(politician)", "Maine", "Cambridge", "York",
+        "Colonel", "Ambassador", "Corvus_(boarding_device)", "Apis_(deity)", "Draco", "Testudo_formation", "Ardea",
+        "Penelope", "Apella", "Ant", "Turkey", "Gold", "House_of_Medici", "Bengali_language", "Semitic_languages",
+        "Ionians", "Guinea", "State_of_Palestine", "Bird"],
+      glossOffIn: { "Anglo-Saxon_England": [6] },
+    },
+    {
       id: "darwin-voyage-of-the-beagle",
       title: "The Voyage of the Beagle",
       author: "Charles Darwin",
@@ -19468,6 +19581,157 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 21,
       total: 21,
+    },
+    {
+      id: "josephus-jewish-war",
+      title: "The Jewish War",
+      subtitle: "The Wars of the Jews, or the History of the Destruction of Jerusalem",
+      author: "Flavius Josephus",
+      /* between Vespasian's dedication of the Temple of Peace in 75, which Book VII describes, and his death in 79 */
+      written: "75–79 CE",
+      year: 75,
+      added: "2026-12-03",
+      tradition: "Rome",
+      form: "History",
+      translator: "William Whiston",
+      edition: "The Genuine Works of Flavius Josephus, the Jewish Historian, translated by William Whiston, London, 1737",
+      /* Whiston 1737, d. 1752; Gutenberg 2850's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Josephus wrote the Jewish War in Greek in the first century, and William Whiston's translation " +
+        "was published in London in 1737; Whiston died in 1752. The text is Project Gutenberg's transcription, with " +
+        "Whiston's notes.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/2850",
+      /* NO `origLang`: no Greek is shipped. Seven Books, the Preface heading the first. */
+      chapterWord: "Book",
+      count: 7,
+      total: 7,
+    },
+    {
+      id: "josephus-antiquities",
+      title: "Antiquities of the Jews",
+      subtitle: "From the Creation to the Eve of the Revolt",
+      author: "Flavius Josephus",
+      /* finished in Domitian's thirteenth year, when he was fifty-six (Antiquities 20.267) */
+      written: "93–94 CE",
+      year: 93,
+      added: "2026-12-03",
+      tradition: "Rome",
+      form: "History",
+      translator: "William Whiston",
+      edition: "The Genuine Works of Flavius Josephus, the Jewish Historian, translated by William Whiston, London, 1737",
+      /* Whiston 1737, d. 1752; Gutenberg 2848's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Josephus finished the Antiquities in Greek in 93 or 94 CE, and William Whiston's translation " +
+        "was published in London in 1737; Whiston died in 1752. The text is Project Gutenberg's transcription, with " +
+        "Whiston's notes.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/2848",
+      /* NO `origLang`. Twenty Books, the Preface heading the first. */
+      chapterWord: "Book",
+      count: 20,
+      total: 20,
+    },
+    {
+      id: "kojiki",
+      title: "Kojiki",
+      subtitle: "Records of Ancient Matters",
+      author: "Ō no Yasumaro",
+      written: "712 CE",
+      year: 712,
+      tradition: "Japan",
+      form: "History",
+      translator: "Basil Hall Chamberlain",
+      edition: "Kojiki, or Records of Ancient Matters, Transactions of the Asiatic Society of Japan, vol. X, supplement, Yokohama, 1882",
+      /* Ō no Yasumaro presented the work in 712; Chamberlain's translation was printed in 1882 and he died in 1935.
+         See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Ō no Yasumaro presented the Kojiki to the Empress Genmei in 712. Basil Hall Chamberlain's " +
+        "translation was printed at Yokohama in 1882 and Chamberlain died in 1935, so it is out of copyright in " +
+        "the United States and wherever the term is the author's life plus 70 or 80 years. The text is the " +
+        "validated Wikisource transcription of the 1882 printing. Chamberlain's introduction and his two " +
+        "appendices are not reproduced.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Kojiki_(Chamberlain,_1882)",
+      /* NO `origLang`: no Japanese text is shipped. Yasumaro's Preface and the 180 sections, in the three volumes
+         the work is printed in. */
+      parts: [
+        { n: 1, label: "Volume I", note: "The Preface and sections I–XLIII: the age of the gods" },
+        { n: 2, label: "Volume II", note: "Sections XLIV–CXVIII: Jim-mu to Ō-jin" },
+        { n: 3, label: "Volume III", note: "Sections CXIX–CLXXX: Nin-toku to Sui-ko" },
+      ],
+      /* "Chapter", not "Section": the reader prints it before the RUNNING number, which is one ahead of
+         Chamberlain's section numeral (the Preface is the first tab) — the Mahabharata's rule. */
+      chapterWord: "Chapter",
+      count: 181,
+      total: 181,
+    },
+    {
+      id: "gibbon-decline-and-fall",
+      title: "The History of the Decline and Fall of the Roman Empire",
+      author: "Edward Gibbon",
+      written: "1776–1788",
+      year: 1776,
+      tradition: "Enlightenment and revolution",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Milman's preface, June 1845
+      glossUntil: 1845,
+      /* NO `translator`: written in English. */
+      edition: "With notes by the Rev. H. H. Milman, the revised edition of 1845",
+      /* Gibbon d. 1794, Milman d. 1868; Gutenberg 25717 (ebooks 731–736). See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Edward Gibbon published The Decline and Fall of the Roman Empire between 1776 and " +
+        "1788 and died in 1794; Henry Hart Milman, whose edition of 1845 this is, died in 1868. The text is Project " +
+        "Gutenberg's transcription of that edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/25717",
+      /* NO `origLang`. Milman's preface, Gibbon's three prefaces and his seventy-one chapters, in the six volumes of
+         the transcription. */
+      chapterWord: "Section",
+      count: 75,
+      total: 75,
+      parts: [
+        { n: 1, label: "Volume I", note: "Prefaces; Chapters I–XV" },
+        { n: 2, label: "Volume II", note: "Chapters XVI–XXVI" },
+        { n: 3, label: "Volume III", note: "Chapters XXVII–XXXVIII" },
+        { n: 4, label: "Volume IV", note: "Chapters XXXIX–XLVIII" },
+        { n: 5, label: "Volume V", note: "Chapters XLIX–LVIII" },
+        { n: 6, label: "Volume VI", note: "Chapters LIX–LXXI" },
+      ],
+    },
+    {
+      id: "smith-wealth-of-nations",
+      title: "The Wealth of Nations",
+      subtitle: "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      author: "Adam Smith",
+      written: "1776",
+      year: 1776,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "T. Nelson and Sons, London and Edinburgh, 1852, complete in one volume",
+      /* No limit to state: published in 1776, its author dead since 1790, this printing of 1852. Gutenberg's
+         ebook 38194, not 3300, which names no printing and has none of the notes. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Adam Smith published The Wealth of Nations in London in 1776 and died in " +
+        "1790, and this printing was made in 1852, so the book has never been in copyright anywhere since. The " +
+        "text is Project Gutenberg's transcription of T. Nelson and Sons' one-volume edition of 1852.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/38194",
+      /* NO `origLang`: the book is English. Thirty-six sections — the Introduction and Plan of the Work, then
+         Smith's five Books as the parts, chapters numbered afresh in each (Books II and IV open with an
+         introduction, Book IV closes with its Appendix) — so each title opens with its chapter's numeral. */
+      chapterWord: "Section",
+      count: 36,
+      total: 36,
+      parts: [
+        { n: 1, label: "Book I", note: "The Introduction and Plan, and chapters I–XI — the division of labour, money, prices, wages, profit and rent" },
+        { n: 2, label: "Book II", note: "The Introduction and chapters I–V — stock: how capital is divided, saved, lent and employed" },
+        { n: 3, label: "Book III", note: "Chapters I–IV — the different progress of opulence in different nations: town and country in Europe after Rome" },
+        { n: 4, label: "Book IV", note: "The Introduction, chapters I–IX and the Appendix — the mercantile system, bounties, colonies, the French economists" },
+        { n: 5, label: "Book V", note: "Chapters I–III — the revenue of the sovereign: defence, justice, public works, education, taxes and public debts" },
+      ],
     },
   ];
   const BOOK_BY_ID = {};
@@ -29555,7 +29819,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function homeOnThisDayWire(root) {
     // a row opens its glossary term's popup (2026-12-03, on request — `cardTimelineTermKey`, as a card timeline's neighbour does); a card with no term opens the card
-    root.querySelectorAll(".home-otd .otd-row").forEach((b) => b.addEventListener("click", () => { if (b.dataset.k) openGlossWin(b.dataset.k, b); else route("card", { id: b.dataset.card }); }));
+    /* …and where the answer names no term (`Social War`, `Perseus`, `Theodora`: the term's key is a disambiguated
+       Wikipedia slug), the card's own Wikipedia article (the heavy `wiki`) is tried as a glossary key before
+       the row falls back to the card (2026-12-03, on a report — 27 dated cards were reached that way). */
+    root.querySelectorAll(".home-otd .otd-row").forEach((b) => b.addEventListener("click", () => {
+      if (b.dataset.k) { openGlossWin(b.dataset.k, b); return; }
+      const id = b.dataset.card;
+      ensureCardExtra(id).then(() => {
+        const c = cardById(id), w = c && typeof c.wiki === "string" ? c.wiki.trim().replace(/ /g, "_") : "";
+        if (w && !isDeckGlossKey(w) && w in window.GLOSSARY) { b.dataset.k = w; openGlossWin(w, b); }
+        else route("card", { id: id });
+      });
+    }));
   }
   function homeWeekHTML(trio) {
     const now = Date.now(), today = dayKey(now);
@@ -36138,7 +36413,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      other three facets are read off what the row already says. The choice is module-level, like the search
      box's query and for its reason: a way of looking at the shelf, kept while the reader moves about and
      gone on reload. */
-  const BOOK_TRADITIONS = ["Egypt and Mesopotamia", "Greece", "Rome", "China", "India", "Scripture and the Church",
+  const BOOK_TRADITIONS = ["Egypt and Mesopotamia", "Greece", "Rome", "China", "India", "Japan", "Scripture and the Church",
     "Medieval Europe", "Renaissance and early modern", "Enlightenment and revolution", "Modern science and thought"];
   const BOOK_FORMS = ["Epic and poetry", "History", "Philosophy", "Drama", "Law and politics", "Tales and fiction",
     "Scripture and religion", "Travel and memoir", "Science"];
@@ -36402,7 +36677,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        reached the repository, read off its git history — never typed from memory. The rows shelved before
        20 Nov 2026 have no `added`: the clone's history does not reach their arrival, so they are simply never
        "new". A new text's row gets `added` (`date -u +%F`) in the commit that shelves it. No dated row, no
-       banner. It stands under the page head on both layouts, above the desk and the tools. */
+       banner. It stands directly above the search box on both layouts (Dec 2026, on request: on the narrow
+       page it was over the desk) — under the head in the Reading room, under the desk on the Desk. */
     const newHTML = (() => {
       const dated = BOOKS.filter((b) => b.added);
       if (!dated.length) return "";
@@ -36663,8 +36939,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           </section>`;
         return `<div class="ld-top${hero && also ? "" : " solo"}">${hero}${also}</div>${figs}`;
       };
-      root.innerHTML = headHTML + newHTML +
-        `<div class="lib-desk" id="bkDesk">${deskHTML()}</div>` + toolsHTML +
+      root.innerHTML = headHTML +
+        `<div class="lib-desk" id="bkDesk">${deskHTML()}</div>` + newHTML + toolsHTML +
         `<div id="bkShelf">${shelfHTML(bookQuery)}</div>`;
       const desk = root.querySelector("#bkDesk"), list = root.querySelector("#bkShelf");
       /* HOLD a banner for its options — share it, or star it (Aug 2026, on request). Same gesture, same

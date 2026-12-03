@@ -395,6 +395,8 @@ claim; the date is the one the card states (a date before 1582 is the sources' J
 `availableCardIdSet`; the reader's studied cards are preferred, then shown oldest first. On a day no card claims
 (about 43 of 366 at the time of writing) the box is not drawn. Its link opens `#timeline/day-MM-DD`
 (`PAGES.timeline`), every card on that calendar day. A row opens the card's glossary term in its popup
-(`cardTimelineTermKey` → `openGlossWin`, as a card timeline's neighbour does; 2026-12-03, on request), and the card
-itself only when it has no term; each card's own timeline section links to its collection's
+(`cardTimelineTermKey` → `openGlossWin`, as a card timeline's neighbour does; 2026-12-03, on request); where the answer
+names no term, the card's heavy `wiki` title is tried as a glossary key on the click (`ensureCardExtra` first —
+Social War, Perseus, Theodora), and the card itself opens only when neither finds one (47 dated cards at
+2026-12-03, mostly `pea-`, `eep-` and `gga-`, have no term at all — e.g. `pea-076`, 3 December); each card's own timeline section links to its collection's
 `#timeline/<collection id>`.
