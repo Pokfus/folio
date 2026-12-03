@@ -33799,12 +33799,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        read as the parent of the siblings that may join it. */
     { label: "The Arts", slot: "collection-list-arts" },
     /* THERE IS NO "Special" SECTION (Oct 2026, on request: "put the three special collections in the shared
-       decks section … remove the special collections section entirely"). The three courses — Politics: East
-       Asia, The EU as an External Power, Gateway to Global Affairs — are filed "Special" in COLLECTION_SECTION
+       decks section … remove the special collections section entirely"). The courses — Gateway to Global Affairs
+       (Politics: East Asia and The EU as an External Power were removed on 2026-12-03) — are filed "Special" in COLLECTION_SECTION
        below, which is what keeps them out of History and gives the daily-study list its mark for them, and
        the Collections page draws them at the head of the Shared decks section (`specialCollections`). */
   ];
-  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts", pea: "Special", eep: "Special", gga: "Special" };
+  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts", gga: "Special" };
   const sectionOf = (id) => COLLECTION_SECTION[id] || COLLECTION_SECTIONS[0].label;
   /* WHAT KIND OF CARDS ARE IN HERE — one mark per SECTION, for the daily-study list (Sep 2026, on
      request: "in the active decks section, instead of their golden collection icons on the left, they
@@ -34514,30 +34514,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     egypt:    { bg: "#1F6F5C" }, // malachite (Ancient Egypt)
     ww2:      { bg: "#4A4038" }, // dark iron (The Second World War)
     japan:    { bg: "#8A2E5C" }, // kuwazome red-purple (Japan)
-    /* muted periwinkle (Politics: East Asia, the Special section) — MEASURED, like every hue above it.
-       Swept in CIELAB against all 26 hues on the shelf: it stands 22.0 from its nearest neighbour
-       (Psychology plum) against a TIGHTEST EXISTING PAIR of 12.9 (China vermilion vs Russia lacquer).
-       The unconstrained peak is a hot magenta at 31.5 and chroma 61, rejected on the register the
-       Psychology and Philosophy notes below already state twice — this shelf reads muted, and chroma 34
-       sits below its own median of 44. L 53 and contrast 4.0:1 against white, inside the shelf's 3.7-10.4
-       range. It takes the one family absent here, the blue-violet between Greece's Aegean and Rome's
-       imperial purple, without being either. NOT looked at on a screen yet — see the note below. */
-    pea:      { bg: "#7A7AB5" },
-    /* dusty rose (The EU as an External Power, the Special section) — MEASURED in CIELAB against the 39
-       hues now on the shelf, the language decks included: median nearest-neighbour 19.8, median chroma 42.
-       The apt colour was tried and refused: the EU's own blue is the most crowded quarter left, and the best
-       blue inside the band stands 16.9 from the United States' navy and from Greece's Aegean at density 7.
-       Swept inside the shelf's band (L 28-55, 3.7-10.4:1 against white, chroma at or under the median) with
-       the hot magenta and the olive-brass left out on the standing notes above, the best-separated region is
-       this rose: 19.7 from the Mandarin deck's red and 19.8 from Flags' mauve, density 8 (hues within 30),
-       L 53, chroma 36, 4.0:1 against white.
-       19.7 IS AT THE SHELF'S MEDIAN, NOT ABOVE IT, AND THAT IS A STATED TRADE on Philosophy's and France's
-       precedent. The best colour that is not a rose is an emerald, #0E906E, at 17.1 with density 5 — below
-       the median, and in the green quarter, which is already crowded. Looked at as a banner and as its 20%
-       wash beside Korea, Psychology, Flags, the Mandarin deck and Politics: East Asia: it reads as a pink
-       between the Mandarin deck's coral and Flags' mauve, and its wash sits near Korea's and Psychology's,
-       which is the cost of the number. */
-    eep:      { bg: "#B66684" },
     /* olive (Gateway to Global Affairs, a third course in the Special section) — MEASURED, like every
        hue above it. Swept in CIELAB (L 36-60, chroma 24-52, every hue angle) against the 39 hues on the
        shelf (before The EU as an External Power joined it), keeping only candidates whose contrast against white stays inside the shelf's 3.7-10.4 range:
@@ -35302,7 +35278,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     china: "2026-07-11", "col-8": "2026-07-20", "col-13": "2026-08-03", "col-40": "2026-08-07",
     "geo-us": "2026-08-15", "geo-world": "2026-08-28", psych: "2026-08-28", "geo-china": "2026-08-29",
     ww2: "2026-09-05", bio: "2026-09-05", "col-42": "2026-09-05", korea: "2026-09-06", "col-41": "2026-09-06",
-    japan: "2026-09-06", art: "2026-09-06", "geo-russia": "2026-09-14", pea: "2026-09-17", egypt: "2026-09-18",
+    japan: "2026-09-06", art: "2026-09-06", "geo-russia": "2026-09-14", egypt: "2026-09-18",
     flags: "2026-09-18", gga: "2026-10-10", "geo-india": "2026-10-30", "geo-states": "2026-11-19",
   };
   function fmtYmd(s) {
@@ -44295,11 +44271,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // `.claude/set-grc-names.js`. Spoken by a MODERN Greek voice (`el-GR`) — no device ships an ancient one.
   const ANSWER_NAME_LANGS = [["jp-", { tag: "ja-JP", label: "Japanese", cls: "ja" }], ["ko-", { tag: "ko-KR", label: "Korean", cls: "ko" }], ["ru-", { tag: "ru-RU", label: "Russian", cls: "ru" }], ["gr-", { tag: "el-GR", label: "Ancient Greek", cls: "grc" }]];
   const ANSWER_NAME_ZH = { tag: "zh-CN", label: "Chinese", cls: "zh" };
-  /* …AND A PREFIX THAT HOLDS MORE THAN ONE COUNTRY SAYS IT BY TAG (Oct 2026, on request: Politics: East Asia's
-     Japan terms showed a Chinese translation). `pea-` is a course on China, Japan and the Koreas, so the
-     prefix alone cannot name the language; a `pea-` card tagged `japan` keeps its Japanese in the same
-     `hanzi` / `pinyin` fields (kana and kanji, Hepburn) and takes the Japanese row. */
-  const ANSWER_NAME_TAGGED = [["pea-", "japan", ANSWER_NAME_LANGS[0][1]]];
+  /* …AND A PREFIX THAT HOLDS MORE THAN ONE COUNTRY SAYS IT BY TAG: [prefix, tag, language row]. Its one
+     entry was Politics: East Asia's (`pea-` tagged `japan` → Japanese); that collection was removed on
+     2026-12-03, so the table is empty and kept for the next mixed-country prefix. */
+  const ANSWER_NAME_TAGGED = [];
   function answerNameLang(c) {
     const id = String((c && c.id) || "");
     for (let i = 0; i < ANSWER_NAME_LANGS.length; i++) if (id.indexOf(ANSWER_NAME_LANGS[i][0]) === 0) return ANSWER_NAME_LANGS[i][1];
