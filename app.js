@@ -13426,6 +13426,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Aesop, none read beside Douglass; Jefferson stands 25.9 off, Darwin 36.8, Rousseau 41.9, the King James
      Bible 96.6. It reads 4.69:1 on the tightest light paper. */
   "Frederick Douglass": "#3F5A24",
+  /* Dec 2026, adding Incidents in the Life of a Slave Girl, measured as the rows above (CIE76 over L 12.3–47.8,
+     chroma 18–85, 4.5:1 on all forty-three distinct light papers, cards and second papers, 22 or more from the
+     fifteen light inks; a sweep of the cube at a step of 3, which now tops out at 12.1). THE EURIPIDES TEST: held 25
+     or more from Douglass, Franklin, Jefferson, Paine and Bradford, the sweep's best still stands: this deep plum,
+     12.1 from Augustus, 12.6 from Luther and 13.2 from Ebbinghaus, none read beside Jacobs; Paine stands 34.0
+     off, Franklin 52.2, Bradford 64.1, Jefferson 85.8, Douglass 92.1. It reads 5.92:1 on the tightest light paper. */
+  "Harriet Jacobs": "#810069",
   /* Nov 2026, adding Common Sense, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three distinct light papers, cards and second papers, 22 or more from the fifteen light inks; a sweep of
      the cube at a step of 3, which tops out at 14.0). THE EURIPIDES TEST: the sweep's best sit 13.7–14.0 from
@@ -13562,8 +13569,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (the dusky rose first taken here was Ashoka's, placed the same day): this deep wine stands 12.4 from its nearest,
      Wu Cheng'en, and reads 7.13:1 on the tightest light paper. */
   "Adam Smith": "#720039",
+  /* Dec 2026, adding Uncle Tom's Cabin: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 109 inks above. THE EURIPIDES
+     TEST: held 19 or more from Douglass, Lincoln, Jefferson, Tolstoy and Voltaire, read beside it, this dark slate stands
+     12.3 from its nearest and 23.7 from the nearest of those, and reads 6.95:1 on the tightest light paper. */
+  "Harriet Beecher Stowe": "#393651",
+  /* Dec 2026, adding Einhard's Life of Charlemagne: the same sweep (L 12.3–47.8, chroma 18–85, at least 4.5:1 on the
+     tightest light paper, #DAD8CF), maximising the CIE76 distance from the 110 inks above: this raspberry stands 13.3
+     from its nearest and reads 4.65:1. */
+  "Einhard": "#9B376E",
   /* Dec 2026, adding the Code of Hammurabi: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the
-     tightest light paper, #DAD8CF), maximising the CIE76 distance from the 109 inks above: this deep teal blue stands
+     tightest light paper, #DAD8CF), maximising the CIE76 distance from the 111 inks above: this deep teal blue stands
      13.8 from its nearest and reads 4.56:1. Far from the olive and green of Gilgamesh and Breasted beside it. */
   "Hammurabi": "#006396",
   };
@@ -19027,6 +19043,60 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "Providence", "Italic_peoples", "Sparta", "Israel", "India"],
     },
     {
+      id: "jacobs-incidents",
+      title: "Incidents in the Life of a Slave Girl",
+      subtitle: "Written by Herself",
+      author: "Harriet Jacobs",
+      written: "1861",
+      year: 1861,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: written in English. Published under the narrator's name, Linda Brent. */
+      edition: "The first edition, published for the author, Boston, 1861 (edited by L. Maria Child)",
+      /* No limit to state: printed in 1861, its author dead since 1897, Child since 1880. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Harriet Jacobs published Incidents in the Life of a Slave Girl in Boston in " +
+        "1861 and died in 1897; Lydia Maria Child, who edited it and wrote its Introduction, died in 1880. The " +
+        "text is the validated Wikisource transcription of the first edition, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Incidents_in_the_Life_of_a_Slave_Girl",
+      /* NO `origLang`: the book is English. Forty-four sections — the author's Preface, the editor's Introduction,
+         the forty-one chapters and the Appendix — so a tab's number runs two ahead of the chapter's (the front
+         matter says so). No `parts`. */
+      chapterWord: "Section",
+      count: 44,
+      total: 44,
+    },
+    {
+      id: "stowe-uncle-toms-cabin",
+      title: "Uncle Tom's Cabin",
+      subtitle: "Or, Life Among the Lowly",
+      author: "Harriet Beecher Stowe",
+      written: "1851–1852",
+      year: 1851,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Tales and fiction",
+      /* NO `translator`: written in English. */
+      edition: "The first edition, John P. Jewett & Company, Boston, 1852, in two volumes",
+      /* No limit to state: printed in 1852, its author dead since 1896. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Harriet Beecher Stowe published Uncle Tom's Cabin as a serial in 1851–52 and " +
+        "as a book in Boston in 1852, and died in 1896. The text is the validated Wikisource transcription of the " +
+        "first edition, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Uncle_Tom%27s_Cabin_(1852)",
+      /* NO `origLang`: the book is English. Forty-five chapters in the first edition's two volumes. */
+      parts: [
+        { n: 1, label: "Volume I", note: "Chapters I–XVIII" },
+        { n: 2, label: "Volume II", note: "Chapters XIX–XLV" },
+      ],
+      chapterWord: "Chapter",
+      count: 45,
+      total: 45,
+    },
+    {
       id: "paine-common-sense",
       title: "Common Sense",
       subtitle: "Addressed to the Inhabitants of America",
@@ -19765,6 +19835,33 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 4, label: "Book IV", note: "The Introduction, chapters I–IX and the Appendix — the mercantile system, bounties, colonies, the French economists" },
         { n: 5, label: "Book V", note: "Chapters I–III — the revenue of the sovereign: defence, justice, public works, education, taxes and public debts" },
       ],
+    },
+    {
+      id: "einhard-life-of-charlemagne",
+      title: "The Life of Charlemagne",
+      author: "Einhard",
+      written: "c. 817–833 CE",
+      year: 817,
+      added: "2026-12-03",
+      tradition: "Medieval Europe",
+      form: "History",
+      translator: "A. J. Grant",
+      edition: "Early Lives of Charlemagne by Eginhard and the Monk of St Gall, translated and edited by A. J. Grant, The King's Classics, Alexander Moring, The De La More Press, London, 1905",
+      /* Einhard d. 840; Grant's translation London 1905, Grant d. 1948; Gutenberg 48870's transcription, the
+         Monk of St Gall's Life and Grant's introduction left out. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Einhard wrote the Life of Charlemagne in Latin in the decades after the emperor's death in " +
+        "814, and died in 840. A. J. Grant's translation was published in London in 1905 and Grant died in 1948, so " +
+        "it is out of copyright in the United States and wherever the term is the author's life plus 70 years. The " +
+        "text is Project Gutenberg's transcription of the 1905 volume; Grant's introduction and the Monk of St " +
+        "Gall's Life, printed with it, are not reproduced.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/48870",
+      /* NO `origLang`: no Latin is shipped. Walafrid's prologue, Einhard's preface, then the 33 sections in the
+         three divisions of Grant's contents (1–4, Part I 5–17, Part II 18–33). */
+      chapterWord: "Section",
+      count: 5,
+      total: 5,
     },
   ];
   const BOOK_BY_ID = {};
@@ -29545,6 +29642,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       text: "All sorts of ideas, if left to themselves, are gradually forgotten. This fact is generally known." },
     { book: "douglass-narrative", n: 12, t: "Chapter X", p: 11,
       text: "This battle with Mr. Covey was the turning-point in my career as a slave. It rekindled the few expiring embers of freedom, and revived within me a sense of my own manhood. It recalled the departed self-confidence, and inspired me again with a determination to be free. The gratification afforded by the triumph was a full compensation for whatever else might follow, even death itself. He only can understand the deep satisfaction which I experienced, who has himself repelled by force the bloody arm of slavery. I felt as I never felt before. It was a glorious resurrection, from the tomb of slavery, to the heaven of freedom. My long-crushed spirit rose, cowardice departed, bold defiance took its place; and I now resolved that, however long I might remain a slave in form, the day had passed forever when I could be a slave in fact." },
+    { book: "jacobs-incidents", n: 43, t: "XLI. Free at Last", p: 35,
+      text: "Reader, my story ends with freedom; not in the usual way, with marriage. I and my children are now free! We are as free from the power of slaveholders as are the white people of the north; and though that, according to my ideas, is not saying a great deal, it is a vast improvement in my condition. The dream of my life is not yet realized. I do not sit with my children in a home of my own. I still long for a hearthstone of my own, however humble." },
     { book: "darwin-origin-of-species", n: 15, t: "XIV. Recapitulation and Conclusion", p: 48,
       text: "It is interesting to contemplate an entangled bank, clothed with many plants of many kinds, with birds singing on the bushes, with various insects flitting about, and with worms crawling through the damp earth, and to reflect that these elaborately constructed forms, so different from each other, and dependent on each other in so complex a manner, have all been produced by laws acting around us. These laws, taken in the largest sense, being Growth with Reproduction; Inheritance which is almost implied by reproduction; Variability from the indirect and direct action of the external conditions of life, and from use and disuse; a Ratio of Increase so high as to lead to a Struggle for Life, and as a consequence to Natural Selection, entailing Divergence of Character and the Extinction of less-improved forms. Thus, from the war of nature, from famine and death, the most exalted object which we are capable of conceiving, namely, the production of the higher animals, directly follows. There is grandeur in this view of life, with its several powers, having been originally breathed into a few forms or into one; and that, whilst this planet has gone cycling on according to the fixed law of gravity, from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved." },
     { book: "darwin-expression-of-emotions", n: 15, t: "XIV. Concluding Remarks and Summary", p: 29,
@@ -36626,9 +36725,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        reset the row. */
     /* ONE MARK PER CENTURY FROM 1 CE (Dec 2026, on request — it was 1 CE to 500, 500 to 1300, After
        1300): "1st century CE" holds 1–100, "5th century CE" 401–500, by the row's `year` (its earliest
-       year). Before 1 CE the two broad marks stay. */
+       year). AND ONE PER CENTURY BCE (Dec 2026, on request — it was Before 500 BCE, 500 BCE to 1 CE):
+       "1st century BCE" holds 100–1 BCE (year -100 to -1), "5th century BCE" 500–401 BCE. */
     const ordinal = (n) => n + ((n % 100 >= 11 && n % 100 <= 13) ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
-    const eraOf = (b) => (b.year == null ? "Undated" : b.year < -500 ? "Before 500 BCE" : b.year < 1 ? "500 BCE to 1 CE"
+    const eraOf = (b) => (b.year == null ? "Undated"
+      : b.year < 1 ? ordinal(Math.floor((-b.year - 1) / 100) + 1) + " century BCE"
       : ordinal(Math.floor((b.year - 1) / 100) + 1) + " century CE");
     const timelineHTML = (list) => {
       const marks = key === "written";
