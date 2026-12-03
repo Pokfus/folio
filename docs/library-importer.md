@@ -3486,3 +3486,24 @@ Wikisource has no 1910 printing of Hind Swaraj; the scan-backed, validated one i
 Re-run after touching: `node .claude/fetch-book.js gandhi-hind-swaraj --force` (two parse requests), check 21 chapters, no
 paragraph opening lower-case except the Appendices' "(Within recent years.)", no paragraph holding two speakers, then
 `node .claude/book-emend.js --apply gandhi-hind-swaraj`.
+
+## `layout: "whiston"` — Whiston's Josephus, one Gutenberg HTML file per work (Dec 2026, the Jewish War and the Antiquities)
+
+Wikisource has no transcription of Whiston's War, and its "The Antiquities of the Jews" is a set of empty book pages, so
+both are Project Gutenberg's (2850 and 2848, from PGLAF's mirror: gutenberg.org was down for maintenance). One producer
+made both files, so `extractWhiston` reads them both; the entry's `whiston` block holds the regexes that differ (`preface`,
+`book`, `chapter`, `notes`, `end`) and the counts it checks (`tocs`, `unclosed`). What it settled:
+- **A tab is a Book of Josephus**, the Preface heading tab 1 (in the Greek it is the opening of Book I); the Book heads are
+  checked as a run I..N and the Book's own summary is the tab's first, italic paragraph.
+- **A chapter head is the City of God's form**, `<p><span class="bk-n">N</span> <b>summary</b></p>`: the War's `<h2>` numeral
+  plus a `<pre>` summary, the Antiquities' one `<h3>` (Book XVI ch. 3 split over two `<h3>`s); numerals checked 1..N per Book
+  (the War prints "CHAPTER V." twice). The section numbers ("1. …") stay as printed text.
+- **A note is keyed by its "return" link** (which names its marker's id), not its anchor — the War's Book VII note 1 has
+  none — and renumbered per tab in citing order. A `foot` block with no number continues the note before it (War III.7);
+  four Antiquities notes open a bracket the transcription never closes (`unclosed`, listed).
+- **The Antiquities prints Book VIII's contents a second time inside the text**: an `<h3>` and sixteen `toc` lines, dropped
+  (`tocs: 17`). Its file declares ISO-8859-1 and is UTF-8 ("Cæsar").
+
+Re-run after touching: `node .claude/fetch-book.js josephus-jewish-war` and `josephus-antiquities` (cached as `en-page.html`);
+check "7 Books, 110 chapter heads, 196 notes (196 markers, 1 note(s) run on …)" and "20 Books, 256 chapter heads, 592 notes
+(592 markers, 0 …); 17 contents line(s)", no warnings.
