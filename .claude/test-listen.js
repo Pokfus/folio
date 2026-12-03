@@ -185,7 +185,7 @@ const deskBtn = (page, act) => page.click('.ls-desk [data-act="' + act + '"]');
     await wait(page, 900);   // let the follow scroll settle
     const target = await page.evaluate(() => {
       const s = FolioListen._state();
-      for (let i = s.cur + 2; i < s.n; i++) {
+      for (let i = 0; i < s.n; i++) if (i !== s.cur && i !== s.cur + 1) {
         const r = FolioListen._rect(i);
         if (r && r.y > 130 && r.y < innerHeight - 170 && r.w > 30) return { i, x: r.x + 6, y: r.y + r.h / 2 };
       }
@@ -331,10 +331,13 @@ const deskBtn = (page, act) => page.click('.ls-desk [data-act="' + act + '"]');
     await page.tap(".ls-grab");
     await wait(page, 300);
     check("the grab handle closes the sheet", !(await page.isVisible(".ls-sheet")));
-    // a tap on prose waits out the double tap on a book with an original
+    // a tap on prose waits out the double tap on a book with an original. The fake voice is slowed first, or
+    // ordinary playback can reach the target sentence on its own inside the wait and pass for an early jump.
+    await page.evaluate(() => { window.__ttsMs = 5000; });
+    await wait(page, 400);
     const t = await page.evaluate(() => {
       const s = FolioListen._state();
-      for (let i = s.cur + 1; i < s.n; i++) { const r = FolioListen._rect(i); if (r && r.y > 150 && r.y < innerHeight - 210 && r.w > 30) return { i, x: r.x + 4, y: r.y + r.h / 2 }; }
+      for (let i = 0; i < s.n; i++) if (i !== s.cur && i !== s.cur + 1) { const r = FolioListen._rect(i); if (r && r.y > 150 && r.y < innerHeight - 210 && r.w > 30) return { i, x: r.x + 4, y: r.y + r.h / 2 }; }
       return null;
     });
     if (t) {
