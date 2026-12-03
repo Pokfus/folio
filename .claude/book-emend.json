@@ -2202,6 +2202,26 @@
  "magna-carta": [
   {"ch":61,"in":"text","from":"the said five-and twenty barons","to":"the said five-and-twenty barons","kind":"typo","why":"hyphen missing; 'five-and-twenty' every other time in the chapter"}
  ],
+ "mahabharata": [
+  {"ch":318,"in":"text","from":"those Brahmamas who","to":"those Brahmanas who","kind":"scan misreading","why":"n read as m; 'Brahmanas' 2,768 times in the book"},
+  {"ch":847,"in":"text","from":"withstood by me in tight and","to":"withstood by me in fight and","kind":"scan misreading","why":"f read as t; 'in fight' is the book's phrase, 'in tight' has no sense here"},
+  {"ch":1107,"in":"text","from":"and the stayer of Madhu","to":"and the slayer of Madhu","kind":"scan misreading","why":"l read as t; Krishna is 'the slayer of Madhu' throughout"},
+  {"ch":1604,"in":"text","from":"the latter is stilt in the midst","to":"the latter is still in the midst","kind":"scan misreading","why":"l read as t"},
+  {"ch":245,"in":"text","from":"the Prtris (belonging","to":"the Pitris (belonging","kind":"scan misreading","why":"a dropped i; 'Pitris' 598 times in the book"},
+  {"ch":416,"in":"text","from":"slay Vritia.","to":"slay Vritra.","kind":"scan misreading","why":"r read as i; the section is the slaying of Vritra"},
+  {"ch":3,"in":"text","from":"Arjuna staving in the heavens","to":"Arjuna staying in the heavens","kind":"scan misreading","why":"y read as v"},
+  {"ch":116,"in":"text","from":"named Yuvutsu.","to":"named Yuyutsu.","kind":"scan misreading","why":"y read as v; 'Yuyutsu' 70 times in the book"},
+  {"ch":363,"in":"text","from":"arriving at Kamvaka.","to":"arriving at Kamyaka.","kind":"scan misreading","why":"y read as v; the Kamyaka woods, 49 times in the book"},
+  {"ch":1229,"in":"text","from":"ruler of the Kosolas,","to":"ruler of the Kosalas,","kind":"scan misreading","why":"a read as o; 'Kosalas' 34 times in the book"},
+  {"ch":178,"in":"text","from":"give me thy Naridini in exchange","to":"give me thy Nandini in exchange","kind":"scan misreading","why":"n read as ri; Vasishtha's cow is Nandini, 16 times in the same episode"},
+  {"ch":2049,"in":"note","from":"Vitwa is the Aegle marmelos","to":"Vilwa is the Aegle marmelos","kind":"scan misreading","why":"l read as t; the vilwa (bael) is Aegle marmelos, 'Vilwa' 14 times in the book"},
+  {"ch":289,"in":"text","from":"engaged in tanning the king","to":"engaged in fanning the king","kind":"scan misreading","why":"f read as t"},
+  {"ch":2,"in":"text","from":"sundry other horried unjustifiable","to":"sundry other horrid unjustifiable","kind":"typo","why":"a stray letter in 'horrid'"},
+  {"ch":2,"in":"text","from":"repeatedly tainting, in words","to":"repeatedly fainting, in words","kind":"scan misreading","why":"f read as t"},
+  {"ch":1687,"in":"text","from":"thou still boldest in thy joined hands","to":"thou still holdest in thy joined hands","kind":"scan misreading","why":"h read as b"},
+  {"ch":1881,"in":"note","from":"Phascolus Roxburghii","to":"Phaseolus Roxburghii","kind":"scan misreading","why":"e read as c; the genus is Phaseolus"},
+  {"ch":379,"in":"text","from":"consumed by fire.\" 131","to":"consumed by fire.\"","kind":"stray apparatus","why":"a printed page number left at the end of the section"}
+ ],
  "marco-polo": [
   {"ch":77,"in":"note","from":"Sha- t’o Tu-K’iu,","to":"Sha-t’o Tu-K’iu,","kind":"split word","why":"the name is written Sha-t’o earlier in the same note; a space was left after the hyphen"},
   {"ch":24,"in":"note","from":"to Ispahan.” (<i>Longfellow</i>.)[1]","to":"to Ispahan.” (<i>Longfellow</i>.)","kind":"stray apparatus","why":"dangling sub-footnote marker; the footnote it points to is not in the shipped note"},

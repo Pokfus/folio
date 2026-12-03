@@ -3373,3 +3373,28 @@ What it settled, each a quiet failure if missed:
 
 Re-run after touching: `node .claude/fetch-book.js lewis-clark-journals` (cached), check "30 tabs, 1620 entries (Clark
 1183, Lewis 431, …)", "42 list or table block(s)", "365 run-together fraction(s)" and no warnings, then `node .claude/book-audit.js`.
+
+## The `ganguli` layout — four plain-text Gutenberg files, cut at their section heads (Dec 2026, the Mahabharata)
+
+`layout: "ganguli"` → `extractGanguli` (with `MAHA_BOOKS`, `MAHA_SECTIONS`, `gangRepair`). Gutenberg ebooks 15474–15477 are
+John Bruno Hare's sacred-texts transcription of Ganguli in four volumes (`urls`, each cached as `en-<ebook>.txt`); 18 books,
+2,108 sections, plain prose. What it settled, each a quiet failure if missed:
+- **Heads in three spellings** ("SECTION LXIV", one with a leading space, "Section CLXXVII") and as a bare figure between
+  blank lines in books 8–11 and 16–18 (`numeric`). Every book's heads must equal `MAHA_BOOKS` (`last`, `skip`, Santi's one
+  `combined` head "XXXIV-XXXV", which the printing also combines); the first difference is warned about.
+- **The transcription's numbering is kept**, though it departs from the printing: every section's opening words were searched
+  for in the IA OCR of two printings (`mahabharataofkri0Nroyp`, `mahabharataofkriNNroypuoft`) and the printed head above read —
+  Sabha 27–80 run one behind, Drona 24–53 two and 89–178 one, Santi 355–363 one, each closed by a skipped number. Renumbering
+  would part the text from every sacred-texts and Gutenberg link; the front matter says it instead.
+- **Adi 175–177 had pages out of order** (the transcriber's "(???--JBH)"). `gangRepair` finds five anchors once each and
+  puts the four pieces back in the 1884 printing's order, adding nothing.
+- **Notes are per book, at its end** under FOOTNOTES; each goes to the section citing it, renumbered there. A paragraph not
+  opening on the next number continues the note above (and a "8." inside a note is no note: only a block's first line counts).
+  Two numbers cited twice (Santi 384, Anusasana 414) keep the first marker.
+- **The transcriber's brackets** stay, set `bk-small` as "[Note in the transcription: …]" — not "[Transcriber", which
+  `book-audit.js` reads as Gutenberg furniture; his Gita chapter heads in Bhishma 25–42, their explanation, "[End of the
+  Bhagavad Gita]", a note on the scan's italics and "no section CCLXIV" are dropped, counted (19).
+
+Re-run after touching: `node .claude/fetch-book.js mahabharata` (cached), check "2109 tabs (the preface and 2108 sections)",
+"3820 notes (3820 cited; 2 second marker(s) dropped: 12.384, 13.414)", "282 sub-parva title(s)", "8 transcriber's note(s)
+kept, 19 … dropped", no warnings, and that the digest still matches `book-emend.lock.json`.

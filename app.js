@@ -15752,6 +15752,61 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ],
     },
     {
+      id: "mahabharata",
+      title: "The Mahabharata",
+      subtitle: "महाभारतम्",
+      author: "Vyasa",
+      /* Grown over many centuries; `year` is the early end of the usual range, the Ramayana's rule
+         (the shelf sorts by a book's earliest date). The prose carries the hedge. */
+      written: "c. 400 BCE – 400 CE",
+      year: -400,
+      tradition: "India",
+      form: "Epic and poetry",
+      translator: "Kisari Mohan Ganguli",
+      edition:
+        "The Mahabharata of Krishna-Dwaipayana Vyasa, translated into English prose from the original " +
+        "Sanskrit text, published by Pratap Chandra Roy, Bharata Press, Calcutta, 1883–1896",
+      /* PUBLISHED 1883–96, so public domain in the US as pre-1929 — the ground Gutenberg cleared it on.
+         Ganguli's death year is stated by no source reached, so no life-plus term is asserted (the Lewis
+         and Clark rule). See .claude/fetch-book.js. */
+      rights:
+        "Public domain. The poem is many centuries old, so the work itself has never been in copyright. " +
+        "Kisari Mohan Ganguli's English translation was published at Calcutta by Pratap Chandra Roy in " +
+        "parts between 1883 and 1896, so it is out of copyright in the United States as a work published " +
+        "before 1929, which is the ground on which Project Gutenberg distributes it. The text is John " +
+        "Bruno Hare's transcription for the Internet Sacred Text Archive (2003–2005), as published by " +
+        "Project Gutenberg in four volumes. The modern translations — J. A. B. van Buitenen's, begun in " +
+        "1973, and Bibek Debroy's of 2010–2014 among them — are in copyright and are not used.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/15474",
+      /* THE TAB IS THE CITATION, as in the Ramayana: "2.68" is Sabha Parva, Section LXVIII. The first
+         tab is Ganguli's preface. `chapterWord` is "Chapter" because the reader prints it before the
+         RUNNING number, and "Section 1500" would be a section Ganguli never numbered. */
+      chapterWord: "Chapter",
+      count: 2109,
+      total: 2109,
+      parts: [
+        { n: 1, label: "Adi Parva", note: "The beginning · the preface and 236 sections" },
+        { n: 2, label: "Sabha Parva", note: "The assembly hall and the game of dice · 79 sections" },
+        { n: 3, label: "Vana Parva", note: "The forest · 313 sections" },
+        { n: 4, label: "Virata Parva", note: "The year in disguise at Virata's court · 72 sections" },
+        { n: 5, label: "Udyoga Parva", note: "The preparations for war · 199 sections" },
+        { n: 6, label: "Bhishma Parva", note: "Bhishma's command, and the Bhagavad Gita · 124 sections" },
+        { n: 7, label: "Drona Parva", note: "Drona's command · 200 sections" },
+        { n: 8, label: "Karna Parva", note: "Karna's command · 96 sections" },
+        { n: 9, label: "Shalya Parva", note: "Shalya's command, and the last day · 65 sections" },
+        { n: 10, label: "Sauptika Parva", note: "The night raid · 18 sections" },
+        { n: 11, label: "Stri Parva", note: "The women's lament · 27 sections" },
+        { n: 12, label: "Santi Parva", note: "Peace: Bhishma's teaching · 363 sections" },
+        { n: 13, label: "Anusasana Parva", note: "Instruction · 168 sections" },
+        { n: 14, label: "Aswamedha Parva", note: "The horse sacrifice · 92 sections" },
+        { n: 15, label: "Asramavasika Parva", note: "The retreat to the forest · 39 sections" },
+        { n: 16, label: "Mausala Parva", note: "The clubs · 8 sections" },
+        { n: 17, label: "Mahaprasthanika Parva", note: "The great journey · 3 sections" },
+        { n: 18, label: "Svargarohanika Parva", note: "The ascent to heaven · 6 sections" },
+      ],
+    },
+    {
       id: "ptahhotep",
       title: "The Maxims of Ptahhotep",
       subtitle: "The Instruction of Ptah-hotep",
