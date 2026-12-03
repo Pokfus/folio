@@ -1592,6 +1592,15 @@
     ["Muses", [10], "\"Muse then on these things\" is the verb to muse at the head of a sentence; in ch11 the Muses are the goddesses and right"]
    ]
   },
+  "malthus-population": {
+   "off": [
+    ["Sound", "'Sound philosophy', 'Sound reasoning and truth' (Godwin's phrase) — the adjective, not sound waves"],
+    ["Providence", "'the ways of Providence' — God's providence, not the capital of Rhode Island"],
+    ["Turkey", "'Turkey' and 'the Turkish dominions' (1798) — the Ottoman Empire, not the republic of 1923"]
+   ],
+   "offIn": [
+   ]
+  },
   "megasthenes-indica": {
    "off": [
     ["India", "the modern state; the text means the ancient land or people (the book's last year is 1877, for McCrindle's notes, so the shelf's pre-1500 rule does not switch it off)"],
