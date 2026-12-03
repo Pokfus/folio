@@ -9810,3 +9810,22 @@ equal. `cardExampleHTML` draws it as `.card-example` directly under the Backgrou
 cells are DATA and are escaped (the intro and note keep only `<b>`, `<i>`, `<sup>`), so no table markup lives in a card
 file. `serializeCardData` carries it through the editor's export. Re-run after touching `cardExampleHTML`, the field
 lists or the `.card-example` rules: `node .claude/test-card-example.js`.
+
+### Date line citations (2026-12-03)
+
+On request ("ensure the dating sections on all cards have source citation"), every row of a card's date line closes
+with footnote markers into the card's own source list. **The markers are derived at render time and never stored in
+`answerDate`**: `dateLineCites` (the `DATE LINE CITATIONS` block above `buildBack` in app.js) reads the background,
+whose sentences already carry their markers, and `dateLineCitedHTML` puts them inside each row's `.dt-v` on the card
+back only, where `wireFootnotes` numbers them like any other marker. Stored markers would print as bare numbers on
+every other surface that shows the date line (Timeline, the place panel, the editor, exports) and would break the
+parsers of the field (`dateLineRows`, `cardYears`). Three tiers, strictest first: the background sentence sharing the
+most of the row's years (a tie goes to the one naming more of the row's words); a source whose TITLE or address
+states every year of the row (a constitution, a charter — never a publication year); and, for a row with no figure
+at all (Result, Location), the sentence naming the row's own words. **A row none of them reaches stays uncited** —
+never given the card's main source on trust. At introduction 22,401 of 25,555 rows were cited; 3,154 rows on 2,410
+cards were not (mostly Birth, Death, Troops, Result and reign rows whose figure the background never states — those
+need a source found by hand, or the figure added to the background with its citation).
+`node .claude/test-date-cites.js` (CI) holds the uncited count under a ceiling (lower it as content work closes
+rows) and `--list` writes every uncited row to `$SCRATCH/date-cites-uncited.txt`. Re-run after touching the block,
+the date line format or `.dt-v`: `node .claude/test-date-cites.js`.

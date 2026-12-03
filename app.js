@@ -4253,6 +4253,8 @@
        Jupiter and Saturn carry their bare names as aliases of the PLANETS here only — in a Roman card they are the gods. */
     /* "recite its Vedic hymns from memory" in a history card is not the cognitive faculty (2026-11-22, on request: "memory should be a collection-specific gloss for psychology") */
     Memory: { roots: ["psych"], tags: ["psychology", "neuroscience"] },
+    /* "no god stood higher in Egyptian eyes" is not the organ (2026-12-03, on request, eg-663: "'eyes' should never be glossed outside of the Biology collection") */
+    Human_eye: { roots: ["bio"], tags: ["biology", "anatomy"] },
     /* the inference, not the kidnapping: "abduction" links by itself only in Philosophy (2026-11-26, on request, phi-026) */
     Abductive_reasoning: { roots: ["phil"], tags: ["philosophy", "logic", "epistemology"] },
     /* 2026-11-26, on request: the Roman auxilia link by themselves only in Ancient Rome ("auxiliaries" in a Chinese or
@@ -11929,6 +11931,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      start — without them a late-arriving file silently clobbers the admin overlay.
      ============================================================ */
   const DATA_BUNDLES = {
+    /* THE LIBRARY'S READ-ALOUD PLAYER (Dec 2026, docs/library-audiobook-plan.md): the sentence arithmetic, the index of
+       the books with a pronunciation lexicon, and the player. Asked for by the book's Listen button and its "Read from
+       here" only; a book's own lexicon is its own bundle (`pronBundle`). */
+    listen: { files: ["listen/segment.js", "listen/pron/index.js", "listen/listen.js"] },
     /* HI-RES RIVERS for the Roman and Greek frames (Sep 2026, on request): the river locator's own river, drawn in gold by the engine's window (atlas/atlas-windows.js). Their own bundles beside rivers.js: a reader on a thin
        connection who gets one and not the other still has a better map. Asked for by the locator windows of the collection that frames it, never waited for past the window. ~89 KB and ~47 KB. (The hi-res COAST bundles that used to
        sit beside them went in Phase 5 with v1's window: the engine draws its own coast at every level.) */
@@ -13499,15 +13505,32 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Tacitus, Suetonius, Seneca, Virgil, Ovid, Strabo, Plutarch …); the best is this violet, 12.0 from Lu Yu and
      12.1 from Marco Polo, neither read beside Pliny; Seneca 25.4. It reads 4.51:1 on the tightest light paper. */
   "Pliny the Elder": "#841EB1",
+  /* Dec 2026, adding Lincoln's Speeches and Writings: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 98 inks above.
+     THE EURIPIDES TEST: held 19 or more from the American and political books read beside it (Jefferson, Douglass,
+     the Federalist, Tocqueville, the Constitution, the Bill of Rights, Washington, Paine, Franklin, Bradford, Lewis
+     and Clark, Marx and Engels), the best is this deep teal, 12.4 from Kalidasa, not read beside Lincoln; Jefferson,
+     the nearest of those, stands 24.5 off. It reads 5.12:1 on the tightest light paper. */
+  "Abraham Lincoln": "#005469",
   /* Dec 2026, adding War and Peace: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-five
      light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 98 inks above: 13.3 from
      its nearest, 9.60:1 on the tightest light paper. */
   "Leo Tolstoy": "#391818",
+  /* Dec 2026, adding Gibb's Ibn Battuta: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 99 inks above (the brown
+     first taken here was War and Peace's, placed the same day): 13.1 from its nearest, 5.09:1 on the tightest light paper. */
+  "Ibn Battuta": "#514E30",
+  /* Dec 2026, adding Hind Swaraj: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 101 inks above (the khaki
+     first taken here was Ibn Battuta's, placed the same day): this deep teal stands 13.0 from its nearest, Ptahhotep,
+     and reads 8.07:1 on the tightest light paper. */
+  "Mohandas K. Gandhi": "#003348",
   /* Dec 2026, adding Hultzsch's Inscriptions of Asoka: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1
-     on all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 99 inks
-     above: this olive, 13.1 from Aesop, 5.09:1 on the tightest light paper. THE EURIPIDES TEST: held 19 or more from
-     the Indian books read beside it — Kalidasa 30.7, Vyasa 34.5, the Rigveda 37.2, Valmiki 64.8. */
-  "Ashoka": "#514E30",
+     on all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 102 inks
+     above (the olive first taken here was Ibn Battuta's, placed the same day): this mulberry, 13.0 from Tacitus, 4.68:1
+     on the tightest light paper. THE EURIPIDES TEST: held 19 or more from the Indian books read beside it — Vyasa 37.8,
+     Valmiki 39.1, Gandhi 44.8, Kalidasa 47.8, the Rigveda 67.1. */
+  "Ashoka": "#7E3F4B",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -14243,6 +14266,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Aristotle",
       written: "c. 335–323 BCE",
       year: -335,
+      added: "2026-12-03",
       tradition: "Greece",
       form: "Philosophy",
       translator: "William Ellis",
@@ -14795,6 +14819,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          says the century. */
       written: "c. 4th century BCE",
       year: -301,
+      added: "2026-11-27",
       tradition: "China",
       form: "Philosophy",
       translator: "James Legge",
@@ -15842,6 +15867,62 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 4, label: "Kishkindhá Káṇḍa", note: "The alliance with the vánars · all 67" },
         { n: 5, label: "Sundara Káṇḍa", note: "Hanumán's leap to Lanká · 55 of 66" },
         { n: 6, label: "Yuddha Káṇḍa", note: "The war · 101 of 130" },
+      ],
+    },
+    {
+      id: "mahabharata",
+      title: "The Mahabharata",
+      subtitle: "महाभारतम्",
+      author: "Vyasa",
+      /* Grown over many centuries; `year` is the early end of the usual range, the Ramayana's rule
+         (the shelf sorts by a book's earliest date). The prose carries the hedge. */
+      written: "c. 400 BCE – 400 CE",
+      year: -400,
+      added: "2026-12-03",
+      tradition: "India",
+      form: "Epic and poetry",
+      translator: "Kisari Mohan Ganguli",
+      edition:
+        "The Mahabharata of Krishna-Dwaipayana Vyasa, translated into English prose from the original " +
+        "Sanskrit text, published by Pratap Chandra Roy, Bharata Press, Calcutta, 1883–1896",
+      /* PUBLISHED 1883–96, so public domain in the US as pre-1929 — the ground Gutenberg cleared it on.
+         Ganguli's death year is stated by no source reached, so no life-plus term is asserted (the Lewis
+         and Clark rule). See .claude/fetch-book.js. */
+      rights:
+        "Public domain. The poem is many centuries old, so the work itself has never been in copyright. " +
+        "Kisari Mohan Ganguli's English translation was published at Calcutta by Pratap Chandra Roy in " +
+        "parts between 1883 and 1896, so it is out of copyright in the United States as a work published " +
+        "before 1929, which is the ground on which Project Gutenberg distributes it. The text is John " +
+        "Bruno Hare's transcription for the Internet Sacred Text Archive (2003–2005), as published by " +
+        "Project Gutenberg in four volumes. The modern translations — J. A. B. van Buitenen's, begun in " +
+        "1973, and Bibek Debroy's of 2010–2014 among them — are in copyright and are not used.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/15474",
+      /* THE TAB IS THE CITATION, as in the Ramayana: "2.68" is Sabha Parva, Section LXVIII. The first
+         tab is Ganguli's preface. `chapterWord` is "Chapter" because the reader prints it before the
+         RUNNING number, and "Section 1500" would be a section Ganguli never numbered. */
+      chapterWord: "Chapter",
+      count: 2109,
+      total: 2109,
+      parts: [
+        { n: 1, label: "Adi Parva", note: "The beginning · the preface and 236 sections" },
+        { n: 2, label: "Sabha Parva", note: "The assembly hall and the game of dice · 79 sections" },
+        { n: 3, label: "Vana Parva", note: "The forest · 313 sections" },
+        { n: 4, label: "Virata Parva", note: "The year in disguise at Virata's court · 72 sections" },
+        { n: 5, label: "Udyoga Parva", note: "The preparations for war · 199 sections" },
+        { n: 6, label: "Bhishma Parva", note: "Bhishma's command, and the Bhagavad Gita · 124 sections" },
+        { n: 7, label: "Drona Parva", note: "Drona's command · 200 sections" },
+        { n: 8, label: "Karna Parva", note: "Karna's command · 96 sections" },
+        { n: 9, label: "Shalya Parva", note: "Shalya's command, and the last day · 65 sections" },
+        { n: 10, label: "Sauptika Parva", note: "The night raid · 18 sections" },
+        { n: 11, label: "Stri Parva", note: "The women's lament · 27 sections" },
+        { n: 12, label: "Santi Parva", note: "Peace: Bhishma's teaching · 363 sections" },
+        { n: 13, label: "Anusasana Parva", note: "Instruction · 168 sections" },
+        { n: 14, label: "Aswamedha Parva", note: "The horse sacrifice · 92 sections" },
+        { n: 15, label: "Asramavasika Parva", note: "The retreat to the forest · 39 sections" },
+        { n: 16, label: "Mausala Parva", note: "The clubs · 8 sections" },
+        { n: 17, label: "Mahaprasthanika Parva", note: "The great journey · 3 sections" },
+        { n: 18, label: "Svargarohanika Parva", note: "The ascent to heaven · 6 sections" },
       ],
     },
     {
@@ -17026,6 +17107,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          shortly before; first printed in the Folio of 1623, where it stands first. */
       written: "c. 1611",
       year: 1611,
+      added: "2026-11-27",
       tradition: "Renaissance and early modern",
       form: "Drama",
       // NO `translator`, as Macbeth: written in English, so the rights box names the edition.
@@ -17311,6 +17393,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // the first ten books published in 77, the rest after his death in 79 (Wikipedia)
       written: "c. 77–79 CE",
       year: 77,
+      added: "2026-12-03",
       tradition: "Rome",
       form: "Science",
       translator: "John Bostock and H. T. Riley",
@@ -17595,6 +17678,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          1330, the Commission transcript rearranged in the 1450s. The key is the earlier of the two. */
       written: "c. 1330–1450s",
       year: 1330,
+      added: "2026-11-27",
       tradition: "Medieval Europe",
       form: "History",
       translator: "Robert Michell and Nevill Forbes",
@@ -18192,6 +18276,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Euclid",
       written: "c. 300 BCE",
       year: -300,
+      added: "2026-11-26",
       tradition: "Greece",
       form: "Science",
       translator: "Robert Simson, revised by Isaac Todhunter",
@@ -18228,6 +18313,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Voltaire",
       written: "1759",
       year: 1759,
+      added: "2026-11-26",
       tradition: "Enlightenment and revolution",
       form: "Tales and fiction",
       translator: "Tobias Smollett, revised by James Thornton",
@@ -18273,6 +18359,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          Turin papyrus). `year` is the start of that span, the one number the shelf's sort needs. */
       written: "c. 1550–50 BCE",
       year: -1550,
+      added: "2026-11-27",
       tradition: "Egypt and Mesopotamia",
       form: "Scripture and religion",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the rubrics name the papyri and the museums that hold them
@@ -18317,6 +18404,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          run from the Old Kingdom to the end of the New: it is a scholar's book, and its notes and dates are his. */
       written: "1923",
       year: 1923,
+      added: "2026-11-27",
       tradition: "Egypt and Mesopotamia",
       form: "Tales and fiction",
       translator: "Aylward M. Blackman",
@@ -18351,6 +18439,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "William James",
       written: "1890",
       year: 1890,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       /* NO `translator`: written in English, like the Origin of Species. */
@@ -18397,6 +18486,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Ivan Pavlov",
       written: "1926",
       year: 1926,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       translator: "G. V. Anrep",
@@ -18432,6 +18522,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Charles Darwin",
       written: "1872",
       year: 1872,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       /* NO `translator`: written in English, like the Origin of Species. */
@@ -18471,6 +18562,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Sigmund Freud",
       written: "1899",
       year: 1899,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       translator: "A. A. Brill",
@@ -18508,6 +18600,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Benjamin Franklin",
       written: "1771–1790",
       year: 1771,
+      added: "2026-11-28",
       tradition: "Enlightenment and revolution",
       form: "Travel and memoir",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Pine's notes are of 1916
@@ -18548,6 +18641,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Leo Tolstoy",
       written: "1863–1869",
       year: 1863,
+      added: "2026-12-03",
       tradition: "Enlightenment and revolution",
       form: "Tales and fiction",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the book of 1869
@@ -18598,6 +18692,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Edward L. Thorndike",
       written: "1911",
       year: 1911,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       /* NO `translator`: written in English. */
@@ -18635,6 +18730,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          number; the prose carries the range. */
       written: "c. 2000–1600 BCE (the papyri)",
       year: -2000,
+      added: "2026-11-27",
       tradition: "Egypt and Mesopotamia",
       form: "Tales and fiction",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Petrie's Remarks follow each tale
@@ -18671,6 +18767,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Meriwether Lewis and William Clark",
       written: "1804–1806",
       year: 1804,
+      added: "2026-11-28",
       tradition: "Enlightenment and revolution",
       form: "Travel and memoir",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the last entry is of 26 September 1806
@@ -18706,6 +18803,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Frederick Douglass",
       written: "1845",
       year: 1845,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Travel and memoir",
       /* NO `translator`: written in English. */
@@ -18744,6 +18842,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Thomas Paine",
       written: "1776",
       year: 1776,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       /* NO `translator` — written in English, so the rights box names the printing instead. */
@@ -18778,6 +18877,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "The Constitutional Convention",
       written: "1787",
       year: 1787,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       /* NO `translator` — written in English, so the rights box names the document instead. */
@@ -18810,6 +18910,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "The First Congress of the United States",
       written: "1789",
       year: 1789,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       edition: "The engrossed joint resolution of 25 September 1789, the federal government's copy, in the National Archives",
@@ -18836,6 +18937,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "George Washington",
       written: "1796",
       year: 1796,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       edition:
@@ -18868,6 +18970,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // printed in New York newspapers from 27 October 1787 into 1788; collected by M'Lean in 1788
       written: "1787–1788",
       year: 1787,
+      added: "2026-11-28",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       /* NO `translator` — written in English, so the rights box names the printing instead. */
@@ -18906,6 +19009,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Alexis de Tocqueville",
       written: "1835–1840",
       year: 1835,
+      added: "2026-11-28",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       translator: "Henry Reeve",
@@ -18943,6 +19047,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // written in German in January 1848 and published in London that February
       written: "1848",
       year: 1848,
+      added: "2026-11-27",
       tradition: "Enlightenment and revolution",
       form: "Law and politics",
       // the title page: "AUTHORIZED ENGLISH TRANSLATION: EDITED AND ANNOTATED BY FREDERICK ENGELS"
@@ -18976,6 +19081,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       author: "Hermann Ebbinghaus",
       written: "1885",
       year: 1885,
+      added: "2026-11-27",
       tradition: "Modern science and thought",
       form: "Science",
       translator: "Henry A. Ruger and Clara E. Bussenius",
@@ -19008,6 +19114,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          before the Persian conquest of 525 BCE; `year` is the start, the single number the date sort needs. */
       written: "c. 2600–525 BCE; translated 1906",
       year: -2600,
+      added: "2026-11-27",
       tradition: "Egypt and Mesopotamia",
       form: "History",
       // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Breasted's own introductions are part of every chapter
@@ -19076,6 +19183,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* Xun Kuang taught in the third century BCE; `year` is the single number the shelf's date sort needs. */
       written: "3rd century BCE",
       year: -250,
+      added: "2026-11-27",
       tradition: "China",
       form: "Philosophy",
       translator: "Homer H. Dubs",
@@ -19109,6 +19217,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* Mo Di taught in the fifth century BCE and the book is his school's, over the next two centuries. */
       written: "5th–3rd century BCE",
       year: -500,
+      added: "2026-11-27",
       tradition: "China",
       form: "Philosophy",
       translator: "Yi-Pao Mei",
@@ -19151,12 +19260,54 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       glossOff: ["Shu_(Egyptian_god)", "Yuan_dynasty", "Sui_dynasty", "Zhuang_people", "Middle_Kingdom_of_Egypt", "Michigan"],
     },
     {
+      id: "ibn-battuta-travels",
+      title: "The Travels of Ibn Battuta",
+      subtitle: "Travels in Asia and Africa, 1325–1354",
+      author: "Ibn Battuta",
+      /* Ibn Juzayy's colophon: the dictation was finished on 9 December 1355. */
+      written: "1355",
+      year: 1355,
+      added: "2026-12-03",
+      tradition: "Medieval Europe",
+      form: "Travel and memoir",
+      translator: "H. A. R. Gibb",
+      edition: "Ibn Battuta: Travels in Asia and Africa, 1325–1354, The Broadway Travellers, George Routledge & Sons, London, 1929",
+      /* US public domain since 2025 (published 1929); Gibb d. 1971, so life plus seventy runs to 2041 — stated. */
+      rights:
+        "Public domain in the United States: H. A. R. Gibb published this translation in London in 1929, and " +
+        "works published that year entered the American public domain in 2025. Gibb died in 1971, so where " +
+        "copyright lasts for the author's life plus seventy years it remains in copyright until the end of 2041. " +
+        "Ibn Battuta's Arabic is nearly seven centuries old. Gibb's introduction, notes and indexes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/travelsinasiaafr0000ibnb",
+      /* NO TRANSCRIPTION EXISTS: read off three OCRs of the 1929 setting and voted word by word (the `ocrvote`
+         layout, .claude/ocr-vote.js, with the entry's tokenFix for the printing's st/ct ligatures and accents).
+         Gibb's selection: two Books, fourteen chapters, titled by their numerals alone. */
+      chapterWord: "Chapter",
+      count: 14,
+      total: 14,
+      parts: [
+        { n: 1, label: "Book I", note: "Tangier to the Indus" },
+        { n: 2, label: "Book II", note: "India, the Maldives, China, Granada and Mali" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered front matter and all fourteen chapters
+         (book-gloss-sweep, 131 keys, Dec 2026). MUHAMMAD is as often Sultan Muhammad ibn Tughluq or Ibn Battuta himself;
+         SHU is Shu‘ayb, JUDAH the patriarch, TIN Dayr at-Tin, SUSA the Tunisian port, ARDS a place near Mecca, DARA,
+         SIWAS (Sivas), RASHID (Harun ar-Rashid), MINA (by Mecca), KHADIJA (the queen of the Maldives), FIVE MOUNTAINS,
+         MANOR (Manor Mandali), PENINSULA (Spain) and TRIPOLI (two cities, neither the modern capital) are namesakes.
+         BADR is the battlefield on the pilgrim road in chapter I and a man's name after it. */
+      glossOff: ["Muhammad", "Shu_(Egyptian_god)", "Kingdom_of_Judah", "Tin", "Susa", "Plough", "Dara_(Gaya)", "Siwa_Oasis",
+        "Rashid", "Mina_(unit)", "Khadija_bint_Khuwaylid", "Five_Mountain_System", "Manorialism", "Peninsula", "Tripoli"],
+      glossOffIn: { "Battle_of_Badr": [[2, 14]] },
+    },
+    {
       id: "bradford-plymouth-plantation",
       title: "Of Plymouth Plantation",
       subtitle: "Bradford's History of the Plymouth Colony",
       author: "William Bradford",
       written: "1630–1651",
       year: 1630,
+      added: "2026-11-28",
       tradition: "Renaissance and early modern",
       form: "History",
       /* NO `translator`: written in English. */
@@ -19178,6 +19329,66 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 2, label: "Book II", note: "The annals, 1620–1646" },
         { n: 3, label: "Appendix" },
       ],
+    },
+    {
+      id: "lincoln-speeches-writings",
+      title: "Speeches and Writings",
+      subtitle: "With the Lincoln–Douglas Debates of 1858",
+      author: "Abraham Lincoln",
+      written: "1832–1865",
+      year: 1832,
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the last piece is of 14 April 1865
+      glossUntil: 1865,
+      /* NO `translator`: written in English. */
+      edition: "The Writings of Abraham Lincoln, edited by Arthur Brooks Lapsley, G. P. Putnam's Sons, New York and London, 1905–1906",
+      /* Lincoln d. 1865, the edition 1905 (New York); Gutenberg 3253's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Abraham Lincoln died in 1865, and this edition of his writings was published in New York in " +
+        "1905, so it is in the public domain in the United States. The text is Project Gutenberg's transcription.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/3253",
+      /* NO `origLang`. Lapsley's seven volumes as the transcription divides them; a section is a year, or in
+         Volumes III and IV a speech or debate of 1858. */
+      chapterWord: "Section",
+      count: 46,
+      total: 46,
+      parts: [
+        { n: 1, label: "Volume I", note: "1832–1843" },
+        { n: 2, label: "Volume II", note: "1843–1858" },
+        { n: 3, label: "Volume III", note: "The Lincoln–Douglas Debates I" },
+        { n: 4, label: "Volume IV", note: "The Lincoln–Douglas Debates II" },
+        { n: 5, label: "Volume V", note: "1858–1862" },
+        { n: 6, label: "Volume VI", note: "1862–1863" },
+        { n: 7, label: "Volume VII", note: "1863–1865" },
+      ],
+    },
+    {
+      id: "gandhi-hind-swaraj",
+      title: "Hind Swaraj",
+      subtitle: "Indian Home Rule",
+      author: "Mohandas K. Gandhi",
+      written: "1909",
+      year: 1909,
+      tradition: "India",
+      form: "Law and politics",
+      // his own English: the Gujarati of 1909, translated by Gandhi and published in 1910
+      translator: "Mohandas K. Gandhi",
+      edition: "Hind Swaraj or Indian Home Rule, Ganesh & Co., Madras, 1919 (the 1910 translation reprinted)",
+      /* Wikisource has no 1910 printing; the 1919 Madras reprint is scan-backed and validated, and Gandhi's
+         foreword to it says it reprints the book "as it is". See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Mohandas K. Gandhi wrote Hind Swaraj in Gujarati in 1909, published his own English " +
+        "translation in 1910 and died in 1948. The text is the validated Wikisource transcription of the " +
+        "Madras reprint of 1919, which gives the 1910 translation unrevised. That printing's prefatory note by " +
+        "C. Rajagopalachari is not reproduced.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Indian_Home_Rule_(1919_edition)",
+      /* NO `origLang`: no Gujarati text is shipped. Twenty chapters and the Appendices. */
+      chapterWord: "Chapter",
+      count: 21,
+      total: 21,
     },
   ];
   const BOOK_BY_ID = {};
@@ -19260,6 +19471,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function bookBundle(id) {
     const name = "book:" + id;
     if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: ["books/" + id + ".js"], after: bookIngest };
+    return name;
+  }
+  // a book's read-aloud lexicon, only where listen/pron/index.js lists one (null otherwise: nothing to fetch)
+  function pronBundle(id) {
+    if ((window.FOLIO_PRON_BOOKS || []).indexOf(id) < 0) return null;
+    const name = "pron:" + id;
+    if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: ["listen/pron/" + id + ".js"] };
     return name;
   }
   function bookOrigBundle(b) {
@@ -19648,6 +19866,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     hideWBTools();
     hideAdminEditBtn();
     ttsStop();        // navigating away silences any in-progress read-aloud
+    if (window.FolioListen) FolioListen.stop();   // …and the Library's player, whose dock lives on <body>
     /* …and drops the outgoing page's keyboard handler. `attachKeys` detaches the previous one, so two
        pages could never both be listening — but a page with no shortcuts of its own attaches nothing, and
        the last handler stayed live over it. Pressing Space on the Library after a study session therefore
@@ -25723,7 +25942,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the menu is BUILT from what is actually there — a row that would do nothing is not shown. Remove is
      here because Highlight writes something permanent: an item that can only ever be added is a trap
      the first time a reader mis-drags. */
-  function wireBookCtxMenu(pageEl, onHighlight, onRemoveHighlight) {
+  function wireBookCtxMenu(pageEl, onHighlight, onRemoveHighlight, onReadFrom) {
     if (!pageEl || pageEl._bkCtxWired) return;
     pageEl._bkCtxWired = true;
     pageEl.addEventListener("contextmenu", (e) => {
@@ -25734,6 +25953,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (!text && !hl) return;                    // nothing to act on → leave the browser's own menu alone
       e.preventDefault();
       const items = [];
+      /* READ FROM HERE (Dec 2026) opens the player at the sentence holding the selection's start, so it is first;
+         "Read just this" is the old Read aloud, the selected words and nothing after them. The range is cloned
+         now: the menu's own click can collapse the selection before the lazy player arrives. */
+      const fromRange = text && inProse && onReadFrom && ttsSupported() ? sel.getRangeAt(0).cloneRange() : null;
+      if (fromRange) items.push({ label: "Read from here", act: () => onReadFrom(fromRange) });
       if (text && inProse) items.push({ label: "Highlight", colors: WB_HL_COLORS, act: (c) => onHighlight(c) });
       if (hl) items.push({ label: "Remove highlight", act: () => onRemoveHighlight(hl) });
       if (text) items.push({ label: "Copy", act: () => copySelText(text) });
@@ -25751,7 +25975,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       } });
       // shown only where the device can actually speak — an item that toasts "not available" is worse
       // than one that is not offered
-      if (text && ttsSupported()) items.push({ label: "Read aloud", act: () => ttsSay([{ text: text }], 0) });
+      if (text && ttsSupported()) items.push({ label: "Read just this", act: () => { if (window.FolioListen) FolioListen.stop(); ttsSay([{ text: text }], 0); } });
       showCtxMenu(e.clientX, e.clientY, items);
     });
   }
@@ -29204,8 +29428,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      day counts (`tlParse` with a `d`), so a year-only card is never placed on a day it does not claim. An event's `at`
      reads "happened", a period's `from` "began" and its `to` "ended". The date is the one the card states, as authored
      (a date before 1582 is the Julian one the sources give). Today is the reader's local calendar day; the pool is the
-     cards a reader can see (`availableCardIdSet`), up to three, the oldest first, the reader's own studied cards ahead
-     of the rest. On a day no card claims the box is not drawn. */
+     cards a reader can see (`availableCardIdSet`), every one of the day, the oldest first (up to three until 2026-12-03);
+     a row opens its glossary term's popup where the card has one, else the card. On a day no card claims the box is not drawn. */
   let _otdIndex = null;
   function otdIndex() {
     if (_otdIndex) return _otdIndex;
@@ -29231,7 +29455,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rows = (otdIndex()[k] || []).slice();
     const studied = (id) => !!(S.cards && S.cards[id]);
     rows.sort((a, b) => (studied(b.id) - studied(a.id)) || (a.p.t - b.p.t));
-    return { key: k, all: rows, top: rows.slice(0, 3).sort((a, b) => a.p.t - b.p.t) };
+    return { key: k, all: rows, top: rows.slice().sort((a, b) => a.p.t - b.p.t) };   // every card of the day (2026-12-03, on request; was the first three)
   }
   function otdYear(p) { const y = Math.abs(p.y); return y + (p.y < 0 ? " BCE" : (p.y < 1000 ? " CE" : "")); }
   function homeOnThisDayHTML() {
@@ -29241,7 +29465,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rows = o.top.map((r) => {
       const t = cardTitle(r.id, 110), col = cardCollectionRoot(r.id);
       const title = t.charAt(0).toUpperCase() + t.slice(1);
-      return '<li><button class="otd-row" type="button" data-card="' + esc(r.id) + '"><span class="otd-y">' + esc(otdYear(r.p)) + "</span>" +
+      const gk = cardTimelineTermKey(cardById(r.id));
+      return '<li><button class="otd-row" type="button" data-card="' + esc(r.id) + '"' + (gk ? ' data-k="' + esc(gk) + '" title="' + esc(title) + ' in the glossary"' : "") + '><span class="otd-y">' + esc(otdYear(r.p)) + "</span>" +
         '<span class="otd-t"><b>' + esc(title) + (r.verb ? " " + r.verb : "") + "</b>" + (col ? "<span>" + esc(nodeTitle(col)) + "</span>" : "") + "</span></button></li>";
     }).join("");
     const more = o.all.length > o.top.length ? " · " + (o.all.length - o.top.length) + " more" : "";
@@ -29250,7 +29475,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<a class="otd-more" href="#timeline/day-' + o.key + '">See ' + esc(day) + " on the timeline" + esc(more) + " →</a></section>";
   }
   function homeOnThisDayWire(root) {
-    root.querySelectorAll(".home-otd .otd-row").forEach((b) => b.addEventListener("click", () => route("card", { id: b.dataset.card })));
+    // a row opens its glossary term's popup (2026-12-03, on request — `cardTimelineTermKey`, as a card timeline's neighbour does); a card with no term opens the card
+    root.querySelectorAll(".home-otd .otd-row").forEach((b) => b.addEventListener("click", () => { if (b.dataset.k) openGlossWin(b.dataset.k, b); else route("card", { id: b.dataset.card }); }));
   }
   function homeWeekHTML(trio) {
     const now = Date.now(), today = dayKey(now);
@@ -36011,8 +36237,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        not drawn (`bk-c2`), since the line is on the first column's side. The column is counted in JS
        because CSS cannot tell which column an auto-placed item landed in once a full-width mark has
        reset the row. */
-    const ERAS = [["Before 500 BCE", (y) => y < -500], ["500 BCE to 1 CE", (y) => y < 1], ["1 CE to 500", (y) => y < 500], ["500 to 1300", (y) => y < 1300], ["After 1300", () => true]];
-    const eraOf = (b) => (b.year == null ? "Undated" : ERAS.find((e) => e[1](b.year))[0]);
+    /* ONE MARK PER CENTURY FROM 1 CE (Dec 2026, on request — it was 1 CE to 500, 500 to 1300, After
+       1300): "1st century CE" holds 1–100, "5th century CE" 401–500, by the row's `year` (its earliest
+       year). Before 1 CE the two broad marks stay. */
+    const ordinal = (n) => n + ((n % 100 >= 11 && n % 100 <= 13) ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+    const eraOf = (b) => (b.year == null ? "Undated" : b.year < -500 ? "Before 500 BCE" : b.year < 1 ? "500 BCE to 1 CE"
+      : ordinal(Math.floor((b.year - 1) / 100) + 1) + " century CE");
     const timelineHTML = (list) => {
       const marks = key === "written";
       const counts = {};
@@ -36087,6 +36317,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         <button class="gz-btn lib-help-btn" id="libHelpBtn" type="button" aria-label="How to use the Library">?</button>
       </div>
       <p class="lib-sortnote" id="bkSortNote" hidden></p>`;
+    /* NEWLY ADDED (Dec 2026, on request: "near the top of the page should also be a banner showcasing the
+       most recently added text(s)"). The texts carrying the LATEST `added` date on their catalogue row, all of
+       them up to four (alphabetical), each a button that opens it. `added` is the UTC day the text's file first
+       reached the repository, read off its git history — never typed from memory. The rows shelved before
+       20 Nov 2026 have no `added`: the clone's history does not reach their arrival, so they are simply never
+       "new". A new text's row gets `added` (`date -u +%F`) in the commit that shelves it. No dated row, no
+       banner. It stands under the page head on both layouts, above the desk and the tools. */
+    const newHTML = (() => {
+      const dated = BOOKS.filter((b) => b.added);
+      if (!dated.length) return "";
+      const last = dated.reduce((m, b) => (b.added > m ? b.added : m), "");
+      const fresh = dated.filter((b) => b.added === last).sort((a, b) => a.title.localeCompare(b.title));
+      const SHOW = 4, d = new Date(last + "T00:00:00Z");
+      const when = isNaN(d) ? "" : d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+      const card = (b) => `<button type="button" class="ln-book bk-tint" data-go="${esc(b.id)}" style="--tile:${bookColor(b)}"
+          aria-label="${esc("Newly added: " + b.title + " by " + b.author)}">
+          <span class="ld-au">${esc(b.author)}</span><span class="ln-t">${esc(b.title)}</span>
+          <span class="ln-s"><span>${esc(b.written)}</span><span>${bookLenText(b)}</span></span></button>`;
+      return `<section class="lib-new${fresh.length === 1 ? " one" : ""}" aria-label="Newly added to the Library">
+          <div class="ln-k"><i aria-hidden="true"></i>Newly added${when ? " · " + esc(when) : ""}</div>
+          <div class="ln-list">${fresh.slice(0, SHOW).map(card).join("")}</div>
+          ${fresh.length > SHOW ? `<p class="ln-more">and ${fresh.length - SHOW} more on the shelf below</p>` : ""}
+        </section>`;
+    })();
     const starBtn = (b, cls) => {
       const fav = isBookFav(b.id);
       return `<button type="button" class="lb-star${cls ? " " + cls : ""}${fav ? " on" : ""}" data-star="${esc(b.id)}" aria-pressed="${fav ? "true" : "false"}"` +
@@ -36166,7 +36420,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       root.innerHTML = `
         <div class="lib-room">
           <aside class="lr-rail" id="lrRail" aria-label="Filter the shelf"></aside>
-          <section class="lr-main">${headHTML}${toolsHTML}<div id="bkShelf" class="lr-list"></div></section>
+          <section class="lr-main">${headHTML}${newHTML}${toolsHTML}<div id="bkShelf" class="lr-list"></div></section>
           <aside class="lr-det bk-tint" id="lrDet" aria-label="The selected text"></aside>
         </div>`;
       const room = root.querySelector(".lib-room"), rail = root.querySelector("#lrRail"), det = root.querySelector("#lrDet");
@@ -36281,8 +36535,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          with how far through it they are and the one button back into it; the others in progress beside
          or under it; and four figures about the shelf. The shelf below is the page it always was, and every
          book on the desk is still in it — the desk is a way in, not a place a book moves to.
-         It stands between the tools and the shelf and steps aside while a search is being typed, so the
-         answer to a search is directly under the box that asked it and the box never moves. */
+         It stands ABOVE the tools (Dec 2026, on request: the search and the sort sit directly over the list
+         they act on) and no longer steps aside while a search is typed — the answer is under the box already,
+         and hiding the desk above it would pull the box out from under the caret. */
       const deskHTML = () => {
         const on = BOOKS.filter((b) => bookState(b) === "on").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
         const done = BOOKS.filter((b) => bookState(b) === "done").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
@@ -36329,8 +36584,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           </section>`;
         return `<div class="ld-top${hero && also ? "" : " solo"}">${hero}${also}</div>${figs}`;
       };
-      root.innerHTML = headHTML + toolsHTML +
-        `<div class="lib-desk" id="bkDesk"${bookQuery.trim() ? " hidden" : ""}>${deskHTML()}</div>` +
+      root.innerHTML = headHTML + newHTML +
+        `<div class="lib-desk" id="bkDesk">${deskHTML()}</div>` + toolsHTML +
         `<div id="bkShelf">${shelfHTML(bookQuery)}</div>`;
       const desk = root.querySelector("#bkDesk"), list = root.querySelector("#bkShelf");
       /* HOLD a banner for its options — share it, or star it (Aug 2026, on request). Same gesture, same
@@ -36347,7 +36602,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       );
       wireShelf();
       repaint = () => {
-        desk.hidden = !!bookQuery.trim();
         desk.innerHTML = deskHTML();
         list.innerHTML = shelfHTML(bookQuery);
         const c = root.querySelector("#bkCount"); if (c) c.textContent = countLine(bookQuery);
@@ -36361,6 +36615,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       });
     }
     const shelf = root.querySelector("#bkShelf");
+    const nb = root.querySelector(".lib-new");
+    if (nb) nb.addEventListener("click", (e) => { const go = e.target.closest("[data-go]"); if (go && bookOf(go.dataset.go)) route("book", { id: go.dataset.go }); });
     /* THE WINDOW CROSSING THE SEAM between the two pages redraws this one as the other — once, and only
        while it is still the page on screen. */
     if (_libMqOff) _libMqOff();
@@ -36674,6 +36930,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${/* the way back to the first-open card, exactly as the shelf's "?" and the Atlas's are — a page
               that explains itself once and then never again is a page whose explanation cannot be
               re-read. It sits at the end of the bar, past the controls it describes. */""}
+        ${/* LISTEN (Dec 2026): the read-aloud player (listen/listen.js, lazy). Drawn wherever the Speech API exists; a
+              device with the API and no voice is told why on the press (ttsSilentNote) rather than shown nothing. */""}
+        ${ttsSupported() ? `<button class="bk-nav bk-listen-btn" type="button" id="bkListen" aria-pressed="false" aria-label="Listen: read the book aloud" title="Listen (read aloud)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><span class="bk-listen-lbl">Listen</span></button>` : ""}
         <button class="bk-nav bk-help-btn" type="button" id="bkHelp" aria-label="How to read a book here" title="How to read a book here">?</button>
       </div>
       <div class="bk-toc" id="bkTocPanel" hidden></div>
@@ -36693,6 +36953,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     const pageEl = root.querySelector("#bkPage");
     const tabsEl = root.querySelector("#bkTabs");
+    let listenPaint = null;   // the read-aloud player's hook, called once a chapter has painted and been laid out
     const tocEl = root.querySelector("#bkTocPanel");
 
     /* THE READING CLOCK (Aug 2026, on request). The study page's own ticker, shared — see
@@ -36822,6 +37083,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           window.scrollTo({ top: Math.max(0, top - 80), behavior: "auto" });
         }
         markPos();
+        if (listenPaint) listenPaint(c);
       });
     }
 
@@ -37122,6 +37384,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        fiftieth of the chapter. */
     let posT = 0;
     function markPos() {
+      // while the read-aloud player is playing, the VOICE owns the place (it writes the sentence it reads)
+      if (window.FolioListen && FolioListen.owns()) return;
       const h = pageEl.offsetHeight || 1;
       // measured a third of the way down the viewport, not at its top edge: that is roughly where a
       // reader's eye is, and it means reopening the book puts the line they stopped on back in front of
@@ -37324,6 +37588,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const ae = document.activeElement;
       if (ae && (ae.isContentEditable || ae.tagName === "INPUT" || ae.tagName === "TEXTAREA" || ae.tagName === "SELECT")) return;
+      if (window.FolioListen && FolioListen.key(e)) return;   // the player's keys, only while it is open
       if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
       else if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
     });
@@ -37402,7 +37667,45 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         p.normalize();
       });
     }
-    wireBookCtxMenu(pageEl, addHighlight, removeHighlight);
+    /* ---- LISTEN: the read-aloud player (Dec 2026; listen/listen.js, docs/library-feature.md "The read-aloud player") ----
+       app.js keeps the button, the selection menu's "Read from here" and this context; the player is lazy. */
+    function listenEnsureOrig() {
+      if (pageEl.querySelector(".bk-bi")) { if (!bookOrigOn()) toggleOrig(); return Promise.resolve(true); }
+      if (!b.origLang || cur.intro) return Promise.resolve(false);
+      return ensureData(bookOrigBundle(b)).then((ok) => {
+        if (!ok || !pageEl.isConnected || !bookOriginal(b.id)) return false;
+        const h = pageEl.offsetHeight || 1;
+        const frac = Math.max(0, Math.min(1, (window.scrollY + window.innerHeight * 0.35 - pageEl.offsetTop) / h));
+        setBookOrigOn(true); paint(cur, frac);
+        return !!pageEl.querySelector(".bk-bi");
+      });
+    }
+    const listenBtn = root.querySelector("#bkListen");
+    const listenCtx = () => ({
+      b, chapters, pageEl, root, setReadingPos, bookPhone, ttsEnVoices, ttsVoiceEn, speechVoiceFor, prefersReducedMotion,
+      getCur: () => cur, go: (c) => go(c, true), getPos: () => readingPos(b.id), ensureOriginal: listenEnsureOrig,
+      toast: (m) => toast(m), onPaint: (fn) => { listenPaint = fn; },
+      onState: (on) => {
+        if (!listenBtn) return;
+        listenBtn.classList.toggle("on", on);
+        listenBtn.setAttribute("aria-pressed", on ? "true" : "false");
+        const l = listenBtn.querySelector(".bk-listen-lbl"); if (l) l.textContent = on ? "Listening" : "Listen";
+      },
+    });
+    function listenOpen(range) {
+      if (!ttsCanSpeak()) { toast(ttsSilentNote(), TTS_NOTE_MS); return; }
+      ensureData("listen").then((ok) => {
+        if (!pageEl.isConnected) return;
+        if (!ok || !window.FolioListen) { toast("The player could not be loaded. Check your connection and try again."); return; }
+        const pb = pronBundle(b.id);
+        // a lexicon that fails to load costs the names their pronunciation, not the book its voice
+        (pb ? ensureData(pb) : Promise.resolve(true)).then(() => { if (pageEl.isConnected) FolioListen.open(listenCtx(), { range: range }); });
+      });
+    }
+    if (listenBtn) listenBtn.addEventListener("click", () => {
+      if (window.FolioListen && FolioListen.isOpen()) FolioListen.stop(); else listenOpen(null);
+    });
+    wireBookCtxMenu(pageEl, addHighlight, removeHighlight, (range) => listenOpen(range));
 
     // …and an ADDRESSED section starts at the top even when it happens to be the chapter the reader left,
     // which is the "a deliberate move starts at the top; only a resume restores a depth" rule again
@@ -44679,6 +44982,101 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     clearTimeout(_noteT);
     setCardNote(box.getAttribute("data-cardnote"), ta.value);
   }, true);
+  /* ---------- DATE LINE CITATIONS ----------
+     THE DATE LINE CITES ITS SOURCES (Dec 2026, on request: "ensure the dating sections on all cards have
+     source citation"). Each row of the date line gets a footnote marker that points into the card's own
+     source list, the same apparatus the background uses.
+
+     THE MARKERS ARE DERIVED AT RENDER TIME, NEVER STORED. The citation for a date is already in the card:
+     the background repeats the date line's figures (card-authoring.md) and every sentence of it carries
+     its markers. So a row cites the sentence that states its year, and nothing new is claimed. Storing
+     the markers in `answerDate` instead would have put them on every other surface that prints the date
+     line (Timeline, the place panel, the editor, an export), where no source list stands behind them and
+     `sup.fn:empty::before` would print bare numbers, and would have broken every parser of the field.
+
+     Three tiers, strictest first, and a row that none of them reaches is LEFT UNCITED, never given the
+     card's main source on trust (a citation the source does not carry is a fabricated one):
+       1. "year"   — the background sentence sharing the most of the row's years (ordinals, decades and
+                     small numbers count only with an era or unit beside them); a tie goes to the sentence
+                     naming more of the row's own words, label and value (the month of "August 1839"). The row takes that sentence's markers.
+       2. "source" — a source whose own TITLE or address states every year of the row (a constitution's "1983 (rev.
+                     2014)", a charter's date); never its publication year, volume or pages.
+       3. "words"  — a row that holds NO figure at all (Result, Location): the sentence naming most of the
+                     row's own longer words. A row with a figure that tiers 1–2 miss (a birth year the
+                     background never states) is not given a sentence that merely names its place.
+     `node .claude/test-date-cites.js` slices this block out by its markers, runs it over every card and
+     lists the rows still uncited. Re-run it after touching this block. */
+  const DATE_CITE_STOP = ["about", "after", "before", "under", "until", "since", "victory", "their", "which", "first",
+    "century", "centuries", "years", "later", "early", "between", "around"];
+  function dateLineCites(answerDate, abstract, sources) {
+    const plain = (h) => String(h || "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/gi, " ").replace(/&amp;/gi, "&")
+      .replace(/[‐-―−]/g, "-").replace(/(\d),(?=\d{3}\b)/g, "$1").replace(/\s+/g, " ");
+    const ERA = /^\s*(?:-\s*\d+(?:\.\d+)?\s*)?(?:BCE|BC|CE|AD|BP|Mya|Myr|Ma|kya|ka|Gya|Ga|million|billion|thousand)\b/i;
+    const toks = (h) => {
+      const t = plain(h), out = new Set(), rx = /(\d+(?:\.\d+)?)(st|nd|rd|th|s)?\b/gi;
+      let m;
+      while ((m = rx.exec(t))) {
+        const n = m[1], suf = m[2], after = t.slice(rx.lastIndex, rx.lastIndex + 16);
+        if (suf) out.add(n + suf.toLowerCase());
+        else if (+n >= 100 || n.indexOf(".") >= 0 || ERA.test(after)) out.add(n);
+      }
+      return out;
+    };
+    const words = (h, min) => plain(h).toLowerCase().split(/[^a-zÀ-ɏ]+/).filter((w) => w.length >= min);
+    const units = [], urx = /([\s\S]*?)((?:<sup class="fn" data-fn="\d+"><\/sup>\s*)+)/g;
+    let m;
+    while ((m = urx.exec(String(abstract || "")))) {
+      const nums = [];
+      m[2].replace(/data-fn="(\d+)"/g, (x, d) => { if (nums.indexOf(+d) < 0) nums.push(+d); return x; });
+      units.push({ text: plain(m[1]).toLowerCase(), words: new Set(words(m[1], 3)), toks: toks(m[1]), nums });
+    }
+    // only a source's TITLE and address are read: its publication year, volume and pages say nothing of the date
+    const srcToks = (sources || []).map((s) => {
+      const t = String(s || ""), parts = [];
+      t.replace(/<i>([\s\S]*?)<\/i>|[\u201c"]([^\u201d"]*)[\u201d"]|(https?:\/\/\S+)/g, (x, i, q, u) => { parts.push(i || q || String(u).replace(/[_\/.-]/g, " ")); return x; });
+      return toks(parts.join(" "));
+    });
+    const rows = [], rrx = /<span class="dt-k">([^<]*)<\/span>\s*<span class="dt-v">([\s\S]*?)<\/span>|<span class="dt-v dt-sub">([\s\S]*?)<\/span>/g;
+    String(answerDate || "").replace(rrx, (all, k, v, sub) => {
+      if (sub != null) { if (rows.length) rows[rows.length - 1].v += " " + sub; }
+      else rows.push({ k: k || "", v: v || "" });
+      return all;
+    });
+    return rows.map((r) => {
+      const T = toks(r.v), lw = words(r.k, 4).concat(words(r.v, 3));
+      let best = null, bs = 0, bl = 0;
+      units.forEach((u) => {
+        let s = 0;
+        T.forEach((x) => { if (u.toks.has(x)) s++; });
+        if (!s) return;
+        const l = lw.filter((w) => u.words.has(w)).length;
+        if (s > bs || (s === bs && l > bl)) { best = u; bs = s; bl = l; }
+      });
+      if (best) return { label: r.k, value: r.v, nums: best.nums, how: "year" };
+      const src = [];
+      srcToks.forEach((st, i) => { let all = T.size > 0; T.forEach((x) => { if (!st.has(x)) all = false; }); if (all) src.push(i + 1); });
+      if (src.length) return { label: r.k, value: r.v, nums: src.slice(0, 3), how: "source" };
+      if (T.size) return { label: r.k, value: r.v, nums: [], how: "" };   // a figure no sentence states stays uncited
+      const vw = words(r.v, 5).filter((w) => DATE_CITE_STOP.indexOf(w) < 0);
+      let bw = null, bn = 0;
+      units.forEach((u) => { let s = 0; vw.forEach((w) => { if (u.text.indexOf(w) >= 0) s++; }); if (s > bn) { bw = u; bn = s; } });
+      if (bw) return { label: r.k, value: r.v, nums: bw.nums, how: "words" };
+      return { label: r.k, value: r.v, nums: [], how: "" };
+    });
+  }
+  // the date line as the card back prints it: each row's value closed by its markers (wireFootnotes numbers them)
+  function dateLineCitedHTML(c) {
+    const html = String((c && c.answerDate) || "");
+    if (!html || html.indexOf('<sup class="fn"') >= 0) return html;
+    let cites;
+    try { cites = dateLineCites(html, c.abstract, cardSources(c)); } catch (e) { return html; }
+    let i = 0;
+    return html.replace(/(<span class="dt-k">[^<]*<\/span>\s*<span class="dt-v">[\s\S]*?)(<\/span>)/g, (all, head, close) => {
+      const r = cites[i++];
+      return r && r.nums.length ? head + r.nums.map((n) => '<sup class="fn" data-fn="' + n + '"></sup>').join("") + close : all;
+    });
+  }
+  /* ---------- END DATE LINE CITATIONS ---------- */
   function buildBack(c) {
     c = cardFillExtra(c);   // the lazy half may have landed after this card was drawn — see cardFillExtra
     // a custom type owns the whole of the back — but keeps the site's own source apparatus below it, since
@@ -44707,7 +45105,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       html += '<div class="answer-av">' +
         (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>" + cnHTML + flagHTML + "</div>"
                             : '<span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>");
-      html += '<div class="av-row">' + (c.answerDate || "") + "</div></div>";
+      html += '<div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";   // each row cites its source (dateLineCites)
       // (how many separate days this card has been recalled on used to close `.answer-main` here; it is in
       // the study card's header row now — see critPipsHTML)
       html += "</div>";
