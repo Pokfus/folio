@@ -1064,6 +1064,64 @@ function ramSarga(b, c) {
 }
 const ramDev = (n) => String(n).split("").map((c) => "०१२३४५६७८९"[+c]).join("");
 
+/* ---------- THE MAHABHARATA'S EIGHTEEN PARVAS (Ganguli) ----------
+   THE TAB IS THE CITATION, as in the Ramayana: a passage of Ganguli is cited by book and section —
+   "Sabha Parva, Section LXVIII" — and the tab reads 2.68. The parva is the PART.
+
+   `vol` is the Gutenberg file the book is in (15474–15477, four volumes of the transcription);
+   `last` is the highest section number the transcription HEADS in that book and `skip` the numbers
+   it never heads, measured over the four files before the table was written (Dec 2026). The
+   transcription is John Bruno Hare's for sacred-texts.com (2003–05), and his numbering is the one a
+   reader meets online — sacred-texts' pages and Gutenberg's files both follow it — so it is the one
+   kept. It was laid against the Internet Archive's OCR of two printings (the Bharata Press volumes of
+   1884–94, `mahabharataofkri0Nroyp`, and a later issue, `mahabharataofkriNNroypuoft`), every section's
+   opening words searched for in the printed text and the printed head above it read: 2,108 heads, and
+   they agree except in stretches of three books, where the transcription runs one or two numbers
+   behind the printing — Sabha from section 27 to the end, Drona 24–53 (two behind) and 89–178,
+   Santi 355–363 — and then skips a number to catch up (the `skip` rows). That is said in the
+   front matter rather than renumbered: renumbering would part this text from every link to it.
+   `numeric`: the books whose heads the transcription sets as bare figures ("12") rather than
+   "SECTION XII" (8–11 and 16–18, proofed by a second hand). `combined`: the one head that names two
+   sections, Santi's "SECTION XXXIV-XXXV" — the printing heads it "SECTION XXXIV & XXXV" itself.
+   Hoisted above the BOOKS table for the reason RAM_BOOKS is. */
+const MAHA_BOOKS = [
+  { n: 1, name: "Adi Parva", vol: 15474, last: 236, skip: [] },
+  { n: 2, name: "Sabha Parva", vol: 15474, last: 80, skip: [67] },
+  { n: 3, name: "Vana Parva", vol: 15474, last: 313, skip: [] },
+  { n: 4, name: "Virata Parva", vol: 15475, last: 72, skip: [] },
+  { n: 5, name: "Udyoga Parva", vol: 15475, last: 199, skip: [] },
+  { n: 6, name: "Bhishma Parva", vol: 15475, last: 124, skip: [] },
+  { n: 7, name: "Drona Parva", vol: 15475, last: 203, skip: [54, 55, 189] },
+  { n: 8, name: "Karna Parva", vol: 15476, last: 96, skip: [], numeric: true },
+  { n: 9, name: "Shalya Parva", vol: 15476, last: 65, skip: [], numeric: true },
+  { n: 10, name: "Sauptika Parva", vol: 15476, last: 18, skip: [], numeric: true },
+  { n: 11, name: "Stri Parva", vol: 15476, last: 27, skip: [], numeric: true },
+  { n: 12, name: "Santi Parva", vol: 15476, last: 365, skip: [364], combined: { from: 34, to: 35 } },
+  { n: 13, name: "Anusasana Parva", vol: 15477, last: 168, skip: [] },
+  { n: 14, name: "Aswamedha Parva", vol: 15477, last: 92, skip: [] },
+  { n: 15, name: "Asramavasika Parva", vol: 15477, last: 39, skip: [] },
+  { n: 16, name: "Mausala Parva", vol: 15477, last: 8, skip: [], numeric: true },
+  { n: 17, name: "Mahaprasthanika Parva", vol: 15477, last: 3, skip: [], numeric: true },
+  { n: 18, name: "Svargarohanika Parva", vol: 15477, last: 6, skip: [], numeric: true },
+];
+/* Every tab in order: the translator's preface first (chapter 1, in the Adi Parva's part), then each
+   section the transcription heads. `s` is the section, `to` the second number of a combined head. */
+const MAHA_SECTIONS = [{ b: 1, s: 0 }];
+const MAHA_PARTS = [];
+for (const K of MAHA_BOOKS) {
+  const from = K.n === 1 ? 1 : MAHA_SECTIONS.length + 1;
+  const skip = new Set(K.skip);
+  for (let s = 1; s <= K.last; s++) {
+    if (skip.has(s)) continue;
+    if (K.combined && s === K.combined.to) continue;
+    MAHA_SECTIONS.push(K.combined && s === K.combined.from ? { b: K.n, s: s, to: K.combined.to } : { b: K.n, s: s });
+  }
+  MAHA_PARTS.push({ n: K.n, from: from, to: MAHA_SECTIONS.length });
+}
+function mahaAt(n) { return MAHA_SECTIONS[n - 1] || null; }
+const mahaCite = (a) => a.s === 0 ? "Translator's Preface" : a.b + "." + a.s + (a.to ? "–" + a.to : "");
+
+
 /* THE MAXIMS OF PTAHHOTEP's forty-seven section marks, in the order the edition prints them: the
    petition and the title, thirty-seven maxims, then the epilogue, which is numbered straight on
    from 38 with a lettered block at each end. LETTERS AND NUMBERS IN ONE INTERLEAVED RUN — a reader
@@ -1654,6 +1712,103 @@ function plinyTei(xml) {
 const FEDERALIST_DAWSON = [...Array.from({ length: 76 }, (_, i) => i + 1), 78, 79, 80, 81, 82, 83, 84, 85];
 const FEDERALIST_MODERN = FEDERALIST_DAWSON.map((d) =>
   d <= 28 || d >= 78 ? String(d) : d === 29 ? "30" : d === 30 ? "31" : d === 31 ? "32–33" : d === 35 ? "29" : String(d + (d <= 34 ? 2 : 1)));
+
+/* GIBB'S IBN BATTUTA (1929): the printing's own type, read before the vote (`ocr.tokenFix`, see .claude/ocr-vote.js).
+   1. THE st AND ct LIGATURES. Each scan misreads them its own way: the Internet Archive's as a capital St at the head
+      of a word ("Stay", "Still") or é & ¢ € before the t ("moét", "diari&t", "san¢tuaries", "distri€t") or tt
+      ("mutt"); Kerala's as Sl, ft, fl, dl ("Slay", "moft", "mufl", "Condlantine"); the Digital Library of India's as
+      Al, ^, ft, fr ("Alay", "^ill", "diftrift", "frreet"). A token that is not a word is read through every
+      combination of its candidate glyphs and taken only where EXACTLY ONE combination is a word; a capital St, Sl or
+      Al is lowered only mid-sentence (the token before ends no sentence) and only to a word.
+   2. THE ACCENTS on a name's long vowels ("qádí", "Abú"), which the scans read as a 4, an A inside a word, or ii:
+      read as the plain vowel; any other accented vowel the engines produce is stripped. */
+const BATTUTA_LIG = [["ft", ["st", "ct"]], ["fl", ["st"]], ["fr", ["st"]], ["^l", ["st"]], ["^", ["st", "ct"]],
+  ["é", ["s", "c"]], ["&", ["s", "c", "st", "ct"]], ["¢", ["c", "s"]], ["€", ["c", "s"]], ["£", ["s", "st"]], ["tt", ["st"]], ["dl", ["st"]]];
+function battutaToken(t, prev, isWord, lex) {
+  /* 0. A CHAPTER'S DROP CAPITAL, which the first scan alone misreads ("Arter", "Wuewn", "Tue"): left to the vote, the
+     other scans' reading was inserted after the token BEFORE it — the last word of the chapter before. */
+  const DROP = { Arter: "After", Arrer: "After", Wuewn: "When", WuEN: "When", Tur: "The", Tue: "The", Firreen: "Fifteen" };
+  if (!prev && DROP[t]) return DROP[t];
+  if (prev === "I" && t === "terr") return "left";
+  const m = /^([^A-Za-zÀ-ɏ^&¢€£]*)(.*?)([^A-Za-zÀ-ɏ&£]*)$/.exec(t);
+  if (!m || !m[2]) return t;
+  let c = m[2];
+  const word = (w) => /^[A-Za-z’'-]+$/.test(w) && w.split("-").every((p) => !p || isWord(p));
+  /* a word broken at a line end reaches here joined by "-" and a soft hyphen: read the ligature on the joined
+     word, and keep the break (for the engine's dehyphen to judge) unless a ligature was read */
+  const broken = c.includes("-\u00ad"), whole = c.replace(/-\u00ad/g, "");
+  if (broken && !word(whole)) c = whole;
+  if (!word(c)) {
+    // every combination of the candidate glyphs (at most 6 sites)
+    const sites = [];
+    for (let i = 0; i < c.length; i++) for (const [g, alts] of BATTUTA_LIG) if (c.startsWith(g, i)) sites.push({ i, g, alts });
+    if (sites.length && sites.length <= 6) {
+      const got = new Set();
+      const walk = (k, at, acc) => {
+        if (k === sites.length) { const w = acc + c.slice(at); if (word(w)) got.add(w); return; }
+        const s = sites[k];
+        if (s.i < at) return walk(k + 1, at, acc);
+        walk(k + 1, at, acc);                                  // this site read as printed
+        for (const a of s.alts) walk(k + 1, s.i + s.g.length, acc + c.slice(at, s.i) + a);
+      };
+      walk(0, 0, "");
+      got.delete(c);
+      if (got.size === 1) c = [...got][0];
+    }
+  }
+  if (broken && c === whole) c = m[2];
+  // the ligature read as a capital inside a capitalised word ("ConStantinople", "MoSt High", "WeStern")
+  if (/^[A-Z][a-z]+S[tl][a-z]/.test(c)) { const v = c.replace(/(?<=[a-z])S[tl](?=[a-z])/g, "st"); if (word(v) || !word(c)) c = v; }
+  // the ligature read as a capital INSIDE a word ("moSt", "firSl", "manufaCtured", "diSlrift")
+  if (/^[a-z]+[A-Z]/.test(c)) {
+    const low = c.replace(/S[lf](?=[a-z])/g, "st").toLowerCase(), low2 = low.replace(/ft/g, "ct");
+    if (word(low)) c = low; else if (word(low2)) c = low2;
+  }
+  // the article's hyphen lost before a capital ("alMarqab", "azZahir", "Abu’lHasan")
+  c = c.replace(/(^|[’'‘])(al|az|ar|as|an|ad|at|ash|l)(?=[A-Z][a-z])/, "$1$2-");
+  // a capital St / Sl / Al mid-sentence is the ligature at the head of a lower-case word
+  const mid = prev && !/[.!?]["”’)\]]*$/.test(prev) && !/^["“‘(]/.test(m[1]);
+  const cap = /^(St|Sl|Al)([a-z][a-z’']*)$/.exec(c);
+  if (cap && mid && isWord("st" + cap[2]) && !(cap[1] === "Al" && isWord(c))) c = "st" + cap[2];
+  else if (cap && cap[1] !== "St" && !isWord(c) && isWord("st" + cap[2])) c = "St" + cap[2];
+  // the accents
+  if (/[A-Za-z]/.test(c)) {
+    c = c.replace(/A4|4A/g, "a").replace(/(?<=[A-Za-z])4(?=[A-Za-z’']|$)/g, "a").replace(/^4(?=s-)/, "a").replace(/^4(?=[a-z]{2})/, "A")
+      // an italic l read as a slash ("a/-Fadgir", "maha/lla")
+      .replace(/^a\/-/, "al-").replace(/(?<=[a-z])\/(?=[a-z])/g, "l").replace(/(?<=[a-z])A(?=[a-z’']|$)/g, "a").replace(/^([A-Z])A(?=[a-z])/, "$1a");
+    if (/^[A-Z]/.test(c) && /ii/.test(c) && !isWord(c)) c = c.replace(/ii/g, "u");
+    c = c.normalize("NFD").replace(/[̀-ͯ]/g, "").normalize("NFC");
+  }
+  /* 3. AN ACCENT READ AS A CONSONANT (second pass, `lex` = every witness's tokens counted): the DLI's scan reads á
+     as d ("Hijdz", "qddi"), ī as f ("ad-Dfn"), Kerala's ī as l ("Dln"), any of them ū as ii, and now and then ā as e
+     ("Jalel"). Inside a token that is not a word, a d, f or l standing between two consonants, or an ii, becomes the
+     vowel where the scans print that form at least twice; an e only where they print the other form more often. */
+  if (lex && /[A-Za-z]/.test(c) && !word(c)) {
+    const cons = (ch) => !!ch && /[bcdfghjklmnpqrstvwxyz‘’']/i.test(ch);
+    const n = (w) => lex.get(w) || 0;
+    for (let round = 0; round < 3 && !word(c); round++) {
+      let best = null, bn = 0;
+      for (let i = 0; i < c.length; i++) {
+        const ch = c[i];
+        let v = null, need = 2;
+        if (/[dfl]/.test(ch) && i > 0 && cons(c[i - 1]) && (i === c.length - 1 || cons(c[i + 1]))) v = c.slice(0, i) + (ch === "d" ? "a" : "i") + c.slice(i + 1);
+        else if (ch === "d" && i > 0 && cons(c[i - 1]) && i < c.length - 1 && !cons(c[i + 1])) v = c.slice(0, i) + "a" + c.slice(i + 1), need = Math.max(2, n(c) + 1);
+        else if (ch === "i" && c[i + 1] === "i") v = c.slice(0, i) + "u" + c.slice(i + 2);
+        else if (ch === "e" && i > 0 && cons(c[i - 1]) && (i === c.length - 1 || cons(c[i + 1]))) v = c.slice(0, i) + "a" + c.slice(i + 1), need = n(c) + 1;
+        if (v && n(v) >= need && n(v) > bn) { best = v; bn = n(v); }
+      }
+      if (!best) break;
+      c = best;
+    }
+    /* a lower-case term (Gibb sets them in italic: "khdngah", "fitydn", "bdlisht") seldom recurs, so lex cannot vouch
+       for it: a d between two consonants of a lower-case token that is not a word is read as the vowel unsupported —
+       but not after n, r, l or d, where English joins a d to the next consonant ("hundredweights", "a land") */
+    if (/^[a-z]/.test(c) && !word(c)) c = c.replace(/(?<=[bcfghjkmpqstvwxyz])d(?=[bcfghjklmnpqrstvwxyz])/g, "a");
+  }
+  // a raised note figure read as ? after a comma or a stop ("Taashifin,?")
+  // and a note figure read as ^ ™ % _ or \ after a word or its stop ("among^", "Christians.™")
+  return m[1] + c + m[3].replace(/^([,;.:])\?$/, "$1").replace(/[\^™%_\\]+/g, "");
+}
 
 /* War and Peace's seventeen divisions, as the Gutenberg text heads them; the chapter counts were read off the text
    and `extractWarPeace` checks them on every run. */
@@ -16539,6 +16694,124 @@ const BOOKS = {
       minChars: 40,
     },
   },
+  "mahabharata": {
+    title: "The Mahabharata",
+    subtitle: "महाभारतम्",
+    author: "Vyasa",
+    translator: "Kisari Mohan Ganguli",
+    edition:
+      "The Mahabharata of Krishna-Dwaipayana Vyasa, translated into English prose from the original " +
+      "Sanskrit text, published by Pratap Chandra Roy, Bharata Press, Calcutta, 1883–1896",
+    written: "c. 400 BCE – 400 CE",
+    year: -400,
+
+    /* ---------- THE LICENCE — on the ground Gutenberg cleared it on ----------
+       The poem is between sixteen hundred and two thousand four hundred years old. Ganguli's prose was
+       issued in parts by Pratap Chandra Roy (1842–1895) at the Bharata Press, Calcutta, from 1883 to
+       1896 — Wikipedia's article on Ganguli, and the [1883-1896] on every book's title page in the
+       transcription — so it is public domain in the United States as a work published before 1929,
+       which is what Project Gutenberg cleared it on. GANGULI'S DEATH YEAR IS NOT STATED by any source
+       reached when this was imported (Wikipedia gives none; Gutenberg's catalogue record and Open Library
+       give no dates), so no life-plus term is computed or asserted: the Lewis and Clark rule, that the
+       rights line says what was established and no more.
+
+       THE TRANSCRIPTION is John Bruno Hare's for sacred-texts.com (2003–05; books 8–11 and 16–18 proofed
+       by Mantra Caitanya, volume 3 reproofed by David King for Gutenberg in 2010), as the four files say.
+       It names no printed edition. Measured against the Internet Archive's OCR of two printings (see
+       MAHA_BOOKS) its section numbers depart in four stretches, and it has one passage out of order,
+       which `gangRepair` puts back on the printed page's evidence.
+
+       WHAT IS NOT TAKEN: Gutenberg's header and licence; each book's title page (title, "Translated into
+       English Prose from the Original Sanskrit Text", the scanning credit). The Translator's Preface IS
+       taken, as the first tab — it is Ganguli's, signed, and the only place he says how he worked. The
+       Harivamsa is not part of this translation. */
+    rights:
+      "Public domain. The poem is many centuries old, so the work itself has never been in copyright. " +
+      "Kisari Mohan Ganguli's English translation was published at Calcutta by Pratap Chandra Roy in " +
+      "parts between 1883 and 1896, so it is out of copyright in the United States as a work published " +
+      "before 1929, which is the ground on which Project Gutenberg distributes it. The text is John " +
+      "Bruno Hare's transcription for the Internet Sacred Text Archive (2003–2005), as published by " +
+      "Project Gutenberg in four volumes. The modern translations — J. A. B. van Buitenen's, begun in " +
+      "1973, and Bibek Debroy's of 2010–2014 among them — are in copyright and are not used.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/15474",
+    /* FOUR FILES, one per volume of the transcription. GUTENBERG'S OWN SITE WAS DOWN FOR MAINTENANCE when
+       this was imported (3 Dec 2026), so `urls` are the same ebooks on Gutenberg's own pglaf.org mirror,
+       while `sourceUrl` names the first ebook itself; the other three are 15475, 15476 and 15477. */
+    urls: {
+      15474: "https://gutenberg.pglaf.org/1/5/4/7/15474/15474.txt",
+      15475: "https://gutenberg.pglaf.org/1/5/4/7/15475/15475.txt",
+      15476: "https://gutenberg.pglaf.org/1/5/4/7/15476/15476.txt",
+      15477: "https://gutenberg.pglaf.org/1/5/4/7/15477/15477.txt",
+    },
+    layout: "ganguli",
+    /* "Chapter", not "Section": the reader prints the chapter word before the tab's RUNNING number, and
+       "Section 1500" would claim a section Ganguli never numbered. The citation is the tab's title. */
+    chapterWord: "Chapter",
+    chapters: MAHA_SECTIONS.map((_, i) => i + 1),
+    titleOf: (n) => { const a = mahaAt(n); return a ? mahaCite(a) : String(n); },
+    parts: MAHA_PARTS,
+    // the shortest section is Drona 203, a few lines closing the book
+    minChars: 400,
+
+    about: [
+      "<b>The Mahabharata</b> is the longer of the two great epics of ancient India, and one of the " +
+        "longest poems ever composed. Its story is a quarrel inside one royal family, the house of Kuru: " +
+        "the five <b>Pandava</b> brothers — Yudhishthira, Bhima, Arjuna and the twins Nakula and " +
+        "Sahadeva — and their hundred cousins the <b>Kauravas</b>, led by Duryodhana, contend for the " +
+        "kingdom whose capital is Hastinapura. The Pandavas lose everything at a game of dice, spend " +
+        "twelve years in the forest and a thirteenth in disguise, and the dispute ends in an eighteen-day " +
+        "battle on the plain of <b>Kurukshetra</b> in which almost everyone on both sides is killed.",
+      "Around that story the poem gathers a great deal more: tales told to the exiles in the forest — " +
+        "Nala and Damayanti, Savitri and Satyavan, the abridged story of Rama — and, after the war, two " +
+        "whole books of instruction on kingship, duty and liberation, given by the dying Bhishma from a " +
+        "bed of arrows. On the eve of the battle Krishna's counsel to Arjuna is the <b>Bhagavad Gita</b>, " +
+        "which here is sections 25 to 42 of the Bhishma Parva (6.25–6.42), one section to each of its " +
+        "eighteen chapters. Tradition ascribes the whole to the sage <b>Vyasa</b>, who is also a character " +
+        "in it, the grandfather of both sides. The text as we have it grew over many centuries, roughly " +
+        "from the fourth century BCE to the fourth century CE.",
+      "It is told as a story within a story. The bard <b>Ugrasrava</b> recites it to sages gathered in " +
+        "the Naimisha forest, as he heard it recited by Vaisampayana, Vyasa's pupil, to King Janamejaya, " +
+        "the Pandavas' great-grandson; inside that, the battle is narrated to the blind Kaurava king " +
+        "Dhritarashtra by his charioteer <b>Sanjaya</b>. That is why sections open on \"Vaisampayana said\" " +
+        "or \"Sanjaya said\", and why speeches are often nested three quotation marks deep.",
+      "The poem is arranged in eighteen books called <b>parvas</b>, each divided into sections. A passage " +
+        "of this translation is cited by book and section — Sabha Parva, Section LXVIII — and that is how " +
+        "it is laid out here: the tabs are the sections, written as <b>2.68</b>, under their eighteen " +
+        "books. Where the printed page names the smaller division a section belongs to, such as the " +
+        "<i>Sambhava Parva</i> inside the first book, the tab carries that name too.",
+      "The translation is <b>Kisari Mohan Ganguli's</b>, the first complete one in English. It was " +
+        "published in parts at Calcutta between 1883 and 1896 by <b>Pratap Chandra Roy</b>, who raised " +
+        "the money for it; Ganguli's name was at first kept off the title pages, and for years readers " +
+        "took Roy for the translator. His own preface, the first tab here, says how the work began and " +
+        "how he went about it. The English is deliberately close to the Sanskrit: the epithets are kept " +
+        "(\"that bull among men\", \"that chastiser of foes\"), the long sentences keep their shape, and " +
+        "words the Sanskrit implies but does not say are added in round brackets. It reads slowly, and " +
+        "it is the one complete Mahabharata in English that anyone may freely reproduce.",
+      "Ganguli worked from the received text of his day, read with the commentary of <b>Nilakantha</b>, " +
+        "and his notes cite Nilakantha and the Bombay and Burdwan editions on line after difficult line. " +
+        "It is not the critical edition later prepared at the Bhandarkar Oriental Research Institute in " +
+        "Poona, which leaves out many passages it judges later additions, so this text is longer and " +
+        "divides differently from translations made from that. A reader wanting a modern scholarly " +
+        "rendering should look for J. A. B. van Buitenen's or Bibek Debroy's, both in copyright.",
+      "<b>Ganguli's own notes are here</b>, 3,820 of them, each folded under the section that cites it. " +
+        "The transcription of seven books — the Karna, Shalya, Sauptika, Stri, Mausala, Mahaprasthanika " +
+        "and Svargarohanika Parvas — carries none.",
+      "<b>The text is a transcription made for the Internet Sacred Text Archive</b> between 2003 and " +
+        "2005, and published by Project Gutenberg. It is the text through which most readers meet " +
+        "Ganguli online, and its section numbers are the ones kept here, but they are not everywhere the " +
+        "printed edition's. In four stretches the transcription runs one or two numbers behind the " +
+        "printing — in the Sabha Parva from section 27 to the end, in the Drona Parva from 24 to 53 and " +
+        "from 89 to 178, and in the Santi Parva from 355 to 363 — and then skips a number to catch up, " +
+        "so there is no 2.67, no 7.54 or 7.55, no 7.189 and no 12.364. Nothing is missing at those " +
+        "points; only the numbering moves. The Santi Parva's 12.34–35 is one section headed with two " +
+        "numbers, as it is in print.",
+      "In one place the transcription had its pages out of order. In the Adi Parva the end of section " +
+        "176 and the start of 177 had been set inside 175, and the transcriber marked the break without " +
+        "mending it. They are put back here in the order of the printed edition of 1884, with nothing " +
+        "added. Where the transcriber noted a gap or an illegible word, his note is kept in small type.",
+    ],
+  },
   "ptahhotep": {
     title: "The Maxims of Ptahhotep",
     subtitle: "The Instruction of Ptah-hotep",
@@ -25351,6 +25624,159 @@ const BOOKS = {
     },
   },
 
+  "ibn-battuta-travels": {
+    title: "The Travels of Ibn Battuta",
+    subtitle: "Travels in Asia and Africa, 1325–1354",
+    author: "Ibn Battuta",
+    translator: "H. A. R. Gibb",
+    edition: "Ibn Battuta: Travels in Asia and Africa, 1325–1354, translated and selected by H. A. R. Gibb, The Broadway Travellers, George Routledge & Sons, London, 1929",
+    // Ibn Juzayy's colophon: the dictation was finished on 3 Dhu'l-hijja 756, 9 December 1355 (p. 339 of the printing)
+    written: "1355",
+    year: 1355,
+
+    /* ---------- THE LICENCE, WITH A LIMIT TO STATE ----------
+       Gibb published this selection in London in 1929 (the Broadway Travellers; the title page of the 1963
+       impression reads "First published in this Series 1929", and two of the three scans are copies of 1929), so
+       it entered the United States public domain on 1 January 2025. Sir Hamilton Gibb died in 1971, so on life
+       plus seventy it is in copyright until the end of 2041 — the rights line says so, as Ross's Ethics does.
+       His COMPLETE translation for the Hakluyt Society (1958–1971, finished by C. F. Beckingham, 1994) and the
+       modern selections (Mackintosh-Smith, 2002) are in copyright and must not be used.
+
+       NO TRANSCRIPTION EXISTS (Dec 2026): neither Wikisource nor Gutenberg holds Gibb's 1929 volume. Read by the
+       `ocrvote` layout off THREE archive.org scans of the one setting: the Internet Archive's own copy of the
+       fifth impression (1963, Michigan State's) as the primary, Kerala's copy of 1929 and the Digital Library of
+       India's of 1929. The printing sets st and ct as LIGATURES, which every scan misreads its own way ("Stay",
+       "Slay", "Alay" for stay; "moét", "moft", "mo^" for most; "diftrift", "distri€t" for district), and puts an
+       accent on every long vowel of a name ("qádí", "Abú"), which the scans read as a, A, 4, d or ii. `tokenFix`
+       reads both before the vote: a ligature only where the token is not a word and exactly one reading of its
+       ligatures is; a capital St/Sl/Al only mid-sentence; an accented vowel as the plain one. Gibb's endnotes (pp.
+       341–384), his introduction and the two indexes are not taken; the raised note figures are dropped. */
+    rights:
+      "Public domain in the United States: H. A. R. Gibb published this translation in London in 1929, and " +
+      "works published that year entered the American public domain in 2025. Gibb died in 1971, so where " +
+      "copyright lasts for the author's life plus seventy years it remains in copyright until the end of 2041. " +
+      "Ibn Battuta's Arabic is nearly seven centuries old. Gibb's introduction, notes and indexes are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/travelsinasiaafr0000ibnb",
+
+    about: [
+      "<b>Ibn Battuta</b> — Abu Abdallah Muhammad ibn Battuta, born at Tangier in 1304 into a family of " +
+        "judges of the Berber tribe of the Luwata — set out alone in June 1325, aged twenty-one, to make the " +
+        "Pilgrimage to Mecca. He came home to Morocco twenty-four years later, having travelled through North " +
+        "Africa, Egypt, Syria, Arabia, Iraq and Persia, down the coast of East Africa, across Anatolia and the " +
+        "steppe of the Golden Horde to Constantinople, through Central Asia and Afghanistan to India, where he " +
+        "served the Sultan of Delhi as a judge for some eight years, and on to the Maldives, Ceylon, Bengal, " +
+        "Sumatra and China. After his return he crossed to Granada, and then the Sahara to the empire of Mali. " +
+        "He died in Morocco in 1368 or 1369.",
+      "<b>The book was dictated, not written.</b> At Fez his stories met with disbelief, but the Sultan of " +
+        "Morocco, Abu Inan, had a secretary of his court, Muhammad ibn Juzayy, take them down. Ibn Juzayy " +
+        "finished in December 1355. He added verses and ornate passages of his own, and in places borrowed from " +
+        "the twelfth-century traveller Ibn Jubayr. Where he speaks in his own voice the text says \"Ibn Juzayy " +
+        "adds\", and those passages are kept here. The result is a traveller's memoir more than a geography: a record of the courts, saints, " +
+        "scholars, markets and customs of the Islamic world at its widest extent, and of one generous, devout and " +
+        "restless man who moved through it.",
+      "<b>This is a selection, as Gibb made it.</b> He chose the passages for the Broadway Travellers series " +
+        "and left much of the work out. His two Books and fourteen chapters follow the journeys in order. Book I " +
+        "runs from Tangier through Arabia, Persia, Anatolia, the Golden Horde, Constantinople and Central Asia to " +
+        "the Indus, and Book II from India to the Maldives, China, Granada and Mali. Gibb's own words in square brackets gloss a name or supply a date: Tilimsan " +
+        "[Tlemsen], or 725 [14th June, 1325].",
+      "H. A. R. Gibb (1895–1971) was a Scottish scholar of Arabic, then a lecturer at the School of Oriental " +
+        "Studies in London and later a professor at Oxford and at Harvard. He made this translation afresh from " +
+        "the Arabic text edited by Defrémery and Sanguinetti and published it in 1929. He later began a " +
+        "translation of the whole work for the Hakluyt Society, which was completed after his death.",
+      "<b>How this text was made.</b> No transcription of Gibb's translation exists, so Folio read it off " +
+        "three scans of the printing, comparing their machine readings (OCR) word by word and taking, where they " +
+        "disagree, the reading that is an English word. Every word comes from one of the scans and none is " +
+        "supplied, but a misreading that is itself a real word can survive. The printing marks the long vowels " +
+        "of Arabic names with an accent (qádí, Abú), which the machine readings could not read reliably, so the " +
+        "names are given without them. Gibb's introduction, his notes and the indexes are not included.",
+    ],
+
+    /* WHAT THE VOTE COULD NOT SETTLE (Dec 2026), from book-spell's list and a scan for ligature residue, each read
+       against the three scans: a ligature all of them misread, or misread to two different words. */
+    reFixes: [
+      [/\breft\b/g, "rest", "the st ligature read as ft, which is also a word (all ten are rest)"],
+      [/\bfaft\b|\bfait\b(?= for ten)/g, "fast", "the st ligature; fast and fact are both words"],
+      [/\bcontraft\b/g, "contract", "the ct ligature"],
+      [/\bcleaneft\b/g, "cleanest", "the st ligature"],
+      [/\bpafturages\b/g, "pasturages", "the st ligature"],
+      [/\blarged\b/g, "largest", "the st ligature read as d"],
+      [/\bdistri[@d]/g, "district", "the ct ligature"],
+      [/\bfiril\b/g, "first", "the st ligature read as il"],
+      [/\binjuilice\b/g, "injustice", "the st ligature read as il"],
+      [/\bcuilom\b/g, "custom", "the st ligature read as il"],
+      [/\bseetarians\b/g, "sectarians", "c read as e"],
+      [/\badts\b/g, "acts", "the ct ligature read as dt"],
+      [/\bromenade\b/g, "promenade", "the first letter lost"],
+      [/\bterritiries\b/g, "territories", "o read as i"],
+      [/\bvogayes\b/g, "voyages", "letters transposed in the vote"],
+      [/\bourney\b/g, "journey", "the first letter lost"],
+      [/\boland of riotous\b/g, "a land of riotous", "a space lost (the scans read a land, aland, oland)"],
+      [/\buprig t\b/g, "upright", "a letter lost"],
+      [/\b3ist May\b/g, "31st May", "1 read as i"],
+      [/\bMaidive/g, "Maldive", "l read as i in two scans"],
+      [/\bMilidna\b/g, "Miliana", "the accent read as d"],
+      [/\bSard\b/g, "Sara", "Sará, the Golden Horde's capital: its accented a read as d, which makes a word (sard)"],
+      [/\bFrom Sar I set out\b/g, "From Sara I set out", "the accented a lost; the second scan reads Sara"],
+      [/\ba lately procession\b/g, "a stately procession", "the st ligature read as l; the first scan reads stately"],
+      [/\bcontra¢ted\b/g, "contracted", "the ct ligature: contracted and contrasted are both words (a debt)"],
+      [/\bsafecondu¢t\b/g, "safe-conduct", "the ct ligature in a compound broken at the line"],
+      [/\bfir&amp;(?= door)/g, "first", "the st ligature: first and firs are both words"],
+      [/\bfa&amp;(?= and then)/g, "fast", "the st ligature: fast and fact are both words"],
+      [/ _(?= )/g, "", "a speck read as an underscore"],
+      [/!_/g, "!", "a speck read as an underscore"],
+      [/ \\ (?=branches)/g, " ", "a speck read as a backslash"],
+      [/\[about \^d\.\]/g, "[about 5d.]", "the old-style 5 lost; read off the page image (p. 305)"],
+      [/\bU\^d Mahmud the Lun\b/g, "Usta Mahmud the Luri", "the st ligature and the accent; the first scan reads Usta Mahmid the Luri"],
+      [/\[#\.e\./g, "[i.e.", "i read as #"],
+      [/\bBatt(?:dta|fita|ita)\b/g, "Battuta", "the accent of Battúta read as d, fi or i"],
+      [/\bfun\/ \(/g, "funi (", "the italic i read as a slash; the third scan reads funi"],
+      [/\bqdadi\b/g, "qadi", "the accented a of qádí read as da"],
+      [/\bmithg(?:dd|dl)s\b/g, "mithqals", "q read as g, the accent as d"],
+      [/\bmahallla\b/g, "mahalla", "a doubled l"],
+      [/(\b|’)(al|az|l)(?=[A-Z][a-z])/g, "$1$2-", "the article's hyphen, lost where a line-end break was joined (Abu’l-Hasan, al-Marqab)"],
+      [/\b(under|flag|down)St(and|ones|ream)\b/g, "$1st$2", "the st ligature read as a capital after a line-end break"],
+      [/\bfirSl\b/g, "first", "the st ligature"],
+      [/\binJunctions\b/g, "injunctions", "a capital J inside the word"],
+      [/\btJzbeg\b/g, "Uzbeg", "U read as tJ"],
+      [/\bHarm ar-Rashid\b/g, "Harun ar-Rashid", "the accented u read as m, which makes a word"],
+      [/\bthe Nubo \[Nubians\]/g, "the Nuba [Nubians]", "a read as o"],
+      [/\bKhanBaliq\b/g, "Khan-Baliq", "the hyphen lost at a line end"],
+      [/\bmithgals\b/g, "mithqals", "q read as g"],
+      [/\bgumizz\b/g, "qumizz", "q read as g"],
+      [/\bKhan-Balig\b/g, "Khan-Baliq", "q read as g"],
+      [/\bal-Fagih\b/g, "al-Faqih", "q read as g"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 14 }, (_, i) => i + 1),
+    /* TRANSCRIBED: the contents page (p. v) names Gibb's chapters by their numerals alone, and so does each head;
+       no title is composed for them. */
+    titleOf: (n) => "Chapter " + ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV"][n - 1],
+    parts: [
+      { n: 1, from: 1, to: 5, t: "Book I" },
+      { n: 2, from: 6, to: 14, t: "Book II" },
+    ],
+    minChars: 1500,
+    ocr: {
+      witnesses: [
+        { url: "https://archive.org/download/travelsinasiaafr0000ibnb/travelsinasiaafr0000ibnb_djvu.xml", from: 57, to: 362 },
+        { url: "https://archive.org/download/pli.kerala.rare.27987/pli.kerala.rare.27987_djvu.xml", from: 49, to: 353 },
+        { url: "https://archive.org/download/dli.ernet.16353/16353-Ibn%20Battuta%20Travels%20In%20Asia%20And%20Africa_djvu.xml", from: 53, to: 358 },
+      ],
+      // notSign: Kerala's and the DLI's scans set a line-end hyphen as ¬; caretLig: the DLI's reads a ligature as ^
+      opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^(BOOK|CHAPTER)/i, notSign: true, caretLig: true },
+      // the dictionary knows these, and in this book each is only ever a misreading (Rajah is the month Rajab)
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs", "Rajah"],
+      tokenFix: (t, prev, isWord, lex) => battutaToken(t, prev, isWord, lex),
+      // a rare name one accent misreading from a frequent one of the book takes it (Bijdya → Bijaya, Abii → Abu)
+      subs: [["d", "a"], ["ii", "u"], ["i", "u"], ["f", "i"], ["e", "a"]],
+      // the first witness's leaf on which each chapter opens (BOOK I … CHAPTER XIV)
+      starts: [[57, 1], [96, 2], [124, 3], [141, 4], [189, 5], [205, 6], [236, 7], [263, 8], [283, 9], [294, 10],
+        [304, 11], [323, 12], [333, 13], [339, 14]],
+    },
+  },
+
   "marx-communist-manifesto": {
     title: "The Communist Manifesto",
     // the title page's own words (djvu p. 5)
@@ -33268,6 +33694,176 @@ function extractEgtales(text, book, warn) {
   chapters.forEach((ch) => { if (/_/.test(ch.html)) warn("tale " + ch.n + " still carries an underscore"); });
   return { chapters: chapters, counts: c };
 }
+/* ---------- THE MAHABHARATA (Ganguli) — four plain-text Gutenberg files, cut at the section heads ----------
+   (Dec 2026; `layout: "ganguli"`.) Gutenberg ebooks 15474–15477 are John Bruno Hare's transcription for
+   sacred-texts.com of Kisari Mohan Ganguli's prose translation, eighteen books in four volumes; every
+   section is headed on a line of its own. What it settled, each a quiet failure if missed:
+   · THE HEADS COME IN THREE SPELLINGS — "SECTION LXIV", " SECTION LXIV" (a leading space, five times),
+     "Section CLXXVII" (once) — and in books 8–11 and 16–18 as a bare figure alone between blank lines.
+     A head the reader misses runs two sections into one under the first one's number and throws
+     nothing, so every book's heads are checked against MAHA_BOOKS, in order, and a gap, a repeat or a
+     stray is warned about.
+   · THE TRANSCRIPTION HAS PAGES OUT OF ORDER IN ADI 175–177 (`gangRepair`), which the transcriber saw and
+     marked "(???--JBH)" without mending: the end of 176 and the head and first lines of 177 stand inside
+     175, the end of 175 after them, and 176's head and opening sentence after that, so the heads run
+     175, 177, 176, 178. The Bharata Press printing (IA `mahabharataofkri01royp`, pp. 500–502) has them in
+     order — 175 ends "to be called Tápatya", 176 opens "That bull among the Bharatas … stood confest
+     like the moon in full", 177 "Hearing this, Arjuna said" — so the four pieces are put back in the
+     printed order, each found exactly once by its own words, and nothing is added: where the pieces
+     meet, the printing's "confest" is in neither and is not supplied.
+   · A SUB-PARVA LINE under a head — "(Sambhava Parva continued)" — is the printed running division;
+     it is taken into the tab's title ("1.68 · Sambhava Parva") and not repeated in the text.
+   · THE NOTES ARE PER BOOK, numbered through it, at the book's end under FOOTNOTES. Each goes to the
+     section whose marker cites it, renumbered from 1 there. A note may run to several paragraphs (a
+     paragraph that does not open on the next number belongs to the note above); a number cited twice
+     (Santi 384, Anusasana 414) keeps its first marker and the second is dropped and counted; a note
+     cited nowhere is warned about.
+   · THE TRANSCRIBER'S OWN BRACKETS ("[Some text is obviously missing here--JBH]") stay, since they mark a
+     gap in the text he had; they lose the initials and are set small, opening "Note in the transcription"
+     (not "[Transcriber", which `book-audit.js` reads as Gutenberg's own furniture). Four of his
+     are about the file rather than the text and are dropped, counted: the Bhagavad Gita chapter heads he
+     added to Bhishma 25–42 (his own note says "they are not part of the original Ganguli text") with
+     that note and his "[End of the Bhagavad Gita]", a remark on the scan's italics, and "There was no
+     section CCLXIV" (he means CCCLXIV, and the front matter says it).
+   · Underscores are italic (the second proofer's books), `--` a dash. Everything else is prose. */
+function gangRepair(t, warn) {
+  const one = (s) => {
+    const i = t.indexOf(s);
+    if (i < 0 || t.indexOf(s, i + 1) >= 0) throw new Error("gangRepair: the anchor " + JSON.stringify(s.slice(0, 40)) + " is not in the file exactly once");
+    return i;
+  };
+  const a = one("like the full\nmoon. And that mighty bowman");          // 176's tail, inside 175
+  const h = one("\n\n\n\nSection CLXXVII\n");                              // 177's head, after it
+  const b = one("ascetic penances the propitious lord Vivaswat");         // 175's tail, after "picturesque\nmar"
+  const c = one("\n\n\n\nSECTION CLXXVI\n\n(Chaitraratha Parva continued)\n");                               // 176's head and first sentence
+  const d = one("stood\nshes (???--JBH), ");                               // … broken off; 177 resumes
+  if (!(a < h && h < b && b < c && c < d)) throw new Error("gangRepair: the pieces are not in the order the repair expects");
+  const s175 = t.slice(b, c), s176a = t.slice(c, d + 5), s176b = t.slice(a, h), s177a = t.slice(h, b);
+  const s177b = t.slice(d + "stood\nshes (???--JBH), ".length);
+  return t.slice(0, a) + s175 + s176a + " " + s176b + s177a + "shes, " + s177b;
+}
+const GANG_DROP = [
+  /^\[\(Bhagavad Gita Chapter [IVXL]+\)\]$/,
+  /^\(\[This where is the Bhagavad Gita proper starts[\s\S]*John Bruno Hare\]\)$/,
+  /^\[End of the Bhagavad Gita\]$/,
+  /^\[NOTE: There was no section CCLXIV in the source edition\.--JBH\]$/,
+];
+function extractGanguli(texts, book, warn) {
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const rom = (s) => { const m = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500 }; let v = 0;
+    for (let i = 0; i < s.length; i++) { const x = m[s[i]], y = m[s[i + 1]] || 0; v += x < y ? -x : x; } return v; };
+  const c = { paras: 0, notes: 0, marks: 0, dupMarks: [], italics: 0, dashes: 0, jbh: 0, dropped: 0, subs: 0, preface: 0 };
+  const fmt = (s) => {
+    let x = s.replace(/\[\(Rakshasa ceases to be italicized[^\]]*?--JBH\)\]\s*/g, () => { c.dropped++; return ""; });
+    x = x.replace(/Transcriber's note: ([^\[\]]*?)--JBH\./g, (m, y) => { c.jbh++; return "[[TN:" + y + ".]]"; });
+    x = x.replace(/\[\(?([^\[\]]*?)\s*-{1,2}JBH\.?\)?\]/g, (m, y) => { c.jbh++;
+      return / /.test(y) && y.length > 12 ? "[[TN:" + y.replace(/\.$/, "") + (/[?!]$/.test(y) ? "" : ".") + "]]" : "[" + y + "]"; });
+    if (/JBH|Bruno Hare/.test(x)) warn("a transcriber's mark left in the text: " + x.slice(Math.max(0, x.search(/JBH|Bruno/) - 60), x.search(/JBH|Bruno/) + 10));
+    x = esc(x).replace(/-{2,}/g, () => { c.dashes++; return "—"; })
+      .replace(/(^|[^\w])_([^_]+?)_(?!\w)/g, (m, p, y) => { c.italics++; return p + "<i>" + y + "</i>"; })
+      .replace(/\[\[TN:([^\]]*)\]\]/g, '<span class="bk-small">[Note in the transcription: $1]</span>');
+    return x.replace(/ {2,}/g, " ");
+  };
+
+  const chapters = [];                 // { b, s, to, sub, paras: [], refs: [] }
+  const notes = {};                    // book → number → text
+  for (const K of MAHA_BOOKS) notes[K.n] = {};
+  for (const vol of [15474, 15475, 15476, 15477]) {
+    let t = texts[vol].replace(/\r\n?/g, "\n");
+    const st = t.search(/\n\*\*\* ?START OF TH/), en = t.search(/\nEnd of (?:the )?Project Gutenberg/);
+    if (st < 0 || en < 0) throw new Error("ebook " + vol + ": the Gutenberg start or end line was not found");
+    t = t.slice(st, en);
+    if (vol === 15474) t = gangRepair(t, warn);
+    let K = null, mode = "none", cur = null, note = null, block = [];
+    const flush = () => {
+      if (!block.length) return;
+      const txt = block.map((l) => l.trim()).join(" ");
+      block = [];
+      if (GANG_DROP.some((re) => re.test(txt))) { c.dropped++; return; }
+      if (mode === "notes") {
+        const m = txt.match(/^(\d+)\. ([\s\S]*)$/);
+        const last = note ? note.n : 0;
+        if (m && +m[1] === last + 1) { note = { n: +m[1] }; notes[K.n][note.n] = m[2]; c.notes++; }
+        else if (note) notes[K.n][note.n] += " " + txt;
+        else warn(K.name + ": a block before the first note: " + txt.slice(0, 60));
+        return;
+      }
+      if (mode === "preface" || mode === "body") {
+        if (!cur) { if (mode === "body") warn(K.name + ": text before the first head: " + txt.slice(0, 60)); return; }
+        if (!cur.paras.length && !cur.sub && /^\([^()]*Parva[^()]*\)$/.test(txt) && txt.length < 120) {
+          cur.sub = txt.slice(1, -1).replace(/[,.]? continued\.?$/i, "").trim(); c.subs++; return;
+        }
+        if (!/[a-z]/.test(txt) && !/^\[\d+\]$/.test(txt)) {
+          if (/^(THE MAHABHARATA|[A-Z -]+ PARVA|PART [IVX]+|END OF [A-Z ]+)$/.test(txt)) return;
+          warn(K.name + ": an all-capital line that is no head: " + txt);
+          return;
+        }
+        if (/^(The End of (the )?[A-Z][\w-]*[- ]parva\.?|The Eighteen parvas of the Mahabharata are thus complete\.)$/i.test(txt)) return;
+        cur.paras.push(txt);
+      }
+    };
+    const LINES = t.split("\n");
+    for (let li = 0; li < LINES.length; li++) {
+      const line = LINES[li];
+      let m;
+      if ((m = line.match(/^BOOK (\d+)$/))) {
+        flush();
+        K = MAHA_BOOKS[+m[1] - 1];
+        if (!K || K.vol !== vol) throw new Error("ebook " + vol + ": a BOOK " + m[1] + " line the table does not place here");
+        mode = "front"; cur = null; note = null;
+        continue;
+      }
+      if (!K) continue;
+      if (line.trim() === "") { flush(); continue; }
+      if (line === "FOOTNOTES") { flush(); mode = "notes"; note = null; continue; }
+      if (mode === "notes") { block.push(line); continue; }
+      if (K.n === 1 && mode === "front" && line === "TRANSLATOR'S PREFACE") {
+        flush(); mode = "preface"; cur = { b: 1, s: 0, paras: [], refs: [] }; chapters.push(cur); c.preface++; continue;
+      }
+      let num = null, to = null;
+      if ((m = line.match(/^\s*(?:SECTION|Section) ([IVXLC]+)(?:-([IVXLC]+))?\.?\s*$/))) { num = rom(m[1]); to = m[2] ? rom(m[2]) : null; }
+      else if (K.numeric && /^\d+$/.test(line) && !block.length && (LINES[li + 1] || "").trim() === "") num = +line;
+      if (num != null && mode !== "notes") {
+        flush(); mode = "body";
+        cur = { b: K.n, s: num, to: to, paras: [], refs: [] }; chapters.push(cur);
+        continue;
+      }
+      if (mode === "front") continue;                  // the book's title page
+      block.push(line);
+    }
+    flush();
+  }
+
+  // the heads, against the table
+  const want = MAHA_SECTIONS.map((a) => a.b + "." + a.s + (a.to ? "-" + a.to : ""));
+  const got = chapters.map((a) => a.b + "." + a.s + (a.to ? "-" + a.to : ""));
+  for (let i = 0; i < Math.max(want.length, got.length); i++)
+    if (want[i] !== got[i]) { warn("the heads part from MAHA_BOOKS at tab " + (i + 1) + ": the table has " + want[i] + ", the text " + got[i]); break; }
+
+  // the paragraphs, the note markers and the notes
+  const out = chapters.map((ch, i) => {
+    const seen = new Set();
+    const html = ch.paras.map((p) => {
+      c.paras++;
+      const x = fmt(p).replace(/\[(\d+)\]/g, (m, d) => {
+        const N = +d;
+        if (!(N in notes[ch.b])) { warn("tab " + mahaCite(ch) + ": a marker [" + N + "] with no note"); return m; }
+        if (NOTE_USED[ch.b + ":" + N]) { c.dupMarks.push(ch.b + "." + N); return ""; }
+        NOTE_USED[ch.b + ":" + N] = 1; c.marks++;
+        ch.refs.push(N);
+        return '<sup class="fn" data-fn="' + ch.refs.length + '"></sup>';
+      });
+      return "<p>" + x + "</p>";
+    }).join("\n");
+    return { n: i + 1, b: ch.b, s: ch.s, to: ch.to, sub: ch.sub || "", html: html,
+      notes: ch.refs.map((N) => fmt(notes[ch.b][N])) };
+  });
+  for (const K of MAHA_BOOKS) for (const N of Object.keys(notes[K.n]))
+    if (!NOTE_USED[K.n + ":" + N]) warn(K.name + ": note " + N + " is cited nowhere in the text");
+  out.forEach((ch) => { if (/_/.test(ch.html)) warn("tab " + mahaCite(ch) + " still carries an underscore"); });
+  return { chapters: out, counts: c };
+}
+const NOTE_USED = {};
 /* ---------- THE JOURNALS OF LEWIS AND CLARK — one plain-text Gutenberg file of dated entries ----------
    (Nov 2026; `layout: "lewisclark"`.) Gutenberg ebook 8419 is ~1,630 journal entries, each opened by the
    transcriber's bracketed head on a line of its own — "[Clark, May 14, 1804]" — and nothing else: no
@@ -44021,6 +44617,35 @@ async function fetchEnglish() {
       Object.entries(c.writers).map(([w, n]) => w + " " + n).join(", ") + "), " + c.paras + " paragraphs, " +
       c.lists + " list or table block(s), " + c.breaks + " line break(s) kept; " + c.fractions +
       " run-together fraction(s) spaced, " + c.dashes + " dash(es), " + c.blanks + " blank(s) left by the writers");
+    return writeEnglish(chapters, warnings);
+  }
+  /* THE MAHABHARATA (Ganguli) — four plain-text Gutenberg files, each cached whole; the tabs are the
+     sections. See the block above extractGanguli. */
+  if (BOOK.layout === "ganguli") {
+    const warn = (m) => warnings.push(m);
+    const texts = {};
+    fs.mkdirSync(CACHE, { recursive: true });
+    for (const vol of Object.keys(BOOK.urls)) {
+      const cf = path.join(CACHE, "en-" + vol + ".txt");
+      if (!FORCE && fs.existsSync(cf)) texts[vol] = fs.readFileSync(cf, "utf8");
+      else { texts[vol] = await fetchText(BOOK.urls[vol]); fs.writeFileSync(cf, texts[vol]); }
+    }
+    const got = correctGot(extractGanguli(texts, BOOK, warn));
+    const c = got.counts;
+    if (got.chapters.length !== BOOK.chapters.length)
+      warn("the transcription yields " + got.chapters.length + " tabs; the entry expects " + BOOK.chapters.length);
+    got.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      const t = chapterTitle(ch.n) + (ch.sub ? " · " + ch.sub : "");
+      chapters.push({ n: ch.n, t: t, p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    console.log("  " + chapters.length + " tabs (the preface and " + (got.chapters.length - 1) + " sections), " +
+      c.paras + " paragraphs, " + c.notes + " notes (" + c.marks + " cited; " + c.dupMarks.length +
+      " second marker(s) dropped: " + c.dupMarks.join(", ") + "), " + c.subs + " sub-parva title(s), " +
+      c.italics + " italic passage(s), " + c.dashes + " dash(es); " + c.jbh + " transcriber's note(s) kept, " +
+      c.dropped + " transcriber's mark(s) about the file dropped");
     return writeEnglish(chapters, warnings);
   }
   /* WAR AND PEACE — one plain-text Gutenberg file, cached whole; see the block above extractWarPeace. */

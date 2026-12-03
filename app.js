@@ -4253,6 +4253,8 @@
        Jupiter and Saturn carry their bare names as aliases of the PLANETS here only — in a Roman card they are the gods. */
     /* "recite its Vedic hymns from memory" in a history card is not the cognitive faculty (2026-11-22, on request: "memory should be a collection-specific gloss for psychology") */
     Memory: { roots: ["psych"], tags: ["psychology", "neuroscience"] },
+    /* "no god stood higher in Egyptian eyes" is not the organ (2026-12-03, on request, eg-663: "'eyes' should never be glossed outside of the Biology collection") */
+    Human_eye: { roots: ["bio"], tags: ["biology", "anatomy"] },
     /* the inference, not the kidnapping: "abduction" links by itself only in Philosophy (2026-11-26, on request, phi-026) */
     Abductive_reasoning: { roots: ["phil"], tags: ["philosophy", "logic", "epistemology"] },
     /* 2026-11-26, on request: the Roman auxilia link by themselves only in Ancient Rome ("auxiliaries" in a Chinese or
@@ -13503,6 +13505,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 98 inks above: 13.3 from
      its nearest, 9.60:1 on the tightest light paper. */
   "Leo Tolstoy": "#391818",
+  /* Dec 2026, adding Gibb's Ibn Battuta: the same sweep (step 3, L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 99 inks above (the brown
+     first taken here was War and Peace's, placed the same day): 13.1 from its nearest, 5.09:1 on the tightest light paper. */
+  "Ibn Battuta": "#514E30",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -15791,6 +15797,62 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 4, label: "Kishkindhá Káṇḍa", note: "The alliance with the vánars · all 67" },
         { n: 5, label: "Sundara Káṇḍa", note: "Hanumán's leap to Lanká · 55 of 66" },
         { n: 6, label: "Yuddha Káṇḍa", note: "The war · 101 of 130" },
+      ],
+    },
+    {
+      id: "mahabharata",
+      title: "The Mahabharata",
+      subtitle: "महाभारतम्",
+      author: "Vyasa",
+      /* Grown over many centuries; `year` is the early end of the usual range, the Ramayana's rule
+         (the shelf sorts by a book's earliest date). The prose carries the hedge. */
+      written: "c. 400 BCE – 400 CE",
+      year: -400,
+      added: "2026-12-03",
+      tradition: "India",
+      form: "Epic and poetry",
+      translator: "Kisari Mohan Ganguli",
+      edition:
+        "The Mahabharata of Krishna-Dwaipayana Vyasa, translated into English prose from the original " +
+        "Sanskrit text, published by Pratap Chandra Roy, Bharata Press, Calcutta, 1883–1896",
+      /* PUBLISHED 1883–96, so public domain in the US as pre-1929 — the ground Gutenberg cleared it on.
+         Ganguli's death year is stated by no source reached, so no life-plus term is asserted (the Lewis
+         and Clark rule). See .claude/fetch-book.js. */
+      rights:
+        "Public domain. The poem is many centuries old, so the work itself has never been in copyright. " +
+        "Kisari Mohan Ganguli's English translation was published at Calcutta by Pratap Chandra Roy in " +
+        "parts between 1883 and 1896, so it is out of copyright in the United States as a work published " +
+        "before 1929, which is the ground on which Project Gutenberg distributes it. The text is John " +
+        "Bruno Hare's transcription for the Internet Sacred Text Archive (2003–2005), as published by " +
+        "Project Gutenberg in four volumes. The modern translations — J. A. B. van Buitenen's, begun in " +
+        "1973, and Bibek Debroy's of 2010–2014 among them — are in copyright and are not used.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/15474",
+      /* THE TAB IS THE CITATION, as in the Ramayana: "2.68" is Sabha Parva, Section LXVIII. The first
+         tab is Ganguli's preface. `chapterWord` is "Chapter" because the reader prints it before the
+         RUNNING number, and "Section 1500" would be a section Ganguli never numbered. */
+      chapterWord: "Chapter",
+      count: 2109,
+      total: 2109,
+      parts: [
+        { n: 1, label: "Adi Parva", note: "The beginning · the preface and 236 sections" },
+        { n: 2, label: "Sabha Parva", note: "The assembly hall and the game of dice · 79 sections" },
+        { n: 3, label: "Vana Parva", note: "The forest · 313 sections" },
+        { n: 4, label: "Virata Parva", note: "The year in disguise at Virata's court · 72 sections" },
+        { n: 5, label: "Udyoga Parva", note: "The preparations for war · 199 sections" },
+        { n: 6, label: "Bhishma Parva", note: "Bhishma's command, and the Bhagavad Gita · 124 sections" },
+        { n: 7, label: "Drona Parva", note: "Drona's command · 200 sections" },
+        { n: 8, label: "Karna Parva", note: "Karna's command · 96 sections" },
+        { n: 9, label: "Shalya Parva", note: "Shalya's command, and the last day · 65 sections" },
+        { n: 10, label: "Sauptika Parva", note: "The night raid · 18 sections" },
+        { n: 11, label: "Stri Parva", note: "The women's lament · 27 sections" },
+        { n: 12, label: "Santi Parva", note: "Peace: Bhishma's teaching · 363 sections" },
+        { n: 13, label: "Anusasana Parva", note: "Instruction · 168 sections" },
+        { n: 14, label: "Aswamedha Parva", note: "The horse sacrifice · 92 sections" },
+        { n: 15, label: "Asramavasika Parva", note: "The retreat to the forest · 39 sections" },
+        { n: 16, label: "Mausala Parva", note: "The clubs · 8 sections" },
+        { n: 17, label: "Mahaprasthanika Parva", note: "The great journey · 3 sections" },
+        { n: 18, label: "Svargarohanika Parva", note: "The ascent to heaven · 6 sections" },
       ],
     },
     {
@@ -19126,6 +19188,47 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          god; YUAN is a person's name, not the dynasty; SUI the pearl of Duke Sui; CHUANG King Chuang of Ch‘u, not the
          Zhuang people; the MIDDLE KINGDOM is China, not Egypt's; MICHIGAN is the university whose copy was scanned. */
       glossOff: ["Shu_(Egyptian_god)", "Yuan_dynasty", "Sui_dynasty", "Zhuang_people", "Middle_Kingdom_of_Egypt", "Michigan"],
+    },
+    {
+      id: "ibn-battuta-travels",
+      title: "The Travels of Ibn Battuta",
+      subtitle: "Travels in Asia and Africa, 1325–1354",
+      author: "Ibn Battuta",
+      /* Ibn Juzayy's colophon: the dictation was finished on 9 December 1355. */
+      written: "1355",
+      year: 1355,
+      added: "2026-12-03",
+      tradition: "Medieval Europe",
+      form: "Travel and memoir",
+      translator: "H. A. R. Gibb",
+      edition: "Ibn Battuta: Travels in Asia and Africa, 1325–1354, The Broadway Travellers, George Routledge & Sons, London, 1929",
+      /* US public domain since 2025 (published 1929); Gibb d. 1971, so life plus seventy runs to 2041 — stated. */
+      rights:
+        "Public domain in the United States: H. A. R. Gibb published this translation in London in 1929, and " +
+        "works published that year entered the American public domain in 2025. Gibb died in 1971, so where " +
+        "copyright lasts for the author's life plus seventy years it remains in copyright until the end of 2041. " +
+        "Ibn Battuta's Arabic is nearly seven centuries old. Gibb's introduction, notes and indexes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/travelsinasiaafr0000ibnb",
+      /* NO TRANSCRIPTION EXISTS: read off three OCRs of the 1929 setting and voted word by word (the `ocrvote`
+         layout, .claude/ocr-vote.js, with the entry's tokenFix for the printing's st/ct ligatures and accents).
+         Gibb's selection: two Books, fourteen chapters, titled by their numerals alone. */
+      chapterWord: "Chapter",
+      count: 14,
+      total: 14,
+      parts: [
+        { n: 1, label: "Book I", note: "Tangier to the Indus" },
+        { n: 2, label: "Book II", note: "India, the Maldives, China, Granada and Mali" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered front matter and all fourteen chapters
+         (book-gloss-sweep, 131 keys, Dec 2026). MUHAMMAD is as often Sultan Muhammad ibn Tughluq or Ibn Battuta himself;
+         SHU is Shu‘ayb, JUDAH the patriarch, TIN Dayr at-Tin, SUSA the Tunisian port, ARDS a place near Mecca, DARA,
+         SIWAS (Sivas), RASHID (Harun ar-Rashid), MINA (by Mecca), KHADIJA (the queen of the Maldives), FIVE MOUNTAINS,
+         MANOR (Manor Mandali), PENINSULA (Spain) and TRIPOLI (two cities, neither the modern capital) are namesakes.
+         BADR is the battlefield on the pilgrim road in chapter I and a man's name after it. */
+      glossOff: ["Muhammad", "Shu_(Egyptian_god)", "Kingdom_of_Judah", "Tin", "Susa", "Plough", "Dara_(Gaya)", "Siwa_Oasis",
+        "Rashid", "Mina_(unit)", "Khadija_bint_Khuwaylid", "Five_Mountain_System", "Manorialism", "Peninsula", "Tripoli"],
+      glossOffIn: { "Battle_of_Badr": [[2, 14]] },
     },
     {
       id: "bradford-plymouth-plantation",
