@@ -12534,6 +12534,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        the tightest of the sixteen light papers, the highest of any swatch here, and 1.3–1.8 on the
        dark ones as every one of them does. Keyed by id, the documents being anonymous. */
     "book-of-documents": "#0F4503",
+    /* Dec 2026, adding the Classic of Filial Piety: the Xunzi row's sweep (RGB cube at a step of 3, L 12.3–47.8,
+       chroma 18–85, 4.5:1 on all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76
+       distance from the 131 inks in this table. This indigo stands 11.7 from Jerome, 12.0 from Dante and 12.1 from
+       Snorri, none of them read beside a Chinese classic, and reads 6.47:1 on the tightest light paper. Keyed by id,
+       the book being anonymous. */
+    "classic-of-filial-piety": "#3F3378",
     /* AND HERE THE BAND WAS WIDENED, which the Book of Documents' row said the next book would have
        to do — measured, and its warning was exactly right. Inside the shelf's own lightness and
        chroma band (L 24.8–47.8, C 18.3–64.1) a sweep of the whole RGB cube turns up NOTHING that
@@ -15691,6 +15697,34 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 4, label: "The Books of Shang", note: "17 documents" },
         { n: 5, label: "The Books of Kâu", note: "32 documents" },
       ],
+    },
+    {
+      id: "classic-of-filial-piety",
+      title: "The Classic of Filial Piety",
+      subtitle: "The Hsiao King",
+      author: "Unknown",
+      /* Credited by tradition to Confucius, to Zengzi or to their school; that is a tradition, not a fact.
+         `written` is the span usually given for its composition, and `year` its early end. */
+      written: "c. 4th–3rd century BCE",
+      year: -400,
+      tradition: "China",
+      form: "Philosophy",
+      translator: "James Legge",
+      edition:
+        "The Sacred Books of the East, Vol. III: The Sacred Books of China, Part I, " +
+        "Clarendon Press, Oxford, 1879",
+      rights:
+        "Public domain worldwide. James Legge published this translation in 1879 — before 1929, so " +
+        "its United States copyright has expired — and he died in 1897, so it is out of copyright " +
+        "wherever the term runs for the author's life plus seventy or even a hundred years. The " +
+        "Chinese classic itself is ancient and is in the public domain everywhere.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_3/The_Hsiao",
+      /* THE WHOLE OF IT: the eighteen chapters of the received text as Xuanzong published it in 722, so
+         `count` and `total` are equal. No `origLang` — the book ships in English only. */
+      chapterWord: "Chapter",
+      count: 18,
+      total: 18,
     },
     {
       id: "book-of-rites",
