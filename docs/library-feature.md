@@ -1416,6 +1416,15 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   the book's: the files were cut at different scales (the printed measure is 610 px in Fig. 1's file and 960 in Fig.
   6's), so each row gives its own, measured as the figure's width over the text block's on its scan page. Chosen over
   Freud's three diagrams (Commons SVG redrawings, not the 1913 page) and the Origin.
+  *On the Origin of Species* (Darwin, Dec 2026; 1 picture — the folding diagram of divergence in chapter IV, the one
+  illustration of the 1859 first edition). The Commons file is Darwin Online's scan of the whole plate in a copy of
+  that edition; the facsimile Wikisource proofreads is a cleaned reproduction that splits it into two halves, under
+  a bracketed "[DIAGRAM OF DIVERGENCE OF TAXA]" of its own, so its crops were passed over. Placed by the binder's
+  instruction ("to front page 117") and Darwin Online's page order (between pp. 116 and 117): p. 116 ends 418
+  characters into the paragraph that opens "The accompanying diagram", so the plate follows the paragraph before.
+  The plate prints no title or number, so label and caption are empty. No `pageWidth`: a folding plate wider than
+  the page is drawn across the measure. Chosen over Candide (Klee's 26 decorative pictures, which the text never
+  names); Freud, Pavlov, Thorndike, Franklin and James have no cropped pictures on Commons.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.

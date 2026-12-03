@@ -954,6 +954,30 @@ SHIJING.forEach((r) => { SHIJING_BY_MAO[r[0]] = r; });
    one document rather than an error: Legge prints the Tribute of Yü in two numbered sections, each
    restarting its paragraph count at 1, so joining them would put two paragraphs numbered 1 in one
    chapter. The edition's own division is followed and the front matter says so. */
+/* The eighteen chapter titles of the Classic of Filial Piety, as Legge prints them — the headings the
+   Tang emperor Xuanzong prefixed in 722 CE (Legge's own note after chapter 18). Transcribed from the
+   pages, never composed; they are also what `dropHeads` removes from the top of each page. */
+const HSIAO_TITLES = [
+  "The Scope and Meaning of the Treatise",
+  "Filial Piety in the Son of Heaven",
+  "Filial Piety in the Princes of States",
+  "Filial Piety in High Ministers and Great Officers",
+  "Filial Piety in Inferior Officers",
+  "Filial Piety in the Common People",
+  "Filial Piety in Relation to the Three Powers",
+  "Filial Piety in Government",
+  "The Government of the Sages",
+  "An Orderly Description of the Acts of Filial Piety",
+  "Filial Piety in Relation to the Five Punishments",
+  "Amplification of 'the All-embracing Rule of Conduct' in Chapter I",
+  "Amplification of 'the Perfect Virtue' in Chapter I",
+  "Amplification of 'Making our Name Famous' in Chapter I",
+  "Filial Piety in Relation to Reproof and Remonstrance",
+  "The Influence of Filial Piety and the Response to it",
+  "The Service of the Ruler",
+  "Filial Piety in Mourning for Parents",
+];
+
 const SHU = [
   [1, 1, ["Part 1/Book 1"], "The Canon of Yâo"],
 
@@ -5919,6 +5943,81 @@ const BOOKS = {
     },
   },
 
+  "tao-te-ching": {
+    title: "Tao Te Ching",
+    subtitle: "The Tâo Teh King",
+    author: "Laozi",
+    translator: "James Legge",
+    edition: "The Sacred Books of the East, Vol. XXXIX: The Texts of Tâoism, Part I, Clarendon Press, Oxford, 1891",
+    written: "c. 4th–3rd century BCE",
+    year: -400,
+
+    /* ---------- THE LICENCE, AND WHICH TEXT (Dec 2026) ----------
+       Legge published this translation in 1891 and died in 1897: public domain in the United States as published
+       before 1931, and out of copyright on life-plus-seventy and life-plus-a-hundred alike.
+       WIKISOURCE WAS MEASURED AND REFUSED. Its one Legge text, the typed page "Tâo Teh King", is not the 1891 English:
+       its first sentence reads "The Tao that can be described", where the printing reads "trodden", and it carries
+       neither Legge's paragraph numbers nor his Parts. The scan behind it (Index:Sacred Books of the East - Volume
+       39.djvu, `Progress=L`, `Transclusion=no`) has a page for djvu 71, 147 and 148 only; the rest were never created.
+       So the text is Project Gutenberg #216 (Gregory Walker's e-text), read from Gutenberg's pglaf.org mirror because
+       gutenberg.org was down for maintenance on the day this was imported. It was COMPARED WORD BY WORD against the
+       Internet Archive's OCR of two copies of the 1891 printing (`sacredbooksofchi01oxfo`, `sacredbookschin00legggoog`):
+       no word the printing has is missing, and the one word both OCRs read otherwise ("bests" for "hests", ch. 68)
+       reads "hests" on the page image (`sacredbooksofchi01oxfo`, leaf n138). Every other difference was a dash or a
+       paragraph numeral the OCR read as "I". So no `fixes`.
+       WHAT THE E-TEXT LEAVES OUT, said on the About page: Legge's introduction, his notes after each chapter (which
+       open on an English rendering of its traditional title, so the tabs carry the number alone — a title is
+       transcribed, never composed), and his circumflex — the printing's Tâo is typed Tao throughout. */
+    rights:
+      "Public domain worldwide. James Legge published this translation at Oxford in 1891 — before 1931, so its " +
+      "United States copyright has expired — and he died in 1897, so it is out of copyright wherever the term runs " +
+      "for the author's life plus seventy or even a hundred years. The Chinese text is well over two thousand years " +
+      "old. (The modern translations by Arthur Waley, 1934, and D. C. Lau, 1963, are still in copyright in many " +
+      "countries and are not used here.)",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/216",
+    url: "https://gutenberg.pglaf.org/2/1/216/216.txt",
+
+    about: [
+      "The <b>Tao Te Ching</b> is a short book of eighty-one chapters, about five thousand Chinese characters in all, " +
+        "on the Tao, the 'Way', and on <i>te</i>, the power or virtue of whoever follows it. It is written in compressed, " +
+        "often rhyming lines that say much by paradox: the soft overcomes the hard, the sage acts by not acting, the " +
+        "ruler governs best when the people hardly know he is there. It became the founding text of Taoism, in both " +
+        "its philosophical and its religious forms, and it is among the most translated books in the world.",
+      "Tradition names its author Laozi, the 'Old Master', and makes him an archivist of the Zhou court and an older " +
+        "contemporary of Confucius in the 6th century BCE. The earliest account of him, in the historian Sima Qian's " +
+        "<i>Records of the Grand Historian</i> of about 100 BCE, is already unsure who he was. Most scholars now think " +
+        "the book grew over time and took its received shape in the 4th or 3rd century BCE. Bamboo slips from a tomb " +
+        "at Guodian, buried around 300 BCE, carry parts of it, and two silk copies from Mawangdui, sealed in 168 BCE, " +
+        "carry the whole, with its two halves in the opposite order.",
+      "Those two halves are the Parts of this edition. Chapters 1 to 37 open with the Tao and are called the " +
+        "<i>Dao jing</i>; chapters 38 to 81 open with <i>te</i> and are called the <i>De jing</i>. The book's Chinese " +
+        "name, <i>Daodejing</i>, is the two joined: the classic of the Way and its virtue. The chapter numbers are the " +
+        "traditional ones by which any line is cited, and the numbers inside each chapter are Legge's own paragraphs.",
+      "James Legge was a Scottish missionary who spent three decades in Malacca and Hong Kong and became the first " +
+        "Professor of Chinese at Oxford in 1876. This translation was published in 1891 in Max Müller's Sacred Books " +
+        "of the East, beside his version of the Zhuangzi. Where the Chinese rhymes, Legge rhymes too, and those " +
+        "passages are set as verse. Words in round brackets are his own, added to make the sense plain in English. " +
+        "His English is Victorian and his reading is a missionary scholar's, so read it as one careful man's account " +
+        "of a text that every translator renders differently.",
+      "The text is Project Gutenberg's transcription, checked word by word against two scans of the 1891 printing. " +
+        "Three things in the printed volume are not here: Legge's introduction, the notes he prints after each " +
+        "chapter, and the circumflex in his spelling <i>Tâo</i>, which this transcription types as <i>Tao</i>. His " +
+        "notes give each chapter an English title; without them the chapters are known here by their numbers alone.",
+    ],
+
+    layout: "taote",
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 81 }, (_, i) => i + 1),
+    // the e-text's own two heads, PART 1. and PART II.
+    parts: [
+      { n: 1, from: 1, to: 37, t: "Part I" },
+      { n: 2, from: 38, to: 81, t: "Part II" },
+    ],
+    // chapter 6, the shortest, is one four-line poem of about 300 characters
+    minChars: 200,
+  },
+
   "machiavelli-prince": {
     title: "The Prince",
     // the work's own Italian title, which is what every edition of it in any language is called after
@@ -9547,6 +9646,152 @@ const BOOKS = {
        page order on that index is not Legge's. */
   },
 
+  "classic-of-filial-piety": {
+    title: "The Classic of Filial Piety",
+    subtitle: "The Hsiao King",
+    author: "Unknown",
+    translator: "James Legge",
+    edition:
+      "The Sacred Books of the East, Vol. III: The Sacred Books of China, Part I, " +
+      "Clarendon Press, Oxford, 1879",
+    written: "c. 4th–3rd century BCE",
+
+    /* ---------- THE LICENCE ----------
+       The same volume as the Book of Documents and the Classic of Poetry, so the same position: Legge
+       published in 1879, before 1929, and died in 1897 — out of copyright in the United States and on
+       life-plus-seventy or life-plus-a-hundred alike, with no modern editorial layer to declare. */
+    rights:
+      "Public domain worldwide. James Legge published this translation in 1879 — before 1929, so its " +
+      "United States copyright has expired — and he died in 1897, so it is out of copyright wherever " +
+      "the term runs for the author's life plus seventy or even a hundred years. The Chinese classic " +
+      "itself is ancient and is in the public domain everywhere.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_3/The_Hsiao",
+
+    /* THE FRONT MATTER — chapter 0. What a reader needs before chapter 1: who is speaking, that the
+       eighteen chapters and their titles are an eighth-century emperor's arrangement (Legge says so
+       himself at the foot of chapter 18), that the attribution is a tradition, and what has been
+       done to the names. Nothing here is asserted beyond what Legge's own pages and notes say. */
+    about: [
+      "<b>The Classic of Filial Piety</b> — the <i>Xiaojing</i>, which Legge spells Hsiâo King — is " +
+        "the shortest of the Chinese classics: eighteen brief chapters, most of them a few sentences " +
+        "long, in which Confucius explains to his disciple Zengzi what filial piety is and how it " +
+        "runs upward through every rank of society, from the common people to the Son of Heaven. Its " +
+        "claim is that the duty a child owes a parent is the root of all virtue, and that the same " +
+        "devotion, carried outward, becomes loyalty to a ruler and good government. Each chapter " +
+        "ends, as a rule, with a line quoted from the Classic of Poetry.",
+      "<b>Who wrote it is not known.</b> The book presents itself as Confucius's own words to " +
+        "Zengzi, and it was long credited to Confucius, to Zengzi or to their followers; that is a " +
+        "tradition rather than a fact, and Legge's notes weigh it rather than accept it. The text " +
+        "and the eighteen chapter titles are those of the edition the Tang emperor Xuanzong " +
+        "published in 722 CE, as Legge explains in a note of his own printed after the last " +
+        "chapter, which is kept here; it also gives the one extra chapter found in the older text " +
+        "Sima Guang published in the eleventh century.",
+      "Legge's footnotes are gathered under each chapter, and in this book they are much longer " +
+        "than the text: they say who is speaking, which ode is quoted, and where the later " +
+        "commentators — Zhu Xi above all, who thought much of the book an interpolation — disagree. " +
+        "Two of his notes hang off a chapter's title in the printed volume; here they open the " +
+        "chapter's first paragraph instead. His three-chapter introduction to the classic is not " +
+        "reproduced. The round brackets inside the translation are his: words he supplied to make " +
+        "a terse Chinese sentence run in English.",
+      "<b>The Chinese names have been converted to modern pinyin.</b> Legge spelled them in the " +
+        "romanisation of the Sacred Books of the East — <i>K</i>ung-nî for Zhongni, Zăng for Zeng, " +
+        "<i>K</i>âu for Zhou — which nobody has read for a century. Folio has rewritten them the " +
+        "way they are written today; nothing else in the translation is touched. A French " +
+        "quotation in the notes, from the Jesuit Pierre-Martial Cibot, keeps its own spellings, " +
+        "since it is a quotation.",
+      "This edition is in English only: the Chinese text is not set beside it.",
+    ],
+
+    /* ---------- ONE CHAPTER, ONE PAGE ----------
+       Wikisource gives each of the eighteen chapters a page of its own, so the ordinary wiki walk reads
+       it with no new extractor. No `sections`: there is no facing original to pair, and Legge does not
+       number paragraphs inside these chapters. */
+    layout: "wiki",
+    page: (n) => "Sacred Books of the East/Volume 3/The Hsiao/Chapter " + n,
+    chapters: HSIAO_TITLES.map((t, i) => i + 1),
+    chapterWord: "Chapter",
+    titleOf: (n) => HSIAO_TITLES[n - 1],
+
+    /* THE RUNNING HEADS, inventoried over all eighteen pages before this list was written: the
+       volume's half-title over the first chapter, then "Chapter N." either as a block of its own with
+       the title in a second block (chapters 1–3, 6, 7, 18) or with the title run on (the rest). The
+       title blocks are matched against the titles the tabs already carry, so nothing but those exact
+       lines can go. Two titles (chapters 7 and 9) carry a footnote marker of Legge's, which
+       `carryHeadNotes` moves onto the chapter's first paragraph rather than losing. */
+    dropHeads: [
+      /^THE\s*HSI[ÂA]O\s*KIN\s*G\s*\.?$/i,
+      /^Chapter\s+[IVXL]+\s*\.$/,
+      ...HSIAO_TITLES.map((t) =>
+        new RegExp("^(?:Chapter\\s+[IVXL]+\\s*\\.\\s+)?" + t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*\\.?$")),
+    ],
+    carryHeadNotes: true,
+
+    /* ---------- LEGGE'S ROMANISATION, CONVERTED TO PINYIN ----------
+       The Book of Documents' system and flags (see its entry): an italic letter marks a palatal, so
+       `<i>K</i>âu` is Zhou, and `romanItalic` / `romanApos` / `nameMarkup` let the rows see it. Every
+       row was read in context before it was written; the third column is the character, the witness
+       for the reading, never shipped.
+
+       ONE ROW CORRECTS LEGGE'S OWN LETTER. The duke under whose "twenty-fifth year" (B.C. 517) the Zuo
+       zhuan's discourse falls is Duke Zhao of Lu, 昭公 — the year fixes him — and 昭 is unaspirated, so
+       this system's spelling is an italic K; the page prints an italic Kh, which read literally would
+       be "Chao". The name is given as Zhao.
+
+       LEFT AS PRINTED, deliberately: "Tien", "Tsî" and "Tâo-teh King" inside the French quotation from
+       Cibot (a quotation keeps its spellings), and the names that are already pinyin — Shun, Shang, Yin,
+       Fan. "King" for 經 stays, as in the Documents. */
+    nameMarkup: true,
+    romanItalic: true,
+    romanApos: true,
+    roman: [
+      ["<i>K</i>âu", "Zhou", "周"],
+      ["Wăn", "Wen", "文"],
+      ["Shwo Wăn", "Shuowen", "說文"],
+      ["Hâu-<i>k</i>î", "Hou Ji", "后稷"],
+      ["Zăng", "Zeng", "曾"],
+      ["Zăng-zze", "Zengzi", "曾子"],
+      ["Shăn", "Shen", "參"],
+      ["Zze-yü", "Ziyu", "子輿"],
+      ["Zze-sze", "Zisi", "子思"],
+      ["<i>K</i>ung-nî", "Zhongni", "仲尼"],
+      ["<i>K</i>ün-zze", "junzi", "君子"],
+      ["<i>K</i>û Hsî", "Zhu Xi", "朱熹"],
+      ["<i>K</i>û", "Zhu", "朱"],
+      ["Wû <i>Kh</i>ăng", "Wu Cheng", "吳澄"],
+      ["Wû yü <i>z</i>ăn", "Wu yu ren", "惡於人"],
+      ["Wû", "Wu", "武"],
+      ["Hsiâ", "Xia", "夏"],
+      ["Hsiâo", "Xiao", "孝"],
+      ["Shang Tî", "Shang Di", "上帝"],
+      ["Tî", "Di", "帝"],
+      ["Tʽien", "Tian", "天"],
+      ["Pʽei", "Pei", "配"],
+      ["(Tien)", "(Tian)", "天"],
+      ["<i>Kh</i>ăn Hsiang-tâo", "Chen Xiangdao", "陳祥道"],
+      ["Hsiang-tâo", "Xiangdao", "祥道"],
+      ["Hsing Ping", "Xing Bing", "邢昺"],
+      ["Pan Kû", "Ban Gu", "班固"],
+      ["Liû Hin", "Liu Xin", "劉歆"],
+      ["Liû Shû Kû", "Liushu Gu", "六書故"],
+      ["Tâi Thung", "Dai Tong", "戴侗"],
+      ["Sze-mâ Kwang", "Sima Guang", "司馬光"],
+      ["Fan Zû-yü", "Fan Zuyu", "范祖禹"],
+      ["Hsüan Zung", "Xuanzong", "玄宗"],
+      ["Hsüan", "Xuan", "玄"],
+      ["Thang", "Tang", "唐"],
+      ["Sung", "Song", "宋"],
+      ["Zo <i>K</i>wan", "Zuo Zhuan", "左傳"],
+      ["<i>Kh</i>âo", "Zhao", "昭"],
+      ["Fû", "Fu", "甫"],
+      ["Lî <i>K</i>î", "Li Ji", "禮記"],
+      ["Shû", "Shu", "書"],
+      ["Shih", "Shi", "詩"],
+      ["Yî", "Yi", "易"],
+      ["Khang-hsî", "Kangxi", "康熙"],
+    ],
+  },
+
   "book-of-rites": {
     title: "The Book of Rites",
     subtitle: "The Li Ji",
@@ -12943,6 +13188,776 @@ const BOOKS = {
          prose on a book that is half poetry. */
       body: "plain",
       verse: "dl",
+    },
+  },
+
+  "dream-of-the-red-chamber": {
+    title: "Dream of the Red Chamber",
+    author: "Cao Xueqin",
+    /* The first eighty chapters are Cao Xueqin's; he died in 1763 or 1764 with the novel unfinished, and
+       the last forty of the 120-chapter printing are usually credited to Gao E and Cheng Weiyuan, who
+       published it in 1791. Joly's fifty-six chapters all fall inside Cao's eighty, so the name on the
+       spine is the author of every page here. */
+    translator: "H. Bencraft Joly",
+    edition: "Hung Lou Meng, or, the Dream of the Red Chamber, a Chinese Novel, Kelly & Walsh, Hongkong, 1892–",
+    written: "c. 1740s–1763, first printed 1791",
+    /* The earliest year the line states: Cao began the novel in the 1740s (Wikipedia, "Dream of the Red
+       Chamber"; the year rule files a decade inside it). */
+    year: 1740,
+
+    /* ---------- THE LICENCE — one modern layer, and no limit to state ----------
+       The novel is an eighteenth-century Chinese work. Joly's translation: HathiTrust's catalogue record
+       100513909 (Cornell's v.1 and Harvard's v.2, both "Full view", rights code pdus) reads "Hongkong,
+       Kelly & Walsh, 1892-". Joly lived 1857–1898 (Wikidata Q104521438, from the Library of Congress
+       authority n96066748). So: US public domain on pre-1929 publication, and out of copyright wherever
+       the term is life plus seventy or plus a hundred. Project Gutenberg's own note says the same of the
+       US. The year Book II appeared was not verified and is not stated; it cannot be later than 1898.
+       THE COMPLETE MODERN TRANSLATIONS ARE IN COPYRIGHT: David Hawkes and John Minford's The Story of the
+       Stone (1973–1986), the Yangs' A Dream of Red Mansions (1978–1980), and Wang Chi-chen's abridgement
+       (1929). */
+    rights:
+      "Public domain. The novel is a Chinese work of the eighteenth century. The only modern layer is the " +
+      "translation: H. Bencraft Joly published it with Kelly & Walsh in Hongkong from 1892 and lived from " +
+      "1857 to 1898, so it is public domain in the United States, where the term for a work published " +
+      "before 1929 has expired, and out of copyright wherever the term is the translator's life plus " +
+      "seventy years or plus a hundred. The title pages, Joly's short preface and the errata lists are " +
+      "not reproduced; what is taken is the fifty-six chapters. (The complete English translations, " +
+      "David Hawkes and John Minford's of 1973–1986 and Gladys Yang and Yang Xianyi's of 1978–1980, are " +
+      "still in copyright and are not used.)",
+
+    about: [
+      "<i>Dream of the Red Chamber</i>, also called <i>The Story of the Stone</i>, is widely held to be the " +
+        "greatest of the classical Chinese novels. Cao Xueqin began it in the 1740s " +
+        "and worked on it until his death in 1763 or 1764; copies of his unfinished manuscript circulated " +
+        "among his friends in eighty chapters, and in 1791 Cheng Weiyuan and Gao E printed it complete in " +
+        "a hundred and twenty. It follows the great Jia household of the capital — two branches, the " +
+        "Ningguo and Rongguo mansions, and the hundreds of relatives and servants inside their walls — " +
+        "through its glory and toward its ruin, and at its centre are three young cousins: Jia Baoyu, " +
+        "the household's indulged and dreamy heir, born with a piece of jade in his mouth; the brilliant, " +
+        "sickly and sharp-tongued Lin Daiyu; and the composed, sensible Xue Baochai. The novel opens " +
+        "with a myth — a stone left over when the goddess Nüwa repaired the sky, which longs to see the " +
+        "human world — and a warning that what follows is true and false at once.",
+      "The English here is the first long translation into English, and it stops partway. H. Bencraft " +
+        "Joly, a British consular officer, translated it as a student's aid while serving in Peking and " +
+        "Macao, and Kelly & Walsh of Hongkong published his two volumes from 1892. They carry the first " +
+        "fifty-six chapters, a little under half the novel; Joly died in 1898 and no third volume ever " +
+        "appeared, so the book ends mid-story, as his second volume does. His English is literal, often " +
+        "stiff, and keeps the novel's verse — the poems, riddles, couplets and drinking games the " +
+        "characters compose — rather than leaving it out. Each chapter here is headed by his rendering " +
+        "of the couplet the Chinese chapter opens with. The text is Project Gutenberg's, proofread by " +
+        "Distributed Proofreaders, who also applied both lists of errata.",
+      "The Chinese column beside it is the 1791 first printing, the Cheng Jia edition (程甲本), as " +
+        "transcribed from its scans at Chinese Wikisource. It is the printed tradition Joly's chapters " +
+        "follow: his chapter arguments match its chapter titles where the manuscript versions differ — " +
+        "chapters 17 and 18 above all — so the two columns pair chapter by chapter, and the Chinese stops where " +
+        "the English does, at chapter 56.",
+      "Chinese names are printed in modern pinyin rather than in the Wade–Giles romanisation Joly used, " +
+        "so that Pao-yü is Baoyu, Tai-yü is Daiyu and the Jung Kuo mansion is the Rongguo " +
+        "mansion. Joly prints no Chinese characters, so each name converted was checked against the " +
+        "Chinese column: its syllables have to appear in the Chinese of the chapters the name appears in. " +
+        "Joly translates some names rather than transliterating them — a maid's ‘Secunda’ " +
+        "and ‘Secundus’ for the Chinese ‘second’ — and those stand as he set them.",
+    ],
+
+    /* MODERN PINYIN OVER JOLY'S WADE-GILES (the owner's standing rule for the Chinese texts; see applyRoman). Joly
+       prints no characters, so every row was made the way Three Kingdoms' were: every run of capitalised words in the
+       English that segments as Wade-Giles syllables was converted mechanically and then CHECKED AGAINST THE CHENG JIA
+       COLUMN — the converted syllables (read with every reading pinyin-pro gives each character) had to stand
+       consecutively in the Chinese of at least one chapter the name appears in. Rows that failed were dropped and the
+       name left as Joly set it, unless the Chinese was looked up by hand: those rows carry the characters as their note
+       (a variant character the reader could not read, or Joly's own misreading — 沁芳 is Qinfang, not his Hsin Fang).
+       A surname keeps its space (Jia Zheng); a given name, a place or a hall is one word (Baoyu, Rongguo, Xiaoxiang),
+       with an apostrophe before a syllable opening on a, e or o (Ping'er). A word that is also English converts alone
+       only where it stands capitalised mid-sentence more often than at a sentence's head ("Chang", "Lien"), and opens a
+       name only where that name occurs mid-sentence ("She Yüeh", never "So Pao-yü"). Generated by a scratch script
+       from one run (Dec 2026), not by hand, with a few rows added by hand from the residue; 648 rows. */
+    roman: [
+      ["Lin Chih-hsiao", "Lin Zhixiao", "林之孝, 20 times in the Chinese; the steward"],
+      ["Ch'ih Hsia", "Chixia", "赤霞宮, the Chixia palace of chapter 1"],
+      ["Hsueh", "Xue", "薛; Joly drops the diaeresis six times"],
+      ["Feng Yao", "Fengyao", "蜂腰橋, the Fengyao bridge; Feng here is no surname"],
+      ["Pao-yü", "Baoyu"],
+      ["Chia", "Jia"],
+      ["Tai-yü", "Daiyu"],
+      ["Hsi Jen", "Xiren"],
+      ["Pao-ch'ai", "Baochai"],
+      ["P'ing Erh", "Ping'er"],
+      ["Hsüeh", "Xue"],
+      ["Chia Cheng", "Jia Zheng"],
+      ["Chia Chen", "Jia Zhen"],
+      ["Hsiang-yün", "Xiangyun"],
+      ["T'an Ch'un", "Tanchun"],
+      ["Lin Tai-yü", "Lin Daiyu"],
+      ["Chia Lien", "Jia Lian"],
+      ["Yüan Yang", "Yuanyang", "鴛鴦, the maid"],
+      ["Hsüeh P'an", "Xue Pan"],
+      ["Ch'ing Wen", "Qingwen"],
+      ["Hsing", "Xing"],
+      ["Chia Jung", "Jia Rong"],
+      ["Ch'in Chung", "Qin Zhong"],
+      ["Yü-ts'un", "Yucun"],
+      ["She Yüeh", "Sheyue"],
+      ["Pao", "Bao"],
+      ["Chia Yün", "Jia Yun"],
+      ["Jung", "Rong"],
+      ["Hsiang Ling", "Xiangling"],
+      ["Chou Jui", "Zhou Rui"],
+      ["Chia Jui", "Jia Rui"],
+      ["Chia She", "Jia She"],
+      ["Ch'in", "Qin"],
+      ["Hsiao Hung", "Xiaohong"],
+      ["Shih Hsiang-yün", "Shi Xiangyun"],
+      ["Ying Erh", "Ying'er"],
+      ["Pei Ming", "Beiming"],
+      ["Ying Ch'un", "Yingchun"],
+      ["Hsi Ch'un", "Xichun"],
+      ["Pao-ch'in", "Baoqin"],
+      ["Chia Huan", "Jia Huan"],
+      ["Chang", "Zhang"],
+      ["Chen", "Zhen"],
+      ["Chia Se", "Jia Se"],
+      ["Shih-yin", "Shiyin"],
+      ["Ch'iu Wen", "Qiuwen"],
+      ["Chin Ch'uan-erh", "Jinchuan'er", "金釧兒, the maid (金 is not her surname)"],
+      ["Ming Yen", "Mingyan"],
+      ["Tzu Chüan", "Zijuan", "紫鵑, 41 times in the Chinese; the check failed only on the variant 鵑"],
+      ["Pao Ch'ai", "Baochai"],
+      ["Lai Ta", "Lai Da"],
+      ["I Hung", "Yihong"],
+      ["Pan Erh", "Ban'er"],
+      ["Chin Jung", "Jinrong"],
+      ["Chui Erh", "Zhui'er"],
+      ["Hsiang-lien", "Xianglian"],
+      ["Miao Yü", "Miaoyu"],
+      ["Jung Kuo", "Rongguo"],
+      ["Li Kuei", "Li Gui"],
+      ["Yü Ch'uan-erh", "Yuchuan'er", "玉釧兒"],
+      ["Feng Tzu-ying", "Feng Ziying"],
+      ["Hsiao Hsiang", "Xiaoxiang"],
+      ["Chia Lan", "Jia Lan"],
+      ["Chin Ling", "Jinling", "金陵, the old name of Nanjing"],
+      ["Shih", "Shi"],
+      ["Hu Po", "Hupo", "琥珀, 24 times in the Chinese; Joly sets the aspirated p'o without its mark"],
+      ["Yün Erh", "Yun'er"],
+      ["Ts'ui Lü", "Cuilü"],
+      ["Ling Kuan", "Lingguan"],
+      ["Hsüeh Pao-ch'ai", "Xue Baochai"],
+      ["Lien", "Lian"],
+      ["Heng Wu", "Hengwu", "蘅蕪, the Hengwu Court"],
+      ["Yün", "Yun"],
+      ["Tzu-hsing", "Zixing"],
+      ["Ning Kuo", "Ningguo"],
+      ["Sung", "Song"],
+      ["Feng Erh", "Feng Er"],
+      ["Shih Jung", "Shi Rong"],
+      ["P'in Erh", "Pin'er"],
+      ["Chia Ching", "Jia Jing"],
+      ["Pei Ching", "Beijing"],
+      ["Ying Lien", "Yinglian"],
+      ["Cheng", "Zheng"],
+      ["Li Kung-ts'ai", "Li Gongcai"],
+      ["Hsiang Lin", "Xianglian", "香憐, 'Fragrant Love', the schoolboy of chapter 9; Joly reads 憐 as lin"],
+      ["Chia Ch'in", "Jia Qin"],
+      ["Chia Chu", "Jia Zhu"],
+      ["P'ing", "Ping"],
+      ["Chiao Ta", "Jiao Da"],
+      ["Wen Kuan", "Wenguan"],
+      ["Tao Hsiang", "Daoxiang"],
+      ["Yuan Yang", "Yuanyang"],
+      ["Ni Erh", "Ni Er"],
+      ["Ta Chieh-erh", "Dajie'er"],
+      ["Ju-hai", "Ruhai"],
+      ["Hsi-feng", "Xifeng"],
+      ["Wang Tzu-t'eng", "Wang Ziteng"],
+      ["Chin Ch'uan", "Jinchuan", "金釧, the same"],
+      ["Ts'ai Ming", "Caiming"],
+      ["Ts'ai Hsia", "Caixia"],
+      ["Yü", "Yu"],
+      ["Hsüeh Yen", "Xue Yan"],
+      ["Erh", "Er"],
+      ["Wu Hsin-teng", "Wu Xindeng"],
+      ["Hsin Fang", "Qinfang", "沁芳, 13 times in the Chinese; Joly reads the first character hsin"],
+      ["Pi Hen", "Bihen"],
+      ["Chiang Yü-han", "Jiang Yuhan"],
+      ["Ch'i Kuan", "Qiguan"],
+      ["Pao Erh", "Bao'er"],
+      ["Li Ch'i", "Li Qi", "李綺"],
+      ["Chia Yü-ts'un", "Jia Yucun"],
+      ["Chu", "Zhu"],
+      ["Wang Hsi-feng", "Wang Xifeng"],
+      ["Kou Erh", "Gou'er"],
+      ["Jung Erh", "Rong'er"],
+      ["Hsi Hsüeh", "Xixue"],
+      ["Tai-ju", "Dairu"],
+      ["Ch'iang", "Qiang"],
+      ["Chang Ts'ai", "Zhang Cai"],
+      ["Hua Tzu-fang", "Huazifang"],
+      ["Ts'ui", "Cui"],
+      ["Chia Hui", "Jia Hui"],
+      ["Ts'ui Mo", "Cuimo"],
+      ["Chia Ch'iang", "Jia Qiang"],
+      ["Liu Hsiang-lien", "Liu Xianglian"],
+      ["Hsing Chou-yen", "Xing Xiuyan", "邢岫烟, 15 times in the Chinese; Joly reads 岫 as chou"],
+      ["Lin Ju-hai", "Lin Ruhai"],
+      ["Yuan Ch'un", "Yuanchun"],
+      ["Shih Shu", "Shi Shu"],
+      ["Chao Erh", "Zhao Er"],
+      ["She Yueh", "Sheyue"],
+      ["Hsiang", "Xiang"],
+      ["Ch'ang An", "Chang'an"],
+      ["Ch'in Erh", "Qin Er"],
+      ["Pu Shih-jen", "Bushiren"],
+      ["Pao-chai", "Baochai", "寶釵; Joly drops the aspiration mark eight times"],
+      ["Lu Hsüeh", "Luxue"],
+      ["Wu Chin-hsiao", "Wu Jinxiao"],
+      ["Hsia", "Xia"],
+      ["Yang Chou", "Yangzhou", "揚州, the city"],
+      ["Chia Tai-ju", "Jia Dairu"],
+      ["Yü Ai", "Yu'ai"],
+      ["Chia Chün", "Jia Jun"],
+      ["Tai Ch'üan", "Daiquan"],
+      ["Ai-ya", "Aiya"],
+      ["Fu Shih", "Fu Shi"],
+      ["Chang Te-hui", "Zhang Dehui"],
+      ["T'ang", "Tang"],
+      ["Ku Su", "Gusu"],
+      ["Kuan", "Guan"],
+      ["Leng Tzu-hsing", "Leng Zixing"],
+      ["Feng Yüan", "Feng Yuan"],
+      ["Wang Erh", "Wang Er"],
+      ["Chia Tsung", "Jia Cong", "賈琮"],
+      ["Ch'ing Hsü", "Qingxu"],
+      ["Yüan", "Yuan"],
+      ["Yüan Ch'un", "Yuanchun"],
+      ["Hui Hsiang", "Huixiang"],
+      ["Ts'ai Yün", "Caiyun"],
+      ["Su Yün", "Suyun"],
+      ["Chen Shih-yin", "Zhen Shiyin"],
+      ["Ch'ing Keng", "Qinggeng"],
+      ["K'ung K'ung", "Kongkong", "空空道人, the Taoist Kongkong"],
+      ["Hsieh", "Xie"],
+      ["Tai", "Dai"],
+      ["Ying-ch'un", "Yingchun"],
+      ["Chia Pao-yü", "Jia Baoyu", "賈寶玉"],
+      ["Ch'ing Erh", "Qing'er"],
+      ["Ju Hua", "Ruhua"],
+      ["Jui", "Rui"],
+      ["Chia Ch'ang", "Jia Chang"],
+      ["Chia Ling", "Jia Ling"],
+      ["Pao Chu", "Baozhu"],
+      ["Chin Hsiang", "Jinxiang"],
+      ["Wang Hsing", "Wang Xing"],
+      ["Ssu Erh", "Si'er"],
+      ["Chia Yun", "Jia Yun"],
+      ["Ssu Ch'i", "Siqi"],
+      ["Pei", "Bei"],
+      ["Pao Kuan", "Baoguan"],
+      ["Chung Shun", "Zhongshun"],
+      ["Yü Ch'uan", "Yuchuan"],
+      ["Lung Ts'ui", "Longcui"],
+      ["Chin Wen-hsiang", "Jinwenxiang"],
+      ["Sun Hsing-che", "Sun Xingzhe"],
+      ["Chou-yen", "Xiuyan", "岫烟, the same girl"],
+      ["Huo Ch'i", "Huoqi"],
+      ["Ying T'ien", "Yingtian"],
+      ["P'an", "Pan"],
+      ["Tzu Chuan", "Zijuan", "紫鵑, the same maid; Joly drops the diaeresis four times"],
+      ["Chia Huang", "Jia Huang"],
+      ["Tzu-ying", "Ziying"],
+      ["Chung Ching", "Zhongjing"],
+      ["Chia P'ing", "Jia Ping"],
+      ["Chiang Nan", "Jiangnan", "江南, the region"],
+      ["Chin Ko", "Jinge"],
+      ["Kuang", "Guang"],
+      ["Ch'eng Jih-hsing", "Cheng Rixing"],
+      ["Ta Kuan", "Daguan"],
+      ["T'an-ch'un", "Tanchun"],
+      ["Cho Chin", "Zhuojin"],
+      ["Keng Huang", "Genghuang"],
+      ["Hsüeh Pan", "Xue Pan", "薛蟠; the aspiration mark dropped"],
+      ["Ch'iu Shuang", "Qiushuang", "秋爽齋"],
+      ["Hsiao Lo", "Xiaoluo"],
+      ["Ch'ien Ch'i", "Qian Qi"],
+      ["Huan-erh", "Huan'er"],
+      ["Ta Huang", "Dahuang"],
+      ["Chiang Chu", "Jiang Zhu"],
+      ["Chiao Hsing", "Jiao Xing"],
+      ["Ching", "Jing"],
+      ["Ch'un", "Chun"],
+      ["Ju", "Ru"],
+      ["Hsi", "Xi"],
+      ["Ying Ko", "Yingge"],
+      ["Tai-yu", "Daiyu", "黛玉; the diaeresis dropped three times"],
+      ["K'o Ching", "Keqing", "秦可卿, whose given name Joly sets as K'o Ching"],
+      ["Ch'ing", "Qing"],
+      ["Sao Hung", "Saohong"],
+      ["Nan An", "Nan'an"],
+      ["Chen Kuo", "Zhen Guo"],
+      ["Chia Heng", "Jia Heng"],
+      ["Ch'in Yeh", "Qin Ye"],
+      ["Shih Ting", "Shi Ding"],
+      ["Wang Jen", "Wang Ren"],
+      ["Neng Erh", "Neng'er"],
+      ["Hsing Ch'in", "Xing Qin"],
+      ["Ou Yang", "Ouyang"],
+      ["Ch'i", "Qi"],
+      ["I Hsia", "Yixia"],
+      ["Ta Chieh Erh", "Dajie'er"],
+      ["T'an", "Tan"],
+      ["Yang Kuei-fei", "Yang Guifei", "楊貴妃"],
+      ["Hsiao Hsiang Kuan", "Xiaoxiangguan"],
+      ["Chin Kang", "Jingang"],
+      ["Pi", "Bi"],
+      ["Yü Kuan", "Yuguan"],
+      ["Chu Erh", "Zhu Er"],
+      ["Ai-yo", "Aiyo"],
+      ["Hsi Hsiang Chi", "Xixiangji"],
+      ["Ling Chou", "Lingzhou"],
+      ["Heng Wu Yüan", "Hengwu Yuan", "蘅蕪苑"],
+      ["Hsiao", "Xiao"],
+      ["Jo Yü", "Ruoyu"],
+      ["Ch'eng", "Cheng"],
+      ["Chin Ts'ai", "Jincai"],
+      ["Lai Shang-jung", "Lai Shangrong"],
+      ["T'u", "Tu"],
+      ["Hsüeh K'o", "Xue Ke"],
+      ["Hsüeh Pao-ch'in", "Xue Baoqin", "薛寶琴"],
+      ["Kuang Lu", "Guanglu"],
+      ["Yeh", "Ye"],
+      ["Nü Wo", "Nüwa", "女媧, twice in the Chinese; Joly reads the second character wo"],
+      ["Wu Ch'i", "Wu Qi"],
+      ["Ch'ang Men", "Changmen"],
+      ["Chia Tai-hua", "Jia Daihua"],
+      ["Wen Wang", "Wenwang"],
+      ["T'ang Po-hu", "Tang Bohu"],
+      ["Chang Ju-kuei", "Zhang Rugui"],
+      ["Tzu", "Zi"],
+      ["Chen Chu", "Zhen Zhu"],
+      ["Li Shou-chung", "Li Shouzhong"],
+      ["Ch'ai", "Chai"],
+      ["Ch'in Tai-hsü", "Qin Taixu", "秦太虛, the scholar whose scroll hangs in chapter 5"],
+      ["Wu Tse-t'ien", "Wu Zetian"],
+      ["Fei Yen", "Feiyan"],
+      ["Hung Niang", "Hongniang"],
+      ["Hsi Tzu", "Xizi"],
+      ["Ch'u", "Chu"],
+      ["Wang Ch'eng", "Wang Cheng"],
+      ["Chao Chün", "Zhao Jun"],
+      ["Yü Hsin", "Yuxin"],
+      ["Ch'in Pang-yeh", "Qin Bangye"],
+      ["Mo Yü", "Moyu"],
+      ["Tung P'ing", "Dongping"],
+      ["Hsi Ning", "Xining"],
+      ["Chia Lin", "Jia Lin"],
+      ["T'ieh Wang", "Tiewang"],
+      ["Shih Hsiang-yun", "Shi Xiangyun"],
+      ["Se K'ung", "Sekong"],
+      ["Shan Kuo", "Shanguo"],
+      ["Hsi An", "Xi'an"],
+      ["Li Ya-nei", "Li Yanei"],
+      ["Yün Kuang", "Yunguang"],
+      ["Ch'ing Chung", "Qingzhong"],
+      ["Shan Tzu-yeh", "Shanziye"],
+      ["Chia Yuan-ch'un", "Jia Yuanchun"],
+      ["Kuan Yin", "Guanyin"],
+      ["Pao Ch'in", "Baoqin"],
+      ["Lin Tzu", "Lin Zi"],
+      ["Nan Hua Ching", "Nanhuajing"],
+      ["Ta Chieh", "Dajie"],
+      ["Hui Neng", "Huineng"],
+      ["Hsia Chung", "Xia Zhong"],
+      ["Ts'ai Yun", "Caiyun"],
+      ["Chiang Yün", "Jiang Yun"],
+      ["Hui Chen Chi", "Huizhenji"],
+      ["Pan Ho", "Banhe"],
+      ["Hung Yü", "Hongyu"],
+      ["P'u Sa", "Pusa"],
+      ["T'ang Yin", "Tang Yin"],
+      ["Ti Ts'ui", "Dicui"],
+      ["Wen Hsing", "Wenxing"],
+      ["Pi Yüeh", "Biyue"],
+      ["Yün-erh", "Yun'er"],
+      ["Wang Chi-jen", "Wang Jiren"],
+      ["Ch'i Kuan-erh", "Qiguan'er"],
+      ["I Hung Yüan", "Yihongyuan"],
+      ["Ch'iu-fang", "Qiufang"],
+      ["Ou Hsieh", "Ouxie"],
+      ["T'ao", "Tao"],
+      ["Miao-yü", "Miaoyu"],
+      ["Chieh Erh", "Jie'er"],
+      ["Ch'ang O", "Chang'e", "嫦娥, three times in the Chinese"],
+      ["Meng Kuang", "Mengguang"],
+      ["Liang Hung", "Lianghong"],
+      ["Wang Ho-jung", "Wang Herong"],
+      ["Chang Jo-chin", "Zhang Ruojin"],
+      ["Chao I-hua", "Zhao Yihua"],
+      ["Hsing Erh", "Xing Er"],
+      ["Wen Pao", "Wenbao"],
+      ["Ch'u Luan", "Chu Luan"],
+      ["Hsün Meng", "Xunmeng"],
+      ["Chao Kuo-chi", "Zhao Guoji"],
+      ["Chu-tzu", "Zhuzi"],
+      ["Chi-tzu", "Jizi"],
+      ["Mang Mang", "Mangmang"],
+      ["Miao Miao", "Miaomiao"],
+      ["Wen Chün", "Wenjun"],
+      ["Tzu Chien", "Zijian"],
+      ["Shih-t'ou-chi", "Shitouji"],
+      ["K'ung Mei-chi", "Kong Meixi", "孔梅溪, chapter 1"],
+      ["Tung Lu", "Donglu"],
+      ["Feng Yüeh Pao Chien", "Fengyue Baojian", "風月寶鑑, the novel's other title"],
+      ["Tsao Hsüeh-ch'in", "Cao Xueqin", "曹雪芹, the author, named in chapter 1"],
+      ["Tao Hung", "Daohong"],
+      ["Shih-li-chieh", "Shilijie"],
+      ["Jen Ch'ing", "Renqing"],
+      ["San Sheng", "Sansheng"],
+      ["Ching Huan", "Jinghuan"],
+      ["Shen Ying", "Shenying"],
+      ["Pi Ch'ing", "Biqing"],
+      ["T'ung Ling Pao Yü", "Tonglingbaoyu"],
+      ["T'ai Hsü Huan Ching", "Taixuhuanjing"],
+      ["Pei Mang", "Beimang"],
+      ["Shih-fei", "Shifei"],
+      ["Shen Ching", "Shenjing"],
+      ["Ta Ju Chou", "Daruzhou"],
+      ["Tai Yü", "Daiyu"],
+      ["Chia Fu", "Jia Fu"],
+      ["Jung-kuo", "Rongguo"],
+      ["Shih T'ou", "Shitou", "石頭, the Stone"],
+      ["Chia Tai-shan", "Jia Daishan"],
+      ["Tai Shan", "Daishan"],
+      ["Tai-shan", "Daishan"],
+      ["Ch'eng Tzu", "Cheng Zi"],
+      ["Chang Tzu", "Zhang Zi"],
+      ["Ch'i Yu", "Qiyou"],
+      ["Kung Kung", "Gonggong"],
+      ["Chieh Wang", "Jiewang"],
+      ["Shih Huang", "Shi Huang"],
+      ["Tsao Ts'ao", "Cao Cao", "曹操"],
+      ["Ch'in Kuei", "Qin Gui"],
+      ["Hsü Yu", "Xuyou"],
+      ["T'ao Ch'ien", "Taoqian"],
+      ["Yuan Chi", "Yuanji"],
+      ["Ku Hu-t'ou", "Guhutou"],
+      ["Ch'en Hou-chu", "Chen Houzhu"],
+      ["T'ang Ming-huang", "Tang Minghuang"],
+      ["Sung Hui-tsung", "Song Huizong"],
+      ["Shih Man-ch'ing", "Shi Manqing"],
+      ["Ni Yün-lin", "Ni Yunlin"],
+      ["Ching Hsin-mo", "Jingxinmo"],
+      ["Cho Wen-chün", "Zhuowenjun"],
+      ["Hung Fu", "Hongfu"],
+      ["Ch'ao Yün", "Chaoyun"],
+      ["Chia Min", "Jia Min"],
+      ["Ching Tu", "Jingdu"],
+      ["Ta Li", "Dali"],
+      ["Chia Yuan", "Jia Yuan"],
+      ["Mu Shih", "Mushi"],
+      ["Hsi Chiang Yueh", "Xijiangyue"],
+      ["Pi Kan", "Bigan"],
+      ["P'in P'in", "Pinpin"],
+      ["Kung Ts'ai", "Gongcai"],
+      ["Chin Ling Wang", "Jinlingwang"],
+      ["Wen Ch'i", "Wenqi"],
+      ["Hui Fang", "Huifang"],
+      ["Yen Li", "Yanli"],
+      ["Ch'ao", "Chao"],
+      ["An Lu-shan", "Anlushan"],
+      ["T'ai Chen", "Taizhen"],
+      ["Shou Ch'ang", "Shouchang"],
+      ["Han Chang", "Han Zhang"],
+      ["T'ung Ch'ang", "Tongchang"],
+      ["Wang Ch'iang", "Wang Qiang"],
+      ["Kao T'ang", "Gao Tang"],
+      ["P'o So", "Posuo"],
+      ["Chien Mei", "Jianmei"],
+      ["Hui Shih", "Huishi"],
+      ["Ch'ang", "Chang"],
+      ["Ning Jung", "Ningrong"],
+      ["Feng Ko", "Feng Ge"],
+      ["Lai Erh", "Lai Er"],
+      ["Meng P'o Chai", "Mengpozhai"],
+      ["Tai Liang", "Dailiang"],
+      ["Ch'ien Hua", "Qian Hua"],
+      ["Chia Tai-jui", "Jia Dairu", "賈代儒, the same"],
+      ["Tai-jui", "Dairu", "賈代儒, whom Joly calls Tai-ju ten times and Tai-jui once"],
+      ["Yu-shih", "Youshi"],
+      ["Ch'uan", "Chuan"],
+      ["Huai Shan Yao", "Huaishanyao"],
+      ["Jo Yeh", "Ruoye"],
+      ["Chia Tun", "Jia Dun"],
+      ["Chia Kuang", "Jia Guang"],
+      ["Chia Ch'iung", "Jia Qiong"],
+      ["Chia Tsao", "Jia Zao"],
+      ["Chia Fen", "Jia Fen"],
+      ["Chia Fang", "Jia Fang"],
+      ["I Chung", "Yizhong"],
+      ["Jui Chu", "Ruizhu"],
+      ["Hsiang Yang", "Xiangyang"],
+      ["Yung Hsing", "Yongxing"],
+      ["Chiang Ning", "Jiangning", "江寧, the city"],
+      ["Ping Ch'en", "Bingchen"],
+      ["Ch'uan Ning", "Chuanning"],
+      ["Shou Shan", "Shoushan"],
+      ["Wan Hsü", "Wanxu"],
+      ["Yeh Sheng", "Yesheng"],
+      ["Chieh", "Jie"],
+      ["Kung", "Gong"],
+      ["Pao-chu", "Baozhu"],
+      ["Niu Chi-tsung", "Niujizong"],
+      ["Liu Piao", "Liu Biao"],
+      ["Li Kuo", "Li Guo"],
+      ["Ch'en Jui-wen", "Chen Ruiwen"],
+      ["Ch'en Yi", "Chen Yi"],
+      ["Ch'i Kuo", "Qiguo"],
+      ["Ma K'uei", "Ma Kui"],
+      ["Kuo", "Guo"],
+      ["Hsiu Kuo", "Xiuguo"],
+      ["Shih Kuang-chu", "Shi Guangzhu"],
+      ["Chiang Tzu-ning", "Jiang Zining"],
+      ["P'ing Yuan", "Pingyuan"],
+      ["Hsieh K'un", "Xiekun"],
+      ["Ching T'ien", "Jingtian"],
+      ["Ch'en Yeh-chün", "Chen Yejun"],
+      ["Wei Jo-lan", "Wei Ruolan"],
+      ["Ling Ling", "Lingling"],
+      ["Shui Yueh", "Shuiyue"],
+      ["Ching Hsü", "Jingxu"],
+      ["Lai Wang Erh", "Lai Wang'er"],
+      ["Man-t'ou", "Mantou"],
+      ["Hsia Ping-chung", "Xia Bingzhong"],
+      ["Lin Ching", "Lin Jing"],
+      ["Lin Chuang", "Lin Zhuang"],
+      ["Ling-ling", "Lingling"],
+      ["Hui Ch'üan", "Huiquan"],
+      ["Wu T'ien-yu", "Wu Tianyou"],
+      ["Chao T'ien-liang", "Zhao Tianliang"],
+      ["Chao T'ien-tung", "Zhao Tiandong"],
+      ["Chan Kuang", "Zhan Guang"],
+      ["Hsiang Lu", "Xianglu"],
+      ["Chung Nan", "Zhongnan"],
+      ["Chü", "Ju"],
+      ["Fan Shih-hu", "Fanshihu"],
+      ["Yü Lu", "Yulu"],
+      ["Huo Na", "Huona"],
+      ["Chiang Hui", "Jiang Hui"],
+      ["Lun Tsu", "Lunzu"],
+      ["Shih Fan", "Shi Fan"],
+      ["Shui Sung", "Shuisong"],
+      ["Feng Lien", "Feng Lian"],
+      ["Yü Hui", "Yuhui"],
+      ["Hsi Fu", "Xifu"],
+      ["Ch'ang-an", "Chang'an"],
+      ["Shang Yuan", "Shangyuan"],
+      ["Pai-ho", "Baihe"],
+      ["Chin Ku", "Jingu"],
+      ["Chia-nan", "Jianan"],
+      ["T'ai-kung", "Taigong"],
+      ["Wan Erh", "Wan'er"],
+      ["Wei Ch'i", "Wei Qi"],
+      ["Tzu-chüan", "Zijuan", "紫鵑, once hyphenated"],
+      ["Yün Hsiang", "Yunxiang"],
+      ["Hui Ch'i", "Huiqi"],
+      ["Lan Ch'i", "Lanqi"],
+      ["Li Chu", "Li Zhu"],
+      ["Wu Erh", "Wu Er"],
+      ["Chuang Tzu", "Zhuangzi"],
+      ["Chuang-tzu", "Zhuangzi"],
+      ["To Kuan", "Duoguan"],
+      ["To Ku Niang", "Duoguniang"],
+      ["Wu T'ai Shan", "Wutai Shan", "五臺山, the mountain"],
+      ["Liu Erh", "Liu Er"],
+      ["Wu T'ai", "Wutai", "五臺"],
+      ["Shao Chou", "Shaozhou"],
+      ["Hung Jen", "Hongren"],
+      ["Shen Hsiu", "Shenxiu"],
+      ["P'u T'i", "Puti"],
+      ["Tan-ch'un", "Tanchun", "探春; the aspiration mark dropped once"],
+      ["Ta Mo", "Damo"],
+      ["Yun Erh", "Yun'er"],
+      ["Chia Yüan-ch'un", "Jia Yuanchun"],
+      ["Ts'ai Feng", "Caifeng"],
+      ["Hsiu Feng", "Xiufeng"],
+      ["Hsiang Kuan", "Xiangguan"],
+      ["I Hung Yuan", "Yihongyuan"],
+      ["Chia Ying-ch'un", "Jia Yingchun"],
+      ["Ch'iu Yen", "Qiuyan"],
+      ["Liao Feng", "Liaofeng"],
+      ["Ho Te", "He De"],
+      ["Chung Yung", "Zhongyong"],
+      ["Ta Hsüeh", "Daxue"],
+      ["Hsing Yi", "Xing Yi"],
+      ["Yin Chieh", "Yinjie"],
+      ["Pu", "Bu"],
+      ["Sao Hua", "Saohua"],
+      ["T'iao Yün", "Tiaoyun"],
+      ["Fang Ch'un", "Fang Chun"],
+      ["T'an Yun", "Tanyun"],
+      ["Hung-yü", "Hongyu"],
+      ["Hung Yuan", "Hongyuan"],
+      ["Ts'ui Yen", "Cuiyan"],
+      ["Lü T'ung-pin", "Lütongbin"],
+      ["Yü Huang", "Yuhuang"],
+      ["Chia-yün", "Jiayun"],
+      ["Kuo Yin", "Guoyin"],
+      ["Feng T'ang", "Feng Tang"],
+      ["Shen Wu", "Shenwu"],
+      ["Ch'ou", "Chou"],
+      ["Hung Erh", "Hong'er"],
+      ["Ai-yo-yo", "Aiyoyo"],
+      ["Shuang Jui", "Shuangrui"],
+      ["Shou Erh", "Shou'er"],
+      ["Hsi Hsiang", "Xixiang"],
+      ["Ying Wu", "Yingwu"],
+      ["Hsiu Chü", "Xiuju"],
+      ["Ts'ai P'ing", "Caiping"],
+      ["T'ung Hsi", "Tongxi"],
+      ["T'ung Kuei", "Tonggui"],
+      ["Han Kao-tsu", "Han Gaozu"],
+      ["Yang Kuo-chung", "Yang Guozhong"],
+      ["Sung Chiang", "Song Jiang"],
+      ["Ch'iang Wei", "Qiangwei"],
+      ["T'ung", "Tong"],
+      ["T'ai-yang", "Taiyang"],
+      ["T'ai-yin-hsing", "Taiyinxing"],
+      ["Lü Erh", "Lü'er"],
+      ["Hsing Lung", "Xing Long"],
+      ["Chin Ch'uan Erh", "Jinchuan'er"],
+      ["Tzu T'an Pao", "Zitanbao"],
+      ["Cheng Hao-shih", "Zhenghaoshi"],
+      ["Ch'un Hsien", "Chunxian"],
+      ["Hsiang Chiang", "Xiangjiang"],
+      ["Shuang Wen", "Shuangwen"],
+      ["Hsi Erh", "Xi'er"],
+      ["Huang Ying-erh", "Huang Ying'er"],
+      ["Chin Ying", "Jinying"],
+      ["Chen Ch'ing", "Zhen Qing"],
+      ["Tung Shan", "Dongshan"],
+      ["Nü Ying", "Nüying"],
+      ["Tzu Ling Chou", "Zilingzhou"],
+      ["Hsiang Hsieh", "Xiangxie"],
+      ["Shou Hsing", "Shouxing"],
+      ["Chiang", "Jiang"],
+      ["P'eng", "Peng"],
+      ["P'o", "Po"],
+      ["Heng-wu", "Hengwu", "蘅蕪, once hyphenated"],
+      ["Hsiao Ts'ui", "Xiaocui"],
+      ["Su Yun", "Suyun"],
+      ["Yen Lü", "Yanlü"],
+      ["Li I", "Li Yi"],
+      ["Erh Lang", "Erlang"],
+      ["Chün Mei", "Junmei"],
+      ["Wang K'ai", "Wang Kai"],
+      ["Su Shih", "Sushi"],
+      ["P'an Hsiang", "Pan Xiang"],
+      ["Pai Ho", "Baihe", "百合, an incense"],
+      ["Tao Hsiang Ts'un", "Daoxiangcun"],
+      ["Ch'iao Chieh-erh", "Qiaojie'er"],
+      ["Ch'iao", "Qiao"],
+      ["Wang Chün-hsiao", "Wang Junxiao"],
+      ["Chen Erh", "Zhen Er"],
+      ["Ch'un Ch'iu", "Chunqiu"],
+      ["Ku", "Gu"],
+      ["Chan Tzu-liang", "Zhan Ziliang"],
+      ["Ch'en Su", "Chen Su"],
+      ["Ts'ao Tzu-chien", "Cao Zijian"],
+      ["Wang Shih-p'eng", "Wang Shipeng"],
+      ["Hsüan", "Xuan"],
+      ["Ts'ai Ko", "Caige"],
+      ["Ssu Ma-niu", "Simaniu"],
+      ["K'o Jen", "Keren"],
+      ["Wen-hsiang", "Wenxiang"],
+      ["Lien Erh", "Lian'er"],
+      ["Pao Chin", "Baojin"],
+      ["Pao Yin", "Baoyin"],
+      ["Pao T'ien Wang", "Baotianwang"],
+      ["Pao Huang Ti", "Baohuangdi"],
+      ["Yen Hung", "Yanhong"],
+      ["Liu-erh", "Liu'er"],
+      ["Hsing Nu", "Xing Nu"],
+      ["Lu Fang", "Lufang"],
+      ["Wang Mo-chieh", "Wang Mojie"],
+      ["T'ao Yuan-ming", "Taoyuanming"],
+      ["T'ao Yüan-ming", "Taoyuanming"],
+      ["Tu Kung-pu", "Du Gongbu"],
+      ["Wei Su-chou", "Wei Suzhou"],
+      ["Li I-shan", "Li Yishan"],
+      ["Yü Ling", "Yuling"],
+      ["Wen Erh", "Wen'er"],
+      ["Shan T'ao", "Shantao"],
+      ["Yung", "Yong"],
+      ["Nuan Hsiang", "Nuanxiang"],
+      ["Ma Yüan", "Ma Yuan"],
+      ["Tzu Fang", "Zifang"],
+      ["Chung Shan", "Zhongshan"],
+      ["Huai Yin", "Huaiyin"],
+      ["San Ch'i", "Sanqi"],
+      ["T'ao Yeh", "Taoye"],
+      ["Liu Ch'ao", "Liu Chao"],
+      ["Pu Tung", "Budong"],
+      ["Kuang Yü Chi", "Guangyuji"],
+      ["Liang Erh", "Liang'er"],
+      ["Chen Chen", "Zhen Zhen"],
+      ["Shui Kuo", "Shuiguo"],
+      ["Ch'ien", "Qian"],
+      ["Lao Chün", "Laojun"],
+      ["Ts'ao", "Cao"],
+      ["Chia Yen", "Jia Yan"],
+      ["Chia Fa", "Jia Fa"],
+      ["Hei Shan", "Heishan"],
+      ["She-li-sun", "Shelisun"],
+      ["T'u Su", "Tusu"],
+      ["Pai", "Bai"],
+      ["Yü Shu", "Yushu"],
+      ["Chiang Chün", "Jiang Jun"],
+      ["Fang Kuan", "Fang Guan"],
+      ["K'uei Kuan", "Kuiguan"],
+      ["P'u-sa", "Pusa"],
+      ["Chu Fu-tzu", "Zhu Fuzi"],
+      ["T'ien", "Tian"],
+      ["Lieh", "Lie"],
+      ["Lin Hsiang-ju", "Lin Xiangru"],
+      ["Ssu Ma Hsiang-ju", "Simaxiangru"],
+      ["K'uang", "Kuang"],
+      ["Ssu", "Si"],
+    ],
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/9603",
+    layout: "joly",
+    /* Gutenberg's own archive server (gutenberg.pglaf.org) rather than www.gutenberg.org, which was down for
+       maintenance on the day of the import; the files are the same. Book I exists only as an 8-bit Latin-1
+       text (no UTF-8 or HTML file); Book II is the UTF-8 text, updated 2020. */
+    urls: {
+      b1: { url: "https://gutenberg.pglaf.org/9/6/0/9603/9603-8.txt", charset: "latin1" },
+      b2: { url: "https://gutenberg.pglaf.org/9/6/0/9604/9604-0.txt", charset: "utf-8" },
+    },
+    titlesCorrected: true,
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 56 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "Book I", from: 1, to: 24 },
+      { n: 2, label: "Book II", from: 25, to: 56 },
+    ],
+    minChars: 3000,
+    flushArgs: [25],
+    /* One section per chapter, its marker written on both sides: the chapter is the only unit both columns state. */
+    sections: "whole",
+    original: {
+      lang: "zh",
+      langName: "Chinese",
+      perChapter: true,
+      dropZwsp: true,
+      wiki: "zh.wikisource.org",
+      /* The subpages are named by the plain numeral: 一 … 十七 … 五十六. */
+      page: (n) => { const d = "〇一二三四五六七八九", t = Math.floor(n / 10), u = n % 10;
+        return "紅樓夢（程甲本）/" + (t ? (t > 1 ? d[t] : "") + "十" : "") + (u ? d[u] : ""); },
+      edition: "紅樓夢, the Cheng Jia edition (程甲本), printed by Cheng Weiyuan and Gao E, 1791; " +
+        "as transcribed from its scans at Chinese Wikisource",
+      rights:
+        "Public domain worldwide: the novel was first printed in 1791, so no copyright has subsisted in " +
+        "the words for as long as copyright has existed.",
+      sourceName: "Wikisource (Chinese)",
+      sourceUrl: "https://zh.wikisource.org/wiki/%E7%B4%85%E6%A8%93%E5%A4%A2%EF%BC%88%E7%A8%8B%E7%94%B2%E6%9C%AC%EF%BC%89",
     },
   },
 
@@ -23811,7 +24826,9 @@ const BOOKS = {
         "title. The italic lines that open each chapter are Darwin's own summary of its contents, " +
         "printed under the chapter heading; the italic words that open some paragraphs are his " +
         "headings within the chapter. The book's one illustration, the folding diagram of branching " +
-        "descent described in chapter IV, is not reproduced here. Not included: the title page with " +
+        "descent described in chapter IV, stands before the paragraph that introduces it, near where the " +
+        "1859 binder was told to set it, facing page 117, from a scan on Wikimedia Commons; the plate " +
+        "bears no title. Not included: the title page with " +
         "its two epigraphs (from William Whewell and Francis Bacon), the contents and the index.",
     ],
     chapterWord: "Section",
@@ -23851,9 +24868,9 @@ const BOOKS = {
       /* THE ONE ILLUSTRATION. Darwin's folding diagram of divergence (the binder's instruction: "to front
          page 117") is transcribed as a picture and a bracketed caption that stand in the middle of a
          sentence on p. 116–117, and the transcription closes and reopens its page wrapper around it, which
-         breaks a second sentence on p. 117–118. The Library sets no pictures (as the Classic of Tea's
-         utensils), so the caption goes and both sentences are joined as printed; the front matter says the
-         diagram is not reproduced. */
+         breaks a second sentence on p. 117–118. A picture is never set inside the text, so the caption goes
+         and both sentences are joined as printed; the diagram itself is put back BESIDE the text (Dec 2026,
+         .claude/book-figures.json and books/figures/<id>.js), and the front matter says where it stands. */
       [/in the second chapter,<\/p>\s*<blockquote>\s*<p>\[DIAGRAM OF DIVERGENCE OF TAXA\]<\/p>\s*<\/blockquote> that on an average/g,
        "in the second chapter, that on an average", "IV: the diagram's caption, mid-sentence on p. 116–117"],
       [/worthy of record in a systematic work\.\n<p>The intervals between/g,
@@ -31466,6 +32483,126 @@ const BOOKS = {
     ],
     minChars: 1000,
   },
+  "faxian-buddhistic-kingdoms": {
+    title: "A Record of Buddhistic Kingdoms",
+    subtitle: "Being an Account by the Chinese Monk Fâ-Hien of His Travels in India and Ceylon (A.D. 399–414) in Search of the Buddhist Books of Discipline",
+    author: "Faxian",
+    translator: "James Legge",
+    edition: "A Record of Buddhistic Kingdoms, translated and annotated with a Corean recension of the Chinese text by James Legge, Clarendon Press, Oxford, 1886",
+    /* The envoy that closes chapter XL dates its writer's meeting with Faxian to "the year Keah-yin, the twelfth
+       year of the period E-he" — two dates that disagree, 414 and 416, as Legge's note 16 says. `year` is the
+       earliest year `written` states. */
+    written: "c. 414–416 CE",
+    year: 414,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Legge published this translation at Oxford in 1886 and died in 1897; Faxian's record is of the fifth
+       century. Public domain everywhere. THE SOURCE IS PROJECT GUTENBERG EBOOK 2124 (John Bickers; Dagny and
+       David Widger), the 1886 edition's preface, introduction and forty chapters with Legge's notes under each
+       chapter. Wikisource has no Legge: its "Record of the Buddhistic Kingdoms" is Giles's translation of 1877
+       (looked at, Dec 2026). Fetched from Gutenberg's pglaf mirror (www.gutenberg.org answered 503).
+       ---------- WHAT IS NOT IN IT ----------
+       The transcription drops every CHINESE CHARACTER, printing "{.}" for each — 191 of them, all in Legge's notes
+       (none in Faxian's text). They are not guessed back: each run becomes "[Chinese]" (see `faxianPrep`), and the
+       About page says so. The "Corean recension of the Chinese text" printed at the back of the book is not in the
+       file either, so no original is shipped; nor are the edition's plates. */
+    rights:
+      "Public domain worldwide. Faxian wrote this record in the early fifth century, and James Legge published " +
+      "his translation at Oxford in 1886 and died in 1897, so it has never been in copyright anywhere since. The " +
+      "text is Project Gutenberg's transcription of that edition.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/2124",
+    urls: ["https://gutenberg.pglaf.org/2/1/2/2124/2124-h/2124-h.htm"],
+    layout: "pgchapters",
+    /* the chapters, their notes and the lost characters are reshaped into James's form first — see `faxianPrep` */
+    prep: "faxian",
+    chapterHead: /<h3 class="won">([IVXL]+)<\/h3>/,
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the dates and the facts are the record's and Legge's. */
+    about: [
+      "<b>A Record of Buddhistic Kingdoms</b> is the earliest surviving account by a Chinese pilgrim of the journey to " +
+        "India. Its author, Faxian (Fâ-Hien in this translation), was a Buddhist monk living in Ch’ang-gan who, " +
+        "<i>deploring the mutilated and imperfect state of the collection of the Books of Discipline</i>, set out " +
+        "with four companions to find the rules of the monastic order, the Vinaya, in the land where they had been " +
+        "given. He crossed the desert beyond T’un-hwang, where <i>the only mark and indication</i> of the way was " +
+        "<i>the dry bones of the dead</i>, passed through Khoten and over the Onion mountains, and came down into " +
+        "North India.",
+      "From there the record follows him from kingdom to kingdom down the Ganges plain, to the places of the " +
+        "Buddha's life — Kapilavastu, Sravasti, Vaisali, Rajagriha, Gaya and Benares — telling the legends each " +
+        "place keeps and describing its monasteries, its relics and its festivals. Of the country he calls the " +
+        "Middle Kingdom he writes that <i>the people are numerous and happy</i> and that <i>criminals are simply " +
+        "fined</i>. At Pataliputtra he found a copy of the Vinaya and stayed three years, <i>learning Sanskrit books " +
+        "and the Sanskrit speech</i>, and copying; then he went down the Ganges to Tamalipti, took ship to Ceylon, " +
+        "where the sight of a merchant offering a fan of white silk at a jade image made him think of home, and " +
+        "after two years there sailed for China by way of Java. Blown far off course, the ship came ashore not at " +
+        "Kwang-chow but on the coast of Shan-tung. He had been travelling for fifteen years.",
+      "The narrative is written of Faxian in the third person and closes with an envoy by another hand, a writer " +
+        "who lodged him and asked him again and again about his travels; its date is the year Legge reads as 414 " +
+        "CE. James Legge (1815–1897), a Scottish missionary who had worked for most of his life in Malacca and Hong " +
+        "Kong and was by then Professor of the Chinese Language and Literature at Oxford, published this translation in 1886, with notes on nearly every line and a Korean " +
+        "text of the Chinese.",
+      "The text here is the edition of 1886, its forty chapters in Legge's order and under Legge's titles, his " +
+        "notes kept under each chapter. Where Legge's notes print Chinese characters, the transcription this text " +
+        "comes from leaves them out; each such place is marked <i>[Chinese]</i>. Legge's spelling of names " +
+        "(Fâ-Hien, Ch’ang-gan, Pataliputtra) is kept as he printed it. Not included: the title page, Legge's preface " +
+        "and introduction, the Chinese text, and the plates.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 40 }, (_, i) => i + 1),
+    titleOf: (n) => [null,
+      "I. From Ch’ang-gan to the Sandy Desert",
+      "II. On to Shen-shen and Thence to Khoten",
+      "III. Khoten. Processions of Images. The King’s New Monastery",
+      "IV. Through the Ts’ung or “Onion” Mountains to K’eeh-ch’a;—Probably Skardo, or Some City More to the East in Ladak",
+      "V. Great Quinquennial Assembly of Monks. Relics of Buddha. Productions of the Country",
+      "VI. On Towards North India. Darada. Image of Maitreya Bodhisattva",
+      "VII. Crossing of the Indus. When Buddhism First Crossed the River for the East",
+      "VIII. Woo-chang, or Udyana. Monasteries, and Their Ways. Traces of Buddha",
+      "IX. Soo-ho-to. Legend of Buddha",
+      "X. Gandhara. Legends of Buddha",
+      "XI. Takshasila. Legends. The Four Great Topes",
+      "XII. Purushapura, or Peshawur. Prophecy about King Kanishka and His Tope. Buddha’s Alms-bowl. Death of Hwuy-ying",
+      "XIII. Nagara. Festival of Buddha’s Skull-bone. Other Relics, and His Shadow",
+      "XIV. Death of Hwuy-king in the Little Snowy Mountains. Lo-e. Pohna. Crossing the Indus to the East",
+      "XV. Bhida. Sympathy of Monks with the Pilgrims",
+      "XVI. On to Mathura or Muttra. Condition and Customs of Central India; of the Monks, Viharas, and Monasteries",
+      "XVII. Sankasya. Buddha’s Ascent to and Descent from the Trayastrimsas Heaven, and Other Legends",
+      "XVIII. Kanyakubja, or Canouge. Buddha’s Preaching",
+      "XIX. Sha-che. Legend of Buddha’s Danta-kashtha",
+      "XX. Kosala and Sravasti. The Jetavana Vihara and Other Memorials and Legends of Buddha. Sympathy of the Monks with the Pilgrims",
+      "XXI. The Three Predecessors of Sakyamuni in the Buddhaship",
+      "XXII. Kapilavastu. Its Desolation. Legends of Buddha’s Birth, and Other Incidents in Connexion with It",
+      "XXIII. Rama, and Its Tope",
+      "XXIV. Where Buddha Finally Renounced the World, and Where He Died",
+      "XXV. Vaisali. The Tope Called “Weapons Laid Down.” The Council of Vaisali",
+      "XXVI. Remarkable Death of Ananda",
+      "XXVII. Pataliputtra or Patna, in Magadha. King Asoka’s Spirit-built Palace and Halls. The Buddhist Brahman, Radha-sami. Dispensaries and Hospitals",
+      "XXVIII. Rajagriha, New and Old. Legends and Incidents Connected with It",
+      "XXIX. Gridhra-kuta Hill, and Legends. Fâ-Hien Passes a Night on It. His Reflections",
+      "XXX. The Srataparna Cave, or Cave of the First Council. Legends. Suicide of a Bhikshu",
+      "XXXI. Gaya. Sakyamuni’s Attaining to the Buddhaship; and Other Legends",
+      "XXXII. Legend of King Asoka in a Former Birth, and His Naraka",
+      "XXXIII. Mount Gurupada, Where Kasyapa Buddha’s Entire Skeleton Is",
+      "XXXIV. On the Way Back to Patna. Varanasi, or Benares. Sakyamuni’s First Doings After Becoming Buddha",
+      "XXXV. Dakshina, and the Pigeon Monastery",
+      "XXXVI. In Patna. Fâ-Hien’s Labours in Transcription of Manuscripts, and Indian Studies for Three Years",
+      "XXXVII. To Champa and Tamalipti. Stay and Labours There for Three Years. Takes Ship to Singhala, or Ceylon",
+      "XXXVIII. At Ceylon. Rise of the Kingdom. Feats of Buddha. Topes and Monasteries. Statue of Buddha in Jade. Bo Tree. Festival of Buddha’s Tooth",
+      "XXXIX. Cremation of an Arhat. Sermon of a Devotee",
+      "XL. After Two Years Takes Ship for China. Disastrous Passage to Java; and Thence to China; Arrives at Shan-tung; and Goes to Nanking. Conclusion or L’envoi by Another Writer",
+    ][n],
+    /* THE PRINTED PAGE READS X AND THE TRANSCRIPTION READS Y — each row read off the 1886 scan (archive.org
+       recordofbuddhist00fahsuoft, its OCR text and the page image), found by book-spell and book-scan. */
+    fixes: [
+      ["spitoon which belonged", "spittoon which belonged", "ch. V: the scan (p. 23) prints “spittoon”, as its index does"],
+      ["les Nomes Sanscrits", "les Noms Sanscrits", "ch. XI note 1: the title of Julien's Méthode; the scan (p. 32) prints “Noms”"],
+      ["Buddhist idolatory,", "Buddhist idolatry,", "ch. XX note: the scan (p. 55) prints “idolatry”"],
+      ["meditation and ascetism,", "meditation and asceticism,", "ch. XXXIV note: the scan (p. 110) prints “asceticism”"],
+      ["supernatural footsteps,“=”a body", "supernatural footsteps,”=“a body",
+        "ch. VI note 3: the two quotation marks turned the wrong way; the scan (p. 25) closes the one and opens the other"],
+    ],
+    minChars: 450,   // chapter X, Gandhara, is one paragraph of four legends
+  },
 };
 
 /* ---------- args ---------- */
@@ -33602,19 +34739,28 @@ function cleanBody(h, noteIds, book, warn) {
        provably inert on the five older books that declare dropHeads — which is the check this
        file's own history says to run on any edit to cleanBody, the extractor being shared and its
        other callers already proof-read by readers. */
+    /* A DROPPED HEAD MAY CARRY A FOOTNOTE MARKER (Dec 2026, adding the Classic of Filial Piety, two of
+       whose eighteen chapter titles hang a note of Legge's off the title). Dropped with its head, the
+       marker leaves a note in the fold that no sentence opens. Opt-in, `carryHeadNotes`, so no book
+       imported before it changes: the markers are carried down onto the opening of the first
+       paragraph, the Summa's rule (`takeMarkers` / `plant`) in the shared path. */
+    const carried = [];
     for (let k = 0; k < 8; k++) {
       const before = b;
       b = b.replace(/^<p>\s*(?:<br>\s*)*<\/p>\s*/, "");
       for (const shape of HEAD_SHAPES) {
         b = b.replace(shape, (m, inner) => {
           const t = inner.replace(/<[^>]*>/g, " ").replace(/&#\d+;|&nbsp;/g, " ").replace(/\s+/g, " ").trim();
-          return book.dropHeads.some((rx) => rx.test(t)) ? "" : m;
+          if (!book.dropHeads.some((rx) => rx.test(t))) return m;
+          if (book.carryHeadNotes) carried.push(...(m.match(/<sup class="fn"(?: data-fn="\d+")?><\/sup>/g) || []));
+          return "";
         });
       }
       if (b === before) break;
     }
     // the line break the head used to sit above, now opening the first paragraph on a blank line
     b = b.replace(/^<p>\s*(?:<br>\s*)+/, "<p>");
+    if (carried.length) b = b.replace(/(<p[^>]*>)/, "$1" + carried.join(""));
   }
   /* THE SAME FURNITURE SET AS ORDINARY PARAGRAPHS (Aug 2026, adding The City of God). dropHeads above
      is anchored to a leading `<blockquote>`, because in every edition that has needed it the running
@@ -39383,6 +40529,99 @@ function extractWarPeace(text, book, warn) {
   }
   return { chapters, perDiv, counts: c };
 }
+/* ---------- THE DREAM OF THE RED CHAMBER — Joly's two volumes, two plain-text Gutenberg files ----------
+   (Dec 2026; `layout: "joly"`.) War and Peace's path over TWO files, one per printed volume (Book I holds
+   chapters I–XXIV, Book II XXV–LVI, where Joly stopped), read as one book. What it settled:
+   · THE CUTS ARE THE PRINTED "CHAPTER N." LINES, alone in a block; the numerals must run I..LVI over BOTH files
+     together (XXVII is printed without its stop), or the run warns — a head the rule missed would fold its chapter
+     into the one before with nothing shorter.
+   · EACH CHAPTER OPENS ON JOLY'S ARGUMENT, the couplet a Chinese novel heads its chapters with, set as indented
+     lines straight under the head (a line at two spaces opens a sentence of it, a line at six continues one). It is
+     the chapter's printed title, so it becomes the tab's title — transcribed, not composed — and is not repeated in
+     the body. Chapter LVI's breaks one of its words across a line at the wrong indent; joining on a space mends it.
+   · EVERY OTHER INDENTED BLOCK IS VERSE (the novel's poems, riddles, couplets and drinking games), set line for line
+     in a blockquote; consecutive ones share it, and a line indented three or more spaces deeper than its block
+     continues the line above (the print wrapped it) — and so does a line opening lower-case, which Book II sets at its
+     block's own indent some sixty times (measured: every verse line of the book opening lower-case is such a wrap; Joly
+     capitalises each line of verse).
+   · ITALIC is the transcription's pairs of underscores, converted per block and counted; one left over is reported.
+   · THE VOLUMES' FRONT AND BACK MATTER IS LEFT BEHIND: the title pages, Joly's eleven-line preface, "END OF BOOK I",
+     the two printed and proofreaders' errata lists (already applied to the text by Distributed Proofreaders, who
+     say so) and the transcribers' notes. The cut is at the first chapter head and at "END OF BOOK". */
+function extractJoly(texts, book, warn) {
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const roman = (s) => {
+    const R = { I: 1, V: 5, X: 10, L: 50, C: 100 };
+    let n = 0;
+    for (let i = 0; i < s.length; i++) { const v = R[s[i]], w = R[s[i + 1]]; n += w > v ? -v : v; }
+    return n;
+  };
+  const CH = /^CHAPTER ([IVXLC]+)\.?$/;
+  const c = { files: 0, paras: 0, verse: 0, italics: 0, joins: 0, underscored: [] };
+  const out = [];
+  let expect = 1;
+  for (const vol of Object.keys(texts)) {
+    let t = texts[vol].replace(/^﻿/, "").replace(/\r\n?/g, "\n");
+    const start = t.search(/\nCHAPTER [IVXLC]+\.?\n/);
+    const end = t.search(/\nEND OF BOOK [IV]+\.?\n/);
+    if (start < 0) throw new Error(vol + ": no chapter head found");
+    if (end < 0) warn(vol + ": the END OF BOOK line was not found");
+    t = t.slice(start, end > start ? end : t.length);
+    c.files++;
+    let cur = null;
+    for (const blk of t.split(/\n[^\S\n]*\n/)) {
+      const ls = blk.split("\n").filter((l) => l.trim());
+      if (!ls.length) continue;
+      const m = ls.length === 1 && CH.exec(ls[0]);
+      if (m) {
+        const k = roman(m[1]);
+        if (k !== expect) warn(vol + ": CHAPTER " + m[1] + " where chapter " + expect + " was expected");
+        expect = k + 1;
+        cur = { n: k, arg: [], blocks: [], open: true };
+        out.push(cur);
+        continue;
+      }
+      if (!cur) { warn(vol + ": text before the first chapter head: " + JSON.stringify(ls[0]).slice(0, 80)); continue; }
+      const indented = ls.every((l) => /^\s/.test(l));
+      if (indented && cur.open) { cur.arg.push(...ls.map((l) => l.trim())); continue; }
+      /* Chapter XXV alone sets its argument flush left (Book II's first page); declared, not guessed. */
+      if (cur.open && !cur.arg.length && (book.flushArgs || []).includes(cur.n)) { cur.arg.push(...ls.map((l) => l.trim())); continue; }
+      cur.open = false;
+      if (indented) {
+        const min = Math.min(...ls.map((l) => /^\s*/.exec(l)[0].length));
+        const lines = [];
+        for (const l of ls) {
+          const ind = /^\s*/.exec(l)[0].length;
+          if (lines.length && (ind >= min + 3 || /^[a-z]/.test(l.trim()))) { lines[lines.length - 1] += " " + l.trim(); c.joins++; }
+          else lines.push(l.trim());
+        }
+        c.verse++;
+        cur.blocks.push({ verse: true, html: "<p>" + lines.map(esc).join("<br>") + "</p>" });
+        continue;
+      }
+      c.paras++;
+      cur.blocks.push({ verse: false, html: "<p>" + esc(ls.map((l) => l.trim()).join(" ")) + "</p>" });
+    }
+  }
+  const italic = (s) => s.replace(/_([^_<]*?)_/g, (w, inner) => { c.italics++; return "<i>" + inner + "</i>"; });
+  const chapters = out.map((ch) => {
+    const html = [];
+    for (let i = 0; i < ch.blocks.length; i++) {
+      const b = ch.blocks[i];
+      if (!b.verse) { html.push(italic(b.html)); continue; }
+      const run = [italic(b.html)];
+      while (ch.blocks[i + 1] && ch.blocks[i + 1].verse) run.push(italic(ch.blocks[++i].html));
+      html.push("<blockquote>" + run.join("") + "</blockquote>");
+    }
+    const s = html.join("\n");
+    const left = s.match(/_/g);
+    if (left) c.underscored.push(ch.n + " (" + left.length + ")");
+    if (!ch.arg.length) warn("chapter " + ch.n + " has no argument under its head");
+    const t = ch.arg.join(" ").replace(/\s+/g, " ").replace(/_/g, "");
+    return { n: ch.n, t, html: '<p><span class="bk-n" data-n="' + ch.n + '">' + ch.n + "</span></p>\n" + s };
+  });
+  return { chapters, counts: c };
+}
 /* ---------- PETRIE'S EGYPTIAN TALES — one plain-text Gutenberg file, cut at the contents page's heads ----------
    (Nov 2026; `layout: "egtales"`.) Don Quixote's path with three things of its own:
    · THE CUTS ARE THE CONTENTS PAGE'S OWN HEADS, alone on a line with blank lines round them, and EVERY
@@ -39442,6 +40681,75 @@ function extractEgtales(text, book, warn) {
     .map((n) => ({ n: n, html: out[n].join("\n") }));
   chapters.forEach((ch) => { if (/_/.test(ch.html)) warn("tale " + ch.n + " still carries an underscore"); });
   return { chapters: chapters, counts: c };
+}
+/* ---------- THE TAO TE CHING — Legge's 1891 version in one plain-text Gutenberg file (Dec 2026; `layout: "taote"`) ----------
+   Gutenberg #216 types the book as the printing sets it: two heads, "PART 1." and "PART II.", and 81 chapters, each
+   opening on its number ("Ch. 1. 1. The Tao …", then "2. 1. All in the world …") and separated by TWO blank lines;
+   inside a chapter, blocks are separated by one. What it settled, each a quiet failure if missed:
+   · THE CHAPTERS ARE COUNTED AND THEIR NUMBERS CHECKED IN ORDER — a chunk that does not open on the next number
+     THROWS, since a join would ship two chapters as one with nothing short to say so.
+   · LEGGE'S PARAGRAPH NUMBERS are a block's leading "N." and are taken only where N is the next in the chapter, so
+     a sentence opening on a figure cannot become one; they become `bk-n` marks, restarting in every chapter. A number
+     alone on its line ("3.") marks the verse block under it (Zarathustra's and Seneca's form: the mark inside the
+     quotation's first line). Five chapters number nothing (6, 11, 21, 24, 68): one paragraph, or one poem.
+   · A BLOCK WHOSE LINES ARE INDENTED IS VERSE — Legge rhymes where the Chinese rhymes — and is set as a quotation
+     with its line breaks; a block that opens in prose and turns to indented lines is cut there. The deeper indent
+     of alternate lines is the e-text's, not a reading, and is not kept.
+   · `--` is a dash. The e-text is ASCII: Legge's circumflex is gone (Tâo → Tao) and is not restored. */
+function extractTaote(text, book, warn) {
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  let t = text.replace(/\r\n?/g, "\n");
+  const a = t.indexOf("\nPART 1.\n");
+  if (a < 0) throw new Error("taote: no PART 1. head");
+  let e = t.indexOf("\nEnd of the Project Gutenberg", a);
+  if (e < 0) e = t.indexOf("\n*** END OF", a);
+  if (e < 0) throw new Error("taote: the Gutenberg end line was not found");
+  t = t.slice(a, e);
+  const c = { paras: 0, verse: 0, sections: 0, dashes: 0, unnumbered: 0 };
+  const fmt = (s) => esc(s).replace(/-{2,}/g, () => { c.dashes++; return "—"; }).replace(/ {2,}/g, " ");
+  const chunks = t.split(/\n[ \t]*\n[ \t]*\n+/).map((x) => x.replace(/^\n+|\s+$/g, "")).filter((x) => x.trim());
+  const chapters = [];
+  let partTwoBefore = 0;
+  for (const ch of chunks) {
+    if (/^PART 1\.$/.test(ch.trim())) continue;
+    if (/^PART II\.$/.test(ch.trim())) { partTwoBefore = chapters.length + 1; continue; }
+    const n = chapters.length + 1;
+    const m = /^(?:Ch\. )?(\d+)\.(?=\s)/.exec(ch);
+    if (!m || +m[1] !== n) throw new Error("taote: chapter " + n + " expected, found " + JSON.stringify(ch.slice(0, 40)));
+    const body = ch.slice(m[0].length).replace(/^[ \t]+/, "");
+    const out = [];
+    let sec = 0, pend = null;
+    const mark = (v) => '<span class="bk-n">' + v + "</span> ";
+    for (const blk of body.split(/\n[ \t]*\n/)) {
+      let ls = blk.split("\n").filter((l) => l.trim());
+      if (!ls.length) continue;
+      const lead = /^\s*(\d+)\.(?:\s+|$)/.exec(ls[0]);
+      if (lead && +lead[1] === sec + 1) {
+        sec++; c.sections++;
+        const rest = ls[0].slice(lead[0].length);
+        if (!rest.trim()) { pend = sec; ls = ls.slice(1); if (!ls.length) continue; }
+        else { pend = sec; ls[0] = rest; }
+      }
+      // runs of prose lines and of indented (verse) lines
+      const runs = [];
+      ls.forEach((l) => {
+        const v = /^\s/.test(l);
+        const last = runs[runs.length - 1];
+        if (last && last.v === v) last.ls.push(l.trim()); else runs.push({ v, ls: [l.trim()] });
+      });
+      for (const r of runs) {
+        const mk = pend ? mark(pend) : "";
+        pend = null;
+        if (r.v) { c.verse++; out.push("<blockquote>\n<p>" + mk + r.ls.map(fmt).join("<br>") + "</p></blockquote>"); }
+        else { c.paras++; out.push("<p>" + mk + fmt(r.ls.join(" ")) + "</p>"); }
+      }
+    }
+    if (pend) warn("chapter " + n + ": paragraph " + pend + " has nothing under it");
+    if (!sec) c.unnumbered++;
+    chapters.push({ n, html: out.join("\n") });
+  }
+  if (partTwoBefore !== 38) warn("PART II. stands before chapter " + partTwoBefore + ", not 38");
+  return { chapters, counts: c };
 }
 /* ---------- LAS CASAS'S DESTRUCTION OF THE INDIES — one plain-text Gutenberg file, cut at its printed heads ----------
    (Dec 2026; `layout: "lascasas"`.) Gutenberg 20321 is a transcription of the London printing of 1689 (R. Hewson),
@@ -41301,6 +42609,14 @@ function originalChapter(h, O, warn) {
   b = stripTags(b);
   b = b.replace(/&#160;|&nbsp;/g, " ").replace(/&#32;/g, " ");
   b = b.replace(/[ \t]+/g, " ").replace(/\s*\n\s*/g, "\n");
+  /* `dropZwsp` (Dec 2026, the Dream of the Red Chamber's Cheng Jia edition): a scan-backed Chinese page sets a
+     zero-width space at every page join, sometimes inside a word and sometimes as a paragraph of its own, and the
+     transclusion leaves a newline after it — which a browser draws as a SPACE in a script that has none. Both go,
+     and a paragraph that opens on a line break (a page that begins a paragraph) loses the break. A newline between
+     two text runs is dropped; one beside a tag (a verse line's `<br>`) is kept. Gated per book. */
+  if (O && O.dropZwsp) {
+    b = b.replace(/\u200b|&#8203;/g, "").replace(/<p>(?:\s*<br>)+\s*/g, "<p>").replace(/([^>\s])\n(?=[^<\s])/g, "$1");
+  }
   for (let k = 0; k < 6; k++) {
     b = b.replace(/<span>\s*<\/span>/g, "");
     /* A paragraph holding nothing but line breaks. This edition sets a blank line above and below its
@@ -46751,6 +48067,107 @@ function lockePrep(h, warn) {
 }
 
 /* ============================================================
+   FAXIAN'S RECORD OF BUDDHISTIC KINGDOMS — a Gutenberg file reshaped into the `pgchapters` form     (prep: "faxian")
+   ============================================================
+   Dec 2026. Gutenberg ebook 2124 is Legge's translation (Clarendon Press, Oxford, 1886): one `<div class="chapter">`
+   per division — the Preface, the Introduction, a half-title, then forty chapters, each headed by an `<h2>` ("CHAPTER
+   I.<br />FROM CH’ANG-GAN TO THE SANDY DESERT"), its text in plain `<p>`s with the note numbers typed in round
+   brackets, "(1)", then a centred "NOTES" and one `<p class="footnote">` per note, "(1) Ch’ang-gan is still …".
+   This rewrites it into the shape `extractPgChapters` reads, every count checked and THROWING on a mismatch:
+   · FORTY DIVISIONS, the chapters only: Legge's Preface, Introduction and the half-title go (the About page says
+     so). Each `<h2>` is read as the run I..XL before it goes; the title goes with it (the tab names it, `titleOf`).
+   · THE MARKERS are every "(N)" in the text paragraphs, and only there (a note's own "(1) … (2)" lists stay text).
+     Legge prints one note's figure at two or three places where it covers them all ("Too-wei,(1) the birthplace
+     of Kasyapa Buddha.(1)", chapter XXI; the scan has them so), so a figure may repeat; it may not go backwards or
+     skip, and every note must be cited. (The printing numbers its notes by the PAGE; the transcriber renumbered them
+     by the chapter, which is the form kept.) ONE MARKER IS MISSING from the transcription: chapter VI prints six
+     notes and its text five figures, the one on "Tushita" dropped and the next two numbered one short. The 1886
+     scan (archive.org recordofbuddhist00fahsuoft, p. 25) sets it after "Tushita", before "heaven"; it is put back
+     and the two after it renumbered.
+   · ONE GREEK PHRASE, in chapter IX's note 1, is typed in Latin letters inside braces, "{to euaggelion Xristou}";
+     the printing (p. 30) sets "τὸ εὐαγγέλιον Χριστοῦ", which replaces it. No other brace is left, or it throws.
+   · THE NOTES become James's `<div class="footnote">`, one per printed note, under their chapter.
+   · THE CHINESE CHARACTERS Legge prints in his notes were not transcribed: Gutenberg prints "{.}" for each, 191 of
+     them, all in the notes. Nothing can be read back from the file, so each run of them (a word is often two or
+     three characters, "{.} {.}") becomes one "[Chinese]", counted. */
+function faxianPrep(h, warn) {
+  const count = (rx, x) => ((x === undefined ? h : x).match(rx) || []).length;
+  const want = (what, n, rx, x) => { const k = count(rx, x); if (k !== n) throw new Error("faxian: expected " + n + " " + what + ", found " + k); };
+  const ENT = { rsquo: "’", lsquo: "‘", ldquo: "“", rdquo: "”", mdash: "—" };
+  h = h.replace(/\r\n?/g, "\n");   // the file is CRLF
+  const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
+  if (s0 < 0 || e0 < 0) throw new Error("faxian: Gutenberg's START and END lines are missing");
+  /* the record: chapter I's division to the close of chapter XL's (the END line sits in a <div> of its own) */
+  const c1 = h.lastIndexOf('<div class="chapter">', h.indexOf('<a name="chap01">'));
+  const c2 = h.lastIndexOf("</div><!--end chapter-->", e0);
+  if (c1 < s0 || c2 < c1) throw new Error("faxian: the chapters' divisions are missing");
+  let b = h.slice(c1, c2 + "</div><!--end chapter-->".length).replace(/&([A-Za-z0-9]+);/g, (w, k) => {
+    if (ENT[k]) return ENT[k];
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("faxian: an entity the prep does not know: " + w);
+    return w;
+  });
+  if (!/^<div class="chapter">\s*<h2><a name="chap01">/.test(b)) throw new Error("faxian: chapter I does not open the text");
+  want("chapter heads", 40, /<h2><a name="chap\d\d"><\/a>CHAPTER [IVXL]+\.<br \/>[\s\S]*?<\/h2>/g, b);
+  want("NOTES heads", 40, /<p class="center">\s*NOTES\s*<\/p>/g, b);
+  want("lost characters", 191, /\{\.\}/g, b);
+  if (/<(?:h[1-6]|div|table|img|blockquote|pre)\b/.test(b.replace(/<h2><a name="chap\d\d"><\/a>CHAPTER [\s\S]*?<\/h2>/g, "")
+    .replace(/<div class="chapter">|<\/div><!--end chapter-->/g, "")))
+    warn("faxian: markup the prep did not expect is in the chapters");
+  let k = 0, lost = 0, notes = 0, marks = 0;
+  const chs = b.split(/<div class="chapter">/).filter((x) => x.trim());
+  if (chs.length !== 40) throw new Error("faxian: " + chs.length + " chapter divisions, 40 expected");
+  b = chs.map((ch) => {
+    k++;
+    const hm = /^\s*<h2><a name="chap(\d\d)"><\/a>CHAPTER ([IVXL]+)\.<br \/>[\s\S]*?<\/h2>/.exec(ch);
+    if (!hm || +hm[1] !== k || hm[2] !== toRoman(k)) throw new Error("faxian: chapter " + k + " is headed " + (hm ? hm[2] : "nothing"));
+    let t = ch.slice(hm[0].length).replace(/<\/div><!--end chapter-->\s*$/, "");
+    const at = t.search(/<p class="center">\s*NOTES\s*<\/p>/);
+    let text = t.slice(0, at), foot = t.slice(at).replace(/<p class="center">\s*NOTES\s*<\/p>/, "");
+    if (/<p class="footnote">/.test(text)) throw new Error("faxian: chapter " + k + " has a note above its NOTES head");
+    if (k === 6) {
+      /* the figure the transcription dropped — placed off the 1886 scan, p. 25 */
+      const was = text;
+      text = text.replace("Bodhisattva,(4)", "Bodhisattva,(5)").replace("as of old.(5)", "as of old.(6)")
+        .replace("up to the Tushita heaven", "up to the Tushita(4) heaven");
+      if (count(/\(\d\)/g, text) !== 6 || text === was) throw new Error("faxian: chapter VI's missing figure could not be put back");
+    }
+    /* the notes */
+    const nn = [];
+    foot = foot.replace(/<p class="footnote">\s*\((\d+)\)\s*([\s\S]*?)<\/p>/g, (w, n, body) => {
+      nn.push(+n);
+      notes++;
+      return '<div class="footnote"><a id="Footnote_' + n + "_" + n + '"></a><a href="#FNanchor_' + n + "_" + n +
+        '"><span class="label">[' + n + "]</span></a><p>" + body.trim() + "</p></div>\n";
+    });
+    if (/<p\b/.test(foot.replace(/<div class="footnote">[\s\S]*?<\/div>\n/g, ""))) throw new Error("faxian: chapter " + k + " has a paragraph under NOTES that is not a numbered note: " + foot.slice(foot.search(/<p\b/), foot.search(/<p\b/) + 80));
+    nn.forEach((n, i) => { if (n !== i + 1) throw new Error("faxian: chapter " + k + "'s notes run " + nn.join(",")); });
+    /* the markers: a figure may repeat (one note cited at several places), never skip or go back */
+    let last = 0;
+    text = text.replace(/\((\d+)\)/g, (w, n) => {
+      n = +n;
+      if (n !== last && n !== last + 1) throw new Error("faxian: chapter " + k + " cites note " + n + " after note " + last);
+      last = n;
+      marks++;
+      return '<a href="#Footnote_' + n + "_" + n + '" class="fnanchor">[' + n + "]</a>";
+    });
+    if (last !== nn.length) throw new Error("faxian: chapter " + k + " cites " + last + " notes and prints " + nn.length);
+    /* the lost characters, in the notes only */
+    if (/\{\.\}/.test(text)) throw new Error("faxian: a lost character in chapter " + k + "'s text");
+    foot = foot.replace(/\{\.\}(?:\s*\{\.\})*/g, (w) => { lost += count(/\{\.\}/g, w); return "[Chinese]"; });
+    if (k === 9) {
+      const was = foot;
+      foot = foot.replace("{to euaggelion Xristou}", "τὸ εὐαγγέλιον Χριστοῦ");   // the printing, p. 30
+      if (foot === was) throw new Error("faxian: chapter IX's Greek phrase is not where it was");
+    }
+    return '<hr class="chap" />\n<h3 class="won">' + toRoman(k) + "</h3>\n" + text + foot;
+  }).join("\n");
+  if (lost !== 191) throw new Error("faxian: " + lost + " lost characters marked, 191 expected");
+  if (notes !== 413) throw new Error("faxian: " + notes + " notes, 413 expected");
+  if (/[{}]/.test(b)) throw new Error("faxian: a brace is left in the text: " + b.slice(b.search(/[{}]/) - 40, b.search(/[{}]/) + 40));
+  return h.slice(0, s0) + "*** START OF THE RECORD\n" + b + '<hr class="chap" />\n' + h.slice(e0);
+}
+
+/* ============================================================
    RICARDO'S PRINCIPLES — a DP file with every note at the end, reshaped into the `pgchapters` form     (prep: "ricardo")
    ============================================================
    Dec 2026. Gutenberg ebook 33310 is Distributed Proofreaders' transcription of the first edition (John Murray,
@@ -52052,7 +53469,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +
@@ -52659,6 +54076,36 @@ async function fetchEnglish() {
       c.dropped + " transcriber's mark(s) about the file dropped");
     return writeEnglish(chapters, warnings);
   }
+  /* THE DREAM OF THE RED CHAMBER — two plain-text Gutenberg files, one per volume, each decoded in its own
+     charset (Book I is Latin-1, Book II UTF-8) and cached decoded; see the block above extractJoly. */
+  if (BOOK.layout === "joly") {
+    const warn = (m) => warnings.push(m);
+    const texts = {};
+    for (const vol of Object.keys(BOOK.urls)) {
+      const cf = path.join(CACHE, "en-" + vol + ".txt");
+      const u = BOOK.urls[vol];
+      if (!FORCE && fs.existsSync(cf)) texts[vol] = fs.readFileSync(cf, "utf8");
+      else {
+        texts[vol] = new TextDecoder(u.charset || "utf-8").decode(await fetchBuffer(u.url));
+        fs.mkdirSync(CACHE, { recursive: true }); fs.writeFileSync(cf, texts[vol]);
+      }
+      texts[vol] = correctRaw(texts[vol].replace(/\r\n?/g, "\n"));
+    }
+    const got = extractJoly(texts, BOOK, warn);
+    const c = got.counts;
+    if (got.chapters.length !== BOOK.chapters.length)
+      warn("the transcription yields " + got.chapters.length + " chapters; the entry expects " + BOOK.chapters.length);
+    got.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: ch.t, p: partOf(ch.n), html: ch.html, notes: [] });
+    });
+    console.log("  " + chapters.length + " chapters from " + c.files + " files, " + c.paras + " paragraphs, " +
+      c.verse + " verse block(s) (" + c.joins + " wrapped line(s) joined), " + c.italics + " italic passage(s)" +
+      (c.underscored.length ? "; chapter(s) left carrying an underscore: " + c.underscored.join(", ") : ""));
+    return writeEnglish(chapters, warnings);
+  }
   /* WAR AND PEACE — one plain-text Gutenberg file, cached whole; see the block above extractWarPeace. */
   if (BOOK.layout === "warpeace") {
     const warn = (m) => warnings.push(m);
@@ -52706,6 +54153,28 @@ async function fetchEnglish() {
     console.log("  " + chapters.length + " chapters, " + c.paras + " paragraphs, " + c.quotes + " quoted block(s) (" +
       c.verse + " in verse), " + c.italics + " italic passage(s), " + c.dashes + " dash(es), " + c.joins +
       " compound(s) broken at a line end joined; " + c.rules + " rule line(s) dropped");
+    return writeEnglish(chapters, warnings);
+  }
+  /* THE TAO TE CHING — one plain-text Gutenberg file, cut at its chapter numbers (see extractTaote). */
+  if (BOOK.layout === "taote") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-text.txt");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else { raw = await fetchText(BOOK.url); fs.mkdirSync(CACHE, { recursive: true }); fs.writeFileSync(cf, raw); }
+    raw = correctRaw(raw);
+    const got = extractTaote(raw, BOOK, warn);
+    const c = got.counts;
+    if (got.chapters.length !== BOOK.chapters.length)
+      throw new Error("the transcription yields " + got.chapters.length + " chapters; the entry expects " + BOOK.chapters.length);
+    got.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: [] });
+    });
+    console.log("  " + chapters.length + " chapters, " + c.sections + " numbered paragraphs (" + c.unnumbered +
+      " chapters number none), " + c.paras + " prose paragraph(s), " + c.verse + " verse block(s), " + c.dashes + " dash(es)");
     return writeEnglish(chapters, warnings);
   }
   if (BOOK.layout === "egtales") {

@@ -35,25 +35,29 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1523", released: "2026-12-03T21:59Z" };
+window.FOLIO_VERSION = { v: "1.1529", released: "2026-12-03T23:49Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 43 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 47 new books; battle overviews",
     items: [
       "The Daoist <b>Liezi</b> joins the Library, in Lionel Giles's selection of 1912 with his notes, read afresh off three scans of the printing.",
+      "Cao Xueqin's <b>Dream of the Red Chamber</b> joins the Library: Joly's 1892 translation of its first 56 chapters, beside the Chinese of 1791.",
+      "Faxian's <b>A Record of Buddhistic Kingdoms</b>, a Chinese monk's journey to India and Ceylon around 400 CE, joins the Library in James Legge's 1886 translation, with his notes.",
+      "Laozi's <b>Tao Te Ching</b> joins the Library: all eighty-one chapters in James Legge's translation of 1891, checked against the printed page.",
       "Thomas Jefferson's <b>Notes on the State of Virginia</b> joins the Library, in the 1853 edition from his own annotated copy, its tables kept.",
       "W. E. B. Du Bois's <b>The Souls of Black Folk</b> joins the Library: the Forethought, all fourteen essays and the After-thought, in the edition of 1903.",
       "Henry David Thoreau's <b>Walden</b> joins the Library, in its first edition of 1854, with his accounts set out as tables.",
       "Henry David Thoreau's <b>Civil Disobedience</b> joins the Library, in its first printing of 1849 as <i>Resistance to Civil Government</i>.",
       "Ulysses S. Grant's <b>Personal Memoirs</b> joins the Library: both volumes of 1885–86, from boyhood and the Mexican War to Appomattox.",
       "The Seneca Falls <b>Declaration of Sentiments</b> of 1848 joins the Library, with the convention's twelve resolutions, checked against the printed page.",
+      "The <b>Classic of Filial Piety</b> joins the Library: all eighteen chapters in James Legge's translation of 1879, with his notes and the names in pinyin.",
       "Frederick Jackson Turner's <b>The Significance of the Frontier in American History</b> (1893) joins the Library, with his 54 notes.",
       "Upton Sinclair's <b>The Jungle</b>, his 1906 novel of the Chicago stockyards, joins the Library in its first edition.",
       "Jacob A. Riis's <b>How the Other Half Lives</b> joins the Library: his 1890 study of New York's tenements, with its tables and notes.",
       "Karl Marx's <b>Capital</b>, Volume I, joins the Library in Moore and Aveling's translation, edited by Engels, with its notes and tables.",
-      "The <b>Politics: East Asia</b> and <b>The EU as an External Power</b> collections have been removed, with their 512 cards; their glossary terms stay.",
+      "The <b>Politics: East Asia</b>, <b>The EU as an External Power</b> and <b>Gateway to Global Affairs</b> collections have been removed, with their 809 cards; their glossary terms stay.",
       "Thomas Robert Malthus's <b>Essay on the Principle of Population</b> joins the Library, in its first edition of 1798.",
       "Nietzsche's <b>Thus Spake Zarathustra</b> joins the Library: the Prologue and all eighty discourses, in Thomas Common's translation of 1909.",
       "Sorted by date, the Library now gives <b>every century BCE its own section</b>, as it already did for every century CE.",
@@ -105,9 +109,9 @@ window.CHANGELOG = [
       "On vocabulary cards, the <b>forms and conjugation table</b> now sits right above the example sentences.",
       "Pinyin such as <b>xī</b> no longer shows the dot of the i under the tone mark.",
       "The <b>Collection / All</b> switch on card maps no longer cuts off the chosen option's outline at its corners.",
-      "<b>300 cards gain a picture</b> across Russia, India, the United States, Astronomy, Korea, Biology, Palaeontology, Japan, Psychology and the Second World War.",
+      "<b>399 cards gain a picture</b> across Russia, India, the United States, Astronomy, Korea, Biology, Palaeontology, Japan, Psychology and the Second World War.",
       "Darwin's <b>Expression of the Emotions</b> in the Library now shows its 21 woodcuts and 7 photographic plates where the 1872 edition set them.",
-      "Euclid's <b>Elements</b> and Ebbinghaus's <b>Memory</b> in the Library now show their editions' own figures, 277 and 6, beside the text they illustrate.",
+      "Euclid's <b>Elements</b>, Ebbinghaus's <b>Memory</b> and Darwin's <b>Origin of Species</b> in the Library now show their editions' own figures, 277, 6 and 1, beside their text.",
     ],
   },
   {
