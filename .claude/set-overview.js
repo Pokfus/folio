@@ -15,6 +15,15 @@
    and a figure nobody can source is written "Unknown" rather than guessed: the house rule against inventing
    numbers binds here as it binds a card. Only a card whose kind tags include `battle` or `war` is accepted.
 
+   SINCE 2026-12-03 an overview also carries, all optional but expected (a cell with no citation is reported):
+     side.cite = { states: [n], leaders: [n], troops: [n], casualties: [n] }   source numbers in the card's list
+     side.troopsN, side.casualtiesN                                              the number a share bar is drawn from
+                                                                                 (a range's midpoint; null = no bar)
+     ov.cite = { ended: [n], consequences: [n] }
+     ov.flags = { "<state as written in states>": { src: "https://upload.wikimedia.org/…", credit: "…" } }
+   and an entry may bring `newSources: ["<Chicago citation>", …]`, APPENDED to the card's `sources` before the cite
+   numbers are checked (so they continue the list: existing count + 1, + 2 …). Every cite number must name a source.
+
    WHEN A CARD GETS AN OVERVIEW its date line's "Troops" and "Forces" rows are removed (the estimate now lives in
    the overview's Troops subsection, per side); every other row stays. Goes through card-io like every writer. */
 "use strict";
@@ -49,8 +58,9 @@ const input = JSON.parse(fs.readFileSync(file, "utf8"));
 
 const str = (v) => typeof v === "string" && v.trim() && !/[<>]/.test(v);
 const list = (v) => Array.isArray(v) && v.length && v.every(str);
-function check(id, ov) {
+function check(id, ov, nSrc) {
   const errs = [];
+  const nums = (v) => Array.isArray(v) && v.every((n) => Number.isInteger(n) && n >= 1 && n <= nSrc);
   if (!ov || typeof ov !== "object") return ["not an object"];
   if (!Array.isArray(ov.sides) || ov.sides.length !== 2) errs.push("needs exactly two sides");
   else ov.sides.forEach((s, i) => {
@@ -60,12 +70,37 @@ function check(id, ov) {
     if (!list(s.leaders)) errs.push(w + "needs leaders (a list of plain names)");
     if (!str(s.troops)) errs.push(w + "needs troops (an estimate, or Unknown)");
     if (!str(s.casualties)) errs.push(w + "needs casualties (an estimate, or Unknown)");
-    const extra = Object.keys(s).filter((k) => !["name", "states", "leaders", "troops", "casualties"].includes(k));
+    if (s.cite != null) {
+      if (typeof s.cite !== "object") errs.push(w + "cite must be an object");
+      else for (const [k, v] of Object.entries(s.cite)) {
+        if (!["states", "leaders", "troops", "casualties"].includes(k)) errs.push(w + "cite has unknown key " + k);
+        else if (!nums(v)) errs.push(w + "cite." + k + " must be a list of source numbers 1.." + nSrc);
+      }
+    }
+    for (const k of ["troopsN", "casualtiesN"]) if (s[k] != null && !(typeof s[k] === "number" && s[k] > 0)) errs.push(w + k + " must be a positive number or null");
+    const extra = Object.keys(s).filter((k) => !["name", "states", "leaders", "troops", "casualties", "cite", "troopsN", "casualtiesN"].includes(k));
     if (extra.length) errs.push(w + "has unknown keys " + extra.join(", "));
   });
   if (!str(ov.ended)) errs.push("needs ended (what ended it)");
   if (!str(ov.consequences)) errs.push("needs consequences");
-  const extra = Object.keys(ov).filter((k) => !["sides", "ended", "consequences"].includes(k));
+  if (ov.cite != null) {
+    if (typeof ov.cite !== "object") errs.push("cite must be an object");
+    else for (const [k, v] of Object.entries(ov.cite)) {
+      if (!["ended", "consequences"].includes(k)) errs.push("cite has unknown key " + k);
+      else if (!nums(v)) errs.push("cite." + k + " must be a list of source numbers 1.." + nSrc);
+    }
+  }
+  if (ov.flags != null) {
+    if (typeof ov.flags !== "object") errs.push("flags must be an object");
+    else {
+      const named = new Set((ov.sides || []).flatMap((s) => (s && s.states) || []));
+      for (const [k, f] of Object.entries(ov.flags)) {
+        if (!named.has(k)) errs.push("flag for " + k + ", which no side names");
+        else if (!f || !/^https:\/\/upload\.wikimedia\.org\//.test(f.src || "") || !str(f.credit)) errs.push("flag for " + k + " needs an upload.wikimedia.org src and a credit");
+      }
+    }
+  }
+  const extra = Object.keys(ov).filter((k) => !["sides", "ended", "consequences", "cite", "flags", "newSources"].includes(k));
   if (extra.length) errs.push("unknown keys " + extra.join(", "));
   return errs;
 }
@@ -76,13 +111,32 @@ for (const [id, ov] of Object.entries(input)) {
   if (!c) { console.error("  " + id + ": no such card"); bad++; continue; }
   const tags = c.tags || [];
   if (!tags.includes("battle") && !tags.includes("war")) { console.error("  " + id + ": not tagged battle or war"); bad++; continue; }
-  const errs = check(id, ov);
+  const add = Array.isArray(ov.newSources) ? ov.newSources : [];
+  if (!add.every((x) => typeof x === "string" && /https?:\/\//.test(x))) { console.error("  " + id + ": newSources must be citations with a URL"); bad++; continue; }
+  const have = (c.sources || []).map((x) => typeof x === "string" ? x : (x && x.text) || "");
+  const fresh = add.filter((x) => !have.includes(x));
+  const nSrc = have.length + fresh.length;
+  const errs = check(id, ov, nSrc);
   if (errs.length) { console.error("  " + id + ": " + errs.join("; ")); bad++; continue; }
+  if (fresh.length) { c.sources = (c.sources || []).concat(fresh); console.log("  " + id + ": " + fresh.length + " source(s) appended"); }
+  const trimList = (v) => (v || []).slice();
   c.overview = {
-    sides: ov.sides.map((s) => ({ name: s.name.trim(), states: s.states.map((x) => x.trim()), leaders: s.leaders.map((x) => x.trim()), troops: s.troops.trim(), casualties: s.casualties.trim() })),
+    sides: ov.sides.map((s) => {
+      const o = { name: s.name.trim(), states: s.states.map((x) => x.trim()), leaders: s.leaders.map((x) => x.trim()), troops: s.troops.trim(), casualties: s.casualties.trim() };
+      if (s.troopsN != null) o.troopsN = s.troopsN;
+      if (s.casualtiesN != null) o.casualtiesN = s.casualtiesN;
+      if (s.cite) { o.cite = {}; for (const k of ["states", "leaders", "troops", "casualties"]) if (s.cite[k] && s.cite[k].length) o.cite[k] = trimList(s.cite[k]); }
+      return o;
+    }),
     ended: ov.ended.trim(),
     consequences: ov.consequences.trim(),
   };
+  if (ov.cite) { c.overview.cite = {}; for (const k of ["ended", "consequences"]) if (ov.cite[k] && ov.cite[k].length) c.overview.cite[k] = trimList(ov.cite[k]); }
+  if (ov.flags && Object.keys(ov.flags).length) c.overview.flags = Object.fromEntries(Object.entries(ov.flags).map(([k, f]) => [k, { src: f.src.trim(), credit: f.credit.trim() }]));
+  const uncited = [];
+  c.overview.sides.forEach((s, i) => { for (const k of ["states", "leaders", "troops", "casualties"]) if (!(s.cite && s.cite[k])) uncited.push("side " + (i + 1) + " " + k); });
+  for (const k of ["ended", "consequences"]) if (!(c.overview.cite && c.overview.cite[k])) uncited.push(k);
+  if (uncited.length) console.log("  " + id + ": WARNING uncited: " + uncited.join(", "));
   if (dropTroops(c)) rows++;
   n++;
   console.log("  " + id + " " + (c.answerText || "") + ": overview set");

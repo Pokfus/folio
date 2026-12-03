@@ -9642,6 +9642,16 @@ body[data-theme="carnelian"].night .collection-deco{
 .ov-k{font-family:var(--mono); font-size:calc(9.5px * var(--fs)); letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint);}
 .ov-v{line-height:1.45; color:var(--ink); overflow-wrap:anywhere;}
 .ov-full{display:flex; flex-direction:column; gap:2px; margin-top:10px; padding-top:9px; border-top:1px solid var(--rule);}
+/* flags before the states' names, the share bars under Troops and Casualties (2026-12-03) */
+.ov-st{display:flex; align-items:center; gap:6px; line-height:1.4;}
+.ov-st + .ov-st{margin-top:3px;}
+.ov-flag{flex:none; width:auto; height:calc(13px * var(--fs)); max-width:calc(26px * var(--fs)); border-radius:2px; box-shadow:0 0 0 1px var(--rule); cursor:zoom-in; object-fit:contain;}
+.ov-v sup.fn{margin-left:1px;}
+.ov-bar{grid-column:1 / -1; display:flex; align-items:center; gap:8px; padding:2px 0 8px;}
+.ov-bar-n{flex:none; min-width:3.2ch; font-family:var(--mono); font-size:calc(10.5px * var(--fs)); color:var(--ink-faint); text-align:center;}
+.ov-bar-track{flex:1; display:flex; height:8px; border-radius:4px; overflow:hidden; background:var(--zh);}
+.ov-bar-l{display:block; height:100%; background:var(--indigo); border-right:2px solid var(--card);}
+.ov-bar-r{flex:1;}
 @media (max-width:420px){ .ov-sides{column-gap:10px;} .card-overview{padding:12px 12px 10px;} .ov-cell,.ov-name{padding-left:8px;} }
 .leadsto{margin-top:18px;}
 .lt-list{list-style:none; margin:8px 0 0; padding:0; display:flex; flex-direction:column; gap:2px;}

@@ -24686,7 +24686,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        closely is the one picture they could not open — a `<figure>` promoted with `role="button"`, which
        CTL_SEL deliberately cannot see. Here, as everywhere else in this list, a tap opens it and a line
        drawn across it is a line drawn across it. */
-    const TIP_SEL = ".ttip, .uc-tts, sup.fn, .src-n.src-back, .card-img, .av-flag, .dp-answer";
+    const TIP_SEL = ".ttip, .uc-tts, sup.fn, .src-n.src-back, .card-img, .av-flag, .ov-flag, .dp-answer";
     const hitUnder = (e, sel) => {
       const prev = canvas.style.pointerEvents;
       canvas.style.pointerEvents = "none";
@@ -41605,6 +41605,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     container.querySelectorAll(".elab .elab-a").forEach((p) => {
       autoLinkGlossary(p, card && card.answer, off, scope, card && card.id);
     });
+    linkOverviewGloss(container, card, off, scope);   // the Overview's cells, one pass each (2026-12-03)
   }
 
   /* Turn each cloze blank in a question into a typed-answer field. Focuses the first one.
@@ -45379,29 +45380,81 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      left cell and a right cell — so a long list on one side pushes its row down on BOTH, which is what keeps the
      subsections level. A subsection both sides leave empty is not drawn. Every string is escaped; a card without
      the field renders exactly as before. Guarded by .claude/test-card-overview.js. */
+  /* …AND SINCE 2026-12-03 (on request: "the terms are gloss linked … a balance of power between the troop counts and
+     casualty counts … small flags in front of the names of the states … source citations for the information in the
+     tables"):
+     · every cell, both names and the two full-width rows are glossary-linked — `linkOverviewGloss`, one pass PER CELL
+       (a term is linked at its first occurrence under the root it is given, so one pass over the table would link
+       "Germany" on the left and leave it plain on the right);
+     · a Troops or Casualties row is followed by a bar across both columns, each side's share of the two figures
+       (`troopsN` / `casualtiesN`, the number the bar is drawn from — the midpoint of a stated range; a side whose
+       number is null, an Unknown, draws no bar);
+     · a state with an entry in `ov.flags` ({src, credit}, a period flag off Wikimedia Commons) wears it before its
+       name, enlargeable like the answer box's `.av-flag`, whose viewer carries the credit; a state with none (an
+       ancient polis, a group of allies) shows its name alone;
+     · each cell ends with the footnote markers of `side.cite[k]` / `ov.cite.ended|consequences`, source numbers in
+       the card's own list — `wireFootnotes` numbers them with the Background's. */
   const OV_ROWS = [["states", "States"], ["leaders", "Leaders"], ["troops", "Troops"], ["casualties", "Casualties"]];
+  function ovFns(list) {
+    return (Array.isArray(list) ? list : []).filter((n) => Number.isInteger(n) && n > 0)
+      .map((n) => '<sup class="fn" data-fn="' + n + '"></sup>').join("");
+  }
+  function ovFlagHTML(f, name) {
+    if (!f || typeof f !== "object") return "";
+    const src = sanitizeUrl(String(f.src || "").trim(), ["https"]);
+    const credit = String(f.credit || "").trim();
+    if (!src || !credit) return "";   // uncredited is the same as absent, as for every picture
+    const alt = "The flag of " + name;
+    return '<img class="ov-flag" role="button" tabindex="0" src="' + esc(src) + '" alt="' + esc(alt) + '" title="' + esc(credit) + '" loading="lazy"' +
+      ' data-img-src="' + esc(src) + '" data-img-title="' + esc(alt) + '" data-img-desc="" data-img-credit="' + esc(credit) + '">';
+  }
+  function ovBarHTML(kind, a, b, an, bn) {
+    const x = Number(a), y = Number(b);
+    if (!(x > 0) || !(y > 0)) return "";
+    const pa = Math.round((x / (x + y)) * 100), pb = 100 - pa;
+    return '<div class="ov-bar" role="img" aria-label="' + esc(kind + " share: " + an + " " + pa + "%, " + bn + " " + pb + "%") + '">' +
+      '<span class="ov-bar-n">' + pa + '%</span><span class="ov-bar-track"><span class="ov-bar-l" style="width:' + pa + '%"></span>' +
+      '<span class="ov-bar-r"></span></span><span class="ov-bar-n">' + pb + "%</span></div>";
+  }
   function cardOverviewHTML(c) {
     const ov = c && c.overview;
     if (!ov || typeof ov !== "object" || !Array.isArray(ov.sides) || ov.sides.length !== 2) return "";
     const e = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const flags = (ov.flags && typeof ov.flags === "object") ? ov.flags : {};
     const val = (side, k) => {
       const v = side && side[k];
-      if (Array.isArray(v)) return v.filter((x) => String(x || "").trim()).map(e).join("<br>");
-      return String(v == null ? "" : v).trim() ? e(v) : "";
+      const cite = ovFns(side && side.cite && side.cite[k]);
+      if (Array.isArray(v)) {
+        const items = v.filter((x) => String(x || "").trim());
+        if (!items.length) return "";
+        if (k === "states") return items.map((x) => '<span class="ov-st">' + ovFlagHTML(flags[x], x) + "<span>" + e(x) + "</span></span>").join("") + cite;
+        return items.map(e).join("<br>") + cite;
+      }
+      return String(v == null ? "" : v).trim() ? e(v) + cite : "";
     };
     const [a, b] = ov.sides;
+    const an = String((a && a.name) || ""), bn = String((b && b.name) || "");
     let h = '<div class="card-overview"><span class="label">Overview</span><div class="ov-sides">' +
-      '<div class="ov-name ov-l">' + e(a && a.name) + '</div><div class="ov-name ov-r">' + e(b && b.name) + "</div>";
+      '<div class="ov-name ov-l">' + e(an) + '</div><div class="ov-name ov-r">' + e(bn) + "</div>";
     for (const [k, lbl] of OV_ROWS) {
       const l = val(a, k), r = val(b, k);
       if (!l && !r) continue;
       h += '<div class="ov-cell ov-l"><span class="ov-k">' + lbl + '</span><span class="ov-v">' + (l || "—") + "</span></div>" +
            '<div class="ov-cell ov-r"><span class="ov-k">' + lbl + '</span><span class="ov-v">' + (r || "—") + "</span></div>";
+      if (k === "troops" || k === "casualties") h += ovBarHTML(lbl, a && a[k + "N"], b && b[k + "N"], an, bn);
     }
     h += "</div>";
-    if (String(ov.ended || "").trim()) h += '<div class="ov-full"><span class="ov-k">Ended by</span><span class="ov-v">' + e(ov.ended) + "</span></div>";
-    if (String(ov.consequences || "").trim()) h += '<div class="ov-full"><span class="ov-k">Consequences</span><span class="ov-v">' + e(ov.consequences) + "</span></div>";
+    const cite = ov.cite || {};
+    if (String(ov.ended || "").trim()) h += '<div class="ov-full"><span class="ov-k">Ended by</span><span class="ov-v">' + e(ov.ended) + ovFns(cite.ended) + "</span></div>";
+    if (String(ov.consequences || "").trim()) h += '<div class="ov-full"><span class="ov-k">Consequences</span><span class="ov-v">' + e(ov.consequences) + ovFns(cite.consequences) + "</span></div>";
     return h + "</div>";
+  }
+  /* The glossary pass over the Overview, from `enhanceCardBack` beside the Background's and the Think-it-through's.
+     One pass per cell (see above); the card's own answer is never linked, as in the Background. */
+  function linkOverviewGloss(container, card, off, scope) {
+    container.querySelectorAll(".card-overview .ov-v, .card-overview .ov-name").forEach((el) => {
+      try { autoLinkGlossary(el, card && card.answer, off, scope, card && card.id); } catch (err) {}
+    });
   }
   function cardLeadsToHTML(c) {
     const edges = cardLeadsTo(c);
@@ -57476,7 +57529,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      geography card's answer box, which is deliberately NOT given that class — see answerFlagHTML;
      `.flag-shot.revealed` is a FLAG card's own front, which carries no credit and cannot be enlarged
      until the answer is out, since the caption bar would print the country's name — see cardFlagReveal. */
-  const IMG_OPEN_SEL = ".card-img, .av-flag, .art-shot.revealed, .flag-shot.revealed, .dp-answer.revealed";
+  const IMG_OPEN_SEL = ".card-img, .av-flag, .ov-flag, .art-shot.revealed, .flag-shot.revealed, .dp-answer.revealed";
   // card images: one delegated listener opens the fullscreen viewer from any .card-img (study, previews, editor).
   // A .card-vid wears the same frame but plays in place, so only its corner expand control opens the viewer —
   // every other click inside it belongs to the player.

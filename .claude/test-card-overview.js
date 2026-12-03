@@ -9,7 +9,12 @@
    · "Ended by" and "Consequences" span the full width;
    · the card's date line no longer carries a Troops row (set-overview.js lifted it into the sides);
    · a battle without the field (us-238, Bunker Hill) has no section;
-   · on a phone the two sides stay side by side and the page does not scroll sideways.
+   · on a phone the two sides stay side by side and the page does not scroll sideways;
+   and since 2026-12-03 ("gloss linked", "a balance of power", "small flags", "source citations"):
+   · every cell of us-575 ends in a numbered footnote marker, and the markers point into the card's sources;
+   · a Troops and a Casualties share bar span both columns, the two shares summing to 100 %;
+   · each side's state wears its flag, before its name;
+   · the section carries at least one glossary link, and no cell links the card's own answer.
        NODE_PATH=<scratch>/node_modules node .claude/test-card-overview.js
    Re-run after touching `cardOverviewHTML`, `.claude/set-overview.js`, the `overview` field in card-io.js /
    CARD_EXTRA_FIELDS, or the `.card-overview` rules in styles.css. Not part of the site. */
@@ -34,7 +39,18 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       const tops = L.map((l, i) => Math.abs(l.getBoundingClientRect().top - (R[i] ? R[i].getBoundingClientRect().top : -999)));
       const box = ov.getBoundingClientRect();
       const full = [...ov.querySelectorAll(".ov-full")];
-      return { has: true, troopsRow, label: (ov.querySelector(".label") || {}).textContent,
+      const cells = [...ov.querySelectorAll(".ov-cell .ov-v, .ov-full .ov-v")];
+      const nSrc = document.querySelectorAll(".src-note li, .src-list li, .src-note .src-n").length;
+      const bars = [...ov.querySelectorAll(".ov-bar")].map((b) => {
+        const n = [...b.querySelectorAll(".ov-bar-n")].map((x) => parseInt(x.textContent, 10));
+        const r = b.getBoundingClientRect();
+        return { sum: n[0] + n[1], wide: r.width >= box.width * 0.85 };
+      });
+      const flagFirst = [...ov.querySelectorAll(".ov-st")].filter((st) => st.firstElementChild && st.firstElementChild.classList.contains("ov-flag")).length;
+      return { has: true, troopsRow,
+        cited: cells.length > 0 && cells.every((v) => [...v.querySelectorAll("sup.fn")].some((f) => /\d/.test(f.textContent))),
+        uncited: cells.filter((v) => ![...v.querySelectorAll("sup.fn")].some((f) => /\d/.test(f.textContent))).map((v) => v.previousElementSibling && v.previousElementSibling.textContent),
+        nSrc, bars, flagFirst, gloss: ov.querySelectorAll(".ttip[data-k]").length, label: (ov.querySelector(".label") || {}).textContent,
         names: [...ov.querySelectorAll(".ov-name")].map((n) => n.textContent),
         keys: L.map((l) => (l.querySelector(".ov-k") || {}).textContent),
         level: tops.length > 0 && tops.every((d) => d < 1.5), worst: Math.max(0, ...tops),
@@ -59,6 +75,10 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...between the answer box and the Background", t.afterAnswer && t.beforeBg);
     check("...and the date line has lost its Troops row", !t.troopsRow);
     check("...and the page does not scroll sideways", t.pageFits);
+    check("...every cell ends in a numbered footnote marker", t.cited, "uncited: " + JSON.stringify(t.uncited));
+    check("...two share bars (Troops, Casualties) across both columns, summing to 100", t.bars && t.bars.length === 2 && t.bars.every((b) => b.sum === 100 && b.wide), JSON.stringify(t.bars));
+    check("...each side's state wears a flag before its name", t.flagFirst === 2, "flags first: " + t.flagFirst);
+    check("...and the section is glossary-linked", t.gloss > 0, t.gloss + " links");
     const n = await open(page, "us-238");
     check("us-238 (no overview field) has no section", !n.has);
     await page.close();
