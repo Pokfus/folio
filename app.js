@@ -13531,6 +13531,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      on the tightest light paper. THE EURIPIDES TEST: held 19 or more from the Indian books read beside it — Vyasa 37.8,
      Valmiki 39.1, Gandhi 44.8, Kalidasa 47.8, the Rigveda 67.1. */
   "Ashoka": "#7E3F4B",
+  /* Dec 2026, adding Columbus's Journal: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 103 inks above (the dusky
+     rose first taken here stood beside Ashoka's mulberry, placed the same day): this deep plum stands 11.9 from its
+     nearest and reads 9.78:1 on the tightest light paper. */
+  "Christopher Columbus": "#3B083F",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -19328,6 +19333,40 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 1, label: "Book I", note: "Chapters 1–10" },
         { n: 2, label: "Book II", note: "The annals, 1620–1646" },
         { n: 3, label: "Appendix" },
+      ],
+    },
+    {
+      id: "columbus-journal",
+      title: "The Journal of Christopher Columbus",
+      subtitle: "The First Voyage, 1492–1493",
+      author: "Christopher Columbus",
+      written: "1492–1493",
+      year: 1492,
+      added: "2026-12-03",
+      tradition: "Renaissance and early modern",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the last entry is of 15 March 1493
+      glossUntil: 1493,
+      translator: "Sir Clements R. Markham",
+      edition: "Markham's translation (Hakluyt Society, 1893), revised by Edward Gaylord Bourne, in The Northmen, Columbus and Cabot, 985–1503, edited by Julius E. Olson and Edward Gaylord Bourne, Charles Scribner's Sons, New York, 1906",
+      /* Las Casas's abridgement of the journal; Markham d. 1916, Bourne d. 1908, the volume New York 1906; Gutenberg
+         18571's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Columbus kept this journal in 1492 and 1493 and died in 1506; the text is the abridgement " +
+        "of it made by Bartolomé de Las Casas in the sixteenth century. Sir Clements Markham's translation was " +
+        "published in London in 1893 and revised by Edward Gaylord Bourne for a volume published in New York in " +
+        "1906; Markham died in 1916 and Bourne in 1908. The text is Project Gutenberg's transcription of the 1906 " +
+        "volume.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/18571",
+      /* NO `origLang`: Las Casas's Spanish is not carried. The prologue to the Sovereigns, then one section per month,
+         the entries under their own date heads. */
+      chapterWord: "Section",
+      count: 9,
+      total: 9,
+      parts: [
+        { n: 1, label: "1492", note: "The prologue; August–December" },
+        { n: 2, label: "1493", note: "January–March" },
       ],
     },
     {

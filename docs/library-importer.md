@@ -3512,3 +3512,22 @@ any other number. What each step settled:
 
 Re-run after touching: `node .claude/fetch-book.js ashoka-edicts` (cached; `--force` refetches the four XMLs), check
 "81 translations" for witness 1 and the primary, every `fixes` row fired, then `node .claude/check-library.js ashoka-edicts`.
+
+## The `columbus` layout — one document out of a Gutenberg anthology (Dec 2026, the Journal of Columbus)
+
+Wikisource was rate-limiting (429) and has no scan-backed Journal; the text is Project Gutenberg 18571, *The Northmen,
+Columbus and Cabot, 985–1503* (Scribner's, 1906), whose Journal is Markham's translation of Las Casas's abridgement
+(Hakluyt Society, 1893) "with some slight revisions" by Bourne (`url` on PGLAF's mirror; gutenberg.org answered 503).
+`extractColumbus` reads it. What it settled, each a quiet failure if missed:
+- **The file is a whole volume**: the Journal is cut from its own `<h2>` (`JOURNAL_OF_THE_FIRST_VOYAGE`, not the section
+  label or Bourne's introduction above it) to the next document's anchor, BEFORE the entities are written — the sagas
+  and the later letters use a dozen entities the Journal does not, and decoding the whole file reported them all.
+- **The tabs are months** cut at the date heads in `cuts` (each found once, in order); every head's month must be its
+  tab's (`months`). Tab 1 is the prologue. The entry of 9 August runs on to 6 September, as printed.
+- **All 325 notes stand in one division at the end**, `<p class="footnote">`, keyed by the anchor's serial; a paragraph
+  with no anchor continues the note above. Each tab gets the notes its markers cite, renumbered from 1.
+- **Three `<ins class="correction" title>`**: the title is the transcriber's corrected reading and is taken.
+- **Fractions are two spans** after a hidden no-break space: written "2 1/2" with a no-break space, as Lewis and Clark.
+
+Re-run after touching: `node .claude/fetch-book.js columbus-journal` (cached), check "9 tabs, 192 date heads, 325 notes
+(325 markers), 3 transcriber's correction(s) taken, 34 fraction(s), 169 printed page mark(s) removed" and no warnings.

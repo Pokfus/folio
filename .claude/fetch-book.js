@@ -26351,6 +26351,93 @@ const BOOKS = {
         "the transcriber's placeholder for a Greek word; page 470 of the 1898 printing sets it in Greek letters"],
     ],
   },
+  "columbus-journal": {
+    title: "The Journal of Christopher Columbus",
+    subtitle: "The First Voyage, 1492–1493",
+    author: "Christopher Columbus",
+    translator: "Sir Clements R. Markham",
+    edition: "Markham's translation (Hakluyt Society, 1893), revised by Edward Gaylord Bourne, in The Northmen, Columbus and Cabot, 985–1503, edited by Julius E. Olson and Edward Gaylord Bourne, Charles Scribner's Sons, New York, 1906",
+    written: "1492–1493",
+    year: 1492,
+    /* ---------- THE LICENCE, AND WHAT THE TEXT IS ----------
+       Columbus kept the journal on the voyage, August 1492 to March 1493, and died in 1506. His own copy is lost;
+       the text is the abridgement Bartolomé de Las Casas made of it (d. 1566), which Navarrete published in 1825 —
+       the volume's own introduction says so, and that Las Casas gives the prologue "word for word" and many
+       passages in Columbus's first person. Markham's translation was published by the Hakluyt Society in London
+       in 1893; Bourne revised it slightly for this volume, published in New York in 1906. Markham lived
+       1830–1916 and Bourne 1860–1908, so the translation is public domain in the United States on the pre-1929
+       rule and cleared life plus a hundred in 2017. The text is Project Gutenberg 18571 (Robert J. Hall), read
+       on PGLAF's own mirror because gutenberg.org answered 503. Bourne's introduction, the map and the volume's
+       other documents are not carried; the notes are the volume's, Markham's marked "(Markham.)". */
+    rights:
+      "Public domain. Columbus kept this journal in 1492 and 1493 and died in 1506; the text is the abridgement " +
+      "of it made by Bartolomé de Las Casas in the sixteenth century. Sir Clements Markham's translation was " +
+      "published in London in 1893 and revised by Edward Gaylord Bourne for a volume published in New York in " +
+      "1906; Markham died in 1916 and Bourne in 1908. The text is Project Gutenberg's transcription of the 1906 " +
+      "volume.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/18571",
+    url: "https://gutenberg.pglaf.org/1/8/5/7/18571/18571-h/18571-h.htm",
+    charset: "iso-8859-1",
+    layout: "columbus",
+    // the date head that opens each month's tab (tab 1 is the prologue before the first); found once, in order
+    cuts: ["Friday, 3d of August", "Thursday, 6th of September", "Monday, 1st of October", "Thursday, November the 1st",
+      "Saturday, 1st of December", "Tuesday, 1st of January, 1493", "Friday, 1st of February", "Friday, 1st of March"],
+    // each tab's month (tab 1 has no head); a head outside it is warned about
+    months: [null, "August", "September", "October", "November", "December", "January", "February", "March"],
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every fact in it about
+       the voyage was read off this text (the departure from the bar of Saltes on the 3rd of August, the two
+       reckonings, Rodrigo de Triana, Guanahani and San Salvador, Cuba taken for Cipango, the ship lost on a
+       sand-bank on Christmas night with a boy at the tiller, the 39 men left with the fortress, the storm and the
+       pilgrimages by lot, Bartolomé Diaz at Rastelo, the king at Valparaiso, Saltes on the 15th of March); the
+       history of the text is Bourne's introduction in the same volume. */
+    about: [
+      "<b>The Journal of Christopher Columbus</b> is the day-by-day record of his first voyage across the Atlantic, " +
+        "from the bar of Saltes, by Palos in southern Spain, on the 3rd of August 1492, to the Caribbean islands, " +
+        "and back to the same port on the 15th of March 1493. Columbus kept it for Ferdinand and Isabella, the " +
+        "Catholic Sovereigns of Castile and Aragon, who had sent him west to reach the lands of India and the " +
+        "Great Khan, and it opens with his prologue addressed to them.",
+      "The entries follow the voyage: the stop in the Canaries to repair the <i>Pinta</i>'s rudder; five weeks " +
+        "on the open ocean, during which Columbus told the crews a shorter distance than the one he believed " +
+        "they had sailed, so that <i>two reckonings were kept</i>; the night of the 11th of October, when a sailor " +
+        "named Rodrigo de Triana first saw land; and the landing on an island of the Bahamas that its people " +
+        "called Guanahani and Columbus named San Salvador. He sails on to Cuba, which he takes at first for " +
+        "Cipango, the Japan of Marco Polo, and to the island he names Española, Hispaniola. On Christmas night " +
+        "his ship runs onto a sand-bank while a boy holds the tiller and is lost, and he leaves 39 men there with " +
+        "a fortress. On the way home a storm drives the two remaining caravels apart and he puts in at the " +
+        "Azores and then at Lisbon, where he is summoned to the king of Portugal before reaching Spain.",
+      "Columbus's own manuscript is lost. The text here is the " +
+        "abridgement made in the sixteenth century by Bartolomé de Las Casas, the friar and historian of the " +
+        "Indies, which was kept in the archives of the Duke del Infantado and printed by Martín Fernández de " +
+        "Navarrete in 1825. " +
+        "Las Casas copied the prologue word for word, as his heading says, and many other passages in " +
+        "Columbus's own first person, in quotation marks; elsewhere he summarises, and calls Columbus " +
+        "<i>the Admiral</i>.",
+      "Columbus was born in Genoa in 1451 and died in Spain in 1506. He made three more voyages to the " +
+        "Caribbean and the coasts of Central and South America, and never accepted that the lands he had " +
+        "reached were not Asia. The Journal shows him naming and claiming each island for the Sovereigns, " +
+        "searching everywhere for gold, and writing on the day of the landing that the people <i>should be good " +
+        "servants</i> and would easily be made Christians. Its language about the peoples of the islands is " +
+        "his and his time's.",
+      "The translation is Sir Clements Markham's, made for the Hakluyt Society in 1893, as revised slightly by " +
+        "Edward Gaylord Bourne for <i>The Northmen, Columbus and Cabot</i> (1906), a volume of the series " +
+        "<i>Original Narratives of Early American History</i>. The notes are that volume's: Bourne's, with " +
+        "Markham's and Navarrete's marked as theirs. Section 1 is the prologue, and each section after it a " +
+        "month, under the dates of the entries; the Journal has no entry between the 9th of August, which runs " +
+        "on to the 6th of September, and that day. A league was four Italian miles. Not included: Bourne's " +
+        "introduction, the map, and the volume's other documents.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 9 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "1492", from: 1, to: 6 },
+      { n: 2, label: "1493", from: 7, to: 9 },
+    ],
+    /* The Journal has no chapters; a tab is the prologue or a month, named by the entries' own dates. */
+    titleOf: (n) => ["The Prologue", "August 1492", "September 1492", "October 1492", "November 1492",
+      "December 1492", "January 1493", "February 1493", "March 1493"][n - 1],
+    minChars: 2000,
+  },
   "breasted-ancient-records": {
     title: "Ancient Records of Egypt",
     subtitle: "Historical Documents from the Earliest Times to the Persian Conquest",
@@ -41506,6 +41593,127 @@ function extractBradford(h, BOOK, warn) {
 }
 
 /* ============================================================
+   COLUMBUS'S JOURNAL, OUT OF ONE GUTENBERG HTML ANTHOLOGY        (layout: "columbus")
+   ============================================================
+   Dec 2026, adding the Journal of the First Voyage. The text is Markham's translation (Hakluyt Society, 1893)
+   as revised by Edward Gaylord Bourne for "The Northmen, Columbus and Cabot, 985-1503" (Original Narratives of
+   Early American History, Scribner's, 1906), Project Gutenberg 18571, one ISO-8859-1 HTML file (`url`, cached as
+   `en-page.html`). Neither `bradford` nor `pgchapters` reads it. What it settled, each a quiet failure if missed:
+   · THE FILE HOLDS A WHOLE VOLUME: the Vinland sagas, then the Journal, then Columbus's other letters, Chanca,
+     the third and fourth voyages and Cabot. The book is the `<h2>` anchored `JOURNAL_OF_THE_FIRST_VOYAGE` (the
+     Journal's own head, not the section label or Bourne's introduction above it) up to the Journal's notes
+     division, the first `<div class="footnotes">` after it; both must stand once, or it throws.
+   · THE TABS ARE MONTHS, cut at the date heads (`<p class="titlepage"><i>…</i></p>`) listed in `cuts`, found
+     once and in order; tab 1 is the prologue to the Sovereigns before the first head. Every head's month must
+     be its tab's (`months`); the entry of 9 August runs on to Gomera on 6 September, as the edition sets it. A
+     head becomes a `bk-head` line, its italic dropped; the bracketed "[Friday, 12th of October]" is the
+     edition's own bracket and stays.
+   · THE NOTES ARE ALL AT THE END, in one division, as `<p class="footnote">` paragraphs keyed by the printed
+     page ("89-1") and a serial; a paragraph with no anchor continues the note above (several are). Each tab's
+     notes are the ones its markers cite, renumbered from 1. A marker with no note, or a note nothing cites, is
+     reported.
+   · THE TRANSCRIBER'S THREE CORRECTIONS are `<ins class="correction" title="…">`: the title is the corrected
+     reading ("certain islands" for the printing's "certainis lands") and is taken; counted.
+   · A FRACTION IS SET AS TWO SPANS (`<span class="num">1</span>/<span class="den">2</span>`), with a hidden
+     no-break space before it after a whole number: written "2 1/2" with a no-break space, as the Journals of
+     Lewis and Clark are. Page marks go with nothing in their place (none falls inside a word: measured).
+   Named entities are written as characters; an unknown one is reported. */
+function extractColumbus(h, BOOK, warn) {
+  const c = { heads: 0, notes: 0, marks: 0, pages: 0, corrections: 0, fractions: 0 };
+  const LAT = { Aacute: "Á", Eacute: "É", aacute: "á", atilde: "ã", ccedil: "ç", deg: "°",
+    iacute: "í", ntilde: "ñ", oacute: "ó", otilde: "õ", ouml: "ö", pound: "£", uacute: "ú" };
+  /* the Journal alone, cut before the entities are written (the rest of the volume uses others) */
+  const once = (needle, what) => {
+    const a = h.indexOf(needle);
+    if (a < 0 || h.indexOf(needle, a + 1) >= 0) throw new Error("columbus: " + what + " is not in the file exactly once");
+    return a;
+  };
+  h = h.slice(h.lastIndexOf("<h2", once('id="JOURNAL_OF_THE_FIRST_VOYAGE"', "the Journal's head")),
+    once('id="LETTER_FROM_COLUMBUS_TO_LUIS_DE_SANTANGEL"', "the next section's anchor"));
+  h = h.replace(/&#(\d+);/g, (w, d) => String.fromCharCode(+d)).replace(/&([a-zA-Z]+);/g, (m, e) => {
+    if (e === "amp" || e === "lt" || e === "gt" || e === "quot") return m;
+    if (e === "nbsp") return " ";
+    if (PG_ENTITIES[e] !== undefined) return PG_ENTITIES[e];
+    if (LAT[e] !== undefined) return LAT[e];
+    warn("an entity the edition uses and this reader does not know: " + m);
+    return m;
+  });
+  const head = 0;
+  const fnAt = h.indexOf('<div class="footnotes">');
+  if (fnAt < 0) throw new Error("columbus: the Journal's notes division is missing");
+  /* the notes: a paragraph with an anchor opens a note, one without continues it */
+  const notes = {};
+  let cur = null;
+  const fnBlock = h.slice(fnAt, h.indexOf("</div>", fnAt));
+  for (const m of fnBlock.matchAll(/<p class="footnote">([\s\S]*?)<\/p>/g)) {
+    const k = /id="Footnote_[\d-]+_(\d+)"/.exec(m[1]);
+    const t = m[1].replace(/<a name="Footnote_[^"]*" id="Footnote_[^"]*"><\/a>\s*<a href="#FNanchor_[^"]*">\s*<span class="label">[^<]*<\/span>\s*<\/a>/, "");
+    const flat = pgFlat(t.replace(/<ins class="correction" title="([^"]*)">[\s\S]*?<\/ins>/g, (w, x) => { c.corrections++; return x; })
+      .replace(/<\/?a\b[^>]*>/g, ""));
+    if (k) { c.notes++; cur = k[1]; notes[cur] = flat; }
+    else if (cur) notes[cur] += "<br><br>" + flat;
+    else warn("a note paragraph stands before the first note: " + flat.slice(0, 60));
+  }
+  let body = h.slice(h.indexOf("</h2>", head) + 5, fnAt);
+  /* the cuts, each a date head found once and in order */
+  const heads = [...body.matchAll(/<p class="titlepage">([\s\S]*?)<\/p>/g)].map((m) => ({
+    at: m.index, end: m.index + m[0].length, t: pgFlat(m[1].replace(/<\/?a\b[^>]*>/g, "")).replace(/<\/?i>/g, "") }));
+  c.heads = heads.length;
+  const cuts = [0];
+  let from = 0;
+  BOOK.cuts.forEach((t) => {
+    const i = heads.findIndex((x, j) => j >= from && x.t === t);
+    if (i < 0) throw new Error("columbus: the head \"" + t + "\" is not found in order");
+    if (heads.filter((x) => x.t === t).length !== 1) throw new Error("columbus: the head \"" + t + "\" stands more than once");
+    cuts.push(heads[i].at);
+    from = i;
+  });
+  const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+    "November", "December"];
+  const out = cuts.map((at, i) => {
+    const n = i + 1;
+    let s = body.slice(at, i + 1 < cuts.length ? cuts[i + 1] : body.length);
+    s = s.replace(/<p class="titlepage">([\s\S]*?)<\/p>/g, (w, x) => {
+      const t = pgFlat(x.replace(/<\/?a\b[^>]*>/g, "")).replace(/<\/?i>/g, "");
+      const mo = MONTHS.find((m) => t.includes(m));
+      if (BOOK.months[i] !== mo) warn("tab " + n + ": the head \"" + t + "\" is not in " + BOOK.months[i]);
+      return "<p>@@CHEAD" + t + "</p>";
+    });
+    s = s.replace(/<a name="FNanchor_[^"]*" id="FNanchor_[^"]*"><\/a><a href="#Footnote_[\d-]+_(\d+)" class="fnanchor">[^<]*<\/a>/g,
+      (w, k) => { c.marks++; return '<sup class="fn" data-fn="' + k + '"></sup>'; });
+    if (/fnanchor/.test(s)) warn("tab " + n + ": a note marker was not recognised");
+    c.pages += (s.match(/<span\s+class='pagenum'>/g) || []).length;
+    s = s.replace(/<span\s+class='pagenum'>[\s\S]*?<\/span>/g, "");
+    s = s.replace(/<ins class="correction" title="([^"]*)">[\s\S]*?<\/ins>/g, (w, x) => { c.corrections++; return x; });
+    s = s.replace(/(?:<span class="hidespace"> <\/span>)?<span class="num">(\d+)<\/span>\/<span class="den">(\d+)<\/span>/g,
+      (w, a, b) => { c.fractions++; return (/^<span class="hidespace">/.test(w) ? " " : "") + a + "/" + b; });
+    if (/class="(?:num|den|hidespace)"/.test(s)) warn("tab " + n + ": a fraction this reader does not know");
+    s = s.replace(/<hr\b[^>]*>/g, "").replace(/<\/?a\b[^>]*>/g, "");
+    if (/<(?:div|table|img|h\d)\b/.test(s)) warn("tab " + n + ": a block this reader does not know: " + (s.match(/<(?:div|table|img|h\d)\b[^>]*>/) || [""])[0]);
+    s = stripTags(s);
+    s = s.replace(/[ \t\n\r]+/g, " ").replace(/\s*<br>\s*/g, "<br>");
+    s = s.replace(/<p>\s*/g, "<p>").replace(/\s*<\/p>/g, "</p>").replace(/<p><\/p>/g, "");
+    s = s.replace(/\s*(<\/?p\b[^>]*>)\s*/g, "$1").replace(/(<\/p>)(?=<)/g, "$1\n").trim();
+    s = s.replace(/<p>@@CHEAD/g, '<p class="bk-head">');
+    if (/@@/.test(s)) warn("tab " + n + ": a placeholder was left in the text");
+    const loose = s.replace(/<p\b[^>]*>[\s\S]*?<\/p>/g, "").trim();
+    if (loose) warn("tab " + n + ": text outside every paragraph: " + loose.slice(0, 80));
+    const seen = [], map = {};
+    s = s.replace(/<sup class="fn" data-fn="(\d+)"><\/sup>/g, (w, k) => {
+      if (!map[k]) {
+        if (notes[k] === undefined) { warn("tab " + n + " cites a note " + k + " that is not printed"); return ""; }
+        seen.push(notes[k]); map[k] = seen.length; notes[k + "@"] = 1;
+      }
+      return '<sup class="fn" data-fn="' + map[k] + '"></sup>';
+    });
+    return { n, html: s, notes: seen };
+  });
+  const orphan = Object.keys(notes).filter((k) => !/@$/.test(k) && !notes[k + "@"]);
+  if (orphan.length) warn("note(s) " + orphan.join(", ") + " printed but never cited");
+  return { chapters: out, counts: c };
+}
+
+/* ============================================================
    LAPSLEY'S LINCOLN, ONE GUTENBERG HTML FILE OF SEVEN VOLUMES      (layout: "lincoln")
    ============================================================
    Dec 2026, adding Lincoln's Speeches and Writings. Wikisource has no complete transcription of any edition
@@ -45293,6 +45501,30 @@ async function fetchEnglish() {
   }
   /* PETRIE'S EGYPTIAN TALES — one plain-text file, cached whole; see the block above extractEgtales. */
   /* ONE PIECE OF A GUTENBERG HTML FILE — see the block above extractPgSlice. One part, one fetch, cached. */
+  /* COLUMBUS'S JOURNAL — one Gutenberg HTML anthology, cached whole; see the block above extractColumbus. */
+  if (BOOK.layout === "columbus") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-page.html");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else {
+      raw = new TextDecoder(BOOK.charset || "utf-8").decode(await fetchBuffer(BOOK.url));
+      fs.mkdirSync(CACHE, { recursive: true });
+      fs.writeFileSync(cf, raw);
+    }
+    const g = correctGot(extractColumbus(raw.replace(/\r\n?/g, "\n"), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " tabs, " + c.heads + " date heads, " + c.notes + " notes (" + c.marks +
+      " markers), " + c.corrections + " transcriber's correction(s) taken, " + c.fractions + " fraction(s), " + c.pages +
+      " printed page mark(s) removed");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
   if (BOOK.layout === "bradford") {
     const warn = (m) => warnings.push(m);
     const cf = path.join(CACHE, "en-page.html");
