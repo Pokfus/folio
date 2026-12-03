@@ -15,6 +15,9 @@
 //   5. a book with no pictures asks for no figures file;
 //   6. Euclid (Dec 2026): every figure of the eight books after its paragraph, with no label or caption (the edition
 //      prints none), each drawn at its printed share of a 28em measure (`pw`, the table's `pageWidth`).
+//   7. Ebbinghaus (Dec 2026): a ROW's own `pageWidth` wins over the book's — six figures cut from the scans at
+//      different scales, each drawn at its printed share, so a narrower FILE (Fig. 1, 491 px) can be drawn wider
+//      than a broader one (Fig. 3, 541 px); two figures after one paragraph (Figs. 3 and 4); no label or caption.
 // --shots writes docs/mockups/library-figures/darwin-section-3.png (desktop) and -phone.png.
 //
 // Re-run after touching bookFigsApply, bookIngest's figures queue, bookBundle, bkTextNodes, any `.bk-fig` rule in
@@ -66,6 +69,9 @@ const ID = "darwin-expression-of-emotions";
 const BROKEN = FIGS.find((f) => f.label === "Fig. 21.");
 require(path.join(ROOT, "books/figures/euclid-elements.js"));
 const EFIGS = window.FOLIO_BOOK_FIGS_IN.find((b) => b.id === "euclid-elements").figs;
+require(path.join(ROOT, "books/figures/ebbinghaus-memory.js"));
+const MFIGS = window.FOLIO_BOOK_FIGS_IN.find((b) => b.id === "ebbinghaus-memory").figs;
+const MROWS = require(path.join(ROOT, ".claude/book-figures.json"))["ebbinghaus-memory"].figures;
 
 async function open(ctx, hash, vp) {
   const page = await ctx.newPage();
@@ -230,6 +236,44 @@ const ready = (page) => page.waitForSelector(".bk-prose p", { timeout: 20000 });
   const one = EFIGS.find((f) => f.n === 1 && f.pw < 0.5);
   check("…so a small diagram is narrower than half the measure", !!one && sized.some((z) => z.src === one.src && z.w < 14 * z.em + 1));
   await pe.close();
+
+  /* ---- 7. Ebbinghaus: each row its own printed measure (a row's `pageWidth`) ---- */
+  check("Ebbinghaus: every row states its own pageWidth, and the generated pw is w / that row's pageWidth",
+    MROWS.length === MFIGS.length && MROWS.every((r) => r.pageWidth > 0 &&
+      MFIGS.some((f) => f.src.endsWith("/" + r.file.replace(/ /g, "_").replace(/\(/g, "(")) && Math.abs(f.pw - Math.min(1, r.w / r.pageWidth)) < 0.001)));
+  const pm = await open(ctx, "#book/ebbinghaus-memory/1");
+  await ready(pm);
+  const msized = [];
+  for (const n of [...new Set(MFIGS.map((f) => f.n))]) {
+    await pm.evaluate((n) => { location.hash = "#book/ebbinghaus-memory/" + n; }, n);
+    await pm.waitForFunction((t) => { const h = document.querySelector(".bk-ch-n"); return h && h.textContent.trim() === t; }, "Chapter " + n, { timeout: 15000 });
+    await pm.waitForTimeout(150);
+    const want = MFIGS.filter((f) => f.n === n);
+    const got = await pm.evaluate(() => {
+      const prose = document.querySelector(".bk-prose");
+      const ps = Array.from(prose.querySelectorAll("p"));
+      return Array.from(prose.querySelectorAll("figure.bk-fig")).map((f) => {
+        let prev = f.previousElementSibling; while (prev && prev.matches("figure.bk-fig")) prev = prev.previousElementSibling;
+        const i = f.querySelector("img");
+        return { src: i.getAttribute("src"), after: prev ? ps.indexOf(prev) + 1 : -1, top: f.parentElement === prose,
+          b: !!f.querySelector("figcaption b"), cap: f.querySelector(".bk-fig-cap").textContent,
+          w: i.getBoundingClientRect().width, em: parseFloat(getComputedStyle(i).fontSize), prose: prose.clientWidth };
+      });
+    });
+    check("Ebbinghaus chapter " + n + ": " + want.length + " figure(s), in order, each after the paragraph its row names, no label or caption",
+      got.length === want.length && got.every((g, i) => g.src === want[i].src && g.after === want[i].at && g.top && !g.b && g.cap === ""),
+      JSON.stringify(got.map((g) => [g.src.slice(-24), g.after])) + " vs " + JSON.stringify(want.map((f) => [f.src.slice(-24), f.at])));
+    got.forEach((g) => msized.push(g));
+  }
+  const mOk = msized.every((z) => {
+    const f = MFIGS.find((x) => x.src === z.src);
+    const want = Math.min(z.prose, 28 * f.pw * z.em, 0.78 * 900 * f.w / f.h);
+    return Math.abs(z.w - want) <= Math.max(1.5, want * 0.015);
+  });
+  check("Ebbinghaus: every figure is its own row's printed share of the measure", mOk && msized.length === MFIGS.length, JSON.stringify(msized.map((z) => Math.round(z.w))));
+  const f1 = msized.find((z) => /Fig\._1_of_Memory/.test(z.src)), f3 = msized.find((z) => /pg_43a/.test(z.src));
+  check("…so Fig. 1 (a 491 px file, 0.80 of the page) is drawn wider than Fig. 3 (a 541 px file, 0.61)", !!f1 && !!f3 && f1.w > f3.w, JSON.stringify([f1 && f1.w, f3 && f3.w]));
+  await pm.close();
 
   /* ---- the phone: a tall plate fits the screen ---- */
   const ph = await open(ctx, "#book/" + ID + "/7", { width: 390, height: 844 });

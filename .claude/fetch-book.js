@@ -24051,9 +24051,9 @@ const BOOKS = {
         "College, Columbia University, in 1913. The text here gives the nine chapters, with the book's " +
         "forty-two numbered sections as headings, Ebbinghaus's footnotes in the notes under each chapter, " +
         "and its tables of results as tables; where a figure was printed split at its decimal point to align " +
-        "a column, it is joined, and the formulas are written out on one line. Not included: the translators' " +
-        "introduction, the author's preface and the six figures (the curve of errors in chapter II and the " +
-        "curves in chapters IV and V), which the text describes.",
+        "a column, it is joined, and the formulas are written out on one line. Its six figures (the curve of " +
+        "errors in chapter II and the curves in chapters IV and V) stand beside the paragraphs that describe " +
+        "them. Not included: the translators' introduction and the author's preface.",
     ],
     chapterWord: "Chapter",
     chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9],

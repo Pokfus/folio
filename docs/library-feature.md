@@ -1408,6 +1408,14 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   with neither, and the book's optional `pageWidth` (the scans' printed measure in pixels), which draws each
   picture at its printed share of a 28em measure (`pw`) instead of across it — a small diagram stood beside the
   proof, not over the page. Chosen over the Origin (one folding diagram) and Candide (26 decorative plates).
+  *Memory* (Ebbinghaus, Dec 2026; 6 figures — the curve of errors in chapter II, Figs. 2–5 in chapter IV, Fig. 6 in
+  chapter V — the Commons files the Wikisource transcription shows, cut from the 1913 scan, each one's curve checked
+  against the numbers the text gives for it). The page sets each inside the paragraph that names it, mid-sentence, so
+  each follows that paragraph or the one before, whichever end is nearer. Each "Fig. N." is lettered inside the drawing
+  and the page prints no caption line, so label and caption are empty. It added a ROW's own `pageWidth`, which wins over
+  the book's: the files were cut at different scales (the printed measure is 610 px in Fig. 1's file and 960 in Fig.
+  6's), so each row gives its own, measured as the figure's width over the text block's on its scan page. Chosen over
+  Freud's three diagrams (Commons SVG redrawings, not the 1913 page) and the Origin.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
