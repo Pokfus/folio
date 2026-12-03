@@ -25426,6 +25426,81 @@ const BOOKS = {
     minChars: 1500,
   },
 
+  "nietzsche-zarathustra": {
+    title: "Thus Spake Zarathustra",
+    subtitle: "A Book for All and None",
+    author: "Friedrich Nietzsche",
+    translator: "Thomas Common",
+    edition: "Thomas Common's translation, first published in Oscar Levy's edition of The Complete Works of Friedrich Nietzsche, 1909",
+    /* Parts I and II in 1883, Part III in 1884, Part IV in 1885. `year` is the earliest year `written` states. */
+    written: "1883–1885",
+    year: 1883,
+    /* ---------- THE LICENCE ----------
+       Nietzsche died in 1900 and Thomas Common in 1919; Common's translation was published in 1909, before 1931,
+       so it is public domain in the United States, and every life-plus term (a hundred years included) has run
+       out. THE SOURCE IS PROJECT GUTENBERG (ebook 1998); Wikisource was not reachable from the session that added
+       it (rate-limited, Dec 2026) and gutenberg.org was down for maintenance, so the file was read from its pglaf
+       mirror, `gutenberg.pglaf.org/1/9/9/1998/1998-h/1998-h.htm` — the same file `url` names. The Gutenberg file
+       names no printing. It also prints Elisabeth Förster-Nietzsche's introduction and Anthony M. Ludovici's
+       notes; neither is Nietzsche's, and Ludovici died in 1971, so his notes are NOT out of copyright where it
+       runs for life plus seventy years. Both are left out. */
+    rights:
+      "Public domain worldwide. Friedrich Nietzsche died in 1900 and his translator, Thomas Common, in 1919; " +
+      "Common's translation was first published in 1909. The text is Project Gutenberg's transcription of it. " +
+      "Elisabeth Förster-Nietzsche's introduction and Anthony M. Ludovici's notes, printed with it there, are not included.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/1998",
+    url: "https://www.gutenberg.org/files/1998/1998-h/1998-h.htm",
+    layout: "zarathustra",
+    /* Nietzsche's short paragraphs are the book's own: one that ends on a dash or a comma and a next that opens
+       lower-case is still two paragraphs, so the page-turn seam pass is off. */
+    keepParas: true,
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text. */
+    about: [
+      "<b>Thus Spake Zarathustra</b> is Friedrich Nietzsche's book of the prophet Zarathustra, who borrows his " +
+        "name from the ancient Persian teacher Zoroaster. <i>When Zarathustra was thirty years old, he left his " +
+        "home and the lake of his home, and went into the mountains</i>; after ten years alone with his eagle and " +
+        "his serpent he comes down to share his wisdom. Meeting an old hermit in the forest, he marvels that the " +
+        "saint <i>hath not yet heard of it, that God is dead</i>. In the market-place of the next town he " +
+        "announces the Superman: <i>Man is something that is to be surpassed</i>, <i>a rope stretched between " +
+        "the animal and the Superman — a rope over an abyss</i>. The crowd laughs, and asks him instead for the " +
+        "<i>last man</i>, <i>who maketh everything small</i>.",
+      "The book is told as a story and spoken as a scripture. After the " +
+        "Prologue come eighty discourses, most of them ending on the refrain <i>Thus spake Zarathustra</i>. The " +
+        "first tells <i>how the spirit becometh a camel, the camel a lion, and the lion at last a child</i>. " +
+        "Others turn on the state as <i>The New Idol</i>, on friendship, on marriage and on death; <i>The " +
+        "Thousand and One Goals</i> hears in each people's table of values <i>the voice of their Will to " +
+        "Power</i>. In the Third Part Zarathustra wrestles with the thought he most dreads, the eternal return " +
+        "of all things — <i>the eternal return also of the smallest man</i>. In the Fourth he gathers the " +
+        "<i>higher men</i> to his cave — a soothsayer, two kings, a magician, the last pope, the ugliest man and " +
+        "others — and at the end leaves them: <i>At my work I want to be, at my day</i>.",
+      "Nietzsche was born in Saxony in 1844, the son of a Lutheran pastor. At twenty-four he was made professor " +
+        "of classical philology at Basel; ill health ended his teaching ten years later, and he spent the 1880s " +
+        "moving between lodgings in Switzerland and Italy. Zarathustra was written in bursts: the first two " +
+        "Parts appeared in 1883 and the third in 1884, while the fourth was printed privately in 1885 for a few " +
+        "friends. He collapsed in Turin in January 1889, did not recover, and died in Weimar in 1900.",
+      "The translation is Thomas Common's, made for the first English edition of Nietzsche's complete works " +
+        "(1909). It gives the book the voice of the King James Bible, in <i>thou</i>, <i>hath</i> and <i>spake</i>. The emphasis " +
+        "Nietzsche set in spaced type is printed here in CAPITALS, as in the transcription. Each section " +
+        "number within a discourse is the book's own; the epigraphs of the Second, Third and Fourth Parts " +
+        "stand at the head of each Part's first discourse. So a tab's number runs one ahead of the " +
+        "discourse's, whose Roman numeral opens each title. Not included: Elisabeth Förster-Nietzsche's " +
+        "introduction and Anthony M. Ludovici's notes, which the Gutenberg edition prints with the translation.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 81 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "First Part", from: 1, to: 23 },
+      { n: 2, label: "Second Part", from: 24, to: 45 },
+      { n: 3, label: "Third Part", from: 46, to: 61 },
+      { n: 4, label: "Fourth and Last Part", from: 62, to: 81 },
+    ],
+    /* the shortest discourse, "Chastity", is about 2,800 characters */
+    minChars: 1500,
+  },
+
   "franklin-autobiography": {
     title: "The Autobiography of Benjamin Franklin",
     author: "Benjamin Franklin",
@@ -44533,6 +44608,147 @@ function extractPgLinknote(h, BOOK, warn) {
 }
 
 /* ============================================================
+   COMMON'S ZARATHUSTRA, ONE GUTENBERG HTML FILE                  (layout: "zarathustra")
+   ============================================================
+   Dec 2026, adding Thus Spake Zarathustra. Project Gutenberg's ebook 1998 is one file in which every printed
+   division — the contents, Förster-Nietzsche's introduction, the half-titles of the four Parts, the Prologue,
+   the eighty discourses and Ludovici's notes — opens on `<div class='chapter'><h2>…</h2></div>` and runs to
+   the next. Neither `pglinknote` (no anchor inside the head, no notes) nor `pgchapters` (no `<hr class="chap">`)
+   reads it. What it settled, each a quiet failure if missed:
+   · THE DIVISIONS ARE CHECKED AS A RUN: the Prologue, then the discourses headed "I." … "LXXX.", in order, none
+     missing; the half-titles of Parts II–IV between them; "APPENDIX." ends the book. Anything else between the
+     Prologue and the Appendix is reported. The introduction and the notes are not Nietzsche's and are left out
+     (Ludovici died in 1971: his notes are not out of copyright where it runs for life plus seventy years).
+   · THE EPIGRAPHS of Parts II–IV stand under each Part's half-title; each is set as a quotation at the head of
+     the Part's first discourse, where the printed book puts it before that discourse.
+   · THE SECTION NUMBERS are a paragraph or a centred `ph3` div holding "N." alone; each becomes the `bk-n`
+     marker of the paragraph (or the verse) after it, checked to run 1, 2, 3 … inside a discourse. One, The
+     Drunken Song's 4 and The Seven Seals' 2–7, are run onto the end of the paragraph before; one, Among Daughters
+     of the Desert's 2, opens its paragraph. Each is split off, and only a number that is the very one due next in
+     a discourse already numbered (reported on every run).
+   · AN ANCHOR can stand inside the last paragraph of a division (`<a id="link2H_…">`); every one is removed.
+   · THE OTHER `ph3` DIVS: the subtitle of "The Seven Seals" is a head line; the two opening sentences the
+     transcriber centred (The Land of Culture, Manly Prudence) are ordinary paragraphs.
+   · THE VERSE is four `<div class='pre'>` blocks, a line to a line and a blank line between stanzas; each
+     becomes a quotation, a stanza to a paragraph, its lines kept.
+   · EMPHASIS is the transcriber's CAPITALS (Common's spaced type) and is left as printed in the file; the few
+     `<i>` are kept. A tag of any other kind left in the text is reported. */
+function extractZarathustra(h, BOOK, warn) {
+  const c = { sections: 0, verse: 0, epigraphs: 0, heads: 0, plain: 0, runOn: 0 };
+  h = h.replace(/\r\n?/g, "\n");
+  const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
+  if (s0 < 0 || e0 < 0) throw new Error("the edition lacks Gutenberg's START and END lines");
+  const body = h.slice(s0, e0);
+  const heads = [];
+  for (const m of body.matchAll(/<div class='chapter'><h2>([\s\S]*?)<\/h2><\/div>/g))
+    heads.push({ at: m.index, end: m.index + m[0].length, text: m[1].replace(/\s+/g, " ").trim() });
+  const flat = (x) => x.replace(/\s+/g, " ").trim();
+  const iPro = heads.findIndex((x) => x.text === "ZARATHUSTRA’S PROLOGUE.");
+  const iApp = heads.findIndex((x) => x.text === "APPENDIX.");
+  if (iPro < 0 || iApp < iPro) throw new Error("zarathustra: the Prologue's or the Appendix's head is not in the file");
+  const tidy = (s) => s
+    .replace(/<a id="[^"]*">\s*(?:<!--[^>]*-->)?\s*<\/a>/g, "")
+    .replace(/<div style="height: 4em;">\s*(?:<br>\s*)*<\/div>/g, "")
+    .replace(/<p>\s*(?:<br>\s*)*<\/p>/g, "")
+    .replace(/<hr>/g, "");
+  const paras = (s) => [...s.matchAll(/<p>([\s\S]*?)<\/p>/g)].map((m) => flat(m[1]));
+  const out = [];
+  let epigraph = null;
+  for (let i = iPro; i < iApp; i++) {
+    const hd = heads[i];
+    let s = tidy(body.slice(hd.end, heads[i + 1].at));
+    if (/^ZARATHUSTRA’S DISCOURSES\.$/.test(hd.text)) {
+      if (flat(s.replace(/<[^>]+>/g, ""))) warn("text under the head “Zarathustra’s Discourses”: " + flat(s).slice(0, 80));
+      continue;
+    }
+    if (/^(?:THUS SPAKE ZARATHUSTRA\. SECOND PART|THIRD PART|FOURTH AND LAST PART)\.$/.test(hd.text)) {
+      const lines = [];
+      s = s.replace(/<div class='ph3'>([\s\S]*?)<\/div>/g, (w, x) => { lines.push(flat(x)); return ""; });
+      lines.push(...paras(s));
+      if (!lines.length) warn("the half-title " + hd.text + " has no epigraph");
+      epigraph = "<blockquote>\n" + lines.map((x) => "<p>" + x + "</p>").join("\n") + "\n</blockquote>";
+      c.epigraphs++;
+      continue;
+    }
+    const n = out.length + 1;
+    let title;
+    if (n === 1) title = "Zarathustra’s Prologue";
+    else {
+      const m = /^([IVXL]+)\. (.+)$/.exec(hd.text);
+      if (!m || m[1] !== toRoman(n - 1)) throw new Error("zarathustra: section " + n + " is headed " + JSON.stringify(hd.text) + ", not discourse " + toRoman(n - 1));
+      title = m[1] + ". " + require("./book-emend.js").titleCase(m[2]).replace(/\.$/, "");
+    }
+    /* the verse, before the whitespace goes */
+    const verse = [];
+    s = s.replace(/<div class='pre'>([\s\S]*?)<\/div>/g, (w, x) => {
+      const st = x.replace(/^\n+|\s+$/g, "").split(/\n[ \t]*\n/).map((z) => z.split("\n").map((l) => l.trim().replace(/ {2,}/g, " ")).filter(Boolean).join("<br>"));
+      verse.push("<blockquote>\n" + st.map((z) => "<p>" + z + "</p>").join("\n") + "\n</blockquote>");
+      c.verse++;
+      return "<p>@@ZV" + (verse.length - 1) + "</p>";
+    });
+    /* the section numbers, both dresses */
+    s = s.replace(/<div class='ph3'>\s*(\d+)\.\s*<\/div>/g, "<p>$1.</p>");
+    s = s.replace(/<div class='ph3'>([\s\S]*?)<\/div>/g, (w, x) => {
+      x = flat(x);
+      if (/^\(OR THE YE-A AND AMEN LAY\.\)$/.test(x)) { c.heads++; return "<p>@@ZH(Or the Ye-a and Amen Lay.)</p>"; }
+      c.plain++;
+      return "<p>" + x + "</p>";
+    });
+    const rest = flat(s.replace(/<p>[\s\S]*?<\/p>/g, ""));
+    if (rest) warn("section " + n + ": text outside every paragraph: " + rest.slice(0, 80));
+    let ps = paras(s), next = 1;
+    /* a number run onto the end of the paragraph before it ("O MAN, TAKE HEED! 4." in The Drunken Song): split
+       off only where it is the very number due next in a discourse that is already numbered */
+    for (let k = 0; k < ps.length; k++) {
+      const num = /^(\d+)\.$/.exec(ps[k]);
+      if (num) { next = +num[1] + 1; continue; }
+      const run = /^(.*\S)\s+(\d+)\.$/.exec(ps[k]);
+      if (run && next > 1 && +run[2] === next && ps[k + 1] && !/^\d+\.$/.test(ps[k + 1])) {
+        warn("section " + n + ": section number " + run[2] + " was run onto the paragraph before it — split off");
+        ps.splice(k, 1, run[1], run[2] + "."); c.runOn++; next++; k++;
+        continue;
+      }
+      const lead = /^(\d+)\. (\S.*)$/.exec(ps[k]);
+      if (lead && next > 1 && +lead[1] === next) {
+        warn("section " + n + ": section number " + lead[1] + " opens a paragraph — set as the marker");
+        ps.splice(k, 1, lead[1] + ".", lead[2]); c.runOn++; next++; k++;
+      }
+    }
+    next = 1;
+    const kept = [];
+    for (let k = 0; k < ps.length; k++) {
+      const num = /^(\d+)\.$/.exec(ps[k]);
+      if (num) {
+        if (+num[1] !== next) warn("section " + n + ": section number " + num[1] + " where " + next + " was due");
+        next = +num[1] + 1;
+        const after = ps[k + 1];
+        const v = after && /^@@ZV(\d+)$/.exec(after);
+        if (v) { verse[+v[1]] = verse[+v[1]].replace("<p>", '<p><span class="bk-n">' + num[1] + "</span> "); c.sections++; continue; }
+        if (!after || /^@@/.test(after)) { warn("section " + n + ": number " + num[1] + " stands before no paragraph"); continue; }
+        ps[k + 1] = '<span class="bk-n">' + num[1] + "</span> " + after;
+        c.sections++;
+        continue;
+      }
+      kept.push(ps[k]);
+    }
+    let html = kept.map((p) => {
+      const v = /^@@ZV(\d+)$/.exec(p);
+      if (v) return verse[+v[1]];
+      if (/^@@ZH/.test(p)) return '<p class="bk-head">' + p.slice(4) + "</p>";
+      return "<p>" + p + "</p>";
+    }).join("\n");
+    if (epigraph) { html = epigraph + "\n" + html; epigraph = null; }
+    const bad = html.replace(/<\/?(?:p|i|br|blockquote)\b[^>]*>|<span class="bk-n">|<\/span>/g, "").match(/<[^>]+>/g);
+    if (bad) warn("section " + n + ": a tag left in the text: " + bad.slice(0, 3).join(" "));
+    if (/@@Z/.test(html)) warn("section " + n + ": a placeholder was left in the text");
+    out.push({ n, t: title, html, notes: [] });
+  }
+  if (out.length !== 81) throw new Error("zarathustra: " + out.length + " sections, not the Prologue and eighty discourses");
+  if (epigraph) warn("an epigraph was left with no discourse after it");
+  return { chapters: out, counts: c };
+}
+
+/* ============================================================
    A HISTORY FROM ITS MANUSCRIPT, IN A GUTENBERG FILE OF 1898     (layout: "bradford")
    ============================================================
    Nov 2026, adding Bradford's Of Plymouth Plantation. Wikisource has no transcription (its author page
@@ -49082,6 +49298,27 @@ async function fetchEnglish() {
      above extractPgChapters. Cached as Polo's two volumes are. */
   /* A GUTENBERG HTML EDITION WITH ITS NOTES COLLECTED AT THE END — see the block above
      extractPgLinknote. One file, cached whole as `en-page.html`. */
+  /* Common's Zarathustra — see the block above extractZarathustra. One file, cached whole. */
+  if (BOOK.layout === "zarathustra") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-page.html");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else { raw = await fetchText(BOOK.url); fs.mkdirSync(CACHE, { recursive: true }); fs.writeFileSync(cf, raw); }
+    const g = correctGot(extractZarathustra(raw, BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " divisions, " + c.sections + " section numbers, " + c.epigraphs +
+      " Part epigraph(s), " + c.verse + " verse block(s), " + c.heads + " head line(s), " + c.plain + " centred paragraph(s) set plain, " +
+      c.runOn + " section number(s) split off a paragraph");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: ch.t, p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
+
   if (BOOK.layout === "pglinknote") {
     const warn = (m) => warnings.push(m);
     const cf = path.join(CACHE, "en-page.html");
