@@ -1713,6 +1713,30 @@ const FEDERALIST_DAWSON = [...Array.from({ length: 76 }, (_, i) => i + 1), 78, 7
 const FEDERALIST_MODERN = FEDERALIST_DAWSON.map((d) =>
   d <= 28 || d >= 78 ? String(d) : d === 29 ? "30" : d === 30 ? "31" : d === 31 ? "32–33" : d === 35 ? "29" : String(d + (d <= 34 ? 2 : 1)));
 
+/* LINCOLN'S TABS (Dec 2026) — see the `lincoln-speeches-writings` entry and `extractLincoln`. Lapsley's seven volumes in
+   Project Gutenberg's file, each cut at its printed year heads, in order; Volumes III and IV (the campaign of 1858) at
+   the heads of their speeches and debates instead (`head` is the start of the printed `<h2>`, `title` the tab's name,
+   which transcribes it; `drop` is a date line under it that the title already carries). A year Lapsley prints in two
+   volumes is a tab in each, as he has it. Every year head of a volume must be one of its tabs, or it throws. */
+const LINCOLN_TABS = [
+  ...[1832, 1833, 1836, 1837, 1838, 1839, 1840, 1841, 1842, 1843].map((y) => ({ vol: 1, year: y })),
+  ...[1843, 1844, 1845, 1846, 1848, 1849, 1850, 1851, 1852, 1853, 1854, 1855, 1856, 1857, 1858].map((y) => ({ vol: 2, year: y })),
+  { vol: 3, head: null, title: "Speech at Springfield, June 17, 1858" },
+  { vol: 3, head: "SPEECH AT CHICAGO, JULY 10, 1858", title: "Speech at Chicago, July 10, 1858" },
+  { vol: 3, head: "SPEECH AT SPRINGFIELD, JULY 17, 1858", title: "Speech at Springfield, July 17, 1858" },
+  { vol: 3, head: "CORRESPONDENCE BETWEEN LINCOLN AND DOUGLAS", title: "Correspondence between Lincoln and Douglas" },
+  { vol: 3, head: "FIRST JOINT DEBATE, AT OTTAWA", drop: "AUGUST 21, 1858", title: "First Joint Debate, at Ottawa, August 21, 1858" },
+  { vol: 3, head: "SECOND JOINT DEBATE, AT FREEPORT", drop: "AUGUST 27, 1858", title: "Second Joint Debate, at Freeport, August 27, 1858" },
+  { vol: 3, head: "THIRD JOINT DEBATE, AT JONESBORO", drop: "SEPTEMBER 15, 1858", title: "Third Joint Debate, at Jonesboro, September 15, 1858" },
+  { vol: 4, head: "LINCOLN AND DOUGLAS FOURTH DEBATE, AT CHARLESTON", title: "Fourth Debate, at Charleston, September 18, 1858" },
+  { vol: 4, head: "FIFTH JOINT DEBATE, AT GALESBURGH", title: "Fifth Joint Debate, at Galesburgh, October 7, 1858" },
+  { vol: 4, head: "SIXTH JOINT DEBATE, AT QUINCY", title: "Sixth Joint Debate, at Quincy, October 13, 1858" },
+  { vol: 4, head: "LAST DEBATE, AT ALTON", title: "Last Debate, at Alton, October 15, 1858" },
+  ...[1858, 1859, 1860, 1861, 1862].map((y) => ({ vol: 5, year: y })),
+  ...[1862, 1863].map((y) => ({ vol: 6, year: y })),
+  ...[1863, 1864, 1865].map((y) => ({ vol: 7, year: y })),
+];
+
 /* GIBB'S IBN BATTUTA (1929): the printing's own type, read before the vote (`ocr.tokenFix`, see .claude/ocr-vote.js).
    1. THE st AND ct LIGATURES. Each scan misreads them its own way: the Internet Archive's as a capital St at the head
       of a word ("Stay", "Still") or é & ¢ € before the t ("moét", "diari&t", "san¢tuaries", "distri€t") or tt
@@ -25860,6 +25884,104 @@ const BOOKS = {
     // the base page cut in two, the cover and advertisements dropped, the centred heads — see manifestoPrep
     prep: "manifesto",
   },
+  "lincoln-speeches-writings": {
+    title: "Speeches and Writings",
+    subtitle: "With the Lincoln–Douglas Debates of 1858",
+    author: "Abraham Lincoln",
+    /* NO `translator`: written in English. */
+    edition: "The Writings of Abraham Lincoln, edited by Arthur Brooks Lapsley, G. P. Putnam's Sons, New York and London, 1905–1906",
+    written: "1832–1865",
+    year: 1832,
+    /* ---------- THE LICENCE, AND WHY THIS EDITION ----------
+       Lincoln died in 1865; Lapsley's edition was published by Putnam's in New York in 1905 (the title page and
+       copyright line of its Volumes One and Two, read off the Internet Archive's scans `writingsofabraha01linc_0`
+       and `writingsofabraha01link`), so it is in the American public domain. English Wikisource has no complete
+       edition: its "Lincoln–Douglas debates of 1858" pages are stubs and Miller's "Life and Works" is a scan with
+       a few pages made (searched, Dec 2026). So the text is Project Gutenberg 3253, David Widger's transcription,
+       which names the set "The Papers and Writings of Abraham Lincoln, Constitutional Edition" in seven volumes.
+       gutenberg.org answered 503 when it was added, so `url` names the same file on PGLAF's mirror.
+       ---------- WHAT IS TAKEN ----------
+       Lincoln's writings only, 1832–1865: Roosevelt's introduction, the introductory note, Schurz's essay and
+       Choate's address before them, and McClure's "Lincoln's Yarns and Stories" after them, are left out (see
+       `extractLincoln`). Lapsley prints only Lincoln's side of the debates of 1858. THE HEADINGS: the transcriber
+       added a subject to some ("FIRST CHILD" over the letter to Speed of 18 May 1843, "TO JOSHUA F. SPEED—ON
+       MARRIAGE", "OPPOSITION TO MOB-RULE" over the Lyceum address); the 1905 printing heads those with the
+       addressee or the occasion alone (checked on the scans above). They are kept, and the front matter says so.
+       THE TRANSCRIBER'S OWN NOTES ("D.W.", twelve) are taken out; two of them, and his note on Lapsley's preface,
+       say what the transcription leaves out or moves, which the front matter repeats. */
+    rights:
+      "Public domain. Abraham Lincoln died in 1865, and this edition of his writings was published in New York in " +
+      "1905, so it is in the public domain in the United States. The text is Project Gutenberg's transcription.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/3253",
+    url: "https://gutenberg.pglaf.org/3/2/5/3253/3253-h/3253-h.htm",
+    layout: "lincoln",
+    keepParas: true,
+    /* THE FRONT MATTER — chapter 0. The facts about the pieces are read off this text (the address to the people of
+       Sangamon County of 9 March 1832, the head of the first speech of Volume III dated June 17, the note of 14
+       April 1865, Lincoln's side of the debates only, the transcriber's headings against the scans); the life, the
+       debates' rules and order and the dates of the speeches are the record's. */
+    about: [
+      "<b>Speeches and Writings</b> is Abraham Lincoln in his own words, from his first appeal to the voters of " +
+        "Sangamon County, Illinois, in March 1832, when he was twenty-three and standing for the state legislature, " +
+        "to a note he wrote on 14 April 1865, the day he was shot. In between are his speeches, his letters to " +
+        "friends, family, generals and strangers, his messages to Congress, his proclamations and his telegrams " +
+        "to his generals. Among them are the address to the Young Men's Lyceum of Springfield on the rule " +
+        "of law, the speech at Peoria of 1854 against the Kansas–Nebraska Act, the <i>house divided</i> speech of " +
+        "1858, the speech at the Cooper Institute in New York of 1860, the farewell to Springfield, both inaugural " +
+        "addresses, the Emancipation Proclamation, the address at Gettysburg and his last public address, on the " +
+        "reconstruction of the South, of 11 April 1865.",
+      "At the centre of the book is the campaign of 1858, when Lincoln, the Republican candidate, challenged " +
+        "<b>Stephen A. Douglas</b> for his seat in the United States Senate. Douglas was the author of the " +
+        "Kansas–Nebraska Act of 1854, which let the settlers of a territory decide for themselves whether to allow " +
+        "slavery. The two men met in seven debates, at Ottawa, Freeport, Jonesboro, Charleston, Galesburg, Quincy " +
+        "and Alton, between August and October; in each, one spoke for an hour, the other replied for an hour and " +
+        "a half, and the first answered for half an hour. Their subject was slavery and whether it should be " +
+        "allowed to spread into the West. The Democrats kept their majority in the Illinois legislature, which " +
+        "returned Douglas to the Senate in January 1859, but the debates were printed across the country and made " +
+        "Lincoln's name. This edition gives only Lincoln's side of them, his speeches and his rejoinders; " +
+        "Douglas's are not printed, though Lincoln answers him point by point.",
+      "Lincoln was born in a log cabin in Hardin County, Kentucky, on 12 February 1809, and grew up on the " +
+        "frontier in Indiana and Illinois with about a year of schooling. He was a storekeeper and a postmaster at " +
+        "New Salem, served four terms in the Illinois legislature, taught himself law and practised it in " +
+        "Springfield, and sat for one term in Congress from 1847 to 1849. The Kansas–Nebraska Act brought him back " +
+        "into politics. He was elected President in November 1860, and before he took office seven Southern states " +
+        "had left the Union; the Civil War began at Fort Sumter in April 1861. He issued the Emancipation " +
+        "Proclamation on 1 January 1863, spoke at the dedication of the soldiers' cemetery at Gettysburg on 19 " +
+        "November 1863 and was elected again in 1864. Five days after the surrender of General Lee's army, on the " +
+        "evening of 14 April 1865, he was shot by John Wilkes Booth at Ford's Theatre in Washington, and he died " +
+        "the next morning.",
+      "The text is the edition of <b>Arthur Brooks Lapsley</b>, <i>The Writings of Abraham Lincoln</i>, " +
+        "published by G. P. Putnam's Sons in 1905, in Project Gutenberg's transcription, which calls it the " +
+        "Constitutional Edition and divides it into seven volumes. Those volumes are the parts of this book. Each " +
+        "section is a year, as Lapsley heads them, except in the third and fourth volumes, the campaign of 1858, " +
+        "where each speech and debate is a section of its own; a year that runs on from one volume into the next " +
+        "is a section in both. Lapsley dates the first speech of the third volume, the <i>house divided</i> " +
+        "speech, June 17; it was given on the evening of 16 June. The words in square brackets are the editors'.",
+      "Each piece stands under its heading as the transcription gives it, in capitals. Some of those headings name " +
+        "a subject — <i>FIRST CHILD</i> over a letter to Joshua Speed, <i>ON MARRIAGE</i> after his name, " +
+        "<i>OPPOSITION TO MOB-RULE</i> over the Lyceum address — and these were added by the transcriber: the " +
+        "1905 printing heads such pieces with the name of the person written to or the occasion alone. The line " +
+        "under a heading is usually the place and date. The transcription has no italics. The transcriber also " +
+        "moved into their places by date the papers Lapsley found too late and printed at the end of his last " +
+        "volume, and, as he says in notes of his own, left out many of Lincoln's routine telegrams of the war years " +
+        "and most of his orders suspending soldiers' death sentences, so this is not quite the whole of Lapsley. " +
+        "Those notes, a dozen comments of the transcriber's on the war, are left out here. Not included: Theodore " +
+        "Roosevelt's introduction, Carl Schurz's essay and Joseph Choate's address on Lincoln, which open the " +
+        "first volume, each volume's contents, and the collection of anecdotes, <i>Lincoln's Yarns and " +
+        "Stories</i>, that the transcription adds at the end.",
+    ],
+    chapterWord: "Section",
+    chapters: LINCOLN_TABS.map((t, i) => i + 1),
+    parts: [1, 2, 3, 4, 5, 6, 7].map((v) => ({
+      n: v, label: "Volume " + ["I", "II", "III", "IV", "V", "VI", "VII"][v - 1],
+      from: LINCOLN_TABS.findIndex((t) => t.vol === v) + 1,
+      to: LINCOLN_TABS.length - LINCOLN_TABS.slice().reverse().findIndex((t) => t.vol === v),
+    })),
+    /* a year, or the head of a speech or debate of 1858 as printed (LINCOLN_TABS) */
+    titleOf: (n) => LINCOLN_TABS[n - 1].title || String(LINCOLN_TABS[n - 1].year),
+    minChars: 1000,
+  },
   "bradford-plymouth-plantation": {
     title: "Of Plymouth Plantation",
     // the manuscript's own head is "Of Plimoth Plantation"; the shelf uses the spelling every reader looks for
@@ -40915,6 +41037,148 @@ function extractBradford(h, BOOK, warn) {
 }
 
 /* ============================================================
+   LAPSLEY'S LINCOLN, ONE GUTENBERG HTML FILE OF SEVEN VOLUMES      (layout: "lincoln")
+   ============================================================
+   Dec 2026, adding Lincoln's Speeches and Writings. Wikisource has no complete transcription of any edition
+   (its Lincoln–Douglas debates of 1858 are stubs), so the text is Project Gutenberg 3253, David Widger's
+   transcription of Arthur Brooks Lapsley's edition (1905), all seven volumes in one UTF-8 file (`url`, cached
+   as `en-page.html`). Neither `pgchapters` nor `bradford` reads it. What it settled, each a quiet failure if
+   missed:
+   · THE FILE HOLDS MORE THAN LINCOLN. Before his writings stand Roosevelt's introduction, an introductory note,
+     Carl Schurz's essay and Joseph Choate's address; after them, McClure's "Lincoln's Yarns and Stories" (1904),
+     which is not Lincoln's and not Lapsley's. The book runs from the `<h2>` "THE WRITINGS OF ABRAHAM LINCOLN,
+     1832-1843" to the `yarns` anchor; both must stand once, or it throws.
+   · EACH LATER VOLUME OPENS WITH ITS OWN TITLE PAGE AND CONTENTS (an `<h1>` "THE PAPERS AND WRITINGS OF ABRAHAM
+     LINCOLN", a table of the seven volumes' links, a list of `toc` paragraphs): cut from that `<h1>` to the next
+     `<h1>`, six of them, counted. The next `<h1>` is the volume's own title, which marks where it starts
+     (`LINCOLN_VOLS`, checked as a run; Volume IV's second title, "THE LINCOLN-DOUGLAS DEBATES II", is dropped).
+   · THE TABS ARE `LINCOLN_TABS`, cut in order at the printed year heads (`<h2>1843</h2>`) or, in Volumes III and
+     IV, at the heads of the speeches and debates; every year head of a volume must be one of its tabs, and
+     nothing but blank furniture may stand before a volume's first cut. The year head goes (the tab names it), as
+     does a debate's head and its date line; Volume III's first speech is headed by a paragraph, not an `<h2>`
+     ("POLITICAL SPEECHES & DEBATES of LINCOLN WITH DOUGLAS … SPEECH AT SPRINGFIELD, JUNE 17, 1858"), dropped.
+   · EVERY PIECE IS AN `<h2>` TITLE AND AN `<h3>`: the title becomes a `bk-head` line; the `<h3>` is whatever the
+     transcriber took for its first line — a date line ("SPRINGFIELD, Aug. 31, 1851"), a subtitle, a salutation,
+     once a whole sentence of the text (Lincoln's last written words) — so it is set as a plain paragraph,
+     never as a head.
+   · THE TRANSCRIBER'S OWN NOTES, twelve brackets signed "D.W." in 1861–1864 ("[But he did! D.W.]"), are his
+     comments, not Lapsley's: taken out, counted. Two of them say he left out many telegrams and most of the
+     suspended executions, and his note to Lapsley's preface that he moved the late-found papers of Lapsley's last
+     volume into date order; the front matter says all three.
+   · `<pre>` BLOCKS (signatures, a table of counties and votes with dot leaders) become paragraphs of lines, the
+     leading spaces gone; a blank line inside one starts a new paragraph.
+   · The file has no notes, no italics and no pictures in this stretch; an `<img>`, a `<table>`, a `<div>` other
+     than the 4em spacer, or text outside every paragraph is reported. Named entities are written as characters
+     (`PG_ENTITIES`); an unknown one is reported. */
+const LINCOLN_VOLS = [null, /^VOLUME II\., 1843-1858$/, /^THE LINCOLN-DOUGLAS DEBATES I$/,
+  /^THE WRITINGS OF ABRAHAM LINCOLN, Volume Four$/, /^THE WRITINGS OF ABRAHAM LINCOLN, Volume Five, 1858-1862$/,
+  /^THE WRITINGS OF A\. LINCOLN, Volume Six, 1862-1863$/, /^THE WRITINGS OF A\. LINCOLN, Volume Seven, 1863-1865$/];
+function extractLincoln(h, BOOK, warn) {
+  const c = { pieces: 0, dates: 0, pres: 0, preParas: 0, frontMatter: 0, breaks: 0, dw: 0 };
+  const ents = (h) => h.replace(/&#(\d+);/g, (w, d) => String.fromCharCode(+d)).replace(/&([a-z]+);/g, (m, e) => {
+    if (e === "amp" || e === "lt" || e === "gt" || e === "quot") return m;
+    if (PG_ENTITIES[e] !== undefined) return PG_ENTITIES[e];
+    warn("an entity the edition uses and this reader does not know: " + m);
+    return m;
+  });
+  const flat = (x) => pgFlat(x.replace(/<br\s*\/?>/g, " ")).replace(/<[^>]+>/g, "").trim();
+  const startRx = /<h2>\s*THE WRITINGS OF ABRAHAM LINCOLN, 1832-1843\s*<\/h2>/g;
+  const starts = h.match(startRx) || [];
+  if (starts.length !== 1) throw new Error("lincoln: the head of Lincoln's writings stands " + starts.length + " time(s), not once");
+  const from = h.search(startRx);
+  const yarns = h.indexOf('<a name="yarns"');
+  if (yarns < 0 || h.indexOf('<a name="yarns"', yarns + 1) >= 0) throw new Error("lincoln: the anchor of the Yarns is not in the file exactly once");
+  /* the anchor stands in a paragraph of its own: cut before that paragraph opens; the entities only now, so the
+     licence's are not reported */
+  let body = ents(h.slice(from, h.lastIndexOf("<p", yarns)));
+  body = body.replace(startRx, "");
+  /* the six later volumes' title pages and contents */
+  body = body.replace(/<h1>\s*THE PAPERS AND WRITINGS OF ABRAHAM LINCOLN\s*<\/h1>[\s\S]*?(?=<h1>)/g, () => { c.frontMatter++; return ""; });
+  if (c.frontMatter !== 6) throw new Error("lincoln: " + c.frontMatter + " volume title page(s) found; six expected");
+  /* the volumes, at their own titles */
+  const h1s = [...body.matchAll(/<h1>([\s\S]*?)<\/h1>/g)].map((m) => ({ at: m.index, end: m.index + m[0].length, t: flat(m[1]) }));
+  const vols = [{ at: 0, end: 0 }];
+  let k = 0;
+  h1s.forEach((x) => {
+    if (x.t === "THE LINCOLN-DOUGLAS DEBATES II") { x.drop = true; return; }
+    k++;
+    if (!LINCOLN_VOLS[k] || !LINCOLN_VOLS[k].test(x.t)) throw new Error("lincoln: volume " + (k + 1) + "'s title reads \"" + x.t + "\"");
+    vols.push(x);
+  });
+  if (vols.length !== 7) throw new Error("lincoln: " + vols.length + " volumes found; seven expected");
+  const out = [];
+  vols.forEach((v, vi) => {
+    const vol = vi + 1;
+    let s = body.slice(v.end, vi + 1 < vols.length ? vols[vi + 1].at : body.length);
+    s = s.replace(/<h1>\s*THE LINCOLN-DOUGLAS DEBATES II\s*<\/h1>/, "");
+    if (/<h1\b/.test(s)) warn("volume " + vol + ": a title this reader does not know");
+    const tabs = LINCOLN_TABS.filter((t) => t.vol === vol);
+    const h2s = [...s.matchAll(/<h2>([\s\S]*?)<\/h2>/g)].map((m) => ({ at: m.index, end: m.index + m[0].length, t: flat(m[1]) }));
+    const years = h2s.filter((x) => /^\d{4}\.?$/.test(x.t));
+    if (tabs[0].year && years.length !== tabs.length)
+      throw new Error("lincoln: volume " + vol + " prints " + years.length + " year head(s) (" + years.map((x) => x.t).join(", ") +
+        "); the tabs list " + tabs.length);
+    if (!tabs[0].year && years.length) throw new Error("lincoln: volume " + vol + " prints a year head, " + years[0].t);
+    let pos = 0;
+    const cuts = tabs.map((t) => {
+      if (t.head === null) {
+        const p = /^(?:\s|<p>\s*(?:<br \/>\s*)*(?:<a [^>]*>\s*(?:<!--[^>]*-->)?\s*<\/a>)?\s*<\/p>|<div style="height: 4em;">\s*(?:<br \/>)*\s*<\/div>)*<p>\s*POLITICAL SPEECHES &amp; DEBATES of LINCOLN WITH DOUGLAS[^<]*SPEECH AT SPRINGFIELD, JUNE 17, 1858\s*<\/p>/.exec(s);
+        if (!p) throw new Error("lincoln: Volume III does not open on its first speech's head");
+        pos = p[0].length;
+        return { t, at: 0, end: pos };
+      }
+      const x = h2s.find((y) => y.at >= pos && (t.year ? y.t.replace(/\.$/, "") === String(t.year) : y.t.startsWith(t.head)));
+      if (!x) throw new Error("lincoln: volume " + vol + ": the head of " + (t.year || t.head) + " is not where it should be");
+      let end = x.end;
+      if (t.drop) {
+        const d = /^\s*<h3>([\s\S]*?)<\/h3>/.exec(s.slice(end));
+        if (!d || flat(d[1]) !== t.drop) throw new Error("lincoln: " + t.title + " is not followed by its date line " + t.drop);
+        end += d[0].length;
+      }
+      pos = end;
+      return { t, at: x.at, end };
+    });
+    const lead = s.slice(0, cuts[0].at).replace(/<p>\s*(?:<br \/>\s*)*(?:<a [^>]*>\s*(?:<!--[^>]*-->)?\s*<\/a>\s*)*(?:<br \/>\s*)*<\/p>|<div style="height: 4em;">\s*(?:<br \/>)*\s*<\/div>|<hr \/>|\s/g, "");
+    if (lead) warn("volume " + vol + ": text before its first tab: " + lead.slice(0, 80));
+    cuts.forEach((cut, i) => {
+      cut.t = Object.assign({}, cut.t, { title: cut.t.title || String(cut.t.year) + " (Volume " + vol + ")" });
+      let x = s.slice(cut.end, i + 1 < cuts.length ? cuts[i + 1].at : s.length);
+      x = x.replace(/<!--[\s\S]*?-->/g, "");
+      x = x.replace(/<div style="height: 4em;">\s*(?:<br \/>)*\s*<\/div>/g, "");
+      x = x.replace(/<hr \/>/g, "");
+      x = x.replace(/<\/?a\b[^>]*>/g, "");
+      x = x.replace(/<h2>([\s\S]*?)<\/h2>/g, (w, t) => { c.pieces++; return "<p>@@HEAD" + flat(t) + "</p>"; });
+      x = x.replace(/<h3>([\s\S]*?)<\/h3>/g, (w, t) => { c.dates++; return "<p>" + flat(t) + "</p>"; });
+      x = x.replace(/<pre xml:space="preserve">([\s\S]*?)<\/pre>/g, (w, t) => {
+        c.pres++;
+        return t.split(/\n[ \t]*\n/).map((b) => b.split("\n").map((l) => l.trim()).filter(Boolean).join("<br>"))
+          .filter(Boolean).map((b) => { c.preParas++; return "<p>" + b + "</p>"; }).join("");
+      });
+      if (/<pre\b/.test(x)) warn(cut.t.title + ": a <pre> this reader does not know");
+      if (/<(?:img|table|div|h[1-6])\b/.test(x)) warn(cut.t.title + ": markup this reader does not know: " + x.match(/<(?:img|table|div|h[1-6])\b[^>]*>/)[0]);
+      x = stripTags(x);
+      x = x.replace(/\s+/g, " ").replace(/\s*<br>\s*/g, "<br>");
+      x = x.replace(/<p>(?:\s|<br>)*/g, "<p>").replace(/(?:\s|<br>)*<\/p>/g, "</p>").replace(/<p><\/p>/g, "");
+      x = x.replace(/\s*(<\/?p\b[^>]*>)\s*/g, "$1");
+      /* the transcriber's own notes, signed "D.W." — his comments on the war, not Lapsley's; counted (twelve) */
+      x = x.replace(/\s*\[[^\[\]]*?\bD\.W\.\]/g, () => { c.dw++; return ""; }).replace(/<p><\/p>/g, "");
+      c.breaks += (x.match(/<br>/g) || []).length;
+      x = x.replace(/<\/p>(?=<)/g, "</p>\n").trim();
+      x = x.replace(/<p>@@HEAD/g, '<p class="bk-head">');
+      if (/@@/.test(x)) warn(cut.t.title + ": a placeholder was left in the text");
+      const loose = x.replace(/<p\b[^>]*>[\s\S]*?<\/p>/g, "").trim();
+      if (loose) warn(cut.t.title + ": text outside every paragraph: " + loose.slice(0, 80));
+      out.push({ n: out.length + 1, vol, html: x, notes: [] });
+    });
+  });
+  if (out.length !== LINCOLN_TABS.length) throw new Error("lincoln: " + out.length + " tabs cut; " + LINCOLN_TABS.length + " listed");
+  if (c.dw !== 12) warn(c.dw + " of the transcriber's notes (\"D.W.\") taken out; twelve expected");
+  const dwLeft = out.filter((t) => /D\. ?W\.\]/.test(t.html)).map((t) => t.n);
+  if (dwLeft.length) warn("a transcriber's note is left in section(s) " + dwLeft.join(", "));
+  return { chapters: out, counts: c };
+}
+
+/* ============================================================
    A SCHOLAR'S CORPUS READ OFF THE SCANS' GLYPH BOXES              (layout: "breasted")
    ============================================================
    Nov 2026, adding James Henry Breasted's Ancient Records of Egypt (Chicago, 1906). Four volumes, some
@@ -44564,6 +44828,31 @@ async function fetchEnglish() {
       " letter line(s) and " + c.sigCells + " signature cell(s) set as paragraphs, " + c.tables + " table(s) kept, " +
       c.side + " marginal figure(s) set in bold, " + c.figures + " figure(s) left out, " + c.pages +
       " printed page mark(s) and " + c.ms + " manuscript page number(s) removed");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
+  /* LAPSLEY'S LINCOLN — one Gutenberg HTML file of seven volumes, cut at its year heads; see the block above
+     extractLincoln. */
+  if (BOOK.layout === "lincoln") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-page.html");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else {
+      raw = new TextDecoder(BOOK.charset || "utf-8").decode(await fetchBuffer(BOOK.url));
+      fs.mkdirSync(CACHE, { recursive: true });
+      fs.writeFileSync(cf, raw);
+    }
+    const g = correctGot(extractLincoln(raw.replace(/\r\n?/g, "\n"), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " tabs, " + c.pieces + " piece heads, " + c.dates + " first line(s) set as paragraphs, " +
+      c.pres + " preformatted block(s) set as " + c.preParas + " paragraph(s), " + c.breaks + " line break(s) kept; " +
+      c.frontMatter + " volume title page(s) left out, " + c.dw + " transcriber's note(s) taken out");
     g.chapters.forEach((ch) => {
       if (ch.n < FROM || ch.n > TO) return;
       if (ch.html.length < (BOOK.minChars || 200))
