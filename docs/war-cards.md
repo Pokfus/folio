@@ -725,3 +725,35 @@ collections, Gaugamela, Waterloo, Borodino, Poltava, Stalingrad ×3, Kursk ×2, 
 Yorktown, the American Civil War, the Vietnam War, the Gulf War, Okinawa, the Mexican–American War). The other 521
 carry no overview yet and keep their Troops rows; they are to be written in batches, each figure checked.
 
+
+### Glossary links, share bars, flags and citations (2026-12-03)
+
+> "Make it so that the newly added overview section on battle and war cards, the terms are gloss linked. Also add a
+> balance of power between the troop counts and casualty counts of both sides … a horizontal bar showing which portion
+> of the total was held or suffered by each side. Add small flags in front of the names of the states. Ensure you add
+> source citations for the information in the tables."
+
+- **Glossary links**: `linkOverviewGloss` runs from `processAbstract`, ONE `autoLinkGlossary` pass per cell. A pass
+  links a term at its first occurrence only, so one pass over the whole table would link "Germany" on the left and
+  leave it plain on the right. `ov.glossOff` lists the keys a namesake would wrongly reach from that table alone, and
+  only the table obeys it: Wellington the city for the Duke, `Operation_Bagration` for Pyotr Bagration, the scholar
+  Varro for the consul, and York, Gloucester, Nassau and Omaha the modern towns. **After writing an overview, read its
+  links** (each `.ttip` text → `data-k`); twelve cards needed a `glossOff`.
+- **Share bars**: a Troops or a Casualties row is followed by a bar across both columns, drawn from `side.troopsN` /
+  `side.casualtiesN`, each side's share in per cent. The number is a range's midpoint. **It is null, and no bar is
+  drawn, when either side's figure is Unknown or the two count different things**: Normandy's day against the whole
+  campaign, 148 American dead against every Iraqi soldier killed, Herodotus's millions against a modern estimate. Two
+  ancient figures by the SAME writer (Herodotus's 192 and 6,400, Polybius's 70,000 and 5,700) are compared.
+- **Flags**: `ov.flags[state] = { src, credit }`, a period flag off Wikimedia Commons (public domain, CC BY or
+  CC BY-SA only, each checked through the Commons API). It is enlargeable like `.av-flag`, and its viewer carries the
+  credit. A state with no flag in the modern sense has none: the poleis, Persia, Carthage, Rome, Macedon, groups of
+  allies, and the Duchy of Warsaw, whose only image is a 2024 drawing of a standard. The flag is the one in use at the
+  date (the US star count, Great Britain before 1801, the 1935–45 German flag as Wikipedia's infoboxes show it).
+- **Citations**: `side.cite[k]` and `ov.cite.ended|consequences` are lists of source numbers in the card's own
+  `sources`, drawn as empty `sup.fn` markers that `wireFootnotes` numbers with the Background's. A source the table
+  needed and the card lacked was appended (`newSources` in `set-overview.js`). Every figure was checked against the
+  source's text, and the check corrected several: Gettysburg's Union strength (c. 94,000–97,000), Thermopylae's Greeks
+  (6,000–7,000), Stalingrad's Soviet strength (c. 1,103,000), Union and Confederate dead (the Park Service's counts),
+  the Mexican army and the Normandy German garrison (Unknown). Never append a second or third entry of a work the card
+  already cites: fold the new chapter into its entry (`check-cards.js` fails a card citing one author three times).
+  The only uncited cells are an "Unknown" (the Normandy and Vietnam troop figures of one side).

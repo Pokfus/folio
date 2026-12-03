@@ -45427,7 +45427,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (Array.isArray(v)) {
         const items = v.filter((x) => String(x || "").trim());
         if (!items.length) return "";
-        if (k === "states") return items.map((x) => '<span class="ov-st">' + ovFlagHTML(flags[x], x) + "<span>" + e(x) + "</span></span>").join("") + cite;
+        // the markers go INSIDE the last state's row: after the rows they stood on a line of their own
+        if (k === "states") return items.map((x, i) => '<span class="ov-st">' + ovFlagHTML(flags[x], x) + "<span>" + e(x) + (i === items.length - 1 ? cite : "") + "</span></span>").join("");
         return items.map(e).join("<br>") + cite;
       }
       return String(v == null ? "" : v).trim() ? e(v) + cite : "";
@@ -45451,9 +45452,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   /* The glossary pass over the Overview, from `enhanceCardBack` beside the Background's and the Think-it-through's.
      One pass per cell (see above); the card's own answer is never linked, as in the Background. */
+  /* `ov.glossOff` lists the glossary keys a namesake would wrongly reach from THIS table only — the Duke of Wellington is
+     not New Zealand's capital, Pyotr Bagration not the 1944 operation, the consul Varro not the scholar. */
   function linkOverviewGloss(container, card, off, scope) {
+    const ov = card && card.overview, own = (ov && Array.isArray(ov.glossOff)) ? ov.glossOff : [];
+    const offAll = (off || []).concat(own);
     container.querySelectorAll(".card-overview .ov-v, .card-overview .ov-name").forEach((el) => {
-      try { autoLinkGlossary(el, card && card.answer, off, scope, card && card.id); } catch (err) {}
+      try { autoLinkGlossary(el, card && card.answer, offAll, scope, card && card.id); } catch (err) {}
     });
   }
   function cardLeadsToHTML(c) {

@@ -20,6 +20,7 @@
      side.troopsN, side.casualtiesN                                              the number a share bar is drawn from
                                                                                  (a range's midpoint; null = no bar)
      ov.cite = { ended: [n], consequences: [n] }
+     ov.glossOff = ["<glossary key>", …]   keys this table must not link (a namesake: Wellington the city, not the Duke)
      ov.flags = { "<state as written in states>": { src: "https://upload.wikimedia.org/…", credit: "…" } }
    and an entry may bring `newSources: ["<Chicago citation>", …]`, APPENDED to the card's `sources` before the cite
    numbers are checked (so they continue the list: existing count + 1, + 2 …). Every cite number must name a source.
@@ -100,7 +101,8 @@ function check(id, ov, nSrc) {
       }
     }
   }
-  const extra = Object.keys(ov).filter((k) => !["sides", "ended", "consequences", "cite", "flags", "newSources"].includes(k));
+  const extra = Object.keys(ov).filter((k) => !["sides", "ended", "consequences", "cite", "flags", "newSources", "glossOff"].includes(k));
+  if (ov.glossOff != null && !list(ov.glossOff)) errs.push("glossOff must be a list of glossary keys");
   if (extra.length) errs.push("unknown keys " + extra.join(", "));
   return errs;
 }
@@ -132,6 +134,7 @@ for (const [id, ov] of Object.entries(input)) {
     consequences: ov.consequences.trim(),
   };
   if (ov.cite) { c.overview.cite = {}; for (const k of ["ended", "consequences"]) if (ov.cite[k] && ov.cite[k].length) c.overview.cite[k] = trimList(ov.cite[k]); }
+  if (ov.glossOff && ov.glossOff.length) c.overview.glossOff = ov.glossOff.slice();
   if (ov.flags && Object.keys(ov.flags).length) c.overview.flags = Object.fromEntries(Object.entries(ov.flags).map(([k, f]) => [k, { src: f.src.trim(), credit: f.credit.trim() }]));
   const uncited = [];
   c.overview.sides.forEach((s, i) => { for (const k of ["states", "leaders", "troops", "casualties"]) if (!(s.cite && s.cite[k])) uncited.push("side " + (i + 1) + " " + k); });
