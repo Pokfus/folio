@@ -31181,6 +31181,136 @@ const BOOKS = {
     /* the Preface is about 1,100 characters */
     minChars: 800,
   },
+  "jefferson-notes-virginia": {
+    title: "Notes on the State of Virginia",
+    author: "Thomas Jefferson",
+    /* NO `translator`: written in English. */
+    edition: "Notes on the State of Virginia, a new edition prepared by the author, J. W. Randolph, Richmond, 1853",
+    /* Written in 1781 and enlarged in the winter of 1782 (the Advertisement's own words), printed privately in
+       Paris in 1785 and published in London in 1787. `year` is the earliest year `written` states. */
+    written: "1781–1783",
+    year: 1781,
+    /* ---------- THE LICENCE, AND WHY THIS PRINTING ----------
+       Jefferson died in 1826 and this printing is of 1853: public domain everywhere. English Wikisource has two
+       transcriptions, the "ninth American edition" (Philadelphia, 1802) and Randolph's (Richmond, 1853). The
+       second is taken: it is the one whose pages are complete on the wiki (every Query and Appendix a page of
+       its own, from the scan `Notes on the State of Virginia (1853).djvu`, proofread), and it is the fuller
+       text — the publisher's preface says it was set from the printed copy Jefferson left at his death,
+       carrying his manuscript additions, which his executor Thomas Jefferson Randolph gave him, and it adds
+       the papers on the murder of Logan's family (1797–1800) as Appendix IV.
+       ---------- WHAT IS TAKEN ----------
+       Twenty-nine parts: Jefferson's Advertisement of 1787, the twenty-three Queries, the four Appendices and
+       the "Translations of notes" (an English version of the French, Spanish and Italian passages Jefferson
+       quotes in his notes, which this edition prints at the back). Not taken: the publisher's preface (1853,
+       Randolph's, not Jefferson's — the front matter says what it says), the contents, and the plates, which
+       are pictures. The titles are the edition's own contents page (on the work's Wikisource page), each
+       Query numbered as the text numbers it; the heads above the text — "QUERY I." and the Query's question
+       in capitals — are dropped, the tab naming the part. The 48 tables — see jeffersonPrep. */
+    rights:
+      "Public domain. Thomas Jefferson wrote the Notes on the State of Virginia in 1781–83 and died in 1826, and " +
+      "this edition of them was printed in Richmond in 1853, so it has never been in copyright anywhere since. " +
+      "The text is the proofread Wikisource transcription of that edition.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Notes_on_the_State_of_Virginia_(1853)",
+    /* THE FRONT MATTER — chapter 0. Every quotation in it was found in this text; the dates are the record's
+       (the Advertisement's 1781 and 1782, the Paris printing of 1785, Stockdale's London edition of 1787, the
+       Act for Religious Freedom of 1786, this edition's preface of 1853). */
+    about: [
+      "<b>Notes on the State of Virginia</b> is Thomas Jefferson's only full-length book. In 1780 François " +
+        "Barbé-Marbois, the secretary of the French legation at Philadelphia, sent members of Congress a list of " +
+        "questions about their states — their boundaries, rivers, mountains, plants and animals, people, laws, " +
+        "trade and money. Jefferson, then governor of Virginia, answered them in 1781 and enlarged his answers in " +
+        "the winter that followed, and each of the twenty-three chapters keeps its question as its head: " +
+        "<i>An exact description of the limits and boundaries of the State of Virginia?</i>",
+      "Much of the book is natural history. Jefferson describes the Natural Bridge, <i>the most sublime of " +
+        "Nature's works</i>, and the place where the Potomac breaks through the Blue Ridge, a scene <i>worth a " +
+        "voyage across the Atlantic</i>. Against the French naturalist Buffon, who had argued that animals, and " +
+        "even men, grow smaller and weaker in America, he sets tables of the weights of the quadrupeds of both " +
+        "continents, and he gives the speech of the Mingo leader Logan, whose family had been murdered, as proof " +
+        "that the Indians did not lack eloquence: <i>Who is there to mourn for Logan? Not one.</i>",
+      "The later chapters are about government. Jefferson criticises Virginia's constitution of 1776 for putting " +
+        "every power in the legislature — <i>An elective despotism was not the government we fought for</i> — " +
+        "and argues for freedom of religion: <i>it does me no injury for my neighbor to say there are twenty " +
+        "Gods, or no God. It neither picks my pocket nor breaks my leg.</i> He wants America to remain a country " +
+        "of farmers, because <i>Those who labor in the earth are the chosen people of God</i>. The appendices " +
+        "print the constitution he drafted for Virginia in 1783 and the Act for establishing Religious Freedom, " +
+        "which the Assembly passed in 1786.",
+      "The book is also a record of what Jefferson thought about slavery and race, and these are its most " +
+        "troubling pages. He describes a plan to free the children of enslaved people and send them out of the " +
+        "state, and in the same chapter he advances <i>as a suspicion only</i> that black people are inferior to " +
+        "white — a passage that black writers and abolitionists answered for decades afterwards. Yet he also " +
+        "writes that <i>The whole commerce between master and slave is a perpetual exercise of the most " +
+        "boisterous passions</i>, and he says of slavery: <i>I tremble for my country when I reflect that God is " +
+        "just</i>. Jefferson himself held hundreds of people in slavery all his life.",
+      "He had a few copies printed privately in Paris in 1785, without his name. After a French translation " +
+        "appeared that he disliked, he let the London bookseller John Stockdale publish the English text in 1787, " +
+        "and the short Advertisement dated 27 February 1787 is printed first here. This edition was published in " +
+        "Richmond in 1853 from the printed copy Jefferson kept, with the notes he had added to it by hand. It " +
+        "prints four appendices: observations by Charles Thomson, the Secretary of Congress; the draft " +
+        "constitution; the Act for Religious Freedom; and papers of 1797–1800 on the murder of Logan's family, " +
+        "in which Jefferson answers the charge that he had wrongly blamed Colonel Cresap. Last comes an English " +
+        "version of the French, Spanish and Italian passages quoted in the notes. The tables are kept as tables " +
+        "and the spelling is the edition's. Not included: the publisher's preface, the contents, the map and the " +
+        "plates. The text comes from Wikisource, where it has been proofread against the scan.",
+    ],
+    chapterWord: "Part",
+    chapters: Array.from({ length: 29 }, (_, i) => i + 1),
+    page: (n) => "Notes on the State of Virginia (1853)/" + (n === 1 ? "Advertisement"
+      : n <= 24 ? "Query " + String(n - 1).padStart(2, "0")
+      : n <= 27 ? "Appendix " + (n - 24)
+      : n === 28 ? "Appendix 4/Logan" : "Appendix 4/Translations"),
+    // the edition's contents page, each Query numbered as the text numbers it
+    titleOf: (n) => [null, "Advertisement",
+      "I. Boundaries of Virginia",
+      "II. Rivers",
+      "III. Seaports",
+      "IV. Mountains",
+      "V. Cascades",
+      "VI. Productions, Mineral, Vegetable and Animal",
+      "VII. Climate",
+      "VIII. Population",
+      "IX. Military Force",
+      "X. Marine Force",
+      "XI. Aborigines",
+      "XII. Counties and Towns",
+      "XIII. Constitution",
+      "XIV. Laws",
+      "XV. Colleges, Buildings and Roads",
+      "XVI. Proceedings as to Tories",
+      "XVII. Religion",
+      "XVIII. Manners",
+      "XIX. Manufactures",
+      "XX. Subjects of Commerce",
+      "XXI. Weights, Measures and Money",
+      "XXII. Public Revenue and Expenses",
+      "XXIII. Histories, Memorials and State Papers",
+      "Appendix No. I",
+      "Appendix No. II",
+      "Appendix No. III",
+      "Appendix No. IV. Papers Relative to the Murder of Logan's Family",
+      "Translations of Notes",
+    ][n],
+    // the tables, the braces and the markers in cells — see jeffersonPrep
+    prep: "jefferson",
+    minChars: 90,   // Query III is one sentence: "this query has been answered under the preceding one"
+    /* The printed heads above each part — "QUERY I.", "APPENDIX." and "No. I.", the Advertisement's and the
+       Translations' — go: the tab carries the contents' title. The Query's QUESTION stays (it is the book's
+       structure: Marbois's question, then Jefferson's answer), set as a head line rather than a quotation by
+       the last row of `reFixes`. Appendix II's and III's headnotes, Jefferson's words on what follows, stay. */
+    dropHeads: [/^QUERY\s+[IVXL]+\.$/, /^ADVERTISEMENT\.$/, /^APPENDIX\.$/,
+      /^No\. [IV]+\.$/, /^RELATIVE TO THE MURDER OF LOGAN'S FAMILY\.$/, /^TRANSLATIONS OF FRENCH, SPANISH AND ITALIAN NOTES\.$/],
+    reFixes: [
+      /* The transcription's blank lines, under every head and between the scan's pages: an empty paragraph,
+         and a <br> opening a paragraph. */
+      [/<p><br><\/p>\n?/g, "", "an empty paragraph: the transcription's blank line"],
+      [/<p><br>\n/g, "<p>", "a <br> opening a paragraph: the transcription's blank line"],
+      // (a row's replacement is literal, so the block is opened and closed by two rows, as Darwin's arguments are)
+      [/^<blockquote>\s*<p>(?=[A-Z][^<]*\?(?:<sup class="fn"[^>]*><\/sup>)?<\/p>\s*<\/blockquote>)/g, '<p class="bk-head">',
+       "each Query's question: open it as a head line, not a quotation"],
+      [/(?<=^<p class="bk-head">[^<]*\?(?:<sup class="fn"[^>]*><\/sup>)?)<\/p>\s*<\/blockquote>\s*/g, "</p>\n",
+       "each Query's question: close it"],
+    ],
+  },
 };
 
 /* ---------- args ---------- */
@@ -34667,6 +34797,185 @@ function painePrep(h, warn) {
     return "<p>" + TREATY_TABLE + (TREATY_STASH.length - 1) + "@@</p>";
   });
   if (finis || tables) console.log("  paine: " + finis + " FINIS dropped, " + tables + " table(s) kept");
+  return h;
+}
+/* ---------- `prep: "jefferson"` — the tables of the Notes on the State of Virginia (Dec 2026) ----------
+   Run on the RAW page, like `painePrep`. Randolph's edition of 1853 sets 48 tables over sixteen of its pages —
+   Buffon's weights of the quadrupeds beside Jefferson's, the distances down the Ohio, the census, the militia
+   by county, the climate, the Indian nations, the exports, the coins, the revenue — and stripTags unwraps
+   each into a loose run of words and figures, one to a line, every column lost, without throwing. So:
+   · A TABLE OF SEVERAL COLUMNS is rebuilt as a `bk-table` (the treaty's class) through the treaty's stash,
+     put back after cleanBody. **Wikisource sets column groups side by side as tables inside cells** (the
+     climate's four groups of columns, Buffon's Europe beside America), and kept nested they do not line up
+     row for row, so a row made only of nested tables is zipped into the outer table (`grid`); a small nested
+     table beside ordinary cells (the militia's region spanning its counties, a stack of names under one
+     brace in Query XI) becomes lines in its cell; only Query XI's long list stays a table in a cell.
+     `colspan` and `rowspan` are kept; a row with nothing in any cell (the printed rules) goes, unless a
+     cell of it spans rows.
+   · A TABLE OF ONE COLUMN is lines, not data — the verse Jefferson quotes (Homer twice, with Pope's
+     version), the birds of Query VI, the scale of crimes and punishments of Query XIV, a signature — so
+     it becomes a quotation block, one line to a `<br>`, its empty lines dropped.
+   · THE BRACES are MathML (a tall "{" or "}" joining two rows, 51 of them): typography, not text. Each
+     goes, after a check that it holds nothing but a brace and spaces — anything else is reported.
+   · A FOOTNOTE MARKER INSIDE A CELL is resolved here, by the same note ids cleanBody uses, since cleanBody
+     never sees the cell (Query VI's birds, Query XIII's table of the districts, the exports of Query XX).
+   Counted on every run (`JEFF`). Gated per book. */
+const JEFF = { tables: 0, zipped: 0, spacers: 0, flattened: 0, stacked: 0, nested: 0, lines: 0, braces: 0, markers: 0 };
+function jeffersonPrep(h, warn) {
+  h = h.replace(/<math\b[\s\S]*?<\/math>/g, (m) => {
+    const t = m.replace(/<annotation[\s\S]*?<\/annotation>/g, "").replace(/<[^>]+>/g, "")
+      .replace(/&#160;|&nbsp;|\u00a0|&#8203;/g, "").replace(/\s+/g, "");
+    if (!/^[{}]*$/.test(t)) warn("a formula that is not a brace was dropped: " + t);
+    JEFF.braces++;
+    return "";
+  });
+  const ids = notesOf(h).ids;
+  // a cell's text: inline markup only, the markers resolved; a nested table stands as a placeholder
+  const inline = (c) => treatyInline(c
+    .replace(/<style[\s\S]*?<\/style>/g, "")
+    .replace(/<span><span class="pagenum[\s\S]*?<\/span><\/span><\/span>/g, "")
+    .replace(/<sup id="cite[^"]*" class="reference">\s*<a href="#([^"]*)"[\s\S]*?<\/sup>/g, (m, tgt) => {
+      const k = ids.indexOf(tgt.replace(/&#95;/g, "_"));
+      if (k < 0) { warn("a table's footnote marker points at no note: " + tgt); return ""; }
+      JEFF.markers++;
+      return "\u0006" + (k + 1) + "\u0007";
+    })
+    .replace(/<span class="wst-gap[^"]*"[^>]*><\/span>/g, " "))
+    .replace(/\u0006(\d+)\u0007/g, '<sup class="fn" data-fn="$1"></sup>')
+    // the en- and em-space padding that aligned a figure in print: at a cell's ends it only lets a narrow
+    // column break the line before the figure
+    .replace(/^(?:&#819[45];|&#160;|\s)+|(?:&#819[45];|&#160;|\s)+$/g, "");
+  // depth-aware: the top-level elements `tag` in `s`, as [start, end) pairs
+  const tops = (s, tag) => {
+    const rx = new RegExp("<(/?)" + tag + "\\b[^>]*>|<(/?)table\\b[^>]*>", "g");
+    const out = []; let d = 0, start = -1, m;
+    while ((m = rx.exec(s))) {
+      const isTable = m[2] !== undefined && tag !== "table";
+      if (isTable) { d += m[2] ? -1 : 1; continue; }
+      if (!m[1]) { if (d === 0) start = m.index; d++; }
+      else { d--; if (d === 0 && start >= 0) { out.push([start, m.index + m[0].length]); start = -1; } }
+    }
+    return out;
+  };
+  const body = (el) => el.slice(el.indexOf(">") + 1, el.lastIndexOf("<"));
+  const rowsOf = (t) => tops(body(t), "tr").map(([a, b]) => body(t).slice(a, b))
+    .map((tr) => tops(body(tr), "td").map(([a, b]) => body(tr).slice(a, b)));
+  /* A table as rows of cells ({ span, html, rows: the number of rows it spans }), its printed rules gone.
+     A row made of nothing but nested tables is a set of column groups set side by side, so their rows are
+     ZIPPED into rows of the outer table, each group padded to its own width (`zipped`). A nested table that
+     shares its row with ordinary cells is a label or a stack of names in a cell that spans rows: up to
+     twelve rows it becomes that cell's lines (`flattened`); a longer one stays a table in the cell. */
+  const cellOf = (td) => {
+    const attrs = td.slice(0, td.indexOf(">"));
+    const num = (k) => +((attrs.match(new RegExp("\\b" + k + '="(\\d+)"')) || [0, 1])[1]);
+    return { cs: num("colspan"), rs: num("rowspan"), inner: body(td) };
+  };
+  const width = (rows) => Math.max(0, ...rows.map((r) => r.reduce((w, c) => w + c.cs, 0)));
+  const blank = (c) => !c.html.replace(/&#8194;|&#8195;|&#160;|&nbsp;|\s/g, "");
+  // a group's spacer columns (the winds' alternate empty cells): a column blank in every row of a plain grid
+  const dropBlankCols = (g) => {
+    if (!g.length || g.some((r) => r.length !== g[0].length || r.some((c) => c.cs !== 1 || c.rs !== 1))) return g;
+    const keep = g[0].map((_, j) => g.some((r) => !blank(r[j])));
+    JEFF.spacers += keep.filter((k) => !k).length;
+    return g.map((r) => r.filter((_, j) => keep[j]));
+  };
+  const grid = (t) => {
+    let out = [], ws = null;
+    for (const r of rowsOf(t)) {
+      const cells = r.map(cellOf);
+      const kids = cells.map((c) => tops(c.inner, "table"));
+      const onlyTables = cells.length > 1 && cells.every((c, i) => kids[i].length === 1 &&
+        !inline(c.inner.slice(0, kids[i][0][0]) + c.inner.slice(kids[i][0][1])));
+      if (onlyTables) {
+        JEFF.zipped++;
+        const groups = cells.map((c, i) => dropBlankCols(grid(c.inner.slice(kids[i][0][0], kids[i][0][1]))));
+        ws = groups.map(width);
+        const n = Math.max(...groups.map((g) => g.length));
+        for (let k = 0; k < n; k++) {
+          const row = groups.flatMap((g, i) => {
+            const gr = g[k] || [];
+            const pad = ws[i] - gr.reduce((w, c) => w + c.cs, 0);
+            return gr.concat(Array.from({ length: Math.max(0, pad) }, () => ({ cs: 1, rs: 1, html: "" })));
+          });
+          row.zipped = true;
+          out.push(row);
+        }
+        continue;
+      }
+      out.push(cells.map((c, i) => {
+        if (!kids[i].length) return { cs: c.cs, rs: c.rs, html: inline(c.inner) };
+        let html = "", at = 0;
+        for (const [a, b] of kids[i]) {
+          const pre = inline(c.inner.slice(at, a));
+          const g = grid(c.inner.slice(a, b));
+          let part;
+          if (g.length <= 12) {
+            JEFF.flattened++;
+            part = g.map((row) => row.map((x) => x.html).filter(Boolean).join(" ")).filter(Boolean).join("<br>");
+            // a label the scan sets one word to a line, down a tall cell (the militia's regions): a phrase, told by a
+            // lower-case word from a stack of names or figures (Query XI's), which stays a stack
+            const segs = part.split("<br>");
+            if (segs.length >= 4 && segs.every((x) => !/\s/.test(x.replace(/<[^>]+>/g, ""))) &&
+              segs.some((x) => /^[a-z]/.test(x.replace(/<[^>]+>/g, "")))) { JEFF.stacked++; part = segs.join(" "); }
+          } else { JEFF.nested++; part = render(g); }
+          html += (pre ? pre + "<br>" : "") + part;
+          at = b;
+        }
+        const post = inline(c.inner.slice(at));
+        if (post) html += "<br>" + post;
+        return { cs: c.cs, rs: c.rs, html };
+      }));
+    }
+    /* THE PRINTED RULES: a row with nothing in it goes, and a cell above that spanned it spans one row fewer,
+       or it reaches down into the next row of data (the climate's head did, the first trial). */
+    out.forEach((r, k) => r.forEach((c) => { c.top = k; }));
+    const kept = [];
+    out.forEach((r, k) => {
+      if (r.some((c) => !blank(c) || c.rs > 1)) { kept.push(r); return; }
+      for (const q of out.slice(0, k)) for (const c of q) if (c.rs > 1 && c.top + c.rs - 1 >= k) c.rs--;
+    });
+    out = kept;
+    /* A HEAD OVER ZIPPED GROUPS spans the columns its outer column became: walked with the rowspans, so a
+       cell's outer column is known, then widened to the sum of those groups' widths. */
+    if (ws) {
+      const occ = [];
+      out.forEach((r, k) => {
+        if (r.zipped) return;
+        let col = 0;
+        for (const c of r) {
+          while ((occ[k] || [])[col]) col++;
+          for (let y = k; y < k + c.rs; y++) for (let x = col; x < col + c.cs; x++) (occ[y] = occ[y] || [])[x] = 1;
+          let w = 0;
+          for (let x = col; x < col + c.cs; x++) w += ws[x] || 1;
+          col += c.cs;
+          c.cs = w;
+        }
+      });
+    }
+    return out;
+  };
+  const render = (g) => "<table>" + g.map((r) => "<tr>" + r.map((c) =>
+    "<td" + (c.cs > 1 ? ' colspan="' + c.cs + '"' : "") + (c.rs > 1 ? ' rowspan="' + c.rs + '"' : "") + ">" +
+    c.html + "</td>").join("") + "</tr>").join("") + "</table>";
+  const build = (t) => render(grid(t));
+  const spots = tops(h, "table");
+  for (let i = spots.length - 1; i >= 0; i--) {
+    const [a, b] = spots[i], t = h.slice(a, b);
+    const rows = rowsOf(t);
+    let out;
+    if (!/<table\b/.test(body(t)) && rows.every((r) => r.length <= 1)) {
+      const lines = rows.map((r) => (r[0] ? inline(body(r[0])) : "")).filter(Boolean);
+      JEFF.lines++;
+      out = lines.length ? "<blockquote><p>" + lines.join("<br>") + "</p></blockquote>" : "";
+    } else {
+      JEFF.tables++;
+      out = '<div class="bk-table">' + build(t) + "</div>";
+    }
+    if (/<(?!\/?(?:table|tr|td|br|i|b|sup|blockquote|p|div)\b)[a-z]/i.test(out)) warn("a table kept markup jeffersonPrep does not know");
+    if (!out) { h = h.slice(0, a) + h.slice(b); continue; }
+    TREATY_STASH.push(out);
+    h = h.slice(0, a) + "<p>" + TREATY_TABLE + (TREATY_STASH.length - 1) + "@@</p>" + h.slice(b);
+  }
   return h;
 }
 /* ---------- EBBINGHAUS: tables, formulas and the numbered sections of Memory (Nov 2026) ----------
@@ -52549,6 +52858,7 @@ async function fetchEnglish() {
     if (BOOK.prep === "kant") h = kantPrep(h, warn);
     if (BOOK.prep === "euclid") h = euclidPrep(h, warn);
     if (BOOK.prep === "paine") h = painePrep(h, warn);
+    if (BOOK.prep === "jefferson") h = jeffersonPrep(h, warn);
     if (BOOK.prep === "federalist") h = federalistPrep(h, warn);
     if (BOOK.prep === "cotus") h = cotusPrep(h, n, warn);
     if (BOOK.prep === "rights") h = rightsPrep(h, warn);
@@ -52617,7 +52927,7 @@ async function fetchEnglish() {
       const multi = pageNames.length > 1;
       html = cleanBody(h, got.ids, BOOK, multi ? (m) => { if (!/^no section numbers found/.test(m)) warn(m); } : warn);
       // the tables painePrep stashed, put back after the tag stripper, which keeps no table tags
-      if (BOOK.prep === "paine") html = html.replace(/<p>\s*@@TVT(\d+)@@\s*<\/p>/g, (m, k) => TREATY_STASH[+k]);
+      if (BOOK.prep === "paine" || BOOK.prep === "jefferson") html = html.replace(/<p>\s*@@TVT(\d+)@@\s*<\/p>/g, (m, k) => TREATY_STASH[+k]);
       if (BOOK.prep === "ebbinghaus") html = ebbinghausFinish(html);
       if (BOOK.prep === "capital") html = capitalFinish(html, warn);
       if (keep) html = pruneNotes(html, keep);
@@ -53160,6 +53470,7 @@ function writeEnglish(chapters, warnings) {
     }
   }
   if (BOOK.prep === "ebbinghaus") console.log("  ebbinghaus: " + JSON.stringify(EBB));
+  if (BOOK.prep === "jefferson") console.log("  jefferson: " + JSON.stringify(JEFF));
   if (BOOK.prep === "capital") console.log("  capital: " + JSON.stringify(CAPITAL));
   if (BOOK.prep === "nietzsche" && !NIETZSCHE.marks) console.log("  nietzsche: every page read from cache (the numbers were read when it was filled)");
   else if (BOOK.prep === "nietzsche") {

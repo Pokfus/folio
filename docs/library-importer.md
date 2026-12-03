@@ -4012,3 +4012,25 @@ life-plus-seventy limit (2034), as the Art of War's does. What it needed:
 `dropScores` counts only on a fetch: a cached run re-applies `fixes`/`reFixes`, not `cleanBody`. Re-run after touching:
 `node .claude/fetch-book.js dubois-souls-of-black-folk --force` (16 fetches), check 16 sections, "18 bar(s) of music
 dropped, the words of 3 kept", every refix applied, "18 of 18 emendation(s) fired" and the lock's digest.
+
+## `prep: "jefferson"` — a scanned edition's tables, nested and side by side (Dec 2026, Notes on the State of Virginia)
+
+`jeffersonPrep`, run on the raw page like `painePrep`, its tables put back through the treaty's stash after cleanBody.
+Randolph's 1853 edition sets 48 tables over sixteen pages, and Wikisource lays many of them out as **tables inside
+cells**. Kept nested they did not line up row for row (the climate table, first trial), so `grid` rebuilds each one:
+- **A row made only of nested tables** is a set of column groups side by side (the climate's four, Buffon's Europe
+  beside America): their rows are **zipped** into the outer table, each group padded to its own width, a group's
+  blank spacer columns dropped, and a head cell over the groups widened to the columns its outer column became
+  (walked with the rowspans).
+- **A small nested table beside ordinary cells** (≤ 12 rows: a region label spanning its counties, a stack of names
+  under one brace) becomes lines in its cell; a run of one-word lines with a lower-case word among them is a
+  vertically set label and becomes a phrase. Query XI's long list stays a table in a cell.
+- **A one-column table** (quoted verse, the list of birds, the scale of punishments) is a quotation block of lines.
+- **An empty row** (a printed rule) goes, and a cell above that spanned it spans one row fewer.
+- **MathML** here is only tall braces joining rows: dropped, after a check that it holds nothing else.
+- A cell's en/em-space alignment padding is trimmed at its ends (a narrow column broke the line before the figure);
+  a footnote marker in a cell is resolved by cleanBody's note ids.
+
+Counted on every run (`JEFF`). Re-run after touching: `node .claude/fetch-book.js jefferson-notes-virginia --force
+--skip-original` (29 fetches) and check `jefferson: {"tables":34,"zipped":2,"spacers":8,"flattened":45,"stacked":4,
+"nested":1,"lines":10,"braces":56,"markers":9}`.
