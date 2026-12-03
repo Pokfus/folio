@@ -1,5 +1,5 @@
 {
- "about": "Commons files already LOOKED AT for a card and rejected, by the picture rounds of PRs #902, #905, #912 and the round after them (Dec 2026). A later round skips these files for that card; a different file for the card may still be tried. Lead images of earlier rounds are included where the file name was known. Not part of the site.",
+ "about": "Commons files already LOOKED AT for a card and rejected, by the picture rounds of PRs #902, #905, #912, #919, #923 and the round after them (Dec 2026). A later round skips these files for that card; a different file for the card may still be tried. Lead images of earlier rounds are included where the file name was known. Not part of the site.",
  "rejected": {
   "astro-094": [
    "NASA-14114-HubbleSpaceTelescope-DebrisDisks-20140424.jpg",
@@ -68,6 +68,9 @@
   "in-001": [
    "Karakoram Kohistan Ladakh Gangdese Belt.jpg",
    "The Blue Marble, AS17-148-22727.jpg"
+  ],
+  "in-012": [
+   "Rakhigarhi Harappan civilization.jpg"
   ],
   "in-022": [
    "Mohenjo-daro Priesterkönig.jpeg",
@@ -237,6 +240,9 @@
    "Partida de Vasco da Gama Para a Índia (Roque Gameiro, Quadros da História de Portugal, 1917).png",
    "Pillar of Vasco da Gama.jpg"
   ],
+  "in-395": [
+   "AMH-6577-KB Bird's eye view of the city of Goa.jpg"
+  ],
   "jp-044": [
    "Kinai-and-Kyushu-Yamataikoku-RA.png"
   ],
@@ -343,8 +349,14 @@
    "Serbian Double Eagle Serb Dynasty Nemanjic Ljubostinja monastery.png",
    "Serbian Double Eagle Serb Dynasty Nemanjic Žiča monastery.png"
   ],
+  "ru-215": [
+   "Facial Chronicle - b.22, p. 202.gif"
+  ],
   "ru-244": [
    "RU COA Lyapunow IV, 16.png"
+  ],
+  "ru-268": [
+   "Osada Liahovich 1660.jpg"
   ],
   "ru-282": [
    "Capture of Azov 1696.png"
@@ -361,12 +373,27 @@
    "Дом-музей Емельяна Пугачева - panoramio (12).jpg",
    "Перов Суд Пугачева (ГИМ).jpg"
   ],
+  "ru-396": [
+   "Gulistan-Treaty.jpg"
+  ],
+  "ru-432": [
+   "January Suchodolski - Akhaltsikhe siege.jpg"
+  ],
+  "ru-435": [
+   "B pokrovsky kazn 1849.jpg"
+  ],
   "ru-510": [
    "May Laws (1898).jpg"
   ],
   "ru-513": [
    "St. Petersburg academy.jpg",
    "Подпись Гапона (transparent).png"
+  ],
+  "ru-555": [
+   "Manifestation of war veterans and invalids in Petrograd on Apr 17 1917 against Lenin arrival.jpg"
+  ],
+  "ru-609": [
+   "Fires in Bukhara 1920.jpg"
   ],
   "ru-648": [
    "NKVD Order No. 00447.jpg"
@@ -444,6 +471,9 @@
    "Flessen drank.jpg",
    "UkrainianVodkaStill.jpg"
   ],
+  "ru-902": [
+   "I. Nivinskiy - Women, Go into Cooperatives (1918) 2.jpeg"
+  ],
   "ru-904": [
    "Дом Ялового 016.JPG",
    "Orenburg, Orenburg Oblast, Russia - panoramio.jpg",
@@ -504,6 +534,15 @@
   "us-550": [
    "An address - setting forth the declaration of the immediate causes which induce and justify the secession of Mississippi from the Federal Union and the ordinance of secession (IA addresssettingfo01miss).pdf"
   ],
+  "us-563": [
+   "Scott-anaconda.jpg"
+  ],
+  "us-569": [
+   "Second Battle of Bull Run.jpg"
+  ],
+  "us-573": [
+   "Schlacht bei Chancellorsville 2.jpg"
+  ],
   "us-581": [
    "New orleans 1862.jpg"
   ],
@@ -520,6 +559,12 @@
    "The Firehouse (5555968332).jpg",
    "Gullah basket.JPG",
    "Wooden rice mortar 3.jpg"
+  ],
+  "us-697": [
+   "8 HOUR DAY SIGNS LOC hec.07566.tif"
+  ],
+  "us-712": [
+   "EMIGRATION COM. LCCN2016856543.jpg"
   ],
   "us-729": [
    "Bernmobiel 655 (cropped).JPG",
@@ -538,11 +583,29 @@
    "2022-07-31 12 16 28 View west along Interstate 76 (Pennsylvania Turnpike Philadelphia Extension) just west of Exit 320 in Charlestown Township, Chester County, Pennsylvania.jpg",
    "Interstate 5 in the Central Valley.jpg"
   ],
+  "us-932": [
+   "Tonkingunboats.jpg"
+  ],
+  "us-945": [
+   "My Lai massacre woman and children.jpg"
+  ],
+  "us-948": [
+   "Helicopter evacuation of Saigon atop 22 Gia Long Street.webp"
+  ],
   "ww2-411": [
    "IJA, Battle of Changsha, China, September 1939.jpg"
   ],
+  "ww2-753": [
+   "Sobibor extermination camp view, summer 1943 (retouched).jpg"
+  ],
   "ww2-770": [
    "Dworzec Gdański i płonące getto 1943.jpg"
+  ],
+  "ww2-801": [
+   "Japanese atrocities. Philippines, China, Burma, Japan - NARA - 292598.jpg"
+  ],
+  "ww2-808": [
+   "01941 Opfer des NKWD im Hof des Geheimpolizeigefängnisses von Lemberg am 06.07.1941.jpg"
   ],
   "ww2-833": [
    "Romanian ration-card for bread, 1989.jpg",
@@ -569,6 +632,12 @@
    "Bdg Wilenska6 4 01-2014.jpg",
    "Castillo Imperial, Poznan, Polonia, 2014-09-18, DD 47.jpg",
    "Cyclometer4.png"
+  ],
+  "ww2-912": [
+   "Trinity shot color.jpg"
+  ],
+  "ww2-955": [
+   "The Allied Reoccupation of French Indo-china SE6914.jpg"
   ],
   "ww2-999": [
    "Milk can used to store documents.JPG"

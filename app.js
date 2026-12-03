@@ -12534,6 +12534,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        the tightest of the sixteen light papers, the highest of any swatch here, and 1.3–1.8 on the
        dark ones as every one of them does. Keyed by id, the documents being anonymous. */
     "book-of-documents": "#0F4503",
+    /* Dec 2026, adding the Classic of Filial Piety: the Xunzi row's sweep (RGB cube at a step of 3, L 12.3–47.8,
+       chroma 18–85, 4.5:1 on all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76
+       distance from the 131 inks in this table. This indigo stands 11.7 from Jerome, 12.0 from Dante and 12.1 from
+       Snorri, none of them read beside a Chinese classic, and reads 6.47:1 on the tightest light paper. Keyed by id,
+       the book being anonymous. */
+    "classic-of-filial-piety": "#3F3378",
     /* AND HERE THE BAND WAS WIDENED, which the Book of Documents' row said the next book would have
        to do — measured, and its warning was exactly right. Inside the shelf's own lightness and
        chroma band (L 24.8–47.8, C 18.3–64.1) a sweep of the whole RGB cube turns up NOTHING that
@@ -13688,11 +13694,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (Gandhi, Douglass, Lincoln, Paine, Tocqueville, Locke, Stowe, Jacobs, Sinclair, Riis, Stanton, Grant): this
      brick brown stands 12.2 from its nearest, Rousseau, 19.1 from Riis, 23.1 from Sinclair, and reads 4.52:1. */
   "Henry David Thoreau": "#8A4E45",
+  /* Dec 2026, adding Legge's Faxian: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest
+     light paper, #CBC9BF), maximising the CIE76 distance from the 131 inks here. THE EURIPIDES TEST: held 19 or more
+     from the Chinese, Indian and travel books read beside it (Marco Polo, Ibn Battuta, Megasthenes, Ashoka, Mencius,
+     the Xunzi, the Mozi and the rest): this deep crimson stands 11.4 from its nearest, Adam Smith (not read beside
+     Faxian), 22.8 from the nearest companion, and reads 5.53:1. */
+  "Faxian": "#90004B",
+  /* Dec 2026, adding the Tao Te Ching: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest
+     light paper, #CBC9BF), maximising the CIE76 distance from the 131 inks above. THE EURIPIDES TEST: held 19 or more from
+     the Chinese books read beside it (Confucius, Mencius, Xunzi, Mozi, Sun Tzu, Lu Yu, the Documents, the Rites, the
+     Poetry): this deep indigo stands 11.7 from its nearest, Jerome, 29.7 from Mozi, 53.7 from Mencius, and reads 6.47:1. */
+  "Laozi": "#3F3378",
+  /* Dec 2026, adding the Dream of the Red Chamber: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on
+     #DAD8CF and #CBC9BF), maximising the CIE76 distance from the 134 inks above (the indigo first taken, #3A2E77, was 4
+     from Laozi's, placed the same day). THE EURIPIDES TEST: held 19 or more from the Chinese books read beside it (Wu
+     Cheng'en, Luo Guanzhong, Faxian, Laozi, Confucius, Sun Tzu, Mencius, Xunzi, Mozi): this deep wine stands 10.8 from
+     its nearest, Sophocles, 19.4 from the nearest companion, and reads 5.57:1. */
+  "Cao Xueqin": "#7E293D",
+  /* Dec 2026, adding the Liezi: the Xunzi's sweep (a cube at a step of 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css, maximising the CIE76 distance from the 135 inks in
+     this table; the indigo first taken, #3F3378, was Laozi's own, placed the same day). THE EURIPIDES TEST: held 19 or
+     more from the Chinese books it is read beside (Confucius, Mencius, the Xunzi, the Mozi, Sun Tzu, Laozi, Faxian, Cao
+     Xueqin, the Classic of Poetry, the Documents, the Rites, Lu Yu, Journey to the West, the Three Kingdoms), the best is
+     this deep plum, 10.9 from Polybius, 11.0 from the King James Bible and 11.1 from Euripides, none read beside it; its
+     nearest Chinese ink is Laozi's at 19.4, Wu Cheng'en's 24.1. It reads 7.24:1 on the tightest light paper. */
+  "Liezi": "#5A1569",
   /* Dec 2026, adding the Zhuangzi: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest
-     light paper, #CBC9BF), maximising the CIE76 distance from the 131 inks here. This deep indigo stands 11.7 from its
-     nearest, Jerome, 26.1 from Luo Guanzhong, 29.7 from Mozi, 53.7 from Mencius, 63.7 from Confucius, 88.6 from Xunzi,
-     and reads 6.47:1. */
-  "Zhuangzi": "#3F3378",
+     light paper, #CBC9BF), maximising the CIE76 distance from the 136 inks above (the indigo first taken, #3F3378, was
+     Laozi's, placed the same day). THE EURIPIDES TEST: held 19 or more from the Chinese books read beside it (Laozi,
+     the Liezi, Confucius, Mencius, the Xunzi, the Mozi, Sun Tzu, Faxian, Cao Xueqin, Wu Cheng'en, Luo Guanzhong): this
+     dark olive stands 11.3 from its nearest, Frederick Douglass, 34.4 from the nearest companion, Confucius, 88.6 from
+     Laozi, and reads 5.67:1. */
+  "Zhuangzi": "#334E00",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -15067,6 +15100,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ],
     },
     {
+      id: "tao-te-ching",
+      title: "Tao Te Ching",
+      subtitle: "The Tâo Teh King",
+      author: "Laozi",
+      /* Tradition puts Laozi in the 6th century BCE; the book took its received shape over the 4th and 3rd (the
+         Guodian slips, c. 300 BCE, carry parts of it). `year` is the early end of the span the prose states. */
+      written: "c. 4th–3rd century BCE",
+      year: -400,
+      added: "2026-12-03",
+      tradition: "China",
+      form: "Philosophy",
+      translator: "James Legge",
+      edition: "The Sacred Books of the East, Vol. XXXIX: The Texts of Tâoism, Part I, Clarendon Press, Oxford, 1891",
+      // Legge published in 1891 and died in 1897; see .claude/fetch-book.js for the text and why not Wikisource's
+      rights:
+        "Public domain worldwide. James Legge published this translation at Oxford in 1891 — before 1931, so its " +
+        "United States copyright has expired — and he died in 1897, so it is out of copyright wherever the term runs " +
+        "for the author's life plus seventy or even a hundred years. The Chinese text is well over two thousand years " +
+        "old. (The modern translations by Arthur Waley, 1934, and D. C. Lau, 1963, are still in copyright in many " +
+        "countries and are not used here.)",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/216",
+      chapterWord: "Chapter",
+      // the whole work: eighty-one chapters in two Parts, come down entire
+      count: 81,
+      total: 81,
+      parts: [
+        { n: 1, label: "Part I", note: "37 chapters · the Dao jing" },
+        { n: 2, label: "Part II", note: "44 chapters · the De jing" },
+      ],
+    },
+    {
       id: "machiavelli-prince",
       title: "The Prince",
       subtitle: "Il Principe",
@@ -15696,6 +15761,34 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 4, label: "The Books of Shang", note: "17 documents" },
         { n: 5, label: "The Books of Kâu", note: "32 documents" },
       ],
+    },
+    {
+      id: "classic-of-filial-piety",
+      title: "The Classic of Filial Piety",
+      subtitle: "The Hsiao King",
+      author: "Unknown",
+      /* Credited by tradition to Confucius, to Zengzi or to their school; that is a tradition, not a fact.
+         `written` is the span usually given for its composition, and `year` its early end. */
+      written: "c. 4th–3rd century BCE",
+      year: -400,
+      tradition: "China",
+      form: "Philosophy",
+      translator: "James Legge",
+      edition:
+        "The Sacred Books of the East, Vol. III: The Sacred Books of China, Part I, " +
+        "Clarendon Press, Oxford, 1879",
+      rights:
+        "Public domain worldwide. James Legge published this translation in 1879 — before 1929, so " +
+        "its United States copyright has expired — and he died in 1897, so it is out of copyright " +
+        "wherever the term runs for the author's life plus seventy or even a hundred years. The " +
+        "Chinese classic itself is ancient and is in the public domain everywhere.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_3/The_Hsiao",
+      /* THE WHOLE OF IT: the eighteen chapters of the received text as Xuanzong published it in 722, so
+         `count` and `total` are equal. No `origLang` — the book ships in English only. */
+      chapterWord: "Chapter",
+      count: 18,
+      total: 18,
     },
     {
       id: "book-of-rites",
@@ -16974,6 +17067,47 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          three movements a reader may have met elsewhere — Monkey's origin, Tripitaka's, and the
          pilgrimage — are not this edition's divisions, and putting them on the bar would be composing
          an apparatus, which is what the Aeneid's row declines to do for its own two halves. */
+    },
+    {
+      id: "dream-of-the-red-chamber",
+      title: "Dream of the Red Chamber",
+      subtitle: "紅樓夢",
+      author: "Cao Xueqin",
+      /* The first eighty chapters are Cao's; he died in 1763 or 1764 with the novel unfinished, and Cheng Weiyuan
+         and Gao E printed it complete in 120 chapters in 1791. Joly's fifty-six all fall inside Cao's eighty. */
+      written: "c. 1740s–1763, first printed 1791",
+      year: 1740,
+      tradition: "China",
+      form: "Tales and fiction",
+      translator: "H. Bencraft Joly",
+      edition: "Kelly & Walsh, Hongkong, 1892–",
+      /* Joly lived 1857–1898 (Wikidata, from the Library of Congress authority); HathiTrust's record 100513909
+         reads "Hongkong, Kelly & Walsh, 1892-". The year of Book II was not verified and is not stated.
+         See .claude/fetch-book.js. */
+      rights:
+        "Public domain. The novel is a Chinese work of the eighteenth century. The only modern layer is the " +
+        "translation: H. Bencraft Joly published it with Kelly & Walsh in Hongkong from 1892 and lived from " +
+        "1857 to 1898, so it is public domain in the United States, where the term for a work published " +
+        "before 1929 has expired, and out of copyright wherever the term is the translator's life plus " +
+        "seventy years or plus a hundred. The title pages, Joly's short preface and the errata lists are " +
+        "not reproduced; what is taken is the fifty-six chapters. (The complete English translations, " +
+        "David Hawkes and John Minford's of 1973–1986 and Gladys Yang and Yang Xianyi's of 1978–1980, are " +
+        "still in copyright and are not used.)",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/9603",
+      origLang: "zh",
+      origName: "Chinese",
+      /* THE CHAPTER IS THE PAIRING UNIT: the Chinese is the 1791 Cheng Jia printing (程甲本), whose chapter titles
+         Joly's arguments translate (chapters 17 and 18 included, where the manuscripts divide differently), so the
+         two columns pair chapter by chapter, one marker each side. */
+      chapterWord: "Chapter",
+      count: 56,
+      /* 56 of the novel's 120 chapters: Joly stopped after his second volume and no third appeared. */
+      total: 120,
+      parts: [
+        { n: 1, label: "Book I", from: 1, to: 24 },
+        { n: 2, label: "Book II", from: 25, to: 56 },
+      ],
     },
     {
       id: "three-kingdoms",
@@ -18448,6 +18582,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Section",
       count: 15,
       total: 15,
+      /* the edition's one illustration, the folding diagram of divergence, back in chapter IV (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of all 15 sections (every `.ttip`,
          93 keys, Nov 2026). NAMESAKES: Darwin's Pallas is Peter Simon Pallas the naturalist, not Mark Antony's
          freedman; his Philippi is the naturalist R. A. Philippi, not the Macedonian city; the Silla of Caracas
@@ -19804,6 +19941,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       glossOff: ["Shu_(Egyptian_god)", "Yuan_dynasty", "Sui_dynasty", "Zhuang_people", "Middle_Kingdom_of_Egypt", "Michigan"],
     },
     {
+      id: "liezi",
+      title: "Liezi",
+      subtitle: "Taoist Teachings from the Book of Lieh Tzŭ",
+      author: "Liezi",
+      /* Disputed: Giles puts Lie Yukou shortly before 398 BCE; the received text is Zhang Zhan's edition of about
+         370 CE. `year` is the early end, the shelf's rule. See .claude/fetch-book.js. */
+      written: "c. 4th century BCE – c. 370 CE",
+      year: -400,
+      added: "2026-12-03",
+      tradition: "China",
+      form: "Philosophy",
+      translator: "Lionel Giles",
+      edition: "Taoist Teachings from the Book of Lieh Tzŭ, The Wisdom of the East Series, John Murray, London, 1912",
+      /* US public domain (published 1912); Giles d. 1958, so life plus seventy runs to 2028 — stated. */
+      rights:
+        "Public domain in the United States: Lionel Giles's translation was published in London in 1912. Giles died " +
+        "in 1958, so where copyright lasts for the author's life plus seventy years it remains in copyright until the " +
+        "end of 2028. The Chinese work is at least sixteen centuries old. The text is read off three scans of the 1912 " +
+        "printing. Giles's introduction is not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/taoistteachingsf00lieh",
+      /* NOT WIKISOURCE'S TEXT, which rewords Giles in some 270 places: read off three scans of the 1912 printing by the
+         `ocrvote` layout, his notes lifted from the small type. NO `origLang`: no Chinese text is shipped. Giles's seven
+         Books, his selection from the work's eight (he left out the seventh, on Yang Zhu, so his Book VII is the work's
+         eighth). */
+      chapterWord: "Book",
+      count: 7,
+      total: 7,
+    },
+    {
       id: "zhuangzi",
       title: "Zhuangzi",
       subtitle: "The Writings of Kwang-dze",
@@ -20646,6 +20813,34 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Part",
       count: 29,
       total: 29,
+    },
+    {
+      id: "faxian-buddhistic-kingdoms",
+      title: "A Record of Buddhistic Kingdoms",
+      subtitle: "Being an Account by the Chinese Monk Fâ-Hien of His Travels in India and Ceylon (A.D. 399–414) in Search of the Buddhist Books of Discipline",
+      author: "Faxian",
+      /* The closing envoy dates the writer's meeting with Faxian to the year Keah-yin, "the twelfth year of E-he":
+         414 and 416, which Legge's note says disagree. `year` is the earliest year `written` states. */
+      written: "c. 414–416 CE",
+      year: 414,
+      added: "2026-12-03",
+      tradition: "China",
+      form: "Travel and memoir",
+      translator: "James Legge",
+      edition: "A Record of Buddhistic Kingdoms, translated and annotated with a Corean recension of the Chinese text by James Legge, Clarendon Press, Oxford, 1886",
+      /* No limit to state: published in 1886, its translator dead since 1897. Gutenberg's ebook 2124; Wikisource has
+         only Giles's translation (1877). See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Faxian wrote this record in the early fifth century, and James Legge published " +
+        "his translation at Oxford in 1886 and died in 1897, so it has never been in copyright anywhere since. The " +
+        "text is Project Gutenberg's transcription of that edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/2124",
+      /* NO `origLang`: the Chinese text the edition prints at the back is not in the transcription, nor are the
+         Chinese characters of Legge's notes (each marked "[Chinese]"). Forty chapters under Legge's titles. */
+      chapterWord: "Chapter",
+      count: 40,
+      total: 40,
     },
   ];
   const BOOK_BY_ID = {};
@@ -34306,12 +34501,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        read as the parent of the siblings that may join it. */
     { label: "The Arts", slot: "collection-list-arts" },
     /* THERE IS NO "Special" SECTION (Oct 2026, on request: "put the three special collections in the shared
-       decks section … remove the special collections section entirely"). The courses — Gateway to Global Affairs
-       (Politics: East Asia and The EU as an External Power were removed on 2026-12-03) — are filed "Special" in COLLECTION_SECTION
-       below, which is what keeps them out of History and gives the daily-study list its mark for them, and
+       decks section … remove the special collections section entirely"). The courses —
+       Politics: East Asia, The EU as an External Power and Gateway to Global Affairs — were all removed on 2026-12-03; a
+       course would be filed "Special" in COLLECTION_SECTION below, which is what keeps them out of History and gives the daily-study list its mark for them, and
        the Collections page draws them at the head of the Shared decks section (`specialCollections`). */
   ];
-  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts", gga: "Special" };
+  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts" };
   const sectionOf = (id) => COLLECTION_SECTION[id] || COLLECTION_SECTIONS[0].label;
   /* WHAT KIND OF CARDS ARE IN HERE — one mark per SECTION, for the daily-study list (Sep 2026, on
      request: "in the active decks section, instead of their golden collection icons on the left, they
@@ -35021,14 +35216,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     egypt:    { bg: "#1F6F5C" }, // malachite (Ancient Egypt)
     ww2:      { bg: "#4A4038" }, // dark iron (The Second World War)
     japan:    { bg: "#8A2E5C" }, // kuwazome red-purple (Japan)
-    /* olive (Gateway to Global Affairs, a third course in the Special section) — MEASURED, like every
-       hue above it. Swept in CIELAB (L 36-60, chroma 24-52, every hue angle) against the 39 hues on the
-       shelf (before The EU as an External Power joined it), keeping only candidates whose contrast against white stays inside the shelf's 3.7-10.4 range:
-       the freest region is the dark olive at hue angle 99, which stands 21.2 from its nearest neighbour
-       (Mesopotamia) against a TIGHTEST EXISTING PAIR of 4.0 (Mesopotamia against Russia's geography). It
-       reads 7.5:1 against white. The runner-up, a pink at 3.9:1, sat at the bottom of that range. It is
-       also the olive branch, which a course in diplomacy can carry. NOT looked at on a screen yet. */
-    gga:      { bg: "#5C5600" },
     /* muted plum (Psychology) — MEASURED, like every hue above it. Swept in CIELAB against all eighteen
        hues on the shelf inside its own band (L 28-55, chroma 7-62), the freest region of the whole wheel
        is the mauve/plum quadrant; the peak candidate stands 30.1 from its nearest neighbour against a
@@ -35665,7 +35852,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        shelf's band (L 28–55, chroma 7–62, 4.5:1 against white), the magenta band's standing rejection kept and the
        greens left out. Its first sweep chose a deep wine (#85063D), which Amharic's parallel sweep also chose; re-swept
        at the merge against all 72 other hues: a dark ochre, 14.6 from its nearest neighbour (World History's sepia),
-       14.6 from Gateway to Global Affairs and Palaeontology; 4.8:1 against white. Not a flag colour. */
+       14.6 from Palaeontology; 4.8:1 against white. Not a flag colour. */
     "lang-norwegian":  { bg: "#896F23" }, // measured ochre
     /* FINNISH (Nov 2026) was not named a colour, so it was MEASURED as Hebrew was: swept in CIELAB inside the
        shelf's band (L 28–55, chroma 7–62, 4.5:1 against white), the magenta band's standing rejection kept and the
@@ -35786,7 +35973,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "geo-us": "2026-08-15", "geo-world": "2026-08-28", psych: "2026-08-28", "geo-china": "2026-08-29",
     ww2: "2026-09-05", bio: "2026-09-05", "col-42": "2026-09-05", korea: "2026-09-06", "col-41": "2026-09-06",
     japan: "2026-09-06", art: "2026-09-06", "geo-russia": "2026-09-14", egypt: "2026-09-18",
-    flags: "2026-09-18", gga: "2026-10-10", "geo-india": "2026-10-30", "geo-states": "2026-11-19",
+    flags: "2026-09-18", "geo-india": "2026-10-30", "geo-states": "2026-11-19",
   };
   function fmtYmd(s) {
     const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || ""));
@@ -43329,13 +43516,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      so add-card.js, add-sources.js, source-audit.js and drop-candidates.js cannot disagree with the Edit
      page about what a given card's bar is. */
   const SRC_TARGET_BY_DIFFICULTY = { 1: 9, 2: 8, 3: 7, 4: 6, 5: 5 };
-  /* A COURSE COLLECTION CAN BE HELD TO A LOWER BAR (Oct 2026, on request). Gateway to Global Affairs is a
-     private study deck for one university course, and its owner asked that its cards rest on the course's own
-     slides and readings only. Those are a handful of works, cited at different slides and pages, so the tiered
-     bar (up to 9 outside works per card) cannot be met honestly and would be met by padding. A card whose id
-     starts with a key here is measured against that number instead; `.claude/src-target.js` slices this
-     literal out of the file too, so the helpers and the Edit page agree. */
-  const SRC_TARGET_BY_PREFIX = { "gga-": 2 };
+  /* A COURSE COLLECTION CAN BE HELD TO A LOWER BAR (Oct 2026, on request): a card whose id starts with a key
+     here is measured against that number instead of the tiered bar; `.claude/src-target.js` slices this literal
+     out of the file too, so the helpers and the Edit page agree. Its one entry was Gateway to Global Affairs
+     (`gga-`: 2), removed on 2026-12-03, so the table is empty and kept for the next course. */
+  const SRC_TARGET_BY_PREFIX = {};
   function srcTargetFor(c) {
     const id = c && typeof c.id === "string" ? c.id : "";
     for (const p in SRC_TARGET_BY_PREFIX) if (id.indexOf(p) === 0) return SRC_TARGET_BY_PREFIX[p];
