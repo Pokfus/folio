@@ -1439,6 +1439,15 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   Bound between pp. 306 and 307, mid-word, 635 characters into the paragraph of Thoreau's survey ("As I was desirous
   to recover the long lost bottom"), so it follows the paragraph before. Its title is lettered inside the frame, so
   label and caption are empty; no `pageWidth`.
+  *The Descent of Man* (Darwin, Dec 2026; 23 of its 78 figures — Figs. 29–31 and 33–36 in chapter XII, 63–78 in
+  XVII and XVIII). Only these 23 Commons files are cut from the 1875 Appleton scan Wikisource proofreads; the
+  transcription shows the rest from the German and Swedish translations' scans and a later A. L. Burt reprint, which
+  are not the edition's page, so they are left out and the front matter says which figures are here. Each file was
+  found on its scan page by template matching, which also gave its printed share of the measure: one book-level
+  `pageWidth` (1,400) fits all fifteen measurable figures within 3 %, and files cut wider than it are held to the
+  measure. Figs. 72–76 follow one paragraph (the block of four steps back past an empty line the chapter repeats);
+  Fig. 63 stands where the transcription splits a printed paragraph mid-sentence, Fig. 71 in one it holds as a loose
+  paragraph and a bare run — both measured on the printed paragraph. Labels and captions are the printed ones.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.

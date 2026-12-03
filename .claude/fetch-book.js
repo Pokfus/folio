@@ -25988,8 +25988,11 @@ const BOOKS = {
         "Darwin's own summary of its contents, printed under the chapter heading, and the italic lines inside " +
         "a chapter are its printed heads. Passages the edition sets in smaller type, such as the supplement on " +
         "the numbers of the two sexes in chapter VIII, are given as ordinary paragraphs. His footnotes are kept " +
-        "under each chapter. The book's seventy-eight figures are not reproduced, so where Darwin writes " +
-        "<i>see fig. 65</i> there is no picture to see. Not included: the title page, the contents and the index.",
+        "under each chapter. Twenty-three of the book's seventy-eight figures, figs. 29–31 and 33–36 in chapter " +
+        "XII and figs. 63–78 in chapters XVII and XVIII, stand where the 1875 printing set them, with their printed " +
+        "captions, from scans of it on Wikimedia Commons. The others are not reproduced, since no scan of this " +
+        "printing's page is to be had for them, so where Darwin writes <i>see fig. 12</i> there is no picture to " +
+        "see. Not included: the title page, the contents and the index.",
     ],
     chapterWord: "Section",
     chapters: Array.from({ length: 22 }, (_, i) => i + 1),
@@ -26023,7 +26026,9 @@ const BOOKS = {
     /* THE TEXT'S OWN FIGURES AND TABLES. `dropFreedImg` takes 69 of the 78 woodcuts with their captions; the
        rows below are the nine set some other way (an unexpanded template, a caption typed into the paragraph,
        a legend of lettered parts), each read in its place, and the two tables, which the tag strip flattens
-       into a column of loose figures. Each table keeps every word and figure, in the printed order. */
+       into a column of loose figures. Each table keeps every word and figure, in the printed order. 23 of the
+       woodcuts, those Commons has from this scan, are put back BESIDE the text (Dec 2026,
+       .claude/book-figures.json and books/figures/<id>.js), and the front matter says which. */
     fixes: [
       ["projects</p>\n<p><i>a</i>. Fore-brain, cerebral hemispheres, &amp;c.<br>\n<i>b</i>. Mid-brain, corpora quadrigemina.<br>\n<i>c</i>. Hind-brain, cerebellum, medulla oblongata.<br>\n<i>d</i>. Eye.<br>\n<i>e</i>. Ear.<br>\n<i>f</i>. First visceral arch.</p>\n<p><i>g</i>. Second visceral arch.<br>\nH. Vertebral columns and muscles process of development.<br></p>\n<i>i</i>. Anterior\n} extremities\nK. Posterior\n<p>L. Tail or os coccyx.</p>\nlike", "projects like", "I: the legend of fig. 1 (the embryos), set mid-sentence where the woodcut stood"],
       ["<p>{{centerFig 28 Head of female salmon.}}</p>", "", "XII: fig. 28's caption, an unexpanded template in the transcription"],
