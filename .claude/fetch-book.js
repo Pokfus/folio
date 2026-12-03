@@ -23981,7 +23981,9 @@ const BOOKS = {
         "title. The italic lines that open each chapter are Darwin's own summary of its contents, " +
         "printed under the chapter heading; the italic words that open some paragraphs are his " +
         "headings within the chapter. The book's one illustration, the folding diagram of branching " +
-        "descent described in chapter IV, is not reproduced here. Not included: the title page with " +
+        "descent described in chapter IV, stands before the paragraph that introduces it, near where the " +
+        "1859 binder was told to set it, facing page 117, from a scan on Wikimedia Commons; the plate " +
+        "bears no title. Not included: the title page with " +
         "its two epigraphs (from William Whewell and Francis Bacon), the contents and the index.",
     ],
     chapterWord: "Section",
@@ -24021,9 +24023,9 @@ const BOOKS = {
       /* THE ONE ILLUSTRATION. Darwin's folding diagram of divergence (the binder's instruction: "to front
          page 117") is transcribed as a picture and a bracketed caption that stand in the middle of a
          sentence on p. 116–117, and the transcription closes and reopens its page wrapper around it, which
-         breaks a second sentence on p. 117–118. The Library sets no pictures (as the Classic of Tea's
-         utensils), so the caption goes and both sentences are joined as printed; the front matter says the
-         diagram is not reproduced. */
+         breaks a second sentence on p. 117–118. A picture is never set inside the text, so the caption goes
+         and both sentences are joined as printed; the diagram itself is put back BESIDE the text (Dec 2026,
+         .claude/book-figures.json and books/figures/<id>.js), and the front matter says where it stands. */
       [/in the second chapter,<\/p>\s*<blockquote>\s*<p>\[DIAGRAM OF DIVERGENCE OF TAXA\]<\/p>\s*<\/blockquote> that on an average/g,
        "in the second chapter, that on an average", "IV: the diagram's caption, mid-sentence on p. 116–117"],
       [/worthy of record in a systematic work\.\n<p>The intervals between/g,

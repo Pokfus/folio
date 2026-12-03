@@ -296,6 +296,46 @@ Snorra Edda and Völsunga saga, and two are the halves of Svipdagsmál, which Be
 chapter. **The poems themselves pair.** That caveat was never the reason not to do this; the orthography
 and the licence are.
 
+### D. The Chunqiu with the Zuo zhuan (Legge, 1872) — ASKED FOR, NOT ADDED (Dec 2026)
+
+**Asked for (2026-12-03):** *"Add The Chunqiu with the Zuo zhuan (Legge, 1872) to the Library."* Checked,
+reported, and the owner chose to record the gap rather than import (options offered: the Chunqiu's
+entries alone off voted OCR, the full book, or this record). **The licence is not the problem**: Legge
+published *The Chinese Classics*, vol. V (Hong Kong: Lane, Crawford & Co., 1872) and died in 1897. **The
+problem is the source.** Each of these was fetched on 2026-12-03:
+
+- **English Wikisource has no transcription of the text.** Mainspace `The Chinese Classics/Volume 5/The
+  Ch'un Ts'ew` is a header and two transcluded scan pages. Its subpages are the Preface and parts of the
+  Prolegomena (I/i–v, I/Appendix I, III, IV/ii) and nothing else. The two scan indexes,
+  `Index:Ch'un Ts'ew Pt I.pdf` (Progress `OCR`) and `Index:Ch'un Ts'ew Pt II.pdf` (Progress `C`), are both
+  `Transclusion=no`, and only 138 `Page:` pages exist across the two. That is the Vol. IV position §B
+  records again.
+- **ctext is out** for §B's two reasons: its terms forbid automatic download, and its English carries an
+  unnamed adaptation layer. **Chinese Wikisource** has the Chinese for a facing column, but no English: 《春秋經》, and 《春秋左氏傳》 with one page per duke (隱公 … 哀公).
+- **The Internet Archive has scans with OCR**: Part 1 as `chineseclassics51legg` (Princeton, 588 leaves),
+  `10982082bsb` (BSB, labelled "5,1", 1872), `in.ernet.dli.2015.105392`, `in.ernet.dli.2015.60723` and
+  `in.gov.ignca.28605`; Part 2 as `chineseclassics52legg` (542 leaves). Only one Part 2 witness was found
+  (`10982080bsb` is vol. IV, part 1). The `_djvu.txt` of `chineseclassics51legg` is the measure. The
+  English of the Classic, set as short numbered entries under the Chinese, reads with a slip a line
+  ("tlie", "liis", "Clioo" for Choo, "Chling" for Ch'ing). The Chinese, both the Classic's and the Zuo
+  text set in vertical columns, comes out as scrambled characters in the wrong order. The notes run in two
+  columns with Chinese characters inside the English.
+- **Legge did not translate the Zuo zhuan as a running text**, and that applies to any route. His note on
+  the title (vol. V, p. 3) says he printed all of Zuo's Chinese after each year. Zuo's comments are
+  "embodied … with my own notes". His narratives are "translated entire", but they too stand in the
+  small-type notes, the ones with no event in the Classic marked and set in brackets. So "the Zuo zhuan in
+  English" means lifting Legge's translations out of his own commentary, note by note.
+
+**What a later session could build, in order of cost.** (1) **The Chunqiu alone**: the 12 dukes as
+chapters, Legge's numbered entries voted over the five Part 1 witnesses (`layout: "ocrvote"`, whose
+geometry must first learn a page of three regions). Part 2 has the one witness. Every year's entry
+count would be checked against Chinese Wikisource's 春秋經, which would also give the facing column. That
+is the shape of the Xunzi and the Mozi, and like them it would sit in the shelf's lowest quality class
+(`library-audit.md` §4). (2) **With the Zuo narratives**: (1) plus separating translation from commentary
+over about 900 pages of small-type notes. That is a multi-session job, and a slip on every page would
+remain. **Re-check Wikisource first**: if anyone proofreads and transcludes the two indexes, the book
+becomes an ordinary wiki import.
+
 ---
 
 ## 3. Confirmed still blocked — re-checked, no action
