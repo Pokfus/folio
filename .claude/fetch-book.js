@@ -1569,6 +1569,103 @@ const FEDERALIST_DAWSON = [...Array.from({ length: 76 }, (_, i) => i + 1), 78, 7
 const FEDERALIST_MODERN = FEDERALIST_DAWSON.map((d) =>
   d <= 28 || d >= 78 ? String(d) : d === 29 ? "30" : d === 30 ? "31" : d === 31 ? "32–33" : d === 35 ? "29" : String(d + (d <= 34 ? 2 : 1)));
 
+/* GIBB'S IBN BATTUTA (1929): the printing's own type, read before the vote (`ocr.tokenFix`, see .claude/ocr-vote.js).
+   1. THE st AND ct LIGATURES. Each scan misreads them its own way: the Internet Archive's as a capital St at the head
+      of a word ("Stay", "Still") or é & ¢ € before the t ("moét", "diari&t", "san¢tuaries", "distri€t") or tt
+      ("mutt"); Kerala's as Sl, ft, fl, dl ("Slay", "moft", "mufl", "Condlantine"); the Digital Library of India's as
+      Al, ^, ft, fr ("Alay", "^ill", "diftrift", "frreet"). A token that is not a word is read through every
+      combination of its candidate glyphs and taken only where EXACTLY ONE combination is a word; a capital St, Sl or
+      Al is lowered only mid-sentence (the token before ends no sentence) and only to a word.
+   2. THE ACCENTS on a name's long vowels ("qádí", "Abú"), which the scans read as a 4, an A inside a word, or ii:
+      read as the plain vowel; any other accented vowel the engines produce is stripped. */
+const BATTUTA_LIG = [["ft", ["st", "ct"]], ["fl", ["st"]], ["fr", ["st"]], ["^l", ["st"]], ["^", ["st", "ct"]],
+  ["é", ["s", "c"]], ["&", ["s", "c", "st", "ct"]], ["¢", ["c", "s"]], ["€", ["c", "s"]], ["£", ["s", "st"]], ["tt", ["st"]], ["dl", ["st"]]];
+function battutaToken(t, prev, isWord, lex) {
+  /* 0. A CHAPTER'S DROP CAPITAL, which the first scan alone misreads ("Arter", "Wuewn", "Tue"): left to the vote, the
+     other scans' reading was inserted after the token BEFORE it — the last word of the chapter before. */
+  const DROP = { Arter: "After", Arrer: "After", Wuewn: "When", WuEN: "When", Tur: "The", Tue: "The", Firreen: "Fifteen" };
+  if (!prev && DROP[t]) return DROP[t];
+  if (prev === "I" && t === "terr") return "left";
+  const m = /^([^A-Za-zÀ-ɏ^&¢€£]*)(.*?)([^A-Za-zÀ-ɏ&£]*)$/.exec(t);
+  if (!m || !m[2]) return t;
+  let c = m[2];
+  const word = (w) => /^[A-Za-z’'-]+$/.test(w) && w.split("-").every((p) => !p || isWord(p));
+  /* a word broken at a line end reaches here joined by "-" and a soft hyphen: read the ligature on the joined
+     word, and keep the break (for the engine's dehyphen to judge) unless a ligature was read */
+  const broken = c.includes("-\u00ad"), whole = c.replace(/-\u00ad/g, "");
+  if (broken && !word(whole)) c = whole;
+  if (!word(c)) {
+    // every combination of the candidate glyphs (at most 6 sites)
+    const sites = [];
+    for (let i = 0; i < c.length; i++) for (const [g, alts] of BATTUTA_LIG) if (c.startsWith(g, i)) sites.push({ i, g, alts });
+    if (sites.length && sites.length <= 6) {
+      const got = new Set();
+      const walk = (k, at, acc) => {
+        if (k === sites.length) { const w = acc + c.slice(at); if (word(w)) got.add(w); return; }
+        const s = sites[k];
+        if (s.i < at) return walk(k + 1, at, acc);
+        walk(k + 1, at, acc);                                  // this site read as printed
+        for (const a of s.alts) walk(k + 1, s.i + s.g.length, acc + c.slice(at, s.i) + a);
+      };
+      walk(0, 0, "");
+      got.delete(c);
+      if (got.size === 1) c = [...got][0];
+    }
+  }
+  if (broken && c === whole) c = m[2];
+  // the ligature read as a capital inside a capitalised word ("ConStantinople", "MoSt High", "WeStern")
+  if (/^[A-Z][a-z]+S[tl][a-z]/.test(c)) { const v = c.replace(/(?<=[a-z])S[tl](?=[a-z])/g, "st"); if (word(v) || !word(c)) c = v; }
+  // the ligature read as a capital INSIDE a word ("moSt", "firSl", "manufaCtured", "diSlrift")
+  if (/^[a-z]+[A-Z]/.test(c)) {
+    const low = c.replace(/S[lf](?=[a-z])/g, "st").toLowerCase(), low2 = low.replace(/ft/g, "ct");
+    if (word(low)) c = low; else if (word(low2)) c = low2;
+  }
+  // the article's hyphen lost before a capital ("alMarqab", "azZahir", "Abu’lHasan")
+  c = c.replace(/(^|[’'‘])(al|az|ar|as|an|ad|at|ash|l)(?=[A-Z][a-z])/, "$1$2-");
+  // a capital St / Sl / Al mid-sentence is the ligature at the head of a lower-case word
+  const mid = prev && !/[.!?]["”’)\]]*$/.test(prev) && !/^["“‘(]/.test(m[1]);
+  const cap = /^(St|Sl|Al)([a-z][a-z’']*)$/.exec(c);
+  if (cap && mid && isWord("st" + cap[2]) && !(cap[1] === "Al" && isWord(c))) c = "st" + cap[2];
+  else if (cap && cap[1] !== "St" && !isWord(c) && isWord("st" + cap[2])) c = "St" + cap[2];
+  // the accents
+  if (/[A-Za-z]/.test(c)) {
+    c = c.replace(/A4|4A/g, "a").replace(/(?<=[A-Za-z])4(?=[A-Za-z’']|$)/g, "a").replace(/^4(?=s-)/, "a").replace(/^4(?=[a-z]{2})/, "A")
+      // an italic l read as a slash ("a/-Fadgir", "maha/lla")
+      .replace(/^a\/-/, "al-").replace(/(?<=[a-z])\/(?=[a-z])/g, "l").replace(/(?<=[a-z])A(?=[a-z’']|$)/g, "a").replace(/^([A-Z])A(?=[a-z])/, "$1a");
+    if (/^[A-Z]/.test(c) && /ii/.test(c) && !isWord(c)) c = c.replace(/ii/g, "u");
+    c = c.normalize("NFD").replace(/[̀-ͯ]/g, "").normalize("NFC");
+  }
+  /* 3. AN ACCENT READ AS A CONSONANT (second pass, `lex` = every witness's tokens counted): the DLI's scan reads á
+     as d ("Hijdz", "qddi"), ī as f ("ad-Dfn"), Kerala's ī as l ("Dln"), any of them ū as ii, and now and then ā as e
+     ("Jalel"). Inside a token that is not a word, a d, f or l standing between two consonants, or an ii, becomes the
+     vowel where the scans print that form at least twice; an e only where they print the other form more often. */
+  if (lex && /[A-Za-z]/.test(c) && !word(c)) {
+    const cons = (ch) => !!ch && /[bcdfghjklmnpqrstvwxyz‘’']/i.test(ch);
+    const n = (w) => lex.get(w) || 0;
+    for (let round = 0; round < 3 && !word(c); round++) {
+      let best = null, bn = 0;
+      for (let i = 0; i < c.length; i++) {
+        const ch = c[i];
+        let v = null, need = 2;
+        if (/[dfl]/.test(ch) && i > 0 && cons(c[i - 1]) && (i === c.length - 1 || cons(c[i + 1]))) v = c.slice(0, i) + (ch === "d" ? "a" : "i") + c.slice(i + 1);
+        else if (ch === "d" && i > 0 && cons(c[i - 1]) && i < c.length - 1 && !cons(c[i + 1])) v = c.slice(0, i) + "a" + c.slice(i + 1), need = Math.max(2, n(c) + 1);
+        else if (ch === "i" && c[i + 1] === "i") v = c.slice(0, i) + "u" + c.slice(i + 2);
+        else if (ch === "e" && i > 0 && cons(c[i - 1]) && (i === c.length - 1 || cons(c[i + 1]))) v = c.slice(0, i) + "a" + c.slice(i + 1), need = n(c) + 1;
+        if (v && n(v) >= need && n(v) > bn) { best = v; bn = n(v); }
+      }
+      if (!best) break;
+      c = best;
+    }
+    /* a lower-case term (Gibb sets them in italic: "khdngah", "fitydn", "bdlisht") seldom recurs, so lex cannot vouch
+       for it: a d between two consonants of a lower-case token that is not a word is read as the vowel unsupported —
+       but not after n, r, l or d, where English joins a d to the next consonant ("hundredweights", "a land") */
+    if (/^[a-z]/.test(c) && !word(c)) c = c.replace(/(?<=[bcfghjkmpqstvwxyz])d(?=[bcfghjklmnpqrstvwxyz])/g, "a");
+  }
+  // a raised note figure read as ? after a comma or a stop ("Taashifin,?")
+  // and a note figure read as ^ ™ % _ or \ after a word or its stop ("among^", "Christians.™")
+  return m[1] + c + m[3].replace(/^([,;.:])\?$/, "$1").replace(/[\^™%_\\]+/g, "");
+}
+
 const BOOKS = {
   "seneca-letters": {
     title: "Letters from a Stoic",
@@ -24962,6 +25059,159 @@ const BOOKS = {
         [76, 12], [87, 13], [95, 14], [98, 15], [104, 16], [115, 17], [118, 18], [124, 19], [134, 20], [137, 21],
         [140, 25], [152, 26], [158, 27], [168, 28], [177, 31], [192, 32], [199, 35], [206, 36], [211, 37], [217, 39],
         [229, 46], [239, 47], [247, 48], [260, 49], [274, 50]],
+    },
+  },
+
+  "ibn-battuta-travels": {
+    title: "The Travels of Ibn Battuta",
+    subtitle: "Travels in Asia and Africa, 1325–1354",
+    author: "Ibn Battuta",
+    translator: "H. A. R. Gibb",
+    edition: "Ibn Battuta: Travels in Asia and Africa, 1325–1354, translated and selected by H. A. R. Gibb, The Broadway Travellers, George Routledge & Sons, London, 1929",
+    // Ibn Juzayy's colophon: the dictation was finished on 3 Dhu'l-hijja 756, 9 December 1355 (p. 339 of the printing)
+    written: "1355",
+    year: 1355,
+
+    /* ---------- THE LICENCE, WITH A LIMIT TO STATE ----------
+       Gibb published this selection in London in 1929 (the Broadway Travellers; the title page of the 1963
+       impression reads "First published in this Series 1929", and two of the three scans are copies of 1929), so
+       it entered the United States public domain on 1 January 2025. Sir Hamilton Gibb died in 1971, so on life
+       plus seventy it is in copyright until the end of 2041 — the rights line says so, as Ross's Ethics does.
+       His COMPLETE translation for the Hakluyt Society (1958–1971, finished by C. F. Beckingham, 1994) and the
+       modern selections (Mackintosh-Smith, 2002) are in copyright and must not be used.
+
+       NO TRANSCRIPTION EXISTS (Dec 2026): neither Wikisource nor Gutenberg holds Gibb's 1929 volume. Read by the
+       `ocrvote` layout off THREE archive.org scans of the one setting: the Internet Archive's own copy of the
+       fifth impression (1963, Michigan State's) as the primary, Kerala's copy of 1929 and the Digital Library of
+       India's of 1929. The printing sets st and ct as LIGATURES, which every scan misreads its own way ("Stay",
+       "Slay", "Alay" for stay; "moét", "moft", "mo^" for most; "diftrift", "distri€t" for district), and puts an
+       accent on every long vowel of a name ("qádí", "Abú"), which the scans read as a, A, 4, d or ii. `tokenFix`
+       reads both before the vote: a ligature only where the token is not a word and exactly one reading of its
+       ligatures is; a capital St/Sl/Al only mid-sentence; an accented vowel as the plain one. Gibb's endnotes (pp.
+       341–384), his introduction and the two indexes are not taken; the raised note figures are dropped. */
+    rights:
+      "Public domain in the United States: H. A. R. Gibb published this translation in London in 1929, and " +
+      "works published that year entered the American public domain in 2025. Gibb died in 1971, so where " +
+      "copyright lasts for the author's life plus seventy years it remains in copyright until the end of 2041. " +
+      "Ibn Battuta's Arabic is nearly seven centuries old. Gibb's introduction, notes and indexes are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/travelsinasiaafr0000ibnb",
+
+    about: [
+      "<b>Ibn Battuta</b> — Abu Abdallah Muhammad ibn Battuta, born at Tangier in 1304 into a family of " +
+        "judges of the Berber tribe of the Luwata — set out alone in June 1325, aged twenty-one, to make the " +
+        "Pilgrimage to Mecca. He came home to Morocco twenty-four years later, having travelled through North " +
+        "Africa, Egypt, Syria, Arabia, Iraq and Persia, down the coast of East Africa, across Anatolia and the " +
+        "steppe of the Golden Horde to Constantinople, through Central Asia and Afghanistan to India, where he " +
+        "served the Sultan of Delhi as a judge for some eight years, and on to the Maldives, Ceylon, Bengal, " +
+        "Sumatra and China. After his return he crossed to Granada, and then the Sahara to the empire of Mali. " +
+        "He died in Morocco in 1368 or 1369.",
+      "<b>The book was dictated, not written.</b> At Fez his stories met with disbelief, but the Sultan of " +
+        "Morocco, Abu Inan, had a secretary of his court, Muhammad ibn Juzayy, take them down. Ibn Juzayy " +
+        "finished in December 1355. He added verses and ornate passages of his own, and in places borrowed from " +
+        "the twelfth-century traveller Ibn Jubayr. Where he speaks in his own voice the text says \"Ibn Juzayy " +
+        "adds\", and those passages are kept here. The result is a traveller's memoir more than a geography: a record of the courts, saints, " +
+        "scholars, markets and customs of the Islamic world at its widest extent, and of one generous, devout and " +
+        "restless man who moved through it.",
+      "<b>This is a selection, as Gibb made it.</b> He chose the passages for the Broadway Travellers series " +
+        "and left much of the work out. His two Books and fourteen chapters follow the journeys in order. Book I " +
+        "runs from Tangier through Arabia, Persia, Anatolia, the Golden Horde, Constantinople and Central Asia to " +
+        "the Indus, and Book II from India to the Maldives, China, Granada and Mali. Gibb's own words in square brackets gloss a name or supply a date: Tilimsan " +
+        "[Tlemsen], or 725 [14th June, 1325].",
+      "H. A. R. Gibb (1895–1971) was a Scottish scholar of Arabic, then a lecturer at the School of Oriental " +
+        "Studies in London and later a professor at Oxford and at Harvard. He made this translation afresh from " +
+        "the Arabic text edited by Defrémery and Sanguinetti and published it in 1929. He later began a " +
+        "translation of the whole work for the Hakluyt Society, which was completed after his death.",
+      "<b>How this text was made.</b> No transcription of Gibb's translation exists, so Folio read it off " +
+        "three scans of the printing, comparing their machine readings (OCR) word by word and taking, where they " +
+        "disagree, the reading that is an English word. Every word comes from one of the scans and none is " +
+        "supplied, but a misreading that is itself a real word can survive. The printing marks the long vowels " +
+        "of Arabic names with an accent (qádí, Abú), which the machine readings could not read reliably, so the " +
+        "names are given without them. Gibb's introduction, his notes and the indexes are not included.",
+    ],
+
+    /* WHAT THE VOTE COULD NOT SETTLE (Dec 2026), from book-spell's list and a scan for ligature residue, each read
+       against the three scans: a ligature all of them misread, or misread to two different words. */
+    reFixes: [
+      [/\breft\b/g, "rest", "the st ligature read as ft, which is also a word (all ten are rest)"],
+      [/\bfaft\b|\bfait\b(?= for ten)/g, "fast", "the st ligature; fast and fact are both words"],
+      [/\bcontraft\b/g, "contract", "the ct ligature"],
+      [/\bcleaneft\b/g, "cleanest", "the st ligature"],
+      [/\bpafturages\b/g, "pasturages", "the st ligature"],
+      [/\blarged\b/g, "largest", "the st ligature read as d"],
+      [/\bdistri[@d]/g, "district", "the ct ligature"],
+      [/\bfiril\b/g, "first", "the st ligature read as il"],
+      [/\binjuilice\b/g, "injustice", "the st ligature read as il"],
+      [/\bcuilom\b/g, "custom", "the st ligature read as il"],
+      [/\bseetarians\b/g, "sectarians", "c read as e"],
+      [/\badts\b/g, "acts", "the ct ligature read as dt"],
+      [/\bromenade\b/g, "promenade", "the first letter lost"],
+      [/\bterritiries\b/g, "territories", "o read as i"],
+      [/\bvogayes\b/g, "voyages", "letters transposed in the vote"],
+      [/\bourney\b/g, "journey", "the first letter lost"],
+      [/\boland of riotous\b/g, "a land of riotous", "a space lost (the scans read a land, aland, oland)"],
+      [/\buprig t\b/g, "upright", "a letter lost"],
+      [/\b3ist May\b/g, "31st May", "1 read as i"],
+      [/\bMaidive/g, "Maldive", "l read as i in two scans"],
+      [/\bMilidna\b/g, "Miliana", "the accent read as d"],
+      [/\bSard\b/g, "Sara", "Sará, the Golden Horde's capital: its accented a read as d, which makes a word (sard)"],
+      [/\bFrom Sar I set out\b/g, "From Sara I set out", "the accented a lost; the second scan reads Sara"],
+      [/\ba lately procession\b/g, "a stately procession", "the st ligature read as l; the first scan reads stately"],
+      [/\bcontra¢ted\b/g, "contracted", "the ct ligature: contracted and contrasted are both words (a debt)"],
+      [/\bsafecondu¢t\b/g, "safe-conduct", "the ct ligature in a compound broken at the line"],
+      [/\bfir&amp;(?= door)/g, "first", "the st ligature: first and firs are both words"],
+      [/\bfa&amp;(?= and then)/g, "fast", "the st ligature: fast and fact are both words"],
+      [/ _(?= )/g, "", "a speck read as an underscore"],
+      [/!_/g, "!", "a speck read as an underscore"],
+      [/ \\ (?=branches)/g, " ", "a speck read as a backslash"],
+      [/\[about \^d\.\]/g, "[about 5d.]", "the old-style 5 lost; read off the page image (p. 305)"],
+      [/\bU\^d Mahmud the Lun\b/g, "Usta Mahmud the Luri", "the st ligature and the accent; the first scan reads Usta Mahmid the Luri"],
+      [/\[#\.e\./g, "[i.e.", "i read as #"],
+      [/\bBatt(?:dta|fita|ita)\b/g, "Battuta", "the accent of Battúta read as d, fi or i"],
+      [/\bfun\/ \(/g, "funi (", "the italic i read as a slash; the third scan reads funi"],
+      [/\bqdadi\b/g, "qadi", "the accented a of qádí read as da"],
+      [/\bmithg(?:dd|dl)s\b/g, "mithqals", "q read as g, the accent as d"],
+      [/\bmahallla\b/g, "mahalla", "a doubled l"],
+      [/(\b|’)(al|az|l)(?=[A-Z][a-z])/g, "$1$2-", "the article's hyphen, lost where a line-end break was joined (Abu’l-Hasan, al-Marqab)"],
+      [/\b(under|flag|down)St(and|ones|ream)\b/g, "$1st$2", "the st ligature read as a capital after a line-end break"],
+      [/\bfirSl\b/g, "first", "the st ligature"],
+      [/\binJunctions\b/g, "injunctions", "a capital J inside the word"],
+      [/\btJzbeg\b/g, "Uzbeg", "U read as tJ"],
+      [/\bHarm ar-Rashid\b/g, "Harun ar-Rashid", "the accented u read as m, which makes a word"],
+      [/\bthe Nubo \[Nubians\]/g, "the Nuba [Nubians]", "a read as o"],
+      [/\bKhanBaliq\b/g, "Khan-Baliq", "the hyphen lost at a line end"],
+      [/\bmithgals\b/g, "mithqals", "q read as g"],
+      [/\bgumizz\b/g, "qumizz", "q read as g"],
+      [/\bKhan-Balig\b/g, "Khan-Baliq", "q read as g"],
+      [/\bal-Fagih\b/g, "al-Faqih", "q read as g"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 14 }, (_, i) => i + 1),
+    /* TRANSCRIBED: the contents page (p. v) names Gibb's chapters by their numerals alone, and so does each head;
+       no title is composed for them. */
+    titleOf: (n) => "Chapter " + ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV"][n - 1],
+    parts: [
+      { n: 1, from: 1, to: 5, t: "Book I" },
+      { n: 2, from: 6, to: 14, t: "Book II" },
+    ],
+    minChars: 1500,
+    ocr: {
+      witnesses: [
+        { url: "https://archive.org/download/travelsinasiaafr0000ibnb/travelsinasiaafr0000ibnb_djvu.xml", from: 57, to: 362 },
+        { url: "https://archive.org/download/pli.kerala.rare.27987/pli.kerala.rare.27987_djvu.xml", from: 49, to: 353 },
+        { url: "https://archive.org/download/dli.ernet.16353/16353-Ibn%20Battuta%20Travels%20In%20Asia%20And%20Africa_djvu.xml", from: 53, to: 358 },
+      ],
+      // notSign: Kerala's and the DLI's scans set a line-end hyphen as ¬; caretLig: the DLI's reads a ligature as ^
+      opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^(BOOK|CHAPTER)/i, notSign: true, caretLig: true },
+      // the dictionary knows these, and in this book each is only ever a misreading (Rajah is the month Rajab)
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs", "Rajah"],
+      tokenFix: (t, prev, isWord, lex) => battutaToken(t, prev, isWord, lex),
+      // a rare name one accent misreading from a frequent one of the book takes it (Bijdya → Bijaya, Abii → Abu)
+      subs: [["d", "a"], ["ii", "u"], ["i", "u"], ["f", "i"], ["e", "a"]],
+      // the first witness's leaf on which each chapter opens (BOOK I … CHAPTER XIV)
+      starts: [[57, 1], [96, 2], [124, 3], [141, 4], [189, 5], [205, 6], [236, 7], [263, 8], [283, 9], [294, 10],
+        [304, 11], [323, 12], [333, 13], [339, 14]],
     },
   },
 
