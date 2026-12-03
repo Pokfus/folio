@@ -4864,5 +4864,8 @@
  ],
  "ricardo-principles": [
   {"ch":7,"in":"note","from":"in the followng proportions","to":"in the following proportions","kind":"typo","why":"a letter dropped in the transcription; non-word"}
+ ],
+ "thoreau-civil-disobedience": [
+  {"ch":1,"in":"text","from":"a better goverment. Let","to":"a better government. Let","kind":"typo","why":"a letter dropped by the printer; non-word, 'government' four times in the same sentence"}
  ]
 }
