@@ -40,7 +40,7 @@ window.FOLIO_VERSION = { v: "1.1491", released: "2026-12-03T06:14Z" };
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 24 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 25 new books; battle overviews",
     items: [
       "Sorted by date, the Library now gives <b>every century BCE its own section</b>, as it already did for every century CE.",
       "In the Library, a text whose author is not known now names its author as <b>Unknown</b> rather than Anonymous.",
@@ -67,6 +67,7 @@ window.CHANGELOG = [
       "Charles Darwin's <b>The Voyage of the Beagle</b>, in his revised edition of 1845 with his notes, joins the Library.",
       "Charles Darwin's <b>The Descent of Man</b>, in his revised second edition of 1874, with his notes, joins the Library.",
       "The Library has a new book: <b>The Travels of Ibn Battuta</b>, in H. A. R. Gibb's 1929 selection, read off three scans of the printing.",
+      "The Marquis de Custine's <b>The Empire of the Czar</b>, his journey through Russia in 1839, joins the Library in the English translation of 1843.",
       "Diogenes Laertius's <b>Lives of Eminent Philosophers</b>, in R. D. Hicks's 1925 translation with the Greek beside it, joins the Library.",
       "<b>The Mahabharata</b> is in the Library: Kisari Mohan Ganguli's complete prose translation, all eighteen books and their 2,108 sections, with his notes.",
       "Adam Smith's <b>The Wealth of Nations</b> joins the Library, complete in its five Books, from Nelson's one-volume edition of 1852.",

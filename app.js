@@ -13596,6 +13596,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (the slate first taken here was Stowe's, placed the same day): this dark oxblood stands 11.8 from its nearest and
      reads 7.87:1 on the tightest light paper. */
   "Gregory of Tours": "#571E1B",
+  /* Dec 2026, adding Custine's Empire of the Czar: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 116 inks above
+     (the dusky violet first taken here was too near Stowe's, placed the same day): this dark olive stands 11.6 from its
+     nearest and reads 4.97:1 on the tightest light paper. */
+  "Marquis de Custine": "#5A4E1D",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19574,6 +19579,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       glossOff: ["Muhammad", "Shu_(Egyptian_god)", "Kingdom_of_Judah", "Tin", "Susa", "Plough", "Dara_(Gaya)", "Siwa_Oasis",
         "Rashid", "Mina_(unit)", "Khadija_bint_Khuwaylid", "Five_Mountain_System", "Manorialism", "Peninsula", "Tripoli"],
       glossOffIn: { "Battle_of_Badr": [[2, 14]] },
+    },
+    {
+      id: "custine-empire-of-the-czar",
+      title: "The Empire of the Czar",
+      subtitle: "Observations on the Social, Political, and Religious State and Prospects of Russia",
+      author: "Marquis de Custine",
+      /* the journey of summer 1839 and its letters; published in Paris and London in 1843 */
+      written: "1839–1843",
+      year: 1839,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: the title page says "Translated from the French" and names no one. */
+      edition: "The Empire of the Czar, translated from the French, in three volumes, Longman, Brown, Green, and Longmans, London, 1843",
+      rights:
+        "Public domain. The Marquis de Custine published La Russie en 1839 in Paris in 1843, and this anonymous English " +
+        "translation was printed in London the same year. Custine died in 1857, so the text is out of copyright " +
+        "everywhere. Custine's preface, the translator's preface and the footnotes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/empireofczarorob01custuoft",
+      /* NO TRANSCRIPTION EXISTS: read off three OCRs of each of the three volumes and voted word by word (the `ocrvote`
+         layout with `ocr.volumes`, .claude/ocr-vote.js). The translator's chapters are Custine's letters, I–XXXVII;
+         the tab carries the first topic of each chapter's printed argument. NO `origLang`: the French is not paired. */
+      chapterWord: "Chapter",
+      count: 37,
+      total: 37,
+      parts: [
+        { n: 1, label: "Volume I", note: "Ems, Berlin, the Baltic and St Petersburg" },
+        { n: 2, label: "Volume II", note: "Peterhoff, Petersburg and the road to Moscow" },
+        { n: 3, label: "Volume III", note: "Moscow, the Volga, Nijni-Novgorod and the return" },
+      ],
     },
     {
       id: "bradford-plymouth-plantation",
