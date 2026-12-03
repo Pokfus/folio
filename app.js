@@ -13545,6 +13545,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Polybius, Augustus, Jerome, Augustine, Voltaire, Rousseau, Kant …) — the first pick, a rose, stood 13.0 from
      Tacitus — the best is this deep blue, 11.2 from Herodotus, and reads 5.23:1 on the tightest light paper. */
   "Edward Gibbon": "#0045A8",
+  /* Dec 2026, adding the Kojiki: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all forty-three
+     light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 106 inks above (the
+     mulberry first taken here was Ashoka's, placed the same day): this blue stands 12.5 from its nearest, Luo
+     Guanzhong, and reads 4.52:1 on the tightest light paper. */
+  "Ō no Yasumaro": "#0048CC",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Anonymous" is not an author two books can share. */
@@ -19565,6 +19570,40 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 21,
       total: 21,
+    },
+    {
+      id: "kojiki",
+      title: "Kojiki",
+      subtitle: "Records of Ancient Matters",
+      author: "Ō no Yasumaro",
+      written: "712 CE",
+      year: 712,
+      tradition: "Japan",
+      form: "History",
+      translator: "Basil Hall Chamberlain",
+      edition: "Kojiki, or Records of Ancient Matters, Transactions of the Asiatic Society of Japan, vol. X, supplement, Yokohama, 1882",
+      /* Ō no Yasumaro presented the work in 712; Chamberlain's translation was printed in 1882 and he died in 1935.
+         See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Ō no Yasumaro presented the Kojiki to the Empress Genmei in 712. Basil Hall Chamberlain's " +
+        "translation was printed at Yokohama in 1882 and Chamberlain died in 1935, so it is out of copyright in " +
+        "the United States and wherever the term is the author's life plus 70 or 80 years. The text is the " +
+        "validated Wikisource transcription of the 1882 printing. Chamberlain's introduction and his two " +
+        "appendices are not reproduced.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Kojiki_(Chamberlain,_1882)",
+      /* NO `origLang`: no Japanese text is shipped. Yasumaro's Preface and the 180 sections, in the three volumes
+         the work is printed in. */
+      parts: [
+        { n: 1, label: "Volume I", note: "The Preface and sections I–XLIII: the age of the gods" },
+        { n: 2, label: "Volume II", note: "Sections XLIV–CXVIII: Jim-mu to Ō-jin" },
+        { n: 3, label: "Volume III", note: "Sections CXIX–CLXXX: Nin-toku to Sui-ko" },
+      ],
+      /* "Chapter", not "Section": the reader prints it before the RUNNING number, which is one ahead of
+         Chamberlain's section numeral (the Preface is the first tab) — the Mahabharata's rule. */
+      chapterWord: "Chapter",
+      count: 181,
+      total: 181,
     },
     {
       id: "gibbon-decline-and-fall",
@@ -36268,7 +36307,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      other three facets are read off what the row already says. The choice is module-level, like the search
      box's query and for its reason: a way of looking at the shelf, kept while the reader moves about and
      gone on reload. */
-  const BOOK_TRADITIONS = ["Egypt and Mesopotamia", "Greece", "Rome", "China", "India", "Scripture and the Church",
+  const BOOK_TRADITIONS = ["Egypt and Mesopotamia", "Greece", "Rome", "China", "India", "Japan", "Scripture and the Church",
     "Medieval Europe", "Renaissance and early modern", "Enlightenment and revolution", "Modern science and thought"];
   const BOOK_FORMS = ["Epic and poetry", "History", "Philosophy", "Drama", "Law and politics", "Tales and fiction",
     "Scripture and religion", "Travel and memoir", "Science"];

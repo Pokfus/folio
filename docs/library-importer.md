@@ -3601,3 +3601,20 @@ edition, revised 1845), `url` on PGLAF's mirror. `extractGibbon` and `gibbonLift
 Re-run after touching: `node .claude/fetch-book.js gibbon-decline-and-fall` (cached), check "75 sections from 296
 transcriber's parts; 73 printed head(s); 8548 notes (8547 markers … 13 paragraph(s) of text put back out of a note, 3 + 2 + 1
 editor's note(s) lifted out of the text" and no warnings; the book file reports 8553 notes.
+
+## The Kojiki — a plain scan-backed transclusion, heads with notes kept (Dec 2026, Chamberlain 1882)
+
+`Kojiki (Chamberlain, 1882)` on Wikisource is the validated, transcluded `Index:Kojiki by Chamberlain.djvu`, one subpage per
+section, so the entry needs no layout: chapter 1 is `/Preface`, chapters 2–181 are `/Section 1`–`/Section 180`, titled from
+the contents (`KOJIKI_SECTIONS`, the dittoes written out), in the work's three volumes (`parts`). Chamberlain's ~2,300 notes
+go to the notes fold by the default path; his Latin passages are his translation and stay. Not taken: his Introduction and
+the two appendices. Its `reFixes`:
+- Every section opens on its centred head "[Sect. IV.—…]": dropped where it carries no note (174), and **kept as a
+  `bk-head` where Chamberlain hung a note on it** (six sections, the three "Vol." heads and "PREFACE.") — the Freud rule,
+  since a dropped head takes its marker with it and `wireFootnotes` then pairs every later marker with the wrong note.
+  The drop row is not anchored at the chapter's start: in section CXIX the head stands under "Vol. III.".
+- Section CXXXII opens on a bare run, and four songs (XXV ×2, CLIII, CLX) are bare text in their block: `<p>` rows.
+  Checked by counting `<p>` against `</p>` and markers against notes in every chapter.
+
+Re-run after touching: `node .claude/fetch-book.js kojiki --force` (181 fetches), check 181 chapters, 2,324 notes and the
+balance above, then `node .claude/book-emend.js --apply kojiki`.

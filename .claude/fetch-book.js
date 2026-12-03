@@ -245,6 +245,190 @@ const PRINCE_TITLES = [
 /* This volume's ten books are transcluded under subpages titled with the number SPELLED OUT — "Book
    One" rather than "Book 1" — so the page address cannot be built from the chapter number by
    arithmetic the way the Republic's and Seneca's are. */
+/* The Kojiki's 180 sections, transcribed from the contents of Kojiki (Chamberlain, 1882) on Wikisource: the
+   Roman numeral, the reign and part where the contents print one (its dittoes written out), and the title. */
+const KOJIKI_SECTIONS = [
+  "I. The Beginning of Heaven and Earth",
+  "II. The Seven Divine Generations",
+  "III. The Island of Onogoro",
+  "IV. Courtship of the Deities the Male-Who-Invites and the Female-Who-Invites",
+  "V. Birth of the Eight Great Islands",
+  "VI. Birth of the Various Deities",
+  "VII. Retirement of Her Augustness the Princess-Who-Invites",
+  "VIII. The Slaying of the Fire-Deity",
+  "IX. The Land of Hades",
+  "X. The Purification of the August Person",
+  "XI. Investiture of the Three Deities the Illustrious August Children",
+  "XII. The Crying and Weeping of His Impetuous-Male-Augustness",
+  "XIII. The August Oath",
+  "XIV. The August Declaration of the Division of the August Male Children and the August Female Children",
+  "XV. The August Ravages of His-Impetuous-Male-Augustness",
+  "XVI. The Door of the Heavenly Rock-Dwelling",
+  "XVII. The August Expulsion of His-Impetuous-Male-Augustness",
+  "XVIII. The Eight-Forked Serpent",
+  "XIX. The Palace of Suga",
+  "XX. The August Ancestors of the Deity-Master-of-the-Great Land",
+  "XXI. The White Hare of Inaba",
+  "XXII. Mount Tema",
+  "XXIII. The Nether-Distant-Land",
+  "XXIV. The Wooing of the Deity-of-Eight-Thousand-Spears",
+  "XXV. The Cup Pledge",
+  "XXVI. The Deities the August Descendants of the Deity Master-of-the-Great-Land",
+  "XXVII. The Little-Prince-the-Renowned-Deity",
+  "XXVIII. The August-Luck-Spirit-the-August-Wondrous-Spirit",
+  "XXIX. The August Children of the Great-Harvest-Deity and of the Swift-Mountain-Deity",
+  "XXX. The August Deliberation for Pacifying the Land",
+  "XXXI. The Heavenly-Young-Prince",
+  "XXXII. Abdication of the Deity Master-of-the-Great-Land",
+  "XXXIII. The August Descent from Heaven of his Augustness the August Grandchild",
+  "XXXIV. The August Reign in Himuka of His Augustness Prince Rice-ear-Ruddy-Plenty",
+  "XXXV. The Duchess of Saru",
+  "XXXVI. The Deity Prince of Saruta at Azaka",
+  "XXXVII. The Curse of the Deity Great-Mountain-Possessor",
+  "XXXVIII. The August Child-Bearing of Princess-Blossoming Brilliantly-Like-the-Flowers-of-the-Trees",
+  "XXXIX. The August Exchange of Luck",
+  "XL. The Palace of the Ocean-Possessor",
+  "XLI. Submission of His Augustness Fire-Shine",
+  "XLII. The Parturition-House of Cormorants’ Feathers",
+  "XLIII. The August Children of His Augustness Cormorant-Thatch-Meeting-Incompletely",
+  "XLIV. Reign of the Emperor Jim-mu, Part I — His Progress Eastward, and Death of His Elder Brother",
+  "XLV. Emperor Jim-mu, Part II — The Cross-sword Sent Down from Heaven",
+  "XLVI. Emperor Jim-mu, Part III — The Gigantic Crow and Gods with Tails",
+  "XLVII. Emperor Jim-mu, Part IV — The Ukashi Brethren",
+  "XLVIII. Emperor Jim-mu, Part V — The Earth-spiders of the Cave of Osaka",
+  "XLIX. Emperor Jim-mu, Part VI — The Prince of Tomi and the Shiki Brethren",
+  "L. Emperor Jim-mu, Part VII — The Empire Pacified",
+  "LI. Emperor Jim-mu, Part VIII — He Weds I-suke-yori-hime",
+  "LII. Emperor Jim-mu, Part IX — Troubles Which Followed His Decease",
+  "LIII. Emperor Jim-mu, Part X — Genealogies",
+  "LIV. Emperor Jim-mu, Part XI — His Age and Place of Burial",
+  "LV. Emperor Sui-zei",
+  "LVI. Emperor An-nei",
+  "LVII. Emperor I-toku",
+  "LVIII. Emperor Kō-shō",
+  "LIX. Emperor Kō-an",
+  "LX. Emperor Kō-rei",
+  "LXI. Emperor Kō-gen",
+  "LXII. Emperor Kai-kuwa",
+  "LXIII. Emperor Sū-jin, Part I — Genealogies",
+  "LXIV. Emperor Sū-jin, Part II — A Pestilence is Staid by Oho-tata-ne-ko",
+  "LXV. Emperor Sū-jin, Part III — Story of Oho-taka-ne-ko’s Birth",
+  "LXVI. Emperor Sū-jin, Part IV — War with King Take-hani-yasu",
+  "LXVII. Emperor Sū-jin, Part V — Peace Restored and Tribute Levied",
+  "LXVIII. Emperor Sū-jin, Part VI — His Age and Place of Burial",
+  "LXIX. Emperor Sui-nin, Part I — Genealogies",
+  "LXX. Emperor Sui-nin, Part II — Conspiracy of King Saho-biko and the Empress Saho-bime",
+  "LXXI. Emperor Sui-nin, Part III — Birth of Prince Homu-chi-wake and Death of the Conspirators",
+  "LXXII. Emperor Sui-nin, Part IV — The Dumb Prince Homu-chi-wake",
+  "LXXIII. Emperor Sui-nin, Part V — His Later Wives",
+  "LXXIV. Emperor Sui-nin, Part VI — Tajima-mori Brings Back the Orange from the Eternal Land",
+  "LXXV. Emperor Sui-nin, Part VII — His Death and That of the Empress Hibasu",
+  "LXXVI. Emperor Kei-kō, Part I — Genealogies",
+  "LXXVII. Emperor Kei-kō, Part II — The Maidens Ye-hime and Oto-hime",
+  "LXXVIII. Emperor Kei-kō, Part III — Various Deeds",
+  "LXXIX. Emperor Kei-kō, Part IV — Yamato-take Slays His Elder Brother",
+  "LXXX. Emperor Kei-kō, Part V — Yamato-take Slays the Kumaso Bravoes",
+  "LXXXI. Emperor Kei-kō, Part VI — Yamato-take Slays the Idzumo Bravo",
+  "LXXXII. Emperor Kei-kō, Part VII — Yamato-take is Sent to Subdue the East, and Visits His Aunt at Ise",
+  "LXXXIII. Emperor Kei-kō, Part VIII — Yamato-take Slays the Rulers of Sagamu",
+  "LXXXIV. Emperor Kei-kō, Part IX — Yamato-take’s Empress Stills the Waves",
+  "LXXXV. Emperor Kei-kō, Part X — Yamato-take Slays the Deity of the Ashigara Pass",
+  "LXXXVI. Emperor Kei-kō, Part XI — Yamato-take Dwells in the Palace of Sakawori",
+  "LXXXVII. Emperor Kei-kō, Part XII — Yamato-take Wooes Princess Miyazu",
+  "LXXXVIII. Emperor Kei-kō, Part XIII — Yamato-take Meets the Deity of Mount Ibuki",
+  "LXXXIX. Emperor Kei-kō, Part XIV — Yamato-take Sickens and Dies",
+  "XC. Emperor Kei-kō, Part XV — Yamato-take Turns into a White Bird",
+  "XCI. Emperor Kei-kō, Part XVI — Yamato-take’s Butler",
+  "XCII. Emperor Kei-kō, Part XVII — Yamato-take’s Descendants",
+  "XCIII. Emperor Kei-kō, Part XVIII — His Age and Place of Burial",
+  "XCIV. Emperor Sei-mu",
+  "XCV. Emperor Chiū-ai, Part I — Genealogies",
+  "XCVI. Emperor Chiū-ai, Part II — The Possession of Korea Divinely Promised",
+  "XCVII. Emperor Chiū-ai, Part III — Preparations for the Conquest of Korea",
+  "XCVIII. Emperor Chiū-ai, Part IV — The Empress Jin-gō Conquers Korea",
+  "XCIX. Emperor Chiū-ai, Part V — The Empress Jin-gō Fishes in Tsukushi",
+  "C. Emperor Chiū-ai, Part VI — The Empress Jin-gō Subdues Yamato",
+  "CI. Emperor Chiū-ai, Part VII — The Heir Apparent Exchanges Names with the Great Deity Izasa-Wake",
+  "CII. Emperor Chiū-ai, Part VIII — The Empress Jin-gō Presents Liquor to the Heir Apparent",
+  "CIII. Emperor Chiū-ai, Part IX — His Death and That of the Empress Jin-gō",
+  "CIV. Emperor Ō-jin, Part I — Genealogies",
+  "CV. Emperor Ō-jin, Part II — He Divides the Inheritance Between His Three Sons",
+  "CVI. Emperor Ō-jin, Part III — He Wooes Princess Miya-nushi-ya-kaha-ye",
+  "CVII. Emperor Ō-jin, Part IV — He Grants Princess Kami-naga to His Son Oho-sazaki",
+  "CVIII. Emperor Ō-jin, Part V — Songs of the Territorial Owners of Yeshinu",
+  "CIX. Emperor Ō-jin, Part VI — Various Deeds",
+  "CX. Emperor Ō-jin, Part VII — Tribute From Korea",
+  "CXI. Emperor Ō-jin, Part VIII — The Emperor Intoxicated",
+  "CXII. Emperor Ō-jin, Part IX — Troubles Which Followed His Decease",
+  "CXIII. Emperor Ō-jin, Part X — Princes Oho-sazaki and Uji-no-waki-iratsuko Cede the Empire to Each Other",
+  "CXIV. Emperor Ō-jin, Part XI — Ama-no-hi-boko Crosses Over to Japan",
+  "CXV. Emperor Ō-jin, Part XII — Descendants of Ama-no-hi-boko, and Treasures Brought by Him",
+  "CXVI. Emperor Ō-jin, Part XIII — The Youth-of-the-Glow-on-the-Autumn-Mountains and the Youth-of-the-Haze-on-the-Spring-Mountains",
+  "CXVII. Emperor Ō-jin, Part XIV — Genealogies",
+  "CXVIII. Emperor Ō-jin, Part XV — His Age and Place of Burial",
+  "CXIX. Emperor Nin-toku, Part I — Genealogies",
+  "CXX. Emperor Nin-toku, Part II — Various Deeds",
+  "CXXI. Emperor Nin-toku, Part III — He Remits the Taxes",
+  "CXXII. Emperor Nin-toku, Part IV — He Loves Princess Kuro",
+  "CXXIII. Emperor Nin-toku, Part V — The Empress Retires to Yamashiro",
+  "CXXIV. Emperor Nin-toku, Part VI — He Follows the Empress Into Yamashiro",
+  "CXXV. Emperor Nin-toku, Part VII — He Loves Yata-no-waki-iratsume",
+  "CXXVI. Emperor Nin-toku, Part VIII — Death of King Hayabusa-wake and Queen Medori",
+  "CXXVII. Emperor Nin-toku, Part IX — Queen Medori’s Armlet",
+  "CXXVIII. Emperor Nin-toku, Part X — A Wild-goose Lays an Egg",
+  "CXXIX. Emperor Nin-toku, Part XI — A Vessel is Made Into a Lute",
+  "CXXX. Emperor Nin-toku, Part XII — His Age and Place of Burial",
+  "CXXXI. Emperor Ri-chiū, Part I — Genealogies",
+  "CXXXII. Emperor Ri-chiū, Part II — He is Taken to Iso-no-Kami",
+  "CXXXIII. Emperor Ri-chiū, Part III — His Rebellious Brother and the Latter’s Retainer Sobakari are Slain",
+  "CXXXIV. Emperor Ri-chiū, Part IV — Various Deeds",
+  "CXXXV. Emperor Ri-chiū, Part V — His Age and Place of Burial",
+  "CXXXVI. Emperor Han-zei",
+  "CXXXVII. Emperor In-giyō, Part I — Genealogies",
+  "CXXXVIII. Emperor In-giyō, Part II — His Sickness is Cured by a Korean Physician",
+  "CXXXIX. Emperor In-giyō, Part III — He Rectifies the People’s Names",
+  "CXL. Emperor In-giyō, Part IV — His Age and Place of Burial",
+  "CXLI. Emperor In-giyō, Part V — Prince Karu Loves His Sister Princess So-tohoshi",
+  "CXLII. Emperor In-giyō, Part VI — War Between Prince Karu and Prince Anaho",
+  "CXLIII. Emperor In-giyō, Part VII — Death of Prince Karu and Princess So-tohoshi",
+  "CXLIV. Emperor An-kō, Part I — He Slays King Oho-kusaka",
+  "CXLV. Emperor An-kō, Part II — He is Slain by King Ma-yowa",
+  "CXLVI. Emperor An-kō, Part III — Prince Oho-hatsuse Slays Princes Kuro-biko and Shiro-biko",
+  "CXLVII. Emperor An-kō, Part IV — Death of Prince Ma-yowa and of the Grandee Tsubura",
+  "CXLVIII. Emperor An-kō, Part V — Prince Oho-hatsuse Slays Prince Oshiha",
+  "CXLIX. Emperor An-kō, Part VI — Flight of Princes Ohoke and Woke",
+  "CL. Emperor Yū-riyaku, Part I — Genealogies",
+  "CLI. Emperor Yū-riyaku, Part II — Various Deeds",
+  "CLII. Emperor Yū-riyaku, Part III — The Roof of the House of the Great Departmental Lord of Shiki",
+  "CLIII. Emperor Yū-riyaku, Part IV — He Wooes Princess Waka-kusaka-be",
+  "CLIV. Emperor Yū-riyaku, Part V — Story of the Woman Akawi-ko",
+  "CLV. Emperor Yū-riyaku, Part VI — He Makes a Progress to Yeshinu",
+  "CLVI. Emperor Yū-riyaku, Part VII — The Horse-fly and the Dragon-fly",
+  "CLVII. Emperor Yū-riyaku, Part VIII — Adventure with a Wild Boar",
+  "CLVIII. Emperor Yū-riyaku, Part IX — Revelation of the Great Deity of Kadzuraki, Lord of One Word",
+  "CLIX. Emperor Yū-riyaku, Part X — The Mound of the Metal Spade",
+  "CLX. Emperor Yū-riyaku, Part XI — The Leaf in the Cup",
+  "CLXI. Emperor Yū-riyaku, Part XII — Songs by the Emperor and Princess Wodo",
+  "CLXII. Emperor Yū-riyaku, Part XIII — His Age and Place of Burial",
+  "CLXIII. Emperor Sei-nei, Part I — Search for a Successor to Him",
+  "CLXIV. Emperor Sei-nei, Part II — Princes Ohoke and Woke Are Discovered",
+  "CLXV. Emperor Sei-nei, Part III — The Grandee Shibi",
+  "CLXVI. Emperor Sei-nei, Part IV — Prince Ohoke Cedes the Empire to Prince Woke",
+  "CLXVII. Emperor Ken-zō, Part I — The Old Woman Oki-me",
+  "CLXVIII. Emperor Ken-zō, Part II — He Slays the Boar-herd",
+  "CLXIX. Emperor Ken-zō, Part III — The Emperor Yū-riyaku’s Mausoleum is Disfigured",
+  "CLXX. Emperor Ken-zō, Part IV — His Age and Place of Burial",
+  "CLXXI. Emperor Nin-ken",
+  "CLXXII. Emperor Mu-retsu",
+  "CLXXIII. Emperor Kei-tai",
+  "CLXXIV. Emperor An-kan",
+  "CLXXV. Emperor Sen-kuwa",
+  "CLXXVI. Emperor Kim-mei",
+  "CLXXVII. Emperor Bi-datsu",
+  "CLXXVIII. Emperor Yō-mei",
+  "CLXXIX. Emperor Su-jun",
+  "CLXXX. Empress Sui-ko",
+];
 const NE_BOOK_WORDS = ["One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten"];
 
 /* The twelve lives' names, TRANSCRIBED from the labels this edition files them under — the same
@@ -27457,6 +27641,119 @@ const BOOKS = {
       "Appendices",
     ][n - 1],
     minChars: 1000,
+  },
+  "kojiki": {
+    title: "Kojiki",
+    subtitle: "Records of Ancient Matters",
+    author: "Ō no Yasumaro",
+    translator: "Basil Hall Chamberlain",
+    edition: "Kojiki, or Records of Ancient Matters, translated by Basil Hall Chamberlain, Transactions of the Asiatic Society of Japan, vol. X, supplement, Yokohama, 1882",
+    written: "712 CE",
+    year: 712,
+    /* ---------- THE LICENCE ----------
+       Ō no Yasumaro presented the work in 712. Chamberlain's translation was printed at Yokohama in 1882, as the
+       supplement to vol. X of the Transactions of the Asiatic Society of Japan, and Chamberlain died in 1935, so
+       it is out of copyright in the United States (published before 1931) and under any term of life plus 70 or
+       80 years. Wikisource tags it PD-old / PD-US. The transcription is of the scan `Kojiki by Chamberlain.djvu`,
+       whose Index is VALIDATED (Progress=V) and transcluded, one wiki page per section.
+
+       ---------- WHAT IS TAKEN ----------
+       Yasumaro's Preface (chapter 1) and the 180 sections (chapters 2–181), in the three volumes of the work.
+       Not taken: Chamberlain's Introduction (a translator's essay of some eighty pages, left out as Morley's and
+       Cole's are) and his two appendices (the songs in romanised Japanese, and a table of the traditional
+       chronology). His footnotes — about 2,300, most of them citing Motoori Norinaga ("Motowori") and Hirata
+       Atsutane — go to the notes fold. The passages he set in Latin are kept as printed: they are his
+       translation, and the front matter says so. */
+    rights:
+      "Public domain. Ō no Yasumaro presented the Kojiki to the Empress Genmei in 712. Basil Hall Chamberlain's " +
+      "translation was printed at Yokohama in 1882 and Chamberlain died in 1935, so it is out of copyright in " +
+      "the United States and wherever the term is the author's life plus 70 or 80 years. The text is the " +
+      "validated Wikisource transcription of the 1882 printing. Chamberlain's introduction and his two " +
+      "appendices are not reproduced.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Kojiki_(Chamberlain,_1882)",
+    about: [
+      "The <b>Kojiki</b>, the <i>Records of Ancient Matters</i>, is the oldest surviving Japanese book. It " +
+        "tells the story of the world from the first gods who appeared in the Plain of High Heaven down to " +
+        "the Japanese court of the early seventh century. The first of its three volumes is the age of the " +
+        "gods: the divine pair Izanagi and Izanami, called here the Male-Who-Invites and the " +
+        "Female-Who-Invites, stir the sea with a jewelled spear and give birth to the islands of Japan; " +
+        "Izanami dies bearing the god of fire, and Izanagi follows her to the land of the dead. From his " +
+        "washing on his return are born the Sun Goddess Amaterasu and her unruly brother Susanoo, whose " +
+        "quarrel drives her into a cave of rock and darkens the world until the gods lure her out.",
+      "The volume goes on to Susanoo's slaying of the eight-forked serpent, to the adventures of the Deity " +
+        "Master-of-the-Great-Land, to the descent of Amaterasu's grandson from heaven to rule the land, and " +
+        "to the generations after him. The second volume begins with Jimmu, whom the book makes the first " +
+        "emperor, and his march eastward to Yamato, and follows his successors down to the Emperor Ōjin. The " +
+        "third runs from Nintoku to the Empress Suiko, who died in 628, its last reigns given as little more " +
+        "than names and genealogies. Songs are set into the prose throughout — more than a hundred of them, " +
+        "among the oldest Japanese verse.",
+      "By the preface's own account, the Emperor Tenmu, finding the records kept by the great families full " +
+        "of errors, had a court attendant named Hieda no Are, then twenty-eight and gifted with a remarkable " +
+        "memory, learn the genealogies of the emperors and the old traditions by heart. The work was left " +
+        "unfinished at Tenmu's death in 686. In 711 the Empress Genmei commanded the courtier Ō no Yasumaro " +
+        "to write down what Are had learned, and he presented the three volumes on the 28th day of the first " +
+        "month of 712. Yasumaro wrote in Chinese characters, using some for their meaning and some for their " +
+        "sound. The <i>Nihon shoki</i>, the court's official chronicle in classical Chinese, followed in 720; " +
+        "Chamberlain calls it the <i>Chronicles</i> and often compares the two.",
+      "The translator, Basil Hall Chamberlain (1850–1935), was an Englishman who went to Japan in 1873 and " +
+        "became one of the first Western scholars of its language and literature; from 1886 he taught " +
+        "Japanese at the Imperial University in Tokyo. His translation, the first into English, was printed " +
+        "in 1882 as a supplement to the <i>Transactions of the Asiatic Society of Japan</i>. It renders the " +
+        "names of the gods into English, so that Amaterasu is the Heaven-Shining-Great-August-Deity and " +
+        "Susanoo His-Impetuous-Male-Augustness, and it gives a few passages that the Victorian translator " +
+        "thought indecent in Latin rather than English; they are printed here as he printed them. His many " +
+        "footnotes, which lean on the Japanese commentators Motoori Norinaga (Motowori) and Hirata Atsutane, " +
+        "are kept in the notes.",
+      "The text here is Yasumaro's Preface and the book's 180 sections, under the numbers and titles of " +
+        "Chamberlain's contents, in the spelling of his day (<i>Jim-mu</i>, <i>Nin-toku</i>, <i>Hiyeda no " +
+        "Are</i>). The Preface is the first chapter, so a chapter's number runs one ahead of the section's, " +
+        "whose Roman numeral opens each title. The bracketed words in the text are his own, supplied for the " +
+        "sense. Not included: " +
+        "Chamberlain's long Introduction and his two appendices, the Japanese text of the songs in " +
+        "romanisation and a table of the traditional chronology.",
+    ],
+    // the work's three volumes, as the contents divides them: the Preface opens the first
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 44 },
+      { n: 2, label: "Volume II", from: 45, to: 119 },
+      { n: 3, label: "Volume III", from: 120, to: 181 },
+    ],
+    // the running number, one ahead of the section numeral: "Chapter", as the Mahabharata's (see app.js)
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 181 }, (_, i) => i + 1),
+    page: (n) => "Kojiki (Chamberlain, 1882)/" + (n === 1 ? "Preface" : "Section " + (n - 1)),
+    titleOf: (n) => (n === 1 ? "Preface" : KOJIKI_SECTIONS[n - 2]),
+    reFixes: [
+      /* THE PRINTED HEADS, centred and so arriving as blockquotes that would read as quotations. The title page
+         and the half-title over the Preface and section I, and "The End." under section CLXXX, go. */
+      [/^<blockquote>\n<p>“KO-JI-KI,”<\/p>\n<p>OR<\/p>\n<p>“RECORDS OF ANCIENT MATTERS\.”<\/p>\n<\/blockquote>\n/g, "",
+       "Preface: the title page"],
+      [/^<blockquote>\n<p>RECORDS OF ANCIENT MATTERS\.<\/p>\n<\/blockquote>\n/g, "",
+       "Preface and section I: the half-title"],
+      [/\n<blockquote>\n<p>The End\.<\/p>\n<\/blockquote>$/g, "", "CLXXX: the closing \"The End.\""],
+      /* Each section's own head, "[Sect. IV.—Courtship of the Deities …]", which the tab already says, goes —
+         unless Chamberlain hung a note on it (six sections), in which case it is kept as a head line, as the
+         Freud entry keeps its one, so the marker is not lost. */
+      [/<blockquote>\n<p>\[?Sect\. [IVXLC]+\.—(?:(?!<sup|<\/p>)[^\n])*<\/p>\n<\/blockquote>\n/g, "",
+       "each section's own head, which the tab already says"],
+      /* The volume heads "Vol. I." (with "PREFACE." under it), "Vol. II." and "Vol. III." each carry a note, and
+         so do five section heads: set as head lines. Two rows, as Darwin's: open the block as a head line, then
+         close it. */
+      [/<blockquote>\n<p>(?=(?:\[?Sect\. [IVXLC]+\.—|Vol\. I{1,3}\.|PREFACE\.)[^\n]*<\/p>\n<\/blockquote>)/g, '<p class="bk-head">',
+       "a head carrying a note (the volumes, the Preface, six sections): open it as a head line"],
+      [/(?<=<p class="bk-head">(?:\[?Sect\. |Vol\. |PREFACE\.)[^\n]*<\/p>)\n<\/blockquote>/g, "",
+       "a head carrying a note: close it"],
+      /* CXXXII opens on a bare run — its first paragraph has no <p>, and runs into the song after it. */
+      [/^(?=Originally, when dwelling at the palace of Naniha)/g, "<p>", "CXXXII: the opening paragraph's <p>"],
+      [/(?<=Then the Heavenly Sovereign sang, saying:) (?=<blockquote>\n<p>“Had I known that I should sleep on the Moor of Tajihi)/g,
+       "</p>\n", "CXXXII: the opening paragraph's </p>, before the song"],
+      /* FOUR SONGS (two in XXV, one each in CLIII and CLX) arrive as bare text in their block, with no <p>. */
+      [/<blockquote>\n(?=“[^<\n])/g, "<blockquote>\n<p>", "a song set as bare text in its block: open its <p>"],
+      [/(?<=<blockquote>\n<p>“(?:(?!<\/?p>|<\/?blockquote>)[\s\S])*?)\n?<\/blockquote>/g, "</p>\n</blockquote>",
+       "a song set as bare text in its block: close its <p>"],
+    ],
+    minChars: 200,
   },
   "gibbon-decline-and-fall": {
     title: "The History of the Decline and Fall of the Roman Empire",

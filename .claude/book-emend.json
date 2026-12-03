@@ -2044,6 +2044,16 @@
   {"ch":1085,"in":"text","from":"took all uncleaness,","to":"took all uncleanness,","kind":"typo","why":"1 Maccabees 14:7: keying slip, as at 1 Esdras 1:42"},
   {"ch":1101,"in":"text","from":"of them aforersaid.","to":"of them aforesaid.","kind":"typo","why":"2 Maccabees 14:8: keying slip, non-word"}
  ],
+ "kojiki": [
+  {"ch":159,"in":"text","from":"Then the Great Deify, Lord of One Word","to":"Then the Great Deity, Lord of One Word","kind":"typo","why":"t set as f; 'the Great Deity, Lord of One Word' — the god's own title, as in the line before"},
+  {"ch":4,"in":"text","from":"the two Deities His Augnstness","to":"the two Deities His Augustness","kind":"typo","why":"u and n transposed; non-word ('His Augustness' some six hundred times)"},
+  {"ch":61,"in":"text","from":"The two Deities His Angustness Oho-kibi","to":"The two Deities His Augustness Oho-kibi","kind":"typo","why":"u set as n; non-word"},
+  {"ch":11,"in":"text","from":"His Swift-Inpetuous-Male-Augustness","to":"His Swift-Impetuous-Male-Augustness","kind":"typo","why":"m set as n; non-word (the god's English name, 'Impetuous' everywhere else)"},
+  {"ch":45,"in":"note","from":"The Shirakata here mentioued is","to":"The Shirakata here mentioned is","kind":"typo","why":"n set as u; non-word"},
+  {"ch":33,"in":"note","from":"No satisfactory etymalogy of the name","to":"No satisfactory etymology of the name","kind":"typo","why":"non-word"},
+  {"ch":99,"in":"note","from":"In Sonth-Western Japan.","to":"In South-Western Japan.","kind":"typo","why":"u set as n; non-word"},
+  {"ch":11,"in":"note","from":"It is inpossible to translate","to":"It is impossible to translate","kind":"typo","why":"m set as n; non-word"}
+ ],
  "lewis-clark-journals": [
   {"ch":19,"in":"text","from":"W. Brattin,_J. Colter","to":"W. Brattin, J. Colter","kind":"typo","why":"an underscore keyed for the space after a comma, in a list of the party's names"}
  ],
