@@ -1,5 +1,5 @@
 {
- "about": "Commons files already LOOKED AT for a card and rejected, by the picture rounds of PRs #902, #905 and #912 (Dec 2026). A later round skips these files for that card; a different file for the card may still be tried. Lead images of earlier rounds are included where the file name was known. Not part of the site.",
+ "about": "Commons files already LOOKED AT for a card and rejected, by the picture rounds of PRs #902, #905, #912 and the round after them (Dec 2026). A later round skips these files for that card; a different file for the card may still be tried. Lead images of earlier rounds are included where the file name was known. Not part of the site.",
  "rejected": {
   "astro-094": [
    "NASA-14114-HubbleSpaceTelescope-DebrisDisks-20140424.jpg",
@@ -47,6 +47,9 @@
    "NAD+-from-xtal-2003-3D-balls.png",
    "Rossman fold.png"
   ],
+  "bio-171": [
+   "Placement de juvéniles de bars dans un respiromètre de terrain (Ifremer 00937-104839 - 54379).jpg"
+  ],
   "bio-179": [
    "72 - gac.jpg",
    "Acer japonicum Vitifolium JPG1fu.jpg",
@@ -76,6 +79,9 @@
   "in-050": [
    "Rigvedic geography.jpg",
    "Sarasvati river.jpg"
+  ],
+  "in-071": [
+   "1200-1000 BCE, Vajasneyi samhita sample i, Shukla Yajurveda, Sanskrit, Devanagari.jpg"
   ],
   "in-117": [
    "Chandragupt maurya Birla mandir 6 dec 2009 (31) (cropped).JPG",
@@ -138,6 +144,9 @@
    "Nesarika grant of Govinda III, Plate I.jpg",
    "Nesarika grant of Govinda III, Plate II.jpg",
    "Nesarika grant of Govinda III, Plate III.jpg"
+  ],
+  "in-217": [
+   "Folio of a manuscript of the Rajatarangini by Kalhana, written in Sharada script.jpg"
   ],
   "in-227": [
    "Abū Al-Rayḥān Al-Bīrūnī, Sayr mulhimah min al-Sharq wa-al-Gharb.png",
@@ -240,6 +249,9 @@
    "Taira no masakado kubiduka01.jpg",
    "Yōshū Chikanobu Takiyasha-hime.jpg"
   ],
+  "jp-239": [
+   "Mooko-HakataWall.jpg"
+  ],
   "jp-247": [
    "Samurai Takezaki Suenaga detail Mōko Shūrai Ekotoba.jpg"
   ],
@@ -301,6 +313,9 @@
    "Queen Suro Tomb1.JPG",
    "Tombstones at Suro Tomb.JPG"
   ],
+  "pal-045": [
+   "Tyrannosaurus Rex Jane.jpg"
+  ],
   "ps-077": [
    "Freud's couch, London, 2004 (2).jpeg"
   ],
@@ -312,6 +327,9 @@
    "Herberstein-Moscovia-NE.png",
    "Hungarian migration.png",
    "Mansi people. Bronze items used as amulets and offerings to spirits. 1909-1910 years 02.jpg"
+  ],
+  "ru-166": [
+   "Facial Chronicle - b.16, p. 462 - Great standing on the Ugra.jpg"
   ],
   "ru-168": [
    "Groby.jpeg"
@@ -328,6 +346,9 @@
   "ru-244": [
    "RU COA Lyapunow IV, 16.png"
   ],
+  "ru-282": [
+   "Capture of Azov 1696.png"
+  ],
   "ru-354": [
    "1800 Novoros gov.jpg",
    "The Donets Basin is the heart of Russia.jpg",
@@ -340,9 +361,15 @@
    "Дом-музей Емельяна Пугачева - panoramio (12).jpg",
    "Перов Суд Пугачева (ГИМ).jpg"
   ],
+  "ru-510": [
+   "May Laws (1898).jpg"
+  ],
   "ru-513": [
    "St. Petersburg academy.jpg",
    "Подпись Гапона (transparent).png"
+  ],
+  "ru-648": [
+   "NKVD Order No. 00447.jpg"
   ],
   "ru-668": [
    "Road of life. 1941 December.jpg",
@@ -422,11 +449,17 @@
    "Orenburg, Orenburg Oblast, Russia - panoramio.jpg",
    "Усадьба Саламатиных.JPG"
   ],
+  "ru-934": [
+   "Lermontov's poem 'On the death of the poet', 1837.jpg"
+  ],
   "us-151": [
    "Anne Hutchinson statue.jpeg",
    "1637-Henry-Vane-the-Younger-by-Gerard-Soest.jpg",
    "First Marshalsea prison, London, 18th century.jpg",
    "JohnCotton (cropped).jpg"
+  ],
+  "us-153": [
+   "Pequot war.jpg"
   ],
   "us-182": [
    "Great Wagon Road at Camden Battlefield.jpg",
@@ -460,10 +493,28 @@
   "us-424": [
    "Burned over district.png"
   ],
+  "us-450": [
+   "Cotton gin EWM 2007.jpg"
+  ],
   "us-497": [
    "Gullah basket.JPG",
    "Incendie de la Plaine du Cap. Massacre des Blancs par les esclaves noirs révoltés. France militaire. Martinet et Masson.jpg",
    "Wooden rice mortar 3.jpg"
+  ],
+  "us-550": [
+   "An address - setting forth the declaration of the immediate causes which induce and justify the secession of Mississippi from the Federal Union and the ordinance of secession (IA addresssettingfo01miss).pdf"
+  ],
+  "us-581": [
+   "New orleans 1862.jpg"
+  ],
+  "us-594": [
+   "Battle of Hampton Roads 3g01752u (cropped).jpg"
+  ],
+  "us-596": [
+   "General Robert E. Lee surrenders at Appomattox Court House 1865.jpg"
+  ],
+  "us-610": [
+   "Battle of Fort Pillow.png"
   ],
   "us-650": [
    "The Firehouse (5555968332).jpg",
@@ -487,6 +538,12 @@
    "2022-07-31 12 16 28 View west along Interstate 76 (Pennsylvania Turnpike Philadelphia Extension) just west of Exit 320 in Charlestown Township, Chester County, Pennsylvania.jpg",
    "Interstate 5 in the Central Valley.jpg"
   ],
+  "ww2-411": [
+   "IJA, Battle of Changsha, China, September 1939.jpg"
+  ],
+  "ww2-770": [
+   "Dworzec Gdański i płonące getto 1943.jpg"
+  ],
   "ww2-833": [
    "Romanian ration-card for bread, 1989.jpg",
    "Artsakh ration stamps.jpg",
@@ -494,6 +551,12 @@
    "\"Food is Ammunition- Don't Waste It.\", ca. 1918 - ca. 1918 - NARA - 512488.jpg",
    "Cartilla de racionamiento España 1945.JPG",
    "HuoQuan 1962 China.jpg"
+  ],
+  "ww2-866": [
+   "Approval of National Mobilization Law.jpg"
+  ],
+  "ww2-882": [
+   "Radar antenna.jpg"
   ],
   "ww2-891": [
    "Peenemuende, Hafen, U461.JPG",
@@ -506,6 +569,9 @@
    "Bdg Wilenska6 4 01-2014.jpg",
    "Castillo Imperial, Poznan, Polonia, 2014-09-18, DD 47.jpg",
    "Cyclometer4.png"
+  ],
+  "ww2-999": [
+   "Milk can used to store documents.JPG"
   ]
  }
 }
