@@ -8781,7 +8781,7 @@ body.night .bk-tocard{color:var(--paper);}   /* a night theme's indigo is light:
 .bk-prose .bk-fig figcaption b{font-weight:600; color:var(--ink);}
 .bk-prose .bk-fig-src{display:inline-block; margin-left:.35em; font-family:var(--mono); font-size:calc(10.5px * var(--fs)); letter-spacing:.04em; color:var(--ink-faint); text-decoration:none;}
 .bk-prose .bk-fig-src:hover{text-decoration:underline;}
-body.night .bk-prose .bk-fig img{filter:brightness(.86);}
+body.night .bk-prose .bk-fig img{filter:brightness(.86); background:#f6f2ea;} /* a line figure on a transparent ground (Euclid's) keeps a page under it at night */
 /* The leading unnumbered line of a chapter, in both columns: Seneca's salutation, and the chapter
    head of a book that prints one (the Art of War's "I. Laying Plans." beside its "I. 計篇."). Two
    names for one role — a line that belongs to the chapter rather than to any section of it, and that
