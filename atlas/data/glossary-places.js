@@ -5,7 +5,7 @@
    centre, the registry kind ("coord" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"359cf3485a3e3e1b","counts":{"terms":1782,"points":1546,"countries":236,"windows":2585,"faces":445,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e4caad3f1db056e2","counts":{"terms":1784,"points":1548,"countries":236,"windows":2589,"faces":445,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -628,6 +628,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"359cf3485a3e3e1b","counts":
 "Huangguoshu_Waterfall":"pl:q38432",
 "Huangpu_River":"pl:q99785",
 "Huangshan":"pl:q36034",
+"Huayuankou":"pl:q4567858",
 "Hubei":"adm1:chn:cn-hb",
 "Hukou_Waterfalls":"pl:q602973",
 "Hunan":"adm1:chn:cn-hn",
@@ -1197,6 +1198,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"359cf3485a3e3e1b","counts":
 "Parthenon":"pl:q10288",
 "Patna":"city:1159151429",
 "Pei_County":"pl:q1361247",
+"Pella":"pl:q213679",
 "Peloponnese":"reg:1730071111",
 "Pelusium":"pl:q1145715",
 "Pennsylvania":"adm1:usa:us-pa",
@@ -1824,6 +1826,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"359cf3485a3e3e1b","counts":
 "Ahmedabad":[72.578,23.032,"city",0,0,0],
 "Ai-Khanoum":[69.411,37.166,"site",0,0,0],
 "Ajanta_Caves":[75.7,20.553,"coord",0,0,0],
+"Akhmim":[31.746,26.564,"coord",0,0,0],
 "Akita_Prefecture":[140.103,39.719,"region",0,0,0],
 "Akkadian_Empire":[43.604,33.765,"polity","pol:akkad",-2250,3.33],
 "Akrotiri":[25.404,36.351,"coord",0,0,0],
@@ -2648,6 +2651,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"359cf3485a3e3e1b","counts":
 "Heraion_of_Argos":[22.775,37.692,"site",0,0,0],
 "Heraion_of_Samos":[26.886,37.672,"site",0,0,0],
 "Herculaneum":[14.348,40.806,"site",0,0,0],
+"Hermopolis":[30.804,27.781,"coord",0,0,0],
 "Heungnyunsa":[129.207,35.828,"coord",0,0,0],
 "Hexi_Corridor":[98.845,40.473,"region",0,0,0],
 "Hierakonpolis":[32.779,25.097,"site",0,0,0],
@@ -2677,6 +2681,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"359cf3485a3e3e1b","counts":
 "Huangguoshu_Waterfall":[105.666,25.992,"region",0,0,0],
 "Huangpu_River":[121.515,31.393,"river",0,0,0],
 "Huangshan":[118.167,30.125,"range",0,0,0],
+"Huayuankou":[113.66,34.902,"town",0,0,0],
 "Hubei":[112.264,30.986,"admin1","adm1:chn:cn-hb",0,10.31],
 "Hudson_River":[-74.028,40.697,"coord",0,0,0],
 "Hukou_Waterfalls":[110.444,36.147,"region",0,0,0],
@@ -3497,6 +3502,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"359cf3485a3e3e1b","counts":
 "Pechora_(river)":[54.417,68.3,"coord",0,0,0],
 "Peenemünde_Army_Research_Center":[13.8,54.15,"coord",0,0,0],
 "Pei_County":[116.933,34.728,"region",0,0,0],
+"Pella":[22.526,40.76,"site",0,0,0],
 "Peloponnese":[22.145,37.713,"island",0,0,0],
 "Pelusium":[32.6,31.05,"site",0,0,0],
 "Pennsylvania":[-77.609,40.86,"admin1","adm1:usa:us-pa",0,15.59],

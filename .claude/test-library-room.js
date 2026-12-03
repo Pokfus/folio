@@ -106,6 +106,20 @@ async function open(browser, base, viewport, opts) {
         nameless: rows.filter((r) => !/\S/.test(r.querySelector(".lr-t").textContent) || !/\S/.test(r.querySelector(".lr-au").textContent) || !/\d/.test(r.querySelector(".lr-meta").textContent)).length,
       };
     });
+    /* Newly added (Dec 2026): under the head, over the tools, the texts of the latest `added` day, and a
+       press on one opens it */
+    const NEWEST = (() => {
+      const src = fs.readFileSync(path.join(ROOT, "app.js"), "utf8"), seg = src.slice(src.indexOf("const BOOKS = ["));
+      const rows = seg.split(/\n    \{\n      id: /).slice(1).map((c) => [(/^"([^"]+)"/.exec(c) || [])[1], (/^      added: "([\d-]+)",/m.exec(c) || [])[1]]).filter((r) => r[1]);
+      const last = rows.reduce((m, r) => (r[1] > m ? r[1] : m), "");
+      return rows.filter((r) => r[1] === last).map((r) => r[0]).sort();
+    })();
+    const nw = await page.evaluate(() => {
+      const y = (sel) => Math.round(document.querySelector(sel).getBoundingClientRect().top);
+      return { ids: [...document.querySelectorAll(".lr-main .lib-new .ln-book")].map((b) => b.dataset.go).sort(), head: y(".lr-main .page-head"), nw: y(".lr-main .lib-new"), tools: y(".lr-main .lib-tools"), list: y("#bkShelf") };
+    });
+    check("Newly added stands under the head and over the tools, and the tools directly over the list", nw.head < nw.nw && nw.nw < nw.tools && nw.tools < nw.list, JSON.stringify(nw));
+    check("...naming the texts of the latest `added` day", NEWEST.length >= 1 && nw.ids.length === Math.min(4, NEWEST.length) && nw.ids.every((id) => NEWEST.indexOf(id) >= 0), nw.ids.join(",") + " vs " + NEWEST.join(","));
     check("a wide window draws the Reading room, not the banners or the desk", d.room && d.tiles === 0 && !d.desk, JSON.stringify({ room: d.room, tiles: d.tiles, desk: d.desk }));
     check("...three columns side by side: the filters, the shelf, the selected text",
       d.rail.r <= d.main.l && d.main.r <= d.det.l && Math.abs(d.rail.t - d.det.t) < 40, JSON.stringify([d.rail, d.main, d.det]));
@@ -278,7 +292,7 @@ async function open(browser, base, viewport, opts) {
     });
     const total = d.tiles;
     check("[" + label + "] the page is the desk over the timeline shelf, not the Reading room", !d.room && d.desk && total === TOTAL, JSON.stringify({ room: d.room, desk: d.desk, tiles: total }));
-    check("[" + label + "] ...between the search and the shelf, nothing off the side", d.tools.b <= d.hero.t && d.figsBox.b <= d.shelf.t + 1 && d.overflowX <= 0, JSON.stringify({ tools: d.tools.b, hero: d.hero.t, figs: d.figsBox.b, shelf: d.shelf.t, x: d.overflowX }));
+    check("[" + label + "] ...over the search, which stands over the shelf, nothing off the side", d.figsBox.b <= d.tools.t && d.tools.b <= d.shelf.t + 1 && d.overflowX <= 0, JSON.stringify({ figs: d.figsBox.b, tools: d.tools.t + "-" + d.tools.b, shelf: d.shelf.t, x: d.overflowX }));
     check("[" + label + "] On your desk: the text last read, and when", /On your desk · read today/.test(d.k) && /Iliad/.test(d.title), d.k + " / " + d.title);
     check("[" + label + "] ...how far through it, as a figure", /^\d+%\s*read so far$/i.test(d.big), d.big);
     check("[" + label + "] ...and as one segment to a chapter, eight behind and the ninth under way", d.strip === 24 && d.filled === 8 && d.here === 1, JSON.stringify({ n: d.strip, f: d.filled, h: d.here }));
@@ -293,14 +307,22 @@ async function open(browser, base, viewport, opts) {
       check("[tablet] ...four in a row", new Set(d.figTops).size === 1, JSON.stringify(d.figTops));
       check("[tablet] the text in hand and the others stand side by side", d.hero.r <= d.also.l && Math.abs(d.hero.t - d.also.t) < 4, JSON.stringify({ hero: d.hero, also: d.also }));
     }
-    /* a search puts the desk away, in place, and gives it back */
+    /* the order down the page: the newly-added banner, the desk, then the tools directly over the shelf
+       (Dec 2026); a search leaves the desk where it is, so the box never moves under the caret */
+    const ord = await page.evaluate(() => {
+      const y = (sel) => { const el = document.querySelector(sel); return el ? Math.round(el.getBoundingClientRect().top) : null; };
+      return { head: y(".page-head"), nw: y(".lib-new"), desk: y(".lib-desk"), tools: y(".lib-tools"), shelf: y("#bkShelf"),
+        newest: [...document.querySelectorAll(".ln-book")].map((b) => b.dataset.go) };
+    });
+    check("[" + label + "] head, newly added, desk, tools, shelf — in that order down the page", ord.head < ord.nw && ord.nw < ord.desk && ord.desk < ord.tools && ord.tools < ord.shelf && ord.newest.length >= 1, JSON.stringify(ord));
+    const boxY = await page.evaluate(() => document.querySelector("#bkFilter").getBoundingClientRect().top + scrollY);
     await page.fill("#bkFilter", "republic");
     await wait(page, 200);
-    const typed = await page.evaluate(() => ({ hidden: document.querySelector(".lib-desk").hidden, shown: getComputedStyle(document.querySelector(".lib-desk")).display, tiles: document.querySelectorAll(".book-tile").length, focus: document.activeElement.id }));
-    check("[" + label + "] typing a search puts the desk away, so the answer is under the box", typed.hidden && typed.shown === "none" && typed.tiles >= 1 && typed.tiles < total && typed.focus === "bkFilter", JSON.stringify(typed));
+    const typed = await page.evaluate(() => ({ hidden: document.querySelector(".lib-desk").hidden, y: document.querySelector("#bkFilter").getBoundingClientRect().top + scrollY, tiles: document.querySelectorAll(".book-tile").length, focus: document.activeElement.id }));
+    check("[" + label + "] typing a search narrows the shelf under the box, and the box does not move", !typed.hidden && Math.abs(typed.y - boxY) < 1 && typed.tiles >= 1 && typed.tiles < total && typed.focus === "bkFilter", JSON.stringify(typed));
     await page.fill("#bkFilter", "");
     await wait(page, 200);
-    check("[" + label + "] ...and clearing it brings the desk back", await page.evaluate(() => !document.querySelector(".lib-desk").hidden && !!document.querySelector(".ld-hero")));
+    check("[" + label + "] ...and clearing it gives the whole shelf back", await page.evaluate((t) => document.querySelectorAll(".book-tile").length === t && !!document.querySelector(".ld-hero"), total));
     /* the star on the desk */
     const st = await page.evaluate(async () => {
       document.querySelector(".ld-hero [data-star]").click();
