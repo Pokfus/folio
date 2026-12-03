@@ -26588,6 +26588,85 @@ const BOOKS = {
       [/<p><br><\/p>\n/g, "", "XLIII: an empty paragraph under George's letter"],
     ],
   },
+  "sinclair-jungle": {
+    title: "The Jungle",
+    author: "Upton Sinclair",
+    /* NO `translator`: written in English. */
+    edition: "The first edition, Doubleday, Page & Company, New York, 1906",
+    written: "1905–1906",
+    year: 1905,
+    /* ---------- THE LICENCE, and its one limit ----------
+       Sinclair published the novel as a serial in the socialist weekly Appeal to Reason (February–November 1905) and
+       as a book with Doubleday, Page & Company in February 1906 (the colophon: "Copyright, 1905, 1906, by Upton
+       Sinclair. Published February, 1906."). Published before 1929, so it is out of copyright in the United States;
+       Sinclair died on 25 November 1968, so where the term is the author's life plus seventy years it stays in
+       copyright to the end of 2038. Said outright in `rights`, as the Art of War's and Ross's Aristotle's are.
+       The transcription is Wikisource's `The Jungle (Sinclair, 1906)`, of the scan `The Jungle (1906).djvu`
+       (Doubleday, Page & Co., New York, 1906), one subpage per chapter, each a plain page range (13–425), PROOFREAD
+       (the index's progress is C; every page of the 31 chapters carries `data-page-quality="3"`), not validated.
+       Not taken: the cover, the list of Sinclair's other books, the title page, the colophon and the dedication
+       "To the Workingmen of America" (the front matter quotes it). Two footnotes, both Sinclair's: the pronunciation of
+       Jurgis (I) and the Department of Agriculture's inspection rules (IX). The chapters have no titles: the scan
+       heads each with its numeral only ("CHAPTER I", under the half-title "THE JUNGLE" over the first). */
+    rights:
+      "Public domain in the United States: Upton Sinclair published The Jungle in 1906 — before 1929 — so its " +
+      "copyright has expired there. Sinclair died in 1968, so where the term is the author's life plus seventy " +
+      "years, including the United Kingdom and the European Union, the novel remains in copyright until the end " +
+      "of 2038. The text is the proofread Wikisource transcription of the first edition, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/The_Jungle_(Sinclair,_1906)",
+
+    /* THE FRONT MATTER — chapter 0. The plot is read off this text; the serial, the book, the stockyards visit, the
+       reception, the two Acts of 30 June 1906 and Sinclair's life are the part every account agrees on. The
+       "aimed at the public's heart" line is Sinclair's own, in Cosmopolitan, October 1906. */
+    about: [
+      "<b>The Jungle</b> is a novel about the immigrant workers of the Chicago stockyards, written by Upton " +
+        "Sinclair, a young socialist writer, after seven weeks spent among the packing houses in the autumn of " +
+        "1904, on a commission from the socialist weekly <i>Appeal to Reason</i>. It ran in the <i>Appeal</i> " +
+        "as a serial through 1905 and came out as a book in New York in February 1906, dedicated " +
+        "<i>To the Workingmen of America</i>.",
+      "It follows one family from Lithuania. The book opens on the wedding feast of Jurgis Rudkus and Ona " +
+        "Lukoszaite in the district behind the yards, and goes back to tell how Jurgis, Ona and her relations " +
+        "came to Chicago, sure that a man as young and strong as Jurgis could not fail there. They take work in " +
+        "the packing houses, and sign for a house that turns out to be a swindle. The chapters that follow are " +
+        "a slow undoing: injury, sickness, the speeding-up of the work, a foreman who forces Ona to submit to " +
+        "him, prison for Jurgis when he beats the man, and deaths in the family. Jurgis leaves the city, tramps " +
+        "the countryside, comes back as a beggar, a thief and a hired man of the machine politicians, and at " +
+        "last, at a political meeting, hears a socialist speaker; the last chapters are his conversion and the " +
+        "case for socialism, and the book ends on the cry of a speech on election night: <i>Chicago will be " +
+        "ours!</i>",
+      "Sinclair meant it to rouse its readers over the workers, and they were roused over the meat: its pages " +
+        "on diseased cattle, spoiled meat chemically disguised and men who fell into the rendering tanks caused " +
+        "an outcry in the United States and abroad. \"I aimed at the public's heart,\" Sinclair wrote that year, " +
+        "\"and by accident I hit it in the stomach.\" President Theodore Roosevelt sent two investigators to " +
+        "Chicago, whose report confirmed much of the book's account of the plants, and on 30 June 1906 he signed " +
+        "the Meat Inspection Act and the Pure Food and Drug Act.",
+      "Sinclair was born in Baltimore in 1878 and wrote some ninety books after this one. He spent its earnings " +
+        "on a short-lived cooperative house in New Jersey, ran for governor of California as the Democratic " +
+        "candidate in 1934 on his programme to End Poverty in California, won the Pulitzer Prize for fiction in " +
+        "1943 for <i>Dragon's Teeth</i>, and died in New Jersey in 1968.",
+      "The text here is the first edition, published by Doubleday, Page & Company in 1906, in its own spelling " +
+        "and with the Lithuanian words Sinclair gives his characters. The thirty-one chapters have no titles in " +
+        "the book, only their numerals. Its language about immigrants and about race is that of 1906; its " +
+        "account of the strike of 1904, in which Black strikebreakers are brought into the yards, draws on the " +
+        "racial prejudice of its time. Not included: the cover, the title page and the dedication page.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 31 }, (_, i) => i + 1),
+    page: (n) => "The Jungle (Sinclair, 1906)/Chapter " + n,
+    // the book gives its chapters no names, only their numerals: nothing is composed here
+    titleOf: (n) => "Chapter " + toRoman(n),
+    minChars: 3000,
+    /* The printed head of every chapter — "CHAPTER II", which the tab already says — and, over chapter I, the
+       half-title "THE JUNGLE". They arrive as one centred block, i.e. a blockquote. */
+    dropHeads: [/^(?:THE JUNGLE )?CHAPTER [IVXL]+\.?$/],
+    reFixes: [
+      // the printed "THE END" under chapter XXXI, a centred block, i.e. a quotation it is not
+      [/\n?<blockquote>\n<p>the end<\/p>\n<\/blockquote>\s*$/g, "", "XXXI: the printed THE END"],
+      // the blank line the transcription sets above the Lithuanian song in chapter I
+      [/<blockquote><br>\n/g, "<blockquote>\n", "I: a block opening on a blank line"],
+    ],
+  },
   "lewis-clark-journals": {
     title: "The Journals of Lewis and Clark",
     subtitle: "1804–1806",

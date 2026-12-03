@@ -3890,3 +3890,21 @@ holds the finished chapter, so a change to either function needs `--force`.
 
 Re-run after touching: `node .claude/fetch-book.js marx-capital --force` (38 fetches), check "capital: {tables:46,
 heads:38, headLines:114, sigs:6, partHeads:1}" and 1105 notes, then `node .claude/book-emend.js --check`.
+
+## The Jungle — a plain scan-backed transclusion, proofread, a second printing as witness (Dec 2026, Sinclair, first edition 1906)
+
+`The Jungle (Sinclair, 1906)` on Wikisource is the transclusion of `The Jungle (1906).djvu` (Doubleday, Page & Co., New York),
+one subpage per chapter (`/Chapter 1` … `/Chapter 31`), each a plain page range, so the entry needs no layout. The index is
+PROOFREAD (progress C), not validated — the rights line says "proofread". The chapters have no titles (`titleOf` gives the
+numeral, as the Meditations' does). Not in copyright in the United States; in life-plus-seventy countries until the end of
+2038 (Sinclair died in 1968), and `rights` says so. What it needed:
+- **`dropHeads`** takes each centred "CHAPTER II" and, over chapter I, "THE JUNGLE CHAPTER I"; two `reFixes` rows take the
+  printed THE END under XXXI and a blank line opening the Lithuanian song's block in I.
+- **Project Gutenberg 140 is a different printing** (American spelling where this scan has *centre*, *travelled*), so it is a
+  witness for slips, never a source of readings: a word-by-word diff gave the eleven emendations in `book-emend.json`, each
+  a reading the scan cannot mean (*a sill of his own*, *themtraps*, *fear least*), with Gutenberg's reading named. Its
+  editorial variants (*afterward*, *Jurgis'*, figures for numbers) are not taken.
+- Two footnotes, both Sinclair's. Eleven wrong glossary links are off (`book-gloss-off.json`), and Kansas in *Kansas City*.
+
+Re-run after touching: `node .claude/fetch-book.js sinclair-jungle --force` (31 fetches). Then check for 31 chapters, 2
+notes, about 148,000 words, no blockquote holding "CHAPTER" or "the end".
