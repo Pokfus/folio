@@ -35,12 +35,12 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1480", released: "2026-12-03T05:14Z" };
+window.FOLIO_VERSION = { v: "1.1481", released: "2026-12-03T06:06Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 17 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 18 new books; battle overviews",
     items: [
       "In the Library, a text whose author is not known now names its author as <b>Unknown</b> rather than Anonymous.",
       "<b>Listen</b> to any book in the Library: your device's voice reads it sentence by sentence — pause, step back and forward, or tap a sentence to start there.",
@@ -60,6 +60,7 @@ window.CHANGELOG = [
       "Charles Darwin's <b>The Voyage of the Beagle</b>, in his revised edition of 1845 with his notes, joins the Library.",
       "Charles Darwin's <b>The Descent of Man</b>, in his revised second edition of 1874, with his notes, joins the Library.",
       "The Library has a new book: <b>The Travels of Ibn Battuta</b>, in H. A. R. Gibb's 1929 selection, read off three scans of the printing.",
+      "The Marquis de Custine's <b>The Empire of the Czar</b>, his journey through Russia in 1839, joins the Library in the English translation of 1843.",
       "Diogenes Laertius's <b>Lives of Eminent Philosophers</b>, in R. D. Hicks's 1925 translation with the Greek beside it, joins the Library.",
       "<b>The Mahabharata</b> is in the Library: Kisari Mohan Ganguli's complete prose translation, all eighteen books and their 2,108 sections, with his notes.",
       "Adam Smith's <b>The Wealth of Nations</b> joins the Library, complete in its five Books, from Nelson's one-volume edition of 1852.",
