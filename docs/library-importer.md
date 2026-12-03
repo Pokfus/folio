@@ -3388,3 +3388,23 @@ What it settled, each a quiet failure if missed:
 
 Re-run after touching: `node .claude/fetch-book.js lewis-clark-journals` (cached), check "30 tabs, 1620 entries (Clark
 1183, Lewis 431, …)", "42 list or table block(s)", "365 run-together fraction(s)" and no warnings, then `node .claude/book-audit.js`.
+
+## `wikiChapters` and `sections: "bekkerbracket"` — a Gutenberg text typed onto the wiki, one page per Book (Dec 2026, Aristotle's Politics)
+
+Ellis's translation (`Politics (Ellis)/Book N`, `body: "plain"`) came from Project Gutenberg. Each Book is one page, its
+chapters are `===CHAPTER IV===` wiki headings, and its Bekker pages stand in the prose in square brackets (`[1253a]`,
+the first `[Bekker 1252a]`). Two gated passes in `cleanBody`, both running before `dropHeadings`:
+- **`wikiChapters: true`** removes the parser's `<div id="toc">` (`action=parse` emits one on a page with four or more
+  headings; index.php's render does not, so a test against a rendered page will not show it) and turns each `mw-heading3`
+  "CHAPTER <roman>" into a bold figure at the head of the next paragraph, as the Ethics shows its chapters. The heading may
+  carry an edit-link span after `</h3>`. The numeral is read and must move forward; a heading that is not a chapter head is
+  reported and left for `dropHeadings`.
+- **`sections: "bekkerbracket"`** turns each bracket into a `bk-n` with the Ethics' `data-n` key (page × 10, + 1 for b),
+  forward-only (Book I marks 1259b twice; the second is dropped and reported).
+
+Why Ellis and not Jowett: on 2026-12-03 Wikisource's scan-backed Jowett (`Index:Aristotle's Politics.djvu`) had only Book I
+proofread and the other Jowett page was deleted; Gutenberg was down. A `reFixes` row returns its text LITERALLY (no `$1`); a
+`book-emend.json` rule (`re`) does take `$1`, which is how Gutenberg's `_italic_` underscores became `<i>`.
+
+Re-run after touching: `node .claude/fetch-book.js aristotle-politics --force` (eight fetches), check chapters 13, 12, 18,
+16, 12, 8, 17, 7 and 161 section numbers, then `node .claude/book-emend.js --apply aristotle-politics`.
