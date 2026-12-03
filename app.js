@@ -13656,6 +13656,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Sinclair and Riis, read beside it, this muted violet stands 12.3 from its nearest, Jerome (not read beside Stanton),
      19.4 from Sinclair, and reads 4.55:1. */
   "Elizabeth Cady Stanton": "#75517E",
+  /* Dec 2026, adding Grant's Personal Memoirs: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css, the tightest #CBC9BF), maximising the CIE76 distance
+     from the 123 inks above. THE EURIPIDES TEST: held 19 or more from the American books read beside it (Lincoln,
+     Franklin, Douglass, Jefferson, Jacobs, Tocqueville): this slate violet stands 11.8 from its nearest, Luo Guanzhong,
+     35.7 from the nearest companion, Jacobs, 59.5 from Lincoln, and reads 4.60:1; the three inks placed the same day
+     above it stand off (Stanton 34.9, Sinclair 48.2, Riis 87.7). */
+  "Ulysses S. Grant": "#5742A8",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19913,6 +19920,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 5, label: "Volume V", note: "1858–1862" },
         { n: 6, label: "Volume VI", note: "1862–1863" },
         { n: 7, label: "Volume VII", note: "1863–1865" },
+      ],
+    },
+    {
+      id: "grant-personal-memoirs",
+      title: "Personal Memoirs of U. S. Grant",
+      author: "Ulysses S. Grant",
+      written: "1884–1885",
+      year: 1884,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the Preface is of 1 July 1885
+      glossUntil: 1885,
+      /* NO `translator`: written in English. */
+      edition: "Personal Memoirs of U. S. Grant, Charles L. Webster & Company, New York, 1885–1886, in two volumes",
+      /* Grant d. 1885, the volumes 1885–86 (New York); Gutenberg 4367's transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Ulysses S. Grant died in 1885, and Charles L. Webster & Company published the Personal Memoirs " +
+        "in New York in 1885 and 1886, so the book is out of copyright everywhere. The text is Project Gutenberg's " +
+        "transcription of both volumes.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/4367",
+      /* NO `origLang`. The Preface, Grant's seventy chapters, the Conclusion and the Appendix, each chapter's title
+         opening with its numeral; the two volumes are the two parts. */
+      chapterWord: "Section",
+      count: 73,
+      total: 73,
+      parts: [
+        { n: 1, label: "Volume I", note: "The Preface and chapters I–XXXIX — boyhood, West Point, the Mexican War, Fort Donelson, Shiloh, Vicksburg" },
+        { n: 2, label: "Volume II", note: "Chapters XL–LXX, the Conclusion and the Appendix — Chattanooga, the Virginia campaign of 1864, Appomattox" },
       ],
     },
     {

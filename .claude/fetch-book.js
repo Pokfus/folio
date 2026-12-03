@@ -27884,6 +27884,166 @@ const BOOKS = {
     titleOf: (n) => LINCOLN_TABS[n - 1].title || String(LINCOLN_TABS[n - 1].year),
     minChars: 1000,
   },
+  "grant-personal-memoirs": {
+    title: "Personal Memoirs of U. S. Grant",
+    author: "Ulysses S. Grant",
+    /* NO `translator`: written in English. */
+    edition: "Personal Memoirs of U. S. Grant, Charles L. Webster & Company, New York, 1885–1886, in two volumes",
+    /* Grant began the book after the failure of Grant & Ward in May 1884 and finished it at Mount McGregor in July
+       1885, days before his death on 23 July; the Preface is dated 1 July 1885. `year` is the earliest year
+       `written` states. */
+    written: "1884–1885",
+    year: 1884,
+    /* ---------- THE LICENCE, AND WHY THIS SOURCE ----------
+       Grant died in 1885 and Webster published the two volumes in New York in 1885 and 1886 (Volume I's title page,
+       an image in the Gutenberg file: "NEW YORK: CHARLES L. WEBSTER & COMPANY. 1885."), so the book is out of
+       copyright everywhere. Wikisource's chapter pages are a plain text pasted from Gutenberg, not a scan-backed
+       transcription (read, Dec 2026), so the source is Project Gutenberg 4367 itself, David Widger's HTML of both
+       volumes. gutenberg.org answered 503 when it was added, so `urls` names the same file on PGLAF's mirror.
+       ---------- WHAT IS TAKEN ----------
+       The Preface, the seventy chapters, the Conclusion and the Appendix (Grant's report of 22 July 1865 to the
+       Secretary of War), which close Volume II. Left out: the contents, the list of maps and illustrations, the maps
+       and pictures themselves, and the "ORGANIZATION CHARTS—UNION AND CONFEDERATE" the transcriber appended under
+       the head "FOOTNOTE", which are marked "[COMPILED.]" and are not in Grant's volumes. See `grantPrep`. */
+    rights:
+      "Public domain. Ulysses S. Grant died in 1885, and Charles L. Webster & Company published the Personal Memoirs " +
+      "in New York in 1885 and 1886, so the book is out of copyright everywhere. The text is Project Gutenberg's " +
+      "transcription of both volumes.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/4367",
+    urls: ["https://gutenberg.pglaf.org/4/3/6/4367/4367-h/4367-h.htm"],
+    layout: "pgchapters",
+    /* the file's heads, figures and tables are reshaped into James's form first — see `grantPrep` */
+    prep: "grant",
+    chapterHead: /<h5 id="CHAPTER_([IVXL]+)">/,
+    front: [{ n: 1, vol: 1, anchor: 'id="PREFACE"' }],
+    back: [{ n: 72, vol: 1, anchor: 'id="CONCLUSION"' }, { n: 73, vol: 1, anchor: 'id="APPENDIX"' }],
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text. */
+    about: [
+      "<b>Personal Memoirs of U. S. Grant</b> is the story of the general who won the American Civil War, told by " +
+        "himself in the last year of his life. It opens plainly — <i>My family is American, and has been for " +
+        "generations, in all its branches, direct and collateral</i> — and follows him from his birth at Point " +
+        "Pleasant, Ohio, in 1822, through West Point, which he left in 1843, and the war with Mexico, where he served " +
+        "under Taylor and Scott and which he calls <i>one of the most unjust ever waged by a stronger against a weaker " +
+        "nation</i>. <i>The Southern rebellion</i>, he adds, <i>was largely the outgrowth of the Mexican war</i>. Then " +
+        "come garrison life on the Pacific coast, his resignation from the army in 1854 and hard years in civil life, " +
+        "ending as a clerk in his father's leather store at Galena, Illinois (chapters I–XVI).",
+      "The rest is the Civil War, from the colonelcy of a volunteer regiment in 1861 to the grand review of the " +
+        "armies in Washington in May 1865: Belmont; Fort Donelson, where he offered the Confederate commander " +
+        "<i>No terms except an unconditional and immediate surrender</i>; Shiloh; the long campaign that ended in " +
+        "the surrender of Vicksburg; the relief of Chattanooga; then, as lieutenant-general commanding all the armies " +
+        "of the United States, the campaign of 1864 in Virginia — the Wilderness, Spottsylvania, Cold Harbor and the " +
+        "siege of Petersburg — and the pursuit that ended at Appomattox. Of Lee's surrender he writes that his own " +
+        "feelings <i>were sad and depressed. I felt like anything rather than rejoicing at the downfall of a foe who " +
+        "had fought so long and valiantly</i>. The Conclusion begins: <i>The cause of the great War of the Rebellion " +
+        "against the United States will have to be attributed to slavery.</i> The book stops with the war; it does " +
+        "not reach his two terms as President (1869–1877).",
+      "Grant wrote it for money, as his Preface says: after the failure of the firm of Grant & Ward in 1884 left him " +
+        "ruined, the editor of the Century Magazine asked him for some articles, and <i>I consented for the money it " +
+        "gave me; for at that moment I was living upon borrowed money</i>. That autumn he learned that he had cancer " +
+        "of the throat. He went on writing, at his house in New York and from June 1885 at Mount McGregor, near " +
+        "Saratoga, where he finished the book in July and died on 23 July 1885. His friend Mark Twain's firm, Charles " +
+        "L. Webster & Company, sold it by subscription in two volumes, and it earned his widow, Julia Grant, a fortune. " +
+        "A note in chapter XLIV says that from that point the first volume was written <i>after his great illness in " +
+        "April</i>, and that he arranged it between the 10th and 18th of July, 1885.",
+      "The text is Project Gutenberg's transcription of Webster's two volumes (1885–1886), in their American spelling. " +
+        "It is given in its own order: the Preface, the seventy chapters, the Conclusion and the Appendix — Grant's " +
+        "official report of 22 July 1865 on the operations of the armies in 1864–65 — so a tab's number runs one " +
+        "ahead of the chapter's, whose Roman numeral opens each title; the two volumes are the two parts. The " +
+        "bracketed notes inside some chapters are the book's own, and so are the two tables of losses. Not " +
+        "included: the title pages, the contents, the list of maps and illustrations, the maps, portraits and " +
+        "pictures themselves, so where the text refers to a map there is none to see, and the organisation charts " +
+        "the transcriber appended, which are not in Grant's volumes. Where the transcription runs a long line of " +
+        "asterisks to mark an omission in a quoted order or letter, it is set here as five.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 73 }, (_, i) => i + 1),
+    /* Grant's chapter heads, transcribed from the file's own heads (they agree with its contents), set in title case
+       here because the house form's would give "M'clernand" and "Mcpherson"; a head's closing stop is dropped, and
+       chapter LXVI's head ends in a stray "&gt;" in the file, left off. The numerals are Grant's. */
+    titleOf: (n) => [null, "Preface",
+      "I. Ancestry—Birth—Boyhood",
+      "II. West Point—Graduation",
+      "III. Army Life—Causes of the Mexican War—Camp Salubrity",
+      "IV. Corpus Christi—Mexican Smuggling—Spanish Rule in Mexico—Supplying Transportation",
+      "V. Trip to Austin—Promotion to Full Second Lieutenant—Army of Occupation",
+      "VI. Advance of the Army—Crossing the Colorado—The Rio Grande",
+      "VII. The Mexican War—The Battle of Palo Alto—The Battle of Resaca de la Palma—Army of Invasion—General Taylor—Movement on Camargo",
+      "VIII. Advance on Monterey—The Black Fort—The Battle of Monterey—Surrender of the City",
+      "IX. Political Intrigue—Buena Vista—Movement Against Vera Cruz—Siege and Capture of Vera Cruz",
+      "X. March to Jalapa—Battle of Cerro Gordo—Perote—Puebla—Scott and Taylor",
+      "XI. Advance on the City of Mexico—Battle of Contreras—Assault at Churubusco—Negotiations for Peace—Battle of Molino del Rey—Storming of Chapultepec—San Cosme—Evacuation of the City—Halls of the Montezumas",
+      "XII. Promotion to First Lieutenant—Capture of the City of Mexico—The Army—Mexican Soldiers—Peace Negotiations",
+      "XIII. Treaty of Peace—Mexican Bull Fights—Regimental Quartermaster—Trip to Popocatapetl—Trip to the Caves of Mexico",
+      "XIV. Return of the Army—Marriage—Ordered to the Pacific Coast—Crossing the Isthmus—Arrival at San Francisco",
+      "XV. San Francisco—Early California Experiences—Life on the Pacific Coast—Promoted Captain—Flush Times in California",
+      "XVI. Resignation—Private Life—Life at Galena—The Coming Crisis",
+      "XVII. Outbreak of the Rebellion—Presiding at a Union Meeting—Mustering Officer of State Troops—Lyon at Camp Jackson—Services Tendered to the Government",
+      "XVIII. Appointed Colonel of the 21st Illinois—Personnel of the Regiment—General Logan—March to Missouri—Movement Against Harris at Florida, Mo.—General Pope in Command—Stationed at Mexico, Mo.",
+      "XIX. Commissioned Brigadier-General—Command at Ironton, Mo.—Jefferson City—Cape Girardeau—General Prentiss—Seizure of Paducah—Headquarters at Cairo",
+      "XX. General Fremont in Command—Movement Against Belmont—Battle of Belmont—A Narrow Escape—After the Battle",
+      "XXI. General Halleck in Command—Commanding the District of Cairo—Movement on Fort Henry—Capture of Fort Henry",
+      "XXII. Investment of Fort Donelson—The Naval Operations—Attack of the Enemy—Assaulting the Works—Surrender of the Fort",
+      "XXIII. Promoted Major-General of Volunteers—Unoccupied Territory—Advance upon Nashville—Situation of the Troops—Confederate Retreat—Relieved of the Command—Restored to the Command—General Smith",
+      "XXIV. The Army at Pittsburg Landing—Injured by a Fall—The Confederate Attack at Shiloh—The First Day's Fight at Shiloh—General Sherman—Condition of the Army—Close of the First Day's Fight—The Second Day's Fight—Retreat and Defeat of the Confederates",
+      "XXV. Struck by a Bullet—Precipitate Retreat of the Confederates—Intrenchments at Shiloh—General Buell—General Johnston—Remarks on Shiloh",
+      "XXVI. Halleck Assumes Command in the Field—The Advance upon Corinth—Occupation of Corinth—The Army Separated",
+      "XXVII. Headquarters Moved to Memphis—On the Road to Memphis—Escaping Jackson—Complaints and Requests—Halleck Appointed Commander-in-Chief—Return to Corinth—Movements of Bragg—Surrender of Clarksville—The Advance upon Chattanooga—Sheridan Colonel of a Michigan Regiment",
+      "XXVIII. Advance of Van Dorn and Price—Price Enters Iuka—Battle of Iuka",
+      "XXIX. Van Dorn's Movements—Battle of Corinth—Command of the Department of the Tennessee",
+      "XXX. The Campaign Against Vicksburg—Employing the Freedmen—Occupation of Holly Springs—Sherman Ordered to Memphis—Sherman's Movements Down the Mississippi—Van Dorn Captures Holly Springs—Collecting Forage and Food",
+      "XXXI. Headquarters Moved to Holly Springs—General M'Clernand in Command—Assuming Command at Young's Point—Operations Above Vicksburg—Fortifications About Vicksburg—The Canal—Lake Providence—Operations at Yazoo Pass",
+      "XXXII. The Bayous West of the Mississippi—Criticisms of the Northern Press—Running the Batteries—Loss of the Indianola—Disposition of the Troops",
+      "XXXIII. Attack on Grand Gulf—Operations Below Vicksburg",
+      "XXXIV. Capture of Port Gibson—Grierson's Raid—Occupation of Grand Gulf—Movement Up the Big Black—Battle of Raymond",
+      "XXXV. Movement Against Jackson—Fall of Jackson—Intercepting the Enemy—Battle of Champion's Hill",
+      "XXXVI. Battle of Black River Bridge—Crossing the Big Black—Investment of Vicksburg—Assaulting the Works",
+      "XXXVII. Siege of Vicksburg",
+      "XXXVIII. Johnston's Movements—Fortifications at Haines' Bluff—Explosion of the Mine—Explosion of the Second Mine—Preparing for the Assault—The Flag of Truce—Meeting with Pemberton—Negotiations for Surrender—Accepting the Terms—Surrender of Vicksburg",
+      "XXXIX. Retrospect of the Campaign—Sherman's Movements—Proposed Movement upon Mobile—A Painful Accident—Ordered to Report at Cairo",
+      "XL. First Meeting with Secretary Stanton—General Rosecrans—Commanding Military Division of Mississippi—Andrew Johnson's Address—Arrival at Chattanooga",
+      "XLI. Assuming the Command at Chattanooga—Opening a Line of Supplies—Battle of Wauhatchie—On the Picket Line",
+      "XLII. Condition of the Army—Rebuilding the Railroad—General Burnside's Situation—Orders for Battle—Plans for the Attack—Hooker's Position—Sherman's Movements",
+      "XLIII. Preparations for Battle—Thomas Carries the First Line of the Enemy—Sherman Carries Missionary Ridge—Battle of Lookout Mountain—General Hooker's Fight",
+      "XLIV. Battle of Chattanooga—A Gallant Charge—Complete Rout of the Enemy—Pursuit of the Confederates—General Bragg—Remarks on Chattanooga",
+      "XLV. The Relief of Knoxville—Headquarters Moved to Nashville—Visiting Knoxville—Cipher Dispatches—Withholding Orders",
+      "XLVI. Operations in Mississippi—Longstreet in East Tennessee—Commissioned Lieutenant-General—Commanding the Armies of the United States—First Interview with President Lincoln",
+      "XLVII. The Military Situation—Plans for the Campaign—Sheridan Assigned to Command of the Cavalry—Flank Movements—Forrest at Fort Pillow—General Banks's Expedition—Colonel Mosby—An Incident of the Wilderness Campaign",
+      "XLVIII. Commencement of the Grand Campaign—General Butler's Position—Sheridan's First Raid",
+      "XLIX. Sherman's Campaign in Georgia—Siege of Atlanta—Death of General McPherson—Attempt to Capture Andersonville—Capture of Atlanta",
+      "L. Grand Movement of the Army of the Potomac—Crossing the Rapidan—Entering the Wilderness—Battle of the Wilderness",
+      "LI. After the Battle—Telegraph and Signal Service—Movement by the Left Flank",
+      "LII. Battle of Spottsylvania—Hancock's Position—Assault of Warren's and Wright's Corps—Upton Promoted on the Field—Good News from Butler and Sheridan",
+      "LIII. Hancock's Assault—Losses of the Confederates—Promotions Recommended—Discomfiture of the Enemy—Ewell's Attack—Reducing the Artillery",
+      "LIV. Movement by the Left Flank—Battle of North Anna—An Incident of the March—Moving on Richmond—South of the Pamunkey—Position of the National Army",
+      "LV. Advance on Cold Harbor—An Anecdote of the War—Battle of Cold Harbor—Correspondence with Lee—Retrospective",
+      "LVI. Left Flank Movement Across the Chickahominy and James—General Lee—Visit to Butler—The Movement on Petersburg—The Investment of Petersburg",
+      "LVII. Raid on the Virginia Central Railroad—Raid on the Weldon Railroad—Early's Movement upon Washington—Mining the Works Before Petersburg—Explosion of the Mine Before Petersburg—Campaign in the Shenandoah Valley—Capture of the Weldon Railroad",
+      "LVIII. Sheridan's Advance—Visit to Sheridan—Sheridan's Victory in the Shenandoah—Sheridan's Ride to Winchester—Close of the Campaign for the Winter",
+      "LIX. The Campaign in Georgia—Sherman's March to the Sea—War Anecdotes—The March on Savannah—Investment of Savannah—Capture of Savannah",
+      "LX. The Battle of Franklin—The Battle of Nashville",
+      "LXI. Expedition Against Fort Fisher—Attack on the Fort—Failure of the Expedition—Second Expedition Against the Fort—Capture of Fort Fisher",
+      "LXII. Sherman's March North—Sheridan Ordered to Lynchburg—Canby Ordered to Move Against Mobile—Movements of Schofield and Thomas—Capture of Columbia, South Carolina—Sherman in the Carolinas",
+      "LXIII. Arrival of the Peace Commissioners—Lincoln and the Peace Commissioners—An Anecdote of Lincoln—The Winter Before Petersburg—Sheridan Destroys the Railroad—Gordon Carries the Picket Line—Parke Recaptures the Line—The Line of Battle of White Oak Road",
+      "LXIV. Interview with Sheridan—Grand Movement of the Army of the Potomac—Sheridan's Advance on Five Forks—Battle of Five Forks—Parke and Wright Storm the Enemy's Line—Battles Before Petersburg",
+      "LXV. The Capture of Petersburg—Meeting President Lincoln in Petersburg—The Capture of Richmond—Pursuing the Enemy—Visit to Sheridan and Meade",
+      "LXVI. Battle of Sailor's Creek—Engagement at Farmville—Correspondence with General Lee—Sheridan Intercepts the Enemy",
+      "LXVII. Negotiations at Appomattox—Interview with Lee at McLean's House—The Terms of Surrender—Lee's Surrender—Interview with Lee After the Surrender",
+      "LXVIII. Morale of the Two Armies—Relative Conditions of the North and South—President Lincoln Visits Richmond—Arrival at Washington—President Lincoln's Assassination—President Johnson's Policy",
+      "LXIX. Sherman and Johnston—Johnston's Surrender to Sherman—Capture of Mobile—Wilson's Expedition—Capture of Jefferson Davis—General Thomas's Qualities—Estimate of General Canby",
+      "LXX. The End of the War—The March to Washington—One of Lincoln's Anecdotes—Grand Review at Washington—Characteristics of Lincoln and Stanton—Estimate of the Different Corps Commanders",
+      "Conclusion",
+      "Appendix: Report of Lieutenant-General U. S. Grant, of the United States Armies, 1864–65",
+    ][n],
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 40 },
+      { n: 2, label: "Volume II", from: 41, to: 73 },
+    ],
+    /* the Preface is the shortest division, 2,867 characters */
+    minChars: 2500,
+  },
   "bradford-plymouth-plantation": {
     title: "Of Plymouth Plantation",
     // the manuscript's own head is "Of Plimoth Plantation"; the shelf uses the spelling every reader looks for
@@ -44363,6 +44523,13 @@ function extractPgChapters(vols, BOOK, warn) {
     }
     for (const m of body.matchAll(new RegExp(BOOK.chapterHead.source, "g")))
       divs.push({ roman: m[1], seg: cut(m.index) });
+    /* `back` (Dec 2026, Grant): a division after the numbered chapters, named by its anchor as `front` is */
+    for (const f of BOOK.back || []) {
+      if (f.vol !== v + 1) continue;
+      const at = body.indexOf(f.anchor);
+      if (at < 0) throw new Error("the back-matter anchor " + f.anchor + " is not in volume " + (v + 1));
+      divs.push({ n: f.n, seg: cut(body.lastIndexOf("<h", at)) });
+    }
   });
   const off = (BOOK.front || []).length;
   divs.filter((d) => d.roman).forEach((d, i) => {
@@ -45078,6 +45245,68 @@ function franklinPrep(h, warn) {
   h = h.replace(/<div class="center">(<i>Form of the pages\.<\/i>|"<span class="smcap">Advertisement<\/span>\.)<\/div>/g, "<h6>$1</h6>");
   want("quotations set apart", 3, /<p class="one">/g);
   h = h.replace(/<p class="one">([\s\S]*?)<\/p>/g, "<blockquote><p>$1</p></blockquote>");
+  return h;
+}
+/* ============================================================
+   GRANT'S PERSONAL MEMOIRS — Widger's Gutenberg file reshaped into the `pgchapters` form    (prep: "grant")
+   ============================================================
+   Dec 2026. Project Gutenberg 4367 is both of Webster's volumes (1885–86) in one HTML file: the Preface, seventy
+   chapters, the Conclusion and the Appendix (Grant's report of 22 July 1865), every head an <h2> and its title an
+   <h3>, with no division rules, maps and pictures as `<div class="fig">`, two tables of losses as bare <table>s,
+   and after the Appendix "ORGANIZATION CHARTS" under an <h2> "FOOTNOTE" — orders of battle the transcriber
+   compiled, marked "[COMPILED.]", which Grant's volumes do not print. `grantPrep` rewrites it into James's form,
+   every rewrite counted and throwing on a mismatch:
+   · a `<hr class="chap">` before each of the 77 <h2>s, so a division runs to the next head and the contents, the
+     list of maps, the "VOLUME II." title with its frontispiece and the charts fall outside every division;
+   · the Preface, Conclusion and Appendix heads become `<h5 id="…">` (the entry's `front` and `back`), each chapter
+     head `<h5 id="CHAPTER_<roman>">`, and the title under it an <h4>, which `extractPgChapters` drops (the tab
+     carries it, from `titleOf`);
+   · the figures become `figcenter` blocks, dropped and counted; the tables are wrapped in a centred block and kept,
+     their first row set as heads, the rows of empty cells dropped and the dot leaders after a name taken off;
+   · a run of five or more asterisks — the transcriber's line for the printed row of stars that marks an omission
+     inside a quoted order or letter — is set as "* * * * *"; the shorter "* * *" runs are left as typed;
+   · the printer's "THE END" after the Appendix's signature goes. */
+function grantPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("grant: expected " + n + " " + what + ", found " + k); };
+  h = h.replace(/<br\s*\/?\s*>/g, "<br>");
+  h = h.replace(/&([A-Za-z]+);/g, (w, k) => {
+    if (k === "mdash") return "—";
+    if (!/^(?:amp|lt|gt|quot|nbsp)$/.test(k)) warn("grant: an entity the prep does not know: " + w);
+    return w;
+  });
+  want("<h2> heads", 77, /<h2>/g);
+  h = h.replace(/<h2>/g, '<hr class="chap"><h2>');
+  h = h.replace(/<h2>PREFACE\.<\/h2>/, '<h5 id="PREFACE">PREFACE.</h5>');
+  h = h.replace(/<h2><a id="conclusion"><\/a>CONCLUSION\.<\/h2>/, '<h5 id="CONCLUSION">CONCLUSION.</h5>');
+  h = h.replace(/<h2><a id="appendix"><\/a>APPENDIX<\/h2>(\s*)<h3>/, '<h5 id="APPENDIX">APPENDIX</h5>$1<h4>');
+  want("front and back heads", 3, /<h5 id="(?:PREFACE|CONCLUSION|APPENDIX)">/g);
+  let n = 0;
+  h = h.replace(/<h2><a id="ch(\d+)"><\/a>CHAPTER ([IVXL]+)\.<\/h2>((?:\s|<div class="fig"[^>]*>[\s\S]*?<\/div>)*)<h3>/g, (w, k, r, gap) => {
+    n++;
+    if (+k !== n || r !== toRoman(n)) warn("grant: chapter " + n + " is anchored ch" + k + " and headed " + r);
+    return '<h5 id="CHAPTER_' + r + '">CHAPTER ' + r + ".</h5>" + gap + "<h4>";
+  });
+  if (n !== 70) throw new Error("grant: expected 70 chapter heads and titles, found " + n);
+  h = h.replace(/(<h4>[\s\S]*?)<\/h3>/g, "$1</h4>");
+  want("chapter and appendix titles", 71, /<h4>/g);
+  want("figures", 94, /<div class="fig"/g);
+  h = h.replace(/<div class="fig"/g, '<div class="figcenter"');
+  want("tables", 2, /<table>/g);
+  let empty = 0, leaders = 0;
+  h = h.replace(/<table>([\s\S]*?)<\/table>/g, (w, t) => {
+    t = t.replace(/<tr>\s*(?:<td[^>]*>(?:\s|&nbsp;)*<\/td>\s*)+<\/tr>/g, () => { empty++; return ""; });
+    t = t.replace(/<tr>([\s\S]*?)<\/tr>/, (x, r) => "<tr>" + r.replace(/<(\/?)td\b/g, "<$1th") + "</tr>");
+    t = t.replace(/\s*\.{3,}(?:\s|&nbsp;)*<\/td>/g, () => { leaders++; return "</td>"; });
+    return '<div class="center"><table>' + t + "</table></div>";
+  });
+  if (empty !== 2) warn("grant: " + empty + " empty table row(s) dropped (2 expected)");
+  want("printer's closing line", 1, /<p>THE END<\/p>/g);
+  h = h.replace(/<p>THE END<\/p>/, "");
+  let stars = 0;
+  h = h.replace(/\*{5,}/g, () => { stars++; return "* * * * *"; });
+  console.log("  grant: 77 heads ruled, 70 chapter titles and the appendix's set as <h4>, 94 figures, 2 tables (" + empty +
+    " empty row(s), " + leaders + " dot leader(s) taken off), " + stars + " row(s) of asterisks set as five");
   return h;
 }
 
@@ -50610,7 +50839,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +
