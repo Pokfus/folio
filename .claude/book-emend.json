@@ -4857,6 +4857,19 @@
   {"ch":33,"in":"text","from":"</sup>:> <q>Dost thou","to":"</sup>: <q>Dost thou","kind":"stray apparatus","why":"a stray '>' typed after the colon that introduces the epigram (4.20)"},
   {"ch":44,"in":"text","from":"also he is to be admired</p>","to":"also he is to be admired.</p>","kind":"typo","why":"the full stop missing at the end of the Life's last sentence (5.74)"}
  ],
+ "sinclair-jungle": [
+  {"ch":1,"in":"text","from":"developed a sill\nof his own","to":"developed a will\nof his own","kind":"scan misreading","why":"w read as s; 'a sill of his own' has no sense (Project Gutenberg 140 reads 'a will of his own')"},
+  {"ch":1,"in":"text","from":"over and over again with-\nout rest","to":"over and over again without rest","kind":"line-break hyphen","why":"a line break left inside the word (it prints as 'with- out'); Project Gutenberg 140 reads 'without'"},
+  {"ch":3,"in":"text","from":"curled-hair works fur the cattle tails","to":"curled-hair works for the cattle tails","kind":"scan misreading","why":"o read as u; Project Gutenberg 140 reads 'works for the cattle tails'"},
+  {"ch":5,"in":"text","from":"cleaning out themtraps","to":"cleaning out the traps","kind":"run-together","why":"a space lost and a letter added; non-word (Project Gutenberg 140 reads 'cleaning out the traps')"},
+  {"ch":5,"in":"text","from":"her—it it was doubtful","to":"her—it was doubtful","kind":"doubled word","why":"a doubled word (Project Gutenberg 140 reads 'her—it was doubtful')"},
+  {"ch":5,"in":"text","from":"the predecessor of Jones had been jammed","to":"the predecessor of Jonas had been jammed","kind":"scan misreading","why":"the chapter's truck-pusher is Jonas, not the packer Jones (Project Gutenberg 140 reads 'the predecessor of Jonas')"},
+  {"ch":5,"in":"text","from":"would have vanished; was Jurgis's task","to":"would have vanished; it was Jurgis's task","kind":"scan misreading","why":"a word lost: the clause has no subject (Project Gutenberg 140 reads 'it was Jurgis' task')"},
+  {"ch":10,"in":"text","from":"For long time Ona had seen","to":"For a long time Ona had seen","kind":"scan misreading","why":"a word lost (Project Gutenberg 140 reads 'For a long time Ona had seen')"},
+  {"ch":11,"in":"text","from":"household expenses once account more","to":"household expenses once more","kind":"scan misreading","why":"a stray word from the line above ('a bank account'); Project Gutenberg 140 reads 'once more'"},
+  {"ch":15,"in":"text","from":"Then he began to to make love to me","to":"Then he began to—to make love to me","kind":"scan misreading","why":"the dash of a broken-off phrase lost, leaving a doubled word (Project Gutenberg 140 reads 'began to—to make love')"},
+  {"ch":27,"in":"text","from":"in an agony of fear least some one","to":"in an agony of fear lest some one","kind":"wrong word","why":"'least' for 'lest' (Project Gutenberg 140 reads 'fear lest some one')"}
+ ],
  "stowe-uncle-toms-cabin": [
   {"ch":15,"in":"text","from":"said Miss Opheha, as she","to":"said Miss Ophelia, as she","kind":"scan misreading","why":"li read as h; non-word (Ophelia 306 times; Project Gutenberg 203 reads Ophelia)"},
   {"ch":34,"in":"text","from":"visiters lised to praise","to":"visiters used to praise","kind":"scan misreading","why":"u read as li; non-word (Project Gutenberg 203 reads 'used to praise me')"},

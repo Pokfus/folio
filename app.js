@@ -13638,6 +13638,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      19 or more from the books read beside it (Douglass, Jacobs, Stowe, Lincoln, Roosevelt, Franklin, Tocqueville): this
      sepia brown stands 12.0 from its nearest, Sigmund Freud, 36.5 from the nearest companion, and reads 4.64:1. */
   "Jacob A. Riis": "#815226",
+  /* Dec 2026, adding The Jungle: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest light
+     paper, #DAD8CF), maximising the CIE76 distance from the 123 inks above. THE EURIPIDES TEST: held 19 or more from
+     Stowe, Lincoln, Roosevelt, Marx and Douglass, read beside it, this dusky plum stands 12.2 from its nearest, Ashoka,
+     33.1 from the nearest of those, and reads 4.65:1. */
+  "Upton Sinclair": "#8E4464",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19184,6 +19189,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 45,
       total: 45,
+    },
+    {
+      id: "sinclair-jungle",
+      title: "The Jungle",
+      author: "Upton Sinclair",
+      written: "1905–1906",
+      year: 1905,
+      added: "2026-12-03",
+      tradition: "Modern science and thought",
+      form: "Tales and fiction",
+      /* NO `translator`: written in English. */
+      edition: "The first edition, Doubleday, Page & Company, New York, 1906",
+      /* ONE LIMIT, stated: published in 1906, but Sinclair died in 1968. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States: Upton Sinclair published The Jungle in 1906 — before 1929 — so its " +
+        "copyright has expired there. Sinclair died in 1968, so where the term is the author's life plus seventy " +
+        "years, including the United Kingdom and the European Union, the novel remains in copyright until the end " +
+        "of 2038. The text is the proofread Wikisource transcription of the first edition, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Jungle_(Sinclair,_1906)",
+      /* NO `origLang`: the book is English. Thirty-one untitled chapters in one volume, so no `parts`. */
+      chapterWord: "Chapter",
+      count: 31,
+      total: 31,
     },
     {
       id: "paine-common-sense",
