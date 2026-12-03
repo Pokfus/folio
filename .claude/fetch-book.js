@@ -25952,6 +25952,143 @@ const BOOKS = {
     /* chapter IX of the first volume is about 1,800 characters, Book Two's chapter XIV about 1,200 */
     minChars: 1000,
   },
+  "gandhi-hind-swaraj": {
+    title: "Hind Swaraj",
+    // the title page's English title, which the 1910 translation was published under
+    subtitle: "Indian Home Rule",
+    author: "Mohandas K. Gandhi",
+    // Gandhi's own English: the Foreword calls it "a free translation of the original which is in Gujarati"
+    translator: "Mohandas K. Gandhi",
+    edition: "Hind Swaraj or Indian Home Rule, Ganesh & Co., Madras, 1919 (the 1910 translation reprinted)",
+    written: "1909",
+
+    /* ---------- THE LICENCE, AND WHY THIS PRINTING ----------
+       Gandhi wrote Hind Swaraj in Gujarati in November 1909 and published his English translation, Indian
+       Home Rule, in 1910; he died in 1948. Public domain in India (sixty years after the author's death,
+       since 2009), on life-plus-seventy since 2019, and in the United States as a work published before
+       1929. English Wikisource has NO 1910 printing (asked of the wiki on 2026-12-03): its disambiguation
+       page `Indian Home Rule` lists the 1919 Madras printing (scan-backed), a "5th edition" of 1922 with no
+       scan and the 1938 Navajivan edition. The 1919 printing is taken because it is the 1910 text: Gandhi's
+       Foreword in it (Bombay, 28 May 1919) says "The value at the present moment lies in re-printing it as
+       it is", and that he would alter one word if he revised it. Its Index (`Hind Swaraj or Indian Home
+       Rule.djvu`) is VALIDATED (Progress=T, February 2023).
+       ---------- WHAT IS TAKEN, AND HOW ----------
+       The wiki's work page transcludes only chapters I–VI (Transclusion=no on the Index), so the book is
+       read off the scan pages themselves: ONE parse of djvu pp. 13–148 (printed pp. 1–136) cut at its
+       twenty printed "CHAPTER" heads (`parseText` + `cut`, see cutAtChapterHeads — the head's numeral is
+       checked in order and its title block under it goes with it), and one parse of pp. 149–156 for the
+       Appendices. NOT taken: C. Rajagopalachari's Note for the Satyagraha Sabha (6 June 1919; he died in
+       1972, so it is not clear of copyright in India) and Gandhi's 1919 Foreword, which are this printing's
+       and not the 1910 book's; the title page and the contents. */
+    rights:
+      "Public domain. Mohandas K. Gandhi wrote Hind Swaraj in Gujarati in 1909, published his own English " +
+      "translation in 1910 and died in 1948. The text is the validated Wikisource transcription of the " +
+      "Madras reprint of 1919, which gives the 1910 translation unrevised. That printing's prefatory note by " +
+      "C. Rajagopalachari is not reproduced.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Indian_Home_Rule_(1919_edition)",
+
+    /* THE FRONT MATTER — chapter 0, authored here. Every claim about the book is read off it (the
+       dialogue, the chapter heads, the tiger, the railways, lawyers and doctors, passive resistance, the
+       reading list); the circumstances of its writing are the record every account gives. */
+    about: [
+      "<b>Hind Swaraj</b> — Indian self-rule — is the short book in which Mohandas K. Gandhi first set out " +
+        "the ideas he would carry into the struggle for India's independence. He wrote it in Gujarati in " +
+        "November 1909, on board the ship that was taking him back from London to South Africa, where he " +
+        "was leading the campaign of the Indian community against the Transvaal's laws. In London he had " +
+        "argued with young Indian nationalists who believed that the British could be driven out only by " +
+        "force, and the book is his answer to them.",
+      "It is written as a conversation between a <i>Reader</i>, an impatient young nationalist, and an " +
+        "<i>Editor</i>, Gandhi himself, who then edited the weekly <i>Indian Opinion</i>. The Reader wants " +
+        "Home Rule; the Editor asks what he means by it, and finds that he wants the English system without " +
+        "the English — in the book's words, <i>English rule without the Englishman</i>. The Editor's " +
+        "argument is that India was not taken by the English but given to them, and is kept in subjection " +
+        "less by their guns than by Indians' own wish for what he calls modern civilisation: railways, " +
+        "lawyers, doctors, machinery and the English kind of education, each of which has a chapter.",
+      "Against that he sets what he calls true civilisation, and against violence <i>passive " +
+        "resistance</i>, the refusal to obey an unjust law and the readiness to suffer the penalty, which " +
+        "Gandhi's campaign in South Africa had already practised under the name <i>satyagraha</i>. Real " +
+        "self-rule, he argues, begins with each person's rule over himself. The book ends with a list of " +
+        "what Indians must do, and two appendices: the books he recommends, by Tolstoy, Thoreau, Ruskin, " +
+        "Mazzini, Dadabhai Naoroji and others, and a set of testimonies by Europeans to the worth of " +
+        "India's ancient civilisation.",
+      "The Gujarati text appeared in the columns of <i>Indian Opinion</i> in December 1909 and as a book " +
+        "early in 1910, and the government of Bombay seized it as seditious. Gandhi answered by publishing " +
+        "his own English translation, <i>Indian Home Rule</i>, in 1910. He returned to India in 1915. Over " +
+        "the next three decades he led the movements of non-cooperation and civil disobedience against " +
+        "British rule, and he never retracted the book. India became independent in August 1947; Gandhi " +
+        "was shot dead in Delhi on 30 January 1948.",
+      "The text here is a reprint of the 1910 translation published in <b>Madras</b> in 1919 by Ganesh & " +
+        "Co., when Gandhi was beginning his first all-India campaign. In a foreword to that printing he " +
+        "wrote that its value lay in reprinting it unchanged, and that the only word he would alter was " +
+        "his description of Parliament, which an English friend had found indelicate. Its spelling is " +
+        "1910's (<i>Mahomedans</i>, <i>civilisation</i>). Not included: the title page, the contents, a " +
+        "note by C. Rajagopalachari and Gandhi's 1919 foreword.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 21 }, (_, i) => i + 1),
+    page: (n) => "Indian Home Rule (1919 edition)" + (n === 21 ? "/Appendices" : ""),
+    // the twenty chapters are one run of scan pages; the Appendices follow the "136" that ends chapter XX
+    parseText: (n) => '<pages index="Hind Swaraj or Indian Home Rule.djvu" ' +
+      (n === 21 ? "from=149 to=156" : "from=13 to=148") + " />\n<references/>",
+    cut: (n) => (n <= 20 ? n : null),
+    reFixes: [
+      /* THE APPENDICES' OWN TITLE PAGE (djvu p. 149) lists the two appendices before the first is headed, so the
+         heads "APPENDICES:", "Some Authorities.", "Testimonies by Eminent Men." and "APPENDICES." stand above
+         the "Some Authorities." that opens the reading list: the tab already says Appendices, and both
+         appendices keep their own heads below. */
+      /* Page 37 opens on the Editor's answer with no paragraph break after the Reader's question that ends page 36. */
+      [/(?<=To what do you ascribe this state of England\?) (?=Editor: It is not due)/g, "</p>\n<p>",
+       "V: the Editor's answer at the head of printed page 25, its own paragraph"],
+      [/^<blockquote>\n<p><b>APPENDICES:<\/b><\/p>\n<\/blockquote>\n<blockquote>\n<p><b>Some Authorities\.<\/b><\/p>\n<\/blockquote>\n<blockquote>\n<p><b>Testimonies by Eminent Men\.<\/b><\/p>\n<\/blockquote>\n<blockquote>\n<p><b>APPENDICES\.<\/b><\/p>\n<\/blockquote>\n/g,
+       "", "Appendices: the title page's list of the two appendices above the first"],
+      /* CENTRED LINES — each testimony's author, his description, its date, Mulhall's source line — arrive as
+         blocks, i.e. blockquotes, which would read as quotations: set as plain lines (the Douglass entry's
+         two rows), a one-paragraph block that opens on bold, italic, "(" or a dash. */
+      [/<blockquote>\n(?=<p>(?:<b>|<i>|\(<i>|—)(?:(?!<\/?p>)[^\n])*<\/p>\n<\/blockquote>)/g, "",
+       "Appendices: a centred name, description or source line, unwrapped (the opening tag)"],
+      [/(?<=<p>(?:<b>|<i>|\(<i>|—)(?:(?!<\/?p>)[^\n])*<\/p>)\n<\/blockquote>/g, "",
+       "Appendices: a centred name, description or source line, unwrapped (the closing tag)"],
+      [/<blockquote><i>Missionary in Mysore, Extracts from letter dated Seringapatam, 15th December, 1820\.<\/i><\/blockquote>/g,
+       "<p><i>Missionary in Mysore, Extracts from letter dated Seringapatam, 15th December, 1820.</i></p>",
+       "Appendices: Dubois's description, a centred line with no paragraph"],
+      /* Mulhall's prison figures are a two-column table on the page; the cells arrive as loose lines. */
+      [/\nPrison population per 100,000 of inhabitants:\n<blockquote>Several European States<\/blockquote>\n100 to 230\n<blockquote>England and Wales<\/blockquote>\n90\n<blockquote>India<\/blockquote>\n38\n/g,
+       "\n<p>Prison population per 100,000 of inhabitants:</p>\n<table><tr><td>Several European States</td><td>100 to 230</td></tr>" +
+       "<tr><td>England and Wales</td><td>90</td></tr><tr><td>India</td><td>38</td></tr></table>\n",
+       "Appendices: Mulhall's prison figures, a table"],
+    ],
+    /* Both of the transcription's notes say they are "Wikisource contributor note" (East India Company in
+       chapter VII, the Andamans' Cellular Jail in XX); the 1919 printing has none. */
+    dropNotes: true,
+    // from chapter VI on the pages are wrapped in a justify or indent div — see unwrapStyledDivs
+    unwrapDivs: /^\s*(?:text-align:\s*justify|text-indent:\s*[\d.]+em);?\s*$/,
+    // the printed heads (the contents page sets four as "Do (Railways)" and the like)
+    titleOf: (n) => [
+      "I. The Congress and Its Officials",
+      "II. The Partition of Bengal",
+      "III. Discontent and Unrest",
+      "IV. What Is Swaraj?",
+      "V. The Condition of England",
+      "VI. Civilisation",
+      "VII. Why Was India Lost?",
+      "VIII. The Condition of India",
+      "IX. The Condition of India (Continued): Railways",
+      "X. The Condition of India (Continued): The Hindus and the Mahomedans",
+      "XI. The Condition of India (Continued): Lawyers",
+      "XII. The Condition of India (Continued): Doctors",
+      "XIII. What Is True Civilisation?",
+      "XIV. How Can India Become Free?",
+      "XV. Italy and India",
+      "XVI. Brute Force",
+      "XVII. Passive Resistance",
+      "XVIII. Education",
+      "XIX. Machinery",
+      "XX. Conclusion",
+      "Appendices",
+    ][n - 1],
+    minChars: 1000,
+  },
 };
 
 /* ---------- args ---------- */
@@ -30026,6 +30163,71 @@ function pruneNotes(html, keep) {
 
 /* The matching close for the element opening at `i`. The commentary blocks nest a size-block inside a
    size-block, so a non-greedy regex stops at the inner closer and takes half the note. */
+/* ---------- A SCAN PAGE'S STYLING DIV, UNWRAPPED (Dec 2026, Hind Swaraj) ----------
+   `unwrapDivs: /regex/` names the inline `style` of a bare `<div style="…">` that a proofreader put round a
+   page's prose for the wiki's look alone — Hind Swaraj's later pages open on `text-align:justify;` or
+   `text-indent:2em`. Left in place, the generic div pass sets every such page as a QUOTATION, and a cut at a
+   chapter head inside one leaves it open across two parts (book-audit: "leaves <blockquote> open"). Each
+   matching div loses its two tags, its content kept; one whose close cannot be found is reported and left. */
+function unwrapStyledDivs(h, rx, warn) {
+  const open = /<div style="([^"]*)">/g;
+  let out = h, at = 0, n = 0;
+  for (;;) {
+    open.lastIndex = at;
+    const m = open.exec(out);
+    if (!m) break;
+    if (!rx.test(m[1])) { at = m.index + m[0].length; continue; }
+    const e = blockEnd(out, m.index, "div");
+    if (e < 0) { warn("an unclosed styling div (" + m[1] + ") left in place"); at = m.index + m[0].length; continue; }
+    out = out.slice(0, m.index) + out.slice(m.index + m[0].length, e - 6) + out.slice(e);
+    at = m.index; n++;
+  }
+  return joinPageTurns(out, warn);
+}
+/* …AND THE PAGE TURNS THOSE DIVS BROKE. A page whose text was wrapped in such a div closed its last paragraph
+   at its own foot, so a sentence running on to the next page arrives as two paragraphs ("People become
+   careless," | "and so the pressure of famine"); and a speaker's line that followed a closed paragraph at the
+   foot of a page was left outside every <p>, which the wrapping pass later lifts out as a block of its own —
+   and a block it lifted is never joined forward. So, on the unwrapped parse: (a) where the text after a page
+   number opens on a LOWER-CASE letter (no paragraph of this book does), the </p> before the page number and
+   the <p> after it go, and the paragraph is closed before the next block if the page gave it no </p>; (b) a
+   bare run straight after a </p> (text, or an inline tag such as the speaker's small capitals) is given its
+   <p>, closed before the next block if no </p> comes first. */
+function joinPageTurns(h, warn) {
+  const PN = /<span><span class="pagenum[^>]*>(?:<span[^>]*>[^<]*<\/span>)?<\/span><\/span>/g;
+  const BLOCK = /<(?:p|div|hr|dl|blockquote|table)\b/;
+  let out = "", last = 0, m, a = 0;
+  while ((m = PN.exec(h))) {
+    if (m.index < last) continue;
+    const post = /^\s*(<p>)?\s*(?=[a-z])/.exec(h.slice(PN.lastIndex));
+    if (!post) continue;
+    const before = h.slice(last, m.index), closed = /<\/p>(?:\s|&#32;)*$/.exec(before);
+    if (!closed) { if (!post[1]) continue; }
+    out += (closed ? before.slice(0, closed.index) + " " : before) + m[0];
+    last = PN.lastIndex + post[0].length; a++;
+    if (closed && !post[1]) {
+      // the page gave the run no </p>: close it before the next block
+      const tail = h.slice(last), c = tail.search(/<\/p>/), bl = tail.search(BLOCK);
+      if (bl >= 0 && (c < 0 || bl < c)) { out += tail.slice(0, bl).replace(/\s*$/, "") + "</p>\n"; last += bl; }
+    }
+  }
+  out += h.slice(last);
+  let b = 0;
+  out = out.replace(/<\/p>\n(?=[^<\s]|<span class="smallcaps"|<i>|<b>)/g, (x, at, all) => {
+    const tail = all.slice(at + x.length);
+    const close = tail.search(/<\/p>/), block = tail.search(/<(?:p|div|hr|dl|blockquote|table)\b/);
+    b++;
+    return close >= 0 && (block < 0 || close < block) ? "</p>\n<p>" : "</p>\n<p>\uE030";
+  });
+  /* a run with no </p> before the next block is closed there */
+  out = out.replace(/\uE030([\s\S]*?)(?=<(?:p|div|hr|dl|blockquote|table)\b|$)/g, (x, t) => t.replace(/\s*$/, "") + "</p>\n");
+  if ((a || b) && !joinPageTurns.told) {
+    joinPageTurns.told = 1;
+    console.log("  page turns: " + a + " paragraph(s) continued across a page, " + b + " bare run(s) given a <p>");
+  }
+  return out;
+}
+
 function blockEnd(s, i, tag) {
   const rx = new RegExp("<\\/?" + tag + "\\b[^>]*>", "g");
   rx.lastIndex = i;
@@ -44322,9 +44524,13 @@ async function fetchEnglish() {
        FUNCTION of the part (Nov 2026, the Federalist): a string renders that wikitext in place of the part's page,
        null fetches the page as usual — for a wiki page whose transclusion leaves out some of its own scan. */
     const partText = typeof BOOK.parseText === "function" ? BOOK.parseText(n) : BOOK.parseText;
-    let h = (BOOK.cut || BOOK.prep === "cotus") ? (CUT_PAGES[pageNames[0]] = CUT_PAGES[pageNames[0]] || await api(pageNames[0]))
-      : partText ? (CUT_PAGES[pageNames[0]] = CUT_PAGES[pageNames[0]] || await apiText(partText, pageNames[0]))
+    /* `parseText` comes first, so a run of scan pages can also be `cut` at its printed heads (Dec 2026, Hind
+       Swaraj: fourteen of its twenty chapters have no wiki page). No other book declares both. */
+    let h = partText ? (CUT_PAGES[pageNames[0]] = CUT_PAGES[pageNames[0]] || await apiText(partText, pageNames[0]))
+      : (BOOK.cut || BOOK.prep === "cotus") ? (CUT_PAGES[pageNames[0]] = CUT_PAGES[pageNames[0]] || await api(pageNames[0]))
       : await api(pageNames[0]);
+    /* A PAGE'S STYLING DIV (Dec 2026, Hind Swaraj): see `unwrapStyledDivs`. Before any cut, which would split one. */
+    if (BOOK.unwrapDivs) h = unwrapStyledDivs(h, BOOK.unwrapDivs, warn);
     /* ONE RUN OF SCAN PAGES, SEVERAL CHAPTERS (Nov 2026, the Book of the Dead): see `cutAtHeadings`. */
     if (BOOK.cutHeads) h = cutAtHeadings(h, n, BOOK, warn);
     /* ONE PAGE, SEVERAL PARTS (Nov 2026, the Ninety-five Theses): see `betweenAnchors`. */
