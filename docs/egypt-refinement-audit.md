@@ -187,27 +187,33 @@ and date, the same names, the same hedging ("Herodotus tells…", never the card
 tell different versions, each says it is one version and names its source. Where a card contradicts the
 register, the card is fixed — or the register is, with a source — in the same batch.
 
-**The attestations below were set in Batch 0 from the standard accounts and are PROVISIONAL**: each is
+**The attestations below were set in Batch 0 from the standard accounts and were PROVISIONAL**: each is
 confirmed or corrected, with its source, by the batch that drafts the row's own card (or the first card that
-tells it), and marked so.
+tells it), and marked so. After the first hundred every Batch 0 row is confirmed, corrected or confirmed in part, and
+five rows were added.
 
 | story | versions and earliest attestation | own card | mentioned on | outside the hundred |
 |---|---|---|---|---|
-| Menes, the first king, and the founding of Memphis | Min/Menes damming the Nile above Memphis and founding the city (Herodotus 2.99, c. 430 BCE); Menes the first king of the First Dynasty, carried off by a hippopotamus (Manetho, c. 280 BCE, in the excerpts of Africanus and Eusebius); Diodorus's Menas as lawgiver (1st century BCE); Meni at the head of the New Kingdom king lists (the Turin King List, the Abydos list, 13th century BCE). Against them, the archaeology names Narmer and Aha, and whether *mn* on Aha's Naqada label is a name is argued — provisional | `eg-052` | `eg-025`, `eg-038`, `eg-051`, `eg-053`, `eg-054`, `eg-057`, `eg-058`, `eg-070`, `eg-071`, `eg-074` | — |
-| The Narmer Palette: unification or ritual | read since its finding as a record of the conquest of the north by a southern king; read now by many as a ceremonial object setting out kingship's order, whose scenes need not record one event; dedicated at Hierakonpolis (Naqada III) — provisional | `eg-050` | `eg-036`, `eg-037`, `eg-047`, `eg-048`, `eg-049`, `eg-051` | — |
-| The unification of the Two Lands as one event | one conquest by a southern king (the 19th- and early 20th-century model, after Menes); a long process of cultural spread and political consolidation through Naqada II–III (the current view); the *sema-tawy* emblem and the Two Lands as the kings' own ideology, not a record — provisional | `eg-004`, `eg-071` | `eg-025`, `eg-026`, `eg-028`, `eg-031`, `eg-051`, `eg-056`, `eg-072`, `eg-073`, `eg-074` | — |
-| Manetho's dynasties | thirty dynasties of kings in Greek, the *Aegyptiaca* written for Ptolemy II (c. 280 BCE); the original lost, known from Josephus (1st century CE), Africanus (3rd century CE), Eusebius (4th century CE) and Syncellus (c. 800 CE), whose figures disagree; the scheme the field still files by — provisional | `eg-055` | `eg-052`, `eg-054`, `eg-056`, `eg-057`, `eg-058`, `eg-059`, `eg-060`, `eg-067`, `eg-070`, `eg-074`, `eg-076`, `eg-091`, `eg-092`, `eg-093`, `eg-095`, `eg-098`, `eg-099` | — |
-| The gods, the spirits and the Followers of Horus before the kings | the Turin King List opens with gods, then spirits and "Followers of Horus", before Meni (13th century BCE); Manetho's gods, demigods and spirits of the dead before the first dynasty; the Palermo Stone's row of predynastic kings (Fifth Dynasty); distinct from the *šms Ḥr*, the royal progress the early annals record every second year — provisional | `eg-077` | `eg-054`, `eg-055`, `eg-082` | — |
-| Imhotep: architect and god | named with his titles on a statue base of Djoser from Saqqara (Third Dynasty, contemporary); Manetho credits "Imouthes" under Tosorthros with building in stone; the step pyramid's design given to him only by later tradition; deified as a healer by the Late Period, identified with the Greek Asclepius — provisional | `eg-095` | `eg-093`, `eg-091`, `eg-092` | — |
-| The Scorpion King(s) | a king "Scorpion" on the Scorpion Macehead from Hierakonpolis (Naqada III), called Scorpion II by some; a "Scorpion I" read by Dreyer from Tomb U-j's labels and pots, a reading others reject — provisional | `eg-048` | `eg-046`, `eg-050`, `eg-053` | — |
-| Osiris buried at Abydos | Djer's tomb at Umm el-Qa'ab taken as the tomb of Osiris from the Middle Kingdom on, with offerings left there for two thousand years (the pottery the site's Arabic name recalls); the Osiris bed found in it is a later, Thirteenth-Dynasty work — provisional | — | `eg-059`, `eg-063` | — |
-| Herodotus on the Nile and the Delta | the Delta "the gift of the river", land the Nile laid down (Herodotus 2.5, c. 430 BCE); his account of the flood and its causes (2.19–27) — provisional | — | `eg-001`, `eg-002`, `eg-003`, `eg-005` | — |
-| Herodotus on Cheops and the pyramids | Cheops closing the temples and driving the people to build his pyramid, a hundred thousand men in three-month shifts for twenty years (Herodotus 2.124–126, c. 430 BCE), a story told some two thousand years after Khufu; against it, the workers' town and the Diary of Merer — provisional | — | `eg-091`, `eg-098` | `eg-103`, `eg-114`, `eg-115` |
-| The Westcar Papyrus tales | Sneferu boated by twenty girls in fishnet, the lost pendant parted by the waters; Khufu and the magician Djedi; the birth of the Fifth Dynasty's first kings — told in a papyrus copied in the Second Intermediate Period (the Hyksos era), set in the Fourth Dynasty — provisional | — | `eg-098`, `eg-099` | `eg-103` |
-| Peribsen's Seth name | Peribsen's serekh topped by the Seth animal, not the falcon; explained as a "Seth rebellion" or a civil war (a modern hypothesis), as a religious or regional choice, or left open — provisional | `eg-068` | `eg-067`, `eg-073` | — |
-| The epagomenal days and the births of the gods | five days added to the 360, on which Osiris, Horus, Seth, Isis and Nephthys were born; Plutarch tells how Thoth won them from the moon at draughts (*On Isis and Osiris*, c. 100 CE); the days named as the gods' birthdays already in Egyptian texts (the Pyramid Texts' "five epagomenal days") — provisional | `eg-084` | — | — |
-| Djoser and the Famine Stela | a seven-year famine under Djoser ended by Khnum of Elephantine: an inscription on Sehel island carved under the Ptolemies, some two thousand years later, set in Djoser's reign — provisional | — | `eg-085` | — |
-| The "Dynastic Race" | a conquering elite from the east bringing kingship and writing (Petrie, Derry, early 20th century), read off the Gebel el-Arak knife's and the palettes' foreign motifs; abandoned — the motifs are borrowings within a Nile-valley development — provisional | — | `eg-043` | — |
+| Menes, the first king, and the founding of Memphis | Min/Menes damming the Nile above Memphis and founding the city (Herodotus 2.99, c. 430 BCE); Menes the first king of the First Dynasty, carried off by a hippopotamus (Manetho, c. 280 BCE, in the excerpts of Africanus and Eusebius); Diodorus's Menas as lawgiver (1st century BCE); Meni at the head of the New Kingdom king lists (the Turin King List, the Abydos list, 13th century BCE). Against them, the archaeology names Narmer and Aha, and whether *mn* on Aha's Naqada label is a name is argued — confirmed B6 (`eg-052`: Herodotus 2.99 in Godley's Loeb; Manetho in Cory's *Ancient Fragments*, 1876), and widened: Diodorus gives the founding of Memphis to a later king, Uchoreus, while still naming Menes the first king after the gods; on `eg-070` the White Wall is Herodotus's fortified quarter of Persian times | `eg-052` | `eg-025`, `eg-038`, `eg-051`, `eg-053`, `eg-054`, `eg-057`, `eg-058`, `eg-070`, `eg-071`, `eg-074` | — |
+| The Narmer Palette: unification or ritual | read since its finding as a record of the conquest of the north by a southern king; read now by many as a ceremonial object setting out kingship's order, whose scenes need not record one event; dedicated at Hierakonpolis (Naqada III) — confirmed B5 (`eg-050`: both readings, each attributed — O'Connor, Anđelković in *Before the Pyramids*) | `eg-050` | `eg-036`, `eg-037`, `eg-047`, `eg-048`, `eg-049`, `eg-051` | — |
+| The unification of the Two Lands as one event | one conquest by a southern king (the 19th- and early 20th-century model, after Menes); a long process of cultural spread and political consolidation through Naqada II–III (the current view); the *sema-tawy* emblem and the Two Lands as the kings' own ideology, not a record — confirmed B1 and B3 (`eg-004` after Campagno; `eg-025`, `eg-026`), the one-conquest model given as the older reading | `eg-004`, `eg-071` | `eg-025`, `eg-026`, `eg-028`, `eg-031`, `eg-051`, `eg-056`, `eg-072`, `eg-073`, `eg-074` | — |
+| Manetho's dynasties | thirty dynasties of kings in Greek, the *Aegyptiaca* written for Ptolemy II (c. 280 BCE); the original lost, known from Josephus (1st century CE), Africanus (3rd century CE), Eusebius (4th century CE) and Syncellus (c. 800 CE), whose figures disagree; the scheme the field still files by — confirmed B6 (`eg-055`, `eg-057`) with its date corrected: the *Aegyptiaca* c. 282 – 246 BCE (the Museo Egizio) or c. 255 – 240 BCE (Moyer), not a single c. 280; read in Cory, Waddell's 1940 Loeb not being shown out of copyright | `eg-055` | `eg-052`, `eg-054`, `eg-056`, `eg-057`, `eg-058`, `eg-059`, `eg-060`, `eg-067`, `eg-070`, `eg-074`, `eg-076`, `eg-091`, `eg-092`, `eg-093`, `eg-095`, `eg-098`, `eg-099` | — |
+| The gods, the spirits and the Followers of Horus before the kings | the Turin King List opens with gods, then spirits and "Followers of Horus", before Meni (13th century BCE); Manetho's gods, demigods and spirits of the dead before the first dynasty; the Palermo Stone's row of predynastic kings (Fifth Dynasty); distinct from the *šms Ḥr*, the royal progress the early annals record every second year — confirmed B8 (`eg-077`: the royal progress in Muhs's reading of the Palermo Stone; the Turin list's spirits and Followers of Horus, 13,420 years and more as Meyer 1904 reads it; Manetho's gods, demigods and spirits) and B6 (`eg-054`, `eg-055`) | `eg-077` | `eg-054`, `eg-055`, `eg-082` | — |
+| Imhotep: architect and god | named with his titles on a statue base of Djoser from Saqqara (Third Dynasty, contemporary); **corrected B10**: Manetho's excerpts (Cory) name no Imhotep and give the medical fame (as Asclepius) and the hewn stone to the king Tosorthros himself, the "Imouthes" being a modern editor's insertion (Blomstedt 2014); the step pyramid's design given to him only by later tradition; deified as a healer by the Late Period, identified with the Greek Asclepius — corrected B10 (`eg-093`, `eg-095`: the titles read from Gunn 1926 on the statue base) | `eg-095` | `eg-093`, `eg-091`, `eg-092` | — |
+| The Scorpion King(s) | a king "Scorpion" on the Scorpion Macehead from Hierakonpolis (Naqada III), called Scorpion II by some; a "Scorpion I" read by Dreyer from Tomb U-j's labels and pots, a reading others reject — confirmed B5 (`eg-046`, `eg-048`: Scorpion I the excavator's reading of Tomb U-j's tags, hedged) | `eg-048` | `eg-046`, `eg-050`, `eg-053` | — |
+| Osiris buried at Abydos | Djer's tomb at Umm el-Qa'ab taken as the tomb of Osiris from the Middle Kingdom on, with offerings left there for two thousand years (the pottery the site's Arabic name recalls); the Osiris bed found in it is a later, Thirteenth-Dynasty work — confirmed B6 and B7 (`eg-059`: Zinn 2020 for the Middle Kingdom and the Thirteenth-Dynasty bed, against Petrie's "26th Dynasty"; `eg-063`: Budka 2026 for the offering pottery behind the site's name) | — | `eg-059`, `eg-063` | — |
+| Herodotus on the Nile and the Delta | the Delta "the gift of the river", land the Nile laid down (Herodotus 2.5, c. 430 BCE); his account of the flood and its causes (2.19–27) — confirmed B1 (`eg-002`, `eg-005`: 2.5, "the river's gift", his own verdict on the priests' account; `eg-001` cites 2.12, `eg-003` 2.19) | — | `eg-001`, `eg-002`, `eg-003`, `eg-005` | — |
+| Herodotus on Cheops and the pyramids | Cheops closing the temples and driving the people to build his pyramid, a hundred thousand men in three-month shifts for twenty years (Herodotus 2.124–126, c. 430 BCE), a story told some two thousand years after Khufu; against it, the workers' town and the Diary of Merer — confirmed in part B10 (`eg-098`: the temples shut for 106 years and the pyramids named after the shepherd Philitis, 2.124–128); the hundred thousand men is `eg-103`'s, outside the hundred | — | `eg-091`, `eg-098` | `eg-103`, `eg-114`, `eg-115` |
+| The Westcar Papyrus tales | Sneferu boated by twenty girls in fishnet, the lost pendant parted by the waters; Khufu and the magician Djedi; the birth of the Fifth Dynasty's first kings — told in a papyrus copied in the Second Intermediate Period (the Hyksos era), set in the Fourth Dynasty — in part B10 (`eg-099`: the tale "composed between the Middle Kingdom and the Second Intermediate Period", the Garstang Museum's page; the copy date on no page reached, the Berlin record unreachable; `eg-098`'s Khufu-and-the-magician phrasing withdrawn as `eg-103`'s clue) | — | `eg-098`, `eg-099` | `eg-103` |
+| Peribsen's Seth name | Peribsen's serekh topped by the Seth animal, not the falcon; explained as a "Seth rebellion" or a civil war (a modern hypothesis), as a religious or regional choice, or left open — confirmed B7 (`eg-068`, `eg-067`: the "Seth rebellion" one modern reading beside a Horus–Seth balance; `eg-073` tells Khasekhemwy's Horus-and-Seth seals instead) | `eg-068` | `eg-067`, `eg-073` | — |
+| The epagomenal days and the births of the gods | five days added to the 360, on which Osiris, Horus, Seth, Isis and Nephthys were born; Plutarch tells how Thoth won them from the moon at draughts (*On Isis and Osiris*, c. 100 CE); the days named as the gods' birthdays already in Egyptian texts (the Pyramid Texts' "five epagomenal days") — confirmed B9 (`eg-084`: Plutarch's Hermes and the moon at draughts; Herodotus on the Egyptian year; the calendar papyri of the 14th–13th centuries BCE naming the days) | `eg-084` | — | — |
+| Djoser and the Famine Stela | a seven-year famine under Djoser ended by Khnum of Elephantine: an inscription on Sehel island carved under the Ptolemies, some two thousand years later, set in Djoser's reign — confirmed B10 (`eg-093`, from Budge's 1912 translation: a Ptolemaic inscription set in Djoser's reign); `eg-085` does not tell it | — | `eg-085` | — |
+| The "Dynastic Race" | a conquering elite from the east bringing kingship and writing (Petrie, Derry, early 20th century), read off the Gebel el-Arak knife's and the palettes' foreign motifs; abandoned — the motifs are borrowings within a Nile-valley development — confirmed B5 (`eg-043`: Petrie's reading of the knife, given as abandoned for trade and local imitation) | — | `eg-043` | — |
+| Plutarch on Egypt's name | Egypt called "Chemia", like the black of the eye, for its black soil (Plutarch, *On Isis and Osiris* 33, c. 100 CE) — new B1 | — | `eg-001` | — |
+| Herodotus's "city of Oasis" and the Islands of the Blest | a city seven days' march across the sand from Thebes, settled by Samians (Herodotus 3.26, c. 430 BCE); its identification with Kharga a modern one (Godley's note) — new B1 | — | `eg-009` | `eg-563` |
+| Cambyses' lost army | the Persian army sent against the Ammonians swallowed by a sandstorm, the Ammonians' account as Herodotus reports it (3.26) — new B1, kept off `eg-009`'s questions | — | `eg-009` | `eg-563` |
+| Isis and the papyrus boat | crocodiles sparing anyone in a papyrus boat because Isis searched the swamps in one for Osiris's body (Plutarch, *On Isis and Osiris* 18, c. 100 CE) — new B9 | — | `eg-086` | — |
+| Sesoösis and the nomes | Diodorus's king Sesoösis dividing Egypt into 36 nomes, each under a nomarch (Diodorus 1.54.3, the *Library* completed c. 30 BCE); Strabo's 10 + 10 + 16 (17.1.3) — new B8, told on `eg-079` as Diodorus's, the king not identified | — | `eg-079` | — |
 
 ## Working a card
 
@@ -429,7 +435,7 @@ none.
 
 ## Glossary candidates
 
-Terms a batch found it needed and did not write, for the owner.
+Terms a batch found it needed and did not write, for the owner. None from the first hundred.
 
 ## Ledger
 
@@ -822,3 +828,82 @@ theirs. **Protected rows, for the owner**: `eg-093`'s and `eg-095`'s "c. 2686 �
 Pyramid, while Shaw's table (the Art Institute) dates Djoser's reign c. 2667 – 2648 BCE — both backgrounds give both, attributed;
 `eg-097`'s "c. 2667" is Djoser's accession on Shaw's table and its "perhaps 6 years" is on no saved page. `eg-093`'s Famine Stela
 phrasing and `eg-678`'s (Khnum) share a clue from opposite ends (a 50% lead, kept).
+
+### The first hundred, in sum
+
+`eg-001`–`eg-100` (the Nile before the pharaohs, Predynastic Egypt, Early Dynastic Egypt and the first ten of the Old
+Kingdom) are done: 633 sources became 729 and 83 glossary entries were rewritten. `eg-audit.js --range=eg-001:eg-100` reads
+21 of 100 cards clean; what remains is 55 cards with no picture (pictures stayed paused), 43 with an advisory `W.not-why`
+(a Think-it-through question opening "How", "What" or "Did"), 7 `L.missing` (below), 4 `Q.sibling` leads read and kept
+(`eg-071` and `eg-077`, `eg-084` and `eg-673`, `eg-093` and `eg-678`: the same story told from opposite ends) and 1 picture
+description naming its photographer (`eg-097`). `check-eg-spellings.js` reads no variant in the hundred's cards; its 18
+glossary hits are entries outside the hundred (two legitimate: `Sesostris`, Herodotus's legendary king, and
+`Fayum_mummy_portraits`). Every card now has three Think-it-through questions (none had any). Fifty agents worked two cards
+each, never more than ten at once; their question angles went into a running USED CLUES list as each draft came back; seven
+(fourteen cards) were stopped by the account's weekly usage limit on 2026-11-29 and resumed from their saved state on 2026-12-03. Each
+batch was applied alone, verified field by field against its drafts, diffed for the protected lines and committed with its
+docs; `origin/main` was merged in mid-run (one conflict, in the glossary's alias block, both sides kept).
+
+What the hundred found, again and again:
+- **A dynasty or a kingdom as a date.** "Old Kingdom c. 2685 – 2100", "Dynasty 2 c. 2890 – 2685", "1st Dynasty c. 3100 –
+  2890", "In the annals c. 3100 – 2685", "Height of craft c. 3200 – 2685", "Elite mastabas c. 3100 – 2890": a dynasty's
+  table row reused as a quarry's, a cemetery's, a crown's or a census's date. The drafts repeated it even after the rule
+  was in the brief (`eg-075`, `eg-076`, `eg-083`, `eg-089`, `eg-090`, `eg-094`), and the lead emptied each such line; one
+  was kept where the scholarship dates the thing's own making to a dynasty and no closer (`eg-082`, the Palermo Stone's
+  carving).
+- **Labels naming kings and texts.** "Aha succeeds", "Aha's accession", "Djoser's serdab", "Sneferu's reign", "Den's new
+  title", "Worn by Den", "Rosetta decree", "Reached Turin", "In Egypt": dates only now (except on the protected lines).
+- **Ranges printed on no page.** Nine of the ten prehistoric sites, the year labels, the ceremonial palettes, the Scorpion
+  Macehead, Tomb 100 and the Turin list carried ranges no saved page prints; each line now carries the range a page prints
+  for the thing itself, with whose figure it is — the conventional chronology (confirmed for every period and dynasty from
+  Naqada I to the Fourth Dynasty, mostly from the Art Institute of Chicago's table, which follows Shaw), a museum's or
+  catalogue's date, an excavator's, or Dee and colleagues' 2013 radiocarbon model — or is empty.
+- **Banned sources.** I. E. S. Edwards, Petrie and Breasted through the Digital Library of India; Brunton and
+  Caton-Thompson and the 1955 *Inscriptions of Sinai* through archive.org user uploads; Waddell's 1940 Loeb Manetho, whose
+  copyright no agent could show had lapsed (it is now Cory's 1876 *Ancient Fragments* throughout); Stevenson's 2016 survey,
+  which no longer opens. Each is gone, with every claim that rested on it alone.
+- **The one-language cap.** Up to four French sources a card (`eg-019`); each card now has at most one per language.
+- **Figures no source gives, or gives otherwise.** The Gebel el-Arak handle's length (the whole knife's), Tell es-Sakan's two
+  serekhs (one), the year labels' count (another tomb's tags included), 338 graves (at least 318), a 25.5 cm handle, 60 kg
+  grain jars, Sneferu's 9 million tonnes, Sekhemkhet's 132 storerooms, Hierakonpolis's population, Petrie's 10,000 – 20,000
+  vessels (fragments).
+- **Greek legend and old conclusions in the card's voice.** Menes, Imhotep, the Osiris tomb, Cheops, the Westcar tales and
+  the epagomenal births are now each what a named text says, with its date; Petrie's "dynastic race", his firing theory and
+  his "26th Dynasty" Osiris bed, Breasted's two predynastic kingdoms and Erman's treasuries are told as what they were.
+
+**The myth register** was confirmed or corrected on every Batch 0 row: corrected — Imhotep (Manetho names no Imhotep; the
+fame is Tosorthros's in the excerpts, "Imouthes" an editor's insertion) and Manetho's date (c. 282 – 246 or c. 255 – 240
+BCE, not c. 280); confirmed — Menes (widened by Diodorus's Uchoreus), the Narmer Palette, the unification, the kings before
+the kings, the Scorpion Kings, Osiris at Abydos, Herodotus on the Nile, Peribsen's Seth name, the epagomenal days, the Famine
+Stela, the "Dynastic Race"; in part — Herodotus on Cheops, the Westcar tales. Five rows were added (Plutarch's "Chemia",
+the city of Oasis, Cambyses' army, Isis's papyrus boat, Sesoösis and the nomes).
+
+**The protected cards** (`eg-051`, `052`, `058`, `059`, `060`, `061`, `062`, `068`, `093`, `095`, `097`, `099`) kept their
+`answerDate`, `undatable` and `timeline` byte for byte through every apply and the merge of main (diffed after each); every
+background carries its line's years. Flagged for the owner, left as they stand: `eg-051`'s "Aha succeeds" (a man in the label,
+Narmer dated by his successor's accession); `eg-060`'s Dee range against Quiles and Tristant's 2023 model (3011 – 2921 BCE at
+1σ); `eg-068`'s "before c. 2700" on one project page's dates for Khasekhemwy; `eg-093`'s and `eg-095`'s c. 2686 – 2667 BCE (the
+ministry's date for the Step Pyramid) against Shaw's c. 2667 – 2648 for Djoser's reign; `eg-097`'s "c. 2667" (Djoser's accession
+on Shaw's table) and "perhaps 6 years" (on no saved page).
+
+**Timelines** moved with their lines: `eg-010`, `eg-026`, `eg-031`, `eg-056` (`set-timeline.js`).
+
+**For the owner, outside the hundred**: `eg-103`'s Westcar and Herodotus phrasings now stand beside `eg-098`'s rewritten ones;
+`wh-205` dates the unification c. 3350 – 3050 BCE where `eg-025` gives Dee's model; the picture descriptions of `eg-013` (the
+Nazlet Khater skeleton's age), `eg-076` (a British Museum number) and `eg-097` (a photographer) want rewriting at the picture
+pass; `check-citations.js` reads three Crossref slips as mismatches (Kabaciński without its ń, a duplicated author in Ejsmond and
+others, "Trinidade" for Trindade).
+
+### Locators (2026-12-03, the first hundred)
+
+**No locator was added or moved**: Wikipedia's API answered 429 at the session's start and `add-locators.js` fetches every
+coordinate (none is ever typed). `L.missing` on seven cards: `eg-013` Nazlet Khater ("Nazlet Khater", about 12 km west of Tahta),
+`eg-014` Gilf Kebir (a plateau; its centre if one is wanted) and `eg-020` Kom K and Kom W (two mounds 10 km apart; Kom W if one
+point) want points; `eg-024` Levantine corridor (a region), `eg-065` mastaba (a tomb type), `eg-085` nilometer and `eg-091`
+Egyptian pyramids (classes of monument) are deliberate. Points to review: `eg-038` Naqada is the modern town, not the cemeteries
+and Nubt on the desert edge; `eg-041` Maadi the modern Cairo district, not the prehistoric site; `eg-090` Gisr el-Mudir sits on
+Djoser's complex, some 600 – 800 m east of the enclosure; `eg-094` serdab is labelled with the term (it should be the Step
+Pyramid, or none); `eg-004` carries a region locator on a concept card; `eg-037` Tomb 100 shares Hierakonpolis's point (the tomb
+is at the site's south-eastern tip, HK31); `eg-046` Tomb U-j and `eg-039` Cemetery U share Umm el-Qa'ab's. Kept: `eg-012`, `015`,
+`019`, `036`, `040`, `042`, `048`, `050`, `058`–`060`, `063`, `066`, `069`, `070`, `081`, `087`–`089`, `093`, `096`, `097`, `099`,
+`100` (each judged the site, or the right place for the card).

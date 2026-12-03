@@ -255,7 +255,7 @@ have not this session.
 
 📖 `docs/china-refinement-audit.md` — READ BEFORE TOUCHING ANY `cnh-` CARD (the Nov 2026 refinement: Greece's rules plus legend against history, the PROTECTED date lines of the individuals, the Chinese name, house spellings, the myth register, batches, ledger; `node .claude/cnh-audit.js`, `node .claude/check-cnh-spellings.js`; the harness is `.claude/wh-refine/` with `REFINE_PREFIX=cnh-`). 📖 `docs/china-chronology.md` — READ BEFORE WRITING A DATE OR A NAME ON A `cnh-` CARD.
 
-| Ancient Egypt | `egypt` | `eg-` | `docs/egypt-card-plan.md` | 9 / 26 | complete: 1000 plan lines, 1000 cards |
+| Ancient Egypt | `egypt` | `eg-` | `docs/egypt-card-plan.md` | 9 / 26 | complete: 1000 plan lines, 1000 cards; `eg-001`–`100` refined, Nov–Dec 2026 (pictures and locators paused) |
 
 📖 `docs/egypt-refinement-audit.md` — READ BEFORE TOUCHING ANY `eg-` CARD (the Nov 2026 refinement: Greece's rules plus a construct chronology, dynasties as dates, legend against history, the PROTECTED date lines of the individuals, the myth register, batches, ledger; `node .claude/eg-audit.js`, `node .claude/check-eg-spellings.js`; the harness is `.claude/wh-refine/` with `REFINE_PREFIX=eg-`). 📖 `docs/egypt-chronology.md` — READ BEFORE WRITING A DATE OR A NAME ON AN `eg-` CARD.
 
