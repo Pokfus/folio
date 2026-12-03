@@ -20440,6 +20440,31 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       count: 28,
       total: 28,
     },
+    {
+      id: "jefferson-notes-virginia",
+      title: "Notes on the State of Virginia",
+      author: "Thomas Jefferson",
+      written: "1781–1783",
+      year: 1781,
+      added: "2026-12-03",
+      tradition: "Enlightenment and revolution",
+      form: "Law and politics",
+      /* NO `translator`: written in English. */
+      edition: "Notes on the State of Virginia, a new edition prepared by the author, J. W. Randolph, Richmond, 1853",
+      /* No limit to state: written 1781–83, its author dead since 1826, this printing of 1853. Wikisource's proofread
+         transcription of Randolph's edition, set from Jefferson's own annotated copy. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Thomas Jefferson wrote the Notes on the State of Virginia in 1781–83 and died in 1826, and " +
+        "this edition of them was printed in Richmond in 1853, so it has never been in copyright anywhere since. " +
+        "The text is the proofread Wikisource transcription of that edition.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Notes_on_the_State_of_Virginia_(1853)",
+      /* NO `origLang`: the book is English. Twenty-nine parts — the Advertisement of 1787, the twenty-three Queries
+         (each title opens with the Query's numeral), the four Appendices and the Translations of notes. */
+      chapterWord: "Part",
+      count: 29,
+      total: 29,
+    },
   ];
   const BOOK_BY_ID = {};
   BOOKS.forEach((b) => (BOOK_BY_ID[b.id] = b));
