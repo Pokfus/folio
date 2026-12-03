@@ -44945,6 +44945,101 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     clearTimeout(_noteT);
     setCardNote(box.getAttribute("data-cardnote"), ta.value);
   }, true);
+  /* ---------- DATE LINE CITATIONS ----------
+     THE DATE LINE CITES ITS SOURCES (Dec 2026, on request: "ensure the dating sections on all cards have
+     source citation"). Each row of the date line gets a footnote marker that points into the card's own
+     source list, the same apparatus the background uses.
+
+     THE MARKERS ARE DERIVED AT RENDER TIME, NEVER STORED. The citation for a date is already in the card:
+     the background repeats the date line's figures (card-authoring.md) and every sentence of it carries
+     its markers. So a row cites the sentence that states its year, and nothing new is claimed. Storing
+     the markers in `answerDate` instead would have put them on every other surface that prints the date
+     line (Timeline, the place panel, the editor, an export), where no source list stands behind them and
+     `sup.fn:empty::before` would print bare numbers, and would have broken every parser of the field.
+
+     Three tiers, strictest first, and a row that none of them reaches is LEFT UNCITED, never given the
+     card's main source on trust (a citation the source does not carry is a fabricated one):
+       1. "year"   — the background sentence sharing the most of the row's years (ordinals, decades and
+                     small numbers count only with an era or unit beside them); a tie goes to the sentence
+                     naming more of the row's own words, label and value (the month of "August 1839"). The row takes that sentence's markers.
+       2. "source" — a source whose own TITLE or address states every year of the row (a constitution's "1983 (rev.
+                     2014)", a charter's date); never its publication year, volume or pages.
+       3. "words"  — a row that holds NO figure at all (Result, Location): the sentence naming most of the
+                     row's own longer words. A row with a figure that tiers 1–2 miss (a birth year the
+                     background never states) is not given a sentence that merely names its place.
+     `node .claude/test-date-cites.js` slices this block out by its markers, runs it over every card and
+     lists the rows still uncited. Re-run it after touching this block. */
+  const DATE_CITE_STOP = ["about", "after", "before", "under", "until", "since", "victory", "their", "which", "first",
+    "century", "centuries", "years", "later", "early", "between", "around"];
+  function dateLineCites(answerDate, abstract, sources) {
+    const plain = (h) => String(h || "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/gi, " ").replace(/&amp;/gi, "&")
+      .replace(/[‐-―−]/g, "-").replace(/(\d),(?=\d{3}\b)/g, "$1").replace(/\s+/g, " ");
+    const ERA = /^\s*(?:-\s*\d+(?:\.\d+)?\s*)?(?:BCE|BC|CE|AD|BP|Mya|Myr|Ma|kya|ka|Gya|Ga|million|billion|thousand)\b/i;
+    const toks = (h) => {
+      const t = plain(h), out = new Set(), rx = /(\d+(?:\.\d+)?)(st|nd|rd|th|s)?\b/gi;
+      let m;
+      while ((m = rx.exec(t))) {
+        const n = m[1], suf = m[2], after = t.slice(rx.lastIndex, rx.lastIndex + 16);
+        if (suf) out.add(n + suf.toLowerCase());
+        else if (+n >= 100 || n.indexOf(".") >= 0 || ERA.test(after)) out.add(n);
+      }
+      return out;
+    };
+    const words = (h, min) => plain(h).toLowerCase().split(/[^a-zÀ-ɏ]+/).filter((w) => w.length >= min);
+    const units = [], urx = /([\s\S]*?)((?:<sup class="fn" data-fn="\d+"><\/sup>\s*)+)/g;
+    let m;
+    while ((m = urx.exec(String(abstract || "")))) {
+      const nums = [];
+      m[2].replace(/data-fn="(\d+)"/g, (x, d) => { if (nums.indexOf(+d) < 0) nums.push(+d); return x; });
+      units.push({ text: plain(m[1]).toLowerCase(), words: new Set(words(m[1], 3)), toks: toks(m[1]), nums });
+    }
+    // only a source's TITLE and address are read: its publication year, volume and pages say nothing of the date
+    const srcToks = (sources || []).map((s) => {
+      const t = String(s || ""), parts = [];
+      t.replace(/<i>([\s\S]*?)<\/i>|[\u201c"]([^\u201d"]*)[\u201d"]|(https?:\/\/\S+)/g, (x, i, q, u) => { parts.push(i || q || String(u).replace(/[_\/.-]/g, " ")); return x; });
+      return toks(parts.join(" "));
+    });
+    const rows = [], rrx = /<span class="dt-k">([^<]*)<\/span>\s*<span class="dt-v">([\s\S]*?)<\/span>|<span class="dt-v dt-sub">([\s\S]*?)<\/span>/g;
+    String(answerDate || "").replace(rrx, (all, k, v, sub) => {
+      if (sub != null) { if (rows.length) rows[rows.length - 1].v += " " + sub; }
+      else rows.push({ k: k || "", v: v || "" });
+      return all;
+    });
+    return rows.map((r) => {
+      const T = toks(r.v), lw = words(r.k, 4).concat(words(r.v, 3));
+      let best = null, bs = 0, bl = 0;
+      units.forEach((u) => {
+        let s = 0;
+        T.forEach((x) => { if (u.toks.has(x)) s++; });
+        if (!s) return;
+        const l = lw.filter((w) => u.words.has(w)).length;
+        if (s > bs || (s === bs && l > bl)) { best = u; bs = s; bl = l; }
+      });
+      if (best) return { label: r.k, value: r.v, nums: best.nums, how: "year" };
+      const src = [];
+      srcToks.forEach((st, i) => { let all = T.size > 0; T.forEach((x) => { if (!st.has(x)) all = false; }); if (all) src.push(i + 1); });
+      if (src.length) return { label: r.k, value: r.v, nums: src.slice(0, 3), how: "source" };
+      if (T.size) return { label: r.k, value: r.v, nums: [], how: "" };   // a figure no sentence states stays uncited
+      const vw = words(r.v, 5).filter((w) => DATE_CITE_STOP.indexOf(w) < 0);
+      let bw = null, bn = 0;
+      units.forEach((u) => { let s = 0; vw.forEach((w) => { if (u.text.indexOf(w) >= 0) s++; }); if (s > bn) { bw = u; bn = s; } });
+      if (bw) return { label: r.k, value: r.v, nums: bw.nums, how: "words" };
+      return { label: r.k, value: r.v, nums: [], how: "" };
+    });
+  }
+  // the date line as the card back prints it: each row's value closed by its markers (wireFootnotes numbers them)
+  function dateLineCitedHTML(c) {
+    const html = String((c && c.answerDate) || "");
+    if (!html || html.indexOf('<sup class="fn"') >= 0) return html;
+    let cites;
+    try { cites = dateLineCites(html, c.abstract, cardSources(c)); } catch (e) { return html; }
+    let i = 0;
+    return html.replace(/(<span class="dt-k">[^<]*<\/span>\s*<span class="dt-v">[\s\S]*?)(<\/span>)/g, (all, head, close) => {
+      const r = cites[i++];
+      return r && r.nums.length ? head + r.nums.map((n) => '<sup class="fn" data-fn="' + n + '"></sup>').join("") + close : all;
+    });
+  }
+  /* ---------- END DATE LINE CITATIONS ---------- */
   function buildBack(c) {
     c = cardFillExtra(c);   // the lazy half may have landed after this card was drawn — see cardFillExtra
     // a custom type owns the whole of the back — but keeps the site's own source apparatus below it, since
@@ -44973,7 +45068,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       html += '<div class="answer-av">' +
         (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>" + cnHTML + flagHTML + "</div>"
                             : '<span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>");
-      html += '<div class="av-row">' + (c.answerDate || "") + "</div></div>";
+      html += '<div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";   // each row cites its source (dateLineCites)
       // (how many separate days this card has been recalled on used to close `.answer-main` here; it is in
       // the study card's header row now — see critPipsHTML)
       html += "</div>";
