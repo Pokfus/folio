@@ -27102,7 +27102,8 @@ const BOOKS = {
        (Ticknor and Fields, Boston, 1854), and VALIDATED: the index is marked done (Progress=T, February 2019) and
        every page fetched carries `data-page-quality="4"`. One subpage per chapter, eighteen, titled from the contents
        page (p. 3). No notes. Its spellings are the printing's own ("neighbor", "labor") and are left. The plate
-       facing p. 307 (the plan of the pond) is not taken. */
+       facing p. 307 (the plan of the pond) is not in the text; it is put back BESIDE it (Dec 2026,
+       .claude/book-figures.json and books/figures/<id>.js), and the front matter says where it stands. */
     rights:
       "Public domain worldwide. Henry David Thoreau published Walden in Boston in 1854 and died in 1862. The text " +
       "is the validated Wikisource transcription of the first edition, from a scan.",
@@ -27143,9 +27144,11 @@ const BOOKS = {
         "known as <i>Civil Disobedience</i>. He died of tuberculosis in Concord in 1862.",
       "The text here is the first edition, published by Ticknor and Fields of Boston in 1854, in its own American " +
         "spelling (<i>neighbor</i>, <i>labor</i>). The chapter titles are the book's own. Thoreau's accounts in " +
-        "<i>Economy</i> are given as tables, every figure the printing's. Not included: the title page, with its " +
-        "motto from <i>Where I Lived</i> (<i>I do not propose to write an ode to dejection…</i>), the table of " +
-        "contents, and the plate of Thoreau's plan of the pond.",
+        "<i>Economy</i> are given as tables, every figure the printing's. The book's one plate, Thoreau's plan of " +
+        "the pond, stands in <i>The Pond in Winter</i> before the paragraph on his survey, near where it was bound " +
+        "to face page 307, from a scan on Wikimedia Commons; its title is lettered on the plan. Not included: the " +
+        "title page, with its motto from <i>Where I Lived</i> (<i>I do not propose to write an ode to " +
+        "dejection…</i>), and the table of contents.",
     ],
     chapterWord: "Chapter",
     chapters: Array.from({ length: 18 }, (_, i) => i + 1),
@@ -27250,7 +27253,8 @@ const BOOKS = {
         [/this means\.<\/p>\nThis further experience/g, "this means.</p>\n<p>This further experience",
           "The Bean-Field: a paragraph opened"],
         [/on the ground:— <blockquote>/g, "on the ground:—</p>\n<blockquote>", "The Bean-Field: the same paragraph closed before its quotation"],
-        /* The plate facing p. 307 (the plan of the pond) is not taken; its lithographer's line stays behind. */
+        /* The plate facing p. 307 (the plan of the pond) is not taken into the text (it stands beside it, from
+           .claude/book-figures.json); its lithographer's line stays behind. */
         [/<i>S\. W\. Chandler &amp; Bro\. Lith\. 204 Wash<sup>n<\/sup> St\. Boston<\/i>\n<i>To face page 307\.<\/i>\n/g, "",
           "The Pond in Winter: the plate's credit lines"],
         // the row of stars marking an omission in the verse stands on its own line, as printed

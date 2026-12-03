@@ -1432,6 +1432,13 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   `uncletomscabin01/02stowrich`) has its plate leaves at the same six places. It added a printed CAPTION with no label:
   the plates are unnumbered, so `label` is "" and `cap` is the line printed under the plate, without its page
   reference. No `pageWidth`: printed sideways, each fills its page.
+  *Walden* (Thoreau, Dec 2026; 1 plate — Thoreau's lithographed plan of the pond, the one illustration of the 1854
+  first edition, in The Pond in Winter). The transcription sets a CC BY-SA redrawing (`Waldenpond.png`), which is
+  passed over; the Commons file is the Library of Congress's scan of a loose print of the plate itself, its imprint and
+  "To face page 307." under the frame, checked line for line against the plate in the scan Wikisource proofreads.
+  Bound between pp. 306 and 307, mid-word, 635 characters into the paragraph of Thoreau's survey ("As I was desirous
+  to recover the long lost bottom"), so it follows the paragraph before. Its title is lettered inside the frame, so
+  label and caption are empty; no `pageWidth`.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.

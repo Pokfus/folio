@@ -19238,6 +19238,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 18,
       total: 18,
+      /* the first edition's one plate, Thoreau's plan of the pond, back in The Pond in Winter (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
     },
     {
       id: "stowe-uncle-toms-cabin",
