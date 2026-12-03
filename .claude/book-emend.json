@@ -4260,5 +4260,32 @@
   {"ch":9,"in":"text","from":"not appropriate, _ T- T I but they are used, by men","to":"not appropriate, but they are used by men","kind":"garbage","why":"scan debris, and a stray comma"},
   {"ch":4,"in":"text","from":"when he is.-. tired be desires to rest; be likes","to":"when he is tired he desires to rest; he likes","kind":"garbage","why":"scan debris, and 'be' for 'he' twice"},
   {"ch":13,"in":"text","from":"the nature of things. si rs The principles","to":"the nature of things. The principles","kind":"garbage","why":"scan debris between sentences"}
+ ],
+ "diogenes-laertius-lives": [
+  {"ch":64,"in":"text","from":"grcat city","to":"great city","kind":"scan misreading","why":"c read for e; non-word ('the great city' of Acragas)"},
+  {"ch":38,"in":"text","from":"He stadied geometry","to":"He studied geometry","kind":"typo","why":"a for u; non-word"},
+  {"ch":77,"in":"text","from":"and therby generate","to":"and thereby generate","kind":"typo","why":"letter lost; non-word"},
+  {"ch":3,"in":"note","from":"either misktaken or","to":"either mistaken or","kind":"typo","why":"stray k; non-word"},
+  {"ch":4,"in":"note","from":"have mislaken the","to":"have mistaken the","kind":"scan misreading","why":"l read for t; non-word"},
+  {"ch":63,"in":"note","from":"a voluntary dealth","to":"a voluntary death","kind":"typo","why":"stray l; non-word"},
+  {"ch":80,"in":"note","from":"Demo critus","to":"Democritus","kind":"split word","why":"a space inside the name"},
+  {"ch":30,"in":"text","from":"in his eightyfirst year","to":"in his eighty-first year","kind":"run-together","why":"hyphen lost; the book hyphenates its compound numerals (eighty-four, thirty-seven)"},
+  {"ch":8,"in":"text","from":"died fortyone years","to":"died forty-one years","kind":"run-together","why":"hyphen lost; the book hyphenates its compound numerals"},
+  {"ch":42,"in":"text","from":"the thirtysecond book","to":"the thirty-second book","kind":"run-together","why":"hyphen lost; the book hyphenates its compound numerals"},
+  {"ch":83,"in":"text","from":"his thirtyseven books","to":"his thirty-seven books","kind":"run-together","why":"hyphen lost; 'thirty-seven' twice elsewhere in the book"},
+  {"ch":36,"in":"text","from":"the critics abovementioned","to":"the critics above-mentioned","kind":"run-together","why":"hyphen lost; 'above-mentioned' five times elsewhere in the book"},
+  {"ch":63,"in":"text","from":"avoid the beanfield","to":"avoid the bean-field","kind":"run-together","why":"hyphen lost; 'bean-field' elsewhere in the book"},
+  {"ch":75,"in":"text","from":"he was crossexamined","to":"he was cross-examined","kind":"run-together","why":"hyphen lost; 'cross-examined' twice elsewhere in the book"},
+  {"ch":46,"in":"text","from":"a fellowcitizen of","to":"a fellow-citizen of","kind":"run-together","why":"hyphen lost; 'fellow-citizen' nine times elsewhere in the book"},
+  {"ch":60,"in":"text","from":"from his fellowpupils","to":"from his fellow-pupils","kind":"run-together","why":"hyphen lost; 'fellow-pupil' elsewhere in the book"},
+  {"ch":48,"in":"text","from":"compared to figtrees","to":"compared to fig-trees","kind":"run-together","why":"hyphen lost; 'fig-tree' elsewhere in the book"},
+  {"ch":29,"in":"text","from":"that the fluteplayer","to":"that the flute-player","kind":"run-together","why":"hyphen lost; 'flute-player' thirteen times elsewhere in the book"},
+  {"ch":44,"in":"text","from":"remit the purchasemoney","to":"remit the purchase-money","kind":"run-together","why":"hyphen lost; 'purchase-money' elsewhere in the book"},
+  {"ch":19,"in":"text","from":"Charinus the sausagemaker","to":"Charinus the sausage-maker","kind":"run-together","why":"hyphen lost; 'sausage-maker' elsewhere in the book"},
+  {"ch":56,"in":"text","from":"intelligence, senseperception","to":"intelligence, sense-perception","kind":"run-together","why":"hyphen lost; 'sense-perception' elsewhere in the book"},
+  {"ch":70,"in":"text","from":"famous but shortlived","to":"famous but short-lived","kind":"run-together","why":"hyphen lost; 'short-lived' three times elsewhere in the book"},
+  {"ch":3,"in":"text","from":"couplet of Mimnermus:> <q>","to":"couplet of Mimnermus: <q>","kind":"stray apparatus","why":"a stray '>' typed after the colon that introduces the verse (1.60)"},
+  {"ch":33,"in":"text","from":"</sup>:> <q>Dost thou","to":"</sup>: <q>Dost thou","kind":"stray apparatus","why":"a stray '>' typed after the colon that introduces the epigram (4.20)"},
+  {"ch":44,"in":"text","from":"also he is to be admired</p>","to":"also he is to be admired.</p>","kind":"typo","why":"the full stop missing at the end of the Life's last sentence (5.74)"}
  ]
 }

@@ -435,6 +435,47 @@ const PLUTARCH_URL = (n, side) => {
     "/tlg0007." + L.w + ".perseus-" + (side === "grc" ? L.grc || "grc2" : L.en || "eng2") + ".xml";
 };
 
+/* ---------- DIOGENES LAERTIUS: THE EIGHTY-TWO LIVES AND THE PROLOGUE, IN HIS ORDER (Dec 2026) ----------
+   Perseus files the whole work, in both languages, as ONE TEI file: ten `book` divisions, each holding
+   `chapter` divisions (a Life, or Book I's prologue, `n="prol"`), each holding numbered `section`
+   divisions — the numbers the work is cited by ("D.L. 1.22"), which run on through a whole Book and are
+   what the two columns pair on. A Folio chapter is one Life; `b`/`c` say which division it is, and `t`
+   is the name Hicks heads it with (his capitals put into the house title case, his bracketed dates left
+   out — they are an editor's estimate, not part of the heading's name). Crates and Menedemus, Zeno and
+   Diogenes each head two Lives; Hicks's own "(of Athens)" / "(of Thebes)" and "of Elea" / "of
+   Apollonia" tell the second pair apart, and the two Menedemuses (Eretria, Book II; the Cynic, Book VI)
+   carry no qualifier in his heads, so none is added. */
+const DL_LIVES = [
+  [1, "prol", "Prologue"], [1, "1", "Thales"], [1, "2", "Solon"], [1, "3", "Chilon"], [1, "4", "Pittacus"],
+  [1, "5", "Bias"], [1, "6", "Cleobulus"], [1, "7", "Periander"], [1, "8", "Anacharsis"], [1, "9", "Myson"],
+  [1, "10", "Epimenides"], [1, "11", "Pherecydes"],
+  [2, "1", "Anaximander"], [2, "2", "Anaximenes"], [2, "3", "Anaxagoras"], [2, "4", "Archelaus"],
+  [2, "5", "Socrates"], [2, "6", "Xenophon"], [2, "7", "Aeschines"], [2, "8", "Aristippus"], [2, "9", "Phaedo"],
+  [2, "10", "Euclides"], [2, "11", "Stilpo"], [2, "12", "Crito"], [2, "13", "Simon"], [2, "14", "Glaucon"],
+  [2, "15", "Simmias"], [2, "16", "Cebes"], [2, "17", "Menedemus"],
+  [3, "1", "Plato"],
+  [4, "1", "Speusippus"], [4, "2", "Xenocrates"], [4, "3", "Polemo"], [4, "4", "Crates (of Athens)"],
+  [4, "5", "Crantor"], [4, "6", "Arcesilaus"], [4, "7", "Bion"], [4, "8", "Lacydes"], [4, "9", "Carneades"],
+  [4, "10", "Clitomachus"],
+  [5, "1", "Aristotle"], [5, "2", "Theophrastus"], [5, "3", "Strato"], [5, "4", "Lyco"], [5, "5", "Demetrius"],
+  [5, "6", "Heraclides"],
+  [6, "1", "Antisthenes"], [6, "2", "Diogenes"], [6, "3", "Monimus"], [6, "4", "Onesicritus"],
+  [6, "5", "Crates (of Thebes)"], [6, "6", "Metrocles"], [6, "7", "Hipparchia"], [6, "8", "Menippus"],
+  [6, "9", "Menedemus"],
+  [7, "1", "Zeno"], [7, "2", "Ariston"], [7, "3", "Herillus"], [7, "4", "Dionysius"], [7, "5", "Cleanthes"],
+  [7, "6", "Sphaerus"], [7, "7", "Chrysippus"],
+  [8, "1", "Pythagoras"], [8, "2", "Empedocles"], [8, "3", "Epicharmus"], [8, "4", "Archytas"],
+  [8, "5", "Alcmaeon"], [8, "6", "Hippasus"], [8, "7", "Philolaus"], [8, "8", "Eudoxus"],
+  [9, "1", "Heraclitus"], [9, "2", "Xenophanes"], [9, "3", "Parmenides"], [9, "4", "Melissus"],
+  [9, "5", "Zeno of Elea"], [9, "6", "Leucippus"], [9, "7", "Democritus"], [9, "8", "Protagoras"],
+  [9, "9", "Diogenes of Apollonia"], [9, "10", "Anaxarchus"], [9, "11", "Pyrrho"], [9, "12", "Timon"],
+  [10, "1", "Epicurus"],
+].map(([b, c, t]) => ({ b: b, c: c, t: t }));
+const DL_LIFE = (n) => DL_LIVES[n - 1];
+const DL_URL = (side) => "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0004/" +
+  "tlg001/tlg0004.tlg001.perseus-" + (side === "grc" ? "grc2" : "eng2") + ".xml";
+const DL_ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
+
 /* ---------- THE 313 FABLES, IN THE ORDER THIS EDITION PRINTS THEM ----------
    A table rather than arithmetic, because there is no arithmetic to do: the fables are reached by
    NAME, one Wikisource subpage each, and the only thing that says what order they come in is the
@@ -3722,6 +3763,119 @@ const BOOKS = {
         "is released under a Creative Commons Attribution-ShareAlike 4.0 International licence.",
       sourceName: "Perseus Digital Library",
       sourceUrl: "https://scaife.perseus.org/library/urn:cts:greekLit:tlg0007/",
+    },
+  },
+
+  "diogenes-laertius-lives": {
+    title: "Lives of Eminent Philosophers",
+    author: "Diogenes Laertius",
+    translator: "R. D. Hicks",
+    edition: "Loeb Classical Library, Harvard University Press and William Heinemann, 1925",
+    written: "early 3rd century CE",
+    year: 225,
+
+    /* ---------- THE LICENCE, the Plutarch shape: two layers on both sides ----------
+       Both Perseus files name their source in their own sourceDesc: Hicks's Loeb, two volumes, Harvard
+       University Press and William Heinemann, 1925 — the English his translation, the Greek the text he
+       printed facing it. Published before 1929, so public domain in the United States; that date is the
+       whole ground. No life-plus-seventy claim is made (the Perrin discipline: a licence is not held up by
+       a death year this session did not look up). The second layer is Perseus's CC BY-SA 4.0 `<licence>`,
+       named, printed on the book's page and credited. */
+    rights:
+      "Two layers, both stated. R. D. Hicks's translation, and the Greek text printed beside it in the " +
+      "same edition, were published in two volumes of the Loeb Classical Library in 1925 — before 1929 — " +
+      "so their copyright has expired in the United States. The digital editions both columns are taken " +
+      "from are prepared by the Perseus Digital Library at Tufts University and are released under a " +
+      "Creative Commons Attribution-ShareAlike 4.0 International licence. (Pamela Mensch's translation " +
+      "of 2018 is still in copyright and is not used here.)",
+    sourceName: "Perseus Digital Library",
+    sourceUrl: "https://scaife.perseus.org/library/urn:cts:greekLit:tlg0004.tlg001/",
+
+    about: [
+      "<b>Lives of Eminent Philosophers</b> is the one history of Greek philosophy to survive whole from " +
+        "antiquity: ten books of lives, sayings and doctrines, from the Seven Sages and Thales to " +
+        "Epicurus. Diogenes arranges his philosophers by succession, master to pupil, and says in his " +
+        "prologue how: ‘But philosophy, the pursuit of wisdom, has had a twofold origin; it started with " +
+        "Anaximander on the one hand, with Pythagoras on the other.’ Books I to VII follow the first, " +
+        "Ionian line through Socrates, Plato's Academy, Aristotle's school, the Cynics and the Stoics; " +
+        "Books VIII to X the second, Italian line, from Pythagoras to the Sceptics and Epicurus.",
+      "Nothing is known of the author beyond the book. He is usually dated to the first half of the " +
+        "third century CE, since the latest philosophers he names belong to about the end of the second. " +
+        "He was a compiler rather than a philosopher, and he works from earlier biographers and " +
+        "handbooks, most of them lost, naming his authorities as he goes and often setting their " +
+        "versions of a story side by side. Gossip, anecdote and witticism stand beside doctrine; at " +
+        "the close of many Lives he adds an epigram of his own on the philosopher's death.",
+      "Its value is what it alone preserves. Book X gives three letters of Epicurus and his " +
+        "<i>Principal Doctrines</i> entire, the fullest statement of his thought in his own words; Book " +
+        "VII is a long summary of Stoic teaching, and Book IX of the Pyrrhonist sceptics. Diogenes copies " +
+        "out the wills of Plato, Aristotle, Theophrastus and others, and the lists of their writings, " +
+        "and much that is commonly told of the early philosophers comes from him alone. His facts are " +
+        "best read as what his sources said.",
+      "The translation is R. D. Hicks's, from the Loeb Classical Library of 1925, and the Greek beside " +
+        "it is the text he printed with it. Each Life is one part of the book, under the Book it " +
+        "belongs to. The small raised figures in both columns are the section numbers by which the work " +
+        "is cited; they run on through a whole Book, so a reference such as ‘1.22’ is section 22 of " +
+        "Book I, the opening of the Thales, and an English and a Greek section carrying the same figure " +
+        "are the same place. The numbered notes folded under each Life are Hicks's; the notes he " +
+        "attaches to a few of his headings, references to parallel ancient summaries, are not " +
+        "reproduced.",
+    ],
+
+    /* ---------- ONE TEI FILE FOR THE WHOLE WORK, both columns, from Perseus ----------
+       Plutarch's encoding (same publisher, same CTS scheme) but the whole work in one file per language:
+       book → chapter (one Life) → section. `teiChapter` slices one chapter division out of one book
+       (teiChapterOf) and hands it to teiSections, which pairs on the `section` numbers — the citation
+       grid, running on through each Book. The file is fetched once and cached once per side, not once
+       per Life. Each section keeps Hicks's own paragraphs (unlike Perrin's, these are the Loeb's, not
+       one `<p>` per section), so no `joinParagraphs`. His notes are `<note resp="editor">` with no
+       `place`, ordinary footnotes. The notes on a few chapter HEADS (Diels's doxographical parallels)
+       sit outside every section and are not read — the front matter says so. */
+    /* TWO CLOSING TAGS WITH A SPACE BEFORE THE `>`, which the readers' regexes do not see (Dec 2026).
+       `</note >` at 7.64 (Zeno, on the middle voice) made its note run on to the NEXT note's end: the
+       prose between ("as he gets his hair cut") and the following note vanished into the fold.
+       `</emph >` is in a note of the prologue (1.8). Both are written as the tags they are. */
+    reFixes: [
+      [/<\/note >/g, "</note>", "7.64 — a closing tag with a space before its `>`"],
+      [/<\/emph >/g, "</emph>", "1.8 (a note) — a closing tag with a space before its `>`"],
+      /* 1.97 (Periander): the first line of Diogenes's epitaph is wrapped in its own `<p>` INSIDE the
+         quotation, so the paragraph closed over an open quotation (book-audit's tag gate). */
+      [/<quote rend="blockquote"><p>Grieve not because thou hast not gained thine end,<\/p>/g,
+       '<quote rend="blockquote">Grieve not because thou hast not gained thine end,',
+       "1.97 — a paragraph opened and closed inside a verse quotation"],
+    ],
+    source: "tei",
+    perChapter: true,
+    teiChapter: (n) => DL_LIFE(n),
+    url: () => DL_URL("eng"),
+    subtype: "section",
+    // Cebes (2.125) is one section of two sentences — a real Life, under the usual 200-character floor
+    minChars: 100,
+    chapterWord: "Life",
+    titleOf: (n) => DL_LIFE(n).t,
+    chapters: DL_LIVES.map((_, i) => i + 1),
+    /* The ten Books, DERIVED from the table so the groups and the order cannot disagree. */
+    parts: DL_ROMAN.map((r, i) => {
+      const idx = DL_LIVES.map((L, k) => (L.b === i + 1 ? k + 1 : 0)).filter(Boolean);
+      return { n: i + 1, label: "Book " + r, from: idx[0], to: idx[idx.length - 1] };
+    }),
+
+    original: {
+      lang: "grc",
+      langName: "Greek",
+      source: "tei",
+      perChapter: true,
+      teiChapter: (n) => DL_LIFE(n),
+      url: () => DL_URL("grc"),
+      subtype: "section",
+      edition: "R. D. Hicks's Loeb text (Harvard University Press and William Heinemann, 1925), from the Perseus Digital Library",
+      rights:
+        "Two layers, both stated. Diogenes Laertius wrote in Greek in the third century, so the words " +
+        "themselves are in the public domain everywhere, and R. D. Hicks's edition of them was published " +
+        "in the Loeb Classical Library in 1925 — before 1929. The digital edition it is taken from is " +
+        "prepared by the Perseus Digital Library at Tufts University and is released under a Creative " +
+        "Commons Attribution-ShareAlike 4.0 International licence.",
+      sourceName: "Perseus Digital Library",
+      sourceUrl: "https://scaife.perseus.org/library/urn:cts:greekLit:tlg0004.tlg001/",
     },
   },
 
@@ -36928,9 +37082,35 @@ function teiNamedBook(xml, name) {
   return "<body>" + body.slice(at[i].at, i + 1 < at.length ? at[i + 1].at : body.length);
 }
 
+/* ONE `chapter` DIVISION OF ONE NUMBERED `book` DIVISION, re-headed with `<body>` for teiSections
+   (Dec 2026, Diogenes Laertius). Perseus files the Lives as one work per language — ten books, each of
+   Lives as `chapter` divisions (Book I's prologue is `n="prol"`), each of numbered `section`s — and a
+   Folio chapter is one Life. The slice runs from the chapter's div to the next chapter or book div, so
+   the next Life's head is never read into this one. A chapter that is not there THROWS: a silent miss
+   would ship a Life short. */
+const teiWholeMemo = {};
+function teiChapterOf(xml, book, chap) {
+  const body = xml.slice(xml.indexOf("<body"));
+  const at = [];
+  const dre = /<div\b([^>]*)>/g;
+  let m;
+  while ((m = dre.exec(body))) {
+    const st = ((/subtype="([^"]*)"/i.exec(m[1]) || [])[1] || "").toLowerCase();
+    if (st === "book" || st === "chapter")
+      at.push({ st: st, n: (/\bn="([^"]*)"/.exec(m[1]) || [])[1], at: m.index });
+  }
+  const bi = at.findIndex((d) => d.st === "book" && d.n === String(book));
+  if (bi < 0) throw new Error("no book division " + book + " in the TEI file");
+  let ci = -1;
+  for (let i = bi + 1; i < at.length && at[i].st !== "book"; i++) if (at[i].n === String(chap)) { ci = i; break; }
+  if (ci < 0) throw new Error("no chapter division " + chap + " in book " + book + " of the TEI file");
+  return "<body>" + body.slice(at[ci].at, ci + 1 < at.length ? at[ci + 1].at : body.length);
+}
+
 function teiSections(xml, opts, warn) {
   const body = xml.slice(xml.indexOf("<body"));
-  if (body.length < 500) throw new Error("no <body> in the TEI file");
+  /* `minBody`: a slice of ONE short Life (Diogenes's Cebes is a few lines) is a real body under 500. */
+  if (body.length < (opts.minBody || 500)) throw new Error("no <body> in the TEI file");
 
   /* WHICH WORD THE EDITION USES FOR ITS NUMBERED UNIT is the edition's business, not ours. Suetonius
      is divided into `subtype="chapter"` and Burnet's Plato into `subtype="section"`, and both mean the
@@ -44540,11 +44720,19 @@ async function fetchEnglish() {
     for (const n of BOOK.chapters) {
       if (n < FROM || n > TO) continue;
       const warn = (m) => warnings.push(BOOK.chapterWord + " " + n + ": " + m);
-      const cf = path.join(CACHE, "en-tei-" + n + ".xml");
+      /* ONE FILE FOR EVERY CHAPTER (Dec 2026, Diogenes Laertius): a book declaring `teiChapter` reads
+         each chapter out of the same whole-work file, so it is fetched and cached once, not per chapter. */
+      const cf = path.join(CACHE, BOOK.teiChapter ? "en-tei.xml" : "en-tei-" + n + ".xml");
       let xml;
-      if (!FORCE && fs.existsSync(cf)) xml = fs.readFileSync(cf, "utf8");
-      else { xml = await fetchText(BOOK.url(n)); fs.writeFileSync(cf, xml); await sleep(500); }
-      xml = correctRaw(xml);
+      // the whole file is corrected ONCE (so a reFixes row counts its real hits), then sliced
+      if (BOOK.teiChapter && teiWholeMemo.en) xml = teiWholeMemo.en;
+      else {
+        if (!FORCE && fs.existsSync(cf)) xml = fs.readFileSync(cf, "utf8");
+        else { xml = await fetchText(BOOK.url(n)); fs.writeFileSync(cf, xml); await sleep(500); }
+        xml = correctRaw(xml);
+        if (BOOK.teiChapter) teiWholeMemo.en = xml;
+      }
+      if (BOOK.teiChapter) xml = teiChapterOf(xml, BOOK.teiChapter(n).b, BOOK.teiChapter(n).c);
       /* `subtype` is threaded through here for the same reason the ORIGINAL side already threads it
          (see the note in teiSections): which word an edition uses for its numbered unit is the
          edition's business, and Suetonius says `chapter` where Burnet's and the Loeb Plato say
@@ -44555,8 +44743,9 @@ async function fetchEnglish() {
         renumber: (s) => (BOOK.renumber ? BOOK.renumber(s, n) : s),
         inlineNotes: BOOK.inlineNotes,
         joinParagraphs: BOOK.joinParagraphs,
+        minBody: BOOK.teiChapter ? 100 : 0,
       }, warn);
-      if (got.html.length < 200) throw new Error("chapter " + n + " came back short (" + got.html.length + " chars)");
+      if (got.html.length < (BOOK.minChars || 200)) throw new Error("chapter " + n + " came back short (" + got.html.length + " chars)");
       /* Say what was left out, every run. The appended "Remarks on …" essay is skipped deliberately
          (see the BOOKS entry) and a silent skip is how a deliberate omission turns into a forgotten
          one three books later. */
@@ -47058,13 +47247,15 @@ async function fetchOriginal() {
     for (const n of BOOK.chapters) {
       if (n < FROM || n > TO) continue;
       const w = (m) => warn(BOOK.chapterWord + " " + n + ": " + m);
-      const cf = path.join(cacheDir, "tei-" + n + ".xml");
+      const cf = path.join(cacheDir, O.teiChapter ? "tei.xml" : "tei-" + n + ".xml");
       let xml;
-      if (!FORCE && fs.existsSync(cf)) xml = fs.readFileSync(cf, "utf8");
+      if (O.teiChapter && teiWholeMemo.orig) xml = teiWholeMemo.orig;
+      else if (!FORCE && fs.existsSync(cf)) xml = fs.readFileSync(cf, "utf8");
       else { xml = await fetchText(O.url(n)); fs.writeFileSync(cf, xml); await sleep(500); }
+      if (O.teiChapter) { teiWholeMemo.orig = xml; xml = teiChapterOf(xml, O.teiChapter(n).b, O.teiChapter(n).c); }
       if (O.xmlFix) xml = O.xmlFix(xml, n);
       if (O.teiBook && O.teiBook(n)) xml = teiNamedBook(xml, O.teiBook(n));
-      const got = teiSections(xml, { subtype: O.subtype, inlineNotes: O.inlineNotes, joinParagraphs: O.joinParagraphs }, w);
+      const got = teiSections(xml, { subtype: O.subtype, inlineNotes: O.inlineNotes, joinParagraphs: O.joinParagraphs, minBody: O.teiChapter ? 100 : 0 }, w);
       if (!got.html) { w("came back empty"); continue; }
       if (got.skipped.length) console.log("    skipped non-chapter division(s): " + got.skipped.join(", "));
       byNum[n] = got.html;

@@ -3531,3 +3531,16 @@ Columbus and Cabot, 985–1503* (Scribner's, 1906), whose Journal is Markham's t
 
 Re-run after touching: `node .claude/fetch-book.js columbus-journal` (cached), check "9 tabs, 192 date heads, 325 notes
 (325 markers), 3 transcriber's correction(s) taken, 34 fraction(s), 169 printed page mark(s) removed" and no warnings.
+
+## `teiChapter` — one chapter division of one TEI file, per Folio chapter (Dec 2026, Diogenes Laertius)
+
+- **`teiChapter: (n) => ({ b, c })`** (BOOK and/or `original`, with `perChapter`) — Folio chapter `n` is the
+  `chapter` division `c` of the numbered `book` division `b` (`teiChapterOf`, which throws when it is missing). The
+  whole file is fetched and cached ONCE per side (`en-tei.xml` / `tei.xml`, held in `teiWholeMemo`), and the English
+  is put through `correctRaw` once before slicing, so a `reFixes` row reports its real hit count rather than one per
+  chapter. Before it, `perChapter` cached one copy of the file per chapter.
+- **`minChars`** (BOOK) — the floor under which an English chapter "came back short" (default 200); Diogenes's
+  Cebes is two sentences. `teiSections` also takes `minBody` (passed as 100 by the `teiChapter` paths), the size
+  under which a slice is taken to have no `<body>` (default 500).
+- Defaults leave every shipped book's output unchanged. Re-run after touching: `node .claude/fetch-book.js
+  diogenes-laertius-lives`, then `node .claude/check-pairing.js` (no row for the book).
