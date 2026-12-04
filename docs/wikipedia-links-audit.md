@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9314 | the title is the article |
-| `redirect-variant` | 501 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9394 | the title is the article |
+| `redirect-variant` | 504 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 108 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 877 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 889 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 201 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 154 | only a disambiguation page; no link could be chosen |
-| `none` | 1013 | nothing matched; no link |
+| `section-redirect` | 202 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 155 | only a disambiguation page; no link could be chosen |
+| `none` | 1016 | nothing matched; no link |
 
-**10817 of 12191 cards get a link.** The three "no link" rows are the honest state: a card whose
+**10912 of 12291 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (877)
+## Redirected to a differently named article — check each (889)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -410,6 +410,18 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-566` **Lord Curzon** → [George Curzon, 1st Marquess Curzon of Kedleston](https://en.wikipedia.org/wiki/George_Curzon,_1st_Marquess_Curzon_of_Kedleston) (from `Lord Curzon`)
 - `in-588` **Tata Iron and Steel Company** → [Tata Steel](https://en.wikipedia.org/wiki/Tata_Steel) (from `Tata Iron and Steel Company`)
 - `in-590` **First cholera pandemic** → [1817–1824 cholera pandemic](https://en.wikipedia.org/wiki/1817%E2%80%931824_cholera_pandemic) (from `First cholera pandemic`)
+- `in-626` **Morley–Minto Reforms** → [Indian Councils Act 1909](https://en.wikipedia.org/wiki/Indian_Councils_Act_1909) (from `Morley–Minto Reforms`)
+- `in-627` **Separate electorates** → [Reserved political positions in India](https://en.wikipedia.org/wiki/Reserved_political_positions_in_India) (from `Separate electorates`)
+- `in-629` **Ghadar Party** → [Ghadar movement](https://en.wikipedia.org/wiki/Ghadar_movement) (from `Ghadar Party`)
+- `in-630` **Home Rule movement** → [Home rule](https://en.wikipedia.org/wiki/Home_rule) (from `Home Rule movement`)
+- `in-650` **Civil Disobedience Movement** → [Civil disobedience](https://en.wikipedia.org/wiki/Civil_disobedience) (from `Civil Disobedience Movement`)
+- `in-675` **Great Calcutta Killings** → [Direct Action Day](https://en.wikipedia.org/wiki/Direct_Action_Day) (from `Great Calcutta Killings`)
+- `in-676` **Cabinet Mission** → [1946 Cabinet Mission to India](https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India) (from `Cabinet Mission`)
+- `in-678` **Louis Mountbatten** → [Lord Mountbatten](https://en.wikipedia.org/wiki/Lord_Mountbatten) (from `Louis Mountbatten`)
+- `in-691` **Operation Polo** → [Indian annexation of Hyderabad](https://en.wikipedia.org/wiki/Indian_annexation_of_Hyderabad) (from `Operation Polo`)
+- `in-693` **Accession of Jammu and Kashmir** → [Instrument of Accession (Jammu and Kashmir)](https://en.wikipedia.org/wiki/Instrument_of_Accession_(Jammu_and_Kashmir)) (from `Accession of Jammu and Kashmir`)
+- `in-695` **Divide and rule** → [Divide and conquer](https://en.wikipedia.org/wiki/Divide_and_conquer) (from `Divide and rule`)
+- `in-699` **Directive Principles of State Policy** → [Directive Principles in India](https://en.wikipedia.org/wiki/Directive_Principles_in_India) (from `Directive Principles of State Policy`)
 - `jp-009` **pit dwelling** → [Pit-house](https://en.wikipedia.org/wiki/Pit-house) (from `Pit dwelling`)
 - `jp-014` **azuki bean** → [Adzuki bean](https://en.wikipedia.org/wiki/Adzuki_bean) (from `Azuki bean`)
 - `jp-020` **Late Jōmon** → [Jōmon period](https://en.wikipedia.org/wiki/J%C5%8Dmon_period) (from `Late Jōmon`)
@@ -1050,7 +1062,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (154)
+## Disambiguation pages that could not be settled (155)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1138,6 +1150,7 @@ Pick the right article by hand, or leave the card without a link.
 - `in-457` **Mughal war of succession** — `Mughal war of succession` is a disambiguation page; its links: `Mughal war of succession (1658–1659)`, `Mughal war of succession (1707–1709)`, `Mughal war of succession (1712–1720)`
 - `in-506` **French East India Company** — `Compagnie des Indes` is a disambiguation page
 - `in-530` **Anglo-Sikh Wars** — `Anglo-Sikh war` is a disambiguation page; its links: `First Anglo-Sikh War`, `Second Anglo-Sikh War`
+- `in-642` **Non-cooperation movement** — `Non-cooperation movement` is a disambiguation page; its links: `Non-cooperation movement (1919–1922)`, `Non-cooperation movement (1971)`, `Non-cooperation movement (2024)`
 - `jp-072` **Tenji** — `Tenji` is a disambiguation page; its links: `Emperor Tenji`
 - `jp-093` **kokubunji** — `Kokubunji` is a disambiguation page; its links: `Kokubunji, Tokyo`, `Kokubunji, Kagawa`, `Kokubunji, Tochigi`, `87271 Kokubunji`, `Seibu Kokubunji Line`, `Kokubunji Station`
 - `jp-100` **Jinmu** — `Jinmu` is a disambiguation page; its links: `Jinmu Cape`
@@ -1219,7 +1232,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (201)
+## Section redirects — no dedicated page (202)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1305,6 +1318,7 @@ Wikipedia treats these as part of another article. No link.
 - `in-163` **Fourth Buddhist council** — `Fourth Buddhist council` only redirects into `Buddhist councils#The two "fourth councils"`
 - `in-188` **Sarnath school** — `Sarnath school` only redirects into `Gupta art#Sarnath school`
 - `in-308` **Chihalgani** — `Chihalgani` only redirects into `Mamluk dynasty (Delhi)#Sultans`
+- `in-679` **Mountbatten Plan** — `Mountbatten Plan` only redirects into `Partition of India#Mountbatten Plan`
 - `jp-012` **shell midden** — `Shell midden` only redirects into `Midden#Shells`
 - `jp-092` **Kegon** — `Kegon` only redirects into `Huayan#Japanese Kegon`
 - `jp-106` **Thirty-Eight Years' War** — `Thirty-Eight Years' War` only redirects into `Emishi#Thirty-Eight Years' War`
@@ -1425,7 +1439,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1013)
+## No article found (1016)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2011,6 +2025,9 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `in-573` **Indian Army in the First World War** — search suggests `Indian Army during World War I`, `Indian Army during World War II`, `India in World War II`, `Indian War of Independence`, `Indian Army`
 - `in-574` **Indian Army in the Second World War** — search suggests `India in World War II`, `Indian Army during World War I`, `Indian Army during World War II`, `British Indian Army`, `Indian Army`
 - `in-577` **Drain of wealth** — search suggests `Drain of Wealth Theory`, `Dadabhai Naoroji`, `India`, `Wealth tax`, `Reverse brain drain`
+- `in-628` **Reunification of Bengal** — search suggests `Indian reunification`, `Bengal Presidency`, `Free State of Bengal`, `List of governors of the Bengal Presidency`, `Presidencies and provinces of British India`
+- `in-640` **Ahmedabad mill strike** — search suggests `Ahmedabad`, `Timeline of Ahmedabad`, `All India Trade Union Congress`, `Anasuya Sarabhai`, `Kheda Satyagraha of 1918`
+- `in-686` **Recovery of abducted women** — search suggests `Violence against women during the Partition of India`, `Ayesha Kidwai`, `Child abduction`, `International child abduction in the United States`, `Anis Kidwai`
 - `jp-004` **dual structure model** — search suggests `Tesla Cybertruck`, `Phoenix Wright: Ace Attorney – Dual Destinies`, `PlayStation 2 models`, `Toyota Corolla (E140)`, `Large language model`
 - `jp-007` **Odai Yamamoto I** — search suggests `Ōdai Yamamoto I Site`, `List of Japanese actors`, `Japanese Paleolithic`, `Jōmon pottery`, `Index of Japan-related articles (Y–Z)`
 - `jp-008` **Incipient Jōmon** — search suggests `Jōmon pottery`, `Jōmon period`, `Jōmon people`, `Japanese lacquerware`, `Japanese Paleolithic`
