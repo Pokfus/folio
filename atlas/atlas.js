@@ -240,7 +240,7 @@
     let riverDark = dim(RIVER_DARK_F); for (let f = RIVER_DARK_F; f < 1 && (ratio(riverDark, land) < 3 || ratio(riverDark, ocean) < 3); f += 0.02) riverDark = dim(Math.min(1, f + 0.02));
     return {
       ocean, lake: ocean,
-      land, coast: mix(paper, ink, 0.32), border: dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255],   // Spotlight (2026-12-04, third pass): the dark border of the slot colours, on every map admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
+      land, coast: mix(paper, ink, 0.32), border: dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255] /* Spotlight (2026-12-04, third pass): the dark border of the slot colours, on every map */, admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
       river: dark ? riverDark : [31 / 255, 122 / 255, 170 / 255], waterInk, lakeShore: dark ? mix(ocean, paper, 0.3) : mix(ocean, ink, 0.35),
       halo: dark ? mix(paper2, indigo, 0.6) : mix(paper, indigo, 0.35), grat: ink, selected: mix(paper, ochre, 0.55),
     };
@@ -1589,7 +1589,7 @@
       warRGB = { victor: dark ? mix(hsl(138, 0.6, 0.55), paper, 0.08) : mix(hsl(138, 0.62, 0.34), ink, 0.1), loser: dark ? mix(hsl(4, 0.75, 0.6), paper, 0.08) : mix(hsl(4, 0.72, 0.44), ink, 0.1) };
       // the borders of a past year: 2026-10-25 (the owner's phone: "I do not see the borders between states") from 0.58 / 0.35 of the ink and 1.1 px to 0.8 / 0.6 and 1.6 px, so they
       // hold against the relief; the peoples' stipple keeps the old, lighter ink
-      histBorderCss = dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255];   // every map, the windows included (2026-12-04, third pass)   /* the page: Spotlight's dark border (2026-12-04); a window keeps 0.58 of the ink (0.58 again 2026-11-29; 0.8, 0.6 dark, from 2026-10-25) */  presInk = dark ? mix(paper, ink, 0.35) : mix(paper, ink, 0.58); histBorderStyle();   // 2c: the presences' stipple follows the theme too (screen on a dark one, multiply on a light one)
+      histBorderCss = dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255];   /* Spotlight's dark border (2026-12-04), on every map, the windows included since the third pass the same day (a window kept 0.58 of the ink until then) */  presInk = dark ? mix(paper, ink, 0.35) : mix(paper, ink, 0.58); histBorderStyle();   // 2c: the presences' stipple follows the theme too (screen on a dark one, multiply on a light one)
       void paper;
     }
     /* Phase 2d: a side's ground is tinted by its ROLE in the year (victor green, loser red; the legend says so). The tint replaces the entity's own slot colour, so a

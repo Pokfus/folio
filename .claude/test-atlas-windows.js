@@ -149,6 +149,7 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
       const R = hub.ctl.renderer, faces = hub.facesOf(id), landRGB = hub.landRGB(), pal = hub.ctl.palette();
       const gold = [1, 0.78, 0.16], a = 0.24, tint = [0, 1, 2].map((k) => landRGB[k] + (gold[k] - landRGB[k]) * a);
       const spec = { w: cw, h: ch, lon, lat, zoom, layers: { borders: true, provinces: true, admin1Max: 60 }, highlights: mode === "highlight" ? [{ ids: [id], rgb: [255, 200, 40], a, line: null, glow: null }] : [] };
+      if (hub.ctl.spotlight) hub.ctl.spotlight(mode !== "select");   // Spotlight (2026-12-04): a selected face keeps its slot colour; this check is about holes, so it reads the plain selection colour with the slots off
       if (mode === "select") R.select(faces[0]); else R.select(null);
       const r = hub.draw(spec, c2, { dpr: 1, fast: true }); void r;
       for (let i = 0; i < 3; i++) hub.draw(spec, c2, { dpr: 1, fast: true });
@@ -163,6 +164,7 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
         n++; const o = 4 * (y * cw + x), dd = Math.max(Math.abs(d[o] / 255 - want[0]), Math.abs(d[o + 1] / 255 - want[1]), Math.abs(d[o + 2] / 255 - want[2]));
         if (dd < 0.06) hit++;
       }
+      if (hub.ctl.spotlight) hub.ctl.spotlight(true);
       return { n, hit, frac: n ? hit / n : 0, level: L.level };
     }, [state, how]);
     for (const [state, how] of [["Colorado", "select"], ["Texas", "select"], ["Colorado", "highlight"], ["Texas", "highlight"]]) {
@@ -309,7 +311,7 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
         await new Promise((r) => setTimeout(r, 120));
         const cv = host.querySelector(".mc-canvas"), d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data;
         let x0 = 1e9, y0 = 1e9, x1 = -1, y1 = -1, n = 0;
-        for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - line[0]) < 36 && Math.abs(d[i + 1] - line[1]) < 36 && Math.abs(d[i + 2] - line[2]) < 40 && d[i + 3] > 200) { const p = i / 4, x = p % cv.width, y = (p / cv.width) | 0; n++; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+        for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - line[0]) < 16 && Math.abs(d[i + 1] - line[1]) < 16 && Math.abs(d[i + 2] - line[2]) < 16 && d[i + 3] > 200) { const p = i / 4, x = p % cv.width, y = (p / cv.width) | 0; n++; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
         const v = host._folioMap.view(), b = L[key], D = Math.PI / 180;   // b = [id, label lon, label lat, west, south, east, north]: the box of the rings near the label point
         const span = Math.max(b[6] - b[4], (b[5] - b[3]) * Math.cos(b[2] * D), 0.2);
         out.push({ key, zoom: v.zoom, lon: v.lon, lat: v.lat, n, w: (x1 - x0) / cv.width, h: (y1 - y0) / cv.height, box: [x0, y0, x1, y1], cw: cv.width, ch: cv.height, span, fill: 0.46 * D * span * v.zoom / 0.55, settledMs: Math.round(performance.now() - t0) });
@@ -532,7 +534,7 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
         const host = mount(key); const ms = await settle(host);
         const cv = host.querySelector(".mc-canvas"), d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data;
         let x0 = 1e9, y0 = 1e9, x1 = -1, y1 = -1, n = 0;
-        for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - line[0]) < 36 && Math.abs(d[i + 1] - line[1]) < 36 && Math.abs(d[i + 2] - line[2]) < 40 && d[i + 3] > 200) { const p = i / 4, x = p % cv.width, y = (p / cv.width) | 0; n++; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+        for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - line[0]) < 16 && Math.abs(d[i + 1] - line[1]) < 16 && Math.abs(d[i + 2] - line[2]) < 16 && d[i + 3] > 200) { const p = i / 4, x = p % cv.width, y = (p / cv.width) | 0; n++; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
         out.push({ key, n, ms, settled: host._folioMap.settled(), engine: host.getAttribute("data-map-engine"), box: [x0, y0, x1, y1], cw: cv.width, ch: cv.height });
         if (key !== shotKey) { host._folioMap.stop(); host.remove(); } else host.id = "india-shot";
       }
@@ -555,7 +557,7 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
       const t0 = performance.now(); while (performance.now() - t0 < 60000 && !(host._folioMap && host._folioMap.ready() && host._folioMap.settled())) await new Promise((r) => setTimeout(r, 50));
       await new Promise((r) => setTimeout(r, 150));
       const cv = host.querySelector(".mc-canvas"), d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data; let n = 0;
-      for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - line[0]) < 36 && Math.abs(d[i + 1] - line[1]) < 36 && Math.abs(d[i + 2] - line[2]) < 40 && d[i + 3] > 200) n++;
+      for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - line[0]) < 16 && Math.abs(d[i + 1] - line[1]) < 16 && Math.abs(d[i + 2] - line[2]) < 16 && d[i + 3] > 200) n++;
       host._folioMap.stop(); host.remove(); return n;
     });
     check("…and Lakshadweep, given a card's own zoom (150), is shaded and outlined on the island it opens on", ld > 30, String(ld));

@@ -1299,7 +1299,7 @@
     function specNow() {
       const r = roundNow(), area = r && r.kind === "area";
       const hl = []; for (const m of marks) if (m.ids && m.ids.length) hl.push({ ids: m.ids, rgb: m.tint.rgb, a: m.tint.a, exact: true, line: m.tint.line || "rgba(" + m.tint.rgb.join(",") + ",1)", lineWidth: 2.6, glow: m.tint.glow || "rgba(" + m.tint.rgb.join(",") + ",0.7)", glowBlur: 9 });
-      return { layers: { borders: true, provinces: false, peoples: area ? "all" : "off", flat: area }, year: area ? r.shown : undefined, highlights: hl };
+      return { layers: { borders: true, provinces: false, peoples: area ? "all" : "off", flat: area }, year: area ? r.shown : undefined, highlights: hl, game: true };   // `game`: the board keeps the slot colours until a pick (atlas-embed.js setSpot)
     }
     let flyId = 0;   // a reader who touches the board mid-flight takes it over: the flight stops
     function fly(lon, lat, zoom) {
@@ -1548,7 +1548,7 @@
       return window.AtlasEmbed.ensure({ host: {} }).then((hub) => {
         if (!root.isConnected) return; if (!hub) { fail(); return; }
         loadEl.hidden = true;
-        win = window.AtlasEmbed.view(board, { zmin: 0.6, zmax: 400, spec: () => ({ layers: { borders: true, provinces: false, peoples: "off" }, highlights: [] }), draw: (st, api, ctx) => overlay(api, ctx), minDrag: 6 });
+        win = window.AtlasEmbed.view(board, { zmin: 0.6, zmax: 400, spec: () => ({ layers: { borders: true, provinces: false, peoples: "off" }, highlights: [], game: true }), draw: (st, api, ctx) => overlay(api, ctx), minDrag: 6 });
         for (const t of ["pointerdown", "wheel", "keydown"]) board.addEventListener(t, () => { flyId++; }, { passive: true });
         root.querySelectorAll("[data-hf]").forEach((b) => b.addEventListener("click", () => { const w = b.getAttribute("data-hf"); if (w === "home") frame(true); else win.zoomBy(w === "in" ? 1.45 : 1 / 1.45); }));
         formEl.addEventListener("submit", (e) => { e.preventDefault(); commit(); });
