@@ -32,9 +32,10 @@ reader can judge is read by eye and recorded in the ledger at the foot of this f
   at most 2 (3 only on a card about that text); at least half modern scholarship (a museum record counts); at
   most one source per non-English language, each with its chip; every URL curled; every key quote read on the
   page fetched; every source pointed at by a marker.
-- **Think it through**: exactly 3 FAQs, written apart from the background (4-gram overlap aims under 25%, a
-  fault at 50%), each answer 12–60 words with explicit numbered markers into the card's own list. **No `eg-`
-  card had any before this pass** (`W.count` on all 1000): each batch writes them.
+- **Think it through**: **retired on 2026-12-04.** The first hundred wrote three FAQs a card; that day the owner
+  removed Think it through from every card but the hand-curated `wh-001`–`wh-070` (`cb03dcc4`), so from the
+  second hundred on a draft carries no `why`, `W.count` is a note (`precheck.js`), and every source must be
+  pointed at from the background itself.
 - **Date line**: ≤ 4 rows, labels ≤ 16 characters naming no man, place, text, dynasty or state, era on every
   year under 1000, `c.` in front of a range, only dates (no counts, sizes or populations), start and end as
   completely as the sources allow; agrees with `docs/egypt-chronology.md` and its pins. **Except on a
@@ -135,7 +136,7 @@ cards leaned on what is not open. The rule:
 That thread covers `eg-`: `node .claude/person-cards.js --list` lists 136 Egyptian individuals, 45 of them
 already carrying the person template (checked 2026-11-29). The list is the tool's `individual` and `legendary`
 rows plus every card tagged `ruler` or `person` it does not catch, confirmed against main on 2026-11-29 for the
-first hundred (the snapshot of each line is the run's `protected.json`). `eg-audit.js` reads the block below: on
+first hundred and on 2026-12-04 for the second (33 more, every one an `individual` row; no `ruler` or `person` tag it misses) (the snapshot of each line is the run's `protected.json`). `eg-audit.js` reads the block below: on
 these cards it sets the date line's own findings aside (one `P.protected` note counts them) but still checks
 that the background carries every year on the line (`D.not-in-prose`) and the pins; `precheck.js` fails a
 draft whose patch carries `answerDate`, `undatable` or `timeline` for one of them.
@@ -153,6 +154,39 @@ eg-093 Djoser                 (individual)
 eg-095 Imhotep                (individual)
 eg-097 Sekhemkhet             (individual)
 eg-099 Sneferu                (individual)
+eg-103 Khufu                  (individual)
+eg-104 Hemiunu                (individual)
+eg-107 Djedefre               (individual)
+eg-108 Khafre                 (individual)
+eg-111 Menkaure               (individual)
+eg-116 Hetepheres I           (individual; the line is empty)
+eg-117 Khentkaus I            (individual; the line is empty)
+eg-119 Userkaf                (individual)
+eg-122 Sahure                 (individual)
+eg-125 Nyuserre Ini           (individual)
+eg-126 Unas                   (individual)
+eg-129 Teti                   (individual)
+eg-130 Pepi I                 (individual)
+eg-131 Pepi II                (individual)
+eg-144 Meryibre Khety         (individual)
+eg-146 Intef the Elder        (individual; the line is empty)
+eg-148 Intef II               (individual)
+eg-149 Tefibi                 (individual; the line is empty)
+eg-150 Ankhtifi               (individual)
+eg-151 Khety I                (individual)
+eg-168 Mentuhotep II          (individual)
+eg-172 Meketre                (individual)
+eg-173 Kawit                  (individual)
+eg-174 Mentuhotep IV          (individual)
+eg-176 Amenemhat I            (individual)
+eg-180 Senusret I             (individual)
+eg-183 Amenemhat II           (individual)
+eg-184 Senusret II            (individual)
+eg-188 Senusret III           (individual)
+eg-189 Khnumhotep III         (individual)
+eg-190 Djehutihotep           (individual)
+eg-196 Amenemhat III          (individual)
+eg-199 Sobekneferu            (individual)
 ```
 
 - The draft's patch omits `answerDate`, `undatable` and `timeline`; its `pins` and `chronology` are read from
@@ -190,7 +224,8 @@ register, the card is fixed — or the register is, with a source — in the sam
 **The attestations below were set in Batch 0 from the standard accounts and were PROVISIONAL**: each is
 confirmed or corrected, with its source, by the batch that drafts the row's own card (or the first card that
 tells it), and marked so. After the first hundred every Batch 0 row is confirmed, corrected or confirmed in part, and
-five rows were added.
+five rows were added. **The second hundred's Batch 0 (2026-12-04)** widened the Cheops and Westcar rows and added twelve
+rows for the stories `eg-101`–`eg-200` tell, each PROVISIONAL until the batch that drafts its card confirms it.
 
 | story | versions and earliest attestation | own card | mentioned on | outside the hundred |
 |---|---|---|---|---|
@@ -203,8 +238,8 @@ five rows were added.
 | The Scorpion King(s) | a king "Scorpion" on the Scorpion Macehead from Hierakonpolis (Naqada III), called Scorpion II by some; a "Scorpion I" read by Dreyer from Tomb U-j's labels and pots, a reading others reject — confirmed B5 (`eg-046`, `eg-048`: Scorpion I the excavator's reading of Tomb U-j's tags, hedged) | `eg-048` | `eg-046`, `eg-050`, `eg-053` | — |
 | Osiris buried at Abydos | Djer's tomb at Umm el-Qa'ab taken as the tomb of Osiris from the Middle Kingdom on, with offerings left there for two thousand years (the pottery the site's Arabic name recalls); the Osiris bed found in it is a later, Thirteenth-Dynasty work — confirmed B6 and B7 (`eg-059`: Zinn 2020 for the Middle Kingdom and the Thirteenth-Dynasty bed, against Petrie's "26th Dynasty"; `eg-063`: Budka 2026 for the offering pottery behind the site's name) | — | `eg-059`, `eg-063` | — |
 | Herodotus on the Nile and the Delta | the Delta "the gift of the river", land the Nile laid down (Herodotus 2.5, c. 430 BCE); his account of the flood and its causes (2.19–27) — confirmed B1 (`eg-002`, `eg-005`: 2.5, "the river's gift", his own verdict on the priests' account; `eg-001` cites 2.12, `eg-003` 2.19) | — | `eg-001`, `eg-002`, `eg-003`, `eg-005` | — |
-| Herodotus on Cheops and the pyramids | Cheops closing the temples and driving the people to build his pyramid, a hundred thousand men in three-month shifts for twenty years (Herodotus 2.124–126, c. 430 BCE), a story told some two thousand years after Khufu; against it, the workers' town and the Diary of Merer — confirmed in part B10 (`eg-098`: the temples shut for 106 years and the pyramids named after the shepherd Philitis, 2.124–128); the hundred thousand men is `eg-103`'s, outside the hundred | — | `eg-091`, `eg-098` | `eg-103`, `eg-114`, `eg-115` |
-| The Westcar Papyrus tales | Sneferu boated by twenty girls in fishnet, the lost pendant parted by the waters; Khufu and the magician Djedi; the birth of the Fifth Dynasty's first kings — told in a papyrus copied in the Second Intermediate Period (the Hyksos era), set in the Fourth Dynasty — in part B10 (`eg-099`: the tale "composed between the Middle Kingdom and the Second Intermediate Period", the Garstang Museum's page; the copy date on no page reached, the Berlin record unreachable; `eg-098`'s Khufu-and-the-magician phrasing withdrawn as `eg-103`'s clue) | — | `eg-098`, `eg-099` | `eg-103` |
+| Herodotus on Cheops and the pyramids | Cheops closing the temples and driving the people to build his pyramid, a hundred thousand men in three-month shifts for twenty years (Herodotus 2.124–126, c. 430 BCE), a story told some two thousand years after Khufu; against it, the workers' town and the Diary of Merer — confirmed in part B10 (`eg-098`: the temples shut for 106 years and the pyramids named after the shepherd Philitis, 2.124–128); the hundred thousand men is `eg-103`'s, outside the hundred. **Provisional for B11–B20**: Cheops setting his daughter to earn stones (2.126), Chephren ruling the same way for 56 years with a pyramid smaller than his brother's (2.127), the Egyptians hating to name either (2.128) | `eg-103` | `eg-091`, `eg-098`, `eg-105`, `eg-108`, `eg-109`, `eg-114`, `eg-115` | — |
+| The Westcar Papyrus tales | Sneferu boated by twenty girls in fishnet, the lost pendant parted by the waters; Khufu and the magician Djedi; the birth of the Fifth Dynasty's first kings — told in a papyrus copied in the Second Intermediate Period (the Hyksos era), set in the Fourth Dynasty — in part B10 (`eg-099`: the tale "composed between the Middle Kingdom and the Second Intermediate Period", the Garstang Museum's page; the copy date on no page reached, the Berlin record unreachable; `eg-098`'s Khufu-and-the-magician phrasing withdrawn as `eg-103`'s clue). **Provisional for B11–B20**: the papyrus Berlin P 3033; Djedi rejoining a severed head and refusing to try it on a man; Ruddedet, a priest's wife, bearing Ra's triplets Userkaf, Sahure and Neferirkare — a story of the Fifth Dynasty's legitimacy, not a record of its origin; Ruddedet identified with Khentkaus I only by some modern scholars | `eg-121` | `eg-098`, `eg-099`, `eg-103`, `eg-117`, `eg-118`, `eg-119`, `eg-122` | — |
 | Peribsen's Seth name | Peribsen's serekh topped by the Seth animal, not the falcon; explained as a "Seth rebellion" or a civil war (a modern hypothesis), as a religious or regional choice, or left open — confirmed B7 (`eg-068`, `eg-067`: the "Seth rebellion" one modern reading beside a Horus–Seth balance; `eg-073` tells Khasekhemwy's Horus-and-Seth seals instead) | `eg-068` | `eg-067`, `eg-073` | — |
 | The epagomenal days and the births of the gods | five days added to the 360, on which Osiris, Horus, Seth, Isis and Nephthys were born; Plutarch tells how Thoth won them from the moon at draughts (*On Isis and Osiris*, c. 100 CE); the days named as the gods' birthdays already in Egyptian texts (the Pyramid Texts' "five epagomenal days") — confirmed B9 (`eg-084`: Plutarch's Hermes and the moon at draughts; Herodotus on the Egyptian year; the calendar papyri of the 14th–13th centuries BCE naming the days) | `eg-084` | — | — |
 | Djoser and the Famine Stela | a seven-year famine under Djoser ended by Khnum of Elephantine: an inscription on Sehel island carved under the Ptolemies, some two thousand years later, set in Djoser's reign — confirmed B10 (`eg-093`, from Budge's 1912 translation: a Ptolemaic inscription set in Djoser's reign); `eg-085` does not tell it | — | `eg-085` | — |
@@ -214,6 +249,21 @@ five rows were added.
 | Cambyses' lost army | the Persian army sent against the Ammonians swallowed by a sandstorm, the Ammonians' account as Herodotus reports it (3.26) — new B1, kept off `eg-009`'s questions | — | `eg-009` | `eg-563` |
 | Isis and the papyrus boat | crocodiles sparing anyone in a papyrus boat because Isis searched the swamps in one for Osiris's body (Plutarch, *On Isis and Osiris* 18, c. 100 CE) — new B9 | — | `eg-086` | — |
 | Sesoösis and the nomes | Diodorus's king Sesoösis dividing Egypt into 36 nomes, each under a nomarch (Diodorus 1.54.3, the *Library* completed c. 30 BCE); Strabo's 10 + 10 + 16 (17.1.3) — new B8, told on `eg-079` as Diodorus's, the king not identified | — | `eg-079` | — |
+| Mycerinus the just king | Mycerinus reopening the temples, given six years by the oracle of Buto, burying his daughter in a gilded wooden cow at Saïs (Herodotus 2.129–133, c. 430 BCE); the Greek tale that the courtesan Rhodopis built the third pyramid, which Herodotus himself rejects (2.134) — **provisional, B11–B20** | — | `eg-111`, `eg-112` | — |
+| Nitocris | a queen who avenged her brother by drowning his murderers at a feast in an underground hall, then threw herself into a room of ashes (Herodotus 2.100, c. 430 BCE); Manetho's Nitocris, the last ruler of the Sixth Dynasty, "the noblest and loveliest woman of her time", builder of the third pyramid (Africanus's excerpt); the Turin King List's Neitiqerty, read since Ryholt (2000) as a male king whose name was misread — **provisional, B11–B20** | — | `eg-128` | `eg-801` |
+| Pepi II's long reign | Manetho's Phiops, who came to the throne at six and reigned to his hundredth year (Cory's excerpt; 94 years in another); the Turin King List's figure read as 90; his highest known cattle count is the year after the 31st (a Hatnub graffito), at least 30 years if counted yearly, perhaps 62 if every other year; an Elephantine inscription naming his second sed festival suggests at least 60 — confirmed, B13–B14 | — | `eg-131`, `eg-128` | — |
+| Teti murdered by his guards | Manetho's Othoes, first king of the Sixth Dynasty, "killed by his guards" (Syncellus's excerpt, Cory 1876); the identification with Teti is modern, and the erased names of some of his officials and his hasty burial are read as signs of court trouble, firm evidence lacking — **provisional, B11–B20** | — | `eg-129` | — |
+| Khufu the builder of Dendera | Ptolemaic temple texts at Dendera make Khufu the builder of a temple of Hathor there; older buildings on the site reach back to Pepi I — a Ptolemaic tradition (Breasted 1909) — **provisional, B11–B20** | — | `eg-154` | — |
+| Famine in the First Intermediate Period | Ankhtifi's tomb at el-Moalla: all Upper Egypt dying of hunger and people eating their children, the nomarch alone feeding them (his autobiography, contemporary); read as a record of famine, and of the 4.2-kiloyear drought, or as a stock boast of the good official in hard times — **provisional, B11–B20** | — | `eg-150`, `eg-139`, `eg-153` | — |
+| The Admonitions of Ipuwer as history | a sage's lament of a land upside down, "the river is blood", servants become masters; one copy, Papyrus Leiden I 344, of the Nineteenth Dynasty, composed in the Middle Kingdom or later; read by some as an eyewitness of the First Intermediate Period (Gardiner 1909) and by others as a description of the plagues of the Exodus — both readings of a literary text, now read by most as literature with a topos of chaos — confirmed B16, with a correction: Gardiner allowed a later date and judged only that some real history lay behind it | `eg-160` | `eg-153`, `eg-159` | — |
+| The Teaching for King Merykara | a king of Heracleopolis, a Khety, instructing his son Merykara on kingship, the Asiatics and the sack of Thinis; copies of the Eighteenth Dynasty (papyri in St Petersburg, Moscow and Copenhagen); composed in the Heracleopolitan period or, in another view, in the Twelfth Dynasty as literature — **provisional, B11–B20** | `eg-162` | `eg-141`, `eg-144`, `eg-145`, `eg-165`, `eg-169` | — |
+| The Eloquent Peasant | the peasant Khunanup robbed on the road and pleading nine times before the steward Rensi, set in the reign of the Heracleopolitan king Nebkaure; copies of the late Middle Kingdom — **provisional, B11–B20** | `eg-163` | `eg-141` | — |
+| The Prophecy of Neferti | the sage Neferti foretelling at Sneferu's court a time of chaos and a saviour king, "Ameny", from the south; told as literature composed for Amenemhat I's rule, read by many as propaganda for him; the earliest copy of the Eighteenth Dynasty (Papyrus Hermitage 1116B) — **provisional, B11–B20** | `eg-171` | `eg-176`, `eg-175` | — |
+| The Instruction of Amenemhat and the king's murder | the dead king speaking to his son Senusret of an attack in his bedchamber at night; composed early in the Twelfth Dynasty, copies mostly of the New Kingdom; whether Amenemhat I was murdered is read from it and from Sinuhe, and argued — **provisional, B11–B20** | `eg-178` | `eg-176`, `eg-180`, `eg-181` | — |
+| The Story of Sinuhe | the courtier who flees on news of Amenemhat I's death, lives among the Retjenu, and returns to Senusret I's court to be buried in Egypt; a literary tale, its fullest copy, Berlin P 3022 (B), dated by the museum c. 1807 – 1798 BCE, and the Ramesseum papyrus P 10499 (R) c. 1976 – 1794 BCE (Gardiner 1916 held B the older); told as fiction set in real reigns — **confirmed, B19** | `eg-181` | `eg-176`, `eg-180`, `eg-178` | — |
+| Herodotus's Sesostris | Sesostris conquering Asia and Europe, setting up stelae in the lands he took and leaving the Colchians as a colony (Herodotus 2.102–110, c. 430 BCE); Diodorus's Sesoösis; Manetho's Sesostris of the Twelfth Dynasty, who "conquered all Asia in nine years" (Africanus's excerpt); a composite figure, after Senusret I and III and later conquering kings, in the modern view — **provisional, B11–B20** | — | `eg-180`, `eg-188`, `eg-175` | `eg-540` (its own card) |
+| Herodotus's Labyrinth and Lake Moeris | the Labyrinth near the lake, of 3,000 rooms, half underground, greater than the pyramids (Herodotus 2.148, c. 430 BCE; Strabo 17.1.37; Diodorus); the lake a work of men, dug by a king Moeris, with two pyramids standing in it (2.149); the Labyrinth identified with Amenemhat III's pyramid temple at Hawara, the "pyramids" with his colossi at Biahmu, the lake a natural one fed by the Bahr Yusuf (Strabo already judged it a work of nature) — **confirmed for the lake, B19, and for the Labyrinth, B20** (Herodotus 2.148: twelve roofed courts, 3,000 chambers, the lower ones not shown him; Strabo's courts of the nomes; Pliny's ravaged ruin; the geophysics disputed) | `eg-197`, `eg-185` | `eg-196` | — |
+| The Hyksos sphinxes | the lion-maned granite sphinxes of Tanis taken for portraits of the Hyksos by Mariette, who found them in 1861, from an erased shoulder name read as Apepi's; de Rougé's objection, the cut-back chest of 1881, and Golenischeff's match with a statuette of Amenemhat III (1893) — a modern misreading, told as the history of scholarship — **confirmed, B20** | `eg-198` | `eg-196` | — |
 
 ## Working a card
 
@@ -281,7 +331,8 @@ the Batch 0 ledger entry.
 
 Ten cards each, in plan order. "Sources" is the number of sources the ten cards carried before the batch;
 "findings" the baseline count from `eg-audit.js --worst` (findings summed over the ten cards, the `P.protected`
-notes not counted); batches are done in plan order unless the user says otherwise.
+notes not counted); batches are done in plan order unless the user says otherwise. The B11–B20 rows were recomputed
+from main on 2026-12-04, with the second hundred's 33 protected cards in the block (their date-line findings set aside).
 
 | batch | deck | cards | n | sources | findings | state |
 |---|---|---|---|---|---|---|
@@ -295,16 +346,16 @@ notes not counted); batches are done in plan order unless the user says otherwis
 | B8 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-071`–`eg-080` | 10 | 62 | 55 | **done 2026-11-29** |
 | B9 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-081`–`eg-090` | 10 | 62 | 55 | **done 2026-11-29** |
 | B10 | The Old Kingdom (`eg-old-kingdom`) | `eg-091`–`eg-100` | 10 | 72 | 49 | **done 2026-11-29** |
-| B11 | The Old Kingdom (`eg-old-kingdom`) | `eg-101`–`eg-110` | 10 | 72 | 51 | — |
-| B12 | The Old Kingdom (`eg-old-kingdom`) | `eg-111`–`eg-120` | 10 | 63 | 58 | — |
-| B13 | The Old Kingdom (`eg-old-kingdom`) | `eg-121`–`eg-130` | 10 | 61 | 52 | — |
-| B14 | The Old Kingdom (`eg-old-kingdom`) | `eg-131`–`eg-140` | 10 | 59 | 44 | — |
-| B15 | The First Intermediate Period (`eg-first-intermediate`) | `eg-141`–`eg-150` | 10 | 63 | 38 | — |
-| B16 | The First Intermediate Period (`eg-first-intermediate`) | `eg-151`–`eg-160` | 10 | 59 | 42 | — |
-| B17 | The First Intermediate Period (`eg-first-intermediate`) | `eg-161`–`eg-170` | 10 | 60 | 28 | — |
-| B18 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-171`–`eg-180` | 10 | 63 | 41 | — |
-| B19 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-181`–`eg-190` | 10 | 60 | 32 | — |
-| B20 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-191`–`eg-200` | 10 | 60 | 60 | — |
+| B11 | The Old Kingdom (`eg-old-kingdom`) | `eg-101`–`eg-110` | 10 | 76 | 43 | **done 2026-12-04** |
+| B12 | The Old Kingdom (`eg-old-kingdom`) | `eg-111`–`eg-120` | 10 | 68 | 49 | **done 2026-12-04** |
+| B13 | The Old Kingdom (`eg-old-kingdom`) | `eg-121`–`eg-130` | 10 | 67 | 49 | **done 2026-12-04** |
+| B14 | The Old Kingdom (`eg-old-kingdom`) | `eg-131`–`eg-140` | 10 | 60 | 40 | **done 2026-12-04** |
+| B15 | The First Intermediate Period (`eg-first-intermediate`) | `eg-141`–`eg-150` | 10 | 64 | 36 | **done 2026-12-04** |
+| B16 | The First Intermediate Period (`eg-first-intermediate`) | `eg-151`–`eg-160` | 10 | 61 | 42 | **done 2026-12-04** |
+| B17 | The First Intermediate Period (`eg-first-intermediate`) | `eg-161`–`eg-170` | 10 | 60 | 27 | **done 2026-12-04** |
+| B18 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-171`–`eg-180` | 10 | 63 | 41 | **done 2026-12-04** |
+| B19 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-181`–`eg-190` | 10 | 63 | 32 | **done 2026-12-04** |
+| B20 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-191`–`eg-200` | 10 | 68 | 49 | **done 2026-12-04** |
 | B21 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-201`–`eg-210` | 10 | 56 | 50 | — |
 | B22 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-211`–`eg-220` | 10 | 56 | 49 | — |
 | B23 | The Second Intermediate Period (`eg-second-intermediate`) | `eg-221`–`eg-230` | 10 | 58 | 48 | — |
@@ -432,6 +483,16 @@ none.
 - B8: `eg-071` none; `eg-072` none; `eg-073` ok; `eg-074` none; `eg-075` none; `eg-076` **fix the description** (names a British Museum number); `eg-077` ok; `eg-078` none; `eg-079` ok; `eg-080` ok.
 - B9: `eg-081` none; `eg-082` ok; `eg-083` none; `eg-084` none; `eg-085` ok; `eg-086` none; `eg-087` none; `eg-088` none; `eg-089` none; `eg-090` none (as each agent judged).
 - B10: `eg-091` ok; `eg-092` none; `eg-093` ok; `eg-094` none; `eg-095` ok; `eg-096` none; `eg-097` **fix the description** (names its photographer); `eg-098` none; `eg-099` ok; `eg-100` none (as each agent judged).
+- B11: `eg-101` ok; `eg-102` ok; `eg-103` ok; `eg-104` ok; `eg-105` none; `eg-106` ok; `eg-107` **replace** (a lantern slide with a handwritten label burned in; the glossary's Louvre sphinx head would serve); `eg-108` ok; `eg-109` ok; `eg-110` ok (as each agent judged).
+- B12: `eg-111` ok; `eg-112` ok; `eg-113` none (a photo of the site or the Wall of the Crow would serve); `eg-114` none; `eg-115` none; `eg-116` none; `eg-117` none; `eg-118` none; `eg-119` ok (probably the Abusir greywacke head); `eg-120` none (as each agent judged).
+- B13: `eg-121` none; `eg-122` ok (a Met statue group); `eg-123` none; `eg-124` none; `eg-125` ok; `eg-126` none; `eg-127` none; `eg-128` none; `eg-129` ok; `eg-130` none (as each agent judged).
+- B14: `eg-131` none; `eg-132` none; `eg-133` none; `eg-134` **fix the description** (names a publisher); `eg-135` none; `eg-136` none; `eg-137` ok; `eg-138` **replace** (a labelled plan; a photograph of the mastaba streets would serve); `eg-139` none; `eg-140` ok (as each agent judged).
+- B15: `eg-141` none; `eg-142` none; `eg-143` none; `eg-144` none; `eg-145` none; `eg-146` ok (its description overstates "founder of the Eleventh Dynasty"); `eg-147` none; `eg-148` ok; `eg-149` **check the licence** (a 19th-century drawing tagged CC BY-SA 4.0); `eg-150` ok (as each agent judged).
+- B16: `eg-151` none; `eg-152` none; `eg-153` none; `eg-154` none; `eg-155` none; `eg-156` none; `eg-157` none; `eg-158` none; `eg-159` none; `eg-160` ok (as each agent judged).
+- B17: `eg-161` none; `eg-162` none; `eg-163` none; `eg-164` none; `eg-165` ok (check its "about 1900 BCE" against a page); `eg-166` none; `eg-167` none; `eg-168` ok; `eg-169` none; `eg-170` ok (as each agent judged).
+- B18: `eg-171` ok (a LACMA ostracon of the text); `eg-172` ok (a Met boat model from the tomb); `eg-173` ok (one scene of the sarcophagus; a photograph of the whole would be better); `eg-174` none; `eg-175` none; `eg-176` ok; `eg-177` none (a photograph of the Lisht North pyramid, captioned as the pyramid, not the city); `eg-178` **fix the description** (a facsimile photographed in an exhibition, described as the British Museum's papyrus); `eg-179` none; `eg-180` ok (as each agent judged).
+- B19: `eg-181` none; `eg-182` ok; `eg-183` ok (the usurped seated colossus in Berlin); `eg-184` ok; `eg-185` ok (a NASA view of the Faiyum and Lake Qarun); `eg-186` none (a photograph of Senusret II's pyramid would serve); `eg-187` none; `eg-188` ok (a sphinx head with the lined face); `eg-189` none; `eg-190` none on the card (the glossary's Newberry drawing is faint) (as each agent judged).
+- B20: `eg-191` none; `eg-192` **check** (a 1964 view near Wadi Halfa that may not show the fort); `eg-193` none; `eg-194` **replace** (a reconstruction drawing); `eg-195` ok (its caption's "c. 1780 BCE" has no source); `eg-196` ok; `eg-197` **replace** (Kircher's fantasy engraving of the Labyrinth); `eg-198` none; `eg-199` ok (the Louvre torso E 27135 would serve better); `eg-200` none (as each agent judged).
 
 ## Glossary candidates
 
@@ -907,3 +968,413 @@ Pyramid, or none); `eg-004` carries a region locator on a concept card; `eg-037`
 is at the site's south-eastern tip, HK31); `eg-046` Tomb U-j and `eg-039` Cemetery U share Umm el-Qa'ab's. Kept: `eg-012`, `015`,
 `019`, `036`, `040`, `042`, `048`, `050`, `058`–`060`, `063`, `066`, `069`, `070`, `081`, `087`–`089`, `093`, `096`, `097`, `099`,
 `100` (each judged the site, or the right place for the card).
+
+### Batch 0 for the second hundred — `eg-101`–`eg-200` (2026-12-04)
+
+`#858` (the first hundred) is merged; this run branches from `main`. **Protected lines**: `person-cards.js --list` re-run
+against main lists 33 individuals in the hundred, every one an `individual` row (Khufu to Sobekneferu); no card tagged
+`ruler` or `person` escapes it. All 33 are in the `protected-cards` block, their lines pinned as they stand (29 pins; the
+lines of `eg-116`, `eg-117`, `eg-146` and `eg-149` are empty) and snapshotted with the first hundred's twelve (45 cards)
+to the run's `protected.json` by a snapshot script that reads the block itself. **Seen at once, for the owner**: the
+Old Kingdom lines follow Shaw's table as the Art Institute of Chicago prints it (Khufu c. 2589 – 2566, Teti c. 2345 –
+2323, Pepi II c. 2278 – 2184), but the Middle Kingdom lines do not — `eg-180` Senusret I c. 1961 – 1917 against the
+page's c. 1956 – 1911, `eg-183` Amenemhat II c. 1919 – 1885 against c. 1911 – 1877, `eg-184` Senusret II c. 1887 – 1878
+against c. 1877 – 1870, `eg-188` Senusret III c. 1878 – 1840 against c. 1870 – 1831; the drafts give both, attributed.
+The same page prints the Old Kingdom as c. 2686 – **2125** BCE, where this file's provisional row says c. 2686 – 2160.
+**Myth register**: the Cheops and Westcar rows widened and twelve provisional rows added (Mycerinus, Nitocris, Pepi II's
+reign, the First Intermediate famine, Ipuwer, Merykara, the Eloquent Peasant, Neferti, the Instruction of Amenemhat,
+Sinuhe, Herodotus's Sesostris, the Labyrinth and Lake Moeris). **Spellings**: 26 rows added (Pepi, Teti, Userkaf,
+Sahure, Nyuserre, Khentkaus, Khety, Intef, Heracleopolis, Itjtawy, Lisht, Lahun, Beni Hasan, Hatnub, Merykara, Neferti,
+Ipuwer, Sobekneferu, Wepwawet, Medjay, Djehutihotep, Dendera, Qaw el-Kebir, Meketre, Kawit, Ankhtifi); existing slugs
+are the house forms (Heracleopolis, Merykara; `Kahun_Papyri` keeps Kahun alias-only). The baseline over the hundred:
+28 cards with a variant, 84 hits with the glossary entries (Herakleopolis on eleven cards, Niuserre on three, Merikare,
+Cheops, Mycerinus, Phiops, Pepy). **The B11–B20 rows** recomputed from main. **Hosts**: Wikimedia Commons and
+Wikipedia's API answered 429, so pictures and locators stay paused; the Art Institute, IFAO, archive.org, the Museo
+Egizio, the Louvre, Europe PMC, OpenEdition, ISAC, LacusCurtius, Perseus, the ministry and AERA answered; the British
+Museum and the RMO 403, the Met's pages and Brooklyn 429, Persée 503. **Think it through is retired**: earlier today the
+owner removed it from every card but the hand-curated `wh-001`–`wh-070` (`cb03dcc4`, its changelog line "only the
+hand-curated World History sets remain"), so this hundred's drafts carry no `why` and `precheck.js` reads `W.count` as a
+note. **For the owner**: that removal left 29 of the first hundred's cards with a source only a Think-it-through answer
+pointed at (`S.unreferenced` in `eg-audit.js --range=eg-001:eg-100`); this run leaves them. Nothing on any card changed.
+
+### B11 — `eg-101`–`eg-110`, the Old Kingdom: the Bent Pyramid to Khafre Enthroned (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked (`fncheck`) before
+`batch.sh` applied it; all 100 cited URLs (50 distinct) answered 2xx, no citation mismatch; every field compared with its
+draft after the apply. Four of the ten are protected (`eg-103`, `104`, `107`, `108`): no date line in their patches, and the
+45 protected lines diffed against the snapshot after the apply (none differs). **All ten cited Edwards's *The Pyramids of
+Egypt*** (in copyright, read through the Digital Library of India or an archive.org scan) and two Waddell's Manetho; all gone,
+with the figures that rested only on them. Lead edits: `eg-106`'s Djedefre-graffiti phrasing replaced by the boat's
+papyriform shape (`eg-107` owns the graffiti); `eg-111`'s and `eg-119`'s computed reign lengths cut (B12, read now); four
+glossary dates that were a king's reign (`Bent_Pyramid`, `Red_Pyramid`, `Pyramid_of_Khafre`, `Khafre_Enthroned`) deleted
+from `glossary.js` by hand, since `add-glossary.js` keeps an old date when the draft's is empty; `eg-101` and `eg-102`
+allowlisted in `check-cards.js` (`SAME_LANGUAGE_OK`): Monnier and Puchkov 2016 is English, and "revue" is only in ENiM's URL.
+Ten glossary entries rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-101` Bent Pyramid | 3 | 8 → 7 | Sneferu's reign as "Built" struck; the line empty (the one dated page, the DAI's "um 2650", is not the building's own date on Shaw's scheme); Dorner's 104.71 m through Monnier and Puchkov, Perring's figures attributed |
+| `eg-102` Red Pyramid | 3 | 8 → 7 | Sneferu's reign struck, the line empty; the regnal "begun in his 13th year" left regnal, unconverted; the heights given by source (Perring, Dorner) |
+| `eg-103` Khufu | 3 | 8 → 8 | Protected line kept (Shaw's 2589–2566, the Art Institute); Waddell and Edwards out; Herodotus on Cheops told in his voice from Godley, dated by Ziegler |
+| `eg-104` Hemiunu | 4 | 8 → 6 | Protected line kept; the Great Pyramid attribution told as a modern inference from his title; Edwards out |
+| `eg-105` Giza pyramid complex | 2 | 8 → 8 | The dynasty span and Khufu's reign struck; "Built c. 2551 – 2472 BCE", AERA's printed historical range for the Giza pyramids (not Shaw's; said so in prose) |
+| `eg-106` Khufu ship | 3 | 7 → 7 | Khufu's reign struck; "Dated c. 2500 BCE" (the INA) and "Found 1954"; the western pit's boat kept apart; one Japanese source, quoted from its English abstract |
+| `eg-107` Djedefre | 4 | 7 → 6 | Protected line kept; Shaw's table prints no Djedefre, so the background gives the line as Shaw's neighbouring figures, beside AERA's 2528–2520 and Valloggia's own reckoning, attributed |
+| `eg-108` Khafre | 3 | 7 → 9 | Protected line kept, called the ministry's dates (Shaw's printing names no Khafre); Waddell and Edwards out; AERA's 2520–2494 given as another reckoning |
+| `eg-109` Pyramid of Khafre | 3 | 8 → 8 | Khafre's reign as "Built" struck, the line empty; the casing from Tura (the ministry), Petrie's granite course attributed |
+| `eg-110` Khafre Enthroned | 4 | 7 → 7 | Khafre's reign struck, the line empty; the Met's 1999 catalogue read from an Internet Archive staff upload (the `americana` collection, the Met's free title; not a lending scan); Leclant and Grimal's disagreement on Mariette's find given both ways |
+
+Read by eye. **Myth register**: Herodotus on Cheops confirmed and widened (`eg-103`, `eg-105`); Mycerinus noted for B12. The
+Westcar copy (Berlin P 3033) is dated 1645–1550 BCE on the Berlin museum's record (smb.museum-digital.de, object 279732) —
+the row confirmed. **Chronology**: no new provisional period touched. **Spellings**: no variant in the ten. **For the owner**:
+`eg-105`'s line is AERA's range, not Shaw's; `eg-107`'s and `eg-108`'s protected figures are printed for those kings on no
+Shaw page reached (the neighbours' figures and the ministry's, respectively); `eg-104`'s "Active" is Khufu's reign lent to
+his vizier.
+
+### B12 — `eg-111`–`eg-120`, the Old Kingdom: Menkaure to Abu Gorab (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; of 98 cited URLs (54 distinct) one answered 403 (`eg-114`'s PNAS DOI, the publisher's bot wall; the article
+is open), no citation mismatch; every field equal to its draft after the apply. Five of the ten are protected (`eg-111`,
+`116`, `117`, `119`, and `eg-118`'s dynasty span is Shaw's): no date line in the protected patches, the 45 lines diffed after
+the apply (none differs). Lead edits before the apply: `eg-111`'s "which would allow him about 18 years" (the agent's own
+subtraction) replaced by the Met's dated statue as another reckoning; `eg-119`'s "That puts him about 2494 – 2487 BCE on the
+conventional table" reworded as a count from the dynasty's start, since Shaw's printing names no Userkaf. Eight glossary
+entries rewritten; `Fifth_Dynasty_of_Egypt`'s date corrected from 2498 to Shaw's 2494. Edwards (Digital Library of India)
+and Waddell's Manetho gone from every card that cited them.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-111` Menkaure | 3 | 8 → 7 | Protected line kept; Manetho's Mencheres and 63 years and Edwards's 18-year estimate dropped with their sources; the dynasty span as a date gone; Herodotus's Mycerinus told in his voice |
+| `eg-112` Pyramid of Menkaure | 4 | 7 → 8 | The dynasty span and the sizes struck from the line, now empty (no page dates the building); Edwards's base and heights dropped |
+| `eg-113` Heit el-Ghurab | 5 | 6 → 6 | The dynasty span struck, the line empty; AERA's "c. 2600 BC" city kept in prose as the excavators' figure; a phrasing that gave away the answer's translation rewritten |
+| `eg-114` construction of the Egyptian pyramids | 3 | 8 → 8 | The dynasty span and Khufu's reign struck, the line empty; figures resting on an OCR of Lehner dropped |
+| `eg-115` Diary of Merer | 4 | 9 → 6 | Khufu's reign struck, the line empty; the papyri dated in prose by their own regnal year, unconverted; Hawass cited from IFAO's own PDF |
+| `eg-116` Hetepheres I | 4 | 6 → 7 | Protected (empty) line kept; Der Manuelian's pages corrected from Crossref; wife of Sneferu and mother of Khufu told from the carrying chair's titles |
+| `eg-117` Khentkaus I | 5 | 5 → 7 | Protected (empty) line kept; "the Fourth Pyramid" and the "sarcophagus-shaped superstructure" dropped (AERA describes a square mastaba); the Westcar link told as the early scholars' |
+| `eg-118` 5th Dynasty of Egypt | 3 | 7 → 8 | Unas's reign struck as a second row; Shaw's c. 2494 – 2345 BCE kept; Waddell, Edwards, Petrie and Breasted out, Cory, Bárta and Nolan in |
+| `eg-119` Userkaf | 4 | 7 → 8 | Protected line kept; Manetho's 28 years, the Heliopolitan priesthood and "the first of its kind" dropped as unsourced; Turin and Manetho's seven years from Verner |
+| `eg-120` Abu Gorab | 5 | 5 → 5 | The dynasty span struck, the line empty; all five sources replaced; the court's size, the basins and the "blood channels" dropped as unsourced |
+
+Read by eye. **Myth register**: Herodotus on Mycerinus confirmed (`eg-111`); the Westcar tale of the three sons of Ruddedet
+told as literature in `eg-117`, `eg-118`, `eg-119`. **Spellings**: no variant. **For the owner**: `eg-111`'s line mixes
+the ministry's 2532 with an 18-year length that no open page prints with it; `eg-119`'s figures are counted from the dynasty's
+start, not printed by Shaw for Userkaf; `eg-116`'s and `eg-117`'s lines stay empty as protected.
+
+### B13 — `eg-121`–`eg-130`, the Old Kingdom: the Westcar Papyrus to Pepi I (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; all 89 cited URLs (38 distinct) answered 2xx, no citation mismatch; every field equal to its draft after the
+apply. Six are protected (`eg-122`, `125`, `126`, `129`, `130`, and `eg-128`'s dynasty span is Shaw's): no date line in the
+protected patches, the 45 lines diffed after the apply (none differs). **A new chronology source**: the Bibliotheca
+Alexandrina's *Ancient Egyptian Kings List*, after Shaw (2000), prints a reign for every king the Art Institute's table
+leaves out (Userkaf, Sahure, Nyuserre, Unas, Pepi I and II, the Intefs, every Middle Kingdom king); it now stands beside the
+Art Institute in the agents' brief. Lead edits: three sentences and two phrasings that opened on a number word reworded
+(`eg-121`, `eg-126`, `eg-127`); `eg-125`'s Ptahshepses phrasing replaced by its L-shaped temple (`eg-123` keeps the
+hairdresser-vizier); `eg-130` sent back to cite the Bibliotheca Alexandrina for its 2321–2287, which no page it had cited
+printed; "third millennium" set to "3rd millennium" in `eg-122` and `Sahure` (`check-style`). Eight glossary entries
+rewritten. Edwards and Waddell gone from every card that cited them.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-121` Westcar Papyrus | 4 | 7 → 6 | The copy dated by the Berlin museum's own record, c. 1645 – 1550 BCE; "Acquired 1886" dropped; the tales told as literature composed between the Middle Kingdom and the Second Intermediate Period, Djedi's severed heads its main clue |
+| `eg-122` Sahure | 4 | 7 → 6 | Protected line kept, Shaw's (the Thesaurus Linguae Aegyptiae); Berlin's and the Met's other reckonings attributed; the Palermo Stone's Punt entry and the Syrian bears as new clues |
+| `eg-123` Abusir | 4 | 7 → 6 | The dynasty span struck, the line empty; the cemetery from the Second Dynasty to a Saite shaft tomb of 529 or 528 BCE, in prose |
+| `eg-124` Abusir Papyri | 5 | 6 → 6 | The dynasty span struck, the line empty (the archive is dated only by the kings it names, Isesi to Teti); the phyle rosters, inventories and supply accounts |
+| `eg-125` Nyuserre Ini | 5 | 6 → 6 | Protected line kept, Shaw's (the Bibliotheca Alexandrina); Edwards out; the sun temple left to `eg-120`; the borrowed causeway and the family's monuments finished |
+| `eg-126` Unas | 4 | 7 → 7 | Protected line kept, Shaw's; Manetho's Onnos from Cory; the famine reliefs hedged against Sahure's; Khufu's reused hippopotamus blocks and the Elephantine granite shipment |
+| `eg-127` Pyramid Texts | 3 | 7 → 8 | Two reigns as "First carved" and "First phase ends" struck, the line empty, the reigns in prose; Edwards's "blue pigment" corrected from Maspero 1894 (green); Ibi's copy and Hays's older-than-the-carving view |
+| `eg-128` 6th Dynasty of Egypt | 4 | 7 → 7 | Shaw's span kept; three phrasings that reused siblings' clues replaced; Nitocris told as Herodotus's, the Turin list's Neitiqerty as a disputed male king's name (Mahieu 2025) |
+| `eg-129` Teti | 4 | 6 → 6 | Protected line kept, Shaw's; Waddell replaced by Cory (Othoes "killed by his guards", told in Manetho's voice); the South Saqqara Stone's 12 years beside it |
+| `eg-130` Pepi I | 4 | 7 → 7 | Protected line kept, now cited to the Bibliotheca Alexandrina; Men-nefer's name passing to Memphis, Khui's daughters, the Hammamat jubilee as clues; Waddell, Edwards and Hays out |
+
+Read by eye. **Myth register**: the Westcar row confirmed with the copy date (`eg-121`); Nitocris told in Herodotus's
+voice (`eg-128`, `eg-801` keeps the card); Pepi II's long reign counted three ways (the Elephantine inscription's 60, Turin's
+90, Manetho's hundredth year; `eg-128`) — the row is widened; a new provisional row for Manetho's murdered Othoes, the
+identification with Teti modern (`eg-129`). **Spellings**: Onnos and Othoes are Manetho's, named as his. **For the owner**:
+`eg-130`'s and `eg-125`'s lines now rest on the Bibliotheca Alexandrina's printing of Shaw; the Art Institute prints the Old
+Kingdom to 2125 BCE while the collection's period row says 2160 (`eg-128`'s notes).
+
+### B14 — `eg-131`–`eg-140`, the Old Kingdom: Pepi II to the Coptos Decrees (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; of 89 cited URLs (44 distinct) four answered 403, all PNAS DOIs (the publisher's bot wall; the articles are
+open), no citation mismatch; every field equal to its draft after the apply. One is protected (`eg-131`): no date line in
+its patch, the 45 lines diffed after the apply (none differs). Lead edits: `eg-133`'s phrasing on the ruler of Yam at war
+with the Temehu replaced by the land's placement and goods (`eg-132` keeps the war); `eg-137`'s main question, Sahure's
+physician's false door (`eg-122`'s clue), replaced by the whitewashed false doors at Saqqara (Kuraszkiewicz); four sentences
+and a phrasing that opened on a number word reworded (`eg-135`, `eg-139`, `eg-140`); **`eg-139`'s line set to "Dated c.
+2200 BCE"**, the figure Weiss 2022 prints, since the agent's "c. 4300 – 3800 BP" would have sorted the card some 1,950 years
+early (`cardYears` reads a BP figure as years before the era), the BP interval kept in prose, and its timeline set with
+`set-timeline.js` to `{at: -2200}` (it was `{from: -2350, to: -1850}`, on no page). Nine glossary entries rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-131` Pepi II | 3 | 7 → 8 | Protected line kept, Shaw's (the Art Institute); Manetho's six-to-a-hundred from Cory beside Turin's 90, the Hatnub census (at least 30 or perhaps 62 years) and the Elephantine sed festival; a radiocarbon accession model attributed; "Djau, nomarch of Thinis" dropped |
+| `eg-132` Autobiography of Harkhuf | 4 | 6 → 6 | The journeys counted as each source counts them; Yam's clues (seven months, 300 donkeys), "king aged 8" and "the only complete royal letter" dropped; the letter's place on the façade as a clue |
+| `eg-133` Yam | 4 | 6 → 6 | Two phrasings that took `eg-132`'s clues gone; the Jebel Uweinat scene with Tekhebet and the Buhen stela of Senusret I; "Mazoi" set to the house "Medjay"; no locator, the land being unlocated (`L.missing`, kept) |
+| `eg-134` Autobiography of Weni | 4 | 6 → 6 | The harem-trial phrasing left to `eg-804`; the self-made man read against the vizier father his tomb revealed; unsourced slab sizes and "fullest account of warfare" cut |
+| `eg-135` Overseer of Upper Egypt | 5 | 6 → 5 | "Created c. 2494 – 2345 BCE", the Fifth Dynasty's span, struck; introduced under Nyuserre (Martinet 2016), Kai perhaps the first holder, in prose |
+| `eg-136` Nomarch | 4 | 6 → 6 | Davies (a Digital Library of India scan), Erman and Breasted 1909 out; the Greek word, the "great overlord" under Teti, Pepi I's policy on governors' sons; Senusret III's curbing told as a debated view |
+| `eg-137` False door | 3 | 7 → 9 | Erman's stela descent and Maspero's walled-up door dropped; rebuilt on museum records, Jánosi, Arnold, Hayes and Kuraszkiewicz |
+| `eg-138` Giza West Field | 5 | 5 → 6 | "c. 2550 – 2150", printed by no page for this cemetery, struck; "begun early under Khufu" corrected (Jánosi 2006: no independent date, perhaps the reign's last third) |
+| `eg-139` 4.2-kiloyear event | 4 | 6 → 6 | "Ratified 14 June 2018" (the Meghalayan's date, not the event's) off the line; two paywalled papers and Hayes out, Weiss 2022, Erdil et al. 2025 and Peeters et al. 2026 in; the Egyptian link one view with its counter-view |
+| `eg-140` Coptos Decrees | 5 | 5 → 5 | "c. 2246 – 2101", two of the Met's reign dates joined, struck; the Met's object dates in prose; no Pepi I decree claimed, none sourced |
+
+Read by eye. **Myth register**: Pepi II's long reign — the row widened to the Hatnub census (the year after the 31st count:
+at least 30 years, perhaps 62) and Manetho's 94 as a variant (`eg-131`; "some 64 years" is on no page and goes); famine in
+the First Intermediate Period confirmed as a contested reading (`eg-139`). **Sixth Dynasty and First Intermediate Period
+rows**: confirmed from the Art Institute (`eg-128`, earlier). **For the owner**: `eg-138`'s locator point, labelled "Giza",
+lies between the pyramids of Khufu and Khafre, not on the West Field; `eg-140`'s locator label should read Coptos, not Qift.
+
+### B15 — `eg-141`–`eg-150`, the First Intermediate Period: Heracleopolis Magna to Ankhtifi (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; of 93 cited URLs (25 distinct) one answered 403 (a PNAS DOI, the bot wall), no citation mismatch; every field
+equal to its draft after the apply. Five are protected (`eg-144`, `146`, `148`, `149`, `150`): no date line in their patches,
+the 45 lines diffed after the apply (none differs). Lead edits: `eg-141`'s phrasing on the Asyut governor's fleet replaced by
+the burned tombs of the Spanish mission's cemetery (`eg-145` keeps the fleet); `eg-142`'s Eusebius phrasing reworded twice
+(a spelled-out 75, then a figure the audit reads as a date); six sentences that opened on "One" reworded; `eg-145`'s label
+"Ruled with 9th" set to "Ruled". The dynasty cards carry no `timeline`, as in the first hundred (`eg-092`, `eg-098`), so none
+was set. Ten glossary entries rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-141` Heracleopolis Magna | 4 | 8 → 7 | "Peak c. 2181 – 2055 BCE", the period's span, struck; Waddell and the Manetho clue gone; two Persée items (503) replaced by Pérez Die's open summary; Herishef, the burned tombs and Harpeson's Libyan family as clues |
+| `eg-142` 7th Dynasty of Egypt | 5 | 5 → 5 | "Dated c. 2181 – 2160 BCE", Shaw's span for the Seventh and Eighth together, said so in prose; Manetho's seventy kings from Cory, the Eusebius variants and the case that the dynasty never existed (Mahieu 2025) |
+| `eg-143` 8th Dynasty of Egypt | 4 | 7 → 7 | The Coptos decrees' dates struck; Shaw's joint span, and Hornung, Krauss and Warburton's 2150 – 2120 for the Eighth alone (as Bárta prints it); Breasted's "no pyramids" replaced by Ibi's pyramid; a wrong Wadi Hammamat claim dropped |
+| `eg-144` Meryibre Khety | 5 | 6 → 5 | Protected line kept (the Met's date for his ivory veneer, inside Shaw's 2160–2025); "founder" hedged — a 2025 study makes him the second king and gives Manetho's crocodile to an earlier Khety |
+| `eg-145` 10th Dynasty of Egypt | 4 | 7 → 6 | "Ended by c. 2055" replaced by Shaw's joint Ninth-and-Tenth span; Merykara at the end of the Ninth in one study (Mahieu); Waddell, Hall and Lichtheim out |
+| `eg-146` Intef the Elder | 5 | 6 → 5 | Protected (empty) line kept; Intef II's "2108 BCE" dropped from his card; his date hedged between a Heracleopolitan overlord and the last Memphite kings; Senusret I's Karnak statue and the Karnak ancestor list |
+| `eg-147` 11th Dynasty of Egypt | 3 | 8 → 7 | "Ended c. 1981", Amenemhat I's accession on the Met's scheme, replaced by Shaw's two printed rows joined (2125 – 1985) and the split at 2055; Waddell replaced by Cory; Breasted's Turin "160 years" dropped |
+| `eg-148` Intef II | 4 | 6 → 7 | Protected line kept, the Met's date for his stela; the Bibliotheca Alexandrina's 2112 – 2063 after Shaw beside it; the tomb at el-Tarif (Saff el-Kisasiya); the Abbott Papyrus's dog stela |
+| `eg-149` Tefibi | 5 | 5 → 5 | Protected (empty) line kept; Lichtheim and Hall out; his son the Khety of tomb IV (Breasted, Mahieu), not unsettled; the war lines plastered over |
+| `eg-150` Ankhtifi | 4 | 6 → 7 | Protected line kept, though no open page prints "c. 2100" for him; Vandier, Posener (Persée, 503) and Lichtheim out; the famine his own boast, read two ways (Weiss; Coulon) |
+
+Read by eye. **Myth register**: famine in the First Intermediate Period confirmed, with Coulon's correction — a new rhetoric
+of the nomarch as food-giver rather than a stock boast (`eg-150`); Manetho's Achthoes killed by a crocodile, and the seventy
+kings of seventy days, told in his voice (`eg-144`, `eg-142`). **Chronology**: the First Intermediate Period's rows confirmed
+from the Art Institute (Dynasties 7–8 2181–2160, the period 2160–2055, Dynasties 9–10 2160–2025, the Theban Eleventh 2125–2055).
+**For the owner**: `eg-150`'s "c. 2100" is printed by no open scholarly page reached (only by Wikipedia and blogs);
+`eg-148`'s line is the Met's, against the Bibliotheca Alexandrina's 2112 – 2063; `eg-151`'s line (B16) is the whole period's span.
+
+### B16 — `eg-151`–`eg-160`, the First Intermediate Period: Khety I to the Admonitions of Ipuwer (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; of 88 cited URLs (51 distinct) one gave no answer (`eg-157`'s DOI 10.5115/acb.25.119: Crossref has it, the
+publisher's server returns an empty reply), no citation mismatch; every field equal to its draft after the apply but the
+benign `undatable: false` on `eg-155` and `eg-156`, which `add-card.js` drops. One is protected (`eg-151`): no date line in
+its patch, the 45 lines diffed after the apply (none differs). Lead edits: six sentences that opened on a number word reworded
+(the `eg-151` one twice, the first reword pushing its mean sentence length 0.1 over the limit, fixed after the apply);
+`eg-158`'s "12th Dynasty" in a phrasing written out. **Dynasty spans kept, and why**: `eg-159`'s copies are dated by their
+holders to the Second Intermediate Period (Hagen 2019, on palaeography) and the Eighteenth Dynasty (the British Museum's
+board) and no closer, so the line gives those periods' conventional spans, labelled as copies; `eg-160`'s "Copied c. 1307 –
+1196 BCE" is the Leiden museum's own figure for its Nineteenth Dynasty dating. Ten glossary entries rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-151` Khety I | 5 | 5 → 5 | Protected line kept (the whole period's span, for the owner); Breasted's numbering of the two Khetys untangled — the big flotilla and Merykara are Khety II's (tomb IV), this card keeps tomb V's canal, grain and swimming lessons |
+| `eg-152` Gebelein | 4 | 6 → 6 | Iti's stela dropped as the lead clue (its town is Iu-mitru); the painted linen (3600 – 3350 BCE, Turin), the radiocarbon-dated tattooed bodies, the Fourth Dynasty papyri and the Nubian soldiers' stelae, in prose |
+| `eg-153` Societal collapse | 3 | 8 → 7 | "Egypt's nadir", the Seventh and Eighth Dynasties' span, struck; Butzer (unreachable) out with its claims; Hoyer et al., Moeller and Morris in; the famine boasts read both ways |
+| `eg-154` Dendera | 3 | 7 → 8 | A Digital Library of India scan and Pliny out; Pepi I as the ministry states it; the temple's foundation on 16 July 54 BCE (Aubourg, in French) in prose; Strabo's crocodile hunters |
+| `eg-155` Ancient Egyptian funerary texts | 4 | 6 → 7 | The democratisation questions left to `eg-710`; the genre's first and last attestations (c. 2350 BCE, c. 200 – 300 CE) from the Oriental Institute's timeline after Shaw |
+| `eg-156` Coffin Texts | 3 | 7 → 8 | "In use c. 2160 – 1640" (Shaw's start of the period and one Met coffin's end) replaced by "First attested c. 2170 BCE" (the same timeline); Breasted's "half from the Pyramid Texts" corrected to Dorman's "a third"; Winlock (Digital Library of India) out |
+| `eg-157` Qaw el-Kebir | 5 | 5 → 6 | Montonati 2024 (free from Archaeopress) the main source; "modelled on Mentuhotep's temple" (Smith, a banned scan) dropped; Petrie's Tenth Dynasty date given and rejected for the Twelfth |
+| `eg-158` MMA 507 | 5 | 5 → 5 | "Burial c. 1961 – 1917", the Met's span for Senusret I's reign, struck; Winlock 1942 (Digital Library of India) replaced by his open 1928 report; the reassessment told from the Met's records |
+| `eg-159` Complaints of Khakheperraseneb | 5 | 5 → 6 | "Composed c. 1900", on no page, struck; the copies dated as above; Erman (Digital Library of India) out |
+| `eg-160` Admonitions of Ipuwer | 4 | 7 → 6 | Shaw's Middle Kingdom span as "Composed" struck; the copy's date; both readings attributed |
+
+Read by eye. **Myth register**: the Admonitions of Ipuwer as history — confirmed with a correction: Gardiner (1909) allowed
+that the text was written later and judged only that some real history lay behind it, so he is not the eyewitness reading's
+champion (`eg-160`, `eg-153`); famine in the First Intermediate Period confirmed (`eg-153`, `eg-151`); a new provisional row
+for Khufu as builder of Dendera's Hathor temple, a Ptolemaic tradition (`eg-154`). **For the owner**: the locator points of
+`eg-154` and `eg-157` sit on the modern villages, not the sites; `eg-151`'s line is the period's span, not a life.
+
+### B17 — `eg-161`–`eg-170`, the First Intermediate Period: the Dispute between a Man and his Ba to Hatnub (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; of 96 cited URLs (53 distinct) one gave no answer from here (`eg-162`'s Demidchik article on steps.ranepa.ru,
+kept from the old card, the agent's saved copy read), no citation mismatch; every field equal to its draft but the benign
+`undatable: false` on `eg-163`. One is protected (`eg-168`, its line Shaw's, confirmed by the Bibliotheca Alexandrina and the
+ministry): no date line in its patch, the 45 lines diffed after the apply (none differs). Lead edits: three sentences that
+opened on a number word reworded (`eg-161`, `eg-165`, `eg-166`). The `S.chip?` notes on `eg-161` and `eg-168` are false
+positives (English articles in a German-titled journal and the French-titled *Annales du Service*). `eg-169` has no locator,
+as before: Thinis is unlocated. Ten glossary entries rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-161` Dispute between a Man and his Ba | 4 | 6 → 6 | The empty line now the Berlin museum's date for P 3024, "Copied c. 1853 – 1806 BCE"; Erman (Digital Library of India), Wilson and Gardiner 1909 out; the Mallorca fragments of the lost opening and the composition debate |
+| `eg-162` Teaching for King Merykara | 4 | 6 → 6 | Line empty (no page prints a BCE date for any copy); the father's name lost in a gap, "perhaps a Khety"; the Thinis regret, the hymn to the creator and Khamwese's colophon as clues |
+| `eg-163` Eloquent Peasant | 4 | 7 → 6 | "Copied c. 1976 – 1794 BCE", Berlin's date for P 3025; banned scans and the unsourced "430 lines" out; Khunanup and Nemtynakht not named, no saved page printing them |
+| `eg-164` Wepwawet | 5 | 5 → 7 | Budge's south/north reading out; Hepzefi's and Khety I's clues dropped; Diodorus's wolves told in his voice |
+| `eg-165` Aamu | 4 | 6 → 6 | The Beni Hasan inscription's 37 against the painting's 15, "arriving to trade" one reading among several; the Admonitions and Merykara passages dropped, unread |
+| `eg-166` Medjay | 4 | 6 → 6 | The Hatnub graffiti, a Coptic "soldier" and a Beja ancestry dropped as unsourced; the Pan-Grave link told as a debate (Liszka) |
+| `eg-167` C-Group culture | 4 | 6 → 8 | "In use c. 2250 – 1500", on no open page for the culture, struck; Adams 1977 (an upload of a book in copyright) out with its 1,484 graves; Griffith 1921 for Reisner's label |
+| `eg-168` Mentuhotep II | 3 | 7 → 9 | Protected line kept (Shaw's); his Horus names from Darnell and Naville, the unsourced middle name dropped; the Bab el-Hosan box named only "a King Mentuhotep"; the Shatt er-Rigal relief and Sety I's list as clues |
+| `eg-169` Thinis | 4 | 6 → 6 | Banned scans and Waddell out; unlocated, probably under Girga, its cemeteries at Naga ed-Deir; Manetho's Thinite kings doubted; three new phrasings (the old main question was `eg-148`'s) |
+| `eg-170` Hatnub | 5 | 5 → 5 | The governors' graffiti no longer dated to the First Intermediate Period as fact (Enmarch and Gourdon 2023: contested); the ramp and Pepi II's census left to `eg-114` and `eg-131` |
+
+Read by eye. **Myth register**: Merykara confirmed as literature with corrections (`eg-162`); the Eloquent Peasant confirmed as
+literature (`eg-163`); Diodorus's Lykopolis wolves told as his (`eg-164`). **For the owner**: `eg-167`'s span, if one is wanted,
+is printed only as a thesis title (Anderson, c. 2200 – 1500 BCE); `eg-165` and `eg-166` still carry the tag "first
+intermediate period", which no longer fits their text.
+
+### B18 — `eg-171`–`eg-180`, the Middle Kingdom: the Prophecy of Neferti to Senusret I (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; all 89 cited URLs (47 distinct) answered, no citation mismatch; every field equal to its draft but the benign
+`undatable: false`. Five are protected (`eg-172`, `eg-173`, `eg-174`, `eg-176`, `eg-180`): no date line in their patches,
+the 45 lines diffed after the apply (none differs). Lead edits: `eg-178`'s phrasing on the pupils' copies and `eg-180`'s main
+question and third phrasing reworded (a clue another card owns, and a sentence opening on a number word). `eg-177` has no
+locator, as before: Itjtawy has never been found. Ten glossary entries rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-171` Prophecy of Neferti | 4 | 6 → 6 | Line empty (no page prints a BCE date for P. Hermitage 1116 B: "the 18th Dynasty", a regnal year of Amenhotep II); Erman (Digital Library of India) out; Gardiner 1914, the Hermitage's own account and Stauder 2013 for the text, the copy and the dating debate |
+| `eg-172` Meketre | 4 | 7 → 6 | Protected line kept; seven Met records cut to two, Winlock 1942 (Digital Library of India) out for his own 1920 Met *Bulletin* report; David 2021 for TT 280 and the date debate; the avenue's length dropped (the scan garbles it) |
+| `eg-173` Kawit | 5 | 5 → 5 | Protected line kept; Naville 1907 read on the page; Winlock 1942 out; the claim that her title "can hardly have meant what it says" (no page makes it) replaced by Naville's own reading; the shaft depth dropped (printed in feet only) |
+| `eg-174` Mentuhotep IV | 5 | 6 → 5 | Protected line kept; Ryholt on the Turin list's lacuna of seven years, Breasted's Hammamat translation for the quarry expedition; the mother-as-regent guess and the Konosso tablet dropped (Petrie 1897, not re-verified) |
+| `eg-175` 12th Dynasty of Egypt | 3 | 7 → 8 | "Ruled c. 1981 – 1800 BCE" (the Met's start and an unsourced end) → Shaw's c. 1985 – 1773 BCE, the Art Institute's table, a dynasty card's own span; Manetho from Cory (seven kings), the Turin total re-sourced to Breasted, the Sothic date told as a debated anchor, co-regencies as debated |
+| `eg-176` Amenemhat I | 3 | 7 → 7 | Protected line kept; "the conventional chronology used by the Met" corrected: 1981 – 1952 is the Met's own, Shaw's 1985 – 1956 given beside it; Manetho's king "murdered by his eunuchs" dropped (Cory prints it of the second Ammanemes); Neferti's Ameny and Sinuhe left to their cards |
+| `eg-177` Itjtawy | 4 | 6 → 6 | "Founding c. 1981 – 1952, under Amenemhat I / Peak 12th – 13th Dynasties" (a reign and two dynasties as dates) struck, line empty; Erman–Blackman (Digital Library of India) and three uploaded Met records out; Arnold and Jánosi in the Met's open PDFs for Lisht |
+| `eg-178` Instructions of Amenemhat | 4 | 6 → 6 | Empty line → "Copied c. 1543 – 1080 BCE", Vachala's range for the school copies of the 18th – 20th Dynasties (the prose says "most surviving copies": a Berlin copy is later); Erman–Blackman and Waddell out, Cory in; the murder in the bedchamber told as the text's, and argued |
+| `eg-179` Satire of the Trades | 4 | 6 → 6 | Empty line → "Copied c. 1500 – 550 BCE", Vachala's span for the copies; the half of the old card on `eg-178`'s text dropped; "complete in two papyri" → only Sallier II complete; Stauder's linguistic dating beside the conventional one |
+| `eg-180` Senusret I | 3 | 7 → 7 | Protected line kept; "about 1961 to 1917 on the conventional chronology" corrected: it is the Met's, Shaw's 1956 – 1911 given beside it; Waddell and five uploaded Met records out; Sinuhe, the leather roll, the Buhen stela and the co-regency left to their cards; Ameni's tomb and the ten Lisht statues as clues |
+
+Read by eye. **Myth register**: Neferti confirmed as literature (`eg-171`); the Instruction of Amenemhat and the king's murder
+confirmed as literature, the murder argued (`eg-178`); Herodotus's Sesostris told as Herodotus's (`eg-175`, `eg-180`). **For
+the owner**: the protected lines of `eg-172` (tomb models, c. 1981 – 1975), `eg-173`, `eg-174`, `eg-176` and `eg-180` are the
+Metropolitan Museum's reckonings, not Shaw's (Mentuhotep IV 1992 – 1985, Amenemhat I 1985 – 1956, Senusret I 1956 – 1911 in
+Shaw); `eg-176`'s co-regency row (c. 1961 – 1952) is printed on no page the agent could open. `eg-180`'s main question (the
+Heliopolis obelisk) shares its clue with `eg-214`'s first phrasing — the obelisk is the king's best-known monument, so
+`eg-214` should steer when its batch comes. `eg-177`: Itjtawy unlocated; a point, if one is wanted, would be a guess at Lisht.
+
+### B19 — `eg-181`–`eg-190`, the Middle Kingdom: the Story of Sinuhe to Djehutihotep (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; of 102 cited URLs (47 distinct) all answered, and one source (`eg-189`'s de Morgan) was read as having none
+because "[in French]" stood before the full stop — moved behind it, as the house form has it; no citation mismatch; every
+field equal to its draft but the benign `undatable: false`. Five are protected (`eg-183`, `eg-184`, `eg-188`, `eg-189`,
+`eg-190`): no date line in their patches, the 45 lines diffed after the apply (none differs). Lead edits: two sentences that
+opened on "One" reworded (`eg-185`, `eg-187`), "12th Dynasty" spelt out in `eg-188`'s main question, and one of `eg-185`'s
+sentences shortened after the apply (mean sentence length 0.1 over). The `Q.sibling` note on `eg-188` (a hidden tomb at Abydos
+beneath the Mountain-of-Anubis, 43% against `eg-440`'s El Qurn) is kept: another place, another king. Ten glossary entries
+rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-181` Story of Sinuhe | 3 | 7 → 7 | Empty line → "Copied c. 1807 – 1798 BCE", the Berlin museum's date for P 3022 (B), the fullest copy; the old dynasty dating of the papyrus and "into the Ramesside age" out; Retenu → the house form Retjenu; Gardiner 1916 for the text, the reigns from Shaw in prose |
+| `eg-182` White Chapel | 4 | 6 → 6 | "Built c. 1971 – 1926 BCE" (Senusret I's reign on Digital Karnak's scheme) and a size row struck, line empty; the rebuilding of 1937 – 1938 in prose; the nome list, the double throne and the change to a bark station as clues |
+| `eg-183` Amenemhat II | 4 | 6 → 6 | Protected line kept: the Met's 1919 – 1885, Shaw's 1911 – 1877 beside it, attributed; Khentkhetwer's Punt voyage left to `eg-888`; the Memphis annals (Iwai and Iasy, the 1,554 captives) and the Tod treasure as clues; Marcus cited with Crossref's year |
+| `eg-184` Senusret II | 4 | 6 → 7 | Protected line kept: the Met's 1887 – 1878, Shaw's 1877 – 1870 beside it; Breasted's "50 years of prosperity" out; Hapu's Aswan inscription, the Wadi Gasus stela and Ramesses II's stone-robbing at Lahun as clues |
+| `eg-185` Lake Moeris | 4 | 6 → 6 | Line empty on purpose (the one dated level, the geologists' Moeris stage of 5.4 – 4.0 thousand years ago, is a lake older than Herodotus's; in prose, attributed); Diodorus's and Herodotus's details untangled; the Amenemhat III reservoir attributed to Brown (1892), who called it speculation |
+| `eg-186` El Lahun | 4 | 6 → 7 | "Built c. 1887 – 1878 BCE" (the Met's reign span) struck, line empty, both reigns in prose; Petrie's distances out; the rock core, the shafts to the south and the town's plan as clues |
+| `eg-187` Lahun Papyri | 4 | 6 → 6 | Line empty (no page dates the archive); the household lists corrected from Griffith (the old card garbled Hera's family); the Sothis letter as an anchor with a span, not a pin; the hymns left to `eg-915` |
+| `eg-188` Senusret III | 3 | 7 → 8 | Protected line kept: the Met's 1878 – 1840, Shaw's 1870 – 1831 beside it; the old main question was `eg-194`'s Semna clue word for word, replaced (the mature face, the cataract canal of year 8, the Abydos tomb); the co-regency told as debated |
+| `eg-189` Khnumhotep III | 5 | 6 → 8 | Protected line kept; the Beni Hasan son and the Dahshur vizier no longer the same man as fact (a register rates the link weak); the Aamu painting left to `eg-165`; de Morgan's Dahshur report for the mastaba |
+| `eg-190` Djehutihotep | 5 | 7 → 8 | Protected line kept; Hatnub left to `eg-170`; the colossus's unsourced 7 m and 60 – 80 tonnes dropped for the text's 13 cubits; "born under Amenemhat II, died under Senusret III" attributed to Griffith and Newberry |
+
+Read by eye. **Myth register**: the Story of Sinuhe confirmed as literature with the Berlin museum's dates (`eg-181`);
+Herodotus's Lake Moeris confirmed and told in his voice (`eg-185`). **For the owner**: the protected lines of `eg-183`,
+`eg-184`, `eg-188`, `eg-189` and `eg-190` are the Metropolitan Museum's reckonings, not Shaw's (Amenemhat II 1911 – 1877,
+Senusret II 1877 – 1870, Senusret III 1870 – 1831); `eg-184`'s "Death c. 1878 BCE" only repeats the Met's end year, and
+`eg-189`'s and `eg-190`'s lines are reign bounds standing in for an office and a life no source dates (`eg-189`'s tomb names
+Amenemhat III's pyramid, so its 1840 may be too early). `eg-182`'s locator marks the whole of Karnak (the chapel stands in
+the Open Air Museum).
+
+### B20 — `eg-191`–`eg-200`, the Middle Kingdom: Wawat to the 13th Dynasty (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; all 91 cited URLs (44 distinct) answered, no citation mismatch; every field equal to its draft. Two are protected
+(`eg-196`, `eg-199`): no date line in their patches, the 45 lines diffed after the apply (none differs). Lead edits: two
+sentences that opened on "One" reworded (`eg-195`, `eg-198`), `eg-195`'s first phrasing freed of a number written as words,
+and a broken sentence in `eg-193`'s background mended. `eg-191` has no locator: Wawat is a region. Ten glossary entries
+rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-191` Wawat | 5 | 8 → 5 | "Conquered c. 1981 – 1840 / Held until c. 1650" (two Met reigns and a period's start) struck, line empty; the Korosko inscription, Thutmose III's impost and the deputy at Aniba as clues; the fortress inspection left to `eg-184` |
+| `eg-192` Mirgissa | 5 | 7 → 5 | "Built c. 1887 – 1878" (Senusret II's reign) and a size row struck, line empty; three Digital Library of India scans out; Iken, the slipway, the arsenal and the execration deposit with its human sacrifice (Ritner, hedged by Dumouchel) |
+| `eg-193` Buhen | 4 | 8 → 7 | "Fortress built c. 1965 – 1920 BCE" struck (no page dates the building), line empty; Gardiner 1916 (Digital Library of India) out; the Old Kingdom town, the move to settlers and the temple taken to Khartoum as clues; the builder told two ways (EES; Ferreira) |
+| `eg-194` Semna | 4 | 6 → 7 | Reign-span rows → "Stela set up c. 1860 BCE", the Berlin museum's date for the year-16 stela ÄM 1157; the flood records run on to Nerikare, 27 over some 70 years (Neale 2024); the clues of `eg-188`, `eg-192`, `eg-195` and `eg-961` kept out |
+| `eg-195` Semna Despatches | 5 | 6 → 5 | "Written c. 1855 – 1808" (Amenemhat III's reign on the ministry's figures) struck, line empty (the British Museum's record could not be read); Gardiner 1916 out, Graves's open thesis in; the 2016 fragments and the Semna West office reading |
+| `eg-196` Amenemhat III | 3 | 7 → 8 | Protected line kept: the ministry's 1855 – 1808 (not "conventional", as the old card had it), Shaw's 1831 – 1786 beside it; Waddell out, Cory's Lachares (not "Lamares") in; the Semna flood records and Lake Moeris left to their cards |
+| `eg-197` Labyrinth of Egypt | 4 | 7 → 7 | Reign, size and a vague Ptolemaic row struck, line empty; Waddell, Breasted and the ministry page out; Blom-Böer's catalogue of 217 fragments; Herodotus, Strabo, Diodorus and Pliny each in his own voice; the geophysics as two disputed claims |
+| `eg-198` Tanite sphinxes | 5 | 6 → 6 | "Carved c. 1855 – 1808" (the reign) struck, line empty; the erased name "read as" Apepi's; the history of the Hyksos attribution and its undoing (Mariette, de Rougé, Golenischeff) |
+| `eg-199` Sobekneferu | 4 | 6 → 7 | Protected line kept: Hayes's table (1782 – 1778), Shaw's 1777 – 1773 beside it; Cory's Skemiophris; the glossary's "late 19th century BCE", which no reckoning supports, redrafted |
+| `eg-200` 13th Dynasty of Egypt | 4 | 7 → 7 | "Ruled c. 1795 – 1650 BCE" → Shaw's c. 1773 – 1650 BCE, the Art Institute's table, a dynasty card's own span ("after 1650" in the prose); the Itjtawy clue out; Papyrus Boulaq 18 and Haankhef's sons as clues; the Hor ka statue left to `eg-950` |
+
+Read by eye. **Myth register**: Herodotus's Labyrinth confirmed and told in the ancient writers' voices (`eg-197`); Manetho's
+Labyrinth builder told as Manetho's (`eg-196`); the Hyksos sphinxes added and confirmed as a chapter of scholarship (`eg-198`).
+**For the owner**: `eg-196`'s protected line is the ministry's, `eg-199`'s Hayes's (Shaw: 1831 – 1786, 1777 – 1773).
+`eg-192`'s locator point looks like Semna's, not Mirgissa's, and `eg-193`'s and `eg-194`'s points mark drowned sites.
+`eg-198`'s line could carry a museum's "Dated c. 1831 – 1786 BCE" (the Waldenburg photo record), but it is the reign on
+Shaw's table, so it is left out.
+
+### The second hundred, in sum
+
+`eg-101`–`eg-200` (the rest of the Old Kingdom, the First Intermediate Period and the Middle Kingdom to the 13th Dynasty) are
+done: 650 sources became 656 and 92 glossary entries were rewritten. `eg-audit.js --range=eg-101:eg-200` reads no card clean
+only because every card carries `W.count` (Think it through is retired, a note) and 57 have no picture (pictures stayed
+paused); beyond those it finds 4 `L.missing` (`eg-133` Yam, `eg-169` Thinis, `eg-177` Itjtawy, `eg-191` Wawat: an unlocated
+land, an unlocated town, an unfound city and a region, none with a locator before), 2 `Q.sibling` leads read and kept
+(`eg-180` and `eg-214`, the Heliopolis obelisk, for `eg-214` to steer; `eg-188` and `eg-440`, another place) and 3 `S.chip?`
+false positives (English articles under a foreign-titled journal or report: `eg-119`, `eg-161`, `eg-168`).
+`check-eg-spellings.js` reads two cards with a variant, both Manetho's own forms told as his (`eg-126`'s Onnos, `eg-129`'s
+Othoes). Fifty agents worked two cards each, never more than ten at once, with a running USED CLUES list in their brief; one
+was resumed to cite a figure it had left unsourced (`eg-130`). Each batch was applied alone, verified field by field against
+its drafts, diffed for the protected lines (45, none changed in any apply) and checked against the style count (461 before,
+461 after every batch), then committed with its ledger, chronology rows and pins.
+
+What the hundred found, again and again:
+- **A reign as a date.** The first hundred's fault was the dynasty; this hundred's was the king. A pyramid "Built c. 1887 –
+  1878", a fortress "Built c. 1965 – 1920", a lake, a chapel, a papyrus, a city and a set of sphinxes each dated by the reign
+  of the king who made or used them — usually on the Metropolitan Museum's figures, called "conventional". 28 lines were
+  emptied; 6 empty lines gained a date a page prints for the thing itself (a museum's date for a papyrus or a stela, a
+  scholar's range for the copies of a text).
+- **The Met's chronology called Shaw's.** Most protected lines of the Old and Middle Kingdom rulers are the Metropolitan
+  Museum's reckonings, a few the ministry's or Hayes's. They stand as the other thread wrote them, each background now
+  names whose they are and gives Shaw's beside it, from the Art Institute's table or, king by king, the Bibliotheca
+  Alexandrina's list after Shaw 2000 (the Art Institute prints only the kings in its catalogue).
+- **Literature told as history.** Neferti, Merykara, the Eloquent Peasant, Sinuhe, the Instruction of Amenemhat, the Satire
+  of the Trades, Khakheperraseneb and the Admonitions are now dated by their own copies (or left empty where no page prints a
+  year) and told as literature; Amenemhat I's murder is the Instruction's, and argued.
+- **Banned sources.** The Digital Library of India (Erman, Gardiner 1916, Winlock 1942, Edwards), archive.org uploads of
+  Met records and of books in copyright, and Waddell's Manetho, replaced by Cory throughout (whose excerpts say Lachares, not
+  "Lamares", and give the murder by eunuchs to the second Ammanemes, not Amenemhat I).
+- **Sibling clues.** A card's main question was often another card's clue word for word (Senusret III's Semna stela was
+  `eg-194`'s, Thinis's question was `eg-148`'s); each was replaced.
+
+**The conventional periods**: the Sixth Dynasty, the First Intermediate Period, the Middle Kingdom and the Second
+Intermediate Period are confirmed from the Art Institute's table. The Old Kingdom row stays provisional: the same table, which
+follows Shaw elsewhere, prints it as c. 2686 – 2125 BCE, not c. 2686 – 2160 — for the owner (`docs/egypt-chronology.md`).
+
+**The myth register**: confirmed — Pepi II's long reign, Merykara, the Eloquent Peasant, Neferti, the Instruction of
+Amenemhat, Sinuhe (with the Berlin museum's dates), Herodotus's Lake Moeris and Labyrinth, the Admonitions (with the Gardiner
+correction); added — Teti murdered by his guards and Khufu the builder of Dendera (both still provisional), the Hyksos
+sphinxes (confirmed).
+
+**Timelines** moved with their lines: `eg-139` (`set-timeline.js`, at -2200). The rulers' timelines follow their protected
+lines, which did not change.
+
+**For the owner**: the protected lines that are not Shaw's (each listed in its batch's "For the owner" paragraph:
+`eg-172`–`eg-176`, `eg-180`, `eg-183`, `eg-184`, `eg-188`–`eg-190`, `eg-196`, `eg-199` and those of B11–B16); `eg-176`'s
+co-regency row, printed on no page found; `eg-150`'s "about 2100", unsourced, kept in the prose because its protected line carries it.
+
+**The merge of main (2026-12-04)**: main had rewritten the main question of 20 of this hundred's person cards to ask about
+the whole career (its "885 cards about a person" change) and italicised foreign words. The career questions were adopted, the
+refined phrasings and backgrounds kept, and each career question was checked against the refined background: claims the
+batches had dropped were taken out again (`eg-174`'s Konosso tablet; `eg-183`'s and `eg-184`'s Sinai mines, Nubian gold and
+Punt; `eg-180`'s ten-year co-regency; `eg-196`'s "most fertile area in Egypt"), `eg-199`'s daughter of Amenemhat III became
+"perhaps", Abu Gurab became the house Abu Gorab, and reign lengths in years were reworded (`Q.date`). The italics were carried
+onto the new text (`akh`, `heb-sed`, `deben`, `nemes`); main's new locators and places on `eg-122`–`eg-130` and `eg-182` were
+taken as they are.
+
+### Locators, the second hundred
+
+Locators stayed paused with the pictures (Wikipedia's API answered 429). The agents judged each point from its coordinates
+and label only. To fix when the locator pass comes: `eg-192` Mirgissa's point looks like Semna's; `eg-138`'s point, labelled
+"Giza", lies between the pyramids of Khufu and Khafre, not on the West Field; `eg-140`'s label should read Coptos, not Qift;
+`eg-154`'s and `eg-157`'s points sit on the modern villages, not the sites; `eg-182` the White Chapel's marks the whole of
+Karnak. `eg-193` Buhen and `eg-194` Semna mark sites now under Lake Nasser, which is right. No locator for `eg-133`, `eg-169`,
+`eg-177` and `eg-191`; Itjtawy's point, if one is wanted, would be a guess at Lisht.
