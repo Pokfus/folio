@@ -4660,6 +4660,13 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     figcaption's own `.dq-live` spans after the flip has settled, English only (`uiLang() === "en"`,
     the surfaces being English), and the flip handler returns early on a press that landed inside a
     `.ttip` — without that, reaching for the definition turns the quotation into Greek.
+    **EVERY QUOTE, NOT ONLY A FLIPPING ONE** (Dec 2026, on request): the linking block sat after
+    `wireDailyQuote`'s no-flip return, so the 23 quotes with no `o` linked nothing; it now runs first. A quote's
+    `g` may write `"src:<surface>"` to hand-link the surface's first appearance in the SOURCE line (Zhuangzi |
+    Zhuangzi, ch. 3; Mencius | Mencius IV.B.12), and a work whose term is a parenthetical key (`Orator_(Cicero)`,
+    `Diwan_(poetry)`) needs a `g` hand link because such a key never claims its bare name. The gaps with no term
+    (no Wikipedia article) are listed with reasons in `test-daily-quote-gloss.js`. Re-run after touching
+    `wireDailyQuote`, `dqCaptionGloss` or a quote's caption: `node .claude/test-daily-quote-gloss.js`.
   · **A PERFECT MINIGAME TURNS ITS PIP GOLD** (`sweepRowHTML`, `.sw-chip.won`). The meter's nine pips said
     played-or-not where the tile above says played, won or neither, so the two disagreed about the day;
     the aria-label names how many were perfect, a colour being no answer for a reader who cannot see it.

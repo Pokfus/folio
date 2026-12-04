@@ -30155,9 +30155,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       o: { lang: "lzh", t: "知人者智，自知者明。", a: "老子", s: "《道德經》第三十三章" } },
     { t: "The journey of a thousand miles begins with a single step.", a: "Laozi", s: "Tao Te Ching, ch. 64",
       o: { lang: "lzh", t: "千里之行，始於足下。", a: "老子", s: "《道德經》第六十四章" } },
-    { t: "Life has a limit, but knowledge has none.", a: "Zhuangzi", s: "Zhuangzi, ch. 3",
+    { t: "Life has a limit, but knowledge has none.", a: "Zhuangzi", s: "Zhuangzi, ch. 3", g: { "Zhuangzi": "Zhuang_Zhou", "src:Zhuangzi": "Zhuangzi_(book)" },
       o: { lang: "lzh", t: "吾生也有涯，而知也無涯。", a: "莊子", s: "《莊子·養生主》" } },
-    { t: "The great man is he who does not lose his child's heart.", a: "Mencius", s: "Mencius IV.B.12",
+    { t: "The great man is he who does not lose his child's heart.", a: "Mencius", s: "Mencius IV.B.12", g: { "src:Mencius": "Mencius_(book)" },
       o: { lang: "lzh", t: "大人者，不失其赤子之心者也。", a: "孟子", s: "《孟子·離婁下》" } },
     { t: "A man has only one death; it may be as weighty as Mount Tai or as light as a goose feather.", a: "Sima Qian", s: "Letter to Ren An",
       o: { lang: "lzh", t: "人固有一死，或重於泰山，或輕於鴻毛。", a: "司馬遷", s: "《報任安書》" } },
@@ -30165,7 +30165,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       o: { lang: "la", t: "Tamdiu discendum est, quemadmodum vivas, quamdiu vivas.", a: "Lucius Annaeus Seneca", s: "Epistulae morales ad Lucilium 76.3" } },
     { t: "While we teach, we learn.", a: "Seneca", s: "Moral Letters to Lucilius 7", g: { "Seneca": "Seneca_the_Younger" },
       o: { lang: "la", t: "Homines dum docent discunt.", a: "Lucius Annaeus Seneca", s: "Epistulae morales ad Lucilium 7.8" } },
-    { t: "To be ignorant of what occurred before you were born is to remain forever a child.", a: "Cicero", s: "Orator 34.120",
+    { t: "To be ignorant of what occurred before you were born is to remain forever a child.", a: "Cicero", s: "Orator 34.120", g: { "Orator": "Orator_(Cicero)" },
       o: { lang: "la", t: "Nescire autem quid ante quam natus sis acciderit, id est semper esse puerum.", a: "Marcus Tullius Cicero", s: "Orator 34.120" } },
     { t: "Look back over the past, with its changing empires that rose and fell, and you can foresee the future too.", a: "Marcus Aurelius", s: "Meditations VII.49",
       // The one quote whose Greek could not be verified when this pool was written, and it can be now:
@@ -30175,10 +30175,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       o: { lang: "grc", t: "Τὰ προγεγονότα ἀναθεωρεῖν, τὰς τοσαύτας τῶν ἡγεμονιῶν μεταβολάς· ἔξεστι καὶ τὰ ἐσόμενα προεφορᾶν.", a: "Μᾶρκος Αὐρήλιος", s: "Τὰ εἰς ἑαυτόν Ζ΄.49" } },
     { t: "Knowledge which is acquired under compulsion obtains no hold on the mind.", a: "Plato", s: "Republic VII, 536e", g: { "Republic": "Republic_(Plato)" },
       o: { lang: "grc", t: "ψυχῇ δὲ βίαιον οὐδὲν ἔμμονον μάθημα.", a: "Πλάτων", s: "Πολιτεία Ζ΄, 536e" } },
-    { t: "It is impossible for a man to learn what he thinks he already knows.", a: "Epictetus", s: "Discourses II.17",
+    { t: "It is impossible for a man to learn what he thinks he already knows.", a: "Epictetus", s: "Discourses II.17", g: { "Discourses": "Discourses_of_Epictetus" },
       o: { lang: "grc", t: "ἀμήχανον γάρ, ἅ τις οἴεται εἰδέναι, ταῦτα ἄρχεσθαι μανθάνειν.", a: "Ἐπίκτητος", s: "Διατριβαί Β΄.17" } },
-    { t: "Histories make men wise.", a: "Francis Bacon", s: "Essays: Of Studies, 1625" },
-    { t: "I grow old ever learning many things.", a: "Solon", s: "Quoted in Plutarch, Life of Solon 31",
+    { t: "Histories make men wise.", a: "Francis Bacon", s: "Essays: Of Studies, 1625", g: { "Essays": "Essays_(Francis_Bacon)" } },
+    { t: "I grow old ever learning many things.", a: "Solon", s: "Quoted in Plutarch, Life of Solon 31", g: { "Life of Solon": "Parallel_Lives" },
       o: { lang: "grc", t: "γηράσκω δ' αἰεὶ πολλὰ διδασκόμενος.", a: "Σόλων", s: "Πλούταρχος, Σόλων 31" } },
     /* ---- Aug 2026, on request: twenty more, weighted towards the Indian and Arabic traditions, which the
        first twenty had none of at all. Two rules held while writing them, and they are the same two the
@@ -30245,7 +30245,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // reading of every other copy checked and the one the sense requires (untruth afflicts a report BY
     // ITS NATURE), so the Wikisource form is a slip and is not what ships. The sentence opens on
     // "ولما كان" because it heads Ibn Khaldun's list of the causes of untruth, which is the point of it.
-    { t: "The noblest place in the world is the saddle of a swift horse, and the best companion of all time is a book.", a: "Al-Mutanabbi", s: "Diwan, 10th century",
+    { t: "The noblest place in the world is the saddle of a swift horse, and the best companion of all time is a book.", a: "Al-Mutanabbi", s: "Diwan, 10th century", g: { "Diwan": "Diwan_(poetry)" },
       o: { lang: "ar", t: "أعزُّ مكانٍ في الدُّنَى سرجُ سابحٍ · وخيرُ جليسٍ في الزمانِ كتابُ", a: "المتنبي", s: "ديوان المتنبي" } },
     // RE-ATTRIBUTED RATHER THAN GIVEN AN ORIGINAL (Aug 2026, on a report that this quote would not flip).
     // It stood as Maimonides, hedged "Attributed", with no `o` — and the note that used to sit here said
@@ -30261,7 +30261,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // always carried. **THE TAIL IS WHERE THE MISATTRIBUTION LIVED**: "and you will make progress" is in
     // no source, where the Talmud gives a reason of its own — say less rather than keep a rounder sentence.
     // Changing `a` re-solves the running order, the no-repeat rule being keyed on the author.
-    { t: "Teach thy tongue to say, \"I do not know,\" lest thou be led to falsehoods and be apprehended.", a: "The Talmud", s: "Babylonian Talmud, Berakhot 4a", g: { "Babylonian": "" },
+    { t: "Teach thy tongue to say, \"I do not know,\" lest thou be led to falsehoods and be apprehended.", a: "The Talmud", s: "Babylonian Talmud, Berakhot 4a", g: { "Babylonian": "", "Berakhot": "Berakhot_(tractate)" },
       o: { lang: "he", t: "לַמֵּד לְשׁוֹנְךָ לוֹמַר ״אֵינִי יוֹדֵעַ״, שֶׁמָּא תִּתְבַּדֶּה וְתֵאָחֵז.", a: "התלמוד הבבלי", s: "בבלי, ברכות ד ע״א" } },
     /* The German carried only the closing clause — "Er will bloß zeigen…" — against an English of two
        sentences, so flipping the quote over shrank it to a fragment (Aug 2026, on a report). Both halves
@@ -30289,7 +30289,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        voices from history and holds none. ---- */
     { t: "All men by nature desire to know.", a: "Aristotle", s: "Metaphysics I, 980a21",
       o: { lang: "grc", t: "Πάντες ἄνθρωποι τοῦ εἰδέναι ὀρέγονται φύσει.", a: "Ἀριστοτέλης", s: "Τὰ μετὰ τὰ φυσικά Α΄, 980a21" } },
-    { t: "Reading maketh a full man; conference a ready man; and writing an exact man.", a: "Francis Bacon", s: "Essays: Of Studies, 1625" },
+    { t: "Reading maketh a full man; conference a ready man; and writing an exact man.", a: "Francis Bacon", s: "Essays: Of Studies, 1625", g: { "Essays": "Essays_(Francis_Bacon)" } },
     { t: "If I have seen further it is by standing on the shoulders of giants.", a: "Isaac Newton", s: "Letter to Robert Hooke, 5 February 1676" },
     { t: "Ignorance more frequently begets confidence than does knowledge.", a: "Charles Darwin", s: "The Descent of Man, Introduction, 1871" },
     { t: "The highest result of education is tolerance.", a: "Helen Keller", s: "Optimism, 1903" },
@@ -30308,7 +30308,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     { t: "There is nothing either good or bad but thinking makes it so.", a: "William Shakespeare", s: "Hamlet II.2, c. 1600" },
     { t: "He who knows only his own side of the case, knows little of that.", a: "John Stuart Mill", s: "On Liberty, ch. II, 1859" },
     { t: "Well done is better than well said.", a: "Benjamin Franklin", s: "Poor Richard's Almanack, 1737" },
-    { t: "Men are disturbed, not by things, but by the principles and notions which they form concerning things.", a: "Epictetus", s: "Enchiridion 5",
+    { t: "Men are disturbed, not by things, but by the principles and notions which they form concerning things.", a: "Epictetus", s: "Enchiridion 5", g: { "Enchiridion": "Enchiridion_of_Epictetus" },
       o: { lang: "grc", t: "Ταράσσει τοὺς ἀνθρώπους οὐ τὰ πράγματα, ἀλλὰ τὰ περὶ τῶν πραγμάτων δόγματα.", a: "Ἐπίκτητος", s: "Ἐγχειρίδιον 5" } },
     /* ---- Nov 2026, on request: lines from FICTION join the pool — the owner's choice, sent after the first batch left Yoda and Tyrion out
        on the ground that the pool held historical voices only. The speaker is the character and `s` names the work (and the episode), so
@@ -30467,15 +30467,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      a different term's name: { surface: key } links that surface to the right term by hand (autoLinkGlossary
      keeps a hand link), { surface: "" } keeps it plain — those surfaces ride on the figcaption and
      wireDailyQuote turns them into the keys it leaves off. A hand link goes on the surface's first appearance
-     in the English caption only. */
+     in the English caption only — or, written "src:<surface>", on its first appearance in the SOURCE line (Dec 2026:
+     "Zhuangzi | Zhuangzi, ch. 3" names the man and then the book, and "Mencius | Mencius IV.B.12" the same). */
   function dqCaptionGloss(g, cap) {
     if (!g) return cap;
     const plain = [];
-    Object.keys(g).forEach((surf) => {
-      if (!g[surf]) { plain.push(surf); return; }
-      const at = cap.indexOf('<span class="dq-live">');
+    Object.keys(g).forEach((key) => {
+      const inSrc = key.indexOf("src:") === 0, surf = inSrc ? key.slice(4) : key;
+      if (!g[key]) { plain.push(surf); return; }
+      const at = cap.indexOf(inSrc ? '<span class="dq-src">' : '<span class="dq-live">');
       const hit = at < 0 ? -1 : cap.indexOf(esc(surf), at);
-      if (hit >= 0) cap = cap.slice(0, hit) + '<span class="ttip" data-k="' + esc(g[surf]) + '">' + esc(surf) + "</span>" + cap.slice(hit + esc(surf).length);
+      if (hit >= 0) cap = cap.slice(0, hit) + '<span class="ttip" data-k="' + esc(g[key]) + '">' + esc(surf) + "</span>" + cap.slice(hit + esc(surf).length);
     });
     return plain.length ? cap.replace("<figcaption>", '<figcaption data-gloss-plain="' + esc(JSON.stringify(plain)) + '">') : cap;
   }
@@ -30550,6 +30552,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (e.pseudoElement !== "::before" || !/^dq-dash/.test(e.animationName) || e.elapsedTime < DQ_PERIOD / 1000 - 1) return;
       if (_dqTimer) { clearTimeout(_dqTimer); advance(); }
     });
+    /* THE AUTHOR AND THE WORK ARE GLOSSARY TERMS (Sep 2026, on request: "in the daily quote section on the
+       home page, authors and their works should (in english) be clickable as gloss terms"). Every other
+       surface on the site that names a person or a book links it — a card background, a glossary
+       description, an Atlas panel, a Library chapter — and this one named Confucius, Thucydides and the
+       Analects in plain text on the page a reader opens first.
+       THE CAPTION ONLY, NEVER THE QUOTATION. The words in the blockquote are the author's, and threading
+       links through somebody's sentence is an editorial act on a passage that is quoted verbatim; the
+       caption is Folio's own line about it and is where a reference belongs.
+       AND THE ENGLISH SIDE ONLY, which is what "(in english)" is about: `.dq-orig` is the passage in
+       Greek, Latin or Chinese, and the index is built on English surfaces, so linking there would match
+       nothing at best and the wrong thing at worst. `.dq-src` may carry no `.dq-live` at all — an
+       inscription has no title of its own, so `srcPair` emits it unpaired (see dailyQuoteHTML) — and that
+       bare line is linked directly. It runs BEFORE `lockHeight`, though it moves no text: a term becomes
+       a span around the same words, so the wrap cannot change, and doing it first is what keeps that
+       true if the styling ever gives a linked term a different weight.
+       AND BEFORE THE NO-FLIP RETURN (Dec 2026, on request: every daily quote's author and source linked):
+       it used to sit after it, so the 23 quotes with no documented original — Bacon, Newton, Darwin,
+       Shakespeare, Tolkien… — were never linked at all. */
+    const cap = fig.querySelector("figcaption");
+    if (cap && uiLang() === "en") {
+      try {
+        // the surfaces the quote's `g` keeps plain (dailyQuoteHTML), resolved here to the keys they would link to
+        let plain = null;
+        try { plain = JSON.parse(cap.getAttribute("data-gloss-plain") || "null"); } catch (e) {}
+        const idx = plain && glossIndexFor("site");
+        const off = idx ? plain.map((sf) => resolveGlossKey(idx, sf)).filter(Boolean) : null;
+        const live = cap.querySelectorAll(".dq-live");
+        if (live.length) live.forEach((el) => autoLinkGlossary(el, "", off, "site"));
+        const src = cap.querySelector(".dq-src");
+        if (src && !src.querySelector(".dq-live")) autoLinkGlossary(src, "", off, "site");
+        setupTooltips(cap);
+      } catch (e) { /* a quote with no linkable term is the ordinary case, not a fault */ }
+    }
     if (!fig.classList.contains("dq-flip")) return;   // a quote with no documented original: no flip, but it still moves on
     let busy = false;
     const show = (toOriginal) => {
@@ -30576,36 +30611,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       show(wasOriginal);
       fig.style.minHeight = Math.max(a, b) + "px";
     };
-    /* THE AUTHOR AND THE WORK ARE GLOSSARY TERMS (Sep 2026, on request: "in the daily quote section on the
-       home page, authors and their works should (in english) be clickable as gloss terms"). Every other
-       surface on the site that names a person or a book links it — a card background, a glossary
-       description, an Atlas panel, a Library chapter — and this one named Confucius, Thucydides and the
-       Analects in plain text on the page a reader opens first.
-       THE CAPTION ONLY, NEVER THE QUOTATION. The words in the blockquote are the author's, and threading
-       links through somebody's sentence is an editorial act on a passage that is quoted verbatim; the
-       caption is Folio's own line about it and is where a reference belongs.
-       AND THE ENGLISH SIDE ONLY, which is what "(in english)" is about: `.dq-orig` is the passage in
-       Greek, Latin or Chinese, and the index is built on English surfaces, so linking there would match
-       nothing at best and the wrong thing at worst. `.dq-src` may carry no `.dq-live` at all — an
-       inscription has no title of its own, so `srcPair` emits it unpaired (see dailyQuoteHTML) — and that
-       bare line is linked directly. It runs BEFORE `lockHeight`, though it moves no text: a term becomes
-       a span around the same words, so the wrap cannot change, and doing it first is what keeps that
-       true if the styling ever gives a linked term a different weight. */
-    const cap = fig.querySelector("figcaption");
-    if (cap && uiLang() === "en") {
-      try {
-        // the surfaces the quote's `g` keeps plain (dailyQuoteHTML), resolved here to the keys they would link to
-        let plain = null;
-        try { plain = JSON.parse(cap.getAttribute("data-gloss-plain") || "null"); } catch (e) {}
-        const idx = plain && glossIndexFor("site");
-        const off = idx ? plain.map((sf) => resolveGlossKey(idx, sf)).filter(Boolean) : null;
-        const live = cap.querySelectorAll(".dq-live");
-        if (live.length) live.forEach((el) => autoLinkGlossary(el, "", off, "site"));
-        const src = cap.querySelector(".dq-src");
-        if (src && !src.querySelector(".dq-live")) autoLinkGlossary(src, "", off, "site");
-        setupTooltips(cap);
-      } catch (e) { /* a quote with no linkable term is the ordinary case, not a fault */ }
-    }
     const relock = () => { if (!busy && document.body.contains(fig)) lockHeight(); };
     lockHeight();
     // …and again once the things that change the wrap have landed: the i18n observer rewrites the quote a
