@@ -1390,6 +1390,17 @@
     ["Wani_(scholar)", [63, 67, 101, 105, 107, 121, 137, 160, 172], "'the Grandees of Wani', 'the Pool of Wani' — the Wani kinship group and places; the scholar Wani-kishi of ch 111 keeps his link"]
    ]
   },
+  "froissart-chronicles": {
+   "off": [
+    ["Saint_John's", "'the lord of Saint John's', the prior of the Hospitallers in England, and their 'hospital of the Rhodes called Saint John's' in London — not the capital of Antigua"],
+    ["Nassau", "the earl of Nassau, a German count at Poitiers — not the capital of the Bahamas"],
+    ["Taste", "'the lord Amery of Tastes', a Gascon lord named for his lordship — not the sense"],
+    ["Lyon", "Richard Lyon, a rich merchant of London slain by the rebels — not the French city"],
+    ["Harvard_University", "'the Harvard Classics' in the front matter, the series title of the 1910 volume — not the university's own entry"]
+   ],
+   "offIn": [
+   ]
+  },
   "las-casas-destruction-indies": {
    "off": [
     ["New_Policies_(Song_dynasty)", "the New Laws of 1542 for the Indies, which the front matter names — not Wang Anshi's reforms"],
