@@ -11002,6 +11002,27 @@
     }
    ]
   },
+  "pl:q2036966": {
+   "name": "Shivpuri",
+   "kind": "town",
+   "sub": "",
+   "qid": "Q2036966",
+   "at": [
+    77.65,
+    25.4333
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Shivpuri",
+   "manual": true,
+   "reason": "Shivpuri: in-548 Tantia Tope's execution",
+   "evidence": {
+    "classes": [
+     "Q515"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q2037271": {
    "name": "Portus",
    "kind": "site",
@@ -13030,6 +13051,27 @@
     "via": "add-place"
    }
   },
+  "pl:q2355467": {
+   "name": "Battle of Buxar",
+   "kind": "site",
+   "sub": "battle",
+   "qid": "Q2355467",
+   "at": [
+    83.9833,
+    25.5667
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Battle of Buxar",
+   "manual": true,
+   "reason": "Buxar battlefield: in-512's Battle of Buxar",
+   "evidence": {
+    "classes": [
+     "Q178561"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q23586169": {
    "name": "Markiani",
    "kind": "site",
@@ -13345,6 +13387,28 @@
     "km": 0
    },
    "cards": 1
+  },
+  "pl:q242995": {
+   "name": "Jhansi",
+   "kind": "city",
+   "sub": "",
+   "qid": "Q242995",
+   "at": [
+    78.5696,
+    25.4486
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Jhansi",
+   "manual": true,
+   "reason": "Jhansi: in-547 the Rani of Jhansi",
+   "evidence": {
+    "classes": [
+     "Q515",
+     "Q1549591"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q2429969": {
    "name": "Rainhill",
@@ -19041,6 +19105,27 @@
    },
    "cards": 1
   },
+  "pl:q45957": {
+   "name": "Red Fort",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q45957",
+   "at": [
+    77.2403,
+    28.6558
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Red Fort",
+   "manual": true,
+   "reason": "Red Fort: in-545 Bahadur Shah Zafar's palace",
+   "evidence": {
+    "classes": [
+     "Q1785071"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q459629": {
    "name": "Timgad",
    "kind": "site",
@@ -24357,6 +24442,28 @@
      "Q839954",
      "Q3610510",
      "Q20968646"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q709298": {
+   "name": "Barrackpore",
+   "kind": "town",
+   "sub": "",
+   "qid": "Q709298",
+   "at": [
+    88.3776,
+    22.7642
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Barrackpore",
+   "manual": true,
+   "reason": "Barrackpore: in-543 Mangal Pandey's mutiny",
+   "evidence": {
+    "classes": [
+     "Q1549591",
+     "Q18918041"
     ],
     "via": "add-place"
    }
