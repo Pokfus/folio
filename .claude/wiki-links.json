@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-04T02:13Z",
+ "generated": "2026-12-04T02:18Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9187,
-  "redirect-broader": 840,
-  "redirect-variant": 492,
+  "ok": 9201,
+  "redirect-broader": 843,
+  "redirect-variant": 495,
   "section-redirect": 200,
   "disambiguation": 152,
   "none": 972,
@@ -93325,6 +93325,152 @@
     "Campaigns of Nader Shah",
     "Nader Shah's Central Asian campaign"
    ]
+  },
+  "in-481": {
+   "answer": "Ahmad Shah Durrani",
+   "title": "Ahmad Shah Durrani",
+   "url": "https://en.wikipedia.org/wiki/Ahmad_Shah_Durrani",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-482": {
+   "answer": "Third Battle of Panipat",
+   "title": "Third Battle of Panipat",
+   "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-483": {
+   "answer": "Maratha Empire",
+   "title": "Maratha Empire",
+   "url": "https://en.wikipedia.org/wiki/Maratha_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-484": {
+   "answer": "Peshwa",
+   "title": "Peshwa",
+   "url": "https://en.wikipedia.org/wiki/Peshwa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-485": {
+   "answer": "Baji Rao I",
+   "title": "Bajirao I",
+   "url": "https://en.wikipedia.org/wiki/Bajirao_I",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Baji Rao I"
+  },
+  "in-486": {
+   "answer": "Maratha Confederacy",
+   "title": "Maratha Empire",
+   "url": "https://en.wikipedia.org/wiki/Maratha_Empire",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Maratha Confederacy"
+  },
+  "in-487": {
+   "answer": "Chauth",
+   "title": "Chauth",
+   "url": "https://en.wikipedia.org/wiki/Chauth",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-488": {
+   "answer": "Nizam of Hyderabad",
+   "title": "Nizam of Hyderabad",
+   "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-489": {
+   "answer": "Nawab of Bengal",
+   "title": "Nawabs of Bengal",
+   "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Nawab of Bengal"
+  },
+  "in-490": {
+   "answer": "Murshid Quli Khan",
+   "title": "Murshid Quli Khan",
+   "url": "https://en.wikipedia.org/wiki/Murshid_Quli_Khan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-491": {
+   "answer": "Awadh",
+   "title": "Awadh",
+   "url": "https://en.wikipedia.org/wiki/Awadh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-492": {
+   "answer": "Rohillas",
+   "title": "Rohilla",
+   "url": "https://en.wikipedia.org/wiki/Rohilla",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Rohillas"
+  },
+  "in-493": {
+   "answer": "Hyder Ali",
+   "title": "Hyder Ali",
+   "url": "https://en.wikipedia.org/wiki/Hyder_Ali",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-494": {
+   "answer": "Tipu Sultan",
+   "title": "Tipu Sultan",
+   "url": "https://en.wikipedia.org/wiki/Tipu_Sultan",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-495": {
+   "answer": "Sikh Empire",
+   "title": "Sikh Empire",
+   "url": "https://en.wikipedia.org/wiki/Sikh_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-496": {
+   "answer": "Ranjit Singh",
+   "title": "Ranjit Singh",
+   "url": "https://en.wikipedia.org/wiki/Ranjit_Singh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-497": {
+   "answer": "Jai Singh II",
+   "title": "Sawai Jai Singh",
+   "url": "https://en.wikipedia.org/wiki/Sawai_Jai_Singh",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Jai Singh II"
+  },
+  "in-498": {
+   "answer": "Successor states",
+   "title": "Successor state",
+   "url": "https://en.wikipedia.org/wiki/Successor_state",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Successor states"
+  },
+  "in-499": {
+   "answer": "Lucknow",
+   "title": "Lucknow",
+   "url": "https://en.wikipedia.org/wiki/Lucknow",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-500": {
+   "answer": "Balaji Baji Rao",
+   "title": "Balaji Baji Rao",
+   "url": "https://en.wikipedia.org/wiki/Balaji_Baji_Rao",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

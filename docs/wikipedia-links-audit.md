@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9187 | the title is the article |
-| `redirect-variant` | 492 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9201 | the title is the article |
+| `redirect-variant` | 495 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 105 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 840 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 843 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 200 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 152 | only a disambiguation page; no link could be chosen |
 | `none` | 972 | nothing matched; no link |
 
-**10641 of 11971 cards get a link.** The three "no link" rows are the honest state: a card whose
+**10661 of 11991 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (840)
+## Redirected to a differently named article — check each (843)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -390,6 +390,9 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-466` **Maratha War of Independence** → [Deccan wars](https://en.wikipedia.org/wiki/Deccan_wars) (from `Maratha War of Independence`)
 - `in-471` **Umara** → [Emir](https://en.wikipedia.org/wiki/Emir) (from `Umara`)
 - `in-473` **Mughal economy** → [Economy of the Mughal Empire](https://en.wikipedia.org/wiki/Economy_of_the_Mughal_Empire) (from `Mughal economy`)
+- `in-485` **Baji Rao I** → [Bajirao I](https://en.wikipedia.org/wiki/Bajirao_I) (from `Baji Rao I`)
+- `in-486` **Maratha Confederacy** → [Maratha Empire](https://en.wikipedia.org/wiki/Maratha_Empire) (from `Maratha Confederacy`)
+- `in-497` **Jai Singh II** → [Sawai Jai Singh](https://en.wikipedia.org/wiki/Sawai_Jai_Singh) (from `Jai Singh II`)
 - `jp-009` **pit dwelling** → [Pit-house](https://en.wikipedia.org/wiki/Pit-house) (from `Pit dwelling`)
 - `jp-014` **azuki bean** → [Adzuki bean](https://en.wikipedia.org/wiki/Adzuki_bean) (from `Azuki bean`)
 - `jp-020` **Late Jōmon** → [Jōmon period](https://en.wikipedia.org/wiki/J%C5%8Dmon_period) (from `Late Jōmon`)

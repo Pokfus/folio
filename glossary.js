@@ -13805,7 +13805,24 @@ window.GLOSSARY = {
 "Battle_of_Jajau": "",
 "Sayyid_brothers": "",
 "Battle_of_Karnal": "",
-"Nader_Shah's_invasion_of_India": ""
+"Nader_Shah's_invasion_of_India": "",
+"Ahmad_Shah_Durrani": "",
+"Third_Battle_of_Panipat": "",
+"Peshwa": "",
+"Baji_Rao_I": "",
+"Chauth": "",
+"Nizam_of_Hyderabad": "",
+"Nawab_of_Bengal": "",
+"Murshid_Quli_Khan": "",
+"Awadh": "",
+"Rohilla": "",
+"Hyder_Ali": "",
+"Sikh_Empire": "",
+"Ranjit_Singh": "",
+"Jai_Singh_II": "",
+"Mughal_successor_states": "",
+"Balaji_Baji_Rao": "",
+"Tipu_Sultan": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20509,7 +20526,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Jajau": "18 June 1707",
 "Sayyid_brothers": "1713–1720",
 "Battle_of_Karnal": "24 February 1739",
-"Nader_Shah's_invasion_of_India": "1738–1739"
+"Nader_Shah's_invasion_of_India": "1738–1739",
+"Ahmad_Shah_Durrani": "c. 1722–1772",
+"Peshwa": "1713–1818",
+"Baji_Rao_I": "1700–1740"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29727,7 +29747,24 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Decline_of_the_Mughal_Empire": ["Mughal decline","decline of the Mughals"],
 "Battle_of_Jajau": ["Jajau"],
 "Sayyid_brothers": ["Sayyid Brothers"],
-"Nader_Shah's_invasion_of_India": ["Nader Shah's sack of Delhi","Nadir Shah's invasion of India"]
+"Nader_Shah's_invasion_of_India": ["Nader Shah's sack of Delhi","Nadir Shah's invasion of India"],
+"Ahmad_Shah_Durrani": ["Ahmad Shah Abdali","Ahmad Khan Abdali","Ahmad Shah Durrani"],
+"Third_Battle_of_Panipat": ["Third Battle of Panipat","Battle of Panipat (1761)","Panipat 1761"],
+"Peshwa": ["Peshwas","Peshwa","Peishwa","Mukhya Pradhan"],
+"Baji_Rao_I": ["Bajirao I","Baji Rao","Bajirao Ballal","Baji Rao Peshwa"],
+"Chauth": ["Chauthai","Chouth","Chauth and sardeshmukhi"],
+"Nizam_of_Hyderabad": ["Nizam","Nizams of Hyderabad","Asaf Jahi dynasty","Nizam-ul-Mulk"],
+"Nawab_of_Bengal": ["Nawabs of Bengal","Nawab of Bengal, Bihar and Orissa","Nawab Nazim of Bengal"],
+"Murshid_Quli_Khan": ["Murshid Kuli Khan","Jafar Khan","Kartalab Khan","Muhammad Hadi"],
+"Awadh": ["Oudh","Avadh","Kingdom of Awadh","Oudh State"],
+"Rohilla": ["Rohillas","Ruhela","Ruhelas","Rohilla Afghans"],
+"Hyder_Ali": ["Haidar Ali","Haidar Naik","Hyder Naik","Hyder Ali Khan"],
+"Sikh_Empire": ["Sikh Raj","Sarkar Khalsa","Sarkar-i-Khalsa","Kingdom of Lahore","Lahore State"],
+"Ranjit_Singh": ["Maharaja Ranjit Singh","Runjeet Singh","Runjeet Sing","Sher-e-Punjab","Lion of the Punjab","Lion of Lahore"],
+"Jai_Singh_II": ["Sawai Jai Singh","Sawai Jai Singh II","Jai Singh Sawai","Jay Singh II","Sawai Jay Singh","Jai Singh of Amber"],
+"Mughal_successor_states": ["successor states","Mughal successor state","successor state","succession states","Successor states"],
+"Balaji_Baji_Rao": ["Nana Saheb Peshwa","Nanasaheb Peshwa","Balaji Rao","Balajirao","Peshwa Balaji Rao","Ballajee Bajee Rao"],
+"Tipu_Sultan": ["Tippoo Sultan","Tippu Sultan","Tipu","Tiger of Mysore"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -43808,7 +43845,24 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Battle_of_Jajau": ["battle","history","india","mughals","succession"],
 "Sayyid_brothers": ["person","history","india","mughals","nobility"],
 "Battle_of_Karnal": ["battle","history","india","persia","mughals"],
-"Nader_Shah's_invasion_of_India": ["war","history","india","persia","mughals"]
+"Nader_Shah's_invasion_of_India": ["war","history","india","persia","mughals"],
+"Ahmad_Shah_Durrani": ["ruler","history","afghanistan","india"],
+"Third_Battle_of_Panipat": ["battle","history","warfare","india"],
+"Peshwa": ["title","history","politics","india"],
+"Baji_Rao_I": ["person","history","warfare","india"],
+"Chauth": ["practice","history","economy","india"],
+"Nizam_of_Hyderabad": ["title","history","politics","india"],
+"Nawab_of_Bengal": ["title","history","politics","india"],
+"Murshid_Quli_Khan": ["person","history","politics","india"],
+"Awadh": ["state","history","politics","india"],
+"Rohilla": ["people","history","warfare","india"],
+"Hyder_Ali": ["person","history","warfare","india"],
+"Sikh_Empire": ["empire","history","politics","india"],
+"Ranjit_Singh": ["person","ruler","history","sikhs","india"],
+"Jai_Singh_II": ["person","ruler","history","astronomy","rajputs","india"],
+"Mughal_successor_states": ["concept","history","politics","mughals","india"],
+"Balaji_Baji_Rao": ["person","ruler","history","marathas","india"],
+"Tipu_Sultan": ["person","history","warfare","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
