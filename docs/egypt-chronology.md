@@ -285,6 +285,8 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Twelfth Dynasty (conventional) | c. 1985 – 1773 BCE | the Art Institute of Chicago, after Shaw (`eg-175`) |
 | the Instruction of Amenemhat copied (the 18th – 20th Dynasties) / the Satire of the Trades copied | c. 1543 – 1080 BCE / c. 1500 – 550 BCE | Vachala 2013 (`eg-178`, `eg-179`) |
 | Sinuhe's copy, P 3022 (the Berlin museum's date) | c. 1807 – 1798 BCE | the Staatliche Museen zu Berlin (`eg-181`) |
+| the Semna stela of Senusret III's year 16, ÄM 1157 (the Berlin museum's date) | c. 1860 BCE | the Staatliche Museen zu Berlin (`eg-194`) |
+| the Thirteenth Dynasty (conventional; "after 1650" in the prose) | c. 1773 – 1650 BCE | the Art Institute of Chicago, after Shaw (`eg-200`) |
 | Shaw's reigns king by king (where the Art Institute prints none) | — | the Bibliotheca Alexandrina's kings list, after Shaw 2000 (`eg-125`, `eg-126`, `eg-130`) |
 
 ## Chronology pins
@@ -414,4 +416,6 @@ eg-175: 1985; 1773
 eg-178: 1543; 1080
 eg-179: 1500; 550
 eg-181: 1807; 1798
+eg-194: 1860
+eg-200: 1773; 1650
 ```

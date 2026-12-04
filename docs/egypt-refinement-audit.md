@@ -262,7 +262,8 @@ rows for the stories `eg-101`–`eg-200` tell, each PROVISIONAL until the batch 
 | The Instruction of Amenemhat and the king's murder | the dead king speaking to his son Senusret of an attack in his bedchamber at night; composed early in the Twelfth Dynasty, copies mostly of the New Kingdom; whether Amenemhat I was murdered is read from it and from Sinuhe, and argued — **provisional, B11–B20** | `eg-178` | `eg-176`, `eg-180`, `eg-181` | — |
 | The Story of Sinuhe | the courtier who flees on news of Amenemhat I's death, lives among the Retjenu, and returns to Senusret I's court to be buried in Egypt; a literary tale, its fullest copy, Berlin P 3022 (B), dated by the museum c. 1807 – 1798 BCE, and the Ramesseum papyrus P 10499 (R) c. 1976 – 1794 BCE (Gardiner 1916 held B the older); told as fiction set in real reigns — **confirmed, B19** | `eg-181` | `eg-176`, `eg-180`, `eg-178` | — |
 | Herodotus's Sesostris | Sesostris conquering Asia and Europe, setting up stelae in the lands he took and leaving the Colchians as a colony (Herodotus 2.102–110, c. 430 BCE); Diodorus's Sesoösis; Manetho's Sesostris of the Twelfth Dynasty, who "conquered all Asia in nine years" (Africanus's excerpt); a composite figure, after Senusret I and III and later conquering kings, in the modern view — **provisional, B11–B20** | — | `eg-180`, `eg-188`, `eg-175` | `eg-540` (its own card) |
-| Herodotus's Labyrinth and Lake Moeris | the Labyrinth near the lake, of 3,000 rooms, half underground, greater than the pyramids (Herodotus 2.148, c. 430 BCE; Strabo 17.1.37; Diodorus); the lake a work of men, dug by a king Moeris, with two pyramids standing in it (2.149); the Labyrinth identified with Amenemhat III's pyramid temple at Hawara, the "pyramids" with his colossi at Biahmu, the lake a natural one fed by the Bahr Yusuf (Strabo already judged it a work of nature) — **confirmed for the lake, B19**; the Labyrinth provisional until `eg-197` | `eg-197`, `eg-185` | `eg-196` | — |
+| Herodotus's Labyrinth and Lake Moeris | the Labyrinth near the lake, of 3,000 rooms, half underground, greater than the pyramids (Herodotus 2.148, c. 430 BCE; Strabo 17.1.37; Diodorus); the lake a work of men, dug by a king Moeris, with two pyramids standing in it (2.149); the Labyrinth identified with Amenemhat III's pyramid temple at Hawara, the "pyramids" with his colossi at Biahmu, the lake a natural one fed by the Bahr Yusuf (Strabo already judged it a work of nature) — **confirmed for the lake, B19, and for the Labyrinth, B20** (Herodotus 2.148: twelve roofed courts, 3,000 chambers, the lower ones not shown him; Strabo's courts of the nomes; Pliny's ravaged ruin; the geophysics disputed) | `eg-197`, `eg-185` | `eg-196` | — |
+| The Hyksos sphinxes | the lion-maned granite sphinxes of Tanis taken for portraits of the Hyksos by Mariette, who found them in 1861, from an erased shoulder name read as Apepi's; de Rougé's objection, the cut-back chest of 1881, and Golenischeff's match with a statuette of Amenemhat III (1893) — a modern misreading, told as the history of scholarship — **confirmed, B20** | `eg-198` | `eg-196` | — |
 
 ## Working a card
 
@@ -354,7 +355,7 @@ from main on 2026-12-04, with the second hundred's 33 protected cards in the blo
 | B17 | The First Intermediate Period (`eg-first-intermediate`) | `eg-161`–`eg-170` | 10 | 60 | 27 | **done 2026-12-04** |
 | B18 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-171`–`eg-180` | 10 | 63 | 41 | **done 2026-12-04** |
 | B19 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-181`–`eg-190` | 10 | 63 | 32 | **done 2026-12-04** |
-| B20 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-191`–`eg-200` | 10 | 68 | 49 | — |
+| B20 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-191`–`eg-200` | 10 | 68 | 49 | **done 2026-12-04** |
 | B21 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-201`–`eg-210` | 10 | 56 | 50 | — |
 | B22 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-211`–`eg-220` | 10 | 56 | 49 | — |
 | B23 | The Second Intermediate Period (`eg-second-intermediate`) | `eg-221`–`eg-230` | 10 | 58 | 48 | — |
@@ -491,6 +492,7 @@ none.
 - B17: `eg-161` none; `eg-162` none; `eg-163` none; `eg-164` none; `eg-165` ok (check its "about 1900 BCE" against a page); `eg-166` none; `eg-167` none; `eg-168` ok; `eg-169` none; `eg-170` ok (as each agent judged).
 - B18: `eg-171` ok (a LACMA ostracon of the text); `eg-172` ok (a Met boat model from the tomb); `eg-173` ok (one scene of the sarcophagus; a photograph of the whole would be better); `eg-174` none; `eg-175` none; `eg-176` ok; `eg-177` none (a photograph of the Lisht North pyramid, captioned as the pyramid, not the city); `eg-178` **fix the description** (a facsimile photographed in an exhibition, described as the British Museum's papyrus); `eg-179` none; `eg-180` ok (as each agent judged).
 - B19: `eg-181` none; `eg-182` ok; `eg-183` ok (the usurped seated colossus in Berlin); `eg-184` ok; `eg-185` ok (a NASA view of the Faiyum and Lake Qarun); `eg-186` none (a photograph of Senusret II's pyramid would serve); `eg-187` none; `eg-188` ok (a sphinx head with the lined face); `eg-189` none; `eg-190` none on the card (the glossary's Newberry drawing is faint) (as each agent judged).
+- B20: `eg-191` none; `eg-192` **check** (a 1964 view near Wadi Halfa that may not show the fort); `eg-193` none; `eg-194` **replace** (a reconstruction drawing); `eg-195` ok (its caption's "c. 1780 BCE" has no source); `eg-196` ok; `eg-197` **replace** (Kircher's fantasy engraving of the Labyrinth); `eg-198` none; `eg-199` ok (the Louvre torso E 27135 would serve better); `eg-200` none (as each agent judged).
 
 ## Glossary candidates
 
@@ -1279,3 +1281,32 @@ Senusret II 1877 – 1870, Senusret III 1870 – 1831); `eg-184`'s "Death c. 187
 `eg-189`'s and `eg-190`'s lines are reign bounds standing in for an office and a life no source dates (`eg-189`'s tomb names
 Amenemhat III's pyramid, so its 1840 may be too early). `eg-182`'s locator marks the whole of Karnak (the chapel stands in
 the Open Air Museum).
+
+### B20 — `eg-191`–`eg-200`, the Middle Kingdom: Wawat to the 13th Dynasty (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; all 91 cited URLs (44 distinct) answered, no citation mismatch; every field equal to its draft. Two are protected
+(`eg-196`, `eg-199`): no date line in their patches, the 45 lines diffed after the apply (none differs). Lead edits: two
+sentences that opened on "One" reworded (`eg-195`, `eg-198`), `eg-195`'s first phrasing freed of a number written as words,
+and a broken sentence in `eg-193`'s background mended. `eg-191` has no locator: Wawat is a region. Ten glossary entries
+rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-191` Wawat | 5 | 8 → 5 | "Conquered c. 1981 – 1840 / Held until c. 1650" (two Met reigns and a period's start) struck, line empty; the Korosko inscription, Thutmose III's impost and the deputy at Aniba as clues; the fortress inspection left to `eg-184` |
+| `eg-192` Mirgissa | 5 | 7 → 5 | "Built c. 1887 – 1878" (Senusret II's reign) and a size row struck, line empty; three Digital Library of India scans out; Iken, the slipway, the arsenal and the execration deposit with its human sacrifice (Ritner, hedged by Dumouchel) |
+| `eg-193` Buhen | 4 | 8 → 7 | "Fortress built c. 1965 – 1920 BCE" struck (no page dates the building), line empty; Gardiner 1916 (Digital Library of India) out; the Old Kingdom town, the move to settlers and the temple taken to Khartoum as clues; the builder told two ways (EES; Ferreira) |
+| `eg-194` Semna | 4 | 6 → 7 | Reign-span rows → "Stela set up c. 1860 BCE", the Berlin museum's date for the year-16 stela ÄM 1157; the flood records run on to Nerikare, 27 over some 70 years (Neale 2024); the clues of `eg-188`, `eg-192`, `eg-195` and `eg-961` kept out |
+| `eg-195` Semna Despatches | 5 | 6 → 5 | "Written c. 1855 – 1808" (Amenemhat III's reign on the ministry's figures) struck, line empty (the British Museum's record could not be read); Gardiner 1916 out, Graves's open thesis in; the 2016 fragments and the Semna West office reading |
+| `eg-196` Amenemhat III | 3 | 7 → 8 | Protected line kept: the ministry's 1855 – 1808 (not "conventional", as the old card had it), Shaw's 1831 – 1786 beside it; Waddell out, Cory's Lachares (not "Lamares") in; the Semna flood records and Lake Moeris left to their cards |
+| `eg-197` Labyrinth of Egypt | 4 | 7 → 7 | Reign, size and a vague Ptolemaic row struck, line empty; Waddell, Breasted and the ministry page out; Blom-Böer's catalogue of 217 fragments; Herodotus, Strabo, Diodorus and Pliny each in his own voice; the geophysics as two disputed claims |
+| `eg-198` Tanite sphinxes | 5 | 6 → 6 | "Carved c. 1855 – 1808" (the reign) struck, line empty; the erased name "read as" Apepi's; the history of the Hyksos attribution and its undoing (Mariette, de Rougé, Golenischeff) |
+| `eg-199` Sobekneferu | 4 | 6 → 7 | Protected line kept: Hayes's table (1782 – 1778), Shaw's 1777 – 1773 beside it; Cory's Skemiophris; the glossary's "late 19th century BCE", which no reckoning supports, redrafted |
+| `eg-200` 13th Dynasty of Egypt | 4 | 7 → 7 | "Ruled c. 1795 – 1650 BCE" → Shaw's c. 1773 – 1650 BCE, the Art Institute's table, a dynasty card's own span ("after 1650" in the prose); the Itjtawy clue out; Papyrus Boulaq 18 and Haankhef's sons as clues; the Hor ka statue left to `eg-950` |
+
+Read by eye. **Myth register**: Herodotus's Labyrinth confirmed and told in the ancient writers' voices (`eg-197`); Manetho's
+Labyrinth builder told as Manetho's (`eg-196`); the Hyksos sphinxes added and confirmed as a chapter of scholarship (`eg-198`).
+**For the owner**: `eg-196`'s protected line is the ministry's, `eg-199`'s Hayes's (Shaw: 1831 – 1786, 1777 – 1773).
+`eg-192`'s locator point looks like Semna's, not Mirgissa's, and `eg-193`'s and `eg-194`'s points mark drowned sites.
+`eg-198`'s line could carry a museum's "Dated c. 1831 – 1786 BCE" (the Waldenburg photo record), but it is the reign on
+Shaw's table, so it is left out.
