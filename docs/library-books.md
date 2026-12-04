@@ -418,6 +418,17 @@ book added later will meet the same traps.
   `book-emend.json`. Colour `#810069` (12.1: Augustus, Luther, Ebbinghaus nearest; Paine 34.0, Douglass 92.1).
   Excerpt: "Reader, my story ends with freedom", chapter XLI. Not included: the title page with its two epigraphs, and
   the contents.
+  `equiano-interesting-narrative` (~434 KB, **15 sections** — To the Reader (1792), the dedication to Parliament (1789),
+  chapters I–X, the Miscellaneous Verses, chapters XI–XII, so a tab's number is not its chapter's; `chapterWord: "Section"`
+  — **42 notes**, Equiano's own; no original). The ninth edition, enlarged, London, 1794, printed for the author, PROOFREAD
+  on Wikisource (Index `The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African.pdf`,
+  `Progress=V`, most pages quality 3). Public domain worldwide (Equiano d. 1797). Generic extractor: `dropHeads` takes
+  To the Reader's head, the half-title over chapter I, each "CHAP. II." and the Verses' head, `dropTail` the "THE END.";
+  `reFixes` drop the dedication's head, unwrap the right-aligned lines of the two addresses and mend two unbalanced blocks
+  in XII. Three slips read off the scan are `fixes`; 39 typing slips and letters the scanned copy lost are in
+  `book-emend.json`. 15 glossary keys off (`book-gloss-off.json`: Providence, Turkey, Ethiopia, the Archipelago…).
+  Colour `#871800` (10.1: Turner, Malory, the Poetic Edda nearest; Washington 32.1, Douglass 67.1). Chapter titles are the
+  numerals the book prints. Not included: the title page, the testimonials, the subscribers, the contents, the plate.
   `washington-up-from-slavery` (~403 KB, **18 sections** — Washington's Preface and chapters I–XVII, so a tab runs one
   ahead of the chapter; `chapterWord: "Section"` — no notes, no original). The first edition, Doubleday, Page & Co., New
   York, 1901, on Wikisource (Index `Up From Slavery.djvu`, `Progress=V`, every page quality 4), from the Internet Archive
