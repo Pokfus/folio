@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-04T02:07Z",
+ "generated": "2026-12-04T02:13Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9177,
-  "redirect-broader": 837,
+  "ok": 9187,
+  "redirect-broader": 840,
   "redirect-variant": 492,
   "section-redirect": 200,
   "disambiguation": 152,
-  "none": 965,
+  "none": 972,
   "disambig-resolved": 105,
   "list-page": 5,
   "search-match": 10,
@@ -93132,6 +93132,198 @@
     "Aurangzeb",
     "Gokula Jat",
     "Religious policy of the Mughals after Akbar"
+   ]
+  },
+  "in-461": {
+   "answer": "Aurangzeb's Deccan wars",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Deccan wars",
+    "Bibi Ka Maqbara",
+    "Execution of Sambhaji",
+    "Aurangzeb",
+    "Nizam of Hyderabad"
+   ]
+  },
+  "in-462": {
+   "answer": "Shivaji",
+   "title": "Shivaji",
+   "url": "https://en.wikipedia.org/wiki/Shivaji",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-463": {
+   "answer": "Coronation of Shivaji",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Shivaji",
+    "Raja Shivaji (film)",
+    "Bhonsle (clan)",
+    "Gaga Bhatt",
+    "Bhonsle dynasty"
+   ]
+  },
+  "in-464": {
+   "answer": "Ganimi kava",
+   "title": "Ganimi Kava",
+   "url": "https://en.wikipedia.org/wiki/Ganimi_Kava",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-465": {
+   "answer": "Sambhaji",
+   "title": "Sambhaji",
+   "url": "https://en.wikipedia.org/wiki/Sambhaji",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-466": {
+   "answer": "Maratha War of Independence",
+   "title": "Deccan wars",
+   "url": "https://en.wikipedia.org/wiki/Deccan_wars",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Maratha War of Independence"
+  },
+  "in-467": {
+   "answer": "Miri piri",
+   "title": "Miri Piri",
+   "url": "https://en.wikipedia.org/wiki/Miri_Piri",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-468": {
+   "answer": "Execution of Guru Tegh Bahadur",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Guru Tegh Bahadur",
+    "Guru Gobind Singh",
+    "Anandpur Sahib",
+    "Banda Singh Bahadur",
+    "Mata Gujri"
+   ]
+  },
+  "in-469": {
+   "answer": "Guru Gobind Singh",
+   "title": "Guru Gobind Singh",
+   "url": "https://en.wikipedia.org/wiki/Guru_Gobind_Singh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-470": {
+   "answer": "Satnami revolt",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Satnampanth",
+    "Guru Balakdas",
+    "Sadh",
+    "Aurangzeb",
+    "Akhara"
+   ]
+  },
+  "in-471": {
+   "answer": "Umara",
+   "title": "Emir",
+   "url": "https://en.wikipedia.org/wiki/Emir",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Umara"
+  },
+  "in-472": {
+   "answer": "Jagirdari crisis",
+   "title": "Jagirdari crisis",
+   "url": "https://en.wikipedia.org/wiki/Jagirdari_crisis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-473": {
+   "answer": "Mughal economy",
+   "title": "Economy of the Mughal Empire",
+   "url": "https://en.wikipedia.org/wiki/Economy_of_the_Mughal_Empire",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Mughal economy"
+  },
+  "in-474": {
+   "answer": "Death of Aurangzeb",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Aurangzeb",
+    "Deccan wars",
+    "Execution of Sambhaji",
+    "Bahadur Shah I",
+    "Guru Tegh Bahadur"
+   ]
+  },
+  "in-475": {
+   "answer": "Decline of the Mughal Empire",
+   "title": "Decline of the Mughal Empire",
+   "url": "https://en.wikipedia.org/wiki/Decline_of_the_Mughal_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-476": {
+   "answer": "Later Mughals",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mughal Empire",
+    "Mughal–Portuguese conflicts",
+    "Nader Shah's invasion of India",
+    "Mughal dynasty",
+    "List of battles involving the Mughal Empire"
+   ]
+  },
+  "in-477": {
+   "answer": "Battle of Jajau",
+   "title": "Battle of Jajau",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Jajau",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-478": {
+   "answer": "Sayyid brothers",
+   "title": "Sayyid brothers",
+   "url": "https://en.wikipedia.org/wiki/Sayyid_brothers",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-479": {
+   "answer": "Battle of Karnal",
+   "title": "Battle of Karnal",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Karnal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-480": {
+   "answer": "Nader Shah's sack of Delhi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Nader Shah's invasion of India",
+    "Ahmad Shah Durrani",
+    "Muhammad Shah",
+    "Campaigns of Nader Shah",
+    "Nader Shah's Central Asian campaign"
    ]
   }
  }

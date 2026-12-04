@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9177 | the title is the article |
+| `ok` | 9187 | the title is the article |
 | `redirect-variant` | 492 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 105 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 837 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 840 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 200 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 152 | only a disambiguation page; no link could be chosen |
-| `none` | 965 | nothing matched; no link |
+| `none` | 972 | nothing matched; no link |
 
-**10628 of 11951 cards get a link.** The three "no link" rows are the honest state: a card whose
+**10641 of 11971 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (837)
+## Redirected to a differently named article — check each (840)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -387,6 +387,9 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-398` **Estado da India** → [Portuguese India](https://en.wikipedia.org/wiki/Portuguese_India) (from `Estado da India`)
 - `in-431` **Abu'l-Fazl** → [Abul Fazl](https://en.wikipedia.org/wiki/Abul_Fazl) (from `Abu'l-Fazl`)
 - `in-444` **Jahangirnama** → [Tuzk-e-Jahangiri](https://en.wikipedia.org/wiki/Tuzk-e-Jahangiri) (from `Jahangirnama`)
+- `in-466` **Maratha War of Independence** → [Deccan wars](https://en.wikipedia.org/wiki/Deccan_wars) (from `Maratha War of Independence`)
+- `in-471` **Umara** → [Emir](https://en.wikipedia.org/wiki/Emir) (from `Umara`)
+- `in-473` **Mughal economy** → [Economy of the Mughal Empire](https://en.wikipedia.org/wiki/Economy_of_the_Mughal_Empire) (from `Mughal economy`)
 - `jp-009` **pit dwelling** → [Pit-house](https://en.wikipedia.org/wiki/Pit-house) (from `Pit dwelling`)
 - `jp-014` **azuki bean** → [Adzuki bean](https://en.wikipedia.org/wiki/Adzuki_bean) (from `Azuki bean`)
 - `jp-020` **Late Jōmon** → [Jōmon period](https://en.wikipedia.org/wiki/J%C5%8Dmon_period) (from `Late Jōmon`)
@@ -1379,7 +1382,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (965)
+## No article found (972)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1954,6 +1957,13 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `in-454` **Shah Jahan's Deccan campaigns** — search suggests `Ahmad Shah Durrani`, `Shah Jahan`, `Bahadur Shah I`, `Kandahari Begum`, `Nur Jahan`
 - `in-459` **Aurangzeb's religious policy** — search suggests `Demographics of India`, `Aurangzeb`, `Aurangzeb: The Man and the Myth`, `Guru Tegh Bahadur`, `Religious policy of the Mughals after Akbar`
 - `in-460` **Reimposition of the jizya** — search suggests `Aurangzeb: The Man and the Myth`, `Farrukhsiyar`, `Aurangzeb`, `Gokula Jat`, `Religious policy of the Mughals after Akbar`
+- `in-461` **Aurangzeb's Deccan wars** — search suggests `Deccan wars`, `Bibi Ka Maqbara`, `Execution of Sambhaji`, `Aurangzeb`, `Nizam of Hyderabad`
+- `in-463` **Coronation of Shivaji** — search suggests `Shivaji`, `Raja Shivaji (film)`, `Bhonsle (clan)`, `Gaga Bhatt`, `Bhonsle dynasty`
+- `in-468` **Execution of Guru Tegh Bahadur** — search suggests `Guru Tegh Bahadur`, `Guru Gobind Singh`, `Anandpur Sahib`, `Banda Singh Bahadur`, `Mata Gujri`
+- `in-470` **Satnami revolt** — search suggests `Satnampanth`, `Guru Balakdas`, `Sadh`, `Aurangzeb`, `Akhara`
+- `in-474` **Death of Aurangzeb** — search suggests `Aurangzeb`, `Deccan wars`, `Execution of Sambhaji`, `Bahadur Shah I`, `Guru Tegh Bahadur`
+- `in-476` **Later Mughals** — search suggests `Mughal Empire`, `Mughal–Portuguese conflicts`, `Nader Shah's invasion of India`, `Mughal dynasty`, `List of battles involving the Mughal Empire`
+- `in-480` **Nader Shah's sack of Delhi** — search suggests `Nader Shah's invasion of India`, `Ahmad Shah Durrani`, `Muhammad Shah`, `Campaigns of Nader Shah`, `Nader Shah's Central Asian campaign`
 - `jp-004` **dual structure model** — search suggests `Tesla Cybertruck`, `Phoenix Wright: Ace Attorney – Dual Destinies`, `PlayStation 2 models`, `Toyota Corolla (E140)`, `Large language model`
 - `jp-007` **Odai Yamamoto I** — search suggests `Ōdai Yamamoto I Site`, `List of Japanese actors`, `Japanese Paleolithic`, `Jōmon pottery`, `Index of Japan-related articles (Y–Z)`
 - `jp-008` **Incipient Jōmon** — search suggests `Jōmon pottery`, `Jōmon period`, `Jōmon people`, `Japanese lacquerware`, `Japanese Paleolithic`

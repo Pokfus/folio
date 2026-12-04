@@ -13791,7 +13791,21 @@ window.GLOSSARY = {
 "Peacock_Throne": "",
 "Mughal_architecture": "",
 "Deccan_famine_of_1630–1632": "",
-"Dara_Shikoh": ""
+"Dara_Shikoh": "",
+"Shivaji": "",
+"Ganimi_Kava": "",
+"Sambhaji": "",
+"Deccan_wars": "",
+"Miri_Piri": "",
+"Guru_Tegh_Bahadur": "",
+"Guru_Gobind_Singh": "",
+"Jagirdari_crisis": "",
+"Economy_of_the_Mughal_Empire": "",
+"Decline_of_the_Mughal_Empire": "",
+"Battle_of_Jajau": "",
+"Sayyid_brothers": "",
+"Battle_of_Karnal": "",
+"Nader_Shah's_invasion_of_India": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20486,7 +20500,16 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Peacock_Throne": "c. 1635–1739",
 "Mughal_architecture": "16th–18th centuries",
 "Deccan_famine_of_1630–1632": "1630–1632",
-"Dara_Shikoh": "1615–1659"
+"Dara_Shikoh": "1615–1659",
+"Shivaji": "1627 or 1630 – 1680",
+"Sambhaji": "1657–1689",
+"Deccan_wars": "1681–1707",
+"Guru_Tegh_Bahadur": "Guru 1664–1675",
+"Guru_Gobind_Singh": "1666–1708",
+"Battle_of_Jajau": "18 June 1707",
+"Sayyid_brothers": "1713–1720",
+"Battle_of_Karnal": "24 February 1739",
+"Nader_Shah's_invasion_of_India": "1738–1739"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29691,7 +29714,20 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Peacock_Throne": ["Peacock Throne","Takht-i-Taus","Takht-e Tavus","Takht-i-Tavus"],
 "Mughal_architecture": ["Mughal architecture","Mughul architecture","Mughal architecture under Shah Jahan","Indo-Persian architecture"],
 "Deccan_famine_of_1630–1632": ["Deccan famine of 1630–1632","Deccan famine","Gujarat famine of 1630","famine of 1630–31","Satiasio Kal"],
-"Dara_Shikoh": ["Dara Shikoh","Dara Shukoh","Dara Shikuh","Dara"]
+"Dara_Shikoh": ["Dara Shikoh","Dara Shukoh","Dara Shikuh","Dara"],
+"Shivaji": ["Sivaji","Shivaji Bhonsle","Chhatrapati Shivaji"],
+"Ganimi_Kava": ["Ganimi kava","ganimi kava"],
+"Sambhaji": ["Sambhaji Bhonsle","Sambha","Shambhuji"],
+"Deccan_wars": ["Aurangzeb's Deccan wars","Maratha War of Independence"],
+"Miri_Piri": ["Miri piri","miri-piri"],
+"Guru_Tegh_Bahadur": ["Tegh Bahadur","Execution of Guru Tegh Bahadur"],
+"Guru_Gobind_Singh": ["Gobind Singh","Guru Gobind Rai"],
+"Jagirdari_crisis": ["Jagirdari crisis","jagirdari crisis"],
+"Economy_of_the_Mughal_Empire": ["Mughal economy"],
+"Decline_of_the_Mughal_Empire": ["Mughal decline","decline of the Mughals"],
+"Battle_of_Jajau": ["Jajau"],
+"Sayyid_brothers": ["Sayyid Brothers"],
+"Nader_Shah's_invasion_of_India": ["Nader Shah's sack of Delhi","Nadir Shah's invasion of India"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -43758,7 +43794,21 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Peacock_Throne": ["artefact","art","history","mughal empire","india"],
 "Mughal_architecture": ["architecture","art","history","mughal empire","india"],
 "Deccan_famine_of_1630–1632": ["event","economy","history","mughal empire","india"],
-"Dara_Shikoh": ["person","religion","politics","mughal empire","india"]
+"Dara_Shikoh": ["person","religion","politics","mughal empire","india"],
+"Shivaji": ["person","ruler","history","india","marathas"],
+"Ganimi_Kava": ["concept","warfare","history","india","marathas"],
+"Sambhaji": ["person","ruler","history","india","marathas"],
+"Deccan_wars": ["war","history","india","mughals","marathas"],
+"Miri_Piri": ["concept","religion","sikhism","history","india"],
+"Guru_Tegh_Bahadur": ["person","religion","sikhism","history","india"],
+"Guru_Gobind_Singh": ["person","religion","sikhism","history","india"],
+"Jagirdari_crisis": ["concept","history","india","mughals","revenue"],
+"Economy_of_the_Mughal_Empire": ["concept","economy","history","india","mughals"],
+"Decline_of_the_Mughal_Empire": ["concept","history","india","mughals","decline"],
+"Battle_of_Jajau": ["battle","history","india","mughals","succession"],
+"Sayyid_brothers": ["person","history","india","mughals","nobility"],
+"Battle_of_Karnal": ["battle","history","india","persia","mughals"],
+"Nader_Shah's_invasion_of_India": ["war","history","india","persia","mughals"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
