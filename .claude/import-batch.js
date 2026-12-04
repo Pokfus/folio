@@ -46,7 +46,8 @@ const run = (script, args) => {
   const r = spawnSync(process.execPath, [path.join(HERE, script), ...args], { encoding: "utf8" });
   return { ok: r.status === 0, out: ((r.stdout || "") + (r.stderr || "")).trim() };
 };
-const errOf = (out) => (out.split("\n").filter((l) => /ERROR/.test(l)).join("\n") || out.split("\n").slice(-5).join("\n"));
+// an ERROR line and the indented lines under it (add-card.js lists the audit rules a card breaks one per line)
+const errOf = (out) => { let on = false; const k = out.split("\n").filter((l) => (on = /ERROR/.test(l) || (on && /^\s{5,}\S/.test(l)))); return k.join("\n") || out.split("\n").slice(-5).join("\n"); };
 
 /* ---- 1. glossary ---- */
 global.window = {};
