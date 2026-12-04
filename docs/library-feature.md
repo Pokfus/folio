@@ -1448,6 +1448,15 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   measure. Figs. 72–76 follow one paragraph (the block of four steps back past an empty line the chapter repeats);
   Fig. 63 stands where the transcription splits a printed paragraph mid-sentence, Fig. 71 in one it holds as a loose
   paragraph and a bare run — both measured on the printed paragraph. Labels and captions are the printed ones.
+  *Personal Memoirs of U. S. Grant* (Dec 2026; 45 pictures — all 43 maps of the Webster first edition, 1885–86, and
+  the etchings of Grant's birthplace and of McLean's house). The Commons files are crops from the Internet Archive scans
+  of that edition (`personalmemoirsof01gran`, `personalmemoirso02gran_1`), so Gutenberg's own copies are passed over.
+  Every map is a full page between two pages of text that runs on across it; the break was found in this text from the
+  scan's hOCR page index (the last 40 letters before the map) and each picture goes to the nearer end of that paragraph
+  — usually a paragraph from where Gutenberg puts its copy. Left out: the two frontispiece portraits (the table can only
+  put a picture AFTER a paragraph, and a frontispiece precedes the text), the facsimiles and the cover medallions. Map
+  titles are lettered inside the frames, several maps carry none, so label and caption are empty; the two engravings
+  carry their printed caption line. No `pageWidth`.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.

@@ -20277,6 +20277,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 1, label: "Volume I", note: "The Preface and chapters I–XXXIX — boyhood, West Point, the Mexican War, Fort Donelson, Shiloh, Vicksburg" },
         { n: 2, label: "Volume II", note: "Chapters XL–LXX, the Conclusion and the Appendix — Chattanooga, the Virginia campaign of 1864, Appomattox" },
       ],
+      /* 43 maps and two engravings of the first edition, back where the scans set them (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
     },
     {
       id: "fdr-fireside-chats-speeches",

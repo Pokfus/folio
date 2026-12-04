@@ -29857,7 +29857,9 @@ const BOOKS = {
        ---------- WHAT IS TAKEN ----------
        The Preface, the seventy chapters, the Conclusion and the Appendix (Grant's report of 22 July 1865 to the
        Secretary of War), which close Volume II. Left out: the contents, the list of maps and illustrations, the maps
-       and pictures themselves, and the "ORGANIZATION CHARTS—UNION AND CONFEDERATE" the transcriber appended under
+       and pictures themselves (Gutenberg's are not taken; 43 maps and two etchings are put back beside the text, from
+       Commons crops of the 1885–86 scans: .claude/book-figures.json, docs/library-feature.md "A book's own pictures"),
+       and the "ORGANIZATION CHARTS—UNION AND CONFEDERATE" the transcriber appended under
        the head "FOOTNOTE", which are marked "[COMPILED.]" and are not in Grant's volumes. See `grantPrep`. */
     rights:
       "Public domain. Ulysses S. Grant died in 1885, and Charles L. Webster & Company published the Personal Memoirs " +
@@ -29906,10 +29908,12 @@ const BOOKS = {
         "It is given in its own order: the Preface, the seventy chapters, the Conclusion and the Appendix — Grant's " +
         "official report of 22 July 1865 on the operations of the armies in 1864–65 — so a tab's number runs one " +
         "ahead of the chapter's, whose Roman numeral opens each title; the two volumes are the two parts. The " +
-        "bracketed notes inside some chapters are the book's own, and so are the two tables of losses. Not " +
-        "included: the title pages, the contents, the list of maps and illustrations, the maps, portraits and " +
-        "pictures themselves, so where the text refers to a map there is none to see, and the organisation charts " +
-        "the transcriber appended, which are not in Grant's volumes. Where the transcription runs a long line of " +
+        "bracketed notes inside some chapters are the book's own, and so are the two tables of losses. Every one " +
+        "of the volumes' forty-three maps is here, with the etchings of Grant's birthplace and of McLean's house at " +
+        "Appomattox, each where the first edition sets it, from scans of that edition on Wikimedia Commons; the " +
+        "maps' titles are lettered on them. Not included: the title pages, the contents, the list of maps and " +
+        "illustrations, the two frontispiece portraits, the facsimiles of letters and of the terms of surrender, " +
+        "and the organisation charts the transcriber appended, which are not in Grant's volumes. Where the transcription runs a long line of " +
         "asterisks to mark an omission in a quoted order or letter, it is set here as five.",
     ],
     chapterWord: "Section",
