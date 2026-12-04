@@ -14105,7 +14105,10 @@ window.GLOSSARY = {
 "Constituent_Assembly_of_India": "",
 "Constitution_of_India": "",
 "Directive_Principles_in_India": "",
-"Federalism_in_India": ""
+"Federalism_in_India": "",
+"Crocodilopolis": "",
+"Ministry_of_Tourism_and_Antiquities": "",
+"Phoenix_(mythology)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -30506,7 +30509,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Constituent_Assembly_of_India": ["Indian Constituent Assembly"],
 "Constitution_of_India": ["Indian Constitution"],
 "Directive_Principles_in_India": ["Directive Principles of State Policy","Directive Principles","DPSP"],
-"Federalism_in_India": ["Indian federalism","Federal system of India"]
+"Federalism_in_India": ["Indian federalism","Federal system of India"],
+"Phoenix_(mythology)": ["phoenix"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -30797,7 +30801,8 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Great_Calcutta_Killings": true,
 "1946_Cabinet_Mission_to_India": true,
 "Interim_Government_of_India": true,
-"Independence_Day_(India)": true
+"Independence_Day_(India)": true,
+"Phoenix_(mythology)": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -44906,7 +44911,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Constituent_Assembly_of_India": ["institution","politics","law","india"],
 "Constitution_of_India": ["text","law","politics","india"],
 "Directive_Principles_in_India": ["concept","law","politics","india"],
-"Federalism_in_India": ["concept","law","politics","india"]
+"Federalism_in_India": ["concept","law","politics","india"],
+"Crocodilopolis": ["place","city","egypt","faiyum","religion"],
+"Ministry_of_Tourism_and_Antiquities": ["institution","government","egypt","archaeology","tourism"],
+"Phoenix_(mythology)": ["creature","mythology","religion","greece","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

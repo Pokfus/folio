@@ -35,13 +35,14 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1564", released: "2026-12-04T16:02Z" };
+window.FOLIO_VERSION = { v: "1.1566", released: "2026-12-04T16:12Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-04",
     t: "Five books join the Library; 400 new Korea and India cards",
     items: [
+      "Study progress now <b>syncs the moment a session ends</b>, and a device that synced late merges its study with your others instead of losing it.",
       "The Atlas has a new look: past states in five colours with dark borders, new map lettering, and a bold <b>poster</b> name for the state you select.",
       "Procopius's <b>History of the Wars</b> joins the Library: Justinian's wars with Persia, the Vandals and the Goths, in Dewing's Loeb translation with his notes.",
       "Anna Komnene's <b>Alexiad</b> joins the Library in Elizabeth Dawes's 1928 translation, checked word by word against a second transcription.",
@@ -63,8 +64,10 @@ window.CHANGELOG = [
       "Card and glossary maps now <b>shade an island, lake, sea, mountain range or region</b> by its outline instead of marking it with a dot.",
       "The card editor shows each dating row's source citations and lets an editor change them.",
       "Sizes written with × (as in 30 × 20 metres) now follow your choice of metric or imperial units.",
-      "<b>Six World History cards</b> and one China card corrected: dates, pictures, places, glossary links and Background sentences.",
-      "<b>10 new glossary terms</b> and <b>4 terms revised</b>, from Sun Tzu to the Baltic states.",
+      "<b>11 World History cards</b>, six Ancient Egypt cards and one China card corrected: dates, pictures, places, glossary links and Background sentences.",
+      "<b>13 new glossary terms</b> and <b>4 terms revised</b>, from Sun Tzu to the Baltic states.",
+      "A card's map now shades only <b>that card's own area</b>; other cards' islands, deserts and regions show by their name alone.",
+      "The atomic bombs are no longer named as places on the map or in Find it: their cards mark Hiroshima and Nagasaki.",
     ],
   },
   {
