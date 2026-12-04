@@ -14300,7 +14300,17 @@ window.GLOSSARY = {
 "MESSENGER": "",
 "Meteoroid": "",
 "Oort_cloud": "",
-"Pluto": ""
+"Pluto": "",
+"Department_of_Physiology_(Institute_of_Experimental_Medicine)": "",
+"Edwin_B._Twitmyer": "",
+"Institute_of_Experimental_Medicine": "",
+"International_Medical_Congress": "",
+"Irrelevant_conclusion": "",
+"Isaac_Watts": "",
+"Logick": "",
+"Melissus_of_Samos": "",
+"Port-Royal_Logic": "",
+"Sophism": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21255,7 +21265,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Peter_Mundy": "c. 1596–1667",
 "Sŏ_Hŭi": "942–998",
 "BepiColombo": "2018–",
-"MESSENGER": "2004–2015"
+"MESSENGER": "2004–2015",
+"Edwin_B._Twitmyer": "1873–1943",
+"International_Medical_Congress": "1867–1913",
+"Isaac_Watts": "1674–1748",
+"Logick": "1724",
+"Melissus_of_Samos": "fl. 444–440 BCE",
+"Port-Royal_Logic": "1662"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -30918,7 +30934,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Neptune_(planet)": ["Neptune"],
 "Kuiper_belt": ["Kuiper Belt"],
 "Meteoroid": ["meteoroids"],
-"Oort_cloud": ["Oort Cloud"]
+"Oort_cloud": ["Oort Cloud"],
+"Department_of_Physiology_(Institute_of_Experimental_Medicine)": ["Department of Physiology"],
+"Edwin_B._Twitmyer": ["Edwin Twitmyer","Twitmyer"],
+"Irrelevant_conclusion": ["ignoratio elenchi"],
+"Melissus_of_Samos": ["Melissus"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -45523,7 +45543,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "MESSENGER": ["spacecraft","science","astronomy","mercury"],
 "Meteoroid": ["object","science","astronomy","solar system"],
 "Oort_cloud": ["object","science","astronomy","solar system"],
-"Pluto": ["object","science","astronomy","solar system","dwarf planets"]
+"Pluto": ["object","science","astronomy","solar system","dwarf planets"],
+"Department_of_Physiology_(Institute_of_Experimental_Medicine)": ["institution","science","medicine","psychology","russia"],
+"Edwin_B._Twitmyer": ["person","psychology","science","history","united states"],
+"Institute_of_Experimental_Medicine": ["institution","science","medicine","history","russia"],
+"International_Medical_Congress": ["event","medicine","science","history"],
+"Irrelevant_conclusion": ["philosophy","logic","fallacies"],
+"Isaac_Watts": ["person","religion","literature","philosophy","england"],
+"Logick": ["philosophy","logic","fallacies","literature","england"],
+"Melissus_of_Samos": ["person","philosophy","greece","military"],
+"Port-Royal_Logic": ["philosophy","logic","fallacies","literature","france"],
+"Sophism": ["philosophy","logic","fallacies"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
