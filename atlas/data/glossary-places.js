@@ -5,7 +5,7 @@
    centre, the registry kind ("coord" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8a5fa533b35411f1","counts":{"terms":1778,"points":1541,"countries":237,"windows":2606,"faces":446,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0c391b4911ce4447","counts":{"terms":1779,"points":1542,"countries":237,"windows":2609,"faces":446,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1485,6 +1485,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8a5fa533b35411f1","counts":
 "Sulawesi":"reg:1159103785",
 "Sun_Belt":"pl:q1058501",
 "Sungir":"pl:q1779534",
+"Surat":"city:1159151435",
 "Suriname":"adm0:sur",
 "Susa":"pl:q180773",
 "Suva":"city:1159150917",
@@ -2654,6 +2655,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8a5fa533b35411f1","counts":
 "Heungnyunsa":[129.207,35.828,"coord",0,0,0],
 "Hexi_Corridor":[98.845,40.473,"region",0,0,0],
 "Hierakonpolis":[32.779,25.097,"site",0,0,0],
+"Hill_station":[77.172,31.103,"coord",0,0,0],
 "Himalayas":[89.984,28.037,"range",0,0,0],
 "Hindu_Kush":[73.702,35.864,"range",0,0,0],
 "Hine-no-shō":[135.328,34.407,"coord",0,0,0],
@@ -3617,6 +3619,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8a5fa533b35411f1","counts":
 "Pungnaptoseong":[127.116,37.53,"coord",0,0,0],
 "Punjab":[75.512,30.721,"admin1","adm1:ind:in-pb",0,23.17],
 "Punjab,_India":[75.512,30.721,"admin1","adm1:ind:in-pb",0,23.17],
+"Punjab_Canal_Colonies":[73.091,31.417,"coord",0,0,0],
 "Puticuli":[12.497,41.896,"coord",0,0,0],
 "Putorana_Plateau":[94.158,69.047,"coord",0,0,0],
 "Putrajaya":[101.69,2.93,"city",0,0,0],
@@ -3951,6 +3954,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8a5fa533b35411f1","counts":
 "Sumer":[45.26,32.277,"polity","pol:sumer",-2500,9.64],
 "Sun_Belt":[-100,32,"region",0,0,0],
 "Sungir":[40.509,56.176,"site",0,0,0],
+"Surat":[72.838,21.202,"city",0,0,0],
 "Suriname":[-55.91,4.14,"country","adm0:sur",0,16.39],
 "Susa":[48.256,32.189,"site",0,0,0],
 "Suva":[178.442,-18.133,"capital",0,0,0],

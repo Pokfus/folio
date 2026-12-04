@@ -886,111 +886,111 @@ description that must not be written from one tradition's usage alone.
 ### The East India Company — `in-company`
 
     in-501  East India Company
-    in-502  The founding of the East India Company
-    in-503  Surat and the first factories
-    in-504  Madras, Bombay and Calcutta
-    in-505  The Company and the Mughal court
-    in-506  The Anglo-French rivalry in India
+    in-502  James Lancaster
+    in-503  Surat
+    in-504  Presidency towns
+    in-505  Child's War
+    in-506  French East India Company
     in-507  Joseph François Dupleix
     in-508  Carnatic Wars
     in-509  Robert Clive
     in-510  Battle of Plassey
     in-511  Siraj ud-Daulah
     in-512  Battle of Buxar
-    in-513  The grant of the diwani
-    in-514  The dual government of Bengal
+    in-513  Treaty of Allahabad
+    in-514  Dual government
     in-515  Bengal famine of 1770
-    in-516  Regulating Act 1773
+    in-516  Regulating Act of 1773
     in-517  Warren Hastings
-    in-518  The impeachment of Warren Hastings
-    in-519  Pitt's India Act
+    in-518  Impeachment of Warren Hastings
+    in-519  Pitt’s India Act
     in-520  Charles Cornwallis
     in-521  Permanent Settlement
-    in-522  The ryotwari and mahalwari settlements
+    in-522  Ryotwari system
     in-523  Anglo-Mysore Wars
     in-524  Siege of Seringapatam
     in-525  Anglo-Maratha Wars
     in-526  Subsidiary alliance
     in-527  Richard Wellesley
     in-528  Doctrine of lapse
-    in-529  The annexation of Awadh
+    in-529  Wajid Ali Shah
     in-530  Anglo-Sikh Wars
-    in-531  The annexation of Punjab
-    in-532  The Company army and the sepoys
-    in-533  The Company's revenue state
-    in-534  Company rule and Indian merchants
+    in-531  Punjab Province
+    in-532  Sepoy
+    in-533  District collector
+    in-534  Dwarkanath Tagore
     in-535  Charter Act of 1813
     in-536  Charter Act of 1833
-    in-537  The end of the Company's monopoly
+    in-537  Jardine Matheson
     in-538  Anglo-Burmese Wars
-    in-539  The Company's Indian empire in 1856
-    in-540  How the Company conquered India
+    in-539  Company Raj
+    in-540  Presidency armies
 
 ### The Raj — `in-raj`
 
     in-541  Indian Rebellion of 1857
-    in-542  The greased cartridges
+    in-542  Enfield rifle
     in-543  Mangal Pandey
-    in-544  The siege of Delhi
+    in-544  Siege of Delhi
     in-545  Bahadur Shah Zafar
-    in-546  The siege of Lucknow
+    in-546  Siege of Lucknow
     in-547  Rani of Jhansi
     in-548  Tantia Tope
-    in-549  The suppression of the rebellion
-    in-550  Interpreting 1857
+    in-549  Blowing from a gun
+    in-550  Indian War of Independence
     in-551  Government of India Act 1858
     in-552  British Raj
     in-553  Viceroy of India
     in-554  Indian Civil Service
     in-555  Princely state
-    in-556  The Indian Army after 1857
+    in-556  British Indian Army
     in-557  Martial race
-    in-558  Indian railways under the Raj
-    in-559  The telegraph and the post in India
+    in-558  Indian railways
+    in-559  Indian Post Office
     in-560  Census of India
-    in-561  Colonial law and the Indian codes
-    in-562  English education in India
-    in-563  Macaulay's Minute on Indian Education
-    in-564  The Indian universities
-    in-565  The Indian press under the Raj
+    in-561  Indian Penal Code
+    in-562  Wood's despatch
+    in-563  Macaulay's Minute
+    in-564  University of Calcutta
+    in-565  Vernacular Press Act
     in-566  Lord Curzon
     in-567  Delhi Durbar
-    in-568  The late Victorian famines in India
-    in-569  Famine policy and its critics
-    in-570  Indian indenture
-    in-571  The Indian diaspora
-    in-572  Indian soldiers in Britain's wars
-    in-573  India in the First World War
-    in-574  India in the Second World War
+    in-568  Great Famine of 1876–1878
+    in-569  Indian Famine Codes
+    in-570  Indian indenture system
+    in-571  Indian diaspora
+    in-572  British expedition to Abyssinia
+    in-573  Indian Army in the First World War
+    in-574  Indian Army in the Second World War
     in-575  Bengal famine of 1943
 
 ### Colonial rule and its consequences — `in-colonial-impact`
 
-    in-576  The economic impact of colonial rule on India
+    in-576  Great Divergence
     in-577  Drain of wealth
     in-578  Dadabhai Naoroji
-    in-579  Deindustrialisation in colonial India
-    in-580  The Indian handloom weavers
-    in-581  The Lancashire trade and Indian cloth
-    in-582  Plantation agriculture in India
-    in-583  Indigo and the indigo revolt
-    in-584  Opium and the China trade
-    in-585  The commercialisation of Indian agriculture
-    in-586  Rural indebtedness in colonial India
-    in-587  Indian industry under the Raj
-    in-588  The Tata enterprises
-    in-589  Colonial urbanisation in India
-    in-590  Public health and epidemics in colonial India
-    in-591  The plague of 1896 and its policing
-    in-592  Colonial forestry in India
+    in-579  Deindustrialisation
+    in-580  Dhaka muslin
+    in-581  Calico Acts
+    in-582  Assam tea
+    in-583  Indigo revolt
+    in-584  Opium Wars
+    in-585  Punjab Canal Colonies
+    in-586  Deccan Riots
+    in-587  Bombay Spinning and Weaving Company
+    in-588  Tata Iron and Steel Company
+    in-589  hill station
+    in-590  First cholera pandemic
+    in-591  Epidemic Diseases Act
+    in-592  Indian Forest Act
     in-593  Great Trigonometrical Survey
-    in-594  Orientalism and Indology
+    in-594  Indology
     in-595  Asiatic Society
-    in-596  Colonial ethnography and the making of caste categories
+    in-596  Herbert Hope Risley
     in-597  Criminal Tribes Act
-    in-598  Personal law in colonial India
-    in-599  Sati and its abolition
-    in-600  Widow remarriage and social reform legislation
+    in-598  Anglo-Hindu law
+    in-599  Sati
+    in-600  Hindu Widows' Remarriage Act
     in-601  The Age of Consent Act
     in-602  Christian missionaries in colonial India
     in-603  Colonial architecture in India

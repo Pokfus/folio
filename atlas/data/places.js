@@ -8,7 +8,7 @@
    FOLDS ON WIKIDATA'S OWN WORD (Phase 2c, Task 0a, owner's decision of 2026-10-12): a period settlement folds into a modern one on
    P1366 replaced by, P1365 replaces, a shared Wikipedia article, or P460 "said to be the same as" — and P460 counts only when the
    two items are under 25 km apart and in the same kind family (both settlements). Never on distance alone. */
-window.ATLAS_PLACES = {"format":1,"generated":"2026-11-28","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki"],"counts":{"city":134,"town":187,"sea":1,"strait":3,"gulf":8,"lake":12,"river":41,"island":35,"island-group":6,"range":21,"region":169,"site":540,"mountain":47,"cape":3,"hill":13},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
+window.ATLAS_PLACES = {"format":1,"generated":"2026-11-28","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki"],"counts":{"city":135,"town":189,"sea":1,"strait":3,"gulf":8,"lake":12,"river":41,"island":35,"island-group":6,"range":21,"region":169,"site":542,"mountain":47,"cape":3,"hill":13},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
 ["pl:q380096","Adwa","city",0,380096,0,[38.9,14.1667],0,1],
 ["pl:q324293","Anyang","city",0,324293,0,[114.3461,36.0956],0,1],
 ["pl:q2749","Augsburg","city",0,2749,0,[10.8978,48.3689],0,1],
@@ -58,6 +58,7 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-11-28","generator":"folio at
 ["pl:q515573","Hanzhong","city",0,515573,0,[107.026,33.0794],0,1],
 ["pl:q30970","Jamestown, Saint Helena","city",0,30970,0,[-5.7179,-15.9251],
 ["Jamestown"],1],
+["pl:q242995","Jhansi","city",0,242995,0,[78.5696,25.4486],0,1],
 ["pl:q34405","Jingdezhen","city",0,34405,0,[117.2036,29.2942],0,1],
 ["pl:q71247","Jingzhou","city",0,71247,0,[112.2361,30.3244],0,1],
 ["pl:q216077","Jiujiang","city",0,216077,0,[116.0021,29.7048],0,1],
@@ -197,6 +198,7 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-11-28","generator":"folio at
 ["pl:q662563","Auschwitz I","town",0,662563,0,[19.2031,50.0276],
 ["Auschwitz I concentration camp"],1],
 ["pl:q170482","Avarua","town",0,170482,0,[-159.771,-21.207],0,1],
+["pl:q709298","Barrackpore","town",0,709298,0,[88.3776,22.7642],0,1],
 ["pl:q375935","Berber, Sudan","town",0,375935,0,[33.9944,18.0153],
 ["Berber"],1],
 ["pl:q7332","Bergen-Belsen concentration camp","town",0,7332,0,[9.9071,52.7589],0,1],
@@ -366,6 +368,7 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-11-28","generator":"folio at
 ["pl:q15709786","Sellasia","town",0,15709786,0,[22.4167,37.1675],0,1],
 ["pl:q3242297","Shahjahanabad","town",0,3242297,0,[77.23,28.66],0,1],
 ["pl:q838542","Shaoshan","town",0,838542,0,[112.48,27.91],0,1],
+["pl:q2036966","Shivpuri","town",0,2036966,0,[77.65,25.4333],0,1],
 ["pl:q201970","Shrewsbury","town",0,201970,0,[-2.7544,52.7081],0,1],
 ["pl:q3392954","Sindos","town",0,3392954,0,[22.8056,40.6706],0,1],
 ["pl:q2297905","Soho, West Midlands","town",0,2297905,0,[-1.9288,52.4991],
@@ -823,6 +826,7 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-11-28","generator":"folio at
 ["pl:q1071570","Basilica of Sant'Ambrogio","site","building",1071570,0,[9.1758,45.4625],0,1],
 ["pl:q836108","Baths of Diocletian","site","site",836108,0,[12.4983,41.9028],0,1],
 ["pl:q154182","Battle of Berlin","site","battle",154182,0,[13.3761,52.5186],0,1],
+["pl:q2355467","Battle of Buxar","site","battle",2355467,0,[83.9833,25.5667],0,1],
 ["pl:q2038907","Battle of Wuhan","site","battle",2038907,0,[114.267,30.5667],0,1],
 ["pl:q1357977","Battle of the Caudine Forks","site","battle",1357977,0,[14.5333,41.15],
 ["Caudine Forks"],1],
@@ -1250,6 +1254,7 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-11-28","generator":"folio at
 ["pl:q2121357","Qafzeh Cave","site","cave",2121357,0,[35.318,32.6885],0,1],
 ["pl:q950653","Qianling Mausoleum","site","site",950653,0,[108.2147,34.5692],0,1],
 ["pl:q935454","Qift","site","site",935454,0,[32.8167,26],0,1],
+["pl:q45957","Red Fort","site","building",45957,0,[77.2403,28.6558],0,1],
 ["pl:q7306648","Reed Flute Cave","site","cave",7306648,0,[110.2756,25.3044],0,1],
 ["pl:q3429952","Rhegion","site","site",3429952,0,[15.6439,38.1093],
 ["Rhegium"]],

@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-04T01:51Z",
+ "generated": "2026-12-04T04:07Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9240,
-  "redirect-broader": 860,
-  "redirect-variant": 498,
+  "ok": 9314,
+  "redirect-broader": 877,
+  "redirect-variant": 501,
   "section-redirect": 201,
-  "disambiguation": 152,
-  "none": 1009,
+  "disambiguation": 154,
+  "none": 1013,
   "disambig-resolved": 108,
   "list-page": 5,
   "search-match": 10,
@@ -94395,6 +94395,763 @@
    "url": "https://en.wikipedia.org/wiki/Balaji_Baji_Rao",
    "via": "glossary",
    "status": "ok"
+  },
+  "in-511": {
+   "answer": "Siraj ud-Daulah",
+   "title": "Siraj-ud-Daulah",
+   "url": "https://en.wikipedia.org/wiki/Siraj-ud-Daulah",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Siraj ud-Daulah"
+  },
+  "in-512": {
+   "answer": "Battle of Buxar",
+   "title": "Battle of Buxar",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Buxar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-513": {
+   "answer": "Treaty of Allahabad",
+   "title": "Treaty of Allahabad",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Allahabad",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-514": {
+   "answer": "Dual government",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Government of India",
+    "Government of India Act 1919",
+    "Pitt's India Act",
+    "Overseas Citizenship of India",
+    "Tibetan dual system of government"
+   ]
+  },
+  "in-515": {
+   "answer": "Bengal famine of 1770",
+   "title": "Great Bengal famine of 1770",
+   "url": "https://en.wikipedia.org/wiki/Great_Bengal_famine_of_1770",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Bengal famine of 1770"
+  },
+  "in-516": {
+   "answer": "Regulating Act of 1773",
+   "title": "Regulating Act 1773",
+   "url": "https://en.wikipedia.org/wiki/Regulating_Act_1773",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Regulating Act of 1773"
+  },
+  "in-517": {
+   "answer": "Warren Hastings",
+   "title": "Warren Hastings",
+   "url": "https://en.wikipedia.org/wiki/Warren_Hastings",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-518": {
+   "answer": "Impeachment of Warren Hastings",
+   "title": "Impeachment of Warren Hastings",
+   "url": "https://en.wikipedia.org/wiki/Impeachment_of_Warren_Hastings",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-519": {
+   "answer": "Pitt’s India Act",
+   "title": "Pitt's India Act",
+   "url": "https://en.wikipedia.org/wiki/Pitt's_India_Act",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-520": {
+   "answer": "Charles Cornwallis",
+   "title": "Charles Cornwallis, 1st Marquess Cornwallis",
+   "url": "https://en.wikipedia.org/wiki/Charles_Cornwallis,_1st_Marquess_Cornwallis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-521": {
+   "answer": "Permanent Settlement",
+   "title": "Permanent Settlement",
+   "url": "https://en.wikipedia.org/wiki/Permanent_Settlement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-522": {
+   "answer": "Ryotwari system",
+   "title": "Ryotwari",
+   "url": "https://en.wikipedia.org/wiki/Ryotwari",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ryotwari system"
+  },
+  "in-523": {
+   "answer": "Anglo-Mysore Wars",
+   "title": "Anglo-Mysore wars",
+   "url": "https://en.wikipedia.org/wiki/Anglo-Mysore_wars",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-524": {
+   "answer": "Siege of Seringapatam",
+   "title": "Siege of Seringapatam (1799)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Seringapatam_(1799)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-525": {
+   "answer": "Anglo-Maratha Wars",
+   "title": "Anglo-Maratha Wars",
+   "url": "https://en.wikipedia.org/wiki/Anglo-Maratha_Wars",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Anglo-Maratha wars"
+  },
+  "in-526": {
+   "answer": "Subsidiary alliance",
+   "title": "Subsidiary alliance",
+   "url": "https://en.wikipedia.org/wiki/Subsidiary_alliance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-527": {
+   "answer": "Richard Wellesley",
+   "title": "Richard Wellesley, 1st Marquess Wellesley",
+   "url": "https://en.wikipedia.org/wiki/Richard_Wellesley,_1st_Marquess_Wellesley",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-528": {
+   "answer": "Doctrine of lapse",
+   "title": "Doctrine of lapse",
+   "url": "https://en.wikipedia.org/wiki/Doctrine_of_lapse",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-529": {
+   "answer": "Wajid Ali Shah",
+   "title": "Wajid Ali Shah",
+   "url": "https://en.wikipedia.org/wiki/Wajid_Ali_Shah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-530": {
+   "answer": "Anglo-Sikh Wars",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Anglo-Sikh war",
+   "suggestions": [
+    "First Anglo-Sikh War",
+    "Second Anglo-Sikh War"
+   ]
+  },
+  "in-551": {
+   "answer": "Government of India Act 1858",
+   "title": "Government of India Act 1858",
+   "url": "https://en.wikipedia.org/wiki/Government_of_India_Act_1858",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-552": {
+   "answer": "British Raj",
+   "title": "British Raj",
+   "url": "https://en.wikipedia.org/wiki/British_Raj",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-553": {
+   "answer": "Viceroy of India",
+   "title": "Governor-General of India",
+   "url": "https://en.wikipedia.org/wiki/Governor-General_of_India",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Viceroy of India"
+  },
+  "in-554": {
+   "answer": "Indian Civil Service",
+   "title": "Indian Civil Service",
+   "url": "https://en.wikipedia.org/wiki/Indian_Civil_Service",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-555": {
+   "answer": "Princely state",
+   "title": "Princely state",
+   "url": "https://en.wikipedia.org/wiki/Princely_state",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-556": {
+   "answer": "British Indian Army",
+   "title": "British Indian Army",
+   "url": "https://en.wikipedia.org/wiki/British_Indian_Army",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-557": {
+   "answer": "Martial race",
+   "title": "Martial race",
+   "url": "https://en.wikipedia.org/wiki/Martial_race",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-558": {
+   "answer": "Indian railways",
+   "title": "Indian Railways",
+   "url": "https://en.wikipedia.org/wiki/Indian_Railways",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-559": {
+   "answer": "Indian Post Office",
+   "title": "India Post",
+   "url": "https://en.wikipedia.org/wiki/India_Post",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Indian Post Office"
+  },
+  "in-560": {
+   "answer": "Census of India",
+   "title": "Census of India",
+   "url": "https://en.wikipedia.org/wiki/Census_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-501": {
+   "answer": "East India Company",
+   "title": "East India Company",
+   "url": "https://en.wikipedia.org/wiki/East_India_Company",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-502": {
+   "answer": "James Lancaster",
+   "title": "James Lancaster",
+   "url": "https://en.wikipedia.org/wiki/James_Lancaster",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-503": {
+   "answer": "Surat",
+   "title": "Surat",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-504": {
+   "answer": "Presidency towns",
+   "title": "Presidencies and provinces of British India",
+   "url": "https://en.wikipedia.org/wiki/Presidencies_and_provinces_of_British_India",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Presidency towns"
+  },
+  "in-505": {
+   "answer": "Child's War",
+   "title": "Anglo-Mughal war (1686–1690)",
+   "url": "https://en.wikipedia.org/wiki/Anglo-Mughal_war_(1686%E2%80%931690)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Child's War"
+  },
+  "in-506": {
+   "answer": "French East India Company",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Compagnie des Indes",
+   "suggestions": []
+  },
+  "in-507": {
+   "answer": "Joseph François Dupleix",
+   "title": "Joseph François Dupleix",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Fran%C3%A7ois_Dupleix",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-508": {
+   "answer": "Carnatic Wars",
+   "title": "Carnatic wars",
+   "url": "https://en.wikipedia.org/wiki/Carnatic_wars",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-509": {
+   "answer": "Robert Clive",
+   "title": "Robert Clive",
+   "url": "https://en.wikipedia.org/wiki/Robert_Clive",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-510": {
+   "answer": "Battle of Plassey",
+   "title": "Battle of Plassey",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Plassey",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-541": {
+   "answer": "Indian Rebellion of 1857",
+   "title": "Indian Rebellion of 1857",
+   "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-542": {
+   "answer": "Enfield rifle",
+   "title": "Pattern 1853 Enfield",
+   "url": "https://en.wikipedia.org/wiki/Pattern_1853_Enfield",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "in-543": {
+   "answer": "Mangal Pandey",
+   "title": "Mangal Pandey",
+   "url": "https://en.wikipedia.org/wiki/Mangal_Pandey",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-544": {
+   "answer": "Siege of Delhi",
+   "title": "Siege of Delhi (1857)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Delhi_(1857)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-545": {
+   "answer": "Bahadur Shah Zafar",
+   "title": "Bahadur Shah Zafar",
+   "url": "https://en.wikipedia.org/wiki/Bahadur_Shah_Zafar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-546": {
+   "answer": "Siege of Lucknow",
+   "title": "Siege of Lucknow",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Lucknow",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-547": {
+   "answer": "Rani of Jhansi",
+   "title": "Lakshmibai, Rani of Jhansi",
+   "url": "https://en.wikipedia.org/wiki/Lakshmibai,_Rani_of_Jhansi",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Rani of Jhansi"
+  },
+  "in-548": {
+   "answer": "Tantia Tope",
+   "title": "Tatya Tope",
+   "url": "https://en.wikipedia.org/wiki/Tatya_Tope",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Tantia Tope"
+  },
+  "in-549": {
+   "answer": "Blowing from a gun",
+   "title": "Blowing from a gun",
+   "url": "https://en.wikipedia.org/wiki/Blowing_from_a_gun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-550": {
+   "answer": "Indian War of Independence",
+   "title": "The Indian War of Independence (book)",
+   "url": "https://en.wikipedia.org/wiki/The_Indian_War_of_Independence_(book)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-561": {
+   "answer": "Indian Penal Code",
+   "title": "Indian Penal Code",
+   "url": "https://en.wikipedia.org/wiki/Indian_Penal_Code",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-562": {
+   "answer": "Wood's despatch",
+   "title": "Wood's despatch",
+   "url": "https://en.wikipedia.org/wiki/Wood's_despatch",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-563": {
+   "answer": "Macaulay's Minute",
+   "title": "English Education Act, 1835",
+   "url": "https://en.wikipedia.org/wiki/English_Education_Act,_1835",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "in-564": {
+   "answer": "University of Calcutta",
+   "title": "University of Calcutta",
+   "url": "https://en.wikipedia.org/wiki/University_of_Calcutta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-565": {
+   "answer": "Vernacular Press Act",
+   "title": "Vernacular Press Act, 1878",
+   "url": "https://en.wikipedia.org/wiki/Vernacular_Press_Act,_1878",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-566": {
+   "answer": "Lord Curzon",
+   "title": "George Curzon, 1st Marquess Curzon of Kedleston",
+   "url": "https://en.wikipedia.org/wiki/George_Curzon,_1st_Marquess_Curzon_of_Kedleston",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Lord Curzon"
+  },
+  "in-567": {
+   "answer": "Delhi Durbar",
+   "title": "Delhi Durbar",
+   "url": "https://en.wikipedia.org/wiki/Delhi_Durbar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-568": {
+   "answer": "Great Famine of 1876–1878",
+   "title": "Great Famine of 1876–1878",
+   "url": "https://en.wikipedia.org/wiki/Great_Famine_of_1876%E2%80%931878",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-569": {
+   "answer": "Indian Famine Codes",
+   "title": "Indian Famine Codes",
+   "url": "https://en.wikipedia.org/wiki/Indian_Famine_Codes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-570": {
+   "answer": "Indian indenture system",
+   "title": "Indian indenture system",
+   "url": "https://en.wikipedia.org/wiki/Indian_indenture_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-571": {
+   "answer": "Indian diaspora",
+   "title": "Indian diaspora",
+   "url": "https://en.wikipedia.org/wiki/Indian_diaspora",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-572": {
+   "answer": "British expedition to Abyssinia",
+   "title": "British expedition to Abyssinia",
+   "url": "https://en.wikipedia.org/wiki/British_expedition_to_Abyssinia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-573": {
+   "answer": "Indian Army in the First World War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Indian Army during World War I",
+    "Indian Army during World War II",
+    "India in World War II",
+    "Indian War of Independence",
+    "Indian Army"
+   ]
+  },
+  "in-574": {
+   "answer": "Indian Army in the Second World War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "India in World War II",
+    "Indian Army during World War I",
+    "Indian Army during World War II",
+    "British Indian Army",
+    "Indian Army"
+   ]
+  },
+  "in-575": {
+   "answer": "Bengal famine of 1943",
+   "title": "Bengal famine of 1943",
+   "url": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-576": {
+   "answer": "Great Divergence",
+   "title": "Great Divergence",
+   "url": "https://en.wikipedia.org/wiki/Great_Divergence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-577": {
+   "answer": "Drain of wealth",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Drain of Wealth Theory",
+    "Dadabhai Naoroji",
+    "India",
+    "Wealth tax",
+    "Reverse brain drain"
+   ]
+  },
+  "in-578": {
+   "answer": "Dadabhai Naoroji",
+   "title": "Dadabhai Naoroji",
+   "url": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-579": {
+   "answer": "Deindustrialisation",
+   "title": "Deindustrialization",
+   "url": "https://en.wikipedia.org/wiki/Deindustrialization",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Deindustrialisation"
+  },
+  "in-580": {
+   "answer": "Dhaka muslin",
+   "title": "Dhaka muslin",
+   "url": "https://en.wikipedia.org/wiki/Dhaka_muslin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-591": {
+   "answer": "Epidemic Diseases Act",
+   "title": "Epidemic Diseases Act, 1897",
+   "url": "https://en.wikipedia.org/wiki/Epidemic_Diseases_Act,_1897",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-592": {
+   "answer": "Indian Forest Act",
+   "title": "Indian Forest Act, 1927",
+   "url": "https://en.wikipedia.org/wiki/Indian_Forest_Act,_1927",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-593": {
+   "answer": "Great Trigonometrical Survey",
+   "title": "Great Trigonometrical Survey",
+   "url": "https://en.wikipedia.org/wiki/Great_Trigonometrical_Survey",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-594": {
+   "answer": "Indology",
+   "title": "Indology",
+   "url": "https://en.wikipedia.org/wiki/Indology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-595": {
+   "answer": "Asiatic Society",
+   "title": "The Asiatic Society",
+   "url": "https://en.wikipedia.org/wiki/The_Asiatic_Society",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-596": {
+   "answer": "Herbert Hope Risley",
+   "title": "Herbert Hope Risley",
+   "url": "https://en.wikipedia.org/wiki/Herbert_Hope_Risley",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-597": {
+   "answer": "Criminal Tribes Act",
+   "title": "Criminal Tribes Act",
+   "url": "https://en.wikipedia.org/wiki/Criminal_Tribes_Act",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-598": {
+   "answer": "Anglo-Hindu law",
+   "title": "Anglo-Hindu law",
+   "url": "https://en.wikipedia.org/wiki/Anglo-Hindu_law",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-599": {
+   "answer": "Sati",
+   "title": "Sati (practice)",
+   "url": "https://en.wikipedia.org/wiki/Sati_(practice)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-600": {
+   "answer": "Hindu Widows' Remarriage Act",
+   "title": "Hindu Widows' Remarriage Act, 1856",
+   "url": "https://en.wikipedia.org/wiki/Hindu_Widows'_Remarriage_Act,_1856",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-531": {
+   "answer": "Punjab Province",
+   "title": "Punjab Province (British India)",
+   "url": "https://en.wikipedia.org/wiki/Punjab_Province_(British_India)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-532": {
+   "answer": "Sepoy",
+   "title": "Sepoy",
+   "url": "https://en.wikipedia.org/wiki/Sepoy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-533": {
+   "answer": "District collector",
+   "title": "District magistrate",
+   "url": "https://en.wikipedia.org/wiki/District_magistrate",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "District collector"
+  },
+  "in-534": {
+   "answer": "Dwarkanath Tagore",
+   "title": "Dwarkanath Tagore",
+   "url": "https://en.wikipedia.org/wiki/Dwarkanath_Tagore",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-535": {
+   "answer": "Charter Act of 1813",
+   "title": "Charter Act 1813",
+   "url": "https://en.wikipedia.org/wiki/Charter_Act_1813",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Charter Act of 1813"
+  },
+  "in-536": {
+   "answer": "Charter Act of 1833",
+   "title": "Government of India Act 1833",
+   "url": "https://en.wikipedia.org/wiki/Government_of_India_Act_1833",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Charter Act of 1833"
+  },
+  "in-537": {
+   "answer": "Jardine Matheson",
+   "title": "Jardines (company)",
+   "url": "https://en.wikipedia.org/wiki/Jardines_(company)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Jardine Matheson"
+  },
+  "in-538": {
+   "answer": "Anglo-Burmese Wars",
+   "title": "Anglo-Burmese Wars",
+   "url": "https://en.wikipedia.org/wiki/Anglo-Burmese_Wars",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-539": {
+   "answer": "Company Raj",
+   "title": "Company rule in India",
+   "url": "https://en.wikipedia.org/wiki/Company_rule_in_India",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Company Raj"
+  },
+  "in-540": {
+   "answer": "Presidency armies",
+   "title": "Presidency armies",
+   "url": "https://en.wikipedia.org/wiki/Presidency_armies",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-581": {
+   "answer": "Calico Acts",
+   "title": "Calico Acts",
+   "url": "https://en.wikipedia.org/wiki/Calico_Acts",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-582": {
+   "answer": "Assam tea",
+   "title": "Assam tea",
+   "url": "https://en.wikipedia.org/wiki/Assam_tea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-583": {
+   "answer": "Indigo revolt",
+   "title": "Indigo revolt",
+   "url": "https://en.wikipedia.org/wiki/Indigo_revolt",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-584": {
+   "answer": "Opium Wars",
+   "title": "Opium Wars",
+   "url": "https://en.wikipedia.org/wiki/Opium_Wars",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-585": {
+   "answer": "Punjab Canal Colonies",
+   "title": "Punjab Canal Colonies",
+   "url": "https://en.wikipedia.org/wiki/Punjab_Canal_Colonies",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-586": {
+   "answer": "Deccan Riots",
+   "title": "Deccan Riots",
+   "url": "https://en.wikipedia.org/wiki/Deccan_Riots",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-587": {
+   "answer": "Bombay Spinning and Weaving Company",
+   "title": "Bombay Spinning and Weaving Company",
+   "url": "https://en.wikipedia.org/wiki/Bombay_Spinning_and_Weaving_Company",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-588": {
+   "answer": "Tata Iron and Steel Company",
+   "title": "Tata Steel",
+   "url": "https://en.wikipedia.org/wiki/Tata_Steel",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Tata Iron and Steel Company"
+  },
+  "in-589": {
+   "answer": "hill station",
+   "title": "Hill station",
+   "url": "https://en.wikipedia.org/wiki/Hill_station",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-590": {
+   "answer": "First cholera pandemic",
+   "title": "1817–1824 cholera pandemic",
+   "url": "https://en.wikipedia.org/wiki/1817%E2%80%931824_cholera_pandemic",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "First cholera pandemic"
   }
  }
 }

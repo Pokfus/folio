@@ -51563,6 +51563,15 @@
     "Q82794",
     "Q15284"
    ]
+  },
+  "Q18918041": {
+   "label": "municipality of West Bengal",
+   "tops": [
+    "Q4835091",
+    "Q2221906",
+    "Q82794",
+    "Q15284"
+   ]
   }
  },
  "labels": {
@@ -97506,6 +97515,63 @@
    ],
    "label": "ʻIolani Palace",
    "title": "ʻIolani Palace"
+  },
+  "Q709298": {
+   "coord": [
+    88.3776,
+    22.7642
+   ],
+   "classes": [
+    "Q1549591",
+    "Q18918041"
+   ],
+   "label": "Barrackpore",
+   "title": "Barrackpore"
+  },
+  "Q2355467": {
+   "coord": [
+    83.9833,
+    25.5667
+   ],
+   "classes": [
+    "Q178561"
+   ],
+   "label": "Battle of Buxar",
+   "title": "Battle of Buxar"
+  },
+  "Q45957": {
+   "coord": [
+    77.2403,
+    28.6558
+   ],
+   "classes": [
+    "Q1785071"
+   ],
+   "label": "Red Fort",
+   "title": "Red Fort"
+  },
+  "Q242995": {
+   "coord": [
+    78.5696,
+    25.4486
+   ],
+   "classes": [
+    "Q515",
+    "Q1549591"
+   ],
+   "label": "Jhansi",
+   "title": "Jhansi"
+  },
+  "Q2036966": {
+   "coord": [
+    77.65,
+    25.4333
+   ],
+   "classes": [
+    "Q515"
+   ],
+   "label": "Shivpuri",
+   "title": "Shivpuri"
   }
  },
  "links": {
