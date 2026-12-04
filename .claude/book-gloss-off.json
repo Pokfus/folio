@@ -512,6 +512,33 @@
    "offIn": [
    ]
   },
+  "diaz-conquest-new-spain": {
+   "off": [
+    ["Santiago", "Santiago in Guatemala, where Díaz was regidor, and Santiago de Cuba — not the capital of Chile"],
+    ["India", "'the affairs of India', the Indies, Spain's possessions in the New World — not the South Asian country"],
+    ["Medina", "Medina del Campo and Medina de Rioseco in Castile, and men surnamed Medina — not the Arabian city"],
+    ["San_Juan", "San Juan de Ulua (de Culua), the harbour off Vera Cruz — not the capital of Puerto Rico"],
+    ["Lares", "Almador de Lares, the royal treasurer of Cuba, and De Lares, a horseman — not the Roman household gods"],
+    ["Trinidad_and_Tobago", "Trinidad, a town on the south coast of Cuba — not the Caribbean country"],
+    ["San_Pedro,_Los_Angeles", "San Pedro as a town name the conquerors gave or might have given — not the district of Los Angeles"],
+    ["Hippolytus", "St Hippolytus' day, 13 August 1521, when the city fell — not Euripides' play"],
+    ["St._Paul", "the river of St Peter and St Paul, and the saint — not the capital of Minnesota"],
+    ["Treaty_of_Tordesillas", "Tordesillas, the Castilian town Alderete came from — not the treaty of 1494"],
+    ["Romani_people", "'A Roma como se ardia' in the ballad of Nero — Rome burning, not the Romani (as in Las Casas)"],
+    ["Gaul", "'Amadis de Gaul', the title of the romance — not the Roman country"],
+    ["San_Antonio", "the coast of Tonala or San Antonio, on the Gulf of Mexico — not the city in Texas"],
+    ["Rio_Grande", "a river near Panuco on the Gulf coast — not the Rio Grande del Norte"],
+    ["Mora_(military_unit)", "a soldier named Mora, of Ciudad Rodrigo — not the Swedish army unit"],
+    ["Sierra_Nevada", "the snowy mountains of Mexico (sierras nevadas) — not the range in California"],
+    ["Tula,_Russia", "Tula in Mexico, and the Mexican counts of Tula — not the Russian city"],
+    ["San_Francisco", "a street of that name in Mexico City — not the city in California"],
+    ["Nassau", "the earl of Nassau at the emperor's court — not the capital of the Bahamas"],
+    ["Alans", "Alanis, part of two soldiers' names (Juan Rico de Alanis) — not the Iranian people"],
+    ["Sindos", "Sindos de Portillo, a soldier — not the ancient town in Macedonia"]
+   ],
+   "offIn": [
+   ]
+  },
   "diodorus-library": {
    "off": [
     ["Salamis", "wrong in 6 of 8 linked chapters: ch4 is Salamis the daughter of Asopus, ch12, 14, 15, 16 and 20 are Salamis in Cyprus (Evagoras of Salamis, the sieges of the Cy"],
@@ -717,6 +744,27 @@
     ["Immortals", "Thompson's word for the gods ('the home of th' Immortals') — not the Persian guard corps"],
     ["Hades", "Thompson's word for the Mesopotamian netherworld of Ereshkigal ('princes of Hades', 'Recorder of Hades') — the entry is the Greek god and his realm"],
     ["Starets", "the Elders of Erech (Uruk) — not the Russian Orthodox monk"]
+   ],
+   "offIn": [
+   ]
+  },
+  "equiano-interesting-narrative": {
+   "off": [
+    ["Providence", "the ways of Providence, divine — not the city in Rhode Island"],
+    ["Turkey", "Turkey and the Turks of the 1760s, the Ottoman Empire, and a Turkey ship of the Levant trade — the entry is the present-day republic"],
+    ["Greece", "the Greeks he saw kept under by the Turks in the Ottoman Archipelago — the entry is the present-day state"],
+    ["India", "Indian corn, and the Musquito Indians and other peoples of the Americas — not the country"],
+    ["Savanna", "Savannah, the town in Georgia — not the grassland"],
+    ["St._Paul", "St. Paul's Church yard in London, and the apostle — not the capital of Minnesota"],
+    ["Truth", "Clarke's book, the Truth of the Christian Religion, and the truths of the Gospel — not the entry's concept"],
+    ["Helen_of_Troy", "St. Helen's, the anchorage off the Isle of Wight — not Helen of Troy"],
+    ["Lyon", "the gulf of Lyons, the sea off Provence — not the city"],
+    ["Horse", "the Race Horse, Phipps's sloop of war — not the animal"],
+    ["Titus", "Titus i. 15, the epistle — not the Roman emperor"],
+    ["Castle", "Cape Coast Castle, the slave fort on the Gold Coast — not the entry's castle"],
+    ["Archipelago", "the Archipelago, the eighteenth century's name for the Aegean islands — the entry is the general term"],
+    ["Ethiopia", "the Ethiopian, Equiano's word for himself and for Black Africans generally — not the country"],
+    ["Mosquito", "the Mosquito Shore of Central America (the book's Musquito shore) — not the insect"]
    ],
    "offIn": [
    ]
@@ -1388,6 +1436,17 @@
    "offIn": [
     ["Ise_Grand_Shrine", [50, 54, 59, 63, 110, 161, 178], "'the sea of Ise', 'Funaki in Ise', 'the Ise Tribe' — the province or a kinship group; the shrine ('the temple of the Great Deity of Ise', ch 64, 70, 83, 174) keeps its link"],
     ["Wani_(scholar)", [63, 67, 101, 105, 107, 121, 137, 160, 172], "'the Grandees of Wani', 'the Pool of Wani' — the Wani kinship group and places; the scholar Wani-kishi of ch 111 keeps his link"]
+   ]
+  },
+  "froissart-chronicles": {
+   "off": [
+    ["Saint_John's", "'the lord of Saint John's', the prior of the Hospitallers in England, and their 'hospital of the Rhodes called Saint John's' in London — not the capital of Antigua"],
+    ["Nassau", "the earl of Nassau, a German count at Poitiers — not the capital of the Bahamas"],
+    ["Taste", "'the lord Amery of Tastes', a Gascon lord named for his lordship — not the sense"],
+    ["Lyon", "Richard Lyon, a rich merchant of London slain by the rebels — not the French city"],
+    ["Harvard_University", "'the Harvard Classics' in the front matter, the series title of the 1910 volume — not the university's own entry"]
+   ],
+   "offIn": [
    ]
   },
   "las-casas-destruction-indies": {
@@ -3368,6 +3427,44 @@
    "offIn": [
    ]
   },
+  "anna-komnene-alexiad": {
+   "off": [
+    ["Battle_of_Dyrrhachium", "'Dyrrachium', the city on the Adriatic that Robert and Bohemund besiege — the town, not Caesar's battle of 48 BCE"],
+    ["Latins", "'as indeed the Latins assert', 'the Latins' habit' — Anna's word for the Western Europeans, not the ancient people of Latium"],
+    ["Latin", "'there was a Latin, an envoy', 'the Latin cavalry', 'the customary Latin oath' — a Western European (a Frank), not the language"],
+    ["Julius_Caesar", "'the Cæsar Nicephorus Bryennius', 'the Cæsar Melissenus' — the court title, not the Roman dictator"],
+    ["Internet", "'the Internet Medieval Sourcebook' in the front matter — the name of a website"],
+    ["Immortals", "'a few “Immortals” who had only recently grasped spear and sword' — the Byzantine regiment of that name, not the Persian guard"],
+    ["Scythians", "'the Scythians who dwelt by the Danube', 'war with the Patzinaks' — Anna's classicising name for the Patzinaks and other steppe peoples of her day, not the Iron Age Scythians"],
+    ["Persia", "'the campaign he was conducting against the Persians', 'robbing Persia' — Anna's name for the Seljuk Turks and their lands, not the Achaemenid kingdom"],
+    ["Babylon", "'Amerimnes, Prince of Babylon' — Babylon in Egypt (Cairo) and the Fatimid vizier, not the Mesopotamian city"],
+    ["Babylonia", "'to prepare an army to fight the Babylonians' — the Fatimid Egyptians, not the people of Babylonia"],
+    ["Helen_of_Troy", "'this despot's daughter (Helen by name)', 'my daughter Helen' — Robert Guiscard's daughter, not Helen of Troy"],
+    ["Iberia", "'his mother was an Iberian', 'the Iberian nuns' — Caucasian Iberia (Georgia), not the Spanish peninsula"],
+    ["Tripoli", "'he marched to Tripolis', 'anchor off Tripoli' — Tripoli in Syria (Lebanon), not the capital of Libya"],
+    ["Mount_Olympus", "'the mountain-ridges of Olympus', 'between the ridges of Olympus and of the mountains called Malagni' — the Olympus of Asia Minor, on the emperor's march against the Turks, not the mountain in Thessaly"],
+    ["Overseer", "'our Supreme Magistrate and Overseer of dignities' — a Byzantine court office, not a plantation overseer"],
+    ["Cyrene", "'sailed down to Cyprus … he took Cyrene' — Kyrenia on Cyprus, not the city in Libya"],
+    ["Megalopolis", "'it both was, and was called, a great city, namely, Megalopolis' — the Greek name Anna gives Pristhlava on the Ister, not the city in Arcadia"],
+    ["Abydos,_Egypt", "'Tzachas travelled to Abydos' — Abydos on the Hellespont, not the Egyptian site"],
+    ["Battle_of_Heraclea", "'governor of Heraclea in Pontus' — the town, not Pyrrhus's battle of 280 BCE"],
+    ["Paris", "'the fate of Menelaus, when fighting against Paris' — the Trojan prince, not the French city"],
+    ["Dog", "'the Rising of the Dog Star' — the star Sirius, not the animal"],
+    ["Marcus_Antonius_Pallas", "'a second Pallas, if not an Athene' — Pallas Athene, not Claudius's freedman"],
+    ["Set_(deity)", "'a certain mathematician named Seth who boasted much of his knowledge of astrology' — an astrologer of the eleventh century, not the Egyptian god"],
+    ["Iron", "'it got the name of ‘Iron’', 'this ‘Iron Tower’' — the name of a fortress, not the metal"],
+    ["Cell_(biology)", "'the hill of the Cells' near Larissa — a place-name, not the unit of life"],
+    ["Kellia", "'a place called Cellia by the natives' in Asia Minor — not the Egyptian monastic settlement"],
+    ["Dromos", "'the so-called Oxys Dromos' — a road's name, not the entrance passage of a tomb"],
+    ["Elephantine", "'the prison called Elephantine' in Constantinople — not the island on the Nile"],
+    ["Hadrian", "'the Dalassenian Hadrians and Charons' — Byzantine family names, not the Roman emperor"]
+   ],
+   "offIn": [
+    ["Pyrrhus_of_Epirus", [5, 7], "'George Pyrrhus, a famous archer', 'George, called Pyrrhus' — a Byzantine officer; the Epirote king of Book III is right"],
+    ["Hades", [7], "'a place called Hades', where the Scythians camped — a place-name; the 'helmet of Hades' of Book XII is right"],
+    ["Jerusalem", [6], "'On that [Ithaca] a large town was built long ago called Jerusalem' — the ruined town of the prophecy of Robert's death, not the Holy City; the Jerusalem of Books VII, X and XI is right"]
+   ]
+  },
   "jefferson-notes-virginia": {
    "off": [
     ["Commonwealth_of_Nations", "'the Commonwealths of Virginia and Pennsylvania', 'Forfeiture of lands and goods to the Commonwealth' — the Commonwealth of Virginia, not the association of states of 1931"],
@@ -3412,6 +3509,63 @@
     ["Powhatan_(Native_American_leader)", [10], "the militia's 'Powhatan, 330' — Powhatan County, Virginia; the chief and his people in chapters 12 and 25 are right"],
     ["Portugal", [7], "'Portugal bay—Laurus indica' — a tree's name in the list of plants; the moidores of Portugal in chapter 22 are right"],
     ["Horse", [7], "'Horse-chesnut, or Buck's eye—Æsculus pavia' — a tree; the horses of chapter 21 are right"]
+   ]
+  },
+  "procopius-wars": {
+   "off": [
+    ["Valerian_(emperor)", "Valerian, one of Belisarius's officers in Africa and Italy — not the emperor of the 250s"],
+    ["Ionians", "'the Ionian Gulf', the Adriatic and the sea south of it, in nearly every mention — the sea, not the people"],
+    ["Medes", "'the Medes' and 'the Median army' are Procopius's words for the Persians of his own day, the Sasanians — not the Median kingdom of 858–550 BCE"],
+    ["Achaemenid_army", "'the Persian army' is the Sasanian army of the sixth century — not the Achaemenid army"],
+    ["Achaemenid_Empire", "'the Persian Empire' is Chosroes's Sasanian empire — not the Achaemenid"],
+    ["Immortals", "the Sasanian 'so-called Immortals' at Daras in 530 — not the Achaemenid guard"],
+    ["Greco-Persian_Wars", "'the Persian War' is Justinian's war with the Sasanians, the subject of Books I–II — not the wars of 499–479 BCE"],
+    ["Dara_(Gaya)", "Daras, the fortress city Anastasius built on the Persian frontier in Mesopotamia — not the Korean state of the Gaya confederacy"],
+    ["Iberia", "Iberia of the Caucasus, the kingdom of the Iberians beside Lazica (modern Georgia) — not the peninsula of Spain and Portugal"],
+    ["Conon", "Conon, commander of the Isaurians in Italy — not the Athenian admiral"],
+    ["Athanasius_of_Alexandria", "Athanasius, the praetorian prefect sent to Africa and envoy to Theodatus — not the bishop of Alexandria"],
+    ["Tripoli", "'Tripolis in Libya', the province of Tripolitania — not the modern capital"],
+    ["Bosporus", "Bosporus, the city on the Cimmerian strait (Kerch) — not the strait at Byzantium"],
+    ["Great_Britain", "'Britain', the island of the Roman province — not the modern state"],
+    ["Julius_Caesar", "'Caesar', as the Persians call the Roman emperor, and the emperor's side at the races in Antioch — the reigning emperor, not Julius"],
+    ["Pappus_of_Alexandria", "Pappus, an officer of Belisarius in Africa, and John his brother — not the mathematician"],
+    ["Hippopotamus", "Hippo Regius, the city in Numidia — not the animal"],
+    ["Archelaus_(general)", "Archelaus, the praetorian prefect with the fleet to Africa in 533 — not Mithridates' general"],
+    ["Serapis", "Sarapis, an infantry commander in Africa — not the god"],
+    ["Mora_(military_unit)", "Moras, a Gothic commander at Urbinus — not the Spartan army unit"],
+    ["Eusebius_of_Caesarea", "Eusebius the Roman envoy to the Persians, and Eusebius bishop of Cyzicus — not the church historian"],
+    ["Probus_(emperor)", "Probus, nephew of the emperor Anastasius, sent to Bosporus — not the emperor of 276–282"],
+    ["Proclus", "Proclus, Justin's quaestor and counsellor — not the Neoplatonist philosopher"],
+    ["Basilides", "Basilides, appointed quaestor during the Nika riot — not the Gnostic teacher"],
+    ["Maxentius", "Maxentius, a spearman of Belisarius killed at Rome — not the emperor"],
+    ["Ariadne", "the empress Ariadne, daughter of Leo and wife of Zeno — not the figure of myth"],
+    ["Helen_of_Troy", "'the palace named from Helen' in Constantinople — Helena, Constantine's mother, not Helen of Troy"],
+    ["Marcus_Antonius_Pallas", "'a Greek named Pallas' who lived on the Palatine before the fall of Troy — not Claudius's freedman"],
+    ["Bronze", "'the so-called Bronze Gate' (the Chalke) of the palace — part of a name"],
+    ["Antinous", "'the city of Antinous in Aegypt', Antinoopolis — the city, not the youth"],
+    ["Stratum", "Strata, the desert road south of Palmyra disputed by the Saracens — not a geological layer"],
+    ["Appian", "'the Latin and the Appian Ways' — the roads, not the historian"],
+    ["Aurelian", "the Aurelian Gate of Rome — part of a name"],
+    ["Aeolians", "'the so-called Aeolian Islands' (the Lipari islands) — not the Greek people"],
+    ["Dog", "'Dog's Head', a headland of Corcyra — part of a name"],
+    ["Wolf", "'Wolf-Skulls', a nickname of some Pisidians — part of a name"],
+    ["Skull", "'Wolf-Skulls', a nickname of some Pisidians — part of a name"],
+    ["Battle_of_Heraclea", "Heraclea, a coast city of the Paphlagonians (Heraclea Pontica) — not the battle of 280 BCE"],
+    ["Battle_of_Thermopylae", "the pass and its garrison wall in the sixth century — not the battle of 480 BCE"],
+    ["Battle_of_Dyrrhachium", "Dyrrachium, the present name of Epidamnus — the city, not the battle of 48 BCE"],
+    ["Battle_of_Carrhae", "the citizens of Carrhae, the city in Mesopotamia — not the battle of 53 BCE"],
+    ["Battle_of_Asculum", "Asculum in Picenum, besieged by the Goths — the city, not the battle of 279 BCE"],
+    ["Persian_Gulf", "'the Arabian Gulf' near Aelas, the Gulf of Aqaba of the Red Sea — not the Persian Gulf"],
+    ["Echinus", "Echinus, a city of Greece struck by the sea in the earthquake — not the part of a column"],
+    ["Delphi", "'Delphix', the Romans' name for a hall in the palace at Carthage — not Delphi"],
+    ["Nu_(mythology)", "'Joshua, the son of Nun' — not the Egyptian god"],
+    ["State_of_Palestine", "Caesarea 'in Palestine', the Roman province — not the modern state"]
+   ],
+   "offIn": [
+    ["Trajan", [11,29,30], "Trajan, a guardsman and bodyguard of Belisarius; the emperor of chapters 22, 37 and 42 is right"],
+    ["Orestes", [26,38,39], "Orestes the father of Romulus Augustulus (26) and Orestes the Roman consul (38, 39); the Orestes of the myth in 3 and 42 is right"],
+    ["Cyrus_the_Great", [25], "Cyrus son of Bacchus, governor of Pentapolis; Cyrus king of the Persians in 8 is right"],
+    ["Chalcis", [3,10], "Chalcis in Syria, near Beroea; the Chalcis on Euboea of chapter 42 is right"]
    ]
   }
  },

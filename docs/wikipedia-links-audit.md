@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9201 | the title is the article |
-| `redirect-variant` | 495 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 105 | chosen from a disambiguation page by hint words — listed below |
+| `ok` | 9240 | the title is the article |
+| `redirect-variant` | 498 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 108 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 843 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 860 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 200 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 201 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 152 | only a disambiguation page; no link could be chosen |
-| `none` | 972 | nothing matched; no link |
+| `none` | 1009 | nothing matched; no link |
 
-**10661 of 11991 cards get a link.** The three "no link" rows are the honest state: a card whose
+**10724 of 12091 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (843)
+## Redirected to a differently named article — check each (860)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -447,6 +447,23 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-165` **Kim Al-ji** → [Kim Al-chi](https://en.wikipedia.org/wiki/Kim_Al-chi) (from `Kim Al-ji`)
 - `ko-183` **Kim Chunchu** → [Muyeol of Silla](https://en.wikipedia.org/wiki/Muyeol_of_Silla) (from `Kim Chunchu`)
 - `ko-194` **Sue ware** → [Sue pottery](https://en.wikipedia.org/wiki/Sue_pottery) (from `Sue ware`)
+- `ko-201` **Ado** → [Jikjisa](https://en.wikipedia.org/wiki/Jikjisa) (from `Ado (monk)`)
+- `ko-208` **Taehak** → [Sŏnggyun'gwan](https://en.wikipedia.org/wiki/S%C5%8Fnggyun'gwan) (from `Taehak`)
+- `ko-217` **Silla–Tang alliance** → [Goguryeo–Tang War](https://en.wikipedia.org/wiki/Goguryeo%E2%80%93Tang_War) (from `Silla–Tang alliance`)
+- `ko-218` **Baekje–Tang War** → [Paekche–Tang War](https://en.wikipedia.org/wiki/Paekche%E2%80%93Tang_War) (from `Baekje–Tang War`)
+- `ko-228` **Gameunsa** → [Kamŭnsa](https://en.wikipedia.org/wiki/Kam%C5%ADnsa) (from `Gameunsa`)
+- `ko-229` **Manpasikjeok** → [Daegeum](https://en.wikipedia.org/wiki/Daegeum) (from `Manpasikjeok`)
+- `ko-233` **Middle Period** → [Middle Ages](https://en.wikipedia.org/wiki/Middle_Ages) (from `Middle Period`)
+- `ko-264` **Jang Bogo** → [Chang Pogo](https://en.wikipedia.org/wiki/Chang_Pogo) (from `Jang Bogo`)
+- `ko-266` **Balhae** → [Parhae](https://en.wikipedia.org/wiki/Parhae) (from `Balhae`)
+- `ko-268` **Dae Joyeong** → [Ko of Parhae](https://en.wikipedia.org/wiki/Ko_of_Parhae) (from `Dae Joyeong`)
+- `ko-269` **Gyeru** → [Kyeru](https://en.wikipedia.org/wiki/Kyeru) (from `Gyeru`)
+- `ko-272` **Sanggyeong** → [Shangjing Longquanfu](https://en.wikipedia.org/wiki/Shangjing_Longquanfu) (from `Sanggyeong`)
+- `ko-279` **Balhaego** → [Parhaego](https://en.wikipedia.org/wiki/Parhaego) (from `Balhaego`)
+- `ko-283` **hojok** → [Taepyeongso](https://en.wikipedia.org/wiki/Taepyeongso) (from `Hojok`)
+- `ko-285` **Gyeon Hwon** → [Kyŏn Hwŏn](https://en.wikipedia.org/wiki/Ky%C5%8Fn_Hw%C5%8Fn) (from `Gyeon Hwon`)
+- `ko-286` **Gung Ye** → [Kung Ye](https://en.wikipedia.org/wiki/Kung_Ye) (from `Gung Ye`)
+- `ko-292` **Wang Geon** → [Taejo of Goryeo](https://en.wikipedia.org/wiki/Taejo_of_Goryeo) (from `Wang Geon`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
 - `pal-034` **synapomorphy** → [Apomorphy and synapomorphy](https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy) (from `Synapomorphy`)
@@ -888,7 +905,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (105)
+## Settled from a disambiguation page (108)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -948,6 +965,9 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `in-229` **Battles of Tarain** → [Second Battle of Tarain](https://en.wikipedia.org/wiki/Second_Battle_of_Tarain) (via the disambiguation page `Battle of Tarain`)
 - `jp-038` **Yoshinogari** → [Yoshinogari, Saga](https://en.wikipedia.org/wiki/Yoshinogari,_Saga) (via the disambiguation page `Yoshinogari`)
 - `ko-116` **Mohe** → [Mohe people](https://en.wikipedia.org/wiki/Mohe_people) (via the disambiguation page `Mohe`)
+- `ko-239` **Sinmun** → [Sinmun of Silla](https://en.wikipedia.org/wiki/Sinmun_of_Silla) (via the disambiguation page `Sinmun`)
+- `ko-261` **Seon** → [Korean Seon](https://en.wikipedia.org/wiki/Korean_Seon) (via the disambiguation page `Seon`)
+- `ko-277` **Dongdan** → [Dongdan Kingdom](https://en.wikipedia.org/wiki/Dongdan_Kingdom) (via the disambiguation page `Dongdan`)
 - `pal-682` **scales** → [Scale (social sciences)](https://en.wikipedia.org/wiki/Scale_(social_sciences)) (via the disambiguation page `Scale`)
 - `ps-027` **nativism** → [Psychological nativism](https://en.wikipedia.org/wiki/Psychological_nativism) (via the disambiguation page `Nativism`)
 - `ps-336` **sensation** → [Sense](https://en.wikipedia.org/wiki/Sense) (via the disambiguation page `Sensation`)
@@ -1180,7 +1200,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (200)
+## Section redirects — no dedicated page (201)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1277,6 +1297,7 @@ Wikipedia treats these as part of another article. No link.
 - `ko-038` **Early Iron Age** — `Early Iron Age` only redirects into `Iron Age#Beginning`
 - `ko-039` **shell midden** — `Shell midden` only redirects into `Midden#Shells`
 - `ko-102` **Five Classics** — `Five Classics` only redirects into `Four Books and Five Classics#Five Classics`
+- `ko-256` **Hwaeom** — `Hwaeom` only redirects into `Huayan#Korean Hwaŏm`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
 - `pal-658` **dental battery** — `Dental battery` only redirects into `Dinosaur tooth#Dental batteries`
 - `pal-660` **rhamphotheca** — `Rhamphotheca` only redirects into `Beak#Rhamphotheca`
@@ -1385,7 +1406,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (972)
+## No article found (1009)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2032,6 +2053,43 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-118` **gyeongdang** — search suggests `Gyongdang`, `Chang Hŭnghyo`
 - `ko-148` **jwapyeong** — search suggests `The King of Legend`, `Paekche`, `Mireuksa`, `Mireuksaji Stone Pagoda`, `Goi of Baekje`
 - `ko-157` **Naje alliance** — search suggests `Rosa Luxemburg`
+- `ko-202` **Yeonga Buddha** — search suggests `Gilt-bronze Buddha with Inscription: "Seventh Year of Yeonga"`, `Korean Buddhist sculpture`, `National Treasure (South Korea)`, `Anwon of Goguryeo`
+- `ko-203` **Pensive Bodhisattva** — search suggests `National Museum of Korea`, `Guanyin`, `Korean Buddhist sculpture`, `National Treasure (South Korea)`, `Korean art`
+- `ko-206` **Sijomyo** — search suggests `Myo (shrine)`
+- `ko-210` **Ureuk** — search suggests `Ureuk and the Gypsies`, `Traditional music of Korea`, `Goryeong County`, `Gayageum`, `Choi Jae-rim`
+- `ko-216` **Unification of the Three Kingdoms** — search suggests `Three Kingdoms of Korea`, `Proto–Three Kingdoms period`, `Unification Church`, `Three Kingdoms`, `Names of Korea`
+- `ko-222` **Battle of Maeso Fortress** — search suggests `Battle of Maeso`, `Munmu of Silla`, `Silla–Tang War`, `Military history of Korea`, `Goguryeo restoration movement`
+- `ko-223` **Battle of Gibeolpo** — search suggests `Silla–Tang War`, `Silla`, `List of naval battles`
+- `ko-224` **Soburi Province** — search suggests `List of administrative division name changes`, `Paekche`
+- `ko-227` **Paegang garrison** — search suggests `Kim Am`, `Parhae`
+- `ko-230` **Gyerim Area Command** — search suggests `Gyerim Territory Area Command`, `Gyerim`, `Ungjin Commandery`, `Military history of Korea`, `Protectorate General to Pacify the East`
+- `ko-231` **Bodeok** — search suggests `Bodeok-dong`, `Ansŭng`, `Tohamsan`, `Goguryeo restoration movement`, `Gyeongju`
+- `ko-232` **Nine Oath Banners** — search suggests `Vertical banner`, `Jimin`, `Atomwaffen Division`, `Kim Dae-jung`, `January 6 United States Capitol attack`
+- `ko-235` **iltong samhan** — search suggests `Unified Silla`
+- `ko-238` **Daewangam** — search suggests `Daewangam Park`, `Munmu of Silla`, `Ulsan`, `Dong District, Ulsan`, `Ulgi Lighthouse`
+- `ko-240` **Jipsabu** — search suggests `Master in the House`, `Hwabaek`, `Sangdaedŭng`
+- `ko-242` **Five Secondary Capitals** — search suggests `Five Capitals System`, `Seoul`, `List of provinces of Balhae`, `Korean imperial titles`, `Fashion`
+- `ko-243` **nogeup** — search suggests `Sinmun of Silla`
+- `ko-244` **Silla village documents** — search suggests `Old Korean`, `Silla`, `Korea`, `Silla–Goguryeo and Paekche–Kaya–Wa War`, `Names of Korea`
+- `ko-246` **bangni system** — search suggests `Sikkimese Bhutia language`, `List of language names`, `Meitei language`
+- `ko-248` **jingol** — search suggests `Sword & Silence`, `Park (Korean surname)`, `Bone-rank system`, `Hwarang: The Poet Warrior Youth`, `Muyeol of Silla`
+- `ko-249` **yukdupum** — search suggests `Ch'oe Ch'iwŏn`, `Gimhae Kim clan`
+- `ko-251` **bingonggwa**
+- `ko-252` **Dokseo sampumgwa**
+- `ko-265` **Kim Heonchang's rebellion** — search suggests `Kim Hŏnch'ang`
+- `ko-275` **Princess Jeonghye** — search suggests `Princess Deokhye`, `Princess Jeongheon`, `Gwiin Yang`, `Princess Chŏnghye of Balhae`, `Ancient Tombs at Longtou Mountain`
+- `ko-276` **Longtoushan Tombs** — search suggests `Ancient Tombs at Longtou Mountain`, `Toudao, Helong`
+- `ko-278` **Dae Gwanghyeon** — search suggests `Tae Kwanghyŏn`, `Kwang-hyun Kim`, `Kwang-hyun`
+- `ko-281` **Hyegong** — search suggests `Hyegong of Silla`, `LGBTQ rights in South Korea`, `List of monarchs of Korea`, `Kim Chuwŏn`, `King Seondeok of Silla`
+- `ko-282` **Rebellion of Wonjong and Aeno** — search suggests `Later Paekche`
+- `ko-287` **Battle of Gochang** — search suggests `Ganghwa`, `Andong`, `History of Korea`, `Ahn Gyu-back`, `Jin Hwan`
+- `ko-288` **Battle of Illicheon** — search suggests `Kim Ye (aristocrat)`, `List of battles 301–1300`
+- `ko-289` **Gyeongsun** — search suggests `Gyeongsun of Silla`, `List of monarchs of Korea`, `History of Korea`, `Unified Silla`, `Kim (Korean surname)`
+- `ko-294` **Ten Injunctions** — search suggests `2024–2026 South Korean medical crisis`, `2025 South Korean presidential election`, `Loona`, `NewJeans`, `Extraordinary Attorney Woo`
+- `ko-296` **sasimgwan** — search suggests `Kyŏng Taesŭng`
+- `ko-297` **Seogyeong** — search suggests `Provinces of Korea`, `Western Capital`, `Hanja`, `Korean mythology`, `Han River (Korea)`
+- `ko-299` **Gwangjong** — search suggests `Gwangjong of Goryeo`, `List of monarchs of Korea`, `Slavery in Korea`, `Korean imperial titles`, `Korean Confucianism`
+- `ko-300` **Slave Review Act** — search suggests `Slavery`, `Act Prohibiting Importation of Slaves`, `Fugitive Slave Act of 1793`, `Black Sea slave trade`, `Fugitive slave laws in the United States`
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`

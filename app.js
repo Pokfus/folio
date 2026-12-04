@@ -13446,6 +13446,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      12.1 from Augustus, 12.6 from Luther and 13.2 from Ebbinghaus, none read beside Jacobs; Paine stands 34.0
      off, Franklin 52.2, Bradford 64.1, Jefferson 85.8, Douglass 92.1. It reads 5.92:1 on the tightest light paper. */
   "Harriet Jacobs": "#810069",
+  /* Dec 2026, adding The Interesting Narrative, measured as the rows above (a sweep of the cube at a step of 3 over
+     L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest light paper, #CBC9BF, maximising the CIE76 distance from the 137
+     inks here; the blue-violets left out, as the generic `--tile` fallback). THE EURIPIDES TEST: held 25 or more from
+     Douglass, Jacobs, Washington, Stowe, Paine, Franklin, Jefferson and Rousseau, the sweep's best still stands: this
+     deep red, 10.1 from Turner, 10.3 from Malory and 10.4 from the Poetic Edda, none read beside Equiano; Washington
+     stands 32.1 off, Paine 34.9, Rousseau 37.8, Douglass 67.1. It reads 5.85:1 on the tightest light paper. */
+  "Olaudah Equiano": "#871800",
   /* Dec 2026, adding Up from Slavery, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three distinct light papers, cards and second papers, 22 or more from the fifteen light inks; a sweep of the
      cube at a step of 3). THE EURIPIDES TEST: held 25 or more from Douglass, Jacobs, Du Bois, Turner, Franklin, Lincoln
@@ -13636,11 +13643,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (the slate first taken here was Stowe's, placed the same day): this dark oxblood stands 11.8 from its nearest and
      reads 7.87:1 on the tightest light paper. */
   "Gregory of Tours": "#571E1B",
+  /* Dec 2026, adding Dewing's Procopius: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all the light
+     papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 137 inks above: this deep violet
+     stands 11.5 from its nearest and reads 6.98:1 on the tightest light paper. */
+  "Procopius": "#3C248A",
   /* Dec 2026, adding Custine's Empire of the Czar: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 116 inks above
      (the dusky violet first taken here was too near Stowe's, placed the same day): this dark olive stands 11.6 from its
      nearest and reads 4.97:1 on the tightest light paper. */
   "Marquis de Custine": "#5A4E1D",
+  /* Dec 2026, adding Dawes's Alexiad: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest
+     light paper, #CBC9BF), maximising the CIE76 distance from the 137 inks here. THE EURIPIDES TEST: held 19 or more
+     from the medieval histories read beside it (Gregory of Tours, Einhard, Bede, the Russian Primary Chronicle,
+     Gibbon): this dark aubergine stands 11.3 from its nearest, Petrie's Egyptian Tales, 30.7 from the nearest
+     companion, and reads 9.81:1. */
+  "Anna Komnene": "#2C1930",
   /* Dec 2026, adding Megasthenes' Indica: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 117 inks above
      (the deep magenta first taken here was Harriet Jacobs's, placed the same day). THE EURIPIDES TEST: held 19 or more
@@ -13726,6 +13743,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      dark olive stands 11.3 from its nearest, Frederick Douglass, 34.4 from the nearest companion, Confucius, 88.6 from
      Laozi, and reads 5.67:1. */
   "Zhuangzi": "#334E00",
+  /* Dec 2026, adding Froissart's Chronicles: the Xunzi's sweep (step 1 over L 12.3–47.8, chroma 18–85, at least 4.5:1 on
+     the tightest light paper, #DAD8CF), maximising the CIE76 distance from the 137 inks here. THE EURIPIDES TEST: held 19
+     or more from Chaucer, Bede, Marco Polo, Ibn Battuta, Gibbon, Einhard and Gregory of Tours, read beside it, this dark
+     ochre stands 12.0 from its nearest, Vyasa, 29.9 from the nearest of those, and reads 4.64:1. */
+  "Jean Froissart": "#815301",
+  /* Dec 2026, adding Bernal Díaz's True History: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on
+     both tightest light papers, #CBC9BF and #DAD8CF), maximising the CIE76 distance from the 137 inks above. THE
+     EURIPIDES TEST: held 19 or more from the books read beside it (Columbus, Las Casas): this near-black plum stands
+     11.3 from its nearest, Petrie's Egyptian Tales, 20.4 from the nearer companion, and reads 9.81:1. */
+  "Bernal Díaz del Castillo": "#2C1930",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19416,6 +19443,31 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       figures: true,
     },
     {
+      id: "equiano-interesting-narrative",
+      title: "The Interesting Narrative",
+      subtitle: "Of the Life of Olaudah Equiano, or Gustavus Vassa, the African. Written by Himself",
+      author: "Olaudah Equiano",
+      written: "1789",
+      year: 1789,
+      added: "2026-12-04",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: written in English. */
+      edition: "The ninth edition, enlarged, printed for and sold by the author, London, 1794",
+      /* No limit to state: printed in 1789–94, its author dead since 1797. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Olaudah Equiano published The Interesting Narrative in London in 1789 and died in " +
+        "1797. The text is the proofread Wikisource transcription of the ninth edition of 1794, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Interesting_Narrative_of_the_Life_of_Olaudah_Equiano,_or_Gustavus_Vassa,_the_African",
+      /* NO `origLang`: the book is English. Fifteen sections — To the Reader (1792), the dedication to Parliament
+         (1789), chapters I–X, the Miscellaneous Verses, chapters XI–XII — so a tab's number is not its chapter's (the
+         front matter says so). No `parts`: the ninth edition is one volume. */
+      chapterWord: "Section",
+      count: 15,
+      total: 15,
+    },
+    {
       id: "washington-up-from-slavery",
       title: "Up from Slavery",
       subtitle: "An Autobiography",
@@ -20154,6 +20206,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ],
     },
     {
+      id: "diaz-conquest-new-spain",
+      title: "The True History of the Conquest of New Spain",
+      author: "Bernal Díaz del Castillo",
+      written: "finished 1568, printed 1632",
+      year: 1568,
+      added: "2026-12-04",
+      tradition: "Renaissance and early modern",
+      form: "History",
+      translator: "John Ingram Lockhart",
+      edition: "The Memoirs of the Conquistador Bernal Diaz del Castillo, Written by Himself, Containing a True and Full Account of the Discovery and Conquest of Mexico and New Spain, translated from the Madrid edition of 1632, 2 vols., J. Hatchard and Son, London, 1844",
+      /* Díaz finished it in 1568 and died in 1584; first printed Madrid 1632; Lockhart's translation London 1844 (his
+         dates not on record, so the rights line gives none); Gutenberg 32474–32475's transcription. Maudslay's
+         translation from the manuscript (1908–16) has no transcription anywhere. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Bernal Díaz del Castillo finished this history in Guatemala in 1568 and died there in 1584; it " +
+        "was first printed at Madrid in 1632. John Ingram Lockhart's translation of that printing was published in " +
+        "London in 1844. The text is Project Gutenberg's transcription of the 1844 edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/32474",
+      /* NO `origLang`: Díaz's Spanish is not carried. The Author's Preface, then one section per chapter (I–CCXIII),
+         each titled by its own summary after its numeral, so a tab's number runs one ahead of the chapter's; the two
+         volumes of 1844 are the two parts. */
+      chapterWord: "Section",
+      count: 214,
+      total: 214,
+      parts: [
+        { n: 1, label: "Volume I", note: "The Author's Preface and chapters I–CXXXVI — the first voyages, Cortes's march, Motecusuma, Narvaez, the retreat from Mexico" },
+        { n: 2, label: "Volume II", note: "Chapters CXXXVII–CCXIII — the siege of Mexico, the march to Honduras, the later years and the conquerors" },
+      ],
+    },
+    {
       id: "las-casas-destruction-indies",
       title: "A Short Account of the Destruction of the Indies",
       subtitle: "The 1689 English Translation",
@@ -20385,6 +20468,48 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 20,
     },
     {
+      id: "procopius-wars",
+      title: "History of the Wars",
+      author: "Procopius",
+      /* the first seven Books reach 550 or 551, the eighth carries the story into the 550s */
+      written: "c. 550–554 CE",
+      year: 550,
+      added: "2026-12-04",
+      tradition: "Rome",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it)
+      glossUntil: 554,
+      translator: "H. B. Dewing",
+      edition: "Loeb Classical Library, Harvard University Press and William Heinemann, 1914–1928",
+      /* Two layers, the Cassius Dio shape: the translation is public domain on its publication dates
+         (1914–1928), and the transcription is Bill Thayer's on LacusCurtius, whose one-asterisk pages he
+         states are in the public domain. His own notes are not taken. No death-year claim is made for
+         Dewing. See .claude/fetch-book.js. */
+      rights:
+        "Two layers, both stated. H. B. Dewing's translation was published in the five volumes of the Loeb " +
+        "Classical Library between 1914 and 1928 — all before 1929 — so its copyright has expired in the United " +
+        "States. The text is taken from Bill Thayer's transcription on LacusCurtius, which states that its pages " +
+        "of this kind are in the public domain; Thayer's own notes on those pages are not reproduced. (Anthony " +
+        "Kaldellis's revised translation, 2014, is still in copyright and is not used here.)",
+      sourceName: "LacusCurtius",
+      sourceUrl: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Procopius/Wars/home.html",
+      /* NO `origLang`: no Greek is shipped. Fifty-one parts, one per LacusCurtius page, in eight Books. */
+      chapterWord: "Part",
+      count: 51,
+      total: 51,
+      // the Loeb's eight Books, numbered through the whole work
+      parts: [
+        { n: 1, label: "Book I", note: "The Persian War, I" },
+        { n: 2, label: "Book II", note: "The Persian War, II" },
+        { n: 3, label: "Book III", note: "The Vandalic War, I" },
+        { n: 4, label: "Book IV", note: "The Vandalic War, II" },
+        { n: 5, label: "Book V", note: "The Gothic War, I" },
+        { n: 6, label: "Book VI", note: "The Gothic War, II" },
+        { n: 7, label: "Book VII", note: "The Gothic War, III" },
+        { n: 8, label: "Book VIII", note: "The Gothic War, IV" },
+      ],
+    },
+    {
       id: "gregory-history-franks",
       title: "History of the Franks",
       subtitle: "Selections, with Summaries of the Chapters Left Out",
@@ -20413,6 +20538,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Book",
       count: 10,
       total: 10,
+    },
+    {
+      id: "anna-komnene-alexiad",
+      title: "The Alexiad",
+      subtitle: "The History of the Reign of Her Father, Alexius I, Emperor of the Romans, 1081–1118",
+      author: "Anna Komnene",
+      /* written in her seclusion, some thirty years after her father's death in 1118; "around 1148" is the common
+         dating (Wikipedia, "Alexiad") */
+      written: "c. 1148 CE",
+      year: 1148,
+      added: "2026-12-04",
+      tradition: "Medieval Europe",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the year of writing
+      glossUntil: 1148,
+      translator: "Elizabeth A. S. Dawes",
+      edition: "The Alexiad of the Princess Anna Comnena, being the History of the Reign of her Father, Alexius I, Emperor of the Romans, 1081–1118 A.D., translated by Elizabeth A. S. Dawes, Kegan Paul, London, 1928; the text of the In parentheses Publications edition, Byzantine Series, Cambridge, Ontario, 2000",
+      /* Dawes 1928, d. 1954; the In parentheses PDF checked against Halsall's Sourcebook transcription. See
+         .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where Elizabeth Dawes's translation was published in 1928. Anna " +
+        "Komnene wrote the Alexiad in Greek in the twelfth century; Dawes died in 1954, so the translation is also " +
+        "out of copyright in countries where copyright lasts for the author's life plus seventy years or less. The " +
+        "text is the In parentheses Publications edition (Cambridge, Ontario, 2000), checked word by word against " +
+        "Paul Halsall's transcription in the Internet Medieval Sourcebook.",
+      sourceName: "In parentheses Publications",
+      sourceUrl: "https://archive.org/details/alexiad_dawes",
+      /* NO `origLang`: Anna's Greek is not carried. Fifteen Books, Anna's Preface heading the first. */
+      chapterWord: "Book",
+      count: 15,
+      total: 15,
     },
     {
       id: "kojiki",
@@ -20850,6 +21006,42 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 40,
       total: 40,
+    },
+    {
+      id: "froissart-chronicles",
+      title: "The Chronicles of Froissart",
+      subtitle: "Crécy, Poitiers, the Peasants' Revolt and Otterburn",
+      author: "Jean Froissart",
+      // the volume's introductory note: the first book written in its earliest form by 1369, revised to his death (c. 1410)
+      written: "c. 1369–1400; translated 1523–1525",
+      year: 1369,
+      added: "2026-12-04",
+      tradition: "Medieval Europe",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Froissart died about 1410
+      glossUntil: 1410,
+      translator: "John Bourchier, Lord Berners",
+      edition: "The Chronicles of Froissart, translated by John Bourchier, Lord Berners, edited by G. C. Macaulay (Macmillan, 1895), four narratives in Chronicle and Romance: Froissart, Malory, Holinshed, The Harvard Classics, edited by Charles W. Eliot, P. F. Collier & Son, New York, 1910",
+      /* Froissart d. c. 1410; Berners's translation 1523–25, Berners d. 1533; Macaulay's edition 1895, Macaulay d. 1915;
+         Gutenberg 13674's transcription of the Harvard Classics volume of 1910. A selection: four narratives, 34
+         chapters. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Jean Froissart wrote his Chronicles in French in the late fourteenth century and died about " +
+        "1410. Lord Berners's English translation was printed in 1523–25; G. C. Macaulay's edition of it was " +
+        "published in 1895 and these four narratives from it in the Harvard Classics in 1910. The text is Project " +
+        "Gutenberg's transcription of the 1910 volume.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/13674",
+      /* NO `origLang`: Froissart's French is not carried. One chapter per printed head, under Berners's titles. */
+      chapterWord: "Chapter",
+      count: 34,
+      total: 34,
+      parts: [
+        { n: 1, label: "The Campaign of Crécy", note: "1346: Normandy, Caen, Blanche-taque, Crécy" },
+        { n: 2, label: "The Battle of Poitiers", note: "1356: the battle and King John taken" },
+        { n: 3, label: "Wat Tyler's Rebellion", note: "1381: the Peasants' Revolt in Kent, Essex and London" },
+        { n: 4, label: "The Battle of Otterburn", note: "1388: Douglas and Percy on the Border" },
+      ],
     },
   ];
   const BOOK_BY_ID = {};

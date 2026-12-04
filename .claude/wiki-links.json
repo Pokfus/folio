@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-04T02:18Z",
+ "generated": "2026-12-04T01:51Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9201,
-  "redirect-broader": 843,
-  "redirect-variant": 495,
-  "section-redirect": 200,
+  "ok": 9240,
+  "redirect-broader": 860,
+  "redirect-variant": 498,
+  "section-redirect": 201,
   "disambiguation": 152,
-  "none": 972,
-  "disambig-resolved": 105,
+  "none": 1009,
+  "disambig-resolved": 108,
   "list-page": 5,
   "search-match": 10,
   "no-article": 8
@@ -92599,6 +92599,930 @@
    "url": "https://en.wikipedia.org/wiki/Daulat_Khan_Lodi",
    "via": "glossary",
    "status": "ok"
+  },
+  "ko-201": {
+   "answer": "Ado",
+   "title": "Jikjisa",
+   "url": "https://en.wikipedia.org/wiki/Jikjisa",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Ado (monk)"
+  },
+  "ko-202": {
+   "answer": "Yeonga Buddha",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gilt-bronze Buddha with Inscription: \"Seventh Year of Yeonga\"",
+    "Korean Buddhist sculpture",
+    "National Treasure (South Korea)",
+    "Anwon of Goguryeo"
+   ]
+  },
+  "ko-203": {
+   "answer": "Pensive Bodhisattva",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "National Museum of Korea",
+    "Guanyin",
+    "Korean Buddhist sculpture",
+    "National Treasure (South Korea)",
+    "Korean art"
+   ]
+  },
+  "ko-204": {
+   "answer": "Jeongnimsa",
+   "title": "Jeongnimsa",
+   "url": "https://en.wikipedia.org/wiki/Jeongnimsa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-205": {
+   "answer": "Sodo",
+   "title": "Sodo",
+   "url": "https://en.wikipedia.org/wiki/Sodo",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ko-206": {
+   "answer": "Sijomyo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Myo (shrine)"
+   ]
+  },
+  "ko-207": {
+   "answer": "Analects",
+   "title": "Analects",
+   "url": "https://en.wikipedia.org/wiki/Analects",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-208": {
+   "answer": "Taehak",
+   "title": "Sŏnggyun'gwan",
+   "url": "https://en.wikipedia.org/wiki/S%C5%8Fnggyun'gwan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Taehak"
+  },
+  "ko-209": {
+   "answer": "geomungo",
+   "title": "Geomungo",
+   "url": "https://en.wikipedia.org/wiki/Geomungo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-210": {
+   "answer": "Ureuk",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ureuk and the Gypsies",
+    "Traditional music of Korea",
+    "Goryeong County",
+    "Gayageum",
+    "Choi Jae-rim"
+   ]
+  },
+  "ko-211": {
+   "answer": "gogok",
+   "title": "Gogok",
+   "url": "https://en.wikipedia.org/wiki/Gogok",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-212": {
+   "answer": "granulation",
+   "title": "Granulation (jewellery)",
+   "url": "https://en.wikipedia.org/wiki/Granulation_(jewellery)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-213": {
+   "answer": "Roof-end Tile with Human Face Motif",
+   "title": "Roof-end Tile with Human Face Motif",
+   "url": "https://en.wikipedia.org/wiki/Roof-end_Tile_with_Human_Face_Motif",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-214": {
+   "answer": "Ssireum",
+   "title": "Ssireum",
+   "url": "https://en.wikipedia.org/wiki/Ssireum",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-215": {
+   "answer": "wonhwa",
+   "title": "Wonhwa",
+   "url": "https://en.wikipedia.org/wiki/Wonhwa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-216": {
+   "answer": "Unification of the Three Kingdoms",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Three Kingdoms of Korea",
+    "Proto–Three Kingdoms period",
+    "Unification Church",
+    "Three Kingdoms",
+    "Names of Korea"
+   ]
+  },
+  "ko-217": {
+   "answer": "Silla–Tang alliance",
+   "title": "Goguryeo–Tang War",
+   "url": "https://en.wikipedia.org/wiki/Goguryeo%E2%80%93Tang_War",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Silla–Tang alliance"
+  },
+  "ko-218": {
+   "answer": "Baekje–Tang War",
+   "title": "Paekche–Tang War",
+   "url": "https://en.wikipedia.org/wiki/Paekche%E2%80%93Tang_War",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Baekje–Tang War"
+  },
+  "ko-219": {
+   "answer": "Yeon Namsaeng",
+   "title": "Yŏn Namsaeng",
+   "url": "https://en.wikipedia.org/wiki/Y%C5%8Fn_Namsaeng",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Yeon Namsaeng"
+  },
+  "ko-220": {
+   "answer": "Protectorate General to Pacify the East",
+   "title": "Protectorate General to Pacify the East",
+   "url": "https://en.wikipedia.org/wiki/Protectorate_General_to_Pacify_the_East",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-221": {
+   "answer": "Silla–Tang War",
+   "title": "Silla–Tang War",
+   "url": "https://en.wikipedia.org/wiki/Silla%E2%80%93Tang_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-222": {
+   "answer": "Battle of Maeso Fortress",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Battle of Maeso",
+    "Munmu of Silla",
+    "Silla–Tang War",
+    "Military history of Korea",
+    "Goguryeo restoration movement"
+   ]
+  },
+  "ko-223": {
+   "answer": "Battle of Gibeolpo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Silla–Tang War",
+    "Silla",
+    "List of naval battles"
+   ]
+  },
+  "ko-224": {
+   "answer": "Soburi Province",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of administrative division name changes",
+    "Paekche"
+   ]
+  },
+  "ko-225": {
+   "answer": "Taedong River",
+   "title": "Taedong River",
+   "url": "https://en.wikipedia.org/wiki/Taedong_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-226": {
+   "answer": "Tamna",
+   "title": "Tamna",
+   "url": "https://en.wikipedia.org/wiki/Tamna",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-227": {
+   "answer": "Paegang garrison",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kim Am",
+    "Parhae"
+   ]
+  },
+  "ko-228": {
+   "answer": "Gameunsa",
+   "title": "Kamŭnsa",
+   "url": "https://en.wikipedia.org/wiki/Kam%C5%ADnsa",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gameunsa"
+  },
+  "ko-229": {
+   "answer": "Manpasikjeok",
+   "title": "Daegeum",
+   "url": "https://en.wikipedia.org/wiki/Daegeum",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Manpasikjeok"
+  },
+  "ko-230": {
+   "answer": "Gyerim Area Command",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gyerim Territory Area Command",
+    "Gyerim",
+    "Ungjin Commandery",
+    "Military history of Korea",
+    "Protectorate General to Pacify the East"
+   ]
+  },
+  "ko-231": {
+   "answer": "Bodeok",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Bodeok-dong",
+    "Ansŭng",
+    "Tohamsan",
+    "Goguryeo restoration movement",
+    "Gyeongju"
+   ]
+  },
+  "ko-232": {
+   "answer": "Nine Oath Banners",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Vertical banner",
+    "Jimin",
+    "Atomwaffen Division",
+    "Kim Dae-jung",
+    "January 6 United States Capitol attack"
+   ]
+  },
+  "ko-233": {
+   "answer": "Middle Period",
+   "title": "Middle Ages",
+   "url": "https://en.wikipedia.org/wiki/Middle_Ages",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Middle Period"
+  },
+  "ko-234": {
+   "answer": "Donggung Palace and Wolji Pond",
+   "title": "Donggung Palace and Wolji Pond",
+   "url": "https://en.wikipedia.org/wiki/Donggung_Palace_and_Wolji_Pond",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-235": {
+   "answer": "iltong samhan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Unified Silla"
+   ]
+  },
+  "ko-236": {
+   "answer": "Unified Silla",
+   "title": "Unified Silla",
+   "url": "https://en.wikipedia.org/wiki/Unified_Silla",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-237": {
+   "answer": "Munmu",
+   "title": "Munmu of Silla",
+   "url": "https://en.wikipedia.org/wiki/Munmu_of_Silla",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Munmu"
+  },
+  "ko-238": {
+   "answer": "Daewangam",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Daewangam Park",
+    "Munmu of Silla",
+    "Ulsan",
+    "Dong District, Ulsan",
+    "Ulgi Lighthouse"
+   ]
+  },
+  "ko-239": {
+   "answer": "Sinmun",
+   "title": "Sinmun of Silla",
+   "url": "https://en.wikipedia.org/wiki/Sinmun_of_Silla",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Sinmun"
+  },
+  "ko-240": {
+   "answer": "Jipsabu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Master in the House",
+    "Hwabaek",
+    "Sangdaedŭng"
+   ]
+  },
+  "ko-241": {
+   "answer": "Nine Provinces",
+   "title": "Nine Provinces",
+   "url": "https://en.wikipedia.org/wiki/Nine_Provinces",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ko-242": {
+   "answer": "Five Secondary Capitals",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Five Capitals System",
+    "Seoul",
+    "List of provinces of Balhae",
+    "Korean imperial titles",
+    "Fashion"
+   ]
+  },
+  "ko-243": {
+   "answer": "nogeup",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sinmun of Silla"
+   ]
+  },
+  "ko-244": {
+   "answer": "Silla village documents",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Old Korean",
+    "Silla",
+    "Korea",
+    "Silla–Goguryeo and Paekche–Kaya–Wa War",
+    "Names of Korea"
+   ]
+  },
+  "ko-245": {
+   "answer": "Gyeongju",
+   "title": "Gyeongju",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-246": {
+   "answer": "bangni system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sikkimese Bhutia language",
+    "List of language names",
+    "Meitei language"
+   ]
+  },
+  "ko-247": {
+   "answer": "sumptuary law",
+   "title": "Sumptuary law",
+   "url": "https://en.wikipedia.org/wiki/Sumptuary_law",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-248": {
+   "answer": "jingol",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sword & Silence",
+    "Park (Korean surname)",
+    "Bone-rank system",
+    "Hwarang: The Poet Warrior Youth",
+    "Muyeol of Silla"
+   ]
+  },
+  "ko-249": {
+   "answer": "yukdupum",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ch'oe Ch'iwŏn",
+    "Gimhae Kim clan"
+   ]
+  },
+  "ko-250": {
+   "answer": "Choe Chiwon",
+   "title": "Ch'oe Ch'iwŏn",
+   "url": "https://en.wikipedia.org/wiki/Ch'oe_Ch'iw%C5%8Fn",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-251": {
+   "answer": "bingonggwa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-252": {
+   "answer": "Dokseo sampumgwa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-253": {
+   "answer": "Hyecho",
+   "title": "Hyech'o",
+   "url": "https://en.wikipedia.org/wiki/Hyech'o",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-254": {
+   "answer": "Wonhyo",
+   "title": "Wonhyo",
+   "url": "https://en.wikipedia.org/wiki/Wonhyo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-255": {
+   "answer": "Uisang",
+   "title": "Uisang",
+   "url": "https://en.wikipedia.org/wiki/Uisang",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-256": {
+   "answer": "Hwaeom",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Hwaeom",
+   "target": "Huayan#Korean Hwaŏm"
+  },
+  "ko-257": {
+   "answer": "Bulguksa",
+   "title": "Bulguksa",
+   "url": "https://en.wikipedia.org/wiki/Bulguksa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-258": {
+   "answer": "Seokguram",
+   "title": "Seokguram",
+   "url": "https://en.wikipedia.org/wiki/Seokguram",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-259": {
+   "answer": "Seokgatap",
+   "title": "Seokgatap",
+   "url": "https://en.wikipedia.org/wiki/Seokgatap",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-260": {
+   "answer": "Pure Land Buddhism",
+   "title": "Pure Land Buddhism",
+   "url": "https://en.wikipedia.org/wiki/Pure_Land_Buddhism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-261": {
+   "answer": "Seon",
+   "title": "Korean Seon",
+   "url": "https://en.wikipedia.org/wiki/Korean_Seon",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Seon"
+  },
+  "ko-262": {
+   "answer": "Nine Mountain Schools",
+   "title": "Nine mountain schools",
+   "url": "https://en.wikipedia.org/wiki/Nine_mountain_schools",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-263": {
+   "answer": "Cheonghaejin",
+   "title": "Cheonghaejin",
+   "url": "https://en.wikipedia.org/wiki/Cheonghaejin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-264": {
+   "answer": "Jang Bogo",
+   "title": "Chang Pogo",
+   "url": "https://en.wikipedia.org/wiki/Chang_Pogo",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Jang Bogo"
+  },
+  "ko-265": {
+   "answer": "Kim Heonchang's rebellion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kim Hŏnch'ang"
+   ]
+  },
+  "ko-266": {
+   "answer": "Balhae",
+   "title": "Parhae",
+   "url": "https://en.wikipedia.org/wiki/Parhae",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Balhae"
+  },
+  "ko-267": {
+   "answer": "Battle of Tianmenling",
+   "title": "Battle of Tianmenling",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tianmenling",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-268": {
+   "answer": "Dae Joyeong",
+   "title": "Ko of Parhae",
+   "url": "https://en.wikipedia.org/wiki/Ko_of_Parhae",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Dae Joyeong"
+  },
+  "ko-269": {
+   "answer": "Gyeru",
+   "title": "Kyeru",
+   "url": "https://en.wikipedia.org/wiki/Kyeru",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gyeru"
+  },
+  "ko-270": {
+   "answer": "Three Departments and Six Ministries",
+   "title": "Three Departments and Six Ministries",
+   "url": "https://en.wikipedia.org/wiki/Three_Departments_and_Six_Ministries",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-271": {
+   "answer": "Heishui Mohe",
+   "title": "Heishui Mohe",
+   "url": "https://en.wikipedia.org/wiki/Heishui_Mohe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-272": {
+   "answer": "Sanggyeong",
+   "title": "Shangjing Longquanfu",
+   "url": "https://en.wikipedia.org/wiki/Shangjing_Longquanfu",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sanggyeong"
+  },
+  "ko-273": {
+   "answer": "Mu of Balhae",
+   "title": "Mu of Balhae",
+   "url": "https://en.wikipedia.org/wiki/Mu_of_Balhae",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-274": {
+   "answer": "Kraskino",
+   "title": "Kraskino",
+   "url": "https://en.wikipedia.org/wiki/Kraskino",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-275": {
+   "answer": "Princess Jeonghye",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Princess Deokhye",
+    "Princess Jeongheon",
+    "Gwiin Yang",
+    "Princess Chŏnghye of Balhae",
+    "Ancient Tombs at Longtou Mountain"
+   ]
+  },
+  "ko-276": {
+   "answer": "Longtoushan Tombs",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ancient Tombs at Longtou Mountain",
+    "Toudao, Helong"
+   ]
+  },
+  "ko-277": {
+   "answer": "Dongdan",
+   "title": "Dongdan Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Dongdan_Kingdom",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Dongdan"
+  },
+  "ko-278": {
+   "answer": "Dae Gwanghyeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Tae Kwanghyŏn",
+    "Kwang-hyun Kim",
+    "Kwang-hyun"
+   ]
+  },
+  "ko-279": {
+   "answer": "Balhaego",
+   "title": "Parhaego",
+   "url": "https://en.wikipedia.org/wiki/Parhaego",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Balhaego"
+  },
+  "ko-280": {
+   "answer": "Shoku Nihongi",
+   "title": "Shoku Nihongi",
+   "url": "https://en.wikipedia.org/wiki/Shoku_Nihongi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-281": {
+   "answer": "Hyegong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hyegong of Silla",
+    "LGBTQ rights in South Korea",
+    "List of monarchs of Korea",
+    "Kim Chuwŏn",
+    "King Seondeok of Silla"
+   ]
+  },
+  "ko-282": {
+   "answer": "Rebellion of Wonjong and Aeno",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Later Paekche"
+   ]
+  },
+  "ko-283": {
+   "answer": "hojok",
+   "title": "Taepyeongso",
+   "url": "https://en.wikipedia.org/wiki/Taepyeongso",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Hojok"
+  },
+  "ko-284": {
+   "answer": "Later Three Kingdoms",
+   "title": "Later Three Kingdoms",
+   "url": "https://en.wikipedia.org/wiki/Later_Three_Kingdoms",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-285": {
+   "answer": "Gyeon Hwon",
+   "title": "Kyŏn Hwŏn",
+   "url": "https://en.wikipedia.org/wiki/Ky%C5%8Fn_Hw%C5%8Fn",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gyeon Hwon"
+  },
+  "ko-286": {
+   "answer": "Gung Ye",
+   "title": "Kung Ye",
+   "url": "https://en.wikipedia.org/wiki/Kung_Ye",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gung Ye"
+  },
+  "ko-287": {
+   "answer": "Battle of Gochang",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ganghwa",
+    "Andong",
+    "History of Korea",
+    "Ahn Gyu-back",
+    "Jin Hwan"
+   ]
+  },
+  "ko-288": {
+   "answer": "Battle of Illicheon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kim Ye (aristocrat)",
+    "List of battles 301–1300"
+   ]
+  },
+  "ko-289": {
+   "answer": "Gyeongsun",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gyeongsun of Silla",
+    "List of monarchs of Korea",
+    "History of Korea",
+    "Unified Silla",
+    "Kim (Korean surname)"
+   ]
+  },
+  "ko-290": {
+   "answer": "Crown Prince Maui",
+   "title": "Crown Prince Maui",
+   "url": "https://en.wikipedia.org/wiki/Crown_Prince_Maui",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-291": {
+   "answer": "Goryeo",
+   "title": "Goryeo",
+   "url": "https://en.wikipedia.org/wiki/Goryeo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-292": {
+   "answer": "Wang Geon",
+   "title": "Taejo of Goryeo",
+   "url": "https://en.wikipedia.org/wiki/Taejo_of_Goryeo",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Wang Geon"
+  },
+  "ko-293": {
+   "answer": "Sin Sung-gyeom",
+   "title": "Sin Sunggyŏm",
+   "url": "https://en.wikipedia.org/wiki/Sin_Sunggy%C5%8Fm",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Sin Sung-gyeom"
+  },
+  "ko-294": {
+   "answer": "Ten Injunctions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "2024–2026 South Korean medical crisis",
+    "2025 South Korean presidential election",
+    "Loona",
+    "NewJeans",
+    "Extraordinary Attorney Woo"
+   ]
+  },
+  "ko-295": {
+   "answer": "Queen Janghwa",
+   "title": "Queen Janghwa",
+   "url": "https://en.wikipedia.org/wiki/Queen_Janghwa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-296": {
+   "answer": "sasimgwan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kyŏng Taesŭng"
+   ]
+  },
+  "ko-297": {
+   "answer": "Seogyeong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Provinces of Korea",
+    "Western Capital",
+    "Hanja",
+    "Korean mythology",
+    "Han River (Korea)"
+   ]
+  },
+  "ko-298": {
+   "answer": "Cauly",
+   "title": "Cauly",
+   "url": "https://en.wikipedia.org/wiki/Cauly",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-299": {
+   "answer": "Gwangjong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gwangjong of Goryeo",
+    "List of monarchs of Korea",
+    "Slavery in Korea",
+    "Korean imperial titles",
+    "Korean Confucianism"
+   ]
+  },
+  "ko-300": {
+   "answer": "Slave Review Act",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Slavery",
+    "Act Prohibiting Importation of Slaves",
+    "Fugitive Slave Act of 1793",
+    "Black Sea slave trade",
+    "Fugitive slave laws in the United States"
+   ]
   },
   "in-401": {
    "answer": "Mughal Empire",
