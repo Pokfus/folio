@@ -656,7 +656,7 @@
   /* …and 25 more cards (2026-11-28): the admin editor's own per-card removals (`ADMIN_EDITS.glossOff`), baked in from the published overlay */
   /* …and three China cards (2026-12-03, with the Three Kingdoms glossary terms): cnh-339 and cnh-344's "Emperor Jing" is the boy emperor of
      Northern Zhou who abdicated to Yang Jian in 581, and cnh-381's "Lu Zhi" the Tang minister of the 790s — not the Han men of those names */
-  const GLOSS_OFF_CARD = {"cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
+  const GLOSS_OFF_CARD = {"eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [], sh = (id && GLOSS_OFF_CARD[id]) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
@@ -2837,7 +2837,7 @@
     const headers = Object.assign({ apikey: SUPA_KEY, "Content-Type": "application/json" }, opts.headers || {});
     if (opts.auth !== false && SUPA && SUPA.access_token) headers.Authorization = "Bearer " + SUPA.access_token;
     let res;
-    try { res = await fetch(SUPA_URL + path, { method: opts.method || "GET", headers, body: opts.body !== undefined ? JSON.stringify(opts.body) : undefined }); }
+    try { res = await fetch(SUPA_URL + path, { method: opts.method || "GET", headers, body: opts.body !== undefined ? JSON.stringify(opts.body) : undefined, keepalive: !!opts.keepalive }); }
     catch (e) { return { ok: false, status: 0, data: null }; }   // offline / network error
     if (res.status === 401 && opts.auth !== false && SUPA && SUPA.refresh_token && !opts._retried) {
       if (await supaRefresh()) return supaFetch(path, Object.assign({}, opts, { _retried: true }));   // expired token → refresh once, retry
@@ -3088,27 +3088,152 @@
     }
     return r.data[0];
   }
-  async function supaPush() {
+  /* ---------- PROGRESS IS NEVER OVERWRITTEN BY AN OLDER COPY (Dec 2026, on a bug report: "I studied cards on
+     my tablet, opened the app on my phone and the decks were unstudied … re-opened the tablet, refreshed, and
+     my study progress had been removed there also") ----------
+     Two faults, one after the other. (1) The push waited for SIX QUIET SECONDS after the last save, and a
+     reader answers a card every few seconds: the whole session was pushed only once they stopped — and a
+     tablet put down at "Session complete" is a page frozen before its timer ever fires, so nothing reached the
+     server. (2) The phone then wrote its own (older) blob, which bumped `updated_at`; the tablet's next boot
+     read "another device wrote" and ADOPTED the server copy over its own unsent study. Server-wins on a
+     changed timestamp cannot tell "the other device moved on" from "the other device was simply behind".
+     So now:
+     · `S._supaBase` — device-local like `_supaTs` — is a hash per field of the blob this device last agreed
+       with the server. A field whose local hash differs from it is UNSENT WORK, and a field whose server hash
+       differs is the other device's work; only a field changed on BOTH sides needs a rule (`supaMergeField`:
+       cards by their newest review, counts by the larger, maps unioned), so a reconcile never discards a
+       review either device made.
+     · Every push is CONDITIONAL on the server still holding the copy this device last saw
+       (`updated_at=eq.<_supaTs>`); when another device wrote in between, the PATCH matches no row, and the
+       push pulls, merges and pushes the merge — a stale device can no longer write over a newer one.
+     · The push is prompt: 2.5 s after a save, never more than 15 s behind a reader who keeps answering,
+       IMMEDIATELY at "Session complete" (`supaFlush`), and when the page is hidden or closed (keepalive).
+     · A device brought back to the front after 20 s pulls again (`supaReconcile`), so the phone picked up
+       after the tablet shows the tablet's session without a reload.
+     `test-account-switch.js` section 6b guards it. */
+  const SUPA_FIELDS = PROGRESS_FIELDS.concat("studySettings");
+  function supaHash(v) {   // FNV-1a over the order-insensitive JSON: a field's identity, cheap to store
+    const s = stableJson(v === undefined ? null : v);
+    let h = 0x811c9dc5;
+    for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+    return (h >>> 0).toString(36) + "." + s.length;
+  }
+  function supaHashes(blob) { const o = {}; SUPA_FIELDS.forEach((k) => { o[k] = supaHash(blob && blob[k]); }); return o; }
+  function supaSetBase(blob, ts) { S._supaTs = ts; S._supaBase = supaHashes(blob); }
+  function supaPersist() { try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); } catch (e) {} }   // save() would re-queue a push
+  const isPlainObj = (x) => !!x && typeof x === "object" && !Array.isArray(x);
+  /* One field changed on BOTH devices since they last agreed. `preferLocal` says whose copy wins where the
+     two cannot be combined: this device's when it knows it has unsent work, the server's when there is no
+     record of the last sync (a device that synced before `_supaBase` existed), as the reconcile always did. */
+  function supaMergeField(k, l, s, preferLocal) {
+    if (l === undefined) return s;
+    if (s === undefined) return l;
+    if (k === "cards" && isPlainObj(l) && isPlainObj(s)) {   // per card: the record reviewed most recently
+      const out = Object.assign({}, s);
+      Object.keys(l).forEach((id) => {
+        const a = l[id], b = s[id];
+        if (!b) { out[id] = a; return; }
+        const ta = (a && a.last) || 0, tb = (b && b.last) || 0;
+        out[id] = ta > tb ? a : tb > ta ? b : (((a && a.reps) || 0) >= ((b && b.reps) || 0) ? a : b);
+      });
+      return out;
+    }
+    if (typeof l === "number" && typeof s === "number") return Math.max(l, s);
+    if (isPlainObj(l) && isPlainObj(s)) {
+      // a day record ({ d|date|last: "YYYY-MM-DD", n, ms, count… }): the later day; on the same day the larger counts
+      const dk = ["d", "date", "last"].find((x) => typeof l[x] === "string" && typeof s[x] === "string");
+      if (dk) {
+        if (l[dk] !== s[dk]) return l[dk] > s[dk] ? l : s;
+        const out = Object.assign({}, preferLocal ? s : l, preferLocal ? l : s);
+        Object.keys(out).forEach((x) => { if (typeof l[x] === "number" && typeof s[x] === "number") out[x] = Math.max(l[x], s[x]); });
+        return out;
+      }
+      return preferLocal ? Object.assign({}, s, l) : Object.assign({}, l, s);   // a map: both devices' keys
+    }
+    return preferLocal ? l : s;
+  }
+  function supaMerge(local, server, base, keepLocal) {
+    const out = {};
+    SUPA_FIELDS.forEach((k) => {
+      const l = local[k], s = server[k];
+      if (!(k in server)) { out[k] = l; return; }   // an older row without the field: ours stands
+      const lh = supaHash(l), sh = supaHash(s), b = base && base[k];
+      if (lh === sh) out[k] = s;
+      else if (keepLocal && keepLocal[k]) out[k] = l;   // written while the pull was in flight: the newest write
+      else if (b && lh === b) out[k] = s;               // only the other device moved
+      else if (b && sh === b) out[k] = l;               // only this device moved
+      else out[k] = supaMergeField(k, l, s, !!b);       // both moved, or no record of the last sync
+    });
+    return out;
+  }
+  /* Install a merged blob and record the server's copy as the new baseline. Returns whether anything a
+     reader sees changed. Persists without queueing; the caller pushes when the merge is not the server's. */
+  function supaAdoptMerged(merged, row) {
+    const local = progressBlob(), changed = stableJson(merged) !== stableJson(local);
+    if (changed) applyProgress(merged, true);   // the same account on the same device: its review log is not in the row and must not go
+    supaSetBase(row.data || {}, row.updated_at);
+    _supaLastSent = stableJson(row.data || {});
+    if (SUPA_PROFILE && SUPA_PROFILE.name) S.user.name = SUPA_PROFILE.name;
+    supaPersist();
+    return changed;
+  }
+  function supaRepaint() { if (current && ["home", "decks", "account"].includes(current.name)) render(); }
+  // push and reconcile run one at a time: two in flight would each read a baseline the other is about to move
+  let _supaChain = Promise.resolve();
+  function supaSerial(fn) { const p = _supaChain.then(fn, fn); _supaChain = p.catch(() => {}); return p; }
+  function supaPush(opts) { return supaSerial(() => supaPushNow(opts || {}, 0)); }
+  async function supaPushNow(opts, depth) {
     if (!supaLoggedIn()) return false;
     const p = progressBlob(), sent = stableJson(p);   // …the blob, never the review log — see progressBlob
-    const r = await supaFetch("/rest/v1/progress?user_id=eq." + SUPA.user.id + "&select=updated_at", { method: "PATCH", body: { data: p }, headers: { Prefer: "return=representation" } });
-    if (r.ok && Array.isArray(r.data) && r.data.length) {
+    const cond = S._supaTs ? "&updated_at=eq." + encodeURIComponent(S._supaTs) : "";
+    const body = { data: p };
+    const keepalive = !!opts.keepalive && JSON.stringify(body).length < 60000;   // a keepalive body is capped at 64 KB
+    const r = await supaFetch("/rest/v1/progress?user_id=eq." + SUPA.user.id + cond + "&select=updated_at", { method: "PATCH", body, keepalive, headers: { Prefer: "return=representation" } });
+    if (!r.ok || !Array.isArray(r.data)) return false;
+    if (r.data.length) {
       _supaLastSent = sent;
-      S._supaTs = r.data[0].updated_at;   // device-local sync baseline (not in PROGRESS_FIELDS, so it never syncs itself)
-      try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); } catch (e) {}   // write directly — save() would re-queue a push
+      supaSetBase(p, r.data[0].updated_at);   // device-local sync baseline (not in PROGRESS_FIELDS, so it never syncs itself)
+      supaPersist();
       return true;
     }
-    return false;
+    if (!cond || depth >= 2) return false;
+    /* No row matched: another device wrote since this one last synced. Take its write in, field by field,
+       and push the merge — never this device's blob over it. */
+    const row = await supaPull();
+    if (!row || !supaLoggedIn()) return false;
+    const changed = supaAdoptMerged(supaMerge(progressBlob(), row.data || {}, S._supaBase || null), row);
+    if (changed) supaRepaint();
+    if (stableJson(progressBlob()) === _supaLastSent) return true;   // the merge IS the server's copy
+    return supaPushNow(opts, depth + 1);
   }
-  function supaQueuePush() {   // called from save(); waits for a quiet moment, skips when nothing changed
+  let _supaQueuedAt = 0;
+  function supaQueuePush() {   // called from save(); a short quiet moment, but never more than 15 s behind
     if (!supaLoggedIn()) return;
     clearTimeout(_supaPushTimer);
+    if (!_supaQueuedAt) _supaQueuedAt = Date.now();
+    const wait = Math.max(0, Math.min(2500, _supaQueuedAt + 15000 - Date.now()));
     _supaPushTimer = setTimeout(() => {
-      _supaPushTimer = null;
+      _supaPushTimer = null; _supaQueuedAt = 0;
       if (stableJson(progressBlob()) !== _supaLastSent) supaPush();
-    }, 6000);
+    }, wait);
+  }
+  // push now: a session just finished, or the page is going away. Resolves when the push has landed (or failed).
+  function supaFlush(opts) {
+    if (!supaLoggedIn()) return Promise.resolve(false);
+    clearTimeout(_supaPushTimer); _supaPushTimer = null; _supaQueuedAt = 0;
+    if (stableJson(progressBlob()) === _supaLastSent) return Promise.resolve(true);
+    return supaPush(opts);
   }
   window.addEventListener("online", () => supaQueuePush());   // flush anything written while offline
+  let _supaHiddenAt = 0;
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) { _supaHiddenAt = Date.now(); supaFlush({ keepalive: true }); return; }
+    // back in front after a while: another device may have studied meanwhile. Not mid-session — the
+    // session's own pushes merge anything new, and a card swapped under the reader's hand helps nobody.
+    if (_supaHiddenAt && Date.now() - _supaHiddenAt > 20000 && supaLoggedIn() && !(current && current.name === "study")) supaReconcile();
+    _supaHiddenAt = 0;
+  });
+  window.addEventListener("pagehide", () => { supaFlush({ keepalive: true }); });
   /* ---------- THE REVIEW LOG'S OWN TABLE (Aug 2026, on request) ----------
      `S.revlog` is a rolling WINDOW so that Card info, the answer-buttons chart and a signed-out reader all
      work offline and instantly; `public.review_log` is the whole of it, for ever. The split exists because
@@ -3246,7 +3371,12 @@
     // new account silently adopts — and then permanently owns, since we push it up — a stranger's history.
     const claimedByOther = !!(S._supaOwner && S._supaOwner !== SUPA.user.id);
     // the account's saved progress wins on sign-in — and the device's review log stays if it is this account's own
-    if (serverHas) { applyProgress(serverP, S._supaOwner === SUPA.user.id); S._supaTs = row.updated_at; }
+    if (serverHas && S._supaOwner === SUPA.user.id) {
+      // this account's own progress is already here, perhaps with study the server never received (a session
+      // that expired offline): merge, as the boot reconcile does, rather than adopt over it
+      supaAdoptMerged(supaMerge(progressBlob(), serverP, S._supaBase || null), row);
+      if (stableJson(progressBlob()) !== _supaLastSent) await supaPush();
+    } else if (serverHas) { applyProgress(serverP, false); supaSetBase(serverP, row.updated_at); _supaLastSent = stableJson(serverP); }
     else if (localHas && !claimedByOther) {
       await supaPush();                       // first sign-in with unclaimed local study history → migrate it up
       supaClaimGuestStash();                  // …and mark the stash claimed, so signing out and into a THIRD account starts clean
@@ -3347,7 +3477,7 @@
     try { localStorage.removeItem(SUPA_GUEST_KEY); } catch (e) {}
     const base = g || { name: "Scholar", joined: Date.now(), progress: emptyProgress(), owner: null };
     applyProgress(base.progress); S.user.name = base.name; S.user.joined = base.joined || Date.now();
-    delete S._supaTs; _supaLastSent = null;
+    delete S._supaTs; delete S._supaBase; _supaLastSent = null;
     if (base.owner) S._supaOwner = base.owner; else delete S._supaOwner;   // hand the restored progress back with its ownership intact
     save();
     applyMode();
@@ -3502,6 +3632,32 @@
     }
   }
 
+  /* THE RECONCILE (boot, and a device brought back to the front): pull, then merge field by field against
+     the baseline this device last agreed with the server (see "PROGRESS IS NEVER OVERWRITTEN" above). The
+     blob is snapshotted before the pull as well, so a field written while the request was in the air is the
+     newest write and stands outright (Aug 2026, deck limits that "won't save"); a field the other device
+     changed and this one did not is adopted (an idle device still adopts); a field both changed is merged,
+     never one blob over the other. */
+  function supaReconcile() { return supaSerial(supaReconcileNow); }
+  async function supaReconcileNow() {
+    if (!supaLoggedIn()) return false;
+    const beforePull = progressBlob();
+    const row = await supaPull();
+    if (!row || !supaLoggedIn()) return false;
+    const local = progressBlob(), server = row.data || {};
+    if (row.updated_at && row.updated_at !== S._supaTs) {
+      const moved = {};
+      SUPA_FIELDS.forEach((k) => { if (stableJson(local[k]) !== stableJson(beforePull[k])) moved[k] = true; });
+      const changed = supaAdoptMerged(supaMerge(local, server, S._supaBase || null, moved), row);
+      if (stableJson(progressBlob()) !== _supaLastSent) await supaPushNow({}, 0);   // this device's own work → up, at once
+      if (changed) supaRepaint();
+      return changed;
+    }
+    if (stableJson(local) !== stableJson(server)) { await supaPushNow({}, 0); return false; }   // this device moved ahead while offline → send it up
+    _supaLastSent = stableJson(server);   // in sync — remember it so the next save() can no-op
+    if (!S._supaBase && row.updated_at) { supaSetBase(server, row.updated_at); supaPersist(); }
+    return false;
+  }
   /* --- boot: restore the session, handle emailed links, reconcile progress --- */
   async function supaBoot() {
     // a Supabase email link (recovery / confirmation) lands with tokens in the URL hash — adopt them, clean the URL
@@ -3541,61 +3697,8 @@
     supaRemember();
     applyMode();
     bootAdminSettled();   // the role has arrived: send an admin back to the page they reloaded
-    /* THE PULL IS A NETWORK ROUND TRIP AND THE READER IS ALREADY USING THE PAGE (Aug 2026, on a bug
-       report: deck settings that "won't save"). `applyProgress` REPLACES every progress field, `deckOpts`
-       among them — so a reader who opens a deck's Daily limits and presses Save while this is still in
-       flight has their change overwritten the moment the row lands, silently, having just been told
-       "Daily limits saved". On a slow connection that window is seconds wide, which is why it reads as a
-       connectivity fault; it is not one, and a fast connection only makes it rarer.
-       So the blob is snapshotted BEFORE the wait and compared after it: if the reader wrote in the
-       meantime, theirs is the newer write and it wins outright — which is the same last-write-wins rule
-       this reconcile already runs on, applied to the one writer it could not see. It is pushed rather
-       than merged, so the device that wrote first converges on the next pull. Field-by-field merging was
-       the alternative and is refused: two devices editing one deck's limits have no arithmetic answer,
-       and a half-adopted blob is a state neither reader chose. */
-    const beforePull = progressBlob();
-    const beforeJson = stableJson(beforePull);
-    const row = await supaPull();
-    const afterPull = progressBlob();
-    const movedDuringPull = stableJson(afterPull) !== beforeJson;
-    if (row && row.updated_at && row.updated_at !== S._supaTs) {
-      /* Another device wrote since this one last synced → adopt the server copy (last write wins), FIELD
-         BY FIELD, keeping any field this device changed while the request was in the air.
-         It is a three-way merge on the three blobs to hand — what was local when the pull started, what is
-         local now, and what the server holds — and the tie-break is unambiguous because the granularity is
-         a whole PROGRESS_FIELD: a field the reader did not touch takes the server's copy, and one they did
-         is theirs. That is NOT the arithmetic merge refused above, which was merging WITHIN a field (two
-         devices editing one deck's limits have no answer); this only decides which whole field wins.
-         The first cut skipped the adopt outright when anything had moved, which is wrong in a way that
-         only showed up on merging main: `setFriendCount` writes `S.friendCount` from the friends list, so
-         a reader sitting on the account page at boot could have a BACKGROUND write suppress the adopt and
-         push a stale blob over the other device's — the very fault this closes, through a different door.
-         Merging per field needs no list of "fields a reader may edit" and so cannot rot as more background
-         writers arrive. */
-      const merged = Object.assign({}, row.data || {});
-      if (movedDuringPull) {
-        PROGRESS_FIELDS.concat("studySettings").forEach((k) => {
-          if (stableJson(afterPull[k]) !== stableJson(beforePull[k])) merged[k] = afterPull[k];
-        });
-      }
-      applyProgress(merged, true);   // the same account on the same device: its review log is not in the row and must not go
-      S._supaTs = row.updated_at;
-      if (SUPA_PROFILE && SUPA_PROFILE.name) S.user.name = SUPA_PROFILE.name;
-      save();   // …which queues the debounced push, so a kept field reaches the server on its own
-      if (current && ["home", "decks"].includes(current.name)) render();
-    } else if (row && stableJson(progressBlob()) !== stableJson(row.data || {})) {
-      /* COMPARE THE BLOB THAT IS ACTUALLY SENT, WHICH IS `progressBlob()` AND NOT `extractProgress()`
-         (Aug 2026). The latter appends `revlog`, which has a table of its own and so is never in
-         `progress.data` — the two could therefore NEVER be equal, the "in sync" branch below was dead
-         code, and every signed-in boot re-uploaded the whole blob. That is a wasted upload per launch on
-         exactly the slow connections that can least afford one, and worse: each of those pushes bumps
-         `updated_at`, so for a reader with two devices the "another device wrote" test above was true on
-         essentially every launch — which is the condition that opens the overwrite window this same
-         batch closes. */
-      supaPush();   // this device moved ahead while offline → send it up
-    } else {
-      _supaLastSent = row ? stableJson(row.data || {}) : null;   // in sync — remember it so the next save() can no-op
-    }
+    // the pull is a round trip the reader is not waiting for — see supaReconcile for what it may and may not overwrite
+    await supaReconcile();
     if (current && current.name === "account") render();   // session/profile just arrived — swap the sign-in form for the signed-in view
     // The session is settled only here, so this is the call that covers an ordinary reload (communityBoot's
     // own fires first and finds nobody signed in whenever the token had to be refreshed).
@@ -4232,7 +4335,7 @@
     while ((m = re.exec(text))) {
       const key = resolveGlossKey(idx, m[0]);
       out += escHtml(text.slice(last, m.index));
-      if (key && key !== selfKey && !seen.has(key) && glossScopedOk(key, selfKey)) {   // link only the first occurrence of each term in the popup (case routing handled by resolveGlossKey)
+      if (key && key !== selfKey && !seen.has(key) && glossScopedOk(key, selfKey) && glossSurfaceOk(m[0], null, selfKey || "")) {   // link only the first occurrence of each term in the popup (case routing handled by resolveGlossKey)
         seen.add(key);
         out += '<span class="ttip" data-k="' + key + '">' + escHtml(m[0]) + "</span>";
       } else {
@@ -4277,6 +4380,9 @@
     Memory: { roots: ["psych"], tags: ["psychology", "neuroscience"] },
     /* "no god stood higher in Egyptian eyes" is not the organ (2026-12-03, on request, eg-663: "'eyes' should never be glossed outside of the Biology collection") */
     Human_eye: { roots: ["bio"], tags: ["biology", "anatomy"] },
+    /* "the sound of the drums" in a Japanese card is not acoustics (2026-12-04, on request, jp-098: "ensure 'sound' is only gloss linked in the
+       Biology, Psychology, Chemistry and Philosophy collections"; there is no Chemistry collection yet, so "chem" is reserved for it) */
+    Sound: { roots: ["bio", "psych", "phil", "chem"], tags: ["biology", "psychology", "philosophy", "chemistry", "physics", "hearing", "neuroscience"] },
     /* the inference, not the kidnapping: "abduction" links by itself only in Philosophy (2026-11-26, on request, phi-026) */
     Abductive_reasoning: { roots: ["phil"], tags: ["philosophy", "logic", "epistemology"] },
     /* 2026-11-26, on request: the Roman auxilia link by themselves only in Ancient Rome ("auxiliaries" in a Chinese or
@@ -4307,7 +4413,32 @@
      auto-links only (pass `cardId`); a hand-written data-k is left as written. */
   const GLOSS_REDIRECT_IN = {
     egypt: { Egypt: "Ancient_Egypt" },
+    /* 2026-12-04, on request: "in the Ancient Rome collection, gloss words like 'Rome' or 'Roman' refer to the 'Ancient Rome' gloss
+       rather than the modern city" ("Roman" and "Romans" are Ancient_Rome's own aliases, bound to this collection by GLOSS_SURFACE_ONLY_IN) */
+    "col-40": { Rome: "Ancient_Rome" },
   };
+  /* ONE SURFACE OF A TERM THAT LINKS ONLY INSIDE NAMED COLLECTIONS (2026-12-04, on request). GLOSS_ONLY_IN binds a whole term; this binds
+     one lowercased SURFACE of it (a title or an alias) and leaves the term's other surfaces free: "backbone" opens Spinal_column only in
+     Biology ("'backbone' should not be an alias for spinal column outside the Biology collection", rm-002: the Apennines are Italy's
+     backbone), while "spinal column" still links everywhere; "Roman" / "Romans" open Ancient_Rome only in Ancient Rome. A popup applies
+     `tags` to the term being read, as GLOSS_ONLY_IN does. A hand-written data-k still links. */
+  const GLOSS_SURFACE_ONLY_IN = {
+    backbone: { roots: ["bio"], tags: ["biology", "anatomy"] },
+    backbones: { roots: ["bio"], tags: ["biology", "anatomy"] },
+    roman: { roots: ["col-40"], tags: ["rome", "roman"] },
+    romans: { roots: ["col-40"], tags: ["rome", "roman"] },
+    /* the Twenty-Four Histories are China's: "the standard histories" of Rome in rm-716 are not Sima Qian's (2026-12-04, on request) */
+    "standard histories": { roots: ["china", "korea", "japan"], tags: ["china", "korea", "japan", "historiography"] },
+    /* the haenyeo's "tolerance of cold water" in ko-018 is not Drug_tolerance (2026-12-04, on request: "'tolerance' should not link to drug
+       tolerance (except in the science collections)"); "drug tolerance" still links everywhere. "chem" is reserved, as for Sound */
+    tolerance: { roots: ["bio", "psych", "paleo", "astro", "chem"], tags: ["biology", "psychology", "pharmacology", "medicine", "neuroscience", "addiction"] },
+  };
+  function glossSurfaceOk(surface, rootId, hostKey) {
+    const r = GLOSS_SURFACE_ONLY_IN[String(surface || "").toLowerCase()];
+    if (!r) return true;
+    if (hostKey !== undefined) { const t = ((window.GLOSSARY_TAGS || {})[hostKey]) || []; return t.some((x) => r.tags.includes(x)); }
+    return !!(rootId && r.roots.includes(rootId));
+  }
   function glossRedirectsFor(cardId) {
     const root = cardId ? cardCollectionRoot(cardId) : null;
     return (root && GLOSS_REDIRECT_IN[root.id]) || null;
@@ -4351,6 +4482,7 @@
     let nd;
     while ((nd = walk.nextNode())) nodes.push(nd);
     const redir = (!scope || scope === GLOSS_SCOPE_SITE) ? glossRedirectsFor(cardId) : null;   // GLOSS_REDIRECT_IN
+    const surfRoot = cardId ? ((cardCollectionRoot(cardId) || {}).id || null) : null;   // GLOSS_SURFACE_ONLY_IN
     for (const tn of nodes) {
       const text = tn.nodeValue;
       idx.re.lastIndex = 0;
@@ -4377,6 +4509,7 @@
            search now resumes one character in, where "Go-Shirakawa" alone is found. */
         if (!key) { idx.re.lastIndex = m.index + 1; continue; }
         if (linked.has(key) || surface.toLowerCase() === answer) continue;
+        if ((!scope || scope === GLOSS_SCOPE_SITE) && !glossSurfaceOk(surface, surfRoot)) continue;   // GLOSS_SURFACE_ONLY_IN
         if (!frag) frag = document.createDocumentFragment();
         if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
         const span = document.createElement("span");
@@ -4815,7 +4948,7 @@
         /* No key at the foot (2026-11-13, on request): the admin's key line of Nov 2026 is gone — a
            gloss popup shows no id, unlike a card. */
       '</div>';
-    { const gt = win.querySelector(".gloss-title"); if (GLOSS_WORK_KEYS.has(key)) gt.innerHTML = "<i>" + esc(glossTitle(key)) + "</i>"; else gt.textContent = glossTitle(key); }   // a literary work's title in italic (GLOSS_WORK_KEYS)
+    { const gt = win.querySelector(".gloss-title"); if (GLOSS_WORK_KEYS.has(key) || GLOSS_FOREIGN_KEYS.has(key)) gt.innerHTML = "<i>" + esc(glossTitle(key)) + "</i>"; else gt.textContent = glossTitle(key); }   // a literary work's title in italic (GLOSS_WORK_KEYS)
     const dEl = win.querySelector(".gloss-dates");
     const dates = glossDates(key);
     if (dates) dEl.innerHTML = glossDatesHTML(dates); else dEl.remove();
@@ -31129,7 +31262,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        definition as the passage is drawn — a rule, a small label, serif text fading out downwards (`.hb-next`). */
     return '<span class="hb-k">Term of the day</span>' +
       '<span class="hb-book ht-term">' + (img ? '<img class="ht-img" src="' + esc(img.src) + '" alt="' + esc(img.alt || img.title || title) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer">' : "") +
-      '<span class="hb-body"><b>' + (GLOSS_WORK_KEYS.has(k) ? "<i>" + esc(title) + "</i>" : esc(title)) + "</b>" +
+      '<span class="hb-body"><b>' + (GLOSS_WORK_KEYS.has(k) || GLOSS_FOREIGN_KEYS.has(k) ? "<i>" + esc(title) + "</i>" : esc(title)) + "</b>" +
       (dates ? "<span>" + esc(glossDatesFlat(dates)) + "</span>" : "") + "<em>From the glossary</em></span></span>" +
       '<span class="hb-next ht-text"><span class="hb-next-k">Definition</span><span class="hb-next-p">' + esc(txt) + "</span></span>";
   }
@@ -43406,6 +43539,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // and no other device should be offered one either
       // …except a cram, which wrote neither record and must not clear another device's handoff (see startCram)
       if (!cram) { clearStudySession(); clearHandoff(); save(); }
+      supaFlush();   // a finished session reaches the account at once, not after a quiet spell the closed tablet never has
       if (studiedThisSession > 0 || (how && how.timeUp)) sfx(how && how.timeUp ? "timeup" : "complete");
       hideGradeBar();
       hideWBTools();
@@ -44526,7 +44660,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      screen together. Hoisted here rather than copied: the Atlas closes over this, so there is one triple.
      `line` and `glow` are written out rather than derived from `rgb`, which is the Atlas's own note — its
      outline is a LIGHTER amber than its fill, and deriving them would quietly have flattened that. */
-  const TINT_SEL = { rgb: "255,178,46", fillA: 0.24, line: "rgba(255,192,74,1)", glow: "rgba(255,184,60,0.75)" };
+  /* SPOTLIGHT (2026-12-04, on request: "implement this design to all atlases"): the shaded place is the Atlas page's selected state — its amber laid strongly (0.7, it was
+     a 0.24 wash), a DARK outline (white in a dark theme: atlas-embed.js `themedLine`) and a soft dark shadow round it in place of the gold glow */
+  const TINT_SEL = { rgb: "255,178,46", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
   /* ---------- AND THE TWO SIDES OF A WAR (Sep 2026, on request) ----------
      "Cards in which the main answer term is a war, should in their atlas window highlight the countries
      of the two different sides in the conflict in two different colours — the victors green, the losers
@@ -44544,16 +44680,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      GREEN AND RED IS THE ONE PAIR ABOUT 8% OF MEN CANNOT SEPARATE, and the request asks for it by name.
      What answers that here is not a third colour but the LEGEND under the map, which names which side is
      which — so the colour is the quick read and the words are the answer. See `cardWarKeyHTML`. */
-  const TINT_WIN = { rgb: "36,148,84", fillA: 0.34, line: "rgba(58,184,108,1)", glow: "rgba(48,168,96,0.7)" };
-  const TINT_LOSE = { rgb: "198,54,48", fillA: 0.32, line: "rgba(230,92,84,1)", glow: "rgba(216,72,64,0.7)" };
+  const TINT_WIN = { rgb: "36,148,84", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
+  const TINT_LOSE = { rgb: "198,54,48", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
   // an organisation's LATER members beside its original ones in the selection gold (`cardMembers` groups, 2026-10-25): a blue no reader can take for the gold, the green or the red
-  const TINT_LATE = { rgb: "64,128,214", fillA: 0.3, line: "rgba(96,156,236,1)", glow: "rgba(80,140,226,0.7)" };
+  const TINT_LATE = { rgb: "64,128,214", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
   // a third group (2026-10-29, the Three Kingdoms: three states, three colours): a plum, apart from the gold, the blue and the war's green and red
-  const TINT_THIRD = { rgb: "160,72,170", fillA: 0.3, line: "rgba(176,92,190,1)", glow: "rgba(168,84,180,0.7)" };
+  const TINT_THIRD = { rgb: "160,72,170", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
   /* a members window's set of areas (`members.areas`, 2026-11-20): the first part in the card's gold, filled more strongly than a state (a reservation is a few
      pixels across at the whole country's zoom, and at 0.24 it vanished), the second in a LIGHTER gold — the same hue, so the two read as one kind of thing */
-  const TINT_AREA1 = { rgb: "236,150,20", fillA: 0.78, line: "rgba(168,98,0,0.95)", glow: "rgba(255,184,60,0.75)" };
-  const TINT_AREA2 = { rgb: "255,200,110", fillA: 0.4, line: "rgba(214,150,40,0.9)", glow: "rgba(255,184,60,0.5)" };
+  const TINT_AREA1 = { rgb: "255,178,46", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
+  const TINT_AREA2 = { rgb: "255,210,130", fillA: 0.6, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.32)" };
   const CARD_MAP_LAYERS = {
     /* A layer names the words a card window and its question use (`what`, `plural`, `dotWhat`) and — where the layer has one — says that a card may put a dot on a city (`points`, `pointsAlt`: the names of the old point tables). Since
        Phase 5 the SHAPES and the DOTS are the engine's (atlas/data/card-faces.js: layer → key → entity, layer → dot → point; the old bundles us-states.js, china-provinces.js, russia-subjects.js, world.js and the capitals tables are gone) and
@@ -46465,6 +46601,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      held session below: it is a fact about this sitting. */
   const _atlasHeard = new Set();
   const LOC_SIB_POLITY = new Set(["state", "empire", "dynasty", "civilisation", "culture", "people", "ruler"]);
+  /* REGION NAMES DRAWN ON THEIR OWN CARD ONLY (2026-12-04, on request, ko-011: "in all atlas windows, the area text labels for 'Korea' and
+     'Korean Peninsula' should not be shown (except on their own cards)"). ko-001 and ko-091 are regions spanning the whole peninsula, so their
+     names lay over every Korean window once studied; lowercased region-sibling names listed here are left off every other card's window. */
+  const LOC_SIB_OWN_ONLY = new Set(["korea", "korean peninsula"]);
   /* EVERY UNLOCKED PLACE, NOT ONLY THE COLLECTION'S (2026-11-18, on request: "in the top left of every atlas window should be a switch to depict
      either all the locations within the collection (current system) or all unlocked locations in all history/science/philosophy collections").
      The union of every History, Science and Philosophy collection's sibling list (`COLLECTION_SECTION` / `sectionOf`), the viewing card left out;
@@ -46538,7 +46678,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        appear on their own card, and not on other cards' atlas windows. Labels for regions or geographical features (e.g. Faiyum, Aegean Sea)
        should still be shown"). A region sibling whose name is the answer of a card about a polity — a state, a dynasty, an empire, a people,
        a culture (LOC_SIB_POLITY, by the card's first tag) — is left off every other card's window; its own card names it as before. */
-    const kept = dots.filter((d) => !(d.kind === "regionname" && polNames.has(String(d.n || "").trim().toLowerCase())));
+    const kept = dots.filter((d) => !(d.kind === "regionname" && (polNames.has(String(d.n || "").trim().toLowerCase()) || LOC_SIB_OWN_ONLY.has(String(d.n || "").trim().toLowerCase()))));
     _locSibCache.set(root.id, { dots: kept, termName: termName });
     return { dots: kept.filter((d) => d.id !== id), termName: termName, own: locOwnTerms(id) };
   }
@@ -49215,8 +49355,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      heading for a term that IS a work, and a card's answer where the answer IS a work. Built by the same rules as the prose
      sweep (books, poems, plays, dialogues, treatises, histories; never a scripture's whole canon, a law, a treaty, an
      inscription or a king list) — declared, never a tag test, for the reason CHRONO_WORKS gives below. */
+  /* A FOREIGN WORD KEPT IN ITALIC (2026-12-04, on request, ko-018: "haenyeo (should be italicised)"): a term whose heading is a word
+     of another language, italic in the prose, gets the same italic heading as a work. Declared, as GLOSS_WORK_KEYS is. */
+  const GLOSS_FOREIGN_KEYS = new Set(["Haenyeo"]);
   const GLOSS_WORK_KEYS = new Set(["A_Defence_of_Common_Sense", "On_Computable_Numbers,_with_an_Application_to_the_Entscheidungsproblem", "Aegyptiaca", "Aeneid", "Aetia_(Callimachus)", "Against_Apion", "Ajax_(play)", "An_Essay_Concerning_Human_Understanding", "Anabasis", "Analects", "Andromache_(play)", "Antigone", "Apology_(Plato)", "Argonautica", "Arthashastra", "Atharvaveda", "Bacchae", "Bamboo_Annals", "Baopuzi", "Bencao_Gangmu", "Birds_(play)", "Book_of_Documents", "Book_of_Han", "Book_of_Rites", "Book_of_the_Dead", "Caesars_Commentaries", "Chuci", "Classic_of_Mountains_and_Seas", "Classic_of_Poetry", "Clouds_(play)", "Commentariolum_Petitionis", "Common_Sense_(pamphlet)", "Complaints_of_Khakheperraseneb", "Constitution_of_the_Athenians", "Cypria", "De_Ceremoniis", "De_Officiis", "De_agri_cultura", "De_rerum_natura", "Diamond_Sutra", "Diary_of_a_Madman_(Lu_Xun)", "Discourses_on_Salt_and_Iron", "Dispute_Between_a_Man_and_His_Ba", "Doctrine_of_the_Mean", "Dongjing_Meng_Hua_Lu", "Dream_Pool_Essays", "Dream_of_the_Red_Chamber", "Encyclopédie", "Enuma_Elish", "Epic_Cycle", "Epic_of_Gilgamesh", "Epistulae_Morales_ad_Lucilium", "Epistulae_ad_Atticum", "Essays_in_Positive_Economics", "Euclid's_Elements", "Fan_Shengzhi_shu", "Frogs_(play)", "Garakguk-gi", "Georgics", "Gongyang_Zhuan", "Great_Cloud_Sutra", "Great_Hymn_to_the_Aten", "Great_Learning", "Guilty_Men", "Guliang_Zhuan", "Hellenica", "Hippocratic_Corpus", "Hippolytus", "Historia_Augusta", "Histories_(Herodotus)", "History_of_Animals", "Homeric_Hymn_to_Demeter", "Hou_Han_shu", "How_the_Other_Half_Lives", "Huainanzi", "Huangdi_Neijing", "I_quattro_libri_dell'architettura", "Iliad", "Illustrated_Chronicle_of_Ivan_the_Terrible", "Incidents_in_the_Life_of_a_Slave_Girl", "Institutio_Oratoria", "Instruction_of_Vladimir_Monomakh", "Instructions_of_Amenemhat", "Jewang_ungi", "Jin_Ping_Mei", "Journey_to_the_West", "Kagerō_Nikki", "Kangxi_Dictionary", "Kaogongji", "Kojiki", "Kokin_Wakashū", "Konjaku_Monogatarishū", "Lantingji_Xu", "Letter_of_Aristeas", "Letters_on_the_Equality_of_the_Sexes", "Li_Sao", "Liber_Spectaculorum", "Lienü_zhuan", "Liezi", "Life_of_Constantine", "Loyalist_Teaching", "Lysistrata", "Lüshi_Chunqiu", "Man'yōshū", "Medea_(play)", "Meditations", "Mein_Kampf", "Melian_Dialogue", "Memorabilia", "Mencius_(book)", "Mengliang_lu", "Metamorphoses", "Micrographia", "Milinda_Panha", "Mustard_Seed_Garden_Manual_of_Painting", "Narrative_of_the_Life_of_Frederick_Douglass", "Nicomachean_Ethics", "Nihon_Shoki", "Nineteen_Old_Poems", "Nostoi", "Notes_on_Muscovite_Affairs", "Odyssey", "Oedipus_Tyrannus", "Oedipus_at_Colonus", "Ogura_Hyakunin_Isshu", "On_the_Origin_of_Species", "Oresteia", "Persians_(play)", "Pharsalia", "Philippicae", "Philippics", "Philoctetes", "Pinakes", "Platform_Sutra", "Politics_(Aristotle)", "Primary_Chronicle", "Prometheus_Bound", "Prophecy_of_Neferti", "Qieyun", "Qimin_Yaoshu", "Quanxue_pian", "Quotations_from_Chairman_Mao_Tse-tung", "Recipes_from_the_Garden_of_Contentment", "Republic_(Plato)", "Res_Gestae_Divi_Augusti", "Rhetorica_ad_Herennium", "Rigveda", "Romance_of_the_Three_Kingdoms", "Romance_of_the_Western_Chamber", "Sakuteiki", "Samguk_sagi", "Samguk_yusa", "Sanguozhi", "Satyricon", "Sermon_on_Law_and_Grace", "Sevastopol_Sketches", "Seven_Against_Thebes", "Shiji", "Shitong", "Shuowen_Jiezi", "Siku_Quanshu", "Silent_Spring", "Songs_of_the_Five_Sons", "Soushen_ji", "Spring_and_Autumn_Annals", "Story_of_Sinuhe", "Story_of_Wenamun", "Strange_Defeat", "Strange_Tales_from_a_Chinese_Studio", "Strategemata", "Suda", "Taijitu_shuo", "Tale_of_Two_Brothers", "Tale_of_the_Shipwrecked_Sailor", "Teaching_for_King_Merykara", "Ten_Wings", "The_1619_Project", "The_American_Crisis", "The_Anarchical_Society", "The_Art_of_War", "The_City_of_God", "The_Classic_of_Tea", "The_Communist_Manifesto", "The_Eloquent_Peasant", "The_Federalist_Papers", "The_Golden_Ass", "The_Impending_Crisis_of_the_South", "The_Nine_Chapters_on_the_Mathematical_Art", "The_Peach_Blossom_Spring", "The_Peony_Pavilion", "The_Pillow_Book", "The_Principles_of_Psychology", "The_Quarrel_of_Apophis_and_Seqenenre", "The_Satire_of_the_Trades", "The_State_and_Revolution", "The_Tale_of_Genji", "The_Tale_of_Igor's_Campaign", "The_Tale_of_the_Heike", "The_Travels_of_Marco_Polo", "The_Twelve_Caesars", "The_World_at_War", "Theogony", "Three_Character_Classic", "Three_Hundred_Tang_Poems", "Tianzhu_shiyi", "Tosa_Nikki", "Tribute_of_Yu", "Tristia", "Trojan_Women", "Uncle_Tom's_Cabin", "Verbal_Behavior", "Water_Margin", "Wen_Xuan", "Wenxin_Diaolong", "What_Is_to_Be_Done?", "Women_of_Aetna", "Works_and_Days", "Wujing_Zongyao", "Yajurveda", "Yiwenzhi", "Yongle_Encyclopedia", "Yuanye", "Zhanguo_Ce", "Zhongyuan_Yinyun", "Zhoubi_Suanjing", "Zizhi_Tongjian", "Zuo_Zhuan", "Ōjōyōshū"]);
-  const WORK_CARD_IDS = new Set(["gr-130", "gr-131", "gr-141", "gr-142", "wh-183", "wh-193", "cnh-028", "cnh-029", "wh-215", "wh-241", "cnh-056", "cnh-059", "cnh-060", "cnh-067", "wh-385", "wh-403", "gr-439", "gr-441", "bio-093", "ww2-047", "ko-049", "ko-087", "ko-089", "jp-042", "jp-098", "jp-099", "cnh-126", "cnh-127", "cnh-143", "cnh-144", "cnh-185", "cnh-187", "gr-550", "gr-592", "gr-593", "gr-594", "gr-596", "gr-597", "gr-598", "gr-599", "gr-601", "gr-602", "gr-603", "gr-604", "gr-608", "gr-609", "gr-610", "gr-611", "gr-620", "gr-621", "gr-630", "gr-631", "gr-633", "gr-679", "gr-684", "gr-685", "gr-686", "gr-693", "cnh-235", "cnh-241", "rm-351", "wh-543", "ww2-120", "cnh-260", "gr-786", "rm-396", "wh-751", "wh-794", "rm-476", "ru-038", "ru-047", "ru-062", "ru-073", "ru-086", "gr-808", "gr-810", "gr-814", "gr-818", "gr-907", "gr-953", "gr-954", "cnh-290", "cnh-291", "rm-520", "rm-616", "rm-693", "wh-823", "rm-703", "cnh-342", "eg-055", "cnh-433", "cnh-435", "cnh-458", "cnh-495", "cnh-499", "eg-159", "eg-160", "eg-161", "eg-162", "eg-171", "eg-178", "eg-179", "eg-181", "rm-860", "rm-890", "rm-941", "rm-942", "rm-944", "rm-945", "rm-950", "rm-951", "rm-954", "rm-955", "rm-961", "rm-962", "rm-965", "rm-967", "rm-968", "cnh-513", "cnh-552", "cnh-672", "cnh-736", "cnh-754", "cnh-763", "gga-134", "cnh-802", "cnh-827", "cnh-831", "cnh-841", "cnh-851", "cnh-853", "cnh-859", "cnh-866", "cnh-878", "cnh-890", "cnh-896", "cnh-898", "cnh-911", "cnh-912", "cnh-913", "cnh-914", "cnh-918", "cnh-919", "cnh-920", "cnh-925", "cnh-926", "cnh-927", "cnh-929", "cnh-930", "cnh-931", "cnh-932", "cnh-933", "cnh-934", "cnh-935", "cnh-939", "cnh-944", "cnh-947", "cnh-965", "cnh-976", "cnh-978", "cnh-980", "cnh-986", "cnh-987", "cnh-995", "cnh-998", "cnh-999", "ko-047", "ww2-200", "us-171", "ps-054", "ps-085", "us-229", "us-248", "us-300", "ru-225", "ko-197", "eg-227", "eg-201", "eg-202", "eg-237", "eg-300", "us-475", "us-432", "us-516", "us-523", "ec-045", "jp-101", "jp-139", "jp-146", "jp-150", "jp-152", "jp-153", "jp-155", "jp-171", "jp-174", "jp-175", "jp-199", "in-043", "in-071", "in-072", "eg-377", "eg-380", "ru-440", "us-725", "us-964", "ru-506"]);
+  const WORK_CARD_IDS = new Set(["gr-130", "gr-131", "gr-141", "gr-142", "wh-183", "wh-193", "cnh-028", "cnh-029", "wh-215", "wh-241", "cnh-056", "cnh-059", "cnh-060", "cnh-067", "wh-385", "wh-403", "gr-439", "gr-441", "bio-093", "ww2-047", "ko-049", "ko-087", "ko-089", "jp-042", "jp-098", "jp-099", "cnh-126", "cnh-127", "cnh-143", "cnh-144", "cnh-185", "cnh-187", "gr-550", "gr-592", "gr-593", "gr-594", "gr-596", "gr-597", "gr-598", "gr-599", "gr-601", "gr-602", "gr-603", "gr-604", "gr-608", "gr-609", "gr-610", "gr-611", "gr-620", "gr-621", "gr-630", "gr-631", "gr-633", "gr-679", "gr-684", "gr-685", "gr-686", "gr-693", "cnh-235", "cnh-241", "rm-351", "wh-543", "ww2-120", "cnh-260", "gr-786", "rm-396", "wh-751", "wh-794", "rm-476", "ru-038", "ru-047", "ru-062", "ru-073", "ru-086", "gr-808", "gr-810", "gr-814", "gr-818", "gr-907", "gr-953", "gr-954", "cnh-290", "cnh-291", "rm-520", "rm-616", "rm-693", "wh-823", "rm-703", "cnh-342", "eg-055", "cnh-433", "cnh-435", "cnh-458", "cnh-495", "cnh-499", "eg-159", "eg-160", "eg-161", "eg-162", "eg-171", "eg-178", "eg-179", "eg-181", "rm-860", "rm-890", "rm-941", "rm-942", "rm-944", "rm-945", "rm-950", "rm-951", "rm-954", "rm-955", "rm-961", "rm-962", "rm-965", "rm-967", "rm-968", "cnh-513", "cnh-552", "cnh-672", "cnh-736", "cnh-754", "cnh-763", "gga-134", "cnh-802", "cnh-827", "cnh-831", "cnh-841", "cnh-851", "cnh-853", "cnh-859", "cnh-866", "cnh-878", "cnh-890", "cnh-896", "cnh-898", "cnh-911", "cnh-912", "cnh-913", "cnh-914", "cnh-918", "cnh-919", "cnh-920", "cnh-925", "cnh-926", "cnh-927", "cnh-929", "cnh-930", "cnh-931", "cnh-932", "cnh-933", "cnh-934", "cnh-935", "cnh-939", "cnh-944", "cnh-947", "cnh-965", "cnh-976", "cnh-978", "cnh-986", "cnh-987", "cnh-995", "cnh-998", "cnh-999", "ko-047", "ww2-200", "us-171", "ps-054", "ps-085", "us-229", "us-248", "us-300", "ru-225", "ko-197", "eg-227", "eg-201", "eg-202", "eg-237", "eg-300", "us-475", "us-432", "us-516", "us-523", "ec-045", "jp-101", "jp-139", "jp-146", "jp-150", "jp-152", "jp-153", "jp-155", "jp-171", "jp-174", "jp-175", "jp-199", "in-043", "in-071", "in-072", "eg-377", "eg-380", "ru-440", "us-725", "us-964", "ru-506"]);
   function workAnswerHTML(c) { const a = String((c && c.answer) || ""); return c && WORK_CARD_IDS.has(c.id) && !/<i[ >]/.test(a) ? "<i>" + a + "</i>" : a; }
   const CHRONO_WORKS = {
     // Greece

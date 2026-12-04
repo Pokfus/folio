@@ -780,8 +780,12 @@
     }
     GZ.adm1 = true;
   }
-  // the style a row is drawn in, by kind and by how much room it has (CSS px of chord)
-  function styleFor(row, chordPx) {
+  // the style a row is drawn in, by kind and by how much room it has (CSS px of chord); the selected state's or people's name is the Poster (Spotlight, 2026-12-04)
+  function styleFor(row, chordPx, selId) {
+    const s = styleBase(row, chordPx);
+    return selId != null && row.id === selId && /^(country|people)-[lms]$/.test(s) ? "poster-" + s.slice(-1) : s;
+  }
+  function styleBase(row, chordPx) {
     switch (row.kind) {
       case "polity": case "country": return chordPx >= 700 ? "country-l" : chordPx >= 260 ? "country-m" : "country-s";
       case "people": case "culture": case "extent": return chordPx >= 600 ? "people-l" : chordPx >= 240 ? "people-m" : "people-s";   // 2c: spaced italic, the territory's small capitals' opposite
@@ -1098,7 +1102,7 @@
     let capAll = Infinity, riverLabels = 0;   // set once the study pass has laid its names
     const layCand = (c, studyPass) => { do {
       const row = c.row, k = row.kind; dropping = row;
-      const styleId = styleFor(row, c.chordPx), st = METRICS[styleId];
+      let styleId = styleFor(row, c.chordPx, q.selected); if (!METRICS[styleId]) styleId = styleBase(row, c.chordPx); const st = METRICS[styleId];
       if (!st) { drop(k + " no metrics for style " + styleId); continue; }
       const text = (k === "capital" || k === "city" || k === "town") && !c.hist && root.AtlasStudy ? root.AtlasStudy.labelText(rn(row.name, k), null, { qualified: qualified(row.name) }).text : rn(row.name, k);   // a settlement's name shows no parenthetical (decision f) and no ", <country>" qualifier unless two share the bare name (decision d, 2026-10-17)
       const sh = shape(text, st, missing); sh.style = styleId;
@@ -1330,7 +1334,7 @@
         if (!m.clear) continue;   // under a control or past the frame's edge: no name either (the page checks the mark again on every frame)
         const row = m.own;
         if (row && row.name && !(!m.cls && PHYSICAL[row.kind] && show.physical === false)) {   // (2026-10-19) a mark of an off class never gets here; a flagged physical AREA of places.js (a range, a region) follows Physical
-          const style = STUDY_POINT[row.kind] ? (row.kind === "capital" ? "capital" : row.kind === "city" ? "city" : "town") : styleFor(row, 0), st2 = METRICS[style];
+          const style = STUDY_POINT[row.kind] ? (row.kind === "capital" ? "capital" : row.kind === "city" ? "city" : "town") : styleFor(row, 0, q.selected), st2 = METRICS[style];
           if (st2) {
             /* THE LABEL'S TEXT (decision f): no parenthetical, the short name past 28 characters, two lines past 22 (AtlasStudy.labelText); the popup keeps the full name */
             const lt = AS.labelText(rn(row.name, row.kind), row.aliases, { qualified: qualified(row.name) });
@@ -1523,6 +1527,10 @@
      with the view's own projection: no mask pass, no read-back, exact at any pan, pinch or turn. A ring an arc of the level leaves out (arcMinLod) is left out. */
   function handleFaceRings(msg, post) {
     const rings = [], faces = [], transfer = [];
+    if (msg.core) {   // a country of today (Spotlight's second pass, 2026-12-04): its rings on the core topology, the core's own unit vectors
+      if (CORE) { const level = Math.max(0, Math.min(2, msg.level | 0)); for (const fi of msg.faces || []) { const f = CORE.T.faces[fi]; if (!f) continue; faces.push(fi); for (const ring of faceRings(CORE.T, f, level)) { const a = new Float32Array(ring.length * 3); let k = 0; for (const i of ring) { a[k++] = CORE.pos[3 * i]; a[k++] = CORE.pos[3 * i + 1]; a[k++] = CORE.pos[3 * i + 2]; } rings.push(a); transfer.push(a.buffer); } } }
+      post({ type: "face-rings", seq: msg.seq, faces, rings }, transfer); return;
+    }
     const S = msg.slot ? slotOf(msg) : HIST;   // a border pack's faces name their slot (2026-11-20); every other caller asks the history's
     if (S) {
       const level = Math.max(0, Math.min(2, msg.level | 0)), L = histLevel(level, S);

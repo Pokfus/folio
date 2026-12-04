@@ -60,7 +60,7 @@ async function readLabels(page) {
       const live = new Map(c.labelsLive().map((l) => [l.p.id, [l.dx, l.dy]]));
       const out = [];
       for (const p of placed.placed) {
-        const ink = p.selected ? col.selected : ({ sea: 1, ocean: 1, gulf: 1, strait: 1, lake: 1, river: 1 })[p.kind] ? col.water : col.ink;
+        const ink = p.selected ? col.selected : ({ sea: 1, ocean: 1, gulf: 1, strait: 1, lake: 1, river: 1 })[p.kind] ? col.water : (col.soft && (col.softStyles || []).includes(p.style)) ? col.soft : col.ink;   // a region's or a range's grey capitals (Spotlight, 2026-12-04)
         if (!live.has(p.id) || p.alpha < 0.9) { out.push(Object.assign({}, p, { off: true })); continue; }   // laid out but not drawn: under a control, clipped by the page (the labels suite's `live`), or a study name fading at the limb (alpha = z / 0.2)
         const sh = live.get(p.id), b = [p.box[0] + sh[0] - 3, p.box[1] + sh[1] - 3, p.box[2] + sh[0] + 3, p.box[3] + sh[1] + 3];
         const x0 = Math.max(0, Math.floor(b[0] * dpr)), y0 = Math.max(0, Math.floor(b[1] * dpr)), x1 = Math.min(cv.width, Math.ceil(b[2] * dpr)), y1 = Math.min(cv.height, Math.ceil(b[3] * dpr));

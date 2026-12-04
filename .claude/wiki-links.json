@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-04T04:07Z",
+ "generated": "2026-12-04T18:15Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9314,
-  "redirect-broader": 877,
-  "redirect-variant": 501,
-  "section-redirect": 201,
-  "disambiguation": 154,
-  "none": 1013,
+  "ok": 9475,
+  "redirect-broader": 896,
+  "redirect-variant": 511,
+  "section-redirect": 203,
+  "disambiguation": 157,
+  "none": 1018,
   "disambig-resolved": 108,
   "list-page": 5,
   "search-match": 10,
@@ -95152,6 +95152,1498 @@
    "via": "answer",
    "status": "redirect-broader",
    "from": "First cholera pandemic"
+  },
+  "in-601": {
+   "answer": "Age of Consent Act",
+   "title": "Age of Consent Act, 1891",
+   "url": "https://en.wikipedia.org/wiki/Age_of_Consent_Act,_1891",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-602": {
+   "answer": "Christian missions",
+   "title": "Christian mission",
+   "url": "https://en.wikipedia.org/wiki/Christian_mission",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Christian missions"
+  },
+  "in-603": {
+   "answer": "Indo-Saracenic architecture",
+   "title": "Indo-Saracenic architecture",
+   "url": "https://en.wikipedia.org/wiki/Indo-Saracenic_architecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-604": {
+   "answer": "New Delhi",
+   "title": "New Delhi",
+   "url": "https://en.wikipedia.org/wiki/New_Delhi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-605": {
+   "answer": "Police Act, 1861",
+   "title": "Police Act, 1861",
+   "url": "https://en.wikipedia.org/wiki/Police_Act,_1861",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-606": {
+   "answer": "Indian nationalism",
+   "title": "Indian nationalism",
+   "url": "https://en.wikipedia.org/wiki/Indian_nationalism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-607": {
+   "answer": "Bengal Renaissance",
+   "title": "Bengal Renaissance",
+   "url": "https://en.wikipedia.org/wiki/Bengal_Renaissance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-608": {
+   "answer": "Ram Mohan Roy",
+   "title": "Raja Ram Mohan Roy",
+   "url": "https://en.wikipedia.org/wiki/Raja_Ram_Mohan_Roy",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Ram Mohan Roy"
+  },
+  "in-609": {
+   "answer": "Brahmo Samaj",
+   "title": "Brahmo Samaj",
+   "url": "https://en.wikipedia.org/wiki/Brahmo_Samaj",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-610": {
+   "answer": "Ishwar Chandra Vidyasagar",
+   "title": "Ishwar Chandra Vidyasagar",
+   "url": "https://en.wikipedia.org/wiki/Ishwar_Chandra_Vidyasagar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-611": {
+   "answer": "Arya Samaj",
+   "title": "Arya Samaj",
+   "url": "https://en.wikipedia.org/wiki/Arya_Samaj",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-612": {
+   "answer": "Dayananda Saraswati",
+   "title": "Dayananda Saraswati",
+   "url": "https://en.wikipedia.org/wiki/Dayananda_Saraswati",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-613": {
+   "answer": "Ramakrishna Mission",
+   "title": "Ramakrishna Mission",
+   "url": "https://en.wikipedia.org/wiki/Ramakrishna_Mission",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-614": {
+   "answer": "Aligarh Movement",
+   "title": "Aligarh Movement",
+   "url": "https://en.wikipedia.org/wiki/Aligarh_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-615": {
+   "answer": "Syed Ahmad Khan",
+   "title": "Syed Ahmad Khan",
+   "url": "https://en.wikipedia.org/wiki/Syed_Ahmad_Khan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-616": {
+   "answer": "Jyotirao Phule",
+   "title": "Jyotirao Phule",
+   "url": "https://en.wikipedia.org/wiki/Jyotirao_Phule",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-617": {
+   "answer": "Justice Party",
+   "title": "Justice Party (India)",
+   "url": "https://en.wikipedia.org/wiki/Justice_Party_(India)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-618": {
+   "answer": "Indian National Congress",
+   "title": "Indian National Congress",
+   "url": "https://en.wikipedia.org/wiki/Indian_National_Congress",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-619": {
+   "answer": "Surat Split",
+   "title": "Surat Split",
+   "url": "https://en.wikipedia.org/wiki/Surat_Split",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-620": {
+   "answer": "Gopal Krishna Gokhale",
+   "title": "Gopal Krishna Gokhale",
+   "url": "https://en.wikipedia.org/wiki/Gopal_Krishna_Gokhale",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-621": {
+   "answer": "Bal Gangadhar Tilak",
+   "title": "Bal Gangadhar Tilak",
+   "url": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-622": {
+   "answer": "Swadeshi movement",
+   "title": "Swadeshi movement",
+   "url": "https://en.wikipedia.org/wiki/Swadeshi_movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-623": {
+   "answer": "Partition of Bengal",
+   "title": "Partition of Bengal (1905)",
+   "url": "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-624": {
+   "answer": "Revolutionary movement for Indian independence",
+   "title": "Revolutionary movement for Indian independence",
+   "url": "https://en.wikipedia.org/wiki/Revolutionary_movement_for_Indian_independence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-625": {
+   "answer": "All-India Muslim League",
+   "title": "All-India Muslim League",
+   "url": "https://en.wikipedia.org/wiki/All-India_Muslim_League",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-626": {
+   "answer": "Morley–Minto Reforms",
+   "title": "Indian Councils Act 1909",
+   "url": "https://en.wikipedia.org/wiki/Indian_Councils_Act_1909",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Morley–Minto Reforms"
+  },
+  "in-627": {
+   "answer": "Separate electorates",
+   "title": "Reserved political positions in India",
+   "url": "https://en.wikipedia.org/wiki/Reserved_political_positions_in_India",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Separate electorates"
+  },
+  "in-628": {
+   "answer": "Reunification of Bengal",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Indian reunification",
+    "Bengal Presidency",
+    "Free State of Bengal",
+    "List of governors of the Bengal Presidency",
+    "Presidencies and provinces of British India"
+   ]
+  },
+  "in-629": {
+   "answer": "Ghadar Party",
+   "title": "Ghadar movement",
+   "url": "https://en.wikipedia.org/wiki/Ghadar_movement",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ghadar Party"
+  },
+  "in-630": {
+   "answer": "Home Rule movement",
+   "title": "Indian Home Rule movement",
+   "url": "https://en.wikipedia.org/wiki/Indian_Home_Rule_movement",
+   "via": "manual",
+   "status": "ok",
+   "from": "Home Rule movement",
+   "manual": true
+  },
+  "in-631": {
+   "answer": "Annie Besant",
+   "title": "Annie Besant",
+   "url": "https://en.wikipedia.org/wiki/Annie_Besant",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-632": {
+   "answer": "Lucknow Pact",
+   "title": "Lucknow Pact",
+   "url": "https://en.wikipedia.org/wiki/Lucknow_Pact",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-633": {
+   "answer": "Montagu–Chelmsford Reforms",
+   "title": "Montagu–Chelmsford Reforms",
+   "url": "https://en.wikipedia.org/wiki/Montagu%E2%80%93Chelmsford_Reforms",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-634": {
+   "answer": "Rowlatt Act",
+   "title": "Rowlatt Act",
+   "url": "https://en.wikipedia.org/wiki/Rowlatt_Act",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-635": {
+   "answer": "Jallianwala Bagh massacre",
+   "title": "Jallianwala Bagh massacre",
+   "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-636": {
+   "answer": "Mahatma Gandhi",
+   "title": "Mahatma Gandhi",
+   "url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-637": {
+   "answer": "Natal Indian Congress",
+   "title": "Natal Indian Congress",
+   "url": "https://en.wikipedia.org/wiki/Natal_Indian_Congress",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-638": {
+   "answer": "Satyagraha",
+   "title": "Satyagraha",
+   "url": "https://en.wikipedia.org/wiki/Satyagraha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-639": {
+   "answer": "Champaran Satyagraha",
+   "title": "Champaran Satyagraha",
+   "url": "https://en.wikipedia.org/wiki/Champaran_Satyagraha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-640": {
+   "answer": "Ahmedabad mill strike",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ahmedabad",
+    "Timeline of Ahmedabad",
+    "All India Trade Union Congress",
+    "Anasuya Sarabhai",
+    "Kheda Satyagraha of 1918"
+   ]
+  },
+  "in-641": {
+   "answer": "Khilafat Movement",
+   "title": "Khilafat Movement",
+   "url": "https://en.wikipedia.org/wiki/Khilafat_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-642": {
+   "answer": "Non-cooperation movement",
+   "title": "Non-cooperation movement (1919–1922)",
+   "url": "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922)",
+   "via": "manual",
+   "status": "ok",
+   "from": "Non-cooperation movement",
+   "manual": true
+  },
+  "in-643": {
+   "answer": "Chauri Chaura incident",
+   "title": "Chauri Chaura incident",
+   "url": "https://en.wikipedia.org/wiki/Chauri_Chaura_incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-644": {
+   "answer": "Swaraj Party",
+   "title": "Swaraj Party",
+   "url": "https://en.wikipedia.org/wiki/Swaraj_Party",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-645": {
+   "answer": "Simon Commission",
+   "title": "Simon Commission",
+   "url": "https://en.wikipedia.org/wiki/Simon_Commission",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-646": {
+   "answer": "Bhagat Singh",
+   "title": "Bhagat Singh",
+   "url": "https://en.wikipedia.org/wiki/Bhagat_Singh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-647": {
+   "answer": "Hindustan Socialist Republican Association",
+   "title": "Hindustan Socialist Republican Association",
+   "url": "https://en.wikipedia.org/wiki/Hindustan_Socialist_Republican_Association",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-648": {
+   "answer": "Purna Swaraj",
+   "title": "Purna Swaraj",
+   "url": "https://en.wikipedia.org/wiki/Purna_Swaraj",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-649": {
+   "answer": "Salt March",
+   "title": "Salt March",
+   "url": "https://en.wikipedia.org/wiki/Salt_March",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-650": {
+   "answer": "Civil Disobedience Movement",
+   "title": "Civil disobedience",
+   "url": "https://en.wikipedia.org/wiki/Civil_disobedience",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Civil Disobedience Movement"
+  },
+  "in-651": {
+   "answer": "Round Table Conferences",
+   "title": "Round Table Conferences (India)",
+   "url": "https://en.wikipedia.org/wiki/Round_Table_Conferences_(India)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-652": {
+   "answer": "B. R. Ambedkar",
+   "title": "B. R. Ambedkar",
+   "url": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-653": {
+   "answer": "Poona Pact",
+   "title": "Poona Pact",
+   "url": "https://en.wikipedia.org/wiki/Poona_Pact",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-654": {
+   "answer": "Mahad Satyagraha",
+   "title": "Mahad Satyagraha",
+   "url": "https://en.wikipedia.org/wiki/Mahad_Satyagraha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-655": {
+   "answer": "Government of India Act 1935",
+   "title": "Government of India Act 1935",
+   "url": "https://en.wikipedia.org/wiki/Government_of_India_Act_1935",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-656": {
+   "answer": "1937 Indian provincial elections",
+   "title": "1937 Indian provincial elections",
+   "url": "https://en.wikipedia.org/wiki/1937_Indian_provincial_elections",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-657": {
+   "answer": "Jawaharlal Nehru",
+   "title": "Jawaharlal Nehru",
+   "url": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-658": {
+   "answer": "Subhas Chandra Bose",
+   "title": "Subhas Chandra Bose",
+   "url": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-659": {
+   "answer": "Indian National Army",
+   "title": "Indian National Army",
+   "url": "https://en.wikipedia.org/wiki/Indian_National_Army",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-660": {
+   "answer": "Day of Deliverance",
+   "title": "Day of Deliverance",
+   "url": "https://en.wikipedia.org/wiki/Day_of_Deliverance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-661": {
+   "answer": "Cripps Mission",
+   "title": "Cripps Mission",
+   "url": "https://en.wikipedia.org/wiki/Cripps_Mission",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-662": {
+   "answer": "Quit India Movement",
+   "title": "Quit India Movement",
+   "url": "https://en.wikipedia.org/wiki/Quit_India_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-663": {
+   "answer": "Constructive Programme",
+   "title": "Constructive Program",
+   "url": "https://en.wikipedia.org/wiki/Constructive_Program",
+   "via": "variant",
+   "status": "ok"
+  },
+  "in-664": {
+   "answer": "Khadi",
+   "title": "Khadi",
+   "url": "https://en.wikipedia.org/wiki/Khadi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-665": {
+   "answer": "Harijan Sevak Sangh",
+   "title": "Harijan Sevak Sangh",
+   "url": "https://en.wikipedia.org/wiki/Harijan_Sevak_Sangh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-666": {
+   "answer": "Noakhali riots",
+   "title": "Noakhali riots",
+   "url": "https://en.wikipedia.org/wiki/Noakhali_riots",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-667": {
+   "answer": "All India Women's Conference",
+   "title": "All India Women's Conference",
+   "url": "https://en.wikipedia.org/wiki/All_India_Women's_Conference",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-668": {
+   "answer": "Sarojini Naidu",
+   "title": "Sarojini Naidu",
+   "url": "https://en.wikipedia.org/wiki/Sarojini_Naidu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-669": {
+   "answer": "All India Trade Union Congress",
+   "title": "All India Trade Union Congress",
+   "url": "https://en.wikipedia.org/wiki/All_India_Trade_Union_Congress",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-670": {
+   "answer": "Communist Party of India",
+   "title": "Communist Party of India",
+   "url": "https://en.wikipedia.org/wiki/Communist_Party_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-671": {
+   "answer": "Muhammad Ali Jinnah",
+   "title": "Muhammad Ali Jinnah",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-672": {
+   "answer": "Two-nation theory",
+   "title": "Two-nation theory",
+   "url": "https://en.wikipedia.org/wiki/Two-nation_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-673": {
+   "answer": "Lahore Resolution",
+   "title": "Lahore Resolution",
+   "url": "https://en.wikipedia.org/wiki/Lahore_Resolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-674": {
+   "answer": "Direct Action Day",
+   "title": "Direct Action Day",
+   "url": "https://en.wikipedia.org/wiki/Direct_Action_Day",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-675": {
+   "answer": "Great Calcutta Killings",
+   "title": "Direct Action Day",
+   "url": "https://en.wikipedia.org/wiki/Direct_Action_Day",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Great Calcutta Killings"
+  },
+  "in-676": {
+   "answer": "Cabinet Mission",
+   "title": "1946 Cabinet Mission to India",
+   "url": "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Cabinet Mission"
+  },
+  "in-677": {
+   "answer": "Interim Government of India",
+   "title": "Interim Government of India",
+   "url": "https://en.wikipedia.org/wiki/Interim_Government_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-678": {
+   "answer": "Louis Mountbatten",
+   "title": "Lord Mountbatten",
+   "url": "https://en.wikipedia.org/wiki/Lord_Mountbatten",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Louis Mountbatten"
+  },
+  "in-679": {
+   "answer": "Mountbatten Plan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Mountbatten Plan",
+   "target": "Partition of India#Mountbatten Plan"
+  },
+  "in-680": {
+   "answer": "Indian Independence Act 1947",
+   "title": "Indian Independence Act 1947",
+   "url": "https://en.wikipedia.org/wiki/Indian_Independence_Act_1947",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-681": {
+   "answer": "Radcliffe Line",
+   "title": "Radcliffe Line",
+   "url": "https://en.wikipedia.org/wiki/Radcliffe_Line",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-682": {
+   "answer": "Partition of India",
+   "title": "Partition of India",
+   "url": "https://en.wikipedia.org/wiki/Partition_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-683": {
+   "answer": "East Punjab",
+   "title": "East Punjab",
+   "url": "https://en.wikipedia.org/wiki/East_Punjab",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-684": {
+   "answer": "Partition of Bengal (1947)",
+   "title": "Partition of Bengal (1947)",
+   "url": "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1947)",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-685": {
+   "answer": "East Bengali refugees",
+   "title": "East Bengali refugees",
+   "url": "https://en.wikipedia.org/wiki/East_Bengali_refugees",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-686": {
+   "answer": "Recovery of abducted women",
+   "title": "Violence against women during the Partition of India",
+   "url": "https://en.wikipedia.org/wiki/Violence_against_women_during_the_Partition_of_India",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "in-687": {
+   "answer": "Punjab Boundary Force",
+   "title": "Punjab Boundary Force",
+   "url": "https://en.wikipedia.org/wiki/Punjab_Boundary_Force",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-688": {
+   "answer": "Independence Day",
+   "title": "Independence Day (India)",
+   "url": "https://en.wikipedia.org/wiki/Independence_Day_(India)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-689": {
+   "answer": "Political integration of India",
+   "title": "Political integration of India",
+   "url": "https://en.wikipedia.org/wiki/Political_integration_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-690": {
+   "answer": "Vallabhbhai Patel",
+   "title": "Vallabhbhai Patel",
+   "url": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-691": {
+   "answer": "Operation Polo",
+   "title": "Indian annexation of Hyderabad",
+   "url": "https://en.wikipedia.org/wiki/Indian_annexation_of_Hyderabad",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Operation Polo"
+  },
+  "in-692": {
+   "answer": "Annexation of Junagadh",
+   "title": "Indian annexation of Junagadh",
+   "url": "https://en.wikipedia.org/wiki/Indian_annexation_of_Junagadh",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Annexation of Junagadh"
+  },
+  "in-693": {
+   "answer": "Accession of Jammu and Kashmir",
+   "title": "Instrument of Accession (Jammu and Kashmir)",
+   "url": "https://en.wikipedia.org/wiki/Instrument_of_Accession_(Jammu_and_Kashmir)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Accession of Jammu and Kashmir"
+  },
+  "in-694": {
+   "answer": "Assassination of Mahatma Gandhi",
+   "title": "Assassination of Mahatma Gandhi",
+   "url": "https://en.wikipedia.org/wiki/Assassination_of_Mahatma_Gandhi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-695": {
+   "answer": "Divide and rule",
+   "title": "Divide and conquer",
+   "url": "https://en.wikipedia.org/wiki/Divide_and_conquer",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Divide and rule"
+  },
+  "in-696": {
+   "answer": "Dominion of India",
+   "title": "Dominion of India",
+   "url": "https://en.wikipedia.org/wiki/Dominion_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-697": {
+   "answer": "Constituent Assembly of India",
+   "title": "Constituent Assembly of India",
+   "url": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-698": {
+   "answer": "Constitution of India",
+   "title": "Constitution of India",
+   "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-699": {
+   "answer": "Directive Principles of State Policy",
+   "title": "Directive Principles in India",
+   "url": "https://en.wikipedia.org/wiki/Directive_Principles_in_India",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Directive Principles of State Policy"
+  },
+  "in-700": {
+   "answer": "Federalism in India",
+   "title": "Federalism in India",
+   "url": "https://en.wikipedia.org/wiki/Federalism_in_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-711": {
+   "answer": "Andhra State",
+   "title": "Andhra State",
+   "url": "https://en.wikipedia.org/wiki/Andhra_State",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-712": {
+   "answer": "Non-Aligned Movement",
+   "title": "Non-Aligned Movement",
+   "url": "https://en.wikipedia.org/wiki/Non-Aligned_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-713": {
+   "answer": "Bandung Conference",
+   "title": "Bandung Conference",
+   "url": "https://en.wikipedia.org/wiki/Bandung_Conference",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-714": {
+   "answer": "Panchsheel",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Pañcasīla",
+   "suggestions": [
+    "Panchsheel Nagar district",
+    "Panchsheel Park metro station"
+   ]
+  },
+  "in-715": {
+   "answer": "Annexation of Goa",
+   "title": "Indian annexation of Goa",
+   "url": "https://en.wikipedia.org/wiki/Indian_annexation_of_Goa",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Annexation of Goa"
+  },
+  "in-716": {
+   "answer": "Sino-Indian War",
+   "title": "Sino-Indian War",
+   "url": "https://en.wikipedia.org/wiki/Sino-Indian_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-717": {
+   "answer": "Gulzarilal Nanda",
+   "title": "Gulzarilal Nanda",
+   "url": "https://en.wikipedia.org/wiki/Gulzarilal_Nanda",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-718": {
+   "answer": "Lal Bahadur Shastri",
+   "title": "Lal Bahadur Shastri",
+   "url": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-719": {
+   "answer": "Indo-Pakistani War of 1965",
+   "title": "India–Pakistan war of 1965",
+   "url": "https://en.wikipedia.org/wiki/India%E2%80%93Pakistan_war_of_1965",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Indo-Pakistani War of 1965"
+  },
+  "in-720": {
+   "answer": "Green Revolution in India",
+   "title": "Green Revolution in India",
+   "url": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-721": {
+   "answer": "Indira Gandhi",
+   "title": "Indira Gandhi",
+   "url": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-722": {
+   "answer": "Syndicate",
+   "title": "Syndicate",
+   "url": "https://en.wikipedia.org/wiki/Syndicate",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-723": {
+   "answer": "Privy purse",
+   "title": "Privy Purse",
+   "url": "https://en.wikipedia.org/wiki/Privy_Purse",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Privy purse"
+  },
+  "in-724": {
+   "answer": "Mukti Bahini",
+   "title": "Mukti Bahini",
+   "url": "https://en.wikipedia.org/wiki/Mukti_Bahini",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-725": {
+   "answer": "Indo-Pakistani War of 1971",
+   "title": "India–Pakistan war of 1971",
+   "url": "https://en.wikipedia.org/wiki/India%E2%80%93Pakistan_war_of_1971",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Indo-Pakistani War of 1971"
+  },
+  "in-726": {
+   "answer": "Smiling Buddha",
+   "title": "Smiling Buddha",
+   "url": "https://en.wikipedia.org/wiki/Smiling_Buddha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-727": {
+   "answer": "Emergency",
+   "title": "The Emergency (India)",
+   "url": "https://en.wikipedia.org/wiki/The_Emergency_(India)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-728": {
+   "answer": "Compulsory sterilisation",
+   "title": "Compulsory sterilization",
+   "url": "https://en.wikipedia.org/wiki/Compulsory_sterilization",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Compulsory sterilisation"
+  },
+  "in-729": {
+   "answer": "Janata Party",
+   "title": "Janata Party",
+   "url": "https://en.wikipedia.org/wiki/Janata_Party",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-730": {
+   "answer": "Operation Blue Star",
+   "title": "Operation Blue Star",
+   "url": "https://en.wikipedia.org/wiki/Operation_Blue_Star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-741": {
+   "answer": "Manmohan Singh",
+   "title": "Manmohan Singh",
+   "url": "https://en.wikipedia.org/wiki/Manmohan_Singh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-742": {
+   "answer": "Licence Raj",
+   "title": "Licence Raj",
+   "url": "https://en.wikipedia.org/wiki/Licence_Raj",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-743": {
+   "answer": "Indian IT industry",
+   "title": "Information technology in India",
+   "url": "https://en.wikipedia.org/wiki/Information_technology_in_India",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Indian IT industry"
+  },
+  "in-744": {
+   "answer": "Pokhran-II",
+   "title": "Pokhran-II",
+   "url": "https://en.wikipedia.org/wiki/Pokhran-II",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-745": {
+   "answer": "Kargil War",
+   "title": "Kargil War",
+   "url": "https://en.wikipedia.org/wiki/Kargil_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-746": {
+   "answer": "Kashmir conflict",
+   "title": "Kashmir conflict",
+   "url": "https://en.wikipedia.org/wiki/Kashmir_conflict",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-747": {
+   "answer": "Naxalism",
+   "title": "Naxalism",
+   "url": "https://en.wikipedia.org/wiki/Naxalism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-748": {
+   "answer": "National Democratic Alliance",
+   "title": "National Democratic Alliance",
+   "url": "https://en.wikipedia.org/wiki/National_Democratic_Alliance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-749": {
+   "answer": "Narendra Modi",
+   "title": "Narendra Modi",
+   "url": "https://en.wikipedia.org/wiki/Narendra_Modi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-750": {
+   "answer": "Aadhaar",
+   "title": "Aadhaar",
+   "url": "https://en.wikipedia.org/wiki/Aadhaar",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-751": {
+   "answer": "Hinduism",
+   "title": "Hinduism",
+   "url": "https://en.wikipedia.org/wiki/Hinduism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-752": {
+   "answer": "Hindu",
+   "title": "Hindus",
+   "url": "https://en.wikipedia.org/wiki/Hindus",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Hindu"
+  },
+  "in-753": {
+   "answer": "Dharma",
+   "title": "Dharma",
+   "url": "https://en.wikipedia.org/wiki/Dharma",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-754": {
+   "answer": "Purushartha",
+   "title": "Puruṣārtha",
+   "url": "https://en.wikipedia.org/wiki/Puru%E1%B9%A3%C4%81rtha",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Purushartha"
+  },
+  "in-755": {
+   "answer": "Ashrama",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Ashram (disambiguation)",
+   "suggestions": [
+    "Ashrama, California",
+    "Ashrama (stage)"
+   ]
+  },
+  "in-756": {
+   "answer": "Sanatana dharma",
+   "title": "Sanatan Dharma",
+   "url": "https://en.wikipedia.org/wiki/Sanatan_Dharma",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sanatana dharma"
+  },
+  "in-757": {
+   "answer": "Vedanta",
+   "title": "Vedanta",
+   "url": "https://en.wikipedia.org/wiki/Vedanta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-758": {
+   "answer": "Adi Shankara",
+   "title": "Adi Shankara",
+   "url": "https://en.wikipedia.org/wiki/Adi_Shankara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-759": {
+   "answer": "Advaita Vedanta",
+   "title": "Advaita Vedanta",
+   "url": "https://en.wikipedia.org/wiki/Advaita_Vedanta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-760": {
+   "answer": "Samkhya",
+   "title": "Samkhya",
+   "url": "https://en.wikipedia.org/wiki/Samkhya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-761": {
+   "answer": "Yoga",
+   "title": "Yoga",
+   "url": "https://en.wikipedia.org/wiki/Yoga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-762": {
+   "answer": "Yoga Sutras of Patanjali",
+   "title": "Yoga Sutras of Patanjali",
+   "url": "https://en.wikipedia.org/wiki/Yoga_Sutras_of_Patanjali",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-763": {
+   "answer": "Nyaya",
+   "title": "Nyaya",
+   "url": "https://en.wikipedia.org/wiki/Nyaya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-764": {
+   "answer": "Mimamsa",
+   "title": "Mīmāṃsā",
+   "url": "https://en.wikipedia.org/wiki/M%C4%ABm%C4%81%E1%B9%83s%C4%81",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-765": {
+   "answer": "Six darshanas",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Darshana Banik",
+    "Darshan (Indian religions)",
+    "Ministry of Railways (India)",
+    "List of Hindi films of 2026",
+    "Shad-darshana Darpana"
+   ]
+  },
+  "in-766": {
+   "answer": "Vishnu",
+   "title": "Vishnu",
+   "url": "https://en.wikipedia.org/wiki/Vishnu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-767": {
+   "answer": "Dashavatara",
+   "title": "Dashavatara",
+   "url": "https://en.wikipedia.org/wiki/Dashavatara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-768": {
+   "answer": "Shiva",
+   "title": "Shiva",
+   "url": "https://en.wikipedia.org/wiki/Shiva",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-769": {
+   "answer": "Lingam",
+   "title": "Lingam",
+   "url": "https://en.wikipedia.org/wiki/Lingam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-770": {
+   "answer": "Devi",
+   "title": "Devi",
+   "url": "https://en.wikipedia.org/wiki/Devi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-771": {
+   "answer": "Durga",
+   "title": "Durga",
+   "url": "https://en.wikipedia.org/wiki/Durga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-772": {
+   "answer": "Kali",
+   "title": "Kali",
+   "url": "https://en.wikipedia.org/wiki/Kali",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-773": {
+   "answer": "Ganesha",
+   "title": "Ganesha",
+   "url": "https://en.wikipedia.org/wiki/Ganesha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-774": {
+   "answer": "Hanuman",
+   "title": "Hanuman",
+   "url": "https://en.wikipedia.org/wiki/Hanuman",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-775": {
+   "answer": "Krishna",
+   "title": "Krishna",
+   "url": "https://en.wikipedia.org/wiki/Krishna",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-776": {
+   "answer": "Rama",
+   "title": "Rama",
+   "url": "https://en.wikipedia.org/wiki/Rama",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-777": {
+   "answer": "Ramayana",
+   "title": "Ramayana",
+   "url": "https://en.wikipedia.org/wiki/Ramayana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-778": {
+   "answer": "Mahabharata",
+   "title": "Mahabharata",
+   "url": "https://en.wikipedia.org/wiki/Mahabharata",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-779": {
+   "answer": "Bhagavad Gita",
+   "title": "Bhagavad Gita",
+   "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-780": {
+   "answer": "Vaishnavism",
+   "title": "Vaishnavism",
+   "url": "https://en.wikipedia.org/wiki/Vaishnavism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-781": {
+   "answer": "Shaivism",
+   "title": "Shaivism",
+   "url": "https://en.wikipedia.org/wiki/Shaivism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-782": {
+   "answer": "Shaktism",
+   "title": "Shaktism",
+   "url": "https://en.wikipedia.org/wiki/Shaktism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-783": {
+   "answer": "Tantra",
+   "title": "Tantra",
+   "url": "https://en.wikipedia.org/wiki/Tantra",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-784": {
+   "answer": "Puja",
+   "title": "Puja (Hinduism)",
+   "url": "https://en.wikipedia.org/wiki/Puja_(Hinduism)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-785": {
+   "answer": "Murti",
+   "title": "Murti",
+   "url": "https://en.wikipedia.org/wiki/Murti",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-786": {
+   "answer": "Tirtha",
+   "title": "Tirtha (Hinduism)",
+   "url": "https://en.wikipedia.org/wiki/Tirtha_(Hinduism)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-787": {
+   "answer": "Kumbh Mela",
+   "title": "Kumbh Mela",
+   "url": "https://en.wikipedia.org/wiki/Kumbh_Mela",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-788": {
+   "answer": "Varanasi",
+   "title": "Varanasi",
+   "url": "https://en.wikipedia.org/wiki/Varanasi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-789": {
+   "answer": "Ganges",
+   "title": "Ganges",
+   "url": "https://en.wikipedia.org/wiki/Ganges",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-790": {
+   "answer": "Hindu calendar",
+   "title": "Hindu calendar",
+   "url": "https://en.wikipedia.org/wiki/Hindu_calendar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-791": {
+   "answer": "Diwali",
+   "title": "Diwali",
+   "url": "https://en.wikipedia.org/wiki/Diwali",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-792": {
+   "answer": "Bhakti movement",
+   "title": "Bhakti movement",
+   "url": "https://en.wikipedia.org/wiki/Bhakti_movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-793": {
+   "answer": "Kabir",
+   "title": "Kabir",
+   "url": "https://en.wikipedia.org/wiki/Kabir",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-794": {
+   "answer": "Mirabai",
+   "title": "Mirabai",
+   "url": "https://en.wikipedia.org/wiki/Mirabai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-795": {
+   "answer": "Hindutva",
+   "title": "Hindutva",
+   "url": "https://en.wikipedia.org/wiki/Hindutva",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-796": {
+   "answer": "Buddhism",
+   "title": "Buddhism",
+   "url": "https://en.wikipedia.org/wiki/Buddhism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-797": {
+   "answer": "Tripitaka",
+   "title": "Buddhist canons",
+   "url": "https://en.wikipedia.org/wiki/Buddhist_canons",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Tripitaka"
+  },
+  "in-798": {
+   "answer": "Pali Canon",
+   "title": "Pali Canon",
+   "url": "https://en.wikipedia.org/wiki/Pali_Canon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-799": {
+   "answer": "Theravada",
+   "title": "Theravada",
+   "url": "https://en.wikipedia.org/wiki/Theravada",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-800": {
+   "answer": "First Buddhist council",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "First Buddhist council",
+   "target": "Buddhist councils#First Buddhist council"
+  },
+  "in-701": {
+   "answer": "Reservation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Reservation",
+   "suggestions": [
+    "Reservation (law)",
+    "Reservation in India",
+    "Indian reservation",
+    "Disallowance and reservation",
+    "Reservation (mixtape)",
+    "Table reservation"
+   ]
+  },
+  "in-702": {
+   "answer": "Article 17",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Constitution of India",
+    "Article 370 of the Constitution of India",
+    "President's rule",
+    "Article 74 of the Constitution of India",
+    "India"
+   ]
+  },
+  "in-703": {
+   "answer": "Hindu Code Bill",
+   "title": "Hindu code bills",
+   "url": "https://en.wikipedia.org/wiki/Hindu_code_bills",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Hindu Code Bill"
+  },
+  "in-704": {
+   "answer": "Indo-Pakistani War of 1947–1948",
+   "title": "India–Pakistan war of 1947–1948",
+   "url": "https://en.wikipedia.org/wiki/India%E2%80%93Pakistan_war_of_1947%E2%80%931948",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Indo-Pakistani War of 1947–1948"
+  },
+  "in-705": {
+   "answer": "1951–52 Indian general election",
+   "title": "1951–52 Indian general election",
+   "url": "https://en.wikipedia.org/wiki/1951%E2%80%9352_Indian_general_election",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-706": {
+   "answer": "Five-Year Plans",
+   "title": "Five-year plan",
+   "url": "https://en.wikipedia.org/wiki/Five-year_plan",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Five-Year Plans"
+  },
+  "in-707": {
+   "answer": "Bhakra Dam",
+   "title": "Bhakra Dam",
+   "url": "https://en.wikipedia.org/wiki/Bhakra_Dam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-708": {
+   "answer": "Public sector undertakings",
+   "title": "Public Sector Undertakings in India",
+   "url": "https://en.wikipedia.org/wiki/Public_Sector_Undertakings_in_India",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Public sector undertakings"
+  },
+  "in-709": {
+   "answer": "Land reform",
+   "title": "Land reform",
+   "url": "https://en.wikipedia.org/wiki/Land_reform",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-710": {
+   "answer": "States Reorganisation Act",
+   "title": "States Reorganisation Act, 1956",
+   "url": "https://en.wikipedia.org/wiki/States_Reorganisation_Act,_1956",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-731": {
+   "answer": "Assassination of Indira Gandhi",
+   "title": "Assassination of Indira Gandhi",
+   "url": "https://en.wikipedia.org/wiki/Assassination_of_Indira_Gandhi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-732": {
+   "answer": "1984 anti-Sikh riots",
+   "title": "1984 anti-Sikh riots",
+   "url": "https://en.wikipedia.org/wiki/1984_anti-Sikh_riots",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-733": {
+   "answer": "Bhopal disaster",
+   "title": "Bhopal disaster",
+   "url": "https://en.wikipedia.org/wiki/Bhopal_disaster",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-734": {
+   "answer": "Rajiv Gandhi",
+   "title": "Rajiv Gandhi",
+   "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-735": {
+   "answer": "Indian Peace Keeping Force",
+   "title": "Indian Peace Keeping Force",
+   "url": "https://en.wikipedia.org/wiki/Indian_Peace_Keeping_Force",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-736": {
+   "answer": "Mandal Commission",
+   "title": "Mandal Commission",
+   "url": "https://en.wikipedia.org/wiki/Mandal_Commission",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-737": {
+   "answer": "Bharatiya Janata Party",
+   "title": "Bharatiya Janata Party",
+   "url": "https://en.wikipedia.org/wiki/Bharatiya_Janata_Party",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-738": {
+   "answer": "Ram Janmabhoomi movement",
+   "title": "Ram Janmabhoomi",
+   "url": "https://en.wikipedia.org/wiki/Ram_Janmabhoomi",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ram Janmabhoomi movement"
+  },
+  "in-739": {
+   "answer": "Demolition of the Babri Masjid",
+   "title": "Demolition of the Babri Masjid",
+   "url": "https://en.wikipedia.org/wiki/Demolition_of_the_Babri_Masjid",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-740": {
+   "answer": "1991 economic reforms",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economic liberalisation in India",
+    "1991 Indian economic crisis",
+    "Economy of India",
+    "Reform and opening up",
+    "Economic development in India"
+   ]
   }
  }
 }

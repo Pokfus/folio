@@ -991,11 +991,11 @@ description that must not be written from one tradition's usage alone.
     in-598  Anglo-Hindu law
     in-599  Sati
     in-600  Hindu Widows' Remarriage Act
-    in-601  The Age of Consent Act
-    in-602  Christian missionaries in colonial India
-    in-603  Colonial architecture in India
+    in-601  Age of Consent Act
+    in-602  Christian missions
+    in-603  Indo-Saracenic architecture
     in-604  New Delhi
-    in-605  What colonial rule left behind
+    in-605  Police Act, 1861
 
 ## Nationalism and Independence
 
@@ -1008,37 +1008,37 @@ description that must not be written from one tradition's usage alone.
     in-610  Ishwar Chandra Vidyasagar
     in-611  Arya Samaj
     in-612  Dayananda Saraswati
-    in-613  Ramakrishna and Vivekananda
+    in-613  Ramakrishna Mission
     in-614  Aligarh Movement
     in-615  Syed Ahmad Khan
     in-616  Jyotirao Phule
-    in-617  The non-Brahmin movements
+    in-617  Justice Party
     in-618  Indian National Congress
-    in-619  The Congress moderates
+    in-619  Surat Split
     in-620  Gopal Krishna Gokhale
     in-621  Bal Gangadhar Tilak
     in-622  Swadeshi movement
-    in-623  Partition of Bengal, 1905
-    in-624  The revolutionary movement in India
+    in-623  Partition of Bengal
+    in-624  Revolutionary movement for Indian independence
     in-625  All-India Muslim League
-    in-626  Morley-Minto Reforms
+    in-626  Morley–Minto Reforms
     in-627  Separate electorates
-    in-628  The annulment of the partition of Bengal
+    in-628  Reunification of Bengal
     in-629  Ghadar Party
     in-630  Home Rule movement
-    in-631  Annie Besant in India
+    in-631  Annie Besant
     in-632  Lucknow Pact
-    in-633  Montagu-Chelmsford Reforms
+    in-633  Montagu–Chelmsford Reforms
     in-634  Rowlatt Act
     in-635  Jallianwala Bagh massacre
 
 ### Gandhi and mass politics — `in-gandhi`
 
     in-636  Mahatma Gandhi
-    in-637  Gandhi in South Africa
+    in-637  Natal Indian Congress
     in-638  Satyagraha
-    in-639  Champaran and Kheda
-    in-640  The Ahmedabad mill strike
+    in-639  Champaran Satyagraha
+    in-640  Ahmedabad mill strike
     in-641  Khilafat Movement
     in-642  Non-cooperation movement
     in-643  Chauri Chaura incident
@@ -1052,22 +1052,22 @@ description that must not be written from one tradition's usage alone.
     in-651  Round Table Conferences
     in-652  B. R. Ambedkar
     in-653  Poona Pact
-    in-654  The Dalit movement
+    in-654  Mahad Satyagraha
     in-655  Government of India Act 1935
-    in-656  The provincial elections of 1937
+    in-656  1937 Indian provincial elections
     in-657  Jawaharlal Nehru
     in-658  Subhas Chandra Bose
     in-659  Indian National Army
-    in-660  Congress and the Second World War
-    in-661  The August Offer and the Cripps Mission
+    in-660  Day of Deliverance
+    in-661  Cripps Mission
     in-662  Quit India Movement
-    in-663  Gandhi's constructive programme
+    in-663  Constructive Programme
     in-664  Khadi
-    in-665  Gandhi and untouchability
-    in-666  Gandhi and Hindu-Muslim unity
-    in-667  Women in the Indian national movement
+    in-665  Harijan Sevak Sangh
+    in-666  Noakhali riots
+    in-667  All India Women's Conference
     in-668  Sarojini Naidu
-    in-669  The peasant and workers' movements
+    in-669  All India Trade Union Congress
     in-670  Communist Party of India
 
 ### Independence and Partition — `in-partition`
@@ -1076,27 +1076,27 @@ description that must not be written from one tradition's usage alone.
     in-672  Two-nation theory
     in-673  Lahore Resolution
     in-674  Direct Action Day
-    in-675  The Calcutta killings
+    in-675  Great Calcutta Killings
     in-676  Cabinet Mission
-    in-677  The interim government of 1946
+    in-677  Interim Government of India
     in-678  Louis Mountbatten
-    in-679  The Mountbatten Plan
+    in-679  Mountbatten Plan
     in-680  Indian Independence Act 1947
     in-681  Radcliffe Line
     in-682  Partition of India
-    in-683  The partition of Punjab
-    in-684  The partition of Bengal, 1947
-    in-685  The Partition refugees
-    in-686  Violence against women in the Partition
-    in-687  The human cost of Partition
-    in-688  Indian Independence Day
-    in-689  The integration of the princely states
+    in-683  East Punjab
+    in-684  Partition of Bengal (1947)
+    in-685  East Bengali refugees
+    in-686  Recovery of abducted women
+    in-687  Punjab Boundary Force
+    in-688  Independence Day
+    in-689  Political integration of India
     in-690  Vallabhbhai Patel
-    in-691  The accession of Hyderabad
-    in-692  The accession of Junagadh
-    in-693  The accession of Jammu and Kashmir
-    in-694  The assassination of Gandhi
-    in-695  Explaining Partition
+    in-691  Operation Polo
+    in-692  Annexation of Junagadh
+    in-693  Accession of Jammu and Kashmir
+    in-694  Assassination of Mahatma Gandhi
+    in-695  Divide and rule
 
 ## India since 1947
 
@@ -1105,25 +1105,25 @@ description that must not be written from one tradition's usage alone.
     in-696  Dominion of India
     in-697  Constituent Assembly of India
     in-698  Constitution of India
-    in-699  Fundamental Rights and Directive Principles
-    in-700  Indian federalism
-    in-701  Reservation in India
-    in-702  The abolition of untouchability
-    in-703  Hindu Code Bills
+    in-699  Directive Principles of State Policy
+    in-700  Federalism in India
+    in-701  Reservation
+    in-702  Article 17
+    in-703  Hindu Code Bill
     in-704  Indo-Pakistani War of 1947–1948
-    in-705  The first Indian general election
-    in-706  The Five-Year Plans of India
-    in-707  The big dams of independent India
-    in-708  The Indian public sector
-    in-709  Land reform in India
+    in-705  1951–52 Indian general election
+    in-706  Five-Year Plans
+    in-707  Bhakra Dam
+    in-708  Public sector undertakings
+    in-709  Land reform
     in-710  States Reorganisation Act
-    in-711  The linguistic states movement
+    in-711  Andhra State
     in-712  Non-Aligned Movement
     in-713  Bandung Conference
     in-714  Panchsheel
-    in-715  The annexation of Goa
+    in-715  Annexation of Goa
     in-716  Sino-Indian War
-    in-717  The death of Nehru
+    in-717  Gulzarilal Nanda
     in-718  Lal Bahadur Shastri
     in-719  Indo-Pakistani War of 1965
     in-720  Green Revolution in India
@@ -1131,42 +1131,42 @@ description that must not be written from one tradition's usage alone.
 ### India since 1964 — `in-modern`
 
     in-721  Indira Gandhi
-    in-722  The Congress split of 1969
-    in-723  Bank nationalisation and the privy purses
-    in-724  India and the Bangladesh Liberation War
+    in-722  Syndicate
+    in-723  Privy purse
+    in-724  Mukti Bahini
     in-725  Indo-Pakistani War of 1971
     in-726  Smiling Buddha
-    in-727  The Emergency
-    in-728  The sterilisation campaign
-    in-729  The Janata government
+    in-727  Emergency
+    in-728  Compulsory sterilisation
+    in-729  Janata Party
     in-730  Operation Blue Star
-    in-731  The assassination of Indira Gandhi
-    in-732  The anti-Sikh riots of 1984
+    in-731  Assassination of Indira Gandhi
+    in-732  1984 anti-Sikh riots
     in-733  Bhopal disaster
     in-734  Rajiv Gandhi
-    in-735  The Indian intervention in Sri Lanka
+    in-735  Indian Peace Keeping Force
     in-736  Mandal Commission
-    in-737  The rise of the Bharatiya Janata Party
-    in-738  The Ram Janmabhoomi movement
-    in-739  The demolition of the Babri Masjid
-    in-740  The Indian economic reforms of 1991
+    in-737  Bharatiya Janata Party
+    in-738  Ram Janmabhoomi movement
+    in-739  Demolition of the Babri Masjid
+    in-740  1991 economic reforms
     in-741  Manmohan Singh
-    in-742  Liberalisation and its results
-    in-743  The Indian information technology industry
+    in-742  Licence Raj
+    in-743  Indian IT industry
     in-744  Pokhran-II
     in-745  Kargil War
-    in-746  The Kashmir conflict
+    in-746  Kashmir conflict
     in-747  Naxalism
-    in-748  Coalition politics in India
+    in-748  National Democratic Alliance
     in-749  Narendra Modi
-    in-750  India in the twenty-first century
+    in-750  Aadhaar
 
 ## Religion and Philosophy
 
 ### Hindu traditions — `in-hinduism`
 
     in-751  Hinduism
-    in-752  The word Hindu
+    in-752  Hindu
     in-753  Dharma
     in-754  Purushartha
     in-755  Ashrama
@@ -1177,9 +1177,9 @@ description that must not be written from one tradition's usage alone.
     in-760  Samkhya
     in-761  Yoga
     in-762  Yoga Sutras of Patanjali
-    in-763  Nyaya and Vaisheshika
+    in-763  Nyaya
     in-764  Mimamsa
-    in-765  The six darshanas
+    in-765  Six darshanas
     in-766  Vishnu
     in-767  Dashavatara
     in-768  Shiva
@@ -1199,25 +1199,25 @@ description that must not be written from one tradition's usage alone.
     in-782  Shaktism
     in-783  Tantra
     in-784  Puja
-    in-785  Murti and temple worship
-    in-786  Pilgrimage in India
+    in-785  Murti
+    in-786  Tirtha
     in-787  Kumbh Mela
     in-788  Varanasi
-    in-789  The Ganges as a sacred river
-    in-790  The Hindu calendar
-    in-791  Diwali and Holi
+    in-789  Ganges
+    in-790  Hindu calendar
+    in-791  Diwali
     in-792  Bhakti movement
     in-793  Kabir
     in-794  Mirabai
-    in-795  Hindu reform movements and Hindutva
+    in-795  Hindutva
 
 ### Buddhism and Jainism — `in-buddhism-jainism`
 
     in-796  Buddhism
-    in-797  Buddhist texts
+    in-797  Tripitaka
     in-798  Pali Canon
     in-799  Theravada
-    in-800  The Buddhist councils
+    in-800  First Buddhist council
     in-801  Buddhist monasticism in India
     in-802  Stupa
     in-803  Buddhist cave monasteries of India
@@ -1340,7 +1340,7 @@ description that must not be written from one tradition's usage alone.
     in-909  Indian craft production
     in-910  Indian labour history
     in-911  Industrialisation in independent India
-    in-912  Licence Raj
+    in-912  Bombay Plan
     in-913  Poverty in India and its measurement
     in-914  The Indian informal economy
     in-915  India in the world economy

@@ -92,7 +92,9 @@ exists).
 - The clue must be answerable from what the past was, **never from who studied it**: **never name a
   modern scholar, researcher or excavator** in a question. Ancient authors (Herodotus, Livy, Sima Qian)
   are fine. (Exception: Psychology `ps-` and Philosophy `ph-` cards may name researchers.)
-- The three phrasings must approach the term from **genuinely different angles** (a place, a date, a
+- **No date in a question**: no year, century, millennium, decade, "BCE"/"CE" or figure of years ago.
+  Period names ("the Bronze Age", "the Tang") are fine. Siblings are told apart by who, where and what.
+- The three phrasings must approach the term from **genuinely different angles** (a place, a person, a
   consequence, a function), each answerable from the background.
 - Read each phrasing back with the answer put in the blank. The answer never carries "the", so put
   "the" before the blank wherever the term needs one ("the founding of the _____").
@@ -114,6 +116,13 @@ exists).
 - **At most 2 of the 10 sentences may be about modern discovery or excavation**, and at most 3 about
   modern scholarly debate. The card is about the past, not the people who study it. Prefer "the older
   view that…" to "Smith argues that…".
+- **Never name a modern (post-1800) Western historian or scholar in a background** (2026-12-04, on request,
+  above all in the India collection): not "Macdonell dated…", "Percy Brown answered…", "Childe called it…".
+  State the view ("the Vedic age may have begun…", "a change often called the Neolithic revolution") and let
+  the footnote carry the name. The one exception is the person who coined or originated the answer term
+  itself (John Lubbock, who named the Neolithic). Writers of the period the card is about (Peter Mundy,
+  Tavernier, Bernier) are sources of the past, not modern historians, and may be named.
+- **Mean sentence length ≤ 25 words** (up to 28.5 where the word floor forces it): split a long sentence.
 - Do not end a sentence on a lone capital letter or abbreviation ("the letters A and N."); reword.
 - Never put a double space inside the background.
 
@@ -179,6 +188,7 @@ value ≤64 characters and ≤10 words; every labelled row contains a number. Fo
   the card's category, and never the date of an excavation unless the card is about the dig itself.
 - **Write `BCE` or `CE` on every year before 1000**, and on both halves of "X or Y" ("1188 BCE or
   1177 BCE"). Put `c.` at the front of a range (`c. 668 – 631 BCE`), not in the middle.
+- **Every year the date line prints also appears in the background.**
 - Write a century as the span it means (`c. 700 – 600 BCE`), never "7th century" alone — the site
   sorts cards by the year it can read here. Never "1930s".
 - Deep time: `c. 4.2 – 2 Mya`, `115,000 – 11,700 BP`.
@@ -198,19 +208,24 @@ value ≤64 characters and ≤10 words; every labelled row contains a number. Fo
 
 ### Sources
 
-- **5 to 8** citations, Chicago **note** form, each **ending in a URL** the reader can open, as plain
-  text, then optionally ` [Open access]` or ` [Paywalled]`.
+- **The number is set by `difficulty`** (the tiered bar, `SRC_TARGET_BY_DIFFICULTY` in app.js):
+  **1 → 9, 2 → 8, 3 → 7, 4 → 6, 5 → 5** citations at least. Chicago **note** form, each **ending in a
+  URL** the reader can open, as plain text, then optionally ` [Open access]` or ` [Paywalled]`. Most of a
+  card's sources should be open access.
 - Real scholarship: a journal article (DOI link), a museum or excavation report, an open-access book,
   an ancient author in a published translation (Perseus, LacusCurtius, archive.org), a peer-reviewed
   encyclopedia that cites its own sources (e.g. the Stanford Encyclopedia of Philosophy). **Never
-  Wikipedia.** No author should appear in more than 2 of one card's sources.
+  Wikipedia.** **No modern author in more than 2 of one card's sources; no ancient author in more than 2**
+  (3 where the card is about that author or work). **At least half the sources are modern scholarship**
+  (an ancient text in translation is not).
 - **Cite only works you have actually opened, at a URL you have actually seen work.** Never compose a
   DOI or URL from a pattern; never expand an author's initials into a guessed first name. If you
-  cannot find 5 real sources, give fewer and say so in `notes` — never pad.
+  cannot reach the bar with real sources, give fewer and say so in `notes` — never pad (the card is
+  then not ready to add).
 - A translated ancient work is cited by its ancient author:
   `Livy, <i>The History of Rome</i> 2.1, trans. Canon Roberts (London: Dent, 1905), https://….`
 - A non-English source keeps its own title and adds ` [in French]` (or the language) before the
-  access tag.
+  access tag. **English first; at most one source per non-English language.**
 - Examples of the form:
   - `Author Name, “Article Title,” <i>Journal</i> 12, no. 3 (2017): 289–92, https://doi.org/10.xxxx/yyyy. [Open access]`
   - `Author Name, <i>Book Title</i> (Place: Publisher, 2012), 84–86, https://archive.org/details/xxxx. [Open access]`
@@ -377,13 +392,16 @@ with no single country attached. Same style rules as cards.
 ## Checklist before replying
 
 - [ ] Valid JSON, nothing outside it; every `"` inside an HTML string escaped as `\"`.
-- [ ] Each question: one sentence, 20–34 words, blank mid-sentence, no modern scholar named.
+- [ ] Each question: one sentence, 20–34 words, blank mid-sentence, no modern scholar named, no date.
 - [ ] Exactly 2 extra `questions`, each from a different angle.
 - [ ] `answer` has no leading article and no other card of the SAME collection answers it (other collections may); bold in the background is the term only, article outside.
-- [ ] Background: 10 sentences, 5 + ` <br><br> ` + 5, 270–330 words, a marker on every sentence.
-- [ ] 5–8 sources, each ending in a URL you have actually opened; every source pointed at; no
-      Wikipedia; nothing invented.
-- [ ] Date line ≤4 rows, every year before 1000 marked BCE/CE, or `""`.
+- [ ] Background: 10 sentences, 5 + ` <br><br> ` + 5, 270–330 words, mean ≤25 words a sentence, a
+      marker on every sentence.
+- [ ] Sources at the difficulty's bar (1 → 9 … 5 → 5), each ending in a URL you have actually opened;
+      every source pointed at; no author in more than 2; at least half modern; at most one per
+      non-English language; no Wikipedia; nothing invented.
+- [ ] Date line ≤4 rows, every year before 1000 marked BCE/CE, `c.` never inside a range, every year
+      also in the background — or `""`.
 - [ ] 3–8 tags, kind first; difficulty 1–5; `undatable` set where required.
 - [ ] No `why` set (only the owner's curated sets ship).
 - [ ] One glossary entry per answer term: 3 sentences, 90–110 words, ≥2 sources, markers.

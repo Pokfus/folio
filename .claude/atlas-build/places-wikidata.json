@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-11-28",
+ "retrieved": "2026-12-04",
  "titles": {
   "Lomekwi 3": null,
   "Olduvai Gorge": {
@@ -51572,6 +51572,13 @@
     "Q82794",
     "Q15284"
    ]
+  },
+  "Q96382832": {
+   "label": "destroyed mosque",
+   "tops": [
+    "Q1370598",
+    "Q41176"
+   ]
   }
  },
  "labels": {
@@ -97572,6 +97579,153 @@
    ],
    "label": "Shivpuri",
    "title": "Shivpuri"
+  },
+  "Q2600301": {
+   "coord": [
+    83.5833,
+    26.6333
+   ],
+   "classes": [
+    "Q486972"
+   ],
+   "label": "Chauri Chaura",
+   "title": "Chauri Chaura"
+  },
+  "Q10904104": {
+   "coord": [
+    74.8806,
+    31.6205
+   ],
+   "classes": [
+    "Q1081138",
+    "Q5003624"
+   ],
+   "label": "Jallianwala Bagh",
+   "title": "Jallianwala Bagh"
+  },
+  "Q11864": {
+   "coord": [
+    70.47,
+    21.52
+   ],
+   "classes": [
+    "Q515"
+   ],
+   "label": "Junagadh",
+   "title": "Junagadh"
+  },
+  "Q1381516": {
+   "coord": [
+    77.2144,
+    28.6019
+   ],
+   "classes": [
+    "Q3947",
+    "Q33506"
+   ],
+   "label": "Gandhi Smriti",
+   "title": "Gandhi Smriti"
+  },
+  "Q48723573": {
+   "coord": [
+    85.1133,
+    26.3577
+   ],
+   "classes": [
+    "Q82794"
+   ],
+   "label": "Champaran",
+   "title": "Champaran"
+  },
+  "Q2238564": {
+   "coord": [
+    73.417,
+    18.083
+   ],
+   "classes": [
+    "Q486972"
+   ],
+   "label": "Mahad",
+   "title": "Mahad"
+  },
+  "Q180422": {
+   "coord": [
+    74.8767,
+    31.62
+   ],
+   "classes": [
+    "Q337986"
+   ],
+   "label": "Harmandir Sahib",
+   "title": "Golden Temple"
+  },
+  "Q2088176": {
+   "coord": [
+    76.1256,
+    34.5594
+   ],
+   "classes": [
+    "Q515"
+   ],
+   "label": "Kargil",
+   "title": "Kargil"
+  },
+  "Q656765": {
+   "coord": [
+    82.1944,
+    26.7956
+   ],
+   "classes": [
+    "Q96382832"
+   ],
+   "label": "Babri Masjid",
+   "title": "Babri Masjid"
+  },
+  "Q83436": {
+   "coord": [
+    76.4333,
+    31.4108
+   ],
+   "classes": [
+    "Q3497167",
+    "Q15911738"
+   ],
+   "label": "Bhakra Dam",
+   "title": "Bhakra Dam"
+  },
+  "Q215277": {
+   "coord": [
+    80.0167,
+    9.6647
+   ],
+   "classes": [
+    "Q515",
+    "Q486972"
+   ],
+   "label": "Jaffna",
+   "title": "Jaffna"
+  },
+  "Q186040": {
+   "coord": [
+    82.2044,
+    26.7992
+   ],
+   "classes": [
+    "Q515"
+   ],
+   "label": "Ayodhya",
+   "title": "Ayodhya"
+  },
+  "Q1779576": {
+   "coord": [
+    71.9208,
+    26.9194
+   ],
+   "classes": [
+    "Q3957"
+   ],
+   "label": "Pokhran",
+   "title": "Pokhran"
   }
  },
  "links": {

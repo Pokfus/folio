@@ -4,6 +4,7 @@
 //
 //   node .claude/add-card.js <card.json> [deckId]
 //   node .claude/add-card.js <patch.json> --replace [--no-image] [--dry-run]   (--dry-run: check, write nothing)
+//   Every card is also held to its collection's refinement audit before it is written (audit-gate.js).
 //
 //   A NEW CARD LOOKS FOR ITS WIKIPEDIA ARTICLE HERE (Oct 2026): once the card is written this resolves the
 //   answer term's dedicated English Wikipedia article and writes it onto the card as `wiki`, which the
@@ -1065,6 +1066,29 @@ if (!deck) { console.error("ERROR: deck not found:", deckId, "| available:", lea
     const mine = norm(card.answerText || card.answer), myColl = REPLACE ? collIdx[card.id] : deckColl;
     const twin = mine && cards.find((c) => c.id !== card.id && (collIdx[c.id] || null) === myColl && typeOf(c) === typeOf(card) && norm(c.answerText || c.answer) === mine);
     if (twin) { console.error("ERROR: " + card.id + "'s answer \"" + (card.answerText || card.answer) + "\" is already " + twin.id + "'s in the same collection — an answer is unique within its collection (it may repeat across collections). Choose another term, or pass --allow-twin if the two are different things that share a name."); process.exit(1); }
+  }
+}
+
+/* ---------- THE REFINEMENT AUDIT IS A GATE, NOT A LATER REPORT (2026-12-04, on request: "whenever new cards are
+   added these rules are automatically applied so I won't need to audit") ----------
+   The collection's own audit (greece-audit.js, or its wh- / rm- / cnh- / eg- wrapper; the shared rules under the
+   card's prefix elsewhere) is run on the card as it would ship, against the corpus with it merged in. Any finding
+   that is not a lead refuses the card — the author caps, at least half modern, no date in a question, one source
+   per language, the date line's era / dash / in-prose rules, the chronology pins, the mean sentence length, a
+   picture on two cards, a caption naming its source. On --replace a fault the shipped card already had is only
+   reported, so a patch may fix one thing without fixing everything, but never adds a fault. See audit-gate.js.
+   There is no flag to skip it: a rule that is wrong for a card is changed in the audit, where everyone sees it.
+   `import-batch.js` writes through this file, so a batch is gated too. */
+{
+  const full = REPLACE ? cards : require("./card-io").loadCards().cards;
+  const before = REPLACE ? full.find((c) => c.id === card.id) : null;
+  const g = require("./audit-gate.js").gateCard(card, full, { before });
+  g.leads.forEach(([r, msg]) => console.warn("  audit lead  " + r.padEnd(18) + msg));
+  if (g.faults.length) {
+    console.error("ERROR: " + card.id + " breaks " + g.faults.length + " rule(s) of the refinement audit (" + g.name + "):");
+    g.faults.forEach(([r, msg]) => console.error("         " + r.padEnd(18) + msg));
+    console.error("       The rules are docs/greece-refinement-audit.md \"The rules\" (and the collection's own audit doc); fix the card and run this again.");
+    process.exit(1);
   }
 }
 

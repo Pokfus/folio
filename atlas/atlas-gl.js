@@ -283,6 +283,10 @@
     uniform sampler2D uStyle; uniform float uIdPass; uniform vec4 uFlat; uniform float uUseFlat;
     uniform float uIdOffset;         // the history faces live above 2^18 in the id space (Phase 2a)
     uniform float uHatch; uniform vec3 uHatchB;   // a contested face: stripes of its two claimants' colours, in screen space
+    /* uMul (2026-12-04, the owner: "I can hardly see the relief map within greyed or colored countries"): with relief on, a fill is laid as a MULTIPLY — the
+       frame's colour × mix(1, fill ÷ land, alpha), under the blend (DST_COLOR, SRC_COLOR) = 2 · dst · src, hence the half — so on flat land it is exactly the
+       colour it is without relief and every shade of the hillshade stays under it */
+    uniform float uMul; uniform vec3 uLand;
     out vec4 o;
     void main() {
       if (vZ < 0.0) discard;
@@ -295,9 +299,10 @@
       if (uUseFlat > 0.5) { o = vec4(uFlat.rgb * uFlat.a, uFlat.a); return; }   // lakes: one colour, no style texel
       vec4 s = texelFetch(uStyle, ivec2(id & 255, id >> 8), 0);
       if (s.a < 0.002) discard;
-      if (s.a < 0.006) { o = vec4(0.0); return; }   // a state with NO fill (BARE_ALPHA in atlas.js, 2026-10-18 c): nothing is drawn, but the fragment is not discarded, so the stencil still says HIST
+      if (s.a < 0.006) { o = uMul > 0.5 ? vec4(0.5, 0.5, 0.5, 1.0) : vec4(0.0); return; }   // a state with NO fill (BARE_ALPHA in atlas.js, 2026-10-18 c): nothing is drawn, but the fragment is not discarded, so the stencil still says HIST
       vec3 c = s.rgb;
       if (uHatch > 0.5) { float d = mod(gl_FragCoord.x + gl_FragCoord.y, 12.0); c = d < 6.0 ? s.rgb : uHatchB; }
+      if (uMul > 0.5) { vec3 r = mix(vec3(1.0), c / max(uLand, vec3(0.03)), s.a); float m = max(r.r, max(r.g, r.b)); if (m > 2.0) r *= 2.0 / m; o = vec4(0.5 * r, 1.0); return; }   // past 2 (a dark theme's land), the ratio is scaled whole, so the hue holds
       o = vec4(c * s.a, s.a);
     }`;
   // the stencil pass: tile extents as triangles on the sphere, colour writes off; only z matters
@@ -541,6 +546,10 @@
        reader's on a side) } or null. `keepTex` is a style texture of the same shape as `styleTex` with only the reader's faces opaque — a pass writes the HIST stencil bit through it, so the one empty-land darkening
        (drawHistoryDim: LAND and not HIST) shades every other country, and `maskTex` the arc table the border shader reads. `styleOverride` swaps the face pass's texture for that pass. */
     let personal = null, keepTex = null, maskTex = null, styleOverride = null, pGen = 0;
+    let relOn = false;   // this frame draws relief: the fills over it multiply (FS_FACE uMul)
+    /* the divisor is the land the relief paints, the ramp's sea-level texel (a dark theme's is far lighter than its palette land), so a fill keeps its colour on the lowlands */
+    const mulFill = (P, on) => { gl.uniform1f(P.u.uMul, on ? 1 : 0); if (on) { const L = ramp && ramp.length >= 3 ? [ramp[0] / 255, ramp[1] / 255, ramp[2] / 255] : palette.land; gl.uniform3f(P.u.uLand, L[0], L[1], L[2]); gl.blendFunc(gl.DST_COLOR, gl.SRC_COLOR); } };
+    const mulDone = (on) => { if (on) gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); };
     let tintTex = null, tintOn = false;   // 2026-10-24: the selected and highlighted faces only, at TINT_ALPHA — laid again over the relief, which otherwise covers their fill (a map card's gold state showed only its outline)
     const TINT_ALPHA = 0.8;
     /* THE GPU'S OWN TIME PER FRAME (Phase 2a, task 0b): where EXT_disjoint_timer_query_webgl2 exists, every rendered frame is
@@ -564,7 +573,7 @@
         gl.deleteQuery(h.q);
       }
     }
-    let faceCount = 0, selected = -1, selMap = null;   // selMap (Phase 4): face index → [r,g,b] for a HIGHLIGHT of many faces in their own colours (a card window's state, a war's two sides)
+    let faceCount = 0, selected = -1, selMap = null, faceBase = null, baseAlpha = 0.78;   // faceBase (Spotlight, 2026-12-04): face index → [r,g,b], a country of today's own colour on the Atlas page, laid at baseAlpha   // selMap (Phase 4): face index → [r,g,b] for a HIGHLIGHT of many faces in their own colours (a card window's state, a war's two sides)
     let histBorderColor = [0.4, 0.4, 0.45], histBorderWidth = 1.1;
     let presenceDark = false;                 // 2c: screen instead of multiply on a dark theme
     let pickOpts = null;                      // 2c: an ID pass may draw one layer only ("states" | "presence") and skip faces already found
@@ -709,9 +718,13 @@
       const land = palette.land, sel = palette.selected;
       let tint = false;
       for (let i = 0; i < faceCount; i++) {
-        const hl = i !== selected && selMap && selMap.get(i), c = i === selected ? sel : hl || land;
+        const hl = i !== selected && selMap && selMap.get(i), base = !hl && faceBase && faceBase.get(i);
+        /* a base face (Spotlight): its colour at baseAlpha over the land in the face pass, and laid again at baseAlpha over the relief in the tint pass, as a past state's slot
+           colour is; a selected face that has one keeps it (the page greys the others instead of gilding the one) */
+        const c = base ? [land[0] + (base[0] - land[0]) * baseAlpha, land[1] + (base[1] - land[1]) * baseAlpha, land[2] + (base[2] - land[2]) * baseAlpha] : i === selected ? sel : hl || land;
         px[4 * i] = c[0] * 255; px[4 * i + 1] = c[1] * 255; px[4 * i + 2] = c[2] * 255; px[4 * i + 3] = hl ? 254 : 255;   // 254: a highlighted face — the second face pass draws only these
-        if (i === selected || hl) { tp[4 * i] = c[0] * 255; tp[4 * i + 1] = c[1] * 255; tp[4 * i + 2] = c[2] * 255; tp[4 * i + 3] = 255 * TINT_ALPHA; tint = true; }
+        if (base) { tp[4 * i] = base[0] * 255; tp[4 * i + 1] = base[1] * 255; tp[4 * i + 2] = base[2] * 255; tp[4 * i + 3] = 255 * baseAlpha; tint = true; }
+        else if (i === selected || hl) { tp[4 * i] = c[0] * 255; tp[4 * i + 1] = c[1] * 255; tp[4 * i + 2] = c[2] * 255; tp[4 * i + 3] = 255; tint = true; }   // the face's own colour, whole: the multiply (FS_FACE uMul) makes it that colour on flat land, the hillshade kept
       }
       const up = (t, b) => {
         gl.bindTexture(gl.TEXTURE_2D, t);
@@ -792,11 +805,12 @@
       const rot = view.rot, cx = view.cx * dpr, cy = view.cy * dpr, radius = view.radius * dpr;
       const P = prog.face; common(P, view, R);
       gl.uniform1f(P.u.uIdPass, idPass ? 1 : 0); gl.uniform1f(P.u.uIdOffset, 0); gl.uniform1f(P.u.uHatch, 0);
+      const mul = !idPass && relOn && !flat && styleOverride === tintTex; mulFill(P, mul);   // the tint pass over the relief (today's slot colours, a window's shaded place)
       if (flat) { gl.uniform1f(P.u.uUseFlat, 1); gl.uniform4f(P.u.uFlat, flat[0], flat[1], flat[2], 1); } else gl.uniform1f(P.u.uUseFlat, 0);
       gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, styleOverride || styleTex); gl.uniform1i(P.u.uStyle, 0);
       gl.bindVertexArray(vao);
       for (const [start, count] of visibleRuns(range, cap, rot, radius, cx, cy, margin)) { gl.drawElements(gl.TRIANGLES, count, u16 ? gl.UNSIGNED_SHORT : gl.UNSIGNED_INT, start * (u16 ? 2 : 4)); stats.draws++; stats[counter] += count / 3; }
-      gl.bindVertexArray(null);
+      gl.bindVertexArray(null); mulDone(mul); if (mul) gl.uniform1f(P.u.uMul, 0);
     }
     /* a country's face, then the admin-1 faces that overlap it (Phase 4b: a second bucketed list in the same index buffer, drawn after every parent triangle — the order that keeps a selected state whole) */
     function drawFaces(Lv, view, idPass, R) {
@@ -947,6 +961,7 @@
       if (idPass && pickOpts && pickOpts.layer === "presence") return;   // 2c: a presence-only ID pass
       const P = prog.face; common(P, view, R);
       gl.uniform1f(P.u.uIdPass, idPass ? 1 : 0); gl.uniform1f(P.u.uIdOffset, idPass ? HIST_FACE_BASE : 0); gl.uniform1f(P.u.uUseFlat, 0);
+      const mul = !idPass && relOn; mulFill(P, mul);   // a past state's slot colour over the relief
       gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, S.styleTex); gl.uniform1i(P.u.uStyle, 0);
       // only where the land fills wrote the LAND bit: the fill is masked by the land, whatever level drew it. With the darkening on (hv.dim, a past year on the Atlas
       // page), a fill that is not fading out also marks the HIST bit — the cover the darkening pass leaves alone (a fading fill is last year's: its land darkens at once)
@@ -963,7 +978,7 @@
         if (!idPass && hv.strokePx > 0 && m.gpu.coast) strokes.push({ m, f });
       }
       gl.bindVertexArray(null);
-      gl.uniform1f(P.u.uHatch, 0); gl.uniform1f(P.u.uIdOffset, 0);
+      gl.uniform1f(P.u.uHatch, 0); gl.uniform1f(P.u.uIdOffset, 0); mulDone(mul); gl.uniform1f(P.u.uMul, 0);
       if (mark) { gl.stencilMask(0); gl.stencilOp(gl.KEEP, gl.KEEP, gl.KEEP); }
       // the coast stroke in the fill colour (its alpha), as wide as the level's tolerance: the fill never stops short of the finer coast
       if (strokes.length) {
@@ -1105,6 +1120,7 @@
     function drawScene(view, idPass) {
       const rot = view.rot, cx = view.cx * dpr, cy = view.cy * dpr, radius = view.radius * dpr;
       const rel = !idPass && debug.relief && view.relief && view.relief.on && relief.get("0") && relief.get("0").gpu && ramp ? view.relief : null;
+      relOn = !!rel;
       const strength = rel ? rel.strength : 0, fade = rel ? rel.fade : 0;
       const patches = [];
       if (rel && fade > 0) for (const k of rel.tiles || []) { const r = relief.get(k); if (r && r.gpu) patches.push(r); }
@@ -1447,6 +1463,8 @@
       select(face) { selected = face == null ? -1 : face; if (faceCount && !lost) buildStyle(); },
       /* Phase 4: highlight many faces at once, each in its own colour — a Map of face index → [r,g,b] (0–1), or null to clear. The face fill is the only thing it changes; the outline is the window's. */
       highlight(map) { selMap = map && map.size ? map : null; if (faceCount && !lost) buildStyle(); },
+      faceBaseNow() { return [faceBase, baseAlpha]; },
+      setFaceBase(map, alpha) { faceBase = map && map.size ? map : null; if (alpha != null) baseAlpha = alpha; if (faceCount && !lost) buildStyle(); },
       resize(cssW, cssH, ratio) {
         dpr = Math.min(2, ratio || 1);
         W = Math.max(1, Math.round(cssW * dpr)); H = Math.max(1, Math.round(cssH * dpr));

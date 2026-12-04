@@ -121,7 +121,17 @@
   /* THE WHOLE-STATE SELECTION (2026-10-18; the owner: "like in Atlas v1"): the card windows' own gold (atlas-windows.js TINT_SEL) — the fill is the land blended with
      the gold at 0.24 (the history fill's own alpha does the blend), the outline 2.6 px and the glow 9 px are stroked on the label canvas from the face's rings */
   const SEL_GOLD = { rgb: [1, 178 / 255, 46 / 255], a: 0.24, line: "rgba(255,192,74,1)", glow: "rgba(255,184,60,0.75)", width: 2.6, blur: 9 };
-  const HIST_BORDER_W = 1.1;   // CSS px: a past year's borders (1.6 from 2026-10-25 to 2026-11-29, when the owner found them "excessively thick" and asked for the darker empty land instead, HIST_DIM_MAP)
+  /* THE SPOTLIGHT FILLS (2026-12-04, on request: "non-highlighted states … look indistinguishable from each other and regions around them"; the owner chose the Spotlight
+     design). On the Atlas page every past state is a flat colour from five, no two neighbours alike (`assignSlots`); a people keeps its stipple; the card windows and Find it keep
+     their plain states, since there a colour means a side, a group or a pick. A selected state keeps its colour, lifted on a shadow with a dark outline (`drawSelection`), and
+     every other state turns grey (`entColour`). SLOT_DEEP / SLOT_TINT_NIGHT are each slot's deep shade and pale tint, for the selected name's Poster. */
+  const SLOT_DAY = ["#eaa743", "#de6f62", "#86b471", "#b48ed0", "#e6cd56"];
+  const SLOT_NIGHT = ["#94692a", "#8e4141", "#4f7a43", "#715490", "#8e7f30"];
+  const SLOT_DEEP = ["#7f500c", "#8a2a22", "#37612a", "#573a7e", "#6e5a0c"];
+  const SLOT_TINT_NIGHT = ["#ffd08a", "#ffb3a8", "#c2e4ac", "#e2cbf6", "#f4e49a"];
+  const SLOT_ALPHA = 0.78, SLOT_ALPHA_DARK = 0.85;   // a state's fill over the land: enough for a flat colour, a little relief still showing through
+  const SLOT_DIM_ALPHA = 0.55;   // every other state while one is selected: grey, at this share of its alpha
+  const HIST_BORDER_W = 1.0;   // CSS px: a past year's borders, dark — the coast's width, so a state's outline is ONE line, land and sea (2026-12-04, the owner: "land borders on historical maps are extra thick while coastal borders are non-existent"; 1.4 that morning, 1.1 from 2026-11-29)
   const HIST_DIM_MAP = 0.88;   // 2026-11-29, on request ("countries should be contrasted from stateless areas by those stateless areas being slightly darker on historical maps"): on Map and Full the land no state or people covers in a past year is slightly darker — the borders went back to 1.1 px at the same time; Personal keeps HIST_DIM
   const HIST_DIM = 0.5;   // 2026-10-18: the land no state or people covers in a past year is drawn at half its luminance (the owner's 50 %; v1's Full Atlas measured 0.78, outside the 10 points that would have kept its number), on the Atlas page only — a card window and Find it never darken; since 2026-10-25 the Personal Atlas only (its undiscovered ground), never Map or Full
   const WAR_FILL_BOOST = 1.3;   // a side's tint is read against a state's own colour: 30 % stronger than a state's fill (2d)
@@ -142,29 +152,39 @@
      theme's serif, else its display face when that is a serif, else Lora; no webfont added) — and a point's (capital, city, town) keeps the sans.
      `size` is CSS px; `track` the letter spacing in px (ours, drawn glyph by glyph — never the canvas's
      letterSpacing); `caps` draws lower-case letters as capitals at `smallScale` of the size. */
+  /* THE SPOTLIGHT NAMES (2026-12-04, on request: the owner chose the "Spotlight" design of six, with its "Poster" highlight). Every area's name — a state, a
+     region, a range, an island, a people, a water — is set in Archivo Narrow (face "atlas", self-hosted in fonts/, OFL), a state's in bold FULL capitals (`small: 1`:
+     the lower-case letters drawn as capitals of the same size, not small capitals), a water's in a medium italic, a region's and a range's in widely spaced grey
+     capitals (`soft`), a people's in spaced italic. A point's name (capital, city, town — the red marks') keeps the sans and its look. The selected state's or people's
+     name is the POSTER (`poster`): half again as large, cream letters outlined and stepped back on a solid shadow in the state's own deep colour (renderSprite;
+     the worker picks `poster-*` for the row that is `q.selected`). docs/atlas.md §2 "The Spotlight design". */
   const STYLES = [
-    { id: "country-l", face: "area", size: 17, weight: 700, caps: true, track: 2.4 },
-    { id: "country-m", face: "area", size: 13.5, weight: 700, caps: true, track: 1.8 },
-    { id: "country-s", face: "area", size: 11, weight: 700, caps: true, track: 1.1 },
-    { id: "admin1", face: "area", size: 10.5, weight: 600, caps: true, track: 1.0 },
+    { id: "country-l", face: "atlas", size: 17, weight: 700, caps: true, small: 1, track: 1 },
+    { id: "country-m", face: "atlas", size: 13.6, weight: 700, caps: true, small: 1, track: 0.8 },
+    { id: "country-s", face: "atlas", size: 11.2, weight: 700, caps: true, small: 1, track: 0.66 },
+    { id: "admin1", face: "atlas", size: 10.5, weight: 600, caps: true, small: 1, track: 0.8 },
     { id: "capital", face: "sans", size: 12.5, weight: 700, caps: false, track: 0 },
     { id: "city", face: "sans", size: 11.5, weight: 600, caps: false, track: 0 },
     { id: "town", face: "sans", size: 10, weight: 500, caps: false, track: 0 },
-    { id: "water-l", face: "area", size: 15, weight: 400, italic: true, caps: false, track: 1.6 },
-    { id: "water-m", face: "area", size: 12.5, weight: 400, italic: true, caps: false, track: 0.8 },
-    { id: "water-s", face: "area", size: 11, weight: 400, italic: true, caps: false, track: 0.3 },
-    { id: "river", face: "area", size: 11, weight: 400, italic: true, caps: false, track: 0.2 },
-    { id: "region-l", face: "area", size: 13, weight: 600, caps: true, track: 3.0 },
-    { id: "region", face: "area", size: 10.5, weight: 600, caps: true, track: 1.8 },
-    { id: "range", face: "area", size: 10.5, weight: 600, caps: true, track: 1.6 },
-    { id: "island", face: "area", size: 10, weight: 500, caps: false, track: 0.8 },
-    // a people's or a culture's name (2c, design §2.5): SPACED ITALIC, mixed case — the territory's small capitals' opposite; the same face as water's italic
-    // but tracked wide and in ink, so an italic name is told from a sea's by its spacing and its colour as well as by where it lies
-    { id: "people-l", face: "area", size: 16, weight: 400, italic: true, caps: false, track: 4.2 },
-    { id: "people-m", face: "area", size: 13.5, weight: 400, italic: true, caps: false, track: 3.2 },
-    { id: "people-s", face: "area", size: 11.5, weight: 400, italic: true, caps: false, track: 2.4 },
+    { id: "water-l", face: "atlas", size: 17, weight: 500, italic: true, caps: false, track: 1.2 },
+    { id: "water-m", face: "atlas", size: 13.5, weight: 500, italic: true, caps: false, track: 1 },
+    { id: "water-s", face: "atlas", size: 12, weight: 500, italic: true, caps: false, track: 0.6 },
+    { id: "river", face: "atlas", size: 12, weight: 500, italic: true, caps: false, track: 0.4 },
+    { id: "region-l", face: "atlas", size: 15, weight: 600, caps: true, small: 1, track: 8, soft: true },
+    { id: "region", face: "atlas", size: 11.5, weight: 600, caps: true, small: 1, track: 4, soft: true },
+    { id: "range", face: "atlas", size: 11.5, weight: 600, caps: true, small: 1, track: 3, soft: true },
+    { id: "island", face: "atlas", size: 11, weight: 600, caps: false, track: 0.4 },
+    // a people's or a culture's name (2c, design §2.5): SPACED ITALIC, mixed case — a state's capitals' opposite, told from a water's by its spacing and its ink
+    { id: "people-l", face: "atlas", size: 15, weight: 500, italic: true, caps: false, track: 3.6 },
+    { id: "people-m", face: "atlas", size: 13.5, weight: 500, italic: true, caps: false, track: 3 },
+    { id: "people-s", face: "atlas", size: 12, weight: 500, italic: true, caps: false, track: 2.2 },
+    // the selected state's or people's name: the Poster (1.5 × the country size it would have had)
+    { id: "poster-l", face: "atlas", size: 25.5, weight: 700, caps: true, small: 1, track: 1.4, poster: true },
+    { id: "poster-m", face: "atlas", size: 20.4, weight: 700, caps: true, small: 1, track: 1.2, poster: true },
+    { id: "poster-s", face: "atlas", size: 16.8, weight: 700, caps: true, small: 1, track: 1, poster: true },
   ];
   const SMALL_SCALE = 0.78;
+  const ATLAS_FACE = '"Archivo Narrow", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif';   // the Spotlight names' face (fonts.css; 2026-12-04)
   /* TEXT SIZE REACHES THE NAMES (Oct 2026, owner decision; v1's canvas labels followed it, v2's did not until now). Settings → Text size sets `--fs` on <body> (styles.css `body[data-fs]`: .8 … 1.32, one stop lower on a
      phone). The labels are painted, so the stylesheet cannot reach them; this reads the same variable and divides by what MEDIUM is on this device (1, or .9 under 641 px), so the default looks exactly as it always
      has and every other stop grows or shrinks the names by the ratio the chrome does. The factor multiplies the style sizes, the tracking, the glyph advances the worker shapes with, the halo widths, and — sent with each
@@ -220,7 +240,7 @@
     let riverDark = dim(RIVER_DARK_F); for (let f = RIVER_DARK_F; f < 1 && (ratio(riverDark, land) < 3 || ratio(riverDark, ocean) < 3); f += 0.02) riverDark = dim(Math.min(1, f + 0.02));
     return {
       ocean, lake: ocean,
-      land, coast: mix(paper, ink, 0.32), border: mix(paper, ink, 0.46), admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
+      land, coast: dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255] /* the border's dark ink (2026-12-04): the coast was a pale grey that vanished beside the dark borders */, border: dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255] /* Spotlight (2026-12-04, third pass): the dark border of the slot colours, on every map */, admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
       river: dark ? riverDark : [31 / 255, 122 / 255, 170 / 255], waterInk, lakeShore: dark ? mix(ocean, paper, 0.3) : mix(ocean, ink, 0.35),
       halo: dark ? mix(paper2, indigo, 0.6) : mix(paper, indigo, 0.35), grat: ink, selected: mix(paper, ochre, 0.55),
     };
@@ -276,7 +296,7 @@
      worker, so a warm first window is a read and a draw. The revision is a hash of everything that shapes that output (atlas-worker.js, atlas-format.js, vendor/earcut.js and topology.bin's build id);
      `.claude/atlas-build/check-core-cache.js` fails CI when it lags and `--install` rewrites it. A stale or unreadable cache is ignored, never an error; the worker's own `meta` replaces the cached header
      if its build id differs. Since Oct 2026 the Atlas page uses it as well, for its FIRST FRAME ONLY: it is still `ready` when every level has arrived from the worker, but the coarse globe no longer waits for the file. */
-  const CORE_CACHE_REV = "a98b9c7413:9bde0dc16ffce93f";
+  const CORE_CACHE_REV = "78faa6065a:9bde0dc16ffce93f";
   const idbOpen = () => new Promise((res, rej) => { try { const r = indexedDB.open("folio-atlas2", 1); r.onupgradeneeded = () => r.result.createObjectStore("core"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); r.onblocked = () => rej(new Error("blocked")); } catch (e) { rej(e); } });
   const idbGet = (key) => idbOpen().then((db) => new Promise((res, rej) => { const q = db.transaction("core").objectStore("core").get(key); q.onsuccess = () => { db.close(); res(q.result || null); }; q.onerror = () => { db.close(); rej(q.error); }; }));
   const idbPut = (key, val) => idbOpen().then((db) => new Promise((res, rej) => { const t = db.transaction("core", "readwrite"); t.objectStore("core").put(val, key); t.oncomplete = () => { db.close(); res(true); }; t.onerror = () => { db.close(); rej(t.error); }; t.onabort = () => { db.close(); rej(t.error); }; }));
@@ -1563,13 +1583,13 @@
        (`view.history.dim`, atlas-gl.js). */
     let histBorderCss = "", histDark = false, flatBorderOn = false, presInk = [0.5, 0.5, 0.5];   // histDark: the theme's darkness, read by histColours() when the theme changes (a year change reads it, never the computed style: 0d)
     function histColours() {
-      const { ink, paper, dark } = themeTokens(); histDark = dark;
+      const { ink, paper, dark } = themeTokens(); const themeFlip = histDark !== dark; histDark = dark; if (themeFlip) setTimeout(refreshModernBase, 0);
       const hsl = (h, sat, lum) => { const c = (1 - Math.abs(2 * lum - 1)) * sat, x = c * (1 - Math.abs((h / 60) % 2 - 1)), mm = lum - c / 2; const [r, g, b] = h < 60 ? [c, x, 0] : h < 120 ? [x, c, 0] : h < 180 ? [0, c, x] : h < 240 ? [0, x, c] : h < 300 ? [x, 0, c] : [c, 0, x]; return [r + mm, g + mm, b + mm]; };
       // the war tints (2d): a green and a red (hue 138° and 4°), each blended with the theme's ink (light) or paper (dark)
       warRGB = { victor: dark ? mix(hsl(138, 0.6, 0.55), paper, 0.08) : mix(hsl(138, 0.62, 0.34), ink, 0.1), loser: dark ? mix(hsl(4, 0.75, 0.6), paper, 0.08) : mix(hsl(4, 0.72, 0.44), ink, 0.1) };
       // the borders of a past year: 2026-10-25 (the owner's phone: "I do not see the borders between states") from 0.58 / 0.35 of the ink and 1.1 px to 0.8 / 0.6 and 1.6 px, so they
       // hold against the relief; the peoples' stipple keeps the old, lighter ink
-      histBorderCss = mix(paper, ink, 0.58);   /* 0.58 again (2026-11-29; 0.8, 0.6 dark, from 2026-10-25) */  presInk = dark ? mix(paper, ink, 0.35) : mix(paper, ink, 0.58); histBorderStyle();   // 2c: the presences' stipple follows the theme too (screen on a dark one, multiply on a light one)
+      histBorderCss = dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255];   /* Spotlight's dark border (2026-12-04), on every map, the windows included since the third pass the same day (a window kept 0.58 of the ink until then) */  presInk = dark ? mix(paper, ink, 0.35) : mix(paper, ink, 0.58); histBorderStyle();   // 2c: the presences' stipple follows the theme too (screen on a dark one, multiply on a light one)
       void paper;
     }
     /* Phase 2d: a side's ground is tinted by its ROLE in the year (victor green, loser red; the legend says so). The tint replaces the entity's own slot colour, so a
@@ -1582,14 +1602,50 @@
     time.gameTints = null; time.gameMask = false; time.gameStash = null;   /* an entry may carry a 4th number, its OWN fill alpha (Find-it's pick: the card windows' translucent tint, exactly as a modern country's); `gameMask` is the outline's mask pass (atlas-embed.js): the tinted states white at full alpha, every other state black */
     const gameIdOf = (i) => { const e = time.ents[i]; if (!e) return null; return e.kind === "polity" || e.kind === "extent" ? e.id : e.partners && e.partners[0]; };
     const gameColourOf = (i) => { if (!time.gameTints) return null; const id = gameIdOf(i); return id ? time.gameTints.get(id) || null : null; };
+    /* THE FIVE SLOTS (Spotlight, 2026-12-04): each past state alive in the year takes one of five colours, no two that share a border alike. Neighbours are read off the
+       faces' arcs (`faceArcOff` / `faceArcs`: an arc two entities' faces both walk is a border between them); a state keeps the slot it had in the year before where it can
+       (`time.slot` persists), so a scrub does not repaint the map; a new state takes its id's hash, and the greedy pass moves it on where a neighbour holds that slot. A
+       contested face takes its first partner's slot (and is hatched in the second's, `hatchOf`). The page only (`pageFill`): a window's states stay plain. */
+    time.slot = new Map();
+    const ownEnt = (i) => { const e = time.ents[i]; if (e && e.kind === "contested" && e.partners) { const j = entityIndexOfId(e.partners[0]); return j != null && j >= 0 ? j : i; } return i; };
+    const idHash = (str) => { let h = 2166136261; for (let k = 0; k < str.length; k++) { h ^= str.charCodeAt(k); h = Math.imul(h, 16777619); } return h >>> 0; };
+    function slotOf(i) { if (i == null || i < 0) return -1; const v = time.slot.get(ownEnt(i)); return v == null ? -1 : v; }
+    function assignSlots(alive) {
+      if (!time.faceArcOff || !time.faceArcs) return;
+      const owner = new Map(), nb = new Map();
+      for (const a of alive) {
+        const ei = ownEnt(a.ent), e = time.ents[ei]; if (!e || (e.kind !== "polity" && e.kind !== "extent")) continue;
+        if (!nb.has(ei)) nb.set(ei, new Set());
+        for (let k = time.faceArcOff[a.face]; k < time.faceArcOff[a.face + 1]; k++) { const arc = time.faceArcs[k], o = owner.get(arc); if (o == null) owner.set(arc, ei); else if (o !== ei) { nb.get(ei).add(o); nb.get(o).add(ei); } }
+      }
+      const order = [...nb.keys()].sort((a, b) => (time.slot.has(b) ? 1 : 0) - (time.slot.has(a) ? 1 : 0) || nb.get(b).size - nb.get(a).size || a - b);
+      const fresh = new Map();
+      for (const i of order) {
+        const used = new Set(); for (const j of nb.get(i)) if (fresh.has(j)) used.add(fresh.get(j));
+        const pref = time.slot.has(i) ? time.slot.get(i) : idHash(time.ents[i].id) % SLOT_DAY.length; let pick = pref;
+        for (let t = 0; t < SLOT_DAY.length; t++) { const c = (pref + t) % SLOT_DAY.length; if (!used.has(c)) { pick = c; break; } }
+        fresh.set(i, pick);
+      }
+      for (const [i, v] of fresh) time.slot.set(i, v);
+    }
+    let spotOff = false;   // the suites only (`spotlight(false)`): the page's fills off, past and present, for a suite that reads WHERE things are drawn off the land colour (test-atlas-undiscovered.js)
+    /* EVERY MAP (2026-12-04, third pass; the owner: "no maps or atlas should be left out — the minigames and all atlas windows"): the hub's windows and games fill too.
+       `time.spot` is set per window draw by atlas-embed.js (`setSpot`): `grey` when the window shades something (its other states and countries turn grey, as the page's
+       do round a selection; Find it and How far? keep the full colours), `present` when it draws no past year (today's countries take their slots) */
+    time.spot = { grey: false, present: true };
+    const pageFill = () => !time.gameMask && !spotOff;
+    const slotRGB = (i) => { const k = slotOf(i); return k < 0 ? null : root.AtlasGL.hex2rgb((histDark ? SLOT_NIGHT : SLOT_DAY)[k]); };
+    const greyOf = (c) => { const l = 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; return mix([l, l, l], palette.land, 0.25); };
+    const dimmedBySel = (i) => time.selected >= 0 && ownEnt(i) !== time.selected;
+    const slotColour = (i) => { if (!pageFill()) return null; const c = slotRGB(i); return c ? (dimmedBySel(i) || (EMBED && time.spot.grey) ? greyOf(c) : c) : null; };
     let debugFill = null;   // the suites only (test-atlas-review.js): a visible fill in place of the neutral, so a fold or a crack in a mesh can still be read off the pixels
-    const entColour = (i) => time.gameMask ? (gameColourOf(i) || [0, 0, 0]) : gameColourOf(i) || warColourOf(i) || (!EMBED && time.selected === i ? SEL_GOLD.rgb : debugFill || palette.land);   // a war window: the states that did not fight are plain land, so a green or a red on the map is a side
+    const entColour = (i) => time.gameMask ? (gameColourOf(i) || [0, 0, 0]) : gameColourOf(i) || warColourOf(i) || debugFill || slotColour(i) || (!EMBED && time.selected === i ? SEL_GOLD.rgb : palette.land);   // a war window: the states that did not fight are plain land, so a green or a red on the map is a side
     /* A STATE HAS NO FILL (2026-10-18 c; the owner's phone: "states, instead of having a grey hue, should have no hue at all"). Until now a state was the land colour at
        0.42 / 0.5 over the land — invisible on flat land, but a wash over the relief inside it, so a state looked greyer than the hills beside it. A state that no war tints,
        no game tints, no selection and no suite colours (`debugFill`) is BARE: uploadStyle gives it the mark-only alpha (BARE_ALPHA — the fill shader draws nothing,
        but the HIST stencil bit is still written, so the empty-land darkening still leaves it alone), and its coast stroke is a stencil write with the colour masked
        (atlas-gl.js). The land and the relief show through at full opacity; the border line stays. */
-    const isBare = (i) => !time.gameMask && !gameColourOf(i) && !warColourOf(i) && (EMBED || time.selected !== i) && !debugFill;
+    const isBare = (i) => !time.gameMask && !gameColourOf(i) && !warColourOf(i) && (EMBED || time.selected !== i) && !debugFill && !(pageFill() && slotOf(i) >= 0);
     /* THE PERSONAL ATLAS SHOWS ONLY THE READER'S OWN POLITIES (2026-10-17; the owner's phone): a state no studied card links — flag 2 of the study layer, the one
        definition of "studied" (atlas/study.js) — is not named (the worker's study pass), not marked and not tappable (`tappable`, below). Until 2026-10-18 its face was
        still drawn, plain land with its border; since decision a of the owner's sixth look it is not alive at all in Personal (`aliveShown`, above): no face, no border,
@@ -1620,7 +1676,47 @@
        border or admin-1 line is drawn only where a face of the reader's lies on a side of it — a border shared with a country the reader has not met is the met country's edge. The renderer gets two byte
        tables (`R.setPersonalPresent`: a byte a core face, a byte an arc) and `view.landDim` switches them on in a present year; the names and marks were already the reader's (the worker's gazetteer loop). */
     let arcFaceCSR = null, ppKey = "";
+    /* SPOTLIGHT FOR THE PRESENT DAY (2026-12-04, second pass; the owner: "only the fonts updated" — the Atlas opens on today): every country of today takes one of the
+       five slots, no two that share a border alike (neighbours off `arcFaceCSR`), an admin-1 face its country's, so a country reads as one; the page only, the present
+       only (a past year draws its own states over the land), on the Personal Atlas a discovered country only. A selected country or unit keeps its colour and every other
+       turns grey (`greyOf`), and `drawSelection` lifts it from its core rings. The renderer lays the colour at the slot alpha (`R.setFaceBase`). */
+    let modernSlot = null, modernCountry = null, modernSelFace = -1;
+    function modernSlots() {
+      if (modernSlot || !header || !faceEntity || !arcFaceCSR) return modernSlot;
+      const ents = header.entities, idx = new Map(); ents.forEach((e, i) => { if (e && e.id) idx.set(e.id, i); });
+      const nF = faceEntity.length, country = new Int32Array(nF);
+      for (let f = 0; f < nF; f++) { const ei = faceEntity[f], e = ents[ei], pi = e && e.parent ? idx.get(e.parent) : null; country[f] = pi != null ? pi : ei; }
+      const nb = new Map(), add = (a, b) => { let q = nb.get(a); if (!q) nb.set(a, q = new Set()); if (b != null) q.add(b); };
+      for (let f = 0; f < nF; f++) add(country[f]);
+      const nA = arcFaceCSR.off.length - 1;
+      for (let a = 0; a < nA; a++) { const s0 = arcFaceCSR.off[a], s1 = arcFaceCSR.off[a + 1]; for (let i = s0; i < s1; i++) for (let j = i + 1; j < s1; j++) { const x = country[arcFaceCSR.faces[i]], y = country[arcFaceCSR.faces[j]]; if (x !== y) { add(x, y); add(y, x); } } }
+      const order = [...nb.keys()].sort((a, b) => nb.get(b).size - nb.get(a).size || a - b), slot = new Map();
+      for (const i of order) {
+        const used = new Set(); for (const j of nb.get(i)) if (slot.has(j)) used.add(slot.get(j));
+        const pref = idHash(String((ents[i] && ents[i].id) || i)) % SLOT_DAY.length; let pick = pref;
+        for (let t = 0; t < SLOT_DAY.length; t++) { const c = (pref + t) % SLOT_DAY.length; if (!used.has(c)) { pick = c; break; } }
+        slot.set(i, pick);
+      }
+      modernCountry = country; modernSlot = slot; return slot;
+    }
+    function refreshModernBase() {
+      if (!R.setFaceBase) return;
+      const slots = (EMBED ? time.spot.present : time.present) && !spotOff ? modernSlots() : null;
+      if (!slots) { R.setFaceBase(null); invalidate(); return; }
+      const ents = header.entities, rgbs = (histDark ? SLOT_NIGHT : SLOT_DAY).map((h) => hexRGB01(h)), base = new Map(), pers = !EMBED && personalOnly();
+      const selE = !EMBED && modernSelFace >= 0 ? faceEntity[modernSelFace] : -1, allGrey = EMBED && time.spot.grey;
+      for (let f = 0; f < faceEntity.length; f++) {
+        const k = slots.get(modernCountry[f]); if (k == null) continue;
+        if (pers) { const e = ents[faceEntity[f]]; if (!(e && (ST.flags.get(e.id) === 2 || (e.parent && ST.flags.get(e.parent) === 2)))) continue; }
+        const lit = !allGrey && (selE < 0 || faceEntity[f] === selE || modernCountry[f] === selE);
+        base.set(f, lit ? rgbs[k] : greyOf(rgbs[k]));
+      }
+      R.setFaceBase(base, histDark ? SLOT_ALPHA_DARK : SLOT_ALPHA); invalidate();
+    }
+    const hexRGB01 = (h) => [1, 3, 5].map((k) => parseInt(h.slice(k, k + 2), 16) / 255);
+    function modernSelFaces() { if (EMBED || modernSelFace < 0 || !time.present || !faceEntity) return []; const selE = faceEntity[modernSelFace], out = []; for (let f = 0; f < faceEntity.length; f++) if (faceEntity[f] === selE) out.push(f); return out; }
     function refreshPersonalPresent() {
+      refreshModernBase();
       if (EMBED || !R.setPersonalPresent) return;
       const on = !!(personalOnly() && header && faceEntity && arcFaceCSR);
       if (!on) { if (adm1.keep) { adm1.keep = null; adm1Style(); } if (ppKey) { ppKey = ""; R.setPersonalPresent(null); invalidate(); } return; }
@@ -1782,6 +1878,7 @@
       const wasPresent = time.present;
       time.dir = y >= time.lastYear ? 1 : -1; time.lastYear = time.year; time.year = y;
       time.present = y >= PRESENT_YEAR;
+      if (wasPresent !== time.present) refreshModernBase();
       applyNames(y);
       if (!time.present && !histStarted) ensureHistory();
       railPin.setAttribute("aria-valuenow", String(y)); railPin.setAttribute("aria-valuetext", fmtYear(y));
@@ -1794,7 +1891,7 @@
         if (changed) {
           const prevFaces = time.onScreenAlive || [], prevP = time.pOnScreen || [];
           time.palive = pVis; time.pSet = new Set(pVis.map((a) => a.face)); time.pKey = pVis.map((a) => a.face).join(",");
-          time.aliveKey = key; time.alive = alive; time.aliveSet = new Set(alive.map((a) => a.face)); time.aliveEnt = new Set(alive.concat(pVis).map((a) => time.ents[a.ent].id));
+          time.aliveKey = key; time.alive = alive; assignSlots(alive); time.aliveSet = new Set(alive.map((a) => a.face)); time.aliveEnt = new Set(alive.concat(pVis).map((a) => time.ents[a.ent].id));
           const va = viewAngleNow(); time.onScreenAlive = alive.filter((a) => faceOnScreen(a.face, va)); time.onScreenKey = key + "@" + onScreenKey;
           time.aliveArcs = arcFlags(time.onScreenAlive);
           time.pOnScreen = pVis.filter((a) => faceOnScreen(a.face, va));
@@ -1827,7 +1924,7 @@
       time.style.fill(0); time.arcTab.fill(0);
       const dark = histDark; const base = dark ? HIST_FILL_ALPHA_DARK : HIST_FILL_ALPHA;
       let tNow = 1; if (time.fade) tNow = Math.min(1, (performance.now() - time.fade.t0) / FADE_MS);
-      const put = (fi, alphaScale) => { const ent = time.faceEntity[fi]; const c = entColour(ent); const gc = gameColourOf(ent); const a = isBare(ent) ? BARE_ALPHA : time.gameMask ? alphaScale : gc && gc.length > 3 ? gc[3] * alphaScale : (time.selected === ent ? SEL_GOLD.a : base) * alphaScale * (warRoleOf(ent) === 1 || warRoleOf(ent) === 2 ? WAR_FILL_BOOST : 1) * (gc ? 1.7 : 1); const o = 4 * fi; time.style[o] = Math.round(c[0] * 255); time.style[o + 1] = Math.round(c[1] * 255); time.style[o + 2] = Math.round(c[2] * 255); time.style[o + 3] = Math.max(time.style[o + 3], Math.round(a * 255)); };
+      const put = (fi, alphaScale) => { const ent = time.faceEntity[fi]; const c = entColour(ent); const gc = gameColourOf(ent); const slotted = !gc && !debugFill && !warColourOf(ent) && pageFill() && slotOf(ent) >= 0; const a = isBare(ent) ? BARE_ALPHA : slotted ? (dark ? SLOT_ALPHA_DARK : SLOT_ALPHA) * (dimmedBySel(ent) ? SLOT_DIM_ALPHA : 1) * alphaScale : time.gameMask ? alphaScale : gc && gc.length > 3 ? gc[3] * alphaScale : (time.selected === ent ? SEL_GOLD.a : base) * alphaScale * (warRoleOf(ent) === 1 || warRoleOf(ent) === 2 ? WAR_FILL_BOOST : 1) * (gc ? 1.7 : 1); const o = 4 * fi; time.style[o] = Math.round(c[0] * 255); time.style[o + 1] = Math.round(c[1] * 255); time.style[o + 2] = Math.round(c[2] * 255); time.style[o + 3] = Math.max(time.style[o + 3], Math.round(a * 255)); };
       if (time.fade) for (const a of time.fade.from) if (!time.aliveSet.has(a.face)) put(a.face, 1 - tNow);
       for (const a of (time.onScreenAlive || time.alive)) put(a.face, time.fade ? tNow : 1);
       const alive = time.aliveArcs, from = time.fade ? time.fade.fromArcs : null, aOn = Math.round((time.fade ? tNow : 1) * 255), aOff = Math.round((1 - tNow) * 255);
@@ -1979,6 +2076,8 @@
         loadStudy();   // the study layer's two lazy files, once the gazetteer's rows are in G (Phase 3b)
         measureMetrics();
         if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (!disposed) measureMetrics(); });
+        // the Spotlight face is inert until asked for (an @font-face loads on first use): ask for it, then measure again with its real advances
+        if (document.fonts && document.fonts.load) Promise.all(["700 17px", "500 17px", "italic 500 17px"].map((f) => document.fonts.load(f + ' "Archivo Narrow"'))).then(() => { if (!disposed) { spriteGen++; spriteCache.clear(); measureMetrics(); } }, () => {});
       }).catch((e) => { layersNote.hidden = false; layersNote.textContent = "The place names didn’t arrive (" + (e && e.message ? e.message : e) + ")."; });
     }
     const entityOf = (id) => (entityIndexById ? entityIndexById.get(id) : null);
@@ -1991,7 +2090,7 @@
       const cs = getComputedStyle(document.body);
       const g = (n, d) => cs.getPropertyValue(n).trim() || d;
       const serif = g("--serif", "Georgia, serif"), display = g("--display", "system-ui, sans-serif");
-      return { display: display, sans: g("--sans", "system-ui, sans-serif"), serif: serif, area: root.AtlasStudy && root.AtlasStudy.areaSerif ? root.AtlasStudy.areaSerif(serif, display) : serif };
+      return { display: display, sans: g("--sans", "system-ui, sans-serif"), serif: serif, area: root.AtlasStudy && root.AtlasStudy.areaSerif ? root.AtlasStudy.areaSerif(serif, display) : serif, atlas: ATLAS_FACE };
     }
     const fontOf = (st, px) => `${st.italic ? "italic " : ""}${st.weight} ${px}px ${faces[st.face]}`;   // ctx.font must carry a pixel size
     function measureMetrics() {
@@ -2002,8 +2101,9 @@
         const adv = {}, advSmall = {}, px = st.size * LS;
         lctx.font = fontOf(st, px);
         for (const ch of chars) adv[ch] = lctx.measureText(ch).width;
-        if (st.caps) { lctx.font = fontOf(st, px * SMALL_SCALE); for (const ch of chars) advSmall[ch] = lctx.measureText(ch).width; }
-        styles[st.id] = { id: st.id, size: px, caps: !!st.caps, smallScale: SMALL_SCALE, track: st.track * LS, adv, advSmall };
+        const sm = st.small || SMALL_SCALE;
+        if (st.caps) { lctx.font = fontOf(st, px * sm); for (const ch of chars) advSmall[ch] = lctx.measureText(ch).width; }
+        styles[st.id] = { id: st.id, size: px, caps: !!st.caps, smallScale: sm, track: st.track * LS, adv, advSmall };
       }
       metricsSent++;
       postToWorker({ type: "metrics", styles });
@@ -2074,7 +2174,7 @@
     }
 
     /* ---- sprites: a label rendered once, glyph by glyph, halo then ink, at its layout position ---- */
-    let haloCss = "", inkCss = "", waterCss = "", selCss = "", accentCss = "", markCss = "", haloDark = false;
+    let haloCss = "", inkCss = "", softCss = "", waterCss = "", selCss = "", accentCss = "", markCss = "", haloDark = false;
     const HALO_W = 2.6, HALO_W_DARK = 3.2;   // CSS px of halo stroke (both sides of a glyph): wider in a dark theme (decision c, 2026-10-17), where the dark halo is what keeps a light name legible over the lighter sea and the relief
     /* NO HALO WIDER THAN THE ORDINARY NAMES' WIDEST (2026-10-18, the owner's fifth look, decision b: "text labels for peoples have an unreasonably thick dark outline").
        HALO_W_MAX (3.2 px at Text size Medium, × LS like every width) is the cap: the ordinary names' own widest (the dark theme's HALO_W_DARK). The people styles
@@ -2107,6 +2207,15 @@
         selCss = hex(c);
       } else selCss = hex(mix(ink, ochre, 0.55));
       haloDark = dark;
+      /* a region's or a range's grey capitals (Spotlight, 2026-12-04): the ink moved toward the paper as far as it still reads 7:1 against the halo and 4.5:1
+         against the land and the sea (test-atlas-dark-labels.js) — an opaque grey, softer than a state's name, never a translucent ink */
+      {
+        const pal = readPalette(), lum = (c) => { const f = (v) => (v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4)); return 0.2126 * f(c[0]) + 0.7152 * f(c[1]) + 0.0722 * f(c[2]); };
+        const cr = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+        const base = dark ? ink : [0, 0, 0]; let soft = base;
+        for (let t = 0.05; t <= 0.6; t += 0.05) { const c = mix(base, paper, t); if (cr(c, paper) < 7.2 || cr(c, pal.land) < 4.7 || cr(c, pal.ocean) < 4.7) break; soft = c; }
+        softCss = hex(soft);
+      }
       accentCss = hex(ochre);   // the fill of the reader's own marks (Phase 3b)
       markSprites.clear();   // the glyph sprites carry these colours (the frame gate, 2026-10-17)
       void paper2; void indigo;
@@ -2118,35 +2227,48 @@
        (SEL_GOLD.line), a highlighter stroke round the letters; in a dark theme it keeps the lightened ochre on the dark halo, which already stood out. */
     const SEL_HALO_DAY = "#ffc04a";   // = SEL_GOLD.line, rgba(255,192,74)
     const haloFor = (p) => (p.id === sel.id && !haloDark ? SEL_HALO_DAY : haloCss);
-    const inkFor = (p) => (p.id === sel.id ? (haloDark ? selCss : "#000000") : WATER_KINDS[p.kind] ? waterCss : inkCss);   // the reader's own places took the selection's accent (Phase 3b) until 2026-10-25: every name is the ink now (the owner: "the text black")
+    const inkFor = (p) => (p.id === sel.id ? (haloDark ? selCss : "#000000") : WATER_KINDS[p.kind] ? waterCss : (STYLE_BY_ID[p.style] && STYLE_BY_ID[p.style].soft) ? softCss : inkCss);
+    /* the Poster's colours: the selected state's own slot (`slotOf`) — its deep shade for the outline and the shadow by day, cream letters; at night black outline and shadow,
+       letters in a pale tint of the slot. A selection that is not a past state (a present-day country) takes the ochre slot (0). */
+    function posterSlot(p) { const row = G.byId && G.byId.get(p.id); const s = row && row.hist && row.ent != null ? slotOf(row.ent) : -1; return s >= 0 ? s : 0; }
+    function posterColours(p) { const k = posterSlot(p); return haloDark ? { shadow: "#000000", line: "#000000", fill: SLOT_TINT_NIGHT[k] } : { shadow: SLOT_DEEP[k], line: SLOT_DEEP[k], fill: "#fffaf0" }; }   // the reader's own places took the selection's accent (Phase 3b) until 2026-10-25: every name is the ink now (the owner: "the text black")
     const SPRITE_PAD = 4;   // CSS px of margin round a sprite's box (the halo's reach)
     const spriteCache = new Map(); let spriteGen = 0;   // key → sprite; spriteGen bumps on a theme or font change
-    function spriteKey(p) { if (!p.glyphs || !p.glyphs.length) return null; const x0 = Math.floor(p.box[0]), y0 = Math.floor(p.box[1]); let g = ""; for (const q of p.glyphs) g += (Math.round((q[0] - x0) * 4) + "," + Math.round((q[1] - y0) * 4) + "," + (q[2] ? Math.round(q[2] * 100) : 0) + "," + (q[3] ? 1 : 0) + ";"); return p.id + "|" + p.style + "|" + p.text + "|" + (p.id === sel.id ? 1 : 0) + (p.st === 2 ? "m" : "") + "|" + dprNow + "|" + spriteGen + "|" + g; }
+    function spriteKey(p) { if (!p.glyphs || !p.glyphs.length) return null; const x0 = Math.floor(p.box[0]), y0 = Math.floor(p.box[1]); let g = ""; for (const q of p.glyphs) g += (Math.round((q[0] - x0) * 4) + "," + Math.round((q[1] - y0) * 4) + "," + (q[2] ? Math.round(q[2] * 100) : 0) + "," + (q[3] ? 1 : 0) + ";"); return p.id + "|" + p.style + "|" + p.text + "|" + (p.id === sel.id ? 1 + ":" + posterSlot(p) : 0) + (p.st === 2 ? "m" : "") + "|" + dprNow + "|" + spriteGen + "|" + g; }
     /* A CACHED SPRITE IS THE PICTURE, NOT THE PLACE (2026-10-16; the Songhai flake, CI runs 3564, 3627, 3628, 3630). The key above holds the glyphs RELATIVE to the box's floor, so the same name laid out again at another
        position with the same quarter-pixel offsets (about one in sixteen, and any label that moves between two layouts can do it) is a hit — and the cached sprite carries the x0/y0 of the layout that first drew it, so the
        name was painted where it used to be and nothing at all where the layout now puts it. CI's log of run 3630 showed it: "drawn from 288,467, expected 117,539". A hit now returns the same canvas with THIS label's own corner. */
-    const spriteAt = (sp, p) => ({ c: sp.c, w: sp.w, h: sp.h, x0: Math.floor(p.box[0]) - SPRITE_PAD, y0: Math.floor(p.box[1]) - SPRITE_PAD });
+    const POSTER_PAD = 10;   // CSS px round a Poster sprite: its outline and the shadow stepped 3.5 px down and right
+    const spriteAt = (sp, p) => ({ c: sp.c, w: sp.w, h: sp.h, x0: Math.floor(p.box[0]) - (sp.pad || SPRITE_PAD), y0: Math.floor(p.box[1]) - (sp.pad || SPRITE_PAD), pad: sp.pad });
     function spriteFor(p) { const k = spriteKey(p); if (!k) return null; let sp = spriteCache.get(k); if (sp) { spriteCache.delete(k); spriteCache.set(k, sp); return spriteAt(sp, p); } sp = renderSprite(p); if (sp) { spriteCache.set(k, sp); if (spriteCache.size > 600) spriteCache.delete(spriteCache.keys().next().value); } return sp; }
     function renderSprite(p) {
       if (!p.glyphs || !p.glyphs.length) return null;
       const st = STYLE_BY_ID[p.style]; if (!st) return null;
-      const pad = SPRITE_PAD, x0 = Math.floor(p.box[0]) - pad, y0 = Math.floor(p.box[1]) - pad;
+      const pad = st.poster ? POSTER_PAD : SPRITE_PAD, x0 = Math.floor(p.box[0]) - pad, y0 = Math.floor(p.box[1]) - pad;
       const w = Math.ceil(p.box[2]) - x0 + pad, h = Math.ceil(p.box[3]) - y0 + pad;
       const c = document.createElement("canvas"); c.width = Math.max(1, Math.ceil(w * dprNow)); c.height = Math.max(1, Math.ceil(h * dprNow));
       const x = c.getContext("2d");
       x.scale(dprNow, dprNow); x.translate(-x0, -y0);
       x.textBaseline = "middle"; x.textAlign = "left"; x.lineJoin = "round"; x.lineCap = "round";
       x.lineWidth = haloWidthFor(p) * LS; x.strokeStyle = haloFor(p); x.fillStyle = inkFor(p);   // one width for every style of the theme, the cap for the selected name (decision b, 2026-10-18)
-      const fontBig = fontOf(st, st.size * LS), fontSmall = st.caps ? fontOf(st, st.size * LS * SMALL_SCALE) : fontBig;
-      for (const pass of [0, 1]) {   // every halo first, then every glyph, so a halo never bites a neighbour
+      const fontBig = fontOf(st, st.size * LS), fontSmall = st.caps ? fontOf(st, st.size * LS * (st.small || SMALL_SCALE)) : fontBig;
+      const glyphPass = (fill, dx, dy) => {
         for (let i = 0; i < p.glyphs.length; i++) {
           const g = p.glyphs[i], ch = p.chars[i]; if (ch == null) continue;
           x.font = g[3] ? fontSmall : fontBig;
-          if (g[2]) { x.save(); x.translate(g[0], g[1]); x.rotate(g[2]); if (pass) x.fillText(ch, 0, 0); else x.strokeText(ch, 0, 0); x.restore(); }
-          else if (pass) x.fillText(ch, g[0], g[1]); else x.strokeText(ch, g[0], g[1]);
+          if (g[2]) { x.save(); x.translate(g[0] + dx, g[1] + dy); x.rotate(g[2]); if (fill) x.fillText(ch, 0, 0); else x.strokeText(ch, 0, 0); x.restore(); }
+          else if (fill) x.fillText(ch, g[0] + dx, g[1] + dy); else x.strokeText(ch, g[0] + dx, g[1] + dy);
         }
+      };
+      if (st.poster) {   // THE POSTER (2026-12-04): a solid shadow 3.5 px down and right, a 4 px outline, cream letters — the shadow and outline in the state's deep colour by day, black at night
+        const pc = posterColours(p), off = 3.5 * LS;
+        x.lineWidth = 4 * LS; x.strokeStyle = pc.shadow; x.fillStyle = pc.shadow; glyphPass(false, off, off); glyphPass(true, off, off);
+        x.strokeStyle = pc.line; glyphPass(false, 0, 0);
+        x.fillStyle = pc.fill; glyphPass(true, 0, 0);
+        return { c, x0, y0, w, h, pad };
       }
-      return { c, x0, y0, w, h };
+      glyphPass(false, 0, 0); glyphPass(true, 0, 0);   // every halo first, then every glyph, so a halo never bites a neighbour
+      return { c, x0, y0, w, h, pad };
     }
     function drawMarker(ctx, x, y, r, kind, hot, p) {
       ctx.fillStyle = hot ? selCss : markCss; ctx.strokeStyle = haloCss;
@@ -2437,14 +2559,16 @@
        the entity alive; a year it is not alive in draws nothing and the next year it is draws it again; a tap elsewhere or Close clears it (`clearSelection`). */
     let selRings = null, selRingsPending = null;
     function selectedFaces() { if (EMBED || time.selected < 0 || !time.hist) return []; const out = []; for (const a of time.alive) if (a.ent === time.selected) out.push(a.face); for (const a of time.palive) if (a.ent === time.selected) out.push(a.face); return out; }
-    function wantSelRings(faces) {
-      const key = faces.join(",") + "@" + Math.min(2, view.level);
+    function wantSelRings(faces, core) {
+      const key = (core ? "c" : "") + faces.join(",") + "@" + Math.min(2, view.level);
       if ((selRings && selRings.key === key) || selRingsPending === key) return;
-      selRingsPending = key; postToWorker({ type: "face-rings", seq: key, faces, level: Math.min(2, view.level) });
+      selRingsPending = key; postToWorker({ type: "face-rings", seq: key, faces, core: !!core, level: Math.min(2, view.level) });
     }
     function drawSelection(ctx) {
-      const faces = selectedFaces(); if (!faces.length) { if (selRings) selRings = null; return; }
-      wantSelRings(faces);
+      let faces = selectedFaces(), core = false; if (!faces.length) { faces = modernSelFaces(); core = faces.length > 0; }   // a country of today (Spotlight's second pass): its core rings
+      if (!faces.length) { if (selRings) selRings = null; return; }
+      wantSelRings(faces, core);
+      if (selRings && (selRings.key.charAt(0) === "c") !== core) return;
       if (!selRings || !selRings.faces.length || !selRings.faces.every((f) => faces.indexOf(f) >= 0)) return;   // the entity's face changed with the year: nothing until the new rings land
       const rot = view.rot, r = view.radius, cx = view.cx, cy = view.cy;
       ctx.save(); ctx.beginPath();
@@ -2458,8 +2582,13 @@
           up = true;
         }
       }
-      ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.lineWidth = SEL_GOLD.width; ctx.strokeStyle = SEL_GOLD.line;
-      if (!gestureLive()) { ctx.shadowColor = SEL_GOLD.glow; ctx.shadowBlur = SEL_GOLD.blur; }
+      /* SPOTLIGHT'S LIFT (2026-12-04): the state casts a soft shadow down onto the map (filled with the shadow on, then the fill itself cut away, so only the shadow
+         outside it stays: this canvas is over the map), then a dark outline — no gold. The shadow waits for the gesture's end, as the glow did. */
+      if (!gestureLive()) {
+        ctx.save(); ctx.shadowColor = histDark ? "rgba(0,0,0,0.7)" : "rgba(0,0,0,0.38)"; ctx.shadowOffsetY = 5; ctx.shadowBlur = 10; ctx.fillStyle = "#000"; ctx.fill("evenodd"); ctx.restore();
+        ctx.save(); ctx.globalCompositeOperation = "destination-out"; ctx.fill("evenodd"); ctx.restore();
+      }
+      ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.lineWidth = 2.4; ctx.strokeStyle = histDark ? "#ffffff" : "#1b1712";
       ctx.stroke(); ctx.restore();
     }
     function drawLabels() {
@@ -2573,8 +2702,8 @@
       if (!o.stack) { sel.stack = []; sel.index = 0; sel.at = null; }   // the "Also here" list is the tap's; a search, the keys or Back start afresh (2026-10-18)
       sel.id = row.id;
       const face = (row.kind === "country" || row.kind === "admin1") && time.present ? faceOfId(row.id) : null;
-      R.select(face);
-      time.selected = row.hist && row.ent != null ? row.ent : -1; if (time.hist) { uploadStyle(); if (time.view) time.view.pfaces = presenceDraw(time.fade ? time.fade.fromP : null, time.fade ? Math.min(1, (performance.now() - time.fade.t0) / FADE_MS) : 1); }
+      R.select(face); modernSelFace = face == null ? -1 : face; refreshModernBase();
+      time.selected = row.hist && row.ent != null ? row.ent : -1; if (time.hist) { restyleHist(); if (time.view) time.view.pfaces = presenceDraw(time.fade ? time.fade.fromP : null, time.fade ? Math.min(1, (performance.now() - time.fade.t0) / FADE_MS) : 1); }
       caption.textContent = "";
       announce(row.name + ", " + (KIND_LABEL[row.kind] || row.kind).toLowerCase() + (sel.stack.length > 1 ? "; " + sel.stack.length + " places here" : ""));
       if (o.open) openCard(row);
@@ -2597,8 +2726,8 @@
     function clearSelection() {
       const had = sel.id;
       sel.id = null; sel.stack = []; sel.index = 0; sel.at = null;
-      R.select(null); caption.textContent = ""; stackBtn.hidden = true;
-      if (time.selected >= 0) { time.selected = -1; if (time.hist) { uploadStyle(); if (time.view) time.view.pfaces = presenceDraw(time.fade ? time.fade.fromP : null, time.fade ? Math.min(1, (performance.now() - time.fade.t0) / FADE_MS) : 1); } }
+      R.select(null); caption.textContent = ""; stackBtn.hidden = true; if (modernSelFace >= 0) { modernSelFace = -1; refreshModernBase(); }
+      if (time.selected >= 0) { time.selected = -1; if (time.hist) { restyleHist(); if (time.view) time.view.pfaces = presenceDraw(time.fade ? time.fade.fromP : null, time.fade ? Math.min(1, (performance.now() - time.fade.t0) / FADE_MS) : 1); } }
       if (had) announce("Nothing selected");
       closeCard();
       if (had) { for (const p of L.placed) if (p.id === had) p.sprite = renderSprite(p); writeHash(false); requestLayout("select", true); }
@@ -3485,7 +3614,7 @@
       && (!view.relief.on || !reliefStarted || reliefFailed || (!!reliefIndex && R.reliefLoaded("0") && view.relief.tiles.every((k) => R.reliefLoaded(k)) && reliefTiles.pending.size === 0
         && view.relief.detail.every((k) => R.reliefDetailLoaded(k)) && detailTiles.pending.size === 0));
     const waterSettled = () => (!waterStarted || waterFailed || (!!waterHeader && R.waterLevelLoaded(2))) && landChangesSettled();
-    const controller = { embed: EMBED ? { plan: () => plan(), layout: () => layout(), setRes: (sc) => setRes(sc), el, setHook: (f) => { embedHook = f; }, startAdmin1: () => ensureAdmin1(), startPack: (name) => { ensurePack(name); }, packState: (name) => { const P = packs.get(name); return !P ? null : P.failed ? "failed" : P.ready ? "ready" : "loading"; }, packRings: (name, ids, y, level, cb) => packRings(name, ids, y, level, cb), admin1FacesOf: (id) => admin1FacesOf(id), setAdmin1Tints: (map) => setAdmin1Tints(map), setAdmin1Mask: (set) => setAdmin1Mask(set), admin1Settled: (level) => admin1Settled(level), admin1Failed: () => adm1.failed, admin1Ready: () => !!(adm1.ready && adm1.faceEntity), webgl: !STATIC2D, base: () => base, size: () => [cssW, cssH], rotation: () => { rotation(); return view.rot; }, startHistory: (kind) => ensureHistory(kind), historyKind: () => (histStarted ? histKind : null), historyFailed: () => !!time.failed /* the history file did not arrive (a refused fetch; the file copy of the site has no twin of the whole history): a window that cannot be drawn without it says so (atlas-windows.js `pastLayer`, 2026-11-19) */, warFrame: (id, short, share) => warFrame(id, short, share), warSides: (id, year) => warSidesOf(id, year), statesAt: (y) => statesAt(y), entityRings: (ids, y, level, cb) => entityRings(ids, y, level, cb), faceAnchors: (faces, cb, near) => faceAnchors(faces, cb, near), warColours: () => ({ victor: warRGB.victor.slice(), loser: warRGB.loser.slice() }), refreshPresence: () => refreshPresence(), setTints: (map) => { time.gameTints = map && map.size ? map : null; if (time.view && !time.fade && time.presEnts && time.presEnts.length) time.view.pfaces = presenceDraw(null, 1); if (time.hist) { uploadStyle(); invalidate(); } }, kindOfId: (id) => { const i = time.hist ? entityIndexOfId(id) : -1; const e = i >= 0 && time.ents[i]; return e ? e.kind : null; }, setFlat: (on) => { on = !!on; if (!!layers.flat !== on || flatBorderOn !== on) { layers.flat = on; flatBorderOn = on; histBorderStyle(); if (time.hist) { restyleHist(); invalidate(); } } }, setMask: (map) => { if (map) { if (!time.gameMask) time.gameStash = time.gameTints; time.gameTints = map; time.gameMask = true; } else if (time.gameMask) { time.gameTints = time.gameStash; time.gameStash = null; time.gameMask = false; } histBorderStyle(); restyleHist(); },
+    const controller = { embed: EMBED ? { plan: () => plan(), layout: () => layout(), setRes: (sc) => setRes(sc), el, setHook: (f) => { embedHook = f; }, startAdmin1: () => ensureAdmin1(), startPack: (name) => { ensurePack(name); }, packState: (name) => { const P = packs.get(name); return !P ? null : P.failed ? "failed" : P.ready ? "ready" : "loading"; }, packRings: (name, ids, y, level, cb) => packRings(name, ids, y, level, cb), admin1FacesOf: (id) => admin1FacesOf(id), setAdmin1Tints: (map) => setAdmin1Tints(map), setAdmin1Mask: (set) => setAdmin1Mask(set), admin1Settled: (level) => admin1Settled(level), admin1Failed: () => adm1.failed, admin1Ready: () => !!(adm1.ready && adm1.faceEntity), webgl: !STATIC2D, base: () => base, size: () => [cssW, cssH], rotation: () => { rotation(); return view.rot; }, startHistory: (kind) => ensureHistory(kind), historyKind: () => (histStarted ? histKind : null), historyFailed: () => !!time.failed /* the history file did not arrive (a refused fetch; the file copy of the site has no twin of the whole history): a window that cannot be drawn without it says so (atlas-windows.js `pastLayer`, 2026-11-19) */, warFrame: (id, short, share) => warFrame(id, short, share), warSides: (id, year) => warSidesOf(id, year), statesAt: (y) => statesAt(y), entityRings: (ids, y, level, cb) => entityRings(ids, y, level, cb), faceAnchors: (faces, cb, near) => faceAnchors(faces, cb, near), warColours: () => ({ victor: warRGB.victor.slice(), loser: warRGB.loser.slice() }), refreshPresence: () => refreshPresence(), setTints: (map) => { time.gameTints = map && map.size ? map : null; if (time.view && !time.fade && time.presEnts && time.presEnts.length) time.view.pfaces = presenceDraw(null, 1); if (time.hist) { uploadStyle(); invalidate(); } }, kindOfId: (id) => { const i = time.hist ? entityIndexOfId(id) : -1; const e = i >= 0 && time.ents[i]; return e ? e.kind : null; }, setSpot: (grey, present) => { grey = !!grey; present = !!present; if (time.spot.grey === grey && time.spot.present === present) return; time.spot = { grey, present }; refreshModernBase(); if (time.hist) restyleHist(); invalidate(); }, setFlat: (on) => { on = !!on; if (!!layers.flat !== on || flatBorderOn !== on) { layers.flat = on; flatBorderOn = on; histBorderStyle(); if (time.hist) { restyleHist(); invalidate(); } } }, setMask: (map) => { if (map) { if (!time.gameMask) time.gameStash = time.gameTints; time.gameTints = map; time.gameMask = true; } else if (time.gameMask) { time.gameTints = time.gameStash; time.gameStash = null; time.gameMask = false; } histBorderStyle(); restyleHist(); },
         lonLatAt: (x, y) => { const p = unproject(x, y); return p ? [p.lon, p.lat] : null; },
         /* the entity ids under a point in the year the controller is at — Find-it's ID-pass scoring: the states (a contested face's two claimants too) in a past year, the country or admin-1 unit in a present one */
         idsAt: (x, y) => {
@@ -3523,7 +3652,7 @@
       frame: () => [cssW, cssH],
       drawSamples: () => ({ labels: stats.labelDraw.slice(), marks: (stats.markDraw || []).slice() }),
       labels: () => L.placed, labelScale: () => LS, labelsLive: () => L.live, layoutSeq: () => L.seq, layoutNow: () => new Promise((res) => { layoutWaiters.push(res); requestLayout("test", true); }), labelsReady: () => gazInWorker && metricsSent > 0,
-      gazetteer: () => G, styles: STYLES, palette: () => palette, colours: () => ({ halo: haloCss, ink: inkCss, water: waterCss, selected: selCss, selectedName: { ink: haloDark ? selCss : "#000000", halo: haloDark ? haloCss : SEL_HALO_DAY }, accent: accentCss, dark: haloDark, haloWidth: haloDark ? HALO_W_DARK : HALO_W, mark: markCss, markFill: markCss, markOwnFill: markCss, markLine: haloCss, markLineWidth: haloDark ? HALO_W_DARK : HALO_W }),
+      gazetteer: () => G, styles: STYLES, palette: () => palette, colours: () => ({ halo: haloCss, ink: inkCss, soft: softCss, softStyles: STYLES.filter((t) => t.soft).map((t) => t.id), water: waterCss, selected: selCss, selectedName: { ink: haloDark ? selCss : "#000000", halo: haloDark ? haloCss : SEL_HALO_DAY }, accent: accentCss, dark: haloDark, haloWidth: haloDark ? HALO_W_DARK : HALO_W, mark: markCss, markFill: markCss, markOwnFill: markCss, markLine: haloCss, markLineWidth: haloDark ? HALO_W_DARK : HALO_W }),
       select: selectById, selectedId: () => sel.id, stack: () => sel.stack.map((r) => r.id), selection: () => ({ id: sel.id, ent: time.selected, faces: selectedFaces(), rings: selRings && selRings.faces.every((f) => selectedFaces().indexOf(f) >= 0) ? selRings.rings.length : 0, points: selRings ? selRings.rings.reduce((n, r) => n + r.length / 3, 0) : 0, level: selRings ? selRings.level : null, gold: SEL_GOLD }), stackAt: (x, y) => stackAt(x, y).map((r) => r.id), pickAt, hitAt: (x, y) => hitAt(x, y).map((h) => h.p.id), clearSelection,
       card: () => ({ open: cardOpen, id: cardRow ? cardRow.id : null, title: cardTitle.textContent, snap: PHONE && cardOpen ? sheetSnap : null }), sheetSnap: (k) => setSnap(k), sheetHeights: () => (PHONE ? sheetHeights() : null),
       search: (q) => runSearch(q).map((r) => r.id), chooseResult, flyTo, flyToRow: (id, open) => { const r = G.byId.get(id); if (r) flyToRow(r, open); return !!r; }, flying: () => !!flying,
@@ -3546,15 +3675,20 @@
       // one CSS row of the GL canvas as [r,g,b,a,…] per CSS pixel (one render, one readback — a scan by pixelAt would render once per pixel)
       pixelRow: (y) => { const g = R.gl; if (!g) return null; R.render(view); const d = Math.min(2, (window.devicePixelRatio || 1) * resScale); const w = g.drawingBufferWidth; const row = new Uint8Array(w * 4); g.readPixels(0, g.drawingBufferHeight - 1 - Math.round(y * d), w, 1, g.RGBA, g.UNSIGNED_BYTE, row); const n = Math.floor(w / d); const out = new Array(n * 4); for (let i = 0; i < n; i++) { const j = Math.round(i * d) * 4; out[i * 4] = row[j]; out[i * 4 + 1] = row[j + 1]; out[i * 4 + 2] = row[j + 2]; out[i * 4 + 3] = row[j + 3]; } return out; },
       pixelAt: (x, y) => { const g = R.gl; if (!g) return null; R.render(view); const d = Math.min(2, (window.devicePixelRatio || 1) * resScale); const px = new Uint8Array(4); g.readPixels(Math.round(x * d), g.drawingBufferHeight - 1 - Math.round(y * d), 1, 1, g.RGBA, g.UNSIGNED_BYTE, px); return [px[0], px[1], px[2], px[3]]; },
-      parseYear, fmtYear, railX, railYearAt, histColour: (id) => { const i = entityIndexOfId(id); return i < 0 ? null : entColour(i); },
+      parseYear, fmtYear, railX, railYearAt, histColour: (id) => { const i = entityIndexOfId(id); return i < 0 ? null : entColour(i); }, spotlight: (on) => { spotOff = !on; if (time.hist) restyleHist(); refreshModernBase(); invalidate(); }, histSlot: (id) => { const i = entityIndexOfId(id); return i < 0 ? -1 : slotOf(i); },
       /* Phase 2b, for the suites: the colouring over every epoch, the label contrast per theme, the largest face on screen */
       /* 2026-10-18: the fills. `fillAudit` — every alive entity's fill in the year against the one neutral (the land colour); `contrastAudit` — the label ink against the
          neutral fill and against the darker land no state covers, in the theme the page is in (test-atlas-time.js runs it over every theme) */
       fillAudit: () => {
         if (!time.hist) return { entities: 0, neutral: null, same: 0, differing: [] };
         const land = palette.land, differing = []; let same = 0, bare = 0; const seen = new Set();
-        for (const a of time.alive) { if (seen.has(a.ent)) continue; seen.add(a.ent); if (warColourOf(a.ent) || time.selected === a.ent) continue; const c = entColour(a.ent); if (c.every((v, k) => Math.abs(v - land[k]) < 1 / 255)) same++; else differing.push(time.ents[a.ent].id); if (isBare(a.ent)) bare++; }
-        return { entities: seen.size, neutral: land.slice(), same, bare, differing, presInk: presInk.slice() };   // `bare` (2026-10-18 c): the states drawn with NO fill — every one of them but a war side's, the selection and a game's tint
+        /* Spotlight (2026-12-04): `same` counts the states whose fill is their OWN slot's colour (the land for one with no slot, a people's or a window's);
+           `slots` how many states hold each of the five; `clashes` the pairs of neighbours (a shared arc) that hold one slot — always none */
+        const slots = [0, 0, 0, 0, 0];
+        for (const a of time.alive) { if (seen.has(a.ent)) continue; seen.add(a.ent); if (warColourOf(a.ent) || time.selected >= 0) continue; const want = slotColour(a.ent) || land, c = entColour(a.ent); if (c.every((v, k) => Math.abs(v - want[k]) < 1 / 255)) same++; else differing.push(time.ents[a.ent].id); if (isBare(a.ent)) bare++; const k = slotOf(a.ent); if (k >= 0) slots[k]++; }
+        const owner = new Map(), clashes = new Set();
+        if (time.faceArcOff) for (const a of time.alive) { const ei = ownEnt(a.ent); if (slotOf(ei) < 0) continue; for (let k = time.faceArcOff[a.face]; k < time.faceArcOff[a.face + 1]; k++) { const arc = time.faceArcs[k], o = owner.get(arc); if (o == null) owner.set(arc, ei); else if (o !== ei && slotOf(o) === slotOf(ei)) clashes.add([time.ents[o].id, time.ents[ei].id].sort().join("|")); } }
+        return { entities: seen.size, neutral: land.slice(), same, bare, differing, slots, clashes: [...clashes], slotColours: (histDark ? SLOT_NIGHT : SLOT_DAY).slice(), slotAlpha: histDark ? SLOT_ALPHA_DARK : SLOT_ALPHA, presInk: presInk.slice() };   // `bare` (2026-10-18 c): the states drawn with NO fill — every one of them but a war side's, the selection and a game's tint
       },
       contrastAudit: () => {
         const pal = readPalette(); const landC = pal.land, dim = landC.map((v) => v * HIST_DIM);

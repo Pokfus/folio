@@ -40,7 +40,10 @@
     let best = 0; steps.forEach((st, i) => { if (Math.abs(st.t - mid) < Math.abs(steps[best].t - mid)) best = i; });
     return best;
   }
-  const mark = (n) => { try { performance.mark(n); } catch (e) {} };   // Phase 4b: named marks (a2:*) so a trace shows where a first window's time went
+  const mark = (n) => { try { performance.mark(n); } catch (e) {} };
+  /* Spotlight's selection line (2026-12-04): TINT_SEL.line is dark (#1b1712); on a dark theme's paper it is white, as on the Atlas page */
+  const pageDark = () => { const pv = (getComputedStyle(document.body).getPropertyValue("--paper").trim() || "#ffffff").replace("#", ""), pn = parseInt(pv.length === 3 ? pv.replace(/./g, "$&$&") : pv.slice(0, 6), 16); return isFinite(pn) && (((pn >> 16) & 255) * 0.299 + ((pn >> 8) & 255) * 0.587 + (pn & 255) * 0.114) < 128; };
+  const selLine = (css) => (pageDark() && /^rgba\(27,\s*23,\s*18/.test(css || "") ? "rgba(255,255,255,1)" : css);   // Phase 4b: named marks (a2:*) so a trace shows where a first window's time went
   if (typeof window !== "undefined" && typeof window.addEventListener === "function" && !window.__folioReliefBtnSync) {
     window.__folioReliefBtnSync = true;
     window.addEventListener("atlas2:windowrelief", (e) => {
@@ -210,8 +213,8 @@
        oceans, deserts, mountain ranges, continents, etc.) should always appear by having their area highlighted, and should never be marked only by a dot"). The place's own
        outline out of atlas/data/area-outlines.js (build-area-outlines.js: the Atlas's own coast for an island, water.bin for a lake, Natural Earth's region and marine polygons,
        OpenStreetMap's for a historical region), keyed by the glossary slug (`data-map-gloss`) or the card. Land is shaded in the selection's gold, cut to the land; water in the
-       water's blue, cut to the water; the window draws no dot for it and stands its name on its ground. A studied sibling with an outline is shaded lightly in the siblings' red
-       and named, never a dot. A place the file does not answer keeps the drawing it had. The file is asked for before the first frame (`need`), so the dot never flashes. */
+       water's blue, cut to the water; the window draws no dot for it and stands its name on its ground. A studied sibling with an outline is its name alone, never shaded (2026-12-04),
+       never a dot. A place the file does not answer keeps the drawing it had. The file is asked for before the first frame (`need`), so the dot never flashes. */
     const glossSlug = isGloss ? String(host.getAttribute("data-map-gloss") || "") : "";
     const AREA_PLACE = /^(sea|ocean|strait|gulf|lake|island|island-group|range|region)$/;
     const outlineCard = (id) => !!id && marksHas("outline", id);
@@ -360,7 +363,7 @@
       home = { lon, lat, zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || z)) };
     }
     // colours of the marks' labels, from the theme as V1 read them
-    let ink = "#221808", halo = "rgba(255,255,255,0.94)", font = "system-ui, sans-serif", areaFont = "Georgia, serif", water = "rgba(31,122,170,0.72)", waterInk = "#204d6f";
+    let winDark = false, faceAsked = false, ink = "#221808", halo = "rgba(255,255,255,0.94)", font = "system-ui, sans-serif", areaFont = "Georgia, serif", water = "rgba(31,122,170,0.72)", waterInk = "#204d6f";
     function cols() {
       const cs = getComputedStyle(document.body), g = (n) => (cs.getPropertyValue(n) || "").trim();
       const rgb = (h) => { h = String(h).replace("#", ""); if (h.length === 3) h = h.split("").map((c) => c + c).join(""); const n = parseInt(h, 16) || 0; return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; };
@@ -370,6 +373,10 @@
          point locations — a serif"): a state, a war side, a region, a water, a range is set in the theme's serif (study.js areaSerif: --serif, else --display, else Lora, all already loaded);
          a city's, a site's, a battle's, a building's or a peak's name keeps the sans */
       areaFont = (window.AtlasStudy && window.AtlasStudy.areaSerif) ? window.AtlasStudy.areaSerif(g("--serif"), g("--display")) : (g("--serif") || "Georgia, serif");
+      /* THE SPOTLIGHT NAMES (2026-12-04, on request: one design for every atlas): an area's name is in the Atlas page's face, Archivo Narrow (fonts.css), and the shaded area's
+         own name is the Poster (`poster` in the plan: cream capitals on a dark outline and a solid shadow, black at night) */
+      areaFont = '"Archivo Narrow", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif'; winDark = dark;
+      if (!faceAsked && document.fonts && document.fonts.load) { faceAsked = true; for (const f of ["700 19px", "500 11px", "italic 500 11px"]) document.fonts.load(f + ' "Archivo Narrow"').catch(() => {}); }   // the face loads on first use: ask for it before the first window needs it
       water = dark ? "rgba(120,170,220,0.8)" : "rgba(31,122,170,0.72)";
       /* a water NAME's ink (2026-11-14, the owner: "a blue italicised label to indicate it's a body of water"): the Atlas page's own `waterInk` (atlas.js readPalette, the one
          definition) — a deep blue-ink by day (the ink mixed half toward rgb(31,122,170)), a pale blue at night (rgb(140,204,255) a little toward the paper) */
@@ -420,6 +427,14 @@
        a name whose box would leave the frame, cover the zoom controls or the scale bar, or meet a mark or a name already placed is left out. A war side's principal keeps its own label
        (warMarks) and is not named twice. `host._folioMap.stateNames()` is what a suite reads. */
     const stN = { key: "", asked: "", rows: null, states: null, byFace: null, year: null, out: [] };
+    /* THE POSTER (Spotlight): a solid shadow 3 px down and right, a 4 px outline, cream capitals (black shadow and outline, pale gold letters at night). A shaded place's own
+       name, and since 2026-12-04 (the owner: "highlighted states don't seem to have highlighted or poster text labels") a war side's and a members group's state's too */
+    const posterFont = (W) => "700 " + (W < 420 ? 13 : 15) + "px " + areaFont;
+    function paintPoster(ctx, text, x, y) {
+      const deep = winDark ? "#000000" : "#5c3d00";
+      ctx.lineJoin = "round"; ctx.lineWidth = 4; ctx.strokeStyle = deep; ctx.fillStyle = deep; ctx.strokeText(text, x + 3, y + 3); ctx.fillText(text, x + 3, y + 3);
+      ctx.strokeText(text, x, y); ctx.fillStyle = winDark ? "#ffd27a" : "#fffaf0"; ctx.fillText(text, x, y);
+    }
     function otherStateNames(st, api, ctx, taken, yearNow) {
       if (!winHub || winHub.canvas2d || !winHub.statesAt || !winHub.faceAnchors || yearNow == null) return;
       const W = api.cw, H = api.ch;
@@ -437,11 +452,13 @@
       if (pastOK) { if (key) skipNames.add(key.split("|")[0].trim().toLowerCase()); if (targets.length) skipNames.add(String(targets[0].n || "").trim().toLowerCase()); }
       ctx.save(); ctx.font = "500 11px " + areaFont; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.lineJoin = "round"; ctx.lineWidth = 3;
       const hit = (b, o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1], placed = taken.slice(), out = [];
-      const rows = stN.rows.filter((r) => r.v && stN.byFace.has(r.face) && !skipFaces.has(r.face)).sort((a, b) => (b.km2 || 1) * Math.max(0.02, b.vis) - (a.km2 || 1) * Math.max(0.02, a.vis));
+      const lit = memHist ? new Set([].concat(...memGroups)) : null, isLit = (r) => !!(lit && lit.has(stN.byFace.get(r.face).id));   // a members group's own states: named first, as the Poster
+      const rows = stN.rows.filter((r) => r.v && stN.byFace.has(r.face) && !skipFaces.has(r.face)).sort((a, b) => (isLit(b) - isLit(a)) || (b.km2 || 1) * Math.max(0.02, b.vis) - (a.km2 || 1) * Math.max(0.02, a.vis));
       const seen = new Set();
       for (const r of rows) {
         const sx = stN.byFace.get(r.face), text = String(sx.n).trim(), lk = text.toLowerCase(); if (seen.has(lk) || skipNames.has(lk)) continue;
-        const bw = ctx.measureText(text).width / 2 + 3, bh = 8; let at = null;
+        const poster = isLit(r), shown = poster ? text.toUpperCase() : text; ctx.font = poster ? posterFont(W) : "500 11px " + areaFont;
+        const bw = ctx.measureText(shown).width / 2 + (poster ? 5 : 3), bh = poster ? 11 : 8; let at = null;
         for (const q of r.pts && r.pts.length ? r.pts : [{ v: r.v }]) {
           const p = api.projectV(q.v[0], q.v[1], q.v[2]); if (p[2] <= 0.02) continue;
           const b = [p[0] - bw, p[1] - bh, p[0] + bw, p[1] + bh];
@@ -449,7 +466,7 @@
           at = p; placed.push(b); break;
         }
         if (!at) continue;
-        seen.add(lk); ctx.strokeStyle = halo; ctx.strokeText(text, at[0], at[1]); ctx.fillStyle = ink; ctx.fillText(text, at[0], at[1]); out.push({ id: sx.id, n: text, x: at[0], y: at[1] });
+        seen.add(lk); if (poster) paintPoster(ctx, shown, at[0], at[1]); else { ctx.lineWidth = 3; ctx.strokeStyle = halo; ctx.strokeText(text, at[0], at[1]); ctx.fillStyle = ink; ctx.fillText(text, at[0], at[1]); } out.push({ id: sx.id, n: text, x: at[0], y: at[1], poster });
       }
       stN.out = out;
       ctx.restore();
@@ -478,20 +495,20 @@
       const cvR = cv.getBoundingClientRect(), zc = host.querySelector(".mc-zoom");
       if (!api.fast || !warMarks.ctl) { const zr = zc ? zc.getBoundingClientRect() : null; warMarks.ctl = zr && zr.width ? [zr.left - cvR.left - 6, zr.top - cvR.top - 6, zr.right - cvR.left + 6, zr.bottom - cvR.top + 6] : null; }
       const ctl = warMarks.ctl;
-      ctx.save(); ctx.font = "600 12.5px " + areaFont; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.save(); ctx.font = posterFont(W); ctx.textAlign = "center"; ctx.textBaseline = "middle";   // a war side's name is the Poster (2026-12-04)
       const placed2 = [], named = [], labelsNow = [];
       const hit = (b, o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1];
       // per side: its name, the name's width, and the points inside its faces (the biggest face on screen first, each face's best point first) that are on the globe's near side
       const info = sides.map(([k]) => {
         const sd = warSides[k], text = String(sd.n || "").trim(); if (!text) return null;
-        const faceSet = new Set(sd.faces || []), w = ctx.measureText(text).width;
+        const faceSet = new Set(sd.faces || []), w = ctx.measureText(text.toUpperCase()).width + 4;
         let cands = (anch.rows || []).filter((r) => r.v && faceSet.has(r.face)).sort((a, b2) => (b2.km2 || 1) * Math.max(0.02, b2.vis) - (a.km2 || 1) * Math.max(0.02, a.vis));
         /* THE NAME STANDS ON THE PRINCIPAL ENTITY'S OWN FACE (Oct 2026): "Rome" on Rome's face, not on an ally's strip that happens to be bigger on screen. Only when the principal has no face in the display year (or none of it
            is on the visible globe, so no point of it can be asked) does the name fall back to the side's biggest face, as before. */
         const own = sd.pface != null && sd.pface >= 0 ? cands.filter((r) => r.face === sd.pface) : [];
         if (own.length) cands = own;
         const pts = []; for (const r of cands) for (const q of r.pts && r.pts.length ? r.pts : [{ v: r.v }]) { const p = api.projectV(q.v[0], q.v[1], q.v[2]); if (p[2] > 0.02) { p.face = r.face; pts.push(p); } }
-        return { k, sd, text, w, bw: w / 2 + 3, bh: 9, pts, principal: !!own.length };
+        return { k, sd, text, w, bw: w / 2 + 3, bh: 11, pts, principal: !!own.length };
       }).filter(Boolean);
       const boxAt = (o, x, y) => [x - o.bw, y - o.bh, x + o.bw, y + o.bh];
       const sbW = scaleBar(api, st), sbB = sbW ? sbW.box : null;
@@ -516,7 +533,7 @@
           at = [x, y]; pt = p; ground = false;
         }
         placed2.push(boxAt(o, at[0], at[1]));
-        ctx.lineWidth = 3.4; ctx.lineJoin = "round"; ctx.strokeStyle = halo; ctx.strokeText(o.text, at[0], at[1]); ctx.fillStyle = ink; ctx.fillText(o.text, at[0], at[1]); named.push(o.text); labelsNow.push({ k: o.k, n: o.text, x: pt[0], y: pt[1], tx: at[0], ty: at[1], w: o.w, ground, beside, face: pt.face == null ? -1 : pt.face, pface: o.sd.pface == null ? -1 : o.sd.pface, principal: o.principal });
+        paintPoster(ctx, o.text.toUpperCase(), at[0], at[1]); named.push(o.text); labelsNow.push({ k: o.k, n: o.text, x: pt[0], y: pt[1], tx: at[0], ty: at[1], w: o.w, ground, beside, face: pt.face == null ? -1 : pt.face, pface: o.sd.pface == null ? -1 : o.sd.pface, principal: o.principal });
       });
       lastNames = named; lastLabels = labelsNow;
       ctx.restore();
@@ -621,23 +638,13 @@
       if (memHist && memHasPaint) paintExtents(ctx, api);   // a members group's extents (2026-11-19): under every mark and name
       // the authored area (or a water place's known outline, shaded as a sea)
       const wr = waterRings(), oo = !wr ? ownOutline() : null, areaRings = locArea || wr || (oo && oo.water ? oo.rings : null), seaLike = sea || (!!(wr || (oo && oo.water)) && !locArea);
-      // the studied siblings' areas, lightly in their red, under the card's own (AREAS SHADED, NEVER A DOT)
-      if (sibOf && !isWar && window.ATLAS_AREA_OUTLINES) {
-        const lands = [], waters = [];
-        const lakes = [];
-        for (const d of sib.dots) { if (!S.cards || !S.cards[d.id] || d.id === sibCard) continue; const so = sibOutline(d.id); if (so) (so.lake ? lakes : so.water ? waters : lands).push(so); }
-        for (const [list, wet, bare] of [[lands, false], [waters, true], [lakes, true, true]]) if (list.length) (bare ? (f) => f(ctx) : (f) => paintMasked(ctx, api, f, wet))((m) => {
-          m.beginPath(); for (const so of list) for (const ring of so.rings) addPath(m, api, ring, true);
-          m.fillStyle = wet ? "rgba(70,120,190,0.22)" : "rgba(200,69,60,0.2)"; m.fill();
-          m.strokeStyle = wet ? "rgba(70,120,190,0.6)" : "rgba(200,69,60,0.65)"; m.lineWidth = 1; m.stroke();
-        });
-      }
+      // a studied sibling's area is NOT shaded (2026-12-04, on request: Mesopotamia was tinted in every World History window): only the card's own area is; a sibling keeps its name alone (below)
       const ownEdge = (wet, bare) => (bare ? (f) => f(ctx) : (f) => paintMasked(ctx, api, f, wet))((m) => {   // the band just inside the own outline, cut to the water or the land
         if (!landCv) landCv = document.createElement("canvas");
         if (landCv.width !== cv.width || landCv.height !== cv.height) { landCv.width = cv.width; landCv.height = cv.height; }
         const o = landCv.getContext("2d"); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, landCv.width, landCv.height); o.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
         o.beginPath(); for (const ring of oo.rings) addPath(o, api, ring, true);
-        o.lineJoin = "round"; o.strokeStyle = wet ? waterInk : TINT_SEL.line; o.lineWidth = wet ? 4 : 4.4; o.stroke();
+        o.lineJoin = "round"; o.strokeStyle = wet ? waterInk : selLine(TINT_SEL.line); o.lineWidth = wet ? 4 : 4.4; o.stroke();
         o.globalCompositeOperation = "destination-in"; o.fillStyle = "#000"; o.fill(); o.globalCompositeOperation = "source-over";   // the half of the stroke INSIDE the area: outside it an island's band would be cut away with the sea
         m.save(); m.setTransform(1, 0, 0, 1, 0, 0); m.drawImage(landCv, 0, 0); m.restore();
       });
@@ -655,10 +662,10 @@
             if (landCv.width !== cv.width || landCv.height !== cv.height) { landCv.width = cv.width; landCv.height = cv.height; }
             const o = landCv.getContext("2d"); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, landCv.width, landCv.height); o.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
             o.beginPath(); for (const ring of areaRings) addPath(o, api, ring, true);
-            o.setLineDash([7, 5]); o.strokeStyle = TINT_SEL.line; o.lineWidth = 4; o.stroke(); o.setLineDash([]);
+            o.setLineDash([7, 5]); o.strokeStyle = selLine(TINT_SEL.line); o.lineWidth = 4; o.stroke(); o.setLineDash([]);
             o.globalCompositeOperation = "destination-out"; o.fillStyle = "#000"; o.fill(); o.globalCompositeOperation = "source-over";
             m.save(); m.setTransform(1, 0, 0, 1, 0, 0); m.drawImage(landCv, 0, 0); m.restore();
-          } else if (locArea) { m.setLineDash([7, 5]); m.strokeStyle = sea ? water : TINT_SEL.line; m.lineWidth = 2; m.stroke(); m.setLineDash([]); }   // Find it's marine outline is filled only: Natural Earth splits a sea into several polygons, whose shared edges would show as seams
+          } else if (locArea) { m.setLineDash([7, 5]); m.strokeStyle = sea ? water : selLine(TINT_SEL.line); m.lineWidth = 2; m.stroke(); m.setLineDash([]); }   // Find it's marine outline is filled only: Natural Earth splits a sea into several polygons, whose shared edges would show as seams
         };
         const ownLake = !!(oo && oo.lake && !wr && !locArea);
         if (shelf || ownLake) paintArea(ctx); else paintMasked(ctx, api, paintArea, sea);
@@ -703,7 +710,8 @@
       // a name: its candidate places in preference order; `must` = never dropped (the first candidate stands when none is clear)
       const placeName = (text, font2, cands, o) => {
         text = String(text).replace(/(^|[\s(])St\.? (?=[A-ZÀ-Þ])/g, "$1Saint ");   // Saint in full (2026-11-13), as the Atlas page's worker writes it
-        const w = wOf(font2, text); const list = typeof cands === "function" ? cands(w) : cands; if (!list.length) return null;
+        const shown = o.poster ? text.toUpperCase() : text;   // the Poster is drawn in capitals; the boxes keep the name as written
+        const w = wOf(font2, shown); const list = typeof cands === "function" ? cands(w) : cands; if (!list.length) return null;
         const at = list.find((c) => clear(c.box)) || (o.must ? list[0] : null);
         if (!at) { droppedNames.push(text); return null; }
         /* THE CARD'S OWN NAME OUTRANKS A SIBLING'S DOT (2026-11-13; test-card-windows-fixes §3, the Tiber): a name that must stand and found
@@ -716,7 +724,7 @@
             if (k >= 0) { sibAt.splice(k, 1); markBoxes.splice(i, 1); }
           }
         }
-        nameBoxes.push({ text, box: at.box, own: !!o.own }); plan.push({ text, font: font2, x: at.x, y: at.y, align: at.align, color: o.color || ink, lw: o.lw || 3, halo: o.halo || null });
+        nameBoxes.push({ text, box: at.box, own: !!o.own }); plan.push({ text: shown, font: font2, x: at.x, y: at.y, align: at.align, color: o.color || ink, lw: o.lw || 3, halo: o.halo || null, poster: !!o.poster });
         return at;
       };
       const droppedNames = [];
@@ -739,7 +747,7 @@
             const P = (FACES.dots[d.map.layer] || {})[d.map.dot]; if (!P) continue;
             d = { id: d.id, n: d.n, c: [P[0], P[1]], kind: "point" };
           }
-          if (!d.map && d.kind !== "regionname" && d.id !== sibCard) { const so = sibOutline(d.id); if (so) { const nmA = String(d.n || "").trim().toLowerCase(); if (nmA && nmA !== String(nm0 || "").trim().toLowerCase() && !(dot && nmA === String(dot.n || "").trim().toLowerCase())) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) areaAt.push([p[0], p[1], d.n, true, so.water ? waterInk : null]); } continue; } }   // an outlined sibling: shaded above, its name alone here
+          if (!d.map && d.kind !== "regionname" && d.id !== sibCard) { const so = sibOutline(d.id); if (so) { const nmA = String(d.n || "").trim().toLowerCase(); if (nmA && nmA !== String(nm0 || "").trim().toLowerCase() && !(dot && nmA === String(dot.n || "").trim().toLowerCase())) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) areaAt.push([p[0], p[1], d.n, true, so.water ? waterInk : null]); } continue; } }   // an outlined sibling: its name alone, never shaded (2026-12-04)
           if (d.kind !== "regionname" && !d.map) { const ar = sibAreaOf(d); if (ar) { const nmA = String(d.n || "").trim().toLowerCase(); if (nmA && nmA !== String(nm0 || "").trim().toLowerCase() && !(dot && nmA === String(dot.n || "").trim().toLowerCase())) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) areaAt.push([p[0], p[1], d.n, true, ar === "water" ? waterInk : null]); } continue; } if (marksHas("peak", d.id)) d = Object.assign({}, d, { kind: "peak" }); }   // an area is a name, never a dot; a mountain the peak triangle (2026-11-19)
           if (d.kind === "regionname") { if (String(d.n).trim().toLowerCase() !== String(nm0 || "").trim().toLowerCase()) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) faceAt.push([p[0], p[1], d.n, true]); } continue; }   // a region of the collection (an area: its name italic): its name alone (app.js locatorSiblings)
           const k = String(d.within || d.n || "").trim().toLowerCase(); if (!k || (locWithin && k === locWithin)) continue; if (anchor && k === anchor.n.toLowerCase()) continue;
@@ -795,9 +803,10 @@
           const beside = !!dot && !noDotWater && locKind !== "region" && locKind !== "range" && !isWall && locKind !== "sea" && locKind !== "shelf";
           /* AN AREA'S NAME IS ITALIC (2026-11-14, the owner: "region labels (e.g. Faiyum, Cyclades, Eastern Desert etc.) should be italicised"): every own name that stands ON its ground rather than
              beside a mark — a region, a range, a sea, a shelf, a water place, a glossary area or state — as the Atlas page sets its areas; a point's name beside its dot, and a wall's, stay upright */
-          const ownFont = (!beside && !isWall ? "italic " : "") + "600 13px " + (beside || isWall ? font : areaFont);
+          const posterOwn = !beside && !isWater && !isWall && locKind !== "range";   // the shaded area's own name: the Poster (it was black on the gold halo, 2026-11-29)
+          const ownFont = posterOwn ? "700 " + (W < 420 ? 16 : 19) + "px " + areaFont : (!beside && !isWall ? "italic " : "") + "600 13px " + (beside || isWall ? font : areaFont);
           // beside a dot: to its right as always (10 px from its centre), then the other places round it; on an area or a range: centred on its label point, then above and below it
-          placeName(nm0, ownFont, (w) => beside ? around(p[0], p[1], 7, w, 8).map((c, n) => (n === 0 ? Object.assign(c, { x: p[0] + 10, box: [p[0] + 8, c.y - 8, p[0] + 12 + w, c.y + 8] }) : c)) : [centred(p[0], p[1], w, 8), centred(p[0], p[1] - 18, w, 8), centred(p[0], p[1] + 18, w, 8), centred(p[0] - w / 2 - 14, p[1], w, 8), centred(p[0] + w / 2 + 14, p[1], w, 8)], Object.assign({ must: true, own: true, color: isWater ? waterInk : ink }, !beside && !isWater && !isWall && locKind !== "range" ? { color: "#000000", halo: "rgba(" + TINT_SEL.rgb + ",1)", lw: 3.4 } : {}));   // the shaded area's own name is highlighted with it: black on the selection's gold (2026-11-29, on request)
+          placeName(nm0, ownFont, (w) => beside ? around(p[0], p[1], 7, w, 8).map((c, n) => (n === 0 ? Object.assign(c, { x: p[0] + 10, box: [p[0] + 8, c.y - 8, p[0] + 12 + w, c.y + 8] }) : c)) : [centred(p[0], p[1], w, 8), centred(p[0], p[1] - 18, w, 8), centred(p[0], p[1] + 18, w, 8), centred(p[0] - w / 2 - 14, p[1], w, 8), centred(p[0] + w / 2 + 14, p[1], w, 8)], Object.assign({ must: true, own: true, color: isWater ? waterInk : ink }, posterOwn ? { poster: true } : {}));   // the shaded area's own name is highlighted with it: black on the selection's gold (2026-11-29, on request)
         }
       }
       if (anchorAt) placeName(anchor.n, "600 11.5px " + font, (w) => around(anchorAt[0], anchorAt[1], 5.6, w, 8), {});
@@ -827,7 +836,7 @@
         }
         if (anchorAt) { const q = 4.4; ctx.fillStyle = "rgba(200,69,60,.92)"; ctx.fillRect(anchorAt[0] - q, anchorAt[1] - q, q * 2, q * 2); ctx.lineWidth = 1.2; ctx.strokeStyle = "rgba(255,255,255,0.8)"; ctx.strokeRect(anchorAt[0] - q, anchorAt[1] - q, q * 2, q * 2); }
       }
-      if (ownLines) { ctx.save(); ctx.strokeStyle = TINT_SEL.line; ctx.lineWidth = 2.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 9; ctx.beginPath(); for (const ln of ownLines) addPath(ctx, api, ln, false); ctx.stroke(); ctx.restore(); }
+      if (ownLines) { ctx.save(); ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 2.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 9; ctx.beginPath(); for (const ln of ownLines) addPath(ctx, api, ln, false); ctx.stroke(); ctx.restore(); }
       if (locRoutes) {   // a route: each line dashed, gold on a dark casing (the stops joined in order — schematic, which the dashes say)
         ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); for (const r of locRoutes) addPath(ctx, api, r, false);
         ctx.setLineDash([7, 5]); ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.lineWidth = 4.6; ctx.stroke();
@@ -856,9 +865,13 @@
       if (sb) paintScaleBar(ctx, sb);
       if (isWar) warMarks(st, ctx, api);
       ctx.textBaseline = "middle"; ctx.lineJoin = "round";
-      for (const n of plan) { ctx.font = n.font; ctx.textAlign = n.align; ctx.lineWidth = n.lw; ctx.strokeStyle = n.halo || halo; ctx.strokeText(n.text, n.x, n.y); ctx.fillStyle = n.color; ctx.fillText(n.text, n.x, n.y); }
+      for (const n of plan) {
+        ctx.font = n.font; ctx.textAlign = n.align;
+        if (n.poster) { paintPoster(ctx, n.text, n.x, n.y); continue; }   // the Poster (paintPoster)
+        ctx.lineWidth = n.lw; ctx.strokeStyle = n.halo || halo; ctx.strokeText(n.text, n.x, n.y); ctx.fillStyle = n.color; ctx.fillText(n.text, n.x, n.y);
+      }
       if (isWar || memHist || (pastOK && revealed)) {   // the other states' names, last: they give way to every mark and every name above (otherStateNames); on a state of the past only once the answer is shown
-        const taken = markBoxes.map((m) => m.box).concat(nameBoxes.map((q) => q.box), (lastLabels || []).map((l) => [l.tx - l.w / 2 - 3, l.ty - 9, l.tx + l.w / 2 + 3, l.ty + 9]));
+        const taken = markBoxes.map((m) => m.box).concat(nameBoxes.map((q) => q.box), (lastLabels || []).map((l) => [l.tx - l.w / 2 - 3, l.ty - 11, l.tx + l.w / 2 + 3, l.ty + 11]));
         if (ctlR) taken.push(ctlR); if (sbR) taken.push(sbR); if (scopeR) taken.push(scopeR);
         otherStateNames(st, api, ctx, taken, pastOK ? pastYear : memHist ? (tlStep() ? tlStep().year : memYear) : tlStep() ? tlStep().year : Number(host.getAttribute("data-map-year")));
       }
@@ -1226,7 +1239,7 @@
     const GREEN = "rgba(46,164,90,1)", RED = "rgba(224,68,56,1)", GOLD = "rgba(255,178,46,1)";
     /* THE PICK is the card windows' own selection: the gold tint (TINT_SEL), its outline and its glow, on a country or a state of the year alike (Oct 2026, the owner's phone: a pick was a blue wash that, on an area round, was one more colour among the states' own) */
     const SEL = X.TINT_SEL || { rgb: "255,178,46", fillA: 0.24, line: "rgba(255,192,74,1)", glow: "rgba(255,184,60,0.75)" };
-    const TINT = { pick: { rgb: SEL.rgb.split(",").map(Number), a: SEL.fillA, line: SEL.line, glow: SEL.glow }, miss: { rgb: [224, 68, 56], a: 0.34 }, found: { rgb: [46, 164, 90], a: 0.34 }, answer: { rgb: [255, 178, 46], a: 0.38 } };
+    const TINT = { pick: { rgb: SEL.rgb.split(",").map(Number), a: SEL.fillA, line: SEL.line, glow: SEL.glow }, miss: { rgb: [224, 68, 56], a: 0.7, line: SEL.line, glow: SEL.glow }, found: { rgb: [46, 164, 90], a: 0.7, line: SEL.line, glow: SEL.glow }, answer: { rgb: [255, 178, 46], a: 0.7, line: SEL.line, glow: SEL.glow } };   // Spotlight (2026-12-04): every shaded answer strong, outlined dark, with a dark shadow
     root.innerHTML = `
       <div class="findit2" id="findit2">
         <canvas class="fi2-board" id="fi2Board" tabindex="0" role="application" aria-label="Interactive globe — drag to turn it, scroll or pinch to zoom, arrow keys turn it, plus and minus zoom. Tap a place to pick it, then press Guess."></canvas>
@@ -1282,7 +1295,7 @@
     function specNow() {
       const r = roundNow(), area = r && r.kind === "area";
       const hl = []; for (const m of marks) if (m.ids && m.ids.length) hl.push({ ids: m.ids, rgb: m.tint.rgb, a: m.tint.a, exact: true, line: m.tint.line || "rgba(" + m.tint.rgb.join(",") + ",1)", lineWidth: 2.6, glow: m.tint.glow || "rgba(" + m.tint.rgb.join(",") + ",0.7)", glowBlur: 9 });
-      return { layers: { borders: true, provinces: false, peoples: area ? "all" : "off", flat: area }, year: area ? r.shown : undefined, highlights: hl };
+      return { layers: { borders: true, provinces: false, peoples: area ? "all" : "off", flat: area }, year: area ? r.shown : undefined, highlights: hl, game: true };   // `game`: the board keeps the slot colours until a pick (atlas-embed.js setSpot)
     }
     let flyId = 0;   // a reader who touches the board mid-flight takes it over: the flight stops
     function fly(lon, lat, zoom) {
@@ -1300,7 +1313,7 @@
       }
       if (pickPin) { const p = api.project(pickPin[0], pickPin[1]); if (p[2] >= 0) {   // the pick where there is no region to light (a place round, a tap on no state of the year): the selection's gold, its tint, its glow
         ctx.save(); ctx.fillStyle = "rgba(" + SEL.rgb + "," + SEL.fillA + ")"; ctx.beginPath(); ctx.arc(p[0], p[1], 9, 0, Math.PI * 2); ctx.fill();
-        ctx.strokeStyle = SEL.line; ctx.lineWidth = 2.6; ctx.shadowColor = SEL.glow; ctx.shadowBlur = 9; ctx.beginPath(); ctx.arc(p[0], p[1], 9, 0, Math.PI * 2); ctx.moveTo(p[0] - 15, p[1]); ctx.lineTo(p[0] - 5, p[1]); ctx.moveTo(p[0] + 5, p[1]); ctx.lineTo(p[0] + 15, p[1]); ctx.moveTo(p[0], p[1] - 15); ctx.lineTo(p[0], p[1] - 5); ctx.moveTo(p[0], p[1] + 5); ctx.lineTo(p[0], p[1] + 15); ctx.stroke(); ctx.restore(); } }
+        ctx.strokeStyle = "rgba(" + SEL.rgb + ",1)"; ctx.lineWidth = 2.6; ctx.shadowColor = SEL.glow; ctx.shadowBlur = 9; ctx.beginPath(); ctx.arc(p[0], p[1], 9, 0, Math.PI * 2); ctx.moveTo(p[0] - 15, p[1]); ctx.lineTo(p[0] - 5, p[1]); ctx.moveTo(p[0] + 5, p[1]); ctx.lineTo(p[0] + 15, p[1]); ctx.moveTo(p[0], p[1] - 15); ctx.lineTo(p[0], p[1] - 5); ctx.moveTo(p[0], p[1] + 5); ctx.lineTo(p[0], p[1] + 15); ctx.stroke(); ctx.restore(); } }
       if (pin) { const p = api.project(pin.lon, pin.lat); if (p[2] >= 0) { ctx.beginPath(); ctx.arc(p[0], p[1], 6, 0, Math.PI * 2); ctx.fillStyle = pin.col; ctx.fill(); ctx.lineWidth = 1.6; ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.stroke(); ctx.font = "600 13px system-ui, sans-serif"; ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.lineWidth = 3; ctx.strokeStyle = "rgba(255,255,255,0.94)"; ctx.strokeText(pin.name, p[0] + 11, p[1]); ctx.fillStyle = "#221808"; ctx.fillText(pin.name, p[0] + 11, p[1]); } }
       if (named) stateNames(st, api, ctx);
       if (pulse) { const k = reduced() ? 0.5 : Math.min(1, (performance.now() - pulse.t0) / 900); const p = api.project(pulse.lon, pulse.lat); if (p[2] >= 0) ring(p[0], p[1], 8 + 36 * k, pulse.col.replace(/1\)$/, (1 - k).toFixed(2) + ")"), 3); if (k < 1) { win.schedule(); } else pulse = null; }
@@ -1531,7 +1544,7 @@
       return window.AtlasEmbed.ensure({ host: {} }).then((hub) => {
         if (!root.isConnected) return; if (!hub) { fail(); return; }
         loadEl.hidden = true;
-        win = window.AtlasEmbed.view(board, { zmin: 0.6, zmax: 400, spec: () => ({ layers: { borders: true, provinces: false, peoples: "off" }, highlights: [] }), draw: (st, api, ctx) => overlay(api, ctx), minDrag: 6 });
+        win = window.AtlasEmbed.view(board, { zmin: 0.6, zmax: 400, spec: () => ({ layers: { borders: true, provinces: false, peoples: "off" }, highlights: [], game: true }), draw: (st, api, ctx) => overlay(api, ctx), minDrag: 6 });
         for (const t of ["pointerdown", "wheel", "keydown"]) board.addEventListener(t, () => { flyId++; }, { passive: true });
         root.querySelectorAll("[data-hf]").forEach((b) => b.addEventListener("click", () => { const w = b.getAttribute("data-hf"); if (w === "home") frame(true); else win.zoomBy(w === "in" ? 1.45 : 1 / 1.45); }));
         formEl.addEventListener("submit", (e) => { e.preventDefault(); commit(); });
