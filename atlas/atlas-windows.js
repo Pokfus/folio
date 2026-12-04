@@ -210,8 +210,8 @@
        oceans, deserts, mountain ranges, continents, etc.) should always appear by having their area highlighted, and should never be marked only by a dot"). The place's own
        outline out of atlas/data/area-outlines.js (build-area-outlines.js: the Atlas's own coast for an island, water.bin for a lake, Natural Earth's region and marine polygons,
        OpenStreetMap's for a historical region), keyed by the glossary slug (`data-map-gloss`) or the card. Land is shaded in the selection's gold, cut to the land; water in the
-       water's blue, cut to the water; the window draws no dot for it and stands its name on its ground. A studied sibling with an outline is shaded lightly in the siblings' red
-       and named, never a dot. A place the file does not answer keeps the drawing it had. The file is asked for before the first frame (`need`), so the dot never flashes. */
+       water's blue, cut to the water; the window draws no dot for it and stands its name on its ground. A studied sibling with an outline is its name alone, never shaded (2026-12-04),
+       never a dot. A place the file does not answer keeps the drawing it had. The file is asked for before the first frame (`need`), so the dot never flashes. */
     const glossSlug = isGloss ? String(host.getAttribute("data-map-gloss") || "") : "";
     const AREA_PLACE = /^(sea|ocean|strait|gulf|lake|island|island-group|range|region)$/;
     const outlineCard = (id) => !!id && marksHas("outline", id);
@@ -625,17 +625,7 @@
       if (memHist && memHasPaint) paintExtents(ctx, api);   // a members group's extents (2026-11-19): under every mark and name
       // the authored area (or a water place's known outline, shaded as a sea)
       const wr = waterRings(), oo = !wr ? ownOutline() : null, areaRings = locArea || wr || (oo && oo.water ? oo.rings : null), seaLike = sea || (!!(wr || (oo && oo.water)) && !locArea);
-      // the studied siblings' areas, lightly in their red, under the card's own (AREAS SHADED, NEVER A DOT)
-      if (sibOf && !isWar && window.ATLAS_AREA_OUTLINES) {
-        const lands = [], waters = [];
-        const lakes = [];
-        for (const d of sib.dots) { if (!S.cards || !S.cards[d.id] || d.id === sibCard) continue; const so = sibOutline(d.id); if (so) (so.lake ? lakes : so.water ? waters : lands).push(so); }
-        for (const [list, wet, bare] of [[lands, false], [waters, true], [lakes, true, true]]) if (list.length) (bare ? (f) => f(ctx) : (f) => paintMasked(ctx, api, f, wet))((m) => {
-          m.beginPath(); for (const so of list) for (const ring of so.rings) addPath(m, api, ring, true);
-          m.fillStyle = wet ? "rgba(70,120,190,0.22)" : "rgba(200,69,60,0.2)"; m.fill();
-          m.strokeStyle = wet ? "rgba(70,120,190,0.6)" : "rgba(200,69,60,0.65)"; m.lineWidth = 1; m.stroke();
-        });
-      }
+      // a studied sibling's area is NOT shaded (2026-12-04, on request: Mesopotamia was tinted in every World History window): only the card's own area is; a sibling keeps its name alone (below)
       const ownEdge = (wet, bare) => (bare ? (f) => f(ctx) : (f) => paintMasked(ctx, api, f, wet))((m) => {   // the band just inside the own outline, cut to the water or the land
         if (!landCv) landCv = document.createElement("canvas");
         if (landCv.width !== cv.width || landCv.height !== cv.height) { landCv.width = cv.width; landCv.height = cv.height; }
@@ -744,7 +734,7 @@
             const P = (FACES.dots[d.map.layer] || {})[d.map.dot]; if (!P) continue;
             d = { id: d.id, n: d.n, c: [P[0], P[1]], kind: "point" };
           }
-          if (!d.map && d.kind !== "regionname" && d.id !== sibCard) { const so = sibOutline(d.id); if (so) { const nmA = String(d.n || "").trim().toLowerCase(); if (nmA && nmA !== String(nm0 || "").trim().toLowerCase() && !(dot && nmA === String(dot.n || "").trim().toLowerCase())) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) areaAt.push([p[0], p[1], d.n, true, so.water ? waterInk : null]); } continue; } }   // an outlined sibling: shaded above, its name alone here
+          if (!d.map && d.kind !== "regionname" && d.id !== sibCard) { const so = sibOutline(d.id); if (so) { const nmA = String(d.n || "").trim().toLowerCase(); if (nmA && nmA !== String(nm0 || "").trim().toLowerCase() && !(dot && nmA === String(dot.n || "").trim().toLowerCase())) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) areaAt.push([p[0], p[1], d.n, true, so.water ? waterInk : null]); } continue; } }   // an outlined sibling: its name alone, never shaded (2026-12-04)
           if (d.kind !== "regionname" && !d.map) { const ar = sibAreaOf(d); if (ar) { const nmA = String(d.n || "").trim().toLowerCase(); if (nmA && nmA !== String(nm0 || "").trim().toLowerCase() && !(dot && nmA === String(dot.n || "").trim().toLowerCase())) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) areaAt.push([p[0], p[1], d.n, true, ar === "water" ? waterInk : null]); } continue; } if (marksHas("peak", d.id)) d = Object.assign({}, d, { kind: "peak" }); }   // an area is a name, never a dot; a mountain the peak triangle (2026-11-19)
           if (d.kind === "regionname") { if (String(d.n).trim().toLowerCase() !== String(nm0 || "").trim().toLowerCase()) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) faceAt.push([p[0], p[1], d.n, true]); } continue; }   // a region of the collection (an area: its name italic): its name alone (app.js locatorSiblings)
           const k = String(d.within || d.n || "").trim().toLowerCase(); if (!k || (locWithin && k === locWithin)) continue; if (anchor && k === anchor.n.toLowerCase()) continue;
