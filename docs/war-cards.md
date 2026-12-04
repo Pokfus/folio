@@ -716,14 +716,16 @@ prose, and a battle has an overview without having a war window. The sides' colo
 
 **Written only by `node .claude/set-overview.js <file.json>`**, which refuses a card not tagged `battle` or `war` and an
 entry missing any part, and removes the card's date-line `Troops` / `Forces` row in the same write (the estimate now
-lives per side). A card's own sourced figures come first: the Troops line is the card's former Troops row split by
+lives per side) — and, since 2026-12-04, its `Result` / `Results` row too (on request: the outcome is the overview's
+`ended` and `consequences`; `set-overview.js --strip` cleared the 24 cards that already had one). A card's own sourced figures come first: the Troops line is the card's former Troops row split by
 side, and a casualty figure the card's background already gives is used as given. A figure nobody can source is
 "Unknown" or a stated range, never a guess. `node .claude/test-card-overview.js` guards the layout.
 
 **Coverage, Dec 2026: 24 of the 545 battle and war cards** (Marathon, Thermopylae and Cannae in both their
 collections, Gaugamela, Waterloo, Borodino, Poltava, Stalingrad ×3, Kursk ×2, the Normandy landings ×2, Gettysburg,
 Yorktown, the American Civil War, the Vietnam War, the Gulf War, Okinawa, the Mexican–American War). The other 521
-carry no overview yet and keep their Troops rows; they are to be written in batches, each figure checked.
+carry no overview yet and keep their Troops and Result rows until theirs is written; they are to be written in
+batches, each figure checked.
 
 
 ### Glossary links, share bars, flags and citations (2026-12-03)
