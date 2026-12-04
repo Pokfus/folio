@@ -1,5 +1,5 @@
 {
- "about": "Commons files already LOOKED AT for a card and rejected, by the picture rounds of PRs #902, #905, #912, #919, #923 and the round after them (Dec 2026). A later round skips these files for that card; a different file for the card may still be tried. Lead images of earlier rounds are included where the file name was known. Not part of the site.",
+ "about": "Commons files already LOOKED AT for a card and rejected, by the picture rounds of PRs #902, #905, #912, #919, #923, #929 and the round after them (Dec 2026). A later round skips these files for that card; a different file for the card may still be tried. Lead images of earlier rounds are included where the file name was known. Not part of the site.",
  "rejected": {
   "astro-094": [
    "NASA-14114-HubbleSpaceTelescope-DebrisDisks-20140424.jpg",
@@ -83,6 +83,9 @@
    "Rigvedic geography.jpg",
    "Sarasvati river.jpg"
   ],
+  "in-060": [
+   "The Rig Veda.jpg"
+  ],
   "in-071": [
    "1200-1000 BCE, Vajasneyi samhita sample i, Shukla Yajurveda, Sanskrit, Devanagari.jpg"
   ],
@@ -116,6 +119,9 @@
    "Relics of Mahinda Thera at Wat Pathum Wanaram Temple, Bangkok (2025) 11.jpg",
    "Mihintale Mahindas bett 2017-10-16 (28).jpg",
    "Rajagala Archaeological Site 5.jpg"
+  ],
+  "in-140": [
+   "Dhamma Mahaamaataa.jpg"
   ],
   "in-149": [
    "Lomas Rishi entrance.jpg",
@@ -221,6 +227,9 @@
    "Last tanka poems by Miyazawa Kenji.jpg",
    "Ceremony of the Utakai Hajime around 1950.jpg"
   ],
+  "in-331": [
+   "Talisman Louvre MAO905.jpg"
+  ],
   "in-358": [
    "Karnataka topo deu.png"
   ],
@@ -264,6 +273,9 @@
   "jp-261": [
    "Emperor Go-Kameyama.jpg"
   ],
+  "jp-268": [
+   "Kanto Kubos-Mansion-in-Kamakura.jpg"
+  ],
   "jp-274": [
    "Jigenin Izumisano02s3872.jpg",
    "HineJinjaHonden.jpg",
@@ -272,6 +284,9 @@
    "Hinenosyou3.JPG",
    "Hinenosyou4.JPG",
    "Hinenosyou5.JPG"
+  ],
+  "jp-283": [
+   "Strings for night firing.jpg"
   ],
   "jp-290": [
    "Sousetsubon fushikaden 7 part.PNG"
@@ -334,6 +349,9 @@
    "Hungarian migration.png",
    "Mansi people. Bronze items used as amulets and offerings to spirits. 1909-1910 years 02.jpg"
   ],
+  "ru-105": [
+   "Mongol Rider with Administrator.jpg"
+  ],
   "ru-166": [
    "Facial Chronicle - b.16, p. 462 - Great standing on the Ugra.jpg"
   ],
@@ -355,11 +373,17 @@
   "ru-244": [
    "RU COA Lyapunow IV, 16.png"
   ],
+  "ru-265": [
+   "Meshcherinov.jpg"
+  ],
   "ru-268": [
    "Osada Liahovich 1660.jpg"
   ],
   "ru-282": [
    "Capture of Azov 1696.png"
+  ],
+  "ru-283": [
+   "Member of Grand Embassy of Peter the Great by Flemish anonim (1687, priv.coll).png"
   ],
   "ru-354": [
    "1800 Novoros gov.jpg",
@@ -382,6 +406,9 @@
   "ru-435": [
    "B pokrovsky kazn 1849.jpg"
   ],
+  "ru-485": [
+   "Branobel.jpg"
+  ],
   "ru-510": [
    "May Laws (1898).jpg"
   ],
@@ -391,6 +418,9 @@
   ],
   "ru-555": [
    "Manifestation of war veterans and invalids in Petrograd on Apr 17 1917 against Lenin arrival.jpg"
+  ],
+  "ru-556": [
+   "Выступление Ленина с Апрельскими тезисами в Таврическом дворце.gif"
   ],
   "ru-609": [
    "Fires in Bukhara 1920.jpg"
@@ -402,6 +432,15 @@
    "Road of life. 1941 December.jpg",
    "Broken circle element.JPG",
    "Locomotive at Petrokrepost station (monument).jpg"
+  ],
+  "ru-676": [
+   "Расчет советской 76,2-мм пушки ЗиС-3 ведет огонь в Сталинграде. Ноябрь 1942 г.jpg"
+  ],
+  "ru-683": [
+   "Pražská ofenzíva.jpg"
+  ],
+  "ru-739": [
+   "Russian troops on their way to Grozny, 1999.jpg"
   ],
   "ru-752": [
    "Land ocean ice cloud hires.jpg"
@@ -442,6 +481,9 @@
   "ru-779": [
    "West Siberia oil and gas fields.png"
   ],
+  "ru-792": [
+   "İdel-Ural tatarları.jpg"
+  ],
   "ru-806": [
    "Map of North Caucasus.png",
    "Life expectancy in Russia -North Caucasus.png",
@@ -462,6 +504,9 @@
    "Denver International Airport Main Terminal early morning1.jpg",
    "Pavilion Hotel.jpg"
   ],
+  "ru-899": [
+   "Окрошка Okroshka 05.jpg"
+  ],
   "ru-900": [
    "Smirnoff Red Label 8213.jpg",
    "Erica's Vodka Sauce - 16784035738.jpg",
@@ -471,6 +516,9 @@
    "Flessen drank.jpg",
    "UkrainianVodkaStill.jpg"
   ],
+  "ru-901": [
+   "Ryabushkin merchant 17.JPG"
+  ],
   "ru-902": [
    "I. Nivinskiy - Women, Go into Cooperatives (1918) 2.jpeg"
   ],
@@ -479,8 +527,20 @@
    "Orenburg, Orenburg Oblast, Russia - panoramio.jpg",
    "Усадьба Саламатиных.JPG"
   ],
+  "ru-933": [
+   "Alexandre Benois 004.jpg"
+  ],
   "ru-934": [
    "Lermontov's poem 'On the death of the poet', 1837.jpg"
+  ],
+  "ru-996": [
+   "Nijinsky - Poster-2008-17-08.jpeg"
+  ],
+  "us-116": [
+   "La Vérendrye.jpg"
+  ],
+  "us-130": [
+   "Sickness at Jamestown pp41 historyofvirgini00smith 0047 1898.jpg"
   ],
   "us-151": [
    "Anne Hutchinson statue.jpeg",
@@ -498,8 +558,20 @@
    "British Empire 1897.jpg",
    "Kitfry-1-.jpg"
   ],
+  "us-197": [
+   "WCJefferys Battle of Grand Pre.png"
+  ],
+  "us-199": [
+   "Washington the soldier.jpg"
+  ],
   "us-219": [
    "Captain Preston addresses the troops.jpg"
+  ],
+  "us-226": [
+   "Flickr - USCapitol - The First Continental Congress, 1774.jpg"
+  ],
+  "us-247": [
+   "BattleofLongisland.jpg"
   ],
   "us-268": [
    "Surrender of Lord Cornwallis.jpg",
@@ -530,6 +602,9 @@
    "Gullah basket.JPG",
    "Incendie de la Plaine du Cap. Massacre des Blancs par les esclaves noirs révoltés. France militaire. Martinet et Masson.jpg",
    "Wooden rice mortar 3.jpg"
+  ],
+  "us-548": [
+   "Image OfficialDemocrat.png"
   ],
   "us-550": [
    "An address - setting forth the declaration of the immediate causes which induce and justify the secession of Mississippi from the Federal Union and the ordinance of secession (IA addresssettingfo01miss).pdf"
@@ -583,6 +658,9 @@
    "2022-07-31 12 16 28 View west along Interstate 76 (Pennsylvania Turnpike Philadelphia Extension) just west of Exit 320 in Charlestown Township, Chester County, Pennsylvania.jpg",
    "Interstate 5 in the Central Valley.jpg"
   ],
+  "us-886": [
+   "Burroughs1983 crop b.jpg"
+  ],
   "us-932": [
    "Tonkingunboats.jpg"
   ],
@@ -592,8 +670,17 @@
   "us-948": [
    "Helicopter evacuation of Saigon atop 22 Gia Long Street.webp"
   ],
+  "ww2-202": [
+   "Sir Winston Churchill - 19086236948 (cropped2).jpg"
+  ],
+  "ww2-309": [
+   "Bundesarchiv Bild 101I-457-0065-36, Russland, Panzer VI (Tiger I) und T34.jpg"
+  ],
   "ww2-411": [
    "IJA, Battle of Changsha, China, September 1939.jpg"
+  ],
+  "ww2-722": [
+   "Sobibór extermination camp (crop).jpg"
   ],
   "ww2-753": [
    "Sobibor extermination camp view, summer 1943 (retouched).jpg"
