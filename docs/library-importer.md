@@ -4128,3 +4128,35 @@ Joly's translation (chapters 1–56, all he published) is two Gutenberg plain-te
 
 Re-run after touching: `node .claude/fetch-book.js dream-of-the-red-chamber` (cached), check "56 chapters from 2 files",
 "373 wrapped line(s) joined", "648 of 648 declared names", no warning, and "2 of 2 emendation(s) fired".
+
+## The `inparen` layout — an In parentheses PDF, checked against a second transcription (Dec 2026, the Alexiad)
+
+Dawes's *Alexiad* (London, 1928) has no open scan and no scan-backed Wikisource text (Wikisource's `The Alexiad` is a
+copy of the Sourcebook's, slips and all). There are two transcriptions: the In parentheses Publications edition
+(Cambridge, Ontario, 2000; a WordPerfect PDF with an exact text layer, mirrored as Internet Archive's `alexiad_dawes`)
+and Halsall's OCR in the Internet Medieval Sourcebook. The PDF is the base, read by `extractInParen` from poppler's
+`pdftohtml -xml -i -q` (cached `en.pdf` / `en.xml`; poppler is the same dependency `ocr-vote.js` has). What was settled:
+- **The text layer is MacRoman read as WinAnsi** (Ò Ó for curled double quotes, Õ for ’, ¾ for æ, Ñ for a dash): each run
+  goes back to its bytes through windows-1252 and is decoded as `macintosh`. A character with no WinAnsi byte is reported.
+- A line is several `<text>` runs where the font changes; they are grouped by page and top (±3 px). Size 27 is a head,
+  21 a page number, 18 the body; a row at the paragraph indent opens a paragraph. A line-end hyphen joins without a space,
+  except before "or" (a suspended hyphen, "good- or ill-will").
+- A chapter numeral opens its paragraph and becomes `bk-n` in arabic, checked to run on; eight are printed without the
+  stop or with a comma and are taken only when they are the next figure. The Preface opens tab 1 under a "Preface" head,
+  its four numerals left as printed; "Book I" follows as a `bk-head`.
+- Dawes's footnotes are set in braces at the word; they are lifted to the notes fold (the Sourcebook has the same notes
+  at the same places, in square brackets).
+- The song of Book II is in the Ismini Greek font; `inparen.greek` maps its glyphs, read off the page; an unknown glyph
+  throws.
+- **The corrections** are `.claude/book-fixes/anna-komnene-alexiad.json` (184 rows, `[from, to, why]`, each applied once).
+  The two texts were aligned word by word per Book (208,000 tokens, 1,477 differences; the Sourcebook's OCR is wrong in
+  nearly all). Three kinds of base fault were taken from the Sourcebook: a hyphen the edition lost where the printing
+  broke a compound at a line end (133 rows; the Sourcebook's own line-break hyphens and dashes struck out — a second
+  part that is a function word, and a short list); a dash the edition set as a hyphen (23 rows, made an em dash); and 28
+  hand rows (misreadings such as "on the cast", "in his own rain", an ï for è / ê in "cortïge" and "mïlée", run-together
+  and split words, three quotation marks). Punctuation-only differences keep the base.
+- Not taken: Dawes's Introduction, and the Sourcebook's summaries and added notes.
+
+Re-run after touching: `node .claude/fetch-book.js anna-komnene-alexiad --force` — 15 tabs, 16 heads, 380 paragraphs,
+165 chapter numerals (8 without their stop), 74 notes, 2 lines of Greek, 184 fixes each applied once — then
+`node .claude/book-checks.js anna-komnene-alexiad`.

@@ -13641,6 +13641,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (the dusky violet first taken here was too near Stowe's, placed the same day): this dark olive stands 11.6 from its
      nearest and reads 4.97:1 on the tightest light paper. */
   "Marquis de Custine": "#5A4E1D",
+  /* Dec 2026, adding Dawes's Alexiad: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest
+     light paper, #CBC9BF), maximising the CIE76 distance from the 137 inks here. THE EURIPIDES TEST: held 19 or more
+     from the medieval histories read beside it (Gregory of Tours, Einhard, Bede, the Russian Primary Chronicle,
+     Gibbon): this dark aubergine stands 11.3 from its nearest, Petrie's Egyptian Tales, 30.7 from the nearest
+     companion, and reads 9.81:1. */
+  "Anna Komnene": "#2C1930",
   /* Dec 2026, adding Megasthenes' Indica: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 117 inks above
      (the deep magenta first taken here was Harriet Jacobs's, placed the same day). THE EURIPIDES TEST: held 19 or more
@@ -20413,6 +20419,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Book",
       count: 10,
       total: 10,
+    },
+    {
+      id: "anna-komnene-alexiad",
+      title: "The Alexiad",
+      subtitle: "The History of the Reign of Her Father, Alexius I, Emperor of the Romans, 1081–1118",
+      author: "Anna Komnene",
+      /* written in her seclusion, some thirty years after her father's death in 1118; "around 1148" is the common
+         dating (Wikipedia, "Alexiad") */
+      written: "c. 1148 CE",
+      year: 1148,
+      added: "2026-12-04",
+      tradition: "Medieval Europe",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the year of writing
+      glossUntil: 1148,
+      translator: "Elizabeth A. S. Dawes",
+      edition: "The Alexiad of the Princess Anna Comnena, being the History of the Reign of her Father, Alexius I, Emperor of the Romans, 1081–1118 A.D., translated by Elizabeth A. S. Dawes, Kegan Paul, London, 1928; the text of the In parentheses Publications edition, Byzantine Series, Cambridge, Ontario, 2000",
+      /* Dawes 1928, d. 1954; the In parentheses PDF checked against Halsall's Sourcebook transcription. See
+         .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where Elizabeth Dawes's translation was published in 1928. Anna " +
+        "Komnene wrote the Alexiad in Greek in the twelfth century; Dawes died in 1954, so the translation is also " +
+        "out of copyright in countries where copyright lasts for the author's life plus seventy years or less. The " +
+        "text is the In parentheses Publications edition (Cambridge, Ontario, 2000), checked word by word against " +
+        "Paul Halsall's transcription in the Internet Medieval Sourcebook.",
+      sourceName: "In parentheses Publications",
+      sourceUrl: "https://archive.org/details/alexiad_dawes",
+      /* NO `origLang`: Anna's Greek is not carried. Fifteen Books, Anna's Preface heading the first. */
+      chapterWord: "Book",
+      count: 15,
+      total: 15,
     },
     {
       id: "kojiki",
