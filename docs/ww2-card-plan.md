@@ -255,8 +255,8 @@ on where you stand — 1937 in China, 1939 in Europe, 1940 for the Western Europ
 millions. Soviet war dead, Chinese war dead, civilian deaths under occupation, the toll of the strategic
 bombing and the numbers killed at individual camps all have live scholarly ranges. **Give the range and
 name whose it is**, and never pick the highest or lowest number available and state it flat. Three cards
-exist to teach this directly: `ww2-390 Soviet casualties and their counting`, `ww2-818 Counting the
-dead` and `ww2-962 The dead of the Second World War`.
+exist to teach this directly: `ww2-390 Soviet casualties and their counting`, `ww2-818 Excess
+mortality` and `ww2-962 The dead of the Second World War`.
 
 ## Sourcing
 
@@ -447,6 +447,84 @@ with pauses; one batched `api.php?prop=imageinfo&titles=…` call (up to 50 titl
 picture of a batch exists where 84 single requests could not. **And give every card its own picture**:
 three neighbouring pairs in this run reached for the same Commons file (a Minsk prisoner column, the
 Rosenberg-in-Kiev group, the Heinkel over Wapping) and had to be split.
+
+**WHAT `ww2-301`–`ww2-400` LEARNED ABOUT HOSTS (Oct 2026).** The Eastern Front of 1942–45 runs on
+**Ziemke's *Stalingrad to Berlin* (CMH 30-5-1) on archive.org** — the CMH upload has clean OCR, the other
+copy does not, and its page numbers drift against the text, so cite a page range; HyperWar's copy of it
+404s. Beside it: **FRUS** for every conference (Casablanca, Tehran, Malta–Yalta, 1944–45 volumes III–V),
+**Avalon's IMT by date** (Paulus, Gisevius, Speer, Jodl, Kempka) and its armistice texts, **LeMO** (the
+20 July pages sit under `der-zweite-weltkrieg/widerstand-im-zweiten-weltkrieg/`), USHMM, and the German
+Resistance Memorial Center (`gdw-berlin.de`). **Two new routes into Russian scholarship**: cyberleninka's
+JSON search (`cyberleninka.ru/api/search`) reaches open Russian journal articles, and `istmat.org` carries
+Soviet documents; and **H-Net reviews** (searchable by GET) are an open way to cite a monograph's figures
+through a signed review. `pdftotext` is now present in the container. **Closed or walled this time:**
+`militera.lib.ru` (Krivosheev, 404/401), `encyclopedia.mil.ru` and `digitalarchive.wilsoncenter.org`
+(timeouts), `kremlin.ru` and `memo.ru` (refused by the proxy), `degruyterbrill.com` (a 202 bot wall),
+`cvce.eu`, `un.org`, OUP and Cambridge (403), OpenAlex (daily quota), and `historycommission.ee`, which is
+now a squatted domain and must not be cited. **Wikimedia's API answered 429 for the whole run**; HEAD
+requests to `Special:FilePath/<file>` (302 = exists) confirmed the pictures instead.
+
+**WHAT `ww2-401`–`ww2-500` LEARNED ABOUT HOSTS (Oct 2026).** China and the Pacific run on **ibiblio
+HyperWar over plain http** (https fails): the US Army Green Books (Romanus and Sunderland's three CBI
+volumes, Morton, Miller, Crowl and Love, Smith, Appleman), the Marine Corps monographs and official
+volumes, Craven and Cate, the Navy's Combat Narratives, the Strategic Bombing Survey, the Joint
+Congressional Pearl Harbor report and the **Tokyo tribunal's judgment** (page numbers are read off its
+page markers). Its Japanese Monographs index is live but most monograph pages 404 (Nos. 45, 70–72, 79, 93,
+97, 178 and 179 load as PDFs). **archive.org** carries what HyperWar lacks: the *Reports of General
+MacArthur*, Kirby's *War Against Japan*, the Bombing Survey's *Campaigns of the Pacific War* (use
+`campaignsofpacif46unit`; the `00unit` copy answers 401), the CMH campaign brochures, the 1950 Khabarovsk
+trial record and the Nationalist *China Handbook 1937–43*. **New and open**: **FRUS** at
+`history.state.gov` for 1931–49 China and Japan (its dated search works); **NIDS** (Japan's National
+Institute for Defense Studies) English war-history forum papers at `nids.mod.go.jp`, read with
+`pdftotext`; the **Australian War Memorial**'s official histories, one chapter per page at
+`awm.gov.au/collection/RCDIG10700xx`; the **London Gazette** despatches (Layton, Percival, Brooke-Popham —
+Percival answers only on `/supplement/N/data.pdf`, Layton on `/page/N/data.pdf`); the Asian Women's Fund
+(`awf.or.jp`); `himeyuri.or.jp` and the Okinawa peace museum (EUC-JP pages); `soumu.go.jp` (Shift-JIS);
+and cyberleninka for the Russian Khabarovsk scholarship (a Vestnik SPbU DOI printed on one article was not
+yet registered — cite the cyberleninka page). **Closed this time:** `history.navy.mil` (NHHC: TLS
+failures and timeouts all run), `history.army.mil`, `apjjf.org` (Japan Focus), `mofa.go.jp`, `usmcu.edu`,
+`marines.mil`, `loc.gov` and `af.mil` (403 or bot walls), `nlb.gov.sg`/`nas.gov.sg` (202 walls), and
+image-only or vertical-Japanese J-STAGE PDFs. Wikimedia's API again answered 429; `Special:FilePath` HEADs
+confirmed every picture.
+
+**WHAT `ww2-501`–`ww2-600` LEARNED ABOUT HOSTS (Nov 2026).** The Atlantic, Burma, India and the
+Mediterranean run on **archive.org full texts** of the British official histories — Roskill's *War at Sea*
+(HyperWar has only parts of vols 1–2 and 404s on vol. 3), Kirby's *War Against Japan* II–IV, Playfair III–V
+(HyperWar's III and IV are empty shells), Hinsley I, Behrens, Medlicott, Hammond's *Food*, Crew's medical
+history, the Indian official histories — and Morison; the US Army Green Books (Howe, Garland and Smyth,
+Blumenson, Fisher) on **HyperWar over http**, where the NSA's signals-intelligence studies also sit under
+`ETO/Ultra/`; **London Gazette** despatches (Alexander, Auchinleck, Giffard, Leese, Tovey, Wavell — issue by
+issue `/page/N/data.pdf` or `/supplement/N/data.pdf`, try both); the **Famine Inquiry Commission** reports and
+the *Indian Annual Register* on archive.org; the AWM's official-history chapters (step through
+`C14171xx` collection numbers — its site search is JavaScript-only); **Treccani** and the **Atlante delle
+stragi naziste e fasciste** (`straginazifasciste.it/?page_id=363&asn_campo=episodi&asn_ricerca=<term>`) for
+Italy; Store norske leksikon for Norway; the UNWCC *Law Reports* through `tile.loc.gov`. **Closed this time:**
+canada.ca (refused) and the DHH site (bad certificate), so the Canadian naval official history could not be
+read; `tnm.journals.yorku.ca` (Cloudflare), nsa.gov, maritime.dot.gov, CWGC, the ADB, Densho, apjjf.org and
+officialgazette.gov.ph (403); Wiley and Brill (paywalls); `singaporewarcrimestrials.com` is now a
+maintenance or squatted page and must not be cited. Wikimedia's API answered 429 throughout again;
+category pages, `action=raw`, MediaSearch and `Special:FilePath` worked.
+
+**WHAT `ww2-701`–`ww2-800` LEARNED ABOUT HOSTS (Nov 2026).** Resistance, the Holocaust and the crimes run on
+**USHMM's Holocaust Encyclopedia** (many slugs in its sitemap 404 — fetch before citing) and the memorial sites'
+own pages: `auschwitz.org` (history and Stop Denial pages), `belzec.eu`, `sobibor-memorial.eu`,
+`muzeumtreblinka.eu`, `chelmno-muzeum.eu`, `majdanek.eu`, `mauthausen-memorial.org`, the Hadamar memorial
+(its `en/wp-json` lists every page), `stiftung-denkmal.de`, `topographie.de` and `kazernedossin.eu`; the
+Wiener Holocaust Library's **`theholocaustexplained.org`** (its `wp-sitemap.xml` finds pages) while
+`wienerholocaustlibrary.org` itself is 403; **`hdot.org`** for the Irving judgment by paragraph and the
+Browning, van Pelt and Longerich expert reports; the **YIVO Encyclopedia**, whose text comes from
+`encyclopedia.yivo.org/api/article?id=N` (cite `/article/N`); LeMO's `voelkermord/` pages; `jhi.pl`;
+IPN's `przystanekhistoria.pl`; Store norske leksikon; the Hrvatski biografski leksikon; Ordre de la
+Libération biographies; `defense.gouv.fr/chemins-memoire/…` (the old `cheminsdememoire.gouv.fr` is
+refused); and archive.org for Foot's *SOE in France*, the OSS War Report, the *History of the War Refugee
+Board*, DA Pam 20-243 and *German Crimes in Poland* (1946), with *Trials of War Criminals* vols. II–V and VIII
+and the UNWCC *Law Reports* on `tile.loc.gov`. **Yad Vashem's www pages are still 403, but its Shoah
+Resource Center PDFs answer on `wwv.yadvashem.org`.** H-Net's review search answers only as
+`h-net.org/reviews/review_search.php?all=<terms>&submit=Search`, and not on every attempt. **Closed this
+time:** `holocaustremembrance.com`, `polin.pl`, `sztetl.org.pl`, `nizkor.org`, `yahadinunum.org`,
+`britannica.com`, `culture.pl` and `facinghistory.org` (403); `ghwk.de` (401); `wollheim-memorial.de` (TLS);
+`encyclopedia.pwn.pl` (inactive). **archive.org searches on the railways and the camps return denial
+material** (*Historische Tatsachen*) — read what an upload is before citing it.
 
 ## Living beside the other collections
 
@@ -845,265 +923,265 @@ definitions, which exist precisely because the wording matters.
 ### Stalingrad and the turn — `ww2-stalingrad`
 
     ww2-301  Battle of Stalingrad
-    ww2-302  The German advance to the Volga
-    ww2-303  The fighting inside Stalingrad
+    ww2-302  The German advance to the Volga  → written as *Operation Fischreiher*
+    ww2-303  The fighting inside Stalingrad  → written as *Stalingrad Tractor Factory*
     ww2-304  Vasily Chuikov
     ww2-305  Operation Uranus
-    ww2-306  The encirclement of the Sixth Army
-    ww2-307  The airlift to Stalingrad
+    ww2-306  The encirclement of the Sixth Army  → written as *German Sixth Army*
+    ww2-307  The airlift to Stalingrad  → written as *Stalingrad airlift*
     ww2-308  Friedrich Paulus
     ww2-309  Operation Winter Storm
-    ww2-310  The surrender at Stalingrad
-    ww2-311  The significance of Stalingrad
-    ww2-312  Stalingrad in memory
-    ww2-313  The Caucasus campaign
-    ww2-314  The Soviet winter offensive of 1942–1943
+    ww2-310  The surrender at Stalingrad  → written as *Operation Koltso*
+    ww2-311  The significance of Stalingrad  → written as *Sword of Stalingrad*
+    ww2-312  Stalingrad in memory  → written as *Mamayev Kurgan*
+    ww2-313  The Caucasus campaign  → written as *Battle of the Caucasus*
+    ww2-314  The Soviet winter offensive of 1942–1943  → written as *Operation Little Saturn*
     ww2-315  Third Battle of Kharkov
-    ww2-316  The rebuilding of the Red Army
-    ww2-317  Soviet weapons production
+    ww2-316  The rebuilding of the Red Army  → written as *Soviet Guards*
+    ww2-317  Soviet weapons production  → written as *Tankograd*
     ww2-318  T-34
-    ww2-319  Lend-Lease to the Soviet Union
+    ww2-319  Lend-Lease to the Soviet Union  → written as *Moscow Protocol*
     ww2-320  Arctic convoys
-    ww2-321  Soviet women in combat roles
-    ww2-322  Soviet wartime propaganda
-    ww2-323  Soviet operational art and deep battle
-    ww2-324  Soviet wartime deportations of nationalities
-    ww2-325  The Polish question in 1943
-    ww2-326  The discovery of the Katyn graves
-    ww2-327  The break in Soviet-Polish relations
-    ww2-328  The second front debate
-    ww2-329  The Allied conferences of 1943
+    ww2-321  Soviet women in combat roles  → written as *Night Witches*
+    ww2-322  Soviet wartime propaganda  → written as *Soviet Information Bureau*
+    ww2-323  Soviet operational art and deep battle  → written as *Operational art*
+    ww2-324  Soviet wartime deportations of nationalities  → written as *Operation Lentil*
+    ww2-325  The Polish question in 1943  → written as *Union of Polish Patriots*
+    ww2-326  The discovery of the Katyn graves  → written as *Katyn Commission*
+    ww2-327  The break in Soviet-Polish relations  → written as *Władysław Sikorski*
+    ww2-328  The second front debate  → written as *Operation Sledgehammer*
+    ww2-329  The Allied conferences of 1943  → written as *Moscow Conference*
     ww2-330  Casablanca Conference
     ww2-331  Unconditional surrender
     ww2-332  Tehran Conference
-    ww2-333  The Grand Alliance and its strains
-    ww2-334  Allied war aims
-    ww2-335  The turn of the war in 1943
+    ww2-333  The Grand Alliance and its strains  → written as *Grand Alliance*
+    ww2-334  Allied war aims  → written as *Declaration by United Nations*
+    ww2-335  The turn of the war in 1943  → written as *Radical turning point*
 
 ### Kursk to the Vistula — `ww2-east-1943`
 
     ww2-336  Battle of Kursk
     ww2-337  Operation Citadel
-    ww2-338  The Soviet defences at Kursk
+    ww2-338  The Soviet defences at Kursk  → written as *Steppe Front*
     ww2-339  Battle of Prokhorovka
-    ww2-340  The end of German offensive capability in the East
-    ww2-341  The Soviet advance to the Dnieper
+    ww2-340  The end of German offensive capability in the East  → written as *Operation Kutuzov*
+    ww2-341  The Soviet advance to the Dnieper  → written as *Panther–Wotan line*
     ww2-342  Battle of the Dnieper
-    ww2-343  The liberation of Kiev
-    ww2-344  The German scorched earth policy
-    ww2-345  The lifting of the siege of Leningrad
-    ww2-346  The Crimean campaign of 1944
+    ww2-343  The liberation of Kiev  → written as *Second Battle of Kiev*
+    ww2-344  The German scorched earth policy  → written as *scorched earth*
+    ww2-345  The lifting of the siege of Leningrad  → written as *Leningrad–Novgorod offensive*
+    ww2-346  The Crimean campaign of 1944  → written as *Crimean offensive*
     ww2-347  Operation Bagration
-    ww2-348  The destruction of Army Group Centre
+    ww2-348  The destruction of Army Group Centre  → written as *Army Group Centre*
     ww2-349  Deep operation
-    ww2-350  The Soviet advance into Poland
+    ww2-350  The Soviet advance into Poland  → written as *Lvov–Sandomierz offensive*
     ww2-351  Warsaw Uprising
-    ww2-352  The Red Army and the Warsaw Uprising
+    ww2-352  The Red Army and the Warsaw Uprising  → written as *Warsaw airlift*
     ww2-353  Polish Committee of National Liberation
-    ww2-354  The Soviet advance into the Balkans
-    ww2-355  The Romanian coup of August 1944
-    ww2-356  Bulgaria's change of sides
-    ww2-357  The liberation of Yugoslavia
+    ww2-354  The Soviet advance into the Balkans  → written as *Jassy–Kishinev offensive*
+    ww2-355  The Romanian coup of August 1944  → written as *King Michael's Coup*
+    ww2-356  Bulgaria's change of sides  → written as *1944 Bulgarian coup d'état*
+    ww2-357  The liberation of Yugoslavia  → written as *Belgrade offensive*
     ww2-358  Slovak National Uprising
     ww2-359  Siege of Budapest
-    ww2-360  Finland's exit from the war
-    ww2-361  The Baltic offensives of 1944
-    ww2-362  The German army in retreat
+    ww2-360  Finland's exit from the war  → written as *Moscow Armistice*
+    ww2-361  The Baltic offensives of 1944  → written as *Baltic offensive*
+    ww2-362  The German army in retreat  → written as *Fester Platz*
     ww2-363  20 July plot
     ww2-364  Claus von Stauffenberg
-    ww2-365  The German military opposition to Hitler
-    ww2-366  The aftermath of the July plot
+    ww2-365  The German military opposition to Hitler  → written as *Henning von Tresckow*
+    ww2-366  The aftermath of the July plot  → written as *People's Court*
     ww2-367  Volkssturm
-    ww2-368  Albert Speer and German war production
-    ww2-369  Foreign forced labour in Germany
-    ww2-370  Germany's position at the end of 1944
+    ww2-368  Albert Speer and German war production  → written as *Albert Speer*
+    ww2-369  Foreign forced labour in Germany  → written as *Ostarbeiter*
+    ww2-370  Germany's position at the end of 1944  → written as *Wunderwaffe*
 
 ### The road to Berlin — `ww2-berlin`
 
     ww2-371  Vistula–Oder offensive
-    ww2-372  The Soviet advance into Germany
-    ww2-373  The flight and expulsion of Germans from the East
-    ww2-374  Red Army violence against civilians in 1945
+    ww2-372  The Soviet advance into Germany  → written as *East Pomeranian offensive*
+    ww2-373  The flight and expulsion of Germans from the East  → written as *Evacuation of East Prussia*
+    ww2-374  Red Army violence against civilians in 1945  → written as *Mass suicide in Demmin*
     ww2-375  East Prussian offensive
     ww2-376  Yalta Conference
-    ww2-377  The Yalta agreements on Poland and Germany
-    ww2-378  The debate over Yalta
-    ww2-379  The Soviet advance into Hungary and Austria
+    ww2-377  The Yalta agreements on Poland and Germany  → written as *Curzon Line*
+    ww2-378  The debate over Yalta  → written as *Western betrayal*
+    ww2-379  The Soviet advance into Hungary and Austria  → written as *Vienna offensive*
     ww2-380  Battle of the Seelow Heights
     ww2-381  Battle of Berlin
-    ww2-382  The defence of Berlin
+    ww2-382  The defence of Berlin  → written as *Helmuth Weidling*
     ww2-383  Führerbunker
-    ww2-384  The death of Adolf Hitler
+    ww2-384  The death of Adolf Hitler  → written as *death of Adolf Hitler*
     ww2-385  Raising a Flag over the Reichstag
-    ww2-386  The surrender of Berlin
+    ww2-386  The surrender of Berlin  → written as *Hans Krebs*
     ww2-387  German Instrument of Surrender
     ww2-388  Victory in Europe Day
-    ww2-389  The Soviet cost of the war
-    ww2-390  Soviet casualties and their counting
-    ww2-391  The Eastern Front in the balance of the war
-    ww2-392  The Eastern Front in Western memory
-    ww2-393  The Great Patriotic War in Soviet and Russian memory
-    ww2-394  The returning Soviet prisoners
-    ww2-395  Soviet filtration camps
-    ww2-396  The Soviet occupation zone
-    ww2-397  The Soviet seizure of German industry
-    ww2-398  The Soviet Union's position in 1945
-    ww2-399  The Eastern Front and the origins of the Cold War
-    ww2-400  What the Eastern Front decided
+    ww2-389  The Soviet cost of the war  → written as *Extraordinary State Commission*
+    ww2-390  Soviet casualties and their counting  → written as *Soviet war dead*
+    ww2-391  The Eastern Front in the balance of the war  → written as *German-Soviet War*
+    ww2-392  The Eastern Front in Western memory  → written as *Franz Halder*
+    ww2-393  The Great Patriotic War in Soviet and Russian memory  → written as *Victory Day*
+    ww2-394  The returning Soviet prisoners  → written as *Yalta repatriation agreement*
+    ww2-395  Soviet filtration camps  → written as *filtration camps*
+    ww2-396  The Soviet occupation zone  → written as *Soviet Military Administration in Germany*
+    ww2-397  The Soviet seizure of German industry  → written as *Sowjetische Aktiengesellschaft*
+    ww2-398  The Soviet Union's position in 1945  → written as *Allied Control Commission*
+    ww2-399  The Eastern Front and the origins of the Cold War  → written as *Stalin's election speech*
+    ww2-400  What the Eastern Front decided  → written as *Oder–Neisse line*
 
 ## The War in Asia and the Pacific
 
 ### The war in China — `ww2-china-war`
 
-    ww2-401  Second Sino-Japanese War
-    ww2-402  China in 1937
-    ww2-403  The Chinese Nationalist army
-    ww2-404  The Chinese Communist forces in the war
-    ww2-405  The retreat to Chongqing
-    ww2-406  Chongqing as wartime capital
+    ww2-401  Second Sino-Japanese War  → written as *China Incident*
+    ww2-402  China in 1937  → written as *Nanjing decade*
+    ww2-403  The Chinese Nationalist army  → written as *National Revolutionary Army*
+    ww2-404  The Chinese Communist forces in the war  → written as *Eighth Route Army*
+    ww2-405  The retreat to Chongqing  → written as *Free China*
+    ww2-406  Chongqing as wartime capital  → written as *Chongqing*
     ww2-407  Bombing of Chongqing
     ww2-408  Battle of Taierzhuang
     ww2-409  1938 Yellow River flood
     ww2-410  Battle of Wuhan
-    ww2-411  The stalemate after 1938
-    ww2-412  Japanese occupation policy in China
+    ww2-411  The stalemate after 1938  → written as *First Battle of Changsha*
+    ww2-412  Japanese occupation policy in China  → written as *New Order in East Asia*
     ww2-413  Three Alls policy
-    ww2-414  Wang Jingwei and the Nanjing government
-    ww2-415  Collaboration in occupied China
+    ww2-414  Wang Jingwei and the Nanjing government  → written as *Wang Jingwei regime*
+    ww2-415  Collaboration in occupied China  → written as *Provisional Government of the Republic of China*
     ww2-416  Hundred Regiments Offensive
     ww2-417  New Fourth Army incident
-    ww2-418  The Communist base areas
+    ww2-418  The Communist base areas  → written as *Shaan-Gan-Ning Border Region*
     ww2-419  Unit 731
-    ww2-420  Japanese biological and chemical warfare in China
+    ww2-420  Japanese biological and chemical warfare in China  → written as *Khabarovsk war crimes trial*
     ww2-421  Comfort women
     ww2-422  Burma Road
     ww2-423  The Hump
     ww2-424  Flying Tigers
     ww2-425  Joseph Stilwell
-    ww2-426  Chiang Kai-shek and the Allies
+    ww2-426  Chiang Kai-shek and the Allies  → written as *Sino-American Treaty for the Relinquishment of Extraterritorial Rights in China*
     ww2-427  Cairo Conference
     ww2-428  Chinese famine of 1942–1943
     ww2-429  Operation Ichi-Go
-    ww2-430  The Chinese war economy
-    ww2-431  Chinese civilian casualties
-    ww2-432  Chinese wartime refugees
-    ww2-433  The Japanese surrender in China
-    ww2-434  The war and the Chinese Civil War
-    ww2-435  The China theatre in the balance of the war
+    ww2-430  The Chinese war economy  → written as *fabi*
+    ww2-431  Chinese civilian casualties  → written as *Zhejiang-Jiangxi campaign*
+    ww2-432  Chinese wartime refugees  → written as *Nanking Safety Zone*
+    ww2-433  The Japanese surrender in China  → written as *Yasuji Okamura*
+    ww2-434  The war and the Chinese Civil War  → written as *Operation Beleaguer*
+    ww2-435  The China theatre in the balance of the war  → written as *China Expeditionary Army*
 
 ### Pearl Harbor and Japan's expansion — `ww2-japan-expansion`
 
-    ww2-436  The Japanese decision for war with the West
-    ww2-437  The Japanese move into southern Indochina
-    ww2-438  The American oil embargo
+    ww2-436  The Japanese decision for war with the West  → written as *Imperial Conference*
+    ww2-437  The Japanese move into southern Indochina  → written as *Japanese occupation of southern French Indochina*
+    ww2-438  The American oil embargo  → written as *Executive Order 8832*
     ww2-439  The Hull note
     ww2-440  Isoroku Yamamoto
     ww2-441  Attack on Pearl Harbor
-    ww2-442  The planning of the Pearl Harbor raid
-    ww2-443  The damage at Pearl Harbor
-    ww2-444  The American declaration of war
+    ww2-442  The planning of the Pearl Harbor raid  → written as *Combined Fleet Operation Order No. 1*
+    ww2-443  The damage at Pearl Harbor  → written as *Battleship Row*
+    ww2-444  The American declaration of war  → written as *Day of Infamy speech*
     ww2-445  The German declaration of war on the United States
-    ww2-446  Hitler's decision to declare war on America
-    ww2-447  The Japanese offensive of 1941–1942
-    ww2-448  The sinking of Prince of Wales and Repulse
+    ww2-446  Hitler's decision to declare war on America  → written as *Greer incident*
+    ww2-447  The Japanese offensive of 1941–1942  → written as *Southern Operation*
+    ww2-448  The sinking of Prince of Wales and Repulse  → written as *Force Z*
     ww2-449  Malayan campaign
     ww2-450  Fall of Singapore
-    ww2-451  The Japanese conquest of the Philippines
+    ww2-451  The Japanese conquest of the Philippines  → written as *Battle of Bataan*
     ww2-452  Bataan Death March
-    ww2-453  The Japanese conquest of the Dutch East Indies
+    ww2-453  The Japanese conquest of the Dutch East Indies  → written as *Dutch East Indies campaign*
     ww2-454  Battle of Hong Kong
-    ww2-455  The Japanese invasion of Burma
+    ww2-455  The Japanese invasion of Burma  → written as *Japanese conquest of Burma*
     ww2-456  Bombing of Darwin
-    ww2-457  The limits of Japanese expansion
-    ww2-458  Japanese occupation policy in Southeast Asia
-    ww2-459  Asian nationalism under Japanese occupation
-    ww2-460  Allied prisoners of war of the Japanese
+    ww2-457  The limits of Japanese expansion  → written as *Absolute National Defence Sphere*
+    ww2-458  Japanese occupation policy in Southeast Asia  → written as *Japanese invasion money*
+    ww2-459  Asian nationalism under Japanese occupation  → written as *Greater East Asia Conference*
+    ww2-460  Allied prisoners of war of the Japanese  → written as *Changi Prison*
     ww2-461  Burma Railway
     ww2-462  Doolittle Raid
     ww2-463  Battle of the Coral Sea
     ww2-464  Battle of Midway
-    ww2-465  The codebreaking behind Midway
-    ww2-466  The significance of Midway
+    ww2-465  The codebreaking behind Midway  → written as *Station HYPO*
+    ww2-466  The significance of Midway  → written as *First Air Fleet*
     ww2-467  Guadalcanal campaign
-    ww2-468  The naval battles around Guadalcanal
+    ww2-468  The naval battles around Guadalcanal  → written as *Naval Battle of Guadalcanal*
     ww2-469  New Guinea campaign
     ww2-470  Kokoda Track campaign
 
 ### The Pacific counter-offensive — `ww2-pacific`
 
-    ww2-471  Allied strategy in the Pacific
+    ww2-471  Allied strategy in the Pacific  → written as *War Plan Orange*
     ww2-472  Leapfrogging
     ww2-473  Douglas MacArthur
     ww2-474  Chester W. Nimitz
-    ww2-475  The United States Navy in the Pacific
-    ww2-476  Carrier warfare
-    ww2-477  The American submarine campaign against Japan
-    ww2-478  The destruction of the Japanese merchant fleet
+    ww2-475  The United States Navy in the Pacific  → written as *United States Pacific Fleet*
+    ww2-476  Carrier warfare  → written as *Fast Carrier Task Force*
+    ww2-477  The American submarine campaign against Japan  → written as *unrestricted submarine warfare*
+    ww2-478  The destruction of the Japanese merchant fleet  → written as *Joint Army–Navy Assessment Committee*
     ww2-479  Aleutian Islands campaign
     ww2-480  Battle of Tarawa
     ww2-481  Gilbert and Marshall Islands campaign
     ww2-482  Battle of Saipan
     ww2-483  Battle of the Philippine Sea
-    ww2-484  The fall of the Tojo government
+    ww2-484  The fall of the Tojo government  → written as *Hideki Tojo*
     ww2-485  Battle of Peleliu
-    ww2-486  Philippines campaign of 1944–1945
+    ww2-486  Philippines campaign of 1944–1945  → written as *Battle of Luzon*
     ww2-487  Battle of Leyte Gulf
     ww2-488  Kamikaze
     ww2-489  Battle of Manila
     ww2-490  Battle of Iwo Jima
     ww2-491  Raising the Flag on Iwo Jima
     ww2-492  Battle of Okinawa
-    ww2-493  Civilian deaths on Okinawa
-    ww2-494  The American strategic bombing of Japan
-    ww2-495  Bombing of Tokyo
+    ww2-493  Civilian deaths on Okinawa  → written as *Himeyuri students*
+    ww2-494  The American strategic bombing of Japan  → written as *Air raids on Japan*
+    ww2-495  Bombing of Tokyo  → written as *Operation Meetinghouse*
     ww2-496  Curtis LeMay
-    ww2-497  Japanese civilians under the bombing
-    ww2-498  The collapse of Japanese war production
-    ww2-499  Japanese wartime propaganda
-    ww2-500  Korea and Taiwan in the Japanese war effort
-    ww2-501  Forced labour in the Japanese empire
-    ww2-502  The blockade of Japan
+    ww2-497  Japanese civilians under the bombing  → written as *Tonarigumi*
+    ww2-498  The collapse of Japanese war production  → written as *Ministry of Munitions*
+    ww2-499  Japanese wartime propaganda  → written as *Imperial General Headquarters Announcement*
+    ww2-500  Korea and Taiwan in the Japanese war effort  → written as *Kominka movement*
+    ww2-501  Forced labour in the Japanese empire  → written as *Rōmusha*
+    ww2-502  The blockade of Japan  → written as *Operation Starvation*
     ww2-503  Operation Downfall
-    ww2-504  The Japanese peace feelers of 1945
+    ww2-504  The Japanese peace feelers of 1945  → written as *Per Jacobsson*
     ww2-505  Potsdam Declaration
-    ww2-506  The Pacific war and the American public
-    ww2-507  Race and the Pacific war
+    ww2-506  The Pacific war and the American public  → written as *Europe first*
+    ww2-507  Race and the Pacific war  → written as *Hakkō ichiu*
     ww2-508  Internment of Japanese Americans
     ww2-509  442nd Infantry Regiment
-    ww2-510  The Pacific theatre in the balance of the war
+    ww2-510  The Pacific theatre in the balance of the war  → written as *Ernest King*
 
 ### Burma, India and Southeast Asia — `ww2-burma`
 
     ww2-511  Burma campaign
-    ww2-512  The Allied retreat from Burma
-    ww2-513  The conditions of the Burma theatre
+    ww2-512  The Allied retreat from Burma  → written as *Burma Corps*
+    ww2-513  The conditions of the Burma theatre  → written as *Mepacrine*
     ww2-514  Chindits
     ww2-515  Orde Wingate
-    ww2-516  The Arakan campaigns
+    ww2-516  The Arakan campaigns  → written as *Battle of the Admin Box*
     ww2-517  Battle of Imphal
     ww2-518  Battle of Kohima
     ww2-519  William Slim
-    ww2-520  The reconquest of Burma
-    ww2-521  British Indian Army in the Second World War
-    ww2-522  India's war effort
-    ww2-523  The Indian home front
+    ww2-520  The reconquest of Burma  → written as *Battle of Meiktila and Mandalay*
+    ww2-521  British Indian Army in the Second World War  → written as *British Indian Army*
+    ww2-522  India's war effort  → written as *Eastern Group Supply Council*
+    ww2-523  The Indian home front  → written as *Bombing of Calcutta*
     ww2-524  Bengal famine of 1943
-    ww2-525  The causes of the Bengal famine
+    ww2-525  The causes of the Bengal famine  → written as *Famine Inquiry Commission*
     ww2-526  Quit India Movement
     ww2-527  Subhas Chandra Bose
     ww2-528  Indian National Army
-    ww2-529  The INA trials
-    ww2-530  Burma under Japanese occupation
+    ww2-529  The INA trials  → written as *INA trials*
+    ww2-530  Burma under Japanese occupation  → written as *State of Burma*
     ww2-531  Aung San
-    ww2-532  Thailand in the Second World War
-    ww2-533  French Indochina under Japanese occupation
-    ww2-534  Vietnamese famine of 1945
+    ww2-532  Thailand in the Second World War  → written as *Free Thai Movement*
+    ww2-533  French Indochina under Japanese occupation  → written as *Japanese coup d'état in French Indochina*
+    ww2-534  Vietnamese famine of 1945  → written as *Vietnamese famine of 1944–1945*
     ww2-535  Việt Minh
-    ww2-536  The Dutch East Indies under Japanese occupation
-    ww2-537  The Philippines under Japanese occupation
-    ww2-538  Malaya and Singapore under occupation
+    ww2-536  The Dutch East Indies under Japanese occupation  → written as *Defenders of the Homeland*
+    ww2-537  The Philippines under Japanese occupation  → written as *Second Philippine Republic*
+    ww2-538  Malaya and Singapore under occupation  → written as *Malayan Peoples' Anti-Japanese Army*
     ww2-539  Sook Ching
-    ww2-540  The war and the end of empire in Asia
+    ww2-540  The war and the end of empire in Asia  → written as *Proclamation of Indonesian Independence*
 
 ## The Western Allies at War
 
@@ -1116,27 +1194,27 @@ definitions, which exist precisely because the wording matters.
     ww2-545  Wolfpack
     ww2-546  First Happy Time
     ww2-547  The mid-Atlantic gap
-    ww2-548  Escort carriers and very long range aircraft
+    ww2-548  Escort carriers and very long range aircraft  → written as *escort carrier*
     ww2-549  Anti-submarine warfare
     ww2-550  ASDIC
     ww2-551  High-frequency direction finding
-    ww2-552  Enigma and the U-boat war
-    ww2-553  The convoy battles of early 1943
+    ww2-552  Enigma and the U-boat war  → written as *Hut 8*
+    ww2-553  The convoy battles of early 1943  → written as *Convoys HX 229 and SC 122*
     ww2-554  Black May
-    ww2-555  The defeat of the U-boats
-    ww2-556  The merchant navies
+    ww2-555  The defeat of the U-boats  → written as *Type XXI submarine*
+    ww2-556  The merchant navies  → written as *Nortraship*
     ww2-557  Liberty ship
-    ww2-558  American wartime shipbuilding
-    ww2-559  German surface raiders
-    ww2-560  The sinking of the Bismarck
+    ww2-558  American wartime shipbuilding  → written as *Emergency Shipbuilding Program*
+    ww2-559  German surface raiders  → written as *Auxiliary cruiser*
+    ww2-560  The sinking of the Bismarck  → written as *Operation Rheinübung*
     ww2-561  Channel Dash
     ww2-562  Convoy PQ 17
-    ww2-563  The Royal Canadian Navy in the Atlantic
-    ww2-564  The Atlantic and Allied strategy
-    ww2-565  The Atlantic and the British food supply
-    ww2-566  Casualties of the Atlantic campaign
-    ww2-567  Neutral shipping and the war at sea
-    ww2-568  Why the Allies won the Atlantic
+    ww2-563  The Royal Canadian Navy in the Atlantic  → written as *Newfoundland Escort Force*
+    ww2-564  The Atlantic and Allied strategy  → written as *Plan Dog memo*
+    ww2-565  The Atlantic and the British food supply  → written as *National Loaf*
+    ww2-566  Casualties of the Atlantic campaign  → written as *Laconia incident*
+    ww2-567  Neutral shipping and the war at sea  → written as *navicert*
+    ww2-568  Why the Allies won the Atlantic  → written as *tonnage war*
 
 ### North Africa and Italy — `ww2-north-africa`
 
@@ -1146,154 +1224,154 @@ definitions, which exist precisely because the wording matters.
     ww2-572  Siege of Tobruk
     ww2-573  Operation Crusader
     ww2-574  Battle of Gazala
-    ww2-575  The fall of Tobruk
+    ww2-575  The fall of Tobruk  → written as *Axis capture of Tobruk*
     ww2-576  First Battle of El Alamein
     ww2-577  Bernard Montgomery
     ww2-578  Second Battle of El Alamein
-    ww2-579  The conditions of the desert war
+    ww2-579  The conditions of the desert war  → written as *khamsin*
     ww2-580  Operation Torch
-    ww2-581  The Darlan deal
+    ww2-581  The Darlan deal  → written as *Darlan deal*
     ww2-582  Tunisian campaign
     ww2-583  Battle of Kasserine Pass
-    ww2-584  The Axis surrender in Tunisia
-    ww2-585  Allied invasion of Sicily
-    ww2-586  The fall of Mussolini
+    ww2-584  The Axis surrender in Tunisia  → written as *Operation Strike*
+    ww2-585  Allied invasion of Sicily  → written as *Operation Husky*
+    ww2-586  The fall of Mussolini  → written as *Grand Council of Fascism*
     ww2-587  Armistice of Cassibile
-    ww2-588  The German occupation of Italy
+    ww2-588  The German occupation of Italy  → written as *Operation Achse*
     ww2-589  Italian Social Republic
     ww2-590  Italian campaign
     ww2-591  Allied invasion of Italy
     ww2-592  Battle of Monte Cassino
-    ww2-593  The destruction of the abbey of Monte Cassino
+    ww2-593  The destruction of the abbey of Monte Cassino  → written as *Monte Cassino*
     ww2-594  Battle of Anzio
     ww2-595  The liberation of Rome
     ww2-596  Gothic Line
     ww2-597  Italian resistance movement
     ww2-598  The Italian civil war
-    ww2-599  German reprisals in Italy
-    ww2-600  The death of Mussolini
-    ww2-601  The surrender in Italy
-    ww2-602  The Mediterranean strategy debate
-    ww2-603  What the Italian campaign achieved
+    ww2-599  German reprisals in Italy  → written as *Marzabotto massacre*
+    ww2-600  The death of Mussolini  → written as *Death of Benito Mussolini*
+    ww2-601  The surrender in Italy  → written as *Surrender at Caserta*
+    ww2-602  The Mediterranean strategy debate  → written as *Trident Conference*
+    ww2-603  What the Italian campaign achieved  → written as *Foggia airfields*
 
 ### The air war over Europe — `ww2-air-war`
 
     ww2-604  Strategic bombing during the Second World War
     ww2-605  RAF Bomber Command
-    ww2-606  Area bombing
+    ww2-606  Area bombing  → written as *Area Bombing Directive*
     ww2-607  Arthur Harris
     ww2-608  Butt Report
     ww2-609  Combined Bomber Offensive
-    ww2-610  The United States Eighth Air Force
-    ww2-611  Daylight and night bombing compared
+    ww2-610  The United States Eighth Air Force  → written as *Eighth Air Force*
+    ww2-611  Daylight and night bombing compared  → written as *Precision bombing*
     ww2-612  Bombing of Hamburg
     ww2-613  The Battle of the Ruhr
     ww2-614  Operation Chastise
     ww2-615  Schweinfurt–Regensburg mission
-    ww2-616  The crisis of the daylight offensive
-    ww2-617  The long-range escort fighter
+    ww2-616  The crisis of the daylight offensive  → written as *Second Schweinfurt raid*
+    ww2-617  The long-range escort fighter  → written as *P-51 Mustang*
     ww2-618  Big Week
-    ww2-619  The bombing Battle of Berlin
+    ww2-619  The bombing Battle of Berlin  → written as *Bombing of Berlin*
     ww2-620  Bombing of Dresden
-    ww2-621  The debate over area bombing
-    ww2-622  German air defences
-    ww2-623  The defeat of the Luftwaffe
-    ww2-624  German aircraft production under bombing
-    ww2-625  The effects of bombing on German war production
-    ww2-626  German civilian casualties of bombing
+    ww2-621  The debate over area bombing  → written as *George Bell*
+    ww2-622  German air defences  → written as *Kammhuber Line*
+    ww2-623  The defeat of the Luftwaffe  → written as *Defence of the Reich*
+    ww2-624  German aircraft production under bombing  → written as *Jägerstab*
+    ww2-625  The effects of bombing on German war production  → written as *oil campaign*
+    ww2-626  German civilian casualties of bombing  → written as *Reichsluftschutzbund*
     ww2-627  United States Strategic Bombing Survey
-    ww2-628  Bomber crews and their losses
+    ww2-628  Bomber crews and their losses  → written as *Lack of moral fibre*
     ww2-629  V-1 flying bomb
     ww2-630  V-2 rocket
-    ww2-631  The V-weapons and forced labour
-    ww2-632  The tactical air war
-    ww2-633  Air power and the outcome of the war
+    ww2-631  The V-weapons and forced labour  → written as *Mittelbau-Dora*
+    ww2-632  The tactical air war  → written as *Ninth Air Force*
+    ww2-633  Air power and the outcome of the war  → written as *air supremacy*
 
 ### Normandy to the Elbe — `ww2-normandy`
 
-    ww2-634  The planning of the second front
+    ww2-634  The planning of the second front  → written as *Operation Roundup*
     ww2-635  Operation Overlord
     ww2-636  Operation Fortitude
     ww2-637  Atlantic Wall
     ww2-638  Normandy landings
-    ww2-639  The D-Day beaches
-    ww2-640  The airborne landings in Normandy
+    ww2-639  The D-Day beaches  → written as *Omaha Beach*
+    ww2-640  The airborne landings in Normandy  → written as *Operation Tonga*
     ww2-641  Mulberry harbour
-    ww2-642  Operation Overlord's breakout battles
+    ww2-642  Operation Overlord's breakout battles  → written as *Operation Goodwood*
     ww2-643  Battle for Caen
     ww2-644  Operation Cobra
     ww2-645  Falaise pocket
     ww2-646  Liberation of Paris
     ww2-647  Operation Dragoon
-    ww2-648  The Allied advance to the German border
+    ww2-648  The Allied advance to the German border  → written as *Battle of Aachen*
     ww2-649  Operation Market Garden
     ww2-650  Battle of the Scheldt
     ww2-651  The Allied supply problem
     ww2-652  Battle of the Bulge
     ww2-653  Malmedy massacre
     ww2-654  Dwight D. Eisenhower
-    ww2-655  The broad front controversy
+    ww2-655  The broad front controversy  → written as *broad front strategy*
     ww2-656  Operation Plunder and the crossing of the Rhine
     ww2-657  Ruhr pocket
-    ww2-658  The Western Allies' advance into Germany
+    ww2-658  The Western Allies' advance into Germany  → written as *Western Allied invasion of Germany*
     ww2-659  Elbe Day
-    ww2-660  The Western Front in the balance of the war
+    ww2-660  The Western Front in the balance of the war  → written as *two-front war*
 
 ## Occupation, Resistance and the Holocaust
 
 ### Occupation and collaboration — `ww2-occupation`
 
     ww2-661  German-occupied Europe
-    ww2-662  The varieties of German occupation
-    ww2-663  The economic exploitation of occupied Europe
-    ww2-664  Forced labour under German rule
+    ww2-662  The varieties of German occupation  → written as *Reichskommissariat*
+    ww2-663  The economic exploitation of occupied Europe  → written as *occupation costs*
+    ww2-664  Forced labour under German rule  → written as *Service du travail obligatoire*
     ww2-665  Fritz Sauckel
-    ww2-666  Requisitioning and hunger in occupied Europe
+    ww2-666  Requisitioning and hunger in occupied Europe  → written as *requisition*
     ww2-667  Dutch famine of 1944–1945
     ww2-668  Great Famine of Greece
-    ww2-669  German military administration in occupied France
-    ww2-670  Vichy collaboration
+    ww2-669  German military administration in occupied France  → written as *Military Administration in France*
+    ww2-670  Vichy collaboration  → written as *Pierre Laval*
     ww2-671  Milice
-    ww2-672  Occupied Norway and Denmark
+    ww2-672  Occupied Norway and Denmark  → written as *Occupation of Denmark*
     ww2-673  Vidkun Quisling
-    ww2-674  The occupied Low Countries
-    ww2-675  Occupied Poland under German rule
+    ww2-674  The occupied Low Countries  → written as *Reichskommissariat Niederlande*
+    ww2-675  Occupied Poland under German rule  → written as *Reichsgau Wartheland*
     ww2-676  Germanisation
-    ww2-677  The kidnapping of Polish children
-    ww2-678  Protectorate of Bohemia and Moravia
+    ww2-677  The kidnapping of Polish children  → written as *Lebensborn*
+    ww2-678  Protectorate of Bohemia and Moravia  → written as *Konstantin von Neurath*
     ww2-679  Reinhard Heydrich
     ww2-680  Operation Anthropoid
     ww2-681  Lidice massacre
-    ww2-682  Occupied Yugoslavia
+    ww2-682  Occupied Yugoslavia  → written as *Territory of the Military Commander in Serbia*
     ww2-683  Jasenovac concentration camp
     ww2-684  Axis occupation of Greece
-    ww2-685  Collaboration and its motives
-    ww2-686  Auxiliary police in occupied Europe
-    ww2-687  Foreign volunteers in the Waffen-SS
-    ww2-688  Everyday life under occupation
-    ww2-689  The black market in occupied Europe
-    ww2-690  Women under occupation
-    ww2-691  Sexual violence in the Second World War
-    ww2-692  Children in occupied Europe
-    ww2-693  Reprisals and hostage-taking
+    ww2-685  Collaboration and its motives  → written as *collaborationism*
+    ww2-686  Auxiliary police in occupied Europe  → written as *Schutzmannschaft*
+    ww2-687  Foreign volunteers in the Waffen-SS  → written as *SS Division Wiking*
+    ww2-688  Everyday life under occupation  → written as *attentisme*
+    ww2-689  The black market in occupied Europe  → written as *black market*
+    ww2-690  Women under occupation  → written as *Horizontal collaboration*
+    ww2-691  Sexual violence in the Second World War  → written as *Wehrmacht brothels*
+    ww2-692  Children in occupied Europe  → written as *hidden children*
+    ww2-693  Reprisals and hostage-taking  → written as *Kragujevac massacre*
     ww2-694  Oradour-sur-Glane massacre
     ww2-695  Ardeatine massacre
-    ww2-696  German anti-partisan warfare
-    ww2-697  Deportation and population transfer under German rule
-    ww2-698  Neutral powers in the Second World War
-    ww2-699  Spain, Portugal, Sweden and Switzerland in the war
-    ww2-700  The end of occupation
+    ww2-696  German anti-partisan warfare  → written as *Bandenbekämpfung*
+    ww2-697  Deportation and population transfer under German rule  → written as *Heim ins Reich*
+    ww2-698  Neutral powers in the Second World War  → written as *non-belligerence*
+    ww2-699  Spain, Portugal, Sweden and Switzerland in the war  → written as *Nazi gold*
+    ww2-700  The end of occupation  → written as *Allied Military Government of Occupied Territory*
 
 ### Resistance — `ww2-resistance`
 
     ww2-701  Resistance during the Second World War
-    ww2-702  The forms of resistance
+    ww2-702  Sabotage
     ww2-703  French Resistance
     ww2-704  Jean Moulin
     ww2-705  Maquis
     ww2-706  Special Operations Executive
     ww2-707  Office of Strategic Services
-    ww2-708  Allied support for resistance movements
+    ww2-708  Operation Jedburgh
     ww2-709  Polish Underground State
     ww2-710  Home Army
     ww2-711  Polish intelligence in the Second World War
@@ -1301,21 +1379,21 @@ definitions, which exist precisely because the wording matters.
     ww2-713  Josip Broz Tito
     ww2-714  The Chetniks and the Yugoslav civil war
     ww2-715  Greek Resistance
-    ww2-716  Italian resistance fighters
-    ww2-717  Resistance in Norway, Denmark and the Low Countries
+    ww2-716  Garibaldi Brigades
+    ww2-717  Norwegian resistance movement
     ww2-718  Jewish resistance in German-occupied Europe
     ww2-719  Warsaw Ghetto Uprising
     ww2-720  Jewish partisans
-    ww2-721  Resistance inside the camps
+    ww2-721  Kampfgruppe Auschwitz
     ww2-722  The Treblinka and Sobibór uprisings
     ww2-723  German resistance to Nazism
     ww2-724  White Rose
-    ww2-725  The rescue of Jews in occupied Europe
+    ww2-725  Żegota
     ww2-726  Rescue of the Danish Jews
     ww2-727  Righteous Among the Nations
-    ww2-728  Women in the resistance
-    ww2-729  The cost of resistance
-    ww2-730  Resistance in postwar memory
+    ww2-728  Kashariyot
+    ww2-729  Nacht und Nebel
+    ww2-730  Résistancialisme
 
 ### The Holocaust — `ww2-holocaust`
 
@@ -1328,14 +1406,14 @@ definitions, which exist precisely because the wording matters.
     ww2-737  Ghettos in Nazi-occupied Europe
     ww2-738  Warsaw Ghetto
     ww2-739  Łódź Ghetto
-    ww2-740  Conditions in the ghettos
+    ww2-740  Typhus in the ghettos
     ww2-741  Judenrat
     ww2-742  The territorial schemes and the Madagascar Plan
     ww2-743  Einsatzgruppen
-    ww2-744  The mass shootings in the occupied Soviet Union
+    ww2-744  Kamianets-Podilskyi massacre
     ww2-745  Babi Yar
-    ww2-746  The Wehrmacht and the mass shootings
-    ww2-747  Local participation in the killings
+    ww2-746  Mogilev Conference
+    ww2-747  Jedwabne pogrom
     ww2-748  Holocaust by bullets
     ww2-749  The decision for the Final Solution
     ww2-750  The intentionalist and functionalist debate
@@ -1352,7 +1430,7 @@ definitions, which exist precisely because the wording matters.
     ww2-761  The deportations
     ww2-762  The role of the railways
     ww2-763  Majdanek concentration camp
-    ww2-764  The Nazi concentration camp system
+    ww2-764  Concentration Camps Inspectorate
     ww2-765  Extermination through labour
     ww2-766  IG Farben and Auschwitz
     ww2-767  Nazi human experimentation
@@ -1361,55 +1439,55 @@ definitions, which exist precisely because the wording matters.
     ww2-770  The destruction of Polish Jewry
     ww2-771  The destruction of Soviet Jewry
     ww2-772  The deportation of the Jews of Hungary
-    ww2-773  The Jews of France, Belgium and the Netherlands
+    ww2-773  The Holocaust in the Netherlands
     ww2-774  Anne Frank
-    ww2-775  The Jews of Greece and the Balkans
+    ww2-775  The Holocaust in Greece
     ww2-776  The Jews of Italy
-    ww2-777  Denmark, Bulgaria and the limits of deportation
-    ww2-778  The perpetrators
+    ww2-777  The Holocaust in Bulgaria
+    ww2-778  Reich Security Main Office
     ww2-779  Heinrich Himmler
     ww2-780  Adolf Eichmann
-    ww2-781  The question of perpetrator motivation
-    ww2-782  What the Allies knew
-    ww2-783  The Allied response to the Holocaust
+    ww2-781  Reserve Police Battalion 101
+    ww2-782  Riegner Telegram
+    ww2-783  War Refugee Board
     ww2-784  The debate over bombing Auschwitz
     ww2-785  Death marches
     ww2-786  The liberation of the camps
     ww2-787  Survivors of the Holocaust
     ww2-788  The evidence for the Holocaust
     ww2-789  Holocaust denial and why it fails
-    ww2-790  Holocaust memory
+    ww2-790  International Holocaust Remembrance Day
 
 ### Other crimes and mass violence — `ww2-crimes`
 
     ww2-791  War crimes in the Second World War
-    ww2-792  Nazi persecution of Roma people
+    ww2-792  Zigeunerlager
     ww2-793  Porajmos
-    ww2-794  The Nazi murder of disabled people
-    ww2-795  The persecution of gay men under Nazism
+    ww2-794  Hadamar killing centre
+    ww2-795  Pink triangle
     ww2-796  Jehovah's Witnesses under Nazi persecution
-    ww2-797  The treatment of Soviet prisoners of war
+    ww2-797  Order No. 270
     ww2-798  Japanese war crimes
-    ww2-799  The Japanese treatment of prisoners of war
-    ww2-800  Japanese atrocities against Asian civilians
+    ww2-799  Hell ships
+    ww2-800  Kempeitai
     ww2-801  Manila massacre
     ww2-802  Sandakan death marches
-    ww2-803  Reprisal killings in occupied Europe
-    ww2-804  The bombing of civilians
-    ww2-805  The law of war and its collapse
-    ww2-806  The Geneva Conventions in the Second World War
-    ww2-807  Soviet crimes during the war
-    ww2-808  The NKVD prisoner massacres of 1941
-    ww2-809  Ethnic cleansing during the war
+    ww2-803  Hostages Trial
+    ww2-804  Dehousing
+    ww2-805  Hague Conventions
+    ww2-806  Geneva Convention on Prisoners of War
+    ww2-807  Deportation of the Crimean Tatars
+    ww2-808  NKVD prisoner massacres
+    ww2-809  Ethnic cleansing
     ww2-810  Massacres of Poles in Volhynia and Eastern Galicia
-    ww2-811  Wartime expulsions and population transfers
-    ww2-812  Famine as an instrument of war
-    ww2-813  The record of wartime sexual violence
-    ww2-814  Nazi plunder of art and cultural property
-    ww2-815  The destruction of cultural heritage
-    ww2-816  Refugees and displacement during the war
-    ww2-817  Civilian casualties of the Second World War
-    ww2-818  Counting the dead
+    ww2-811  Population transfer
+    ww2-812  Starvation of civilians
+    ww2-813  Wartime sexual violence
+    ww2-814  Einsatzstab Reichsleiter Rosenberg
+    ww2-815  Baedeker Blitz
+    ww2-816  United Nations Relief and Rehabilitation Administration
+    ww2-817  Civilian casualties
+    ww2-818  Excess mortality
     ww2-819  Crimes against humanity
     ww2-820  Genocide
 
@@ -1417,200 +1495,200 @@ definitions, which exist precisely because the wording matters.
 
 ### The home fronts — `ww2-home-fronts`
 
-    ww2-821  The home front in the Second World War
+    ww2-821  War economy
     ww2-822  Total war
-    ww2-823  The British home front
+    ww2-823  Home Guard
     ww2-824  Rationing in the United Kingdom
-    ww2-825  British women and war work
-    ww2-826  The American home front
-    ww2-827  American war mobilisation
-    ww2-828  Women in American war work
-    ww2-829  African Americans and the Second World War
+    ww2-825  Women's Land Army
+    ww2-826  Office of Price Administration
+    ww2-827  War Production Board
+    ww2-828  Rosie the Riveter
+    ww2-829  Executive Order 8802
     ww2-830  Double V campaign
-    ww2-831  The German home front
-    ww2-832  German women and the Nazi war effort
-    ww2-833  Rationing and shortage in Germany
-    ww2-834  Germany under bombing
-    ww2-835  Life on the Soviet home front
-    ww2-836  The Japanese home front in wartime
-    ww2-837  Propaganda in the Second World War
-    ww2-838  Wartime censorship
-    ww2-839  Radio in the Second World War
-    ww2-840  Film and the war
-    ww2-841  War art and photography
-    ww2-842  War correspondents
-    ww2-843  Conscription in the Second World War
-    ww2-844  Conscientious objection
-    ww2-845  Children in wartime
-    ww2-846  Education in wartime
-    ww2-847  Public health in wartime
-    ww2-848  Housing and bomb damage
-    ww2-849  Crime and disorder in wartime
-    ww2-850  Religion and the war
-    ww2-851  Marriage and family life in wartime
-    ww2-852  Internment of enemy aliens
-    ww2-853  Refugees before and during the war
+    ww2-831  Fremdarbeiter
+    ww2-832  Cross of Honour of the German Mother
+    ww2-833  Ration card
+    ww2-834  Luftwaffenhelfer
+    ww2-835  Mother Heroine
+    ww2-836  Imperial Rule Assistance Association
+    ww2-837  Ministry of Information
+    ww2-838  Office of Censorship
+    ww2-839  Volksempfänger
+    ww2-840  Why We Fight
+    ww2-841  War Artists' Advisory Committee
+    ww2-842  War correspondent
+    ww2-843  Selective Training and Service Act of 1940
+    ww2-844  Civilian Public Service
+    ww2-845  Kinderlandverschickung
+    ww2-846  Education Act 1944
+    ww2-847  Emergency Medical Service
+    ww2-848  Prefab
+    ww2-849  1943 Detroit race riot
+    ww2-850  Clemens August von Galen
+    ww2-851  War bride
+    ww2-852  Enemy alien
+    ww2-853  Bermuda Conference
     ww2-854  Kindertransport
-    ww2-855  The war and social change
+    ww2-855  Beveridge Report
 
 ### War economies and production — `ww2-war-economy`
 
-    ww2-856  The economics of the Second World War
-    ww2-857  The mobilisation of the war economies
-    ww2-858  The American war economy
-    ww2-859  American war production
+    ww2-856  Economic warfare
+    ww2-857  Shadow factory
+    ww2-858  Victory Program
+    ww2-859  Willow Run
     ww2-860  Arsenal of Democracy
-    ww2-861  The German war economy
-    ww2-862  The failure of German economic mobilisation
-    ww2-863  The Soviet war economy in the balance
-    ww2-864  The relocation of Soviet industry
-    ww2-865  The British war economy
-    ww2-866  The Japanese war economy
-    ww2-867  Raw materials and the war
-    ww2-868  Oil and the Second World War
-    ww2-869  The Ploiești oilfields
-    ww2-870  Synthetic fuel and rubber
-    ww2-871  Food and agriculture at war
-    ww2-872  Wartime finance and inflation
-    ww2-873  Allied economic cooperation
-    ww2-874  Shipping and the movement of supplies
-    ww2-875  Labour in the wartime economies
-    ww2-876  Slave labour and the German economy
-    ww2-877  The exploitation of the occupied economies
-    ww2-878  Allied and Axis production compared
-    ww2-879  The economic balance of the war
-    ww2-880  Did economics decide the war?
+    ww2-861  Reich Ministry of Armaments and War Production
+    ww2-862  Sportpalast speech
+    ww2-863  Nikolai Voznesensky
+    ww2-864  Evacuation of Soviet industry
+    ww2-865  Ministry of Supply
+    ww2-866  National Mobilization Law
+    ww2-867  Preclusive purchasing
+    ww2-868  Big Inch
+    ww2-869  Operation Tidal Wave
+    ww2-870  Bergius process
+    ww2-871  Rationing
+    ww2-872  War bond
+    ww2-873  Combined Munitions Assignments Board
+    ww2-874  War Shipping Administration
+    ww2-875  War Manpower Commission
+    ww2-876  Organisation Todt
+    ww2-877  Reichswerke Hermann Göring
+    ww2-878  Mass production
+    ww2-879  Gross domestic product
+    ww2-880  Attrition warfare
 
 ### Technology, intelligence and science — `ww2-technology`
 
-    ww2-881  Technology during World War II
+    ww2-881  Office of Scientific Research and Development
     ww2-882  Radar
     ww2-883  Cavity magnetron
-    ww2-884  Sonar
-    ww2-885  Military aircraft of the Second World War
-    ww2-886  The jet engine and the Messerschmitt Me 262
-    ww2-887  Tanks in the Second World War
-    ww2-888  Infantry weapons of the Second World War
+    ww2-884  Hedgehog
+    ww2-885  B-29 Superfortress
+    ww2-886  Messerschmitt Me 262
+    ww2-887  M4 Sherman
+    ww2-888  M1 Garand
     ww2-889  Proximity fuze
-    ww2-890  The German missile programme
+    ww2-890  Wernher von Braun
     ww2-891  Peenemünde
-    ww2-892  Military medicine in the Second World War
+    ww2-892  Military medicine
     ww2-893  Penicillin
-    ww2-894  Blood transfusion and battlefield surgery
+    ww2-894  Blood transfusion
     ww2-895  Operations research
-    ww2-896  Cryptanalysis in the Second World War
+    ww2-896  Cryptanalysis
     ww2-897  Enigma machine
     ww2-898  Bletchley Park
     ww2-899  Alan Turing
     ww2-900  Ultra
-    ww2-901  The Polish contribution to breaking Enigma
+    ww2-901  Marian Rejewski
     ww2-902  Colossus computer
-    ww2-903  Magic and the Japanese codes
-    ww2-904  Code talker
-    ww2-905  Military deception in the Second World War
-    ww2-906  Espionage in the Second World War
+    ww2-903  Magic
+    ww2-904  Navajo code talkers
+    ww2-905  Ghost Army
+    ww2-906  Abwehr
     ww2-907  Double-Cross System
-    ww2-908  Soviet intelligence and the Western Allies
-    ww2-909  The race for the atomic bomb
+    ww2-908  Cambridge Five
+    ww2-909  Einstein–Szilard letter
     ww2-910  Manhattan Project
     ww2-911  J. Robert Oppenheimer
-    ww2-912  Trinity nuclear test
-    ww2-913  The German nuclear weapons programme
-    ww2-914  Scientists and the moral questions of the war
-    ww2-915  What the war did to science
+    ww2-912  Trinity test
+    ww2-913  Uranverein
+    ww2-914  Franck Report
+    ww2-915  Science, the Endless Frontier
 
 ### Soldiers, prisoners and civilians — `ww2-experience`
 
-    ww2-916  The experience of combat
-    ww2-917  Morale and motivation in the armies
+    ww2-916  Friendly fire
+    ww2-917  Unit cohesion
     ww2-918  Combat stress reaction
-    ww2-919  Military discipline and desertion
-    ww2-920  Life in the wartime armies
-    ww2-921  Prisoners of war in the Second World War
-    ww2-922  Prisoner-of-war camps in Europe
-    ww2-923  Escape and evasion
-    ww2-924  Women in the armed forces
-    ww2-925  Nurses and the medical services
-    ww2-926  Merchant seamen and the civilian services
-    ww2-927  Military casualties and their counting
-    ww2-928  War graves and commemoration
-    ww2-929  Letters home and wartime writing
-    ww2-930  Demobilisation and coming home
+    ww2-919  Eddie Slovik
+    ww2-920  K-ration
+    ww2-921  Prisoner of war
+    ww2-922  Stalag
+    ww2-923  MI9
+    ww2-924  Women's Army Corps
+    ww2-925  Army Nurse Corps
+    ww2-926  Merchant Navy
+    ww2-927  Missing in action
+    ww2-928  American Battle Monuments Commission
+    ww2-929  V-mail
+    ww2-930  Adjusted Service Rating Score
 
 ## Endings and Reckonings
 
 ### The defeat of Japan — `ww2-japan-end`
 
-    ww2-931  Japan in the summer of 1945
-    ww2-932  The Japanese leadership and the question of surrender
-    ww2-933  The Supreme War Council
-    ww2-934  The Soviet mediation attempt
+    ww2-931  Ketsu-Go
+    ww2-932  Kantarō Suzuki
+    ww2-933  Supreme Council for the Direction of the War
+    ww2-934  Naotake Satō
     ww2-935  Potsdam Conference
-    ww2-936  The decision to use the atomic bomb
-    ww2-937  The choice of targets
-    ww2-938  Atomic bombing of Hiroshima
-    ww2-939  Atomic bombing of Nagasaki
-    ww2-940  The immediate effects of the bombings
+    ww2-936  Interim Committee
+    ww2-937  Target Committee
+    ww2-938  Little Boy
+    ww2-939  Fat Man
+    ww2-940  Black rain
     ww2-941  Hibakusha
-    ww2-942  Radiation sickness and the long-term effects
+    ww2-942  Atomic Bomb Casualty Commission
     ww2-943  Soviet invasion of Manchuria
-    ww2-944  The Soviet campaign against Japan
-    ww2-945  The debate over what caused the Japanese surrender
-    ww2-946  The debate over the morality of the atomic bombings
-    ww2-947  Hirohito's surrender broadcast
+    ww2-944  Soviet invasion of the Kuril Islands
+    ww2-945  Soviet–Japanese Neutrality Pact
+    ww2-946  Shimoda case
+    ww2-947  Jewel Voice Broadcast
     ww2-948  Kyūjō incident
-    ww2-949  Surrender of Japan
-    ww2-950  The ceremony aboard USS Missouri
-    ww2-951  The Japanese surrenders across Asia
+    ww2-949  Japanese Instrument of Surrender
+    ww2-950  USS Missouri
+    ww2-951  General Order No. 1
     ww2-952  Occupation of Japan
     ww2-953  Supreme Commander for the Allied Powers
-    ww2-954  The emperor and the occupation
-    ww2-955  The demobilisation of the Japanese empire
-    ww2-956  The repatriation of Japanese from Asia
-    ww2-957  The division of Korea
-    ww2-958  The end of the Japanese empire
-    ww2-959  Japanese casualties of the war
+    ww2-954  Humanity Declaration
+    ww2-955  Japanese Surrendered Personnel
+    ww2-956  Japanese repatriation from Huludao
+    ww2-957  Division of Korea
+    ww2-958  Treaty of San Francisco
+    ww2-959  Chidorigafuchi National Cemetery
     ww2-960  Victory over Japan Day
 
 ### Reckonings and legacies — `ww2-aftermath`
 
-    ww2-961  The human cost of the Second World War
-    ww2-962  The dead of the Second World War
-    ww2-963  Europe in ruins
-    ww2-964  Displaced persons after the war
-    ww2-965  The expulsion of Germans from Central and Eastern Europe
-    ww2-966  Jewish survivors and the displaced persons camps
-    ww2-967  The founding of the United Nations
+    ww2-961  Arolsen Archives
+    ww2-962  World War II casualties
+    ww2-963  Trümmerfrauen
+    ww2-964  International Refugee Organization
+    ww2-965  Flight and expulsion of Germans
+    ww2-966  Harrison Report
+    ww2-967  United Nations Conference on International Organization
     ww2-968  Potsdam Agreement
     ww2-969  Allied-occupied Germany
     ww2-970  Denazification
-    ww2-971  Nuremberg trials
-    ww2-972  The charges at Nuremberg
-    ww2-973  The Nuremberg principles
+    ww2-971  London Charter
+    ww2-972  Crimes against peace
+    ww2-973  Nuremberg principles
     ww2-974  Subsequent Nuremberg trials
     ww2-975  International Military Tribunal for the Far East
-    ww2-976  The limits of postwar justice
-    ww2-977  The war crimes trials in occupied Europe
-    ww2-978  The purges of collaborators
-    ww2-979  Retribution after liberation
-    ww2-980  Reparations and restitution
-    ww2-981  Germany's reckoning with the Nazi past
-    ww2-982  Japan's reckoning with the war
-    ww2-983  Marshall Plan
-    ww2-984  The division of Europe
-    ww2-985  The origins of the Cold War
-    ww2-986  The war and decolonisation
-    ww2-987  The war and the founding of Israel
-    ww2-988  Universal Declaration of Human Rights
+    ww2-976  Ratlines
+    ww2-977  Belsen trial
+    ww2-978  Legal purge in Norway
+    ww2-979  Indignité nationale
+    ww2-980  Luxembourg Agreement
+    ww2-981  Vergangenheitsbewältigung
+    ww2-982  Murayama Statement
+    ww2-983  Economic Cooperation Administration
+    ww2-984  Inner German border
+    ww2-985  Containment
+    ww2-986  Sétif and Guelma massacre
+    ww2-987  SS Exodus
+    ww2-988  Fourth Geneva Convention
     ww2-989  Genocide Convention
-    ww2-990  The postwar international order
-    ww2-991  The war and the welfare state
-    ww2-992  Women after the war
-    ww2-993  Veterans and their return
-    ww2-994  War memorials of the Second World War
-    ww2-995  National memories of the war
-    ww2-996  The war in film and popular culture
-    ww2-997  The uses and misuses of the war
-    ww2-998  The historiography of the Second World War
-    ww2-999  The sources and what they leave out
-    ww2-1000 Why the Second World War still matters
+    ww2-990  General Agreement on Tariffs and Trade
+    ww2-991  National Insurance Act 1946
+    ww2-992  Marriage bar
+    ww2-993  GI Bill
+    ww2-994  National World War II Memorial
+    ww2-995  Greatest Generation
+    ww2-996  World at War
+    ww2-997  Memory law
+    ww2-998  Historikerstreit
+    ww2-999  Ringelblum Archive
+    ww2-1000 Rome Statute

@@ -55,19 +55,25 @@ __pycache__/
 # of the Tatoeba corpus being most of it), plus the intermediate files between its stages. The
 # deck it writes IS committed — this is only the working cache behind it.
 .claude/ukbi-cache/
+# the corpora .claude/turkish/run.py builds the Turkish decks from (~800 MB, the
+# Wiktionary extract being most of it), plus the teaching programme's PDF it reads the
+# inventory off -- all rights reserved, so it is never committed -- and the
+# intermediate files between its stages. The decks it writes ARE committed.
+.claude/turkish-cache/
+# the corpora .claude/korean/run.py builds the Korean decks from (~600 MB: the Wiktionary
+# extract, Tatoeba, Unihan, the NIKL list) and the intermediate files between its stages.
+# The decks it writes ARE committed.
+.claude/korean-cache/
+# the corpora .claude/arabic/run.py builds the Arabic decks from (~1.4 GB, the Wiktionary
+# extract being most of it) and the intermediate files between its stages. The decks it
+# writes ARE committed.
+.claude/arabic-cache/
 
-# The A2 German deck is deliberately NOT in the repo (on request, Aug 2026): it is a file
-# to hand a reader for import, not something the site should carry. It is built by
-# `python3 .claude/goethe/run.py --level a2`, which writes it here beside the A1 deck, so
-# this line is what stops a `git add -A` sweeping it in. Delete the line to ship it.
-#
-# THE B1 DECK CAME OUT OF THIS LIST IN AUG 2026, on the request to add the missing German decks,
-# and it HAD to: the Collections page's Languages section is drawn from `lang-decks.js`, which is
-# built by reading `decks/` off disk — so a deck that is here and ignored is one the catalogue
-# offers and the deployed site cannot fetch, i.e. an Add button that 404s. Anything in `decks/`
-# that a reader can be offered has to be committed; an ignored one has to be absent from disk too,
-# which is why A2 stays here and is not built by default.
-decks/Goethe-A2-German.folio-deck.json
+# THE A2 GERMAN DECK IS IN THE REPO SINCE 2026-11-16 (the German beginner pass, docs/lang-decks.md): its
+# line was here from Aug 2026, when it was a file to hand a reader and not something the site carried.
+# The rule it was kept under still stands — ANYTHING IN `decks/` IS EITHER COMMITTED OR ABSENT, because
+# the Languages section is drawn from `lang-decks.js`, which is built by reading `decks/` off disk, so a
+# deck that is present and ignored is an Add button that 404s on the live site and nowhere else.
 
 # the 40 MB Natural Earth admin-1 geojson .claude/build-us-states.js reads the state polygons off.
 # The us-states.js it writes IS committed — this is only the working cache behind it.
@@ -143,3 +149,185 @@ countries-info.json
 # statement about the network from wherever it was run, so committing one machine's would tell another
 # machine's run that a wall it cannot see has just appeared. Deleting it costs the next run a full sweep.
 .claude/.linkcheck.json
+.claude/torfl-cache/
+
+# Working cache for .claude/jlpt/ (JMdict, KANJIDIC2, Tatoeba, KanjiVG, the JLPT lists). The decks it writes ARE committed.
+.claude/jlpt-cache/
+
+# the corpora .claude/hindi/run.py builds the Hindi decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports (~280 MB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/hindi-cache/
+
+# the corpora .claude/polish/run.py builds the Polish decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports (~1 GB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/polish-cache/
+
+# the corpora .claude/bengali/run.py builds the Bengali decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports (~160 MB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/bengali-cache/
+
+# the corpora .claude/telugu/run.py builds the Telugu decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports — plus the
+# intermediate files between its stages. The decks it writes ARE committed.
+.claude/telugu-cache/
+
+# the corpora .claude/greek/run.py builds the Greek decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports (~370 MB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/greek-cache/
+# the corpora .claude/urdu/run.py builds the Urdu decks from — the Wiktionary
+# extract, the two frequency lists and the Tatoeba exports — plus the
+# intermediate files between its stages. The decks it writes ARE committed.
+.claude/urdu-cache/
+
+# the corpora .claude/romanian/run.py builds the Romanian decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports (~470 MB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/romanian-cache/
+
+# the corpora .claude/vietnamese/run.py builds the Vietnamese decks from — the Wiktionary
+# extract, the OpenSubtitles text and the Tatoeba exports (~270 MB) — plus the
+# intermediate files between its stages. The decks it writes ARE committed.
+.claude/vietnamese-cache/
+
+# the corpora .claude/swahili/run.py builds the Swahili decks from — the Wiktionary
+# extract, the OpenSubtitles and Global Voices corpora (counts only) and the Tatoeba
+# exports (~200 MB) — plus the intermediate files between its stages. The decks it writes ARE committed.
+.claude/swahili-cache/
+
+# the corpora .claude/latin/run.py builds the Latin decks from — the Wiktionary
+# extract (1.25 GB), the DCC Latin Core list and the Tatoeba exports — plus the
+# intermediate files between its stages. The decks it writes ARE committed.
+.claude/latin-cache/
+
+# the corpora .claude/thai/run.py builds the Thai decks from — the Wiktionary extract,
+# the two PyThaiNLP corpus frequency lists and the Tatoeba exports (~165 MB) — plus the
+# intermediate files between its stages. The decks it writes ARE committed.
+.claude/thai-cache/
+
+# the corpora .claude/tamil/run.py builds the Tamil decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports (~200 MB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/tamil-cache/
+
+# the corpora .claude/ukrainian/run.py builds the Ukrainian decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports (~450 MB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/ukrainian-cache/
+# the corpora .claude/hausa/run.py builds the Hausa decks from — the Wiktionary
+# extract and the Tatoeba exports (~200 MB, the English half of Tatoeba being most of
+# it) — and the intermediate files between its stages. The decks it writes ARE committed.
+.claude/hausa-cache/
+
+# the corpora .claude/persian/run.py builds the Persian decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports (~230 MB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/persian-cache/
+
+# the corpora .claude/zulu/run.py builds the Zulu decks from — the Wiktionary extract,
+# the Zulu Wikipedia dump and the Tatoeba exports (~160 MB) — plus the intermediate
+# files between its stages. The decks it writes ARE committed.
+.claude/zulu-cache/
+
+# the sources .claude/oldenglish/run.py builds the Old English decks from — the Wiktionary
+# extract, Thorpe's Ælfric and Sweet's Primer (Project Gutenberg), the Tatoeba exports
+# (~250 MB) — plus the intermediates between its stages. The decks it writes ARE committed.
+.claude/oldenglish-cache/
+
+# the corpora .claude/swedish/run.py builds the Swedish decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports (~490 MB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/swedish-cache/
+.claude/danish-cache/
+
+# the corpora .claude/dutch/run.py builds the Dutch decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports (~400 MB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/dutch-cache/
+
+# the corpora .claude/hungarian/run.py builds the Hungarian decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports (~800 MB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/hungarian-cache/
+
+# the corpora .claude/tagalog/run.py builds the Tagalog decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports (~270 MB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/tagalog-cache/
+
+# the corpora .claude/irish/run.py builds the Irish decks from — the Wiktionary
+# extract, the Irish Wikipedia dump and the Tatoeba exports (~270 MB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/irish-cache/
+
+# the corpora .claude/hebrew/run.py builds the Hebrew decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports (~220 MB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/hebrew-cache/
+
+# the corpora .claude/cantonese/run.py builds the Cantonese decks from — CC-CEDICT,
+# CC-Canto, HKCanCor (out of the PyCantonese wheel) and the Tatoeba exports (~160 MB) —
+# plus the intermediate files between its stages. The decks it writes ARE committed.
+.claude/cantonese-cache/
+# the corpora .claude/amharic/run.py builds the Amharic decks from — the Wiktionary
+# extract, the Amharic Wikipedia dump and the Tatoeba exports (~130 MB) — plus the
+# intermediate files between its stages. The decks it writes ARE committed.
+.claude/amharic-cache/
+
+# the corpora .claude/norwegian/run.py builds the Norwegian decks from — the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports (~220 MB) — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/norwegian-cache/
+
+# the corpora .claude/finnish/run.py builds the Finnish decks from — the Wiktionary
+# extract (4.7 GB), the OpenSubtitles frequency list and the Tatoeba exports — plus
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/finnish-cache/
+# Working cache for .claude/icelandic/ (Nov 2026, the Icelandic decks): the Wiktionary
+# extract, the OpenSubtitles frequency list and the Tatoeba exports, plus the
+# intermediate files between its stages. The decks it writes ARE committed.
+.claude/icelandic-cache/
+# the corpora .claude/khmer/run.py builds the Khmer decks from -- the Wiktionary
+# extract, the Khmer Wikipedia dump, the Tatoeba exports and the romanisations read
+# off Wiktionary's pages (~160 MB) -- plus the intermediate files between its stages.
+# The decks it writes ARE committed.
+.claude/khmer-cache/
+# the corpora .claude/yoruba/run.py builds the Yoruba decks from — the Wiktionary
+# extract, the Yoruba Wikipedia dump and the Tatoeba exports (~150 MB) — plus the
+# intermediate files between its stages. The decks it writes ARE committed.
+.claude/yoruba-cache/
+
+# the corpora .claude/lao/run.py builds the Lao decks from — the Wiktionary extract,
+# the Lao Wikipedia dump and the Tatoeba exports (~140 MB) — plus the intermediate
+# files between its stages. The decks it writes ARE committed.
+.claude/lao-cache/
+# Working cache for .claude/czech/ (Nov 2026, the Czech decks): the official A1/A2
+# word list as fetched, the Wiktionary extract, the OpenSubtitles frequency list and
+# the Tatoeba exports, plus the stages' intermediate files. The decks it writes ARE committed.
+.claude/czech-cache/
+
+# Working cache for .claude/navajo/ (Nov 2026): the Wiktionary extract, the Navajo
+# Wikipedia dump and the Tatoeba exports the Navajo decks are built from. The decks it
+# writes ARE committed — this is only the working cache behind it.
+.claude/navajo-cache/
+
+# the corpora .claude/mongolian/run.py builds the Mongolian decks from — the Wiktionary
+# extract, the Mongolian Wikipedia dump and the Tatoeba exports (~190 MB) — plus the
+# intermediate files between its stages. The decks it writes ARE committed.
+.claude/mongolian-cache/
+# the corpora .claude/somali/run.py builds the Somali decks from — the Wiktionary
+# extract, the Somali Wikipedia dump and the Tatoeba exports (~140 MB) — plus the
+# intermediate files between its stages. The decks it writes ARE committed.
+.claude/somali-cache/
+
+# the corpora .claude/serbian/run.py builds the Serbian decks from — the Wiktionary extract,
+# the OpenSubtitles frequency list and the Tatoeba exports (~460 MB) — plus the intermediate
+# files between its stages. The decks it writes ARE committed.
+.claude/serbian-cache/
+# the corpora .claude/bulgarian/run.py builds the Bulgarian decks from — the Wiktionary
+# extract, the subtitle frequency list and the Tatoeba exports (~300 MB) — and
+# the intermediate files between its stages. The decks it writes ARE committed.
+.claude/bulgarian-cache/

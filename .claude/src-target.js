@@ -24,18 +24,10 @@ if (!m1 || !m2 || !m3) {
 const SRC_TARGET = +m1[1];
 // the literal is plain JS ({ 1: 9, … }), so evaluate it rather than JSON.parse it
 const SRC_TARGET_BY_DIFFICULTY = new Function("return " + m2[1])();
-// a course collection's own, lower bar, keyed by card-id prefix ("gga-" → 2) — see app.js
+// a course collection's own, lower bar, keyed by card-id prefix — see app.js (empty since Gateway to Global Affairs was removed, 2026-12-03)
 const SRC_TARGET_BY_PREFIX = new Function("return " + m3[1])();
 
-/* COURSE-ONLY COLLECTIONS (Oct 2026, on request): "for all cards you haven't built yet: you only need to use
-   the sources I provided, no outside sources, and there is a lowered minimal source count; this collection
-   is for private study only". The cards of The EU as an External Power from `eep-048` on are built from the
-   course's own slides and set readings, which a card can cite once each, so the bar for them is ONE source
-   rather than the tiered 5-9. The first 53 cards (written before the request) keep the full bar they were
-   written to; this only lowers what a NEW or REPLACED `eep-` card must carry. See
-   docs/eu-external-power-card-plan.md, "Course-only sourcing". */
-/* LIFTED (Oct 2026, on request): the user asked for every thin `eep-` card to be researched out to the full house
-   shape, so `eep-` cards are on the tiered bar again; a `[Course material]` citation still counts as one source. */
+/* (The EU as an External Power, whose course-only bar once lived here, was removed on 2026-12-03.) */
 
 function srcTargetFor(card) {
   const id = card && typeof card.id === "string" ? card.id : "";

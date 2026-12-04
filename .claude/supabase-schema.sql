@@ -1150,3 +1150,149 @@ end $$;
 
 revoke all on function public.bump_collection(text, text) from public;
 grant execute on function public.bump_collection(text, text) to anon, authenticated;
+
+
+-- ============================================================================================
+-- 18) DELETING YOUR OWN ACCOUNT  (run once)
+-- ============================================================================================
+-- Nov 2026, out of the account-page audit: there was no way for a reader to delete their account — the
+-- publishable key cannot touch `auth.users`, so it has to be a function.
+--
+-- IT TAKES THE PASSWORD, for section 12's reason turned round: a session left open on a shared computer
+-- must not be enough to destroy an account, so the caller proves they are its owner again.  It deletes
+-- exactly one row — the caller's own, `auth.uid()` — and never takes an id as an argument.  Every table
+-- that hangs off `auth.users` is `on delete cascade` (profiles, progress, friends, user_decks and what
+-- hangs off those, deck_installs, deck_ratings, review_log); `deck_reports.reporter` and
+-- `feedback.author` are `on delete set null`, so a report or a note outlives its author without naming
+-- them.  The pooled counters (card_stats, game_stats, book_stats, collection_stats) are joined to nobody
+-- and are left as they are.
+--
+-- It answers `true` when the account is gone and `false` when the password is wrong (or nobody is signed
+-- in).  UNTIL THIS BLOCK IS RUN the account page says deleting is not set up yet: the call 404s and
+-- app.js turns that into a sentence (`supaDeleteAccount`).  Needs pgcrypto, which section 12 creates.
+
+create extension if not exists pgcrypto;
+
+create or replace function public.delete_my_account(pw text)
+returns boolean
+language plpgsql
+security definer
+set search_path = public, extensions
+as $$
+declare me uuid := auth.uid();
+begin
+  if me is null then return false; end if;
+  perform 1 from auth.users u
+   where u.id = me
+     and u.encrypted_password is not null
+     and u.encrypted_password = crypt(pw, u.encrypted_password);
+  if not found then return false; end if;
+  delete from auth.users where id = me;
+  return true;
+end $$;
+
+-- only somebody signed in has an account to delete
+revoke all on function public.delete_my_account(text) from public;
+revoke all on function public.delete_my_account(text) from anon;
+grant execute on function public.delete_my_account(text) to authenticated;
+
+
+-- ============================================================================================
+-- 19) LINK-ONLY SHARING  (run once)
+-- ============================================================================================
+-- Nov 2026, out of the audit of card creation and sharing: a deck could be shared with everyone or with
+-- nobody, and "I made this for my study group" had no answer but the public shelf.  A fifth status,
+-- `unlisted`, is a deck that has its page and can be opened, added, updated and rated by anyone who is
+-- given its address, and that is in NO LIST: every listing in app.js asks for `status=eq.published`
+-- (the shared decks page, the home shelf, "more from this author", the admin's count), so nothing has
+-- to change there.
+--
+-- WHAT IT IS NOT: a secret.  The row is readable by whoever asks the REST API for it, exactly as a
+-- published one is — the policies below let `unlisted` through everywhere `published` already goes — so
+-- somebody who queries the table directly, rather than through Folio, can enumerate unlisted decks.  It
+-- keeps a deck off the shelf; it does not hide it from a determined stranger.  A deck that must not be
+-- read by anyone else should not be shared at all (the Studio's "Stop sharing" sets `draft`, which only
+-- its owner can read).
+--
+-- UNTIL THIS BLOCK IS RUN, choosing "Only people with the link" in the Studio is refused by the status
+-- column's own check constraint; app.js turns that into a sentence (`linkOnlyMsg`) and changes nothing.
+--
+-- Five statements, each the existing one with `unlisted` let in beside `published`:
+
+alter table public.user_decks drop constraint if exists user_decks_status_check;
+alter table public.user_decks add constraint user_decks_status_check
+  check (status in ('draft','published','unlisted','hidden','removed'));
+
+drop policy if exists "published decks are public" on public.user_decks;
+create policy "published decks are public"
+  on public.user_decks for select to anon, authenticated
+  using (status in ('published','unlisted') or owner = auth.uid()
+         or exists (select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin'));
+
+drop policy if exists "cards of readable decks" on public.user_cards;
+create policy "cards of readable decks"
+  on public.user_cards for select to anon, authenticated
+  using (exists (
+    select 1 from public.user_decks d
+    where d.id = user_cards.deck_id
+      and (d.owner = auth.uid()
+           or (d.status in ('published','unlisted') and (is_demo or d.price_cents = 0))
+           or exists (select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin'))
+  ));
+
+drop policy if exists "gloss of readable decks" on public.user_gloss;
+create policy "gloss of readable decks"
+  on public.user_gloss for select to anon, authenticated
+  using (exists (select 1 from public.user_decks d where d.id = user_gloss.deck_id
+                   and (d.status in ('published','unlisted') or d.owner = auth.uid())));
+
+drop policy if exists "ratings of readable decks" on public.deck_ratings;
+create policy "ratings of readable decks"
+  on public.deck_ratings for select to anon, authenticated
+  using (exists (select 1 from public.user_decks d where d.id = deck_ratings.deck_id
+                   and (d.status in ('published','unlisted') or d.owner = auth.uid())));
+
+drop policy if exists "rate as yourself" on public.deck_ratings;
+create policy "rate as yourself"
+  on public.deck_ratings for insert to authenticated
+  with check (user_id = auth.uid()
+              and exists (select 1 from public.user_decks d
+                            where d.id = deck_ratings.deck_id and d.status in ('published','unlisted') and d.owner <> auth.uid()));
+
+-- ============================================================================================
+-- 20) HOW MANY TIMES A LIBRARY BOOK HAS BEEN OPENED  (run once)
+-- ============================================================================================
+-- Nov 2026, on request: "Library texts should also be sortable by popularity (how many times users have
+-- opened them)" and then, of the first build, which ordered by section 16's `reads`: "Popularity should
+-- count openings instead of readers."  So `book_stats` gains a second counter beside the first.  They
+-- answer different questions and both are kept: `reads` is how many PEOPLE have read a book (once each,
+-- after a minute with it open, recorded in the reader's own progress so a second device does not count
+-- again); `opens` is how often it is reached for.
+--
+-- AN OPENING IS THROTTLED BY THE CLIENT, at most once an hour per book per device (`bookOpenCount` in
+-- app.js), so a reload or a re-render is not an opening and coming back tomorrow is.  The server adds
+-- one and can do nothing else; as with section 16 there is no per-reader row, so nothing here can say
+-- who opened what, and a hostile caller can inflate a count and learn nothing.
+--
+-- UNTIL THIS BLOCK IS RUN the site is unaffected: the select of `opens` is refused, `_bookOpensOff`
+-- latches, the Popularity order falls back to `reads` and says so in a sentence under the sort control.
+
+alter table public.book_stats add column if not exists opens int not null default 0;
+
+create or replace function public.bump_book_open(b text)
+returns void
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+  if coalesce(b, '') !~ '^[a-z0-9][a-z0-9-]{1,48}$' then return; end if;
+  insert into public.book_stats as t (book, opens, updated_at)
+  values (b, 1, now())
+  on conflict (book) do update
+    set opens = t.opens + 1,
+        updated_at = now();
+end $$;
+
+revoke all on function public.bump_book_open(text) from public;
+grant execute on function public.bump_book_open(text) to anon, authenticated;

@@ -311,6 +311,9 @@ Composed on request from six rounds of mockups (`docs/mockups/home-redesigns/`, 
 reading from "Tabular", the This week box and the active-deck rows from "Keys". What it changed in
 `PAGES.home`, and the rules that came with it:
 
+- **The banner's colours are per theme** (Nov 2026, on request): Folio's deep indigo, and in every other theme a deep
+  tone of that theme's own hue with a darker night pair — the `--sky*` tokens set per `body[data-theme]` in
+  styles.css, after the indigo; New stays a light blue, Learning a rose and Review a green in all of them.
 - **The banner** (`.banner.rv-banner`) counts the three piles with an **estimate beside them**:
   `reviewEstimateMs(ids)` sums, per card, the reader's own median seconds in that card's collection
   (`paceTable()`, read off the last `PACE_ROWS` rows of `S.revlog`; `PACE_DEFAULT_S` where there is no
@@ -338,7 +341,7 @@ reading from "Tabular", the This week box and the active-deck rows from "Keys". 
   grid at every width (a flex row wrapped at desktop and looked broken), drawing **the current week
   only, at every width** (Oct 2026, on request), with its **chest cell at the end**
   (`streakChestProgress`, `STREAK_CHEST_EVERY`): one row of count, week, then Longest over the note at
-  the right from 768px up; a phone, and a phone on its side (641–767px), keeps its two-row layout (on request). The Account page's streak box went with it (on request).
+  the right from 641px up — every tablet has the desktop's ribbon since Nov 2026, on request (641–767px kept the phone's two rows until then); a phone (≤640px) keeps its two-row layout (on request). The Account page's streak box went with it (on request).
   **The note is capped at 32ch so it wraps** (Oct 2026, on request, with a tablet screenshot): an `auto` grid
   column is sized to its content's one-line width before the flexible week column gets anything, so the
   sentence took ~315px off the top at every width and the chest spilt across it on a tablet. **Today's cell is
@@ -347,6 +350,13 @@ reading from "Tabular", the This week box and the active-deck rows from "Keys". 
   the week is a rail** (Oct 2026, on request): the "X days for a chest" note is hidden, `.sr-of` ("X of 7",
   counted from the same cells) leads the second row, and the seven squares are the minigame rail's dashes
   stretched to the chest at the right; today's slot to keep is a half-lit dash. Markup is one at every width.
+- **The week ahead** (`rvWeekHTML`, Nov 2026): seven tiles, today's banner count then `dueForecast`'s next six days. It
+  stood at the foot of the daily-study banner and was moved (Nov 2026, on request) to a full-width card of its own
+  between the Today / This week figures and the minigames (`.rv-week`, `repeat(7, 1fr)`; on a phone `order:2` puts it
+  after the week box). `refreshReviewBanner` redraws it with the banner, so its Today never disagrees with the title.
+- **A navigation into Home shows the boot placard** (Nov 2026, on request): `PAGES.home` puts up "Loading your decks…"
+  when `_renderFrom` (the page `render()` drew before) is another page, yields a frame, then builds the page with
+  `renderInPlace()`; `.home-nav-loading` fades in after 90 ms so a quick build never flashes it.
 - **"Your collections"** is a header row (`.rv-sec-h`) with the legend and the **"+ Add decks" link**;
   it never counts cards (on request). Each row is tinted by its own progress: the `.dk-prog .track` is
   absolutely positioned under the row and is `pointer-events:none` — it sat over the drag grip and
@@ -356,9 +366,17 @@ reading from "Tabular", the This week box and the active-deck rows from "Keys". 
   real `border-left` for the accent (the tests read the bar's colour, an inset shadow is invisible to
   them).
 - **Continue reading** (`homeReadingHTML`, from `S.reading[id].at` — `+r.at || 0`, since `| 0` wraps a
-  millisecond stamp; a reader who has never opened a book gets **Suggested reading** instead, `homeSuggestedHTML`: a random book of
-  the shelf and a random passage filled at idle, Oct 2026) and **This week** (`homeWeekHTML`, from `S.reviewLog`; its contents centred, its
+  millisecond stamp; a reader who has never opened a book gets **Suggested reading** instead, `homeSuggestedHTML`: since Nov 2026
+  the day's row of `HOME_EXCERPTS` — one famous passage per book, copied verbatim from the shipped edition with its
+  chapter `n` and paragraph index `p`, drawn whole with the title (no fetch) and opening `#book/<id>/<n>/<p>`, which
+  scrolls to and briefly marks that paragraph; a re-imported book needs its row's `p` re-checked) and **This week** (`homeWeekHTML`, from `S.reviewLog`; its contents centred, its
   title not, on request).
+- **Tablet and desktop, design D3 (2026-11-13, on request; `docs/mockups/home-week-placement/`)**: from 641px the Today /
+  This week figures are `homeWeekHTML(true)` — `.home-trio`, three cells (Today, the last seven days' bars, the week's totals)
+  between the collections and the minigames, as the phone's single box already stands; the single box under the games is the
+  phone's alone. Its slot beside Suggested reading is the **Term of the day** (`homeTermHTML`, `homeTermPick`): `dayPick`
+  over the curated glossary terms with a picture (all terms with a text if none), filled when `glossExtra` lands, opening the
+  term's popup; hidden on a phone.
 - **Nothing dated at the top left** (on request): the version line lives in the page's foot with the
   About and Changelog links, centred on a phone. The tagline under the logo is hidden on a phone.
 
@@ -366,3 +384,19 @@ Guarded by `test-layout.js`, `test-minigames.js`, `test-review-decks.js`, `test-
 `test-a11y.js` (the banner carries a solid `background-color` under its gradient, which is what the
 contrast sweep reads).
 
+
+
+## On this day (2026-11-15, on request)
+
+`homeOnThisDayHTML` draws a full-width box under `.home-two` listing EVERY card (up to three until 2026-12-03) whose effective `timeline`
+field (`cardTimelineField`) names TODAY's month and day — an event's `at` ("happened"), a period's `from` ("began")
+or `to` ("ended"). Only a date written to the day counts, so a year-only card is never put on a day it does not
+claim; the date is the one the card states (a date before 1582 is the sources' Julian one). Pool:
+`availableCardIdSet`; the reader's studied cards are preferred, then shown oldest first. On a day no card claims
+(about 43 of 366 at the time of writing) the box is not drawn. Its link opens `#timeline/day-MM-DD`
+(`PAGES.timeline`), every card on that calendar day. A row opens the card's glossary term in its popup
+(`cardTimelineTermKey` → `openGlossWin`, as a card timeline's neighbour does; 2026-12-03, on request); where the answer
+names no term, the card's heavy `wiki` title is tried as a glossary key on the click (`ensureCardExtra` first —
+Social War, Perseus, Theodora), and the card itself opens only when neither finds one (47 dated cards at
+2026-12-03, mostly `pea-`, `eep-` and `gga-`, have no term at all — e.g. `pea-076`, 3 December); each card's own timeline section links to its collection's
+`#timeline/<collection id>`.

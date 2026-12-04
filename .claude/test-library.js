@@ -41,6 +41,10 @@ const check = (label, ok, detail) => {
 
 const PHONE = { width: 390, height: 844 };
 const DESK = { width: 1280, height: 900 };
+/* THE TIMELINE SHELF AT ITS WIDEST (Nov 2026). From 1100px the Library page is the Reading room, a
+   different page with a suite of its own (test-library-room.js); the banners this file's section 2 reads
+   are the page below that width, two to a row from 1025px. */
+const SHELF = { width: 1080, height: 900 };
 
 /* Read the SHIPPED book files and look for Wikisource's own stylesheet in them. Done in Node, over
    every chapter of every book, rather than in the page over whichever chapter happens to be open —
@@ -1023,6 +1027,60 @@ function chronicleChecks() {
   return o;
 }
 
+/* THE CHRONICLE OF NOVGOROD (Nov 2026) — Michell and Forbes's 1914 translation, read off the Internet
+   Archive's ABBYY export, every footnote mark read off the page images. Its faults are the silent kind too:
+   a year head out of its run, a mark that resolves to nothing, a quotation mark the engine set twice, an
+   italic word it broke (Knyaz, Posadnik-ship, Nemtsy, Igumen), a pencil stroke read as letters. */
+function novgorodChecks() {
+  const f = path.join(ROOT, "books", "novgorod-chronicle.js");
+  if (!fs.existsSync(f)) return null;
+  global.window = {};
+  delete require.cache[require.resolve(f)];
+  require(f);
+  const b = (global.window.FOLIO_BOOKS_IN || []).find((x) => x.id === "novgorod-chronicle");
+  if (!b) return null;
+  const ch = b.chapters;
+  const all = ch.map((c) => c.html + " " + (c.notes || []).join(" ")).join("\n");
+  const o = { n: ch.length, titles: ch.map((c) => c.t), heads: 0, order: [], dead: 0, unref: 0, notes: 0, bal: [],
+    damaged: [], missing: [], intro: b.intro || "" };
+  let prev = 0;
+  const rerun = ["1356", "1432", "1446"];   // printed twice — see headRuns in the importer
+  ch.forEach((c) => {
+    for (const m of c.html.matchAll(/<p>\[?A\.D\. (\d{4})\./g)) {
+      o.heads++;
+      const y = +m[1];
+      if (y < prev && !(y === 1355 && prev === 1356)) o.order.push(prev + "→" + y);
+      if (y === prev && !rerun.includes(String(y)) && y !== 1016 && y !== 1355) o.order.push("twice " + y);
+      prev = y;
+    }
+    const ns = c.notes || [];
+    o.notes += ns.length;
+    const ms = [...c.html.matchAll(/data-fn="(\d+)"/g)].map((x) => +x[1]);
+    ms.forEach((n) => { if (n < 1 || n > ns.length) o.dead++; });
+    ns.forEach((_, k) => { if (!ms.includes(k + 1)) o.unref++; });
+    ["p", "sup"].forEach((t) => {
+      const open = (c.html.match(new RegExp("<" + t + "\\b", "g")) || []).length;
+      const shut = (c.html.match(new RegExp("</" + t + ">", "g")) || []).length;
+      if (open !== shut) o.bal.push(c.t + " " + t + " " + open + "/" + shut);
+    });
+  });
+  [[/⟦|[|^{}\\■®•]/, "a mark placeholder or a speck"],
+   [/‘‘|’’|””|““|“\s/, "a doubled or stranded quotation mark"],
+   [/[A-Za-z]- [a-z]/, "a line-end hyphen left in"],
+   [/\bK(?:iiyaz|iyaz|ttyaz|tiyaz|nvaz)\b|Posadnik-s(?!hip)|\bNemisy\b|\bIgmnen|\bloan\b|Metropohtan|\bhfe\b|tliey/, "an italic or li/h misreading"],
+   [/A\.M\. 7708|A\.D\. nil|corpses in the mN/, "a misread head or a struck-through line"]]
+    .forEach(([rx, why]) => { if (rx.test(all)) o.damaged.push(why); });
+  [["A.D. 1200. A.M. 6708.", "the printer's misnumbered year, corrected"],
+   ["corpses in the market-place, corpses in the street", "a line struck through in pencil"],
+   ["the Holy Archistrategos Mikhail protect", "italics run together"],
+   ["Bezmezdniki = ἀνάργυροι", "the Greek of a note, retyped"],
+   ["One sazhen = 1⅙ fathom.", "a fraction in a note"],
+   ["[A.D. 1471. A.M. 6979.", "the editors' record of 1471"],
+   ["in the next, amen.”", "the last words of the annals"]]
+    .forEach(([s, why]) => { if (!all.includes(s)) o.missing.push(why); });
+  return o;
+}
+
 
 /* STRABO'S GEOGRAPHY, read off the two files that shipped. Its reader is the chaptered TEI reader's
    section path (teiBookSections in fetch-book.js), which no other book takes, so this sweep stands in
@@ -1275,24 +1333,24 @@ function aeneidChecks() {
   let bookHref = "";
   {
     asked.length = 0;
-    const page = await browser.newPage({ viewport: DESK });
+    const page = await browser.newPage({ viewport: SHELF });
     await watch(page);
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(1200);
     check("no book text is fetched on boot", !asked.some((u) => u.startsWith("/books/")), asked.filter((u) => u.startsWith("/books/")).join(","));
-    /* THE ONE DELIBERATE EXCEPTION: the Home page's Suggested reading box (a reader who has never opened a book)
-       shows a random passage, which needs its book's text. It is fetched when the box is SEEN, never on boot: the
-       box sits below the fold at this size, so the boot above asked for nothing; scrolling it into view asks for
-       exactly the one book it names, and the passage appears. */
+    /* THE HOME PAGE'S SUGGESTED READING BOX (a reader who has never opened a book) shows a passage — and since
+       Nov 2026 it is the day's row of HOME_EXCERPTS, drawn WITH the title and author, so even scrolling the box
+       into view fetches no book text. Its passage carries the paragraph it opens (data-p). */
     {
       const sug = await page.evaluate(() => { const b = document.querySelector("#b-reading[data-suggest]"); return b ? b.dataset.book : ""; });
       check("...the home page shows a Suggested reading box for a reader who has opened no book", !!sug, sug);
       if (sug) {
+        const pas = await page.evaluate(() => { const n = document.querySelector("#b-reading .hb-next"); return n ? { len: n.querySelector(".hb-next-p").textContent.length, n: n.dataset.n, p: n.dataset.p } : null; });
+        check("...its passage is drawn with the title and author, addressed to a paragraph", !!pas && pas.len > 40 && pas.n != null && /^\d+$/.test(pas.p || ""), JSON.stringify(pas));
         await page.evaluate(() => document.querySelector("#b-reading").scrollIntoView({ block: "center" }));
-        await page.waitForSelector("#b-reading .hb-next", { timeout: 8000 }).catch(() => {});
+        await page.waitForTimeout(1200);
         const got = asked.filter((u) => u.startsWith("/books/"));
-        check("...scrolling the box into view fetches that one book, and its passage appears",
-          got.length === 1 && got[0] === "/books/" + sug + ".js" && !!(await page.$("#b-reading .hb-next")), got.join(","));
+        check("...and scrolling the box into view fetches no book text", got.length === 0, got.join(","));
       }
       asked.length = 0;   // the suggested book is accounted for; what follows is judged on its own
     }
@@ -1512,11 +1570,11 @@ function aeneidChecks() {
        narrowed shelf reads as a library of one; unfiltered it says the one, "41 of 41" being a sum nobody
        asked for; and it comes back when the box is cleared. */
     check("the shelf says how many books it holds",
-      new RegExp("^" + search.all + " books?$").test(search.count0.trim()), search.count0 + " vs " + search.all + " tiles");
+      new RegExp("^" + search.all + " texts?$").test(search.count0.trim()), search.count0 + " vs " + search.all + " tiles");
     check("...and how many the filter is showing, of how many",
-      new RegExp("^1 of " + search.all + " books$").test(search.count1.trim()), search.count1);
+      new RegExp("^1 of " + search.all + " texts$").test(search.count1.trim()), search.count1);
     check("...saying nothing matched rather than a bare zero",
-      /^0 of \d+ books$/.test(search.countNone.trim()), search.countNone);
+      /^0 of \d+ texts$/.test(search.countNone.trim()), search.countNone);
     check("...and it goes back when the search is cleared", search.count2 === search.count0, search.count2);
     // a banner the SEARCH painted must still be a book you can open — the hold sheet is wired per element
     const afterFilter = await page.evaluate(async () => {
@@ -1875,8 +1933,11 @@ function aeneidChecks() {
          use and 1,023 of the hymns are plain text; a reader that stops recognising one returns those
          hymns as a single unnumbered block, which throws nothing, shortens nothing and looks like a
          hymn. Only the count moves. */
-      check("[rigveda] 10,503 verses of Griffith and 10,542 of the Sanskrit",
-        rv.enV === 10503 && rv.saV === 10542, `en ${rv.enV} sa ${rv.saV}`);
+      /* 10,504 since the Library audit of Nov 2026: 8.93's stanza 29 had its numeral read as "2§" and
+         .claude/book-emend.json restores it, so that hymn now pairs too (the three figures below moved
+         with it: 103 of 103, 1,003, and twenty-five by name). */
+      check("[rigveda] 10,504 verses of Griffith and 10,542 of the Sanskrit",
+        rv.enV === 10504 && rv.saV === 10542, `en ${rv.enV} sa ${rv.saV}`);
       check("...not one hymn without verse numbers", !rv.empty.length,
         JSON.stringify(rv.empty.slice(0, 6)));
       check("...every hymn's verses ascending, with no duplicate, on both sides",
@@ -1891,17 +1952,18 @@ function aeneidChecks() {
          beside hymns that are not theirs — with both columns complete, every mandala the right length
          and nothing thrown. Mandala 8's own pairing rate is what sees it: 102 of its 103 hymns pair
          exactly under the right map, and a handful would under the wrong one. */
-      check("[rigveda] mandala 8 pairs on 102 of its 103 hymns — the Valakhilya map holds",
-        rv.m8 === 103 && rv.m8pairs === 102, `${rv.m8pairs} of ${rv.m8}`);
-      check("[rigveda] 1,002 of the 1,028 hymns pair on every verse number",
-        rv.pairs === 1002, String(rv.pairs));
+      check("[rigveda] mandala 8 pairs on all 103 of its hymns — the Valakhilya map holds",
+        rv.m8 === 103 && rv.m8pairs === 103, `${rv.m8pairs} of ${rv.m8}`);
+      check("[rigveda] 1,003 of the 1,028 hymns pair on every verse number",
+        rv.pairs === 1003, String(rv.pairs));
       /* AND THE 26 THAT DO NOT ARE ASSERTED BY NAME, which is what tells a documented divergence from
          a hymn the extractor has just started losing: six are the metre whose half-verses the two
          traditions count differently, three are the passages Griffith put into Latin and this
-         transcription dropped, and seventeen are a single lost numeral apiece. */
-      check("...and the twenty-six that do not are the known twenty-six",
+         transcription dropped, and sixteen are a single lost numeral apiece (seventeen until the audit
+         of Nov 2026 restored 8.93's). */
+      check("...and the twenty-five that do not are the known twenty-five",
         rv.unpaired.join(" ") === "1.65 1.66 1.67 1.68 1.69 1.70 1.91 1.95 1.105 1.116 1.117 " +
-          "1.128 1.174 1.179 5.44 5.55 8.93 9.7 9.73 9.89 10.42 10.48 10.61 10.86 10.97 10.132",
+          "1.128 1.174 1.179 5.44 5.55 9.7 9.73 9.89 10.42 10.48 10.61 10.86 10.97 10.132",
         rv.unpaired.join(" "));
 
       /* SAYANA'S COMMENTARY IS ON EVERY SANSKRIT PAGE at ten times the length of the text. A leak
@@ -2061,8 +2123,10 @@ function aeneidChecks() {
          in the source verbatim, with no tag near it. Asserted as exactly one so that a regression in the
          space rule (which would return 13) fails here, and so that the survivor cannot later be read as
          that rule having broken. */
-      check("[aeneid] no words welded by a stripped tag, bar the source's own 'the.dead'",
-        ae.welds.length === 1 && /the\.dead/.test(ae.welds[0]), JSON.stringify(ae.welds.slice(0, 5)));
+      /* …and since the Library audit of Nov 2026 that one is an emendation (.claude/book-emend.json, "the dead
+         employ"), so the count is none. */
+      check("[aeneid] no words welded by a stripped tag (the source's own 'the.dead' is emended)",
+        ae.welds.length === 0, JSON.stringify(ae.welds.slice(0, 5)));
       check("[aeneid] no <choice> printing both of its readings", !ae.doubled.length, JSON.stringify(ae.doubled));
     } else {
       check("[aeneid] both halves of the book are on disk", false, "missing books/virgil-aeneid*.js");
@@ -2202,6 +2266,24 @@ function aeneidChecks() {
         /Cross/.test(rpc.intro) && /misprints/.test(rpc.intro) && /not included/.test(rpc.intro), String(rpc.intro.length));
     } else {
       check("[primary-chronicle] the book is on disk", false, "missing books/russian-primary-chronicle.js");
+    }
+
+    /* THE CHRONICLE OF NOVGOROD — see novgorodChecks above. */
+    const nov = novgorodChecks();
+    if (nov) {
+      check("[novgorod-chronicle] ten spans of years and the Appendix", nov.n === 11 && nov.titles[0] === "1016–1149" &&
+        nov.titles[9] === "1471" && /^Appendix/.test(nov.titles[10]), nov.titles.join(", "));
+      check("[novgorod-chronicle] the year heads run in order, the printed repeats aside", nov.heads > 420 && nov.order.length === 0,
+        nov.heads + " heads; " + nov.order.join("; "));
+      check("[novgorod-chronicle] 663 notes, every marker resolves and every note is cited",
+        nov.notes === 663 && nov.dead === 0 && nov.unref === 0, nov.notes + " notes, " + nov.dead + " dead, " + nov.unref + " unref");
+      check("[novgorod-chronicle] every tag is closed", nov.bal.length === 0, nov.bal.join("; "));
+      check("[novgorod-chronicle] none of the OCR's faults survives", nov.damaged.length === 0, nov.damaged.join("; "));
+      check("[novgorod-chronicle] every string the OCR had wrong is repaired", nov.missing.length === 0, nov.missing.join("; "));
+      check("[novgorod-chronicle] the front matter names Shakhmatov, the misprint and what is left out",
+        /Shakhmatov/.test(nov.intro) && /7708/.test(nov.intro) && /not included/.test(nov.intro), String(nov.intro.length));
+    } else {
+      check("[novgorod-chronicle] the book is on disk", false, "missing books/novgorod-chronicle.js");
     }
 
     /* STRABO'S GEOGRAPHY — see straboChecks above for what each of these can see. */
@@ -2703,10 +2785,11 @@ function aeneidChecks() {
     // back to the shelf
     await page.evaluate(() => document.querySelector("#bkBack").click());
     await page.waitForTimeout(600);
-    const backToShelf = await page.evaluate(() => ({ hash: location.hash, tiles: document.querySelectorAll(".book-tile").length }));
+    // this page is 1280 wide, so the shelf it returns to is the Reading room's rows
+    const backToShelf = await page.evaluate(() => ({ hash: location.hash, tiles: document.querySelectorAll(".book-tile, .lr-row").length }));
     check("the back link returns to the shelf", /library/.test(backToShelf.hash) && backToShelf.tiles > 0, JSON.stringify(backToShelf));
 
-    const resumed = await page.evaluate(() => (document.querySelector(".bk-tile-resume") || {}).textContent || "");
+    const resumed = await page.evaluate(() => (document.querySelector('.bk-tile-resume, .lr-row[data-book="seneca-letters"] .lb-st-on') || {}).textContent || "");
     check("...and the tile now says where the reader got to", /letter\s+40/i.test(resumed), resumed);
     await page.close();
   }

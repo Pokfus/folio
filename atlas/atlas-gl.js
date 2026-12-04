@@ -399,6 +399,7 @@
     uniform mat3 uRot; uniform vec2 uCenter, uSize; uniform float uRadius;
     uniform float uWidth[8];         // device px, per kind: coast, border, river, lake shore, soft, admin-1
     uniform float uAdmin1;           // 1 = draw admin-1 arcs
+    uniform vec4 uA1Box; uniform float uA1BoxOn;   // a window's admin-1 box (2026-11-18): lon0, lat0, lon1, lat1 in degrees — admin-1 arcs outside it are not drawn, inside it they are drawn in a past year too
     uniform float uBorders;          // 1 = draw the present-day borders and admin-1 lines (0 in a year before the present, Phase 2a)
     uniform float uIdPad;            // device px added to every line's reach in an ID pass (a river is picked within 8 CSS px, Phase 1c)
     flat out vec2 vA; flat out vec2 vB; flat out float vHw; flat out float vKind; flat out float vFlags; flat out float vArc; flat out vec2 vZ;
@@ -421,7 +422,8 @@
       vec2 p = k == 0 ? base - nrm * 2.0 * hw : k == 1 ? base + nrm * 2.0 * hw : base + dir * 2.0 * Lt;
       if (pa.z < -0.01 && pb.z < -0.01) p = vec2(-1.0e5);  // wholly behind the horizon: off screen, nothing rasterised
       if (kind > 4.5 && kind < 5.5 && uAdmin1 < 0.5) p = vec2(-1.0e5);   // admin-1 below its zoom threshold: not drawn
-      if (uBorders < 0.5 && ((kind > 0.5 && kind < 1.5) || (kind > 4.5 && kind < 5.5))) p = vec2(-1.0e5);   // a present-day line in a past year
+      if (kind > 4.5 && kind < 5.5 && uA1BoxOn > 0.5) { float lon = degrees(atan(A.y, A.x)), lat = degrees(asin(clamp(A.z, -1.0, 1.0))); if (lon < uA1Box.x || lon > uA1Box.z || lat < uA1Box.y || lat > uA1Box.w) p = vec2(-1.0e5); }
+      if (uBorders < 0.5 && ((kind > 0.5 && kind < 1.5) || (kind > 4.5 && kind < 5.5 && uA1BoxOn < 0.5))) p = vec2(-1.0e5);   // a present-day line in a past year (a box's admin-1 lines excepted)
       gl_Position = vec4(p.x / uSize.x * 2.0 - 1.0, 1.0 - p.y / uSize.y * 2.0, 0.0, 1.0);
       vA = sa; vB = sb; vHw = w * 0.5; vKind = kind; vFlags = flags; vArc = floor(tag / 64.0); vZ = vec2(pa.z, pb.z);
     }`;
@@ -527,6 +529,8 @@
        coast edges are also stroked in the fill colour, as wide as the resident level's tolerance, so the fill never stops short
        of the finer coast. A contested face is hatched in its two claimants' colours. */
     const hist = { segs: {}, meshes: new Map(), styleTex: null, styleN: 0, arcTex: null, arcN: 0 };
+    // the lazy admin-1 slot (2026-11-14; docs/atlas-v2-admin1-layer.md §3.2): admin1.bin's faces, in history.bin's mesh form, with their own style and arc tables — drawn by the history's own passes
+    const adm1 = { segs: {}, meshes: new Map(), styleTex: null, styleN: 0, arcTex: null, arcN: 0, refTex: null };   // refTex (step 3): 255 for the slot's references to the core's international border, drawn for the page's Personal Atlas
     const lines = { fbo: null, tex: null, rb: null, w: 0, h: 0, key: "", on: true, reused: 0, rendered: 0 }; let dataGen = 0;   // the cached line layer; dataGen bumps on every upload that could change it
     const still = { fbo: null, tex: null, rb: null, scratch: null, scratchTex: null, scratchRb: null, w: 0, h: 0, key: "", lastKey: "", on: true, reused: 0, rendered: 0 };   // the still cache: the base while the view does not move
     const cover = { fbo: null, tex: null, none: null, w: 0, h: 0, on: true };   // the presences' cover for the empty-land darkening (FS_DIM): an R8 target at the canvas's size, made on first use; `none` a 1 × 1 zero texture bound when no presence is on screen
@@ -815,6 +819,7 @@
       for (let i = 0; i < 8; i++) { colors[3 * i] = C[i][0]; colors[3 * i + 1] = C[i][1]; colors[3 * i + 2] = C[i][2]; }
       gl.uniform3fv(P.u.uColor, colors);
       gl.uniform1f(P.u.uAdmin1, view.admin1 ? 1 : 0);
+      const a1b = view.admin1Box; gl.uniform1f(P.u.uA1BoxOn, a1b ? 1 : 0); if (a1b) gl.uniform4f(P.u.uA1Box, a1b[0], a1b[1], a1b[2], a1b[3]);
       const masked = !flat && !idPass && personal && view.landDim > 0;
       if (masked) { gl.activeTexture(gl.TEXTURE4); gl.bindTexture(gl.TEXTURE_2D, maskTex); gl.uniform1i(P.u.uMask, 4); gl.activeTexture(gl.TEXTURE0); }
       gl.uniform1f(P.u.uMaskOn, masked ? 1 : 0);
@@ -928,25 +933,29 @@
       return { range: range.subarray(2 * b * count, 2 * n * count), cap: cap.subarray(4 * b * count, 4 * n * count) };
     }
     /* ---- Phase 2a: the historical fills, their coast stroke at the tile zooms, the hatch, the borders ---- */
-    function histMeshFor(face, level) {
-      for (let l = Math.min(level, 2); l >= 0; l--) { const m = hist.meshes.get(face + ":" + l); if (m && m.gpu) return m; }
-      for (let l = level + 1; l <= 2; l++) { const m = hist.meshes.get(face + ":" + l); if (m && m.gpu) return m; }
+    function histMeshFor(face, level, slot) {
+      const meshes = (slot || hist).meshes;
+      for (let l = Math.min(level, 2); l >= 0; l--) { const m = meshes.get(face + ":" + l); if (m && m.gpu) return m; }
+      for (let l = level + 1; l <= 2; l++) { const m = meshes.get(face + ":" + l); if (m && m.gpu) return m; }
       return null;
     }
-    function drawHistoryFills(view, idPass, R, useStencil) {
-      const hv = view.history; if (!hv || !hv.faces || !hv.faces.length || !hist.styleTex) { stats.historyTriangles = 0; stats.historyFaces = 0; return; }
+    function drawHistoryFills(view, idPass, R, useStencil, slot, hvIn) {   // slot/hvIn: the admin-1 slot and its draw list (view.admin1Layer); the history's by default
+      const S = slot || hist, A1 = S === adm1;
+      const hv = A1 ? hvIn : view.history; if (!hv || !hv.faces || !hv.faces.length || !S.styleTex) { if (!A1) { stats.historyTriangles = 0; stats.historyFaces = 0; } return; }
+      if (A1 && idPass) return;   // the admin-1 slot is never picked (a window has no taps on it; on the page a tap on a state's name opens it, the land under it is the core's)
+      if (A1 && hv.fillFaces && !hv.fillFaces.length) { stats.admin1Triangles = 0; stats.admin1Faces = 0; return; }   // the page's Map and Full (step 3): lines only, no fill pass at all
       if (idPass && pickOpts && pickOpts.layer === "presence") return;   // 2c: a presence-only ID pass
       const P = prog.face; common(P, view, R);
       gl.uniform1f(P.u.uIdPass, idPass ? 1 : 0); gl.uniform1f(P.u.uIdOffset, idPass ? HIST_FACE_BASE : 0); gl.uniform1f(P.u.uUseFlat, 0);
-      gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, hist.styleTex); gl.uniform1i(P.u.uStyle, 0);
+      gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, S.styleTex); gl.uniform1i(P.u.uStyle, 0);
       // only where the land fills wrote the LAND bit: the fill is masked by the land, whatever level drew it. With the darkening on (hv.dim, a past year on the Atlas
       // page), a fill that is not fading out also marks the HIST bit — the cover the darkening pass leaves alone (a fading fill is last year's: its land darkens at once)
       const mark = useStencil && !idPass && hv.dim > 0;
       if (useStencil) { gl.stencilFunc(gl.EQUAL, ST_LAND | (mark ? ST_HIST : 0), ST_LAND); gl.stencilOp(gl.KEEP, gl.KEEP, mark ? gl.REPLACE : gl.KEEP); gl.stencilMask(0); }
       let tris = 0, drawn = 0, marking = false;
       const strokes = [];
-      for (const f of hv.faces) {
-        const m = histMeshFor(f.face, view.historyLevel != null ? view.historyLevel : view.level); if (!m) continue;   // one level coarser during a gesture at stage ≥ 1 (atlas.js)
+      for (const f of (A1 && hv.fillFaces) || hv.faces) {
+        const m = histMeshFor(f.face, A1 ? view.level : view.historyLevel != null ? view.historyLevel : view.level, S); if (!m) continue;   // one level coarser during a gesture at stage ≥ 1 (atlas.js)
         if (mark && marking !== !f.fading) { marking = !f.fading; gl.stencilMask(marking ? ST_HIST : 0); }
         gl.uniform1f(P.u.uHatch, f.hatch ? 1 : 0); if (f.hatch) gl.uniform3f(P.u.uHatchB, f.hatch[0], f.hatch[1], f.hatch[2]);
         gl.bindVertexArray(m.gpu.vao); gl.drawElements(gl.TRIANGLES, m.gpu.count, m.gpu.u16 ? gl.UNSIGNED_SHORT : gl.UNSIGNED_INT, 0); stats.draws++;
@@ -971,7 +980,7 @@
         if (colorOff) { gl.colorMask(true, true, true, true); if (mark) { gl.stencilMask(0); gl.stencilOp(gl.KEEP, gl.KEEP, gl.KEEP); } }
       }
       if (useStencil) { gl.stencilFunc(gl.ALWAYS, 0, 0xff); gl.stencilMask(0xff); }
-      stats.historyTriangles = tris; stats.historyFaces = drawn;
+      if (A1) { stats.admin1Triangles = tris; stats.admin1Faces = drawn; } else { stats.historyTriangles = tris; stats.historyFaces = drawn; }
     }
     /* the empty-land darkening of a past year (2026-10-18; FS_DIM above): after the states' fills, before the presences' stipple and the lines. `target` is the framebuffer the
        frame draws into (null, or the still cache's scratch), to come back to after the cover target. Only on the Atlas page (atlas.js sets hv.dim; a hub never does). */
@@ -1062,16 +1071,23 @@
     }
     // the borders of the faces on screen (2b): each face's mesh carries its border segments at its level, tagged with the arc index
     // so the arc table still fades them; a border shared by two faces on screen is drawn twice, in one place
-    function drawHistoryBorders(view, R) {
-      const hv = view.history; stats.historySegments = 0;
-      if (!hv || !hv.faces || !hv.faces.length || !hist.arcTex) return;
+    function drawHistoryBorders(view, R, slot, hvIn) {   // slot/hvIn as drawHistoryFills; the admin-1 slot's inner lines take the core's admin-1 line (palette.admin1, its width)
+      const S = slot || hist, A1 = S === adm1;
+      const hv = A1 ? hvIn : view.history; if (A1) stats.admin1Segments = 0; else stats.historySegments = 0;
+      if (!hv || !hv.faces || !hv.faces.length || !S.arcTex) return;
       const P = prog.arc; arcUniforms(P, view, R, false, 0);
-      gl.activeTexture(gl.TEXTURE3); gl.bindTexture(gl.TEXTURE_2D, hist.arcTex); gl.uniform1i(P.u.uArcTab, 3); gl.uniform1f(P.u.uArcTabOn, 1);
+      // the slot's passes: its own inner lines in the core's admin-1 line (while the Provinces lines are on), then — the page's Personal Atlas (step 3) — its references to
+      // the international border in the border ink, so a discovered state's edge is drawn exactly as far as the state reaches
+      const passes = A1 ? [view.admin1 ? [S.arcTex, palette.admin1, widths[5]] : null, hv.refs && S.refTex ? [S.refTex, palette.border, widths[1]] : null].filter(Boolean) : [[S.arcTex, null, 0]];
       gl.bindVertexArray(emptyVao);
-      for (const f of hv.faces) {
-        const m = histMeshFor(f.face, view.historyLevel != null ? view.historyLevel : view.level); if (!m || !m.gpu.border) continue;
-        gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, m.gpu.border.tex); gl.uniform1i(P.u.uSeg, 1);
-        gl.drawArrays(gl.TRIANGLES, 0, m.gpu.border.count * 3); stats.draws++; stats.historySegments += m.gpu.border.count;
+      for (const [tab, col, wd] of passes) {
+        if (col) { widths[HIST_KIND] = wd; gl.uniform1fv(P.u.uWidth, widths); colors[3 * HIST_KIND] = col[0]; colors[3 * HIST_KIND + 1] = col[1]; colors[3 * HIST_KIND + 2] = col[2]; gl.uniform3fv(P.u.uColor, colors); }
+        gl.activeTexture(gl.TEXTURE3); gl.bindTexture(gl.TEXTURE_2D, tab); gl.uniform1i(P.u.uArcTab, 3); gl.uniform1f(P.u.uArcTabOn, 1);
+        for (const f of hv.faces) {
+          const m = histMeshFor(f.face, A1 ? view.level : view.historyLevel != null ? view.historyLevel : view.level, S); if (!m || !m.gpu.border) continue;
+          gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, m.gpu.border.tex); gl.uniform1i(P.u.uSeg, 1);
+          gl.drawArrays(gl.TRIANGLES, 0, m.gpu.border.count * 3); stats.draws++; if (A1) stats.admin1Segments += m.gpu.border.count; else stats.historySegments += m.gpu.border.count;
+        }
       }
       gl.uniform1f(P.u.uArcTabOn, 0);
     }
@@ -1298,9 +1314,10 @@
         gl.blitFramebuffer(0, 0, W, H, 0, 0, W, H, gl.COLOR_BUFFER_BIT | gl.STENCIL_BUFFER_BIT, gl.NEAREST);
         gl.bindFramebuffer(gl.FRAMEBUFFER, still.scratch); gl.viewport(0, 0, W, H);
         gl.enable(gl.STENCIL_TEST); gl.stencilFunc(gl.ALWAYS, 0, 0xff); gl.stencilOp(gl.KEEP, gl.KEEP, gl.KEEP); gl.stencilMask(0xff);
-        if (debug.faces) { drawHistoryFills(view, idPass, R, useStencil); drawHistoryDim(view, R, still.scratch); drawHistoryPresence(view, idPass, R, useStencil); }
+        if (debug.faces) { const a1 = view.admin1Layer, early = a1 && a1.beforeDim; drawHistoryFills(view, idPass, R, useStencil); if (early) drawHistoryFills(view, idPass, R, useStencil, adm1, a1); drawHistoryDim(view, R, still.scratch); drawHistoryPresence(view, idPass, R, useStencil); if (a1 && !early) drawHistoryFills(view, idPass, R, useStencil, adm1, a1); }   // the page's admin-1 layer (step 3) marks its discovered units before the empty-land darkening
         drawLinesLayer(still.scratch);
         if (debug.arcs) drawHistoryBorders(view, R);
+        if (debug.arcs && view.admin1Layer && view.admin1Layer.lines && (view.admin1 || view.admin1Layer.refs)) drawHistoryBorders(view, R, adm1, view.admin1Layer);
         gl.disable(gl.STENCIL_TEST);
         gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.viewport(0, 0, W, H);
         const P = prog.blit; gl.useProgram(P.p); gl.bindVertexArray(emptyVao);
@@ -1308,9 +1325,10 @@
         gl.drawArrays(gl.TRIANGLES, 0, 3); stats.draws++;
       } else {
         drawBase();
-        if (debug.faces) { drawHistoryFills(view, idPass, R, useStencil); if (!idPass) drawHistoryDim(view, R, null); drawHistoryPresence(view, idPass, R, useStencil); }
+        if (debug.faces) { const a1 = view.admin1Layer, early = a1 && a1.beforeDim; drawHistoryFills(view, idPass, R, useStencil); if (early) drawHistoryFills(view, idPass, R, useStencil, adm1, a1); if (!idPass) drawHistoryDim(view, R, null); drawHistoryPresence(view, idPass, R, useStencil); if (a1 && !early) drawHistoryFills(view, idPass, R, useStencil, adm1, a1); }
         drawLinesLayer(null);
         if (debug.arcs && !idPass) drawHistoryBorders(view, R);
+        if (debug.arcs && !idPass && view.admin1Layer && view.admin1Layer.lines && (view.admin1 || view.admin1Layer.refs)) drawHistoryBorders(view, R, adm1, view.admin1Layer);
         if (useStencil) gl.disable(gl.STENCIL_TEST);
       }
       if (stillKey) still.lastKey = stillKey;
@@ -1401,6 +1419,18 @@
       historyMeshLoaded(key) { const m = hist.meshes.get(key); return !!(m && m.gpu); },
       historyMeshInfo(key) { const m = hist.meshes.get(key); return m && m.gpu ? { triangles: m.gpu.count / 3, coast: m.gpu.coast ? m.gpu.coast.count : 0, border: m.gpu.border ? m.gpu.border.count : 0 } : null; },   // for the suites (2b)
       historyMeshCount() { return hist.meshes.size; },
+      // the admin-1 slot (docs/atlas-v2-admin1-layer.md §3.2): the same mesh form, its own tables
+      setAdmin1Mesh(key, m) {
+        if (adm1.meshes.has(key)) this.dropAdmin1Mesh(key);
+        const f = uploadFill(m.pos, m.idx);
+        const coast = m.coast && m.coast.length ? uploadSegs(m.coast) : null, border = m.border && m.border.length ? uploadSegs(m.border) : null;
+        adm1.meshes.set(key, { face: m.face, level: m.level, gpu: { vao: f.vao, pos: f.pos, idx: f.idx, count: f.count, u16: f.u16, bytes: f.bytes, coast, border } });
+      },
+      dropAdmin1Mesh(key) { const m = adm1.meshes.get(key); if (!m) return; releaseFill(m.gpu); if (m.gpu.coast) releaseSegs(m.gpu.coast); if (m.gpu.border) releaseSegs(m.gpu.border); adm1.meshes.delete(key); },
+      admin1MeshCount() { return adm1.meshes.size; },
+      setAdmin1Style(n, bytes) { if (lost) return; const h = Math.max(1, Math.ceil(n / 256)); adm1.styleTex = uploadTable(adm1.styleTex, 256, h, bytes.length === 256 * h * 4 ? bytes : (() => { const b = new Uint8Array(256 * h * 4); b.set(bytes.subarray(0, Math.min(bytes.length, b.length))); return b; })()); adm1.styleN = n; },
+      setAdmin1RefTable(n, bytes) { if (lost) return; const h = Math.max(1, Math.ceil(n / 256)); adm1.refTex = uploadTable(adm1.refTex, 256, h, bytes.length === 256 * h ? bytes : (() => { const b = new Uint8Array(256 * h); b.set(bytes.subarray(0, Math.min(bytes.length, b.length))); return b; })(), true); },
+      setAdmin1ArcTable(n, bytes) { if (lost) return; const h = Math.max(1, Math.ceil(n / 256)); adm1.arcTex = uploadTable(adm1.arcTex, 256, h, bytes.length === 256 * h ? bytes : (() => { const b = new Uint8Array(256 * h); b.set(bytes.subarray(0, Math.min(bytes.length, b.length))); return b; })(), true); adm1.arcN = n; },
       // the face style table: RGBA bytes per history face (alpha 0 = not alive); the arc table: alpha per history arc
       setHistoryStyle(n, bytes) { if (lost) return; const h = Math.max(1, Math.ceil(n / 256)); const px = bytes.length === 256 * h * 4 ? bytes : (() => { const b = new Uint8Array(256 * h * 4); b.set(bytes.subarray(0, Math.min(bytes.length, b.length))); return b; })(); hist.sIdx = (hist.sIdx | 0) ^ 1; hist.sTex = hist.sTex || [null, null]; hist.sTex[hist.sIdx] = uploadTable(hist.sTex[hist.sIdx], 256, h, px); hist.styleTex = hist.sTex[hist.sIdx]; hist.styleN = n; },   // two textures in turn: an upload never touches the one the last frame still reads (a scrub re-uploads every frame)
       setHistoryArcTable(n, bytes) { if (lost) return; const h = Math.max(1, Math.ceil(n / 256)); const px = bytes.length === 256 * h ? bytes : (() => { const b = new Uint8Array(256 * h); b.set(bytes.subarray(0, Math.min(bytes.length, b.length))); return b; })(); hist.aIdx = (hist.aIdx | 0) ^ 1; hist.aTex = hist.aTex || [null, null]; hist.aTex[hist.aIdx] = uploadTable(hist.aTex[hist.aIdx], 256, h, px, true); hist.arcTex = hist.aTex[hist.aIdx]; hist.arcN = n; },
@@ -1425,7 +1455,7 @@
       render(view) {
         if (lost) return;
         const t0 = performance.now();
-        stats.draws = 0; stats.trianglesDrawn = 0; stats.segmentsDrawn = 0; stats.riverSegments = 0; stats.lakeSegments = 0; stats.lakeTriangles = 0; stats.lakeCulled = 0; stats.lakeSegCulled = 0; stats.level = view.level;
+        stats.draws = 0; stats.admin1Segments = 0; stats.admin1Faces = 0; stats.admin1Triangles = 0; stats.trianglesDrawn = 0; stats.segmentsDrawn = 0; stats.riverSegments = 0; stats.lakeSegments = 0; stats.lakeTriangles = 0; stats.lakeCulled = 0; stats.lakeSegCulled = 0; stats.level = view.level;
         gl.bindFramebuffer(gl.FRAMEBUFFER, null);
         gl.viewport(0, 0, W, H);
         gl.disable(gl.SCISSOR_TEST); gl.disable(gl.STENCIL_TEST);
@@ -1478,7 +1508,7 @@
       },
       linesCache(on) { lines.on = on !== false; lines.key = ""; },
       stillCache(on) { still.on = on !== false; still.key = ""; still.lastKey = ""; },
-      stats() { return { linesReused: lines.reused, linesRendered: lines.rendered, linesOn: lines.on, baseReused: still.reused, baseRendered: still.rendered, baseOn: still.on, triangles: stats.trianglesDrawn, segments: stats.segmentsDrawn, historyTriangles: stats.historyTriangles, presenceTriangles: stats.presenceTriangles || 0, presenceFaces: stats.presenceFaces || 0, historySegments: stats.historySegments, historyFaces: stats.historyFaces, historyMeshes: hist.meshes.size, riverSegments: stats.riverSegments, lakeSegments: stats.lakeSegments, lakeTriangles: stats.lakeTriangles, lakeCulled: Math.round(stats.lakeCulled), lakeSegCulled: stats.lakeSegCulled, reliefPatches: stats.reliefPatches, reliefDetail: stats.reliefDetail || 0, reliefDetailResident: detail.size, draws: stats.draws, level: stats.level, coreLevel: stats.coreLevel, waterLevel: stats.waterLevel, tilesDrawn: stats.tilesDrawn, parentsDrawn: stats.parentsDrawn, waterTilesDrawn: stats.waterTilesDrawn, landChangesDrawn: stats.landChangesDrawn || 0, complete: !!stats.complete, tilesResident: tiles.size, waterTilesResident: waterTiles.size, reliefResident: relief.size, reliefL0: stats.reliefL0, lastMs: stats.lastMs, frames: stats.frames, visibleAngle: stats.visibleAngle, restores: stats.restores, gpuBytes: stats.gpuBytes, gpuTextureBytes: stats.gpuTextureBytes }; },
+      stats() { return { linesReused: lines.reused, linesRendered: lines.rendered, linesOn: lines.on, baseReused: still.reused, baseRendered: still.rendered, baseOn: still.on, triangles: stats.trianglesDrawn, segments: stats.segmentsDrawn, historyTriangles: stats.historyTriangles, presenceTriangles: stats.presenceTriangles || 0, presenceFaces: stats.presenceFaces || 0, historySegments: stats.historySegments, historyFaces: stats.historyFaces, historyMeshes: hist.meshes.size, admin1Segments: stats.admin1Segments || 0, admin1Faces: stats.admin1Faces || 0, admin1Triangles: stats.admin1Triangles || 0, riverSegments: stats.riverSegments, lakeSegments: stats.lakeSegments, lakeTriangles: stats.lakeTriangles, lakeCulled: Math.round(stats.lakeCulled), lakeSegCulled: stats.lakeSegCulled, reliefPatches: stats.reliefPatches, reliefDetail: stats.reliefDetail || 0, reliefDetailResident: detail.size, draws: stats.draws, level: stats.level, coreLevel: stats.coreLevel, waterLevel: stats.waterLevel, tilesDrawn: stats.tilesDrawn, parentsDrawn: stats.parentsDrawn, waterTilesDrawn: stats.waterTilesDrawn, landChangesDrawn: stats.landChangesDrawn || 0, complete: !!stats.complete, tilesResident: tiles.size, waterTilesResident: waterTiles.size, reliefResident: relief.size, reliefL0: stats.reliefL0, lastMs: stats.lastMs, frames: stats.frames, visibleAngle: stats.visibleAngle, restores: stats.restores, gpuBytes: stats.gpuBytes, gpuTextureBytes: stats.gpuTextureBytes }; },
       rawStats: stats,
       dispose() {
         try { const ext = gl.getExtension("WEBGL_lose_context"); if (ext) ext.loseContext(); } catch (e) {}

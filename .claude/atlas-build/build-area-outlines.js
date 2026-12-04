@@ -1,0 +1,213 @@
+#!/usr/bin/env node
+/* build-area-outlines.js — atlas/data/area-outlines.js, the OUTLINE of every area a card window or a glossary window is about (2026-12-04, on request)
+
+     node .claude/atlas-build/build-area-outlines.js [--fetch] [--install]
+
+   WHY. The owner: "in atlas windows anywhere on the site, regions larger than a single location or settlement (i.e. islands, straits, lakes, oceans,
+   deserts, mountain ranges, continents, etc.) should always appear by having their area highlighted, and should never be marked only by a dot." A window
+   knew only a point for such a place (Tanegashima was a gold dot; Moravia a name). This file gives each such place its own rings; atlas-windows.js
+   (`ownOutline`) shades them — land in the selection's gold, cut to the land; water in the water's blue, cut to the water — and draws no dot.
+
+   WHICH PLACES. The registry rows (.claude/places-registry.js) of an AREA kind — sea, ocean, strait, gulf, lake, island, island-group, range, region —
+   that a window is about: a glossary window's place (glossary-places.js `ids`, for a term whose window has that kind and no face) and a card's own place
+   (its `places` id whose name or alias is the locator's name, else its first — build-card-faces.js's pick). A river is a line and is drawn as one.
+
+   WHERE EACH OUTLINE COMES FROM, first match wins:
+     · an island (and Natural Earth's island points): the ring of the Atlas's OWN coast (topology.bin, OpenStreetMap land polygons) that contains the
+       row's point, or the nearest within ISLAND_SNAP_KM — so the shading meets the coast the window draws;
+     · a lake of the gazetteer (`geom` l<n>): its faces in water.bin (HydroLAKES); a lake of places.js: the water.bin lake face containing its point;
+     · `reg:<NE id>` (islands groups, ranges, deserts, plains…): Natural Earth's region polygon of that id; `sea:<NE id>`: its marine polygon;
+     · a places.js row: Natural Earth's region or marine polygon with the row's Wikidata id; else OpenStreetMap's polygon whose `wikidata` tag is the
+       row's item, found through Nominatim (`--fetch` asks and caches the answers in area-outlines-osm.json; the build reads only the cache).
+   A place none of these answers keeps the window's old drawing; the build lists them.
+
+   Rings are simplified (Douglas–Peucker, a hundredth of the ring's own size, never under 0.002° or over 0.05°) and rounded to 0.001°. Nothing is
+   hand-edited. OpenStreetMap is ODbL: this file is a data file of its own carrying the licence (sources.json's share-alike rule). */
+"use strict";
+const fs = require("fs"), path = require("path");
+const HERE = __dirname, ROOT = path.join(HERE, "..", "..");
+const F = require("./lib/format.js");
+const { readShp, readDbf } = require("./lib/shp.js");
+const { ensureSource, headerSources } = require("./fetch-sources.js");
+const R = require(path.join(ROOT, ".claude", "places-registry.js"));
+const { loadCards } = require(path.join(ROOT, ".claude", "card-io.js"));
+const DATA = path.join(ROOT, "atlas", "data");
+const OUT = path.join(DATA, "area-outlines.js");
+const OSM_CACHE = path.join(HERE, "area-outlines-osm.json");
+const argv = process.argv.slice(2), install = argv.includes("--install"), fetchOsm = argv.includes("--fetch") || argv.includes("--retry"), retry = argv.includes("--retry");   // --retry: ask again for the places cached as null, with more of their labels
+const AREA = new Set(["sea", "ocean", "strait", "gulf", "lake", "island", "island-group", "range", "region"]);
+const WATER = new Set(["sea", "ocean", "strait", "gulf", "lake"]);
+const ISLAND_SNAP_KM = 6;
+const BUDGET = 600000;
+
+/* ---------- geometry ---------- */
+function dp(pts, eps) {
+  if (pts.length < 4) return pts;
+  const keep = new Uint8Array(pts.length); keep[0] = keep[pts.length - 1] = 1;
+  const stack = [[0, pts.length - 1]];
+  while (stack.length) {
+    const [a, b] = stack.pop(); let best = -1, bi = -1;
+    const [ax, ay] = pts[a], [bx, by] = pts[b], dx = bx - ax, dy = by - ay, L = dx * dx + dy * dy;
+    for (let i = a + 1; i < b; i++) {
+      const [px, py] = pts[i];
+      let t = L ? ((px - ax) * dx + (py - ay) * dy) / L : 0; t = Math.max(0, Math.min(1, t));
+      const d = Math.hypot(px - (ax + t * dx), py - (ay + t * dy));
+      if (d > best) { best = d; bi = i; }
+    }
+    if (best > eps) { keep[bi] = 1; stack.push([a, bi], [bi, b]); }
+  }
+  return pts.filter((_, i) => keep[i]);
+}
+const bbox = (ring) => { let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity; for (const [x, y] of ring) { if (x < a) a = x; if (y < b) b = y; if (x > c) c = x; if (y > d) d = y; } return [a, b, c, d]; };
+function inside(pt, ring) { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const [xi, yi] = ring[i], [xj, yj] = ring[j]; if ((yi > pt[1]) !== (yj > pt[1]) && pt[0] < (xj - xi) * (pt[1] - yi) / (yj - yi) + xi) c = !c; } return c; }
+function km(a, b) { const r = Math.PI / 180, s = Math.sin((b[1] - a[1]) * r / 2) ** 2 + Math.cos(a[1] * r) * Math.cos(b[1] * r) * Math.sin((b[0] - a[0]) * r / 2) ** 2; return 12742 * Math.asin(Math.min(1, Math.sqrt(s))); }
+function nearKm(pt, ring) { let best = Infinity; for (const p of ring) { const d = km(pt, p); if (d < best) best = d; } return best; }
+const r3 = (v) => Math.round(v * 1000) / 1000;
+function finish(rings) {
+  const out = [];
+  for (const ring of rings) {
+    const b = bbox(ring), size = Math.hypot(b[2] - b[0], b[3] - b[1]);
+    const eps = Math.max(0.002, Math.min(0.05, size / 100));
+    const s = dp(ring, eps).map((p) => [r3(p[0]), r3(p[1])]);
+    if (s.length >= 4) out.push(s.flat());
+  }
+  return out;
+}
+
+/* ---------- the sources ---------- */
+function shapeTable(id, base, upper) {
+  const src = ensureSource(id), file = path.join(src.dir, base);
+  const rows = readDbf(file + ".dbf", "utf8").rows, recs = []; let i = 0;
+  for (const rec of readShp(file + ".shp")) { const r = rows[i++]; recs.push({ r, parts: rec.parts.map((xy) => { const ring = []; for (let k = 0; k < xy.length; k += 2) ring.push([xy[k], xy[k + 1]]); return ring; }) }); }
+  const f = (r, k) => r[upper ? k.toUpperCase() : k];
+  const byNe = new Map(), byQ = new Map();
+  for (const x of recs) { byNe.set(Number(f(x.r, "ne_id")), x); const q = f(x.r, "wikidataid"); if (/^Q\d+$/.test(q || "")) { if (!byQ.has(q)) byQ.set(q, []); byQ.get(q).push(x); } }
+  return { byNe, byQ };
+}
+function topoRings(T, face, force) {
+  const out = [];
+  for (const refs of face.rings) {
+    const ring = [];
+    for (let r = 0; r < refs.length; r++) {
+      const ref = refs[r], a = Math.abs(ref) - 1, s = T.arcOffset[a], e = T.arcOffset[a + 1];
+      if (ref > 0) { for (let i = s; i < e; i++) { if (ring.length && i === s) continue; ring.push(i); } }
+      else { for (let i = e - 1; i >= s; i--) { if (ring.length && i === e - 1) continue; ring.push(i); } }
+    }
+    if (ring.length >= 3) out.push(ring.map((i) => [T.lon[i] * T.quantum, T.lat[i] * T.quantum]));
+  }
+  return out;
+}
+
+/* ---------- the places wanted ---------- */
+function wanted(reg) {
+  const g = { window: {} };
+  new Function("window", fs.readFileSync(path.join(DATA, "glossary-places.js"), "utf8"))(g.window);
+  const GP = g.window.ATLAS_GLOSSARY_PLACES, gloss = {}, cards = {}, ids = new Set();
+  for (const [slug, w] of Object.entries(GP.windows)) { if (w[3] || !AREA.has(w[2])) continue; const id = GP.ids[slug]; const row = id && reg.rows.get(id); if (row && AREA.has(row.kind)) { gloss[slug] = id; ids.add(id); } }
+  for (const c of loadCards().cards) {
+    if (!c.locator) continue;
+    const rows = (c.places || []).map((id) => reg.rows.get(id)).filter(Boolean); if (!rows.length) continue;
+    const f = R.fold(c.locator.name || ""), named = rows.find((q) => R.fold(q.name || "") === f || (q.aliases || []).some((a) => R.fold(a) === f)), pick = named || rows[0];
+    if (AREA.has(pick.kind) && pick.kind !== "river") { cards[c.id] = pick.id; ids.add(pick.id); }
+  }
+  return { gloss, cards, ids };
+}
+
+/* ---------- Nominatim, for a places.js row no other source answers (--fetch) ---------- */
+function sleep(ms) { Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms); }
+function nominatim(q) {
+  const { execFileSync } = require("child_process");
+  const url = "https://nominatim.openstreetmap.org/search?format=json&limit=10&extratags=1&polygon_geojson=1&polygon_threshold=0.002&q=" + encodeURIComponent(q);
+  sleep(1100);   // the usage policy: at most one request a second
+  try { return JSON.parse(execFileSync("curl", ["-s", "-m", "60", "-A", "folio-atlas-build/1.0 (offline generator; one request a second)", url], { encoding: "utf8", maxBuffer: 1 << 28 })); } catch (e) { return null; }
+}
+function wikidataLabels(qid) {
+  const { execFileSync } = require("child_process");
+  // the labels in the languages of the places the windows show first (a region is often found only under its own name: Moravia as "Morava"), then the rest
+  const PREF = ["cs", "de", "pl", "fr", "it", "es", "el", "tr", "ru", "uk", "bg", "sr", "hu", "ro", "nl", "sv", "fi", "et", "lv", "lt", "zh", "ja", "ko", "vi", "ar", "fa", "he", "hi", "pt", "la"];
+  try { const j = JSON.parse(execFileSync("curl", ["-s", "-m", "30", "https://www.wikidata.org/w/api.php?action=wbgetentities&props=labels&format=json&ids=" + qid], { encoding: "utf8" })); const L = j.entities[qid].labels || {}; const langs = Object.keys(L).sort((a, b) => (PREF.indexOf(a) < 0 ? 99 : PREF.indexOf(a)) - (PREF.indexOf(b) < 0 ? 99 : PREF.indexOf(b))); return [...new Set(langs.map((k) => L[k].value))]; } catch (e) { return []; }
+}
+function geoRings(g) {
+  if (!g) return null;
+  if (g.type === "Polygon") return g.coordinates.slice(0, 1);
+  if (g.type === "MultiPolygon") return g.coordinates.map((p) => p[0]);
+  return null;
+}
+function fetchOne(row) {
+  const tried = new Set(), names = [row.name, row.wiki].concat(row.aliases || []).filter(Boolean).map((s) => String(s).replace(/_/g, " "));
+  const look = (q) => { if (tried.has(q)) return null; tried.add(q); const res = nominatim(q) || []; for (const r of res) { if ((r.extratags || {}).wikidata !== row.qid) continue; const rings = geoRings(r.geojson); if (rings) return { osm: r.osm_type + "/" + r.osm_id, rings }; } return null; };
+  for (const n of names) { const hit = look(n); if (hit) return hit; }
+  const labels = wikidataLabels(row.qid).filter((l) => !tried.has(l)).slice(0, retry ? 10 : 4);
+  for (const n of labels) { const hit = look(n); if (hit) return hit; }
+  return null;
+}
+
+/* ---------- the build ---------- */
+function build() {
+  const reg = R.loadRegistry(), W = wanted(reg);
+  const regions = shapeTable("ne-10m-regions-polys", "ne_10m_geography_regions_polys", true);
+  const marine = shapeTable("ne-10m-marine-polys", "ne_10m_geography_marine_polys", false);
+  const core = F.readFile(path.join(DATA, "topology.bin"));
+  const water = F.readFile(path.join(DATA, "water.bin"));
+  // every land ring of the Atlas's own coast, with its box (the islands' source)
+  const land = []; core.faces.forEach((f) => { for (const ring of topoRings(core, f)) land.push({ ring, b: bbox(ring) }); });
+  const lakeFaces = new Map(); water.faces.forEach((f, i) => { if (!lakeFaces.has(f.entity)) lakeFaces.set(f.entity, []); lakeFaces.get(f.entity).push(i); });
+  const lakeRings = []; water.faces.forEach((f) => { const e = water.header.entities[f.entity]; if (e && e.kind === "lake") for (const ring of topoRings(water, f)) lakeRings.push({ ring, b: bbox(ring), e: f.entity }); });
+  const osm = fs.existsSync(OSM_CACHE) ? JSON.parse(fs.readFileSync(OSM_CACHE, "utf8")) : { note: "", rows: {} };
+  const places = {}, from = {}, missing = [];
+  const islandRing = (pt) => {
+    let hit = null;
+    for (const L of land) if (pt[0] >= L.b[0] && pt[0] <= L.b[2] && pt[1] >= L.b[1] && pt[1] <= L.b[3] && inside(pt, L.ring)) { const a = (L.b[2] - L.b[0]) * (L.b[3] - L.b[1]); if (!hit || a < hit.a) hit = { ring: L.ring, a }; }
+    if (hit) return [hit.ring];
+    let best = null; const pad = ISLAND_SNAP_KM / 80;
+    for (const L of land) { if (pt[0] < L.b[0] - pad || pt[0] > L.b[2] + pad || pt[1] < L.b[1] - pad || pt[1] > L.b[3] + pad) continue; const d = nearKm(pt, L.ring); if (d <= ISLAND_SNAP_KM && (!best || d < best.d)) best = { ring: L.ring, d }; }
+    return best ? [best.ring] : null;
+  };
+  const lakeAt = (pt) => { for (const L of lakeRings) if (pt[0] >= L.b[0] && pt[0] <= L.b[2] && pt[1] >= L.b[1] && pt[1] <= L.b[3] && inside(pt, L.ring)) return lakeRings.filter((x) => x.e === L.e).map((x) => x.ring); return null; };
+  const toFetch = [];
+  for (const id of [...W.ids].sort()) {
+    const row = reg.rows.get(id), pt = row.at, kind = row.kind, src = id.split(":")[0];
+    let rings = null, how = "";
+    // a CONTINENT-sized island or a mainland ring is not an island's outline: islandRing is asked only for an island
+    if (kind === "island" && pt) { rings = islandRing(pt); how = "coast"; }
+    if (rings && kind === "island") { const b = bbox(rings[0]); if ((b[2] - b[0]) * (b[3] - b[1]) > 400) rings = null; }   // the ring containing it is a continent: the point is not an island of its own
+    if (!rings && kind === "lake" && /^l\d+$/.test(String(row.geom || ""))) { const ei = Number(String(row.geom).slice(1)); rings = (lakeFaces.get(ei) || []).flatMap((fi) => topoRings(water, water.faces[fi])); how = "water.bin"; if (!rings.length) rings = null; }
+    if (!rings && kind === "lake" && pt) { rings = lakeAt(pt); how = "water.bin"; }
+    if (!rings && src === "reg") { const x = regions.byNe.get(Number(id.slice(4))); if (x) { rings = x.parts; how = "ne-regions"; } }
+    if (!rings && src === "sea") { const x = marine.byNe.get(Number(id.slice(4))); if (x) { rings = x.parts; how = "ne-marine"; } }
+    if (!rings && row.qid) { const xs = (WATER.has(kind) ? marine : regions).byQ.get(row.qid) || []; if (xs.length) { rings = xs.flatMap((x) => x.parts); how = WATER.has(kind) ? "ne-marine" : "ne-regions"; } }
+    if (!rings && row.qid && osm.rows[row.qid]) { rings = osm.rows[row.qid].rings; how = "osm " + osm.rows[row.qid].osm; }
+    if (!rings && row.qid && (!(row.qid in osm.rows) || (retry && osm.rows[row.qid] === null && !(osm.retried || []).includes(row.qid)))) toFetch.push(row);
+    if (!rings) { missing.push(id + " " + row.name + " (" + kind + ")"); continue; }
+    const out = finish(rings); if (!out.length) { missing.push(id + " " + row.name + " (no ring survives)"); continue; }
+    places[id] = [kind === "lake" ? "k" : WATER.has(kind) ? "w" : "l", out]; from[id] = how;   // a lake is "k": the windows paint it unmasked (a lake is not in the sea mask)
+  }
+  return { W, places, from, missing, toFetch, osm };
+}
+
+let res = build();
+if (fetchOsm && res.toFetch.length) {
+  console.log("Nominatim: " + res.toFetch.length + " places to ask…");
+  for (const row of res.toFetch) {
+    const hit = fetchOne(row);
+    if (retry) { res.osm.retried = res.osm.retried || []; if (!res.osm.retried.includes(row.qid)) res.osm.retried.push(row.qid); }
+    res.osm.rows[row.qid] = hit ? { name: row.name, osm: hit.osm, rings: hit.rings.map((ring) => dp(ring, 0.002).map((p) => [r3(p[0]), r3(p[1])])) } : null;
+    console.log("  " + row.qid + " " + row.name + ": " + (hit ? hit.osm : "none"));
+    res.osm.note = "Nominatim answers for build-area-outlines.js --fetch: Wikidata id → the OpenStreetMap polygon whose wikidata tag is that item (simplified to 0.002°), or null. © OpenStreetMap contributors, ODbL 1.0.";
+    fs.writeFileSync(OSM_CACHE, JSON.stringify(res.osm, null, 0).replace(/\],"Q/g, '],\n"Q').replace(/null,"Q/g, 'null,\n"Q') + "\n");
+  }
+  res = build();
+}
+const keep = (o) => { const out = {}; for (const [k, v] of Object.entries(o)) if (res.places[v]) out[k] = v; return out; };
+const payload = { format: 1, places: res.places, cards: keep(res.W.cards), gloss: keep(res.W.gloss) };
+const sources = headerSources(["ne-10m-regions-polys", "ne-10m-marine-polys", "osm-land-polygons", "hydrolakes"]).concat(Object.values(res.from).some((h) => h.startsWith("osm")) ? [{ id: "osm-nominatim-areas", name: "OpenStreetMap — the polygons of the regions, islands and waters whose wikidata tag is the item of a place Folio's windows show, found through Nominatim (area-outlines-osm.json)", version: "as cached in .claude/atlas-build/area-outlines-osm.json", url: "https://nominatim.openstreetmap.org/", licence: "ODbL-1.0", licenceUrl: "https://www.openstreetmap.org/copyright", attribution: "© OpenStreetMap contributors, Open Database License (ODbL) 1.0.", retrieved: "2026-12-04", sha256: null }] : []);
+const body = "/* sources: " + JSON.stringify(sources) + " */\n" +
+  "/* atlas/data/area-outlines.js — GENERATED by .claude/atlas-build/build-area-outlines.js (docs/atlas-v2-card-windows.md \"Areas shaded, never a dot\"). Do not edit.\n" +
+  "   `places`: registry id → [\"l\" land | \"w\" sea | \"k\" lake, rings as flat [lon, lat, lon, lat…] arrays]; `cards`: card id → the registry id of its own place; `gloss`: glossary slug → registry id.\n" +
+  "   Contains information from OpenStreetMap (ODbL 1.0, © OpenStreetMap contributors): a data file of its own carrying that licence. */\n" +
+  "window.ATLAS_AREA_OUTLINES = " + JSON.stringify(payload) + ";\n";
+const by = {}; for (const h of Object.values(res.from)) { const k = h.split(" ")[0]; by[k] = (by[k] || 0) + 1; }
+console.log(Object.keys(res.places).length + " outlines " + JSON.stringify(by) + "; " + Object.keys(payload.cards).length + " cards, " + Object.keys(payload.gloss).length + " glossary terms; " + body.length + " bytes");
+if (res.missing.length) console.log("no outline (" + res.missing.length + "):\n  " + res.missing.join("\n  "));
+if (body.length > BUDGET) { console.error("over the budget of " + BUDGET + " bytes"); process.exit(1); }
+if (install) { fs.writeFileSync(OUT, body); console.log("wrote " + path.relative(ROOT, OUT)); }

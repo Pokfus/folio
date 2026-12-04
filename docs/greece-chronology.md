@@ -942,8 +942,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Aetia: Books 3 – 4 | from 245 BCE | Callimachus, Aetia fr. 1 with the Scholia Florentina, trans. C. A. Trypanis and Frank… (`gr-808`) |
 | Archimedes: Died | 212 BCE | Thomas L. Heath, The Works of Archimedes (Cambridge: Cambridge University Press, 1897),… (`gr-819`) |
 | Archimedes: Palimpsest found | 1906 | Exploratorium, “Ancient Writings Revealed! About,” accessed 23 October 2026, (`gr-819`) |
-| claw of Archimedes: Used | 213 BCE | Chris Rorres and Harry G. Harris, “A Formidable War Machine: Construction and Operation… (`gr-821`) |
-| claw of Archimedes: City fell | 212 BCE | J. J. O’Connor and E. F. Robertson, “Archimedes of Syracuse,” MacTutor History of… (`gr-821`) |
+| siege of Syracuse (213–212 BCE): Date | 213 – 212 BCE | Polybius, The Histories 7.2–8, trans. W. R. Paton, Loeb Classical Library, vol. 3… (`gr-821`) |
 | conic section: Credited | c. 360 – 350 BCE | Thomas Heath, A History of Greek Mathematics, vol. 2 (Oxford: Clarendon Press, 1921),… (`gr-823`) |
 | Aristarchus of Samos: Ptolemy’s date | 281 – 280 BCE | Ptolemy, Almagest 3.1, trans. Karl Manitius, Des Claudius Ptolemäus Handbuch der… (`gr-826`) |
 | Aristarchus of Samos: Recent reading | 280 – 279 BCE | Ptolemy, Almagest 3.1, trans. Karl Manitius, Des Claudius Ptolemäus Handbuch der… (`gr-826`) |
@@ -978,32 +977,37 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Pyrrhic War: Tarentum falls | 272 BCE | Gary Forsythe, A Critical History of Early Rome: From Prehistory to the First Punic War… (`gr-847`) |
 | symploke: Dated from | 217 BCE | Colin Bailey, review of Philip V of Macedon in Polybius’ Histories: Politics, History,… (`gr-848`) |
 | symploke: Ends at | 168 BCE | Colin Bailey, review of Philip V of Macedon in Polybius’ Histories: Politics, History,… (`gr-848`) |
-| Teuta: Took power | 231 BCE | William Smith, ed., “Teuta,” in A Dictionary of Greek and Roman Biography and Mythology… (`gr-849`) |
-| Teuta: Rome crosses | 229 BCE | William Smith, ed., “Teuta,” in A Dictionary of Greek and Roman Biography and Mythology… (`gr-849`) |
-| Teuta: Treaty | 228 BCE | William Smith, ed., “Teuta,” in A Dictionary of Greek and Roman Biography and Mythology… (`gr-849`) |
-| Peace of Phoenice: Agreed | 205 BCE | Livy, History of Rome 29.12, trans. Frank Gardner Moore, Loeb Classical Library… (`gr-850`) |
-| Peace of Phoenice: Aetolian treaty | 211 BCE | Adolf Holm, The History of Greece from its Commencement to the Close of the Independence… (`gr-850`) |
+| Illyrian Wars: Start | 229 BCE | Polybius, The Histories 2.2–12, trans. W. R. Paton, Loeb Classical Library, vol. 1… (`gr-849`) |
+| Illyrian Wars: End | 219 BCE | Polybius, The Histories 2.2–12, trans. W. R. Paton, Loeb Classical Library, vol. 1… (`gr-849`) |
+| First Macedonian War: Start | 214 BCE | Polybius, The Histories 7.9, trans. W. R. Paton, Loeb Classical Library, vol. 3… (`gr-850`) |
+| First Macedonian War: End | 205 BCE | Polybius, The Histories 7.9, trans. W. R. Paton, Loeb Classical Library, vol. 3… (`gr-850`) |
 | Philip V: Reigned | 221 – 179 BCE | Jona Lendering, “Philip V,” Livius.org, last modified 8 September 2020, (`gr-851`) |
 | Philip V: Aetolian war | 220 – 217 BCE | Jona Lendering, “Philip V,” Livius.org, last modified 8 September 2020, (`gr-851`) |
 | Philip V: Defeated | 197 BCE | Jona Lendering, “Philip V,” Livius.org, last modified 8 September 2020, (`gr-851`) |
-| siege of Abydos | 200 BCE | G. E. Bean, “Abydos (Nağara Point), Turkey,” in The Princeton Encyclopedia of Classical… (`gr-852`) |
+| Second Macedonian War: Start | 200 BCE | Polybius, Histories 16.1–10 and 16.25–27, trans. W. R. Paton, Loeb Classical Library,… (`gr-852`) |
+| Second Macedonian War: End | 197 BCE | Polybius, Histories 16.1–10 and 16.25–27, trans. W. R. Paton, Loeb Classical Library,… (`gr-852`) |
 | Battle of Cynoscephalae | 197 BCE | Jona Lendering, “Cynoscephalae (197 BCE),” Livius.org, last modified 8 September 2020, (`gr-853`) |
-| Nabis: Ruled | c. 207 – 192 BCE | Polybius, Histories 13.6, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889), Perseus… (`gr-854`) |
-| Nabis: War with Rome | 195 BCE | Adolf Holm, The History of Greece from Its Commencement to the Close of the Independence… (`gr-854`) |
-| siege of Ambracia | 189 BCE | Polybius, Histories 21.27–32, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-856`) |
-| Eumenes II: Reigned | 197 – 159 BCE | Jona Lendering, “Eumenes II Soter,” Livius.org, last modified 10 August 2020, (`gr-857`) |
-| Eumenes II: Apamea | 188 BCE | Edwyn Robert Bevan, The House of Seleucus, vol. 2 (London: Edward Arnold, 1902), 110,… (`gr-857`) |
+| Titus Quinctius Flamininus: Birth | c. 229 BCE | Plutarch, Life of Flamininus 12–13 and 16, in Parallel Lives, vol. 10, trans.… (`gr-854`) |
+| Titus Quinctius Flamininus: Consul | 198 BCE | Plutarch, Life of Flamininus 12–13 and 16, in Parallel Lives, vol. 10, trans.… (`gr-854`) |
+| Titus Quinctius Flamininus: Isthmus | 196 BCE | Plutarch, Life of Flamininus 12–13 and 16, in Parallel Lives, vol. 10, trans.… (`gr-854`) |
+| Titus Quinctius Flamininus: Death | 174 BCE | Plutarch, Life of Flamininus 12–13 and 16, in Parallel Lives, vol. 10, trans.… (`gr-854`) |
+| freedom of the Greeks: Tyre decree | 315 BCE | Diodorus Siculus, Library of History 19.61–62, trans. Russel M. Geer, Loeb Classical… (`gr-855`) |
+| freedom of the Greeks: Ptolemy, Isthmus | 308 BCE | Diodorus Siculus, Library of History 19.61–62, trans. Russel M. Geer, Loeb Classical… (`gr-855`) |
+| freedom of the Greeks: Rome proclaims | 196 BCE | Diodorus Siculus, Library of History 19.61–62, trans. Russel M. Geer, Loeb Classical… (`gr-855`) |
+| Roman–Seleucid War: Start | 192 BCE | Edwyn Robert Bevan, The House of Seleucus, vol. 2 (London: Edward Arnold, 1902), 67–114, (`gr-856`) |
+| Roman–Seleucid War: End | 188 BCE | Edwyn Robert Bevan, The House of Seleucus, vol. 2 (London: Edward Arnold, 1902), 67–114, (`gr-856`) |
+| Battle of Magnesia: Date | 190 BCE | Livy, The History of Rome 37.39–45, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-857`) |
 | Treaty of Apamea | 188 BCE | Edwyn Robert Bevan, The House of Seleucus, vol. 2 (London: Edward Arnold, 1902), 113–16, (`gr-858`) |
-| Callicrates of Leontium: Embassy | 180 BCE | Nicholas Sekunda, review of Rome, Polybius, and the East, by Peter Derow, ed. Andrew… (`gr-859`) |
-| Callicrates of Leontium: Deportations | 167 BCE | Edward A. Freeman, History of Federal Government in Greece and Italy, ed. J. B. Bury, 2nd… (`gr-859`) |
-| Callicrates of Leontium: Died | 149 BCE | Edward A. Freeman, History of Federal Government in Greece and Italy, ed. J. B. Bury, 2nd… (`gr-859`) |
+| Third Macedonian War: Start | 171 BCE | Polybius, Histories 27.1–16, trans. W. R. Paton, Loeb Classical Library, vol. 5 (1926),… (`gr-859`) |
+| Third Macedonian War: End | 168 BCE | Polybius, Histories 27.1–16, trans. W. R. Paton, Loeb Classical Library, vol. 5 (1926),… (`gr-859`) |
 | Perseus: Reigned | 179 – 168 BCE | Jona Lendering, “Antigonids,” Livius.org, last modified 10 August 2020, (`gr-860`) |
 | Perseus: Pydna | 168 BCE | Jona Lendering, “Antigonids,” Livius.org, last modified 10 August 2020, (`gr-860`) |
-| monument of Aemilius Paullus: Erected | 167 BCE | Juan P. Prieto, “Roman conquest and Late Hellenistic resilience: the epigraphical case of… (`gr-861`) |
-| monument of Aemilius Paullus: Battle shown | 168 BCE | Hellenic Ministry of Culture, “Frieze from the pillar of Lucius Aemilius Paullus… (`gr-861`) |
-| Via Egnatia | 146 – 120 BCE | Hellenic Ministry of Culture and Sports, “The Via Egnatia through the ages,” Cultural Via… (`gr-862`) |
-| Diaeus: General | 150 BCE | William Smith, ed., “Diaeus,” in A Dictionary of Greek and Roman Biography and Mythology… (`gr-863`) |
-| Diaeus: Died | 146 BCE | William Smith, ed., “Diaeus,” in A Dictionary of Greek and Roman Biography and Mythology… (`gr-863`) |
+| Battle of Pydna: Date | 22 June 168 BCE | Polybius, Histories 29.15–18, trans. W. R. Paton, Loeb Classical Library, vol. 6… (`gr-861`) |
+| province of Macedonia: Four republics | 167 BCE | Livy, The History of Rome 45.29–30, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-862`) |
+| province of Macedonia: Andriscus revolt | 149 – 148 BCE | Livy, The History of Rome 45.29–30, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-862`) |
+| province of Macedonia: Province | 148 BCE | Livy, The History of Rome 45.29–30, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-862`) |
+| Achaean War: Start | 146 BCE | Polybius, Histories 38.1–3 and 38.12–16, trans. W. R. Paton, Loeb Classical Library,… (`gr-863`) |
+| Achaean War: End | 146 BCE | Polybius, Histories 38.1–3 and 38.12–16, trans. W. R. Paton, Loeb Classical Library,… (`gr-863`) |
 | sack of Corinth: Sacked | 146 BCE | Socrates Koursoumis, “Ancient Corinth: History,” Odysseus, Ministry of Culture and… (`gr-864`) |
 | sack of Corinth: Refounded | 44 BCE | Socrates Koursoumis, “Ancient Corinth: History,” Odysseus, Ministry of Culture and… (`gr-864`) |
 | Polybius: Detained, Loeb | 167 – 151 BCE | “The Life and Works of Polybius,” introduction to Polybius, The Histories, trans. W. R.… (`gr-865`) |
@@ -1012,22 +1016,17 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Delos: Granted (EFA) | 167 BCE | École française d’Athènes, “8. Delos – a chronology,” accessed 23 October 2026, (`gr-867`) |
 | Delos: Granted (WHE) | 166 BCE | Mark Cartwright, “Delos,” World History Encyclopedia, accessed 23 October 2026, (`gr-867`) |
 | Delos: Sacked | 88 BCE | École française d’Athènes, “8. Delos – a chronology,” accessed 23 October 2026, (`gr-867`) |
-| Attalus III: Reigned | 138 – 133 BCE | Volker Kästner, “Pergamon and the Attalids,” in Pergamon and the Hellenistic Kingdoms of… (`gr-868`) |
-| Attalus III: Letters | 135 BCE | Carlos A. Picón and Seán Hemingway, eds., Pergamon and the Hellenistic Kingdoms of the… (`gr-868`) |
-| Attalus III: Left to Rome | 133 BCE | Volker Kästner, “Pergamon and the Attalids,” in Pergamon and the Hellenistic Kingdoms of… (`gr-868`) |
-| Archelaus: Sent to Greece | 88 BCE | John Rickard, “Siege of Piraeus, autumn 87 – spring 86 B.C.,” History of War, 11 December… (`gr-869`) |
-| Archelaus: Held Piraeus | 87 – 86 BCE | John Rickard, “Siege of Piraeus, autumn 87 – spring 86 B.C.,” History of War, 11 December… (`gr-869`) |
-| Archelaus: Lost Chaeronea | 86 BCE | John Rickard, “Siege of Piraeus, autumn 87 – spring 86 B.C.,” History of War, 11 December… (`gr-869`) |
-| Archelaus: Peace | 85 BCE | Jona Lendering, “Mithridates VI Eupator,” Livius.org, (`gr-869`) |
+| bequest of Attalus III: Willed to Rome | 133 BCE | Strabo, Geography 13.4.2, Loeb Classical Library edition (1928), LacusCurtius, (`gr-868`) |
+| bequest of Attalus III: Revolt | 133 – 129 BCE | Strabo, Geography 13.4.2, Loeb Classical Library edition (1928), LacusCurtius, (`gr-868`) |
+| Mithridatic Wars: Start | 89 BCE | Appian, The Mithridatic Wars 21–23, trans. Horace White, Livius.org, (`gr-869`) |
+| Mithridatic Wars: End | 63 BCE | Appian, The Mithridatic Wars 21–23, trans. Horace White, Livius.org, (`gr-869`) |
 | siege of Athens: Besieged | 87 – 86 BCE | John Rickard, “Siege of Piraeus, autumn 87 – spring 86 B.C.,” History of War, 11 December… (`gr-870`) |
 | siege of Athens: Taken | 1 March 86 BCE | John Rickard, “Siege of Piraeus, autumn 87 – spring 86 B.C.,” History of War, 11 December… (`gr-870`) |
 | Thessalonica: Founded | c. 316 – 315 BCE | M. Vickers, “Thessalonike,” in The Princeton Encyclopedia of Classical Sites, ed. Richard… (`gr-871`) |
 | Thessalonica: Capital | 146 BCE | M. Vickers, “Thessalonike,” in The Princeton Encyclopedia of Classical Sites, ed. Richard… (`gr-871`) |
 | Thessalonica: Pompey’s senate | 49 BCE | EBSCO Research Starters, “Thessalonica,” published September 2022, accessed 23 October… (`gr-871`) |
-| Philippi: Founded | 360 – 359 BCE | D. Lazarides, “Philippi,” in The Princeton Encyclopedia of Classical Sites, ed. Richard… (`gr-873`) |
-| Philippi: Taken by Philip | 356 BCE | D. Lazarides, “Philippi,” in The Princeton Encyclopedia of Classical Sites, ed. Richard… (`gr-873`) |
-| Philippi: Battle | 42 BCE | D. Lazarides, “Philippi,” in The Princeton Encyclopedia of Classical Sites, ed. Richard… (`gr-873`) |
-| Philippi: Paul’s visit | 49 CE | D. Lazarides, “Philippi,” in The Princeton Encyclopedia of Classical Sites, ed. Richard… (`gr-873`) |
+| Battle of Pharsalus: Date | 9 August 48 BCE | Appian, The Civil Wars 2.70–71, trans. Horace White (London: Macmillan, 1899), Perseus… (`gr-872`) |
+| Battle of Philippi: Date | October – November 42 BCE | Appian, The Civil Wars 4.105–108, trans. Horace White, Loeb Classical Library… (`gr-873`) |
 | Battle of Actium | 31 BCE | Roger B. McShane and Michael Witkoski, “Battle of Actium,” EBSCO Research Starters, 2022,… (`gr-874`) |
 | Caesarion: Born | 47 BCE | Arienne King, “Caesarion,” World History Encyclopedia, published 10 July 2018, accessed… (`gr-875`) |
 | Caesarion: Co-ruler | 44 BCE | Jona Lendering, “Ptolemy XV Caesarion,” Livius.org, last modified 10 August 2020,… (`gr-875`) |
@@ -1315,13 +1314,13 @@ gr-094: 1320; 1984; 1994
 gr-095: 1400; 1200
 gr-096: 1400; 1200
 gr-097: 1375
-gr-098: 1700; 1400
+gr-098: 1700
 gr-099: 1250; 1882; 1931
 gr-100: 1300
 gr-101: 1250; 1200
-gr-102: 1750; 1200; 334
-gr-103: 1300; 1230; 1180
-gr-104: 1500; 1400; 1250; 1175
+gr-102: 1750
+gr-103: 1300
+gr-104: 1500; 1400
 gr-105: 1360; 1320
 gr-106: 1400; 1209; 1280
 gr-107: 1250; 1150; 1200; 1175
@@ -1392,36 +1391,32 @@ gr-185: 650; 640; 1882
 gr-186: 670; 655
 gr-187: 655
 gr-188: 626; 585
-gr-189: 6500; 3250; 560; 146; 44
+gr-189: 6500; 3250
 gr-190: 102; 66; 68
-gr-191: 600; 569; 575; 520; 505
+gr-191: 600; 569; 575
 gr-192: 538; 522
 gr-193: 550; 540; 1853
 gr-194: 675; 748
-gr-195: 494
-gr-196: 618; 613; 480; 431
 gr-197: 507; 506; 490
-gr-198: 750; 550; 710; 650; 700
-gr-199: 1050; 499; 494
+gr-198: 710; 650
+gr-199: 1050
 gr-200: 499; 494; 480; 294
 gr-201: 600
 gr-202: 560; 550; 356; 1870
 gr-203: 733
-gr-206: 630; 550; 116; 117
+gr-206: 630
 gr-207: 630
-gr-208: 733; 680; 675; 212
-gr-209: 728; 483; 482
+gr-208: 733
+gr-209: 728
 gr-210: 688; 406; 405
-gr-211: 651; 650; 628; 627; 600; 460; 409
-gr-212: 720; 510; 444; 443
-gr-213: 709; 703; 588; 488; 510
-gr-214: 473; 282; 281; 209
-gr-215: 750; 720; 524; 474; 421
-gr-216: 600; 49
-gr-217: 575; 550; 218
+gr-211: 651; 650; 628; 627; 409
+gr-212: 720; 510
+gr-213: 709; 703
+gr-215: 750; 720
+gr-216: 600
+gr-217: 575
 gr-218: 647; 625; 600
-gr-219: 411; 220; 330
-gr-221: 615; 610; 570; 526
+gr-221: 615; 610
 gr-222: 664; 610; 593; 592
 gr-223: 730; 720; 444; 443
 gr-224: 660; 630; 525; 500
@@ -1430,12 +1425,11 @@ gr-226: 560; 547; 546
 gr-228: 776; 586; 582
 gr-229: 776; 400; 385; 408; 450
 gr-230: 776; 420
-gr-231: 404; 371; 192; 396
 gr-233: 370; 369
 gr-234: 700
 gr-235: 370; 369
-gr-236: 743; 724; 690; 670
-gr-237: 685; 668; 640; 600
+gr-236: 743; 724
+gr-237: 685; 668
 gr-238: 640; 637
 gr-239: 370; 369
 gr-240: 370; 369; 195
@@ -1462,17 +1456,17 @@ gr-264: 1933
 gr-265: 525; 371
 gr-266: 560
 gr-267: 520; 489; 491
-gr-268: 506; 480
+gr-268: 480
 gr-269: 560; 546
 gr-270: 504
 gr-271: 575; 560
-gr-272: 546; 420
+gr-272: 546
 gr-273: 494; 520
 gr-279: 594; 593; 487
 gr-280: 462; 461
 gr-281: 594; 593
 gr-282: 640; 636
-gr-283: 621; 594; 593
+gr-283: 621
 gr-284: 621; 620; 409; 408
 gr-285: 594; 593
 gr-286: 594; 593
@@ -1488,7 +1482,7 @@ gr-296: 594; 593; 561; 560
 gr-297: 561; 560; 546; 545; 528; 527
 gr-298: 561; 560; 546; 545; 534; 533
 gr-299: 560; 510; 546; 545
-gr-300: 528; 527; 510; 526; 525; 490
+gr-300: 528; 527; 510; 490
 gr-301: 525; 514
 gr-302: 514
 gr-303: 480; 477; 476
@@ -1513,10 +1507,10 @@ gr-324: 630; 570; 500
 gr-325: 540; 530
 gr-326: 570; 1844; 1845; 1900
 gr-327: 570; 565; 560
-gr-328: 560; 525; 515
+gr-328: 525; 515
 gr-329: 550; 1829
 gr-330: 530; 330
-gr-331: 530; 520; 510; 525
+gr-331: 530; 520
 gr-332: 610; 600; 500; 490
 gr-333: 640; 630; 490; 480
 gr-334: 560; 490; 480
@@ -1536,9 +1530,9 @@ gr-348: 610; 600
 gr-350: 676; 1896
 gr-351: 586
 gr-352: 540; 537
-gr-353: 648; 1974
+gr-353: 648
 gr-354: 612; 609; 598
-gr-355: 612; 609; 587; 579
+gr-355: 612; 609
 gr-356: 676
 gr-357: 632; 629
 gr-358: 544; 541
@@ -1547,10 +1541,10 @@ gr-361: 632; 629; 556; 553
 gr-362: 556; 553; 468; 465
 gr-364: 500
 gr-367: 585; 582; 581
-gr-368: 547; 546
+gr-368: 546
 gr-369: 528; 525
 gr-370: 585; 528; 525
-gr-371: 540; 536; 532; 528
+gr-371: 540; 536
 gr-372: 450
 gr-373: 540; 537
 gr-374: 504; 500
@@ -1571,22 +1565,22 @@ gr-388: 522; 486; 509; 493
 gr-391: 513
 gr-392: 499; 497
 gr-393: 513; 497
-gr-394: 499; 494; 493
+gr-394: 499; 493
 gr-395: 498; 499
 gr-396: 494; 495
 gr-397: 494
-gr-398: 511; 508; 476
+gr-398: 511; 476
 gr-399: 492
 gr-400: 507; 491; 493; 492
 gr-401: 490; 480
 gr-402: 490
 gr-403: 490
-gr-404: 524; 493; 490; 489
+gr-404: 524; 490; 489
 gr-405: 490
 gr-406: 490
 gr-407: 490; 1890; 1891
 gr-408: 490
-gr-409: 493; 480; 471; 459
+gr-409: 493; 480; 459
 gr-410: 483
 gr-411: 483
 gr-412: 483; 479; 467
@@ -1613,11 +1607,11 @@ gr-432: 480
 gr-433: 480
 gr-434: 480; 479
 gr-435: 479
-gr-436: 480; 479; 477; 471
+gr-436: 480; 479; 471
 gr-437: 479
 gr-438: 479; 356; 1700
 gr-439: 479
-gr-440: 484; 444; 443; 430; 413
+gr-440: 484; 444; 443
 gr-441: 472
 gr-442: 491; 479
 gr-444: 479
@@ -1633,10 +1627,10 @@ gr-454: 478
 gr-455: 478; 461; 450
 gr-456: 476; 477
 gr-457: 476; 374
-gr-458: 466; 470
+gr-458: 466
 gr-459: 470
-gr-460: 465; 464
-gr-461: 464; 469; 455; 458
+gr-460: 465
+gr-461: 464; 455; 458
 gr-462: 464; 469
 gr-463: 462; 461
 gr-464: 461
@@ -1650,27 +1644,27 @@ gr-471: 388
 gr-472: 425; 403
 gr-473: 501
 gr-474: 451; 445; 429
-gr-475: 460; 445; 458; 446
+gr-475: 460; 445
 gr-476: 457; 458
-gr-477: 457; 458; 446
-gr-478: 460; 454; 465; 457
+gr-477: 457; 458
+gr-478: 460; 454
 gr-479: 454
 gr-480: 449; 465
 gr-481: 446; 432; 431
 gr-482: 507; 506; 447; 378; 365
 gr-483: 454; 440; 443; 439; 432
 gr-484: 415; 414
-gr-485: 440; 439; 441
+gr-485: 440; 439
 gr-486: 454; 449; 446; 404
 gr-487: 493; 330; 86
 gr-488: 460; 404; 394; 392
-gr-489: 479; 443; 408
+gr-489: 443; 408
 gr-490: 525
 gr-491: 410; 404; 405; 357; 340
 gr-492: 440; 411
 gr-494: 450; 447; 432; 437
 gr-495: 447; 432; 1687; 1801; 1896; 1933
-gr-496: 447; 438; 430
+gr-496: 447; 430
 gr-497: 438
 gr-498: 443; 438; 1802; 1993
 gr-499: 445; 440; 1687; 1987; 1989
@@ -1689,41 +1683,39 @@ gr-513: 355
 gr-514: 508; 490; 480; 1931
 gr-515: 425; 421
 gr-516: 467; 458; 447
-gr-517: 444; 442; 433
+gr-517: 444; 433
 gr-518: 425; 424; 431; 413
 gr-519: 434; 433; 423
 gr-520: 425
-gr-521: 431; 404; 421; 405
+gr-521: 431; 404
 gr-522: 460; 424; 411; 395
-gr-524: 627; 435
+gr-524: 627
 gr-525: 433
 gr-526: 600; 432; 430
 gr-527: 432
 gr-528: 432; 431
-gr-529: 431; 421; 423
+gr-529: 431; 421
 gr-530: 469; 427; 426
 gr-532: 431; 404; 403
 gr-533: 430; 427
 gr-534: 430; 429
 gr-535: 427; 425; 422
-gr-536: 428; 427
 gr-537: 427
 gr-538: 429; 427
 gr-539: 425
 gr-540: 425
 gr-541: 431; 424; 422
-gr-542: 437; 424; 357
+gr-542: 437
 gr-543: 422
 gr-544: 476; 424; 422
 gr-545: 421
-gr-546: 427; 415; 413
+gr-546: 415; 413
 gr-547: 415; 407; 404
 gr-548: 418
 gr-549: 420; 418
 gr-550: 416
 gr-551: 416
 gr-552: 415; 413
-gr-553: 418; 458; 415; 307
 gr-554: 415
 gr-555: 415
 gr-556: 414; 413
@@ -1733,8 +1725,8 @@ gr-559: 426; 425; 413
 gr-560: 413
 gr-561: 413; 404
 gr-563: 413; 412
-gr-564: 412; 401; 395
-gr-565: 413; 388; 394
+gr-564: 412; 395
+gr-565: 413; 394
 gr-566: 420; 411
 gr-567: 411
 gr-568: 411
@@ -1745,7 +1737,7 @@ gr-572: 410
 gr-573: 410; 400
 gr-574: 406
 gr-575: 406
-gr-576: 406; 405; 404; 395
+gr-576: 405; 404; 395
 gr-577: 405
 gr-578: 405; 404
 gr-579: 404
@@ -1757,12 +1749,12 @@ gr-584: 403
 gr-585: 403; 401
 gr-586: 480; 323
 gr-588: 473
-gr-590: 534; 536; 533
-gr-591: 499; 490; 484; 456
+gr-590: 534; 536
+gr-591: 499; 490; 456
 gr-592: 458
 gr-593: 460; 450; 440; 430
 gr-594: 467
-gr-595: 468; 441; 413; 406
+gr-595: 468; 441; 406
 gr-597: 442; 441
 gr-599: 409
 gr-600: 485; 480; 455; 406
@@ -1782,7 +1774,6 @@ gr-616: 508; 473/472; 307/306
 gr-619: 401
 gr-620: 411; 362
 gr-621: 401; 399; 400
-gr-623: 444/3
 gr-624: 427
 gr-625: 399
 gr-626: 411
@@ -1791,7 +1782,7 @@ gr-629: 399
 gr-630: 399
 gr-631: 399
 gr-632: 460
-gr-639: 460; 457; 470; 469
+gr-639: 460
 gr-642: 480; 323; 450
 gr-643: 480; 450
 gr-644: 480; 1865; 1866; 1888
@@ -1802,15 +1793,15 @@ gr-657: 395; 387
 gr-658: 394
 gr-659: 394
 gr-660: 394
-gr-661: 405; 394; 393; 392
+gr-661: 405; 394
 gr-662: 387; 386
-gr-663: 396; 395; 382; 359
+gr-663: 396; 359
 gr-664: 395
 gr-665: 382; 379
 gr-666: 379
 gr-667: 378; 376
 gr-668: 371; 369; 362
-gr-669: 379; 375; 371; 364
+gr-669: 379; 375; 364
 gr-670: 375; 371; 338
 gr-671: 371
 gr-672: 371; 362; 364
@@ -1829,11 +1820,11 @@ gr-690: 411; 322
 gr-691: 404; 403
 gr-692: 338; 330; 322
 gr-693: 351; 341; 338
-gr-694: 346; 343; 330
+gr-694: 346; 330
 gr-695: 359; 336; 338
 gr-696: 359; 336
 gr-697: 359; 336
-gr-698: 356; 346; 353; 352
+gr-698: 356; 346
 gr-699: 338
 gr-700: 337; 334; 324
 gr-701: 356; 336; 323
@@ -1854,13 +1845,12 @@ gr-715: 333
 gr-716: 336; 330
 gr-717: 332
 gr-718: 332
-gr-719: 332
 gr-720: 331
 gr-721: 331
 gr-722: 331
 gr-723: 331
-gr-724: 5000; 331
-gr-725: 515; 330
+gr-724: 5000
+gr-725: 515
 gr-726: 330
 gr-727: 330
 gr-728: 330; 329
@@ -1872,7 +1862,7 @@ gr-734: 327
 gr-735: 327
 gr-736: 329; 327
 gr-737: 327; 311; 310
-gr-738: 327; 325; 326
+gr-738: 327; 325
 gr-739: 326
 gr-740: 326; 317
 gr-741: 326
@@ -1893,47 +1883,46 @@ gr-757: 750; 100; 322
 gr-758: 323; 316; 315
 gr-759: 320; 321
 gr-760: 306; 298
-gr-761: 333; 320; 306; 301
-gr-762: 307; 305; 304; 301; 294; 288
+gr-761: 320; 306; 301
+gr-762: 307; 294; 288
 gr-763: 305; 304
 gr-764: 292; 280; 226
 gr-765: 301
-gr-766: 323; 306; 285; 283; 282
+gr-766: 306; 283; 282
 gr-767: 323; 30; 306; 217
-gr-768: 311; 305; 301; 281
+gr-768: 311; 305; 281
 gr-769: 312; 63; 300; 190; 141
 gr-770: 306; 294; 168; 277
 gr-771: 323; 305; 281
 gr-772: 281
-gr-776: 300; 298; 281; 270; 268
-gr-777: 246; 245; 221
-gr-780: 301; 246; 241; 64
-gr-781: 309; 301; 141; 1927; 1937; 150
+gr-776: 300; 298; 270; 268
+gr-777: 246; 221
+gr-781: 309; 301
 gr-782: 281; 261; 170; 145
 gr-783: 250; 206; 135
 gr-784: 190; 162; 10
-gr-785: 155; 130; 140; 115
+gr-785: 155; 130
 gr-787: 280; 279; 278
 gr-788: 278; 189; 25
 gr-789: 282; 188; 133
 gr-790: 175; 150; 1878; 1886
 gr-791: 197; 1880
-gr-792: 223; 187; 212; 205; 190
-gr-793: 274; 168; 221; 217; 202; 198; 170
-gr-794: 217; 221
+gr-792: 223; 187; 212; 205
+gr-793: 274; 168
+gr-794: 217
 gr-795: 279; 220; 217; 189
 gr-796: 281; 251; 243; 146
-gr-797: 251; 243; 245; 213
-gr-798: 235; 222; 229; 227
+gr-797: 251; 245; 213
+gr-798: 235; 222; 227
 gr-799: 245; 241
-gr-801: 331; 323; 30
+gr-801: 331
 gr-804: 300; 280; 1420; 1994
 gr-805: 317; 307; 297
 gr-808: 270; 245
-gr-819: 212; 1906
+gr-819: 212
 gr-821: 213; 212
 gr-823: 360; 350
-gr-826: 281; 280; 279
+gr-826: 281; 280
 gr-828: 161; 126
 gr-829: 129; 128
 gr-835: 150; 100; 50; 84; 67; 1901
@@ -1944,31 +1933,33 @@ gr-841: 307
 gr-842: 341; 307; 270; 271
 gr-843: 307; 270
 gr-845: 323; 30
-gr-846: 306; 302; 297; 272; 288; 284; 273
-gr-847: 280; 275; 278; 276; 272
+gr-846: 306; 302; 297; 272; 288
+gr-847: 280; 275
 gr-848: 217; 168
-gr-849: 231; 229; 228
-gr-850: 205; 211
-gr-851: 221; 179; 220; 217; 197
-gr-852: 200
+gr-849: 229; 219
+gr-850: 214; 205
+gr-851: 221; 179; 197
+gr-852: 200; 197
 gr-853: 197
-gr-854: 207; 192; 195
-gr-856: 189
-gr-857: 197; 159; 188
+gr-854: 229; 198; 196; 174
+gr-855: 315; 308; 196
+gr-856: 192; 188
+gr-857: 190
 gr-858: 188
-gr-859: 180; 167; 149
+gr-859: 171; 168
 gr-860: 179; 168
-gr-861: 167; 168
-gr-862: 146; 120
-gr-863: 150; 146
-gr-864: 146; 44
-gr-865: 167; 151; 168; 152; 146
+gr-861: 168
+gr-862: 167; 149; 148
+gr-863: 146
+gr-864: 146
+gr-865: 167; 151; 146
 gr-867: 167; 166; 88
-gr-868: 138; 135; 133
-gr-869: 88; 87; 86; 85
+gr-868: 133; 129
+gr-869: 89; 63
 gr-870: 87; 86
-gr-871: 316; 315; 146; 49
-gr-873: 360; 359; 356; 42; 49
+gr-871: 316; 315
+gr-872: 48
+gr-873: 42
 gr-874: 31
 gr-875: 47; 44; 34; 30
 gr-876: 51; 31; 30

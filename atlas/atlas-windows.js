@@ -13,6 +13,7 @@
      siblings and the collection's home square with their names, and the place's name after the reveal. Nothing about the card's content moved. */
 (function (W) {
   "use strict";
+  const US_STATES_BOX = [-125.5, 24, -66.5, 49.5];   // lon0, lat0, lon1, lat1: the contiguous United States (the WWII windows' state lines; no other core admin-1 country reaches it)
   /* THE WAR WINDOW'S TIMELINE (2026-10-19; docs/atlas-v2-card-windows.md "The war window's timeline"). A war whose data has a front line or a picture that changes in two or more dated steps gets a slim rail under its
      window: a pin, play and pause, step buttons, the war's own years at its two ends and, under the pin, the step's month and year ("Mar 1943") where the step's date has a month, else the year. The steps come from the
      engine (`hub.warTimeline`): the years in which the faces of the war's two sides change, or — for the war that owns the front line — the front's plate dates. THE WAR SLICE CARRIES NO FRONT LINE (40 % of history.bin's
@@ -20,7 +21,7 @@
      on file:// through its twin) instead of the war slice (1.8 MB) — and never the whole history (9.1 MB; it did until 2026-10-19). `.claude/test-war-timeline.js` proves the list equals the front entities' `cards` in history.bin. */
   const WAR_FRONT_CARDS = new Set(["ww2-001"]);
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-  const yearText = (y) => (y < 0 ? (-y) + " BCE" : y === 0 ? "1 BCE" : y < 1000 ? y + " CE" : String(y));   // a CE year is bare from 1000 on; a short one keeps its era so "632" is never a number
+  const yearText = (y) => { const ad = W.FolioEra && W.FolioEra() === "ad"; return y <= 0 ? (y < 0 ? -y : 1) + (ad ? " BC" : " BCE") : y < 1000 ? (ad ? "AD " + y : y + " CE") : String(y); };   // the reader's era labels (Settings → Dates, 2026-11-18)   // a CE year is bare from 1000 on; a short one keeps its era so "632" is never a number
   const dateFrac = (d) => { const y = Math.floor(d / 10000), m = Math.floor(d / 100) % 100, dd = d % 100; return y + (Date.UTC(y, m - 1, dd) - Date.UTC(y, 0, 1)) / (365.25 * 86400000); };
   const stepText = (st) => (st.month ? MONTHS[st.month - 1] + " " + yearText(st.year) : yearText(st.year));
   /* the steps of a timeline from the engine's answer: the front's plates (each with a month) when the war owns them, else the change years; fewer than two is no timeline */
@@ -53,9 +54,10 @@
     let tlStop = () => {};   // removes the war timeline and stops its play (a war window only)
     let unhold = () => {};   // the hub is held while this window is pending (see AtlasEmbed.hold); let go at the first of: the window is mounted, it fell back to V1, it failed, it was stopped
     if (W.AtlasEmbed && W.AtlasEmbed.hold) { const let0 = W.AtlasEmbed.hold(); unhold = () => { unhold = () => {}; let0(); }; }   // the context app.js handed over, kept so a suite can mount synthetic windows (the fit sweep of test-atlas-windows.js) through the same code
-    const { CARD_BY_ID, CARD_MAP_LAYERS, CMAP_ANCHOR, CMAP_DEG, CMAP_HIRES, CMAP_LAYER_HIRES, CMAP_SEG, CMAP_SUBDIV, CMAP_ZLOC, CMAP_ZMAX, CMAP_ZMIN, DATA_BUNDLES, TINT_SEL, cardCollectionRoot, cardLocator, ensureData, gameCapFirst, locatorSiblings, paintSwords, ringsBBox, wrapLon } = X, S = X.S;
+    const { CARD_BY_ID, CARD_MAP_LAYERS, CMAP_ANCHOR, CMAP_DEG, CMAP_HIRES, CMAP_LAYER_HIRES, CMAP_SEG, CMAP_SUBDIV, CMAP_ZLOC, CMAP_ZMAX, CMAP_ZMIN, DATA_BUNDLES, TINT_SEL, cardCollectionRoot, cardLocator, cardMapKeys, ensureData, gameCapFirst, locatorSiblings, paintSwords, ringsBBox, wrapLon } = X, S = X.S;
     const cv = host.querySelector(".mc-canvas");
-    const layerName = host.getAttribute("data-map-layer"), key = host.getAttribute("data-map-key");
+    const layerName = host.getAttribute("data-map-layer");
+    let key = host.getAttribute("data-map-key") || "";   // a map card with no authored key (2026-11-15) leaves it empty, and the window reads its keys off the card's places below (`keyCard`, app.js cardMapKeys)
     const def = CARD_MAP_LAYERS[layerName];
     /* THE WINDOW THE ENGINE COULD NOT DRAW (Phase 5, decision 3): a plain sentence in the window's place and the card's own text around it. Nothing else the card offers depends on the map. */
     const plain = (why) => {
@@ -74,6 +76,7 @@
       ready() { return isReady; },
       settled() { return !!(win && win.isSettled()); },
       names() { return lastNames.slice(); },
+      stateNames() { return stN.out.map((o) => Object.assign({}, o)); },   // the other states named on a history window (otherStateNames)
       boxes() { return JSON.parse(JSON.stringify(lastBoxes)); },   // every name drawn and every mark standing in the last frame, as boxes in the window's CSS px, the names dropped for want of room, the controls' box — for the suites
       labels() { return lastLabels.map((l) => Object.assign({}, l)); },   // the war window's two names as drawn: { k: "v" | "l", n, x, y (the LABEL'S POINT, CSS px of the window: inside a face of the side when `ground`), tx, ty (the text's centre: the point itself, or beside it when `beside`), w (its width), ground, beside } — for the suites
       probe() { return win && win.api ? { spec: win.api.spec, dpr: win.api.dpr, cw: win.api.cw, ch: win.api.ch } : null; },   // the frame the window last drew: its engine spec and size — for the suites   // Phase 4b: the war window's two sides as drawn on it ("Rome", "Carthage"), for the suites   // Phase 4b: the engine's levels, tiles and water for THIS view are all in (ready() is the window being mounted)
@@ -82,12 +85,22 @@
     };
     host.classList.add("mc-loading");
     const sibCard = host.getAttribute("data-map-card") || "";
+    /* THE SECOND WORLD WAR'S WINDOWS DRAW THE US STATES (2026-11-18, on request: "all atlas windows within the World War II collection should also show US state borders"):
+       the core's admin-1 lines inside the contiguous states' box only (atlas-embed.js `admin1Box`) — never China's, Russia's or Britain's — in a war window's year too (the 48
+       states' borders were settled by 1912). Alaska and Hawaii have no inner admin-1 line to draw. */
+    const usStates = /^ww2-/.test(sibCard);
     const warAttr = host.classList.contains("map-war");
     const locKind = host.getAttribute("data-map-kind") || "point";
     const isMembers = host.classList.contains("map-members");   // an organisation's member countries as the targets, its seat as the dot (app.js cardMembers)
+    /* A SET OF AREAS IN TWO SHADES (`members.areas`, 2026-11-20, us-084: today's Indian reservations and Oklahoma's former ones). `data-map-areas` names a generated
+       set (atlas/data/<set>.js, bundle `area:<set>`, .claude/atlas-build/build-area-sets.js): two parts of delta-coded lon/lat rings, painted by the window on its own
+       canvas and cut by the land mask exactly as a locator's authored area is (`paintMasked`) — no engine primitive, so WebGL2 and the Canvas 2D path draw it alike.
+       The first part in the card's gold (TINT_AREA1), the second in a lighter gold (TINT_AREA2); the set's own `frame` opens the window. */
+    const areaSetName = isMembers ? String(host.getAttribute("data-map-areas") || "") : "";
+    let areaSet = null;
     const isWar = warAttr;   // a war window is drawn at a year of the war on the engine's history: its sides tinted in the years they fought, nothing outside them
     /* A GLOSSARY WINDOW (2026-10-23, the owner; docs/glossary-atlas-windows.md): host class `map-gloss`, the card windows' zoom, recentre and relief buttons (the host's markup since 2026-10-24, wired below like any window's; no globe button), a drag, a pinch or the wheel move and zoom it
-       (AtlasEmbed.view's own), and the term's place is THE ONLY thing marked: a gold square and the name for a point, the name alone for an area, and for `data-map-face` — a present-day country or province (as a
+       (AtlasEmbed.view's own), and the term's place is THE ONLY thing marked: a gold mark and the name for a point (the square a present-day capital's, the circle any other's, 2026-11-16), the name alone for an area, and for `data-map-face` — a present-day country or province (as a
        map card's), or a history.bin entity at `data-map-year`, THE YEAR OF ITS GREATEST EXTENT — the selection gold over its face; a people or a culture (`data-map-facekind`) is its presence alone (`peopleOnly`), no
        other people's. A year asks the hub for the WHOLE history (as Find it's area round does); until it lands the window is today's map centred on the place, and it is not settled. No siblings, no home square, no
        "Discovered!" chip and no `placesSeen`: a term is no card and the Personal Atlas is the cards' (Q-P3 c). On the still renderer (no WebGL2) a state of the past cannot be drawn, so the window is `plain` and
@@ -99,14 +112,50 @@
        joiners in a second tint). `data-map-year` and `data-map-groups` (history entity ids, `|` within a group, `;` between groups) come from app.js cardMembers; the hub
        loads the whole history (as a glossary window's state does) and each group is a highlight of that year's states. On the still renderer (no WebGL2) no past year can be
        drawn, so the window keeps today's countries (`data-map-key`) in gold, as it did before. */
+    /* A STATE OF THE PAST AS THE QUESTION (2026-11-19, the Historical States collection; docs/historical-states-card-plan.md): a map card on a layer flagged `past` (app.js CARD_MAP_LAYERS
+       `past-states`). Its shape is an entity of history.bin and its row of card-faces.js carries the YEAR OF ITS GREATEST EXTENT, the view's centre and the zoom (build-card-faces.js), so the
+       window asks the hub for the whole history, as a glossary window's state does, and draws that year: the state in the selection gold, every other state of the year plain. Unlike a
+       glossary window it is the card's QUESTION, so it is never today's map with nothing shaded: the window stays in its loading state until the history has arrived, and where it cannot
+       (no WebGL2; the file copy of the site, which has no twin of the whole history; a refused fetch) it prints one plain sentence. Nothing is named before the answer; after it, the
+       state by the card's own answer and the other states of that year (otherStateNames). No studied siblings and no scope switch: a place studied in another year is not on this map. */
+    const pastLayer = !isGloss && !isMembers && !isWar && !!(def && def.past);
+    let pastYear = null, pastView = null, pastOK = false;
     const memYear = isMembers && host.getAttribute("data-map-year") ? Number(host.getAttribute("data-map-year")) : null;
-    const memGroups = memYear != null ? String(host.getAttribute("data-map-groups") || "").split(";").map((g) => g.split("|").filter(Boolean)).filter((g) => g.length) : [];
+    /* a group's id written "-pol:…" is SUBTRACTED from its shade (`members.groups[].minus`, 2026-11-26, rm-343: "a secondary shade for the
+       areas that he added"): memGroups keeps the ids drawn, memMinus beside it the ids cut out (pack states or extents, painted by paintExtents) */
+    const memRaw = memYear != null ? String(host.getAttribute("data-map-groups") || "").split(";").map((g) => g.split("|").filter(Boolean)).filter((g) => g.some((x) => x[0] !== "-")) : [];
+    const memGroups = memRaw.map((g) => g.filter((x) => x[0] !== "-")), memMinus = memRaw.map((g) => g.filter((x) => x[0] === "-").map((x) => x.slice(1)));
     let memHist = false;
+    /* AN EXTENT AS A MEMBERS GROUP (2026-11-19, on request: gr-231's window "must show the borders of the whole Spartan state"; docs/atlas-v2-card-windows.md "An extent as a members
+       group"). A group may name history.bin EXTENTS (`pol:ext_…`, the authored or derived war extents) — Lacedaemon's two halves, `pol:ext_sparta` and `pol:ext_messenia`. The engine
+       draws an extent only where a war gives it a role (atlas.js `presShown`), so such ids are not engine highlights: the window asks the hub for their rings at the window's year
+       (`entityRings`, the worker's `face-rings`) and paints them itself — the group's tint over the land, and ONE outline round the union of the group's faces (no line where two of
+       its extents meet). Only a window whose group names an extent changes; on the still renderer (no history) its present-day `keys` are NOT tinted, since they would claim far more. */
+    const EXT_ID = /^pol:ext_/;
+    const memExt = memGroups.map((g) => g.filter((id) => EXT_ID.test(id))), memHasExt = memExt.some((g) => g.length > 0);
+    /* A BORDER PACK'S STATE AS A MEMBERS GROUP (2026-11-20; docs/atlas-v2-border-packs.md): an id history.bin does not carry but a pack of atlas/data/border-packs.js does
+       (`pol:russian_empire`) is painted exactly as an extent is — the group's tint over the land and one outline round the group — from the pack's rings in the window's year
+       (`hub.packRings`), the pack fetched by the hub the first time (`hub.startPack`). The card names it as any state (`members.groups[].ids`). Unlike an extent, on the still
+       renderer the present-day `keys` ARE tinted (they are the state's own ground today, as for any history state); a pack that cannot be read is the plain sentence. Read when
+       the window mounts (the index is in the atlas2cards bundle). */
+    const packOf = (id) => { const X = window.ATLAS_BORDER_PACKS; return X && X.ids && Object.prototype.hasOwnProperty.call(X.ids, id) ? X.ids[id].pack : null; };
+    const painted = (id) => EXT_ID.test(id) || !!packOf(id);
+    let memPaint = memExt, memHasPaint = memHasExt;
+    const extR = { key: "", asked: "", groups: null };
     // a members window may carry a timeline over its states' own years (`members.span`, 2026-10-29): "y0,y1"
     const memSpan = memYear != null && host.getAttribute("data-map-span") ? host.getAttribute("data-map-span").split(",").map(Number).filter((v) => isFinite(v)) : null;
     const readPts = (a) => (a ? a.trim().split(/\s+/).map((q) => q.split(",").map(Number)).filter((q) => q.length === 2 && isFinite(q[0]) && isFinite(q[1])) : null);
     const readRings = (a) => { if (!a) return null; const out = String(a).split(";").map((r) => readPts(r)).filter((r) => r && r.length >= 3); return out.length ? out : null; };
     const locArea = readRings(host.getAttribute("data-map-area")), locSpine = readPts(host.getAttribute("data-map-spine"));
+    /* LAND REGIONS (2026-11-26, on request, wh-436: "when you select a broad region on the backend, all islands and land within that region is
+       highlighted with its own borders … easier than having to manually align state borders with coastlines every time"). A locator with
+       `land: true` draws its rings out into the sea as generously as it likes: the fill is cut by the land mask (as every area's is), so the
+       coast and every island inside the rings come from the land itself, and the dashed outline is the UNION's outer edge only — stroked
+       twice as wide, then the union's fill cut out of it — so where rings overlap (a sea ring over a coast) no seam is drawn across land.
+       What stays authored is only where a border crosses land. */
+    const locLand = host.getAttribute("data-map-land") === "1";
+    // a ROUTE's lines (2026-11-20, the Silk Road): polylines separated by ";", points by a space (app.js cardLocatorWindowHTML)
+    const locRoutes = (() => { const a = host.getAttribute("data-map-routes"); if (!a) return null; const out = a.split(";").map((r) => readPts(r)).filter((r) => r && r.length >= 2); return out.length ? out : null; })();
     const locWithin = String(host.getAttribute("data-map-within") || "").trim().toLowerCase(), locLabelPt = readPts(host.getAttribute("data-map-label"));
     const zoomAttr = Number(host.getAttribute("data-map-zoom")) || 0;
     const root0 = sibCard ? cardCollectionRoot(sibCard) : null;
@@ -116,14 +165,94 @@
        finer level is in the same 4.3 MB file as the coarse one, so "never fetched" can only mean the file is not fetched): the card's own river from `rivers.js` is still drawn in gold. */
     const lightReader = !!(S.settings && S.settings.saveData) || !!(typeof navigator !== "undefined" && navigator.connection && navigator.connection.saveData === true);
     const isWaterSubject = () => { const w = window.ATLAS_CARD_FACES && window.ATLAS_CARD_FACES.water; return !!sibCard && !!w && w.cards.indexOf(sibCard) >= 0; };   // the registry kind of the locator's place (build-card-faces.js); a name only for a locator with no resolved place, decided there
-    const wantWater = (!!sibCard || !!hiRegion || isGloss) && !lightReader;   // a glossary window draws its rivers and lakes as a locator does
+    const wantWater = (!!sibCard || !!hiRegion || isGloss || pastLayer) && !lightReader;   // a glossary window draws its rivers and lakes as a locator does, and so does a state of the past: the Nile and the Euphrates are how a reader finds an early state
+    /* THE OWN PLACE'S MARK BY ITS KIND (2026-11-14, the owner: "'Aegean Sea' should not be a dot, but also a region, with a blue italicised label … apply this to other seas, lakes,
+       rivers"; "make the symbol for Mount Olympus … a mountain (triangle) instead of a dot. Apply this to other cards about individual mountains"). Decided by the place REGISTRY's kind,
+       never by the name in the window: for a card, `ATLAS_CARD_FACES.marks` (build-card-faces.js: `water` and `peak` lists of locator cards); for a glossary window, the registry kind its
+       table carries (`data-map-placekind`, app.js glossWindowHTML). A water place draws NO DOT — its name is a water name, blue (`waterInk`) and italic, standing on its point — and where
+       its outline is known (the locator's own `area`, or Find it's Natural Earth marine outline of the same name, `findit-waters.js`, listed per card as `marks.rings`) the water is
+       shaded as a sea area is. A water card asked as a QUESTION (the name not yet shown) whose outline is not known keeps its dot: without it the window would mark nothing. A mountain
+       or a hill draws the Atlas page's peak triangle (study.js markClass "peak") in the own mark's gold. */
+    const WATER_KINDS = /^(river|lake|sea|ocean|strait|gulf)$/, placeKind = isGloss ? String(host.getAttribute("data-map-placekind") || "") : "";
+    const marksHas = (k, id) => { const m = window.ATLAS_CARD_FACES && window.ATLAS_CARD_FACES.marks; return !!id && !!m && Array.isArray(m[k]) && m[k].indexOf(id) >= 0; };
+    const markList = (k) => marksHas(k, sibCard);
+    /* A SIBLING'S MARK BY ITS KIND TOO (2026-11-19, on request: "in all Ancient Greece atlas windows Mount Olympus must show the triangular mountain"; "the Aegean Sea must never be a dot"): the rule above
+       was the card's OWN place only, so every other card's window drew Mount Olympus and the Aegean Sea as red dots. A studied sibling whose place is water (`marks.water`, its locator kind
+       sea or shelf) or a desert (study.js areaOf) is its name alone, a water name blue and italic, an area's italic; one whose place is a mountain or a hill (`marks.peak`) the red peak triangle. */
+    const sibAreaOf = (d) => { if (d.kind === "battle") return null; if (d.kind === "sea" || d.kind === "shelf" || marksHas("water", d.id)) return "water"; const A = window.AtlasStudy; const a = A && A.areaOf ? A.areaOf(d.kind === "point" ? "" : d.kind, d.n) : null; return a; };
+    const waterName = () => locKind === "sea" || locKind === "river" || (isGloss ? WATER_KINDS.test(placeKind) : markList("water"));
+    const peakMark = () => (isGloss ? placeKind === "mountain" || placeKind === "hill" : markList("peak"));
+    /* THE CAPITAL'S SQUARE IN EVERY CARD WINDOW (2026-11-20, the owner: "Ensure Rome and Athens always have square icons instead of dots in atlas windows"). A point whose place is a
+       present-day national capital in the registry — the glossary windows' rule of 2026-11-16 — is the square, never the dot: the card's own mark (`capitalCard(sibCard)`, from
+       `ATLAS_CARD_FACES.marks.capital`, build-card-faces.js), a studied sibling (its card in that list, or its group named as one of those cards' places) and an `also` entry
+       named as one (`capitalName`). Rome and Athens are 136 of the 354 cards it covers. */
+    const capList = () => { const m = window.ATLAS_CARD_FACES && window.ATLAS_CARD_FACES.marks; return m && Array.isArray(m.capital) ? m.capital : null; };
+    const capitalCard = (id) => { const l = capList(); return !!id && !!l && l.indexOf(id) >= 0; };
+    let capNames = null;
+    const capitalName = (n) => {
+      const l = capList(); if (!l) return false;
+      if (!capNames) { capNames = new Set(); for (const id of l) { const c = CARD_BY_ID[id], lc = c && cardLocator(c); if (lc && lc.name) capNames.add(String(lc.name).trim().toLowerCase()); } }
+      return capNames.has(String(n || "").trim().toLowerCase());
+    };
+    let wRings = null, wRingsAsked = false;   // the water's own outline out of findit-waters.js: null not yet known, false none
+    function waterRings() {
+      if (locArea || !dot || !waterName()) return null;
+      if (wRings !== null) return wRings || null;
+      const look = () => { const T = window.ATLAS_FINDIT_WATERS && window.ATLAS_FINDIT_WATERS.waters, r = T && T[String(dot.n || "").trim().toLowerCase()]; return r && r.length ? r : false; };
+      if (window.ATLAS_FINDIT_WATERS) { wRings = look(); return wRings || null; }
+      // fetched only where it will answer: a card listed in `marks.rings`, or a glossary sea, ocean, gulf or strait (the table holds no lake but one and no river)
+      const worth = isGloss ? /^(sea|ocean|strait|gulf)$/.test(placeKind) : markList("rings");
+      if (!worth || !DATA_BUNDLES.atlas2waters) { wRings = false; return null; }
+      if (!wRingsAsked) { wRingsAsked = true; ensureData("atlas2waters").then(() => { wRings = look(); if (wRings && win && !stopped) win.schedule(); }, () => { wRings = false; }); }
+      return null;
+    }
+    /* AREAS SHADED, NEVER A DOT (2026-12-04, the owner: "in atlas windows anywhere on the site, regions larger than a single location or settlement (i.e. islands, straits, lakes,
+       oceans, deserts, mountain ranges, continents, etc.) should always appear by having their area highlighted, and should never be marked only by a dot"). The place's own
+       outline out of atlas/data/area-outlines.js (build-area-outlines.js: the Atlas's own coast for an island, water.bin for a lake, Natural Earth's region and marine polygons,
+       OpenStreetMap's for a historical region), keyed by the glossary slug (`data-map-gloss`) or the card. Land is shaded in the selection's gold, cut to the land; water in the
+       water's blue, cut to the water; the window draws no dot for it and stands its name on its ground. A studied sibling with an outline is shaded lightly in the siblings' red
+       and named, never a dot. A place the file does not answer keeps the drawing it had. The file is asked for before the first frame (`need`), so the dot never flashes. */
+    const glossSlug = isGloss ? String(host.getAttribute("data-map-gloss") || "") : "";
+    const AREA_PLACE = /^(sea|ocean|strait|gulf|lake|island|island-group|range|region)$/;
+    const outlineCard = (id) => !!id && marksHas("outline", id);
+    const ownOutlineWorth = () => !locArea && (isGloss ? !!glossSlug && AREA_PLACE.test(placeKind) : outlineCard(sibCard));
+    const outlineCache = new Map();
+    function outlineOf(placeId) {
+      const T = window.ATLAS_AREA_OUTLINES; if (!T || !placeId) return null;
+      if (outlineCache.has(placeId)) return outlineCache.get(placeId);
+      const e = T.places && T.places[placeId]; let v = null;
+      if (Array.isArray(e) && Array.isArray(e[1])) {
+        const rings = e[1].map((flat) => { const r = []; for (let i = 0; i + 1 < flat.length; i += 2) r.push([flat[i], flat[i + 1]]); return r; }).filter((r) => r.length >= 3);
+        if (rings.length) v = { water: e[0] === "w" || e[0] === "k", lake: e[0] === "k", rings };   // a lake ("k") is not in the sea mask: painted unmasked
+      }
+      outlineCache.set(placeId, v); return v;
+    }
+    function ownOutline() {
+      if (locArea || !dot) return null;
+      const T = window.ATLAS_AREA_OUTLINES; if (!T) return null;
+      const id = isGloss ? (T.gloss || {})[glossSlug] : (T.cards || {})[sibCard];
+      return outlineOf(id);
+    }
+    const sibOutline = (cardId) => { const T = window.ATLAS_AREA_OUTLINES; return T && cardId ? outlineOf((T.cards || {})[cardId]) : null; };
     /* RELIEF FOLLOWS THE ATLAS (2026-10-18, the owner's decision c): a map card, a locator and a war window draw relief when the reader has it on in the Atlas's Legend, at the
        strength set there (AtlasEmbed.reliefSetting: the Atlas's saved layers, re-read on change), and never under light mode or on a cellular connection — the idle warm-up's own
        two rules (app.js lightMode / onCellular), since the L0 sheet alone is 9 MB. Find it never asks for it. */
     const onCellular = (() => { try { return !!(typeof navigator !== "undefined" && navigator.connection && navigator.connection.type === "cellular"); } catch (e) { return false; } })();
     const reliefNow = () => { const r = !lightReader && !onCellular && window.AtlasEmbed && window.AtlasEmbed.reliefSetting ? window.AtlasEmbed.reliefSetting() : null; return r && r.on ? { relief: true, strength: r.strength } : { relief: false }; };
     const subdiv = sibCard ? (CMAP_SUBDIV[(root0 || {}).id] || null) : null;
-    const sib = sibCard ? locatorSiblings(sibCard) : { dots: [], termName: new Map(), own: new Set() };
+    /* a map card's window draws the collection's studied places too (app.js cardMapHTML `data-map-sib`, 2026-11-07); it stays a map card in everything else */
+    const sibOf = sibCard || (!isGloss && !isWar && !pastLayer ? host.getAttribute("data-map-sib") || "" : "");
+    /* THE SCOPE SWITCH (2026-11-18, on request: "in the top left of every atlas window should be a switch to depict either all the locations within the collection (current system) or all
+       unlocked locations in all history/science/philosophy collections"): "col" draws this collection's studied places (locatorSiblings), "all" every studied place of every History, Science and
+       Philosophy collection (app.js locatorSiblingsAll). A per-viewer convenience in localStorage (`folio.atlasWinScope`), shared by every window on the page through `folio:winscope`. */
+    const SCOPE_KEY = "folio.atlasWinScope";
+    const scopeNow = () => { try { return localStorage.getItem(SCOPE_KEY) === "all" ? "all" : "col"; } catch (e) { return "col"; } };
+    const sibFor = () => (!sibOf ? { dots: [], termName: new Map(), own: new Set() } : scopeNow() === "all" && X.locatorSiblingsAll ? X.locatorSiblingsAll(sibOf) : locatorSiblings(sibOf));
+    let sib = sibFor();
+    /* A MAP CARD WHOSE KEY IS ITS PLACES (2026-11-15, docs/map-cards.md "The key is the card's places"): no `data-map-key`, so the shaded shape is the card's places read through card-faces.js
+       (cardMapKeys) once `atlas2cards` and the light card → places index `atlas2places` are in; a sibling map card drawn on this window is resolved the same way */
+    const keyCard = !key && !sibCard && !isGloss && !isWar && !isMembers ? host.getAttribute("data-map-sib") || "" : "";
+    const sibKeyless = sib.dots.some((d) => d.map && !d.map.keys.length);
     const anchor = (() => {
       const a = sibCard && root0 ? CMAP_ANCHOR[root0.id] : null;
       if (!a || isWar) return null;   // a war window spends red on the defeated side
@@ -132,27 +261,46 @@
       return me && String(me.name || "").trim().toLowerCase() === k ? null : a;
     })();
     const wantsOwnRiver = !isWar && locKind === "river" && sib.own && sib.own.size > 0;
-    const wantsAlt = !!(S.settings && S.settings.mapAlt) && !sibCard && !!key;   // "Describe geography maps": the sentence naming the shaded shape's neighbours (docs/atlas-v2-phase5-plan.md §4.3)
+    const wantsAlt = !!(S.settings && S.settings.mapAlt) && !sibCard && (!!key || !!keyCard);   // "Describe geography maps": the sentence naming the shaded shape's neighbours (docs/atlas-v2-phase5-plan.md §4.3)
     const need = [ensureData("atlas2"), ensureData("atlas2embed"), ensureData("atlas2cards")];
+    if (keyCard || sibKeyless) need.push(ensureData("atlas2places"));
     if (wantsAlt) need.push(ensureData("atlas2nbr"));
+    if (areaSetName) need.push(ensureData("area:" + areaSetName));
     if (isWar) need.push(ensureData("atlas2wars"));
+    // the area's own outline, and a studied sibling's (AREAS SHADED, NEVER A DOT); which cards have one is in card-faces.js (`marks.outline`), so it is asked once that file is in
+    if (DATA_BUNDLES.atlas2areas) need.push(ensureData("atlas2cards").then(() => (ownOutlineWorth() || (!isWar && sib.dots.some((d) => outlineCard(d.id))) ? ensureData("atlas2areas").then(() => true, () => true) : true)).catch(() => true));   // never a reason to fail the window: without the file it draws as it did
     if (wantsOwnRiver) { need.push(ensureData("rivers1")); if (hiRegion && DATA_BUNDLES["river_" + hiRegion]) need.push(ensureData("river_" + hiRegion)); }
     let FACES = null, targets = [], dot = null, ownLines = null, ownName = "";
     let ownRiverDone = false;
     const hubOptions = { host: {} };
     const wantsFront = isWar && WAR_FRONT_CARDS.has(sibCard);   // the war that owns the front line reads the Second World War slice (see WAR_FRONT_CARDS), on file:// too
     if (isWar) { hubOptions.needHistory = wantsFront ? "ww2" : "wars"; hubOptions.ownHolds = 1; }
-    if (glossYear != null || (memYear != null && memGroups.length)) { hubOptions.needHistory = "full"; hubOptions.ownHolds = 1; }   // a state at its greatest extent: the whole history (a hub on a war slice with no window on it is replaced)   // a hub on the other slice is replaced when no other window or pending window is on it (AtlasEmbed.ensure)
+    if (glossYear != null || pastLayer || (memYear != null && memGroups.length)) { hubOptions.needHistory = "full"; hubOptions.ownHolds = 1; }   // a state at its greatest extent: the whole history (a hub on a war slice with no window on it is replaced)   // a hub on the other slice is replaced when no other window or pending window is on it (AtlasEmbed.ensure)
     let tlSteps = [], tlIdx = -1, tlSpan = null;   // the timeline's steps (none: no timeline), the step the pin stands on, the war's own years
     const tlStep = () => (tlIdx >= 0 ? tlSteps[tlIdx] : null);
     function model() {
       FACES = window.ATLAS_CARD_FACES; const L = FACES && FACES.layers[layerName]; if (!L) return false;
+      if (!key && keyCard) { key = cardMapKeys(CARD_BY_ID[keyCard]).join("|"); if (!key) return false; host.setAttribute("data-map-key", key); }   // written back: the host contract (`data-map-key`) holds once the window has its model
       if (key) for (const k of key.split("|")) { const t = L[k]; if (!t) return false; targets.push({ n: k, id: t[0], c: [t[1], t[2]], b: [t[3], t[4], t[5], t[6]] }); }
+      if (pastLayer) {   // the year, the view and the zoom are the row's own (build-card-faces.js); the name the window writes after the answer is the card's answer, not the layer's key
+        const t = targets.length ? L[targets[0].n] : null; if (!t || !isFinite(t[7])) return false;
+        pastYear = t[7]; pastView = [t[8], t[9], t[10]]; host.setAttribute("data-map-year", String(pastYear));
+        const pc = CARD_BY_ID[host.getAttribute("data-map-sib") || ""], an = pc ? String(pc.answerText || pc.answer || "").replace(/<[^>]+>/g, "").trim() : "";
+        if (an) targets[0].n = an;
+      }
       if (glossFace) targets.push({ n: host.getAttribute("data-map-atname") || "", id: glossFace, c: null, b: null });   // the glossary window's face: framed by its own `at` and zoom (fit), tinted by id
       const atAttr = host.getAttribute("data-map-at");
       if (atAttr) { const at = atAttr.split(",").map(Number); if (at.length !== 2 || !isFinite(at[0]) || !isFinite(at[1])) return false; dot = { n: host.getAttribute("data-map-atname") || "", c: at }; }
       else { const dn = host.getAttribute("data-map-dot"); if (dn) { const D = FACES.dots[layerName] || {}; const p = D[dn]; if (!p) return false; dot = { n: p[3] || dn, c: [p[0], p[1]] }; } }
-      if (!targets.length && !dot && !isWar) return false;
+      if (areaSetName) {
+        const A = window.ATLAS_AREA_SETS && window.ATLAS_AREA_SETS[areaSetName]; if (!A || !Array.isArray(A.parts) || !A.parts.length) return false;
+        const dec = (e) => { const out = []; let x = e[0], y = e[1]; out.push([x / A.q, y / A.q]); for (let i = 2; i < e.length; i += 2) { x += e[i]; y += e[i + 1]; out.push([x / A.q, y / A.q]); } return out; };
+        /* only the parts the card names a shade for (2026-11-26, on request, us-084: "Remove the former Oklahoma territories
+           from the atlas") — a card naming one shade draws the set's first part alone */
+        const nParts = Math.max(1, parseInt(host.getAttribute("data-map-areas-n"), 10) || A.parts.length);
+        areaSet = { frame: A.frame, parts: A.parts.slice(0, nParts).map((pt) => ({ id: pt.id, rings: pt.rings.map(dec) })) };
+      }
+      if (!targets.length && !dot && !isWar && !areaSet) return false;
       if (wantsOwnRiver) {   // the card's own river, by its name or a glossary alias, out of rivers.js (and the frame's hi-res set where there is one)
         const LOW = window.RIVERS || [], HR = hiRegion && window.HIRES_RIVER ? window.HIRES_RIVER[hiRegion] : null;
         const RIV = HR ? LOW.filter((r) => !HR.sup.has(String(r.n))).concat(HR.rivers) : LOW;
@@ -167,16 +315,41 @@
     const DEG = CMAP_DEG;
     const ringsBox = (rings) => ringsBBox(rings);
     function fit() {
+      /* AN OUTLINED AREA IS FRAMED ON ITS OUTLINE (2026-12-04, with AREAS SHADED, NEVER A DOT): where the window was given no zoom, it opens centred on the area's
+         box with the area about half the window across — Tanegashima at a continent's zoom was a shading too small to see, the Sahara at a city's too big to read */
+      const oo0 = !zoomAttr && !targets.length ? ownOutline() : null;
+      if (oo0) {
+        const b = ringsBox(oo0.rings);
+        if (b[2] - b[0] < 180) {
+          const lat0 = (b[1] + b[3]) / 2, span = Math.max(b[3] - b[1], (b[2] - b[0]) * Math.cos(lat0 * DEG), 0.05);
+          home = { lon: wrapLon((b[0] + b[2]) / 2), lat: lat0, zoom: Math.max(CMAP_ZMIN, Math.min(60, 0.5 / (0.46 * DEG * span))) };
+          return;
+        }
+      }
       if (isGloss) { const g = dot ? dot.c : [0, 0]; home = { lon: g[0], lat: g[1], zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || CMAP_ZLOC)) }; return; }   // the generator framed it (build-glossary-places.js)
+      if (pastLayer && pastView) { home = { lon: pastView[0], lat: pastView[1], zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || pastView[2] || 4)) }; return; }   // a state of the past: framed by its row (build-card-faces.js)
       const at = targets.length ? targets[0].c : dot ? dot.c : [0, 0];
       let lon = at[0], lat = at[1], z = targets.length ? 4 : CMAP_ZLOC;
       /* a river that IS the question (app.js cardLocatorFront: the window on the card's front, not yet named) is framed on its own traced line rather than on its
          mouth, so the whole river is in view — only the stretches within 25° of the locator's point, since a rivers.js name may also hold a namesake's (the Colorado's in Argentina) */
       const riverExt = !host.hasAttribute("data-map-named") && locKind === "river" && ownLines && dot ? ownLines.filter((l) => l && l.length > 1 && l.some((q) => Math.abs(q[0] - dot.c[0]) < 25 && Math.abs(q[1] - dot.c[1]) < 25)) : null;
-      const ext = locArea || (locSpine ? [locSpine] : null) || (riverExt && riverExt.length ? riverExt : null);
+      const ext = locArea || (locSpine ? [locSpine] : null) || locRoutes || (riverExt && riverExt.length ? riverExt : null);
       if (!targets.length && ext && ext.length) {
         const b = ringsBox(ext); lon = wrapLon((b[0] + b[2]) / 2); lat = (b[1] + b[3]) / 2;
         const span = Math.max(b[3] - b[1], (b[2] - b[0]) * Math.cos(lat * DEG), 0.2); z = 0.85 / (0.46 * DEG * span);
+      }
+      /* A PERSON'S PLACES ARE FRAMED TOGETHER (2026-11-18): a locator whose `also` entries carry a role (birth, death, capital) opens on all of them, not on its first dot alone */
+      if (!targets.length && !(ext && ext.length) && dot && sibOf && !isMembers) {
+        const ml = cardLocator(CARD_BY_ID[sibOf]), pts = ((ml && ml.also) || []).filter((a) => a.role).map((a) => a.at);
+        if (pts.length) {
+          const all = [dot.c].concat(pts), xs = all.map((q) => q[0]), ys = all.map((q) => q[1]);
+          const x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys);
+          if (x1 - x0 < 180) { lon = (x0 + x1) / 2; lat = (y0 + y1) / 2; const span = Math.max(y1 - y0, (x1 - x0) * Math.cos(lat * DEG), 0.2); z = Math.max(CMAP_ZLOC, Math.min(10, 0.5 / (0.46 * DEG * span))); }
+        }
+      }
+      if (!targets.length && areaSet && areaSet.frame) {   // a set of areas: its own frame (the contiguous United States for the reservations)
+        const b = areaSet.frame; lon = (b[0] + b[2]) / 2; lat = (b[1] + b[3]) / 2;
+        const span = Math.max(b[3] - b[1], (b[2] - b[0]) * Math.cos(lat * DEG), 0.2); z = 1.25 / (0.46 * DEG * span);   // the country fills the window (a reservation is small: every pixel counts)
       }
       if (targets.length) {
         let x0 = 180, y0 = 90, x1 = -180, y1 = -90; for (const t of targets) { if (t.b[0] < x0) x0 = t.b[0]; if (t.b[1] < y0) y0 = t.b[1]; if (t.b[2] > x1) x1 = t.b[2]; if (t.b[3] > y1) y1 = t.b[3]; }
@@ -187,13 +360,21 @@
       home = { lon, lat, zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || z)) };
     }
     // colours of the marks' labels, from the theme as V1 read them
-    let ink = "#221808", halo = "rgba(255,255,255,0.94)", font = "system-ui, sans-serif", water = "rgba(31,122,170,0.72)";
+    let ink = "#221808", halo = "rgba(255,255,255,0.94)", font = "system-ui, sans-serif", areaFont = "Georgia, serif", water = "rgba(31,122,170,0.72)", waterInk = "#204d6f";
     function cols() {
       const cs = getComputedStyle(document.body), g = (n) => (cs.getPropertyValue(n) || "").trim();
       const rgb = (h) => { h = String(h).replace("#", ""); if (h.length === 3) h = h.split("").map((c) => c + c).join(""); const n = parseInt(h, 16) || 0; return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; };
       const p = rgb(g("--paper") || "#fff"), dark = (p[0] * 0.299 + p[1] * 0.587 + p[2] * 0.114) < 128;
       ink = dark ? "#ffffff" : "#221808"; halo = dark ? "rgba(0,0,0,0.9)" : "rgba(255,255,255,0.94)"; font = g("--sans") || "system-ui, sans-serif";
+      /* AN AREA'S NAME IS IN THE SERIF (2026-11-19, on request: "names of states, regions, peoples, bodies of water, deserts, mountain ranges and other areas in a different font from specific
+         point locations — a serif"): a state, a war side, a region, a water, a range is set in the theme's serif (study.js areaSerif: --serif, else --display, else Lora, all already loaded);
+         a city's, a site's, a battle's, a building's or a peak's name keeps the sans */
+      areaFont = (window.AtlasStudy && window.AtlasStudy.areaSerif) ? window.AtlasStudy.areaSerif(g("--serif"), g("--display")) : (g("--serif") || "Georgia, serif");
       water = dark ? "rgba(120,170,220,0.8)" : "rgba(31,122,170,0.72)";
+      /* a water NAME's ink (2026-11-14, the owner: "a blue italicised label to indicate it's a body of water"): the Atlas page's own `waterInk` (atlas.js readPalette, the one
+         definition) — a deep blue-ink by day (the ink mixed half toward rgb(31,122,170)), a pale blue at night (rgb(140,204,255) a little toward the paper) */
+      const k = rgb(g("--ink") || "#1d1b29"), mixC = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
+      waterInk = "rgb(" + (dark ? mixC([140, 204, 255], p, 0.12) : mixC(k, [31, 122, 170], 0.5)).join(",") + ")";
     }
     const tintFill = "rgba(" + TINT_SEL.rgb + "," + TINT_SEL.fillA + ")";
     const SEG = CMAP_SEG;
@@ -232,6 +413,47 @@
        it is inside, else the nearest inside point along its axes) — on the side's biggest face on screen that has room: the name's box wholly inside the frame, clear of the zoom controls and of the other side's name; the next face when it has
        not; and only when no face of the side has room the best face's point pushed in (and `ground: false` in `labels()`). The point is kept as a point on the sphere, so a pan or a pinch carries it with the map and the next rest asks again.
        Until the first answer (a worker round trip after the first full frame) the window is not settled and draws no names; if the worker never answers the old centroid stands. `labels()` is what the suites read. */
+    let winHub = null;   // the hub this window is drawn by (mountWindow)
+    /* EVERY STATE ON A HISTORY WINDOW IS NAMED (2026-11-18, on request: "in atlas windows depicting states with timelines and/or a legend … on the atlas, states (both highlighted and
+       other states on the map) should have name labels"). A war window and a members window on a past year's borders: the hub's `statesAt(year)` (each polity alive then, with the name
+       the Atlas shows for it that year), each name on a point inside its own face (`faceAnchors`, asked at rest, the war sides' and Find it's anchor), the biggest faces on screen first;
+       a name whose box would leave the frame, cover the zoom controls or the scale bar, or meet a mark or a name already placed is left out. A war side's principal keeps its own label
+       (warMarks) and is not named twice. `host._folioMap.stateNames()` is what a suite reads. */
+    const stN = { key: "", asked: "", rows: null, states: null, byFace: null, year: null, out: [] };
+    function otherStateNames(st, api, ctx, taken, yearNow) {
+      if (!winHub || winHub.canvas2d || !winHub.statesAt || !winHub.faceAnchors || yearNow == null) return;
+      const W = api.cw, H = api.ch;
+      if (stN.year !== yearNow || !stN.states || !stN.states.length) { stN.year = yearNow; stN.rows = null; stN.asked = ""; stN.states = (winHub.statesAt(yearNow) || []).filter((x) => String(x.n || "").trim()); stN.byFace = new Map(stN.states.map((x) => [x.face, x])); }
+      if (!stN.states.length) return;
+      const key = [st.lon.toFixed(3), st.lat.toFixed(3), st.zoom.toFixed(3), W, H, api.level, yearNow].join();
+      if (!api.fast && stN.asked !== key) {
+        stN.asked = key; const y0 = yearNow;
+        winHub.faceAnchors(stN.states.map((x) => x.face)).then((rows) => { if (stopped || stN.asked !== key || stN.year !== y0) return; stN.rows = rows; if (win) win.schedule(); }, () => {});
+      }
+      if (!stN.rows) return;
+      const skipFaces = new Set((lastLabels || []).filter((l) => l.principal || l.ground).map((l) => l.face));
+      const skipNames = new Set((lastLabels || []).map((l) => String(l.n || "").trim().toLowerCase()));
+      /* a state of the past (pastLayer) is named once, by its card's answer at its label point: the Atlas's own name for it that year (the layer's key) is not written a second time */
+      if (pastOK) { if (key) skipNames.add(key.split("|")[0].trim().toLowerCase()); if (targets.length) skipNames.add(String(targets[0].n || "").trim().toLowerCase()); }
+      ctx.save(); ctx.font = "500 11px " + areaFont; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.lineJoin = "round"; ctx.lineWidth = 3;
+      const hit = (b, o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1], placed = taken.slice(), out = [];
+      const rows = stN.rows.filter((r) => r.v && stN.byFace.has(r.face) && !skipFaces.has(r.face)).sort((a, b) => (b.km2 || 1) * Math.max(0.02, b.vis) - (a.km2 || 1) * Math.max(0.02, a.vis));
+      const seen = new Set();
+      for (const r of rows) {
+        const sx = stN.byFace.get(r.face), text = String(sx.n).trim(), lk = text.toLowerCase(); if (seen.has(lk) || skipNames.has(lk)) continue;
+        const bw = ctx.measureText(text).width / 2 + 3, bh = 8; let at = null;
+        for (const q of r.pts && r.pts.length ? r.pts : [{ v: r.v }]) {
+          const p = api.projectV(q.v[0], q.v[1], q.v[2]); if (p[2] <= 0.02) continue;
+          const b = [p[0] - bw, p[1] - bh, p[0] + bw, p[1] + bh];
+          if (b[0] < 3 || b[2] > W - 3 || b[1] < 3 || b[3] > H - 3 || placed.some((o) => hit(b, o))) continue;
+          at = p; placed.push(b); break;
+        }
+        if (!at) continue;
+        seen.add(lk); ctx.strokeStyle = halo; ctx.strokeText(text, at[0], at[1]); ctx.fillStyle = ink; ctx.fillText(text, at[0], at[1]); out.push({ id: sx.id, n: text, x: at[0], y: at[1] });
+      }
+      stN.out = out;
+      ctx.restore();
+    }
     let warSides = null, lastNames = [], lastLabels = [], warHub = null, lastBoxes = { names: [], marks: [], dropped: [], ctl: null };
     const anch = { asked: "", key: "", rows: null, state: "none", timer: 0 };   // state: none | wait | have | failed
     const viewKey = (st, cw, ch, level) => [st.lon.toFixed(4), st.lat.toFixed(4), st.zoom.toFixed(4), cw, ch, level, tlStep() ? tlStep().date || tlStep().year : ""].join();   // the level is in it: the faces are asked for at the level the view draws
@@ -256,7 +478,7 @@
       const cvR = cv.getBoundingClientRect(), zc = host.querySelector(".mc-zoom");
       if (!api.fast || !warMarks.ctl) { const zr = zc ? zc.getBoundingClientRect() : null; warMarks.ctl = zr && zr.width ? [zr.left - cvR.left - 6, zr.top - cvR.top - 6, zr.right - cvR.left + 6, zr.bottom - cvR.top + 6] : null; }
       const ctl = warMarks.ctl;
-      ctx.save(); ctx.font = "600 12.5px " + font; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.save(); ctx.font = "600 12.5px " + areaFont; ctx.textAlign = "center"; ctx.textBaseline = "middle";
       const placed2 = [], named = [], labelsNow = [];
       const hit = (b, o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1];
       // per side: its name, the name's width, and the points inside its faces (the biggest face on screen first, each face's best point first) that are on the globe's near side
@@ -272,7 +494,8 @@
         return { k, sd, text, w, bw: w / 2 + 3, bh: 9, pts, principal: !!own.length };
       }).filter(Boolean);
       const boxAt = (o, x, y) => [x - o.bw, y - o.bh, x + o.bw, y + o.bh];
-      const roomy = (o, x, y) => { const b = boxAt(o, x, y); return b[0] >= 3 && b[2] <= W - 3 && b[1] >= 3 && b[3] <= H - 3 && !(ctl && hit(b, ctl)); };
+      const sbW = scaleBar(api, st), sbB = sbW ? sbW.box : null;
+      const roomy = (o, x, y) => { const b = boxAt(o, x, y); return b[0] >= 3 && b[2] <= W - 3 && b[1] >= 3 && b[3] <= H - 3 && !(ctl && hit(b, ctl)) && !(sbB && hit(b, sbB)); };
       /* where the name's text goes for a point inside a face: centred on it; and, when the faces are small and the names crowd, beside it with the point at the box's edge (right, left, above, below) — the point is still on the
          side's ground, the text is next to it, as a name stands beside a dot. Ranked: every point with the name ON it first (best point first), and only then the names beside a point (a name over somebody else's ground is the thing to avoid). */
       for (const o of info) { o.opts = []; o.pts.forEach((p, n) => { [[0, 0], [o.bw, 0], [-o.bw, 0], [0, -o.bh], [0, o.bh]].forEach((d, v) => { const tx = p[0] + d[0], ty = p[1] + d[1]; if (roomy(o, tx, ty)) o.opts.push({ p, t: [tx, ty], rank: (v ? 1000 : 0) + n, beside: v > 0 }); }); }); }
@@ -298,18 +521,159 @@
       lastNames = named; lastLabels = labelsNow;
       ctx.restore();
     }
+    /* THE SCALE BAR (2026-11-14, the owner: "add a thin bar in the bottom left indicating the distances/length of that bar on the map"): a thin line with an end tick at each end
+       in the window's bottom-left corner (the zoom column is top-right), its length a round 1, 2 or 5 × 10ⁿ in the reader's units (Settings → Units: km, else mi; m or ft below
+       one), measured at the window's centre — the globe is drawn in perspective from straight above that point, so its scale there is the same in every direction, and it is
+       measured anew at every frame (a zoom, a pan, a latitude). Not drawn while the globe's rim is in the window: a scale on a whole hemisphere would be true only at its
+       centre. The bar is ground no name may cover (`clear`, the war names' `roomy`); `boxes().scale` is what the suites read. */
+    function scaleBar(api, st) {
+      if (!api || !api.project || !isFinite(st.lat)) return null;
+      const W = api.cw, H = api.ch, far = Math.max(Math.hypot(api.cx, api.cy), Math.hypot(W - api.cx, api.cy), Math.hypot(api.cx, H - api.cy), Math.hypot(W - api.cx, H - api.cy));
+      if (!(api.radius > far)) return null;   // the rim is in the window
+      const d = 0.05, la = st.lat > 89 ? st.lat - d : st.lat, p0 = api.project(st.lon, la), p1 = api.project(st.lon, la + d);
+      if (p0[2] < 0 || p1[2] < 0) return null;
+      const px = Math.hypot(p1[0] - p0[0], p1[1] - p0[1]); if (!(px > 0)) return null;
+      const kmPerPx = (d * Math.PI / 180 * 6371.0088) / px;
+      const imperial = !!(S.settings && S.settings.units === "imperial");
+      const maxPx = Math.max(40, Math.min(110, W * 0.3));
+      // the units: km (m below 1 km), or mi (ft below 1 mi)
+      let unitKm = imperial ? 1.609344 : 1, big = imperial ? "mi" : "km";
+      if (maxPx * kmPerPx < unitKm) { unitKm = imperial ? 0.0003048 : 0.001; big = imperial ? "ft" : "m"; }
+      const perPx = kmPerPx / unitKm, maxV = maxPx * perPx;
+      const mag = Math.pow(10, Math.floor(Math.log10(maxV)));
+      const v = [5, 2, 1].map((m) => m * mag).find((x) => x <= maxV) || mag;
+      const len = v / perPx;
+      const text = (v >= 1000 ? Math.round(v).toLocaleString("en-GB") : String(+v.toPrecision(3))) + " " + big;
+      const x0 = 10, y0 = H - 9, tw = wOfScale(text);
+      return { len, text, x0, y0, box: [x0 - 4, y0 - 21, x0 + Math.max(len, tw) + 4, y0 + 5] };
+    }
+    const SCALE_FONT = () => "500 10.5px " + font;
+    const scaleW = new Map();
+    function wOfScale(text) { const k = font + "|" + text; let w = scaleW.get(k); if (w == null) { const c = (wOfScale.c || (wOfScale.c = document.createElement("canvas").getContext("2d"))); c.font = SCALE_FONT(); w = c.measureText(text).width; scaleW.set(k, w); } return w; }
+    function paintScaleBar(ctx, sb) {
+      const x0 = sb.x0, x1 = sb.x0 + sb.len, y = sb.y0;
+      ctx.save(); ctx.lineCap = "round"; ctx.lineJoin = "round";
+      const path = () => { ctx.beginPath(); ctx.moveTo(x0, y - 5); ctx.lineTo(x0, y); ctx.lineTo(x1, y); ctx.lineTo(x1, y - 5); };
+      path(); ctx.strokeStyle = halo; ctx.lineWidth = 3.4; ctx.stroke();
+      path(); ctx.strokeStyle = ink; ctx.lineWidth = 1.3; ctx.stroke();
+      ctx.font = SCALE_FONT(); ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
+      ctx.lineWidth = 3; ctx.strokeStyle = halo; ctx.strokeText(sb.text, x0, y - 8); ctx.fillStyle = ink; ctx.fillText(sb.text, x0, y - 8);
+      ctx.restore();
+    }
+    const memTint = (i) => (i === 0 ? TINT_SEL : i === 1 ? (X.TINT_LATE || TINT_SEL) : (X.TINT_THIRD || X.TINT_LATE || TINT_SEL));
+    const extYear = () => (tlStep() ? tlStep().year : memYear);
+    const extKey = (level) => extYear() + "@" + Math.min(2, level | 0);
+    const extCurrent = (o) => !memHist || !memHasPaint || extR.key === extKey(o.level);
+    let extCv = null, landCv = null;
+    function extPath(c, api, rings) {   // unit-vector rings -> a path in the window's CSS px, broken behind the horizon
+      for (const ring of rings) {
+        const n = ring.length / 3; let pen = false;
+        for (let i = 0; i <= n; i++) {
+          const j = (i % n) * 3, p = api.projectV(ring[j], ring[j + 1], ring[j + 2]);
+          if (p[2] < 0.002) { pen = false; continue; }
+          if (pen) c.lineTo(p[0], p[1]); else { c.moveTo(p[0], p[1]); pen = true; }
+        }
+      }
+    }
+    function paintExtents(ctx, api) {
+      const key = extKey(api.level);
+      if (extR.key !== key && extR.asked !== key && winHub && winHub.entityRings) {
+        extR.asked = key; const y = extYear(), lv = Math.min(2, api.level | 0);
+        const groupRings = (ids) => {   // an extent's rings from the history, a pack state's from its pack (one request per pack); null while either is not in
+          const ext = ids.filter((id) => EXT_ID.test(id)), byPack = new Map();
+          for (const id of ids) { const p = packOf(id); if (p) { let l = byPack.get(p); if (!l) byPack.set(p, l = []); l.push(id); } }
+          const ps = []; if (ext.length) ps.push(winHub.entityRings(ext, y, lv)); for (const [p, l] of byPack) ps.push(winHub.packRings ? winHub.packRings(p, l, y, lv) : Promise.resolve(null));
+          return Promise.all(ps).then((rs) => (rs.some((r) => r == null) ? null : { faces: [], rings: [].concat.apply([], rs.map((r) => r.rings)) }));
+        };
+        const none = () => Promise.resolve({ faces: [], rings: [] });
+        Promise.all(memPaint.map((ids, i) => Promise.all([ids.length ? groupRings(ids) : none(), (memMinus[i] || []).length ? groupRings(memMinus[i]) : none()]))).then((rs) => {
+          if (stopped || extR.asked !== key) return;
+          if (rs.some((r) => r[0] == null || r[1] == null)) { extR.asked = ""; return; }   // the history (or a pack) is not in yet: asked again at the next frame (the hub's onChange redraws when it lands)
+          extR.key = key; extR.groups = rs.map((r, i) => ({ rings: r[0].rings, minus: r[1].rings, tint: memTint(i) })); if (win) win.schedule();
+        }, () => { extR.asked = ""; });
+      }
+      if (!extR.groups) return;
+      for (const g of extR.groups) {
+        if (!g.rings.length) continue;
+        const t = g.tint;
+        // the fill: the group's tint over the land (the land mask keeps it off the sea where the window's coast is finer than the rings' level)
+        // a group with `minus` rings is clipped to everything OUTSIDE them: a huge rectangle and the minus rings, even-odd
+        const cutMinus = (m) => { if (!g.minus || !g.minus.length) return; m.beginPath(); m.rect(-1e5, -1e5, 2e5, 2e5); extPath(m, api, g.minus); m.clip("evenodd"); };
+        paintMasked(ctx, api, (m) => { m.save(); cutMinus(m); m.beginPath(); extPath(m, api, g.rings); m.fillStyle = "rgba(" + t.rgb + "," + t.fillA + ")"; m.fill(); m.restore(); });
+        // the outline: a band OUTSIDE the union only, stroked at twice the width with the union's own fill then cut out of it, so a line two of the group's extents share is not drawn
+        if (!extCv) extCv = document.createElement("canvas");
+        if (extCv.width !== cv.width || extCv.height !== cv.height) { extCv.width = cv.width; extCv.height = cv.height; }
+        const o = extCv.getContext("2d"); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, extCv.width, extCv.height); o.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
+        o.save(); cutMinus(o);
+        o.beginPath(); extPath(o, api, g.rings);
+        o.lineJoin = "round"; o.lineCap = "round"; o.lineWidth = 2 * 2.2; o.strokeStyle = t.line; o.stroke();
+        o.globalCompositeOperation = "destination-out"; o.fillStyle = "#000"; o.fill(); o.globalCompositeOperation = "source-over";
+        o.restore();
+        ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+        if (!api.fast && t.glow) { ctx.shadowColor = t.glow; ctx.shadowBlur = 7 * api.dpr; ctx.drawImage(extCv, 0, 0); ctx.shadowBlur = 0; ctx.shadowColor = "transparent"; }
+        ctx.drawImage(extCv, 0, 0); ctx.restore();
+      }
+    }
     function marks(st, api, ctx) {
       cols();
       ctx.save(); ctx.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
       const W = api.cw, H = api.ch, shelf = locKind === "shelf", sea = locKind === "sea";
-      // the authored area
-      if (locArea) {
+      if (memHist && memHasPaint) paintExtents(ctx, api);   // a members group's extents (2026-11-19): under every mark and name
+      // the authored area (or a water place's known outline, shaded as a sea)
+      const wr = waterRings(), oo = !wr ? ownOutline() : null, areaRings = locArea || wr || (oo && oo.water ? oo.rings : null), seaLike = sea || (!!(wr || (oo && oo.water)) && !locArea);
+      // the studied siblings' areas, lightly in their red, under the card's own (AREAS SHADED, NEVER A DOT)
+      if (sibOf && !isWar && window.ATLAS_AREA_OUTLINES) {
+        const lands = [], waters = [];
+        const lakes = [];
+        for (const d of sib.dots) { if (!S.cards || !S.cards[d.id] || d.id === sibCard) continue; const so = sibOutline(d.id); if (so) (so.lake ? lakes : so.water ? waters : lands).push(so); }
+        for (const [list, wet, bare] of [[lands, false], [waters, true], [lakes, true, true]]) if (list.length) (bare ? (f) => f(ctx) : (f) => paintMasked(ctx, api, f, wet))((m) => {
+          m.beginPath(); for (const so of list) for (const ring of so.rings) addPath(m, api, ring, true);
+          m.fillStyle = wet ? "rgba(70,120,190,0.22)" : "rgba(200,69,60,0.2)"; m.fill();
+          m.strokeStyle = wet ? "rgba(70,120,190,0.6)" : "rgba(200,69,60,0.65)"; m.lineWidth = 1; m.stroke();
+        });
+      }
+      const ownEdge = (wet, bare) => (bare ? (f) => f(ctx) : (f) => paintMasked(ctx, api, f, wet))((m) => {   // the band just inside the own outline, cut to the water or the land
+        if (!landCv) landCv = document.createElement("canvas");
+        if (landCv.width !== cv.width || landCv.height !== cv.height) { landCv.width = cv.width; landCv.height = cv.height; }
+        const o = landCv.getContext("2d"); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, landCv.width, landCv.height); o.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
+        o.beginPath(); for (const ring of oo.rings) addPath(o, api, ring, true);
+        o.lineJoin = "round"; o.strokeStyle = wet ? waterInk : TINT_SEL.line; o.lineWidth = wet ? 4 : 4.4; o.stroke();
+        o.globalCompositeOperation = "destination-in"; o.fillStyle = "#000"; o.fill(); o.globalCompositeOperation = "source-over";   // the half of the stroke INSIDE the area: outside it an island's band would be cut away with the sea
+        m.save(); m.setTransform(1, 0, 0, 1, 0, 0); m.drawImage(landCv, 0, 0); m.restore();
+      });
+      if (oo && !oo.water) {   // a land area's own outline: the selection's gold over the land, and the band round it (a water's is filled below, as a sea, then banded)
+        paintMasked(ctx, api, (m) => { m.beginPath(); for (const ring of oo.rings) addPath(m, api, ring, true); m.fillStyle = tintFill; m.fill(); }, false);
+        ownEdge(false);
+      }
+      if (areaRings) {
+        const sea = seaLike;
         const paintArea = (m) => {
-          m.beginPath(); for (const ring of locArea) addPath(m, api, ring, true);
+          m.beginPath(); for (const ring of areaRings) addPath(m, api, ring, true);
           m.globalAlpha = sea ? 0.38 : 1; m.fillStyle = sea ? water : tintFill; m.fill(); m.globalAlpha = 1;
-          m.setLineDash([7, 5]); m.strokeStyle = sea ? water : TINT_SEL.line; m.lineWidth = 2; m.stroke(); m.setLineDash([]);
+          if (locArea && locLand) {   // the union's outer edge only (see LAND REGIONS)
+            if (!landCv) landCv = document.createElement("canvas");
+            if (landCv.width !== cv.width || landCv.height !== cv.height) { landCv.width = cv.width; landCv.height = cv.height; }
+            const o = landCv.getContext("2d"); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, landCv.width, landCv.height); o.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
+            o.beginPath(); for (const ring of areaRings) addPath(o, api, ring, true);
+            o.setLineDash([7, 5]); o.strokeStyle = TINT_SEL.line; o.lineWidth = 4; o.stroke(); o.setLineDash([]);
+            o.globalCompositeOperation = "destination-out"; o.fillStyle = "#000"; o.fill(); o.globalCompositeOperation = "source-over";
+            m.save(); m.setTransform(1, 0, 0, 1, 0, 0); m.drawImage(landCv, 0, 0); m.restore();
+          } else if (locArea) { m.setLineDash([7, 5]); m.strokeStyle = sea ? water : TINT_SEL.line; m.lineWidth = 2; m.stroke(); m.setLineDash([]); }   // Find it's marine outline is filled only: Natural Earth splits a sea into several polygons, whose shared edges would show as seams
         };
-        if (shelf) paintArea(ctx); else paintMasked(ctx, api, paintArea, sea);
+        const ownLake = !!(oo && oo.lake && !wr && !locArea);
+        if (shelf || ownLake) paintArea(ctx); else paintMasked(ctx, api, paintArea, sea);
+        if (oo && oo.water && !wr && !locArea) ownEdge(true, ownLake);
+      }
+      if (areaSet) {   // a set of areas in two shades (members.areas): the lighter second part first, the first part over it; even-odd, so a ring's holes stay open
+        const tints = [X.TINT_AREA1 || TINT_SEL, X.TINT_AREA2 || TINT_SEL], thin = api.fast ? 0.6 : 0.9;
+        paintMasked(ctx, api, (m) => {
+          for (let i = areaSet.parts.length - 1; i >= 0; i--) {
+            const t = tints[Math.min(i, 1)];
+            m.beginPath(); for (const ring of areaSet.parts[i].rings) addPath(m, api, ring, true);
+            m.fillStyle = "rgba(" + t.rgb + "," + t.fillA + ")"; m.fill("evenodd");
+            m.strokeStyle = t.line; m.lineWidth = thin; m.stroke();
+          }
+        }, false);
       }
       /* THE WINDOW'S NAMES, LAID OUT BY THE LABEL ENGINE'S RULES (Oct 2026, the owner's phone: on the Tiber's window "Pyrgi", "Veii" and "Tiber" ran into one another and into the dots). Everything that is not a name is a MARK and
          is ground no name may cover — every sibling's dot (whether or not its name is placed), the home square, the card's own dot, the range's peaks — and the zoom controls are ground too. The names are then placed one at a time
@@ -321,10 +685,13 @@
       const cvR = cv.getBoundingClientRect(), zc = host.querySelector(".mc-zoom");
       if (!api.fast || !marks.ctl) { const zr = zc ? zc.getBoundingClientRect() : null; marks.ctl = zr && zr.width ? [zr.left - cvR.left - 4, zr.top - cvR.top - 4, zr.right - cvR.left + 4, zr.bottom - cvR.top + 4] : null; }
       const ctlR = marks.ctl;
+      if (!api.fast || !marks.scopeBox) { const se = host.querySelector(".mc-scope"), sr = se ? se.getBoundingClientRect() : null; marks.scopeBox = sr && sr.width ? [sr.left - cvR.left - 4, sr.top - cvR.top - 4, sr.right - cvR.left + 4, sr.bottom - cvR.top + 4] : null; }
+      const scopeR = marks.scopeBox;
       const addMark = (kind, x, y, hw, hh) => markBoxes.push({ kind, box: [x - hw, y - hh, x + hw, y + hh] });
       const widths = marks.widths || (marks.widths = new Map());
       const wOf = (font2, text) => { const k = font2 + "|" + text; let w = widths.get(k); if (w == null) { ctx.font = font2; w = ctx.measureText(text).width; widths.set(k, w); } return w; };
-      const clear = (b) => b[0] >= 2 && b[1] >= 2 && b[2] <= W - 2 && b[3] <= H - 2 && !(ctlR && hit(b, ctlR)) && !markBoxes.some((m) => hit(b, m.box)) && !nameBoxes.some((q) => hit(b, q.box));
+      const sb = scaleBar(api, st), sbR = sb ? sb.box : null;   // the scale bar's corner is ground too
+      const clear = (b) => b[0] >= 2 && b[1] >= 2 && b[2] <= W - 2 && b[3] <= H - 2 && !(ctlR && hit(b, ctlR)) && !(scopeR && hit(b, scopeR)) && !(sbR && hit(b, sbR)) && !markBoxes.some((m) => hit(b, m.box)) && !nameBoxes.some((q) => hit(b, q.box));
       /* the places a name may take round a point mark of half-size r: right, left, above, below, then the four corners (the text's box is its width plus 2 px each side, `half` high) */
       const around = (x, y, r, w, half) => [0, 9].reduce((all, ring) => all.concat(ring1(x, y, r + ring, w, half)), []);   // the near ring, then one 9 px further out (a name beside a crowd of dots rather than none)
       const ring1 = (x, y, r, w, half) => {
@@ -335,73 +702,142 @@
       const centred = (x, y, w, half) => ({ x, y, align: "center", box: [x - w / 2 - 2, y - half, x + w / 2 + 2, y + half] });
       // a name: its candidate places in preference order; `must` = never dropped (the first candidate stands when none is clear)
       const placeName = (text, font2, cands, o) => {
+        text = String(text).replace(/(^|[\s(])St\.? (?=[A-ZÀ-Þ])/g, "$1Saint ");   // Saint in full (2026-11-13), as the Atlas page's worker writes it
         const w = wOf(font2, text); const list = typeof cands === "function" ? cands(w) : cands; if (!list.length) return null;
         const at = list.find((c) => clear(c.box)) || (o.must ? list[0] : null);
         if (!at) { droppedNames.push(text); return null; }
-        nameBoxes.push({ text, box: at.box, own: !!o.own }); plan.push({ text, font: font2, x: at.x, y: at.y, align: at.align, color: o.color || ink, lw: o.lw || 3 });
+        /* THE CARD'S OWN NAME OUTRANKS A SIBLING'S DOT (2026-11-13; test-card-windows-fixes §3, the Tiber): a name that must stand and found
+           no clear place takes its first one, and a sibling dot under it is left off this window — never drawn under the name. */
+        if (o.must && o.own && !clear(at.box)) {
+          for (let i = markBoxes.length - 1; i >= 0; i--) {
+            const mb = markBoxes[i]; if ((mb.kind !== "dot" && mb.kind !== "square") || !hit(at.box, mb.box)) continue;
+            const cx = (mb.box[0] + mb.box[2]) / 2, cy = (mb.box[1] + mb.box[3]) / 2;
+            const k = sibAt.findIndex((sa) => Math.abs(sa[0] - cx) < 0.5 && Math.abs(sa[1] - cy) < 0.5);
+            if (k >= 0) { sibAt.splice(k, 1); markBoxes.splice(i, 1); }
+          }
+        }
+        nameBoxes.push({ text, box: at.box, own: !!o.own }); plan.push({ text, font: font2, x: at.x, y: at.y, align: at.align, color: o.color || ink, lw: o.lw || 3, halo: o.halo || null });
         return at;
       };
       const droppedNames = [];
       const nm0 = gameCapFirst(dot ? dot.n : isMembers && host.getAttribute("data-map-name") ? host.getAttribute("data-map-name") : targets.length ? targets[0].n : "");   // a seatless members window: its group's name (app.js cardLocatorWindowHTML)
       // ---- the marks ----
-      let sibAt = [], anchorAt = null;
-      if (sibCard && !isWar) {
+      let sibAt = [], anchorAt = null, faceAt = [], alsoAt = [], areaAt = [];
+      if (sibOf && !isWar) {
         const groups = new Map();
-        const meLoc = cardLocator(CARD_BY_ID[sibCard]), hideSet = new Set((meLoc && meLoc.hide) || []);   // places this card's window leaves off (`locator.hide`)
-        for (const d of sib.dots) {
+        const meLoc = cardLocator(CARD_BY_ID[sibOf]), hideSet = new Set((meLoc && meLoc.hide) || []);   // places this card's window leaves off (`locator.hide`)
+        const myKeys = new Set(key ? key.split("|") : []);
+        for (let d of sib.dots) {
           if (hideSet.size && (hideSet.has(String(d.n || "").trim().toLowerCase()) || hideSet.has(String(d.within || "").trim().toLowerCase()))) continue;
           if (!S.cards || !S.cards[d.id]) continue;
+          if (d.map) {   // a geography map card (app.js locatorSiblings): resolved off the card-faces table
+            const L = FACES && FACES.layers[d.map.layer]; if (!L) continue;
+            // the same shape as this card's own (a country card and its capital's card): naming it here would answer this card's question
+            const dk = d.map.keys.length ? d.map.keys : cardMapKeys(CARD_BY_ID[d.id]);   // a sibling with no authored key: its places through the join (the sibling list is cached before the index lands)
+            if (dk.some((k2) => myKeys.has(k2))) continue;
+            if (d.kind === "face") { const t = L[dk[0]]; if (t) { const p = api.project(t[1], t[2]); if (inView(api, p)) faceAt.push([p[0], p[1], d.n]); } continue; }
+            const P = (FACES.dots[d.map.layer] || {})[d.map.dot]; if (!P) continue;
+            d = { id: d.id, n: d.n, c: [P[0], P[1]], kind: "point" };
+          }
+          if (!d.map && d.kind !== "regionname" && d.id !== sibCard) { const so = sibOutline(d.id); if (so) { const nmA = String(d.n || "").trim().toLowerCase(); if (nmA && nmA !== String(nm0 || "").trim().toLowerCase() && !(dot && nmA === String(dot.n || "").trim().toLowerCase())) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) areaAt.push([p[0], p[1], d.n, true, so.water ? waterInk : null]); } continue; } }   // an outlined sibling: shaded above, its name alone here
+          if (d.kind !== "regionname" && !d.map) { const ar = sibAreaOf(d); if (ar) { const nmA = String(d.n || "").trim().toLowerCase(); if (nmA && nmA !== String(nm0 || "").trim().toLowerCase() && !(dot && nmA === String(dot.n || "").trim().toLowerCase())) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) areaAt.push([p[0], p[1], d.n, true, ar === "water" ? waterInk : null]); } continue; } if (marksHas("peak", d.id)) d = Object.assign({}, d, { kind: "peak" }); }   // an area is a name, never a dot; a mountain the peak triangle (2026-11-19)
+          if (d.kind === "regionname") { if (String(d.n).trim().toLowerCase() !== String(nm0 || "").trim().toLowerCase()) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) faceAt.push([p[0], p[1], d.n, true]); } continue; }   // a region of the collection (an area: its name italic): its name alone (app.js locatorSiblings)
           const k = String(d.within || d.n || "").trim().toLowerCase(); if (!k || (locWithin && k === locWithin)) continue; if (anchor && k === anchor.n.toLowerCase()) continue;
           // the card's OWN place, studied on another card (2026-10-29, the owner: "the atlas window seems to display the text label for Alexandria twice, possibly because i already discovered
           // the city in another card"): the sibling is the same city as the card's dot — by name, or within a few kilometres — so it is the dot already drawn, not a second mark and name
           if (dot && (k === String(dot.n || "").trim().toLowerCase() || (d.c && Math.abs(d.c[0] - dot.c[0]) < 0.03 && Math.abs(d.c[1] - dot.c[1]) < 0.03))) continue;
           const isCity = !d.within || String(d.n || "").trim().toLowerCase() === k; let g = groups.get(k);
           if (!g) groups.set(k, g = { n: d.within || d.n, c: d.c, kind: d.kind, city: isCity }); else if (isCity && !g.city) { g.c = d.c; g.n = d.n; g.kind = d.kind; g.city = true; }
+          if (isCity && capitalCard(d.id)) g.cap = true;
         }
-        groups.forEach((g) => { const p = api.project(g.c[0], g.c[1]); if (inView(api, p)) sibAt.push([p[0], p[1], g.n, g.kind]); });
+        groups.forEach((g) => { const p = api.project(g.c[0], g.c[1]); if (inView(api, p)) sibAt.push([p[0], p[1], g.n, g.kind !== "battle" && (g.cap || capitalName(g.n)) ? "capital" : g.kind]); });
+        // a region's name that a studied DOT of the same name already carries (Uruk: the city's card and the Uruk period's region, 2026-11-15) is named once, at the dot
+        if (faceAt.length && sibAt.length) { const dotNames = new Set(sibAt.map((sa) => String(sa[2] || "").trim().toLowerCase())); faceAt = faceAt.filter((fa) => !(fa[3] && dotNames.has(String(fa[2] || "").trim().toLowerCase()))); }
         // the card's own further places (`locator.also`): drawn whether or not anything has been studied, as named dots beside its own
-        for (const a of (meLoc && meLoc.also) || []) { const p = api.project(a.at[0], a.at[1]); if (inView(api, p)) sibAt.push([p[0], p[1], a.name, "point"]); }
-        if (anchor) { const p = api.project(anchor.c[0], anchor.c[1]); if (inView(api, p)) anchorAt = [p[0], p[1]]; }
-        for (const sa of sibAt) addMark(sa[3] === "battle" ? "swords" : "dot", sa[0], sa[1], sa[3] === "battle" ? 8 : 4.6, sa[3] === "battle" ? 8 : 4.6);
+        /* …in the card's own gold when the entry has a role (a person's birth and death places, a ruler's capital as the square; 2026-11-18), as a region's italic name alone when it is a `label`,
+           else the red sibling dot it always was */
+        for (const a of (meLoc && meLoc.also) || []) { const p = api.project(a.at[0], a.at[1]); if (!inView(api, p)) continue; if (a.label) faceAt.push([p[0], p[1], a.name, true]); else if (a.role) alsoAt.push([p[0], p[1], a.name, capitalName(a.name) ? "capital" : a.role]); else sibAt.push([p[0], p[1], a.name, capitalName(a.name) ? "capital" : "point"]); }
+        if (alsoAt.length) { const an = new Set(alsoAt.map((aa) => String(aa[2] || "").trim().toLowerCase())); sibAt = sibAt.filter((sa) => !an.has(String(sa[2] || "").trim().toLowerCase())); }   // a studied sibling at one of the card's own role'd places (wh-327's Athens) is that mark, not a second one
+        for (const aa of alsoAt) addMark(aa[3] === "capital" ? "square" : "dot", aa[0], aa[1], 6, 6);
+        // the collection's home square where one of the card's own `also` places stands (gr-328's Athens, the Greece collection's home): the card's own mark and name, drawn once
+        const alsoIsHome = anchor && ((meLoc && meLoc.also) || []).some((a) => a && !a.label && Array.isArray(a.at) && (String(a.name || "").trim().toLowerCase() === anchor.n.toLowerCase() || (Math.abs(a.at[0] - anchor.c[0]) < 0.03 && Math.abs(a.at[1] - anchor.c[1]) < 0.03)));
+        if (anchor && !alsoIsHome) { const p = api.project(anchor.c[0], anchor.c[1]); if (inView(api, p)) anchorAt = [p[0], p[1]]; }
+        for (const sa of sibAt) addMark(sa[3] === "battle" ? "swords" : sa[3] === "peak" ? "peak" : sa[3] === "capital" ? "square" : "dot", sa[0], sa[1], sa[3] === "battle" ? 8 : sa[3] === "peak" ? 5.6 : 4.6, sa[3] === "battle" ? 8 : sa[3] === "peak" ? 5.6 : 4.6);
         if (anchorAt) addMark("home", anchorAt[0], anchorAt[1], 5.6, 5.6);
       }
-      if (locSpine) { const mh = Math.max(3, Math.min(9, 3.4 * Math.sqrt(st.zoom / CMAP_ZLOC))), mw = mh * 0.85; for (const q of locSpine) { const p = api.project(q[0], q[1]); if (inView(api, p)) addMark("peak", p[0], p[1] - mh * 0.1, mw + 1, mh * 0.65 + 1); } }
+      const isWall = locKind === "wall" || (locKind === "route" && !!locRoutes);   // a route is drawn like a wall: its lines, no dot   // a wall (2026-11-13, on request: Hadrian's Wall drawn as the line it is): a thick line along its spine, no peaks, no dot
+      if (locRoutes) { for (const r of locRoutes) for (const q of r) { const p = api.project(q[0], q[1]); if (inView(api, p)) addMark("wall", p[0], p[1], 3, 3); } }
+      if (locSpine && isWall) { for (const q of locSpine) { const p = api.project(q[0], q[1]); if (inView(api, p)) addMark("wall", p[0], p[1], 3, 3); } }
+      else if (locSpine) { const mh = Math.max(3, Math.min(9, 3.4 * Math.sqrt(st.zoom / CMAP_ZLOC))), mw = mh * 0.85; for (const q of locSpine) { const p = api.project(q[0], q[1]); if (inView(api, p)) addMark("peak", p[0], p[1] - mh * 0.1, mw + 1, mh * 0.65 + 1); } }
       let ownDotAt = null;
-      if (dot && !(locKind === "river" && !!ownLines) && locKind !== "range" && locKind !== "region" && locKind !== "sea" && locKind !== "shelf") { const p = api.project(dot.c[0], dot.c[1]); if (p[2] >= 0) { ownDotAt = p; addMark(locKind === "battle" ? "swords" : "dot", p[0], p[1], locKind === "battle" ? 9 : 7, locKind === "battle" ? 9 : 7); } }
+      const ownDesert = !isGloss && !!dot && !!window.AtlasStudy && !!window.AtlasStudy.areaOf && window.AtlasStudy.areaOf(locKind === "point" ? "" : locKind, dot.n) === "desert";   // a desert is an area: no dot once named, as a water (2026-11-19)
+      const isWater = waterName() || !!(oo && oo.water), noDotWater = ((isWater || ownDesert) && (revealed || !!locArea || !!wr)) || !!oo, isPeak = !isWater && peakMark();
+      /* THE SQUARE IS A CAPITAL'S (2026-11-16, the owner: "in gloss popup atlas windows, locations should only ever use square icons if they are currently the capital city of a country"):
+         a glossary window's own point is the gold square only when its registry kind is `capital` (a present-day national capital; app.js glossWindowHTML clears the kind where Natural
+         Earth's flag is not one), every other point the gold circle. A card's window keeps its rule: the square without a sibling, the circle with them. */
+      const ownSquare = isGloss ? placeKind === "capital" : (!sibCard || (isMembers && memYear != null && !cardLocator(CARD_BY_ID[sibCard])) || ((cardLocator(CARD_BY_ID[sibCard]) || {}).role === "capital") || capitalCard(sibCard));   // the seat is the square only when it IS the dot: a card with a locator draws the locator's place there (rm-371's Nola, a death place, 2026-11-19), square only by `locator.role`   // a ruler's capital at the card's own dot (`locator.role`, 2026-11-18)   // a state's seat on its own year's borders is its capital: the square (2026-11-18)
+      if (dot && !noDotWater && !(locKind === "river" && !!ownLines) && locKind !== "range" && !isWall && locKind !== "region" && locKind !== "sea" && locKind !== "shelf") { const p = api.project(dot.c[0], dot.c[1]); if (p[2] >= 0) { ownDotAt = p; addMark(locKind === "battle" ? "swords" : isPeak ? "peak" : ownSquare ? "square" : "dot", p[0], p[1], locKind === "battle" ? 9 : 7, locKind === "battle" ? 9 : 7); } }
       // ---- the names, in priority order ----
       if (ownLines && revealed) {   // the card's own river: its name on the line, at the first of several stretches that is clear
         const lines = ownLines.filter((l) => l && l.length > 1).sort((p1, p2) => p2.length - p1.length);   // the river's stretches, the longest first
         if (lines.length) {
-          const lbl = gameCapFirst(ownName), w = wOf("600 13px " + font, lbl), pts = [];
+          const rf = "italic 600 13px " + areaFont, lbl = gameCapFirst(ownName), w = wOf(rf, lbl), pts = [];
           for (const dy of [0, -11, 11]) for (const line of lines) for (const f of [0.5, 0.45, 0.55, 0.4, 0.6, 0.35, 0.65, 0.3, 0.7, 0.25, 0.75, 0.2, 0.8, 0.15, 0.85, 0.1, 0.9, 0.05, 0.95]) { const q = line[Math.min(line.length - 1, Math.floor(line.length * f))], p = api.project(q[0], q[1]); if (p[2] >= 0 && p[0] > 0 && p[0] < W && p[1] > 0 && p[1] < H) pts.push(centred(p[0], p[1] + dy, w, 8)); }   // on the line at the middle first, then along it, then just above and below it
           for (const line of lines) for (const f of [0.5, 0.4, 0.6, 0.3, 0.7, 0.2, 0.8, 0.1, 0.9]) { const q = line[Math.min(line.length - 1, Math.floor(line.length * f))], p = api.project(q[0], q[1]); if (p[2] >= 0 && p[0] > 0 && p[0] < W && p[1] > 0 && p[1] < H) for (const c of ring1(p[0], p[1], 2, w, 8).slice(0, 4)) pts.push(c); }   // then beside the line, to its right and left, above and below
-          placeName(lbl, "600 13px " + font, pts, { must: true, own: true });
+          placeName(lbl, rf, pts, { must: true, own: true, color: waterInk });   // a river's name is a water name: blue, italic
         }
       }
-      const ownLabelAt = locLabelPt && locLabelPt.length ? locLabelPt[0] : locArea && locArea.length ? (() => { const b = ringsBBox(locArea); return [wrapLon((b[0] + b[2]) / 2), (b[1] + b[3]) / 2]; })() : dot ? dot.c : targets.length ? targets[0].c : null;
+      const ownLabelAt = locLabelPt && locLabelPt.length ? locLabelPt[0] : isWall && locSpine ? locSpine[Math.floor(locSpine.length / 2)] : locArea && locArea.length ? (() => { const b = ringsBBox(locArea); return [wrapLon((b[0] + b[2]) / 2), (b[1] + b[3]) / 2]; })() : dot ? dot.c : targets.length ? targets[0].c : null;
       // a members window drawn on a past year with no seat names nothing of its own: its present-day keys are only the fallback and the frame (the Three Kingdoms' "China", 2026-10-29)
       if (revealed && ownLabelAt && nm0 && !(locKind === "river" && !!ownLines) && !(memHist && !dot)) {
         const p = api.project(ownLabelAt[0], ownLabelAt[1]);
         if (p[2] >= 0) {
-          const beside = !!dot && locKind !== "region" && locKind !== "range" && locKind !== "sea" && locKind !== "shelf";
+          const beside = !!dot && !noDotWater && locKind !== "region" && locKind !== "range" && !isWall && locKind !== "sea" && locKind !== "shelf";
+          /* AN AREA'S NAME IS ITALIC (2026-11-14, the owner: "region labels (e.g. Faiyum, Cyclades, Eastern Desert etc.) should be italicised"): every own name that stands ON its ground rather than
+             beside a mark — a region, a range, a sea, a shelf, a water place, a glossary area or state — as the Atlas page sets its areas; a point's name beside its dot, and a wall's, stay upright */
+          const ownFont = (!beside && !isWall ? "italic " : "") + "600 13px " + (beside || isWall ? font : areaFont);
           // beside a dot: to its right as always (10 px from its centre), then the other places round it; on an area or a range: centred on its label point, then above and below it
-          placeName(nm0, "600 13px " + font, (w) => beside ? around(p[0], p[1], 7, w, 8).map((c, n) => (n === 0 ? Object.assign(c, { x: p[0] + 10, box: [p[0] + 8, c.y - 8, p[0] + 12 + w, c.y + 8] }) : c)) : [centred(p[0], p[1], w, 8), centred(p[0], p[1] - 18, w, 8), centred(p[0], p[1] + 18, w, 8), centred(p[0] - w / 2 - 14, p[1], w, 8), centred(p[0] + w / 2 + 14, p[1], w, 8)], { must: true, own: true, color: locKind === "sea" ? water : ink });
+          placeName(nm0, ownFont, (w) => beside ? around(p[0], p[1], 7, w, 8).map((c, n) => (n === 0 ? Object.assign(c, { x: p[0] + 10, box: [p[0] + 8, c.y - 8, p[0] + 12 + w, c.y + 8] }) : c)) : [centred(p[0], p[1], w, 8), centred(p[0], p[1] - 18, w, 8), centred(p[0], p[1] + 18, w, 8), centred(p[0] - w / 2 - 14, p[1], w, 8), centred(p[0] + w / 2 + 14, p[1], w, 8)], Object.assign({ must: true, own: true, color: isWater ? waterInk : ink }, !beside && !isWater && !isWall && locKind !== "range" ? { color: "#000000", halo: "rgba(" + TINT_SEL.rgb + ",1)", lw: 3.4 } : {}));   // the shaded area's own name is highlighted with it: black on the selection's gold (2026-11-29, on request)
         }
       }
       if (anchorAt) placeName(anchor.n, "600 11.5px " + font, (w) => around(anchorAt[0], anchorAt[1], 5.6, w, 8), {});
+      for (const aa of alsoAt) { const nm = gameCapFirst(aa[2]); if (nm) placeName(nm, "600 12px " + font, (w) => around(aa[0], aa[1], 6, w, 8), { own: true }); }   // the card's own further places (a person's birth and death, a ruler's capital) outrank the siblings
+      /* a studied sea's or desert's name (2026-11-19: it was a dot with its name beside it, laid with the siblings; now a name alone it stands on open ground, so it is laid before the
+         siblings' names, which have their eight places round their dots to choose from) — on its point, else a little above, below or to either side */
+      for (const fa of areaAt) { const nm = gameCapFirst(fa[2]); if (nm) placeName(nm, "italic 500 11px " + areaFont, (w) => [0, -14, 14, -28, 28].map((dy) => centred(fa[0], fa[1] + dy, w, 7)).concat([centred(fa[0] - w / 2, fa[1], w, 7), centred(fa[0] + w / 2, fa[1], w, 7)]), fa[4] ? { color: fa[4] } : {}); }
       sibAt.sort((a, b) => Math.hypot(a[0] - api.cw / 2, a[1] - api.ch / 2) - Math.hypot(b[0] - api.cw / 2, b[1] - api.ch / 2));   // the nearest to the window's centre first: they are the places the card is about
       for (const sa of sibAt) { const nm = gameCapFirst(sa[2]); if (nm) placeName(nm, "500 11px " + font, (w) => around(sa[0], sa[1], 4.6, w, 7), {}); }
-      lastBoxes = { names: nameBoxes.map((q) => ({ text: q.text, own: q.own, box: q.box.slice() })), marks: markBoxes.map((m) => ({ kind: m.kind, box: m.box.slice() })), dropped: droppedNames.slice(), ctl: ctlR ? ctlR.slice() : null };
+      // a studied state's or country's name (a geography map card): centred on its label point, else just above or below it — never far from its own ground
+      faceAt.sort((a, b) => Math.hypot(a[0] - api.cw / 2, a[1] - api.ch / 2) - Math.hypot(b[0] - api.cw / 2, b[1] - api.ch / 2));
+      for (const fa of faceAt) { const nm = gameCapFirst(fa[2]); if (nm) placeName(nm, (fa[3] ? "italic " : "") + "500 11px " + areaFont, (w) => [centred(fa[0], fa[1], w, 7), centred(fa[0], fa[1] - 14, w, 7), centred(fa[0], fa[1] + 14, w, 7)], {}); }
+      lastBoxes = { names: nameBoxes.map((q) => ({ text: q.text, own: q.own, box: q.box.slice() })), marks: markBoxes.map((m) => ({ kind: m.kind, box: m.box.slice() })), dropped: droppedNames.slice(), ctl: ctlR ? ctlR.slice() : null, scale: sb ? { text: sb.text, px: sb.len, box: sb.box.slice() } : null };
       // ---- drawing: the marks, then the names ----
-      if (sibCard && !isWar) {
+      if (sibOf && !isWar) {
         for (const sa of sibAt) {
           if (sa[3] === "battle") paintSwords(ctx, sa[0], sa[1], 6.5);
+          else if (sa[3] === "peak") { ctx.beginPath(); ctx.moveTo(sa[0], sa[1] - 5); ctx.lineTo(sa[0] + 5, sa[1] + 3.6); ctx.lineTo(sa[0] - 5, sa[1] + 3.6); ctx.closePath(); ctx.lineJoin = "round"; ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fill(); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.stroke(); }   // a studied mountain: the Atlas's peak triangle, in the siblings' red
+          else if (sa[3] === "capital") { const q = 3.6; ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fillRect(sa[0] - q, sa[1] - q, q * 2, q * 2); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.strokeRect(sa[0] - q, sa[1] - q, q * 2, q * 2); }   // a capital among the siblings: the square (capitalName)
           else { ctx.beginPath(); ctx.arc(sa[0], sa[1], 3.4, 0, Math.PI * 2); ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fill(); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.stroke(); }
+        }
+        for (const aa of alsoAt) {
+          ctx.save(); ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 1.4; ctx.strokeStyle = "rgba(60,40,0,.75)";
+          if (aa[3] === "capital") { ctx.fillRect(aa[0] - 4.5, aa[1] - 4.5, 9, 9); ctx.strokeRect(aa[0] - 4.5, aa[1] - 4.5, 9, 9); }
+          else { ctx.beginPath(); ctx.arc(aa[0], aa[1], 4.6, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
+          ctx.restore();
         }
         if (anchorAt) { const q = 4.4; ctx.fillStyle = "rgba(200,69,60,.92)"; ctx.fillRect(anchorAt[0] - q, anchorAt[1] - q, q * 2, q * 2); ctx.lineWidth = 1.2; ctx.strokeStyle = "rgba(255,255,255,0.8)"; ctx.strokeRect(anchorAt[0] - q, anchorAt[1] - q, q * 2, q * 2); }
       }
       if (ownLines) { ctx.save(); ctx.strokeStyle = TINT_SEL.line; ctx.lineWidth = 2.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 9; ctx.beginPath(); for (const ln of ownLines) addPath(ctx, api, ln, false); ctx.stroke(); ctx.restore(); }
-      if (locSpine) {   // a range: a row of small peaks along its spine
+      if (locRoutes) {   // a route: each line dashed, gold on a dark casing (the stops joined in order — schematic, which the dashes say)
+        ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); for (const r of locRoutes) addPath(ctx, api, r, false);
+        ctx.setLineDash([7, 5]); ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.lineWidth = 4.6; ctx.stroke();
+        ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 2.4; ctx.stroke(); ctx.restore();
+      }
+      if (locSpine && isWall) {   // a wall: one thick line, gold on a dark casing, so it reads over land and relief at any zoom
+        ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); addPath(ctx, api, locSpine, false);
+        ctx.strokeStyle = "rgba(60,40,0,.8)"; ctx.lineWidth = 6.5; ctx.stroke();
+        ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 3.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 6; ctx.stroke(); ctx.restore();
+      } else if (locSpine) {   // a range: a row of small peaks along its spine
         const mh = Math.max(3, Math.min(9, 3.4 * Math.sqrt(st.zoom / CMAP_ZLOC))), mw = mh * 0.85;
         ctx.save(); ctx.fillStyle = "rgba(0,0,0,0.62)"; ctx.strokeStyle = halo; ctx.lineWidth = 1;
         for (const q of locSpine) { const p = api.project(q[0], q[1]); if (!inView(api, p)) continue; ctx.beginPath(); ctx.moveTo(p[0] - mw, p[1] + mh * 0.55); ctx.lineTo(p[0], p[1] - mh * 0.75); ctx.lineTo(p[0] + mw, p[1] + mh * 0.55); ctx.closePath(); ctx.fill(); ctx.stroke(); }
@@ -410,13 +846,22 @@
       if (ownDotAt) {
         const p = ownDotAt;
         if (locKind === "battle") paintSwords(ctx, p[0], p[1], 7.5);
-        else if (!sibCard) { ctx.save(); ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.fillRect(p[0] - 5, p[1] - 5, 10, 10); ctx.lineWidth = 1.6; ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.strokeRect(p[0] - 5, p[1] - 5, 10, 10); ctx.restore(); }
+        else if (isPeak) {   // a mountain: the peak triangle, in the own mark's gold
+          ctx.save(); ctx.beginPath(); ctx.moveTo(p[0], p[1] - 7); ctx.lineTo(p[0] + 7, p[1] + 5); ctx.lineTo(p[0] - 7, p[1] + 5); ctx.closePath(); ctx.lineJoin = "round";
+          ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.fill(); ctx.lineWidth = 1.6; ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.stroke(); ctx.restore();
+        } else if (ownSquare) { ctx.save(); ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.fillRect(p[0] - 5, p[1] - 5, 10, 10); ctx.lineWidth = 1.6; ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.strokeRect(p[0] - 5, p[1] - 5, 10, 10); ctx.restore(); }
         else { ctx.save(); ctx.beginPath(); ctx.arc(p[0], p[1], 5.5, 0, Math.PI * 2); ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.fill(); ctx.lineWidth = 1.6; ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.stroke(); ctx.restore(); }
       }
       ctx.beginPath(); ctx.arc(api.cx, api.cy, api.radius, 0, Math.PI * 2); ctx.strokeStyle = "rgba(0,0,0,0.28)"; ctx.lineWidth = 1; ctx.stroke();
+      if (sb) paintScaleBar(ctx, sb);
       if (isWar) warMarks(st, ctx, api);
       ctx.textBaseline = "middle"; ctx.lineJoin = "round";
-      for (const n of plan) { ctx.font = n.font; ctx.textAlign = n.align; ctx.lineWidth = n.lw; ctx.strokeStyle = halo; ctx.strokeText(n.text, n.x, n.y); ctx.fillStyle = n.color; ctx.fillText(n.text, n.x, n.y); }
+      for (const n of plan) { ctx.font = n.font; ctx.textAlign = n.align; ctx.lineWidth = n.lw; ctx.strokeStyle = n.halo || halo; ctx.strokeText(n.text, n.x, n.y); ctx.fillStyle = n.color; ctx.fillText(n.text, n.x, n.y); }
+      if (isWar || memHist || (pastOK && revealed)) {   // the other states' names, last: they give way to every mark and every name above (otherStateNames); on a state of the past only once the answer is shown
+        const taken = markBoxes.map((m) => m.box).concat(nameBoxes.map((q) => q.box), (lastLabels || []).map((l) => [l.tx - l.w / 2 - 3, l.ty - 9, l.tx + l.w / 2 + 3, l.ty + 9]));
+        if (ctlR) taken.push(ctlR); if (sbR) taken.push(sbR); if (scopeR) taken.push(scopeR);
+        otherStateNames(st, api, ctx, taken, pastOK ? pastYear : memHist ? (tlStep() ? tlStep().year : memYear) : tlStep() ? tlStep().year : Number(host.getAttribute("data-map-year")));
+      }
       ctx.restore();
     }
     /* THE TIMELINE UNDER A WAR WINDOW (2026-10-19): a slim rail spanning only the war's own years, a pin that snaps to the steps, play and pause, step buttons; the label under the pin is the step's month and year, else its year.
@@ -502,7 +947,7 @@
         if (!hub) { plain(SORRY); return; }
         let warYear = null;
         if (isWar) {
-          if (hub.canvas2d) { plain("This browser cannot draw a war’s sides on the map (it needs WebGL2). The key below says who fought whom."); return; }   // the still renderer draws no history
+          if (hub.canvas2d) { plain("This browser cannot draw a war’s sides on the map (it needs WebGL2). The key above says who fought whom."); return; }   // the still renderer draws no history
           const WT = window.ATLAS_WARS && window.ATLAS_WARS.wars && window.ATLAS_WARS.wars[sibCard];
           if (!WT) { plain(SORRY); return; }   // a war the table does not carry
           warYear = Math.round((WT.y[0] + WT.y[1]) / 2); host.setAttribute("data-map-year", String(warYear));
@@ -513,12 +958,47 @@
             if (hub.historyOK()) fin(true);
           }).then((ok) => { if (stopped) return; if (!ok) { plain(SORRY); return; } { const sd = hub.warSides(sibCard); if (!sd || (!sd.v && !sd.l)) { plain(SORRY); return; } }
             /* the timeline's steps and where the pin opens (2026-10-19): the step nearest the card's own date when it names one year inside the war, else the war's last step; the window's year is that step's */
-            try { tlSteps = timelineSteps(hub.warTimeline(sibCard)); } catch (e) { tlSteps = []; }
+            /* ONE MAP (2026-11-20, gr-521): a card whose `war.year` names a year inside the war (app.js cardWar → `data-war-year`) is drawn at that year alone, with no timeline */
+            const pinYear = host.hasAttribute("data-war-year") ? Number(host.getAttribute("data-war-year")) : NaN;
+            if (Number.isInteger(pinYear) && pinYear >= WT.y[0] && pinYear <= WT.y[1]) { tlSteps = []; warYear = pinYear; host.setAttribute("data-map-year", String(warYear)); }
+            else { try { tlSteps = timelineSteps(hub.warTimeline(sibCard)); } catch (e) { tlSteps = []; } }
             if (tlSteps.length) { tlSpan = WT.y.slice(); const c0 = CARD_BY_ID[sibCard]; tlIdx = startStep(tlSteps, tlSpan, X.cardSpanYears && c0 ? X.cardSpanYears(c0) : []); warYear = tlSteps[tlIdx].year; host.setAttribute("data-map-year", String(warYear)); }
             mountWindow(hub, warYear); });   // Phase 4b: a war whose sides the loaded history has no faces for keeps V1's window too — on file:// the history twin is the 2a pilot slice (11 entities), and a window that tints nothing and frames the planet is worse than V1's
         }
         if (glossYear != null && hub.canvas2d) { plain("This browser cannot draw a state of the past (it needs WebGL2)."); return; }   // the still renderer draws no history; the popup drops the block
+        if (pastLayer) {
+          /* the question is the map of a past year, so nothing is drawn until that year can be: the window keeps its loading state while the history (9 MB) is on its way */
+          const PAST_SORRY = "This map needs the Atlas’s borders of the past, which could not be loaded here. The answer and the rest of the card are all there.";
+          /* …and with "Describe geography maps" on, the sentence naming the state's neighbours of that year is printed all the same: it is the one clue such a reader has */
+          const pastPlain = (why) => { if (wantsAlt) { try { describeMap(); } catch (e) {} } plain(why); };
+          if (hub.canvas2d) { pastPlain("This browser cannot draw a state of the past (it needs WebGL2). The answer and the rest of the card are all there."); return; }
+          hub.startHistory("full");
+          return new Promise((res) => {
+            let done = false; const fin = (ok) => { if (done) return; done = true; off(); clearTimeout(tm); clearInterval(iv); res(ok); };
+            const off = hub.onChange(() => { if (hub.historyOK()) fin(true); }), tm = setTimeout(() => fin(false), 150000);
+            const iv = setInterval(() => { if (stopped || (hub.historyFailed && hub.historyFailed()) || (hub.historyKind && hub.historyKind() !== "full")) fin(false); else if (hub.historyOK()) fin(true); }, 400);   // a failed fetch fires no change; a hub left on a war slice by another window cannot draw this year
+            if (hub.historyOK() && hub.historyKind() === "full") fin(true);
+          }).then((ok) => { if (stopped) return; if (!ok) { pastPlain(PAST_SORRY); return; } pastOK = true; mountWindow(hub, null); });
+        }
+        /* A UNIT OF THE LAZY ADMIN-1 FILE (2026-11-14; docs/atlas-v2-admin1-layer.md §3.2): India's states are faces of atlas/data/admin1.bin, which the hub loads into its own slot the first time a highlight
+           names one (atlas-embed.js). The still renderer (no WebGL2) has no such slot, and a file that could not be read leaves nothing to shade: either way the window is the plain sentence, never India unshaded. */
+        if (targets.some((t) => hub.needsAdmin1 && hub.needsAdmin1(t.id))) {
+          if (hub.canvas2d) { plain("This browser cannot draw this state (it needs WebGL2). The rest of the card is all there."); return; }
+          const offA1 = hub.onChange(() => { if (hub.admin1Failed && hub.admin1Failed() && !stopped) { offA1(); plain(SORRY); } });
+          const stopA1 = tlStop; tlStop = () => { offA1(); stopA1(); };
+        }
         memHist = memYear != null && memGroups.length > 0 && !hub.canvas2d;
+        memPaint = memGroups.map((g) => g.filter(painted)); memHasPaint = memPaint.some((g) => g.length > 0);
+        if (memHist) {   // a border pack's state (2026-11-20): the hub fetches the pack; one that cannot be read leaves the state undrawn, so the window says so instead
+          const memPacks = [...new Set([].concat.apply([], memGroups.concat(memMinus)).map(packOf).filter(Boolean))];
+          if (memPacks.length) {
+            for (const p of memPacks) hub.startPack(p);
+            const packFailed = () => memPacks.some((p) => hub.packState(p) === "failed");
+            if (packFailed()) { plain("This map needs a state’s borders that could not be loaded here. The rest of the card is all there."); return; }
+            const offPk = hub.onChange(() => { if (!stopped && packFailed()) { offPk(); plain("This map needs a state’s borders that could not be loaded here. The rest of the card is all there."); } });
+            const stopPk = tlStop; tlStop = () => { offPk(); stopPk(); };
+          }
+        }
         if (memHist) host.classList.add("map-members-hist");
         mountWindow(hub, null);
         if (memHist && memSpan && memSpan.length === 2 && hub.entsTimeline) {
@@ -552,7 +1032,24 @@
       slot.textContent = nb.length ? "The shaded " + one + " borders, among the " + many + " on this map: " + andList(nb) + "." : "The shaded " + one + " borders no other " + one + " on this map.";
       slot.hidden = false;
     }
+    function mountScope() {
+      if (!sibOf || isWar || isGloss || host.querySelector(".mc-scope")) return;
+      const el = document.createElement("div"); el.className = "mc-scope"; el.setAttribute("role", "group"); el.setAttribute("aria-label", "Places shown on this map");
+      el.innerHTML = '<button type="button" data-scope="col" title="The places you have studied in this collection">Collection</button><button type="button" data-scope="all" title="Every place you have studied in the History, Science and Philosophy collections">All</button>';
+      const paint = () => el.querySelectorAll("button").forEach((b) => { const on = b.dataset.scope === scopeNow(); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+      el.addEventListener("click", (e) => {
+        const b = e.target.closest("[data-scope]"); if (!b) return; e.stopPropagation();
+        try { localStorage.setItem(SCOPE_KEY, b.dataset.scope); } catch (er) {}
+        window.dispatchEvent(new CustomEvent("folio:winscope"));
+      });
+      ["pointerdown", "mousedown", "touchstart", "wheel"].forEach((t) => el.addEventListener(t, (e) => e.stopPropagation(), { passive: true }));   // a press on the switch is not a drag of the map
+      const onScope = () => { if (stopped) { window.removeEventListener("folio:winscope", onScope); return; } paint(); sib = sibFor(); marks.scopeBox = null; if (win) win.schedule(); };
+      window.addEventListener("folio:winscope", onScope);
+      paint(); host.appendChild(el);
+    }
     function mountWindow(hub, warYear) {
+        winHub = hub;
+        mountScope();
         host.classList.remove("mc-loading"); host.setAttribute("data-map-engine", hub.canvas2d ? "v2-2d" : "v2");
         if (wantsAlt) describeMap();
         if (isWar) { try { warHub = hub; warSides = hub.warSides(sibCard, warYear); } catch (e) { warSides = null; } }
@@ -564,12 +1061,12 @@
         win = window.AtlasEmbed.view(cv, {
           zmin: CMAP_ZMIN, zmax: CMAP_ZMAX,
           spec: () => ({
-            layers: Object.assign({ borders: true, provinces: !isWar && (layerName !== "world" || !!subdiv), admin1Max: 60, neutral: isWar || glossYear != null || memHist, rivers: wantWater && !isWar, lakes: wantWater && !isWar, riverFine: isWaterSubject(), peoples: glossPeople ? "all" : undefined, peopleOnly: glossPeople ? glossFace : undefined }, reliefNow()),
-            year: glossYear != null ? glossYear : memHist ? (tlStep() ? tlStep().year : memYear) : tlStep() ? tlStep().year : warYear != null ? warYear : undefined, war: isWar ? sibCard : undefined, history: wantsFront ? "ww2" : undefined, front: !!(tlStep() && tlStep().front), frontDate: tlStep() && tlStep().front ? tlStep().date : null,
-            highlights: memHist ? memGroups.map((ids, i) => { const t = i === 0 ? TINT_SEL : i === 1 ? (X.TINT_LATE || TINT_SEL) : (X.TINT_THIRD || X.TINT_LATE || TINT_SEL); return { ids, rgb: t.rgb.split(",").map(Number), a: t.fillA, line: t.line, lineWidth: 2.2, glow: t.glow, glowBlur: 7, exact: true }; }) : targets.length ? [{ ids: targets.map((t) => t.id), rgb: TINT_SEL.rgb.split(",").map(Number), a: TINT_SEL.fillA, line: TINT_SEL.line, lineWidth: 2.6, glow: TINT_SEL.glow, glowBlur: 9, exact: glossYear != null }] : [],
+            layers: Object.assign({ borders: true, provinces: usStates || (!isWar && !pastLayer && (layerName !== "world" || !!subdiv)), admin1Box: usStates ? US_STATES_BOX : undefined, admin1Max: 60, neutral: isWar || glossYear != null || memHist || pastOK, rivers: wantWater && !isWar, lakes: wantWater && !isWar, riverFine: isWaterSubject(), peoples: glossPeople || memHist ? "all" : undefined, peopleOnly: glossPeople ? glossFace : memHist ? [].concat.apply([], memGroups).join("|") : undefined }, reliefNow()),
+            year: glossYear != null ? glossYear : pastOK ? pastYear : memHist ? (tlStep() ? tlStep().year : memYear) : tlStep() ? tlStep().year : warYear != null ? warYear : undefined, war: isWar ? sibCard : undefined, history: wantsFront ? "ww2" : undefined, front: !!(tlStep() && tlStep().front), frontDate: tlStep() && tlStep().front ? tlStep().date : null,
+            highlights: memHist ? memGroups.map((ids, i) => { const t = memTint(i); return { ids: ids.filter((id) => !painted(id)), rgb: t.rgb.split(",").map(Number), a: t.fillA, line: t.line, lineWidth: 2.2, glow: t.glow, glowBlur: 7, exact: true }; }).filter((h) => h.ids.length) : targets.length && !memHasExt ? [{ ids: targets.map((t) => t.id), rgb: TINT_SEL.rgb.split(",").map(Number), a: TINT_SEL.fillA, line: TINT_SEL.line, lineWidth: 2.6, glow: TINT_SEL.glow, glowBlur: 9, exact: glossYear != null || pastOK }] : [],
           }),
           draw: (st, api, ctx) => marks(st, api, ctx),
-          extraSettled: (st, o) => anchorsCurrent(st, o),
+          extraSettled: (st, o) => anchorsCurrent(st, o) && extCurrent(o),
         });
         mark("a2:window-mounted");
         win.setHome(home.lon, home.lat, home.zoom); win.setView(home.lon, home.lat, home.zoom);
@@ -631,12 +1128,12 @@
       return;
     }
     if (loc.kind === "river" || loc.kind === "sea") { out.marks.push({ id: cid, title: loc.name || title, kind: "water", at: loc.at, area: loc.area || null, y0: y0 }); return; }
-    if (loc.kind === "range") return;
+    if (loc.kind === "range" || loc.kind === "wall" || loc.kind === "route") return;   // a route is lines, not a place to tap (2026-11-29, on request: "'Silk Road' should not be in the Find It minigame")
     out.marks.push({ id: cid, title: loc.name || title, kind: "dot", at: loc.at, battle: loc.kind === "battle", y0: y0 });
   }
   let regCache = null;
   function finditRegister(X) {
-    const key = X.CARDS.length; if (regCache && regCache.key === key) return regCache.v;
+    const key = X.CARDS.length + (window.ATLAS_CARD_FACES && window.ATLAS_CARD_PLACES ? ":k" : ""); if (regCache && regCache.key === key) return regCache.v;   // a map card's keys are readable only with both tables in (cardMapKeys)
     const out = { names: new Map(), marks: [] };
     X.CARDS.forEach((c0) => { const c = X.CARD_BY_ID[c0.id]; if (c) registerCard(X, c0.id, c, out); });
     regCache = { key, v: out }; return out;
@@ -649,6 +1146,20 @@
      its card's own authored extent, as the 14 undated ones always were */
   const datedAreas = (title, yr) => { const T = window.ATLAS_FINDIT_AREAS && window.ATLAS_FINDIT_AREAS.areas; const a = T && T[title + "|" + yr]; return a ? { slugs: a.slugs, rings: a.rings } : null; };
   function fi2PointInRings(rings, lon, lat) { let inside = false; for (const ring of rings) for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const yi = ring[i][1], yj = ring[j][1]; if ((yi > lat) !== (yj > lat)) { const xi = ring[i][0], xj = ring[j][0]; if (lon < (xj - xi) * (lat - yi) / (yj - yi) + xi) inside = !inside; } } return inside; }
+  /* Find it's sea and ocean outlines (atlas/data/findit-waters.js, generated by .claude/atlas-build/build-findit-waters.js, bundle atlas2findit): the rings of a point round whose name is a marine polygon's, else null */
+  const FI2_WATER_SLACK_KM = 50;   // a tap on the shore, or in a bay the 0.1° outline cut off, still counts
+  function fi2WaterRings(name) { const W = window.ATLAS_FINDIT_WATERS && window.ATLAS_FINDIT_WATERS.waters; const r = W && W[String(name || "").trim().toLowerCase()]; return r && r.length ? r : null; }
+  /* the distance to the nearest EDGE of the rings (not the nearest vertex: an ocean's simplified edges run for hundreds of kilometres), each segment measured in a local equirectangular frame around the tap */
+  function fi2EdgeKm(rings, lon, lat) {
+    const K = 111.195, cl = Math.cos(lat * Math.PI / 180); let best = Infinity;
+    const px = (q) => { let d = q[0] - lon; if (d > 180) d -= 360; else if (d < -180) d += 360; return [d * cl * K, (q[1] - lat) * K]; };
+    for (const ring of rings) for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      const a = px(ring[j]), b = px(ring[i]), dx = b[0] - a[0], dy = b[1] - a[1], L = dx * dx + dy * dy;
+      let t = L ? -(a[0] * dx + a[1] * dy) / L : 0; t = Math.max(0, Math.min(1, t));
+      const d = Math.hypot(a[0] + t * dx, a[1] + t * dy); if (d < best) best = d;
+    }
+    return best;
+  }
   function fi2CountryDesc(name) { const k = (name || "").trim().toLowerCase().replace(/\s+/g, " "); return (window.COUNTRY_INFO || {})[k] || ""; }
   function fi2Pools() {
     const reg = finditRegister(X), avail = availableCardIdSet();
@@ -676,6 +1187,10 @@
       if (!y0s.length) return;
       const y0 = Math.min.apply(null, y0s), y1 = y1s.length === ms.length ? Math.max.apply(null, y1s) : y0, yr = Math.round((y0 + y1) / 2);
       const dated = datedAreas(first.title, yr), slugs = dated ? dated.slugs : null, rings = dated ? dated.rings : first.area;
+      /* NOTHING TO TAP, NO ROUND (Nov 2026, on request: "it asked me to find East Slavs and Clovis Culture … that one has no borders or
+         area displayed on the map"): the board draws an area round only as its polity's face in that year, so an area with no polity behind
+         it (an authored extent: a people's or a culture's country) was a hunt over blank land. It is not dealt; every dated area resolves. */
+      if (!slugs || !slugs.length) return;
       if (!rings || !rings.length || bbA(rings) <= 20) return;
       let x0 = 180, yy0 = 90, x1 = -180, yy1 = -90; rings.forEach((ring) => ring.forEach((q) => { if (q[0] < x0) x0 = q[0]; if (q[0] > x1) x1 = q[0]; if (q[1] < yy0) yy0 = q[1]; if (q[1] > yy1) yy1 = q[1]; }));
       const ctr = Array.isArray(first.at) && isFinite(first.at[0]) ? first.at : [(x0 + x1) / 2, (yy0 + yy1) / 2];
@@ -706,7 +1221,7 @@
     "cook is.": "Cook Islands", "pitcairn is.": "Pitcairn Islands", "coral sea is.": "Coral Sea Islands", "spratly is.": "Spratly Islands",
   };
   const fi2Name = (n) => FI2_NAMES[String(n || "").trim().toLowerCase()] || n;
-  const fi2Year = (y) => (y >= new Date().getFullYear() ? "today" : y < 0 ? -y + " BCE" : String(y));
+  const fi2Year = (y) => (y >= new Date().getFullYear() ? "today" : y < 0 ? -y + (W.FolioEra && W.FolioEra() === "ad" ? " BC" : " BCE") : String(y));
   function run(root) {
     const GREEN = "rgba(46,164,90,1)", RED = "rgba(224,68,56,1)", GOLD = "rgba(255,178,46,1)";
     /* THE PICK is the card windows' own selection: the gold tint (TINT_SEL), its outline and its glow, on a country or a state of the year alike (Oct 2026, the owner's phone: a pick was a blue wash that, on an area round, was one more colour among the states' own) */
@@ -726,19 +1241,21 @@
           </div>
         </div>
         <div class="data-loading fi2-loading" id="fi2Loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Setting up today’s five places</strong></div>
+        <div class="data-loading fi2-loading fi2-veil" id="fi2Veil" role="status" aria-live="polite" hidden><span class="dl-globe" aria-hidden="true"></span><strong id="fi2VeilMsg"></strong></div>
       </div>`;
-    const board = root.querySelector("#fi2Board"), cart = root.querySelector("#mapCartouche"), mgEl = root.querySelector("#mapGame"), roundEl = root.querySelector("#mgRound"), scoreEl = root.querySelector("#mgScore"), qEl = root.querySelector("#mgQ"), fbEl = root.querySelector("#mgFeedback"), nextEl = root.querySelector("#mgNext"), confirmEl = root.querySelector("#mgConfirm"), clearEl = root.querySelector("#mgClear"), loadEl = root.querySelector("#fi2Loading");
-    let rounds = [], ri = 0, tries = 0, found = 0, firstTry = 0, lock = false, over = false, pick = null, win = null, hubRef = null, marks = [], pin = null, pickPin = null, pulse = null, disposed = false, shown = null;   // shown: an area round's rings, drawn by the window on the still renderer
+    const board = root.querySelector("#fi2Board"), cart = root.querySelector("#mapCartouche"), mgEl = root.querySelector("#mapGame"), roundEl = root.querySelector("#mgRound"), scoreEl = root.querySelector("#mgScore"), qEl = root.querySelector("#mgQ"), fbEl = root.querySelector("#mgFeedback"), nextEl = root.querySelector("#mgNext"), confirmEl = root.querySelector("#mgConfirm"), clearEl = root.querySelector("#mgClear"), loadEl = root.querySelector("#fi2Loading"), veilEl = root.querySelector("#fi2Veil"), veilMsg = root.querySelector("#fi2VeilMsg");
+    let shareGrid = [];   // one mark a round for the shared result: "1" first try, "2" second, "0" missed
+    let rounds = [], ri = 0, tries = 0, found = 0, firstTry = 0, lock = false, over = false, pick = null, win = null, hubRef = null, marks = [], pin = null, pickPin = null, pulse = null, disposed = false, shown = null, named = null, waiting = false, veilT = 0, veilGiveUp = 0;   // waiting: the round's map is not drawn yet (veil); named: an area round's other states, named after the reveal (stateNames); shown: an area round's rings, drawn by the window on the still renderer
     const reduced = () => prefersReducedMotion();
     const MAXY2 = new Date().getFullYear();
-    const need = [ensureData("atlas2"), ensureData("atlas2embed"), ensureData("atlas2cards"), ensureData("atlas2prose"), ensureData("atlas2findit"), ensureData("atlas2countries")];
+    const need = [ensureData("atlas2"), ensureData("atlas2embed"), ensureData("atlas2cards"), ensureData("atlas2prose"), ensureData("atlas2findit"), ensureData("atlas2countries"), ensureData("atlas2places")];   // atlas2places: a world map card's country is its places (cardMapKeys, 2026-11-15)
     const fail = () => { if (!root.isConnected) return; root.innerHTML = '<div class="data-loading dl-fail" role="alert"><strong>Find it could not be set up</strong><span class="dl-note">The map did not load. Check your connection and try again.</span><button class="btn" type="button" id="fi2Retry">Reload</button></div>'; const b = root.querySelector("#fi2Retry"); if (b) b.addEventListener("click", () => location.reload()); };   // the engine could not start at all (a refused bundle): a sentence, never a blank page
     Promise.all(need).then((ok) => {
       if (!root.isConnected) return;
       if (!ok.every(Boolean) || !window.AtlasEmbed) { fail(); return; }
       return window.AtlasEmbed.ensure({ host: {}, needHistory: "full" }).then((hub) => {
         if (!root.isConnected) return; if (!hub) { fail(); return; }
-        hubRef = hub; rounds = fi2Rounds(); root._finditRounds = () => rounds.map((r) => ({ kind: r.kind, n: r.n, year: r.year })); root._finditApi = { panel: (r) => revealPanel(r), win: () => win, rounds: () => rounds, round: () => ri };   // read by test-atlas-embed.js
+        hubRef = hub; rounds = fi2Rounds(); root._finditRounds = () => rounds.map((r) => ({ kind: r.kind, n: r.n, year: r.year })); root._finditApi = { waiting: () => waiting, names: () => namedNow.slice(), panel: (r) => revealPanel(r), win: () => win, rounds: () => rounds, round: () => ri };   // read by test-atlas-embed.js
         if (!rounds.length) { route("map"); return; }
         loadEl.hidden = true;
         win = window.AtlasEmbed.view(board, {
@@ -746,6 +1263,7 @@
           spec: () => specNow(),
           draw: (st, api, ctx) => overlay(st, api, ctx),
           onTap: (e) => tapAt(e),
+          onPaint: (st, api) => { if (waiting && api.settled) endWait(); },
           minDrag: 6,
         });
         win.setHome(15, 20, 1); win.setView(15, 20, 1);
@@ -784,23 +1302,74 @@
         ctx.save(); ctx.fillStyle = "rgba(" + SEL.rgb + "," + SEL.fillA + ")"; ctx.beginPath(); ctx.arc(p[0], p[1], 9, 0, Math.PI * 2); ctx.fill();
         ctx.strokeStyle = SEL.line; ctx.lineWidth = 2.6; ctx.shadowColor = SEL.glow; ctx.shadowBlur = 9; ctx.beginPath(); ctx.arc(p[0], p[1], 9, 0, Math.PI * 2); ctx.moveTo(p[0] - 15, p[1]); ctx.lineTo(p[0] - 5, p[1]); ctx.moveTo(p[0] + 5, p[1]); ctx.lineTo(p[0] + 15, p[1]); ctx.moveTo(p[0], p[1] - 15); ctx.lineTo(p[0], p[1] - 5); ctx.moveTo(p[0], p[1] + 5); ctx.lineTo(p[0], p[1] + 15); ctx.stroke(); ctx.restore(); } }
       if (pin) { const p = api.project(pin.lon, pin.lat); if (p[2] >= 0) { ctx.beginPath(); ctx.arc(p[0], p[1], 6, 0, Math.PI * 2); ctx.fillStyle = pin.col; ctx.fill(); ctx.lineWidth = 1.6; ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.stroke(); ctx.font = "600 13px system-ui, sans-serif"; ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.lineWidth = 3; ctx.strokeStyle = "rgba(255,255,255,0.94)"; ctx.strokeText(pin.name, p[0] + 11, p[1]); ctx.fillStyle = "#221808"; ctx.fillText(pin.name, p[0] + 11, p[1]); } }
+      if (named) stateNames(st, api, ctx);
       if (pulse) { const k = reduced() ? 0.5 : Math.min(1, (performance.now() - pulse.t0) / 900); const p = api.project(pulse.lon, pulse.lat); if (p[2] >= 0) ring(p[0], p[1], 8 + 36 * k, pulse.col.replace(/1\)$/, (1 - k).toFixed(2) + ")"), 3); if (k < 1) { win.schedule(); } else pulse = null; }
+      ctx.restore();
+    }
+    /* AFTER THE REVEAL, EVERY OTHER STATE OF THE YEAR IS NAMED (Nov 2026, on request: "once an answer has been revealed for a question, all the other states on the map of that year should show their
+       names"). An area round only, and only once it is over, so nothing is given away before the guess. The states are the hub's `statesAt(year)` (each polity alive then, with the name the Atlas shows for it
+       that year) less the answer itself, which the question has already named; each name stands on a point inside its own face (`faceAnchors`, the war windows' label anchor, asked at rest and carried as a
+       point on the sphere through a pan or a pinch), the biggest faces on screen first, and a name whose box would leave the frame or meet a name already placed is left out. The still renderer has no
+       history and names nothing. `root._finditApi.names()` is what a suite reads. */
+    let namedNow = [];
+    function stateNames(st, api, ctx) {
+      if (!hubRef || hubRef.canvas2d || !hubRef.statesAt || !hubRef.faceAnchors) return;
+      const W = api.cw, H = api.ch;
+      if (!named.states) { named.states = hubRef.statesAt(named.year).filter((s) => !named.skip.has(s.id) && String(s.n || "").trim()); named.byFace = new Map(named.states.map((s) => [s.face, s])); }
+      if (!named.states.length) return;
+      const key = [st.lon.toFixed(3), st.lat.toFixed(3), st.zoom.toFixed(3), W, H, api.level].join();
+      if (!api.fast && named.asked !== key) {
+        named.asked = key; const mine = named;
+        hubRef.faceAnchors(named.states.map((s) => s.face)).then((rows) => { if (named !== mine || mine.asked !== key) return; mine.rows = rows; if (win) win.schedule(); }, () => {});
+      }
+      if (!named.rows) return;
+      const pv = (getComputedStyle(document.body).getPropertyValue("--paper").trim() || "#ffffff").replace("#", ""), pn = parseInt(pv.length === 3 ? pv.replace(/./g, "$&$&") : pv.slice(0, 6), 16);
+      const dark = isFinite(pn) && (((pn >> 16) & 255) * 0.299 + ((pn >> 8) & 255) * 0.587 + (pn & 255) * 0.114) < 128;
+      const csF = getComputedStyle(document.body), serifF = window.AtlasStudy && window.AtlasStudy.areaSerif ? window.AtlasStudy.areaSerif(csF.getPropertyValue("--serif").trim(), csF.getPropertyValue("--display").trim()) : "Georgia, serif";   // a state is an area: its name in the serif (2026-11-19)
+      ctx.save(); ctx.font = "600 12px " + serifF; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.lineJoin = "round"; ctx.lineWidth = 3.2;
+      ctx.strokeStyle = dark ? "rgba(0,0,0,0.9)" : "rgba(255,255,255,0.94)"; ctx.fillStyle = dark ? "#ffffff" : "#221808";
+      const placed = [], out = [], hit = (b, o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1];
+      const rows = named.rows.filter((r) => r.v && named.byFace.has(r.face)).sort((a, b) => (b.km2 || 1) * Math.max(0.02, b.vis) - (a.km2 || 1) * Math.max(0.02, a.vis));
+      for (const r of rows) {
+        const s = named.byFace.get(r.face), text = String(s.n).trim();
+        let at = null; const bw = ctx.measureText(text).width / 2 + 3, bh = 8;
+        for (const q of r.pts && r.pts.length ? r.pts : [{ v: r.v }]) {
+          const p = api.projectV(q.v[0], q.v[1], q.v[2]); if (p[2] <= 0.02) continue;
+          const b = [p[0] - bw, p[1] - bh, p[0] + bw, p[1] + bh];
+          if (b[0] < 3 || b[2] > W - 3 || b[1] < 3 || b[3] > H - 3 || placed.some((o) => hit(b, o))) continue;
+          at = p; placed.push(b); break;
+        }
+        if (!at) continue;
+        ctx.strokeText(text, at[0], at[1]); ctx.fillText(text, at[0], at[1]); out.push({ id: s.id, n: text, x: at[0], y: at[1] });
+      }
+      namedNow = out;
       ctx.restore();
     }
     // ---- the game (rules, scoring and wording as v1's) ----
     function clearPick() { pick = null; pickPin = null; marks = marks.filter((m) => !m.pick); confirmEl.hidden = true; clearEl.hidden = true; }
     function showRound() {
-      const r = rounds[ri]; tries = 0; lock = false; pulse = null; marks = []; pin = null; shown = null; clearPick();
+      const r = rounds[ri]; tries = 0; lock = false; pulse = null; marks = []; pin = null; shown = null; named = null; namedNow = []; clearPick();
       roundEl.textContent = "Round " + (ri + 1) + " / " + rounds.length; scoreEl.textContent = found + " found";
       qEl.innerHTML = r.kind === "area" ? "Find <b>" + esc(r.n) + "</b> — as it stood in " + fi2Year(r.shown) : (r.kind === "point" && r.cap ? "Find the city of <b>" + esc(r.n) + "</b>" : "Find <b>" + esc(fi2Name(r.n)) + "</b>") + " on today's map";
       cart.textContent = r.kind === "area" ? "FULL ATLAS · " + fi2Year(r.shown) : "TODAY";
       fbEl.hidden = true; nextEl.hidden = true;
-      if (r.kind === "area") fly(r.lon, r.lat, 1.6); else fly(15, 20, 1);
+      fly(15, 20, 1);   // every round starts on the whole earth: flying to an area round's state gave the answer away (Nov 2026, on request)
+      startWait(r.kind === "area" ? "Drawing the world of " + fi2Year(r.shown) + "…" : "Drawing today’s map…");
       win.schedule();
     }
+    /* THE ROUND'S MAP IS VEILED UNTIL IT IS DRAWN (Nov 2026, on request: the borders of a past year took seconds to replace today's, with nothing to say so). Until the window reports `settled` for the round's
+       spec (the year's history meshed, the tiles in) a veil with a sentence covers the board and a tap is ignored; it shows only after 150 ms (a quick settle never flashes) and lifts after 20 s whatever happens.
+       The still renderer draws no history and is never veiled. */
+    function startWait(msg) {
+      endWait(); if (!win || (hubRef && hubRef.canvas2d)) return;
+      waiting = true; veilMsg.textContent = msg;
+      veilT = setTimeout(() => { veilT = 0; if (waiting && !disposed) veilEl.hidden = false; }, 150);
+      veilGiveUp = setTimeout(() => { veilGiveUp = 0; endWait(); }, 20000);
+    }
+    function endWait() { waiting = false; if (veilT) clearTimeout(veilT); if (veilGiveUp) clearTimeout(veilGiveUp); veilT = veilGiveUp = 0; if (veilEl) veilEl.hidden = true; }
     const targetIds = (r) => { if (r.kind === "entity") { const L = window.ATLAS_CARD_FACES && window.ATLAS_CARD_FACES.layers.world; const t = L && L[r.n]; return t ? [t[0]] : []; } if (r.kind === "area" && r.slugs && !(hubRef && hubRef.canvas2d)) return r.slugs.map((s) => "pol:" + s); return []; };   // the still renderer draws no history: an area round is scored on, and drawn from, its rings
     function tapAt(e) {
-      const r = roundNow(); if (!r || over || lock || !hubRef) return;
+      const r = roundNow(); if (!r || over || lock || waiting || !hubRef) return;
       const rect = board.getBoundingClientRect(), x = e.clientX - rect.left, y = e.clientY - rect.top, spec = Object.assign({ w: rect.width, h: rect.height, lon: win.st.lon, lat: win.st.lat, zoom: win.st.zoom }, specNow());
       const ll = hubRef.lonLatAt(spec, x, y); if (!ll) return;   // the sky
       const ids = hubRef.idsAt(spec, x, y);
@@ -811,14 +1380,20 @@
       if (r.kind === "entity" && country) marks.push({ ids: [country], tint: TINT.pick, pick: true });
       else if (r.kind === "area") { const s = ids.filter((id) => /^(pol|ext):/.test(id)); if (s.length) marks.push({ ids: s, tint: TINT.pick, pick: true }); }
       pickPin = marks.some((m) => m.pick) ? null : [ll[0], ll[1]];   // only the picked place is lit: a region where there is one under the tap, else the marker (a place round; a tap on no state of the year; an area round on the still renderer, which has no states to light)
-      confirmEl.textContent = "Guess"; confirmEl.hidden = false; clearEl.hidden = false; sfx("click"); win.flash();   // the fill at once; the outline and glow follow within a few frames
+      confirmEl.textContent = "Guess"; confirmEl.hidden = false; clearEl.hidden = false; sfx("click"); win.schedule();   // one full frame: the fill, its outline and its glow arrive together (Nov 2026, on request: a fast fills-only frame first left the outline a beat behind)
     }
     function edgeKm(rings, lon, lat) { let best = Infinity; for (const ring of rings) for (const q of ring) { const d = fi2Hav(lon, lat, q[0], q[1]); if (d < best) best = d; } return best; }
     function commit() {
       const r = roundNow(); if (!r || over || lock || !pick) return;
       const ll = pick.ll, ids = pick.ids, country = pick.country; clearPick();
       let correct = false, distKm = null;
-      if (r.kind === "point") { distKm = fi2Hav(ll[0], ll[1], r.lon, r.lat); correct = distKm <= r.tol; }
+      if (r.kind === "point") {
+        /* A SEA OR AN OCEAN IS SCORED ON ITS OUTLINE (Oct 2026, on a report: a tap in the middle of the North Atlantic was "4,045 km away" from the Atlantic's
+           one locator point). Inside it, or within FI2_WATER_SLACK_KM of its edge, is found; a miss is measured to the nearest edge. A lake or a town keeps the point rule. */
+        const wr = fi2WaterRings(r.n);
+        if (wr) { correct = fi2PointInRings(wr, ll[0], ll[1]); if (!correct) { distKm = fi2EdgeKm(wr, ll[0], ll[1]); correct = distKm <= FI2_WATER_SLACK_KM; } }
+        else { distKm = fi2Hav(ll[0], ll[1], r.lon, r.lat); correct = distKm <= r.tol; }
+      }
       else if (r.kind === "area") {
         const t = targetIds(r);
         if (t.length) correct = t.some((id) => ids.indexOf(id) >= 0); else correct = fi2PointInRings(r.rings, ll[0], ll[1]);   // an authored extent with no polity behind it is scored by its own ring, as before
@@ -836,9 +1411,10 @@
     function fi2Target(r) { if (r.kind !== "entity") return [r.lon, r.lat]; const L = window.ATLAS_CARD_FACES && window.ATLAS_CARD_FACES.layers.world, g = L && L[r.n]; return g ? [g[1], g[2]] : null; }
     function reveal(r, ok) {
       lock = true; clearPick();
+      shareGrid[ri] = ok ? (tries === 0 ? "1" : "2") : "0";
       const tgt = fi2Target(r), tint = ok ? TINT.found : TINT.answer, col = ok ? GREEN : GOLD;
       if (r.kind === "entity") { const t = targetIds(r); if (t.length) marks.push({ ids: t, tint }); }
-      else if (r.kind === "area") { const t = targetIds(r); if (t.length) marks.push({ ids: t, tint }); else if (hubRef && hubRef.canvas2d && r.rings) shown = { rings: r.rings, tint }; }
+      else if (r.kind === "area") { const t = targetIds(r); if (t.length) marks.push({ ids: t, tint }); else if (hubRef && hubRef.canvas2d && r.rings) shown = { rings: r.rings, tint }; named = { year: r.shown, skip: new Set(t), states: null, rows: null, asked: "" }; }
       else { pin = { lon: r.lon, lat: r.lat, name: r.n, col }; }
       pulse = { lon: tgt ? tgt[0] : r.lon, lat: tgt ? tgt[1] : r.lat, t0: performance.now(), col };
       if (tgt) fly(tgt[0], tgt[1], Math.max(win.st.zoom, r.kind === "point" ? 2.8 : 1.5));
@@ -851,6 +1427,7 @@
        did on the way: finding a country for the first time still records it as discovered on the reader's Atlas (`study.discover`, the same `placesSeen` register), silently. */
     const SU = X.study || null;
     function revealPanel(r) {
+      if (X.gameArchiveOn && X.gameArchiveOn()) return;   // an archived day records nothing, a discovery included
       if (r.kind === "entity" && SU && SU.discover) { try { SU.discover(r.n); } catch (e) { /* a failed record must not stop the round */ } }
     }
     function end() {
@@ -858,12 +1435,192 @@
       markGamePlayed("findit", perfect, found, n); save(); checkAchievements();
       roundEl.textContent = "Done!"; scoreEl.textContent = "";
       qEl.innerHTML = "<b>" + found + " / " + n + "</b> found" + (perfect ? " — perfect!" : ".");
-      fbEl.textContent = (firstTry < found ? firstTry + " of them on the first try. " : "") + "Come back tomorrow for five new places."; fbEl.hidden = false;
+      const fiNext = X.gameNextLine ? X.gameNextLine("Come back tomorrow for five new places.") : "Come back tomorrow for five new places.";
+      fbEl.innerHTML = esc((firstTry < found ? firstTry + " of them on the first try. " : "") + fiNext) +
+        (X.gameShareHTML ? X.gameShareHTML("findit", found, n, rounds.map((_, i) => shareGrid[i] || "0").join("")) : ""); fbEl.hidden = false;
       nextEl.textContent = "Back to Home"; nextEl.hidden = false;
     }
     void MAXY2;
     }
     run(rootEl);
   }
-  W.AtlasWindows = { startCardWindow, findIt, warFrontCards: () => [...WAR_FRONT_CARDS], timelineSteps, startStep, stepText };
+  /* ---------- HOW FAR? (2026-10-30, on request: "the user is shown an atlas window where a line is straightly drawn between 2 random locations … the user must guess how far the distance is … within a 10% margin they win") ----------
+     Five rounds a day, the same five for every reader (seeded on `todayStr`, as every daily game is). A round is two places joined by the SHORTEST line over the earth's surface — the great circle,
+     which is what "a straight line" between two points on a globe is — and the reader types a distance; a guess within 10 % of the true distance wins the round, one guess a round.
+     THE PLACES ARE THE GAZETTEER'S CAPITALS AND LARGEST CITIES, not random coordinates: a random point is open ocean seven times in ten and has no name to ask about. The pool is the
+     capitals of Natural Earth rank 3 or better and the cities of rank 1 or better (`HF_CAP_RANK`, `HF_CITY_RANK`), about two hundred names.
+     THE FIVE ROUNDS CLIMB THROUGH FIVE DISTANCE BANDS (`HF_BANDS`), so a day is never five intercontinental hops or five neighbours. The distance is the haversine on a sphere of 6,371 km (the mean
+     radius), which is within about half a per cent of the ellipsoid's — far inside the 10 % margin. A reader on imperial units guesses in miles; the margin is a ratio, so the unit changes nothing. */
+  const HF_ROUNDS = 5, HF_MARGIN = 0.1, HF_KM_PER_MI = 1.609344, HF_CAP_RANK = 3, HF_CITY_RANK = 1;
+  const HF_BANDS = [[300, 1500], [1500, 3500], [3500, 6000], [6000, 9000], [9000, 12500]];
+  const hfHav = (lon1, lat1, lon2, lat2) => { const DEG = Math.PI / 180, dLa = (lat2 - lat1) * DEG, dLo = (lon2 - lon1) * DEG; const a = Math.sin(dLa / 2) * Math.sin(dLa / 2) + Math.cos(lat1 * DEG) * Math.cos(lat2 * DEG) * Math.sin(dLo / 2) * Math.sin(dLo / 2); return 2 * 6371 * Math.asin(Math.min(1, Math.sqrt(a))); };
+  const HF_COUNTRY = { "United States of America": "United States", "United Republic of Tanzania": "Tanzania", "Republic of Serbia": "Serbia" };   // the gazetteer's formal names, as a question says them
+  function hfPool() {
+    const G = window.ATLAS_GAZETTEER; if (!G || !G.rows || !G.cols) return [];
+    const c = (k) => G.cols.indexOf(k), I = { id: c("id"), name: c("name"), kind: c("kind"), rank: c("rank"), within: c("within"), at: c("at") };
+    const countryOf = (r) => { let w = r[I.within]; for (let k = 0; w && k < 3; k++) { const p = G.rows[w - 1]; if (!p) return ""; if (p[I.kind] === "country") return p[I.name]; w = p[I.within]; } return ""; };   // `within` is the container's row index + 1 (0 = none): a city's admin-1 unit or its country
+    const out = [], names = new Set();
+    for (const r of G.rows) {
+      const kind = r[I.kind], rank = r[I.rank], at = r[I.at];
+      if (!((kind === "capital" && rank <= HF_CAP_RANK) || (kind === "city" && rank <= HF_CITY_RANK))) continue;
+      if (!Array.isArray(at) || !isFinite(at[0]) || !isFinite(at[1]) || names.has(r[I.name])) continue;
+      names.add(r[I.name]);
+      const country = HF_COUNTRY[countryOf(r)] || countryOf(r);
+      out.push({ n: r[I.name], country: country && country.indexOf(r[I.name]) !== 0 ? country : "", lon: at[0], lat: at[1] });   // no "(Singapore)" after Singapore, no "(Hong Kong S.A.R.)" after Hong Kong
+    }
+    return out;
+  }
+  function hfRounds(X) {
+    const pool = hfPool(), rng = X.mulberry32(X.hashStr("howfar-" + X.todayStr())), used = new Set(), rounds = [];
+    for (const [lo, hi] of HF_BANDS) {
+      for (let t = 0; t < 60; t++) {
+        const a = pool[Math.floor(rng() * pool.length)]; if (!a || used.has(a.n)) continue;
+        const cands = pool.filter((b) => b !== a && !used.has(b.n) && (() => { const d = hfHav(a.lon, a.lat, b.lon, b.lat); return d >= lo && d <= hi; })());
+        if (!cands.length) continue;
+        const b = cands[Math.floor(rng() * cands.length)];
+        used.add(a.n); used.add(b.n);
+        rounds.push({ a, b, km: hfHav(a.lon, a.lat, b.lon, b.lat) });
+        break;
+      }
+    }
+    /* …AND THEN DEALT IN A RANDOM ORDER (Nov 2026, on request: "the distances are sorted from small to big"). The bands still guarantee the spread; the order no longer gives the answer's size away.
+       Shuffled with the same seeded generator, so every reader still plays the same five in the same order. */
+    for (let i = rounds.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); const t = rounds[i]; rounds[i] = rounds[j]; rounds[j] = t; }
+    return rounds;
+  }
+  /* the points of the great circle from a to b, `n` steps (a slerp of the two unit vectors) */
+  function hfArc(a, b, n) {
+    const D = Math.PI / 180, v = (p) => [Math.cos(p.lat * D) * Math.cos(p.lon * D), Math.cos(p.lat * D) * Math.sin(p.lon * D), Math.sin(p.lat * D)];
+    const p = v(a), q = v(b), om = Math.acos(Math.max(-1, Math.min(1, p[0] * q[0] + p[1] * q[1] + p[2] * q[2]))), s = Math.sin(om) || 1, out = [];
+    for (let i = 0; i <= n; i++) { const t = i / n, ka = Math.sin((1 - t) * om) / s, kb = Math.sin(t * om) / s, x = ka * p[0] + kb * q[0], y = ka * p[1] + kb * q[1], z = ka * p[2] + kb * q[2]; out.push([Math.atan2(y, x) / D, Math.atan2(z, Math.hypot(x, y)) / D]); }
+    return { pts: out, om };
+  }
+  function howFar(rootEl, X) {
+    const { ensureData, esc, markGamePlayed, prefersReducedMotion, route, save, sfx, checkAchievements } = X;
+    const imperial = !!(X.unitSystem && X.unitSystem() === "imperial"), unit = imperial ? "mi" : "km", unitWord = imperial ? "miles" : "kilometres";
+    const fmt = (km) => Math.round(imperial ? km / HF_KM_PER_MI : km).toLocaleString("en-US") + " " + unit;
+    const root = rootEl;
+    root.innerHTML = `
+      <div class="findit2 howfar" id="howfar">
+        <canvas class="fi2-board" id="hfBoard" tabindex="0" role="application" aria-label="Interactive globe — drag to turn it, scroll or pinch to zoom, arrow keys turn it, plus and minus zoom. A line joins the two places of this round."></canvas>
+        <div class="fi2-zoom" role="group" aria-label="Zoom"><button type="button" class="mc-btn" data-hf="in" aria-label="Zoom in" title="Zoom in">+</button><button type="button" class="mc-btn" data-hf="out" aria-label="Zoom out" title="Zoom out">&minus;</button><button type="button" class="mc-btn" data-hf="home" aria-label="Back to the line" title="Back to the line">&#8962;</button></div>
+        <div class="map-game hf-game" id="hfGame" hidden>
+          <div class="mg-card">
+            <div class="mg-head"><span class="mg-round" id="hfRound"></span><span class="mg-score" id="hfScore"></span></div>
+            <div class="mg-q" id="hfQ"></div>
+            <form class="hf-form" id="hfForm" novalidate>
+              <label class="hf-field"><input class="hf-input" id="hfIn" type="number" inputmode="numeric" min="1" step="any" autocomplete="off" aria-label="Your guess, in ${unitWord}" placeholder="Your guess"><span class="hf-unit" aria-hidden="true">${unit}</span></label>
+              <button class="btn mg-confirm" id="hfGo" type="submit">Guess</button>
+            </form>
+            <div class="mg-feedback" id="hfFb" role="status" aria-live="polite" hidden></div>
+            <div class="mg-acts"><button class="btn mg-next" id="hfNext" type="button" hidden></button></div>
+          </div>
+        </div>
+        <div class="data-loading fi2-loading" id="hfLoading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Setting up today’s five distances</strong></div>
+      </div>`;
+    const $ = (s) => root.querySelector(s);
+    const board = $("#hfBoard"), gameEl = $("#hfGame"), roundEl = $("#hfRound"), scoreEl = $("#hfScore"), qEl = $("#hfQ"), formEl = $("#hfForm"), inEl = $("#hfIn"), fbEl = $("#hfFb"), nextEl = $("#hfNext"), loadEl = $("#hfLoading");
+    let rounds = [], ri = 0, results = [], answered = false, over = false, win = null, disposed = false, arc = null, flyId = 0;
+    const fail = () => { if (!root.isConnected) return; root.innerHTML = '<div class="data-loading dl-fail" role="alert"><strong>How far? could not be set up</strong><span class="dl-note">The map did not load. Check your connection and try again.</span><button class="btn" type="button" id="hfRetry">Reload</button></div>'; const b = root.querySelector("#hfRetry"); if (b) b.addEventListener("click", () => location.reload()); };
+    Promise.all([ensureData("atlas2"), ensureData("atlas2embed"), ensureData("atlas2gaz")]).then((ok) => {
+      if (!root.isConnected) return;
+      if (!ok.every(Boolean) || !window.AtlasEmbed) { fail(); return; }
+      rounds = hfRounds(X);
+      if (rounds.length < HF_ROUNDS) { fail(); return; }
+      root._howfarApi = { rounds: () => rounds.map((r) => ({ a: r.a.n, b: r.b.n, km: r.km })), round: () => ri, win: () => win };   // read by the suite
+      return window.AtlasEmbed.ensure({ host: {} }).then((hub) => {
+        if (!root.isConnected) return; if (!hub) { fail(); return; }
+        loadEl.hidden = true;
+        win = window.AtlasEmbed.view(board, { zmin: 0.6, zmax: 400, spec: () => ({ layers: { borders: true, provinces: false, peoples: "off" }, highlights: [] }), draw: (st, api, ctx) => overlay(api, ctx), minDrag: 6 });
+        for (const t of ["pointerdown", "wheel", "keydown"]) board.addEventListener(t, () => { flyId++; }, { passive: true });
+        root.querySelectorAll("[data-hf]").forEach((b) => b.addEventListener("click", () => { const w = b.getAttribute("data-hf"); if (w === "home") frame(true); else win.zoomBy(w === "in" ? 1.45 : 1 / 1.45); }));
+        formEl.addEventListener("submit", (e) => { e.preventDefault(); commit(); });
+        nextEl.addEventListener("click", () => { if (over) { route("home"); return; } ri++; if (ri >= rounds.length) end(); else showRound(); });
+        const held = (X.gameProgress && X.gameProgress("howfar")) || [];   // A ROUND ANSWERED STAYS ANSWERED: a run left half way resumes where it stopped
+        results = held.slice(0, rounds.length); ri = results.length;
+        gameEl.hidden = false;
+        if (ri >= rounds.length) end(); else showRound();
+      });
+    }).catch(() => { if (!disposed) fail(); });
+    new MutationObserver(() => { if (!root.isConnected) { disposed = true; if (win) win.stop(); } }).observe(document.body, { childList: true, subtree: true });
+    const won = () => results.filter(Boolean).length;
+    /* the view that shows the whole line in the board's FREE area, above the card: zoomed so each end sits at 0.36 of that area's short side from the line's midpoint (the globe's radius is
+       0.46 × the board's short side × zoom, and an end lies radius × sin(half the arc) from the midpoint), and the centre moved south so the midpoint stands in the middle of the free area */
+    function fitOf() {
+      const mid = arc.pts[Math.floor(arc.pts.length / 2)], half = Math.max(0.005, Math.sin(arc.om / 2));
+      const bw = board.clientWidth || 800, bh = board.clientHeight || 600, card = gameEl.hidden ? 0 : gameEl.getBoundingClientRect().height + 14, freeH = Math.max(120, bh - card - 14);
+      const zoom = Math.min(80, Math.max(0.6, 0.36 * Math.min(bw, freeH) / (0.46 * Math.min(bw, bh) * half)));
+      const offPx = (bh - freeH) / 2, degPx = 180 / Math.PI / (0.46 * Math.min(bw, bh) * zoom);
+      return { lon: mid[0], lat: Math.max(-85, Math.min(85, mid[1] - offPx * degPx)), zoom };
+    }
+    function frame(animate) {
+      const r = rounds[ri]; if (!r || !win) return; const f = fitOf();
+      if (!animate || prefersReducedMotion()) { win.setView(f.lon, f.lat, f.zoom); return; }
+      const my = ++flyId, s = win.st, from = { lon: s.lon, lat: s.lat, zoom: s.zoom }; let dl = f.lon - from.lon; if (dl > 180) dl -= 360; else if (dl < -180) dl += 360;
+      const t0 = performance.now(), D = 700; const step = (t) => { if (disposed || my !== flyId) return; const k = Math.min(1, (t - t0) / D), e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2; win.setView(from.lon + dl * e, from.lat + (f.lat - from.lat) * e, from.zoom * Math.pow(f.zoom / from.zoom, e), { fast: k < 1 }); if (k < 1) requestAnimationFrame(step); }; requestAnimationFrame(step);
+    }
+    function overlay(api, ctx) {
+      const r = rounds[ri]; if (!r || !arc) return;
+      ctx.save(); ctx.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
+      const pv = (getComputedStyle(document.body).getPropertyValue("--paper").trim() || "#ffffff").replace("#", ""), pn = parseInt(pv.length === 3 ? pv.replace(/./g, "$&$&") : pv.slice(0, 6), 16);
+      const dark = isFinite(pn) && (((pn >> 16) & 255) * 0.299 + ((pn >> 8) & 255) * 0.587 + (pn & 255) * 0.114) < 128;   // the theme's paper, as the card windows read it
+      const ink = answered ? (results[ri] ? (dark ? "#7fd39a" : "#2a8a4e") : (dark ? "#ec9e97" : "#b22a20")) : (dark ? "#ec9e97" : "#b22a20"), halo = dark ? "rgba(16,14,10,0.9)" : "rgba(255,255,255,0.92)", text = dark ? "#f4efe4" : "#1d160a";
+      const segs = []; let cur = null;
+      for (const q of arc.pts) { const p = api.project(q[0], q[1]); if (!p || p[2] < 0) { cur = null; continue; } if (!cur) { cur = []; segs.push(cur); } cur.push(p); }
+      const path = () => { ctx.beginPath(); for (const s of segs) s.forEach((p, i) => (i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]))); };
+      ctx.lineCap = "round"; ctx.lineJoin = "round";
+      path(); ctx.strokeStyle = halo; ctx.lineWidth = 6; ctx.stroke();
+      path(); ctx.strokeStyle = ink; ctx.lineWidth = 2.6; ctx.stroke();
+      const label = (txt, x, y, side, bold) => {
+        ctx.font = (bold ? "700 " : "600 ") + "13px system-ui, sans-serif"; ctx.textBaseline = "middle";
+        const w = ctx.measureText(txt).width, right = side === "auto" ? x + 12 + w < api.cw - 8 : side === "right";
+        const tx = right ? x + 11 : x - 11; ctx.textAlign = right ? "left" : "right";
+        ctx.lineWidth = 3.2; ctx.strokeStyle = halo; ctx.strokeText(txt, tx, y); ctx.fillStyle = text; ctx.fillText(txt, tx, y);
+      };
+      const ends = [r.a, r.b].map((e) => ({ e, p: api.project(e.lon, e.lat) }));
+      ends.forEach(({ e, p }, i) => {
+        if (!p || p[2] < 0) return;
+        ctx.beginPath(); ctx.arc(p[0], p[1], 6, 0, Math.PI * 2); ctx.fillStyle = ink; ctx.fill(); ctx.lineWidth = 2.6; ctx.strokeStyle = halo; ctx.stroke();
+        const o = ends[1 - i].p, side = o && o[2] >= 0 ? (p[0] >= o[0] ? "right" : "left") : "auto";   // each name on the side away from the other end, so the two never meet over the line
+        label(e.n, p[0], p[1], side, false);
+      });
+      if (answered) { const m = arc.pts[Math.floor(arc.pts.length / 2)], p = api.project(m[0], m[1]); if (p && p[2] >= 0) { ctx.textAlign = "center"; ctx.font = "700 14px system-ui, sans-serif"; ctx.textBaseline = "bottom"; const t = fmt(r.km); ctx.lineWidth = 3.4; ctx.strokeStyle = halo; ctx.strokeText(t, p[0], p[1] - 8); ctx.fillStyle = text; ctx.fillText(t, p[0], p[1] - 8); } }
+      ctx.restore();
+    }
+    const placeHTML = (e) => "<b>" + esc(e.n) + "</b>" + (e.country ? ' <span class="hf-country">(' + esc(e.country) + ")</span>" : "");
+    function showRound() {
+      const r = rounds[ri]; answered = false; arc = hfArc(r.a, r.b, Math.max(24, Math.ceil(r.km / 120)));
+      roundEl.textContent = "Round " + (ri + 1) + " / " + rounds.length; scoreEl.textContent = won() + " won";
+      qEl.innerHTML = "How far is it from " + placeHTML(r.a) + " to " + placeHTML(r.b) + " in a straight line?";
+      formEl.hidden = false; inEl.value = ""; inEl.disabled = false; fbEl.hidden = true; nextEl.hidden = true;
+      frame(ri > 0 || results.length > 0); win.schedule();
+      if (window.matchMedia && window.matchMedia("(pointer: fine)").matches) inEl.focus({ preventScroll: true });   // never on a touch screen: the keyboard would cover the map
+    }
+    function commit() {
+      const r = rounds[ri]; if (!r || answered || over) return;
+      const g = parseFloat(String(inEl.value).replace(/,/g, ""));
+      if (!isFinite(g) || g <= 0) { fbEl.textContent = "Type a distance in " + unitWord + " first."; fbEl.hidden = false; inEl.focus(); return; }
+      const gKm = imperial ? g * HF_KM_PER_MI : g, off = (gKm - r.km) / r.km, ok = Math.abs(off) <= HF_MARGIN;
+      answered = true; results[ri] = ok; inEl.disabled = true; formEl.hidden = true;
+      if (X.setGameProgress) X.setGameProgress("howfar", results.slice(0, ri + 1));
+      sfx(ok ? "good" : "bad");
+      const raw = Math.abs(off) * 100, pct = raw < 20 ? Math.round(raw * 10) / 10 : Math.round(raw);   // a tenth near the edge, so 9.5 % never reads as the "10%" it beat
+      fbEl.innerHTML = "It is <b>" + esc(fmt(r.km)) + "</b>. You guessed <b class='hf-guess " + (ok ? "ok" : "no") + "'>" + esc(fmt(gKm)) + "</b> — " + (pct === 0 || fmt(gKm) === fmt(r.km) ? "spot on" : pct + "% " + (off > 0 ? "over" : "under")) + ". " + (ok ? "Within 10% — round won!" : "Outside 10% — round lost.");
+      fbEl.hidden = false; scoreEl.textContent = won() + " won";
+      nextEl.textContent = ri + 1 >= rounds.length ? "See your score" : "Next round"; nextEl.hidden = false; nextEl.focus({ preventScroll: true });
+      frame(true); win.schedule();
+    }
+    function end() {
+      over = true; arc = null; const n = rounds.length, s = won(), perfect = n >= HF_ROUNDS && s >= n;
+      markGamePlayed("howfar", perfect, s, n); if (X.setGameProgress) X.setGameProgress("howfar", null); save(); checkAchievements();
+      roundEl.textContent = "Done!"; scoreEl.textContent = "";
+      qEl.innerHTML = "<b>" + s + " / " + n + "</b> within 10%" + (perfect ? " — perfect!" : ".");
+      const hfNext = X.gameNextLine ? X.gameNextLine("Come back tomorrow for five new distances.") : "Come back tomorrow for five new distances.";
+      formEl.hidden = true; fbEl.innerHTML = esc(hfNext) +
+        (X.gameShareHTML ? X.gameShareHTML("howfar", s, n, rounds.map((_, i) => (results[i] ? "1" : "0")).join("")) : ""); fbEl.hidden = false;
+      nextEl.textContent = "Back to Home"; nextEl.hidden = false;
+      if (win) { win.setView(15, 20, 1); win.schedule(); }
+    }
+  }
+  W.AtlasWindows = { startCardWindow, findIt, howFar, warFrontCards: () => [...WAR_FRONT_CARDS], timelineSteps, startStep, stepText };
 })(window);

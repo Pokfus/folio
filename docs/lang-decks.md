@@ -20,7 +20,35 @@ changed was the one that had been wrong all along.
 - `decks/*.folio-deck.json` — **the community decks**, files a reader imports through the Studio. Not part
   of the site and never loaded by it: a deck file is somebody else's content that happens to have been
   written here, and it goes through `uDeckNormalize` on import exactly as a stranger's would.
-  The Mandarin set is **NINE** files — 11,532 notes / 23,064 cards, 20.5 MB: the seven HSK 3.0 levels of
+  **A THIRTEENTH, `Mandarin Chinese — Bopomofo` (`hsk30bpm`, 62 notes), WAS ADDED ON 2026-11-16 ON REQUEST** ("add
+  another deck to learn bopomofo"), by the same `build-beginner.js` from `beginner-bopomofo.json`: the five tone
+  marks, the 37 symbols in use (ㄪ ㄫ ㄬ ㄭ are not carded) and 20 two-symbol combinations; origins, IPA, pinyin
+  and notes quoted from Wikipedia's "Bopomofo" at a named revision, the sound descriptions shared with the
+  pinyin deck's table, every example word a Level 1 to 3 card's own Bopomofo field. Its reading field is
+  named `In pinyin`, not `Pinyin`, so `check-decks.js` does not take it for a vocabulary deck. `levelRank`
+  files it at -1.5, after Pinyin and tones.
+  **THE MANDARIN SET IS TWELVE FILES SINCE THE BEGINNER PASS (Nov 2026, on request, after an audit of what a
+  learner with no Chinese meets; reasoning and measurements in `docs/mandarin-review.md`, "The beginner
+  pass").** Three decks were added below and beside Level 1 — **Pinyin and tones** (`hsk30pin`, 68 notes),
+  **Character parts for Level 1** (`hsk30cmp`, 42) and **First phrases** (`hsk30fst`, 80) — written by
+  `.claude/decks/build-beginner.js` from files in this repo only (the shipped Level 1 to 3 decks,
+  `beginner-pinyin.json`, `beginner-phrases.json`); `--check` says whether they are current, and it must be
+  re-run after `mandarin-fix.js` changes Level 1, 2 or 3, which they quote. The rules a later change must
+  keep: **A CARD ID IS PINNED TO ITS NOTE** in `.claude/decks/mandarin-ids.json` (deck → headword or key →
+  number). The ids were positional and the Update press merges by id; never delete or renumber a row, a new
+  note takes the next free number, and `mandarin-fix.js --check` fails a deck that disagrees with the pin.
+  **THE ORDER A DECK IS DEALT IN IS `mandarin-order.json`**, a full list of headwords per deck applied by
+  `mandarin-fix.js`, which moves a note with its id and rewrites `num` only. Level 1's first 74 notes are
+  written by hand in `mandarin-order.js` (courtesies, the first sentence, pronouns, question words, numbers,
+  function words, days); everything else is by how often the nine decks' own sentences use the word, and
+  the Everyday phrases are tiered by the level that can read them. **THE SETS ARE AN ORDER INSIDE ONE LIST,
+  NEVER SUBDECKS** (the app deals subdecks in parallel). **NOTHING IN THE THREE DECKS IS COMPOSED**: a First
+  phrases row is a CC-CEDICT entry captured verbatim or a sentence a shipped card already carries, a sound's
+  description is a quotation, an example word is a shipped card. `build-lang-decks.js`'s `levelRank` puts
+  the sounds first, the parts next, Level 1, then the first phrases. **The in-app "By frequency" order was
+  NOT made the default**: it counts only notes in memory, so on a downloaded deck it acts only after
+  something has loaded the whole deck — the count is baked into the file order instead.
+  The other nine are 11,532 notes / 23,064 cards, 20.5 MB: the seven HSK 3.0 levels of
   the 2026 standard plus the two the syllabus leaves out, **Everyday phrases** (159) and **Idioms**
   (477 chengyu). **It was ONE file of nine subdecks until Aug 2026 and was split on a bug report**: "why
   are the file sizes in the Mandarin Chinese collection all the same? It shouldn't download the whole
@@ -46,7 +74,9 @@ changed was the one that had been wrong all along.
   phrases, idioms and proverbs (228) — by `.claude/ukbi/`: see their own bullets below. The Indonesian
   one is the odd one out and its bullet says why: **its exam board publishes no word list at all**, so
   unlike every other deck here its vocabulary is assembled rather than read, and the deck's own
-  description states that in those words. **A COMBINED FILE IS GITIGNORED**, French, Spanish, Italian
+  description states that in those words. The **Japanese set** (Oct 2026) is in the same position, the
+  JLPT having published no list since 2010: five JLPT levels, hiragana, katakana, phrases and idioms, and
+  since Nov 2026 a first-words deck and the N5 kanji, built by `.claude/jlpt/` (its own bullet below). **A COMBINED FILE IS GITIGNORED**, French, Spanish, Italian
   and Indonesian alike: it is an artefact of the levels it combines rather than another deck, so
   committing it duplicates every megabyte the repo already carries for them, and its own `combine.py`
   regenerates it byte for byte.
@@ -688,11 +718,15 @@ changed was the one that had been wrong all along.
   — so a dragged order would be thrown away by the next rebuild unless it were given a store of its own.
   That is a decision about where a language deck's order lives, so it is left for whoever wants it.
 - `.claude/build-lang-decks.js` — the generator above: `node .claude/build-lang-decks.js`. Zero deps, reads
-  `decks/*.folio-deck.json` and writes `lang-decks.js`. It sorts by language and then by the level the exam
+  `decks/*.folio-deck.json` and writes `lang-decks.js`. It sorts by language — **by total speakers, L1 + L2**
+  (each row's `total`, Nov 2026, on request; `l1` is kept and is the fallback) — and then by the level the exam
   itself names (A1…C2, UKBI 1–7, HSK 1–6), with anything that is not a level — a phrase book, a core
   vocabulary — sorting last within its language, that being where a learner reaches it. **Re-run it after
   adding, rebuilding or removing a deck in `decks/`**, or the Languages section goes on offering the figures
   the deck used to have. Not part of the site.
+  **The Active decks list follows the same order** (Nov 2026, on request): its languages' slots are refilled in
+  `LANG_DECKS` order, as the curated collections' are in the Collections page's (`langsInOrder` in app.js), so a
+  dragged or stale arrangement cannot reorder them.
 - `changelog.js` — `window.CHANGELOG = [ { d:"YYYY-MM-DD", label?, t, items:[…] } ]`, the day-grouped release notes
   rendered as the **About** page's collapsible changelog (`PAGES.mission`, hash `#mission` — the nav tab is LABELLED
   "About" but the route/hash stay `mission`; section order: intro prose + forgetting-curve SVG → "How to use Folio"
@@ -963,6 +997,16 @@ changed was the one that had been wrong all along.
   the DELE and Goethe arrangement exactly. It takes the **Goethe SHAPE** rather than the DELE one: one
   note with two card templates, so a corrected gloss is corrected both ways at once and each direction
   still keeps a schedule of its own.
+  · **EVERY HAND EDIT IS IN A RECORD, EVERY NOTE ID IS PINNED AND A1 AND THE PHRASES HAVE AN ORDER (Nov
+    2026, "The Portuguese beginner pass" below).** A rebuild is `run.py --level <x>` → `paradigm-fix.js` →
+    `portuguese-fix.js` → `build-portuguese-sounds.js` → `.claude/build-lang-decks.js`. `portuguese-fix.js`
+    applies `portuguese-fixes.json` (the 48 cards A1 gains, the cards a higher deck gives up, the repaired
+    meanings, the sentences taken off), puts back each note's pinned number (`portuguese-ids.json`: the
+    generator numbers by position and the Update press merges progress by id), applies
+    `portuguese-order.json` and recounts every figure the descriptions state. The figures at the head of
+    this entry are the generator's; the decks now hold 534, 497, 997, 1,386, 999, 698 and 1,332 notes, and
+    an eighth deck, `Portuguese — Sounds and spelling`, is not built here. 📖 `.claude/decks/README.md`
+    "The Portuguese decks" has the table of files.
   · **THE PHRASES DECK IS THE SEVENTH AND IT IS NOT A CEFR LEVEL** (`--level phr`; `parse_phrases.py`,
     and `PHRASES` / `SUBS` / `headwords_below` in `caple_level.py`. Aug 2026, on request: "add a deck
     with common phrases and expressions"). **It is the Mandarin set's own arrangement** — that deck
@@ -1439,6 +1483,24 @@ changed was the one that had been wrong all along.
   Not part of the site.
 - `.claude/dele/` — the generator behind the four `decks/DELE-<level>-Spanish.folio-deck.json` files
   (A1, A2, B1, B2), community decks rather than site content.
+  **THE SPANISH SET IS EIGHT FILES SINCE THE BEGINNER PASS (Nov 2026; reasoning and measurements in "The
+  Spanish beginner pass" below).** The rules a later change must keep: **A CARD ID IS PINNED TO ITS NOTE** in
+  `.claude/decks/spanish-ids.json` (deck → headword → number; the sounds deck → row key → number), seeded
+  from the decks as shipped. `spanish-fix.js` APPLIES the pin as its last step, so a deck rebuilt by
+  `run.py` (which numbers by position) is numbered back; a note with no row takes the next free number, a
+  note the record removes moves to `_retired`, and `--check` fails on anything else. A RENAME renames the
+  pin's key in the same commit. **THE ORDER A DECK IS DEALT IN IS `spanish-order.json`** (DELE A1 and the
+  phrases; A2 to C2 have no entry and keep the generator's frequency order), computed by
+  `spanish-order.js` from the PINNED NUMBER, never from the file, and applied by `spanish-fix.js`.
+  A1's first 66 notes are written by hand; its closed sets are an ORDER INSIDE ONE LIST, never subdecks.
+  **`spanish-fix.js` SELECTS ITS DECKS BY CARD TYPE (`dele`)**, not by the `DELE-` file name, so
+  `Spanish-Phrases` is in the record now. **`Spanish — Sounds and spelling`** (`essounds`, type `essound`)
+  is written by `.claude/decks/build-spanish-sounds.js` from `spanish-sounds.json` and the shipped A1 deck
+  and nothing else: re-run it after `spanish-fix.js` changes A1, then `build-lang-decks.js`. **A REBUILD
+  (`run.py`) READS THE LIVE kaikki AND Tatoeba EXPORTS, so it refreshes glosses and sentences across the
+  whole level**, not only what was asked for; every edit of this pass is in the record, the order file or
+  the pin, so it survives one, and C1, C2 and the phrases cannot be rebuilt at all. `levelRank` puts the
+  sounds deck first. All of it is in CI: `spanish-fix.js --check`, `build-spanish-sounds.js --check`.
   **THREE MORE SPANISH DECKS SHIP THAT IT DOES NOT MAKE** (Aug 2026, on the request to add the missing
   Spanish decks): **`DELE-C1-Spanish`** (1,998 words), **`DELE-C2-Spanish`** (2,000) and
   **`Spanish-Phrases`** (400 expressions), supplied ready-made. They wear this pipeline's own shape — the
@@ -1611,6 +1673,26 @@ changed was the one that had been wrong all along.
 - `.claude/goethe/` — the generator behind the Goethe decks: `decks/Goethe-A1-German.folio-deck.json`
   (**785 notes / 1,570 cards**), an **A2** built the same way (**1,072 notes / 2,144 cards**, the one deck
   on the shelf DELIBERATELY NOT COMMITTED — see the last sub-bullet) and a **B1**.
+  **READ THIS FIRST (2026-11-16, the German beginner pass — its section is near the foot of this file).**
+  **GOETHE A2 IS SHIPPED, AND IT IS 689 NOTES, NOT 1,072.** The 1,072 above was a deck that carded 342 of
+  A1's headwords over again: `words_below()` read the lower deck's `German` field, which for a noun is
+  markup (`<span class="uc-art uc-f">die</span> Hand`), so no noun was ever recognised as taught. It now
+  reads `Word`. Eight more words were carded twice inside A2 itself (the Wortgruppenliste prints `Musik`,
+  the alphabet `die Musik`), which `.claude/dedupe-glosses.py` refuses, so the deck could not be written
+  at all once that pass existed; `select.py` keeps the alphabet's entry (gated off for A1). `emit.py`'s
+  description was A1's sentences for every level and is now the level's own; the A2 Wortliste's address had
+  moved (404); `build_deck.py` wrote the category `Goethe A1` on every level; and `case-order.py` refused a
+  file straight out of `emit.py`, which is not compact JSON. The run writes 713 notes and the German
+  record takes 24 more out (A1's words spelled another way: gern beside gern(e), jeder beside jed-, the
+  seven reflexives). **EVERY GERMAN DECK IS NOW EDITED THROUGH `.claude/decks/german-fixes.json`, NUMBERED
+  FROM `german-ids.json` AND ORDERED BY `german-order.json`** (📖 `.claude/decks/README.md` "The German
+  decks"). **THE ORDER OF A REBUILD: `run.py --level a2` → `case-order.py` → `german-fix.js` →
+  `build-german-sounds.js` → `build-lang-decks.js`.** A rebuild of A2 refreshes every meaning, form and
+  sentence of that deck from the day's Wiktionary extraction and Tatoeba export (about 1.3 GB fetched) and
+  nothing else; the record is then re-applied and the ids are numbered back. **NEVER RUN `--level a1`**
+  (the deck must stay what the record expects: its inserts, its repairs and its order are keyed to the
+  committed headwords) **OR `--level b1`** (it overwrites a deck this generator did not make). Goethe A1
+  is 797 notes since the pass, twelve of them not the exam board's.
   **THE SHIPPED B1 IS NOT THIS GENERATOR'S OUTPUT AND `run.py --level b1` WOULD OVERWRITE IT** (Aug 2026,
   on the request to add the missing German decks). This entry said 2,525 notes / 5,050 cards, which is what
   the pipeline builds; the file in `decks/` is **1,786 notes / 3,572 cards**, supplied ready-made, and it
@@ -1804,7 +1886,9 @@ changed was the one that had been wrong all along.
     Swiss words the list gives entries of their own (`der Führerausweis`, `die e-card`, `der Zivilstand`) —
     and each is written into `AUTHORED` with its country where the country is the point. `build_deck` still
     REFUSES a card with no meaning, which is what keeps that list honest.
-  · **A1, B1, B2, C1, C2 AND THE PHRASES ARE IN THE REPO AND A2 IS NOT** (Aug 2026), and the reasoning
+  · **A1, B1, B2, C1, C2 AND THE PHRASES ARE IN THE REPO AND A2 IS NOT** (Aug 2026; **A2 WAS BUILT AND
+    COMMITTED ON 2026-11-16**, with the rule below kept: its `.gitignore` line is gone and the file is in
+    the repo, so nothing in `decks/` is present and ignored), and the reasoning
     changed under it. It was A1 alone, on the request that these are files to hand a reader for import
     rather than something the site should carry, and `.gitignore` named the rest so a `git add -A` could
     not sweep one in. **THE LANGUAGES SECTION MADE THAT UNTENABLE FOR ANY DECK THAT IS ON DISK**: the
@@ -1827,7 +1911,22 @@ changed was the one that had been wrong all along.
   `decks/DELF-B2-French.folio-deck.json` (**1,654 / 3,308**, 3.96 MB),
   `decks/DALF-C1-French.folio-deck.json` (**3,231 / 6,462**, 5.91 MB) and
   `decks/DALF-C2-French.folio-deck.json` (**431 / 862**, 0.53 MB), community decks rather than site
-  content: `python3 .claude/delf/run.py [--level a1|a2|b1|b2|c1|c2|phrases] [--no-fetch]`. Six stages, run by
+  content: `python3 .claude/delf/run.py [--level a1|a2|b1|b2|c1|c2|phrases] [--no-fetch]`.
+  **THE FRENCH SET IS EIGHT FILES SINCE THE BEGINNER PASS (Nov 2026; reasoning and measurements in "The
+  French beginner pass" below), and the counts above are the generator's, not the shelf's** (A1 is 476
+  notes, A2 584, B1 893, the phrases 395). The rules a later change must keep: **A CARD ID IS PINNED TO
+  ITS NOTE** in `.claude/decks/french-ids.json` (deck → headword → number; the sounds deck → row key →
+  number), and `french-fix.js` APPLIES the pin, so a deck rebuilt by `run.py` (which numbers by position)
+  is numbered back; a removed note's row moves to `_retired`, a rename renames the key. **A DECK FILE IS
+  EDITED ONLY THROUGH A RECORD**: `paradigm-fixes.json` (the folds; `paradigm-fix.js`, first) and
+  `french-fixes.json` (inserts, moves, genders, senses, hints, descriptions; `french-fix.js`, second),
+  both re-applied after a rebuild. **THE ORDER IS A FILE** (`french-order.json`, written by
+  `french-order.js`): DELF A1's teaching order and the phrases' reading-level tiers. **THE SOUNDS DECK
+  IS BUILT, NOT WRITTEN** (`build-french-sounds.js` from `french-sounds.json` and the shipped A1), reads
+  no live source, and is of card type `frsound`, so every French tool selects its decks by card type
+  (`delf`) and never by file name. `french-fix.js --check` and `build-french-sounds.js --check` run in CI
+  (`paradigm-fix.js --check` does not: run it by hand). After a rebuild:
+  `paradigm-fix.js`, `french-fix.js`, `build-french-sounds.js`, `../build-lang-decks.js`. Six stages, run by
   `run.py`,
   caching its corpora in `.claude/delf-cache/` (~760 MB, gitignored). PYTHON, like `.claude/dele/` and
   `.claude/goethe/` and unlike every other helper here, and for the same reason: a further level is a
@@ -2471,6 +2570,170 @@ changed was the one that had been wrong all along.
   current description. The browser checkers are `check-delf.js <level>` for a level,
   **`check-phrases.js`** for the expressions and `check-combined.js` for the combined file. Not part of
   the site.
+- `.claude/cils/` — the generator behind the eight Italian decks of card type `cils` (Aug–Oct 2026; **this entry
+  was written on 2026-11-16, by the Italian beginner pass: until then no doc described the generator, only
+  its own file headers**): `decks/CILS-A1-Italian.folio-deck.json` to `CILS-C2-Italian`, the six bands;
+  `decks/Italian-Core-Vocabulary.folio-deck.json` (level `core`) and
+  `decks/Italian-Phrases-Expressions.folio-deck.json` (level `phrases`). Community decks, not site content:
+  `python3 .claude/cils/run.py [--level a2|b1|b2|c1|c2|core|phrases] [--no-fetch]`, ONE LEVEL PER RUN
+  (`cils_level.py` reads the level once, at import), caching about a gigabyte in `.claude/cils-cache/`
+  (gitignored; the Wiktionary dump alone is 762 MB). PYTHON, like `.claude/dele/` and `.claude/delf/`.
+  **Read `cils_level.py`'s header before anything else**: it is where the word list is defined and measured.
+  - **THE STAGES**, each writing into the cache for the next: `parse_cils.py` (the band's page → headwords;
+    it asserts the count against the page's own title AND against `cils_level.EXPECT`), `extract_kaikki.py`
+    (the Wiktionary record of every candidate lemma), `select.py` (lemma, part of speech, the order by a
+    subtitle frequency list), `examples.py` (three Tatoeba sentences), `build_deck.py` (articles by
+    spelling and gender, plurals, feminines, the paradigm with the auxiliary), `emit.py` (the file, its
+    card type and its description, whose counts are measured off the cards). `italian.py` holds the
+    spelling rules (Wiktionary's stress marks are taken off; the article is computed), `wikt.py` the
+    reading of a record, `build_phrase_list.py` the derivation of the phrases' list, `combine.py` the
+    one-file deck of seven subdecks (not shipped), `check-cils.js <level>` and `check-combined.js` the
+    browser checks.
+  - **THE WORD LIST IS A THIRD PARTY'S, AND IT HAS BEEN REVISED UNDER THE DECKS.** CILS publishes no word
+    list; the six bands are MindDory's (minddory.com/italian-vocabulary-list/<level>), a subtitle frequency
+    gradient with CEFR labels, strictly disjoint. `EXPECT` records what each page's title said when its
+    deck was built: 961 / 995 / 970 / 1,011 / 2,842 / 429. **Read on 2026-11-16 the same titles say 1,074 /
+    1,524 / 1,531 / 1,338 / 2,902 / 469**, so `parse_cils.py` now stops on its own assertion for every
+    band ("the list has been revised"). That is the assertion doing its job. It means **the six band
+    decks cannot be rebuilt as they are**: raising `EXPECT` would rebuild a band on a different word list
+    (113 to 561 more words) and would also refresh every meaning and sentence from the live Wiktionary
+    and Tatoeba exports. Nothing in the Nov 2026 pass ran the generator, and nothing should without a
+    decision to take the new list.
+  - **WHY C2 HOLDS 417 NOTES AGAINST C1'S 2,784.** The deck teaches the whole band (`select.py`: "there is
+    nothing to select"), and the bands are what the list's author cut: C1 was published at 2,842 words and
+    C2 at 429. `build_deck.REFUSED` turns away the entries that are not Italian (film titles and surnames
+    a subtitle corpus sweeps in) and `words_below` the words a lower band already teaches, which took C2
+    from 429 to 417. It is the tail of a frequency list, not a sixth of a syllabus.
+  - **`core` IS DERIVED**: every word of De Mauro's *nuovo vocabolario di base* (via pettarin/nvdb, whose
+    extraction does not carry De Mauro's three strata) that the six bands never reach, ordered by the same
+    frequency list — which ranks 31% of them by another word's count (`credo`, `faro`, `pero`), as its
+    description says. **`phrases` IS DERIVED** too: the multiword Italian entries of English Wiktionary
+    that are expressions, counted in Tatoeba (`PHRASE_MIN = 2`).
+  - **A WORD OF THESE DECKS IS ONE NOTE WITH TWO CARD TEMPLATES** (`emit.py`), unlike DELE's two notes: a
+    card id is the note id, plus `~2` for English → Italian. So pinning a note pins both schedules.
+  - **AFTER A BUILD, THE RECORDS** (2026-11-16): `run.py` writes a deck numbered by position, with none of
+    the hand edits. Then, in this order: `node .claude/decks/paradigm-fix.js` (one card per paradigm:
+    articles, possessives, demonstratives, lui / lei; SHARED with the French and Portuguese decks, and
+    for that reason not edited by the Italian pass), `node .claude/decks/italian-fix.js` (the Italian
+    record `italian-fixes.json`: the 47 cards CILS A1 gains, the cards other decks lose to it, the 28
+    feminine adjectives that were a second card for one word, fields rebuilt on a card, each
+    description; then the order `italian-order.json`, then the pinned ids `italian-ids.json`, APPLIED),
+    `node .claude/decks/build-italian-sounds.js`, `node .claude/build-lang-decks.js`. All three have
+    `--check`; the two Italian ones are in CI. `words_below` reads the SHIPPED lower decks, so a band rebuilt after this
+    pass leaves out by itself what CILS A1 now carries, and the record's `dropDup` finds it already gone.
+    📖 `.claude/decks/README.md` "The Italian decks" has the table of files; "The Italian beginner pass"
+    below has the reasoning.
+  - **`check-cils.js` DID NOT FINISH ON 2026-11-16, ON THE UNCHANGED DECKS EITHER**: its ten file-level
+    assertions pass, then it waits for `.studio-deck` after a Studio import and never sees it (five
+    minutes, on `main` and on the branch alike). It is not in CI. Not repaired here.
+- `.claude/jlpt/` — the generator behind the **Japanese** set (Oct 2026, on request; the plan, the owner's
+  answers and what building it changed are in `docs/japanese-decks-plan.md`): **five JLPT levels**
+  `JLPT-N5…N1-Japanese.folio-deck.json`, **two kana decks** `Japanese-Hiragana` and `Japanese-Katakana`,
+  `Japanese-Phrases-and-Expressions` and `Japanese-Idioms` (four-character idioms and proverbs), and since
+  Nov 2026 `Japanese-First-Words` and `Japanese-Kanji-N5` (the beginner pass, its own point below). The counts are
+  in each deck's own subtitle and in `lang-decks.js`. PYTHON, like `.claude/ukbi/`. `run.py` runs every
+  stage in order, and **re-running it must reproduce every shipped file byte for byte**.
+  `PYTHONPATH=<fugashi + unidic_lite> python3 .claude/jlpt/run.py [--no-extract]` (about 20 minutes).
+  **Unpack `links.tar.bz2` to `links.csv` in the cache before `extract.py`** (it reads the CSV).
+  **The downloads** go into `.claude/jlpt-cache/` (gitignored, ~450 MB unpacked):
+  `https://www.edrdg.org/pub/Nihongo/JMdict_e.gz`, `https://www.edrdg.org/kanjidic/kanjidic2.xml.gz`, Tatoeba's
+  `per_language/jpn/jpn_sentences.tsv.bz2`, `per_language/eng/eng_sentences.tsv.bz2` and `links.tar.bz2`,
+  `JmdictFurigana.json` (its GitHub release), and git clones of `KanjiVG/kanjivg` and
+  `stephenmk/yomitan-jlpt-vocab` into `jlpt-cache/src/`. **fugashi and unidic-lite** are pip-installed
+  OUTSIDE the repo. unidic-lite's wheel fails to build under the current setuptools, so unpack its sdist and
+  put `unidic_lite/` on the same `PYTHONPATH`.
+  · **THE JLPT PUBLISHES NO WORD LIST** (its own FAQ, read 2026-10-30), so the membership is Jonathan Waller's
+    lists (CC BY), as joined to JMdict by stephenmk/yomitan-jlpt-vocab (CC BY-SA 4.0). Every level's
+    description says the list is unofficial. A JMdict entry is ONE note per deck (いく / ゆく are one card,
+    with "also"), and an entry carded at a lower level is not carded again. The lower levels are read out of
+    the SHIPPED decks' `jmdict` key on every note.
+  · **THE JOIN IS CHECKED, NOT TRUSTED** (`resolve.py`). コップ was joined to "cop", これ to "hey" and ボタン
+    to the tree peony: nothing fails on a wrong join, and the card simply teaches another word. **Waller's own
+    definition is sometimes the mistake** (そっと "face of the earth", どうか "copper coin", せめて
+    "offense"), so a row moves only when its definition shares no word with the joined entry, another entry
+    with the same spelling and reading does share one, and that entry is marked common for the spelling while
+    the joined one is not. Ten rows move. Read the list `resolve.py` prints before trusting a change to it.
+  · **THE FREQUENCY ORDER IS MADE HERE.** hermitdave's `ja_full.txt` (there is no `ja_50k.txt`) splits verbs
+    and adjectives from their kana endings; its top rows include 言, 多 and 始. So `extract.py` segments
+    Tatoeba's Japanese with MeCab + UniDic and counts dictionary forms.
+  · **THE ANALYSER IS TRUSTED FOR SEGMENTATION, NOT FOR READINGS.** It reads the 母 of お母さん as はは and
+    the 日 of 月曜日 as ひ. So the headword inside an example carries JMdict's furigana (`_sentence_html`), and
+    a kanji spelling matches without a reading check, except the `HOMO` spellings that two common words share
+    (一日 いちにち / ついたち, 165 of them), where a reading mismatch is a different word. A word written in
+    kana is matched against UniDic's LEMMA, which carries the kanji: いる "to need" (要る) must not collect the
+    sentences of いる "to be" (居る). It did, until the lemma check was added. いる / ある / みる / おく after
+    て/で are auxiliaries, not the word (`AUX_TE`). 私 is read わたくし by UniDic everywhere, so example
+    sentences show わたし (`PLAIN_READING`). The readings over example sentences are still the machine's,
+    and every description says so.
+  · **ROMAJI IS ALWAYS SHOWN** (the owner's answer) and is Hepburn from the kana. A long vowel is marked only
+    where the KANA marks it: ー becomes a macron, but おう stays "ou", because kana alone cannot tell
+    とうきょう (one long ō) from おもう (o-mo-u). A particle は / へ / を is "wa" / "e" / "o", but only
+    where the segmentation's kana agree with the reading (`romaji_phrase`). こんにちは and こんばんは are a
+    two-row table, since no segmenter splits their fused particle.
+  · **THE BACK RENDERS {{FrontSide}} AND HIDES IT.** A back without `{{FrontSide}}` makes the study shell
+    draw the question above it, so the word appeared twice. Card 1's back wraps `{{FrontSide}}` in
+    `.uc-back`, the CSS hides the bare word inside it, and the furigana headword stands in its place.
+  · **A FRONT TWO NOTES SHARE SHOWS ITS FURIGANA** (私 わたし and 私 わたくし are separate JMdict entries):
+    a front that cannot say which word it asks is unanswerable. Every other front is bare.
+  · **THE IDIOMS DECK LEAVES OUT JMdict's `id` TAG**: 花が咲く, 頭が痛い and 手を出す have literal twins, and
+    the corpus's sentences for them are nearly all literal. **THE PHRASES DECK LEAVES OUT pure particle +
+    auxiliary chunks** (には, ですか, だった), which a substring count would put at the top.
+  · **THE BEGINNER PASS (Nov 2026, on request, after an audit of what a learner with no Japanese meets).**
+    The reasoning and the measurements are in `docs/japanese-decks-plan.md` §11; the rules a later change must
+    keep are these. **A CARD ID IS PINNED TO ITS NOTE** in `.claude/jlpt/ids.json` (`common.note_ids`: deck →
+    JMdict entry, kana or kanji → number). The number used to be the note's POSITION, so any re-ordering — or a
+    newer Tatoeba export moving two frequency counts past each other — would have handed every reader's
+    progress to another word through the Update press, which merges by id. Never delete a row of ids.json; a
+    new note takes the next free number; `seed_ids.py` rebuilt the file from the decks shipped on 2026-10-30
+    and is kept only for the day the file is lost. `num` is the position, the id is not. **THE FIRST-WORDS
+    DECK IS THE LOWEST DECK** (`build_start.py`, `Japanese-First-Words`, id `jafirst`): a table of JMdict
+    sequence numbers — greetings, the copula and polite endings, the particles, a few words for people, time
+    and money — each checked against its spelling and reading, built FIRST and read by every level as the
+    deck below it. Waller's lists put こんにちは at N3 and おはよう at N2 and have no です, が or を at all;
+    those words are carded there once and the level that listed them skips them (N3 lost 9, N2 6, N1 6). An
+    entry N5 or N4 cards is refused. What JMdict has no entry for (でした, ました) is not carded. The
+    particles' examples are matched by PART OF SPEECH (`_match(pos1=…)`: は the particle, not は the tooth),
+    their senses print JMdict's own sense notes (`english_html(notes=True)`: で is "at; in" three times over
+    and the note is what tells them apart), and **the speaker says は as わ and へ as え** (the type's `Say`
+    field; every other note says its reading). **AT N5 AND N4 A WORD WHOSE KANJI ARE ABOVE THE LEVEL IS ASKED
+    IN KANA** (`words.beyond`, `KANJI_FLOOR`): the measure is KANJIDIC2's former JLPT level (`j` in
+    `kanji.json`; 103 kanji at the old level 4, 181 more at level 3), the pre-2010 specification Waller's
+    lists come from. 343 of N5's 502 kanji fronts became kana, and about two thirds of N4's; the back still
+    writes the word in kanji with furigana and the kanji rows. Nothing is gated from N3 on (the old level 2
+    was split between N3 and N2 with no list saying how). The romaji of a gated word is made from its KANJI
+    spelling: the tagger handed a bare はし is as likely to cut it は + し and spell the は "wa". **TWO KANA
+    WORDS SPELLED ALIKE carry their kanji small beside the front** (`resolve_fronts`: いる（居る） /
+    いる（要る） were two identical fronts before). **A VERB SHOWS ITS POLITE, て, NEGATIVE AND PAST FORMS**
+    (`Conj`, `words.conjugate`): derived from the JMdict verb class as romaji is from kana, for the classes
+    whose forms follow from the class (ichidan, the nine godan endings, 行く, ある, 来る, する, the -aru and
+    問う classes) and for no other — a class not in the table gets no forms rather than a guess. **THE
+    REVERSE CARD ASKS WITH THE FIRST SENSE ALONE** (`Prompt`, the rest in `More`), and two notes whose first
+    gloss is the same word each name the other in the part-of-speech line (`label_prompts`, "not やる" —
+    `dedupe-glosses.py`'s own "named" layer applied to the question; it asserts every question is unique).
+    **N5 IS NOT IN PLAIN FREQUENCY ORDER** (`build_level.sequence`): the closed sets of `SETS` are dealt as
+    one run where their commonest member stood (the numbers were at 29, 112, 216 … 480), two notes sharing a
+    first gloss or a written form are kept `GAP` = 40 notes apart, and `AFTER` puts わたし before わたくし
+    and いい before よい, the two places the corpus count is known to mislead. A name in `SETS` that does not
+    find exactly one N5 note stops the build. N4–N1 stay in frequency order. **THE N5 KANJI DECK**
+    (`build_kanji.py`, `Japanese-Kanji-N5`, id `jakanji5`, type `kanji`) is the 103 kanji of the old level
+    4, in the order the first-words deck and then N5 first write them; its reverse card asks with the
+    meanings AND the readings. **THE KANA DECKS** show their example word in kana with the kana picked out
+    (83 of 98 hiragana examples had the kana only in the furigana over a kanji), never a word where a small
+    ゃゅょ follows a single kana (き was "as in 今日"), carry a back-only `Tip` (は, へ, う, い) and `Like`
+    (look-alikes, a judgement of shape), and deal the chart, the voiced kana, っ / ー, the combinations, then
+    the rare ones (ぢ づ ヲ and the combinations no JLPT word contains). **`romaji_phrase` romanises the kana
+    between two particles as ONE run**: token by token, 行ってきます came out "itekimasu", the small っ at
+    the end of a token having nothing to double. **A TATOEBA PAIR THAT SAYS THE OPPOSITE** is listed by id in
+    `words.BAD_PAIRS` (one so far). **The catalogue ranks** First Words −0.5 and "Kanji for JLPT N5" just
+    below its level (`levelRank`). **No app change was needed**, so there is no changelog line; a suggested
+    daily pace is only prose in the kana descriptions, because a deck cannot set its own limit.
+  · **`node .claude/jlpt/check-jlpt.js [first|n5…n1|kanji|hiragana|katakana|phrases|idioms]` is the browser
+    half.** It runs the file assertions (unique ids that are the ones `ids.json` pins, every English side and
+    every question unique, no JMdict entry in two of the first-words and level decks, the verb forms, N5's
+    sets, the kana examples), imports
+    the deck through the Studio, studies it at phone width, and asserts **`<rt>` on the rendered card**.
+    Furigana that the sanitizer strips leaves a card that still reads, with the reading beside the kanji
+    instead of over them.
 - `.claude/ukbi/` — the generator behind the UKBI Indonesian decks: **level 1
   `UKBI-1-Terbatas-Indonesian.folio-deck.json`** (500 notes / 1,000 cards, 533 KB), **level 2
   `UKBI-2-Marginal-Indonesian.folio-deck.json`** (750 / 1,500, 789 KB), **level 3
@@ -2480,6 +2743,16 @@ changed was the one that had been wrong all along.
   `UKBI-6-Sangat-Unggul-Indonesian.folio-deck.json`** (2,500 / 5,000, 1.14 MB) and **level 7
   `UKBI-7-Istimewa-Indonesian.folio-deck.json`** (1,500 / 3,000, 618 KB — smaller than the level below it,
   for the reason its own bullet gives).
+  **READ THIS FIRST (2026-11-19, the Indonesian beginner pass — its section is near the foot of this file).**
+  The sizes above are the generator's: the shipped UKBI 1 is 506 notes, UKBI 2 748, UKBI 3 999 and the
+  phrases 226, because every hand edit since is in a RECORD applied after `run.py`
+  (`.claude/decks/indonesian-fixes.json`, `indonesian-ids.json`, `indonesian-order.json`, by
+  `indonesian-fix.js`, which finds its decks by the card type `ukbi`), and a ninth deck, `Indonesian — Sounds
+  and spelling`, is written by `build-indonesian-sounds.js`. **A note id is PINNED to its headword** and is
+  no longer its position. **A re-run is not byte for byte the shipped deck** (measured that day: 76 of level
+  1's cards came back with other sentences), and **a level reads the shipped decks below it**, so never
+  rebuild a level as a side effect; after any rebuild run `indonesian-fix.js`. 📖 `.claude/decks/README.md`
+  "The Indonesian decks" has the table of files.
   `python3 .claude/ukbi/run.py [--level 1..7] [--no-fetch]`. Six stages, caching its
   corpora in `.claude/ukbi-cache/` (~180 MB, gitignored). PYTHON, like `.claude/dele/` and `.claude/goethe/`
   and unlike every other helper here, for the same reason: a further level is a re-run rather than a rebuild.
@@ -3191,6 +3464,872 @@ changed was the one that had been wrong all along.
   EVERY level, since the stages are shared**: most of the fixes above were found while adding level 2 and
   every one of them changed level 1 as well. **A community deck is not a change to Folio**, so these get no
   changelog line and no version bump. Not part of the site.
+- `.claude/torfl/` — the generator behind the **Russian** decks (Oct 2026).
+  **READ THIS FIRST (2026-11-19, the Russian beginner pass — its section is near the foot of this file).** The
+  figures in the rest of this entry are the decks AS THE GENERATOR WROTE THEM. Since the pass the Russian decks
+  carry a record, an order and pinned ids (`.claude/decks/russian-fix.js`, `russian-fixes.json`,
+  `russian-ids.json`, `russian-order.js` / `.json`; `.claude/decks/README.md` "The Russian decks"): TORFL A1 is
+  549 notes in a teaching order, A2 737, the phrases 474 tiered by reading level, the alphabet is written by
+  `.claude/decks/build-russian-sounds.js` from a sourced table (`alphabet.py` is gone) and a ninth deck,
+  `Russian-Sounds-and-Spelling`, stands between the alphabet and A1. **NEVER run `run.py --level <x>` to refresh a
+  deck**: a rebuild on a fresh fetch is not byte for byte (A1 moved four notes, the phrases 92, measured
+  2026-11-19) and the generator numbers by position. `extra.py` builds cards for NAMED words with the
+  generator's own stages, for the record. The entry as written in Oct 2026:
+  `decks/Russian-Alphabet.folio-deck.json`
+  (33 letters, `alphabet.py`, hand-written, no sources), `decks/TORFL-A1-Russian.folio-deck.json` (500 notes /
+  1,000 cards) `decks/TORFL-A2-Russian.folio-deck.json` (750 / 1,500) `decks/TORFL-B1-Russian.folio-deck.json` (1,000 / 2,000) `decks/TORFL-B2-Russian.folio-deck.json` (1,500 / 3,000), `decks/TORFL-C1-Russian.folio-deck.json` (1,500 / 3,000) and `decks/TORFL-C2-Russian.folio-deck.json` (1,000 / 2,000) — C1 and C2 mostly hand-written inventory, on the owner's decision — and `decks/Russian-Phrases-and-Expressions.folio-deck.json` (482 / 964, `--level phr`). `python3 .claude/torfl/run.py [--level a2] [--no-fetch]`, cache `.claude/torfl-cache/` (gitignored,
+  ~1.3 GB), checker `node .claude/torfl/check-torfl.js a1|a2|b1|b2|c1|c2|phrases|alphabet`. PYTHON and ONE LEVEL PER RUN, like UKBI, and
+  ASSEMBLED like UKBI: TORFL's lexical minimum is a copyrighted book, so a hand-written inventory of the level's
+  topics (`supplement.py`) is topped up by LEMMA frequency — the subtitle list's word-form counts summed over each
+  Wiktionary paradigm, since the list ranks `книгу` above `книга`. An aspect pair is one note (`де́лать / сде́лать`),
+  stress is printed on every headword and form and stripped from everything spoken or compared, ё is folded for
+  matching only. **📖 `docs/russian-decks-plan.md` — READ BEFORE TOUCHING ANY RUSSIAN DECK**: the plan, the owner's
+  decisions and §10's as-built findings (the homograph rules, the pronouns' shared table, the refused film words).
+- `.claude/arabic/` — the generator behind the **Arabic** decks (Nov 2026, on request: "Add an Arabic language
+  collection."): `decks/Arabic-Alphabet.folio-deck.json` (54 notes since the beginner pass of 2026-11-19 — 31
+  letters, 16 signs, 7 rules, every sound a quotation: `alphabet_table.py`, `build-arabic-alphabet.js`; it was
+  31 notes from a hand-written `alphabet.py`) and `decks/Arabic-A1.folio-deck.json` (519 notes, Modern Standard
+  Arabic). **EVERY NOTE ID IS PINNED AND THE GENERATOR'S OUTPUT IS THE INPUT OF A RECORD** (`arabic-ids.json`,
+  `arabic-fixes.json`, `arabic-order.json`, applied by `node .claude/arabic/arabic-fix.js` after any rebuild; "The
+  Arabic beginner pass" below and `docs/arabic-decks-plan.md` §7). `python3 .claude/arabic/run.py [--no-fetch]`, cache `.claude/arabic-cache/` (gitignored,
+  ~1.4 GB), checks `node .claude/arabic/check-arabic.js` and `node .claude/arabic/render-arabic.js a1|alphabet`
+  (imports through the Studio and asserts the rendered direction is `rtl`); a re-run followed by `arabic-fix.js` is
+  byte-identical, from a fresh fetch too, the sentence corpus being pinned by id (`examples.TATOEBA_MAX`). ASSEMBLED:
+  no Arabic exam publishes a word list, so the inventory is written for the A1 topics (`inventory.py`, with
+  hand-written English glosses) and dealt by subtitle frequency. Headwords fully vowelled, sentences as written,
+  romanisation on the back, every Arabic run `dir="rtl"` — and the deck CSS hooks on `[dir="rtl"]`, never
+  `[lang="ar"]`, because the card wrapper carries `lang` from `speechLang`. **📖 `docs/arabic-decks-plan.md` — READ
+  BEFORE TOUCHING ANY ARABIC DECK**: the fold, the clitic-aware count, the sentence rules and their faults.
+- `.claude/turkish/` — the generator behind the Turkish decks (Oct 2026, on request: "Use the program's
+  vocabulary. Fold B1 plus into B1. Use English names for the collections and decks. Proceed with the first
+  deck." then "proceed with A2."). **Built: A1, `decks/Turkish-A1.folio-deck.json`** (500 notes /
+  1,000 cards, 0.7 MB) **A2, `decks/Turkish-A2.folio-deck.json`** (600 / 1,200, 0.8 MB) **B1 (with the programme's B1+),
+  `decks/Turkish-B1.folio-deck.json`** (999 / 1,998, 1.4 MB) **B2, `decks/Turkish-B2.folio-deck.json`**
+  (1,197 / 2,394, 1.6 MB) **C1, `decks/Turkish-C1.folio-deck.json`** (997 / 1,994, 1.4 MB) — all five
+  levels the programme has — **and the phrases deck, `decks/Turkish-Phrases-and-Expressions.folio-deck.json`**
+  (483 / 966, 0.35 MB; 118 phrases, 304 idioms, 61 proverbs, `run.py --level phr`).
+  `python3 .claude/turkish/run.py [--level a1] [--no-fetch]`; four stages (`extract_kaikki.py`, `select.py`,
+  `examples.py`, `build_deck.py`), caching in `.claude/turkish-cache/` (~800 MB, gitignored), one level per
+  run, a level built on top of the SHIPPED decks below it; `node .claude/turkish/check-turkish.js` is its
+  check; a re-run is byte-identical. The plan, the sources checked and the open steps are
+  📖 `docs/turkish-decks-plan.md`. The Goethe/CAPLE shape: one note, two templates.
+  **THE SCOPE IS A SYLLABUS, NOT AN EXAM.** TYS publishes no word list, so each level's inventory is read
+  from the vocabulary columns of the Maarif programme's secondary-school tables (`supplement.py`, a theme at
+  a time with its page) — 405 of A1's 500 words; the rest is subtitle frequency. The programme is all
+  rights reserved: only headwords are read, the PDF stays in the cache, and no outcome, theme text or
+  example sentence of it reaches a card. Its multi-column tables interleave under `pdftotext -layout`; a
+  crop to the column (`pdftotext -x -y -W -H` at the "Söz Varlığı" header's position, which moves page to
+  page) extracts it cleanly — widen the crop where a word comes out clipped (`eyze` for `teyze`).
+  **AND FROM A2 THE PROGRAMME GIVES NO WORDS AT ALL**: its A2 table says the vocabulary column was left out
+  "so as not to limit" the level, and B1–C1 have none. A2's inventory (260 words) is therefore Folio's,
+  written for the topics each A2 theme suggests, plus 17 closed-class words its grammar list names; the
+  description says so in those words, and its first sentence was templated so as not to say an unlisted
+  level's tables "list vocabulary" (`SCOPE[...]["listed"]`). Every level from here is the UKBI shape.
+  **THE VERB TABLE'S PERSON TAGS ARE SHIFTED BY ONE ROW in the kaikki extract** — `giderim` tagged third
+  person singular, `gidersin` first plural — while the TENSE tags are right and the table is the same
+  949-cell template for every verb. So a tense's 3sg is the THIRD row of the first block carrying that
+  tense tag and no other (`verb_row`), and every cell is checked against its tense's shape (`-yor`, `-r`,
+  `-DI`, `-AcAk`) before it is printed; none failed at A1. Noun case tags are right and are read as tags.
+  **THE FREQUENCY LIST IS SURFACE FORMS AND TURKISH IS AGGLUTINATIVE**, so each surface is credited to the
+  words whose INVERTED inflection tables contain it. Three rules came out of reading the ranking, each for a
+  fault it produced: (1) an ambiguous surface is split IN PROPORTION to each word's unambiguous count — an
+  equal split made `banmak` "to dip" a top-100 word on the strength of `bana` "to me"; (2) a surface that is
+  a live headword's own spelling is that headword's first — `var` "there is" had gone to `varmak`, `eğer`
+  "if" to `eğmek`, `ile` "with" to `ilmek`; (3) the circumflex is folded only as a fallback — folding it
+  always made `ama` "but" a count for `âmâ` "blind". An inflected pronoun (`bana`, `beni`, `benim`) has an
+  entry of its own and is folded into its pronoun, whose card shows it.
+  **A2's subtitle fill brought the forms-as-words fault in bulk**, and two rules came of it.
+  (4) A fill word that is an IMPERATIVE, PAST, PARTICIPLE or PREDICATIVE cell of a commoner word's table,
+  or a case of a pronoun, is skipped (`gitme`, `yapma`, `bak`, `oldu`, `değilim`, `gelen`, `neyi` — 26 at
+  A2) — **the slot decides, not the count**: skipping every cell of a commoner table first lost `işte` (a
+  locative), `bile` and `diye` (optatives), `olarak`, `gerek` and `getirmek`, and a word with an adverb,
+  conjunction, postposition, determiner or numeral entry is kept as lexicalised. (5) A table cell shorter
+  than two letters or not starting with its headword's first letter is dropped (`tr.table_forms(e, word)`):
+  `santur`'s table carries a bare `u`, which made a Persian dulcimer one of the commonest words. Hand
+  exclusions, each with its reason in `select.EXCLUDE`: swearing (`bok`, `ulan`, `kahretmek`, `lanet`),
+  counts that belong to another form (`azı`, `un`, `bırak`), `sensin`, `adamım`, and `karı`. These changed
+  A1's fill by six words (`bak`, `oldu`, `yapma` out; `bayan`, `hemen`, `inanmak` in) before A2 was built
+  on it; A1 had not yet been merged.
+  **B1's fill is two-thirds of the deck, and reading it found the `tau` shape a dozen times over.** Three more
+  rules: (6) a word whose live entries are all nouns is skipped when it is ANY case cell of a commoner noun
+  — `kanı` "opinion" was counted from `kan` "blood"'s accusative, `testi` "water jug" from `test`'s, `hale`
+  "halo" from `hal`'s dative, and A2 lost `adım` "step" to `ad`'s "my name" by the same rule; (7) a spelling
+  listed as another word's "alternative" is that word's; (8) **an aorist cell is checked against the
+  corpus** — `değmek`'s table says `değir` (5 in the subtitles) where Turkish says `değer` (20,762), so an
+  aorist under 50 whose other vowel is ten times commoner is dropped and reported (`aorist_doubtful`). The
+  grammatical-gloss pattern now reads "second/third-person …" (`anlamına`, `haline`). And the hand list grew
+  by the cases no rule can see: a missing circumflex (`hal` for hâl, `aşık` for âşık, `hakim`), a rarer
+  homograph (`geleni` "ground squirrel"), a dictionary that carries only the uncommon sense (`dahil`
+  "involvement", `açılmak` "to leave port", `vurulmak` "to fall in love" — its count is "to be shot"),
+  English and names in the subtitles (`is`, `ten`, `don`, `sara`, `han`), and slurs and insults (`zenci`,
+  `piç`, `fahişe`). None changed A1; A2 lost `adım` and gained `fırsat`.
+  **B2: the forms rows needed two more checks, each a rule of Turkish rather than a list.** (9) A vowel-final
+  noun's case cell must carry a consonant before its case vowel (`kapı-y-ı`, `havalimanı-n-ı`, `su-y-un`):
+  Wiktionary's table gives `belirtii`, `komploa`, `ezgii`, and those cells are dropped and reported — a
+  first draft demanded the REGULAR consonant (`y` / `n`) and refused every lexicalised possessive
+  (`havalimanını`, `birisine`, `hangisini`) and `suyun`, so the rule is only "not a vowel". (10) The aorist
+  check has a SECOND WITNESS, the closed rule — a one-syllable consonant stem takes -Ar except thirteen (`al`,
+  `bil`, `bul`, `dur`, `gel`, `gör`, `kal`, `ol`, `öl`, `san`, `var`, `ver`, `vur`) that take -Ir — so a rare
+  aorist the rule contradicts goes too (`burır`); and the corpus witness no longer counts an alternative
+  that is ANOTHER verb's cell, after it dropped the correct `incelir` because `inceler` (incelemek's aorist)
+  is common. Neither changed A1–B1 by a byte. "dated spelling of X" is a pointer (`özgeçmiş`). The hand
+  list took B2's subtitle fragments (`me` "baa", `do`, `si`, `mars`), aorists filed as nouns (`tutar`,
+  `geçer`, `keser` — not a rule, since A1's `olur` "OK" and A2's `yeter` "enough!" have the same shape and
+  are real interjections), possessive and instrumental forms with entries (`içim`, `babamla`, `hocam`), and
+  slurs and slang (`ibne`, `şerefsiz`, `gerizekâlı`, `kanka`).
+  **C1** added no rule and changed no lower deck by a byte. Its grammar list names register topics, not
+  words, except three loanwords given as spelling examples (`gayrimenkul`, `hıfzıssıha`, `fakruzaruret`;
+  only the first is in the dictionary). A dated English term inside a sound gloss is dropped, not shown
+  (`siyahi`, the neutral Turkish word, was glossed "black person of African descent, Negro";
+  `DATED_TERMS`). The description's "N more are words its grammar list names" clause left a bare
+  semicolon when N was zero — the derived-clause-at-zero lesson once more. Hand list: `amcık`, `yavşak`,
+  `oha`; English in the subtitles (`story`, `bank`, `post`, `has`, `men`, `jeday`); forms with entries
+  (`çekmen`, `araştırman`, `iple`, `bitmez`).
+  **THE PHRASES DECK** (`phrases.py`; `--level phr` switches `build_deck.py` to the phrase parts of speech,
+  the `sub` field and `tr_level.meta_phrases`) is the Indonesian arrangement: Phrases / Idioms / Proverbs,
+  the shelf unwrapping them as three rows. Four things are findings, not plumbing.
+  (a) **An expression ending in a verb is matched with that verb in any of its forms** (`Fransız kaldım`,
+  `ziyaret ettik`) — in `examples.py` for every deck, which gave B1's `ziyaret etmek` and B2's `farz etmek`
+  inflected sentences and changed nothing else — **but only when the expression IS a verb**: `ne demek`
+  ("you're welcome") ends in a verb-shaped word and was matched to "Ne dediniz" ("what did you say?").
+  (b) **A set phrase is often a whole two-word sentence** ("Bol şans!"), so the phrases deck alone admits
+  them, and an expression is tokenised before matching (`bir varmış, bir yokmuş` carried its comma).
+  (c) **Wiktionary's "phrase" category is a phrasebook plus a junk drawer**: mnemonics, a pangram, a
+  tongue-twister, advertising slogans, an internet meme ("we're so Barack"), a game's name, Arabic
+  honorifics and curses sit beside `afiyet olsun`, so `phrases.EXCLUDE` is long and every line has its
+  reason; templates ("... yaşındayım") go by rule. Some sayings are filed as plain phrases rather than
+  idioms, and the description says so rather than calling every Phrases card an everyday formula.
+  (d) **"Used other than figuratively or idiomatically: see X, Y."** is appended to many an idiom's meaning
+  and to A2's `yoksa` and B1's `öncelikle` — a pointer to the literal words, cut from every gloss
+  (`LITERAL_SEE`); and the grammatical-gloss pattern is now case-insensitive, takes "person" after a
+  space, and a target of up to three words (`yemin et`: "Second person singular imperative tense of yemin
+  etmek."). Known, left: a fixed phrase's example may show its LITERAL twin (`ne demek` beside "What does
+  'Tatoeba' mean?"), which no sentence matcher can tell apart; 202 of the 483 have no Tatoeba sentence.
+  **The description must not claim a table says what only another table says**: B1's first draft read "its
+  B1 table says the vocabulary section was left out" — only A2's says so; B1's simply has none.
+  The Arabic letters' names are dropped like the Latin ones (`nun`, `be`, `ha`); `possessive` joined the
+  grammatical-gloss pattern (`beyin` carried "possessive second singular of bey"), and a gloss that is a
+  pointer AND a meaning joined by a semicolon keeps the meaning (`hepimiz` "… of hep; all of us",
+  `tr.GRAM_HEAD`). A verb whose first entry has no table takes the first verb entry that has one
+  (`dokunmak`). `check-turkish.js`'s pointer test is anchored at the gloss's start: "sides (Arabized plural
+  of taraf)" is English with a note.
+  **A FORMS ROW COMES FROM THE WORD'S MAIN ENTRY ONLY.** Taken from any entry with a table, `hayır` "no"
+  showed the cases of `hayır` "charity" and `en` (the superlative) those of `en` "width"; a noun row is
+  also withheld where the word has any closed-class reading (`önce`, `sonra`, `olur`). A compound's table is
+  generated and one is wrong (`diş ağrısıları`), so compounds get none.
+  **A GLOSS THAT NAMES A GRAMMATICAL RELATION IS A POINTER EVEN UNTAGGED** — `ağrısı` is glossed
+  "third-person singular single-possession possessive of ağrı" with no form-of tag, and shipped as a card
+  until `tr.GRAM_GLOSS` caught it; a split compound (`kulak ağrısı`, not in the dictionary) now resolves such
+  a word to its target. Letter names are dropped (`ve` opened on "the name of the Latin script letter V").
+  **THE COUNTER WORD IS A PART OF SPEECH OF ITS OWN** in the extract (`classifier`), and leaving it out lost
+  `tane`'s "piece" — the sense the programme lists it for.
+  **THE DOTTED AND DOTLESS I**: every fold is `tr.fold` (`İ → i`, `I → ı`, then lower), never bare `lower()`.
+  The `l1` row is Wikipedia's 85 million (Ethnologue 2022, as relayed, says 77.6; either sorts it above
+  German). The collection's hue is MEASURED, French's way, not named: first `#780F75` (27.2 from its nearest of 41) — which Japanese's parallel sweep also chose, so on merging Turkish was re-swept with Japanese on the shelf: `#D5519F`, 25.0 from its nearest of 43. **Two sessions measuring the same shelf find the same hue; re-sweep after merging.**
+  Known, left: `ben` and `biz` also show their noun homographs (birthmark, awl); `şurası` / `orası` both
+  gloss "that place" and are told apart only by the shared "not …" label; `misafir` opens on Wiktionary's
+  first sense, "leucoma", before "guest"; and A2's fill carries the subtitles' crime-drama vocabulary
+  (`cinayet`, `ceset`, `katil`, `silah`) on frequency, as every subtitle-ordered deck on the shelf does.
+  **THE BEGINNER PASS (2026-11-26) — the generator is no longer the last word on a deck.** "The Turkish
+  beginner pass" below is the reasoning; the rules it left are these. (1) **A deck is the generator's output
+  with a RECORD applied** (`.claude/decks/turkish-fixes.json`, `turkish-ids.json`, `turkish-order.json`,
+  applied by `turkish-fix.js`; `.claude/decks/README.md`, "The Turkish decks"): ids are PINNED, never
+  positions, so `run.py` alone leaves a deck numbered wrongly and unordered — always follow it with
+  `inserts.py`, `turkish-fix.js`, `turkish-order.js`, `turkish-fix.js`, `build-turkish-sounds.js`,
+  `turkish-fix.js`. (2) **"A re-run is byte-identical" is true of the code, not of the sources**: with every
+  source fetched fresh on 2026-11-26 the six decks came out with 3 sentences and 11 phrase positions other
+  than shipped, each traced to Tatoeba's export (a sentence that gained its full stop, a new sentence, counts
+  that moved). The pin and the order file make the positions harmless. (3) **`tr.words_below` reads the
+  record**, for `select.taught_below` and `phrases.taught`: a card the record moved down is still dealt to
+  the level it was generated in, and `turkish-fix.js` moves it again. (4) **The forms row is longer**: a noun
+  ends with `my` and `his, her` (the nominative, one thing owned: the cells whose tags are exactly those),
+  a verb with `negative` (the third row of the `negative`+`continuative` block), `imperative` and
+  `imperative (siz)` (the first and third rows of the `imperative` block, which has no first person); a
+  pronoun shows its plural where that is no live headword (`o`: `onlar`). Each is checked by shape, and the
+  command to `siz` against the corpus (`siz_doubtful`: the table gives `diyin` for `demek`, 391 in the
+  subtitles against `deyin` 4,004 — dropped and reported). (5) **A sentence is found by the word's forms
+  MINUS other words' spellings** (`examples.forms_of(strict=True)`): a form that is another live headword's
+  own spelling, a cell of a pronoun's table, or — for a verb whose stem is a word (`var`, `et`, `geç`) — a
+  cell of that word's table, finds no sentence. A pronoun's own card keeps every cell. What it cannot see is
+  a word whose own spelling is two words (`bin`, `hala` for `hâlâ`). (6) **A sense tagged `formal` or
+  `informal` prints the tag after its gloss** (`nasılsınız`: "how are you? (formal)"), which is what tells
+  sen from siz on the English → Turkish card. (7) **The programme's PDF moved** in Nov 2026 (the 2024 URL is
+  a 404); `run.py` names the new one, the same edition and ISBN, and the phrases deck rebuilt from it
+  counts the same 43 phrases. (8) **`mi`, `de` and the one-word formulas are cards of A1 by the record**,
+  not by `select.py`, whose exclusion of `mi` and `de` stands for the frequency fill.
+- `.claude/korean/` — the generator behind the **Korean decks** (Nov 2026, on request: "And a Korean language
+  collection."). **Built, five files**: `Korean-Alphabet-Hangul` (40 letters), `Korean-Stage-A` (922 notes),
+  `Korean-Stage-B` (2,063), `Korean-Stage-C` (2,806) and `Korean-Phrases-and-Expressions` (517: 41 phrases, 316
+  idioms, 160 proverbs, three subdecks). `PYTHONPATH=<xlrd + kiwipiepy> python3 .claude/korean/run.py [--no-extract]`
+  (its header lists every download), cache in `.claude/korean-cache/` (~1 GB, gitignored);
+  `node .claude/korean/check-korean.js` is its check; a re-run is byte-identical. The note type is `korean`
+  (one note, two templates, `ko-KR`), the hue `lang-korean` (`#365442`, measured and re-swept on merging after Hindi took the same first answer — see its COLL_THEME comment).
+  **THE LIST IS THE STATE'S, NOT AN EXAM'S.** TOPIK publishes no vocabulary list. The National Institute of the
+  Korean Language's `한국어 학습용 어휘 목록` (2003, KOGL Type 1 — free use with the source named) grades 5,965
+  words in three stages, A 982 / B 2,111 / C 2,872, each row with a part of speech, a NOTE and a corpus rank. The
+  decks are its stages, titled "Korean — Stage A/B/C" (`levelRank` ranks `Stage [ABC]`); the order within a deck
+  is the list's own rank, commonest first. A headword listed twice (가까이 adverb and noun) is one note at its
+  lower stage, so the stages partition the list and `check-korean.js` asserts no NIKL headword is carded twice.
+  **THE JOIN TO A DICTIONARY IS THE WHOLE JOB** (`resolve.py`). The list numbers homographs as the Standard
+  Dictionary does (눈01 "eye", 눈04 "snow") and Wiktionary files them by etymology, so a row is joined by part of
+  speech, then HANJA (the note's hanja against the entry's, a Unihan variant counting — 强調 is 強調, 秘 is 祕;
+  the list writes KS X 1001 compatibility ideographs, folded by NFC in `extract.py`), then the note's PHRASE in
+  the entry's examples (~이 내리다), then `picks.json` — **375 rows decided by hand (337 picks, 38 refusals), reading both sides**, some
+  down to the sense (쪽02 "page", 쪽03 "piece" are two senses of one Wiktionary entry). Anything still
+  ambiguous is REFUSED, never guessed. A note in hanja that NO candidate's hanja match is refused too (관리
+  官吏 "official" is not Wiktionary's 管理 "management"): checking every hanja note against its join found 20
+  wrong joins. Two list
+  homographs Wiktionary files as one entry are one note (뛰다01/02).
+  **THE FALLBACK IS KRDICT** (`한국어기초사전`, NIKL, CC BY-SA 2.0 KR; its full JSON is a public download, no
+  key). 423 rows had no Wiktionary entry — mostly transparent derivatives, 가까워지다, -되다, -적 — and KRDict,
+  built on this very list, takes them by the same steps (part of speech, its `origin` hanja, a single
+  candidate): refusals went from 468 to 67. Only KRDict's English equivalents are read; its Korean examples
+  have no English and are not used. **A KRDICT WORD'S ROMANIZATION IS COMPUTED from its standard pronunciation**
+  (`rr_from_pron` in `ko.py`): RR spells the sound changes the pronunciation shows, except tensification
+  (학교 [학꾜] hakgyo) and ㅢ, which come from the spelling; ㅎ after a final is written h, as Wiktionary does
+  (착하다 chakhada). Measured against Wiktionary's own romanization on the 4,888 words both have: **4,874
+  agree**; the 14 that do not are RR's own exceptions (가져 jyeo against Wiktionary's jeo, ㄴ-insertion in 별일).
+  A Wiktionary pointer gloss that carries its own English is a meaning ("contraction of 이야기: talk; story" is
+  얘기's whole entry — refusing it lost 뭐, 얘기 and 드리다 from Stage A); one without English is not.
+  **THE CARD**: the front is hangul alone, plus a CUE where the list has two words spelled alike — the hanja,
+  else the list's phrase with the word put in (눈이 내리다), else its hint (463 cards). The back: Revised
+  Romanization, the pronunciation in hangul where it differs ("said [학꾜]"), the hanja, the meanings, a verb's
+  or adjective's polite / past / formal forms read from Wiktionary's table, one row per hanja (Unihan's English,
+  Wiktionary's eumhun, up to three other list words written with it, lower stages first), and sentences.
+  **SENTENCES**: Tatoeba's (10,701 Korean sentences with English), found with Kiwi — a verb by its lemma (듣 for
+  들어요), a verb Kiwi splits (가까워지다) by a whole word that is a cell of its Wiktionary table, anything else
+  as a token or a run of tokens inside one word, never a substring. **A WORD WITH A HOMOGRAPH IN THE LIST, or
+  with senses picked by hand, takes only Wiktionary's examples**, which sit under the sense they illustrate — a
+  corpus sentence cannot say which 눈 it means. Coverage is what Tatoeba's small Korean corpus allows and the
+  descriptions say so: Stage A 87%, B 65%, C 41%.
+  **THE PHRASES DECK**: everyday formulas picked by hand from Wiktionary's phrases (`PHRASES`; slang, dialect,
+  profanity, forum jargon out), Wiktionary's idioms and proverbs (`SKIP` drops dialect and pointer entries),
+  then KRDict's 관용구 and 속담 whose every content word is a stage word (by Kiwi), commonest first, capped at 260
+  and 120; an expression with optional or alternative parts ("안면(을) 바꾸다") has no one form and is left out.
+  A KRDict expression's English is its definition, with its English rendering in italics beneath (`.uc-lit`) —
+  KRDict gives no romanization for these, so those cards have none. A corpus sentence is sought for a PHRASE
+  only: an idiom's words also occur literally (말이 있다 found "The boy has a horse").
+  Known, left: some first senses are Wiktionary's order rather than the commonest (교수 opens on "instruction"
+  before "professor"); 6 KRDict renderings run several English proverbs together; the alphabet's tense
+  consonants are described phonetically in one line, not taught.
+- `.claude/hindi/` — the generator behind the Hindi decks (Nov 2026, on request: "Add a Hindi language
+  collection", then the owner's answers: CEFR A1–C1 assembled, a Devanagari deck, romanisation on every card).
+  **READ THIS FIRST (2026-11-19, the Hindi beginner pass — its section is near the foot of this file).** The
+  counts below are the generator's; the shipped decks are the generator's output WITH A RECORD APPLIED
+  (`hindi-fixes.json` → `node .claude/hindi/hindi-fix.js`, the order `hindi-order.json` ←
+  `hindi-order.js`, the pin `hindi-ids.json`): A1 524, A2 733, B1 999, B2 1,497, the phrases 281, the alphabet
+  71 (60 letters, 11 reading rules of card type `hi-read`). **Every note id is pinned to its headword and
+  applied**, so a rebuild, which numbers by position, is numbered back. A rebuild is `run.py --level <x>`
+  (any level alone: `hindi_level.words_below` undoes the record's moves) → `alphabet.py` → `hindi-fix.js` →
+  `build-lang-decks.js`, and reproduces the committed files byte for byte (proved 2026-11-19, 280 MB
+  fetched). A fault that is the generator's goes in the generator; a hand judgement goes in the record.
+  **Built: the alphabet, `decks/Hindi-Alphabet.folio-deck.json`** (59 notes) **and A1,
+  `decks/Hindi-A1.folio-deck.json`** (500 notes / 1,000 cards) **and A2, `decks/Hindi-A2.folio-deck.json`**
+  (750 notes) **and B1, `decks/Hindi-B1.folio-deck.json`** (1,000 notes)
+  **and B2, `decks/Hindi-B2.folio-deck.json`** (1,500 notes) **and C1, `decks/Hindi-C1.folio-deck.json`**
+  (1,500 notes) **and the phrases deck, `decks/Hindi-Phrases-and-Expressions.folio-deck.json`** (288
+  expressions in Phrases / Idioms / Proverbs, 2026-11-12). `python3 .claude/hindi/run.py [--level a1|…|c1|phr]`,
+  `python3 .claude/hindi/alphabet.py`, `node .claude/hindi/check-hindi.js`; a re-run is byte-identical. The
+  UKBI / TORFL shape: no exam board publishes a Hindi list, so a level is a topic inventory plus lemma
+  frequency, and the description says so. The plan, the sources and every finding (the nukta / chandrabindu
+  fold, the three frequency rules — an indeclinable word keeps its own spelling, a verb's feminine infinitive
+  claims nothing (`पानी` had been dealt last), multi-word lemmas — one etymology per card, the untagged
+  "nuqtaless form of" senses) are 📖 `docs/hindi-decks-plan.md`. The `l1` row is the 2011 census's 345 million
+  (via Wikipedia); the hue is measured, `#9F51B4`.
+- `.claude/bengali/` — the generator behind the Bengali decks (Nov 2026, on request: "Add a Bengali language
+  collection"; the Hindi set's decisions taken for its sister).
+  **READ THIS FIRST (2026-11-19, the Bengali beginner pass — its section is below, after the Arabic
+  one).** The figures in this entry are the decks as first built; they are now A1 511, A2 751, B1 998,
+  the phrases 101 and the alphabet 80 notes. **A CARD ID IS PINNED TO ITS NOTE**
+  (`.claude/decks/bengali-ids.json`) and no longer a position; **the generator's output is not what
+  ships**: after any `run.py`, `node .claude/decks/bengali-fix.js --pin`, `bengali-order.js`,
+  `bengali-fix.js`, `build-bengali-alphabet.js` (which REPLACED `alphabet.py`), then
+  `node .claude/build-lang-decks.js`. A card's content is changed in the generator, which still rebuilds
+  every level byte for byte; its number, its place and the sentences of a description that state an order
+  or a pace are the record's. Every card carries Wiktionary's pronunciation (the field `IPA`) under the
+  romanisation. 📖 `.claude/decks/README.md` "The Bengali decks" has the table of files. **Built: the alphabet,
+  `decks/Bengali-Alphabet.folio-deck.json`** (56 notes) **and A1, `decks/Bengali-A1.folio-deck.json`** (500
+  notes / 1,000 cards) **and A2, `decks/Bengali-A2.folio-deck.json`** (750 notes) **and B1, `decks/Bengali-B1.folio-deck.json`** (1,000 notes) **and B2, `decks/Bengali-B2.folio-deck.json`** (1,500 notes) **and C1, `decks/Bengali-C1.folio-deck.json`** (622 notes — the sources ran out, the owner chose small over padded) **and the phrases deck, `decks/Bengali-Phrases-and-Expressions.folio-deck.json`** (107 expressions in three subdecks, a hand-chosen list in `phrases.py`). `python3 .claude/bengali/run.py [--level a1|a2|b1|b2|c1|phr]`, `python3 .claude/bengali/alphabet.py`,
+  `node .claude/bengali/check-bengali.js`; a re-run is byte-identical. `.claude/hindi/` adapted: no gender, the
+  sadhu conjugations skipped, kaikki's garbled noun-table cells cleaned and romanised by ending, the y-stem
+  template's doubled য় dropped, form-of pointers of any part of speech kept for the inventory (`আছে`). Every
+  finding is 📖 `docs/bengali-decks-plan.md`. The `l1` row is 242 million (Wikipedia's infobox); the hue is
+  measured, `#574518` (re-swept at the merge, Arabic and Greek having taken its first two).
+- `.claude/telugu/` — the generator behind the Telugu decks (Nov 2026, on request: "Add a Telugu language
+  collection"), the Hindi pipeline adapted, with the Hindi collection's decisions carried over.
+  **Built: the alphabet, `decks/Telugu-Alphabet.folio-deck.json`** (52 notes) **and A1,
+  `decks/Telugu-A1.folio-deck.json`** (500 notes / 1,000 cards). `python3 .claude/telugu/run.py [--level a1]`,
+  `python3 .claude/telugu/alphabet.py`, `node .claude/telugu/check-telugu.js`; a re-run is byte-identical.
+  The sources are thinner than Hindi's — Wiktionary lacks many everyday modern words, the subtitle list is
+  machine-translated English, Tatoeba has 314 pairs — and the description says so. The findings (the -ము / -ం
+  fold and the spelling a card prints with its own romanisation, the pronoun-case homographs `నాకు` / `మాకు` /
+  `వారి`, the tenseless verb tables) are 📖 `docs/telugu-decks-plan.md`. The `l1` row is the 2011 census's 83
+  million (via Wikipedia); the hue is measured, `#9D0D6C` (re-swept at the merge, Arabic having taken the green).
+- `.claude/greek/` — the generator behind the Greek decks (Nov 2026, on request: "Add a Greek language
+  collection"; the levels, the alphabet deck and the romanisation follow the Hindi owner's answers, the owner
+  not asked again). **READ THIS FIRST (2026-11-27, the Greek beginner pass — its section is near the foot of
+  this file): A DECK FILE IS NO LONGER WHAT `run.py` WRITES.** After the generator comes a record:
+  `python3 .claude/greek/run.py` → `alphabet.py` → `inserts.py` → `node .claude/decks/greek-fix.js` →
+  `greek-order.js` → `greek-fix.js` → `node .claude/build-lang-decks.js`. **A card id is PINNED to its note**
+  (`.claude/decks/greek-ids.json`; never delete or renumber a row), a card added to A1 is a row of
+  `greek-fixes.json` built by `inserts.py`, and the counts below are the generator's, before the record
+  (shipped: alphabet 50 notes with ten reading rules of card type `el-read`, A1 529). A fault the generator
+  can fix is fixed in the generator; `.claude/decks/README.md` "The Greek decks" has the table of files. The
+  card type has a ninth field, `IPA`. `.claude/greek/` imports nothing from `.claude/hindi/` and nothing
+  imports it. **Built: the alphabet, `decks/Greek-Alphabet.folio-deck.json`** (39 notes) **and A1,
+  `decks/Greek-A1.folio-deck.json`** (500 notes / 1,000 cards). `python3 .claude/greek/run.py [--level a1]`,
+  `python3 .claude/greek/alphabet.py`, `node .claude/greek/check-greek.js`; a re-run is byte-identical. Hindi's
+  pipeline adapted: no graded list for the Certificate of Attainment in Greek was found published, so a level
+  is a topic inventory plus lemma frequency, and the description says so. Nouns carry their article. The plan
+  and every finding (the accent-keeping fold, the verb-table romaniser measured at 0.26 % disagreement, the
+  capitalised days and months, a noun's headword against an adjective's cell, the article's forms filed as
+  pronouns, alternative spellings with full entries) are 📖 `docs/greek-decks-plan.md`. The `l1` row is
+  Wikipedia's 13.5 million; the hue is measured, `#6F69D2` (re-swept at the merge with Arabic and Telugu on the shelf).
+- `.claude/urdu/` — the generator behind the Urdu decks (Nov 2026, on request: "Add an Urdu language
+  collection"; Hindi's answers of the same day taken: CEFR A1–C1 assembled, a script deck, romanisation on
+  every card). **READ THIS FIRST (2026-11-19, the Urdu beginner pass — its section is near the foot of this
+  file): A DECK FILE IS NO LONGER WHAT `run.py` WRITES.** After the generator comes a record:
+  `python3 .claude/urdu/run.py --level <x>` for all five levels → `alphabet.py` → `inserts.py` →
+  `node .claude/decks/urdu-fix.js` → `urdu-order.js` → `urdu-fix.js` → `node .claude/build-lang-decks.js`.
+  **A card id is PINNED to its note** (`.claude/decks/urdu-ids.json`; never delete or renumber a row), a card
+  moved between decks or added to one is a row of `urdu-fixes.json`, and the counts below are the
+  generator's, before the record (shipped: alphabet 60, A1 537, A2 806, B1 994, B2 1,457, phrases 41). A
+  fault the generator can fix is fixed in the generator; `.claude/decks/README.md` "The Urdu decks" has the
+  table of files. `.claude/urdu/` imports nothing from `.claude/hindi/` and nothing imports it. **Built: the alphabet, `decks/Urdu-Alphabet.folio-deck.json`** (56 notes), **A1,
+  `decks/Urdu-A1.folio-deck.json`** (500 notes / 1,000 cards), **A2, `decks/Urdu-A2.folio-deck.json`**
+  (750 / 1,500), **B1, `decks/Urdu-B1.folio-deck.json`** (1,000 / 2,000) **and B2,
+  `decks/Urdu-B2.folio-deck.json`** (1,500 / 3,000; all three 2026-11-12, on request — B2 reaches the end of
+  what Wiktionary's Urdu supports, the plan's §9) **and the phrases deck,
+  `decks/Urdu-Phrases-and-Expressions.folio-deck.json`** (49 expressions, `--level phr`). **No C1**: the
+  source has nothing left for one (§10), and the owner chose the phrases deck instead. `python3 .claude/urdu/run.py [--level a1]`
+  (the first fetch needs `wordfreq` on `PYTHONPATH`), `python3 .claude/urdu/alphabet.py`,
+  `node .claude/urdu/check-urdu.js`; a re-run is byte-identical. Adapted from `.claude/hindi/`: the shelf's
+  FIRST RIGHT-TO-LEFT decks (every Urdu span carries `dir="rtl"`, the face is the device's Nastaliq), two
+  frequency lists averaged (subtitles and wordfreq's written Urdu), a Perso-Arabic fold, and three shapes of
+  Wiktionary verb table. 📖 `docs/urdu-decks-plan.md`. The `l1` row is Ethnologue's 78 million (via
+  Wikipedia); the hue is measured, `#58288A` (re-swept on merging: Greek had taken `#6F69D2`).
+- `.claude/romanian/` — the generator behind the Romanian decks (Nov 2026, on request: "Add a Romanian language
+  collection"; the decisions copy Hindi's). **Built: A1, `decks/Romanian-A1.folio-deck.json`** (500 notes /
+  1,000 cards) **A2, `decks/Romanian-A2.folio-deck.json`** (750 / 1,500) **B1, `decks/Romanian-B1.folio-deck.json`** (1,000 / 2,000), **B2** (1,500 / 3,000), **C1** (1,500 / 3,000), **C2** (1,500 / 3,000) **and the phrases deck, `decks/Romanian-Phrases-and-Expressions.folio-deck.json`** (372 / 744 in three subdecks, `run.py --level phr`; all five 2026-11-12). `python3 .claude/romanian/run.py [--level a1]`, `node .claude/romanian/check-romanian.js`; a
+  re-run is byte-identical. Hindi's pipeline with IPA in place of romanisation and no script deck; a level is a
+  topic inventory plus lemma frequency, and the description says so. The plan, the sources and every finding
+  (the cedilla fold, the bare spelling that yields to its accented twin, closed-class headwords that are a
+  verb's form, grammar notes as glosses) are 📖 `docs/romanian-decks-plan.md`. The `l1` row is Wikipedia's
+  22.2 million (Ethnologue 2020); the hue is measured, `#757839` (re-swept at the merge: Arabic had taken `#2A8424`).
+- `.claude/vietnamese/` — the generator behind the Vietnamese decks (Nov 2026, on request: "Add a Vietnamese
+  language collection"; the Hindi set's decisions taken as the default). **Built: the alphabet and tones,
+  `decks/Vietnamese-Alphabet-and-Tones.folio-deck.json`** (35 notes) **and A1, `decks/Vietnamese-A1.folio-deck.json`**
+  (500 notes / 1,000 cards) **and A2, `decks/Vietnamese-A2.folio-deck.json`** (750 / 1,500) **B1, `decks/Vietnamese-B1.folio-deck.json`** (1,000 / 2,000)
+  **B2, `decks/Vietnamese-B2.folio-deck.json`** (1,500 / 3,000) **C1, `decks/Vietnamese-C1.folio-deck.json`** (1,500 / 3,000)
+  **and the phrases deck, `decks/Vietnamese-Phrases-and-Expressions.folio-deck.json`** (542 / 1,084, three subdecks; `--level phr`,
+  `phrases.py`; all 2026-11-12, findings in the plan's §7–§11). `python3 .claude/vietnamese/run.py [--level a1]`, `python3 .claude/vietnamese/tones.py`,
+  `node .claude/vietnamese/check-vietnamese.js`; a re-run is byte-identical. The UKBI / Hindi shape (no published
+  list: a topic inventory plus frequency). **What is new: Vietnamese spaces syllables, not words**, so the frequency
+  is counted by segmenting the OPUS subtitles against Wiktionary's headwords rather than read off hermitdave's list
+  of syllables; the card names each syllable's tone and shows a noun's classifier and a Sino-Vietnamese word's
+  characters. The plan and every finding (the tone fold, decomposed subtitles, one etymology per card) are
+  📖 `docs/vietnamese-decks-plan.md`. The `l1` row is Ethnologue's 86 million (via Wikipedia); the hue is measured,
+  `#14659F` (re-swept at the merge: Greek had taken the first sweep's periwinkle).
+- `.claude/swahili/` — the generator behind the Swahili decks (Nov 2026, on request: "Add a Swahili language
+  collection"; no levels named, so Hindi's answers were taken — CEFR A1–C1 assembled). **Built: A1,
+  `decks/Swahili-A1.folio-deck.json`** (500 notes / 1,000 cards) **, A2, `decks/Swahili-A2.folio-deck.json`**
+  (750 / 1,500) **, B1, `decks/Swahili-B1.folio-deck.json`** (1,000 / 2,000) **, B2,
+  `decks/Swahili-B2.folio-deck.json`** (1,500 / 3,000) **and C1, `decks/Swahili-C1.folio-deck.json`** (1,500 / 3,000;
+  ranked on two written corpora, CCMatrix and WikiMatrix, counted into a file of its own), **and the phrases
+  deck, `decks/Swahili-Phrases-and-Expressions.folio-deck.json`** (284 / 568, `--level phr`). `python3 .claude/swahili/run.py [--level a1]`,
+  `node .claude/swahili/check-swahili.js`; a re-run is byte-identical. No frequency list exists, so two OPUS
+  corpora (OpenSubtitles 2024, Global Voices) are counted and ranked by the geometric mean of their rates, and a
+  verb parser credits conjugated forms to their stems; verbs print as infinitives, adjectives as stems, nouns
+  with their class. The sources, the parser's two rules and every finding are 📖 `docs/swahili-decks-plan.md`.
+  The `l1` row is Wikipedia's 5.3 million (Ethnologue 27th ed.); the hue is measured, `#746163` (re-swept at the merge, Greek having taken its first).
+  **READ THIS FIRST (2026-11-27, the Swahili beginner pass — its section is at the foot of this file).** The
+  shelf is seven decks: `Swahili — Sounds and spelling` first (41 notes, `build-swahili-sounds.js`), and the
+  six word decks carry a record (`.claude/decks/swahili-fixes.json`: 41 cards moved down to A1, 5 added, one
+  phrase dropped, hints, an order, a description tail), **pinned note ids** (`swahili-ids.json` — an id is no
+  longer a position) and an order (`swahili-order.json`). The counts above are the generator's: the shelf's
+  are A1 546, A2 736, B1 997, B2 1,493, C1 1,499, the phrases 267. The generator still reproduces the six
+  decks; **after any change to it run the whole chain** in `.claude/decks/README.md` ("The Swahili decks"),
+  never a level alone. `inserts.py` builds the record's cards with the generator's code; `sounds.py --verify`
+  checks the sounds table against its pinned Wikipedia revisions. A card's Forms row is now Wiktionary's
+  table: a verb's present, negative and commands with the tails of its past, future and perfect; five class
+  pairs on an agreeing word; a noun's plural even where it does not change.
+- `.claude/latin/` — the generator behind the Latin decks (Nov 2026, on request: "Add a Latin language
+  collection", then the owner's answers: CEFR A1–C1 assembled, a phrases and mottos deck, principal parts,
+  macrons, full tables and sentences on every card). **Built: A1, `decks/Latin-A1.folio-deck.json`** (500 notes
+  / 1,000 cards). `python3 .claude/latin/run.py [--level a1]`, `node .claude/latin/check-latin.js`; a re-run is
+  byte-identical. The Hindi shape, but ordered by the DCC Latin Core Vocabulary (CC BY-SA 3.0) rather than
+  subtitles, and spoken in an Italian voice (`it-IT`). The macron decides homographs; the plan, the sources and
+  every finding are 📖 `docs/latin-decks-plan.md`. The `l1` row is 0 (no native speakers; sorts last); the hue
+  is measured, `#75543F` (re-swept at the merge: Greek had taken the first sweep's `#6F69D2`).
+  **Since the beginner pass (2026-11-27, the section "The Latin beginner pass" below)** the shelf is seven decks:
+  `Latin — Sounds and spelling` first (38 notes, `build-latin-sounds.js`), and the levels carry a record
+  (`.claude/decks/latin-fixes.json`: 33 cards added, 4 moved, an order, a description tail), pinned ids
+  (`latin-ids.json`) and an order (`latin-order.json`). The generator still reproduces the five levels; after any
+  change to it run the whole chain in `.claude/decks/README.md` ("The Latin decks"), never a level alone.
+  `inserts.py` builds the record's cards with the generator's code; `sounds.py --verify` checks the sounds table
+  against its pinned Wikipedia revisions.
+- `.claude/thai/` — the generator behind the Thai decks (Nov 2026, on request: "Add a Thai language
+  collection"; Hindi's three answers taken as the defaults). **Built: the alphabet, `decks/Thai-Alphabet.folio-deck.json`**
+  (92 notes), **A1, `decks/Thai-A1.folio-deck.json`** (500 notes / 1,000 cards), **A2,
+  `decks/Thai-A2.folio-deck.json`** (750 notes / 1,500 cards; 2026-11-12, "Add Thai A2") **B1,
+  `decks/Thai-B1.folio-deck.json`** (1,000 notes / 2,000 cards; 2026-11-12, "Add B1") **B2,
+  `decks/Thai-B2.folio-deck.json`** (1,500 notes / 3,000 cards; 2026-11-12, "Add B2") **C1,
+  `decks/Thai-C1.folio-deck.json`** (1,500 notes / 3,000 cards; 2026-11-12, "Add C1") **and the phrases deck,
+  `decks/Thai-Phrases-and-Expressions.folio-deck.json`** (415 notes: 48 phrases, 340 idioms, 27 proverbs;
+  `run.py --level phr` runs `phrases.py`; 2026-11-12). The collection is complete. `python3 .claude/thai/run.py
+  [--level a1]`, `python3 .claude/thai/alphabet.py`, `node .claude/thai/check-thai.js`; a re-run is
+  byte-identical. Hindi's shape (an assembled CEFR list, both directions, romanisation — Paiboon, which writes the
+  tone), plus what Thai alone needs: a word cut for an unspaced script (`th.Segmenter`, maximal matching), a
+  frequency from two hand-segmented corpora (PyThaiNLP's TNC and TTC, geometric mean — hermitdave has no Thai), the
+  noun's classifier in place of a forms table, and hand tables for Wiktionary's historical sense order. All in
+  📖 `docs/thai-decks-plan.md`. The `l1` row is Ethnologue's 27 million (via Wikipedia); the hue is measured,
+  `#014764` (re-swept at the merge: Arabic's green sat 5.1 from the first sweep's `#0B791D`).
+- `.claude/polish/` — the generator behind the Polish decks (Nov 2026, on request: "Add a Polish language
+  collection"). **Built: A1, `decks/Polish-A1.folio-deck.json`** (600 notes / 1,200 cards: 476 from a
+  hand-written topic inventory, 124 by frequency) **A2, `decks/Polish-A2.folio-deck.json`** (750 notes /
+  1,500 cards: 648 inventory, 102 frequency), **B1** (1,000 notes: 735 / 265), **B2** (1,200 notes: 1,067 /
+  133) **C1** (1,200 notes: 968 / 232) **and the phrases deck**
+  (`Polish-Phrases-and-Expressions`, 802 expressions: 15 phrases, 711 idioms, 76 proverbs; `run.py --level phr`)
+  — all 2026-11-12, on request. `python3 .claude/polish/run.py [--level a1]`,
+  `node .claude/polish/check-polish.js`; a re-run is byte-identical. The UKBI / Hindi shape: the State
+  Commission examines at all six levels but no word list of its own was found, so a level is a topic
+  inventory plus lemma frequency, and the description says so. The plan, the sources and every finding (the
+  Middle Polish table and the parent glosses it hides, `i` missing from the dump, `sie` counted as August,
+  the three shadowing owners, examples found only through unshared cells) are 📖 `docs/polish-decks-plan.md`.
+  The `l1` row is 40 million (Ethnologue 2021, via Wikipedia); the hue is measured, `#6B7493` (re-swept at the merge, a sibling having taken its first green).
+- `.claude/tamil/` — the generator behind the Tamil decks (Nov 2026, on request: "Add a Tamil language
+  collection"), adapted from `.claude/hindi/` and following the owner's Hindi decisions (CEFR A1–C1 assembled,
+  a script deck, romanisation on every card). **Built: the alphabet, `decks/Tamil-Alphabet.folio-deck.json`**
+  (38 notes) **and A1, `decks/Tamil-A1.folio-deck.json`** (500 notes / 1,000 cards).
+  `python3 .claude/tamil/run.py [--level a1]`, `python3 .claude/tamil/alphabet.py`,
+  `node .claude/tamil/check-tamil.js`; a re-run is byte-identical. The written standard, not colloquial Tamil,
+  and the description says so. The findings (the sandhi consonant, the case cells Wiktionary cannot name, a
+  part-of-speech filter for the homographs, verb forms filed as words, the thin Tatoeba — 321 of 500 words
+  without a sentence) are 📖 `docs/tamil-decks-plan.md`. The `l1` row is Ethnologue's 78.7 million (via
+  Wikipedia); the hue is measured, `#CF3F57` (re-swept at the merge: Greek had taken `#6F69D2`).
+- `.claude/ukrainian/` — the generator behind the Ukrainian decks (Nov 2026, on request: "Add a Ukrainian language
+  collection"; the word source, sizes and card follow the Hindi and Russian sets, and the owner may overrule them).
+  **Built: the alphabet, `decks/Ukrainian-Alphabet.folio-deck.json`** (33 letters and the apostrophe) **and A1,
+  `decks/Ukrainian-A1.folio-deck.json`** (500 notes / 1,000 cards) **and A2, `decks/Ukrainian-A2.folio-deck.json`**
+  (750 notes / 1,500 cards, 2026-11-12) **and B1, `decks/Ukrainian-B1.folio-deck.json`** (1,000 notes / 2,000 cards,
+  2026-11-12) **and B2, `decks/Ukrainian-B2.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-12) **and C1,
+  `decks/Ukrainian-C1.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-12) — all five levels — **and the phrases
+  deck, `decks/Ukrainian-Phrases-and-Expressions.folio-deck.json`** (135 expressions in three subdecks, `--level phr`,
+  2026-11-12): the collection is complete. `python3 .claude/ukrainian/run.py [--level a1]`,
+  `python3 .claude/ukrainian/alphabet.py`, `node .claude/ukrainian/check-ukrainian.js`; a re-run is byte-identical.
+  Assembled to CEFR like Hindi; the card is Russian's (stress marked, no transliteration, the aspect partner). The
+  findings — the Russian in the Ukrainian subtitle list, the apostrophe, the pronouns' shared table, a table without
+  its headword, diminutives as form-of entries, reciprocal aspect pairs — are 📖 `docs/ukrainian-decks-plan.md`. The
+  `l1` row is Ethnologue's 32 million (via Wikipedia); the hue is measured, `#9F4500` (re-swept at the merge, Arabic having taken its first, `#2A8424`).
+- `.claude/bulgarian/` — the generator behind the Bulgarian decks (Nov 2026, on request: "Add a Bulgarian language
+  collection"; copied from `.claude/ukrainian/`, the word source, sizes and card following the Ukrainian set, and the
+  owner may overrule them). **Built: the alphabet, `decks/Bulgarian-Alphabet.folio-deck.json`** (30 letters) **and A1,
+  `decks/Bulgarian-A1.folio-deck.json`** (500 notes / 1,000 cards, 2026-11-16) **and A2,
+  `decks/Bulgarian-A2.folio-deck.json`** (750 notes / 1,500 cards, 2026-11-16) **and B1,
+  `decks/Bulgarian-B1.folio-deck.json`** (1,000 notes / 2,000 cards, 2026-11-16) **and B2,
+  `decks/Bulgarian-B2.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-16) **and C1,
+  `decks/Bulgarian-C1.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-16; sentences for only 375, Tatoeba's
+  Bulgarian being spent) — all five levels — **and the phrases deck,
+  `decks/Bulgarian-Phrases-and-Expressions.folio-deck.json`** (143 expressions in four subdecks — phrases, verbs with
+  се, idioms, proverbs — `--level phr`, 2026-11-16): the collection is complete. `python3 .claude/bulgarian/run.py [--level a1]`, `python3 .claude/bulgarian/alphabet.py`,
+  `node .claude/bulgarian/check-bulgarian.js`; a re-run is byte-identical. A verb's headword is its first person
+  singular present (Bulgarian has no infinitive); the card shows a noun's definite form, plural and count form and a
+  verb's ти form, aorist and aspect partner. The findings — the pre-1945 second table, ѝ, the pronouns with no table,
+  verbal nouns and participles in a verb's table, plural-only nouns losing their count — are 📖
+  `docs/bulgarian-decks-plan.md`. The `l1` row is Wikipedia's infobox (6.8 million L1, 7.9 total); the hue is
+  measured, `#813F8D`.
+- `.claude/hausa/` — the generator behind the Hausa decks (Nov 2026, on request: "Add a Hausa language
+  collection", then the owner's answers: CEFR A1–B1 at 500 / 750 / 1,000, the toned form as a second line,
+  an alphabet (Boko) deck and later a phrases deck). **Built: the alphabet, `decks/Hausa-Alphabet.folio-deck.json`**
+  (36 notes), **A1, `decks/Hausa-A1.folio-deck.json`** (500 notes / 1,000 cards) **A2, `decks/Hausa-A2.folio-deck.json`**
+  (750 notes, 2026-11-12; each level's hand glosses and lexicon kept apart so A1 stays byte-identical) **and B1,
+  `decks/Hausa-B1.folio-deck.json`** (1,000 notes, 2026-11-12, all from the inventory: the fill is exhausted) **and the phrases deck,
+  `decks/Hausa-Phrases-and-Expressions.folio-deck.json`** (108 expressions in three subdecks, no proverbs: no source
+  holds one; the owner chose it over a B2). `python3 .claude/hausa/run.py [--level a1|a2|b1|phr] [--re-extract]`, `python3 .claude/hausa/alphabet.py`, `node .claude/hausa/check-hausa.js`; a re-run
+  is byte-identical. The thinnest sources on the shelf: Wiktionary has about 2,000 Hausa words and lacks core
+  ones (`yi`, `tafi`, `da`), so 137 of A1's cards carry Folio's own gloss (`hand.py`, no tone line — a tone
+  typed from memory has no source); there is no published frequency list, so frequency is counted from
+  Tatoeba's 21,850 Hausa sentences. **The only language deck with no speaker button** (no device it would help
+  has a Hausa voice; `speechLang: 'ha-NG'` stays for `spellTree`). The folds, the suffix stems, the homographs
+  whose count is another word's and the tone-line rule are 📖 `docs/hausa-decks-plan.md`. The `l1` row is
+  Ethnologue's 58 million (via Wikipedia); the hue is measured, `#665487` (re-swept at each merge; 60 hues on the shelf at the last).
+- `.claude/persian/` — the generator behind the Persian (Farsi) decks (Nov 2026, on request: "Add a Farsi language
+  collection"). Hindi's pipeline and decisions carried over: CEFR A1–C1 assembled, an alphabet deck first,
+  romanisation on every card. **Built: `decks/Persian-Alphabet.folio-deck.json`** (39 notes), **A1,
+  `decks/Persian-A1.folio-deck.json`** (500 notes / 1,000 cards) **and A2, `decks/Persian-A2.folio-deck.json`**
+  (750 notes / 1,500 cards, 2026-11-12: the months let through as nouns) **and B1, `decks/Persian-B1.folio-deck.json`** (1,000 notes / 2,000 cards, the same day: romanisation read off the headword line) **and B2, `decks/Persian-B2.folio-deck.json`** (1,500 notes / 3,000 cards, the same day: Wiktionary lacks much of the level's formal vocabulary, so the fill carries it) **and C1, `decks/Persian-C1.folio-deck.json`** (1,500 notes / 3,000 cards, the same day: the inventory checked against Wiktionary before it was written). Every level is built, and **the phrases deck, `decks/Persian-Phrases-and-Expressions.folio-deck.json`** (106 expressions: 47 phrases, 39 idioms, 20 proverbs; `phrases.py`, Hindi's, carried over). The set is complete. `python3 .claude/persian/run.py [--level a1]`,
+  `python3 .claude/persian/alphabet.py`, `node .claude/persian/check-persian.js`; a re-run is byte-identical. **READ
+  THIS FIRST (2026-11-19, the Persian beginner pass — its section is near the foot of this file): a deck straight
+  from the generator is never shipped.** After any rebuild: `run.py --level x1 --no-fetch`, `node
+  .claude/persian/persian-fix.js --refresh`, `node .claude/persian/persian-order.js`, `node
+  .claude/persian/persian-fix.js`, `node .claude/build-lang-decks.js`. NOTE IDS ARE PINNED
+  (`persian-ids.json`; never delete or renumber a row), cards moved down or added to A1 are in
+  `persian-fixes.json`, the order is `persian-order.json`, and the counts are now 43 / 522 / 735 / 999 / 1,500 /
+  1,500 / 105. A fault of the generator is fixed in the generator and every level rebuilt. What
+  Persian needed that Hindi did not — the fold (Arabic ي ك, marks and the joiner ignored, the madda kept), the
+  joiner put back into Wiktionary's tables, the SPOKEN forms counted for the written word, right to left, the
+  Classical / Dari tables withheld — is 📖 `docs/persian-decks-plan.md`. The collection is named "Persian
+  (Farsi)" (`lang-persian-farsi`); the `l1` row is 91 million, Farsi + Dari + Tajik (Ethnologue 28, via
+  Wikipedia's infobox); the hue is measured, `#008763` (re-swept at the merge). Not in `combine-decks.py`'s `PARTS`.
+- `.claude/zulu/` — the generator behind the Zulu decks (Nov 2026, on request: "Add a Zulu language
+  collection", then the owner's answers: CEFR A1–B1 assembled, a noun classes and clicks deck first, A1 this
+  session). **Built: `decks/Zulu-Noun-Classes.folio-deck.json`** (39 notes: 16 classes, 23 sounds), **A1,
+  `decks/Zulu-A1.folio-deck.json`** (500 notes / 1,000 cards) **A2, `decks/Zulu-A2.folio-deck.json`** (750 notes /
+  1,500 cards) **B1, `decks/Zulu-B1.folio-deck.json`** (778 notes, short of 1,000: the source is used up)
+  **and the phrases deck, `decks/Zulu-Phrases.folio-deck.json`** (99 notes: 33 Wiktionary phrases, 66 Tatoeba
+  sentences; all 2026-11-12; `python3 .claude/zulu/phrases.py`). `python3 .claude/zulu/run.py [--level a1|a2|b1]`,
+  `python3 .claude/zulu/classes.py`, `node .claude/zulu/check-zulu.js`; a re-run is byte-identical. The
+  sources are thin — about 2,700 Wiktionary lemmas, about 110 Tatoeba sentences, no subtitle list — so the
+  frequency is the Zulu Wikipedia's, counted per lemma over Zulu's conjunctive forms, and there is no B2 or C1.
+  Verbs, adjectives and relatives are printed as stems (-hamba), nouns whole with their class; Wiktionary's
+  tones under the headword. The plan, the sources and every finding (the positional verb table, a page's table
+  carried onto its second noun, the stub formulae, glosses that are not the counted word) are
+  📖 `docs/zulu-decks-plan.md`. The `l1` row is 12 million (Ethnologue via Wikipedia); the hue is measured,
+  `#9A012F` (re-swept at the merge: Greek had taken `#6D67D1`'s neighbour). `levelRank` sorts "Noun Classes" before A1.
+- `.claude/cantonese/` — the generator behind the Cantonese decks (Nov 2026, on request: "Add a Cantonese language
+  collection"; the Hindi and Thai owners' decisions taken, the owner not asked). **Built: the Jyutping and Tones deck,
+  `decks/Cantonese-Jyutping-and-Tones.folio-deck.json`** (39 notes: the six tones, the checked syllables, the
+  initials and vowels Jyutping spells unlike English) **and A1, `decks/Cantonese-A1.folio-deck.json`** (500 notes /
+  1,000 cards: 490 inventory, 10 frequency) **and A2, `decks/Cantonese-A2.folio-deck.json`** (750 notes / 1,500
+  cards: 451 inventory, 299 frequency; 2026-11-15, "Add A2" — the fill since ranked by HKCanCor alone, Tatoeba's
+  machine cut having made name fragments "common") **and B1, `decks/Cantonese-B1.folio-deck.json`** (1,000 notes:
+  395 inventory, 605 frequency, single characters, names and numerals kept out of the corpus's tail; sentences for
+  only 248, Tatoeba used up) **and B2, `decks/Cantonese-B2.folio-deck.json`** (939 notes, short of 1,500: 804 inventory, 135
+  frequency, the spoken corpus used up; a Tatoeba-ranked second tier was tried and refused as written register) **and C1, `decks/Cantonese-C1.folio-deck.json`** (598 notes, all from the inventory, short of 1,500;
+  88 four-character expressions among them) **and the phrases deck,
+  `decks/Cantonese-Phrases-and-Expressions.folio-deck.json`** (347 expressions: 47 phrases, 164 slang, 108 idioms,
+  28 proverbs; `run.py --level phr`, `phrases.py`, from CC-Canto's own slang / idiom / proverb labels, with the
+  sexual, crude and derogatory slang it files untagged left out). The collection is complete. `python3 .claude/cantonese/run.py [--level a1|a2|b1|b2|c1|phr]`,
+  `python3 .claude/cantonese/sounds.py`, `node .claude/cantonese/check-cantonese.js`; a re-run is byte-identical.
+  SPOKEN Hong Kong Cantonese in traditional characters, the simplified form beneath, Jyutping with tone digits.
+  The first set built without Wiktionary: meanings from CC-CEDICT and CC-Canto, Jyutping from CC-Canto and its
+  readings of CC-CEDICT, frequency, parts of speech and the spoken reading from HKCanCor (read out of the
+  PyCantonese wheel, never installed), sentences from Tatoeba — cut into words by Tatoeba's own word-by-word
+  Jyutping. A card is a word in ONE reading (呢 ne1 / ni1). The findings (the 2015 readings file, Yale's y in a
+  Jyutping field, the Mandarin-first sense order and `SHOW`, untagged slang, HKCanCor's particle spellings,
+  Tatoeba's untrustworthy mou2) are 📖 `docs/cantonese-decks-plan.md`. The `LANGS` row is Yue Chinese's (85 million
+  L1, 86 total); the hue is measured, `#6E2E2B` (re-swept twice: Norwegian took an ochre 1.0 from the first sweep's `#8C7126`, Finnish a sienna 2.5 from the second's `#86522A`). `levelRank` sorts "Jyutping" before A1.
+- `.claude/amharic/` — the generator behind the Amharic decks (Nov 2026, on request: "Add an Amharic language
+  collection"; the Zulu and Hausa owners' answers taken, the owner not asked). **Built: the fidäl deck,
+  `decks/Amharic-Alphabet.folio-deck.json`** (44 notes: the seven orders, 34 consonants with their rows, the
+  labialised forms, the punctuation), **A1, `decks/Amharic-A1.folio-deck.json`** (500 notes / 1,000 cards) **and A2,
+  `decks/Amharic-A2.folio-deck.json`** (750 notes / 1,500 cards, 2026-11-15: the Ethiopian months, the twin and "of"
+  adjective rules from A2 on) **and B1, `decks/Amharic-B1.folio-deck.json`** (494 notes, 2026-11-15: short of
+  1,000, the source used up; no B2) **and the phrases deck, `decks/Amharic-Phrases-and-Expressions.folio-deck.json`**
+  (200 notes: 13 Wiktionary phrases, 187 Tatoeba sentences labelled by who is spoken to; `python3
+  .claude/amharic/phrases.py`). The collection is complete.
+  `python3 .claude/amharic/run.py [--level a1|a2|b1]`, `python3 .claude/amharic/alphabet.py`,
+  `node .claude/amharic/check-amharic.js`; a re-run is byte-identical. Zulu's arrangement: about 2,300
+  Wiktionary words, about 250 Tatoeba pairs, no subtitle list, so the frequency is the Amharic Wikipedia's
+  (14,255 articles), A1–B1 only, no hand glosses; Wiktionary's romanisation under every word and no speaker
+  (the Hausa rule). Every match is by a Latin KEY built syllable by syllable, with the homophone letters
+  (ሀ ሐ ኀ, ሰ ሠ, አ ዐ, ጸ ፀ) folded together and the written-on prepositions and endings peeled as a
+  fallback; the findings (the fold's true homographs, the infinitive twins, the declension tables' faults,
+  the normalised romanisation) are 📖 `docs/amharic-decks-plan.md`. The `LANGS` row is 35 million L1, 60
+  in all (Ethnologue via Wikipedia); the hue is measured, `#85063D`.
+- `.claude/khmer/` — the generator behind the Khmer (Cambodian) decks (Nov 2026, on request: "Add a Cambodian
+  language collection"; Thai's arrangement taken, the owner not asked). **Built: the alphabet deck,
+  `decks/Khmer-Alphabet.folio-deck.json`** (87 notes: 33 consonants with their series and subscripts, 16 dependent
+  vowels with both series' readings, independent vowels, diacritics, punctuation, digits — every sound read from a
+  pinned revision of Wikipedia's "Khmer script") **and A1, `decks/Khmer-A1.folio-deck.json`** (500 notes / 1,000
+  cards) **and A2, `decks/Khmer-A2.folio-deck.json`** (750 notes / 1,500 cards, 2026-11-16: a word whose Wiktionary page
+  prints no romanisation is not carded) **and B1, `decks/Khmer-B1.folio-deck.json`** (1,000 notes / 2,000 cards,
+  2026-11-16: 844 by frequency, Wiktionary running thin; a short word that never stands alone between typed breaks
+  is a fragment of the word cut and is left out, `solo.py`, gated from B1) **and the phrases deck, `decks/Khmer-Phrases-and-Expressions.folio-deck.json`**
+  (860 notes: 35 Wiktionary phrases, one of them a proverb, 825 Tatoeba sentences of up to eight words; `python3
+  .claude/khmer/phrases.py`; Wiktionary has no Khmer idioms, so Amharic's two subdecks, not Thai's three). `python3 .claude/khmer/run.py [--level a1|a2|b1]`, `python3 .claude/khmer/alphabet.py`,
+  `node .claude/khmer/check-khmer.js`; a re-run is byte-identical. Khmer writes no spaces, so the word cut is Thai's
+  maximal matching (`km.Segmenter`, on clusters, never after the coeng); the frequency is the Khmer Wikipedia's
+  (14,475 articles), as Amharic's; **the romanisation is read off each word's Wiktionary page** (`romanise.py`),
+  because the kaikki extraction's differs from the page on words with a minor first syllable. No speaker (the
+  Hausa rule). The findings are 📖 `docs/khmer-decks-plan.md`. The `LANGS` row is "Khmer (Cambodian)", 19 million
+  L1, 21 in all (Ethnologue via Wikipedia); the hue is measured, `#76281C`.
+- `.claude/yoruba/` — the generator behind the Yoruba decks (Nov 2026, on request: "Add a Yoruba language
+  collection"; the Zulu, Hausa and Amharic owners' answers taken, the owner not asked). **Built: the alphabet deck,
+  `decks/Yoruba-Alphabet.folio-deck.json`** (34 notes: the 25 letters, the three tones, the nasal vowels, the
+  syllabic nasal), **A1, `decks/Yoruba-A1.folio-deck.json`** (500 notes / 1,000 cards: 321 inventory, 179
+  frequency) **and A2, `decks/Yoruba-A2.folio-deck.json`** (750 notes / 1,500 cards, 2026-11-16: 192 inventory,
+  558 frequency; an unmarked spelling with a commoner marked homograph is not dealt) **and B1,
+  `decks/Yoruba-B1.folio-deck.json`** (1,000 notes / 2,000 cards, 2026-11-16: 141 inventory read off the words the
+  fill does not reach, 859 frequency down to a count of one) **and the phrases deck,
+  `decks/Yoruba-Phrases-and-Expressions.folio-deck.json`** (123 notes in five subdecks: greetings, everyday phrases,
+  idioms and similes, 16 proverbs with their literal readings, 30 Tatoeba sentences; `python3 .claude/yoruba/phrases.py`;
+  the owner chose it over a B2, Wiktionary being used up). The collection is complete. `python3 .claude/yoruba/run.py [--level a1|a2|b1]`, `python3 .claude/yoruba/alphabet.py`,
+  `node .claude/yoruba/check-yoruba.js`; a re-run is byte-identical. Amharic's arrangement: about 4,300 Wiktionary
+  words, 60 Tatoeba pairs, no subtitle list, so the frequency is the Yoruba Wikipedia's (its 8,155 articles of 150
+  words or more), A1–B1 only, no hand glosses, no speaker. **A card is a TONED spelling**, read off Wiktionary's
+  headword line (its pages are titled without tones), and an unmarked spelling's count is shared out among the
+  toned ones in the proportions the carefully marked articles show; the findings (one spelling, many words; the
+  dialect "alternatives"; the contractions and the bot stubs) are 📖 `docs/yoruba-decks-plan.md`. The `LANGS` row
+  is 48 million L1, 53 in all (Ethnologue 2026 via Wikipedia's list); the hue is measured, `#3A5498`.
+- `.claude/mongolian/` — the generator behind the Mongolian decks (Nov 2026, on request: "Add a Mongolian language
+  collection"; the Amharic and Yoruba owners' answers taken, the owner not asked). **Built: the alphabet deck,
+  `decks/Mongolian-Alphabet.folio-deck.json`** (36 notes: the 35 Cyrillic letters with their names, IPA and MNS
+  romanisation read from a pinned revision of Wikipedia's "Mongolian Cyrillic alphabet", then the long vowel) **and A1,
+  `decks/Mongolian-A1.folio-deck.json`** (500 notes / 1,000 cards: 335 inventory, 165 frequency) **and A2,
+  `decks/Mongolian-A2.folio-deck.json`** (750 notes / 1,500 cards, 2026-11-16: 153 inventory, 597 frequency) **and B1,
+  `decks/Mongolian-B1.folio-deck.json`** (1,000 notes / 2,000 cards, 2026-11-16: 71 everyday compounds and words the fill
+  does not reach, 929 frequency; the genitive-twin and strict people's-name rules from B1 on). **and the phrases deck,
+  `decks/Mongolian-Phrases-and-Expressions.folio-deck.json`** (2,357 notes: 29 Wiktionary phrases, a proverb and an idiom
+  among them, and 2,328 Tatoeba sentences of up to eight words, a pair sharing its English labelled familiar or polite by
+  its "you"; `python3 .claude/mongolian/phrases.py`). The collection is complete. `python3
+  .claude/mongolian/run.py [--level a1|a2|b1]`, `python3 .claude/mongolian/alphabet.py`, `node
+  .claude/mongolian/check-mongolian.js`; a re-run is byte-identical. Amharic's arrangement: about 3,100 Cyrillic
+  Wiktionary lemmas, no subtitle list, so the frequency is the Mongolian Wikipedia's (its 14,876 articles of 150 words
+  or more), A1–B1 only, no hand glosses, no speaker, and no romanisation on a level card (the Russian precedent).
+  Wiktionary's untagged form-of pages ("past participle in -сан of байх") are read as pointers, a form no lemma lists
+  is peeled through the case and verb endings to a lemma or a verb's stem, and the card shows only forms Wiktionary
+  prints (a noun's plural and three cases from its table). The findings are 📖 `docs/mongolian-decks-plan.md`. The
+  `LANGS` row is 5.0 million (Ethnologue via Wikipedia, no L2 figure); the hue is measured, `#A16C02` (re-swept at the merge: Navajo had
+  taken the first sweep's `#3C7676`).
+- `.claude/oldenglish/` — the generator behind the Old English decks (Nov 2026, on request: "Add an Old
+  English language collection"). **Built: the alphabet and pronunciation deck,
+  `decks/Old-English-Alphabet.folio-deck.json`** (41 notes) **and Level 1,
+  `decks/Old-English-Level-1.folio-deck.json`** (500 notes / 1,000 cards). `python3 .claude/oldenglish/run.py
+  [--level l1]`, `python3 .claude/oldenglish/alphabet.py`, `node .claude/oldenglish/check-oldenglish.js`; a
+  re-run is byte-identical. A language nobody speaks: no exam and no CEFR, so a level is a BAND OF FREQUENCY
+  (1–500, 501–1,000, 1,001–2,000, 2,001–3,000) counted by lemma over Thorpe's Ælfric, Sweet's Primer and
+  Tatoeba; no speaker (no voice reads Old English), Wiktionary's IPA under every headword instead, and the
+  Modern English descendant on the card. The plan, the sources and every finding (the spelling fold, the
+  mis-tagged verb tables read by position, the shared pronoun table, the six frequency rules, `FORCE`,
+  the descendant picker) are 📖 `docs/oldenglish-decks-plan.md`. The `l1` row is 0, so it sorts last; the hue
+  is measured, `#004E30` (re-swept at the merge: Arabic had taken `#2A8424`).
+  **Since the beginner pass (2026-11-27, the section "The Old English beginner pass" below)**: a rebuild is
+  `run.py --no-fetch`, `alphabet.py` (it reads Level 1's deck file), `node .claude/decks/oldenglish-fix.js`
+  (the pinned ids, the order, the end of each description), `oldenglish-order.js`, `oldenglish-fix.js` again;
+  Tatoeba's export is PINNED beside the scripts (`tatoeba-ang.tsv`: it is part of the corpus the band is
+  ranked on); a sentence is Ælfric's with Thorpe's translation and page (`thorpe.py`) or Tatoeba's with its
+  id; the alphabet's sounds are rows of Wikipedia's Help:IPA/Old English and its rules quoted phrases
+  (`alphabet.py --verify`), with eight reading rules of card type `oe-read`. The model is
+  `.claude/decks/README.md`, "The Old English decks".
+- `.claude/swedish/` — the generator behind the Swedish decks (Nov 2026, on request: "Add a Swedish language
+  collection"; the Hindi and Greek owners' decisions taken, the owner not asked). **Built: A1,
+  `decks/Swedish-A1.folio-deck.json`** (500 notes / 1,000 cards) **and A2, `decks/Swedish-A2.folio-deck.json`**
+  (750 / 1,500; 2026-11-12, on request: "Add Swedish A2") **and B1, `decks/Swedish-B1.folio-deck.json`**
+  (1,000 / 2,000; 2026-11-12, "Add B1") **and B2, `decks/Swedish-B2.folio-deck.json`** (1,500 / 3,000;
+  2026-11-12, "Add B2") **and C1, `decks/Swedish-C1.folio-deck.json`** (1,500 / 3,000; 2026-11-12, "Add
+  C1") — all five levels — **and the phrases deck, `decks/Swedish-Phrases-and-Expressions.folio-deck.json`**
+  (830 expressions in Phrases / Particle verbs / Idioms / Proverbs, 2026-11-12; `--level phr`, `phrases.py`). `python3 .claude/swedish/run.py [--level a1]`,
+  `node .claude/swedish/check-swedish.js`; a re-run is byte-identical. Greek's pipeline adapted, with no alphabet
+  deck and no romanisation (Latin script); nouns carry en/ett, verbs their present, past and supine. Swedex and
+  Tisus publish no word list, so a level is a topic inventory plus lemma frequency, and the description says so.
+  The findings (a personal pronoun's shared table, the -s verbs, the closed-class rule against a common verb,
+  the `i` missing from kaikki's extract) are 📖 `docs/swedish-decks-plan.md`. The `l1` row is 9.9 million
+  (Ethnologue via Wikipedia); the hue is measured, `#BD4B7B` (re-swept at the merge: Romanian had taken the olive `#757839`).
+- `.claude/danish/` — the generator behind the Danish decks (Nov 2026, on request: "Add a Danish language
+  collection"; the Swedish, Hindi and Greek owners' decisions taken, the owner not asked). **Built: A1,
+  `decks/Danish-A1.folio-deck.json`** (500 notes / 1,000 cards) **and A2, `decks/Danish-A2.folio-deck.json`** (750 / 1,500;
+  2026-11-15, on request: "Add A2"; `--level a2`) **and B1, `decks/Danish-B1.folio-deck.json`** (1,000 / 2,000; 2026-11-15,
+  on request: "Add B1"; `--level b1`) **and B2, `decks/Danish-B2.folio-deck.json`** (1,500 / 3,000;
+  2026-11-15, on request: "Add B2"; 90 % of it by frequency, Danish Wiktionary lacking much of its inventory) **and C1, `decks/Danish-C1.folio-deck.json`** (1,500 / 3,000;
+  2026-11-15, on request: "Add C1"; 96 % by frequency, four cards in ten with no sentence) — all five levels **— and the phrases deck,
+  `decks/Danish-Phrases-and-Expressions.folio-deck.json`** (530 in Phrases / Particle verbs / Idioms / Proverbs, every
+  candidate Danish Wiktionary has; `--level phr`, `phrases.py`, 2026-11-15). The plan is complete. `python3 .claude/danish/run.py [--level a1]`,
+  `node .claude/danish/check-danish.js`; a re-run is byte-identical. Swedish's pipeline adapted, no alphabet deck and
+  no romanisation; nouns carry en/et, verbs their present, past and perfect WITH ITS AUXILIARY (`har spist`, `er
+  gået`). No published word list for Prøve i Dansk or Studieprøven, so a level is a topic inventory plus lemma
+  frequency, and the description says so. The findings (adjective and pronoun forms read off the headword line, a
+  verb's two-box table, the auxiliary inside the participle cell, the imperative that claims "but" and "father",
+  the closed word's half against a common verb, the capital `I`, the `i` missing from kaikki's extract) are
+  📖 `docs/danish-decks-plan.md`. The `LANGS` row is 5.5 million (Ethnologue via Wikipedia, no L2 figure); the hue
+  is measured, `#752466`.
+- `.claude/norwegian/` — the generator behind the Norwegian decks (Nov 2026, on request: "Add a Norwegian language
+  collection"; the Swedish owner's decisions taken, the owner not asked). **Built: A1,
+  `decks/Norwegian-A1.folio-deck.json`** (500 notes / 1,000 cards) **and A2, `decks/Norwegian-A2.folio-deck.json`**
+  (750 / 1,500; 2026-11-15, on request: "Add A2") **and B1, `decks/Norwegian-B1.folio-deck.json`** (1,000 / 2,000;
+  2026-11-15, "Add B1") **and B2, `decks/Norwegian-B2.folio-deck.json`** (1,500 / 3,000; 2026-11-15, "Add B2")
+  **and C1, `decks/Norwegian-C1.folio-deck.json`** (1,500 / 3,000; 2026-11-15, "Add C1") — all five levels — in Bokmål,
+  **and the phrases deck, `decks/Norwegian-Phrases-and-Expressions.folio-deck.json`** (310 expressions in Phrases /
+  Fixed expressions / Particle verbs / Idioms / Proverbs, 2026-11-15; `--level phr`, `phrases.py`). `python3 .claude/norwegian/run.py
+  [--level a1]`, `node .claude/norwegian/check-norwegian.js`; a re-run is byte-identical. Swedish's pipeline adapted,
+  with the forms read off Wiktionary's HEAD LINE (Bokmål entries carry almost no tables), three genders printed
+  en / ei / et and `en/ei` where Bokmål allows both, and a verb's present, past and past participle. Norskprøven
+  publishes no word list, so a level is a topic inventory plus lemma frequency, and the description says so. The
+  findings (`i` missing from kaikki's extract again, `når` against `nå`, `hel` met as `hele`, the -e infinitives
+  spelt like nouns) are 📖 `docs/norwegian-decks-plan.md`. The `LANGS` row is 4.32 million (Wikipedia's infobox,
+  2012); the hue is measured, `#896F23` (re-swept at the merge: Amharic had taken the first sweep's wine `#85063D`).
+- `.claude/irish/` — the generator behind the Irish decks (Nov 2026, on request: "Add an Irish language
+  collection"; the Hindi and Swedish owners' decisions taken, the owner not asked). **Built: all five levels,
+  `decks/Irish-A1.folio-deck.json`** (500 notes / 1,000 cards), **`Irish-A2`** (750), **`Irish-B1`** (1,000), **`Irish-B2`** (1,500), **`Irish-C1`** (1,500) **and `Irish-Phrases-and-Expressions`** (613 in five subdecks). `python3 .claude/irish/run.py [--level a1]`,
+  `node .claude/irish/check-irish.js`; a re-run is byte-identical. Swedish's pipeline adapted, with the frequency
+  counted from the Irish Wikipedia (no subtitle list exists) and every form gathered with its INITIAL MUTATIONS
+  (`ga.variants`: bean, bhean, mbean). TEG publishes syllabuses but no licensed word list, so a level is a topic
+  inventory plus lemma frequency, and the description says so. The findings (phrase-shaped table cells, the
+  irregular verbs' unreliable tables, the capitalised months, the `i` missing from kaikki's extract) are
+  📖 `docs/irish-decks-plan.md`. The `LANGS` row is 2.1 million (census figures via Wikipedia); the hue is
+  measured, `#A84293`.
+- `.claude/dutch/` — the generator behind the Dutch decks (Nov 2026, on request: "Create a Dutch language
+  collection"; the Hindi and Greek answers taken, the owner not asked). **Built: A1,
+  `decks/Dutch-A1.folio-deck.json`** (500 notes / 1,000 cards) **and A2, `decks/Dutch-A2.folio-deck.json`** (750 notes / 1,500 cards, 2026-11-12, on request: "Add Dutch A2") **and B1, `decks/Dutch-B1.folio-deck.json`** (1,000 notes / 2,000 cards, 2026-11-12, on request: "Add B1") **and B2, `decks/Dutch-B2.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-12, on request: "Add B2") **and C1, `decks/Dutch-C1.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-12, on request: "Add C1") **and the phrases deck, `decks/Dutch-Phrases-and-Expressions.folio-deck.json`** (918 expressions in Phrases, Idioms and Proverbs subdecks, `--level phr`, 2026-11-12, on request: "Add the phrases deck"). **No alphabet deck** — Dutch is in the Latin
+  alphabet — and Wiktionary's IPA in place of a romanisation. `python3 .claude/dutch/run.py [--level a1]`,
+  `node .claude/dutch/check-dutch.js`; a re-run is byte-identical. Greek's pipeline adapted: nouns carry de or
+  het, verbs their past and participle and a by-person table. The findings (the accent-keeping fold and
+  `één`, the noun-against-verb rule refused again, abbreviations and shadowed capitals) are
+  📖 `docs/dutch-decks-plan.md`. The `l1` row is Wikipedia's 25 million (2021); the hue is measured, `#934F5A`
+  (re-swept at the merge: Vietnamese had taken the first sweep's steel blue).
+- `.claude/hungarian/` — the generator behind the Hungarian decks (Nov 2026, on request: "Add a Hungarian language
+  collection"; levels and the alphabet deck follow the Greek and Hindi precedent, the owner not asked). **Built: the
+  alphabet, `decks/Hungarian-Alphabet.folio-deck.json`** (46 notes: the 44 letters' sounds, the stress, doubled
+  consonants), **A1, `decks/Hungarian-A1.folio-deck.json`** (500 notes / 1,000 cards), **A2,
+  `decks/Hungarian-A2.folio-deck.json`** (750 notes / 1,500 cards, 2026-11-12, on request), **B1,
+  `decks/Hungarian-B1.folio-deck.json`** (1,000 notes / 2,000 cards, 2026-11-12, on request), **B2,
+  `decks/Hungarian-B2.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-12, on request) **and C1,
+  `decks/Hungarian-C1.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-12, on request) **and the phrases deck,
+  `decks/Hungarian-Phrases-and-Expressions.folio-deck.json`** (542 / 1,084 in three subdecks, `run.py --level phr`,
+  2026-11-12). `python3
+  .claude/hungarian/run.py [--level a1]`, `python3 .claude/hungarian/alphabet.py`, `node
+  .claude/hungarian/check-hungarian.js`; a re-run is byte-identical. Greek's pipeline adapted, no romanisation,
+  verbs by their third person singular. The findings (the verb tables' person tags shifted by a row and read by
+  position with shape checks, the subtitles' õ/û, one headword holding two words, examples chosen against
+  ambiguity and swearing) are 📖 `docs/hungarian-decks-plan.md`. The `l1` row is Wikipedia's 12 million; the hue
+  is measured, `#573C54` (it was `#14659F`, which Vietnamese also wore; re-swept 2026-11-16).
+- `.claude/tagalog/` — the generator behind the Tagalog decks (Nov 2026, on request: "Add a Tagalog language
+  collection"; the Romanian set's decisions taken as the default). **Built: A1, `decks/Tagalog-A1.folio-deck.json`**
+  (500 notes / 1,000 cards) **and A2, `decks/Tagalog-A2.folio-deck.json`** (750 / 1,500; 2026-11-12, "Add Tagalog A2") **, B1,
+  `decks/Tagalog-B1.folio-deck.json`** (1,000 / 2,000; 2026-11-12) **, B2, `decks/Tagalog-B2.folio-deck.json`** (1,500 / 3,000;
+  2026-11-12) **, C1, `decks/Tagalog-C1.folio-deck.json`** (1,500 / 3,000; 2026-11-12) **and the phrases deck,
+  `decks/Tagalog-Phrases-and-Expressions.folio-deck.json`** (386: 107 phrases, 267 idioms, 12 proverbs; `--level phr`, `phrases.py`). `python3 .claude/tagalog/run.py [--level a1]`, `node .claude/tagalog/check-tagalog.js`;
+  a re-run is byte-identical. The Romanian shape (no published list: a topic inventory plus lemma frequency, said in
+  the description), no script deck. **What is new**: the headword is the plain spelling with Wiktionary's MARKED
+  spelling beneath it (stress and glottal stop, `magandá`, `batà`); a verb is the affixed verb and shows its three
+  aspects and its root (`kumain` · `kumakain` · `kakain`, `kain + -um-`); there is no forms table (the extraction
+  leaves the conjugation cells untagged); the frequency averages two thin corpora per million (OpenSubtitles and
+  Tatoeba's Tagalog). The plan and every finding (pointers written as prose, a lemma's own spelling, the -ng linker,
+  capitalised days) are 📖 `docs/tagalog-decks-plan.md`. The `l1` row is Ethnologue's 32.8 million (via
+  Wikipedia); the hue is measured, `#2A72DB` (re-swept at the merge: Swahili had taken a hue 1.1 from `#756366`).
+- `.claude/hebrew/` — the generator behind the Hebrew decks (Nov 2026, on request: "Add a Hebrew language
+  collection"; the Hindi and Persian answers taken, the owner not asked). **Built: the alphabet,
+  `decks/Hebrew-Alphabet.folio-deck.json`** (45 notes: the letters, the final forms, ג׳ ז׳ צ׳, the vowel points and
+  the dagesh) **and A1, `decks/Hebrew-A1.folio-deck.json`** (500 notes / 1,000 cards) **and A2, `decks/Hebrew-A2.folio-deck.json`** (750 notes / 1,500 cards, 2026-11-12, on request: "Add A2"; `--level a2`; the months, festivals and feminine numbers taught without moving A1 by a byte). **and B1, `decks/Hebrew-B1.folio-deck.json`** (1,000 notes / 2,000 cards, 2026-11-12, on request: "Add B1"; `--level b1`). **And B2, `decks/Hebrew-B2.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-12, on request: "Add B2"; `--level b2`; Wiktionary lacks much of the level's academic vocabulary, so the fill carries it). **And C1, `decks/Hebrew-C1.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-12, on request: "Add C1"; `--level c1`; the inventory checked against Wiktionary before it was written) **and the phrases deck, `decks/Hebrew-Phrases-and-Expressions.folio-deck.json`** (161: 113 phrases, 32 idioms, 16 proverbs; `--level phr`, `phrases.py`, 2026-11-12, on request: "Add the phrases deck"). The set is complete. `python3 .claude/hebrew/run.py
+  [--level a1]`, `python3 .claude/hebrew/alphabet.py`, `node .claude/hebrew/check-hebrew.js`, `node
+  .claude/hebrew/render-hebrew.js a1|alphabet`; a re-run is byte-identical. Persian's pipeline adapted, right to
+  left. **What is new**: every word and form in two spellings, the unpointed full spelling a reader meets and the
+  pointed form that says how it is pronounced; a card teaches ONE POINTED WORD of a spelling's several (`choose.py`;
+  A1 teaches `שם` three times), so uniqueness is on Word + Pointed; the subtitles' prefixes (ו ה ב ל …) read only
+  behind a surface that is no word; verbs by their past "he" form with binyan, infinitive, present and future. The
+  plan and every finding are 📖 `docs/hebrew-decks-plan.md`. The `l1` row is 5 million (9 in all, Ethnologue 2018,
+  via Wikipedia's infobox); the hue is measured, `#5E6EC0`.
+- `.claude/finnish/` — the generator behind the Finnish decks (Nov 2026, on request: "Add a Finnish language
+  collection"; the Hungarian answers taken, the owner not asked). **Built: the alphabet,
+  `decks/Finnish-Alphabet.folio-deck.json`** (34 notes: the 29 letters' sounds, then ng/nk, the stress, the long
+  vowel, the long consonant and the diphthong) **and A1, `decks/Finnish-A1.folio-deck.json`** (500 notes / 1,000
+  cards: 345 from a hand-written topic inventory, 155 by frequency) **and A2, `decks/Finnish-A2.folio-deck.json`**
+  (750 notes / 1,500 cards, 2026-11-15, on request: "Add A2"; `--level a2`) **and B1,
+  `decks/Finnish-B1.folio-deck.json`** (1,000 notes / 2,000 cards, 2026-11-15, on request: "Add B1"; `--level b1`) **and B2,
+  `decks/Finnish-B2.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-15, on request: "Add B2"; `--level b2`) **and C1,
+  `decks/Finnish-C1.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-15, on request: "Add C1"; `--level c1`) **and the phrases deck,
+  `decks/Finnish-Phrases-and-Expressions.folio-deck.json`** (1,832: 492 phrases, 933 idioms, 407 proverbs;
+  `--level phr`, `phrases.py`, 2026-11-15, on request: "Add phrases"). The set is complete. `python3 .claude/finnish/run.py [--level a1]`,
+  `python3 .claude/finnish/alphabet.py`, `node .claude/finnish/check-finnish.js`; a re-run is byte-identical.
+  Hungarian's pipeline adapted, no romanisation, verbs by their first infinitive with the "I" and "he/she" forms,
+  past and perfect; nouns with plural, genitive, partitive and plural partitive. **What is new**: the tables'
+  tags are clean (read by tag, not position), but the participles' are garbled, so the past participle is read
+  off the perfect; a personal pronoun's table holds both numbers of its person; the case notes Wiktionary writes
+  into a gloss are cut; "See" is a pointer only with its capital (`näkemiin` "see you later"); spoken-Finnish
+  sentences rank last. The plan and every finding are 📖 `docs/finnish-decks-plan.md`. The `l1` row is Wikipedia's
+  5.0 million (no L2 figure, so `total` is the same); the hue is measured, `#8D572D` (re-swept at the merge: Norwegian had
+  taken a hue 2.4 from the first sweep's `#907227`).
+- `.claude/icelandic/` — the generator behind the Icelandic decks (Nov 2026, on request: "Add an Icelandic language
+  collection"; the Norwegian and Finnish owners' decisions taken, the owner not asked). **Built: the alphabet,
+  `decks/Icelandic-Alphabet.folio-deck.json`** (39 notes: the 32 letters' sounds, then ei/ey, au, hv, ll,
+  pre-aspiration, the stress and vowel length) **and A1, `decks/Icelandic-A1.folio-deck.json`** (500 notes / 1,000
+  cards) **and A2, `decks/Icelandic-A2.folio-deck.json`** (750 notes / 1,500 cards, 2026-11-16, on request: "Add A2";
+  `--level a2`) **and B1, `decks/Icelandic-B1.folio-deck.json`** (1,000 notes / 2,000 cards, 2026-11-16, on request:
+  "Add B1"; `--level b1`) **and B2, `decks/Icelandic-B2.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-16, on
+  request: "Add B2"; `--level b2`; 95 % by frequency, English Wiktionary lacking much of its inventory) **and C1,
+  `decks/Icelandic-C1.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-16, on request: "Add C1"; `--level c1`;
+  96 % by frequency, nearly three cards in four with no sentence) — all five levels — **and the phrases deck,
+  `decks/Icelandic-Phrases-and-Expressions.folio-deck.json`** (734 in Phrases / Fixed expressions / Particle verbs /
+  Idioms / Proverbs, every candidate English Wiktionary has; `--level phr`, `phrases.py`, 2026-11-16). The plan is
+  complete. `python3 .claude/icelandic/run.py [--level a1]`, `python3 .claude/icelandic/alphabet.py`,
+  `node .claude/icelandic/check-icelandic.js`; a re-run is byte-identical. Norwegian's pipeline adapted, no
+  romanisation, nouns with their gender as a label (Icelandic has no indefinite article) and their four cases in
+  both numbers, verbs by their present "he" form, past and supine. **What is new**: the subtitle list is
+  mis-encoded (đ for ð, ū for þ …) and mapped back before counting (`isl.subs_fold`); Wiktionary's extraction has no
+  Icelandic present tense, so a verb's present and imperative come from **BÍN** (the Database of Icelandic
+  Morphology, CC BY-SA 4.0, credited in every deck's description as its terms ask); a form-of entry claims its
+  spelling even where that spelling is a lemma (`er` is vera's). The plan and every finding are
+  📖 `docs/icelandic-decks-plan.md`. The `LANGS` row is 0.39 million (Ethnologue via Wikipedia, no L2 figure); the hue
+  is measured, `#303696`.
+- `.claude/czech/` — the generator behind the Czech decks (Nov 2026, on request: "Add a Czech language collection";
+  the owner not asked). **Built: A1, `decks/Czech-A1.folio-deck.json`** (1,213 notes / 2,426 cards) **and A2,
+  `decks/Czech-A2.folio-deck.json`** (1,161 notes), **and B1, `decks/Czech-B1.folio-deck.json`** (1,000 notes,
+  assembled: no list exists beyond A2, so a Threshold Level topic inventory plus frequency fill) **and B2,
+  `decks/Czech-B2.folio-deck.json`** (1,200 notes, the same on Vantage's themes) **and C1,
+  `decks/Czech-C1.folio-deck.json`** (1,200 notes, on the CEFR's own description of C1), **and a phrases deck,
+  `decks/Czech-Phrases-and-Expressions.folio-deck.json`** (169 notes in four subdecks — Phrases, Expressions,
+  Idioms, Proverbs — the fourth because Czech Wiktionary tags few senses idiomatic). `python3 .claude/czech/run.py [--level a1|a2|b1|b2|c1|phr]`,
+  `node .claude/czech/check-czech.js`; a re-run is byte-identical. Polish's pipeline adapted. **What is new: an
+  OFFICIAL list** — NPI ČR publishes the permanent-residence exam's whole A1–A2 lexicon (the Soupis lexikálních
+  jednotek) as a search tool, read by `soupis.py`, so A1 and A2 select nothing (the Goethe line); A1 adds 51
+  grammar words the list leaves to its grammar chapters (`ty`, `on`, `můj`), stated in the description. Findings:
+  a Czech conjugation is several table boxes (Polish cut at the second), eleven verbs carry another verb's table,
+  a qualified gender's labels leak onto every sense (`den`), reflexive verbs read their base verb's reflexive
+  senses. The plan and every finding are 📖 `docs/czech-decks-plan.md`. The `LANGS` row is 9.8 / 12 million
+  (Ethnologue via Wikipedia); the hue is measured, `#8F2302` (re-swept at two merges: Navajo took a hue 0.1 from the first sweep's `#3C7675`, Somali 0.4 from the second's `#495A5A`).
+- `.claude/lao/` — the generator behind the Lao decks (Nov 2026, on request: "Add a Lao language collection"; the
+  Thai answers taken, the owner not asked). **Built: the alphabet, `decks/Lao-Alphabet.folio-deck.json`** (79 notes:
+  the 27 consonants, the six ຫ ligatures, 27 vowels, the tone marks and two signs, the three class rules, the digits,
+  every fact from Wikipedia's "Lao script" and "Lao language") **and A1, `decks/Lao-A1.folio-deck.json`** (500 notes /
+  1,000 cards: 352 from a hand-written topic inventory, 148 by frequency). `python3 .claude/lao/run.py`,
+  `python3 .claude/lao/alphabet.py`, `node .claude/lao/check-lao.js`; a re-run is byte-identical. Thai's pipeline
+  re-keyed (the same unspaced script, the same maximal-matching cut). **What is new**: Wiktionary's own Lao
+  romanisation is not one system and breaks on ຍ (ໄດ້ຍິນ "dn"), so the card's romanisation is read off the Vientiane
+  IPA (`lo.romanise`, Paiboon-style letters, each syllable's tone in Chao tone letters); no Lao frequency list could be
+  licensed, so the counts are made from the Lao Wikipedia dump, ONLY over runs the dictionary covers whole (otherwise
+  syllables of unknown words took the counts); Wiktionary holds about 2,400 Lao words and lacks ວ່າ, ຍັງ, ເອົາ, ຢາກ, ຄິດ
+  and more, which are left out, not glossed by hand; Tatoeba has about 230 Lao sentences, so 394 of A1's words have
+  none. **A2 built (2026-11-16)**: `decks/Lao-A2.folio-deck.json`, 750 notes / 1,500 cards (389 inventory, 361
+  frequency; bare "abstract noun of" entries skipped). **B1 built (2026-11-16)**: `decks/Lao-B1.folio-deck.json`,
+  471 notes / 942 cards (358 inventory, 113 frequency, capped at 500), the last level Wiktionary's Lao can fill — no
+  B2 or C1 until it grows.
+  **Phrases deck built (2026-11-16)**: `decks/Lao-Phrases-and-Expressions.folio-deck.json`, 79 notes (5 Wiktionary
+  phrases, 72 Tatoeba sentences romanised word by word from Wiktionary's IPA, 2 proverbs); `python3 .claude/lao/phrases.py`.
+  📖 `docs/lao-decks-plan.md`. The `LANGS` row is 3.7 million L1, 4.5 in all
+  (Ethnologue 27th ed., via Wikipedia's infobox); the hue is measured, `#426A43`.
+- `.claude/navajo/` — the generator behind the Navajo decks (Nov 2026, on request: "Add a Navajo language collection";
+  the owner chose A1–B1 at Hausa's sizes, an alphabet and sounds deck and a phrases deck). **Built: the alphabet,
+  `decks/Navajo-Alphabet.folio-deck.json`** (41 notes: the 36 letters and digraphs of the standard orthography, then
+  vowel length, high tone, falling and rising tones, nasal vowels and the syllabic ń, from Wikipedia's "Navajo
+  phonology" and "Navajo language") **and A1, `decks/Navajo-A1.folio-deck.json`** (500 notes / 1,000 cards: 294 from a
+  hand-written topic inventory, 206 by frequency). `python3 .claude/navajo/run.py`, `python3 .claude/navajo/alphabet.py`,
+  `node .claude/navajo/check-navajo.js`; a re-run is byte-identical. Zulu's pipeline reshaped. **What is new**: the
+  headword is the standard spelling, which already marks tone, nasality and length, so the second line is Wiktionary's
+  IPA; the Navajo Wikipedia is nearly all animal and plant stubs (median 59 words), so a second count is made over
+  Wiktionary's 2,539 usage examples (under other headwords only), the cards are dealt by the geometric mean of the
+  two, and a fill word must be in both; possessed forms Wiktionary files as nouns of their own (`bijáád` beside
+  `ajáád`) are folded into the indefinite a- form; a verb's "I" and "you" forms come from Wiktionary's form-of entries.
+  **A2 built (2026-11-16)**: `decks/Navajo-A2.folio-deck.json`, 579 notes / 1,158 cards (531 inventory, 48
+  frequency), short of 750: the words both corpora count ran out after A1, so A2 is the hand-written inventory.
+  **B1 built (2026-11-16)**: `decks/Navajo-B1.folio-deck.json`, 307 notes / 614 cards, all inventory, short of 1,000;
+  chosen mostly from the Wiktionary entries that carry an IPA line or an example of their own.
+  **Phrases deck built (2026-11-16)**: `decks/Navajo-Phrases-and-Expressions.folio-deck.json`, 145 notes in five
+  subdecks (107 Wiktionary phrases and interjections, 38 Tatoeba sentences); `run.py --level phr`, `phrases.py`.
+  The collection is complete. 📖 `docs/navajo-decks-plan.md`. The `LANGS` row is 170,000 (Wikipedia's infobox, no L2 figure); the hue is measured,
+  `#3C7676`, a turquoise-teal.
+- `.claude/serbian/` — the generator behind the Serbian decks (Nov 2026, on request: "Add a Serbian language
+  collection"; the Ukrainian answers taken, the owner not asked). **Built: the alphabet,
+  `decks/Serbian-Alphabet.folio-deck.json`** (36 notes: the 30 Cyrillic letters with their Latin twins, the four
+  accent marks and the length mark, the syllabic r, from Wikipedia's "Serbian Cyrillic alphabet" and "Serbo-Croatian
+  phonology" at pinned revisions) **and A1, `decks/Serbian-A1.folio-deck.json`** (500 notes / 1,000 cards: 364 from a
+  hand-written topic inventory, 137 by frequency) **and A2, `decks/Serbian-A2.folio-deck.json`** (750 notes / 1,500
+  cards, 2026-11-16, on request: "Add A2"; `--level a2`; the derived imperfectives Wiktionary files as "imperfective
+  form of …" kept as words from A2 on, A1 unchanged) **and B1, `decks/Serbian-B1.folio-deck.json`** (1,000 notes /
+  2,000 cards, 2026-11-16, on request: "Add B1"; `--level b1`) **and B2, `decks/Serbian-B2.folio-deck.json`** (1,500
+  notes / 3,000 cards, 2026-11-16, on request: "Add B2"; `--level b2`; 88 % by frequency, sentences for 805) **and C1,
+  `decks/Serbian-C1.folio-deck.json`** (1,500 notes / 3,000 cards, 2026-11-16, on request: "Add C1"; `--level c1`; 92 %
+  by frequency, sentences for 532) — all five levels — **and the phrases deck,
+  `decks/Serbian-Phrases-and-Expressions.folio-deck.json`** (88: 35 phrases, 37 idioms, 16 proverbs, every candidate
+  Wiktionary's Serbo-Croatian has; `--level phr`, `phrases.py`, 2026-11-16, on request). The set is complete.
+  `python3 .claude/serbian/run.py [--level a1]`,
+  `python3 .claude/serbian/alphabet.py`, `node .claude/serbian/check-serbian.js`; a re-run is byte-identical.
+  Ukrainian's pipeline re-keyed to English Wiktionary's Serbo-Croatian. **What is new**: the card leads with Cyrillic
+  and prints the Latin beneath the headword and every sentence (everything is compared in Latin, `sr.fold`); the
+  headword carries Wiktionary's tonal accent (`ку̏ћа`), stripped BY NAME so ć keeps its acute; Ekavian only — a sense
+  tagged with countries none of which is Serbia, or dialect, is weak, and an Ijekavian lemma's count goes to its
+  Ekavian partner; the present tense's persons are untagged and read in table order. 📖 `docs/serbian-decks-plan.md`.
+  The `LANGS` row is 8.2 million (Ethnologue 28th ed., via Wikipedia's infobox, no L2 figure); the hue is measured,
+  `#1C4C0E`.
 - `.claude/combine-decks.py` — **every deck in `decks/` as ONE importable file, a language per branch**
   (`python3 .claude/combine-decks.py [out.json]` → `decks/All-Languages.folio-deck.json`; Aug 2026, on
   request). The THIRD combiner, and the one that knows nothing about how any deck was built: `dele/
@@ -3453,6 +4592,2705 @@ name a real card, so a typo is an error rather than a silent gap.
 Spanish card's front is the gloss alone, so `por` and `para` both glossing to "for" is one question
 with two right answers. Same rule as Mandarin's: a PAIR gets a `not X` line, a group of three or
 more gets distinguishing glosses instead.
+
+## The Spanish beginner pass (2026-11-16)
+
+On request, after the audit the Japanese and Mandarin decks had been given (`docs/japanese-decks-plan.md`
+§11, `docs/mandarin-review.md` "The beginner pass"): **what does a learner with no Spanish meet, in the order
+the shelf itself recommends** — A1 to C2, then the phrases? Every figure was measured on the seven decks as
+shipped that morning, at the language default of ten new cards a day with both directions together, which
+is five words a day. The rules are in the `.claude/dele/` entry above; this section is the reasoning.
+
+### What the audit found, by what it costs a beginner
+
+1. **The courtesies were missing or years away.** hola, adiós and de nada were cards of no deck. gracias
+   was the second card of B1 (day 198), perdón the twentieth of B2 (day 401), cero in B1 (day 249), and
+   por favor, lo siento, buenos días, buenas tardes, buenas noches and hasta luego were in the phrases
+   deck, which the shelf lists after C2: day 1,597 at the earliest. The inventories of *Nociones* the
+   generator reads list topics; greetings belong to the Plan curricular's *Funciones*, which it never read.
+2. **The preposition a was a card of no deck**, and neither al nor del was shown anywhere, though 398 of
+   A1's 1,478 example sentences use one of the three.
+3. **A1 was dealt by a subtitle frequency list.** Day one was de, que, no, the articles and lo. One to ten
+   ran from note 51 to note 309, the days of the week from 356 to 440, the months from 425 to 466. querer
+   was note 339 and gustar 448, the list counting the infinitive and not quiero or gusta. Over the first
+   fifty notes 42% of the words in a card's example sentences had been met on arrival and 1 sentence of
+   152 could be read whole (74% and 224 of 1,478 over the deck).
+4. **Nothing said how a letter is read.** 169 of A1's 492 headwords contain a letter that does not have
+   its English value (ñ, ll, rr, j, a silent h, c or g before e and i, z, qu, v) and 66 carry a written
+   accent. No deck and no description mentioned either.
+5. **The phrases deck was not where or what its description said.** It is the last deck on the shelf, yet
+   184 of its 400 expressions are spelled entirely with A1's words. Its description gave the level decks'
+   ordering (a subtitle list; it is Tatoeba's count) and said two expressions were kept "because the word
+   list is set by the exam board".
+6. **The reverse card was mostly sound.** A1 asks English → Spanish with every sense (51% of notes have
+   three or more), which is what tells de from desde. Notes with the SAME English and the same part of
+   speech, unhinted: one pair in A1, one in A2, six in B1, one in C2, one in the phrases. Notes that
+   merely share a first gloss and differ after it: 15, 51, 48 and 63 groups at B1 to C2, left alone.
+7. **Gender and number were sound**: every A1 noun but the twelve months and internet carries its article,
+   40 of 55 adjectives are pairs and 14 of the other 15 have a Forms row. **Verbs were sound**: all 93
+   carry the full table, and of the 275 verb forms their examples mark, 45% are present indicative, 26%
+   the infinitive, 12% the preterite, every one a cell of the card's own table. ser / estar and
+   por / para name each other on the front and say when each is used.
+8. **The pace was stated nowhere**: A1 was 99 days and the six levels 4.4 years.
+
+### What was built
+
+- **Card ids pinned** (`spanish-ids.json`), before anything moved. A1's were already not positional (492
+  notes, highest 506, after the folds and inserts of the A1 review); A2 and B1 nearly so; B2, C1, C2 and
+  the phrases were. Checked in a browser: a reader with five cards studied on the old A1 took the Update
+  and kept the same five ids on the same five words.
+- **Thirteen notes for A1** (`insert`, ids 507 to 519): hola, adiós, de nada and a, which nothing carded,
+  and gracias, cero, perdón and six courtesies MOVED from B1, B2 and the phrases (`dropDup` takes them out
+  there; a reader who already holds the old card keeps it). Meanings are the English Wiktionary's (kaikki,
+  read 2026-11-16) or the moved card's own; every sentence is a Tatoeba sentence named by id in the
+  entry's `why`, a Wiktionary usage example, or the moved card's. de gains a Forms row for del.
+- **An order for A1** (`spanish-order.json`): 66 notes by hand — the courtesies, a first exchange, the
+  subject pronouns, eight verbs, the question words, zero to ten, nine function words — then the
+  frequency order with each closed set together (the numbers above ten at notes 250–271, the ordinals,
+  the days at 401–407, the months at 464–475, the seasons, the compass points, left and right) and
+  look-alikes forty notes apart. hola is day one; the courtesies take three days.
+- **The phrases tiered by reading level**: 191 / 74 / 62 / 35 / 7 / 6 by the lowest level that spells them,
+  19 that use a word no level cards last. The description says so and says the deck can begin beside A1.
+- **`Spanish — Sounds and spelling`** (27 notes, one card each): the five vowels, sixteen consonant
+  letters and digraphs, and six rules (stress, the written accent, the pairs it tells apart, the question
+  words, ¿ and ¡). Every context, IPA value, English comparison and rule is quoted from Wikipedia,
+  "Spanish orthography", revision 1385920118; every example word is an A1 card with its speaker.
+- **Ten reverse-card hints** for the pairs under 6, and **the pace stated** in the A1, phrases and sounds
+  descriptions, since a deck cannot set its own limit.
+
+### What was decided against, and why
+
+- **Running the generator.** `run.py` downloads the live kaikki and Tatoeba exports (1.2 GB) and would
+  have refreshed every gloss and sentence of the level it rebuilt; nothing in this pass needed it.
+- **Re-ordering A2 to C2.** 86% to 92% of a card's example words have been met on arrival there.
+- **A first-words deck.** The words went into A1, the deck a beginner opens first; a separate deck is one
+  more thing to find, and a reader who adds only A1 would have gone on missing them.
+- **Subdecks for the sets.** The app deals subdecks in parallel, a day apart.
+- **Asking the reverse card with the first sense only** (the Japanese fix). It needs a new field on every
+  note of seven decks and a changed template, and here the full list of senses is what tells two
+  prepositions apart; measured, only ten pairs were truly ambiguous.
+- **Shorter example sentences for the first cards.** The order alone moved the first fifty notes from 42%
+  to 45% of words met (1 to 16 sentences whole): the head's own sentences are Tatoeba's, eight words at
+  the median, and replacing them is a content pass of its own.
+- **Rewriting the tense names** (Presente, Pretérito indefinido). They are the Spanish grammar's own.
+- **A grammar deck**, and cards for español, inglés or el euro: no A1 column lists them and nothing here
+  could be quoted for a rule of grammar beyond what the cards already say.
+
+### Limits to know about
+
+- **The Plan curricular's *Funciones* inventory could not be read**: cvc.cervantes.es answered with a
+  maintenance page on 2026-11-16. That the eleven courtesies are A1 material is therefore a judgement
+  here, not a citation, and the A1 description says they are supplied.
+- **The sounds deck quotes one article.** It gives Spain's pronunciation of c and z first, as the article
+  does, and its English comparisons are the article's (one is American: honor). gü has no card, no A1
+  headword showing it. The stressed syllable is not marked on the example words: no source here marks it.
+- **Days and months are still late** (day 81 and day 93): a set stands where its earliest member stood.
+- **The phrases deck has not been read card by card.** Six cards left it corrected; the other 394 are as
+  supplied, and 19 groups share a first gloss.
+
+## The Italian beginner pass (2026-11-16)
+
+On request, the audit the Japanese, Mandarin and Spanish decks had been given: **what does a learner with no
+Italian meet, in the order the shelf itself recommends** — CILS A1 to C2, then the core vocabulary, then the
+phrases? Every figure was measured on the eight decks as shipped that morning, at the language default of
+ten new cards a day with both directions together, which is five words a day. The rules are in the
+`.claude/cils/` entry above and in `.claude/decks/README.md`; this section is the reasoning.
+
+### What the audit found, by what it costs a beginner
+
+1. **The courtesies were missing or years away.** Of ciao, buongiorno, buonasera, arrivederci, grazie,
+   prego, per favore, scusa / scusi, permesso, sì and no, CILS A1 held four: no (note 15), sì (36), grazie
+   (46) and ciao (87, day 18). buongiorno, arrivederci and buonasera were in the core vocabulary, which the
+   shelf lists after C2: days 1,436, 1,444 and 1,452. per favore was in the phrases, day 2,040. prego was
+   carded only as the noun il prego, "prayer" (core, note 9, its three sentences all the verb), scusa only
+   as the noun la scusa (B2), permesso only as the adjective (B1), and buonanotte and scusi nowhere. The
+   generator's own header records that the word list has no greeting.
+2. **Nothing said how a letter is read.** 454 of A1's headwords contain a spelling that does not have its
+   English value (c or g before e and i, ch, gli, gn, sc, qu, z, a silent h) or a doubled consonant, and 41
+   end in a written accent. No deck and no description mentioned any of it.
+3. **A1 was dealt by a subtitle frequency list, and the closed sets were in four decks.** Day one was e,
+   non, che, di and the article. essere was note 34, avere 116, potere 313, dovere 504 and volere 572, the
+   list counting the infinitive and not voglio. Of zero to ten A1 had six (sei at note 25, because the list
+   counts "you are"; dieci at 275); quattro, nove and zero were in B1, sette and otto in A2, undici in the
+   core, and diciassette and diciannove in no deck. Of the days A1 had domenica alone (note 530), the other
+   six being in A2. The months were A1's, at notes 665 to 803 (days 133 to 161). voi was the first note of
+   A2. No season was in A1.
+4. **The preposition joined to the article was on no card**: del, alla, nei, sul and the rest (35 forms).
+   706 of A1's 2,816 example sentences (25%) contain one.
+5. **Five A1 cards were not what they said.** sei, the number six, carried three sentences of (tu) sei;
+   grazie three of grazie a, "thanks to"; su was glossed as the adverb over three sentences of the
+   preposition; testo was filed as a verb ("past participle of tessere") over three sentences of the noun;
+   and lui, lei names its own answer on the front of the English → Italian card ("lui — he, him").
+6. **28 adjectives were carded twice**, once as the masculine and once as its own feminine (patetico and
+   patetica, stupendo and stupenda): 25 in C1, 3 in the core. 16 of the masculines carried a reverse-card
+   hint naming the feminine.
+7. **The core vocabulary was not where its description said.** It is the seventh deck on the shelf, reached
+   on day 1,432, and its description said "on its own it is a better first deck than any of them". Measured
+   against the same subtitle list, its first 300 words are about as common as B1's first 300 (median rank
+   2,494 against 2,390) and 424 of its words are among the 5,000 commonest forms; 60% of its first 25
+   cards are ranked by another word's count, as it also says. It shares one headword with the six bands
+   (una): it is their remainder by construction, so nothing is carded twice between them.
+8. **The phrases deck was not what its subtitle said** ("1376 words"), and it is the last deck on the
+   shelf while 584 of its expressions were spelled entirely with A1's words (658 once A1's prepositions
+   show their forms). The A1-readable ones stood at a median position of 502.
+9. **The reverse card was otherwise sound.** No two notes of a deck share an English field: the generator
+   hints same-gloss pairs (2, 2, 0, 0, 37, 4, 39 and 89 notes hinted, A1 to the phrases) and the gender in
+   the part-of-speech line separates il giorno from la giornata. A1 asks English → Italian with every
+   sense (2.8 on average; 63% of notes have three or more).
+10. **Gender and number were sound.** 384 of A1's 385 nouns carry their article, 362 a plural with its own
+    article (the others are the twelve months and invariable nouns in -tà), all seven lo nouns show gli,
+    l'uomo shows gli uomini, and 164 of 168 adjectives show the feminine and both plurals.
+11. **Verbs were mostly sound.** 228 A1 verbs carry the full table (forme base with the auxiliary, presente,
+    imperfetto, futuro, condizionale, congiuntivo presente, passato prossimo agreeing where the auxiliary
+    is essere, imperativo). Of the 681 verb forms their sentences mark, 56% are the infinitive, participle
+    or gerund, 33% the presente, and **36 (5%) are passato remoto, a tense no table shows** (36 of 630 in
+    A2). No reflexive verb is carded before C1 (42 there, 17 in the core). Nothing says when essere and
+    when stare; tu against Lei is on the lui, lei card and nowhere else.
+12. **Example sentences are eight words at the median** (fifteen at most) at every level. In the order the
+    cards arrived, 42% of the words in a card's sentences had been met over A1's first fifty notes and
+    none of the 152 sentences could be read whole; 84% to 91% from A2 to the core.
+13. **The pace was stated nowhere**: A1 was 192 days, the six bands 1,432 days and the eight decks 6.3 years.
+    At 957 words A1 is about twice DELE A1.
+14. **C2 holds 417 notes against C1's 2,809** because the third party's bands were published at 429 and
+    2,842 words: see the `.claude/cils/` entry. **And the generator can no longer rebuild a band as it
+    is**: the list's pages have grown since (A1 is 1,074 words today), and `parse_cils.py` stops on that.
+
+### What was built
+
+- **Note ids pinned** (`italian-ids.json`, 11,569 rows), before anything moved. CILS A1, A2 and the core
+  were already not positional, after the paradigm folds. Checked in a browser with the decks as shipped:
+  a reader with ten A1 notes and five A2 notes studied in BOTH directions took the Update and kept the
+  same ids on the same words with both schedules, the twelve notes A2 lost staying on the device ("12
+  cards dropped from the list (kept here, with their progress)").
+- **An Italian record beside the paradigm one** (`italian-fixes.json`, applied by `italian-fix.js` after
+  `paradigm-fix.js`). The paradigm record is shared with the French and Portuguese decks and only folds
+  forms into one card; extending it with inserts, an order and a pin would have put two other languages
+  under rules nobody has measured for them. **The pass edits neither `paradigm-fix.js` nor
+  `paradigm-fixes.json`** (a French pass was running beside it): everything Italian is in the Italian
+  record, including the drop of a form that another card teaches (`dropForm`, the same check as the
+  paradigm record's `drop`).
+- **47 notes for A1** (ids 962 to 1008). Five that nothing carded — buonanotte, prego, scusa and scusi,
+  diciassette, diciannove — with meanings from the English Wiktionary (kaikki.org, read 2026-11-16) and
+  sentences from Tatoeba, each named by id. 42 MOVED, byte for byte, from the core (buongiorno, buonasera,
+  arrivederci, salve and seven numbers), the phrases (per favore, mi chiamo, come stai, va bene), A2 (voi,
+  four numbers, six days, l'estate), B1 (seven numbers, two seasons, permesso) and B2 (four numbers,
+  l'autunno); `dropDup` takes each out of its old deck, its row going to `_retired`. Nine courtesies took
+  one short Tatoeba sentence in place of their first.
+- **An order for A1** (`italian-order.json`): 76 notes by hand — the courtesies, a first exchange with the
+  commonest function words, the subject pronouns, ten verbs, the question words, zero to ten — then the
+  frequency order with the days from note 151 (day 31), the numbers above ten from 251, the months and the
+  seasons from 351, and look-alikes forty apart. ciao is day one; the courtesies take three days.
+- **`Italian — Sounds and spelling`** (23 notes, one card each, card type `itsound`): the five vowels,
+  eleven consonant letters and groups, and seven rules (the silent h, the doubled consonant, the stress
+  and when it is written, the accents). English comparisons are the cells of Wikipedia's Help:IPA/Italian
+  (revision 1385545483), contexts and rules sentences of "Italian orthography" (1385885869) and two of
+  "Italian phonology" (1374139897); every example word is an A1 card with its speaker, and a word chosen
+  by hand carries the English Wiktionary's transcription.
+- **The prepositions show their forms**: di, a, da, in and su each gained a Forms row (Wikipedia, "Italian
+  grammar", revision 1381706588, "Mandatory contractions").
+- **Four of the five cards repaired** (finding 5: sei, grazie, su, testo), **the 28 feminines folded** into
+  their masculine card (`italian-fixes.json`, `dropForm`), and the 16 stale hints taken off.
+- **The phrases tiered by reading level** (658 / 189 / 95 / 48 / 39 / 6 / 129 the core, 208 no deck) and
+  their subtitle corrected. **The core's description says where it sits** (beside A2), in place of the
+  sentence finding 7 quotes.
+- **The pace stated** in the A1, core, phrases and sounds descriptions, and **the counts a description
+  states are recounted** by `italian-fix.js` (they were off by one to eleven in seven decks).
+- **CI**: `italian-fix.js --check` and `build-italian-sounds.js --check`. (`paradigm-fix.js --check` is still
+  not in CI: it gates the French and Portuguese decks too, and was left for whoever owns that record.)
+
+### What was decided against, and why
+
+- **Running the generator.** It cannot run: see finding 14. Had it run, it would have refreshed every
+  meaning and sentence of the band it rebuilt.
+- **Cutting A1 in two, or moving its rarest words up to A2.** Every moved note costs its old id a retired
+  row and leaves a reader who holds the deck with the old card as well; the order already puts the
+  band's bureaucratic words (amministrativo, liquidità) last, and the description says the deck is large
+  and how to finish it sooner.
+- **Re-ordering A2 to C2 and the core.** 84% to 91% of a card's example words have been met on arrival
+  there. The core's head is ordered by borrowed counts, but nothing here has a count to put in their
+  place, and its own description says so.
+- **Moving the core up the shelf.** `build-lang-decks.js` sorts a deck that is not a level last, for every
+  language; the description now says to begin it beside A2.
+- **Subdecks for the sets.** The app deals subdecks in parallel, a day apart.
+- **A grammar deck** (essere and stare, the reflexives, tu and Lei, the passato prossimo with essere), and a
+  passato remoto table. Nothing on the shelf can be quoted for a rule of grammar beyond what the cards
+  show, and a table needs the generator.
+- **Cards for mi dispiace** (not an entry of the English Wiktionary; dispiacere is a B1 card), **gh** in the
+  sounds deck (no A1 headword shows it), and mangiare and bere in A1 (they are the band's A2 and B1 words,
+  not a closed set).
+- **Reverse-card hints.** None was needed: see finding 9.
+
+### Limits to know about
+
+- **The head's sentences are still long.** The order moved the first fifty notes from 0 to 8 sentences
+  readable whole of 152, and from 42% to 38% of words met: a courtesy's sentences use function words that
+  now arrive after it. Only nine cards were given a short sentence.
+- **The A1 cards were not read one by one.** Five faults of the kind in finding 5 were found by looking at
+  the head; a number or a noun whose spelling is also a verb form may carry the wrong sentences elsewhere.
+- **A reader who already holds a higher deck keeps the card that moved** and meets it again in A1.
+- **The sounds deck quotes three articles.** It gives s between vowels as the article does (both sounds),
+  marks no stressed syllable except on the two stress cards, and has no card for gh.
+- **That the courtesies, the numbers, the days and the seasons are A1 material is a judgement here**, not a
+  citation: CILS publishes a syllabus of functions and no word list, and the A1 description says they are
+  supplied.
+- **The paradigm cards still name their forms in the meaning** — the Italian lui, lei ("lui — he, him") and
+  the French and Portuguese ones ("le — him, it") — which shows the answer on the front of the English →
+  Italian card. The card is written by the shared `paradigm-fixes.json`, which this pass does not edit:
+  the repair is one entry there (the meanings without the forms, the forms in the Forms row), for all
+  three languages at once.
+- **`check-cils.js` did not finish**, on `main` or on the branch (the `.claude/cils/` entry says where).
+
+## The German beginner pass (2026-11-16)
+
+On request, the audit the Japanese, Mandarin, Spanish and Italian decks had been given: **what does a
+learner with no German meet, in the order the shelf itself recommends** — A1, B1, B2, C1, C2, then the
+phrases? Every figure was measured on the six decks as shipped that morning, at the language default of
+ten new cards a day with both directions together, which is five words a day. The rules are in the
+`.claude/goethe/` entry above and in `.claude/decks/README.md`; this section is the reasoning.
+
+### What the audit found, by what it costs a beginner
+
+1. **There was no A2, and its words were on no deck.** A1 was 785 words and B1 1,786, and B1's own
+   description says "words already taught by the A1 and A2 lists are not repeated". So dass, wenn, als,
+   wieder, weil, ganz, sicher, genau, etwas, die Tür, die Seite and some 680 more were carded nowhere on
+   the shelf. Measured on B1's 4,820 example sentences: a reader who had finished A1 had met 66.3% of
+   their words and could read 51 whole; with A2's cards as well, 73.4% and 139 (Italian's ladder, the same
+   count: 69.2% of B1 with A1 alone, 75.2% with A1 and A2). In the order the cards arrive, B1 went from
+   83% of words met and 1,313 sentences whole to 89% and 2,163. 2,628 word tokens of B1's sentences are
+   forms only A2 shows (dass 202 times, als 131, wenn 74). And 362 of the 976 phrases used a word no deck
+   spelled; 209 of 965 now.
+2. **The courtesies were late, wrong or last on the shelf.** hallo was note 93 (day 19), bitte 58 (the
+   adverb alone), danke 66, tschüss 338 (day 68), Entschuldigung 226 (the noun alone). ja was note 14 and
+   meant "obviously; certainly; of course"; the word for yes was nowhere. guten Morgen, guten Tag, guten
+   Abend, gute Nacht, auf Wiedersehen and wie geht's were in the phrases deck, which the shelf lists after
+   C2: day 2,315 onwards.
+3. **There was no card for du**, in any deck: A1 had dich and dir. Zero (null) was carded only as the
+   adjective, in B2.
+4. **Ten of A1's commonest cards were not what they said.** ja and aber carried the particle's
+   meanings (aber: "rather; quite; unusually") over sentences of the conjunction; Sie had three sentences
+   of sie; ihr/ihm/ihn was glossed "you; ye" over three sentences of her and their; heißen had three
+   sentences of the adjective heiß; nein two of 'ne and na; für one of vor; best- carried gut's meanings;
+   hallo's first meaning was the dictionary's explanation without the word hello; Entschuldigung marked
+   "Entschuldigungen Sie".
+5. **Nothing said how a letter is read.** 453 of A1's 785 headwords contain a spelling that does not have
+   its English value (ä, ö, ü, ß, ei, ie, eu, ch, sch, an initial sp or st, z, w, v, j, s before a vowel)
+   and 88 end in a b, d or g that is read p, t, k. No deck and no description mentioned any of it.
+6. **A1 was dealt by a subtitle frequency list, and the closed sets were scattered.** Day one was ich, sie,
+   Sie, nicht, es. One to ten ran from note 94 to 387, eleven to nineteen from 476 to 760, the days from
+   459 to 757, the months from 527 to 649, the seasons from 433 to 717, the colours from 48 (weiß, ranked
+   by "I know") to 666. sein was note 40, inside five phrases ranked by its count (an sein, auf sein, aus
+   sein, weg sein, zu sein, 37 to 42). A noun stood beside the word spelled like it (bitte 58, die Bitte
+   59), the list being written without capitals.
+7. **The preposition joined to the article was on no card**: im, ins, am, ans, zum, zur, beim, vom. 209 of
+   A1's 2,337 example sentences (9%) contain one.
+8. **The descriptions' counts were stale, and the pace was stated nowhere.** "Three sentences apiece" was
+   overstated in six decks (A1 777 for 743, B1 1,612 for 1,508, B2 2,389 for 2,193, C1 1,788 for 1,595, C2
+   1,020 for 897, the phrases 569 for 464), and the phrases' subtitle said "976 words". A1 was 157 days,
+   B1 began on day 158, and the six decks were 12,547 notes: 2,510 days, 6.9 years.
+9. **The phrases were not ordered by level.** Their order is how often Tatoeba has them. 276 were spelled
+   entirely with A1's words and forms, at a median position of 276 of 976.
+10. **Gender, case and number were sound.** All 391 of A1's nouns carry the article, 373 a plural (the
+    others are der Hunger, das Obst and the like), 389 a declension table, and every case table on the
+    shelf runs Nominativ, Genitiv, Dativ, Akkusativ. The thirteen n-nouns (der Junge, der Herr, der Student)
+    show des Jungen in that table and not in the Forms row. 68 of 91 adjectives carry a comparative.
+11. **Verbs were sound.** A1's 156 verbs carry the infinitive, the participle, the auxiliary (123 haben,
+    17 sein, 16 either), Präsens, Präteritum, Perfekt and the imperative with its Sie form; a separable verb
+    is split (ich rufe an) and the nine reflexives carry their pronouns. Of the 466 verb forms their
+    sentences mark, 8 are on no table (a zu-infinitive, a present participle, möchte). Nothing explains du
+    against Sie, or when sein and when haben, beyond what the cards show.
+12. **The reverse card was mostly sound.** No two notes of a deck share an English field (the generator's
+    `not X` hints). 55 A1 notes share a first gloss, 6 of them hinted; A1 asks English → German with 2.6
+    senses on average. A meaning names another German word on 2, 6, 21, 25, 21 and 12 cards, A1 to the
+    phrases ("synonym of gerne").
+13. **Example sentences are eight words at the median** (fifteen at most) at every level. Over A1's first
+    fifty notes 44% of a card's sentence words had been met on arrival and 2 of 147 sentences could be
+    read whole; 74% over the whole deck.
+14. **B2, C1 and C2 are frequency bands, not graded lists**, as their descriptions say: the commonest words
+    of a newspaper corpus beyond A1, A2 and B1, cut in three. No headword of any deck is also a card of a
+    lower one. Against the subtitle list, the median rank of a deck's first 300 words is 356 (A1), 1,367
+    (B1), 3,003 (B2), 15,089 (C1) and 30,962 (C2); 649 of B2's 3,000 are among the 5,000 commonest forms.
+
+### What was built
+
+- **Note ids pinned** (`german-ids.json`, 13,264 rows with the sounds deck), before anything moved: every
+  German deck was numbered by position. Checked in a browser with the decks as shipped: a reader holding
+  the old A1, B1 and phrases with 21 notes studied in BOTH directions took the three Updates and kept the
+  same 42 ids on the same words with their schedules ("12 new cards"; "5 cards dropped from the list
+  (kept here, with their progress)"; "11 cards dropped…"), the seven dropped notes among them staying on
+  the device.
+- **Goethe A2, built and committed**: 689 words between A1 and B1, with the generator repaired (the
+  `.claude/goethe/` entry says what was wrong). The rule it was withheld under is kept: its `.gitignore`
+  line is gone. Three of its cards were repaired in the record (meinen, weg, der Schweizer).
+- **A German record** (`german-fixes.json`, applied by `german-fix.js` to every deck of card type
+  `goethe`), with an order (`german-order.json`, `german-order.js`) and the pin. It sits beside
+  `case-order.py`, which runs before it after a rebuild and which it never undoes: the record touches no
+  table.
+- **12 notes for A1** (ids 786 to 797): du and null, which nothing carded (meanings from the English
+  Wiktionary via kaikki.org, sentences from Tatoeba, each named by id), and ten MOVED byte for byte from
+  the phrases deck (guten Morgen, guten Tag, guten Abend, gute Nacht, auf Wiedersehen, wie geht's, es tut
+  mir leid, vielen Dank, ich heiße, wie heißt du), each `dropDup`ped there with its row in `_retired`.
+- **18 A1 cards repaired**: the ten of finding 4 (ihr/ihm/ihn is renamed ihr, its id kept), gut and bitte,
+  and a "with the article" row on in, zu, an, bei, von and auf.
+- **29 duplicates dropped**: 24 from A2 (A1's words spelled another way, gewesen as a form of sein) and 5
+  from B1 that A1 or A2 carries ((ein) paar, die Mail, vorn, raus, wie viel(e)).
+- **An order for A1**: 87 notes by hand — the courtesies, a first exchange, the subject pronouns, ten
+  verbs, the question words, zero to ten, function words — then the frequency order with the days from
+  note 151, the colours from 201, the numbers above ten from 251, the five sein phrases from 301, the
+  months and the seasons from 351, and look-alikes forty apart. hallo is day one, danke and bitte day two,
+  ja and nein day three, du and sein day four.
+- **`German — Sounds and spelling`** (32 notes, one card each, card type `desound`): ten vowel spellings,
+  seventeen consonant letters and groups, five rules. English comparisons are cells of Wikipedia's
+  Help:IPA/Standard German (revision 1376653424), contexts and rules cells and sentences of "German
+  orthography" (1381205306), the two stress rules sentences of "Standard German phonology" (1381175677);
+  every example word is an A1 card with its speaker and the English Wiktionary's transcription.
+- **The phrases tiered by reading level** (281 A1, 136 A2, 192 B1, 100 B2, 38 C1, 9 C2, 209 no deck) and
+  their subtitle corrected; **the pace stated** in the A1, A2, phrases and sounds descriptions; **the
+  counts a description states recounted** on every run.
+- **CI**: `german-fix.js --check` and `build-german-sounds.js --check`.
+
+### What was decided against, and why
+
+- **Re-running the generator for A1 or B1.** A1 cannot be rebuilt byte for byte and its record is keyed to
+  the committed headwords; `--level b1` would overwrite a deck the generator did not make.
+- **Re-ordering A2 to C2.** 86% to 90% of a card's example words have been met on arrival.
+- **Subdecks for the sets.** The app deals subdecks in parallel, a day apart.
+- **A grammar deck** (du and Sie, sein or haben, the cases, word order). Nothing on the shelf can be quoted
+  for a rule of grammar beyond what the cards show.
+- **A genitive row on the n-nouns' Forms.** The declension table shows it; a row needs the generator's
+  table read back, for thirteen cards.
+- **Cards for mich, mir, uns, euch, ihm, ihn, ihnen.** They are in the pronoun table of every pronoun's
+  card; du was the one subject pronoun missing.
+- **Repairing the glosses that name another German word** above A1 (finding 12), and **reading every card
+  of A2 to C2**: 85 cards, each wanting its own Wiktionary entry read.
+- **`case-order.py --check` in CI**: it is Python, and the workflow's deck checks are Node steps.
+
+### Limits to know about
+
+- **The head's sentences are still long**: over the first fifty notes 45% of words met and 7 of 149
+  sentences whole, against 44% and 2. Only the repaired cards were given short sentences.
+- **A1 was not read card by card.** The first sixty cards and the head were; a noun or number whose
+  spelling is also another word's form may carry the wrong sentences elsewhere (heißen did).
+- **A2 was not read card by card either**: 24 of its cards have no sentence, and three wrong meanings were
+  found by searching for telltale glosses.
+- **A reader who already holds the phrases deck keeps the ten cards that moved** and meets them again in A1.
+- **That the courtesies, du and null are A1 material is a judgement here**, not a citation; the A1
+  description says the twelve are not the exam board's.
+- **The sounds deck quotes three articles**: it has no card for the plain vowels, gives a final -ig as
+  the article does (ç, or k in the south), and marks stress only through a word's transcription.
+- **`check-goethe.js` does not finish**, on `main` or on the branch: it imports through the Studio and
+  waits for a `.studio-deck` row that the page no longer shows within four minutes.
+- **The whole shelf is now 13,232 notes: 2,647 days at the default pace, 7.3 years.**
+
+## The Portuguese beginner pass (2026-11-16)
+
+On request, the audit the Japanese, Mandarin, Spanish and Italian decks had been given: **what does a learner
+with no Portuguese meet, in the order the shelf itself recommends** — CAPLE A1 to C2, then the phrases? Every
+figure was measured on the seven decks as shipped that morning, at the language default of ten new cards a day
+with both directions together, which is five words a day. The rules are in the `.claude/caple/` entry above
+and in `.claude/decks/README.md`, "The Portuguese decks"; this section is the reasoning.
+
+### What the audit found, by what it costs a beginner
+
+1. **The courtesies and the commonest words were missing or years away.** A1 held no greeting. olá and
+   obrigado were the ninth and tenth cards of B2 (day 400), sim the FIRST card of B2 (day 398, glossed
+   "indeed"), quem and qual beside them, obrigada the second card of C2 (day 878, its three sentences the
+   participle "obliged"); bom dia, boa tarde, boa noite, por favor, de nada, com licença and até logo were
+   in the phrases, which the shelf lists after C2 (day 1,018 at the earliest). **e, que, the article o / a
+   and the preposition a were cards of no deck**, nor was adeus. The A1 description said the Referencial's
+   Funções "supply the greetings, the courtesy formulas and the closed classes": the generator's cascade
+   treated them as scaffolding, and B2 and C2, which are filled by frequency, picked up what was left.
+2. **51 cards taught a minor sense as the word's meaning, 7 of them in A1.** `build_deck.py`'s `sense_rank`
+   scores a sense tagged Portugal below zero (the rule that keeps o comboio a train) and the card keeps
+   only the best-ranked senses, so a word with an ordinary untagged meaning and a regional extra showed the
+   extra alone: o tio "a posh, usually snobby, person", a carta "driver's license", saber "to taste of",
+   a mala "handbag", o casal "village; hamlet", gordo "of milk; whole" (A1); o pacote "ass", o chapéu "chip
+   (a goal…)", o sítio "website" (A2); a ponte "long weekend", a pega "whore", o túnel "nutmeg" (B1); o
+   bacalhau "handshake; vagina", o prego (B2). Counted against the English Wiktionary's own entries
+   (kaikki.org, every headword of the six levels): 7, 10, 16, 9, 8 and 1.
+3. **A further two dozen A1 cards were not what they said.** Read one by one against Wiktionary: o rádio
+   "radium", a água "a combination of water and other substance(s)", correr "to run (a program)", quanto
+   the preposition "as", tu "second-person singular prepositional pronoun" (a sense tagged Brazil), nos
+   glossed "we", lhe, vos and me by their grammatical descriptions, daí by its two Brazil-tagged senses,
+   a rapariga carrying the Brazilian derogatory sense, dezasseis and dezassete glossed "European Portuguese
+   standard spelling of dezesseis"; five cards filed as another word over three sentences of the word meant
+   (animal the adjective, computador "computing", tamanho "very large", o forte "fortress", quarto "fourth"
+   over the bedroom, a cima "summit" over em cima de); and five cards that were only a form of another (o
+   anos beside o ano, a essa "catafalque" beside esse / essa, a senhora, a menina, nossa "oh my God!", a
+   sense tagged Brazil, beside nosso).
+4. **Nothing said how a letter is read**, and European Portuguese is the Romance language furthest from its
+   spelling: 195 of A1's 491 headwords contain a spelling that has not its English value (ã, ão, a nasal
+   -m, lh, nh, ç, ch, x, rr, j, s between vowels, c or g before e and i, qu, a silent h), 49 carry a written
+   accent, and 199 end in the -e or -o that is not the full vowel.
+5. **A1 was dealt by a subtitle frequency list, and the closed sets were in four decks.** Day one was não,
+   de, um / uma, para and eu. ser was note 22, estar 61, poder 135, haver 208, querer 209, chamar-se 230,
+   the list counting the infinitive and not quero. Zero to ten ran from note 3 to 423 and eleven to
+   nineteen from 460 to 487; thirty to ninety were in B2 (days 449 to 542), cem in A2. Of the days A1 had
+   sábado and domingo, B2 terça-feira, and the other four no deck; abril was the only month carded (B2); A1
+   had verão alone of the seasons, B1 inverno. Over A1's first fifty notes 41% of the words in a card's
+   example sentences had been met on arrival and 1 of 148 sentences could be read whole (65% and 61 of
+   1,448 over the deck), chiefly because e, que, o and a were never met at all.
+6. **Brazilian sentences on a European deck.** `examples.py` rejects a sentence for a Brazilian word or the
+   gerund progressive, and says what it cannot fix. Not caught: the pronoun BEFORE the verb where Portugal
+   puts it after (Eu me lembro, Ela se despiu, vamos nos atrasar) on about 3% of the sentences of every
+   deck (45 on A1, 37 on A2, counted by a strict pattern and read), on the very cards whose tables teach
+   chamo-me: all three sentences of apresentar-se and both of despir-se; and Brazilian spellings matched as
+   forms — two of dezasseis's three sentences spell it dezesseis, all three of dezassete and of dezanove
+   the Brazilian way, o facto bolds fato, não bolds num, para bolds pra, estar bolds tão. 35% of A1's
+   sentences carry a positively European marker (tu forms, the pronoun after the verb, estar a + infinitive),
+   11% to 8% from B1 up.
+7. **The contractions were on four paradigm cards and no preposition.** 420 of A1's 1,448 sentences (29%)
+   use do, da, no, na, ao, à, pelo, num or one of the rest; de, em and por carried no Forms row.
+8. **Gender and number were sound, with one gap.** All 214 A1 nouns carry their article and 209 a plural
+   (os pães, os papéis, os meses are shown); 30 of 47 adjectives are pairs with both plurals. The 17 with one
+   form for both genders showed no plural, and they are the ones whose plural is not an added -s: difícil →
+   difíceis, azul → azuis, jovem → jovens.
+9. **Verbs were sound.** 132 A1 verbs carry the full table (six indicative tenses, three of the conjuntivo,
+   both imperatives, the personal infinitive, você on the third-person rows; the European falámos). Of the
+   390 verb forms their sentences mark, 28% are the infinitive, 25% the present, 17% the pretérito perfeito,
+   and every one is a cell of the card's table. Nothing told ser from estar, said that Portugal says estar a
+   + infinitive, or when tu, você and o senhor are used. The eleven reflexives stand beside their base verb
+   with the same part-of-speech label, so lembrar-se and lembrar both asked "to remember".
+10. **The reverse card was otherwise sound.** No two notes of a deck share an English field; the generator
+    hints same-gloss pairs (2, 1, 2, 4, 10, 2 and 155 notes, A1 to the phrases). A1 asks English →
+    Portuguese with every sense (1.9 on average, 25% of notes have three or more). The paradigm cards name
+    their own answer on that front (ele, ela: "ele — he, it"), as the Italian pass found.
+11. **The phrases deck.** Its two subdecks are what its description says (1,127 expressions, 215 proverbs,
+    each by Tatoeba's count, 715 uncounted and alphabetical), but it is the last deck on the shelf while 157
+    expressions and 9 proverbs were spelled entirely with A1's words; the app lists the two subdecks as two
+    decks and deals them side by side, so a beginner who adds the deck is dealt o tempo voa and errar é
+    humano beside não sei. Eight entries are not Portuguese or not European (buenas tardes, et al., cui bono,
+    allahu akbar, coming out, mas, né).
+12. **The counts were stale and the pace was stated nowhere.** A1's subtitle said 500 words over 491 notes
+    and its description "497 of the 491 words"; B1 and C1 said 1,000 over 998 and 999; every "together come
+    to" was the sum of the targets (5,100 for 5,086). A1 was 99 days, the six levels 1,018 days and the
+    seven decks 3.5 years.
+13. **C1 and C2 together (1,699) are smaller than B2 (1,400 + margin) by measurement, not by choice**: a
+    level's pool is the Referencial's inventory less every word a lower deck teaches, and `caple_level.py`
+    records the pools as 1,491 for B2, 1,054 for C1 and 741 for C2 — the upper levels describe what a speaker
+    does with words the lower ones already gave. `select.py` refuses a level short of its target.
+
+### What was built
+
+- **Note ids pinned** (`portuguese-ids.json`, 6,428 rows seeded before anything moved; A1 and A2 were
+  already not positional after the paradigm folds). Checked two ways. From the files, all seven decks
+  against `main`: of 6,428 old ids 6,389 name the same word, 6 a recorded rename (animal → o animal), 33 are
+  retired and none is reused; 6,217 notes are byte-identical in every field and the other 178 each have an
+  entry in the record. In a browser: a reader holding the old A1 and B2 with sixteen notes scheduled in
+  BOTH directions pressed Update on each and kept all 32 schedules on the same words, the notes the decks
+  lost (a senhora, o anos, nossa; olá, obrigado, sim and terça-feira in B2) staying on the device.
+- **A Portuguese record beside the paradigm one** (`portuguese-fixes.json`, applied by `portuguese-fix.js`
+  after `paradigm-fix.js`, which this pass does not edit): `italian-fix.js`'s model with two additions,
+  `exDrop` / `exAdd` for single sentences. It recounts every figure a description states.
+- **48 notes for A1** (ids 501 to 548). 26 MOVED, byte for byte, from B2 (olá, obrigado, sim, quem, qual,
+  terça-feira, abril, thirty to ninety), C2 (obrigada), A2 (cem), B1 (inverno) and the phrases (bom dia,
+  boa tarde, boa noite, por favor, de nada, com licença, até logo, tudo bem, muito prazer), each taken out of
+  its old deck by `dropDup`; 22 NEW (adeus, e, o / a, a, que, four days, eleven months, primavera, outono),
+  with meanings from the English Wiktionary and three Tatoeba sentences each, named by id. Every added
+  sentence says how it was judged: it carries a marker Portugal uses and Brazil does not (named: a tu form,
+  the pronoun after the verb, estar a + infinitive, o meu, a European spelling), or it is neutral — no word,
+  spelling or construction in it differs between the two. Tatoeba records no variety, so none is claimed to
+  have been written in Portugal.
+- **The meanings repaired, from Wiktionary**: the 7 Portugal-only cards of A1 and 31 of the 44 above it
+  (the ordinary sense put before the card's own; 13 left where the tagged sense IS the word's ordinary
+  meaning in Portugal, a camioneta "bus"), and the cards under 3 — five dropped as forms (`dropForm`), six
+  renamed in place to the word their sentences were of, the pronouns glossed, ser and estar given the
+  dictionary's own statement of the difference and estar the European progressive, tu and você their
+  register, the eleven reflexives the generator's own label "verb, reflexive".
+- **82 sentences taken off A1 and A2** (45 and 37: the pronoun before the verb, a Brazilian spelling, a
+  bolded word that is not the headword), replaced where the card would have been left bare or the fault was
+  the card's point (dezasseis, dezassete, catorze, apresentar-se, despir-se). dezanove has none left:
+  Tatoeba's one European sentence is twenty words.
+- **The contractions on the prepositions** (de, em, a, por: each form is its own Wiktionary entry,
+  "contraction of de + o"; com: comigo, contigo, consigo, connosco) and **the plural on the 15 one-form
+  adjectives**.
+- **An order for A1** (`portuguese-order.json`): 79 notes by hand — the courtesies, a first exchange with
+  the commonest function words, the subject pronouns, ten verbs, the question words, zero to ten — then the
+  frequency order with the days from note 121 (day 25), the numbers above ten from 201, the months and the
+  seasons from 301, and look-alikes forty apart. olá is day one; the courtesies take four days. Over the
+  first fifty notes 12 of 139 sentences can now be read whole (45% of words met); over the deck 204 of 1,510
+  (74%).
+- **`Portuguese — Sounds and spelling`** (26 notes, one card each, card type `ptsound`, first on the shelf):
+  the unstressed endings, ou and ei, the nasals, fifteen consonant letters and digraphs, six rules (the
+  stress and when it is written, the acute and the circumflex, the grave, falamos / falámos). English
+  comparisons are the cells of Wikipedia's Help:IPA/Portuguese (revision 1385653387, the EP half), sounds,
+  contexts and rules the cells, notes and sentences of "Portuguese orthography" (1378741311); every example
+  word is an A1 card with its speaker and the transcription Wiktionary gives it under the label Portugal
+  (459 of A1's words have one).
+- **The phrases tiered by reading level inside each subdeck** (Expressions 253 / 195 / 105 / 95 / 29 / 31
+  and 409 no level; Proverbs 28 with A1's words), the description saying that the Expressions can begin
+  beside A1 and the Proverbs are better left until B1.
+- **The pace stated** in the A1, phrases and sounds descriptions, and the counts recounted in all seven.
+- **CI**: `portuguese-fix.js --check` and `build-portuguese-sounds.js --check`.
+
+### What was decided against, and why
+
+- **Running the generator.** `run.py` fetches live sources: the kaikki dump was regenerated on 2026-10-30
+  (610 MB) and Tatoeba's export on 2026-11-14, so a rebuild refreshes every meaning and sentence of the
+  level it builds. The Referencial page still answers (2.9 MB), but `parse_referencial.py` records no hash
+  or count of what it read, so whether it reads the page as it did cannot be told without running it.
+  Nothing here needed it. The fault under 2 is one rule in `build_deck.py` (`sense_rank`: keep the first
+  untagged sense beside a Portugal-tagged one) and is listed, not made: a rule change needs all six levels
+  rebuilt and compared.
+- **Folding the phrases' two subdecks into one list.** The app shows them as two decks of the language
+  (`build-lang-decks.js`) and `check-caple.js` holds the deck to them; a reader who holds the deck would see
+  their cards change subdeck. The tiers and the description do the work.
+- **Re-ordering A2 to C2.** 77% to 88% of a card's example words have been met on arrival there.
+- **Cards for desculpe, até amanhã, tchau and bem-vindo.** desculpe is not an entry of the English
+  Wiktionary as an interjection: the verb desculpar stands among the courtesies with Desculpe! as its first
+  sentence. até amanhã has no entry. tchau has one with no regional label, and whether a Lisbon learner
+  should be taught that spelling could not be settled from the sources here.
+- **Removing vulgar senses** a card already showed (a pega, o pacote, o bacalhau): they are now second or
+  third, after the ordinary meaning.
+- **A grammar deck** (the personal infinitive, the position of the pronoun, tu / você / o senhor). The verb
+  tables show the first two; what could be quoted went onto the cards (ser, estar, você, o senhor).
+- **Reverse-card hints**, a first-words deck, and subdecks for the sets: as in the Spanish and Italian passes.
+
+### Limits to know about
+
+- **The A1 cards were read one by one against Wiktionary; A2 to C2 were not.** Above A1 only the
+  Portugal-only fault was counted and repaired. A card filed as the wrong word (finding 3) may stand there.
+- **Brazilian sentences were taken off A1 and A2 only**: B1 to the phrases keep about 3% with the pronoun
+  before the verb (about 95, 91, 42, 21 and 34 by a looser pattern).
+- **The paradigm cards still name their forms in the meaning** (ele, ela: "ele — he, it"; eles, elas;
+  algum, alguma), which shows the answer on the front of the English → Portuguese card. The repair is one
+  entry each in the shared `paradigm-fixes.json` (the meanings without the forms, the forms in the Forms
+  row), which this pass does not edit.
+- **A reader who already holds a higher deck keeps the card that moved** and meets it again in A1.
+- **That the courtesies, the numbers, the days, the months and the seasons are A1 material is a judgement
+  here**; the A1 description says they were added.
+- **A month carries an article** (o janeiro), as the generator writes every noun and as B2's o abril did.
+- **The sounds deck quotes two pages.** It has no row for õe or gu (no A1 headword shows them), takes its
+  English comparisons as the page gives them (one is General American: atom), and its speaker is the
+  device's pt-PT voice.
+- **`check-caple.js`'s browser half does not finish**, on `main` or on the branch: it imports the deck
+  through `#studio` and waits for an element that no longer appears. Its file half passes on all seven
+  decks; one probe was updated (por favor is now A1's).
+
+## The Indonesian beginner pass (2026-11-19)
+
+On request, the audit the Japanese, Mandarin, Spanish, Italian, German and Portuguese decks had been given:
+**what does a learner with no Indonesian meet, in the order the shelf itself recommends** — UKBI 1 to UKBI
+7, then the phrases? Every figure was measured on the eight decks as shipped that morning, at the language
+default of ten new cards a day with both directions together, which is five words a day. The rules are in
+the `.claude/ukbi/` entry above and in `.claude/decks/README.md`; this section is the reasoning.
+
+### What the audit found, by what it costs a beginner
+
+1. **The courtesies were weeks in, and UKBI 1 was dealt by a subtitle frequency list.** Day one was aku,
+   yang, tidak, ini, itu. halo was note 238 (day 48), terima kasih 275 (day 55), sama-sama 430 (day 86),
+   apa kabar 436 (day 88), selamat pagi 441 (day 89), selamat sore 492 (day 99); maaf 101 (day 21), tolong
+   159, permisi 313. All of them WERE carded, two-word phrases included (19 of the 500 headwords were
+   phrases). Three were not in UKBI 1 at all: selamat jalan and selamat makan stood in the phrases deck,
+   last on the shelf (notes 66 and 67, day 1,964), and tidak apa-apa in UKBI 3 (note 383, day 327). The
+   English Wiktionary has no entry for nama saya or siapa nama Anda, so neither was a card anywhere.
+2. **The closed sets were scattered.** nol to sepuluh ran from note 56 (satu) to 474 (nol), sebelas was 495;
+   the days of the week 463 to 500; the months 461 to 493; the colours 349 to 471. The pronouns: aku 1, dia
+   7, kita 11, mereka 17, Anda 18, saya 21, kami 23, kamu 30, kalian 52, ia 127, beliau 451. The question
+   words: apa 10, bagaimana 44, siapa 61, kenapa 69, mengapa 116, di mana 121, berapa 216, kapan 287, ke
+   mana 292, and dari mana and yang mana in UKBI 2 (notes 382 and 373). aku before saya is a frequency
+   accident (2,051,910 subtitle occurrences), not a teaching choice.
+3. **Nothing said how a letter is read.** Of UKBI 1's 500 headwords 194 contain e, which is /ə/, /e/ or /ɛ/
+   with nothing to mark which; 15 contain c, 53 ng and 10 ngg, 7 ny, 24 end in k, 1 has kh and none sy;
+   255 contain at least one. No deck and no description mentioned any of it, or where the stress falls.
+4. **Twenty-two cards of UKBI 1's head were not what they said, or could not be told apart backwards.** ini opened
+   on "only, just"; bisa on "venom"; dia carried "to fold lontar leaves"; dan a judo rank and a sentence
+   about a man called Dan; tak two nouns; saat a Turkish sentence (Saat masada, "The watch is on the
+   table"); tahu's first sentence was "Give me tofu!"; seperti's three sentences were all of sepertinya;
+   dalam lacked "in" and selamat lacked the adjective that selamat pagi is made with. kamu and Anda had
+   the same English but for a hyphen, and aku and saya the same first line: the dictionary tags them
+   informal, formal, informal and polite, and the cards did not say so. 24 notes shared a first gloss in
+   12 groups, 4 of them hinted (the generator labels only wholly identical English sides); a card asks
+   English → Indonesian with 2.15 senses on average; 17 fronts contained their own answer, 11 of them
+   loanwords that are the same word in English (hotel, bus).
+5. **The affix family was on fewer cards than the description implied.** 67 of 500 cards carried a Forms
+   row. Of the 27 meN- verbs that are headwords, 15 showed their root; of the 11 ber- verbs, none; of the 4
+   ter- words, none; menemukan and terjadi were labelled their own root, and menulis — the description's
+   own example — showed no root. The rows that exist show every change of meN- (me- before l, mem- before
+   b and before a dropped p, men- before c, d, j and a dropped t, meng- before a vowel, h and a dropped k)
+   except meny- before a dropped s, and nothing says it is one prefix. 198 of the 1,430 forms the example
+   sentences mark carry -ku, -mu or -nya, which no card shows or explains. 19 pairs of root and derived
+   word were both cards, a median of 93 notes apart, 4 with the derived word first. Reduplication: four
+   headwords (benar-benar, laki-laki, hati-hati, sama-sama) and eight plural cells (orang-orang),
+   unexplained.
+6. **The grammar a card can show was there and not together.** sudah 27, akan 9, pernah 60, telah 63, masih
+   89, sedang 105, belum 137; tidak 3, bukan 42, jangan 45. orang carries its classifier sense, sebuah was
+   117, buah 375, ekor is UKBI 2. Nothing anywhere explained tidak against bukan, the aspect words, a
+   classifier or -nya.
+7. **kau was on no card and in 163 example sentences** (18 of UKBI 1's): the generator drops a sense the
+   dictionary tags regional. bilang (tagged colloquial) is on none either, in 19 sentences. The colloquial
+   words the deck promises not to teach are rare in its sentences: 10 of UKBI 1's 1,430 (0.7%), and under
+   1% at every level.
+8. **No description said where to start, what the pace is, or how long the shelf is.** UKBI 1 said it was
+   "the lowest of the seven"; no deck said "start here" or named the next. UKBI 1 was 100 days, UKBI 3
+   began on day 251, and the eight decks were 9,978 notes: 1,996 days, 5.5 years.
+9. **Every description overstated its sentences.** "Three apiece for 494" at UKBI 1 was 434; 703 was 636,
+   814 was 771, 779 was 744, 382 was 360, 174 was 163, 28 was 26, and the phrases' 4 was 3 (a pass over the
+   shelf took repeated sentences off the cards after the generator had written the figure). The cards
+   showing a passive were 61, 65, 56, 26 and 3 at levels 2, 3, 4, 6 and 7, for 62, 71, 57, 29 and 4.
+10. **The phrases were not in the order of their level.** Their order is how often two corpora have them,
+    then the alphabet. 37 of the 228 are written only with words and forms UKBI 1 cards show, at median
+    positions 37 of 84, 53 of 111 and 25 of 33; 49 contain a word no deck cards.
+11. **The example sentences are short and mostly readable.** Three words at the median in UKBI 1, rising to
+    eight at UKBI 6. In the order the cards arrive, counting an affixed form as met only if a card shows
+    it, 68% of a sentence's words had been met at UKBI 1, 75% at UKBI 2, 78% at UKBI 3 and 80 to 85% above;
+    over UKBI 1's first fifty notes it was 51%, with 10 of 144 sentences readable whole.
+12. **The levels are cleanly cut.** No headword of any level is a card of a lower one, or a form a lower
+    card shows. By the dictionary's own etymologies 6, 37, 53, 106, 149 and 137 headwords of levels 2 to 7
+    are derived from a lower level's headword. Against the subtitle list the generator uses, the median
+    rank of a level's first 300 words is 169, 595, 1,543, 3,416, 7,190, 14,616 and 33,625. The sizes (500,
+    750, 1,000, 1,500, 2,000, 2,500, 1,500) are 100 to 500 days each; level 7's own description says why it
+    is smaller, in words that read correctly ("a fact about the sources rather than about the predicate").
+13. **The generator cannot reproduce a deck.** With its five sources fetched fresh (178 MB: kaikki 70 MB,
+    Tatoeba 112 MB, the frequency list and Global Voices 2 MB), `run.py --level 1 --no-fetch` into a scratch
+    copy gave the same 500 headwords with 29 in another position, 76 with other sentences, 14 with other
+    meanings and 3 with another Forms row. "Leaves levels 1–5 byte-identical" in the entry above is a
+    sentence about FILE NAMES (only level 6's had a space) with the corpora of that day.
+
+### What was built
+
+- **Note ids pinned** (`indonesian-ids.json`, 9,978 rows, 10,000 with the sounds deck and kau), before
+  anything moved: all eight decks were numbered by position and none had a pin. Checked in a browser with
+  the decks as shipped: a reader holding the old UKBI 1, UKBI 2, UKBI 3 and phrases with 20 notes studied
+  in BOTH directions took the four Updates and kept the same 40 ids on the same words with their schedules
+  ("6 new cards, 68 cards corrected"; "2 cards dropped from the list (kept here, with their progress)";
+  "1 card dropped…"; "2 cards dropped…"), the five dropped notes staying on the device.
+- **An Indonesian record** (`indonesian-fixes.json`, applied by `indonesian-fix.js` to every deck of card
+  type `ukbi`), with an order (`indonesian-order.json`, `indonesian-order.js`) and the pin. Every fix is a
+  hand edit of this kind; nothing was rebuilt and the generator is untouched.
+- **6 notes for UKBI 1** (ids 501 to 506): kau, new (the dictionary's meaning with its own label "poetic,
+  regional", three Tatoeba sentences), and five MOVED byte for byte — tidak apa-apa from UKBI 3, dari mana
+  and yang mana from UKBI 2, selamat jalan and selamat makan from the phrases — each `dropDup`ped where it
+  was, with its row in `_retired`. No headword is carded twice on the shelf.
+- **68 UKBI 1 cards repaired**: the register in brackets as the dictionary tags it on aku, saya, kamu, Anda,
+  kenapa and beliau; a first sense or a homograph put right on ini, dia, dan, bisa, tak, halo, dalam,
+  selamat, permisi, sedang, lagi and silakan (the last two are cuts, said to be); a sentence replaced on
+  aku, dan, sudah, tahu, saat and seperti, and Nama saya Tom and Siapa nama Anda? put on nama; a root, and
+  the affix as the dictionary writes it (meng- -kan, ber-, ter-, ke- -an, -an), on 27 cards whose etymology
+  or head line names one; and the generator's own "not …" label on the 18 notes of nine pairs that share a
+  first meaning (ingin and mau, juga and pun).
+- **An order for UKBI 1**: 105 notes by hand — the courtesies, the parts of the day, I and you in both
+  registers, a first exchange, here and there, the commonest verbs, the aspect words and the negations, the
+  question words, nol to sepuluh, the first function words — then the frequency order, with the numbers
+  above ten from note 151, the days of the week from 201, the colours from 251 and the months from 301,
+  and no derived word before its root. halo and terima kasih are day one, selamat pagi and apa kabar day
+  two, saya, aku, Anda and kamu day five. Over the first fifty notes 57% of sentence words have been met
+  and 27 of 133 sentences can be read whole (51% and 10 of 144).
+- **`Indonesian — Sounds and spelling`** (21 notes, one card each, card type `idsound`): the five vowels,
+  ai and au, nine consonant letters and pairs (c, g, h, k, kh, ng, ny, r, v), and five rules — the stress,
+  di and ke apart or joined, the word written twice, how meng- changes with its root, and -ku, -mu, -nya.
+  English comparisons and notes are cells of Wikipedia's Help:IPA/Indonesian and Malay (revision
+  1334069601); the rules are sentences of "Indonesian orthography" (1384102587), "Malay phonology"
+  (1379837430, the nasal assimilation) and "Indonesian language" (1385665763, the two e's and the stress);
+  every example word is a UKBI 1 card with its speaker and the English Wiktionary's transcription, and the
+  meng- card's pairs are read off the Forms rows of eight UKBI 1 cards.
+- **The phrases dealt by reading level** inside each subdeck (36 of the 226 written with UKBI 1's words
+  first, the 49 with a word on no card last).
+- **A lead on every description**, its figures tokens filled on each run: UKBI 1 says start here, the
+  order, the pace, the shelf's length, and what the cards show of register, negation, aspect and affixes;
+  UKBI 2 to 7 say which level they are, the day they begin and that UKBI 1 is the place to start; the
+  phrases say they are last and how they are ordered. **The counts a description states are recounted on
+  every run**, which corrected the figures of finding 9.
+- **CI**: `indonesian-fix.js --check`, `indonesian-order.js --check` and
+  `build-indonesian-sounds.js --check`. `check-ukbi.js` and `check-phrases.js` were brought up to the
+  decks (their header notes say what changed).
+
+### What was decided against, and why
+
+- **Re-running the generator**, for any level. It cannot reproduce a deck (finding 13), and each level
+  reads the shipped decks below it: a rebuilt UKBI 2 or 3 would now leave out the three words that moved
+  down and fill itself with other words, unpinned.
+- **Re-cutting the levels or their sizes.** The gradient is steady (finding 11 and 12) and a beginner can
+  take the step from 1 to 2 to 3; what was missing was saying how long each is.
+- **Re-ordering UKBI 2 to 7.** 75% to 85% of a card's sentence words have been met on arrival.
+- **Subdecks for the sets.** The app deals subdecks in parallel, a day apart.
+- **A grammar deck.** Nothing on the shelf can be quoted for tidak against bukan, the aspect words or the
+  classifiers beyond what the cards show, so the UKBI 1 description points at the cards and says no more.
+  The two rules of word-building that ARE quoted (meng-, the enclitics) are cards of the sounds deck.
+- **Cards for bilang, engkau, nggak and the other colloquial words.** The deck says it teaches the standard
+  language, and the dictionary tags them colloquial or regional; kau is the one exception, for its 163
+  sentences, with the dictionary's label on the card.
+- **Cards for nama saya and siapa nama Anda.** The dictionary has no entry to take a meaning from; they are
+  the first two sentences of nama's card.
+- **Roots on bertanya, berdiri and mencoba**, whose entries give no etymology, and **on the affixed words
+  of UKBI 2 to 7** (89, 84, 78, 80, 71 and 15 rows as shipped): each wants its own entry read.
+- **Hints above UKBI 1** (31, 24, 52, 55, 105 and 28 notes share a first gloss at levels 2 to 7), and
+  repairing glosses such as berkata's "to be in a state of saying".
+- **Moving more phrasebook lines into UKBI 1** (saya tersesat, panggil polisi, apakah Anda berbicara
+  bahasa Inggris): they need words UKBI 1 does not card, and now stand first in the phrases deck.
+- **Cards for j, y, w and the other letters read as in English**, and for sy and z, which no UKBI 1
+  headword contains.
+
+### Limits to know about
+
+- **UKBI 1 was not read card by card.** The first 75 cards of the old order and the 105 of the head were;
+  a wrong first sense or a foreign sentence may stand elsewhere (saat's did).
+- **A reader who already holds UKBI 2, UKBI 3 or the phrases keeps the five cards that moved** and meets
+  them again in UKBI 1.
+- **That the courtesies and kau are level 1 material is a judgement here**, not a citation; UKBI publishes
+  no word list, and the description says the six are not the generator's.
+- **Register is shown only where the dictionary tags a sense**: ia, dia and tak carry no tag there and none
+  on the card.
+- **The ng card's second row** sets the page's cells for ŋ and ɡ side by side; no source table has a row
+  for ngg. The transcriptions are the English Wiktionary's narrow ones, which mark unreleased stops; three
+  example words have none there (di sini, hati-hati, dirimu).
+- **`check-ukbi.js`, `check-phrases.js` and `check-combined.js` import through the Studio** and are not
+  CI steps; what was run of them, and what was not, is in the pull request.
+- **The whole shelf is now 9,979 notes: 1,998 days at the default pace, 5.5 years.**
+
+## The Arabic beginner pass (2026-11-19)
+
+On request, the audit the Japanese, Mandarin, Spanish, Italian, German and Portuguese decks had been given:
+**what does a learner with no Arabic and no Arabic script meet, in the order the shelf itself recommends** —
+Alphabet, A1, A2, B1, B2, C1, then the phrases? Every figure was measured on the seven decks as shipped that
+morning, at the language default of ten new cards a day with both directions together, which is five words a
+day. The rules are in `docs/arabic-decks-plan.md` §7 and the headers of the scripts in `.claude/arabic/`;
+
+## The French beginner pass (2026-11-16)
+
+On request, the same audit the Spanish decks had been given the day before: **what does a learner with no
+French meet, in the order the shelf itself recommends** — A1 to C2, then the phrases? Every figure was
+measured on the seven decks as shipped that morning, at the language default of ten new cards a day with
+both directions together, which is five words a day. The rules are in the `.claude/delf/` entry above;
+this section is the reasoning.
+
+### What the audit found, by what it costs a beginner
+
+1. **The alphabet deck stopped at the letters, and A1 cannot be read with letters alone.** Its 31 notes
+   were the 28 letters and ء ة ى; its description said the short vowels "are not cards here". Every A1
+   headword is fully vowelled: of the 500, 453 carry a fatḥa, 199 a sukūn, 183 a kasra, 74 a ḍamma, 64 a
+   shadda and 20 a tanwīn (17 ـً, 3 ـٍ); 126 spell a long ā, 53 a long ī, 17 a long ū; 74 write a hamza on
+   a carrier (أ 59, إ 4, ؤ 2, ئ 9) and 3 a madda; 20 carry the article, before a sun letter (السَّبْت) or a moon
+   letter (الْيَوْمَ), 18 begin with a hamzat al-waṣl, 15 hold a lām-alif, 8 a
+   dagger alif, and 312 have one of the six one-sided letters inside the word. None of it had a card.
+   261 headwords contain ع ح خ غ ق or an emphatic.
+2. **Nothing on an alphabet card was sourced** (`alphabet.py`: "hand-written, no sources read"). What it
+   claimed that no page here supports: ض as "the sound Arabic is named for, 'the language of the ḍād'"; ع as
+   "a voiced squeeze of the throat muscles" and ح as "pushed from deep in the throat" (Help:IPA/Arabic says
+   "no equivalent in English" and "hello, but pronounced in the back of the throat"); ص "darkens the vowels
+   beside it"; ه "said even at the end of a word"; ى "a yāʔ that has lost its dots"; ة said t "when a word
+   follows it closely" (the page: only with a case ending or in the construct state); ر "as in Spanish pero"
+   (the page has perro); and every English key word (bed, ten, dog, kite, lamp, moon …), which were not the
+   page's (bee, stop, dash, scape, lease, me).
+3. **The courtesies were scattered through A1 by a subtitle count, or last on the shelf.** السلام عليكم was
+   note 2, but مَرْحَبًا was note 83 (day 17), شُكْرًا 78 (day 16), نَعَمْ 46, آسِف 92, أَهْلًا 240 (day 48) and
+   عَفْوًا 399 (day 80). The replies to good morning and good evening, شكرا جزيلا, إلى اللقاء and تشرفنا were in
+   the phrases deck: day 708 at the earliest. "My name is" and "what is your name?" were cards of no deck;
+   neither are لو سمحت, بخير or تفضل, which the English Wiktionary does not have as entries. من فضلك and
+   كيف حالك gave the form said to a man and no other.
+4. **A1's order after its eleven greetings was the frequency list**: note 12 was أَنَّ "that", then لَا,
+   كَانَ, هٰذَا, فِي. One to ten ran from note 86 to 422 and zero was 475; the days from 352 to 488; the
+   colours from 276 to 448; the eight subject pronouns from 18 to 224; the ten question words from 20 to 203;
+   the twelve commonest verbs lay between 14 and 261 (ate, drank, wrote and read at 181 to 261). **No deck carded a month**, though A1's description lists "time, days and months".
+5. **The example sentences are short and almost all unvowelled, and nothing said so.** Three tokens at the
+   median in A1 and A2, four above; 50 of A1's 1,449 are fully vowelled (3.5%) and 361 carry any mark.
+   Counted the generator's way with the pronoun suffixes also split off: 67.3% of the words in a card's
+   sentences had been met on arrival in A1 (394 sentences whole; 51.5% and 13 of 126 over the first fifty
+   notes); a reader who has finished A1 has met 48.0% of A2's sentence words, and in the order the cards
+   arrive 81% to 87% from A2 to C1. 9% to 13% of tokens are a form of no card of any level (توم 25 times).
+6. **Verbs lacked the imperative; numbers showed nothing.** All 82 A1 verbs carry the past and present of
+   eight persons, and 81 the present stem (so كَتَبَ يَكْتُبُ against جَلَسَ يَجْلِسُ is on the card), the verbal
+   noun and the form I–X. No root, no participle, no jussive or subjunctive, no dual or feminine plural
+   person. Of the 244 verb forms A1's sentences mark, 36 were not on the card: imperatives and jussives
+   (قُمْ, خُذْ, لَا تَنْسَ), verbal nouns with the article, and seven that were another word. The twenty
+   numbers had an empty Forms row; the rule that three to ten take the opposite gender was nowhere.
+7. **Ten A1 sentences were wrong or unsuited.** Under أَنَّ: an insult, a sentence of أَنْ and one of
+   كَأَنَّ. A suicide, an insult and a sexual line on three more cards. نَسِيَ "to forget" showed tennis
+   (التنس), صَارَ victory (النصر), بَاعَ "he followed" (تَبِعَ).
+8. **Six romanisations disagreed with their card.** The scheme itself is one scheme (Wiktionary's) in the
+   alphabet and all six word decks: 55 of 3,664 Roman fields differ from what the pipeline's own rules give
+   for the printed vowels, and 49 of those are a loanword's o or e (dōlār) or a hyphen. The six: three
+   greetings romanised at a pause (ṣabāḥ al-ḵayr) under a headword printed with its endings (صَبَاحُ
+   الْخَيْرِ); kayfa ḥāluka? with the entry's question mark; دَجَاج reading "basilectal" and وِلَادَة قَيْصَرِيَّة
+   "t". Single words are printed and romanised at a pause throughout; only the greetings carry endings.
+9. **"A re-run is byte-identical" was not true of a fresh fetch.** Rebuilt on 2026-11-19 from 936 MB of
+   newly fetched sources, five decks reproduced and A2 (two cards) and B1 (one) did not: Tatoeba's weekly
+   export had gained three sentences.
+10. **Every id was positional and nothing was pinned**, in all seven decks.
+11. **The phrases were ordered by a count that is mostly zero.** Their order was how many Tatoeba sentences
+    contain the expression; 138 of the 164 have none, so most of each subdeck was alphabetical. 20 are
+    spelled with A1's words and forms alone. No expression is carded twice between a level and the
+    phrases: 14 phrases name God, three A1 cards and one A2 card do, and none is the same formula.
+12. **The reverse card was sound.** No two notes of a deck share an English field; 17 groups (36 notes) in
+    A1 share a first gloss and every one is told apart in brackets ("this (masculine)", "uncle (father's
+    brother)"); A1 asks with 1.09 senses on average; no English field names its own answer (five across the
+    shelf name ANOTHER Arabic word).
+13. **Gender and number were mostly sound**: 226 of A1's 247 nouns show a gender and 196 a plural (the
+    others are mass nouns and names of days); 59 of 61 adjectives a feminine, 57 a plural, 39 an elative.
+    No card shows a dual or a definite form, and neither the feminine-singular agreement of non-human
+    plurals nor the construct state is explained anywhere.
+14. **The levels are what their descriptions say**, a written inventory dealt by subtitle count. No
+    headword is a card of a lower deck; 15, 25, 40 and 15 (A2 to C1) are the same letters as a lower
+    headword and a different word (عَلِمَ, عَلَّمَ), and 43, 102, 148 and 100 stand in a lower word's Wiktionary
+    table as its verbal noun or participle — derived words, not duplicates. The median subtitle rank of a
+    level's first 300 words is 443, 1,249, 3,598, 7,051 and 17,809. The steps are 500, 600, 800, 900, 700,
+    and C1 does end the shelf: 430 of its 700 cards have no sentence. No dialect word was found: the
+    inventories are written MSA and the subtitle list only orders them.
+15. **The pace was stated nowhere**: the alphabet 7 days, A1 100, B1 reached on day 228, the shelf 721.
+
+### What was built
+
+- **Note ids pinned** (`arabic-ids.json`, 3,695 rows seeded; 3,744 now, and 5 retired), before anything
+  moved, and APPLIED. Checked in a browser with the decks as shipped: a reader holding the old Alphabet, A1
+  and phrases with 20 notes studied in BOTH directions took the three Updates ("23 new cards · 31 cards
+  corrected"; "19 new cards · 106 cards corrected"; "5 cards dropped from the list (kept here, with their
+  progress)"); all 695 old note ids carry the same letter or word, all 40 schedules are untouched, and the
+  five notes the phrases lost are still on the device.
+- **The corpus pinned** (`examples.TATOEBA_MAX`): no Arabic sentence above id 14111746 is read, and all seven
+  decks rebuild byte for byte from a fresh fetch. Proved again after every generator change: the generator,
+  then `arabic-fix.js` and `build-arabic-alphabet.js`, leave `git status` clean.
+- **Generator fixes** (they belong to every level and every level reproduces): the imperative as a third
+  block of all 778 verb tables; three to ten show both genders (Wiktionary's "masculine" beside the
+  headword); nine pronouns show their suffix (أَنَا: ـِي، ـنِي); من فضلك and كيف حالك show the form said to a
+  woman (Wiktionary's second headword); the six romanisations, by `ar.translit`; ten refusals, which the
+  generator replaced with its next sentence.
+- **An Arabic record** (`arabic-fixes.json`, `arabic-fix.js`, by card type `arabic`): 31 inserts, 5 drops,
+  the descriptions. **A1 gains 19 notes** (ids 501–519): five MOVED byte for byte from the phrases (the two
+  replies, شكرا جزيلا, إلى اللقاء, تشرفنا; `dropDup` there, their rows in `_retired`), اِسْمِي and مَا اسْمُكَ
+  (Wiktionary's phrase entries, sentences from Tatoeba by id), and the twelve months in the names used in
+  Egypt, Sudan and Yemen. **A2 gains the twelve used in Iraq and the Levant** (601–612; Tatoeba has a
+  sentence for four). A new card is a record and not an inventory line because an A1 line competes in every
+  level above it: `مارس` would have split B1's مَارَسَ and taken its sentences.
+- **An order for A1** (`arabic-order.js`): 79 notes by hand, named by pinned number — greetings and replies,
+  thanks, please, sorry, yes and no, a first exchange of names, the pronouns, this and that, the question
+  words, seven little words, twelve verbs, zero to ten — then the frequency order with the numbers above
+  ten, the days after يَوْم, the months after شَهْر and the colours each together, and look-alikes forty
+  apart. مَرْحَبًا is day one, شُكْرًا day two, please, sorry and yes day three, "my name is" day five; أَنَّ is
+  note 80.
+- **The alphabet deck rebuilt from quotations** (`alphabet_table.py`, `build-arabic-alphabet.js`): 54 notes,
+  101 cards — the 31 letters (each keeps its id), 16 signs (two cards each) and 7 rules (one card each, card
+  type `ar-rule`). Every sound is the IPA value and "English approximation" cell of Help:IPA/Arabic
+  (revision 1380899154); shapes, names' spellings, joining, hamza, vowel signs, nunation, gemination, sukūn
+  and dagger alif are cells and sentences of "Arabic alphabet" (1386233872); the article's rule and lists
+  are "Sun and moon letters" (1378024909). The script refuses a sentence that is not in the revision word
+  for word. Names are vowelled as Wiktionary vowels them and romanised by `ar.translit`; every example is an
+  A1 card. It is dealt signs-first: direction, the three short vowels and the sukūn, then the letters.
+- **The phrases by reading level**, each subdeck: 14 that an A1 card spells, then 9, 10, 6, 5, and 115 that
+  use a word no level cards; its description said the old order and now says this one.
+- **The pace stated** in all seven descriptions and recounted on every run, with every other figure a
+  description states. **CI**: `arabic-fix.js --check`, `arabic-order.js --check`,
+  `build-arabic-alphabet.js --check`.
+
+### What was decided against, and why
+
+- **Adding words through the inventory.** It re-deals the levels above (see the record, above).
+- **Re-ordering A2 to C1.** 81% to 87% of a card's sentence words have been met on arrival.
+- **The root on a card.** Wiktionary names one for 43 of A1's 82 verbs and 66 of 240 nouns: a row on half
+  the cards.
+- **The jussive and subjunctive, the participles, the dual and feminine plural persons.** The table would
+  double; the imperative was the form the sentences used and the card lacked.
+- **A dual or a definite form on every noun.** Both are regular, and the article has two rule cards.
+- **A grammar deck** (the construct state, agreement of non-human plurals, negation with لم and لن). One
+  rule could be quoted where a card shows the forms it is about — the polarity of three to ten, in A1's
+  description — and the rest would be explanation with no card under it.
+- **Cards for the attached pronouns.** They are a Forms row on the pronoun they belong to.
+- **أَنْتُمَا and أَنْتُنَّ.** A2 has هُمَا and B1 هُنَّ; the verb tables show eight persons and these are not
+  among them.
+- **Vowelling the sentences.** No source here vowels a Tatoeba sentence, and a vowelling is never typed. The
+  alphabet's last card says, in Wikipedia's words, why bare text can be read more than one way.
+- **Subdecks for the sets.** The app deals subdecks in parallel, a day apart.
+- **A C2 deck.** The plan's §6 stands: Wiktionary and Tatoeba run dry at C1.
+
+### Limits to know about
+
+- **The new order costs the first sentences.** Over A1's first fifty notes 44.4% of a sentence's words have
+  been met on arrival and 6 of 114 sentences can be read whole, against 51.5% and 13 of 126: the frequency
+  list put the commonest little words first, and those are what a sentence is made of. Over the whole deck
+  65.9% against 67.3%. The courtesies arrive on days 1 to 5 instead of 16 to 80; that was the trade.
+- **That the courtesies, the two name phrases and the months are A1 material is a judgement here**; A1's
+  description names the nineteen.
+- **لو سمحت, بخير, تفضل and "I am fine" are still on no card**: Wiktionary has no usable entry and nothing
+  is vowelled by hand.
+- **Wikipedia's "widely regarded as standard" for the Egyptian month names carries a citation-needed tag**
+  in the revision quoted (1351495669); the description quotes it as Wikipedia's.
+- **The moved replies are printed without case endings** (صَبَاح النُّور beside A1's صَبَاحُ الْخَيْرِ): they
+  moved byte for byte. كُرَة الْقَدَمِ keeps Wiktionary's kurat al-qadam.
+- **ثَمَانِيَة shows no second gender** (Wiktionary lists none), nor do one and two, which agree normally.
+- **A1 was not read card by card.** The ten sentences were found by searching for telltale English and for
+  marked forms that were not on the card; a homograph with a word outside the deck may stand elsewhere.
+- **The alphabet quotes three pages**: a quoted sentence keeps their ALA-LC romanisation (fatḥah, ʾalif)
+  beside the decks' own (fatḥa, ʔalif); ـٌ has no example, no A1 headword carrying one; the comparisons are
+  the page's (one is "RP dawn"); ة and the sukūn have a description and no English comparison.
+- **A reader who already holds the phrases deck keeps the five cards that moved** and meets them again in A1.
+- **`alphabet_table.py --check` and `arabic_insert.py` need the cache** and are not CI steps.
+- **`render-arabic.js` does run** (the Studio import other languages' checkers stall on finishes here): `a1`
+  and `alphabet` pass, the second after its loop was taught that the alphabet now opens with cards that have
+  no shapes row. `b1` to `c1` were not rendered; their only change is the imperative block A1's card shows.
+- **The whole shelf is 3,744 notes: 732 days at the default pace, about two years**; A1 ends on day 115 and
+  B1 begins on day 239.
+
+## The Bengali beginner pass (2026-11-19)
+
+On request, the audit the Japanese, Mandarin, Spanish, Italian, German and Portuguese decks had been given:
+**what does a learner with no Bengali and no Bengali script meet, in the order the shelf itself
+recommends** — the Alphabet, A1, A2, B1, B2, C1, then the phrases? Every figure was measured on the seven
+decks as shipped at commit `2b3cf5c`, at the language default of ten new cards a day with both directions
+together, which is five words a day. The rules are in the `.claude/bengali/` entry above and in
+`.claude/decks/README.md`; this section is the reasoning.
+
+**The generator was proved first.** One fetch (five files, about 68 MB over the wire, 156 MB unpacked:
+kaikki's Bengali, the subtitle list, three Tatoeba exports) and then all six levels and the alphabet
+rebuilt: all seven files came back byte for byte. So a change to a card's content went into the generator,
+and after every change the whole rebuild was run twice and compared. `.claude/bengali/` imports nothing
+from `.claude/hindi/` and the reverse; the one shared file it calls, `.claude/dedupe-glosses.py`, was not
+touched.
+
+### What the audit found, by what it costs a beginner
+
+1. **The romanisation under every word is a transliteration, and a third of the time it does not give the
+   sound.** It is Wiktionary's own scheme (neither ISO 15919, which would write করা `karā`, nor the Library
+   of Congress table), mixed with its editors' phonetic respellings. Wiktionary also gives an IPA
+   transcription for 477 of A1's 500 headwords, so the two could be compared: on 157 of the 477 (33%) the
+   Roman field does not say what the IPA says — 121 write [ɔ] as a plain o (বলা `bola` /bɔla/, কথা `kotha`
+   /kɔt̪ʰa/, while করা is `kôra`), 37 carry the glide letters ẇ or ẏ (হওয়া `hoōẇa` /hɔo̯a/), 17 write [æ]
+   as e (এক `ek`, কেমন `kemon`). 245 of the 500 carry a diacritic and 276 a spelling that is not its
+   English value (a diacritic, th, ph, a bare c). The sibilants were sound: 126 headwords hold শ, ষ or স,
+   said [ʃ] far more often than [s] (109 against 14), and the romanisation marks which (ś against s) on
+   all but one (নমস্কার `nomoskar`, /nɔmoʃkaɾ/). Nothing told a reader that ś is "sh".
+2. **The alphabet deck's sounds were written by hand, from no named source.** 56 notes; "k as in skin",
+   "the o of British hot", "the middle of doghouse" were the generator's own. It did say that a consonant
+   carries a vowel, that the i-sign is written before its consonant and which letters sound alike, each on
+   a letter's card. A1's 500 headwords use 57 different conjuncts, in 106 words (21%): the deck taught
+   two (ক্ষ, জ্ঞ) and the three phala signs, which cover 22; reph (4) and the other 29 were on no card.
+3. **A1 was dealt by a subtitle frequency list, and the closed sets were scattered.** Day one was আমি ·
+   করা · তুমি · না · আছে. One to ten ran from note 56 to 446, the days from 470 to 495, the colours from
+   399 to 469; thirteen to nineteen and the tens were at the end of A2 (notes 690 to 744), thirty (ত্রিশ)
+   and zero (শূন্য) in B1. The Gregorian months stood at 631 to 743 of A2. Of the twelve months of the
+   Bengali calendar Wiktionary has an entry for two, and none is carded.
+4. **The courtesies were late or last on the shelf.** ধন্যবাদ was note 80 (day 28 of the shelf), দুঃখিত
+   117, সালাম 471 and নমস্কার 474 (day 107). শুভ সকাল, আপনি কেমন আছেন, তুমি কেমন আছো, আপনার নাম কি, আমি
+   জানি না and আমি বুঝি না were in the phrases deck, which the shelf lists after C1: day 888 onwards.
+   আসসালামু আলাইকুম was on no deck at all — Wiktionary has it, with a pronunciation and no romanisation,
+   and the pipeline dropped an expression it could not romanise. জ্বী, the polite yes, was on no deck.
+   Neither greeting said whose it is: Wiktionary labels নমস্কার "(Hinduism)" and সালাম "(chiefly Islam)",
+   and the generator dropped the labels.
+5. **137 of the shelf's 209 verb tables printed তুই's form in তুমি's row.** Wiktionary gives the habitual
+   past three familiar forms (করতিস and করতি for তুই, then করতে for তুমি); the generator took the second.
+   The tables are otherwise the colloquial ones, at five persons (আমি, তুই, তুমি, সে, আপনি) and six tenses:
+   present, present continuous, present perfect, past, habitual past, future. No sadhu form is printed.
+   Wiktionary's table has **no imperative and no negative**, so neither is on a card; A1's sentences use
+   করো 17 times and করুন 15. Its irregulars are the table's own: আসা is আসল / আসলাম (not এল), দেওয়া
+   is আমি দেই and সে দিবে. 15 of the 1,385 words A1's sentences mark are a form the card does not show.
+6. **The noun figures a description stated were wrong.** "The 203 nouns show their definite form": 103 of
+   them do; the rest have no table in the dictionary. Of thirty nouns spot-checked, fifteen had forms, all
+   regular (-টা; -গুলো on 42 of A1's plurals, -রা or -েরা on 7; -এর / -র), and every form carried a
+   romanisation; one genitive was romanised from the other accent (সকালের `sokaler` beside `śokal`).
+7. **Classifiers, case endings, একটা and নি are on no card**, and cannot be: Wiktionary has no entry for
+   একটা, একটি or the past negative নি, and its entries for the endings are not fit to print (-টা is
+   glossed "definite article for plural inanimate and animate nouns"; -কে is labelled Varendra). A reader
+   meets -টা, -গুলো, -এর, -কে and -তে in a noun's Forms row and table. একটা and একটি are the commonest
+   words of A1's sentences that no card shows after the name টম (66 uses).
+8. **The reverse card was mostly sound.** No two notes of a deck share an English side. 47 A1 notes share
+   a first gloss, in 20 groups, 27 of them carrying the generator's `not X` hint; A1 asks English →
+   Bengali with 1.7 senses on average. Six A1 cards name a Bengali word in the English field ("genitive of
+   আমি"). জল and পানি are both carded and told apart ("not পানি"), but not labelled: Wiktionary marks
+   neither. নিমন্ত্রণ is B2's and দাওয়াত B1's.
+9. **Example sentences are short**: four words at the median in A1 (33 at most), five above it. In the
+   order the cards arrive 64% of a sentence's words had been met in A1 (52% over the first fifty notes)
+   and 67% to 70% above it, counting a form as met only where a card shows it. Five of A1's 1,369
+   sentences look sadhu, 32 on the shelf.
+10. **The levels are what they say.** No headword is carded twice; 19 are also a form a lower card shows
+    (গান beside গাওয়া: homographs). Against the subtitle list the median rank of a deck's first 300 words
+    is 286 (A1), 1,371 (A2), 3,954 (B1), 11,334 (B2) and 68,463 (C1), and 185 of C1's 622 are not in the
+    list at all — which its description says, and the owner's decision to keep C1 small stands.
+11. **The phrases were in frequency order, as described, and last.** 29 of the 107 were spelled entirely
+    with A1's words and forms (26 phrases, 3 idioms, no proverb).
+12. **The pace was stated nowhere.** The alphabet was 12 days, A1 days 13 to 112, B1 began on day 263, and
+    the shelf was 4,535 notes: 909 days, 2.5 years.
+
+### What was built
+
+- **Note ids pinned** (`bengali-ids.json`, 4,535 rows at the seed), before anything moved: every Bengali
+  deck was numbered by position. APPLIED by `bengali-fix.js` and `build-bengali-alphabet.js`, with
+  `_retired`. Checked in a browser with the decks as shipped (`.claude/bengali/check-update.js`): a reader
+  holding the old Alphabet, A1 and phrases with 39 notes studied in BOTH directions took the three Updates
+  and kept the same 78 ids on the same words and letters with their schedules ("24 new cards"; "11 new
+  cards"; "8 cards dropped from the list (kept here, with their progress)"), the eight dropped notes
+  among them staying on the device. Over the whole shelf, 4,525 of the 4,535 old ids name the same note,
+  ten are retired, none moved.
+- **A pronunciation on the card** (GENERATOR; the field `IPA`, under the romanisation): Wiktionary's own
+  transcription, on 3,696 of the 4,483 word and phrase cards (484 of A1's 511). Where it gives one for
+  each of two accents the one it labels Rarh is printed; none is composed. **Beside the romanisation, not
+  instead of it**: the romanisation is on every card and follows the spelling a reader is learning; the
+  transcription is on five in six and gives the sound; and an expression with a transcription and no
+  romanisation is no longer dropped.
+- **The তুমি row repaired** (GENERATOR): 137 cells, in five decks.
+- **Wiktionary's community and country labels kept** (GENERATOR): "(Hinduism)", "(chiefly Islam)",
+  "(chiefly India)", "(Bangladesh)" in front of a meaning, on 83 cards.
+- **Twelve words down the shelf** (GENERATOR, the inventory): A1 gained আসসালামু আলাইকুম and জ্বী, which
+  nothing carded, eight expressions from the phrases deck (শুভ সকাল, খোদা হাফেজ, আপনি কেমন আছেন, তুমি কেমন
+  আছো, আপনার নাম কি, তোমার নাম কি, আমি জানি না, আমি বুঝি না) and শূন্য from B1; A2 gained ত্রিশ from B1.
+  Each target moved by exactly that many (A1 511, A2 751, B1 998), so no other word changed level; a word
+  that moved is carded once, and its old row is in `_retired`. The phrases deck is 101: it lost the
+  eight and gained two expressions that have a transcription and no romanisation (খয়ের খাঁ and a proverb).
+- **An order** (RECORD: `bengali-order.js`, `bengali-order.json`): A1 opens with 99 notes by hand — the
+  courtesies of both communities, a first exchange, the pronouns, sixteen verbs, the question words, zero
+  to ten, the joining words — then the frequency order with the days from note 151, the colours from 204,
+  the numbers above ten from 251, and the parts of the day, the words for where a thing is and the family
+  together. নমস্কার and আসসালামু আলাইকুম are day one, ধন্যবাদ day two. A2 keeps its numbers (notes 51 to
+  66), months (101 to 112) and seasons together. The phrases are tiered by reading level inside each
+  subdeck (24 at A1, 9 at A2, 9 at B1, 7 at B2, 1 at C1, 51 with a word no level teaches).
+- **The alphabet deck rebuilt from sources** (`build-bengali-alphabet.js`, replacing `alphabet.py`): 80
+  notes, 149 cards. Every sound, comparison and rule is a cell or a sentence of Wikipedia's Help:IPA/Bengali
+  (revision 1369348573) or "Bengali alphabet" (1379877198), cut by `bengali-alphabet-quote.js`. The 56
+  notes keep their ids; new are reph, the twelve other conjuncts that stand in two or more of A1's words,
+  and eleven rule cards (card type `bn-rule`, one card each): the vowel no sign writes, the vowel signs,
+  the letters that sound alike, the vowel æ, aspirated against unaspirated, the two kinds of t and d, the
+  headstroke, how consonants join. Each letter's card now shows the IPA symbol the word cards use.
+- **The descriptions**: the pace and the order are computed by `bengali-fix.js` on every run; the
+  pronunciation line, the labels and the true noun counts are the generator's.
+- **CI**: `bengali-fix.js --check`, `build-bengali-alphabet.js --check`, and `check-bengali.js`, which was
+  on no workflow.
+
+### What the old alphabet deck claimed that its sources do not
+
+Neither page says that the inherent vowel is usually silent at the end of a word, nor on which side of its
+consonant each vowel sign is written (only that a sign "can appear above, below, before or after the
+consonant"). The old cards said both; the new ones say neither and show both in the example words (নাম
+/nam/, কি). Also dropped for want of a sentence: স as "a true s before ত, থ, ন, র, ল", ক্ষ as "kh at the
+start of a word and kkh inside one", ঙ and ড় "never start a word", every description of what the tongue or
+the breath does, and every English comparison of the generator's own. The aspiration card is the two
+header cells of the consonant table and the approximation cells side by side: neither page has a sentence
+on aspiration.
+
+### What was decided against, and why
+
+- **A pronunciation instead of the romanisation.** 787 cards have no transcription, and the romanisation
+  is what ties a sound to its letters.
+- **A romanisation generated from the IPA, or the two accents side by side.** The first is a new scheme
+  nobody else uses; the second is two lines that differ in notation more than in sound (150 of 423 A1
+  pairs differ beyond r, mostly t͡ʃ against tɕ).
+- **Cards for the case endings, the classifiers, একটা and নি** (finding 7), **for the imperative and the
+  negative** (finding 5), **for the Bengali months, ভালো আছি, আবার দেখা হবে, আমার নাম … and মাফ করবেন**:
+  Wiktionary has no entry, or not one fit to print. Nothing was written by hand.
+- **A label on জল and পানি.** Wiktionary gives neither one; the description names the pair.
+- **Subdecks for the sets.** The app deals subdecks in parallel, a day apart.
+- **Re-ordering B1 to C1**, and **look-alikes forty apart** in A1: 67% to 70% of a sentence's words have
+  been met on arrival above A1, and Bengali's look-alikes are the pairs the `not X` hints already separate.
+- **Raising C1.** The owner chose small over padded; the sources are the same.
+- **`check-update.js` in CI**: it needs a browser and the seed commit's objects.
+
+### Limits to know about
+
+- **The head's sentences got harder, not easier**: over A1's first fifty notes 30% of a sentence's words
+  have been met on arrival (52% before), and 62.4% over the deck (64.4%). The courtesies come before the
+  words their sentences are made of; the pipeline picks sentences by length, not by what has been taught.
+- **Wiktionary's transcriptions are not all by hand** and are not consistent: [æ] is written æ or ɛ, the
+  open a is a, ɑ or ä, and a few differ from the common pronunciation (দেওয়া /d̪æo̯ɑ/). They are printed as
+  given. 27 A1 cards have none.
+- **The alphabet's example words are chosen by rule** (the first card dealt that shows the letter), so a
+  word may show its letter in a conjunct or in an unusual value; and a conjunct card says what the
+  conjunct is made of, not how it sounds — the example's transcription shows that.
+- **The alphabet deck is 15 days where it was 12**, so A1 starts on day 16; the shelf is 4,563 notes,
+  **915 days at the default pace, 2.5 years**.
+- **A reader who already holds the phrases deck keeps the eight cards that moved** and meets them again in
+  A1.
+- **That the twelve words are A1 and A2 material is a judgement here**, not a citation.
+- **No card was read one by one.** The diff against the shipped decks was: the new field, 137 table rows,
+  83 labelled meanings, two sentences re-dealt, the moved words.
+
+## The Hindi beginner pass (2026-11-19)
+
+On request, the audit the Mandarin, Spanish, Italian, German and Portuguese decks had been given: **what
+does a learner with no Hindi and no Devanagari meet, in the order the shelf itself recommends** — the
+alphabet, A1 to C1, then the phrases? Every figure was measured on the seven decks as shipped that
+morning, at the language default of ten new cards a day with both directions together, which is five words
+a day. The rules are in the `.claude/hindi/` entry above and in `.claude/decks/README.md` "The Hindi
+decks"; this section is the reasoning.
+
+### What the audit found, by what it costs a beginner
+
+1. **The alphabet deck did not get a reader to A1's first words.** It taught the letters well (eleven
+   vowels each with its sign, anusvara against chandrabindu, the halant, the five nukta letters, and an
+   English comparison or a tongue position for every retroflex, dental and aspirate) and said nothing of
+   how they are read together. Its first card said "every consonant carries [a] unless a sign says
+   otherwise": 218 of A1's 491 one-word headwords end in a consonant whose a is silent and 105 drop one
+   inside the word (कमरा kamrā). 68 A1 headwords hold a joined consonant, 50 different ones (71
+   occurrences); the deck taught four as letters (8 of the 71) and no rule, and र, which takes three
+   shapes, is in 17. Of A1's first 100 headwords 60 needed a rule the deck never stated. ॉ (डॉक्टर,
+   कॉफ़ी) was on no note; nothing spoke of vowel length as a contrast or of stress.
+2. **The courtesies were late or last on the shelf.** नमस्ते was note 372 of A1 (day 87 with the alphabet
+   first), अलविदा 371, शुक्रिया 322, धन्यवाद and कृपया 110 and 109 (day 34), हाँ 38. आप कैसे हैं, मैं ठीक हूँ,
+   आपका नाम क्या है, माफ़ कीजिए, जी हाँ, जी नहीं and कोई बात नहीं were in the phrases deck, which the shelf
+   lists after C1: day 1,063 onwards. नमस्कार and zero were A2's. चाहिए, in 21 of A1's sentences, and
+   मेरा नाम … है were cards of no deck (फिर मिलेंगे and ठीक है still are: finding under Limits).
+3. **The verb "to be" showed none of its commonest forms.** होना's table gave होता है and Wiktionary's
+   definite future होएगा. है stands in 578 of A1's 1,450 sentences, हैं in 135, हूँ in 82, था / थे / थी in
+   120, होगा / होगी in 28; none of the seven was a cell of any card.
+4. **Nothing showed agreement on the possessives or on का.** मेरा, तुम्हारा, आपका, उसका, इसका, हमारा, उनका,
+   अपना and का carried no Forms row: मेरे and मेरी are in 73 A1 sentences, के and की in 127. 44 of A1's 74
+   adjectives are invariable and showed an empty row, which reads the same as a row nobody filled.
+5. **A1 was dealt by a subtitle frequency list.** Day one was होना · मैं · करना · कि · नहीं. One to ten ran
+   from note 12 to 462, eleven and twelve were 494 and 482 with thirteen to nineteen in A2 (709 to 750),
+   the tens were split the same way, the days ran 454 to 495, the colours 419 to 469, the question words
+   18 to 499, the pronouns 2 to 425. The months were all A2's, notes 609 to 743.
+6. **The progressive and the compound verbs were explained nowhere.** 85 A1 sentences hold a progressive
+   (कर रहा है) and रहना's card stopped at Wiktionary's third sense, the fourth being "an aspectual
+   auxiliary, marking the continuous aspect"; the same for जाना (the passive), लेना, देना, लगना. ने, in
+   96 sentences, is glossed "marker of the ergative case with perfective-aspect transitive verbs" and
+   nothing more; तू / तुम / आप are told apart only by their glosses and the pronoun tables.
+7. **Card faults.** 27 headwords were printed without the nukta their own romanisation had (सफेद over
+   safed, काफी over kāfī: the dump's first entry, a nuqtaless pointer, named the lemma); nine inventory
+   words reached through a pointer printed the OTHER spelling's romanisation (वसंत over basant, गरम over
+   garm); करना's "having done" was करकर; six words were carded twice in two spellings (कुर्सी A1 / कुरसी
+   B2, गरम / गर्म, बिल्कुल / बिलकुल, वसंत / बसंत, दुख / दुःख, महत्व / महत्त्व); कि's third sentence was a
+   misspelt की, जी's second the verb जीना, जी नहीं's three all "cannot live"; and eighteen sentences on
+   fourteen cards whose word is not obscene were (मेरा, छोटा, लंबा and सिर in A1), found on a screenshot.
+8. **The romanisation was sound.** One scheme on every card of all seven decks, Wiktionary's (ISO-like
+   with c / ch, ś / ṣ, ṛ for the flap, x ġ q z f, a tilde for a nasal vowel, anusvara resolved to its
+   nasal), which marks length, retroflexes, nasalisation and schwa deletion; 55 of the alphabet's 59
+   example words are level cards and all 55 agree. Beyond finding 7 the Roman field and the spelling
+   disagree nowhere; 62 form romanisations of 39,553 are empty (irregular pasts, होइये).
+9. **Gender and number were sound**: 241 of A1's 243 noun senses carry a gender, 207 an oblique plural,
+   the direct plural where it differs, and the full direct / oblique / vocative table behind the fold; 26
+   of the 30 adjectives in -ā show feminine and plural. **Verbs were otherwise sound**: all 77 carry the
+   past, its feminine, stem, habitual, present, future, subjunctive and the imperative at three levels
+   (कर / करो / कीजिये); of 233 verb forms A1's sentences mark, 10 are on no table.
+10. **The reverse card was mostly sound.** No two notes of a deck share an English side (the generator's
+    `not X` labels); A1 asks with 2.0 senses a note. 30 groups of A1 notes share a first gloss, four notes
+    hinted; the fronts that truly could not be told apart were धन्यवाद / शुक्रिया, नमस्ते / नमस्कार, अगर
+    / यदि, कार / गाड़ी, सड़क / रास्ता. Sanskrit- and Persian-derived pairs sit a deck apart unhinted (किताब
+    A1 / पुस्तक B1, मदद / सहायता A2, दोस्त / मित्र, साल / वर्ष).
+11. **Sentences are five words at the median** (six or seven above A1). In the order the cards arrived,
+    counting a form as met only if a card shows it: A1 72.8% of words met and 289 of 1,450 sentences
+    whole (57.4% and 12 of 150 over the first fifty notes); A2 77%, B1 80%, B2 82%, C1 83%.
+12. **The levels are what their descriptions say**: a topic inventory plus lemma frequency. No headword is
+    also a lower card; 4, 9, 12 and 25 are a form a lower card shows, mostly a noun spelled like a verb
+    stem (डर / डरना), six of them the true duplicates of finding 7. Median lemma count of a level's first
+    300 words: 505, 89, 32, 12, 4 (median rank in the form list 275, 847, 1,885, 3,752, 7,550). C1's fill
+    is close to noise, as the plan already says.
+13. **The phrases were roughly in a usable order and their description did not say so**: 32 of the 97
+    everyday phrases are spelled with A1's words and forms, at a median position of 20; 18 of 157 idioms;
+    no proverb. 128 of the deck's expressions use a word no level cards.
+14. **The pace was stated nowhere**: the alphabet 12 days, A1 100, B1 reached on day 263, the shelf 1,120
+    days, 3.1 years.
+
+### The generator was proved first
+
+`run.py` and `alphabet.py` were run for all seven decks into a scratch copy before anything was changed:
+five files fetched (kaikki's Hindi extract 168 MB, Tatoeba's English sentences 109 MB, three small ones;
+280 MB), **all seven sha256 sums equal to the committed files**. So a generator fault was repaired in the
+generator and every level rebuilt: only the intended fields moved (Forms on 916 notes, 901 of them the
+word "invariable"; Hindi and Word on 27; Table on 16; Roman on 9; English on 7), no id, no order, no
+sentence. After the record was written the whole pipeline was run again three ways (B1 alone, A2 alone,
+the phrases alone, then all levels and the alphabet) on top of the committed decks: generator plus record
+gave the committed bytes each time.
+
+### What was built
+
+- **Note ids pinned** (`hindi-ids.json`, 5,597 rows seeded from the decks as shipped, before anything
+  moved; now 5,605 and 28 retired). From the files: of the 5,597 old ids 5,542 name the same word, 27 the
+  same word respelled with its nukta, 28 are retired, none is reused. In a browser, with the decks as
+  shipped: a reader holding the old Alphabet, A1 and phrases with 29 notes scheduled in BOTH directions
+  pressed the three Updates ("12 new cards"; "24 new cards · 74 cards corrected"; "7 cards dropped from
+  the list (kept here, with their progress)") and kept all 58 schedules on the same words, the seven
+  notes the phrases lost staying on the device.
+- **In the generator** (every level reproduces): होना's own blocks (is, am, are · was, were · will be,
+  must be); a Forms row on the possessives and का (feminine, plural / oblique: sixteen A1 cards) and
+  "invariable" on an adjective Wiktionary marks indeclinable; an "as an auxiliary, after another verb"
+  block from the senses Wiktionary lists after the third (रहना, जाना, लेना, देना, लगना, डालना, होना);
+  करके; the 27 headwords and the nine romanisations of finding 7.
+- **In `alphabet.py`**: ऑ, and **eleven reading rules** (card type `hi-read`, one card each): the silent
+  final a, the a dropped inside a word, vowel length, the half letter, the letter joined to क, the doubled
+  letter, र before and र after, रु and रू, the plain dot that nasalises, the stress. Each shows the rule
+  on an A1 card with the generator's romanisation and quotes one sentence of Wikipedia at a revision
+  ("Schwa deletion in Indo-Aryan languages" 1381118256, "Devanagari" 1385113141, "Hindustani phonology"
+  1386279681); the plain-words line above the quote claims nothing the quote does not. The first card now
+  says where the a is silent.
+- **A Hindi record** (`hindi-fixes.json`, applied by `hindi-fix.js` to every deck of card type `hindi` or
+  `hi-abc`): **24 notes for A1** (ids 501 to 524) — 22 MOVED byte for byte (नमस्कार, zero, thirteen to
+  nineteen and six tens from A2; the seven formulas of finding 2 from the phrases), each `dropDup`ped
+  where it was with its row in `_retired`, and चाहिए and मेरा नाम … है NEW (Wiktionary via kaikki, read
+  2026-11-19; sentences Tatoeba, named by id); **six spelling duplicates dropped** from A2, B1 and B2;
+  **21 sentences taken off 16 cards**; **fourteen reverse-card hints** (the five pairs of finding 10,
+  and पुस्तक, प्रश्न, सहायता, मित्र, वर्ष, प्रतीक्षा, प्रयास on the HIGHER card, so the hint names a word
+  already learnt).
+- **An order** (`hindi-order.json`, computed by `hindi-order.js` from the pinned number, which is the
+  generator's frequency rank). A1: 94 notes by hand — the courtesies (three days), a first exchange, the
+  pronouns and possessives, nine postpositions, twelve verbs, the question words, zero to ten, twelve
+  function words — then frequency with the days from note 151, the colours from 201 and the numbers above
+  ten from 251. नमस्ते is the first card; आप कैसे हैं is day four of the deck. A2: the twelve months
+  together from note 605. The phrases: by reading level inside each subdeck (49 / 33 / 30 / 21 / 20 and
+  128 no level; 30 of the 90 everyday phrases with A1 alone).
+- **The pace stated** in the alphabet, A1 and phrases descriptions, every figure written in from the
+  order's `facts` or recounted, none typed: the alphabet's 131 cards 14 days, A1 105 days.
+- **CI**: `hindi-fix.js --check`, `hindi-order.js --check` and `check-hindi.js` (which had never been a
+  step; its "id out of sequence" test is now "the id is the note's pinned number").
+
+### What was decided against, and why
+
+- **Moving words by editing the inventory.** A1 is cut at 500, so one word added to its inventory pushes
+  a fill word into A2, and so on up: every boundary would trade notes, each a retired id and a second
+  copy for a reader who holds both decks. The record moves 22 cards and nothing else shifts.
+- **Dropping the six duplicates in `select.py`.** The same cascade, from B1 upwards; `dropDup` leaves
+  B1 at 999 and B2 at 1,497.
+- **A progressive row, and a feminine set, in every verb's table.** Wiktionary's conjugation table has no
+  कर रहा है cell (its one "progressive" cell is करते-करते), and a form is never typed by hand. The
+  auxiliary's own card now says what it does.
+- **A grammar deck** (ने and the ergative, तू / तुम / आप, the oblique case, compound verbs). Only a
+  script rule could be quoted cleanly; what could be shown on a card was put on the card.
+- **A teaching order for the alphabet's letters.** The traditional order is the order of every primer and
+  dictionary, the deck is finished before A1 on the shelf, and every example word needs later letters in
+  any order. The rules were placed after the block they need.
+- **Re-ordering B1 to C1**: 80% to 83% of a card's sentence words have been met on arrival.
+- **Removing obscene sentences in `examples.py`.** A sentence is used once per deck, so a stoplist there
+  re-deals other cards' sentences. The record takes off the eighteen; a rebuild keeps them off.
+- **Respelling कीजिये as कीजिए, गए for गये.** Both spellings are current, the table is Wiktionary's, and
+  Tatoeba's sentences use both (कीजिए six times in A1 on cards showing कीजिये).
+- **Cards for फिर मिलेंगे and ठीक है**: neither is an entry of the English Wiktionary. क्षमा कीजिए stands
+  as a sentence on क्षमा's card.
+- **Look-alikes forty notes apart** (the German rule). Hindi's pairs are a postposition and its adverb
+  (पीछे / के पीछे), which the part-of-speech label already tells apart on the reverse card.
+
+### Limits to know about
+
+- **The head's sentences still lean on words that arrive later.** Over A1's first fifty notes 49.7% of
+  sentence words have been met on arrival and 14 of 135 sentences can be read whole, against 57.4% and 12
+  of 150 by frequency: a greeting's sentence uses function words the frequency order had already dealt.
+  Over the whole deck 75.8% and 382 of 1,482, against 72.8% and 289, which is the forms now shown.
+- **The reading rules quote three articles** and were chosen by what A1's headwords need: no rule for
+  द्ध-style stacked letters, for यह and वह as they are spoken, or for the a before ह. The plain-words
+  line of each is this pass's paraphrase of its quote.
+- **A reader who already holds A2 or the phrases keeps the cards that moved** and meets them again in A1.
+- **That the courtesies, the numbers and चाहिए are A1 material is a judgement here**; the A1 description
+  says which 24 were added and from where.
+- **The decks were not read card by card.** The head of A1 was; the faults of finding 7 were found by
+  measurement, by one screenshot and by a search of the English sides. A sentence filed under the wrong
+  word may stand elsewhere (कि's did).
+- **Byte-identity depends on live sources.** kaikki regenerates its extract and Tatoeba its exports; on
+  2026-11-19 both still gave the committed files. A later rebuild that differs is the sources moving, and
+  the pin and the record are what keep the ids and the order when it does.
+- **`check-hindi.js` reads files only**; the browser checks of this pass (the Update press, the card
+  screenshots at 390 px) were scratch scripts, not suites.
+- **The whole shelf is now 5,605 notes, 11,199 cards: 1,123 days at the default pace, 3.1 years**; B1
+  begins on day 267.
+
+## The Persian beginner pass (2026-11-19)
+
+On request, the audit the Japanese, Mandarin, Spanish, Italian, German and Portuguese decks had been given:
+**what does a learner with no Persian and no knowledge of its script meet, in the order the shelf itself
+recommends** — Alphabet, A1 to C1, then the phrases? Every figure was measured on the seven decks as shipped
+that morning, at the language default of ten new cards a day with both directions together, which is five
+words a day. The rules are in the `.claude/persian/` entry above and in the headers of
+`.claude/persian/persian-fix.js` and `persian-order.js`; this section is the reasoning.
+
+**The generator was proved first, and that decided where each fix went.** `run.py` claims a byte-identical
+re-run. On the day it was not: Tatoeba's export of 2026-11-14 had three new pairs and one card's sentences
+moved in each of A1, A2 and B1. With the sentence pool pinned to the export the decks were built on
+(`examples.py`, `PINNED`), all seven decks rebuilt byte for byte (sha256 against the committed files), and
+again after every generator change that was not meant to move a card. So a fault OF THE GENERATOR was fixed
+in the generator and every level rebuilt; a move, an addition, an order, a pinned number or a description's
+count is in the Persian RECORD. Each item below says which.
+
+### What the audit found, by what it costs a beginner
+
+1. **The greetings were weeks away and three were in no deck.** A1 was dealt by subtitle frequency: day one
+   was کردن · بودن · که · من · به. سلام was note 83 (day 25, the alphabet's eight days first), خداحافظ day
+   83, مرسی day 85, صبح بخیر and شب بخیر day 87, خواهش می‌کنم day 70. Of the four registers of thanks, ممنون
+   (A1) was glossed "grateful, thankful; a grateful person" and nothing else, مرسی carried no word that it is
+   informal, متشکرم was in A2 (day 132), سپاسگزار in B2 and سپاس in C1 (day 760). اسم شما چیست was the tenth
+   card of the phrases deck, the last on the shelf (day 1,060). بفرمایید, نمی‌دانم, چیست and هست were cards
+   of no deck, and neither خسته نباشید nor چطوری is an entry of the English Wiktionary. بله was romanised
+   "bali", the reading of the word its gloss pointed to.
+2. **The verb tables taught another variety on 26 cards, and no card showed a negative or a perfect.**
+   Wiktionary prints up to five conjugation tables per verb (literary Iranian, colloquial Tehrani,
+   dialectal, literary Dari, colloquial Kabuli) and the extraction flattens them; the card took the first
+   row without a macron. 437 cells on 26 cards were not literary Iranian: مردن printed murdam, شکستن
+   šikastam, خندیدن mē-xandam, and **دادن, the fourteenth word of the deck, printed the colloquial present
+   می‌دم, می‌دین, می‌دن as the written one** (its literary table is lost in the extraction, with those of
+   its six compounds). Every verb showed both stems (54 of A1's 55) and a table of present, past, future,
+   subjunctive and imperative (51), but not the present perfect or the negative: of the 187 verb forms
+   bolded in A1's own sentences 136 were cells of the card's table. بودن, داشتن and توانستن have no table
+   (Wiktionary's has no romanised cells).
+3. **Written against spoken was one clause of the description.** 24 of A1's 500 cards showed a spoken
+   form, 2 of its 55 verbs; می‌خواهم, which is said mixâm, showed nothing, though Wiktionary's colloquial
+   table was in the cache. The sentences are written Persian: 17 of A1's 1,423 hold one of 32 unambiguous
+   spoken forms (یه, اون, میگم …), 0.7% to 1.5% on the other levels.
+4. **The alphabet deck's sounds had no source, and three were wrong for Iran.** â was "a as in father", the
+   DARI cell of Wikipedia's key (the Farsi one is "off, but longer"); ġ "like the French r"; o "a short
+   version of go"; and seven letters were "found only in words from Arabic", which no source here says and
+   صد contradicts. It taught the four shapes, the seven letters that do not join forward (seven, not six:
+   ا د ذ ر ز ژ و), the four added letters, the letters with one sound, the three marks, tašdid, hamze and
+   tanvin — and not the half-space, the silent و of خواهر, or a final ی read â. 400 of A1's 500 headwords
+   (80%) hold a short vowel the script does not write, 1.23 each; 101 hold a و, 135 a ی, 65 end in ه.
+5. **One sound, two romanisations.** Wiktionary's policy page names two practices, and both were on the
+   cards: ق was q on 7 A1 headwords and ġ on 31 (164 and 258 over the five levels), where the alphabet deck
+   teaches one letter. Otherwise the scheme is one from the alphabet to C1 (â, x, š, ž, č, '), vowel length
+   is marked, and the ezafe is written wherever a headword has one (-e on 36 of the phrases). **No example
+   sentence has a romanisation**, so a beginner cannot sound one out; seven headwords keep a Classical ô or î
+   (فراموش کردن, افسوس, لوبیا, هوشیار, گود, گوگرد, سمور; آغازیدن).
+6. **The closed sets were scattered.** One was note 7, two 100, three 159, four to ten 337 to 420, eleven
+   and twelve 464 and 477; thirteen to nineteen and forty to ninety were in A2 (days 230 to 252), zero in B1
+   (day 396), **and nine was in no deck**: نه na "no" and نه noh "nine" are one spelling, the card was the
+   first, and one of its three sentences was "at nine o'clock". The days ran from note 439 to 498 in the
+   order شنبه, جمعه, یکشنبه, دوشنبه, چهارشنبه, پنجشنبه, سه‌شنبه. The twelve solar months are A2's (days 128
+   to 256), the seasons A2's; no Gregorian month is carded but مه, and of the Arabic ones رمضان. A1 has six
+   colours; قهوه‌ای was in no deck. او was note 194 and ایشان 486, the other pronouns in the first fifty; the
+   six prepositions were in the first 34 notes and the question words between note 24 and note 349.
+7. **Nothing said who says a word to whom.** Wiktionary tags a sense formal, informal, colloquial or slang
+   and the cards printed none of it (104 cards over the six decks).
+8. **Three sentences were Kurdish**, filed as Persian on Tatoeba: A1's و bolded the letter و inside
+   وەستاند.
+9. **Nouns are sound.** No gender. 157 of A1's 248 nouns show a plural, 70 two (the Arabic beside the
+   Persian: اخبار, خبر‌ها), 52 an Arabic or broken one; the object form with را, the ezafe, the indefinite ـی
+   and the possessives are behind the fold on the 33 nouns Wiktionary declines. را is its own card.
+10. **Compound verbs are carded as compounds, and are few**: 5 of A1's 500, 39 of the levels' 5,250 (کردن 28
+    of them), the noun also a card in 34; کردن's card says it is the light verb that makes verbs of nouns.
+11. **The reverse card is sound.** No two notes of a deck share an English field (the generator labels
+    them "not X": 8, 14 and 18 notes from B1 up). 16 A1 notes in 8 pairs share a FIRST gloss (چی / چه, ولی
+    / اما, زیبا / قشنگ) with their other glosses differing. Of the Persian / Arabic-loan pairs both are
+    carded, levels apart: سپاس C1, تشکر A2; دشوار B2, مشکل and سخت A1.
+12. **The sentences are short but not graded.** A1's average 5.5 words (54 of 1,423 over ten); 60% of their
+    words had been met on arrival and 85 could be read whole; over the first fifty notes 41% and 1 of 146.
+    None for 14, 74, 267, 758 and 1,076 notes, A1 to C1.
+13. **The phrases.** 47 everyday, 39 idioms, 20 proverbs, as its description says, ordered by Tatoeba's
+    count. 10, 4 and 2 are spelt with A1's words and stood at positions 1 to 26, 48 to 63 and 89 to 93;
+    none is carded twice. ta'ârof was named in two glosses and nowhere a reader would look.
+14. **The pace was stated nowhere**: the alphabet 8 days, A1 done on day 108, B1 reached on day 258, the
+    shelf 1,079 days (2.96 years). Every level's description does say it is no examination's list.
+
+### What was built
+
+- **Note ids pinned** (`persian-ids.json`, 5,395 rows seeded from the seven decks as shipped, before
+  anything moved; every deck was numbered by position). Checked in a browser: a reader holding the old
+  Alphabet, A1 and phrases with 34 notes studied in BOTH directions pressed Update on each and kept all 68
+  schedules on the same ids and the same words ("4 new cards", "22 new cards", "1 card dropped from the
+  list (kept here, with its progress)"), the dropped note staying on the device. From the files: of the
+  old ids 17 are retired and none is reused.
+- **In the generator** (every level rebuilt, and nothing else moved): the table a card shows is the one
+  HEADED literary Iranian (`extract.py` tags each row with its table's variety, matching lost headers from
+  the end); a verb's forms line quotes the colloquial Tehrani "I" and "he, she" (می‌رم، می‌ره; 157 verbs);
+  the All forms fold gains the present perfect and the negative (191 verbs; the rule quoted from
+  Wikipedia's "Persian verbs", revision 1375231292, and no negative written for a form that begins with a
+  vowel letter); ق is ġ everywhere; a sense's register is printed; نه carries nine; بله is bale; a sentence
+  with a Kurdish letter is not read; the forms line wraps by item.
+- **The alphabet re-sourced and four notes added** (`alphabet.py`, 43 notes): every English comparison is
+  the Farsi cell of Help:IPA/Persian (revision 1379048408), what a letter does in a word a sentence of
+  "Persian alphabet" (1385657500); the silent و of خوا after و, the final ه after ه, the final ی after ی,
+  the half-space last. Its ids are in its table.
+- **The Persian record** (`persian-fixes.json`, applied by `persian-fix.js`). 22 notes for A1 (ids 501 to
+  522): 17 MOVED byte for byte from A2 (thirteen to nineteen, forty to ninety, متشکرم, خانم), B1 (صفر) and
+  the phrases (اسم شما چیست), each dropped where it stood with its number retired; 5 BUILT BY THE
+  GENERATOR'S OWN STAGES (`run.py --level x1`: بفرمایید, نمی‌دانم, چیست, هست, قهوه‌ای), their Tatoeba ids
+  in the record. ممنون leads with "thank you, thanks", the meaning its own three sentences give it.
+- **An order** (`persian-order.json`): A1's first 80 notes by hand — the courtesies (سلام is day one), a
+  first exchange, the pronouns, twelve verbs, the function words, the question words, zero to ten — then
+  the frequency order with the days from Saturday at note 121, the numbers above ten at 151, the colours at
+  201; A2's seasons and solar months in the calendar's order; the phrases by reading level inside each
+  subdeck. Over A1 99 of 1,451 sentences can now be read whole (10 of 134 over the first fifty notes).
+- **The descriptions**: A1's says in plain words that written and spoken Persian differ and how (a sentence
+  of Wikipedia's "Persian phonology", 1386489168), states the order and the pace; the phrases' says when to
+  start it and what ta'ârof is ("Taarof", 1385845637); every count is recounted on each run.
+- **CI**: `persian-fix.js --check`, `persian-order.js --check`, `check-persian.js` (which now holds ids to
+  the pin, and fails on a q or a Kurdish letter).
+
+### What was decided against, and why
+
+- **A table for دادن by rule.** Its literary forms (می‌دهم mi-daham) are not in the extraction and no rule
+  gives them from the stem ده; the seven cards have their stems and spoken forms and no table, like بودن.
+- **A romanisation for the sentences.** The script does not write the ezafe or the short vowels, so a
+  word-by-word lookup would be wrong where a beginner most needs it; the speaker reads them.
+- **Moving the months to A1, or adding the Gregorian ones.** The inventory places the solar months in A2
+  by design; they are now together there. Wiktionary's Gregorian month entries were not read.
+- **Re-ordering B1 to C1**, and hints on the pairs that share a first gloss: their other glosses differ.
+- **A grammar deck** (the ezafe, را, the indefinite ـی). The zir card states the ezafe, the tables show
+  the forms, and nothing else on the shelf could be quoted.
+- **Cards for خسته نباشید, چطوری, خوبم**: not entries of the English Wiktionary.
+- **Look-alikes kept apart** (letters that differ by a dot): not measured.
+
+### Limits to know about
+
+- **A1 was read through its head and its closed sets, not card by card**; A2 to C1 were not read.
+- **Seven verb cards lost a table that was wrong and gained none**; three verbs whose literary table
+  Wiktionary romanises the Classical way (انداختن, پذیرفتن, بلعیدن) have no table or cells without a reading.
+- **The moved cards and the five new ones were not chosen from a source**: that zero, the tens and the
+  courtesies are A1 material is a judgement, and A1's description says they were added.
+- **A reader who already holds A2, B1 or the phrases keeps the card that moved** and meets it again in A1.
+- **The pin on the sentence pool cannot undo a sentence Tatoeba deletes or rewrites**; a rebuild months
+  from now may differ, and `persian-fix.js --check` holds the committed decks, not a rebuild.
+- **How common each level's first 300 words are was not measured**, nor the spoken register of a sentence
+  beyond the 32 forms counted.
+- **The shelf is now 5,404 notes: 1,081 days at the default pace, 2.96 years**; A1 ends on day 113.
+
+## The Russian beginner pass (2026-11-19)
+
+On request, the audit the Japanese, Mandarin, Spanish, Italian, German and Portuguese decks had been given:
+**what does a learner with no Russian and no Cyrillic meet, in the order the shelf itself recommends** —
+Alphabet, A1, A2, B1, B2, C1, C2, then the phrases? Every figure was measured on the eight decks as shipped
+that morning, at the language default of ten new cards a day with both directions together, which is five
+words a day. The rules are in the `.claude/torfl/` entry above and in `.claude/decks/README.md`; this
+section is the reasoning.
+
+### What the audit found, by what it costs a beginner
+
+1. **Some of the commonest words of Russian were on no deck at all, at any level.** One rule of `select.py`
+   — "a function-word entry that is an inflected form of another lemma is not a note", written for было and
+   знаешь — also turned away так (a form of така, a currency), весь (an imperative of весить), такой, себя,
+   чем ("than", and the instrumental of что), просто, конечно and ладно (short forms of adjectives). Measured
+   against the generator's own lemma frequency: 18 of the 100 commonest lemmas and 48 of the commonest 300 were
+   carded nowhere among 6,250 words (some rightly: было, знаешь and давай are forms; убить, мистер and сэр are
+   refused). 682 of the 8,854 word tokens of A1's own example sentences (7.7%) were forms no A1 card shows:
+   все 56 times, так 44, больше 43, то 24, раз 22, лучше 21.
+2. **The courtesies were the last cards of A1.** привет was note 497 of 500 (day 100 of A1), до свидания 493,
+   доброе утро 494, добрый день 495, добрый вечер 499, спокойной ночи 474, как дела 470, меня зовут 428,
+   здравствуйте 341 (day 69); спасибо was 55 (day 11), да 72, нет 46, пожалуйста 103. как вас зовут and как
+   тебя зовут were in the phrases deck, last on the shelf (day 1,258 onwards); извините and простите are forms
+   on the cards of извинять (235) and прощать (168). здравствуйте and здравствуй both said "hello" and nothing
+   else: Wiktionary's own labels (formal or plural; informal) had been dropped. ты and вы were glossed well.
+3. **Nothing said how a word is read beyond one sound a letter.** The word decks carry no romanisation, so the
+   alphabet deck was the only key. Of A1's 500 notes 174 have an unstressed о and 116 an unstressed а, 115 an
+   unstressed е or я, 239 a consonant softened by the next vowel and 158 by ь, 28 a final voiced consonant
+   read voiceless (хлеб, год, друг), 25 a voiced consonant devoiced by the next one, 23 an и or е read [ɨ] after
+   ж, ш, ц, 14 end in -ться, 7 write a consonant nobody says, 6 are что or built on it, 3 read г as [v] (его,
+   сегодня, ничего), and 382 hold one of В Н Р С У Х. The alphabet deck said one of these things (unstressed
+   о "is said like а"). **And it named no source**: its English comparisons were the author's ("b as in bed",
+   "a long, soft sh, as in fresh sheep said quickly" — a pronunciation Help:IPA/Russian calls obsolete), as
+   were "said with the tongue low" (л), "with the tongue pulled back" (ш, ы) and "between the i of bit and
+   the u of put" (ы); six of its example words were not A1 cards (нос, фото and юг are A2's, подъезд and цвет B1's, ёлка C1's).
+   Stress is printed on every headword, which is right; nothing said what an unstressed vowel does.
+4. **A1 was dealt by a frequency the generator computes, and the closed sets were scattered.** Day one was
+   что, ты, я, не, он. One to ten ran from note 44 to 416, eleven and twelve were 491 and 476, **thirteen to
+   ninety were the last cards of A2** (notes 687 to 750), a year after one to twelve. The days ran from 415
+   to 465 (среда last), the months from 429 to 492, the seasons 448 to 496, six colours 343 to 444. мочь,
+   "can", was note 489, because the frequency list gives может and могу to other entries (its lemma count
+   was 1,560); хотеть was 169. The question words ran from 1 (что) to 383 (чей). The pronouns, the possessives
+   and the commonest prepositions were early (notes 2 to 69) and every pronoun carries its six cases.
+5. **Three determiners had no table, and three possessives showed the wrong word.** этот, тот and какой
+   shipped with no All-forms panel: Wiktionary keeps one declension table per spelling and the note was built
+   from the entry that does not hold it (эту stands 11 times in A1's sentences, эта 10, этой 7). его, её
+   and их, glossed "his", "her", "their", each carried three sentences of the accusative of он, она, они.
+6. **The verbs of motion did not point at each other.** идти and ходить, ехать and ездить were separate cards,
+   as the plan wanted, with the same meanings ("to go, to walk") and nothing to tell them apart on either
+   card or either direction; the description said "the difference is the lesson". 22 cards on the shelf are
+   one of such a pair.
+7. **21 A1 cards printed their own answer on the English → Russian front**: the hand-written glosses of the
+   function words carry a Russian example in brackets ("that (я знаю, что…, I know that…)", "since (+ genitive:
+   с утра…)") and the English side is the question of the second card. Three more on A2 and B1.
+8. **Five of A1's 22 prepositions named no case** (из-за, против, над, между, насчёт), no numeral said what
+   the noun after it does, and no card showed об or обо (19 tokens of A1's sentences).
+9. **Nouns, adjectives and verbs were sound.** All 184 A1 nouns show their gender (the 27 soft-sign nouns
+   among them: день masculine, ночь feminine), 173 a genitive, a plural and the twelve-cell table (the others
+   are indeclinable or have one number); the mobile vowel and the moving stress are in the table (отца́, ру́ку);
+   человек shows люди and ребёнок дети. 30 of 39 adjectives show short forms; 3 a comparative. All 80 aspect
+   pairs are one note with both verbs conjugated (present and future), every verb has its past by gender and
+   its imperative. говорить / сказать is one note ON PURPOSE: only mutual pairings are taken and that is
+   Wiktionary's, the textbook's suppletive pair. Of 1,538 bolded forms in A1's sentences 9 are on no card.
+   No verb's gloss names the case it governs.
+10. **The reverse card was otherwise sound.** No two notes of a deck share an English field; 10 A1 notes share a
+    first gloss; 2.04 senses a note. An aspect pair's English → Russian card shows "verb, imperfective /
+    perfective", so it does say that two verbs are wanted.
+11. **Example sentences are six words at the median, ten at most, and printed without stress** (Tatoeba's are
+    unstressed). In arrival order 84.9% of a sentence's words had been met at A1 (647 of 1,500 sentences whole)
+    and 62% over the first fifty notes (8 of 150); 93% at A2 to C2. 19 sentences on the whole shelf name a
+    weapon, the police, death or drink (1 at A1): the refusal lists did their work.
+12. **The levels are assembled, and say so plainly**: every description states that this is not the exam
+    board's list. No headword of a level is a card of a lower one; 30 are a FORM on a lower card (дорога and
+    вина at A2, особенно, душ, зло at B1 — homographs). Against the generator's lemma rank the median of a
+    level's first 300 words is 194, 671, 1,567, 2,925, 4,952 and 6,089: the gradient is real. The shelf is
+    6,250 words, not 7,250.
+13. **The phrases were ordered by the corpus, and their description overstated the stress.** 75 of the 482
+    were spelled entirely with A1's words and forms, at a median position of 66; 23 are printed with a word
+    Wiktionary's headword leaves unmarked. None was carded twice with A1.
+14. **Every id was positional and a rebuild is not byte for byte.** One fetch on 2026-11-19, then `--no-fetch`
+    into a scratch copy: two runs agree byte for byte with each other, and differ from the shipped decks — A1
+    the same 500 words with three notes' sentences changed and four notes in another position, A2 six notes'
+    sentences, the phrases 92 notes in another position. The alphabet reproduced exactly.
+15. **The pace**: the alphabet 7 days; the first greeting day 18 (спасибо) and day 107 (привет); A1 done on
+    day 107; B1 begun on day 258; the whole shelf 1,354 days, 3.7 years.
+
+### What was built
+
+- **Note ids pinned** (`russian-ids.json`, 6,765 rows seeded before anything moved, the alphabet included;
+  6,820 with the sounds deck and the inserts). Checked two ways. From the files, all eight decks against
+  `main`: of 6,765 old ids 6,744 name the same word, 21 are retired, none is reused; 6,638 notes are
+  byte-identical in every field, 84 are changed by an entry of the record (the 33 letters among them) and 22
+  have only a bracket wrapped (below). In a browser: a reader holding the old Alphabet, A1 and phrases with
+  twenty notes scheduled in BOTH directions pressed Update on each ("33 cards corrected"; "49 new cards, 53
+  cards corrected"; "8 cards dropped from the list (kept here, with their progress)") and kept all forty
+  schedules on the same words, the four dropped notes among them staying on the device.
+- **A Russian record** (`russian-fixes.json`, applied by `russian-fix.js` to every deck of card type `torfl`),
+  with an order (`russian-order.json`, `russian-order.js`) and the pin: German's model. HAND EDITS ARE IN THE
+  RECORD; the generator gained two things only — `extra.py`, which builds a card for a named word with the
+  generator's own stages, and one line of `build_deck.py` (a table is looked for on every entry of a note).
+  The rule of finding 1 is LEFT AS IT IS and documented where it stands: changing it would change what every
+  level's rebuild selects.
+- **49 notes for A1** (ids 501 to 549). 28 BUILT by `extra.py` from the English Wiktionary (kaikki.org) and
+  Tatoeba, every sentence named by id and chosen for what an A1 reader has met: себя, весь, так, такой, чем,
+  просто, конечно, ладно, ну, раз, правда, больше, лучше, раньше, более, возможно, может быть, жаль,
+  действительно, плохо, быстро, при, парень, and the courtesies не за что, до встречи, большое спасибо, добро
+  пожаловать, приятного аппетита. 21 MOVED byte for byte: thirteen to ninety from A2 (13) and a first exchange
+  from the phrases (как вас зовут, как тебя зовут, я не понимаю, сколько это стоит, вы говорите по-английски,
+  я не говорю по-русски, до завтра, где туалет), each `dropDup`ped where it was with its row in `_retired`.
+  7 of the 100 commonest lemmas are now on no deck (было, знаешь, все, потому, то, давай, бог) and 2.4% of
+  A1's sentence tokens are forms no A1 card shows.
+- **51 cards repaired**, each with its source in the record: the three tables and the three possessives'
+  sentences (finding 5); здравствуйте and здравствуй with Wiktionary's own labels; 22 verbs of motion with a
+  line saying which of the pair this is and naming the other (Wikipedia, "Russian grammar", revision
+  1382046455); the case on из-за, против, над and между (the same article); "noun after it" on fifteen
+  numerals and the thirteen moved ones (Wikipedia, "Russian declension", revision 1378080150); об and обо on о; у's second meaning reworded.
+- **The answer taken off its own question**: every bracket of an English side that holds a form the card
+  itself shows is wrapped (`uc-eg`, 25 cards) and hidden wherever the English side stands under "Say it in
+  Russian"; the Russian → English card is unchanged.
+- **An order for A1** (`russian-order.json`): 136 notes by hand — the courtesies, a first exchange, the
+  pronouns, ten verbs, the question words, zero to ten, the commonest function words, then the words finding 1
+  restored — then the frequency order with the days of the week from note 151 (day 31), the numbers above ten
+  from 201, the colours from 251, the months and the seasons from 301, and look-alikes forty apart. привет is
+  day one, the courtesies take three days, the pronouns end on day 6, мочь is day 10. Over the deck 86.8% of a
+  sentence's words have been met on arrival and 937 of 1,645 sentences can be read whole (647 of 1,500).
+- **`Russian — Sounds and spelling`** (27 notes, one card each, card type `rusound`, between the alphabet and
+  A1): nine cards on the vowels (о, а, е, я without the stress; ё, ю, ы, у; и and е after ж ш ц), twelve on
+  consonant letters and groups (ь, ъ, the [j] of е ё ю я, й, г as [v], ч in что, щ, ж and ш, ц, -ться, х, р)
+  and six rules (the letters that look Latin, the stress mark, hard and soft, final devoicing, assimilation,
+  silent consonants). Sounds and English comparisons are cells of Wikipedia's Help:IPA/Russian (revision
+  1383914368), rules its notes and sentences of "Russian alphabet" (1381885718) and "Russian phonology"
+  (1385867680); every example word is an A1 card with its speaker, A1's stress and the English Wiktionary's
+  transcription, copied by machine.
+- **The alphabet rebuilt from a source**: each letter's name, sounds and English equivalent are the three
+  cells of the Letters table of "Russian alphabet" (the same revision), each example word an A1 card with
+  Wiktionary's transcription. Same card type, fields, templates and ids. `alphabet.py` is deleted;
+  `build-russian-sounds.js` writes both decks.
+- **The phrases tiered by reading level** (97 A1, 42 A2, 45 B1, 25 B2, 17 C1, 18 C2, 230 no deck), their
+  description saying that the deck can begin beside A1; **the pace stated** in the alphabet, sounds, A1 and
+  phrases descriptions and held to the order by `russian-order.js`; **the counts recounted** on every run.
+- **`check-torfl.js`** asserts the pinned id in place of the positional one. **CI**: `russian-fix.js --check`
+  and `build-russian-sounds.js --check`. **Shared files touched**: `.claude/build-lang-decks.js` (one rule:
+  the Russian sounds deck ranks after the alphabet), `lang-decks.js` (regenerated), `checks.yml` (two steps).
+
+### What was decided against, and why
+
+- **Rebuilding any level, or fixing the selection rule in `select.py`.** A rebuild is not byte for byte, each
+  level is cut against the ones below it, and a changed rule re-selects all six.
+- **Re-ordering A2 to C2.** 93% of a card's sentence words have been met on arrival.
+- **Stress marks on the example sentences.** No open source marks them; an accentuator would be typing stress
+  by hand, and homographs (за́мок, замо́к) are where it would be wrong.
+- **A grammar deck** (the cases, aspect, ты and вы). The cards show the forms; the rules quoted on cards here
+  are the three a card could not be read without (motion, numerals, a preposition's case).
+- **Cards for всё, все, то, давай and the other forms.** Each is on its lemma's card, whose table and
+  sentences show it; весь's card glosses the two.
+- **Carding the refused film words** (умереть, смерть, бог, полиция, кровь, война: on no deck). The plan's
+  refusal is the owner's; where each belongs is a level's inventory, not a beginner pass.
+- **The case a verb governs, the comparative on every adjective, the instrumental of два.** Each needs its
+  Wiktionary entry read for some hundreds of cards.
+- **Subdecks for the sets.** The app deals subdecks in parallel, a day apart.
+- **A changed card type for the alphabet.** Its ids and templates are what a reader's progress hangs on.
+
+### Limits to know about
+
+- **The head's sentences are still long**: over the first fifty notes 47% of words met and 6 of 150 sentences
+  whole (62% and 8 before): courtesies arrive before the words their sentences use.
+- **A2 to C2 and the phrases were not read card by card**; the repairs above A1 are the verbs of motion.
+- **That the 49 additions are Elementary material is a judgement**, as the A1 description says.
+- **A reader who already holds A2 or the phrases keeps the 21 cards that moved** and meets them again in A1.
+- **насчёт names no case** (the article does not list it), and хорошо and ну share the first gloss "well".
+- **The sounds deck's small labels** (stressed, unstressed, last in the word) say where the letter stands in
+  the words under them; they are labels, not quoted rules. It has no card for the letters that sound as an
+  English speaker expects, and none for intonation.
+- **The bracket hidden on the English → Russian card stays hidden on that card's answer side**; the other
+  direction shows it.
+- **`extra.py`'s cards are in the record, not rebuilt in CI**: the cache it reads is 1.3 GB.
+- **The whole shelf is now 6,286 words, 474 phrases and 60 notes of letters and sounds: 1,363 days at the
+  default pace, 3.7 years**; привет is day 8 for a reader who finishes the alphabet first, A1 ends on day 120.
+
+## The Urdu beginner pass (2026-11-19)
+
+On request, the audit the Japanese, Mandarin, Spanish, Italian, German and Portuguese decks had been given:
+**what does a learner with no Urdu, and no knowledge of its script, meet in the order the shelf itself
+recommends** — Alphabet, A1, A2, B1, B2, then the phrases? Every figure was measured on the six decks as
+shipped that morning, at the language default of ten new cards a day with both directions together, which is
+five words a day. The rules are in the `.claude/urdu/` entry above and in `.claude/decks/README.md` ("The
+Urdu decks"); this section is the reasoning. No Hindi, Arabic or Persian pass had landed to borrow from.
+
+**The generator's claim was proved first**: one fetch of the live sources (kaikki, Tatoeba, the subtitle
+list, `wordfreq` on `PYTHONPATH`), then `--no-fetch` into a scratch copy, and all six files came out with
+the committed checksums. So, unlike the Spanish, German and Italian decks, a fault the generator can fix IS
+fixed in the generator, and only a decision about one card or one order is in a record.
+
+### What the audit found, by what it costs a beginner
+
+1. **The script cannot be sounded out, and no card showed a vowel mark.** 328 of A1's 500 headwords (66%)
+   have a short vowel no letter writes, 136 a و or ی that is one of two or three vowels, and only 89 can be
+   read off the letters alone (A2 91% ambiguous, B1 91%, B2 90%). The alphabet deck taught zabar, zer, pesh,
+   tashdid and jazm on one example each, and then no headword of any level carried a mark again; three
+   adverbs were printed without their do zabar and romanised -an (فورا fauran). No card taught do zabar,
+   khari zabar or the izafat.
+2. **The second commonest word of the language was on no card.** میں is "I" (ma͠i) and "in" (mẽ); the card
+   kept one etymology and gave "I". A card of two readings showed only the first (شکر śukr "thanks" over
+   the sense "sugar", śakar).
+3. **The greetings were late, on another deck, or nowhere.** Thank you was note 137 (day 39, the alphabet
+   first), yes 52, خدا حافظ 449 (day 101), سلام 425; آداب was B1's note 667 (day 395); سلام علیکم, اللہ حافظ,
+   how are you, what is your name, good morning and good night were in the phrases deck, last on the
+   shelf: day 762 on. On no card at all, for want of a Wiktionary entry: السلام علیکم and its answer,
+   مہربانی, براہ کرم, معاف کیجیے, جی ہاں, آپ کیسے ہیں, میں ٹھیک ہوں, and the postposition تک.
+4. **A1 was dealt by lemma frequency and the closed sets were scattered.** Day one was کا · میں · ہونا ·
+   کرنا · سے, and نے on day three is the list's doing, not a teaching choice. One to ten ran from note 11
+   to 416; eleven and twelve were 436 and 437, thirteen to nineteen in A2 (536 to 686), the tens in A1 and
+   A2, zero in B1; of the 72 compound numbers from twenty-one to ninety-nine, each of which has a form of
+   its own, 45 were carded (43 in B2, 2 in B1) though Wiktionary defines all 72. The days were notes 376 to
+   473. Four months of twelve were carded (two in A2, two in B1): Wiktionary defines all twelve, eight as
+   proper nouns, which `extract.py` does not read. The question words ran from note 16 (کیا) to 404 (کب).
+5. **The agreeing forms were missing where sentences use them most.** کا had no Forms row and no table:
+   کی and کے were on no card. میرا, ہمارا and تمہارا showed no feminine or plural (the pronoun entry led and
+   the determiner entry held the table); A1's sentences use میرے 33 times and میری 29. The 24 commonest verbs
+   of A1 (کرنا, جانا, دینا — the ones on Wiktionary's full table) showed the present, the continuous and
+   three imperatives but NO future, while the rarer verbs, on the generated table, did; ہونا showed تھا and
+   not تھی. Nouns were sound: 240 of 243 carry their gender, 160 an oblique plural.
+6. **The romanisation was two schemes.** It is Wiktionary's, and 87 of 3,799 fields carried another
+   system's letters (š for ś, č, ž, ḥ, ṣ, ẓ, ḵ, ğ, a curled ’ for ain, ē, ō, w, ṉ: 2 in A1, 12 in A2, 25
+   in B1, 46 in B2, 2 phrases). Three were wrong against their own spelling (توڑنا tornā, بڑھنا baṛnā, دراڑ
+   darār: Wiktionary's headword lines). Otherwise sound: the consonants of the Roman field agree with the
+   spelling on 3,480 fields, 175 more double a consonant the spelling writes once (no tashdid), 60 read a
+   ن as nasalisation; length is marked on 2,672, retroflexes on 326 of 328. The alphabet's 56 example
+   words carry the same romanisation as their level cards. Against the Hindi decks: 1,581 words are on
+   both shelves (by Wiktionary's Hindi spelling), 1,258 with the same Roman field; the rest differ by
+   Wiktionary's own conventions (a final ہ is -a here and -ā there, ain is written here).
+7. **Nothing the alphabet deck said about a sound could be traced.** Its description named "the standard
+   description of Urdu's alphabet and sounds". Sixteen of its English comparisons are not the ones
+   Wikipedia's key gives (p as in spin for spot, r as in Spanish pero, ں as in French bon, "a throat sound
+   in Arabic"), and "never starts a word", "light and clear" and "rare, in words from Persian and French"
+   are in no source read here. No Nastaliq face was installed where the decks were built: the rendering
+   had not been looked at.
+8. **Card ids were positions.** All six decks; a re-ordered A1 would have moved every schedule.
+9. **The reverse card was mostly sound.** No two notes share an English field (the generator's `not X`
+   labels); 9 groups share a first gloss in A1, 7, 11 and 29 above. 20 of 3,835 English sides contain
+   their own romanised answer, because the English word IS the loan (paisa, film, hajj). The pronouns'
+   meanings are Wiktionary's grammar wording.
+10. **Example sentences**: 7 words at the median (42 at most). On arrival 67% of a sentence's words had
+    been met in A1 and 89 of 1,051 sentences could be read whole (first fifty notes 57%, 6 of 150); 19% of
+    the words in A1's sentences were on no card of any level; 87 are about Tom or Mary. A2 has sentences on
+    340 of 750 cards, B1 254 of 1,000, B2 100 of 1,500.
+11. **The pace was stated nowhere**: the alphabet to day 12, A1 to 112, A2 to 262, B1 to 462, B2 to 762,
+    the phrases to 771; 3,855 notes, 2.1 years.
+12. **The levels are honest about what they are, except at the top.** No headword is a card of a lower
+    level (a form on a lower card: 4, 4 and 19). The median lemma rank of a level's first 300 is 188, 688,
+    1,520 and 3,010; 528 of B2's 1,500 are under two per million. B2's description did not say that it is
+    the top or why.
+13. **The phrases**: 49, of which 8 were spelled entirely with A1's cards, all everyday formulas; 33 use a
+    word no level cards (Arabic and Persian formulas). The order was Tatoeba's count.
+
+### What was built
+
+**In the generator** (`.claude/urdu/`; every level rebuilt, and the rebuild proved twice):
+
+- **The word with its vowel marks**, first on the forms line, wherever Wiktionary's headword line writes
+  them and it is the same word letter for letter (`extract.marked_of`, `build_deck.marks_item`): 361 of
+  A1's 537 cards, 578, 756 and 972 above. The do zabar and khari zabar a headword leaves out are there.
+- **Both readings of a spelling that has two** (`readings`): میں is `ma͠i · mẽ` with the postposition's
+  meanings, بہتر "better" and seventy-two. The reading is NOT written beside its sense: `English` is the
+  front of the reverse card (a screenshot caught that).
+- **The future on the full verb table** (`full_future`: its cells carry the pronoun and no tense tag), the
+  oblique infinitive on every table, and تھی / تھیں on ہونا: 63 verbs gained a future.
+- **A possessive's and کا's feminine and plural** (`table_entry`, `gendered`): the determiner entry's
+  table when the pronoun entry has none, which also gives وہ and یہ their oblique forms (اس, اسے, ان).
+- **One romanisation scheme** (`ur.roman_norm`, 91 fields and every table cell) and **a retroflex or a
+  breath the spelling shows** (`ur.roman_fit`: the three wrong ones, restored only when the consonants of
+  spelling and romanisation line up otherwise).
+- **The alphabet deck sourced**: every English comparison is a cell of Wikipedia's Help:IPA/Hindi and
+  Urdu (revision 1367857599), every rule a quoted phrase of "Urdu alphabet" (revision 1385216687), and
+  `alphabet.py --verify` checks 52 cells, 19 phrases and the four groups of letters that sound alike
+  against the two revisions. Four notes added: do zabar, khari zabar, the izafat, and و as a short u after
+  خ. Its description says what the script does not show, with the figures of finding 1.
+- **`words_below` reads the record**, so a level rebuilt alone is dealt the list it was dealt before a
+  card moved out of it.
+
+**In a record** (`.claude/decks/urdu-fixes.json`, applied by `urdu-fix.js`, on the German model):
+
+- **Note ids pinned** (`urdu-ids.json`, 3,855 rows seeded from the shipped positions, checked equal),
+  before anything moved. Checked in a browser with the decks as shipped: a reader holding the old
+  Alphabet, A1 and phrases with seven notes of each studied in BOTH directions took the three Updates and
+  kept the same 42 ids on the same words and letters with their schedules; the eight notes the phrases
+  deck dropped stayed on the device.
+- **72 cards moved down** (a move is a row, never a copy: `urdu-fix.js` takes the generator's own card,
+  and the old number goes to `_retired`). To A1: eight formulas of the phrases deck, آداب, zero and two
+  months from B1, thirteen to nineteen, six tens and two months from A2. To A2: 45 compound numbers from
+  B1 and B2.
+- **36 cards added**, their fields built by `inserts.py` with the generator's own code: eight months
+  (Wiktionary's proper-noun entries), 26 compound numbers (Wiktionary's entries no fill reached), and
+  two Tatoeba sentences as phrase cards (جی ہاں, 477094; میں بھی ٹھیک ہوں, 1580444), romanised by joining
+  Wiktionary's romanisation of each word.
+- **An order** (`urdu-order.json`, computed by `urdu-order.js` from the pinned number): A1's first 75
+  notes by hand, then frequency with eleven to a thousand from note 101, the days from 151 and the
+  months behind them, the colours from 201; A2 with twenty-one to ninety-nine as its last 71 cards; the
+  phrases by the lowest level that spells them. A greeting and thank you are day one, how are you day
+  four, zero to ten days 12 to 14, نے day 16.
+- **The descriptions**: each ends with a paragraph the record rewrites and recounts on every run — what
+  moved, the order, the pace, and on B2 that it is the top and why there is no C1.
+- **CI**: `urdu-fix.js --check`, `urdu-order.js --check`, `check-urdu.js` (now reading the pin).
+
+After it: A1 537 notes, A2 806, B1 994, B2 1,457, the phrases 41, the alphabet 60; 3,895 notes, 779 days.
+In A1 69% of a sentence's words have been met on arrival and 15% are on no card (67% and 19%).
+
+### What was decided against, and why
+
+- **A C1.** The plan's §10 stands: the source has nothing left, and B2's description now says so.
+- **Moving the romanisation off the front.** It is the owner's decision (the plan's §1), and finding 1 is
+  the reason for it: a new word cannot be read without it.
+- **Cards for السلام علیکم, please and تک.** No source the decks are built from defines them, and a
+  romanisation is never typed. آپ کیسی ہیں (Tatoeba 4272499) was left out for that reason: کیسی is on no
+  Wiktionary entry. The A1 description lists what is missing.
+- **A card for the silent و** (خواب). Wikipedia's article says it is not pronounced; Wiktionary romanises
+  the word xvāb. The two sources disagree, so the deck says nothing.
+- **Folding the phrases deck into A1.** Its eight A1 formulas moved; the other 41 are idioms, proverbs and
+  Arabic formulas, and they are now in reading order.
+- **Rewriting Wiktionary's meanings** (the pronouns' grammar wording, the 20 loans that name themselves)
+  and **shorter sentences for the head**: a content pass of its own.
+- **Feminine verb tables.** A table is one gender; the feminine is shown where it is irregular (the past)
+  and on ہونا.
+- **Subdecks for the sets.** The app deals subdecks side by side.
+
+### Limits to know about
+
+- **The head's sentences are still long**: over A1's first fifty notes 52% of words met (8 of 128
+  sentences whole); the courtesies have few sentences and the common words' are Tatoeba's.
+- **The marked spelling is Wiktionary's headword line**, on 68% of the cards; where the line is unmarked
+  the card shows none, and the marks are not checked against the romanisation.
+- **`roman_norm` is a rule over letters**: á (two cards) and EḌZ are left as the source writes them.
+- **Rebuilding one level needs the levels its added cards came from** rebuilt with it (`urdu-fix.js` says
+  which): a moved card is not stored in the record.
+- **`alphabet.py --verify` and `inserts.py --check` need the cache and are not CI steps.**
+- **The Nastaliq face**: screenshots were taken with Noto Nastaliq Urdu installed for the purpose (phone
+  width, right to left, no overflow); a device without a Nastaliq face falls back to Naskh, as before.
+- **A reader who already holds the phrases deck, A2, B1 or B2 keeps the cards that moved** and meets them
+  again where they now are.
+- **Not read card by card**: the 72 moved and 36 added cards were; the other 3,787 are as generated.
+
+1. **The words of a first conversation were late, in another deck, or nowhere.** bonjour was note 102 of
+   A1 (day 21), salut 99, pardon 150 (day 30), bonsoir 229 (day 46), de rien 307 (day 62), au revoir 349
+   (day 70). s'il vous plaît, s'il te plaît, excusez-moi, d'accord, enchanté and à bientôt were cards of
+   no deck; ça va, comment allez-vous and je m'appelle were in the phrases deck, which the shelf lists
+   after C2 (day 1,450 at the earliest). The generator's own description lists "greetings" first among
+   the syllabus themes; its word list is a frequency cut of film subtitles and prints none of these.
+2. **Twenty-nine everyday words were cards of no deck.** il y a, est-ce que, aujourd'hui and fois (four
+   of the commonest two hundred words of the list the decks are ordered by); the numbers treize to
+   dix-neuf, trente to quatre-vingt-dix and mille, so that A1 could count to twelve, then twenty, then a
+   hundred; and nord, sud, est and ouest. pouvoir, vouloir and devoir were A2 cards (days 97 to 120),
+   parce que was A2's note 114 though pourquoi is A1's, and mettre and premier were B1's notes 6 and 8
+   (day 207).
+3. **A1 was dealt by a subtitle frequency list.** Day one was de, je, pas, the articles and que. Two to
+   ten ran from note 67 to note 292, eleven and twelve were 407 and 376, the days of the week 324 to 374,
+   the months 360 to 413, and l'été was note 62 because the list counts été, the participle of être.
+4. **Nothing said how a word is read**, in the language where spelling says least. Of A1's 441 headword
+   forms, 89 end in a consonant letter that is not said, 116 hold a nasal vowel, 111 a final e that is
+   not said, 59 carry an accent, and 387 hold at least one spelling without its English value; 605 of
+   1,290 example sentences hold an elision. Every card prints IPA on its back, which says what the word
+   sounds like and not why, and nothing mentioned liaison, elision or the two kinds of h.
+5. **Ninety nouns printed the wrong article.** Where the dictionary's head line reads "m or f" the
+   generator printed la: la bus and la légume in A1, l'amour as une amour in A2, la poison, la graphique
+   and une hymne in C1, and 79 nouns for a person (la touriste, la médecin, une élève) with the masculine
+   nowhere on the card. 5 / 4 / 6 / 8 / 56 / 11 by level. Otherwise gender was sound: 209 of A1's 228
+   nouns carry their article (the other 19 are the days and months, by the generator's own rule), all 31
+   that elide carry un or une, and irregular plurals and feminines are given.
+6. **tu and vous did not say to whom.** tu read "you"; vous read "you, to you, yourself, yourselves". ne
+   and pas both read "not" and neither named the other. Reflexives and the passé composé with être were
+   sound: the five pronominal verbs carry their pronouns through every tense, and each verb names its
+   auxiliary (10 take être) and prints je suis allé(e).
+7. **Verbs were sound.** All 45 A1 verbs carry the present, passé composé, imparfait, futur simple and
+   impératif. Of the 135 verb forms their examples mark, 58 are present, 37 the infinitive, 29 the past
+   participle, 3 imperfect, 3 the present participle and 4 a tense the card does not show (ferais, meure,
+   vive, but).
+8. **The reverse card was sound.** No two notes of any deck had the same English and the same part of
+   speech unhinted — the generator already writes `not X` on such pairs. Two A1 pairs had the same
+   English under different labels (ne / pas, l'an / l'année). Notes that share only a first gloss: 15,
+   10, 24, 61, 106, 2 and 22 groups, A1 to the phrases, left alone. 46% of A1's notes ask with three or
+   more senses.
+9. **Example sentences are eight words at the median at every level**, and over A1 73% of their words
+   had been met when the card arrived (49% over the first fifty notes, 3 sentences of 149 readable
+   whole); 86% to 90% from A2 to C2, 95% in the phrases.
+10. **The phrases deck was last on the shelf and 153 of its 402 expressions are spelled with A1's
+    words.** Its description gave an order "by how common the expression is"; its subtitle claimed no
+    level. Seven of its cards were greetings whose example sentences were not the greeting (ça va
+    illustrated by Est-ce que ça va durer encore longtemps ?).
+11. **The pace was stated nowhere**: A1 was 87 days, the six levels 1,449 days (4.0 years), the phrases
+    81 more.
+12. **C2 holds 431 notes against C1's 3,231 because that is what its source prints.** The six pages of
+    the third-party list run 384, 554, 893, 1,673, 3,220 and 376 words; 72 more are authored for C2. The
+    generator's entry above says why the deck is kept and what its description tells the reader: the
+    top band of a subtitle corpus is its own character (science fiction, medicine, crime), not the
+    register a DALF C2 candidate is examined on.
+
+### What was built
+
+- **Card ids pinned** (`french-ids.json`), before anything moved. A1 (433 notes, highest 446) and B2
+  (1,653, highest 1,654) were already not positional, `paradigm-fix.js` having folded notes away. Checked
+  in a browser: a reader who had studied five cards of the old A1 took the Update and kept the same five
+  ids on the same five words with the same schedules, and all 433 old ids stood on the same word.
+- **A record of its own** (`french-fixes.json`, applied by `french-fix.js`), beside `paradigm-fixes.json`,
+  which stays the record of the folds and runs first. It was not built into `paradigm-fix.js` because
+  that file is three languages' paradigms and neither an order nor a pin is Italian's or Portuguese's.
+- **Forty-three notes for A1** (`insert`, ids 447 to 489): the 29 above, new; 7 from the phrases deck
+  (five rewritten with sentences that are the greeting, two verbatim); 7 from A2 and B1, verbatim but
+  for devoir, two of whose three sentences were the noun. `dropDup` takes the fourteen out where they
+  were; a reader who already holds the old card keeps it. Meanings and IPA are the English Wiktionary's
+  (kaikki, read 2026-11-16) or the moved card's own; every sentence is a Tatoeba sentence named by its
+  French and English ids in the entry's `why`, a Wiktionary usage example, or the moved card's.
+- **An order for A1** (`french-order.json`): 86 notes by hand — the courtesies, a first exchange, the
+  subject pronouns, être and nine verbs, ne and pas, the question words, zero to ten, the commonest
+  function words — then the frequency order with each closed set after the word that introduces it (the
+  days at notes 139–145, the numbers above ten at 173–191, the months at 202–213, the compass points,
+  the seasons, the colours) and look-alikes forty notes apart. Day one is bonjour, salut, bonsoir, au
+  revoir, merci; the courtesies take three days.
+- **The gender the dictionary gives** (`gender`, 90 notes): le first, as its head line prints it; for a
+  person both forms beneath (le touriste, la touriste; un élève, une élève); masculine alone where the
+  feminine it lists is regional (légume, poison). The headword's pin row is renamed, the number kept.
+- **Twenty notes rewritten** (`notes`): tu and vous say singular informal and plural or formal; ne and
+  pas each name the other with je ne sais pas; bonjour gains hello and loses a North American goodbye;
+  salut is marked informal; fourteen adjectives with one form for both genders say so. Six reverse-card
+  hints (l'an / l'année, s'il vous plaît / s'il te plaît, comment ça va / comment allez-vous).
+- **The phrases tiered by reading level**: 153 / 116 / 68 / 14 / 7 / 1 by the lowest level that spells
+  them (a regular -s, -x, -e or -es counted as spelled), 36 that use a word no level cards last. The
+  description says so and says the deck can begin beside A1.
+- **`French — Sounds and spelling`** (43 notes, one card each): 16 vowel spellings including the five
+  nasal vowels, 17 consonant spellings and endings (the six silent final consonants, -er, -ent), and 10
+  rules (the five accents, œ, elision, liaison, the two kinds of h, the space before ? and !). Every
+  position, IPA value and example is a row of Wikipedia's "French orthography" tables at revision
+  1385602140; the rules quote that article, "Liaison (French)" 1383148088, "Elision (French)"
+  1334000091 and "Aspirated h" 1348655490. Every example word is an A1 card whose own printed IPA agrees
+  with the row, with its speaker.
+- **The pace stated** in the A1, phrases and sounds descriptions (A1 is 96 days), and every description
+  count that moved corrected. Three "three apiece" counts were already wrong before this pass (A2 said
+  587, the file had 566) and are set to what is there.
+- **CI**: `french-fix.js --check` and `build-french-sounds.js --check`. `paradigm-fix.js --check` is
+  still run by no workflow: it is shared with Italian and Portuguese, whose own passes were under way in
+  parallel, so it was left for whoever owns all three to gate.
+
+### What was decided against, and why
+
+- **Running the generator.** `run.py` downloads the live kaikki and Tatoeba exports (about 760 MB) and
+  refreshes every gloss and sentence of the level it rebuilds; nothing in this pass needed it.
+- **Re-levelling A2.** Some eighty words a beginner's course teaches early are A2 cards (femme, temps,
+  travailler, acheter, comprendre). The boundary is the source's, A2 begins on day 97, and only the
+  five words above were moved.
+- **Re-ordering A2 to C2.** 86% to 90% of a card's example words have been met on arrival there.
+- **Subdecks for the sets.** The app deals subdecks in parallel, a day apart.
+- **A first-words deck**, for the Spanish reason: a reader who adds only A1 would go on missing them.
+- **Asking the reverse card with the first sense only.** No pair was truly ambiguous but the two fixed.
+- **Shorter sentences for the head.** The order moved the first fifty notes from 3 to 9 sentences
+  readable whole, and from 49% to 45% of words met: the head is now greetings, which sentences use less
+  than de and que. Replacing Tatoeba's sentences is a content pass of its own.
+- **English comparisons on the sounds cards** ("like the a in father"). The article gives none, so the
+  comparison is the speaker button.
+- **A grammar deck.** Nothing here could be quoted for a rule beyond what the cards already say.
+- **Cards for the other words no level has**: cas, instant, tour, sang, poche, fou, parole, origine and
+  some thirty more that only the phrases deck uses. Listed by `french-order.js --unspelled`.
+
+### Limits to know about
+
+- **The syllabus could not be cited.** That the courtesies and numbers are A1 material rests on the
+  generator's own list of the DELF A1 themes; the reference that turns themes into words is a book this
+  repository does not hold.
+- **The sounds deck quotes four articles and carries no English approximation.** A learner hears a
+  sound only through the device's French voice. Stress, intonation and the dropping of e in speech are
+  not carded: the articles do not treat them in a quotable rule. A1 has no noun with an aspirated h, so
+  that card's example words are mute-h words, labelled as such.
+- **Example words are chosen by a pattern and checked against the card's IPA**, not by ear. A word
+  whose printed IPA is its second pronunciation could be mis-filed; none was seen in the report.
+- **Eight cards of B1 to C1 are an inflected form beside its own headword** (le bijoux, délicate,
+  domine, paraphrase, financière, perce, redresse, étale). Found, not folded: none is a beginner's card.
+- **Fourteen notes left A2, B1 and the phrases.** A reader who holds those decks keeps the old cards
+  after an Update and meets the word again in A1, on a new id.
+- **`.claude/delf/check-delf.js` and `check-phrases.js` are not in CI.** Run by hand on 2026-11-16,
+  check-delf's "repairs are in the deck" assertion fails on main and on this branch alike (it looks for
+  a bare word where the headword carries its article), and the phrases deck's subtitle may not say DELF
+  or DALF, which is why it says "A1's words".
+
+## The Turkish beginner pass (2026-11-26)
+
+On request, the audit the Japanese, Mandarin, Spanish, Italian, German, Portuguese, Indonesian and Urdu decks
+had been given: **what does a learner with no Turkish meet, in the order the shelf itself recommends** — A1
+to C1, then the phrases? Every figure was measured on the six decks as shipped that morning, at the language
+default of ten new cards a day with both directions together, which is five words a day. The rules are in
+the `.claude/turkish/` entry above and in `.claude/decks/README.md` ("The Turkish decks"); this section is
+the reasoning.
+
+**The generator's claim was proved first**: one fetch of the live sources (kaikki 463 MB, Tatoeba's three
+exports, the subtitle list; the programme's PDF from its new address, the old one answering 404), then
+`--no-fetch` into a scratch copy. A1, A2 and B2 came out with the committed checksums. B1 differed in two
+sentence fields and C1 in one (Tatoeba's `Çok pis dövüştük` had gained its full stop; a new sentence of
+`masraf` sorted before an old one), and the phrases deck in the position of 11 of its 483 notes, every field
+and the description equal (the order is Tatoeba's count, which had moved). So the code is reproducible and
+the sources are live: unlike the Spanish, German and Indonesian decks, a fault the generator can fix IS fixed
+in the generator, and only a decision about one card or one order is in a record — the Urdu arrangement.
+
+### What the audit found, by what it costs a beginner
+
+1. **Every sentence is built of suffixed forms, and the cards showed a third of them.** Of the 4,561 words
+   in A1's 1,493 example sentences, 2,289 (50%) were a headword or a form some A1 card shows; 921 (20%) were
+   a form of an A1 word that NO card showed, by the dictionary's own tables: 316 possessed forms (`babam`,
+   `köpeğim`, `ihtiyacım`, `gözlerini`), 93 imperatives, 91 pasts and 88 presents in a person other than the
+   third, 56 aorists, 49 negatives, 43 adjectives with the copula (`üzgünüm`, `iyiyim`); and 1,351 (30%)
+   were no form of any A1 card (Tom 69 times; the question particle 64; `hava`, an A2 card, 17). A noun card
+   showed its plural and five cases (237 cards with the pronouns, 44 of them with a stem that changes:
+   `kitap → kitabı`, `ağız → ağzı`, `çocuk → çocuğu`) and no possessed form; a verb card the third person
+   of four tenses (the aorist's irregulars are there: `gelir`, `alır`, `olur`, `bilir`) and no negative, no
+   command, no form for siz. Of the 216 verb forms A1's sentences mark, 8 are the infinitive, 59 a form the
+   card shows and 149 neither. Vowel harmony was one sentence of each description ("a suffix's vowel
+   follows the vowels of the word") and on no card: nothing said that -ler / -lar or -i / -ı / -ü / -u are
+   one ending each.
+2. **The courtesies were weeks, months or years away.** `evet` was note 17 and `lütfen` 75 (day 15), but
+   `teşekkürler` was 129 (day 26) and `merhaba` 132 (day 27); `selam`, `günaydın`, `pardon` and
+   `affedersiniz` were A2 (days 104, 163, 176, 177), `sağ ol` and `buyurun` B1 (days 247, 249),
+   `hoş geldiniz` B2 (day 454), and `teşekkür ederim`, `rica ederim`, `iyi günler`, `iyi akşamlar`,
+   `iyi geceler`, `hoşça kal`, `güle güle`, `adınız ne`, `benim adım`, `kolay gelsin`, `afiyet olsun` and
+   `geçmiş olsun` were in the phrases deck, which the shelf lists after C1: day 861 at the earliest. On no
+   card at all: `nasılsın`, `nasılsınız` and `görüşürüz` (Wiktionary files them as phrases of one word; the
+   phrases stage wants two words and the level stages do not read phrases), and `özür dilerim` and
+   `iyiyim` (no entry).
+3. **A1 was dealt by subtitle frequency and the closed sets were scattered.** Day one was bir · bu · ben ·
+   sen · o. One to ten ran from note 1 (`bir`) to 322 (`dokuz`), the tens from 341 to 467, `sıfır` was B2's
+   note 249 (day 470) and `milyon` A2. The days of the week were notes 308 to 389, the months 364 to 433,
+   the seasons 291 to 470, nine colours 229 to 444 with `kahverengi` and `gri` in B2, the ordinals 224 to
+   300 with `dördüncü` and `beşinci` in B2. The pronouns: ben 3, sen 4, o 5, biz 101, siz 278, and `onlar`
+   on no card (the programme's inventory names it; the dictionary files it as a form of `o`, and `o`'s row
+   left its plural out). The question words: ne 7, neden 37, nasıl 39, kim 69, nerede 131, kaç 179, nereden
+   191, hangi 207, `niye` and `niçin` in A2, `nereye` and `ne zaman` on no card. var 18, değil 19, yok 28;
+   the question particle `mi` on no card (`select.py` excludes it by name), as `de`, "too" (11 sentence
+   words). The verbs were early (olmak 6 … almak 36) except `yemek` 95 and `içmek`, A2's note 91 (day 119);
+   `su` and `ad` were A2 too, though `meyve suyu` is an A1 card and `adınız ne` the first question.
+4. **Nothing said how a letter is read.** 219 of A1's 500 headwords contain a letter that does not have its
+   English value: ı 61, ş 49, ü 45, ç 36, ğ 26, c 25, ö 24, the circumflex 3, j 2 (A2 279 of 600, B1 485 of
+   999, B2 599 of 1,197, C1 510 of 997). No deck and no description mentioned a sound, the stress, or that
+   ğ is not a g.
+5. **Thirty-odd sentences of A1 showed another word.** A sentence was matched to a card by any cell of the
+   word's table: `demek` "to say" carried `Ben de gittim` ("I also went": `de` is its imperative too), `on`
+   "ten" three sentences of `onu / onun / ondan` ("him, his, from him"), `varmak` "to arrive" three of
+   `var` "there is", `iç` "inside" two of `için` "for", `etmek` `Et yer misin?` ("do you eat meat?"), `ay`
+   "moon" a bear (`ayı`), `mart` a seagull (`martı`), `doğu` "east" two births (`doğum`). 39 A1 cards changed
+   a sentence when the rules under "What was built" went in, 34 of A2, 43 of B1, 49 of B2 and 16 of C1.
+6. **The reverse card was mostly sound, and did not tell sen from siz.** A1 asks English → Turkish with
+   2.4 senses on average (173 of 500 notes have three or more). Notes sharing a first gloss: 6 groups in A1
+   (adam and insan, geri and arka, tüm and bütün, ilk and birinci, bot and çizme, şurası and orası — only
+   the last hinted, the generator labelling wholly identical English sides alone), 9, 10, 17 and 11 above,
+   19 in the phrases (35 of 42 notes hinted). 6 fronts in A1 contain their own answer, every one a loan that
+   is the same word in English (plan, park, jet, jeton) or a gloss that quotes it (22, 25 and 16 at B1 to
+   C1). Wiktionary tags a sense formal or informal and the cards dropped the tag: `hoş geldin` and
+   `hoş geldiniz` were both "welcome", `nasılsın` and `nasılsınız` would both have been "how are you".
+7. **The example sentences are short and half-readable.** Three words at the median at every level (8 at
+   most in A1, 13 in C1). In the order the cards arrive, counting a suffixed form as met only if a card
+   shows it, 46% of a sentence's words had been met at A1 (94 of 1,493 sentences readable whole), 51% at
+   A2, 56% at B1, 59% at B2, 62% at C1; over A1's first fifty notes 34%, with 2 of 150 sentences readable.
+8. **The pace was stated nowhere**, and no deck said where to start. A1 was 100 days, A2 ran to day 220,
+   B1 began on day 221, B2 on 421, C1 on 661, the phrases on 861: 4,776 notes, 957 days, 2.6 years.
+9. **The levels are cleanly cut, and A1 is a school syllabus.** No headword is a card of two decks. A
+   headword that is a form a lower card shows: 5 in A2 (`gelir` "income", `yazar` "writer"), 12, 9 and 3
+   above, every one a word in its own right. The median rank of a level's first 300 headwords in the
+   subtitle list is 464, 574, 1,857, 5,103 and 10,711: A1 and A2 are nearly as common as each other, because
+   A1 is the programme's themes (`silgi`, `uçurtma`, `zürafa`, `jeton`) and A2 took the common words they
+   left (`su`, `ad`, `hava`, `herkes`, `kapı`). Every description says, truthfully and at length, that the
+   scope is a syllabus's and not an exam's, and from A2 Folio's own.
+10. **The phrases were in the order of Tatoeba's counts, not of their level.** Of the 118 everyday phrases
+    11 are spelled entirely with words and forms an A1 card shows (7 more by A2, 3 by B1, 3 by B2, 2 by C1,
+    and 92 use a word or form no card shows); of the 304 idioms 21, 42, 26, 20, 9 and 186; of the 61
+    proverbs 5 in all and 56 none. 202 of the 483 have no sentence.
+11. **Card ids were positions**, on all six decks.
+
+### What was built
+
+**In the generator** (`.claude/turkish/`; every level rebuilt, and rebuilt again AFTER the record had moved
+cards, one level at a time in a scrambled order over the shipped decks: all six files equal to the first run):
+
+- **Two possessed forms on every noun row**, `my` and `his, her` (`kitabım`, `kitabı`; `arabam`, `arabası`),
+  read from the dictionary's table as the cases are: 1,880 cards on the five levels. **The negative of the
+  present and the two commands on every verb row** (`gitmiyor`; `git`, to sen; `gidin`, to siz): 593
+  cards. **A pronoun's plural where it is no card of its own** (`o`: `onlar`, `bu`: `bunlar`, `kim`:
+  `kimler`). Each cell is checked by its shape, and the command to siz against the corpus: the table's
+  `diyin` (391 in the subtitles; `deyin` 4,004) is dropped and reported, as a passive verb's missing
+  imperative block is (`bilinmek`).
+- **A sentence is no longer found by another word's spelling** (finding 5; `examples.forms_of`, strict): a
+  form that is another live headword's spelling, a cell of a pronoun's table, or a cell of the word a
+  verb's stem is (`var`). A number's suffix is not a word (`1972'de` had tokenised to `de`). Six listed
+  nouns are not shown by a sentence in which their spelling stands as a verb (`bin`, `et`, `yaz`, `yer`,
+  `de`, `iç`: `Bir otobüse bin`), and a hand table of five lines holds what no rule sees (`hala` for
+  `hâlâ`, `vardı`). The twin rule was tried on every such word first and took `Bir köpeğim var` and
+  `Saat kaç?`, which is why it is a list.
+- **The register of a sense, printed after its gloss** where Wiktionary tags it formal or informal:
+  44 cards, 19 of them phrases (`nasılsınız`: "how are you? (formal)"; `hoşça kal`; `lütfen`).
+- **`tr.words_below` reads the record**, so a level, or the phrases deck, rebuilt alone is dealt the list it
+  was dealt before a card moved out of it. `run.py` fetches the programme from its new address.
+
+**In a record** (`.claude/decks/turkish-fixes.json`, applied by `turkish-fix.js`, on the Urdu model):
+
+- **Note ids pinned** (`turkish-ids.json`, 4,776 rows seeded from the shipped positions and checked equal),
+  before anything moved. Checked in a browser with the decks as shipped: a reader holding the old A1 and the old phrases, with
+  25 and 27 notes studied in BOTH directions, took the two Updates ("38 new cards, 294 cards corrected";
+  "19 cards corrected, 16 cards dropped from the list (kept here, with their progress)") and kept all 104
+  card ids on the same words with their schedules; every one of the 983 old note ids still named its word,
+  and the 16 notes the phrases file dropped stayed on the device.
+- **31 cards moved down to A1** (a move is a row, never a copy; the old number goes to `_retired`): 16
+  everyday formulas of the phrases deck; `selam`, `günaydın`, `affedersiniz`, `pardon`, `ad`, `su` and
+  `içmek` from A2; `sağ ol` and `buyurun` from B1; `hoş geldiniz`, `sıfır`, `dördüncü`, `beşinci`,
+  `kahverengi` and `gri` from B2. No headword is carded twice on the shelf.
+- **7 cards added to A1**, their fields built by `inserts.py` with the generator's own code from the
+  English Wiktionary's entries and Tatoeba: `mi`, `de`, `nasılsın`, `nasılsınız`, `görüşürüz`, `ne kadar`
+  and `özür dilemek`, whose sentences are `özür dilerim`.
+- **An order** (`turkish-order.json`, computed by `turkish-order.js` from the pinned number): A1's first
+  100 notes by hand — the greetings and courtesies, the pronouns, a first exchange, sorry and excuse me,
+  this and that, var / yok / değil with `mi` and `de`, fourteen verbs (yemek and içmek among them), the question words,
+  zero to ten, five postpositions, five formulas — then frequency with twenty to a thousand and the
+  ordinals from note 121, the days from 151, the months and seasons from 161, the colours from 201, the
+  compass points from 301; the phrases by the lowest level that spells them, inside each subdeck (16 of
+  the 102 everyday phrases, 24 of the idioms and no proverb by A1's cards and forms). `merhaba`
+  and `teşekkür ederim` are day one, good morning to good night day three, `nasılsın` day five, the verbs
+  days 11 to 13, the question words days 14 to 16, zero to ten days 17 and 18.
+- **The descriptions**: each ends with a paragraph the record rewrites and recounts on every run — what
+  moved, the order, the pace, where to start, what a card shows since the pass, sen against siz, and on A1
+  what is still on no card and why.
+- **Two reverse-card hints** in A1, the generator's own `not …` label: `teşekkür ederim` and `sağ ol`,
+  both "thank you", which the record brought together.
+
+**`Turkish — Sounds and spelling`** (24 notes, one card each, card type `trsound`;
+`build-turkish-sounds.js` from `turkish-sounds.json`): the eight vowels, eight consonant letters (c, ç, g, ğ,
+j, r, ş, y) and eight rules — the circumflex, the stress, the suffix with e or a, the suffix with i, ı, ü or
+u, the present in -iyor, the final consonant that softens before a vowel, the suffix whose d becomes t, and
+the particles written apart (`mi`, `de`). Every sound and English comparison is a cell of the letter's row in
+the table of Wikipedia's "Turkish alphabet" (revision 1387730069), every note and rule a quoted run of that
+article, of "Turkish phonology" (1384242891) or of "Turkish grammar" (1379006387); `sounds.py --verify`
+fetches the three revisions and checks all 62 cells and quotations, and was seen to fail on an altered one.
+Every example word is an A1 card with its speaker and the English Wiktionary's transcription
+(`sounds.py --fill`), and **a rule's table of forms is read off the Forms rows of the A1 cards it names**
+(ev, gün, göz, kız, oda, okul: plural and locative), so a rule shows only what a card shows.
+
+**CI**: `turkish-fix.js --check`, `turkish-order.js --check`, `build-turkish-sounds.js --check` and
+`check-turkish.js` (which was in no workflow, and now reads the pin).
+
+After it: A1 538 notes, A2 593, B1 997, B2 1,191, C1 997, the phrases 467, the sounds deck 24; 4,807
+notes, 963 days. In A1 49% of a sentence's words have been met on arrival (46%) and 152 of 1,601 sentences
+can be read whole (94 of 1,493); over the first fifty notes 50% and 20 of 149 (34% and 2 of 150). A2 to C1:
+55%, 60%, 63% and 64% (51%, 56%, 59%, 62%), the new cells alone.
+
+### What was decided against, and why
+
+- **Changing §8 of the plan.** The spine is the programme's vocabulary, B1+ is folded into B1, the names
+  are English. The 38 cards A1 gained are said, in its description, not to be the programme's.
+- **A grammar deck.** The suffix rules that can be QUOTED are cards of the sounds deck, each with forms off
+  A1's own rows; the buffer consonants (`araba`, `arabayı`, `arabası`) and the verb's personal endings are
+  on the cards and have no rule, no sentence having been found to quote for them.
+- **More cells on a row.** The other persons of a tense (`gidiyorum`, `gittin`: 179 sentence words) would
+  need five more cells on every verb; the aorist negative (`gitmez`) and the potential likewise. A row is
+  eight cells on a noun and seven on a verb, three lines on a phone.
+- **Cards for `nereye`, `onlar`, `ne zaman`, `özür dilerim`, `iyiyim`, `Türkçe`, `Türkiye`.** The English
+  Wiktionary files the first two only as forms of another word, has no entry for the next three, and files
+  the last two as names, which no stage reads; a meaning is never typed. `onlar` is on `o`'s row, `özür
+  dilerim` is the sentences of `özür dilemek`.
+- **Moving `iyiyim, teşekkürler` to A1.** The phrases deck holds it beside `iyiyim, teşekkür ederim`, and
+  the generator tells the two apart with the label "not iyiyim, teşekkür ederim" — which, on the English →
+  Turkish front, is most of the answer. It stays where its twin is.
+- **Moving every common A2 word down** (`hava`, `herkes`, `kapı`, `zaten`). A1 is the programme's list
+  (finding 9); what moved is what a first exchange needs. A2 follows directly.
+- **Re-ordering A2 to C1**, where 51% to 62% of a sentence's words have been met; and **shorter sentences
+  for the head**, the median being three words already.
+- **Subdecks for the sets.** The app deals subdecks in parallel, a day apart.
+- **Hints above A1** (9, 10, 17 and 11 groups share a first gloss) and for the loans that name themselves.
+- **Cards for the letters read as in English**, and for the two l's and k's, which an English reader does
+  not misread.
+- **Help:IPA/Turkish as the source of the comparisons.** It is keyed by sound; the alphabet article's table
+  is keyed by letter, which is what a card is, and one source keeps the comparisons of one kind.
+
+### Limits to know about
+
+- **A word whose own spelling is two words is fixed only where it was read**: the six listed twins and the
+  five lines of the hand table are A1's shortest headwords. The same fault stands unread above A1
+  (`gelir`, `yazar`, `okur` are B-level cards).
+- **The forms are the English Wiktionary's table**, checked by shape and not by a second source, except
+  the aorist and the command to siz, which the corpus witnesses.
+- **`lütfen` reads "please (formal)"**: the tag is the dictionary's.
+- **That the 38 cards are A1 material is a judgement here**, not a citation: the programme's "Dil
+  İfadeleri" columns were not read for them, though 43 of the phrases deck's formulas occur in its text.
+- **A reader who already holds A2, B1, B2 or the phrases keeps the cards that moved** and meets them again
+  in A1.
+- **Rebuilding one level needs the levels its moved cards came from** rebuilt with it: a moved card is not
+  stored in the record.
+- **`inserts.py --check` and `sounds.py --verify` need the cache or the network and are not CI steps.**
+- **The head's sentences were not replaced**: over A1's first fifty notes half the words have been met.
+- **Not read card by card**: the 38 added and moved cards, the head, A1's short headwords' sentences and
+  the sounds deck were; the other 4,700 are as generated, with the new cells checked by rule.
+- **`selamünaleyküm` (C1) has two sentences that do not contain it**: its table carries stray cells. Seen,
+  left.
+- **The whole shelf is 4,807 notes: 963 days at the default pace, 2.6 years.**
+
+
+## The Latin beginner pass (2026-11-27)
+
+On request, the audit the Spanish, German, Russian, Urdu and Turkish decks had been given: **what does a
+learner with no Latin meet, in the order the shelf itself recommends** — A1 to C1, then the phrases? Every
+figure was measured on the six decks as shipped that morning, at the language default of ten new cards a
+day with both directions together, which is five words a day. The rules are in the `.claude/latin/` entry
+above and in `.claude/decks/README.md` ("The Latin decks"); this section is the reasoning. The plan's §1
+stands untouched: CEFR as a scope only, principal parts, macrons, full tables, the phrases deck, and §3's
+Italian voice.
+
+**The generator's claim was proved first**: one fetch of the live sources (kaikki 1.25 GB, the DCC list,
+Tatoeba's three exports, the 149 Latin Library pages), all five levels built, then `--no-fetch` again.
+The second run equalled the first byte for byte. Against the committed files: the same 5,250 words on the
+same levels, every dictionary field and every description but B2's equal; **26 sentence fields and the
+position of 133 notes differed**, every one of the 133 a word outside the DCC list, which Tatoeba's count
+orders, and Tatoeba's export had moved in the fortnight since. So the code is reproducible and one source
+is live: a fault the generator can fix IS fixed in the generator, and only a decision about one card or
+one order is in a record — the Urdu and Turkish arrangement. The phrases deck was NOT rebuilt: its order
+is Wikipedia's pageviews on the day it was fetched, and the pin now holds that order.
+
+### What the audit found, by what it costs a beginner
+
+1. **Nothing said how a word is read, and the speaker and the spelling describe two different
+   pronunciations.** 241 of A1's 500 headwords carry a macron; the descriptions call it "the marks over a
+   long vowel" and stop. No card or description gave the stress rule (about 95 of the 120 A1 headwords of
+   three syllables or more are stressed on the antepenult, which only the rule tells), or that c and g
+   are always hard, or what v, ae, oe, qu, a consonant i or a doubled letter is. The speaker is an
+   Italian voice reading the word without its macrons — the Church pronunciation — while the macrons
+   are the classical one: 138 of the 500 contain a letter the two read differently (v 60, c before a
+   front vowel 29, h 16, g before a front vowel 16, ae and oe 11, ti before a vowel 8, gn 6, sc 4). One
+   clause of each description said so ("rather than the classical one"); nothing said what differs.
+2. **Thirteen words of the Core Vocabulary were cards of no deck, and nobody knew.** `select.py` admits a
+   DCC word only through a Wiktionary entry of the DCC's part of speech — the guard written for `ā`, the
+   letter — and the two sources disagree on `alius` (rank 37), `nihil` (55), `alter` (148), `ūllus` (178),
+   `uterque` (243), `tot` (259), `quā` (336), `adversus` (460), `falsus` (633), `ecce` (643), `praesēns`
+   (822), `rēctus` (823) and `quasi` (938); the run prints no line for a word it drops this way. The
+   enclitics are left out as affixes: `-que` is rank 4 of the list, `-ve` 307, and `-ne` is on 24 words of
+   A1's own sentences (`estne`, `vīsne`). `ā` and `ē` were on no card either (19 and 13 words of A1's
+   sentences): `ab` showed no other form, and it was note 415, because the list files "ā ab abs" under ā.
+3. **The words of a first exchange were the last cards of A1, or nowhere.** `salvē` was note 496 of 500,
+   `valē` 499, `avē` 500 (day 100); `quaesō` 418, `minimē` 454. `grātiās agō`, `ita vērō`, `amābō tē` and
+   `ut valēs` were on no deck, though Wiktionary has an entry for each; `quid agis` was the phrases deck's
+   note 417 in Wikipedia's wording ("What are you doing?"), day 1,134. The description promised
+   "greetings and politeness" first among its topics.
+4. **A1 was dealt by the DCC rank and the closed sets were scattered.** Day one was et · sum · quī · in ·
+   nōn. One to ten ran from note 48 (ūnus) to 486 (novem); the question words from 85 (ubi) to 434
+   (nōnne), quis at 203; vōs was 123 and vester 271; the prepositions from 4 to 485. mālō was A2's note
+   211, apart from volō and nōlō. The months were on no deck (the plan's §7: their headwords are
+   capitals), kalendae was C1's note 408, nōnae C1's 1,485 and īdūs B2's 1,269: days 600 to 1,050.
+5. **The dictionary form was sound, with three faults.** All 212 A1 nouns show genitive, gender and
+   declension; 90 of 102 verbs four principal parts and the other 12 are deponent or defective by nature;
+   52 of 53 adjectives their endings; the seven deponents are flagged twice. But `trēs` showed a
+   nominative, an accusative and a vocative and no `trium` or `tribus` (a table row with no gender tag was
+   dropped: 11 cards on the five levels); `ferō, ferre, tulī, lātum` and its compounds read "third
+   conjugation" and nothing more (36 verbs whose head line says suppletive); and nothing teaches the
+   endings as patterns — every table is one word's.
+6. **The reverse card was mostly sound.** No two notes share an English side; 4, 2, 3, 6 and 11 groups
+   share a first gloss. But `hic`'s card printed "adverb, hīc" as the label over "here" — on the English
+   → Latin front — and 14 cards had a parenthesis that named the answer ("either... or... (seu...
+   seu...)", "wolf (Canis lupus)"). The front asks for the headword; the principal parts and the macrons
+   are on the back, and nothing said to say them.
+7. **Example sentences**: 4 words at the median (67 at most), three on 499 of A1's 500 cards. On arrival
+   64% of a sentence's words had been met as a form some card shows, and 304 of 1,497 sentences could be
+   read whole (the first fifty notes: 47%, 1 of 150); 24% of the words in A1's sentences are forms no A1
+   card shows and 10.5% are on no card of any level. 63 are about Tom or Mary. A2 has sentences on 740 of
+   750 cards, B1 874 of 1,000, B2 1,017 of 1,500, C1 714 of 1,500.
+8. **The pace was stated nowhere**: A1 to day 100, A2 to 250, B1 to 450, B2 to 750, C1 to 1,050, the
+   phrases to 1,175; 5,875 notes, 3.2 years.
+9. **The levels are honest about what they are, with one bad sentence.** No headword is a card of a lower
+   level (25, 26, 15 and 8 are a FORM a lower card shows: `lātus` beside `ferō`). The median of a level's
+   words in the classical count is 464, 152, 85, 29 and 11 per million. B2's and C1's descriptions read
+   "Of the others, 0 are the last words of the … Core Vocabulary".
+10. **The phrases** opened with Magna Carta, habeas corpus, anno Domini, memento mori, lingua franca: the
+    order of Wikipedia's readers. 157 of 625 are spelled entirely with forms an A1 card shows and 212 use a
+    word or form no level shows. None carries a macron, which the description says and the source
+    explains (§11).
+11. **Card ids were positions**, on all six decks.
+
+### What was built
+
+**In the generator** (`.claude/latin/`; all five levels rebuilt, then each rebuilt ALONE over the decks
+with the record applied, in the order C1, A2, B2, B1, A1: every file equal to the first run):
+
+- **A table row whose form has no gender tag** (`gendered`): `trium`, `tribus`, and the same on
+  `quisquam`, `complūrēs`, `ūnusquisque` and the hundreds — 11 cards.
+- **The shorter form on its word's card** (`forms_line`, `dcc_variants`): `ab` also `ā`, `abs`; `ex` also
+  `ē`; `atque` also `ac`; `ut` also `utī`; `deinde` also `dein`. Two sources must agree — Wiktionary's
+  head line calls it an alternative AND the DCC list names it; the first alone printed the Old Latin
+  `quei` on `quī` and `at` on `ad`. **An interjection's plural** (`valē`: `valēte`).
+- **A second headword is under the word, not over its meaning**: `hīc` is a Forms row of `hic`, and the
+  English side no longer names it. **A parenthesis that names the headword is dropped** (`unname`): 14
+  cards. A gloss that IS the word, because English borrowed it (forum, villa), is left.
+- **`suppletive` stays in the class line** (`short_class`): 36 verbs.
+- **The description of a level the DCC list gives nothing** (`ORDER_SPENT`: B2 and C1).
+- **`latin_level.words_below` reads the record**, and `extract.entry` / `extract.glosses` are the entry
+  builder shared with `inserts.py` (a refactor: `lex.json` and `classical.json` were re-extracted and
+  have the checksums they had).
+
+**In a record** (`.claude/decks/latin-fixes.json`, applied by `latin-fix.js`, on the Turkish model):
+
+- **Note ids pinned** (`latin-ids.json`, 5,875 rows seeded from the shipped positions and checked equal)
+  in a commit of its own, before anything moved. Checked in a browser with the decks as shipped: a reader
+  holding the old A1 and the old phrases, with 25 notes of each studied in BOTH directions, took the two
+  Updates ("17 new cards, 30 cards corrected"; "2 cards dropped from the list (kept here, with their
+  progress)") and kept all 100 schedules on the same words; every one of the 1,125 old note ids still
+  named its word, and the two notes the phrases file dropped stayed on the device.
+- **33 cards added**, their fields built by `inserts.py` with the generator's own code from the Wiktionary
+  entry (the list names a page and a part of speech; the macrons are the entry's). To A1: `nihil`,
+  `alius`, `alter`, `ūllus`, `uterque`, `tot`, `quā`, `ecce`, `-que`, `-ne`, `-ve`, `grātiās agō`,
+  `quid agis`, `ut valēs`, `ita vērō`, `amābō tē`. To A2: `adversus`, `falsus`, `praesēns`, `rēctus` and
+  the twelve months (the adjective entry, the sense that names the month). To B1: `quasi`.
+- **4 cards moved down** (a move is a row, never a copy): `mālō` from A2 to A1; `kalendae` and `nōnae`
+  from C1 and `īdūs` from B2 to A2. **2 phrase notes dropped** (`drop`, a row kind this record adds: the
+  phrases deck's card is of another type, so the A1 card is an insert and the phrase card is retired):
+  `quid agis` and `ita vero`. No headword is carded twice on the shelf.
+- **An order** (`latin-order.json`, computed by `latin-order.js` from the pinned number): A1's first 115
+  notes by hand — hello and goodbye, to be, I and you, not, and, yes and no on days 1 and 2; how are you,
+  thank you and please by day 5; the pronouns and possessives; -ne, num, nōnne, -que; fourteen
+  prepositions (days 10 to 12); fifteen verbs with one model of each conjugation (days 13 to 15); the
+  question words; one to ten (days 18 and 19); one model noun of each declension (days 20 and 21) — then
+  the pinned order with eleven to a thousand and first to third from note 121, yesterday, today and
+  tomorrow from 151, the colours from 201. A2 ends with the calendar, in the order of the year. The
+  phrases by the lowest level whose cards show every word's form: 165 by A1, then 117, 83, 45, 22, and 191
+  no level spells.
+- **The descriptions**: each ends with a paragraph the record rewrites and recounts on every run — what
+  was added and why, the order, the pace, what a card shows, what the speaker reads, and on B2 and C1
+  what the level is ranked by. Four reverse-card hints in A1 (`-que` not et, `-ve` not aut, `ut valēs` not
+  quid agis, `amābō tē` not quaesō).
+
+**`Latin — Sounds and spelling`** (38 notes, one card each, card type `lasound`; `build-latin-sounds.js`
+from `latin-sounds.json`): five rules (the two pronunciations, the macron, the stress, a doubled
+consonant, a vowel and m at the end of a word), eight vowels and diphthongs, twelve consonants, and
+thirteen patterns of endings — the cases, the five declensions, the four principal parts, the
+conjugations, a deponent. **The classical value is first and the Church value beside it**: each is a row
+of the key of Wikipedia's Help:IPA/Latin (revision 1385934515), placed by the column its letter stands in
+there, and `sounds.py --verify` PARSES THE KEY'S ROWS and passes a cell only where one row has that IPA,
+that column and that English approximation; every note and rule is a quoted run of the key's notes, of
+"Latin phonology and orthography" (1381667996), "Latin declension" (1385002572) or "Latin conjugation"
+(1367838080). 83 cells and quotations; it was seen to fail on a changed approximation, a changed column
+and a changed sentence. Every example word is an A1 card with its speaker and BOTH of Wiktionary's
+transcriptions, the one tagged Classical Latin and the one noted modern Italianate Ecclesiastical
+(`sounds.py --fill`, 113 words), and an ending card's table is copied from the A1 card it names. The
+description says what the speaker reads: the Church line, never the classical one.
+
+**CI**: `latin-fix.js --check`, `latin-order.js --check`, `build-latin-sounds.js --check` and
+`check-latin.js` (which was in no workflow, and now reads the pin).
+
+After it: the sounds deck 38 notes, A1 517, A2 768, B1 1,001, B2 1,499, C1 1,498, the phrases 623; 5,944
+notes, 1,188 days. In A1 66% of a sentence's words have been met on arrival (64%) and 325 of 1,543
+sentences can be read whole (304 of 1,497); 9.6% of the words are on no card (10.5%).
+
+### What was decided against, and why
+
+- **Changing `speechLang`**, the plan's §3. No device was found with a Latin voice; the deck now says
+  what the Italian one reads.
+- **Fixing `select.py`'s part-of-speech guard.** It would deal A1 thirteen more words and push thirteen
+  out of every level below it, each to a new id on another deck. The thirteen are in the record, on the
+  level their rank belongs to, and `inserts.py` says why.
+- **Macrons on the phrases.** The source prints none; marking them word by word from the level cards
+  would guess at every ablative (the plan's §11). The description says where the long vowels are.
+- **Moving the numbers and ordinals of A2 down, or the days' words.** A2's scope names them; A1 keeps
+  one to twelve, twenty, fifty, a hundred, a thousand and first to third, now together.
+- **Cards for `salvēte`, `nōmen mihi est`, `quod` "because" and `mīlia`.** Wiktionary files the first as
+  a form of salveō, has no entry for the second, files the conjunction under `quī`'s neuter (the card
+  shows the form, not the sense) and gives `mīlle` no plural on its head line; a meaning is never typed.
+  A1's description lists the first two.
+- **A full passive and the other subjunctives on a verb's table.** The plan's table is five indicative
+  tenses, the present subjunctive, the imperative, the infinitives and participles, active; 23% of the
+  words in A1's sentences are forms no A1 card shows, and most are other words, not other tenses.
+- **Sentences from classical authors, or shorter ones for the head.** Tatoeba is the only open source of
+  translated sentences; the head's are as long as the rest.
+- **A grammar deck apart.** The thirteen ending cards are in the sounds deck, each a quotation and an A1
+  card's own table; the adjectives' and pronouns' declensions and the uses of the cases have no card.
+- **Subdecks for the sets.** The app deals subdecks side by side.
+- **Hints above A1**, and for the loans that name themselves (`labor`, `honor`, `forum`).
+
+### Limits to know about
+
+- **The sentences are Tatoeba's of the day of the build**: a rebuild on another day moves a few, and the
+  order of the words outside the DCC list is held by the pin, not by the generator.
+- **The phrases deck was not rebuilt or re-proved**; `phrases.py` is as it was.
+- **`sounds.py --verify`, `sounds.py --fill` and `inserts.py --check` need the cache or the network and
+  are not CI steps.**
+- **The Italian voice was not heard**: what it does with a stress or a long vowel is described from the
+  Church pronunciation's rules, and the sounds deck says its stress was not checked.
+- **An added card's sentences are found by spelling**: `quā` has none rather than a relative pronoun's,
+  `Augustus` none rather than the emperor's; `tot` has two that differ by one word.
+- **A month is the dictionary's adjective**, so its English side reads "of January".
+- **`-ne`'s meaning is Wiktionary's description** ("Added to the end of a word … in a polar question"),
+  and `faciō` reads suppletive because its passive is `fīō`: the tag is the dictionary's.
+- **A reader who already holds A2, B2, C1 or the phrases keeps the cards that moved** and meets them
+  again where they now are.
+- **Rebuilding one level needs the levels its moved cards came from** rebuilt with it: a moved card is not
+  stored in the record.
+- **The head's sentences were not replaced**: over A1's first fifty notes 47% of a sentence's words have
+  been met, 5 of 148 sentences whole.
+- **Not read card by card**: the 37 added and moved cards, the head and the sounds deck were; the other
+  5,870 are as generated, with the changed fields read as a diff.
+## The Greek beginner pass (2026-11-27)
+
+On request, the audit the other shelves had been given: **what does a learner with no Greek and no Greek
+letters meet, in the order the shelf itself recommends** — the Alphabet, then A1, which is the last deck?
+Every figure was measured on the two decks as shipped that morning, at the language default of ten new cards
+a day with both directions together, which is five words a day. The rules are in the `.claude/greek/` entry
+above and in `.claude/decks/README.md` ("The Greek decks"); this section is the reasoning.
+
+**The generator's claim was proved first**: one fetch of the live sources (kaikki 221 MB, Tatoeba, the
+subtitle list; 366 MB), then `run.py --no-fetch --re-extract` and `alphabet.py`, and both files came out
+with the committed sha256 sums (Tatoeba had grown from 30,821 pairs to 30,823 and nothing moved). So a fault
+the generator can fix IS fixed in the generator, and only a decision about one card or one order is in a
+record — the Urdu split.
+
+### What the audit found, by what it costs a beginner
+
+1. **The form a verb takes after θα and να was on no card, except in the first person.** The table's
+   "future" block was one row (θα φάω). Wiktionary's table has all six "dependent" forms (φάω, φας, φάει,
+   φάμε, φάτε, φάνε) and the generator read only the cell tagged future. Of the 330 words A1's own sentences
+   put after να or θα, 94 were on no card; day one's first card, να, had the sentences Θα πάω να δω and Τι
+   θες να φας. Present, simple past (είδα, πήγα, ήρθα, είπα are all there), imperfect and imperative were
+   sound on 102 to 107 of 110 verbs, the thirteen -ομαι verbs included.
+2. **The twelve commonest word forms of Greek that no A1 card showed were all small words a card could have
+   shown**: στο, ένα, μια, στην, κι, δε, στον, στη, σ', απ', στα, γι'. σε's card said nothing of σε + the
+   article (στο to στους: 148 tokens of A1's sentences); ένας, τρεις, τέσσερις and κανένας had NO table,
+   because Wiktionary declines them by gender and case without a number and the table wanted a singular
+   (ένα 35 tokens, μια 28, τρία 6). 20.2% of the 6,910 word tokens of A1's sentences were forms on no card;
+   43 of the 300 commonest forms of the subtitle list, 362 of the 1,000.
+3. **The courtesies were late and the first conversation was not on the shelf.** γεια was note 91 (day 27
+   with the alphabet first), ευχαριστώ 67, παρακαλώ 96, συγγνώμη 123, αντίο 355, καλημέρα 362, καληνύχτα
+   370, καλησπέρα 406 (day 90), χαίρετε 458; ναι and όχι were early (26, 24). γεια σου, γεια σας, τι
+   κάνεις, τι κάνετε, με λένε, πώς σε λένε and χαίρω πολύ were cards of nothing — there is no phrases deck —
+   though each is an English Wiktionary entry; τι κάνεις and με λένε stood in one example sentence each.
+4. **A1 was dealt by lemma frequency and the closed sets were scattered.** Day one was να · είμαι · σε · ο
+   · και. One to ten ran from note 9 (ένας) to 455 (εννέα), zero was on no card, eleven and twelve were 490
+   and 466, thirteen to nineteen, forty and sixty to ninety on no card. The days ran 425 to 465, the months
+   472 to 493, six colours 382 to 497. εγώ, εσύ, αυτός, αυτή were notes 42 to 56, εμείς 245 and εσείς 231;
+   the weak pronouns μου σου του της μας σας τους were early (8 to 34) and τον, την, το are taught on ο's
+   table (the plan's §4). The question words ran from 15 (τι) to 316 (πόσος); the commonest verbs were
+   early (2 to 62) but τρώω 184 and πίνω 294; πάω was a card of nothing (now on πηγαίνω, finding 2's fix).
+5. **The romanisation follows the spelling, and nothing gave the sound.** The card has ONE romanisation
+   field, `Roman`: Wiktionary's (ELOT 743's letters with the accent kept), the same scheme in both decks
+   and on every table cell. It agrees with the Greek spelling on 500 of 500 headwords (`gr.translit`
+   reproduces every one) and marks the stress on all 464 words of two syllables or more. But it is a
+   transliteration: 169 of 500 hold a sequence an English reader says wrongly (ai 36, ei 35, oi 16, y 40,
+   nt 15, d for [ð] 42, g before e and i 16): kai is [ce], eímai [ˈi.me], ntomáta begins with [d]. `Say`
+   is not a romanisation at all: it is the Greek the speaker reads (the article and the noun), never shown,
+   and a needed duplicate of `Greek` since an attribute cannot hold markup. For a reader who has finished
+   the alphabet `Roman` repeats the Greek letter for letter; it stays, being the plan's §1 decision.
+6. **The alphabet deck taught the right things and could trace none of them.** It had the accent, the
+   diaeresis, ς inside the σ note, the five vowel pairs, αυ and ευ by what follows, μπ ντ γκ γγ τσ τζ and
+   γ before e and i. It did not have: γχ, the accent's place on a capital, the question mark (228 of A1's
+   1,483 sentences end in ;), a doubled consonant, σ as [z], the ι that is not a syllable (58 A1
+   headwords write an ι or υ before a vowel), or that the stress moves between forms. Its source was "the standard description of Modern
+   Greek". No source read here supports "a soft g made far back in the throat, almost gargled", "between
+   the a of cat and the a of father", "as in Spanish or Scottish English", "nearly the j of jam", or the
+   usage notes that told the six [i] spellings apart on the reverse card ("the ee of the feminine words and
+   endings", "the -αι of verb endings", "rare, in a few learned words", "the commoner of the two ways");
+   four letter names (γιώτα, κάπα, μι, νι) were not the ones Wikipedia's table gives. Nine of its 39
+   example words were not A1 cards. What the script hides, on A1's 500 headwords: 467 hold an [i], [e] or
+   [o] and 268 spell one otherwise than ι, ε, ο ([i]: ι 169 times, η 71, υ 41, ει 35, οι 16, υι 0; [e]: ε
+   157, αι 38; [o]: ο 244, ω 150); 146 need a two-letter spelling to be READ (αι 36, ει 35, ου 25, οι 16,
+   ντ 14, ευ 14, αυ 9, μπ 8); 127 end in ς; A1 has no headword with γκ, τζ, υι or a diaeresis.
+7. **Nouns and adjectives were sound; nothing said that the stress moves.** All 182 nouns show their
+   article and gender in the label (so the English → Greek card of φίλος and φίλη says which is wanted),
+   175 a genitive, 164 a plural, 179 the four cases in both numbers; 39 of 42 adjectives their three
+   genders. 101 noun tables hold a form stressed on another syllable than the headword (άνθρωπος,
+   ανθρώπου); the accent showed it and no label did. εγώ, εσύ, εμείς and εσείς have no table: Wiktionary
+   gives none.
+8. **Eight English → Greek fronts printed their own answer** (να, ο, θα, έχω, μπορώ, χρειάζομαι, μένω,
+   ας: the hand-written glosses carry a Greek example). Otherwise the reverse card was sound: no two notes
+   share an English side, 9 groups (20 notes) share a first gloss, 2.0 senses a note.
+9. **Sentences are four words at the median** (46 at most; three for 491 words, none for 2). In arrival
+   order 73.0% of a sentence's words had been met and 346 of 1,483 could be read whole (59.3% and 13 of
+   150 over the first fifty notes). 157 tokens are Τομ.
+10. **Every id was a position**, in both decks. **The pace was stated nowhere**: the alphabet 8 days, the
+    first greeting on day 27, A1 done on day 108.
+
+### What was built
+
+**In the generator** (`.claude/greek/`; A1 rebuilt, and generator plus record proved twice more to give the
+committed bytes). 306 of the 500 old notes are byte-identical in all eight old fields; no sentence, gloss
+order or id moved; the rest changed only by a rule below (Table 107, Forms 83, English 13).
+
+- **The six persons after θα and να** (`build_deck.table_html`: Wiktionary's "dependent" cells) on 102
+  verbs, in place of the one future row. Words after να or θα on no card: 94 → 44.
+- **A table for a word declined by gender without a number**: ένας (ένα, μια, μία, έναν, ενός), τρεις /
+  τρία, τέσσερις / τέσσερα, κανένας / καμία / κανένα.
+- **A word's other spellings on its forms line** (`extract.py` `variants`): what Wiktionary files as a
+  contraction, an alternative form or "a form before a vowel" of the word, no weak tag, at least 5,000 in
+  the subtitle list, eight at most — στο … στους on σε under `+ το`, κι, δε, απ', γι', μ', σ', πάω on
+  πηγαίνω, εφτά, οχτώ, συγνώμη. With the two above: the twelve forms of finding 2 are all on a card; A1's
+  sentence tokens on no card 20.2% → 14.2%; the commonest 300 forms on no card 43 → 14 (the fourteen are
+  misspellings and punctuation of the subtitle list, αυτόν, δυο and συνέβη), the commonest 1,000 362 → 279.
+- **`IPA`, a ninth field: Wiktionary's own transcription** under the romanisation, on 436 of the 500 (455
+  of 529); none is worked out here, and 24 are Wiktionary's narrow [ ] transcriptions as it gives them.
+  A card printed under an alternative spelling (μέρα, αγαπώ) takes that spelling's IPA or none.
+- **"stress moves"** beside a genitive or plural whose accent has left the headword's syllable
+  (`gr.stress_moved`): 51 nouns. A final ί that becomes a glide (παιδί, παιδιά) is not a move.
+- **The answer off its own question**: a bracket of the English side that prints the card's Greek is
+  wrapped in `.uc-eg`, hidden under "Say it in Greek" (8 cards); `check-greek.js` now refuses one outside.
+- **Wiktionary's register tag on a sense** that has one (`register`): γεια σου "(informal, singular)",
+  γεια σας "(formal, plural)" — and on five existing cards (παρακαλώ, μαμά, ζητάω, μωρό, αγόρι).
+- **The alphabet deck sourced** (`alphabet.py`): every IPA symbol and English comparison is a cell of
+  Wikipedia's Help:IPA/Greek (revision 1373072501), every letter's two names a cell of the Letters table
+  of "Greek alphabet" (1387421171), every rule a quoted phrase of those or of "Modern Greek phonology"
+  (1383354610), "Greek diacritics" (1378374654) or "Greek orthography" (1372376819). `--verify` checks 32
+  comparisons, 24 names and 19 phrases against the five revisions. One letter-pair added (γχ) and **ten
+  reading rules** (card type `el-read`, one card each: final sigma, the accent on a capital, the question
+  mark, the six spellings of [i], ε / αι and ο / ω, γ κ χ before e and i, the ι that is no syllable, a
+  doubled consonant, σ as [z], the stress that moves). The six single letters that share a sound name
+  themselves in English on their sound side; a quotation is hidden where the sound side is the question.
+  36 of the 40 letter and pair examples are A1 cards with A1's own romanisation, IPA and first meaning (the other four
+  are the spellings A1 has no word for).
+
+**In a record** (`.claude/decks/greek-fixes.json`, applied by `greek-fix.js`, on the Urdu model):
+
+- **Note ids pinned** (`greek-ids.json`, 539 rows seeded from the shipped positions before anything moved;
+  579 now, none retired). From the files: all 539 old ids name the same word or letter. In a browser, with
+  the decks as shipped: a reader holding the old Alphabet and A1 with 34 notes scheduled in BOTH directions
+  pressed the two Updates and kept all 68 schedules on the same words and letters; all 539 old ids named
+  the same word in the device's store afterwards; the type gained its IPA field and the alphabet its second
+  card type; a note the shipped deck does not have (one was planted) stayed on the device with its progress.
+- **29 cards added to A1** (ids 501 to 529), their fields built by `inserts.py` with the generator's own
+  code from each one's Wiktionary entry: γεια σου, γεια σας, τι κάνεις, τι κάνετε, με λένε, πώς σε λένε,
+  πώς σας λένε, χαίρω πολύ, τα λέμε, ευχαριστώ πολύ, δεν καταλαβαίνω, δεν ξέρω, πόσο κάνει, τι ώρα είναι,
+  καλή όρεξη, στην υγειά σου, zero, thirteen to nineteen, forty and sixty to ninety. Sentences are the
+  picker's, from those no card of the deck already shows; five cards name theirs by Tatoeba id, because
+  the picker matches words and τι κάνεις is also "what are you doing?".
+- **An order** (`greek-order.json`, computed by `greek-order.js` from the pinned number): 86 notes by hand
+  — the courtesies (two days), a first exchange, the pronouns, to be and to have, the weak pronouns, the
+  commonest verbs, the question words, zero to ten — then frequency with eleven to a thousand from note
+  101, the days from 151 with the months behind them, the colours from 201. γεια σου is the first card,
+  τι κάνεις day 3, με λένε day 4, zero to ten days 15 to 17.
+- **The descriptions**: each ends with a paragraph the record rewrites on every run from `greek-order.js`'s
+  `facts` — the order, the pace, what a card shows, and on A1 where the shelf ends.
+- **CI**: `greek-fix.js --check`, `greek-order.js --check`, `check-greek.js` (never a step before; it now
+  reads the pin). **Shared files touched**: `checks.yml` (those three steps), `lang-decks.js` (regenerated).
+
+After it: the alphabet 50 notes / 90 cards, 9 days; A1 529 notes, days 10 to 115. In arrival order 76.3% of
+a sentence's words have been met and 478 of 1,544 sentences can be read whole (73.0% and 346 of 1,483).
+
+### What was decided against, and why
+
+- **An A2 or a phrases deck.** Each Greek level is asked for on its own. What it would take: an A2
+  inventory in `inventory.py` and its `SCOPE`, one run, every card read; `words_below` already reads A1's
+  shipped file, the 29 added cards included. The seasons, six more colours, αυτόν and the ordinals above
+  third belong there. A phrases deck is the plan's phase 3: Wiktionary has the entries (καλώς ήρθες,
+  χρόνια πολλά, καλό ταξίδι were looked at and left for it).
+- **Moving the romanisation off the card, or a respelling in its place.** §1.3 is the owner's. A phonetic
+  respelling would be typed or worked out by rule; Wiktionary's IPA is quoted, and the alphabet deck's key
+  is the same page's.
+- **An IPA worked out from the spelling for the 74 cards without one.** Reading Greek is regular but the
+  glide, the medial μπ / ντ and loanwords are not; a rule that is right nine times in ten prints a wrong
+  sound on fifty cards.
+- **Adding the words to `inventory.py`.** A1 is cut at 500, so each would push a frequency word off the
+  only deck and renumber the rest.
+- **Tables for εγώ and εσύ, αυτόν in αυτός's table.** Wiktionary has none; a form is never typed. The weak
+  forms are cards.
+- **A continuous-future row** (θα τρώω). It is θα and the present, both on the card; θα's own card says
+  what it does.
+- **A teaching order for the letters, or subdecks for the sets.** Alphabetical order is every primer's, and
+  the app deals subdecks side by side.
+- **Changing `Say` for ο/η γιατρός and σύζυγος.** `check-say.js` (not a CI step; it fails for other shelves
+  too, and failed for these two cards before the pass) notes the speaker says one article; it cannot say a slash.
+- **Removing the film vocabulary** (σκοτώνω, θάνατος): the plan's "Known, left".
+
+### Limits to know about
+
+- **The head's sentences lean on words that arrive later**: over A1's first fifty notes 47.6% of sentence
+  words have been met (12 of 142 sentences whole), against 59.3% by frequency.
+- **74 cards have no IPA**, the phrases and να, τι, που, από, μου among them; 24 show Wiktionary's narrow
+  transcription, whose e̞, ɛ and ɔ the alphabet deck's key does not list.
+- **πώς σε λένε, πώς σας λένε, καλή όρεξη, στην υγειά σου and two numbers have no sentence**; a phrase's
+  romanisation is Wiktionary's headword line, question mark and capital included (Póso kánei?).
+- **The reading rules quote five pages** and were chosen by what A1 needs: nothing on δεν πειράζει-style
+  sandhi, on λ and ν before the glide, or on intonation. The plain line above each quote is this pass's
+  paraphrase. A bracket hidden on the English → Greek card stays hidden on that card's answer side.
+- **That the 29 additions are A1 material is a judgement**; the A1 description says which were added.
+- **Not read card by card**: the 29 added cards, the alphabet and the head of A1 were; the rest is as
+  generated. The browser checks (the Update press; each changed card type photographed front and back at
+  390 px, no overflow, the accents and the final sigma rendered) were scratch scripts.
+- **`alphabet.py --verify` and `inserts.py --check` need the network or the cache and are not CI steps.**
+- **Byte-identity depends on live sources**: on 2026-11-27 kaikki and Tatoeba still gave the committed A1.
+
+## The Old English beginner pass (2026-11-27)
+
+On request, the audit the other shelves had been given, with one difference in the question: **the learner is
+a READER** — nobody speaks Old English — who follows the order the shelf recommends, the Alphabet and then
+Level 1, which is the last deck; the measure is how soon a page of real prose can be read. Every figure was
+measured on the two decks as shipped that morning, at the language default of ten new cards a day with both
+directions together, which is five words a day. The rules are in the `.claude/oldenglish/` entry above and in
+`.claude/decks/README.md` ("The Old English decks"); this section is the reasoning. The plan's §1 stands
+untouched: a level is a band of frequency, no speaker, the IPA, the Modern English descendant.
+
+**The generator's claim was tested first, and it was half true.** One fetch of the live sources (kaikki 140 MB;
+Project Gutenberg's main site answered 503 for maintenance all day, so the two books came from its mirror,
+where the files are the Latin-1 originals), then `--no-fetch`. The alphabet came out with the committed
+checksum. Level 1 did not: the same dictionary fields on every card, but **two words swapped at the band's
+edge, 278 notes in another place and 39 sentence fields changed** — because Tatoeba's Old English had grown
+from 745 translated sentences to 805 since 2026-11-09, and Tatoeba is BOTH part of the corpus the band is
+ranked on and the source of the sentences. Cut back to the sentences of that day (ids up to 14107058) the
+build gave the same 500 words with 9 notes in another place and 6 sentence fields changed, every one traced to
+a sentence edited since. So the code reproduces and one source moves; a band other levels are built on cannot
+move, and the export is now pinned in the repository (below). After the pass the two decks were rebuilt from
+an emptied cache, from the UTF-8 copies and from the Latin-1 mirror copies, with the record applied: the same
+bytes each time.
+
+### What the audit found, by what it costs a reader
+
+1. **The commonest forms Ælfric wrote were on no card.** Level 1's 500 lemmas own 79.5% of the 112,000 running
+   words of the corpus, but the forms PRINTED on its cards were 73.2%. The gap was the commonest words of
+   all: sē's card, note 1, showed one cell of its thirty (`table_html` cut a declined word's table at the first
+   row repeating the first row's tags, to drop an adjective's weak half, and a cell with two forms — sē, þē —
+   repeats at once): þām 1,357 tokens, þǣre 620, þæs 608, þone 571, in all 3.0% of every word of the corpus.
+   bēon had no table at all (the walk wanted a past, and its past is wesan's: biþ 528, bēoþ 272); gōd showed
+   its noun's eight cells (betera, sēlra repeat at once); hwā and hwæt none (declined by gender with no number);
+   twēġen its genders run together; and no adjective its weak declension (40 of 43 have one in Wiktionary:
+   se ēċa, þā hālgan, ælmihtigan). 4.3% of the corpus was in a card's own Wiktionary table and not printed.
+2. **The texts do not spell as the cards do, and nothing said so.** Wiktionary prints early West Saxon; Ælfric
+   wrote late. forþan (427 tokens) for forþon, būton for būtan, swilce, betwux, þisum (236) for þissum, sceolon
+   for sċulon, byrig: 2.5% of the corpus was a spelling Wiktionary files under a Level 1 word in an entry of its
+   own and no card showed. `men` (121) was counted for man "one", which has no plural.
+3. **The "real example sentences" were neither real nor cited.** 196 of 500 cards had one; of the 382 of four
+   words or more, 6 stand in Thorpe or Sweet — the rest are compositions by Tatoeba's contributors in the last
+   few years (24 about Tom, Mary or Þōmas; 30 in wynn). No card named a source, and the generator's header said
+   "most of them from Ælfric". In arrival order 57.3% of a sentence's words had been met as a form a card shows
+   (41.6% over the first fifty notes), 44 of 460 could be read whole, and 26.0% were on no card.
+4. **The alphabet deck taught the right things and could trace none of its comparisons.** It had þ and ð as one
+   sound, æ, ƿ, the macron as an editor's, ċ ġ sċ ċġ, h after a vowel, hw hl hn hr, f s þ between voiced
+   sounds, y, the diphthongs, double consonants and unstressed ġe-. Its source line named Sweet's *Primer*,
+   "Sounds", which says none of the comparisons it made: "like German See", "like German so", "as in British
+   hot but with rounder lips", "like Dutch g", "as in Italian or in bookcase", "a trilled or tapped r" (the
+   key: "The exact nature of the rhotic /r/ is unknown"), "the wh of Scottish which", i as "the i of sit"
+   (the key: f**ee**t), e as "the e of bet" (Spanish t**e**). Seven example glosses were typed by hand. It did
+   not say that Thorpe prints no macron and no dot (of the 728 Ælfric sentences now on the cards, none has
+   either, 598 print ð and 332 an acute), that ie is y in a late text (19 headwords), how the two kinds of
+   IPA bracket differ (291 headwords between slashes, 201 between brackets, 8 with none — and 9 slashed
+   words hide an f, s or þ that is said voiced), or where the stress falls when it is not first (87 headwords;
+   51 begin with ġe-). What Level 1 asks: 244 headwords carry a macron, 52 a ċ, 87 a ġ, 66 an f, s or þ between
+   voiced sounds. Level 1 prints ċ and ġ consistently, and no IPA disagreed with its headword's macrons or
+   dots (0 of 492).
+5. **Verbs: the position-read tables were right except where Wiktionary prints two.** Twenty verbs were
+   compared cell by cell with Wiktionary's rendered pages, whose cells carry their slot in a class
+   (`1|s|pres|ind-form-of`): 288 of 346 cells equal. Every misplaced form was in forsēon, rǣdan or āhebban,
+   whose pages have a second table (Anglian, or a weak conjugation): the walk read on, and the second table's
+   indicative plural stood in the subjunctive's cell (8 of Level 1's 136 verbs). Otherwise sound: 135 of 136
+   had present, past and subjunctive by person, the infinitive, 133 the inflected infinitive, 130 the
+   imperative, 128 the participle with ġe-; all 56 strong verbs their class and three principal parts.
+6. **Nouns were sound, bar the class.** 191 of 192 show gender, 190 a genitive, 185 a plural and the four cases
+   in both numbers; the mutated plurals (mann / menn, bōc / bēċ, fōt / fēt) are on the forms line. None named
+   its declension, though each Wiktionary table does.
+7. **Level 1 was dealt by frequency, which is right for a reader, with the small sets apart.** Day one was
+   sē · and · hē · wesan · on. hē was note 3, hit 25, hēo 32; wesan 4 and bēon 15; ēower 102 beside ūre 37;
+   the question words from 64 (hwæt) to 458 (hwæþer); the numbers from 34 (ān) to 462 (þūsend), with six
+   (rank 592), nine (614), ten (1,172) and eight (1,174) beyond the band; magan 36 and cunnan 252. The dual
+   (wit, unc) is on no card: ten tokens in the whole corpus. No days or months are carded.
+8. **The English → Old English card cannot be made hard, and one printed its answer.** The front is the
+   English field alone: no IPA, no descendant. But 125 of the 225 cards with a descendant lead with a gloss
+   that IS the descendant (hūs "house") and 28 have a gloss spelled as the headword (and, hand, word, gold):
+   that is the language, not a fault. swā's gloss said 'often doubled as "swā swā"'; þus carried a run-on
+   quotation ("thus#* late 9th century, translation of Bede's…"). No two notes share an English side; 9 pairs
+   share a first gloss.
+9. **Every id was a position**, in both decks. **The pace was stated nowhere**: the alphabet 9 days, Level 1
+   done on day 109.
+10. **Where the shelf ends.** A reader who has finished Level 1 meets, in every hundred words of Ælfric, 79
+    that are a form on a card (73 before), 12 that are forms of words beyond the level and 9 that are names
+    (Iohannes, Petrus) and spellings no Wiktionary entry matches. Of the 53 words of the Lord's Prayer in
+    the text Wikipedia prints, 5 are on no card (ġehālgod, tōbecume, ġeweorðe, dæġhwamlīċan, gyltendum); of the
+    first twelve sentences of Sweet's reading texts, 22 of 174 (25 before). Ælfric's *Colloquy* was not
+    measured: no open text of its Old English gloss was found.
+
+### What was built
+
+**In the generator** (`.claude/oldenglish/`; both decks rebuilt, and generator plus record proved three times
+to give the committed bytes). The same 500 words; no gloss order, IPA, descendant or id moved. Fields changed
+by a rule below: Examples on 477 cards, Forms 211, Table 62, English 3; all 500 ids as they were.
+
+- **`build_deck.halves`**: a declined word's strong and weak halves, found where the first cell's tags come
+  round AGAIN after other cells — sē has its thirty cells, gōd its own table — **and the weak declension shown**
+  (40 adjectives). **A word declined by gender without a number** (hwā, hwæt) and **in the plural only**
+  (twēġen / twā / tū).
+- **`extract.verb_table`**: stops at a second table's infinitive (8 verbs: the card shows the West Saxon
+  table), and tables a verb with no past (bēon). After it, twenty verbs again: 323 of 330 cells equal, the
+  seven being forms the page prints and the kaikki extract does not have (wesan's wese, wist, wesaþ); none in
+  a wrong cell.
+- **"also in the texts"** (`build_deck.also`): one line under the key forms, on 52 cards — a spelling is
+  printed only when two sources agree: Wiktionary files it under the word in an entry of its own (an
+  alternative form, or a form of it) AND the corpus prints it at least five times for that word, and no form
+  on the card is already that spelling under `oe.fold`. The spelling is Wiktionary's.
+- **A noun's declension** on its forms line (179 of 192: strong a-stem, weak, strong consonant stem), as its
+  Wiktionary table's template names it — not in the label, which is part of the English side: bearn and ċild
+  are both "child", and two labels differing by "a-stem" and "z-stem" would have passed for two questions.
+- **Ælfric's sentences, with Thorpe's own translation and page** (`thorpe.py`, `examples.py`). The
+  Gutenberg transcription keeps text and facing translation as the two cells of a table row. A pair is made
+  only where the two cells have the same number of paragraphs and a paragraph pair the same number of
+  sentences; a sentence pair also gives its clauses where both sides break at the same number of ; and :;
+  and every pair must pass an anchor check (at least 0.6 of the Old English words whose lemma is known have a
+  Wiktionary gloss word or descendant of that lemma in the English). 1,396 sentence and clause pairs pass;
+  52 were read, all correct. A card takes Ælfric's two best first, then the best of either source, "best" being four to
+  twelve words and the fewest words the reader has not met by rank. **Every sentence carries its
+  reference**: "Ælfric, Catholic Homilies I, ed. Thorpe (1844), p. 278" or "Tatoeba 1346715". Sentences on
+  477 cards (196), 728 of the 1,043 Ælfric's; met on arrival 71% (57.3%), on no card 18% (26.0%).
+- **Tatoeba pinned** (`tatoeba-ang.tsv`, 57 KB: id, Old English, the shortest translation; CC BY 2.0 FR).
+  `corpus.py` counts only the sentences the ranking was first counted on (`TATOEBA_CUT`); `examples.py` reads
+  the file. `run.py --snapshot-tatoeba` rewrites it, as a decision. `run.py` falls back to Gutenberg's mirror.
+- **`FORCE`**: `men` is mann's. **`.uc-eg`** hides a bracket that prints the card's own headword on the
+  English → Old English front (swā); a "compare Old Norse þat" is dropped; a quotation run into a gloss is
+  cut (þus).
+- **The alphabet sourced** (`alphabet.py`): every IPA symbol and English comparison is a row of Wikipedia's
+  Help:IPA/Old English (revision 1355663743), the letter given each symbol one its Examples cell prints in
+  bold; every rule a quoted phrase of that key's notes, of "Old English phonology" (1364038675) or of the
+  Orthography section of "Old English" (1388030632). `--verify` checks 51 comparisons and 30 phrases. The
+  41 notes keep their letters and ids; one added (⁊, which with ƿ and ᵹ is in Tatoeba's sentences; ꝥ is in no
+  source text and stays as a scribe's letter), and **eight reading rules** of card type `oe-read`, one card
+  each: the macron, the IPA line, ie against y, the dots, þ against ð, f s þ between voiced sounds, the stress,
+  Thorpe's acute. A quotation is hidden where the sound side is the question. Every example word is a Level 1
+  card with that card's IPA and first meaning; what two rules say about the cards themselves (a tie in a
+  diphthong, no macron or dot in an Ælfric sentence) is asserted against Level 1 on every run.
+
+**In a record** (`.claude/decks/oldenglish-fixes.json`, applied by `oldenglish-fix.js`, on the Greek model):
+
+- **Note ids pinned** (`oldenglish-ids.json`, 541 rows seeded from the shipped positions in a commit of its
+  own before anything moved; 550 now, none retired). In a browser, with the decks as shipped: a reader holding
+  the old Alphabet and Level 1 with 30 notes of each scheduled in BOTH directions pressed the two Updates and
+  kept all 120 schedules; all 541 old ids named the same word or letter in the device's store afterwards;
+  every note took the new file's fields (the sanitizer rewrites `&#x27;` and `&quot;` as the characters and
+  drops nothing); the alphabet gained its second card type; a note the shipped deck does not have (one was
+  planted in each) stayed on the device with its progress.
+- **An order** (`oldenglish-order.json`, computed by `oldenglish-order.js` from the pinned number, which is
+  the rank of 2026-11-09): frequency, with ONE rule — a small closed set arrives together where its commonest
+  member falls. Eight sets, 40 words: hē hēo hit hīe (notes 3 to 6), wesan bēon (7, 8), iċ þū wē ġē, the six
+  modal and preterite-present verbs, mīn þīn ūre ēower, seven question words (day 23), the numbers above one
+  (day 34), the four verbs with ne- built in. Day one is sē · and · hē · hēo · hit.
+- **The descriptions**: each ends with a paragraph the record rewrites on every run from the counts and from
+  `oldenglish-order.js`'s `facts` — the order, the pace, what a card shows, and on Level 1 where the shelf
+  ends. (What share of Ælfric the cards cover is the generator's figure, in the description's body.)
+- **CI**: `oldenglish-fix.js --check`, `oldenglish-order.js --check`, `check-oldenglish.js` (never a step
+  before; it now reads the pin, and wants a reference on every sentence). **Shared files touched**:
+  `checks.yml` (those three steps), `lang-decks.js` (regenerated), `changelog.js`.
+
+After it: the alphabet 50 notes / 92 cards, days 1 to 10; Level 1 500 notes, days 10 to 110.
+
+### What was decided against, and why
+
+- **Level 2.** Each level is asked for on its own. What it would take: `run.py --level l2` (ranks 501 to
+  1,000, whose words are another 6.1% of the corpus; 1,001 to 2,000 are 4.1%), every card read, and one thing
+  first — `select.py` cuts the band by rank and does not read `words_below`, so it relies on the ranking
+  standing still, which the pinned Tatoeba file now holds and a newer kaikki extract could still disturb. Level
+  2 joins `SHELF` in `oldenglish-fix.js` and is seeded into the pin from its first build.
+- **Adding six, eight, nine, ten, hwonne or the dual to Level 1.** A level is a band of frequency (§1): the
+  description says which level each belongs to.
+- **A hand-written head of greetings**, as the living languages were given. There is no conversation to
+  prepare for; the commonest words first is already the order that reaches a page soonest.
+- **Dropping Tatoeba's sentences.** They are short, mostly in the cards' own spelling, and the only sentences
+  62 cards have; the reference says what they are.
+- **Macrons and dots added to Ælfric's sentences**, or his spelling normalised. Marking length word by word
+  would guess; the reader of a real edition meets exactly this text, and three rule cards say how to read it.
+- **An IPA worked out for the 8 headwords with none**, or a phonetic line where Wiktionary gives only the
+  phonemic. The rule card says what the slashes hide.
+- **Grammar cards** (the cases, the declensions as patterns), as Latin's sounds deck has. The tables are on
+  the cards now; a pattern card would need a source quoted for each ending, and is a deck of its own.
+- **A leak fix for the 125 cards whose gloss is the descendant.** The gloss is the meaning.
+- **Widening `oe.fold`** (mann / man, eall / eal). It would move the ranking.
+- **Subdecks for the sets.** The app deals subdecks side by side.
+
+### Limits to know about
+
+- **The pairing of Ælfric's sentences is automatic.** 52 of the 1,396 pairs were read and were
+  right; the 728 on the cards passed the same check and were not read one by one. A clause pair begins in lower case and ends where
+  Thorpe's ; or : stood. Thorpe's English is of 1844 ("thou", "ghostly"), and "Jesus" where the text has
+  "se Hælend".
+- **96 words share a sentence with another card**, and 23 have none.
+- **"also in the texts" is only what Wiktionary files**: þǣra, micclum, þissere and worulde are common in
+  Ælfric, match no entry and are on no card.
+- **A verb whose page has two tables shows the first**; the second's forms reach the card only through the
+  line above (rǣdde, rǣddon).
+- **The sounds are a reconstruction**, and Wikipedia's key is one account of it: its comparisons are
+  approximate by its own notes, and the plain line above each quotation is this pass's paraphrase.
+- **Byte-identity depends on kaikki**, which is live: on 2026-11-27 it gave the committed Level 1. Project
+  Gutenberg's own UTF-8 copies were not reachable that day; the mirror's Latin-1 files gave the same decks as
+  their conversion.
+- **`alphabet.py --verify` needs the network or the cache and is not a CI step.**
+- **Not read card by card**: the alphabet, the head of Level 1, the eight sets and the cards named above
+  were; the rest is as generated, with the changed fields read as counts. The browser checks (the Update
+  press; ten card faces of each deck photographed front and back at 390 px, no overflow, þ ð æ ƿ, the macrons
+  and the dotted ċ ġ rendered in the site's font) were scratch scripts.
 
 ## The DELE card-by-card audit, beyond A1 — the batch log
 
@@ -5695,6 +9533,11 @@ are the same file seen from further in. Guarded by `.claude/test-deck-update.js`
 
 ### A LANGUAGE DECK CAN BE STUDIED BY FREQUENCY
 
+· **"BY FREQUENCY" IS WITHDRAWN (Nov 2026).** It was offered only while a deck's notes happened to be in
+memory, read the field `Simplified` alone, and re-sorted the day's cards after `buildSession` had already
+chosen them, so it never decided which words arrive. The count is baked into the deck FILES instead
+(`mandarin-order.json`, `spanish-order.json`); a stored choice of it reads as Ordered. What follows is
+the entry as it stood.
 · **A LANGUAGE DECK CAN BE STUDIED BY FREQUENCY** (`DECK_ORDERS`'s fourth entry, `uDeckWordFreq` /
 `sortByFrequency` / `deckOrdersFor` / `entryCanFreq`; Sep 2026, on request). The exam lists these
 decks are built from are alphabetical by reading, an ordering with no teaching in it — a reader
@@ -5708,3 +9551,206 @@ MEASURED**: the median count is 57 at Level 1 and 7 at Level 5, and **1 at Level
 order and only genuinely common words move. **Offered ONLY where it can act** — `deckOrdersFor` steps
 the cycler past it on a deck with no examples, an option that is drawn and does nothing being worse
 than one that is not drawn.
+
+
+## The Swahili beginner pass (2026-11-27)
+
+On request, the audit the other shelves had been given: **what does a learner with no Swahili meet, in the
+order the shelf itself recommends** — A1 to C1, then the phrases? Every figure was measured on the six decks
+as shipped that morning, at the language default of ten new cards a day with both directions together, which
+is five words a day. The rules are in the `.claude/swahili/` entry above and in `.claude/decks/README.md`
+("The Swahili decks"); this section is the reasoning. The plan's decisions (`docs/swahili-decks-plan.md` §1)
+stand; its second, "no script deck and no romanisation", is kept in the letter — the new deck teaches
+sounds and agreement, not a script.
+
+**The generator's claim was proved first**: one fetch of the live sources (kaikki 86 MB, the four OPUS
+corpora, Tatoeba's three exports), then every level into a scratch copy. B1, B2, C1 and the phrases came out
+with the committed checksums; A1 and A2 differed in one sentence field each (`kufunza`, `sanaa`: Tatoeba had
+gained sentences). So the code is reproducible and the sources are live: a fault the generator can fix IS
+fixed in the generator, and only a decision about one card or one order is in a record — the Urdu and
+Turkish arrangement.
+
+### What the audit found, by what it costs a beginner
+
+1. **Every sentence is agreement and conjugation, and the cards showed almost none of it.** Of the 9,427
+   words in A1's 1,414 example sentences, 4,918 (52%) were a headword or a form some A1 card showed. 863
+   (9%) were a conjugated form of an A1 verb no card showed (`unaweza` 22, `alikuwa` 22, `siwezi`,
+   `anataka`): a verb's row was its stem and its negative infinitive (`kutosoma`: 14 of Tatoeba's 34,079
+   Swahili words) on all 1,170 verb cards of the shelf, and no subject prefix, tense marker, negative or
+   command stood anywhere. 488 (5%) were "of" — `ya` 367, `za`, `cha`, `vya` — which `select.py` excludes by
+   name as "a grammar point"; `ya` is the commonest word of A1's sentences and was on no card. 295 (3%) were
+   an agreeing form of an A1 word its card did not show (`hilo` 21, `huu` 17, `hili` 17, `langu` 8,
+   `zangu`): an adjective or possessive showed three class pairs of five and the n class's singular only,
+   and 12 of A1's 40 stems showed nothing — `hii`, "this", the numbers `-moja`, `-tatu`, `-nne`, `-tano`,
+   `-nane`, and `-ngapi`. 125 were `nina`, `ana`, `sina`, `kuna` …, forms of `kuwa na`, to have, whose card
+   had no row and no sentence. No card said what a class does: 224 of 231 A1 nouns carried their class, 94 a
+   plural, and the 103 n-class nouns had no row at all, so nothing said `nyumba` does not change.
+2. **Nothing said how a word is read.** 218 of A1's 500 headwords hold a spelling an English reader says
+   wrongly: 20 begin with an m or n that is a syllable (`mtu`, `nchi`), 28 have the ng of finger, 20 ch, 25
+   sh, 11 ny, 7 an Arabic dh or gh, 41 a j, 119 two vowels together (A2 405 of 750, B1 565, B2 828, C1 794).
+   No deck and no description mentioned a sound or the stress. The speaker is `sw-KE`: the device's Swahili
+   voice, silent where there is none, and it reads `Word` — a stem (`-zuri`) bare, a noun without its class.
+3. **The courtesies were months or years away.** `habari` was note 40 (day 8) and `jambo` 64, but
+   `tafadhali` 155 (day 31), `asante` 380 (day 76), `samahani` 419, `kwa heri` 449, `shikamoo` 498 (day
+   100); `hujambo` was B1's note 236 (day 298), `sijui` A2; `asante sana`, `habari gani`, `habari ya
+   asubuhi`, `usiku mwema`, `jina langu ni`, `jina lako nani` and `ni saa ngapi` were in the phrases deck,
+   day 1,053 at the earliest; `sijambo`, `kwa nini`, `sielewi` and `pole sana` were on no card.
+4. **A1 was dealt by corpus frequency and the closed sets were scattered.** Day one was na · kwa · ni ·
+   kuwa · hii. One to ten ran from note 22 (`-moja`) to 495 (`mbili`, the last but five); `ishirini` 470,
+   `hamsini` 486, the other tens in B1, B2 and C1, `sifuri` B2's note 541 (day 559). The days were notes 457
+   to 481; the months — which A1's own description names — were the last 150 notes of A2 (days 221 to 249).
+   The pronouns: `mimi` 66, `wewe` 95, `yeye` 107, `wao` 117, `sisi` 208, `ninyi` 412. The question words:
+   `nini` 28, `gani` 94, `nani` 120, `wapi` 193, `ngapi` 410, `lini` 418, `vipi` 500. The verbs were early
+   (`kuwa` 4 … `kuja` 57) except `kula` 289 and `kunywa` 417.
+5. **Some cards showed another word.** `kuwa`, to be, note 4: all three sentences were `wa`, "of" (`watu wa
+   ajabu`); `kula`, two of three were `la`, "of". `unga`, flour, showed `kujiunga`, to join (an etymology the
+   card leaves out); `amba` showed `kwamba` and `-enye` `kwenye`, both cards of their own. And note 43 was
+   the verb "to begin" printed `kwanza` (Wiktionary's head; `kuanza` stands beside it in the table), with
+   three sentences of `kwanza`, "first". `check-swahili.js`'s test that a verb is printed as an infinitive
+   had stood inside a comment since it was written and never ran.
+6. **The two directions were mostly sound; the phrases' hints were not.** A1 asks 1.6 glosses on average
+   (81 notes with three or more), 3 pairs share a first gloss, none is hinted and one front names its answer
+   (`shilingi`). In the phrases deck 44 notes carry the generator's `not …` label and on 37 the label prints
+   a word of the card's own answer (`jina langu`: "not jina langu ni"; `kutia saini`: "not kutia sahihi").
+7. **The sentences are long for a beginner and half-readable.** Six words at the median in A1 (35 at most;
+   119 over ten), seven or eight above. In arrival order, a form met only if a card shows it, 44% of a
+   sentence's words had been met at A1 (10 of 1,414 sentences readable whole; 30% and 0 of 147 over the
+   first fifty notes), 61%, 68%, 73% and 75% at A2 to C1. Tatoeba's Swahili is 4,353 pairs; no card carries
+   a sentence's id.
+8. **The pace was stated nowhere.** A1 was 100 days, B1 began on day 251, C1 on 751, the phrases on 1,051:
+   5,534 notes, 1,107 days, three years.
+9. **The levels are cleanly cut.** No headword is a card of two decks. The phrases were one list in the
+   order of their corpus counts, the 121 the corpora never use last and alphabetical; 68 of them are spelled
+   entirely with words and forms an A1 card now shows.
+10. **Card ids were positions**, on all six decks.
+
+### What was built
+
+**In the generator** (`.claude/swahili/`; every level rebuilt, and rebuilt again AFTER the record had moved
+cards, over the shipped decks: all six equal to the first run):
+
+- **A verb's row is Wiktionary's conjugation table** (`extract.verb_cell`, `build_deck.verb_cells`): the
+  present for I and for he or she (`ninasoma · anasoma`), the tails the table prints for the past, future
+  and perfect (`-lisoma`, `-tasoma`, `-mesoma`: nothing is composed), the negative present (`sisomi ·
+  hasomi`; `si` for `kuwa`), the two commands (`soma · someni`; `njoo · njooni`). `kuwa na` shows all six
+  persons, their negatives, `kuna` and `hakuna`. 1,159 verb cards on the five levels; the negative infinitive
+  is gone.
+- **An agreeing word's row is the five class pairs** — m-wa, m-mi, ji-ma, ki-vi, n, singular · plural
+  (`sw.class_cells`). kaikki flattens the table and drops a repeated cell, so the list is rebuilt from the
+  column each form stands in (`agree_t`); a cell that cannot be placed with certainty is left out. Of 1,003
+  cells on the lower four levels, 415 are confirmed by Wiktionary's own form entries ("ma class (VI)
+  inflected form of -angu") and none is contradicted; the rest have no form entry to check. The
+  demonstratives and the numbers have a row for the first time (101 cards carry the five pairs).
+- **A noun's plural is shown where it is spelled as the singular** (`nyumba`, plural `nyumba`), and a
+  second plural where the dictionary lists two (`rafiki · marafiki`); a greeting shows its form "to several
+  people" (`hujambo`: `hamjambo`).
+- **A sentence is found only by what the card shows** (`examples.forms_of`): the entries the card shows; a
+  verb's bare stem only where it is its command; never a spelling that is another card's own headword;
+  the five class pairs, not the locative cells (`mwili` is "body"). `kuwa na` is found by its cells (it had
+  no sentence). 43 A1 sentence fields changed, 15, 12, 11 and 3 above; the Forms field of 260, 412,
+  509, 703 and 651 cards.
+- **`-anza` is printed `kuanza`** (`sw.HEAD_INF`), its table's cells (built on `kwanza`) not shown. Its
+  note keeps its number; the pin's key was renamed by hand, once.
+- **`jina langu` is left out of the phrases** (`select.EXCLUDE`), a fragment of `jina langu ni`.
+- **`swahili_level.words_below` reads the record**, so a level rebuilt alone is dealt the list it was dealt
+  before a card moved out of it. `check-swahili.js` reads the pin, knows the new labels, and its
+  infinitive test runs. `card.css` keeps a cell of the row whole on a phone.
+
+**In a record** (`.claude/decks/swahili-fixes.json`, applied by `swahili-fix.js`, on the Turkish model):
+
+- **Note ids pinned** (`swahili-ids.json`, 5,534 rows seeded from the shipped positions) before anything
+  moved. Checked in a browser with the decks as shipped: a reader holding the old A1 with 120 notes studied
+  in BOTH directions took the Update ("46 new cards, 283 cards corrected") and kept all 240 card ids on the
+  same words with their schedules; a reader holding the old phrases with 60 notes in both directions took
+  it ("1 card corrected, 17 cards dropped from the list (kept here, with their progress)") and kept all 120
+  schedules, 104 ids on the same phrase and the 8 notes the file no longer lists still on the device. All
+  5,534 shipped ids: 5,491 on the same word, one on the same note under its corrected headword, 41 retired
+  by a move, one by the drop.
+- **41 cards moved down to A1** (a move is a row, never a copy): 16 everyday formulas of the phrases deck,
+  the twelve months and `sijui` and `polepole` from A2, `hujambo`, `thelathini` and `-a bluu` from B1,
+  `sifuri`, four tens, `robo` and `kasoro` from B2, `themanini` from C1.
+- **5 cards added to A1**, built by `inserts.py` with `build_deck.build` from Wiktionary's entries and
+  Tatoeba: `-a`, `si` (its one sense printed as Wiktionary words it), `sijambo`, `-wili`, `kumi na moja`.
+- **An order** (`swahili-order.json`): A1's first 120 notes by hand — greetings and answers, courtesies,
+  pronouns, is and is not, a first exchange, farewells, this, that and "of", to be and to have, the
+  possessives, fifteen verbs, the question words, zero to eleven, the clock, the parts of the day — then
+  frequency with thirty to a thousand from note 131, the days from 151, the months from 161, the colours
+  from 201; the phrases by the lowest level that spells them (68, 41, 34, 37, 15, and 72 none).
+- **Five reverse-card hints** in A1 (`hujambo`, `habari gani` and `mambo`; `nzuri` and `sijambo`); a moved
+  card loses the label its old deck gave it, and a hint that would print a word of the answer is refused.
+- **The descriptions**: each ends with a paragraph the record recounts on every run — what moved, the
+  order, the pace, what a card shows, and on A1 what is still on no card and why.
+
+**`Swahili — Sounds and spelling`** (41 notes, one card each, card type `swsound`;
+`build-swahili-sounds.js` from `swahili-sounds.json`): 26 sounds — the five vowels, the doubled vowel, the
+stress, and 19 consonant spellings — each the row of the key of Wikipedia's Help:IPA/Swahili (revision
+1265646459) that carries its symbol, read off the page by `sounds.py --fill` (symbol, example,
+transcription, meaning, English approximation, footnote: no cell is typed); and 15 rules — no tones, the
+noun classes, concord on the adjective, on "of", on this and that and on the numbers, the animate nouns, ni
+and si, the subject prefix, to have, the tense markers, the negative, the short verbs, the commands, the
+clock — each a quoted run of "Swahili" (1387179866), "Swahili grammar" (1387011184) or "Date and time
+notation in Africa" (1339899124), with **a table of forms read off the Forms rows of the A1 cards it
+names**. `sounds.py --verify` fetches the four revisions and checks all 62 cells and quotations, and was
+seen to fail on an altered one. A sound's A1 examples are the first three words A1 deals that have it.
+
+**CI**: `swahili-fix.js --check`, `swahili-order.js --check`, `build-swahili-sounds.js --check` and
+`check-swahili.js` (which was in no workflow).
+
+After it: sounds 41, A1 546, A2 736, B1 997, B2 1,493, C1 1,499, the phrases 267; 5,579 notes, 1,116 days.
+`hujambo` and `sijambo` are day 1, thank you and please day 2, the pronouns days 4 and 5, my name is day 6,
+the verbs days 14 to 16, zero to eleven days 18 to 20, the days of the week days 31 and 32, the months days
+33 to 35. 63% of the words of A1's sentences are a headword or a form an A1 card shows (52%); in arrival
+order 53% have been met (44%) and 36 of 1,472 sentences can be read whole (10 of 1,414); A2 to C1 66%, 73%,
+77% and 79% (61%, 68%, 73%, 75%). Over A1's first fifty notes 27% and 3 of 98 (30% and 0 of 147): the head
+is greetings, whose sentences were not chosen for it.
+
+### What was decided against, and why
+
+- **Composing the tensed forms** (`alisoma` from `a-` and `-lisoma`). The table gives the tail and the
+  rule; the card prints the tail and the sounds deck quotes the rule. So `alikuwa` is still a form no card
+  shows whole, and the 53% above counts it as unmet.
+- **All six persons on every verb**, the subjunctive (`asome`) and the object markers: a row is seven
+  cells, four lines on a phone. `kuwa na` alone carries six persons, and the rule card on the subject
+  prefix is read off it.
+- **Cards for `kwa nini`, `sielewi`, `pole sana`, `tutaonana`, pleased to meet you.** Wiktionary files the
+  first as a spelling of `kwani` and has no entry with a meaning of its own for the others; a meaning is
+  never typed.
+- **Moving the ways of asking a price or more of the "how are you" twins** (`bei gani`, `pesa ngapi`,
+  `habari yako`). Each is told from its twins by a label that names them; they stay together.
+- **Fixing the phrases' 34 remaining hints that print a word of the answer.** They are written by
+  `.claude/dedupe-glosses.py`, the shelf-wide pass; not this pass's file.
+- **A card for two vowels being two syllables, and for the days being numbered from Saturday.** No
+  sentence was found to quote in the four pages; the deck's description says so.
+- **Re-ordering A2 to C1**, **shorter sentences for the head** (Tatoeba's Swahili is 4,353 pairs), and
+  **subdecks for the sets** (the app deals subdecks in parallel).
+- **A sentence's Tatoeba id on the card.** The generator finds sentences by rule; none is chosen by hand.
+
+### Limits to know about
+
+- **Not read card by card.** The 46 added and moved cards, the head, the changed A1 sentences and the
+  sounds deck were; the other 5,400 are as generated, with the new cells checked by rule and 415 of them
+  against Wiktionary's form entries.
+- **The forms are the English Wiktionary's tables**, not checked against a second source. `-enye` and
+  `-enyewe` show one cell for m-mi: the list does not carry the other.
+- **`nzuri`, "I'm fine", still shows sentences of the adjective** (the same spelling), and a few of
+  Tatoeba's sentences carry typos (`ua` for `au`).
+- **Whether a device reads Swahili was not tested**: headless Chromium has no voices.
+- **A reader who already holds A2, B1, B2, C1 or the phrases keeps the cards that moved** and meets them
+  again in A1.
+- **Rebuilding one level needs the levels its moved cards came from** rebuilt with it: a moved card is not
+  stored in the record.
+- **`inserts.py --check` and `sounds.py --verify` need the cache or the network and are not CI steps.**
+- **The whole shelf is 5,579 notes: 1,116 days at the default pace, 3.1 years.**
+
+## A word's forms are a table (2026-11-28)
+
+On request ("table formatting should be applied to conjugations in all language collections"): every
+deck's Forms row (`.uc-forms > .uc-fi > .uc-fl` + form) and the JLPT decks' Conj field (`.uc-conj > .uc-cj`)
+are laid out as a two-column table — label right-aligned on the left, the form (with any transliteration)
+on the right, one form a row. CSS only, no card edited: `node .claude/decks/forms-table-fix.js` appends one
+marked block to every note type whose CSS styles `.uc-forms` or `.uc-cjl` (idempotent; `--check`). It uses
+`display: table`, not a grid, so whatever follows the label falls into ONE cell. **After any generator
+re-run, run it before `node .claude/build-lang-decks.js`, which refuses a deck that shows forms without
+the block.** The catalogue `rev` now hashes the note types too, so readers who hold a deck are offered the
+layout as an update ("Card layout updated" in the popup).
+

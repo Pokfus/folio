@@ -46,7 +46,11 @@ const ROUTES = ["", "decks", "map", "map2", "account", "settings", "challenge", 
   // the three games added Aug 2026. The crossword's board is a grid of <input>s written with an inline
   // `grid-template-columns`, and the picture round loads an image from whatever host credited it — inline
   // style and img-src are both things the policy has an opinion about, so both routes are walked
-  "crossword", "picture", "whatyear",
+  "crossword", "whatyear",   // the picture round is dormant (2026-10-30): #picture lands on home
+  "howfar",   // How far? (2026-10-30): the engine board, as findit
+  "pie",      // What share? (2026-10-31): an inline SVG slider and a lazily injected pool
+  "whatlang", // What language? (2026-11-09): a lazily injected pool of passages
+  "whoisthis", // Who is this? (2026-11-19): a lazily injected list, the dealt cards' heavy halves, and a picture from whatever host credited it
   "mission", "studio", "community", "deck/does-not-exist",
   // the Library: the shelf, a real book (its text arrives as a lazily injected <script>, which is
   // exactly the kind of thing script-src 'self' is there to police) and a book that does not exist
@@ -71,7 +75,7 @@ const ROUTES = ["", "decks", "map", "map2", "account", "settings", "challenge", 
 
   for (const r of ROUTES) {
     await page.goto(base + (r ? "#" + r : ""), { waitUntil: "load" });
-    await page.waitForTimeout(r === "map" || r === "map2" || r === "findit" ? 3500 : 900);
+    await page.waitForTimeout(r === "map" || r === "map2" || r === "findit" || r === "howfar" ? 3500 : 900);
     process.stdout.write("  visited #" + (r || "home") + "\n");
   }
   // exercise a study session + a glossary popup, the two paths that touch the code changed in this phase

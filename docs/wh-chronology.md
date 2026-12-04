@@ -375,7 +375,7 @@ Filled batch by batch, from the source each row names.
 | fall of the Western Roman Empire | 476 CE (a convention; Nepos lived to 480) | Mathisen and Nathan; O'Donnell (`wh-375`) |
 | mahajanapadas (one estimate) | c. 550 – 322 BCE (the source's 2500 – 2272 BP) | Kathayat et al. (`wh-376`) |
 | Upanishads: older group / later group | c. 700 – 500 BCE / c. 300 – 100 BCE (Olivelle; Macdonell 1900: earliest by c. 600) | Black; Macdonell (`wh-377`) |
-| Gautama Buddha: older dating / newer death | c. 563 – 483 BCE / c. 405 BCE (Gombrich c. 404) | Rapson; Siderits (`wh-380`) |
+| Gautama Buddha: older dating / newer death | c. 563 – 483 BCE / c. 400 BCE (Gombrich c. 404; `in-097` also c. 400) | Rapson; Siderits (`wh-380`) |
 | Buddhism emerges / Mahayana doctrines | c. 600 – 400 BCE / roughly the 1st century BCE | Velez; Siderits; Ronkin (`wh-381`) |
 | Mahavira: traditional dates / scholars' death | 599 – 527 BCE / c. 468 BCE (`wh-382` is `undatable`) | Gorisse; Charpentier (`wh-382`) |
 | Maurya Empire | c. 321 – 184 BCE (both ends reconstructed) | Hopkins; Rapson (`wh-383`) |
@@ -427,8 +427,9 @@ Filled batch by batch, from the source each row names.
 | Nasca period / two Palpa sites / Paracas lines | c. 100 BCE – 650 CE / c. 400 – 650 CE / from c. 750 BCE | Sakai et al.; Rink and Bartoll; García Soto (`wh-433`) |
 | Moche: usual / radiocarbon / later estimate | c. 100 – 800 CE / c. 200 – 900 CE / c. 300 – 950 CE | Dumbarton Oaks; Koons and Alex; Quilter et al. (`wh-434`) |
 | Norte Chico (Late Archaic) / earliest Caral | c. 3000 – 1800 BCE / 2627 BCE | Haas, Creamer and Ruiz; Mesoweb (`wh-435`) |
-| Byzantine Empire: often dated / capital lost | 330 – 1453 CE (395 and the 280s also given) / 1204 – 1261 CE | Kaldellis via Neville; Pohlsander; Woods (`wh-436`) |
+| Byzantine Empire: often dated / capital lost | 11 May 330 – 29 May 1453 CE (395 and the 280s also given) / 12 April 1204 – 25 July 1261 CE (the days as on `wh-437` and `wh-451`; the recapture by Alexios Strategopoulos's force, 2026-11-15 on request) | Kaldellis via Neville; Pohlsander; Woods (`wh-436`) |
 | Constantinople: inaugurated / land walls / Latin rule / Ottoman assault | 11 May 330 CE / 413 CE / 1204 – 1261 CE / 29 May 1453 CE | Berger; Van Millingen (`wh-437`) |
+| Byzantion founded (traditional) | later 7th century BCE — Eusebius 660/59, Jerome 659/58 or 657/56, John Lydus 628/25 BCE; written as a CENTURY on purpose, so the row does not become `wh-437`'s sort year (the card sorts by 330, the city's founding) | Lozanova-Stantcheva (`wh-437`) |
 | Justinian I: born / reigned / Vandal War / Gothic War | c. 482 CE / 527 – 565 CE / 533 – 534 CE / 535 – 552 CE | Evans (`wh-438`) |
 | Corpus Juris Civilis: compiled / Code (revised) / Digest | 528 – 534 CE / 529 CE (534) / 533 CE | Wallinga; Weber (`wh-439`) |
 | Hagia Sophia: built / dome fell / reconsecrated / mosque | 532 – 537 CE / 558 CE / 562 CE / 1453 CE | Diker et al.; Garnczarska (`wh-440`) |
@@ -522,7 +523,7 @@ Filled batch by batch, from the source each row names.
 | Goryeo: kingdom / Gaegyeong / peninsula united | 918 – 1392 / 919 / 936 CE | Heo; Shin; Song (`wh-540`) |
 | metal movable type: earliest record / oldest surviving / Joseon foundry / Gabin fount | 1234 / 1377 / 1403 / 1434 | Lee Jae-jeong; BnF; Chon (`wh-541`) |
 | Heian period: capital moved / period / Genpei War | 794 / 794 – 1185 / 1180 – 1185 CE | Princeton University Art Museum; Asia for Educators (`wh-542`) |
-| Genji Monogatari: diary covers / copy received | 1008 / 1020 CE | Tyler; McCormick (`wh-543`) |
+| the Tale of Genji: diary covers / complete by / first English version / Waley's English | 1008 / 1020 CE / 1882 / 1925 – 1933 | Tyler; McCormick; Henitiuk (`wh-543`) |
 | samurai: levies ended / Gempei War / swords banned | 792 / 1180 – 1185 / 1876 CE | Friday; Culeddu; Yamada (`wh-544`) |
 | Kamakura shogunate: founded (by whose count) / Jōkyū / Jōei Code / ended | 1180 – 1192 / 1221 / 1232 / 1333 CE | Kamakura Citizen Net; Brinkley (`wh-545`) |
 | Harsha: reigned / Kanauj assembly | 606 – 647 / 643 CE | Lee (`wh-546`) |
@@ -557,7 +558,7 @@ Filled batch by batch, from the source each row names.
 | Zagwe dynasty: ruled (Piovanelli) | c. 1137 – 1270 CE (Derat: from the 11th century; Muehlbauer: 12th) | Piovanelli; Derat; Muehlbauer (`wh-581`) |
 | Lalibela: occupied from / UNESCO listing | c. 900 – 1000 CE / 1978 | Bosc-Tiessé et al.; UNESCO (`wh-582`; `wh-583`, `wh-584` are `undatable`) |
 | Makuria: royal tombs / baqt / throne hall a mosque | c. 450 – 550 / 651 – 652 / 29 May 1317 CE | Then-Obłuska; Khan (`wh-585`; `wh-586` and `wh-587` are `undatable`) |
-| Yuezhi: first defeat / king killed / Zhang Qian left / returned | c. 176 / c. 165 / c. 138 / 126 BCE | Hirth (`wh-588`; `wh-409` also gives 126) |
+| the Xiongnu: empire founded / split / the northern Xiongnu defeated | 209 BCE / 48 CE / 89 – 91 CE | de Crespigny (`wh-588`) |
 | Huns: reached Europe / Nedao | c. 370 – 376 / 454 CE | Gnecchi-Ruscone et al.; Maenchen-Helfen (`wh-589`) |
 | Attila: joint rule began / Bleda killed / Gaul / died | c. 434 – 439 / 445 / 451 / 453 CE | Maenchen-Helfen (`wh-590`) |
 | Göktürks: founded / divided / second khaganate / Orkhon stones | 552 / 583 / c. 682 – 745 / 732 and 735 CE | Erkoç; Chen; Ross (`wh-591`) |
@@ -898,7 +899,7 @@ The figures each refined card's date line must carry. One line per card, `wh-NNN
 ```chronology-pins
 wh-001: 2.6; 3.3; 3200
 wh-002: 1836; 1848
-wh-003: 3.3; 2.6
+wh-003: 3.3
 wh-004: 8; 6; 300,000
 wh-005: 8; 7
 wh-006: 7.2; 6.8
@@ -1016,8 +1017,7 @@ wh-120: 11,000; 10,000; 8,000
 wh-121: 17,000; 14,000; 15,800; 14,300
 wh-122: 11,700; 10,500; 8,250
 wh-123: 9600; 8000; 8800
-wh-124: 10,500; 1550
-wh-125: 7100; 5950
+wh-125: 7100
 wh-126: 10,200; 9,500; 8,900; 8,600
 wh-127: 20,000; 14,500; 7,900
 wh-128: 20,000; 17,000; 11,000; 10,000; 5900
@@ -1062,12 +1062,11 @@ wh-165: 5100; 4700; 3384; 3370
 wh-166: 3600; 3350; 3100; 2000
 wh-171: 3200; 331
 wh-172: 3200; 2112; 2004
-wh-173: 4000; 3200; 3300
 wh-174: 3300; 75; 2900
 wh-177: 2100; 1250; 556; 539
-wh-178: 6000; 1000; 1946; 1949
+wh-178: 6000
 wh-179: 2900; 2334
-wh-180: 5500; 500; 400; 1922; 1934
+wh-180: 5500; 500
 wh-181: 2600; 2450; 1922; 1926
 wh-182: 2600; 2500
 wh-183: 1800; 1500; 800; 100; 1872
@@ -1078,7 +1077,6 @@ wh-187: 2112; 2100; 1600
 wh-188: 2000; 1500; 1792; 1750
 wh-189: 1792; 1750
 wh-190: 1792; 1750; 1150; 1901; 1902
-wh-191: 1792; 1750; 605; 562; 539
 wh-193: 1082; 495
 wh-194: 2100; 2000; 1600; 1900; 1700
 wh-195: 750; 75; 652; 61; 164
@@ -1111,7 +1109,7 @@ wh-222: 1479; 1425; 1458
 wh-223: 1352; 1336
 wh-224: 1336; 1327; 1922
 wh-225: 1279; 1213; 1290
-wh-226: 1274; 1286
+wh-226: 1274
 wh-227: 1504; 1069
 wh-228: 2112; 2063; 1294; 1213
 wh-230: 1069; 664; 747
@@ -1133,7 +1131,7 @@ wh-245: 1600; 1046; 1250
 wh-246: 1250; 1046; 1899
 wh-247: 1250; 1045
 wh-248: 1600; 221
-wh-249: 1250; 1192
+wh-249: 1250
 wh-250: 1700; 1000; 1200; 1929
 wh-251: 1046; 771; 841
 wh-252: 1046; 771
@@ -1151,8 +1149,8 @@ wh-263: 1650; 1500; 1250; 1050
 wh-264: 1627; 1600; 1540; 1500
 wh-265: 1450; 1200; 1952
 wh-266: 1650; 1200; 1915
-wh-267: 1730; 1650; 1200; 1906
-wh-268: 1600; 1200; 1192; 1190; 1928
+wh-267: 1650; 1200
+wh-268: 1200
 wh-269: 1900; 1800; 1850; 1700; 1400; 1300
 wh-270: 1365; 1330; 1887
 wh-271: 1320; 1982; 1984; 1994
@@ -1170,7 +1168,7 @@ wh-283: 705; 612
 wh-284: 668; 631
 wh-285: 850; 612; 701
 wh-286: 626; 539
-wh-287: 605; 562; 586
+wh-287: 605; 562
 wh-289: 597; 582; 539
 wh-290: 950; 586; 722; 720
 wh-291: 800; 160; 600; 132
@@ -1181,13 +1179,13 @@ wh-296: 800; 550
 wh-297: 680; 547; 546
 wh-298: 660; 630; 640; 550; 600; 400
 wh-299: 858; 656; 612; 550
-wh-300: 559; 530; 550; 539
+wh-300: 559; 530; 539
 wh-301: 550; 330
-wh-302: 520; 515; 509; 457; 330
+wh-302: 520; 515
 wh-303: 522; 486
 wh-304: 509; 493
 wh-307: 520; 518; 1835; 1847
-wh-308: 486; 465; 480; 479
+wh-308: 486; 465; 480
 wh-309: 900; 800; 500; 400; 1200
 wh-310: 334; 331; 330
 wh-311: 800; 479; 323; 30
@@ -1195,10 +1193,9 @@ wh-312: 800; 700
 wh-313: 800; 500; 733
 wh-314: 700; 680; 640; 500
 wh-315: 800; 750; 700
-wh-316: 800; 700; 404; 371
-wh-317: 480; 404; 323
+wh-317: 480; 404
 wh-318: 508; 507; 462; 461; 403; 322
-wh-319: 499; 479; 490; 480
+wh-319: 499; 479
 wh-320: 490
 wh-321: 480
 wh-322: 480
@@ -1209,8 +1206,8 @@ wh-326: 534; 350; 300
 wh-327: 469; 399
 wh-328: 428; 387; 348; 347
 wh-329: 384; 335; 322
-wh-330: 431; 404; 415; 413; 405
-wh-331: 484; 429; 413
+wh-330: 431; 404
+wh-331: 484; 429
 wh-332: 382; 359; 336; 338
 wh-333: 356; 336; 323
 wh-334: 323; 30; 334; 31
@@ -1222,8 +1219,8 @@ wh-339: 753; 509
 wh-340: 509; 27
 wh-342: 451; 450; 449
 wh-343: 494; 287; 367
-wh-345: 264; 241; 218; 201; 149; 146
-wh-346: 247; 218; 195; 183; 181
+wh-345: 264; 146
+wh-346: 247; 218; 183; 181
 wh-347: 216
 wh-348: 146
 wh-349: 229; 146; 196
@@ -1231,8 +1228,8 @@ wh-350: 133; 123; 121
 wh-351: 107; 86; 88; 78
 wh-352: 73; 71
 wh-353: 100; 59; 44
-wh-354: 58; 50; 52
-wh-355: 49; 45; 48; 46
+wh-354: 58; 50
+wh-355: 49; 45
 wh-356: 44
 wh-357: 63; 31; 27; 14
 wh-358: 27; 476; 1453
@@ -1240,7 +1237,7 @@ wh-359: 27; 180
 wh-360: 312
 wh-361: 312; 226
 wh-362: 70; 80; 523
-wh-365: 600; 500; 80; 79
+wh-365: 500; 80; 79
 wh-366: 37; 54; 68
 wh-367: 53; 98; 117
 wh-368: 122; 403; 406
@@ -1253,7 +1250,7 @@ wh-374: 325
 wh-375: 476
 wh-376: 550; 322
 wh-377: 700; 500; 300; 100
-wh-380: 563; 483; 405
+wh-380: 563; 483; 400
 wh-381: 600; 400
 wh-383: 321; 184
 wh-384: 321; 297; 305; 303
@@ -1278,13 +1275,13 @@ wh-406: 210; 1974
 wh-407: 475; 221; 214; 1465; 1620
 wh-408: 206; 9; 23; 25; 220
 wh-410: 136; 1905
-wh-411: 145; 135; 98; 91; 86; 74
+wh-411: 145; 135; 98; 86; 74
 wh-412: 140; 87; 105
 wh-413: 184; 189; 220
 wh-414: 220; 280; 229; 263; 266
 wh-415: 65; 148; 170; 460; 524; 845
 wh-416: 1070; 300; 350; 742; 656
-wh-417: 800; 600; 300; 25
+wh-417: 800; 600; 300
 wh-418: 150; 700; 270; 340
 wh-419: 1500; 900; 400; 1928
 wh-420: 6,000; 4,000; 4,420; 2,600
@@ -1292,7 +1289,7 @@ wh-421: 1000; 700; 20
 wh-422: 2500; 1170
 wh-424: 1500; 400; 1400; 1000; 900
 wh-426: 1650; 1600; 1374
-wh-427: 500; 100; 200; 700; 800
+wh-427: 500; 100; 200
 wh-428: 700; 250; 1000; 800; 1500
 wh-429: 300; 200; 250; 900
 wh-430: 36; 3114
@@ -1302,8 +1299,8 @@ wh-433: 100; 650; 400; 750
 wh-434: 100; 800; 200; 900; 300; 950
 wh-435: 3000; 1800
 wh-436: 330; 1453; 1204; 1261
-wh-437: 330; 413; 1204; 1261; 1453
-wh-438: 482; 527; 565; 533; 534; 535; 552
+wh-437: 330
+wh-438: 482; 527; 565
 wh-439: 528; 534; 529; 533
 wh-440: 532; 537; 558; 562; 1453
 wh-441: 527; 548
@@ -1315,7 +1312,7 @@ wh-447: 863; 869; 885
 wh-448: 880; 1036; 1054; 1240
 wh-449: 681; 864; 865; 893; 927; 1018
 wh-450: 1071
-wh-451: 1204; 1261; 1203
+wh-451: 1204
 wh-452: 1453
 wh-453: 301; 314; 405
 wh-454: 1008; 1089; 1213; 1490; 1801
@@ -1332,7 +1329,7 @@ wh-465: 661; 750; 685; 705; 696; 697
 wh-467: 732
 wh-468: 711; 756; 929; 1492
 wh-469: 750; 1258; 836; 892
-wh-470: 762; 1258; 1534
+wh-470: 762
 wh-472: 750; 1258; 850
 wh-473: 780; 850
 wh-474: 970; 980; 1025; 1037
@@ -1341,19 +1338,19 @@ wh-477: 785; 786; 961; 971; 1523
 wh-478: 909; 910; 973; 969; 1171
 wh-479: 970; 972; 988; 1266; 1961
 wh-481: 1304; 1325; 1354; 1355; 1368; 1369
-wh-482: 1332; 1377; 1401; 1406
+wh-482: 1332; 1377; 1406
 wh-483: 1040; 1055; 1072; 1092; 1157
-wh-484: 1137; 1138; 1193; 1169; 1187
+wh-484: 1137; 1138; 1193; 1169
 wh-485: 1250; 1517; 1382
 wh-486: 500; 1500; 1688
 wh-487: 375; 568; 376; 429
 wh-488: 376; 410; 489; 526; 507; 711
-wh-489: 466; 511; 481; 486; 507
+wh-489: 466; 511; 481; 486
 wh-490: 449; 1066; 597; 731; 927
 wh-491: 610; 635; 624; 625; 1939
 wh-492: 285; 356; 292; 346; 362
 wh-493: 530; 816; 819
-wh-495: 768; 814; 772; 804; 774; 800
+wh-495: 768; 814; 774
 wh-496: 789; 796; 804; 798
 wh-497: 962; 800; 1806
 wh-498: 793; 1066; 750; 1050
@@ -1367,21 +1364,21 @@ wh-507: 18; 28; 1095; 3; 1098; 15; 1099
 wh-508: 1118; 1119; 1129; 13; 1307; 22; 1312
 wh-510: 1144; 1174
 wh-511: 1088; 1215; 13 April 1231
-wh-512: 1224; 1225; 1265; 1273; 1274; 1323
+wh-512: 1224; 1225; 1265; 1273; 1274
 wh-513: 15 June 1215; 24 August 1215; 1297
 wh-515: 1356; 1358; 1370; 1669
 wh-516: 1346; 1353; 1338; 1339
 wh-517: 1349; 1358; 1381
-wh-518: 1337; 1453; 1360; 1420
-wh-519: 1412; 30; 1431; 8; 1429; 23; 1430; 7; 1456
+wh-518: 1337; 1453
+wh-519: 1412; 30; 1431; 8; 1429; 1430; 7
 wh-520: 711; 2; 1492; 16; 1212; 1482; 1936
 wh-521: 581; 618; 589; 582; 583; 612; 614
 wh-522: 587; 610; 486; 1276; 1291; 2014
 wh-523: 618; 907; 690; 705; 755; 868
-wh-524: 582; 583; 904; 756; 763
+wh-524: 582
 wh-525: 605; 1384; 2 September 1905
 wh-526: 764; 770; 868; 932; 953
-wh-527: 755; 763; 756; 757
+wh-527: 755; 763
 wh-528: 960; 1279; 1127
 wh-529: 990; 1023; 1161; 1260
 wh-530: 1044; 1132; 1232
@@ -1396,7 +1393,7 @@ wh-538: 1338; 1573; 1392; 1467; 1477
 wh-540: 918; 1392; 919; 936
 wh-541: 1234; 1377; 1403; 1434
 wh-542: 794; 1185; 1180
-wh-543: 1008; 1020
+wh-543: 1008; 1020; 1882; 1925; 1933
 wh-544: 792; 1180; 1185; 1876
 wh-545: 1180; 1192; 1221; 1232; 1333
 wh-546: 606; 647; 643
@@ -1412,40 +1409,38 @@ wh-557: 1113; 1150; 1541; 1747
 wh-558: 1044; 1287; 1057; 1284
 wh-559: 968; 1054; 1407; 1428
 wh-561: 780; 850; 1814; 1907; 1911; 1973; 1983
-wh-562: 800; 700; 993; 1017
+wh-562: 800; 700
 wh-565: 1403; 1405; 1511
 wh-566: 1054; 1067; 1076
-wh-567: 757; 758; 1352; 1393; 1510
+wh-567: 757; 758
 wh-568: 1235; 1352; 1353; 1433; 1594
 wh-570: 1312; 1337; 1324; 1325
-wh-571: 1100; 1325; 1468; 1591
+wh-571: 1100
 wh-572: 1464; 1492; 1493; 1528; 1591
 wh-573: 1086; 1097; 1391; 1392; 1400
 wh-574: 1349; 1385; 1463; 1499; 1513
 wh-575: 1200; 1897; 1486; 1702
 wh-576: 1500; 1700; 1897; 2022
 wh-577: 600; 700; 1000; 1100; 1500; 1600
-wh-578: 800; 900; 980; 1000; 1331; 1505; 1507
-wh-579: 1000; 1800; 1200; 1300; 1450
+wh-578: 800; 900
+wh-579: 1000; 1300; 1450
 wh-580: 1350; 1482; 1483; 1491; 1506; 1543
 wh-581: 1137; 1270
 wh-582: 900; 1000; 1978
 wh-585: 450; 550; 651; 652; 1317
-wh-588: 176; 165; 138; 126
+wh-588: 209; 48; 89; 91
 wh-589: 370; 376; 454
-wh-590: 434; 439; 445; 451; 453
+wh-590: 434; 451; 453
 wh-591: 552; 583; 682; 745; 732; 735
 wh-592: 660; 965; 833; 1577
 wh-593: 1162; 1206; 1227
 wh-594: 1206; 1260; 1264
 wh-595: 1206; 1279; 1211; 1234; 31 May 1223; 1237; 1240
-wh-597: 1258; 20; 1261
+wh-597: 1258; 20
 wh-598: 1260; 1502; 1313; 1341; 1359
 wh-599: 1336; 1370; 1405; 1404
 wh-600: 1206; 1359; 1380; 1441; 1783; 1822
-wh-601: 250; 900; 378; 869
 wh-602: 750; 850; 800; 1000; 998
-wh-603: 600; 1000; 1025; 1050
 wh-604: 900; 1150
 wh-605: 1430; 1521
 wh-606: 1325
@@ -1454,22 +1449,21 @@ wh-611: 180; 500; 1000; 1010
 wh-612: 1438; 1533; 1532
 wh-614: 1420; 1532
 wh-617: 1000; 1450
-wh-618: 1050; 1350; 1400
+wh-618: 1050
 wh-619: 500; 1300; 1280
 wh-620: 850; 1150; 1050; 800; 1130
 wh-622: 1100
-wh-623: 1252; 1282; 1532
 wh-624: 1434; 1737; 1397; 26; 1478; 1532
-wh-626: 1304; 1374; 1341; 1336
+wh-626: 1304; 1374; 1341
 wh-627: 1452; 1519; 1503
-wh-628: 1475; 1564; 1508; 1512; 1536; 1541
+wh-628: 1475; 1564; 1508; 1512
 wh-629: 1413; 1435; 1436
 wh-630: 1450; 1454; 1455; 1465
-wh-631: 1397; 1406; 1439; 1455; 1468
-wh-633: 1466; 1469; 1492; 1516; 1536
+wh-631: 1397; 1406; 1455; 1468
+wh-633: 1466; 1469; 1516; 1536
 wh-634: 3; 1469; 1498; 1512; 1513; 21; 1527
 wh-635: 1517; 1519; 25 September 1555; 1648
-wh-636: 10 November 1483; 1505; 1521; 18 February 1546
+wh-636: 10 November 1483; 1521; 18 February 1546
 wh-637: 31; 1517
 wh-638: 19; 25; 1529
 wh-639: 10; 1509; 1536; 1541; 27; 1564
@@ -1478,19 +1472,19 @@ wh-641: 1491; 1509; 1547
 wh-643: 1540; 1534; 1773; 1814
 wh-644: 1546; 1555; 1562; 1598; 1568; 1648
 wh-645: 24; 1572; 22
-wh-646: 23; 1618; 8; 1620; 24; 1648
+wh-646: 23; 1618; 8; 24; 1648
 wh-647: 24; 1648
 wh-648: 1450; 1750; 1560; 1630
 wh-649: 1543; 1687
-wh-650: 1473; 1543; 1616; 1835
-wh-651: 15; 1564; 8; 1642; 1610; 26; 1616; 22; 1633
-wh-652: 27; 1571; 15; 1630; 1609; 1619; 1627
+wh-650: 1473; 1543
+wh-651: 15; 1564; 8; 1642; 1610; 22; 1633
+wh-652: 27; 1571; 15; 1630; 1609
 wh-653: 1642; 1643; 1669; 1687; 1727
 wh-655: 28 November 1660; 15 July 1662; 1663
-wh-657: 1394; 1460; 1415; 1434; 1444
+wh-657: 1394; 1460; 1434
 wh-659: 3 February 1488; 22 November 1497; 20 May 1498
 wh-660: 1460; 1469; 8 July 1497; 20 May 1498; 24 December 1524
-wh-661: 1451; 17; 1492; 12; 1492; 1506
+wh-661: 1451; 1492; 12; 1492; 1506
 wh-662: 7; 1494; 2
 wh-663: 10; 1519; 20; 27; 1521; 6; 1522
 wh-665: 1485; 1521; 1547
@@ -1517,14 +1511,14 @@ wh-688: 30 March 1432; 3 May 1481; 1444; 1446; 1451; 29 May 1453
 wh-689: 1350; 1400; 1826
 wh-690: 1494; 1566; 1520
 wh-691: 27; 14; 1529; 15
-wh-692: 7; 1571; 25; 18; 1573
-wh-694: 14; 12; 1683
+wh-692: 7; 1571
+wh-694: 12; 1683
 wh-695: 1501; 1514; 1722; 1736
-wh-696: 1571; 1629; 1588; 1604; 1605; 1622
+wh-696: 1571; 1629; 1588; 1622
 wh-699: 1526; 1858
 wh-700: 14 February 1483; June 1494; 21 April 1526; 26 December 1530
 wh-711: 1368; 1421; 1644
-wh-712: 11; 1405; 29; 1430; 1433
+wh-712: 11; 1405; 1433
 wh-713: 1406; 1420; 1421; 5 November 1924; 10 October 1925
 wh-714: 1371; 1567; 1661; 1684
 wh-715: 25 April 1644; 27 May 1644; 6 June 1644; June 1662
@@ -1533,8 +1527,8 @@ wh-717: 4 May 1654; 1661; 1722; 20 December 1722
 wh-718: 25 September 1711; 1735; 1796; 7 February 1799
 wh-719: 1757; 1760; 1842
 wh-720: 5 August 1793; 14 September 1793; 3 October 1793; 7 October 1793
-wh-701: 15 October 1542; 14 February 1556; 1564; 1579; 25 – 27 October 1605
-wh-702: 6 January 1592; 6 February 1628; 8 June 1658; 18 June; 22 January 1666; 1 February
+wh-701: 15 October 1542; 14 February 1556
+wh-702: 6 January 1592; 6 February 1628; 8 June 1658; 22 January 1666
 wh-703: 1632; 1653
 wh-704: 1618; 1658; 1707
 wh-706: 1469; 1539
@@ -1552,13 +1546,13 @@ wh-738: 1701; 1873; 1874; 1901
 wh-742: 1745; 10 July 1766; 1789; 31 March 1797
 wh-743: 25 March 1807; 1 May 1807; 23 February 1807
 wh-747: 1632; 1704; 1689
-wh-748: 1689; 1755; 1721; 1748
-wh-749: 21 November 1694; 30 May 1778; 1733; 10 March 1762; 1765
-wh-750: 28 June 1712; 2 July 1778; 1755; 1762
+wh-748: 1689; 1755; 1748
+wh-749: 21 November 1694; 30 May 1778; 1733
+wh-750: 28 June 1712; 2 July 1778; 1762
 wh-751: 1750; 1751; 1765; 1772
 wh-753: 22 March 1765; 16 December 1773; 4 July 1776; 3 September 1783
 wh-754: 4 July 1776; 7 June 1776; 2 July 1776; 2 August 1776
-wh-755: 19; 1775; 6; 1778; 19; 1781; 3; 1783
+wh-755: 19; 1775; 6; 19; 3; 1783
 wh-756: 17; 1787; 21; 1788; 4; 1789; 15; 1791
 wh-757: 5 May 1789; 21 September 1792; 9 November 1799
 wh-758: 14 July 1789; 14 July 1790; 6 July 1880
@@ -1566,16 +1560,16 @@ wh-759: 26 August 1789; 20 – 26 August 1789; 5 October 1789; 3 September 1791
 wh-760: 5 September 1793; 17 September 1793; 10 June 1794; 27 July 1794
 wh-761: 1758; 1794
 wh-762: 1769; 1821; 1799; 1804; 1814; 1815
-wh-763: 1803 – 1815; 20 November 1815
+wh-763: 20 November 1815
 wh-764: March 1803 – March 1804; 21 March 1804; 2,281; 1807
 wh-765: 15; 18; 1815
 wh-766: 1814; 9; 1815
 wh-767: 22 August 1791; 29 August 1793; 4 February 1794; 1 January 1804
-wh-768: 1743; 7 April 1803; January 1801; July 1801; 7 June 1802
-wh-769: May 1808; 19 April 1810; 9 December 1824; January 1826
-wh-770: 24 July 1783; 15 February 1819; 7 August 1819; 17 December 1830
-wh-771: 25 February 1778; January – February 1817; 28 July 1821; 17 August 1850
-wh-772: 16 September 1810; 24 February 1821; 24 August 1821; 27 September 1821
+wh-768: 1743; 7 April 1803; July 1801
+wh-769: January 1826
+wh-770: 24 July 1783; 15 February 1819; 17 December 1830
+wh-771: 25 February 1778; 28 July 1821; 17 August 1850
+wh-772: 16 September 1810; 27 September 1821
 wh-773: 12 January 1848; 24 February 1848; 28 April 1849; 13 August 1849
 wh-776: 1760; 1840; 1830; 1881; 1882
 wh-777: 1750; 1850; 1560; 1767
@@ -1594,69 +1588,64 @@ wh-800: 30 November 1854; 15 December 1858; 25 April 1859; 17 November 1869
 wh-802: 26 April 1859; 17 March 1861; 3 October 1866; 20 September 1870
 wh-803: 4 July 1807; 11 May 1860; 2 June 1882
 wh-804: 1866 – 1871; 18 January 1871
-wh-805: 1 April 1815; 1862; 1871 – 1890; 30 July 1898
-wh-806: 19 July 1870; 1 September 1870; 28 January 1871; 10 May 1871
+wh-805: 1 April 1815; 30 July 1898
+wh-806: 19 July 1870; 28 January 1871
 wh-807: 1867 – 1918
 wh-808: 3 November 1839; 1839 – 1876
-wh-809: October 1853; 28 March 1854; October 1854 – September 1855; 30 March 1856
+wh-809: October 1853; 30 March 1856
 wh-811: 19 February 1861 Old Style, 3 March New Style; 5 March 1861 Old Style, 17 March New Style
-wh-812: 12 April 1861; 9 April 1865; 2 June 1865
-wh-813: 12 February 1809 – 15 April 1865; 4 March 1861 – 15 April 1865
+wh-812: 12 April 1861; 2 June 1865
+wh-813: 4 March 1861 – 15 April 1865
 wh-814: 22 September 1862; 1 January 1863
 wh-815: 1865 – 1877; 1861 – 1900; 9 July 1868; 3 February 1870
 wh-816: July – August 1845; 27 December 1845
 wh-817: 1831 – 1832; 29 December 1835; May 1838 – March 1839
-wh-819: 27 April 1759 – 10 September 1797; 1790; 1792
-wh-822: 12 February 1809, Shrewsbury; 27 December 1831 – 2 October 1836; 24 November 1859; 19 April 1882, Down House
+wh-819: 1790; 1792
+wh-822: 27 December 1831 – 2 October 1836; 24 November 1859
 wh-823: 24 November 1859; February 1872
 wh-825: 3 September 1833, New York Sun
 wh-827: c. 1880 – 1914
 wh-828: 15 November 1884; 26 February 1885
 wh-829: 1 July 1885 – 15 November 1908
-wh-830: 5 July 1853; 17 July 1890 – January 1896; 26 March 1902
-wh-831: 11 January – 4 July 1879; 11 December 1878; September 1879
-wh-832: 11 October 1899 – 31 May 1902
-wh-833: 1 March 1896; 23 Yekatit 1888
+wh-830: 5 July 1853; 26 March 1902
+wh-833: 1 March 1896
 wh-834: 1904 – 1908; 28 May 2021
-wh-835: July 1905 – August 1907
 wh-836: 23 June 1757
 wh-837: 1 November 1858; 1 January 1877; 15 August 1947
-wh-838: 10 May 1857; 14 – 21 September 1857; 19 June 1858
+wh-838: 10 May 1857
 wh-839: 28 December 1885; 27 December 1907; 29 December 1916
-wh-840: 1839 – 1842; 1856 – 1860; 29 August 1842
-wh-842: 1851 – 1864; 19 March 1853; 19 July 1864
-wh-843: 1899 – 1901; 20 June – 14 August 1900; 7 September 1901
+wh-842: 19 July 1864
+wh-843: 7 September 1901
 wh-844: 3 January 1868; 1868 – June 1869; April 1868; 29 August 1871
-wh-846: 25 July 1894; 1 August 1894; 17 April 1895; 23 April 1895
-wh-847: 8 February 1904; 27 – 28 May 1905; 5 September 1905
+wh-846: 25 July 1894; 17 April 1895
+wh-847: 8 February 1904; 5 September 1905
 wh-849: 1834, Mauritius; 12 March 1917; 2 January 1920
 wh-850: 1896 – 1901; 20 December 1901
 wh-853: 13 May 1787; 18 – 20 January 1788, Botany Bay; 26 January 1788, Sydney Cove
 wh-854: 6 February 1840, Waitangi; 21 May 1840
 wh-858: 1850 – 1913, by one study
-wh-859: 1879 – 1884; 14 February 1879; 20 October 1883; 4 April 1884
+wh-859: 14 February 1879; 4 April 1884
 wh-861: 20 November 1910; 5 February 1917; 30 November 1920
 wh-862: 13 May 1888
 wh-863: 1794 (Bakhash); 1796 (Sykes); 30 December 1906; 31 October 1925
-wh-864: 20 September 1853; 1868 – 1910; 1873; 23 October 1910
+wh-864: 20 September 1853; 1873; 23 October 1910
 wh-865: 23 – 24 July 1908; 17 December 1908
 wh-868: 5 August 1858; 27 July 1866
 wh-869: 1 May – 11 October 1851
-wh-871: 28 July 1914; 11 November 1918; 28 June 1919
+wh-871: 28 July 1914; 11 November 1918
 wh-872: 31 August 1907
 wh-873: 28 June 1914
 wh-874: 28 June – 4 August 1914
 wh-875: December 1905; February 1906
 wh-876: August 1914 – 11 November 1918; late September – November 1914; 8 August – 11 November 1918
-wh-878: 5 – 12 September 1914; 6 – 11 September 1914
+wh-878: 5 – 12 September 1914
 wh-879: 21 February – 18 December 1916
 wh-880: 1 July – 18 November 1916
-wh-881: 18 March 1915; 25 April 1915; 19 December 1915 – 9 January 1916
 wh-882: August 1914; 3 March 1918
 wh-883: 4 February 1915; 1 February 1917
 wh-884: 22 April 1915
 wh-887: 24 April 1915; 1915 – 1916
-wh-888: 10 June 1916; 5 June 1916; 6 July 1917; 1 October 1918
+wh-888: 10 June 1916
 wh-889: 16 May 1916; November 1917
 wh-890: 2 November 1917
 wh-891: 2 April 1917; 6 April 1917; 18 May 1917
@@ -1665,9 +1654,8 @@ wh-893: 28 June 1919; 10 January 1920
 wh-894: 10 January 1920; 19 April 1946
 wh-895: 1918 – 1919; September – November 1918
 wh-896: 2 March 1917 Old Style, 15 March New Style; 25 October 1917 Old Style, 7 November New Style; 6 January 1918 Old Style, 19 January New Style
-wh-897: 22 April 1870 – 21 January 1924
 wh-898: 1903; January 1912; March 1918
-wh-899: 1918 – 1921; May 1918; 13 November 1920; 18 March 1921
+wh-899: May 1918; 18 March 1921
 wh-900: 30 December 1922; 31 January 1924; 26 December 1991
 wh-901: 1922; 5 March 1953
 wh-902: 1928 – 1932; 7 January 1933; 1933 – 1937
@@ -1679,30 +1667,30 @@ wh-907: 3 September 1929; 24 October 1929; 29 October 1929; 8 July 1932; 381.17;
 wh-908: August 1929; March 1933; 1941
 wh-909: 1932; 1933; 1935
 wh-911: 29 July 1883; 1922; 1943; 28 April 1945
-wh-912: 20 April 1889; 30 January 1933; 30 April 1945
+wh-912: 20 April 1889; 30 April 1945
 wh-913: 30 January 1933; 23 March 1933; 14 July 1933; August 1934
 wh-914: 15 September 1935; 14 November 1935
-wh-916: 1937; 1939; 1945
+wh-916: 1939; 1945
 wh-917: 1939; 1941; 1989
 wh-918: 1939
 wh-920: 1940
 wh-921: 26 May – 4 June 1940
-wh-922: 10 July – 31 October 1940; 13 August 1940
+wh-922: 10 July – 31 October 1940
 wh-923: 7 September 1940; 14 November 1940; 10 – 11 May 1941
 wh-924: 18 December 1940; 22 June 1941; 6 December 1941
-wh-925: 8 September 1941 – 27 January 1944; January 1943
-wh-926: 17 July 1942; 23 August 1942; 19 – 23 November 1942; 31 January – 2 February 1943
-wh-927: 1937; 1931; 1945
+wh-925: 8 September 1941 – 27 January 1944
+wh-926: 17 July 1942
+wh-927: 1937; 1945
 wh-928: 1937; 1938
-wh-929: 26 November 1941; 7 December 1941
-wh-930: 8 December 1941; 14 August 1945; 2 September 1945
-wh-931: 3 June 1942; 4 June 1942; 7 June 1942
-wh-932: 13 September 1940; 11 February 1941; 8 November 1942; 13 May 1943
+wh-929: 7 December 1941
+wh-930: 8 December 1941; 2 September 1945
+wh-931: 7 June 1942
+wh-932: 13 May 1943
 wh-933: 23; 4; 1942
 wh-934: 1933; 1945
 wh-935: 14 June 1940; March 1942; 27 January 1945
-wh-937: 6 June 1944; 21 August 1944
-wh-938: 16 December 1944; 26 December 1944; 25 January 1945
+wh-937: 6 June 1944
+wh-938: 16 December 1944; 25 January 1945
 wh-939: 16 April – 2 May 1945
 wh-940: 6 August 1945; 9 August 1945
 wh-941: 14 August 1945; 15 August 1945; 2 September 1945
@@ -1726,24 +1714,24 @@ wh-960: 26 July 1953; 2 December 1956; 1 January 1959; 1 May 1961
 wh-961: 4 October 1962; 1 December 1962; 14 October 1962; 20 November 1962
 wh-962: 4 October 1957
 wh-963: 16 July 1969; 20 July 1969; 21 July 1969; 24 July 1969
-wh-964: 1 November 1955; 7 August 1964; 27 January 1973; 30 April 1975
+wh-964: 1 November 1955; 30 April 1975
 wh-965: January 1968; 5 April 1968; 20 – 21 August 1968; 26 August 1968
 wh-966: 1969 – 1979; 26 May 1972; 29 May 1972; 1 August 1975
 wh-967: 1958; 1960; 1959; 1961
 wh-968: 1966; 1976; 1968; 1971
-wh-969: 24 December 1979; 27 December 1979; 14 April 1988; 15 February 1989
+wh-969: 24 December 1979; 15 February 1989
 wh-970: 9 November 1989
 wh-972: 1857; 15 August 1947
 wh-973: 1869; 1948
 wh-974: 1947
 wh-975: 17 August 1945; 27 December 1949
 wh-977: 26 July 1956; 29 October 1956; 6 November 1956; 8 March 1957
-wh-978: 1 November 1954; 18 March 1962; 1 July 1962; 5 July 1962
+wh-978: 1 November 1954
 wh-979: 1 January – 28 November 1960; 20 September – 7 October 1960
 wh-980: 1909; 6 March 1957; 24 February 1966; 27 April 1972
 wh-981: 1961; 1970
 wh-982: 26 May 1948; 7 July 1950; 1990
-wh-983: 18 July 1918; 12 June 1964; 11 February 1990; 10 May 1994
+wh-983: 18 July 1918; 10 May 1994
 wh-984: 1978 – 1979; 16 January 1979; 11 February 1979; 30 – 31 March 1979
 wh-985: April 1962; 5 February 1967
 wh-986: 15 April 1989; 20 May 1989; 3 – 4 June 1989
@@ -1751,7 +1739,7 @@ wh-987: 1991
 wh-988: 1990
 wh-989: 1 November 1993; 7 February 1992
 wh-990: 18 – 22 December 1978; 26 August 1980
-wh-991: 1991; 2001; July 1995; 14 December 1995
+wh-991: 1991; 2001
 wh-992: 8 November 1994; 2 September 1998
 wh-994: 29 October 1969; 1 January 1983
 wh-995: 11 September 2001

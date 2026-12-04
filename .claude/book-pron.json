@@ -1,0 +1,26 @@
+{
+  "about": "Per-book pronunciation lexicons for the Library's read-aloud (docs/library-audiobook-plan.md §4). build-pron.js reads this and writes listen/pron/<id>.js. An override whose value equals its key means: leave the familiar English form alone.",
+  "shelf": {
+    "overrides": {
+      "Sun Tzu": "Sun Tzu", "Lao Tzu": "Lao Tzu", "Confucius": "Confucius", "Mencius": "Mencius", "Peking": "Peking",
+      "Canton": "Canton", "China": "China", "Chinese": "Chinese", "Tao": "Tao",
+      "Chekiang": "Juh-jyahng", "Hupeh": "Hoo-bay", "Szechwan": "Suh-chwahn", "Anhwei": "Ahn-hway", "Shansi": "Shahn-shee",
+      "Shensi": "Shun-shee", "Honan": "Huh-nahn", "Hunan": "Hoo-nahn", "Kiangsu": "Jyahng-soo", "Kiangsi": "Jyahng-shee",
+      "Kwangtung": "Gwahng-doong", "Kwangsi": "Gwahng-shee", "Fukien": "Foo-jyen", "Kweichow": "Gway-joh",
+      "Yunnan": "Yoon-nahn", "Shantung": "Shahn-doong", "Chihli": "Jer-lee"
+    }
+  },
+  "books": {
+    "three-kingdoms": { "systems": ["pinyin", "wade-giles"] },
+    "confucius-analects": { "systems": ["pinyin"] },
+    "mencius": { "systems": ["pinyin"] },
+    "book-of-documents": { "systems": ["pinyin"] },
+    "book-of-rites": { "systems": ["pinyin"] },
+    "journey-to-the-west": { "systems": ["pinyin"] },
+    "sun-tzu-art-of-war": { "systems": ["wade-giles"] },
+    "classic-of-tea": { "systems": ["wade-giles"] },
+    "mozi": { "systems": ["wade-giles"] },
+    "xunzi": { "systems": ["wade-giles"] },
+    "liezi": { "systems": ["wade-giles"] }
+  }
+}

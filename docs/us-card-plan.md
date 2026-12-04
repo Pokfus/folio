@@ -758,133 +758,133 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
     us-101  Spanish Florida
     us-102  St. Augustine, Florida
     us-103  Juan Ponce de León
-    us-104  The de Soto expedition
-    us-105  The Coronado expedition
-    us-106  Spanish New Mexico
-    us-107  Santa Fe, New Mexico
-    us-108  The encomienda on the northern frontier
-    us-109  The Spanish mission system
-    us-110  The Spanish missions in California
+    us-104  Hernando de Soto
+    us-105  Coronado expedition
+    us-106  Santa Fe de Nuevo México
+    us-107  Palace of the Governors
+    us-108  Encomendero
+    us-109  Spanish missions in Florida
+    us-110  Spanish missions in California
     us-111  Junípero Serra and the argument about the missions
     us-112  Spanish Texas
-    us-113  New France
+    us-113  Company of One Hundred Associates
     us-114  Samuel de Champlain
-    us-115  Quebec and the St. Lawrence settlements
+    us-115  Quebec City
     us-116  Coureurs des bois
-    us-117  Jesuit missions in New France
-    us-118  The Jesuit Relations
-    us-119  Louisiana (New France)
-    us-120  New Orleans under the French
+    us-117  Sainte-Marie among the Hurons
+    us-118  Jesuit Relations
+    us-119  French Louisiana
+    us-120  French Quarter
     us-121  New Netherland
     us-122  New Amsterdam
     us-123  Peter Stuyvesant
-    us-124  The English conquest of New Netherland
-    us-125  What the Dutch and French left behind
+    us-124  Articles of Capitulation
+    us-125  Patroon
 
 ### The English colonies — `us-colonies`
 
     us-126  Roanoke Colony
-    us-127  The fate of the Roanoke colonists
-    us-128  Jamestown
+    us-127  Croatoan
+    us-128  James Fort
     us-129  Virginia Company
-    us-130  The Starving Time
+    us-130  Starving Time
     us-131  John Smith
     us-132  Powhatan
     us-133  Pocahontas
-    us-134  The Anglo-Powhatan Wars
-    us-135  Tobacco and the Virginia economy
+    us-134  Anglo-Powhatan Wars
+    us-135  Tobacco
     us-136  Headright
-    us-137  Indentured servitude in the American colonies
+    us-137  Indentured servitude
     us-138  House of Burgesses
     us-139  Bacon's Rebellion
     us-140  Plymouth Colony
     us-141  Mayflower
     us-142  Mayflower Compact
     us-143  William Bradford
-    us-144  The Pilgrims and the Separatists
+    us-144  Pilgrims
     us-145  Massachusetts Bay Colony
     us-146  John Winthrop
     us-147  The Great Migration to New England
     us-148  City upon a Hill
-    us-149  The New England town and the congregation
-    us-150  Roger Williams and Rhode Island
+    us-149  Town meeting
+    us-150  Roger Williams
     us-151  Anne Hutchinson
-    us-152  Connecticut and the Fundamental Orders
+    us-152  Fundamental Orders of Connecticut
     us-153  Pequot War
     us-154  Province of Maryland
     us-155  Maryland Toleration Act
     us-156  Province of Carolina
-    us-157  Barbados and the making of Carolina slavery
+    us-157  Barbados Slave Code
     us-158  Province of Georgia
     us-159  James Oglethorpe
     us-160  Province of Pennsylvania
     us-161  William Penn
-    us-162  Quakers in colonial America
-    us-163  New Jersey and Delaware
+    us-162  Quakers
+    us-163  Province of New Jersey
     us-164  New England Confederation
     us-165  Dominion of New England
-    us-166  The Glorious Revolution in the colonies
+    us-166  1689 Boston revolt
     us-167  Navigation Acts
     us-168  Salutary neglect
-    us-169  The colonial assemblies and colonial government
-    us-170  The English colonies compared
+    us-169  Royal governor
+    us-170  Thirteen Colonies
 
 ### Colonial society and the imperial wars — `us-colonial-society`
 
-    us-171  Colonial population growth
-    us-172  The colonial family
-    us-173  Women in colonial America
-    us-174  Colonial agriculture
-    us-175  The colonial economy and the Atlantic trade
-    us-176  Colonial cities
-    us-177  Colonial Boston, Philadelphia and New York
-    us-178  The colonial gentry
-    us-179  Poverty and dependence in the colonies
-    us-180  German immigration to colonial America
-    us-181  Scots-Irish immigration to colonial America
-    us-182  The colonial backcountry
-    us-183  Religion in the American colonies
+    us-171  Observations Concerning the Increase of Mankind
+    us-172  Coverture
+    us-173  Eliza Lucas Pinckney
+    us-174  Rice
+    us-175  Molasses Act
+    us-176  Newport
+    us-177  Faneuil Hall
+    us-178  William Byrd II
+    us-179  Warning out
+    us-180  Pennsylvania Dutch
+    us-181  Scotch-Irish
+    us-182  Great Wagon Road
+    us-183  Half-Way Covenant
     us-184  First Great Awakening
     us-185  George Whitefield
     us-186  Jonathan Edwards
-    us-187  The Old Lights and the New Lights
-    us-188  Colonial printing and the newspaper
+    us-187  New Lights
+    us-188  Boston News-Letter
     us-189  John Peter Zenger
     us-190  Benjamin Franklin
-    us-191  The American Enlightenment
+    us-191  American Enlightenment
     us-192  The colonial colleges
     us-193  Salem witch trials
-    us-194  What the Salem trials were about
-    us-195  Smallpox inoculation in colonial America
-    us-196  King William's War and Queen Anne's War
+    us-194  Spectral evidence
+    us-195  Variolation
+    us-196  Queen Anne's War
     us-197  King George's War
     us-198  French and Indian War
     us-199  Battle of the Monongahela
-    us-200  The Albany Congress and the Albany Plan
+    us-200  Albany Plan
     us-201  Battle of the Plains of Abraham
     us-202  Treaty of Paris (1763)
-    us-203  What British victory changed
-    us-204  The colonial militia
-    us-205  Colonial identity on the eve of the crisis
+    us-203  Province of Quebec
+    us-204  Colonial militia
+    us-205  Rights of Englishmen
 
 ## Revolution and Founding, 1763–1800
 
 ### The imperial crisis — `us-imperial-crisis`
 
-    us-206  The imperial crisis
-    us-207  The cost of the Seven Years' War
+    us-206  George III
+    us-207  George Grenville
     us-208  Sugar Act
-    us-209  Stamp Act 1765
+    us-209  Stamp Act
     us-210  Stamp Act Congress
     us-211  Sons of Liberty
     us-212  No taxation without representation
     us-213  Virtual representation
     us-214  Declaratory Act
     us-215  Townshend Acts
-    us-216  The non-importation movement
-    us-217  Colonial women and the boycotts
+    us-216  Boston Non-Importation Agreement
+    us-217  Daughters of Liberty
     us-218  Boston Massacre
-    us-219  The trial of the soldiers
+    us-219  Thomas Preston
     us-220  Gaspee Affair
     us-221  Committees of correspondence
     us-222  Tea Act
@@ -893,63 +893,63 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
     us-225  Quebec Act
     us-226  First Continental Congress
     us-227  Continental Association
-    us-228  Loyalists in the American Revolution
+    us-228  Loyalists
     us-229  Common Sense
     us-230  Thomas Paine
     us-231  Battles of Lexington and Concord
-    us-232  The shot heard round the world
+    us-232  Concord Hymn
     us-233  Second Continental Congress
     us-234  Olive Branch Petition
-    us-235  Why the colonies rebelled
+    us-235  Declaration of the Causes and Necessity of Taking Up Arms
 
 ### The War of Independence — `us-revolution`
 
     us-236  American Revolutionary War
     us-237  Siege of Boston
     us-238  Battle of Bunker Hill
-    us-239  Washington takes command of the army
+    us-239  George Washington
     us-240  Continental Army
-    us-241  The invasion of Quebec, 1775
+    us-241  Invasion of Quebec
     us-242  United States Declaration of Independence
-    us-243  The drafting of the Declaration
+    us-243  Committee of Five
     us-244  Thomas Jefferson
     us-245  All men are created equal
-    us-246  The grievances in the Declaration
-    us-247  The New York campaign of 1776
-    us-248  Washington's retreat across New Jersey
+    us-246  Grievances of the United States Declaration of Independence
+    us-247  Battle of Long Island
+    us-248  American Crisis
     us-249  Battle of Trenton
     us-250  Battle of Princeton
     us-251  Saratoga campaign
     us-252  Battles of Saratoga
-    us-253  The Franco-American alliance
-    us-254  Benjamin Franklin in Paris
+    us-253  Franco-American alliance
+    us-254  Treaty of Amity and Commerce
     us-255  Valley Forge
     us-256  Friedrich Wilhelm von Steuben
-    us-257  The war in the South
+    us-257  Southern theatre of the American Revolutionary War
     us-258  Siege of Charleston
     us-259  Battle of Camden
     us-260  Nathanael Greene
-    us-261  Partisan war in the Carolinas
+    us-261  Francis Marion
     us-262  Battle of Cowpens
     us-263  Battle of Guilford Court House
-    us-264  The naval war of the Revolution
+    us-264  Continental Navy
     us-265  John Paul Jones
     us-266  Benedict Arnold
     us-267  Siege of Yorktown
-    us-268  The surrender at Yorktown
+    us-268  Surrender of Lord Cornwallis
     us-269  Treaty of Paris (1783)
-    us-270  Black soldiers in the Revolutionary War
+    us-270  1st Rhode Island Regiment
     us-271  Dunmore's Proclamation
-    us-272  Women in the American Revolution
-    us-273  The loyalist exodus
-    us-274  The cost of the Revolutionary War
-    us-275  How radical was the American Revolution?
+    us-272  Deborah Sampson
+    us-273  United Empire Loyalist
+    us-274  Continental currency
+    us-275  Pennsylvania Constitution of 1776
 
 ### The Constitution — `us-constitution`
 
     us-276  Articles of Confederation
-    us-277  The Confederation Congress
-    us-278  The weaknesses of the Confederation
+    us-277  Congress of the Confederation
+    us-278  Newburgh Conspiracy
     us-279  Land Ordinance of 1785
     us-280  Northwest Ordinance
     us-281  Shays' Rebellion
@@ -959,37 +959,37 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
     us-285  New Jersey Plan
     us-286  Connecticut Compromise
     us-287  Three-fifths Compromise
-    us-288  The Constitution and slavery
+    us-288  Fugitive Slave Clause
     us-289  Separation of powers
-    us-290  Checks and balances
-    us-291  Federalism in the United States
-    us-292  Article One and the Congress
-    us-293  Article Two and the presidency
-    us-294  United States Electoral College
-    us-295  Article Three and the judiciary
+    us-290  Federalist No. 51
+    us-291  Federalism
+    us-292  Article One of the United States Constitution
+    us-293  Article Two of the United States Constitution
+    us-294  Electoral College
+    us-295  Article Three of the United States Constitution
     us-296  Supremacy Clause
-    us-297  The amendment process
+    us-297  Article Five of the United States Constitution
     us-298  James Madison
     us-299  Alexander Hamilton
-    us-300  The Federalist Papers
+    us-300  Federalist Papers
     us-301  Federalist No. 10
     us-302  Anti-Federalism
-    us-303  The ratification debate
-    us-304  The state ratifying conventions
+    us-303  Massachusetts Compromise
+    us-304  Virginia Ratifying Convention
     us-305  United States Bill of Rights
     us-306  First Amendment
     us-307  Second Amendment
-    us-308  The rights of the accused
-    us-309  What the Constitution left unsettled
-    us-310  The silences of the Constitution
+    us-308  Fifth Amendment
+    us-309  Tenth Amendment
+    us-310  Ninth Amendment
 
 ### The early republic — `us-early-republic`
 
-    us-311  The presidency of George Washington
-    us-312  The first cabinet
+    us-311  Presidency of George Washington
+    us-312  Cabinet of the United States
     us-313  Judiciary Act of 1789
-    us-314  Hamilton's financial programme
-    us-315  The assumption of the state debts
+    us-314  First Report on the Public Credit
+    us-315  Compromise of 1790
     us-316  First Bank of the United States
     us-317  Whiskey Rebellion
     us-318  First Party System
@@ -998,48 +998,48 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
     us-321  Jay Treaty
     us-322  Pinckney's Treaty
     us-323  Washington's Farewell Address
-    us-324  The presidency of John Adams
+    us-324  Presidency of John Adams
     us-325  Quasi-War
     us-326  XYZ Affair
     us-327  Alien and Sedition Acts
     us-328  Kentucky and Virginia Resolutions
     us-329  1800 United States presidential election
-    us-330  The revolution of 1800
+    us-330  Twelfth Amendment
     us-331  Marbury v. Madison
     us-332  Judicial review in the United States
     us-333  John Marshall
-    us-334  The peaceful transfer of power
-    us-335  The republic in 1800
+    us-334  First inauguration of Thomas Jefferson
+    us-335  1800 United States census
 
 ## Expansion and Division, 1800–1860
 
 ### Jefferson, Madison and the War of 1812 — `us-jefferson`
 
-    us-336  The presidency of Thomas Jefferson
+    us-336  Presidency of Thomas Jefferson
     us-337  Louisiana Purchase
-    us-338  The constitutional problem of the Purchase
+    us-338  Strict construction
     us-339  Lewis and Clark Expedition
     us-340  Sacagawea
     us-341  Barbary Wars
     us-342  Aaron Burr
     us-343  Burr conspiracy
     us-344  Embargo Act of 1807
-    us-345  The presidency of James Madison
-    us-346  The causes of the War of 1812
+    us-345  Presidency of James Madison
+    us-346  Orders in Council
     us-347  Impressment
     us-348  War Hawks
     us-349  War of 1812
-    us-350  The invasion of Canada, 1812
+    us-350  Siege of Detroit
     us-351  Battle of Lake Erie
     us-352  Burning of Washington
-    us-353  Battle of Baltimore and the national anthem
+    us-353  Battle of Baltimore
     us-354  Battle of New Orleans
-    us-355  The rise of Andrew Jackson
+    us-355  Creek War
     us-356  Treaty of Ghent
     us-357  Hartford Convention
-    us-358  The end of the Federalist Party
+    us-358  1816 United States presidential election
     us-359  Era of Good Feelings
-    us-360  The presidency of James Monroe
+    us-360  Presidency of James Monroe
     us-361  Monroe Doctrine
     us-362  Panic of 1819
     us-363  Missouri Compromise
@@ -1048,87 +1048,87 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
 
     us-364  Market Revolution
     us-365  Erie Canal
-    us-366  Steamboats and the western rivers
-    us-367  The first American railroads
+    us-366  New Orleans (steamboat)
+    us-367  Baltimore and Ohio Railroad
     us-368  Lowell mill girls
     us-369  American System
     us-370  Henry Clay
     us-371  Tariff of Abominations
     us-372  1824 United States presidential election
     us-373  Corrupt bargain
-    us-374  The presidency of John Quincy Adams
-    us-375  The rise of mass democracy
-    us-376  The expansion of the franchise
+    us-374  Presidency of John Quincy Adams
+    us-375  Anti-Masonic Party
+    us-376  New York Constitutional Convention of 1821
     us-377  Second Party System
     us-378  Democratic Party (United States)
     us-379  Whig Party (United States)
-    us-380  The presidency of Andrew Jackson
+    us-380  Presidency of Andrew Jackson
     us-381  Spoils system
     us-382  Nullification crisis
     us-383  John C. Calhoun
     us-384  Bank War
     us-385  Second Bank of the United States
     us-386  Panic of 1837
-    us-387  The presidency of Martin Van Buren
-    us-388  The log cabin campaign of 1840
-    us-389  The limits of Jacksonian democracy
-    us-390  What Jacksonian democracy is argued to have been
+    us-387  Presidency of Martin Van Buren
+    us-388  Log cabin campaign
+    us-389  Appeal of Forty Thousand Citizens
+    us-390  Jacksonian democracy
 
 ### Expansion and Manifest Destiny — `us-expansion`
 
     us-391  Manifest destiny
     us-392  Oregon Trail
-    us-393  The overland migrations
+    us-393  California Trail
     us-394  Mormon pioneers
-    us-395  Joseph Smith and the Latter Day Saint movement
-    us-396  Brigham Young and the settlement of Utah
+    us-395  Joseph Smith
+    us-396  Brigham Young
     us-397  Texas Revolution
     us-398  Battle of the Alamo
     us-399  Republic of Texas
     us-400  Texas annexation
-    us-401  The presidency of James K. Polk
+    us-401  Presidency of James K. Polk
     us-402  Oregon boundary dispute
     us-403  Mexican–American War
-    us-404  The march on Mexico City
-    us-405  Opposition to the Mexican War
+    us-404  Battle for Mexico City
+    us-405  Spot Resolutions
     us-406  Treaty of Guadalupe Hidalgo
     us-407  Mexican Cession
-    us-408  Mexican Americans after 1848
-    us-409  California Gold Rush
-    us-410  The forty-niners
-    us-411  San Francisco and the boom towns
-    us-412  Chinese immigration to California
-    us-413  The Californios and the loss of the ranchos
+    us-408  Mexican Americans
+    us-409  California gold rush
+    us-410  Forty-niners
+    us-411  Boomtown
+    us-412  Chinese immigration to the United States
+    us-413  Californios
     us-414  Santa Fe Trail
     us-415  Gadsden Purchase
-    us-416  Filibuster (military)
-    us-417  The Perry expedition to Japan
-    us-418  The Pacific Railroad Surveys
-    us-419  The West as an idea before 1860
-    us-420  What expansion cost
+    us-416  Filibuster
+    us-417  Perry Expedition
+    us-418  Pacific Railroad Surveys
+    us-419  Great American Desert
+    us-420  Fort Laramie Treaty of 1851
 
 ### Antebellum society and reform — `us-antebellum`
 
-    us-421  Antebellum America
+    us-421  Antebellum era
     us-422  Second Great Awakening
     us-423  Charles Grandison Finney
     us-424  Burned-over district
-    us-425  Utopian communities in America
-    us-426  The temperance movement
-    us-427  Asylum and prison reform
+    us-425  Utopian communities
+    us-426  Temperance movement
+    us-427  Pennsylvania system
     us-428  Dorothea Dix
-    us-429  The common school movement
+    us-429  Common school
     us-430  Horace Mann
     us-431  Cult of Domesticity
-    us-432  Women's rights before Seneca Falls
+    us-432  Letters on the Equality of the Sexes
     us-433  Seneca Falls Convention
     us-434  Elizabeth Cady Stanton
     us-435  Know Nothing
-    us-436  Irish immigration and the Great Famine
-    us-437  German immigration in the 1840s and 1850s
+    us-436  Great Famine
+    us-437  Forty-Eighters
     us-438  Transcendentalism
-    us-439  Ralph Waldo Emerson and Henry David Thoreau
-    us-440  The American Renaissance in letters
+    us-439  Henry David Thoreau
+    us-440  American Renaissance
 
 ## Slavery
 
@@ -1137,78 +1137,78 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
     us-441  Slavery in the United States
     us-442  Atlantic slave trade
     us-443  Middle Passage
-    us-444  The origins of slavery in Virginia
+    us-444  Slavery in Virginia
     us-445  Slave codes
-    us-446  Slavery in the colonial North
-    us-447  Slavery and the American Revolution
-    us-448  Abolition of slavery in the northern states
+    us-446  Slavery in New York
+    us-447  African Americans in the Revolutionary War
+    us-448  Gradual abolition of slavery
     us-449  Act Prohibiting Importation of Slaves
     us-450  Cotton gin
-    us-451  The cotton boom
+    us-451  Cotton Kingdom
     us-452  King Cotton
-    us-453  Slave trade in the United States
-    us-454  The coffle and the journey south
-    us-455  The slave market and the slave pen
-    us-456  The economics of American slavery
-    us-457  The debate over the profitability of slavery
-    us-458  Slavery and northern capital
-    us-459  American slavery and the world economy
-    us-460  The planter class
-    us-461  The plantation
-    us-462  Overseers and drivers
+    us-453  Domestic slave trade
+    us-454  Coffle
+    us-455  Slave pen
+    us-456  Chattel slavery
+    us-457  Impending Crisis of the South
+    us-458  Cotton Whigs
+    us-459  Lancashire Cotton Famine
+    us-460  Planter class
+    us-461  Plantation
+    us-462  Overseer
     us-463  Urban slavery
     us-464  Industrial slavery
-    us-465  The law of slavery in the United States
+    us-465  State v. Mann
     us-466  Slave patrol
-    us-467  Proslavery
-    us-468  George Fitzhugh and the defence of slavery
-    us-469  Counting the enslaved population
-    us-470  The sources for American slavery
+    us-467  Proslavery thought
+    us-468  George Fitzhugh
+    us-469  Slave schedule
+    us-470  WPA Slave Narrative Collection
 
 ### Enslaved life, family and resistance — `us-enslaved-life`
 
-    us-471  The lives of the enslaved
-    us-472  The slave quarters
-    us-473  Enslaved labour in the fields
-    us-474  The task system and the gang system
-    us-475  Enslaved women in the United States
-    us-476  Childbirth and motherhood under slavery
-    us-477  Enslaved families
-    us-478  The sale and separation of families
+    us-471  Slave community
+    us-472  Slave quarters
+    us-473  Gang system
+    us-474  Task system
+    us-475  Incidents in the Life of a Slave Girl
+    us-476  Partus sequitur ventrem
+    us-477  Abroad marriage
+    us-478  Weeping Time
     us-479  Enslaved children
-    us-480  Food, clothing and material life under slavery
-    us-481  Health and mortality among the enslaved
-    us-482  Violence and punishment under slavery
-    us-483  Sexual violence under slavery
-    us-484  African American religion under slavery
-    us-485  The Black church before emancipation
+    us-480  Osnaburg
+    us-481  Sick house
+    us-482  Whipping
+    us-483  State of Missouri v. Celia, a Slave
+    us-484  Invisible church
+    us-485  Black church
     us-486  Spirituals
-    us-487  African survivals in African American culture
+    us-487  Ring shout
     us-488  Gullah
-    us-489  Enslaved craftsmen and skilled labour
-    us-490  Literacy and the laws against teaching the enslaved
-    us-491  Everyday resistance to slavery
-    us-492  Running away from slavery
-    us-493  Maroon communities in North America
-    us-494  Slave rebellions in the United States
+    us-489  Self-hire
+    us-490  Anti-literacy laws
+    us-491  Everyday resistance
+    us-492  Fugitive slaves in the United States
+    us-493  Great Dismal Swamp maroons
+    us-494  Slave rebellion and resistance in the United States
     us-495  Stono Rebellion
-    us-496  Gabriel's conspiracy
+    us-496  Gabriel's Rebellion
     us-497  Denmark Vesey
-    us-498  Nat Turner's slave rebellion
-    us-499  The response to Nat Turner
+    us-498  Nat Turner's Rebellion
+    us-499  Virginia slavery debate
     us-500  United States v. The Amistad
-    us-501  Free Black communities in the South
-    us-502  Free Black communities in the North
-    us-503  Black abolitionists
+    us-501  Free people of color
+    us-502  Free African Society
+    us-503  Colored Conventions Movement
     us-504  Slave narrative
-    us-505  How American slavery has been written about
+    us-505  Plantation tradition
 
 ### Abolition and the antislavery movement — `us-abolition`
 
     us-506  Abolitionism in the United States
-    us-507  Quakers and early antislavery
+    us-507  Pennsylvania Abolition Society
     us-508  American Colonization Society
-    us-509  Liberia and the colonisation argument
+    us-509  Americo-Liberians
     us-510  William Lloyd Garrison
     us-511  The Liberator
     us-512  American Anti-Slavery Society
@@ -1219,15 +1219,15 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
     us-517  Sojourner Truth
     us-518  Harriet Tubman
     us-519  Underground Railroad
-    us-520  The Underground Railroad and what is actually known about it
+    us-520  Quilt code
     us-521  Fugitive Slave Act of 1850
-    us-522  Resistance to the fugitive slave law
+    us-522  Anthony Burns
     us-523  Uncle Tom's Cabin
     us-524  Harriet Beecher Stowe
-    us-525  Political antislavery
-    us-526  Liberty Party and Free Soil Party
-    us-527  Abolitionists and women's rights
-    us-528  Violence and the antislavery movement
+    us-525  Liberty Party
+    us-526  Free Soil Party
+    us-527  World Anti-Slavery Convention
+    us-528  Elijah Parish Lovejoy
     us-529  John Brown
     us-530  John Brown's raid on Harpers Ferry
 
@@ -1235,39 +1235,39 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
 
 ### The sectional crisis — `us-sectional-crisis`
 
-    us-531  Sectionalism in the United States
+    us-531  Sectionalism
     us-532  Wilmot Proviso
     us-533  Popular sovereignty
     us-534  Compromise of 1850
-    us-535  The debate over the Compromise of 1850
-    us-536  Daniel Webster and the Seventh of March speech
+    us-535  Higher law speech
+    us-536  Seventh of March speech
     us-537  Kansas–Nebraska Act
     us-538  Stephen A. Douglas
     us-539  Bleeding Kansas
-    us-540  The caning of Charles Sumner
-    us-541  The founding of the Republican Party
-    us-542  The Republican coalition of the 1850s
+    us-540  Caning of Charles Sumner
+    us-541  Republican Party
+    us-542  Slave Power
     us-543  Dred Scott v. Sandford
-    us-544  The reaction to Dred Scott
+    us-544  Freeport Doctrine
     us-545  Lincoln–Douglas debates
-    us-546  The rise of Abraham Lincoln
+    us-546  Cooper Union speech
     us-547  House Divided Speech
-    us-548  The Democratic split of 1860
+    us-548  1860 Democratic National Convention
     us-549  1860 United States presidential election
-    us-550  Secession in the United States
-    us-551  The secession winter
+    us-550  Ordinance of Secession
+    us-551  Crittenden Compromise
     us-552  Confederate States of America
-    us-553  The Confederate constitution
+    us-553  Constitution of the Confederate States
     us-554  Cornerstone Speech
-    us-555  What caused the American Civil War
+    us-555  Origins of the American Civil War
 
 ### The Civil War — `us-civil-war`
 
     us-556  American Civil War
     us-557  Battle of Fort Sumter
-    us-558  The secession of the upper South
-    us-559  Border states in the American Civil War
-    us-560  The resources of North and South
+    us-558  Virginia Secession Convention
+    us-559  Border states
+    us-560  Tredegar Iron Works
     us-561  First Battle of Bull Run
     us-562  Anaconda Plan
     us-563  Union blockade
@@ -1278,59 +1278,59 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
     us-568  Robert E. Lee
     us-569  Second Battle of Bull Run
     us-570  Battle of Antietam
-    us-571  The bloodiest day in American history
+    us-571  Bloody Lane
     us-572  Battle of Fredericksburg
     us-573  Battle of Chancellorsville
-    us-574  The death of Stonewall Jackson
+    us-574  Stonewall Jackson
     us-575  Battle of Gettysburg
     us-576  Pickett's Charge
     us-577  Gettysburg Address
-    us-578  The Civil War in the West
+    us-578  Battle of Fort Donelson
     us-579  Ulysses S. Grant
     us-580  Battle of Shiloh
-    us-581  The capture of New Orleans
+    us-581  Capture of New Orleans
     us-582  Siege of Vicksburg
-    us-583  Battles for Chattanooga
-    us-584  Grant takes command of the Union armies
+    us-583  Chattanooga campaign
+    us-584  Lieutenant general
     us-585  Overland Campaign
     us-586  Battle of Cold Harbor
     us-587  Siege of Petersburg
     us-588  William Tecumseh Sherman
     us-589  Atlanta campaign
     us-590  Sherman's March to the Sea
-    us-591  Hard war and its limits
+    us-591  Lieber Code
     us-592  Battle of Mobile Bay
-    us-593  The ironclads and the naval war
+    us-593  USS Monitor
     us-594  Battle of Hampton Roads
-    us-595  Confederate commerce raiders
-    us-596  Appomattox Court House
-    us-597  The surrender at Appomattox
+    us-595  CSS Alabama
+    us-596  Battle of Appomattox Court House
+    us-597  Appomattox Court House National Historical Park
     us-598  Assassination of Abraham Lincoln
-    us-599  Counting the Civil War dead
-    us-600  Why the Union won
+    us-599  United States National Cemetery System
+    us-600  Union Army
 
 ### Emancipation and Black freedom — `us-emancipation`
 
-    us-601  Emancipation in the American Civil War
-    us-602  Contraband (American Civil War)
+    us-601  Slavery during the American Civil War
+    us-602  Contraband
     us-603  Confiscation Acts
     us-604  Emancipation Proclamation
-    us-605  What the Emancipation Proclamation did and did not do
+    us-605  General Order No. 3
     us-606  Abraham Lincoln and slavery
-    us-607  Self-emancipation and the enslaved
+    us-607  Self-emancipation
     us-608  United States Colored Troops
     us-609  54th Massachusetts Infantry Regiment
     us-610  Battle of Fort Pillow
-    us-611  Black soldiers and the fight over equal pay
+    us-611  Militia Act of 1862
     us-612  Thirteenth Amendment
-    us-613  The Civil War home fronts
-    us-614  The Union war economy
-    us-615  The Confederate war economy
-    us-616  Confederate conscription and dissent
+    us-613  Southern bread riots
+    us-614  Greenback
+    us-615  Confederate States dollar
+    us-616  Confederate conscription
     us-617  New York City draft riots
-    us-618  Women in the American Civil War
-    us-619  Civil War medicine
-    us-620  Andersonville and the prison camps
+    us-618  United States Sanitary Commission
+    us-619  Medicine in the American Civil War
+    us-620  Andersonville Prison
 
 ### Reconstruction and its overthrow — `us-reconstruction`
 
@@ -1339,31 +1339,31 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
     us-623  Andrew Johnson
     us-624  Black Codes
     us-625  Freedmen's Bureau
-    us-626  What the freedpeople wanted
+    us-626  Garrison Frazier
     us-627  Forty acres and a mule
     us-628  Sharecropping
     us-629  Civil Rights Act of 1866
     us-630  Fourteenth Amendment
     us-631  Radical Reconstruction
-    us-632  Thaddeus Stevens and the Radical Republicans
+    us-632  Thaddeus Stevens
     us-633  Reconstruction Acts
     us-634  Impeachment of Andrew Johnson
     us-635  Fifteenth Amendment
     us-636  Black officeholders during Reconstruction
-    us-637  Hiram Rhodes Revels and Blanche Bruce
-    us-638  Black schools and churches after emancipation
-    us-639  The Reconstruction state governments
+    us-637  Hiram R. Revels
+    us-638  Freedmen's schools
+    us-639  Carpetbagger
     us-640  Ku Klux Klan
     us-641  Enforcement Acts
     us-642  Colfax massacre
-    us-643  The White League and paramilitary terror
-    us-644  Panic of 1873 and the northern retreat
+    us-643  White League
+    us-644  Panic of 1873
     us-645  Slaughter-House Cases
     us-646  Compromise of 1877
-    us-647  The end of Reconstruction
+    us-647  Redeemers
     us-648  Lost Cause of the Confederacy
-    us-649  The Dunning School and its overthrow
-    us-650  Reconstruction reconsidered
+    us-649  Dunning School
+    us-650  Reconstruction Era National Historical Park
 
 ## The Industrial Nation, 1865–1917
 
@@ -1372,55 +1372,55 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
     us-651  American frontier
     us-652  Homestead Acts
     us-653  First transcontinental railroad
-    us-654  The railroad land grants
-    us-655  Chinese labour and the transcontinental railroad
-    us-656  The Plains wars
+    us-654  Railroad land grants
+    us-655  1867 Chinese Labor Strike
+    us-656  Plains Wars
     us-657  Sand Creek massacre
     us-658  Battle of the Little Bighorn
     us-659  Sitting Bull
-    us-660  Chief Joseph and the Nez Perce flight
-    us-661  The destruction of the bison
-    us-662  The cattle kingdom
-    us-663  The long drive and the cow towns
-    us-664  The cowboy
+    us-660  Nez Perce War
+    us-661  Destruction of the bison
+    us-662  Cattle kingdom
+    us-663  Cattle drive
+    us-664  Cowboy
     us-665  Frontier Thesis
     us-666  Frederick Jackson Turner
-    us-667  Mining booms in the American West
+    us-667  Black Hills Gold Rush
     us-668  Comstock Lode
-    us-669  The myth of the West
-    us-670  Farming the Great Plains
-    us-671  Dry farming, barbed wire and the windmill
-    us-672  Women in the American West
+    us-669  Frontier myth
+    us-670  Rain follows the plow
+    us-671  Barbed wire
+    us-672  Women's suffrage in Wyoming
     us-673  Exodusters
     us-674  Buffalo Soldiers
-    us-675  Irrigation and the settlement of the arid West
+    us-675  Newlands Reclamation Act
     us-676  Alaska Purchase
-    us-677  The overthrow of the Hawaiian Kingdom
-    us-678  Oklahoma land runs
-    us-679  Conservation and the national parks
-    us-680  John Muir and the wilderness idea
+    us-677  Overthrow of the Hawaiian Kingdom
+    us-678  Land Rush of 1889
+    us-679  Yellowstone National Park
+    us-680  John Muir
 
 ### Industry, labour and the corporation — `us-industry`
 
     us-681  Gilded Age
-    us-682  Industrialisation in the United States
-    us-683  Andrew Carnegie and the steel industry
-    us-684  Vertical integration
-    us-685  John D. Rockefeller and Standard Oil
-    us-686  The trust and the holding company
-    us-687  J. P. Morgan and finance capital
+    us-682  Industrialisation of the United States
+    us-683  Andrew Carnegie
+    us-684  Carnegie Steel Company
+    us-685  Standard Oil
+    us-686  Holding company
+    us-687  J. P. Morgan
     us-688  Robber baron
     us-689  Sherman Antitrust Act
-    us-690  Thomas Edison and the electric light
-    us-691  The electrification of America
-    us-692  The telephone and the telegraph
-    us-693  Mass production and the assembly line
+    us-690  Thomas Edison
+    us-691  Rural Electrification Act
+    us-692  Western Union
+    us-693  Assembly line
     us-694  Scientific management
-    us-695  The department store and the mail-order catalogue
-    us-696  Advertising and the American consumer
-    us-697  Industrial work and the working day
-    us-698  Child labour in the United States
-    us-699  Industrial accidents and the Triangle fire
+    us-695  Sears
+    us-696  Advertising agency
+    us-697  Eight-hour day movement
+    us-698  National Child Labor Committee
+    us-699  Triangle Shirtwaist Factory fire
     us-700  Knights of Labor
     us-701  American Federation of Labor
     us-702  Samuel Gompers
@@ -1431,39 +1431,39 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
     us-707  Eugene V. Debs
     us-708  Industrial Workers of the World
     us-709  Socialism in the United States
-    us-710  Why American labour took the shape it did
+    us-710  Business unionism
 
 ### Immigration and the city — `us-immigration-city`
 
     us-711  Immigration to the United States
-    us-712  The old immigration and the new
+    us-712  Dillingham Commission
     us-713  Ellis Island
     us-714  Angel Island Immigration Station
-    us-715  The immigrant crossing
+    us-715  Steerage
     us-716  Italian immigration to the United States
     us-717  Eastern European Jewish immigration
     us-718  The Lower East Side
-    us-719  Immigrant neighbourhoods and mutual aid societies
-    us-720  Immigrant labour in the industrial city
-    us-721  The urban political machine
+    us-719  Mutual aid society
+    us-720  Padrone system
+    us-721  Political machine
     us-722  Tammany Hall
-    us-723  The American city in 1900
+    us-723  City Beautiful movement
     us-724  Tenement
     us-725  How the Other Half Lives
     us-726  Jacob Riis and the photograph as argument
-    us-727  Urban sanitation and public health
-    us-728  The skyscraper
-    us-729  The streetcar and the first suburbs
+    us-727  Metropolitan Board of Health
+    us-728  Home Insurance Building
+    us-729  Streetcar suburb
     us-730  Chinese Exclusion Act
-    us-731  Anti-Chinese violence in the American West
-    us-732  Nativism in the Gilded Age
-    us-733  The immigrant press and immigrant politics
-    us-734  The melting pot and its critics
-    us-735  What assimilation demanded
+    us-731  Chinese massacre of 1871
+    us-732  American Protective Association
+    us-733  Jewish Daily Forward
+    us-734  Melting pot
+    us-735  Americanization movement
 
 ### Populism, Progressivism and empire — `us-progressive`
 
-    us-736  Populism in the United States
+    us-736  Populism
     us-737  Farmers' Alliance
     us-738  People's Party (United States)
     us-739  Free silver
@@ -1471,167 +1471,167 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
     us-741  1896 United States presidential election
     us-742  Progressive Era
     us-743  Muckraker
-    us-744  Upton Sinclair and The Jungle
-    us-745  Pure Food and Drug Act of 1906
+    us-744  The Jungle
+    us-745  Pure Food and Drug Act
     us-746  Theodore Roosevelt
-    us-747  Trust-busting and the Square Deal
-    us-748  Progressive reform in the cities and the states
-    us-749  Woodrow Wilson and the New Freedom
+    us-747  Square Deal
+    us-748  Wisconsin Idea
+    us-749  New Freedom
     us-750  Federal Reserve System
-    us-751  The Progressive Era amendments
+    us-751  Sixteenth Amendment
     us-752  American imperialism
     us-753  Spanish–American War
-    us-754  The sinking of the Maine and the yellow press
+    us-754  Yellow journalism
     us-755  Battle of Manila Bay
-    us-756  The annexation of the Philippines
+    us-756  Treaty of Paris (1898)
     us-757  Philippine–American War
     us-758  American Anti-Imperialist League
     us-759  Panama Canal
-    us-760  Roosevelt Corollary and the Caribbean interventions
+    us-760  Roosevelt Corollary
 
 ## Depression, War and Cold War, 1917–1963
 
 ### The First World War and the twenties — `us-ww1-twenties`
 
-    us-761  The United States in World War I
-    us-762  American neutrality, 1914–1917
-    us-763  Sinking of the RMS Lusitania
+    us-761  Selective Service Act of 1917
+    us-762  Sussex pledge
+    us-763  RMS Lusitania
     us-764  Zimmermann Telegram
-    us-765  The decision for war in 1917
+    us-765  United States declaration of war on Germany
     us-766  American Expeditionary Forces
     us-767  John J. Pershing
-    us-768  The American army in France
+    us-768  Harlem Hellfighters
     us-769  Meuse–Argonne offensive
-    us-770  The American home front in the First World War
-    us-771  Espionage Act of 1917 and the Sedition Act of 1918
-    us-772  Wartime repression and dissent
-    us-773  Great Migration
+    us-770  Committee on Public Information
+    us-771  Espionage Act of 1917
+    us-772  Schenck v. United States
+    us-773  African American Great Migration
     us-774  Women's suffrage in the United States
     us-775  Nineteenth Amendment
-    us-776  Alice Paul and the militant suffragists
-    us-777  The 1918 influenza pandemic in the United States
+    us-776  Alice Paul
+    us-777  1918 influenza pandemic
     us-778  Fourteen Points
-    us-779  Wilson at the Paris Peace Conference
-    us-780  The Senate and the League of Nations
+    us-779  Paris Peace Conference
+    us-780  Lodge Reservations
     us-781  First Red Scare
     us-782  Palmer Raids
     us-783  Red Summer
     us-784  Tulsa race massacre
-    us-785  The Ku Klux Klan in the 1920s
+    us-785  Second Ku Klux Klan
     us-786  Immigration Act of 1924
-    us-787  Prohibition in the United States
-    us-788  Organised crime and bootlegging
+    us-787  Prohibition
+    us-788  Al Capone
     us-789  The Roaring Twenties
     us-790  Harlem Renaissance
     us-791  Scopes trial
-    us-792  The weaknesses of the 1920s economy
+    us-792  McNary–Haugen Farm Relief Bill
 
 ### Depression and the New Deal — `us-depression`
 
     us-793  Wall Street Crash of 1929
-    us-794  The causes of the Great Depression
-    us-795  The banking crisis of 1930–1933
-    us-796  Unemployment in the Great Depression
+    us-794  Smoot–Hawley Tariff Act
+    us-795  Bank run
+    us-796  Breadline
     us-797  Hooverville
-    us-798  The presidency of Herbert Hoover
+    us-798  Reconstruction Finance Corporation
     us-799  Bonus Army
     us-800  Dust Bowl
-    us-801  The Dust Bowl migration
+    us-801  Okies
     us-802  1932 United States presidential election
     us-803  Franklin D. Roosevelt
-    us-804  The Hundred Days
+    us-804  Hundred Days
     us-805  New Deal
-    us-806  Emergency Banking Act and the bank holiday
+    us-806  Emergency Banking Act
     us-807  Fireside chats
     us-808  Civilian Conservation Corps
     us-809  Agricultural Adjustment Act
     us-810  National Industrial Recovery Act
     us-811  Tennessee Valley Authority
     us-812  Works Progress Administration
-    us-813  The Federal Writers' Project and the arts projects
+    us-813  Federal Writers' Project
     us-814  Social Security Act
     us-815  National Labor Relations Act
     us-816  Congress of Industrial Organizations
     us-817  Flint sit-down strike
-    us-818  The Second New Deal
-    us-819  The Supreme Court and the New Deal
+    us-818  Second New Deal
+    us-819  Schechter v. United States
     us-820  Judicial Procedures Reform Bill of 1937
     us-821  New Deal coalition
-    us-822  African Americans and the New Deal
+    us-822  Black Cabinet
     us-823  Mexican Repatriation
     us-824  Recession of 1937–1938
-    us-825  What the New Deal did and did not do
+    us-825  Fair Labor Standards Act
 
 ### The Second World War — `us-ww2`
 
-    us-826  American isolationism in the 1930s
+    us-826  Neutrality Acts
     us-827  Lend-Lease
     us-828  Attack on Pearl Harbor
-    us-829  The American declaration of war
-    us-830  American mobilisation for the Second World War
-    us-831  The American war economy
-    us-832  Rosie the Riveter and women's war work
+    us-829  United States declaration of war on Japan
+    us-830  Selective Training and Service Act of 1940
+    us-831  Arsenal of Democracy
+    us-832  Rosie the Riveter
     us-833  Internment of Japanese Americans
     us-834  Korematsu v. United States
-    us-835  African Americans and the Double V campaign
+    us-835  Double V campaign
     us-836  Bracero Program
     us-837  Zoot Suit Riots
-    us-838  American wartime propaganda
-    us-839  Rationing and the American home front
+    us-838  Office of War Information
+    us-839  Office of Price Administration
     us-840  Manhattan Project
-    us-841  Los Alamos and J. Robert Oppenheimer
-    us-842  Trinity nuclear test
-    us-843  The American war in the Pacific
+    us-841  Project Y
+    us-842  Trinity test
+    us-843  Pacific War
     us-844  Island hopping
     us-845  Battle of Midway
-    us-846  Iwo Jima and Okinawa
-    us-847  The American war in Europe
-    us-848  Operation Torch and the Italian campaign
-    us-849  The American armies in Normandy
-    us-850  The United States Army Air Forces in Europe
-    us-851  The decision to use the atomic bomb
+    us-846  Battle of Okinawa
+    us-847  European theatre of World War II
+    us-848  Operation Torch
+    us-849  Utah Beach
+    us-850  United States Army Air Forces
+    us-851  Interim Committee
     us-852  Atomic bombings of Hiroshima and Nagasaki
-    us-853  The American argument about the bomb
-    us-854  Demobilisation and the G.I. Bill
-    us-855  What the war did to the United States
+    us-853  Debate over the atomic bombings of Hiroshima and Nagasaki
+    us-854  GI Bill
+    us-855  Sun Belt
 
 ### The Cold War — `us-cold-war`
 
-    us-856  The origins of the Cold War
+    us-856  Origins of the Cold War
     us-857  Containment
-    us-858  George F. Kennan and the Long Telegram
+    us-858  Long Telegram
     us-859  Truman Doctrine
     us-860  Marshall Plan
     us-861  Berlin Blockade
     us-862  NATO
     us-863  National Security Act of 1947
     us-864  Central Intelligence Agency
-    us-865  The nuclear arms race
+    us-865  NSC 68
     us-866  Korean War
-    us-867  The loss of China debate
+    us-867  Loss of China
     us-868  McCarthyism
     us-869  Joseph McCarthy
     us-870  House Un-American Activities Committee
     us-871  Hollywood blacklist
-    us-872  The Hiss and Rosenberg cases
-    us-873  The presidency of Dwight D. Eisenhower
-    us-874  Massive retaliation and brinkmanship
-    us-875  The CIA and covert intervention
-    us-876  Iran 1953 and Guatemala 1954
-    us-877  Sputnik and the space race
+    us-872  Julius and Ethel Rosenberg
+    us-873  Presidency of Dwight D. Eisenhower
+    us-874  Massive retaliation
+    us-875  Covert action
+    us-876  1953 Iranian coup d'état
+    us-877  Sputnik crisis
     us-878  Military–industrial complex
-    us-879  The postwar boom
-    us-880  Levittown and the new suburbs
+    us-879  Post–World War II economic expansion
+    us-880  Levittown
     us-881  Baby boom
     us-882  Interstate Highway System
-    us-883  Consumer culture in the 1950s
-    us-884  Television and American life
+    us-883  Kitchen Debate
+    us-884  Kennedy–Nixon debates
     us-885  Rock and roll
-    us-886  The Beat Generation
+    us-886  Beat Generation
     us-887  Bay of Pigs Invasion
     us-888  Cuban Missile Crisis
     us-889  Assassination of John F. Kennedy
-    us-890  The Cold War at home
+    us-890  Duck and cover
 
 ## Modern America
 
@@ -1639,22 +1639,22 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
 
     us-891  Jim Crow laws
     us-892  Plessy v. Ferguson
-    us-893  Disfranchisement after the Reconstruction era
+    us-893  Grandfather clause
     us-894  Lynching in the United States
-    us-895  Ida B. Wells and the anti-lynching campaign
+    us-895  Ida B. Wells
     us-896  Booker T. Washington
     us-897  W. E. B. Du Bois
-    us-898  The Niagara Movement and the NAACP
-    us-899  The northern colour line
+    us-898  NAACP
+    us-899  Sundown town
     us-900  Marcus Garvey
-    us-901  Racially restrictive covenants
+    us-901  Shelley v. Kraemer
     us-902  Redlining
     us-903  Civil rights movement
-    us-904  Thurgood Marshall and the NAACP legal campaign
+    us-904  Thurgood Marshall
     us-905  Brown v. Board of Education
     us-906  Massive resistance
     us-907  Little Rock Nine
-    us-908  The murder of Emmett Till
+    us-908  Emmett Till
     us-909  Montgomery bus boycott
     us-910  Rosa Parks
     us-911  Martin Luther King Jr.
@@ -1666,7 +1666,7 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
     us-917  March on Washington for Jobs and Freedom
     us-918  I Have a Dream
     us-919  Freedom Summer
-    us-920  Murders of Chaney, Goodman and Schwerner
+    us-920  Murders of Chaney, Goodman, and Schwerner
     us-921  Civil Rights Act of 1964
     us-922  Selma to Montgomery marches
     us-923  Voting Rights Act of 1965
@@ -1675,84 +1675,84 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
 
 ### The sixties and Vietnam — `us-sixties`
 
-    us-926  The presidency of Lyndon B. Johnson
+    us-926  Presidency of Lyndon B. Johnson
     us-927  Great Society
     us-928  War on Poverty
-    us-929  Medicare and Medicaid
+    us-929  Social Security Amendments of 1965
     us-930  Immigration and Nationality Act of 1965
-    us-931  The origins of American involvement in Vietnam
+    us-931  Domino theory
     us-932  Gulf of Tonkin incident
     us-933  Vietnam War
-    us-934  Escalation and the draft
+    us-934  Selective Service System
     us-935  Tet Offensive
-    us-936  The antiwar movement in the United States
-    us-937  The counterculture of the 1960s
+    us-936  Opposition to United States involvement in the Vietnam War
+    us-937  Counterculture of the 1960s
     us-938  Students for a Democratic Society
-    us-939  1968 in the United States
-    us-940  The assassinations of 1968
-    us-941  The urban uprisings of the 1960s
+    us-939  1968 Democratic National Convention
+    us-940  Assassination of Robert F. Kennedy
+    us-941  Long, hot summer of 1967
     us-942  Kerner Commission
-    us-943  The presidency of Richard Nixon
+    us-943  Presidency of Richard Nixon
     us-944  Vietnamization
     us-945  My Lai massacre
     us-946  Kent State shootings
     us-947  Pentagon Papers
     us-948  Fall of Saigon
-    us-949  The cost of the Vietnam War
-    us-950  Vietnam in American memory
+    us-949  Vietnam War casualties
+    us-950  Vietnam Veterans Memorial
 
 ### Rights movements and the new politics — `us-rights`
 
     us-951  Second-wave feminism
-    us-952  Betty Friedan and The Feminine Mystique
+    us-952  Betty Friedan
     us-953  National Organization for Women
     us-954  Equal Rights Amendment
     us-955  Roe v. Wade
     us-956  Chicano Movement
-    us-957  Cesar Chavez and the United Farm Workers
+    us-957  Cesar Chavez
     us-958  Red Power movement
-    us-959  The Asian American movement
+    us-959  Asian American movement
     us-960  Stonewall riots
-    us-961  The gay rights movement in the United States
-    us-962  The disability rights movement
-    us-963  The American environmental movement
+    us-961  LGBTQ movements in the United States
+    us-962  Disability rights movement
+    us-963  Environmental movement in the United States
     us-964  Silent Spring
-    us-965  Earth Day and the Environmental Protection Agency
-    us-966  The consumer movement and Ralph Nader
+    us-965  Earth Day
+    us-966  Ralph Nader
     us-967  New Right
-    us-968  The religious right
-    us-969  The rise of the culture wars
-    us-970  Rights and the Supreme Court since 1960
+    us-968  Christian right
+    us-969  Culture war
+    us-970  Incorporation of the Bill of Rights
 
 ### America since 1974 — `us-since-1974`
 
     us-971  Watergate scandal
-    us-972  The resignation of Richard Nixon
-    us-973  The presidency of Gerald Ford
+    us-972  Richard Nixon's resignation speech
+    us-973  Presidency of Gerald Ford
     us-974  Stagflation
-    us-975  The oil shocks of the 1970s
-    us-976  The presidency of Jimmy Carter
+    us-975  1970s energy crisis
+    us-976  Presidency of Jimmy Carter
     us-977  Iran hostage crisis
-    us-978  The presidency of Ronald Reagan
+    us-978  Presidency of Ronald Reagan
     us-979  Reaganomics
-    us-980  The Reagan buildup and the end of the Cold War
+    us-980  Strategic Defense Initiative
     us-981  Iran–Contra affair
-    us-982  Deindustrialisation and the Rust Belt
-    us-983  The AIDS epidemic in the United States
-    us-984  The war on drugs and mass incarceration
-    us-985  The presidency of George H. W. Bush
+    us-982  Rust Belt
+    us-983  HIV/AIDS in the United States
+    us-984  War on drugs
+    us-985  Presidency of George H. W. Bush
     us-986  Gulf War
-    us-987  The presidency of Bill Clinton
-    us-988  NAFTA and globalisation
-    us-989  The 1996 welfare and crime legislation
+    us-987  Presidency of Bill Clinton
+    us-988  North American Free Trade Agreement
+    us-989  Personal Responsibility and Work Opportunity Act
     us-990  September 11 attacks
-    us-991  The war on terror
+    us-991  War on terror
     us-992  Iraq War
     us-993  Great Recession
-    us-994  The presidency of Barack Obama
+    us-994  Presidency of Barack Obama
     us-995  Affordable Care Act
-    us-996  Political polarisation in the United States
-    us-997  Immigration and the border since 1986
-    us-998  The United States in the twenty-first century
-    us-999  How American history is argued about
-    us-1000 What the American story has been made to carry
+    us-996  Political polarization in the United States
+    us-997  Immigration Reform and Control Act of 1986
+    us-998  COVID-19 pandemic in the United States
+    us-999  1619 Project
+    us-1000 American exceptionalism

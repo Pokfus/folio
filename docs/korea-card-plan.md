@@ -874,6 +874,63 @@ tablets, with Junkyu Kim on Baekje's expansion, Dongmin Lim on the Ye family epi
 Ueda on Koguryŏ diaspora genealogies. **The journal is now carrying the collection**, and the two
 routes into it are DOAJ by subject and `api.crossref.org/journals/1598-2041/works`.
 
+## What the eleventh to twentieth tens found (Nov 2026)
+
+`ko-101`–`ko-200` were written in one session as ten parallel batches of ten, finishing `ko-tk` and filling
+`ko-goguryeo`, `ko-baekje`, `ko-silla` and `ko-gaya`, with 92 glossary terms. Four findings.
+
+**THE PRIMARY TEXTS ARE OPEN, ON WIKISOURCE.** `db.history.go.kr` still answers 400, but the literary Chinese
+of the *Samguk sagi*, the *Samguk yusa*, the Chinese dynastic histories and the *Nihon shoki* is on
+`zh.wikisource.org` (and the *Samguk sagi* on `ko.wikisource.org`), and Aston's *Nihongi* is on archive.org.
+**The validator has no chip for Classical Chinese**, so these are tagged `[in Chinese]`, as earlier cards were.
+The Encyclopedia of Korean Culture (`encykorea.aks.ac.kr`, searched through `/autocomplete?query=`) answers
+with signed articles; its authors' names are Revised Romanization of the Hangul, not a form they chose.
+
+**SCHOLARSPACE IS NOW BEHIND A BROWSER CHALLENGE.** Every `hdl.handle.net/10125/…` link (*Asian
+Perspectives*) returns a 200 "Checking your browser" page, so no new citation was taken from it. **The
+IJKH back run now carries the collection alone**; its tables of contents are at `/current/?vol=N&no=M`.
+
+**FIVE PLANNED SUBJECTS WERE ALREADY ANSWERS ELSEWHERE, AND EACH CARD TOOK A NARROWER TERM.** `Goguryeo–Sui
+War` is `cnh-351`, `Hakusukinoe` is `jp-081` (the Korean card answers *Battle of Baekgang*), `toraijin` is
+`jp-055`, `retainer sacrifice` is `eg-064`, and the Gwansan battle was claimed by one batch and given up by
+the other. **Two answers repeat across collections by design** — `ko-136 Baekje` beside `jp-054`, and
+`ko-104 corvée` beside `cnh-717` — because each is the deck's own subject.
+
+**LIVES WITH TRADITIONAL AGES.** The *Samguk sagi*'s reign counts run a year off the Gwanggaeto Stele's, Taejo
+of Goguryeo is given 119 years, and the epitaph of King Muryeong counts his age the Korean way; the person
+template computes Western ages from the dates, so where the two disagree the card's text names the source's
+figure and the date line keeps the computed one. **The Atlas `places` ids were not derived for these cards**:
+`migrate-places.js` needs `--fetch` for new Korean toponyms, and that run regenerates unrelated global files.
+
+## What the twenty-first to thirtieth tens found (Dec 2026)
+
+`ko-201`–`ko-300` were written in one session as ten parallel batches of ten, finishing `ko-tk-culture`
+and filling `ko-unification`, `ko-unifiedsilla`, `ko-balhae`, `ko-latertk` and the first ten of
+`ko-goryeo-found`, with 93 new glossary terms. **68 of the hundred lines were retitled** — most of these
+decks were planned as abstract subjects ("The limits of unification", "Balhae culture"), and each card took
+a named thing the sources carry instead. Four findings.
+
+**THE SOURCE BAR IS TIERED BY DIFFICULTY**, not the authoring spec's flat 5–8: `add-card.js` wants 9 sources
+at difficulty 1, 8 at 2, 7 at 3, 6 at 4 and 5 at 5. A writer briefed only from the spec meets it as a refusal.
+
+**A LOCATOR IS ADDED AFTER THE CARD.** `add-card.js` refuses `{title, zoom}` without a fetched `at`;
+`import-batch.js` strips it and runs `add-locators.js`, which refuses a person's card whose dot is labelled
+with the person (give `name`, the place). Two sites have no locator on purpose: Maeso Fortress (disputed)
+and the Tianmenling ridge (not securely located); Daewangam and the Longtoushan tombs found no coordinate.
+
+**TWO PARALLEL BATCHES CHOSE THE SAME TERM TWICE** — Kim Heonchang's rebellion (`ko-265`, `ko-281`) and
+Princess Jeonghye (`ko-269`, `ko-275`) — because adjacent decks plan overlapping subjects; `ko-281` became
+King Hyegong and `ko-269` Gyeru. **Cross-check every batch's answers before importing any.** The
+*Samguk sagi*, cited chapter by chapter, tripped `check-cards.js`'s modern-author rule, so Kim Busik and
+Iryeon now stand with Sima Qian and Ban Gu in its `ANCIENT` list.
+
+**HOSTS.** The *Goryeosa* and *Goryeosa jeoryo* are on zh.wikisource at `高麗史/卷一` (Arabic-numeral
+paths are empty), the *Song gaoseng zhuan* at `宋高僧傳/卷04` and the *Samguk sagi* at `三國史記/卷12`
+(not `卷第十二`). metmuseum.org now serves a security checkpoint, ich.unesco.org and sacred-texts.com a
+challenge page, and the English Wikipedia API rate-limits ten writers at once. `migrate-places.js` without
+`--fetch` still rewrites unrelated collections' places and the registry: keep only the new cards' rows and
+rebuild `card-places.js` and `glossary-places.js` with `--install`.
+
 ## Living beside the other collections
 
 **Six card titles are shared with collections already planned, and every one of them is deliberate.**
@@ -1035,136 +1092,136 @@ where its findings go.
     ko-098  Aristocratic society in the Three Kingdoms — genealogy
     ko-099  Kingship and the royal tomb — sumyoje
     ko-100  Administration and the written record — the wooden tablet
-    ko-101  The introduction of Buddhism to Korea
-    ko-102  The introduction of Confucian learning to Korea
-    ko-103  Writing and Chinese characters in Korea
-    ko-104  The Three Kingdoms economy
-    ko-105  Why there were three kingdoms
+    ko-101  The introduction of Buddhism to Korea — Sundo
+    ko-102  The introduction of Confucian learning to Korea — the Five Classics
+    ko-103  Writing and Chinese characters in Korea — the Imsin Seogiseok
+    ko-104  The Three Kingdoms economy — corvée
+    ko-105  Why there were three kingdoms — the Sobaek Mountains
 
 ### Goguryeo — `ko-goguryeo`
 
     ko-106  Goguryeo
-    ko-107  The founding of Goguryeo
+    ko-107  The founding of Goguryeo — Jolbon
     ko-108  Jumong and the Goguryeo foundation myth
-    ko-109  Early Goguryeo expansion
-    ko-110  Goguryeo and the Han commanderies
+    ko-109  Early Goguryeo expansion — Taejo of Goguryeo
+    ko-110  Goguryeo and the Han commanderies — the Goguryeo–Wei War
     ko-111  King Gwanggaeto
     ko-112  The Gwanggaeto Stele
     ko-113  King Jangsu
-    ko-114  The move to Pyongyang
+    ko-114  Anhak Palace and the move to Pyongyang
     ko-115  Goguryeo at its height
-    ko-116  Goguryeo's northern frontier
-    ko-117  Goguryeo government
-    ko-118  Goguryeo society
-    ko-119  Goguryeo's military
+    ko-116  Goguryeo's northern frontier — the Mohe
+    ko-117  Goguryeo government — the daedaero
+    ko-118  Goguryeo society — the gyeongdang
+    ko-119  Goguryeo's military — the cataphract
     ko-120  Goguryeo fortresses
     ko-121  Goguryeo tomb murals
     ko-122  What the tomb murals show
-    ko-123  Goguryeo Buddhism
-    ko-124  Goguryeo and the Sui invasions
+    ko-123  King Sosurim and the coming of Buddhism
+    ko-124  King Yeongyang and the Sui invasions
     ko-125  The Battle of Salsu
     ko-126  Eulji Mundeok
     ko-127  The Tang invasions of Goguryeo
     ko-128  Yeon Gaesomun
     ko-129  The siege of Ansi Fortress
-    ko-130  The fall of Goguryeo
-    ko-131  Goguryeo refugees and successor movements
-    ko-132  Goguryeo's legacy in Korea
+    ko-130  The siege of Pyongyang and the fall of Goguryeo
+    ko-131  Anseung and the Goguryeo restoration movement
+    ko-132  The Tomb of King Tongmyong and Goguryeo's legacy
     ko-133  The Northeast Project and the Goguryeo dispute
-    ko-134  Goguryeo archaeology today
-    ko-135  Goguryeo's place in Korean identity
+    ko-134  Achasan and Goguryeo's forts on the Han
+    ko-135  The Northern and Southern States period and Goguryeo in Korean identity
 
 ### Baekje — `ko-baekje`
 
     ko-136  Baekje
-    ko-137  The founding of Baekje
+    ko-137  Wiryeseong and the founding of Baekje
     ko-138  Onjo and the Baekje foundation myth
-    ko-139  Hanseong Baekje
-    ko-140  Baekje's fourth-century expansion
+    ko-139  Pungnaptoseong and Hanseong Baekje
+    ko-140  The Liaoxi claim and Baekje's fourth-century expansion
     ko-141  King Geunchogo
-    ko-142  Baekje and the Chinese southern dynasties
-    ko-143  Baekje's loss of the Han River
+    ko-142  Baekje and the Chinese southern dynasties — the Liang Zhigongtu
+    ko-143  King Gaero and the fall of Hanseong
     ko-144  The move to Ungjin
     ko-145  The move to Sabi
     ko-146  King Muryeong
     ko-147  The Tomb of King Muryeong
-    ko-148  Baekje government
-    ko-149  Baekje society
+    ko-148  Baekje government — the jwapyeong
+    ko-149  Baekje society — the Great Eight Families
     ko-150  Baekje Buddhism
-    ko-151  Baekje art
+    ko-151  The Seosan Buddha Triad
     ko-152  The Baekje Gilt-bronze Incense Burner
     ko-153  Baekje architecture
     ko-154  Baekje and Japan
     ko-155  Baekje's transmission of Buddhism to Japan
     ko-156  Wani and the transmission of writing to Japan
-    ko-157  Baekje's alliance politics
+    ko-157  Baekje's alliance politics — the Naje alliance
     ko-158  The fall of Baekje
-    ko-159  The Baekje restoration movement
+    ko-159  Boksin and the Baekje restoration movement
     ko-160  The Battle of Baekgang
 
 ### Silla — `ko-silla`
 
     ko-161  Silla
-    ko-162  The founding of Silla
+    ko-162  Jinhan and the founding of Silla
     ko-163  Bak Hyeokgeose and the Silla foundation myth
-    ko-164  Early Silla kingship
-    ko-165  The Silla royal houses
+    ko-164  Early Silla kingship: the maripgan
+    ko-165  Kim Al-ji and the Silla royal houses
     ko-166  The bone-rank system
     ko-167  King Beopheung
-    ko-168  The adoption of Buddhism in Silla
+    ko-168  Heungnyunsa and the adoption of Buddhism in Silla
     ko-169  Ichadon's martyrdom
     ko-170  King Jinheung
-    ko-171  Silla's expansion into the Han River basin
+    ko-171  Kim Muryeok and the Han River basin
     ko-172  The Jinheung stelae
     ko-173  The hwarang
-    ko-174  Silla government
-    ko-175  Silla society
+    ko-174  Silla government — the Hwabaek
+    ko-175  Silla society — the nobi
     ko-176  Queen Seondeok
     ko-177  Cheomseongdae
     ko-178  Silla gold crowns
-    ko-179  Silla tombs
-    ko-180  Silla Buddhism
+    ko-179  Silla tombs — Daereungwon
+    ko-180  Silla Buddhism — Wongwang
     ko-181  Hwangnyongsa
-    ko-182  Silla and the Tang alliance
+    ko-182  Queen Jindeok and the Tang alliance
     ko-183  Kim Chunchu
     ko-184  Kim Yusin
-    ko-185  Why Silla unified the peninsula
+    ko-185  The Battle of Hwangsanbeol and why Silla won
 
 ### Gaya — `ko-gaya`
 
     ko-186  Gaya
-    ko-187  The Gaya confederacy
+    ko-187  The Gaya confederacy — Ara Gaya
     ko-188  Geumgwan Gaya
     ko-189  Daegaya
-    ko-190  Gaya iron
-    ko-191  Gaya's trade networks
-    ko-192  Gaya pottery
+    ko-190  Gaya iron — Byeonhan
+    ko-191  Gaya's trade networks — the Nakdong River
+    ko-192  Gaya pottery — stoneware
     ko-193  Gaya tombs
-    ko-194  Gaya and Japan
+    ko-194  Gaya and Japan — Sue ware
     ko-195  The Mimana controversy
-    ko-196  Gaya's absorption by Silla
-    ko-197  Gaya in the sources
-    ko-198  Gaya archaeology
-    ko-199  Why Gaya did not become a kingdom
-    ko-200  Gaya's legacy
+    ko-196  Gaya's absorption by Silla — Guhyeong
+    ko-197  Gaya in the sources — the Garakguk-gi
+    ko-198  Gimhae and Gaya archaeology
+    ko-199  Why Gaya did not become a kingdom — confederation
+    ko-200  Gaya's legacy — the gayageum
 
 ### Religion, art and society — `ko-tk-culture`
 
-    ko-201  Buddhism in the Three Kingdoms
-    ko-202  Buddhist art of the Three Kingdoms
+    ko-201  Ado and the spread of Buddhism in the Three Kingdoms
+    ko-202  The Yeonga Buddha
     ko-203  The Pensive Bodhisattva
-    ko-204  Temple building in the Three Kingdoms
-    ko-205  Shamanism and folk belief in early Korea
-    ko-206  Ancestor worship in early Korea
-    ko-207  Confucian learning in the Three Kingdoms
+    ko-204  Jeongnimsa
+    ko-205  Sodo, the sacred precincts of the Han
+    ko-206  The Sijomyo, the founder's shrine
+    ko-207  The Analects in the Three Kingdoms
     ko-208  The Taehak
-    ko-209  Music and dance in the Three Kingdoms
-    ko-210  The gayageum
-    ko-211  Costume and ornament in the Three Kingdoms
-    ko-212  Three Kingdoms metalwork
-    ko-213  Three Kingdoms ceramics
-    ko-214  Everyday life in the Three Kingdoms
-    ko-215  Women in Three Kingdoms society
+    ko-209  The geomungo
+    ko-210  Ureuk
+    ko-211  The gogok, the comma-shaped jewel
+    ko-212  Granulation in Silla goldwork
+    ko-213  The Roof-end Tile with Human Face Motif
+    ko-214  Ssireum in the Goguryeo tomb murals
+    ko-215  The wonhwa, Silla's women leaders of youth
 
 ## Unified Silla and Balhae
 
@@ -1172,88 +1229,88 @@ where its findings go.
 
     ko-216  The unification of the peninsula
     ko-217  The Silla-Tang alliance
-    ko-218  The conquest of Baekje
-    ko-219  The conquest of Goguryeo
-    ko-220  The Tang plan for Korea
+    ko-218  The Baekje–Tang War
+    ko-219  Yeon Namsaeng and the fall of Goguryeo
+    ko-220  The Protectorate General to Pacify the East
     ko-221  The Silla-Tang War
     ko-222  The Battle of Maeso Fortress
     ko-223  The Battle of Gibeolpo
-    ko-224  Silla's expulsion of the Tang
-    ko-225  The limits of unification
-    ko-226  What unification did not include
-    ko-227  The northern territories after unification
-    ko-228  The unification in Korean memory
-    ko-229  Unification and Korean identity
-    ko-230  Was it a unification or a conquest
-    ko-231  Refugees and resettlement after the wars
-    ko-232  The absorption of Baekje and Goguryeo elites
-    ko-233  The new Silla state
-    ko-234  Rebuilding after the unification wars
-    ko-235  Unification as a turning point
+    ko-224  Soburi Province
+    ko-225  The Taedong River as Silla's frontier
+    ko-226  Tamna, the kingdom outside the unification
+    ko-227  The Paegang garrison
+    ko-228  Gameunsa
+    ko-229  The Manpasikjeok, the flute of the unified kingdom
+    ko-230  The Gyerim Area Command: Silla as a Tang province
+    ko-231  Bodeok, the refugee kingdom at Geumma-jeo
+    ko-232  The Nine Oath Banners and the absorption of the conquered
+    ko-233  The Middle Period of Silla
+    ko-234  Donggung Palace and Wolji Pond
+    ko-235  Iltong samhan, the claim of unification
 
 ### Unified Silla — `ko-unifiedsilla`
 
     ko-236  Unified Silla
     ko-237  King Munmu
-    ko-238  The underwater tomb of King Munmu
+    ko-238  Daewangam, the underwater tomb of King Munmu
     ko-239  King Sinmun
-    ko-240  Unified Silla government
+    ko-240  The Jipsabu
     ko-241  The nine provinces
     ko-242  The five secondary capitals
-    ko-243  Silla's land system
-    ko-244  The Silla village register documents
+    ko-243  Nogeup
+    ko-244  The Silla village documents
     ko-245  Gyeongju
-    ko-246  The Silla capital's plan
-    ko-247  Unified Silla society
-    ko-248  The bone-rank system in decline
-    ko-249  The head-rank six
+    ko-246  The bangni system
+    ko-247  Sumptuary law: Heungdeok's edict of 834
+    ko-248  The true-bone aristocracy (jingol)
+    ko-249  The yukdupum, head-rank six
     ko-250  Choe Chiwon
-    ko-251  Silla scholars in Tang China
-    ko-252  The state examination in Silla
-    ko-253  Unified Silla Buddhism
+    ko-251  The bingonggwa, Tang's examination for foreigners
+    ko-252  The Dokseo sampumgwa
+    ko-253  Hyecho and the Silla pilgrims to India
     ko-254  Wonhyo
     ko-255  Uisang
     ko-256  Hwaeom Buddhism in Korea
     ko-257  Bulguksa
     ko-258  Seokguram
-    ko-259  The Dabotap and Seokgatap
+    ko-259  The Seokgatap and Dabotap
     ko-260  The Pure Land movement in Silla
-    ko-261  Seon Buddhism enters Korea
+    ko-261  Seon enters Korea
     ko-262  The Nine Mountain Schools
-    ko-263  Silla trade and the sea
+    ko-263  Cheonghaejin
     ko-264  Jang Bogo
-    ko-265  Silla's decline
+    ko-265  Kim Heonchang's rebellion
 
 ### Balhae — `ko-balhae`
 
     ko-266  Balhae
-    ko-267  The founding of Balhae
+    ko-267  The Battle of Tianmenling and the founding of Balhae
     ko-268  Dae Joyeong
-    ko-269  Balhae and Goguryeo
-    ko-270  Balhae government
-    ko-271  Balhae society
-    ko-272  Balhae's five capitals
-    ko-273  Balhae and the Tang
-    ko-274  Balhae and Japan
-    ko-275  Balhae culture
-    ko-276  Balhae archaeology
-    ko-277  The fall of Balhae
-    ko-278  Balhae refugees in Goryeo
-    ko-279  Balhae in Korean, Chinese and Russian historiography
-    ko-280  Whether Balhae was a Korean state
+    ko-269  Gyeru and the Goguryeo claim of Balhae's kings
+    ko-270  The Three Departments and Six Ministries in Balhae
+    ko-271  The Heishui Mohe
+    ko-272  Sanggyeong
+    ko-273  Mu of Balhae and the Tang war
+    ko-274  Kraskino and the Japan road
+    ko-275  Princess Jeonghye and her epitaph
+    ko-276  The Longtoushan Tombs
+    ko-277  Dongdan
+    ko-278  Dae Gwanghyeon
+    ko-279  The Balhaego
+    ko-280  The Shoku Nihongi and Balhae's Goguryeo name
 
 ### The fall of Silla and the Later Three Kingdoms — `ko-latertk`
 
-    ko-281  The decline of Unified Silla
-    ko-282  Peasant rebellions in late Silla
-    ko-283  The rise of local strongmen
+    ko-281  King Hyegong and the start of Silla's decline
+    ko-282  The rebellion of Wonjong and Aeno
+    ko-283  The hojok, local strongmen
     ko-284  The Later Three Kingdoms
     ko-285  Later Baekje and Gyeon Hwon
     ko-286  Taebong and Gung Ye
-    ko-287  Wang Geon's rise
-    ko-288  The reunification of the peninsula
-    ko-289  The surrender of Silla
-    ko-290  The end of the Silla dynasty
+    ko-287  The Battle of Gochang
+    ko-288  The Battle of Illicheon
+    ko-289  King Gyeongsun and the surrender of Silla
+    ko-290  Crown Prince Maui and the end of Silla
 
 ## Goryeo
 
@@ -1261,12 +1318,12 @@ where its findings go.
 
     ko-291  Goryeo
     ko-292  Wang Geon
-    ko-293  The founding of Goryeo
+    ko-293  Sin Sung-gyeom and the coup of 918
     ko-294  The Ten Injunctions
-    ko-295  Goryeo's marriage politics
-    ko-296  The absorption of Silla and Later Baekje
-    ko-297  Goryeo's northern expansion
-    ko-298  The naming of Goryeo and the word Korea
+    ko-295  Queen Janghwa and Goryeo's marriage politics
+    ko-296  The sasimgwan and the absorption of Silla
+    ko-297  Seogyeong and the northern expansion
+    ko-298  Cauly: the naming of Goryeo and the word Korea
     ko-299  King Gwangjong
     ko-300  The slave review act
     ko-301  The introduction of the civil service examination

@@ -12,7 +12,524 @@ book added later will meet the same traps.
 - `books/<id>.js` — one **Library book**'s text: `window.FOLIO_BOOKS_IN.push({ id, intro, chapters:[{ n, p, t, html, notes }] })`.
   **Lazy** (bundle `book:<id>`), **generated — never hand-edited** (see `.claude/fetch-book.js`), and it pushes onto a
   QUEUE rather than assigning a global, for the reason the i18n files do. `intro` is the book's own front
-  matter (chapter 0 — see the Library bullet). Currently sixty-three:
+  matter (chapter 0 — see the Library bullet). Currently one hundred (counted off `books/`, Nov 2026):
+  `xunzi` (~340 KB, **20 sections** — Homer H. Dubs's nineteen books of the Hsüntze, Books XI and XVI a single paragraph
+  each, and his closing "A Gloss"; `chapterWord: "Section"`, the Book numeral in each title, transcribed from the contents
+  pages; no notes, no original) and `mozi` (~360 KB, **36 chapters** under the work's own numbers, `chapterNums`, of 71;
+  `parts` = its Books I–IX and XI–XIII; Y. P. Mei's ethical and political chapters — the canons and the siege chapters
+  he left out, 18 chapters are lost; no notes, no original). **The first books on the shelf with no transcription
+  anywhere** (Nov 2026: not on Wikisource — the Mozi has only an index page over a HathiTrust PDF with eight pages
+  proofread —, Gutenberg, or ctext, which sits behind a challenge page), so both are read off OCRs by the new `ocrvote`
+  layout (`.claude/ocr-vote.js`; `docs/library-importer.md`, last section): the Xunzi off three Digital Library of India
+  scans of the 1928 printing (`in.ernet.dli.2015.103953`, the primary; `2015.280269`, which reads "hi" as "M"
+  throughout; `in.gov.ignca.14722`, poor), the Mozi off the HathiTrust PDF (Michigan's copy, Google's OCR, read through
+  `pdftotext -bbox-layout`; far the better reading, so the primary) and the DLI scan `2015.283868`. **What is left out,
+  and said in the front matter**: both translators' footnotes, Dubs's marginal summaries and the Wang Hsien-ch'ien folio
+  numbers in his margin, both introductions/prefaces and indexes, and the Chinese characters Mei prints in brackets
+  (the OCR reads none of them). Dubs's rows of asterisks (passages he omitted) are kept as `* * * * *` (18). Names are
+  the translators' Wade-Giles, not converted. **Residual error, measured**: after the vote, each book's words unknown to
+  the shelf were read one by one; the Xunzi's `reFixes` (≈80 rows) settle the misreadings among them and remove five
+  footnote fragments that reached the body, the Mozi's (8) the same; what remains is real words the dictionary lacks
+  and a handful of names neither scan settles. A misreading that is itself an English word in every scan cannot be
+  caught this way ("be" for "he" is caught only before a verb that cannot follow "be"). Licence: **US public domain
+  only** — Dubs's 1928 printing since 2024 (d. 1969, so life+70 to 2039), Mei's 1929 since 2025 (d. 1997, to 2067);
+  both rights lines say so. Colours `#C9002A` and `#0060CC`. `glossOff`: Homer (H. Dubs), Chuang (King Chuang, not the
+  Zhuang), Sui (the pearl), Domesday (Dubs's analogy); Shu (the Book of History, not the Egyptian god), Yuan, Sui,
+  Chuang, the Middle Kingdom (China, not Egypt's), Michigan (the library).
+  `pavlov-conditioned-reflexes` (~1 MB, **24 sections** — the twenty-three lectures and the Bibliography, `chapterWord:
+  "Lecture"`, titles "Lecture I"… via `titleOf`; **17 notes**; no original). **From Classics in the History of Psychology**
+  (Christopher D. Green, York University, 2000–01), the only transcription: neither Wikisource nor Gutenberg has the book
+  (Nov 2026). Read by the new `york` layout (`docs/library-importer.md`, last section). The site's text came from a scan,
+  so **242 `fixes`**, each a place where the OCR of BOTH Internet Archive scans of the 1927 printing agree against it
+  (`conditionedrefle0000ippa`, `conditioned-reflexes-an-investigation-of-the-physiological-activity-of-the-cerebral-cortex`),
+  read before written; a few found by eye (degree signs, dashes) checked the same way. **Its tables are GIFs** on the
+  site: all 187 were typed from the pictures into `.claude/book-tables/pavlov-conditioned-reflexes.json` and set as
+  `bk-table`, spot-checked against the pictures (the OCR garbles table columns too badly to check them by machine); 11
+  pictures of brains and a dog (Figs. 8–18) and 5 `fig…` pictures left out, with the one caption the site typed. Each
+  lecture opens on Pavlov's italic summary. Licence: OUP 1927 (US PD); Pavlov d. 1936, Anrep d. 1955 — the rights box
+  says life + 70 or less. Colour `#032D21` (15.3, the band full; Darwin 43.4 off, Freud 54.5). `glossOff` (34 keys
+  swept): Speransky the physiologist, Max-Kohl, and words inside names (the Academy, Oxford University Press, York
+  University, Biological Sciences, Natural Sciences, Monographs, "Necessary conditions", Dutch cheese, Sound, Water).
+  Excerpt: "reacting to signals" (I). Not included: title page, dedication, the three prefaces, contents, index, figures.
+  `darwin-expression-of-emotions` (~640 KB, **15 sections** — Darwin's Introduction and his fourteen chapters, so a tab
+  runs one ahead of the chapter; `chapterWord: "Section"`, titles from the 1872 contents via `titleOf` — **303 notes**,
+  Darwin's own, renumbered per chapter; no original, the book being English). **From Project Gutenberg (ebook 1227), not
+  Wikisource**, which has no transcription (the Author page's link is red, Nov 2026). Gutenberg's title page reads **New
+  York, D. Appleton, 1899**: a reprint of the 1872 text with none of Francis Darwin's notes to the 1890 second edition,
+  so the edition line says "John Murray, London, 1872 (an 1899 New York reprint by D. Appleton)". Read by the new
+  `pglinknote` layout (`docs/library-importer.md`, last section): the older Gutenberg HTML, every note in one closing
+  division, divisions named by anchor. **Each chapter's argument** (the dashed list of topics under the head) is a
+  `bk-head` line, as in the Origin; 8 verse quotations are blocks; **26 figures and 4 caption paragraphs left out** (the
+  front matter says the figures and the seven heliotype plates are not reproduced; one caption carried a scrap of the
+  sentence above it). **The transcription is an old one with misreadings**: 19 `fixes`, each read against the Internet
+  Archive's scan of the 1872 Murray printing (`expressionofemot1872darw`) — Henle's (typed Herde's), Macacus (Alacacus),
+  Brehm, Duchenne, Maudsley, head/bead, he/be, cheeks, checked, Professor Donders, the year 1844 that had drifted from the
+  Introduction into note 3, and the transcriber's `{sic}` and `{footnote continues:}` marks. `book-scan.js` finds nothing
+  else that the scan confirms; French quotations keep the transcription's missing accents. The file was read from
+  Gutenberg's pglaf mirror while www.gutenberg.org was down for maintenance (`url` names the mirror). Licence: printed
+  1872, Darwin d. 1882 — no limit to state. Colour: Darwin's existing `#5A0009`. `glossOff` (swept over the front matter
+  and all 15 sections, 88 keys → 70): Anubis (the baboon), Christian (Gaika), Gloucester (the Duke), Titus (Andronicus),
+  Wellington (the lake), Wolf (the artist), Spencer's Principles of Psychology, Macrobius's Saturnalia, Gutenberg, the
+  Ant-eater, the obliquity of the eyebrows, Philosophy and Venice inside titles, an Industrial Settlement, the Guinea
+  coast, and Darwin's Anglo-Saxons, Semitic races and Micronesians; `glossOffIn` Netherlands in sections 2 and 14 (Sir
+  Henry Holland). Excerpt: "The movements of expression in the face and body…" (XIV). Not included: title page,
+  contents, list of illustrations, index.
+  `james-principles-of-psychology` (~3.3 MB, **29 sections** — James's Preface and his twenty-eight chapters, so a tab
+  runs one ahead of the chapter; `chapterWord: "Section"`, titles from the contents pages via `titleOf`, the two printed
+  volumes as the `parts` — **1,193 notes**, James's own, renumbered per chapter; no original, the book being English).
+  **From Project Gutenberg, not Wikisource**: Wikisource transcludes only chapters 1, 2, 8 and 9 and its two scans stand
+  at "to be proofread" (Nov 2026). Gutenberg's ebooks 57628 and 57634 are proofread transcriptions of a **1918 Holt
+  printing** of the 1890 plates (the title pages read 1918; same text and pagination), so the edition line says "a 1918
+  printing". Read by the new `pgchapters` layout (`docs/library-importer.md`, last section): divisions cut at
+  `<hr class="chap">`, chapter heads checked as a run I–XXVIII over both files, the Preface found by its anchor. Ten
+  chapters hang a note on their head (where the chapter first appeared — Popular Science Monthly, Mind, the Journal of
+  Speculative Philosophy); those keep their title as a `bk-head` line with the marker, every other chapter head is
+  dropped. **94 figures left out** with their captions (the front matter says so), 14 tables kept as `bk-table`, 206
+  head lines inside the chapters. When Gutenberg was down (Nov 2026) the files were read from its pglaf mirror
+  (`gutenberg.pglaf.org/5/7/6/2/57628/57628-h/`), byte-for-byte the files `urls` names. Licence: printed 1890, James
+  d. 1910 — no limit to state. Colour `#0024A5` (12.5: the band is full; every philosopher and naturalist 28.4 or more
+  off). `glossOff` (swept over the front matter and all 29 sections, 168 keys): namesakes (Clay, Wolf, Abraham, Herzen,
+  Stanley, Scribe, Wellington, Titus, Budæus's Commentarii, Cambridge MA, the US Senate) and words inside names
+  (Gutenberg, India rubber, the Loyal Legion, the Academies, convergence, diffusion, concords, Rhône, the Journal of
+  Speculative Philosophy, Socius, Coriolanus the play, Spencer's evolutionary psychology, Kant's transcendentalism);
+  `glossOffIn` for Providence, Ethics, Logic and London where one section means a book or God. Excerpt: "Consciousness,
+  then, does not appear to itself chopped up in bits" (IX). Not included: title pages, dedication, contents, index.
+  `tocqueville-democracy-in-america` (~1.9 MB, **97 sections** — the first volume's Introductory Chapter, chapters
+  I–XVIII and Conclusion; the Preface to the Second Part; the second volume's 75 chapters, numbered afresh in each of
+  its four parts; and the appendix A–Z as one section — **352 notes**, Tocqueville's and the translator's; Henry Reeve's
+  translation, no original). **From Project Gutenberg's etexts of 1997** (ebooks 815 and 816, typed by David Reed):
+  Wikisource has no full transcription. **Neither file names its printing**: Volume I's title page copies the 1835
+  Saunders and Otley one, but notes dated 1861, 1874 and 1875 and a census of 1890 show a later printing, so the
+  edition line says only that. Read by the new `tocqueville` layout (`docs/library-importer.md`, last section): the
+  etext's own "Part I/II…" splits joined back into 24 chapters, numerals checked as runs, the `*a` markers paired with
+  their letter-keyed notes (14 set inline, 36 running over several blocks, one printed before its marker), 12 chapter
+  summaries and 136 title-case subheads set as `bk-head`. Volume II's divisions keep the etext's names — "Book Two" in
+  two Sections, "Book Three", "Book Four" — as the `parts`, and the front matter says so. **Left out**: title pages,
+  contents, and the Constitution printed after the appendix (on the shelf as `us-constitution`). Eight emendations
+  (`enlighthned`, `numver` ×2, `obtects`, `jurisprudene`, `feeblerratio`, `changey`, a doubled "Of The" in a subhead).
+  Licence: Tocqueville d. 1859, Reeve d. 1895 — no limit. Colour `#3C1227` (13.3 from Beowulf; 19 or more from every
+  political book read beside it). Gloss-offs in `.claude/book-gloss-off.json` (12 book-wide — divine Providence,
+  James Madison, Cambridge MA, state law digests, Racine's *Britannicus* … — and Swiss cantons, Abraham Small and the
+  tyranny of the majority per section). Excerpt: the "immense and tutelary power" (Book Four, VI).
+  `jerome-letters` (~1.8 MB, **150 letters**, one to a tab, Vallarsi's numbering — `chapterWord: "Letter"`, **~4,000
+  notes**, the edition's; **no original**). W. H. Fremantle's translation, with G. Lewis and W. G. Martley, Nicene and
+  Post-Nicene Fathers, Second Series, vol. VI, 1893, typed onto Wikisource one page per letter (`body: "plain"`, the
+  Confessions' page shape). **Titled from each letter's own printed heading** ("Letter XIV. To Heliodorus, Monk.") by
+  `head: "letter"` → `letterHead`, which checks the numeral against the page and is then dropped by `dropLeadParas`;
+  the contents page names no addressee. **Letter 148's page has no heading**; it is supplied (`headSupplied`) from
+  CCEL's transcription of the same edition, "To the Matron Celantia". Sections are the plain leading figures
+  (`sections: "leading"`), 648 over 79 letters, every one matching the raw page's count and running 1..N. **About
+  fifty letters are summaries only in this edition** (19–21, 25–30, most of the Augustine exchange, the Easter letters
+  of Theophilus…), so 71 letters carry no section number and `minChars` is 100 (Letter 19 is the shortest page).
+  Fremantle's headnote over each letter stands as the unnumbered first block. Parts are Vallarsi's five classes as
+  Migne heads them in PL 22 (first letters XIX, XLVI, XCVI, CXLV). **No Latin**: Migne's text on la.wikisource
+  (`Epistolae (Hieronymus)`, five class pages) runs sections together and keeps column numbers in the prose; the
+  other copy names no edition. Licence: published 1893 (US public domain); Fremantle 1831–1916, but Martley "c. 1860
+  – c. 1920" and Lewis undated on Wikisource, so the rights box makes no life-plus-seventy claim for them. Colour
+  `#5D3B75` (14.4 by CIE76; the band is full — the first pick, `#832D78`, went to Augustus the same day). Not included: the Prolegomena, the treatises, the prefaces.
+  `darwin-origin-of-species` (~880 KB, **15 sections** — Darwin's Introduction and his fourteen chapters, so a tab runs
+  one ahead of the chapter; `chapterWord: "Section"`, titles from the 1859 contents page via `titleOf` — **no notes**:
+  the first edition has none, and no original, the book being English). The first edition, John Murray, London, 1859,
+  **validated** on Wikisource (every page `data-page-quality="4"`) from the facsimile scan; one page per chapter,
+  through the generic extractor with no `prep`. `dropHeads` takes the half-title, the rule and each centred
+  "CHAPTER N." head; `reFixes` (all on the cleaned page, which is what the cache holds) set **Darwin's argument
+  under each chapter head** — a small-type list of topics, an indented block that would read as a quotation — as a
+  `bk-head` line (two rows: open where the block holds one dashed run, then close), strip the `<br>` the
+  transcription opens 55 paragraphs with, and repair the one illustration: **the folding diagram of divergence**
+  (to face p. 117) is transcribed as a picture plus a bracketed caption standing mid-sentence, with the page wrapper
+  closed and reopened round it, so the caption goes, two broken sentences are joined and the bare run left behind
+  is closed. The Library sets no pictures, and the front matter says the diagram is not reproduced. Chapter IX's one
+  table (Ramsay's thicknesses of the British strata) becomes a block of one row to a line. Licence: printed 1859,
+  Darwin d. 1882 — no limit to state. Colour `#573006` (14.2: the band is full; Hobbes 30.9, Lucretius 47.7, Plato
+  52.2 and more off). `glossOff` (swept over all 15 sections, 93 keys → 82): Pallas (P. S. Pallas),
+  Philippi (R. A. Philippi), Silla (the mountain at Caracas), Rhea (the bird), the Hydra (the polyp), Sound,
+  Jerusalem (artichoke), Jordan (Hill), Arab/Arabian (the horse) and Iran (Iran and Turan). Excerpt: the closing
+  "entangled bank" paragraph. Not included: the title page and its epigraphs, the contents and the index.
+  `augustus-res-gestae` (~64 KB, **7 chapters** — the Loeb's Parts I–VI and its third-person Summary — **150 notes**,
+  Latin original ~25 KB; Frederick W. Shipley's Loeb, 1924, in Bill Thayer's transcription on LacusCurtius). `layout:
+  "monumentum"` (and the same on `original`): Thayer sets each chapter as a row of Latin, Greek and English cells, so
+  both columns come out of the six pages; the English goes through `thayerPage`, the Latin is read by
+  `monumentumLatin`, the Greek is not taken. **Checked: 35 chapters and the Summary's 4, on both sides, paired 39 of
+  39**; all 150 explanatory notes cited (the Summary heading's note 145 is moved onto its first paragraph). The Latin's
+  supplements (Thayer's `emend`) are italic, as the Loeb prints them; its critical notes go. Licence: pre-1929 US only —
+  Shipley's death year was not established, so no life-plus term is claimed. Bushnell's 1998 Wikisource translation is
+  in copyright and is named as not used. Colour `#84307B` (14.6, the sweep's best). `glossOff`: the modern countries and
+  continents where Augustus means provinces or ancient lands, and the namesakes (Caesar, Nero, Lucretius, Crassus,
+  Fabius Maximus, Libertas, Augusta, Embassy).
+  `apollodorus-library` (~975 KB English, ~250 KB Greek, **4 tabs** — Books I–III and the **Epitome**, **1,066 notes**,
+  Frazer's own; original **Greek**, paired on the SECTION as Strabo is, 386 of 386). Sir James George Frazer's Loeb of
+  1921, translation and Greek text (after Wagner's Teubner, 1894), from Perseus (`tlg0548.tlg001` and `.tlg002`, CC
+  BY-SA 4.0); public domain worldwide (pre-1929, Frazer d. 1941). **The first English side read from several TEI
+  files** — `urls` on the chaptered branch (`enTeiFiles`), the original side's Diodorus rule, with `teiRaw(xml, k)` told
+  which file it reads. The Epitome's file has no book division, so `apoTei` puts one round it (n 4); it also drops the
+  Greek's 1,075 bare `<NOTE>` figures, decodes five beta-code runs in the English notes (a capital's marks stand before
+  its letter there, which `betaGreek` does not read), sets a `<speaker>` at the head of its line, turns six citations in
+  the prose into notes and moves the edition's spaces out of brackets. Frazer's Appendix essays are not carried. Two
+  `fixes`, read against the Internet Archive scan.
+  `descartes-discourse-on-method` (~131 KB, **7 sections** — Descartes's prefatory note and the six Parts, so a tab runs
+  one ahead of the Part; `chapterWord: "Section"` — **7 notes**, all Veitch's; original **French**, paired on the PART
+  as The Prince is on the chapter). John Veitch's translation, second edition, Sutherland and Knox, Edinburgh, 1853
+  (preface dated October 1850), proofread on Wikisource; one wiki page per Part, plain prose, so the generic extractor
+  reads it. `dropHeads` takes the edition's "DISCOURSE ON METHOD." / "PART I." / "[PREFATORY NOTE BY THE AUTHOR.]" —
+  **Part VI's head is typed with three Cyrillic letters ("РАRТ VI.")**, so its pattern accepts both alphabets. Three
+  `reFixes`, each found by a word diff of the whole import against Gutenberg #59 (Veitch from another printing: -or,
+  -ize, no comma before a parenthesis — those left): `exibited`, a stray `. '` in Part IV's last sentence, a stray
+  comma in Part V. Veitch says in his preface he compared the French with the 1644 Latin and sometimes followed the
+  Latin; the front matter says so. The French is Victor Cousin's edition (Œuvres I, Levrault, Paris, 1824), validated
+  on fr.wikisource, one page per Part (`perChapter`, **`prep: "cousin"`** — see `docs/library-importer.md`); the
+  prefatory note is cut off the work page. Adam–Tannery (1902) was rejected: one page, and 1637's long s and u-for-v.
+  Public domain worldwide: Descartes d. 1650, Veitch d. 1894, Cousin d. 1867. Colour `#962A30` (13.9: the band is
+  full; every philosopher stands 19.7 or more off — More took `#5A0009` the same day). `glossOff`: Meditations (Descartes's, not Marcus Aurelius's),
+  Germany. Excerpt: the cogito, Part IV. Not included: Veitch's preface and introduction, the title page.
+  `rousseau-social-contract` (~260 KB, **49 sections** — Rousseau's Foreword and the 48 chapters of the four Books, so a
+  tab runs one ahead of the chapter's place; each title opens with its numeral in its Book, the Books are the `parts`;
+  `chapterWord: "Section"` — **47 notes**, Rousseau's with a few of Cole's; original **French**, paired on the CHAPTER as
+  The Prince is). G. D. H. Cole's translation, Everyman's Library, London, 1913, the only one on English Wikisource.
+  **The first book cut out of one-page-per-Book transcriptions at its printed chapter heads** (`cut` →
+  `cutAtChapterHeads`; heads counted and their numerals checked, a missing one throws); the Foreword is cut off the
+  work's front page by its head (`cut` returning a string). Books I and III open on a preamble before Chapter I,
+  kept at the head of that chapter under a `bk-head` "Chapter I" (both columns). **Book IV's 31 scan pages are "not
+  proofread" on Wikisource**; 18 `reFixes` rows, each found by a word diff of the whole import against Gutenberg
+  #46333 (Cole from another printing — -ise spellings, double quotes, so only non-readings are fixed): `curić` for
+  curiæ, `arid`, `thenceforce`, `severally`, a stray `40`, soft hyphens, two lost paragraph breaks, and others. The
+  French is the 1762 Rey first edition, validated on fr.wikisource, one page per chapter (`perChapter`,
+  `prep: "contrat"`: the `header=1` furniture, half-titles, "Fin du Livre", the `<h2>`/`<h3>` heads); the Foreword
+  has no French page, so section 1 has no original (`O.page(n)` → null); the French notes are not carried. Licence:
+  a 1913 US publication; Cole died 1959, so life plus seventy runs to 2030 and the rights box says so. Fetched
+  through index.php (`api` falls back to `action=render&useparsoid=0` on the API's rate-limit notice). Colour
+  `#663930` (14.7 by CIE76: the band is full). `glossOff`: 7 keys — see the comment on the app.js entry. Not
+  included: Cole's introduction, the contents, the title page.
+  `kant-critique-of-pure-reason` (~1.3 MB, **19 sections** — the two prefaces, the Introduction, the Æsthetic, the
+  Logic's introduction, the Analytic's five chapters, the Dialectic's introduction, Book I and three chapters, and the
+  Doctrine of Method's four chapters; `chapterWord: "Section"`, since Kant's chapters restart within each Book —
+  **150 notes**, Kant's own and Meiklejohn's (signed "Tr."), no original; J. M. D. Meiklejohn's translation of the
+  second edition, Bohn, London, 1855, proofread on Wikisource from the Internet Archive scan). Five tabs join a short
+  head page to the chapter it introduces (`page(n)` returns an array), so no tab is a page long. Titles transcribed
+  from the 1855 contents page (`titleOf`). Public domain worldwide: Kant d. 1804, Meiklejohn d. 1902 (Wikidata), no
+  limit to state. **No original**: de.wikisource holds the 1781 FIRST edition, not the 1787 text Meiklejohn
+  translates, so a facing column would pair two different texts. **`prep: "kant"`** (`kantPrep` on every raw page,
+  `kantFinish` + `kantNestedNotes` on the assembled section): the 181 centred heading blocks become `bk-head` lines
+  (they would otherwise be blockquotes), the seven table diagrams (judgments, categories, principles, "nothing", the
+  cosmological ideas, two of the paralogisms) become indented blocks of one paragraph per cell, five asterisk rows
+  become `* * * * *` paragraphs, and two of Meiklejohn's notes on Kant's notes are spliced into their parents in
+  square brackets (one is a cross-reference to the printed page 175, kept as printed). The § numbers stay in the
+  headings — they restart and stop, and there is nothing to pair — so the run reports "19 chapter(s) with NONE".
+  Colour `#592F85` (14.8: the band is full; the philosophers stand 19.6 or more off). `glossOff`: Wolf (Christian
+  Wolff), Subsistence (the category), Providence, Republic (Plato's) — swept over all 19 sections. Excerpt: the
+  Copernican passage of the second preface. Not included: the translator's preface, the contents and the errata.
+  `more-utopia` (~230 KB, **9 chapters**, no notes, no original; Gilbert Burnet's translation of 1684 in Henry
+  Morley's edition, Cassell, London, 1901 — a PLAIN transcription with no scan behind it, so `body: "plain"`, as
+  Thucydides). Morley's chapter 1 is More's Book I AND the opening of Book II (the island begins headless on "The
+  island of Utopia is in the middle two hundred miles broad"); chapters 2–9 are Book II's own eight sections, so no
+  `parts`, and the front matter says where Book II begins. Each page's centred capital title goes by `dropHeads`.
+  Titles transcribed from the work page's contents (`titleOf`). **No original**: la.wikisource's Latin is in two
+  Books and cannot be paired with chapter 1 uncut; Robinson's 1551 translation has no page on en.wikisource.
+  Public domain worldwide (More d. 1535, Burnet d. 1715, Morley d. 1894). 5 `fixes`, each from a word diff against
+  Gutenberg #2130 (the same Morley edition): trained → travelled, dobots → abbots, speak with → speak truth,
+  case → ease, seventies → severities; "a mean of the public safety" and "work so much on them" are left. Colour
+  `#5A0009` (14.3: the band is full; Plato, whose Republic it is read beside, 41.8 off). `glossOff`: 6 keys — see the comment on the app.js entry. Excerpt: the sheep that
+  devour men. Not included: Morley's introduction, the prefatory letters and verses.
+  `euclid-elements` (~450 KB, **8 tabs** — Books I–VI, XI and XII, `chapterWord: "Book"` — no notes, no original;
+  Isaac Todhunter's *The Elements of Euclid for the Use of Schools and Colleges*, Simson's translation revised, Macmillan,
+  London, 1872 reprint of 1862, proofread and validated on Wikisource). What the edition prints and the import keeps,
+  counted off the heads: Book I 48 propositions, II 14, III 37, IV 16, V 25 with Simson's A–E, VI 1–26 and 30–33 with A–D
+  (27–29 omitted, "the propositions usually read"), XI 1–21, XII the lemma and 1–2. Todhunter's preface, introductory
+  remarks, notes, appendix and exercises are separate subpages and are not fetched. **`prep: "euclid"`** (`euclidPrep`
+  then `kantPrep` on the raw page, `kantFinish` + `euclidFinish` on the book): the heads are centred in two markups
+  (`wst-center` divs, and `<p style="text-align:center">` on other proofreaders' pages), and a centred line with a
+  lower-case letter is a proof's conclusion, not a head, so it is unwrapped; 216 heads in all. **The 277 figures are
+  dropped** (the reader has no `<img>`; the about text says so — the propositions name their points by letters);
+  the right-floated marginal references ("[Postulate 3.") stay inline after a space; 83 runs a figure left outside
+  every paragraph are wrapped. Fixes: four `^` OCR slips (two read against the scan, pp. 156 and 206), two `</br>`
+  typed as text, a `reFixes` row for 49 Book I references read as "[1.9.", and twelve for 16 line-end hyphens kept
+  in words the book otherwise prints whole (`de-scribed` in I. 47). Public domain worldwide (Todhunter
+  d. 1884). Colour `#5A0009` (14.3: the band is full; Plato 41.8 off). `glossOff`: four acronyms that are figures
+  named by their points (EDF, AEF, FAC, ECA). Excerpt: Book I's first definitions.
+  `book-of-the-dead` (~282 KB, **114 chapters**, one per printed head, `chapterWord: "Chapter"` — **126 notes**, Budge's;
+  **no original**). E. A. Wallis Budge's translation as printed in the anthology *Egyptian Literature* (The World's Great
+  Classics, The Colonial Press, New York, 1901), scan pages 27–155 of its Wikisource Index (Progress=C: 28 pages
+  validated, 101 proofread). **THE WIKI'S OWN SUBPAGES CANNOT CUT IT**: of the 110, four transclude section names the scan
+  pages do not carry ("Of Drinking Water" returns nothing), four printed chapters have none and two carry two — so the
+  run of pages is rendered in ONE request (`parseText`, `apiText`: `action=parse` with `text=<pages … from=27 to=155/>`)
+  and cut at each `{{h|…}}` head (`cutHeads`, `cutAtHeadings`), checked against `BOTD_TITLES` — the printed contents
+  page's 108 titles in order, plus six heads it omits titled with the contents' wording of the head they repeat.
+  **Rubrics** (`smallcaps: "rubric"`): every small-capital run is italic; runs typed in lower case, `{{asc}}` spans and
+  the three `{{asc/s}}…{{asc/e}}` blocks are set in capitals, as printed (29). Each chapter keeps Budge's bracketed
+  source line under the head ("[From the Papyrus of Nu …]", 110 of 114: Nu 63, Ani 17, Nebseni 11). Nine `fixes`, each
+  read against the Toronto copy's page image (IA `egyptianliteratu00newyuoft`, leaf = scan page − 1) after a word diff
+  against it and Harvard's OCR: `Tern` ×4 → `Tem`, `dnii` → `<i>ānti</i>`, `Recennsion`, `inn`, `neverresting`,
+  `chancellor-inchief`; "foward" (ch. 85) is the printing's and stays. Public domain in the US (1901); Budge d. 1934, so
+  life plus seventy cleared 2005, life plus a hundred runs to 2035, and the rights box says so. Passed over: the wiki's
+  "Papyrus of Ani (1913)", one unsourced e-text page. Colour `#212406` (15.4, Bede; first `#3F2148`, which Petrie's Egyptian Tales took the same day — 44.1 from it now, Ptahhotep 45.9).
+  `GLOSS_BOOK` gains `Book_of_the_Dead`. `glossOff`: 15 keys — see the comment on the app.js entry. Excerpt: the
+  Negative Confession's first five declarations, chapter 99. Not included: the anthology's introduction (by its series
+  editor) and its other contents.
+  `voltaire-candide` (~208 KB English, ~185 KB French, **30 chapters**, `chapterWord: "Chapter"` — **2 notes**, the
+  edition's; original **French**, paired on the CHAPTER as The Prince is). Smollett's translation as revised by James
+  Thornton for Everyman's Library, in a Pantheon Books (New York) printing with Klee's 26 drawings — the only English
+  Candide on en.wikisource, validated (Index `Progress=T`, Feb 2026). **THE FIRST LICENCE ON THE SHELF NOT RESTING ON
+  PUBLICATION BEFORE 1929**: Wikisource, Commons and the Internet Archive (`candide00volt_1`) date the printing 1920, but
+  the book prints no date and Pantheon Books was founded in 1942. On the owner's decision (Nov 2026) it is shelved on
+  the US non-renewal ground, said plainly in the rights box: Stanford's Copyright Renewal Database, searched for
+  "Candide", has renewals for Aldington/Kent, Bair, Torrey, Block and Crocker and none for Thornton, Everyman or this
+  printing; Thornton's dates are unknown, so no life-plus-seventy claim. Generic extractor; `dropHeads` takes the
+  centred "CHAPTER IV" + title block, `dropTail` the printer's colophon after chapter 30, and **`dropFigures`** (new,
+  in `cleanBody`) the 26 figures, whose captions are file names ("Candide Chapter 4.2"). Titles transcribed from the
+  contents page (`titleOf`). One `fixes` row, `Friai` → `Friar` (book-scan.js; the IA scan, p. 95). The French is
+  Moland's Garnier edition (Œuvres complètes, tome 21, 1877), validated on fr.wikisource, one page per chapter, read by
+  **`prep: "contrat"`** unchanged (same page shape; `contratPrep` now also drops the centred "FIN DE CANDIDE."); the
+  half-proofread Beuchot (1829) was passed over. Colour `#12155D` (13.4: Snorri, Dante, Homer nearest; every
+  philosopher and comic novel 19.7 or more off). `glossOff`: 11 keys — see the comment on the app.js entry. Excerpt: the
+  old farmer's twenty acres, chapter 30 (this translation's last line is "let us take care of our garden", which the
+  front matter says). Not included: the illustrations, the colophon.
+  `erman-egyptian-literature` (~850 KB, **74 chapters** in five parts — the prefaces, Erman's Outline and his six-part
+  introduction; I. the Pyramid Texts and hymns; II. the Middle Kingdom's narratives, instructions, complaints and poems;
+  III. the New Kingdom's; the Explanatory Notes — `chapterWord: "Chapter"`, **~1,750 notes**, no original). Adolf
+  Erman, *The Literature of the Ancient Egyptians*, translated by Aylward M. Blackman, Methuen, London, 1927 (German
+  1923). **US public domain as a pre-1929 publication; Blackman d. 1956, so life-plus-seventy countries see it free
+  only from 1 January 2027 — said in the rights box.** Wikisource indexes the scan with one page typed; the text is
+  **read off OCR** by the new **`layout: "erman"`** (see docs/library-importer.md): the Digital Library of India scan's
+  FineReader XML for structure, italics (Erman's sign of a free rendering) and raised marks, and four Tesseract texts
+  of other 1927 scans as witnesses for a frozen word vote (`.claude/erman-readings.json`). Erman's commentary is set
+  smaller than the translations in the print, and here as `bk-small` (new class, the `bk-var` rule). The macrons of
+  his transcription (Rē, Amūn, Thōth, Amenemhēt — 680 hits) are restored from a table (`ermanNames`); page xxxvi is
+  transcribed by hand (inline hieroglyphs); the four plates and the inline signs are not reproduced. Printed page
+  numbers kept as `bk-n` markers (Erman cross-refers by page). **Known residue, for the next session**: 21 notes whose
+  mark could not be placed are kept unmarked in their chapter's list; ~60 pages whose marks fit their notes badly
+  are listed by the run's warnings (`p. N: the marks [...] fit K note(s) badly`) — a note split or merged wrongly on
+  such a page shifts the markers after it; and OCR slips the vote could not settle remain (`book-scan.js`). Colour
+  `#C9000C` (17.5 from Malory; Ptahhotep far off). No `glossOff` yet (not swept). Excerpt: the Hymn to the Sun from
+  El-Amarnah, "When it is dawn" (chapter 69, paragraph 6).
+  `thorndike-animal-intelligence` (~515 KB, **8 sections** — Thorndike's Preface and his seven chapters, so a tab runs
+  one ahead of the chapter; `chapterWord: "Section"`, titles via `titleOf` from the chapter heads (VI is "Laws and
+  Hypotheses *for* Behavior" on its head, "of" in the contents; the head is used) — **46 notes**, Thorndike's own,
+  renumbered per chapter; no original). **From Project Gutenberg** (ebook 69904, the 1911 Macmillan edition);
+  Wikisource has no copy (Nov 2026). Gutenberg was down for maintenance, so the file was read from the pglaf mirror
+  (`gutenberg.pglaf.org/6/9/9/0/69904/69904-h/`), the same file `urls` names. Read by `pgchapters` after
+  `prep: "thorndike"` reshapes the file into James's form (`docs/library-importer.md`, "`prep: "thorndike"`"): the
+  notes moved from the book's one FOOTNOTES division to the foot of the chapter that cites them, the one-`<h2>` chapter
+  heads split into numeral and title, the inner heads moved to `<h6>`, bare tables wrapped, lists made one paragraph.
+  Five chapter heads carry a note (where the chapter first appeared) and keep their title as a `bk-head` line. **29
+  figures left out** with their captions (the front matter says so), 22 tables kept, 65 head lines. **A LIMITED
+  LICENCE**, said in the rights box: public domain in the US (1911) and wherever copyright runs life + 70 or less
+  (Thorndike d. 1949). Colour `#724560` (13.2: the Classic of Poetry and Plato nearest; James 66.3, Freud 36.7, Darwin
+  41.9 — the sweep's joint-best violet stood 18.9 from James). `glossOff`: 8 keys (two box names, KKK and Delta; Stanley
+  Hall; a stock John Smith; titles) — see the comment on the app.js entry. Excerpt: the cat in the box, chapter II.
+  `franklin-autobiography` (~370 KB, **19 chapters** — Pine's division and titles; Franklin's manuscript has none —
+  **117 notes**, Pine's, renumbered per chapter; no original). **From Project Gutenberg** (ebook 20203, Frank Woodworth
+  Pine's edition, Henry Holt, 1916, which prints Bigelow's text); Wikisource's copy is `{{no source}}`, cut into sixty
+  arbitrary sections (Nov 2026). Read from the pglaf mirror while gutenberg.org was down (the URL `urls` names). Read by
+  `pgchapters` after `prep: "franklin"` (`docs/library-importer.md`): drop caps restored from their pictures' alt
+  text, 30 figures and facsimiles left out with their captions, verse and the parents' epitaph as quotations, the
+  virtues as head lines, the scheme of the day rebuilt as one table, two slips in the camp-stores list put back
+  (checked against ebook 148). Pine leaves out the Abel James and Vaughan letters (his note says so); his
+  Introduction, the appendix and the bibliography are not imported (the front matter says so). One emendation
+  ("conversation.Examination"). Licence: Franklin's text everywhere; Pine's notes public domain in the US (1916) —
+  the rights box claims no more. Colour `#00305D` (13.3 from Pausanias; 25.7 or more from Paine, Jefferson,
+  Washington, Douglass, Rousseau and Voltaire). `glossOff`: 26 keys (namesakes — Mr. Canton, Mr. Onion, Lord
+  Baltimore, William Bradford the printer; Virginia's Alexandria and Pennsylvania's York; titles; pre-1801 states) —
+  see the comment on the app.js entry.
+  `freud-interpretation-of-dreams` (~1.2 MB, **8 chapters**, `chapterWord: "Chapter"` — Freud's seven and his Literary
+  Index — **182 notes**, Freud's and Brill's; **no original**: de.wikisource has no Die Traumdeutung, and Brill
+  translated the third edition, 1911). A. A. Brill's first English translation, Macmillan, New York, 1913, validated on
+  Wikisource (every page `data-page-quality="4"`). **A LIMITED LICENCE**, said in the rights box: public domain in the US
+  (1913) and wherever copyright runs life + 75 or less (Freud d. 1939, Brill d. 1948) — not yet under life + 80.
+  Generic extractor; `reFixes` take the chapter heads (chapter I's kept as a head line, for the footnote on its title),
+  set the 22 centred heads inside a chapter — the lettered sections "(a) …", the sample dream's two heads, "A Beautiful
+  Dream", the index's second list — as `bk-head`, drop the three diagram captions after `dropFigures` and the printer's
+  signature mark "L" mid-sentence on p. 161–162, and mend three blank-line/bare-run scars. **The Literary Index is
+  shipped on purpose**: the ~180 raised numbers after an author's name (Haffner³²) are Freud's references into it, and
+  without it they read as footnote markers that open nothing; the front matter says so. One footnote (Gruppe, I) is
+  cited twice, as on the page. Colour `#844227` (13.4: Livy, Sun Tzu, Vyasa nearest; Sophocles 14.9, Darwin 16.7 — first
+  `#3C5721`, which Douglass's row took the same day). `glossOff`: 18 keys — see the comment on the app.js entry. Excerpt: the via regia, chapter VII.
+  Not included: the prefaces, the contents, the diagrams, the general index.
+  `ebbinghaus-memory` (~280 KB, **9 chapters**, `chapterWord: "Chapter"`, **17 notes**, Ebbinghaus's; **no original**:
+  de.wikisource has no Über das Gedächtnis). Henry A. Ruger and Clara E. Bussenius's translation, Teachers College,
+  Columbia University, 1913, proofread on Wikisource (pages of quality 3 and 4). **A LIMITED LICENCE**, said in the
+  rights box: public domain in the US (1913); the translators' dates of death are on no Wikisource page, so nothing is
+  claimed elsewhere (Ebbinghaus d. 1909). `prep: "ebbinghaus"` (📖 `docs/library-importer.md`, its section): the **72
+  tables of results** kept as `bk-table`s with their printed legends above them and the 21 tables that split a figure
+  at its decimal point joined (`ebbDecimals`), the **7 MathML formulas** written out on one line (the forgetting
+  curve, b = (100 k)/((log t)<sup>c</sup> + k)), the subscripts kept (P.E.<sub>m</sub>), the **42 numbered sections**
+  as `bk-head` lines, the symbols' definitions as paragraphs, the six figures dropped with the centred blocks that
+  split their sentences, and a second (grouped, "[* 1]") footnote list merged into the first. Scanner leads not fixed:
+  "dearness" (IX) and "cannot he applied" (a note in VII) — the York Classics in the History of Psychology copy reads
+  the same, so no second witness. Colour `#9C0066` (12.3: Cervantes, Thucydides nearest; 37.8 or more from every
+  psychologist — a first green was 20.3 from Pavlov's, merged the same day). `glossOff`: 1 key ("Arabic" numerals). Excerpt: the opening of VII, "All
+  sorts of ideas, if left to themselves, are gradually forgotten." Not included: the translators' introduction, the
+  author's preface, the figures.
+  `petrie-egyptian-tales` (~99 KB, **6 tabs**, one per tale as the contents page lists them — `chapterWord: "Tale"`,
+  **no notes**, no original). W. M. Flinders Petrie's *Egyptian Tales, First Series* (Methuen): the three Westcar
+  Papyrus "Tales of the Magicians", the Peasant and the Workman (the Eloquent Peasant), the Shipwrecked Sailor and the
+  Adventures of Sanehat (Sinuhe). **Asked for as the 1895 book; what ships is the 1899 SECOND edition**, because the one
+  transcription — Project Gutenberg #7386 — is of it; en.wikisource does not carry the book. Fetched from the Internet
+  Archive's mirror of the ebook (`egyptiantalestra07386gut`) because Gutenberg was down that day. Read word by word
+  against the IA OCR of both printings (1895 `egyptiantalestr01petrgoog`, 1899 `egyptiantalestr00elligoog`): 25
+  `fixes` rows, each where the two printings agree against the transcription (two where only the 1895 scan is
+  legible). Layout `egtales` (new): cut at the contents page's heads; seven plate-caption lines (`EGTALES_CAPTIONS`,
+  every one in the 1899 List of Illustrations) and two transcriber's "[Page N]" marks dropped; one verse block (the
+  peasant's song); Petrie's **Remarks** — his whole apparatus — kept at each tale's foot under a `bk-head`. Public
+  domain (published 1895/1899; Petrie d. 1942, Griffith d. 1934; life plus a hundred runs to 2043). Anonymous, so
+  coloured on its id, `#422448` (16.5 from the Song of Roland). `GLOSS_BOOK` maps the four glossary terms of its works
+  (Westcar_Papyrus, The_Eloquent_Peasant, Tale_of_the_Shipwrecked_Sailor, Story_of_Sinuhe) to it. Excerpt: the
+  serpent's coming, the Shipwrecked Sailor. Not included: the introduction (it introduces both series), the index,
+  Tristram Ellis's illustrations.
+  `lewis-clark-journals` (~3.5 MB, **30 tabs**, a month each — `chapterWord: "Month"`, `parts` = 1804 / 1805 / 1806;
+  July–August 1806 is two tabs, Lewis's journal and then Clark's, as the file gives them; ~1,620 entries under the
+  transcriber's "[Clark, May 14, 1804]" heads, set as a `bk-head`; no notes, no original). Project Gutenberg ebook 8419,
+  the 2012 file, which names no printed edition and is not Thwaites's (it has Clark's field notes, found 1953); cleared by
+  Gutenberg as public domain in the US, which is all the rights line claims. `layout: "lewisclark"` (docs/library-importer.md,
+  last section). The writers' spelling is the text: `book-spell`'s 4,000 words are theirs; one emendation.
+  `mahabharata` (~15 MB, **2,109 tabs** — Ganguli's preface, then every section, titled as cited, "2.68", with the
+  printed sub-parva name where the transcription gives one; `parts` = the eighteen parvas; `chapterWord: "Chapter"`, since the
+  reader prints it before the running number and "Section 1500" would be a section Ganguli never numbered; **3,820 notes**,
+  Ganguli's, each moved from its book's end to the section that cites it; no original). Kisari Mohan Ganguli's prose, Bharata
+  Press, Calcutta, 1883–1896, in John Bruno Hare's sacred-texts transcription as Project Gutenberg's ebooks 15474–15477 (fetched
+  from the pglaf.org mirror: Gutenberg was down that day). Public domain in the US as published before 1929 — Ganguli's death
+  year is in no source reached, so no life-plus term is claimed. `layout: "ganguli"` (docs/library-importer.md, last section):
+  the section heads checked against `MAHA_BOOKS`; the transcription's numbering is kept and its four departures from the
+  printing (measured against two IA printings) are stated in the front matter; Adi 175–177 put back in printed order
+  (`gangRepair`, on the 1884 page's evidence). 18 emendations, 59 glossary keys switched off (Brahmana is the priest, Nara the
+  sage, Maya the asura, Hansa the swan…). Author `Vyasa`, so the Gita's colour.
+  `douglass-narrative` (~224 KB, **14 sections** — Garrison's Preface, Phillips's Letter, chapters I–XI and the
+  Appendix, so a tab runs two ahead of the chapter; `chapterWord: "Section"` — **4 notes**, Douglass's own; no original).
+  The first edition, the Anti-Slavery Office, Boston, 1845, validated on Wikisource (Index `Progress=T`, every page
+  quality 4). Public domain worldwide (Douglass d. 1895, Garrison 1879, Phillips 1884). Generic extractor: `dropHeads`
+  takes the Preface's, the Letter's, the half-title over chapter I, each "CHAPTER IV." and the Appendix's heads,
+  `dropTail` the "THE END."; `reFixes` unwrap the right-aligned closings and signatures (Garrison, Phillips, Douglass,
+  the pass in X, the certificate in XI) that arrive as blockquotes, wrap the two indented date/addressee lines that
+  arrive as bare runs, join the Great House Farm song's indented second line and the Appendix parody's title to its
+  verses. Chapter titles are the bare numerals the book prints (`titleOf`). book-scan.js's one real question,
+  "Shalt I not visit" in the Appendix, is the printing's (the IA OCR of `narrativeoflifeo1845doug` agrees): kept.
+  Colour `#3F5A24` (14.0: Lucretius, Petronius, Aesop nearest; Jefferson 25.9). `glossOff`: 13 keys — see the comment on
+  the app.js entry. Excerpt: the turning-point paragraph after the fight with Covey, chapter X. Not included: the title
+  page and the frontispiece portrait.
+  `jacobs-incidents` (~440 KB, **44 sections** — the author's Preface, the editor's Introduction, chapters I–XLI and
+  the Appendix, so a tab runs two ahead of the chapter; `chapterWord: "Section"` — **1 note**, Child's; no original).
+  The first edition, "Published for the Author", Boston, 1861, edited by L. Maria Child, validated on Wikisource (Index
+  `Incidents in the life of a slave girl.djvu`, `Progress=T`, February 2022, every page quality 4). Public domain
+  worldwide (Jacobs d. 1897, Child 1880). Generic extractor: `dropHeads` takes the Preface's, the Introduction's and the
+  Appendix's heads, the half-title over chapter I and every chapter's numeral and capitals title; `reFixes` drop the
+  wiki's `{{default layout|Layout 2}}`, which arrives as the words "Layout 2" after every section, and unwrap the
+  right-aligned signatures (Linda Brent, L. Maria Child, Dr. Flint's advertisement in XVII, the Appendix's "L. M. C.",
+  Amy Post, George W. Lowther). Chapter titles are the contents page's (`JACOBS_TITLES`); two printed heads differ from
+  it (XXXVI "The Hairbreadth Escape", XXXVIII "Renewed Invitations") and the tab keeps the contents page's. The
+  validated transcription still carries a few scan slips (`he` read as `lie`, `you` as `yon`): rows in
+  `book-emend.json`. Colour `#810069` (12.1: Augustus, Luther, Ebbinghaus nearest; Paine 34.0, Douglass 92.1).
+  Excerpt: "Reader, my story ends with freedom", chapter XLI. Not included: the title page with its two epigraphs, and
+  the contents.
+  `equiano-interesting-narrative` (~434 KB, **15 sections** — To the Reader (1792), the dedication to Parliament (1789),
+  chapters I–X, the Miscellaneous Verses, chapters XI–XII, so a tab's number is not its chapter's; `chapterWord: "Section"`
+  — **42 notes**, Equiano's own; no original). The ninth edition, enlarged, London, 1794, printed for the author, PROOFREAD
+  on Wikisource (Index `The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African.pdf`,
+  `Progress=V`, most pages quality 3). Public domain worldwide (Equiano d. 1797). Generic extractor: `dropHeads` takes
+  To the Reader's head, the half-title over chapter I, each "CHAP. II." and the Verses' head, `dropTail` the "THE END.";
+  `reFixes` drop the dedication's head, unwrap the right-aligned lines of the two addresses and mend two unbalanced blocks
+  in XII. Three slips read off the scan are `fixes`; 39 typing slips and letters the scanned copy lost are in
+  `book-emend.json`. 15 glossary keys off (`book-gloss-off.json`: Providence, Turkey, Ethiopia, the Archipelago…).
+  Colour `#871800` (10.1: Turner, Malory, the Poetic Edda nearest; Washington 32.1, Douglass 67.1). Chapter titles are the
+  numerals the book prints. Not included: the title page, the testimonials, the subscribers, the contents, the plate.
+  `washington-up-from-slavery` (~403 KB, **18 sections** — Washington's Preface and chapters I–XVII, so a tab runs one
+  ahead of the chapter; `chapterWord: "Section"` — no notes, no original). The first edition, Doubleday, Page & Co., New
+  York, 1901, on Wikisource (Index `Up From Slavery.djvu`, `Progress=V`, every page quality 4), from the Internet Archive
+  scan `upfromslavery02wash`. Public domain worldwide (Washington d. 1915). Generic extractor: `dropHeads` takes the
+  Preface's head, the half-title over chapter I and every chapter's numeral and title; `reFixes` unwrap the right-aligned
+  dates, closings and signatures of the letters he quotes, join the Charleston signatories split across a page break,
+  and turn the printed line ends two pages keep into spaces. **"Validated" was not enough**: a three-way word alignment
+  of the transcription, Gutenberg 2376 (a LATER printing, so never decisive alone) and the scan's own OCR found 231
+  keying slips — dropped words, wrong words, a passage typed twice — now `fixes` rows, each read off the OCR of this
+  scan; the transcription's ~230 agreements with the OCR against Gutenberg are this printing's words and stay. Chapter
+  titles are the contents page's (`WASHINGTON_TITLES`; XIII's printed head reads "Five-Minute"). Colour `#630621` (10.1:
+  Strabo, Versailles, Virgil nearest; Du Bois 25.9, Turner 29.2). Excerpt: the swept room, chapter III.
+  Not included: the frontispiece, title page, dedication, contents and index.
+  `paine-common-sense` (~127 KB, **6 parts** — the Introduction, Sections I–IV and the Appendix, `chapterWord: "Part"`
+  — **3 notes**, the edition's; **no original**). John Carter's Providence reprint of 1776 ("The Sixth EDITION"), the
+  ONE transcription on en.wikisource (`Common Sense (1776)`; `Common Sense (Paine)` redirects), validated (Index
+  `Progress=T`, Aug 2021): the enlarged text with the Appendix, the address to the Quakers and the "Addition" of the
+  navy calculations. Public domain worldwide (Paine d. 1809). The four sections share ONE page under titled heads with
+  no numeral, so `cut` gained **`cutHeads`** (one pattern per head, in order; `cut(n)` may return null for a part that
+  is a page of its own); **`prep: "paine"`** drops the two FINIS blocks inside the text and rebuilds the Addition's two
+  tables as `bk-table`s (alignment "0"s and ditto marks resolved, the totals' colspan kept). Titles are the title
+  page's list of "SUBJECTS". `dropHeads` the printed heads, `dropTail` Carter's imprint. No `fixes`: book-scan.js's
+  four candidates are all right. Colour `#A20C45` (13.4: Aristophanes, Cervantes nearest; Jefferson 84, Rousseau 40,
+  Hobbes 78 off). `glossOff`: 9 keys — see the comment on the app.js entry. Excerpt: "Society in every state is a
+  blessing…", Section I. Not included: the title page (the front matter quotes its motto).
+  `marx-communist-manifesto` (~91 KB, **5 parts** — Engels's preface of 1888 and Parts I–IV, `chapterWord: "Part"`, so
+  a tab runs one ahead of the part's numeral and the front matter says so — **10 notes**, Engels's; **no original**).
+  Samuel Moore's authorized translation of 1888, edited and annotated by Engels, in Charles H. Kerr's Chicago printing
+  of 1910, the one transcription on en.wikisource (`Manifesto of the Communist Party`), validated (Index `Progress=T`,
+  Nov 2013). Public domain worldwide (Moore d. 1911, Engels 1895, Marx 1883). The base page carries the cover, the
+  title page, the preface, the Manifesto's unnumbered opening ("A spectre is haunting Europe") and Kerr's
+  advertisements; **`prep: "manifesto"`** (`docs/library-importer.md`) cuts the preface and the opening out of it, and
+  the opening is set at the head of Part I (`page(2)` is an array), Part I's own head kept below it because it carries
+  Engels's note on "bourgeoisie". Part III's six subheads are `bk-head`s. Kerr's printing substitutes its own Chicago
+  editions where Engels names a book (the preface and one note); kept, and the front matter says so. No `fixes`:
+  book-scan.js's three candidates (notion, notions, religions) are all right. Colour `#002A1E` (14.9: Boethius,
+  Kalidasa nearest; Jefferson 17.9, Hobbes 25.5). `glossOff`: 8 keys — see the comment on the app.js entry. Excerpt:
+  "The proletarians have nothing to lose but their chains", Part IV. Not included: the cover, the title page and the
+  advertisements.
+  `us-constitution` (~32 KB, **8 parts** — the Preamble and Articles I–VII, `chapterWord: "Part"` — **no notes**, no
+  original). The engrossed parchment of 17 September 1787, transcribed on Wikisource from the National Archives' scan
+  (Index:COTUS (1787 Edition).pdf, NAID 1667751), every page validated (Aug 2012): the Constitution AS SIGNED, none of
+  the twenty-seven amendments, the parchment's spelling (chuse, defence, Independance). One page, cut by **`prep:
+  "cotus"`** at its `<h2>` ids (`Pre`, `aI` … `aVII`, checked in order); a Section's `<dt>` head becomes a centred
+  block so the `treaty` block pass sets it as a bold `bk-head`; `cotusSigners` rebuilds the foot of the last sheet
+  (the note on the four corrected words, the closing formula, Washington, one paragraph per state, then William
+  Jackson's attestation — set last because `joinBrokenParas` joins "…Secretary" to "done in Convention…"); 12 states
+  and 39 signatures or it throws. `minChars: 150` (the Preamble is one sentence). No `fixes`. Colour `#45007E`.
+  `glossOff`: 5 keys. Excerpt: the Preamble. `check-cutoff.js` lists Part 8 (it ends on the unpunctuated
+  attestation, as the parchment does).
+  `us-bill-of-rights` (~9 KB, **1 part**, no notes, no original). The engrossed joint resolution of 25 September 1789,
+  the federal government's copy (NAID 1408042), validated on Wikisource: TWELVE articles, kept as sent to the states
+  (the third to the twelfth are the First to Tenth Amendments, the second the Twenty-seventh, the first never
+  ratified — the front matter says so). **`prep: "rights"`** turns each `article_title` row (the class arrives as
+  `article&#95;title` through the API) into a centred label over its clause, then the `treaty` pass. Colour
+  `#724560`. `glossOff`: 2 keys. Excerpt: article the third.
+  `washington-farewell-address` (~40 KB, **1 part**, no notes, no original). NOT Wikisource: its Address has no scan,
+  names no printing and has been hand-edited since 2006; the one scanned printing there is abridged. The text is
+  Richardson's *Compilation of the Messages and Papers of the Presidents*, vol. I, in Project Gutenberg's proofread
+  transcription (ebook 11314), whose title page reads "Published by authority of Congress, 1902 / Copyright 1897" —
+  so the edition line names the 1902 printing. gutenberg.org refuses this host; the file is read from the Internet
+  Archive's mirror of the ebook. New **`layout: "pgslice"`** (one Gutenberg HTML file, Latin-1, cut from the
+  Address's `<h2>` to the signature). Colour `#002D84`. `glossOff`: 4 keys. Excerpt: "steer clear of permanent
+  alliances".
+  `federalist-papers` (~1.1 MB, **84 parts**, 66 notes, no original). Henry B. Dawson's edition of 1863, reprinted
+  from the newspapers, VALIDATED on Wikisource (756 pages at level 4) — chosen over Gideon's 1818 (73 essay pages raw
+  OCR, Nos. 84–85 untranscluded), Ford's 1898 (not proofread) and Gutenberg's ebook 1404 (no printing named). Dawson's
+  ORDER AND NUMBERS are the newspapers': from his XXIX they differ from the modern (M'Lean's) numbers, his XXXI is modern
+  32 and 33 in one, and he has no LXXVII — so 84 parts, each titled with his number and the modern one where they
+  differ (`FEDERALIST_DAWSON` / `FEDERALIST_MODERN`, checked against Gutenberg's openings). New `prep: "federalist"`
+  (the navbox, the PUBLIUS signature, a reader's annotation) and a per-part `parseText` for No. XXXIV, whose wiki page
+  leaves out its own last paragraph (`library-importer.md`). Colour `#99151B`. `glossOff`: 19 keys. No excerpt.
+  `hobbes-leviathan` (~1.2 MB, **49 sections** — Hobbes's Introduction, chapters I–XLVII and the Review and
+  Conclusion, so a tab runs one ahead of the chapter, whose numeral opens each title; `chapterWord: "Section"` —
+  **no notes**, no original; the first edition, the 'Head' issue, Andrew Crooke, London, 1651, proofread on
+  Wikisource from the Internet Archive scan). English original, so no translator and no limit to state.
+  **`prep: "leviathan"`** (`leviathanPrep` on the raw page, `liftSidenotes` after `cleanBody`): the transcription's
+  italic is `{{italic}}` → `<span class="wst-italic-body">`, which the extractor would have dropped to roman
+  everywhere, so it is rewritten to `<i>`; the **878 marginal notes** (`wst-sidenote`, set mid-line where the
+  printed note stood) are fenced with private-use characters and lifted to a `bk-head` line above their paragraph,
+  never splitting it (fenced = lifted is printed on every run); the drop capitals (image alt or span) are rejoined
+  to their word in ordinary case, as are eight all-capitals opening words ("BY Consequence"); the chapter head — a
+  Part title, a decorative band, rules, "CHAP. XIII." and the title — is cut and the TITLE READ OFF IT. One
+  `fixes` row repairs a `{sc|Despoticall}}` template typed a brace short (chapter XX). Chapter IX's chart of the
+  sciences arrives as one list of ▶ lines (`lineBlocks`), its tree flattened — the transcription's own rendering;
+  the Introduction's four-part plan is the other lineated block. Colour `#263700` (15.2: the band is full).
+  `glossOff`: 48 keys, swept over all 49 sections — see the comment on the app.js entry. Not included: the
+  dedication to Francis Godolphin, the contents and the engraved title page (said in the front matter).
+  `luther-ninety-five-theses` (~33 KB, **2 chapters** — the covering letter to Albrecht of Mainz and the Disputation
+  itself, in the 1915 volume's order — **48 notes**, no original; Charles M. Jacobs's translation in *Works of Martin
+  Luther* I, A. J. Holman, Philadelphia, 1915, proofread on Wikisource). **The first book cut out of ONE wiki page at
+  its anchors** (`between` → `betweenAnchors`): the page transcludes Jacobs's introduction and four documents, and
+  only the two of 31 October 1517 are taken — the introduction is the editor's essay and the letters to Staupitz and
+  Leo X belong to the Resolutions of 1518. The page numbers its notes 1–84 straight through, so each part keeps only
+  the notes its own markers open, renumbered from 1. The translator is the volume's contents page's ("Translation
+  (C. M. Jacobs)"), not the wiki header's series editors. `sections: "leading"` numbers the Theses; **checked: 95,
+  once each, in order** — Thesis 13 opens scan page 46 as bare text between paragraphs and was missed until
+  `wrapBareRuns` (gated) wrapped it. The printed heads (numeral, title, date) go by `dropHeads`. Licence: a 1915 US
+  publication; Jacobs died 1938, so life plus a hundred runs to 2039 and the rights box says so. Colour `#9A0084`
+  (15.6, level with the shelf's tightest pair; the first pick went to the King James Bible the same day). `glossOff`: `Corinth`, on Thesis 78's "I. Corinthians". The Latin
+  (la.wikisource, "Disputatio pro declaratione virtutis indulgentiarum") is not set beside it.
   `russian-primary-chronicle` (~485 KB, **153 chapters** — the undated opening, 148 annal entries and Cross's
   four appendix texts — **7 notes**, no original; Samuel H. Cross's translation of the Laurentian text,
   *Harvard Studies and Notes in Philology and Literature* 12, 1930, pp. 136–320; `layout: "chronicle"` →
@@ -45,6 +562,21 @@ book added later will meet the same traps.
   Not taken: Cross's Introduction (pp. 77–135), his headnote to each appendix (its Cyrillic bibliography is
   unreadable OCR), the map. The Old East Slavic is on Russian Wikisource and would pair on the years — not
   measured yet.
+  `novgorod-chronicle` (~530 KB, **11 chapters** — ten spans of years and the editors' Appendix — **663 notes**,
+  no original; Robert Michell and Nevill Forbes's translation, Camden Third Series 25, 1914, pp. 1–221;
+  `layout: "novgorod"` → `extractNovgorod` / `novgorodPages` / `novgorodLineText` / `novgorodQuotes`). **The
+  first book read off an ABBYY export's CHARACTER boxes** (`_abbyy.gz`), because its ~700 footnote marks are
+  findable only by their height: a glyph whose foot stands a quarter of the capital height above the
+  baseline. 747 candidates, each read off a contact sheet of page crops into the entry's `marks` table (a
+  note number, or what the glyphs really are); ~75 marks the box test missed (a raised ² read as a trailing
+  `-`, ¹ as `/`, a mark glued to its word as `}` or `P`) found from the notes never cited and written as
+  fixes rows. Parts are Folio's spans of years cut to equal lengths (`spans`); the editors' bracketed record of
+  1471 is its own part. The printed heads' gaps and repeats are declared in `headRuns`; one printer's misprint
+  (A.M. 7708). Prose: italic words (Knyaz, Posadnik-ship, Igumen, Nemtsy) and the engine's li/h, ll/U, y/v,
+  I/l confusions are reFixes; a dozen pencil-struck lines and the notes' Greek were read off the image; p. 3,
+  a column of bare heads, is `transcribed`. Licence: US 1914 publication; Forbes d. 1929; **Michell's death
+  date not found**, so the rights box states the limit. Colour `#6F008D` (12.7, the band's best left;
+  a first green collided with Breasted). Not done: a glossary-link sweep (`glossOff`). `test-library.js` `novgorodChecks`.
   `treaty-of-versailles` (~500 KB, **15 chapters** — the treaty's fifteen Parts, the Preamble at the head of Part I
   and the signatures at the foot of Part XV, through `page(n)` arrays — **no notes, no original**; the official
   English text as printed at Ottawa in 1919, Canada's Sessional Paper No. 41, the one whole-treaty transcription on
@@ -175,6 +707,18 @@ book added later will meet the same traps.
   back by two `reFixes`. Timoleon opens on a chapter 0 (Plutarch's preface) in both columns. Checked: word counts
   against the source within 0.003 % (English) and exact (Greek). The order is the printed editions', not Plutarch's
   (the Pericles calls itself his tenth book), and the front matter says so.
+  `diogenes-laertius-lives` (~1.1 MB English, ~0.75 MB Greek, **83 chapters** — the eighty-two Lives and Book I's
+  prologue — **914 notes**, original **Greek**; R. D. Hicks's two-volume Loeb, 1925, both columns from Perseus's TEI
+  `tlg0004.tlg001`, one file per language; parts are the ten Books). Dec 2026. Perseus encodes the whole work as
+  book → chapter (a Life; the prologue is `n="prol"`) → section, so a Folio chapter is one Life read out of the one
+  file (`teiChapter`, `teiChapterOf`) and the columns **pair on the SECTION numbers, which run on through each Book**
+  (1,211 a side, none unmatched — `check-pairing`). Hicks's paragraphs are the Loeb's (several per section), so no
+  `joinParagraphs`. Three `reFixes`: a `</note >` at 7.64 that made a note swallow the next sentence and note, an
+  `</emph >` in a note at 1.8, and a `<p>` opened and closed inside the verse of 1.97. The notes on eight chapter
+  HEADS (Diels's doxographical parallels) stand outside every section and are not read; the front matter says so.
+  25 emendations (scan slips, lost hyphens with the hyphenated form elsewhere in the book as witness, two stray `>`,
+  a missing full stop).
+  Licence: the publication date alone (1925) plus Perseus's CC BY-SA; no death year is claimed for Hicks.
   `pausanias-description-of-greece` (~1.6 MB English, ~1.4 MB Greek, all ten books, **811 notes**, original
   **Greek** — W. H. S. Jones's Loeb translation, Volume II with H. A. Ormerod, 1918–1935, beside Spiro's Teubner
   text of 1903, both from Perseus; `layout: "chaptered"`, Herodotus's). Paired on the CHAPTER: 357 on each side,
@@ -310,6 +854,41 @@ book added later will meet the same traps.
   it is hung on the line its anchor cites (`Iii15` is I. ii. 15). Lewis's brackets on a speaker he
   supplied are kept (`[First] Mur`). Its `BOOK_AUTHOR_COLOR` row is where the Euripides test chose
   a deep navy over the band's best, a magenta whose nearest neighbour is Euripides.
+  `romeo-and-juliet` (~268 KB, all 5 acts, **588 notes**, no original — the Yale Shakespeare of 1917,
+  ed. Willard Higley Durham, 1883–1955, so public domain in the US by the pre-1929 rule and under life
+  plus seventy, NOT yet life plus a hundred, and the rights text says so; `layout: "yale"`, Macbeth's
+  extractor with the prologue added — see `docs/library-importer.md` "The `yale` layout"). The opening
+  Chorus is its own page (`prePage`), set after the cast at the head of Act I; Act II's Chorus is on that
+  act's page. 564 of 588 notes land on their word, 4 on their text, 18 at a line's end, 2 end notes hung on their line; all 84 end notes reach the page. Three mistyped line
+  numbers are fixed off the scan (IV. i. 124, IV. iv. 13, V. iii. 284). Left as transcribed, unverified
+  against the print: "Benvoilo" in the list of characters, and "Uncle to Capulet" standing alone on its
+  line there. Shakespeare's existing `BOOK_AUTHOR_COLOR` row colours its tile.
+  `julius-caesar` (~246 KB, all 5 acts, **593 notes**, no original — the Yale Shakespeare of 1919, ed.
+  Lawrence Mason, 1882–1939 (Wikidata Q56478978), so public domain in the US by the pre-1929 rule and under
+  life plus eighty, NOT yet life plus a hundred, and the rights text says so; `layout: "yale"` as it stands,
+  no Chorus). 547 of 593 glosses land on their word, 13 on their text, 33 at a line's end, none lost; all 45
+  end notes reach the page. Two mistyped printed line numbers (III. i. 273, V. i. 52) are put right off the
+  scan by `plineFixes`, BEFORE extraction — put right afterwards by `fixes`, the six glosses keyed to them
+  were lost, "dogs of war" and its end note among them. Shakespeare's `BOOK_AUTHOR_COLOR` row colours it.
+  `hamlet` (~388 KB, all 5 acts, **1,278 notes**, no original — the Yale Shakespeare of 1917, ed. Jack
+  Randall Crawford, 1878–1968 (Wikisource author page; Wikidata Q19560296), so public domain in the US by the
+  pre-1929 rule ONLY: in copyright under life plus seventy until 2039, and the rights text says so, in the
+  Nicomachean Ethics' form; `layout: "yale"` as it stands, no Chorus, no `plineFixes` — the run printed no
+  "counted line N where the page prints M" warning). 1,253 glosses land on their word, 5 on their text, 19 at
+  a line's end (15 warned: the lemma's spelling differs from the line's, e.g. "sulllies"), none lost; all 222
+  end notes reach the page. Fetched through `api`'s index.php fallback (api.php rate-limited from the first
+  request). Its home excerpt is "To be, or not to be" (Act III, `p: 25`). Shakespeare's row colours it.
+  `tempest` (~180 KB, all 5 acts, **344 notes**, no original — the Yale Shakespeare of 1918, ed. Chauncey
+  Brewster Tinker, 1876–1963 (Wikipedia; Wikisource tags the volume PD/US|1963; the scan is the 1922 second
+  printing), so public domain in the US by the pre-1929 rule ONLY, in copyright under life plus seventy until
+  2034, and the rights text says so in Hamlet's form; `layout: "yale"`, no `plineFixes` (no "counted line"
+  warning)). Prospero's EPILOGUE is a page of its own, read by the new `postPage` and set at the foot of Act V.
+  333 glosses land on their word, 2 on their text, 9 at a line's end, none lost; all 40 end notes reach the page,
+  the Epilogue's own on its head. `yaleCast` now also reads a group's plain names ("Nymphs," "Reapers," under
+  Iris, Ceres and Juno) — unchanged for Macbeth, Romeo and Juliet and Julius Caesar, and it would restore the
+  "A Gentleman" the shipped Hamlet drops from its Courtiers (not re-imported). Left as transcribed, unverified
+  against the print: "Sesastian" in the list of characters. Home excerpt "Our revels now are ended" (Act IV,
+  `p: 44`). Fetched through index.php (`action=render&useparsoid=0`), api.php rate-limited from the first request.
   `marco-polo` (~2.77 MB, all 235 chapters, **788 notes**, no original — Sir Henry Yule's
   translation in the third edition of 1903 as revised by Henri Cordier, and **the first book here
   printed in TWO source files**, which costs a second fetch and one loop and matters only because
@@ -1582,6 +2161,9 @@ book added later will meet the same traps.
 - `books/<id>.<lang>.js` — the same book in the language it was WRITTEN in
   (`window.FOLIO_BOOK_ORIG_IN.push({ id, lang, langName, edition, rights, sourceName, sourceUrl, chapters:[{ n, html }] })`).
   Its own **lazy** bundle (`bookOrig:<id>`), generated by the same importer, never hand-edited. Currently thirty-nine:
+  `augustus-res-gestae.la.js` (~25 KB, **7 chapters**, the 35 chapters and the Summary's 4 paragraphs — the Latin of
+  the Monumentum Ancyranum as Shipley printed it in the 1924 Loeb, after Mommsen and Diehl, read off the same
+  LacusCurtius rows as the English; supplements in italics, critical notes dropped; see the English entry above).
   `polybius-histories.grc.js` (~900 KB, **books 1–5 only** — `original.only`; the fragment books are
   numbered differently in the two editions and ship without a Greek column; see the English entry above).
   `bede-history.la.js` (~560 KB, all five books, **140 chapters**, the Praefatio joined in front of
@@ -2270,3 +2852,16 @@ book added later will meet the same traps.
   (~1.37 MB, **all 124 letters**, 1,065 translator notes — completed Aug 2026 on request; it was 65 and
   ~445 KB). The size is why the split exists: it is nearly as large as every eagerly-loaded file put
   together, and a visitor who never opens the book pays none of it.
+
+## Asked for and not shelved
+
+- **Sun Yat-sen, *The Three Principles of the People* (三民主義)** — asked for Dec 2026, parked on request. The one
+  public-domain English is **Frank W. Price's translation (Shanghai, 1927; US public domain as pre-1929 publication,
+  Price d. 1974)**, and no copy this session could reach holds it: en.wikisource has no transcription (Author:Sun
+  Yat-sen lists none), Gutenberg has only Linebarger's *Political Doctrines of Sun Yat-sen* (an exposition, not the
+  text), and the Internet Archive's copies (Chungking 1943, Taipei 1970, `bwb_` reprints) are lending-only. Commons'
+  `File:San min chu i.pdf` (1951) is **Azinar Ibrahim's Indonesian translation made from Price**, not English.
+  HathiTrust (the likeliest full-view 1927 scan) answers a cloud session with a Cloudflare challenge. The Chinese is
+  complete on zh.wikisource (`三民主義`: `自序` and sixteen lectures, `民族主義` / `民權主義` / `民生主義第N講`). To shelve
+  it: the owner supplies a scan of Price's 1927 printing, read by OCR (`layout: "ocrvote"` territory), the Chinese as
+  the original column.

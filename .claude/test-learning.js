@@ -73,7 +73,9 @@ head("1) the relearning criterion is a set of DAYS, not a count");
   check("the criterion is three, which is where the evidence flattens", M.CRIT_DAYS === 3, String(M.CRIT_DAYS));
   check("a record with no crit array reads as zero, not as a crash", M.critDays({}).length === 0);
   check("grade() marks it only on a correct FIRST attempt of the day",
-    /if \(g !== "again" && firstToday\) critMark\(c\);/.test(src));
+    /else if \(firstToday\) critMark\(c\);/.test(src));
+  check("grade() empties the record on any miss — the three days must be consecutive successes",
+    /if \(g === "again"\) c\.crit = \[\];\s*else if \(firstToday\) critMark\(c\);/.test(src));
   check("schedAnswer is not involved — the scheduler stays pure",
     src.indexOf("critMark") > src.indexOf("function schedAnswer") &&
     !/function schedAnswer[\s\S]{0,4000}critMark/.test(src));
@@ -102,6 +104,38 @@ head("2) the warm-up defers rather than shuffles");
   check("with only one met card it takes the one and stops", q[0] === "a" && q.length === 3, JSON.stringify(q));
   check("it runs BEFORE the sibling pass, which is the one that can fix what it moves",
     src.indexOf("warmUpFirst(queue);") < src.indexOf("spreadNoteSiblings(queue);"));
+}
+
+head("2b) a note's sides are spaced apart at random, and a paired deck's new word has a random direction");
+{
+  /* Oct 2026, on request: a word asked one way and then the other a card or two later is answered out of
+     short-term memory. The pass now keeps a note's sides a third of the session apart (2..10 cards),
+     moving a too-close side to a RANDOM later place; on a "both directions together" deck (the default
+     on every language deck) a new word's two sides also trade places half the time. */
+  const make = (pairNew, seenIds) => new Function("isCommunityCard", "uCardBaseId", "cardEntryId", "deckPairNew", "isSeen",
+    konst("const SIB_GAP_MIN") + konst("function sibGap(") + fn("spreadNoteSiblings") + "\nreturn { spreadNoteSiblings, sibGap };")(
+    (id) => id.startsWith("u_"), (id) => id.split("~")[0], () => "u:d", () => pairNew, (id) => (seenIds || []).includes(id)).spreadNoteSiblings;
+  const minGap = (q) => { let m = Infinity; q.forEach((a, i) => q.forEach((b, j) => { if (j > i && a.split("~")[0] === b.split("~")[0]) m = Math.min(m, j - i); })); return m; };
+  const run = (f, base, n) => { const out = []; for (let t = 0; t < n; t++) { const q = base.slice(); f(q); out.push(q); } return out; };
+  const pairedQ = ["u_1", "u_1~2", "u_2", "u_2~2", "u_3", "u_3~2"];   // what pairOrder deals: side by side
+  const P = run(make(true), pairedQ, 400);
+  check("a paired deck's sides are no longer side by side", P.every((q) => minGap(q) >= 2), JSON.stringify(P.find((q) => minGap(q) < 2)));
+  check("…nothing is lost or doubled", P.every((q) => q.length === 6 && new Set(q).size === 6));
+  const fwdFirst = P.filter((q) => q.indexOf("u_1") < q.indexOf("u_1~2")).length;
+  check("…and a new word's direction is drawn at random (both orders, roughly evenly)", fwdFirst > 120 && fwdFirst < 280, fwdFirst + " of 400 forward first");
+  const S = run(make(true, ["u_1", "u_1~2"]), pairedQ, 200);
+  check("…but a word already met keeps the order its branch dealt", S.every((q) => q.indexOf("u_1") < q.indexOf("u_1~2")));
+  const long = ["c1", "u_1", "u_1~2", "c2", "c3", "c4", "c5", "c6", "c7", "c8", "c9", "c10"];
+  const L = run(make(false), long, 400);
+  check("a longer session spaces them a third of its length apart", L.every((q) => minGap(q) >= 4), JSON.stringify(L.find((q) => minGap(q) < 4)));
+  check("…at a random place, not a fixed one", new Set(L.map((q) => q.indexOf("u_1~2"))).size > 3);
+  check("…and an unpaired deck keeps forward first", L.every((q) => q.indexOf("u_1") < q.indexOf("u_1~2")));
+  check("…and every other card keeps its order", L.every((q) => q.filter((x) => x[0] === "c").join() === "c1,c2,c3,c4,c5,c6,c7,c8,c9,c10"));
+  const tm = ["u_1", "u_2", "u_3", "u_4", "u_1~2", "u_2~2", "u_3~2"];
+  const T = run(make(false), tm, 50);
+  check("a template-major queue already far enough apart is left exactly as it was", T.every((q) => q.join() === tm.join()), JSON.stringify(T[0]));
+  const two = ["u_1", "u_1~2"]; make(true)(two);
+  check("a queue of two is left alone", two.length === 2);
 }
 
 head("3) the one-slip matcher forgives a slip and nothing more");
@@ -155,10 +189,10 @@ head("5) the wiring that cannot be seen from the page");
   check("gradeCloze hands the typed guess back", /function gradeCloze\(qEl, answer\) \{\s*\n\s*if \(!qEl\) return \[\];/.test(src));
   check("the order page goes straight to studying, whatever was picked", /setOrderPicked\(entry, mode\);\s*\n\s*route\("study", \{ scope \}\);/.test(src));
   check("styles exist for every new block",
-    [".crit-pip", ".op-card", ".elab", ".miss-lead", ".leadsto", ".confuse-row", ".fg-track", ".how-claim", ".reveal-hint"]
+    [".crit-pip", ".op-card", ".elab", ".leadsto", ".confuse-row", ".fg-track", ".how-claim", ".reveal-hint"]
       .every((c) => css.indexOf(c) >= 0));
   // the ad-blocker trap: never name a class `ad-…` (see CLAUDE.md)
-  const newClasses = ["crit-row", "op-card", "elab", "miss-lead", "leadsto", "lt-go", "confuse-row", "fg-col", "how-claim"];
+  const newClasses = ["crit-row", "op-card", "elab", "leadsto", "lt-go", "confuse-row", "fg-col", "how-claim"];
   check("no new class is one an ad blocker hides", newClasses.every((c) => !/^ads?[-_]/.test(c)));
 }
 
@@ -301,7 +335,7 @@ if (!process.env.FOLIO_SKIP_BROWSER) {
     await page.waitForTimeout(200);
     check("typing anything opens it — an ATTEMPT, not the right answer", !(await page.$eval("#reveal-btn", (e) => e.disabled)));
     await page.click("#reveal-btn"); await page.waitForTimeout(500);
-    check("a missed card is told what the thing was, not just its name", !!(await page.$(".miss-lead")));
+    check("a missed card draws no \"Not quite\" box (removed 2026-11-22)", !(await page.$(".miss-lead")));
 
     head("9) the confusion register, and an elaboration prompt on every card");
     await seed({ active: ["wh-evolution"], cards: {}, confused: {}, orderPicked: { "review:all": "" },

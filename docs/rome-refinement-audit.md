@@ -182,56 +182,56 @@ order unless the user says otherwise.
 | B48 | Civil war and the Flavians (`rm-flavians`) | `rm-471`–`rm-480` | 10 | 70 | **done 2026-10-30** |
 | B49 | Civil war and the Flavians (`rm-flavians`) | `rm-481`–`rm-490` | 10 | 65 | **done 2026-10-30** |
 | B50 | The high empire (`rm-high-empire`) | `rm-491`–`rm-500` | 10 | 78 | **done 2026-10-30** |
-| B51 | The high empire (`rm-high-empire`) | `rm-501`–`rm-510` | 10 | 81 | open |
-| B52 | The high empire (`rm-high-empire`) | `rm-511`–`rm-520` | 10 | 80 | open |
-| B53 | The high empire (`rm-high-empire`) | `rm-521`–`rm-530` | 10 | 93 | open |
-| B54 | The high empire (`rm-high-empire`) / The Severans and the third-century crisis (`rm-third-century`) | `rm-531`–`rm-540` | 10 | 78 | open |
-| B55 | The Severans and the third-century crisis (`rm-third-century`) | `rm-541`–`rm-550` | 10 | 94 | open |
-| B56 | The Severans and the third-century crisis (`rm-third-century`) | `rm-551`–`rm-560` | 10 | 95 | open |
-| B57 | The Severans and the third-century crisis (`rm-third-century`) / Diocletian and Constantine (`rm-dominate`) | `rm-561`–`rm-570` | 10 | 94 | open |
-| B58 | Diocletian and Constantine (`rm-dominate`) | `rm-571`–`rm-580` | 10 | 77 | open |
-| B59 | Diocletian and Constantine (`rm-dominate`) | `rm-581`–`rm-590` | 10 | 89 | open |
-| B60 | Diocletian and Constantine (`rm-dominate`) / The Christian empire (`rm-christian-empire`) | `rm-591`–`rm-600` | 10 | 93 | open |
-| B61 | The Christian empire (`rm-christian-empire`) | `rm-601`–`rm-610` | 10 | 97 | open |
-| B62 | The Christian empire (`rm-christian-empire`) | `rm-611`–`rm-620` | 10 | 93 | open |
-| B63 | The end of the western empire (`rm-fall-west`) | `rm-621`–`rm-630` | 10 | 92 | open |
-| B64 | The end of the western empire (`rm-fall-west`) | `rm-631`–`rm-640` | 10 | 90 | open |
-| B65 | The Roman army (`rm-army`) | `rm-641`–`rm-650` | 10 | 93 | open |
-| B66 | The Roman army (`rm-army`) | `rm-651`–`rm-660` | 10 | 90 | open |
-| B67 | The Roman army (`rm-army`) | `rm-661`–`rm-670` | 10 | 78 | open |
-| B68 | The Roman army (`rm-army`) | `rm-671`–`rm-680` | 10 | 87 | open |
-| B69 | The Roman army (`rm-army`) | `rm-681`–`rm-690` | 10 | 105 | open |
-| B70 | The Roman army (`rm-army`) / Government, law and citizenship (`rm-government`) | `rm-691`–`rm-700` | 10 | 98 | open |
-| B71 | Government, law and citizenship (`rm-government`) | `rm-701`–`rm-710` | 10 | 88 | open |
-| B72 | Government, law and citizenship (`rm-government`) | `rm-711`–`rm-720` | 10 | 79 | open |
-| B73 | Government, law and citizenship (`rm-government`) | `rm-721`–`rm-730` | 10 | 81 | open |
-| B74 | Government, law and citizenship (`rm-government`) | `rm-731`–`rm-740` | 10 | 80 | open |
-| B75 | Government, law and citizenship (`rm-government`) | `rm-741`–`rm-750` | 10 | 86 | open |
-| B76 | Provinces and frontiers (`rm-provinces`) | `rm-751`–`rm-760` | 10 | 80 | open |
-| B77 | Provinces and frontiers (`rm-provinces`) | `rm-761`–`rm-770` | 10 | 92 | open |
-| B78 | Provinces and frontiers (`rm-provinces`) | `rm-771`–`rm-780` | 10 | 78 | open |
-| B79 | Provinces and frontiers (`rm-provinces`) / Family, household and slavery (`rm-society`) | `rm-781`–`rm-790` | 10 | 74 | open |
-| B80 | Family, household and slavery (`rm-society`) | `rm-791`–`rm-800` | 10 | 71 | open |
-| B81 | Family, household and slavery (`rm-society`) | `rm-801`–`rm-810` | 10 | 70 | open |
-| B82 | Family, household and slavery (`rm-society`) | `rm-811`–`rm-820` | 10 | 82 | open |
-| B83 | Family, household and slavery (`rm-society`) / The Roman city and daily life (`rm-daily-life`) | `rm-821`–`rm-830` | 10 | 96 | open |
-| B84 | The Roman city and daily life (`rm-daily-life`) | `rm-831`–`rm-840` | 10 | 72 | open |
-| B85 | The Roman city and daily life (`rm-daily-life`) | `rm-841`–`rm-850` | 10 | 84 | open |
-| B86 | The Roman city and daily life (`rm-daily-life`) | `rm-851`–`rm-860` | 10 | 72 | open |
-| B87 | The Roman city and daily life (`rm-daily-life`) / Spectacle and leisure (`rm-spectacle`) | `rm-861`–`rm-870` | 10 | 73 | open |
-| B88 | Spectacle and leisure (`rm-spectacle`) | `rm-871`–`rm-880` | 10 | 77 | open |
-| B89 | Spectacle and leisure (`rm-spectacle`) | `rm-881`–`rm-890` | 10 | 83 | open |
-| B90 | Roman religion and myth (`rm-religion`) | `rm-891`–`rm-900` | 10 | 80 | open |
-| B91 | Roman religion and myth (`rm-religion`) | `rm-901`–`rm-910` | 10 | 72 | open |
-| B92 | Roman religion and myth (`rm-religion`) | `rm-911`–`rm-920` | 10 | 82 | open |
-| B93 | Roman religion and myth (`rm-religion`) | `rm-921`–`rm-930` | 10 | 83 | open |
-| B94 | Latin literature and thought (`rm-literature`) | `rm-931`–`rm-940` | 10 | 78 | open |
-| B95 | Latin literature and thought (`rm-literature`) | `rm-941`–`rm-950` | 10 | 64 | open |
-| B96 | Latin literature and thought (`rm-literature`) | `rm-951`–`rm-960` | 10 | 83 | open |
-| B97 | Latin literature and thought (`rm-literature`) | `rm-961`–`rm-970` | 10 | 67 | open |
-| B98 | Art, architecture and engineering (`rm-arts`) | `rm-971`–`rm-980` | 10 | 86 | open |
-| B99 | Art, architecture and engineering (`rm-arts`) | `rm-981`–`rm-990` | 10 | 71 | open |
-| B100 | Art, architecture and engineering (`rm-arts`) | `rm-991`–`rm-1000` | 10 | 76 | open |
+| B51 | The high empire (`rm-high-empire`) | `rm-501`–`rm-510` | 10 | 81 | **done 2026-10-30** |
+| B52 | The high empire (`rm-high-empire`) | `rm-511`–`rm-520` | 10 | 80 | **done 2026-10-30** |
+| B53 | The high empire (`rm-high-empire`) | `rm-521`–`rm-530` | 10 | 93 | **done 2026-10-30** |
+| B54 | The high empire (`rm-high-empire`) / The Severans and the third-century crisis (`rm-third-century`) | `rm-531`–`rm-540` | 10 | 78 | **done 2026-10-30** |
+| B55 | The Severans and the third-century crisis (`rm-third-century`) | `rm-541`–`rm-550` | 10 | 94 | **done 2026-10-30** |
+| B56 | The Severans and the third-century crisis (`rm-third-century`) | `rm-551`–`rm-560` | 10 | 95 | **done 2026-10-30** |
+| B57 | The Severans and the third-century crisis (`rm-third-century`) / Diocletian and Constantine (`rm-dominate`) | `rm-561`–`rm-570` | 10 | 94 | **done 2026-10-30** |
+| B58 | Diocletian and Constantine (`rm-dominate`) | `rm-571`–`rm-580` | 10 | 77 | **done 2026-10-30** |
+| B59 | Diocletian and Constantine (`rm-dominate`) | `rm-581`–`rm-590` | 10 | 89 | **done 2026-10-30** |
+| B60 | Diocletian and Constantine (`rm-dominate`) / The Christian empire (`rm-christian-empire`) | `rm-591`–`rm-600` | 10 | 93 | **done 2026-10-30** |
+| B61 | The Christian empire (`rm-christian-empire`) | `rm-601`–`rm-610` | 10 | 97 | **done 2026-10-30** |
+| B62 | The Christian empire (`rm-christian-empire`) | `rm-611`–`rm-620` | 10 | 93 | **done 2026-10-30** |
+| B63 | The end of the western empire (`rm-fall-west`) | `rm-621`–`rm-630` | 10 | 92 | **done 2026-10-30** |
+| B64 | The end of the western empire (`rm-fall-west`) | `rm-631`–`rm-640` | 10 | 90 | **done 2026-10-30** |
+| B65 | The Roman army (`rm-army`) | `rm-641`–`rm-650` | 10 | 93 | **done 2026-10-30** |
+| B66 | The Roman army (`rm-army`) | `rm-651`–`rm-660` | 10 | 90 | **done 2026-10-30** |
+| B67 | The Roman army (`rm-army`) | `rm-661`–`rm-670` | 10 | 78 | **done 2026-10-30** |
+| B68 | The Roman army (`rm-army`) | `rm-671`–`rm-680` | 10 | 87 | **done 2026-10-30** |
+| B69 | The Roman army (`rm-army`) | `rm-681`–`rm-690` | 10 | 105 | **done 2026-10-30** |
+| B70 | The Roman army (`rm-army`) / Government, law and citizenship (`rm-government`) | `rm-691`–`rm-700` | 10 | 98 | **done 2026-10-30** |
+| B71 | Government, law and citizenship (`rm-government`) | `rm-701`–`rm-710` | 10 | 88 | **done 2026-10-30** |
+| B72 | Government, law and citizenship (`rm-government`) | `rm-711`–`rm-720` | 10 | 79 | **done 2026-10-30** |
+| B73 | Government, law and citizenship (`rm-government`) | `rm-721`–`rm-730` | 10 | 81 | **done 2026-10-30** |
+| B74 | Government, law and citizenship (`rm-government`) | `rm-731`–`rm-740` | 10 | 80 | **done 2026-10-30** |
+| B75 | Government, law and citizenship (`rm-government`) | `rm-741`–`rm-750` | 10 | 86 | **done 2026-10-30** |
+| B76 | Provinces and frontiers (`rm-provinces`) | `rm-751`–`rm-760` | 10 | 80 | **done 2026-10-30** |
+| B77 | Provinces and frontiers (`rm-provinces`) | `rm-761`–`rm-770` | 10 | 92 | **done 2026-10-30** |
+| B78 | Provinces and frontiers (`rm-provinces`) | `rm-771`–`rm-780` | 10 | 78 | **done 2026-10-30** |
+| B79 | Provinces and frontiers (`rm-provinces`) / Family, household and slavery (`rm-society`) | `rm-781`–`rm-790` | 10 | 74 | **done 2026-10-30** |
+| B80 | Family, household and slavery (`rm-society`) | `rm-791`–`rm-800` | 10 | 71 | **done 2026-10-30** |
+| B81 | Family, household and slavery (`rm-society`) | `rm-801`–`rm-810` | 10 | 70 | **done 2026-11-07** |
+| B82 | Family, household and slavery (`rm-society`) | `rm-811`–`rm-820` | 10 | 82 | **done 2026-11-07** |
+| B83 | Family, household and slavery (`rm-society`) / The Roman city and daily life (`rm-daily-life`) | `rm-821`–`rm-830` | 10 | 96 | **done 2026-11-07** |
+| B84 | The Roman city and daily life (`rm-daily-life`) | `rm-831`–`rm-840` | 10 | 72 | **done 2026-11-07** |
+| B85 | The Roman city and daily life (`rm-daily-life`) | `rm-841`–`rm-850` | 10 | 84 | **done 2026-11-07** |
+| B86 | The Roman city and daily life (`rm-daily-life`) | `rm-851`–`rm-860` | 10 | 72 | **done 2026-11-07** |
+| B87 | The Roman city and daily life (`rm-daily-life`) / Spectacle and leisure (`rm-spectacle`) | `rm-861`–`rm-870` | 10 | 73 | **done 2026-11-07** |
+| B88 | Spectacle and leisure (`rm-spectacle`) | `rm-871`–`rm-880` | 10 | 77 | **done 2026-11-07** |
+| B89 | Spectacle and leisure (`rm-spectacle`) | `rm-881`–`rm-890` | 10 | 83 | **done 2026-11-07** |
+| B90 | Roman religion and myth (`rm-religion`) | `rm-891`–`rm-900` | 10 | 80 | **done 2026-11-07** |
+| B91 | Roman religion and myth (`rm-religion`) | `rm-901`–`rm-910` | 10 | 72 | **done 2026-11-07** |
+| B92 | Roman religion and myth (`rm-religion`) | `rm-911`–`rm-920` | 10 | 82 | **done 2026-11-07** |
+| B93 | Roman religion and myth (`rm-religion`) | `rm-921`–`rm-930` | 10 | 83 | **done 2026-11-07** |
+| B94 | Latin literature and thought (`rm-literature`) | `rm-931`–`rm-940` | 10 | 78 | **done 2026-11-07** |
+| B95 | Latin literature and thought (`rm-literature`) | `rm-941`–`rm-950` | 10 | 64 | **done 2026-11-07** |
+| B96 | Latin literature and thought (`rm-literature`) | `rm-951`–`rm-960` | 10 | 83 | **done 2026-11-07** |
+| B97 | Latin literature and thought (`rm-literature`) | `rm-961`–`rm-970` | 10 | 67 | **done 2026-11-07** |
+| B98 | Art, architecture and engineering (`rm-arts`) | `rm-971`–`rm-980` | 10 | 86 | **done 2026-11-07** |
+| B99 | Art, architecture and engineering (`rm-arts`) | `rm-981`–`rm-990` | 10 | 71 | **done 2026-11-07** |
+| B100 | Art, architecture and engineering (`rm-arts`) | `rm-991`–`rm-1000` | 10 | 76 | **done 2026-11-07** |
 
 ## Running a batch (the harness, `.claude/wh-refine/`)
 
@@ -369,6 +369,106 @@ batch judged wrong. One line per card; a pictures pass works through it.
 | `rm-097` Horatius Cocles | a painting by Le Brun | acceptable, labelled an imagining |
 | `rm-098` Lars Porsena | a Rubens-workshop Mucius Scaevola | shows Mucius rather than Porsena |
 | `rm-099` Battle of Lake Regillus | a fresco by Laureti | shows the room's plaques and statues too |
+| `rm-601` Tervingi | none | not re-checked: the card has no picture |
+| `rm-602` Battle of Adrianople | none | not re-checked: the card has no picture; the locator is the city, the battle article may have a better point |
+| `rm-603` Theodosius I | none | not re-checked: the card has no picture; the glossary's solidus would do |
+| `rm-604` foederati | none | not re-checked: the card has no picture |
+| `rm-605` Edict of Thessalonica | none | not re-checked: the card has no picture |
+| `rm-606` Theodosian decrees | none | not re-checked: the card has no picture |
+| `rm-607` Altar of Victory | none | not re-checked: the card has no picture |
+| `rm-608` Ambrose | none | not re-checked: the card has no picture; the glossary's mosaic would do |
+| `rm-609` Massacre of Thessalonica | none | not re-checked: the card has no picture |
+| `rm-610` Arcadius | none | not re-checked: the card has no picture; the glossary's marble head would do |
+| `rm-611` Christianisation of the Roman Empire | none | not re-checked: the card has no picture |
+| `rm-612` metropolitan bishop | none | not re-checked: the card has no picture |
+| `rm-613` Desert Fathers | none | not re-checked: the card has no picture; the locator's label is the term, "Scetis" at Wadi El Natrun would be right |
+| `rm-614` Vulgate | none | not re-checked: the card has no picture |
+| `rm-615` Augustine of Hippo | none | not re-checked: the card has no picture; the glossary's Champaigne portrait would do |
+| `rm-616` City of God | none | not re-checked: the card has no picture |
+| `rm-617` Donatism | none | not re-checked: the card has no picture |
+| `rm-618` Council of Chalcedon | none | not re-checked: the card has no picture; the locator's label is the term |
+| `rm-619` Damasus I | none | not re-checked: the card has no picture; the glossary's illumination would do |
+| `rm-620` Pope Leo I | none | not re-checked: the card has no picture; the glossary's Herrera painting would do |
+| `rm-621` Fall of the Western Roman Empire | none | not re-checked: the card has no picture; the glossary's Odoacer coin does not show the whole term |
+| `rm-622` Stilicho | none | not re-checked: the card has no picture; the glossary's diptych would do (who it shows is debated) |
+| `rm-623` Alaric I | none | not re-checked: the card has no picture; the glossary's is an imagined engraving with a printed caption: replace |
+| `rm-624` Gothic sack of Rome | none | not re-checked: the card has no picture |
+| `rm-625` Crossing of the Rhine | none | not re-checked: the card has no picture; the locator's label is the term (Mainz is right) |
+| `rm-626` Visigothic Kingdom | none | not re-checked: the card has no picture |
+| `rm-627` Vandal Kingdom | none | not re-checked: the card has no picture |
+| `rm-628` Genseric | none | not re-checked: the card has no picture |
+| `rm-629` Flavius Aetius | none | not re-checked: the card has no picture; the glossary's diptych is only possibly Aetius and its description names a modern historian |
+| `rm-630` Attila | none | not re-checked: the card has no picture; the glossary's credit lacks "via Wikimedia Commons" |
+| `rm-631` Battle of the Catalaunian Plains | none | not re-checked: the card has no picture; no locator (the site is disputed) |
+| `rm-632` Vandal sack of Rome | none | not re-checked: the card has no picture; the locator's label is the term, "Rome" would be right |
+| `rm-633` Ricimer | none | not re-checked: the card has no picture |
+| `rm-634` Romulus Augustulus | none | not re-checked: the card has no picture; the glossary's coin would do |
+| `rm-635` Odoacer | none | not re-checked: the card has no picture; the glossary's coin would do |
+| `rm-636` Ostrogothic Kingdom | none | not re-checked: the card has no picture; no locator (a state wants a shape; Ravenna the anchor) |
+| `rm-637` Eastern Roman Empire | none | not re-checked: the card has no picture; the locator's label is the term; four of the glossary's six sources are on the De Imperatoribus Romanis site |
+| `rm-638` Gothic War | none | not re-checked: the card has no picture |
+| `rm-639` Historiography of the fall of the Western Roman Empire | none | not re-checked: the card has no picture |
+| `rm-640` Legacy of the Roman Empire | none | not re-checked: the card has no picture |
+| `rm-641` Roman army | none | not re-checked: the card has no picture |
+| `rm-642` Roman legion | none | not re-checked: the card has no picture |
+| `rm-643` cohort | none | not re-checked: the card has no picture |
+| `rm-644` centurion | none | not re-checked: the card has no picture; the Colchester tombstone (RIB 200) would do |
+| `rm-645` cohortal legion | none | not re-checked: the card has no picture |
+| `rm-646` legionary | none | not re-checked: the card has no picture |
+| `rm-647` dilectus | none | not re-checked: the card has no picture |
+| `rm-648` sacramentum | none | not re-checked: the card has no picture |
+| `rm-649` legionary pay | none | not re-checked: the card has no picture |
+| `rm-650` military diploma | none | not re-checked: the card has no picture; the Malpas diploma would do |
+| `rm-651` auxilia | none | not re-checked: the card has no picture |
+| `rm-652` ala | none | not re-checked: the card has no picture |
+| `rm-653` urban cohorts | none | not re-checked: the card has no picture |
+| `rm-654` vigiles | none | not re-checked: the card has no picture |
+| `rm-655` Roman navy | none | not re-checked: the card has no picture |
+| `rm-656` Classis Misenensis | none | not re-checked: the card has no picture |
+| `rm-657` gladius | none | not re-checked: the card has no picture |
+| `rm-658` pilum | none | not re-checked: the card has no picture |
+| `rm-659` scutum | none | not re-checked: the card has no picture; the Dura shield would do |
+| `rm-660` lorica segmentata | none | not re-checked: the card has no picture |
+| `rm-661` galea | none | not re-checked: the card has no picture |
+| `rm-662` caligae | none | not re-checked: the card has no picture |
+| `rm-663` signum | none | not re-checked: the card has no picture; the York signifer (RIB 673) would do |
+| `rm-664` aquila | none | not re-checked: the card has no picture |
+| `rm-665` vexillum | none | not re-checked: the card has no picture |
+| `rm-666` marching camp | none | not re-checked: the card has no picture |
+| `rm-667` legionary fortress | none | not re-checked: the card has no picture |
+| `rm-668` battering ram | none | not re-checked: the card has no picture |
+| `rm-669` ballista | A reconstructed Roman ballista at Yodfat | not re-checked (CC BY-SA, kept) |
+| `rm-670` siege tower | none | not re-checked: the card has no picture |
+| `rm-671` circumvallation | none | not re-checked: the card has no picture |
+| `rm-672` testudo | none | not re-checked: the card has no picture; Trajan's Column's testudo would do |
+| `rm-673` triplex acies | none | not re-checked: the card has no picture |
+| `rm-674` Roman military engineering | none | not re-checked: the card has no picture |
+| `rm-675` Caesar's Rhine bridges | none | not re-checked: the card has no picture; no locator (the site is unknown) |
+| `rm-676` disciplina militaris | none | not re-checked: the card has no picture |
+| `rm-677` decimation | none | not re-checked: the card has no picture |
+| `rm-678` dona militaria | none | not re-checked: the card has no picture; Caelius's tombstone would do |
+| `rm-679` corona civica | none | not re-checked: the card has no picture |
+| `rm-680` ovation | none | not re-checked: the card has no picture |
+| `rm-681` primus pilus | none | not re-checked: the card has no picture |
+| `rm-682` Augusta Emerita | none | not re-checked: the card has no picture; the theatre would do |
+| `rm-683` canabae | none | not re-checked: the card has no picture |
+| `rm-684` adlocutio | none | not re-checked: the card has no picture; the Caligula sestertius would do |
+| `rm-685` donative | none | not re-checked: the card has no picture |
+| `rm-686` annona militaris | none | not re-checked: the card has no picture |
+| `rm-687` valetudinarium | none | not re-checked: the card has no picture |
+| `rm-688` horreum | none | not re-checked: the card has no picture |
+| `rm-689` Vindolanda tablets | none | not re-checked: the card has no picture; the locator's label is the term, "Vindolanda" would be right |
+| `rm-690` limitanei | none | not re-checked: the card has no picture |
+| `rm-691` laeti | none | not re-checked: the card has no picture |
+| `rm-692` clibanarii | none | not re-checked: the card has no picture; the Dura-Europos graffito would do |
+| `rm-693` Strategemata | none | not re-checked: the card has no picture |
+| `rm-694` Vegetius | none | not re-checked: the card has no picture; the glossary's woodcut is an imagined likeness |
+| `rm-695` virtus | none | not re-checked: the card has no picture; the Honos and Virtus denarius would do |
+| `rm-696` Roman constitution | none | not re-checked: the card has no picture |
+| `rm-697` Roman Senate | none | not re-checked: the card has no picture; the glossary's Maccari fresco credit names no author or licence |
+| `rm-698` senatus consultum | none | not re-checked: the card has no picture; the Bacchanalian bronze would do |
+| `rm-699` senatorial order | none | not re-checked: the card has no picture |
+| `rm-700` comitia | none | not re-checked: the card has no picture |
 | `rm-100` Foedus Cassianum | the Temple of Castor's columns | `rm-099`/`rm-894`'s subject, not the treaty |
 | `rm-101` Conflict of the Orders | a wood engraving of the first secession | shows one episode (`rm-102`'s), not the whole struggle |
 | `rm-102` first secession | a river photograph | weak; the description argues and gives a derived figure; the audit's `I.caption-source` hit is the word "commons" |
@@ -770,6 +870,406 @@ batch judged wrong. One line per card; a pictures pass works through it.
 | `rm-498` Forum of Trajan | columns of the Basilica Ulpia | acceptable: Platner–Ashby says these shafts do not belong to the basilica |
 | `rm-499` Trajan's Market | the Via Biberatica | weak: one street; the Great Hemicycle's façade would show the whole |
 | `rm-500` alimenta | the bronze table from Veleia | ok |
+| `rm-501` Trajan's Parthian campaign | a sestertius of Trajan crowning a king for the Parthians | shows `rm-504`'s crowning; the ARMENIA ET MESOPOTAMIA coin (RIC 642) would fit this card |
+| `rm-502` Arabia Petraea | a denarius of Trajan, ARAB ADQ | ok |
+| `rm-503` Hadrian | a marble bust in military dress | ok |
+| `rm-504` Parthamaspates | the REX PARTHIS DATVS sestertius reverse | ok, though worn |
+| `rm-505` Panhellenion | the Temple of Olympian Zeus, Athens | weak: the temple, not the league; an inscription of the Panhellenion would show the term |
+| `rm-506` Hadrian's Wall | the Vallum near Milecastle 42 | wrong: the earthwork behind the wall, not the wall |
+| `rm-507` Lambaesis | the headquarters forehall | ok |
+| `rm-508` Pantheon | the porch with Agrippa's inscription | ok |
+| `rm-509` Hadrian's Villa | the Canopus | ok |
+| `rm-510` Antinous | a marble head crowned with ivy | ok |
+| `rm-511` Bar Kokhba revolt | a rebel silver tetradrachm with the Temple façade | ok |
+| `rm-512` Aelia Capitolina | the Roman arch beneath the Damascus Gate | ok; the Commons file name carries an uploader's date |
+| `rm-513` Antoninus Pius | a marble portrait head | ok; the "Rome" locator is generic |
+| `rm-514` Antonine Wall | the ditch at Rough Castle | acceptable: part of the line |
+| `rm-515` Avidius Cassius | none | not re-checked: the card has no picture |
+| `rm-516` Lucius Verus | a marble bust in Venice | ok |
+| `rm-517` Roman–Parthian War of 161–166 | a sestertius of Verus crowning the Armenian king | acceptable: one episode of the war |
+| `rm-518` Antonine Plague | none | not re-checked: the card has no picture |
+| `rm-519` Marcomannic Wars | the Roman inscription on the castle rock at Trenčín | acceptable: one document for the war; the Carnuntum locator belongs to `rm-520` and `rm-576` as much |
+| `rm-520` Meditations | the title page of the first printed edition, 1558 | ok, though lettering is burned in by nature |
+| `rm-521` Column of Marcus Aurelius | the rain-miracle scene | acceptable: one scene; the glossary's whole-column photo would show the term |
+| `rm-522` Commodus | a marble bust | ok |
+| `rm-523` secutor | the Nennig mosaic, secutor and retiarius | ok; the "Rome" locator is generic and should go |
+| `rm-524` Marcia | none | not re-checked; the glossary's engraved cameo is of another woman (the Anagnia identification is untenable) |
+| `rm-525` Pax Romana | Nero's aureus with the temple of Janus shut | acceptable; the "Rome" locator is generic and should go |
+| `rm-526` Herodes Atticus | the Odeion at Athens | acceptable: his building; the glossary's portrait head would show the man |
+| `rm-527` Timgad | the so-called Arch of Trajan | acceptable: one monument for the city |
+| `rm-528` imperial cult | a sestertius with the Lugdunum altar | ok |
+| `rm-529` honestiores | a red-slip plate with a condemned man and a lion | weak: an indirect picture; its src shares a generic file key (`I.duplicate`) |
+| `rm-530` consilium principis | the Tabula Banasitana | ok |
+| `rm-531` procurator | the tombstone of Julius Alpinus Classicianus | ok; its src shares a generic file key with 19 cards (`I.duplicate`) |
+| `rm-532` curator rei publicae | the Roman theatre of Nicaea | wrong: Pliny's building complaints, not the office; the Nicaea locator is wrong for an office too |
+| `rm-533` Dio Chrysostom | a page of his speeches in a 14th-century manuscript | ok |
+| `rm-534` Monte Testaccio | the hill | ok |
+| `rm-535` Forma Urbis Romae | fragments showing the Basilica Ulpia, laid on a modern drawing | acceptable; the "Rome" locator should be the Templum Pacis wall |
+| `rm-536` Year of the Five Emperors | a denarius of Clodius Albinus as Caesar | acceptable: one claimant for the year |
+| `rm-537` Pertinax | a sestertius of 193 CE | ok |
+| `rm-538` Didius Julianus | a denarius of 193 CE | ok |
+| `rm-539` Septimius Severus | the Munich bust | ok; the "Rome" locator is generic |
+| `rm-540` Battle of Lugdunum | a denarius of Albinus from the Lugdunum mint | weak: a coin for a battle |
+| `rm-541` Legio II Parthica | the Porta Praetoria of the camp at Albano | ok |
+| `rm-542` Julia Domna | the Severan Tondo | acceptable: the whole family, Geta's face erased; a portrait of her alone would be better |
+| `rm-543` Eboracum | the Multangular Tower | ok |
+| `rm-544` Caracalla | the Naples bust | ok |
+| `rm-545` Antonine Constitution | Papyrus Gissensis 40 | ok |
+| `rm-546` Baths of Caracalla | the central block's ruins | ok; the locator's point is at the baths, its label the generic "Rome" |
+| `rm-547` Elagabalus | a portrait head in the Capitoline Museums | ok |
+| `rm-548` Severus Alexander | a bust in the Louvre | ok |
+| `rm-549` Julia Mamaea | a portrait head in the Louvre | ok |
+| `rm-550` Crisis of the Third Century | an antoninianus of Gallienus | acceptable: a coin for the age |
+| `rm-551` Maximinus Thrax | a bust in the Capitoline Museums | ok |
+| `rm-552` Philip the Arab | a bust in the Vatican Museums | ok |
+| `rm-553` Sasanian Empire | Flandin's drawing of Ardashir's victory relief at Firuzabad | weak: a drawing of one victory, not the empire; a photograph of the relief would do |
+| `rm-554` Shapur I | the equestrian relief at Naqsh-e Rajab | ok; a triumph relief would show the Roman clue |
+| `rm-555` Valerian | the Paris cameo of a Persian king seizing an emperor | ok |
+| `rm-556` Battle of Abritus | the ruins of the Roman town at Razgrad | acceptable; the battlefield's site is disputed, so the locator may go |
+| `rm-557` antoninianus | three antoniniani from Gordian III to Probus | acceptable: shows the debasement |
+| `rm-558` Aurelian's coinage reform | a reformed coin of Siscia with XX·I | ok |
+| `rm-559` Gallic Empire | an aureus of Tetricus | acceptable: a coin for the state; the hand-drawn region leaves out Spain and Raetia |
+| `rm-560` Postumus | a gold coin in Berlin | ok |
+| `rm-561` Palmyrene Empire | a coin of Alexandria naming Aurelian and Vaballathus | ok |
+| `rm-562` Zenobia | an antoninianus of Antioch | ok |
+| `rm-563` Aurelian | a coin with Sol | ok; its src shares a generic file key (`I.duplicate`) |
+| `rm-564` Aurelian Walls | the Porta San Sebastiano | acceptable: one gate; the glossary's wall and tower show more; the "Rome" label on the locator should name the gate |
+| `rm-565` Probus | a radiate coin in Berlin | ok |
+| `rm-566` Diocletian | an aureus with Jupiter | ok |
+| `rm-567` Tetrarchy | an argenteus of Maximian with the four rulers | ok |
+| `rm-568` Dominate | the Missorium of Theodosius (a replica) | weak: a later emperor's ceremonial |
+| `rm-569` Laterculus Veronensis | Kiepert's 1892 map of the later dioceses | wrong: the later system, with burned-in labels |
+| `rm-570` Roman diocese | the insignia of the vicar of Spain in the Notitia Dignitatum | ok |
+| `rm-571` capitatio-iugatio | none | not re-checked: no picture depicts a tax assessment |
+| `rm-572` Edict on Maximum Prices | the copy on the round building at Aizanoi | ok |
+| `rm-573` Diocletianic Persecution | Anthimus of Nicomedia in the Menologion of Basil II | acceptable: a 10th-century miniature |
+| `rm-574` Galerius | the porphyry head at Zaječar | ok; the Nicomedia locator is generic for him |
+| `rm-575` Diocletian's Palace | the palace and old Split from the air | ok |
+| `rm-576` Conference of Carnuntum | the emperors' Mithras altar | ok |
+| `rm-577` Constantine the Great | the York head | ok |
+| `rm-578` Battle of the Milvian Bridge | Giulio Romano's Vatican fresco | acceptable: a Renaissance painting where no ancient image exists |
+| `rm-579` labarum | a follis of Constantinople with the labarum and serpent | ok |
+| `rm-580` Edict of Milan | the letter in Christopherson's Latin Eusebius of 1570 | weak: the card no longer makes the 1570 claim; a Milan plaque would suit |
+| `rm-581` Licinius | none | not re-checked: the card has no picture |
+| `rm-582` Battle of Chrysopolis | none | not re-checked: the card has no picture |
+| `rm-583` First Council of Nicaea | none | not re-checked: the card has no picture |
+| `rm-584` Nicene Creed | none | not re-checked: the card has no picture |
+| `rm-585` Arianism | none | not re-checked: the card has no picture |
+| `rm-586` Constantinople | none | not re-checked: the card has no picture; the glossary's Column of Constantine would do |
+| `rm-587` solidus | none | not re-checked: the card has no picture (the plan suggests a Met CC0 solidus) |
+| `rm-588` magister militum | none | not re-checked: the card has no picture |
+| `rm-589` comitatenses | none | not re-checked: the card has no picture |
+| `rm-590` magister officiorum | none | not re-checked: the card has no picture |
+| `rm-591` colonate | none | not re-checked: the card has no picture |
+| `rm-592` Lateran Basilica | none | not re-checked: the card has no picture |
+| `rm-593` Old St Peter's Basilica | none | not re-checked: the card has no picture |
+| `rm-594` Arch of Constantine | none | not re-checked: the card has no picture |
+| `rm-595` Constantine II | none | not re-checked: the card has no picture; the glossary's statue would do |
+| `rm-596` Constantius II | none | not re-checked: the card has no picture; the glossary's bust would do; the Antioch locator is generic |
+| `rm-597` Julian the Apostate | none | not re-checked: the card has no picture |
+| `rm-598` School Edict | none | not re-checked: the card has no picture |
+| `rm-599` Julian's Persian expedition | none | not re-checked: the card has no picture |
+| `rm-600` Valentinian I | none | not re-checked: the card has no picture; the Naissus locator is generic (Brigetio, where he died, or Nicaea) |
+| `rm-701` comitia tributa | none | not re-checked: the card has no picture; the Longinus voting denarius (RRC 413/1) or the Saepta site would do |
+| `rm-702` leges tabellariae | none | not re-checked: the card has no picture; the Longinus voting denarius (RRC 413/1) would do |
+| `rm-703` Commentariolum Petitionis | none | not re-checked: the card has no picture; a manuscript page would do |
+| `rm-704` ambitus | none | not re-checked: the card has no picture; a coin with a voting scene would do |
+| `rm-705` curule chair | none | not re-checked: the card has no picture; the X-legged chair on a relief or on the Crassipes denarius would do |
+| `rm-706` suffect consul | none | not re-checked: the card has no picture; a Fasti fragment listing a year's later consuls would do |
+| `rm-707` praetor | none | not re-checked: the card has no picture |
+| `rm-708` aedile | none | not re-checked: the card has no picture |
+| `rm-709` quaestor | none | not re-checked: the card has no picture; a coin naming a quaestor would do |
+| `rm-710` Roman censor | none | not re-checked: the card has no picture; the census relief of the so-called Altar of Domitius Ahenobarbus would do |
+| `rm-711` promagistrate | none | not re-checked: the card has no picture; a coin or inscription reading PRO COS would do |
+| `rm-712` auctoritas | none | not re-checked: the card has no picture; the Res Gestae at Ankara would do |
+| `rm-713` dignitas | none | not re-checked: the card has no picture |
+| `rm-714` clientela | none | not re-checked: the card has no picture; a freedmen's relief set up to their patron would do |
+| `rm-715` novus homo | none | not re-checked: the card has no picture |
+| `rm-716` Roman citizenship | none | not re-checked: the card has no picture; the glossary keeps its papyrus |
+| `rm-717` provocatio | none | not re-checked: the card has no picture; the PROVOCO denarius (RRC 301/1) would do |
+| `rm-718` lex Plautia Papiria | none | not re-checked: the card has no picture |
+| `rm-719` peregrinus | none | not re-checked: the card has no picture; a provincial tombstone with a single name and patronymic would do |
+| `rm-720` Roman law | none | not re-checked: the card has no picture; the glossary's Littera Florentina is fine |
+| `rm-721` ius civile | none | not re-checked: the card has no picture |
+| `rm-722` ius gentium | none | not re-checked: the card has no picture |
+| `rm-723` edictum perpetuum | none | not re-checked: the card has no picture |
+| `rm-724` formulary procedure | none | not re-checked: the card has no picture; a leaf of the Verona Gaius would do |
+| `rm-725` ius respondendi | none | not re-checked: the card has no picture |
+| `rm-726` Institutes of Gaius | none | not re-checked: the card has no picture; a leaf of the Verona palimpsest would do |
+| `rm-727` Ulpian | none | not re-checked: the card has no picture; the glossary's Brussels statue is a modern imagining |
+| `rm-728` Papinian | none | not re-checked: the card has no picture; the glossary's statue in Rome is modern |
+| `rm-729` Digest | none | not re-checked: the card has no picture; an opening of the Littera Florentina would do |
+| `rm-730` Codex Justinianus | none | not re-checked: the card has no picture |
+| `rm-731` mancipatio | none | not re-checked: the card has no picture; a Roman bronze balance would do |
+| `rm-732` stipulatio | none | not re-checked: the card has no picture; a Murecine wax tablet would do |
+| `rm-733` testamentum | none | not re-checked: the card has no picture; a will on wax tablets or papyrus would do |
+| `rm-734` lex Cornelia de sicariis et veneficis | none | not re-checked: the card has no picture |
+| `rm-735` quaestio perpetua | none | not re-checked: the card has no picture; the Cassius Longinus voting denarius would do |
+| `rm-736` poena cullei | none | not re-checked: the card has no picture; a later woodcut only if labelled as later |
+| `rm-737` crucifixion | none | not re-checked: the card has no picture; the nailed heel bone would do |
+| `rm-738` rescript | none | not re-checked: the card has no picture; the Skaptopara inscription would do |
+| `rm-739` appellatio | none | not re-checked: the card has no picture |
+| `rm-740` proconsul | none | not re-checked: the card has no picture; a PRO COS inscription would do |
+| `rm-741` legatus | none | not re-checked: the card has no picture; an inscription naming a legate would do |
+| `rm-742` portorium | none | not re-checked: the card has no picture; the customs law of Asia at Selçuk would do |
+| `rm-743` tributum | none | not re-checked: the card has no picture; the census relief would do |
+| `rm-744` Census of Quirinius | none | not re-checked: the card has no picture; the Lapis Venetus would do |
+| `rm-745` aerarium | none | not re-checked: the card has no picture; the Temple of Saturn's columns would do |
+| `rm-746` patrimonium | none | not re-checked: the card has no picture |
+| `rm-747` sestertius | none | not re-checked: the card has no picture; an Augustan brass sestertius would do |
+| `rm-748` denarius | none | not re-checked: the card has no picture; an early Roma and Dioscuri denarius would do |
+| `rm-749` vectigal | none | not re-checked: the card has no picture |
+| `rm-750` lex Julia de repetundis | none | not re-checked: the card has no picture |
+| `rm-751` senatorial province | none | not re-checked: the card has no picture; a map of the people's and Caesar's provinces would do |
+| `rm-752` limes | none | not re-checked: the card has no picture; a reconstructed frontier road with tower and palisade would do |
+| `rm-753` Lower Germanic Limes | none | not re-checked: the card has no picture |
+| `rm-754` Danubian Limes | none | not re-checked: the card has no picture; the Heidentor would do |
+| `rm-755` Germania Superior | none | not re-checked: the card has no picture; the Drususstein at Mainz would do |
+| `rm-756` Agri Decumates | none | not re-checked: the card has no picture |
+| `rm-757` Roman Britain | none | not re-checked: the card has no picture; a town wall would do |
+| `rm-758` Londinium | none | not re-checked: the card has no picture; the Tower Hill wall would do |
+| `rm-759` Gallia Narbonensis | none | not re-checked: the card has no picture; the via Domitia at Narbonne would do |
+| `rm-760` Lugdunum | none | not re-checked: the card has no picture; the Fourvière theatre would do |
+| `rm-761` Hispania | none | not re-checked: the card has no picture; the theatre at Mérida would do |
+| `rm-762` Africa Proconsularis | none | not re-checked: the card has no picture; Dougga would do |
+| `rm-763` Carthage | none | not re-checked: the card has no picture; the Antonine Baths would do |
+| `rm-764` Leptis Magna | none | not re-checked: the card has no picture; the Severan arch would do |
+| `rm-765` Roman Egypt | none | not re-checked: the card has no picture; an Oxyrhynchus papyrus would do |
+| `rm-766` Alexandria | none | not re-checked: the card has no picture; the Kom el-Dikka theatre would do |
+| `rm-767` cura annonae | none | not re-checked: the card has no picture; an ANNONA AVGVSTA sestertius would do |
+| `rm-768` Roman Syria | none | not re-checked: the card has no picture |
+| `rm-769` Palmyra | none | not re-checked: the card has no picture; the tariff stone would do |
+| `rm-770` Judaea | none | not re-checked: the card has no picture; the Pilate stone would do |
+| `rm-771` Herod the Great | none | not re-checked: the card has no picture; Herodium or Caesarea's harbour would do |
+| `rm-772` Roman–Parthian Wars | none | not re-checked: the card has no picture; the Prima Porta breastplate would do |
+| `rm-773` Parthian Empire | none | not re-checked: the card has no picture; a Parthian drachm would do |
+| `rm-774` Bithynia and Pontus | none | not re-checked: the card has no picture; Nicaea's walls would do |
+| `rm-775` Roman Achaea | none | not re-checked: the card has no picture; the Roman forum of Corinth would do |
+| `rm-776` Pannonia | none | not re-checked: the card has no picture; Carnuntum's Heidentor would do |
+| `rm-777` Roman Dacia | none | not re-checked: the card has no picture; the forum of Sarmizegetusa would do |
+| `rm-778` lex Hieronica | none | not re-checked: the card has no picture |
+| `rm-779` concilium provinciae | none | not re-checked: the card has no picture |
+| `rm-780` ius Italicum | none | not re-checked: the card has no picture; a Severan coin of Tyre would do |
+| `rm-781` Calleva Atrebatum | none | not re-checked: the card has no picture; the town wall would do |
+| `rm-782` Romanisation | none | not re-checked: the card has no picture |
+| `rm-783` Tacfarinas | none | not re-checked: the card has no picture; the glossary's "Mausoleum of Tacfarinas" is so named only by tradition |
+| `rm-784` Muziris | none | not re-checked: the card has no picture; Pattanam's trenches or amphora sherds would do |
+| `rm-785` Seres | none | not re-checked: the card has no picture; Han silk found in the Roman world would do |
+| `rm-786` capitis deminutio | none | not re-checked: the card has no picture |
+| `rm-787` familia | none | not re-checked: the card has no picture; a family funerary relief would do |
+| `rm-788` pater familias | none | not re-checked: the card has no picture |
+| `rm-789` patria potestas | none | not re-checked: the card has no picture |
+| `rm-790` matrimonium | none | not re-checked: the card has no picture; a sarcophagus relief of the joined right hands would do |
+| `rm-791` conventio in manum | none | not re-checked: the card has no picture; a marriage relief would do |
+| `rm-792` res uxoria | none | not re-checked: the card has no picture |
+| `rm-793` divortium | none | not re-checked: the card has no picture |
+| `rm-794` matrona | none | not re-checked: the card has no picture; a statue of a woman in the stola would do |
+| `rm-795` tutela mulierum | none | not re-checked: the card has no picture |
+| `rm-796` bulla | none | not re-checked: the card has no picture; a gold bulla or a boy's bust wearing one would do |
+| `rm-797` toga virilis | none | not re-checked: the card has no picture; a togate youth would do |
+| `rm-798` adrogatio | none | not re-checked: the card has no picture |
+| `rm-799` ludi magister | none | not re-checked: the card has no picture; the Neumagen school relief would do |
+| `rm-800` grammaticus | none | not re-checked: the card has no picture |
+| `rm-801` declamation | none | not re-checked: the card has no picture; a relief of a teacher with pupils would do |
+| `rm-802` servus | none | not re-checked: the card has no picture |
+| `rm-803` sub corona | none | not re-checked: the card has no picture; a relief of chained captives would do |
+| `rm-804` catasta | none | not re-checked: the card has no picture; the Capua slave-dealer's relief would do |
+| `rm-805` verna | none | not re-checked: the card has no picture |
+| `rm-806` ergastulum | none | not re-checked: the card has no picture |
+| `rm-807` manumission | none | not re-checked: the card has no picture; a manumission relief (the Mariemont relief) would do |
+| `rm-808` libertus | none | not re-checked: the card has no picture; a freedman's funerary relief would do |
+| `rm-809` senatus consultum Silanianum | none | not re-checked: the card has no picture |
+| `rm-810` ordo decurionum | none | not re-checked: the card has no picture; the Canusium album would do |
+| `rm-811` prefect of Egypt | none | not re-checked: the card has no picture; the Philae stele of Gallus would do |
+| `rm-812` plebs urbana | none | not re-checked: the card has no picture |
+| `rm-813` collegium | none | not re-checked: the card has no picture; the Lanuvium inscription would do |
+| `rm-814` salutatio | none | not re-checked: the card has no picture |
+| `rm-815` frumentatio | none | not re-checked: the card has no picture; a coin showing the grain dole would do |
+| `rm-816` puticuli | none | not re-checked: the card has no picture |
+| `rm-817` tunica | none | not re-checked: the card has no picture; a surviving Roman tunic would do |
+| `rm-818` toga | none | not re-checked: the card has no picture; a togate statue would do |
+| `rm-819` garum | none | not re-checked: the card has no picture; Scaurus's garum-jar mosaic would do |
+| `rm-820` convivium | none | not re-checked: the card has no picture; a banquet fresco would do |
+| `rm-821` medicus | none | not re-checked: the card has no picture; a relief of a doctor's instruments would do |
+| `rm-822` Galen | none | not re-checked: the card has no picture (any portrait is imagined) |
+| `rm-823` Ulpian's life table | none | not re-checked: the card has no picture |
+| `rm-824` imagines maiorum | none | not re-checked: the card has no picture; the Barberini togatus with his ancestors' busts would do |
+| `rm-825` columbarium | none | not re-checked: the card has no picture; a photograph of a columbarium's niched walls would do |
+| `rm-826` Campus Martius | none | not re-checked: the card has no picture; a model or plan of the Campus would do |
+| `rm-827` Regionary Catalogues | none | not re-checked: the card has no picture |
+| `rm-828` fourteen regions | none | not re-checked: the card has no picture; a map of the regions would do |
+| `rm-829` insula | none | not re-checked: the card has no picture; the House of Diana at Ostia would do |
+| `rm-830` domus | none | not re-checked: the card has no picture; the House of the Faun at Pompeii would do |
+| `rm-831` atrium | none | not re-checked: the card has no picture; the atrium of the House of the Menander would do |
+| `rm-832` Roman villa | none | not re-checked: the card has no picture |
+| `rm-833` hortus | none | not re-checked: the card has no picture; the garden fresco from Livia's villa would do |
+| `rm-834` Tabula Heracleensis | none | not re-checked: the card has no picture; the bronze itself would do |
+| `rm-835` Marcus Egnatius Rufus | none | not re-checked: the card has no picture |
+| `rm-836` curatores alvei Tiberis | none | not re-checked: the card has no picture; one of the curators' boundary stones would do |
+| `rm-837` Cloacina | none | not re-checked: the card has no picture; a denarius of Mussidius Longus would do |
+| `rm-838` forica | none | not re-checked: the card has no picture; the latrine at Ostia would do |
+| `rm-839` castellum aquae | none | not re-checked: the card has no picture; the castellum at Pompeii would do |
+| `rm-840` hora | none | not re-checked: the card has no picture; a Roman sundial would do |
+| `rm-841` Horologium Augusti | none | not re-checked: the card has no picture; the obelisk at Montecitorio would do |
+| `rm-842` macellum | none | not re-checked: the card has no picture; the macellum at Pozzuoli would do |
+| `rm-843` taberna | none | not re-checked: the card has no picture; a shop front at Ostia or Herculaneum would do |
+| `rm-844` fullonica | none | not re-checked: the card has no picture; the Fullonica of Stephanus would do |
+| `rm-845` lex Claudia | none | not re-checked: the card has no picture |
+| `rm-846` navicularius | none | not re-checked: the card has no picture; a shippers' mosaic from the Square of the Corporations would do |
+| `rm-847` Ostia | none | not re-checked: the card has no picture |
+| `rm-848` Portus | none | not re-checked: the card has no picture; Trajan's hexagonal basin would do |
+| `rm-849` amphora | none | not re-checked: the card has no picture; its glossary term's picture is a Greek Panathenaic prize amphora with a description naming the museum and licence, worth replacing |
+| `rm-850` terra sigillata | none | not re-checked: the card has no picture; an Arretine bowl would do |
+| `rm-851` glassblowing | none | not re-checked: the card has no picture; a free-blown Roman glass flask would do |
+| `rm-852` as | none | not re-checked: the card has no picture; a Republican bronze as (Janus and prow) would do |
+| `rm-853` argentarius | none | not re-checked: the card has no picture |
+| `rm-854` Roman cursive | none | not re-checked: the card has no picture; a cursive papyrus or tablet would do |
+| `rm-855` programma | none | not re-checked: the card has no picture; a painted electoral notice at Pompeii would do |
+| `rm-856` wax tablet | none | not re-checked: the card has no picture; a tablet with stylus would do |
+| `rm-857` itinerarium | none | not re-checked: the card has no picture; a section of the Peutinger map would do |
+| `rm-858` cursus publicus | none | not re-checked: the card has no picture |
+| `rm-859` popina | none | not re-checked: the card has no picture; a Pompeian counter with set-in jars would do |
+| `rm-860` De agri cultura | none | not re-checked: the card has no picture |
+| `rm-861` villa rustica | none | not re-checked: the card has no picture; the Settefinestre or Boscoreale farm buildings would do |
+| `rm-862` Falernian wine | none | not re-checked: the card has no picture |
+| `rm-863` trapetum | none | not re-checked: the card has no picture; a stone trapetum at Pompeii or Stabiae would do |
+| `rm-864` Las Médulas | none | not re-checked: the card has no picture; the red pinnacles would do |
+| `rm-865` tegula | none | not re-checked: the card has no picture; a tegula-and-imbrex roof would do |
+| `rm-866` lex Roscia theatralis | none | not re-checked: the card has no picture |
+| `rm-867` ludi Romani | none | not re-checked: the card has no picture |
+| `rm-868` gladiator | none | not re-checked: the card has no picture; the Zliten or Nennig gladiator mosaic would do |
+| `rm-869` Ludus Magnus | none | not re-checked: the card has no picture; the excavated cells by the Colosseum would do |
+| `rm-870` retiarius | none | not re-checked: the card has no picture; a mosaic of a retiarius would do |
+| `rm-871` munus | none | not re-checked: the card has no picture; a gladiator relief from a tomb would do |
+| `rm-872` amphitheatre | none | not re-checked: the card has no picture; the amphitheatre at Pompeii would do |
+| `rm-873` venatio | none | not re-checked: the card has no picture; a venatio mosaic would do |
+| `rm-874` damnatio ad bestias | none | not re-checked: the card has no picture; the Zliten mosaic's scene would do |
+| `rm-875` naumachia | none | not re-checked: the card has no picture |
+| `rm-876` chariot racing | none | not re-checked: the card has no picture; a circus mosaic would do |
+| `rm-877` Circus of Maxentius | none | not re-checked: the card has no picture; the ruins on the Via Appia would do |
+| `rm-878` circus factions | none | not re-checked: the card has no picture; a mosaic of the four colours' drivers would do |
+| `rm-879` Gaius Appuleius Diocles | none | not re-checked: the card has no picture |
+| `rm-880` Theatre of Pompey | none | not re-checked: the card has no picture; a plan or model of the theatre would do |
+| `rm-881` pantomimus | none | not re-checked: the card has no picture; a relief of a pantomime with masks would do |
+| `rm-882` Decimus Laberius | none | not re-checked: the card has no picture |
+| `rm-883` thermae | none | not re-checked: the card has no picture; the Baths of Caracalla or a caldarium would do |
+| `rm-884` Baths of Diocletian | none | not re-checked: the card has no picture; Santa Maria degli Angeli's hall would do |
+| `rm-885` ludus duodecim scriptorum | none | not re-checked: the card has no picture; an inscribed gaming board would do |
+| `rm-886` palaestra | none | not re-checked: the card has no picture; the Large Palaestra at Pompeii would do |
+| `rm-887` Fasti Praenestini | none | not re-checked: the card has no picture; the surviving fragments would do |
+| `rm-888` panem et circenses | none | not re-checked: the card has no picture |
+| `rm-889` pulvinar | none | not re-checked: the card has no picture |
+| `rm-890` Epistulae Morales ad Lucilium | none | not re-checked: the card has no picture; a manuscript page of the letters would do |
+| `rm-891` religio | none | not re-checked: the card has no picture |
+| `rm-892` pax deorum | none | not re-checked: the card has no picture |
+| `rm-893` suovetaurilia | none | not re-checked: the card has no picture; the Louvre census relief would do |
+| `rm-894` Temple of Castor and Pollux | none | not re-checked: the card has no picture; the three standing columns would do |
+| `rm-895` quindecimviri sacris faciundis | none | not re-checked: the card has no picture; a coin with Apollo's tripod would do |
+| `rm-896` pontifex maximus | none | not re-checked: the card has no picture; the Via Labicana Augustus (its glossary's picture) would do |
+| `rm-897` College of Pontiffs | none | not re-checked: the card has no picture |
+| `rm-898` augur | none | not re-checked: the card has no picture; a coin with the lituus would do |
+| `rm-899` auspices | none | not re-checked: the card has no picture; its glossary term's picture (an engraving of Numa's augury) has no licence and is wrong |
+| `rm-900` Spurinna | none | not re-checked: the card has no picture |
+| `rm-901` Vestal Virgin | none | not re-checked: the card has no picture; its glossary's photo of the Atrium Vestae would do |
+| `rm-902` flamen | none | not re-checked: the card has no picture; a flamen's apex on the Ara Pacis procession would do |
+| `rm-903` Arval Brethren | none | not re-checked: the card has no picture |
+| `rm-904` Jupiter | none | not re-checked: the card has no picture |
+| `rm-905` Juno | none | not re-checked: the card has no picture |
+| `rm-906` Minerva | none | not re-checked: the card has no picture |
+| `rm-907` Capitoline Triad | none | not re-checked: the card has no picture |
+| `rm-908` Mars | none | not re-checked: the card has no picture |
+| `rm-909` Venus | none | not re-checked: the card has no picture |
+| `rm-910` Vesta | none | not re-checked: the card has no picture; the round temple in the Forum would do |
+| `rm-911` Janus | none | not re-checked: the card has no picture; a coin with the two-faced head would do |
+| `rm-912` Temple of Saturn | none | not re-checked: the card has no picture; the eight standing columns would do |
+| `rm-913` Lares | none | not re-checked: the card has no picture; a bronze dancing Lar would do |
+| `rm-914` Genius | none | not re-checked: the card has no picture |
+| `rm-915` lararium | none | not re-checked: the card has no picture; a painted Pompeian lararium would do |
+| `rm-916` feriae | none | not re-checked: the card has no picture |
+| `rm-917` Saturnalia | none | not re-checked: the card has no picture |
+| `rm-918` Lupercalia | none | not re-checked: the card has no picture |
+| `rm-919` Parentalia | none | not re-checked: the card has no picture |
+| `rm-920` prodigium | none | not re-checked: the card has no picture |
+| `rm-921` Tiber Island | none | not re-checked: the card has no picture; the travertine ship's prow would do |
+| `rm-922` Magna Mater | none | not re-checked: the card has no picture |
+| `rm-923` Iseum Campense | none | not re-checked: the card has no picture; the Nile statue or an obelisk from the precinct would do |
+| `rm-924` Mithraism | none | not re-checked: the card has no picture; a tauroctony relief would do |
+| `rm-925` Augustales | none | not re-checked: the card has no picture |
+| `rm-926` consecratio | none | not re-checked: the card has no picture; a CONSECRATIO coin would do |
+| `rm-927` God-fearers | none | not re-checked: the card has no picture; the Aphrodisias donor list would do |
+| `rm-928` Dura-Europos church | none | not re-checked: the card has no picture; the baptistery's paintings at Yale would do |
+| `rm-929` Decian persecution | none | not re-checked: the card has no picture; a libellus papyrus would do |
+| `rm-930` superstitio | none | not re-checked: the card has no picture |
+| `rm-931` Golden Age of Latin literature | none | not re-checked: the card has no picture |
+| `rm-932` Old Latin | none | not re-checked: the card has no picture; the Scipio epitaph or the Praeneste brooch would do |
+| `rm-933` Livius Andronicus | an imagined engraving | not re-checked: an invented likeness |
+| `rm-934` Ennius | an imagined engraving | not re-checked: an invented likeness |
+| `rm-935` fabula palliata | none | not re-checked: the card has no picture; a comic mask or a Terence manuscript scene would do |
+| `rm-936` Plautus | none | not re-checked: the card has no picture; the glossary's engraving is an imagined likeness |
+| `rm-937` Terence | none | not re-checked: the card has no picture; the glossary's manuscript portrait would do |
+| `rm-938` satura | none | not re-checked: the card has no picture |
+| `rm-939` Gaius Lucilius | none | not re-checked: the card has no picture |
+| `rm-940` Quintus Fabius Pictor | none | not re-checked: the card has no picture |
+| `rm-941` Philippicae | none | not re-checked: the card has no picture |
+| `rm-942` Epistulae ad Atticum | none | not re-checked: the card has no picture |
+| `rm-943` De officiis | none | not re-checked: the card has no picture; a page of the 1465 Mainz printing would do |
+| `rm-944` Rhetorica ad Herennium | none | not re-checked: the card has no picture |
+| `rm-945` De rerum natura | none | not re-checked: the card has no picture |
+| `rm-946` Catullus | none | not re-checked: the card has no picture; the glossary's Sirmione bust is a modern likeness |
+| `rm-947` neoterics | none | not re-checked: the card has no picture |
+| `rm-948` Sallust | none | not re-checked: the card has no picture; the glossary's engraving is an imagined likeness |
+| `rm-949` Virgil | none | not re-checked: the card has no picture; the glossary's Posillipo bust is a modern likeness |
+| `rm-950` Aeneid | none | not re-checked: the card has no picture; the Vergilius Vaticanus or the Virgil mosaic from Sousse would do |
+| `rm-951` Georgics | none | not re-checked: the card has no picture |
+| `rm-952` Horace | none | not re-checked: the card has no picture; the glossary's engraving has Latin text below it and wants replacing |
+| `rm-953` Ovid | none | not re-checked: the card has no picture; the glossary's bust is only assumed to be Ovid |
+| `rm-954` Metamorphoses | none | not re-checked: the card has no picture |
+| `rm-955` Tristia | none | not re-checked: the card has no picture |
+| `rm-956` Livy | none | not re-checked: the card has no picture |
+| `rm-957` Propertius | none | not re-checked: the card has no picture; the glossary's engraving is an imagined likeness |
+| `rm-958` Cornelius Gallus | none | not re-checked: the card has no picture; the glossary's Cleveland head is only perhaps Gallus; the Philae stele would do |
+| `rm-959` Seneca the Younger | none | not re-checked: the card has no picture |
+| `rm-960` Musonius Rufus | none | not re-checked: the card has no picture |
+| `rm-961` Pharsalia | none | not re-checked: the card has no picture |
+| `rm-962` Satyricon | none | not re-checked: the card has no picture |
+| `rm-963` Martial | none | not re-checked: the card has no picture; the glossary's gem engraving is an imagined likeness |
+| `rm-964` Juvenal | none | not re-checked: the card has no picture; the glossary's 1837 engraving is fictitious (its caption says so) |
+| `rm-965` Institutio Oratoria | none | not re-checked: the card has no picture |
+| `rm-966` Tacitus | none | not re-checked: the card has no picture; the glossary's engraving has his name printed under it |
+| `rm-967` Lives of the Caesars | none | not re-checked: the card has no picture |
+| `rm-968` Golden Ass | none | not re-checked: the card has no picture |
+| `rm-969` Ammianus Marcellinus | none | not re-checked: the card has no picture |
+| `rm-970` Poggio Bracciolini | none | not re-checked: the card has no picture; the glossary's portrait engraving would do |
+| `rm-971` Tomb of Eurysaces the Baker | none | not re-checked: the card has no picture; the tomb's bread frieze would do |
+| `rm-972` Capitoline Brutus | none | not re-checked: the card has no picture |
+| `rm-973` verism | none | not re-checked: the card has no picture; the Barberini togatus would do |
+| `rm-974` Cancelleria Reliefs | none | not re-checked: the card has no picture |
+| `rm-975` Farnese Hercules | none | not re-checked: the card has no picture |
+| `rm-976` House of the Vettii | none | not re-checked: the card has no picture; the cupid frieze would do |
+| `rm-977` Pompeian styles | none | not re-checked: the card has no picture; a Second Style wall would do |
+| `rm-978` Villa Romana del Casale | none | not re-checked: the card has no picture |
+| `rm-979` Maison Carrée | none | not re-checked: the card has no picture |
+| `rm-980` opus caementicium | none | not re-checked: the card has no picture; a wall core with its facing gone would do |
+| `rm-981` voussoir | none | not re-checked: the card has no picture; the Cloaca Maxima's outlet arch would do |
+| `rm-982` barrel vault | none | not re-checked: the card has no picture |
+| `rm-983` Composite order | none | not re-checked: the card has no picture; a capital of the Arch of Titus would do |
+| `rm-984` Basilica Aemilia | none | not re-checked: the card has no picture |
+| `rm-985` forum | none | not re-checked: the card has no picture; the forum at Pompeii with Vesuvius behind would do |
+| `rm-986` Arch of Septimius Severus | none | not re-checked: the card has no picture |
+| `rm-987` Column of Antoninus Pius | none | not re-checked: the card has no picture; the apotheosis relief on the base would do |
+| `rm-988` Aqua Marcia | none | not re-checked: the card has no picture |
+| `rm-989` Pont du Gard | none | not re-checked: the card has no picture |
+| `rm-990` Frontinus | none | not re-checked: the card has no picture; the glossary's 1788 portrait is an imagined likeness |
+| `rm-991` Milliarium Aureum | none | not re-checked: the card has no picture; the marble base by the Rostra would do |
+| `rm-992` Via Domitiana | none | not re-checked: the card has no picture; the Arco Felice would do |
+| `rm-993` Pons Fabricius | none | not re-checked: the card has no picture |
+| `rm-994` centuriation | none | not re-checked: the card has no picture; an aerial view of a surviving grid would do |
+| `rm-995` groma | none | not re-checked: the card has no picture; the Ivrea tombstone relief would do |
+| `rm-996` Vitruvius | none | not re-checked: the card has no picture; the glossary's bust is an imaginary 19th-century portrait |
+| `rm-997` fabri tignarii | none | not re-checked: the card has no picture; the guild hall at Ostia would do |
+| `rm-998` Barbegal mills | none | not re-checked: the card has no picture |
+| `rm-999` Portus Julius | none | not re-checked: the card has no picture |
+| `rm-1000` Four Books of Architecture | none | not re-checked: the card has no picture; a plate of the 1570 edition would do |
 
 ## Glossary candidates
 
@@ -2023,3 +2523,1051 @@ Overlap notes for the owner (nothing was edited): `wh-362` states Alföldy's rec
 ### Locators (2026-10-30)
 
 None was added or moved this hundred: every place, site, building and battle in `rm-401`–`rm-500` already had one (Kalkriese, Camulodunum, Bedriacum, Cremona, Masada, Jerusalem, Pompeii, Herculaneum, Inchtuthil, the Colosseum, the Ara Pacis, the Mausoleum, Capreae among them), so `migrate-places.js` was not run. `rm-485` Mons Graupius and `rm-445` Rhandeia get none (the sites are unknown). For a later pass: `rm-403`'s point is the modern museum, not the ancient site under Palazzo Fiano; `rm-424`'s Gemonian Stairs and `rm-428`'s Circus Maximus belong to other stories; the generic "Rome" points on `rm-481`, `rm-482`, `rm-488` and `rm-490` – `rm-494` mark nothing the cards are about. Still without one: `rm-195`, `rm-263`, `rm-303`, `rm-324`, `rm-360`, `rm-366`.
+
+### B51 — `rm-501`–`rm-510`, The high empire: Trajan's East to Antinous (2026-10-30)
+
+Applied after B52, with the parallel curl over the drafts' 74 URLs in place of `batch.sh`'s check (no failure). Every draft compared with its card after `batch.sh`: no mismatch. Checks: `rm-audit.js --range=rm-501:rm-510` reads clean on six cards; the rest carry `S.chip?` (Kouremenos's English BMCR review of a German-titled book, on `rm-503`, `rm-508` and `rm-510`: the known false positive) and `W.not-why` (advisory, two cards). No `timeline` moved. `check-questions`, `check-cards`, `check-docs`, `split-cards --check` and `test-card-plans` pass; `check-citations --card` 0 mismatched on every card. **The old date lines carried places ("at Baiae", "Antinoöpolis"), another man's reign for a building ("Rebuilt under Hadrian, 117 – 138 CE" on the Pantheon; "Built c. 118 – 138 CE", Hadrian's death, on the Villa), the Islamic conquest for a province ("Roman rule ends 636 CE") and the Loeb translator's margin years read as Dio's (`rm-501`).**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-501` Trajan's Parthian campaign | 6 | 6 → 7 | **The rows rested on Cary's margin dates; now begun 114 CE and Ctesiphon 116 CE (Parfyonov), the revolts 116 – 117 CE**; the India wish is Dio's, as epitomised; Assyria is Eutropius's, set against the coin naming only Armenia and Mesopotamia; Hadrian's withdrawal forced (Isaac) or chosen (Potter). |
+| `rm-502` Arabia Petraea | 6 | 6 → 8 | The 636 CE row goes; **annexed 106 CE with one line of Dio and one of Ammianus, the ARAB ADQ coin from OCRE, the Via Nova Traiana milestones 111 – 114 CE**; Bostra as capital is one modern account's. |
+| `rm-503` Hadrian | 8 | 8 → 8 | **Born at Rome (the Historia Augusta) or Italica (Dio's tradition)**, the day the Loeb editor's conversion; the Plotina letters Dio's father's story; three new questions (the travels, the beard and the poem to his soul, the archonship and "Greekling") off the siblings' clues. |
+| `rm-504` Parthamaspates | 5 | 6 → 6 | **"Expelled 117" and "Given a realm 117" had no source: crowned 116 CE only**; the realm Osroene (Magie, Livius) or Armenia (Rawlinson, who thought the coin evidence weak); the Historia Augusta's "Parthamasiris" flagged. |
+| `rm-505` Panhellenion | 5 | 6 → 7 | **"Games recorded c. 250 CE" had no source and goes; founded 131 – 132 CE from the Olympieion's year**; membership by proven descent attributed; the Cyrene letter hedged. |
+| `rm-506` Hadrian's Wall | 9 | 5 → 9 | **Begun c. 122 CE as the broadly accepted inference, with one study arguing earlier; the Historia Augusta's 80 miles replace an unattributed 117 km**; the 403 – 406 coins row had no source (now the withdrawal c. 407 – 411 CE, from a review of Breeze); RIB 1666 and 1935 name Platorius Nepos. |
+| `rm-507` Lambaesis | 5 | 5 → 6 | **Hadrian's review 1 July 128 CE from Henderson (Dessau's note says "about 129")**; the legion's arrival c. 125 CE and its disbandment and return 238 – 253 CE; "capital of Numidia" rested on an article that would not open and goes. |
+| `rm-508` Pantheon | 8 | 10 → 9 | **Rebuilt 118 – 125 CE (Livius) replaces Hadrian's reign; a late-Trajanic start is attributed**; Dio's guess at the name and the Historia Augusta's restorations are theirs; made a church 609 CE (the Liber Pontificalis names Boniface IV and Phocas); the dome a survey range. |
+| `rm-509` Hadrian's Villa | 7 | 7 → 7 | **Begun 118 CE (the brick stamps); 138 was Hadrian's death, not the building's end**; the unsourced 120 ha becomes a survey's 56 ha; the Historia Augusta's names attributed, today's labels traced to Pirro Ligorio. |
+| `rm-510` Antinous | 7 | 5 → 7 | **The city founded 30 October 130 CE is an emendation of the Chronicon Paschale**, the place off the line; the drowning as accident (Hadrian) or sacrifice (Dio's rumour); the lion-hunt poem on papyrus; a Balkan temple resting on an article that would not open goes. |
+
+**Read by eye.** *Confusability:* `rm-501`/`rm-504` the war (the India wish, Eutropius's three provinces) and the king (REX PARTHIS DATVS); `rm-502`/`rm-507` the province (the milestones) and the fortress (the address to the army); `rm-503`/`rm-505`/`rm-509`/`rm-510` the emperor (the travels), the league (descent), the villa (the Historia Augusta's names) and the favourite (the star); `rm-506`/`rm-508` the wall (Nepos) and the temple (Agrippa's name). *Legend:* Antinous's sacrifice and the forged adoption are their authors'. *Overlap:* `wh-368` keeps its own reading of Hadrian's Wall from the building inscriptions; no `gr-` or `wh-` card disagrees.
+
+### B52 — `rm-511`–`rm-520`, The high empire: Bar Kokhba to the Meditations (2026-10-30)
+
+Applied before B51 (its drafts came in first), with `batch.sh`'s built-in URL check switched off for the run and a parallel curl over the drafts' 68 URLs instead (one failure: the Science Advances DOI, which answers 403 and was read in Europe PMC). Every draft compared with its card after `batch.sh`: no mismatch. Checks: `rm-audit.js --range=rm-511:rm-520` reads clean on eight cards; `rm-515` carries `S.chip?` (two English BMCR reviews of German-titled books: the known false positive) and `I.none`, `rm-518` `I.none`. `rm-518`'s `timeline` moved from 165 CE to 165 – 180 CE. `check-questions`, `check-cards`, `check-docs`, `split-cards --check` and `test-card-plans` pass; `check-citations --card` 0 mismatched on every card. LacusCurtius did not answer this session: Dio, the Historia Augusta and Ammianus are cited from the archive.org scans of the Loeb volumes (Cary, Magie, Rolfe). **The old date lines carried a place ("near Altinum"), another card's event ("Triumph 166 CE" on Verus, "Syria Palaestina first attested 139 CE", "Bishop of Aelia named at Nicaea, 325 CE", "Faustina died 141 CE", "Marcus died March 180 CE") and a later outbreak as the plague's ("Dio's outbreak c. 189 CE").** `rm-512`'s book-quote block (Dio 69.12, the colony as the war's cause) repeats `rm-511`'s clue; quote blocks are not this audit's, so it is noted here.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-511` Bar Kokhba revolt | 7 | 7 → 8 | **The end is 135 or 136 CE, two rows**; Dio's 50 outposts, 985 villages and 580,000 dead are his, as epitomised, never summed; the Historia Augusta's circumcision ban flagged; Shimon bar Kosiba of the letters against the nickname; the causes clue kept here only. |
+| `rm-512` Aelia Capitolina | 6 | 7 → 6 | **Founded c. 130 CE from the ploughing coins found in rebel hoards, against Eusebius's colony after the revolt**; the Nicaea row and the Dio clue go; the temple of Jupiter on the Temple Mount hedged as disputed. |
+| `rm-513` Antoninus Pius | 7 | 6 → 7 | **Dio's books on the reign are lost (his abridger says so): the story is the Historia Augusta's and the coins'**; the three explanations of "Pius" attributed; the wall, the temple and the column left to their cards. |
+| `rm-514` Antonine Wall | 7 | 7 → 9 | **Begun c. 142 CE from the Historia Augusta's one line and RIB 2139; given up c. 158 – 164 CE, three modern views**; 60 km a modern measurement; the unsourced "7,000 men" goes. |
+| `rm-515` Avidius Cassius | 6 | 6 → 6 | **Faustina's part is Dio's rumour, doubted by the moderns; the Historia Augusta's letters are fictions**; "three months and six days" and the legion counts attributed; Seleucia left to `rm-517`. |
+| `rm-516` Lucius Verus | 6 | 7 → 6 | **The place and the war's triumph leave the line; born 15 December 130 CE (Livius)**; the Antioch luxuries, the apoplexy and the poison rumours are the Historia Augusta's; Fronto's letters as the contemporary voice. |
+| `rm-517` Roman–Parthian War of 161–166 | 5 | 7 → 7 | **The line now rests on modern work, with Livius's 164 CE for Ctesiphon in prose**; the Antioch clue goes to `rm-516`; Priscus at Artaxata and Sohaemus's crowning; Lucian's mocked historians. |
+| `rm-518` Antonine Plague | 6 | 8 → 6 | **The death toll is a range with whose each figure is (Gilliam 1 – 2 %, Harper 8 – 10 %, Scheidel about 25 %)**; the Seleucia shrine is Ammianus's and the Historia Augusta's story; smallpox a modern identification; Dio's outbreak of c. 189 CE off the line. |
+| `rm-519` Marcomannic Wars | 6 | 10 → 6 | **The name is modern (bellum Germanicum); Italy invaded 170 CE as the usual date, 169 CE the other**; the renewal of 177 CE from the coins; the rain miracle and Carnuntum left to `rm-521` and `rm-520`; the Historia Augusta's provinces its own claim. |
+| `rm-520` Meditations | 8 | 6 → 8 | **"At Carnuntum 171 – 173 CE" is a modern inference for Book 3, labelled**; the book headings are one manuscript's; the Suda a 10th-century encyclopaedia; the title credited to Arethas, no source putting it in the manuscripts. |
+
+**Read by eye.** *Confusability:* `rm-511`/`rm-512` the revolt (Dio's causes, Severus from Britain) and the colony (the ploughing coin, Justin's ban); `rm-513`/`rm-514` the emperor (the lost books) and the wall (the distance slabs); `rm-515`/`rm-516`/`rm-517` the usurper (the false report), the co-emperor (Antioch) and the war (Elegeia, Artaxata); `rm-518` the plague (Galen); `rm-519`/`rm-520` the war (the frozen Danube, Trenčín) and the book (Rusticus, the Suda). *Legend:* the opened shrine at Seleucia and Faustina's letter are their authors'. *Overlap:* `wh-368` shares no clue with `rm-506`'s neighbours here; no `gr-` or `wh-` card disagrees.
+
+### B53 — `rm-521`–`rm-530`, The high empire: the Column of Marcus Aurelius to the emperor's council (2026-10-30)
+
+Applied after B54, as B52. Every draft compared with its card after `batch.sh`: no mismatch. Checks: `rm-audit.js --range=rm-521:rm-530` reads clean on five cards; the rest carry `S.chip?` (English BMCR reviews of German-titled books, `rm-529` and `rm-530`: the known false positive), `I.duplicate` on `rm-529` (the current picture's generic file key), `I.none` on `rm-524` and `W.not-why` (advisory, two cards). No `timeline` moved. `check-questions`, `check-cards`, `check-docs`, `split-cards --check` and `test-card-plans` pass; `check-citations --card` 0 mismatched on every card. **The old date lines carried another man's reign for a gladiator type ("Commodus rules 180 – 192 CE" and the 193 anecdote on `rm-523`) and for two institutions ("Under Hadrian 117 – 138 CE" on `rm-529` and `rm-530`), a count ("Janus shut 3 times"), a name ("Callistratus c. 200 CE"), a place ("Lanuvium") and a name on an execution.** `rm-525` shares one citation with `wh-359` (Drake 2017, the one open source found for the conventional span), against the plan's note that the pair share none.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-521` Column of Marcus Aurelius | 7 | 5 → 8 | **The rain miracle is Dio's Egyptian magician (as epitomised) and the Christians' Thundering Legion, with the legion's name older than the story**; raised c. 176 CE (Lanciani), standing by 193 CE (the Adrastus letters); war memorial or tomb monument, a debate. |
+| `rm-522` Commodus | 8 | 6 → 9 | **Dio an eyewitness senator, read in Xiphilinus's abridgement**; Lanuvium and the twin are the Historia Augusta's; Hercules Romanus from a coin of 192; the arena one sentence; Lucilla's plot without a year (181 or 182). |
+| `rm-523` secutor | 6 | 6 → 7 | **The card is now the gladiator type (the Tomis stone, the reliefs, the Pompeii graffiti, Suetonius on Caligula's net-fighters), not Commodus's reign; the line is empty**; Commodus one sentence from Dio. |
+| `rm-524` Marcia | 5 | 9 → 6 | **Herodian's tablet list, Dio's poisoned beef and Hippolytus's Sardinian martyrs are each their author's**; the Historia Augusta dropped; Narcissus not the lead clue. |
+| `rm-525` Pax Romana | 8 | 11 → 9 | **The name is modern historians', the span 27 BCE – 180 CE a convention; Augustus spoke of a pax Augusta, and Pliny's and Seneca's "Roman peace" meant the reach of Rome**; Aristides 143 CE (or 144); Janus, the Ara Pacis and a summed death toll leave. |
+| `rm-526` Herodes Atticus | 6 | 8 → 6 | **Marathon off the line; the Sirmium hearing c. 174 CE, with 171 CE in prose; died c. 179 CE, no source giving 177**; Philostratus named as the partisan main witness; Regilla's death told as her brother's charge. |
+| `rm-527` Timgad | 6 | 5 → 7 | **The founding rests on the inscription (EDH HD031135)**; "Trajan's arch" is Cagnat's name; the World Heritage row and unsourced figures go; Procopius on the Moors' razing. |
+| `rm-528` imperial cult | 7 | 9 → 9 | **"Imperial cult" is a modern catch-all, and the line between divus and living emperor a modern, debated one**; 29 BCE from a modern source, not Cary's margin; the Narbo stone a later copy; Pliny's letter and Dio's "Rome and Italy" left to other cards. |
+| `rm-529` honestiores | 6 | 8 → 8 | **No law created the divide; the line is the jurists' c. 200 CE**; the Sentences of Paul a later compilation; the reign and the jurist's name leave the line. |
+| `rm-530` consilium principis | 6 | 7 → 8 | **The Historia Augusta was in four sources, now one; the line is empty (no source read prints the Banasa date)**; Juvenal's turbot council is satire; the Banasa seals as the council a reading of many scholars. |
+
+**Read by eye.** *Confusability:* `rm-521`/`rm-519` the column (the rain god) and the war; `rm-522`/`rm-523`/`rm-524` the emperor (Commodiana), the gladiator type (the low crest) and the concubine (the tablet); `rm-525`/`rm-528` the peace (Pliny's plants) and the cult (Smyrna); `rm-526` the benefactor (the stadium); `rm-527` the colony (Munatius Gallus); `rm-529`/`rm-530` the legal class (beating with rods) and the council (the turbot). *Legend:* the rain miracle, Herodian's tablet and Calgacus's speech are their authors'. *Overlap:* `rm-525` and `wh-359` share Drake 2017; no `gr-` or `wh-` card disagrees.
+
+### B54 — `rm-531`–`rm-540`, The high empire to the Severans: the procurator to Lugdunum (2026-10-30)
+
+Run as B52. `batch.sh` stopped at `rm-533`'s glossary entry (a source no marker pointed at; a marker was added) and the verification then showed `rm-534` – `rm-540` unapplied, so `apply.js` was re-run for `rm-533` – `rm-540`; after that every draft matched its card. Checks: `rm-audit.js --range=rm-531:rm-540` reads clean on eight cards; `rm-531` carries `I.duplicate` (the current picture's generic file key) and `rm-533` `S.chip?` (an English BMCR review of a German-titled book). `rm-536`'s `timeline` moved from 193 – May 194 CE to 193 – 197 CE. `check-questions`, `check-cards`, `check-docs`, `split-cards --check` and `test-card-plans` pass; `check-citations --card` was re-run on the re-applied cards. **The old date lines carried another man's reign or a name ("Knights at court Hadrian, 117 – 138 CE", "First known Nerva or Trajan, 96 – 117 CE"), a later event ("Eastern war won c. May 194 CE") and a battle's day read as Dio's (it is the Historia Augusta's).** `rm-532`'s Nicaea locator marks Pliny's province, not the office; `add-locators.js` cannot remove it.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-531` procurator | 7 | 6 → 7 | **"Salaries fixed 27 BCE" is the Loeb editor's margin, not Dio's (he says "at this time"), and the line says so in prose; the Historia Augusta's Hadrianic court change attributed**; Pilate a prefect on the Caesarea stone and a procurator in Tacitus; the salary grades are Greenidge's scale. |
+| `rm-532` curator rei publicae | 5 | 5 → 5 | **No open source prints a first year: the line is empty, "Nerva or Trajan" in prose**; Pliny's province is not the office; the 4th-century change into a town magistracy. |
+| `rm-533` Dio Chrysostom | 6 | 7 → 9 | **Born c. 40 CE is Cohoon's estimate, the exile from 82 CE an inference from Flavius Sabinus's execution**; Trajan's chariot is Philostratus's, improbable in the Loeb editor's view; doubts about Dio's own account of his conversion. |
+| `rm-534` Monte Testaccio | 6 | 5 → 7 | **The dated labels 140 – 251 CE (Platner–Ashby) and 140 – 255 CE (Lanciani), both attributed**; no height or jar count without a source; the Historia Augusta's oil claim flagged; one Spanish source, not two. |
+| `rm-535` Forma Urbis Romae | 6 | 6 → 6 | The unsourced "a million people" goes; **only the first fragments were found in 1562**; the Flavian predecessor a modern debate; questions without dates, counts or Severus. |
+| `rm-536` Year of the Five Emperors | 7 | 7 → 7 | **The label is modern, after 69; Albinus counts only by convention (Caesar on his coins until 195, Augustus in 196)**; the auction told as Dio's with Bingham's reading; the civil wars to 197 CE. |
+| `rm-537` Pertinax | 6 | 6 → 8 | **Dio's 87 days set against the Historia Augusta's two months and 25 days**; the freedman father and the name's origin are the Historia Augusta's; born 1 August 126 CE (Livius). |
+| `rm-538` Didius Julianus | 6 | 5 → 7 | **The auction's figures are Dio's, with Herodian's version beside them**; born 133 CE (Dio) against the Historia Augusta's 137 CE; killed 1 or 2 June after Dio's 66 days. |
+| `rm-539` Septimius Severus | 7 | 7 → 8 | **Eboracum off the line and out of the questions; the unsourced 195 CE for the self-adoption goes**; the "pay rise" is not in Herodian (he speaks of rations) and is left out; Dio's hundred thousand captives at Ctesiphon attributed. |
+| `rm-540` Battle of Lugdunum | 6 | 7 → 6 | **Dio prints no day: 19 February is the Historia Augusta's, 197 CE the modern year**; Dio's 150,000 a side against Platnauer's 50,000; Herodian's fall from the horse and Laetus's cavalry; Albinus's end told both ways. |
+
+**Read by eye.** *Confusability:* `rm-531`/`rm-532` the agent (the salary titles) and the city overseer (the logistes); `rm-533`/`rm-534`/`rm-535` the orator (the chariot), the hill (the painted labels) and the plan (the clamp holes); `rm-536`/`rm-537`/`rm-538`/`rm-539`/`rm-540` the label (Issus), the 87 days, the auction, the African senator (Ctesiphon) and the battle (the pits). *Legend:* the auction and Albinus's end are their authors'. *Overlap:* no `gr-` or `wh-` card disagrees.
+
+### B55 — `rm-541`–`rm-550`, The Severans and the third-century crisis: Legio II Parthica to the crisis (2026-10-30)
+
+Run as B54, with no stop. Every draft compared with its card after `batch.sh`: no mismatch. Checks: `rm-audit.js --range=rm-541:rm-550` reads clean on nine cards; `rm-548` carries `S.chip?` (an English BMCR review of a German-titled commentary). No `timeline` moved. `check-questions`, `check-cards`, `check-docs`, `split-cards --check` and `test-card-plans` pass; `check-citations --card` 0 mismatched on every card. The URL check's two failures are the MDPI and Wiley DOIs on `rm-546`, which answer 403 to a script and were read in Europe PMC. **The old date lines carried other people's deaths for an empress ("Geta killed 212 CE", "Caracalla killed 217 CE" on `rm-542`), a son's reign for a mother ("Son's reign 222 – 235 CE"), Severus's death and Constantine's acclamation on a fortress, another man's defeat ("Macrinus beaten 8 June 218 CE"), Ulpian's citation for an edict and the translator's note for a legion's year ("Gates shut 212 CE").** `rm-549`'s glossary entry rested on a Spanish article that no longer opens and was rewritten from the card's own sources.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-541` Legio II Parthica | 5 | 8 → 6 | **"Gates shut 212 CE" came from Magie's note; the gates story is the Historia Augusta's, flagged**; at Apamea 217 – 218 CE (Livius); the fortress at Albano from Formato 2016. |
+| `rm-542` Julia Domna | 7 | 8 → 8 | **Her own dates replace two men's deaths**; Geta killed in her arms is Dio's and Herodian's, kept out of the questions; the "circle" a debated construction (Bowersock, through Silva); the Historia Augusta's horoscope goes. |
+| `rm-543` Eboracum | 6 | 7 → 6 | **The line is the fortress's (founded c. 71, rebuilt 197, the court 208 – 211, a colonia by 237 CE)**; Lunaris's Bordeaux altar and the Serapis temple replace Severus's death as clues; the York acclamation 306 (RCHME) or 305 (VCH), in notes. |
+| `rm-544` Caracalla | 8 | 7 → 9 | **Born 4 April 188 CE from Dio's figures (Platnauer), Livius 186 CE; Geta's murder December 211 (Livius) or 212 (the Loeb editor)**; the cloak nickname leads; the 280 million sesterces and the antoninianus go. |
+| `rm-545` Antonine Constitution | 6 | 5 → 6 | **c. 212 CE, with later years to 215 argued; Dio's tax motive in his hostile voice**; the dediticii reading of the Giessen papyrus uncertain; the Aurelii a modern dating tool; the papyrus's width had no source. |
+| `rm-546` Baths of Caracalla | 7 | 6 → 8 | **Begun c. 211 – 212 CE from Geta's brick stamps; dedicated 216 CE from Jerome as read by Platner–Ashby; the baths stopped when the aqueducts were cut in 537 (the Soprintendenza)**; the 35 m dome, 1,600 bathers and 1546 had no source. |
+| `rm-547` Elagabalus | 7 | 7 → 7 | **The banquet is the Historia Augusta's, and its flowers are violets: the roses are Alma-Tadema's of 1888**; killed 11 or 12 March 222 CE; the Vestal marriage Dio's. |
+| `rm-548` Severus Alexander | 7 | 7 → 7 | **The model prince is largely the Historia Augusta's invention; Herodian's failed three-pronged invasion against the Latin victory**; died probably near Mogontiacum; Dio on the renaming and Ulpian. |
+| `rm-549` Julia Mamaea | 6 | 7 → 7 | **Her titles 224 and 226 CE replace her son's reign**; the Historia Augusta's claims and an unreachable Spanish source go; Herodian on her avarice and the exiled daughter-in-law, Eusebius on Origen. |
+| `rm-550` Crisis of the Third Century | 7 | 7 → 8 | **The label is modern and 235 – 284 CE a convention; the Plague of Cyprian c. 251 – 266 CE attributed (also c. 249 – 270)**; no count of emperors without a source; death tolls go. |
+
+**Read by eye.** *Confusability:* `rm-542`/`rm-549` the two Syrian empresses (Philostratus's commission, Origen); `rm-544`/`rm-545`/`rm-546` the emperor (the cloak), the grant (the Giessen papyrus) and the baths (Geta's bricks); `rm-541`/`rm-543` the legion (the Alban camp) and the fortress (Lunaris); `rm-547`/`rm-548` the cousins (the black stone, the herald's rule); `rm-550` the age (Eutropius's empire in three). *Legend:* Geta in his mother's arms, the violets and the model prince are their authors'. *Overlap:* no `gr-` or `wh-` card disagrees.
+
+### B56 — `rm-551`–`rm-560`, The Severans and the third-century crisis: Maximinus Thrax to Postumus (2026-10-30)
+
+Run as B55. Every draft compared with its card after `batch.sh`: no mismatch. `check-cards` refused `rm-552`'s second phrasing for "Naqsh-e Rustam" (it reads a hyphenated capitalised name as a scholar); it now says "a Persian rock relief near Persepolis", and the card was re-applied. Checks: `rm-audit.js --range=rm-551:rm-560` reads clean on six cards; the rest carry `S.chip?` (English BMCR reviews of German-titled books, four cards). `rm-558`'s `timeline` moved from 272 – 273 CE to 274 CE. `check-questions`, `check-cards`, `check-docs`, `split-cards --check` and `test-card-plans` pass; `check-citations --card` 0 mismatched except `rm-559` and `rm-560`, whose one "mismatch" is the spacing of the initials "Yu. V." against Crossref's "Yu.V." Kulikova. The URL check's one failure is an MDPI DOI on `rm-557`, read in Europe PMC. **The old date lines carried places ("before Aquileia", "near Verona", "at Cologne", "at Mainz"), another man's reign ("Decius reigned 249 – 251 CE"), a later war under a modern label ("Byzantine war 622 – 628 CE"), another man's capture on Shapur's card and a figure and a name ("Below 5% silver Gallienus, 260 – 268 CE").**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-551` Maximinus Thrax | 7 | 8 → 7 | **"First soldier-emperor" goes; the Historia Augusta's giant (the thumb-ring, credited to its invented "Cordus") is flagged, with an editor's verdict that it copies Herodian and invents**; Herodian has him killed outside the tent, not in it. |
+| `rm-552` Philip the Arab | 7 | 6 → 7 | **Gordian's death disputed: Shapur's inscription claims Misiche, the Roman writers blame Philip**; the invented "50 million sesterces" becomes the inscription's 500,000 denarii; the games of 248 on Varro's era; the Christian emperor Eusebius's story. |
+| `rm-553` Sasanian Empire | 7 | 6 → 7 | **Ardashir's Achaemenid claim is Dio's and Herodian's, with the modern debate (a Roman projection or a cultivated link)**; ruled 224 – 651 CE, Ctesiphon taken 226 CE (Livius); the Heraclian war off the line. |
+| `rm-554` Shapur I | 6 | 5 → 7 | **Reigned c. 241 – 272 CE (Sprengling 241 – 271 in prose); Valerian's capture only as the inscription's claim, the footstool Lactantius's**; the Shushtar dam (Rawlinson) goes; the Sprengling link pointed at the wrong book and is fixed. |
+| `rm-555` Valerian | 7 | 8 → 9 | **Captured 260 CE, also dated 259; no birth year (c. 200 is an estimate)**; the persecution from Cyprian's own letter; Shapur's "own hands" and 70,000 his inscription's, Zosimus's parley beside them; the footstool and the flayed skin Lactantius's polemic. |
+| `rm-556` Battle of Abritus | 6 | 7 → 7 | **"First emperor killed by barbarians" was cited to a study that does not say it and goes**; the date and the battlefield disputed; Victor's manuscript reading *Bruti fraude*; the treasury theory. |
+| `rm-557` antoninianus | 6 | 5 → 6 | **The name is modern, from the Historia Augusta's gold "Antoniniani" (no warrant beyond those letters, says Magie); the two-denarius value an inference from the radiate crown**; introduced c. 214 – 215 CE; the Gallienus row goes. |
+| `rm-558` Aurelian's coinage reform | 5 | 7 → 6 | **The reform 274 CE (Livius), after Tetricus's defeat in Zosimus; the old 272 – 273 CE goes**; the XXI and KA readings a debate; the 7,000 dead of the mint revolt the Historia Augusta's, "greatly exaggerated" (Magie). |
+| `rm-559` Gallic Empire | 7 | 7 → 8 | **The name is later custom's: its rulers styled themselves Roman emperors; ended 273 or 274 CE, whose each year is said**; the Augsburg altar (Ubi Erat Lupa 6338); Tetricus's betrayal Eutropius's and Victor's. |
+| `rm-560` Postumus | 6 | 8 → 8 | **The places leave the line; the Cologne killing Zosimus's, the Mainz mutiny Victor's and Eutropius's; "governor of Lower Germany" a modern guess**; his coins from OCRE. |
+
+**Read by eye.** *Confusability:* `rm-551`/`rm-552` the shepherd (Herodian's Thrace) and the Arab (the Easter vigil); `rm-553`/`rm-554`/`rm-555` the empire (Dio's warning), the king (the inscription's Misiche) and the captive (Cyprian's rescript); `rm-556` the battle (the marsh); `rm-557`/`rm-558` the coin (its invented name) and the reform (XXI); `rm-559`/`rm-560` the state (the Augsburg altar) and the man (Cologne, Mainz). *Legend:* Maximinus's thumb, Philip at the vigil and Valerian as footstool are their authors'. *Overlap:* no `gr-` or `wh-` card disagrees.
+
+### B57 — `rm-561`–`rm-570`, The third-century crisis to Diocletian: the Palmyrene Empire to the diocese (2026-10-30)
+
+Run as B56. Every draft compared with its card after `batch.sh`: no mismatch. `check-cards` read `rm-561`'s two English ZPE articles (Swain, Potter) as German for the journal's title; the pair is added to `SAME_LANGUAGE_OK` with its reason. `rm-564`'s first phrasing gave the answer away ("begun under Aurelian") and was reworded before applying. Checks: `rm-audit.js --range=rm-561:rm-570` reads clean on three cards; the rest carry `S.chip?` (the ZPE articles and English BMCR reviews of German-titled books, five cards), `I.duplicate` on `rm-563` (the current picture's generic file key) and `W.not-why` (advisory). No `timeline` moved. `check-questions`, `check-cards`, `check-docs`, `split-cards --check` and `test-card-plans` pass; `check-citations --card` 0 mismatched on every card. Rows from `rm-566` go in "Late Antiquity". **The old date lines carried a man's name for a state ("Odaenathus c. 260 – 267"), another card's event ("Walls begun 271 CE" on Aurelian), places ("near Byzantium", "at Sirmium", "near Nicomedia"), a reign standing for a tax and centuries ("Manuscript 7th century", "Notitia early 5th century").**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-561` Palmyrene Empire | 7 | 8 → 9 | **The name is modern (German *Teilreich*); Odaenathus's "corrector" title a debate (Swain against Potter); Egypt taken 270 or 269**; Vaballathus's coins from OCRE; two claims resting on an unreachable host go. |
+| `rm-562` Zenobia | 8 | 7 → 8 | **Cleopatra's descent, the golden chains and Tibur are the Historia Augusta's; the death on the road west Zosimus's; the triumph itself uncertain**; the camel and Longinus's death Zosimus's; Odaenathus killed 267 or 268. |
+| `rm-563` Aurelian | 7 | 6 → 9 | **Every Historia Augusta-only claim goes; "god and lord" rests on one Serdica coin (RIC V 305), with only three known**; the 25 December link one sentence, much doubted; Caenophrurium (Eutropius, Lactantius) against Zosimus's Perinthus. |
+| `rm-564` Aurelian Walls | 7 | 7 → 7 | **Begun 271 CE as Richmond reads the sources; 19 km a modern measurement; 16 large gates, not 18**; the 401 – 403 restoration from the gate inscriptions; the heightening Honorius's, not Maxentius's. |
+| `rm-565` Probus | 6 | 5 → 7 | **The marsh-draining cause is Victor's alone (Eutropius has the iron tower); 60 or 70 recovered cities and the "Carus tradition" had no source**; born 232 CE (Livius); proclaimed in Illyricum or the East. |
+| `rm-566` Diocletian | 8 | 6 → 9 | **Died c. 311 – 313 CE (Livius prints both); the glossary's "313 or 316" corrected**; the boar story rests on the Historia Augusta alone and goes; the cabbages in prose only (`rm-576` asks it); Diocles from the Epitome. |
+| `rm-567` Tetrarchy | 7 | 7 → 8 | **The name is modern; 1 March 293 from the panegyric's Kalends, 21 May argued for Galerius**; Lactantius a hostile polemicist; the porphyry groups "from Constantinople" (no source for the Philadelphion read). |
+| `rm-568` Dominate | 6 | 8 → 7 | **The label's history attributed (Sardinha; Mommsen as Bury reports him), continuity (Kolb) against a break (Bury)**; the Milan panegyric of 291 CE, its year from a review; adoration Eutropius's "first". |
+| `rm-569` Laterculus Veronensis | 5 | 6 → 6 | **Contents c. 314 CE and copied c. 600 – 700 CE (Smorczewski), with Mommsen's 297, Keyes's 304 – 314, Jones's 312 – 320 and Bury's split dates**; the unchecked 109 provinces go (96 Mommsen's, 94 Ohnesorge's); the roll of peoples added. |
+| `rm-570` Roman diocese | 6 | 8 → 6 | **The Notitia's list c. 395 – 407 CE replaces "early 5th century"**; Lactantius's deputies of the prefects against a permanent diocese only under Constantine, before 19 July 325; the Verona List one mention. |
+
+**Read by eye.** *Confusability:* `rm-561`/`rm-562` the realm (Vaballathus Augustus) and the queen (the camel); `rm-563`/`rm-564`/`rm-565` the emperor (the forged list), the walls (Honorius's gates) and his successor (the vines); `rm-566`/`rm-567`/`rm-568` the man (Aper), the college (the porphyry groups) and the ceremonial (adoration); `rm-569`/`rm-570` the list (the Numidias) and the unit (the vicarius). *Legend:* Zenobia's chains and descent, Aurelian's god-and-lord and Diocletian's boar are their authors'. *Overlap:* `wh-371` gives Diocletian's death as 313 – 316 CE against this card's c. 311 – 313 CE; nothing else disagrees.
+
+### B58 — `rm-571`–`rm-580`, Diocletian and Constantine: capitatio-iugatio to the Edict of Milan (2026-10-30)
+
+Run as B57. Every draft compared with its card after `batch.sh`: no mismatch. Before applying, `rm-571`'s claim that the joined name is modern (no source says so) became "some modern scholars preferred to write of capitatio and iugatio as two words"; `rm-572`'s unattributed "more than forty copies" became "dozens"; `rm-575`'s third phrasing and `rm-580`'s third (which shared `rm-581`'s marriage at Milan) were reworded. One research agent ran `add-glossary.js --dry-run` (the script has no such flag) and wrote the Carnuntum entry into the repo; it restored the two lines, and `git diff` against main shows no change to that entry. Checks: `rm-audit.js --range=rm-571:rm-580` reads clean on nine cards; `rm-571` carries `I.none`. `rm-576`'s `timeline` moved from October – November to November 308 CE. `check-questions`, `check-cards`, `check-docs`, `split-cards --check` and `test-card-plans` pass; `check-citations --card` 0 mismatched on every card. **The old date lines carried a reign for a tax ("Diocletian 284 – 305 CE"), a place ("at York"), Eusebius's story as a record ("Made 312 CE" for the labarum) and days no open source prints ("c. February 313", "13 June 313", "October 308"); one old card was the plan's "abdication of Diocletian" line under Galerius's name.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-571` capitatio-iugatio | 5 | 5 → 5 | **The reign leaves the line: the edict of Aristius Optatus, 16 March 297 CE, and the indiction epoch 312 CE**; one tax or two, a debate (Savigny and Seeck against Piganiol and Bury, Jones's "much controversy"); the annona questions go to `rm-686`. |
+| `rm-572` Edict on Maximum Prices | 7 | 5 → 7 | **20 November – 9 December 301 CE is Lafaurie's reading of the titles (via Bernier 2025), with Crawford's order of the reforms beside it**; "over 1,400 entries" Crawford's, the wages Kropff's translation; the "six times" ratio, worked from a dollar table, goes. |
+| `rm-573` Diocletianic Persecution | 7 | 7 → 9 | **Lactantius's blame of Galerius set against Diocletian's own conservatism (Shin); no death toll, the Christian accounts overplaying the scale**; Maximinus Daia to 313; the Terminalia and Eusebius's western two years. |
+| `rm-574` Galerius | 6 | 6 → 7 | **Rebuilt as his life: Caesar 293 (1 March or 21 May), Callinicum and the Armenian victory, the arch, the edict and his death**; Lactantius's hatred named; the herdsman and Lake Pelso claims, on sources not re-read, go. |
+| `rm-575` Diocletian's Palace | 7 | 7 → 7 | **No open source prints construction years: the line is the retirement and the World Heritage row**; Porphyrogenitus from the Moravcsik–Jenkins text; the cabbages one attributed mention. |
+| `rm-576` Conference of Carnuntum | 5 | 10 → 7 | **"October" goes; the cabbages too (the Epitome names no place)**; Maximian's refused plea is Zosimus's, Lactantius's murder plot his; the Mithras altar ILS 659, which Dessau's note ties to 307 against Hekster's and Livius's 308. |
+| `rm-577` Constantine the Great | 9 | 6 → 11 | **Born c. 273 CE, the year uncertain; the York and sole-ruler rows go**; Eusebius names no bishop at the baptism (Eusebius of Nicomedia is later tradition); the Crispus and Fausta story is hostile Zosimus's; the vision one sentence. |
+| `rm-578` Battle of the Milvian Bridge | 7 | 7 → 8 | **The old card summed Zosimus's figures; now his own (90,000 foot and 8,000 horse against 170,000 and 18,000)**; Lactantius's dream against Eusebius's sky-cross; the bridge's collapse told three ways. |
+| `rm-579` labarum | 6 | 7 → 6 | **"Made 312 CE" was Eusebius's story: the line is the coin of 327 CE (OCRE) and his description, 337 – 340 CE**; the word comes from a chapter heading an editor added; its origin uncertain, not "Celtic". |
+| `rm-580` Edict of Milan | 8 | 6 → 8 | **Neither an edict nor issued at Milan (Kahlos's review), the debate shown; Lactantius gives "the ides of June", unconverted, so June 313 CE**; the 16th-century-translation origin of the name rested on an unreachable article and goes. |
+
+**Read by eye.** *Confusability:* `rm-571`/`rm-572` the tax (Optatus's edict) and the prices (the labourer's 25 denarii); `rm-573`/`rm-574` the persecution (the Terminalia) and the persecutor (the run beside the chariot); `rm-575`/`rm-576` the palace (Salona's refugees) and the conference (the Mithras altar); `rm-577`/`rm-578`/`rm-579`/`rm-580` the emperor (the portrait at York), the battle (the games), the standard (fifty bearers) and the letter (Nicomedia). *Legend:* Constantine's vision, Galerius's illness and Fausta's bath are their authors'. *Overlap:* `wh-372` gives Constantine's birth as c. 271 – 273 CE; nothing disagrees outright.
+
+### B59 — `rm-581`–`rm-590`, Diocletian and Constantine: Licinius to the magister officiorum (2026-10-30)
+
+Run as B58. Every draft compared with its card after `batch.sh`: no mismatch. Before applying, `rm-585`'s third phrasing (it carried "Arian") and `rm-588`'s first date row ("c. 320 – 330 CE", a range made from "the 320s") were changed by hand; after applying, `check-cards` read "Gothic Christians" in `rm-585`'s second phrasing as a scholar, and the card was reworded and re-applied. Checks: `rm-audit.js --range=rm-581:rm-590` reports `I.none` on all ten (none of these cards has a picture) and `W.not-why` (advisory, one card). `rm-582`'s `timeline` stays at 18 September 324 CE. `check-questions`, `check-cards`, `check-docs`, `split-cards --check` and `test-card-plans` pass; `check-citations --card` 0 mismatched on every card. The De Imperatoribus Romanis site answered 502 or was refused all session; its pages were replaced. **The old date lines carried another battle ("Adrianople 3 July 324 CE" on Chrysopolis), a later edict that is another card's (`Cunctos populos` on Arianism), a Justinianic law two centuries on ("African law 13 April 534 CE", "Justinian's law 531 – 534 CE") and a writer's own tenure for an office ("Cassiodorus c. 526 CE").**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-581` Licinius | 6 | 7 → 8 | **The war of Cibalae and Mardia 314 or 316; Lactantius's angel-dictated prayer and his 30,000 against 70,000 are his**; the persecution Eusebius's, hostile; the unsourced synod ban goes; the death told three ways. |
+| `rm-582` Battle of Chrysopolis | 6 | 6 → 8 | **Adrianople off the line; the day is the Consularia's "XIIII kal. Oct." as Livius reads it**; every army and loss figure is Zosimus's or the Origo's. |
+| `rm-583` First Council of Nicaea | 8 | 8 → 9 | **The bishops counted by each witness, none chosen (Eusebius over 250, Athanasius about 300, Socrates 318)**; 20 May from Socrates, 19 June for the creed in the acts of Chalcedon; Sozomen's 320, the burned petitions and the low stool go. |
+| `rm-584` Nicene Creed | 8 | 8 → 10 | **"Nicene Creed" today means the longer text, credited to Constantinople 381 only from Chalcedon in 451**; the curses and homoousios; the five who refused; the filioque one sentence. |
+| `rm-585` Arianism | 7 | 8 → 8 | **The name is its enemies' (Athanasius's "Ario-maniacs"; Löhr, Webb), the record polemical (Gwynn)**; the dispute c. 318 – 321 CE; Jerome's groaning world attributed; `Cunctos populos` left to `rm-605`. |
+| `rm-586` Constantinople | 8 | 8 → 9 | **No dates in the questions; "New Rome" from Socrates (the 381 canon not read); no population without a source**; consecrated 8 November 324 CE (Livius), the yearly procession of 11 May (Berger); the senate first of *clari*, then Constantius's. |
+| `rm-587` solidus | 7 | 8 → 8 | **"The rest of the empire's history" was wrong: debased in the 11th century, put on a new standard in 1092 (Grierson)**; about 4.5 g (Grierson, Schibille); the Trier row an issue, not the coin's first year. |
+| `rm-588` magister militum | 6 | 8 → 7 | **The office is "probably of the 320s" in prose, not a range on the line**; the eastern Notitia c. 395 or c. 450 CE; Silvanus left to `rm-590`; Arbogast and Stilicho as later holders. |
+| `rm-589` comitatenses | 6 | 7 → 6 | **Named in the law of 17 June 325 CE, posted at Antioch; the law of 534 and Procopius go**; the unsourced 25,000 men for Galerius's field force go; Zosimus a pagan who blamed Constantine. |
+| `rm-590` magister officiorum | 6 | 7 → 6 | **The first law 320 or 321 CE (the edition's 320/1, Boak's 321); the arsenals 396 CE replace Cassiodorus's tenure**; Lydus one historian's reading of a partisan source. |
+
+**Read by eye.** *Confusability:* `rm-581`/`rm-582` the emperor (New Dacia, the angel's prayer) and his last battle (Alica's Goths); `rm-583`/`rm-584`/`rm-585` the council (Easter, the counts), the creed (homoousios) and the movement (its name); `rm-586`/`rm-587` the city (New Rome) and the coin (the zygostates); `rm-588`/`rm-589`/`rm-590` the general (Zosimus's split command), the field army (the palatini) and the palace master (the agentes in rebus). *Legend:* Lactantius's angel and Constantine's golden chair are their authors'. *Overlap:* no `gr-` or `wh-` card disagrees.
+
+### B60 — `rm-591`–`rm-600`, Diocletian and Constantine to the Christian empire: the colonate to Valentinian I (2026-10-30)
+
+Run as B59. Every draft compared with its card after `batch.sh`: no mismatch. `rm-599`'s first phrasing named Julian beside an answer that carries his name and was changed to "the emperor" before applying. Checks: `rm-audit.js --range=rm-591:rm-600` reports `I.none` on all ten (none has a picture), `S.chip?` on `rm-599` (an English BMCR review of a German-titled book) and `W.not-why` (advisory, three cards). No `timeline` moved. `check-questions`, `check-cards`, `check-docs`, `split-cards --check` and `test-card-plans` pass; `check-citations --card` 0 mismatched on every card. `rm-593`'s first row, "Apse rebuilt after 337 CE", is a terminus, not a date: no open source read gives a founding year (c. 319 – 322 is argued), and a later pass with one should add a "Begun" row. **The old date lines carried a reign standing for a policy ("Restoration 361 – 363 CE"), the battle on its arch ("Victory 312 CE"), a Justinianic law, an unconverted Roman day ("30 October 332"), another man's reign (Valens's rows) and the wrong day for a proclamation (26 February for 25).**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-591` colonate | 6 | 6 → 6 | **The name is the historians', traced to 19th-century German scholarship; Carrié's "myth?" set against Sirks's legal status**; "30 October" goes (the Code's day, unconverted) and the Justinian row with it. |
+| `rm-592` Lateran Basilica | 7 | 7 → 7 | **The synod's day is Optatus's, its year the Liber Pontificalis translator's note (Optatus's and Augustine's consuls disagree)**; the razed guards' fort the archaeologists'; the gifts and the baptism story the late Liber Pontificalis's; Borromini's 1650. |
+| `rm-593` Old St Peter's Basilica | 7 | 7 → 9 | **"Begun after 324 CE" rested on a review that would not open; the founding is debated (the arch inscription, Gem's apse after 337, Westall's Constantius II)**; Gaius's trophies Eusebius's quotation. |
+| `rm-594` Arch of Constantine | 8 | 8 → 8 | **The battle leaves the line: dedicated 315 CE, with 316 in prose**; "instinctu divinitatis" and the re-cut heads attributed and debated; the older-arch theories given as rejected; the bronze-letter clue left to `rm-986`. |
+| `rm-595` Constantine II | 6 | 7 → 6 | **Born c. 316 CE (Livius) or days before 1 March 317 at Arles (Zosimus); his mother Fausta in Livius, "another woman" in Zosimus**; Eutropius's rash battle against Zosimus's ambush; the massacre of 337 left to `rm-596`. |
+| `rm-596` Constantius II | 7 | 8 → 9 | **The massacre told by Ammianus, Julian and Eutropius ("sanctioned rather than commanded")**; "stopped every major invasion" becomes Eutropius's admission he never beat Shapur in battle; "Arian" the Nicene party's label; the death's day disputed, the year alone on the line. |
+| `rm-597` Julian the Apostate | 7 | 7 → 8 | **"Apostate" is the Christians' word, from Gregory's invectives; "You have won, Galilean" Theodoret's legend**; Ammianus an admiring former officer, his 13,000 men his; the sign from Zeus Julian's own claim. |
+| `rm-598` School Edict | 6 | 7 → 7 | **The reign leaves the line: the law of 17 June 362 CE (CTh 13.3.5)**; Ammianus's two verdicts; Victorinus from Augustine, Prohaeresius from Eunapius and the Apollinarii from Sozomen, as the Loeb editor reports. |
+| `rm-599` Julian's Persian expedition | 6 | 8 → 8 | **"Killed by an enemy spear" was one version: Ammianus's spear from no one knows whence, the Persians' rumour of a Roman weapon, Libanius's Christian**; the armies Zosimus's and Ammianus's; twelve ships kept (Ammianus) or 22 (Zosimus). |
+| `rm-600` Valentinian I | 7 | 7 → 8 | **Proclaimed 25 February 364 CE, not 26 (Woods, Livius)**; Valens's rows go; the Rhine forts, the bears Goldflake and Innocence, his neutrality in religion; the stroke before the Quadi envoys. |
+
+**Read by eye.** *Confusability:* `rm-591` the tenants (Constantine's chains); `rm-592`/`rm-593`/`rm-594` the cathedral (the guards' fort), the basilica (Gaius's trophies) and the arch (the re-cut heads); `rm-595`/`rm-596` the brothers (Aquileia, the stiff neck); `rm-597`/`rm-598`/`rm-599` the emperor (Lutetia), the law (Matthew and Luke) and the campaign (the burned fleet); `rm-600` the bears. *Legend:* "You have won, Galilean", the deathbed spear's thrower and the bears' release are their authors'. *Overlap:* no `gr-` or `wh-` card disagrees.
+
+### The sixth hundred, in sum
+
+`rm-501`–`rm-600` (the high empire from Trajan's East, the Severans, the third-century crisis, Diocletian and Constantine, and the opening of the Christian empire to Valentinian I) are done: 687 sources became 740 and 67 glossary entries were rewritten. `rm-audit.js --range=rm-501:rm-600` reads 54 of 100 cards clean; the rest are 24 cards with no picture (`I.none`, mostly the Constantinian cards, which never had one), 18 `S.chip?` false positives (English BMCR reviews of German-titled books, and two English ZPE articles), 9 advisory `W.not-why` and 3 `I.duplicate` (the current pictures share a generic file key). Commons answered 429 at the session's one test call, so every picture is still the bulk-written one and "Pictures to redo" holds a verdict for each. LacusCurtius, the De Imperatoribus Romanis site, OpenEdition and Persée did not answer all session: Dio, the Historia Augusta, Ammianus, Julian and Herodian are read in the archive.org Loeb scans. Batches were applied in the order their drafts finished (B52, B51, B54, B53, then B55 – B60).
+
+What the sixth hundred found, again and again:
+- **The narrators named for what they are.** Dio a senator and from Commodus an eyewitness, but read in Xiphilinus's abridgement (his books on Antoninus Pius are lost, and the abridger says so); Herodian contemporary and rhetorical; the Historia Augusta late and partly invented (Maximinus's thumb credited to its own "Cordus", Severus Alexander's model prince, Avidius Cassius's forged letters, Elagabalus's flowers — violets, the roses being Alma-Tadema's); Lactantius a hostile polemicist on the persecutors; Eusebius Constantine's panegyrist; Zosimus a pagan hostile to Constantine; Ammianus an admiring officer.
+- **A modern label as ancient fact.** Pax Romana, the Year of the Five Emperors, the Crisis of the Third Century, the Gallic and Palmyrene Empires, the Tetrarchy, the Dominate, the Marcomannic Wars, the antoninianus, the colonate, capitatio-iugatio, Arianism and the Edict of Milan (neither an edict nor issued at Milan) are each said to be modern, or their opponents', with whose they are.
+- **A translator's margin or note read as the author's.** Cary's margin years for Trajan's war and the procurators' salaries, Magie's note for the legion's "gates shut 212", the Historia Augusta's day for Lugdunum given as Dio's, the Loeb editor's conversion of Hadrian's birthday.
+- **Another man's reign or event on the line.** Hadrian's reign for the Pantheon and the Villa, Commodus's for the secutor, Diocletian's for a tax, a son's reign for Julia Mamaea, two men's deaths for Julia Domna, Severus's death and Constantine's acclamation on Eboracum, the battle on the Arch of Constantine.
+- **A figure no source gives, or two authors' figures summed.** The Antonine Plague's deaths (now Gilliam's, Harper's and Scheidel's estimates), Zosimus's armies at the Milvian Bridge summed, "50 million sesterces" for Philip's peace (the inscription says 500,000 denarii), "more than forty" copies of the Price Edict, Hadrian's Wall's unattributed 117 km, "over a million" Romans on the Marble Plan, "60 or 70" cities for Probus.
+- **Wrong facts the old cards stated.** The solidus's standard "for the rest of the empire's history" (debased in the 11th century), Julian "killed by an enemy spear" (one of three versions), Valentinian proclaimed on 26 February (25), Decius "the first emperor killed by barbarians" (cited to a study that does not say it), Herodian's Maximinus killed inside his tent (outside it).
+- **The modern half.** The modern half is mostly BMCR reviews, Livius, the Judaism and Rome project's commentaries, OCRE coin records, the Loeb introductions, Platnauer, Bury, Jones and Grierson, with open recent work where it existed (Vukadinović and Tošović 2023, Zonneveld et al. 2024, Karasaridis and Chalupa 2025, Smorczewski 2021, Kosiński 2024).
+
+Overlap notes for the owner (nothing was edited): `wh-371` gives Diocletian's death as 313 – 316 CE against `rm-566`'s c. 311 – 313 CE; `wh-372` gives Constantine's birth as c. 271 – 273 CE against `rm-577`'s c. 273 CE; `rm-525` shares Drake 2017 with `wh-359`.
+
+### Locators (2026-10-30, the sixth hundred)
+
+None was added or moved: every place, building and battle in `rm-501`–`rm-600` already had a locator (Ctesiphon, Bostra, Housesteads, Lambaesis, the Pantheon, Hadrian's Villa, Betar, Rough Castle, Timgad, Monte Testaccio, Lugdunum, Eboracum, Abritus, Split, Carnuntum, the Milvian Bridge, Chrysopolis, Nicaea, Constantinople, the Lateran, the Vatican and the Arch of Constantine among them), so `migrate-places.js` was not run. For a later pass: the generic "Rome" points on `rm-513`, `rm-523`, `rm-525`, `rm-535` (the Templum Pacis wall would be right) and `rm-539`; `rm-546`'s and `rm-564`'s labels (the points are right, the label "Rome"; Porta San Sebastiano for the walls); `rm-532`'s Nicaea (an office, not a place); `rm-556`'s Abritus (the battlefield is disputed); `rm-574`'s Nicomedia, `rm-596`'s Antioch and `rm-600`'s Naissus (generic for the men).
+
+### B61 — `rm-601`–`rm-610`, The Christian empire: the Tervingi to Arcadius (2026-10-30)
+
+Run as B60, applied with B62 in one `batch.sh` run. Before applying, two date labels were changed by hand (`rm-601`'s "Peace on Danube" to "Peace made", `rm-606`'s "Sent to Egypt" to "Second law"; a place is not a date) and `rm-610`'s "Reigned (East)" became "Ruled the East". Commons answered 429 at the session's one test call: no picture was touched. The De Imperatoribus Romanis site, the main old source for `rm-603`, `rm-604` and `rm-610`, did not answer: every claim resting on it alone was dropped or re-sourced. **The old date lines carried places ("at Cauca", "at Milan", "at Thessalonica"), another event (the synod of 381 on the edict), an unconverted Roman day printed as a modern one ("3 October 382"), a birth year no source prints ("c. 346") and a list of laws standing for one decree.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-601` Tervingi | 6 | 8 → 7 | **The war of 367 – 369 and the revolt of 377 leave the line (no source opened gives them); Constantine's treaty of 332 one study's reconstruction**; Athanaric's peace on the ships, the dog-for-a-slave trade and Fritigern's creed each their author's. |
+| `rm-602` Battle of Adrianople | 7 | 8 → 7 | **"Barely a third escaped" is Ammianus's, and so are both of Valens's deaths (an arrow, or a burned cottage)**; the city Hadrianopolis in prose. |
+| `rm-603` Theodosius I | 7 | 7 → 8 | **Born 347 (Livius) with the Epitome's and Socrates's ages, not "c. 346"; proclaimed 19 January 379 (Socrates 16)**; the places leave the line; Zosimus hostile, Ambrose's oration a eulogy, Pacatus a panegyric. |
+| `rm-604` foederati | 7 | 8 → 9 | **"Foederati" a modern category, the treaty's terms argued; Jordanes ties the name to Athanaric's death, not to the treaty**; the Consularia's day not converted, so 382 alone; the Social War confusion goes. |
+| `rm-605` Edict of Thessalonica | 7 | 7 → 8 | **27 February 380 CE, the day the Grenoble edition prints for "III kal. Mart."; the place and the synod of 381 leave the line**; the heading's addressees, the people of Constantinople; Sozomen's reasons his. |
+| `rm-606` Theodosian decrees | 6 | 7 → 9 | **A modern label for three laws (CTh 16.10.10 – 12), each its own row**; the Serapeum told as Socrates tells it, 391 or 391/2; Zosimus's "394" goes (not in his text). |
+| `rm-607` Altar of Victory | 7 | 8 → 9 | **29 BCE from the Colosseum park (Dio dates it by Augustus's fifth consulship; "B.C. 29" is Cary's margin)**; Constantius's removal Ambrose's claim; "the following year's harvests" was "last year" in Letter 18; Eugenius's grant Paulinus's. |
+| `rm-608` Ambrose | 7 | 8 → 9 | **"Barred Theodosius from communion" (Theodoret's, and `rm-609`'s) becomes the letter urging penance**; the child's cry Paulinus's story; Augustine's baptism added. |
+| `rm-609` Massacre of Thessalonica | 7 | 7 → 8 | **The 7,000 is Theodoret's ("it is said"), not Sozomen's; the church-door scene the church historians', against Ambrose's private letter**; 390, also 391; the 30-day law's "382" goes (the Code gives consuls only). |
+| `rm-610` Arcadius | 6 | 7 → 8 | **"The division of 395" a modern way of speaking; born 377 (Livius), Augustus January 383 (16 in Socrates, 19 in Livius)**; Stilicho out of the questions; Synesius's speech no longer explains a purge. |
+
+**Read by eye.** *Confusability:* `rm-601`/`rm-602`/`rm-604` the people (Athanaric's ships), the battle (Cannae's comparison) and the status (Jordanes's renaming); `rm-603`/`rm-605`/`rm-606` the emperor (Frigidus), the law (the two bishops) and the laws (the shrines); `rm-607`/`rm-608`/`rm-609` the altar (Symmachus), the bishop (the basilica) and the massacre (Butheric); `rm-610` Eutropius's portrait. *Legend:* the child's cry, the church-door scene and Valens's cottage are their authors'. *Overlap:* `wh-488` dates the crossing 376 CE, as `rm-601` does; `gr-802` dates the Serapeum 391 only, against `rm-606`'s 391 or 391/2.
+
+### B62 — `rm-611`–`rm-620`, The Christian empire: Christianisation to Leo I (2026-10-30)
+
+Run as B61 and applied with it. No draft needed a hand change. **The old date lines carried a misread decade ("Elite shift from c. 340 CE", from "the 340s onwards"), a Justinianic act (529, the Academy's closure), a pilgrim's visit for a movement ("At Nitria c. 390"), another event's year as a book's first row ("Rome sacked 410 CE" on the City of God) and laws addressed to a bishop standing for his life.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-611` Christianisation of the Roman Empire | 7 | 7 → 8 | **"Elite shift c. 340" was Cameron's "from the 340s onwards", now his view in prose; "Justinian's laws 529" goes**; the one row is Pliny's report, c. 109 – 111 CE (Livius's governorship); Ehrman's estimate attributed and called conservative. |
+| `rm-612` metropolitan bishop | 6 | 8 → 7 | **Nicaea did not create the office: its canons treat it as established**; Ammianus's 137 bodies go (`rm-619`'s clue); no question uses "bishop"; the African senior-bishop rule and "archbishop" added. |
+| `rm-613` Desert Fathers | 7 | 7 → 7 | **A label modern writers use; "At Nitria c. 390" was Palladius's visit, now Scetis c. 330 (by tradition) and the Lausiac History 419 – 420**; the questions rewritten clear of `wh-492`'s Antony. |
+| `rm-614` Vulgate | 7 | 7 → 8 | **The name fixed on Jerome's text only in the 13th century; not all of it is his; "In 403 CE" out of the question**; Oea's plant was "ivy" in Jerome's letter, not "shrub". |
+| `rm-615` Augustine of Hippo | 8 | 8 → 9 | **The years out of the questions; the pears and "take up and read" his own retrospective telling, the ordination tears Possidius's**; bishop 395 (Livius) or c. 396 (the Stanford Encyclopedia). |
+| `rm-616` City of God | 7 | 7 → 8 | **"Rome sacked 410 CE" leaves the line: begun 412 or 413, completed 426**; 427 is in no source read; "began it in 412" stated as fact becomes two accounts. |
+| `rm-617` Donatism | 6 | 8 → 7 | **The opponents' name; Optatus and Augustine hostile witnesses**; the synod at Rome 2 October 313 CE (as `rm-592`), Arles 1 August 314, Carthage June 411; the unsourced "33 bishops at Arles" goes. |
+| `rm-618` Council of Chalcedon | 7 | 8 → 8 | **"Robber Synod" Leo's label; the council's own 520 against Leo's 600, the Liber Pontificalis's 1,200 gone**; "Peter spoke through Leo" left to `rm-620`. |
+| `rm-619` Damasus I | 6 | 7 → 8 | **The two law rows go: born c. 304 (one older account), bishop 366 – 384, died 11 December 384**; the 137 bodies Ammianus's everywhere; the law of 380 out of the questions. |
+| `rm-620` Pope Leo I | 7 | 8 → 7 | **The meeting with Attila told through Prosper and Jordanes; the vision of Peter and Paul a later legend; Genseric "is said to"**; Kirsch's days; Raphael's fresco set at Rome, the meeting near Mantua. |
+
+**Read by eye.** *Confusability:* `rm-611`/`rm-612` the process (Pliny, Victorinus) and the office (the provincial capital); `rm-613`/`rm-614`/`rm-615`/`rm-616` the monks (Pambo), the Bible (Oea's ivy), the man (the pears) and the book (Marcellinus); `rm-617`/`rm-618` the schism (the almoners) and the council (Proterius); `rm-619`/`rm-620` the two bishops of Rome (the basilica of Sicininus, the Mincius ford). *Legend:* the child's voice in the garden is Augustine's own telling, the vision of the apostles over Attila a later legend. *Overlap:* `wh-492` (Christian monasticism) and `rm-613` no longer share a clue; no `wh-` card covers Augustine.
+
+### B63 — `rm-621`–`rm-630`, The end of the western empire: the fall of the West to Attila (2026-10-30)
+
+Run as B62, applied with B64 in one `batch.sh` run. Before applying, `rm-626`'s labels "Vouillé" and "Islamic invasion" became "Defeated" and "Invaded" (a place is not a date) and `rm-628`'s "Leo's armada" became "Armada burned" (another man's name). `rm-621`'s `timeline` moved from 406 to 395 to match its new first row. **The old date lines carried a name ("Deposition Romulus Augustulus, 476 CE"), a later usurper's death ("Nepos killed 480 CE"), a king's title assumed from 395 and a day no source fetched prints (25 January 477).** The live `Alaric_I` term already carries the bare alias "Alaric", which the card plan says it should not claim (`wh-488`/`489` name Alaric II): left for the owner.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-621` Fall of the Western Roman Empire | 9 | 9 → 9 | **"Fall" a later label (Gibbon); 476 a convention; the provinces lost one by one in each source's voice (Britain and Gaul Zosimus's, Spain Orosius's, Africa 439 Marcellinus's)**; the name off the line. |
+| `rm-622` Stilicho | 7 | 8 → 7 | **The years out of the questions; Pollentia, Verona and Radagaisus go (their years disputed, and Pollentia is `rm-623`'s)**; Claudian's scene, Zosimus's death and Rutilius's charge each their author's. |
+| `rm-623` Alaric I | 7 | 9 → 8 | **The Busentus burial Jordanes's story; "king from 395" uncertain; "Visigoths" an identity that formed around him**; the ransom Zosimus's list without figures. |
+| `rm-624` Gothic sack of Rome | 8 | 8 → 9 | **24 August from one manuscript of Prosper (Bury); the third day Orosius's; Procopius's chicken hearsay in a why answer**; Augustine left to `rm-616`; the ancient share falls from six of eight to four of nine. |
+| `rm-625` Crossing of the Rhine | 6 | 7 → 8 | **31 December 406, also dated 405 (a view its author later gave up); the frozen river Gibbon's, not the sources'**; Prosper's consuls; into Spain autumn 409, Hydatius's day left out. |
+| `rm-626` Visigothic Kingdom | 7 | 8 → 9 | **418, Vouillé 507 and 711 on the line; "host and guest" and Cassiodorus coining "Visigoths" go (no page read supports them)**; the 418 or 419 dispute; Sidonius's Theoderic II. |
+| `rm-627` Vandal Kingdom | 7 | 7 → 7 | **The 80,000 is Victor of Vita's, counting every age, set against Procopius's 80 "chiliarchs"; Bury's 15,000 one estimate**; Boniface's invitation perhaps a legend; Carthage 19 October 439 from Prosper. |
+| `rm-628` Genseric | 7 | 7 → 7 | **Died January 477 (Bury), not 25 January; the succession rule no longer rests on Jordanes**; Carthage and the sack of 455 out of the questions. |
+| `rm-629` Flavius Aetius | 7 | 8 → 8 | **"The last of the Romans" Procopius's, of Aetius and Boniface together; the killing by the emperor's own hand Prosper's, not Procopius's**; patrician 434 one historian's date. |
+| `rm-630` Attila | 9 | 9 → 9 | **Joint rule c. 434 – 445, not "433 – 453"; the gold one historian's reckoning; Honoria's ring hedged**; Priscus's wooden trencher, Ildico's wedding night and Margus; the Mincius and the Catalaunian battle out of the questions. |
+
+**Read by eye.** *Confusability:* `rm-621`/`rm-622`/`rm-623`/`rm-624`/`rm-625` the process (the Britons' arms), the general (Rutilius's charge), the king (the Busentus), the sack (Sallust's house) and the crossing (Prosper's consuls); `rm-626`/`rm-627`/`rm-628` the two kingdoms (Aquitaine, the census) and the king (the fire ships); `rm-629`/`rm-630` the general (a hostage among the Huns) and the king (the trencher). *Legend:* the Busentus burial, Honorius's chicken and the frozen Rhine are their authors'. *Overlap:* `wh-488` agrees on 507 – 711; `wh-590` agrees with `rm-630`'s dates.
+
+### B64 — `rm-631`–`rm-640`, The end of the western empire: the Catalaunian Plains to the legacy of Rome (2026-10-30)
+
+Run as B63 and applied with it (B64's drafts finished first). Before applying, two of `rm-636`'s phrasings were reworded by hand ("the king of the Ostrogothic Kingdom" read badly with the answer in the blank). **The old date lines carried a Justinianic wall law ("City wall 413 CE") and the Lombards of 568 as the end of a war, the month of Ravenna's fall without a source, and an unsourced "493 – 553" for a kingdom.** `rm-639` and `rm-640` keep empty date lines (a debate and a legacy).
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-631` Battle of the Catalaunian Plains | 7 | 7 → 7 | **Jordanes's 165,000 dead his, and Jordanes a mid-6th-century narrator of doubtful reliability; the site disputed (Prosper's continuation puts it at the fifth milestone from Troyes), so no locator**; "night ended the battle" was Hydatius's and goes; no day in any source. |
+| `rm-632` Vandal sack of Rome | 7 | 7 → 8 | **The fourteen days Prosper's; 2 June only a 1912 encyclopedia's "it is said", in a why answer**; the two Procopius sources merged; "vandalism" coined in 1794 left out (no page read says so); the modern share rises from two to five. |
+| `rm-633` Ricimer | 6 | 8 → 8 | **The command from 456, not 457; died 18 August 472 (Bury, from John of Antioch)**; the five-month siege and the claims resting only on the De Imperatoribus Romanis site go; the years out of the questions. |
+| `rm-634` Romulus Augustulus | 7 | 7 → 9 | **476 "habitually" the end, Nepos's 480 in a why answer; his father never named bare**; the senate's embassy to Zeno, which repeated `rm-635`, replaced; the modern share from one to five. |
+| `rm-635` Odoacer | 7 | 8 → 8 | **His people disputed (Edico, Torcilingi, Sciri); Severinus's prophecy a saint's life; killed 15 March 493 (Bury)**; "not a bone in this wretch" goes (its source not shown on the page read). |
+| `rm-636` Ostrogothic Kingdom | 7 | 7 → 8 | **"493 – 553" replaced by 493, Theoderic's death 30 August 526, the last king 552 and the last towns 562 (Bury)**; the reign lengths each author's (Procopius 37 years, the Anonymus 33); Amalasuntha left to `rm-638`. |
+| `rm-637` Eastern Roman Empire | 8 | 8 → 9 | **A modern name: two courts from 395 to 1453, with 330 and earlier starts given; the wall law of 413 leaves the line**; the 320,000-pound treasury goes; Anthemius's walls, Zeno the Isaurian and Anastasius's treasury. |
+| `rm-638` Gothic War | 6 | 6 → 7 | **Procopius's name for his history; each scene in his voice; the Lombards of 568 and May for Ravenna leave the line**; Narses's 30,000 goes; the settlement law of 554. |
+| `rm-639` Historiography of the fall of the Western Roman Empire | 6 | 6 → 8 | **The ancient share from four of six to fewer than half; Demandt's list "some two hundred reasons" (the review prints 201, the plan 210)**; the answer's words out of the questions; Gibbon's "immoderate greatness" in context. |
+| `rm-640` Legacy of the Roman Empire | 8 | 8 → 8 | **The years out of the questions (1523/1524, 800, 1806); Justinian's law left to `rm-730`**; the Romance languages, Einhard's coronation, Philotheus's Third Rome; Saint-Denis and the Roman liturgy replace a thin sentence on English. |
+
+**Read by eye.** *Confusability:* `rm-631`/`rm-632` the battle (the ridge) and the sack (the Capitol's roof); `rm-633`/`rm-634`/`rm-635`/`rm-636` the kingmaker (Tortona), the boy (the diminutive), the king (Severinus) and the kingdom (the fish's head); `rm-637`/`rm-638` the East (the Isaurians) and the war (the women at Ravenna's gate); `rm-639`/`rm-640` the debate (Orosius's commission) and the legacy (Philotheus). *Legend:* Leo turning Attila and Theoderic's fish are their authors'. *Overlap:* `wh-436` dates the Byzantine Empire 330 – 1453; `rm-637` gives 395 with 330 as another start; `wh-438` agrees on 535 – 552.
+
+### B65 — `rm-641`–`rm-650`, The Roman army: the army to the military diploma (2026-10-30)
+
+Run as B64; applied after B66. Before applying, `rm-641`'s second phrasing (Polybius's levy, which `rm-647` also uses) was replaced with Suetonius on Augustus's pay and pensions; `rm-643`'s "Ilipa battle", `rm-645`'s "Cohorts at Ilipa" and `rm-648`'s "Galba refused" became "In use by", "Cohorts in use" and "Oath refused"; and `rm-649`'s "Rise costed 218 CE" row was cut, because 218 is Cary's margin year, not Dio's. LacusCurtius did not answer: every source on it was replaced, and Polybius, Suetonius, Tacitus and Josephus are read on Perseus. **The old date lines carried counts ("Tacitus's count 25 legions, 23 CE", "Term set 16 years"), another card's clue (Marius's levy of 107 BCE, `rm-295`'s), a poll-tax law of 325 on the cohort, commentary ("ten asses a day", "a quarter more") and two emperors' reigns on pay.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-641` Roman army | 9 | 12 → 11 | **The line's counts and Marius's 107 BCE go: no date line, as on `wh-344`; "Marian reform" a modern label**; Josephus's bloodless battles framed by his own purpose; 15,000 recruits a year one modern estimate. |
+| `rm-642` Roman legion | 9 | 9 → 10 | **The line was a count: empty; the legion's strength a modern reconstruction**; Dio's Gemina and Tacitus's list read in the Loeb and on Perseus; the legate, not the governor, commands; the late legion's smaller bases. |
+| `rm-643` cohort | 7 | 10 → 9 | **The poll-tax law of 325 (`rm-589`'s) and an unsourced 216 BCE go; the line is Ilipa, 206 BCE**; 480 men the modern figure, against Hyginus's 80-man century and Vegetius's 555 and 1,105. |
+| `rm-644` centurion | 8 | 9 → 10 | **Pullo and Vorenus were each other's rivals, not Caesar's; the Ligustinus question (a `rm-681` clue) replaced; the 15× and 30× pay an uncertain modern reckoning**; RIB 200 and Caelius's tombstone added. |
+| `rm-645` cohortal legion | 6 | 8 → 7 | **A modern name; the Marian credit the older modern view, against an allied origin; "Rhine mutiny 14 CE" leaves the line**; Velleius's thirty formations his; the old line names surviving only as officers' titles. |
+| `rm-646` legionary | 8 | 8 → 9 | **Dio 55.23 records a reward after twenty years, not a twenty-year enlistment; the line's counts become "Terms fixed 13 BCE" and "Rewards revised 5 CE"**; the two Latin Vegetius sources merged (one per language); Josephus's kit list. |
+| `rm-647` dilectus | 6 | 8 → 8 | **Polybius's levy one observer's picture that scholars dispute; Tiberius's complaint Tacitus's report**; 15,000 recruits a modern estimate; Vegetius's date debated; Ammianus on Valens's Gothic recruits; the modern share from one to four. |
+| `rm-648` sacramentum | 6 | 8 → 8 | **Vitellius's circle, not Tacitus, thought the oath idle; "two days later" is his "third of January"; Livy's tribunes' oath set against the older sacramentum**; 216 BCE and 1 January 69 CE. |
+| `rm-649` legionary pay | 7 | 8 → 9 | **The line's commentary and two reigns go: the mutineers' rate of 14 CE alone; Macrinus's 218 (Cary's margin) cut**; every figure in the questions attributed; Polybius's rates and the pay days dropped (no source read). |
+| `rm-650` military diploma | 6 | 6 → 6 | **The years out of the questions; the change after 140 one modern view; no source read dates the first diplomas under Claudius, so that start is left out**; Malpas 19 January 103 CE, Chesters 145 or 146 CE, the last auxiliary 203 CE. |
+
+**Read by eye.** *Confusability:* `rm-641`/`rm-642` the army (Zosimus on Constantine) and the legion (Gemina); `rm-643`/`rm-644`/`rm-645`/`rm-646` the unit (the Tungrians' report), the officer ("Bring another"), the organisation (Velleius's formations) and the soldier (Josephus's kit); `rm-647`/`rm-648` the levy (Tiberius's pretext) and the oath (the first man's words); `rm-649`/`rm-650` the pay (Domitian's quarter) and the diploma (the temple of Augustus). *Legend:* Josephus's drill and Vegetius's ancient legion are their authors' ideals. *Overlap:* `wh-344` (Roman legion) agrees.
+
+### B66 — `rm-651`–`rm-660`, The Roman army: the auxilia to the lorica segmentata (2026-10-30)
+
+Run as B64; applied before B65 (B66's drafts finished first). Before applying, five date labels that named a place or a man were changed by hand (`rm-651` "Levy for Macedon", `rm-652` "Ascoli decree", `rm-656` "Vesuvius rescue", `rm-658` "Marius's change", `rm-660` "Kalkriese finds" and "Corbridge hoard"), and `rm-657`'s "Byzantine encyclopaedia" became "a medieval Greek encyclopaedia" (a modern label). LacusCurtius did not answer: every source on it was replaced. **The old date lines carried another card's grant (the Antonine edict of 212 on the auxilia), a list standing for a date ("In Tacitus's list 23 CE"), a chapter title's span read as an adoption date ("c. 390 – 338 BCE" on the scutum) and a battle with no source for the weapon (Cannae on the gladius).**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-651` auxilia | 7 | 8 → 7 | **The 89 BCE grant goes to `rm-652` and 212 to `rm-545`: the line is Livy's levy of 171 BCE, as Cheesman reads it**; Tacitus's count of the auxilia his; Mons Graupius left to `rm-485`; the Batavians added. |
+| `rm-652` ala | 6 | 7 → 6 | **The grant at Asculum of 89 BCE (the turma Salluitana bronze, read in Amela Valverde 2021) replaces "90 – 89 BCE"**; the sixteen and twenty-four turmae Hyginus's, the turma's strength a modern reconstruction; Hadrian's Lambaesis speech left to `rm-684`. |
+| `rm-653` urban cohorts | 6 | 7 → 8 | **Dio's 6,000 in four divisions his; the X – XII numbering, Aurelian's barracks and an end under Constantine go (no source read)**; Sabinus left to `rm-462`; the will's 500 sesterces; no date line. |
+| `rm-654` vigiles | 7 | 8 → 8 | **Founded 6 CE from modern sources, not Cary's margin; still attested 362 CE**; the cohorts' strength a modern estimate; Egnatius Rufus left to `rm-835`; Paulus's duties of the prefect; the Trastevere guardhouse. |
+| `rm-655` Roman navy | 8 | 8 → 8 | **"31 BCE – 324 CE" Starr's frame, with the opposing view**; the first fleet left to `rm-191`; the unsourced "three of ten squadrons" goes; fleet strengths each their author's; the glossary's unsourced end in 476 goes. |
+| `rm-656` Classis Misenensis | 6 | 7 → 7 | **Founded c. 27 – 15 BCE, Starr's assumption, said so; the list of 23 CE leaves the line**; the defection of 69 Tacitus's, the rescue Pliny's nephew's; the awnings of the Colosseum the Historia Augusta's. |
+| `rm-657` gladius | 8 | 8 → 8 | **The line dates the sword: adopted c. 216 – 209 BCE (one modern view) and the oldest finds at Šmihel c. 175 BCE**; the Suda fragment Polybius's; blade lengths from finds; Mainz and Pompeii modern labels; the ancient share from seven of eight to four. |
+| `rm-658` pilum | 7 | 7 → 8 | **Adopted c. 390 – 360 BCE, one reconstruction; Marius's wooden pin Plutarch's story (101 BCE)**; the surviving shanks shorter than Polybius's figure. |
+| `rm-659` scutum | 7 | 7 → 9 | **"Adopted c. 390 – 338 BCE" was a chapter title's span: the line is empty**; Scaeva's holes 120 in the Oxford text and 230 in one translation, both given; "200,000 sesterces" a gift with no coin named. |
+| `rm-660` lorica segmentata | 7 | 7 → 7 | **The name only "modern" (no source read for the 16th century); the weights modern reconstructions; Kalkriese the probable site of Varus's defeat**; the Corbridge hoard dated c. 122 – 138 CE, not "buried". |
+
+**Read by eye.** *Confusability:* `rm-651`/`rm-652` the auxilia (the Batavians) and the wing (Hyginus's turmae); `rm-653`/`rm-654` the police (the will's 500) and the watch (Paulus's prefect); `rm-655`/`rm-656` the navy (Forum Julii) and the fleet (Pliny's galleys); `rm-657`/`rm-658`/`rm-659`/`rm-660` the sword (the right thigh), the javelin (Marius's pin), the shield (Scaeva) and the armour (Trajan's Column). *Legend:* Marius's pin and Scaeva's shield are their authors'. *Overlap:* no `gr-` or `wh-` card disagrees.
+
+### B67 — `rm-661`–`rm-670`, The Roman army: the galea to the siege tower (2026-10-30)
+
+Run as B66. Before applying, `rm-666`'s "Pyrrhus defeated" and `rm-667`'s "Vetera besieged" became "Model taken" and "Siege recorded"; `rm-669`'s and `rm-670`'s date lines, which dated sieges (Jotapata, Cremona, the Atuatuci, Avaricum, Masada) rather than the engines, were emptied and the cards marked undatable, as `rm-668`'s was by its agent (`rm-670`'s 57 and 52 BCE were also the Loeb translator's synopsis years, not Caesar's); and `rm-670`'s first phrasing no longer names the Atuatuci, whom `rm-668` uses. **The carry-over fault on `rm-664` is fixed: 104 BCE for the eagle as sole standard now rests on a modern edition's note to Pliny (Rackham's Loeb), and the prose says so.** `rm-663`'s "Mars Ultor completed 2 CE" was wrong: the temple was dedicated in 2 BCE. Two sources answer a script 403 or 500 (the RSC Advances DOI on `rm-662`, the Nova Tellus page on `rm-664`); both were read by their agents. `check-citations` reports one mismatch on `rm-662`: Crossref stores that paper's first author with given and family names swapped (given "Halldórsdóttir", family "H. H."), so the card's form is right. **The old date lines carried two sieges for a ram, two for a ballista, three for a tower, a list of camps' battles, and a man's death for a fortress.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-661` galea | 6 | 8 → 9 | **The type names (Montefortino, Imperial Gallic) modern schemes; Isidore's leather galea against the metal cassis**; Vegetius's "crosswise" crests go (the translation does not say it); Constantine's Christogram helmet; the modern share from one to five. |
+| `rm-662` caligae | 7 | 8 → 9 | **Six unsourced claims go (the officers, "caligati", Marius "from the caliga", Cicero's jibe, the scouts' boot, the Price Edict)**; Josephus's centurion and Juvenal's studded boots their authors'; the Elginhaugh finds and why leather survives at Vindolanda. |
+| `rm-663` signum | 6 | 8 → 7 | **Mars Ultor dedicated 2 BCE, not "completed 2 CE"; the standards perhaps first in a Capitoline temple**; Vegetius on savings kept with the standards; the York signifer (RIB 673). |
+| `rm-664` aquila | 7 | 8 → 8 | **104 BCE from Rackham's note to Pliny, said so; the "Marian reforms" a modern attribution; the third eagle's year left out (Dio under Claudius, Livius under Caligula)**; Varus out of the questions; the modern share from none to four. |
+| `rm-665` vexillum | 6 | 6 → 8 | **"Under Augustus" goes (only an unopened note); Agrippa's banner "sea-green", as the translation reads**; Caesar's signal to arms; Lollianus's inscription; the Pushkin vexillum left out (no source opened). |
+| `rm-666` marching camp | 7 | 7 → 9 | **The lesson from Pyrrhus's camp Frontinus's claim, with Plutarch's opposite version; "Before Pydna" goes**; Polybius's camp as a city of returning citizens; Josephus's city built on the sudden. |
+| `rm-667` legionary fortress | 6 | 6 → 8 | **"Rebuilt in stone 99 – 108 CE" loses "in Britain"; RIB 330 the Caerleon slab; 70 CE goes (no source)**; the 1,000 sesterces Suetonius's; legion size and area modern estimates; Inchtuthil without the nails (`rm-486`'s). |
+| `rm-668` battering ram | 8 | 8 → 8 | **The line dated two sieges: empty; the Carthaginian invention Vitruvius's claim against the Assyrian reliefs; Josephus the commander at Jotapata**; Jerusalem left to `rm-469`; the ancient share from seven of eight to four. |
+| `rm-669` ballista | 7 | 7 → 9 | **The name's change of meaning (Vitruvius's stone-thrower, Ammianus's arrow-shooter); the line's two sieges go**; Vegetius's "55 per legion" and the 600 m conversion go; the Fifteenth legion at Cremona (Tacitus's quintae decimae), not the Sixteenth. |
+| `rm-670` siege tower | 8 | 8 → 10 | **The line's three sieges go; the metre conversions go; Masada's year is whose (73 or 74) in prose**; the Masada question (close to `rm-472`'s) replaced by Vespasian's iron-plated towers. |
+
+**Read by eye.** *Confusability:* `rm-661`/`rm-662` the helmet (Isidore's cassis) and the boots (Josephus's centurion); `rm-663`/`rm-664`/`rm-665` the standard (Parthia's return), the eagle (Pliny's four beasts) and the flag (Agrippa's sea-green); `rm-666`/`rm-667` the camp (Pyrrhus) and the fortress (Domitian's rule); `rm-668`/`rm-669`/`rm-670` the ram (Caesar's terms), the engine (the Cremona ballista) and the tower (the jeering defenders). *Legend:* Marius's sole eagle and Frontinus's lesson from Pyrrhus are their authors'. *Overlap:* `gr-800` (torsion catapult) agrees with `rm-669`.
+
+### B68 — `rm-671`–`rm-680`, The Roman army: circumvallation to the ovation (2026-10-30)
+
+Run as B67. Before applying, `rm-673`'s "Caesar's phrase" and `rm-674`'s "Corbulo's canal" became "Phrase attested" and "Canal dug". `rm-680`'s rows still name the men whose ovations they date (Marcellus, Antony and Octavian, Plautius): each is the card's own matter, an instance of the rite, and is kept. **The old date lines carried four sieges for a technique, three battles for a battle order, three episodes for the testudo (one, Heracleum's 169 BCE, only a translator's margin year), Cary's margin year for a Tigris bridge (116 CE), two single uses of decimation that no source read prints, a man's death for decorations, and two ovations dated by the wrong war ("After Philippi 40 BCE" was the joint ovation of Antony and Octavian).** The card plan's note that bare "military engineering" is `wh-627`'s is out of date: `wh-627` is now Leonardo da Vinci.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-671` circumvallation | 7 | 7 → 9 | **The four sieges become "First attested 262 BCE" (Agrigentum, as `rm-190`); the ring rare, a modern count finds**; Josephus's three-day wall left to `rm-469`; the Alesia distances (the card's own conversion) go; Scipio's ring at Numantia Appian's. |
+| `rm-672` testudo | 7 | 7 → 8 | **The line's episodes go, the card undatable (Heracleum's 169 BCE a margin year); Polybius's "picked" maniples corrected**; Plutarch's kneeling men, Livy's circus testudo and Tacitus at Cremona each their author's; Dio dropped; the modern share from none to four. |
+| `rm-673` triplex acies | 6 | 7 → 7 | **Caesar's phrase (58 BCE), and a fixed drill-book formation a modern habit**; Livy 8.8 contradictory; Polybius's numbers his; the Ilerda question goes; no clue of `rm-645`'s or `rm-155`'s. |
+| `rm-674` Roman military engineering | 7 | 7 → 8 | **"Tigris bridged 116 CE" goes: 116 is Cary's margin, Dio says "at the beginning of spring"**; Corbulo's canal 47 CE (as `rm-444`); the Saldae tunnel inscription (EDH); Plutarch's Marius and Josephus dropped. |
+| `rm-675` Caesar's Rhine bridges | 7 | 7 → 7 | **Caesar the sole and self-promoting narrator, his ten days his; the Neuwied piles date by tree rings to the 15th or 16th century, so the site is unknown and no locator**; the answer's words out of the questions; Cato's call to hand Caesar over. |
+| `rm-676` disciplina militaris | 6 | 8 → 8 | **All three old questions gave the answer away; rewritten, decimation kept out**; two modern views (an ethic of restraint; elite control); Hadrian's DISCIPLINA AVG coin (OCRE); the altar century without a source goes. |
+| `rm-677` decimation | 7 | 8 → 8 | **Its rarity stressed; "commoner in the civil wars and under the emperors" goes; the line Livy's 471 BCE (tradition) and Crassus's revival of 71 BCE**; Polybius's procedure, Apronius and Antony each their author's. |
+| `rm-678` dona militaria | 6 | 7 → 7 | **"Caelius killed 9 CE" dated a man: no date line**; Caelius's tombstone (CIL XIII 8648) read on Ubi Erat Lupa; Polybius's spear and cup; Cato on Nobilior's cheap crowns; the corona civica out of the questions. |
+| `rm-679` corona civica | 7 | 7 → 8 | **The glossary's "saviour of the citizens" cited Pliny 16.5, which does not say it**; Scipio at the Trebia, Lepidus at fifteen, the OB CIVIS SERVATOS denarius; 27 BCE for Augustus's door; the ancient share from six of seven to four. |
+| `rm-680` ovation | 7 | 8 → 8 | **"After Philippi 40 BCE" was the joint ovation for not fighting each other (Lange); 13 November 36 BCE from Shipley's note; Postumius's ovation in Dionysius's voice, Cary's "503 B.C." another consulship's**; Marcellus 211 BCE and Plautius 47 CE added; the triumph left to `rm-176`. |
+
+**Read by eye.** *Confusability:* `rm-671`/`rm-672`/`rm-673` the ring (Numantia), the formation (Antony's kneeling men) and the battle order (the Helvetii); `rm-674`/`rm-675` engineering (the Saldae tunnel) and the bridges (the slanting piles); `rm-676`/`rm-677`/`rm-678` discipline (the sentry), decimation (Apronius) and decorations (Caelius); `rm-679`/`rm-680` the oak crown (Scipio) and the lesser triumph (myrtle). *Legend:* Manlius beheading his son, Postumius's ovation and Crassus scorning myrtle are their authors'. *Overlap:* no `gr-` or `wh-` card disagrees.
+
+### B69 — `rm-681`–`rm-690`, The Roman army: the primus pilus to the limitanei (2026-10-30)
+
+Run as B68. Before applying, date labels naming a man or a place were changed by hand (`rm-683` "Still at Mainz"; `rm-684` "Caligula's coin", "Galba's speech", "At Lambaesis"; `rm-686` "Palaestina law"), `rm-685`'s line ("Julian's promise 360 CE", another man's act sorting a Republican custom into late antiquity) was emptied, and `rm-690`'s "Ranks formalised 337 – 378 CE" (a book chapter's period, as one review summarises it) was cut, leaving the law of 29 April 409 CE. Two `rm-682` DOIs (MDPI) answer a script 403; both were read in Europe PMC. `rm-683` was re-applied after `batch.sh`: Piso's Tyche article is cited with the year Crossref gives (1992; the volume is dated 1991). The live `Donativum` term is dated from 41 CE, `rm-431`'s Claudius; `rm-685` carries no date line, so the two no longer disagree. **The old date lines carried a camp prefect's riot as a primus pilus's (Aufidienus Rufus, 14 CE), a late inscription whose page now sits behind a bot wall, a reign range for a levy ("Severan levies 193 – 235 CE"), a law shared with another card (325 CE on both the annona and the granary), a Justinianic law (534 CE) and a range made from a run of court cases ("Egyptian cases 114 – 142 CE").**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-681` primus pilus | 6 | 8 → 7 | **Aufidienus Rufus was a camp prefect, not a primus pilus: his row and the Novae inscription's go, no date line**; Vegetius's four companies his; Crastinus and Juvenal's eagle; a one-year term doubted; `rm-644`'s clues kept out. |
+| `rm-682` Augusta Emerita | 6 | 7 → 7 | **The city itself replaces the general text on veteran colonies; 25 BCE the year Dio tells it under, given to modern accounts**; Strabo's Turduli, the forum's Aeneas group; Agrippa's theatre date, the bridge and Ausonius (the edition reads Hispalis) go. |
+| `rm-683` canabae | 5 | 8 → 8 | **"The Severans turned canabae into towns" goes: Severus chartered only Apulum and Potaissa, probably in 197, and canabae lived on (Piso)**; canabenses still at Mainz in 255 CE; Herodian quoted as he says it; the Egyptian cases in prose only. |
+| `rm-684` adlocutio | 6 | 8 → 8 | **Nicaea's 364 stood only on a translator's margin: in prose without a year**; Caligula's ADLOCVT COH sestertius (OCRE), Galba's speech of 10 January 69 CE, Hadrian at Lambaesis in 128 worded apart from `rm-507`. |
+| `rm-685` donative | 6 | 8 → 9 | **Galba's "choosing soldiers, not buying them" Tacitus's; Marcus Aurelius's refusal Dio's epitome's; Julian's five gold pieces and a pound of silver Ammianus's**; no date line; `rm-431`, `rm-649` and `rm-653`'s clues kept out; the modern share from two to five. |
+| `rm-686` annona militaris | 6 | 7 → 8 | **The Severan origin one modern view, against a "historiographical myth"; the reign range goes**; three Theodosian Code laws of 325, 360 and 409 as the Grenoble edition prints them; Constantine's law out of the questions. |
+| `rm-687` valetudinarium | 6 | 8 → 8 | **Two Latin sources broke the one-per-language rule: Vegetius now in Clarke's English; the Digest and the glossary's "2nd-century jurist" go**; the sick list (Tab. Vindol. 154) its document's figures; the builders of Tab. Vindol. 155 "probably" for the hospital; Asclepius at Novae. |
+| `rm-688` horreum | 6 | 8 → 8 | **The rations law of 325 left to `rm-686`; "no stoke-holes" goes with its LacusCurtius source**; the Mumrills report for buttresses and vents; South Shields rebuilt as a depot 205 – 207 CE; Julian's new granaries Ammianus's. |
+| `rm-689` Vindolanda tablets | 7 | 7 → 7 | **The main question repeated `rm-854`'s (Severa's own hand) and the strength report is `rm-643`'s and `rm-687`'s: replaced by the Brittunculi, the socks and Lepidina's invitation**; the 50,000-man figure the online editors'; first found 1973. |
+| `rm-690` limitanei | 6 | 8 → 8 | **"534 CE" out of a question and Justinian's African law gone (its source failed TLS); the peasant-militia view set against offensive campaigns**; the Notitia and the ripenses; Procopius from Atwater's translation. |
+
+**Read by eye.** *Confusability:* `rm-681`/`rm-682`/`rm-683` the officer (Crastinus), the colony (the Turduli) and the settlement (Apulum); `rm-684`/`rm-685` the address (Caligula's sestertius) and the gift (Julian's pound of silver); `rm-686`/`rm-687`/`rm-688` the levy (the hundred pounds of gold), the hospital (Asclepius) and the granary (Mumrills); `rm-689`/`rm-690` the tablets (the socks) and the frontier troops (Procopius's complaint). *Legend:* the Historia Augusta's frontier lands under Severus Alexander are its claim. *Overlap:* no `gr-` or `wh-` card disagrees.
+
+### B70 — `rm-691`–`rm-700`, The Roman army to Government, law and citizenship: the laeti to the comitia (2026-10-30)
+
+Run as B69. Before applying, `rm-692`'s "Nazarius' speech" and "Seen in Rome" became "Panegyric given" and "In procession", and `rm-698`'s "On Piso" became "Piso decree". `rm-696`'s 216 BCE (the moment Polybius describes) and 28 – 27 BCE (Augustus's claim) and `rm-700`'s 14 CE are years the translators print, not the authors; each is the collection's standing year for that event (Cannae, the first settlement, Tiberius's accession), and the prose says whose. **The old date lines carried a range made from two separate laws ("399 – 400 CE" on the laeti), the battle of Strasbourg for a cavalry type that Ammianus there calls cataphracts, commentary ("Polybius models 216 BCE"), and a year and a place Livy does not print ("Orchestra seats 194 BCE").**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-691` laeti | 5 | 8 → 10 | **"399 – 400 CE" joined two laws: now the land law of 5 April 399 and the levy law of 30 January 400, after the panegyric of 296 or 297**; Julian's offer of young laeti his letter, quoted by Ammianus; the modern share from two of eight to half; the name's meaning left out (no readable source). |
+| `rm-692` clibanarii | 5 | 7 → 9 | **The riders were scattered among the infantry, not "beside" the emperor; the Strasbourg passage says cataphracts, so 16.12.22 replaces it; the "oven" origin one translator's note against another's**; Nazarius's panegyric of 1 March 321. |
+| `rm-693` Strategemata | 6 | 6 → 7 | **84 – 96 CE a modern argument (Domitian named Germanicus, never deified); book 4's authorship debated**; Frontinus's career left to `rm-990`; the Domitian–Chatti question (close to `rm-752`) replaced; Polyaenus's Greek collection as a contrast. |
+| `rm-694` Vegetius | 6 | 6 → 6 | **"Written between 383 – 450 CE" a modern bracket, not a writing span; his march rate his "old legion"'s**; "cheaper to train citizens than hire foreigners" goes (not in the Latin read); "300 manuscripts" in a question becomes "hundreds". |
+| `rm-695` virtus | 6 | 6 → 8 | **Polybius no longer says the Latin word: he speaks of Roman valour in his translator's English; Sallust's "virtus omnia domuerat" read on the page**; the Honos and Virtus coin RRC 403/1; the one sentence of debate is on the word itself, apart from `rm-676`'s. |
+| `rm-696` Roman constitution | 7 | 7 → 9 | **A modern name for something never written down; the line's labels say what the years are ("Described as of", "Augustus's claim")**; Lycurgus (`gr-866`'s), the state "handed back" (`rm-091`'s) and the year-end replacement (`rm-711`'s) out of the questions; Cicero's Cato. |
+| `rm-697` Roman Senate | 8 | 8 → 9 | **18 BCE was Cary's margin (Dio names the consuls): the year now from Livius's Augustus chronology; "Cut to 600" becomes "Purged"**; the late senates' criminal cases and the "603" last mention go (no source read); its end in the 7th century, the Curia a church. |
+| `rm-698` senatus consultum | 6 | 6 → 8 | **Every claim that rested only on Smith's dictionary goes or rests on the decree's own text**; Gaius's definition; the Bacchanalian bronze of 7 October 186 BCE; the decree on Piso of 10 December 20 CE; the years and figures out of the questions. |
+| `rm-699` senatorial order | 6 | 6 → 8 | **The ship-law question repeated `rm-845`'s: replaced by Livy's seats at the Roman Games; "194 BCE" and "orchestra" go**; the census figures each writer's (Dio 400,000 then a million; Suetonius 800,000 to 1,200,000), never merged. |
+| `rm-700` comitia | 7 | 8 → 9 | **"14 CE" out of a question; the move from the Comitium to the Forum in 145 BCE added (Cicero's Crassus faced the Forum)**; Botsford and Polybius replace five LacusCurtius sources; Tacitus prints no year for the elections' transfer. |
+
+**Read by eye.** *Confusability:* `rm-691`/`rm-692` the settlers (the Notitia's prefects) and the riders (Praxiteles's statues); `rm-693`/`rm-694` the book (strategy against stratagem) and the writer (the deified Gratian); `rm-695` the word (Sallust's young men); `rm-696`/`rm-697`/`rm-698`/`rm-699`/`rm-700` the constitution (Cicero's Cato), the Senate (Dio's three hundred), the decree (Gaius), the order (the broad stripe) and the assemblies (yes or no). *Legend:* Vegetius's ancient legion is his ideal; Romulus's Senate is what Roman writers said. *Overlap:* `gr-866` (mixed constitution) and `wh-341` (Roman Senate) agree.
+
+### The seventh hundred, in sum
+
+`rm-601`–`rm-700` (the close of the Christian empire, the end of the western empire, the whole of the Roman army deck and the opening of Government, law and citizenship) are done: 754 sources became 807 and 75 glossary entries were rewritten. `rm-audit.js --range=rm-601:rm-700` reads 1 card clean; the rest are 99 cards with no picture (`I.none`: only `rm-669` has one, and Commons answered 429 at the session's one test call, so "Pictures to redo" holds a verdict for each), 45 `S.chip?` false positives (English BMCR reviews of German-, French- and Italian-titled books), 10 advisory `W.not-why`, one note-only `Q.sibling` (`rm-653`'s will bequests against `rm-431`'s donativum, a different angle) and 6 `L.missing` that are deliberate (below). LacusCurtius, the De Imperatoribus Romanis site, OpenEdition and Persée did not answer all session: Dio, Ammianus, Procopius, Zosimus, Jordanes, Polybius and the Loebs are read on archive.org and Perseus. B61 – B64 were applied two batches to a `batch.sh` run, then B66 before B65 and B67 – B70 in order.
+
+What the seventh hundred found, again and again:
+- **The narrators named for what they are.** Ammianus a pagan officer who gives Valens two deaths; Zosimus a pagan hostile to Theodosius and Constantine; Theodoret's church-door scene and 7,000 dead at Thessalonica (not Sozomen's); Jordanes a mid-6th-century narrator of doubtful reliability (the Busentus burial, the 165,000 dead, Attila's wedding night); Prosper's fourteen days and Leo's meeting with Attila; Procopius's chicken named Roma as hearsay; Victor of Vita's 80,000 as every age counted; Caesar the self-promoting sole narrator of his bridges; Josephus the defender of Jotapata; Vegetius's "ancient legion" an ideal; the Historia Augusta's frontier lands and awnings its claims.
+- **A modern label as ancient fact.** The fall of the Western Roman Empire, the Eastern Roman Empire, foederati, the Edict of Thessalonica, the Theodosian decrees, Christianisation, the Desert Fathers, Donatism (its opponents' name), the Robber Synod (Leo's word), the cohortal legion, the Marian reforms, lorica segmentata, triplex acies as a manual, the Mainz and Pompeii gladius types and the Roman constitution are each said to be modern, or their opponents', with whose they are.
+- **A translator's margin read as the author's.** Cary's 18 BCE for the Senate's purge, 116 CE for the Tigris bridge and 218 CE for Macrinus's letter; the margin 169 BCE for Heracleum's testudo; 364 for the adlocutio at Nicaea; the Loeb synopsis's 57 and 52 BCE for Caesar's siege towers; 503 BCE for Postumius's ovation (another consulship). Each was cut, or kept only as the collection's standing year with whose it is.
+- **Another event on the line.** The synod of 381 on the edict of 380; Rome's sack of 410 on the City of God; Justinian's laws of 529 and 534; the Theodosian Walls on the Eastern empire; the Lombards of 568 on the Gothic War; sieges dating a ram, a ballista, a tower and a ring; a man's death for the dona militaria; Pyrrhus's battle and Julian's promise.
+- **A figure no source gives, or a range built from separate things.** "c. 346" for Theodosius's birth, "3 October 382" converted from a Roman day, "399 – 400 CE" from two laws, "c. 390 – 338 BCE" from a chapter title, "Egyptian cases 114 – 142 CE", the 7,000 vigiles, legion and cohort sizes (now modern reconstructions), the census of senators (Dio and Suetonius each their own).
+- **Wrong facts the old cards stated.** Mars Ultor "completed 2 CE" (dedicated 2 BCE); Pullo and Vorenus "Caesar's rivals" (each other's); Aufidienus Rufus a primus pilus (a camp prefect); Dio 55.23 a twenty-year enlistment (a reward after twenty years); the Sixteenth legion at Cremona (the Fifteenth); "the following year's harvests" ("last year"); Nicaea creating the metropolitan (its canons assume him); the frozen Rhine (Gibbon's, not the sources').
+- **The carry-over on `rm-664`** is fixed: 104 BCE for the eagle as the legions' sole standard rests on a modern edition's note to Pliny, and the prose says so.
+
+Overlap notes for the owner (nothing was edited): `wh-436` dates the Byzantine Empire 330 – 1453 against `rm-637`'s two courts from 395 (330 given as another start); `gr-802` dates the Serapeum 391 against `rm-606`'s 391 or 391/2; `wh-488`, `wh-590`, `wh-438`, `wh-341`, `wh-344`, `wh-492` and `gr-866` agree. The live `Alaric_I` term carries the bare alias "Alaric" (the card plan says it should not: `wh-488`/`489` name Alaric II), and the live `Donativum` term is dated from 41 CE (`rm-431`'s Claudius). The card plan's note that bare "military engineering" is `wh-627`'s is out of date (`wh-627` is now Leonardo da Vinci).
+
+### Locators (2026-10-30, the seventh hundred)
+
+None was added or moved: every place, building and battle in `rm-601`–`rm-700` that has somewhere to stand already had a locator with the right point (Adrianople, Thessalonica, the Curia Julia, Sant'Ambrogio, Hippo Regius, Bethlehem, Chalcedon, Mainz, Toulouse, Carthage's Byrsa, Misenum, Vetera, Malpas, Mérida, Vindolanda and the Comitium among them), so `migrate-places.js` was not run. The six `L.missing` are deliberate: the Catalaunian Plains and Caesar's Rhine bridges have disputed sites, the Ostrogothic Kingdom wants a hand-drawn shape (Ravenna its anchor), and canabae, the valetudinarium and the horreum are kinds of building with no single place. For a later pass, eight labels read as the card's own term where a place name belongs: `rm-607` (Curia Julia), `rm-613` (Scetis, at Wadi El Natrun), `rm-618` (Chalcedon), `rm-625` (Mainz), `rm-626` (Toulouse), `rm-632` (Rome), `rm-637` (Constantinople) and `rm-689` (Vindolanda). `rm-602`'s point is the city; the battle article may carry a better one.
+
+### B71 — `rm-701`–`rm-710`, Government, law and citizenship: the tribal assembly to the censor (2026-10-30)
+
+Run as B70, from a fresh branch off `main` after #603 merged. The notes for every pair named the siblings' clues to keep apart (`rm-700`'s Forum move and the elections given to the Senate, `rm-105`'s concilium, the peregrine praetor kept for `rm-719`, the ballot laws against the bribery laws, the Commentariolum's "novus sum" kept for `rm-703`). After `batch.sh`, `rm-706`'s first question was reworded: `check-cards` read "Caninius Rebilus" as a modern scholar's name. Five glossary entries rested on LacusCurtius pages that no longer answer and were rewritten; `rm-709`'s and `rm-710`'s agree with the new cards and were left. **The old date lines carried counts on the line ("35 tribes", "Most in a year 25", "In Pomponius' day 18", "Number 6 a year", "Sulla's 20", "26 pairs"), labels naming men ("Gabinian law", "Coelian law"), Commodus's reign on the suffect consul and a year Dio does not print (45 BCE for the aediles of Ceres, Cary's margin).**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-701` comitia tributa | 6 | 7 → 6 | **"35 tribes from 241 BCE" a count: now the traditional 447 BCE (the quaestors first elected by the tribes, as `rm-118`) and 241 BCE, the last tribes made**; the jurist in Gellius's three kinds of assembly; the modern doubt whether a separate whole-people tribal assembly existed; the vote on the manumission tax in camp. |
+| `rm-702` leges tabellariae | 6 | 6 → 7 | **The labels name no law-giver: "First ballot law 139 BCE", "Last ballot law 107 BCE"**; Cicero's four laws from his dialogue, his brother's complaint and his own showing of the tablet; the Longinus voting denarius of 63 BCE; the jurors' tablets and "puncta" go (no source read). |
+| `rm-703` Commentariolum Petitionis | 6 | 6 → 8 | **64 BCE "if genuine": the authorship left open (a later exercise, or even Marcus himself)**; the title from its own last sentence; "novus sum, consulatum peto, Roma est" kept here; the whitened toga and the nomenclator left to `rm-704`. |
+| `rm-704` ambitus | 6 | 7 → 8 | **Polybius's death penalty his claim, set against late Republican practice; Livy's first law of 432 BCE labelled Traditional**; the consular law of 67 BCE and the ten years' exile of 63 BCE Dio's; Smith's middlemen and Augustus go; the `quote` block (Suetonius on Augustus's election law) is another pass's and stays. |
+| `rm-705` curule chair | 7 | 7 → 9 | **The folding stool, the gold overlay and the chairs sent to kings rested only on Smith: cut**; Livy's Etruscan borrowing his belief; Gellius on the name; Plutarch on the patron's tie at Marius's trial; the Furius Crassipes denarius of 84 BCE (RRC 356/1). |
+| `rm-706` suffect consul | 6 | 6 → 8 | **The old line was counts and Commodus's reign: now the one-day consulship of 31 December 45 BCE**; Cicero's joke his; Dio's twenty-five consuls under Cleander his epitome's, not the Historia Augusta's; terms of six, then two or four months under the emperors. |
+| `rm-707` praetor | 7 | 7 → 8 | **"In Pomponius' day 18" a count: prose only; the peregrine praetor left to `rm-719`**; the traditional 366 BCE, the provincial pair of 227 BCE and six a year from 197 BCE; Messala on the lesser authority (Gellius); Dio's fourteen and sixteen under Caesar. |
+| `rm-708` aedile | 7 | 7 → 8 | **45 BCE for the aediles of Ceres was Cary's margin: 44 BCE as one modern account brackets Pomponius**; the plebeian pair of 494 BCE by tradition; Mancinus stoned at a courtesan's door (Gellius) and the Ogulnii's she-wolf replace the slave-sale ticket (`rm-804`'s) and Agrippa (`rm-382`'s). |
+| `rm-709` quaestor | 7 | 7 → 8 | **Sulla's twenty and Caesar's forty Tacitus's and Dio's, off the line; 447 BCE by tradition and the plebs admitted 421 BCE, as `rm-118`**; the "office for sale" was Tacitus's complaint at Dolabella's proposal, not Claudius's act; Cato the Younger and his clerks. |
+| `rm-710` Roman censor | 7 | 7 → 8 | **"26 pairs, 443 – 294 BCE, per Livy" a count and a range from a list: now 443 BCE by tradition, the first plebeian censor 351 BCE and the last Republican pair 22 BCE**; Gellius's joke from a speech of Scipio Aemilianus; Cato and Manilius; Domitian censor for life (Dio). |
+
+**Read by eye.** *Confusability:* `rm-701`/`rm-702` the assembly (the jurist's three kinds) and the ballot laws (the Longinus coin); `rm-703`/`rm-704` the handbook ("this is Rome") and the crime (Polybius's Carthage); `rm-705`/`rm-706` the chair (Crassipes's coin) and the replacement (Caninius); `rm-707`/`rm-708`/`rm-709`/`rm-710` the judge (Messala), the city's officer (Mancinus), the paymaster (Cato's clerks) and the moral review (Gellius's jester). *Legend:* the regal and early-Republic first years of the offices are tradition, labelled so. *Overlap:* no `gr-` or `wh-` card disagrees.
+
+### B72 — `rm-711`–`rm-720`, Government, law and citizenship: the promagistrate to Roman law (2026-10-30)
+
+Applied with B73 in one `batch.sh` run. The notes split two clashes inside the hundred before any draft: Publilius Philo's command and Pompey's five-year law went to `rm-740`, leaving `rm-711` the idea of prorogation (Polybius, Scipio in Spain); Gaius's spondeo was taken out of `rm-719`'s questions by hand (it is `rm-732`'s). After `batch.sh`, `rm-717`'s second question was reworded ("Porcius Laeca" read as a modern scholar's name) and re-applied, and `rm-712`'s Livy question cut to 34 words. **The old date lines carried another man's election on the new man ("Varro elected 216 BCE"), Augustus's naming on auctoritas (16 January 27 BCE, another event), a man and a wrong year on the appeal ("Publicola's law 508 BCE") and Scipio's election and Pompey's law on the promagistrate.** `rm-711` dates the first prorogation 326 BCE, the year it took effect as a modern review prints it, where Livy puts the vote in the consular year Varro's count makes 327; `rm-740` follows.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-711` promagistrate | 7 | 7 → 8 | **The first prorogation 326 BCE (the vote in 327, Livy's consular year) and routine from 146 BCE, one modern view**; Polybius's lever of the senate; Scipio chosen for Spain holding no office; a Marcus Antonius pro consule on a Corinth verse inscription; Philo and the five-year law left to `rm-740`. |
+| `rm-712` auctoritas | 7 | 8 → 9 | **"Named Augustus 16 January 27 BCE" dated another event: no date line**; Res Gestae 34 read on Livius and The Latin Library (one translator renders the word "rank"); the auctoritas patrum in Livy; the guardian's sanction and the seller's warranty from Gaius; the golden shield kept out. |
+| `rm-713` dignitas | 7 | 7 → 8 | **Caesar's claim his own self-justification, set beside Cicero's private scorn to Atticus**; "cum dignitate otium"; dignitas always relative (an English review of Rilinger); the nine years and the morning callers go (`rm-814`'s). |
+| `rm-714` clientela | 7 | 7 → 8 | **Dionysius's Romulus his own account under Augustus, an ideal not a record; "patronage" the historians' word**; the Twelve Tables' accursed patron; Greek cities' senatorial patrons; an unsourced inheritance claim goes. |
+| `rm-715` novus homo | 7 | 7 → 9 | **"Varro elected 216 BCE" another man's event: no date line**; Plutarch's Cato, Sallust's hand-to-hand consulship (Marius's scars are `rm-294`'s), Cicero's speech on the agrarian law (the Commentariolum left to `rm-703`); "never a patrician" and "Sextius the first new man" go. |
+| `rm-716` Roman citizenship | 9 | 9 → 10 | **212 CE in prose only, as `rm-545`; every LacusCurtius source replaced**; Livia's Gaul, the officer who bought his citizenship in Acts 22, Claudius's false citizens beheaded; grants rare under the Republic (one study). |
+| `rm-717` provocatio | 6 | 7 → 7 | **"Publicola's law 508 BCE": now Traditional 509 BCE, the third Valerian law of 300 BCE and the PROVOCO denarius of 110 – 109 BCE (RRC 301/1)**; the first two laws doubted by modern historians; Gavius and Paul out of the questions; Smith goes. |
+| `rm-718` lex Plautia Papiria | 5 | 7 → 5 | **"Of 89 BCE" out of a question; Smith's consuls, "plebiscite" and late enrolments go**; Weber's open Tyche article sets it beside the lex Julia; Cicero quotes only the clause his case needed; Archias probably acquitted (an English review of Coşkun). |
+| `rm-719` peregrinus | 6 | 7 → 8 | **"Between a citizen and a peregrinus" is in neither Gaius nor Pomponius: the question rests on Gaius's home and foreign praetor**; Harpocras and Pliny's letter; the Latins sent home (one view); single names on Lusitanian stones; the spondeo question replaced (`rm-732`'s). |
+| `rm-720` Roman law | 9 | 9 → 10 | **Two Latin sources broke the one-per-language rule: the Law of Citations and its Papinian question go (`rm-728`'s)**; Gnaeus Flavius's calendar; the casuistic style beside Exodus and Deuteronomy; the Reception and England's common law; the formulary and Augustan jurist questions left to `rm-724` and `rm-725`. |
+
+**Read by eye.** *Confusability:* `rm-711`/`rm-712` the extended command (Scipio) and the standing (the Res Gestae); `rm-713`/`rm-714`/`rm-715` the honour (Caesar's soldiers), the bond (the accursed patron) and the outsider (Plutarch's Cato); `rm-716`/`rm-717`/`rm-718`/`rm-719` the status (Livia's Gaul), the appeal (the Valerii), the grant (the sixty days) and the foreigner (Harpocras); `rm-720` the law (Flavius). *Legend:* the first two Valerian laws of appeal are tradition. *Overlap:* `wh-363` (Roman law) and `wh-364` (Roman citizenship) agree.
+
+### B73 — `rm-721`–`rm-730`, Government, law and citizenship: the civil law to Justinian's Code (2026-10-30)
+
+Applied with B72. The law deck read its texts on the Grenoble Roman Law Library (Gaius in Poste's English, the Digest and the Theodosian Code in Latin, Justinian's Institutes in Moyle's English) and Roby's and Greenidge's handbooks on archive.org, one Latin source a card at most. The notes kept Gaius 1.1 for `rm-721` and Hermogenian and Ulpian's slavery for `rm-722`, the Law of Citations for `rm-728`, Ulpian on Tyre for `rm-780` and Tribonian for `rm-729`. `rm-724`'s formulas law is cited as CJ 2.58.1 in Scott's numbering (2.57.1 in Krueger's). **The old date lines carried another office on the law of nations ("Foreign praetor 242 BCE"), a range from a century guess ("Lex Aebutia c. 200 – 100 BCE"), a vague range for Gaius ("c. 150 – 200 CE"), an unsourced prefecture ("Guard prefect 205 CE") and "Confirmed 533 CE" for the Digest's promulgation.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-721` ius civile | 6 | 7 → 7 | **The mancipation question used `rm-731`'s clue: replaced by Quintus Mucius's eighteen books (Pomponius)**; Gaius's opening definition; Justinian's Institutes on Solon, Draco and the Quirites; Papinian on the honorary law; Smith goes. |
+| `rm-722` ius gentium | 6 | 7 → 8 | **"Foreign praetor 242 BCE" another office: no date line; Gaius 1.1 left to `rm-721`**; Hermogenian's wars and kingdoms; Ulpian's slavery and manumission; Cicero's ancestors in the De officiis; the Clusium question (`rm-123`'s) replaced. |
+| `rm-723` edictum perpetuum | 6 | 6 → 8 | **67 BCE from Greenidge, not Cary's margin; "Cornelian law" becomes "Edicts binding"; Julianus's revision under Hadrian given no year**: `wh-363`'s "c. 130 CE" has no source the agent could find; Cicero's "annual law" against Verres. |
+| `rm-724` formulary procedure | 6 | 6 → 6 | **The invented range goes: the Julian law of 17 BCE that ended most old actions and the law of 342 CE that banned the formulas; the Aebutian law's date disputed**; "formulary procedure" the modern name; Gaius's vines and trees; the four parts of a formula. |
+| `rm-725` ius respondendi | 5 | 6 → 7 | **Pomponius a 2nd-century account surviving only as a Digest excerpt, one view that he projected his own age back; what the grant meant still disputed**; Augustus, Masurius Sabinus under Tiberius, Hadrian's rescript; the Law of Citations left to `rm-728`. |
+| `rm-726` Institutes of Gaius | 6 | 6 → 7 | **Written c. 161 CE: Antoninus Pius is not "divus" in book 1 but is in book 2 (Greenidge's introduction to Poste)**; recognised at Verona in 1816 under Jerome's letters; the Oxyrhynchus and Cairo leaves; Justinian's commissioners kept its words; the gall-nut story goes. |
+| `rm-727` Ulpian | 7 | 8 → 7 | **"Guard prefect 222 CE": now his rise in 222 CE and his murder, 223 CE or 228 CE (the year disputed)**; Dio the narrator, not a witness in Rome; "more than a third of the Digest" becomes about a third, 2,462 excerpts by one 19th-century count; Tyre and the life table kept out. |
+| `rm-728` Papinian | 6 | 7 → 7 | **"Guard prefect 205 CE" rests only on a Loeb footnote: cut; killed 212 CE; the Historia Augusta named as late, with forgeries, and its own doubt of the fratricide story**; the notes annulled in 321 CE (or 324); the Law of Citations of 426 CE; the old glossary's "treasury advocate under Severus" corrected. |
+| `rm-729` Digest | 7 | 7 → 7 | **"Confirmed 533 CE" becomes the commission of 15 December 530, the promulgation of 16 December 533 and force on 30 December 533**; the 2,000 books, three million lines and 150,000 lines Justinian's own figures; interpolations an open debate; the manuscript taken from Pisa in 1406. |
+| `rm-730` Codex Justinianus | 7 | 7 → 7 | **Two editions, each dated: commissioned 13 February 528, first edition 7 April 529, second 16 November 534, in force 29 December 534**; Tribonian out of the questions; the Fifty Decisions and the index of the lost first edition on an Oxyrhynchus papyrus; the unsourced "12 books" goes. |
+
+**Read by eye.** *Confusability:* `rm-721`/`rm-722` the citizens' law (Mucius) and the law of nations (Hermogenian); `rm-723`/`rm-724`/`rm-725` the edict (Cicero's annual law), the formula (the four parts) and the right to answer (Sabinus); `rm-726`/`rm-727`/`rm-728` the textbook (Verona), the jurist killed by the guard (Dio's night attack) and the jurist killed by the axe; `rm-729`/`rm-730` the anthology (Pisa's manuscript) and the code (the lost first edition). *Legend:* the Historia Augusta's Papinian is its claim. *Overlap:* `wh-363` dates Julianus's edict c. 130 CE, which no source read here gives; `wh-438` agrees.
+
+### B74 — `rm-731`–`rm-740`, Government, law and citizenship: mancipatio to the proconsul (2026-10-30)
+
+Applied with B75 in one `batch.sh` run. The notes kept the bronze and scales for `rm-731` (out of `rm-733`'s questions), Gaius's spondeo for `rm-732`, Cicero's sky, sun, water and earth for `rm-736`, Gavius for `rm-737`, Trajan's reply on the Christians for `rm-738` (his firemen letter for `rm-774`), Paul's appeal (Acts 25) for `rm-739` and Publilius Philo and Pompey's five-year law for `rm-740`. `rm-740`'s first proconsul is dated 326 BCE, as `rm-711`'s first prorogation; the prose gives the vote's consular year, 327 BCE. One `rm-731` source (an open article in *Fundamina*) answered 503 at the curl sweep and passed `check-citations`. **The old date lines carried a day converted from the Roman calendar ("18 October 531 CE"), Smith's 82 BCE for a law the readable sources put in 81 BCE, a trial for a punishment ("Roscius trial 80 BCE"), another code's years on the rescript ("Code compiled 293 – 324 CE") and labels naming men ("Cotta's jury law", "Pompey's law", "Octavian's grant").**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-731` mancipatio | 6 | 6 → 8 | **"18 October 531 CE" a conversion no source prints: the year only; the Twelve Tables row labelled Traditional**; Gaius's five witnesses and the bronze; elephants and camels outside the res mancipi; the claim that the rite is older than the Twelve Tables rested only on Long and goes. |
+| `rm-732` stipulatio | 6 | 6 → 8 | **Gaius's other forms no longer called "the law of nations" in the card's voice (`rm-722`'s ground)**; Ulpian's "quid ni" binds, a nod does not; Leo's constitution; the Murecine tablets; the Babatha archive's "106 CE" goes (the review gives none). |
+| `rm-733` testamentum | 6 | 6 → 6 | **The unsourced date of the bronze-and-balance will goes; Antonius Silvanus's will of 142 CE (Nowak, in Polish)**; the comitia calata and the will in battle array; the Falcidian quarter; the Vestals (`rm-386`'s) and the deaf and dumb (`rm-732`'s) out of the questions. |
+| `rm-734` lex Cornelia de sicariis et veneficis | 5 | 6 → 6 | **82 BCE was Smith's: 81 BCE as Gregor's article dates it**; Marcian's terms in the Digest; Hadrian's rescript on intent; whether it was a true murder law debated; Roscius and the courts' creation left to `rm-736` and `rm-735`. |
+| `rm-735` quaestio perpetua | 6 | 6 → 8 | **"149 BCE" out of a question; the Gracchan and Sullan clues (`rm-287`'s, `rm-320`'s) replaced by Carbo's youth, Cotta's three orders and the majority verdict**; "Cotta's jury law" becomes "Jury law"; Sulla's courts one study's five named laws. |
+| `rm-736` poena cullei | 6 | 7 → 8 | **"Roscius trial 80 BCE" dated a trial: now the first recorded case, 101 BCE (the Livian epitome), and Constantine's law of 318 or 319 CE**; the animals vary by source and period; Modestinus's dog, cock, viper and ape his. |
+| `rm-737` crucifixion | 9 | 9 → 9 | **Josephus gives 500 captured a day, not a count of crosses; Appian's 6,000 (`rm-328`'s) out of the questions**; the heel bone from Jerusalem (1968) and Fenstanton (2017); the Puteoli contractors' law; Constantine's abolition inferred from silence. |
+| `rm-738` rescript | 6 | 6 → 7 | **The old line dated Hermogenian's code, not the rescript: no date line; the codes left to `rm-730`**; Trajan's reply to Pliny; Antoninus Pius on Julius Sabinus's slaves; the Skaptopara petition (no open page gives its year, so none is stated); a staff of clerks behind the replies (one view). |
+| `rm-739` appellatio | 6 | 6 → 8 | **"Octavian's grant" becomes "Senate's grant", 30 BCE as `rm-393`**; Athena's vote (Dio); Augustus's yearly delegation of appeals (Suetonius); Paul's appeal to Caesar Luke's account; Ulpian on why appeals were needed. |
+| `rm-740` proconsul | 7 | 7 → 8 | **First holder 326 BCE with `rm-711` (the vote in 327); "Pompey's law" becomes "Five-year law", 52 BCE**; Philo's triumph after office (Livy); Cicero's edict in Cilicia; the lot and the unarmed governor left to `rm-751`. |
+
+**Read by eye.** *Confusability:* `rm-731`/`rm-732`/`rm-733` the sale (elephants and camels), the promise ("quid ni") and the will (the comitia calata); `rm-734`/`rm-735`/`rm-736`/`rm-737` the statute (Marcian), the court (Carbo's youth), the sack (Modestinus's beasts) and the cross (Fenstanton); `rm-738`/`rm-739`/`rm-740` the reply (Skaptopara), the appeal (Festus) and the governor (Cilicia's edict). *Legend:* Constantine's abolition of the cross is inferred, not recorded. *Overlap:* no `gr-` or `wh-` card disagrees.
+
+### B75 — `rm-741`–`rm-750`, Government, law and citizenship: the legate to the extortion law (2026-10-30)
+
+Applied with B74, closing the deck. Two drafts were fixed by hand before applying: `rm-745`'s Livy question (the manumission tax voted in camp) repeated `rm-701`'s and was replaced by the treasury's standards and archives; the glossary markers of `rm-747` and `rm-748` pointed into the card's source list and were re-numbered into the glossary's own. Quirinius and Judas were kept for `rm-744` (out of `rm-770`); Nero's proposal for `rm-749` (out of `rm-742`); the lex Calpurnia for `rm-735` (out of `rm-750`). **The old date lines carried a Loeb margin year (406 BCE, the soldiers' pay, `rm-122`'s), a man in every other label ("Seized by Caesar", "In Pliny", "Nero's proposal"), a count on the line and "Augustan bronze by 18 BCE" for a reform the metallurgy dates to 23 BCE.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-741` legatus | 6 | 8 → 8 | **LacusCurtius and two Latin texts replaced; envoys and deputies set apart**; Cicero's charge against Vatinius; Caesar's legate and quaestor over each legion; Dio's one or three legates for a people's province; the legionary legate against the governor; the governor of Syria's 4,000 men goes. |
+| `rm-742` portorium | 6 | 7 → 7 | **60 BCE on Smith's own printed year, not Cary's margin; the 62 CE row "Law copied", the date the customs law of Asia was copied (9 July 62)**; the fortieth (2.5 per cent) and the Fortieth of the Gauls from ostia-antica.org; Livy's mention framed as legend; Nero's proposal left to `rm-749`. |
+| `rm-743` tributum | 6 | 7 → 8 | **"Soldiers paid 406 BCE" a Loeb margin and `rm-122`'s: cut; 167 BCE and the levy of 43 BCE (Perrin's note to Plutarch)**; Ulpian's Syrian poll-tax ages; Smith's rate and "debts not deducted" go. |
+| `rm-744` Census of Quirinius | 7 | 8 → 9 | **Herod's death c. 4 BCE against a census of 6 CE written as the classic debate, Matthew against Josephus**; Luke's decree of Augustus; Judas of Gamala; the Lapis Venetus through Ramsay's printed text (EDCS would not connect); a question carrying a count of years replaced. |
+| `rm-745` aerarium | 6 | 8 → 8 | **The 5 per cent tax Livy's, 357 BCE the modern reckoning; Caesar breaking the door Plutarch's and Appian's story, which his own Civil War omits**; the prefects of 28 BCE and Nero's settlement of 56 CE (Greenidge); the camp vote (`rm-701`'s) and Polybius (`rm-697`'s) out of the questions. |
+| `rm-746` patrimonium | 5 | 7 → 6 | **Laurensis and Commodus's body the Historia Augusta's, named as late, with forged documents**; Tiberius's rebuke of Capito (Tacitus); the res privata; the modern debate over the terms; the Res Gestae and fiscus clues (`rm-400`'s, `rm-467`'s) replaced. |
+| `rm-747` sestertius | 7 | 7 → 9 | **"Augustan bronze by 18 BCE": the brass reform of 23 BCE (Di Fazio and others, 2019), the 18 BCE coin in prose**; Varro's two and a half asses; HS as II and S (Seyffert) and the IIS mark on RRC 44/7; Pliny's Corduban copper. |
+| `rm-748` denarius | 7 | 7 → 9 | **211 BCE the ANS catalogue's and debated; Pliny's year 269 BCE as Forsythe converts it, labelled "Literary date"**; Tacitus's serrati and bigati; Matthew's tribute coin; the imperial debasement kept apart from `rm-550` and `rm-557`; no open source names Morgantina, so neither coin card does. |
+| `rm-749` vectigal | 5 | 8 → 8 | **"Nero's proposal" becomes "Repeal proposed", 58 CE out of the questions**; Cicero's sinews of the republic; Polybius on the senate's relief of contractors; Smith's figures go. |
+| `rm-750` lex Julia de repetundis | 5 | 8 → 8 | **The Latin Digest replaced by Scott's English; 59 BCE sourced; Caesar's authorship Dio's**; Cicero against Piso; Pliny and Tacitus against Marius Priscus; "governors rarely prosecuted" goes. |
+
+**Read by eye.** *Confusability:* `rm-741`/`rm-742` the deputy (Vatinius) and the customs (the honest tax-farmer); `rm-743`/`rm-744` the levy (Paullus's spoils) and the census (Judas and Sadduc); `rm-745`/`rm-746` the treasury (the smiths at the door) and the emperor's estate (Capito); `rm-747`/`rm-748` the reckoning coin (HS) and the silver coin (Tacitus's Germans); `rm-749`/`rm-750` the revenue (Nero's doubt) and the law (Marius Priscus). *Legend:* Livy's first portorium and the Historia Augusta's Laurensis are framed as such. *Overlap:* no `gr-` or `wh-` card disagrees.
+
+### B76 — `rm-751`–`rm-760`, Provinces and frontiers: the senatorial province to Lugdunum (2026-10-30)
+
+Applied with B77 in one `batch.sh` run. The notes moved Tacitus's Agricola 21 from `rm-757` to `rm-782`, kept Dio's legates for a people's province with `rm-741` and Germania 29's "limite acto" out of `rm-756`'s questions (sent to the running agents as they arose). After `batch.sh`, `check-cards` counted two French sources on `rm-755`: both are English articles in *HiMA*, whose title is French, and a `SAME_LANGUAGE_OK` entry with that reason was added. UNESCO did not answer: the World Heritage years rest on the Dutch and German limes bodies. **The old date lines carried a queried translator's margin ("83 A.D. ?", Bennett's Frontinus) as Domitian's line, a war on a frontier ("First Dacian war 101 CE"), "Given up after 260 CE" (a terminus that dates nothing), a place in a label ("Narbo founded") and a span with no source for its end.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-751` senatorial province | 7 | 7 → 8 | **A modern usage: Strabo's translator says provinces of the People, Dio of the people and the senate, some historians public provinces; the ten Strabo lists are "consular governments", not "praetorian"**; the division of January 27 BCE; Dio's unarmed proconsul and his view of it as a disguise. |
+| `rm-752` limes | 7 | 7 → 7 | **"Domitian's line 83 CE" rested on Bennett's queried margin: no date line**; the word a path or field boundary first; the modern "limes" for whole frontier systems and the Limes Congress; the zone-not-line debate; Tacitus Agricola 41; Isaac's view only through a review (his JRS article is paywalled). |
+| `rm-753` Lower Germanic Limes | 6 | 7 → 6 | **A modern heritage name; the labels name no place: c. 19 BCE at the Hunerberg, timbers felled in the winter of 40 – 41 CE at Alphen, World Heritage 27 July 2021**; Claudius's withdrawal of 47 CE no longer its start; Corbulo (`rm-444`, `rm-674`) out of the questions. |
+| `rm-754` Danubian Limes | 6 | 6 → 6 | **"First Dacian war 101 CE" dated a war: no date line (no source gives the frontier a start year)**; Res Gestae 30; Eugippius's unpaid garrisons; the Austrian heritage guide; the 2021 listing of the western stretch without Hungary; Trajan's bridge (`rm-495`) and Hadrian's friends (`rm-777`) go. |
+| `rm-755` Germania Superior | 6 | 8 → 8 | **Made a province c. 85 CE, the legate's revolt of 89 CE, the Limes listed 2005, each sourced; "c. 83 – 85 CE" would join a war and a province, so 83 is in prose**; Suetonius's thawed Rhine; the Limesfall later than Raetia's (Scholz and Flügel). |
+| `rm-756` Agri Decumates | 6 | 8 → 8 | **"After 260 CE": now conquered 73 – 74 CE and given up c. 260 CE, a debated modern dating**; "decumates" only in Germania 29; the Laterculus Veronensis on Gallienus (the one Latin source); the Historia Augusta goes. |
+| `rm-757` Roman Britain | 8 | 8 → 8 | **Agricola 21 left to `rm-782`; "43 – 410 CE" becomes the invasion, the reorganisation of 296 CE (the RIB editors) and the traditional end in 410 CE (409 in prose)**; Dio's mutinous army and Narcissus; Herodian's two provinces; Honorius's letter; "five provinces" goes. |
+| `rm-758` Londinium | 8 | 8 → 8 | **Tacitus's merchants in one question only; the tablet's date out of the question**; the Bloomberg tablet of 8 January 57 CE; Ammianus's Augusta; the population an estimate with whose; Southwark and Allectus go (no source). |
+| `rm-759` Gallia Narbonensis | 6 | 7 → 7 | **"Narbo founded" named a place: conquered 121 BCE, the first colony 118 BCE, handed to the people 22 BCE (Cary's margin year for Dio's consuls, said so; the collection holds 22 BCE)**; Pliny's "Italy rather than a province"; senators' estates; Nemausus's Latin right. |
+| `rm-760` Lugdunum | 7 | 7 → 8 | **The martyrs of 177 CE added; Seneca's fire without the "hundredth year" count**; Claudius born there; Nero's four million sesterces; the council (`rm-779`), the battle of 197 (`rm-540`) and the bronze tablet's find (`rm-435`) out of the questions. |
+
+**Read by eye.** *Confusability:* `rm-751`/`rm-752` the province (Dio's unarmed proconsul) and the word (Frontinus); `rm-753`/`rm-754`/`rm-755`/`rm-756` the lower Rhine (Alphen's timbers), the Danube (Eugippius), the upper Rhine (the thaw) and the angle between (Tacitus's adventurers); `rm-757`/`rm-758` the province (Narcissus) and the town (the merchants); `rm-759`/`rm-760` the province (Pliny's Italy) and the colony (Seneca's fire). *Legend:* none. *Overlap:* `wh-368` (Hadrian's Wall) agrees.
+
+### B77 — `rm-761`–`rm-770`, Provinces and frontiers: Hispania to Judaea (2026-10-30)
+
+Applied with B76. Before applying, `rm-765`'s Strabo question (the governor with a king's rank) was replaced by the Res Gestae's line on Egypt: the prefect is `rm-811`'s card. The notes kept the census and Quirinius for `rm-744` (out of `rm-770`), Ulpian's Syrian poll-tax ages for `rm-743` (out of `rm-768`), and Strabo's Masinissa and the move from Utica for `rm-762` (out of `rm-763`); the senator rule and the Nile grain stayed with `rm-388`. The Carthage glossary term (shared with `rm-181`) is now dated c. 814 BCE – 698 CE and adds the Roman refoundation; `rm-766` leaves the shared Alexandria term (founded 331 BCE, `gr-801`'s) as it is. One `rm-767` source is an EGUsphere preprint, said so. **The old date lines carried 640 CE for Egypt's end (no source: 641 CE, the treaty of 8 November 641), "Civic era begins 63 BCE" resting only on Smith, "Oea feud settled 70 CE" (Tacitus prints no year), "Destroyed 273 CE" for a city sacked, and men in labels ("Pompey's charge", "Taken by Augustus").**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-761` Hispania | 7 | 7 → 9 | **27 BCE was given to the three provinces: now the two provinces of 197 BCE, the shares of 27 BCE and the end of the conquest in 19 BCE, all from one table**; Strabo's Baetica; Agrippa and the Cantabri (Dio); Baetica's gold statue in the Forum of Augustus; Vespasian's Latin right (`rm-145`) and Livy's six praetors (`rm-707`) out of the questions. |
+| `rm-762` Africa Proconsularis | 6 | 7 → 8 | **Formed 146 BCE, to the senate 27 BCE, enlarged 25 BCE; Dio blames Piso where Tacitus blames Silanus for the legion's transfer**; Strabo on Masinissa's share; the move from Utica; Pliny's six landowners (`rm-277`) and the grain rumour (near `rm-767`) replaced. |
+| `rm-763` Carthage | 9 | 9 → 9 | **The card is Roman Carthage: the colony attempted in 122 BCE, planned in 44 BCE, taken by the Vandals in 439 CE**; Herodian's second city; Plutarch's omens at the Gracchan colony; Appian's dream of Caesar; Strabo's figures, the Piso episode and the proconsul on the Byrsa go; the shared glossary term redrafted. |
+| `rm-764` Leptis Magna | 7 | 7 → 8 | **"Oea feud settled 70 CE" goes (no year in Tacitus, a place in the label): a colony c. 109 – 110 CE and the Vandal conquest of 455 CE (the Inscriptions of Roman Tripolitania)**; the oil fine the African War's; Sallust's Sidonians; "municipium under Vespasian" called disproved by that source. |
+| `rm-765` Roman Egypt | 8 | 8 → 8 | **30 BCE – 641 CE (the treaty of Amr and Cyrus), not 640**; the Res Gestae's "Egypt I added"; the Gnomon of the Idios Logos; papyri as the evidence; the senator ban, the Nile grain, Germanicus and the prefect (`rm-388`, `rm-811`) out of the questions. |
+| `rm-766` Alexandria | 9 | 9 → 9 | **The same 641 CE; Diodorus's 300,000 free residents his**; Strabo's greatest mart; Claudius's letter to the Alexandrians (41 CE); Caracalla's massacre with no year or figure, since Dio gives neither; the Ptolemaic Library and Pharos left to `gr-802` and `gr-804`. |
+| `rm-767` cura annonae | 6 | 7 → 8 | **The labels name no man: the grain command of 57 BCE, taken up in 22 BCE, the prefect created between 8 and 14 CE**; Res Gestae 5; Cicero to Atticus on Pompey's command; Turranius beside the guard prefect (Tacitus); "a prefect from the knights" was said of the Ostia procurators and goes. |
+| `rm-768` Roman Syria | 7 | 7 → 8 | **Appian's 1 per cent was a hundredth of each man's assessment paid in Appian's own day, not set by Pompey; "Civic era begins 63 BCE" goes**; annexed 64 BCE and divided c. 198 CE; Tacitus's four legions; Severus's two provinces after Niger. |
+| `rm-769` Palmyra | 8 | 8 → 9 | **"Destroyed 273 CE" becomes "Sacked": Zosimus says razed, the archaeology shows little trace**; Pliny's city between two empires; the merchants who fled Antony's raid of 41 BCE; the tariff of 137 CE (the Getty's page); Zenobia and Aurelian in prose only. |
+| `rm-770` Judaea | 8 | 8 → 10 | **Quirinius and the census out of the questions (`rm-744`'s); taken by Rome 63 BCE added**; the Caesarea stone naming Pilate prefect; Tacitus's "under Tiberius all was quiet"; Agrippa I's grant; the renaming to Syria Palaestina in prose with no year (no source read gives one). |
+
+**Read by eye.** *Confusability:* `rm-761`/`rm-762` Spain (Agrippa) and Africa (the legion); `rm-763`/`rm-764` the colony (Appian's dream) and the Tripolitanian city (the oil fine); `rm-765`/`rm-766`/`rm-767` the province (the Gnomon), the city (Claudius's letter) and the grain care (Turranius); `rm-768`/`rm-769`/`rm-770` Syria (the four legions), Palmyra (the tariff) and Judaea (Pilate's stone). *Legend:* Appian's dream of Caesar is a story he repeats. *Overlap:* `gr-801` (Alexandria) and `wh-295`/`wh-348` (Carthage) agree.
+
+### B78 — `rm-771`–`rm-780`, Provinces and frontiers: Herod the Great to the ius Italicum (2026-10-30)
+
+Run as B77. The agents of this batch and the next stopped on a usage limit and were resumed with `SendMessage` after the reset; one (`rm-775`/`rm-776`) had been stopped at launch for running an eleventh agent and was relaunched fresh. Before applying, `rm-778`'s first question was reworded: "King Hiero's rule" gave the answer away. `rm-771` cites one paywalled *Classical Quarterly* note (Fernández 2020) for the minority date of Herod's death, read from its abstract page. **The old date lines carried a place in a value ("by the Senate at Rome", "by Pompey"), a battle for a war series, Hiero II's reign on a law (another man's dates), counts on the line ("Tithe a 10th", "2 federate, 5 free") and a `c.` inside a range ("106 – c. 271 CE").**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-771` Herod the Great | 8 | 8 → 10 | **"By the Senate at Rome" out of the value: made king 40 BCE, reigned 37 – 4 BCE (a minority puts his death in 1 BCE)**; Matthew's massacre and Macrobius's pig joke told in their own words (Macrobius ties the joke to boys killed in Syria, so the card does not call the massacre Matthew's alone); Caesarea's harbour; Masada's wall (`rm-472`'s) kept out. |
+| `rm-772` Roman–Parthian Wars | 7 | 8 → 9 | **A modern name, the wars numbered differently by historians; "Carrhae 53 BCE" becomes "Rome defeated", with the standards' return of 20 BCE and the Arsacids' fall in 224 CE (Ardashir's revolt 220 CE in one review)**; Sulla and Orobazus; Macrinus's costly peace (no source prints its year); the Euphrates "agreed border" goes. |
+| `rm-773` Parthian Empire | 7 | 8 → 7 | **The Arsacid era from 247 BCE and the end in 224 CE now sourced (Livius, Wheeler; Iranica is down)**; Strabo's Ctesiphon; the Nisa wine ostraca; Justin's slave cavalry; the "noble families" claim goes. |
+| `rm-774` Bithynia and Pontus | 6 | 8 → 8 | **"64 BCE, by Pompey": now bequeathed 74 BCE (late 75 or early 74 in the CAH), joined 64 BCE, and Pliny's special mission c. 109 – 111 CE**; the Nicomedia fire brigade refused; Trajan's Christian rescript left to `rm-738`. |
+| `rm-775` Roman Achaea | 7 | 7 → 9 | **"With Thessaly and Epirus" stated as fact now marked disputed; under the emperor 15 – 44 CE (Furneaux prints both years)**; Tacitus Annals 1.76; Claudius's kindred studies; Corinth the seat; the glossary's flat 44 BCE for Corinth and its Nero sentence go. |
+| `rm-776` Pannonia | 7 | 8 → 8 | **Velleius's 800,000 counts the rebel peoples, not men under arms (he gives about 200,000 infantry and 9,000 cavalry); Velleius an eyewitness who praises Tiberius**; the first war 12 – 10 BCE and the revolt 6 – 9 CE; the Breuci and Sirmium (Dio); Trajan's split in prose, with no year. |
+| `rm-777` Roman Dacia | 7 | 8 → 8 | **"106 – c. 271 CE" had a `c.` inside: two rows, 106 CE and c. 271 – 275 CE, the year debated (around 271 or 275)**; Eutropius's settlers; the Alburnus Maior miners; Aurelian's new Dacia south of the Danube. |
+| `rm-778` lex Hieronica | 6 | 6 → 7 | **Hiero II's reign and the counts off the line: no date line; the city counts Cicero's**; Verres the first to overturn it (Cicero's charge); Rome kept the king's name for the law; Smith goes; the question that named Hiero reworded. |
+| `rm-779` concilium provinciae | 6 | 7 → 6 | **Dio's Pergamum and Nicomedia story is `rm-528`'s: replaced; Pliny in English, not Latin**; Timarchus the Cretan (Tacitus); city delegates and a yearly priest; the modern split of koina and concilia; the Three Gauls in a Think-it-through answer only (`rm-760`'s ground). |
+| `rm-780` ius Italicum | 6 | 6 → 8 | **Ulpian's Tyre as he wrote it, "Severus and the reigning emperor", not Severus alone; "full Roman ownership" goes and what the right gave is hedged**; Pliny's Liburnian peoples; Paul on Caesarea; Paoli (1938, in French) on Marsyas; Tyre out of `rm-727`'s questions. |
+
+**Read by eye.** *Confusability:* `rm-771`/`rm-772`/`rm-773` the king (Caesarea), the wars (Orobazus) and the empire (Nisa); `rm-774`/`rm-775`/`rm-776`/`rm-777` Bithynia (the firemen), Achaea (Claudius's studies), Pannonia (the Breuci) and Dacia (Alburnus Maior); `rm-778`/`rm-779`/`rm-780` the tithe law (Verres), the council (Timarchus) and the Italian right (Tyre). *Legend:* Matthew's massacre and Macrobius's joke are their authors'. *Overlap:* `gr-877` (Achaea) and `gr-781` (Seleucia) agree.
+
+### B79 — `rm-781`–`rm-790`, Provinces and frontiers to Family, household and slavery: Calleva to matrimonium (2026-10-30)
+
+Run as B78, the agents resumed after the usage limit. Before applying, `rm-787`'s third question was reworded: "the will by bronze and balance" pointed at `rm-731`'s clue. Agricola 21 is `rm-782`'s alone (`rm-757` gave it up). `rm-784`'s dating rests on Ahlawat and others (2023), read in Europe PMC. The family cards split Ulpian's definitions (Digest 50.16.195) between `rm-787` (the Twelve Tables' two senses) and `rm-788` (the child who becomes head at his father's death), with the three sales and the power of life and death kept for `rm-789`. **The old date lines carried the Roman conquest on a town ("Roman conquest 43 CE"), a range for walls and one for an abandonment no source states, a vague range for the Periplus and a papyrus's "c. 150 CE", and two labels naming men ("Gan Ying's trip").**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-781` Calleva Atrebatum | 6 | 6 → 7 | **The line now dates the town itself: founded c. 20 – 10 BCE, the street grid c. 70 – 80 CE, the stone wall c. 270 CE, abandoned c. 550 – 650 CE (English Heritage; Millett 2025)**; the client-kingdom link to the grid hedged; the ogham stone redated to the 4th–5th century (Fulford and others); baths and amphitheatre before the grid. |
+| `rm-782` Romanisation | 7 | 7 → 7 | **A modern term (Mommsen, Haverfield) and contested; two Latin texts and two LacusCurtius pages replaced; the modern share from two to five**; Agricola 21 kept here; Strabo's Turdetani and togati; the Greek east's "exotic plants" (one classic account). |
+| `rm-783` Tacfarinas | 6 | 6 → 6 | **Velleius (LacusCurtius) goes: who named the war what rests on a review; the causes debated (Vacanti 2025, in French)**; Tiberius's Spartacus retort; the deserter who led the Musulamii; his death at Dolabella's dawn attack; the glossary's claim cited to a passage that does not say it corrected. |
+| `rm-784` Muziris | 6 | 6 → 7 | **"About July" is the Periplus's, not Pliny's: each attributed; the port flourished c. 100 BCE – 300 CE**; Pliny's nearest mart and its pirates; the Muziris papyrus's sea loan; Pattanam's identification hedged; "a third of revenue" McLaughlin's estimate; the Templum Augusti and the Hermapollon values left out (no open source). |
+| `rm-785` Seres | 6 | 7 → 8 | **A vague Roman idea, probably the Chinese; Florus's embassy his report (an older view: merchants); 97 CE and 166 CE marked as Chinese records; "Silk Road" Richthofen's of 1877**; Florus without the four years; Virgil's silk combed from leaves; Pliny's 100 million sesterces (`wh-409`'s) out of the questions. |
+| `rm-786` capitis deminutio | 6 | 6 → 6 | **The three-degree scheme fairly late, its origin disputed (Buckland)**; Gaius's definition; Paul on the emancipated son; the Vestal and the priest of Jupiter; the Ovid claim (Smith only) goes; `rm-716`, `rm-719`, `rm-789`, `rm-791` and `rm-798` kept out. |
+| `rm-787` familia | 7 | 7 → 8 | **The orphans figure the cited review does not give goes**; the Twelve Tables' two senses (Ulpian); the urban and rustic slaves told apart by their work (Pomponius); the friend who took the dying man's familia in the old will; Smith's familiares go. |
+| `rm-788` pater familias | 7 | 7 → 8 | **Cato's farm (`rm-860`'s) and two claims the cited review does not make go**; the young ward who is head on his father's death; the household's one owner; Valerius Maximus's former censor judging his son with the senate as his council. |
+| `rm-789` patria potestas | 7 | 7 → 8 | **Dionysius's Romulus his claim; the unsourced "around the time of Augustus" for soldiers' earnings replaced by Gaius 2.106**; the three sales; Gaius's Galatians; a question that mixed up Fulvius and Dionysius rewritten. |
+| `rm-790` matrimonium | 7 | 7 → 8 | **The wedding customs (flammeum, torch, threshold) rested only on Smith and go; ages at marriage a modern model's**; Ulpian's consent maxim; Modestinus's definition; Pomponius on marrying an absent man by letter. |
+
+**Read by eye.** *Confusability:* `rm-781`/`rm-782` the town (the ogham stone) and the idea (the Turdetani); `rm-783`/`rm-784`/`rm-785` the rebel (the Musulamii), the port (the sea loan) and the silk people (Virgil's leaves); `rm-786`/`rm-787`/`rm-788`/`rm-789`/`rm-790` status (the Vestal), the household (the urban slaves), its head (the censor's court), his power (the three sales) and marriage (Modestinus). *Legend:* Dionysius's Romulus and Florus's Seres embassy are their authors'. *Overlap:* `wh-409` and `cnh-230` (the Silk Road) agree.
+
+### B80 — `rm-791`–`rm-800`, Family, household and slavery: conventio in manum to the grammaticus (2026-10-30)
+
+Run as B79. Carvilius Ruga's divorce was kept for `rm-793` alone (cut from `rm-792`'s line), and his freedman's school for `rm-799` alone; the bulla's dedication at the toga virilis stayed out of both cards' questions. `rm-793`'s 231 and 235 BCE are Gellius's 523rd and 519th years from the founding converted on Varro's epoch, as the chronology's conventions prescribe; the prose says whose each is. **The old date lines carried Carvilius's divorce on the dowry ("Security needed 231 BCE"), a "last attested 293 CE" no source read gives, and labels naming a man and a place ("Crates at Rome", "Gallic pay law").**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-791` conventio in manum | 6 | 7 → 6 | **Manus like a father's power, and the three ways already in the Twelve Tables, now credited to modern writers; Dionysius, Gellius and Smith go**; Gaius's three roads; the three nights away; Tiberius on the old rite (worded to Tacitus). |
+| `rm-792` res uxoria | 5 | 7 → 7 | **"Security needed 231 BCE" was Carvilius's divorce (`rm-793`'s): no date line; the gift was called dos, "res uxoria" the name of the action for it**; Ulpian's sixths for children; the Julian law on dotal land (Gaius); the Scipio dowry question (`rm-266`'s) replaced, the story kept in prose. |
+| `rm-793` divortium | 6 | 7 → 8 | **"First divorce 231 BCE" becomes Traditional 231 BCE with 235 BCE also given, each year's source named, and an earlier divorce in Valerius Maximus and Livy noted**; "keep your things for yourself"; Caesar and Pompeia; the freedman's school left to `rm-799`. |
+| `rm-794` matrona | 6 | 6 → 8 | **The toga comparison (`rm-818`'s) out of the main question**; the stola denied to prostitutes and adulteresses; the Matronalia of 1 March; the gold for Apollo's bowl, Livy's and Plutarch's rewards side by side; the Oppian protest in prose only (`rm-275`, `rm-845`). |
+| `rm-795` tutela mulierum | 5 | 5 → 5 | **"Last attested 293 CE" could not be sourced: Traditional 451 – 450 BCE, still in force c. 318 CE, likely abolished c. 320 – 325 CE (Arjava's argument, under Constantine)**; Gaius's "specious rather than true"; Cicero's trustees; Claudius and the agnates; the three-children question (`rm-407`'s) dropped. |
+| `rm-796` bulla | 6 | 7 → 8 | **The Tarquinius story legend, Pliny's and Macrobius's; the freedmen's sons' leather strap dated by Macrobius to the war with Hannibal**; Laevinus's gold (Livy); Juvenal's Etruscan bulla; two Met records of Etruscan gold bullae; Plutarch (LacusCurtius) goes. |
+| `rm-797` toga virilis | 7 | 7 → 9 | **"Toga pura", "tirocinium fori" and "sixteen" could no longer be sourced: 14 or 15, sometimes later; the broad stripe (`rm-699`'s) goes**; Augustus's twelfth and thirteenth consulships; Claudius carried to the Capitol at midnight; Ovid on the Liberalia (17 March); Sardis's embassy for Gaius. |
+| `rm-798` adrogatio | 5 | 5 → 8 | **"A sale before a magistrate" becomes Gaius's adoption "by a magistrate's authority"; Cicero's speech marked partisan; "twenty-year-old" out of a question**; Gellius's rogatio; Clodius's adoption; the adrogated man's children as grandchildren; Galba and Piso (Tacitus). |
+| `rm-799` ludi magister | 6 | 7 → 8 | **Livy's Verginia and Falerii told as tradition; the patron's divorce left to `rm-793`**; Plutarch's Spurius Carvilius; Martial's noisy schoolmaster; the Price Edict's 50 denarii a pupil a month. |
+| `rm-800` grammaticus | 6 | 7 → 9 | **"Crates at Rome" and "Gallic pay law" renamed: first lectures 168 BCE (Suetonius says only "about the time Ennius died"; two modern accounts give the year) and the salary law of 376 CE, its rates from the Latin text**; Crates's broken leg; Juvenal's smoky lamps; Orbilius; the Edict's 200 denarii. |
+
+**Read by eye.** *Confusability:* `rm-791`/`rm-792`/`rm-793`/`rm-794` the wife's passing into power (the spelt cake), the dowry (Ulpian's sixths), the divorce (Pompeia) and the matron (the Matronalia); `rm-795`/`rm-796`/`rm-797`/`rm-798` the guardianship (Cicero's trustees), the amulet (Laevinus), the coming of age (Claudius at midnight) and the adoption (Clodius); `rm-799`/`rm-800` the elementary teacher (Martial) and the literature teacher (Crates). *Legend:* Carvilius's first divorce, Tarquinius's bulla, Verginia and the schoolmaster of Falerii are told as tradition. *Overlap:* no `gr-` or `wh-` card disagrees.
+
+### The eighth hundred, in sum
+
+`rm-701`–`rm-800` (the close of Government, law and citizenship, the whole of Provinces and frontiers and the opening of Family, household and slavery) are done: 704 sources became 776 and 88 glossary entries were rewritten. `rm-audit.js --range=rm-701:rm-800` reads no card clean only because every card lacks a picture (`I.none`: Commons answered 429 at the session's one test call, and "Pictures to redo" holds a verdict for each); the rest are 34 `S.chip?` false positives (English BMCR reviews of German-, French- and Italian-titled books), 6 advisory `W.not-why`, one note-only `Q.sibling` (`rm-727`'s guard against `rm-538`'s auction), 2 `G.date` that are deliberate (`rm-763`'s and `rm-766`'s glossary terms are the whole cities, shared with `rm-181` and `gr-801`) and 7 `L.missing` that are deliberate (below). LacusCurtius, which carried most of the old cards' sources (Smith's dictionaries, the Loebs), did not answer all session; the law deck was read on the Grenoble Roman Law Library and Roby's, Greenidge's and Poste's books on archive.org, the provinces on Perseus, Livius, archive.org and open journals. The agents of B78 – B80 stopped on a usage limit and were resumed after the reset. B71 was applied alone, then B72 – B79 two batches to a run (one commit each run), then B80.
+
+What the eighth hundred found, again and again:
+- **A dictionary standing in for the evidence.** The old cards rested on Smith's dictionaries at LacusCurtius for claims no ancient text bears out: the folding curule chair and its gold, the wedding torch and threshold, "toga pura" and "sixteen" for the toga virilis, the extortion middlemen, the lex Cornelia in 82 BCE (the readable sources say 81), the civic era of Syria, "full Roman ownership" under the ius Italicum. Each was re-sourced or cut.
+- **A modern label as ancient fact.** The senatorial province ("the provinces of the People"), the limes as a line, the Lower Germanic and Danubian Limes (heritage names), the Roman–Parthian Wars, Romanisation (Mommsen's and Haverfield's), patronage for clientela, formulary procedure, res uxoria (the action, not the gift), the Law of Citations and the Silk Road (Richthofen's) are each said to be modern.
+- **A translator's margin or a dictionary's year read as the author's.** Bennett's queried "83 A.D. ?" for Domitian's limites; Cary's 45 BCE for the aediles of Ceres, 67 BCE for the binding edicts and 22 BCE for Narbonensis (kept only as the collection's standing year, said so); a Loeb margin's 406 BCE for the soldiers' pay; "Guard prefect 205 CE" from a footnote. Each was cut or labelled.
+- **Counts and men on the date line.** "35 tribes", "Most in a year 25", "In Pomponius' day 18", "Sulla's 20", "26 pairs", "Tithe a 10th", "2 federate, 5 free"; and "Gabinian law", "Cotta's jury law", "Pompey's law", "Seized by Caesar", "In Pliny", "Nero's proposal", "Gan Ying's trip", "Crates at Rome", "Narbo founded", "Gallic pay law", "Oea feud settled". All went to prose or were renamed.
+- **Another event on the line.** Augustus's naming on auctoritas; Varro's election on the new man; Commodus's reign on the suffect consul; Scipio's election and Pompey's law on the promagistrate; the Roscius trial on the sack; Hermogenian's code on the rescript; Hiero II's reign on his law; the Dacian war on the Danube; Carvilius's divorce on the dowry.
+- **Wrong facts the old cards stated.** The peregrine praetor judging "between a citizen and a peregrinus" (in neither Gaius nor Pomponius); Appian's 1 per cent "set by Pompey" (paid in Appian's day); Velleius's 800,000 as men under arms (the rebel peoples); "more than a third of the Digest" (about a third); Papinian a treasury advocate "under Severus" (he succeeded him); Strabo's ten provinces "praetorian" (his translator's consular governments); "about July" as Pliny's (the Periplus's); Ulpian's Tyre granted by "Severus" alone (Severus and the reigning emperor); Egypt's end in 640 (641).
+- **Siblings sharing a clue, caught before applying.** Publilius Philo on `rm-711` and `rm-740`; Ulpian's Tyre on `rm-727` and `rm-780`; Agricola 21 on `rm-757` and `rm-782`; Quirinius on `rm-744` and `rm-770`; Carvilius on `rm-792` and `rm-793`; Gaius's spondeo on `rm-719`; Livy's camp vote on `rm-745`; the bronze and balance on `rm-787`; the prefect of Egypt (`rm-811`) on `rm-765`.
+
+Overlap notes for the owner (nothing was edited): `wh-363` dates Salvius Julianus's edict c. 130 CE, which no source read here gives (`rm-723` gives no year); `wh-364`, `wh-438`, `wh-368`, `wh-409`, `cnh-230`, `gr-801`, `gr-877`, `wh-295` and `wh-348` agree. The plan's note that `rm-734`'s law is "82 BCE as Smith gives it" is now out of date (81 BCE). `rm-792`'s agent suggests the card might be retitled "dos": the plan's term stands until the owner decides.
+
+### Locators (2026-10-30, the eighth hundred)
+
+None was added or moved, so `migrate-places.js` was not run. The seven `L.missing` are provinces or regions that want a hand-drawn `area`, and no sourced outline was found for any: the Agri Decumates (`rm-756`), Roman Britain (`rm-757`), Hispania (`rm-761`), Africa Proconsularis (`rm-762`), Roman Egypt (`rm-765`), Roman Syria (`rm-768`) and Judaea (`rm-770`). The cities and sites already had their points (Londinium, Lugdunum, Narbo, Mogontiacum, Carthage, Leptis Magna, Alexandria, Palmyra, Caesarea Maritima, Corinth, Sarmizegetusa, Calleva and Muziris among them). For a later pass: `rm-776` Pannonia's point sits near Sirmium on the province's south-east edge; `rm-742` portorium (Ephesus, the customs law's findspot), `rm-778` lex Hieronica (Syracuse), `rm-726` Gaius (Verona), `rm-729` the Digest (Florence) and `rm-727` Ulpian (Tyre) carry points for a law, a text or a man that a later pass may prefer to drop.
+
+### B81 — `rm-801`–`rm-810`, Family, household and slavery: declamation to the ordo decurionum (2026-11-07)
+
+Run as B80, with one notes line per pair and a running list of used clues passed to later agents. Commons answered this session's one test call (200), but the agents made no Wikimedia calls and every card still lacks a picture ("Pictures to redo"). LacusCurtius, down in every earlier session, answered too. Before drafting, three clashes were moved: Hadrian's rules on slaves went to `rm-806` alone (out of `rm-802`), the Silanianum debate's Cassius to `rm-809` (out of `rm-805`), and two questions that repeated other cards were dropped — `rm-807`'s tax voted in camp (`rm-701`'s) and `rm-808`'s Augustales (word for word `rm-925`'s). **The old date lines carried "Passed c. 10 CE / Extended 57 CE" (no source read prints 57) and "Recall laws 325 – 326 CE", a range built from two laws.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-801` declamation | 6 | 6 → 8 | **The senate decree of 161 BCE (Rolfe's margin, and about rhetoric in general) goes; the Tacitus line is a speaker's in the *Dialogue*, Juvenal satire**; the suasoria and the controversia; the elder Seneca's collection; Suetonius's Ostia fish-haul case; the *Minor Declamations*. |
+| `rm-802` servus | 6 | 6 → 7 | **The jurists' derivation from servare is their own etymology; Hadrian and the Historia Augusta go to `rm-806`; Italy's slave numbers a modern debate, no figure**; Varro's articulate equipment; Musicus Scurranus and his sixteen slaves; Antoninus Pius's rule in a why answer. |
+| `rm-803` sub corona | 5 | 7 → 6 | **Caesar 3.16 read in the Loeb whose Latin says "sub corona"; the quaestor and cheap-dealer claims (Smith only) and Strabo's Delos (`rm-279`'s) go**; Sabinus's garland against the cap (Gellius); the ring of soldiers; Livy's 150,000 from Epirus as his figure. |
+| `rm-804` catasta | 5 | 7 → 8 | **Stripping, doctors and the dealers' bad name (Smith only) go; no securely identified slave-market building (Trümper, reviewed)**; Martial's Mamurra (satire); Tibullus's barbarians' platform; the aediles' edict from Gellius and the Digest. |
+| `rm-805` verna | 6 | 6 → 6 | **Cassius's speech (`rm-809`'s) goes; the free-at-any-moment rule credited to Hadrian's decision, as Buckland says**; Nepos's Atticus; Columella's mother of three sons; the epitaph of Vitalis. |
+| `rm-806` ergastulum | 6 | 7 → 8 | **Hadrian's abolition hedged as the Historia Augusta's; Diodorus's mines, Juvenal and the "ergastularius" (Smith only) go**; Columella's underground prison; Suetonius on kidnapped travellers and Tiberius's clearing; Pliny's "worst plan"; the archaeology's limits. |
+| `rm-807` manumission | 7 | 7 → 8 | **Vindicius Livy's story, its etymology wrong by his editor; the tax voted in camp (`rm-701`'s) goes; modern share 0 → 4**; Gaius's three forms; the lex Aelia Sentia (4 CE) and the Fufia Caninia's cap of 100; Dionysius's complaint. |
+| `rm-808` libertus | 6 | 7 → 8 | **The Augustales question (`rm-925`'s) and the praetorian honours (`rm-434`'s) go; Pliny's chalked feet his sneer**; Nero's senate's "widely spread class"; Isidorus's will; sworn services and re-enslavement (Buckland). |
+| `rm-809` senatus consultum Silanianum | 5 | 6 → 7 | **"Extended 57 CE" cut (no source read prints it): Passed 10 CE, "usually dated"; the year out of a question; Hadrian's rescript from the Digest, not the Historia Augusta**; Cassius's speech as Tacitus gives it; Pliny 3.14 and Smith go. |
+| `rm-810` ordo decurionum | 6 | 6 → 8 | **"Recall laws 325 – 326 CE" cut (no line): Constantine's laws of 320, 325 and 326 CE in prose, one by one; "decurions chose the magistrates" and Augustus's sealed votes (Smith only) go**; Paulus on the duumvir; the Canusium album; Philippi's 70 – 75 members as one estimate. |
+
+**Read by eye.** *Confusability:* `rm-801` the declamation (Hannibal's theme) against `rm-799`/`rm-800`; `rm-802`/`rm-803`/`rm-804`/`rm-805`/`rm-806` the slave (Varro's tools), the captive sale (the garland), the stand (Mamurra), the home-born slave (Atticus) and the farm prison (Columella); `rm-807`/`rm-808` freeing (Gaius's three forms) and the freedman (Isidorus); `rm-809`/`rm-810` the murdered master's household (Pedanius) and the town council (Canusium). *Legend:* Vindicius is Livy's story. *Overlap:* no `gr-` or `wh-` card disagrees. `rm-806`'s `L.missing` is deliberate: an ergastulum is a kind of building with no one site.
+
+### B82 — `rm-811`–`rm-820`, Family, household and slavery: the prefect of Egypt to the convivium (2026-11-07)
+
+Run as B81. The 320,000 of Augustus's cash gift went to `rm-812` alone, so `rm-815`'s question on Caesar's count names no figure; the Nicomedia firemen stayed off `rm-813` (`rm-774`'s); the Gallus stele and the first prefect stayed off `rm-811` (`rm-958`'s); Tacitus on the Britons' toga stayed off `rm-818` (`rm-782`'s). `rm-816`'s agent asked to move its point to the pits by Piazza Vittorio Emanuele; the request was set aside for a later locator pass (below). **The old date lines carried a man's death ("Gallus died 26 BCE", read off Cary's Dio margin), a cash gift labelled a count ("Counted 5 BCE"), and "Capped 2 BCE" from Cary's margin, not Dio's text.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-811` prefect of Egypt | 6 | 8 → 8 | **"Gallus died 26 BCE" goes: Created 30 BCE; every LacusCurtius source replaced and Smith's "Equites" cut; the "viceroy of a private province" picture doubted (Jördens, reviewed)**; Tiberius Alexander; Strabo's prefect with the king's rank; Claudius's procurators against the one knight with legions; the Philae stele not the cause of Gallus's fall (one reviewer). |
+| `rm-812` plebs urbana | 6 | 6 → 7 | **"Counted 5 BCE" was a cash gift: Cash gift 5 BCE; the unsourced "about 10,000 voters" goes; the 320,000 city plebs set apart from the 200,000 grain receivers**; Tacitus's respectable plebs; Sallust's Catiline crowd; the Tiberian decrees' senate, knights and plebs. |
+| `rm-813` collegium | 6 | 7 → 8 | **Senate ban 64 BCE and Restored by law 58 BCE, Asconius's account (in Latin, with its chip) with the BCE years from two reviews; the "three persons" definition (Smith only) goes**; the Lanuvium rules of 136 CE; the Digest on lawful clubs; Trajan's Amisus fund. |
+| `rm-814` salutatio | 6 | 6 → 7 | **Smith's "Sportula" goes; Juvenal framed as satire and Seneca as a moralist; Gracchus as a turning point is one study's, with its own caveat**; the election handbook's callers; the atrium as the stage. |
+| `rm-815` frumentatio | 6 | 7 → 7 | **The line now dates the dole itself: Cheap sales 123 BCE, Made free 58 BCE, Roll cut 46 BCE, Roll fixed 2 BCE (the Res Gestae and Rickman, not Cary's margin); the unsourced five-modii law of 73 BCE goes; "from Claudius" becomes Claudius or Nero**; Caesar's street-by-street count; the Porticus Minucia doorways. |
+| `rm-816` puticuli | 5 | 6 → 5 | **Two off-topic sentences on poverty go; Lanciani's figures his own; a modern study doubts the mass-grave reading (Graham)**; Varro's two derivations in Kent's Loeb; Horace's Priapus; the praetor's boundary stones. |
+| `rm-817` tunica | 7 | 7 → 8 | **Six of seven sources were ancient: now four modern, among them a surviving Roman-period linen tunic (Verhecken-Lammens 2010); Caesar's fringed sleeves the story Suetonius repeats**; Gellius's long sleeves; Horace's tunic-clad crowd; the shared "Tunic" glossary entry rewritten in general terms. |
+| `rm-818` toga | 8 | 8 → 9 | **The semicircle an old reading of Quintilian and Dionysius; the Etruscan origin a tradition plus one modern view; Juvenal satire**; Augustus and the dark cloaks; Quintilian's cut; the glossary's unsourced "heavy" goes. |
+| `rm-819` garum | 7 | 7 → 9 | **Strabo's line was Pliny's: Strabo now says only that New Carthage had plenty of salted fish; the 1,000 sesterces Pliny's figure**; allec and the scaleless garum for Jewish rites; Seneca the moralist; Scaurus's mosaics; Pompeii's salteries closed by the Augustan period; the Tunisian tanks. |
+| `rm-820` convivium | 6 | 6 → 7 | **Cicero's word is "communion of life" in Falconer, not "living together"; Varro as Gellius reports him; Smith and Juvenal go**; Pliny's three wines; the posture debate (Vössing, reviewed). |
+
+**Read by eye.** *Confusability:* `rm-811` the prefect (Tiberius Alexander) against `rm-765`/`rm-766`; `rm-812`/`rm-815` the city plebs (the cash gift) and the grain dole (Caesar's count); `rm-813`/`rm-814` the club (Lanuvium) and the morning call (Seneca's Gracchus); `rm-816`/`rm-825` the pits (Varro) and the columbarium; `rm-817`/`rm-818` the tunic (Gellius's sleeves) and the toga (the dark cloaks); `rm-819`/`rm-820` the sauce (allec) and the dinner (the Graces). *Legend:* none. *Overlap:* no `gr-` or `wh-` card disagrees.
+
+### B83 — `rm-821`–`rm-830`, Family, household and slavery to The Roman city and daily life: medicus to domus (2026-11-07)
+
+Run as B82, closing `rm-society` and opening `rm-daily-life`. Clues were handed between siblings before drafting: the Esquiline pits and Horace's Priapus to `rm-816` (out of `rm-825`), the 46,602 insulae and 1,790 domus to `rm-827` (out of `rm-829` and `rm-830`), Polybius's masks to `rm-824`, Vitruvius's men of middling station to `rm-830` and the morning callers to `rm-814` (all three out of `rm-831`, which got three new questions), Columella's three-part estate to `rm-861` (out of `rm-832`), and Livius Drusus's house stayed out of `rm-830`'s questions (`rm-304`'s). **The old date lines carried another law's year twice ("Lex Falcidia 40 BCE / Inheritance tax 6 CE" on Ulpian's rule), other buildings' dates ("Pompey's theatre 55 BCE / Saepta Julia 26 BCE" on the Campus Martius), a man's house ("Lepidus's house 78 BCE"), a fire law on the insula, the catalogues' count on two cards and a 7th-century "Replaced" no source bears out.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-821` medicus | 6 | 7 → 7 | **"First at Rome 219 BCE" becomes First physician 219 BCE, Pliny's year 535 from the founding after Cassius Hemina, on Varro's epoch; Smith and Celsus go**; Caesar's citizenship for doctors; Archagathus the "Executioner"; Cato's recipe book (Plutarch); Stertinius's fee Pliny's figure. |
+| `rm-822` Galen | 7 | 7 → 8 | **"Library burnt 192 CE" off the line: Born 129 CE (a modern date; Brock gave 131), Died c. 200 CE, Also dated after 210 CE; only Galen says he was Marcus Aurelius's physician**; the Suda's 70 years; the gladiators at Pergamon; the pig's spinal cord; *Avoiding Distress*. |
+| `rm-823` Ulpian's life table | 5 | 6 → 6 | **A modern label for a rule valuing annuities, not a record of deaths (Floris and others 2021); the two other laws' years off the line (no line); the figure of years out of a question**; Macer's commentary in the Digest; the lex Falcidia's quarter; the demography debate. |
+| `rm-824` imagines maiorum | 6 | 8 → 8 | **Masks for office-holding families (from the aedileship up), not all Romans; "ius imaginis" a modern term built on a line of Cicero**; Polybius's funeral; Junia's funeral (Tacitus); Pliny's halls; Smith's "images made a family noble" goes. |
+| `rm-825` columbarium | 7 | 7 → 7 | **"First built c. 20 BCE" was Lanciani's guess and "Company tomb 6 BCE" one tomb: no line; the company's 36 members and 180 niches Lanciani's report; the Esquiline clue goes**; Livia's household tomb; Pomponius Hylas; Ostia and Puteoli against the crowding explanation. |
+| `rm-826` Campus Martius | 7 | 7 → 7 | **The theatre's and the Saepta's dates go (no line); the consecration Livy's story, with Dionysius's rival version**; Livy's twelve floods; the palus Caprae; ambassadors outside the pomerium and Sulla's sale (Orosius); Livy's grain-island story left to `rm-921`. |
+| `rm-827` Regionary Catalogues | 5 | 6 → 5 | **All modern now; Compiled c. 300 – 400 CE, Also dated 334 – 357 CE (one study); the insula debate says whose view is whose; "nearest thing to a census" goes**; the Curiosum and the Notitia; Region XI and the Circus Maximus; the totals that do not add up. |
+| `rm-828` fourteen regions | 6 | 7 → 7 | **"Replaced c. 600 – 700 CE" was wrong: the church's seven regions arose beside them from the 3rd century and the Augustan regions lapsed after the Gothic wars (Goodman 2020); Created 7 BCE**; Tacitus's fire tally by region; Pliny's crossroads; Domitian's Vulcan altar. |
+| `rm-829` insula | 7 | 7 → 8 | **Not simply an apartment block: a street block, a unit, a funerary enclosure or a unit of property; the 46,602 and the year in a question go (no line)**; Juvenal's tenant; Vitruvius's floors on piers; Strabo's height rule; the House of Diana at Ostia; 80 per cent of buildings one or two floors (one reading of the Marble Plan). |
+| `rm-830` domus | 7 | 7 → 8 | **Smith's one family per house, thatched roofs and Eastern splendour go; "housefuls" of kin, slaves and tenants (one study); Lepidus's house Pliny's claim (no line)**; Octavius's Palatine house (Cicero); Vitruvius's office-holders; the House of the Faun's size from the park. |
+
+**Read by eye.** *Confusability:* `rm-821`/`rm-822` the doctor (Archagathus) and Galen (the pig); `rm-823`/`rm-824`/`rm-825` the annuity rule (Macer), the masks (Junia) and the urn tomb (Livia's household); `rm-826`/`rm-827`/`rm-828` the plain (the twelve floods), the lists (Region XI) and the regions (the fire tally); `rm-829`/`rm-830`/`rm-831` the block (Juvenal's tenant), the house (Octavius) and the hall (`rm-831`, B84). *Legend:* the Campus's consecration is told as Livy's and Dionysius's. *Overlap:* no `gr-` or `wh-` card on Galen or the doctors disagrees. `rm-825`'s, `rm-829`'s and `rm-830`'s `L.missing` are deliberate: building types with no one site.
+
+### B84 — `rm-831`–`rm-840`, The Roman city and daily life: atrium to hora (2026-11-07)
+
+Run as B83. `rm-831` was given three new questions (all three old ones were siblings' clues); `rm-832` gave Columella's three-part estate to `rm-861` and Piazza Armerina to `rm-978`; `rm-837` dropped Livy's Verginia (`rm-113`'s) and the "Cloaca Maxima" that gave the answer away. **The old date lines carried one man's garden ("Lucullus c. 60 BCE" on the hortus), a letter of Cicero's beside the tablet's date, a label joining two things ("Flood, board 15 CE"), and Cary's margin years on Egnatius Rufus.** `rm-835`'s second year was labelled "Or aedile" by its agent and renamed "Also dated" before applying.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-831` atrium | 7 | 7 → 8 | **All three questions new; the first kitchen and the Atrium Publicum's lightning (Smith only) and the ancestor masks (`rm-824`'s) go**; Vitruvius's five roofs; Asconius on the looms in Lepidus's atrium; front halls "fairly utilitarian" (one archaeologist, reviewed). |
+| `rm-832` Roman villa | 8 | 8 → 8 | **"Villa urbana / rustica" a modern definition; Columella and Cato go (Cato could not be read)**; Varro's seaside house near Ostia without presses; Pliny's Saturnalia suite at Laurentum; Vitruvius's country peristyle first. |
+| `rm-833` hortus | 6 | 6 → 8 | **"Lucullus c. 60 BCE" dated one man's garden: no line; the Twelve Tables used hortus for a farm and heredium for a garden (Pliny)**; Pliny's Tuscan topiary; gardens by shops, inns, temples and tombs; the glossary's "planting pits" (no source) goes. |
+| `rm-834` Tabula Heracleensis | 5 | 5 → 6 | **Dated 80 – 43 BCE (Crawford's range) and Found 1732; the "In Cicero" row goes; "Lex Julia Municipalis" a 19th-century identification, rejected by Legras (1907, in French)**; the Greek face's decree; wagons till the tenth hour; frontage upkeep (Hardy's translation). |
+| `rm-835` Marcus Egnatius Rufus | 5 | 6 → 7 | **The 600 slaves came later (Dio 54.2): the link to Egnatius is Syme's argument; Aedile 26 BCE, Also dated 21 BCE, Executed 19 BCE from Syme and Stuart Jones, no Cary margin**; Velleius's gladiator jibe; the consul Saturninus's oath. |
+| `rm-836` curatores alvei Tiberis | 5 | 6 → 7 | **Tacitus names two senators, Dio five by lot, and a boundary stone backs Dio's five; "Flood, board" becomes Board set up 15 CE**; Tiberius's "too much water"; Trajan's single curator with the drains; Smith goes. |
+| `rm-837` Cloacina | 6 | 6 → 7 | **Pliny's myrtle and Lactantius's Tatius told as legend; the coins of Mussidius Longus (42 BCE, CLOACIN) as the contemporary evidence**; Platner on the cult's early date; Hülsen (in Italian); Plautus's stage manager; the glossary stands. |
+| `rm-838` forica | 6 | 6 → 6 | **The century out of a question; the sponge on a stick a modern debate; Juvenal's "conducunt foricas" the word in use**; keyhole seats by baths; Eirene at Lepcis; Vespasian's tax in Suetonius's translator's words. |
+| `rm-839` castellum aquae | 6 | 6 → 7 | **Pompeii's three pipes served the eastern, central and western districts (Olsson), not Vitruvius's fountains, baths and houses: his scheme a recommendation**; Frontinus's 247 his count; Smith goes. |
+| `rm-840` hora | 6 | 6 → 7 | **Seasonal hours lasted through antiquity into the Middle Ages (the old "equal hours in late antiquity" goes); the parasite's play one Gellius believed Plautus's**; Martial's day; Pliny's sundials of 263, 164 and 159 BCE in prose, not on the line. |
+
+**Read by eye.** *Confusability:* `rm-831`/`rm-832`/`rm-833` the hall (the five roofs), the villa (Laurentum) and the garden (the topiary names); `rm-834`/`rm-835`/`rm-836` the street law (the wagons), the fire-fighting aedile (the gladiator jibe) and the river board (the boundary stone); `rm-837`/`rm-838`/`rm-839` the sewer goddess (the coins), the latrine (Juvenal's contracts) and the water tower (Frontinus's 247); `rm-840`/`rm-841` the hour (Martial) and the obelisk (the gilded ball). *Legend:* Cloacina's myrtle and Tatius. *Overlap:* no `gr-` or `wh-` card disagrees. The `L.missing` on `rm-831`, `rm-832`, `rm-838` and `rm-840` is deliberate: a room, a building type, a latrine and an hour have no one site. The hortus's and the river board's existing points go to the locator note at the end of the hundred.
+
+### B85 — `rm-841`–`rm-850`, The Roman city and daily life: the Horologium Augusti to terra sigillata (2026-11-07)
+
+Run as B84. The 300-amphora law stayed with `rm-845` (out of `rm-849`), the Square of the Corporations with `rm-846` (out of `rm-847`), Monte Testaccio with `rm-534` and the Ancus inscription with `rm-065`. After applying, two questions were re-worded and re-applied because check-cards read a two-word capitalised phrase as a modern scholar: `rm-842`'s "MAC AVG" and `rm-844`'s "Mercury Street". `rm-842`'s second row ("Great market 59 CE", Nero's building) was cut before applying: one building's dedication does not date the market type. **The old date lines carried another event three times ("Shields hung 310 BCE", Livy's Samnite shields, on the taberna; "Storm 62 CE" on Portus; the Metilian law's dictionary year on the fullery), two men in labels ("Fulvius' market", "Nero's market"), an unsourced "Main period c. 1 – 300 CE" and a range of two events for Ostia's fort.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-841` Horologium Augusti | 6 | 7 → 7 | **Obelisk set up 10 BCE and Meridian found 1980; Buchner's sundial reaching the Ara Pacis is his reading, against the meridian-only view and a possible Flavian rebuild; the obelisk's 6th century BCE, not Platner's 7th**; Pliny's gilded ball; the Sun dedication; earthquake or floods. |
+| `rm-842` macellum | 6 | 6 → 8 | **The men out of the line: Market burned 210 BCE only; Fulvius's market of 179 BCE in prose; the Santo Stefano and "macellarius" claims go**; Terence's sponger; Varro's merged markets and the thief Macellus; Nero's coins. |
+| `rm-843` taberna | 6 | 6 → 7 | **"Shields hung 310 BCE" was Livy's shields: no line; the state-owned shops left to `rm-853`; Martial a flatterer of Domitian, Livy's Tarquinius tradition**; shutters and mezzanines; the standard street-front row spreading from Pompeii. |
+| `rm-844` fullonica | 6 | 6 → 6 | **The Metilian law's year a modern reckoning (Pliny names only the censors): no line; Martial, Varro and the urine tax go**; Seneca's fuller's jump in its list of exercises; the Pompeian paintings; the Fullonica of Stephanus. |
+| `rm-845` lex Claudia | 5 | 5 → 6 | **The tribune is Quintus Claudius (Roberts's "Gaius" a slip); Dated 218 BCE and Also dated 219 BCE (Wolny); the year out of a question**; Livy's 300 amphorae; Flaminius alone; Cicero's "old and dead laws". The card's quote block says "father of a senator", a mistranslation the card does not follow (not edited). |
+| `rm-846` navicularius | 5 | 5 → 6 | **The 10,000 pecks and six years are Gaius's, not Suetonius's: the glossary corrected; Dio goes; the 4th-century compulsory and hereditary guilds (Waltzing, in French)**; the Square of the Corporations; the Digest's exemption. |
+| `rm-847` Ostia | 7 | 7 → 7 | **Traditional 620 BCE and Castrum built c. 400 – 200 BCE (a 4th- or 3rd-century fort), not "c. 292 – 278 BCE", one hypothesis; Smith and the quaestor passage go**; Strabo's harbourless shore; Hadrian as chief magistrate; no simple late decline (Boin, reviewed). |
+| `rm-848` Portus | 6 | 6 → 8 | **"Storm 62 CE" another event: Begun 42 CE and Hexagon built 100 – 112 CE; Tacitus's 200 ships his figure, a tsunami one modern view**; the lighthouse on the obelisk ship; Dio's architects; Nero's sestertius (OCRE). |
+| `rm-849` amphora | 7 | 7 → 7 | **The Capitoline standard rests on Festus's Silian law; the Historia Augusta's amphora hedged; the coffins (one 1825 find) and the glossary's Homeric gold go**; tituli picti; the pitch lining and pointed foot. |
+| `rm-850` terra sigillata | 6 | 6 → 6 | **First made c. 40 – 30 BCE at Arezzo (a 2026 study), not an unsourced main period; the name a faux-Latin 19th-century label; slave labour a modern inference from the stamps; the 7 by 7 m kiln goes**; La Graufesenque's firing lists; Martial's Arretine vases. |
+
+**Read by eye.** *Confusability:* `rm-841`/`rm-840` the obelisk and the hour; `rm-842`/`rm-843`/`rm-844` the market (Terence), the shop (the shutters) and the fullery (the jump); `rm-845`/`rm-846`/`rm-847`/`rm-848`/`rm-849` the shipping law (the 300 amphorae), the shipper (Gaius's 10,000 pecks), Ostia (the harbourless shore), Portus (the obelisk ship) and the jar (Festus's standard); `rm-850` the red ware. *Legend:* Ostia's founding by Ancus is tradition. *Overlap:* no `gr-` or `wh-` card disagrees. The `L.missing` on `rm-842`, `rm-843`, `rm-844` and `rm-850` is deliberate (building types and a ware).
+
+### B86 — `rm-851`–`rm-860`, The Roman city and daily life: glassblowing to De agri cultura (2026-11-07)
+
+Run as B85. Hedone's price graffito went to `rm-852` alone (out of `rm-859` and `rm-862`), Caecilius Iucundus's tablets to `rm-853` (out of `rm-856`), Claudia Severa's letter stayed `rm-689`'s (out of `rm-854`'s questions, line and prose), and the Bordeaux pilgrim's relay stations stayed out of `rm-858`. **The old date lines carried Pliny's weight cuts as a range made of a war ("Two-ounce as 264 – 241 BCE"), a Smith misreading of Livy as the first bankers ("c. 350 BCE" was the state's mensarii), a woman in a label ("Severa's letter"), the eruption on a painted notice ("Buried 79 CE"), a pilgrim's route and a medieval copy on the itinerarium, and a century range and a man's consulship on Cato's book.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-851` glassblowing | 7 | 7 → 8 | **"Discovered near Jerusalem about 50 BCE" is the Getty's dating, said so: Invented c. 50 BCE, Mould-blowing c. 25 BCE; Strabo's copper-coin cup hearsay; the Severus Alexander tax (Historia Augusta via Smith) goes**; Seneca against Posidonius; Pliny's remelting; the raw-glass furnaces (Barfod and others 2020). |
+| `rm-852` as | 6 | 6 → 8 | **Pliny's dates told as his; the line from the coin catalogue: Earliest type 280 – 276 BCE and Denarius system 211 BCE**; Hedone's graffito; Polybius's half an as; Forsythe on the aes grave. `rm-140`'s aes grave "c. 300 BCE" (Mattingly) is a different reckoning of the first cast bronze, noted here. |
+| `rm-853` argentarius | 6 | 7 → 8 | **"c. 350 BCE" was the mensarii: First attested 310 BCE, Livy's banks (Kay 2022, with his doubt about deposit bankers so early); bills of exchange drawn on Athens go (Kay: never developed)**; Hannibal's sale of the Forum shops; Iucundus's auction receipts; the permutatio. |
+| `rm-854` Roman cursive | 6 | 6 → 6 | **Severa out of questions, line and prose (`rm-689`'s); "Roman cursive" a palaeographers' label (Bischoff's names differ); the line a range from "the first three centuries": no line**; the London tablets' separate strokes (the 57 CE debt note); the road to Caroline minuscule. |
+| `rm-855` programma | 5 | 6 → 7 | **A painted notice, not a graffito; "Buried 79 CE" and Vatia's year go (no line); Mau's count of some 1,600 notices his**; o.v.f.; Vatia's sneak thieves and late drinkers; the trades' endorsements; the Trebius Valens detail corrected. |
+| `rm-856` wax tablet | 7 | 7 → 7 | **The forgery rule is Suetonius's under Nero (any tablet, a cord passed three times), not a will "void" without it (Paulus via Smith); Smith goes**; the stylus's blunt end; Quintilian's drafts; drafts and fair copies (Cato); the Sulpicii archive. |
+| `rm-857` itinerarium | 6 | 7 → 8 | **The pilgrim's route and the Peutinger copy's c. 1200 went off the line (no line); the "disputed date" no cited review states goes; one study doubts the Antonine list was official**; Vegetius in Clarke's translation; the Bordeaux pilgrim's Gallic leagues; Greek sea guides in stades. |
+| `rm-858` cursus publicus | 6 | 6 → 8 | **Name attested 310 CE (the panegyric) and First in a law 315 CE (the Theodosian Code), both read through Coskun's review; the Historia Augusta's Hadrian and Smith go; Procopius's forty horses his claim in a hostile book**; Augustus's post-chaises; Nerva's vehiculatio coin (OCRE); Pliny's wife's permit. |
+| `rm-859` popina | 6 | 6 → 8 | **Smith carried the stools, the caupona split and the bans: now Le Guennec (2016, in French) and Martial; Juvenal's cookshop not "at Ostia"; Claudius's closures "fearing crowds" her view**; Nero's pulse rule; Lateranus's big cookshop; eighty bars at Pompeii (the park's count). |
+| `rm-860` De agri cultura | 6 | 6 → 8 | **"Written c. 200 – 100 BCE / Author consul 195 BCE" becomes Written c. 160 BCE, one modern dating; Plutarch goes**; the vineyard first and the old slave sold; Columella's "speak Latin" and Varro's thirteen slaves; the overseer and the fortune-tellers. |
+
+**Read by eye.** *Confusability:* `rm-851`/`rm-852`/`rm-853` the glass (Seneca and Posidonius), the coin (Hedone) and the banker (Hannibal's sale); `rm-854`/`rm-855`/`rm-856` the hand (the London strokes), the painted notice (Vatia) and the tablet (the triple cord); `rm-857`/`rm-858`/`rm-859` the route list (Vegetius), the post (Nerva's mules) and the cookshop (Lateranus); `rm-860`/`rm-861`/`rm-863` Cato's book (the fortune-tellers), the farmhouse (Columella) and the olive mill (B87). *Legend:* none. *Overlap:* no `gr-` or `wh-` card disagrees. `rm-859`'s `L.missing` is deliberate (a kind of eating house).
+
+### B87 — `rm-861`–`rm-870`, The Roman city and daily life to Spectacle and leisure: villa rustica to retiarius (2026-11-07)
+
+Run as B86, closing `rm-daily-life` and opening `rm-spectacle`. The Brutus show of 264 BCE and Tertullian's "munus" went to `rm-871` (out of `rm-868`); Trimalchio stayed with `rm-962` (out of `rm-862`); Caligula 30 stayed `rm-523`'s (out of `rm-870`); Columella's three-part estate came to `rm-861` from `rm-832`. `rm-867`'s first label ("Repeated, trad.") was renamed "Traditional" before applying, and `rm-869`'s glossary was trimmed to 110 words. `rm-866`'s timeline moved from 68 to 67 BCE with `set-timeline.js` (`test-card-timeline.js`'s two failures are a layout check on a 1919 card, failing the same way without this change). **The old date lines carried two books' years on the farmhouse ("Cato writes … / Varro writes 37 BCE"), the Opimian vintage (every wine of 121 BCE, not just Falernian), an unrelated event ("Oil exported 52 BCE") on the olive mill, an end with no start on Las Médulas, Foster's Loeb margin for Tarquinius Priscus's reign as the games' founding, a man in two labels and reign ranges for the Ludus Magnus.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-861` villa rustica | 7 | 7 → 8 | **Columella's name for one part of an estate, made a building type by 20th-century scholars; the books' years off the line (no line); the Cato question claimed what Cato never says**; Columella's three parts and high kitchen; Varro's overseer by the door; read in Europe PMC where an MDPI DOI refuses a script. |
+| `rm-862` Falernian wine | 6 | 7 → 8 | **"Opimian vintage 121 BCE" goes (Pliny: every wine of that year was Opimian); Trimalchio out of questions, prose and sources; "second after the Caecuban" corrected**; the only wine that burns; Strabo's ranking; Diocletian's edict at Aphrodisias. The card's Petronius quote block now clashes with it (not edited). |
+| `rm-863` trapetum | 5 | 5 → 7 | **"Oil exported 52 BCE" another event (no line); every price Cato's own, the 60 sesterces for assembly added so the 724 adds up; no Olynthus claim (no open source)**; Varro's mellowing heaps; Columella's adjustable mill; a lava trapetum near Pompeii. |
+| `rm-864` Las Médulas | 6 | 6 → 7 | **"Ruina montium" the modern name, arrugiae Pliny's word; the end disputed and no start printed (no line); the 700 km of channels a mining engineer's survey and the 20,000 pounds Pliny's "some authorities"**; the Aquilianos channels; the flooded tunnels (Wilson 2025; Navarro and others 2026). |
+| `rm-865` tegula | 6 | 6 → 8 | **Suetonius's brick-to-marble boast and Vitruvius's brick-making (about bricks) go; the shingles-until-Pyrrhus story Pliny's report of Nepos**; the flanged tile and imbrex; Vitruvius's walls of old tiles; the Rhine legions' stamps (Ehmig, in German, and Buora, in Italian, both reviewed). |
+| `rm-866` lex Roscia theatralis | 5 | 7 → 8 | **"68 BCE or 67 BCE" becomes Carried 67 BCE: the 68 rests on a translator's bracket and Smith, the Loeb notes print 67; both in prose; timeline moved**; Livy's summaries and the fourteen rows; Plutarch's hissing crowd and Bellona; Cicero's taunt of Antony. The card's quote block calls him "Marcus Otho" and "praetor" (Perrin's note: tribune; not edited). |
+| `rm-867` ludi Romani | 6 | 7 → 8 | **The founding row was Foster's margin for a reign: cut; Traditional 491 BCE (the dream's repetition) and Also dated 280 BCE (Varro's year), each said whose; Smith's "4 – 12 September" becomes 5 – 19 (Fowler)**; Tarquinius marking the Circus as Livy's tradition; Dionysius's procession. |
+| `rm-868` gladiator | 9 | 9 → 10 | **Constantine's "ban" only sent criminals to the mines; First show 264 BCE and Last reported 434 CE or 435 CE; the Brutus show and Tertullian left to `rm-871`; "more than seventy bouts" a reviewer's report of Jacobelli, out of the questions**; Seneca's oath; the Res Gestae's 10,000; the Ephesus barley and ash drink. |
+| `rm-869` Ludus Magnus | 6 | 7 → 6 | **Built c. 81 – 96 CE, Domitian's reign as the only dating, and Rediscovered 1937; Trajan's restoration "is said to"; the 3,000 seats the Rome heritage office's (in Italian)**; matched to the marble plan; Herodian's Commodus; Capua, Spartacus and Caesar's private training go. |
+| `rm-870` retiarius | 7 | 7 → 8 | **Caligula 30 (`rm-523`'s) goes; Smith-only tactics now backed by Ramsay's note to Juvenal; the bare face read as bad character (reviewed studies)**; Juvenal's Gracchus; the Ephesus trident wounds (Kanz, read in its Europe PMC abstract); the Burdur relief. |
+
+**Read by eye.** *Confusability:* `rm-861`/`rm-862`/`rm-863`/`rm-864`/`rm-865` the farmhouse (Columella), the wine (it burns), the olive mill (the Pompeii price), the gold mine (the Aquilianos channels) and the tile (the flange); `rm-866`/`rm-867` the seating law (Bellona) and the games (Latinius's dream); `rm-868`/`rm-869`/`rm-870`/`rm-871` the fighter (Seneca's oath), the school (the marble plan), the net-fighter (Gracchus) and the show (Tertullian). *Legend:* the ludi's founding by Tarquinius and Latinius's dream are told as tradition. *Overlap:* no `gr-` or `wh-` card on gladiators disagrees. The `L.missing` on `rm-861` and `rm-870` is deliberate.
+
+### B88 — `rm-871`–`rm-880`, Spectacle and leisure: munus to the Theatre of Pompey (2026-11-07)
+
+Run as B87. The pity for Pompey's elephants went to `rm-873` alone (out of `rm-880`), Seneca's arena letter 7 to `rm-890` (out of `rm-874`), the murder in Pompey's hall stayed `rm-369`'s (out of `rm-880`), and Juvenal's "the Green won" left `rm-876` (a colour clue for `rm-878`). The `rm-871`/`rm-872` agent was stopped once (an eleventh agent had been launched by mistake) and relaunched fresh. **The old date lines carried another man's games in a label ("Lepidus's games 216 BCE", a year no page fetched prints), two events and a man on the amphitheatre ("Fidenae collapse 27 CE", "Pompeii riot 59 CE"), "Nero's victims 64 CE" on the execution, a man and a place in the naumachia's labels and a 52 CE no source fetched prints, a man's death on a circus ("Romulus died 309 CE"), a range made of two things for Diocles and a year from Pliny's Felix story that Pliny does not give.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-871` munus | 6 | 8 → 8 | **Tertullian's origin a Christian polemicist's claim; Lepidus's games kept without a year; First show 264 BCE and Last recorded c. 430 CE**; Livy's summary of Brutus's show; the Urso charter's duty on the duumvirs (in Latin); Pompeii's painted notices and tomb friezes. |
+| `rm-872` amphitheatre | 8 | 8 → 8 | **The events off the line (no line, undatable); Taurus's 30 BCE is a translator's margin, Dio's "fourth consulship" in prose; Pompeii's c. 70 BCE left out (no source would open)**; Curio's swivelling theatres; Fidenae and the solid-ground decree; Welch's Roman-not-Campanian origin. |
+| `rm-873` venatio | 6 | 8 → 8 | **Elephants slain 252 BCE (Pliny's year 502 from the founding), Lions hunted 186 BCE (Livy), Last recorded 537 CE; Smith, Dio 66.25 and Pliny 8.7 go**; Cicero on the elephants' pity; the Res Gestae's 26 hunts; a lion bite on a York skeleton (Thompson and others 2025); Uçar 2022 (in Turkish). |
+| `rm-874` damnatio ad bestias | 7 | 8 → 8 | **"Nero's victims 64 CE" becomes Deserters thrown 146 BCE (Livy's summary); Seneca's letter 7 left to `rm-890`, Smith goes**; Strabo's Selurus on the fake Etna; Caligula's line of prisoners (Suetonius's claim); the noxii set apart from gladiators; Martial's Orpheus and Tacitus's Christians in prose only. |
+| `rm-875` naumachia | 6 | 8 → 8 | **First large show 46 BCE and Permanent basin 2 BCE (Platner), no man or place in a label; every figure attributed (Augustus's 30 ships and 3,000 men, Tacitus's 19,000, Suetonius's 12 triremes against Dio's fifty a side)**; "Or not"; the glossary's "largest recorded" goes. |
+| `rm-876` chariot racing | 8 | 8 → 8 | **"Seven wooden eggs" becomes Livy's censors' egg markers and Agrippa's dolphins (Dio); "Theoderic paid for the races" becomes one driver's allowance (Cassiodorus); the disputed Circus crowd figures go; Juvenal goes**; Martial's Scorpus. |
+| `rm-877` Circus of Maxentius | 5 | 5 → 6 | **"Romulus died 309 CE" cut: Built c. 306 – 312 CE, bounded by Maxentius's reign; 309 "probably" (Nibby, 1825, in Italian, "con molta verosimiglianza"); 10,000 seats and 513 × 91 m Livius.org's**; the Divus Romulus coin (OCRE); Domitian's obelisk in Bernini's fountain; the Caracalla misnomer. |
+| `rm-878` circus factions | 7 | 8 → 8 | **Companies, not parties (Alan Cameron's work overturned the party view); the Felix year off the line (no line)**; Pliny's swapped tunics; Dio's racing dogs; Tertullian's colours and seasons; Caligula and Cassiodorus go. |
+| `rm-879` Gaius Appuleius Diocles | 5 | 5 → 5 | **"Racing career 122 – 146 CE" was two things: First drove 122 CE (the inscription's consulship, as a sourcebook converts it) and Monument 146 CE; every figure the inscription's; no large figures in the questions**; Juvenal's Red driver as satire; Caligula goes. |
+| `rm-880` Theatre of Pompey | 7 | 8 → 8 | **All three questions named Pompey and two used siblings' clues: replaced; the temple-as-cover story Tertullian's, with Hill's doubt; Dedicated 55 BCE, Inscribed 52 BCE (Gellius), Restored 32 BCE (Platner's year; the Res Gestae gives none)**; Plutarch's Mytilene plans; Cicero's four letters. |
+
+**Read by eye.** *Confusability:* `rm-871`/`rm-868` the show (Tertullian) and the fighter; `rm-872`/`rm-875` the arena (Curio's theatres) and the sea fight (the Fucine Lake); `rm-873`/`rm-874` the hunt (the elephants' pity) and the execution (Selurus); `rm-876`/`rm-877`/`rm-878`/`rm-879` the racing (the egg markers), the circus (the Romulus inscriptions), the companies (the swapped tunics) and the driver (the monument); `rm-880` the theatre (the temple of Venus). *Legend:* none. *Overlap:* no `gr-` or `wh-` card on gladiators, chariot racing or the Colosseum disagrees.
+
+### B89 — `rm-881`–`rm-890`, Spectacle and leisure: pantomimus to the Epistulae Morales (2026-11-07)
+
+Run as B88, closing `rm-spectacle`. The catalogue's 856 balnea stayed out of `rm-883`'s questions (`rm-827`'s count), the Res Gestae's grain and shows out of `rm-888`'s (`rm-396`'s and `rm-767`'s ground) and Juvenal's "commands and consulships" out of them too (`rm-964`'s), the lectisternium out of `rm-889` (`rm-076`'s), and Seneca's arena letter 7 kept for `rm-890` alone. `rm-883`'s notes line was wrong: the 170 free baths are Pliny's figure from Agrippa's own record, not Dio's, and the card says so. **The old date lines carried a Caesar in a label ("On Caesar's stage 45 BCE"), a range for the baths' building that the inscription does not support, and no line at all on the calendar; the old cards leaned on Smith's and Harper's dictionaries for the gambling penalties, the dice, the palaestra's "contempt", the pulvinar's best view and the pantomime's mime.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-881` pantomimus | 6 | 7 → 8 | **Became an art c. 22 BCE (Friedländer's "about 22 B.C."; Jerome could not be read); pantomime is not mime; Smith and Harper go**; Pylades's retort (Dio); Lucian's five masks; Tacitus's ban on senators visiting the dancers; Macrobius (in Latin). |
+| `rm-882` Decimus Laberius | 5 | 7 → 7 | **Died 43 BCE (Smith after Jerome); the stage year 45 BCE Smith's, in prose (Suetonius gives none); "after 60 years" out of the questions; 44 titles, not Harper's 43**; the whipped Syrian's cry; the Dyrrachium jibe; "beaten by the Syrian". |
+| `rm-883` thermae | 7 | 8 → 8 | **Agrippa's 170 free baths are Pliny's figure (Dio gives none); Hadrian's separate baths the Historia Augusta's; Smith and Seneca go; five modern sources**; Dio on Agrippa's bequest; balnea against thermae; the 856 balnea in prose only. |
+| `rm-884` Baths of Diocletian | 7 | 7 → 7 | **Ordered 298 CE, Dedicated 305 – 306 CE (the inscription's titles, printed in full by Paribeni 1920, in Italian; Jerome's 302 CE judged wrong), Made a church 1563 – 1566; the size the 1929 dictionary's; the cleared area, the mound and Ammianus go**; Maximian on his return from Africa; Pius IV and the Carthusians. |
+| `rm-885` ludus duodecim scriptorum | 6 | 8 → 8 | **The Augustus clue was wrong: his loss was at the Quinquatria and Suetonius names no game; the fourfold penalty, three dice and gambling emperors (Smith only) go; the gambling law from Digest 11.5**; Ovid's board; Antonius on Mucius; the catacomb boards; two or three dice a debate. |
+| `rm-886` palaestra | 7 | 8 → 8 | **Smith's villas copying it, "held in contempt" and "never rivalled the thermae" go; the 140 m square the Pompeii park's (the only size read)**; Vitruvius's "not used in Italy" and the philosophers' recesses; Pompeii's plane trees and pool; the Campus question and Seneca go. |
+| `rm-887` Fasti Praenestini | 5 | 6 → 8 | **Set up c. 10 CE ("not much before", one view reported in a review; a 2026 study's c. 4 CE could not be read, so the date is called debated) and Found 1770; Ovid, Gellius and the Kalends go to their own cards**; Verrius's statue by the hemicycle; the temple of Flora; the A–H letters. |
+| `rm-888` panem et circenses | 8 | 8 → 8 | **A satirist's jibe, not a description or a policy; the grain figures, the Res Gestae and Pylades go; the phrase's modern use and the elite stereotype (reviewed studies)**; Sejanus's statues melted into pots; Fronto's dictum. The quote block (Suetonius) now matches no sentence (not edited). |
+| `rm-889` pulvinar | 6 | 6 → 8 | **Smith's "cubiculum" and "best view" go: the box faced the finish with the barrier's monuments in the way (a 2021 study, reviewed); built or restored by Augustus (Platner's caution)**; Augustus's letter on Claudius; the Res Gestae's list; the gods' emblems in the box; Cicero on Caesar's pulvinar. |
+| `rm-890` Epistulae Morales ad Lucilium | 7 | 7 → 8 | **Wikisource (a Wikimedia host) replaced by the Loeb on archive.org; Written c. 62 – 65 CE (the Stanford Encyclopedia), Gummere's 63 – 65 in prose; real letters or a literary fiction debated; the suicide question goes**; letter 7's midday show; Gellius's 22nd book; letter 79's Etna. |
+
+**Read by eye.** *Confusability:* `rm-881`/`rm-882` the dancer (Pylades) and the mime-writer (the Syrian slave); `rm-883`/`rm-884`/`rm-886` the baths (Agrippa's bequest), Diocletian's baths (Maximian) and the exercise court (Vitruvius); `rm-885`/`rm-887` the board game (Ovid) and the calendar (Verrius); `rm-888`/`rm-889`/`rm-890` the phrase (Sejanus), the imperial box (Claudius) and Seneca's letters (the midday show). *Legend:* none. *Overlap:* no `gr-` or `wh-` card on Roman baths disagrees. The `L.missing` on `rm-883` and `rm-886` is deliberate (building types).
+
+### B90 — `rm-891`–`rm-900`, Roman religion and myth: religio to Spurinna (2026-11-07)
+
+Run as B89, opening `rm-religion`. The Ogulnian law went to `rm-897`'s questions alone (`rm-898` keeps it on its line), the chickens to `rm-899` (out of `rm-898`), the lectisternium out of `rm-892` (`rm-076`'s), the Dioscuri at the spring out of `rm-894` (`rm-099`'s), the Sibyl's books out of `rm-895` (`rm-076`'s), and Suetonius's sixty plotters, the note and "Et tu, Brute" stayed `rm-369`'s (out of `rm-900`). `rm-897`'s second label ("Raised to 15") was renamed "Enlarged" before applying. **The old date lines carried a man in a label twice ("Augustus elected 12 BCE", "Sulla's fifteen 81 BCE"), legendary years without the word (the Castor temple's vow and dedication), and the murder on the soothsayer ("Ides of March 44 BCE").**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-891` religio | 6 | 6 → 8 | **Scruple and exact ritual, not "religion" (with the counter-view that the wider sense is already in Varro and Cicero); the etymology an ancient dispute (relegere against religare); Cicero's speech says the Romans were not stronger or more numerous**; Lucretius's Aulis line; six ancient sources became four ancient and four modern. |
+| `rm-892` pax deorum | 6 | 6 → 7 | **The pax deorum as a doctrine is modern: one 2022 study finds the phrase rare in the sources; the lectisternium goes; Smith goes**; the plague and the Etruscan dancers (Livy); Fabius after Flaminius's disaster. |
+| `rm-893` suovetaurilia | 6 | 7 → 6 | **Livy's Servius written centuries later; Smith's "commonest sacrifice" and Varro's shepherd go; the animals out of the questions (the word's own translation)**; Cato's prayer to Father Mars; Helvidius purifying the Capitol; the Iguvine parallel; the Louvre census reliefs (maker and date unknown). |
+| `rm-894` Temple of Castor and Pollux | 7 | 7 → 7 | **Traditional vow 499 BCE and Trad. dedication 484 BCE, then Restored 117 BCE and Rebuilt 6 CE; the twins at the spring "the story ran" and out of the questions (`rm-099`'s)**; Cicero's plumb-line columns; Caligula's vestibule; the censors' review of the knights and the railed platform. `rm-099`'s line still reads "Temple dedicated 484 BCE" without the word Traditional (not edited). |
+| `rm-895` quindecimviri sacris faciundis | 5 | 6 → 9 | **Ten by tradition 367 BCE (the conventional year; Livy prints none); fifteen under Sulla a modern guess (Smith: uncertain); Caesar's sixteenth and the college to the end of the 4th century**; Tacitus at the Secular Games; Tiberius and Caninius Gallus; Apollo's tripod on Augustus's coins (Wissowa, in German). |
+| `rm-896` pontifex maximus | 7 | 8 → 9 | **"Augustus elected" becomes Emperor elected 12 BCE (the Fasti Praenestini); First plebeian 254 BCE; Renounced 376 CE and Also dated 375 CE (Van Haeperen; Wissowa); Zosimus's robe story dropped (unreadable)**; Caesar's promise to his mother; the crowds from all Italy; Coruncanius. |
+| `rm-897` College of Pontiffs | 6 | 7 → 8 | **Numa's four pontiffs tradition; the year of the Domitian law dropped (Smith's articles say 104 and 103 BCE); 81 BCE for Sulla's fifteen credited to a dictionary; Tacitus on the haruspices goes**; Cicero's speech *On His House*; Decius Mus and the Ogulnian law; Lucullus on religion and law. |
+| `rm-898` augur | 7 | 7 → 9 | **Numa's inauguration and Attus Navius told as legend (Cicero calls the whetstone a myth); Raised to nine 300 BCE only; "Sulla's fifteen" goes (a man, and no source on the card gives 81 BCE for the augurs); Messala left to `rm-707`**; Cicero against Antony over Dolabella. |
+| `rm-899` auspices | 7 | 7 → 8 | **Modern share 0 → 4; Appius's claim a speech Livy wrote; the drowned chickens attributed to the Periochae and Cicero's speaker, Drepana and 249 BCE from a review; the glossary's Numa augury (`rm-898`'s) goes**; Cicero's forced auspice. |
+| `rm-900` Spurinna | 5 | 6 → 7 | **The murder's date off the line: Warning given 44 BCE; the heart portent in Quintus's mouth in Cicero's dialogue; the Tarquinia family claim and Valerius Maximus go (no open source)**; "come but not gone"; the haruspex catalogue's literary-only entry. |
+
+**Read by eye.** *Confusability:* `rm-891`/`rm-892`/`rm-893` the scruple (Cicero's piety), the gods' peace (the dancers) and the triple sacrifice (Cato's prayer); `rm-894` the temple (Verres's columns); `rm-895`/`rm-896`/`rm-897` the keepers of the books (the Secular Games), the chief priest (Caesar's mother) and the college (Cicero's house); `rm-898`/`rm-899`/`rm-900` the augur (the curved staff), the auspices (the chickens) and Spurinna (the Ides). *Legend:* Numa, Attus Navius, the Dioscuri and Servius's lustrum are told as legend. *Overlap:* no `gr-` or `wh-` card on Roman religion disagrees. One note-only `Q.sibling`: `rm-899`'s Appius question shares content words with `rm-115` (the Canuleian law); the clue is a different speech in a different debate (Livy's Appius against plebeian consuls), so it stands.
+
+### The ninth hundred, in sum
+
+`rm-801`–`rm-900` (the close of Family, household and slavery, the whole of The Roman city and daily life and of Spectacle and leisure, and the opening of Roman religion and myth) are done: 670 sources became 744 and 87 glossary entries were rewritten. `rm-audit.js --range=rm-801:rm-900` reads no card clean only because every card lacks a picture (`I.none`). Commons answered this session's one test call (200, real data) for the first time in the audit, but the drafting agents made no Wikimedia calls and no picture pass was run; "Pictures to redo" holds a line for each of the hundred. The rest are English BMCR reviews of foreign-titled books read as `S.chip?`, advisory `W.not-why`, and deliberate `L.missing` on building types and kinds (ergastulum, columbarium, insula, domus, atrium, villa, forica, macellum, taberna, fullonica, popina, thermae, palaestra and the like), which have no one site. LacusCurtius answered this session too and was used, but Smith's dictionaries no longer stand alone for a claim. Fifty agents worked two cards each, never more than ten at once (an eleventh was launched by mistake once, stopped and relaunched fresh); a running list of used clues was passed to every later agent. Each batch was applied alone and committed with its docs.
+
+What the ninth hundred found, again and again:
+- **Smith's dictionaries standing in for the evidence.** The fourfold gambling penalty and three dice, the palaestra "held in contempt", the pulvinar's best view, the dealers' bad name, the atrium as the first kitchen, the wills "void" without a triple cord, "decurions chose the magistrates", the three persons of a collegium, the quaestor at slave sales, one family to a domus, stripping at the catasta. Each was re-sourced or cut.
+- **A modern label as ancient fact.** Ulpian's life table (an annuity rule), terra sigillata (a 19th-century label), villa rustica as a building type (Columella's part of an estate), the insula as an apartment block, Roman cursive (a palaeographers' name), circus factions as parties (companies; Cameron), panem et circenses as a policy (Juvenal's jibe), pax deorum as a doctrine, religio as religion, "ruina montium" as Pliny's word, ius imaginis, the Lex Julia Municipalis.
+- **Another event or another thing on the line.** Livy's Samnite shields on the taberna, Pompey's theatre and the Saepta on the Campus Martius, the eruption on the programma, a storm on Portus, Nero's victims on the execution, Fidenae and the Pompeii riot on the amphitheatre, the murder on Spurinna, the lex Falcidia and the inheritance tax on Ulpian's rule, the catalogues' count on the insula and the domus, an olive-oil export on the trapetum, the Opimian vintage on Falernian.
+- **A translator's margin or a dictionary's year read as the author's.** Cary's margins for Gallus's death, the 200,000 cap and Egnatius Rufus; Foster's margin for Tarquinius Priscus as the ludi's founding; Rolfe's 161 BCE for the rhetors' decree; Taurus's 30 BCE; the lex Roscia's 68 BCE (a translator's bracket); the Metilian law's 220 BCE; the Domitian law's 104 or 103 BCE. Each was cut, labelled or replaced with the author's own reckoning.
+- **Men and counts in labels.** "Gallus died", "Lepidus's house", "Fulvius' market", "Nero's market", "Lucullus", "Cato writes", "Varro writes", "Augustus elected", "Sulla's fifteen", "Severa's letter", "Vatia's campaign", "Lepidus's games", "Romulus died", "Augustus's fight", "Fucine Lake", "On Caesar's stage", "Counted 5 BCE", "Raised to 15", "Or aedile". All renamed or moved to prose.
+- **Wrong facts the old cards stated.** Pompeii's castellum splitting its water Vitruvius's way (by district instead); Pliny's 1,000-sesterces garum as Strabo's; Agrippa's 170 baths as Dio's (Pliny's); the 10,000 pecks as Suetonius's (Gaius's); "Gaius" Claudius the tribune (Quintus); equal hours in late antiquity; a 7th-century end for the fourteen regions (they lapsed after the Gothic wars); Constantine's gladiator "ban"; Theoderic "paying for the races"; the Augustus gaming loss "at the Saturnalia"; "c. 350 BCE" for the first bankers (the mensarii).
+- **Siblings sharing a clue, caught before drafting or before applying.** Hadrian's slave rules on `rm-802` and `rm-806`; Cassius's speech on `rm-805` and `rm-809`; the camp-voted tax (`rm-701`) on `rm-807`; the Augustales (`rm-925`) on `rm-808`; the 320,000 on `rm-812` and `rm-815`; Polybius's masks, Vitruvius's middling station and the morning callers on `rm-831`; Columella's three-part estate on `rm-832` and `rm-861`; the 46,602 insulae on `rm-827` and `rm-829`; the 300-amphora law on `rm-845` and `rm-849`; the Square of the Corporations on `rm-846` and `rm-847`; Severa's letter (`rm-689`) on `rm-854`; the Brutus show on `rm-868` and `rm-871`; the elephants' pity on `rm-873` and `rm-880`; Seneca's letter 7 on `rm-874` and `rm-890`; the Ogulnian law on `rm-897` and `rm-898`.
+
+Quote blocks that now clash with their cards, for the owner (not this audit's to edit): `rm-845` ("father of a senator", a mistranslation of "son"), `rm-862` (Petronius's Trimalchio, now out of the card), `rm-866` ("Marcus Otho" as "praetor"; he was tribune), `rm-888` (Suetonius, matching no sentence now). Overlap notes (nothing was edited): `rm-140`'s aes grave "c. 300 BCE" (Mattingly) against `rm-852`'s earliest as type 280 – 276 BCE (the coin catalogue), two reckonings of different things; `rm-099`'s "Temple dedicated 484 BCE" lacks the word Traditional that `rm-894` now carries; `rm-878`'s Wikipedia link, "Demes in the Byzantine Empire", fits it poorly. No `gr-`, `wh-` or `cnh-` card read disagrees.
+
+### Locators (2026-11-07, the ninth hundred)
+
+None was added or moved, so `migrate-places.js` was not run. Every site in the hundred already had a point: the Campus Martius, Pergamon (Galen), Heraclea (the tablet), Ostia, Portus, Las Médulas, the Ludus Magnus, the Circus of Maxentius, the Theatre of Pompey, the Baths of Diocletian and the Temple of Castor and Pollux. For a later pass: points labelled with the card's own term on a concept, a practice or a board — `rm-816` puticuli (its agent asked to move it to the pits by Piazza Vittorio Emanuele, labelled "Esquiline burial pits"), `rm-833` hortus, `rm-836` curatores alvei Tiberis, `rm-839` castellum aquae (Pompeii's, fine as a site), `rm-855` programma (Pompeii; relabel "Pompeii"), `rm-862` Falernian wine, `rm-867` ludi Romani and `rm-876` chariot racing and `rm-889` pulvinar (all three the Circus Maximus), `rm-872` amphitheatre (Pompeii's) and `rm-875` naumachia (the Fucine Lake; the Naumachia of Augustus would be more representative); and labels naming a district or a road rather than the building: `rm-841` Horologium Augusti and `rm-880` Theatre of Pompey ("Campus Martius"), `rm-877` Circus of Maxentius ("Via Appia Antica").
+
+### B91 — `rm-901`–`rm-910`, Roman religion and myth: the Vestal Virgins to Vesta (2026-11-07)
+
+Run as B90: the hundred prepped up front, one notes file with a line per pair, a running list of every clue a returned draft took, five agents a batch and never more than ten at once. The trial of a Vestal went to `rm-901` alone (out of `rm-909`'s Verticordia questions), the sacred fire and the burning temple to `rm-910`, Domitian's crown with the three gods to `rm-907` (out of `rm-902`), the temple of Mars the Avenger stayed `rm-402`'s (out of `rm-908`), Juno of Veii stayed `rm-177`'s and `rm-120`'s and the geese `rm-126`'s (out of `rm-905`), and Cicero's taunt at Antony as priest of the deified Julius was given to `rm-902` (and kept off `rm-941`). `rm-907`'s second question, which put the modern name in Livy's consul's mouth, was reworded before applying. **The old date lines dated an office by one man's suicide and another's appointment ("Merula dies / Office refilled"), named an emperor in a label ("Elagabalus joins"), and gave "at least 304 CE" as a value; the old cards leaned on Smith's dictionary for Mars as Ares, the Quinquatrus's five days and the Arval records' start.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-901` Vestal Virgin | 8 | 8 → 11 | **Numa's founding and Servius's two more Vestals told as tradition (Plutarch); the 8th-century hut under the Vestals' house reported apart, its cult use disputed; the funds withdrawn in 382 CE and Coelia Concordia the last known name, in prose (undatable)**; Cornelia at the Alban villa; the "Amata" formula; the criminal spared by a chance meeting. The wills and the release from a father's power went (`rm-372`, `rm-396`, `rm-786`'s ground). |
+| `rm-902` flamen | 7 | 8 → 10 | **The line "Merula dies 87 BCE / Office refilled 11 BCE" goes (both years in prose); the fifteen flamines credited to Festus; Numa's founding tradition; whether the rules barred a career a debate**; Caesar nominated but never installed; Gellius's catalogue of the Dialis's taboos; Cicero's taunt at Antony. |
+| `rm-903` Arval Brethren | 6 | 6 → 8 | **Romulus and Acca Larentia's sons told as legend; "Elagabalus joins 218 CE" and "at least 304 CE" become Acts inscribed 21 BCE – 304 CE (the span of Scheid's corpus); Smith's impossible "Gordian, A.D. 325" goes**; the stamping dance with hymn booklets; Augustus joining beside former enemies; Pliny's corn-ear wreath. |
+| `rm-904` Jupiter | 9 | 9 → 11 | **Romulus's Feretrius and Stator vows told as tradition, with the modern view that Marcellus made the spolia opima and Livy's own admission that Romulus built nothing; the Stator temple vowed 294 BCE (prose)**; Cicero's senate in the Stator temple; the bells on Jupiter the Thunderer; the minium-red statue. |
+| `rm-905` Juno | 8 | 8 → 10 | **All three old clues belonged to other cards (Veii, the Matronalia, the golden basin); Moneta's vow and dedication from Livy; the ancient etymologies of Moneta called doubtful; the Matronalia an informal name**; the voice in the earthquake; Juno Sospita's goatskin and slippers; Virgil's Juno and Carthage. |
+| `rm-906` Minerva | 8 | 8 → 8 | **The Quinquatrus was one day, 19 March, read as five by Romans (Fowler); the five days are Ovid's; the writers' guild on the Aventine left to `rm-933`; the Etruscan Menrva origin undecided**; the nail law; the craftsmen's festival; Domitian's dream. |
+| `rm-907` Capitoline Triad | 7 | 8 → 9 | **"Capitoline Triad" the modern books' name, with Livy's "Jupiter Optimus Maximus, Queen Juno and Minerva"; Traditional 509 BCE; the Etruscan origin a debate**; Domitian's crown; Herdonius's slaves on the citadel; the colonies' Capitolia and Ostia's Hadrianic temple. |
+| `rm-908` Mars | 9 | 9 → 10 | **The Philippi vow out (`rm-402`'s), and Cato's prayer (`rm-893`'s); "identified with Ares" cut from card and glossary (Smith alone; the second source would not load)**; the Salii and the ancilia (Livy's Numa); the October Horse; the spears moving in the Regia. |
+| `rm-909` Venus | 9 | 9 → 10 | **"114 BCE" out of the questions; Smith-only claims, Cicero's etymology and Dio's Hadrian story go; 295 BCE dropped (Livy's page prints no year); modern share 1 → 6**; Sulpicia's statue for Verticordia; Fabius's vow of Erycina after Trasimene; the temple paid for with adultery fines. |
+| `rm-910` Vesta | 8 | 8 → 8 | **Modern share 1 → 5; Smith-only claims cut; the archaeology and its dispute, the penus, the Vestalia on 9 June and the sweeping-out on 15 June, Augustus's Palatine shrine of 12 BCE (prose)**; Ovid's living flame; the loaves on wreathed donkeys; Metellus in the burning temple. |
+
+**Read by eye.** *Confusability:* `rm-901`/`rm-910` the priestesses (Cornelia) and the goddess (the living flame); `rm-902`/`rm-903` the single priests (the Dialis's taboos) and the brotherhood (the dance in the grove); `rm-904`/`rm-905`/`rm-906`/`rm-907` Jupiter (Stator), Juno (Moneta), Minerva (the nail) and the three together (Domitian's crown); `rm-908`/`rm-909` Mars (the Salii) and Venus (Verticordia). *Legend:* Numa's Vestals, flamines and Salii, Romulus's Arval Brethren and his spolia, and Metellus's rescue are told as what the sources report. *Overlap:* `gr-899` (Ares) may lean on the old glossary's Ares link, which `rm-908` cut for want of a second source; no other `gr-` or `wh-` card read disagrees. Quote blocks: `rm-905`'s (Livy on Veii) no longer matches a question; `rm-910`'s (Plutarch's round temple as the universe) sits beside a why answer giving Ovid's earth (not edited). Every card lacks a picture (`I.none`); the `S.chip?` flags are English BMCR reviews of French and German books. Locators: `rm-901`'s point is labelled "Vestal Virgin" and `rm-910`'s "Vesta"; both should read as the House of the Vestals and the Temple of Vesta (for a later pass).
+
+### B92 — `rm-911`–`rm-920`, Roman religion and myth: Janus to the prodigies (2026-11-07)
+
+Run as B91. The oil-filled statue went to `rm-912` and the feast of Saturn to `rm-917` (each out of the other's questions), the Lar of the *Aulularia* to `rm-913`, Censorinus's birthday wine to `rm-914`, the painted shrines and their snakes to `rm-915` (out of `rm-913`/`rm-914`), the heralds ahead of the flamines to `rm-916` (out of `rm-902`), Antony's diadem stayed `rm-383`'s (out of `rm-918`), Augustus's flowers for the Lares and Ovid's thousand Lares stayed `rm-409`'s (out of `rm-913` and `rm-914`), and the Etruscan diviners stayed `rm-029`'s (out of `rm-920`). `rm-918`'s first row, "Diadem offered", was relabelled "Celebrated" before applying (a label naming another man's act). **The old date lines gave the Temple of Saturn's and the Saturnalia's 497 BCE without the word Traditional (one of them as "Established"), and most of these cards' old claims rested on Smith's dictionary: three kinds of public feriae (Macrobius gives four), Severus Alexander's lararium as fact, talking cows and offerings to Ceres among the prodigies.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-911` Janus | 7 | 7 → 8 | **Numa's shrine told as Livy's tale (a modern source notes it first appears a century after the first closing); "god of beginnings" a rhetoricians' idea; the Livy/Numa question gone (`rm-061`'s)**; staff and key, incense first; the first month and Cicero's "to go"; Nero's gold coins with the shut doors. |
+| `rm-912` Temple of Saturn | 6 | 7 → 8 | **Traditional 497 BCE and Also dated 498 BCE (Livy against Dionysius's Titus Larcius), Rebuilt 42 BCE (Plancus); Plutarch cut from three sources to two; the Saturnalia and Caesar's break-in out of the questions**; the oil-filled statue; Gracchus's seal on the treasury; the envoys registering with the treasury prefects. |
+| `rm-913` Lares | 6 | 8 → 8 | **Ovid framed as a poem that explains customs; the Penates a separate set of gods (Cicero's penus); the Compitalia, the paired crossroads Lares and the 7 BCE renaming in prose; "spirits of the dead" a modern view one study rejects; the Lara question (it gave the answer away) and Cato's flowers go**; the *Aulularia* prologue; the slaves' neighbourhood cult; the Guardian Lares' stone dog. |
+| `rm-914` Genius | 6 | 7 → 8 | **Seneca's "a Genius or a Juno" and the two Genii of a married house; three modern views on Augustus's Genius at the crossroads; the senate's refused sacrifices to Caligula's Genius; the Arval bull to the emperor's Genius from Nero's reign**; Censorinus's birthday wine; Caligula's punishments. |
+| `rm-915` lararium | 6 | 6 → 8 | **Severus Alexander's lararium the Historia Augusta's claim (most scholars read the work as one author's fiction), and the word first met there; Smith and the House of the Vettii (`rm-976`'s) go**; the newly found Pompeii lararium with pinecone and eggs; the lararia of Augst. |
+| `rm-916` feriae | 5 | 5 → 7 | **Macrobius gives four kinds of public feriae, not Smith's three (the fourth the market days); Numa's division of the days told as his account; Columella and Suetonius go; glossary redrafted off the same error**; the herald stopping work; the flaminica resting at thunder; Theodosius's legal calendar. |
+| `rm-917` Saturnalia | 7 | 7 → 9 | **"Established 497 BCE" becomes Traditional 497 BCE and Reorganised 217 BCE (Livy, both printed by Fowler); Seneca off Wikisource (a Wikimedia host) onto the Loeb; Macrobius a 5th-century literary compilation; Smith never alone**; the slaves' dinner; Seneca's December sweat; the banquet and cry in the war with Hannibal. |
+| `rm-918` Lupercalia | 7 | 7 → 9 | **Celebrated 44 BCE and Abolished 494 CE (Fowler's single year; Gelasius's letter otherwise undated in the sources read); Ovid dropped as a source; the diadem left to `rm-383`; the Constantinople survival in prose**; the wives and the thongs; Augustus's ban on beardless runners; Gelasius's letter to Andromachus. |
+| `rm-919` Parentalia | 6 | 6 → 6 | **The days 13–21 February and the Caristia on the 22nd from Fowler; Ovid a poem ("Ovid says"); the Vestal's rite at Tarpeia's tomb from the calendars of 354 and 448 CE; the Lemuria kept apart; Smith's "Funus" goes**; Ovid's tile and violets; Ausonius's book. |
+| `rm-920` prodigium | 6 | 6 → 7 | **Talking cows, the lectisternium definition and the offerings to Ceres and Proserpina cut (no page read supports them); the procedure from reviewed studies (prodigies saved up for the incoming consuls); the Etruscan-diviners question left to `rm-029`**; the infant's "Io triumphe"; Obsequens's list culled from Livy. |
+
+**Read by eye.** *Confusability:* `rm-911`/`rm-912` the god of doors (Nero's coins) and Saturn's temple (the treasury); `rm-913`/`rm-914`/`rm-915` the guardian gods (the *Aulularia*), the personal god (Censorinus) and the shrine (the Historia Augusta); `rm-916`/`rm-917`/`rm-918`/`rm-919` the holy days (Macrobius), the December feast (Seneca), the February run (Gelasius) and the days of the dead (Ausonius); `rm-920` the prodigy (Obsequens). *Legend:* Numa's Janus and his division of the days, and the origins of the Lupercalia and the Parentalia, are told as the sources' accounts. *Overlap:* `wh-359` (Pax Romana) uses Augustus's closures of Janus, which `rm-911` keeps in prose; `rm-757`'s Io Saturnalia (the soldiers' jeer in Gaul) is a different clue from `rm-917`'s war-time banquet; no `gr-` or `wh-` card read disagrees. Quote blocks: `rm-913`'s (Suetonius on the Lares' flowers) is `rm-409`'s clue; `rm-916`'s (Livy's rain of stones) duplicates `rm-920`'s chapter (not edited). Every card lacks a picture (`I.none`); the `S.chip?` flags are English BMCR reviews of German and Italian books.
+
+### B93 — `rm-921`–`rm-930`, Roman religion and myth: the Tiber Island to superstitio (2026-11-07)
+
+Run as B92, closing `rm-religion`. The Pons Fabricius went to `rm-993` (out of `rm-921`'s line and questions), the Dura mithraeum out of `rm-924` (`rm-928`'s town), Apuleius's Isis Campensis out of `rm-923` (`rm-968` needs his Isis book), Trimalchio out of `rm-925` (`rm-962`'s), Caesar's star out of `rm-926` (`rm-954`'s), the apotheosis relief of Antoninus and Faustina left to `rm-987`, Livia's paid senator stayed `rm-415`'s, Abritus stayed `rm-556`'s (out of `rm-929`), Suetonius's and Pliny's words on the Christians stayed `rm-448`'s and `rm-611`'s (out of `rm-930`), and Seneca's lost book on superstition went to `rm-930` (kept off `rm-959`). `rm-921`'s first row ("Plague 293 BCE", dating the island by another event) was cut before applying. **The old date lines carried another card's bridge on the Tiber Island, a place in a label ("Dura shrine"), an Egyptian-rites ban and a vote that may not concern this temple on the Iseum, a count-free "c. 400 CE" no source prints on Mithraism, and the town's capture as the church's date.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-921` Tiber Island | 6 | 7 → 6 | **The bridge row goes (`rm-993`'s); the serpent's landing "the story ran"; Cult arrives 291 BCE and Also dated 292 BCE (Platner and Ashby give both); Ovid, Plutarch and a French review go**; Claudius's abandoned sick slaves; the serpent leaving the envoys' ship; the ship-shaped wall and obelisk mast. |
+| `rm-922` Magna Mater | 7 | 7 → 7 | **Claudia Quinta towing the ship labelled legend; Pessinus or Pergamum hedged; a question carrying "191 BCE" and the name's own translation goes; the Cybele glossary redrafted general (four `gr-` cards link it)**; Scipio the best man at Ostia; Dionysius on the senate's ban; Claudia among the matrons. |
+| `rm-923` Iseum Campense | 5 | 6 → 8 | **"Temple voted 43 BCE" goes (whether Dio's vote was for this temple, or built, is unknown — said in prose) and "Pomerium ban 28 BCE" (rites, not the building); Burned 80 CE alone; Domitian's rebuilding credited to Eutropius; the Paulina tale Josephus's, about "a temple of Isis"**; Vespasian's coin; the fire and Eutropius's list; the Nile with sixteen children. |
+| `rm-924` Mithraism | 7 | 8 → 7 | **The direct Persian descent "largely overturned" (a reviewed study); First evidence c. 90 CE; the Dura row and "c. 400" go (prose: by the end of the 4th century); the only count the eighteen mithraea at Ostia**; Jerome's grades and the smashed grotto; Tertullian's soldier and the crown; the Felicissimus mosaic. |
+| `rm-925` Augustales | 5 | 6 → 7 | **The old card mixed in the sodales Augustales, a separate priestly college at Rome (its second question was theirs); Trimalchio goes; Smith's three ranks and six seviri go**; Ostia's epitaphs putting the rank first; the Misenum feasts; three honorary women. |
+| `rm-926` consecratio | 5 | 6 → 7 | **The coin span from Caesar to Constantine from a named coin record, not Smith; Caesar's 42 BCE left off the line (the source read prints no year)**; Herodian's storeyed pyre and eagle; Hadrian's tomb on private land; Marciana's eagle on a sceptre. |
+| `rm-927` God-fearers | 6 | 8 → 6 | **Whether they were a fixed group is debated (the old doubt that they existed at all, answered by Aphrodisias); the stone's date attributed: early 3rd century by its editors, after c. 250 CE by Chaniotis; Tiberius, Fulvia and Clemens cut (Jews at Rome, not God-fearers)**; the councillors, boxer and fullers; Cornelius at Caesarea; Gregorios. |
+| `rm-928` Dura-Europos church | 6 | 6 → 6 | **Converted c. 240 CE, Buried c. 256 CE, Found 1932; the house's 232/233 date and the conversion credited to White (through Peppard); the town's capture no longer the church's date**; Proclus above David and Goliath; fifteen years as a church; the women in procession. |
+| `rm-929` Decian persecution | 6 | 6 → 7 | **The edict's novelty set against the view that it was an ordinary call for prayer; no single count of certificates (catalogues differ); Abritus and Fabian's death date go; the glossary's "risked death" was cited to a review that does not say it**; Aurelia Charis's certificate; Cyprian on the market-place; Dionysius's trembling Christians. |
+| `rm-930` superstitio | 6 | 7 → 7 | **Modern share 1 → 4; the etymology Balbus's in Cicero's dialogue, not Cicero's own; Livy, Tacitus and Suetonius go**; the superstes etymology; the close of *On Divination*; Seneca's lost book through Augustine. |
+
+**Read by eye.** *Confusability:* `rm-921`/`rm-922`/`rm-923`/`rm-924` the island (Claudius's slaves), the Mother (Scipio), Isis's precinct (Vespasian's coin) and Mithras (the grades); `rm-925`/`rm-926` the freedmen's colleges (Ostia's epitaphs) and the deification (Herodian's pyre); `rm-927`/`rm-928`/`rm-929` the sympathisers (Aphrodisias), the house church (Proclus) and the decree (Aurelia Charis); `rm-920`/`rm-930` the prodigy and the superstition. *Legend:* the serpent of Aesculapius and Claudia Quinta are told as the sources' stories. *Overlap:* `gr-889` (Rhea), `gr-995` (Asclepius) and `gr-997` (incubation) agree. Quote blocks that now clash, for the owner: `rm-925`'s (Satyricon 57, Trimalchio's dinner) and `rm-926`'s (Suetonius on Caesar's star, `rm-954`'s ground). Every card lacks a picture (`I.none`); the `S.chip?` flags are English BMCR reviews of French books. Locators: `rm-923` has none and wants one (the temple stood west of the Saepta); `rm-928`'s point is the town's centre, not the house by the west wall.
+
+### B94 — `rm-931`–`rm-940`, Latin literature and thought: the Golden Age to Fabius Pictor (2026-11-07)
+
+Run as B93, opening `rm-literature`. Livius's first play went to `rm-933` alone (out of `rm-935`), the guild at Minerva's temple to `rm-933` (out of `rm-906`), Varro's 21 plays to `rm-936` and the Hecyra's failures and Caecilius's dinner to `rm-937` (out of `rm-935`), Horace's muddy river to `rm-939` (out of `rm-938`), Quintilian's groves to `rm-934` (kept off `rm-965`), the Carmen Arvale to `rm-903` and the Salian hymns to `rm-932`, Polybius on the treaties stayed `rm-185`'s (out of `rm-932`) and the Bacchanal decree `rm-274`'s, and Ovid's myth of the ages was left to `rm-954` (out of `rm-931`). **The old date lines dated a genre by Livius's act ("First Latin play 240 BCE" on the palliata) and by a man's life ("Lucilius lived" on satura), built a range from an inscription and a play ("Earliest Latin c. 500 – 240 BCE"), carried another event and a place ("Numantia taken", "Gallic war"), and gave Plautus a birth year no ancient source prints.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-931` Golden Age of Latin literature | 7 | 7 → 8 | **A label of early modern handbooks (Walchius's golden, silver and bronze ages; Funccius's stages of a life, read in a Spanish study); Conventional 70 BCE – 14 CE (Duff) and Also dated 83 BCE – 17 CE (Teuffel); the Silver Age row goes, its ends in prose; years out of the question; glossary redrafted**; the Ciceronian and Augustan ages; Velleius on peak and decline; a reviewer's "tailpiece to Boethius". |
+| `rm-932` Old Latin | 6 | 6 → 7 | **A modern label; One convention c. 400 – 150 BCE (Clackson and Horrocks, through a review); the 500 – 240 BCE range and the Bacchanal decree row go**; the Scipio epitaph's "cosol"; Quintilian on the Salian hymns; the Praeneste brooch, called a forgery, then judged genuine. |
+| `rm-933` Livius Andronicus | 6 | 6 → 7 | **240 BCE is Cicero's date, from Atticus, against Accius's, which Cicero refutes; Hymn sung 207 BCE; "Livius Salinator" cut (an anachronism before 204 BCE); the lightning phrasing goes (`rm-905`'s)**; Cicero's statues of Daedalus; the voice worn out by recalls; Festus's guild. |
+| `rm-934` Ennius | 7 | 7 → 8 | **"239 BCE" out of the question; Died 169 BCE added and each date's author named; Cicero cut from three sources to one**; Cato bringing him from Sardinia; Lucretius's wreath from Helicon; Quintilian's sacred groves. |
+| `rm-935` fabula palliata | 5 | 7 → 8 | **"First Latin play 240 BCE" goes (no source gives the genre a span; line empty); "palliata" a scholars' name, Varro's through Diomedes (in Latin); Smith never alone**; Varro naming plays by costume; Volcacius Sedigitus's canon; Gellius on Caecilius beside Menander. |
+| `rm-936` Plautus | 7 | 7 → 8 | **"Born c. 255 BCE" goes (modern estimates work back from Cicero); Play staged 200 BCE, Late play staged 191 BCE, Died 184 BCE; the mill story Varro's, doubted; glossary redrafted**; the 21 of about 130 plays; the baker's mill; the epitaph with Laughter weeping. |
+| `rm-937` Terence | 7 | 7 → 7 | **The Life's Carthage birth, owner and death named as the Life's (which gives consuls, not 159 BCE); Plays staged 166 – 160 BCE and Died 159 BCE from Duff and Teuffel**; the Hecyra driven off; the first play read to Caecilius; the Brothers prologue. |
+| `rm-938` satura | 6 | 6 → 6 | **"Lucilius lived c. 148 – 103 BCE" goes (undatable); the lanx satura etymology Diomedes's; Livy 7.2 his story, "full of arbitrary conclusions" (Teuffel); Horace and Juvenal left to their cards**; Quintilian's "wholly Roman"; Livy's stage satura; Diomedes's dish, sausage and law. |
+| `rm-939` Gaius Lucilius | 6 | 6 → 6 | **"Numantia taken 133 BCE" goes; Born c. 180 BCE (the editors) with Jerome's 148 BCE as Also dated (impossible beside Velleius's Numantine service); Died 103 – 101 BCE; "800+ fragments" becomes about 1,300 lines; the glossary's Persius and Juvenal on Horace's lips cut**; the muddy river; great-uncle to Pompey; the council of the gods. |
+| `rm-940` Quintus Fabius Pictor | 6 | 8 → 8 | **"Gallic war 225 BCE" goes (Smith alone); Embassy 216 BCE; the painter grandfather named; Cicero's dream of Aeneas dropped (another Fabius); the Taormina library list left out (behind a paywall)**; Delphi after Cannae; Polybius's "lover"; Livy's "oldest of our historians". |
+
+**Read by eye.** *Confusability:* `rm-931`/`rm-932` the period label (Velleius) and the early language (the brooch); `rm-933`/`rm-934` the first poet (the Daedalus statues) and the epic poet (the Sardinian voyage); `rm-935`/`rm-936`/`rm-937` the genre (the costume), Plautus (Varro's list) and Terence (the Hecyra); `rm-938`/`rm-939` the genre (Quintilian) and its first master (the muddy river); `rm-940` the historian (Delphi). *Legend:* Plautus's mill and Livy's account of the stage satura are the sources' stories. *Overlap:* `gr-132` agrees on Ennius's hexameter; no `gr-` card covers New Comedy's Menander (only `gr-785`, the Indo-Greek king of the name). Every card lacks a picture (`I.none`). Locators for a later pass: `rm-934`'s point is the Tomb of the Scipios (Rudiae, his birthplace, would suit a person better) and `rm-940`'s is Delphi, an embassy town, not his home.
+
+### B95 — `rm-941`–`rm-950`, Latin literature and thought: the Philippics to the Aeneid (2026-11-07)
+
+Run as B94. Antony's diadem stayed `rm-383`'s and the hands on the Rostra `rm-376`'s (out of `rm-941`), Cicero's taunt at Antony as the deified Julius's priest stayed `rm-902`'s, the Commentariolum, the exile letters and Poggio stayed off `rm-942`, Regulus stayed `rm-196`'s (out of `rm-943`), the five parts of rhetoric went to one phrasing of `rm-944` (kept off `rm-965`), Lucretius's Ennius passage to `rm-934` and Poggio's find to `rm-970` (both out of `rm-945`'s questions), Apuleius's Lesbia went (`rm-957` keeps his Cynthia), and the Life's anecdotes were shared out: the birth and epitaph to `rm-949`, the burning and Marcellus to `rm-950`, the Atella reading to `rm-951`. **The old date lines named men in labels ("Cicero's praise", "Cicero's jibe"), a place ("In Bithynia"), dated a group by one letter, and left Sallust with a death year alone; the old cards credited Nepos with sixteen books of letters (his manuscripts read eleven), called all fourteen Philippics delivered, and stated the burning of the Aeneid as fact.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-941` Philippicae | 7 | 7 → 7 | **Years out of the questions; the name attributed (Cicero accepts Brutus's jest in letters whose authenticity is doubted; Plutarch says he chose it); First speech 2 September 44 BCE and Last surviving 21 April 43 BCE (Ker's Loeb); the glossary's "all delivered" fixed; Cicero kept to two sources**; the jest; the undelivered Second; the Fourteenth after Mutina. |
+| `rm-942` Epistulae ad Atticum | 6 | 6 → 7 | **Nepos's sixteen books are Aldus's correction (the manuscripts read eleven; Rolfe's apparatus); Nepos's "from his consulship" against the real start; how they were published a debate; First letters 68 BCE, Last letters 44 BCE, Rediscovered 1345 (Petrarch at Verona, after Sandys); tertullian.org and Wikisource replaced**; Nepos's "no need of a history"; the letter to the dead Cicero; the abandoned letter to Caesar. |
+| `rm-943` De officiis | 7 | 7 → 7 | **Written 44 BCE (a reviewed edition); Panaetius's unwritten third part and Posidonius's thirty years from Book 3; the four sources of goodness and the just war added; Ambrose's 391 CE credited to his editors; the Second Philippic phrasing (`rm-941`'s) and a phrasing carrying a year go**; Cratippus; Apelles's Venus; Ambrose. |
+| `rm-944` Rhetorica ad Herennium | 6 | 6 → 7 | **The old main question gave the answer away (Herennius is in the title); Probably written c. 86 – 82 BCE (Caplan's "c.", Calboli's years); Cornificius a strong conjecture (Calboli) against Caplan's later Cornificius; Caplan's Loeb introduction added**; the poisoning-case memory image; the busy author and the five faculties; the "Second Rhetoric". |
+| `rm-945` De rerum natura | 7 | 7 → 7 | **"Cicero's praise 54 BCE" becomes First mentioned 54 BCE (the poem's own date unknown), then Rediscovered 1417; Jerome's love potion his, called a fable by modern scholars; Jerome and the Life of Vergil off the list**; the hymn to Venus; the honeyed cup; the swerve. |
+| `rm-946` Catullus | 7 | 7 → 7 | **"In Bithynia 57 BCE" becomes Lived c. 84 – 54 BCE (Jerome's 57 BCE death against the poems' 55 BCE Britain); Apuleius's Lesbia out of the questions; the Verona manuscript in prose; glossary redrafted (it cited the dead tertullian.org)**; the sparrow; Mamurra and the dinner; Sirmio. |
+| `rm-947` neoterics | 6 | 7 → 8 | **"Cicero's jibe 50 BCE" goes (a man in the label; the year a Loeb sidenote's); the label modern, some doubting the poets were ever one school; Valerius Cato, Laevius and poem 64 added**; the spondaic line at Brundisium; the singers of Euphorion; Cinna's Zmyrna. |
+| `rm-948` Sallust | 7 | 7 → 7 | **Born 86 BCE, Governor 46 BCE, Died 35 – 34 BCE (Rolfe's introduction; the birth hedged); the decline-after-Carthage phrasing goes (`rm-276`, `rm-291`); the disputed Letters to Caesar and the Invective added**; Appius Claudius and the Numidian plunder; Lenaeus's satire; the gardens. |
+| `rm-949` Virgil | 8 | 8 → 8 | **The Life's laurel dream, Megara fever and epitaph told as the Life's (Duff: the epitaph "credulously alleged by Donatus"); Jerome, the Lucretius entry, Pliny and Aeneid 6 replaced by Duff, Sellar and three reviews; Born 15 October 70 BCE, Died 19 BCE; glossary redrafted (it stated the burning as fact)**; the Puteoli epitaph; the ditch at Andes; Brundisium. |
+| `rm-950` Aeneid | 8 | 8 → 9 | **The burning attributed, with a reviewer calling it possibly invented; Left unfinished becomes Composed c. 29 – 19 BCE (Sellar); a phrasing naming Aeneas (a give-away) reworded; glossary redrafted**; the book-boxes; Octavia at the Marcellus lines; Pallas's belt. |
+
+**Read by eye.** *Confusability:* `rm-941`/`rm-942`/`rm-943`/`rm-944` the speeches (Brutus's jest), the letters (Nepos), the treatise to his son (Cratippus) and the handbook (the memory image); `rm-945`/`rm-946`/`rm-947` the poem (the honeyed cup), Catullus (the sparrow) and the school (Cinna's Zmyrna); `rm-948` the historian (Appius Claudius); `rm-949`/`rm-950` the poet (the Life's epitaph) and the poem (Octavia). *Legend:* the Life of Virgil's stories and Jerome's Lucretius are told as theirs. *Overlap:* `gr-693` (Demosthenes's Philippics) and `gr-641`, `gr-841`, `gr-842` (atomism, Epicurus) agree. Quote blocks: `rm-941`'s (Plutarch on the hands and the title) touches `rm-376`'s ground (not edited). Every card lacks a picture (`I.none`); the `S.chip?` flag is an English BMCR review of a German book.
+
+### B96 — `rm-951`–`rm-960`, Latin literature and thought: the Georgics to Musonius Rufus (2026-11-07)
+
+Run as B95. The Atella reading went to `rm-951` and the Lucrine lines to `rm-999` (out of `rm-951`), the Acta of the Secular Games stayed `rm-406`'s (in `rm-952`'s prose only), the poem-and-mistake to `rm-955` and the burned copy to `rm-954` (both out of `rm-953`), Caesar's star to `rm-954` (out of `rm-926`), Apuleius's Hostia to `rm-957` (out of `rm-946`), Servius's praise of Gallus kept out of `rm-951`, Seneca's letter 7 stayed `rm-890`'s and his book on superstition `rm-930`'s (out of `rm-959`), and Piso's plot was given to `rm-959` alone: `rm-960`'s main question was reworded before applying to drop it. **The old date lines named a woman in a label ("Cynthia poems"), a place ("Philae stele"), gave "17 CE or 18 CE" as one value and "before 30 CE" and "before 101 – 102 CE" as dates, and put a year in three questions; the old cards leaned on Jerome through tertullian.org (down), stated Ovid's and Virgil's own claims as fact, and gave Seneca a birth year from one encyclopedia.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-951` Georgics | 7 | 7 → 7 | **Written c. 37 – 30 BCE credited to the handbooks; the seven years, the she-bear method and the Atella reading to the Suetonius–Donatus Life; the Lucrine passage (`rm-999`'s) and Quintilian go; Sellar on the models added**; Atella; toil conquering all; Aristaeus and Orpheus. |
+| `rm-952` Horace | 8 | 8 → 8 | **Ancient share 5 → 3; Jerome (tertullian.org) and Quintilian go; Born 8 December 65 BCE, Secular Hymn 17 BCE (the inscribed record of the games, through Lanciani), Died 27 November 8 BCE**; Virgil and Varius's introduction; Augustus's "parasitic table"; the monument more lasting than bronze. |
+| `rm-953` Ovid | 8 | 8 → 9 | **Born 43 BCE, Banished 8 CE, Died 17 CE and Also dated 18 CE (Peck); his autobiography "Ovid says"; Jerome's year left out (the translation read prints none for him); the poem-and-mistake out**; the consuls' year and equestrian rank; Quintilian on the lost Medea; Corinna. |
+| `rm-954` Metamorphoses | 7 | 8 → 7 | **The burning credited to Peck's handbook, revision in exile debated; Ovid kept to one source (the four ages and Golding go); glossary redrafted ("Ovid later wrote…")**; chaos to Caesar's star; the Narcissus wall painting; the NASO telestich. |
+| `rm-955` Tristia | 6 | 6 → 6 | **The exile known almost only from Ovid himself, and one view calling it a myth; the Letters from Pontus a separate collection; Jerome dropped; a phrasing printing "9 and 13 CE" replaced; the Latin of book 2 added**; carmen et error; the frozen sea; the book turned away from Apollo's library. |
+| `rm-956` Livy | 8 | 8 → 8 | **Ancient share 6 → 4 (Jerome and Pliny go, and the Cadiz phrasing); Foster, Livius.org and a review carry the facts; "Asinius Pollio" shortened (the checker reads a two-word name as a scholar); the 64 BCE birth left out (no open page prints it)**; Patavinitas; "the Pompeian"; young Claudius. |
+| `rm-957` Propertius | 6 | 8 → 6 | **"Cynthia poems" goes; Born c. 50 BCE (a guess) and Still alive 16 BCE (Duff); the confiscations moved from 42 to 41 BCE; Harper's, Suetonius and Ovid go**; Apuleius on Hostia; Pliny's descendant; Cynthia's ghost at Tibur. |
+| `rm-958` Cornelius Gallus | 5 | 8 → 7 | **"29 BCE" out of the question; Stele set up 16 April 29 BCE, Prefect renewed 27 BCE, Died 27 BCE, Also dated 26 BCE (Dio); the Qasr Ibrim papyrus and the obelisk's praefectus fabrum added; the glossary's "exiled, fell on his sword" fixed against Dio**; Philae; Lycoris; Augustus's tears. |
+| `rm-959` Seneca the Younger | 8 | 8 → 8 | **Born c. 4 BCE (the commonest estimate; c. 1 BCE and the 8–1 BCE spread in prose); Burrus no longer a clue; the 300 million sesterces Suilius's charge in Tacitus, not Dio's; glossary redrafted**; Agrippina's recall; the Pumpkinification; the opened veins beside Paulina. |
+| `rm-960` Musonius Rufus | 5 | 6 → 5 | **"65 CE" out of the question; the "before" rows go: Exiled 65 CE, Returned 68 CE; Piso's plot left to `rm-959`**; Gyaros under Nero; Vespasian's one spared philosopher and Epictetus; daughters taught philosophy. |
+
+**Read by eye.** *Confusability:* `rm-951`/`rm-952` the farming poem (Atella) and Horace (Maecenas); `rm-953`/`rm-954`/`rm-955` the poet (the consuls' year), the poem (Caesar's star) and the exile poems (the frozen sea); `rm-956` the historian (Patavinitas); `rm-957`/`rm-958` the elegist (Cynthia) and the first elegist (Philae); `rm-959`/`rm-960` Seneca (Paulina) and Musonius (Gyaros). *Legend:* the Lives' anecdotes and Ovid's account of himself are told as theirs. *Overlap:* no `gr-` or `wh-` card on these authors disagrees. Quote block: `rm-956`'s Suetonius spells Sulpicius "Flavus" where the card's Loeb has "Flavius" (not edited). Every card lacks a picture (`I.none`); the `S.chip?` flag is an English BMCR review of a German book.
+
+### B97 — `rm-961`–`rm-970`, Latin literature and thought: the Pharsalia to Poggio (2026-11-07)
+
+Run as B96, closing `rm-literature`. Piso's plot stayed `rm-959`'s and Statius's Silvae `rm-970`'s (out of `rm-961`), Trimalchio went to `rm-962` (kept off `rm-925` and `rm-862`), Martial's epigrams to Juvenal were given to neither card, "panem et circenses" and "commands and consulships" stayed `rm-888`'s and Umbricius `rm-829`'s (out of `rm-964`), the five parts of rhetoric, declamation and Quintilian's groves stayed off `rm-965`, Tacitus at the Secular Games stayed `rm-895`'s and Pliny's Vesuvius letters `rm-477`'s (out of `rm-966`), Caesar's words to Brutus stayed `rm-369`'s (out of `rm-967`), "Metamorphoses" and Isis Campensis stayed off `rm-968`, and Poggio's finds went to `rm-970` alone (Quintilian, Vitruvius and Ammianus out of its questions). **The old date lines named men in labels ("Lucan died", "Petronius died", "Author lived"), dated texts by their authors' lives, gave the scope of a history ("History ends 378 CE") and a fallen city ("Amida falls") as dates, and named a place ("Cluny Cicero"); the old cards leaned on Jerome through tertullian.org (down) and put Quintilian's "reading for a lifetime" in the wrong book.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-961` Pharsalia | 6 | 8 → 8 | **"Lucan died 65 CE" becomes Writing ended 65 CE (the death in prose); the title explained: Suetonius's "Civil War", "Pharsalia" echoing 9.985, the title itself disputed; the missing gods, the "complete as it stands" view and Dante and Marlowe added**; Nero's jealous ban; Caesar at Troy; Cato's growing role. |
+| `rm-962` Satyricon | 7 | 8 → 8 | **"Petronius died 66 CE" goes (no source read dates the work; line empty); the author's identity with Tacitus's Petronius traditional, argued not proved; the 1669 Amsterdam edition (the first complete one) in prose**; Trimalchio's epitaph; the widow of Ephesus; Petronius's sealed list for Nero. |
+| `rm-963` Martial | 7 | 8 → 8 | **tertullian.org replaced by Ker's Loeb; "Book 7 issued 92 CE" becomes Born c. 38 – 41 CE, In Rome c. 63 – 100 CE, Dead by 104 CE (Ker), 92 CE in prose**; 34 summers and Bilbilis; Pliny's fare home; playful verse must be prurient. |
+| `rm-964` Juvenal | 7 | 7 → 7 | **Bread and games and the commands and consulships out of questions, abstract and whys (`rm-888`'s); Umbricius out (`rm-829`'s); the exile to Egypt the late Lives' and false; Book 1 c. 100 – 110 CE and Satire 15 c. 127 CE; Ramsay's Loeb replaces tertullian.org**; indignation; who will watch the warders; a sound mind in a sound body. |
+| `rm-965` Institutio Oratoria | 6 | 8 → 6 | **"Reading for a lifetime" was in book 1, not book 10 (the card's own review says so), and the glossary repeated it; book 10 from Gwynn; Published c. 93 – 95 CE (Gwynn); Jerome through Gwynn; a misread pyre passage dropped**; Cato's good man; the great-nephews and the grief of book 6; Calagurris and the salary. |
+| `rm-966` Tacitus | 8 | 8 → 8 | **The Vesuvius question goes (`rm-477`'s); Born c. 55 CE and Governor 113 CE added beside Consul 97 CE (Livius; the Mylasa record could not be opened); a dead page swapped for Livius.org**; Histories 1.1; Pliny's knight at the races; Annals 1.1. |
+| `rm-967` Lives of the Caesars | 7 | 8 → 8 | **"Author lived c. 69 – after 122 CE" becomes Published 120 CE (Rolfe's date, named in prose with his 119–121 CE prefecture of Septicius Clarus); the dismissal the Historia Augusta's; the Greek Kalends and Brutus questions go**; "by classes" and Einhard; the lost dedication; the Fulda copy. |
+| `rm-968` Golden Ass | 7 | 8 → 8 | **"Metamorphoses" gone from card and glossary (`rm-954`'s term); "Author lived" goes, the line empty (no source read dates the novel; Butler before the trial, Harrison the 170s or 180s); Butler's Apologia introduction added**; the witch's ointment; Augustine's landladies; the Greek ass tale. |
+| `rm-969` Ammianus Marcellinus | 6 | 8 → 7 | **"Amida falls" and "History ends" go: Born c. 330 CE, Last attested 391 CE; Antioch hedged (Barnes doubts it); Barnes's 36 books one argument; the work's date one study's view (Kelly); the Libanius letter's addressee disputed**; "a former soldier and a Greek"; the escape from Amida; Rome's libraries shut like tombs. |
+| `rm-970` Poggio Bracciolini | 6 | 7 → 7 | **"Cluny Cicero 1415" becomes Speeches found 1415; Born 1380, Lucretius found 1417, Died 1459 (Cast's open life); the Silvae range off the line; Vitruvius left out of his finds as the myth it is**; the Silvae at Saint Gall; Lucretius and Niccoli's copy; the new script. |
+
+**Read by eye.** *Confusability:* `rm-961`/`rm-962` the epic (Nero's ban) and the novel (Trimalchio); `rm-963`/`rm-964` the epigrammatist (Bilbilis) and the satirist (indignation); `rm-965`/`rm-966`/`rm-967` the rhetoric handbook (Cato's good man), the historian (Histories 1.1) and the biographies (by classes); `rm-968` the novel (the ointment); `rm-969`/`rm-970` the last historian (Amida) and the finder (Saint Gall). *Legend:* Juvenal's exile and the Satyricon's author are told as the late Lives' and the scholars' claims. *Overlap:* `rm-476` dates Martial's Spectacles 80 CE, as Ker does (not on this card's line); `rm-945` and `rm-970` both give 1417 for the Lucretius find. Quote block: `rm-967`'s (Augustus 87, the Greek Kalends) no longer matches anything on the card. Juvenal's glossary entry still cites tertullian.org (not redrafted: it agrees with the card). Every card lacks a picture (`I.none`).
+
+### B98 — `rm-971`–`rm-980`, Art, architecture and engineering: the Tomb of Eurysaces to Roman concrete (2026-11-07)
+
+Run as B97, opening `rm-arts`. The wax ancestor masks stayed `rm-831`'s and L. Junius Brutus's feigned idiocy `rm-079`'s (out of `rm-972` and `rm-973`), the Arch of Titus and the Column of Antoninus stayed off `rm-974`, the Baths of Caracalla's Geta bricks stayed `rm-546`'s, the Augustales and the lararium stayed off `rm-976`, Vitruvius's reeds-for-columns went to `rm-977` (kept off `rm-996`), Palladio stayed `rm-1000`'s and the aqueduct `rm-989`'s (out of `rm-979`), and Pliny's Puteoli dust went to `rm-980` (kept off `rm-999`). A container restart stopped the agents for `rm-979`–`rm-998` mid-draft; each resumed from its saved transcript and pages. `rm-979`'s first row was relabelled "One dating" before applying: its 20 BCE rests on one website against the custodians' "early years of the 1st century", and the prose gives both. **The old date lines carried a century for a building ("c. 1 – 100 CE" on the Maison Carrée), "after" values ("Recut after 96 CE", "Repainted after 62 or 63 CE"), "from" and "to" values on the styles, a different building and a site on concrete ("Tabularium vault 78 BCE", "Pompeii site 79 CE"), and a too-broad range on the tomb no source gave; the old cards put a large figure in a question (the villa's mosaic area) and called Eurysaces a freedman as fact.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-971` Tomb of Eurysaces the Baker | 6 | 6 → 7 | **"c. 100 – 1 BCE" becomes Built c. 40 – 30 BCE (the Capitoline Museums, in Italian) and Found 1838 (Honorius's bastion pulled down under Gregory XVI); freedman status the museum's, which the inscription does not prove (a review); two reviews that never name the tomb go**; Atistia's breadbasket urn; the bastion; the stone cylinders. |
+| `rm-972` Capitoline Brutus | 6 | 7 → 7 | **Dated c. 400 – 200 BCE (the museum) and Also dated c. 125 – 75 BCE (a review), Donated 1564; the Renaissance bust cut (no open source says it); Polybius's masks and Suetonius's graffito go**; Pio da Carpi's gift and the "astute but unfounded" name; Greek portraits reworked; Dio's eight statues on the Capitol. |
+| `rm-973` verism | 6 | 7 → 8 | **A modern label ("so-called veristic"); Polybius's masks out of sources and questions (`rm-831`'s); the Barberini togatus, a cast of the Met bust (recut in modern times) and the "Greek reaction" view added; undatable**; the togatus; the Greek reaction; freedmen's reliefs. |
+| `rm-974` Cancelleria Reliefs | 5 | 5 → 5 | **"Recut after 96 CE" goes (no year for the recutting): Carved 81 – 96 CE, Also dated c. 90 CE (Freyberger), Found 1937 – 1939 (a German catalogue entry, chipped)**; found under a palace; Domitian recut as Nerva; Mars, Minerva, Roma and the Genii. |
+| `rm-975` Farnese Hercules | 7 | 7 → 8 | **Original type c. 400 – 300 BCE, Carved c. 200 – 300 CE, Dig began 1545, Legs replaced 1787 (no source read gives the find year); Cicero's statues and the Agrippa story go; the Geneva papyrus naming "the Hercules of Glycon", the Florence copy's Lysippus label (a forgery to one, genuine to another) and a modern doubt that the type is Lysippus's added**; Glycon's signature; the papyrus; the replaced legs. |
+| `rm-976` House of the Vettii | 7 | 7 → 7 | **"Repainted after 62 or 63 CE" goes (the earthquake's year Mau's 63 against Richardson's 62, in prose): Buried 79 CE, Excavated 1894 – 1895, Also dated 1894 – 1896 (the park's own pages differ), Reopened 2023; the owners' names on the seal stamps; Petronius goes**; Priapus at the door; the cupid frieze; the Daedalus and Ixion panels. |
+| `rm-977` Pompeian styles | 7 | 7 → 8 | **Mau's modern classification (1882), sorting a wall's frame, not its pictures; the line from Mau's own figures: First style c. 200 – 90 BCE, Second begins c. 80 BCE, Fourth style c. 50 – 79 CE, Scheme set out 1882; the Villa of the Mysteries page added**; a scheme from a buried town; Vitruvius's reeds; the Golden House workshops. |
+| `rm-978` Villa Romana del Casale | 7 | 7 → 7 | **The 4,000 m² out of the question and attributed (over 4,000 per a review, 3,500 per the park); Main phase c. 320 – 330 CE, Later phase c. 370 – 395 CE, Also dated c. 370 – 380 CE, Excavated 1950 – 1954; Maximian a largely abandoned idea, a rich senator likelier**; the largest private spread of mosaic; Claudian's tigress; the Pannonian caps. |
+| `rm-979` Maison Carrée | 7 | 7 → 7 | **"Built c. 1 – 100 CE" becomes One dating 20 BCE (Livius, hedged against the custodians' early 1st century), Inscription read 1758, Capitol design 1785; Smith 1854 replaced; glossary redrafted with both datings**; the podium and lost altar; the bronze-letter holes for Gaius and Lucius; Jefferson's plaster model. |
+| `rm-980` opus caementicium | 7 | 7 → 8 | **The Tabularium and Pompeii rows dated other things: the line empty (no source gives a first use); Smith goes; Vitruvius's own "caementiciis structuris" added (in Latin); glossary kept general without "the chief building material of ancient Rome"**; Pliny's Puteoli dust; the self-healing lime lumps; the Pompeii building site. |
+
+**Read by eye.** *Confusability:* `rm-971`/`rm-972`/`rm-973` the baker's tomb (the breadbasket urn), the bronze head (Pio da Carpi) and the style (the Barberini togatus); `rm-974`/`rm-975` the Domitianic friezes (the recut face) and the copy of a Greek type (Glycon); `rm-976`/`rm-977`/`rm-978` the house (Priapus), the styles (Mau) and the villa (the tigress); `rm-979`/`rm-980` the temple (Jefferson) and the concrete (the Puteoli dust). *Legend:* the Brutus name is the antiquarians' guess, said so. *Overlap:* `rm-989`'s phrasing calls the Agrippa-20 BCE dating overturned for the Pont du Gard, a different monument from `rm-979`'s. Quote block: `rm-973`'s (Polybius on the wax masks) no longer has Polybius among the card's sources (not edited). Every card lacks a picture (`I.none`); the `S.chip?` flags are English BMCR reviews of German and Italian books and an English museum page keeping an Italian room title. Locators for a later pass: `rm-971`'s point is labelled "Porta Maggiore" (the gate), `rm-974`'s carries the card's own name (the Palazzo della Cancelleria), `rm-975`'s is the findspot under the card's name (the Baths of Caracalla, or the Naples museum), `rm-976`'s is labelled "Pompeii" (the house stands at 40.7513, 14.4868), `rm-978`'s "Piazza Armerina" and `rm-979`'s "Nîmes" name towns, not the buildings.
+
+### B99 — `rm-981`–`rm-990`, Art, architecture and engineering: the voussoir to Frontinus (2026-11-07)
+
+Run as B98. The Pons Fabricius and the Pont du Gard stayed off `rm-981`'s questions, the Tabularium went to `rm-982` (out of `rm-980`) and Trajan's Market's cross-vaults stayed `rm-499`'s, the Arch of Septimius Severus stayed off `rm-983`, Geta's erased name stayed `rm-546`'s (out of `rm-986`'s questions and line), Agricola 21 stayed `rm-782`'s and Ctesiphon `rm-539`'s, the apotheosis relief went to `rm-987` (kept off `rm-926`), the praetors' armour stayed `rm-660`'s, the Nîmes forum stayed `rm-979`'s, and Agrippa as overseer stayed `rm-382`'s and the Stratagems `rm-693`'s (out of `rm-990`). **The old date lines named a man in a label ("Geta erased"), dated Frontinus's birth by an editor's guess, gave "103 CE or 104 CE" as one value and a century-wide build date to the Pont du Gard; the old cards put a sum and a year in the Aqua Marcia's question (and named Marcius, a give-away), Antoninus in his column's, implied Vitruvius knew the Composite, called the barrel vault Roman and joined two Vitruvius paragraphs into one claim.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-981` voussoir | 6 | 6 → 6 | **The old question joined two Vitruvius 6.8 paragraphs; the lintel passage alone now; the Pons Fabricius sentence goes; "probably Etruscan" credited to Smith against a 2021 survey dating Perugia's walls to the 3rd–2nd centuries BCE; glossary redrafted general (Vitruvius never names the keystone)**; the arch over a lintel; the Cloaca Maxima's three rings; the hollow terracotta voussoirs. |
+| `rm-982` barrel vault | 7 | 7 → 7 | **Not a Roman invention: Egypt's pitched-brick vaults from the Old Kingdom, built without centring; Smith's "Camara" swapped for Vitruvius 7.3; the vault-thrust debate credited; the glossary's "always needs centring" fixed**; Teanum Sidicinum; the Basilica of Maxentius; the Tabularium's sixty-seven steps. |
+| `rm-983` Composite order | 6 | 7 → 7 | **Codified 1537 (Serlio's fourth book set out five manners; no source read says he coined the name); a phrasing with a year and one leaning on `rm-986` go; Vitruvius's "capitals of no class" no longer tied to it (the Composite is Flavian, after him); glossary redrafted**; the Arch of Titus capitals; the five orders; the Ionic-heavy capitals of Asia Minor. |
+| `rm-984` Basilica Aemilia | 6 | 7 → 7 | **Ancient share 5 → 3 (Livy 39.44 and Pliny go, two reviews come in); two phrasings with years rewritten; the melted coins a clue with the doubt that the fire was Alaric's; the Basilica Porcia "first named", not first built**; Plutarch's 1,500 talents; the melted coins; the ancestral shields on his son's coin. |
+| `rm-985` forum | 7 | 7 → 7 | **Smith's "100 million sesterces" for Caesar's forum ground dropped (Smith gives above a million); Agricola 21 (`rm-782`'s) goes; Pompeii's park page, ostia-antica.org and a review added; undatable**; Vitruvius's oblong forum; Pompeii's axis on Jupiter and Vesuvius; Ostia's tribunal and Capitolium. |
+| `rm-986` Arch of Septimius Severus | 7 | 7 → 9 | **"Geta erased 211 CE" goes (a man in the label, and `rm-546`'s ground): Dedicated 203 CE alone, the erasure in a why; an OCRE coin record and three reviews added, Livy and Middleton dropped**; the four campaign panels; the attic inscription without Julia Domna; the medieval church and fortress. |
+| `rm-987` Column of Antoninus Pius | 6 | 6 → 6 | **The main question named Antoninus (a give-away); 106 CE out of the questions; the quarrying credited to the masons' inscription; Shaft quarried 106 CE, Dedicated c. 161 CE, Base found 1703; the glossary's "only the pedestal survives" fixed (the lower shaft went to the Vatican); the 1759 fire left out (Platner has failed repairs in 1764)**; the apotheosis relief; the Trajanic masons' marks; the shaft used for Augustus's obelisk. |
+| `rm-988` Aqua Marcia | 6 | 6 → 6 | **The 180 million sesterces, 140 BCE and Marcius's name out of the questions; the sum Frontinus's after Fenestella; 91.4 km Platner's conversion of Frontinus's paces; the Porta Tiburtina restorations Platner's (Titus 79 CE; Middleton glosses 80 CE); Smith and Pliny 36 go**; the Sibylline objection; Pliny's palm for coolness; the family's denarius. |
+| `rm-989` Pont du Gard | 7 | 7 → 7 | **Built c. 40 – 80 CE from the 1984–90 research (a French review), around 50 CE under Claudius or Nero (a 2019 study read in Europe PMC); Agrippa's c. 20 BCE only what the 1985 evaluation "still believed"; the heights and the fall attributed; World Heritage 1985; a second French source dropped (one per language)**; the three tiers of arches; Agrippa redated; the six-ton blocks. |
+| `rm-990` Frontinus | 6 | 6 → 7 | **"97 CE" out of the questions; "Born c. 35" goes (an editor's estimate); Urban praetor 70 CE, Water office 97 CE, Died 103 CE, Also dated 104 CE; the Stratagems source (`rm-693`'s) replaced by Pliny's letter 4.8 and a 2020 study; the glossary's date still uses the estimated birth (for the owner)**; the idle Pyramids; Tacitus on the Silures; the refused monument. |
+
+**Read by eye.** *Confusability:* `rm-981`/`rm-982` the wedge stone (the lintel) and the vault (Teanum); `rm-983` the order (the Arch of Titus); `rm-984`/`rm-985`/`rm-986` the basilica (Paullus), the building type (Vitruvius) and the arch (the campaign panels); `rm-987` the column (its base relief); `rm-988`/`rm-989`/`rm-990` the aqueduct (the Sibylline objection), the bridge (the three tiers) and the commissioner (the Pyramids). *Legend:* none. *Overlap:* no `gr-`, `wh-` or `arch-` card read disagrees. Every card lacks a picture (`I.none`); the `L.missing` on `rm-985` is deliberate (a building type); the `S.chip?` flags are English BMCR reviews of German books. Locators for a later pass: `rm-984`'s and `rm-986`'s points are labelled "Forum Romanum", `rm-987`'s "Montecitorio", `rm-988`'s sits inside the city for a 91 km aqueduct under the card's own name, and `rm-989`'s is labelled "Vers-Pont-du-Gard" (the commune).
+
+### B100 — `rm-991`–`rm-1000`, Art, architecture and engineering: the Milliarium Aureum to Palladio (2026-11-07)
+
+Run as B99, closing `rm-arts` and the collection. Gracchus's roads stayed `rm-175`'s and the Temple of Saturn `rm-912`'s (out of `rm-991`), the trench dug and refilled stayed `rm-175`'s (out of `rm-992`), the Volturnus bridge went to `rm-992` (kept off `rm-993`), the island's serpent stayed `rm-921`'s, the groma's squares went to `rm-994` and the instrument to `rm-995`, the relieving arch, the forum, the painting critique, pozzolana, the orders, the mills and Palladio all stayed off `rm-996`, Pliny's Puteoli dust stayed `rm-980`'s (out of `rm-999`), and the Maison Carrée appears in `rm-1000`'s questions only (`rm-979` keeps Palladio out). `rm-993`'s second row was relabelled "Inscribed" before applying (the inscription is read as a restoration by one source and as an approval by another), and `rm-997`'s second question, which ended on the guild name's own translation, was reworded. `rm-1000` is the first four-digit id; prep, precheck, `batch.sh 991 1000`, apply, `check-cards --prefix=rm-1000` and `rm-audit --range=rm-991:rm-1000` all handled it. **The old date lines dated a technique by one inscription and a place ("Orange maps 77 CE"), a tool by another object and a place ("Ivrea tombstone"), a guild by its hall's town ("Ostia hall"), and gave the mills and the treatise ranges no source prints; five questions carried a year, and the old cards said the golden milestone listed the empire's cities, called Poggio Vitruvius's rediscoverer, and leaned on Smith for the groma, the agrimensores, the carpenters' century and the mills.**
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `rm-991` Milliarium Aureum | 6 | 7 → 8 | **"20 BCE" out of the question; the list of the empire's cities a modern guess (no ancient author describes what it bore), and the glossary redrafted to say so; Set up 20 BCE (Dio, Platner, Hülsen; Lanciani's 29 BCE in the notes)**; Dio's highways commissioner; Otho hailed there; Pliny's lines to the gates. |
+| `rm-992` Via Domitiana | 5 | 5 → 7 | **"95 CE" out of a question, Completed 95 CE on the line; the trench phrasing goes (`rm-175`'s); "the fullest ancient account of road building" and Smith's Vitruvian layers cut; glossary redrafted**; Statius's two hours; Volturnus at the bridge; the Puteoli inscription recut. |
+| `rm-993` Pons Fabricius | 6 | 6 → 6 | **"62 BCE" out of the question; Built 62 BCE and Inscribed 21 BCE (Platner and Ashby read a restoration, Lanciani the consuls' approval); Smith's "Viae" and two Smith-only claims go; "oldest bridge in use" left out (no page read says it)**; the roads commissioner's inscriptions; Horace's Damasippus; the four-headed herms. |
+| `rm-994` centuriation | 6 | 6 → 6 | **"77 CE" out of the question; "Orange maps 77 CE" goes (the line empty: the first use cannot be securely dated; Tarracina's 329 BCE doubted in prose); the word modern, with limitatio, limites and centuria; Smith swapped for a review of Gargola (the method from augury)**; the Orange maps' rents; 20 actus and 200 iugera; Varro's Etruscan soothsayers. |
+| `rm-995` groma | 6 | 6 → 6 | **"Ivrea tombstone c. 100 – 1 BCE" goes (the line empty: no source dates the tool); Verus's workshop "assigned", surveyor or smith; the camp handbook once wrongly given to Hyginus; both Smith articles replaced by a thesis and Pompeii in Pictures**; the cross with plumb bobs; the camp's central spot; the Ivrea relief. |
+| `rm-996` Vitruvius | 7 | 7 → 8 | **"Written c. 30 – 20 BCE" goes (no source prints it): early 20s BCE (McEwen) against before Actium (Granger) in prose; the "rediscovery" myth replaced by the text's medieval copies (Harley 2767) and the 1486 Rome printing; "Pollio" dropped (no source read covers it)**; the Fano basilica; strength, utility and beauty; the war-engines post. |
+| `rm-997` fabri tignarii | 5 | 5 → 6 | **"Ostia hall" becomes Hall built c. 120 CE beside Member list 198 CE; Smith and the Servian carpenters' century go; Numa's guilds Plutarch's story; a review about the Baths of Caracalla replaced by two that discuss the guild; Pliny's collegium fabrorum read in Latin**; the Hadrianic hall; Gaius's "everyone who builds"; the caligati. |
+| `rm-998` Barbegal mills | 5 | 5 → 5 | **"c. 100 – 200 CE" becomes Built c. 120 – 130 CE (the aqueduct's diversion, a 2018 study); "one of the first industrial complexes" credited to its investigators; the 25 tonnes an estimate; the end disputed (early 3rd against 4th century); Smith swapped for Strabo**; the sixteen wheels; the idle autumns and ship's bread; the basalt millstones. |
+| `rm-999` Portus Julius | 5 | 5 → 6 | **Strabo and Smith (the only source for "soon abandoned") go; the move to Misenum "perhaps silting or subsidence"; bradyseism and the drowned piers added; a 2026 geophysics paper and two reviews added; glossary redrafted**; Agrippa's channels by the Lucrine; Virgil's barrier; Dio's sweating statue. |
+| `rm-1000` Four Books of Architecture | 6 | 6 → 7 | **"1570" out of the question; Palladio's Renaissance treatise, not a Roman work; Inigo Jones's annotated copy left out (no source found) for Leoni's preface; Ware's edition left out (1737 against 1738); glossary's "most influential" cut**; the Tempietto beside the Pantheon; the Maison Carrée from a local historian's plans; Jones's notes withheld. |
+
+**Read by eye.** *Confusability:* `rm-991`/`rm-992`/`rm-993` the milestone (Otho), the road (Statius) and the bridge (the herms); `rm-994`/`rm-995` the grid (Orange) and the instrument (Ivrea); `rm-996`/`rm-1000` the Roman architect (Fano) and the Renaissance treatise (the Tempietto); `rm-997`/`rm-998`/`rm-999` the guild (the caligati), the mills (the sixteen wheels) and the harbour (Agrippa's channels). *Legend:* Numa's guilds are Plutarch's story. *Overlap:* no `gr-`, `wh-` or `arch-` card read disagrees. Every card lacks a picture (`I.none`); the `S.chip?` flags are English BMCR reviews of French, German and Italian books. Locators for a later pass: `rm-991`'s point is labelled "Roman Forum", `rm-992`'s "Sinuessa" (a town at one end), `rm-993`'s "Tiber Island" (not the bridge), `rm-997`'s is the town of Ostia (the guild hall by the forum would be better), `rm-998`'s sits about 2 km south of the 2018 study's site, and `rm-999`'s "Lucrine Lake" would be truer on the channel.
+
+### The tenth hundred, in sum
+
+`rm-901`–`rm-1000` (the close of Roman religion and myth and the whole of Latin literature and thought and of Art, architecture and engineering) are done: 695 sources became 740 and 44 glossary entries were rewritten. `rm-audit.js --range=rm-901:rm-1000` reads no card clean only because every card lacks a picture (`I.none`). Commons answered this session's one test call (200), but the owner chose to keep pictures paused, so no picture pass was run and "Pictures to redo" holds a line for each of the hundred. The rest are English BMCR reviews of foreign-titled books read as `S.chip?`, advisory `W.not-why`, and the deliberate `L.missing` on `rm-985` (the forum, a building type). Fifty agents worked two cards each, never more than ten at once but for one short stretch when eleven ran (two launched into one free slot; corrected by waiting, nothing relaunched); a container restart stopped ten mid-draft, and each was resumed from its saved transcript, not relaunched. Perseus answered only with a cookie jar from mid-run, which the agents were then told. Each batch was applied alone and committed with its docs.
+
+What the tenth hundred found, again and again:
+- **A poet or a late Life read as a record.** Ovid's Fasti for the Parentalia, the Vestals and Vesta's flame; Ovid's own poems for his birth, his exile and his burned Metamorphoses; the Virgil Life's laurel dream, epitaph and burning wish; the Life of Terence for Carthage and the sea; Jerome's madness of Lucretius and his dates for Catullus and Lucilius; the Historia Augusta's lararium and Hadrian's dismissal of Suetonius; Varro's Plautus at the mill; the late Lives' Juvenal in Egypt. Each is now told as its author's.
+- **Legend told as history.** Numa founding the Vestals, the flamines, the Salii, Janus's gates and the guilds; Romulus founding the Arval Brethren and dedicating the spolia opima; the serpent of Aesculapius; Claudia Quinta; Metellus in the burning temple.
+- **A modern label as ancient fact.** The Capitoline Triad, Mithraism as one religion, the God-fearers as a fixed group, the Golden and Silver Ages, Old Latin, the neoterics, the fabula palliata, verism, Mau's four styles, the Composite order (Serlio's), centuriation, and the Four Books as Roman. Each now says whose name it is.
+- **Another man's act or another event on the line.** Merula's suicide on the flamen, Elagabalus on the Arvals, Livius's first play on the palliata, Lucilius's life on satura, Numantia on Lucilius, a Gallic war on Fabius Pictor, the town's capture on the Dura church, the diadem on the Lupercalia, the plague on the Tiber Island, the bridge on the island, an Egyptian-rites ban on the Iseum, the Tabularium on concrete, Geta on the arch, the Orange inscription on centuriation, the Ivrea tombstone on the groma.
+- **A figure no source gives.** Plautus's birth year, Seneca's birth from one encyclopedia, Nepos's sixteen books (his manuscripts read eleven), a "c. 400 CE" end of Mithraism, Smith's three kinds of feriae (Macrobius gives four), the villa's mosaic area in a question, the golden milestone's list of cities, Vitruvius's "c. 30 – 20 BCE" and the mills' and the Maison Carrée's century-wide ranges.
+- **Siblings sharing a clue, caught before drafting or before applying.** Domitian's crown on `rm-902` and `rm-907`; the heralds ahead of the flamines on `rm-902` and `rm-916`; Juno of Veii (`rm-177`) on `rm-905`; Mars the Avenger (`rm-402`) on `rm-908`; the Augustales' Lares (`rm-409`) on `rm-913` and `rm-914`; Antony's diadem (`rm-383`) on `rm-918`; Apuleius's Isis on `rm-923` and `rm-968`; Trimalchio on `rm-925`; Caesar's star on `rm-926` and `rm-954`; Apuleius's false names on `rm-946` and `rm-957`; Piso's plot on `rm-959`, `rm-960` and `rm-961`; Geta's erasure (`rm-546`) on `rm-986`; the Puteoli dust on `rm-980` and `rm-999`; Poggio's finds on `rm-945`, `rm-965`, `rm-969`, `rm-970` and `rm-996`.
+
+Quote blocks that now clash with their cards, for the owner (not this audit's to edit): `rm-905` (Livy on Veii, no longer a question), `rm-910` (Plutarch's round temple beside a why on Ovid's earth), `rm-913` (Suetonius's flowers, `rm-409`'s clue), `rm-916` (Livy's rain of stones, `rm-920`'s chapter), `rm-925` (Trimalchio's dinner), `rm-926` (Caesar's star), `rm-941` (Plutarch on the hands, `rm-376`'s ground), `rm-956` ("Flavus" against the Loeb's "Flavius"), `rm-967` (the Greek Kalends, matching nothing), `rm-973` (Polybius's masks, no longer a source). Glossary notes for the owner: `Juvenal` still cites tertullian.org (down); `Frontinus`'s date still uses an editor's estimated birth; `Mars_(mythology)` lost the Ares link for want of a second source, which `gr-899` may lean on. No `gr-`, `wh-` or `arch-` card read disagrees.
+
+### Locators (2026-11-07, the tenth hundred)
+
+None was added or moved, so `migrate-places.js` was not run. The one site in the hundred without a point, `rm-923` Iseum Campense, has no coordinate on its Wikipedia article ("Temple of Isis and Serapis"), and the audit never invents one. For a later pass: points on a concept or a deity under the card's own name — `rm-901` Vestal Virgin (the House of the Vestals) and `rm-910` Vesta (the Temple of Vesta), `rm-974` Cancelleria Reliefs (the Palazzo della Cancelleria), `rm-975` Farnese Hercules (the Baths of Caracalla or the Naples museum), `rm-988` Aqua Marcia (a city point for a 91 km aqueduct); labels naming a town, district or gate rather than the building — `rm-971` ("Porta Maggiore"), `rm-976` ("Pompeii"; the house stands at 40.7513, 14.4868), `rm-978` ("Piazza Armerina"), `rm-979` ("Nîmes"), `rm-984` and `rm-986` ("Forum Romanum"), `rm-987` ("Montecitorio"), `rm-989` ("Vers-Pont-du-Gard"), `rm-991` ("Roman Forum"), `rm-992` ("Sinuessa"), `rm-993` ("Tiber Island"), `rm-997` (Ostia); `rm-928`'s point is Dura's centre, not the house by the west wall; `rm-998`'s lies about 2 km south of the site; and person cards pinned to an embassy town or a tomb rather than a home — `rm-934` (the Tomb of the Scipios) and `rm-940` (Delphi).
+
+### The audit, in sum
+
+All 1,000 Ancient Rome cards are refined, in a hundred batches of ten from 2026-10-04 to 2026-11-07, to the Greece rules plus Rome's own: legend told as legend, legendary dates labelled Traditional, inscriptions and coins cited as the evidence they are, and every figure given as its author's. Across the thousand the same five faults recurred — Livy and the poets read as records, a modern scholar's label read as an ancient fact, a date belonging to another event, a figure no source gives, and Smith's dictionaries standing in for the evidence — and each batch's ledger above names where. What the audit leaves undone is listed, not hidden: no card has had its picture re-checked since Wikimedia began refusing the sandbox ("Pictures to redo" holds every one), the locator labels collected in each hundred's locator note want a pass with `add-locators.js` once a pin can be removed, and the quote blocks and glossary notes set aside for the owner were not this audit's to edit.

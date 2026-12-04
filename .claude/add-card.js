@@ -28,6 +28,10 @@
 //                "map": { "layer": "us-states", "key": "California" },
 //                "facts": [["Capital", "Sacramento"], ["Population", "39.4 million"], …],
 //                "questions": []
+//              The key is written as the AUTHORING input and stored as the card's `places` (2026-11-15): this
+//              script turns it into the registry id through atlas/data/card-faces.js and drops `map.key` where
+//              the places say the same (.claude/map-places.js; India's layer and Cyprus's list keep it).
+//              After a batch, `node .claude/migrate-places.js --finish` does the same for any card written otherwise.
 //              A card whose ANSWER IS A PLACE may carry a `locator` — a globe at the foot of the card with
 //              that place marked. Written by `.claude/add-locators.js`, never by hand: the coordinate is
 //              the one the place's own Wikipedia article publishes, and a typed pair is a dot a degree out
@@ -183,6 +187,15 @@ const MAP_LAYERS = {
      the builder's DEFERRED table). The refusal a missing point produces is the intended one in all
      three. */
   "russia-subjects": { what: "federal subject", points: "RUSSIA_CENTRES", dotWhat: "administrative centre" },
+  /* India's 28 states and 8 union territories (2026-11-14): NOT in frozen/layers.json (v1's snapshot) — their shapes are the lazy atlas/data/admin1.bin
+     (docs/atlas-v2-admin1-layer.md) and the layer is read from the generated atlas/data/card-faces.js (`fromCardFaces`). Its dot table is the seats of
+     .claude/atlas-build/admin1-capitals.json; a seat that lies in ANOTHER unit by fact (Chandigarh, the capital of Punjab and of Haryana and a union
+     territory of its own — gin-516 and gin-518) is accepted for the units it is the seat of, with a warning that the dot is outside the shape. */
+  "india-states": { what: "state or union territory", points: "INDIA_CAPITALS", dotWhat: "capital", fromCardFaces: true, seats: "IND" },
+  /* The states of the past (2026-11-19, the Historical States collection; docs/historical-states-card-plan.md): the polities of atlas/data/history.bin, each at the year of its greatest
+     extent, read from the generated atlas/data/card-faces.js (`fromCardFaces`). The key is the name the Atlas gives the state IN THAT YEAR ("Roman Empire", "Eastern Roman Empire"); the row's
+     8th number is the year, and `past` holds the card to it: one key only, no dot, and the question must name that year, since the window is drawn in it. */
+  "past-states": { what: "state of the past", fromCardFaces: true, past: true },
 };
 const MAPQ_MIN = 5, MAPQ_MAX = 20;
 const MAP_FACTS_MIN = 3, MAP_FACTS_MAX = 8;
@@ -237,14 +250,34 @@ if (isMap) {
      three (Cyprus, N. Cyprus and the buffer zone), and a card naming one shades two-thirds of the island
      and asks the reader to name it. The renderer joins the list with a PIPE for the markup's single
      attribute, so a name containing one is refused here rather than silently split in the browser. */
-  const mapKeys = Array.isArray(m.key) ? m.key : [m.key];
+  // a card that already carries no key (one read back from the corpus for --replace, 2026-11-15) is validated on the keys its places say (map-places.js)
+  const mapKeys = m.key == null && Array.isArray(card.places) ? (() => { const MPL = require("./map-places.js"); return MPL.mapKeys(card, MPL.loadJoin()); })() : Array.isArray(m.key) ? m.key : [m.key];
   if (!mapKeys.length || mapKeys.some((k) => typeof k !== "string" || !k.trim())) { console.error("ERROR: card.map.key is empty — it names the place, or the places, to shade."); process.exit(1); }
   if (mapKeys.some((k) => k.indexOf("|") >= 0)) { console.error("ERROR: card.map.key may not contain a pipe — the renderer joins a list of keys with one."); process.exit(1); }
   if ("zoom" in m && !(Number.isFinite(m.zoom) && m.zoom > 0)) { console.error("ERROR: card.map.zoom must be a positive number, or absent (the window fits the place automatically)."); process.exit(1); }
   /* Phase 5: the layers' shapes (us-states.js, china-provinces.js, russia-subjects.js, world.js) are gone; their names, short codes and dot tables were frozen into .claude/atlas-build/frozen/layers.json (freeze-v1.js).
      A NEW shape for a layer is a new entity in the Atlas's own data first (topology.bin), and then a row in that file by hand. */
-  const frozen = ((JSON.parse(fs.readFileSync(path.join(__dirname, "atlas-build", "frozen", "layers.json"), "utf8")).layers) || {})[m.layer];
-  if (!frozen) { console.error("ERROR: .claude/atlas-build/frozen/layers.json has no layer " + m.layer + "."); process.exit(1); }
+  let frozen = ((JSON.parse(fs.readFileSync(path.join(__dirname, "atlas-build", "frozen", "layers.json"), "utf8")).layers) || {})[m.layer];
+  if (!frozen && layer.fromCardFaces) {   // a layer of the lazy admin-1 file: its keys and dots as build-card-faces.js generated them
+    const w0 = global.window; global.window = {};
+    try { require(path.join(__dirname, "..", "atlas", "data", "card-faces.js")); } finally { var CF = global.window.ATLAS_CARD_FACES; global.window = w0; }
+    const L = CF && CF.layers && CF.layers[m.layer];
+    if (L) frozen = { keys: Object.keys(L).map((n) => ({ n })), dots: (CF.dots && CF.dots[m.layer]) || {} };
+    if (L && layer.past) {
+      if (mapKeys.length !== 1) { console.error("ERROR: a card on the " + m.layer + " layer shades ONE state — its window is drawn in that state's own year."); process.exit(1); }
+      const row = L[mapKeys[0]];
+      if (row) {
+        const y = row[7], want = y < 0 ? -y + " BCE" : y < 1000 ? y + " CE" : String(y);
+        const q = String(card.question || "").replace(/<[^>]+>/g, " ");
+        if (!new RegExp("(^|[^0-9,])" + want.replace(/ /g, "\\s") + "([^0-9]|$)").test(q)) {
+          console.error("ERROR: the question does not name " + want + " — the year " + JSON.stringify(mapKeys[0]) + " is drawn in (the year of its greatest extent on the Atlas, atlas/data/card-faces.js).");
+          console.error("       The window shows that year's borders, so the question must say it: e.g. \"In " + want + ", the state highlighted on the map was <span class=\\\"blank\\\">_____</span>.\"");
+          process.exit(1);
+        }
+      }
+    }
+  }
+  if (!frozen) { console.error("ERROR: .claude/atlas-build/frozen/layers.json has no layer " + m.layer + (layer.fromCardFaces ? ", and atlas/data/card-faces.js has none either (run .claude/atlas-build/build-card-faces.js --install)" : "") + "."); process.exit(1); }
   const shapes = frozen.keys;
   for (const k of mapKeys) {
     if (shapes.some((s) => s.n === k || s.a === k)) continue;
@@ -271,7 +304,11 @@ if (isMap) {
       console.error("ERROR: " + JSON.stringify(d) + " is not a " + layer.dotWhat + " in the " + m.layer + " layer's dots (.claude/atlas-build/frozen/layers.json)." + (near.length ? " Did you mean: " + near.join(", ") + "?" : ""));
       process.exit(1);
     }
-    if (mapKeys.indexOf(hit.s) < 0) {
+    // a seat that stands outside its unit by fact (admin1-capitals.json `inUnit`): the units it is the seat of accept it, with a warning the writer must act on
+    const seatOf = (() => { if (!layer.seats) return []; const spec = JSON.parse(fs.readFileSync(path.join(__dirname, "atlas-build", "admin1-spec.json"), "utf8")).countries.find((c) => c.a3 === layer.seats); const caps = JSON.parse(fs.readFileSync(path.join(__dirname, "atlas-build", "admin1-capitals.json"), "utf8")).countries[layer.seats] || {}; return spec.units.filter((u) => caps[u.iso] && caps[u.iso].name === d && caps[u.iso].inUnit).map((u) => u.name); })();
+    if (mapKeys.indexOf(hit.s) < 0 && mapKeys.some((k) => seatOf.indexOf(k) >= 0)) {
+      console.warn("WARNING: " + JSON.stringify(d) + " is the seat of " + JSON.stringify(mapKeys.join(", ")) + " but stands in " + JSON.stringify(hit.s) + ": the dot is OUTSIDE the shaded shape, truly. The question and the background must say that the capital lies in the union territory beside the state (docs/india-geography-card-plan.md \"The capitals\").");
+    } else if (mapKeys.indexOf(hit.s) < 0) {
       console.error("ERROR: " + JSON.stringify(d) + " is in " + JSON.stringify(hit.s) + ", but the card shades " + JSON.stringify(mapKeys.join(", ")) + " — the dot would fall outside the shape.");
       process.exit(1);
     }
@@ -850,13 +887,13 @@ if (card.locator) {
   /* sea and shelf were missing here for as long as app.js and add-locators.js have drawn them (LOC_KINDS),
      so this tool refused a card add-locators.js had just written — found re-validating gr-001's Aegean Sea
      locator through --replace (Sep 2026). A list of kinds lives in three files; keep the three in step. */
-  const KINDS = ["point", "battle", "river", "range", "region", "sea", "shelf"];
+  const KINDS = ["point", "battle", "river", "range", "region", "sea", "shelf", "wall"];
   const kind = card.locator.kind == null ? "point" : String(card.locator.kind);
   if (KINDS.indexOf(kind) < 0) {
     console.error("ERROR: card.locator.kind must be one of " + KINDS.join(", ") + " — got " + JSON.stringify(card.locator.kind) + ".");
     process.exit(1);
   }
-  const shape = kind === "region" || kind === "sea" || kind === "shelf" ? "area" : kind === "range" ? "spine" : null;
+  const shape = kind === "region" || kind === "sea" || kind === "shelf" ? "area" : kind === "range" || kind === "wall" ? "spine" : null;
   if (shape) {
     /* An `area` may be a list of rings (add-locators.js writes one for a place in separate blocks, e.g.
        wh-185's Akkadian Empire with Magan); each ring is validated on its own (Oct 2026). */
@@ -954,7 +991,9 @@ if (card.answerFlag && String(card.answerFlag.src || "").trim() && !String(card.
    a card written from today ships with its Think-it-through set, and `add-card-links.js` stays the tool
    for the cards written before the rule. A MAP CARD and a FLAG CARD are the exemptions, for two
    different reasons — see `whyExempt`. */
-{ const e = checkWhy(card, { required: true }); if (e) { console.error("ERROR: " + e + " — see CLAUDE.md."); process.exit(1); } }
+/* NOT REQUIRED SINCE 2026-11-29 (on request: "only cards with personally curated TiT sections should have them"): every generated set was removed and a
+   new card ships with none; a set the owner curates is still checked for shape here. */
+{ const e = checkWhy(card, { required: false }); if (e) { console.error("ERROR: " + e + " — see CLAUDE.md."); process.exit(1); } }
 if (REQUIRE_TRANSLATIONS && !card.skipTranslations) {   // a new card ships in all 9 site languages (i18n block)
   const missing = [];
   for (const l of I18N_LANGS) {
@@ -1013,11 +1052,36 @@ if (!deck) { console.error("ERROR: deck not found:", deckId, "| available:", lea
      shades nothing, a name on both sides asks one shape for two colours, and a war with no derivable
      years is simply absent from the personal atlas. */
   { const ew = checkWar(card, loadCardYears(appSrc)); if (ew) { console.error(/^ERROR/.test(ew) ? ew : "ERROR: " + ew); process.exit(1); } }
+  /* ---------- AN ANSWER IS UNIQUE WITHIN ITS COLLECTION, NOT ACROSS THE SITE (2026-11-26, on request) ----------
+     "Card terms should be unique within the collection, but needn't be across the website." A Russia card may
+     answer the Cuban Missile Crisis although World History and the United States already do — each collection
+     cards it from its own side, and steering away from the famous term to dodge another collection is wrong. Two
+     cards of ONE collection asking for the same answer are a duplicate the reader meets twice, so that is refused.
+     A card of a different TYPE (a draw card against its flag card, a map card against a locator card) is not a
+     twin; two different things that share a name (Portland, Oregon and Portland, Maine) pass with --allow-twin. */
+  if (!process.argv.includes("--allow-twin")) {
+    const norm = (s) => String(s || "").replace(/<[^>]*>/g, "").toLowerCase().replace(/^(the|a|an) /, "").replace(/[’']/g, "'").replace(/\s+/g, " ").trim();
+    const typeOf = (c) => (c.drawCard === true ? "draw" : c.map ? "map" : "card");
+    const mine = norm(card.answerText || card.answer), myColl = REPLACE ? collIdx[card.id] : deckColl;
+    const twin = mine && cards.find((c) => c.id !== card.id && (collIdx[c.id] || null) === myColl && typeOf(c) === typeOf(card) && norm(c.answerText || c.answer) === mine);
+    if (twin) { console.error("ERROR: " + card.id + "'s answer \"" + (card.answerText || card.answer) + "\" is already " + twin.id + "'s in the same collection — an answer is unique within its collection (it may repeat across collections). Choose another term, or pass --allow-twin if the two are different things that share a name."); process.exit(1); }
+  }
 }
 
 /* --dry-run (Oct 2026, the World History audit): every guard above, and no write. Research agents
    drafting patches in parallel check a draft against the real rules without touching data.js. */
 if (process.argv.includes("--dry-run")) { console.log("dry run: " + card.id + " passes every guard (nothing written)"); process.exit(0); }
+/* A MAP CARD IS WRITTEN IN THE NEW SHAPE (2026-11-15, the old fields' later phase; docs/map-cards.md "The key is the card's places"). The key it was authored
+   with is validated above and then becomes the card's registry id(s) in `places`, through atlas/data/card-faces.js; `map.key` is dropped where those places say
+   the same keys back (.claude/map-places.js `finishCard` — India's layer, whose units are no registry rows yet, and Cyprus's ordered list keep it). The light
+   card → places index follows below (build-card-places.js), so check-places.js and migrate-places.js --check stay green. */
+const mapFinished = isMap ? (() => { const MPL = require("./map-places.js"); return MPL.finishCard(card, MPL.loadJoin()); })() : null;
+if (mapFinished && (mapFinished.added.length || mapFinished.stripped)) console.log("  map card: places " + JSON.stringify(card.places) + (mapFinished.stripped ? "; map.key dropped (its places say it)" : "; map.key kept (its places cannot say it)"));
+const reindexPlaces = () => {   // the two generated tables that read the cards' places: the light index, and the glossary popup's joins (a term a card answers)
+  if (!mapFinished || !mapFinished.added.length) return;
+  require("./atlas-build/build-card-places.js").build({ cards: require("./card-io").loadCards().cards, install: true, log: () => {} });
+  require("./atlas-build/build-glossary-places.js").build({ install: true, log: () => {} });
+};
 if (REPLACE) {
   const at = cards.findIndex((c) => c.id === card.id);
   const answerOf = (c) => String(c.answerText || c.answer || "").replace(/<[^>]*>/g, "").trim();
@@ -1025,6 +1089,7 @@ if (REPLACE) {
   cards[at] = card;
   require("./card-io").writeCards(cards, tree);
   loadWindow(dataPath);
+  reindexPlaces();
   console.log("replaced card " + card.id + " in place (deck " + deck.id + ")");
   // a changed ANSWER may have a different article (or none); an unchanged one keeps the link it has, which
   // may be a hand-corrected entry in wiki-links.json that a re-resolve would only repeat
@@ -1047,6 +1112,7 @@ fs.writeFileSync(dataPath, out);
    grows back in silence. See .claude/card-io.js. */
 require("./card-io").resplit();
 loadWindow(dataPath);   // re-parse to confirm the written file is valid JS
+reindexPlaces();
 console.log("added card " + card.id + " -> deck " + deck.id + " | total cards: " + cards.length);
 
 /* …AND ITS WIKIPEDIA ARTICLE (see the header and .claude/wiki-step.js). Synchronous and best-effort: the

@@ -1026,6 +1026,25 @@ the highlights.**
       not in `S` — this one is a PREFERENCE: `S.settings.bookSort` / `bookSortRev`, device-local like the
       theme, read back through a whitelist so a retired key falls back rather than leaving the shelf
       sorted by nothing.
+    · **POPULARITY, AND THE EARLIEST DATE** (Nov 2026, on request). A fifth row, `popular`
+      ("Popularity", Most opened first / Least opened first). **It counts OPENINGS, not readers** (on
+      request, the same month): `book_stats.opens`, bumped by the RPC `bump_book_open` (schema
+      **section 20**) from `bookOpenCount(id)` in `PAGES.book` — at most once an hour per book per
+      device (`BOOK_OPEN_GAP`, kept in `localStorage` under `folio_book_opened_v1`), so a reload or a
+      chapter turn is the same visit. Under this order a banner prints "opened N times" in place of its
+      read count (`bookFigureHTML`), so the order and the figure beside it are one fact. `reads` — a
+      reader counted once after a minute with the book open (`bookReadMaybeCount`) — is unchanged and
+      is what every other order prints. The figures land after the shelf paints, so `sorted` is a
+      `let` re-made in the `bookStatsLoad()` callback (`sortNow`); books nobody has opened tie at zero
+      and fall to title order. **Three databases, three sentences**: with `opens` the order is by
+      openings; on a project that has section 16 and not 20 (the select of `opens` answers 400,
+      `_bookOpensOff` latches) it is by readers and `#bkSortNote` says so; where there are no figures
+      at all (a dev origin, no section 16) it says the shelf is in title order — never a silent
+      fallback. **The Date order files a work at the EARLIEST year its `written` states**: a
+      range's `year` is its early end (the Ramayana's "c. 500 BCE – 200 CE" is −500, not the −300
+      midpoint it had), a single century's key lies inside that century. 22 rows moved; the rule is
+      held by `node .claude/check-library.js` (the `year` check) and `.claude/test-library-sort.js`
+      guards both orders. Re-run that suite after touching `BOOK_SORTS`, the comparator, or a `year`.
     · **A SEARCH BOX beside the sort** (`bookQuery` / `bookFold` / `bookMatches` / `shelfHTML` / `#bkFilter`
       / `.lib-search`, Aug 2026, on request). It matches TITLE, AUTHOR and the year written — the three
       things the banner itself shows, so a reader can always see why a book matched — folding diacritics
@@ -1104,6 +1123,17 @@ the highlights.**
     implies a starting state**: the two surfaces using it now differ there, a gloss popup still opening
     shut. Its being shut was also why every marker jump had to expand the fold first, which is exactly
     the case `openFootnote` used to get wrong (next bullet but one).
+  · **THREE MORE PASSES OVER A PAINTED CHAPTER (Nov 2026, the Library audit — `library-audit.md` §2–§3).**
+    After the linker and `linkProperNounsOnly`: **`unlinkLaterTerms`** drops a link whose glossary term is
+    dated more than ten years after the book's last year (`bookLastYear`; `glossUntil` on a row overrides)
+    and, for a book that ends before 1500, any modern nation-state entry (`GLOSS_MODERN_STATES`, generated);
+    the front matter is exempt from both, and its licence boxes (`.bk-rights`) are not glossed at all.
+    **`bookGlossOff`** now adds the book's own `glossOff` / `glossOffIn` (in the lazy file, from
+    `.claude/book-gloss-off.json`) to the row's hand list. **`bookQuoteTree`** then curls quotation marks in
+    the English prose and the notes, a block at a time and one character for one — a reader's highlights are
+    offsets into the chapter's text, so no pass over a book may change its length. Guards:
+    `test-book-gloss-rules.js`, `test-book-quotes.js`. The About page prints `emended: N` from the book's
+    file ("N slips of the scan or the press have been corrected in this text").
   · **`linkProperNounsOnly` — a book links only what the prose CAPITALISES.** Folio's glossary is a glossary
     of prehistory, palaeoanthropology, geography and heads of state; run unrestricted over Roman philosophy
     it links the right proper nouns (Greece, Sicily, Syria, Egypt, Hesiod) and then four words that mean
@@ -1191,7 +1221,7 @@ Chosen from the six Library designs in `docs/mockups/library-redesigns/` (the "T
 request. `PAGES.library` draws each section's shelf as `timelineHTML(list)`: a `.book-timeline` with a
 rule down its left, and inside it the `.book-grid` of `.bk-slot`s, each holding one `.book-tile` and
 hung off the rule by a dot in the book's colour (`--tile` on the slot) and a short tie. **Era marks**
-(`.bk-mark`: Before 500 BCE · 500 BCE to 1 CE · 1 CE to 500 · 500 to 1300 · After 1300) are emitted
+(`.bk-mark`: one per century, BCE and CE — "1st century BCE" is 100–1 BCE, "1st century CE" is 1–100, by the row's `year` — since Dec 2026; it was Before 500 BCE · 500 BCE to 1 CE · 1 CE to 500 · 500 to 1300 · After 1300) are emitted
 only when the sort is by date, wherever the era changes in the sorted list — so they follow the
 direction, and no other sort gets a heading that would lie about the order. Two banners to a row from
 1025px (the second column's dot and tie are not drawn: `bk-c2`, counted in JS because CSS cannot tell
@@ -1204,3 +1234,244 @@ the only tint. Everything else on the banner (spine, author, title, date, length
 chip, reads, resume line, star), the hold menu, the search, the sort, the favourites split and the
 read-count repaint are unchanged. `test-library.js`'s one-per-row assertion at desktop became two.
 
+
+## The Reading room and the Desk (Nov 2026)
+
+Chosen, on request, from the six desktop designs in `docs/mockups/library-desktop-redesigns/`: **design 1
+(the Reading room) for a desktop**, and **the top of design 6 (the Desk) added to the phone and tablet page**.
+`PAGES.library` draws one or the other by the width of the window — `libWide()`, the media query
+`LIB_WIDE_MQ` `(min-width:1100px)`, which `styles.css` repeats for the page's width; the two must agree.
+A window that crosses the seam re-renders the page once (`_libMqOff`).
+
+**What both share.** The page head, the tools row (search, count, sort, direction, "?"), the sort and its
+sentence, the favourites split, the read-count repaint in place (`repaint`, set by whichever layout is
+drawn; the search and the stats callback call it — never `render()`), and the small pieces: `bookState`,
+`bookLenText`, `bookWhere`, `bookAgo`, `bookStateHTML`, `bookOrigHTML`, `bookBarHTML`, the `lb-` classes.
+A book's colour reaches anything that is not a banner through the class `bk-tint` (the banner's own
+`--bk-accent` / `--bk-ink` derivation, night and OKLCh included), with `--tile` inline.
+
+**Finished.** `bookState(b)` is `new` (no record), `done` or `on`. Done is the foot of the last chapter:
+`markPos` in `PAGES.book` passes `fin` to `setReadingPos` when the reader is on the last chapter and the
+window is within 48px of the document's end, and the record keeps `fin: 1` (it rides in `S.reading`, so it
+syncs). `y` cannot say it — the place is measured a third of the way down the window, so the end of a short
+chapter reads about 0.35. A reader who has gone back to an earlier chapter is `on` again.
+
+### The Reading room (1100px and wider)
+
+`.lib-room` is three columns: the rail (`#lrRail`), the shelf (`.lr-main`: head, tools, `#bkShelf.lr-list`)
+and the pane (`#lrDet`). The rail and the pane are sticky under the top bar and scroll on their own.
+
+- **The rail filters by five facets** (`BOOK_FACETS`): Reading (in progress / unread / finished),
+  Tradition, Form, Original text, Length. Tradition and form are **declared on each catalogue row**
+  (`tradition`, `form`), one each, from `BOOK_TRADITIONS` and `BOOK_FORMS`; `check-library.js` fails a row
+  without them or with a value not on the lists. Inside one facet the rows are alternatives; across facets
+  all must hold (`bookFacetPass`). Each row prints the number of texts it WOULD show — counted with every
+  other facet applied and its own left out — and a row that would show nothing is dimmed, not removed. The
+  choice is module-level (`bookFacets`), like the search query: kept while the reader moves about, gone on
+  reload. **The filters apply only on this page** (`hitsFor`): the narrow page has no rail, and a shelf
+  narrowed by a control that is not on screen has books missing for no visible reason.
+- **A row** (`.lr-row`, `data-book`) is the text's title, author and date, its state, length, figure and
+  original chip, and a star. Its one control is `.lr-pick`, a real button over its words, in the tab
+  order like every control on the site (`test-a11y.js` holds every button to it; the selected row's carries
+  `aria-current`); the arrows are the quick way through the list. Favourites keep their section at the top
+  (`.lr-gh`).
+- **A click selects, a double click or Enter opens.** The selection is `bookSel` (module-level); the pane
+  shows it: author, title, subtitle, Written, Translator, Length, Original, Shelved (tradition · form),
+  Readers and Opened where the database gives them, where the reader is and when they were last there, and
+  the one button that opens the text ("Start reading", "Continue reading · Book 9", "Read again"). The
+  pane never shows a text the filters have hidden. ↑ ↓ move the selection from anywhere on the page that
+  is not a field (the listener is on the document, because a key with nothing focused never reaches the
+  list; `_libKeyOff` takes it off when the page is gone).
+- **Hover previews** a row in the pane after 140ms and puts the selection back 320ms after the pointer
+  leaves the list; a pointer that arrives IN the pane while it previews has chosen that text, which becomes
+  the selection — the highlighted row and the pane's button never name two books.
+- **Right-click is this page's long press**: the same sheet (`openBookMenu`) a held banner raises. The
+  row's star and the pane's star toggle in place.
+- The first-visit strip and the "?" card say this page's own second tip (`LIB_HELP_WIDE`).
+
+### The Desk over the shelf (below 1100px)
+
+The timeline shelf is the page it was. Between the page head and the Newly added banner stands `#bkDesk.lib-desk`:
+
+- **On your desk** (`.ld-hero`): the in-progress text last read — "read today / 3 days ago", author, title,
+  subtitle, date, length, original chip, the percentage read as a large figure, a strip of one segment to
+  a chapter (filled behind the reader, half-filled where they are; a plain bar past 150 chapters), the
+  place in words ("Book 9 of 24"), the translator, a star, share, and **Continue reading**.
+- **Also on your desk** (`.ld-also`): the other texts in progress, most recent first (four, then "and N
+  more in progress, on the shelf below"), each a button that opens its text; under them the finished ones
+  by title. With nothing else in progress and something finished the box is headed "Finished".
+- **Four figures** (`.ld-figs`): texts on the shelf, with the original beside the English, traditions, of
+  your books in progress. Four in a row from 760px, two by two on a phone.
+- The hero and the list stand side by side from 760px and one under the other below it. A reader who has
+  opened nothing sees the four figures alone.
+- **It stands ABOVE the tools** (Dec 2026, on request): head, the desk, Newly added (right above the search box,
+  on request), then the search and sort directly over the shelf they act on. It no longer steps aside while a search is typed — hiding it would pull
+  the box out from under the caret. Every book on the desk is still in the shelf below.
+
+### Newly added (Dec 2026, both pages)
+
+`.lib-new`, directly above the search box on both pages (under the head in `.lr-main` on the wide page, under the desk on the narrow one — Dec 2026, on request): the texts
+whose catalogue row carries the LATEST `added` date, up to four, alphabetical, each a button that opens it
+(`newHTML` in `PAGES.library`). `added` is the UTC day (`YYYY-MM-DD`) the text's `books/<id>.js` first
+reached the repository, read off git — **a new text's row gets `added: "$(date -u +%F)"` in the commit
+that shelves it**. Rows shelved before 20 Nov 2026 carry none: the clone's shallow history does not reach
+their arrival, and nothing is guessed. No dated row, no banner. On the wide page the tools stood over the
+list already; the banner goes between the head and them.
+
+**Tests.** `.claude/test-library-room.js` (both pages: layout, selection, keyboard, facets and their counts,
+star, right-click, the seam, the desk at tablet and phone width, a reader who has opened nothing, and
+`fin`). `test-library.js` section 2 reads the timeline shelf at 1080px (`SHELF`), as does
+`test-library-sort.js`. **Re-run after touching** `PAGES.library`, `BOOK_FACETS`, `bookState`,
+`bookFacetPass`, `setReadingPos`'s `fin`, `LIB_WIDE_MQ`, a row's `tradition` / `form`, or any `lr-` /
+`ld-` / `lb-` rule: `test-library-room.js`.
+
+## The read-aloud player (Dec 2026)
+
+Phase 1 of `docs/library-audiobook-plan.md`: the **device voice** (Web Speech API) reads any book, sentence by
+sentence. The UI is mockup design 1 (a dock at the foot of the reader) with design 4's options (speed, sleep
+timer, read, voice); on a phone (≤ 640px) a floating strip that opens a bottom sheet
+(`docs/mockups/library-audiobook/shots/built-desktop.png`, `built-phone.png`).
+
+**Files.** `listen/segment.js` (pure: sentences, respelling, chunks), `listen/pron/` (the lexicons, generated by
+`.claude/build-pron.js`), `listen/listen.js` (the player, `window.FolioListen`) — the lazy bundle `listen`; a book's
+lexicon is its own bundle `pron:<id>` (`pronBundle`), fetched only where `FOLIO_PRON_BOOKS` lists it. `app.js` keeps
+the chapter bar's **Listen** button (only where `ttsSupported()`; a device with no voice gets `ttsSilentNote()`), the
+selection menu's **Read from here** (first item; opens the player at the sentence holding the selection) and **Read
+just this** (the old Read aloud), and PAGES.book's `listenCtx`. Styles are `ls-` in `styles.css`.
+
+**The rules that matter.**
+- **The sentence model is built from the PAINTED chapter**: the heading, then the prose's text nodes grouped by
+  their nearest block, skipping `sup.fn`, `.bk-n` and the notes; a DOM Range per sentence carries the highlight
+  (CSS Custom Highlight API `ls-now` / `ls-word`; `.ls-para` on the block where the API is missing) and the tap. So it
+  reads what the reader sees, after the units, spelling and era passes. A paint while the player is up rebuilds it
+  (`listenPaint`, called at the end of `paint()`'s layout frame).
+- **The voice owns the reading place** (owner's decision): while it plays, each sentence writes `setReadingPos`, and
+  `markPos()` stands down (`FolioListen.owns()`).
+- **Pause is cancel-and-remember**; resume restarts the sentence (`speechSynthesis.pause` is unreliable on
+  Android). One utterance per chunk (`FolioSegment.chunks`), the next sentence on the last chunk's `onend`, 70 ms
+  after any `cancel()`, and a watchdog that moves on after 1.5 s of silence and stops the player when its page goes.
+- **The lexicon is applied to English utterances only**, longest key first; the original is read by
+  `speechVoiceFor(origLang)`. The utterance's `lang` is always the voice's own.
+- **Keys** (only while open): Space, `[` `]` a sentence, `{` `}` a paragraph, `F` follow; ← / → stay the chapter
+  keys. ↺ / ↻ held 450 ms step a paragraph; ↺ in a sentence's first 2 s goes to the one before.
+- **Tap to jump**: a click on prose (not a link, footnote, highlight or control, not ending a selection) moves the
+  voice there; on a phone, for a book with an original, it waits 280 ms so the double tap still turns the language
+  over.
+- **Follow** scrolls the sentence to ~35% down the window only when it leaves a comfortable band; a wheel, touch
+  or scroll key suspends it and shows **Back to the voice**; nothing pulls the page back without a tap.
+- Settings are per device in `localStorage` `folio.listen.v1` (`rate`, `voice`, `follow`, `mode`); the sleep timer
+  is not kept. Leaving the page stops the voice (`render()` calls `FolioListen.stop()`).
+
+**Not verified by a machine**: how any real voice sounds, or the engines' own quirks — headless Chromium has no
+voice, so `test-listen.js` installs a fake `speechSynthesis` (two English voices and one Chinese) and asserts what
+the player hands the engine and what the page does around it. **Re-run after touching `listen/listen.js`,
+`wireBookCtxMenu` or the book's Listen button: `node .claude/test-listen.js`** (`--shots` rewrites the two
+screenshots).
+
+## A book's own pictures (Dec 2026)
+
+On request ("texts that originally have images do not have them in our digital version"). The importer has always
+dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifted out on purpose
+(`dropUnnumberedPages`), so no book file holds a trace of its pictures. They are put back BESIDE the text, never into it.
+
+- **The table** is `.claude/book-figures.json`, one row a picture: the chapter `ch`, a phrase `after` that stands in
+  exactly one `<p>` of that chapter, the Wikimedia Commons `file` with its `w`/`h`, the printed `label` and `cap`, and
+  an `alt`. `node .claude/book-figures.js --write <id>` makes `books/figures/<id>.js` (the paragraph number `at`, the
+  960 px and 500 px addresses, computed offline from the file name's MD5 as Commons stores it); `--check` (CI) fails
+  when an anchor does not stand in exactly one paragraph, a generated file lags its table, or the book's catalogue
+  row lacks `figures: true`. Never hand-edit `books/figures/`.
+- **Why not in `books/<id>.js`**: that file's chapters are sealed by `book-emend.lock.json`, a reader's highlights are
+  offsets into its text and cards quote passages out of it. A picture in the chapter HTML would move all three; as a
+  list beside it, the prose is byte-for-byte what it was. A re-import that changes the anchored paragraph fails
+  `--check` instead of moving a plate.
+- **The page**: `figures: true` on the catalogue row puts `books/figures/<id>.js` in the book's bundle (`bookBundle`,
+  drained by `bookIngest` into `BOOK_FIGS`); `paint` calls `bookFigsApply` after the glossary, quotation and units
+  passes and before the highlights go back on. A picture stands after its paragraph (or after the block holding it,
+  never inside a quotation or a paired row), lazy, its box reserved from `w`/`h`; no wider than about a printed page (28em) and a tall plate held to 78vh (its width set from `w`/`h`); a
+  picture that cannot load removes its frame. With the table's `pageWidth`, a picture is held to its printed
+  share of the 28em measure instead (`pw`). `bkTextNodes` rejects `.bk-fig`, so no highlight offset runs through a
+  caption; `.ls-skip` keeps it from the read-aloud player; it holds no `<p>`, so paragraph addresses are unchanged.
+  The ink and the saved reading place are fractions of the chapter's height, so in a chapter that gains pictures they
+  shift by the pictures' share — once, when a book first gets them.
+- **What a picture may be**: the edition's own (plates, woodcuts, maps, diagrams), never a decoration a later printing
+  bound in; its licence read off its Commons page; hot-linked from upload.wikimedia.org like card and glossary
+  pictures (`img-src https:`), so nothing is committed but the table. A picture's caption is what the PRINTED book sets
+  under it; a plate the edition never titled carries its number alone, and its `alt` is written from what the text
+  says it shows. The book's front matter (`about` in `fetch-book.js`) says the pictures are there.
+- **Books so far**: *The Expression of the Emotions* (28: 21 woodcuts, 7 heliotype plates; placements from Gutenberg
+  #1227's layout, checked against Darwin's references and, for the plates, the pages the 1872 List of Illustrations
+  says each faces — which moves Plates IV and VI from where Gutenberg put them). Aesop's Fables, the book first
+  suggested, has only a frontispiece and a cover on Wikisource, no picture per fable. *The Elements* (Euclid, Dec 2026;
+  277 figures, every one the Commons file the Wikisource transcription shows; each placed after the paragraph whose
+  text stands just before it in the transcription, a figure inside a long paragraph going to its nearer end; no
+  label or caption, since Todhunter prints none). It added two things to the table: `label: ""` for a figure printed
+  with neither, and the book's optional `pageWidth` (the scans' printed measure in pixels), which draws each
+  picture at its printed share of a 28em measure (`pw`) instead of across it — a small diagram stood beside the
+  proof, not over the page. Chosen over the Origin (one folding diagram) and Candide (26 decorative plates).
+  *Memory* (Ebbinghaus, Dec 2026; 6 figures — the curve of errors in chapter II, Figs. 2–5 in chapter IV, Fig. 6 in
+  chapter V — the Commons files the Wikisource transcription shows, cut from the 1913 scan, each one's curve checked
+  against the numbers the text gives for it). The page sets each inside the paragraph that names it, mid-sentence, so
+  each follows that paragraph or the one before, whichever end is nearer. Each "Fig. N." is lettered inside the drawing
+  and the page prints no caption line, so label and caption are empty. It added a ROW's own `pageWidth`, which wins over
+  the book's: the files were cut at different scales (the printed measure is 610 px in Fig. 1's file and 960 in Fig.
+  6's), so each row gives its own, measured as the figure's width over the text block's on its scan page. Chosen over
+  Freud's three diagrams (Commons SVG redrawings, not the 1913 page) and the Origin.
+  *On the Origin of Species* (Darwin, Dec 2026; 1 picture — the folding diagram of divergence in chapter IV, the one
+  illustration of the 1859 first edition). The Commons file is Darwin Online's scan of the whole plate in a copy of
+  that edition; the facsimile Wikisource proofreads is a cleaned reproduction that splits it into two halves, under
+  a bracketed "[DIAGRAM OF DIVERGENCE OF TAXA]" of its own, so its crops were passed over. Placed by the binder's
+  instruction ("to front page 117") and Darwin Online's page order (between pp. 116 and 117): p. 116 ends 418
+  characters into the paragraph that opens "The accompanying diagram", so the plate follows the paragraph before.
+  The plate prints no title or number, so label and caption are empty. No `pageWidth`: a folding plate wider than
+  the page is drawn across the measure. Chosen over Candide (Klee's 26 decorative pictures, which the text never
+  names); Freud, Pavlov, Thorndike, Franklin and James have no cropped pictures on Commons.
+  *Uncle Tom's Cabin* (Stowe, Dec 2026; 6 plates — the full-page plates of the 1852 first edition, three to a
+  volume, in chapters V, XII, XVII, XXII, XXXIV and XXXVII). The Commons files are cut from the very scans Wikisource
+  proofreads (Volume I by Wikisource, Volume II from the same Internet Archive copy). Each plate is a leaf bound after
+  the page its caption names ("Page 62."), read on the scans, and an independent copy of the edition (IA
+  `uncletomscabin01/02stowrich`) has its plate leaves at the same six places. It added a printed CAPTION with no label:
+  the plates are unnumbered, so `label` is "" and `cap` is the line printed under the plate, without its page
+  reference. No `pageWidth`: printed sideways, each fills its page.
+  *Walden* (Thoreau, Dec 2026; 1 plate — Thoreau's lithographed plan of the pond, the one illustration of the 1854
+  first edition, in The Pond in Winter). The transcription sets a CC BY-SA redrawing (`Waldenpond.png`), which is
+  passed over; the Commons file is the Library of Congress's scan of a loose print of the plate itself, its imprint and
+  "To face page 307." under the frame, checked line for line against the plate in the scan Wikisource proofreads.
+  Bound between pp. 306 and 307, mid-word, 635 characters into the paragraph of Thoreau's survey ("As I was desirous
+  to recover the long lost bottom"), so it follows the paragraph before. Its title is lettered inside the frame, so
+  label and caption are empty; no `pageWidth`.
+  *The Descent of Man* (Darwin, Dec 2026; 23 of its 78 figures — Figs. 29–31 and 33–36 in chapter XII, 63–78 in
+  XVII and XVIII). Only these 23 Commons files are cut from the 1875 Appleton scan Wikisource proofreads; the
+  transcription shows the rest from the German and Swedish translations' scans and a later A. L. Burt reprint, which
+  are not the edition's page, so they are left out and the front matter says which figures are here. Each file was
+  found on its scan page by template matching, which also gave its printed share of the measure: one book-level
+  `pageWidth` (1,400) fits all fifteen measurable figures within 3 %, and files cut wider than it are held to the
+  measure. Figs. 72–76 follow one paragraph (the block of four steps back past an empty line the chapter repeats);
+  Fig. 63 stands where the transcription splits a printed paragraph mid-sentence, Fig. 71 in one it holds as a loose
+  paragraph and a bare run — both measured on the printed paragraph. Labels and captions are the printed ones.
+  *Personal Memoirs of U. S. Grant* (Dec 2026; 45 pictures — all 43 maps of the Webster first edition, 1885–86, and
+  the etchings of Grant's birthplace and of McLean's house). The Commons files are crops from the Internet Archive scans
+  of that edition (`personalmemoirsof01gran`, `personalmemoirso02gran_1`), so Gutenberg's own copies are passed over.
+  Every map is a full page between two pages of text that runs on across it; the break was found in this text from the
+  scan's hOCR page index (the last 40 letters before the map) and each picture goes to the nearer end of that paragraph
+  — usually a paragraph from where Gutenberg puts its copy. Left out: the two frontispiece portraits (the table can only
+  put a picture AFTER a paragraph, and a frontispiece precedes the text), the facsimiles and the cover medallions. Map
+  titles are lettered inside the frames, several maps carry none, so label and caption are empty; the two engravings
+  carry their printed caption line. No `pageWidth`.
+  *Aesop's Fables* (Dec 2026; 43 of Harrison Weir's woodcuts in Townsend's Routledge edition). They are the Commons
+  files the Wikisource transcription shows: 41 are cut from Commons' djvu of the scan, and pp. 31 and 33 are higher-resolution
+  crops of the same Internet Archive copy. Each woodcut heads its fable above the title, and every chapter is one fable,
+  so each goes after ¶1 (the nearer boundary going forward), anchored by its shortest unique opening run. There are no
+  captions; the fable title is the heading. Template matching put the scan's measure at 558–569 px of the djvu crops,
+  and every picture meets it except four narrow ones, which carry their own measured `pageWidth` (pp. 33, 103, 129, 161).
+  Left out: the frontispiece (no place before the text), the binding and the p. xxiv tailpiece.
+  *Notes on the State of Virginia* (Dec 2026; the 1853 Randolph edition's four plates and its syphon figure). The plates
+  are printed as a section after the Translations of notes, and the text names none of them, so they keep that place:
+  after the last paragraph of the last part, in plate order, each labelled "No. 1."–"No. 4." as printed above it. The
+  title page's "plates never before published" is the evidence that they are this printing's own. The syphon figure
+  heads a paragraph of Query VI and goes to the end of the paragraph before. Its `pageWidth` (1,413) is measured off the
+  page-53 scan by template match. Left out: the folding map, which the transcription lacks.
+- **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
+  name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
+  uploaded first; a book read from an OCR scan has no separate picture file at all.
+- `node .claude/test-book-figures.js` guards it — re-run after touching `bookFigsApply`, `bookBundle`, `bookIngest`'s
+  figures queue, `bkTextNodes`, a `.bk-fig` rule or `book-figures.js`.

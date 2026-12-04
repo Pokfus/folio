@@ -1,0 +1,92 @@
+#!/usr/bin/env node
+// Regression test for the DATE LINE'S CITATIONS — the footnote markers each row of a card's date line
+// gets on the card back (`dateLineCites` / `dateLineCitedHTML` in app.js, the "DATE LINE CITATIONS" block).
+//
+//   node .claude/test-date-cites.js            # the checks, and the count of rows still uncited
+//   node .claude/test-date-cites.js --list     # also writes every uncited row to date-cites-uncited.txt
+//                                              # in the scratch directory given by $SCRATCH (else cwd)
+//
+// What it guards:
+//  1. The markers are DERIVED AT RENDER TIME and never stored: no shipped `answerDate` holds a `sup.fn`.
+//     A stored marker would print as a bare number on every surface without a source list.
+//  2. The derivation keeps working on the real corpus: a row cites only numbers that exist in the card's
+//     source list, the worked examples cite what their background cites, and the number of rows left
+//     uncited never RISES above the ceiling below (lower it when content work closes rows).
+//  3. buildBack still prints the date line through dateLineCitedHTML.
+//
+// No browser: the block is sliced out of app.js by its markers and run against the real corpus through
+// card-io (data.js alone has empty abstracts and no sources, and would report everything uncited).
+const fs = require("fs"), path = require("path");
+const ROOT = path.join(__dirname, "..");
+const { loadCards } = require("./card-io.js");
+
+// rows a background sentence or a source cannot vouch for: these need a source found by hand
+const UNCITED_CEILING = 1555;
+
+const src = fs.readFileSync(path.join(ROOT, "app.js"), "utf8");
+const a = src.indexOf("const DATE_CITE_STOP = ");
+const b = src.indexOf("// the date line as the card back prints it");
+const e = src.indexOf("/* ---------- END DATE LINE CITATIONS ---------- */");
+if (a < 0 || b < 0 || e < 0) { console.error("could not find the DATE LINE CITATIONS block in app.js"); process.exit(1); }
+const { dateLineCites, dateLineCitedHTML } = new Function("cardSources",
+  src.slice(a, e) + "\nreturn { dateLineCites, dateLineCitedHTML };")((c) => (c && c.sources) || []);
+
+let pass = 0, fail = 0;
+function ok(cond, what, detail) {
+  if (cond) { pass++; console.log("ok    " + what + (detail ? "  " + detail : "")); }
+  else { fail++; console.log("FAIL  " + what + (detail ? "  " + detail : "")); }
+}
+
+const { cards } = loadCards();
+const dated = cards.filter((c) => c.answerDate);
+
+console.log("-- nothing stored --");
+const stored = dated.filter((c) => /<sup class="fn"/.test(c.answerDate));
+ok(!stored.length, "no answerDate stores a footnote marker", stored.slice(0, 5).map((c) => c.id).join(" "));
+ok(/'<div class="av-row">' \+ dateLineCitedHTML\(c\)/.test(src), "buildBack prints the date line through dateLineCitedHTML");
+
+console.log("-- the corpus --");
+let rows = 0, bad = 0;
+const how = {}, uncited = [];
+dated.forEach((c) => {
+  const n = (c.sources || []).length;
+  dateLineCites(c.answerDate, c.abstract, c.sources).forEach((r) => {
+    rows++;
+    how[r.how || "uncited"] = (how[r.how || "uncited"] || 0) + 1;
+    if (r.nums.some((x) => !(x >= 1 && x <= n))) bad++;
+    if (!r.nums.length) uncited.push(c.id + "\t" + r.label + "\t" + r.value.replace(/<[^>]+>/g, ""));
+  });
+});
+console.log("      " + dated.length + " cards with a date line, " + rows + " rows: " + JSON.stringify(how));
+ok(rows > 20000, "the date lines parse into rows", String(rows));
+ok(!bad, "every cited number is inside the card's source list", String(bad));
+ok(uncited.length <= UNCITED_CEILING, "rows left uncited stay at or under the ceiling",
+  uncited.length + " / " + UNCITED_CEILING);
+
+console.log("-- worked examples --");
+const byId = (id) => cards.find((c) => c.id === id);
+const amistad = byId("us-500");
+if (amistad) {
+  const r = dateLineCites(amistad.answerDate, amistad.abstract, amistad.sources);
+  ok(r[1] && r[1].how === "year" && r[1].nums.join() === "1,2,6", "us-500 'Ship seized, August 1839' cites the sentence that says it", JSON.stringify(r[1] && r[1].nums));
+  ok(r[2] && r[2].nums.indexOf(3) >= 0, "us-500 'Decided, 9 March 1841' cites the decision", JSON.stringify(r[2] && r[2].nums));
+  const html = dateLineCitedHTML(amistad);
+  ok((html.match(/<sup class="fn"/g) || []).length >= 3 && /<span class="dt-v">August 1839<sup class="fn" data-fn="1"><\/sup>/.test(html),
+    "us-500's rendered date line closes each value with its markers");
+}
+const kazarma = byId("gr-100");
+if (kazarma) {
+  const r = dateLineCites(kazarma.answerDate, kazarma.abstract, kazarma.sources);
+  ok(r[0] && r[0].nums.indexOf(2) >= 0, "gr-100 'Kazarma bridge, c. 1300 BCE' cites the Odysseus entry on the bridge", JSON.stringify(r[0] && r[0].nums));
+}
+ok(dateLineCitedHTML({ answerDate: '<div class="dt"><span class="dt-k">Born</span><span class="dt-v">1900</span></div>', abstract: "No year here.", sources: [] })
+  === '<div class="dt"><span class="dt-k">Born</span><span class="dt-v">1900</span></div>', "a row nothing vouches for is left uncited, untouched");
+
+if (process.argv.includes("--list")) {
+  const out = path.join(process.env.SCRATCH || process.cwd(), "date-cites-uncited.txt");
+  fs.writeFileSync(out, "card\tlabel\tvalue\n" + uncited.join("\n") + "\n");
+  console.log("      wrote " + uncited.length + " uncited rows to " + out);
+}
+
+console.log("\n" + pass + " passed, " + fail + " failed");
+process.exit(fail ? 1 : 0);

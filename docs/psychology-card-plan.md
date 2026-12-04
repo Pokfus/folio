@@ -543,7 +543,7 @@ more work here than in any collection since Greece.
     ps-057  The James–Lange theory
     ps-058  Mary Whiton Calkins
     ps-059  Margaret Floy Washburn
-    ps-060  Women in the first generation of psychologists
+    ps-060  The Society of Experimental Psychologists and the first women psychologists
     ps-061  Ivan Pavlov
     ps-062  Classical conditioning
     ps-063  John B. Watson
@@ -593,10 +593,10 @@ more work here than in any collection since Greece.
     ps-104  Critical psychology
     ps-105  The biopsychosocial model
     ps-106  Behavioural economics
-    ps-107  The rise of neuroscience within psychology
-    ps-108  Computational modelling of behaviour
+    ps-107  The Decade of the Brain
+    ps-108  Cognitive modelling
     ps-109  Big data and psychological research
-    ps-110  Psychology as a profession today
+    ps-110  The scientist–practitioner model
 
 ## Research Methods and Statistics
 
@@ -624,7 +624,7 @@ more work here than in any collection since Greece.
     ps-130  The case study
     ps-131  Naturalistic observation
     ps-132  Survey research
-    ps-133  Sampling
+    ps-133  The sampling frame
     ps-134  Random sampling
     ps-135  Convenience sampling
     ps-136  Response bias
@@ -635,7 +635,7 @@ more work here than in any collection since Greece.
 
 ### Measurement and psychometrics — `ps-measure`
 
-    ps-141  Measurement in psychology
+    ps-141  Latent variables
     ps-142  Scales of measurement
     ps-143  Reliability
     ps-144  Test–retest reliability
@@ -651,7 +651,7 @@ more work here than in any collection since Greece.
     ps-154  External validity
     ps-155  Ecological validity
     ps-156  Standardisation
-    ps-157  Test norms
+    ps-157  Norm-referenced tests
     ps-158  Item response theory
     ps-159  Classical test theory
     ps-160  Factor analysis
@@ -677,7 +677,7 @@ more work here than in any collection since Greece.
     ps-177  The null hypothesis
     ps-178  Statistical significance
     ps-179  The p value
-    ps-180  What a p value does not mean
+    ps-180  The misuse of p values
     ps-181  Type I and Type II errors
     ps-182  Statistical power
     ps-183  Effect size
@@ -705,12 +705,12 @@ more work here than in any collection since Greece.
     ps-202  Ethical review boards
     ps-203  The Belmont Report
     ps-204  The APA ethics code
-    ps-205  Animal research in psychology
+    ps-205  The Three Rs of animal research
     ps-206  The Monster Study
     ps-207  The Stanford prison experiment
     ps-208  What the Stanford prison experiment is now thought to show
     ps-209  The Milgram obedience experiments
-    ps-210  The ethics of the Milgram experiments
+    ps-210  Diana Baumrind and the ethics of the Milgram experiments
     ps-211  The replication crisis
     ps-212  The Reproducibility Project: Psychology
     ps-213  Questionable research practices
@@ -736,9 +736,9 @@ more work here than in any collection since Greece.
     ps-228  Saltatory conduction
     ps-229  The synapse
     ps-230  Neurotransmitters
-    ps-231  Receptors and ligands
+    ps-231  Neurotransmitter receptors and ligands
     ps-232  Reuptake
-    ps-233  Excitatory and inhibitory postsynaptic potentials
+    ps-233  Postsynaptic potentials, excitatory and inhibitory
     ps-234  Acetylcholine
     ps-235  Dopamine
     ps-236  Serotonin
@@ -747,7 +747,7 @@ more work here than in any collection since Greece.
     ps-239  Glutamate
     ps-240  Endorphins
     ps-241  Neuromodulation
-    ps-242  Agonists and antagonists
+    ps-242  Agonist
     ps-243  The blood–brain barrier
     ps-244  Neural plasticity
     ps-245  Neurogenesis
@@ -795,7 +795,7 @@ more work here than in any collection since Greece.
     ps-281  The lesion method
     ps-282  Electroencephalography
     ps-283  Event-related potentials
-    ps-284  Single-cell recording
+    ps-284  Single-unit recording
     ps-285  Positron emission tomography
     ps-286  Magnetic resonance imaging
     ps-287  Functional magnetic resonance imaging
@@ -807,7 +807,7 @@ more work here than in any collection since Greece.
     ps-293  Functional near-infrared spectroscopy
     ps-294  The reverse inference problem
     ps-295  The dead salmon study
-    ps-296  Thresholding and false positives in neuroimaging
+    ps-296  The family-wise error rate in neuroimaging
     ps-297  Connectomics
     ps-298  Animal models in neuroscience
     ps-299  Neuropsychological assessment
@@ -817,7 +817,7 @@ more work here than in any collection since Greece.
 
     ps-301  Behavioural genetics
     ps-302  Heritability
-    ps-303  What a heritability estimate does not mean
+    ps-303  Phenylketonuria: what a heritability estimate does not mean
     ps-304  Twin studies
     ps-305  The Minnesota Study of Twins Reared Apart
     ps-306  Adoption studies
@@ -883,7 +883,7 @@ more work here than in any collection since Greece.
 
     ps-356  Light as a visual stimulus
     ps-357  The eye
-    ps-358  The cornea and the lens
+    ps-358  The cornea
     ps-359  Accommodation
     ps-360  The retina
     ps-361  Rods and cones
@@ -894,9 +894,9 @@ more work here than in any collection since Greece.
     ps-366  The lateral geniculate nucleus
     ps-367  The primary visual cortex
     ps-368  Receptive fields
-    ps-369  Cortical feature cells
-    ps-370  The ventral and dorsal visual streams
-    ps-371  Feature detection
+    ps-369  Simple and complex cells
+    ps-370  The two-streams hypothesis
+    ps-371  Feature detectors
     ps-372  Colour vision
     ps-373  Trichromatic theory
     ps-374  Opponent-process theory of colour
@@ -913,21 +913,21 @@ more work here than in any collection since Greece.
     ps-385  The fusiform face area
     ps-386  Blindsight
     ps-387  Object recognition
-    ps-388  Theories of pattern recognition
+    ps-388  Pattern recognition
     ps-389  Visual search
     ps-390  Change blindness
 
 ### Hearing and the other senses — `ps-hearing`
 
-    ps-391  Sound as an auditory stimulus
+    ps-391  Sound
     ps-392  The ear
     ps-393  The cochlea
     ps-394  The basilar membrane
     ps-395  Place theory of pitch
-    ps-396  Frequency and volley theories of pitch
+    ps-396  Volley theory
     ps-397  The auditory cortex
     ps-398  Sound localisation
-    ps-399  Deafness and hearing loss
+    ps-399  Hearing loss
     ps-400  Auditory scene analysis
     ps-401  Speech perception
     ps-402  The McGurk effect
@@ -935,7 +935,7 @@ more work here than in any collection since Greece.
     ps-404  Olfaction
     ps-405  Taste
     ps-406  Flavour
-    ps-407  Touch and the skin senses
+    ps-407  Touch
     ps-408  Pain
     ps-409  Gate control theory of pain
     ps-410  The vestibular and proprioceptive senses
@@ -944,7 +944,7 @@ more work here than in any collection since Greece.
 
     ps-411  Perceptual organisation
     ps-412  The Gestalt principles of grouping
-    ps-413  Figure and ground
+    ps-413  Figure–ground organisation
     ps-414  Perceptual constancy
     ps-415  The Ponzo illusion
     ps-416  The Müller-Lyer illusion
@@ -955,7 +955,7 @@ more work here than in any collection since Greece.
     ps-421  What illusions reveal about perception
     ps-422  Culture and perception
     ps-423  Perceptual learning
-    ps-424  Perceptual development in infancy
+    ps-424  Perceptual narrowing
     ps-425  The visual cliff
 
 ## Learning, Memory and Cognition
@@ -965,7 +965,7 @@ more work here than in any collection since Greece.
     ps-426  Learning
     ps-427  Habituation
     ps-428  Sensitisation
-    ps-429  Classical conditioning procedures
+    ps-429  Trace conditioning
     ps-430  Unconditioned and conditioned stimuli
     ps-431  Acquisition
     ps-432  Extinction
@@ -983,9 +983,9 @@ more work here than in any collection since Greece.
     ps-444  Shaping
     ps-445  Schedules of reinforcement
     ps-446  The partial reinforcement extinction effect
-    ps-447  Primary and secondary reinforcers
+    ps-447  Secondary reinforcers
     ps-448  Token economies
-    ps-449  Avoidance and escape learning
+    ps-449  Avoidance learning
     ps-450  Learned helplessness
     ps-451  What learned helplessness turned out to be
     ps-452  Instinctive drift
@@ -1015,7 +1015,7 @@ more work here than in any collection since Greece.
     ps-473  The central executive
     ps-474  The episodic buffer
     ps-475  Long-term memory
-    ps-476  Declarative and non-declarative memory
+    ps-476  Declarative memory
     ps-477  Episodic memory
     ps-478  Semantic memory
     ps-479  Procedural memory
@@ -1035,8 +1035,8 @@ more work here than in any collection since Greece.
     ps-493  Anterograde and retrograde amnesia
     ps-494  Memory consolidation
     ps-495  Reconsolidation
-    ps-496  Memory as reconstruction
-    ps-497  Schemas and remembering
+    ps-496  Reconstructive memory
+    ps-497  Schemas
     ps-498  Eyewitness testimony
     ps-499  The misinformation effect
     ps-500  The recovered memory controversy

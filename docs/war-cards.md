@@ -2,6 +2,8 @@
 
 > **PHASE 5 (Oct 2026) — READ THIS FIRST.** v1's war window (`startCardGlobeV1`) and v1's personal-atlas war shading are **deleted**. A war window is drawn by the engine at its timeline's step (the last, unless the card names one year inside the war; 2026-10-19: it was the war's middle year) on the history
 > (`atlas/atlas-windows.js`; sides resolved by `.claude/atlas-build/lib/war-resolve.js` → `atlas/data/wars.js`, `build-wars.js --check`); the card's `war` field is **unchanged and stays** (the windows read it; `test-war-sides.js` pins its hash).
+> **2026-11-15, the old fields' later phase:** the map card's `map.key` was retired in favour of `places`, and the `war` block deliberately was NOT — its sides, outcome, names, authored extents,
+> years and `group` are the question, and the card's `places` (derived from it) say nothing about which side won (`docs/map-cards.md` "The key is the card's places").
 > The era territory names an old `war` field was once checked against (`TIMELINE`) are frozen in `.claude/atlas-build/frozen/v1-names.json` and `card-war.js` reads that. Without WebGL2 a war window draws **no tint** (the
 > still renderer draws no history) and shows its key and a sentence — a stated limitation, tested in `test-window-fallbacks.js`. The Atlas page itself shades wars from `wars.js` too (Phase 2d). Everything below that names
 > `TIMELINE`, an era's `geo`, `warCountry` or v1's legend describes v1.
@@ -33,6 +35,15 @@ Built Sep 2026, on request:
 
 A side carries a `name` — what the legend calls it — and **either** `keys` **or** `area`, never both.
 `years` and `zoom` are overrides; neither is needed by an ordinary card.
+
+**One map: `year` (2026-11-20, the owner on `gr-521`: "The atlas maps are very messy and primitive. Replace it with a
+single map showing the two sides at the start of the war").** `"year": -431` — a whole year inside the war's years
+(`card-war.js` refuses any other) — draws the war window at that year ALONE: no timeline under it, the sides as the
+engine draws them in that year (`gr-521`: the poleis of `war-poleis.json` in 431 BCE), and a line under the key, "The two
+sides in 431 BCE". `cardWar` (app.js) passes it as `data-war-year`; `atlas-windows.js` skips `warTimeline` and the
+halfway pin when it is set. It changes nothing else: `wars.js`, the war's years and the inventory
+(`war-timeline-inventory.js` still counts the war's steps) are as before. Only `gr-521` carries one (`wh-330`, the same
+war, keeps its timeline).
 
 ---
 
@@ -684,3 +695,113 @@ polygon; `enclave` forts keep their ground inside the other side's land, other o
 `war-sides.json` entries are `extentOnly` so Sparta's side is no longer Cliopatria's single Peloponnesian League polygon.
 After editing the table: `build-war-extents.js`, then `build-history.js --no-cache --install`, `build-wars.js --install`,
 `build-war-slice.js --install`, `build-ww2-slice.js --install`, `audit-seats.js --write-known`, `check-history.js`.
+
+---
+
+## The Overview (Dec 2026)
+
+> "When a card is about a battle or war, between the main answer box and the background section, add an 'Overview'
+> section. On the left side it should show one side of the war: its states, main leaders/generals, estimated total troop
+> numbers throughout the war, estimated casualty numbers throughout the war. On the right side it should display the
+> same info for the other side of the war, with each subsection aligned with the one on the left. Below the two sides
+> info should be a full width subsection stating the treaty that ended the war and the consequences of the war. After
+> adding these sections you can remove the troop estimates from the dating sections of these cards."
+
+The heavy field `overview` (`data-extra/`), drawn by `cardOverviewHTML` between the answer box and the Background:
+`{ sides: [{ name, states: [..], leaders: [..], troops, casualties }, { … }], ended, consequences }`, plain text,
+escaped on render. The two sides are ONE two-column grid filled row by row, which is what keeps each subsection level
+with its partner. It is NOT the `war` block: that one is the map's question (victors and losers, extents), this one is
+prose, and a battle has an overview without having a war window. The sides' colours are the site's two neutral inks
+(indigo and red-brown), never the war window's green and red, because the block does not say who won.
+
+**Written only by `node .claude/set-overview.js <file.json>`**, which refuses a card not tagged `battle` or `war` and an
+entry missing any part, and removes the card's date-line `Troops` / `Forces` row in the same write (the estimate now
+lives per side) — and, since 2026-12-04, its `Result` / `Results` row too (on request: the outcome is the overview's
+`ended` and `consequences`; `set-overview.js --strip` cleared the 24 cards that already had one). A card's own sourced figures come first: the Troops line is the card's former Troops row split by
+side, and a casualty figure the card's background already gives is used as given. A figure nobody can source is
+"Unknown" or a stated range, never a guess. `node .claude/test-card-overview.js` guards the layout.
+
+**Coverage, Dec 2026: 536 of the 546 battle and war cards.** The first 24 (Marathon, Thermopylae and Cannae in both their
+collections, Gaugamela, Waterloo, Borodino, Poltava, Stalingrad ×3, Kursk ×2, the Normandy landings ×2, Gettysburg,
+Yorktown, the American Civil War, the Vietnam War, the Gulf War, Okinawa, the Mexican–American War) were written by hand;
+the rest are written in batches of about 50, collection by collection (ww2, ru, us, cnh, gr, wh, rm, jp, in, eg, ko), each
+figure checked against the card's sources and an unsourced one left "Unknown". Written in the 2026-12-04 pass: Russia,
+45 (`ru-093`–`ru-406`) and 45 (`ru-407`–`ru-748`; `ru-120`, the Golden Horde's Great Troubles, left: no two sides); the Second World War, 40 (`ww2-042`–`ww2-359`), 40 (`ww2-337`–`ww2-487`) and 39 (`ww2-489`–`ww2-657`; `ww2-494`, the air raids on Japan, left —
+tooling: its 17-character "From the Marianas" label fails `buildDateLine`); China, 52 (`cnh-138`–`cnh-798`, none with a Troops row; ancient figures name their
+writer, "by the Shiji"); the United States, 37 (`us-069`–`us-567`) and 34 (`us-569`–`us-992`; `us-935`, the Tet Offensive, left: no source on
+the card names a North Vietnamese commander; `us-948`, the fall of Saigon, left: its sources give no forces, losses or
+commander); Ancient Greece, 48 (`gr-271`–`gr-874`); Ancient Rome, 39 (`rm-123`–`rm-772`); Japan 17, India 14, Egypt 13 and Korea 8;
+World History, 41 (`wh-226`–`wh-969`; `wh-976`, the Arab–Israeli conflict, has an empty date line and no two sides;
+`wh-991`, the Yugoslav Wars, is five wars with shifting sides; `wh-996`, the War on terror, has no single enemy and no
+end — all three left). Three cards are tagged `war` but are people, not wars, and get none: `wh-762` (Napoleon),
+`wh-770` (Bolívar), `wh-771` (San Martín). The ten still without one keep their Troops and Result
+rows.
+
+**Namesakes switched off with `glossOff` in the batches**: `Commonwealth_of_Nations` (the Polish–Lithuanian
+Commonwealth), `Operation_Bagration` (Pyotr Bagration), `Ludwig_Wittgenstein` (Peter Wittgenstein), `Augustus`
+(Augustus II of Poland), `Republic_of_Karelia` (historic Karelia), `Islam` (Islam Giray), `Monarchy` ("Habsburg
+Monarchy"), `Free_City_of_Danzig` (Danzig of 1734 and 1945), `Togo` (Admiral Tōgō), `Roman_censor`, `Uranus_(mythology)`
+(Operation Uranus), `German_resistance_to_Nazism`, `Hermann_Göring` (the division), `Imam_Shamil` (Shamil Basayev),
+`Igor_of_Kiev` (Igor Girkin), `Ukrainians` (the Ukrainian People's Republic), `Netherlands` (Holland M. Smith), `Simón_Bolívar` (Simon Bolivar Buckner Jr.),
+`Anderson_shelter` (Kenneth Anderson, Robert Anderson), `Crusades` (Operation Crusader), `Second_Battle_of_El_Alamein` (the place),
+`Lucian` (Lucian Truscott), `Omaha` (the beach), `Atlantic_Ocean` (Operation Atlantic), `Ajax_the_Great` and `Achilles` (the cruisers), `Rijeka` (the cruiser Fiume), `Peter_II_of_Russia` (Peter II of
+Yugoslavia), `Rashid` (Rashid Ali), `Ivan_Pavlov` (Dmitry Pavlov), `Western_Front_(World_War_I)` and
+`Eastern_Front_(World_War_I)` (the Soviet fronts of 1941–45), `Ukraine` (Army Group South Ukraine), `South_Dakota`, `Atlanta` and `Juneau` (the ships), `Memorial_(society)` (the
+Australian War Memorial), `Gona,_Ethiopia` (Gona in Papua), `Arthur_Evans` (Evans Carlson), `Jingwei` (Wang Jingwei),
+`Ter,_Maharashtra` (Hein ter Poorten), `Richmond` (Richmond K. Turner), `Kuafu` (Bofu), `Horse` ("horse" for cavalry, Crazy Horse), `Jinshi` (the Jin history, not the
+degree), `Turkey` (the Turkic khaganate), `Da_Qi` (Huang Chao's Great Qi), `Emperor_Taizong_of_Tang` (Taizong of Song),
+`Shun` (Zhang Shun), `Xia_dynasty` (Western Xia), `Rashid` (Rashid al-Din), `Republic`, `Council`, `Myth`, `New_York_City`, `York`, `Pitcairn_Islands` (John Pitcairn), `Israel` (Israel Putnam),
+`Jamaica`, `Princeton_University`, `Nassau`, `Early_American_currency` ("Continentals", the soldiers),
+`Wilmington_(Delaware)`, `Houston` (Sam Houston), `Ambrose` (Ambrose Burnside), `Corinth` (Corinth, Mississippi), `Tecumseh` and `Tennessee`
+(the ships), `USS_Monitor` ("monitors"), `Bird` (White Bird), `Pausanias` (the regent, not the writer), `Hamilcar_Barca` (other Hamilcars, the city of Barca), `Palace_of_Nestor`,
+`Cleitus_the_Black`, `Roman-Seleucid_War`, `Claudius`, `Hippocrates`, `Titus_Annius_Milo`,
+`The_Liberator_(newspaper)`, `Marcus_Atilius_Regulus` (Gaius Atilius Regulus), `Ionians` (the Ionian Gulf), `Hannibal`
+(Hannibal son of Gisco), `Scipio_Africanus` (his father), `Tiberius` (Tiberius Sempronius), `Nero` (Gaius Claudius
+Nero), `Mark_Antony` (Antonius Primus), `Pilgrims_(Plymouth_Colony)`, `Truth`, `Ashikaga_Yoshimitsu` (Minamoto no Yoshimitsu), `Emperor_Shirakawa` (the palace), `Uji_(clan)` (the place),
+`Porus` and `Suda` (the Purus, Sudas), `Water`, `Copper`, `Muhammad` (Pir Muhammad), `Mahmud_of_Ghazni` (Mahmud Shah),
+`Obshchina` (Mir Hashim), `Ancient_Egypt` (Egypt in 1509, Roman and Byzantine Egypt), `State_of_Palestine` (ancient
+Palestine), `Cleopatra_VII` (Cleopatra I), `Probus_(emperor)` (the admiral), `Babylon` (the Egyptian fortress),
+`Cyrus_the_Great` (the patriarch Cyrus), `Turkmenistan`, `Wellington` (the Duke), `Sucre` (Antonio José de Sucre),
+`South_Africa`, `Socialism`, `Theodore_Roosevelt` (Theodore Roosevelt Jr.), and the common words
+`Skeleton`, `Logic` and `Tide`.
+
+
+### Glossary links, share bars, flags and citations (2026-12-03)
+
+> "Make it so that the newly added overview section on battle and war cards, the terms are gloss linked. Also add a
+> balance of power between the troop counts and casualty counts of both sides … a horizontal bar showing which portion
+> of the total was held or suffered by each side. Add small flags in front of the names of the states. Ensure you add
+> source citations for the information in the tables."
+
+- **Glossary links**: `linkOverviewGloss` runs from `processAbstract`, ONE `autoLinkGlossary` pass per cell. A pass
+  links a term at its first occurrence only, so one pass over the whole table would link "Germany" on the left and
+  leave it plain on the right. `ov.glossOff` lists the keys a namesake would wrongly reach from that table alone, and
+  only the table obeys it: Wellington the city for the Duke, `Operation_Bagration` for Pyotr Bagration, the scholar
+  Varro for the consul, and York, Gloucester, Nassau and Omaha the modern towns. **After writing an overview, read its
+  links** (each `.ttip` text → `data-k`); twelve cards needed a `glossOff`.
+- **Share bars**: a Troops or a Casualties row is followed by a bar across both columns, drawn from `side.troopsN` /
+  `side.casualtiesN`, each side's share in per cent. The number is a range's midpoint. **It is null, and no bar is
+  drawn, when either side's figure is Unknown or the two count different things**: Normandy's day against the whole
+  campaign, 148 American dead against every Iraqi soldier killed, Herodotus's millions against a modern estimate. Two
+  ancient figures by the SAME writer (Herodotus's 192 and 6,400, Polybius's 70,000 and 5,700) are compared.
+- **Flags**: `ov.flags[state] = { src, credit }`, a period flag off Wikimedia Commons (public domain, CC BY or
+  CC BY-SA only, each checked through the Commons API). It is enlargeable like `.av-flag`, and its viewer carries the
+  credit. A state with no flag in the modern sense has none: the poleis, Persia, Carthage, Rome, Macedon, groups of
+  allies, and the Duchy of Warsaw, whose only image is a 2024 drawing of a standard. The flag is the one in use at the
+  date (the US star count, Great Britain before 1801, the 1935–45 German flag as Wikipedia's infoboxes show it).
+- **Citations**: `side.cite[k]` and `ov.cite.ended|consequences` are lists of source numbers in the card's own
+  `sources`, drawn as empty `sup.fn` markers that `wireFootnotes` numbers with the Background's. A source the table
+  needed and the card lacked was appended (`newSources` in `set-overview.js`). Every figure was checked against the
+  source's text, and the check corrected several: Gettysburg's Union strength (c. 94,000–97,000), Thermopylae's Greeks
+  (6,000–7,000), Stalingrad's Soviet strength (c. 1,103,000), Union and Confederate dead (the Park Service's counts),
+  the Mexican army and the Normandy German garrison (Unknown). Never append a second or third entry of a work the card
+  already cites: fold the new chapter into its entry (`check-cards.js` fails a card citing one author three times).
+  The only uncited cells are an "Unknown" (the Normandy and Vietnam troop figures of one side).
+- **A battle's "Ended by" is the battle's own end** (2026-12-03, on request: "the Ended By section of battles does not
+  need to mention any treaties"): how the fighting stopped (the surrender, the retreat, the rout), never "no treaty was
+  made" or the treaty and the surrender that ended the WAR. A war card's row still names its treaty. Any source that
+  only backed the dropped clause left the cell, and the sources this pass had appended for it alone left the card.
+- **Leaders wear flags too**: `ov.leaderStates[leader] = state` names whose flag a leader wears where a side has
+  several states (Wellington Britain, Blücher Prussia, Khalid bin Sultan Saudi Arabia); a side of one state lends its
+  flag to all its leaders. A state with no flag leaves its leaders unflagged (Rochambeau and de Grasse; France in 1781
+  has none). Lafayette wears the United States' flag: he commanded a Continental division at Yorktown.

@@ -143,7 +143,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Servian Wall: earliest wall / rebuilt / repaired | c. 600 – 500 BCE / from 378 BCE (the Loeb margin at Livy 6.31; the old 377 was Platner's year for the tax) / 353 BCE | `rm-072` |
 | censors take over the census / Augustus's first census / the last lustrum | 443 BCE / 28 BCE / 74 CE | `rm-073` |
 | Tarquinius Superbus's reign / the monarchy's end | 532 – 507 BCE (Dionysius, as his translator converts it) / 509 BCE (the usual modern year) | `rm-074` |
-| Capitoline temple built / dedicated / burnt | c. 550 – 500 BCE (pottery from the foundation trench) / 509 BCE (tradition) / 83 BCE, 69 CE, 80 CE | `rm-075`, `rm-050` |
+| Capitoline temple built / dedicated / burnt | c. 550 – 500 BCE (pottery from the foundation trench) / 509 BCE (tradition) / 83 BCE, 69 CE, 80 CE | `rm-075`, `rm-050`, `rm-907` |
 | Sibylline keepers enlarged / books burnt / moved to the Palatine | c. 367 BCE / 83 BCE / 12 BCE | `rm-076` |
 | Lucretia; the expulsion of the kings; Brutus's consulship; the rex sacrorum created | 509 BCE (tradition); 507 BCE in Dionysius | `rm-077`–`rm-080` |
 | Brutus on Marcus Brutus's denarius / an inscription naming a rex sacrorum | 54 BCE / 43 – 70 CE | `rm-079`, `rm-080` |
@@ -336,6 +336,34 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Marius's levy of the poorest | 107 BCE (modern accounts; Sallust gives the consulship, not a BCE year; `rm-664` prints 104 BCE for the eagle standard, which Pliny does not give) | `rm-295` |
 | the Cimbri and Teutones: set out / first clash / last battle | c. 120 BCE / 113 BCE / 101 BCE (all from Last) | `rm-297` |
 | the Battle of Arausio / Aquae Sextiae / Vercellae | 6 October 105 BCE (Last) / 102 BCE / 101 BCE (30 July is a modern conversion of Plutarch's Roman day) | `rm-298`, `rm-299`, `rm-300` |
+| the comitia tributa: quaestors first elected by the tribes (tradition) | 447 BCE | `rm-701` |
+| ambitus: Livy's first law (tradition) | 432 BCE | `rm-704` |
+| the praetorship created (tradition) | 366 BCE | `rm-707` |
+| the aediles: the plebeian pair (tradition) / the curule pair | 494 BCE / 366 BCE | `rm-708` |
+| the quaestorship: elected by the people (tradition) / opened to the plebs | 447 BCE / 421 BCE | `rm-709` |
+| the censorship: created (tradition) / the first plebeian censor | 443 BCE / 351 BCE | `rm-710` |
+| prorogation: the first extended command | 326 BCE (a modern review; Livy's vote falls in the consular year Varro's count makes 327) | `rm-711` |
+| provocatio: the first Valerian law (tradition) / the second (tradition) / the third | 509 BCE / 449 BCE / 300 BCE | `rm-717` |
+| mancipatio: in the Twelve Tables (tradition) | 451 – 450 BCE | `rm-731` |
+| the first proconsul | 326 BCE (as `rm-711`; the vote in Livy's consular year, 327 BCE) | `rm-740` |
+| the aerarium: the manumission tax (Livy; a modern reckoning) | 357 BCE | `rm-745` |
+| the denarius: Pliny's year, as one modern history converts it | 269 BCE | `rm-748` |
+| the Parthian Empire: the Arsacid era begins | 247 BCE | `rm-773` |
+| tutela mulierum: in the Twelve Tables (tradition) | 451 – 450 BCE | `rm-795` |
+| Ostia founded (tradition) / the castrum built | 620 BCE / c. 400 – 200 BCE | `rm-847` |
+| the as: earliest type in the coin catalogue | 280 – 276 BCE | `rm-852` |
+| argentarii: Livy's banks at Rome first attested | 310 BCE | `rm-853` |
+| the ludi Romani: repeated after Latinius's dream (tradition) / Varro's year for it | 491 BCE / 280 BCE | `rm-867` |
+| gladiators: the first show at Rome | 264 BCE | `rm-868` |
+| the munus: the first show at Rome | 264 BCE | `rm-871` |
+| venatio: elephants slain in the Circus (Pliny's year 502 from the founding) | 252 BCE | `rm-873` |
+| the Temple of Castor and Pollux: vowed / dedicated (tradition) | 499 BCE / 484 BCE | `rm-894` |
+| the quindecimviri: raised to ten (by tradition) | 367 BCE | `rm-895` |
+| the pontifex maximus: the first plebeian | 254 BCE | `rm-896` |
+| the College of Pontiffs opened to plebeians / the augurs raised to nine (the Ogulnian law) | 300 BCE | `rm-897`, `rm-898` |
+| the Saturnalia instituted with the temple (tradition, Livy) | 497 BCE | `rm-917` |
+| the cult of Aesculapius arrives on the Tiber Island / also dated (Platner and Ashby give both) | 291 BCE / 292 BCE | `rm-921` |
+| the Capitoline Brutus: the museum's dating / also dated (a review) / donated | c. 400 – 200 BCE / c. 125 – 75 BCE / 1564 | `rm-972` |
 
 ## The middle and late Republic
 
@@ -411,6 +439,103 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Julian calendar: the reform year / in force / the Gregorian reform | 46 BCE / 1 January 45 BCE / 1582 | `rm-368` |
 | the Ides of March | 15 March 44 BCE | `rm-369` |
 | Brutus: born / urban praetor / died | c. 85 BCE (disputed) / 44 BCE / 42 BCE | `rm-370` |
+| the cohort in use (Polybius at Ilipa) | 206 BCE | `rm-643` |
+| the cohortal legion (a modern name): cohorts in use | 206 BCE | `rm-645` |
+| the sacramentum: the tribunes' oath before Cannae (Livy) | 216 BCE | `rm-648` |
+| the auxilia: a levy of allied troops recorded by Livy | 171 BCE | `rm-651` |
+| the ala: the grant at Asculum to the turma Salluitana | 89 BCE | `rm-652` |
+| the gladius: adopted (one modern view) / the oldest finds | c. 216 – 209 BCE / c. 175 BCE | `rm-657` |
+| the pilum: adopted (one reconstruction) / Marius's pin | c. 390 – 360 BCE / 101 BCE | `rm-658` |
+| the aquila the legions' sole standard (Pliny; the year from a modern edition) | 104 BCE | `rm-664` |
+| the marching camp: the lesson from Pyrrhus's camp (Frontinus's claim) | 275 BCE | `rm-666` |
+| circumvallation first attested (Agrigentum) | 262 BCE | `rm-671` |
+| triplex acies: Caesar's phrase | 58 BCE | `rm-673` |
+| Caesar's Rhine bridges: the first / the second | 55 BCE / 53 BCE | `rm-675` |
+| decimation: Livy's first case (tradition) / Crassus revives it | 471 BCE / 71 BCE | `rm-677` |
+| ovations: Marcellus / Antony and Octavian / Octavian after Naulochus | 211 BCE / 40 BCE / 13 November 36 BCE | `rm-680` |
+| the Roman constitution (a modern name): the moment Polybius describes | 216 BCE | `rm-696` |
+| senatus consulta: the Bacchanalian decree | 7 October 186 BCE | `rm-698` |
+| the senatorial order: the ship law | 218 BCE | `rm-699` |
+| the comitia: lawmaking moves from the Comitium to the Forum | 145 BCE | `rm-700` |
+| the comitia tributa: the last two tribes created | 241 BCE (a modern handbook's year; the Periochae print none) | `rm-701` |
+| the ballot laws: Gabinian / Cassian / Papirian / Coelian | 139 BCE / 137 BCE / 131 BCE / 107 BCE | `rm-702` |
+| the Commentariolum Petitionis: the campaign it belongs to, if genuine | 64 BCE | `rm-703` |
+| ambitus: the consular law / ten years' exile added | 67 BCE / 63 BCE | `rm-704` |
+| the suffect consul: the one-day consulship | 31 December 45 BCE | `rm-706` |
+| the praetors: the provincial pair / six a year | 227 BCE / 197 BCE | `rm-707` |
+| the aediles of Ceres (a modern bracket in Pomponius) | 44 BCE | `rm-708` |
+| prorogation routine (one modern view) | 146 BCE | `rm-711` |
+| provocatio: the PROVOCO denarius of Porcius Laeca | 110 – 109 BCE | `rm-717` |
+| the lex Plautia Papiria | 89 BCE | `rm-718` |
+| the praetors' edicts made binding | 67 BCE | `rm-723` |
+| the lex Cornelia de sicariis et veneficis | 81 BCE (one recent study; older handbooks print 82) | `rm-734` |
+| the standing courts: the first / extended / the jury law | 149 BCE / 81 BCE / 70 BCE | `rm-735` |
+| the poena cullei: the first recorded case | 101 BCE | `rm-736` |
+| the proconsulship: the five-year law | 52 BCE | `rm-740` |
+| the portorium abolished in Italy's harbours | 60 BCE | `rm-742` |
+| tributum: citizens exempt / levied again | 167 BCE / 43 BCE | `rm-743` |
+| the aerarium seized | 49 BCE | `rm-745` |
+| the sestertius and denarius first struck in silver | 211 BCE (the coin catalogue; debated) | `rm-747`, `rm-748` |
+| the lex Julia de repetundis | 59 BCE | `rm-750` |
+| Gallia Narbonensis: conquered / the first colony | 121 BCE / 118 BCE | `rm-759` |
+| Lugdunum founded | 43 BCE | `rm-760` |
+| Hispania: two provinces | 197 BCE | `rm-761` |
+| Africa: the province formed | 146 BCE | `rm-762` |
+| Roman Carthage: the colony attempted / planned | 122 BCE / 44 BCE | `rm-763` |
+| the cura annonae: Pompey's grain command | 57 BCE | `rm-767` |
+| Roman Syria annexed | 64 BCE | `rm-768` |
+| Palmyra: the cavalry raid | 41 BCE | `rm-769` |
+| Judaea taken by Rome | 63 BCE | `rm-770` |
+| Herod: made king / reigned | 40 BCE / 37 – 4 BCE (a minority: died 1 BCE) | `rm-771` |
+| the Roman–Parthian Wars (a modern name): Rome's first defeat | 53 BCE | `rm-772` |
+| Bithynia: bequeathed / joined to Pontus | 74 BCE / 64 BCE | `rm-774` |
+| Muziris: the port flourished | c. 100 BCE – 300 CE | `rm-784` |
+| divortium: Carvilius's first divorce (tradition; Gellius's years on Varro's epoch) | 231 BCE / also 235 BCE | `rm-793` |
+| the grammaticus: Crates's first lectures (Suetonius: about the time Ennius died) | 168 BCE | `rm-800` |
+| collegia: senate decree suppressing them / Clodius's law restoring them | 64 BCE / 58 BCE | `rm-813` |
+| the frumentatio: cheap sales / made free / the roll cut | 123 BCE / 58 BCE / 46 BCE | `rm-815` |
+| Archagathus, the first Greek physician at Rome (Pliny after Cassius Hemina; the year 535 from the founding on Varro's epoch) | 219 BCE | `rm-821` |
+| the Tabula Heracleensis's Latin law (Crawford's range) | 80 – 43 BCE | `rm-834` |
+| the macellum: the first market at Rome burned | 210 BCE | `rm-842` |
+| the lex Claudia: dated (Livy's narrative) / also dated (one modern view) | 218 BCE / 219 BCE | `rm-845` |
+| the as: the struck as of the denarius system | 211 BCE | `rm-852` |
+| De agri cultura written (one modern dating) | c. 160 BCE | `rm-860` |
+| the lex Roscia theatralis carried | 67 BCE | `rm-866` |
+| venatio: lions and panthers hunted at Fulvius's games | 186 BCE | `rm-873` |
+| damnatio ad bestias: deserters thrown to the beasts after Carthage fell | 146 BCE | `rm-874` |
+| the naumachia: the first large show | 46 BCE | `rm-875` |
+| the Theatre of Pompey: dedicated / the temple inscribed | 55 BCE / 52 BCE | `rm-880` |
+| Decimus Laberius died (Smith after Jerome) | 43 BCE | `rm-882` |
+| the Temple of Castor and Pollux restored | 117 BCE | `rm-894` |
+| the College of Pontiffs enlarged to fifteen (a dictionary's year) | 81 BCE | `rm-897` |
+| Spurinna's warning to Caesar | 44 BCE | `rm-900` |
+| the Saturnalia reorganised: the public banquet and the cry (Livy) | 217 BCE | `rm-917` |
+| the Lupercalia at which Antony offered Caesar the diadem | 44 BCE | `rm-918` |
+| Magna Mater: arrived / her Palatine temple dedicated (Livy) | 204 BCE / 191 BCE | `rm-922` |
+| Latin literature: the conventional Golden Age (Duff) / Teuffel's span | 70 BCE – 14 CE / 83 BCE – 17 CE | `rm-931` |
+| Old Latin: one modern convention (Clackson and Horrocks) | c. 400 – 150 BCE | `rm-932` |
+| Livius Andronicus: first play (Cicero's date) / the girls' hymn | 240 BCE / 207 BCE | `rm-933` |
+| Ennius: born / died | 239 BCE / 169 BCE | `rm-934` |
+| Plautus: Stichus staged / Pseudolus staged / died | 200 BCE / 191 BCE / 184 BCE | `rm-936` |
+| Terence: plays staged / died | 166 – 160 BCE / 159 BCE | `rm-937` |
+| Gaius Lucilius: born (the editors) / Jerome's year / died (Warmington) | c. 180 BCE / 148 BCE / 103 – 101 BCE | `rm-939` |
+| Fabius Pictor's embassy to Delphi after Cannae | 216 BCE | `rm-940` |
+| the Philippics: the first / the last surviving | 2 September 44 BCE / 21 April 43 BCE | `rm-941` |
+| the letters to Atticus: the first / the last | 68 BCE / 44 BCE | `rm-942` |
+| De officiis written | 44 BCE | `rm-943` |
+| the Rhetorica ad Herennium probably written (Caplan; Calboli) | c. 86 – 82 BCE | `rm-944` |
+| De rerum natura: first mentioned (Cicero to Quintus) | 54 BCE | `rm-945` |
+| Catullus lived | c. 84 – 54 BCE | `rm-946` |
+| Sallust: born / governor of Africa Nova / died (Rolfe) | 86 BCE / 46 BCE / 35 – 34 BCE | `rm-948` |
+| Virgil: born (the Life) / died | 15 October 70 BCE / 19 BCE | `rm-949` |
+| the Aeneid composed (Sellar) | c. 29 – 19 BCE | `rm-950` |
+| the Georgics written (the handbooks) | c. 37 – 30 BCE | `rm-951` |
+| Propertius born (a guess) | c. 50 BCE | `rm-957` |
+| the Tomb of Eurysaces built (the Capitoline Museums) / found | c. 40 – 30 BCE / 1838 | `rm-971` |
+| the Pompeian styles (Mau): the first / the second begins / the fourth / the scheme published | c. 200 – 90 BCE / c. 80 BCE / c. 50 – 79 CE / 1882 | `rm-977` |
+| the Basilica Aemilia: contracted / rebuilt by Paullus / burned | 179 BCE / 55 – 34 BCE / 14 BCE | `rm-984` |
+| Roman aqueducts: the first at Rome (Aqua Appia) / Agrippa's water board / the last at Rome (Aqua Alexandrina) / cut by the Goths | 312 BCE / 11 BCE / 226 CE / 537 CE | `rm-988` |
+| the Pons Fabricius: built / the consuls' inscription (read as a restoration or as an approval) | 62 BCE / 21 BCE | `rm-993` |
 
 ## The Principate
 
@@ -482,7 +607,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Aqua Claudia: begun / dedicated / restored | 38 CE / 1 August 52 CE (Frontinus's day; the year from the moderns) / 71 CE | `rm-436` |
 | Messalina: born / married Claudius / killed | c. 25 CE / c. 39 CE / 48 CE | `rm-437` |
 | Agrippina the Younger: born / married Claudius / Augusta / killed | 6 November 15 CE / 49 CE / 50 CE / March 59 CE | `rm-438` |
-| Britannicus: born / Nero adopted / died | 41 CE (also dated 42) / 50 CE / 55 CE | `rm-439` |
+| Nero: born / reigned / Britannicus died / died | 15 December 37 CE / 13 October 54 – 9 June 68 CE / February 55 CE / 9 June 68 CE | `rm-439` |
 | Burrus: prefect / hailed Nero / died | 51 – 62 CE / 13 October 54 CE (Tacitus's day) / 62 CE | `rm-440` |
 | Anicetus: Agrippina killed / exiled | March 59 CE / 62 CE | `rm-441` |
 | the Boudican revolt | 60 or 61 CE (Tacitus's year 61; Henderson argues 60) | `rm-442`, `rm-443` |
@@ -534,18 +659,302 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Nerva–Antonines / Commodus died | 96 – 192 CE / 31 December 192 CE | `rm-491` |
 | Nerva: born / reigned / adopted Trajan / died | 8 November 30 CE (Longden; Livius: 30 November) / 96 – 98 CE / October 97 CE / January 98 CE | `rm-492` |
 | Plotina: empress / the Epicurean letter / died | 98 – 117 CE / 121 CE / c. 122 CE (one modern account) | `rm-493` |
-| optimus princeps: first used / on coins / in the official name | 100 CE / 103 – 111 CE / 114 CE | `rm-494` |
+| Trajan: born / reigned / Optimus in the official name / died | 18 September 53 CE / 28 January 98 – August 117 CE / 114 CE / August 117 CE (8 or 9 August) | `rm-494` |
 | Trajan's Dacian Wars: first / second / the province / abandoned | 101 – 102 CE / 105 – 106 CE / 106 CE / c. 271 CE | `rm-495` |
 | Decebalus: king by / died | 86 CE / 106 CE | `rm-496` |
 | Trajan's Column: dedicated / Saint Peter set on it | 113 CE / 1588 | `rm-497` |
 | the Forum of Trajan dedicated | January 112 CE | `rm-498`, `rm-499` |
 | Trajan's Market cleared | 1926 – 1934 | `rm-499` |
 | the alimenta: Nerva's plan / Trajan's start / the Baebian tablet / the Veleia tablet | 97 CE / 99 CE / 101 CE / 103 – 114 CE | `rm-500` |
+| Trajan's Parthian campaign: begun / Ctesiphon taken / the revolts | 114 CE / 116 CE / 116 – 117 CE | `rm-501` |
+| Arabia Petraea annexed / the Via Nova Traiana | 106 CE / 111 – 114 CE | `rm-502` |
+| Hadrian: born / reigned / died | 24 January 76 CE (the Historia Augusta's day, as its Loeb editor converts it) / 117 – 138 CE / 10 July 138 CE | `rm-503` |
+| Parthamaspates crowned | 116 CE | `rm-504` |
+| the Panhellenion founded | 131 – 132 CE | `rm-505` |
+| Hadrian's Wall: begun / complete by / garrisons left | c. 122 CE (an inference; one study argues earlier) / 138 CE / c. 407 – 411 CE | `rm-506` |
+| Lambaesis: the legion arrives / Hadrian's review / the legion disbanded and re-formed | c. 125 CE / 1 July 128 CE / 238 – 253 CE | `rm-507` |
+| the Pantheon: Agrippa's temple / rebuilt / made a church | 27 – 25 BCE / 118 – 125 CE (a late-Trajanic start also argued) / 609 CE | `rm-508` |
+| Hadrian's Villa: begun / bought by Italy | 118 CE / 1871 | `rm-509` |
+| Antinous drowned / Antinoöpolis founded | 130 CE / 30 October 130 CE (an emendation of the Chronicon Paschale) | `rm-510` |
+| the Bar Kokhba revolt | 132 – 135 CE (also dated 132 – 136 CE) | `rm-511` |
+| Aelia Capitolina founded | c. 130 CE (Eusebius puts it after the revolt) | `rm-512` |
+| Antoninus Pius: born / reigned / died | 19 September 86 CE / 138 – 161 CE / 7 March 161 CE | `rm-513` |
+| the Antonine Wall: begun / given up / World Heritage | c. 142 CE / c. 158 – 164 CE (debated) / 2008 | `rm-514` |
+| Marcus Aurelius: born / reigned / the revolt of Avidius Cassius / died | 26 April 121 CE / 7 March 161 – 17 March 180 CE / 175 CE / 17 March 180 CE | `rm-515` |
+| Lucius Verus: born / reigned / died | 15 December 130 CE / 161 – 169 CE / 169 CE | `rm-516` |
+| the Parthian war of Lucius Verus: war / Artaxata / Ctesiphon / triumph | 161 – 166 CE / 163 CE / 165 CE (Livius: 164 CE) / 166 CE | `rm-517` |
+| the Antonine Plague: outbreak / reached Rome | c. 165 – 180 CE / 166 CE | `rm-518` |
+| the Marcomannic Wars: usual dating / Italy invaded / renewed | 166 – 180 CE / 170 CE (or 169 CE) / 177 CE | `rm-519` |
+| the Meditations: Book 3 written (a modern inference) / first printed | 171 – 173 CE / 1558 | `rm-520` |
+| the Column of Marcus Aurelius: raised / standing by / Saint Paul set on it | c. 176 CE / 193 CE / 1589 | `rm-521` |
+| Commodus: born / Augustus / reigned alone / died | 31 August 161 CE / 177 CE / 180 – 192 CE / 31 December 192 CE | `rm-522` |
+| Marcia: the plot / executed | 31 December 192 CE / 193 CE | `rm-524` |
+| the Pax Romana: a conventional span / Aelius Aristides' To Rome | 27 BCE – 180 CE / 143 CE (others: 144 CE) | `rm-525` |
+| Herodes Atticus: born / consul / the Sirmium hearing / died | 101 – 103 CE / 143 CE / c. 174 CE (an older view: 171 CE) / c. 179 CE | `rm-526` |
+| Timgad: founded / excavated from | 100 CE / 1881 | `rm-527` |
+| the imperial cult: precincts at Pergamum and Nicomedia / the Lugdunum altar / Smyrna chosen | 29 BCE / 12 BCE / 26 CE | `rm-528` |
+| honestiores in the jurists | c. 200 CE | `rm-529` |
+| procurators salaried | 27 BCE (the Loeb editor's margin date for Dio 53.15) | `rm-531` |
+| Dio Chrysostom: born / exiled / last attested | c. 40 CE (Cohoon's estimate) / c. 82 – 96 CE / c. 111 CE | `rm-533` |
+| Monte Testaccio's dated labels | 140 – 251 CE (Platner–Ashby; Lanciani: 140 – 255 CE) | `rm-534` |
+| the Forma Urbis Romae: carved / first fragments found | 203 – 211 CE / 1562 | `rm-535` |
+| the Year of the Five Emperors / the civil wars ended | 193 CE / 197 CE | `rm-536` |
+| Pertinax: born / reigned / killed | 1 August 126 CE / 193 CE / 28 March 193 CE | `rm-537` |
+| Didius Julianus: born / reigned | 133 CE (Dio; the Historia Augusta implies 137 CE) / 28 March – 1 June 193 CE | `rm-538` |
+| Septimius Severus: born / reigned / died | 11 April 145 or 146 CE / 193 – 211 CE / 4 February 211 CE | `rm-539` |
+| the Battle of Lugdunum | 19 February 197 CE (the day from the Historia Augusta) | `rm-540` |
+| Legio II Parthica: raised / at Apamea | c. 197 CE / 217 – 218 CE | `rm-541` |
+| Julia Domna: empress / mater castrorum / died | 193 – 211 CE / 195 CE / 217 CE | `rm-542` |
+| Eboracum: fortress founded / rebuilt / the court / a colonia by | c. 71 CE / 197 CE / 208 – 211 CE / 237 CE | `rm-543` |
+| Caracalla: born / reigned / died | 4 April 188 CE (from Dio's figures; Livius: 186 CE) / 211 – 217 CE / 8 April 217 CE | `rm-544` |
+| the Antonine Constitution | c. 212 CE (212 – 215 CE argued) | `rm-545` |
+| the Baths of Caracalla: begun / dedicated / aqueducts cut | c. 211 – 212 CE / 216 CE / 537 CE | `rm-546` |
+| Elagabalus: reigned / proclaimed / killed | 218 – 222 CE / 16 May 218 CE / 11 or 12 March 222 CE | `rm-547` |
+| Severus Alexander: born / reigned / the Persian war / died | 208 CE / 222 – 235 CE / 231 – 233 CE / 235 CE | `rm-548` |
+| Julia Mamaea: mater castrorum / mater senatus / killed | 224 CE / 226 CE / 235 CE | `rm-549` |
+| the Crisis of the Third Century (a modern label): the usual span / the Plague of Cyprian | 235 – 284 CE / c. 251 – 266 CE (also c. 249 – 270 CE) | `rm-550` |
+| Maximinus Thrax: reigned / killed | 235 – 238 CE / 238 CE | `rm-551` |
+| Philip the Arab: reigned / the millennial games / died | 244 – 249 CE / 248 CE / 249 CE | `rm-552` |
+| the Sasanian Empire: ruled / Ctesiphon taken | 224 – 651 CE / 226 CE | `rm-553` |
+| Shapur I: co-ruler / reigned | c. 240 CE / c. 241 – 272 CE (Sprengling: 241 – 271 CE) | `rm-554` |
+| Valerian: reigned / captured | 253 – 260 CE / 260 CE (also dated 259 CE) | `rm-555` |
+| the Battle of Abritus | 251 CE | `rm-556` |
+| the antoninianus: introduced / revived | c. 214 – 215 CE / 238 CE | `rm-557` |
+| Aurelian's coinage reform | 274 CE | `rm-558` |
+| the Gallic Empire (a modern label): began / ended | 260 CE / 273 or 274 CE | `rm-559` |
+| Postumus: reigned / died | 260 – 269 CE / 269 CE | `rm-560` |
+| the Palmyrene ascendancy (a modern label) / Palmyra razed | 260 – 272 CE / 273 CE | `rm-561` |
+| Zenobia: ruled / captured | c. 267 – 272 CE / 272 CE | `rm-562` |
+| Aurelian: reigned / killed | 270 – 275 CE / 275 CE | `rm-563` |
+| the Aurelian Walls: begun / restored | 271 CE / 401 – 403 CE | `rm-564` |
+| Probus: born / reigned / killed | 232 CE / 276 – 282 CE / 282 CE | `rm-565` |
+| the Altar of Victory: Augustus's statue in the Curia Julia | 29 BCE (Dio dates it by Augustus's fifth consulship) | `rm-607` |
+| the legionary: service terms fixed / rewards revised | 13 BCE / 5 CE | `rm-646` |
+| the sacramentum: the Upper German legions refuse Galba | 1 January 69 CE | `rm-648` |
+| legionary pay: the mutineers' rate | 14 CE | `rm-649` |
+| military diplomas: the Malpas diploma / the Chesters diploma / the last auxiliary diplomas | 19 January 103 CE / 145 or 146 CE / 203 CE | `rm-650` |
+| the vigiles: founded / still attested | 6 CE / 362 CE | `rm-654` |
+| the standing fleets (Starr's frame) | 31 BCE – 324 CE | `rm-655` |
+| the fleet at Misenum: founded (an assumption) / defected / the rescue voyage | c. 27 – 15 BCE / 69 CE / 79 CE | `rm-656` |
+| the lorica segmentata: the earliest finds / the Corbridge hoard | 9 CE / c. 122 – 138 CE | `rm-660` |
+| the standards returned by Parthia / the temple of Mars Ultor dedicated | 20 BCE / 2 BCE | `rm-663` |
+| the aquila: three lost with Varus / the first recovered | 9 CE / 15 CE | `rm-664` |
+| legionary fortresses: Vetera besieged / rebuilt in stone in Britain | 69 CE / 99 – 108 CE | `rm-667` |
+| Roman military engineering: Corbulo's canal | 47 CE | `rm-674` |
+| the corona civica over Augustus's door | 27 BCE | `rm-679` |
+| the ovation of Aulus Plautius | 47 CE | `rm-680` |
+| Augusta Emerita founded | 25 BCE (the year Dio tells it under) | `rm-682` |
+| canabae: Severus's towns at Apulum and Potaissa / canabenses still at Mainz | c. 197 CE / 255 CE | `rm-683` |
+| adlocutio: Caligula's coin / Galba's speech / Hadrian at Lambaesis | 37 – 38 CE / 10 January 69 CE / 128 CE | `rm-684` |
+| valetudinarium: the Vindolanda sick list / the hospital builders | c. 92 – 97 CE / 97 – 105 CE | `rm-687` |
+| horreum: South Shields rebuilt as a depot | 205 – 207 CE | `rm-688` |
+| the Vindolanda tablets: written / the birthday letter / first found | c. 85 – 130 CE / c. 97 – 105 CE / 1973 | `rm-689` |
+| the Strategemata written (a modern argument) | 84 – 96 CE | `rm-693` |
+| the Roman constitution: Augustus's claim to have handed back the state | 28 – 27 BCE | `rm-696` |
+| the Senate purged | 18 BCE | `rm-697` |
+| senatus consulta: the decree on Piso | 10 December 20 CE | `rm-698` |
+| the senatorial order reshaped | 18 BCE | `rm-699` |
+| the comitia: elections moved to the Senate | 14 CE | `rm-700` |
+| the censorship: the last Republican censors | 22 BCE | `rm-710` |
+| the formulary procedure: the Julian law ending most old actions | 17 BCE | `rm-724` |
+| the Institutes of Gaius written | c. 161 CE (begun under Antoninus Pius, finished under Marcus Aurelius) | `rm-726` |
+| Ulpian: chief adviser / killed | 222 CE / 223 CE (228 CE in a 19th-century dictionary) | `rm-727` |
+| Papinian killed | 212 CE | `rm-728` |
+| appellatio: the senate's grant to Octavian | 30 BCE | `rm-739` |
+| the customs law of Asia copied | 9 July 62 CE | `rm-742` |
+| the Census of Quirinius | 6 CE (Josephus; Matthew's Herod died c. 4 BCE) | `rm-744` |
+| the aerarium: the prefects created / settled under Nero | 28 BCE / 56 CE | `rm-745` |
+| the sestertius: the brass reform | 23 BCE | `rm-747` |
+| vectigalia: Nero's proposed repeal | 58 CE | `rm-749` |
+| the senatorial provinces divided | January 27 BCE | `rm-751` |
+| the Lower Germanic Limes: the first legions / the Alphen timbers felled | c. 19 BCE / winter 40 – 41 CE | `rm-753` |
+| Germania Superior: made a province / the legate's revolt | c. 85 CE / 89 CE | `rm-755` |
+| the Agri Decumates: conquered / given up (a debated modern dating) | 73 – 74 CE / c. 260 CE | `rm-756` |
+| Roman Britain: the invasion / the four provinces | 43 CE / 296 CE | `rm-757` |
+| Londinium: the earliest dated tablet / burned | 8 January 57 CE / 60 CE or 61 CE | `rm-758` |
+| Gallia Narbonensis handed to the people | 22 BCE (Cary's margin year for Dio's consuls) | `rm-759` |
+| Lugdunum: the altar dedicated / the persecution | 12 BCE / 177 CE | `rm-760` |
+| Hispania: the provinces shared / the conquest ended | 27 BCE / 19 BCE | `rm-761` |
+| Africa: given to the senate / enlarged | 27 BCE / 25 BCE | `rm-762` |
+| Leptis Magna made a colony | c. 109 – 110 CE | `rm-764` |
+| Roman Egypt and Roman Alexandria: Roman rule begins | 30 BCE | `rm-765`, `rm-766` |
+| the cura annonae: taken up / the prefect created | 22 BCE / 8 – 14 CE | `rm-767` |
+| Roman Syria divided | c. 198 CE | `rm-768` |
+| Palmyra: the tax law / sacked | 137 CE / 273 CE | `rm-769` |
+| Judaea: a province / again | 6 CE / 44 CE | `rm-770` |
+| the Roman–Parthian Wars: the standards returned / the Arsacids fall | 20 BCE / 224 CE | `rm-772` |
+| the Parthian Empire ends | 224 CE | `rm-773` |
+| Bithynia and Pontus: Pliny's special mission | c. 109 – 111 CE | `rm-774` |
+| Achaea: created / under the emperor | 27 BCE / 15 – 44 CE | `rm-775` |
+| Pannonia: the first war / the revolt | 12 – 10 BCE / 6 – 9 CE | `rm-776` |
+| Roman Dacia: made a province / given up | 106 CE / c. 271 – 275 CE | `rm-777` |
+| Calleva: founded / the street grid / the stone wall | c. 20 – 10 BCE / c. 70 – 80 CE / c. 270 CE | `rm-781` |
+| Tacfarinas's revolt | 17 – 24 CE | `rm-783` |
+| the Seres: the Han envoy sent / the Da Qin envoys (Chinese records) | 97 CE / 166 CE | `rm-785` |
+| the senatus consultum Silanianum passed (usually dated so) | 10 CE | `rm-809` |
+| the prefect of Egypt: office created | 30 BCE | `rm-811` |
+| plebs urbana: Augustus's cash gift to 320,000 (Res Gestae 15) | 5 BCE | `rm-812` |
+| the frumentatio: the roll fixed at about 200,000 | 2 BCE | `rm-815` |
+| Galen: born (a modern date; an older reckoning 131) / died (traditional) / also dated | 129 CE / c. 200 CE / after 210 CE | `rm-822` |
+| the fourteen regions created | 7 BCE | `rm-828` |
+| Marcus Egnatius Rufus: aedile (Dio's placing, per Syme and Stuart Jones) / also dated (Stuart Jones) / executed | 26 BCE / 21 BCE / 19 BCE | `rm-835` |
+| curatores alvei Tiberis: the first standing board | 15 CE | `rm-836` |
+| the Horologium Augusti: the obelisk set up / the meridian found | 10 BCE / 1980 | `rm-841` |
+| Portus begun / Trajan's hexagon built | 42 CE / 100 – 112 CE | `rm-848` |
+| terra sigillata first made at Arezzo | c. 40 – 30 BCE | `rm-850` |
+| glassblowing: invented (the Getty's dating) / mould-blowing | c. 50 BCE / c. 25 BCE | `rm-851` |
+| the Ludus Magnus built (Domitian's reign) / rediscovered | c. 81 – 96 CE / 1937 | `rm-869` |
+| the naumachia: the permanent basin | 2 BCE | `rm-875` |
+| Diocles: first drove / his monument (the inscription's consulships) | 122 CE / 146 CE | `rm-879` |
+| the Theatre of Pompey: restored (Platner's year) | 32 BCE | `rm-880` |
+| pantomime becomes a separate art (Friedländer) | c. 22 BCE | `rm-881` |
+| the Fasti Praenestini set up (one view) / found | c. 10 CE / 1770 | `rm-887` |
+| Seneca's Epistulae Morales written | c. 62 – 65 CE | `rm-890` |
+| the Temple of Castor and Pollux rebuilt | 6 CE | `rm-894` |
+| the pontifex maximus: Augustus elected | 12 BCE | `rm-896` |
+| the Arval Brethren: their inscribed acts run (Scheid's corpus) | 21 BCE – 304 CE | `rm-903` |
+| the Iseum Campense burned in the fire under Titus | 80 CE | `rm-923` |
+| the Mithraic cult: first evidence (a reviewed study) | c. 90 CE | `rm-924` |
+| the Dura-Europos church: house converted (White) / buried under the earth bank / found | c. 240 CE / c. 256 CE / 1932 | `rm-928` |
+| the Decian persecution: the edict / the certificates | 249 CE / 250 CE | `rm-929` |
+| Horace: born / the Secular Hymn / died | 8 December 65 BCE / 17 BCE / 27 November 8 BCE | `rm-952` |
+| Ovid: born / banished / died / also dated (Peck) | 43 BCE / 8 CE / 17 CE / 18 CE | `rm-953` |
+| the Metamorphoses nearly finished at the banishment (Ovid's claim) | 8 CE | `rm-954` |
+| the Tristia written | 9 – 13 CE | `rm-955` |
+| Livy: born / died | 59 BCE / 17 CE | `rm-956` |
+| Propertius still alive (the poem for Apollo's games, per Duff) | 16 BCE | `rm-957` |
+| Cornelius Gallus: the Philae stele / prefect renewed / died / Dio's year | 16 April 29 BCE / 27 BCE / 27 BCE / 26 BCE | `rm-958` |
+| Seneca the Younger: born / exiled / died | c. 4 BCE / 41 – 49 CE / 65 CE | `rm-959` |
+| Musonius Rufus: exiled / returned | 65 CE / 68 CE | `rm-960` |
+| Lucan's Civil War: writing ended with his death | 65 CE | `rm-961` |
+| Martial: born / in Rome / dead by (Ker) | c. 38 – 41 CE / c. 63 – 100 CE / 104 CE | `rm-963` |
+| Juvenal: Book 1 / Satire 15 | c. 100 – 110 CE / c. 127 CE | `rm-964` |
+| the Institutio Oratoria published (Gwynn) | c. 93 – 95 CE | `rm-965` |
+| Tacitus: born / consul / governor of Asia (Livius) | c. 55 CE / 97 CE / 113 CE | `rm-966` |
+| the Lives of the Caesars published (Rolfe) | 120 CE | `rm-967` |
+| the Cancelleria Reliefs carved / also dated (Freyberger) / found | 81 – 96 CE / c. 90 CE / 1937 – 1939 | `rm-974` |
+| the Farnese Hercules: the Greek type / the copy carved / the Farnese dig began / the legs replaced | c. 400 – 300 BCE / c. 200 – 300 CE / 1545 / 1787 | `rm-975` |
+| the House of the Vettii: buried / excavated / also dated / reopened | 79 CE / 1894 – 1895 / 1894 – 1896 / 2023 | `rm-976` |
+| the Maison Carrée: one dating (Livius) / the inscription read / Jefferson's Capitol design | 20 BCE / 1758 / 1785 | `rm-979` |
+| the Composite order codified (Serlio's fourth book) | 1537 | `rm-983` |
+| the Arch of Septimius Severus dedicated | 203 CE | `rm-986` |
+| the Column of Antoninus Pius: shaft quarried / dedicated / base found | 106 CE / c. 161 CE / 1703 | `rm-987` |
+| the Pont du Gard: built (the 1984–90 research) / World Heritage | c. 40 – 80 CE / 1985 | `rm-989` |
+| Frontinus: urban praetor / water commissioner / died / also dated | 70 CE / 97 CE / 103 CE / 104 CE | `rm-990` |
+| the Milliarium Aureum set up (Dio) | 20 BCE | `rm-991` |
+| the Via Domitiana completed | 95 CE | `rm-992` |
+| the fabri tignarii at Ostia: their hall built / the member list | c. 120 CE / 198 CE | `rm-997` |
+| the Barbegal mills built (the aqueduct diverted to them) | c. 120 – 130 CE | `rm-998` |
+| Portus Julius built | 37 BCE | `rm-999` |
+| the Four Books of Architecture: published / the first English edition | 1570 / 1715 – 1720 | `rm-1000` |
 
 ## Late Antiquity
 
 | event | the collection says | source |
 |---|---|---|
+| Diocletian: proclaimed / sole ruler / abdicated / died | 20 November 284 CE / 285 CE / 1 May 305 CE / c. 311 – 313 CE | `rm-566` |
+| the Tetrarchy (a modern label): formed / the abdication / broke down | 1 March 293 CE (Galerius perhaps 21 May) / 1 May 305 CE / 306 – 313 CE | `rm-567` |
+| the Dominate (a modern label): dated from / the Milan panegyric | 284 CE / 291 CE | `rm-568` |
+| the Laterculus Veronensis: contents / the manuscript | c. 314 CE (other dates argued, 297 to 320 CE) / c. 600 – 700 CE | `rm-569` |
+| the dioceses: the earliest list / the Notitia's list | c. 314 CE / c. 395 – 407 CE | `rm-570` |
+| capitatio-iugatio: the edict in Egypt / the indiction epoch | 16 March 297 CE / 312 CE | `rm-571` |
+| the Edict on Maximum Prices | 301 CE (usual dating 20 November – 9 December 301 CE) | `rm-572` |
+| the Great Persecution: began / Galerius's edict / ended | February 303 CE / 30 April 311 CE / 313 CE | `rm-573` |
+| Galerius: Caesar / Augustus / the toleration edict / died | 293 CE (1 March or 21 May) / 1 May 305 CE / 30 April 311 CE / May 311 CE | `rm-574` |
+| Diocletian's Palace: the emperor retired / World Heritage | 305 CE / 1979 | `rm-575` |
+| the Conference of Carnuntum / Licinius raised | November 308 CE / 11 November 308 CE | `rm-576` |
+| Constantine: born / reigned / died | c. 273 CE / 306 – 337 CE / 22 May 337 CE | `rm-577` |
+| the Battle of the Milvian Bridge | 28 October 312 CE | `rm-578` |
+| the labarum: on a coin / described by Eusebius | 327 CE / 337 – 340 CE | `rm-579` |
+| the "Edict of Milan": the meeting / the letter posted | 313 CE / June 313 CE | `rm-580` |
+| Licinius: born / raised / surrendered / executed | c. 265 CE / 11 November 308 CE / 324 CE / 325 CE | `rm-581` |
+| the Battle of Chrysopolis | 18 September 324 CE | `rm-582` |
+| the First Council of Nicaea opened | 20 May 325 CE (Socrates; the creed perhaps 19 June) | `rm-583` |
+| the Nicene Creed: issued / enlarged | 325 CE / 381 CE (by tradition, first attested at Chalcedon in 451) | `rm-584` |
+| "Arianism" (its opponents' label): the dispute began / the Homoian creed / ended in the empire | c. 318 – 321 CE / 359 – 360 CE / 381 CE | `rm-585` |
+| Constantinople: consecrated / dedicated / taken by the Ottomans | 8 November 324 CE / 11 May 330 CE / 29 May 1453 | `rm-586` |
+| the solidus: the Trier issue / the weighing law / the city weighers / a new standard | 310 – 313 CE / 19 July 325 CE / 23 April 363 CE / 1092 | `rm-587` |
+| the magister militum in the eastern Notitia | c. 395 CE (also dated c. 450 CE) | `rm-588` |
+| comitatenses named in a law | 17 June 325 CE | `rm-589` |
+| the magister officiorum: named in a law / gained the arsenals | 320 or 321 CE / 396 CE | `rm-590` |
+| the colonate (a modern name): the oldest law | 332 CE | `rm-591` |
+| the Lateran Basilica: begun / the synod / remodelled | c. 313 CE / 2 October 313 CE / 1650 | `rm-592` |
+| Old St Peter's: the apse rebuilt / demolished | after 337 CE (Gem; the founding is debated) / 1506 – 1615 | `rm-593` |
+| the Arch of Constantine dedicated | 315 CE (316 CE in one older reading) | `rm-594` |
+| Constantine II: born / Caesar / Augustus / killed | c. 316 CE / 1 March 317 CE / 9 September 337 CE / April 340 CE | `rm-595` |
+| Constantius II: born / Augustus / sole ruler / died | 7 August 317 CE / 9 September 337 CE / 353 CE / 361 CE (5 October in Ammianus, 3 November in Livius) | `rm-596` |
+| Julian: born / Caesar / reigned / died | 331 CE / 6 November 355 CE / 360 – 363 CE / 26 June 363 CE | `rm-597` |
+| the School Edict | 17 June 362 CE | `rm-598` |
+| Julian's Persian expedition: set out / Julian died / the peace | 5 March 363 CE / 26 June 363 CE / 363 CE | `rm-599` |
+| Valentinian I: born / proclaimed / named Valens co-ruler / died | 321 CE / 25 February 364 CE / 28 March 364 CE / 17 November 375 CE | `rm-600` |
+| the Tervingi: Constantine's treaty (one reconstruction) / peace with Valens / crossed the Danube | 332 CE / 369 CE / 376 CE | `rm-601` |
+| the Battle of Adrianople | 9 August 378 CE | `rm-602` |
+| Theodosius I: born / proclaimed / died | 347 CE (Livius; the Epitome's and Socrates's ages differ) / 19 January 379 CE (Socrates: 16 January) / 17 January 395 CE | `rm-603` |
+| the Gothic treaty (foederati, a modern category) | 382 CE | `rm-604` |
+| the Edict of Thessalonica (a modern name): dated | 27 February 380 CE | `rm-605` |
+| the "Theodosian decrees" (a modern label): CTh 16.10.10 / 16.10.11 / 16.10.12 | 24 February 391 CE / 16 June 391 CE / 8 November 392 CE | `rm-606` |
+| the Altar of Victory: removed by Gratian / Symmachus's plea / restored under Eugenius | 382 CE / 384 CE / 393 CE (one modern reckoning) | `rm-607` |
+| Ambrose: born / bishop / died | c. 340 CE / 374 CE / 4 April 397 CE | `rm-608` |
+| the Massacre of Thessalonica | 390 CE (391 CE in one review) | `rm-609` |
+| Arcadius: born / Augustus / ruled the East / died | 377 CE / January 383 CE / 395 – 408 CE / 1 May 408 CE | `rm-610` |
+| the Christianisation of the Roman Empire (a modern name): Pliny's report | c. 109 – 111 CE (Livius's dates for the governorship) | `rm-611` |
+| the metropolitan bishop: the Nicaea canons / the Antioch canons / the Chalcedon canons | 325 CE / 341 CE / 451 CE | `rm-612` |
+| the Desert Fathers (a modern label): Scetis founded, by tradition / the Lausiac History | c. 330 CE / 419 – 420 CE | `rm-613` |
+| the Vulgate (the name is later): the Gospels revised / from the Hebrew / declared authentic at Trent | c. 382 – 385 CE / c. 390 – 405 CE / 1546 | `rm-614` |
+| Augustine of Hippo: born / baptised / bishop / died | 13 November 354 CE / Easter 387 CE / c. 395 – 396 CE (395 Livius, c. 396 the Stanford Encyclopedia) / 28 August 430 CE | `rm-615` |
+| the City of God: begun / completed | c. 412 – 413 CE / 426 CE | `rm-616` |
+| Donatism (its opponents' name): began / the synod at Rome / Arles / the Carthage conference | c. 311 CE / 2 October 313 CE / 1 August 314 CE / June 411 CE | `rm-617` |
+| the Council of Chalcedon: met / the Ephesus synod it undid | 8 October – 1 November 451 CE / 449 CE | `rm-618` |
+| the papacy in late antiquity: the Serdica appeals canon / the rival elections of Damasus and Ursinus / the first surviving decretal (Siricius) / Gelasius's two powers | 343 CE / 366 CE / 385 CE / 494 CE | `rm-619` |
+| Leo I, bishop of Rome: consecrated / died | 29 September 440 CE / 10 November 461 CE | `rm-620` |
+| the fall of the Western Roman Empire (a modern label): the provinces lost / Carthage taken / the usual end | 395 – 476 CE (one recent outline) / 439 CE / 476 CE (a convention) | `rm-621` |
+| Stilicho: in power / executed | 395 – 408 CE / 22 August 408 CE | `rm-622` |
+| Alaric I: led the Goths / Pollentia / besieged Rome / died | 395 – 410 CE / 402 CE / 408 – 410 CE / 410 CE | `rm-623` |
+| the Gothic sack of Rome: the Goths entered | 24 August 410 CE (one manuscript of Prosper) | `rm-624` |
+| the crossing of the Rhine / into Spain | 31 December 406 CE (405 CE argued, then conceded) / autumn 409 CE | `rm-625` |
+| the Visigothic Kingdom: settled in Aquitaine / Vouillé / the Islamic invasion | 418 CE (419 CE argued) / 507 CE / 711 CE | `rm-626` |
+| the Vandal Kingdom: the crossing / first treaty / Carthage taken / second treaty | May 429 CE / 435 CE / 19 October 439 CE / 442 CE | `rm-627` |
+| Genseric: reigned / the eastern armada burned / died | 428 – 477 CE / 468 CE / January 477 CE | `rm-628` |
+| Flavius Aetius: first consulship / patrician / third consulship / killed | 432 CE / 434 CE / 446 CE / 21 September 454 CE | `rm-629` |
+| Attila: joint rule / Gaul / Italy / died | c. 434 – 445 CE / 451 CE / 452 CE / 453 CE | `rm-630` |
+| the Battle of the Catalaunian Plains | 451 CE (no day in any source read; the site disputed) | `rm-631` |
+| the Vandal sack of Rome | 455 CE (fourteen days, Prosper) | `rm-632` |
+| Ricimer: led the army / consul / died | 456 – 472 CE / 459 CE / 18 August 472 CE | `rm-633` |
+| Romulus Augustulus: proclaimed / deposed | 31 October 475 CE / 476 CE | `rm-634` |
+| Odoacer: king in Italy / killed | 476 – 493 CE / 15 March 493 CE | `rm-635` |
+| the Ostrogothic Kingdom: began / Theoderic died / the last king fell / the last towns taken | 493 CE / 30 August 526 CE / 552 CE / 562 CE | `rm-636` |
+| the Eastern Roman Empire (a modern name): two courts / Constantinople taken | 395 CE (330 CE in other reckonings) / 1453 | `rm-637` |
+| the Gothic War: began / Ravenna taken / Totila defeated / the settlement law | 535 CE / 540 CE / 552 CE / 554 CE | `rm-638` |
+| the annona militaris: three laws (CTh 7.4.1, 7.4.6, 7.4.30) | 19 October 325 CE / 17 May 360 CE / 23 March 409 CE | `rm-686` |
+| the limitanei: the frontier lands law (CTh 7.15.1) | 29 April 409 CE | `rm-690` |
+| the laeti: first attested / the land law / the levy law | 296 CE or 297 CE / 5 April 399 CE / 30 January 400 CE | `rm-691` |
+| the clibanarii: Nazarius's panegyric / in Constantius II's procession at Rome | 1 March 321 CE / 357 CE | `rm-692` |
+| Vegetius's Epitoma written (a modern bracket) | 383 – 450 CE | `rm-694` |
+| the formulas banned | 342 CE | `rm-724` |
+| Papinian: the notes annulled / the Law of Citations | 321 CE (possibly 324) / 426 CE | `rm-728` |
+| the Digest: commissioned / promulgated / in force / its manuscript taken from Pisa | 15 December 530 CE / 16 December 533 CE / 30 December 533 CE / 1406 | `rm-729` |
+| the Codex Justinianus: commissioned / first edition / second edition / in force | 13 February 528 CE / 7 April 529 CE / 16 November 534 CE / 29 December 534 CE | `rm-730` |
+| mancipatio: the res mancipi abolished | 531 CE | `rm-731` |
+| the poena cullei made the regular penalty | 318 CE or 319 CE | `rm-736` |
+| Roman Britain: the traditional end | 410 CE (409 CE in one recent history) | `rm-757` |
+| Carthage taken by the Vandals | 439 CE | `rm-763` |
+| Leptis Magna taken by the Vandals | 455 CE | `rm-764` |
+| Roman Egypt and Alexandria: the end of Roman rule | 641 CE | `rm-765`, `rm-766` |
+| Calleva abandoned | c. 550 – 650 CE | `rm-781` |
+| tutela mulierum: still in force / likely abolished (one argument) | c. 318 CE / c. 320 – 325 CE | `rm-795` |
+| the grammaticus: the salary law (CTh 13.3.11) | 376 CE | `rm-800` |
+| the Regionary Catalogues compiled / one study's bracket | c. 300 – 400 CE / 334 – 357 CE | `rm-827` |
+| the cursus publicus: the name first attested / first in a law | 310 CE / 315 CE | `rm-858` |
+| gladiators: the last combats reported | 434 CE or 435 CE | `rm-868` |
+| the munus: last recorded | c. 430 CE | `rm-871` |
+| venatio: last recorded | 537 CE | `rm-873` |
+| the Circus of Maxentius built (Maxentius's reign) | c. 306 – 312 CE | `rm-877` |
+| the Baths of Diocletian: ordered / dedicated / made a church | 298 CE / 305 – 306 CE / 1563 – 1566 | `rm-884` |
+| the pontifex maximus: renounced by the emperor / also dated | 376 CE / 375 CE | `rm-896` |
+| the Lupercalia abolished at Rome under Gelasius (Fowler's year) | 494 CE | `rm-918` |
+| Ammianus Marcellinus: born / last attested | c. 330 CE / 391 CE | `rm-969` |
+| Poggio Bracciolini: born / Cicero's speeches found / Lucretius found / died | 1380 / 1415 / 1417 / 1459 | `rm-970` |
+| the Villa Romana del Casale: main phase / later phase / also dated (a review) / excavated | c. 320 – 330 CE / c. 370 – 395 CE / c. 370 – 380 CE / 1950 – 1954 | `rm-978` |
 
 ## Chronology pins
 
@@ -580,19 +989,19 @@ rm-028: 750; 600; 530; 470; 460
 rm-029: 430; 400; 100; 409
 rm-030: 100; 45; 44
 rm-031: 675; 200
-rm-032: 1000; 900; 181
-rm-033: 900; 800; 540; 535
+rm-032: 1000; 900
+rm-033: 900; 800
 rm-034: 900; 200; 530; 520; 2004
-rm-035: 900; 396; 350; 250
-rm-036: 900; 750; 280; 90
+rm-035: 900
+rm-036: 900; 750; 90
 rm-037: 750; 500; 525; 400
 rm-038: 700; 680; 630
 rm-039: 510; 500; 1916
 rm-040: 900; 470; 423
 rm-041: 540; 535; 500; 475; 474
-rm-042: 540; 535; 545; 565; 530
+rm-042: 540; 535
 rm-043: 750; 443; 272
-rm-044: 750; 720; 524; 421; 420; 338
+rm-044: 750; 720
 rm-045: 614; 396; 90; 88
 rm-046: 753; 509; 751; 507; 650; 600
 rm-047: 600; 550; 213; 212
@@ -603,7 +1012,7 @@ rm-052: 753; 751; 700; 600
 rm-053: 753; 296
 rm-054: 500; 400; 700; 1400
 rm-055: 600; 400; 47; 46
-rm-056: 1050; 950; 672; 640
+rm-056: 1050; 950
 rm-057: 753; 47; 248
 rm-058: 753
 rm-060: 753
@@ -643,7 +1052,7 @@ rm-095: 700; 600; 1926
 rm-096: 509
 rm-097: 508
 rm-098: 508; 507
-rm-099: 499; 496; 484
+rm-099: 499; 496
 rm-100: 493; 340; 338
 rm-101: 494; 287; 367
 rm-102: 494
@@ -664,10 +1073,10 @@ rm-116: 444; 367
 rm-117: 443; 434; 351; 22
 rm-118: 447; 421; 409
 rm-119: 396; 264; 340
-rm-120: 406; 396; 403
-rm-121: 396; 391; 390
+rm-120: 406; 396
+rm-121: 396; 391
 rm-122: 406; 403
-rm-123: 390; 387; 386
+rm-123: 390; 387
 rm-124: 390; 387; 386
 rm-125: 390; 387; 386
 rm-126: 390; 387; 386
@@ -679,7 +1088,7 @@ rm-132: 366; 337; 242; 227
 rm-134: 326; 313
 rm-135: 287
 rm-136: 300
-rm-137: 312; 311; 307; 296; 280
+rm-137: 312; 280
 rm-138: 312; 311; 296; 293; 291; 264
 rm-139: 312; 144; 140; 11; 4
 rm-140: 300; 269; 245; 218; 201
@@ -693,9 +1102,9 @@ rm-147: 353; 338; 188; 90
 rm-148: 338; 329; 184; 80
 rm-149: 334; 181
 rm-150: 367; 338; 133; 111
-rm-151: 343; 341; 326; 304; 298; 290
-rm-152: 343; 341; 354
-rm-153: 326; 304; 321
+rm-151: 343; 290
+rm-152: 343; 341
+rm-153: 326; 304
 rm-154: 321
 rm-155: 350; 100; 340
 rm-156: 298; 290
@@ -703,14 +1112,14 @@ rm-157: 295
 rm-158: 396; 310; 264
 rm-159: 308; 299; 268; 264
 rm-160: 284; 283; 232
-rm-161: 225; 224
+rm-161: 225
 rm-162: 225; 222; 218; 191
-rm-163: 706; 282; 281; 272
+rm-163: 706
 rm-164: 319; 272; 280; 275
 rm-165: 280
 rm-166: 279
 rm-167: 279; 280
-rm-168: 275; 268
+rm-168: 275
 rm-169: 272
 rm-171: 173; 90
 rm-172: 209; 204; 111
@@ -721,14 +1130,13 @@ rm-176: 753; 167
 rm-177: 396; 392; 146; 75
 rm-178: 338; 1905
 rm-180: 271; 270; 264
-rm-181: 814; 813; 800; 750; 146
+rm-181: 814; 813
 rm-182: 550; 241; 146
 rm-183: 335; 196
 rm-184: 264; 241; 201
 rm-185: 509; 348; 306; 279
 rm-186: 264; 241
 rm-187: 289; 271; 270; 264
-rm-188: 493; 476; 264
 rm-189: 269; 215; 263
 rm-190: 262
 rm-191: 261; 260
@@ -737,20 +1145,20 @@ rm-193: 260
 rm-194: 256
 rm-195: 256; 255
 rm-196: 267; 256; 255
-rm-197: 250; 241; 249
-rm-198: 247; 244; 241; 237; 229; 228
-rm-199: 241; 264
+rm-197: 250; 241
+rm-198: 247; 241; 237; 229; 228
+rm-199: 241
 rm-200: 241
 rm-201: 241
 rm-202: 227
 rm-203: 241; 237
 rm-204: 237; 238; 227
 rm-205: 237; 229; 228; 221
-rm-206: 229; 227; 221; 209
+rm-206: 229; 227
 rm-207: 226; 218
 rm-208: 219; 212
-rm-209: 218; 201; 219
-rm-210: 247; 237; 195; 183; 181
+rm-209: 218; 201
+rm-210: 247; 183; 181
 rm-211: 218
 rm-212: 280; 217; 202; 46
 rm-213: 218
@@ -761,37 +1169,37 @@ rm-217: 217; 1884
 rm-218: 216
 rm-220: 216
 rm-221: 216; 211
-rm-222: 213; 212; 214
-rm-223: 218; 211; 215
-rm-224: 213; 210; 201
+rm-222: 213; 212
+rm-223: 218; 211
+rm-224: 210; 201
 rm-225: 209
 rm-226: 206; 207
 rm-227: 208; 207
 rm-228: 207
-rm-229: 204; 203
-rm-230: 204; 203; 148
+rm-229: 204
+rm-230: 204; 148
 rm-231: 202
 rm-232: 201
 rm-233: 211; 1965
 rm-234: 149; 146
 rm-235: 146; 122
 rm-236: 217; 220
-rm-237: 229; 228; 219
-rm-238: 214; 205; 215; 212; 211
-rm-239: 221; 179; 215; 200; 197
-rm-240: 200; 197; 198
+rm-237: 229; 219
+rm-238: 214; 205
+rm-239: 221; 179; 215
+rm-240: 200; 197
 rm-241: 197
-rm-242: 198; 197; 196
+rm-242: 198; 197
 rm-243: 196; 194
-rm-244: 223; 187; 217; 212; 205; 192
-rm-245: 192; 188; 191
+rm-244: 223; 187; 192
+rm-245: 192; 188
 rm-246: 191
 rm-247: 190; 189
 rm-248: 188
 rm-249: 171; 168
 rm-250: 179; 168
 rm-251: 168
-rm-252: 182; 168; 167; 164; 160
+rm-252: 182; 168; 167; 160
 rm-253: 167; 158
 rm-254: 168
 rm-255: 146
@@ -799,13 +1207,13 @@ rm-256: 146
 rm-257: 148; 149
 rm-258: 129; 126; 123; 116
 rm-259: 133; 138; 132
-rm-260: 133; 132; 130; 129; 126
+rm-260: 133; 132; 129
 rm-261: 218; 197; 133; 29; 19
-rm-262: 181; 179; 153; 151; 23
-rm-263: 155; 139; 150
+rm-262: 181; 151
+rm-263: 155; 139
 rm-264: 146; 138
-rm-265: 143; 133; 137; 134
-rm-266: 147; 146; 133; 129
+rm-265: 143; 133
+rm-266: 147; 146; 129
 rm-267: 227; 123
 rm-268: 493; 216
 rm-269: 171; 167; 123; 122
@@ -828,8 +1236,8 @@ rm-288: 149; 123; 122; 81; 70
 rm-289: 121; 100; 63; 49
 rm-290: 121
 rm-291: 133; 123; 56
-rm-292: 112; 105; 104
-rm-293: 134; 118; 112; 104
+rm-292: 112; 105
+rm-293: 134; 118; 104
 rm-294: 157; 119; 107; 86
 rm-295: 107
 rm-297: 120; 113; 101
@@ -838,14 +1246,14 @@ rm-299: 102
 rm-300: 101
 rm-301: 104; 100; 86
 rm-302: 103; 100
-rm-303: 104; 100; 99
+rm-303: 104; 100
 rm-304: 91
-rm-305: 91; 88; 89
+rm-305: 91; 88
 rm-306: 125; 122; 95; 91
 rm-307: 90
 rm-308: 90; 89; 84; 70
-rm-309: 138; 78; 107; 88; 82; 79
-rm-310: 89; 85; 88; 86
+rm-309: 138; 78; 88; 82; 79
+rm-310: 89; 85
 rm-311: 135; 132; 120; 63
 rm-312: 88
 rm-313: 88
@@ -859,16 +1267,16 @@ rm-320: 81; 80; 70
 rm-321: 133; 49; 27
 rm-322: 78; 77
 rm-323: 126; 123; 83; 72; 73
-rm-324: 82; 72; 77; 76; 75
+rm-324: 82; 72
 rm-325: 106; 70; 55; 52; 48
 rm-326: 70; 55; 53
 rm-327: 73; 71
-rm-328: 73; 71; 72
+rm-328: 73; 71
 rm-329: 70
 rm-330: 75; 70
 rm-331: 102; 74; 67
 rm-332: 67
-rm-333: 74; 63; 73; 66
+rm-333: 74; 63
 rm-334: 74; 66; 63
 rm-335: 66; 62; 64; 63; 59
 rm-336: 106; 63; 43
@@ -885,17 +1293,17 @@ rm-346: 62; 58; 52
 rm-347: 58; 57
 rm-348: 133; 58; 52
 rm-349: 56; 55
-rm-350: 58; 51; 50
+rm-350: 58; 51
 rm-351: 58; 52; 46
 rm-352: 52; 46
 rm-353: 52; 1991; 1997
 rm-354: 55; 54
-rm-355: 55; 54; 53
+rm-355: 54; 53
 rm-356: 53; 20
 rm-357: 57; 52; 48
 rm-358: 52
 rm-359: 49
-rm-360: 49; 45; 48; 46
+rm-360: 49; 45
 rm-361: 48
 rm-362: 48
 rm-363: 48
@@ -908,7 +1316,7 @@ rm-369: 44
 rm-370: 85; 44; 42
 rm-371: 63; 27; 14
 rm-372: 45; 44
-rm-373: 44; 43; 14; 21; 19
+rm-373: 44; 43; 21
 rm-374: 27; 43; 37; 36; 33; 32
 rm-375: 27; 43
 rm-376: 7; 43
@@ -917,8 +1325,8 @@ rm-378: 41; 40
 rm-379: 40
 rm-380: 43; 39; 35
 rm-381: 36
-rm-382: 64; 63; 33; 21; 12
-rm-383: 83; 44; 43; 30
+rm-382: 64; 63; 33; 12
+rm-383: 83; 44; 30
 rm-384: 69; 51; 30
 rm-385: 34; 32
 rm-386: 32
@@ -946,10 +1354,10 @@ rm-407: 18; 9
 rm-408: 39; 2; 14
 rm-409: 7; 2; 6
 rm-410: 5; 2; 2; 4
-rm-411: 58; 38; 29; 42
+rm-411: 58; 38; 29
 rm-412: 12; 4; 7; 14
 rm-413: 38; 12; 9
-rm-414: 9; 15
+rm-414: 9
 rm-415: 14
 rm-416: 27; 68; 31
 rm-417: 42; 14; 37
@@ -967,19 +1375,19 @@ rm-428: 37; 41
 rm-429: 14; 41
 rm-430: 10; 41; 54
 rm-431: 41; 54
-rm-432: 10; 43; 43; 49; 61
+rm-432: 10; 61
 rm-433: 43; 51; 51
 rm-434: 52; 55; 62
 rm-435: 48; 1528
 rm-436: 38; 52; 71
 rm-437: 25; 39; 48
-rm-438: 15; 49; 50; 59
-rm-439: 41; 42; 50; 55
+rm-438: 15; 49; 59
+rm-439: 37; 54; 68; 55
 rm-440: 51; 62; 54; 62
 rm-441: 59; 62
 rm-442: 60; 61
 rm-443: 60; 61
-rm-444: 47; 55; 58; 67
+rm-444: 47; 55; 67
 rm-445: 62; 63; 66
 rm-446: 64
 rm-447: 64; 68; 104
@@ -1003,8 +1411,7 @@ rm-474: 81; 71; 1822
 rm-475: 70; 80; 523
 rm-476: 80
 rm-477: 79; 79
-rm-478: 80; 62; 79; 1748
-rm-479: 79; 1709; 1738; 1752
+rm-478: 80; 79
 rm-480: 23; 24; 77; 79
 rm-461: 69; 69
 rm-462: 69
@@ -1018,7 +1425,7 @@ rm-469: 70; 70
 rm-470: 520; 516; 20; 19; 70
 rm-481: 51; 81; 96; 96
 rm-482: 96
-rm-483: 85; 89; 88
+rm-483: 85; 89
 rm-484: 40; 77; 84; 78; 85; 93
 rm-485: 83; 84
 rm-486: 83; 87; 86; 87
@@ -1029,11 +1436,360 @@ rm-490: 69; 96; 96
 rm-491: 96; 192; 192
 rm-492: 30; 96; 98; 97; 98
 rm-493: 98; 117; 121; 122
-rm-494: 100; 103; 111; 114
-rm-495: 101; 102; 105; 106; 106; 271
+rm-494: 53; 98; 117; 114
+rm-495: 101; 106; 106
 rm-496: 86; 106
 rm-497: 113; 1588
 rm-498: 112
 rm-499: 112; 1926; 1934
 rm-500: 97; 99; 101; 103; 114
+rm-501: 114; 117
+rm-502: 106; 111; 114
+rm-503: 76; 117; 138
+rm-504: 116
+rm-505: 131; 132
+rm-506: 122; 138; 407; 411
+rm-507: 125; 128; 238; 253
+rm-508: 27; 25; 118; 125; 609
+rm-509: 118; 1871
+rm-510: 130
+rm-511: 132; 135
+rm-512: 130
+rm-513: 86; 138; 161
+rm-514: 142; 158; 164; 2008
+rm-515: 121; 161; 180; 175
+rm-516: 130; 161; 169
+rm-517: 161; 166
+rm-518: 165; 180; 166
+rm-519: 166; 180
+rm-520: 171; 173; 1558
+rm-521: 176; 193; 1589
+rm-522: 161; 180; 192
+rm-524: 192; 193
+rm-525: 27; 180; 143
+rm-526: 101; 103; 143; 174; 179
+rm-527: 100
+rm-528: 29; 12; 26
+rm-529: 200
+rm-531: 27
+rm-533: 40; 82; 96
+rm-534: 140; 251; 255
+rm-535: 203; 211; 1562
+rm-536: 193; 197
+rm-537: 126; 193
+rm-538: 133; 193
+rm-539: 145; 146; 193; 211
+rm-540: 197
+rm-541: 197; 217; 218
+rm-542: 193; 211; 195; 217
+rm-543: 71; 197; 208; 211; 237
+rm-544: 188; 211; 217
+rm-545: 212
+rm-546: 211; 212; 216; 537
+rm-547: 218; 222
+rm-548: 208; 222; 235; 231; 233
+rm-549: 224; 226; 235
+rm-550: 235; 284; 251; 266
+rm-551: 235; 238
+rm-552: 244; 248; 249
+rm-553: 224; 651; 226
+rm-554: 241; 272
+rm-555: 253; 260; 259
+rm-556: 251
+rm-557: 214; 215; 238
+rm-558: 274
+rm-559: 260; 273; 274
+rm-560: 260; 269
+rm-561: 260; 272; 273
+rm-562: 267; 272
+rm-563: 270; 275
+rm-564: 271; 401; 403
+rm-565: 232; 276; 282
+rm-566: 284; 285; 305; 311; 313
+rm-567: 293; 305; 306; 313
+rm-568: 284; 291
+rm-569: 314; 600; 700
+rm-570: 314; 395; 407
+rm-571: 297; 312
+rm-572: 301
+rm-573: 303; 311; 313
+rm-574: 305; 311
+rm-575: 305; 1979
+rm-576: 308
+rm-577: 273; 306; 337
+rm-578: 312
+rm-579: 327; 337; 340
+rm-580: 313
+rm-581: 265; 308; 324; 325
+rm-582: 324
+rm-583: 325
+rm-584: 325; 381
+rm-585: 318; 321; 359; 360; 381
+rm-586: 330
+rm-587: 310; 313; 325; 363; 1092
+rm-588: 395; 450
+rm-589: 325
+rm-590: 320; 321; 396
+rm-591: 332
+rm-592: 313; 1650
+rm-593: 337; 1506; 1615
+rm-594: 315
+rm-595: 316; 317; 337; 340
+rm-596: 317; 337; 353; 361
+rm-597: 331; 355; 360; 363
+rm-598: 362
+rm-599: 363
+rm-600: 321; 364; 375
+rm-601: 332; 369; 376
+rm-602: 378
+rm-603: 347; 379; 395
+rm-604: 382
+rm-605: 380
+rm-606: 391; 392
+rm-607: 29; 382; 384; 393
+rm-608: 340; 374; 397
+rm-609: 390; 391
+rm-610: 377; 383; 395; 408
+rm-611: 109; 111
+rm-612: 325; 341; 451
+rm-613: 330; 419; 420
+rm-614: 382; 385; 390; 405; 1546
+rm-615: 354; 387; 395; 430
+rm-616: 412; 413; 426
+rm-617: 311; 313; 314; 411
+rm-618: 451; 449
+rm-619: 343; 366; 385; 494
+rm-620: 440; 461
+rm-621: 395; 476; 439
+rm-622: 395; 408
+rm-623: 395; 410
+rm-624: 410
+rm-625: 406; 405; 409
+rm-626: 418; 507; 711
+rm-627: 429; 435; 439; 442
+rm-628: 428; 477; 468
+rm-629: 434; 454
+rm-630: 434; 445; 451; 453
+rm-631: 451
+rm-632: 455
+rm-633: 456; 472
+rm-634: 475; 476
+rm-635: 476; 493
+rm-636: 493; 526; 552; 562
+rm-637: 395; 1453
+rm-638: 535; 554
+rm-643: 206
+rm-645: 206
+rm-646: 13; 5
+rm-648: 216; 69
+rm-649: 14
+rm-650: 103; 145; 146; 203
+rm-651: 171
+rm-652: 89
+rm-654: 6; 362
+rm-655: 31; 324
+rm-656: 27; 15; 69; 79
+rm-657: 216; 209; 175
+rm-658: 390; 360; 101
+rm-660: 9; 122; 138
+rm-663: 20; 2
+rm-664: 104; 9; 15
+rm-666: 275
+rm-667: 69; 99; 108
+rm-671: 262
+rm-673: 58
+rm-674: 47
+rm-675: 55; 53
+rm-677: 471; 71
+rm-679: 27
+rm-680: 211; 40; 36; 47
+rm-682: 25
+rm-683: 197; 255
+rm-684: 37; 38; 69; 128
+rm-686: 325; 360; 409
+rm-687: 92; 97; 105
+rm-688: 205; 207
+rm-689: 85; 130; 97; 105; 1973
+rm-690: 409
+rm-691: 296; 297; 399; 400
+rm-692: 321; 357
+rm-693: 84; 96
+rm-694: 383; 450
+rm-696: 216; 28; 27
+rm-697: 18
+rm-698: 186; 20
+rm-699: 218; 18
+rm-700: 145; 14
+rm-701: 447; 241
+rm-702: 139; 107
+rm-703: 64
+rm-704: 432; 67; 63
+rm-706: 45
+rm-707: 366; 227; 197
+rm-708: 494; 366; 44
+rm-709: 447; 421
+rm-710: 443; 351; 22
+rm-711: 326; 146
+rm-717: 509; 300; 110; 109
+rm-718: 89
+rm-723: 67
+rm-724: 17; 342
+rm-726: 161; 1816
+rm-727: 222; 223; 228
+rm-728: 212
+rm-729: 530; 533; 1406
+rm-730: 528; 529; 534
+rm-731: 451; 450; 531
+rm-734: 81
+rm-735: 149; 81; 70
+rm-736: 101; 318; 319
+rm-739: 30
+rm-740: 326; 52
+rm-742: 60; 62
+rm-743: 167; 43
+rm-744: 6
+rm-745: 357; 49; 28; 56
+rm-747: 211; 23
+rm-748: 211; 269
+rm-749: 58
+rm-750: 59
+rm-751: 27
+rm-753: 19; 40; 41; 2021
+rm-755: 85; 89; 2005
+rm-756: 73; 74; 260
+rm-757: 43; 296; 410
+rm-758: 60
+rm-759: 121; 118; 22
+rm-760: 43
+rm-761: 197; 27; 19
+rm-762: 146; 27; 25
+rm-765: 30; 641
+rm-767: 57; 22; 8; 14
+rm-768: 64; 198
+rm-770: 63; 6; 44
+rm-771: 40; 37; 4
+rm-773: 247; 224
+rm-774: 74; 64; 109; 111
+rm-775: 27; 15; 44
+rm-776: 12; 10; 6; 9
+rm-777: 106; 271; 275
+rm-781: 20; 10
+rm-783: 17; 24
+rm-784: 100; 300
+rm-785: 97; 166
+rm-793: 231; 235
+rm-795: 451; 450; 318; 320; 325
+rm-800: 168; 376
+rm-809: 10
+rm-811: 30
+rm-812: 5
+rm-813: 64; 58
+rm-815: 123; 58; 46; 2
+rm-821: 219
+rm-822: 129; 200; 210
+rm-827: 300; 400; 334; 357
+rm-828: 7
+rm-834: 80; 43; 1732
+rm-835: 26; 21; 19
+rm-836: 15
+rm-841: 10; 1980
+rm-842: 210
+rm-845: 218; 219
+rm-847: 620
+rm-848: 42; 100; 112
+rm-850: 40; 30
+rm-851: 50; 25
+rm-852: 280; 276; 211
+rm-853: 310
+rm-858: 310; 315
+rm-860: 160
+rm-866: 67
+rm-867: 491; 280
+rm-868: 264; 434; 435
+rm-869: 81; 96; 1937
+rm-871: 264; 430
+rm-873: 252; 186; 537
+rm-874: 146
+rm-875: 46; 2
+rm-877: 306; 312
+rm-879: 122; 146
+rm-880: 55; 52; 32
+rm-881: 22
+rm-882: 43
+rm-884: 298; 305; 306; 1563; 1566
+rm-887: 10; 1770
+rm-890: 62; 65
+rm-894: 499; 484; 117; 6
+rm-895: 367
+rm-896: 254; 12; 376; 375
+rm-897: 300; 81
+rm-898: 300
+rm-900: 44
+rm-903: 21; 304
+rm-907: 509
+rm-917: 497; 217
+rm-918: 44; 494
+rm-921: 291; 292
+rm-922: 204; 191
+rm-923: 80
+rm-924: 90
+rm-928: 240; 256; 1932
+rm-929: 249; 250
+rm-931: 70; 14; 83; 17
+rm-932: 400; 150
+rm-933: 240; 207
+rm-934: 239; 169
+rm-936: 200; 191; 184
+rm-937: 166; 160; 159
+rm-939: 180; 148; 103; 101
+rm-940: 216
+rm-941: 44; 43
+rm-942: 68; 44; 1345
+rm-943: 44
+rm-944: 86; 82
+rm-945: 54; 1417
+rm-946: 84; 54
+rm-948: 86; 46; 35; 34
+rm-949: 70; 19
+rm-950: 29; 19
+rm-951: 37; 30
+rm-952: 65; 17; 8
+rm-953: 43; 8; 17; 18
+rm-954: 8
+rm-955: 9; 13
+rm-956: 59; 17
+rm-957: 50; 16
+rm-958: 29; 27; 26
+rm-959: 4; 41; 49; 65
+rm-960: 65; 68
+rm-961: 65
+rm-963: 38; 41; 63; 100; 104
+rm-964: 100; 110; 127
+rm-965: 93; 95
+rm-966: 55; 97; 113
+rm-967: 120
+rm-969: 330; 391
+rm-970: 1380; 1417; 1459
+rm-971: 40; 30; 1838
+rm-972: 400; 200; 125; 75; 1564
+rm-974: 81; 96; 90; 1937; 1939
+rm-975: 400; 300; 200; 1545; 1787
+rm-976: 79; 1894; 1895; 1896; 2023
+rm-977: 200; 90; 80; 50; 79; 1882
+rm-978: 320; 330; 370; 395; 380; 1950; 1954
+rm-979: 20; 1758; 1785
+rm-983: 1537
+rm-984: 179; 55; 34; 14
+rm-986: 203
+rm-987: 106; 161; 1703
+rm-988: 312; 11; 226; 537
+rm-989: 40; 80; 1985
+rm-990: 70; 97; 103; 104
+rm-991: 20
+rm-992: 95
+rm-993: 62; 21
+rm-997: 120; 198
+rm-998: 120; 130
+rm-999: 37
+rm-1000: 1570; 1715; 1720
 ```

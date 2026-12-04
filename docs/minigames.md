@@ -31,6 +31,9 @@ The five bullets below are as they stood in CLAUDE.md, verbatim.
   also the only one that asks WHEN rather than what, so a term that does not happen at a time — `human
   evolution`, `Tiber`, `Ice age` — is kept out of it and out of nothing else. See "SOME TERMS DO NOT
   HAPPEN AT A TIME" above.
+  **An admin sets that flag from the game itself** (Oct 2026, on request): each row carries Remove / Restore
+  (`chronoAdminBtn`), writing the same `undatable` delta as the editor's "no single date" box; today's rows
+  stay put, struck through, and the day's five are redrawn from the smaller pool on the next visit.
   **Its DRAG was rewritten in Aug 2026, on a report that it felt unpleasant** (`setupChronoDrag`). The old
   one called `insertBefore` on every `pointermove` and did nothing else, so the row being dragged never
   went anywhere under the finger — it was re-inserted at the new index and appeared there — and every other
@@ -282,6 +285,20 @@ The five bullets below are as they stood in CLAUDE.md, verbatim.
     over 13 squares a side, 730 distinct grids, and no unclued run or unnumbered entry anywhere.** A
     generator can be flawless on the day it is written and degenerate on a date nobody tried, which is what
     a one-day browser test cannot see.
+- **WHAT LANGUAGE? IS DORMANT (2026-11-15, on request: "Make the following minigames completely dormant: What language?").** Multiple
+  Choice's recipe: out of `DAILY_GAMES` (the sweep needs nine again), no home tile, not in `valid`, in `DORMANT_GAMES` (so `#whatlang`
+  lands on home). `PAGES.whatlang`, its dealer, the lazy pool `whatlang.js` (and CI's `build-whatlang.js --verify`), name, icon and
+  meta stay; `test-whatlang.js` asserts the dormancy and keeps the game's own checks behind `WL_DORMANT`. To revive: the same four
+  steps as the Picture round below, plus flipping that flag.
+- **MULTIPLE CHOICE IS DORMANT (2026-10-31, on request: "Make the multiple choice minigame dormant").** The Picture round's
+  recipe: out of `DAILY_GAMES` (the sweep needs nine), no home tile, not in `valid`, in `DORMANT_GAMES` (so `#challenge` lands on
+  home). `PAGES.challenge`, its dealer, name, icon and meta stay, and `test-minigames.js`'s Node sweep still deals it; §3b asserts
+  the dormancy, and the browser checks that played it (the `[seed]` row, `test-review-decks.js` §10 behind `MC_DORMANT`) are
+  parked. To revive: the same four steps as the Picture round below, plus those two.
+- **PICTURE ROUND IS DORMANT (2026-10-30, on request).** Out of `DAILY_GAMES` (the sweep needs nine), no home tile,
+  not in `valid`, and `DORMANT_GAMES` in `app.js` sends `#picture` home in `route` and the hashchange reader. Its page,
+  pool, name, icon and meta stay; `test-minigames.js` §4 asserts the dormancy and keeps the game's own checks behind
+  `PICTURE_DORMANT`. To revive: put it back in `DAILY_GAMES` and `valid`, re-add its tile, empty `DORMANT_GAMES`, flip the flag.
 - **PICTURE ROUND — the eighth daily game** (`PAGES.picture` at `#picture`; 2026-08-09, on request). Five
   pictures, four options each, drawn **from the ARTEFACTS and from nothing else** since Sep 2026.
   · **IT WAS EVERY ILLUSTRATION FOLIO HOLDS UNTIL THEN** — a card's `image`, a glossary term's
@@ -381,6 +398,10 @@ The five bullets below are as they stood in CLAUDE.md, verbatim.
   **that one gives five different years and asks for their ORDER, this one gives five things from ONE year
   and asks what the year was.** Ordering needs no absolute knowledge at all — a Timeline puzzle is solvable
   knowing only which came first — and this cannot be solved without it.
+  · **FIVE ROUNDS SINCE NOV 2026, on request** ("like the other minigames"): `dailyWhatYear` returns five
+    puzzles, five different years, round r of day d being step 5d + r of the year ring (`wyRotation`'s
+    half-cycle floor holds over the flattened rounds); a round's outcome is kept by `setGameProgress`, so a
+    run left half way resumes; the score is years found of five, and five of five is the perfect run.
   · **IT LEFT THE CARDS IN AUG 2026, on request** (`wyPool`, `whatyear.js` — the reasoning is in that file's
     map entry). It was built on `chronoPool` and the cards were the wrong material twice over: a card names
     a TERM where this wants an EVENT, and the game needs five things sharing one exact year, which a corpus
@@ -423,6 +444,11 @@ The five bullets below are as they stood in CLAUDE.md, verbatim.
     a year comes round about that often. The five events are drawn separately from however many that year
     has, so a repeat is at least a different puzzle — which is why a year already carrying five is still
     worth a sixth and a seventh — and the cycle lengthens with every year added to `whatyear.js`.
+  · **FIVE STATES, ONE-YEAR RAIL, 37 YEARS (Dec 2026, on request)**: every entry of `whatyear.js` lists the
+    states it names in `s`, and a round's five are the first five of the shuffled year whose lists share no
+    name (`wyDisjoint`; a year without such a five is not dealt, and `test-difficulty.js` fails on one); the rail
+    steps one year at a time in every round (`wyStep` returns 1 unless `WY_ANY_STEP`); a clue may run to about
+    thirty words, and the list's gap is 16px. The pool grew from 15 years to 37 (276 events).
   · `score` is the guesses left when it landed (3/2/1, `total` 3 — Common Thread's precedent for a total
     that is not 5); `won`, and the gold tile, is first go.
 
@@ -916,7 +942,7 @@ form.
   create completely unique, simple history-based crossword puzzles"). A card question is a CLOZE written
   round a blank, 20–34 words by house rule and carrying markup — a paragraph where a grid wants a phrase
   — the pool was whatever the deck happened to hold, and a reader who had studied the card had already
-  seen the clue. `crossword.js` is the game's own bank of 334 answers of 4–11 letters with a short clue
+  seen the clue. `crossword.js` is the game's own bank of 1237 answers of 4–11 letters with a short clue
   each, on `whatyear.js`'s model and under the rules in its header. **Measured over 730 days: no blank
   day, all nine entries every day, and 730 DISTINCT grids** where the card pool had collapsed to 60.
   `check-style.js` reads the file (rule 4 only — a four-word clue has no business carrying a card's
@@ -948,6 +974,29 @@ The reveal opened THE LEARN PANEL (Phase 4c; `atlas-windows.js` `revealPanel`) w
 
 **The pick and the flat colour (Oct 2026, the owner's phone: "clicking countries does not light them up as it should"; "historical states are displayed in varying colours").** *Causes:* the pick was a blue wash (alpha 0.30) with an outline on a country round only; on an area round `atlas.js` `put` replaced the state's own fill by the pick's colour (no outline, no glow — `atlas-embed.js`'s past-year branch had no mask pass), which among states in the history's own golden-angle hues read as one more hue, not a selection; a place round showed a thin blue cross. An area round drew the year's states in `entColourAt`'s hues, a clue the borders already give. *Now:* the pick is the card windows' own selection — `TINT_SEL` gold, alpha 0.24, outline and glow — on a country AND on a state of the year (highlights carry `exact: true`: a past year's tint takes the highlight's own alpha as a 4th number, so it is the same translucent blend over land as a modern country's; the outline comes from a mask pass of the year's states, `E.setMask` — those states white at full alpha, every other state, the borders and the peoples black); `win.flash()` draws one fast frame (the fill, at once) and the full frame with the outline and glow follows within 140 ms; an area round is `layers.flat` (`E.setFlat`: every state in `palette.land`, the history border in `palette.border` at a modern border's width — the Atlas page's own year map is unchanged); where there is no region to light (a place round, a tap on no state of the year, an area round on the still renderer, which has no states) the pick is the same gold marker; the still renderer outlines a highlight that says `exact`. The peoples' stipple is unchanged (a presence, not a state). Re-run: `test-findit-pick.js` (pixels at 390 × 844 touch and 1280 × 800), `test-window-fallbacks.js` section d (Canvas 2D), `test-findit-learn.js`, `test-atlas-embed.js`.
 
+## Find it: a sea or an ocean is scored on its outline (2026-10-31, on a report)
+
+A place round was scored by the distance to ONE point (150 km), which is right for a town and wrong for water: the
+Atlantic's locator point is 0°, 30° W, and a tap in the middle of the North Atlantic was "4,045 km away". A point round
+whose name is a Natural Earth marine polygon's (36 of them: the oceans, seas, gulfs, straits and bays the cards ask
+for) is now scored on that outline — inside it, or within `FI2_WATER_SLACK_KM` (50 km) of its edge, is found, and a miss
+reports the distance to the nearest edge (`fi2WaterRings`, `fi2EdgeKm` in `atlas-windows.js`). The outlines are
+`atlas/data/findit-waters.js`, generated by `.claude/atlas-build/build-findit-waters.js --install` (lazy, bundle
+`atlas2findit`, ~110 KB); a sea's IHO subdivisions are joined to it (the Aegean into the Mediterranean — `PARTS`), an
+ocean's marginal seas are not (the Caribbean is its own round). A lake keeps the point rule. Re-run the builder after
+adding a water locator card, then `build-credits.js --install`. On a phone Find it's board is full-bleed, as How far?'s
+is, with its zoom stack at the foot.
+
+## Find it: an area round needs a face on the board (2026-11-15, on a report)
+
+The report: "it asked me to find East Slavs and Clovis Culture. But that one has no borders or area displayed on the map … places without
+borders, areas, dots, icons etc. on the map should not be in the Find It minigame." *Cause:* the board draws an area round only as its
+polity's face in the round's year (`targetIds` → `pol:<slug>`); the 14 area stacks with no entry in `findit-areas.js` (a people's or a
+culture's authored extent — East Slavs, Clovis culture) had no face, so the reader hunted over blank land and was scored on an invisible
+ring. *Fix:* `fi2Pools` deals an area only when `datedAreas` gives it slugs; every one of the 103 dated areas resolves to a polity of
+`polity-index.js` mapped in its year (checked when the rule was written). This changes the deal on dates that drew one of the 14.
+Point rounds (a city on today's map) are unchanged: the countries' borders are the board there.
+
 ## True or False: an admin edits or removes a statement from inside the game (2026-10-29, on request)
 
 > "As an admin, allow me to edit and remove True or False minigame questions."
@@ -958,3 +1007,116 @@ under each row of the results. Both doors write through the same functions — `
 `tfToggleRemoved` beside `truefalsePool` in `app.js` — into `ADMIN_EDITS.truefalse`, keyed by the statement's shipped
 English `q` (null = removed), so an edit travels through `content_overrides` like every other. The game keeps each pick's
 shipped key (`truefalseKeyed`), so a saved edit rewrites the round in place; a removal takes effect from the next draw.
+
+## How far? — the distance game (2026-10-30, on request)
+
+The request: "the user is shown an atlas window where a line is straightly drawn between 2 random locations on the atlas. The user must guess how far the distance is between these 2 points in a straight line. If the user is within a 10% margin of the correct answer, they win. If it is outside of that margin, they lose the round." Five rounds.
+
+- **Route and wiring**: `PAGES.howfar` (key `howfar`) in `app.js`, wired in all six places (`PAGES`, `valid`, `PAGE_META`, `DAILY_GAMES`, `GAME_NAMES` + `GAME_SET_WORD`, the tile in `PAGES.home`). The game itself is `howFar` in `atlas/atlas-windows.js`, beside Find it, on the same headless hub (`AtlasEmbed.view`); the places come from the lazy bundle `atlas2gaz` (`atlas/data/gazetteer.js`, the file the Atlas page already loads). It is the TENTH daily game, so the Clean Sweep badge and the daily chest now ask for ten, the home grid's desktop 3 × 3 gains a fourth row of one tile, and the sweep miniature is two rows of five.
+- **"Random locations" are named places, not random coordinates**: a random point is open ocean most of the time and has no name to ask about. The pool is the gazetteer's capitals of rank ≤ 3 and cities of rank ≤ 1 (197 names); a question names each with its country.
+- **The draw**: seeded on `"howfar-" + todayStr()` (the same five for everyone). One round per distance band, dealt in a seeded random order since 2026-11-03 (on request; it was shortest first) — 300–1,500, 1,500–3,500, 3,500–6,000, 6,000–9,000, 9,000–12,500 km — ten different places. Swept over 730 days: every day deals five.
+- **"A straight line" is the great circle** (the shortest path over the surface, drawn as a slerp of the two points); the distance is the haversine on a 6,371 km sphere, within about 0.5 % of the ellipsoid — far inside the margin.
+- **The judging**: one guess a round; won when |guess − distance| ≤ 10 % of the distance. An empty guess is refused, not scored. A reader on imperial units (`unitSystem()`) guesses in miles; the margin is a ratio, so nothing else changes. A perfect run is 5 / 5.
+- **A round answered stays answered**: `setGameProgress("howfar", …)` after every guess, cleared at the end; the lock is `gameLockedToday`.
+- **The board**: the card sits at the FOOT of the board (`.howfar .hf-game`) and `fitOf` zooms and centres the line in the free area above it. The distance label appears on the line only after the guess.
+- **The reveal colours the guess** (2026-10-30, on request): the reader's number is `.hf-guess.ok` (`--good`, green) inside the margin and `.hf-guess.no` (`--zh`, the games' red) outside it — the pair True or False and Multiple Choice already use, so it follows every theme.
+
+Re-run after touching `howFar`, `hfRounds` or `PAGES.howfar`: `node .claude/test-howfar.js` (and `test-minigames.js` for the wiring).
+
+## What share? — the pie-chart game (2026-10-31, on request)
+
+The request: "a new minigame where users have to guess percentages. They are shown a pie chart and have to drag within this pie chart to select a certain portion of it to answer a question. For example, what percentage of the world population lives in India? If they are within a 10% margin of the correct answer, then they pass. There should be 5 questions per. And each time the answer is revealed, it should have a small explanation paragraph and cite at least 2 sources to ensure that the information is accurate."
+
+- **Route and wiring**: `PAGES.pie` (key `pie`) in `app.js`, wired in all six places (`PAGES`, `valid`, `PAGE_META`, `DAILY_GAMES`, `GAME_NAMES` + `GAME_SET_WORD`, the tile in `PAGES.home`). The tenth game in play (the Picture round is dormant), so the Clean Sweep badge and the daily chest asked for ten again (nine since Multiple Choice went dormant the next day); the sweep miniature's two rows of five fit it.
+- **The pool is `pie.js`**, lazy (bundle `pie`, `ensureData("pie")`), never on the eager path: `{ q, a, why, cat, src }`, `a` a whole per cent from 2 to 98. The reveal reuses True or False's apparatus (`tfWhyHTML`, `sourcesHTML(…, { shut: true })`, `tfWireWhy`), so the explanation carries footnotes, glossary links, units and spelling exactly as that game's does.
+- **Two sources at least, checked**: `node .claude/check-pie.js` (CI's fast gate) refuses a question with fewer than two DIFFERENT works (counted on the URL), a marker with no source or a source with no marker, American spelling, markup the sanitiser drops, an explanation over 600 characters and an answer outside 2–98. A figure that moves with time names its year in the question.
+- **The margin is ten PERCENTAGE POINTS**, not ten per cent of the answer: the answer is already a percentage, and a relative margin would give a 3 % answer a window of 0.3 of a point. |guess − answer| ≤ 10 wins; 10 off wins, 11 off loses.
+- **The pie is a slider**: a press or drag anywhere on it sets the slice from twelve o'clock clockwise to the pointer, in whole per cent, and a drag over twelve o'clock stops at 0 or 100 rather than wrapping (a fresh press is taken where it lands). `role="slider"` with arrows ±1, Page Up/Down ±10, Home, End and Enter to lock in; the ‹ › buttons step one point. It starts at 50 %.
+- **The reveal**: the reader's slice turns green inside the margin and red outside it (`--good` / `--zh`), the answer is drawn over it as a dashed outline, the verdict names both figures and how far off, then the explanation and its sources (shut by default, as on the Picture round).
+- **The draw**: `dayPick("pie", …, 5)` — the same five for everyone. A round answered stays answered (`setGameProgress("pie", …)`), cleared at the end; the lock is `gameLockedToday`. A perfect run is 5 / 5.
+
+Re-run after touching `PAGES.pie`, `pieSlicePath` or `pie.js`: `node .claude/check-pie.js` and `node .claude/test-pie.js` (and `test-minigames.js` for the wiring).
+
+## What language? — name the language of a passage (2026-11-09, on request)
+
+The request: "Create a new minigame titled What Language? In this minigame, users will be presented with a brief paragraph from a random language, and they must guess what the language is by guessing from four options. Ensure those four options are all languages from the same language family or at least similar languages to make it more difficult. Find appropriate brief paragraphs from 200 of the most spoken languages in the world to draw the questions from."
+
+- **Route and wiring**: `PAGES.whatlang` (key `whatlang`) in `app.js`, wired in all six places (`PAGES`, `valid`, `PAGE_META`, `DAILY_GAMES`, `GAME_NAMES` + `GAME_SET_WORD`, the tile in `PAGES.home`). It is the tenth game in play, so the sweep and the daily chest ask for ten again (the miniature's two rows of five fit it); the tile's deep petrol `#206878` is in `GAME_HUE`.
+- **Every passage is the same text: Article 1 of the Universal Declaration of Human Rights.** It is the one short paragraph that exists, officially translated and freely reproducible, in every one of the 200 languages, so no passage is Folio's own writing, none can be invented, and the reveal can print what it means in English. The texts are the UDHR in XML project's transcriptions (`github.com/eric-muller/udhr`, the successor of "UDHR in Unicode"), only those at its stage 3 or above (a checked text; stage 2 files carry no text or the wrong document — Chuvash's "Article 1" is a different text).
+- **The pool is `whatlang.js`, GENERATED** — lazy (bundle `whatlang`, `ensureData`), never on the eager path, never hand-edited. `.claude/whatlang-languages.json` is the authored part: one row per language, `[UDHR file key, id, English name, family, branch, like?]`. `node .claude/build-whatlang.js <udhr-checkout>` reads Article 1 from each file and writes the pool; `--check` fails when it lags; `--verify` (CI, offline) checks the shape: exactly 200, every field, unique ids and names, 40–700 characters, no markup, every `near` / `like` id known.
+- **Which 200**: widely spoken languages that the project has a checked text for, one row each, chosen across every major family. It is not a ranked "top 200": speaker rankings disagree and Folio prints no speaker figure. Several large languages have no checked text there and are missing for that reason alone — Odia, Assamese, Sindhi, Awadhi, Chhattisgarhi, Marwari, Santali, Kashmiri, Sorani Kurdish (the project's `ckb` file is a copy of the Kurmanji text) — and would need another sourced text.
+- **The decoys are the language's nearest relations** (`whatLangDecoys`): every other language scores same branch 4, same family 3, in the answer's hand-picked `like` 3, same script 2, and the top three are taken, ties broken by a shuffle seeded on the day and the answer. So a relation always outranks a stranger that shares the script (Arabic gets three of Hebrew, Maltese, Amharic and Tigrinya — its family, as asked), and within a family the same script wins (Hindi gets Marathi, Bhojpuri, Maithili or Nepali, all Devanagari). `like` exists for a language whose family has fewer than four members in the pool (Korean, Japanese, Basque, Georgian, Mongolian, Armenian, Sango…).
+- **`near` keeps the game answerable**: the builder measures every pair's character-trigram Jaccard and lists a pair at ≥ 0.6 as `near` — two texts no reader could tell apart. They are never offered together. Today only Spanish ~ Galician; the two that were identical (Bosnian = Croatian, the `ckb` = `kmr` copy) were dropped from the list instead.
+- **The passage** is `.verbatim` + `notranslate` (the spelling and units passes and a browser's translator leave it alone), set upright in the serif, `dir="rtl"` where the project marks the language right-to-left, and carries **no `lang` attribute**, which would have a screen reader announce the answer.
+- **The reveal**: Correct / Not quite with the name, the family › branch and script, the English of Article 1, and two sources (the UN resolution and the project's file for that language). The draw is `dayPick("whatlang", …, 5)`; a round answered stays answered (`setGameProgress`), cleared at the end; the lock is `gameLockedToday`; a perfect run is 5 / 5.
+
+Re-run after touching `PAGES.whatlang`, `whatLangDecoys`, `whatlang-languages.json` or `build-whatlang.js`: `node .claude/test-whatlang.js` (it checks every one of the 200 languages' decoys through the page's own dealer) and `test-minigames.js` for the wiring.
+
+## Share result, and the admins' games archive (2026-11-14, on request)
+
+**Share result**: every daily game's results screen (and the "Played today" placard, score only) carries a
+`.gshare-open` button built by `gameShareHTML(key, score, total, grid, note)`; one delegated listener opens
+`openGameShare`, a `deckSheet` with the spoiler-free text (game, day, score, one square a round), the
+platform's own share sheet where `navigator.share` exists, Copy (`copySelText`) and plain links to the
+public web share addresses of X, Bluesky, Facebook, Reddit, WhatsApp, Telegram, LinkedIn and Threads
+(`SHARE_TARGETS`, new tab, `rel="noopener"`; no SDK, nothing fetched, CSP untouched). Find it and How far?
+reach the helper through `atlas2Ctx`.
+
+**The games archive** (`#gamearchive[/<date>/<game>]`, an `ADMIN_ROUTES` entry, linked under the home grid
+for admins only): every draw seeds on `gameDayStr()`, which is the archive's `GAME_DAY` while an archived day
+is played and `todayStr()` otherwise. **The archive is a sandbox**: with `GAME_DAY` set, `markGamePlayed`,
+`setGameProgress`, Timeline's `S.chrono`, the crossword's letters (kept in memory) and Find it's discoveries
+write nothing, `gameProgress` resumes nothing and `gameLockedToday` locks nothing; `route` clears it on the
+way to any other page, and the banner says "Archive — not recorded". The day runs from yesterday back 365
+days (the code keeps no start date). An archived day replays TODAY'S pools on the past seed, so a day whose
+pool has changed since deals what it would deal now. `test-minigames.js` shims `gameDayStr` for its Node sweep.
+
+
+## Today among friends (2026-11-15, on request)
+
+Every results screen goes through `gameShareHTML`, so the board (`gameFriendsHydrate`) rides under its Share
+button and a new game gets it for nothing. **Nothing new is stored or synced**: a day's result is already
+`S.games[key]` (`{ date, played, won, s, n }`) in the progress blob, and an accepted friend's blob is readable
+under the existing RLS; the board asks for that one key (`/progress?user_id=in.(…)&select=user_id,games:data->games`),
+at most once a minute (`_gfCache`). A friend counts as having played when their record's `date` is today's
+`todayStr()`; their figure is as fresh as their last sync. Ranked by won, then score share; ties share a rank.
+Signed-out readers and the games archive get no board; a reader with no friends gets one line pointing to the
+Account page.
+
+## Who is this? — name the person in a portrait (2026-11-19, on request)
+
+The request: "the player is shown a picture of a historical figure and must pick, from four options, who it is." Five rounds.
+
+- **Route and wiring**: `PAGES.whoisthis` (key `whoisthis`) in `app.js`, wired in all six places (`PAGES`, `valid`, `PAGE_META`, `DAILY_GAMES`, `GAME_NAMES` + `GAME_SET_WORD`, the tile in `PAGES.home`); the archive picks it up from `DAILY_GAMES`. It is the tenth game in play, so the sweep and the daily chest ask for ten. The tile's aubergine `#754B81` is in `GAME_HUE` (the note on the tile call has the sweep); the mark is a head and shoulders in an upright frame.
+- **It is not the Picture round revived**: that game (dormant) names an object or a work of art; this one names a PERSON from a picture that depicts that person, and it draws its answers from the cards through `gameCardIdSet()`.
+- **The pool rule** (`.claude/build-whoisthis.js`, applied offline over the joined cards): tagged `person` and none of `mythology`, `hero`, `deity`, `god`, `legend`; not an artwork card; a picture whose title or caption says it depicts someone (portrait, bust, photograph, photographed, photo, statue, likeness, effigy) and names the card's person (a word of three letters or more of the answer); minus the builder's `EXCLUDE` — eight cards a read of every match rejected, each with its reason (a workshop, a god, a coin with two heads, a group photograph…). 199 cards on 2026-11-19; 92 distinct people once intersected with `gameCardIdSet()`.
+- **Why the pool is a generated list**: `image` is a heavy field (`data-extra/<prefix>.js`), so the page cannot see which cards carry a portrait without fetching every collection. `whoisthis.js` (lazy, bundle `whoisthis`) holds only the ids; the page intersects it with `gameCardIdSet()` (one card per name: Caesar's two portraits are one person), deals five with `dayPick`, and fetches the heavy half of those five cards alone (`ensureCardExtra`). `node .claude/build-whoisthis.js --check` (CI's fast gate) fails when the list lags the cards — re-run the builder after adding or re-picturing a person card.
+- **The decoys** (`whoIsThisDecoys`) are other `person` cards the games may deal, picture or not (only the name is shown), one per name: same collection 3, same era bucket 2, sharing the answer's `women` tag or both lacking it 3, plus `tagKinship`; the best three, ties broken by a shuffle seeded on the day and the card. There is no gender field: the `women` tag is the only signal, and a woman not so tagged can still be set against three men.
+- **Nothing names the answer before the guess**: a neutral alt, no title, caption or credit, and the picture enlarges only after the guess (the viewer's caption names the sitter). Some pictures carry the name themselves (an inscribed herm, Cicero's socle) — that is the object, and the round is still a portrait. The reveal is the verdict, the picture's title and caption (minus a repeated credit), the card's abstract and its sources, shut.
+- A round answered stays answered (`setGameProgress`), cleared at the end; the lock is `gameLockedToday`; a perfect run is 5 / 5.
+
+Re-run after touching `PAGES.whoisthis`, `whoIsThisPool`, `whoIsThisDecoys` or `build-whoisthis.js`: `node .claude/test-whoisthis.js` (it checks every answer's decoys through the page's own dealer) and `test-minigames.js` for the wiring.
+
+## Dormant games are one switch; Common Thread is household names only (2026-11-28, on request)
+
+> "Make these minigames dormant: Timeline, True or False, Who Said It, Crossword." · "Common Thread should only include level 1
+> difficulty terms."
+
+- **`DORMANT_GAMES` in `app.js` is the one switch.** `DAILY_GAMES` is now DERIVED: `DAILY_GAMES_ALL` (the grid's full order)
+  less `DORMANT_GAMES`. So a dormant game leaves the sweep, the meter's chips, the chest's count ("all 6"), the gilded chest,
+  the games archive and the account page's tallies at once; `tile()` in `PAGES.home` draws nothing for a dormant key
+  (`gameDormant`); `route`, the hashchange handler and the boot parse (`initName`) send its address home; and the idle warm-up
+  skips its pool. Its page, pool file, `GAME_NAMES` / `PAGE_META` rows, `valid` row and admin editing all stay. **Reviving
+  Timeline, True or False, Who said it? or the crossword is deleting its key from `DORMANT_GAMES` — nothing else.** (Picture
+  round, Multiple Choice and What language? predate this: they are not in `DAILY_GAMES_ALL` or `valid` and have no tile, so
+  reviving one of them is the old three-place change.) The chest's sentences that said "all nine" / "all ten" now read the count
+  or say "all the daily games", so they cannot go stale again.
+- **`test-minigames.js` still plays the dormant games**: the sections for the crossword, Who said it? and the seed check serve
+  `app.js` with `DORMANT_GAMES` cut back to the old three (`revive`), proving the code still works; section 3a proves that as
+  shipped each has no tile, its address lands home mid-session and at boot, and the sweep unlocks on the six in play.
+- **Common Thread draws only from cards rated 1** (`THREAD_MAX_DIFFICULTY` in `threadEasyKeys`). The door is still
+  `gameCardIdSet()` (rating ≤ `GAME_MAX_DIFFICULTY`, 2, for every other game); Common Thread narrows what comes through it.
+  Measured on the shipped corpus: 541 eligible terms, and a puzzle on 730 of 730 days from 2026-11-28 (the pool is site-wide,
+  not per scope). If it ever starves, the placard says so; there is no fallback to rating 2. `test-minigames.js`'s `[ct]`
+  check re-derives the bar as 1.
+- **Every authored pool is editable in Admin → Minigames** — see `docs/admin-editor.md` "Admin → Minigames".

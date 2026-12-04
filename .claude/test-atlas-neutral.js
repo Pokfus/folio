@@ -139,8 +139,8 @@ const near = (a, b, t) => a.every((v, i) => Math.abs(v - b[i]) <= t);
 
   /* 2026-10-25 (the owner: "random squares or blocky patches missing"): the darkening is the PERSONAL Atlas's only — on Map, where this suite runs, the land no state
      covers is the land, like a state's (test-atlas-personal.js and test-atlas-popups.js keep the Personal darkening) */
-  const EMPTY_K = 1;
-  sect("2) on Map the land no state or people covers is the land (the darkening is Personal's only); a state's, a people's and the present day's too");
+  const EMPTY_K = 0.88;   // HIST_DIM_MAP (2026-11-29: slightly darker on Map and Full; 1 from 2026-10-25, 0.5 before)
+  sect("2) on Map the land no state or people covers is slightly darker (EMPTY_K; Personal's darkening is 0.5); a state's, a people's and the present day's are the land");
   for (const night of [false, true]) {
     const th = night ? "folio night" : "folio light";
     const { ctx, page } = await openAtlas(browser, [960, 640], night);

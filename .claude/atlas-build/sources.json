@@ -1349,15 +1349,15 @@
     {
       "id": "osm-land-polygons",
       "name": "OpenStreetMap land polygons, complete, WGS84 (osmdata.openstreetmap.de)",
-      "version": "daily build, planet data of 2026-10-08T00:00:00Z (the README inside the zip names the date; build-land.js copies it into every header) — no versioned URL and no dated archive exist (Zenodo and the Wayback Machine searched 2026-10-08), so the sha256 pins the copy taken that day and a later build will (correctly) fail the pin until re-pinned; the committed atlas/data/ is the citable artefact, reproducible from a re-fetch but not bit-identically",
+      "version": "daily build, planet data of 2026-10-30T00:00:00Z (the README inside the zip names the date; build-land.js copies it into every header) — no versioned URL and no dated archive exist (Zenodo and the Wayback Machine searched 2026-10-08), so the sha256 pins the copy taken that day (re-pinned 2026-10-30: the 2026-10-08 copy, which built the committed land files, is no longer published) and a later build will (correctly) fail the pin until re-pinned; the committed atlas/data/ is the citable artefact, reproducible from a re-fetch but not bit-identically",
       "url": "https://osmdata.openstreetmap.de/download/land-polygons-complete-4326.zip",
-      "sha256": "923f1542c8df65c48303859a9cf556cabf3b9078e786bcf00183ed454e272c78",
-      "bytes": 922792457,
+      "sha256": "de1f41cd548eabd9d11e2c9241d7c784ad0639f2a5439fb4d7f7508cef184c75",
+      "bytes": 923489907,
       "licence": "ODbL-1.0",
       "licenceUrl": "https://www.openstreetmap.org/copyright",
       "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0. Land polygons by osmdata.openstreetmap.de.",
-      "retrieved": "2026-10-08",
-      "reachable": "2026-10-08 200 through the agent proxy",
+      "retrieved": "2026-10-30",
+      "reachable": "2026-10-30 200 through the agent proxy",
       "files": [
         "land-polygons-complete-4326/land_polygons.shp"
       ],
@@ -1738,6 +1738,28 @@
         "build-land-changes.js (the dated land-change layer: the Zuiderzee polders' land outlines and the CBS water units)"
       ],
       "fetchedBy": "build-land-changes.js --fetch — not fetch-sources.js (the service has no archive to hash once; the page hashes are in the cache)"
+    },
+    {
+      "id": "census-cb-2023-aiannh",
+      "name": "U.S. Census Bureau, 2023 Cartographic Boundary File — American Indian / Alaska Native / Native Hawaiian Areas, 1:500,000 (cb_2023_us_aiannh_500k)",
+      "version": "2023 vintage (boundaries as of 1 January 2023), as served by www2.census.gov on 2026-11-20",
+      "url": "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_aiannh_500k.zip",
+      "sha256": "a7ff9b57b4346dd191d43719c7014f9abedcaabaf3ea9f4219cd3db2c307b19f",
+      "bytes": 1512270,
+      "licence": "PD",
+      "licenceUrl": "https://www.usa.gov/government-works",
+      "attribution": "U.S. Census Bureau, 2023 Cartographic Boundary File, American Indian/Alaska Native/Native Hawaiian Areas, 1:500,000 (a work of the United States government: public domain). Simplified by Folio; Oklahoma tribal statistical areas are the Census Bureau's outlines of the former reservations in Oklahoma.",
+      "retrieved": "2026-11-20",
+      "reachable": "2026-11-20 200 through the agent proxy (www2.census.gov)",
+      "files": [
+        "cb_2023_us_aiannh_500k.shp",
+        "cb_2023_us_aiannh_500k.dbf",
+        "cb_2023_us_aiannh_500k.shx",
+        "cb_2023_us_aiannh_500k.prj"
+      ],
+      "usedBy": [
+        "build-area-sets.js (2026-11-20: atlas/data/us-reservations.js, the reservations window of us-084)"
+      ]
     }
   ],
   "blocked": [

@@ -9,6 +9,13 @@ rest — why the allowance is per deck rather than global, why the pooled review
 every count is derived rather than tallied, and the faults that left a reader studying one deck for
 thirty days while the other never appeared.
 
+**The alphabet comes first (Nov 2026, on request).** In a language whose ALPHABET deck the reader has added
+(a catalogue file matching `Alphabet|Hiragana|Katakana`), the language's row (`buildSession`'s group branch),
+its count (`entryPiles`) and the pooled review (`reviewQueue`) deal no new card from a word or phrase deck while
+any alphabet card is still new (`langAlphabetPending`, `isScriptCard` — a "Sounds and spelling" deck is never
+held). Reviews are untouched; a word deck studied on its own row still deals its words; a language set to
+Random is not held.
+
 The four bullets below are as they stood in CLAUDE.md, verbatim.
 
 - **Daily review order** (`S.settings.reviewRandom`): **Ordered** (labelled "Chrono" until Aug 2026, renamed on
@@ -70,7 +77,10 @@ The four bullets below are as they stood in CLAUDE.md, verbatim.
   **It was chosen by HOLDING THE BANNER** (`openReviewMenu` → `openDeckMenu(REVIEW_ENTRY)`, Aug 2026, on request)
   until Oct 2026, when the banner lost its hold menu on request ("the daily study banner should have no long press
   menu") — it starts no session any more, so the sheet set options nothing could use; `openReviewMenu` is kept but
-  nothing wires it. What is left is the Settings page's own "Random review order" switch. **The banner's sheet IS the deck sheet now** (Aug 2026,
+  nothing wires it. What is left is the Settings page's own control — a "Random review order" switch until
+  Nov 2026, and a **Review order picker** of every order the review can take since (`#reviewOrderSel`,
+  `deckOrdersFor(REVIEW_ENTRY)`): the switch could say only Random or not, read as "chronological" while By
+  difficulty (the default) was in force, and on-then-off left Ordered behind. `test-settings-page.js` guards it. **The banner's sheet IS the deck sheet now** (Aug 2026,
   on request: "the same menu, without the delete option"): Custom study, Daily limits and Skip today above it, no
   Remove — there is nothing to take the review out OF. It was a `.review-order` pill absolutely positioned in the banner's top-right
   corner: a permanent control, in the corner of the one block on the home page that has something to say, for a
@@ -921,14 +931,20 @@ two sessions rather than one.
 — the order, FSRS, read-aloud, question variety, pairing — means the same thing wherever it is applied
 and is handed down to subdecks and directions; a LIMIT handed down to nine levels becomes nine times
 itself, which is the exact bug the per-deck limits were built to fix.
-· **A NOTE'S TWO SIDES ARE NEVER DEALT BACK TO BACK** (`spreadNoteSiblings`, one tail pass in
-`buildSession`; Sep 2026, on request, "unless they are the last two cards left"). A vocabulary note
+· **A NOTE'S TWO SIDES ARE SPACED APART AT RANDOM** (`spreadNoteSiblings`, one tail pass in
+`buildSession` and on the "Study N ahead" pile; Sep 2026, on request, "unless they are the last two cards
+left"; widened Oct 2026, on request). **Since Oct 2026** a later side closer than a third of the session
+(`sibGap`: 2–10 cards) to the side before it moves to a RANDOM place at least that far on, a side already far
+enough away stays put, and **a paired deck is no longer exempt** — "both directions together" decides which
+words the day brings, this decides how far apart their sides arrive; on a paired deck a NEW word's sides
+also trade places half the time, so the direction asked first is random (an unpaired deck keeps forward
+first). `test-learning.js` §2b and `test-deck-ux.js` §8 guard it. The paragraph below is the Sep 2026 form. A vocabulary note
 studied both ways is two cards with two schedules, and every branch orders by deck, pile and
 difficulty without asking which NOTE a card came from — so a word could be asked one way and then, on
 the very next card, the other, with the answer still on screen. **It DEFERS rather than shuffles**: a
 card that would follow its sibling is held back and the next non-sibling dealt first, so every
-ordering promise the branches made is kept except at the one seam that had to move. It honours
-`deckPairNew`, which is the deliberate opposite of this, and works **IN PLACE**, the queue carrying
+ordering promise the branches made is kept except at the one seam that had to move. It honoured
+`deckPairNew` until Oct 2026 (no longer), and works **IN PLACE**, the queue carrying
 `_sd` / `_ud` / `_unseen` as properties a copy would drop.
 · **THREE ORDERS** (`DECK_ORDERS`): Ordered, Random, By difficulty, per entry with a global default,
 reached by a CYCLER on the deck's long-press sheet. **`studyOrder` deals a multi-subdeck entry
@@ -1138,7 +1154,7 @@ now measures that the name is **drawn** (text, width, and a `.dk-body` that has 
 "not cut off" test having passed on a hidden title, whose `scrollWidth` and `clientWidth` are both 0.
 Each collection's PROGRESS is also listed on the **profile** (`renderCollectionLevels` in
 `acctSelfView` — the name is historical; the section is headed "Collection progress" and shows an icon and a
-studied/total bar). `grade()` calls `announceLevelUps()` on a freshly-studied card, which grants a chest and
+studied/total bar; since Nov 2026 only collections with a card studied, the rest behind a fold). `grade()` calls `announceLevelUps()` on a freshly-studied card, which grants a chest and
 **opens the chest overlay** — that overlay IS the level-up celebration now, so `congratsPopup` is no longer
 raised behind it (two overlays for one event). `congratsPopup(items)` (a `.levelup-pop` overlay modelled on
 `inlineModal`) survives for anything else that wants it and is **dismissed by clicking anywhere on screen**

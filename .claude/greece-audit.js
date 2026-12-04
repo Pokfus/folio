@@ -53,6 +53,7 @@ const CFG = Object.assign({
   extraQDate: null,        // a further pattern a question may not carry (deep time: "million years ago")
   extraPlaceKinds: [],     // further tag-1 kinds that ought to carry a locator
   extraChecks: null,       // (card, finding, out) => void, for a collection's own mechanical rules
+  filter: null,            // (card, findings) => findings, to set a card's findings aside (China's protected date lines)
 }, global.AUDIT_CFG || {});
 const ID_RE = new RegExp("^" + CFG.prefix + "-\\d+$");
 
@@ -81,7 +82,7 @@ const authorLib = new Function(
   sliceLine(CHECK, /^const surnameKey = .*$/m, "surnameKey in check-cards.js") + "\n" +
   "return { authorOf, surnameKey, ANCIENT };")();
 const { cardYears } = { cardYears: require("./card-links.js").loadCardYears(APP) };
-const { isDateList, MAX_ROWS, LABEL_MAX } = require("./date-line.js");
+const { isDateList, maxRowsFor, templateOf, LABEL_MAX } = require("./date-line.js");
 const { srcTargetFor } = require("./src-target.js");
 const { count: shapeOf } = require("./split-abstract.js");
 const { declaredLang } = require("./src-langs.js");
@@ -125,7 +126,7 @@ const STOP = new Set("the a an of in on at to and or but for with by from as is 
 const content = (s) => new Set(toks(String(s).replace(/<span class="blank">_+<\/span>/g, " ")).filter((w) => w.length > 2 && !STOP.has(w)));
 function jacc(a, b) { let k = 0; a.forEach((w) => { if (b.has(w)) k++; }); return k / Math.max(1, Math.min(a.size, b.size)); }
 const QDATE = /\b\d{3,4}\b|\bB\.?C\.?E?\b|\bC\.?E\.?\b|\bA\.?D\.?\b|\b\w*centur\w*|\b\w*millenni\w*|\bdecades?\b|\b\d0s\b/i;
-const dateRows = (html) => [...String(html || "").matchAll(/<span class="dt-(k|v)(?: dt-sub)?">([^<]*)<\/span>/g)].map((m) => ({ k: m[1], t: m[2] }));
+const dateRows = (html) => [...String(html || "").matchAll(/<span class="dt-(k|v)( dt-sub)?">([^<]*)<\/span>/g)].map((m) => ({ k: m[1], t: m[3], sub: !!m[2] }));
 const PLACE_KINDS = new Set(["place", "site", "city", "building", "battle", "island", "sanctuary", "palace", "settlement", "tomb", "monument"].concat(CFG.extraPlaceKinds));
 const ALL_IMG = new Map();
 for (const c of cards) if (c.image && c.image.src) {
@@ -168,17 +169,26 @@ function audit(c) {
     if (!isDateList(ad)) finding(out, "D.shape", "not a date list");
     const rows = dateRows(ad);
     const nRows = rows.filter((r) => r.k === "v").length;
-    if (nRows > MAX_ROWS) finding(out, "D.rows", nRows + " rows (≤" + MAX_ROWS + ")");
+    const maxRows = maxRowsFor((rows.find((r) => r.k === "k") || {}).t);
+    if (nRows > maxRows) finding(out, "D.rows", nRows + " rows (≤" + maxRows + ")");
     rows.filter((r) => r.k === "k").forEach((r) => { if (r.t.length > LABEL_MAX) finding(out, "D.label", "label \"" + r.t + "\" is " + r.t.length + " characters"); });
-    rows.filter((r) => r.k === "v").forEach((r) => {
+    // a template's rows that are not dates (Nov 2026): a result, a place or a period may state no year,
+    // and a casualty or population figure is a count, not a date — neither is held to the date rules
+    const tpl = templateOf((rows.find((r) => r.k === "k") || {}).t);
+    let lab = "";
+    rows.forEach((r) => { if (r.k === "k") lab = r.t; else r.label = r.sub ? "" : lab; });
+    const COUNT = ["Casualties", "Population"];
+    rows.filter((r) => r.k === "v" && !(tpl && (tpl.text.includes(r.label) || COUNT.includes(r.label)))).forEach((r) => {
       const v = r.t;
       // a day of the month is not a year: "8 July 1851"
-      const vy = v.replace(/\b\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/g, "");
+      // nor is an age or a war's duration in brackets: "(age 63)", "(116 years, 4 months)"
+      const vy = v.replace(/\((?:age [^)]*|[^)]*\b(?:years?|months?|days?)\b[^)]*)\)/g, "").replace(/\b\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/g, "");
       // a bare year under 1000 must carry its era somewhere in the same value
       const small = [...vy.matchAll(/(?<![\d,.])(\d{3})(?![\d,.])/g)].map((m) => +m[1]);
       if (small.length && !/\b(BCE|CE|BP|Mya|kya)\b/.test(vy)) finding(out, "D.era", "\"" + v + "\" has a year under 1000 with no era");
       // a row that states no date at all is a fact on the date line, not a date
-      if (!/\d{3,4}|\b(?:BCE|CE|BP|Mya|kya)\b|centur|millenni|Minoan|Helladic|Cycladic|Geometric|Olympiad|palatial/i.test(vy))
+      // a continuation line (the place under a birth or death) is not a date and need not state one
+      if (!r.sub && !/\d{3,4}|\b(?:BCE|CE|BP|Mya|kya)\b|centur|millenni|Minoan|Helladic|Cycladic|Geometric|Olympiad|palatial/i.test(vy))
         finding(out, "D.not-a-date", "\"" + v + "\" states no date");
       if (/\d\s*[–-]\s*c\.\s*\d/.test(v)) finding(out, "D.c-in-range", "\"" + v + "\" puts c. inside a range");
       if (/(^|\s)(c\.\s*)?\d[\d,]*\s*[–-]\s*$|[–-]\s*$/.test(v)) finding(out, "D.dangling", "\"" + v + "\" ends on a dash");
@@ -186,7 +196,8 @@ function audit(c) {
     const ys = cardYears(c);
     if (!ys.length) finding(out, "D.sort", "the date line yields no sort year");
     // every year printed on the line is in the background too
-    const lineYears = [...plain(ad).matchAll(/\b(\d{3,4})\b/g)].map((m) => m[1]);
+    const dated = tpl ? ad.replace(/<span class="dt-k">(?:Casualties|Population|Location|Results?)<\/span><span class="dt-v">[^<]*<\/span>/g, "") : ad;
+    const lineYears = [...plain(dated).matchAll(/\b(\d{3,4})\b/g)].map((m) => m[1]);
     const abs = plain(c.abstract).replace(/,(\d{3})/g, "$1");
     lineYears.forEach((y) => { if (abs.indexOf(y) < 0) finding(out, "D.not-in-prose", "the date line's " + y + " is not in the background"); });
   }
@@ -281,7 +292,7 @@ function audit(c) {
   const kind = (c.tags || [])[0];
   if (PLACE_KINDS.has(kind) && !c.locator && !c.war) finding(out, "L.missing", "a " + kind + " card with no locator");
   if (CFG.extraChecks) CFG.extraChecks(c, (rule, msg) => finding(out, rule, msg), byId);
-  return out;
+  return CFG.filter ? CFG.filter(c, out) : out;
 }
 
 /* ---------- run ---------- */
@@ -297,5 +308,5 @@ if (!SUMMARY) {
 console.log(CFG.name + ": " + scope.length + " card(s), " + results.filter((r) => !r.f.length).length + " with no finding");
 Object.keys(RULES).sort().forEach((k) => {
   const n = results.filter((r) => r.f.some(([x]) => x === k)).length;
-  console.log("  " + k.padEnd(18) + n + " card(s)");
+  if (n) console.log("  " + k.padEnd(18) + n + " card(s)");
 });

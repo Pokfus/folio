@@ -109,17 +109,41 @@ function staticChecks() {
   /* the card words the engine's window prints come from the same table: a state is a "state", a country a "country" */
   ok(FZ["us-states"].what === "state" && FZ.world.what === "country" && FZ["china-provinces"].what === "province" && FZ["russia-subjects"].what === "federal subject", "each layer carries the singular its card prints");
 
+  /* the fifth layer (2026-11-14): India's 28 states and 8 union territories — NOT in layers.json (v1's snapshot) but in the lazy atlas/data/admin1.bin (docs/atlas-v2-admin1-layer.md), so its keys and dots are
+     read from the generated atlas/data/card-faces.js. Its seats are FETCHED (admin1-capitals.json, Wikidata); two units have no card of their own capital (Delhi and Chandigarh, gin-519 and gin-531), and one seat stands
+     OUTSIDE the units it serves by fact — Chandigarh, the capital of Punjab and of Haryana, is a union territory of its own — which is asserted here, never left to read as a misfiled dot. */
+  const cfWin = {}; new Function("window", fs.readFileSync(path.join(ROOT, "atlas", "data", "card-faces.js"), "utf8"))(cfWin);
+  const CFI = cfWin.ATLAS_CARD_FACES.layers["india-states"] || {}, INCAP = cfWin.ATLAS_CARD_FACES.dots["india-states"] || {}, inNames = new Set(Object.keys(CFI));
+  ok(inNames.size === 36, "the india-states layer carries the 36 units with an ISO 3166-2:IN code (28 states, 8 union territories)", inNames.size);
+  ok(Object.values(CFI).every((r) => /^adm1:ind:in-[a-z]{2}$/.test(r[0])), "…each joined to an admin1.bin entity (adm1:ind:in-xx), never a core one");
+  ok(Object.values(CFI).every((r) => r[1] >= r[3] && r[1] <= r[5] && r[2] >= r[4] && r[2] <= r[6]), "…and each label point lies inside its unit's box");
+  ok(Object.keys(INCAP).length === 34, "…and 34 seats (35 units with a capital, Chandigarh serving three)", Object.keys(INCAP).length);
+  const inOrphan = Object.keys(INCAP).filter((n) => !inNames.has(INCAP[n][2]));
+  ok(!inOrphan.length, "every Indian seat names a unit the layer actually has", inOrphan.join(", "));
+  const capsIN = JSON.parse(fs.readFileSync(path.join(ROOT, ".claude", "atlas-build", "admin1-capitals.json"), "utf8")).countries.IND;
+  const specIN = JSON.parse(fs.readFileSync(path.join(ROOT, ".claude", "atlas-build", "admin1-spec.json"), "utf8")).countries.find((c) => c.a3 === "IND");
+  const seatsOut = specIN.units.filter((u) => capsIN[u.iso] && capsIN[u.iso].inUnit).map((u) => u.name + " → " + capsIN[u.iso].name);
+  ok(seatsOut.join(", ") === "Punjab → Chandigarh, Haryana → Chandigarh" && INCAP.Chandigarh[2] === "Chandigarh", "the one seat outside its units is Chandigarh, filed under the union territory it stands in", seatsOut.join(", "));
+  const inOut = Object.keys(INCAP).filter((n) => { const b = CFI[INCAP[n][2]], c = INCAP[n]; return c[0] < b[3] - 0.05 || c[0] > b[5] + 0.05 || c[1] < b[4] - 0.05 || c[1] > b[6] + 0.05; });
+  ok(inOut.length === 0, "every Indian seat sits inside its own unit's box (check-admin1.js proves it inside the face)", inOut.join(", "));
+  const seatOfIN = new Map(); for (const u of specIN.units) if (capsIN[u.iso] && capsIN[u.iso].inUnit) { const l = seatOfIN.get(capsIN[u.iso].name) || []; l.push(u.name); seatOfIN.set(capsIN[u.iso].name, l); }
+
   const LAYERS = {
     "us-states": { shapes: new Set(names("us-states")), points: US, what: "state" },
     world: { shapes: wgNames, points: WCAP, what: "country" },
     "china-provinces": { shapes: cpNames, points: CPCAP, what: "province" },
     "russia-subjects": { shapes: rsNames, points: RCEN, what: "federal subject" },
+    "india-states": { shapes: inNames, points: INCAP, what: "state or union territory", seatOf: seatOfIN },
+    /* the sixth layer (2026-11-19): the states of the past, read off history.bin into card-faces.js — no dot table; its own suite is test-past-states.js (docs/map-cards.md, last section) */
+    "past-states": { shapes: new Set(Object.keys(cfWin.ATLAS_CARD_FACES.layers["past-states"] || {})), points: {}, what: "state" },
   };
 
   const dwin = {};
   new Function("window", fs.readFileSync(path.join(ROOT, "data.js"), "utf8"))(dwin);
   const cards = dwin.CARD_DATA || [];
   const maps = cards.filter((c) => c.map);
+  const MPL = require("./map-places.js"), MPJ = MPL.loadJoin(), PLACES_OF = {};
+  for (const c of require("./card-io.js").loadCards().cards) if (c.places) PLACES_OF[c.id] = c.places;
   ok(maps.length > 0, "data.js carries map cards", maps.length);
   maps.forEach((c) => {
     const L = LAYERS[c.map.layer];
@@ -128,7 +152,8 @@ function staticChecks() {
     /* `key` may be a LIST where the layer files one place as several polygons (Cyprus is three). Every
        name has to resolve: a card shading two of three draws perfectly and asks about a shape that is not
        the country. */
-    const mkeys = Array.isArray(c.map.key) ? c.map.key : [c.map.key];
+    // the keys the card shades: its authored `map.key`, else its places through card-faces.js (map-places.js, 2026-11-15; the places are heavy, so through card-io)
+    const mkeys = MPL.mapKeys(Object.assign({}, c, { places: PLACES_OF[c.id] }), MPJ);
     ok(mkeys.length > 0 && mkeys.every((k) => L.shapes.has(k)), c.id + ": every key is a " + L.what + " the layer actually has", mkeys.join(", "));
     ok(mkeys.every((k) => String(k).indexOf("|") < 0), c.id + ": no key contains the pipe the renderer joins them with");
     /* A map card carries NO extra phrasings. The other two would have to describe the same shape in two
@@ -141,7 +166,7 @@ function staticChecks() {
     if (c.map.dot) {
       const P = L.points[c.map.dot];
       ok(!!P, c.id + ": its dot is a capital the layer actually has", c.map.dot);
-      ok(P && mkeys.indexOf(P[2]) >= 0, c.id + ": …in the " + L.what + " the card shades", P && P[2]);
+      ok(P && (mkeys.indexOf(P[2]) >= 0 || (L.seatOf && (L.seatOf.get(c.map.dot) || []).some((u) => mkeys.indexOf(u) >= 0))), c.id + ": …in the " + L.what + " the card shades (or its seat by fact, outside it)", P && P[2]);
       /* THE DOT'S LABEL MAY CARRY A DISAMBIGUATOR THE ANSWER DOES NOT, and three cards on the shelf are
          exactly that: a city-state whose capital shares the country's name. Natural Earth files them as
          "Djibouti City", "Luxembourg City" and "City of San Marino" — the label a MAP needs, so that the
@@ -216,7 +241,19 @@ function staticChecks() {
   ok(withMem.length >= 1, "a card carries members (the League of Nations)", withMem.length);
   withMem.forEach((c) => {
     const m = c.members, keys = Array.isArray(m.keys) ? m.keys : [];
-    ok(String(m.name || "").trim().length > 0 && keys.length > 0, c.id + ": the members block names its group and lists countries");
+    /* `members.areas` (2026-11-20, us-084): a generated set of areas in two shades instead of member countries — the set's file exists, carries both parts,
+       and the card names one shade per part (build-area-sets.js --check holds the file itself) */
+    const ar = m.areas;
+    if (ar) {
+      const file = path.join(ROOT, "atlas", "data", String(ar.set || "") + ".js"), W = {};
+      ok(/^[a-z0-9-]+$/.test(String(ar.set || "")) && fs.existsSync(file), c.id + ": its `areas.set` is a generated file under atlas/data/", ar.set);
+      if (fs.existsSync(file)) new Function("window", fs.readFileSync(file, "utf8"))(W);
+      const A = W.ATLAS_AREA_SETS && W.ATLAS_AREA_SETS[ar.set];
+      ok(!!A && A.parts.length === 2 && A.parts.every((p) => p.rings.length > 0), c.id + ": …which defines its two parts", A ? A.parts.map((p) => p.id + " " + p.rings.length).join(", ") : "none");
+      ok(Array.isArray(ar.shades) && ar.shades.length === 2 && ar.shades.every((s) => String((s && s.name) || "").trim()), c.id + ": …and the card names a shade for each part");
+      ok(fs.readFileSync(path.join(ROOT, "app.js"), "utf8").indexOf('"area:' + ar.set + '": { files: ["atlas/data/' + ar.set + '.js"] }') >= 0, c.id + ": …and app.js has its lazy bundle `area:" + ar.set + "`");
+    }
+    ok(String(m.name || "").trim().length > 0 && (keys.length > 0 || !!ar), c.id + ": the members block names its group and lists countries (or a set of areas)");
     const lay = m.layer && FZ[m.layer] ? new Set(names(m.layer)) : world;   // `members.layer` (2026-10-30): another map-card layer's names
     ok(!m.layer || !!FZ[m.layer], c.id + ": its `layer` is a map-card layer", m.layer);
     const missing = keys.filter((k) => !lay.has(k));

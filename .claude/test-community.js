@@ -92,6 +92,8 @@ async function typeField(page, field, text) {
   await typeField(page, "question", "The two annually elected heads of the Roman Republic were the ___.");
   await typeField(page, "answer", "Consuls");
   await typeField(page, "abstract", "Two consuls held office together for a single year.");
+  // the plain answer text is part of the card's long form, folded under "More options" since Nov 2026
+  await page.click("#cesMore");
   await page.fill(".studio-editor #cesAnswerText", "Consuls");
   await page.waitForTimeout(300);
 
@@ -179,7 +181,7 @@ async function typeField(page, field, text) {
   check("no community ids in the tree", !isolation.tree);
   check("no community terms in the glossary", isolation.gloss === 0);
   check("nothing written to the admin overlay", !isolation.admin);
-  for (const g of ["challenge", "truefalse", "whosaid", "chrono"]) {
+  for (const g of ["thread", "whatyear", "whoisthis"]) {   // True or False, Who said it? and Timeline are dormant since 2026-11-28
     await page.goto(base + "#" + g, { waitUntil: "load" });
     await page.waitForTimeout(500);
   }

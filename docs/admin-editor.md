@@ -161,6 +161,13 @@ for the `<small>(optional)</small>` labels); the **queue itself stays English**,
 editor.
 · `adminState.tab === "accounts"` is a **retired value**: `restoreAdminUI` drops it so a session saved
 before this change opens on the editor's default tab rather than one that no longer exists.
+· **Report a problem, from a card (Nov 2026).** Every curated card's answer side ends with a small
+"Report" button in its bottom right corner (`cardReportHTML`, last in `buildBack`; never on a community
+card). It opens a sheet (`openCardReport`) whose four reasons map onto the existing kinds —
+fact / typo → `correction`, broken image or link → `bug`, something else → `other`, because the `kind`
+CHECK admits no new value — and sends through `feedbackSend` with `card` + `issue`: the row's `page` is
+`card:<id>`, `meta.card` the id, `meta.issue` the reader's reason. No new table or column. The queue shows
+the id as a link to `#card/<id>` (`.fbq-card`) and the reason as a chip (`.fbq-issue`).
 
 ## The card editor — one live card, and how it saves
 
@@ -232,3 +239,34 @@ count and how many markers the description carries.
 is the only copy of it once the file has been round-tripped, and a serializer that drops the documentation
 is how a file stops explaining itself. It is wired into `autoSaveFiles`, `adminExport` (including its
 download fallback) and `folioSave.files`, each gated on the overlay actually holding something.
+
+## Who said it? — its own tab (Nov 2026, on request)
+
+"Add a new tab with all the Who Said It quotes so I can edit or remove them manually." The remove-only list
+that sat under the daily quotes on the Quotes tab moved to a tab of its own (`data-atab="whosaid"`,
+`adminRenderWhoSaid`), drawn the way True or False's is: every entry of `quotes.js` in file order, Edit (a
+form in place of the row: quotation, speaker, family, era, explanation, sources) and Remove/Restore. Edits are
+the overlay `ADMIN_EDITS.whosaid` — whole replacement entries keyed by the SHIPPED `q`, the shape of
+`ADMIN_EDITS.truefalse` — and removals stay `ADMIN_EDITS.whosaidOff`; `whoSaidPool` applies both, so they
+travel through `content_overrides` like every other delta and `quotes.js` is never rewritten. Typing the
+shipped entry back clears the edit rather than storing a copy.
+
+## Admin → Minigames — every game's own pool (2026-11-28, on request)
+
+"Each minigame's questions and answers should be editable in the Admin edit page." A tab (`data-atab="games"`,
+`adminRenderGames`, borrowing `quotes-mode`; an orchid colour pair, and Feedback now spans both columns again) with a picker of
+every game in `GAME_NAMES`, dormant ones marked. For a game with an authored pool of its own — the crossword (`crossword.js`:
+clue, answer), What year? (`whatyear.js`: event, year), What share? (`pie.js`: question, answer %, explanation) and What
+language? (`whatlang.js`: passage, language name; no Add, since a language also needs its family, branch and script) — every
+item is listed in file order with Edit (a form in place of the row), Remove/Restore, Revert, and Add where cheap
+(`GAME_EDIT_SPECS` holds each game's fields and checks). True or False and Who said it? keep their own tabs and are linked; a
+game dealt from the cards, the glossary, the artefacts or the Atlas says so in one sentence (`GAME_EDIT_ELSEWHERE`).
+
+**The delta is `ADMIN_EDITS.games[game][key]`**: the key is the item's SHIPPED key (the crossword's answer `a`, What year?'s
+sentence `e`, What share?'s question `q`, What language?'s `id`) → the edited fields only, merged over the shipped item, or
+`null` to take it out of play; a key that matches nothing shipped is an item the admin added (the whole item). Typing the shipped
+words back clears the edit, and an emptied game's map is deleted. `normalizeAdminEdits` keeps `games`, so it publishes and adopts
+through `content_overrides` like every other delta. It is applied at READ time by `gamePoolEdited` inside `xwPool`, `wyPool`,
+`piePool` and `whatLangPool` — the True or False pattern, not an `after` hook — so the lazy pool files are never rewritten and a
+late bundle has nothing to clobber. `test-admin-editor.js` §6 guards the tab, the delta's shape, its survival across a reload,
+Remove → null and Restore.

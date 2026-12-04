@@ -122,6 +122,8 @@ function poolBody(name, endAt) {
 const FED = [
   ["buildChallengeQuestions", "return chosen.map", "Multiple Choice"],
   ["chronoPool", "function hashStr", "Timeline"],
+  ["whoIsThisPool", "function whoIsThisPeople", "Who is this? (answers)"],
+  ["whoIsThisPeople", "function whoIsThisDecoys", "Who is this? (decoys)"],
 ];
 for (const [fn, end, label] of FED) {
   const body = poolBody(fn, end);
@@ -281,6 +283,16 @@ const short = [...byYear.entries()].filter(([, a]) => a.length < WY_N);
 ok(!short.length, "every year in the pool has at least " + WY_N + " events",
   short.length ? short.map(([y, a]) => y + " has " + a.length).join(", ") : usable.length + " years");
 ok(usable.length >= 10, "the pool covers at least ten days before a year repeats", usable.length + " years");
+/* Dec 2026, on request: a round's five events name five different states, so every entry lists the states it
+   names in `s`, and every year must hold at least one set of five whose lists share no name — a year that
+   cannot is never dealt, in silence (wyDisjoint). */
+const noS = EVENTS.filter((x) => !Array.isArray(x.s) || x.s.some((k) => typeof k !== "string" || !k.trim()));
+ok(!noS.length, "every entry lists the states it names in `s`", noS.length ? noS[0].e : "");
+const disjointFive = (a) => { const used = new Set(), pick = []; const go = (i) => { if (pick.length === WY_N) return true; for (let j = i; j < a.length; j++) { const s = a[j].s || []; if (s.some((k) => used.has(k))) continue; s.forEach((k) => used.add(k)); pick.push(a[j]); if (go(j + 1)) return true; pick.pop(); s.forEach((k) => used.delete(k)); } return false; }; return go(0); };
+const byYearFull = new Map();
+EVENTS.forEach((x) => { const a = byYearFull.get(x.y) || []; a.push(x); byYearFull.set(x.y, a); });
+const noSet = [...byYearFull.entries()].filter(([, a]) => !disjointFive(a)).map(([y]) => y);
+ok(!noSet.length, "every year holds five events from five different states", noSet.join(", "));
 /* A duplicated sentence inside one year would let the day's five contain the same clue twice — the game
    draws five at random from the year and has no reason to look for it. Across years it is just as wrong:
    the same event cannot have happened twice. */
@@ -300,11 +312,12 @@ const multi = EVENTS.filter((x) => /[.!?]\s+[A-Z]/.test(x.e.replace(/\b([A-Z])\.
 ok(!multi.length, "every entry is a single sentence", multi.length ? multi[0].e : "");
 const noStop = EVENTS.filter((x) => !/[.!?]$/.test(x.e.trim()));
 ok(!noStop.length, "…and ends on a full stop", noStop.length ? noStop[0].e : "");
-// whatyear.js is eagerly loaded, so it has to stay small
+// whatyear.js is a lazy bundle since Nov 2026 (docs/eager-path.md): small, off the eager path, registered in DATA_BUNDLES
 const wySize = fs.statSync(path.join(ROOT, "whatyear.js")).size;
-ok(wySize < 120 * 1024, "whatyear.js is small enough for the eager path", Math.round(wySize / 1024) + " KB");
-ok(/<script src="whatyear\.js"><\/script>/.test(fs.readFileSync(path.join(ROOT, "index.html"), "utf8")),
-  "index.html loads whatyear.js");
+ok(wySize < 120 * 1024, "whatyear.js stays small", Math.round(wySize / 1024) + " KB");
+ok(!/<script src="whatyear\.js"><\/script>/.test(fs.readFileSync(path.join(ROOT, "index.html"), "utf8")) &&
+  /whatyear: \{ files: \["whatyear\.js"\] \}/.test(fs.readFileSync(path.join(ROOT, "app.js"), "utf8")),
+  "whatyear.js is the lazy `whatyear` bundle, not an eager script");
 
 // ---- 8. terms that do not happen at a time ----
 console.log("\n-- terms with no single date --");

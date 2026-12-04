@@ -303,6 +303,45 @@ here verbatim rather than being dropped in the move.
     it — measured as the SLACK between the scroller and the pane inside it, which is exactly the "empty
     space at the bottom" the request names.
 
+## Memory: the card's undo history is patches (2026-11-14)
+
+On a report that the app "lags so much that it crashes" on a tablet, worst with the marker. Measured in
+headless Chromium at an iPad Pro 11 viewport (dpr 2): a revealed card's canvas is 1668×6240 backing pixels
+(42 MB), and every stroke pushed a FULL copy of it onto the undo stack (20 kept) — 875 MB of canvases after
+twenty strokes, past what iOS Safari allows a tab; an unused card already held two (the canvas and an empty
+base snapshot). Now (`wbRecord`, `wbCommitted`, `wbApplyStep`, `wbFreeCanvas` in `app.js`):
+- a step keeps only the rectangle its stroke touched (the points' box, padded by half the line), before and
+  after, cut against ONE committed copy of the canvas made at the first stroke — a card never drawn on has
+  none; a clear is one full-size step; undo/redo paste the rectangle back on the canvas and the copy alike;
+- the highlighter's per-move redraw clears and refills only the stroke's box, over the committed copy, where
+  it repainted the whole canvas on every pointermove and copied the whole canvas per stroke;
+- the patches are capped at `WB_HIST_BYTES` (48 MB) as well as `WB_HIST_MAX` steps; the card canvas has a
+  pixel budget `WB_MAX_PX` (8.4M; iOS refuses a canvas over 16.7M pixels without an error), so a very long
+  card is inked at a little under devicePixelRatio (`WB.scale`, which the live stroke and the box use);
+- every canvas let go (the card's on the next card or page, a resize's copy, a dropped step) is shrunk to
+  0×0 at once — Safari counts a detached canvas against its limit until it is collected.
+Behaviour is unchanged: undo/redo/clear give pixel-identical canvases to the old full-snapshot stack, and a
+real resize still starts the history again. After: twenty strokes hold the canvas, the copy and ~11 MB of
+patches. Re-run `test-whiteboard.js` and `test-draw-cards.js` after touching any of it.
+
+
+## The card's ink is vectors on a screen-sized canvas (2026-11-16)
+
+On a report: "on my tablet, when I write on the empty space below the question, as soon as the answer is
+revealed, all of the lines I've drawn become slightly blurry". Measured in headless Chromium at dpr 2: the
+card's raster canvas covered the whole card, and the pixel budget above (`WB_MAX_PX`) cut a revealed card
+(~3,100 CSS px tall) to 1.80 device pixels per CSS pixel on an iPad in portrait and 1.50 in landscape, so
+`wbResize` resampled the strokes already drawn into the smaller canvas. No budget fixes every card (iOS's
+16.7M-pixel ceiling is ~3,500 px of card at 1194 wide), so the card now uses the book's arrangement
+(`cardInkMount` in `app.js`, the CARD INK block): `setupWhiteboard({ fixed: true })`, a canvas the size of
+the screen at devicePixelRatio, and the strokes kept as a list (`inkRecord`) and repainted by `inkReplay` on
+a resize, a reveal and every scroll frame. A point is kept in CSS pixels from the stage's top-left corner
+(the frame is a constant 1000), where the raster canvas had its origin, so a stroke stays over the words it
+was drawn on when the answer opens; the ink is clipped at the stage's top (`inkReplay`'s `clipTop`), where
+the old canvas began. Undo, redo and Clear are the stroke-list snapshots the book uses, and they now
+survive a resize. Nothing is stored. The raster path (`wbRecord`, `wbCommitted`, the patches) is kept for a
+caller with no vector backend; no page uses it now. Re-run `test-whiteboard.js` and `test-draw-cards.js`
+after touching it.
 
 ---
 

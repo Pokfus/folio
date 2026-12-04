@@ -333,12 +333,12 @@ description that must not be written from one tradition's usage alone.
 ### Prehistory and the Indus cities — `in-prehistory`
 
     in-001  The Indian subcontinent
-    in-002  The prehistory of South Asia
+    in-002  South Asian Stone Age
     in-003  Bhimbetka rock shelters
-    in-004  The South Asian Neolithic
+    in-004  Neolithic (in South Asia)
     in-005  Mehrgarh
     in-006  Indus Valley Civilisation
-    in-007  The discovery of the Indus cities
+    in-007  Archaeological Survey of India and the discovery of the Indus cities
     in-008  Harappa
     in-009  Mohenjo-daro
     in-010  The Great Bath
@@ -359,13 +359,13 @@ description that must not be written from one tradition's usage alone.
     in-025  Indus trade with Mesopotamia
     in-026  Meluhha
     in-027  Indus religion
-    in-028  The absence of palaces and temples in the Indus cities
+    in-028  Indus political organisation
     in-029  The Ghaggar-Hakra and the Sarasvati question
     in-030  The decline of the Indus cities
     in-031  The Late Harappan period
     in-032  Ochre Coloured Pottery culture
-    in-033  The Aryan migration debate
-    in-034  Ancient DNA and South Asian ancestry
+    in-033  Indo-Aryan migrations (the debate over them)
+    in-034  Ancestral North Indians
     in-035  Indo-Aryan languages
     in-036  Dravidian languages
     in-037  Munda languages
@@ -379,10 +379,10 @@ description that must not be written from one tradition's usage alone.
     in-042  Vedas
     in-043  Rigveda
     in-044  Vedic Sanskrit
-    in-045  The oral transmission of the Vedas
-    in-046  The dating of the Vedas
-    in-047  The Vedic pastoral economy
-    in-048  The Vedic tribes
+    in-045  Vedic chant, the recitation that carried the Vedas
+    in-046  Mitanni and the dating of the Vedas
+    in-047  Pastoralism in the Rigvedic economy
+    in-048  Jana, the Vedic tribe
     in-049  Battle of the Ten Kings
     in-050  Sapta Sindhu
     in-051  Historical Vedic religion
@@ -390,31 +390,31 @@ description that must not be written from one tradition's usage alone.
     in-053  Agni
     in-054  Varuna
     in-055  Soma
-    in-056  The Vedic sacrifice
+    in-056  Shrauta, the solemn Vedic sacrifices
     in-057  Yajna
     in-058  Ashvamedha
-    in-059  The Vedic priesthood
+    in-059  Brahmin, the Vedic priesthood
     in-060  Purusha Sukta
     in-061  Varna
     in-062  The later Vedic period
-    in-063  The eastward movement into the Ganges plain
-    in-064  Iron and the clearing of the Ganges forests
+    in-063  Videgha Mathava, the legend of the eastward movement
+    in-064  Shyama ayas, the Vedic 'dusky metal', and the forest-clearing debate
     in-065  Painted Grey Ware culture
     in-066  Kuru kingdom
     in-067  Panchala
     in-068  Videha
-    in-069  Vedic kingship
+    in-069  Rajasuya, the royal consecration
     in-070  The sabha and the samiti
-    in-071  Yajurveda and Samaveda
+    in-071  Yajurveda, with the Samaveda
     in-072  Atharvaveda
     in-073  Brahmanas
     in-074  Aranyakas
     in-075  Upanishads
-    in-076  Brahman and atman
+    in-076  Atman, the self identified with brahman
     in-077  Karma
     in-078  Samsara
     in-079  Moksha
-    in-080  The Vedic legacy
+    in-080  Shruti, the Vedas as revealed scripture
 
 ### The Mahajanapadas and the new religions — `in-mahajanapadas`
 
@@ -423,36 +423,36 @@ description that must not be written from one tradition's usage alone.
     in-083  Magadha
     in-084  Rajagriha
     in-085  Kosala
-    in-086  Vatsa and Avanti
+    in-086  Avanti
     in-087  Vajji
     in-088  The gana-sangha republics
     in-089  Bimbisara
     in-090  Ajatashatru
     in-091  The rise of Pataliputra
-    in-092  The Shishunaga and Nanda dynasties
+    in-092  The Nanda dynasty and the Shishunagas before it
     in-093  Northern Black Polished Ware
     in-094  Punch-marked coins
     in-095  Shreni
     in-096  The sramana movement
     in-097  The Buddha
-    in-098  The life of the Buddha
+    in-098  The Great Renunciation: the life as the traditions tell it
     in-099  Four Noble Truths
     in-100  Noble Eightfold Path
-    in-101  The first sermon at Sarnath
+    in-101  Dhammacakkappavattana Sutta
     in-102  Sangha
-    in-103  Early Buddhist monasticism
+    in-103  Vinaya
     in-104  Mahavira
     in-105  Jainism
     in-106  Ahimsa
     in-107  Anekantavada
     in-108  Ajivika
-    in-109  Materialist and sceptical schools in ancient India
-    in-110  The Achaemenid provinces in the Indus
+    in-109  Charvaka
+    in-110  Hindush
     in-111  Alexander's Indian campaign
     in-112  Battle of the Hydaspes
     in-113  Porus
-    in-114  Greek accounts of India
-    in-115  The Indian world in 400 BCE
+    in-114  Ctesias
+    in-115  Jambudvipa
 
 ### The Mauryan Empire — `in-mauryas`
 
@@ -460,44 +460,44 @@ description that must not be written from one tradition's usage alone.
     in-117  Chandragupta Maurya
     in-118  Chanakya
     in-119  Arthashastra
-    in-120  The Mauryan seizure of Magadha
-    in-121  The treaty with Seleucus
+    in-120  Dhana Nanda
+    in-121  Seleucid–Mauryan War
     in-122  Megasthenes
     in-123  Indica
     in-124  Bindusara
     in-125  Ashoka
     in-126  Kalinga War
-    in-127  Ashoka's conversion
+    in-127  Minor Rock Edicts
     in-128  Ashoka's dhamma
     in-129  Edicts of Ashoka
-    in-130  The rock edicts
-    in-131  The pillar edicts
+    in-130  Major Rock Edicts
+    in-131  Major Pillar Edicts
     in-132  Pillars of Ashoka
     in-133  Lion Capital of Ashoka
     in-134  The decipherment of Brahmi
     in-135  Brahmi script
     in-136  Kharosthi
-    in-137  Ashoka's Buddhist missions
+    in-137  Dhammavijaya
     in-138  Third Buddhist council
-    in-139  The mission to Sri Lanka
-    in-140  Mauryan administration
-    in-141  The Mauryan provinces
-    in-142  Mauryan revenue
-    in-143  Mauryan roads
-    in-144  Pataliputra under the Mauryas
+    in-139  Mahinda
+    in-140  Mahamatra
+    in-141  Tosali
+    in-142  Lumbini pillar inscription
+    in-143  Uttarapatha
+    in-144  Kumrahar
     in-145  Mauryan art
     in-146  Didarganj Yakshi
-    in-147  Mauryan stupas
+    in-147  Dharmarajika Stupa
     in-148  Sanchi
-    in-149  The fall of the Mauryas
-    in-150  Ashoka in modern India
+    in-149  Brihadratha Maurya
+    in-150  Ashoka Chakra
 
 ### After the Mauryas — `in-after-mauryas`
 
     in-151  Shunga Empire
     in-152  Pushyamitra Shunga
     in-153  Bharhut
-    in-154  The gateways of Sanchi
+    in-154  Torana
     in-155  Indo-Greek Kingdom
     in-156  Menander I
     in-157  Milinda Panha
@@ -510,15 +510,15 @@ description that must not be written from one tradition's usage alone.
     in-164  Mahayana
     in-165  Greco-Buddhist art
     in-166  Mathura art
-    in-167  The first images of the Buddha
+    in-167  Buddhist aniconism
     in-168  Satavahana dynasty
-    in-169  The Deccan under the Satavahanas
+    in-169  Gautamiputra Satakarni
     in-170  Sangam period
-    in-171  The Chera, Chola and Pandya kingdoms of the Sangam age
-    in-172  Roman trade with India
+    in-171  Three Crowned Kings
+    in-172  Indo-Roman trade
     in-173  Periplus of the Erythraean Sea
-    in-174  The monsoon trade of the Indian Ocean
-    in-175  Merchant guilds in early India
+    in-174  Hippalus
+    in-175  Nigama
 
 ### The Gupta age — `in-guptas`
 
@@ -527,57 +527,57 @@ description that must not be written from one tradition's usage alone.
     in-178  Samudragupta
     in-179  Allahabad pillar inscription
     in-180  Chandragupta II
-    in-181  Gupta administration
-    in-182  Gupta land grants
+    in-181  Vishaya
+    in-182  Agrahara
     in-183  Faxian
-    in-184  Gupta coinage
+    in-184  Dinara
     in-185  Iron pillar of Delhi
-    in-186  Gupta temple architecture
+    in-186  Dashavatara Temple
     in-187  Ajanta Caves
-    in-188  Gupta sculpture
+    in-188  Sarnath school
     in-189  Kalidasa
     in-190  Abhijnanashakuntalam
     in-191  Aryabhata
     in-192  Varahamihira
     in-193  Nalanda
     in-194  Puranas
-    in-195  The Gupta golden age question
+    in-195  Golden age
     in-196  Alchon Huns
-    in-197  The fall of the Guptas
+    in-197  Skandagupta
     in-198  Harsha
     in-199  Xuanzang
-    in-200  The end of the classical age
+    in-200  Maukhari dynasty
 
 ## Early Medieval India
 
 ### The northern kingdoms — `in-north-kingdoms`
 
     in-201  Early medieval India
-    in-202  The tripartite struggle for Kanauj
+    in-202  Tripartite Struggle
     in-203  Gurjara-Pratihara dynasty
     in-204  Pala Empire
-    in-205  Buddhism under the Palas
+    in-205  Somapura Mahavihara
     in-206  Vikramashila
-    in-207  Rashtrakuta intervention in the north
+    in-207  Govinda III
     in-208  Rajput
     in-209  Chahamanas of Shakambhari
     in-210  Prithviraj Chauhan
     in-211  Chandela dynasty
-    in-212  Khajuraho
+    in-212  Khajuraho Group of Monuments
     in-213  Paramara dynasty
     in-214  Chaulukya dynasty
     in-215  Dilwara Temples
-    in-216  Kashmir under the Karkotas and the Loharas
+    in-216  Karkota dynasty
     in-217  Rajatarangini
     in-218  Sena dynasty
     in-219  Eastern Ganga dynasty
     in-220  Konark Sun Temple
-    in-221  The feudalism debate in early medieval India
-    in-222  The temple as an institution
+    in-221  Indian feudalism
+    in-222  Hindu temple
     in-223  Brahmadeya
-    in-224  The vernacular turn
+    in-224  Kavirajamarga
     in-225  Mahmud of Ghazni
-    in-226  The raid on Somnath
+    in-226  Somnath temple
     in-227  Al-Biruni
     in-228  Muhammad of Ghor
     in-229  Battles of Tarain
@@ -585,14 +585,14 @@ description that must not be written from one tradition's usage alone.
 
 ### The Deccan: Chalukyas and Rashtrakutas — `in-deccan-early`
 
-    in-231  The Deccan in the early medieval period
+    in-231  Dakshinapatha
     in-232  Vakataka dynasty
     in-233  Chalukya dynasty
     in-234  Pulakeshin II
     in-235  Badami cave temples
-    in-236  Aihole and Pattadakal
+    in-236  Pattadakal
     in-237  Rashtrakuta dynasty
-    in-238  Krishna I of the Rashtrakutas
+    in-238  Krishna I
     in-239  Kailasa temple
     in-240  Ellora Caves
     in-241  Elephanta Caves
@@ -603,61 +603,61 @@ description that must not be written from one tradition's usage alone.
     in-246  Warangal
     in-247  Hoysala Empire
     in-248  Hoysala architecture
-    in-249  Belur and Halebidu
-    in-250  The trade routes of the Deccan
+    in-249  Chennakeshava Temple
+    in-250  Tagara
     in-251  Basava
     in-252  Lingayatism
-    in-253  The Deccan ports and the Indian Ocean
-    in-254  Jainism in the Deccan
-    in-255  The Deccan in 1300
+    in-253  Motupalli
+    in-254  Shravanabelagola
+    in-255  Malik Kafur
 
 ### The Tamil south and the Cholas — `in-south-early`
 
-    in-256  The Tamil country
+    in-256  Tamilakam
     in-257  Pallava dynasty
     in-258  Mahendravarman I
     in-259  Narasimhavarman I
     in-260  Mamallapuram
     in-261  Shore Temple
     in-262  Kanchipuram
-    in-263  Pallava rock-cut architecture
-    in-264  The Pallava–Chalukya wars
+    in-263  Pancha Rathas
+    in-264  Pallava–Chalukya wars
     in-265  Pandya dynasty
     in-266  Madurai
-    in-267  The bhakti movement in the Tamil country
+    in-267  Tamil bhakti
     in-268  Alvars
     in-269  Nayanars
     in-270  Tevaram
-    in-271  The decline of Buddhism and Jainism in the Tamil country
+    in-271  Koon Pandiyan
     in-272  Chola dynasty
     in-273  Vijayalaya Chola
     in-274  Rajaraja I
     in-275  Brihadisvara Temple
     in-276  Rajendra I
-    in-277  The Chola expedition to the Ganges
-    in-278  The Chola raid on Srivijaya
+    in-277  Chola expedition to the Ganges
+    in-278  Chola invasion of Srivijaya
     in-279  Gangaikonda Cholapuram
     in-280  Chola bronzes
     in-281  Nataraja
     in-282  Chola administration
-    in-283  The Chola village assembly
+    in-283  Sabha
     in-284  Uttiramerur inscriptions
-    in-285  The Chola temple economy
-    in-286  Chola inscriptions as a historical source
-    in-287  The nadu and the nagaram
-    in-288  Tamil merchant guilds overseas
-    in-289  The Cholas and Sri Lanka
-    in-290  The Cholas and Southeast Asia
-    in-291  Indian influence in Southeast Asia
-    in-292  The decline of the Cholas
-    in-293  The later Pandyas
-    in-294  Foreign travellers in south India
+    in-285  Devadana
+    in-286  Meykkirti
+    in-287  Nagaram
+    in-288  Ainnurruvar
+    in-289  Chola conquest of Anuradhapura
+    in-290  Chudamani Vihara
+    in-291  Greater India
+    in-292  Kopperunchinga I
+    in-293  Jatavarman Sundara Pandyan I
+    in-294  Ma'bar
     in-295  Ramanuja
     in-296  Vishishtadvaita
     in-297  Madhvacharya
     in-298  Sri Vaishnavism
-    in-299  The south Indian temple town
-    in-300  The south on the eve of the sultanates
+    in-299  Srirangam
+    in-300  Pandyan Civil War
 
 ## Sultanates and Successor States
 
@@ -665,79 +665,79 @@ description that must not be written from one tradition's usage alone.
 
     in-301  Delhi Sultanate
     in-302  Qutb al-Din Aibak
-    in-303  Mamluk dynasty of Delhi
+    in-303  Mamluk dynasty
     in-304  Qutb Minar
     in-305  Quwwat-ul-Islam Mosque
     in-306  Iltutmish
     in-307  Razia Sultana
-    in-308  The Forty
+    in-308  Chihalgani
     in-309  Balban
-    in-310  The Mongol threat to the Delhi Sultanate
+    in-310  Mongol invasions of India
     in-311  Khalji dynasty
     in-312  Alauddin Khalji
-    in-313  Alauddin Khalji's market controls
-    in-314  Alauddin Khalji's revenue reforms
-    in-315  The Khalji conquests in Gujarat and Rajasthan
-    in-316  The siege of Chittorgarh, 1303
-    in-317  Malik Kafur's southern campaigns
+    in-313  Market reforms of Alauddin Khalji
+    in-314  Revenue reforms of Alauddin Khalji
+    in-315  Khalji conquest of Gujarat
+    in-316  Siege of Chittorgarh
+    in-317  Malik Kafur's invasion of the Pandya kingdom
     in-318  Tughlaq dynasty
     in-319  Muhammad bin Tughlaq
-    in-320  The transfer of the capital to Daulatabad
-    in-321  The token currency of Muhammad bin Tughlaq
+    in-320  Transfer of the capital to Daulatabad
+    in-321  Token currency of Muhammad bin Tughlaq
     in-322  Firuz Shah Tughlaq
     in-323  Iqta
-    in-324  The administration of the Delhi Sultanate
-    in-325  The army of the Delhi Sultanate
-    in-326  The coinage of the Delhi Sultanate
+    in-324  Administration of the Delhi Sultanate
+    in-325  Army of the Delhi Sultanate
+    in-326  Tanka
     in-327  Indo-Islamic architecture
     in-328  Amir Khusrau
-    in-329  Persian in India
-    in-330  The Sufi orders in India
+    in-329  Persian language in the Indian subcontinent
+    in-330  Silsila
     in-331  Chishti order
     in-332  Nizamuddin Auliya
     in-333  Timur's invasion of India
-    in-334  The sack of Delhi in 1398
+    in-334  Timur's sack of Delhi
     in-335  Sayyid dynasty
     in-336  Lodi dynasty
     in-337  Ibrahim Lodi
-    in-338  The regional sultanates
+    in-338  Jaunpur Sultanate
     in-339  Bengal Sultanate
-    in-340  The Gujarat and Malwa sultanates
+    in-340  Gujarat Sultanate
 
 ### Vijayanagara — `in-vijayanagara`
 
     in-341  Vijayanagara Empire
-    in-342  The founding of Vijayanagara
+    in-342  Sangama dynasty
     in-343  Hampi
-    in-344  The city of Vijayanagara
+    in-344  Vijayanagara
     in-345  Vijayanagara architecture
     in-346  Virupaksha Temple
     in-347  Vittala Temple
-    in-348  Vijayanagara kingship
-    in-349  The nayaka system
-    in-350  Amara-nayaka
+    in-348  Mahanavami
+    in-349  Nayankara system
+    in-350  Amaranayaka
     in-351  Deva Raya II
     in-352  Krishnadevaraya
     in-353  Amuktamalyada
-    in-354  Vijayanagara and the horse trade
-    in-355  The Vijayanagara army
-    in-356  Foreign travellers at Vijayanagara
-    in-357  Domingo Paes and Abdur Razzaq
-    in-358  Vijayanagara and the Deccan sultanates
+    in-354  Vijayanagara horse trade
+    in-355  Vijayanagara army
+    in-356  Niccolo de' Conti
+    in-357  Domingo Paes
+    in-358  Raichur Doab
     in-359  Battle of Talikota
-    in-360  The sack of Vijayanagara
+    in-360  Sack of Vijayanagara
     in-361  Aravidu dynasty
-    in-362  The nayaka kingdoms
+    in-362  Thanjavur Nayak kingdom
     in-363  Madurai Nayak dynasty
-    in-364  The Ashtadiggajas
-    in-365  The Vijayanagara legacy
+    in-364  Ashtadiggajas
+    in-365  Mysore Dasara
 
 ### The Deccan sultanates and the regional kingdoms — `in-deccan-sultanates`
 
     in-366  Bahmani Sultanate
     in-367  Mahmud Gawan
-    in-368  Gulbarga and Bidar
-    in-369  The breakup of the Bahmani Sultanate
+    in-368  Gulbarga
+    in-369  Bidar Sultanate
     in-370  Deccan sultanates
     in-371  Ahmadnagar Sultanate
     in-372  Adil Shahi dynasty
@@ -749,26 +749,26 @@ description that must not be written from one tradition's usage alone.
     in-378  Malik Ambar
     in-379  Deccani painting
     in-380  Dakhini
-    in-381  The Rajput states
+    in-381  Rajputana
     in-382  Mewar
     in-383  Rana Kumbha
     in-384  Rana Sanga
-    in-385  Marwar and Amber
-    in-386  Kashmir under Zain-ul-Abidin
-    in-387  The Gajapati kingdom
-    in-388  The Ahom expansion in Assam
-    in-389  Kerala before the Portuguese
-    in-390  Zamorin of Calicut
-    in-391  The Malabar pepper trade
-    in-392  The Jewish and Christian communities of Kerala
-    in-393  The arrival of Vasco da Gama
-    in-394  Portuguese India
-    in-395  Goa under the Portuguese
+    in-385  Marwar
+    in-386  Zain-ul-Abidin
+    in-387  Gajapati Empire
+    in-388  Suhungmung
+    in-389  Malabar Coast
+    in-390  Zamorin
+    in-391  Black pepper
+    in-392  Cochin Jews
+    in-393  Vasco da Gama
+    in-394  Carreira da India
+    in-395  Old Goa
     in-396  Afonso de Albuquerque
-    in-397  The cartaz system
+    in-397  Cartaz
     in-398  Estado da India
-    in-399  The Indian Ocean in the sixteenth century
-    in-400  India on the eve of the Mughals
+    in-399  Battle of Diu
+    in-400  Daulat Khan Lodi
 
 ## The Mughals
 
@@ -784,22 +784,22 @@ description that must not be written from one tradition's usage alone.
     in-408  Sur Empire
     in-409  Sher Shah Suri's administration
     in-410  Grand Trunk Road
-    in-411  The rupee
+    in-411  Rupee
     in-412  Humayun's exile and return
     in-413  Humayun's Tomb
     in-414  Akbar
     in-415  Second Battle of Panipat
     in-416  Bairam Khan
     in-417  Akbar's conquests
-    in-418  The siege of Chittorgarh, 1568
-    in-419  Akbar and the Rajputs
+    in-418  Akbar's siege of Chittorgarh
+    in-419  Akbar's Rajput policy
     in-420  Battle of Haldighati
     in-421  Maharana Pratap
-    in-422  The abolition of the jizya
+    in-422  Abolition of the jizya
     in-423  Mansabdar
     in-424  Zabt
     in-425  Todar Mal
-    in-426  Akbar's administration
+    in-426  Administration of Akbar
     in-427  Subah
     in-428  Din-i Ilahi
     in-429  Ibadat Khana
@@ -808,21 +808,21 @@ description that must not be written from one tradition's usage alone.
     in-432  Akbarnama
     in-433  Ain-i-Akbari
     in-434  Fatehpur Sikri
-    in-435  Mughal painting under Akbar
-    in-436  The Mughal translation bureau
-    in-437  The Navaratnas of Akbar's court
+    in-435  Mughal painting
+    in-436  Razmnama
+    in-437  Navaratnas
     in-438  Tansen
-    in-439  Akbar and the Jesuits
-    in-440  Akbar in retrospect
+    in-439  Jesuit missions to Akbar
+    in-440  Akbar's tomb
 
 ### Jahangir to Aurangzeb — `in-high-mughal`
 
     in-441  Jahangir
-    in-442  The revolt of Khusrau
+    in-442  Revolt of Khusrau
     in-443  Nur Jahan
     in-444  Jahangirnama
     in-445  Mughal painting under Jahangir
-    in-446  The embassy of Thomas Roe
+    in-446  Thomas Roe
     in-447  Shah Jahan
     in-448  Taj Mahal
     in-449  Mumtaz Mahal
@@ -830,167 +830,167 @@ description that must not be written from one tradition's usage alone.
     in-451  Red Fort
     in-452  Peacock Throne
     in-453  Mughal architecture under Shah Jahan
-    in-454  The Mughal campaigns in the Deccan
-    in-455  The Deccan famine of 1630–1632
+    in-454  Shah Jahan's Deccan campaigns
+    in-455  Deccan famine of 1630–1632
     in-456  Dara Shikoh
-    in-457  The Mughal war of succession of 1657
+    in-457  Mughal war of succession
     in-458  Aurangzeb
     in-459  Aurangzeb's religious policy
-    in-460  The reimposition of the jizya
+    in-460  Reimposition of the jizya
     in-461  Aurangzeb's Deccan wars
     in-462  Shivaji
-    in-463  The founding of the Maratha state
-    in-464  Maratha guerrilla warfare
+    in-463  Coronation of Shivaji
+    in-464  Ganimi kava
     in-465  Sambhaji
-    in-466  The Maratha war of independence
-    in-467  The Sikh gurus and the Mughals
-    in-468  The execution of Guru Tegh Bahadur
+    in-466  Maratha War of Independence
+    in-467  Miri piri
+    in-468  Execution of Guru Tegh Bahadur
     in-469  Guru Gobind Singh
-    in-470  The Jat and Satnami risings
-    in-471  The Mughal nobility
-    in-472  The jagirdari crisis
-    in-473  The Mughal economy at its height
-    in-474  The death of Aurangzeb
-    in-475  Explaining the Mughal decline
+    in-470  Satnami revolt
+    in-471  Umara
+    in-472  Jagirdari crisis
+    in-473  Mughal economy
+    in-474  Death of Aurangzeb
+    in-475  Decline of the Mughal Empire
 
 ### The successor states — `in-mughal-successors`
 
-    in-476  The later Mughals
-    in-477  The Mughal succession crises after 1707
-    in-478  The Sayyid brothers
-    in-479  Nader Shah's invasion of India
-    in-480  The sack of Delhi in 1739
+    in-476  Later Mughals
+    in-477  Battle of Jajau
+    in-478  Sayyid brothers
+    in-479  Battle of Karnal
+    in-480  Nader Shah's sack of Delhi
     in-481  Ahmad Shah Durrani
     in-482  Third Battle of Panipat
     in-483  Maratha Empire
     in-484  Peshwa
     in-485  Baji Rao I
-    in-486  The Maratha confederacy
-    in-487  Chauth and sardeshmukhi
+    in-486  Maratha Confederacy
+    in-487  Chauth
     in-488  Nizam of Hyderabad
-    in-489  The Nawabs of Bengal
+    in-489  Nawab of Bengal
     in-490  Murshid Quli Khan
     in-491  Awadh
-    in-492  The Rohillas
+    in-492  Rohillas
     in-493  Hyder Ali
     in-494  Tipu Sultan
     in-495  Sikh Empire
     in-496  Ranjit Singh
-    in-497  The Rajput states in the eighteenth century
-    in-498  The eighteenth century: decline or transition
-    in-499  The regional courts of the eighteenth century
-    in-500  India in 1750
+    in-497  Jai Singh II
+    in-498  Successor states
+    in-499  Lucknow
+    in-500  Balaji Baji Rao
 
 ## Company and Crown
 
 ### The East India Company — `in-company`
 
     in-501  East India Company
-    in-502  The founding of the East India Company
-    in-503  Surat and the first factories
-    in-504  Madras, Bombay and Calcutta
-    in-505  The Company and the Mughal court
-    in-506  The Anglo-French rivalry in India
+    in-502  James Lancaster
+    in-503  Surat
+    in-504  Presidency towns
+    in-505  Child's War
+    in-506  French East India Company
     in-507  Joseph François Dupleix
     in-508  Carnatic Wars
     in-509  Robert Clive
     in-510  Battle of Plassey
     in-511  Siraj ud-Daulah
     in-512  Battle of Buxar
-    in-513  The grant of the diwani
-    in-514  The dual government of Bengal
+    in-513  Treaty of Allahabad
+    in-514  Dual government
     in-515  Bengal famine of 1770
-    in-516  Regulating Act 1773
+    in-516  Regulating Act of 1773
     in-517  Warren Hastings
-    in-518  The impeachment of Warren Hastings
-    in-519  Pitt's India Act
+    in-518  Impeachment of Warren Hastings
+    in-519  Pitt’s India Act
     in-520  Charles Cornwallis
     in-521  Permanent Settlement
-    in-522  The ryotwari and mahalwari settlements
+    in-522  Ryotwari system
     in-523  Anglo-Mysore Wars
     in-524  Siege of Seringapatam
     in-525  Anglo-Maratha Wars
     in-526  Subsidiary alliance
     in-527  Richard Wellesley
     in-528  Doctrine of lapse
-    in-529  The annexation of Awadh
+    in-529  Wajid Ali Shah
     in-530  Anglo-Sikh Wars
-    in-531  The annexation of Punjab
-    in-532  The Company army and the sepoys
-    in-533  The Company's revenue state
-    in-534  Company rule and Indian merchants
+    in-531  Punjab Province
+    in-532  Sepoy
+    in-533  District collector
+    in-534  Dwarkanath Tagore
     in-535  Charter Act of 1813
     in-536  Charter Act of 1833
-    in-537  The end of the Company's monopoly
+    in-537  Jardine Matheson
     in-538  Anglo-Burmese Wars
-    in-539  The Company's Indian empire in 1856
-    in-540  How the Company conquered India
+    in-539  Company Raj
+    in-540  Presidency armies
 
 ### The Raj — `in-raj`
 
     in-541  Indian Rebellion of 1857
-    in-542  The greased cartridges
+    in-542  Enfield rifle
     in-543  Mangal Pandey
-    in-544  The siege of Delhi
+    in-544  Siege of Delhi
     in-545  Bahadur Shah Zafar
-    in-546  The siege of Lucknow
+    in-546  Siege of Lucknow
     in-547  Rani of Jhansi
     in-548  Tantia Tope
-    in-549  The suppression of the rebellion
-    in-550  Interpreting 1857
+    in-549  Blowing from a gun
+    in-550  Indian War of Independence
     in-551  Government of India Act 1858
     in-552  British Raj
     in-553  Viceroy of India
     in-554  Indian Civil Service
     in-555  Princely state
-    in-556  The Indian Army after 1857
+    in-556  British Indian Army
     in-557  Martial race
-    in-558  Indian railways under the Raj
-    in-559  The telegraph and the post in India
+    in-558  Indian railways
+    in-559  Indian Post Office
     in-560  Census of India
-    in-561  Colonial law and the Indian codes
-    in-562  English education in India
-    in-563  Macaulay's Minute on Indian Education
-    in-564  The Indian universities
-    in-565  The Indian press under the Raj
+    in-561  Indian Penal Code
+    in-562  Wood's despatch
+    in-563  Macaulay's Minute
+    in-564  University of Calcutta
+    in-565  Vernacular Press Act
     in-566  Lord Curzon
     in-567  Delhi Durbar
-    in-568  The late Victorian famines in India
-    in-569  Famine policy and its critics
-    in-570  Indian indenture
-    in-571  The Indian diaspora
-    in-572  Indian soldiers in Britain's wars
-    in-573  India in the First World War
-    in-574  India in the Second World War
+    in-568  Great Famine of 1876–1878
+    in-569  Indian Famine Codes
+    in-570  Indian indenture system
+    in-571  Indian diaspora
+    in-572  British expedition to Abyssinia
+    in-573  Indian Army in the First World War
+    in-574  Indian Army in the Second World War
     in-575  Bengal famine of 1943
 
 ### Colonial rule and its consequences — `in-colonial-impact`
 
-    in-576  The economic impact of colonial rule on India
+    in-576  Great Divergence
     in-577  Drain of wealth
     in-578  Dadabhai Naoroji
-    in-579  Deindustrialisation in colonial India
-    in-580  The Indian handloom weavers
-    in-581  The Lancashire trade and Indian cloth
-    in-582  Plantation agriculture in India
-    in-583  Indigo and the indigo revolt
-    in-584  Opium and the China trade
-    in-585  The commercialisation of Indian agriculture
-    in-586  Rural indebtedness in colonial India
-    in-587  Indian industry under the Raj
-    in-588  The Tata enterprises
-    in-589  Colonial urbanisation in India
-    in-590  Public health and epidemics in colonial India
-    in-591  The plague of 1896 and its policing
-    in-592  Colonial forestry in India
+    in-579  Deindustrialisation
+    in-580  Dhaka muslin
+    in-581  Calico Acts
+    in-582  Assam tea
+    in-583  Indigo revolt
+    in-584  Opium Wars
+    in-585  Punjab Canal Colonies
+    in-586  Deccan Riots
+    in-587  Bombay Spinning and Weaving Company
+    in-588  Tata Iron and Steel Company
+    in-589  hill station
+    in-590  First cholera pandemic
+    in-591  Epidemic Diseases Act
+    in-592  Indian Forest Act
     in-593  Great Trigonometrical Survey
-    in-594  Orientalism and Indology
+    in-594  Indology
     in-595  Asiatic Society
-    in-596  Colonial ethnography and the making of caste categories
+    in-596  Herbert Hope Risley
     in-597  Criminal Tribes Act
-    in-598  Personal law in colonial India
-    in-599  Sati and its abolition
-    in-600  Widow remarriage and social reform legislation
+    in-598  Anglo-Hindu law
+    in-599  Sati
+    in-600  Hindu Widows' Remarriage Act
     in-601  The Age of Consent Act
     in-602  Christian missionaries in colonial India
     in-603  Colonial architecture in India

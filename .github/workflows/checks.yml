@@ -89,6 +89,9 @@ jobs:
       - name: test-date-line
         if: ${{ !cancelled() }}
         run: node .claude/test-date-line.js
+      - name: test-date-cites
+        if: ${{ !cancelled() }}
+        run: node .claude/test-date-cites.js
       - name: test-difficulty
         if: ${{ !cancelled() }}
         run: node .claude/test-difficulty.js
@@ -101,6 +104,9 @@ jobs:
       - name: test-streak-chest
         if: ${{ !cancelled() }}
         run: node .claude/test-streak-chest.js
+      - name: test-chest-sources
+        if: ${{ !cancelled() }}
+        run: node .claude/test-chest-sources.js
       - name: test-tense-notes
         if: ${{ !cancelled() }}
         run: node .claude/test-tense-notes.js
@@ -257,6 +263,28 @@ jobs:
       - name: build-ww2-slice --check (Atlas v2, the Second World War window's slice of the history file)
         if: ${{ !cancelled() }}
         run: node --max-old-space-size=4000 .claude/atlas-build/build-ww2-slice.js --check
+      # THE LAZY ADMIN-1 LAYER (2026-11-14; docs/atlas-v2-admin1-layer.md): atlas/data/admin1.bin, India's states and union territories laid onto the committed core.
+      # build-admin1.js --check rebuilds it offline from admin1-spec.json, the committed Natural Earth extract admin1-source.json and topology.bin, and fails when the file or
+      # its twin lags; check-admin1.js proves the core's build id, every core reference at every level, each country tiled by its units, no unit outside its parent,
+      # the spec and the file in step, every seat inside its unit, and the five file:// twins under 12 MB.
+      - name: build-admin1 --check (Atlas v2, the lazy admin-1 layer)
+        if: ${{ !cancelled() }}
+        run: node .claude/atlas-build/build-admin1.js --check
+      - name: check-admin1 (Atlas v2, the lazy admin-1 layer)
+        if: ${{ !cancelled() }}
+        run: node .claude/atlas-build/check-admin1.js
+      # THE BORDER PACKS (2026-11-20; docs/atlas-v2-border-packs.md): atlas/data/borders/<pack>.bin, states the card windows draw that history.bin does not carry.
+      # check-border-packs.js proves each pack's header, core, sources, states and years against border-packs.json, every ring closing at every level, the index
+      # border-packs.js, the budgets and every card that names a pack's state; --rebuild runs build-history.js --pack <name> --check for each pack, offline from
+      # the committed extract border-packs-source.json, and fails unless the rebuild is byte-identical.
+      - name: check-border-packs --rebuild (Atlas v2, the border packs)
+        if: ${{ !cancelled() }}
+        run: node .claude/atlas-build/check-border-packs.js --rebuild
+      # A CARD WINDOW'S SET OF AREAS (2026-11-20, us-084's reservations): build-area-sets.js --check reads atlas/data/us-reservations.js offline — its sources header
+      # equal to sources.json's Census entry, both parts present, every vertex inside the United States, the 200 KB budget (it regenerates byte for byte only where the source is cached).
+      - name: build-area-sets --check (Atlas v2, a card window's set of areas)
+        if: ${{ !cancelled() }}
+        run: node .claude/atlas-build/build-area-sets.js --check
       - name: test-war-sides (Atlas v2, the war sides on the built topology)
         if: ${{ !cancelled() }}
         run: node --max-old-space-size=4000 .claude/test-war-sides.js
@@ -281,12 +309,267 @@ jobs:
       - name: artefact split intact
         if: ${{ !cancelled() }}
         run: node .claude/split-artefacts.js --check
+      # The Library (Nov 2026 audit). Three gates, all offline and a few seconds each: the catalogue row,
+      # the importer's entry and the shipped file of every book agree (five books once fell off the shelf
+      # through a merge that left valid JavaScript); every emendation in .claude/book-emend.json is applied
+      # and every book is in the house form, with its glossOff lines as .claude/book-gloss-off.json gives
+      # them; and the reader's quotation-mark pass changes no length and leaves no straight mark.
+      - name: check-library (the Library's three tables agree)
+        if: ${{ !cancelled() }}
+        run: node .claude/check-library.js
+      - name: build-pron --check (the read-aloud's pronunciation lexicons are current)
+        if: ${{ !cancelled() }}
+        run: |
+          node .claude/build-pron.js --self-test
+          node .claude/build-pron.js --check
+      - name: test-listen-segment (the read-aloud's sentence splitter)
+        if: ${{ !cancelled() }}
+        run: node .claude/test-listen-segment.js
+      - name: book-emend --check (emendations applied, the house form, the glossary switch-offs)
+        if: ${{ !cancelled() }}
+        run: node .claude/book-emend.js --check
+      - name: book-figures --check (a book's own pictures: every anchor resolves once, books/figures/ in step)
+        if: ${{ !cancelled() }}
+        run: node .claude/book-figures.js --check
+      - name: test-book-quotes (the reader's quotation marks, on every paragraph of the shelf)
+        if: ${{ !cancelled() }}
+        run: node .claude/test-book-quotes.js
       - name: check-questions
         if: ${{ !cancelled() }}
         run: node .claude/check-questions.js
       - name: check-style
         if: ${{ !cancelled() }}
         run: node .claude/check-style.js
+      # What share?'s pool (pie.js, 2026-10-31): every question carries at least two different sources, cited by markers, in British spelling.
+      - name: check-pie
+        if: ${{ !cancelled() }}
+        run: node .claude/check-pie.js
+      # What language?'s pool (whatlang.js, 2026-11-09): generated by build-whatlang.js; offline, 200 languages, every field present, every near/like id known.
+      - name: check-whatlang
+        if: ${{ !cancelled() }}
+        run: node .claude/build-whatlang.js --verify
+      # Who is this?'s pool (whoisthis.js, 2026-11-19): generated by build-whoisthis.js from the cards; fails when it lags them (offline).
+      - name: check-whoisthis
+        if: ${{ !cancelled() }}
+        run: node .claude/build-whoisthis.js --check
+      # The language decks' records and pinned ids (2026-11-16). A deck file in decks/ is edited only through its
+      # record (mandarin-fixes.json, spanish-fixes.json) and its cards are numbered from a pin (mandarin-ids.json,
+      # spanish-ids.json, jlpt/ids.json), because the Update press merges a reader's progress by card id: a hand
+      # edit, or a rebuild that renumbered, hands every schedule to another word and nothing on the page says so.
+      # All five read only the repository -- no corpus, no network, no browser.
+      - name: mandarin-fix --check (the Mandarin decks carry their fixes, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/mandarin-fix.js --check
+      - name: build-beginner --check (the Mandarin beginner decks are what the tables and the decks give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/build-beginner.js --check
+      - name: spanish-fix --check (the Spanish decks carry their fixes, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/spanish-fix.js --check
+      - name: build-spanish-sounds --check (the Spanish sounds deck is what its table and DELE A1 give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/build-spanish-sounds.js --check
+      # The Italian decks (2026-11-16, the Italian beginner pass): italian-fixes.json (the cards CILS A1 gains, the
+      # order, the pinned ids, the counts a description states), applied after the shared paradigm-fixes.json.
+      # Both read only the repository, like the five above.
+      - name: italian-fix --check (the Italian decks carry their record, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/italian-fix.js --check
+      - name: build-italian-sounds --check (the Italian sounds deck is what its table and CILS A1 give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/build-italian-sounds.js --check
+      # The German decks (2026-11-16, the German beginner pass): german-fixes.json (the cards Goethe A1 gains, the
+      # duplicates A2 and B1 lose, the order, the pinned ids, the counts a description states) over the seven
+      # decks of card type `goethe`, Goethe A2 among them. Both read only the repository.
+      - name: german-fix --check (the German decks carry their record, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/german-fix.js --check
+      - name: build-german-sounds --check (the German sounds deck is what its table and Goethe A1 give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/build-german-sounds.js --check
+      # The Hindi decks (2026-11-19, the Hindi beginner pass): hindi-fixes.json (the cards A1 gains, the
+      # duplicates A2 to B2 lose, the sentences taken off), hindi-order.json and the pinned ids, over the decks
+      # of card type `hindi` and `hi-abc`. All three read only the repository.
+      - name: hindi-order --check (hindi-order.json is what its rules give)
+        if: ${{ !cancelled() }}
+        run: node .claude/hindi/hindi-order.js --check
+      - name: hindi-fix --check (the Hindi decks carry their record, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/hindi/hindi-fix.js --check
+      - name: check-hindi (the Hindi decks' own faults; every note id is its pinned number)
+        if: ${{ !cancelled() }}
+        run: node .claude/hindi/check-hindi.js
+      # The Urdu decks (2026-11-19, the Urdu beginner pass): urdu-fixes.json (the cards moved down to A1 and A2,
+      # the cards added, the end of each description), urdu-order.json and the pinned ids, over the six decks of
+      # card type `urdu` and `ur-abc`. All three read only the repository: no cache, no network, no browser.
+      - name: urdu-fix --check (the Urdu decks carry their record, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/urdu-fix.js --check
+      - name: urdu-order --check (the Urdu order file is what its rules give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/urdu-order.js --check
+      - name: check-urdu (no word on two levels, pinned ids, one romanisation scheme, balanced markup)
+        if: ${{ !cancelled() }}
+        run: node .claude/urdu/check-urdu.js
+      # The Turkish decks (2026-11-26, the Turkish beginner pass): turkish-fixes.json (the cards moved down to A1,
+      # the cards added, the end of each description), turkish-order.json and the pinned ids, over the six decks
+      # of card type `turkish` and the sounds deck (`trsound`). All four read only the repository: no cache, no
+      # network, no browser.
+      - name: turkish-fix --check (the Turkish decks carry their record, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/turkish-fix.js --check
+      - name: turkish-order --check (the Turkish order file is what its rules give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/turkish-order.js --check
+      - name: build-turkish-sounds --check (the Turkish sounds deck is what its table and Turkish A1 give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/build-turkish-sounds.js --check
+      - name: check-turkish (no word on two decks, pinned ids, no pointer glosses, known forms labels, balanced markup)
+        if: ${{ !cancelled() }}
+        run: node .claude/turkish/check-turkish.js
+      # The Latin decks (2026-11-27, the Latin beginner pass): latin-fixes.json (the cards added and moved, the two
+      # phrase notes dropped, the end of each description), latin-order.json and the pinned ids, over the five
+      # level decks (card type `latin`), the phrases (`latinphrase`) and the sounds deck (`lasound`). All four read
+      # only the repository: no cache, no network, no browser. check-latin.js was in no workflow before this.
+      - name: latin-fix --check (the Latin decks carry their record, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/latin-fix.js --check
+      - name: latin-order --check (the Latin order file is what its rules give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/latin-order.js --check
+      - name: build-latin-sounds --check (the Latin sounds deck is what its table and Latin A1 give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/build-latin-sounds.js --check
+      - name: check-latin (no word on two decks, pinned ids, no pointer glosses, known forms labels, balanced markup)
+        if: ${{ !cancelled() }}
+        run: node .claude/latin/check-latin.js
+      # The Greek decks (2026-11-27, the Greek beginner pass): greek-fixes.json (the cards A1 gains, the end of
+      # each description), greek-order.json (A1's order and the figures the descriptions state) and the pinned
+      # ids, over the two decks of card type `greek` and `el-abc`. All three read only the repository.
+      - name: greek-fix --check (the Greek decks carry their record, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/greek-fix.js --check
+      - name: greek-order --check (the Greek order and the facts are what the rules give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/greek-order.js --check
+      - name: check-greek (pinned ids, no pointer glosses, no answer on its own question, known forms labels, balanced markup)
+        if: ${{ !cancelled() }}
+        run: node .claude/greek/check-greek.js
+      # The Old English decks (2026-11-27, the Old English beginner pass): oldenglish-fixes.json (the end of each
+      # description), oldenglish-order.json (Level 1's order and the figures the descriptions state) and the
+      # pinned ids, over the two decks of card type `oldenglish` and `oe-abc`. All three read only the repository;
+      # check-oldenglish.js was in no workflow before this.
+      - name: oldenglish-fix --check (the Old English decks carry their record, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/oldenglish-fix.js --check
+      - name: oldenglish-order --check (the Old English order and the facts are what the rules give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/oldenglish-order.js --check
+      - name: check-oldenglish (pinned ids, a reference on every sentence, no answer on its own question, known forms labels, balanced markup)
+        if: ${{ !cancelled() }}
+        run: node .claude/oldenglish/check-oldenglish.js
+      # The Swahili decks (2026-11-27, the Swahili beginner pass): swahili-fixes.json (the cards moved down to A1,
+      # the cards added, the note dropped, the end of each description), swahili-order.json and the pinned ids,
+      # over the six decks of card type `swahili` and the sounds deck (`swsound`). All four read only the
+      # repository: no cache, no network, no browser. check-swahili.js was in no workflow before this.
+      - name: swahili-fix --check (the Swahili decks carry their record, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/swahili-fix.js --check
+      - name: swahili-order --check (the Swahili order file is what its rules give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/swahili-order.js --check
+      - name: build-swahili-sounds --check (the Swahili sounds deck is what its table and Swahili A1 give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/build-swahili-sounds.js --check
+      - name: check-swahili (no word on two decks, pinned ids, no pointer glosses, known forms labels, balanced markup)
+        if: ${{ !cancelled() }}
+        run: node .claude/swahili/check-swahili.js
+      # The Portuguese decks (2026-11-16, the Portuguese beginner pass): portuguese-fixes.json (the cards CAPLE A1
+      # gains, the repaired meanings, the order, the pinned ids, the counts a description states), applied after
+      # the shared paradigm-fixes.json.
+      - name: portuguese-fix --check (the Portuguese decks carry their record, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/portuguese-fix.js --check
+      - name: build-portuguese-sounds --check (the Portuguese sounds deck is what its table and CAPLE A1 give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/build-portuguese-sounds.js --check
+      # The Indonesian decks (2026-11-19, the Indonesian beginner pass): indonesian-fixes.json (the cards UKBI 1
+      # gains, the cards UKBI 2, UKBI 3 and the phrases lose to it, the repairs, each description's lead and
+      # counts), the order and the pinned ids over the eight decks of card type `ukbi`. All three read only
+      # the repository.
+      - name: indonesian-fix --check (the Indonesian decks carry their record, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/indonesian-fix.js --check
+      - name: indonesian-order --check (the order of UKBI 1 and the phrases is what its rules give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/indonesian-order.js --check
+      - name: build-indonesian-sounds --check (the Indonesian sounds deck is what its table and UKBI 1 give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/build-indonesian-sounds.js --check
+      # The Arabic decks (2026-11-19, the Arabic beginner pass): arabic-fixes.json (the cards A1 and A2 gain, the
+      # five the phrases lose to A1, the counts a description states), arabic-order.json and arabic-ids.json over
+      # the six decks of card type `arabic`; the alphabet deck from its table of quotations and Arabic A1. All
+      # read only the repository.
+      - name: arabic-fix --check (the Arabic decks carry their record, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/arabic/arabic-fix.js --check
+      - name: arabic-order --check (arabic-order.json is what the rules give for the decks as they stand)
+        if: ${{ !cancelled() }}
+        run: node .claude/arabic/arabic-order.js --check
+      - name: build-arabic-alphabet --check (the Arabic Alphabet deck is what its table and Arabic A1 give)
+        if: ${{ !cancelled() }}
+        run: node .claude/arabic/build-arabic-alphabet.js --check
+      # The Bengali decks (2026-11-19, the Bengali beginner pass): bengali-ids.json (every note id pinned, the
+      # alphabet's included), bengali-order.json (A1, A2 and the phrases) and the sentences of a description
+      # that state an order or a pace, over the decks of card type `bengali` and `bn-abc`; the alphabet deck
+      # from its table of quoted cells. All three read only the repository.
+      - name: bengali-fix --check (the Bengali decks carry their pinned ids, their order and their computed sentences)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/bengali-fix.js --check
+      - name: build-bengali-alphabet --check (the Bengali alphabet deck is what its table and the level decks give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/build-bengali-alphabet.js --check
+      - name: check-bengali (no word twice, no pointer gloss, every id the pinned one)
+        if: ${{ !cancelled() }}
+        run: node .claude/bengali/check-bengali.js
+      # The Persian decks (2026-11-19, the Persian beginner pass): persian-fixes.json (the cards A1 gains, the
+      # cards moved down, the counts a description states), persian-order.json and the pinned note ids, all in
+      # .claude/persian/; check-persian.js reads the seven shipped decks for the faults the pipeline has had.
+      - name: persian-fix --check (the Persian decks carry their record, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/persian/persian-fix.js --check
+      - name: persian-order --check (persian-order.json is what its script computes)
+        if: ${{ !cancelled() }}
+        run: node .claude/persian/persian-order.js --check
+      - name: check-persian (the seven Persian decks, card by card)
+        if: ${{ !cancelled() }}
+        run: node .claude/persian/check-persian.js
+      # The Russian decks (2026-11-19, the Russian beginner pass): russian-fixes.json (the cards TORFL A1 gains, the
+      # repaired cards, the order, the pinned ids, the counts a description states); the alphabet and the sounds
+      # deck are both written from russian-sounds.json and TORFL A1. A rebuild by .claude/torfl/run.py is not byte
+      # for byte and numbers a deck by position, so these two checks are what keeps a reader's progress on its word.
+      - name: russian-fix --check (the Russian decks carry their record, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/russian-fix.js --check
+      - name: build-russian-sounds --check (the Russian alphabet and sounds decks are what their table and TORFL A1 give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/build-russian-sounds.js --check
+      # The French decks (2026-11-16): french-fixes.json is their record, french-order.json their order and
+      # french-ids.json their pin. Both steps read only the repository. (paradigm-fix.js, which French shares
+      # with Italian and Portuguese, is deliberately not run here: it is not this block's file to gate.)
+      - name: french-fix --check (the French decks carry their fixes, their order and their pinned ids)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/french-fix.js --check
+      - name: build-french-sounds --check (the French sounds deck is what its table and DELF A1 give)
+        if: ${{ !cancelled() }}
+        run: node .claude/decks/build-french-sounds.js --check
+      - name: jlpt check-ids (every Japanese card id is the one ids.json pins)
+        if: ${{ !cancelled() }}
+        run: node .claude/jlpt/check-ids.js
+      # Timeline's clues (timeline-clues.js, Nov 2026): one to five words, no digit, never a word of the term's own name.
+      - name: check-timeline-clues
+        if: ${{ !cancelled() }}
+        run: node .claude/check-timeline-clues.js
 
       # A map card's background may not restate its own facts grid. Cheap, no network, and the
       # fault it guards renders perfectly: every figure is correctly cited and simply printed twice.

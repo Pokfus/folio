@@ -69,14 +69,14 @@ exists).
 | `category` | the collection's name, e.g. `"Ancient Rome"` |
 | `question` | the clue — see **Questions** |
 | `questions` | an array of EXACTLY 2 more phrasings of the clue, same rules |
-| `answer` | the answer term, plain, **no leading "the", "a" or "an"** |
+| `answer` | the answer term, plain, **no leading "the", "a" or "an"** — the plan line's plain, most famous term; unique within the collection, but it MAY repeat a card of another collection (never steer away from the famous term for that) |
 | `answerText` | the same term again as plain text |
 | `answerDate` | the date line — see **Date line** — or `""` if the term has no date |
 | `abstract` | the background — see **Background** |
 | `sources` | 5 to 8 citations — see **Sources** |
 | `tags` | 3–8 lowercase tags — see **Tags** |
 | `difficulty` | integer 1–5 — see **Difficulty** |
-| `why` | 3 "think it through" questions with answers — see **Why** |
+| `why` | **leave it out** — only the owner's hand-curated sets ship (2026-11-29); see **Why** |
 | `undatable` | `true` or `false` — see **Undatable** (required in some cases) |
 | `locator` | optional — see **Locator** |
 | `places` | optional — see **Places**; normally derived, not written |
@@ -124,15 +124,45 @@ exists).
   facts ("scholars still disagree about…").
 - **British spelling** (colour, civilisation, centre, defence, practise as a verb).
 - **BCE / CE, never BC / AD**; the numeral leads ("301 CE").
-- **Centuries are numerals**: "11th century", "2nd millennium BCE".
-- **Non-round numbers above 20 are numerals** ("27 chapters"); round ones may be words ("thirty
+- **A century named is a numeral ordinal**: "11th century", "2nd millennium BCE" (a COUNT of centuries is in words, below).
+- **Non-round numbers above 20 are numerals** ("27 chapters"); round ones below 100 may be words ("thirty
   kings"). Write "32,000", never "32 thousand".
+- **Troop numbers and army sizes are always numerals** (2026-11-13, on request): "10,000 men", "300 hoplites",
+  "1 million soldiers", never "ten thousand men".
+- **Every number of a hundred or more is a numeral** (2026-11-28, on request): "600", "5,000", "100 ships",
+  "1,000 years", "2 million", "1.5 million", never "six hundred", "five thousand", "a hundred ships" or "a
+  million". A range keeps both ends as numerals ("4,000 to 5,000", "2 to 3 million"). Proper names and
+  titles keep their words (the Hundred Days, the Thousand Character Classic), and so do quotations,
+  translated phrases and glossary terms; so does a fraction of one ("half a million") and an idiom ("one in a thousand").
+- **Distances, measurements and time spans are always numerals** (2026-11-13, on request): "14 miles",
+  "8 metres", "3 years", "a 5-day battle", "100 years", never "fourteen miles" or "three years". The one
+  exception is a span of ONE, which stays a word ("one day", "one year"). Proper names keep their words
+  (the Seven Years' War, the Hundred Days), and so do quotations and translations.
+- **A count of centuries is in words** (2026-11-16, on request): "two centuries", "twelve to fifteen
+  centuries", never "2 centuries". The singular stays a numeral ordinal: "21st century", "the 5th century
+  BCE". A Roman century the voting or army UNIT keeps its numeral ("the 80 centuries of the first class").
+  `check-style.js` rule 6 enforces it; `--fix --only=6` converts.
+- **A span counted back from today runs from old to new** (2026-11-13, on request): "16,000 to 11,000 years
+  ago", "between 50 and 40 million years ago", never the larger number second.
+- **A percentage takes the sign** (2026-11-20, on request): "35%", "5%", "between 15 and 20%", never
+  "35 per cent", "35 percent" or "five per cent". A quotation keeps its own words.
+- **Times of day are numerals with a colon and AM / PM** (2026-11-13, on request): "11:15 AM", "5:00 PM",
+  never "five o'clock", "6.00", "11 am" or a 24-hour "13:32". Quotations keep their own wording.
+- **Saint is written in full in a name** (2026-11-13, on request): Saint Petersburg, Saint Louis, Saint Paul's
+  Cathedral — never St or St.; French names take the hyphen (Saint-Malo, Saint-Mihiel), and a person's surname keeps its own
+  form (Barry St Leger), and so does a ship's name (MS St. Louis). **Genghis Khan** is spelled so everywhere; Chinggis only inside a source's own title.
+- **Never name a website in a background** (2026-11-13, on request): not Livius.org, not "a history website"
+  as an authority. Say what the source is ("a modern chronology", "the museum") and let the footnote name it.
 - **Measurements metric first, imperial in brackets**, rounded to the source's precision:
   "about 2,400 kilometres (1,500 miles)". Temperatures as `−4 °C (25 °F)` (use the − sign, not
   "minus"). A temperature DIFFERENCE converts ×1.8 with no +32. This is the ONLY allowed use of
   parentheses — **no other parenthetical asides**.
-- Titles of works in `<i>…</i>`. A word mentioned as a word, or a translation of a name, goes in
-  single quotes: "its name means 'hollow rock'".
+- Titles of works in `<i>…</i>`. A word mentioned as a word, or the English translation of a foreign
+  word, name or phrase, goes in CURLY single quotes ‘…’ (U+2018 / U+2019), never straight `'` and never
+  “…”: "its name means ‘hollow rock’", "<i>senex</i>, Latin for ‘old man’". Drop an article the gloss
+  does not need ("Latin for ‘old man’", not "for an old man"); a sentence's comma or full stop stays
+  outside the closing ’. The site shows these as “…” to a reader who chose American spelling
+  (`usQuotesTree` in `app.js`), which works only on the curly pair.
 - No glossary links, no other HTML than `<b>` (once), `<i>`, `<br><br>`, `<sup class="fn">`, and the
   blank span.
 
@@ -153,6 +183,18 @@ value ≤64 characters and ≤10 words; every labelled row contains a number. Fo
   sorts cards by the year it can read here. Never "1930s".
 - Deep time: `c. 4.2 – 2 Mya`, `115,000 – 11,700 BP`.
 - No date at all → `""`.
+- **A card about one individual person uses the person template** (Nov 2026), up to 6 rows, in date
+  order: `Birth` date, its place beneath (an empty-label continuation row, drawn dimmer); the term or
+  career (`Reigned`, `In office`, … `from – to`); the biggest moment (its own label, date, `(age N)`);
+  `Death` date `(age N)`, its place beneath. Take the dates from the person's Wikipedia page. Write it
+  with `node .claude/set-person-dates.js <batch.json>`, which computes the ages and the order;
+  `node .claude/person-cards.js` lists which cards are individuals. Legendary figures keep their line.
+- **Wars, battles and history-collection cities have templates too** (Nov 2026). War: `Start` date with
+  the opening event beneath, `End` date (its duration added in brackets by the writer) with the peace treaty beneath, `Casualties` (total), `Result`.
+  Battle: `Date`, `Location`, `Casualties`, `Result`. City: `Founding`, `Peak` (year or period),
+  `Population` (historical estimate). Group every number of four digits or more with commas ("1,500"),
+  or the site reads it as a year. Write them with `node .claude/set-template-dates.js <batch.json>`;
+  `node .claude/template-cards.js` lists the cards of each kind.
 
 ### Sources
 
@@ -199,6 +241,11 @@ AND tag 1 is one of: concept, practice, deity, creature, religion, title, place,
 school of thought, technology, object, people, institution. Otherwise omit it.
 
 ### Why (`why`)
+
+**Do not write a `why` set for a new card (2026-11-29, on request: "only cards with personally curated TiT
+sections should have them").** Every generated set was removed; the only sets shipped are the owner's
+newcomer rewrite (`wh-001`–`wh-070`, below), and `add-card.js` no longer requires one. When the owner asks
+for a set on a card, it follows the shape and the newcomer rule below.
 
 Exactly 3 items `{ "q": "Why …?", "a": "Because …" }`. Each `q` is 4–24 words and ends in `?`; each
 `a` is 12–120 words and is not a question. The three ask about different things. **Answers say only
@@ -307,11 +354,6 @@ with no single country attached. Same style rules as cards.
       ],
       "tags": ["event", "religion", "history", "greece", "athens"],
       "difficulty": 2,
-      "why": [
-        { "q": "Why were the rites open to slaves and women?", "a": "Because what they offered was individual rather than civic. Initiation promised a better lot after death to the person initiated, and that promise did not depend on citizenship, property or sex." },
-        { "q": "Why did the secret hold for so long?", "a": "Because breaking it was a capital matter and everyone with knowledge had sworn. The prosecutions of 415, when men were accused of mocking the rites at private parties, show what the city was prepared to do about a breach." },
-        { "q": "Why does Herodotus tell the story of the cry from Eleusis?", "a": "Because it lets a divine intervention be reported at second hand. An exile hears the Iacchus shout rise from an empty country and reads it as the goddesses going to help their people." }
-      ],
       "locator": { "title": "Eleusis", "zoom": 8 },
       "traditional": "", "hanzi": "", "pinyin": "", "translations": "", "citation": ""
     }
@@ -337,13 +379,13 @@ with no single country attached. Same style rules as cards.
 - [ ] Valid JSON, nothing outside it; every `"` inside an HTML string escaped as `\"`.
 - [ ] Each question: one sentence, 20–34 words, blank mid-sentence, no modern scholar named.
 - [ ] Exactly 2 extra `questions`, each from a different angle.
-- [ ] `answer` has no leading article; bold in the background is the term only, article outside.
+- [ ] `answer` has no leading article and no other card of the SAME collection answers it (other collections may); bold in the background is the term only, article outside.
 - [ ] Background: 10 sentences, 5 + ` <br><br> ` + 5, 270–330 words, a marker on every sentence.
 - [ ] 5–8 sources, each ending in a URL you have actually opened; every source pointed at; no
       Wikipedia; nothing invented.
 - [ ] Date line ≤4 rows, every year before 1000 marked BCE/CE, or `""`.
 - [ ] 3–8 tags, kind first; difficulty 1–5; `undatable` set where required.
-- [ ] 3 `why` items drawn only from the background.
+- [ ] No `why` set (only the owner's curated sets ship).
 - [ ] One glossary entry per answer term: 3 sentences, 90–110 words, ≥2 sources, markers.
 - [ ] British spelling, BCE/CE, metric first, numerals for centuries, no parentheses except
       measurements.

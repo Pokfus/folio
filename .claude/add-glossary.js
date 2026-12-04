@@ -162,6 +162,13 @@ if (Object.keys(TAGS).length) {
     "\n/* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */\n" +
     "window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, " + obj(TAGS) + ");\n";
 }
+/* GLOSSARY_TITLES (2026-11-13): a display title where the slug's own words are not the name to show — "Saint Paul" for
+   `St._Paul`, since the site writes Saint in full. app.js `glossTitle` reads it; the key stays the slug. */
+{ const TITLES = win.GLOSSARY_TITLES || {};
+  if (e.title) TITLES[e.slug] = String(e.title); if (e.delete) delete TITLES[e.slug];
+  if (Object.keys(TITLES).length) out +=
+    "\n/* Optional display title per term (slug -> title) where the slug's words are not the name to show. */\n" +
+    "window.GLOSSARY_TITLES = Object.assign(window.GLOSSARY_TITLES || {}, " + obj(TITLES) + ");\n"; }
 if (Object.keys(VIDEOS).length) {
   out +=
     "\n/* Optional video per term (slug -> { src, title, desc, credit }) — a YouTube/Vimeo or direct file link, shown in the term's popup. */\n" +
@@ -182,6 +189,17 @@ require("./gloss-io.js").loadGlossary();   // re-parse BOTH to confirm valid JS
 // directory this change deleted would have been quietly recreated by an ordinary glossary add.
 const extra = e.delete ? "" : ((e.date ? " (" + e.date + ")" : "") + (Array.isArray(e.aliases) && e.aliases.length ? " [aliases: " + e.aliases.join(", ") + "]" : ""));
 console.log(action + " glossary term " + e.slug + extra + " | total terms: " + Object.keys(GLOSS).length);
+
+/* …AND ITS WIKIPEDIA ARTICLE (Nov 2026): the gloss popup's "Learn more" tile, decided by gloss-wiki.js
+   for this one key and written into glossary-wiki.js. Best-effort, like a card's: Wikipedia being rate
+   limited never fails the term — the output says so and names the command that finishes it. */
+if (!process.argv.includes("--no-wiki")) {
+  const r = require("child_process").spawnSync(process.execPath, [path.join(__dirname, "gloss-wiki.js"), e.delete ? "--write" : "--keys=" + e.slug, "--max-wait=30"],
+    { encoding: "utf8", env: Object.assign({ NODE_USE_ENV_PROXY: "1" }, process.env) });
+  const said = String(r.stdout || "").trim().split("\n").filter((l) => /^ {2}\S/.test(l)).join("\n");
+  if (r.status === 0) { if (said) console.log(said); }
+  else console.log("  Wikipedia link not resolved yet -- run: NODE_USE_ENV_PROXY=1 node .claude/gloss-wiki.js");
+}
 
 /* A new term looks for its picture here — see the same block in add-card.js for why this is not
    left to a later sweep, and why it suggests rather than installs. */

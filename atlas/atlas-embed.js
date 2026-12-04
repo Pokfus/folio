@@ -74,8 +74,18 @@
         startHistory: (kind) => E.startHistory(kind),
         historyKind: () => E.historyKind(),   // null (not started), "wars" (the war-window slice), "ww2" (the Second World War window's) or "full"
         historyOK: () => E.historyOK(),
+        historyFailed: () => !!(E.historyFailed && E.historyFailed()),   // the history file did not arrive: a window whose question is a state of the past prints the plain sentence (atlas-windows.js `pastLayer`)
         warView: (id, short, share) => E.warFrame(id, short, share),
         warSides: (id, year) => E.warSides(id, year),
+        statesAt: (year) => (E.statesAt ? E.statesAt(year) : []),   // the polities alive in a year, their faces and their names in it (Find it's reveal, Nov 2026)
+        /* the rings of the faces some entities have in a year, as unit vectors (2026-11-19: an extent named by a members group, which the engine draws only for a war): Promise of
+           { faces, rings: [Float32Array xyz …] }, or null while the history is not in */
+        entityRings: (ids, year, level) => new Promise((res) => { if (!E.entityRings) { res(null); return; } E.entityRings(ids, year, level, res); }),
+        /* BORDER PACKS (2026-11-20; docs/atlas-v2-border-packs.md): a state history.bin does not carry, in atlas/data/borders/<pack>.bin (which pack: atlas/data/border-packs.js).
+           `startPack` fetches it once into the worker's slot; `packState` is null | "loading" | "ready" | "failed"; `packRings` answers as `entityRings` does */
+        startPack: (name) => { if (E.startPack) E.startPack(name); },
+        packState: (name) => (E.packState ? E.packState(name) : "failed"),
+        packRings: (name, ids, year, level) => new Promise((res) => { if (!E.packRings) { res(null); return; } E.packRings(name, ids, year, level, res); }),
         warTimeline: (id) => E.warTimeline(id),
         entsTimeline: (ids, span) => (E.entsTimeline ? E.entsTimeline(ids, span) : null),   // a members window's steps: the years its states change inside its span (2026-10-29)   // the war's dated steps (years of change; the front's plate dates when the file has them): a war window's timeline
         /* a point inside each of the faces, on the visible part of the view the hub is in now (the worker's label anchor; `near`, [{ face, lon, lat }], searches a face in the piece nearest that point — a war window passes each side's principal's capital): Promise of [{ face, v: unit vector | null (the best point), pts: [{ v, clear }] (up to twelve, best first), clear (px of the view it was asked in), vis, km2 }] — a point on the sphere, not a screen
@@ -83,6 +93,12 @@
         faceAnchors: (faces, near) => new Promise((res) => E.faceAnchors(faces, (rows, q) => res(q ? rows.map((r) => ({ face: r.face, vis: r.vis, km2: r.km2, clear: r.clear, v: r.anchor ? unitAt(q, r.anchor[0], r.anchor[1]) : null, pts: (r.pts || []).map((p) => ({ v: unitAt(q, p[0], p[1]), clear: p[2] })).filter((p) => p.v), piece: !!r.piece })) : []), near)),
         warColours: () => E.warColours(),
         facesOf: (id) => { let f = h.faces.get(id); if (!f) h.faces.set(id, f = E.facesOfId(id)); return f; },
+        /* THE ADMIN-1 SLOT (2026-11-14; docs/atlas-v2-admin1-layer.md §3.2): an `adm1:` id the core does not carry (India's states) is a face of atlas/data/admin1.bin, which the hub loads
+           the first time a window's highlight names one (`needsAdmin1`), beside whatever history it holds — a war window and an India window share one hub. */
+        admin1FacesOf: (id) => (E.admin1FacesOf ? E.admin1FacesOf(id) : []),
+        needsAdmin1: (id) => /^adm1:/.test(String(id)) && !E.facesOfId(id).length && !!E.startAdmin1,
+        admin1Failed: () => !!(E.admin1Failed && E.admin1Failed()),
+        startAdmin1: () => { if (E.startAdmin1) E.startAdmin1(); },
         fillFacesOf: (id) => { const k = "+" + id; let f = h.faces.get(k); if (!f) h.faces.set(k, f = E.facesOfId(id, true)); return f; },   // the face and its admin-1 children: what a highlight must tint, the children being drawn over the parent
         dispose: () => dispose(h),
       };
@@ -135,6 +151,9 @@
     fit(h, spec);
     const lay = spec.layers || {};
     L.borders = lay.borders !== false; L.provinces = !!lay.provinces; L.admin1Max = lay.admin1Max || 0; L.neutral = !!lay.neutral;
+    /* `admin1Box` (2026-11-18, on request: "all atlas windows within the World War II collection should also show US state borders"): [lon0, lat0, lon1, lat1] — the core admin-1
+       lines are drawn only inside it (the core carries the USA's, China's, Russia's and Britain's), and in a past year too, since a box's lines are the caller's claim for its years */
+    L.admin1Box = Array.isArray(lay.admin1Box) && lay.admin1Box.length === 4 && lay.admin1Box.every((x) => isFinite(Number(x))) ? lay.admin1Box.map(Number) : null;
     { const pw = lay.peoples || "off", po = lay.peopleOnly || ""; if (L.peoples !== pw || (L.peopleOnly || "") !== po) { L.peoples = pw; L.peopleOnly = po; h.E.refreshPresence(); } }   // Find-it's area round draws the year's peoples too; a glossary window (2026-10-23) ONE people's presence and no other (`peopleOnly`: the entity id; atlas.js presShown)
     if (!h.canvas2d && h.E.setFlat) h.E.setFlat(!!lay.flat);   // Find-it's area round: every state of the year in the land colour, borders as a modern country's
     L.rivers = !!lay.rivers; L.lakes = !!lay.lakes; L.graticule = false;   // (Phase 4b: these four sat at the end of the comment line above in Phase 4, so no window ever drew a river or a lake)
@@ -181,6 +200,16 @@
     };
   }
 
+  /* THE TINTS ONLY WHEN THEY CHANGE (2026-11-29; the owner: "shaded areas on historical atlas windows sometimes take a very long time to load in … and make the card very laggy"). The engine's
+     setTints re-uploads the history's style and calls invalidate(), which in a hub fires the onChange hook — and every window not yet settled redraws, whose draw set the same tints again:
+     a past-year window redrew back to back (a full draw and a mask pass every frame) for the whole of its wait, starving the worker's messages it was waiting for, and for ever if it never
+     settled. The same tints are now set once; a new history, year or war sets them again. */
+  function setTintsOnce(h, tm) {
+    let key = h.E.historyOK() + "|" + h.year + "|" + h.war + "|";
+    if (tm) for (const [id, c] of tm) key += id + ":" + c.join(",") + ";"; else key += "-";
+    if (h.tintKey === key) return;
+    h.tintKey = key; h.E.setTints(tm);
+  }
   function draw(h, spec, ctx, o) {
     if (h.disposed) return { settled: false, project: null };
     const ctl = h.ctl, R = ctl.renderer, v = ctl.view, E = h.E;
@@ -196,16 +225,20 @@
         for (const id of hl.ids || []) tm.set(id, col);
         if (hl.line || hl.glow) groups.push({ hl, faces: [], ids: hl.ids || [], hist: true });
       }
-      E.setTints(tm);
-    } else if (!h.canvas2d) E.setTints(null);
+      setTintsOnce(h, tm);
+    } else if (!h.canvas2d) setTintsOnce(h, null);
+    let wantAdm1 = false; const a1Tints = new Map();
     for (const hl of histYear ? [] : spec.highlights || []) {
-      const faces = [], fillFaces = []; for (const id of hl.ids || []) { for (const f of h.facesOf(id)) faces.push(f); for (const f of h.fillFacesOf(id)) fillFaces.push(f); }
-      if (!faces.length) continue;
+      const faces = [], fillFaces = [], a1 = []; for (const id of hl.ids || []) { for (const f of h.facesOf(id)) faces.push(f); for (const f of h.fillFacesOf(id)) fillFaces.push(f); if (!h.canvas2d && h.needsAdmin1(id)) { wantAdm1 = true; for (const f of h.admin1FacesOf(id)) a1.push(f); } }
       const a = hl.a == null ? 0.24 : hl.a, c = rgb01(hl.rgb || [255, 200, 40]);
+      if (a1.length) { for (const f of a1) a1Tints.set(f, [c[0], c[1], c[2], a]); groups.push({ hl, faces: [], adm1: a1 }); }   // an admin1.bin face: tinted by the slot's style table (its alpha over the land), outlined by the same mask pass
+      if (!faces.length) continue;
       const col = [land[0] + (c[0] - land[0]) * a, land[1] + (c[1] - land[1]) * a, land[2] + (c[2] - land[2]) * a];
       for (const f of fillFaces) fills.set(f, col);
       groups.push({ hl, faces: fillFaces });   // the children too: the outline's mask pass paints the faces white and a drawn-after child would blacken them
     }
+    if (wantAdm1) h.startAdmin1();
+    if (!h.canvas2d && E.setAdmin1Tints) E.setAdmin1Tints(a1Tints);
     R.highlight(fills);
     R.render(v);
     const dpr = o.dpr || Math.min(2, window.devicePixelRatio || 1), W = ctx.canvas.width, H = ctx.canvas.height;
@@ -218,7 +251,7 @@
     else if (o.rims) for (const g of groups) if (g.hl.line) drawRim(h, g, ctx, spec, dpr, o.rims, rot);
     const pr = project(rot, v.radius, v.cx, v.cy);
     h.last = { rot, radius: v.radius, cx: v.cx, cy: v.cy, kmpp: v.kmpp, level: v.level };
-    const settled = E.landSettled() && ctl.tilesSettled() && ctl.waterSettled() && (spec.year == null || (E.historyOK() && h.year === spec.year && (!spec.war || (h.frontDate == null ? null : h.frontDate) === (spec.front && spec.frontDate != null ? spec.frontDate : null))));
+    const settled = E.landSettled() && ctl.tilesSettled() && ctl.waterSettled() && (!wantAdm1 || E.admin1Settled()) && (spec.year == null || (E.historyOK() && h.year === spec.year && (!spec.war || (h.frontDate == null ? null : h.frontDate) === (spec.front && spec.frontDate != null ? spec.frontDate : null))));
     const projectV = (X, Y, Z) => [v.cx + v.radius * (rot[0] * X + rot[1] * Y + rot[2] * Z), v.cy - v.radius * (rot[3] * X + rot[4] * Y + rot[5] * Z), rot[6] * X + rot[7] * Y + rot[8] * Z];   // a point on the sphere (a unit vector) → the window's CSS px and its depth
     return { settled, landMask: (water) => landMask(h, spec, water), project: pr, projectV, radius: v.radius, cx: v.cx, cy: v.cy, kmpp: v.kmpp, level: v.level };
   }
@@ -232,13 +265,14 @@
     R.setPalette(Object.assign({}, pal, { ocean: black, land: black, coast: black, border: black, admin1: black, river: black, lake: black, lakeShore: black, rim: black, halo: black, grat: black, selected: white }));
     v.borders = false; v.admin1 = false; v.rivers = false; v.lakes = false; v.graticule = false; if (v.relief) v.relief.on = false;   // 2026-10-18: with relief in the window the hillshade lit the black land and the mask read the mountains as the shape — the mask pass draws no relief
     if (g.hist) { const tm = new Map(); for (const id of g.ids) tm.set(id, [1, 1, 1, 1]); E.setMask(tm); R.highlight(null); }   // a past year: the group's states white at full alpha, every other state black (atlas.js setMask)
-    else { const m = new Map(); for (const f of g.faces) m.set(f, white); R.highlight(m); }
+    else if (g.adm1) { R.highlight(null); E.setAdmin1Mask(new Set(g.adm1)); }   // an admin1.bin face: white through the slot's style table, every other face of the file bare (the land black under it)
+    else { const m = new Map(); for (const f of g.faces) m.set(f, white); R.highlight(m); if (E.setAdmin1Mask) E.setAdmin1Mask(new Set()); }
     R.render(v);
     let w, hh, px;   // the still renderer (no WebGL2) draws on a 2D canvas: read it back top-down; the engine's GL read-back is bottom-up
     if (gl) { w = gl.drawingBufferWidth; hh = gl.drawingBufferHeight; px = new Uint8Array(w * hh * 4); gl.readPixels(0, 0, w, hh, gl.RGBA, gl.UNSIGNED_BYTE, px); }
     else { w = h.glCanvas.width; hh = h.glCanvas.height; px = h.glCanvas.getContext("2d").getImageData(0, 0, w, hh).data; }
     // restore the hub's state for the next window
-    R.setPalette(pal); Object.assign(v, keep); if (v.relief) v.relief.on = keepRelief; if (g.hist) E.setMask(null);
+    R.setPalette(pal); Object.assign(v, keep); if (v.relief) v.relief.on = keepRelief; if (g.hist) E.setMask(null); if (E.setAdmin1Mask) E.setAdmin1Mask(null);
     // mask[y][x] = 1 where the pixel is white
     const mask = new Uint8Array(w * hh);
     for (let y = 0; y < hh; y++) { const src = (gl ? hh - 1 - y : y) * w * 4, dst = y * w; for (let x = 0; x < w; x++) mask[dst + x] = px[src + 4 * x] > 127 && px[src + 4 * x + 3] > 127 ? 1 : 0; }
@@ -268,7 +302,7 @@
      no render, no read-back, the outline exactly on the shape at any pan, pinch or turn (the points were found on the shape; at the next full frame they are found again, at the level the view then has). It has
      no glow — that follows with the full frame, within 140 ms of the last move (view(): `fastTimer`). A window that has not had a full frame yet has no rim and, as before, no outline. */
   const RIM_MAX = 5000;
-  const rimKey = (g) => (g.hl.line || "") + "|" + (g.hist ? "h:" + g.ids.join(",") : g.faces.length + ":" + g.faces[0] + ":" + g.faces[g.faces.length - 1]);
+  const rimKey = (g) => (g.hl.line || "") + "|" + (g.hist ? "h:" + g.ids.join(",") : g.adm1 ? "a:" + g.adm1.join(",") : g.faces.length + ":" + g.faces[0] + ":" + g.faces[g.faces.length - 1]);
   function rimOf(mask, w, hh, spec, v, rot) {
     let n = 0; const edge = (i) => mask[i] && !(mask[i - 1] && mask[i + 1] && mask[i - w] && mask[i + w]);
     for (let y = 1; y < hh - 1; y++) for (let x = 1, i = y * w + 1; x < w - 1; x++, i++) if (edge(i)) n++;
@@ -338,7 +372,9 @@
     /* A WINDOW'S OWN SWITCH (Oct 2026, on request: an icon button in each window): a device-local preference that OVERRIDES the Atlas's Legend switch for the windows only, strength still the Legend's.
        Absent = follow the Atlas, which is what every window did before the button existed. */
     let pref = null; try { pref = localStorage.getItem(RELIEF_PREF_KEY); } catch (e) { pref = null; }
-    reliefCache = { on: pref === "1" ? true : pref === "0" ? false : !!(l && l.relief), strength: l && isFinite(Number(l.strength)) ? Math.max(0.2, Math.min(1, Number(l.strength))) : 0.7 };
+    /* A NEW READER (2026-11-22, on request): no window switch and no saved Atlas layers at all → relief ON in the windows; once either is saved, it decides as before. */
+    let saved = null; try { saved = localStorage.getItem("folio_atlas2_layers_v2"); } catch (e) { saved = null; }
+    reliefCache = { on: pref === "1" ? true : pref === "0" ? false : saved == null ? true : !!(l && l.relief), strength: l && isFinite(Number(l.strength)) ? Math.max(0.2, Math.min(1, Number(l.strength))) : 0.7 };
     return reliefCache;
   }
   const RELIEF_PREF_KEY = "folio_window_relief_v1";
@@ -385,6 +421,7 @@
         if (fast) { if (!w.fastTimer) w.fastTimer = setTimeout(() => { w.fastTimer = 0; dirty = true; schedule(); }, 140); }
         if (opts.onPaint) opts.onPaint(st, w.api);
         dirty = false;
+        if (w.retry) { clearTimeout(w.retry); w.retry = 0; }   // one safety net at a time: every unsettled draw armed a new one without clearing the last, and each that fired drew and armed another — the timers multiplied with the draws
         if (!settled && !fast) w.retry = setTimeout(() => { w.retry = 0; if (!stopped && !settled) schedule(); }, 2500);   // Phase 4b: a safety net, not the mechanism — the hub's onChange redraws on every arrival (a level, a tile, the water, the history); at 400 ms a CPU-throttled phone redrew back to back for the whole of the settle (a 600 ms full draw every 600 ms) and starved the worker's own messages
       });
     }

@@ -89,6 +89,9 @@
   const ZMIN = 0.8;
   const KM_PER_PX_FLOOR = 0.15;              // the zoom cap (Q-A6 a): 150 m per pixel, where the LOD 4 tolerance is half a pixel
   const ADMIN1_KM_PER_PX = 4;                // admin-1 borders are drawn below this
+  // the countries atlas/data/admin1.bin carries (its header's `admin1.countries`), each with a lon/lat box holding all of it — the page fetches the file the first time the
+  // Provinces lines are on over one of them (docs/atlas-v2-admin1-layer.md §8, step 3). check-admin1.js fails when a country of the file has no box here or reaches outside it
+  const ADMIN1_FILE_BOXES = { IND: [68, 6.5, 97.5, 35.5] };
   const TILE_CACHE = 96, TILE_PARALLEL = 6;
   const WATER_TILE_CACHE = 64;
   const RELIEF_L1_KM_PER_PX = 6;             // L1 patches are wanted below this (L0's texel is 9.8 km: under two pixels here)
@@ -118,7 +121,8 @@
   /* THE WHOLE-STATE SELECTION (2026-10-18; the owner: "like in Atlas v1"): the card windows' own gold (atlas-windows.js TINT_SEL) — the fill is the land blended with
      the gold at 0.24 (the history fill's own alpha does the blend), the outline 2.6 px and the glow 9 px are stroked on the label canvas from the face's rings */
   const SEL_GOLD = { rgb: [1, 178 / 255, 46 / 255], a: 0.24, line: "rgba(255,192,74,1)", glow: "rgba(255,184,60,0.75)", width: 2.6, blur: 9 };
-  const HIST_BORDER_W = 1.6;   // CSS px: a past year's borders (1.1 until 2026-10-25, too faint over the relief on a phone)
+  const HIST_BORDER_W = 1.1;   // CSS px: a past year's borders (1.6 from 2026-10-25 to 2026-11-29, when the owner found them "excessively thick" and asked for the darker empty land instead, HIST_DIM_MAP)
+  const HIST_DIM_MAP = 0.88;   // 2026-11-29, on request ("countries should be contrasted from stateless areas by those stateless areas being slightly darker on historical maps"): on Map and Full the land no state or people covers in a past year is slightly darker — the borders went back to 1.1 px at the same time; Personal keeps HIST_DIM
   const HIST_DIM = 0.5;   // 2026-10-18: the land no state or people covers in a past year is drawn at half its luminance (the owner's 50 %; v1's Full Atlas measured 0.78, outside the 10 points that would have kept its number), on the Atlas page only — a card window and Find it never darken; since 2026-10-25 the Personal Atlas only (its undiscovered ground), never Map or Full
   const WAR_FILL_BOOST = 1.3;   // a side's tint is read against a state's own colour: 30 % stronger than a state's fill (2d)
   const SPEEDS = [1, 5, 25, 100];                 // years per second (Q-T4 b: every year is played)
@@ -134,29 +138,31 @@
   const KIND_LABEL = { country: "Country", admin1: "Province or state", capital: "Capital", city: "City", town: "Town", sea: "Sea", ocean: "Ocean", strait: "Strait", gulf: "Gulf or bay", lake: "Lake", river: "River", island: "Island", "island-group": "Island group", range: "Mountain range", region: "Region", site: "Site", mountain: "Mountain", hill: "Hill", cape: "Cape", polity: "Polity", people: "People", culture: "Culture", extent: "Authored extent" };
   /* THE LABEL STYLES (Q-L2 a): small capitals for territories and regions, italic for water, upright for
      cities, in the site's own font tokens — the display face for names of places, the serif for water.
+     AN AREA'S NAME IS IN THE SERIF (2026-11-19, on request): every territory, region, range, island, people and water style is face "area" — study.js areaSerif (the
+     theme's serif, else its display face when that is a serif, else Lora; no webfont added) — and a point's (capital, city, town) keeps the sans.
      `size` is CSS px; `track` the letter spacing in px (ours, drawn glyph by glyph — never the canvas's
      letterSpacing); `caps` draws lower-case letters as capitals at `smallScale` of the size. */
   const STYLES = [
-    { id: "country-l", face: "display", size: 17, weight: 700, caps: true, track: 2.4 },
-    { id: "country-m", face: "display", size: 13.5, weight: 700, caps: true, track: 1.8 },
-    { id: "country-s", face: "display", size: 11, weight: 700, caps: true, track: 1.1 },
-    { id: "admin1", face: "display", size: 10.5, weight: 600, caps: true, track: 1.0 },
+    { id: "country-l", face: "area", size: 17, weight: 700, caps: true, track: 2.4 },
+    { id: "country-m", face: "area", size: 13.5, weight: 700, caps: true, track: 1.8 },
+    { id: "country-s", face: "area", size: 11, weight: 700, caps: true, track: 1.1 },
+    { id: "admin1", face: "area", size: 10.5, weight: 600, caps: true, track: 1.0 },
     { id: "capital", face: "sans", size: 12.5, weight: 700, caps: false, track: 0 },
     { id: "city", face: "sans", size: 11.5, weight: 600, caps: false, track: 0 },
     { id: "town", face: "sans", size: 10, weight: 500, caps: false, track: 0 },
-    { id: "water-l", face: "serif", size: 15, weight: 400, italic: true, caps: false, track: 1.6 },
-    { id: "water-m", face: "serif", size: 12.5, weight: 400, italic: true, caps: false, track: 0.8 },
-    { id: "water-s", face: "serif", size: 11, weight: 400, italic: true, caps: false, track: 0.3 },
-    { id: "river", face: "serif", size: 11, weight: 400, italic: true, caps: false, track: 0.2 },
-    { id: "region-l", face: "display", size: 13, weight: 600, caps: true, track: 3.0 },
-    { id: "region", face: "display", size: 10.5, weight: 600, caps: true, track: 1.8 },
-    { id: "range", face: "display", size: 10.5, weight: 600, caps: true, track: 1.6 },
-    { id: "island", face: "sans", size: 10, weight: 500, caps: false, track: 0.8 },
+    { id: "water-l", face: "area", size: 15, weight: 400, italic: true, caps: false, track: 1.6 },
+    { id: "water-m", face: "area", size: 12.5, weight: 400, italic: true, caps: false, track: 0.8 },
+    { id: "water-s", face: "area", size: 11, weight: 400, italic: true, caps: false, track: 0.3 },
+    { id: "river", face: "area", size: 11, weight: 400, italic: true, caps: false, track: 0.2 },
+    { id: "region-l", face: "area", size: 13, weight: 600, caps: true, track: 3.0 },
+    { id: "region", face: "area", size: 10.5, weight: 600, caps: true, track: 1.8 },
+    { id: "range", face: "area", size: 10.5, weight: 600, caps: true, track: 1.6 },
+    { id: "island", face: "area", size: 10, weight: 500, caps: false, track: 0.8 },
     // a people's or a culture's name (2c, design §2.5): SPACED ITALIC, mixed case — the territory's small capitals' opposite; the same face as water's italic
     // but tracked wide and in ink, so an italic name is told from a sea's by its spacing and its colour as well as by where it lies
-    { id: "people-l", face: "serif", size: 16, weight: 400, italic: true, caps: false, track: 4.2 },
-    { id: "people-m", face: "serif", size: 13.5, weight: 400, italic: true, caps: false, track: 3.2 },
-    { id: "people-s", face: "serif", size: 11.5, weight: 400, italic: true, caps: false, track: 2.4 },
+    { id: "people-l", face: "area", size: 16, weight: 400, italic: true, caps: false, track: 4.2 },
+    { id: "people-m", face: "area", size: 13.5, weight: 400, italic: true, caps: false, track: 3.2 },
+    { id: "people-s", face: "area", size: 11.5, weight: 400, italic: true, caps: false, track: 2.4 },
   ];
   const SMALL_SCALE = 0.78;
   /* TEXT SIZE REACHES THE NAMES (Oct 2026, owner decision; v1's canvas labels followed it, v2's did not until now). Settings → Text size sets `--fs` on <body> (styles.css `body[data-fs]`: .8 … 1.32, one stop lower on a
@@ -270,7 +276,7 @@
      worker, so a warm first window is a read and a draw. The revision is a hash of everything that shapes that output (atlas-worker.js, atlas-format.js, vendor/earcut.js and topology.bin's build id);
      `.claude/atlas-build/check-core-cache.js` fails CI when it lags and `--install` rewrites it. A stale or unreadable cache is ignored, never an error; the worker's own `meta` replaces the cached header
      if its build id differs. Since Oct 2026 the Atlas page uses it as well, for its FIRST FRAME ONLY: it is still `ready` when every level has arrived from the worker, but the coarse globe no longer waits for the file. */
-  const CORE_CACHE_REV = "21cddd517a:9bde0dc16ffce93f";
+  const CORE_CACHE_REV = "a98b9c7413:9bde0dc16ffce93f";
   const idbOpen = () => new Promise((res, rej) => { try { const r = indexedDB.open("folio-atlas2", 1); r.onupgradeneeded = () => r.result.createObjectStore("core"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); r.onblocked = () => rej(new Error("blocked")); } catch (e) { rej(e); } });
   const idbGet = (key) => idbOpen().then((db) => new Promise((res, rej) => { const q = db.transaction("core").objectStore("core").get(key); q.onsuccess = () => { db.close(); res(q.result || null); }; q.onerror = () => { db.close(); rej(q.error); }; }));
   const idbPut = (key, val) => idbOpen().then((db) => new Promise((res, rej) => { const t = db.transaction("core", "readwrite"); t.objectStore("core").put(val, key); t.oncomplete = () => { db.close(); res(true); }; t.onerror = () => { db.close(); rej(t.error); }; t.onabort = () => { db.close(); rej(t.error); }; }));
@@ -293,6 +299,7 @@
               <button type="button" role="radio" aria-checked="false" data-mode="personal" title="Your Atlas: the places in the cards you have studied" disabled>Personal</button>
               <button type="button" role="radio" aria-checked="false" data-mode="full" title="The Full Atlas: every place any card is about" disabled>Full</button>
             </div>
+            <button type="button" class="atlas2-study-play" hidden aria-label="Play your cards in order" title="Play your cards in order: the cards you have studied, oldest first, a few seconds each"><i aria-hidden="true">▶</i><span class="atlas2-study-play-t">Play your cards in order</span></button>
             <button type="button" class="atlas2-study-toggle" aria-expanded="false" aria-controls="atlas2-study-details" aria-label="Show the collections" title="Show the collections" hidden><i aria-hidden="true"></i></button>
           </div>
           <p class="atlas2-study-sum" aria-live="polite"></p>
@@ -300,6 +307,7 @@
           <div class="atlas2-study-details" id="atlas2-study-details" hidden>
             <p class="atlas2-study-note" hidden></p>
             <div class="atlas2-study-colls" role="group" aria-label="Collections" hidden></div>
+            <ul class="atlas2-study-meter" aria-label="Places discovered, by collection" hidden></ul>
           </div>
         </div>` : "";
     host.innerHTML = `
@@ -322,6 +330,7 @@
           <div class="atlas2-menu-head"><strong>Map</strong><button type="button" class="atlas2-menu-close" aria-label="Close the menu">×</button></div>
           <div class="atlas2-menu-body">
             <div class="atlas2-menu-study"></div>
+            <div class="atlas2-menu-progress"></div>
             <section class="atlas2-menu-sec" data-sec="layers"><button type="button" class="atlas2-menu-row" aria-expanded="false" aria-controls="atlas2-sheet"><span>Layers and legend</span><i aria-hidden="true"></i></button><div class="atlas2-menu-sec-body"></div></section>
             <section class="atlas2-menu-sec" data-sec="help"><button type="button" class="atlas2-menu-row" aria-expanded="false" aria-controls="atlas2-about"><span>Help</span><i aria-hidden="true"></i></button><div class="atlas2-menu-sec-body"></div></section>
           </div>
@@ -331,7 +340,7 @@
           <div class="atlas2-sheet" id="atlas2-sheet" hidden>
             <div class="atlas2-sheet-head"><strong>Legend</strong><button type="button" class="atlas2-sheet-close" aria-label="Close the legend">×</button></div>
             <label><input type="checkbox" data-layer="borders"> Borders</label>
-            <label><input type="checkbox" data-layer="provinces"> Provinces</label>
+            <label><input type="checkbox" data-layer="provinces"> States and provinces</label>
             <fieldset class="atlas2-group"><legend>Names</legend>
               <label><input type="checkbox" data-layer="countries"> Countries</label>
               <label><input type="checkbox" data-layer="places"> Places</label>
@@ -386,12 +395,22 @@
               <div><dt>/</dt><dd>find a place</dd></div>
               <div><dt>[ ]</dt><dd>the previous or next change year of what is on screen</dd></div>
             </dl>
+            <p class="atlas2-about-p atlas2-about-keys"><button type="button" class="atlas2-link" data-keysheet>Every keyboard shortcut</button></p>
             <label class="atlas2-about-perf"><input type="checkbox" class="atlas2-perf-switch"> Show frame statistics</label>
           </div>
         </div>
         <button type="button" class="atlas2-stack" hidden aria-live="polite"></button>
         <div class="atlas2-status" role="status" aria-live="polite"><span class="atlas2-bar"><i></i></span><span class="atlas2-note">Fetching the earth…</span></div>
         <div class="atlas2-caption" aria-live="polite"></div>
+        <div class="atlas2-tour" role="group" aria-label="Playing your cards in order" hidden>
+          <p class="atlas2-tour-text" aria-live="polite"><span class="atlas2-tour-year"></span><span class="atlas2-tour-title"></span><span class="atlas2-tour-n"></span></p>
+          <div class="atlas2-tour-btns">
+            <button type="button" class="atlas2-btn atlas2-tour-prev" aria-label="Previous card" title="Previous card">‹</button>
+            <button type="button" class="atlas2-btn atlas2-tour-pause" aria-label="Pause" title="Pause">❚❚</button>
+            <button type="button" class="atlas2-btn atlas2-tour-next" aria-label="Next card" title="Next card">›</button>
+            <button type="button" class="atlas2-btn atlas2-tour-stop" aria-label="Stop playing" title="Stop">■</button>
+          </div>
+        </div>
         <div class="atlas2-announce vh" aria-live="polite" aria-atomic="true"></div>
         <p class="atlas2-mode" hidden></p>
         <aside class="atlas2-card" hidden aria-label="Place">
@@ -798,8 +817,11 @@
       // a level the bias chose is the gesture's, not the labels': nothing is added or dropped while the globe moves (§2.9),
       // and the wanted level's layout comes with the release frame, when the bias lifts
       if (level !== view.level) { view.level = level; if (!bias) requestLayout("level"); }
-      view.admin1 = layers.provinces && k < (EMBED && layers.admin1Max ? layers.admin1Max : ADMIN1_KM_PER_PX) && time.present;   // a card window shows a state's neighbours at its opening zoom (atlas-embed.js sets admin1Max)
-      view.history = time.view; view.historyLevel = histLevelNow(); if (view.history) { view.history.strokePx = view.level >= 3 ? (LOD_M_RESIDENT[2] / 1000) / k * 2 : 0; view.history.dim = !EMBED && !STATIC2D && !time.present && time.hist && time.hist.ready && personalOnly() ? HIST_DIM : 0; }   // 2026-10-25: Personal only — on Map and Full the empty land was mostly the source's gaps (Tibet and Indochina in 1943, notches in Italy), read as missing patches
+      view.admin1Box = EMBED && layers.admin1Box ? layers.admin1Box : null;   // a window's admin-1 box (atlas-embed.js): its lines only, in any year
+      view.admin1 = layers.provinces && k < (EMBED && layers.admin1Max ? layers.admin1Max : ADMIN1_KM_PER_PX) && (time.present || !!view.admin1Box);   // a card window shows a state's neighbours at its opening zoom (atlas-embed.js sets admin1Max)
+      if (!EMBED && view.admin1 && !adm1.started && overAdmin1File()) ensureAdmin1();   // step 3: the page's Provinces lines over a country of admin1.bin fetch it (once)
+      view.admin1Layer = view.admin1Box ? null : adm1Draw(k);   // the lazy admin-1 slot (none under a window's admin-1 box: its lines are the box's alone) (docs/atlas-v2-admin1-layer.md §3.2): null until a window, the Provinces lines or the Personal Atlas ask for it
+      view.history = time.view; view.historyLevel = histLevelNow(); if (view.history) { view.history.strokePx = view.level >= 3 ? (LOD_M_RESIDENT[2] / 1000) / k * 2 : 0; view.history.dim = !EMBED && !STATIC2D && !time.present && time.hist && time.hist.ready ? (personalOnly() ? HIST_DIM : HIST_DIM_MAP) : 0; }   // 2026-10-25: Personal only — on Map and Full the empty land was mostly the source's gaps (Tibet and Indochina in 1943, notches in Italy), read as missing patches
       view.landDim = !EMBED && time.present && ppKey ? HIST_DIM : 0;   // the Personal Atlas's present day: the countries the reader has not met, darker (refreshPersonalPresent)   // the coast stroke at the tile zooms: the resident level's tolerance, both sides; the empty-land darkening in a past year, the Atlas page only (atlas-gl.js drawHistoryDim)
       view.borders = layers.borders;
       const box = view.level >= 3 || (view.relief.on && k < RELIEF_L1_KM_PER_PX) ? viewBox() : null;
@@ -917,6 +939,8 @@
     let menuOpen = false, searchOpen = false, fadeTimer = 0;
     if (PHONE) {
       const sp = el.querySelector(".atlas2-study"); if (sp) menuEl.querySelector(".atlas2-menu-study").appendChild(sp);
+      // the playback's button and the progress meter (2026-11) stand in the menu under the study panel, not inside it: the panel stays the size it was (a landscape phone's sheet is 180 px)
+      if (sp) { const mp = menuEl.querySelector(".atlas2-menu-progress"); for (const s of [".atlas2-study-play", ".atlas2-study-meter"]) { const n = sp.querySelector(s); if (n) mp.appendChild(n); } }
       menuEl.querySelector('[data-sec="layers"] .atlas2-menu-sec-body').appendChild(sheet);
       menuEl.querySelector('[data-sec="help"] .atlas2-menu-sec-body').appendChild(aboutEl);
     }
@@ -1087,6 +1111,8 @@
         if (/^tile /.test(m.message)) { stats.tileErrors++; landTiles.failed(m.message.split(" ")[1].replace(/:$/, "")); return; }
         if (/^water-tile /.test(m.message)) { waterTiles.failed(m.message.split(" ")[1].replace(/:$/, "")); return; }
         if (/^water/.test(m.message)) { layersNote.hidden = false; layersNote.textContent = "The rivers and lakes could not be read: " + m.message; return; }
+        if (/^admin1/.test(m.message)) { adm1.failed = true; adm1.why = m.message; adm1Changed(); return; }
+        if (/^pack:/.test(m.message)) { const P = packs.get(m.message.slice(5).split(":")[0]); if (P) { P.failed = true; P.why = m.message; invalidate(); } return; }   // a border pack is a window's extra, never the Atlas's   // the admin-1 slot is an extra: its failure is a window's plain sentence, never the Atlas's
         fail("The Atlas data could not be read: " + m.message); return;
       }
       if (m.type === "meta") {
@@ -1151,7 +1177,9 @@
         invalidate(); return;
       }
       if (m.type === "face-anchors") { const r = faceAnchorWait.get(m.seq); faceAnchorWait.delete(m.seq); if (r) r.cb(m.rows, r.q); return; }
-      if (m.type === "face-rings") { if (selRingsPending === m.seq) { selRingsPending = null; selRings = { key: m.seq, faces: m.faces, rings: m.rings, level: Number(String(m.seq).split("@")[1]) }; invalidateLabels(); } return; }
+      if (m.type === "face-rings") { const er = entRingWait.get(m.seq); if (er) { entRingWait.delete(m.seq); er({ faces: m.faces, rings: m.rings }); return; } if (selRingsPending === m.seq) { selRingsPending = null; selRings = { key: m.seq, faces: m.faces, rings: m.rings, level: Number(String(m.seq).split("@")[1]) }; invalidateLabels(); } return; }
+      if (m.slot === "adm1") { onAdmin1Message(m); return; }
+      if (m.type === "pack-meta") { onPackMeta(m); return; }
       if (m.type === "history-meta") { onHistoryMeta(m); return; }
       if (m.type === "history-segs") { bracket(() => R.setHistorySegs(m.level, { segs: m.segs, segRange: m.segRange, segCap: m.segCap }), "histSegs"); if (time.hist) time.hist.segLevels++; invalidate(); return; }
       if (m.type === "history-faces") { onHistoryFaces(m); return; }
@@ -1341,7 +1369,7 @@
        (4.7 MB of the 9.1; it was the whole file). Like "wars" it is a SLICE: a hub that began on one cannot answer a window of the other, nor an area round (any year). */
     function ensureHistory(kind) { if (!histWanted && !histStarted) histKind = kind === "wars" || kind === "ww2" ? kind : "full"; histWanted = true; if (!histStarted && coreIn) startHistory(); }
     const reducedNow = () => reduced();
-    const fmtYear = (y) => (y < 0 ? (-y) + " BCE" : y === 0 ? "1 BCE" : y + " CE");   // every year with its era ("1 CE", "300 BCE", "2026 CE"): a bare "1" in the year box read as nothing (the 2a phone review)
+    const fmtYear = (y) => { const ad = typeof window !== "undefined" && window.FolioEra && window.FolioEra() === "ad"; return y <= 0 ? (y < 0 ? -y : 1) + (ad ? " BC" : " BCE") : ad ? "AD " + y : y + " CE"; };   // the reader's era labels (Settings → Dates, 2026-11-18)   // every year with its era ("1 CE", "300 BCE", "2026 CE"): a bare "1" in the year box read as nothing (the 2a phone review)
     // "500 BCE", "500 BC", "-44", "44", "44 CE", "AD 70", "1066": null when it is none of these
     function parseYear(text) {
       const t = String(text || "").trim().replace(/[,\.]/g, "").toUpperCase();
@@ -1365,6 +1393,138 @@
         time.loadMs = Math.round(performance.now() - t); time.bytes = buffer.byteLength;
         postToWorker({ type: "history", buffer });
       }).catch((e) => { time.failed = true; time.failWhy = String(e && e.message || e); railNote.hidden = false; railNote.textContent = FILE && !SLICE ? "The borders of the past are not in the file copy of the site; open Folio from its web address to see them." : "The borders of the past didn’t arrive (" + time.failWhy + ")."; });
+    }
+    /* THE ADMIN-1 SLOT (2026-11-14; docs/atlas-v2-admin1-layer.md §3.2, step 2). atlas/data/admin1.bin — the present-day states and provinces of the countries the core does not carry
+       (India first), in history.bin's format — is held BESIDE the history (`time.hist`, which may be the page's file or a war slice), never instead of it: the worker keeps it in its
+       own slot (ADM1) and every message about it carries `slot: "adm1"`. Never at boot: `ensureAdmin1()` is called by a card window whose highlight names an `adm1:` id the core does
+       not carry (atlas-embed.js), and — step 3, 2026-11-15 — by the Atlas page itself: the first time the Provinces lines are on (`view.admin1`: the switch, the present, under
+       ADMIN1_KM_PER_PX) over a country of the file (`overAdmin1File`, ADMIN1_FILE_BOXES), or the Personal Atlas holds a studied `adm1:` id of one of its countries
+       (`refreshPersonalPresent`). Its 36 faces are small (54 KB in all), so every face is asked for at all three levels
+       as soon as the header is in, and the GL renderer keeps them in its own table (`setAdmin1Mesh`). DRAWN: every face's fill at the alpha its tint gives (none: bare, the land shows
+       through) and, while the Provinces layer draws the core's admin-1 lines (`view.admin1`), the inner lines of the file in the core's admin-1 line style; a face's coast and its
+       international border are the core's own lines, never drawn twice.
+       ON THE PAGE (step 3): Map and Full draw every inner line of the file while `view.admin1` holds, and no fill; the Personal Atlas draws a DISCOVERED unit only (flag 2,
+       or its country's — the core's own rule for an admin-1 face): its face marks the HIST stencil bit with no colour (BARE_ALPHA), before the empty-land darkening, so it is
+       plain land while the rest of an undiscovered India is the darker empty land; its inner lines (while `view.admin1`) are only those with a discovered unit on a side; its
+       share of India's international border is the slot's OWN reference segments, drawn in the border ink by a second pass over the kept faces (`refTable`,
+       `R.setAdmin1RefTable`; the core's arc mask is by whole arc, and the India–Nepal arc runs far past Uttar Pradesh); its name is the worker's ordinary admin-1 row (`adm1Rows` in atlas-worker.js).
+       Nothing of the slot is drawn on the page until one of those holds, so the frame gate's views pay nothing for it. */
+    const adm1 = { started: false, failed: false, why: "", header: null, ready: false, faceEntity: null, facesOf: new Map(), resident: new Set(), tints: null, mask: null, key: "", keep: null, refTable: null };
+    // is the view over a country admin1.bin carries? (its box meets the view's lon/lat box; the box is the whole country, so a zoomed-in view anywhere in it qualifies)
+    function overAdmin1File() {
+      const b = viewBox(); if (!b) return false;
+      for (const box of Object.values(ADMIN1_FILE_BOXES)) {
+        let d0 = box[0] - b.c.lon, d1 = box[2] - b.c.lon; while (d0 > 180) { d0 -= 360; d1 -= 360; } while (d1 < -180) { d0 += 360; d1 += 360; }
+        if (d0 <= b.lon1 && d1 >= b.lon0 && box[1] <= b.lat1 && box[3] >= b.lat0) return true;
+      }
+      return false;
+    }
+    // the file's units as rows of G — what a placed name, a tap, the popup and the search look up — added when the header is in (and again if the gazetteer lands later)
+    function adm1GRows() {
+      const H = adm1.header; if (!H || !G.ready) return;
+      for (let f = 0; f < adm1.faceEntity.length; f++) {
+        const e = H.entities[adm1.faceEntity[f]], at = (H.faceAnchor || [])[f]; if (!e || !at || G.byId.has(e.id)) continue;
+        const o = { i: G.rows.length, id: e.id, name: e.name, kind: "admin1", rank: 9, len: 0, at: [at[0], at[1]], within: e.parent || 0, qid: e.qid || "", wiki: e.wiki || "", aliases: [], src: "admin1", key: fold(e.name), akeys: [] };
+        G.rows.push(o); G.byId.set(o.id, o);
+      }
+    }
+    function ensureAdmin1() {
+      if (adm1.started || STATIC2D) return;
+      adm1.started = true;
+      const file = "admin1.bin", url = "atlas/data/" + file;
+      (FILE ? loadTwin(file, "the states and provinces") : fetch(url).then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return res.arrayBuffer(); })).then((buffer) => {
+        if (disposed) return;
+        adm1.bytes = buffer.byteLength;
+        postToWorker({ type: "history", slot: "adm1", buffer });
+      }).catch((e) => { adm1.failed = true; adm1.why = String(e && e.message || e); adm1Changed(); });
+    }
+    /* BORDER PACKS (2026-11-20; docs/atlas-v2-border-packs.md): atlas/data/borders/<name>.bin, a state a card window names (`members.groups[].ids`) that history.bin does
+       not carry, in history.bin's format, conflated onto the same core. A card window starts one (`startPack`) when its group names an id of atlas/data/border-packs.js;
+       the worker keeps it in a slot of its own (`pack:<name>`) and the window asks for the rings of its faces in the window's year (`packRings`) and paints them itself,
+       as it paints a war extent — nothing of a pack reaches the renderer, the alive set, the page, the Personal Atlas, the search or the names. Over http only: the
+       file copy of the site and the still renderer (no WebGL2) mark it failed at once, and the window says so in a sentence. */
+    const packs = new Map();
+    function ensurePack(name) {
+      let P = packs.get(name); if (P) return P;
+      packs.set(name, P = { started: true, ready: false, failed: false, why: "", header: null, ids: new Map(), stepsOf: new Map() });
+      if (STATIC2D || FILE || !/^[a-z0-9][a-z0-9-]*$/.test(String(name))) { P.failed = true; P.why = STATIC2D ? "no WebGL2" : FILE ? "not on the file copy" : "bad name"; return P; }
+      fetch("atlas/data/borders/" + name + ".bin").then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return res.arrayBuffer(); }).then((buffer) => {
+        if (disposed) return;
+        postToWorker({ type: "history", slot: "pack:" + name, buffer });
+      }).catch((e) => { P.failed = true; P.why = String(e && e.message || e); invalidate(); });
+      return P;
+    }
+    function onPackMeta(m) {
+      const P = packs.get(String(m.slot).slice(5)); if (!P) return;
+      P.header = m.header; P.ids = new Map(m.header.entities.map((e, i) => [e.id, i])); P.stepsOf = new Map();
+      for (const st of m.header.steps) { let l = P.stepsOf.get(st[0]); if (!l) P.stepsOf.set(st[0], l = []); l.push([st[1], st[2], st[3]]); }
+      P.ready = true; invalidate();
+    }
+    // the rings of a pack's states alive in `y`, at `level`: { faces, rings } as `entityRings` answers; null while a pack they need is not in
+    function packRings(name, ids, y, level, cb) {
+      const P = packs.get(name);
+      if (!P || !P.ready || disposed) { cb(null); return; }
+      const faces = [];
+      for (const id of ids || []) { const i = P.ids.get(id); const l = i == null ? null : P.stepsOf.get(i); if (l) for (const st of l) if (st[0] <= y && st[1] >= y && faces.indexOf(st[2]) < 0) faces.push(st[2]); }
+      if (!faces.length) { cb({ faces: [], rings: [] }); return; }
+      const seq = "ent-rings:" + (++entRingSeq); entRingWait.set(seq, cb);
+      postToWorker({ type: "face-rings", seq, slot: "pack:" + name, faces, level: Math.max(0, Math.min(2, level | 0)) });
+    }
+    function onAdmin1Message(m) {
+      if (m.type === "history-meta") {
+        adm1.header = m.header; adm1.faceEntity = m.faceEntity; adm1.facesOf = new Map();
+        { const nA = m.header.counts.arcs, t = new Uint8Array(Math.max(1, Math.ceil(nA / 256)) * 256); for (let a = 0; a < nA; a++) if (m.arcKind && m.arcKind[a] === 5) t[a] = 255; adm1.arcTable = t; const r = new Uint8Array(t.length); for (let a = 0; a < nA; a++) if (m.arcKind && m.arcKind[a] === 1) r[a] = 255; adm1.refTable = r; }   // 1: the references to the core's international border (the page's Personal Atlas, step 3)   // 5: KIND.ADMIN1, the file's own inner lines
+        for (let f = 0; f < m.faceEntity.length; f++) { const id = m.header.entities[m.faceEntity[f]].id; let l = adm1.facesOf.get(id); if (!l) adm1.facesOf.set(id, l = []); l.push(f); }
+        const all = []; for (let f = 0; f < m.faceEntity.length; f++) all.push(f);
+        for (let L = 0; L <= 2; L++) postToWorker({ type: "history-faces", slot: "adm1", level: L, faces: all, seq: 0 });
+        if (!EMBED) { adm1GRows(); refreshPersonalPresent(); requestLayout("admin1", true); }   // step 3: the page's rows, the Personal Atlas's keep set, the names
+        adm1Style(); return;
+      }
+      if (m.type === "history-faces") { for (const mesh of m.meshes) { const key = mesh.face + ":" + mesh.level; R.setAdmin1Mesh(key, mesh); adm1.resident.add(key); } adm1Changed(); return; }
+      if (m.type === "history-done") { adm1.ready = true; adm1Changed(); return; }
+    }
+    function adm1Changed() { invalidate(); }   // in a hub, invalidate() tells the windows (embedHook)
+    // the style tables: a face's tint (RGBA; alpha 0 = bare) and, per arc, 255 for the file's own inner lines (kind admin1) and 0 for its references to the core's coast and border
+    function adm1Style() {
+      if (!adm1.header || !adm1.faceEntity || !R.setAdmin1Style) return;
+      const nF = adm1.faceEntity.length, nA = adm1.header.counts.arcs;
+      const style = new Uint8Array(Math.max(1, Math.ceil(nF / 256)) * 256 * 4), arcs = new Uint8Array(Math.max(1, Math.ceil(nA / 256)) * 256);
+      for (let f = 0; f < nF; f++) {
+        if (!EMBED) { if (adm1.keep && adm1.keep[f]) style[4 * f + 3] = Math.round(BARE_ALPHA * 255); continue; }   // the page: a discovered unit marks the stencil, no colour (step 3)
+        const t = adm1.mask ? (adm1.mask.has(f) ? [1, 1, 1, 1] : null) : adm1.tints && adm1.tints.get(f);
+        if (!t) continue;
+        style[4 * f] = Math.round(t[0] * 255); style[4 * f + 1] = Math.round(t[1] * 255); style[4 * f + 2] = Math.round(t[2] * 255); style[4 * f + 3] = Math.round((t.length > 3 ? t[3] : 1) * 255);
+      }
+      R.setAdmin1Style(nF, style);
+      R.setAdmin1ArcTable(nA, adm1.arcTable || arcs);
+      if (!EMBED && R.setAdmin1RefTable && adm1.refTable) R.setAdmin1RefTable(nA, adm1.refTable);
+    }
+    // the draw list: every face with a mesh, once the file is in; the inner lines only in the mask pass's absence
+    function adm1Draw(k) {
+      if (!adm1.header || !adm1.faceEntity || adm1.failed) return null;
+      if (!EMBED) {   // the page (step 3): nothing at all unless the Provinces lines are on or the Personal Atlas has a discovered unit
+        if (!time.present) return null;   // the file is the present day's: a past year draws none of it
+        const keep = ppKey ? adm1.keep : null, faces = [];
+        if (keep) { for (let f = 0; f < keep.length; f++) if (keep[f]) faces.push({ face: f, rgb: null, bare: true }); return faces.length ? { faces, strokePx: view.level >= 3 ? (LOD_M_RESIDENT[2] / 1000) / k * 2 : 0, lines: true, refs: true, dim: HIST_DIM, beforeDim: true } : null; }
+        if (ppKey || !view.admin1) return null;   // a Personal Atlas with no discovered unit draws none of the file
+        for (let f = 0; f < adm1.faceEntity.length; f++) faces.push({ face: f, rgb: null });
+        return { faces, fillFaces: [], strokePx: 0, lines: true, beforeDim: true };
+      }
+      // rgb: the colour of the face's coast stroke at the tile zooms (the fill never stops short of the finer coast — a small island would otherwise vanish), the tint's or the mask pass's white
+      const faces = []; for (let f = 0; f < adm1.faceEntity.length; f++) { const t = adm1.mask ? (adm1.mask.has(f) ? [1, 1, 1] : null) : adm1.tints && adm1.tints.get(f); faces.push({ face: f, rgb: t ? [t[0], t[1], t[2]] : null }); }
+      return { faces, strokePx: view.level >= 3 ? (LOD_M_RESIDENT[2] / 1000) / k * 2 : 0, lines: !adm1.mask };
+    }
+    // a window's tints (face index → [r, g, b, a] in 0–1) or the mask pass's white set (face indices), and what the windows ask of the slot
+    // both are set by a hub's draw (atlas-embed.js) just before it renders, so neither asks for a frame: a tint that has not changed uploads nothing
+    function setAdmin1Tints(map) { const t = map && map.size ? map : null, key = t ? [...t].map(([f, c]) => f + ":" + c.join(",")).join(";") : ""; if (key === adm1.key) return; adm1.key = key; adm1.tints = t; adm1Style(); }
+    function setAdmin1Mask(set) { if (!set && !adm1.mask) return; adm1.mask = set || null; adm1Style(); }
+    const admin1FacesOf = (id) => (adm1.facesOf.get(id) || []).slice();
+    function admin1Settled(level) {
+      if (adm1.failed) return true;
+      if (!adm1.ready || !adm1.faceEntity) return false;
+      const L = Math.min(2, level == null ? view.level : level);
+      for (let f = 0; f < adm1.faceEntity.length; f++) if (!adm1.resident.has(f + ":" + L)) return false;
+      return true;
     }
     function onHistoryMeta(m) {
       const H = m.header;
@@ -1409,7 +1569,7 @@
       warRGB = { victor: dark ? mix(hsl(138, 0.6, 0.55), paper, 0.08) : mix(hsl(138, 0.62, 0.34), ink, 0.1), loser: dark ? mix(hsl(4, 0.75, 0.6), paper, 0.08) : mix(hsl(4, 0.72, 0.44), ink, 0.1) };
       // the borders of a past year: 2026-10-25 (the owner's phone: "I do not see the borders between states") from 0.58 / 0.35 of the ink and 1.1 px to 0.8 / 0.6 and 1.6 px, so they
       // hold against the relief; the peoples' stipple keeps the old, lighter ink
-      histBorderCss = dark ? mix(paper, ink, 0.6) : mix(paper, ink, 0.8); presInk = dark ? mix(paper, ink, 0.35) : mix(paper, ink, 0.58); histBorderStyle();   // 2c: the presences' stipple follows the theme too (screen on a dark one, multiply on a light one)
+      histBorderCss = mix(paper, ink, 0.58);   /* 0.58 again (2026-11-29; 0.8, 0.6 dark, from 2026-10-25) */  presInk = dark ? mix(paper, ink, 0.35) : mix(paper, ink, 0.58); histBorderStyle();   // 2c: the presences' stipple follows the theme too (screen on a dark one, multiply on a light one)
       void paper;
     }
     /* Phase 2d: a side's ground is tinted by its ROLE in the year (victor green, loser red; the legend says so). The tint replaces the entity's own slot colour, so a
@@ -1463,15 +1623,24 @@
     function refreshPersonalPresent() {
       if (EMBED || !R.setPersonalPresent) return;
       const on = !!(personalOnly() && header && faceEntity && arcFaceCSR);
-      if (!on) { if (ppKey) { ppKey = ""; R.setPersonalPresent(null); invalidate(); } return; }
+      if (!on) { if (adm1.keep) { adm1.keep = null; adm1Style(); } if (ppKey) { ppKey = ""; R.setPersonalPresent(null); invalidate(); } return; }
       const nF = faceEntity.length, keep = new Uint8Array(nF), nA = arcFaceCSR.off.length - 1, arcMask = new Uint8Array(nA);
       for (let f = 0; f < nF; f++) { const e = header.entities[faceEntity[f]]; if (e && (ST.flags.get(e.id) === 2 || (e.parent && ST.flags.get(e.parent) === 2))) keep[f] = 1; }
       for (let a = 0; a < nA; a++) for (let k = arcFaceCSR.off[a]; k < arcFaceCSR.off[a + 1]; k++) if (keep[arcFaceCSR.faces[k]]) { arcMask[a] = 1; break; }
+      /* the admin-1 slot (step 3): a studied unit of a country admin1.bin carries starts the file; once it is in, its discovered units (flag 2, or their country's) are its keep
+         set (drawn by adm1Draw: the face, its inner lines, its share of the international border), so a discovered Indian state is outlined whole where India itself is undiscovered */
+      let any = false; for (const [id, fl] of ST.flags) if (fl === 2 && /^adm1:/.test(id) && ADMIN1_FILE_BOXES[String(id.split(":")[1]).toUpperCase()]) { any = true; break; }
+      if (any) ensureAdmin1();
+      if (adm1.header && adm1.faceEntity) {
+        const n1 = adm1.faceEntity.length, k1 = new Uint8Array(n1); let kept = 0;
+        for (let f = 0; f < n1; f++) { const e = adm1.header.entities[adm1.faceEntity[f]]; if (e && (ST.flags.get(e.id) === 2 || (e.parent && ST.flags.get(e.parent) === 2))) { k1[f] = 1; kept++; } }
+        adm1.keep = kept ? k1 : null; adm1Style();
+      }
       ppKey = "on"; R.setPersonalPresent({ keep, arcMask }); invalidate();
     }
     /* ---- Phase 2c: the PEOPLES AND CULTURES (design §2.5; study.js decides what a presence IS and what the switch lets through) ---- */
     function AS2() { return root.AtlasStudy || null; }
-    const presShown = (ent) => { if (time.isExt[ent]) return time.warRoles.has(time.ents[ent].id) || extInAnyShownWar(ent); if (EMBED && layers.peopleOnly) return time.ents[ent].id === layers.peopleOnly; const a = AS2(); const id = time.ents[ent].id; return a ? a.peoplesShown(layers.peoples, PI.mode, id, PI.flags, time.linkedIds) : layers.peoples === "all" || (layers.peoples === "linked" && time.linkedIds.has(id)); };
+    const presShown = (ent) => { if (time.isExt[ent]) return time.warRoles.has(time.ents[ent].id) || extInAnyShownWar(ent); if (EMBED && layers.peopleOnly) return String(layers.peopleOnly).split("|").indexOf(time.ents[ent].id) >= 0;   /* one id (a glossary window) or several, `|`-joined (a members window's groups, 2026-11-20) */ const a = AS2(); const id = time.ents[ent].id; return a ? a.peoplesShown(layers.peoples, PI.mode, id, PI.flags, time.linkedIds) : layers.peoples === "all" || (layers.peoples === "linked" && time.linkedIds.has(id)); };
     /* the presences alive in a year, in entity order (so the stipple angles never swap as a year changes) */
     function presAliveAt(y) {
       const out = [];
@@ -1482,6 +1651,7 @@
     /* a presence's stipple ink (2026-10-18: one neutral for all, the states' border ink — dark on a light theme, where the pass multiplies, light on a dark one, where it
        screens; until then each people had a hue of its own on a golden-angle wheel). Its stipple angle and pitch are still its own, so two overlapping peoples interleave their dots */
     const PRES_ANGLES = [45, 15, 75, 30, 60, 0, 22.5, 67.5];
+    const PRES_TINT_WASH = 0.4;   // a card window's highlighted people (a members window's group, 2026-11-20: rm-630's Huns): its stipple and a soft wash in the highlight's colour, as a state's tint
     const WAR_WASH = 0.5;   // an authored extent: a flat soft wash in its side's tint (alpha at the solid centre; the mesh fades it to nothing at the edge)
     function presHue(ent) {
       if (EMBED && layers.flat) return palette.border;   // Find-it's area round: peoples and cultures are one neutral stipple in the modern border colour (no state, and no people, is told from another by its colour)
@@ -1492,7 +1662,7 @@
     function frontFrameNow() { const A = AS2(), d = curFrontDate(); if (!A || d == null) return false; const ps = A.platesAt(time.frontPlates, d); return ps.length > 0 && ps.every((p) => A.dateInt(p.date) <= FRAME_LAST); }
     function presenceDraw(fadeFrom, tNow) {
       const out = [], frontFrame = frontFrameNow();
-      const one = (a, fade) => { if (time.isFront[a.ent]) { const set = (time.ents[a.ent].front && time.ents[a.ent].front.set) || ""; out.push({ face: a.face, rgb: /^axis/.test(set) ? warRGB.loser : warRGB.victor, front: true, frame: frontFrame, wash: /occupied/.test(set) ? FRONT_WASH.occupied : /^allied/.test(set) ? FRONT_WASH.alliedHeld : FRONT_WASH.held, dotA: 0, fade }); return; } if (time.isExt[a.ent]) { const c = warColourOf(a.ent) || warRGB.loser; out.push({ face: a.face, rgb: c, ext: true, wash: WAR_WASH, dotA: 0, fade }); return; } const k = time.presEnts.indexOf(a.ent); out.push({ face: a.face, rgb: !EMBED && time.selected === a.ent ? SEL_GOLD.rgb : presHue(a.ent), angle: PRES_ANGLES[k % PRES_ANGLES.length], pitch: 1 + 0.07 * (k % 3), phase: [k * 2.7, k * 1.9], dotA: time.selected === a.ent ? 0.9 : null, fade }); };   // the selected people: its stipple in the selection's gold (2026-10-18)
+      const one = (a, fade) => { if (time.isFront[a.ent]) { const set = (time.ents[a.ent].front && time.ents[a.ent].front.set) || ""; out.push({ face: a.face, rgb: /^axis/.test(set) ? warRGB.loser : warRGB.victor, front: true, frame: frontFrame, wash: /occupied/.test(set) ? FRONT_WASH.occupied : /^allied/.test(set) ? FRONT_WASH.alliedHeld : FRONT_WASH.held, dotA: 0, fade }); return; } if (time.isExt[a.ent]) { const c = warColourOf(a.ent) || warRGB.loser; out.push({ face: a.face, rgb: c, ext: true, wash: WAR_WASH, dotA: 0, fade }); return; } const k = time.presEnts.indexOf(a.ent); const tint = EMBED && !layers.flat && time.gameTints ? time.gameTints.get(time.ents[a.ent].id) : null; out.push({ face: a.face, rgb: tint ? [tint[0], tint[1], tint[2]] : !EMBED && time.selected === a.ent ? SEL_GOLD.rgb : presHue(a.ent), angle: PRES_ANGLES[k % PRES_ANGLES.length], pitch: 1 + 0.07 * (k % 3), phase: [k * 2.7, k * 1.9], dotA: tint || time.selected === a.ent ? 0.9 : null, wash: tint ? PRES_TINT_WASH : undefined, fade }); };   // the selected people: its stipple in the selection's gold (2026-10-18)
       const fromSet = fadeFrom ? new Set(fadeFrom.map((a) => a.face)) : null;
       for (const a of time.pOnScreen || []) one(a, fromSet && !fromSet.has(a.face) ? tNow : 1);
       if (fromSet) for (const a of fadeFrom) if (!time.pSet.has(a.face)) { one(a, 1 - tNow); out[out.length - 1].fading = true; }   // fading: last year's presence — not a cover for the darkening
@@ -1641,7 +1811,7 @@
         if (changed) reflectPeoplesNote();
       } else { time.view = { faces: [], pfaces: [], present: time.present, strokePx: 0 }; if (!histStarted || time.failed) railNote.hidden = true; }
       if (wasPresent !== time.present) { if (sel.id && !G.byId.get(sel.id)?.hist && !time.present) clearSelection(); }
-      if (!o.drag && !EMBED) { try { localStorage.setItem(YEAR_KEY, String(y)); } catch (e) {} }
+      if (!o.drag && !o.noStore && !time.touring && !EMBED) { try { localStorage.setItem(YEAR_KEY, String(y)); } catch (e) {} }
       plan(); invalidate();
       if (o.why === "play") { const now = performance.now(); if (now - (time.lastPlayLayout || 0) > 500) { time.lastPlayLayout = now; requestLayout("year", true); } else requestLayout("year"); writeHash(false); }   // playing: a layout twice a second at most (one per frame starved the frame on a software rasteriser)
       else if (!o.drag) { yearFlushLater(); if (o.why !== "peoples") announce(fmtYear(y)); }   // the Peoples switch re-applies the year: it is not a year change to a screen reader
@@ -1768,7 +1938,7 @@
     railYear.addEventListener("blur", () => { if (!commitYearInput()) railYear.value = fmtYear(time.year); });
     /* playback: every year, at the chosen speed; the counter ticks every year, the map changes only at steps */
     function togglePlay() { if (time.playing) stopPlay(); else startPlay(); }
-    function startPlay() { if (time.year >= TODAY) applyYear(RAIL_FROM, { why: "play" }); time.playing = true; time.playY = time.year; time.playT = 0; railPlay.setAttribute("aria-pressed", "true"); railPlay.textContent = "❚❚"; railPlay.setAttribute("aria-label", "Pause"); invalidate(); }
+    function startPlay() { tourStop(); if (time.year >= TODAY) applyYear(RAIL_FROM, { why: "play" }); time.playing = true; time.playY = time.year; time.playT = 0; railPlay.setAttribute("aria-pressed", "true"); railPlay.textContent = "❚❚"; railPlay.setAttribute("aria-label", "Pause"); invalidate(); }
     function stopPlay() { if (!time.playing) return; time.playing = false; railPlay.setAttribute("aria-pressed", "false"); railPlay.textContent = "▶"; railPlay.setAttribute("aria-label", "Play"); applyYear(time.year, { force: true }); }
     function playStep(t) {
       if (!time.playT) { time.playT = t; return; }
@@ -1802,7 +1972,7 @@
         G.rows = T.rows.map((r, i) => { const o = { i }; T.cols.forEach((c, j) => { o[c] = r[j] == null ? 0 : r[j]; }); o.key = fold(o.name); o.akeys = (o.aliases || []).map(fold); if (o.qid) o.qid = "Q" + o.qid; return o; });
         for (const o of G.rows) if (typeof o.within === "number") o.within = o.within > 0 && G.rows[o.within - 1] ? G.rows[o.within - 1].id : 0;   // the table stores the container's row index + 1
         for (const r of G.rows) { G.byId.set(r.id, r); if (typeof r.geom === "string" && r.geom[0] === "r") { G.byRiver.set(Number(r.geom.slice(1)), r); for (const ei of (Array.isArray(r.alt) ? r.alt : [])) G.byRiver.set(ei, r); } }   // a merged river answers for every stretch (Phase 1d)
-        G.ready = true; maybeFrame();
+        G.ready = true; adm1GRows(); maybeFrame();
         stats.gazetteer = { rows: G.rows.length, ms: Math.round(performance.now() - t) };
         if (pendingPlace && stats.ready && selectById(pendingPlace, { open: true, fly: pendingFly, push: false })) pendingPlace = null;
         postToWorker({ type: "gazetteer", table: T });
@@ -1820,7 +1990,8 @@
     function themeFaces() {
       const cs = getComputedStyle(document.body);
       const g = (n, d) => cs.getPropertyValue(n).trim() || d;
-      return { display: g("--display", "system-ui, sans-serif"), sans: g("--sans", "system-ui, sans-serif"), serif: g("--serif", "Georgia, serif") };
+      const serif = g("--serif", "Georgia, serif"), display = g("--display", "system-ui, sans-serif");
+      return { display: display, sans: g("--sans", "system-ui, sans-serif"), serif: serif, area: root.AtlasStudy && root.AtlasStudy.areaSerif ? root.AtlasStudy.areaSerif(serif, display) : serif };
     }
     const fontOf = (st, px) => `${st.italic ? "italic " : ""}${st.weight} ${px}px ${faces[st.face]}`;   // ctx.font must carry a pixel size
     function measureMetrics() {
@@ -1864,7 +2035,7 @@
        layout as occupied ground — the search box and its list, the zoom stack, the Legend and ? chips, an open sheet, the
        card (or its phone strip), the stack chip, the status line, the mode note, the year rail. A sheet opening or closing
        asks for a layout, so the names step out from under it. */
-    const CHROME = [".atlas2-search-btn", ".atlas2-search-in", ".atlas2-results", ".atlas2-menu-btn", ".atlas2-menu", ".atlas2-search-note", ".atlas2-study", ".atlas2-intro", ".atlas2-zoom", ".atlas2-layers-btn", ".atlas2-sheet", ".atlas2-about-btn", ".atlas2-card", ".atlas2-stack", ".atlas2-status", ".atlas2-mode", ".atlas2-rail"];
+    const CHROME = [".atlas2-search-btn", ".atlas2-search-in", ".atlas2-results", ".atlas2-menu-btn", ".atlas2-menu", ".atlas2-search-note", ".atlas2-study", ".atlas2-intro", ".atlas2-zoom", ".atlas2-layers-btn", ".atlas2-sheet", ".atlas2-about-btn", ".atlas2-card", ".atlas2-stack", ".atlas2-status", ".atlas2-mode", ".atlas2-rail", ".atlas2-tour"];
     function chromeRects() {
       const base = el.getBoundingClientRect(), out = [], seen = new Set();
       for (const sel of CHROME) for (const node of el.querySelectorAll(sel)) {
@@ -1942,7 +2113,12 @@
     }
     labelColours();
     const WATER_KINDS = { sea: 1, ocean: 1, gulf: 1, strait: 1, lake: 1, river: 1 };
-    const inkFor = (p) => (p.id === sel.id ? selCss : WATER_KINDS[p.kind] ? waterCss : inkCss);   // the reader's own places took the selection's accent (Phase 3b) until 2026-10-25: every name is the ink now (the owner: "the text black")
+    /* A HIGHLIGHTED AREA'S NAME IS HIGHLIGHTED TOO (2026-11-29, on request: "When an area is highlighted, its text label should also appear highlighted"). By day the
+       selected name was the ochre darkened toward the ink (selCss), which read as the black of every other name: it is now black on a halo of the selection's own gold
+       (SEL_GOLD.line), a highlighter stroke round the letters; in a dark theme it keeps the lightened ochre on the dark halo, which already stood out. */
+    const SEL_HALO_DAY = "#ffc04a";   // = SEL_GOLD.line, rgba(255,192,74)
+    const haloFor = (p) => (p.id === sel.id && !haloDark ? SEL_HALO_DAY : haloCss);
+    const inkFor = (p) => (p.id === sel.id ? (haloDark ? selCss : "#000000") : WATER_KINDS[p.kind] ? waterCss : inkCss);   // the reader's own places took the selection's accent (Phase 3b) until 2026-10-25: every name is the ink now (the owner: "the text black")
     const SPRITE_PAD = 4;   // CSS px of margin round a sprite's box (the halo's reach)
     const spriteCache = new Map(); let spriteGen = 0;   // key → sprite; spriteGen bumps on a theme or font change
     function spriteKey(p) { if (!p.glyphs || !p.glyphs.length) return null; const x0 = Math.floor(p.box[0]), y0 = Math.floor(p.box[1]); let g = ""; for (const q of p.glyphs) g += (Math.round((q[0] - x0) * 4) + "," + Math.round((q[1] - y0) * 4) + "," + (q[2] ? Math.round(q[2] * 100) : 0) + "," + (q[3] ? 1 : 0) + ";"); return p.id + "|" + p.style + "|" + p.text + "|" + (p.id === sel.id ? 1 : 0) + (p.st === 2 ? "m" : "") + "|" + dprNow + "|" + spriteGen + "|" + g; }
@@ -1960,7 +2136,7 @@
       const x = c.getContext("2d");
       x.scale(dprNow, dprNow); x.translate(-x0, -y0);
       x.textBaseline = "middle"; x.textAlign = "left"; x.lineJoin = "round"; x.lineCap = "round";
-      x.lineWidth = haloWidthFor(p) * LS; x.strokeStyle = haloCss; x.fillStyle = inkFor(p);   // one width for every style of the theme, the cap for the selected name (decision b, 2026-10-18)
+      x.lineWidth = haloWidthFor(p) * LS; x.strokeStyle = haloFor(p); x.fillStyle = inkFor(p);   // one width for every style of the theme, the cap for the selected name (decision b, 2026-10-18)
       const fontBig = fontOf(st, st.size * LS), fontSmall = st.caps ? fontOf(st, st.size * LS * SMALL_SCALE) : fontBig;
       for (const pass of [0, 1]) {   // every halo first, then every glyph, so a halo never bites a neighbour
         for (let i = 0; i < p.glyphs.length; i++) {
@@ -2666,6 +2842,27 @@
     /* PHASE 4 PHONE FIXES: a point inside each of the given history faces, on the visible part of the CURRENT view, from the worker (`face-anchors`; the label path's own anchor). The reply is `cb(rows, view)` with the view the
        question was asked in (rot, radius, cx, cy, W, H), because the anchors are screen points of THAT view and the window turns them into points on the sphere to carry them through the next gesture. */
     let faceAnchorSeq = 0; const faceAnchorWait = new Map();
+    /* AN EXTENT AS A CARD WINDOW'S AREA (2026-11-19, gr-231's whole Spartan state; docs/atlas-v2-card-windows.md "An extent as a members group"): the rings of the faces the
+       given entities have in year `y`, as unit vectors (the worker's `face-rings`, the selection outline's walk), for a window to fill and outline on its own canvas. The
+       engine draws an extent only where a war gives it a role (`presShown`); this hands the window the geometry instead and changes nothing the engine draws. cb(null) until
+       the history is in; cb({ faces: [], rings: [] }) when none of the entities is alive in `y`. */
+    let entRingSeq = 0; const entRingWait = new Map();
+    function entityRings(ids, y, level, cb) {
+      if (!time.hist || !time.hist.ready || !time.stepsOf || disposed) { cb(null); return; }
+      const faces = [];
+      for (const id of ids || []) { const i = entityIndexOfId(id); const l = i >= 0 ? time.stepsOf.get(i) : null; if (l) for (const st of l) if (st[0] <= y && st[1] >= y && faces.indexOf(st[2]) < 0) faces.push(st[2]); }
+      if (!faces.length) { cb({ faces: [], rings: [] }); return; }
+      const seq = "ent-rings:" + (++entRingSeq); entRingWait.set(seq, cb);
+      postToWorker({ type: "face-rings", seq, faces, level: Math.max(0, Math.min(2, level | 0)) });
+    }
+    /* THE STATES OF A YEAR, NAMED (Nov 2026, on request: Find it's area round names "all the other states on the map of that year" once the answer is revealed). Every polity alive in `y` (never a people, a
+       culture, an authored extent or the front: `aliveAt` already leaves those out) with the face it has then and the name the Atlas shows for it in that year (`nameIn`: the dated display-name overrides). [] before the history is in. */
+    function statesAt(y) {
+      if (!time.hist || !time.hist.ready || !time.stepsOf) return [];
+      const out = [];
+      for (const a of aliveAt(y)) { const e = time.ents[a.ent]; if (!e || e.kind !== "polity") continue; out.push({ face: a.face, id: e.id, n: nameIn(e.id, y, e.name) }); }
+      return out;
+    }
     function faceAnchors(faces, cb, near) {   // `near`: [{ face, lon, lat }] — for a face, the point (its principal's capital) whose nearest piece the anchor is searched in
       if (!faces || !faces.length || disposed) { cb([], null); return; }
       rotation(); const q = { rot: Array.from(view.rot), radius: view.radius, cx: view.cx, cy: view.cy, W: cssW, H: cssH, level: Math.min(2, view.level) }, seq = ++faceAnchorSeq;
@@ -2813,7 +3010,10 @@
       else if (e.key === "Enter") { if (!results.length) runSearch(searchIn.value); if (results.length) { e.preventDefault(); chooseResult(Math.max(0, active)); } }
     });
     resultsUl.addEventListener("pointerdown", (e) => { const li = e.target.closest("li[data-i]"); if (li) { e.preventDefault(); chooseResult(Number(li.getAttribute("data-i"))); } });
-    document.addEventListener("pointerdown", (e) => { if (e.target.closest && !e.target.closest(".atlas2-search")) { if (!resultsUl.hidden) closeResults(); if (searchOpen && !searchIn.value.trim()) collapseSearch(); } }, true);
+    // named so dispose() takes it off again: left on the document it held this whole controller (both canvases, every closure)
+    // alive after the page was left, one more set per visit to the Atlas (the tablet crash, 2026-11-14)
+    const onDocDown = (e) => { if (e.target.closest && !e.target.closest(".atlas2-search")) { if (!resultsUl.hidden) closeResults(); if (searchOpen && !searchIn.value.trim()) collapseSearch(); } };
+    document.addEventListener("pointerdown", onDocDown, true);
 
     /* ---- flying to a place: an eased move, instant under reduced motion ---- */
     const PLACES_KMPP = { region: 8, range: 6, island: 3, "island-group": 8, sea: 10, gulf: 4, strait: 3, lake: 3, river: 6, ocean: 24, city: 1.5, town: 0.8, site: 0.8, mountain: 3, hill: 1.5, cape: 2 };   // a places.js row has a point and no extent: its zoom is by kind (Phase 3b)
@@ -3104,7 +3304,10 @@
       const sumEl = studyEl.querySelector(".atlas2-study-sum"), noteEl = studyEl.querySelector(".atlas2-study-note"), emptyEl = studyEl.querySelector(".atlas2-study-empty"), collsEl = studyEl.querySelector(".atlas2-study-colls");
       studyEl.setAttribute("data-mode", ST.mode); studyEl.setAttribute("data-ready", ST.ready ? "1" : "0");
       for (const b of studyEl.querySelectorAll("button[data-mode]")) { const on = b.getAttribute("data-mode") === ST.mode; b.setAttribute("aria-checked", String(on)); b.classList.toggle("on", on); b.disabled = !ST.ready; }
-      if (!ST.ready) { sumEl.textContent = "Reading your cards…"; noteEl.hidden = true; emptyEl.hidden = true; collsEl.hidden = true; moreEl.hidden = true; toggleEl.hidden = true; return; }
+      const playEl = el.querySelector(".atlas2-study-play"), meterEl = el.querySelector(".atlas2-study-meter");   // on a phone both stand in the menu, beside the panel
+      if (!ST.ready) { sumEl.textContent = "Reading your cards…"; noteEl.hidden = true; emptyEl.hidden = true; collsEl.hidden = true; moreEl.hidden = true; toggleEl.hidden = true; playEl.hidden = true; meterEl.hidden = true; return; }
+      // the playback (2026-11): offered once a studied card has a place and the host can date a card
+      playEl.hidden = !(SU.cardYear && ST.st && ST.st.cards.length);
       const sm = AS.summary(ST.st, ST.mode, ST.flags);
       sumEl.textContent = sm.text; sumEl.hidden = !sm.text;
       noteEl.textContent = sm.note; noteEl.hidden = !sm.note;
@@ -3113,9 +3316,15 @@
       const list = ST.mode === "map" ? [] : ST.colls.filter((c) => (ST.mode === "personal" ? c.mine : c.places) > 0);
       collsEl.hidden = !list.length;
       collsEl.innerHTML = list.map((c) => `<button type="button" role="checkbox" class="atlas2-study-coll${ST.hidden.has(c.id) ? "" : " on"}" aria-checked="${ST.hidden.has(c.id) ? "false" : "true"}" data-coll="${escText(c.id)}" title="${escText(c.name)}: ${ST.mode === "personal" ? c.mine + " of " + c.places + " places yours" : c.places + " places"}"><span class="atlas2-study-coll-n">${escText(c.name)}</span><i>${ST.mode === "personal" ? c.mine : c.places}</i></button>`).join("");
+      /* THE PROGRESS METER (2026-11): in the Personal Atlas, "X of Y places discovered" per collection — Y the places (and polities) any of the collection's
+         cards is about in card-places.js, X those the reader has discovered, which is what the Personal Atlas draws: a place of a studied card
+         (AtlasStudy.collections' `mine`, the figure the chips' titles already gave). Computed, never stored; a switched-off collection keeps its row. */
+      const meter = ST.mode === "personal" ? ST.colls.filter((c) => c.mine > 0) : [];
+      meterEl.hidden = !meter.length;
+      meterEl.innerHTML = meter.map((c) => { const pc = c.places ? Math.round(100 * c.mine / c.places) : 0; return `<li data-coll="${escText(c.id)}"><span class="atlas2-meter-name">${escText(c.name)}</span><span class="atlas2-meter-n">${c.mine.toLocaleString("en-GB")} of ${c.places.toLocaleString("en-GB")} places discovered</span><span class="atlas2-meter-bar" aria-hidden="true"><i style="width:${pc}%"></i></span></li>`; }).join("");
       // the collection chips and the note sit under a disclosure (collapsed by default on a phone, where the panel is 120 px of a 700 px frame):
       // the switch and the count line stay, the empty-state sentence is a count line too
-      const hasMore = !!list.length || !noteEl.hidden;
+      const hasMore = !!list.length || !noteEl.hidden || (!!meter.length && studyEl.contains(meterEl));
       toggleEl.hidden = !hasMore; moreEl.hidden = !(hasMore && ST.open);
       toggleEl.setAttribute("aria-expanded", String(hasMore && ST.open)); { const t = (hasMore && ST.open ? "Hide" : "Show") + (list.length ? " the collections" : " the details"); toggleEl.setAttribute("aria-label", t); toggleEl.title = t; }
       studyEl.setAttribute("data-open", hasMore && ST.open ? "1" : "0");
@@ -3135,6 +3344,75 @@
         e.preventDefault(); const n = bs[(i + (e.key === "ArrowRight" ? 1 : bs.length - 1)) % bs.length]; n.focus(); setStudyMode(n.getAttribute("data-mode"));
       });
     }
+    /* PLAYING YOUR CARDS IN ORDER (2026-11, on request): the "Play your cards in order" button under the count line (in the menu on a phone) steps
+       through the reader's STUDIED cards that have a place (ST.st.cards — the host's studiedCards() joined with card-places.js), oldest first, one card
+       every TOUR_MS: the year is set to the card's year, the view flies to its first place that has a point (an instant jump under reduced motion —
+       `flyTo` already asks `reduced()`, which is the host's motionOff), and the bar above the rail shows the year and the card's title with previous,
+       pause, next and stop. The year is the host's `cardYear` (the card's timeline {at} or {from}, else the sort year of its date line; null for an
+       undatable or timeless card, which is left out). A collection switched off in the study panel leaves its cards out. NOTHING IS WRITTEN: no popup
+       opens (so `markDiscovery` never runs and `placesSeen` is untouched), no year is remembered while it runs (`time.touring`, and `noStore` on its own steps: a re-application of the year by the history or the Peoples switch would store it too), and
+       the selection is made with push: false. A drag or a pinch on the map pauses it. */
+    const TOUR_MS = 3000;
+    const tourEl = el.querySelector(".atlas2-tour"), tourYear = tourEl.querySelector(".atlas2-tour-year"), tourTitle = tourEl.querySelector(".atlas2-tour-title"), tourN = tourEl.querySelector(".atlas2-tour-n"), tourPause = tourEl.querySelector(".atlas2-tour-pause");
+    const TOUR = { list: null, i: 0, playing: false, timer: 0 };
+    function tourList() {
+      const out = [];
+      if (!ST.ready || !ST.st || !SU || !SU.cardYear) return out;
+      for (const cid of ST.st.cards) {
+        const i = info(cid); if (i && i.collId && ST.hidden.has(i.collId)) continue;
+        let y = null; try { y = SU.cardYear(cid); } catch (e) { y = null; }
+        if (y == null || !isFinite(y)) continue;
+        let row = null; for (const id of ST.idx.placesOfCard.get(cid) || []) { const r = G.byId.get(id); if (r && r.at) { row = r; break; } }
+        out.push({ id: cid, year: y, row, title: (i && i.title) || cid });
+      }
+      return out.sort((a, b) => a.year - b.year || (a.title < b.title ? -1 : a.title > b.title ? 1 : 0));
+    }
+    function tourShow(i) {
+      const L0 = TOUR.list; if (!L0 || !L0.length) return;
+      TOUR.i = Math.max(0, Math.min(L0.length - 1, i));
+      const c = L0[TOUR.i];
+      tourYear.textContent = c.year < 0 ? (-c.year).toLocaleString("en-GB") + " BCE" : c.year + " CE";   // the page-wide era pass (app.js eraTree) relabels it for a BC / AD reader tourTitle.textContent = c.title; tourN.textContent = (TOUR.i + 1) + " of " + L0.length;
+      applyYear(clampYear(c.year), { why: "tour", noStore: true });
+      if (c.row) { const row = c.row; flyTo(row.at[0], row.at[1], Math.max(2.5, kmppFor(row)), () => { if (TOUR.list && TOUR.list[TOUR.i] === c) selectRow(row, { push: false }); }); }
+      tourArm();
+    }
+    function tourArm() {
+      clearTimeout(TOUR.timer); TOUR.timer = 0;
+      if (!TOUR.playing || !TOUR.list) return;
+      TOUR.timer = setTimeout(() => { TOUR.timer = 0; if (disposed || !TOUR.list) return; if (TOUR.i >= TOUR.list.length - 1) tourSetPlaying(false); else tourShow(TOUR.i + 1); }, TOUR_MS);
+    }
+    function tourSetPlaying(on) {
+      TOUR.playing = !!on;
+      tourPause.textContent = on ? "❚❚" : "▶"; tourPause.setAttribute("aria-label", on ? "Pause" : "Play"); tourPause.title = on ? "Pause" : "Play";
+      tourArm();
+    }
+    function tourStart() {
+      const list = tourList();
+      if (time.playing) stopPlay();
+      if (PHONE) showMenu(false);
+      closeCard();
+      TOUR.list = list; time.touring = true; tourEl.hidden = false; el.classList.add("atlas2-touring");
+      if (!list.length) { tourYear.textContent = ""; tourN.textContent = ""; tourTitle.textContent = "None of the studied cards with a place has a date to play in order."; TOUR.playing = false; tourPause.disabled = true; requestLayout("chrome", true); return; }
+      tourPause.disabled = false;
+      tourSetPlaying(true); tourShow(0);
+      requestLayout("chrome", true);
+      tourPause.focus({ preventScroll: true });
+    }
+    function tourStop() {
+      if (!TOUR.list) return;
+      clearTimeout(TOUR.timer); TOUR.timer = 0; TOUR.list = null; TOUR.playing = false; time.touring = false;
+      const back = tourEl.contains(document.activeElement);
+      tourEl.hidden = true; el.classList.remove("atlas2-touring");
+      requestLayout("chrome", true);
+      if (back) canvas.focus({ preventScroll: true });
+    }
+    tourEl.querySelector(".atlas2-tour-prev").addEventListener("click", () => { if (TOUR.list && TOUR.list.length) tourShow(TOUR.i - 1); });
+    tourEl.querySelector(".atlas2-tour-next").addEventListener("click", () => { if (TOUR.list && TOUR.list.length) tourShow(TOUR.i + 1); });
+    tourPause.addEventListener("click", () => { if (!TOUR.list || !TOUR.list.length) return; if (TOUR.playing) tourSetPlaying(false); else if (TOUR.i >= TOUR.list.length - 1) { tourSetPlaying(true); tourShow(0); } else { tourSetPlaying(true); tourShow(TOUR.i + 1); } });
+    tourEl.querySelector(".atlas2-tour-stop").addEventListener("click", tourStop);
+    { const pb = el.querySelector(".atlas2-study-play"); if (pb) pb.addEventListener("click", tourStart); }   // in the panel on a desktop, in the menu on a phone
+    tourEl.addEventListener("keydown", (e) => { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); tourStop(); } });
+    canvas.addEventListener("pointerdown", () => { if (TOUR.list && TOUR.playing) tourSetPlaying(false); });
     /* THE CARDS SET HERE — the whole of the popup's body (2026-10-19, the owner's phone: "only its name and the cards set in that location, formatted nicely for a phone").
        One row per card, the row itself the tap target (a link to the card): the card's title on one or two lines, the deck's name beneath it in a small muted line, the DUE badge
        at the right (the host's `cardInfo`: `deck` the leaf it is filed in, `due` isDueNow). The Personal Atlas lists the reader's own cards, the Full Atlas every card of a collection
@@ -3156,7 +3434,8 @@
     function dispose() {
       if (disposed) return;
       disposed = true;
-      try { mo.disconnect(); themeObs.disconnect(); if (sizeObs) sizeObs.disconnect(); } catch (e) {}
+      try { mo.disconnect(); themeObs.disconnect(); if (sizeObs) sizeObs.disconnect(); if (chromeObs) chromeObs.disconnect(); } catch (e) {}
+      document.removeEventListener("pointerdown", onDocDown, true);
       window.removeEventListener("resize", onResize);
       if (vv) { vv.removeEventListener("resize", onVisual); vv.removeEventListener("scroll", onVisual); }
       window.removeEventListener("resize", onVisual);
@@ -3164,6 +3443,7 @@
       if (raf) cancelAnimationFrame(raf);
       if (layoutTimer) clearTimeout(layoutTimer);
       if (tapTimer) clearTimeout(tapTimer);
+      clearTimeout(TOUR.timer);
       if (longObs) { try { longObs.disconnect(); } catch (e) {} }
       landTiles.abortAll(); waterTiles.abortAll(); reliefTiles.abortAll();
       if (worker) { try { worker.terminate(); } catch (e) {} worker = null; }
@@ -3205,7 +3485,7 @@
       && (!view.relief.on || !reliefStarted || reliefFailed || (!!reliefIndex && R.reliefLoaded("0") && view.relief.tiles.every((k) => R.reliefLoaded(k)) && reliefTiles.pending.size === 0
         && view.relief.detail.every((k) => R.reliefDetailLoaded(k)) && detailTiles.pending.size === 0));
     const waterSettled = () => (!waterStarted || waterFailed || (!!waterHeader && R.waterLevelLoaded(2))) && landChangesSettled();
-    const controller = { embed: EMBED ? { plan: () => plan(), layout: () => layout(), setRes: (sc) => setRes(sc), el, setHook: (f) => { embedHook = f; }, webgl: !STATIC2D, base: () => base, size: () => [cssW, cssH], rotation: () => { rotation(); return view.rot; }, startHistory: (kind) => ensureHistory(kind), historyKind: () => (histStarted ? histKind : null), warFrame: (id, short, share) => warFrame(id, short, share), warSides: (id, year) => warSidesOf(id, year), faceAnchors: (faces, cb, near) => faceAnchors(faces, cb, near), warColours: () => ({ victor: warRGB.victor.slice(), loser: warRGB.loser.slice() }), refreshPresence: () => refreshPresence(), setTints: (map) => { time.gameTints = map && map.size ? map : null; if (time.hist) { uploadStyle(); invalidate(); } }, kindOfId: (id) => { const i = time.hist ? entityIndexOfId(id) : -1; const e = i >= 0 && time.ents[i]; return e ? e.kind : null; }, setFlat: (on) => { on = !!on; if (!!layers.flat !== on || flatBorderOn !== on) { layers.flat = on; flatBorderOn = on; histBorderStyle(); if (time.hist) { restyleHist(); invalidate(); } } }, setMask: (map) => { if (map) { if (!time.gameMask) time.gameStash = time.gameTints; time.gameTints = map; time.gameMask = true; } else if (time.gameMask) { time.gameTints = time.gameStash; time.gameStash = null; time.gameMask = false; } histBorderStyle(); restyleHist(); },
+    const controller = { embed: EMBED ? { plan: () => plan(), layout: () => layout(), setRes: (sc) => setRes(sc), el, setHook: (f) => { embedHook = f; }, startAdmin1: () => ensureAdmin1(), startPack: (name) => { ensurePack(name); }, packState: (name) => { const P = packs.get(name); return !P ? null : P.failed ? "failed" : P.ready ? "ready" : "loading"; }, packRings: (name, ids, y, level, cb) => packRings(name, ids, y, level, cb), admin1FacesOf: (id) => admin1FacesOf(id), setAdmin1Tints: (map) => setAdmin1Tints(map), setAdmin1Mask: (set) => setAdmin1Mask(set), admin1Settled: (level) => admin1Settled(level), admin1Failed: () => adm1.failed, admin1Ready: () => !!(adm1.ready && adm1.faceEntity), webgl: !STATIC2D, base: () => base, size: () => [cssW, cssH], rotation: () => { rotation(); return view.rot; }, startHistory: (kind) => ensureHistory(kind), historyKind: () => (histStarted ? histKind : null), historyFailed: () => !!time.failed /* the history file did not arrive (a refused fetch; the file copy of the site has no twin of the whole history): a window that cannot be drawn without it says so (atlas-windows.js `pastLayer`, 2026-11-19) */, warFrame: (id, short, share) => warFrame(id, short, share), warSides: (id, year) => warSidesOf(id, year), statesAt: (y) => statesAt(y), entityRings: (ids, y, level, cb) => entityRings(ids, y, level, cb), faceAnchors: (faces, cb, near) => faceAnchors(faces, cb, near), warColours: () => ({ victor: warRGB.victor.slice(), loser: warRGB.loser.slice() }), refreshPresence: () => refreshPresence(), setTints: (map) => { time.gameTints = map && map.size ? map : null; if (time.view && !time.fade && time.presEnts && time.presEnts.length) time.view.pfaces = presenceDraw(null, 1); if (time.hist) { uploadStyle(); invalidate(); } }, kindOfId: (id) => { const i = time.hist ? entityIndexOfId(id) : -1; const e = i >= 0 && time.ents[i]; return e ? e.kind : null; }, setFlat: (on) => { on = !!on; if (!!layers.flat !== on || flatBorderOn !== on) { layers.flat = on; flatBorderOn = on; histBorderStyle(); if (time.hist) { restyleHist(); invalidate(); } } }, setMask: (map) => { if (map) { if (!time.gameMask) time.gameStash = time.gameTints; time.gameTints = map; time.gameMask = true; } else if (time.gameMask) { time.gameTints = time.gameStash; time.gameStash = null; time.gameMask = false; } histBorderStyle(); restyleHist(); },
         lonLatAt: (x, y) => { const p = unproject(x, y); return p ? [p.lon, p.lat] : null; },
         /* the entity ids under a point in the year the controller is at — Find-it's ID-pass scoring: the states (a contested face's two claimants too) in a past year, the country or admin-1 unit in a present one */
         idsAt: (x, y) => {
@@ -3243,7 +3523,7 @@
       frame: () => [cssW, cssH],
       drawSamples: () => ({ labels: stats.labelDraw.slice(), marks: (stats.markDraw || []).slice() }),
       labels: () => L.placed, labelScale: () => LS, labelsLive: () => L.live, layoutSeq: () => L.seq, layoutNow: () => new Promise((res) => { layoutWaiters.push(res); requestLayout("test", true); }), labelsReady: () => gazInWorker && metricsSent > 0,
-      gazetteer: () => G, styles: STYLES, palette: () => palette, colours: () => ({ halo: haloCss, ink: inkCss, water: waterCss, selected: selCss, accent: accentCss, dark: haloDark, haloWidth: haloDark ? HALO_W_DARK : HALO_W, mark: markCss, markFill: markCss, markOwnFill: markCss, markLine: haloCss, markLineWidth: haloDark ? HALO_W_DARK : HALO_W }),
+      gazetteer: () => G, styles: STYLES, palette: () => palette, colours: () => ({ halo: haloCss, ink: inkCss, water: waterCss, selected: selCss, selectedName: { ink: haloDark ? selCss : "#000000", halo: haloDark ? haloCss : SEL_HALO_DAY }, accent: accentCss, dark: haloDark, haloWidth: haloDark ? HALO_W_DARK : HALO_W, mark: markCss, markFill: markCss, markOwnFill: markCss, markLine: haloCss, markLineWidth: haloDark ? HALO_W_DARK : HALO_W }),
       select: selectById, selectedId: () => sel.id, stack: () => sel.stack.map((r) => r.id), selection: () => ({ id: sel.id, ent: time.selected, faces: selectedFaces(), rings: selRings && selRings.faces.every((f) => selectedFaces().indexOf(f) >= 0) ? selRings.rings.length : 0, points: selRings ? selRings.rings.reduce((n, r) => n + r.length / 3, 0) : 0, level: selRings ? selRings.level : null, gold: SEL_GOLD }), stackAt: (x, y) => stackAt(x, y).map((r) => r.id), pickAt, hitAt: (x, y) => hitAt(x, y).map((h) => h.p.id), clearSelection,
       card: () => ({ open: cardOpen, id: cardRow ? cardRow.id : null, title: cardTitle.textContent, snap: PHONE && cardOpen ? sheetSnap : null }), sheetSnap: (k) => setSnap(k), sheetHeights: () => (PHONE ? sheetHeights() : null),
       search: (q) => runSearch(q).map((r) => r.id), chooseResult, flyTo, flyToRow: (id, open) => { const r = G.byId.get(id); if (r) flyToRow(r, open); return !!r; }, flying: () => !!flying,
@@ -3256,6 +3536,8 @@
       // Phase 2d, for the suites: the wars table, the wars drawn, the entities tinted in the year with their roles, the washes handed to the renderer, the key's colours
       wars: () => ({ ready: !!time.wars, count: time.wars ? Object.keys(time.wars).length : 0, focus: time.warFocus, shown: [...time.warShown].sort(), roles: [...time.warRoles].map(([id, r]) => [id, r.role, r.wars.slice()]).sort((a, b) => (a[0] < b[0] ? -1 : 1)), washes: ((time.view && time.view.pfaces) || []).filter((f) => f.ext).map((f) => ({ face: f.face, rgb: f.rgb.map((v) => Math.round(v * 255)), wash: f.wash })), colours: { victor: warRGB.victor.map((v) => Math.round(v * 255)), loser: warRGB.loser.map((v) => Math.round(v * 255)) }, tinted: (time.view && time.view.faces || []).filter((f) => time.warRoles.size && f.tint).length }),
       rowName: (id) => { const r = G.byId.get(id); return r ? r.name : null; },
+      // step 3 of the admin-1 layer, for the suites: the slot's state on the page, the discovered units it keeps, what the last plan handed the renderer
+      admin1Info: () => { const ids = (set) => { const o = []; if (set && adm1.header) for (let f = 0; f < set.length; f++) if (set[f]) o.push(adm1.header.entities[adm1.faceEntity[f]].id); return o; }; const L1 = view.admin1Layer; return { started: adm1.started, ready: adm1.ready, failed: adm1.failed, why: adm1.why, bytes: adm1.bytes || 0, faces: adm1.faceEntity ? adm1.faceEntity.length : 0, keep: ids(adm1.keep), lines: !!view.admin1, layer: L1 ? { faces: L1.faces.length, fill: (L1.fillFaces || L1.faces).length, beforeDim: !!L1.beforeDim } : null }; },
       // Phase 2d, for the suites: the front line — the chosen date, the plates standing on it, the faces drawn and their tints (a war window's only: the page draws none)
       fronts: () => ({ on: time.frontOn, ents: time.frontEnts.map((i) => time.ents[i].id), plates: time.frontPlates.length, date: curFrontDate(), stepped: time.frontDate, standing: (AS2() && curFrontDate() != null ? AS2().platesAt(time.frontPlates, curFrontDate()).map((p) => p.theatre + ":" + p.date) : []), drawn: ((time.view && time.view.pfaces) || []).filter((f) => f.front).map((f) => ({ face: f.face, rgb: f.rgb.map((v) => Math.round(v * 255)), wash: f.wash })), shown: time.frontEnts.filter(frontShown).map((i) => time.ents[i].id) }), onScreenAlive: () => (time.onScreenAlive || []).map((a) => a.face), residentKeys: () => [...time.resident], meshInfo: (key) => (R.historyMeshInfo ? R.historyMeshInfo(key) : null), changeYears: () => time.changeYears.slice(), historySettled, historyReady: () => !histStarted || !!(time.hist && time.hist.ready), ensureHistory, historyStarted: () => histStarted,
       historyOK: () => !!(time.hist && time.hist.ready) && (!EMBED || !!time.wars) && historySettled(),   // every on-screen face has its mesh at the view's level (the frame gate waits on it before it counts the history's triangles)

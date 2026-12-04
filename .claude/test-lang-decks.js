@@ -288,11 +288,12 @@ check("it holds rows", ROWS.length > 0, String(ROWS.length) + " decks");
     check("…titled from the catalogue, without the language", row.title === shortTitle(plain.title, plain.lang),
       row.title + " vs " + shortTitle(plain.title, plain.lang));
     check("…and still saying something", row.title.trim().length > 0, row.title);
-    check("…and stating its card count", row.count.replace(/[^\d]/g, "") === String(plain.cards), row.count);
+    /* NO CARD COUNT AND NO "% WITH EXAMPLES" (2026-11-16, on request: "the one line description is sufficient"). */
+    check("…and stating no card count", row.count === "", row.count);
+    check("…and no facts line", !row.meta, String(row.meta));
     /* NO FILE SIZE ON THE ROW (Oct 2026, on request), on either shelf; Daily study's Download button
        still says what a deck will fetch. */
     check("…and not printing a file size", row.size === "", row.size);
-    check("…on a line of its own below the title", row.meta && row.metaHasFigures);
     check("…and not on the title's line", row.titleRowClean);
   }
 
@@ -450,7 +451,19 @@ check("it holds rows", ROWS.length > 0, String(ROWS.length) + " decks");
       disagree.map((r) => r.id).join(" ") || "all " + ROWS.length + " rows");
   }
 
-  /* The curated shelf: a count under the title, and no file size (Oct 2026, on request). */
+  /* The curated shelf: a count under the title, and no file size (Oct 2026, on request).
+     A CURATED COLLECTION IS OPENED FIRST (Nov 2026). Its deck rows are built when the fold first opens, not
+     when the page arrives (`lazyChildren` in app.js, Oct 2026, on a report of lag), where a language's rows
+     are drawn shut — so measured at page load this counted 0 rows on main and failed, and the three checks
+     after it passed on an empty set. The first collection with a chevron is opened and the rows read then. */
+  const curOpened = await page.evaluate(() => {
+    const chev = document.querySelector(".collection:not(.lang-coll) .collection-actions > .chev");
+    if (!chev) return false;
+    chev.click();
+    return true;
+  });
+  check("a curated collection has a chevron to open", curOpened);
+  await page.waitForTimeout(300);
   const cur = await page.evaluate(() => {
     const rows = [...document.querySelectorAll(".collection:not(.lang-coll) .node")];
     const sized = rows.filter((r) => r.querySelector(":scope .node-size"));
@@ -545,6 +558,16 @@ check("it holds rows", ROWS.length > 0, String(ROWS.length) + " decks");
     check("…and offering Download with the file size",
       /^Download [\d.,]+ (KB|MB)$/.test(pend[0].dl.trim()), pend[0].dl);
     check("…with no counts and nothing to study", !pend[0].counts && !pend[0].review);
+    /* THE COLLECTION ROW ABOVE IT OFFERS THE LOT IN ONE PRESS (Nov 2026, on request): any collection row
+       with a deck waiting under it — folded or not — carries one `[data-dlall]` button naming every such
+       deck once, "Download all <size>" while any is still to be fetched. */
+    const all = await page.evaluate((parent) => {
+      const b = document.querySelector('.active-deck[data-drag="' + parent + '"] > [data-dlall]');
+      return b ? { text: b.textContent.trim(), decks: b.dataset.decks, ups: b.dataset.ups } : null;
+    }, pend[0].parent);
+    check("…and its language row carries one Download all for it",
+      !!all && /^Download all [\d.,]+ (KB|MB)$/.test(all.text) && all.decks === pend[0].deck.replace(/^u:/, "").split("/")[0] && !all.ups,
+      JSON.stringify(all));
   }
 
   /* AND THE BUTTON REALLY FETCHES, once, and the row becomes the deck. This is the assertion the whole

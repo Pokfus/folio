@@ -81,21 +81,25 @@ function serve() {
    measure. Sliced rather than re-listed here so this cannot drift from what ships. */
 function registry() {
   const src = fs.readFileSync(path.join(ROOT, "app.js"), "utf8");
-  const daily = /const DAILY_GAMES = \[([^\]]*)\]/.exec(src);
+  /* DAILY_GAMES is DERIVED since 2026-11-28 — the grid's full order (DAILY_GAMES_ALL) less DORMANT_GAMES, the one switch —
+     so the registry derives it the same way rather than reading a literal that no longer exists. */
+  const all = /const DAILY_GAMES_ALL = \[([^\]]*)\]/.exec(src);
+  const dormant = /const DORMANT_GAMES = \[([^\]]*)\]/.exec(src);
   const valid = /const valid = \[([^\]]*)\]/.exec(src);
   const list = (m) => (m ? m[1].split(",").map((s) => s.trim().replace(/^["']|["']$/g, "")).filter(Boolean) : []);
   return {
-    daily: list(daily),
+    daily: list(all).filter((k) => list(dormant).indexOf(k) < 0),
+    dormant: list(dormant),
     valid: list(valid),
-    meta: ["crossword", "picture", "whatyear"].filter((k) => new RegExp("\\n\\s*" + k + ":\\s*\\[\"[^\"]+ — Folio\"").test(src)),
-    names: ["crossword", "picture", "whatyear"].filter((k) => new RegExp(k + ": \\[\"[^\"]+\", ICON\\." + k).test(src)),
+    meta: ["crossword", "picture", "whatyear", "whoisthis"].filter((k) => new RegExp("\\n\\s*" + k + ":\\s*\\[\"[^\"]+ — Folio\"").test(src)),
+    names: ["crossword", "picture", "whatyear", "whoisthis"].filter((k) => new RegExp(k + ": \\[\"[^\"]+\", ICON\\." + k).test(src)),
   };
 }
 
+// the crossword went dormant on 2026-11-28 (see DORMANT_GAMES below), so it has no tile to test here
 const NEW_GAMES = [
-  { key: "crossword", title: "Crossword", id: "g-crossword" },
-  { key: "picture", title: "Picture round", id: "g-picture" },
   { key: "whatyear", title: "What year?", id: "g-whatyear" },
+  { key: "whoisthis", title: "Who is this?", id: "g-whoisthis" },   // 2026-11-19
 ];
 
 /* ---------- two years of puzzles, generated in Node ----------
@@ -149,12 +153,15 @@ function builder() {
     // 'question' is empty) — read off the flag fields; the real specs also demand a usable 'src', which
     // only ever excludes MORE, so this errs towards sweeping a card the page might not deal
     const gameCardIdSet = () => new Set(CARDS.filter((c) => difficultyOK(c) && !cardMapSpec(c) && c.artwork !== true && c.flagCard !== true && c.drawCard !== true).map((c) => c.id));
-    const cardMapSpec = (c) => (c && c.map && c.map.layer && c.map.key ? c.map : null);
+    const cardMapSpec = (c) => (c && c.map && c.map.layer ? c.map : null);   // a map card may carry no key (its places say it, 2026-11-15)
     const CARD_BY_ID = Object.fromEntries(CARDS.map((c) => [c.id, c]));
     const ALL_CARD_IDS = CARDS.map((c) => c.id);
     const quoteLocalized = (x) => x, tfLocalized = (x) => x;
     const S = { settings: {} };
     const localStorage = { getItem: () => null, setItem: () => {} };
+    // the draws seed on gameDayStr() — the games archive's day while one is played, else today (THE GAMES ARCHIVE)
+    const GAME_DAY = null;
+    const gameDayStr = () => todayStr();
     const chronoYear = (c) => { const y = cardStartYear(c); return y ? y : null; };
     const chronoPool = () => CARDS.filter(difficultyOK).map((c) => ({ id: c.id, name: c.answerText, year: chronoYear(c) })).filter((x) => x.year != null && x.name);
   `;
@@ -177,7 +184,7 @@ function simulate(days) {
     const day = new Date(d0 + i * 86400000).toISOString().slice(0, 10);
     const M = build(day);
     out.xw.push(M.dailyCrossword());
-    out.wy.push(M.dailyWhatYear());
+    out.wy.push(M.dailyWhatYear());   // five rounds a day since Nov 2026, or null
   }
   return out;
 }
@@ -227,8 +234,16 @@ function crosswordForPage(cells) {
        missing reports "the server responded with a status of 404", which carries no `net::` at all. */
     p.on("console", (m) => { const t = m.text(); if (m.type() === "error" && !isNoise(t)) errs.push(t); });
   };
+  /* THE DORMANT GAMES ARE STILL PLAYED HERE (2026-11-28): Timeline, True or False, Who said it? and the crossword went dormant
+     on request, and the whole point of dormancy is that each comes back by deleting its key from DORMANT_GAMES. So the sections
+     that play them serve app.js with exactly that edit made — every dormant game revived in that context alone — and go on
+     proving the code still works; the DORMANT_GAMES section below proves that, as shipped, a reader cannot reach them. */
+  const SRC_APP = fs.readFileSync(path.join(ROOT, "app.js"), "utf8");
+  const REVIVED_APP = SRC_APP.replace(/const DORMANT_GAMES = \[[^\]]*\];/, 'const DORMANT_GAMES = ["picture", "challenge", "whatlang"];');
+  if (REVIVED_APP === SRC_APP) check("[dormant] the revive patch found DORMANT_GAMES in app.js", false);
+  const revive = (c) => c.route(/\/app\.js(\?|$)/, (rt) => rt.fulfill({ status: 200, contentType: "text/javascript", body: REVIVED_APP }));
   // a fresh browser context each time, so "played today" from one section cannot gate the next
-  const fresh = async (viewport) => { const c = await browser.newContext({ viewport: viewport || PHONE }); const p = await c.newPage(); return [c, p]; };
+  const fresh = async (viewport, revived) => { const c = await browser.newContext({ viewport: viewport || PHONE }); if (revived) await revive(c); const p = await c.newPage(); return [c, p]; };
 
   /* ============================ 0. two years of puzzles ============================ */
   {
@@ -267,8 +282,10 @@ function crosswordForPage(cells) {
     });
     check("[sim] …with no unclued run and no unnumbered entry in " + DAYS + " grids", bad === 0, bad + " bad grids");
 
-    const wys = sim.wy.filter(Boolean);
-    check("[sim] What year? deals a puzzle every day", wys.length === DAYS, wys.length + " of " + DAYS);
+    const days = sim.wy.filter((d) => Array.isArray(d) && d.length === 5);
+    check("[sim] What year? deals five rounds every day", days.length === DAYS, days.length + " of " + DAYS);
+    check("[sim] …five different years each day", days.every((d) => new Set(d.map((p) => p.year)).size === 5));
+    const wys = [].concat(...days);   // the rounds in the order they are played, day after day
     /* THE ANSWER MUST BE ON A TICK — off the lattice the rail cannot express it and the puzzle is
        unwinnable every day, with nothing on screen to say so. */
     check("[sim] …the answer always on a tick of its own rail",
@@ -281,13 +298,17 @@ function crosswordForPage(cells) {
     check("[sim] …and never reaching across year 0",
       wys.every((p) => p.year >= 0 || p.from + (p.ticks - 1) * p.step < 0));
     check("[sim] …five distinct things every time", wys.every((p) => p.events.length === 5 && new Set(p.events.map((e) => e.id)).size === 5));
+    // Dec 2026, on request: a one-year rail every round, and no state named by two of a round's five events
+    check("[sim] …a rail of one-year steps every round", wys.every((p) => p.step === 1), [...new Set(wys.map((p) => p.step))].join(","));
+    check("[sim] …and no state named twice in a round", wys.every((p) => { const all = [].concat(...p.events.map((e) => e.s || [])); return new Set(all).size === all.length; }),
+      (() => { const b = wys.find((p) => { const all = [].concat(...p.events.map((e) => e.s || [])); return new Set(all).size !== all.length; }); return b ? b.year + ": " + b.events.map((e) => (e.s || []).join("/")).join(" | ") : ""; })());
     /* THE ROTATION'S WHOLE POINT: no answer may come round again inside half a cycle. Random selection put
        two of them two days apart, and a guard on the cycle JOIN alone did not fix it — see wyRotation. */
     const seq = wys.map((p) => p.year), pool = new Set(seq).size;
     let closest = Infinity;
     for (let i = 1; i < seq.length; i++) for (let j = i - 1; j >= 0 && i - j < pool; j--) if (seq[j] === seq[i]) { closest = Math.min(closest, i - j); break; }
     check("[sim] …and no answer repeating inside half a cycle", closest >= Math.ceil(pool / 2),
-      "closest repeat " + closest + " days apart over a pool of " + pool);
+      "closest repeat " + closest + " rounds apart over a pool of " + pool);
     // …spread evenly over the pool rather than clumping: the busiest year within a couple of turns of the quietest
     const hits = {};
     seq.forEach((y) => { hits[y] = (hits[y] || 0) + 1; });
@@ -372,8 +393,9 @@ function crosswordForPage(cells) {
       // ---- the two puzzle builders, over this same window ----
       const xw = M.dailyCrossword();
       if (!xw || !xw.entries || xw.entries.length < 5) note(bad.xw, i, "no full crossword");
-      const wy = M.dailyWhatYear();
-      if (!wy || !wy.events || wy.events.length !== 5 || wy.from + wy.at * wy.step !== wy.year) note(bad.wy, i, "What year? unplayable");
+      const wyd = M.dailyWhatYear();
+      if (!Array.isArray(wyd) || wyd.length !== 5) note(bad.wy, i, "What year? has not five rounds");
+      else wyd.forEach((wy, k) => { if (!wy || !wy.events || wy.events.length !== 5 || wy.from + wy.at * wy.step !== wy.year) note(bad.wy, i, "What year? round " + (k + 1) + " unplayable"); });
     }
     check("[sweep] Who said it? deals " + SWEEP_DAYS + " days of five playable rounds, the answer among four and the ladder obeyed",
       bad.ws.length === 0, bad.ws.join("\n         "));
@@ -432,7 +454,7 @@ function crosswordForPage(cells) {
       await p2.addInitScript(() => {
         const d = new Date();
         const t = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-        localStorage.setItem("folio_v1", JSON.stringify({ games: { chrono: { date: t, played: true, won: false }, truefalse: { date: t, played: true, won: true } } }));
+        localStorage.setItem("folio_v1", JSON.stringify({ games: { thread: { date: t, played: true, won: false }, whatyear: { date: t, played: true, won: true } } }));
       });
       await p2.goto(base, { waitUntil: "load" });
       await p2.waitForTimeout(1400);
@@ -451,7 +473,7 @@ function crosswordForPage(cells) {
             glyph: getComputedStyle(el.querySelector(".gt-glyph")).display,
           };
         };
-        return { played: read("g-chrono"), perfect: read("g-truefalse"), idle: read("g-findit") };
+        return { played: read("g-thread"), perfect: read("g-whatyear"), idle: read("g-findit") };   // Timeline and True or False are dormant (2026-11-28)
       });
       const same = (a, b) => a && b && a.toLowerCase() === b.toLowerCase();
       check("[home] an untouched tile keeps the game's own hue", same(st.idle.accent, st.idle.tile), JSON.stringify(st.idle));
@@ -481,9 +503,9 @@ function crosswordForPage(cells) {
     await ctx.close();
   }
 
-  /* ============================ 2. the crossword ============================ */
+  /* ============================ 2. the crossword (dormant since 2026-11-28; played revived) ============================ */
   {
-    const [ctx, page] = await fresh();
+    const [ctx, page] = await fresh(null, true);
     watch(page, "[xw]");
     await page.goto(base + "#crossword", { waitUntil: "load" });
     await page.waitForTimeout(1200);
@@ -700,8 +722,17 @@ function crosswordForPage(cells) {
       }
       const end = await state();
       check("[wy] a guess that is too early rules out everything at or below it", narrowed, "min ended at " + end.min);
-      check("[wy] …three misses end the puzzle and name the year", end.disabled && /it was/i.test(end.res) && end.marks === 3, end.res.slice(0, 60));
+      check("[wy] …three misses end the round and name the year", end.disabled && /it was/i.test(end.res) && end.marks === 3, end.res.slice(0, 60));
       check("[wy] …and only THEN does the rail show where it was", end.answerMark);
+      /* FIVE ROUNDS (Nov 2026, on request): the round's end offers the next one, and the head counts them. */
+      const r2 = await page.evaluate(async () => {
+        const h1 = () => (document.querySelector(".page-head h1") || {}).textContent || "";
+        const first = h1(), b = document.querySelector("#wy-next");
+        if (!b) return { first: first, next: false };
+        b.click(); await new Promise((r) => setTimeout(r, 200));
+        return { first: first, next: true, second: h1(), fresh: !!document.querySelector("#wy-guess") && !document.querySelector(".wy-answer") };
+      });
+      check("[wy] …a round of five, and the next round follows", /Round 1\s*\/\s*5/.test(r2.first) && r2.next && /Round 2\s*\/\s*5/.test(r2.second) && r2.fresh, JSON.stringify(r2));
       wyYear = (/It was ([^A-Z]*[\d.,]+\s*(?:BCE|CE|kya|Mya|Gya))/.exec(end.res) || [])[1];
       wyRail = { lo: start.lo, hi: start.hi, max: start.max };
       check("[wy] …and the answer is a readable year", !!wyYear, String(wyYear));
@@ -735,8 +766,94 @@ function crosswordForPage(cells) {
     await ctx.close();
   }
 
-  /* ============================ 4. the picture round ============================ */
+  /* ====================== 3a. Timeline, True or False, Who said it? and the crossword are dormant (2026-11-28, on request) ======================
+     ONE SWITCH: each is in DORMANT_GAMES, so it is out of the sweep (DAILY_GAMES is derived), has no tile, and its address —
+     followed mid-session or at boot — lands on home. Its page and pool stay, which the revived sections above prove. */
   {
+    const r = registry();
+    const FOUR = [["chrono", "#chrono", ".chrono-item"], ["truefalse", "#truefalse", "#tfopts .opt"], ["whosaid", "#whosaid", ".ws-quote"], ["crossword", "#crossword", ".xw-grid"]];
+    for (const [k, hash, sel] of FOUR) {
+      check("[dormant] " + k + " is in DORMANT_GAMES and out of the sweep", r.dormant.indexOf(k) >= 0 && r.daily.indexOf(k) < 0);
+      const [ctx, page] = await fresh();
+      watch(page, "[dormant]");
+      await page.goto(base, { waitUntil: "load" });
+      await page.waitForTimeout(900);
+      check("[dormant] " + k + ": no tile on the home grid", !(await page.evaluate((id) => !!document.getElementById(id), "g-" + k)));
+      await page.evaluate((h) => { location.hash = h; }, hash);
+      await page.waitForTimeout(700);
+      const at = await page.evaluate((s) => ({ hash: location.hash, game: !!document.querySelector(s) }), sel);
+      check("[dormant] " + hash + " followed mid-session lands on home", at.hash === "" && !at.game, JSON.stringify(at));
+      await page.goto(base + hash, { waitUntil: "load" });
+      await page.reload({ waitUntil: "load" });
+      await page.waitForTimeout(900);
+      const at2 = await page.evaluate((s) => ({ hash: location.hash, game: !!document.querySelector(s), home: !!document.querySelector(".game-grid") }), sel);
+      check("[dormant] a " + hash + " link at boot lands on home", !at2.game && at2.home, JSON.stringify(at2));
+      await ctx.close();
+    }
+    // …and the day's count does not wait on them: six chips, and the chest unlocks on the six
+    const [ctx, page] = await fresh({ width: 1280, height: 900 });
+    watch(page, "[dormant]");
+    await page.addInitScript((keys) => {
+      const d = new Date();
+      const t = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+      const games = {}; keys.forEach((k) => { games[k] = { date: t, played: true, won: false }; });
+      localStorage.setItem("folio_v1", JSON.stringify({ games: games }));
+    }, r.daily);
+    await page.goto(base, { waitUntil: "load" });
+    await page.waitForTimeout(1400);
+    const sw = await page.evaluate(() => ({
+      chips: document.querySelectorAll(".sweep-chips .sw-chip").length,
+      on: document.querySelectorAll(".sweep-chips .sw-chip.on").length,
+      ready: !!document.querySelector("#sweepChest.ready"),
+      title: (document.querySelector("#sweepChest") || {}).title || "",
+    }));
+    check("[dormant] the sweep counts only the games in play, and unlocks on them", sw.chips === r.daily.length && sw.on === r.daily.length && sw.ready && sw.title.indexOf(String(r.daily.length)) >= 0, JSON.stringify(sw));
+    await ctx.close();
+  }
+
+  /* ====================== 3b. Multiple Choice is dormant (2026-10-31, on request) ======================
+     No tile, not in DAILY_GAMES, not a route, and #challenge lands on home — as the Picture round below. Its page and
+     its dealer stay (the Node sweep above still deals it), so reviving it is the app.js change plus this block's removal. */
+  {
+    const r = registry();
+    check("[mc] dormant: not in DAILY_GAMES and not a route", r.daily.indexOf("challenge") < 0 && r.valid.indexOf("challenge") < 0);
+    const [ctx, page] = await fresh();
+    watch(page, "[mc]");
+    await page.goto(base, { waitUntil: "load" });
+    await page.waitForTimeout(1000);
+    check("[mc] dormant: no tile on the home grid", !(await page.evaluate(() => !!document.querySelector("#g-challenge"))));
+    await page.evaluate(() => { location.hash = "#challenge"; });
+    await page.waitForTimeout(700);
+    const at = await page.evaluate(() => ({ hash: location.hash, mc: !!document.querySelector("#opts .opt, #mc-next") }));
+    check("[mc] dormant: #challenge followed mid-session lands on home", at.hash === "" && !at.mc, JSON.stringify(at));
+    await ctx.close();
+  }
+
+  /* ============================ 4. the picture round ============================ */
+  /* DORMANT since 2026-10-30 (on request): no tile, not in DAILY_GAMES, and #picture lands on home. The game's
+     own checks below are kept, skipped, so reviving it is flipping PICTURE_DORMANT with the app.js change. */
+  const PICTURE_DORMANT = true;
+  if (PICTURE_DORMANT) {
+    const r = registry();
+    check("[pic] dormant: not in DAILY_GAMES and not a route", r.daily.indexOf("picture") < 0 && r.valid.indexOf("picture") < 0);
+    const [ctx, page] = await fresh();
+    watch(page, "[pic]");
+    await page.goto(base, { waitUntil: "load" });
+    await page.waitForTimeout(1000);
+    const tile = await page.evaluate(() => !!document.querySelector("#g-picture"));
+    check("[pic] dormant: no tile on the home grid", !tile);
+    await page.evaluate(() => { location.hash = "#picture"; });
+    await page.waitForTimeout(700);
+    const at = await page.evaluate(() => ({ hash: location.hash, pic: !!document.querySelector(".pic-img, #picOpts") }));
+    check("[pic] dormant: #picture followed mid-session lands on home", at.hash === "" && !at.pic, JSON.stringify(at));
+    await page.goto(base + "#picture", { waitUntil: "load" });
+    await page.reload({ waitUntil: "load" });
+    await page.waitForTimeout(1000);
+    const at2 = await page.evaluate(() => ({ hash: location.hash, pic: !!document.querySelector(".pic-img, #picOpts") }));
+    check("[pic] dormant: a #picture link at boot lands on home", !at2.pic, JSON.stringify(at2));
+    await ctx.close();
+  }
+  if (!PICTURE_DORMANT) {
     /* The shipped corpus carried ONE picture when this game was written and now carries hundreds, so
        this asserts the PAIR rather than either state — see the check's own comment below. */
     const [ctx, page] = await fresh();
@@ -972,7 +1089,7 @@ function crosswordForPage(cells) {
        rather than reimplemented outside it. */
     const bad = await page.evaluate(() => {
       const keys = [...document.querySelectorAll(".th-tile")].map((b) => b.dataset.k);
-      const max = 2;   // GAME_MAX_DIFFICULTY, re-derived below from the shipped cards rather than trusted
+      const max = 1;   // Common Thread's own bar since 2026-11-28 (THREAD_MAX_DIFFICULTY: household names only), re-derived below from the shipped cards
       const norm = (s) => String(s || "").trim().toLowerCase();
       const easy = new Set();
       (window.CARD_DATA || []).forEach((c) => {
@@ -1103,6 +1220,7 @@ function crosswordForPage(cells) {
      and it degrades honestly on a thin cell, where t simply lands further down the ladder. */
   {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+    await revive(ctx);   // Who said it? is dormant since 2026-11-28; played revived (see `revive`)
     const page = await ctx.newPage();
     watch(page);
     await page.goto(base + "#whosaid", { waitUntil: "load" });
@@ -1176,6 +1294,7 @@ function crosswordForPage(cells) {
     for (const [q, at] of spelledQuotes) {
       if (!at.day) { shown.push({ q: q.slice(0, 50), ok: false, on: "never dealt as round one in 3000 days" }); continue; }
       const c2 = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+      await revive(c2);
       const p2 = await c2.newPage();
       watch(p2, "ws-verbatim");
       await p2.clock.setFixedTime(new Date(at.day + "T12:00:00"));
@@ -1228,7 +1347,7 @@ function crosswordForPage(cells) {
        are static markup, so a check of its option order alone is a check that cannot fail, which reads
        as coverage and is not. */
     const trace = async (hash, sel) => {
-      const [ctx, page] = await fresh({ width: 1280, height: 900 });
+      const [ctx, page] = await fresh({ width: 1280, height: 900 }, true);   // both games are dormant since 2026-11-28; played revived
       watch(page);
       await page.goto(base + hash, { waitUntil: "load" });
       await page.waitForTimeout(700);
@@ -1247,7 +1366,7 @@ function crosswordForPage(cells) {
     };
     const GAMES = [
       ["True or False",   "#truefalse", { q: ".qtext", o: "#tfopts .opt", next: "#tf-next" }],
-      ["Multiple Choice", "#challenge", { q: ".qtext", o: "#opts .opt",   next: "#mc-next" }],
+      // Multiple Choice is dormant since 2026-10-31 (#challenge lands on home); its row returns with the game
       ["Who said it?",    "#whosaid",   { q: ".ws-quote", o: "#opts .opt", next: "#ws-next" }],
     ];
     for (const [name, hash, sel] of GAMES) {
