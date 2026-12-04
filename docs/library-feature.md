@@ -1464,6 +1464,12 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   captions; the fable title is the heading. Template matching put the scan's measure at 558–569 px of the djvu crops,
   and every picture meets it except four narrow ones, which carry their own measured `pageWidth` (pp. 33, 103, 129, 161).
   Left out: the frontispiece (no place before the text), the binding and the p. xxiv tailpiece.
+  *Notes on the State of Virginia* (Dec 2026; the 1853 Randolph edition's four plates and its syphon figure). The plates
+  are printed as a section after the Translations of notes, and the text names none of them, so they keep that place:
+  after the last paragraph of the last part, in plate order, each labelled "No. 1."–"No. 4." as printed above it. The
+  title page's "plates never before published" is the evidence that they are this printing's own. The syphon figure
+  heads a paragraph of Query VI and goes to the end of the paragraph before. Its `pageWidth` (1,413) is measured off the
+  page-53 scan by template match. Left out: the folding map, which the transcription lacks.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.

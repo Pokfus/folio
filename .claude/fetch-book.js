@@ -32448,7 +32448,8 @@ const BOOKS = {
        the "Translations of notes" (an English version of the French, Spanish and Italian passages Jefferson
        quotes in his notes, which this edition prints at the back). Not taken: the publisher's preface (1853,
        Randolph's, not Jefferson's — the front matter says what it says), the contents, and the plates, which
-       are pictures. The titles are the edition's own contents page (on the work's Wikisource page), each
+       are pictures (put back beside the text since Dec 2026, with the syphon figure of Query VI —
+       .claude/book-figures.json and docs/library-feature.md "A book's own pictures"). The titles are the edition's own contents page (on the work's Wikisource page), each
        Query numbered as the text numbers it; the heads above the text — "QUERY I." and the Query's question
        in capitals — are dropped, the tab naming the part. The 48 tables — see jeffersonPrep. */
     rights:
@@ -32495,8 +32496,11 @@ const BOOKS = {
         "constitution; the Act for Religious Freedom; and papers of 1797–1800 on the murder of Logan's family, " +
         "in which Jefferson answers the charge that he had wrongly blamed Colonel Cresap. Last comes an English " +
         "version of the French, Spanish and Italian passages quoted in the notes. The tables are kept as tables " +
-        "and the spelling is the edition's. Not included: the publisher's preface, the contents, the map and the " +
-        "plates. The text comes from Wikisource, where it has been proofread against the scan.",
+        "and the spelling is the edition's. Not included: the publisher's preface, the contents and the map. The " +
+        "edition's four plates, which its title page calls never before published, are at the end of the last part, " +
+        "where they are printed: plans of Mammoth Cave, of Madison's and Amen's caverns, and of two groups of " +
+        "ancient earthworks in Ohio. The small diagram of a syphon fountain stands by its passage in Query VI. All " +
+        "five come from scans on Wikimedia Commons. The text comes from Wikisource, where it has been proofread against the scan.",
     ],
     chapterWord: "Part",
     chapters: Array.from({ length: 29 }, (_, i) => i + 1),

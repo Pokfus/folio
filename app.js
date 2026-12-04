@@ -20815,6 +20815,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       form: "Law and politics",
       /* NO `translator`: written in English. */
       edition: "Notes on the State of Virginia, a new edition prepared by the author, J. W. Randolph, Richmond, 1853",
+      /* The four plates and the syphon figure of the 1853 edition (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       /* No limit to state: written 1781–83, its author dead since 1826, this printing of 1853. Wikisource's proofread
          transcription of Randolph's edition, set from Jefferson's own annotated copy. See .claude/fetch-book.js. */
       rights:
