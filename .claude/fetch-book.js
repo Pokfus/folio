@@ -26253,6 +26253,12 @@ const BOOKS = {
        "XVI: the same paragraph, broken at the page turn inside the small-type block"],
       ["(figs. 72 to 76)</p>\n<p>serve to shew", "(figs. 72 to 76) serve to shew",
        "XVIII: a sentence broken where the table of figs. 73–76 stood"],
+      ["The slightly-curved horns of the</p>\n<p><i>Oryx leucoryx</i> (fig. 63)", "The slightly-curved horns of the <i>Oryx leucoryx</i> (fig. 63)",
+       "XVII: a sentence broken where fig. 63 stood"],
+      ["primarily applied to the male.</p>\nThe same conclusion may perhaps", "primarily applied to the male.</p>\n<p>The same conclusion may perhaps",
+       "XVIII: the tiger and zebra paragraph, left bare at the page turn (open it)"],
+      ["the Royal Tiger and beautiful Zebra.\n<p>We have seen", "the Royal Tiger and beautiful Zebra.</p>\n<p>We have seen",
+       "XVIII: close it"],
     ],
     /* THE PRINTED HEADS. Every chapter's page opens on its centred head — the part's title over chapters I,
        VIII and XIX, "CHAPTER IV.", the chapter's title — and the transcription sets it in five different
