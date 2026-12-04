@@ -4220,3 +4220,46 @@ and Halsall's OCR in the Internet Medieval Sourcebook. The PDF is the base, read
 Re-run after touching: `node .claude/fetch-book.js anna-komnene-alexiad --force` — 15 tabs, 16 heads, 380 paragraphs,
 165 chapter numerals (8 without their stop), 74 notes, 2 lines of Greek, 184 fixes each applied once — then
 `node .claude/book-checks.js anna-komnene-alexiad`.
+
+## Witness correction — a transcription put back to its printing word by word (Dec 2026, Dewing's Procopius)
+
+`procopius-wars` is the `lacus` layout (Thayer's 51 one-asterisk pages of Dewing's Loeb, 1914–1928) plus one new
+per-book option, `witnesses`, read by `.claude/witness-correct.js`. **The LacusCurtius pages as served in December
+2026 have words replaced throughout** — "the keenest deluge" for "the keenest delight", "Puget Sound" for
+"Persians", "railhead" for "reached", "the Roman ter; for the Persians horse made" for "the Roman territory; for
+the Persians had made" — about one every few hundred words, notes included, words added and dropped as well as
+changed, identical on every fetch and with a browser's user agent. Whatever the cause, the page cannot be shipped
+as served, and **the same may be true of Cassius Dio's pages** (imported from the same site in Oct 2026, never
+compared with a second witness) — not checked here.
+- **The witnesses, per Loeb volume** (`witnesses.volumes`, cached under `book-cache/<id>/witnesses/`): Project
+  Gutenberg's proofread transcription where it exists (16764, 16765, 20298 — Books I–VI.15; Books VI.16–VIII are
+  not on Gutenberg), and two or three archive.org Tesseract OCRs of different copies of the printing (`_djvu.txt`).
+  Each witness is cut to the volume's span first (the translator's introduction quotes the opening words), and loses
+  its running heads and its footnote paragraphs (left in, two OCRs of one printing agree on a note's words as if the
+  text had dropped them).
+- **The rule** (`correctUnits`): each witness is aligned to the transcription's words with `ocr-vote.js`'s `align`;
+  a gap between two aligned words is corrected only when two witnesses propose the same words, no witness reads the
+  transcription's words there, a Gutenberg witness does not read otherwise, every proposed word is English (the
+  shelf's dictionary, the book's own words, a Gutenberg witness's — NOT words two OCRs share, since two scans of one
+  printing misread the same small capitals the same way: "XXI. Bur" for "XXI. But"), no roman numeral, at most six
+  words a side, inside one chapter, only spaces between the words replaced. A word added or dropped, rather than
+  changed, of more than two words needs Gutenberg or every witness. Notes are aligned one by one to a window found by
+  their rarest three-word run, substitutions only. Diacritics are folded before comparing (the OCRs drop Dewing's
+  "Aïgan").
+- **The result** (Dec 2026): 814 words put back in the text and 28 in the notes; 388 disagreements left as
+  transcribed, each in `book-cache/procopius-wars/witness-log.txt` with its reason — 211 where a witness reads
+  Thayer's word, 120 where the proposal is an OCR's misreading (mostly a chapter's opening small capitals). What
+  stays wrong is therefore a word where both or all three OCRs failed together, or a name no dictionary has (Book VII's
+  "Ristulfus", where two of the three OCRs read "Risiulfus", is one; left, the page image not read).
+- **What the printing itself got wrong** is the emendation table's (`them them`, `detatchments`, `nor ot`), and a
+  Thayer slip no witness pass reaches is a `fixes` row (his placeholder "zzzz" for the note at VI.7.1, a lowercase
+  "pappas").
+- **The `lacus` extractor** now also reads Thayer's `ref_for_proofing` / `note_for_proofing` anchors (pages 2B and
+  6E; without it their markers' figures were left in the prose and seven notes were lost), and a page entry may give
+  its own `t` and the `chapters` it must hold, because Thayer's heads number the Books within each War and his
+  contents table misstates Book IV's ranges (8–15 for a page holding 8–9). The Folio chapters are his pages; the eight
+  Loeb Books are the parts.
+
+Re-run after touching `witness-correct.js` or the `lacus` extractor: `node .claude/fetch-book.js procopius-wars`
+(reads the caches; 51 pages and 15 witnesses), check "51 books, 243 chapter numbers, 655 notes, 0 uncited", the
+witness line's counts, both `fixes` rows applied, then `node .claude/book-emend.js --apply procopius-wars`.

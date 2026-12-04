@@ -4349,6 +4349,141 @@ const BOOKS = {
     ],
   },
 
+  "procopius-wars": {
+    title: "History of the Wars",
+    author: "Procopius",
+    translator: "H. B. Dewing",
+    edition: "Loeb Classical Library, Harvard University Press and William Heinemann, 1914–1928",
+    written: "c. 550–554 CE",
+    year: 550,
+    // the last year the text may name: Book VIII carries the story into the 550s
+    glossUntil: 554,
+
+    /* ---------- THE LICENCE: two layers, the Cassius Dio shape ----------
+       Dewing's translation was published in five Loeb volumes from 1914 to 1928, all before 1929, so it is
+       public domain in the United States on its dates of publication. LacusCurtius's entry page for the Wars
+       (Thayer/E/Roman/Texts/Procopius/Wars/home.html, read 2026-12-04) says the same and why for the last two
+       volumes: their copyrights of 1924 and 1928 were not renewed. No life-plus-seventy term is claimed:
+       Dewing's death year is not in anything this session opened. The transcription is Bill Thayer's; every
+       page taken is a one-asterisk page, which his site states is in the public domain. His own notes
+       (`#note:` anchors, `mynote` blocks), links, glossary bullets and page numbers are not taken.
+       NO GREEK COLUMN. Thayer's Greek pages for the Wars are commented out of his contents table, and no
+       other open edition of the Greek was set beside this one. The modern translation a reader is likeliest
+       to own, Anthony Kaldellis's revision of Dewing (Hackett, 2014), is in copyright and is named so that
+       nobody reaches for it.
+       ---------- THE PAGES ----------
+       Thayer's 51 pages are Folio's chapters, in reading order; the eight Books are the parts. His page heads
+       number the Books within each War ("Book II (beginning)" for the Vandalic War's second book) and his
+       contents table gives Book IV's pages the wrong chapter ranges (it says 8–15, the page holds 8–9), so
+       each title here was read off the page's own chapter anchors, and the run checks them (`chapters`). */
+    rights:
+      "Two layers, both stated. H. B. Dewing's translation was published in the five volumes of the Loeb " +
+      "Classical Library between 1914 and 1928 — all before 1929 — so its copyright has expired in the United " +
+      "States. The text is taken from Bill Thayer's transcription on LacusCurtius, which states that its pages " +
+      "of this kind are in the public domain; Thayer's own notes on those pages are not reproduced. (Anthony " +
+      "Kaldellis's revised translation, 2014, is still in copyright and is not used here.)",
+    sourceName: "LacusCurtius",
+    sourceUrl: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Procopius/Wars/home.html",
+
+    /* THE FRONT MATTER — chapter 0. Procopius's service with Belisarius is his own account in the Wars; the
+       dates of writing are the ones the work's own last events allow. */
+    about: [
+      "<b>History of the Wars</b> is the account of the wars the emperor Justinian fought against the " +
+        "Persians in the East, and against the Vandals in Africa and the Goths in Italy in the West, written in " +
+        "Greek by a man who was present at much of what he describes. It is in eight books: two on the Persian " +
+        "War, two on the Vandalic War, three on the Gothic War, and an eighth that carries all three stories " +
+        "on into the 550s. Along the way it tells of the Nika riot that nearly cost Justinian his throne " +
+        "in Constantinople, and of the great plague that reached the city in 542.",
+      "Procopius came from Caesarea in Palestine. From 527 he served the general Belisarius as his legal " +
+        "adviser and secretary, and he went with him to the Persian frontier, to Africa, where the Vandal " +
+        "kingdom fell in 533 and 534, and to Italy, where he saw the siege of Rome by the Goths. He writes " +
+        "in the manner of Herodotus and Thucydides, with speeches, digressions on peoples and places, and his " +
+        "own judgements. He also wrote the <i>Buildings</i>, in praise of Justinian's works, and the " +
+        "<i>Secret History</i>, an attack on Justinian, the empress Theodora and Belisarius himself that " +
+        "was not published in his lifetime. When he died is not known.",
+      "The translation is H. B. Dewing's, from the Loeb Classical Library of 1914–1928; the numbered notes " +
+        "are his. The text is the transcription Bill Thayer made for his site LacusCurtius, where it can be " +
+        "read with his own commentary, which is not reproduced here. Each part below is one of Thayer's " +
+        "pages, and the eight Books are the sections of the Contents.",
+      "<b>The numbers.</b> The large figures are the chapter numbers by which the Wars are cited. Two ways " +
+        "of numbering the Books are in use: the one followed here runs from I to VIII through the whole work, " +
+        "as the Loeb does, while many writers number the Books within each war, so that Book V here is the " +
+        "first book of the Gothic War and Book VIII its fourth. ‘Wars 5.4’ and ‘Gothic War 1.4’ are the " +
+        "same chapter.",
+      "There is no Greek column: no open edition of Procopius's Greek has yet been set beside this " +
+        "translation.",
+    ],
+
+    source: "html",
+    layout: "lacus",
+    pageUrl: (p) => "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Procopius/Wars/" + p + "*.html",
+    /* One entry per LacusCurtius page: Thayer's page id, the Loeb Book and the first and last chapter the
+       page holds (read off its anchors, 2026-12-04). `n` is the Folio chapter, 1–51 in reading order. */
+    pages: [
+      ["1A", 1, 1, 9], ["1B", 1, 10, 14], ["1C", 1, 15, 18], ["1D", 1, 19, 20], ["1E", 1, 21, 23],
+      ["1F", 1, 24, 24], ["1G", 1, 25, 26],
+      ["2A", 2, 1, 4], ["2B", 2, 5, 10], ["2C", 2, 11, 13], ["2D", 2, 14, 19], ["2E", 2, 20, 21],
+      ["2F", 2, 22, 23], ["2G", 2, 24, 25], ["2H", 2, 26, 27], ["2I", 2, 28, 30],
+      ["3A", 3, 1, 2], ["3B", 3, 3, 7], ["3C", 3, 8, 11], ["3D", 3, 12, 25],
+      ["4A", 4, 1, 7], ["4B", 4, 8, 9], ["4C", 4, 10, 13], ["4D", 4, 14, 20], ["4E", 4, 21, 28],
+      ["5A", 5, 1, 7], ["5B", 5, 8, 13], ["5C", 5, 14, 23], ["5D", 5, 24, 29],
+      ["6A", 6, 1, 7], ["6B", 6, 8, 15], ["6C", 6, 16, 21], ["6D", 6, 22, 27], ["6E", 6, 28, 30],
+      ["7A", 7, 1, 7], ["7B", 7, 8, 11], ["7C", 7, 12, 15], ["7D", 7, 16, 24], ["7E", 7, 25, 29],
+      ["7F", 7, 30, 35], ["7G", 7, 36, 40],
+      ["8A", 8, 1, 7], ["8B", 8, 8, 14], ["8C", 8, 15, 17], ["8D", 8, 18, 20], ["8E", 8, 21, 22],
+      ["8F", 8, 23, 23], ["8G", 8, 24, 25], ["8H", 8, 26, 28], ["8I", 8, 29, 32], ["8J", 8, 33, 35],
+    ].map(([page, bk, a, z], i) => ({ page: page, n: i + 1,
+      t: "Book " + ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"][bk - 1] +
+        (a === z ? ", chapter " + a : ", chapters " + a + "–" + z),
+      chapters: Array.from({ length: z - a + 1 }, (_, k) => String(a + k)) })),
+    /* THE WITNESSES (see .claude/witness-correct.js). The LacusCurtius pages as served in December 2026 have
+       words replaced throughout ("the keenest deluge" for "the keenest delight", "Puget Sound" for "Persians"),
+       the same on every fetch, notes included; so each Loeb volume is read against Project Gutenberg's
+       transcription where there is one (Books I–VI, Distributed Proofreaders) and two or three archive.org OCRs
+       of different copies of the printing, and a word is put back only where two witnesses agree and none
+       reads Thayer's. Gutenberg's files are on PGLAF's mirror (gutenberg.org answered 503). Volume III's
+       Toronto scan is not on archive.org; the Loeb Classical Library set's scan stands in for it. */
+    witnesses: (() => {
+      const ia = (id, file) => ({ id: id, kind: "ocr",
+        url: "https://archive.org/download/" + id + "/" + (file || id) + "_djvu.txt" });
+      const pg = (n) => ({ id: "pg" + n, kind: "pg",
+        url: "https://gutenberg.pglaf.org/" + String(n).split("").slice(0, 4).join("/") + "/" + n + "/" + n + ".txt" });
+      const loeb = "loeb.-173.-procopius.-iv.-history-wars.-books-6.16-7.35.-gothic-war";
+      const lf = (id, file) => Object.assign(ia(loeb, file), { id: id });
+      return { volumes: [
+        { label: "I", from: 1, to: 16, witnesses: [pg(16764), ia("procopiuswitheng01procuoft"), ia("b24750281_0001")] },
+        { label: "II", from: 17, to: 25, witnesses: [pg(16765), ia("procopiuswitheng02procuoft"), ia("b24750281_0002")] },
+        // Volume III ends at VI.15, inside part 31; Gutenberg 20298 is Volume III
+        { label: "III", from: 26, to: 31, witnesses: [pg(20298), ia("b24750281_0003"),
+          lf("loeb107", "Loeb.107.Procopius.ProcopiusIII.HistoryWars.Books5-6.15")] },
+        { label: "IV", from: 32, to: 40, witnesses: [ia("procopiuswitheng04procuoft"), ia("b24750281_0004"),
+          ia("procopiushistory0000proc_p0d9")] },
+        { label: "V", from: 41, to: 51, witnesses: [ia("procopiuswitheng05procuoft"), ia("b24750281_0005"),
+          lf("loeb217", "Loeb.217.Procopius.V.HistoryWars.Books7.36-8.GothicWar")] },
+      ] };
+    })(),
+    /* Read off the printed page (Gutenberg 20298 and 16765, and the archive.org OCRs of the Loeb), each where
+       Thayer's transcription differs and the witness pass cannot reach it. */
+    fixes: [
+      // Thayer's placeholder for a Loeb note he did not type (VI.7.1); the printing's note, read in Gutenberg 20298 and the Loeb scan
+      ["zzzz", "<i>i.e.</i> facing upstream.", "part 30 n. 23 \u2014 Thayer's placeholder; the Loeb's note reads 'i.e. facing upstream.'"],
+      ["held by pappas, Barbatus", "held by Pappas, Barbatus", "part 21 \u2014 the officer Pappas, capitalised in the printing (Gutenberg 16765)"],
+    ],
+    chapterWord: "Part",
+    chapters: Array.from({ length: 51 }, (_, i) => i + 1),
+    // the eight Books, which is how the Loeb numbers the work
+    parts: [
+      { n: 1, label: "Book I", note: "The Persian War, I", from: 1, to: 7 },
+      { n: 2, label: "Book II", note: "The Persian War, II", from: 8, to: 16 },
+      { n: 3, label: "Book III", note: "The Vandalic War, I", from: 17, to: 20 },
+      { n: 4, label: "Book IV", note: "The Vandalic War, II", from: 21, to: 25 },
+      { n: 5, label: "Book V", note: "The Gothic War, I", from: 26, to: 29 },
+      { n: 6, label: "Book VI", note: "The Gothic War, II", from: 30, to: 34 },
+      { n: 7, label: "Book VII", note: "The Gothic War, III", from: 35, to: 41 },
+      { n: 8, label: "Book VIII", note: "The Gothic War, IV", from: 42, to: 51 },
+    ],
+  },
+
   "lucretius-nature-of-things": {
     title: "On the Nature of Things",
     // the work's own Latin title, which is what its Latin column is an edition of
@@ -51854,8 +51989,8 @@ function lacusInline(s) {
   s = s.replace(/<A\b[^>]*?\bCLASS="(?:glossary|conversion)"[^>]*>[\s\S]*?<\/A>/gi, "");
   // his "º" markers: a pop-up comment, or a note that he corrected a misprint in the Loeb
   s = s.replace(/<A\b[^>]*?\bCLASS="(?:comment|correction)"[^>]*>[\s\S]*?<\/A>/gi, "");
-  s = s.replace(/<A\b[^>]*?\bCLASS="ref"[^>]*?HREF="\s*[^"#]*#note(\d+)\s*"[^>]*>[\s\S]*?<\/A>/gi, "⟦fn:$1⟧");
-  s = s.replace(/<A\b[^>]*?\bCLASS="ref"[^>]*>[\s\S]*?<\/A>/gi, "");
+  s = s.replace(/<A\b[^>]*?\bCLASS="ref(?:_for_proofing)?"[^>]*?HREF="\s*[^"#]*#note(\d+)\s*"[^>]*>[\s\S]*?<\/A>/gi, "⟦fn:$1⟧");
+  s = s.replace(/<A\b[^>]*?\bCLASS="ref(?:_for_proofing)?"[^>]*>[\s\S]*?<\/A>/gi, "");
   s = s.replace(/<A\b[^>]*?\bCLASS="chapter"[^>]*>([\s\S]*?)<\/A>/gi, (_, x) =>
     '<span class="bk-n">' + x.replace(/<[^>]*>/g, "").replace(/\s+/g, "") + "</span> ");
   s = s.replace(/<A\b[^>]*?\bCLASS="sec[^"]*"[^>]*>[\s\S]*?<\/A>/gi, "");
@@ -51925,12 +52060,12 @@ function extractLacus(h, page, opts, warn) {
   const notes = {};
   /* A note shared by two markers carries its id on the PARAGRAPH and one backlink per marker (16.2,
      17.8, 30–35's 6), so the id may sit on a <P> as well as on the usual anchor. */
-  const nrx = /<(?:A CLASS="note"|P)[^>]*\bID="note(\d+)"[^>]*>(?:[^<]*<\/A>)?/gi;
+  const nrx = /<(?:A CLASS="note(?:_for_proofing)?"|P)[^>]*\bID="note(\d+)"[^>]*>(?:[^<]*<\/A>)?/gi;
   let m;
   while ((m = nrx.exec(tail))) {
-    const rest = tail.slice(m.index + m[0].length).replace(/^(\s*<A CLASS="note"[^>]*>[\s\S]*?<\/A>)+/i, "");
+    const rest = tail.slice(m.index + m[0].length).replace(/^(\s*<A CLASS="note(?:_for_proofing)?"[^>]*>[\s\S]*?<\/A>)+/i, "");
     // Thayer's own comment on a Loeb note is a `mynote` block after it, and it is not the edition's
-    const stop = rest.search(/<A CLASS="note" ID=|<P[^>]*\bID="note|<P CLASS="ivy"|<DIV CLASS="mynote"|<HR\b|<TABLE CLASS="footer"/i);
+    const stop = rest.search(/<A CLASS="note(?:_for_proofing)?" ID=|<P[^>]*\bID="note|<P CLASS="ivy"|<DIV CLASS="mynote"|<HR\b|<TABLE CLASS="footer"/i);
     const txt = lacusInline((stop < 0 ? rest : rest.slice(0, stop)).replace(/<\/?(P|DIV|BLOCKQUOTE)\b[^>]*>/gi, " "));
     if (notes[m[1]]) warn("page " + page + ": note " + m[1] + " printed twice");
     notes[m[1]] = txt;
@@ -55479,10 +55614,18 @@ async function fetchEnglish() {
         if (c.n < FROM || c.n > TO) return;
         if (c.html.length < (BOOK.minChars || 200))
           throw new Error(BOOK.chapterWord + " " + c.n + " came back short (" + c.html.length + " chars)");
-        if (c.missing.length) warn(c.t + ": marker(s) for note(s) " + c.missing.join(", ") + " with no note");
+        if (c.missing.length) warn((pg.t || c.t) + ": marker(s) for note(s) " + c.missing.join(", ") + " with no note");
         notes += c.notes.length;
         const m = (c.html.match(/class="bk-n"/g) || []).length;
         marks += m;
+        /* a page entry may name its title and the chapter numbers it must hold (Procopius: Thayer's heads
+           number the Books within each War, and his contents table misstates Book IV's ranges) */
+        if (pg.t) c.t = pg.t;
+        if (pg.chapters) {
+          const got = (c.html.match(/class="bk-n">[^<]*</g) || []).map((x) => x.slice(x.indexOf(">") + 1, -1));
+          if (got.join() !== pg.chapters.join())
+            throw new Error("page " + pg.page + " holds chapters " + got.join(",") + ", not " + pg.chapters.join(","));
+        }
         chapters.push({ n: c.n, t: c.t, p: partOf(c.n), html: c.html, notes: c.notes });
         console.log("  " + BOOK.chapterWord + " " + c.n + " — " + c.t + " (" + (c.html.length / 1024).toFixed(0) +
           " KB, " + m + " chapter numbers, " + c.notes.length + " notes)");
@@ -55492,6 +55635,8 @@ async function fetchEnglish() {
       const lost = got.length ? got[0].pageNotes.length - cited.size : 0;
       if (lost > 0) { unref += lost; warn("page " + pg.page + ": " + lost + " Loeb note(s) no marker cites"); }
     }
+    // a transcription put back to its printing where independent witnesses agree against it (Procopius)
+    if (BOOK.witnesses) await require("./witness-correct.js").correctByWitnesses(chapters, BOOK, CACHE, fetchText, warn);
     console.log("  " + chapters.length + " books, " + marks + " chapter numbers, " + notes + " notes, " +
       unref + " uncited");
     return writeEnglish(chapters, warnings);

@@ -13643,6 +13643,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (the slate first taken here was Stowe's, placed the same day): this dark oxblood stands 11.8 from its nearest and
      reads 7.87:1 on the tightest light paper. */
   "Gregory of Tours": "#571E1B",
+  /* Dec 2026, adding Dewing's Procopius: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all the light
+     papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 137 inks above: this deep violet
+     stands 11.5 from its nearest and reads 6.98:1 on the tightest light paper. */
+  "Procopius": "#3C248A",
   /* Dec 2026, adding Custine's Empire of the Czar: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 116 inks above
      (the dusky violet first taken here was too near Stowe's, placed the same day): this dark olive stands 11.6 from its
@@ -20462,6 +20466,48 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Book",
       count: 20,
       total: 20,
+    },
+    {
+      id: "procopius-wars",
+      title: "History of the Wars",
+      author: "Procopius",
+      /* the first seven Books reach 550 or 551, the eighth carries the story into the 550s */
+      written: "c. 550–554 CE",
+      year: 550,
+      added: "2026-12-04",
+      tradition: "Rome",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it)
+      glossUntil: 554,
+      translator: "H. B. Dewing",
+      edition: "Loeb Classical Library, Harvard University Press and William Heinemann, 1914–1928",
+      /* Two layers, the Cassius Dio shape: the translation is public domain on its publication dates
+         (1914–1928), and the transcription is Bill Thayer's on LacusCurtius, whose one-asterisk pages he
+         states are in the public domain. His own notes are not taken. No death-year claim is made for
+         Dewing. See .claude/fetch-book.js. */
+      rights:
+        "Two layers, both stated. H. B. Dewing's translation was published in the five volumes of the Loeb " +
+        "Classical Library between 1914 and 1928 — all before 1929 — so its copyright has expired in the United " +
+        "States. The text is taken from Bill Thayer's transcription on LacusCurtius, which states that its pages " +
+        "of this kind are in the public domain; Thayer's own notes on those pages are not reproduced. (Anthony " +
+        "Kaldellis's revised translation, 2014, is still in copyright and is not used here.)",
+      sourceName: "LacusCurtius",
+      sourceUrl: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Procopius/Wars/home.html",
+      /* NO `origLang`: no Greek is shipped. Fifty-one parts, one per LacusCurtius page, in eight Books. */
+      chapterWord: "Part",
+      count: 51,
+      total: 51,
+      // the Loeb's eight Books, numbered through the whole work
+      parts: [
+        { n: 1, label: "Book I", note: "The Persian War, I" },
+        { n: 2, label: "Book II", note: "The Persian War, II" },
+        { n: 3, label: "Book III", note: "The Vandalic War, I" },
+        { n: 4, label: "Book IV", note: "The Vandalic War, II" },
+        { n: 5, label: "Book V", note: "The Gothic War, I" },
+        { n: 6, label: "Book VI", note: "The Gothic War, II" },
+        { n: 7, label: "Book VII", note: "The Gothic War, III" },
+        { n: 8, label: "Book VIII", note: "The Gothic War, IV" },
+      ],
     },
     {
       id: "gregory-history-franks",
