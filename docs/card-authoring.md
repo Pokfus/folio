@@ -116,6 +116,12 @@ exists).
 - **At most 2 of the 10 sentences may be about modern discovery or excavation**, and at most 3 about
   modern scholarly debate. The card is about the past, not the people who study it. Prefer "the older
   view that…" to "Smith argues that…".
+- **Never name a modern (post-1800) Western historian or scholar in a background** (2026-12-04, on request,
+  above all in the India collection): not "Macdonell dated…", "Percy Brown answered…", "Childe called it…".
+  State the view ("the Vedic age may have begun…", "a change often called the Neolithic revolution") and let
+  the footnote carry the name. The one exception is the person who coined or originated the answer term
+  itself (John Lubbock, who named the Neolithic). Writers of the period the card is about (Peter Mundy,
+  Tavernier, Bernier) are sources of the past, not modern historians, and may be named.
 - **Mean sentence length ≤ 25 words** (up to 28.5 where the word floor forces it): split a long sentence.
 - Do not end a sentence on a lone capital letter or abbreviation ("the letters A and N."); reword.
 - Never put a double space inside the background.

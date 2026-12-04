@@ -5,7 +5,7 @@
    centre, the registry kind ("coord" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dd99be919502bac4","counts":{"terms":1729,"points":1493,"countries":236,"windows":2609,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4fa75bbdfbc218a9","counts":{"terms":1730,"points":1494,"countries":236,"windows":2612,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -28,6 +28,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dd99be919502bac4","counts":
 "Aegina":"pl:q191082",
 "Afar_Region":"pl:q193494",
 "Afghanistan":"adm0:afg",
+"Agra":"city:1159149175",
 "Agri_Decumates":"pl:q396547",
 "Ahmedabad":"city:1159151433",
 "Ai-Khanoum":"pl:q857845",
@@ -1767,6 +1768,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dd99be919502bac4","counts":
 "Aelia_Capitolina":[35.231,31.776,"coord",0,0,0],
 "Afar_Region":[41.417,11.817,"region",0,0,0],
 "Afghanistan":[66.5,34.16,"country","adm0:afg",0,5.73],
+"Agra":[78.013,27.172,"city",0,0,0],
 "Agri_Decumates":[8.3,48.2,"region",0,0,0],
 "Ahmedabad":[72.578,23.032,"city",0,0,0],
 "Ai-Khanoum":[69.411,37.166,"site",0,0,0],
@@ -2075,6 +2077,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dd99be919502bac4","counts":
 "Bujumbura":[29.36,-3.376,"capital",0,0,0],
 "Bulgaria":[25.16,42.51,"country","adm0:bgr",0,14.92],
 "Bulguksa":[129.217,35.85,"coord",0,0,0],
+"Burhanpur":[76.229,21.311,"coord",0,0,0],
 "Burkina_Faso":[-1.36,12.67,"country","adm0:bfa",0,8.86],
 "Burlington_(Vermont)":[-79.8,43.325,"coord",0,0,0],
 "Burundi":[29.92,-3.33,"country","adm0:bdi",0,31.72],
@@ -2445,6 +2448,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dd99be919502bac4","counts":
 "Gabii":[12.716,41.887,"site",0,0,0],
 "Gabon":[11.84,-0.44,"country","adm0:gab",0,10.94],
 "Gaborone":[25.912,-24.646,"capital",0,0,0],
+"Gaegyeong":[126.564,37.964,"coord",0,0,0],
 "Gallia_Narbonensis":[3.004,43.184,"coord",0,0,0],
 "Gallic_Empire":[2.602,47.813,"polity","pol:gallic_empire",261,5.27],
 "Gangaikonda_Cholapuram":[79.448,11.206,"coord",0,0,0],

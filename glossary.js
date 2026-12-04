@@ -14262,7 +14262,36 @@ window.GLOSSARY = {
 "Nam_River_(South_Korea)": "",
 "Japonica_rice": "",
 "Chūgoku_region": "",
-"Kansai_region": ""
+"Kansai_region": "",
+"Abdul_Rahim_Khan-i-Khanan": "",
+"Agra": "",
+"Balochistan": "",
+"Burhanpur": "",
+"Cenotaph": "",
+"Gaegyeong": "",
+"Geronimo_Veroneo": "",
+"Goryeo_military_regime": "",
+"House_of_Wang": "",
+"Kaesong": "",
+"Kashmir": "",
+"Minaret": "",
+"Mosque": "",
+"Munjong_of_Goryeo": "",
+"Peter_Mundy": "",
+"Songak": "",
+"Swat_District": "",
+"Sŏ_Hŭi": "",
+"Wihwa_Island": "",
+"Yamuna": "",
+"Korea_Strait": "",
+"Hallasan": "",
+"Oreum": "",
+"Liverwort": "",
+"Hornwort": "",
+"UNESCO_Global_Geoparks": "",
+"Basalt": "",
+"Haenyeo": "",
+"Taehwa_River": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21208,7 +21237,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Edo_period": "1603 – 1868 CE",
 "Kamakura_period": "1185 – 1333 CE",
 "Kan'ami": "1333 – 1384 CE",
-"Konparu_Zenchiku": "1405 – c. 1470 CE"
+"Konparu_Zenchiku": "1405 – c. 1470 CE",
+"Abdul_Rahim_Khan-i-Khanan": "1556–1627",
+"Geronimo_Veroneo": "d. 1640",
+"Goryeo_military_regime": "1170–1270",
+"House_of_Wang": "918–1392",
+"Munjong_of_Goryeo": "reigned 1046–1083",
+"Peter_Mundy": "c. 1596–1667",
+"Sŏ_Hŭi": "942–998"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -21256,7 +21292,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Near_East": ["Near Eastern"],
 "Europe": ["European"],
 "Homo": ["genus Homo"],
-"Neolithic_Revolution": ["Agricultural Revolution","First Agricultural Revolution"],
+"Neolithic_Revolution": ["Agricultural Revolution","First Agricultural Revolution","Neolithic revolution"],
 "Sahara": ["Saharan","Sahara Desert"],
 "Australia": ["Australian"],
 "North_America": ["North American"],
@@ -25453,7 +25489,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Caspian_Sea": ["Caspian"],
 "Kalchyk_(river)": ["Kalka River","Kalchyk","Kalets"],
 "Kanagawa_Prefecture": ["Kanagawa"],
-"Sea_of_Japan": ["Japan Sea"],
+"Sea_of_Japan": ["Japan Sea","East Sea"],
 "Shogun": ["shoguns","shōgun","shōguns","Shōgun"],
 "Molecular_clock": ["molecular dating"],
 "Mummy": ["mummies"],
@@ -26069,7 +26105,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Samaria_(ancient_city)": ["Samaria"],
 "Shawnee": ["Shawnees"],
 "Synagogue": ["synagogue","synagogues"],
-"Taejo_of_Joseon": ["Yi Seonggye"],
+"Taejo_of_Joseon": ["Yi Seonggye","Yi Seong-gye"],
 "Tiglath-Pileser_III": ["Tiglath-pileser III","Tiglath Pileser III"],
 "Tropical_cyclone": ["tropical cyclone","tropical cyclones","cyclones"],
 "Tumen_River": ["Duman","Duman River"],
@@ -30838,7 +30874,32 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Nam_River_(South_Korea)": ["Namgang","Nam River"],
 "Japonica_rice": ["japonica"],
 "Chūgoku_region": ["Chugoku","Chūgoku","Chugoku region"],
-"Kansai_region": ["Kansai","Kinki","Kinki region"]
+"Kansai_region": ["Kansai","Kinki","Kinki region"],
+"Abdul_Rahim_Khan-i-Khanan": ["Khan Khanan","Khan-i-Khanan","Abdul Rahim Khan-i-Khanan","Abdur Rahim Khan-i-Khanan"],
+"Balochistan": ["Baluchistan"],
+"Cenotaph": ["cenotaphs"],
+"Gaegyeong": ["Kaegyŏng","Kaegyong"],
+"Geronimo_Veroneo": ["Geronimo Veroneo","Jeronimo Veroneo"],
+"Goryeo_military_regime": ["military coup of 1170","coup of 1170","Goryeo military regime"],
+"House_of_Wang": ["Wang family","House of Wang","Wang clan"],
+"Kaesong": ["Kaesŏng","Gaeseong"],
+"Minaret": ["minarets"],
+"Mosque": ["mosques"],
+"Munjong_of_Goryeo": ["King Munjong"],
+"Songak": ["Songak County","Songak-gun"],
+"Swat_District": ["Swat","Swat valley","Swat Valley"],
+"Sŏ_Hŭi": ["Seo Hui","So Hui","Sŏ Hŭi"],
+"Wihwa_Island": ["Wihwado","Wihwa-do"],
+"Yamuna": ["Jumna","Yamuna River"],
+"Korea_Strait": ["Korean Strait"],
+"Hallasan": ["Mount Halla","Mt. Halla","Hallasan Mountain"],
+"Oreum": ["oreums"],
+"Liverwort": ["liverworts","Marchantiophyta"],
+"Hornwort": ["hornworts","Anthocerotophyta"],
+"UNESCO_Global_Geoparks": ["Global Geopark","Global Geoparks","UNESCO Global Geopark","UNESCO Global Geoparks","Global Geoparks Network"],
+"Basalt": ["basalts"],
+"Haenyeo": ["haenyeo","haenyo"],
+"Taehwa_River": ["Taehwa","Taehwagang","Taewha River"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -31138,7 +31199,8 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Devi": true,
 "Rama": true,
 "Reservation_in_India": true,
-"Jiaolong": true
+"Jiaolong": true,
+"Swat_District": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -45404,7 +45466,36 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Nam_River_(South_Korea)": ["river","korea","geography","asia","nature"],
 "Japonica_rice": ["plant","agriculture","food","asia","history"],
 "Chūgoku_region": ["region","geography","japan","asia"],
-"Kansai_region": ["region","geography","japan","asia"]
+"Kansai_region": ["region","geography","japan","asia"],
+"Abdul_Rahim_Khan-i-Khanan": ["person","mughal","india","poetry"],
+"Agra": ["place","india","mughal","city"],
+"Balochistan": ["place","pakistan","iran","afghanistan","geography"],
+"Burhanpur": ["place","india","mughal","city"],
+"Cenotaph": ["object","monument","architecture","memorial"],
+"Gaegyeong": ["place","korea","goryeo","capital","history"],
+"Geronimo_Veroneo": ["person","italy","mughal","architecture"],
+"Goryeo_military_regime": ["event","korea","goryeo","military","history"],
+"House_of_Wang": ["people","korea","goryeo","monarchy","history"],
+"Kaesong": ["place","korea","north korea","city","geography"],
+"Kashmir": ["place","india","pakistan","geography"],
+"Minaret": ["building","islam","architecture","religion"],
+"Mosque": ["building","islam","religion","architecture"],
+"Munjong_of_Goryeo": ["person","korea","goryeo","king","history"],
+"Peter_Mundy": ["person","england","travel","mughal"],
+"Songak": ["place","korea","goryeo","history","geography"],
+"Swat_District": ["place","pakistan","buddhism","geography","archaeology"],
+"Sŏ_Hŭi": ["person","korea","goryeo","diplomacy","history"],
+"Wihwa_Island": ["island","korea","north korea","river","history"],
+"Yamuna": ["river","india","geography"],
+"Korea_Strait": ["sea","korea","japan","geography","asia"],
+"Hallasan": ["mountain","korea","geography","volcano","asia"],
+"Oreum": ["mountain","korea","geography","volcano","asia"],
+"Liverwort": ["plant","biology","botany","bryophyte"],
+"Hornwort": ["plant","biology","botany","bryophyte"],
+"UNESCO_Global_Geoparks": ["institution","geology","conservation","geography","united nations"],
+"Basalt": ["object","geology","science","volcano"],
+"Haenyeo": ["people","korea","heritage","women","asia"],
+"Taehwa_River": ["river","korea","geography","asia","nature"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
