@@ -21,6 +21,11 @@
 //   8. The Origin (Dec 2026): a book's ONE picture, a folding plate wider than the printed page — no `pageWidth`, so
 //      drawn across the measure; it stands in Section 5 only, just before the paragraph that introduces it ("The
 //      accompanying diagram…"), with no label or caption (the plate prints none), and fits a phone's width.
+//   9. Uncle Tom's Cabin (Dec 2026): a printed CAPTION with no label (the 1852 plates are unnumbered) — the caption
+//      line alone, no <b>; six plates in six chapters of two volumes, each after its paragraph, across the measure.
+//  10. The Descent of Man (Dec 2026): FIVE pictures after one paragraph (Figs. 72–76 in Section 19), in the table's
+//      order; and one book-level `pageWidth` with pictures both under it (drawn at their share) and wider than it
+//      (Fig. 70, 1,700 px of a 1,400 px measure: `pw` held to 1, drawn across the measure).
 // --shots writes docs/mockups/library-figures/darwin-section-3.png (desktop) and -phone.png.
 //
 // Re-run after touching bookFigsApply, bookIngest's figures queue, bookBundle, bkTextNodes, any `.bk-fig` rule in
@@ -77,6 +82,10 @@ const MFIGS = window.FOLIO_BOOK_FIGS_IN.find((b) => b.id === "ebbinghaus-memory"
 const MROWS = require(path.join(ROOT, ".claude/book-figures.json"))["ebbinghaus-memory"].figures;
 require(path.join(ROOT, "books/figures/darwin-origin-of-species.js"));
 const OFIGS = window.FOLIO_BOOK_FIGS_IN.find((b) => b.id === "darwin-origin-of-species").figs;
+require(path.join(ROOT, "books/figures/stowe-uncle-toms-cabin.js"));
+const UFIGS = window.FOLIO_BOOK_FIGS_IN.find((b) => b.id === "stowe-uncle-toms-cabin").figs;
+require(path.join(ROOT, "books/figures/darwin-descent-of-man.js"));
+const DFIGS = window.FOLIO_BOOK_FIGS_IN.find((b) => b.id === "darwin-descent-of-man").figs;
 
 async function open(ctx, hash, vp) {
   const page = await ctx.newPage();
@@ -320,6 +329,73 @@ const ready = (page) => page.waitForSelector(".bk-prose p", { timeout: 20000 });
   const obox = await pop.$eval(".bk-fig img", (i) => { const r = i.getBoundingClientRect(); return { l: r.left, r: r.right, w: r.width, h: r.height }; });
   check("on a phone the folding plate fits the screen's width (" + Math.round(obox.w) + "×" + Math.round(obox.h) + ")", obox.l >= 0 && obox.r <= 390 && obox.w > 250, JSON.stringify(obox));
   await pop.close();
+
+  /* ---- 9. Uncle Tom's Cabin: a printed caption with no label ---- */
+  check("Uncle Tom: six plates, each with a caption and no label, none with a printed share (`pw`)",
+    UFIGS.length === 6 && UFIGS.every((f) => f.label === "" && f.cap.length > 10 && f.pw === undefined), JSON.stringify(UFIGS.map((f) => [f.n, f.at, f.label, f.pw])));
+  const pu = await open(ctx, "#book/stowe-uncle-toms-cabin/1");
+  await ready(pu);
+  for (const n of [...new Set(UFIGS.map((f) => f.n))]) {
+    await pu.evaluate((n) => { location.hash = "#book/stowe-uncle-toms-cabin/" + n; }, n);
+    await pu.waitForFunction((t) => { const h = document.querySelector(".bk-ch-n"); return h && h.textContent.trim() === t; }, "Chapter " + n, { timeout: 15000 });
+    await pu.waitForTimeout(150);
+    const want = UFIGS.filter((f) => f.n === n);
+    const got = await pu.evaluate(() => {
+      const prose = document.querySelector(".bk-prose");
+      const ps = Array.from(prose.querySelectorAll("p"));
+      return Array.from(prose.querySelectorAll("figure.bk-fig")).map((f) => {
+        const i = f.querySelector("img");
+        return { src: i.getAttribute("src"), after: ps.indexOf(f.previousElementSibling) + 1, top: f.parentElement === prose,
+          b: !!f.querySelector("figcaption b"), cap: f.querySelector(".bk-fig-cap").textContent,
+          w: i.getBoundingClientRect().width, em: parseFloat(getComputedStyle(i).fontSize), prose: prose.clientWidth };
+      });
+    });
+    const g = got[0] || {}, f = want[0];
+    const uw = Math.min(g.prose, 28 * g.em, 0.78 * 900 * f.w / f.h);
+    check("Uncle Tom chapter " + n + ": one plate after the paragraph its row names, its printed caption alone, across the measure",
+      got.length === 1 && g.src === f.src && g.after === f.at && g.top && !g.b && g.cap === f.cap && Math.abs(g.w - uw) <= Math.max(1.5, uw * 0.015),
+      JSON.stringify(got.map((x) => [x.after, x.b, x.cap, Math.round(x.w)])) + " vs " + JSON.stringify([f.at, f.cap, Math.round(uw)]));
+  }
+  await pu.evaluate(() => { location.hash = "#book/stowe-uncle-toms-cabin/6"; });
+  await pu.waitForFunction(() => document.querySelector(".bk-ch-n").textContent.trim() === "Chapter 6");
+  await pu.waitForTimeout(300);
+  check("Uncle Tom: a chapter with no plate has none", (await pu.$$(".bk-fig")).length === 0);
+  await pu.close();
+
+  /* ---- 10. The Descent of Man: five pictures after one paragraph; pw both under and held to 1 ---- */
+  const d19 = DFIGS.filter((f) => f.n === 19);
+  const atCount = {}; d19.forEach((f) => { atCount[f.at] = (atCount[f.at] || 0) + 1; });
+  const five = Object.keys(atCount).find((k) => atCount[k] === 5);
+  check("Descent: five figures share one paragraph of Section 19 (Figs. 72–76)", !!five &&
+    d19.filter((f) => String(f.at) === five).map((f) => f.label).join("|") === "Fig. 72.|Fig. 73.|Fig. 74.|Fig. 75.|Fig. 76.",
+    JSON.stringify(atCount));
+  check("Descent: a file wider than the measure has pw 1, a narrow one its share",
+    DFIGS.some((f) => f.label === "Fig. 70." && f.pw === 1) && DFIGS.some((f) => f.label === "Fig. 34." && f.pw > 0.4 && f.pw < 0.5));
+  const pd = await open(ctx, "#book/darwin-descent-of-man/19");
+  await ready(pd);
+  await pd.waitForSelector(".bk-fig img", { timeout: 15000 });
+  await pd.waitForTimeout(300);
+  const dg = await pd.evaluate(() => {
+    const prose = document.querySelector(".bk-prose");
+    const ps = Array.from(prose.querySelectorAll("p"));
+    return Array.from(prose.querySelectorAll("figure.bk-fig")).map((f) => {
+      let prev = f.previousElementSibling; while (prev && prev.matches("figure.bk-fig")) prev = prev.previousElementSibling;
+      const i = f.querySelector("img");
+      return { src: i.getAttribute("src"), after: ps.indexOf(prev) + 1, top: f.parentElement === prose,
+        label: (f.querySelector("figcaption b") || {}).textContent || "", w: i.getBoundingClientRect().width,
+        em: parseFloat(getComputedStyle(i).fontSize), prose: prose.clientWidth };
+    });
+  });
+  check("Descent Section 19: " + d19.length + " figures, in order, each after the paragraph its row names, with its label",
+    dg.length === d19.length && dg.every((g, i) => g.src === d19[i].src && g.after === d19[i].at && g.top && g.label === d19[i].label),
+    JSON.stringify(dg.map((g) => [g.label, g.after])) + " vs " + JSON.stringify(d19.map((f) => [f.label, f.at])));
+  const dOk = dg.every((z) => {
+    const f = d19.find((x) => x.src === z.src);
+    const want = Math.min(z.prose, 28 * f.pw * z.em, 0.78 * 900 * f.w / f.h);
+    return Math.abs(z.w - want) <= Math.max(1.5, want * 0.015);
+  });
+  check("Descent Section 19: each figure its printed share of the measure, the widest across it", dOk, JSON.stringify(dg.map((z) => Math.round(z.w))));
+  await pd.close();
 
   /* ---- the phone: a tall plate fits the screen ---- */
   const ph = await open(ctx, "#book/" + ID + "/7", { width: 390, height: 844 });
