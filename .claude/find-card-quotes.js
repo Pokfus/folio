@@ -63,7 +63,7 @@ for (const b of window.FOLIO_BOOKS_IN) TEXT[b.id] = b.chapters.map((c) => ({ n: 
 
 /* how a source line names a shelved book: the author's surname, and the title where one author has several */
 const byAuthor = {};
-for (const b of BOOKS) { if (!TEXT[b.id]) continue; const a = b.author === "Unknown" ? null : b.author.split(/ of | and /)[0].split(" ").pop(); if (a && a.length > 2) (byAuthor[a] = byAuthor[a] || []).push(b); }
+for (const b of BOOKS) { if (!TEXT[b.id]) continue; const a = !b.author || b.author === "Unknown" ? null : b.author.split(/ of | and /)[0].split(" ").pop(); if (a && a.length > 2) (byAuthor[a] = byAuthor[a] || []).push(b); }
 /* how else a citation names a shelved book, beyond its title and subtitle */
 const ALSO = {
   "seneca-letters": ["Epistles", "Epistulae", "Moral Letters", "Letters to Lucilius"], "plutarch-lives": ["Life of ", "Lives"],
@@ -101,7 +101,7 @@ function citedBooks(card) {
     }
     /* an anonymous work is cited by its title alone: "Beowulf 2200–2210", "Magna Carta, ch. 39" */
     for (const x of BOOKS) {
-      if (x.author !== "Unknown" || !TEXT[x.id]) continue;
+      if ((x.author && x.author !== "Unknown") || !TEXT[x.id]) continue;
       if (TITLE_KEYS(x).some((t) => line.trimStart().toLowerCase().startsWith(t.toLowerCase()) || line.trimStart().toLowerCase().startsWith("the " + t.toLowerCase())))
         out.push({ book: x.id, loc: (/\b(\d{1,3})\.(\d{1,3})\b/.exec(line) || [""])[0], line: line.slice(0, 160) });
     }
