@@ -281,6 +281,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | funerary texts first and last attested / the Coffin Texts first attested | c. 2350 BCE, c. 200 – 300 CE / c. 2170 BCE | the Oriental Institute's timeline, after Shaw (`eg-155`, `eg-156`) |
 | Khakheperraseneb's earliest copies (the Second Intermediate Period) / the London board (the Eighteenth Dynasty) | c. 1650 – 1550 BCE / c. 1550 – 1295 BCE | Hagen 2019; the British Museum; spans after Shaw (`eg-159`) |
 | the Admonitions copied (the Leiden museum's Nineteenth Dynasty) | c. 1307 – 1196 BCE | the Rijksmuseum van Oudheden (`eg-160`) |
+| the Dispute's copy, P 3024 / the Eloquent Peasant's, P 3025 (the Berlin museum's dates) | c. 1853 – 1806 BCE / c. 1976 – 1794 BCE | the Staatliche Museen zu Berlin (`eg-161`, `eg-163`) |
 | Shaw's reigns king by king (where the Art Institute prints none) | — | the Bibliotheca Alexandrina's kings list, after Shaw 2000 (`eg-125`, `eg-126`, `eg-130`) |
 
 ## Chronology pins
@@ -404,4 +405,6 @@ eg-155: 2350; 200; 300
 eg-156: 2170
 eg-159: 1650; 1550; 1295
 eg-160: 1307; 1196
+eg-161: 1853; 1806
+eg-163: 1976; 1794
 ```

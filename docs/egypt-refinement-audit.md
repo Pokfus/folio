@@ -351,7 +351,7 @@ from main on 2026-12-04, with the second hundred's 33 protected cards in the blo
 | B14 | The Old Kingdom (`eg-old-kingdom`) | `eg-131`–`eg-140` | 10 | 60 | 40 | **done 2026-12-04** |
 | B15 | The First Intermediate Period (`eg-first-intermediate`) | `eg-141`–`eg-150` | 10 | 64 | 36 | **done 2026-12-04** |
 | B16 | The First Intermediate Period (`eg-first-intermediate`) | `eg-151`–`eg-160` | 10 | 61 | 42 | **done 2026-12-04** |
-| B17 | The First Intermediate Period (`eg-first-intermediate`) | `eg-161`–`eg-170` | 10 | 60 | 27 | — |
+| B17 | The First Intermediate Period (`eg-first-intermediate`) | `eg-161`–`eg-170` | 10 | 60 | 27 | **done 2026-12-04** |
 | B18 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-171`–`eg-180` | 10 | 63 | 41 | — |
 | B19 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-181`–`eg-190` | 10 | 63 | 32 | — |
 | B20 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-191`–`eg-200` | 10 | 68 | 49 | — |
@@ -488,6 +488,7 @@ none.
 - B14: `eg-131` none; `eg-132` none; `eg-133` none; `eg-134` **fix the description** (names a publisher); `eg-135` none; `eg-136` none; `eg-137` ok; `eg-138` **replace** (a labelled plan; a photograph of the mastaba streets would serve); `eg-139` none; `eg-140` ok (as each agent judged).
 - B15: `eg-141` none; `eg-142` none; `eg-143` none; `eg-144` none; `eg-145` none; `eg-146` ok (its description overstates "founder of the Eleventh Dynasty"); `eg-147` none; `eg-148` ok; `eg-149` **check the licence** (a 19th-century drawing tagged CC BY-SA 4.0); `eg-150` ok (as each agent judged).
 - B16: `eg-151` none; `eg-152` none; `eg-153` none; `eg-154` none; `eg-155` none; `eg-156` none; `eg-157` none; `eg-158` none; `eg-159` none; `eg-160` ok (as each agent judged).
+- B17: `eg-161` none; `eg-162` none; `eg-163` none; `eg-164` none; `eg-165` ok (check its "about 1900 BCE" against a page); `eg-166` none; `eg-167` none; `eg-168` ok; `eg-169` none; `eg-170` ok (as each agent judged).
 
 ## Glossary candidates
 
@@ -1184,3 +1185,32 @@ that the text was written later and judged only that some real history lay behin
 champion (`eg-160`, `eg-153`); famine in the First Intermediate Period confirmed (`eg-153`, `eg-151`); a new provisional row
 for Khufu as builder of Dendera's Hathor temple, a Ptolemaic tradition (`eg-154`). **For the owner**: the locator points of
 `eg-154` and `eg-157` sit on the modern villages, not the sites; `eg-151`'s line is the period's span, not a life.
+
+### B17 — `eg-161`–`eg-170`, the First Intermediate Period: the Dispute between a Man and his Ba to Hatnub (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; of 96 cited URLs (53 distinct) one gave no answer from here (`eg-162`'s Demidchik article on steps.ranepa.ru,
+kept from the old card, the agent's saved copy read), no citation mismatch; every field equal to its draft but the benign
+`undatable: false` on `eg-163`. One is protected (`eg-168`, its line Shaw's, confirmed by the Bibliotheca Alexandrina and the
+ministry): no date line in its patch, the 45 lines diffed after the apply (none differs). Lead edits: three sentences that
+opened on a number word reworded (`eg-161`, `eg-165`, `eg-166`). The `S.chip?` notes on `eg-161` and `eg-168` are false
+positives (English articles in a German-titled journal and the French-titled *Annales du Service*). `eg-169` has no locator,
+as before: Thinis is unlocated. Ten glossary entries rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-161` Dispute between a Man and his Ba | 4 | 6 → 6 | The empty line now the Berlin museum's date for P 3024, "Copied c. 1853 – 1806 BCE"; Erman (Digital Library of India), Wilson and Gardiner 1909 out; the Mallorca fragments of the lost opening and the composition debate |
+| `eg-162` Teaching for King Merykara | 4 | 6 → 6 | Line empty (no page prints a BCE date for any copy); the father's name lost in a gap, "perhaps a Khety"; the Thinis regret, the hymn to the creator and Khamwese's colophon as clues |
+| `eg-163` Eloquent Peasant | 4 | 7 → 6 | "Copied c. 1976 – 1794 BCE", Berlin's date for P 3025; banned scans and the unsourced "430 lines" out; Khunanup and Nemtynakht not named, no saved page printing them |
+| `eg-164` Wepwawet | 5 | 5 → 7 | Budge's south/north reading out; Hepzefi's and Khety I's clues dropped; Diodorus's wolves told in his voice |
+| `eg-165` Aamu | 4 | 6 → 6 | The Beni Hasan inscription's 37 against the painting's 15, "arriving to trade" one reading among several; the Admonitions and Merykara passages dropped, unread |
+| `eg-166` Medjay | 4 | 6 → 6 | The Hatnub graffiti, a Coptic "soldier" and a Beja ancestry dropped as unsourced; the Pan-Grave link told as a debate (Liszka) |
+| `eg-167` C-Group culture | 4 | 6 → 8 | "In use c. 2250 – 1500", on no open page for the culture, struck; Adams 1977 (an upload of a book in copyright) out with its 1,484 graves; Griffith 1921 for Reisner's label |
+| `eg-168` Mentuhotep II | 3 | 7 → 9 | Protected line kept (Shaw's); his Horus names from Darnell and Naville, the unsourced middle name dropped; the Bab el-Hosan box named only "a King Mentuhotep"; the Shatt er-Rigal relief and Sety I's list as clues |
+| `eg-169` Thinis | 4 | 6 → 6 | Banned scans and Waddell out; unlocated, probably under Girga, its cemeteries at Naga ed-Deir; Manetho's Thinite kings doubted; three new phrasings (the old main question was `eg-148`'s) |
+| `eg-170` Hatnub | 5 | 5 → 5 | The governors' graffiti no longer dated to the First Intermediate Period as fact (Enmarch and Gourdon 2023: contested); the ramp and Pepi II's census left to `eg-114` and `eg-131` |
+
+Read by eye. **Myth register**: Merykara confirmed as literature with corrections (`eg-162`); the Eloquent Peasant confirmed as
+literature (`eg-163`); Diodorus's Lykopolis wolves told as his (`eg-164`). **For the owner**: `eg-167`'s span, if one is wanted,
+is printed only as a thesis title (Anderson, c. 2200 – 1500 BCE); `eg-165` and `eg-166` still carry the tag "first
+intermediate period", which no longer fits their text.
