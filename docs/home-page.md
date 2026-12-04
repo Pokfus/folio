@@ -10,7 +10,8 @@ a working page look broken.
 The two bullets below are as they stood in CLAUDE.md, verbatim.
 
 - **Home page** (`PAGES.home`): greeting → daily quote (`QUOTES` — world sources East and West, standard published
-  translations only, no loose internet attributions; **clicking one flips it to the original** — text, speaker and
+  translations only, no loose internet attributions; **its author and source text are glossary links on every quote** —
+  a new quote whose author or work has no term needs one written, or a reason in `test-daily-quote-gloss.js`; **clicking one flips it to the original** — text, speaker and
   source from the entry's `o` block, `wireDailyQuote` swapping `hidden` on the `.dq-live`/`.dq-orig` spans, clicking
   again returns to the site language. The swap **crossfades**: the words fade out (`dq-out`), the swap happens while
   nothing is visible, the incoming ones are held at their start (`dq-in`, `transition:none` — removing the class is

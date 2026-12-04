@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1575", released: "2026-12-04T21:51Z" };
+window.FOLIO_VERSION = { v: "1.1576", released: "2026-12-04T22:37Z" };
 
 window.CHANGELOG = [
   {
@@ -48,6 +48,7 @@ window.CHANGELOG = [
       "<b>100 Ancient Egypt cards are rewritten</b>, with new sources and dates, and backgrounds that say whose chronology they follow.",
       "<b>763 Atlas window points</b> named after an event or a building now name the city they stand in.",
       "Uncapitalised words from other languages are now <i>italicised</i> on <b>1,885 cards</b>.",
+      "The home page's <b>daily quote</b> now links every author and source text that has a glossary term, not only quotes with an original to flip to.",
       "<b>137 new glossary terms</b>, with links on 43 cards; Rome and Roman open Ancient Rome in Ancient Rome cards, and five everyday words and the planets link only in their own subjects.",
       "Stalin, Gorbachev and Mao's Atlas windows show the borders of the state each led, and two cards gain a shaded map of their area.",
       "About 45 cards get new pictures, dating rows, questions, backgrounds, quotations or an Overview, and 14 picture captions are now in English.",
@@ -81,7 +82,7 @@ window.CHANGELOG = [
       "The card editor shows each dating row's source citations and lets an editor change them.",
       "Sizes written with × (as in 30 × 20 metres) now follow your choice of metric or imperial units.",
       "<b>11 World History cards</b>, six Ancient Egypt cards and one China card corrected: dates, pictures, places, glossary links and Background sentences.",
-      "<b>13 new glossary terms</b> and <b>4 terms revised</b>, from Sun Tzu to the Baltic states.",
+      "<b>58 new glossary terms</b> and <b>4 terms revised</b>, from Sun Tzu to Epictetus and Tolkien.",
       "A card's map now shades only <b>that card's own area</b>; other cards' islands, deserts and regions show by their name alone.",
       "The atomic bombs are no longer named as places on the map or in Find it: their cards mark Hiroshima and Nagasaki.",
     ],
