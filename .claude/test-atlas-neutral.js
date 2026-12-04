@@ -175,8 +175,11 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
     // the present day: nothing darkens, the Antarctic included
     for (const [name, lon, lat, k] of [["Europe", 10, 50, 3], ["the Antarctic", 0, -78, 12]]) {
       await viewAt(page, lon, lat, k, 2026); await pixels(page);
-      const now = ofKind(await scan(page, 40), "empty").filter((r) => r.flat), offN = now.filter((r) => !near(r.rgb, land, 1)).length;
-      check(`${th}, ${name} today: every flat land window is the land colour (${now.length - offN} of ${now.length})`, now.length >= 10 && offN === 0, offN ? now.filter((r) => !near(r.rgb, land, 1)).slice(0, 3).map((r) => r.rgb.join(",")).join(" ") : "");
+      // Spotlight's second pass (2026-12-04): today's countries take the five slots too — every flat land window is one of them over the land, never darkened
+      const sl = await A(page, (c) => { const f = c.fillAudit(); return { cols: f.slotColours, a: f.slotAlpha }; });
+      const want5 = sl.cols.map((h) => [1, 3, 5].map((j, n) => Math.round(land[n] + (parseInt(h.slice(j, j + 2), 16) - land[n]) * sl.a)));
+      const now = ofKind(await scan(page, 40), "empty").filter((r) => r.flat), offN = now.filter((r) => !want5.some((q) => near(r.rgb, q, 2))).length;
+      check(`${th}, ${name} today: every flat land window is a country's slot colour over the land (${now.length - offN} of ${now.length})`, now.length >= 10 && offN === 0, offN ? now.filter((r) => !want5.some((q) => near(r.rgb, q, 2))).slice(0, 3).map((r) => r.rgb.join(",")).join(" ") : "");
     }
     if (!night) {
       const THEMES = ["academy", "amber", "amethyst", "aquamarine", "arcade", "bloodstone", "carnelian", "diamond", "emerald", "folio", "gazette", "jade", "marble", "ruby", "synth"];
@@ -265,8 +268,10 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
     await pixels(page); await page.evaluate(() => { window.__pxHist = window.__px; });
     const rows = await scan(page, 36);
     const slots4 = await slotRaw(page, [...new Set(rows.filter((r) => r.state).map((r) => r.state))]);
+    await A(page, (c) => c.spotlight(false));   // the reference is the land with NOTHING over it: today's countries carry Spotlight's slots too since its second pass
     await viewAt(page, 108, 32, 10, 2026);
     await pixels(page); await page.evaluate(() => { window.__pxNow = window.__px; });
+    await A(page, (c) => c.spotlight(true));
     const cmp = await page.evaluate(([rows, dimTol, EMPTY_K, slots4]) => {
       const H = window.__pxHist, N = window.__pxNow, c = document.querySelector(".atlas2").__atlas2, [W] = c.frame(), k = H.w / W;
       const diff = (cx, cy, f, win) => { let worst = 0; for (let dy = -win; dy <= win; dy++) for (let dx = -win; dx <= win; dx++) { const i = 4 * ((cy + dy) * H.w + cx + dx); for (let j = 0; j < 3; j++) worst = Math.max(worst, Math.abs(H.d[i + j] - f(N.d[i + j]))); } return worst; };

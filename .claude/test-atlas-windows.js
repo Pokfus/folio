@@ -149,6 +149,7 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
       const R = hub.ctl.renderer, faces = hub.facesOf(id), landRGB = hub.landRGB(), pal = hub.ctl.palette();
       const gold = [1, 0.78, 0.16], a = 0.24, tint = [0, 1, 2].map((k) => landRGB[k] + (gold[k] - landRGB[k]) * a);
       const spec = { w: cw, h: ch, lon, lat, zoom, layers: { borders: true, provinces: true, admin1Max: 60 }, highlights: mode === "highlight" ? [{ ids: [id], rgb: [255, 200, 40], a, line: null, glow: null }] : [] };
+      if (hub.ctl.spotlight) hub.ctl.spotlight(mode !== "select");   // Spotlight (2026-12-04): a selected face keeps its slot colour; this check is about holes, so it reads the plain selection colour with the slots off
       if (mode === "select") R.select(faces[0]); else R.select(null);
       const r = hub.draw(spec, c2, { dpr: 1, fast: true }); void r;
       for (let i = 0; i < 3; i++) hub.draw(spec, c2, { dpr: 1, fast: true });
@@ -163,6 +164,7 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
         n++; const o = 4 * (y * cw + x), dd = Math.max(Math.abs(d[o] / 255 - want[0]), Math.abs(d[o + 1] / 255 - want[1]), Math.abs(d[o + 2] / 255 - want[2]));
         if (dd < 0.06) hit++;
       }
+      if (hub.ctl.spotlight) hub.ctl.spotlight(true);
       return { n, hit, frac: n ? hit / n : 0, level: L.level };
     }, [state, how]);
     for (const [state, how] of [["Colorado", "select"], ["Texas", "select"], ["Colorado", "highlight"], ["Texas", "highlight"]]) {
@@ -297,8 +299,8 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
     await page.goto(url("#study"), { waitUntil: "load" });
     await windowReady(page);
     const res = await page.evaluate(async () => {
-      const X = AtlasWindows.lastCtx, L = ATLAS_CARD_FACES.layers["us-states"], keys = Object.keys(L), out = [];
-      const line = (X.TINT_SEL.line.match(/[\d.]+/g) || []).slice(0, 3).map(Number);
+      const X = Object.assign({}, AtlasWindows.lastCtx, { TINT_SEL: Object.assign({}, AtlasWindows.lastCtx.TINT_SEL, { line: "rgba(255,0,255,1)" }) }), L = ATLAS_CARD_FACES.layers["us-states"], keys = Object.keys(L), out = [];
+      const line = [255, 0, 255];   // Spotlight (2026-12-04): TINT_SEL's line is dark, as every border now is, so these windows are started with a magenta line (a copy of the context) that nothing else on the map has
       for (const key of keys) {
         const host = document.createElement("div"); host.className = "map-card"; host.setAttribute("data-map-layer", "us-states"); host.setAttribute("data-map-key", key);
         host.style.cssText = "position:absolute;left:0;top:0;width:735px;height:343px"; host.innerHTML = '<canvas class="mc-canvas" style="display:block;width:735px;height:343px"></canvas><div class="mc-zoom"></div>';
@@ -522,8 +524,8 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
     await windowReady(page);
     check("a US state window does not fetch admin1.bin (the slot loads only when a window names one of its units)", !requests.slice(reqs0).some((u) => /admin1\.bin/.test(u)));
     const res = await page.evaluate(async (shotKey) => {
-      const X = AtlasWindows.lastCtx, L = ATLAS_CARD_FACES.layers["india-states"], keys = Object.keys(L), out = [];
-      const line = (X.TINT_SEL.line.match(/[\d.]+/g) || []).slice(0, 3).map(Number);
+      const X = Object.assign({}, AtlasWindows.lastCtx, { TINT_SEL: Object.assign({}, AtlasWindows.lastCtx.TINT_SEL, { line: "rgba(255,0,255,1)" }) }), L = ATLAS_CARD_FACES.layers["india-states"], keys = Object.keys(L), out = [];
+      const line = [255, 0, 255];   // Spotlight (2026-12-04): TINT_SEL's line is dark, as every border now is, so these windows are started with a magenta line (a copy of the context) that nothing else on the map has
       const mount = (key, dot) => { const host = document.createElement("div"); host.className = "map-card"; host.setAttribute("data-map-layer", "india-states"); host.setAttribute("data-map-key", key); if (dot) host.setAttribute("data-map-dot", dot);
         host.style.cssText = "position:absolute;left:0;top:0;width:735px;height:343px"; host.innerHTML = '<canvas class="mc-canvas" style="display:block;width:735px;height:343px"></canvas><div class="mc-zoom"></div>';
         document.body.appendChild(host); AtlasWindows.startCardWindow(host, X); return host; };
