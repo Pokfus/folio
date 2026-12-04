@@ -721,14 +721,14 @@ lives per side) — and, since 2026-12-04, its `Result` / `Results` row too (on 
 side, and a casualty figure the card's background already gives is used as given. A figure nobody can source is
 "Unknown" or a stated range, never a guess. `node .claude/test-card-overview.js` guards the layout.
 
-**Coverage, Dec 2026: 285 of the 546 battle and war cards.** The first 24 (Marathon, Thermopylae and Cannae in both their
+**Coverage, Dec 2026: 322 of the 546 battle and war cards.** The first 24 (Marathon, Thermopylae and Cannae in both their
 collections, Gaugamela, Waterloo, Borodino, Poltava, Stalingrad ×3, Kursk ×2, the Normandy landings ×2, Gettysburg,
 Yorktown, the American Civil War, the Vietnam War, the Gulf War, Okinawa, the Mexican–American War) were written by hand;
 the rest are written in batches of about 50, collection by collection (ww2, ru, us, cnh, gr, wh, rm, jp, in, eg, ko), each
 figure checked against the card's sources and an unsourced one left "Unknown". Written in the 2026-12-04 pass: Russia,
 45 (`ru-093`–`ru-406`) and 45 (`ru-407`–`ru-748`; `ru-120`, the Golden Horde's Great Troubles, left: no two sides); the Second World War, 40 (`ww2-042`–`ww2-359`), 40 (`ww2-337`–`ww2-487`) and 39 (`ww2-489`–`ww2-657`; `ww2-494`, the air raids on Japan, left —
 tooling: its 17-character "From the Marianas" label fails `buildDateLine`); China, 52 (`cnh-138`–`cnh-798`, none with a Troops row; ancient figures name their
-writer, "by the Shiji"). Cards still without one keep
+writer, "by the Shiji"); the United States, 37 (`us-069`–`us-567`). Cards still without one keep
 their Troops and Result rows until theirs is written.
 
 **Namesakes switched off with `glossOff` in the batches**: `Commonwealth_of_Nations` (the Polish–Lithuanian
@@ -737,14 +737,16 @@ Commonwealth), `Operation_Bagration` (Pyotr Bagration), `Ludwig_Wittgenstein` (P
 Monarchy"), `Free_City_of_Danzig` (Danzig of 1734 and 1945), `Togo` (Admiral Tōgō), `Roman_censor`, `Uranus_(mythology)`
 (Operation Uranus), `German_resistance_to_Nazism`, `Hermann_Göring` (the division), `Imam_Shamil` (Shamil Basayev),
 `Igor_of_Kiev` (Igor Girkin), `Ukrainians` (the Ukrainian People's Republic), `Netherlands` (Holland M. Smith), `Simón_Bolívar` (Simon Bolivar Buckner Jr.),
-`Anderson_shelter` (Kenneth Anderson), `Crusades` (Operation Crusader), `Second_Battle_of_El_Alamein` (the place),
+`Anderson_shelter` (Kenneth Anderson, Robert Anderson), `Crusades` (Operation Crusader), `Second_Battle_of_El_Alamein` (the place),
 `Lucian` (Lucian Truscott), `Omaha` (the beach), `Atlantic_Ocean` (Operation Atlantic), `Ajax_the_Great` and `Achilles` (the cruisers), `Rijeka` (the cruiser Fiume), `Peter_II_of_Russia` (Peter II of
 Yugoslavia), `Rashid` (Rashid Ali), `Ivan_Pavlov` (Dmitry Pavlov), `Western_Front_(World_War_I)` and
 `Eastern_Front_(World_War_I)` (the Soviet fronts of 1941–45), `Ukraine` (Army Group South Ukraine), `South_Dakota`, `Atlanta` and `Juneau` (the ships), `Memorial_(society)` (the
 Australian War Memorial), `Gona,_Ethiopia` (Gona in Papua), `Arthur_Evans` (Evans Carlson), `Jingwei` (Wang Jingwei),
 `Ter,_Maharashtra` (Hein ter Poorten), `Richmond` (Richmond K. Turner), `Kuafu` (Bofu), `Horse` ("270,000 horse"), `Jinshi` (the Jin history, not the
 degree), `Turkey` (the Turkic khaganate), `Da_Qi` (Huang Chao's Great Qi), `Emperor_Taizong_of_Tang` (Taizong of Song),
-`Shun` (Zhang Shun), `Xia_dynasty` (Western Xia), `Rashid` (Rashid al-Din), `Republic`, `Council`, `Myth`, and the common words
+`Shun` (Zhang Shun), `Xia_dynasty` (Western Xia), `Rashid` (Rashid al-Din), `Republic`, `Council`, `Myth`, `New_York_City`, `York`, `Pitcairn_Islands` (John Pitcairn), `Israel` (Israel Putnam),
+`Jamaica`, `Princeton_University`, `Nassau`, `Early_American_currency` ("Continentals", the soldiers),
+`Wilmington_(Delaware)`, `Houston` (Sam Houston), and the common words
 `Skeleton`, `Logic` and `Tide`.
 
 
