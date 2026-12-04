@@ -784,22 +784,22 @@ description that must not be written from one tradition's usage alone.
     in-408  Sur Empire
     in-409  Sher Shah Suri's administration
     in-410  Grand Trunk Road
-    in-411  The rupee
+    in-411  Rupee
     in-412  Humayun's exile and return
     in-413  Humayun's Tomb
     in-414  Akbar
     in-415  Second Battle of Panipat
     in-416  Bairam Khan
     in-417  Akbar's conquests
-    in-418  The siege of Chittorgarh, 1568
-    in-419  Akbar and the Rajputs
+    in-418  Akbar's siege of Chittorgarh
+    in-419  Akbar's Rajput policy
     in-420  Battle of Haldighati
     in-421  Maharana Pratap
-    in-422  The abolition of the jizya
+    in-422  Abolition of the jizya
     in-423  Mansabdar
     in-424  Zabt
     in-425  Todar Mal
-    in-426  Akbar's administration
+    in-426  Administration of Akbar
     in-427  Subah
     in-428  Din-i Ilahi
     in-429  Ibadat Khana
@@ -808,21 +808,21 @@ description that must not be written from one tradition's usage alone.
     in-432  Akbarnama
     in-433  Ain-i-Akbari
     in-434  Fatehpur Sikri
-    in-435  Mughal painting under Akbar
-    in-436  The Mughal translation bureau
-    in-437  The Navaratnas of Akbar's court
+    in-435  Mughal painting
+    in-436  Razmnama
+    in-437  Navaratnas
     in-438  Tansen
-    in-439  Akbar and the Jesuits
-    in-440  Akbar in retrospect
+    in-439  Jesuit missions to Akbar
+    in-440  Akbar's tomb
 
 ### Jahangir to Aurangzeb — `in-high-mughal`
 
     in-441  Jahangir
-    in-442  The revolt of Khusrau
+    in-442  Revolt of Khusrau
     in-443  Nur Jahan
     in-444  Jahangirnama
     in-445  Mughal painting under Jahangir
-    in-446  The embassy of Thomas Roe
+    in-446  Thomas Roe
     in-447  Shah Jahan
     in-448  Taj Mahal
     in-449  Mumtaz Mahal
@@ -830,56 +830,56 @@ description that must not be written from one tradition's usage alone.
     in-451  Red Fort
     in-452  Peacock Throne
     in-453  Mughal architecture under Shah Jahan
-    in-454  The Mughal campaigns in the Deccan
-    in-455  The Deccan famine of 1630–1632
+    in-454  Shah Jahan's Deccan campaigns
+    in-455  Deccan famine of 1630–1632
     in-456  Dara Shikoh
-    in-457  The Mughal war of succession of 1657
+    in-457  Mughal war of succession
     in-458  Aurangzeb
     in-459  Aurangzeb's religious policy
-    in-460  The reimposition of the jizya
+    in-460  Reimposition of the jizya
     in-461  Aurangzeb's Deccan wars
     in-462  Shivaji
-    in-463  The founding of the Maratha state
-    in-464  Maratha guerrilla warfare
+    in-463  Coronation of Shivaji
+    in-464  Ganimi kava
     in-465  Sambhaji
-    in-466  The Maratha war of independence
-    in-467  The Sikh gurus and the Mughals
-    in-468  The execution of Guru Tegh Bahadur
+    in-466  Maratha War of Independence
+    in-467  Miri piri
+    in-468  Execution of Guru Tegh Bahadur
     in-469  Guru Gobind Singh
-    in-470  The Jat and Satnami risings
-    in-471  The Mughal nobility
-    in-472  The jagirdari crisis
-    in-473  The Mughal economy at its height
-    in-474  The death of Aurangzeb
-    in-475  Explaining the Mughal decline
+    in-470  Satnami revolt
+    in-471  Umara
+    in-472  Jagirdari crisis
+    in-473  Mughal economy
+    in-474  Death of Aurangzeb
+    in-475  Decline of the Mughal Empire
 
 ### The successor states — `in-mughal-successors`
 
-    in-476  The later Mughals
-    in-477  The Mughal succession crises after 1707
-    in-478  The Sayyid brothers
-    in-479  Nader Shah's invasion of India
-    in-480  The sack of Delhi in 1739
+    in-476  Later Mughals
+    in-477  Battle of Jajau
+    in-478  Sayyid brothers
+    in-479  Battle of Karnal
+    in-480  Nader Shah's sack of Delhi
     in-481  Ahmad Shah Durrani
     in-482  Third Battle of Panipat
     in-483  Maratha Empire
     in-484  Peshwa
     in-485  Baji Rao I
-    in-486  The Maratha confederacy
-    in-487  Chauth and sardeshmukhi
+    in-486  Maratha Confederacy
+    in-487  Chauth
     in-488  Nizam of Hyderabad
-    in-489  The Nawabs of Bengal
+    in-489  Nawab of Bengal
     in-490  Murshid Quli Khan
     in-491  Awadh
-    in-492  The Rohillas
+    in-492  Rohillas
     in-493  Hyder Ali
     in-494  Tipu Sultan
     in-495  Sikh Empire
     in-496  Ranjit Singh
-    in-497  The Rajput states in the eighteenth century
-    in-498  The eighteenth century: decline or transition
-    in-499  The regional courts of the eighteenth century
-    in-500  India in 1750
+    in-497  Jai Singh II
+    in-498  Successor states
+    in-499  Lucknow
+    in-500  Balaji Baji Rao
 
 ## Company and Crown
 

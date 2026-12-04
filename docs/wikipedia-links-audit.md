@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9175 | the title is the article |
-| `redirect-variant` | 494 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9240 | the title is the article |
+| `redirect-variant` | 498 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 108 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 852 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 860 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 201 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 151 | only a disambiguation page; no link could be chosen |
-| `none` | 987 | nothing matched; no link |
+| `disambiguation` | 152 | only a disambiguation page; no link could be chosen |
+| `none` | 1009 | nothing matched; no link |
 
-**10646 of 11991 cards get a link.** The three "no link" rows are the honest state: a card whose
+**10724 of 12091 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (852)
+## Redirected to a differently named article — check each (860)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -385,6 +385,14 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-379` **Deccani painting** → [Deccan painting](https://en.wikipedia.org/wiki/Deccan_painting) (from `Deccani painting`)
 - `in-380` **Dakhini** → [Deccani language](https://en.wikipedia.org/wiki/Deccani_language) (from `Dakhini`)
 - `in-398` **Estado da India** → [Portuguese India](https://en.wikipedia.org/wiki/Portuguese_India) (from `Estado da India`)
+- `in-431` **Abu'l-Fazl** → [Abul Fazl](https://en.wikipedia.org/wiki/Abul_Fazl) (from `Abu'l-Fazl`)
+- `in-444` **Jahangirnama** → [Tuzk-e-Jahangiri](https://en.wikipedia.org/wiki/Tuzk-e-Jahangiri) (from `Jahangirnama`)
+- `in-466` **Maratha War of Independence** → [Deccan wars](https://en.wikipedia.org/wiki/Deccan_wars) (from `Maratha War of Independence`)
+- `in-471` **Umara** → [Emir](https://en.wikipedia.org/wiki/Emir) (from `Umara`)
+- `in-473` **Mughal economy** → [Economy of the Mughal Empire](https://en.wikipedia.org/wiki/Economy_of_the_Mughal_Empire) (from `Mughal economy`)
+- `in-485` **Baji Rao I** → [Bajirao I](https://en.wikipedia.org/wiki/Bajirao_I) (from `Baji Rao I`)
+- `in-486` **Maratha Confederacy** → [Maratha Empire](https://en.wikipedia.org/wiki/Maratha_Empire) (from `Maratha Confederacy`)
+- `in-497` **Jai Singh II** → [Sawai Jai Singh](https://en.wikipedia.org/wiki/Sawai_Jai_Singh) (from `Jai Singh II`)
 - `jp-009` **pit dwelling** → [Pit-house](https://en.wikipedia.org/wiki/Pit-house) (from `Pit dwelling`)
 - `jp-014` **azuki bean** → [Adzuki bean](https://en.wikipedia.org/wiki/Adzuki_bean) (from `Azuki bean`)
 - `jp-020` **Late Jōmon** → [Jōmon period](https://en.wikipedia.org/wiki/J%C5%8Dmon_period) (from `Late Jōmon`)
@@ -1025,7 +1033,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (151)
+## Disambiguation pages that could not be settled (152)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1110,6 +1118,7 @@ Pick the right article by hand, or leave the card without a link.
 - `in-283` **Sabha** — `Sabha` is a disambiguation page; its links: `Sabha District`, `Sabhā`, `Battle of Sabha`, `Lok Sabha`, `Pratinidhi Sabha`, `RBNS Sabha`
 - `in-287` **Nagaram** — `Nagaram` is a disambiguation page; its links: `Nagaram, Bapatla district`, `Nagaram, Medchal–Malkajgiri district`, `Nagaram, Suryapet district`, `Nagaram, Mamidikuduru mandal`, `Nagaram (2007 film)`, `Nagaram (2008 film)`
 - `in-386` **Zain-ul-Abidin** — `Zayn al-Abidin` is a disambiguation page
+- `in-457` **Mughal war of succession** — `Mughal war of succession` is a disambiguation page; its links: `Mughal war of succession (1658–1659)`, `Mughal war of succession (1707–1709)`, `Mughal war of succession (1712–1720)`
 - `jp-072` **Tenji** — `Tenji` is a disambiguation page; its links: `Emperor Tenji`
 - `jp-093` **kokubunji** — `Kokubunji` is a disambiguation page; its links: `Kokubunji, Tokyo`, `Kokubunji, Kagawa`, `Kokubunji, Tochigi`, `87271 Kokubunji`, `Seibu Kokubunji Line`, `Kokubunji Station`
 - `jp-100` **Jinmu** — `Jinmu` is a disambiguation page; its links: `Jinmu Cape`
@@ -1397,7 +1406,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (987)
+## No article found (1009)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1957,6 +1966,28 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `in-354` **Vijayanagara horse trade** — search suggests `Vijayanagara Empire`, `Krishnadevaraya`, `Society of the Vijayanagara Empire`, `State Emblem of India`, `Battle of Raichur`
 - `in-360` **Sack of Vijayanagara** — search suggests `Vijayanagara`, `Vijayanagara Empire`, `Hampi`, `India`, `Nader Shah's invasion of India`
 - `in-394` **Carreira da India** — search suggests `Casa da Índia`, `Portuguese India Armadas`, `Vasco da Gama`, `Portuguese India`, `Portuguese frigate Dom Fernando II e Glória`
+- `in-409` **Sher Shah Suri's administration** — search suggests `Sher Shah Suri`, `Islam Shah Suri`, `Tarikh-i-Sher Shahi`, `Sur Empire`, `Hemu`
+- `in-412` **Humayun's exile and return** — search suggests `Humayun`, `Humayun's tomb`, `Battle of Kannauj`, `Bega Begum`, `Hamida Banu Begum`
+- `in-417` **Akbar's conquests** — search suggests `Akbar`, `Akbar's tomb`, `Muslim conquests in the Indian subcontinent`, `Jodhaa Akbar`, `Fatehpur Sikri`
+- `in-418` **Akbar's siege of Chittorgarh** — search suggests `Siege of Chittorgarh (1567–1568)`, `Siege of Chittorgarh (1303)`, `Chittorgarh`, `Siege of Chittorgarh`, `Chittor Fort`
+- `in-419` **Akbar's Rajput policy** — search suggests `Rajput`, `Mughal–Rajput wars`, `Akbar`, `Muhammad Akbar (Mughal prince)`, `Maharana Pratap`
+- `in-422` **Abolition of the jizya** — search suggests `Jizya`, `India`, `Capital punishment`, `Economic history of the Arab world`, `History of slavery in the Muslim world`
+- `in-426` **Administration of Akbar** — search suggests `Akbar`, `India Tourism Development Corporation`, `Birbal`, `Mughal Empire`, `Muhammad Saleh Akbar Hydari`
+- `in-430` **Sulh-i kul** — search suggests `Din-i Ilahi`, `Abul Fazl`, `Akbar`, `Birbal`, `Majma-ul-Bahrain`
+- `in-439` **Jesuit missions to Akbar** — search suggests `Jesuits`, `Akbar's Church`, `Antoni de Montserrat`, `Rodolfo Acquaviva`, `Mughal–Portuguese conflicts`
+- `in-442` **Revolt of Khusrau** — search suggests `Khusrau Mirza`, `Bagh-e-Khusrau`, `Koka Kumari Begum`, `Ghurid campaigns in India`, `Punjab, India`
+- `in-445` **Mughal painting under Jahangir** — search suggests `Jahangir`, `Mughal painting`, `Rajput painting`, `Flags of the Mughal Empire`, `Mariam-uz-Zamani`
+- `in-453` **Mughal architecture under Shah Jahan** — search suggests `Mughal architecture`, `Shah Jahan`, `Shah Shuja (Mughal prince)`, `Nur Jahan`, `Shah Alam II`
+- `in-454` **Shah Jahan's Deccan campaigns** — search suggests `Ahmad Shah Durrani`, `Shah Jahan`, `Bahadur Shah I`, `Kandahari Begum`, `Nur Jahan`
+- `in-459` **Aurangzeb's religious policy** — search suggests `Demographics of India`, `Aurangzeb`, `Aurangzeb: The Man and the Myth`, `Guru Tegh Bahadur`, `Religious policy of the Mughals after Akbar`
+- `in-460` **Reimposition of the jizya** — search suggests `Aurangzeb: The Man and the Myth`, `Farrukhsiyar`, `Aurangzeb`, `Gokula Jat`, `Religious policy of the Mughals after Akbar`
+- `in-461` **Aurangzeb's Deccan wars** — search suggests `Deccan wars`, `Bibi Ka Maqbara`, `Execution of Sambhaji`, `Aurangzeb`, `Nizam of Hyderabad`
+- `in-463` **Coronation of Shivaji** — search suggests `Shivaji`, `Raja Shivaji (film)`, `Bhonsle (clan)`, `Gaga Bhatt`, `Bhonsle dynasty`
+- `in-468` **Execution of Guru Tegh Bahadur** — search suggests `Guru Tegh Bahadur`, `Guru Gobind Singh`, `Anandpur Sahib`, `Banda Singh Bahadur`, `Mata Gujri`
+- `in-470` **Satnami revolt** — search suggests `Satnampanth`, `Guru Balakdas`, `Sadh`, `Aurangzeb`, `Akhara`
+- `in-474` **Death of Aurangzeb** — search suggests `Aurangzeb`, `Deccan wars`, `Execution of Sambhaji`, `Bahadur Shah I`, `Guru Tegh Bahadur`
+- `in-476` **Later Mughals** — search suggests `Mughal Empire`, `Mughal–Portuguese conflicts`, `Nader Shah's invasion of India`, `Mughal dynasty`, `List of battles involving the Mughal Empire`
+- `in-480` **Nader Shah's sack of Delhi** — search suggests `Nader Shah's invasion of India`, `Ahmad Shah Durrani`, `Muhammad Shah`, `Campaigns of Nader Shah`, `Nader Shah's Central Asian campaign`
 - `jp-004` **dual structure model** — search suggests `Tesla Cybertruck`, `Phoenix Wright: Ace Attorney – Dual Destinies`, `PlayStation 2 models`, `Toyota Corolla (E140)`, `Large language model`
 - `jp-007` **Odai Yamamoto I** — search suggests `Ōdai Yamamoto I Site`, `List of Japanese actors`, `Japanese Paleolithic`, `Jōmon pottery`, `Index of Japan-related articles (Y–Z)`
 - `jp-008` **Incipient Jōmon** — search suggests `Jōmon pottery`, `Jōmon period`, `Jōmon people`, `Japanese lacquerware`, `Japanese Paleolithic`
