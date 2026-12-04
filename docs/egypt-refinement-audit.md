@@ -251,7 +251,7 @@ rows for the stories `eg-101`–`eg-200` tell, each PROVISIONAL until the batch 
 | Sesoösis and the nomes | Diodorus's king Sesoösis dividing Egypt into 36 nomes, each under a nomarch (Diodorus 1.54.3, the *Library* completed c. 30 BCE); Strabo's 10 + 10 + 16 (17.1.3) — new B8, told on `eg-079` as Diodorus's, the king not identified | — | `eg-079` | — |
 | Mycerinus the just king | Mycerinus reopening the temples, given six years by the oracle of Buto, burying his daughter in a gilded wooden cow at Saïs (Herodotus 2.129–133, c. 430 BCE); the Greek tale that the courtesan Rhodopis built the third pyramid, which Herodotus himself rejects (2.134) — **provisional, B11–B20** | — | `eg-111`, `eg-112` | — |
 | Nitocris | a queen who avenged her brother by drowning his murderers at a feast in an underground hall, then threw herself into a room of ashes (Herodotus 2.100, c. 430 BCE); Manetho's Nitocris, the last ruler of the Sixth Dynasty, "the noblest and loveliest woman of her time", builder of the third pyramid (Africanus's excerpt); the Turin King List's Neitiqerty, read since Ryholt (2000) as a male king whose name was misread — **provisional, B11–B20** | — | `eg-128` | `eg-801` |
-| Pepi II's long reign | Manetho's Phiops, who came to the throne at six and reigned to his hundredth year (Africanus's excerpt); the Turin King List's figure, damaged, read as 90 and more years; the highest year his monuments attest is far lower, and some scholars give him some 64 years — **provisional, B11–B20** | — | `eg-131`, `eg-128` | — |
+| Pepi II's long reign | Manetho's Phiops, who came to the throne at six and reigned to his hundredth year (Cory's excerpt; 94 years in another); the Turin King List's figure read as 90; his highest known cattle count is the year after the 31st (a Hatnub graffito), at least 30 years if counted yearly, perhaps 62 if every other year; an Elephantine inscription naming his second sed festival suggests at least 60 — confirmed, B13–B14 | — | `eg-131`, `eg-128` | — |
 | Teti murdered by his guards | Manetho's Othoes, first king of the Sixth Dynasty, "killed by his guards" (Syncellus's excerpt, Cory 1876); the identification with Teti is modern, and the erased names of some of his officials and his hasty burial are read as signs of court trouble, firm evidence lacking — **provisional, B11–B20** | — | `eg-129` | — |
 | Famine in the First Intermediate Period | Ankhtifi's tomb at el-Moalla: all Upper Egypt dying of hunger and people eating their children, the nomarch alone feeding them (his autobiography, contemporary); read as a record of famine, and of the 4.2-kiloyear drought, or as a stock boast of the good official in hard times — **provisional, B11–B20** | — | `eg-150`, `eg-139`, `eg-153` | — |
 | The Admonitions of Ipuwer as history | a sage's lament of a land upside down, "the river is blood", servants become masters; one copy, Papyrus Leiden I 344, of the Nineteenth Dynasty, composed in the Middle Kingdom or later; read by some as an eyewitness of the First Intermediate Period (Gardiner 1909) and by others as a description of the plagues of the Exodus — both readings of a literary text, now read by most as literature with a topos of chaos — **provisional, B11–B20** | `eg-160` | `eg-153`, `eg-159` | — |
@@ -347,7 +347,7 @@ from main on 2026-12-04, with the second hundred's 33 protected cards in the blo
 | B11 | The Old Kingdom (`eg-old-kingdom`) | `eg-101`–`eg-110` | 10 | 76 | 43 | **done 2026-12-04** |
 | B12 | The Old Kingdom (`eg-old-kingdom`) | `eg-111`–`eg-120` | 10 | 68 | 49 | **done 2026-12-04** |
 | B13 | The Old Kingdom (`eg-old-kingdom`) | `eg-121`–`eg-130` | 10 | 67 | 49 | **done 2026-12-04** |
-| B14 | The Old Kingdom (`eg-old-kingdom`) | `eg-131`–`eg-140` | 10 | 60 | 40 | — |
+| B14 | The Old Kingdom (`eg-old-kingdom`) | `eg-131`–`eg-140` | 10 | 60 | 40 | **done 2026-12-04** |
 | B15 | The First Intermediate Period (`eg-first-intermediate`) | `eg-141`–`eg-150` | 10 | 64 | 36 | — |
 | B16 | The First Intermediate Period (`eg-first-intermediate`) | `eg-151`–`eg-160` | 10 | 61 | 42 | — |
 | B17 | The First Intermediate Period (`eg-first-intermediate`) | `eg-161`–`eg-170` | 10 | 60 | 27 | — |
@@ -484,6 +484,7 @@ none.
 - B11: `eg-101` ok; `eg-102` ok; `eg-103` ok; `eg-104` ok; `eg-105` none; `eg-106` ok; `eg-107` **replace** (a lantern slide with a handwritten label burned in; the glossary's Louvre sphinx head would serve); `eg-108` ok; `eg-109` ok; `eg-110` ok (as each agent judged).
 - B12: `eg-111` ok; `eg-112` ok; `eg-113` none (a photo of the site or the Wall of the Crow would serve); `eg-114` none; `eg-115` none; `eg-116` none; `eg-117` none; `eg-118` none; `eg-119` ok (probably the Abusir greywacke head); `eg-120` none (as each agent judged).
 - B13: `eg-121` none; `eg-122` ok (a Met statue group); `eg-123` none; `eg-124` none; `eg-125` ok; `eg-126` none; `eg-127` none; `eg-128` none; `eg-129` ok; `eg-130` none (as each agent judged).
+- B14: `eg-131` none; `eg-132` none; `eg-133` none; `eg-134` **fix the description** (names a publisher); `eg-135` none; `eg-136` none; `eg-137` ok; `eg-138` **replace** (a labelled plan; a photograph of the mastaba streets would serve); `eg-139` none; `eg-140` ok (as each agent judged).
 
 ## Glossary candidates
 
@@ -1085,3 +1086,35 @@ voice (`eg-128`, `eg-801` keeps the card); Pepi II's long reign counted three wa
 identification with Teti modern (`eg-129`). **Spellings**: Onnos and Othoes are Manetho's, named as his. **For the owner**:
 `eg-130`'s and `eg-125`'s lines now rest on the Bibliotheca Alexandrina's printing of Shaw; the Art Institute prints the Old
 Kingdom to 2125 BCE while the collection's period row says 2160 (`eg-128`'s notes).
+
+### B14 — `eg-131`–`eg-140`, the Old Kingdom: Pepi II to the Coptos Decrees (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; of 89 cited URLs (44 distinct) four answered 403, all PNAS DOIs (the publisher's bot wall; the articles are
+open), no citation mismatch; every field equal to its draft after the apply. One is protected (`eg-131`): no date line in
+its patch, the 45 lines diffed after the apply (none differs). Lead edits: `eg-133`'s phrasing on the ruler of Yam at war
+with the Temehu replaced by the land's placement and goods (`eg-132` keeps the war); `eg-137`'s main question, Sahure's
+physician's false door (`eg-122`'s clue), replaced by the whitewashed false doors at Saqqara (Kuraszkiewicz); four sentences
+and a phrasing that opened on a number word reworded (`eg-135`, `eg-139`, `eg-140`); **`eg-139`'s line set to "Dated c.
+2200 BCE"**, the figure Weiss 2022 prints, since the agent's "c. 4300 – 3800 BP" would have sorted the card some 1,950 years
+early (`cardYears` reads a BP figure as years before the era), the BP interval kept in prose, and its timeline set with
+`set-timeline.js` to `{at: -2200}` (it was `{from: -2350, to: -1850}`, on no page). Nine glossary entries rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-131` Pepi II | 3 | 7 → 8 | Protected line kept, Shaw's (the Art Institute); Manetho's six-to-a-hundred from Cory beside Turin's 90, the Hatnub census (at least 30 or perhaps 62 years) and the Elephantine sed festival; a radiocarbon accession model attributed; "Djau, nomarch of Thinis" dropped |
+| `eg-132` Autobiography of Harkhuf | 4 | 6 → 6 | The journeys counted as each source counts them; Yam's clues (seven months, 300 donkeys), "king aged 8" and "the only complete royal letter" dropped; the letter's place on the façade as a clue |
+| `eg-133` Yam | 4 | 6 → 6 | Two phrasings that took `eg-132`'s clues gone; the Jebel Uweinat scene with Tekhebet and the Buhen stela of Senusret I; "Mazoi" set to the house "Medjay"; no locator, the land being unlocated (`L.missing`, kept) |
+| `eg-134` Autobiography of Weni | 4 | 6 → 6 | The harem-trial phrasing left to `eg-804`; the self-made man read against the vizier father his tomb revealed; unsourced slab sizes and "fullest account of warfare" cut |
+| `eg-135` Overseer of Upper Egypt | 5 | 6 → 5 | "Created c. 2494 – 2345 BCE", the Fifth Dynasty's span, struck; introduced under Nyuserre (Martinet 2016), Kai perhaps the first holder, in prose |
+| `eg-136` Nomarch | 4 | 6 → 6 | Davies (a Digital Library of India scan), Erman and Breasted 1909 out; the Greek word, the "great overlord" under Teti, Pepi I's policy on governors' sons; Senusret III's curbing told as a debated view |
+| `eg-137` False door | 3 | 7 → 9 | Erman's stela descent and Maspero's walled-up door dropped; rebuilt on museum records, Jánosi, Arnold, Hayes and Kuraszkiewicz |
+| `eg-138` Giza West Field | 5 | 5 → 6 | "c. 2550 – 2150", printed by no page for this cemetery, struck; "begun early under Khufu" corrected (Jánosi 2006: no independent date, perhaps the reign's last third) |
+| `eg-139` 4.2-kiloyear event | 4 | 6 → 6 | "Ratified 14 June 2018" (the Meghalayan's date, not the event's) off the line; two paywalled papers and Hayes out, Weiss 2022, Erdil et al. 2025 and Peeters et al. 2026 in; the Egyptian link one view with its counter-view |
+| `eg-140` Coptos Decrees | 5 | 5 → 5 | "c. 2246 – 2101", two of the Met's reign dates joined, struck; the Met's object dates in prose; no Pepi I decree claimed, none sourced |
+
+Read by eye. **Myth register**: Pepi II's long reign — the row widened to the Hatnub census (the year after the 31st count:
+at least 30 years, perhaps 62) and Manetho's 94 as a variant (`eg-131`; "some 64 years" is on no page and goes); famine in
+the First Intermediate Period confirmed as a contested reading (`eg-139`). **Sixth Dynasty and First Intermediate Period
+rows**: confirmed from the Art Institute (`eg-128`, earlier). **For the owner**: `eg-138`'s locator point, labelled "Giza",
+lies between the pyramids of Khufu and Khafre, not on the West Field; `eg-140`'s locator label should read Coptos, not Qift.

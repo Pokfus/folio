@@ -274,6 +274,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Fifth Dynasty (conventional) | c. 2494 – 2345 BCE | the Art Institute of Chicago, after Shaw (`eg-118`) |
 | the Westcar Papyrus copied (the Berlin museum's date) | c. 1645 – 1550 BCE | the Staatliche Museen zu Berlin (`eg-121`) |
 | the Sixth Dynasty (conventional) | c. 2345 – 2181 BCE | the Art Institute of Chicago, after Shaw (`eg-128`) |
+| the 4.2-kiloyear event (one study's BCE date) / the interval in BP | c. 2200 BCE / c. 4300 – 3800 BP | Weiss 2022; Bini et al. (`eg-139`) |
 | Shaw's reigns king by king (where the Art Institute prints none) | — | the Bibliotheca Alexandrina's kings list, after Shaw 2000 (`eg-125`, `eg-126`, `eg-130`) |
 
 ## Chronology pins
@@ -388,4 +389,5 @@ eg-106: 2500; 1954
 eg-118: 2494; 2345
 eg-121: 1645; 1550
 eg-128: 2345; 2181
+eg-139: 2200
 ```
