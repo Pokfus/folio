@@ -1134,6 +1134,28 @@
     "via": "add-place"
    }
   },
+  "pl:q10904104": {
+   "name": "Jallianwala Bagh",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q10904104",
+   "at": [
+    74.8806,
+    31.6205
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Jallianwala Bagh",
+   "manual": true,
+   "reason": "Jallianwala Bagh: in-635's massacre",
+   "evidence": {
+    "classes": [
+     "Q1081138",
+     "Q5003624"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q10939259": {
    "name": "Xiaozhai Tiankeng",
    "kind": "region",
@@ -2632,6 +2654,27 @@
      "Q39816",
      "Q192810",
      "Q813672"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q11864": {
+   "name": "Junagadh",
+   "kind": "city",
+   "sub": "",
+   "qid": "Q11864",
+   "at": [
+    70.47,
+    21.52
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Junagadh",
+   "manual": true,
+   "reason": "Junagadh: in-692's annexation",
+   "evidence": {
+    "classes": [
+     "Q515"
     ],
     "via": "add-place"
    }
@@ -5495,6 +5538,28 @@
     "km": 0.2
    },
    "cards": 1
+  },
+  "pl:q1381516": {
+   "name": "Gandhi Smriti",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q1381516",
+   "at": [
+    77.2144,
+    28.6019
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Gandhi Smriti",
+   "manual": true,
+   "reason": "Gandhi Smriti: in-694, where Gandhi was shot",
+   "evidence": {
+    "classes": [
+     "Q3947",
+     "Q33506"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q140345": {
    "name": "Zagora",
@@ -12440,6 +12505,27 @@
     "via": "add-place"
    }
   },
+  "pl:q2238564": {
+   "name": "Mahad",
+   "kind": "town",
+   "sub": "",
+   "qid": "Q2238564",
+   "at": [
+    73.417,
+    18.083
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Mahad",
+   "manual": true,
+   "reason": "Mahad: in-654's Mahad Satyagraha",
+   "evidence": {
+    "classes": [
+     "Q486972"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q223917": {
    "name": "Boma, Democratic Republic of the Congo",
    "kind": "city",
@@ -13845,6 +13931,27 @@
     "classes": [
      "Q39816",
      "Q187971"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q2600301": {
+   "name": "Chauri Chaura",
+   "kind": "town",
+   "sub": "",
+   "qid": "Q2600301",
+   "at": [
+    83.5833,
+    26.6333
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Chauri Chaura",
+   "manual": true,
+   "reason": "Chauri Chaura: in-643's incident",
+   "evidence": {
+    "classes": [
+     "Q486972"
     ],
     "via": "add-place"
    }
@@ -19783,6 +19890,27 @@
    "evidence": {
     "classes": [
      "Q46831"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q48723573": {
+   "name": "Champaran",
+   "kind": "region",
+   "sub": "",
+   "qid": "Q48723573",
+   "at": [
+    85.1133,
+    26.3577
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Champaran",
+   "manual": true,
+   "reason": "Champaran: in-639's satyagraha",
+   "evidence": {
+    "classes": [
+     "Q82794"
     ],
     "via": "add-place"
    }
