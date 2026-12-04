@@ -14310,7 +14310,16 @@ window.GLOSSARY = {
 "Logick": "",
 "Melissus_of_Samos": "",
 "Port-Royal_Logic": "",
-"Sophism": ""
+"Sophism": "",
+"Archosaur": "",
+"Enantiornithes": "",
+"Erlikosaurus": "",
+"Hesperornithes": "",
+"Hummingbird": "",
+"Ichthyornis": "",
+"Richard_Owen": "",
+"Tyrannosauridae": "",
+"Vertebrate": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21271,7 +21280,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Isaac_Watts": "1674–1748",
 "Logick": "1724",
 "Melissus_of_Samos": "fl. 444–440 BCE",
-"Port-Royal_Logic": "1662"
+"Port-Royal_Logic": "1662",
+"Richard_Owen": "1804–1892"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -30938,7 +30948,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Department_of_Physiology_(Institute_of_Experimental_Medicine)": ["Department of Physiology"],
 "Edwin_B._Twitmyer": ["Edwin Twitmyer","Twitmyer"],
 "Irrelevant_conclusion": ["ignoratio elenchi"],
-"Melissus_of_Samos": ["Melissus"]
+"Melissus_of_Samos": ["Melissus"],
+"Archosaur": ["Archosauria","archosaurs"],
+"Enantiornithes": ["enantiornithine","enantiornithines"],
+"Erlikosaurus": ["Erlikosaurus andrewsi"],
+"Hesperornithes": ["hesperornithine","hesperornithines"],
+"Hummingbird": ["hummingbirds","Trochilidae"],
+"Ichthyornis": ["ichthyornithine","ichthyornithines"],
+"Richard_Owen": ["Sir Richard Owen"],
+"Tyrannosauridae": ["tyrannosaurid","tyrannosaurids"],
+"Vertebrate": ["vertebrates"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -45553,7 +45572,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Logick": ["philosophy","logic","fallacies","literature","england"],
 "Melissus_of_Samos": ["person","philosophy","greece","military"],
 "Port-Royal_Logic": ["philosophy","logic","fallacies","literature","france"],
-"Sophism": ["philosophy","logic","fallacies"]
+"Sophism": ["philosophy","logic","fallacies"],
+"Archosaur": ["animal","palaeontology","dinosaurs","evolution","taxonomy"],
+"Enantiornithes": ["animal","birds","palaeontology","cretaceous","evolution","dinosaurs"],
+"Erlikosaurus": ["dinosaurs","theropod","cretaceous","palaeontology","mongolia"],
+"Hesperornithes": ["animal","birds","palaeontology","cretaceous","evolution"],
+"Hummingbird": ["animal","birds","zoology","biology"],
+"Ichthyornis": ["animal","birds","palaeontology","cretaceous","evolution"],
+"Richard_Owen": ["person","science","palaeontology","dinosaurs","england"],
+"Tyrannosauridae": ["dinosaurs","theropod","cretaceous","palaeontology","animal"],
+"Vertebrate": ["animal","zoology","biology","evolution","taxonomy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
