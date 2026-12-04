@@ -32821,6 +32821,146 @@ const BOOKS = {
     ],
     minChars: 450,   // chapter X, Gandhara, is one paragraph of four legends
   },
+  "equiano-interesting-narrative": {
+    title: "The Interesting Narrative",
+    // the title page's full title, after the short one every reader knows it by
+    subtitle: "Of the Life of Olaudah Equiano, or Gustavus Vassa, the African. Written by Himself",
+    author: "Olaudah Equiano",
+    /* NO `translator`: written in English. */
+    edition: "The ninth edition, enlarged, printed for and sold by the author, London, 1794",
+    written: "1789",
+    year: 1789,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Equiano published the Narrative himself in London in 1789 and died there in 1797; the ninth edition, the last
+       of his lifetime, is of 1794. There is no copyright in it anywhere. The transcription is Wikisource's, of the
+       scan `The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African.pdf` (Index:
+       Publisher Olaudah Equiano, London, 1794, OCLC 470255901; title page "NINTH EDITION ENLARGED", "Printed for,
+       and sold by the AUTHOR"), and PROOFREAD, not validated: Progress=V, and most pages fetched carry
+       `data-page-quality="3"`, a few 4. So the rights line says "proofread", not "validated".
+       Wikisource's pages and this entry's tabs, in the printing's own order: To the Reader (the 1792 answer to the
+       newspapers, with the letters it prints), the dedication to Parliament of March 1789, chapters I–X, the
+       Miscellaneous Verses (which the printing sets between X and XI), chapters XI–XII. NOT taken: the title page,
+       the testimonials (`/To the Chairmen of the Committees…`, `/Letters and Reviews`), the list of subscribers,
+       the contents, and the plate between VII and VIII (`/Illustration`). The footnotes are Equiano's own. */
+    rights:
+      "Public domain worldwide. Olaudah Equiano published The Interesting Narrative in London in 1789 and died in " +
+      "1797. The text is the proofread Wikisource transcription of the ninth edition of 1794, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/The_Interesting_Narrative_of_the_Life_of_Olaudah_Equiano,_or_Gustavus_Vassa,_the_African",
+
+    /* THE FRONT MATTER — chapter 0. The story is read off this text (Essaka, Eboe, the kidnapping, Barbados and
+       Virginia, Pascal, Lagos under Boscawen in IV, Robert King and the forty pounds in VII, the Phipps voyage and
+       the Mosquito Shore, the Sierra Leone commission and the petition to the Queen in XII, the marriage, the
+       answer of 1792 in To the Reader); the dates outside it (the baptism of 1759, the muster roll of 1773, the
+       manumission, the Zong note of 1783, the dismissal of 1787, nine editions 1789–94, the marriage of 7 April 1792,
+       the death of 31 March 1797) are the ones card wh-742 cites to Carey, Hoare, Matiu and Westminster Abbey. */
+    about: [
+      "<b>The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African</b> is the " +
+        "autobiography of a man who was enslaved as a boy, bought his own freedom, and became one of the best-known " +
+        "Black writers and campaigners in eighteenth-century Britain. Equiano published it himself in London in " +
+        "1789, by subscription, as part of the campaign to abolish the British slave trade, and dedicated it to " +
+        "Parliament in the hope of moving its members before they debated the question. It ran to nine editions " +
+        "in his lifetime, the last of them this one of 1794, and he sold it himself on long tours of Britain and Ireland.",
+      "It opens in Africa. Equiano says he was born in 1745 in a vale called Essaka, in a remote province of the " +
+        "kingdom of Benin, and his first chapter describes the life of his people: their justice, marriages, dances, " +
+        "farming, war and religion, which he compares with the customs of the ancient Jews. At eleven he and his " +
+        "sister were kidnapped. Sold on from hand to hand inland, he reached the coast and was carried across the " +
+        "Atlantic in a slave ship, whose horrors the second chapter describes, to Barbados and then to Virginia. " +
+        "There Michael Henry Pascal, a lieutenant of the Royal Navy, bought him and renamed him Gustavus Vassa. " +
+        "With Pascal he served at sea in the Seven Years' War, at the siege of Louisbourg in 1758 and the battle " +
+        "off Lagos in 1759, was taught to write, and was baptised; and at the war's end Pascal, instead of freeing " +
+        "him, sold him to a captain bound for the West Indies.",
+      "On Montserrat he was bought by Robert King, a Quaker merchant, and worked on King's vessels among the islands " +
+        "and to Georgia and Philadelphia, trading on his own account from a start of three pence, until he could pay " +
+        "King the forty pounds sterling he had cost; the manumission, dated 10 July 1766, is printed in chapter VII. " +
+        "As a free man he sailed to the Mediterranean and Turkey, went towards the North Pole with Captain Phipps, " +
+        "and helped Dr Charles Irving set up a plantation on the Mosquito Shore of Central America. Chapter X tells of " +
+        "his conversion to evangelical Christianity, and the Miscellaneous Verses that follow it are his own poem about it.",
+      "The last chapter brings the story up to the time of writing: the expedition that took London's Black poor to " +
+        "Sierra Leone in 1787, for which the Navy appointed him commissary in November 1786 and from which he was " +
+        "dismissed after protesting at abuses by its agent (his petitions to the Treasury and to the Queen are " +
+        "printed), and, in the later editions, his marriage to Susanna Cullen at Soham in Cambridgeshire on 7 April " +
+        "1792. Equiano died in London on 31 March 1797.",
+      "His account of his African childhood has been questioned. A baptismal entry of 9 February 1759 in Westminster " +
+        "calls him a Black born in Carolina, and a muster roll of the Arctic voyage of 1773 gives South Carolina. One " +
+        "scholar has argued that these records may be right, another defends his birth in Africa, and a third judges " +
+        "that neither case has been proved. In 1792 two London newspapers claimed that he was born in the West Indies, " +
+        "and this edition opens with his answer, the address To the Reader, and the two letters it prints.",
+      "The text here is the ninth edition, <i>enlarged</i>, which Equiano printed and sold himself in London in 1794, " +
+        "in its own spelling (<i>Barbadoes</i>, <i>Martinico</i>, <i>shew'd</i>). It is given in the book's own order: " +
+        "the address To the Reader of 1792, the dedication to Parliament of March 1789, and the twelve chapters, with " +
+        "the Miscellaneous Verses where the book sets them, between chapters X and XI; so a section's number is not " +
+        "its chapter's. Each chapter opens on the book's own summary of it, in italics, and the footnotes are " +
+        "Equiano's own. The book's language about race is that of its century. Not included: the title page, the " +
+        "letters of recommendation and the reviews, the list of subscribers, the contents, and the plate after " +
+        "chapter VII.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 15 }, (_, i) => i + 1),
+    page: (n) => "The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African/" +
+      (n === 1 ? "To the Reader"
+       : n === 2 ? "To the Lord Spiritual and Temporal, and the Commons of the Parliament of Great Britain"
+       : n === 13 ? "Miscellaneous Verses"
+       : "Chapter " + (n <= 12 ? n - 2 : n - 3)),
+    /* The book prints its chapters with a numeral over an argument (kept: it is the printed text); titles are
+       transcribed, never composed. The dedication's is its printed head. */
+    titleOf: (n) => n === 1 ? "To the Reader"
+      : n === 2 ? "To the Lords Spiritual and Temporal, and the Commons of the Parliament of Great Britain"
+      : n === 13 ? "Miscellaneous Verses"
+      : "Chapter " + toRoman(n <= 12 ? n - 2 : n - 3),
+    minChars: 1500,
+    /* The printed heads, which the tab already says: To the Reader's; the half-title over chapter I with its
+       numeral; every other chapter's centred "CHAP. II."; the Verses' "MISCELLANEOUS VERSES;" (its "OR," and
+       subtitle are a reFixes row, so the subtitle reads as one line); and the "THE END." under XII. */
+    dropHeads: [/^TO THE READER$/, /^THE LIFE OF GUSTAVUS VASSA\. CHAPTER I$/, /^CHAP\. [IVXL]+\.$/,
+      /^MISCELLANEOUS VERSES;$/],
+    dropTail: [/^THE END\.$/],
+    dropBlankParas: true,
+    /* THE PRINTED PAGE READS X AND THE TRANSCRIPTION READS Y — read off the 1794 scan (Commons, the file above). */
+    fixes: [
+      ["what paper we had taked the article", "what paper we had taken the article",
+        "To the Reader, Tilloch's letter: the scan (p. v) prints “had taken”"],
+      ["weakening he force of the evidence", "weakening the force of the evidence",
+        "To the Reader, Tilloch's letter: the scan (p. vi) prints “the force”"],
+      ["Dr. J. Baker, or May Fair Chapel", "Dr. J. Baker, of May Fair Chapel",
+        "To the Reader, Baker's letter head: the scan (p. vi) prints “of”"],
+    ],
+    reFixes: [
+      /* RIGHT-ALIGNED LINES in Equiano's own two addresses — a place and date, a letter's closing, a signature — arrive
+         as blocks, i.e. blockquotes, which would read as quotations: set as plain lines. The letters he copies into
+         his chapters keep their blocks: there they ARE quotations, of documents. */
+      [/<blockquote>\n<p><i>Edinburgh, June 1792\.<\/i><\/p>\n<\/blockquote>/g, "<p><i>Edinburgh, June 1792.</i></p>",
+       "To the Reader: its right-aligned place and date"],
+      [/<blockquote>\n<p>Alex\. Tilloch\.<\/p>\n<\/blockquote>/g, "<p>Alex. Tilloch.</p>",
+       "To the Reader: Tilloch's right-aligned signature"],
+      [/<blockquote>\n<p>J\. Baker<\/p>\n<\/blockquote>/g, "<p>J. Baker</p>",
+       "To the Reader: Baker's right-aligned signature"],
+      [/<blockquote>\n<p>I am,<br>My Lords and Gentlemen,<br>Your most obedient,<br>And devoted humble servant,<br>Olaudah Equiano,<br>or<br>Gustavus Vassa\.<\/p>\n<\/blockquote>/g, "<p>I am,<br>My Lords and Gentlemen,<br>Your most obedient,<br>And devoted humble servant,<br>Olaudah Equiano,<br>or<br>Gustavus Vassa.</p>",
+       "the dedication: its right-aligned closing and signature"],
+      [/<br><blockquote>\n<p>Dear Sir,<br>Your most humble Servant,<\/p>\n<\/blockquote>/g, "<p>Dear Sir,<br>Your most humble Servant,</p>",
+       "To the Reader: Tilloch's closing, a block after a stray line break"],
+      /* The two letters' centred heads, in one block of three lines and in a block that opens on a bare run. */
+      [/<blockquote>\n<p>LETTER<\/p><p>OF<\/p><p>Alexander Tillock to John Monteith, Esq\. Glasgow\.<\/p>\n<\/blockquote>/g,
+       "<p>Letter of Alexander Tillock to John Monteith, Esq. Glasgow.</p>", "To the Reader: the head of Tilloch's letter"],
+      [/<blockquote>LETTER\nFrom the Rev\. Dr\. J\. Baker, of May Fair Chapel, London, to Mr\. Gustavus Vassa, at David Dale's Esq\. Glasgow\.<\/blockquote>/g,
+       "<p>Letter from the Rev. Dr. J. Baker, of May Fair Chapel, London, to Mr. Gustavus Vassa, at David Dale's Esq. Glasgow.</p>",
+       "To the Reader: the head of Baker's letter"],
+      /* The dedication's own head, which the tab already says, is a plain first paragraph (dropHeads takes a block). */
+      [/^<p>To the Lords Spiritual and Temporal, and the Commons of the Parliament of Great Britain\.<\/p>/g, "",
+       "the dedication: its printed head"],
+      /* The Verses' "OR," over the subtitle: one line. */
+      /* XII: the Navy order's three signatures arrive as a block whose opening tag the transclusion lost, leaving a
+         closing tag with nothing open: set them as one plain line under the address. */
+      [/\nTo Mr\. Gustavus Vassa, Commissary of Provisions, and Stores for the Black Poor to Sierra Leona\nJ\. Hinslow<br> Geo\. Marsh\.<br>W\. Palmer\.\n<\/blockquote>/g,
+       "\n<p>To Mr. Gustavus Vassa, Commissary of Provisions, and Stores for the Black Poor to Sierra Leona</p>\n<p>J. Hinslow<br>Geo. Marsh.<br>W. Palmer.</p>", "XII: the Navy order's signatures, a block with no opening tag"],
+      /* XII: the memorial to the Treasury opens on a centred head (to whom, and from whom) whose block the
+         transclusion never closes; it is closed after the head, as the Navy order's just above is. */
+      [/(?<=<i>a black man, late Commissary to the Black Poor going to<\/i> Africa\.<\/p>)\n(?=<p>HUMBLY SHEWETH,)/g, "\n</blockquote>\n",
+       "XII: the memorial's head, a block left open"],
+      [/^<blockquote>\n<p>OR,<\/p>\n<\/blockquote>\n<p>Reflections on the State/g, "<p>Or, Reflections on the State",
+       "the Verses: the subtitle under the head"],
+    ],
+  },
 };
 
 /* ---------- args ---------- */

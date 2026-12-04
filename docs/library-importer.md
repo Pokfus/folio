@@ -4128,3 +4128,23 @@ Joly's translation (chapters 1–56, all he published) is two Gutenberg plain-te
 
 Re-run after touching: `node .claude/fetch-book.js dream-of-the-red-chamber` (cached), check "56 chapters from 2 files",
 "373 wrapped line(s) joined", "648 of 648 declared names", no warning, and "2 of 2 emendation(s) fired".
+
+## The Interesting Narrative — a proofread scan-backed transclusion, three addresses and the Verses in place (Dec 2026, Equiano, ninth edition 1794)
+
+Wikisource's `The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African` transcludes one PDF
+of the ninth edition ("NINTH EDITION ENLARGED", London, printed for the author, 1794), one subpage per chapter, so the entry
+needs no layout. It is PROOFREAD, not validated (Index Progress=V; most pages quality 3), and the rights line says so. The
+fifteen tabs follow the printing: To the Reader (1792, with the two letters it prints), the dedication to Parliament (the
+wiki's page name says "Lord", the head "Lords"), chapters I–X, the Miscellaneous Verses, chapters XI–XII. What it needed:
+- **dropHeads** for the centred "CHAP. II." heads and the half-title over chapter I; the dedication's head is a plain first
+  paragraph, so a `reFixes` row takes it. "THE END." goes by `dropTail`.
+- **Right-aligned lines** in Equiano's own two addresses (place and date, closings, signatures) are unwrapped; the letters
+  and petitions he copies into his chapters keep their blocks, being quotations of documents.
+- **Two blocks the transclusion leaves unbalanced in XII**: the Navy order's signatures (a close with no opening) and the
+  Treasury memorial's head (an opening never closed). book-audit's "unbalanced tags" gate found both.
+- **The scan answers the slips in To the Reader**: three were transcription (`fixes`); four are letters the scanned copy
+  itself lost at the page edge, which are in `book-emend.json` with the other 35 typing slips. The printing's own spellings
+  (*cloathing*, *cruize*, *foretel*, *extacy*) are left.
+
+Re-run after touching: `node .claude/fetch-book.js equiano-interesting-narrative --force` (15 fetches), check every refix
+applied, "39 of 39 emendation(s) fired", 15 sections and 42 notes.
