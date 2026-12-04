@@ -443,30 +443,6 @@
     "via": "add-place"
    }
   },
-  "pl:q10288": {
-   "name": "Parthenon",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q10288",
-   "at": [
-    23.7266,
-    37.9715
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Parthenon",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q96352513",
-     "Q93342462",
-     "Q267596"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q1029322": {
    "name": "Denisova Cave",
    "kind": "site",
@@ -545,54 +521,6 @@
     "via": "add-place"
    }
   },
-  "pl:q1046818": {
-   "name": "Chengde Mountain Resort",
-   "kind": "site",
-   "sub": "",
-   "qid": "Q1046818",
-   "at": [
-    117.9375,
-    40.9875
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Chengde Mountain Resort",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q6838244",
-     "Q47692"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1,
-   "kindWas": "region"
-  },
-  "pl:q1047061": {
-   "name": "Giant Wild Goose Pagoda",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q1047061",
-   "at": [
-    108.9593,
-    34.2198
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Giant Wild Goose Pagoda",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q6838244",
-     "Q797765",
-     "Q199451"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q1047144": {
    "name": "Echizen Province",
    "kind": "region",
@@ -613,56 +541,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q1048381": {
-   "name": "Shanhai Pass",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q1048381",
-   "at": [
-    119.7536,
-    40.0092
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Shanhai Pass",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q10300916",
-     "Q6838244",
-     "Q82117",
-     "Q23413"
-    ],
-    "via": "title",
-    "km": 0.1
-   },
-   "cards": 1
-  },
-  "pl:q1049836": {
-   "name": "Castra Praetoria",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1049836",
-   "at": [
-    12.5079,
-    41.9088
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Castra Praetoria",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q14752696",
-     "Q839954",
-     "Q131263",
-     "Q88205"
-    ],
-    "via": "title",
-    "km": 0.4
-   },
-   "cards": 3
   },
   "pl:q105076326": {
    "name": "Saigon",
@@ -897,31 +775,6 @@
     "via": "add-place"
    }
   },
-  "pl:q1060121": {
-   "name": "Marco Polo Bridge",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q1060121",
-   "at": [
-    116.2129,
-    39.849
-   ],
-   "within": "",
-   "aliases": [
-    "Lugou Bridge"
-   ],
-   "wiki": "Marco Polo Bridge",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q537127",
-     "Q18449828"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q1063649": {
    "name": "Elis",
    "kind": "region",
@@ -1009,29 +862,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q1071570": {
-   "name": "Basilica of Sant'Ambrogio",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q1071570",
-   "at": [
-    9.1758,
-    45.4625
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Basilica of Sant'Ambrogio",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q1497375",
-     "Q120560"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q107557833": {
    "name": "Sinope",
@@ -1314,28 +1144,6 @@
    },
    "cards": 1
   },
-  "pl:q1114895": {
-   "name": "Comitium",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1114895",
-   "at": [
-    12.485,
-    41.8928
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Comitium",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q111565756": {
    "name": "Cenchreae",
    "kind": "site",
@@ -1415,32 +1223,6 @@
      "how": "toponym"
     }
    ]
-  },
-  "pl:q1123019": {
-   "name": "Temple of Olympian Zeus, Athens",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1123019",
-   "at": [
-    23.7331,
-    37.9694
-   ],
-   "within": "",
-   "aliases": [
-    "Olympieion"
-   ],
-   "wiki": "Temple of Olympian Zeus, Athens",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q109607",
-     "Q267596",
-     "Q839954"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q1123749": {
    "name": "Coele-Syria",
@@ -1529,34 +1311,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q1127325": {
-   "name": "Ponte Milvio",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1127325",
-   "at": [
-    12.4669,
-    41.9356
-   ],
-   "within": "",
-   "aliases": [
-    "Milvian Bridge"
-   ],
-   "wiki": "Ponte Milvio",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q537127",
-     "Q1223230",
-     "Q3397526",
-     "Q14276458",
-     "Q14752696"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q1127771": {
    "name": "Mount Ida (Turkey)",
@@ -1982,29 +1736,6 @@
     }
    ]
   },
-  "pl:q1144514": {
-   "name": "Curia Julia",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1144514",
-   "at": [
-    12.4854,
-    41.8929
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Curia Julia",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q5194727",
-     "Q839954"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 3
-  },
   "pl:q1145180": {
    "name": "Canopus, Egypt",
    "kind": "site",
@@ -2262,31 +1993,6 @@
     ],
     "via": "title",
     "km": 1.3
-   },
-   "cards": 1
-  },
-  "pl:q1158530": {
-   "name": "Daming Palace",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1158530",
-   "at": [
-    108.9594,
-    34.2914
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Daming Palace",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q6838244",
-     "Q839954",
-     "Q33506",
-     "Q16560"
-    ],
-    "via": "title",
-    "km": 0
    },
    "cards": 1
   },
@@ -3244,32 +2950,6 @@
    },
    "cards": 1
   },
-  "pl:q1232473": {
-   "name": "Ludus Magnus",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1232473",
-   "at": [
-    12.495,
-    41.89
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Ludus Magnus",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q14752696",
-     "Q7362268",
-     "Q6699052",
-     "Q839954",
-     "Q641226"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q1234240": {
    "name": "Lake Copais",
    "kind": "lake",
@@ -3379,30 +3059,6 @@
     ],
     "via": "title",
     "km": 0.2
-   },
-   "cards": 1
-  },
-  "pl:q1236860": {
-   "name": "Temple of Apollo Palatinus",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1236860",
-   "at": [
-    12.4858,
-    41.8889
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Temple of Apollo Palatinus",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q14752696",
-     "Q867143",
-     "Q109607"
-    ],
-    "via": "title",
-    "km": 0
    },
    "cards": 1
   },
@@ -3535,29 +3191,6 @@
     "via": "add-place"
    }
   },
-  "pl:q12506": {
-   "name": "Hagia Sophia",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q12506",
-   "at": [
-    28.98,
-    41.0083
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Hagia Sophia",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q33506",
-     "Q32815"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q125309": {
    "name": "Lake Chad",
    "kind": "lake",
@@ -3580,30 +3213,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q1254826": {
-   "name": "Cape Coast Castle",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q1254826",
-   "at": [
-    -1.2412,
-    5.1036
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Cape Coast Castle",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q3289824",
-     "Q1393765",
-     "Q23413"
-    ],
-    "via": "title",
-    "km": 0.1
-   },
-   "cards": 1
   },
   "pl:q1256": {
    "name": "Liguria",
@@ -3647,50 +3256,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q1262524": {
-   "name": "Treasury of Atreus",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1262524",
-   "at": [
-    22.7536,
-    37.7268
-   ],
-   "within": "pl:q132564",
-   "aliases": [],
-   "wiki": "Treasury of Atreus",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q261201"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q1264618": {
-   "name": "White Horse Temple",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q1264618",
-   "at": [
-    112.5997,
-    34.7239
-   ],
-   "within": "city:1159147063",
-   "aliases": [],
-   "wiki": "White Horse Temple",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q5393308"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q1268859": {
    "name": "Eion",
@@ -3873,52 +3438,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q1277545": {
-   "name": "Novgorod Detinets",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q1277545",
-   "at": [
-    31.2757,
-    58.5215
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Novgorod Detinets",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q2319498",
-     "Q263274"
-    ],
-    "via": "title",
-    "km": 0.1
-   },
-   "cards": 1
-  },
-  "pl:q1278166": {
-   "name": "Pyramid of Teti",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1278166",
-   "at": [
-    31.2216,
-    29.8753
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Pyramid of Teti",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q4363262",
-     "Q175582"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q1280": {
    "name": "Umbria",
@@ -4182,29 +3701,6 @@
    },
    "cards": 1
   },
-  "pl:q131013": {
-   "name": "Acropolis of Athens",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q131013",
-   "at": [
-    23.7261,
-    37.9717
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Acropolis of Athens",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q93342462",
-     "Q131668"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q1310950": {
    "name": "Panionium",
    "kind": "site",
@@ -4362,30 +3858,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q131820": {
-   "name": "Pyramid of Sahure",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q131820",
-   "at": [
-    31.2033,
-    29.8978
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Pyramid of Sahure",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q4363262",
-     "Q839954",
-     "Q175582"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q1322486": {
    "name": "Sibudu Cave",
@@ -4623,28 +4095,6 @@
     "via": "add-place"
    }
   },
-  "pl:q1338856": {
-   "name": "National Diet Building",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q1338856",
-   "at": [
-    139.7448,
-    35.6757
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "National Diet Building",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q7138926"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q13396": {
    "name": "Rieti",
    "kind": "town",
@@ -4806,29 +4256,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q13444093": {
-   "name": "Meidum Pyramid",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q13444093",
-   "at": [
-    31.1569,
-    29.3883
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Meidum Pyramid",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q1456099",
-     "Q175582"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q134927": {
    "name": "Mount Emei",
@@ -5024,31 +4451,6 @@
     ],
     "via": "label",
     "km": 3.7
-   },
-   "cards": 1
-  },
-  "pl:q135318": {
-   "name": "Buried Pyramid",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q135318",
-   "at": [
-    31.213,
-    29.8664
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Buried Pyramid",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q136706915",
-     "Q1570262",
-     "Q1456099",
-     "Q175582"
-    ],
-    "via": "title",
-    "km": 0
    },
    "cards": 1
   },
@@ -5308,28 +4710,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q13643095": {
-   "name": "Legislative Council Complex",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q13643095",
-   "at": [
-    114.1656,
-    22.2808
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Legislative Council Complex",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q30124446"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q13659137": {
    "name": "Zhoukoudian",
@@ -5809,28 +5189,6 @@
     "via": "add-place"
    }
   },
-  "pl:q1450403": {
-   "name": "Lion Gate",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q1450403",
-   "at": [
-    22.7564,
-    37.7308
-   ],
-   "within": "pl:q132564",
-   "aliases": [],
-   "wiki": "Lion Gate",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q82117"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q145694": {
    "name": "Italian Peninsula",
    "kind": "region",
@@ -5972,54 +5330,6 @@
    },
    "cards": 1
   },
-  "pl:q1466700": {
-   "name": "Pons Sublicius",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1466700",
-   "at": [
-    12.4797,
-    41.888
-   ],
-   "within": "city:1159151593",
-   "aliases": [],
-   "wiki": "Pons Sublicius",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q19860854",
-     "Q1223230",
-     "Q1055465"
-    ],
-    "via": "title",
-    "km": 0.5
-   },
-   "cards": 1
-  },
-  "pl:q14767": {
-   "name": "Central, Hong Kong",
-   "kind": "town",
-   "sub": "",
-   "qid": "Q14767",
-   "at": [
-    114.1581,
-    22.2819
-   ],
-   "within": "",
-   "aliases": [
-    "Central"
-   ],
-   "wiki": "Central, Hong Kong",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q738570"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q1476862": {
    "name": "Sterkfontein",
    "kind": "site",
@@ -6066,29 +5376,6 @@
     "km": 0
    },
    "cards": 1
-  },
-  "pl:q1478801": {
-   "name": "Pyramid of Unas",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1478801",
-   "at": [
-    31.2147,
-    29.8683
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Pyramid of Unas",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q4363262",
-     "Q175582"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 2
   },
   "pl:q1479250": {
    "name": "Wadi Hammamat",
@@ -6275,30 +5562,6 @@
     "via": "add-place"
    }
   },
-  "pl:q151545": {
-   "name": "Wartburg",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q151545",
-   "at": [
-    10.3064,
-    50.9661
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Wartburg",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q41176",
-     "Q33506",
-     "Q23413"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q1518125": {
    "name": "Qubbet el-Hawa",
    "kind": "mountain",
@@ -6344,50 +5607,6 @@
     "via": "add-place"
    }
   },
-  "pl:q1527638": {
-   "name": "Gisr el-Mudir",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1527638",
-   "at": [
-    31.2063,
-    29.8665
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Gisr el-Mudir",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954"
-    ],
-    "via": "title",
-    "km": 1.1
-   },
-   "cards": 1
-  },
-  "pl:q153376": {
-   "name": "Second Battle of El Alamein",
-   "kind": "site",
-   "sub": "battle",
-   "qid": "Q153376",
-   "at": [
-    28.9431,
-    30.8414
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Second Battle of El Alamein",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q178561"
-    ],
-    "via": "title",
-    "km": 1.1
-   },
-   "cards": 1
-  },
   "pl:q1535226": {
    "name": "Nabta Playa",
    "kind": "site",
@@ -6404,29 +5623,6 @@
    "evidence": {
     "classes": [
      "Q839954"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q1536118": {
-   "name": "Pyramid of Pepi I",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1536118",
-   "at": [
-    31.2189,
-    29.8544
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Pyramid of Pepi I",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q4363262",
-     "Q175582"
     ],
     "via": "title",
     "km": 0
@@ -6473,51 +5669,6 @@
     ],
     "via": "title",
     "km": 0.5
-   },
-   "cards": 1
-  },
-  "pl:q1540716": {
-   "name": "Tomb of the Scipios",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1540716",
-   "at": [
-    12.5008,
-    41.8761
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Tomb of the Scipios",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954",
-     "Q173387"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q154182": {
-   "name": "Battle of Berlin",
-   "kind": "site",
-   "sub": "battle",
-   "qid": "Q154182",
-   "at": [
-    13.3761,
-    52.5186
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Battle of Berlin",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q178561"
-    ],
-    "via": "title",
-    "km": 2
    },
    "cards": 1
   },
@@ -6675,29 +5826,6 @@
     "via": "add-place"
    }
   },
-  "pl:q156053": {
-   "name": "Srebrenica",
-   "kind": "town",
-   "sub": "",
-   "qid": "Q156053",
-   "at": [
-    19.3,
-    44.1
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Srebrenica",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q16085106",
-     "Q3957"
-    ],
-    "via": "title",
-    "km": 0.5
-   },
-   "cards": 1
-  },
   "pl:q156654": {
    "name": "Polish Corridor",
    "kind": "region",
@@ -6853,32 +5981,6 @@
     ],
     "via": "title",
     "km": 1.2
-   },
-   "cards": 1
-  },
-  "pl:q159260": {
-   "name": "Santa Clara, California",
-   "kind": "city",
-   "sub": "",
-   "qid": "Q159260",
-   "at": [
-    -121.9667,
-    37.35
-   ],
-   "within": "",
-   "aliases": [
-    "Santa Clara"
-   ],
-   "wiki": "Santa Clara, California",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q1093829",
-     "Q1549591",
-     "Q13218391"
-    ],
-    "via": "label",
-    "km": 0.5
    },
    "cards": 1
   },
@@ -7095,29 +6197,6 @@
     "via": "add-place"
    }
   },
-  "pl:q1609149": {
-   "name": "Pyramid of Neferirkare",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1609149",
-   "at": [
-    31.2024,
-    29.895
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Pyramid of Neferirkare",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q1456099",
-     "Q175582"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q1611219": {
    "name": "Munichia",
    "kind": "hill",
@@ -7142,31 +6221,6 @@
    },
    "cards": 1,
    "kindWas3c": "mountain"
-  },
-  "pl:q1615560": {
-   "name": "Caesarea (modern town)",
-   "kind": "city",
-   "sub": "",
-   "qid": "Q1615560",
-   "at": [
-    34.9,
-    32.5
-   ],
-   "within": "",
-   "aliases": [
-    "Caesarea"
-   ],
-   "wiki": "Caesarea (modern town)",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q515",
-     "Q486972"
-    ],
-    "via": "label",
-    "km": 0.8
-   },
-   "cards": 1
   },
   "pl:q1615667": {
    "name": "Trubizh",
@@ -7262,50 +6316,6 @@
     "via": "add-place"
    }
   },
-  "pl:q163108": {
-   "name": "Saint-Malo",
-   "kind": "town",
-   "sub": "",
-   "qid": "Q163108",
-   "at": [
-    -2.0261,
-    48.6494
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Saint-Malo",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q484170"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q1632777": {
-   "name": "Porta Capena",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q1632777",
-   "at": [
-    12.4905,
-    41.8839
-   ],
-   "within": "city:1159151593",
-   "aliases": [],
-   "wiki": "Porta Capena",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q82117"
-    ],
-    "via": "title",
-    "km": 0.2
-   },
-   "cards": 1
-  },
   "pl:q163329": {
    "name": "Canaan",
    "kind": "region",
@@ -7349,29 +6359,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q164055": {
-   "name": "Tiananmen Square",
-   "kind": "site",
-   "sub": "",
-   "qid": "Q164055",
-   "at": [
-    116.3914,
-    39.9046
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Tiananmen Square",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q174782"
-    ],
-    "via": "title",
-    "km": 0.1
-   },
-   "cards": 1,
-   "kindWas": "region"
   },
   "pl:q1643807": {
    "name": "Psychro Cave",
@@ -7508,54 +6495,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q166919": {
-   "name": "Thessaly",
-   "kind": "region",
-   "sub": "",
-   "qid": "Q166919",
-   "at": [
-    22.2,
-    39.6
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Thessaly",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q1620908",
-     "Q1048163",
-     "Q82794"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q1669492": {
-   "name": "Prince Edward station",
-   "kind": "site",
-   "sub": "",
-   "qid": "Q1669492",
-   "at": [
-    114.1683,
-    22.3245
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Prince Edward station",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q22808403",
-     "Q928830"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1,
-   "kindWas": "region"
   },
   "pl:q167551": {
    "name": "Gitega",
@@ -8363,29 +7302,6 @@
    },
    "cards": 1
   },
-  "pl:q1751693": {
-   "name": "Pyramid of Nyuserre",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1751693",
-   "at": [
-    31.2036,
-    29.8957
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Pyramid of Nyuserre",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q4363262",
-     "Q175582"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q1753659": {
    "name": "Oster (river)",
    "kind": "river",
@@ -8408,29 +7324,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q1754028": {
-   "name": "Siphnian Treasury",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1754028",
-   "at": [
-    22.5015,
-    38.4816
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Siphnian Treasury",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q19860854",
-     "Q1239455"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q1756937": {
    "name": "Sydney Cove",
@@ -8688,33 +7581,6 @@
    },
    "cards": 1
   },
-  "pl:q180212": {
-   "name": "Roman Forum",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q180212",
-   "at": [
-    12.4852,
-    41.8922
-   ],
-   "within": "city:1159151593",
-   "aliases": [],
-   "wiki": "Roman Forum",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q133444874",
-     "Q1200957",
-     "Q1062780",
-     "Q839954",
-     "Q684740",
-     "Q174782"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 35
-  },
   "pl:q180773": {
    "name": "Susa",
    "kind": "site",
@@ -8851,28 +7717,6 @@
     "via": "add-place"
    }
   },
-  "pl:q1819712": {
-   "name": "Telesterion",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q1819712",
-   "at": [
-    23.5386,
-    38.0408
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Telesterion",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q41176"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q18205494": {
    "name": "Betthorus",
    "kind": "site",
@@ -9008,28 +7852,6 @@
     "km": 53.1
    },
    "cards": 0
-  },
-  "pl:q183033": {
-   "name": "Diaoyutai State Guesthouse",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q183033",
-   "at": [
-    116.3279,
-    39.9169
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Diaoyutai State Guesthouse",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q9679135"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q183360": {
    "name": "Lake Toba",
@@ -9969,29 +8791,6 @@
    },
    "cards": 2
   },
-  "pl:q192784": {
-   "name": "Trajan's Column",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q192784",
-   "at": [
-    12.4842,
-    41.8958
-   ],
-   "within": "city:1159151593",
-   "aliases": [],
-   "wiki": "Trajan's Column",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q1930585",
-     "Q839954"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q19283711": {
    "name": "Akadimia, Athens",
    "kind": "town",
@@ -10084,34 +8883,6 @@
    },
    "cards": 1,
    "kindWas": "site/site"
-  },
-  "pl:q193163": {
-   "name": "Temple Mount",
-   "kind": "hill",
-   "sub": "",
-   "qid": "Q193163",
-   "at": [
-    35.2356,
-    31.7778
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Temple Mount",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q5156823",
-     "Q1595289",
-     "Q123705",
-     "Q54050",
-     "Q32815"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 2,
-   "kindWas": "site/building",
-   "kindWas3c": "mountain"
   },
   "pl:q193342": {
    "name": "Rostov Veliky",
@@ -11154,52 +9925,6 @@
    },
    "cards": 1
   },
-  "pl:q2038907": {
-   "name": "Battle of Wuhan",
-   "kind": "site",
-   "sub": "battle",
-   "qid": "Q2038907",
-   "at": [
-    114.267,
-    30.5667
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Battle of Wuhan",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q178561"
-    ],
-    "via": "title",
-    "km": 4.3
-   },
-   "cards": 1
-  },
-  "pl:q20445370": {
-   "name": "1 World Trade Center (1970–2001)",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q20445370",
-   "at": [
-    -74.0132,
-    40.7121
-   ],
-   "within": "",
-   "aliases": [
-    "World Trade Center"
-   ],
-   "wiki": "1 World Trade Center (1970–2001)",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q11303"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q2046019": {
    "name": "Padre Island",
    "kind": "island",
@@ -11221,56 +9946,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q2047396": {
-   "name": "Palace of Nestor",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q2047396",
-   "at": [
-    21.695,
-    37.0272
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Palace of Nestor",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954",
-     "Q16560"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 2
-  },
-  "pl:q205666": {
-   "name": "Hampton Court Palace",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q205666",
-   "at": [
-    -0.3375,
-    51.4034
-   ],
-   "within": "",
-   "aliases": [
-    "Hampton Court"
-   ],
-   "wiki": "Hampton Court Palace",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q16560",
-     "Q24354",
-     "Q2087181",
-     "Q115154402"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q207118": {
    "name": "Roman Syria",
@@ -11357,29 +10032,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q207808": {
-   "name": "Circus Maximus",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q207808",
-   "at": [
-    12.4857,
-    41.8859
-   ],
-   "within": "city:1159151593",
-   "aliases": [],
-   "wiki": "Circus Maximus",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954",
-     "Q477396"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 3
   },
   "pl:q207896": {
    "name": "Quirinal Hill",
@@ -11833,32 +10485,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q211295": {
-   "name": "Trajan's Forum",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q211295",
-   "at": [
-    12.4859,
-    41.8954
-   ],
-   "within": "city:1159151593",
-   "aliases": [
-    "Forum of Trajan"
-   ],
-   "wiki": "Trajan's Forum",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q174782",
-     "Q1062780",
-     "Q21752084"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q2121357": {
    "name": "Qafzeh Cave",
@@ -12832,29 +11458,6 @@
     "via": "add-place"
    }
   },
-  "pl:q23069794": {
-   "name": "Menelaion",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q23069794",
-   "at": [
-    22.4535,
-    37.0658
-   ],
-   "within": "pl:q5690",
-   "aliases": [],
-   "wiki": "Menelaion",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q1356770",
-     "Q839954"
-    ],
-    "via": "title",
-    "km": 0.1
-   },
-   "cards": 1
-  },
   "pl:q2307647": {
    "name": "Palace of Facets",
    "kind": "site",
@@ -13380,52 +11983,6 @@
     ],
     "via": "title",
     "km": 19.7
-   },
-   "cards": 1
-  },
-  "pl:q242711": {
-   "name": "Kyiv Pechersk Lavra",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q242711",
-   "at": [
-    30.5583,
-    50.4341
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Kyiv Pechersk Lavra",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q11784935"
-    ],
-    "via": "title",
-    "km": 0.1
-   },
-   "cards": 1
-  },
-  "pl:q242741": {
-   "name": "Erechtheion",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q242741",
-   "at": [
-    23.7265,
-    37.9721
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Erechtheion",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954",
-     "Q267596",
-     "Q109607"
-    ],
-    "via": "title",
-    "km": 0
    },
    "cards": 1
   },
@@ -14068,28 +12625,6 @@
    },
    "cards": 2
   },
-  "pl:q2624443": {
-   "name": "Jiming Temple",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q2624443",
-   "at": [
-    118.79,
-    32.0631
-   ],
-   "within": "city:1159151385",
-   "aliases": [],
-   "wiki": "Jiming Temple",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q5393308"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q2625955": {
    "name": "Pallene (Chalcidice)",
    "kind": "region",
@@ -14251,33 +12786,6 @@
     "via": "add-place"
    }
   },
-  "pl:q2663651": {
-   "name": "Peking Legation Quarter",
-   "kind": "site",
-   "sub": "",
-   "qid": "Q2663651",
-   "at": [
-    116.4017,
-    39.9031
-   ],
-   "within": "",
-   "aliases": [
-    "Beijing Legation Quarter"
-   ],
-   "wiki": "Peking Legation Quarter",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q34442",
-     "Q1065367",
-     "Q1376651"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1,
-   "kindWas": "region"
-  },
   "pl:q2666855": {
    "name": "Mammoth Cave",
    "kind": "site",
@@ -14394,29 +12902,6 @@
    },
    "cards": 1
   },
-  "pl:q2704249": {
-   "name": "Odeon of Pericles",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q2704249",
-   "at": [
-    23.7286,
-    37.9706
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Odeon of Pericles",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q1143046",
-     "Q839954"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q27102003": {
    "name": "Utica",
    "kind": "site",
@@ -14471,32 +12956,6 @@
     "via": "add-place"
    }
   },
-  "pl:q271928": {
-   "name": "Palazzo Vecchio",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q271928",
-   "at": [
-    11.2561,
-    43.7694
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Palazzo Vecchio",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q25550691",
-     "Q7328910",
-     "Q2651004",
-     "Q207694",
-     "Q33506"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q27275": {
    "name": "Central Asia",
    "kind": "region",
@@ -14518,32 +12977,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q272777": {
-   "name": "Hadrian's Villa",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q272777",
-   "at": [
-    12.7753,
-    41.9419
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Hadrian's Villa",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q124830411",
-     "Q3867560",
-     "Q3363945",
-     "Q918230",
-     "Q839954"
-    ],
-    "via": "title",
-    "km": 0.5
-   },
-   "cards": 1
   },
   "pl:q2727884": {
    "name": "Carthago Nova",
@@ -14874,29 +13307,6 @@
     "via": "add-place"
    }
   },
-  "pl:q281330": {
-   "name": "Servian Wall",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q281330",
-   "at": [
-    12.5017,
-    41.9017
-   ],
-   "within": "city:1159151593",
-   "aliases": [],
-   "wiki": "Servian Wall",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954",
-     "Q57346"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q28162746": {
    "name": "Bir Kiseiba",
    "kind": "site",
@@ -14940,29 +13350,6 @@
     ],
     "via": "label",
     "km": 0.2
-   },
-   "cards": 1
-  },
-  "pl:q283650": {
-   "name": "Forum Boarium",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q283650",
-   "at": [
-    12.4811,
-    41.8889
-   ],
-   "within": "city:1159151593",
-   "aliases": [],
-   "wiki": "Forum Boarium",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q3748441",
-     "Q174782"
-    ],
-    "via": "title",
-    "km": 0
    },
    "cards": 1
   },
@@ -15302,30 +13689,6 @@
    },
    "cards": 1
   },
-  "pl:q2943": {
-   "name": "Sistine Chapel",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q2943",
-   "at": [
-    12.4544,
-    41.903
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Sistine Chapel",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q2065736",
-     "Q1088552",
-     "Q108325"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q2973204": {
    "name": "Perachora",
    "kind": "town",
@@ -15401,30 +13764,6 @@
     }
    ]
   },
-  "pl:q3007659": {
-   "name": "Curia of Pompey",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q3007659",
-   "at": [
-    12.475,
-    41.8953
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Curia of Pompey",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q5194727",
-     "Q839954",
-     "Q594648"
-    ],
-    "via": "title",
-    "km": 0.2
-   },
-   "cards": 1
-  },
   "pl:q3028848": {
    "name": "Standing Rock Sioux Reservation",
    "kind": "region",
@@ -15491,29 +13830,6 @@
     ],
     "via": "label",
     "km": 5
-   },
-   "cards": 1
-  },
-  "pl:q3038318": {
-   "name": "Down House",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q3038318",
-   "at": [
-    0.0533,
-    51.3314
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Down House",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q16735822",
-     "Q2087181"
-    ],
-    "via": "title",
-    "km": 0
    },
    "cards": 1
   },
@@ -16290,30 +14606,6 @@
    },
    "cards": 1
   },
-  "pl:q3270129": {
-   "name": "Admiralty, Hong Kong",
-   "kind": "region",
-   "sub": "",
-   "qid": "Q3270129",
-   "at": [
-    114.1655,
-    22.2796
-   ],
-   "within": "",
-   "aliases": [
-    "Admiralty"
-   ],
-   "wiki": "Admiralty, Hong Kong",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q2221906"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q3273113": {
    "name": "Capitol Hill, Saipan",
    "kind": "town",
@@ -16427,30 +14719,6 @@
    },
    "cards": 1
   },
-  "pl:q3316008": {
-   "name": "Woolsthorpe Manor",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q3316008",
-   "at": [
-    -0.6306,
-    52.8092
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Woolsthorpe Manor",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q2087181",
-     "Q1343246",
-     "Q879050"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q331603": {
    "name": "Bhimbetka rock shelters",
    "kind": "site",
@@ -16514,31 +14782,6 @@
      "Q15661340",
      "Q5999924",
      "Q839954"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q333906": {
-   "name": "Capitoline Museums",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q333906",
-   "at": [
-    12.4828,
-    41.8931
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Capitoline Museums",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q124830213",
-     "Q3329412",
-     "Q207694",
-     "Q33506"
     ],
     "via": "title",
     "km": 0
@@ -16733,30 +14976,6 @@
    },
    "cards": 1
   },
-  "pl:q337875": {
-   "name": "Pyongyang Assembly Hall",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q337875",
-   "at": [
-    125.7494,
-    39.0285
-   ],
-   "within": "",
-   "aliases": [
-    "Mansudae Assembly Hall"
-   ],
-   "wiki": "Pyongyang Assembly Hall",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q7138926"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q3388829": {
    "name": "State Street (Boston)",
    "kind": "site",
@@ -16821,29 +15040,6 @@
     ],
     "via": "title",
     "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q33959": {
-   "name": "Nice",
-   "kind": "city",
-   "sub": "",
-   "qid": "Q33959",
-   "at": [
-    7.2683,
-    43.7019
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Nice",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q1549591",
-     "Q484170"
-    ],
-    "via": "title",
-    "km": 0.2
    },
    "cards": 1
   },
@@ -17385,29 +15581,6 @@
     "via": "add-place"
    }
   },
-  "pl:q3613336": {
-   "name": "Giza Plateau",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q3613336",
-   "at": [
-    31.1328,
-    29.9761
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Giza Plateau",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q193071",
-     "Q839954"
-    ],
-    "via": "around",
-    "km": 0.5
-   },
-   "cards": 1
-  },
   "pl:q3645134": {
    "name": "Brixellum",
    "kind": "site",
@@ -17840,53 +16013,6 @@
    },
    "cards": 1
   },
-  "pl:q380530": {
-   "name": "Temple of Castor and Pollux",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q380530",
-   "at": [
-    12.4856,
-    41.8917
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Temple of Castor and Pollux",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q867143",
-     "Q109607"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q38060": {
-   "name": "Gaul",
-   "kind": "region",
-   "sub": "",
-   "qid": "Q38060",
-   "at": [
-    2.9,
-    46.5
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Gaul",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q28171280",
-     "Q19953632",
-     "Q1620908"
-    ],
-    "via": "title",
-    "km": 98.7
-   },
-   "cards": 1
-  },
   "pl:q3815801": {
    "name": "Klasies River Caves",
    "kind": "site",
@@ -18027,29 +16153,6 @@
     ],
     "via": "label",
     "km": 0.1
-   },
-   "cards": 1
-  },
-  "pl:q384813": {
-   "name": "Temple of Athena Nike",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q384813",
-   "at": [
-    23.7249,
-    37.9715
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Temple of Athena Nike",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954",
-     "Q267596"
-    ],
-    "via": "title",
-    "km": 0
    },
    "cards": 1
   },
@@ -18981,31 +17084,6 @@
    },
    "cards": 4
   },
-  "pl:q43473": {
-   "name": "Angkor Wat",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q43473",
-   "at": [
-    103.8667,
-    13.4125
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Angkor Wat",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q58621988",
-     "Q5393308",
-     "Q842402",
-     "Q839954"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q43512": {
    "name": "K2",
    "kind": "mountain",
@@ -19069,30 +17147,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q4390891": {
-   "name": "Du Fu Thatched Cottage",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q4390891",
-   "at": [
-    104.0263,
-    30.6622
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Du Fu Thatched Cottage",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q10300916",
-     "Q33506"
-    ],
-    "via": "title",
-    "km": 0.1
-   },
-   "cards": 1,
-   "kindWas": "region"
   },
   "pl:q4406882": {
    "name": "Samosdelka",
@@ -19739,29 +17793,6 @@
    },
    "cards": 1
   },
-  "pl:q478642": {
-   "name": "Trajan's Market",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q478642",
-   "at": [
-    12.4862,
-    41.8956
-   ],
-   "within": "city:1159151593",
-   "aliases": [],
-   "wiki": "Trajan's Market",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954",
-     "Q109607"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q481514": {
    "name": "Marsala",
    "kind": "town",
@@ -19984,30 +18015,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q488748": {
-   "name": "National Assembly Building (South Korea)",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q488748",
-   "at": [
-    126.9141,
-    37.532
-   ],
-   "within": "",
-   "aliases": [
-    "National Assembly Building"
-   ],
-   "wiki": "National Assembly Building (South Korea)",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q7138926"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 2
   },
   "pl:q489139": {
    "name": "Geum River",
@@ -20333,28 +18340,6 @@
    },
    "cards": 1
   },
-  "pl:q498979": {
-   "name": "Panama Canal Zone",
-   "kind": "region",
-   "sub": "",
-   "qid": "Q498979",
-   "at": [
-    -79.7202,
-    9.1177
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Panama Canal Zone",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q783733"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q501661": {
    "name": "Schleswig, Schleswig-Holstein",
    "kind": "city",
@@ -20446,31 +18431,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q5086": {
-   "name": "Berlin Wall",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q5086",
-   "at": [
-    13.4411,
-    52.5044
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Berlin Wall",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q27627826",
-     "Q19860854",
-     "Q2973801",
-     "Q1784293"
-    ],
-    "via": "title",
-    "km": 3
-   },
-   "cards": 1
   },
   "pl:q508815": {
    "name": "Carnuntum",
@@ -20741,29 +18701,6 @@
     "via": "add-place"
    }
   },
-  "pl:q522862": {
-   "name": "Karnak",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q522862",
-   "at": [
-    32.6583,
-    25.7183
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Karnak",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954",
-     "Q44539"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 2
-  },
   "pl:q52327": {
    "name": "Policoro",
    "kind": "town",
@@ -20859,31 +18796,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q529806": {
-   "name": "Flavian Palace",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q529806",
-   "at": [
-    12.4869,
-    41.8885
-   ],
-   "within": "city:1159151593",
-   "aliases": [],
-   "wiki": "Flavian Palace",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q136351774",
-     "Q14752696",
-     "Q839954",
-     "Q782970"
-    ],
-    "via": "title",
-    "km": 0.3
-   },
-   "cards": 2
   },
   "pl:q5306985": {
    "name": "Dreros",
@@ -21001,29 +18913,6 @@
     "via": "add-place"
    }
   },
-  "pl:q536924": {
-   "name": "Cyrrhus",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q536924",
-   "at": [
-    36.9592,
-    36.7442
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Cyrrhus",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954",
-     "Q162875"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q537577": {
    "name": "Royal Cache",
    "kind": "site",
@@ -21071,29 +18960,6 @@
     "via": "add-place"
    }
   },
-  "pl:q540794": {
-   "name": "Chiang Kai-shek Memorial Hall",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q540794",
-   "at": [
-    121.5217,
-    25.0344
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Chiang Kai-shek Memorial Hall",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q5003624",
-     "Q4989906"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q542854": {
    "name": "Gordion",
    "kind": "site",
@@ -21117,37 +18983,6 @@
     "km": 0
    },
    "cards": 1
-  },
-  "pl:q543895": {
-   "name": "Orchomenus",
-   "kind": "town",
-   "sub": "",
-   "qid": "Q543895",
-   "at": [
-    22.981,
-    38.493
-   ],
-   "within": "",
-   "aliases": [
-    "Orchomenus (Boeotia)"
-   ],
-   "wiki": "",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q3957"
-    ],
-    "via": "label",
-    "km": 1.1
-   },
-   "cards": 1,
-   "merged": [
-    {
-     "qid": "Q13574822",
-     "name": "Orchomenus (Boeotia)",
-     "how": "toponym"
-    }
-   ]
   },
   "pl:q545404": {
    "name": "Tiber Island",
@@ -21307,31 +19142,6 @@
     "via": "add-place"
    }
   },
-  "pl:q55601": {
-   "name": "Presidential Office Building, Taipei",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q55601",
-   "at": [
-    121.512,
-    25.04
-   ],
-   "within": "",
-   "aliases": [
-    "Presidential Office Building"
-   ],
-   "wiki": "Presidential Office Building, Taipei",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q41176",
-     "Q15894910"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q559801": {
    "name": "San Cristóbal, Cuba",
    "kind": "city",
@@ -21401,51 +19211,6 @@
    },
    "cards": 1
   },
-  "pl:q5623300": {
-   "name": "Gwanghwamun Square",
-   "kind": "site",
-   "sub": "",
-   "qid": "Q5623300",
-   "at": [
-    126.9767,
-    37.5728
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Gwanghwamun Square",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q174782"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1,
-   "kindWas": "region"
-  },
-  "pl:q5642706": {
-   "name": "Hall of Mental Cultivation",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q5642706",
-   "at": [
-    116.3894,
-    39.9183
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Hall of Mental Cultivation",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q41176"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 2
-  },
   "pl:q56427665": {
    "name": "Cranon",
    "kind": "site",
@@ -21467,28 +19232,6 @@
      "Q15661340"
     ],
     "via": "label",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q564732": {
-   "name": "Causeway Bay",
-   "kind": "town",
-   "sub": "",
-   "qid": "Q564732",
-   "at": [
-    114.181,
-    22.2807
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Causeway Bay",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q123705"
-    ],
-    "via": "title",
     "km": 0
    },
    "cards": 1
@@ -21797,30 +19540,6 @@
    },
    "cards": 1
   },
-  "pl:q5786": {
-   "name": "Arch of Constantine",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q5786",
-   "at": [
-    12.4906,
-    41.8898
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Arch of Constantine",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954",
-     "Q684740",
-     "Q143912"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q578855": {
    "name": "Griff, Warwickshire",
    "kind": "town",
@@ -21913,30 +19632,6 @@
    },
    "cards": 1
   },
-  "pl:q583718": {
-   "name": "Kirchberg, Luxembourg",
-   "kind": "town",
-   "sub": "",
-   "qid": "Q583718",
-   "at": [
-    6.1456,
-    49.6275
-   ],
-   "within": "",
-   "aliases": [
-    "Kirchberg"
-   ],
-   "wiki": "Kirchberg, Luxembourg",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q3394564"
-    ],
-    "via": "label",
-    "km": 0.9
-   },
-   "cards": 1
-  },
   "pl:q5843680": {
    "name": "Halicarnassus",
    "kind": "site",
@@ -22025,32 +19720,6 @@
     ],
     "via": "title",
     "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q586468": {
-   "name": "Temple of Jupiter Optimus Maximus",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q586468",
-   "at": [
-    12.4817,
-    41.8922
-   ],
-   "within": "city:1159151593",
-   "aliases": [],
-   "wiki": "Temple of Jupiter Optimus Maximus",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q19860854",
-     "Q14752696",
-     "Q867143",
-     "Q839954",
-     "Q44539"
-    ],
-    "via": "title",
-    "km": 0.2
    },
    "cards": 1
   },
@@ -22656,30 +20325,6 @@
    },
    "cards": 1
   },
-  "pl:q6145247": {
-   "name": "Zhongshan Hall",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q6145247",
-   "at": [
-    121.51,
-    25.0431
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Zhongshan Hall",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q25550691",
-     "Q1763828",
-     "Q41253"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q614890": {
    "name": "Kannauj",
    "kind": "town",
@@ -23001,37 +20646,6 @@
     "via": "add-place"
    }
   },
-  "pl:q622438": {
-   "name": "Domus Aurea",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q622438",
-   "at": [
-    12.4953,
-    41.8914
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Domus Aurea",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q136351774",
-     "Q124830411",
-     "Q112132548",
-     "Q112132522",
-     "Q14752696",
-     "Q3867560",
-     "Q839954",
-     "Q782970",
-     "Q252021",
-     "Q16560"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q622616": {
    "name": "Mount Lu",
    "kind": "mountain",
@@ -23078,29 +20692,6 @@
     ],
     "via": "title",
     "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q622943": {
-   "name": "Aqua Marcia",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q622943",
-   "at": [
-    12.5633,
-    41.8468
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Aqua Marcia",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q13218676",
-     "Q839954"
-    ],
-    "via": "title",
-    "km": 7.1
    },
    "cards": 1
   },
@@ -23160,31 +20751,6 @@
      "how": "toponym"
     }
    ]
-  },
-  "pl:q623612": {
-   "name": "Ara Pacis",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q623612",
-   "at": [
-    12.4756,
-    41.9064
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Ara Pacis",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q97621821",
-     "Q839954",
-     "Q697295",
-     "Q33506"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q6247": {
    "name": "Mantua",
@@ -23455,29 +21021,6 @@
    },
    "cards": 1
   },
-  "pl:q63785": {
-   "name": "Piazza Colonna",
-   "kind": "site",
-   "sub": "",
-   "qid": "Q63785",
-   "at": [
-    12.4799,
-    41.9011
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Piazza Colonna",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q174782"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1,
-   "kindWas": "region"
-  },
   "pl:q637954": {
    "name": "Betar (ancient city)",
    "kind": "site",
@@ -23619,28 +21162,6 @@
    },
    "cards": 2
   },
-  "pl:q648298": {
-   "name": "Bunia",
-   "kind": "city",
-   "sub": "",
-   "qid": "Q648298",
-   "at": [
-    30.25,
-    1.5667
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Bunia",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q117214267"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q648705": {
    "name": "Naqsh-e Rostam",
    "kind": "site",
@@ -23711,31 +21232,6 @@
     "km": 0
    },
    "cards": 11
-  },
-  "pl:q6541958": {
-   "name": "Liberty Square (Taipei)",
-   "kind": "site",
-   "sub": "",
-   "qid": "Q6541958",
-   "at": [
-    121.5218,
-    25.0346
-   ],
-   "within": "",
-   "aliases": [
-    "Liberty Square"
-   ],
-   "wiki": "Liberty Square (Taipei)",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q174782"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1,
-   "kindWas": "region"
   },
   "pl:q656999": {
    "name": "Raynham, Norfolk",
@@ -23921,28 +21417,6 @@
    },
    "cards": 0
   },
-  "pl:q670407": {
-   "name": "La Hulpe",
-   "kind": "town",
-   "sub": "",
-   "qid": "Q670407",
-   "at": [
-    4.4833,
-    50.7333
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "La Hulpe",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q493522"
-    ],
-    "via": "title",
-    "km": 0.4
-   },
-   "cards": 1
-  },
   "pl:q671358": {
    "name": "Didyma",
    "kind": "site",
@@ -24008,30 +21482,6 @@
    "evidence": {
     "classes": [
      "Q839954"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q676074": {
-   "name": "Circus of Nero",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q676074",
-   "at": [
-    12.4553,
-    41.9017
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Circus of Nero",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q19860854",
-     "Q839954",
-     "Q477396"
     ],
     "via": "title",
     "km": 0
@@ -24177,29 +21627,6 @@
     ],
     "via": "title",
     "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q683988": {
-   "name": "Old Temple of Athena",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q683988",
-   "at": [
-    23.7264,
-    37.9719
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Old Temple of Athena",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954",
-     "Q267596"
-    ],
-    "via": "title",
-    "km": 0.1
    },
    "cards": 1
   },
@@ -24385,29 +21812,6 @@
    },
    "cards": 1
   },
-  "pl:q697177": {
-   "name": "228 Peace Memorial Park",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q697177",
-   "at": [
-    121.515,
-    25.0422
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "228 Peace Memorial Park",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q4989906",
-     "Q22698"
-    ],
-    "via": "title",
-    "km": 0.1
-   },
-   "cards": 1
-  },
   "pl:q697937": {
    "name": "Similaun",
    "kind": "mountain",
@@ -24502,30 +21906,6 @@
    "kindWas": "site/building",
    "forced": true,
    "reason": "New Echota is the historic town site of the Cherokee capital (Wikidata: historic site, state park), a site, not a building (decision e, 2026-10-17)"
-  },
-  "pl:q701689": {
-   "name": "Green Island, Taiwan",
-   "kind": "island",
-   "sub": "",
-   "qid": "Q701689",
-   "at": [
-    121.4903,
-    22.6619
-   ],
-   "within": "",
-   "aliases": [
-    "Green Island"
-   ],
-   "wiki": "Green Island, Taiwan",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q23442"
-    ],
-    "via": "label",
-    "km": 0.9
-   },
-   "cards": 1
   },
   "pl:q705583": {
    "name": "Baekdu-daegan",
@@ -24645,28 +22025,6 @@
    },
    "cards": 1
   },
-  "pl:q7126241": {
-   "name": "Palace of Heavenly Purity",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q7126241",
-   "at": [
-    116.3905,
-    39.9188
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Palace of Heavenly Purity",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q16560"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q713628": {
    "name": "Vietnam Veterans Memorial",
    "kind": "site",
@@ -24732,30 +22090,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q715869": {
-   "name": "Legislative Yuan",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q715869",
-   "at": [
-    121.5197,
-    25.0442
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Legislative Yuan",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q37002670",
-     "Q10553309",
-     "Q7138926"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 2
   },
   "pl:q71699": {
    "name": "Aomori Prefecture",
@@ -24824,29 +22158,6 @@
    },
    "cards": 1
   },
-  "pl:q723887": {
-   "name": "Arch of Titus",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q723887",
-   "at": [
-    12.4886,
-    41.8907
-   ],
-   "within": "city:1159151593",
-   "aliases": [],
-   "wiki": "Arch of Titus",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954",
-     "Q143912"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q724394": {
    "name": "Poros",
    "kind": "island",
@@ -24889,28 +22200,6 @@
     "km": 0.4
    },
    "cards": 3
-  },
-  "pl:q72891": {
-   "name": "Great Hall of the People",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q72891",
-   "at": [
-    116.3875,
-    39.9033
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Great Hall of the People",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q1220959"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 2
   },
   "pl:q729978": {
    "name": "Mediolanum",
@@ -24958,51 +22247,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q7320766": {
-   "name": "Rhizon",
-   "kind": "town",
-   "sub": "",
-   "qid": "Q7320766",
-   "at": [
-    18.695,
-    42.5147
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Rhizon",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q486972"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q732511": {
-   "name": "Florence Baptistery",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q732511",
-   "at": [
-    11.255,
-    43.7731
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Florence Baptistery",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q210077",
-     "Q120560"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q7332": {
    "name": "Bergen-Belsen concentration camp",
@@ -25081,31 +22325,6 @@
     }
    ]
   },
-  "pl:q734499": {
-   "name": "Jingshan Park",
-   "kind": "site",
-   "sub": "",
-   "qid": "Q734499",
-   "at": [
-    116.3906,
-    39.9236
-   ],
-   "within": "",
-   "aliases": [
-    "Coal Hill"
-   ],
-   "wiki": "Jingshan Park",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q22746"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1,
-   "kindWas": "region"
-  },
   "pl:q735202": {
    "name": "Joshua Tree National Park",
    "kind": "region",
@@ -25150,30 +22369,6 @@
     "via": "add-place"
    }
   },
-  "pl:q735914": {
-   "name": "Jokhang",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q735914",
-   "at": [
-    91.1322,
-    29.6531
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Jokhang",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q10300916",
-     "Q6838244",
-     "Q5393308"
-    ],
-    "via": "title",
-    "km": 8.2
-   },
-   "cards": 1
-  },
   "pl:q7361660": {
    "name": "Xuanwu Lake",
    "kind": "lake",
@@ -25190,29 +22385,6 @@
    "evidence": {
     "classes": [
      "Q23397"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q737517": {
-   "name": "Fort Sumter",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q737517",
-   "at": [
-    -79.8744,
-    32.7525
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Fort Sumter",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q35989030",
-     "Q20097897"
     ],
     "via": "title",
     "km": 0
@@ -25468,81 +22640,6 @@
     "via": "add-place"
    }
   },
-  "pl:q744802": {
-   "name": "Kabul International Airport",
-   "kind": "site",
-   "sub": "",
-   "qid": "Q744802",
-   "at": [
-    69.2123,
-    34.5659
-   ],
-   "within": "",
-   "aliases": [
-    "Hamid Karzai International Airport"
-   ],
-   "wiki": "Kabul International Airport",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q644371",
-     "Q695850",
-     "Q94993988"
-    ],
-    "via": "label",
-    "km": 0.1
-   },
-   "cards": 1,
-   "kindWas": "region"
-  },
-  "pl:q746102": {
-   "name": "Cloaca Maxima",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q746102",
-   "at": [
-    12.4803,
-    41.8889
-   ],
-   "within": "city:1159151593",
-   "aliases": [],
-   "wiki": "Cloaca Maxima",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q3951623",
-     "Q839954",
-     "Q156849"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q746721": {
-   "name": "Temple of Saturn",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q746721",
-   "at": [
-    12.4841,
-    41.8924
-   ],
-   "within": "city:1159151593",
-   "aliases": [],
-   "wiki": "Temple of Saturn",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q14752696",
-     "Q867143",
-     "Q44539"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 4
-  },
   "pl:q747992": {
    "name": "Cosquer Cave",
    "kind": "site",
@@ -25632,29 +22729,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q751318": {
-   "name": "Porta Maggiore",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q751318",
-   "at": [
-    12.5152,
-    41.8915
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Porta Maggiore",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954",
-     "Q82117"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 2
   },
   "pl:q75203": {
    "name": "Liaoyang",
@@ -25930,52 +23004,6 @@
     "via": "add-place"
    }
   },
-  "pl:q770797": {
-   "name": "Forum of Augustus",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q770797",
-   "at": [
-    12.4867,
-    41.8942
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Forum of Augustus",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954",
-     "Q684740"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q770847": {
-   "name": "Mausoleum of Augustus",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q770847",
-   "at": [
-    12.4764,
-    41.9061
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Mausoleum of Augustus",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q3822604",
-     "Q839954"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q77120": {
    "name": "Eurasian Steppe",
    "kind": "region",
@@ -26042,29 +23070,6 @@
     "via": "add-place"
    }
   },
-  "pl:q778784": {
-   "name": "Place de la Bastille",
-   "kind": "site",
-   "sub": "",
-   "qid": "Q778784",
-   "at": [
-    2.3691,
-    48.8531
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Place de la Bastille",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q174782"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1,
-   "kindWas": "region"
-  },
   "pl:q781463": {
    "name": "Phoenice",
    "kind": "site",
@@ -26088,29 +23093,6 @@
     "km": 0.1
    },
    "cards": 2
-  },
-  "pl:q781595": {
-   "name": "Monte Testaccio",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q781595",
-   "at": [
-    12.4757,
-    41.876
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Monte Testaccio",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q10460934",
-     "Q839954"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q782278": {
    "name": "Nafpaktos",
@@ -26316,31 +23298,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q80290": {
-   "name": "Forbidden City",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q80290",
-   "at": [
-    116.3908,
-    39.9158
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Forbidden City",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q6838244",
-     "Q1497364",
-     "Q33506",
-     "Q16560"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 3
   },
   "pl:q80344": {
    "name": "Mount Olympus",
@@ -26622,28 +23579,6 @@
     "via": "add-place"
    }
   },
-  "pl:q820842": {
-   "name": "Great Mosque of Xi'an",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q820842",
-   "at": [
-    108.9367,
-    34.2634
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Great Mosque of Xi'an",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q32815"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q8257871": {
    "name": "Boeotia",
    "kind": "region",
@@ -26736,29 +23671,6 @@
     "via": "add-place"
    }
   },
-  "pl:q836108": {
-   "name": "Baths of Diocletian",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q836108",
-   "at": [
-    12.4983,
-    41.9028
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Baths of Diocletian",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q6581615",
-     "Q839954"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q83628": {
    "name": "Erhai Lake",
    "kind": "lake",
@@ -26803,51 +23715,6 @@
    "cards": 1,
    "kindWas": "region"
   },
-  "pl:q83973": {
-   "name": "Tiananmen",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q83973",
-   "at": [
-    116.3912,
-    39.9074
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Tiananmen",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q53060"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q841207": {
-   "name": "Heraion of Samos",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q841207",
-   "at": [
-    26.8856,
-    37.6719
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Heraion of Samos",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q1057440",
-     "Q839954"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q841337": {
    "name": "Japanese archipelago",
    "kind": "island-group",
@@ -26869,30 +23736,6 @@
     "via": "add-place"
    }
   },
-  "pl:q841388": {
-   "name": "Lapis Niger",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q841388",
-   "at": [
-    12.4847,
-    41.8925
-   ],
-   "within": "city:1159151593",
-   "aliases": [],
-   "wiki": "Lapis Niger",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q123223970",
-     "Q697295",
-     "Q178743"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q841915": {
    "name": "Tanana Valley",
    "kind": "region",
@@ -26913,30 +23756,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q842071": {
-   "name": "Yuen Long station",
-   "kind": "site",
-   "sub": "",
-   "qid": "Q842071",
-   "at": [
-    114.0355,
-    22.4462
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Yuen Long station",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q11670533",
-     "Q928830"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1,
-   "kindWas": "region"
   },
   "pl:q842239": {
    "name": "Preobrazhenskoye District",
@@ -27111,33 +23930,6 @@
    },
    "cards": 1
   },
-  "pl:q849786": {
-   "name": "Trajan's Bridge",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q849786",
-   "at": [
-    22.6671,
-    44.6238
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Trajan's Bridge",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q14276458",
-     "Q11486300",
-     "Q3397526",
-     "Q1223230",
-     "Q537127",
-     "Q428759"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q853955": {
    "name": "Umm El Qa'ab",
    "kind": "site",
@@ -27256,34 +24048,6 @@
    },
    "cards": 1
   },
-  "pl:q859735": {
-   "name": "Necropolis Banditaccia",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q859735",
-   "at": [
-    12.0968,
-    41.9991
-   ],
-   "within": "pl:q2914373",
-   "aliases": [
-    "Banditaccia necropolis"
-   ],
-   "wiki": "",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q33506",
-     "Q3363945",
-     "Q3867560",
-     "Q124830411",
-     "Q125916696"
-    ],
-    "via": "label",
-    "km": 1.2
-   },
-   "cards": 1
-  },
   "pl:q860928": {
    "name": "Izu Province",
    "kind": "region",
@@ -27304,29 +24068,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q863759": {
-   "name": "Maidan Nezalezhnosti",
-   "kind": "site",
-   "sub": "",
-   "qid": "Q863759",
-   "at": [
-    30.5239,
-    50.4502
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Maidan Nezalezhnosti",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q111027585"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1,
-   "kindWas": "region"
   },
   "pl:q868245": {
    "name": "Indian Territory",
@@ -27420,28 +24161,6 @@
     "via": "add-place"
    }
   },
-  "pl:q8810": {
-   "name": "Granada",
-   "kind": "town",
-   "sub": "",
-   "qid": "Q8810",
-   "at": [
-    -3.6,
-    37.175
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Granada",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q2074737"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q884971": {
    "name": "Blombos Cave",
    "kind": "site",
@@ -27528,104 +24247,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q907894": {
-   "name": "Old Summer Palace",
-   "kind": "site",
-   "sub": "",
-   "qid": "Q907894",
-   "at": [
-    116.3068,
-    40.012
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Old Summer Palace",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q6838244",
-     "Q4156067",
-     "Q473972",
-     "Q109607",
-     "Q47692"
-    ],
-    "via": "title",
-    "km": 1.3
-   },
-   "cards": 1,
-   "kindWas": "region"
-  },
-  "pl:q911049": {
-   "name": "Bretton Woods, New Hampshire",
-   "kind": "town",
-   "sub": "",
-   "qid": "Q911049",
-   "at": [
-    -71.4411,
-    44.2581
-   ],
-   "within": "",
-   "aliases": [
-    "Bretton Woods"
-   ],
-   "wiki": "Bretton Woods, New Hampshire",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q17343829"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q911972": {
-   "name": "Dunkirk evacuation",
-   "kind": "site",
-   "sub": "battle",
-   "qid": "Q911972",
-   "at": [
-    2.3575,
-    51.0575
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Dunkirk evacuation",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q30129955",
-     "Q1261499",
-     "Q645883"
-    ],
-    "via": "title",
-    "km": 2.6
-   },
-   "cards": 1
-  },
-  "pl:q9141": {
-   "name": "Taj Mahal",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q9141",
-   "at": [
-    78.0419,
-    27.175
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Taj Mahal",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q381885",
-     "Q162875"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q918799": {
    "name": "Penghu",
@@ -27842,29 +24463,6 @@
    },
    "cards": 1
   },
-  "pl:q936234": {
-   "name": "Stoa Poikile",
-   "kind": "site",
-   "sub": "building",
-   "qid": "Q936234",
-   "at": [
-    23.723,
-    37.9763
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Stoa Poikile",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q5003624",
-     "Q327328"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q936920": {
    "name": "Ascra",
    "kind": "site",
@@ -28070,28 +24668,6 @@
    },
    "cards": 1
   },
-  "pl:q946052": {
-   "name": "Varna Necropolis",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q946052",
-   "at": [
-    27.8644,
-    43.2131
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Varna Necropolis",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q839954"
-    ],
-    "via": "around",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q9468": {
    "name": "Dholavira",
    "kind": "site",
@@ -28190,30 +24766,6 @@
     ],
     "via": "label",
     "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q955894": {
-   "name": "Tunnel of Eupalinos",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q955894",
-   "at": [
-    26.9305,
-    37.6945
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Tunnel of Eupalinos",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q12719343",
-     "Q1852785",
-     "Q839954"
-    ],
-    "via": "title",
-    "km": 0.1
    },
    "cards": 1
   },
@@ -28516,64 +25068,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q9875": {
-   "name": "Veldhoven",
-   "kind": "town",
-   "sub": "",
-   "qid": "Q9875",
-   "at": [
-    5.405,
-    51.42
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Veldhoven",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q2039348",
-     "Q1852859",
-     "Q486972",
-     "Q3957"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
-  "pl:q99309": {
-   "name": "Pantheon, Rome",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q99309",
-   "at": [
-    12.4769,
-    41.8986
-   ],
-   "within": "",
-   "aliases": [
-    "Pantheon"
-   ],
-   "wiki": "Pantheon, Rome",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q120560",
-     "Q867143",
-     "Q3867560",
-     "Q14752696",
-     "Q21752084",
-     "Q92755865",
-     "Q96376684",
-     "Q112132522",
-     "Q112132548",
-     "Q124830411"
-    ],
-    "via": "label",
-    "km": 0
-   },
-   "cards": 1
   },
   "pl:q993299": {
    "name": "Nomonhan Burd Obo",

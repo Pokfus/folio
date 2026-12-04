@@ -63,7 +63,7 @@ const packNames = Object.keys(spec.packs).sort();
 packNames.forEach((n, i) => {
   lines.push(`    ${JSON.stringify(n)}: {`, `      "states": {`);
   const ks = Object.keys(spec.packs[n].states).sort();
-  ks.forEach((k, j) => { const s = spec.packs[n].states[k]; lines.push(`        ${JSON.stringify(k)}: { "label": ${JSON.stringify(s.label)}, "cliopatria": ${JSON.stringify(s.cliopatria)}, "years": ${JSON.stringify(s.years)}, "cards": ${JSON.stringify(s.cards || [])}, "why": ${JSON.stringify(s.why || "")} }${j + 1 < ks.length ? "," : ""}`); });
+  ks.forEach((k, j) => { const s = spec.packs[n].states[k]; lines.push(`        ${JSON.stringify(k)}: { "label": ${JSON.stringify(s.label)}, "cliopatria": ${JSON.stringify(s.cliopatria)}, "years": ${JSON.stringify(s.years)}, ${s.rowYears ? `"rowYears": ${JSON.stringify(s.rowYears)}, ` : ""}"cards": ${JSON.stringify(s.cards || [])}, "why": ${JSON.stringify(s.why || "")} }${j + 1 < ks.length ? "," : ""}`); });
   lines.push(`      }`, `    }${i + 1 < packNames.length ? "," : ""}`);
 });
 lines.push("  }", "}", "");
