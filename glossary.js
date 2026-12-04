@@ -13922,7 +13922,9 @@ window.GLOSSARY = {
 "Yinqueshan_Han_Slips": "",
 "Sun_Bin": "",
 "Jean_Joseph_Marie_Amiot": "",
-"Lionel_Giles": ""
+"Lionel_Giles": "",
+"Jesus": "",
+"Baltic_states": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -28675,7 +28677,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Dakhla_Stela": ["Dakhla Stela","Dakhleh Stela","Large Dakhla Stela","Dakhla stela"],
 "Offering_formula": ["offering formula","hetep-di-nesu","hotep-di-nesu","htp-di-nsw","an offering which the king gives"],
 "Ear_stela": ["ear stela","ear stelae","ear tablet","votive ear","votive ears"],
-"African_sacred_ibis": ["sacred ibis","sacred ibises","Threskiornis aethiopicus"],
+"African_sacred_ibis": ["sacred ibis","sacred ibises","Threskiornis aethiopicus","ibises"],
 "Sacred_bull": ["sacred bull","sacred bulls"],
 "Djed": ["djed","djed pillar","djed column","djed amulet"],
 "Scarab_(artifact)": ["scarab","scarabs","heart scarab","heart scarabs","scarab seal"],
@@ -30017,7 +30019,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ye_Shi": ["Yeh Shih"],
 "Yinqueshan_Han_Slips": ["Yinqueshan slips","Yinqueshan Han slips","Yinqueshan manuscripts"],
 "Sun_Bin": ["Sun Pin"],
-"Jean_Joseph_Marie_Amiot": ["Joseph Amiot","Joseph-Marie Amiot","Père Amiot","Amiot"]
+"Jean_Joseph_Marie_Amiot": ["Joseph Amiot","Joseph-Marie Amiot","Père Amiot","Amiot"],
+"Jesus": ["Jesus of Nazareth"],
+"Baltic_states": ["Baltic States","Baltic countries","Baltic republics","Baltics"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -44216,7 +44220,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Yinqueshan_Han_Slips": ["text","object","archaeology","history","han dynasty","warfare"],
 "Sun_Bin": ["person","warfare","history","zhou dynasty","warring states"],
 "Jean_Joseph_Marie_Amiot": ["person","religion","history","france","literature"],
-"Lionel_Giles": ["person","literature","history","britain","writing"]
+"Lionel_Giles": ["person","literature","history","britain","writing"],
+"Jesus": ["person","religion","history","christianity","judaea"],
+"Baltic_states": ["place","geography","history","politics","europe","baltic states"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
