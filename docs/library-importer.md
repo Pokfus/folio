@@ -4168,3 +4168,98 @@ only uncorrected scans on the Internet Archive and the DLI), so the Library shel
 Re-run after touching: `node .claude/fetch-book.js diaz-conquest-new-spain` (cached), check "214 sections (the Author's
 Preface and 213 chapters), 170 notes (170 markers, … 2 on a summary)", "2 verse quotation(s)", "798 printed page
 mark(s)", no warning.
+
+## The Interesting Narrative — a proofread scan-backed transclusion, three addresses and the Verses in place (Dec 2026, Equiano, ninth edition 1794)
+
+Wikisource's `The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African` transcludes one PDF
+of the ninth edition ("NINTH EDITION ENLARGED", London, printed for the author, 1794), one subpage per chapter, so the entry
+needs no layout. It is PROOFREAD, not validated (Index Progress=V; most pages quality 3), and the rights line says so. The
+fifteen tabs follow the printing: To the Reader (1792, with the two letters it prints), the dedication to Parliament (the
+wiki's page name says "Lord", the head "Lords"), chapters I–X, the Miscellaneous Verses, chapters XI–XII. What it needed:
+- **dropHeads** for the centred "CHAP. II." heads and the half-title over chapter I; the dedication's head is a plain first
+  paragraph, so a `reFixes` row takes it. "THE END." goes by `dropTail`.
+- **Right-aligned lines** in Equiano's own two addresses (place and date, closings, signatures) are unwrapped; the letters
+  and petitions he copies into his chapters keep their blocks, being quotations of documents.
+- **Two blocks the transclusion leaves unbalanced in XII**: the Navy order's signatures (a close with no opening) and the
+  Treasury memorial's head (an opening never closed). book-audit's "unbalanced tags" gate found both.
+- **The scan answers the slips in To the Reader**: three were transcription (`fixes`); four are letters the scanned copy
+  itself lost at the page edge, which are in `book-emend.json` with the other 35 typing slips. The printing's own spellings
+  (*cloathing*, *cruize*, *foretel*, *extacy*) are left.
+
+Re-run after touching: `node .claude/fetch-book.js equiano-interesting-narrative --force` (15 fetches), check every refix
+applied, "39 of 39 emendation(s) fired", 15 sections and 42 notes.
+
+## The `inparen` layout — an In parentheses PDF, checked against a second transcription (Dec 2026, the Alexiad)
+
+Dawes's *Alexiad* (London, 1928) has no open scan and no scan-backed Wikisource text (Wikisource's `The Alexiad` is a
+copy of the Sourcebook's, slips and all). There are two transcriptions: the In parentheses Publications edition
+(Cambridge, Ontario, 2000; a WordPerfect PDF with an exact text layer, mirrored as Internet Archive's `alexiad_dawes`)
+and Halsall's OCR in the Internet Medieval Sourcebook. The PDF is the base, read by `extractInParen` from poppler's
+`pdftohtml -xml -i -q` (cached `en.pdf` / `en.xml`; poppler is the same dependency `ocr-vote.js` has). What was settled:
+- **The text layer is MacRoman read as WinAnsi** (Ò Ó for curled double quotes, Õ for ’, ¾ for æ, Ñ for a dash): each run
+  goes back to its bytes through windows-1252 and is decoded as `macintosh`. A character with no WinAnsi byte is reported.
+- A line is several `<text>` runs where the font changes; they are grouped by page and top (±3 px). Size 27 is a head,
+  21 a page number, 18 the body; a row at the paragraph indent opens a paragraph. A line-end hyphen joins without a space,
+  except before "or" (a suspended hyphen, "good- or ill-will").
+- A chapter numeral opens its paragraph and becomes `bk-n` in arabic, checked to run on; eight are printed without the
+  stop or with a comma and are taken only when they are the next figure. The Preface opens tab 1 under a "Preface" head,
+  its four numerals left as printed; "Book I" follows as a `bk-head`.
+- Dawes's footnotes are set in braces at the word; they are lifted to the notes fold (the Sourcebook has the same notes
+  at the same places, in square brackets).
+- The song of Book II is in the Ismini Greek font; `inparen.greek` maps its glyphs, read off the page; an unknown glyph
+  throws.
+- **The corrections** are `.claude/book-fixes/anna-komnene-alexiad.json` (184 rows, `[from, to, why]`, each applied once).
+  The two texts were aligned word by word per Book (208,000 tokens, 1,477 differences; the Sourcebook's OCR is wrong in
+  nearly all). Three kinds of base fault were taken from the Sourcebook: a hyphen the edition lost where the printing
+  broke a compound at a line end (133 rows; the Sourcebook's own line-break hyphens and dashes struck out — a second
+  part that is a function word, and a short list); a dash the edition set as a hyphen (23 rows, made an em dash); and 28
+  hand rows (misreadings such as "on the cast", "in his own rain", an ï for è / ê in "cortïge" and "mïlée", run-together
+  and split words, three quotation marks). Punctuation-only differences keep the base.
+- Not taken: Dawes's Introduction, and the Sourcebook's summaries and added notes.
+
+Re-run after touching: `node .claude/fetch-book.js anna-komnene-alexiad --force` — 15 tabs, 16 heads, 380 paragraphs,
+165 chapter numerals (8 without their stop), 74 notes, 2 lines of Greek, 184 fixes each applied once — then
+`node .claude/book-checks.js anna-komnene-alexiad`.
+
+## Witness correction — a transcription put back to its printing word by word (Dec 2026, Dewing's Procopius)
+
+`procopius-wars` is the `lacus` layout (Thayer's 51 one-asterisk pages of Dewing's Loeb, 1914–1928) plus one new
+per-book option, `witnesses`, read by `.claude/witness-correct.js`. **The LacusCurtius pages as served in December
+2026 have words replaced throughout** — "the keenest deluge" for "the keenest delight", "Puget Sound" for
+"Persians", "railhead" for "reached", "the Roman ter; for the Persians horse made" for "the Roman territory; for
+the Persians had made" — about one every few hundred words, notes included, words added and dropped as well as
+changed, identical on every fetch and with a browser's user agent. Whatever the cause, the page cannot be shipped
+as served, and **the same may be true of Cassius Dio's pages** (imported from the same site in Oct 2026, never
+compared with a second witness) — not checked here.
+- **The witnesses, per Loeb volume** (`witnesses.volumes`, cached under `book-cache/<id>/witnesses/`): Project
+  Gutenberg's proofread transcription where it exists (16764, 16765, 20298 — Books I–VI.15; Books VI.16–VIII are
+  not on Gutenberg), and two or three archive.org Tesseract OCRs of different copies of the printing (`_djvu.txt`).
+  Each witness is cut to the volume's span first (the translator's introduction quotes the opening words), and loses
+  its running heads and its footnote paragraphs (left in, two OCRs of one printing agree on a note's words as if the
+  text had dropped them).
+- **The rule** (`correctUnits`): each witness is aligned to the transcription's words with `ocr-vote.js`'s `align`;
+  a gap between two aligned words is corrected only when two witnesses propose the same words, no witness reads the
+  transcription's words there, a Gutenberg witness does not read otherwise, every proposed word is English (the
+  shelf's dictionary, the book's own words, a Gutenberg witness's — NOT words two OCRs share, since two scans of one
+  printing misread the same small capitals the same way: "XXI. Bur" for "XXI. But"), no roman numeral, at most six
+  words a side, inside one chapter, only spaces between the words replaced. A word added or dropped, rather than
+  changed, of more than two words needs Gutenberg or every witness. Notes are aligned one by one to a window found by
+  their rarest three-word run, substitutions only. Diacritics are folded before comparing (the OCRs drop Dewing's
+  "Aïgan").
+- **The result** (Dec 2026): 814 words put back in the text and 28 in the notes; 388 disagreements left as
+  transcribed, each in `book-cache/procopius-wars/witness-log.txt` with its reason — 211 where a witness reads
+  Thayer's word, 120 where the proposal is an OCR's misreading (mostly a chapter's opening small capitals). What
+  stays wrong is therefore a word where both or all three OCRs failed together, or a name no dictionary has (Book VII's
+  "Ristulfus", where two of the three OCRs read "Risiulfus", is one; left, the page image not read).
+- **What the printing itself got wrong** is the emendation table's (`them them`, `detatchments`, `nor ot`), and a
+  Thayer slip no witness pass reaches is a `fixes` row (his placeholder "zzzz" for the note at VI.7.1, a lowercase
+  "pappas").
+- **The `lacus` extractor** now also reads Thayer's `ref_for_proofing` / `note_for_proofing` anchors (pages 2B and
+  6E; without it their markers' figures were left in the prose and seven notes were lost), and a page entry may give
+  its own `t` and the `chapters` it must hold, because Thayer's heads number the Books within each War and his
+  contents table misstates Book IV's ranges (8–15 for a page holding 8–9). The Folio chapters are his pages; the eight
+  Loeb Books are the parts.
+
+Re-run after touching `witness-correct.js` or the `lacus` extractor: `node .claude/fetch-book.js procopius-wars`
+(reads the caches; 51 pages and 15 witnesses), check "51 books, 243 chapter numbers, 655 notes, 0 uncited", the
+witness line's counts, both `fixes` rows applied, then `node .claude/book-emend.js --apply procopius-wars`.

@@ -13446,6 +13446,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      12.1 from Augustus, 12.6 from Luther and 13.2 from Ebbinghaus, none read beside Jacobs; Paine stands 34.0
      off, Franklin 52.2, Bradford 64.1, Jefferson 85.8, Douglass 92.1. It reads 5.92:1 on the tightest light paper. */
   "Harriet Jacobs": "#810069",
+  /* Dec 2026, adding The Interesting Narrative, measured as the rows above (a sweep of the cube at a step of 3 over
+     L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest light paper, #CBC9BF, maximising the CIE76 distance from the 137
+     inks here; the blue-violets left out, as the generic `--tile` fallback). THE EURIPIDES TEST: held 25 or more from
+     Douglass, Jacobs, Washington, Stowe, Paine, Franklin, Jefferson and Rousseau, the sweep's best still stands: this
+     deep red, 10.1 from Turner, 10.3 from Malory and 10.4 from the Poetic Edda, none read beside Equiano; Washington
+     stands 32.1 off, Paine 34.9, Rousseau 37.8, Douglass 67.1. It reads 5.85:1 on the tightest light paper. */
+  "Olaudah Equiano": "#871800",
   /* Dec 2026, adding Up from Slavery, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three distinct light papers, cards and second papers, 22 or more from the fifteen light inks; a sweep of the
      cube at a step of 3). THE EURIPIDES TEST: held 25 or more from Douglass, Jacobs, Du Bois, Turner, Franklin, Lincoln
@@ -13636,11 +13643,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      (the slate first taken here was Stowe's, placed the same day): this dark oxblood stands 11.8 from its nearest and
      reads 7.87:1 on the tightest light paper. */
   "Gregory of Tours": "#571E1B",
+  /* Dec 2026, adding Dewing's Procopius: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all the light
+     papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 137 inks above: this deep violet
+     stands 11.5 from its nearest and reads 6.98:1 on the tightest light paper. */
+  "Procopius": "#3C248A",
   /* Dec 2026, adding Custine's Empire of the Czar: the same sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 116 inks above
      (the dusky violet first taken here was too near Stowe's, placed the same day): this dark olive stands 11.6 from its
      nearest and reads 4.97:1 on the tightest light paper. */
   "Marquis de Custine": "#5A4E1D",
+  /* Dec 2026, adding Dawes's Alexiad: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest
+     light paper, #CBC9BF), maximising the CIE76 distance from the 137 inks here. THE EURIPIDES TEST: held 19 or more
+     from the medieval histories read beside it (Gregory of Tours, Einhard, Bede, the Russian Primary Chronicle,
+     Gibbon): this dark aubergine stands 11.3 from its nearest, Petrie's Egyptian Tales, 30.7 from the nearest
+     companion, and reads 9.81:1. */
+  "Anna Komnene": "#2C1930",
   /* Dec 2026, adding Megasthenes' Indica: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 117 inks above
      (the deep magenta first taken here was Harriet Jacobs's, placed the same day). THE EURIPIDES TEST: held 19 or more
@@ -19429,6 +19446,31 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       figures: true,
     },
     {
+      id: "equiano-interesting-narrative",
+      title: "The Interesting Narrative",
+      subtitle: "Of the Life of Olaudah Equiano, or Gustavus Vassa, the African. Written by Himself",
+      author: "Olaudah Equiano",
+      written: "1789",
+      year: 1789,
+      added: "2026-12-04",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: written in English. */
+      edition: "The ninth edition, enlarged, printed for and sold by the author, London, 1794",
+      /* No limit to state: printed in 1789–94, its author dead since 1797. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Olaudah Equiano published The Interesting Narrative in London in 1789 and died in " +
+        "1797. The text is the proofread Wikisource transcription of the ninth edition of 1794, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Interesting_Narrative_of_the_Life_of_Olaudah_Equiano,_or_Gustavus_Vassa,_the_African",
+      /* NO `origLang`: the book is English. Fifteen sections — To the Reader (1792), the dedication to Parliament
+         (1789), chapters I–X, the Miscellaneous Verses, chapters XI–XII — so a tab's number is not its chapter's (the
+         front matter says so). No `parts`: the ninth edition is one volume. */
+      chapterWord: "Section",
+      count: 15,
+      total: 15,
+    },
+    {
       id: "washington-up-from-slavery",
       title: "Up from Slavery",
       subtitle: "An Autobiography",
@@ -20432,6 +20474,48 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 20,
     },
     {
+      id: "procopius-wars",
+      title: "History of the Wars",
+      author: "Procopius",
+      /* the first seven Books reach 550 or 551, the eighth carries the story into the 550s */
+      written: "c. 550–554 CE",
+      year: 550,
+      added: "2026-12-04",
+      tradition: "Rome",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it)
+      glossUntil: 554,
+      translator: "H. B. Dewing",
+      edition: "Loeb Classical Library, Harvard University Press and William Heinemann, 1914–1928",
+      /* Two layers, the Cassius Dio shape: the translation is public domain on its publication dates
+         (1914–1928), and the transcription is Bill Thayer's on LacusCurtius, whose one-asterisk pages he
+         states are in the public domain. His own notes are not taken. No death-year claim is made for
+         Dewing. See .claude/fetch-book.js. */
+      rights:
+        "Two layers, both stated. H. B. Dewing's translation was published in the five volumes of the Loeb " +
+        "Classical Library between 1914 and 1928 — all before 1929 — so its copyright has expired in the United " +
+        "States. The text is taken from Bill Thayer's transcription on LacusCurtius, which states that its pages " +
+        "of this kind are in the public domain; Thayer's own notes on those pages are not reproduced. (Anthony " +
+        "Kaldellis's revised translation, 2014, is still in copyright and is not used here.)",
+      sourceName: "LacusCurtius",
+      sourceUrl: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Procopius/Wars/home.html",
+      /* NO `origLang`: no Greek is shipped. Fifty-one parts, one per LacusCurtius page, in eight Books. */
+      chapterWord: "Part",
+      count: 51,
+      total: 51,
+      // the Loeb's eight Books, numbered through the whole work
+      parts: [
+        { n: 1, label: "Book I", note: "The Persian War, I" },
+        { n: 2, label: "Book II", note: "The Persian War, II" },
+        { n: 3, label: "Book III", note: "The Vandalic War, I" },
+        { n: 4, label: "Book IV", note: "The Vandalic War, II" },
+        { n: 5, label: "Book V", note: "The Gothic War, I" },
+        { n: 6, label: "Book VI", note: "The Gothic War, II" },
+        { n: 7, label: "Book VII", note: "The Gothic War, III" },
+        { n: 8, label: "Book VIII", note: "The Gothic War, IV" },
+      ],
+    },
+    {
       id: "gregory-history-franks",
       title: "History of the Franks",
       subtitle: "Selections, with Summaries of the Chapters Left Out",
@@ -20460,6 +20544,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Book",
       count: 10,
       total: 10,
+    },
+    {
+      id: "anna-komnene-alexiad",
+      title: "The Alexiad",
+      subtitle: "The History of the Reign of Her Father, Alexius I, Emperor of the Romans, 1081–1118",
+      author: "Anna Komnene",
+      /* written in her seclusion, some thirty years after her father's death in 1118; "around 1148" is the common
+         dating (Wikipedia, "Alexiad") */
+      written: "c. 1148 CE",
+      year: 1148,
+      added: "2026-12-04",
+      tradition: "Medieval Europe",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the year of writing
+      glossUntil: 1148,
+      translator: "Elizabeth A. S. Dawes",
+      edition: "The Alexiad of the Princess Anna Comnena, being the History of the Reign of her Father, Alexius I, Emperor of the Romans, 1081–1118 A.D., translated by Elizabeth A. S. Dawes, Kegan Paul, London, 1928; the text of the In parentheses Publications edition, Byzantine Series, Cambridge, Ontario, 2000",
+      /* Dawes 1928, d. 1954; the In parentheses PDF checked against Halsall's Sourcebook transcription. See
+         .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where Elizabeth Dawes's translation was published in 1928. Anna " +
+        "Komnene wrote the Alexiad in Greek in the twelfth century; Dawes died in 1954, so the translation is also " +
+        "out of copyright in countries where copyright lasts for the author's life plus seventy years or less. The " +
+        "text is the In parentheses Publications edition (Cambridge, Ontario, 2000), checked word by word against " +
+        "Paul Halsall's transcription in the Internet Medieval Sourcebook.",
+      sourceName: "In parentheses Publications",
+      sourceUrl: "https://archive.org/details/alexiad_dawes",
+      /* NO `origLang`: Anna's Greek is not carried. Fifteen Books, Anna's Preface heading the first. */
+      chapterWord: "Book",
+      count: 15,
+      total: 15,
     },
     {
       id: "kojiki",
