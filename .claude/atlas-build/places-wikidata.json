@@ -51572,6 +51572,13 @@
     "Q82794",
     "Q15284"
    ]
+  },
+  "Q96382832": {
+   "label": "destroyed mosque",
+   "tops": [
+    "Q1370598",
+    "Q41176"
+   ]
   }
  },
  "labels": {
@@ -97640,6 +97647,85 @@
    ],
    "label": "Mahad",
    "title": "Mahad"
+  },
+  "Q180422": {
+   "coord": [
+    74.8767,
+    31.62
+   ],
+   "classes": [
+    "Q337986"
+   ],
+   "label": "Harmandir Sahib",
+   "title": "Golden Temple"
+  },
+  "Q2088176": {
+   "coord": [
+    76.1256,
+    34.5594
+   ],
+   "classes": [
+    "Q515"
+   ],
+   "label": "Kargil",
+   "title": "Kargil"
+  },
+  "Q656765": {
+   "coord": [
+    82.1944,
+    26.7956
+   ],
+   "classes": [
+    "Q96382832"
+   ],
+   "label": "Babri Masjid",
+   "title": "Babri Masjid"
+  },
+  "Q83436": {
+   "coord": [
+    76.4333,
+    31.4108
+   ],
+   "classes": [
+    "Q3497167",
+    "Q15911738"
+   ],
+   "label": "Bhakra Dam",
+   "title": "Bhakra Dam"
+  },
+  "Q215277": {
+   "coord": [
+    80.0167,
+    9.6647
+   ],
+   "classes": [
+    "Q515",
+    "Q486972"
+   ],
+   "label": "Jaffna",
+   "title": "Jaffna"
+  },
+  "Q186040": {
+   "coord": [
+    82.2044,
+    26.7992
+   ],
+   "classes": [
+    "Q515"
+   ],
+   "label": "Ayodhya",
+   "title": "Ayodhya"
+  },
+  "Q1779576": {
+   "coord": [
+    71.9208,
+    26.9194
+   ],
+   "classes": [
+    "Q3957"
+   ],
+   "label": "Pokhran",
+   "title": "Pokhran"
   }
  },
  "links": {

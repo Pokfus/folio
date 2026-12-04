@@ -203,7 +203,10 @@ have not this session.
 - **The next cards**: `node .claude/next-cards.js <prefix> [n]` prints the next `n` unwritten plan
   lines with their deck ids — no need to open the plan file to find them.
 - **Write one card**: `node .claude/add-card.js <card.json> <deckId>` (**always pass the deck id**, or
-  it files into China). **It also resolves the card's Wikipedia article** and writes it as `wiki` (see
+  it files into China). **It also runs the collection's refinement audit on the card and refuses any fault** (2026-12-04,
+  `.claude/audit-gate.js`: the greece-audit rules — author caps, half modern, no date in a question, the date
+  line's rules, … — through the gr/wh/rm/cnh/eg wrapper, else under the card's own prefix; leads only print; on
+  `--replace` a fault the shipped card already had is a lead, a new one refused). No flag skips it. **It also resolves the card's Wikipedia article** and writes it as `wiki` (see
   "Wikipedia links" below) — read its output: a link marked CHECK wants a glance, "no dedicated article"
   is a normal answer, and "NOT RESOLVED" prints the command that finishes it. **Write one term**: `node .claude/add-glossary.js <entry.json>` — it
   **overwrites an existing term in silence**, so grep `glossary.js` for the slug first.
@@ -255,7 +258,7 @@ have not this session.
 
 | United States | `col-41` | `us-` | `docs/us-card-plan.md` | 9 / 33 | complete: 1000 plan lines, 1000 cards |
 | Russia | `col-42` | `ru-` | `docs/russia-card-plan.md` | 9 / 29 | complete: 1000 plan lines, 1000 cards |
-| India | `col-43` | `in-` | `docs/india-card-plan.md` | 9 / 31 | live: `in-001`–`700` written, next is `in-701` |
+| India | `col-43` | `in-` | `docs/india-card-plan.md` | 9 / 31 | live: `in-001`–`800` written, next is `in-801` |
 | China | `china` | `cnh-` | `docs/china-card-plan.md` | 7 / 39 | complete: 1000 plan lines, 1000 cards (`cnh-070` retired in Sep 2026, rewritten as *Shang bronze inscriptions* in Oct 2026 on request); all 1000 refined, Nov 2026 (pictures and locators still to redo) |
 
 📖 `docs/china-refinement-audit.md` — READ BEFORE TOUCHING ANY `cnh-` CARD (the Nov 2026 refinement: Greece's rules plus legend against history, the PROTECTED date lines of the individuals, the Chinese name, house spellings, the myth register, batches, ledger; `node .claude/cnh-audit.js`, `node .claude/check-cnh-spellings.js`; the harness is `.claude/wh-refine/` with `REFINE_PREFIX=cnh-`). 📖 `docs/china-chronology.md` — READ BEFORE WRITING A DATE OR A NAME ON A `cnh-` CARD.

@@ -39,6 +39,12 @@
  *
  * Exits 0 whatever it finds: it is the batch's report, not a gate. Zero dependencies. Not part of the site.
  *
+ * …AND THE SAME RULES ARE add-card.js's GATE (2026-12-04, on request: "whenever new cards are added these
+ * rules are automatically applied so I won't need to audit"). With `global.AUDIT_GATE = { cards }` set
+ * before the require, nothing is printed and nothing is run: the module exports `audit(card)`, measured
+ * against that corpus (the new card merged in), and add-card.js refuses a card on any finding that is not a
+ * LEAD (`isLead` below). One rule set, two callers — the audit cannot drift from the gate.
+ *
  * ONE AUDIT, SEVERAL COLLECTIONS (Oct 2026, the World History audit). The rules are the same settled rules
  * for every collection refined this way, so a second collection does not get a second copy of this file:
  * `wh-audit.js` sets `global.AUDIT_CFG` (prefix, chronology file, a few collection-specific additions)
@@ -55,6 +61,7 @@ const CFG = Object.assign({
   extraChecks: null,       // (card, finding, out) => void, for a collection's own mechanical rules
   filter: null,            // (card, findings) => findings, to set a card's findings aside (China's protected date lines)
 }, global.AUDIT_CFG || {});
+const GATE = global.AUDIT_GATE || null;
 const ID_RE = new RegExp("^" + CFG.prefix + "-\\d+$");
 
 /* ---------- slices ---------- */
@@ -111,7 +118,7 @@ let lo = 1, hi = CFG.max;
 if (arg("range")) { const [a, b] = arg("range").split(":"); lo = num(a); hi = num(b || a); }
 if (arg("card")) { lo = hi = num(arg("card")); }
 
-const { cards } = loadCards();
+const { cards } = GATE ? GATE : loadCards();
 const gr = cards.filter((c) => ID_RE.test(c.id));
 const byId = new Map(gr.map((c) => [c.id, c]));
 const scope = gr.filter((c) => num(c.id) >= lo && num(c.id) <= hi).sort((a, b) => num(a.id) - num(b.id));
@@ -294,6 +301,15 @@ function audit(c) {
   if (CFG.extraChecks) CFG.extraChecks(c, (rule, msg) => finding(out, rule, msg), byId);
   return CFG.filter ? CFG.filter(c, out) : out;
 }
+
+/* ---------- the gate's split: a LEAD is reported and read by eye, everything else is a fault ----------
+   A rule whose code ends in "?" is a lead by name; the rest of this list are leads by nature — a
+   confusability score, a "usually Why", an overlap under the fault line, and the things a card gets in a
+   later step (its picture from suggest-image.js, its locator from add-locators.js, its glossary entry from
+   add-glossary.js, a China card's characters). */
+const LEADS = new Set(["Q.sibling", "W.not-why", "W.overlap-high", "I.none", "L.missing", "G.none", "G.date", "Z.none", "P.protected"]);
+const isLead = (rule) => /\?$/.test(rule) || LEADS.has(rule);
+if (GATE) { module.exports = { audit, isLead, prefix: CFG.prefix, name: CFG.name }; return; }
 
 /* ---------- run ---------- */
 const results = scope.map((c) => ({ id: c.id, name: plain(c.answer), f: audit(c) }));

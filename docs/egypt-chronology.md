@@ -84,14 +84,14 @@ from a page that prints it**, and is marked so with the batch and the source.
 | Early Dynastic Period (First and Second Dynasties) | c. 3000 – 2686 BCE | confirmed B6 (the Art Institute of Chicago, after Shaw; `eg-056`) |
 | First Dynasty | c. 3000 – 2890 BCE | confirmed B6 (a timeline that names Shaw; `eg-057`) |
 | Second Dynasty | c. 2890 – 2686 BCE | confirmed B7 (Muhs 2016, after Shaw; `eg-067`) |
-| Old Kingdom (Third to Eighth Dynasties) | c. 2686 – 2160 BCE | provisional |
+| Old Kingdom (Third to Eighth Dynasties) | c. 2686 – 2160 BCE | provisional — the Art Institute of Chicago's table, which follows Shaw for every other row, prints the Old Kingdom as c. 2686 – 2125 BCE; for the owner (B11–B20) |
 | Third Dynasty | c. 2686 – 2613 BCE | confirmed B10 (the Art Institute of Chicago, after Shaw; `eg-092`) |
 | Fourth Dynasty | c. 2613 – 2494 BCE | confirmed B10 (the same page; `eg-098`) |
 | Fifth Dynasty | c. 2494 – 2345 BCE | confirmed B9 (the Art Institute of Chicago, after Shaw; `eg-082`) |
-| Sixth Dynasty | c. 2345 – 2181 BCE | provisional |
-| First Intermediate Period | c. 2160 – 2055 BCE | provisional |
-| Middle Kingdom | c. 2055 – 1650 BCE | provisional |
-| Second Intermediate Period | c. 1650 – 1550 BCE | provisional |
+| Sixth Dynasty | c. 2345 – 2181 BCE | confirmed B13 (the Art Institute of Chicago, after Shaw; `eg-128`) |
+| First Intermediate Period | c. 2160 – 2055 BCE | confirmed B15 (the Art Institute of Chicago, after Shaw; `eg-150`, `eg-153`) |
+| Middle Kingdom | c. 2055 – 1650 BCE | confirmed B20 (the Art Institute of Chicago, after Shaw; `eg-147`, `eg-175`, `eg-200`) |
+| Second Intermediate Period | c. 1650 – 1550 BCE | confirmed B16 (the Art Institute of Chicago, after Shaw; `eg-159`) |
 | New Kingdom | c. 1550 – 1069 BCE | provisional |
 | Third Intermediate Period | c. 1069 – 664 BCE | provisional |
 | Late Period | 664 – 332 BCE | provisional |
@@ -177,6 +177,32 @@ becomes an alias.
 | Pschent | | Double Crown, sekhemty | |
 | Sed festival | | heb-sed, Heb Sed | |
 | Kush | Cush | | |
+| Pepi | Pepy, Phiops, Piopi | Meryre, Neferkare | the slugs `Pepi_I_Meryre`, `Pepi_II_Neferkare`; Phiops is Manetho's form, named as his (B11–B20) |
+| Teti | Othoes | | Othoes is Manetho's form, named as his |
+| Userkaf | Usercheres, Weserkaf | | |
+| Sahure | Sahura, Sephres | | |
+| Nyuserre | Niuserre, Neuserre, Niuserra, Nuserre, Rathures | Ini, Izi | the slug is `Nyuserre_Ini` |
+| Khentkaus | Khentkawes, Khentkaues | | |
+| Khety | Akhtoy, Achthoes, Akhthoes, Kheti | | |
+| Intef | Inyotef, Antef | | |
+| Heracleopolis | Herakleopolis | Ihnasya el-Medina, Nen-nesut | the slug's form (`Heracleopolis_Magna`) |
+| Itjtawy | Itj-tawy, Ithtowe, Itjtawi | | |
+| Lisht | | el-Lisht | |
+| Lahun | Illahun | El Lahun, Kahun | the slug is `El_Lahun`; Kahun is the town's name since Petrie and the papyri slug's (`Kahun_Papyri`) |
+| Beni Hasan | Beni Hassan, Benihasan, Bani Hasan | | |
+| Hatnub | | | |
+| Merykara | Merikare, Merykare | | the slug's form (`Teaching_for_King_Merykara`) |
+| Neferti | Neferty, Neferrohu | | |
+| Ipuwer | Ipuur | | |
+| Sobekneferu | Sebekneferu, Sobeknefrure, Scemiophris | Neferusobek | |
+| Wepwawet | Upuaut, Wepawet, Ophois | | |
+| Medjay | Medjai, Mazoi | | |
+| Djehutihotep | Thuthotep, Djehutyhotep, Tehutihetep | | |
+| Dendera | Denderah, Dendereh | Tentyra, Tentyris | |
+| Qaw el-Kebir | Qau el-Kebir | Antaeopolis | |
+| Meketre | Meketra | Meket-Re | |
+| Kawit | Kauit | | |
+| Ankhtifi | Ankhtyfy, Ankhtify | | |
 
 ## The first hundred (`eg-001`–`eg-100`)
 
@@ -243,6 +269,25 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | Djoser's reign on Shaw's table (beside the protected line's c. 2686 – 2667) | c. 2667 – 2648 BCE | the Art Institute of Chicago (`eg-093`, `eg-095`, in prose) |
 | the Fourth Dynasty (conventional) | c. 2613 – 2494 BCE | the Art Institute of Chicago, after Shaw (`eg-098`) |
 | the Meidum Pyramid built (the ministry's date) | c. 2613 – 2589 BCE | the Ministry of Tourism and Antiquities (`eg-100`) |
+| the Giza pyramids built (AERA's historical range, not Shaw's) | c. 2551 – 2472 BCE | AERA (`eg-105`) |
+| Khufu's first boat (the INA's date) / found | c. 2500 BCE / 1954 | the Institute of Nautical Archaeology (`eg-106`) |
+| the Fifth Dynasty (conventional) | c. 2494 – 2345 BCE | the Art Institute of Chicago, after Shaw (`eg-118`) |
+| the Westcar Papyrus copied (the Berlin museum's date) | c. 1645 – 1550 BCE | the Staatliche Museen zu Berlin (`eg-121`) |
+| the Sixth Dynasty (conventional) | c. 2345 – 2181 BCE | the Art Institute of Chicago, after Shaw (`eg-128`) |
+| the 4.2-kiloyear event (one study's BCE date) / the interval in BP | c. 2200 BCE / c. 4300 – 3800 BP | Weiss 2022; Bini et al. (`eg-139`) |
+| the Seventh and Eighth Dynasties together (conventional) / the Eighth alone (Hornung, Krauss and Warburton) | c. 2181 – 2160 BCE / c. 2150 – 2120 BCE | the Art Institute of Chicago, after Shaw; Bárta (`eg-142`, `eg-143`) |
+| the Ninth and Tenth Dynasties together (conventional) | c. 2160 – 2025 BCE | the Art Institute of Chicago, after Shaw (`eg-145`) |
+| the Eleventh Dynasty (conventional, two printed rows) / reunification | c. 2125 – 1985 BCE / c. 2055 BCE | the Art Institute of Chicago, after Shaw (`eg-147`) |
+| funerary texts first and last attested / the Coffin Texts first attested | c. 2350 BCE, c. 200 – 300 CE / c. 2170 BCE | the Oriental Institute's timeline, after Shaw (`eg-155`, `eg-156`) |
+| Khakheperraseneb's earliest copies (the Second Intermediate Period) / the London board (the Eighteenth Dynasty) | c. 1650 – 1550 BCE / c. 1550 – 1295 BCE | Hagen 2019; the British Museum; spans after Shaw (`eg-159`) |
+| the Admonitions copied (the Leiden museum's Nineteenth Dynasty) | c. 1307 – 1196 BCE | the Rijksmuseum van Oudheden (`eg-160`) |
+| the Dispute's copy, P 3024 / the Eloquent Peasant's, P 3025 (the Berlin museum's dates) | c. 1853 – 1806 BCE / c. 1976 – 1794 BCE | the Staatliche Museen zu Berlin (`eg-161`, `eg-163`) |
+| the Twelfth Dynasty (conventional) | c. 1985 – 1773 BCE | the Art Institute of Chicago, after Shaw (`eg-175`) |
+| the Instruction of Amenemhat copied (the 18th – 20th Dynasties) / the Satire of the Trades copied | c. 1543 – 1080 BCE / c. 1500 – 550 BCE | Vachala 2013 (`eg-178`, `eg-179`) |
+| Sinuhe's copy, P 3022 (the Berlin museum's date) | c. 1807 – 1798 BCE | the Staatliche Museen zu Berlin (`eg-181`) |
+| the Semna stela of Senusret III's year 16, ÄM 1157 (the Berlin museum's date) | c. 1860 BCE | the Staatliche Museen zu Berlin (`eg-194`) |
+| the Thirteenth Dynasty (conventional; "after 1650" in the prose) | c. 1773 – 1650 BCE | the Art Institute of Chicago, after Shaw (`eg-200`) |
+| Shaw's reigns king by king (where the Art Institute prints none) | — | the Bibliotheca Alexandrina's kings list, after Shaw 2000 (`eg-125`, `eg-126`, `eg-130`) |
 
 ## Chronology pins
 
@@ -262,6 +307,35 @@ eg-093: 2686; 2667
 eg-095: 2686; 2667
 eg-097: 2667
 eg-099: 2613; 2589
+eg-103: 2589; 2566
+eg-104: 2589; 2566
+eg-107: 2566; 2558
+eg-108: 2558; 2532
+eg-111: 2532
+eg-119: 2494; 2487
+eg-122: 2487; 2475
+eg-125: 2445; 2421
+eg-126: 2375; 2345
+eg-129: 2345; 2323
+eg-130: 2321; 2287
+eg-131: 2278; 2184
+eg-144: 2100
+eg-148: 2108; 2059
+eg-150: 2100
+eg-151: 2160; 2055
+eg-168: 2055; 2004
+eg-172: 2000; 1981; 1975
+eg-173: 2051; 2030
+eg-174: 1988; 1981
+eg-176: 1981; 1952; 1961
+eg-180: 1961; 1917
+eg-183: 1919; 1885
+eg-184: 1887; 1878
+eg-188: 1878; 1840
+eg-189: 1887; 1840
+eg-190: 1919; 1840
+eg-196: 1855; 1808
+eg-199: 1782; 1778
 eg-010: 14,500; 5,000
 eg-012: 21,000; 17,000; 13,553; 13,100
 eg-013: 33,370; 31,980
@@ -322,4 +396,26 @@ eg-094: 2686; 2667
 eg-096: 2686; 2667
 eg-098: 2613; 2494
 eg-100: 2613; 2589
+eg-105: 2551; 2472
+eg-106: 2500; 1954
+eg-118: 2494; 2345
+eg-121: 1645; 1550
+eg-128: 2345; 2181
+eg-139: 2200
+eg-142: 2181; 2160
+eg-143: 2181; 2160; 2150; 2120
+eg-145: 2160; 2025
+eg-147: 2125; 1985; 2055
+eg-155: 2350; 200; 300
+eg-156: 2170
+eg-159: 1650; 1550; 1295
+eg-160: 1307; 1196
+eg-161: 1853; 1806
+eg-163: 1976; 1794
+eg-175: 1985; 1773
+eg-178: 1543; 1080
+eg-179: 1500; 550
+eg-181: 1807; 1798
+eg-194: 1860
+eg-200: 1773; 1650
 ```
