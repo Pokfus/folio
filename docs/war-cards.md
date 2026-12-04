@@ -721,14 +721,16 @@ lives per side) — and, since 2026-12-04, its `Result` / `Results` row too (on 
 side, and a casualty figure the card's background already gives is used as given. A figure nobody can source is
 "Unknown" or a stated range, never a guess. `node .claude/test-card-overview.js` guards the layout.
 
-**Coverage, Dec 2026: 322 of the 546 battle and war cards.** The first 24 (Marathon, Thermopylae and Cannae in both their
+**Coverage, Dec 2026: 356 of the 546 battle and war cards.** The first 24 (Marathon, Thermopylae and Cannae in both their
 collections, Gaugamela, Waterloo, Borodino, Poltava, Stalingrad ×3, Kursk ×2, the Normandy landings ×2, Gettysburg,
 Yorktown, the American Civil War, the Vietnam War, the Gulf War, Okinawa, the Mexican–American War) were written by hand;
 the rest are written in batches of about 50, collection by collection (ww2, ru, us, cnh, gr, wh, rm, jp, in, eg, ko), each
 figure checked against the card's sources and an unsourced one left "Unknown". Written in the 2026-12-04 pass: Russia,
 45 (`ru-093`–`ru-406`) and 45 (`ru-407`–`ru-748`; `ru-120`, the Golden Horde's Great Troubles, left: no two sides); the Second World War, 40 (`ww2-042`–`ww2-359`), 40 (`ww2-337`–`ww2-487`) and 39 (`ww2-489`–`ww2-657`; `ww2-494`, the air raids on Japan, left —
 tooling: its 17-character "From the Marianas" label fails `buildDateLine`); China, 52 (`cnh-138`–`cnh-798`, none with a Troops row; ancient figures name their
-writer, "by the Shiji"); the United States, 37 (`us-069`–`us-567`). Cards still without one keep
+writer, "by the Shiji"); the United States, 37 (`us-069`–`us-567`) and 34 (`us-569`–`us-992`; `us-935`, the Tet Offensive, left: no source on
+the card names a North Vietnamese commander; `us-948`, the fall of Saigon, left: its sources give no forces, losses or
+commander). Cards still without one keep
 their Troops and Result rows until theirs is written.
 
 **Namesakes switched off with `glossOff` in the batches**: `Commonwealth_of_Nations` (the Polish–Lithuanian
@@ -742,11 +744,12 @@ Monarchy"), `Free_City_of_Danzig` (Danzig of 1734 and 1945), `Togo` (Admiral Tō
 Yugoslavia), `Rashid` (Rashid Ali), `Ivan_Pavlov` (Dmitry Pavlov), `Western_Front_(World_War_I)` and
 `Eastern_Front_(World_War_I)` (the Soviet fronts of 1941–45), `Ukraine` (Army Group South Ukraine), `South_Dakota`, `Atlanta` and `Juneau` (the ships), `Memorial_(society)` (the
 Australian War Memorial), `Gona,_Ethiopia` (Gona in Papua), `Arthur_Evans` (Evans Carlson), `Jingwei` (Wang Jingwei),
-`Ter,_Maharashtra` (Hein ter Poorten), `Richmond` (Richmond K. Turner), `Kuafu` (Bofu), `Horse` ("270,000 horse"), `Jinshi` (the Jin history, not the
+`Ter,_Maharashtra` (Hein ter Poorten), `Richmond` (Richmond K. Turner), `Kuafu` (Bofu), `Horse` ("270,000 horse", Crazy Horse), `Jinshi` (the Jin history, not the
 degree), `Turkey` (the Turkic khaganate), `Da_Qi` (Huang Chao's Great Qi), `Emperor_Taizong_of_Tang` (Taizong of Song),
 `Shun` (Zhang Shun), `Xia_dynasty` (Western Xia), `Rashid` (Rashid al-Din), `Republic`, `Council`, `Myth`, `New_York_City`, `York`, `Pitcairn_Islands` (John Pitcairn), `Israel` (Israel Putnam),
 `Jamaica`, `Princeton_University`, `Nassau`, `Early_American_currency` ("Continentals", the soldiers),
-`Wilmington_(Delaware)`, `Houston` (Sam Houston), and the common words
+`Wilmington_(Delaware)`, `Houston` (Sam Houston), `Ambrose` (Ambrose Burnside), `Corinth` (Corinth, Mississippi), `Tecumseh` and `Tennessee`
+(the ships), `USS_Monitor` ("monitors"), `Bird` (White Bird), `Theodore_Roosevelt` (Theodore Roosevelt Jr.), and the common words
 `Skeleton`, `Logic` and `Tide`.
 
 
