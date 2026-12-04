@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-03T07:11Z",
+ "generated": "2026-12-04T02:07Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9136,
-  "redirect-broader": 835,
-  "redirect-variant": 491,
+  "ok": 9177,
+  "redirect-broader": 837,
+  "redirect-variant": 492,
   "section-redirect": 200,
-  "disambiguation": 151,
-  "none": 950,
+  "disambiguation": 152,
+  "none": 965,
   "disambig-resolved": 105,
   "list-page": 5,
   "search-match": 10,
@@ -92599,6 +92599,540 @@
    "url": "https://en.wikipedia.org/wiki/Daulat_Khan_Lodi",
    "via": "glossary",
    "status": "ok"
+  },
+  "in-401": {
+   "answer": "Mughal Empire",
+   "title": "Mughal Empire",
+   "url": "https://en.wikipedia.org/wiki/Mughal_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-402": {
+   "answer": "Babur",
+   "title": "Babur",
+   "url": "https://en.wikipedia.org/wiki/Babur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-403": {
+   "answer": "First Battle of Panipat",
+   "title": "First Battle of Panipat",
+   "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-404": {
+   "answer": "Battle of Khanwa",
+   "title": "Battle of Khanwa",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Khanwa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-405": {
+   "answer": "Baburnama",
+   "title": "Baburnama",
+   "url": "https://en.wikipedia.org/wiki/Baburnama",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-406": {
+   "answer": "Humayun",
+   "title": "Humayun",
+   "url": "https://en.wikipedia.org/wiki/Humayun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-407": {
+   "answer": "Sher Shah Suri",
+   "title": "Sher Shah Suri",
+   "url": "https://en.wikipedia.org/wiki/Sher_Shah_Suri",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-408": {
+   "answer": "Sur Empire",
+   "title": "Sur Empire",
+   "url": "https://en.wikipedia.org/wiki/Sur_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-409": {
+   "answer": "Sher Shah Suri's administration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sher Shah Suri",
+    "Islam Shah Suri",
+    "Tarikh-i-Sher Shahi",
+    "Sur Empire",
+    "Hemu"
+   ]
+  },
+  "in-410": {
+   "answer": "Grand Trunk Road",
+   "title": "Grand Trunk Road",
+   "url": "https://en.wikipedia.org/wiki/Grand_Trunk_Road",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-411": {
+   "answer": "Rupee",
+   "title": "Rupee",
+   "url": "https://en.wikipedia.org/wiki/Rupee",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-412": {
+   "answer": "Humayun's exile and return",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Humayun",
+    "Humayun's tomb",
+    "Battle of Kannauj",
+    "Bega Begum",
+    "Hamida Banu Begum"
+   ]
+  },
+  "in-413": {
+   "answer": "Humayun's Tomb",
+   "title": "Humayun's tomb",
+   "url": "https://en.wikipedia.org/wiki/Humayun's_tomb",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Humayun's Tomb"
+  },
+  "in-414": {
+   "answer": "Akbar",
+   "title": "Akbar",
+   "url": "https://en.wikipedia.org/wiki/Akbar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-415": {
+   "answer": "Second Battle of Panipat",
+   "title": "Second Battle of Panipat",
+   "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Panipat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-416": {
+   "answer": "Bairam Khan",
+   "title": "Bairam Khan",
+   "url": "https://en.wikipedia.org/wiki/Bairam_Khan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-417": {
+   "answer": "Akbar's conquests",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Akbar",
+    "Akbar's tomb",
+    "Muslim conquests in the Indian subcontinent",
+    "Jodhaa Akbar",
+    "Fatehpur Sikri"
+   ]
+  },
+  "in-418": {
+   "answer": "Akbar's siege of Chittorgarh",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Siege of Chittorgarh (1567–1568)",
+    "Siege of Chittorgarh (1303)",
+    "Chittorgarh",
+    "Siege of Chittorgarh",
+    "Chittor Fort"
+   ]
+  },
+  "in-419": {
+   "answer": "Akbar's Rajput policy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Rajput",
+    "Mughal–Rajput wars",
+    "Akbar",
+    "Muhammad Akbar (Mughal prince)",
+    "Maharana Pratap"
+   ]
+  },
+  "in-420": {
+   "answer": "Battle of Haldighati",
+   "title": "Battle of Haldighati",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Haldighati",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-421": {
+   "answer": "Maharana Pratap",
+   "title": "Maharana Pratap",
+   "url": "https://en.wikipedia.org/wiki/Maharana_Pratap",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-422": {
+   "answer": "Abolition of the jizya",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Jizya",
+    "India",
+    "Capital punishment",
+    "Economic history of the Arab world",
+    "History of slavery in the Muslim world"
+   ]
+  },
+  "in-423": {
+   "answer": "Mansabdar",
+   "title": "Mansabdar",
+   "url": "https://en.wikipedia.org/wiki/Mansabdar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-424": {
+   "answer": "Zabt",
+   "title": "Zabt",
+   "url": "https://en.wikipedia.org/wiki/Zabt",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-425": {
+   "answer": "Todar Mal",
+   "title": "Todar Mal",
+   "url": "https://en.wikipedia.org/wiki/Todar_Mal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-426": {
+   "answer": "Administration of Akbar",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Akbar",
+    "India Tourism Development Corporation",
+    "Birbal",
+    "Mughal Empire",
+    "Muhammad Saleh Akbar Hydari"
+   ]
+  },
+  "in-427": {
+   "answer": "Subah",
+   "title": "Subah",
+   "url": "https://en.wikipedia.org/wiki/Subah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-428": {
+   "answer": "Din-i Ilahi",
+   "title": "Din-i Ilahi",
+   "url": "https://en.wikipedia.org/wiki/Din-i_Ilahi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-429": {
+   "answer": "Ibadat Khana",
+   "title": "Ibadat Khana",
+   "url": "https://en.wikipedia.org/wiki/Ibadat_Khana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-430": {
+   "answer": "Sulh-i kul",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Din-i Ilahi",
+    "Abul Fazl",
+    "Akbar",
+    "Birbal",
+    "Majma-ul-Bahrain"
+   ]
+  },
+  "in-431": {
+   "answer": "Abu'l-Fazl",
+   "title": "Abul Fazl",
+   "url": "https://en.wikipedia.org/wiki/Abul_Fazl",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Abu'l-Fazl"
+  },
+  "in-432": {
+   "answer": "Akbarnama",
+   "title": "Akbarnama",
+   "url": "https://en.wikipedia.org/wiki/Akbarnama",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-433": {
+   "answer": "Ain-i-Akbari",
+   "title": "Ain-i-Akbari",
+   "url": "https://en.wikipedia.org/wiki/Ain-i-Akbari",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-434": {
+   "answer": "Fatehpur Sikri",
+   "title": "Fatehpur Sikri",
+   "url": "https://en.wikipedia.org/wiki/Fatehpur_Sikri",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-435": {
+   "answer": "Mughal painting",
+   "title": "Mughal painting",
+   "url": "https://en.wikipedia.org/wiki/Mughal_painting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-436": {
+   "answer": "Razmnama",
+   "title": "Razmnama",
+   "url": "https://en.wikipedia.org/wiki/Razmnama",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-437": {
+   "answer": "Navaratnas",
+   "title": "Navaratnas",
+   "url": "https://en.wikipedia.org/wiki/Navaratnas",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-438": {
+   "answer": "Tansen",
+   "title": "Tansen",
+   "url": "https://en.wikipedia.org/wiki/Tansen",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-439": {
+   "answer": "Jesuit missions to Akbar",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Jesuits",
+    "Akbar's Church",
+    "Antoni de Montserrat",
+    "Rodolfo Acquaviva",
+    "Mughal–Portuguese conflicts"
+   ]
+  },
+  "in-440": {
+   "answer": "Akbar's tomb",
+   "title": "Akbar's tomb",
+   "url": "https://en.wikipedia.org/wiki/Akbar's_tomb",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-441": {
+   "answer": "Jahangir",
+   "title": "Jahangir",
+   "url": "https://en.wikipedia.org/wiki/Jahangir",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-442": {
+   "answer": "Revolt of Khusrau",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Khusrau Mirza",
+    "Bagh-e-Khusrau",
+    "Koka Kumari Begum",
+    "Ghurid campaigns in India",
+    "Punjab, India"
+   ]
+  },
+  "in-443": {
+   "answer": "Nur Jahan",
+   "title": "Nur Jahan",
+   "url": "https://en.wikipedia.org/wiki/Nur_Jahan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-444": {
+   "answer": "Jahangirnama",
+   "title": "Tuzk-e-Jahangiri",
+   "url": "https://en.wikipedia.org/wiki/Tuzk-e-Jahangiri",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Jahangirnama"
+  },
+  "in-445": {
+   "answer": "Mughal painting under Jahangir",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Jahangir",
+    "Mughal painting",
+    "Rajput painting",
+    "Flags of the Mughal Empire",
+    "Mariam-uz-Zamani"
+   ]
+  },
+  "in-446": {
+   "answer": "Thomas Roe",
+   "title": "Thomas Roe",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Roe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-447": {
+   "answer": "Shah Jahan",
+   "title": "Shah Jahan",
+   "url": "https://en.wikipedia.org/wiki/Shah_Jahan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-448": {
+   "answer": "Taj Mahal",
+   "title": "Taj Mahal",
+   "url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-449": {
+   "answer": "Mumtaz Mahal",
+   "title": "Mumtaz Mahal",
+   "url": "https://en.wikipedia.org/wiki/Mumtaz_Mahal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-450": {
+   "answer": "Shahjahanabad",
+   "title": "Shahjahanabad",
+   "url": "https://en.wikipedia.org/wiki/Shahjahanabad",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-451": {
+   "answer": "Red Fort",
+   "title": "Red Fort",
+   "url": "https://en.wikipedia.org/wiki/Red_Fort",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-452": {
+   "answer": "Peacock Throne",
+   "title": "Peacock Throne",
+   "url": "https://en.wikipedia.org/wiki/Peacock_Throne",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-453": {
+   "answer": "Mughal architecture under Shah Jahan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mughal architecture",
+    "Shah Jahan",
+    "Shah Shuja (Mughal prince)",
+    "Nur Jahan",
+    "Shah Alam II"
+   ]
+  },
+  "in-454": {
+   "answer": "Shah Jahan's Deccan campaigns",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ahmad Shah Durrani",
+    "Shah Jahan",
+    "Bahadur Shah I",
+    "Kandahari Begum",
+    "Nur Jahan"
+   ]
+  },
+  "in-455": {
+   "answer": "Deccan famine of 1630–1632",
+   "title": "Deccan famine of 1630–1632",
+   "url": "https://en.wikipedia.org/wiki/Deccan_famine_of_1630%E2%80%931632",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-456": {
+   "answer": "Dara Shikoh",
+   "title": "Dara Shikoh",
+   "url": "https://en.wikipedia.org/wiki/Dara_Shikoh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-457": {
+   "answer": "Mughal war of succession",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Mughal war of succession",
+   "suggestions": [
+    "Mughal war of succession (1658–1659)",
+    "Mughal war of succession (1707–1709)",
+    "Mughal war of succession (1712–1720)"
+   ]
+  },
+  "in-458": {
+   "answer": "Aurangzeb",
+   "title": "Aurangzeb",
+   "url": "https://en.wikipedia.org/wiki/Aurangzeb",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-459": {
+   "answer": "Aurangzeb's religious policy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Demographics of India",
+    "Aurangzeb",
+    "Aurangzeb: The Man and the Myth",
+    "Guru Tegh Bahadur",
+    "Religious policy of the Mughals after Akbar"
+   ]
+  },
+  "in-460": {
+   "answer": "Reimposition of the jizya",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Aurangzeb: The Man and the Myth",
+    "Farrukhsiyar",
+    "Aurangzeb",
+    "Gokula Jat",
+    "Religious policy of the Mughals after Akbar"
+   ]
   }
  }
 }
