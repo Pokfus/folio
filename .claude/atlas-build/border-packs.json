@@ -12,6 +12,11 @@
         "uk_1945": { "label": "Kingdom of Great Britain", "cliopatria": ["Kingdom of Great Britain"], "years": [1945], "cards": ["ww2-168"], "why": "ww2-168: the United Kingdom and its colonies in 1945, at the end of Churchill's wartime premiership" }
       }
     },
+    "byeonhan": {
+      "states": {
+        "byeonhan": { "label": "Byeonhan", "cliopatria": ["Byeonhan"], "years": [370], "cards": ["ko-136"], "why": "ko-136: the Byeonhan confederacy, the later Gaya lands, beside Baekje in 370" }
+      }
+    },
     "france-fifth": {
       "states": {
         "france_fifth": { "label": "French Fifth Republic", "cliopatria": ["French Fifth Republic"], "years": [1959], "cards": ["ww2-197"], "why": "ww2-197: France and its territories at the height of de Gaulle's presidency" }
@@ -19,7 +24,12 @@
     },
     "goguryeo": {
       "states": {
-        "goguryeo": { "label": "Goguryeo", "cliopatria": ["Goguryeo"], "years": [480], "cards": ["ko-106"], "why": "ko-106: the kingdom at its greatest extent; Cliopatria's rows of 480–489 and 523–554 are its largest (408,926 km²), and 480 is the first year of them." }
+        "goguryeo": { "label": "Goguryeo", "cliopatria": ["Goguryeo"], "years": [370,480], "cards": ["ko-106","ko-136"], "why": "ko-106: the kingdom at its greatest extent; Cliopatria's rows of 480–489 and 523–554 are its largest (408,926 km²), and 480 is the first year of them." }
+      }
+    },
+    "jinhan": {
+      "states": {
+        "jinhan": { "label": "Jinhan", "cliopatria": ["Jinhan"], "years": [370], "cards": ["ko-136"], "why": "ko-136: the Jinhan confederacy, from which Silla grew, beside Baekje in 370; Cliopatria has no Silla row before 378" }
       }
     },
     "prc": {
