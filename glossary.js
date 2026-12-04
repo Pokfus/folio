@@ -14013,7 +14013,10 @@ window.GLOSSARY = {
 "Jean_Joseph_Marie_Amiot": "",
 "Lionel_Giles": "",
 "Jesus": "",
-"Baltic_states": ""
+"Baltic_states": "",
+"Crocodilopolis": "",
+"Ministry_of_Tourism_and_Antiquities": "",
+"Phoenix_(mythology)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -30251,7 +30254,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sun_Bin": ["Sun Pin"],
 "Jean_Joseph_Marie_Amiot": ["Joseph Amiot","Joseph-Marie Amiot","Père Amiot","Amiot"],
 "Jesus": ["Jesus of Nazareth"],
-"Baltic_states": ["Baltic States","Baltic countries","Baltic republics","Baltics"]
+"Baltic_states": ["Baltic States","Baltic countries","Baltic republics","Baltics"],
+"Phoenix_(mythology)": ["phoenix"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -30532,7 +30536,8 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Doctrine_of_lapse": true,
 "Blowing_from_a_gun": true,
 "Drain_of_Wealth_Theory": true,
-"Hill_station": true
+"Hill_station": true,
+"Phoenix_(mythology)": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -44549,7 +44554,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Jean_Joseph_Marie_Amiot": ["person","religion","history","france","literature"],
 "Lionel_Giles": ["person","literature","history","britain","writing"],
 "Jesus": ["person","religion","history","christianity","judaea"],
-"Baltic_states": ["place","geography","history","politics","europe","baltic states"]
+"Baltic_states": ["place","geography","history","politics","europe","baltic states"],
+"Crocodilopolis": ["place","city","egypt","faiyum","religion"],
+"Ministry_of_Tourism_and_Antiquities": ["institution","government","egypt","archaeology","tourism"],
+"Phoenix_(mythology)": ["creature","mythology","religion","greece","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
