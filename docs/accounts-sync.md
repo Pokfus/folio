@@ -312,3 +312,32 @@ and `.mode-switch` are DELETED rather than left unreachable. The **Project W rou
 (`PAGES.warofages`, its `PAGE_META` row, `ADMIN_ROUTES` and the `valid` entry are untouched), so
 putting its tab back is one markup block in `index.html`.
 **📖 `docs/accounts-sync.md` — READ BEFORE TOUCHING SIGN-IN, THE PROGRESS BLOB OR THE RECONCILE.**
+
+## Progress is never overwritten by an older copy (2026-12-04)
+
+Reported: study on a tablet did not appear on the phone, and after refreshing the tablet it was gone there too.
+Two faults in a row. The push waited for six QUIET seconds after the last save, so a session answered at a brisk
+pace was sent only once the reader stopped, and a tablet put down at "Session complete" froze the page before the
+timer fired. The phone then pushed its own older blob, which bumped `updated_at`, and the tablet's next boot read
+that as "another device wrote" and adopted the server copy over its own unsent study.
+
+- **`S._supaBase`** (device-local, like `_supaTs`; cleared on sign-out) holds one hash per field (`supaHash` over
+  `stableJson`) of the blob this device last agreed with the server. `supaMerge(local, server, base, keepLocal)`
+  takes the server's copy of a field only this device left alone, keeps a field only this device changed, and
+  sends a field BOTH changed to `supaMergeField`: cards per id by the newest `last` (then `reps`), numbers by the
+  larger, a day record (`d` / `date` / `last`) by the later day, otherwise the larger counts, maps unioned. Where
+  there is no baseline (a device that synced before this existed), conflicts prefer the server, as before, but
+  maps and cards are still unioned, so no review is dropped. A deletion made on one device can come back when
+  the other device changed the same field too. That is the price of never dropping a review.
+- **Every push is conditional**: `PATCH …&updated_at=eq.<_supaTs>`. When another device wrote in between, no
+  row matches, and `supaPushNow` pulls, merges and pushes the merge (up to twice). A stale open tab can no
+  longer write over a newer copy.
+- **Prompt pushes**: 2.5 s after a save, never more than 15 s behind a reader who keeps answering
+  (`supaQueuePush`), immediately at "Session complete" (`supaFlush` in `renderComplete`), and on
+  `visibilitychange` → hidden and `pagehide` (`keepalive` when the body is under 60 KB).
+- **Pull on return**: a device brought back to the front after more than 20 s runs `supaReconcile` (not during
+  `#study`). The boot uses the same function. Push and reconcile are serialised (`supaSerial`).
+- `supaAfterSignIn` merges instead of adopting when the device's progress is already this account's.
+- Guarded by `.claude/test-account-switch.js` section 6b (the reported sequence on two devices). Section 6's
+  slow pull is now 12 s, past `HOME_BOOT_CAP_MS`, because home shows its placard until boot settles.
+  Re-run after touching `supaPush`, `supaMerge`, `supaReconcile` or `supaAfterSignIn`.

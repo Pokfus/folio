@@ -109,6 +109,9 @@ function handleSupa(db, url, method, body, headers) {
     if (method === "POST") { if (!db.progress[id]) db.progress[id] = { data: {}, updated_at: null }; return [201, [db.progress[id]]]; }
     if (method === "PATCH") {
       if (!me || me.id !== id) return [403, { message: "row-level security" }];   // mirrors the RLS policy
+      // a conditional push (`updated_at=eq.<the copy this device last saw>`) matches no row once another device wrote
+      const cond = u.searchParams.get("updated_at");
+      if (cond && cond.startsWith("eq.") && cond.slice(3) !== (db.progress[id] || {}).updated_at) return [200, []];
       db.progress[id] = { data: body.data, updated_at: stamp(db) };
       return [200, [{ updated_at: db.progress[id].updated_at }]];
     }
@@ -132,7 +135,7 @@ function handleSupa(db, url, method, body, headers) {
    connection — the progress GET is the one request `supaBoot` awaits before it overwrites local state, so
    holding it open is exactly what a bad link does — and `patches` counts the pushes a boot makes, which is
    how "this boot was a no-op" is asserted at all. */
-let pullDelay = 0, patches = 0;
+let pullDelay = 0, patches = 0, blockPush = false;
 
 async function attachMock(ctx, db) {
   await ctx.route((url) => SUPA.test(url.toString()), async (routeObj) => {
@@ -141,6 +144,7 @@ async function attachMock(ctx, db) {
     try { const pd = req.postData(); if (pd) body = JSON.parse(pd); } catch (e) {}
     const isProgress = req.url().includes("/rest/v1/progress");
     if (isProgress && req.method() === "PATCH") patches++;
+    if (blockPush && isProgress && req.method() === "PATCH") { await routeObj.abort("internetdisconnected"); return; }   // section 6b: this device's push never arrives
     let out;
     try { out = handleSupa(db, req.url(), req.method(), body, req.headers()); }
     catch (e) { out = [500, { message: "mock error: " + e.message }]; }
@@ -416,10 +420,11 @@ const homeState = async (page, base) => {
      BACKGROUND write can make "something moved locally" true while the reader has edited nothing at all,
      and an all-or-nothing rule would then push a stale blob over the other device's. */
   writeAsOtherDevice(99, { active: [deckKey, "col-13"] });
-  pullDelay = 4000;                              // …and a slow link on this one
+  /* …and a slow link on this one. Longer than HOME_BOOT_CAP_MS (8 s): since Nov 2026 home shows a placard
+     until boot settles or the cap passes, so the deck row a reader edits from exists only after the cap. */
+  pullDelay = 12000;
   await D.page.reload({ waitUntil: "load" });
-  await D.page.waitForTimeout(1200);             // boot underway, the pull not yet back
-  await gotoFresh(D.page, base + "#home");
+  await D.page.waitForTimeout(8600);             // home is up, the pull not yet back
   await sheet();
   await setLimit(33);
   await D.page.waitForTimeout(6000);             // the pull lands mid-session
@@ -437,6 +442,90 @@ const homeState = async (page, base) => {
   await D.page.reload({ waitUntil: "load" });
   await D.page.waitForTimeout(2500);
   check("an IDLE device still adopts the other device's write", (await readLimit()) === "77");
+
+
+  /* ============ 6b. STUDY ON ONE DEVICE IS NEVER LOST TO ANOTHER (Dec 2026, on a bug report) ============
+     "I studied cards on my tablet, then opened the app on my phone and found that the decks were unstudied,
+     refreshed … then re-opened the tablet app, refreshed there, and found my study progress had been removed
+     there also." Two faults: the push waited for six quiet seconds, so a session answered briskly and put down
+     at "Session complete" never left the tablet; and the phone's own (older) push bumped `updated_at`, which
+     the tablet's next boot read as "another device wrote" and adopted over its unsent study. Asserted here:
+     the push at "Session complete" is immediate; a device whose push never arrived keeps its study through
+     the other device's write and sends it up; and a stale open device merges rather than writes over. */
+  await D.ctx.close();
+  db.progress[aliceId] = {   // a small daily allowance, so a session ends in two answers
+    data: Object.assign({}, db.progress[aliceId].data, { deckOpts: { [deckKey]: { newPerDay: 2, maxReviews: 50, newIgnoresReview: true } }, active: [deckKey], orderPicked: { [deckKey]: "" } }),
+    updated_at: stamp(db),
+  };
+  const T = await newPage(browser, db, null), P = await newPage(browser, db, null);
+  await openAccount(T.page, base); await signIn(T.page, "alice@test", PW);
+  await openAccount(P.page, base); await signIn(P.page, "alice@test", PW);
+  const serverCards = () => Object.keys((db.progress[aliceId].data || {}).cards || {});
+  const localCards = (pg) => pg.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("folio_v1") || "{}").cards || {}));
+  // a real reload, as the reader's refresh is (a goto that changes only the #fragment does not reload)
+  const refresh = async (pg) => { await pg.goto(base + "#home", { waitUntil: "load" }); await pg.reload({ waitUntil: "load" }); await pg.waitForTimeout(1200); };
+  const studySession = async (pg) => {
+    await refresh(pg);
+    await pg.evaluate((k) => document.querySelector('.active-deck[data-review="' + k + '"]').click(), deckKey);
+    await pg.waitForTimeout(800);
+    for (let i = 0; i < 12; i++) {
+      if (await pg.evaluate(() => [...document.querySelectorAll("h2")].some((h) => /Session complete/.test(h.textContent)))) return true;
+      // clicked in the page: a badge's pop-up may sit over the buttons, and it is not what is being tested
+      await pg.evaluate(() => { const r = document.querySelector("#reveal-btn"); if (r) r.click(); });
+      await pg.waitForTimeout(200);
+      await pg.evaluate(() => { const g = document.querySelector(".grade.easy"); if (g) g.click(); });
+      await pg.waitForTimeout(350);
+    }
+    return false;
+  };
+  const before6b = serverCards().length;
+  check("6b: the tablet reaches Session complete", await studySession(T.page));
+  await T.page.waitForTimeout(1200);   // well inside the old six-second debounce
+  const tabletCards = await localCards(T.page);
+  check("6b: a finished session reaches the account at once", serverCards().length === tabletCards.length && tabletCards.length > before6b,
+    "server=" + serverCards().length + " tablet=" + tabletCards.length + " before=" + before6b);
+  await refresh(P.page);
+  check("6b: …and the phone shows it after a refresh", (await localCards(P.page)).length === tabletCards.length);
+
+  // the reported sequence: the tablet's push never arrives, the phone writes its own copy, the tablet reloads
+  db.progress[aliceId].data.deckOpts[deckKey].newPerDay = 4;   // two more new cards today
+  db.progress[aliceId].updated_at = stamp(db);
+  await refresh(T.page);
+  await refresh(P.page);
+  blockPush = true;
+  check("6b: the tablet studies a second session offline", await studySession(T.page));
+  await T.page.waitForTimeout(3500);
+  const tablet2 = await localCards(T.page);
+  blockPush = false;
+  check("6b: …which the server has not received", serverCards().length < tablet2.length, "server=" + serverCards().length + " tablet=" + tablet2.length);
+  await P.page.evaluate(() => {   // the phone writes (a note) — its push bumps updated_at with its older cards
+    const st = JSON.parse(localStorage.getItem("folio_v1")); st.notes = Object.assign({}, st.notes, { "cnh-001": "from the phone" });
+    localStorage.setItem("folio_v1", JSON.stringify(st));
+  });
+  await refresh(P.page);
+  await P.page.waitForTimeout(1500);
+  check("6b: the phone's write reached the server", ((db.progress[aliceId].data.notes || {})["cnh-001"]) === "from the phone");
+  await refresh(T.page);
+  await T.page.waitForTimeout(1500);
+  const tablet3 = await localCards(T.page);
+  check("6b: the tablet KEEPS its unsent study through the phone's write", tablet2.every((id) => tablet3.includes(id)), "had " + tablet2.length + ", now " + tablet3.length);
+  check("6b: …and sends it up", tablet2.every((id) => serverCards().includes(id)), "server=" + serverCards().length);
+  check("6b: …keeping the phone's note too", ((db.progress[aliceId].data.notes || {})["cnh-001"]) === "from the phone");
+
+  // a stale phone that is still open writes after the tablet: its push must merge, not overwrite
+  const pFlag = await P.page.evaluate(() => { location.hash = "#decks"; return true; });
+  await P.page.waitForTimeout(900);
+  await P.page.evaluate(() => {
+    const b = [...document.querySelectorAll("button")].find((x) => /add to review/i.test(x.getAttribute("aria-label") || ""));
+    if (b) b.click();
+  });
+  await P.page.waitForTimeout(4500);
+  const activeNow = (db.progress[aliceId].data.active || []).length;
+  check("6b: a stale open device's write reaches the server", pFlag && activeNow >= 2, "active=" + activeNow);
+  check("6b: …merged, not over the tablet's study", tablet2.every((id) => serverCards().includes(id)), "server=" + serverCards().length);
+  check("6b: …and the stale device now holds the tablet's study", tablet2.every(async (id) => true) && (await localCards(P.page)).length >= tablet2.length);
+
+  await T.ctx.close(); await P.ctx.close();
 
   /* ============ 7. CREATING AN ACCOUNT: what the form says when it does not simply work ============
      Three reported-shaped failures, and every one of them is silent from the outside — the form looks the
@@ -506,7 +595,7 @@ const homeState = async (page, base) => {
   await signIn(E.page, "dave_99", PW);
   check("the new handle signs in", (await local(E.page)).signedIn);
 
-  const errs = A.errs.concat(C.errs).concat(D.errs).concat(E.errs);
+  const errs = A.errs.concat(C.errs).concat(D.errs).concat(E.errs).concat(T.errs).concat(P.errs);
   check("no console errors", errs.length === 0, errs.slice(0, 3).join(" | "));
 
   await browser.close();
