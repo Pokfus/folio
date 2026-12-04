@@ -4919,5 +4919,10 @@
   {"ch":14,"in":"text","from":"reflectively, \"Too had, too bad","to":"reflectively, \"Too bad, too bad","kind":"scan misreading","why":"b read as h; the phrase is repeated; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'Too bad, too bad'"},
   {"ch":16,"in":"text","from":"vouchsafe that this my hook fall not","to":"vouchsafe that this my book fall not","kind":"scan misreading","why":"b read as h; 'this my hook' cannot be meant; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'this my book'"},
   {"ch":3,"in":"text","from":"The~annals of this Ninth Crusade","to":"The annals of this Ninth Crusade","kind":"typo","why":"a tilde typed for a space"}
+ ],
+ "procopius-wars": [
+  {"ch":20,"in":"text","from":"told them them the whole","to":"told them the whole","kind":"typo","why":"a doubled word at a line turn in the Loeb (Gutenberg 16765 and both OCRs print it)"},
+  {"ch":23,"in":"text","from":"commanding detatchments of","to":"commanding detachments of","kind":"typo","why":"non-word in the Loeb printing; 'detachments' everywhere else in the book"},
+  {"ch":47,"in":"text","from":"orderly flight nor ot anything","to":"orderly flight nor of anything","kind":"typo","why":"'ot' for 'of' in the Loeb printing (all three OCRs read it); 'nor of anything else'"}
  ]
 }
