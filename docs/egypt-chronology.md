@@ -284,6 +284,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Dispute's copy, P 3024 / the Eloquent Peasant's, P 3025 (the Berlin museum's dates) | c. 1853 – 1806 BCE / c. 1976 – 1794 BCE | the Staatliche Museen zu Berlin (`eg-161`, `eg-163`) |
 | the Twelfth Dynasty (conventional) | c. 1985 – 1773 BCE | the Art Institute of Chicago, after Shaw (`eg-175`) |
 | the Instruction of Amenemhat copied (the 18th – 20th Dynasties) / the Satire of the Trades copied | c. 1543 – 1080 BCE / c. 1500 – 550 BCE | Vachala 2013 (`eg-178`, `eg-179`) |
+| Sinuhe's copy, P 3022 (the Berlin museum's date) | c. 1807 – 1798 BCE | the Staatliche Museen zu Berlin (`eg-181`) |
 | Shaw's reigns king by king (where the Art Institute prints none) | — | the Bibliotheca Alexandrina's kings list, after Shaw 2000 (`eg-125`, `eg-126`, `eg-130`) |
 
 ## Chronology pins
@@ -412,4 +413,5 @@ eg-163: 1976; 1794
 eg-175: 1985; 1773
 eg-178: 1543; 1080
 eg-179: 1500; 550
+eg-181: 1807; 1798
 ```

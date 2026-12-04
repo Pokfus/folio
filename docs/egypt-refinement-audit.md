@@ -260,9 +260,9 @@ rows for the stories `eg-101`–`eg-200` tell, each PROVISIONAL until the batch 
 | The Eloquent Peasant | the peasant Khunanup robbed on the road and pleading nine times before the steward Rensi, set in the reign of the Heracleopolitan king Nebkaure; copies of the late Middle Kingdom — **provisional, B11–B20** | `eg-163` | `eg-141` | — |
 | The Prophecy of Neferti | the sage Neferti foretelling at Sneferu's court a time of chaos and a saviour king, "Ameny", from the south; told as literature composed for Amenemhat I's rule, read by many as propaganda for him; the earliest copy of the Eighteenth Dynasty (Papyrus Hermitage 1116B) — **provisional, B11–B20** | `eg-171` | `eg-176`, `eg-175` | — |
 | The Instruction of Amenemhat and the king's murder | the dead king speaking to his son Senusret of an attack in his bedchamber at night; composed early in the Twelfth Dynasty, copies mostly of the New Kingdom; whether Amenemhat I was murdered is read from it and from Sinuhe, and argued — **provisional, B11–B20** | `eg-178` | `eg-176`, `eg-180`, `eg-181` | — |
-| The Story of Sinuhe | the courtier who flees on news of Amenemhat I's death, lives among the Retjenu, and returns to Senusret I's court to be buried in Egypt; a literary tale, its oldest copies of the late Twelfth and Thirteenth Dynasties (papyri in Berlin), told as fiction set in real reigns — **provisional, B11–B20** | `eg-181` | `eg-176`, `eg-180`, `eg-178` | — |
+| The Story of Sinuhe | the courtier who flees on news of Amenemhat I's death, lives among the Retjenu, and returns to Senusret I's court to be buried in Egypt; a literary tale, its fullest copy, Berlin P 3022 (B), dated by the museum c. 1807 – 1798 BCE, and the Ramesseum papyrus P 10499 (R) c. 1976 – 1794 BCE (Gardiner 1916 held B the older); told as fiction set in real reigns — **confirmed, B19** | `eg-181` | `eg-176`, `eg-180`, `eg-178` | — |
 | Herodotus's Sesostris | Sesostris conquering Asia and Europe, setting up stelae in the lands he took and leaving the Colchians as a colony (Herodotus 2.102–110, c. 430 BCE); Diodorus's Sesoösis; Manetho's Sesostris of the Twelfth Dynasty, who "conquered all Asia in nine years" (Africanus's excerpt); a composite figure, after Senusret I and III and later conquering kings, in the modern view — **provisional, B11–B20** | — | `eg-180`, `eg-188`, `eg-175` | `eg-540` (its own card) |
-| Herodotus's Labyrinth and Lake Moeris | the Labyrinth near the lake, of 3,000 rooms, half underground, greater than the pyramids (Herodotus 2.148, c. 430 BCE; Strabo 17.1.37; Diodorus); the lake a work of men, dug by a king Moeris, with two pyramids standing in it (2.149); the Labyrinth identified with Amenemhat III's pyramid temple at Hawara, the "pyramids" with his colossi at Biahmu, the lake a natural one fed by the Bahr Yusuf — **provisional, B11–B20** | `eg-197`, `eg-185` | `eg-196` | — |
+| Herodotus's Labyrinth and Lake Moeris | the Labyrinth near the lake, of 3,000 rooms, half underground, greater than the pyramids (Herodotus 2.148, c. 430 BCE; Strabo 17.1.37; Diodorus); the lake a work of men, dug by a king Moeris, with two pyramids standing in it (2.149); the Labyrinth identified with Amenemhat III's pyramid temple at Hawara, the "pyramids" with his colossi at Biahmu, the lake a natural one fed by the Bahr Yusuf (Strabo already judged it a work of nature) — **confirmed for the lake, B19**; the Labyrinth provisional until `eg-197` | `eg-197`, `eg-185` | `eg-196` | — |
 
 ## Working a card
 
@@ -353,7 +353,7 @@ from main on 2026-12-04, with the second hundred's 33 protected cards in the blo
 | B16 | The First Intermediate Period (`eg-first-intermediate`) | `eg-151`–`eg-160` | 10 | 61 | 42 | **done 2026-12-04** |
 | B17 | The First Intermediate Period (`eg-first-intermediate`) | `eg-161`–`eg-170` | 10 | 60 | 27 | **done 2026-12-04** |
 | B18 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-171`–`eg-180` | 10 | 63 | 41 | **done 2026-12-04** |
-| B19 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-181`–`eg-190` | 10 | 63 | 32 | — |
+| B19 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-181`–`eg-190` | 10 | 63 | 32 | **done 2026-12-04** |
 | B20 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-191`–`eg-200` | 10 | 68 | 49 | — |
 | B21 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-201`–`eg-210` | 10 | 56 | 50 | — |
 | B22 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-211`–`eg-220` | 10 | 56 | 49 | — |
@@ -490,6 +490,7 @@ none.
 - B16: `eg-151` none; `eg-152` none; `eg-153` none; `eg-154` none; `eg-155` none; `eg-156` none; `eg-157` none; `eg-158` none; `eg-159` none; `eg-160` ok (as each agent judged).
 - B17: `eg-161` none; `eg-162` none; `eg-163` none; `eg-164` none; `eg-165` ok (check its "about 1900 BCE" against a page); `eg-166` none; `eg-167` none; `eg-168` ok; `eg-169` none; `eg-170` ok (as each agent judged).
 - B18: `eg-171` ok (a LACMA ostracon of the text); `eg-172` ok (a Met boat model from the tomb); `eg-173` ok (one scene of the sarcophagus; a photograph of the whole would be better); `eg-174` none; `eg-175` none; `eg-176` ok; `eg-177` none (a photograph of the Lisht North pyramid, captioned as the pyramid, not the city); `eg-178` **fix the description** (a facsimile photographed in an exhibition, described as the British Museum's papyrus); `eg-179` none; `eg-180` ok (as each agent judged).
+- B19: `eg-181` none; `eg-182` ok; `eg-183` ok (the usurped seated colossus in Berlin); `eg-184` ok; `eg-185` ok (a NASA view of the Faiyum and Lake Qarun); `eg-186` none (a photograph of Senusret II's pyramid would serve); `eg-187` none; `eg-188` ok (a sphinx head with the lined face); `eg-189` none; `eg-190` none on the card (the glossary's Newberry drawing is faint) (as each agent judged).
 
 ## Glossary candidates
 
@@ -1245,3 +1246,36 @@ Metropolitan Museum's reckonings, not Shaw's (Mentuhotep IV 1992 – 1985, Amene
 Shaw); `eg-176`'s co-regency row (c. 1961 – 1952) is printed on no page the agent could open. `eg-180`'s main question (the
 Heliopolis obelisk) shares its clue with `eg-214`'s first phrasing — the obelisk is the king's best-known monument, so
 `eg-214` should steer when its batch comes. `eg-177`: Itjtawy unlocated; a point, if one is wanted, would be a guess at Lisht.
+
+### B19 — `eg-181`–`eg-190`, the Middle Kingdom: the Story of Sinuhe to Djehutihotep (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; of 102 cited URLs (47 distinct) all answered, and one source (`eg-189`'s de Morgan) was read as having none
+because "[in French]" stood before the full stop — moved behind it, as the house form has it; no citation mismatch; every
+field equal to its draft but the benign `undatable: false`. Five are protected (`eg-183`, `eg-184`, `eg-188`, `eg-189`,
+`eg-190`): no date line in their patches, the 45 lines diffed after the apply (none differs). Lead edits: two sentences that
+opened on "One" reworded (`eg-185`, `eg-187`), "12th Dynasty" spelt out in `eg-188`'s main question, and one of `eg-185`'s
+sentences shortened after the apply (mean sentence length 0.1 over). The `Q.sibling` note on `eg-188` (a hidden tomb at Abydos
+beneath the Mountain-of-Anubis, 43% against `eg-440`'s El Qurn) is kept: another place, another king. Ten glossary entries
+rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-181` Story of Sinuhe | 3 | 7 → 7 | Empty line → "Copied c. 1807 – 1798 BCE", the Berlin museum's date for P 3022 (B), the fullest copy; the old dynasty dating of the papyrus and "into the Ramesside age" out; Retenu → the house form Retjenu; Gardiner 1916 for the text, the reigns from Shaw in prose |
+| `eg-182` White Chapel | 4 | 6 → 6 | "Built c. 1971 – 1926 BCE" (Senusret I's reign on Digital Karnak's scheme) and a size row struck, line empty; the rebuilding of 1937 – 1938 in prose; the nome list, the double throne and the change to a bark station as clues |
+| `eg-183` Amenemhat II | 4 | 6 → 6 | Protected line kept: the Met's 1919 – 1885, Shaw's 1911 – 1877 beside it, attributed; Khentkhetwer's Punt voyage left to `eg-888`; the Memphis annals (Iwai and Iasy, the 1,554 captives) and the Tod treasure as clues; Marcus cited with Crossref's year |
+| `eg-184` Senusret II | 4 | 6 → 7 | Protected line kept: the Met's 1887 – 1878, Shaw's 1877 – 1870 beside it; Breasted's "50 years of prosperity" out; Hapu's Aswan inscription, the Wadi Gasus stela and Ramesses II's stone-robbing at Lahun as clues |
+| `eg-185` Lake Moeris | 4 | 6 → 6 | Line empty on purpose (the one dated level, the geologists' Moeris stage of 5.4 – 4.0 thousand years ago, is a lake older than Herodotus's; in prose, attributed); Diodorus's and Herodotus's details untangled; the Amenemhat III reservoir attributed to Brown (1892), who called it speculation |
+| `eg-186` El Lahun | 4 | 6 → 7 | "Built c. 1887 – 1878 BCE" (the Met's reign span) struck, line empty, both reigns in prose; Petrie's distances out; the rock core, the shafts to the south and the town's plan as clues |
+| `eg-187` Lahun Papyri | 4 | 6 → 6 | Line empty (no page dates the archive); the household lists corrected from Griffith (the old card garbled Hera's family); the Sothis letter as an anchor with a span, not a pin; the hymns left to `eg-915` |
+| `eg-188` Senusret III | 3 | 7 → 8 | Protected line kept: the Met's 1878 – 1840, Shaw's 1870 – 1831 beside it; the old main question was `eg-194`'s Semna clue word for word, replaced (the mature face, the cataract canal of year 8, the Abydos tomb); the co-regency told as debated |
+| `eg-189` Khnumhotep III | 5 | 6 → 8 | Protected line kept; the Beni Hasan son and the Dahshur vizier no longer the same man as fact (a register rates the link weak); the Aamu painting left to `eg-165`; de Morgan's Dahshur report for the mastaba |
+| `eg-190` Djehutihotep | 5 | 7 → 8 | Protected line kept; Hatnub left to `eg-170`; the colossus's unsourced 7 m and 60 – 80 tonnes dropped for the text's 13 cubits; "born under Amenemhat II, died under Senusret III" attributed to Griffith and Newberry |
+
+Read by eye. **Myth register**: the Story of Sinuhe confirmed as literature with the Berlin museum's dates (`eg-181`);
+Herodotus's Lake Moeris confirmed and told in his voice (`eg-185`). **For the owner**: the protected lines of `eg-183`,
+`eg-184`, `eg-188`, `eg-189` and `eg-190` are the Metropolitan Museum's reckonings, not Shaw's (Amenemhat II 1911 – 1877,
+Senusret II 1877 – 1870, Senusret III 1870 – 1831); `eg-184`'s "Death c. 1878 BCE" only repeats the Met's end year, and
+`eg-189`'s and `eg-190`'s lines are reign bounds standing in for an office and a life no source dates (`eg-189`'s tomb names
+Amenemhat III's pyramid, so its 1840 may be too early). `eg-182`'s locator marks the whole of Karnak (the chapel stands in
+the Open Air Museum).
