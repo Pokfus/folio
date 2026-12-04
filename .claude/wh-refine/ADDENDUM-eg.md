@@ -13,9 +13,18 @@
   writer (precheck runs add-card.js --dry-run for you); never git.
 - The `eg-` cards carry NO Chinese name: leave `hanzi`, `traditional`, `pinyin` out of the patch (they stay "").
 
+## Think it through — RETIRED (2026-12-04)
+OMIT `why` from the patch: the owner removed Think it through from every card but the hand-curated wh-001–070.
+Every source must therefore be pointed at by a marker in the BACKGROUND (two markers side by side are allowed).
+
 ## PROTECTED date lines (refined in another thread — leave them alone)
 eg-051 Narmer, 052 Menes, 058 Hor-Aha, 059 Djer, 060 Den, 061 Merneith, 062 Djet, 068 Peribsen, 093 Djoser,
-095 Imhotep, 097 Sekhemkhet, 099 Sneferu.
+095 Imhotep, 097 Sekhemkhet, 099 Sneferu; and, from the second hundred, 103 Khufu, 104 Hemiunu, 107 Djedefre,
+108 Khafre, 111 Menkaure, 116 Hetepheres I, 117 Khentkaus I, 119 Userkaf, 122 Sahure, 125 Nyuserre Ini, 126 Unas,
+129 Teti, 130 Pepi I, 131 Pepi II, 144 Meryibre Khety, 146 Intef the Elder, 148 Intef II, 149 Tefibi, 150 Ankhtifi,
+151 Khety I, 168 Mentuhotep II, 172 Meketre, 173 Kawit, 174 Mentuhotep IV, 176 Amenemhat I, 180 Senusret I,
+183 Amenemhat II, 184 Senusret II, 188 Senusret III, 189 Khnumhotep III, 190 Djehutihotep, 196 Amenemhat III,
+199 Sobekneferu. The full list is the `protected-cards` block of docs/egypt-refinement-audit.md.
 - The patch must NOT contain `answerDate`, `undatable` or `timeline` (precheck fails it).
 - Give `"pins"` and `"chronology"` from the line AS IT STANDS in cur/<id>.json.
 - The lines may name men in labels ("Aha succeeds") or carry notes: never "fix" them. But the BACKGROUND must

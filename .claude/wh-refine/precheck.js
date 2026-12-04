@@ -33,7 +33,9 @@ process.argv = [process.argv[0], AUDIT, "--card=" + id];
 require(path.join(REPO, ".claude", AUDIT));
 console.log = log;
 lines.filter((l) => /^\s{4}\S/.test(l)).forEach((l) => {
-  if (/W\.not-why|Q\.sibling|P\.protected|Z\.reading\?/.test(l)) console.log("  note " + l.trim()); else fail("audit " + l.trim());
+  /* W.count is a note since 2026-12-04: Think it through was removed from every card but the hand-curated
+     wh-001–070 (cb03dcc4), so a refinement draft carries no `why` */
+  if (/W\.not-why|W\.count|Q\.sibling|P\.protected|Z\.reading\?/.test(l)) console.log("  note " + l.trim()); else fail("audit " + l.trim());
 });
 /* 2a. a PROTECTED card (China: the individuals whose date lines another thread refines; the audit sets
    global.AUDIT_PROTECTED) — its patch may not carry the date line, its undatable flag or its timeline */

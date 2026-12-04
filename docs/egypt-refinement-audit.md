@@ -32,9 +32,10 @@ reader can judge is read by eye and recorded in the ledger at the foot of this f
   at most 2 (3 only on a card about that text); at least half modern scholarship (a museum record counts); at
   most one source per non-English language, each with its chip; every URL curled; every key quote read on the
   page fetched; every source pointed at by a marker.
-- **Think it through**: exactly 3 FAQs, written apart from the background (4-gram overlap aims under 25%, a
-  fault at 50%), each answer 12–60 words with explicit numbered markers into the card's own list. **No `eg-`
-  card had any before this pass** (`W.count` on all 1000): each batch writes them.
+- **Think it through**: **retired on 2026-12-04.** The first hundred wrote three FAQs a card; that day the owner
+  removed Think it through from every card but the hand-curated `wh-001`–`wh-070` (`cb03dcc4`), so from the
+  second hundred on a draft carries no `why`, `W.count` is a note (`precheck.js`), and every source must be
+  pointed at from the background itself.
 - **Date line**: ≤ 4 rows, labels ≤ 16 characters naming no man, place, text, dynasty or state, era on every
   year under 1000, `c.` in front of a range, only dates (no counts, sizes or populations), start and end as
   completely as the sources allow; agrees with `docs/egypt-chronology.md` and its pins. **Except on a
@@ -135,7 +136,7 @@ cards leaned on what is not open. The rule:
 That thread covers `eg-`: `node .claude/person-cards.js --list` lists 136 Egyptian individuals, 45 of them
 already carrying the person template (checked 2026-11-29). The list is the tool's `individual` and `legendary`
 rows plus every card tagged `ruler` or `person` it does not catch, confirmed against main on 2026-11-29 for the
-first hundred (the snapshot of each line is the run's `protected.json`). `eg-audit.js` reads the block below: on
+first hundred and on 2026-12-04 for the second (33 more, every one an `individual` row; no `ruler` or `person` tag it misses) (the snapshot of each line is the run's `protected.json`). `eg-audit.js` reads the block below: on
 these cards it sets the date line's own findings aside (one `P.protected` note counts them) but still checks
 that the background carries every year on the line (`D.not-in-prose`) and the pins; `precheck.js` fails a
 draft whose patch carries `answerDate`, `undatable` or `timeline` for one of them.
@@ -153,6 +154,39 @@ eg-093 Djoser                 (individual)
 eg-095 Imhotep                (individual)
 eg-097 Sekhemkhet             (individual)
 eg-099 Sneferu                (individual)
+eg-103 Khufu                  (individual)
+eg-104 Hemiunu                (individual)
+eg-107 Djedefre               (individual)
+eg-108 Khafre                 (individual)
+eg-111 Menkaure               (individual)
+eg-116 Hetepheres I           (individual; the line is empty)
+eg-117 Khentkaus I            (individual; the line is empty)
+eg-119 Userkaf                (individual)
+eg-122 Sahure                 (individual)
+eg-125 Nyuserre Ini           (individual)
+eg-126 Unas                   (individual)
+eg-129 Teti                   (individual)
+eg-130 Pepi I                 (individual)
+eg-131 Pepi II                (individual)
+eg-144 Meryibre Khety         (individual)
+eg-146 Intef the Elder        (individual; the line is empty)
+eg-148 Intef II               (individual)
+eg-149 Tefibi                 (individual; the line is empty)
+eg-150 Ankhtifi               (individual)
+eg-151 Khety I                (individual)
+eg-168 Mentuhotep II          (individual)
+eg-172 Meketre                (individual)
+eg-173 Kawit                  (individual)
+eg-174 Mentuhotep IV          (individual)
+eg-176 Amenemhat I            (individual)
+eg-180 Senusret I             (individual)
+eg-183 Amenemhat II           (individual)
+eg-184 Senusret II            (individual)
+eg-188 Senusret III           (individual)
+eg-189 Khnumhotep III         (individual)
+eg-190 Djehutihotep           (individual)
+eg-196 Amenemhat III          (individual)
+eg-199 Sobekneferu            (individual)
 ```
 
 - The draft's patch omits `answerDate`, `undatable` and `timeline`; its `pins` and `chronology` are read from
@@ -190,7 +224,8 @@ register, the card is fixed — or the register is, with a source — in the sam
 **The attestations below were set in Batch 0 from the standard accounts and were PROVISIONAL**: each is
 confirmed or corrected, with its source, by the batch that drafts the row's own card (or the first card that
 tells it), and marked so. After the first hundred every Batch 0 row is confirmed, corrected or confirmed in part, and
-five rows were added.
+five rows were added. **The second hundred's Batch 0 (2026-12-04)** widened the Cheops and Westcar rows and added twelve
+rows for the stories `eg-101`–`eg-200` tell, each PROVISIONAL until the batch that drafts its card confirms it.
 
 | story | versions and earliest attestation | own card | mentioned on | outside the hundred |
 |---|---|---|---|---|
@@ -203,8 +238,8 @@ five rows were added.
 | The Scorpion King(s) | a king "Scorpion" on the Scorpion Macehead from Hierakonpolis (Naqada III), called Scorpion II by some; a "Scorpion I" read by Dreyer from Tomb U-j's labels and pots, a reading others reject — confirmed B5 (`eg-046`, `eg-048`: Scorpion I the excavator's reading of Tomb U-j's tags, hedged) | `eg-048` | `eg-046`, `eg-050`, `eg-053` | — |
 | Osiris buried at Abydos | Djer's tomb at Umm el-Qa'ab taken as the tomb of Osiris from the Middle Kingdom on, with offerings left there for two thousand years (the pottery the site's Arabic name recalls); the Osiris bed found in it is a later, Thirteenth-Dynasty work — confirmed B6 and B7 (`eg-059`: Zinn 2020 for the Middle Kingdom and the Thirteenth-Dynasty bed, against Petrie's "26th Dynasty"; `eg-063`: Budka 2026 for the offering pottery behind the site's name) | — | `eg-059`, `eg-063` | — |
 | Herodotus on the Nile and the Delta | the Delta "the gift of the river", land the Nile laid down (Herodotus 2.5, c. 430 BCE); his account of the flood and its causes (2.19–27) — confirmed B1 (`eg-002`, `eg-005`: 2.5, "the river's gift", his own verdict on the priests' account; `eg-001` cites 2.12, `eg-003` 2.19) | — | `eg-001`, `eg-002`, `eg-003`, `eg-005` | — |
-| Herodotus on Cheops and the pyramids | Cheops closing the temples and driving the people to build his pyramid, a hundred thousand men in three-month shifts for twenty years (Herodotus 2.124–126, c. 430 BCE), a story told some two thousand years after Khufu; against it, the workers' town and the Diary of Merer — confirmed in part B10 (`eg-098`: the temples shut for 106 years and the pyramids named after the shepherd Philitis, 2.124–128); the hundred thousand men is `eg-103`'s, outside the hundred | — | `eg-091`, `eg-098` | `eg-103`, `eg-114`, `eg-115` |
-| The Westcar Papyrus tales | Sneferu boated by twenty girls in fishnet, the lost pendant parted by the waters; Khufu and the magician Djedi; the birth of the Fifth Dynasty's first kings — told in a papyrus copied in the Second Intermediate Period (the Hyksos era), set in the Fourth Dynasty — in part B10 (`eg-099`: the tale "composed between the Middle Kingdom and the Second Intermediate Period", the Garstang Museum's page; the copy date on no page reached, the Berlin record unreachable; `eg-098`'s Khufu-and-the-magician phrasing withdrawn as `eg-103`'s clue) | — | `eg-098`, `eg-099` | `eg-103` |
+| Herodotus on Cheops and the pyramids | Cheops closing the temples and driving the people to build his pyramid, a hundred thousand men in three-month shifts for twenty years (Herodotus 2.124–126, c. 430 BCE), a story told some two thousand years after Khufu; against it, the workers' town and the Diary of Merer — confirmed in part B10 (`eg-098`: the temples shut for 106 years and the pyramids named after the shepherd Philitis, 2.124–128); the hundred thousand men is `eg-103`'s, outside the hundred. **Provisional for B11–B20**: Cheops setting his daughter to earn stones (2.126), Chephren ruling the same way for 56 years with a pyramid smaller than his brother's (2.127), the Egyptians hating to name either (2.128) | `eg-103` | `eg-091`, `eg-098`, `eg-105`, `eg-108`, `eg-109`, `eg-114`, `eg-115` | — |
+| The Westcar Papyrus tales | Sneferu boated by twenty girls in fishnet, the lost pendant parted by the waters; Khufu and the magician Djedi; the birth of the Fifth Dynasty's first kings — told in a papyrus copied in the Second Intermediate Period (the Hyksos era), set in the Fourth Dynasty — in part B10 (`eg-099`: the tale "composed between the Middle Kingdom and the Second Intermediate Period", the Garstang Museum's page; the copy date on no page reached, the Berlin record unreachable; `eg-098`'s Khufu-and-the-magician phrasing withdrawn as `eg-103`'s clue). **Provisional for B11–B20**: the papyrus Berlin P 3033; Djedi rejoining a severed head and refusing to try it on a man; Ruddedet, a priest's wife, bearing Ra's triplets Userkaf, Sahure and Neferirkare — a story of the Fifth Dynasty's legitimacy, not a record of its origin; Ruddedet identified with Khentkaus I only by some modern scholars | `eg-121` | `eg-098`, `eg-099`, `eg-103`, `eg-117`, `eg-118`, `eg-119`, `eg-122` | — |
 | Peribsen's Seth name | Peribsen's serekh topped by the Seth animal, not the falcon; explained as a "Seth rebellion" or a civil war (a modern hypothesis), as a religious or regional choice, or left open — confirmed B7 (`eg-068`, `eg-067`: the "Seth rebellion" one modern reading beside a Horus–Seth balance; `eg-073` tells Khasekhemwy's Horus-and-Seth seals instead) | `eg-068` | `eg-067`, `eg-073` | — |
 | The epagomenal days and the births of the gods | five days added to the 360, on which Osiris, Horus, Seth, Isis and Nephthys were born; Plutarch tells how Thoth won them from the moon at draughts (*On Isis and Osiris*, c. 100 CE); the days named as the gods' birthdays already in Egyptian texts (the Pyramid Texts' "five epagomenal days") — confirmed B9 (`eg-084`: Plutarch's Hermes and the moon at draughts; Herodotus on the Egyptian year; the calendar papyri of the 14th–13th centuries BCE naming the days) | `eg-084` | — | — |
 | Djoser and the Famine Stela | a seven-year famine under Djoser ended by Khnum of Elephantine: an inscription on Sehel island carved under the Ptolemies, some two thousand years later, set in Djoser's reign — confirmed B10 (`eg-093`, from Budge's 1912 translation: a Ptolemaic inscription set in Djoser's reign); `eg-085` does not tell it | — | `eg-085` | — |
@@ -214,6 +249,18 @@ five rows were added.
 | Cambyses' lost army | the Persian army sent against the Ammonians swallowed by a sandstorm, the Ammonians' account as Herodotus reports it (3.26) — new B1, kept off `eg-009`'s questions | — | `eg-009` | `eg-563` |
 | Isis and the papyrus boat | crocodiles sparing anyone in a papyrus boat because Isis searched the swamps in one for Osiris's body (Plutarch, *On Isis and Osiris* 18, c. 100 CE) — new B9 | — | `eg-086` | — |
 | Sesoösis and the nomes | Diodorus's king Sesoösis dividing Egypt into 36 nomes, each under a nomarch (Diodorus 1.54.3, the *Library* completed c. 30 BCE); Strabo's 10 + 10 + 16 (17.1.3) — new B8, told on `eg-079` as Diodorus's, the king not identified | — | `eg-079` | — |
+| Mycerinus the just king | Mycerinus reopening the temples, given six years by the oracle of Buto, burying his daughter in a gilded wooden cow at Saïs (Herodotus 2.129–133, c. 430 BCE); the Greek tale that the courtesan Rhodopis built the third pyramid, which Herodotus himself rejects (2.134) — **provisional, B11–B20** | — | `eg-111`, `eg-112` | — |
+| Nitocris | a queen who avenged her brother by drowning his murderers at a feast in an underground hall, then threw herself into a room of ashes (Herodotus 2.100, c. 430 BCE); Manetho's Nitocris, the last ruler of the Sixth Dynasty, "the noblest and loveliest woman of her time", builder of the third pyramid (Africanus's excerpt); the Turin King List's Neitiqerty, read since Ryholt (2000) as a male king whose name was misread — **provisional, B11–B20** | — | `eg-128` | `eg-801` |
+| Pepi II's long reign | Manetho's Phiops, who came to the throne at six and reigned to his hundredth year (Africanus's excerpt); the Turin King List's figure, damaged, read as 90 and more years; the highest year his monuments attest is far lower, and some scholars give him some 64 years — **provisional, B11–B20** | — | `eg-131`, `eg-128` | — |
+| Famine in the First Intermediate Period | Ankhtifi's tomb at el-Moalla: all Upper Egypt dying of hunger and people eating their children, the nomarch alone feeding them (his autobiography, contemporary); read as a record of famine, and of the 4.2-kiloyear drought, or as a stock boast of the good official in hard times — **provisional, B11–B20** | — | `eg-150`, `eg-139`, `eg-153` | — |
+| The Admonitions of Ipuwer as history | a sage's lament of a land upside down, "the river is blood", servants become masters; one copy, Papyrus Leiden I 344, of the Nineteenth Dynasty, composed in the Middle Kingdom or later; read by some as an eyewitness of the First Intermediate Period (Gardiner 1909) and by others as a description of the plagues of the Exodus — both readings of a literary text, now read by most as literature with a topos of chaos — **provisional, B11–B20** | `eg-160` | `eg-153`, `eg-159` | — |
+| The Teaching for King Merykara | a king of Heracleopolis, a Khety, instructing his son Merykara on kingship, the Asiatics and the sack of Thinis; copies of the Eighteenth Dynasty (papyri in St Petersburg, Moscow and Copenhagen); composed in the Heracleopolitan period or, in another view, in the Twelfth Dynasty as literature — **provisional, B11–B20** | `eg-162` | `eg-141`, `eg-144`, `eg-145`, `eg-165`, `eg-169` | — |
+| The Eloquent Peasant | the peasant Khunanup robbed on the road and pleading nine times before the steward Rensi, set in the reign of the Heracleopolitan king Nebkaure; copies of the late Middle Kingdom — **provisional, B11–B20** | `eg-163` | `eg-141` | — |
+| The Prophecy of Neferti | the sage Neferti foretelling at Sneferu's court a time of chaos and a saviour king, "Ameny", from the south; told as literature composed for Amenemhat I's rule, read by many as propaganda for him; the earliest copy of the Eighteenth Dynasty (Papyrus Hermitage 1116B) — **provisional, B11–B20** | `eg-171` | `eg-176`, `eg-175` | — |
+| The Instruction of Amenemhat and the king's murder | the dead king speaking to his son Senusret of an attack in his bedchamber at night; composed early in the Twelfth Dynasty, copies mostly of the New Kingdom; whether Amenemhat I was murdered is read from it and from Sinuhe, and argued — **provisional, B11–B20** | `eg-178` | `eg-176`, `eg-180`, `eg-181` | — |
+| The Story of Sinuhe | the courtier who flees on news of Amenemhat I's death, lives among the Retjenu, and returns to Senusret I's court to be buried in Egypt; a literary tale, its oldest copies of the late Twelfth and Thirteenth Dynasties (papyri in Berlin), told as fiction set in real reigns — **provisional, B11–B20** | `eg-181` | `eg-176`, `eg-180`, `eg-178` | — |
+| Herodotus's Sesostris | Sesostris conquering Asia and Europe, setting up stelae in the lands he took and leaving the Colchians as a colony (Herodotus 2.102–110, c. 430 BCE); Diodorus's Sesoösis; Manetho's Sesostris of the Twelfth Dynasty, who "conquered all Asia in nine years" (Africanus's excerpt); a composite figure, after Senusret I and III and later conquering kings, in the modern view — **provisional, B11–B20** | — | `eg-180`, `eg-188`, `eg-175` | `eg-540` (its own card) |
+| Herodotus's Labyrinth and Lake Moeris | the Labyrinth near the lake, of 3,000 rooms, half underground, greater than the pyramids (Herodotus 2.148, c. 430 BCE; Strabo 17.1.37; Diodorus); the lake a work of men, dug by a king Moeris, with two pyramids standing in it (2.149); the Labyrinth identified with Amenemhat III's pyramid temple at Hawara, the "pyramids" with his colossi at Biahmu, the lake a natural one fed by the Bahr Yusuf — **provisional, B11–B20** | `eg-197`, `eg-185` | `eg-196` | — |
 
 ## Working a card
 
@@ -281,7 +328,8 @@ the Batch 0 ledger entry.
 
 Ten cards each, in plan order. "Sources" is the number of sources the ten cards carried before the batch;
 "findings" the baseline count from `eg-audit.js --worst` (findings summed over the ten cards, the `P.protected`
-notes not counted); batches are done in plan order unless the user says otherwise.
+notes not counted); batches are done in plan order unless the user says otherwise. The B11–B20 rows were recomputed
+from main on 2026-12-04, with the second hundred's 33 protected cards in the block (their date-line findings set aside).
 
 | batch | deck | cards | n | sources | findings | state |
 |---|---|---|---|---|---|---|
@@ -295,16 +343,16 @@ notes not counted); batches are done in plan order unless the user says otherwis
 | B8 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-071`–`eg-080` | 10 | 62 | 55 | **done 2026-11-29** |
 | B9 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-081`–`eg-090` | 10 | 62 | 55 | **done 2026-11-29** |
 | B10 | The Old Kingdom (`eg-old-kingdom`) | `eg-091`–`eg-100` | 10 | 72 | 49 | **done 2026-11-29** |
-| B11 | The Old Kingdom (`eg-old-kingdom`) | `eg-101`–`eg-110` | 10 | 72 | 51 | — |
-| B12 | The Old Kingdom (`eg-old-kingdom`) | `eg-111`–`eg-120` | 10 | 63 | 58 | — |
-| B13 | The Old Kingdom (`eg-old-kingdom`) | `eg-121`–`eg-130` | 10 | 61 | 52 | — |
-| B14 | The Old Kingdom (`eg-old-kingdom`) | `eg-131`–`eg-140` | 10 | 59 | 44 | — |
-| B15 | The First Intermediate Period (`eg-first-intermediate`) | `eg-141`–`eg-150` | 10 | 63 | 38 | — |
-| B16 | The First Intermediate Period (`eg-first-intermediate`) | `eg-151`–`eg-160` | 10 | 59 | 42 | — |
-| B17 | The First Intermediate Period (`eg-first-intermediate`) | `eg-161`–`eg-170` | 10 | 60 | 28 | — |
+| B11 | The Old Kingdom (`eg-old-kingdom`) | `eg-101`–`eg-110` | 10 | 76 | 43 | — |
+| B12 | The Old Kingdom (`eg-old-kingdom`) | `eg-111`–`eg-120` | 10 | 68 | 49 | — |
+| B13 | The Old Kingdom (`eg-old-kingdom`) | `eg-121`–`eg-130` | 10 | 67 | 49 | — |
+| B14 | The Old Kingdom (`eg-old-kingdom`) | `eg-131`–`eg-140` | 10 | 60 | 40 | — |
+| B15 | The First Intermediate Period (`eg-first-intermediate`) | `eg-141`–`eg-150` | 10 | 64 | 36 | — |
+| B16 | The First Intermediate Period (`eg-first-intermediate`) | `eg-151`–`eg-160` | 10 | 61 | 42 | — |
+| B17 | The First Intermediate Period (`eg-first-intermediate`) | `eg-161`–`eg-170` | 10 | 60 | 27 | — |
 | B18 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-171`–`eg-180` | 10 | 63 | 41 | — |
-| B19 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-181`–`eg-190` | 10 | 60 | 32 | — |
-| B20 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-191`–`eg-200` | 10 | 60 | 60 | — |
+| B19 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-181`–`eg-190` | 10 | 63 | 32 | — |
+| B20 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-191`–`eg-200` | 10 | 68 | 49 | — |
 | B21 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-201`–`eg-210` | 10 | 56 | 50 | — |
 | B22 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-211`–`eg-220` | 10 | 56 | 49 | — |
 | B23 | The Second Intermediate Period (`eg-second-intermediate`) | `eg-221`–`eg-230` | 10 | 58 | 48 | — |
@@ -907,3 +955,31 @@ Pyramid, or none); `eg-004` carries a region locator on a concept card; `eg-037`
 is at the site's south-eastern tip, HK31); `eg-046` Tomb U-j and `eg-039` Cemetery U share Umm el-Qa'ab's. Kept: `eg-012`, `015`,
 `019`, `036`, `040`, `042`, `048`, `050`, `058`–`060`, `063`, `066`, `069`, `070`, `081`, `087`–`089`, `093`, `096`, `097`, `099`,
 `100` (each judged the site, or the right place for the card).
+
+### Batch 0 for the second hundred — `eg-101`–`eg-200` (2026-12-04)
+
+`#858` (the first hundred) is merged; this run branches from `main`. **Protected lines**: `person-cards.js --list` re-run
+against main lists 33 individuals in the hundred, every one an `individual` row (Khufu to Sobekneferu); no card tagged
+`ruler` or `person` escapes it. All 33 are in the `protected-cards` block, their lines pinned as they stand (29 pins; the
+lines of `eg-116`, `eg-117`, `eg-146` and `eg-149` are empty) and snapshotted with the first hundred's twelve (45 cards)
+to the run's `protected.json` by a snapshot script that reads the block itself. **Seen at once, for the owner**: the
+Old Kingdom lines follow Shaw's table as the Art Institute of Chicago prints it (Khufu c. 2589 – 2566, Teti c. 2345 –
+2323, Pepi II c. 2278 – 2184), but the Middle Kingdom lines do not — `eg-180` Senusret I c. 1961 – 1917 against the
+page's c. 1956 – 1911, `eg-183` Amenemhat II c. 1919 – 1885 against c. 1911 – 1877, `eg-184` Senusret II c. 1887 – 1878
+against c. 1877 – 1870, `eg-188` Senusret III c. 1878 – 1840 against c. 1870 – 1831; the drafts give both, attributed.
+The same page prints the Old Kingdom as c. 2686 – **2125** BCE, where this file's provisional row says c. 2686 – 2160.
+**Myth register**: the Cheops and Westcar rows widened and twelve provisional rows added (Mycerinus, Nitocris, Pepi II's
+reign, the First Intermediate famine, Ipuwer, Merykara, the Eloquent Peasant, Neferti, the Instruction of Amenemhat,
+Sinuhe, Herodotus's Sesostris, the Labyrinth and Lake Moeris). **Spellings**: 26 rows added (Pepi, Teti, Userkaf,
+Sahure, Nyuserre, Khentkaus, Khety, Intef, Heracleopolis, Itjtawy, Lisht, Lahun, Beni Hasan, Hatnub, Merykara, Neferti,
+Ipuwer, Sobekneferu, Wepwawet, Medjay, Djehutihotep, Dendera, Qaw el-Kebir, Meketre, Kawit, Ankhtifi); existing slugs
+are the house forms (Heracleopolis, Merykara; `Kahun_Papyri` keeps Kahun alias-only). The baseline over the hundred:
+28 cards with a variant, 84 hits with the glossary entries (Herakleopolis on eleven cards, Niuserre on three, Merikare,
+Cheops, Mycerinus, Phiops, Pepy). **The B11–B20 rows** recomputed from main. **Hosts**: Wikimedia Commons and
+Wikipedia's API answered 429, so pictures and locators stay paused; the Art Institute, IFAO, archive.org, the Museo
+Egizio, the Louvre, Europe PMC, OpenEdition, ISAC, LacusCurtius, Perseus, the ministry and AERA answered; the British
+Museum and the RMO 403, the Met's pages and Brooklyn 429, Persée 503. **Think it through is retired**: earlier today the
+owner removed it from every card but the hand-curated `wh-001`–`wh-070` (`cb03dcc4`, its changelog line "only the
+hand-curated World History sets remain"), so this hundred's drafts carry no `why` and `precheck.js` reads `W.count` as a
+note. **For the owner**: that removal left 29 of the first hundred's cards with a source only a Think-it-through answer
+pointed at (`S.unreferenced` in `eg-audit.js --range=eg-001:eg-100`); this run leaves them. Nothing on any card changed.

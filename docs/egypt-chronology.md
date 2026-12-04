@@ -177,6 +177,32 @@ becomes an alias.
 | Pschent | | Double Crown, sekhemty | |
 | Sed festival | | heb-sed, Heb Sed | |
 | Kush | Cush | | |
+| Pepi | Pepy, Phiops, Piopi | Meryre, Neferkare | the slugs `Pepi_I_Meryre`, `Pepi_II_Neferkare`; Phiops is Manetho's form, named as his (B11–B20) |
+| Teti | Othoes | | Othoes is Manetho's form, named as his |
+| Userkaf | Usercheres, Weserkaf | | |
+| Sahure | Sahura, Sephres | | |
+| Nyuserre | Niuserre, Neuserre, Niuserra, Nuserre, Rathures | Ini, Izi | the slug is `Nyuserre_Ini` |
+| Khentkaus | Khentkawes, Khentkaues | | |
+| Khety | Akhtoy, Achthoes, Akhthoes, Kheti | | |
+| Intef | Inyotef, Antef | | |
+| Heracleopolis | Herakleopolis | Ihnasya el-Medina, Nen-nesut | the slug's form (`Heracleopolis_Magna`) |
+| Itjtawy | Itj-tawy, Ithtowe, Itjtawi | | |
+| Lisht | | el-Lisht | |
+| Lahun | Illahun | El Lahun, Kahun | the slug is `El_Lahun`; Kahun is the town's name since Petrie and the papyri slug's (`Kahun_Papyri`) |
+| Beni Hasan | Beni Hassan, Benihasan, Bani Hasan | | |
+| Hatnub | | | |
+| Merykara | Merikare, Merykare | | the slug's form (`Teaching_for_King_Merykara`) |
+| Neferti | Neferty, Neferrohu | | |
+| Ipuwer | Ipuur | | |
+| Sobekneferu | Sebekneferu, Sobeknefrure, Scemiophris | Neferusobek | |
+| Wepwawet | Upuaut, Wepawet, Ophois | | |
+| Medjay | Medjai, Mazoi | | |
+| Djehutihotep | Thuthotep, Djehutyhotep, Tehutihetep | | |
+| Dendera | Denderah, Dendereh | Tentyra, Tentyris | |
+| Qaw el-Kebir | Qau el-Kebir | Antaeopolis | |
+| Meketre | Meketra | Meket-Re | |
+| Kawit | Kauit | | |
+| Ankhtifi | Ankhtyfy, Ankhtify | | |
 
 ## The first hundred (`eg-001`–`eg-100`)
 
@@ -262,6 +288,35 @@ eg-093: 2686; 2667
 eg-095: 2686; 2667
 eg-097: 2667
 eg-099: 2613; 2589
+eg-103: 2589; 2566
+eg-104: 2589; 2566
+eg-107: 2566; 2558
+eg-108: 2558; 2532
+eg-111: 2532
+eg-119: 2494; 2487
+eg-122: 2487; 2475
+eg-125: 2445; 2421
+eg-126: 2375; 2345
+eg-129: 2345; 2323
+eg-130: 2321; 2287
+eg-131: 2278; 2184
+eg-144: 2100
+eg-148: 2108; 2059
+eg-150: 2100
+eg-151: 2160; 2055
+eg-168: 2055; 2004
+eg-172: 2000; 1981; 1975
+eg-173: 2051; 2030
+eg-174: 1988; 1981
+eg-176: 1981; 1952; 1961
+eg-180: 1961; 1917
+eg-183: 1919; 1885
+eg-184: 1887; 1878
+eg-188: 1878; 1840
+eg-189: 1887; 1840
+eg-190: 1919; 1840
+eg-196: 1855; 1808
+eg-199: 1782; 1778
 eg-010: 14,500; 5,000
 eg-012: 21,000; 17,000; 13,553; 13,100
 eg-013: 33,370; 31,980
