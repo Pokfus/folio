@@ -115,6 +115,7 @@ passed a checker.
 | `.claude/card-links.js` `checkWhyMarkers` | an answer's markers are explicit and have an entry behind them; enforced by `add-card-links.js`, `add-card.js` and `add-sources.js` |
 | `.claude/add-sources.js` | counts a Think-it-through answer's markers as references, and takes the new `why` in the same batch as the list its markers point into |
 | `.claude/add-card.js --replace` | a PATCH over a shipped card, the merged card then held to every rule a new card is — the one writer for a card refined end to end |
+| `.claude/audit-gate.js` | (2026-12-04) this audit as `add-card.js`'s GATE: every card written is audited (its collection's wrapper, else these rules under its prefix) and refused on any finding that is not a lead (`isLead` in `greece-audit.js`); on `--replace` only a NEW fault is refused. A new card never needs this audit run after it |
 | `.claude/test-why-markers.js` | answer markers survive `wireFootnotes` without shifting the abstract's (Playwright) |
 | `docs/greece-chronology.md` | the dates and spellings, with a `chronology-pins` block `greece-audit.js` checks |
 

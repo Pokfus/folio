@@ -203,7 +203,10 @@ have not this session.
 - **The next cards**: `node .claude/next-cards.js <prefix> [n]` prints the next `n` unwritten plan
   lines with their deck ids — no need to open the plan file to find them.
 - **Write one card**: `node .claude/add-card.js <card.json> <deckId>` (**always pass the deck id**, or
-  it files into China). **It also resolves the card's Wikipedia article** and writes it as `wiki` (see
+  it files into China). **It also runs the collection's refinement audit on the card and refuses any fault** (2026-12-04,
+  `.claude/audit-gate.js`: the greece-audit rules — author caps, half modern, no date in a question, the date
+  line's rules, … — through the gr/wh/rm/cnh/eg wrapper, else under the card's own prefix; leads only print; on
+  `--replace` a fault the shipped card already had is a lead, a new one refused). No flag skips it. **It also resolves the card's Wikipedia article** and writes it as `wiki` (see
   "Wikipedia links" below) — read its output: a link marked CHECK wants a glance, "no dedicated article"
   is a normal answer, and "NOT RESOLVED" prints the command that finishes it. **Write one term**: `node .claude/add-glossary.js <entry.json>` — it
   **overwrites an existing term in silence**, so grep `glossary.js` for the slug first.
