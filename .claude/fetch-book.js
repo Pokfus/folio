@@ -29062,6 +29062,207 @@ const BOOKS = {
     },
   },
 
+  "zhuangzi": {
+    title: "Zhuangzi",
+    subtitle: "The Writings of Kwang-dze",
+    author: "Zhuangzi",
+    translator: "James Legge",
+    edition: "The Sacred Books of the East, Vols. XXXIX and XL: The Texts of Tâoism, Parts I and II, Clarendon Press, Oxford, 1891",
+    written: "4th–3rd century BCE",
+    year: -400,
+
+    /* ---------- THE LICENCE ----------
+       Legge published the translation at Oxford in 1891, in two volumes of the Sacred Books of the East, and died in
+       1897: public domain everywhere. The Chinese work is more than two thousand years old.
+
+       NO TRANSCRIPTION EXISTS THAT FOLIO CAN USE (Dec 2026): Wikisource's "The Writings of Kwang-dze" is a red link and
+       its index over volume XL has 31 pages; Gutenberg holds only Giles's translation; sacred-texts.com (Hare's
+       transcription) is behind a Cloudflare challenge from here, and ctext.org adapts the translations it carries
+       (the Book of Rites' finding). So the text is read by the `ocrvote` layout off FOUR archive.org scans of each
+       volume, one setting: the Boston Public Library's copy as the primary, a second Internet Archive scan (`fmax`),
+       the University of Michigan's, and Motilal Banarsidass's photographic reprint. `ocr.volumes` votes the two volumes
+       one after the other: Books I–XVII are in volume XXXIX (after the Tâo Teh King), XVIII–XXXIII in volume XL.
+       ---------- WHAT IS TAKEN ----------
+       The thirty-three Books. Not taken: Legge's preface and introduction, his introductory notes on each Book
+       (vol. XXXIX pp. 127–162 and the like), the footnotes, which the engine drops with their marks, the Tâo Teh King
+       and the Thâi-Shang tractate and other texts the two volumes also carry, and the appendices. */
+    rights:
+      "Public domain worldwide. James Legge published this translation at Oxford in 1891 — before 1929, so its " +
+      "United States copyright has expired — and he died in 1897, so it is out of copyright wherever the term runs " +
+      "for the author's life plus seventy or even a hundred years. The Chinese work is more than two thousand years " +
+      "old. Legge's introduction, his notes on each Book and his footnotes are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/sacredbooksofeas39oxfo",
+
+    about: [
+      "<b>Zhuangzi</b> — Zhuang Zhou, 'Master Zhuang' — lived in the fourth century BCE, in the state of Song, " +
+        "and with Laozi is counted the founder of Daoist thought. Where the Confucians and Mohists argued over how " +
+        "to order the state, he laughed at the argument itself: every judgement of right and wrong, great and " +
+        "small, life and death depends on where one stands, and the sage lets go of all of them to wander at ease " +
+        "with the Way. He makes the case in stories — the giant fish Kun that becomes the bird Peng, the dream of " +
+        "being a butterfly, the cook whose knife never dulls because it follows the ox's joints, the joy of the " +
+        "fishes in the river Hao — and in mock dialogues in which Confucius is often the one being taught.",
+      "<b>The book is the work of his school as well as his own.</b> Its thirty-three Books are the arrangement " +
+        "of the commentator Guo Xiang (died 312 CE): seven Inner Books, generally taken to be closest to Zhuangzi " +
+        "himself, fifteen Outer Books and eleven Miscellaneous Books, written by followers and others over the " +
+        "next century or more.",
+      "<b>The translation</b> is James Legge's (1815–1897), the first professor of Chinese at Oxford, published " +
+        "in 1891 in volumes XXXIX and XL of <i>The Sacred Books of the East</i>. His names are in his own " +
+        "romanisation, kept here: <i>Kwang-dze</i> is Zhuangzi, <i>Lao-dze</i> or <i>Lao Tan</i> Laozi, " +
+        "<i>Hui-dze</i> Huizi, <i>Lieh-dze</i> Liezi, <i>Kung-ni</i> Confucius, <i>Dze-kung</i> Zigong, " +
+        "<i>Hwang-Ti</i> the Yellow Emperor, <i>Khwan</i> and <i>Phang</i> Kun and Peng, and the states <i>Khu</i> and <i>Khi</i> are Chu and Qi. The " +
+        "numbered paragraphs are his.",
+      "<b>How this text was made.</b> No transcription of Legge's version was available, so it was read off " +
+        "four scans of the 1891 printing and voted word by word. His accents and italic letters are lost, and " +
+        "the old letter he wrote in names such as <i>Kwang-dze</i> is given as d; some rare names may still be " +
+        "misread. His introduction, his notes on each Book and his footnotes are not included.",
+    ],
+
+    /* WHAT THE VOTE AND zhuangziPost LEAVE (Dec 2026). The footnotes that reached the body go first. Then the names
+       that came through in a shape no rule reads, each put in Legge's form as the index of volume XL prints it (read
+       off the fmax scan, pp. 325–356): an italic letter the scans read as A, £, / or a backslash, his ü read as ti or
+       li, his î read as l. A name whose reading was not settled is left as the vote gave it. */
+    reFixes: [
+      [/Kun Mang\?,/g, "Kun Mang,", "a footnote mark read as ? (Book XII, par. 12)"],
+      [/<\/p>\n<p>Apparently a gross meaning attached by Hui-dze to Kwang-dze’s 236 CRT o an a(?=<\/p>)/g, "", "a footnote and the page's foot, set as a paragraph at the end of Book V"],
+      [/Nan-kwo z-khi/g, "Nan-kwo Dze-khi", "Nan-kwo Ȝze-khî, the Ȝ and the italic kh lost (Book II's opening)"],
+      [/Knowledge\? had/g, "Knowledge had", "a footnote mark read as ? (Book XXII's opening)"],
+      [/Hali Wu-kwei|Hsü Wa-kwei/g, "Hsü Wu-kwei", "Hsü Wu-kwei misread (Book XXIV)"],
+      [/Nii Shang/g, "Nü Shang", "Nü Shang, ü read as ii (Book XXIV)"],
+      [/to Kh, Kieh\? spoke/g, "to Khu, I Kieh spoke", "Khû and Î Kieh, the û and Î lost and a footnote mark read as ? (Book XXV's opening)"],
+      [/went to Au, Kieh-yu, the madman of AA,/g, "went to Khu, Kieh-yü, the madman of Khu,", "the italic Kh of Khû read as A, twice (Book IV, par. 9)"],
+      [/Kieh-yü 2,/g, "Kieh-yü,", "a footnote figure left standing (Book VII)"],
+      [/ See in par\. 7, Book II, where Hsü-ao is mentioned, though not Dhung-£ih\. See the Shu, III, ii\.<\/p>\n<p>2 I take jjiir here as = j;—a meaning given in the Khang-hsi dictionary\. /g, " ", "three footnotes that reached the body, breaking a sentence (Book IV)"],
+      [/ An ex-1 Black, red, azure \(green, blue, or black\), white, and yellow\. traordinary/g, " An extraordinary", "a footnote inside a word broken at the page's end (Book VIII)"],
+      [/<\/p>\n<p>1 See the usage of the two characters Za Re in the Shih King, I, ii, Ode\. /g, " ", "a footnote that reached the body, breaking a sentence (Book XIV)"],
+      [/<\/p>\n<p>2 It served its purpose there, but had not been put in its place with any special object\. /g, " ", "a footnote that reached the body, breaking a sentence (Book XIX)"],
+      [/ in-1 The Tao; called C C, in Bk- Par- 5- terview/g, " interview", "a footnote inside a word broken at the page's end (Book XX)"],
+      [/\n<blockquote><p>1 Confucius\.<br>\[39\] Y<\/p><\/blockquote>\n<p>/g, "\n<p>", "a footnote and the printer's signature mark [39] Y, set as a block between two paragraphs (Book XII)"],
+      [/\n<blockquote><p>1 A clause of uncertain meaning\.<br>\[40\] D<\/p><\/blockquote>\n<p>/g, "\n<p>", "a footnote and the printer's signature mark [40] D (Book XX)"],
+      [/\b1-liao\b/g, "I-liao", "Î-liâo of Shih-nan: the Î read as a figure"],
+      [/\bT[Aä]o\b/g, "Tao", "Tâo: the â read as A"],
+      [/'\.Is\b/g, "'Is", "a speck read as a stop (Book XXI)"],
+      [/\bLi,when\b/g, "Lu, when", "Lû, the space lost (Book XXI)"],
+      [/(?<![\w-])Yti(?![\w-])/g, "Yü", "Yü (Shun's successor; the lord of Yü): ü read as ti"],
+      [/(?<![\w-])(?:Ytieh|Ylieh|Ytteh)(?![\w])/g, "Yüeh", "Yüeh (the state; Fû Yüeh; the butcher Yüeh): ü read as ti or li"],
+      [/(?<![\w-])Ylin Kiang\b/g, "Yün Kiang", "Yün Kiang, 'Cloud-chief' (Book XI): ü read as li"],
+      [/(?<![\w-])Hsl(?![\w])/g, "Hsi", "Hsî (Pâi-lî Hsî, Hsî Phang): î read as l"],
+      [/(?<=[\s(-])Tl(?![\w])/g, "Ti", "Tî (Hwang-Tî, Mo Tî, 'O Tî'): î read as l"],
+      [/\bAao's\b/g, "Kao's", "Kâo Wǎn the lutist (Book II): the italic K read as A"],
+      [/\bAdu dreaming\b/g, "Kau dreaming", "Kâu, Zhuangzi's own name, in the butterfly dream (Book II)"],
+      [/\bAun Mang\b/g, "Kun Mang", "Kun Mang, a name for the primal ether (Book XII)"],
+      [/\bAun Kti\\\\\\,/g, "Khun Khiu,", "the Khun Khiû (the Spring and Autumn), sixth of the six Books (Book XIV)"],
+      [/(?<![\w-])Kku(?![\w])/g, "Khu", "Khû, the state of Chu"],
+      [/(?<![\w-])Kh&amp;(?![\w\\])/g, "Khu", "Khû, the state of Chu: the û read as &"],
+      [/(?<![\w-])Kkm(?![\w])/g, "Khin", "Khin, the state of Qin"],
+      [/\bbetween (?:Kha\.\\\\|KAan|Kan|Khan,) and Dhai\b/g, "between Khan and Dhai", "Khan and Ȝhâi, the states of Chen and Cai, where Confucius was besieged"],
+      [/\bShang and K&amp;\\\\;/g, "Shang and Kau;", "Kâu, the state of Zhou (Book XX)"],
+      [/\bKang-sang Kh\\\\,/g, "Kang-sang Khu,", "Kǎng-sang Khû (Book XXIII)"],
+      [/\brobber Ki\\\\(?= )/g, "robber Kih", "Kih the robber (Book X)"],
+      [/\bKieh and K'\\\\\\(?= )/g, "Kieh and Kih", "Kieh and Kih (Book XI)"],
+      [/\bKieh and KAu each\b/g, "Kieh and Kau each", "Kieh and Kâu, the tyrants (Book XXIX)"],
+      [/\bAleh or Kau\b/g, "Kieh or Kau", "the same, the K of Kieh read as A, i as l"],
+      [/\bTao K\\}\\ said\b/g, "Tao Kih said", "Tâo Kih, the robber (Book XXIX)"],
+      [/\bKha Hu, K\\ Kh\\\\\\\./g, "Khu Hwo, Ki Khih,", "Khû Hwo and Kî Khih, Mohists of the South (Book XXXIII)"],
+      [/\bFu-hsi and K\\-kh\\\\\./g, "Fu-hsi and Ki-khu", "Fû-hsî and Kî-khü (Book IV)"],
+      [/\bK\\ Kan holds\b/g, "Ki Kan holds", "Kî Kan, a Taoist master (Book XXV)"],
+      [/\bNext day Kh\\ again\b/g, "Next day Khi again", "Shih-khǎng Khî (Book XIII)"],
+      [/\bKh\\ Kung\b/g, "Khi Kung", "Khî Kung, a worthy of Wei (Book XXI)"],
+      [/\bKhi\\ and on\b/g, "Khi and on", "Khî, the state of Qi (Book XXI)"],
+      [/(?<![\w-])Kh\\(?![\w\\])/g, "Khu", "Khû, the state of Chu (the remaining places)"],
+      [/(?:Dze-kh\\|%z&amp;-kh\\)(?![\w\\])/g, "Dze-khi", "Ȝze-khî (Nan-kwo and Tung-kwo Ȝze-khî)"],
+      [/\bDze-(?:£M|£hi|&amp;M|£\/i)(?![\w])/g, "Dze-khi", "Ȝze-khî: kh read as £ or &"],
+      [/\bDze-£44n\b/g, "Dze-khan", "Ȝze-khǎn (Zichan) of Kǎng"],
+      [/\bDze-£au Alh-fu\b/g, "Dze-kau Kih-fu", "Ȝze-kâu Kih-fû (Book XXVIII)"],
+      [/\bAlh-fu\b/g, "Kih-fu", "the same"],
+      [/\bDze-k4o\b/g, "Dze-kao", "Ȝze-kâo, duke of Sheh"],
+      [/\bDze"kung\b/g, "Dze-kung", "a hyphen read as a quotation mark"],
+      [/(?<![\w-])Dng(?= \(?Shan)/g, "Dang", "Ȝǎng Shǎn, the disciple: its letters lost"],
+      [/\bZang \(Shan\)/g, "Dang (Shan)", "the same, its blackletter Ȝ read as Z (Book VIII)"],
+      [/\bA'Mng-dze\b/g, "Khang-dze", "Khǎng-ȝze (Thien, Kwang and Yen Khǎng-ȝze): the italic Kh read as A', ǎ as M"],
+      [/\bKwang Kang-dze\b/g, "Kwang Khang-dze", "Kwang Khǎng-ȝze, Hwang-Tî's teacher (Book XI)"],
+      [/\bThien Kang, styled Kang-dze\b/g, "Thien Khang, styled Khang-dze", "Thien Khǎng-ȝze (Book XXIX)"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Book",
+    chapters: Array.from({ length: 33 }, (_, i) => i + 1),
+    /* TRANSCRIBED from each Book's heading (and the contents, vol. XXXIX pp. vii–viii, vol. XL p. v): the English
+       Legge gives after the Chinese title; for the six Books he names only by their Chinese title (a name in the
+       Book's first sentence), that title in the spelling the text uses — its accents dropped, as the scans drop them,
+       and Ȝ written d (see zhuangziPost). */
+    titleOf: (n) => [
+      "Book I. Enjoyment in Untroubled Ease", "Book II. The Adjustment of Controversies", "Book III. Nourishing the Lord of Life",
+      "Book IV. Man in the World, Associated with other Men", "Book V. The Seal of Virtue Complete",
+      "Book VI. The Great and Most Honoured Master", "Book VII. The Normal Course for Rulers and Kings", "Book VIII. Webbed Toes",
+      "Book IX. Horses's Hoofs", "Book X. Cutting open Satchels", "Book XI. Letting Be, and Exercising Forbearance",
+      "Book XII. Heaven and Earth", "Book XIII. The Way of Heaven", "Book XIV. The Revolution of Heaven", "Book XV. Ingrained Ideas",
+      "Book XVI. Correcting the Nature", "Book XVII. The Floods of Autumn", "Book XVIII. Perfect Enjoyment",
+      "Book XIX. The Full Understanding of Life", "Book XX. The Tree on the Mountain", "Book XXI. Thien Dze-fang",
+      "Book XXII. Knowledge Rambling in the North", "Book XXIII. Kang-sang Khu", "Book XXIV. Hsü Wu-kwei", "Book XXV. Deh-yang",
+      "Book XXVI. What comes from Without", "Book XXVII. Metaphorical Language", "Book XXVIII. Kings who have wished to resign the Throne",
+      "Book XXIX. The Robber Kih", "Book XXX. Delight in the Sword-fight", "Book XXXI. The Old Fisherman", "Book XXXII. Lieh Yü-khau",
+      "Book XXXIII. Thien Hsia",
+    ][n - 1],
+    parts: [
+      { n: 1, from: 1, to: 7, t: "Part I" },
+      { n: 2, from: 8, to: 22, t: "Part II" },
+      { n: 3, from: 23, to: 33, t: "Part III" },
+    ],
+    minChars: 1500,
+    ocr: {
+      opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^(BOOK|PART)/i, verseShort: true, preHead: /^(?:THE )?(?:WRITINGS |TEXTS )?OF \S+$/ },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      /* LEGGE'S SPECIAL LETTERS, read alike in every witness before the vote (each scan misreads them its own way, so
+         the vote could not agree on a single name): his ITALIC K (a palatal, the zh of Zhuangzi) arrives as A, A', A",
+         ^T, AT, iT, £, X, # or the like in front of the syllable — it is written K, the italic being what no scan can
+         show; his BLACKLETTER Ȝ as 3, j, $, ^, ;, 8 — it is written 3 here and d by zhuangziPost; his ü as ii; a
+         hyphen as ~. Only a token that is not an English word is touched, and only before a syllable of his system. */
+      tokenFix: (t, prev, isWord) => {
+        const core = t.replace(/^[(\[‘'"“]+|[)\],.;:!?’'"”]+$/g, "");
+        if (!core || isWord(core)) return t;
+        let u = t.replace(/~/g, "-");
+        u = u.replace(/^([(\[‘'"“.]*)(?:A['"’^\\]?[TVf]?|\^['"]?[Tf]?|i[T£^]|is[fT]|AK|jK|TT|7T|JT|JsT|\/T?|[£#*]T?|X)(?=(?:wang|vang|ung|ang|ieh|ih|iu|au|an|ia|iang|ien|ing|ui|ii|iin|iian|iieh|wan|wei|ho|hi|hu|ha|hang|hung|hih|hiu|hien|hau|hao|hai)(?![a-z]))/, "$1K");
+        u = u.replace(/^([(\[‘'"“]*)Z(?=wang)/, "$1K").replace(/^([(\[‘'"“]*)K?[wv]ang-(?:[3j$^;}|48iz]|s(?=ze))?ze/, "$1Kwang-3ze");
+        u = u.replace(/-(?:[j$^;}|48]|i(?=ze))(?=ze)/g, "-3").replace(/^([(\[‘'"“]*)[$8](?=ze)/, "$1" + "3");
+        if (/^[(\[‘'"“]*[A-Z3]|-/.test(u)) u = u.replace(/(?<=[A-Za-z])ii/g, "ü").replace(/(?<=-)ii/g, "ü");
+        return u.replace(/(?<=-[a-z]*)nl$/, "ni");
+      },
+      post: zhuangziPost,
+      /* each Book's first words after its title, transcribed off the page (a pattern where a name opens it);
+         XXX and XXXI have no paragraph numbers (see zhuangziPost) */
+      unnumbered: [30, 31],
+      firstWords: {
+        1: "In the Northern Ocean", 2: "Nan-kwo", 3: "There is a limit to our life", 4: "Yen Hui", 5: "In Lu",
+        6: "He who knows the part", 7: /Nieh K\S+ put four/, 8: "A ligament uniting", 9: "Horses can with their hoofs",
+        10: "In taking precautions", 11: "I have heard of letting", 12: "Notwithstanding the greatness",
+        13: "The Way of Heaven operates", 14: "How (ceaselessly)", 15: "Ingrained ideas and", 16: "Those who would correct",
+        17: "The time of the autumnal floods", 18: "Under the sky is perfect", 19: "He who understands the conditions",
+        20: /\S+ was walking on a mountain/, 21: /Thien \S+ sitting in attendance/, 22: /Knowledge\S* had rambled/, 23: "Among the disciples",
+        24: /\S+ Wu-kwei having obtained/, 25: /\S+ having travelled to/, 26: "What comes from without", 27: "Of my sentences nine",
+        28: "Yao proposed to resign", 29: "Confucius was on terms", 30: "Formerly, king Wan", 31: "Confucius, rambling",
+        32: /Lieh \S+ had started/, 33: "The methods employed",
+      },
+      volumes: [
+        { witnesses: [
+            { url: "https://archive.org/download/sacredbooksofeas39oxfo/sacredbooksofeas39oxfo_djvu.xml", from: 188, to: 416 },
+            { url: "https://archive.org/download/sacredbooksofeas0039fmax/sacredbooksofeas0039fmax_djvu.xml", from: 194, to: 422 },
+            { url: "https://archive.org/download/1922707.0039.001.umich.edu/1922707.0039.001.umich.edu_djvu.xml", from: 192, to: 420 },
+            { url: "https://archive.org/download/mlbd.sacredbooksofeas0039unse/mlbd.sacredbooksofeas0039unse_djvu.xml", from: 198, to: 426 },
+          ],
+          starts: [[188, 1], [200, 2], [222, 3], [227, 4], [247, 5], [260, 6], [283, 7], [292, 8], [300, 9], [305, 10],
+            [315, 11], [331, 12], [354, 13], [369, 14], [387, 15], [392, 16], [398, 17]] },
+        { witnesses: [
+            { url: "https://archive.org/download/sacredbooksofeas40oxfo/sacredbooksofeas40oxfo_djvu.xml", from: 13, to: 244 },
+            { url: "https://archive.org/download/sacredbooksofeas0040fmax/sacredbooksofeas0040fmax_djvu.xml", from: 15, to: 246 },
+            { url: "https://archive.org/download/1922707.0040.002.umich.edu/1922707.0040.002.umich.edu_djvu.xml", from: 15, to: 246 },
+            { url: "https://archive.org/download/mlbd.textsoftaoismsac0000unse/mlbd.textsoftaoismsac0000unse_djvu.xml", from: 15, to: 246 },
+          ],
+          starts: [[13, 18], [23, 19], [39, 20], [54, 21], [69, 22], [86, 23], [103, 24], [126, 25], [143, 26], [154, 27],
+            [161, 28], [178, 29], [198, 30], [204, 31], [214, 32], [226, 33]] },
+      ],
+    },
+  },
+
   "ibn-battuta-travels": {
     title: "The Travels of Ibn Battuta",
     subtitle: "Travels in Asia and Africa, 1325–1354",
@@ -35050,6 +35251,112 @@ const FIX_HITS = Object.create(null);
 // the figures `dropFigures` removed, printed at the end of a run
 let FIGS_DROPPED = 0;
 let SCORES_DROPPED = 0, SCORE_WORDS_KEPT = 0;
+/* LEGGE'S ZHUANGZI, AFTER THE VOTE (Dec 2026) — `ocr.post` of the "zhuangzi" entry: the four things the voted text of
+   these scans needs that no general rule of .claude/ocr-vote.js supplies. Each is counted and printed.
+   1. THE TITLE ROW. Each Book opens on its head (BOOK I. / PART I. SECTION I.) and a title in mixed case
+      ("Hsiâo-yâo Yû, or 'Enjoyment in Untroubled Ease'") that the engine reads sometimes as a head, sometimes as the
+      first words of the first paragraph. The tab carries the title, so everything before the Book's first words
+      (`ocr.firstWords`, transcribed off the page) goes, and the first paragraph gets its number back.
+   2. THE PARAGRAPH NUMBERS. Legge numbers the paragraphs of every Book but XXX and XXXI ("2. And moreover"), each
+      opening a new paragraph; where the scans lost the indent the number is left inside the paragraph before.
+      Walked in order, a number that is the next one (or skips one or two the scans could not read) opens a paragraph.
+   3. THE FOOTNOTE FIGURES. Legge's raised note figures ("Khwan2,", "Yen Hui2 went") are on the text's row, and many
+      survive the engine's raised-mark rule: a figure joined to a word, or standing alone after one, is dropped
+      (not a number of li or years, never a paragraph number, never a figure inside a number).
+   5. A CLOSING QUOTE with its figure, read as "/" or a lone "V"; 6. "li" read as "11" after a number.
+   4. LEGGE'S BLACKLETTER Ȝ, which no scan reads: "Kwang-ȝze" arrives as Kwang-3ze, -jze, -$ze, -;ze. It is
+      written d, as Wikisource titles the work (The Writings of Kwang-dze): Kwang-dze, Dze-kung. */
+/* 7. THE SINGLE QUOTATION MARKS. Legge's speech is in single quotes and the primary scan sets each as a token of
+   its own ("said,  '  When"), which the engine joins to the word BEFORE it ("said,' When") — so the reader, which
+   curls a mark by its position (bookQuotes), would close what opens. In each paragraph the marks that are not
+   apostrophes (a letter on both sides, or a plural's s' before a lower-case word with none open) are read in turn:
+   a mark at the paragraph's head, after a word of saying ("said,", "replied:") or with a space before and a letter
+   after OPENS; one straight after a stop, question or exclamation mark CLOSES (the speech's own last mark); any
+   other the alternation decides (one opens, the next closes). Each is then set against its word. */
+function zhuangziQuotes(t, c) {
+  const isL = (x) => /[A-Za-z0-9]/.test(x || "");
+  let open = false, out = "";
+  for (let i = 0; i < t.length; i++) {
+    const q = t[i];
+    if (q !== "'" && q !== "‘" && q !== "’") { out += q; continue; }
+    const p = t[i - 1] || "", n = t[i + 1] || "";
+    if (isL(p) && isL(n)) { out += q; continue; }
+    if (!open && /s/.test(p) && / [a-z]/.test(t.slice(i + 1, i + 3))) { out += q; continue; }
+    const before = out.replace(/\s+$/, "");
+    const mustOpen = !before || ((p === " " || p === "(") && isL(n)) ||
+      /\b(?:said|says|say|replied|rejoined|asked|answered|saying|cried|exclaimed|continued|added|remarked|resumed|observed|thought|sighed|on|words|this|thus|it|follows|reply|answer|question|was):?,?$/i.test(before) && (/:$/.test(before) || /,$/.test(before) || / /.test(t.slice(i + 1, i + 2)));
+    const mustClose = !mustOpen && /[.?!]$/.test(before) && !/ $/.test(out) && open !== null;
+    if (mustOpen || (!open && !mustClose)) {
+      // opening: a space before (unless the paragraph or a bracket opens here), none after
+      if (out.endsWith(" ") || !out || out.endsWith("(") || out.endsWith("—")) out += "'";
+      else { out += " '"; c.opened++; }
+      if (n === " ") { i++; c.opened++; }
+      open = true;
+    } else {
+      // closing: none before, the following word after a space
+      if (out.endsWith(" ")) { out = out.slice(0, -1); c.closed++; }
+      out += "'";
+      open = false;
+    }
+  }
+  return out;
+}
+function zhuangziPost(got, BOOK) {
+  const c = { titles: 0, paras: 0, gaps: 0, figs: 0, alone: 0, d: 0, quotes: 0, li: 0, opened: 0, closed: 0, twice: 0 };
+  const units = /^(?:li|years?|feet|cubits|days|months|inches|times|men|ounces|piculs|thousand|hundred|o'clock)\b/;
+  for (const ch of got) {
+    let h = ch.html;
+    // 1. the title row
+    const fw = BOOK.ocr.firstWords[ch.n];
+    const at = fw instanceof RegExp ? h.search(fw) : h.indexOf(fw);
+    if (at < 0 || at > 260) throw new Error("zhuangziPost: Book " + ch.n + " does not open on its first words " + JSON.stringify(fw) + ": " + h.slice(0, 200));
+    h = "<p>" + (BOOK.ocr.unnumbered.includes(ch.n) ? "" : "1. ") + h.slice(at);
+    c.titles++;
+    // 2. the paragraph numbers, in order
+    //    (a number some paragraph already opens with is never taken from inside another: that one is a note's figure)
+    let want = 2;
+    const opens = new Set([...h.matchAll(/<p>(\d{1,2})\. /g)].map((m) => +m[1]));
+    h = h.replace(/(<p>|\s)(\d{1,2})\.(\s)(?=[A-Z‘'(“"])/g, (m, pre, d, sp, off) => {
+      const k = +d;
+      if (k < want || k > want + 2) return m;
+      if (pre !== "<p>" && opens.has(k)) return m;
+      if (k > want) c.gaps += k - want;
+      want = k + 1;
+      if (pre === "<p>") return m;
+      c.paras++;
+      return "</p>\n<p>" + d + "." + sp;
+    });
+    // 3. the footnote figures
+    h = h.replace(/(?<=[A-Za-z)\]'’!?,.;:])\d{1,2}(?=[\s,.;:'’"”)\]!?—-]|<|$)/g, (m, off, s) => {
+      // "<p>2." is a paragraph number; a figure after a digit and a comma is part of a number
+      if (/<p>$/.test(s.slice(Math.max(0, off - 3), off))) return m;
+      c.figs++; return "";
+    });
+    // a lone l is the figure 1 ("Khi Hsieh l,—a record"): English has no such word
+    h = h.replace(/(?<=[A-Za-z)'’]) l(?=[ ,.;:'’)?!]|<)/g, () => { c.alone++; return ""; });
+    h = h.replace(/(?<=[A-Za-z)'’,;:]) (\d{1,2})(?![,.]\d)(?=([ ,.;:'’)?!]|<)([\s\S]{0,12}))/g, (m, d, nx, rest) => {
+      if (units.test(rest.replace(/^[ ,.;:'’)]+/, ""))) return m;
+      c.alone++; return "";
+    });
+    // 5. a closing quotation mark with its note figure, which the scans read as a slash or a lone V ("I was/ he
+    //    replied", "none of fame V"): a comma and the mark before a lower-case word, a stop and the mark otherwise
+    h = h.replace(/(?<=[A-Za-z)])\d?\/(?=( [a-z])?)| V(?=( [a-z])?(?: |<|$))/g, (m, a, b) => { c.quotes++; return (a || b) ? ",'" : ".'"; });
+    // 6. li, the Chinese mile, read as 11 after a number ("90,000 11")
+    h = h.replace(/(?<=\d) 11\b/g, () => { c.li++; return " li"; });
+    // 7. single quotation marks, set where they belong: see the head of this function
+    h = h.replace(/(<p>|<br>)([^<]*)/g, (m, tag, t) => tag + zhuangziQuotes(t, c));
+    // 4. the blackletter Ȝ: after a hyphen d, opening a name D
+    h = h.replace(/(?<=[A-Za-z]-)[3j$;48](?=[a-z])/g, () => { c.d++; return "d"; });
+    h = h.replace(/(?<![\w-])[3$](?=[a-zA-Z])/g, () => { c.d++; return "D"; });
+    // 8. a paragraph closed twice (a speck block dropped between two, Book XII par. 11): the second close goes
+    h = h.replace(/<\/p>\s*<\/p>/g, () => { c.twice++; return "</p>"; });
+    ch.html = h;
+  }
+  console.log("  zhuangzi: " + c.titles + " title row(s) replaced by the Book's first words, " + c.paras + " paragraph number(s) set at a paragraph's head (" +
+    c.gaps + " number(s) the scans lost), " + c.figs + " footnote figure(s) joined to a word and " + c.alone + " standing alone dropped, " + c.d + " blackletter Ȝ written d, " + c.quotes + " closing quote(s) read as / or V, " + c.li + " li read as 11, " + c.opened + " opening and " + c.closed + " closing quote(s) moved to their word, " + c.twice + " paragraph(s) closed twice");
+  return got;
+}
+
 function applyFixes(h) {
   if (!BOOK || !BOOK.fixes) return h;
   for (const [from, to] of BOOK.fixes) {
@@ -53338,6 +53645,8 @@ async function fetchEnglish() {
         got = got.concat(await vote1(Object.assign({}, BOOK.ocr, BOOK.ocr.volumes[k], { volumes: undefined }), path.join(CACHE, "v" + k)));
       }
     } else got = await vote1(BOOK.ocr, CACHE);
+    // `ocr.post` (Dec 2026, Legge's Zhuangzi): a book's own pass over the voted chapters, before the entry's reFixes
+    if (BOOK.ocr.post) got = BOOK.ocr.post(got, BOOK);
     correctGot(got).forEach((ch) => {
       if (ch.n < FROM || ch.n > TO) return;
       if (ch.html.length < (BOOK.minChars || 200))

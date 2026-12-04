@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1531", released: "2026-12-04T00:08Z" };
+window.FOLIO_VERSION = { v: "1.1532", released: "2026-12-04T00:09Z" };
 
 window.CHANGELOG = [
   {
@@ -47,7 +47,7 @@ window.CHANGELOG = [
   },
   {
     d: "2026-12-03",
-    t: "Listen to the Library; Egypt rewritten; 47 new books; battle overviews",
+    t: "Listen to the Library; Egypt rewritten; 48 new books; battle overviews",
     items: [
       "The Daoist <b>Liezi</b> joins the Library, in Lionel Giles's selection of 1912 with his notes, read afresh off three scans of the printing.",
       "Cao Xueqin's <b>Dream of the Red Chamber</b> joins the Library: Joly's 1892 translation of its first 56 chapters, beside the Chinese of 1791.",
@@ -119,6 +119,7 @@ window.CHANGELOG = [
       "<b>499 cards gain a picture</b> across Russia, India, the United States, Astronomy, Korea, Biology, Palaeontology, Japan, Psychology and the Second World War.",
       "Darwin's <b>Expression of the Emotions</b> in the Library now shows its 21 woodcuts and 7 photographic plates where the 1872 edition set them.",
       "Euclid's <b>Elements</b>, Ebbinghaus's <b>Memory</b> and Darwin's <b>Origin of Species</b> in the Library now show their editions' own figures, 277, 6 and 1, beside their text.",
+      "The <b>Zhuangzi</b> joins the Library: all thirty-three Books of the Daoist classic, in James Legge's translation of 1891.",
     ],
   },
   {
