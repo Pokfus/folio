@@ -40,7 +40,10 @@
     let best = 0; steps.forEach((st, i) => { if (Math.abs(st.t - mid) < Math.abs(steps[best].t - mid)) best = i; });
     return best;
   }
-  const mark = (n) => { try { performance.mark(n); } catch (e) {} };   // Phase 4b: named marks (a2:*) so a trace shows where a first window's time went
+  const mark = (n) => { try { performance.mark(n); } catch (e) {} };
+  /* Spotlight's selection line (2026-12-04): TINT_SEL.line is dark (#1b1712); on a dark theme's paper it is white, as on the Atlas page */
+  const pageDark = () => { const pv = (getComputedStyle(document.body).getPropertyValue("--paper").trim() || "#ffffff").replace("#", ""), pn = parseInt(pv.length === 3 ? pv.replace(/./g, "$&$&") : pv.slice(0, 6), 16); return isFinite(pn) && (((pn >> 16) & 255) * 0.299 + ((pn >> 8) & 255) * 0.587 + (pn & 255) * 0.114) < 128; };
+  const selLine = (css) => (pageDark() && /^rgba\(27,\s*23,\s*18/.test(css || "") ? "rgba(255,255,255,1)" : css);   // Phase 4b: named marks (a2:*) so a trace shows where a first window's time went
   if (typeof window !== "undefined" && typeof window.addEventListener === "function" && !window.__folioReliefBtnSync) {
     window.__folioReliefBtnSync = true;
     window.addEventListener("atlas2:windowrelief", (e) => {
@@ -641,7 +644,7 @@
         if (landCv.width !== cv.width || landCv.height !== cv.height) { landCv.width = cv.width; landCv.height = cv.height; }
         const o = landCv.getContext("2d"); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, landCv.width, landCv.height); o.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
         o.beginPath(); for (const ring of oo.rings) addPath(o, api, ring, true);
-        o.lineJoin = "round"; o.strokeStyle = wet ? waterInk : TINT_SEL.line; o.lineWidth = wet ? 4 : 4.4; o.stroke();
+        o.lineJoin = "round"; o.strokeStyle = wet ? waterInk : selLine(TINT_SEL.line); o.lineWidth = wet ? 4 : 4.4; o.stroke();
         o.globalCompositeOperation = "destination-in"; o.fillStyle = "#000"; o.fill(); o.globalCompositeOperation = "source-over";   // the half of the stroke INSIDE the area: outside it an island's band would be cut away with the sea
         m.save(); m.setTransform(1, 0, 0, 1, 0, 0); m.drawImage(landCv, 0, 0); m.restore();
       });
@@ -659,10 +662,10 @@
             if (landCv.width !== cv.width || landCv.height !== cv.height) { landCv.width = cv.width; landCv.height = cv.height; }
             const o = landCv.getContext("2d"); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, landCv.width, landCv.height); o.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
             o.beginPath(); for (const ring of areaRings) addPath(o, api, ring, true);
-            o.setLineDash([7, 5]); o.strokeStyle = TINT_SEL.line; o.lineWidth = 4; o.stroke(); o.setLineDash([]);
+            o.setLineDash([7, 5]); o.strokeStyle = selLine(TINT_SEL.line); o.lineWidth = 4; o.stroke(); o.setLineDash([]);
             o.globalCompositeOperation = "destination-out"; o.fillStyle = "#000"; o.fill(); o.globalCompositeOperation = "source-over";
             m.save(); m.setTransform(1, 0, 0, 1, 0, 0); m.drawImage(landCv, 0, 0); m.restore();
-          } else if (locArea) { m.setLineDash([7, 5]); m.strokeStyle = sea ? water : TINT_SEL.line; m.lineWidth = 2; m.stroke(); m.setLineDash([]); }   // Find it's marine outline is filled only: Natural Earth splits a sea into several polygons, whose shared edges would show as seams
+          } else if (locArea) { m.setLineDash([7, 5]); m.strokeStyle = sea ? water : selLine(TINT_SEL.line); m.lineWidth = 2; m.stroke(); m.setLineDash([]); }   // Find it's marine outline is filled only: Natural Earth splits a sea into several polygons, whose shared edges would show as seams
         };
         const ownLake = !!(oo && oo.lake && !wr && !locArea);
         if (shelf || ownLake) paintArea(ctx); else paintMasked(ctx, api, paintArea, sea);
@@ -801,7 +804,7 @@
           /* AN AREA'S NAME IS ITALIC (2026-11-14, the owner: "region labels (e.g. Faiyum, Cyclades, Eastern Desert etc.) should be italicised"): every own name that stands ON its ground rather than
              beside a mark — a region, a range, a sea, a shelf, a water place, a glossary area or state — as the Atlas page sets its areas; a point's name beside its dot, and a wall's, stay upright */
           const posterOwn = !beside && !isWater && !isWall && locKind !== "range";   // the shaded area's own name: the Poster (it was black on the gold halo, 2026-11-29)
-          const ownFont = posterOwn ? "700 19px " + areaFont : (!beside && !isWall ? "italic " : "") + "600 13px " + (beside || isWall ? font : areaFont);
+          const ownFont = posterOwn ? "700 " + (W < 420 ? 16 : 19) + "px " + areaFont : (!beside && !isWall ? "italic " : "") + "600 13px " + (beside || isWall ? font : areaFont);
           // beside a dot: to its right as always (10 px from its centre), then the other places round it; on an area or a range: centred on its label point, then above and below it
           placeName(nm0, ownFont, (w) => beside ? around(p[0], p[1], 7, w, 8).map((c, n) => (n === 0 ? Object.assign(c, { x: p[0] + 10, box: [p[0] + 8, c.y - 8, p[0] + 12 + w, c.y + 8] }) : c)) : [centred(p[0], p[1], w, 8), centred(p[0], p[1] - 18, w, 8), centred(p[0], p[1] + 18, w, 8), centred(p[0] - w / 2 - 14, p[1], w, 8), centred(p[0] + w / 2 + 14, p[1], w, 8)], Object.assign({ must: true, own: true, color: isWater ? waterInk : ink }, posterOwn ? { poster: true } : {}));   // the shaded area's own name is highlighted with it: black on the selection's gold (2026-11-29, on request)
         }
@@ -833,7 +836,7 @@
         }
         if (anchorAt) { const q = 4.4; ctx.fillStyle = "rgba(200,69,60,.92)"; ctx.fillRect(anchorAt[0] - q, anchorAt[1] - q, q * 2, q * 2); ctx.lineWidth = 1.2; ctx.strokeStyle = "rgba(255,255,255,0.8)"; ctx.strokeRect(anchorAt[0] - q, anchorAt[1] - q, q * 2, q * 2); }
       }
-      if (ownLines) { ctx.save(); ctx.strokeStyle = TINT_SEL.line; ctx.lineWidth = 2.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 9; ctx.beginPath(); for (const ln of ownLines) addPath(ctx, api, ln, false); ctx.stroke(); ctx.restore(); }
+      if (ownLines) { ctx.save(); ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 2.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 9; ctx.beginPath(); for (const ln of ownLines) addPath(ctx, api, ln, false); ctx.stroke(); ctx.restore(); }
       if (locRoutes) {   // a route: each line dashed, gold on a dark casing (the stops joined in order — schematic, which the dashes say)
         ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); for (const r of locRoutes) addPath(ctx, api, r, false);
         ctx.setLineDash([7, 5]); ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.lineWidth = 4.6; ctx.stroke();
@@ -1314,7 +1317,7 @@
       }
       if (pickPin) { const p = api.project(pickPin[0], pickPin[1]); if (p[2] >= 0) {   // the pick where there is no region to light (a place round, a tap on no state of the year): the selection's gold, its tint, its glow
         ctx.save(); ctx.fillStyle = "rgba(" + SEL.rgb + "," + SEL.fillA + ")"; ctx.beginPath(); ctx.arc(p[0], p[1], 9, 0, Math.PI * 2); ctx.fill();
-        ctx.strokeStyle = SEL.line; ctx.lineWidth = 2.6; ctx.shadowColor = SEL.glow; ctx.shadowBlur = 9; ctx.beginPath(); ctx.arc(p[0], p[1], 9, 0, Math.PI * 2); ctx.moveTo(p[0] - 15, p[1]); ctx.lineTo(p[0] - 5, p[1]); ctx.moveTo(p[0] + 5, p[1]); ctx.lineTo(p[0] + 15, p[1]); ctx.moveTo(p[0], p[1] - 15); ctx.lineTo(p[0], p[1] - 5); ctx.moveTo(p[0], p[1] + 5); ctx.lineTo(p[0], p[1] + 15); ctx.stroke(); ctx.restore(); } }
+        ctx.strokeStyle = "rgba(" + SEL.rgb + ",1)"; ctx.lineWidth = 2.6; ctx.shadowColor = SEL.glow; ctx.shadowBlur = 9; ctx.beginPath(); ctx.arc(p[0], p[1], 9, 0, Math.PI * 2); ctx.moveTo(p[0] - 15, p[1]); ctx.lineTo(p[0] - 5, p[1]); ctx.moveTo(p[0] + 5, p[1]); ctx.lineTo(p[0] + 15, p[1]); ctx.moveTo(p[0], p[1] - 15); ctx.lineTo(p[0], p[1] - 5); ctx.moveTo(p[0], p[1] + 5); ctx.lineTo(p[0], p[1] + 15); ctx.stroke(); ctx.restore(); } }
       if (pin) { const p = api.project(pin.lon, pin.lat); if (p[2] >= 0) { ctx.beginPath(); ctx.arc(p[0], p[1], 6, 0, Math.PI * 2); ctx.fillStyle = pin.col; ctx.fill(); ctx.lineWidth = 1.6; ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.stroke(); ctx.font = "600 13px system-ui, sans-serif"; ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.lineWidth = 3; ctx.strokeStyle = "rgba(255,255,255,0.94)"; ctx.strokeText(pin.name, p[0] + 11, p[1]); ctx.fillStyle = "#221808"; ctx.fillText(pin.name, p[0] + 11, p[1]); } }
       if (named) stateNames(st, api, ctx);
       if (pulse) { const k = reduced() ? 0.5 : Math.min(1, (performance.now() - pulse.t0) / 900); const p = api.project(pulse.lon, pulse.lat); if (p[2] >= 0) ring(p[0], p[1], 8 + 36 * k, pulse.col.replace(/1\)$/, (1 - k).toFixed(2) + ")"), 3); if (k < 1) { win.schedule(); } else pulse = null; }

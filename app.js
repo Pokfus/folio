@@ -44526,7 +44526,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      screen together. Hoisted here rather than copied: the Atlas closes over this, so there is one triple.
      `line` and `glow` are written out rather than derived from `rgb`, which is the Atlas's own note — its
      outline is a LIGHTER amber than its fill, and deriving them would quietly have flattened that. */
-  const TINT_SEL = { rgb: "255,178,46", fillA: 0.24, line: "rgba(255,192,74,1)", glow: "rgba(255,184,60,0.75)" };
+  /* SPOTLIGHT (2026-12-04, on request: "implement this design to all atlases"): the shaded place is the Atlas page's selected state — its amber laid strongly (0.7, it was
+     a 0.24 wash), a DARK outline (white in a dark theme: atlas-embed.js `themedLine`) and a soft dark shadow round it in place of the gold glow */
+  const TINT_SEL = { rgb: "255,178,46", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
   /* ---------- AND THE TWO SIDES OF A WAR (Sep 2026, on request) ----------
      "Cards in which the main answer term is a war, should in their atlas window highlight the countries
      of the two different sides in the conflict in two different colours — the victors green, the losers

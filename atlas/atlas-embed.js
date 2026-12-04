@@ -287,7 +287,7 @@
     const outer = dilate(mask, r, false), inner = dilate(mask, r, true);   // outer: within r of the shape; inner: within r of the outside
     const band = document.createElement("canvas"); band.width = w; band.height = hh;
     const bctx = band.getContext("2d"), img = bctx.createImageData(w, hh);
-    const col = cssRGBA(g.hl.line || "rgba(0,0,0,0)"); let any = false;
+    const col = cssRGBA(themedLine(h, g.hl.line) || "rgba(0,0,0,0)"); let any = false;
     for (let i = 0; i < w * hh; i++) if (outer[i] && inner[i]) { img.data[4 * i] = col[0]; img.data[4 * i + 1] = col[1]; img.data[4 * i + 2] = col[2]; img.data[4 * i + 3] = Math.round(255 * col[3]); any = true; }
     if (!any) return;
     bctx.putImageData(img, 0, 0);
@@ -315,10 +315,16 @@
     }
     return { pts: out, n: k };
   }
+  /* Spotlight's outline is dark (#1b1712, TINT_SEL.line); on a dark theme's land it is white instead, as the Atlas page's selection is */
+  function themedLine(h, css) {
+    if (!css || !/^rgba\(27,\s*23,\s*18/.test(css)) return css;
+    const land = h && h.ctl && h.ctl.palette ? h.ctl.palette().land : null, dark = land && (0.299 * land[0] + 0.587 * land[1] + 0.114 * land[2]) < 0.5;
+    return dark ? "rgba(255,255,255,1)" : css;
+  }
   function drawRim(h, g, ctx, spec, dpr, rims, rot) {
     const rim = rims.get(rimKey(g)); if (!rim || !rim.n) return;
     const v = h.ctl.view, sx = ctx.canvas.width / spec.w, sy = ctx.canvas.height / spec.h, px = Math.max(1.5, (g.hl.lineWidth || 2.6) * dpr / (window.devicePixelRatio || 1)), qx = px * sx, qy = px * sy, P = rim.pts;
-    const col = cssRGBA(g.hl.line);
+    const col = cssRGBA(themedLine(h, g.hl.line));
     ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = "rgba(" + col[0] + "," + col[1] + "," + col[2] + "," + col[3] + ")"; ctx.beginPath();
     for (let i = 0; i < rim.n; i++) {
       const X = P[3 * i], Y = P[3 * i + 1], Z = P[3 * i + 2];

@@ -157,8 +157,10 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     const rgb = [255, 178, 46], a = 0.24;   // TINT_SEL — read out of app.js below, so the test pins the rule and not today's number
     const appSrc = fs.readFileSync(path.join(ROOT, "app.js"), "utf8"), m = /const TINT_SEL = \{ rgb: "([\d,]+)", fillA: ([\d.]+)/.exec(appSrc);
     const trgb = m ? m[1].split(",").map(Number) : rgb, ta = m ? Number(m[2]) : a;
-    const land = cen.slice(0, 3).map((v, i) => (v - ta * trgb[i]) / (1 - ta));
-    check("the shaded state is a TINT of the selection gold over land, not a solid fill (the land solved back out of the centre pixel is a real land colour)", land.every((v) => v > 60 && v < 255) && Math.abs(land[0] - far[0]) < 40 && Math.abs(land[1] - far[1]) < 40, `centre ${cen.slice(0, 3)} → land ${land.map(Math.round)}, the palette's land ${far}`);
+    /* Spotlight (2026-12-04): fillA went from 0.24 to 0.7, and solving the land back out divides the error by 1 − 0.7 — so the pixel is held to the blend itself:
+       within 24 levels a channel of TINT_SEL at fillA over the engine's land, and not the solid colour */
+    const want = far.map((v, i) => v + (trgb[i] - v) * ta);
+    check("the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land)", cen.slice(0, 3).every((v, i) => Math.abs(v - want[i]) <= 24) && cen.slice(0, 3).some((v, i) => Math.abs(v - trgb[i]) > 12), `centre ${cen.slice(0, 3)}, want ${want.map(Math.round)}, the palette's land ${far}`);
     const v0 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());
     await page.click(".map-card [data-mc='in']"); await sleep(300);
     const v1 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());
@@ -190,7 +192,11 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     const hash = await page.evaluate(() => location.hash);
     check("a tap on a locator window does NOT open the Atlas (the owner's decision, Oct 2026: only the globe button does; test-card-windows-fixes.js §5 does the rest)", /^#card\/rm-003/.test(hash), hash);
     await openCard(page, "wh-059"); await settled(page);   // a region: dashed, clipped to land
-    const reg = await page.evaluate(() => { const c = document.querySelector(".map-card .mc-canvas"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data; let tint = 0, seaTint = 0; for (let i = 0; i < d.length; i += 4) { if (d[i + 3] === 0) continue; if (d[i] > 200 && d[i + 1] > 190 && d[i + 2] < 190 && d[i + 2] > 140 && d[i] - d[i + 2] > 30) tint++; if (d[i] > 185 && d[i] < 215 && d[i + 1] > 215 && d[i + 2] > 195 && d[i + 2] < 225 && d[i + 1] - d[i] > 20) seaTint++; } return { tint, seaTint }; });
+    // Spotlight (2026-12-04): the tint is TINT_SEL at its fillA over the land (read from app.js), ±28 a channel — it was the 0.24 gold's pale range
+    const selSrc = /const TINT_SEL = \{ rgb: "([\d,]+)", fillA: ([\d.]+)/.exec(fs.readFileSync(path.join(ROOT, "app.js"), "utf8"));
+    const landW = await page.evaluate(() => AtlasEmbed.hub().landRGB().map((v) => Math.round(v * 255)));
+    const tintW = selSrc ? landW.map((v, i) => v + (Number(selSrc[1].split(",")[i]) - v) * Number(selSrc[2])) : [246, 192, 101];
+    const reg = await page.evaluate((tw) => { const c = document.querySelector(".map-card .mc-canvas"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data; let tint = 0, seaTint = 0; for (let i = 0; i < d.length; i += 4) { if (d[i + 3] === 0) continue; if (Math.abs(d[i] - tw[0]) <= 28 && Math.abs(d[i + 1] - tw[1]) <= 28 && Math.abs(d[i + 2] - tw[2]) <= 28) tint++; if (d[i] > 185 && d[i] < 215 && d[i + 1] > 215 && d[i + 2] > 195 && d[i + 2] < 225 && d[i + 1] - d[i] > 20) seaTint++; } return { tint, seaTint }; }, tintW);
     check("an authored region is tinted over land and NOT over the sea (the engine's land mask clips it)", reg.tint > 2000 && reg.seaTint < 60, JSON.stringify(reg));
     await ctx.close();
   }

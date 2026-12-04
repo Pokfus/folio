@@ -60,20 +60,23 @@ async function openCard(page, id, want, sel) {
 }
 const view = (page, sel) => page.evaluate((s) => document.querySelector(s || ".map-card")._folioMap.view(), sel);
 /* the pixels of a window's canvas, classified: sea (blue-dominant), the engine's land colour, the selection gold tint (a warm pale: red well above blue, green high — land is cool-grey and sea blue, neither is) and the gold line */
-const classify = (page, sel) => page.evaluate((s) => {
+/* Spotlight (2026-12-04): the tint is TINT_SEL at its fillA (0.7) over the land, read from app.js — a pixel within 24 levels a channel of that blend (it was the 0.24 gold's warm pale) */
+const TSEL = (() => { const m = /const TINT_SEL = \{ rgb: "([\d,]+)", fillA: ([\d.]+)/.exec(require("fs").readFileSync(require("path").join(__dirname, "..", "app.js"), "utf8")); return m ? [m[1].split(",").map(Number), Number(m[2])] : [[255, 178, 46], 0.7]; })();
+const classify = (page, sel) => page.evaluate(([s, TS]) => {
   const cv = document.querySelector(s || ".map-card .mc-canvas"), d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data;
   const hub = window.AtlasEmbed && window.AtlasEmbed.hub && window.AtlasEmbed.hub(), land = hub && hub.landRGB ? hub.landRGB().map((v) => Math.round(v * 255)) : null;
   let sea = 0, landPx = 0, tint = 0, line = 0, opaque = 0;
   for (let i = 0; i < d.length; i += 4) {
     if (d[i + 3] < 8) continue; opaque++;
     const r = d[i], g = d[i + 1], b = d[i + 2];
-    if (r > 215 && g > 195 && g < 235 && r - b > 30) tint++;
+    const tw = land ? land.map((v, k) => v + (TS[0][k] - v) * TS[1]) : null;
+    if (tw && Math.abs(r - tw[0]) <= 24 && Math.abs(g - tw[1]) <= 24 && Math.abs(b - tw[2]) <= 24) tint++;
     else if (r > 235 && g > 150 && g < 215 && b < 120) line++;
     else if (b - r > 25 && b > 120) sea++;
     else if (land && Math.abs(r - land[0]) < 8 && Math.abs(g - land[1]) < 8 && Math.abs(b - land[2]) < 8) landPx++;
   }
   return { sea, land: landPx, tint, line, opaque, w: cv.width, h: cv.height, landRGB: land };
-}, sel);
+}, [sel, TSEL]);
 const zoomTrail = async (page, btn, n) => { const z = []; for (let i = 0; i < n; i++) { await page.click(`.map-card [data-mc="${btn}"]`); await sleep(350); z.push((await view(page)).zoom); } return z; };
 
 (async () => {
