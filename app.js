@@ -1491,12 +1491,12 @@
     const pos = readingPos(b.id), pct = readingPct(b);
     const where = pos && pos.ch === 0 ? "About this book" : pos ? `${b.chapterWord} ${pos.ch} · ${pct}%` : "Start reading";
     return `<button class="gloss-book" type="button" data-glossbook="${esc(b.id)}" style="--tile:${bookColor(b)}"
-        aria-label="Read ${esc(b.title)} by ${esc(b.author)} in the Library">
+        aria-label="Read ${esc(b.title + bookBy(b))} in the Library">
       <span class="bk-spine" aria-hidden="true"></span>
       <span class="gb-body">
         <span class="gb-eyebrow">In the Library</span>
         <span class="gb-title">${esc(b.title)}</span>
-        <span class="gb-foot"><span class="gb-author">${esc(b.author)}</span><span class="gb-where">${esc(where)}</span></span>
+        <span class="gb-foot"><span class="gb-author">${esc(bookWho(b))}</span><span class="gb-where">${esc(where)}</span></span>
       </span>
       ${pos ? `<span class="bk-tile-bar"><span style="width:${pct}%"></span></span>` : ""}
     </button>`;
@@ -13755,9 +13755,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   "Bernal Díaz del Castillo": "#2C1930",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
-     row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
+     row above for why — "Unknown" (once "Anonymous") is not an author two books can share. A scripture
+     with NO author (an empty `author`, Dec 2026) keys on its id too. */
   const bookColor = (b) =>
-    BOOK_AUTHOR_COLOR[b.author === "Unknown" ? b.id : b.author] || "var(--indigo)";
+    BOOK_AUTHOR_COLOR[!b.author || b.author === "Unknown" ? b.id : b.author] || "var(--indigo)";
+  /* A SCRIPTURE NAMES NO AUTHOR (Dec 2026, on request). The Quran and the Bible carry `author: ""`: "Unknown"
+     on the Quran reads as a verdict on where it came from, and catalogues enter scripture under its title.
+     Every place that printed the author asks these two instead: `bookWho` is the byline (the translator where
+     there is no author), `bookBy` the phrase after a title ("X by Y", or "X, translated by T"). */
+  const bookWho = (b) => b.author || (b.translator ? "Translated by " + b.translator : "");
+  const bookBy = (b) => b.author ? " by " + b.author : b.translator ? ", translated by " + b.translator : "";
 
   const BOOKS = [
     {
@@ -18141,8 +18148,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       title: "The Bible",
       subtitle: "The Holy Bible, Authorized Version, 1611",
       /* Many hands over more than a thousand years; tradition's attributions cover only part of it.
-         Shelved as the Rigveda is, and keyed for colour by id — see bookColor. */
-      author: "Unknown",
+         No author named (Dec 2026, on request): the byline is the translators, and it keys for colour by id — see bookWho. */
+      author: "",
       /* The span the books were written in, hedged at both ends: the oldest poetry may be older, and the
          latest piece is the last two chapters of 2 Esdras, usually put in the third century CE. */
       written: "c. 1000 BCE – c. 300 CE",
@@ -18296,8 +18303,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       title: "The Quran",
       subtitle: "The Meaning of the Glorious Koran",
       /* Muslims hold it to be God's word revealed to Muhammad, not a book he wrote, and catalogues enter it
-         under its title; so it is shelved as the King James Bible is, and keyed for colour by id. */
-      author: "Unknown",
+         under its title; so it is shelved as the King James Bible is: no author named (the byline is the translator), keyed for colour by id. */
+      author: "",
       // the years of the revelation as Islamic tradition dates them; the sort key is the first year of the span
       written: "c. 610–632 CE",
       year: 610,
@@ -30903,7 +30910,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return '<button class="home-box home-reading" id="b-reading" type="button" data-book="' + esc(b.id) + '"' + (_hrPair ? " data-own-swipe" : "") + ' style="--tile:' + esc(bookColor(b)) + '">' +
       '<span class="hb-k">Continue reading</span>' + homeReadingDots(1) +
       '<span class="hb-book"><span class="hb-spine" aria-hidden="true"></span><span class="hb-body">' +
-        "<b>" + esc(b.title) + "</b><span>" + esc(b.author) + esc(where) + "</span>" +
+        "<b>" + esc(b.title) + "</b><span>" + esc(bookWho(b)) + esc(where) + "</span>" +
         '<span class="hb-bar"><span style="width:' + pct + '%"></span></span><em>' + pct + "% read</em></span></span>" +
       homeReadingNextHTML(b, pos) + "</button>";
   }
@@ -30927,7 +30934,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return '<button class="home-box home-reading" id="b-reading" type="button" data-book="' + esc(b.id) + '" data-suggest="1"' + (_hrPair ? " data-own-swipe" : "") + ' style="--tile:' + esc(bookColor(b)) + '">' +
       '<span class="hb-k">Suggested reading</span>' + homeReadingDots(0) +
       '<span class="hb-book"><span class="hb-spine" aria-hidden="true"></span><span class="hb-body">' +
-        "<b>" + esc(b.title) + "</b><span>" + esc(b.author) + (b.written ? " \u00b7 " + esc(b.written) : "") + "</span>" +
+        "<b>" + esc(b.title) + "</b><span>" + esc(bookWho(b)) + (b.written && bookWho(b) ? " \u00b7 " + esc(b.written) : "") + "</span>" +
         "<em>Free to read \u00b7 " + (b.origLang && b.origName ? esc(b.origName) + " and English" : "English translation") + "</em></span></span>" +
       homeExcerptHTML(b) + "</button>";
   }
@@ -34014,8 +34021,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     // ---- books ----
     BOOKS.forEach((b) => {
-      const r = Math.max(searchRank(b.title, q), searchRank(b.author, q) - 5, searchRank(b.subtitle || "", q) - 10);
-      if (r) out.books.push({ id: b.id, label: b.title, sub: b.author + " · " + b.written, r: r });
+      const r = Math.max(searchRank(b.title, q), searchRank(bookWho(b), q) - 5, searchRank(b.subtitle || "", q) - 10);
+      if (r) out.books.push({ id: b.id, label: b.title, sub: (bookWho(b) ? bookWho(b) + " · " : "") + b.written, r: r });
     });
 
     const byRank = (a, b) => b.r - a.r || a.label.localeCompare(b.label, undefined, { sensitivity: "base" });
@@ -37738,7 +37745,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function bookMatches(b, words) {
     if (!words.length) return true;
-    const hay = bookFold(b.title + " " + b.author + " " + (b.written || ""));
+    const hay = bookFold(b.title + " " + bookWho(b) + " " + (b.written || ""));
     return words.every((w) => hay.indexOf(w) >= 0);
   }
   /* ---------- THE LIBRARY HAS TWO PAGES (Nov 2026, on request) ----------
@@ -37875,14 +37882,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          the home page paints its day (Oct 2026 Timeline design, on request) — in place of the thin bar
          along the bottom edge, which is gone. */
       return `<button class="book-tile${fav ? " bk-fav" : ""}" type="button" data-book="${esc(b.id)}" style="--tile:${bookColor(b)}; --w:${pos ? pct : 0}%"
-                aria-label="${esc(b.title)} by ${esc(b.author)}, written ${esc(b.written)}${orig ? ", " + esc(orig) : ""}${fav ? ", a favourite" : ""}">
+                aria-label="${esc(b.title + bookBy(b))}, written ${esc(b.written)}${orig ? ", " + esc(orig) : ""}${fav ? ", a favourite" : ""}">
         <span class="bk-spine" aria-hidden="true"></span>
         ${/* the star is a MARK, not a control: the way to set and clear one is the long-press sheet, so a
               second target here would be a second answer to the same question sitting 8px from the first */""}
         ${fav ? `<span class="bk-star" aria-hidden="true">${BOOK_STAR}</span>` : ""}
         <span class="bk-tile-body">
           <span class="bk-tile-main">
-            <span class="bk-tile-author">${esc(b.author)}</span>
+            <span class="bk-tile-author">${esc(bookWho(b))}</span>
             <span class="bk-tile-title">${esc(b.title)}</span>
             <span class="bk-tile-when">${esc(b.written)}</span>
           </span>
@@ -37911,7 +37918,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        in the same year swapping about between renders for no reason a reader could see. */
     const forward = (a, b) => {
       if (key === "title") return a.title.localeCompare(b.title, undefined, { sensitivity: "base" });
-      if (key === "author") return a.author.localeCompare(b.author, undefined, { sensitivity: "base" }) || a.title.localeCompare(b.title);
+      if (key === "author") return (a.author || a.title).localeCompare(b.author || b.title, undefined, { sensitivity: "base" }) || a.title.localeCompare(b.title);
       if (key === "written") return (a.year || 0) - (b.year || 0) || a.title.localeCompare(b.title);
       if (key === "popular") return bookPop(b.id) - bookPop(a.id) || a.title.localeCompare(b.title, undefined, { sensitivity: "base" });
       return readAt(b) - readAt(a) || a.title.localeCompare(b.title);
@@ -38035,8 +38042,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const SHOW = 4, d = new Date(last + "T00:00:00Z");
       const when = isNaN(d) ? "" : d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
       const card = (b) => `<button type="button" class="ln-book bk-tint" data-go="${esc(b.id)}" style="--tile:${bookColor(b)}"
-          aria-label="${esc("Newly added: " + b.title + " by " + b.author)}">
-          <span class="ld-au">${esc(b.author)}</span><span class="ln-t">${esc(b.title)}</span>
+          aria-label="${esc("Newly added: " + b.title + bookBy(b))}">
+          <span class="ld-au">${esc(bookWho(b))}</span><span class="ln-t">${esc(b.title)}</span>
           <span class="ln-s"><span>${esc(b.written)}</span><span>${bookLenText(b)}</span></span></button>`;
       return `<section class="lib-new${fresh.length === 1 ? " one" : ""}" aria-label="Newly added to the Library">
           <div class="ln-k"><i aria-hidden="true"></i>Newly added${when ? " · " + esc(when) : ""}</div>
@@ -38067,9 +38074,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            the first. */
         return `<div class="lr-row bk-tint${sel ? " is-sel" : ""}${fav ? " bk-fav" : ""}" data-book="${esc(b.id)}" style="--tile:${bookColor(b)}">
           <button type="button" class="lr-pick"${sel ? ' aria-current="true"' : ""}
-            aria-label="${esc(b.title)} by ${esc(b.author)}, written ${esc(b.written)}${orig ? ", " + esc(orig) : ""}${fav ? ", a favourite" : ""}">
+            aria-label="${esc(b.title + bookBy(b))}, written ${esc(b.written)}${orig ? ", " + esc(orig) : ""}${fav ? ", a favourite" : ""}">
             <span class="lr-t">${esc(b.title)}</span>
-            <span class="lr-s"><span class="lr-au">${esc(b.author)}</span><span class="lr-wr">${esc(b.written)}</span></span>
+            <span class="lr-s"><span class="lr-au">${esc(bookWho(b))}</span><span class="lr-wr">${esc(b.written)}</span></span>
           </button>
           <div class="lr-b">${st === "on" ? `<span class="lr-on">${bookBarHTML(b)}${bookStateHTML(b)}</span>` : bookStateHTML(b)}
             <div class="lr-m"><span class="lr-meta">${bookLenText(b)}</span>${bookFigureHTML(b)}${bookOrigHTML(b)}</div></div>
@@ -38104,7 +38111,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const st = bookState(b), pos = readingPos(b.id), rd = bookReads(b.id), op = bookOpens(b.id);
         const go = st === "on" ? "Continue reading" + (pos.ch > 0 ? " · " + b.chapterWord + " " + pos.ch : "") : st === "done" ? "Read again" : "Start reading";
         return `<div class="lr-det-top">
-            <div class="lr-det-row"><span class="lr-au">${esc(b.author)}</span><span class="lr-det-acts">${starBtn(b)}${shareBtn(b)}</span></div>
+            <div class="lr-det-row"><span class="lr-au">${esc(bookWho(b))}</span><span class="lr-det-acts">${starBtn(b)}${shareBtn(b)}</span></div>
             <h2>${esc(b.title)}</h2>${b.subtitle ? `<p class="lr-sub">${esc(b.subtitle)}</p>` : ""}
           </div>
           <dl class="lr-facts">
@@ -38255,10 +38262,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              the shape of the book and the place in it at a glance. Past 150 chapters the segments would be
              hairlines, so a long book gets the plain bar. */
           const segs = b.count <= 150 ? Array.from({ length: b.count }, (_, i) => `<i class="${i < idx ? "f" : i === idx ? "h" : ""}"></i>`).join("") : "";
-          hero = `<article class="ld-hero bk-tint" data-book="${esc(b.id)}" style="--tile:${bookColor(b)}" aria-label="${esc("On your desk: " + b.title + " by " + b.author)}">
+          hero = `<article class="ld-hero bk-tint" data-book="${esc(b.id)}" style="--tile:${bookColor(b)}" aria-label="${esc("On your desk: " + b.title + bookBy(b))}">
             <div class="ld-k"><i aria-hidden="true"></i>On your desk${pos.at ? " · read " + bookAgo(pos.at) : ""}</div>
             <div class="ld-g">
-              <div class="ld-what"><span class="ld-au">${esc(b.author)}</span><h2>${esc(b.title)}</h2>${b.subtitle ? `<p class="ld-sub">${esc(b.subtitle)}</p>` : ""}
+              <div class="ld-what"><span class="ld-au">${esc(bookWho(b))}</span><h2>${esc(b.title)}</h2>${b.subtitle ? `<p class="ld-sub">${esc(b.subtitle)}</p>` : ""}
                 <div class="ld-facts"><span class="ld-wr">${esc(b.written)}</span><span class="ld-meta">${bookLenText(b)}</span>${bookFigureHTML(b)}${bookOrigHTML(b)}</div></div>
               <div class="ld-big"><b class="notranslate">${pct}<small>%</small></b><span>read so far</span></div>
             </div>
@@ -38270,7 +38277,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         }
         const others = on.slice(1), SHOW = 4, DONE = 6;
         const alsoRow = (x) => `<button type="button" class="ld-row bk-tint" data-go="${esc(x.id)}" style="--tile:${bookColor(x)}">
-            <span class="ld-row-a"><span class="ld-au">${esc(x.author)}</span><span class="ld-row-t">${esc(x.title)}</span></span>
+            <span class="ld-row-a"><span class="ld-au">${esc(bookWho(x))}</span><span class="ld-row-t">${esc(x.title)}</span></span>
             <span class="ld-row-b">${bookBarHTML(x)}<small>${esc(bookWhere(x))}</small></span></button>`;
         const doneLine = done.length
           ? `<div class="ld-done"><span>${BOOK_CHECK}Finished</span>${done.slice(0, DONE).map((x) => `<button type="button" data-go="${esc(x.id)}">${esc(x.title)}</button>`).join("")}${done.length > DONE ? `<em>and ${done.length - DONE} more</em>` : ""}</div>`
@@ -38402,7 +38409,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const fav = isBookFav(id);
     const html =
       '<div class="dm-head"><div class="dm-headmain"><span class="dm-title">' + esc(b.title) + "</span>" +
-        '<span class="dm-where">' + esc(b.author) + "</span></div></div>" +
+        '<span class="dm-where">' + esc(bookWho(b)) + "</span></div></div>" +
       '<button type="button" class="dm-item' + (fav ? " dm-choice on" : "") + '" data-act="fav" aria-pressed="' + (fav ? "true" : "false") + '">' +
         "<b>" + (fav ? "Remove from favourites" : "Add to favourites") + "</b>" +
         "<small>" + (fav ? "Take it out of the section at the top of the shelf" : "Pin it to a section at the top of the shelf") + "</small></button>" +
@@ -38429,7 +38436,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      failure and must not fall through to a copy, or dismissing it would silently take the clipboard. */
   function shareBook(b) {
     const url = location.origin + location.pathname + "#book/" + b.id;
-    const data = { title: b.title, text: b.title + " by " + b.author + " — free to read on Folio", url: url };
+    const data = { title: b.title, text: b.title + bookBy(b) + " — free to read on Folio", url: url };
     if (navigator.share && (!navigator.canShare || navigator.canShare(data))) {
       navigator.share(data).catch((e) => { if (e && e.name !== "AbortError") copySelText(url); });
       return;
@@ -38474,7 +38481,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rights =
       '<section class="bk-rights">' +
         "<h3>About this " + (b.translator ? "translation" : "text") + "</h3>" +
-        "<p><i>" + esc(b.subtitle || b.title) + "</i> by " + esc(b.author) + ", written " + esc(b.written) +
+        "<p><i>" + esc(b.author ? b.subtitle || b.title : b.title) + "</i>" + (b.author ? " by " + esc(b.author) : "") + ", written " + esc(b.written) +
           (b.translator
             ? ". This English translation is by " + esc(b.translator) + " — " + esc(b.edition) + "."
             : ". The text here is " + esc(b.edition) + ".") + "</p>" +
@@ -38499,7 +38506,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const orig = o
       ? '<section class="bk-rights">' +
           "<h3>About the " + esc(o.langName || "original") + "</h3>" +
-          "<p>" + esc(b.author) + " wrote in " + esc(o.langName || "the original") + ". " + esc(o.edition) + ".</p>" +
+          "<p>" + esc(b.author || "Its author") + " wrote in " + esc(o.langName || "the original") + ". " + esc(o.edition) + ".</p>" +
           '<p class="bk-rights-note">' + esc(o.rights) + "</p>" +
           '<p class="bk-rights-src">Text from <a href="' + esc(o.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(o.sourceName) + "</a>.</p>" +
         "</section>"
@@ -38597,7 +38604,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              at the page found in a second. The edition takes that place instead, since what a reader
              wants there is who stands between them and the author, and here the answer is an editor
              rather than a translator. */""}
-        <p class="bk-byline">${esc(b.author)} · ${esc(b.written)} · ${
+        <p class="bk-byline">${b.author ? esc(b.author) + " · " : ""}${esc(b.written)} · ${
           b.translator ? "translated by " + esc(b.translator) : esc(b.edition)}</p>
       </div>
 
