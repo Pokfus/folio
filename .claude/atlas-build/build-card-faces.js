@@ -221,7 +221,10 @@ function waterCards() {
     else if (kind === "point" && NAME.test(c.locator.name || "")) { byName.push(c.id); if (EDGE.test(String(c.locator.name).split(",")[0].trim())) nameWater.push(c.id); }
   }
   const sort = (l) => l.slice().sort();
-  return { cards: sort(registry.concat(declared, byName)), registry: registry.length, declared: sort(declared), byName: sort(byName), marks: { water: sort(registry.concat(nameWater)), rings: sort(registry.concat(nameWater).filter((id) => FW[String((byId.get(id).locator || {}).name || "").trim().toLowerCase()])), peak: sort(peak), capital: sort(capital) } };
+  /* AREAS SHADED, NEVER A DOT (2026-12-04): `marks.outline` is the cards whose own place has an outline in atlas/data/area-outlines.js (build-area-outlines.js) — the window fetches
+     that file only for these, or for a sibling among them. Absent file: an empty list. */
+  const AO = (() => { const f = path.join(ROOT, "atlas", "data", "area-outlines.js"); if (!fs.existsSync(f)) return {}; const g = { window: {} }; new Function("window", fs.readFileSync(f, "utf8"))(g.window); return (g.window.ATLAS_AREA_OUTLINES || {}).cards || {}; })();
+  return { cards: sort(registry.concat(declared, byName)), registry: registry.length, declared: sort(declared), byName: sort(byName), marks: { water: sort(registry.concat(nameWater)), rings: sort(registry.concat(nameWater).filter((id) => FW[String((byId.get(id).locator || {}).name || "").trim().toLowerCase()])), peak: sort(peak), capital: sort(capital), outline: sort(Object.keys(AO)) } };
 }
 const W = waterCards();
 const r = build();
