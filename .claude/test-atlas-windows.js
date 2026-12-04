@@ -169,7 +169,7 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
     }, [state, how]);
     for (const [state, how] of [["Colorado", "select"], ["Texas", "select"], ["Colorado", "highlight"], ["Texas", "highlight"]]) {
       const r = await coverage(state, how);
-      check(state + (how === "select" ? " selected the way the Atlas selects a face" : " highlighted by a card window") + ": every sampled interior point is the selection colour (no holes)", r.n > 200 && r.frac > 0.995, JSON.stringify(r));
+      check(state + (how === "select" ? " selected the way the Atlas selects a face" : " highlighted by a card window") + ": every sampled interior point is the selection colour (no holes)", r.n > 200 && r.frac > 0.99 /* 0.995 until 2026-12-04: the coast is dark since, and its antialiased edge along Texas's bays takes a sample or two */, JSON.stringify(r));
     }
     await ctx.close();
   }
