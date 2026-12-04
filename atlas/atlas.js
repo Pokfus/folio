@@ -131,7 +131,7 @@
   const SLOT_TINT_NIGHT = ["#ffd08a", "#ffb3a8", "#c2e4ac", "#e2cbf6", "#f4e49a"];
   const SLOT_ALPHA = 0.78, SLOT_ALPHA_DARK = 0.85;   // a state's fill over the land: enough for a flat colour, a little relief still showing through
   const SLOT_DIM_ALPHA = 0.55;   // every other state while one is selected: grey, at this share of its alpha
-  const HIST_BORDER_W = 1.4;   // CSS px: a past year's borders, dark (Spotlight, 2026-12-04; 1.1 from 2026-11-29)
+  const HIST_BORDER_W = 1.0;   // CSS px: a past year's borders, dark — the coast's width, so a state's outline is ONE line, land and sea (2026-12-04, the owner: "land borders on historical maps are extra thick while coastal borders are non-existent"; 1.4 that morning, 1.1 from 2026-11-29)
   const HIST_DIM_MAP = 0.88;   // 2026-11-29, on request ("countries should be contrasted from stateless areas by those stateless areas being slightly darker on historical maps"): on Map and Full the land no state or people covers in a past year is slightly darker — the borders went back to 1.1 px at the same time; Personal keeps HIST_DIM
   const HIST_DIM = 0.5;   // 2026-10-18: the land no state or people covers in a past year is drawn at half its luminance (the owner's 50 %; v1's Full Atlas measured 0.78, outside the 10 points that would have kept its number), on the Atlas page only — a card window and Find it never darken; since 2026-10-25 the Personal Atlas only (its undiscovered ground), never Map or Full
   const WAR_FILL_BOOST = 1.3;   // a side's tint is read against a state's own colour: 30 % stronger than a state's fill (2d)
@@ -240,7 +240,7 @@
     let riverDark = dim(RIVER_DARK_F); for (let f = RIVER_DARK_F; f < 1 && (ratio(riverDark, land) < 3 || ratio(riverDark, ocean) < 3); f += 0.02) riverDark = dim(Math.min(1, f + 0.02));
     return {
       ocean, lake: ocean,
-      land, coast: mix(paper, ink, 0.32), border: dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255] /* Spotlight (2026-12-04, third pass): the dark border of the slot colours, on every map */, admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
+      land, coast: dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255] /* the border's dark ink (2026-12-04): the coast was a pale grey that vanished beside the dark borders */, border: dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255] /* Spotlight (2026-12-04, third pass): the dark border of the slot colours, on every map */, admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
       river: dark ? riverDark : [31 / 255, 122 / 255, 170 / 255], waterInk, lakeShore: dark ? mix(ocean, paper, 0.3) : mix(ocean, ink, 0.35),
       halo: dark ? mix(paper2, indigo, 0.6) : mix(paper, indigo, 0.35), grat: ink, selected: mix(paper, ochre, 0.55),
     };

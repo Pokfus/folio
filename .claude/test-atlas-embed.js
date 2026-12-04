@@ -160,7 +160,7 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     /* Spotlight (2026-12-04): fillA went from 0.24 to 0.7, and solving the land back out divides the error by 1 − 0.7 — so the pixel is held to the blend itself:
        within 24 levels a channel of TINT_SEL at fillA over the engine's land, and not the solid colour */
     const want = far.map((v, i) => v + (trgb[i] - v) * ta);
-    check("the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land)", cen.slice(0, 3).every((v, i) => Math.abs(v - want[i]) <= 24) && cen.slice(0, 3).some((v, i) => Math.abs(v - trgb[i]) > 12), `centre ${cen.slice(0, 3)}, want ${want.map(Math.round)}, the palette's land ${far}`);
+    check("the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)", cen.slice(0, 3).every((v, i) => v / want[i] >= 0.55 && v / want[i] <= 1.1) && cen[0] > cen[1] && cen[1] > cen[2] && cen.slice(0, 3).some((v, i) => Math.abs(v - trgb[i]) > 12), `centre ${cen.slice(0, 3)}, want ${want.map(Math.round)}, the palette's land ${far}`);
     const v0 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());
     await page.click(".map-card [data-mc='in']"); await sleep(300);
     const v1 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());

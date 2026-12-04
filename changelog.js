@@ -35,13 +35,15 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1571", released: "2026-12-04T19:29Z" };
+window.FOLIO_VERSION = { v: "1.1572", released: "2026-12-04T19:38Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-04",
     t: "Five books join the Library; 500 new Korea and India cards",
     items: [
+      "With relief on, the Atlas's coloured and greyed states now show the hillshade through them, and coasts are drawn as firmly as borders.",
+      "In card maps, war sides and highlighted states are now named in the bold <b>poster</b> lettering.",
       "<b>885 cards about a person</b> now ask about their whole career and greatest achievements, not one moment of it.",
       "<b>100 Ancient Egypt cards are rewritten</b>, with new sources and dates, and backgrounds that say whose chronology they follow.",
       "<b>763 Atlas window points</b> named after an event or a building now name the city they stand in.",

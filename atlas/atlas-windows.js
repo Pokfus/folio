@@ -427,6 +427,14 @@
        a name whose box would leave the frame, cover the zoom controls or the scale bar, or meet a mark or a name already placed is left out. A war side's principal keeps its own label
        (warMarks) and is not named twice. `host._folioMap.stateNames()` is what a suite reads. */
     const stN = { key: "", asked: "", rows: null, states: null, byFace: null, year: null, out: [] };
+    /* THE POSTER (Spotlight): a solid shadow 3 px down and right, a 4 px outline, cream capitals (black shadow and outline, pale gold letters at night). A shaded place's own
+       name, and since 2026-12-04 (the owner: "highlighted states don't seem to have highlighted or poster text labels") a war side's and a members group's state's too */
+    const posterFont = (W) => "700 " + (W < 420 ? 13 : 15) + "px " + areaFont;
+    function paintPoster(ctx, text, x, y) {
+      const deep = winDark ? "#000000" : "#5c3d00";
+      ctx.lineJoin = "round"; ctx.lineWidth = 4; ctx.strokeStyle = deep; ctx.fillStyle = deep; ctx.strokeText(text, x + 3, y + 3); ctx.fillText(text, x + 3, y + 3);
+      ctx.strokeText(text, x, y); ctx.fillStyle = winDark ? "#ffd27a" : "#fffaf0"; ctx.fillText(text, x, y);
+    }
     function otherStateNames(st, api, ctx, taken, yearNow) {
       if (!winHub || winHub.canvas2d || !winHub.statesAt || !winHub.faceAnchors || yearNow == null) return;
       const W = api.cw, H = api.ch;
@@ -444,11 +452,13 @@
       if (pastOK) { if (key) skipNames.add(key.split("|")[0].trim().toLowerCase()); if (targets.length) skipNames.add(String(targets[0].n || "").trim().toLowerCase()); }
       ctx.save(); ctx.font = "500 11px " + areaFont; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.lineJoin = "round"; ctx.lineWidth = 3;
       const hit = (b, o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1], placed = taken.slice(), out = [];
-      const rows = stN.rows.filter((r) => r.v && stN.byFace.has(r.face) && !skipFaces.has(r.face)).sort((a, b) => (b.km2 || 1) * Math.max(0.02, b.vis) - (a.km2 || 1) * Math.max(0.02, a.vis));
+      const lit = memHist ? new Set([].concat(...memGroups)) : null, isLit = (r) => !!(lit && lit.has(stN.byFace.get(r.face).id));   // a members group's own states: named first, as the Poster
+      const rows = stN.rows.filter((r) => r.v && stN.byFace.has(r.face) && !skipFaces.has(r.face)).sort((a, b) => (isLit(b) - isLit(a)) || (b.km2 || 1) * Math.max(0.02, b.vis) - (a.km2 || 1) * Math.max(0.02, a.vis));
       const seen = new Set();
       for (const r of rows) {
         const sx = stN.byFace.get(r.face), text = String(sx.n).trim(), lk = text.toLowerCase(); if (seen.has(lk) || skipNames.has(lk)) continue;
-        const bw = ctx.measureText(text).width / 2 + 3, bh = 8; let at = null;
+        const poster = isLit(r), shown = poster ? text.toUpperCase() : text; ctx.font = poster ? posterFont(W) : "500 11px " + areaFont;
+        const bw = ctx.measureText(shown).width / 2 + (poster ? 5 : 3), bh = poster ? 11 : 8; let at = null;
         for (const q of r.pts && r.pts.length ? r.pts : [{ v: r.v }]) {
           const p = api.projectV(q.v[0], q.v[1], q.v[2]); if (p[2] <= 0.02) continue;
           const b = [p[0] - bw, p[1] - bh, p[0] + bw, p[1] + bh];
@@ -456,7 +466,7 @@
           at = p; placed.push(b); break;
         }
         if (!at) continue;
-        seen.add(lk); ctx.strokeStyle = halo; ctx.strokeText(text, at[0], at[1]); ctx.fillStyle = ink; ctx.fillText(text, at[0], at[1]); out.push({ id: sx.id, n: text, x: at[0], y: at[1] });
+        seen.add(lk); if (poster) paintPoster(ctx, shown, at[0], at[1]); else { ctx.lineWidth = 3; ctx.strokeStyle = halo; ctx.strokeText(text, at[0], at[1]); ctx.fillStyle = ink; ctx.fillText(text, at[0], at[1]); } out.push({ id: sx.id, n: text, x: at[0], y: at[1], poster });
       }
       stN.out = out;
       ctx.restore();
@@ -485,20 +495,20 @@
       const cvR = cv.getBoundingClientRect(), zc = host.querySelector(".mc-zoom");
       if (!api.fast || !warMarks.ctl) { const zr = zc ? zc.getBoundingClientRect() : null; warMarks.ctl = zr && zr.width ? [zr.left - cvR.left - 6, zr.top - cvR.top - 6, zr.right - cvR.left + 6, zr.bottom - cvR.top + 6] : null; }
       const ctl = warMarks.ctl;
-      ctx.save(); ctx.font = "600 12.5px " + areaFont; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.save(); ctx.font = posterFont(W); ctx.textAlign = "center"; ctx.textBaseline = "middle";   // a war side's name is the Poster (2026-12-04)
       const placed2 = [], named = [], labelsNow = [];
       const hit = (b, o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1];
       // per side: its name, the name's width, and the points inside its faces (the biggest face on screen first, each face's best point first) that are on the globe's near side
       const info = sides.map(([k]) => {
         const sd = warSides[k], text = String(sd.n || "").trim(); if (!text) return null;
-        const faceSet = new Set(sd.faces || []), w = ctx.measureText(text).width;
+        const faceSet = new Set(sd.faces || []), w = ctx.measureText(text.toUpperCase()).width + 4;
         let cands = (anch.rows || []).filter((r) => r.v && faceSet.has(r.face)).sort((a, b2) => (b2.km2 || 1) * Math.max(0.02, b2.vis) - (a.km2 || 1) * Math.max(0.02, a.vis));
         /* THE NAME STANDS ON THE PRINCIPAL ENTITY'S OWN FACE (Oct 2026): "Rome" on Rome's face, not on an ally's strip that happens to be bigger on screen. Only when the principal has no face in the display year (or none of it
            is on the visible globe, so no point of it can be asked) does the name fall back to the side's biggest face, as before. */
         const own = sd.pface != null && sd.pface >= 0 ? cands.filter((r) => r.face === sd.pface) : [];
         if (own.length) cands = own;
         const pts = []; for (const r of cands) for (const q of r.pts && r.pts.length ? r.pts : [{ v: r.v }]) { const p = api.projectV(q.v[0], q.v[1], q.v[2]); if (p[2] > 0.02) { p.face = r.face; pts.push(p); } }
-        return { k, sd, text, w, bw: w / 2 + 3, bh: 9, pts, principal: !!own.length };
+        return { k, sd, text, w, bw: w / 2 + 3, bh: 11, pts, principal: !!own.length };
       }).filter(Boolean);
       const boxAt = (o, x, y) => [x - o.bw, y - o.bh, x + o.bw, y + o.bh];
       const sbW = scaleBar(api, st), sbB = sbW ? sbW.box : null;
@@ -523,7 +533,7 @@
           at = [x, y]; pt = p; ground = false;
         }
         placed2.push(boxAt(o, at[0], at[1]));
-        ctx.lineWidth = 3.4; ctx.lineJoin = "round"; ctx.strokeStyle = halo; ctx.strokeText(o.text, at[0], at[1]); ctx.fillStyle = ink; ctx.fillText(o.text, at[0], at[1]); named.push(o.text); labelsNow.push({ k: o.k, n: o.text, x: pt[0], y: pt[1], tx: at[0], ty: at[1], w: o.w, ground, beside, face: pt.face == null ? -1 : pt.face, pface: o.sd.pface == null ? -1 : o.sd.pface, principal: o.principal });
+        paintPoster(ctx, o.text.toUpperCase(), at[0], at[1]); named.push(o.text); labelsNow.push({ k: o.k, n: o.text, x: pt[0], y: pt[1], tx: at[0], ty: at[1], w: o.w, ground, beside, face: pt.face == null ? -1 : pt.face, pface: o.sd.pface == null ? -1 : o.sd.pface, principal: o.principal });
       });
       lastNames = named; lastLabels = labelsNow;
       ctx.restore();
@@ -857,15 +867,11 @@
       ctx.textBaseline = "middle"; ctx.lineJoin = "round";
       for (const n of plan) {
         ctx.font = n.font; ctx.textAlign = n.align;
-        if (n.poster) {   // the Poster: a solid shadow 3 px down and right, a 4 px outline, cream letters (black shadow and outline, pale gold letters at night)
-          const deep = winDark ? "#000000" : "#5c3d00";
-          ctx.lineWidth = 4; ctx.strokeStyle = deep; ctx.fillStyle = deep; ctx.strokeText(n.text, n.x + 3, n.y + 3); ctx.fillText(n.text, n.x + 3, n.y + 3);
-          ctx.strokeText(n.text, n.x, n.y); ctx.fillStyle = winDark ? "#ffd27a" : "#fffaf0"; ctx.fillText(n.text, n.x, n.y); continue;
-        }
+        if (n.poster) { paintPoster(ctx, n.text, n.x, n.y); continue; }   // the Poster (paintPoster)
         ctx.lineWidth = n.lw; ctx.strokeStyle = n.halo || halo; ctx.strokeText(n.text, n.x, n.y); ctx.fillStyle = n.color; ctx.fillText(n.text, n.x, n.y);
       }
       if (isWar || memHist || (pastOK && revealed)) {   // the other states' names, last: they give way to every mark and every name above (otherStateNames); on a state of the past only once the answer is shown
-        const taken = markBoxes.map((m) => m.box).concat(nameBoxes.map((q) => q.box), (lastLabels || []).map((l) => [l.tx - l.w / 2 - 3, l.ty - 9, l.tx + l.w / 2 + 3, l.ty + 9]));
+        const taken = markBoxes.map((m) => m.box).concat(nameBoxes.map((q) => q.box), (lastLabels || []).map((l) => [l.tx - l.w / 2 - 3, l.ty - 11, l.tx + l.w / 2 + 3, l.ty + 11]));
         if (ctlR) taken.push(ctlR); if (sbR) taken.push(sbR); if (scopeR) taken.push(scopeR);
         otherStateNames(st, api, ctx, taken, pastOK ? pastYear : memHist ? (tlStep() ? tlStep().year : memYear) : tlStep() ? tlStep().year : Number(host.getAttribute("data-map-year")));
       }
