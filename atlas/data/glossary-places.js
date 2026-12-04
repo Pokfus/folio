@@ -5,7 +5,7 @@
    centre, the registry kind ("coord" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f7c6c9f743ca6f83","counts":{"terms":1727,"points":1491,"countries":236,"windows":2606,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dd99be919502bac4","counts":{"terms":1729,"points":1493,"countries":236,"windows":2609,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -175,6 +175,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f7c6c9f743ca6f83","counts":
 "Bermuda":"adm0:bmu",
 "Bern":"city:1159149737",
 "Betthorus":"pl:q18205494",
+"Bhakra_Dam":"pl:q83436",
 "Bhimbetka_rock_shelters":"pl:q331603",
 "Bhopal":"city:1159150985",
 "Bhubaneswar":"city:1159150465",
@@ -1607,6 +1608,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f7c6c9f743ca6f83","counts":
 "Valley_of_the_Kings":"pl:q133423",
 "Valparaíso":"pl:q33986",
 "Vanuatu":"adm0:vut",
+"Varanasi":"city:1159150979",
 "Vatican_City":"adm0:vat",
 "Veii":"pl:q677935",
 "Veliky_Novgorod":"city:1159146503",
@@ -1997,6 +1999,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f7c6c9f743ca6f83","counts":
 "Bermuda":[-64.76,32.3,"country","adm0:bmu",0,40],
 "Bern":[7.467,46.917,"capital",0,0,0],
 "Betthorus":[35.869,31.237,"site",0,0,0],
+"Bhakra_Dam":[76.433,31.411,"site",0,0,0],
 "Bharhut":[80.846,24.447,"coord",0,0,0],
 "Bhimbetka_rock_shelters":[77.614,22.939,"site",0,0,0],
 "Bhopal":[77.408,23.252,"city",0,0,0],
@@ -3601,6 +3604,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f7c6c9f743ca6f83","counts":
 "Rajputana":[73.833,26.793,"admin1","adm1:ind:in-rj",0,8.73],
 "Rakhigarhi":[76.114,29.293,"coord",0,0,0],
 "Raleigh":[-78.645,35.819,"city",0,0,0],
+"Ram_Janmabhoomi":[82.204,26.799,"coord",0,0,0],
 "Ramesseum":[32.61,25.721,"coord",0,0,0],
 "Ranchi":[85.328,23.372,"city",0,0,0],
 "Rashid":[30.419,31.401,"town",0,0,0],
@@ -4158,6 +4162,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f7c6c9f743ca6f83","counts":
 "Valley_of_the_Queens":[32.593,25.728,"coord",0,0,0],
 "Valparaíso":[-71.62,-33.046,"city",0,0,0],
 "Vanuatu":[166.91,-15.37,"country","adm0:vut",0,9.53],
+"Varanasi":[82.998,25.332,"city",0,0,0],
 "Varna_necropolis":[27.895,43.216,"coord",0,0,0],
 "Vasilyevsky_Island":[30.29,59.938,"coord",0,0,0],
 "Vatican_City":[12.45,41.9,"country","adm0:vat",0,40],

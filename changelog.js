@@ -35,12 +35,12 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1569", released: "2026-12-04T18:23Z" };
+window.FOLIO_VERSION = { v: "1.1570", released: "2026-12-04T18:49Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-04",
-    t: "Five books join the Library; 400 new Korea and India cards",
+    t: "Five books join the Library; 500 new Korea and India cards",
     items: [
       "<b>885 cards about a person</b> now ask about their whole career and greatest achievements, not one moment of it.",
       "<b>763 Atlas window points</b> named after an event or a building now name the city they stand in.",
@@ -66,7 +66,7 @@ window.CHANGELOG = [
       "Dates on <b>133 United States cards</b> now cite their sources, and dates no source backs are removed.",
       "<b>512 battle and war cards</b> gain an Overview: each side's states, leaders, troops and losses, how it ended and what followed.",
       "On the <b>24 battle and war cards</b> with an Overview, the dating section no longer repeats the result the Overview states.",
-      "<b>400 new cards</b>: Korea from the Three Kingdoms to the founding of Goryeo, and India from Babur to Independence and the Constitution, with 347 new glossary terms.",
+      "<b>500 new cards</b>: Korea from the Three Kingdoms to the founding of Goryeo, and India from Babur through the republic since 1947 to Hindu traditions and Buddhism, with 433 new glossary terms.",
       "Dates on <b>180 India cards</b> now cite their sources, and dates no source backs are removed.",
       "Numbers above twenty are now written as numerals on <b>134 cards</b> across 17 collections and in 22 glossary terms.",
       "<b>Think it through</b> is removed from 100 Ancient Egypt cards; only the hand-curated World History sets remain.",
