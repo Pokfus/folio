@@ -1243,7 +1243,7 @@
     const GREEN = "rgba(46,164,90,1)", RED = "rgba(224,68,56,1)", GOLD = "rgba(255,178,46,1)";
     /* THE PICK is the card windows' own selection: the gold tint (TINT_SEL), its outline and its glow, on a country or a state of the year alike (Oct 2026, the owner's phone: a pick was a blue wash that, on an area round, was one more colour among the states' own) */
     const SEL = X.TINT_SEL || { rgb: "255,178,46", fillA: 0.24, line: "rgba(255,192,74,1)", glow: "rgba(255,184,60,0.75)" };
-    const TINT = { pick: { rgb: SEL.rgb.split(",").map(Number), a: SEL.fillA, line: SEL.line, glow: SEL.glow }, miss: { rgb: [224, 68, 56], a: 0.34 }, found: { rgb: [46, 164, 90], a: 0.34 }, answer: { rgb: [255, 178, 46], a: 0.38 } };
+    const TINT = { pick: { rgb: SEL.rgb.split(",").map(Number), a: SEL.fillA, line: SEL.line, glow: SEL.glow }, miss: { rgb: [224, 68, 56], a: 0.7, line: SEL.line, glow: SEL.glow }, found: { rgb: [46, 164, 90], a: 0.7, line: SEL.line, glow: SEL.glow }, answer: { rgb: [255, 178, 46], a: 0.7, line: SEL.line, glow: SEL.glow } };   // Spotlight (2026-12-04): every shaded answer strong, outlined dark, with a dark shadow
     root.innerHTML = `
       <div class="findit2" id="findit2">
         <canvas class="fi2-board" id="fi2Board" tabindex="0" role="application" aria-label="Interactive globe — drag to turn it, scroll or pinch to zoom, arrow keys turn it, plus and minus zoom. Tap a place to pick it, then press Guess."></canvas>

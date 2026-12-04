@@ -204,6 +204,7 @@
      setTints re-uploads the history's style and calls invalidate(), which in a hub fires the onChange hook — and every window not yet settled redraws, whose draw set the same tints again:
      a past-year window redrew back to back (a full draw and a mask pass every frame) for the whole of its wait, starving the worker's messages it was waiting for, and for ever if it never
      settled. The same tints are now set once; a new history, year or war sets them again. */
+  const lay0 = (spec) => spec.layers || {};
   function setTintsOnce(h, tm) {
     let key = h.E.historyOK() + "|" + h.year + "|" + h.war + "|";
     if (tm) for (const [id, c] of tm) key += id + ":" + c.join(",") + ";"; else key += "-";
@@ -239,6 +240,9 @@
     }
     if (wantAdm1) h.startAdmin1();
     if (!h.canvas2d && E.setAdmin1Tints) E.setAdmin1Tints(a1Tints);
+    /* SPOTLIGHT IN EVERY WINDOW (2026-12-04, third pass): the other states and countries take the page's five slot colours, greyed when the window shades something (as the page
+       greys round a selection); Find it's rounds (`flat`) keep them in colour. `present`: no past year drawn, so today's countries take their slots */
+    if (E.setSpot) E.setSpot(!lay0(spec).flat && (!!spec.war || (spec.highlights || []).some((hl) => (hl.ids || []).length)), spec.year == null);
     R.highlight(fills);
     R.render(v);
     const dpr = o.dpr || Math.min(2, window.devicePixelRatio || 1), W = ctx.canvas.width, H = ctx.canvas.height;

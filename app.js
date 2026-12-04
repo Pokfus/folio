@@ -44546,16 +44546,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      GREEN AND RED IS THE ONE PAIR ABOUT 8% OF MEN CANNOT SEPARATE, and the request asks for it by name.
      What answers that here is not a third colour but the LEGEND under the map, which names which side is
      which — so the colour is the quick read and the words are the answer. See `cardWarKeyHTML`. */
-  const TINT_WIN = { rgb: "36,148,84", fillA: 0.34, line: "rgba(58,184,108,1)", glow: "rgba(48,168,96,0.7)" };
-  const TINT_LOSE = { rgb: "198,54,48", fillA: 0.32, line: "rgba(230,92,84,1)", glow: "rgba(216,72,64,0.7)" };
+  const TINT_WIN = { rgb: "36,148,84", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
+  const TINT_LOSE = { rgb: "198,54,48", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
   // an organisation's LATER members beside its original ones in the selection gold (`cardMembers` groups, 2026-10-25): a blue no reader can take for the gold, the green or the red
-  const TINT_LATE = { rgb: "64,128,214", fillA: 0.3, line: "rgba(96,156,236,1)", glow: "rgba(80,140,226,0.7)" };
+  const TINT_LATE = { rgb: "64,128,214", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
   // a third group (2026-10-29, the Three Kingdoms: three states, three colours): a plum, apart from the gold, the blue and the war's green and red
-  const TINT_THIRD = { rgb: "160,72,170", fillA: 0.3, line: "rgba(176,92,190,1)", glow: "rgba(168,84,180,0.7)" };
+  const TINT_THIRD = { rgb: "160,72,170", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
   /* a members window's set of areas (`members.areas`, 2026-11-20): the first part in the card's gold, filled more strongly than a state (a reservation is a few
      pixels across at the whole country's zoom, and at 0.24 it vanished), the second in a LIGHTER gold — the same hue, so the two read as one kind of thing */
-  const TINT_AREA1 = { rgb: "236,150,20", fillA: 0.78, line: "rgba(168,98,0,0.95)", glow: "rgba(255,184,60,0.75)" };
-  const TINT_AREA2 = { rgb: "255,200,110", fillA: 0.4, line: "rgba(214,150,40,0.9)", glow: "rgba(255,184,60,0.5)" };
+  const TINT_AREA1 = { rgb: "255,178,46", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
+  const TINT_AREA2 = { rgb: "255,210,130", fillA: 0.6, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.32)" };
   const CARD_MAP_LAYERS = {
     /* A layer names the words a card window and its question use (`what`, `plural`, `dotWhat`) and — where the layer has one — says that a card may put a dot on a city (`points`, `pointsAlt`: the names of the old point tables). Since
        Phase 5 the SHAPES and the DOTS are the engine's (atlas/data/card-faces.js: layer → key → entity, layer → dot → point; the old bundles us-states.js, china-provinces.js, russia-subjects.js, world.js and the capitals tables are gone) and

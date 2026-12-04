@@ -61,8 +61,11 @@ async function openCard(page, id, want, sel) {
 const view = (page, sel) => page.evaluate((s) => document.querySelector(s || ".map-card")._folioMap.view(), sel);
 /* the pixels of a window's canvas, classified: sea (blue-dominant), the engine's land colour, the selection gold tint (a warm pale: red well above blue, green high — land is cool-grey and sea blue, neither is) and the gold line */
 /* Spotlight (2026-12-04): the tint is TINT_SEL at its fillA (0.7) over the land, read from app.js — a pixel within 24 levels a channel of that blend (it was the 0.24 gold's warm pale) */
+const SLOTS = JSON.parse((/const SLOT_DAY = (\[[^\]]+\])/.exec(require("fs").readFileSync(require("path").join(__dirname, "..", "atlas", "atlas.js"), "utf8")) || [0, "[]"])[1]);
 const TSEL = (() => { const m = /const TINT_SEL = \{ rgb: "([\d,]+)", fillA: ([\d.]+)/.exec(require("fs").readFileSync(require("path").join(__dirname, "..", "app.js"), "utf8")); return m ? [m[1].split(",").map(Number), Number(m[2])] : [[255, 178, 46], 0.7]; })();
 const classify = (page, sel) => page.evaluate(([s, TS]) => {
+  /* Spotlight (2026-12-04, third pass): "land" is the plain land OR a state's slot colour laid over it at the slot alpha (0.78), in colour or greyed (atlas.js greyOf) */
+  const GROUND = (land, slots) => { const out = [land]; for (const h of slots || []) { const c = [1, 3, 5].map((k) => parseInt(h.slice(k, k + 2), 16)), l = 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2], gr = [0, 1, 2].map((k) => l * 0.75 + land[k] * 0.25); for (const q of [c, gr]) for (const a of [0.78, 0.85]) out.push(land.map((v, k) => v + (q[k] - v) * a)); } return out; };
   const cv = document.querySelector(s || ".map-card .mc-canvas"), d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data;
   const hub = window.AtlasEmbed && window.AtlasEmbed.hub && window.AtlasEmbed.hub(), land = hub && hub.landRGB ? hub.landRGB().map((v) => Math.round(v * 255)) : null;
   let sea = 0, landPx = 0, tint = 0, line = 0, opaque = 0;
@@ -73,10 +76,10 @@ const classify = (page, sel) => page.evaluate(([s, TS]) => {
     if (tw && Math.abs(r - tw[0]) <= 24 && Math.abs(g - tw[1]) <= 24 && Math.abs(b - tw[2]) <= 24) tint++;
     else if (r > 235 && g > 150 && g < 215 && b < 120) line++;
     else if (b - r > 25 && b > 120) sea++;
-    else if (land && Math.abs(r - land[0]) < 8 && Math.abs(g - land[1]) < 8 && Math.abs(b - land[2]) < 8) landPx++;
+    else if (land && GROUND(land, TS[2]).some((q) => Math.abs(r - q[0]) < 8 && Math.abs(g - q[1]) < 8 && Math.abs(b - q[2]) < 8)) landPx++;
   }
   return { sea, land: landPx, tint, line, opaque, w: cv.width, h: cv.height, landRGB: land };
-}, [sel, TSEL]);
+}, [sel, TSEL.concat([SLOTS])]);
 const zoomTrail = async (page, btn, n) => { const z = []; for (let i = 0; i < n; i++) { await page.click(`.map-card [data-mc="${btn}"]`); await sleep(350); z.push((await view(page)).zoom); } return z; };
 
 (async () => {
@@ -174,7 +177,7 @@ const zoomTrail = async (page, btn, n) => { const z = []; for (let i = 0; i < n;
     const tapCentre = async () => { const bx = await (await page.$("#fi2Board")).boundingBox(); await page.mouse.click(bx.x + bx.width / 2, bx.y + bx.height / 2); await sleep(500); };
     const c1 = faces[rounds[0].n];
     await viewTo(c1[1], c1[2], 1.8);
-    const bpx = await page.evaluate(() => { const c = document.getElementById("fi2Board"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data, hub = window.AtlasEmbed.hub(), land = hub.landRGB().map((v) => Math.round(v * 255)); let sea = 0, lnd = 0; for (let i = 0; i < d.length; i += 4) { const r = d[i], g = d[i + 1], b = d[i + 2]; if (b - r > 25 && b > 120) sea++; else if (Math.abs(r - land[0]) < 8 && Math.abs(g - land[1]) < 8 && Math.abs(b - land[2]) < 8) lnd++; } return { sea, lnd, w: c.width, h: c.height }; });
+    const bpx = await page.evaluate(() => { const c = document.getElementById("fi2Board"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data, hub = window.AtlasEmbed.hub(), land = hub.landRGB().map((v) => Math.round(v * 255)); let sea = 0, lnd = 0; for (let i = 0; i < d.length; i += 4) { const r = d[i], g = d[i + 1], b = d[i + 2]; if (b - r > 25 && b > 120) sea++; else if (d[i + 3] > 8 && r + g + b > 240) lnd++; }   /* Spotlight (2026-12-04, third pass): the board's land is the plain land or a slot colour — any opaque ground that is neither sea nor a dark border */ return { sea, lnd, w: c.width, h: c.height }; });
     check("the board really draws the country the first round asks for: land on the canvas (read pixels)", bpx.lnd > 5000, JSON.stringify(bpx));
     check("a round opens with nothing picked: Guess and Clear collapsed, score 0", (await page.isHidden("#mgConfirm")) && (await page.isHidden("#mgClear")) && (await page.textContent("#mgScore")) === "0 found");
     // a wrong country first (Egypt for whatever is asked), then the right one

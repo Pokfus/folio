@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1564", released: "2026-12-04T14:36Z" };
+window.FOLIO_VERSION = { v: "1.1565", released: "2026-12-04T16:06Z" };
 
 window.CHANGELOG = [
   {
@@ -44,6 +44,7 @@ window.CHANGELOG = [
     items: [
       "The Atlas has a new look: states past and present in five colours, new map lettering, and a bold <b>poster</b> name for the state you select.",
       "Card and glossary maps now shade their place in a strong colour with a dark outline, instead of a pale gold wash.",
+      "Every map window and the <b>Find it</b> and <b>How far?</b> games now use the same five colours and dark borders as the Atlas.",
       "Procopius's <b>History of the Wars</b> joins the Library: Justinian's wars with Persia, the Vandals and the Goths, in Dewing's Loeb translation with his notes.",
       "Anna Komnene's <b>Alexiad</b> joins the Library in Elizabeth Dawes's 1928 translation, checked word by word against a second transcription.",
       "<b>The Chronicles of Froissart</b> join the Library: Crécy, Poitiers, the Peasants' Revolt and Otterburn in Lord Berners's Tudor English, with Macaulay's notes.",
