@@ -13700,6 +13700,32 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the Xunzi, the Mozi and the rest): this deep crimson stands 11.4 from its nearest, Adam Smith (not read beside
      Faxian), 22.8 from the nearest companion, and reads 5.53:1. */
   "Faxian": "#90004B",
+  /* Dec 2026, adding the Tao Te Ching: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest
+     light paper, #CBC9BF), maximising the CIE76 distance from the 131 inks above. THE EURIPIDES TEST: held 19 or more from
+     the Chinese books read beside it (Confucius, Mencius, Xunzi, Mozi, Sun Tzu, Lu Yu, the Documents, the Rites, the
+     Poetry): this deep indigo stands 11.7 from its nearest, Jerome, 29.7 from Mozi, 53.7 from Mencius, and reads 6.47:1. */
+  "Laozi": "#3F3378",
+  /* Dec 2026, adding the Dream of the Red Chamber: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on
+     #DAD8CF and #CBC9BF), maximising the CIE76 distance from the 134 inks above (the indigo first taken, #3A2E77, was 4
+     from Laozi's, placed the same day). THE EURIPIDES TEST: held 19 or more from the Chinese books read beside it (Wu
+     Cheng'en, Luo Guanzhong, Faxian, Laozi, Confucius, Sun Tzu, Mencius, Xunzi, Mozi): this deep wine stands 10.8 from
+     its nearest, Sophocles, 19.4 from the nearest companion, and reads 5.57:1. */
+  "Cao Xueqin": "#7E293D",
+  /* Dec 2026, adding the Liezi: the Xunzi's sweep (a cube at a step of 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
+     forty-three light papers, papers-2 and cards in styles.css, maximising the CIE76 distance from the 135 inks in
+     this table; the indigo first taken, #3F3378, was Laozi's own, placed the same day). THE EURIPIDES TEST: held 19 or
+     more from the Chinese books it is read beside (Confucius, Mencius, the Xunzi, the Mozi, Sun Tzu, Laozi, Faxian, Cao
+     Xueqin, the Classic of Poetry, the Documents, the Rites, Lu Yu, Journey to the West, the Three Kingdoms), the best is
+     this deep plum, 10.9 from Polybius, 11.0 from the King James Bible and 11.1 from Euripides, none read beside it; its
+     nearest Chinese ink is Laozi's at 19.4, Wu Cheng'en's 24.1. It reads 7.24:1 on the tightest light paper. */
+  "Liezi": "#5A1569",
+  /* Dec 2026, adding the Zhuangzi: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest
+     light paper, #CBC9BF), maximising the CIE76 distance from the 136 inks above (the indigo first taken, #3F3378, was
+     Laozi's, placed the same day). THE EURIPIDES TEST: held 19 or more from the Chinese books read beside it (Laozi,
+     the Liezi, Confucius, Mencius, the Xunzi, the Mozi, Sun Tzu, Faxian, Cao Xueqin, Wu Cheng'en, Luo Guanzhong): this
+     dark olive stands 11.3 from its nearest, Frederick Douglass, 34.4 from the nearest companion, Confucius, 88.6 from
+     Laozi, and reads 5.67:1. */
+  "Zhuangzi": "#334E00",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -15071,6 +15097,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 5, label: "Book V — Wan Zhang", note: "2 parts" },
         { n: 6, label: "Book VI — Gaozi", note: "2 parts" },
         { n: 7, label: "Book VII — Jin Xin", note: "2 parts" },
+      ],
+    },
+    {
+      id: "tao-te-ching",
+      title: "Tao Te Ching",
+      subtitle: "The Tâo Teh King",
+      author: "Laozi",
+      /* Tradition puts Laozi in the 6th century BCE; the book took its received shape over the 4th and 3rd (the
+         Guodian slips, c. 300 BCE, carry parts of it). `year` is the early end of the span the prose states. */
+      written: "c. 4th–3rd century BCE",
+      year: -400,
+      added: "2026-12-03",
+      tradition: "China",
+      form: "Philosophy",
+      translator: "James Legge",
+      edition: "The Sacred Books of the East, Vol. XXXIX: The Texts of Tâoism, Part I, Clarendon Press, Oxford, 1891",
+      // Legge published in 1891 and died in 1897; see .claude/fetch-book.js for the text and why not Wikisource's
+      rights:
+        "Public domain worldwide. James Legge published this translation at Oxford in 1891 — before 1931, so its " +
+        "United States copyright has expired — and he died in 1897, so it is out of copyright wherever the term runs " +
+        "for the author's life plus seventy or even a hundred years. The Chinese text is well over two thousand years " +
+        "old. (The modern translations by Arthur Waley, 1934, and D. C. Lau, 1963, are still in copyright in many " +
+        "countries and are not used here.)",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/216",
+      chapterWord: "Chapter",
+      // the whole work: eighty-one chapters in two Parts, come down entire
+      count: 81,
+      total: 81,
+      parts: [
+        { n: 1, label: "Part I", note: "37 chapters · the Dao jing" },
+        { n: 2, label: "Part II", note: "44 chapters · the De jing" },
       ],
     },
     {
@@ -17009,6 +17067,47 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          three movements a reader may have met elsewhere — Monkey's origin, Tripitaka's, and the
          pilgrimage — are not this edition's divisions, and putting them on the bar would be composing
          an apparatus, which is what the Aeneid's row declines to do for its own two halves. */
+    },
+    {
+      id: "dream-of-the-red-chamber",
+      title: "Dream of the Red Chamber",
+      subtitle: "紅樓夢",
+      author: "Cao Xueqin",
+      /* The first eighty chapters are Cao's; he died in 1763 or 1764 with the novel unfinished, and Cheng Weiyuan
+         and Gao E printed it complete in 120 chapters in 1791. Joly's fifty-six all fall inside Cao's eighty. */
+      written: "c. 1740s–1763, first printed 1791",
+      year: 1740,
+      tradition: "China",
+      form: "Tales and fiction",
+      translator: "H. Bencraft Joly",
+      edition: "Kelly & Walsh, Hongkong, 1892–",
+      /* Joly lived 1857–1898 (Wikidata, from the Library of Congress authority); HathiTrust's record 100513909
+         reads "Hongkong, Kelly & Walsh, 1892-". The year of Book II was not verified and is not stated.
+         See .claude/fetch-book.js. */
+      rights:
+        "Public domain. The novel is a Chinese work of the eighteenth century. The only modern layer is the " +
+        "translation: H. Bencraft Joly published it with Kelly & Walsh in Hongkong from 1892 and lived from " +
+        "1857 to 1898, so it is public domain in the United States, where the term for a work published " +
+        "before 1929 has expired, and out of copyright wherever the term is the translator's life plus " +
+        "seventy years or plus a hundred. The title pages, Joly's short preface and the errata lists are " +
+        "not reproduced; what is taken is the fifty-six chapters. (The complete English translations, " +
+        "David Hawkes and John Minford's of 1973–1986 and Gladys Yang and Yang Xianyi's of 1978–1980, are " +
+        "still in copyright and are not used.)",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/9603",
+      origLang: "zh",
+      origName: "Chinese",
+      /* THE CHAPTER IS THE PAIRING UNIT: the Chinese is the 1791 Cheng Jia printing (程甲本), whose chapter titles
+         Joly's arguments translate (chapters 17 and 18 included, where the manuscripts divide differently), so the
+         two columns pair chapter by chapter, one marker each side. */
+      chapterWord: "Chapter",
+      count: 56,
+      /* 56 of the novel's 120 chapters: Joly stopped after his second volume and no third appeared. */
+      total: 120,
+      parts: [
+        { n: 1, label: "Book I", from: 1, to: 24 },
+        { n: 2, label: "Book II", from: 25, to: 56 },
+      ],
     },
     {
       id: "three-kingdoms",
@@ -19849,6 +19948,74 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          god; YUAN is a person's name, not the dynasty; SUI the pearl of Duke Sui; CHUANG King Chuang of Ch‘u, not the
          Zhuang people; the MIDDLE KINGDOM is China, not Egypt's; MICHIGAN is the university whose copy was scanned. */
       glossOff: ["Shu_(Egyptian_god)", "Yuan_dynasty", "Sui_dynasty", "Zhuang_people", "Middle_Kingdom_of_Egypt", "Michigan"],
+    },
+    {
+      id: "liezi",
+      title: "Liezi",
+      subtitle: "Taoist Teachings from the Book of Lieh Tzŭ",
+      author: "Liezi",
+      /* Disputed: Giles puts Lie Yukou shortly before 398 BCE; the received text is Zhang Zhan's edition of about
+         370 CE. `year` is the early end, the shelf's rule. See .claude/fetch-book.js. */
+      written: "c. 4th century BCE – c. 370 CE",
+      year: -400,
+      added: "2026-12-03",
+      tradition: "China",
+      form: "Philosophy",
+      translator: "Lionel Giles",
+      edition: "Taoist Teachings from the Book of Lieh Tzŭ, The Wisdom of the East Series, John Murray, London, 1912",
+      /* US public domain (published 1912); Giles d. 1958, so life plus seventy runs to 2028 — stated. */
+      rights:
+        "Public domain in the United States: Lionel Giles's translation was published in London in 1912. Giles died " +
+        "in 1958, so where copyright lasts for the author's life plus seventy years it remains in copyright until the " +
+        "end of 2028. The Chinese work is at least sixteen centuries old. The text is read off three scans of the 1912 " +
+        "printing. Giles's introduction is not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/taoistteachingsf00lieh",
+      /* NOT WIKISOURCE'S TEXT, which rewords Giles in some 270 places: read off three scans of the 1912 printing by the
+         `ocrvote` layout, his notes lifted from the small type. NO `origLang`: no Chinese text is shipped. Giles's seven
+         Books, his selection from the work's eight (he left out the seventh, on Yang Zhu, so his Book VII is the work's
+         eighth). */
+      chapterWord: "Book",
+      count: 7,
+      total: 7,
+    },
+    {
+      id: "zhuangzi",
+      title: "Zhuangzi",
+      subtitle: "The Writings of Kwang-dze",
+      author: "Zhuangzi",
+      /* Zhuang Zhou taught in the fourth century BCE; the Outer and Miscellaneous Books are his school's, after him. */
+      written: "4th–3rd century BCE",
+      year: -400,
+      added: "2026-12-03",
+      tradition: "China",
+      form: "Philosophy",
+      translator: "James Legge",
+      edition: "The Sacred Books of the East, Vols. XXXIX and XL: The Texts of Tâoism, Parts I and II, Clarendon Press, Oxford, 1891",
+      /* Legge d. 1897: public domain everywhere. */
+      rights:
+        "Public domain worldwide. James Legge published this translation at Oxford in 1891 — before 1929, so its " +
+        "United States copyright has expired — and he died in 1897, so it is out of copyright wherever the term runs " +
+        "for the author's life plus seventy or even a hundred years. The Chinese work is more than two thousand years " +
+        "old. Legge's introduction, his notes on each Book and his footnotes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/sacredbooksofeas39oxfo",
+      /* NO TRANSCRIPTION EXISTS: read off four OCRs of each of the two 1891 volumes by the `ocrvote` layout. The
+         thirty-three Books in Guo Xiang's three groups. */
+      chapterWord: "Book",
+      count: 33,
+      parts: [
+        { n: 1, label: "Part I", note: "Books I–VII, the Inner Books" },
+        { n: 2, label: "Part II", note: "Books VIII–XXII, the Outer Books" },
+        { n: 3, label: "Part III", note: "Books XXIII–XXXIII, the Miscellaneous Books" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the About text and all 33 Books (book-gloss-sweep, 35 keys,
+         Dec 2026). SHANG is the state of Shang (Song), not the dynasty; HUIZI is the philosopher, not the Song paper
+         money; the SOUTHERN OCEAN and NORTH SEA are the mythical seas of the Books, not Antarctica's or Europe's; the
+         PENUMBRA is the shadow's shadow of a parable and EVOLUTION Legge's gloss on the great Machinery; ANT is
+         Ant-hill, a place; the rest are common words other books switch off as well. */
+      glossOff: ["Shang_dynasty", "Huizi_(currency)", "Southern_Ocean", "North_Sea", "Penumbra", "Evolution", "Ant",
+        "Earth", "Horse", "Bird", "Wolf", "Water", "Truth"],
     },
     {
       id: "ibn-battuta-travels",

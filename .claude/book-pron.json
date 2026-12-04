@@ -20,6 +20,7 @@
     "sun-tzu-art-of-war": { "systems": ["wade-giles"] },
     "classic-of-tea": { "systems": ["wade-giles"] },
     "mozi": { "systems": ["wade-giles"] },
-    "xunzi": { "systems": ["wade-giles"] }
+    "xunzi": { "systems": ["wade-giles"] },
+    "liezi": { "systems": ["wade-giles"] }
   }
 }

@@ -3093,13 +3093,29 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   only at a row opening with * † ‡ §. `markNote` accepts a marked note of three rows or fewer at the foot.
   `signature` drops a gathering mark ("VOL. I. C", "D 4") in the foot row. An identity `tokenFix` (`(t) => t`)
   switches on the frequent-token protection alone, without which `mkFixer` made Neva "Nova" 45 times.
+- **Giles's *Liezi* (Dec 2026)** added three options, inert for the books above. Giles prints his notes INLINE, in
+  smaller type under the paragraph they gloss, not at the foot. `opt.inlineNotes` stops treating the foot as notes and
+  marks note rows by LINE SPACING (`markNoteRows`): a page's rows split into runs at any gap over 1.18 × the median
+  spacing; a run of two rows or more is a note when its own median gap is under 0.85 ×, a single row when it is short
+  (`noteRatio` × the body height) or narrow-lettered (letter width under `noteCW`, default 0.86, of the page's). Height
+  alone misread short body lines; a note right under a running head is no second head (only a row in capitals is). Each
+  note becomes a footnote of the paragraph above it, the paragraph it interrupted is rejoined, and a note with nothing
+  before it throws. `opt.starRow` takes a row of two to four short, spread, indented tokens with one star-like glyph
+  (the scans read his asterisks as `♦ 米 水 % *`) as a section break — and a star row always ends a note run, or the note
+  swallowed the body after it. The wiki's transcription (it rewords Giles in about 270 places) was used only to audit.
+- **Legge's *Zhuangzi* (Dec 2026)** added two more, both inert unless declared: `verseShort` makes a verse row a SHORT row
+  only (a full-width row measured deep was a column the OCR set off its edge — forty mid-sentence rows had become
+  verse), and `preHead` (a RegExp) drops a block above a chapter's head on its opening leaf that is the work's own
+  title. `ocr.post(got, BOOK)` is the entry's own pass over the voted chapters, before its `reFixes`: the Zhuangzi's
+  `zhuangziPost` puts each Book's first words in place of its title rows, sets Legge's paragraph numbers at a
+  paragraph's head, drops the footnote figures, reads his Ȝ as d and places the single quotation marks.
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 
 Re-run after touching: `node .claude/fetch-book.js xunzi`, `node .claude/fetch-book.js mozi` and
-`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` (cached; the output should be byte-identical to the committed files —
+`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` `node .claude/fetch-book.js liezi` and `node .claude/fetch-book.js zhuangzi` (cached; the output should be byte-identical to the committed files —
 see the Xunzi note above), check that every `refix`
-fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters" / "37 chapters" (14 + 12 + 11 over the three volumes), "18 row(s) of asterisks", and `node .claude/book-audit.js`.
+fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters" / "37 chapters" (14 + 12 + 11 over the three volumes), "7 chapters" with "117 note(s) lifted from the small type" and 50 star breaks, "33 chapters" (17 + 16), "18 row(s) of asterisks", and `node .claude/book-audit.js`.
 
 
 ## `prep: "ebbinghaus"` — a report of experiments: tables, formulas, numbered sections (Nov 2026, Ebbinghaus's Memory)
@@ -4066,3 +4082,49 @@ Summa's `takeMarkers` / `plant` rule, in the shared `dropHeads` loop. It is opt-
 before it changes on a re-import. The book's own entry also shows the cheap way to drop a title block:
 its `dropHeads` are built from the same `HSIAO_TITLES` table `titleOf` reads, so only those exact lines
 can go. A re-run after editing `dropHeads` needs `--force`: the chapter cache holds the cleaned text.
+
+## `layout: "taote"` — Legge's Tao Te Ching in one plain-text Gutenberg file (Dec 2026)
+
+`extractTaote`. **Wikisource was measured and refused**: its only Legge text (`Tâo Teh King`, a typed page) is not the
+1891 English — chapter 1 reads "described" where the printing reads "trodden" — and has no paragraph numbers or Parts;
+the scan's Index (`Sacred Books of the East - Volume 39.djvu`) is `Transclusion=no` with pages for djvu 71, 147, 148
+only (the rest 404). Gutenberg #216 is read from the pglaf.org mirror (gutenberg.org was down for maintenance).
+- **Chapters** are the chunks between two blank lines, each opening on its number (`Ch. 1. 1.`, then `2. 1.`), counted
+  and checked in order — a chunk off the sequence THROWS. `PART II.` must stand before chapter 38.
+- **Legge's paragraph numbers** (a block's leading `N.`, taken only as the chapter's next) become `bk-n` marks; a number
+  alone on its line marks the verse block under it, inside the quotation (Zarathustra's form). Five chapters number none.
+- **Indented lines are verse** (Legge rhymes where the Chinese rhymes): a `<blockquote>` with `<br>`; a block that turns
+  from prose to indented lines is cut there. `--` is a dash. The circumflex (Tâo) is not in the e-text and not restored.
+- **Checked word by word** against the Internet Archive OCR of two copies of the 1891 printing
+  (`sacredbooksofchi01oxfo`, `sacredbookschin00legggoog`): no word missing; the one disagreement both OCRs share
+  ("bests", ch. 68) reads "hests" on the page image, as Gutenberg has it. No `fixes`.
+- Not carried: Legge's introduction and his notes after each chapter (which hold the chapters' English titles, so the
+  tabs are numbers). No read-aloud lexicon: the text names almost no one.
+
+Re-run after touching: `node .claude/fetch-book.js tao-te-ching --force` (one request), then check 81 chapters, 231
+paragraph marks, 2 Parts, and `node .claude/book-checks.js tao-te-ching`.
+
+## `layout: "joly"` and `original.dropZwsp` — two plain-text volumes, and a scan-backed Chinese column (Dec 2026, Dream of the Red Chamber)
+
+Joly's translation (chapters 1–56, all he published) is two Gutenberg plain-text files, read as one book by
+`extractJoly`: Book I (9603) exists only as 8-bit Latin-1, Book II (9604) as UTF-8, so `urls` gives each its own
+`charset`; both come from Gutenberg's own archive host (gutenberg.pglaf.org — www.gutenberg.org was down on the day).
+- **The cuts are the "CHAPTER N." lines**, numerals checked I..LVI across both files (XXVII has no stop). The text runs
+  from the first head to "END OF BOOK"; the preface, errata lists (already applied by Distributed Proofreaders) and
+  transcribers' notes are left behind.
+- **The indented lines under a head are Joly's argument** (the chapter's printed couplet) and become the tab's title.
+  Chapter XXV sets it flush left — declared in `flushArgs: [25]`, not guessed.
+- **Every other indented block is verse**; a line indented 3+ deeper, or opening lower-case, continues the line above
+  (Book II wraps some sixty long verse lines at the block's own indent).
+- **Pinyin**: 648 `roman` rows, made by a scratch pass that converted every run of capitalised Wade-Giles syllables and
+  kept a row only where the converted syllables stand in the Cheng Jia Chinese of a chapter the name is in (pinyin-pro,
+  every reading of each character); rows that failed were dropped unless looked up by hand (those carry the characters
+  as their note). `titlesCorrected: true` — the titles are read off the corrected raw.
+- **The Chinese is the Cheng Jia printing of 1791** (`紅樓夢（程甲本）/一` …), whose chapter titles Joly's arguments
+  translate (the Gengchen-based `紅樓夢` on the same wiki divides 17/18 differently). `sections: "whole"` puts one
+  marker on each side. The scan-backed pages set a zero-width space at every page join (642 in 56 chapters), often
+  followed by a newline that draws as a space in Chinese: `original.dropZwsp` removes both, and a paragraph's leading
+  `<br>`. `originalChapter` already drops the 125 variant tooltips.
+
+Re-run after touching: `node .claude/fetch-book.js dream-of-the-red-chamber` (cached), check "56 chapters from 2 files",
+"373 wrapped line(s) joined", "648 of 648 declared names", no warning, and "2 of 2 emendation(s) fired".

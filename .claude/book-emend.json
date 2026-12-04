@@ -4896,6 +4896,10 @@
   {"ch":6,"in":"text","from":"though perhaps lie has not read","to":"though perhaps he has not read","kind":"scan misreading","why":"he read as lie; 'lie has' cannot be meant (the subject is the man of the sentence before)"},
   {"ch":18,"in":"text","from":"Plus habet hie vitæ","to":"Plus habet hic vitæ","kind":"typo","why":"'hie' is no Latin word here; Claudian's line (De sene Veronensi) answers 'hic … ille'"}
  ],
+ "dream-of-the-red-chamber": [
+  {"ch":25,"in":"text","from":"allude to Lin Tai-yµ. As","to":"allude to Lin Daiyu. As","kind":"scan misreading","why":"the micro sign for ü in Daiyu's name (Tai-yü, pinyin Daiyu, everywhere else in the book)"},
+  {"ch":41,"in":"text","from":"Baochai and Tai-y ü then","to":"Baochai and Daiyu then","kind":"split word","why":"a space inside Daiyu's name (Tai-yü, pinyin Daiyu, everywhere else in the book)"}
+ ],
  "dubois-souls-of-black-folk": [
   {"ch":2,"in":"text","from":"shut out from their worn by a vast veil","to":"shut out from their world by a vast veil","kind":"scan misreading","why":"a letter lost; 'their worn by a vast veil' cannot be meant; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'their world'"},
   {"ch":3,"in":"text","from":"and the_Negro. Some","to":"and the Negro. Some","kind":"typo","why":"an underscore typed for a space"},

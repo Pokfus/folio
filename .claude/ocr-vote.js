@@ -150,7 +150,10 @@ function pageBody(p, opt = {}) {
   let head = null;
   const capsy = (t) => { const l = t.replace(/[^A-Za-z]/g, ""); return l.length >= 4 && l.replace(/[^A-Z]/g, "").length / l.length > 0.6; };
   while (out.length > 1 && out[0].c < p.h * 0.2 && !/[A-Za-z0-9]{2}/.test(out[0].t)) drop.push(out.shift().t);
+  /* `inlineNotes`: a note set straight under the running head, with the text's wider gap after it, is not a second
+     head (the Liezi's V: "That is, the inhabited world …"); under that option only a row in capitals may follow one. */
   while (out.length > 1 && out[0].c < p.h * (opt.headTop || 0.12) && !(opt.headExempt && opt.headExempt.test(out[0].t)) &&
+    !(opt.inlineNotes && head && !capsy(out[0].t)) &&
     ((out[1].c - out[0].c) > S * 1.3 || capsy(out[0].t) || /W\S{1,3}KS\s+O/i.test(out[0].t) || out[0].h < H * 0.5)) { head = (head ? head + " | " : "") + out.shift().t; }
   // page number alone at the bottom
   if (out.length && /^[\divxlcIVXLC.,'’]{1,5}$/.test(out[out.length - 1].t.replace(/\s/g, "")) && out[out.length - 1].c > p.h * 0.85) drop.push(out.pop().t);
@@ -166,6 +169,9 @@ function pageBody(p, opt = {}) {
      fable, an author's note, an appendix — so size says nothing; there the notes begin at a row opening on a mark. */
   const smallBody = opt.smallBody && opt.smallBody.some(([a, b]) => p.leaf >= a && p.leaf <= b);
   if (smallBody) { const k = out.findIndex((r, i) => i > 0 && /^[*†‡§]/.test(r.t)); fi = k < 0 ? out.length : k; }
+  /* `inlineNotes` (Dec 2026, Giles's Liezi): the notes are set in small type straight after the sentence they belong
+     to, so a run of small rows at the foot is a note like any other, not the page's footnotes; bookStream reads them. */
+  else if (opt.inlineNotes) fi = out.length;
   else for (let i = Math.max(1, lastBig + 1); i < out.length; i++) {
     const r = out[i];
     /* `markNote` (Dec 2026, Custine): a note's first row, its mark making the box tall, is not small; a row opening on
@@ -204,14 +210,48 @@ function isMarkTok(t, opt) {
   return false;
 }
 function calibrate(pages, opt) {
-  const Ws = [], Hs = [];
-  for (const p of pages) { if (p.leaf < opt.from || p.leaf > opt.to) continue; const b = pageBody(p, Object.assign({}, opt, { W: 0 })); if (b.body && b.body.length > 15) { Ws.push(b.W); Hs.push(b.H); } }
-  Ws.sort((a, b) => a - b); Hs.sort((a, b) => a - b);
-  return { wr: Ws[Ws.length >> 1], Hglob: Hs[Hs.length >> 1] };
+  const Ws = [], Hs = [], Ss = [];
+  for (const p of pages) { if (p.leaf < opt.from || p.leaf > opt.to) continue; const b = pageBody(p, Object.assign({}, opt, { W: 0 })); if (b.body && b.body.length > 15) { Ws.push(b.W); Hs.push(b.H); Ss.push(b.S); } }
+  Ws.sort((a, b) => a - b); Hs.sort((a, b) => a - b); Ss.sort((a, b) => a - b);
+  return { wr: Ws[Ws.length >> 1], Hglob: Hs[Hs.length >> 1], Sglob: Ss[Ss.length >> 1] };
+}
+/* `inlineNotes`: the mean width of a letter in a row, and the page's median over its rows of five words or more. */
+function charW(ws) {
+  const w = ws.filter((x) => /[A-Za-z]{2}/.test(x.t));
+  const n = w.reduce((a, x) => a + x.t.replace(/[^A-Za-z]/g, "").length, 0);
+  return n ? w.reduce((a, x) => a + x.x1 - x.x0, 0) / n : 0;
+}
+function pageCW(b) {
+  if (b._cw === undefined) b._cw = med((b.body || []).filter((r) => r.ws.length >= 5 && r.h >= b.H * 0.9).map((r) => charW(r.ws))) || 1e9;
+  return b._cw;
+}
+/* `inlineNotes`: which body rows of a page are a note's. The small type is set SOLID — its rows stand about three
+   quarters of the text's line spacing apart — with a wider gap above and below each note. So the rows are cut into
+   runs at every gap wider than 1.18 text lines (the gap above a note at the foot of a page is narrower) (the book's median spacing, `Sglob`), and a run of two rows or more is a
+   note when its rows are closer than 0.85 of a text line. A run of one row cannot show its spacing; it is a note when
+   its letters are short or narrow against the page's text (a row's height alone misreads "man." as small type). A
+   star row is never a note, and it ends a run (one set close under a note had carried the note on into the text). */
+function markNoteRows(b, opt) {
+  const S = opt.Sglob || b.S, rows = (b.body || []), star = (r) => r.ws.length <= 4 && r.ws.every((w) => w.t.length <= 3);
+  let run = [];
+  const close = () => {
+    if (!run.length) return;
+    const gaps = []; for (let i = 1; i < run.length; i++) gaps.push(run[i].c - run[i - 1].c);
+    const note = run.length > 1 ? med(gaps) < S * 0.85
+      : run[0].h < b.H * opt.noteRatio || charW(run[0].ws) < pageCW(b) * (opt.noteCW || 0.86);
+    run.forEach((r) => { r.note = note; });
+    run = [];
+  };
+  rows.forEach((r, i) => {
+    if (star(r)) { close(); r.note = false; return; }
+    if (run.length && r.c - run[run.length - 1].c > S * 1.18) close();
+    run.push(r);
+  });
+  close();
 }
 function bookStream(pages, opt) {
   const cal = calibrate(pages, opt);
-  opt = Object.assign({}, opt, { Wpx: cal.wr, Hglob: cal.Hglob });
+  opt = Object.assign({}, opt, { Wpx: cal.wr, Hglob: cal.Hglob, Sglob: cal.Sglob });
   const blocks = []; // {k:'p'|'v'|'h', words:[], leaf, cont}
   const stats = { pages: 0, heads: 0, notes: 0, margin: 0, marks: 0 };
   let cur = null;
@@ -222,11 +262,19 @@ function bookStream(pages, opt) {
     stats.pages++;
     if (b.head) stats.heads++;
     stats.notes += b.notes.length; stats.margin += b.margin.length;
+    if (opt.inlineNotes) markNoteRows(b, opt);
     (b.body || []).forEach((r, i) => {
       /* A ROW OF ASTERISKS, the printer's mark for a passage the translator left out: three to nine short tokens
          spread across the column, one of them a star (the OCR reads the rest as anything: "1|( * He 9it"). */
       const ts = r.ws.map((w) => w.t), span = (r.ws[r.ws.length - 1].x1 - r.ws[0].x0) / (b.R - b.L);
       if (ts.length >= 3 && ts.length <= 9 && ts.every((t) => t.length <= 3) && span > 0.45 && /[*♦]/.test(r.t)) {
+        flush(); blocks.push({ k: "o", words: [], leaf: p.leaf }); stats.omissions = (stats.omissions || 0) + 1; return;
+      }
+      /* `starRow` (Dec 2026, the Liezi): a break between passages printed as three spaced stars, centred and about a
+         third of the column wide, which one scan reads as 米, 水, 来, 六, "x", "ok" or "%": two to four tokens of three
+         characters or fewer, one of them such a mark, standing clear of both edges. */
+      if (opt.starRow && ts.length >= 2 && ts.length <= 4 && ts.every((t) => t.length <= 3) && r.ind > 1.5 && r.short > 1.5 &&
+        span < 0.6 && ts.some((t) => /[*♦米水来六%]/.test(t))) {
         flush(); blocks.push({ k: "o", words: [], leaf: p.leaf }); stats.omissions = (stats.omissions || 0) + 1; return;
       }
       // tokens
@@ -268,9 +316,21 @@ function bookStream(pages, opt) {
         (/^(BOOK|CHAPTER)\b/i.test(txt) && r.ind > 2) ||
         // a centred line straight after a BOOK / CHAPTER head is its title, whatever case the OCR read it in
         (r.ind > 2 && r.short > 2 && blocks.length && !cur && blocks[blocks.length - 1].k === "h" && opt.headExempt && opt.headExempt.test(blocks[blocks.length - 1].words.join(" ")));
-      const verse = !isHead && !afterHyphen && ((r.ind >= opt.verseInd && r.short > 1.0) || r.ind >= opt.verseInd + 1.2);
+      /* `verseShort` (Dec 2026, Legge's Zhuangzi): a verse line is a SHORT line. A row that runs to the column's end
+         and still measures deeply indented is a page whose column the OCR placed off its true edge; without this the
+         Zhuangzi had some forty mid-sentence rows set as verse. */
+      const verse = !isHead && !afterHyphen && ((r.ind >= opt.verseInd && r.short > 1.0) || (!opt.verseShort && r.ind >= opt.verseInd + 1.2));
       const paraStart = !verse && !afterHyphen && r.ind >= 0.7 && r.ind < opt.verseInd + 1.2;
       if (isHead) { flush(); blocks.push({ k: "h", words, leaf: p.leaf }); return; }
+      /* `inlineNotes`: a row in the small type is a note's; an indented one opens the next note. ocrVoteBook lifts each
+         note into the chapter's notes, its marker after the text it follows. */
+      if (opt.inlineNotes && r.note) {
+        if (!cur || cur.k !== "n" || (r.ind >= 0.7 && r.ind < opt.verseInd + 1.2)) { flush(); cur = { k: "n", words: [], leaf: p.leaf }; stats.inline = (stats.inline || 0) + 1; }
+        const lastN = cur.words[cur.words.length - 1];
+        if (lastN && /[A-Za-z]-$/.test(lastN)) { cur.words[cur.words.length - 1] = lastN + "\u00ad" + words[0]; words.shift(); }
+        cur.words.push(...words);
+        return;
+      }
       if (verse) {
         if (!cur || cur.k !== "v") flush(), cur = { k: "v", lines: [], words: [], leaf: p.leaf };
         cur.lines.push(words); cur.words.push(...words, "\n");
@@ -667,7 +727,8 @@ async function ocrVoteBook(BOOK, ctx) {
   const ws = streams.map((st, k) => {
     const { toks, pos } = tokens(st, lex, true);
     log("  witness " + (k + 1) + ": " + st.stats.pages + " pages, " + toks.length + " words; dropped " + st.stats.heads +
-      " running head(s), " + st.stats.notes + " footnote row(s), " + st.stats.margin + " margin row(s), " + st.stats.marks + " footnote mark(s); " + (st.stats.omissions || 0) + " row(s) of asterisks kept as omission marks");
+      " running head(s), " + st.stats.notes + " footnote row(s), " + st.stats.margin + " margin row(s), " + st.stats.marks + " footnote mark(s); " + (st.stats.omissions || 0) + " row(s) of asterisks kept as omission marks" +
+      (o.opt.inlineNotes ? "; " + (st.stats.inline || 0) + " note(s) in the small type" : ""));
     return { st, toks, pos };
   });
   const A = ws[0];
@@ -700,6 +761,9 @@ async function ocrVoteBook(BOOK, ctx) {
   const chapters = [];
   let si = -1, cur = null;
   for (const b of R.blocks) {
+    /* `opt.preHead` (Dec 2026, Legge's Zhuangzi): a block on a chapter's opening leaf, above its head, that is the
+       work's own title set once over its first chapter ("THE WRITINGS OF KWANG-ȜZE") — dropped, not a chapter. */
+    if (o.opt.preHead && b.k !== "h" && si + 1 < starts.length && b.leaf >= starts[si + 1][0] && o.opt.preHead.test(b.lines.join(" "))) continue;
     while (si + 1 < starts.length && b.leaf >= starts[si + 1][0]) {
       si++;
       if (b.k !== "h") throw new Error("ocrvote: chapter " + starts[si][1] + " should open on a head at leaf " + starts[si][0] + ", found: " + b.lines.join(" ").slice(0, 60));
@@ -727,7 +791,29 @@ async function ocrVoteBook(BOOK, ctx) {
     cur.parts.push(b);
   }
   if (chapters.length !== starts.length) throw new Error("ocrvote: " + chapters.length + " chapters cut, " + starts.length + " declared");
-  let heads = 0;
+  let heads = 0, lifted = 0, rejoined = 0;
+  /* `inlineNotes`: each note block goes to the chapter's notes, its marker at the end of the paragraph before it; a
+     paragraph the note interrupted (the row after it not indented, `open`) is joined back to that paragraph. */
+  if (o.opt.inlineNotes) chapters.forEach((c) => {
+    const parts = [], notes = [];
+    let hold = null;
+    for (const b of c.parts) {
+      if (b.k === "n") {
+        const t = escH(tidy(spacing(I.apply(b.lines.join(" "))), o, counts));
+        let host = parts[parts.length - 1];
+        if (!t) continue;
+        if (!host || host.k !== "p") throw new Error("ocrvote: a note with no paragraph before it in chapter " + c.n + ": " + t.slice(0, 60));
+        notes.push(t); lifted++;
+        host.lines[host.lines.length - 1] += "\u0001" + notes.length + "\u0002";
+        hold = host;
+        continue;
+      }
+      if (b.k === "p" && hold && b.open) { hold.lines.push(...b.lines); rejoined++; hold = null; continue; }
+      hold = null;
+      parts.push(b);
+    }
+    c.parts = parts; c.notes = notes;
+  });
   const out = chapters.map((c) => {
     const html = c.parts.map((b) => {
       if (b.k === "o") return "<p>* * * * *</p>";
@@ -735,9 +821,10 @@ async function ocrVoteBook(BOOK, ctx) {
       if (b.k !== "v") { const t = escH(tidy(spacing(I.apply(b.lines.join(" "))), o, counts)); return t ? "<p>" + t + "</p>" : ""; }
       const lines = b.lines.map((l) => escH(tidy(spacing(I.apply(l)), o, counts))).filter((l) => l);
       return lines.length ? "<blockquote><p>" + lines.join("<br>") + "</p></blockquote>" : "";
-    }).filter(Boolean).join("\n");
-    return { n: c.n, html, notes: [] };
+    }).filter(Boolean).join("\n").replace(/\s*\u0001(\d+)\u0002/g, '<sup class="fn" data-fn="$1"></sup>');
+    return { n: c.n, html, notes: c.notes || [] };
   });
+  if (o.opt.inlineNotes) log("  " + lifted + " note(s) lifted from the small type; " + rejoined + " paragraph(s) a note had interrupted rejoined");
   log("  " + out.length + " chapters; " + heads + " head(s) inside them; " + counts.specks + " speck token(s) dropped, " + counts.spaces + " misread space(s) restored" +
     (o.curly ? "; " + counts.quotes + " straight double quote(s) paired, " + counts.oddQuotes + " paragraph(s) left with one open" : ""));
   return out;
