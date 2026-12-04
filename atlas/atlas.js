@@ -131,7 +131,7 @@
   const SLOT_TINT_NIGHT = ["#ffd08a", "#ffb3a8", "#c2e4ac", "#e2cbf6", "#f4e49a"];
   const SLOT_ALPHA = 0.78, SLOT_ALPHA_DARK = 0.85;   // a state's fill over the land: enough for a flat colour, a little relief still showing through
   const SLOT_DIM_ALPHA = 0.55;   // every other state while one is selected: grey, at this share of its alpha
-  const HIST_BORDER_W = 1.4;   // CSS px: a past year's borders, dark (Spotlight, 2026-12-04; 1.1 from 2026-11-29)
+  const HIST_BORDER_W = 1.0;   // 2026-12-04: 1.4 read "extra thick" beside a coast that had no line; the coast of a past year now takes this width and ink too (atlas-gl.js `pastCoast`)   // CSS px: a past year's borders, dark (Spotlight, 2026-12-04; 1.1 from 2026-11-29)
   const HIST_DIM_MAP = 0.88;   // 2026-11-29, on request ("countries should be contrasted from stateless areas by those stateless areas being slightly darker on historical maps"): on Map and Full the land no state or people covers in a past year is slightly darker — the borders went back to 1.1 px at the same time; Personal keeps HIST_DIM
   const HIST_DIM = 0.5;   // 2026-10-18: the land no state or people covers in a past year is drawn at half its luminance (the owner's 50 %; v1's Full Atlas measured 0.78, outside the 10 points that would have kept its number), on the Atlas page only — a card window and Find it never darken; since 2026-10-25 the Personal Atlas only (its undiscovered ground), never Map or Full
   const WAR_FILL_BOOST = 1.3;   // a side's tint is read against a state's own colour: 30 % stronger than a state's fill (2d)
@@ -1651,7 +1651,9 @@
        still drawn, plain land with its border; since decision a of the owner's sixth look it is not alive at all in Personal (`aliveShown`, above): no face, no border,
        its ground the darker empty land. The Full Atlas and the plain Map name, mark and draw every state. */
     /* Find-it (atlas-embed.js): `layers.flat` draws every state of a year in the land colour with the modern borders' colour and width, and the outline's mask pass blacks the borders and the peoples out */
-    function histBorderStyle() { if (!R.setHistoryBorderColor) return; R.setHistoryBorderColor(time.gameMask ? [0, 0, 0] : flatBorderOn ? palette.border : histBorderCss); if (R.setHistoryBorderWidth) R.setHistoryBorderWidth(flatBorderOn ? 0.9 : HIST_BORDER_W); if (R.setPresenceTheme) R.setPresenceTheme(time.gameMask ? false : histDark); }
+    // the fills multiply the land and relief, by their colour by day and by their hue at full brightness at night (atlas-gl.js `fillBlend`), except Find it's mask pass and the suites' debugFill, which read exact colours
+    function fillBlendSync() { if (R.setFillBlend) R.setFillBlend(time.gameMask || debugFill || spotOff ? null : histDark ? "hue" : "multiply"); if (R.setPastCoast) R.setPastCoast(!time.gameMask); }
+    function histBorderStyle() { fillBlendSync(); if (!R.setHistoryBorderColor) return; R.setHistoryBorderColor(time.gameMask ? [0, 0, 0] : flatBorderOn ? palette.border : histBorderCss); if (R.setHistoryBorderWidth) R.setHistoryBorderWidth(flatBorderOn ? 0.9 : HIST_BORDER_W); if (R.setPresenceTheme) R.setPresenceTheme(time.gameMask ? false : histDark); }
     function restyleHist() { if (!time.hist || !time.view) return; time.view.faces = (time.onScreenAlive || []).map((a) => ({ face: a.face, rgb: entColour(a.ent), hatch: hatchOf(a.ent), tint: warRoleOf(a.ent), bare: isBare(a.ent) })); time.view.pfaces = presenceDraw(null, 1); uploadStyle(); }
     const hatchOf = (i) => (time.ents[i].kind === "contested" ? entColour(entityIndexOfId(time.ents[i].partners[1])) : null);
     const entityIndexOfId = (id) => { if (!time.entIndex) { time.entIndex = new Map(time.ents.map((e, i) => [e.id, i])); } const i = time.entIndex.get(id); return i == null ? -1 : i; };
@@ -1700,7 +1702,7 @@
       modernCountry = country; modernSlot = slot; return slot;
     }
     function refreshModernBase() {
-      if (!R.setFaceBase) return;
+      fillBlendSync(); if (!R.setFaceBase) return;
       const slots = (EMBED ? time.spot.present : time.present) && !spotOff ? modernSlots() : null;
       if (!slots) { R.setFaceBase(null); invalidate(); return; }
       const ents = header.entities, rgbs = (histDark ? SLOT_NIGHT : SLOT_DAY).map((h) => hexRGB01(h)), base = new Map(), pers = !EMBED && personalOnly();
@@ -1917,6 +1919,7 @@
     }
     /* the style tables: a texel per face (colour, alpha) and per arc (alpha); the crossfade writes both sets with their alphas */
     function uploadStyle() {
+      fillBlendSync();
       if (!time.hist || !time.faceEntity) return;
       const nF = time.faceEntity.length, nA = time.hist.header.counts.arcs;
       if (!time.style || time.style.length < Math.ceil(nF / 256) * 256 * 4) time.style = new Uint8Array(Math.max(1, Math.ceil(nF / 256)) * 256 * 4);
@@ -3688,7 +3691,7 @@
         for (const a of time.alive) { if (seen.has(a.ent)) continue; seen.add(a.ent); if (warColourOf(a.ent) || time.selected >= 0) continue; const want = slotColour(a.ent) || land, c = entColour(a.ent); if (c.every((v, k) => Math.abs(v - want[k]) < 1 / 255)) same++; else differing.push(time.ents[a.ent].id); if (isBare(a.ent)) bare++; const k = slotOf(a.ent); if (k >= 0) slots[k]++; }
         const owner = new Map(), clashes = new Set();
         if (time.faceArcOff) for (const a of time.alive) { const ei = ownEnt(a.ent); if (slotOf(ei) < 0) continue; for (let k = time.faceArcOff[a.face]; k < time.faceArcOff[a.face + 1]; k++) { const arc = time.faceArcs[k], o = owner.get(arc); if (o == null) owner.set(arc, ei); else if (o !== ei && slotOf(o) === slotOf(ei)) clashes.add([time.ents[o].id, time.ents[ei].id].sort().join("|")); } }
-        return { entities: seen.size, neutral: land.slice(), same, bare, differing, slots, clashes: [...clashes], slotColours: (histDark ? SLOT_NIGHT : SLOT_DAY).slice(), slotAlpha: histDark ? SLOT_ALPHA_DARK : SLOT_ALPHA, presInk: presInk.slice() };   // `bare` (2026-10-18 c): the states drawn with NO fill — every one of them but a war side's, the selection and a game's tint
+        return { entities: seen.size, neutral: land.slice(), same, bare, differing, slots, clashes: [...clashes], slotColours: (histDark ? SLOT_NIGHT : SLOT_DAY).slice(), slotAlpha: histDark ? SLOT_ALPHA_DARK : SLOT_ALPHA, fillBlend: R.fillBlendNow ? R.fillBlendNow() : null, presInk: presInk.slice() };   // `bare` (2026-10-18 c): the states drawn with NO fill — every one of them but a war side's, the selection and a game's tint
       },
       contrastAudit: () => {
         const pal = readPalette(); const landC = pal.land, dim = landC.map((v) => v * HIST_DIM);
