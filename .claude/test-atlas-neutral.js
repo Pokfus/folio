@@ -272,7 +272,8 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
     await viewAt(page, 108, 32, 10, 2026);
     await pixels(page); await page.evaluate(() => { window.__pxNow = window.__px; });
     await A(page, (c) => c.spotlight(true));
-    const cmp = await page.evaluate(([rows, dimTol, EMPTY_K, slots4]) => {
+    const cmp = await page.evaluate(([rows, dimTol, EMPTY_K, slots4, relOn]) => {
+      const mulPts = new Map();
       const H = window.__pxHist, N = window.__pxNow, c = document.querySelector(".atlas2").__atlas2, [W] = c.frame(), k = H.w / W;
       const diff = (cx, cy, f, win) => { let worst = 0; for (let dy = -win; dy <= win; dy++) for (let dx = -win; dx <= win; dx++) { const i = 4 * ((cy + dy) * H.w + cx + dx); for (let j = 0; j < 3; j++) worst = Math.max(worst, Math.abs(H.d[i + j] - f(N.d[i + j]))); } return worst; };
       /* a LINE within 4 device px in either frame — a border of 276 CE, a modern line or a coast edge of the present-day frame — is not what this compares: the second difference
@@ -285,15 +286,23 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
       for (const r of rows) {
         const cx = Math.round(r.x * k), cy = Math.round(r.y * k); if (cx < 6 || cy < 6 || cx >= H.w - 6 || cy >= H.h - 6) continue;
         if (lineNear(H, cx, cy) || lineNear(N, cx, cy)) { onLine++; continue; }
-        if (r.state && r.kind === "polity" && !r.people) { const col = slots4.col[r.state]; if (!col) continue; let j = 0; const d = diff(cx, cy, (v) => { const w = v + (col[j % 3] - v) * slots4.a; j++; return w; }, 1); st.n++; st.worst = Math.max(st.worst, d); if (d > 3) st.bad++; }
+        if (r.state && r.kind === "polity" && !r.people) {
+          const col = slots4.col[r.state]; if (!col) continue;
+          if (relOn) { const i = 4 * (cy * H.w + cx); if (N.d[i] > 30 && N.d[i + 1] > 30 && N.d[i + 2] > 30) { const q = mulPts.get(r.state) || []; q.push([cx, cy, [0, 1, 2].map((j) => H.d[i + j] / N.d[i + j])]); mulPts.set(r.state, q); } continue; }
+          let j = 0; const d = diff(cx, cy, (v) => { const w = v + (col[j % 3] - v) * slots4.a; j++; return w; }, 1); st.n++; st.worst = Math.max(st.worst, d); if (d > 3) st.bad++;
+        }
         else if (!r.state && !r.people && nbEmpty(r)) { const d = diff(cx, cy, (v) => v * EMPTY_K, 0); em.n++; em.worst = Math.max(em.worst, d); if (d > dimTol) { em.bad++; em.pts.push(r.x + "," + r.y + " hist " + [0, 1, 2].map((j) => H.d[4 * (cy * H.w + cx) + j]).join("/") + " now " + [0, 1, 2].map((j) => N.d[4 * (cy * H.w + cx) + j]).join("/")); } }
       }
+      /* relief on (2026-12-04, the owner: the relief could hardly be seen in the states): a state's fill MULTIPLIES the relief (atlas-gl FS_FACE uMul), so its pixel is the
+         present-day pixel of the same place times ONE multiplier per state and channel — the median ratio over its points; every point within 4 levels of it */
+      for (const [, q] of mulPts) { const med = [0, 1, 2].map((j) => { const v = q.map((p) => p[2][j]).sort((a, b) => a - b); return v[v.length >> 1]; });
+        for (const [cx, cy] of q) { let j = 0; const d = diff(cx, cy, (v) => { const w = v * med[j % 3]; j++; return w; }, 0); st.n++; st.worst = Math.max(st.worst, d); if (d > 4) st.bad++; } }
       return { st, em, onLine };
-    }, [rows, 3, EMPTY_K, slots4]);
+    }, [rows, 3, EMPTY_K, slots4, relief]);
     const stRows = rows.filter((r) => r.state && r.kind === "polity" && !r.people);
     const shaded = await page.evaluate(([rows, land]) => { const N = window.__pxNow, c = document.querySelector(".atlas2").__atlas2, [W] = c.frame(), k = N.w / W; let n = 0, s = 0; for (const r of rows) { const cx = Math.round(r.x * k), cy = Math.round(r.y * k); if (cx < 2 || cy < 2 || cx >= N.w - 2 || cy >= N.h - 2) continue; const i = 4 * (cy * N.w + cx); n++; if (Math.max(Math.abs(N.d[i] - land[0]), Math.abs(N.d[i + 1] - land[1]), Math.abs(N.d[i + 2] - land[2])) > 8) s++; } return n ? s / n : 0; }, [stRows, land]);
     check(th + ": 276 CE, East Asia: states and empty land are both probed (" + cmp.st.n + " state points, " + cmp.em.n + " empty-land points; " + cmp.onLine + " more skipped, a line within 4 px)", cmp.st.n >= 10 && cmp.em.n >= 10);
-    check(th + ": inside a state the pixels are the present-day pixels of the same place under the state's slot colour at the slot alpha — the relief shows through (every channel within 3 levels): " + (cmp.st.n - cmp.st.bad) + " of " + cmp.st.n, cmp.st.n >= 10 && cmp.st.bad === 0, "worst difference " + cmp.st.worst + " levels");
+    check(th + (relief ? ": inside a state the pixels are the present-day pixels of the same place times one multiplier per state — the relief shows through whole (every channel within 4 levels): " : ": inside a state the pixels are the present-day pixels of the same place under the state's slot colour at the slot alpha (every channel within 3 levels): ") + (cmp.st.n - cmp.st.bad) + " of " + cmp.st.n, cmp.st.n >= 10 && cmp.st.bad === 0, "worst difference " + cmp.st.worst + " levels");
     check(th + ": the empty land is " + EMPTY_K + " x the present-day pixel (every channel within 3 levels): " + (cmp.em.n - cmp.em.bad) + " of " + cmp.em.n, cmp.em.n >= 10 && cmp.em.bad === 0, "worst difference " + cmp.em.worst + " levels" + (cmp.em.pts.length ? "; " + cmp.em.pts.slice(0, 3).join("; ") : ""));
     if (relief) check(th + ": the view has relief inside its states (" + (shaded * 100).toFixed(0) + " % of the state windows differ from the flat land by more than 8 levels, >= 15 %)", shaded >= 0.15);
     await ctx.close();
