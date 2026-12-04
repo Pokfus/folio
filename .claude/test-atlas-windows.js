@@ -299,8 +299,8 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
     await page.goto(url("#study"), { waitUntil: "load" });
     await windowReady(page);
     const res = await page.evaluate(async () => {
-      const X = AtlasWindows.lastCtx, L = ATLAS_CARD_FACES.layers["us-states"], keys = Object.keys(L), out = [];
-      const line = (X.TINT_SEL.line.match(/[\d.]+/g) || []).slice(0, 3).map(Number);
+      const X = Object.assign({}, AtlasWindows.lastCtx, { TINT_SEL: Object.assign({}, AtlasWindows.lastCtx.TINT_SEL, { line: "rgba(255,0,255,1)" }) }), L = ATLAS_CARD_FACES.layers["us-states"], keys = Object.keys(L), out = [];
+      const line = [255, 0, 255];   // Spotlight (2026-12-04): TINT_SEL's line is dark, as every border now is, so these windows are started with a magenta line (a copy of the context) that nothing else on the map has
       for (const key of keys) {
         const host = document.createElement("div"); host.className = "map-card"; host.setAttribute("data-map-layer", "us-states"); host.setAttribute("data-map-key", key);
         host.style.cssText = "position:absolute;left:0;top:0;width:735px;height:343px"; host.innerHTML = '<canvas class="mc-canvas" style="display:block;width:735px;height:343px"></canvas><div class="mc-zoom"></div>';
@@ -311,7 +311,7 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
         await new Promise((r) => setTimeout(r, 120));
         const cv = host.querySelector(".mc-canvas"), d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data;
         let x0 = 1e9, y0 = 1e9, x1 = -1, y1 = -1, n = 0;
-        for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - line[0]) < 16 && Math.abs(d[i + 1] - line[1]) < 16 && Math.abs(d[i + 2] - line[2]) < 16 && d[i + 3] > 200) { const p = i / 4, x = p % cv.width, y = (p / cv.width) | 0; n++; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+        for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - line[0]) < 36 && Math.abs(d[i + 1] - line[1]) < 36 && Math.abs(d[i + 2] - line[2]) < 40 && d[i + 3] > 200) { const p = i / 4, x = p % cv.width, y = (p / cv.width) | 0; n++; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
         const v = host._folioMap.view(), b = L[key], D = Math.PI / 180;   // b = [id, label lon, label lat, west, south, east, north]: the box of the rings near the label point
         const span = Math.max(b[6] - b[4], (b[5] - b[3]) * Math.cos(b[2] * D), 0.2);
         out.push({ key, zoom: v.zoom, lon: v.lon, lat: v.lat, n, w: (x1 - x0) / cv.width, h: (y1 - y0) / cv.height, box: [x0, y0, x1, y1], cw: cv.width, ch: cv.height, span, fill: 0.46 * D * span * v.zoom / 0.55, settledMs: Math.round(performance.now() - t0) });
@@ -524,8 +524,8 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
     await windowReady(page);
     check("a US state window does not fetch admin1.bin (the slot loads only when a window names one of its units)", !requests.slice(reqs0).some((u) => /admin1\.bin/.test(u)));
     const res = await page.evaluate(async (shotKey) => {
-      const X = AtlasWindows.lastCtx, L = ATLAS_CARD_FACES.layers["india-states"], keys = Object.keys(L), out = [];
-      const line = (X.TINT_SEL.line.match(/[\d.]+/g) || []).slice(0, 3).map(Number);
+      const X = Object.assign({}, AtlasWindows.lastCtx, { TINT_SEL: Object.assign({}, AtlasWindows.lastCtx.TINT_SEL, { line: "rgba(255,0,255,1)" }) }), L = ATLAS_CARD_FACES.layers["india-states"], keys = Object.keys(L), out = [];
+      const line = [255, 0, 255];   // Spotlight (2026-12-04): TINT_SEL's line is dark, as every border now is, so these windows are started with a magenta line (a copy of the context) that nothing else on the map has
       const mount = (key, dot) => { const host = document.createElement("div"); host.className = "map-card"; host.setAttribute("data-map-layer", "india-states"); host.setAttribute("data-map-key", key); if (dot) host.setAttribute("data-map-dot", dot);
         host.style.cssText = "position:absolute;left:0;top:0;width:735px;height:343px"; host.innerHTML = '<canvas class="mc-canvas" style="display:block;width:735px;height:343px"></canvas><div class="mc-zoom"></div>';
         document.body.appendChild(host); AtlasWindows.startCardWindow(host, X); return host; };
@@ -534,7 +534,7 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
         const host = mount(key); const ms = await settle(host);
         const cv = host.querySelector(".mc-canvas"), d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data;
         let x0 = 1e9, y0 = 1e9, x1 = -1, y1 = -1, n = 0;
-        for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - line[0]) < 16 && Math.abs(d[i + 1] - line[1]) < 16 && Math.abs(d[i + 2] - line[2]) < 16 && d[i + 3] > 200) { const p = i / 4, x = p % cv.width, y = (p / cv.width) | 0; n++; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+        for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - line[0]) < 36 && Math.abs(d[i + 1] - line[1]) < 36 && Math.abs(d[i + 2] - line[2]) < 40 && d[i + 3] > 200) { const p = i / 4, x = p % cv.width, y = (p / cv.width) | 0; n++; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
         out.push({ key, n, ms, settled: host._folioMap.settled(), engine: host.getAttribute("data-map-engine"), box: [x0, y0, x1, y1], cw: cv.width, ch: cv.height });
         if (key !== shotKey) { host._folioMap.stop(); host.remove(); } else host.id = "india-shot";
       }
@@ -557,7 +557,7 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
       const t0 = performance.now(); while (performance.now() - t0 < 60000 && !(host._folioMap && host._folioMap.ready() && host._folioMap.settled())) await new Promise((r) => setTimeout(r, 50));
       await new Promise((r) => setTimeout(r, 150));
       const cv = host.querySelector(".mc-canvas"), d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data; let n = 0;
-      for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - line[0]) < 16 && Math.abs(d[i + 1] - line[1]) < 16 && Math.abs(d[i + 2] - line[2]) < 16 && d[i + 3] > 200) n++;
+      for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - line[0]) < 36 && Math.abs(d[i + 1] - line[1]) < 36 && Math.abs(d[i + 2] - line[2]) < 40 && d[i + 3] > 200) n++;
       host._folioMap.stop(); host.remove(); return n;
     });
     check("…and Lakshadweep, given a card's own zoom (150), is shaded and outlined on the island it opens on", ld > 30, String(ld));

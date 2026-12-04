@@ -268,6 +268,11 @@
     const pal = ctl.palette(), black = [0, 0, 0], white = [1, 1, 1];
     R.setPalette(Object.assign({}, pal, { ocean: black, land: black, coast: black, border: black, admin1: black, river: black, lake: black, lakeShore: black, rim: black, halo: black, grat: black, selected: white }));
     v.borders = false; v.admin1 = false; v.rivers = false; v.lakes = false; v.graticule = false; if (v.relief) v.relief.on = false;   // 2026-10-18: with relief in the window the hillshade lit the black land and the mask read the mountains as the shape — the mask pass draws no relief
+    /* Spotlight (2026-12-04, third pass): the slot colours must not reach the mask — today's countries' base fill is lifted for the pass, and a modern group over a loaded history
+       blackens the history's states as a past-year group does (an empty mask), else the whole land read as the shape and the outline traced the coast */
+    const base = R.faceBaseNow ? R.faceBaseNow() : null, maskAll = !g.hist && !g.adm1 && E.historyOK && E.historyOK();
+    if (base && base[0]) R.setFaceBase(null);
+    if (maskAll) E.setMask(new Map());
     if (g.hist) { const tm = new Map(); for (const id of g.ids) tm.set(id, [1, 1, 1, 1]); E.setMask(tm); R.highlight(null); }   // a past year: the group's states white at full alpha, every other state black (atlas.js setMask)
     else if (g.adm1) { R.highlight(null); E.setAdmin1Mask(new Set(g.adm1)); }   // an admin1.bin face: white through the slot's style table, every other face of the file bare (the land black under it)
     else { const m = new Map(); for (const f of g.faces) m.set(f, white); R.highlight(m); if (E.setAdmin1Mask) E.setAdmin1Mask(new Set()); }
@@ -276,7 +281,7 @@
     if (gl) { w = gl.drawingBufferWidth; hh = gl.drawingBufferHeight; px = new Uint8Array(w * hh * 4); gl.readPixels(0, 0, w, hh, gl.RGBA, gl.UNSIGNED_BYTE, px); }
     else { w = h.glCanvas.width; hh = h.glCanvas.height; px = h.glCanvas.getContext("2d").getImageData(0, 0, w, hh).data; }
     // restore the hub's state for the next window
-    R.setPalette(pal); Object.assign(v, keep); if (v.relief) v.relief.on = keepRelief; if (g.hist) E.setMask(null); if (E.setAdmin1Mask) E.setAdmin1Mask(null);
+    R.setPalette(pal); Object.assign(v, keep); if (v.relief) v.relief.on = keepRelief; if (g.hist || maskAll) E.setMask(null); if (E.setAdmin1Mask) E.setAdmin1Mask(null); if (base && base[0]) R.setFaceBase(base[0], base[1]);
     // mask[y][x] = 1 where the pixel is white
     const mask = new Uint8Array(w * hh);
     for (let y = 0; y < hh; y++) { const src = (gl ? hh - 1 - y : y) * w * 4, dst = y * w; for (let x = 0; x < w; x++) mask[dst + x] = px[src + 4 * x] > 127 && px[src + 4 * x + 3] > 127 ? 1 : 0; }

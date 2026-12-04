@@ -1451,6 +1451,7 @@
       select(face) { selected = face == null ? -1 : face; if (faceCount && !lost) buildStyle(); },
       /* Phase 4: highlight many faces at once, each in its own colour — a Map of face index → [r,g,b] (0–1), or null to clear. The face fill is the only thing it changes; the outline is the window's. */
       highlight(map) { selMap = map && map.size ? map : null; if (faceCount && !lost) buildStyle(); },
+      faceBaseNow() { return [faceBase, baseAlpha]; },
       setFaceBase(map, alpha) { faceBase = map && map.size ? map : null; if (alpha != null) baseAlpha = alpha; if (faceCount && !lost) buildStyle(); },
       resize(cssW, cssH, ratio) {
         dpr = Math.min(2, ratio || 1);

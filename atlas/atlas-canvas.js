@@ -190,6 +190,7 @@
       select(face) { selected = face == null ? -1 : face; },
       setPersonalPresent(p) { personal = p; personalKeep = new Set(); if (p) for (let i = 0; i < p.keep.length; i++) if (p.keep[i]) personalKeep.add(i); },
       highlight(map) { tints = map && map.size ? map : null; },
+      faceBaseNow() { return [faceBase, baseAlpha]; },
       setFaceBase(map, alpha) { faceBase = map && map.size ? map : null; if (alpha != null) baseAlpha = alpha; },
       resize(cssW, cssH, ratio) { dpr = Math.min(2, ratio || 1); W = Math.max(1, Math.round(cssW * dpr)); H = Math.max(1, Math.round(cssH * dpr)); if (canvas.width !== W || canvas.height !== H) { canvas.width = W; canvas.height = H; snapshot = null; } },
       render,
