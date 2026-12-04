@@ -4335,7 +4335,7 @@
     while ((m = re.exec(text))) {
       const key = resolveGlossKey(idx, m[0]);
       out += escHtml(text.slice(last, m.index));
-      if (key && key !== selfKey && !seen.has(key) && glossScopedOk(key, selfKey)) {   // link only the first occurrence of each term in the popup (case routing handled by resolveGlossKey)
+      if (key && key !== selfKey && !seen.has(key) && glossScopedOk(key, selfKey) && glossSurfaceOk(m[0], null, selfKey || "")) {   // link only the first occurrence of each term in the popup (case routing handled by resolveGlossKey)
         seen.add(key);
         out += '<span class="ttip" data-k="' + key + '">' + escHtml(m[0]) + "</span>";
       } else {
@@ -4380,6 +4380,9 @@
     Memory: { roots: ["psych"], tags: ["psychology", "neuroscience"] },
     /* "no god stood higher in Egyptian eyes" is not the organ (2026-12-03, on request, eg-663: "'eyes' should never be glossed outside of the Biology collection") */
     Human_eye: { roots: ["bio"], tags: ["biology", "anatomy"] },
+    /* "the sound of the drums" in a Japanese card is not acoustics (2026-12-04, on request, jp-098: "ensure 'sound' is only gloss linked in the
+       Biology, Psychology, Chemistry and Philosophy collections"; there is no Chemistry collection yet, so "chem" is reserved for it) */
+    Sound: { roots: ["bio", "psych", "phil", "chem"], tags: ["biology", "psychology", "philosophy", "chemistry", "physics", "hearing", "neuroscience"] },
     /* the inference, not the kidnapping: "abduction" links by itself only in Philosophy (2026-11-26, on request, phi-026) */
     Abductive_reasoning: { roots: ["phil"], tags: ["philosophy", "logic", "epistemology"] },
     /* 2026-11-26, on request: the Roman auxilia link by themselves only in Ancient Rome ("auxiliaries" in a Chinese or
@@ -4410,7 +4413,27 @@
      auto-links only (pass `cardId`); a hand-written data-k is left as written. */
   const GLOSS_REDIRECT_IN = {
     egypt: { Egypt: "Ancient_Egypt" },
+    /* 2026-12-04, on request: "in the Ancient Rome collection, gloss words like 'Rome' or 'Roman' refer to the 'Ancient Rome' gloss
+       rather than the modern city" ("Roman" and "Romans" are Ancient_Rome's own aliases, bound to this collection by GLOSS_SURFACE_ONLY_IN) */
+    "col-40": { Rome: "Ancient_Rome" },
   };
+  /* ONE SURFACE OF A TERM THAT LINKS ONLY INSIDE NAMED COLLECTIONS (2026-12-04, on request). GLOSS_ONLY_IN binds a whole term; this binds
+     one lowercased SURFACE of it (a title or an alias) and leaves the term's other surfaces free: "backbone" opens Spinal_column only in
+     Biology ("'backbone' should not be an alias for spinal column outside the Biology collection", rm-002: the Apennines are Italy's
+     backbone), while "spinal column" still links everywhere; "Roman" / "Romans" open Ancient_Rome only in Ancient Rome. A popup applies
+     `tags` to the term being read, as GLOSS_ONLY_IN does. A hand-written data-k still links. */
+  const GLOSS_SURFACE_ONLY_IN = {
+    backbone: { roots: ["bio"], tags: ["biology", "anatomy"] },
+    backbones: { roots: ["bio"], tags: ["biology", "anatomy"] },
+    roman: { roots: ["col-40"], tags: ["rome", "roman"] },
+    romans: { roots: ["col-40"], tags: ["rome", "roman"] },
+  };
+  function glossSurfaceOk(surface, rootId, hostKey) {
+    const r = GLOSS_SURFACE_ONLY_IN[String(surface || "").toLowerCase()];
+    if (!r) return true;
+    if (hostKey !== undefined) { const t = ((window.GLOSSARY_TAGS || {})[hostKey]) || []; return t.some((x) => r.tags.includes(x)); }
+    return !!(rootId && r.roots.includes(rootId));
+  }
   function glossRedirectsFor(cardId) {
     const root = cardId ? cardCollectionRoot(cardId) : null;
     return (root && GLOSS_REDIRECT_IN[root.id]) || null;
@@ -4454,6 +4477,7 @@
     let nd;
     while ((nd = walk.nextNode())) nodes.push(nd);
     const redir = (!scope || scope === GLOSS_SCOPE_SITE) ? glossRedirectsFor(cardId) : null;   // GLOSS_REDIRECT_IN
+    const surfRoot = cardId ? ((cardCollectionRoot(cardId) || {}).id || null) : null;   // GLOSS_SURFACE_ONLY_IN
     for (const tn of nodes) {
       const text = tn.nodeValue;
       idx.re.lastIndex = 0;
@@ -4480,6 +4504,7 @@
            search now resumes one character in, where "Go-Shirakawa" alone is found. */
         if (!key) { idx.re.lastIndex = m.index + 1; continue; }
         if (linked.has(key) || surface.toLowerCase() === answer) continue;
+        if ((!scope || scope === GLOSS_SCOPE_SITE) && !glossSurfaceOk(surface, surfRoot)) continue;   // GLOSS_SURFACE_ONLY_IN
         if (!frag) frag = document.createDocumentFragment();
         if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
         const span = document.createElement("span");

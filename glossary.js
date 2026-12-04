@@ -30510,7 +30510,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Constitution_of_India": ["Indian Constitution"],
 "Directive_Principles_in_India": ["Directive Principles of State Policy","Directive Principles","DPSP"],
 "Federalism_in_India": ["Indian federalism","Federal system of India"],
-"Phoenix_(mythology)": ["phoenix"]
+"Phoenix_(mythology)": ["phoenix"],
+"Ancient_Rome": ["Roman"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
