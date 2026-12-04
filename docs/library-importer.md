@@ -4129,6 +4129,46 @@ Joly's translation (chapters 1–56, all he published) is two Gutenberg plain-te
 Re-run after touching: `node .claude/fetch-book.js dream-of-the-red-chamber` (cached), check "56 chapters from 2 files",
 "373 wrapped line(s) joined", "648 of 648 declared names", no warning, and "2 of 2 emendation(s) fired".
 
+## The `froissart` layout — four narratives out of a plain-text Gutenberg anthology (Dec 2026, Froissart's Chronicles)
+
+Wikisource has no English Froissart, only links to the scans of Johnes's twelve volumes (1805). The text is Project
+Gutenberg 13674, the Harvard Classics' *Chronicle and Romance* (New York, 1910), whose first part reprints four narratives
+of Lord Berners's translation in G. C. Macaulay's Globe edition (1895), with his notes (`url` on PGLAF's mirror;
+gutenberg.org answered 503). It is a SELECTION, 34 chapters, and the front matter says so. `extractFroissart` reads it:
+- **The file is a whole volume**: cut from the first narrative label (`sections[0]`) to the head of Malory's Holy Grail
+  (`stopAt`), each alone in its block once. Eliot's introductory note above it is the series editor's and is not carried.
+- **A block wholly in capitals is a head.** The four `sections` labels open the parts and are no chapters; every other is a
+  chapter head (up to five wrapped lines), joined and title-cased for the tab (`du Fay`, `Blanche-taque` as the body spells
+  them). The chapter count and each part's range must match the entry.
+- **An indented block is a note**, `[N]`, numbered from 1 per chapter and printed after the paragraph citing it; it throws on
+  an indented block that opens on no `[N]`, and warns on a marker with no note or a note nothing cites.
+- Macaulay's round brackets (words he supplies from the French) stay. Four slips are rows in `book-emend.json`.
+
+Re-run after touching: `node .claude/fetch-book.js froissart-chronicles` (cached as `en-text.txt`), check "34 chapters, 136
+paragraphs, 86 notes (86 markers), 1 italic passage(s), 4 dash(es)", no warnings, and the emendations on the lock's digest.
+## `layout: "lockhart"` — two Gutenberg HTML volumes, every note at the end of its volume (Dec 2026, Bernal Díaz)
+
+Bernal Díaz's *True History of the Conquest of New Spain* in John Ingram Lockhart's translation of 1844 (from Remón's
+Madrid printing of 1632), Project Gutenberg 32474 and 32475, one ISO-8859-1 file per printed volume (`urls`, `charset`,
+cached as `en-vol<N>.html`; read on gutenberg.pglaf.org — www.gutenberg.org answered 503). Maudslay's translation from
+the Guatemala manuscript (1908–16) would be the better text but has no transcription anywhere (Wikisource red link;
+only uncorrected scans on the Internet Archive and the DLI), so the Library shelves Lockhart under the work's title.
+`pgchapters` cannot read the files (no `<hr class="chap">`, notes at the volume's end), so `extractLockhart` does:
+- **Section 1 is the Author's Preface; sections 2–214 the chapters I–CCXIII**, cut at their `<h2>` "CHAPTER N." up to
+  the next head or the volume's NOTES head, the numerals checked as ONE run over both files (Volume II opens on CXXXVII).
+- **A chapter's summary is its title** ("I. The time of my departure…", Grant's form): the first block under the head,
+  a `blockquot` div or once (XLI) a bare italic paragraph; it leaves the body, except where it carries a note marker
+  (CIII, CCII), which keeps it as a `bk-head` line with the marker. A chapter without one is reported.
+- **A note is keyed by the SECOND number of its anchor** (`Footnote_17_18`) — the printed label repeats — and each tab
+  gets the notes it cites, renumbered from 1. The note's closing "(p. N.)" back-reference goes; once (Volume I note 14)
+  it stands inside the note's last verse line with a stray ">", so the strip runs before the verse is flattened.
+- Verse (`poem` / `stanza` / `i0` lines) becomes one quoted paragraph with `<br>`; page marks go with nothing in their
+  place (several stand inside a word, "oc[Pg 110]currence"); `&amp;` in a summary is written as "&" in the title.
+
+Re-run after touching: `node .claude/fetch-book.js diaz-conquest-new-spain` (cached), check "214 sections (the Author's
+Preface and 213 chapters), 170 notes (170 markers, … 2 on a summary)", "2 verse quotation(s)", "798 printed page
+mark(s)", no warning.
+
 ## The Interesting Narrative — a proofread scan-backed transclusion, three addresses and the Verses in place (Dec 2026, Equiano, ninth edition 1794)
 
 Wikisource's `The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African` transcludes one PDF
