@@ -14003,7 +14003,17 @@ window.GLOSSARY = {
 "Bombay_Spinning_and_Weaving_Company": "",
 "Tata_Steel": "",
 "Hill_station": "",
-"1817–1824_cholera_pandemic": ""
+"1817–1824_cholera_pandemic": "",
+"Sun_Tzu": "",
+"Helü_of_Wu": "",
+"Wu_(state)": "",
+"Ye_Shi": "",
+"Yinqueshan_Han_Slips": "",
+"Sun_Bin": "",
+"Jean_Joseph_Marie_Amiot": "",
+"Lionel_Giles": "",
+"Jesus": "",
+"Baltic_states": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20820,7 +20830,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Indigo_revolt": "1858–1860",
 "Deccan_Riots": "1875",
 "Bombay_Spinning_and_Weaving_Company": "1854",
-"1817–1824_cholera_pandemic": "1817–1824"
+"1817–1824_cholera_pandemic": "1817–1824",
+"Sun_Tzu": "6th century BCE",
+"Helü_of_Wu": "r. 514 – 496 BCE",
+"Wu_(state)": "c. 11th century – 473 BCE",
+"Ye_Shi": "1150–1223",
+"Yinqueshan_Han_Slips": "c. 140 – 118 BCE",
+"Sun_Bin": "4th century BCE",
+"Jean_Joseph_Marie_Amiot": "1718–1793",
+"Lionel_Giles": "1875–1958"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -28806,7 +28824,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Dakhla_Stela": ["Dakhla Stela","Dakhleh Stela","Large Dakhla Stela","Dakhla stela"],
 "Offering_formula": ["offering formula","hetep-di-nesu","hotep-di-nesu","htp-di-nsw","an offering which the king gives"],
 "Ear_stela": ["ear stela","ear stelae","ear tablet","votive ear","votive ears"],
-"African_sacred_ibis": ["sacred ibis","sacred ibises","Threskiornis aethiopicus"],
+"African_sacred_ibis": ["sacred ibis","sacred ibises","Threskiornis aethiopicus","ibises"],
 "Sacred_bull": ["sacred bull","sacred bulls"],
 "Djed": ["djed","djed pillar","djed column","djed amulet"],
 "Scarab_(artifact)": ["scarab","scarabs","heart scarab","heart scarabs","scarab seal"],
@@ -30224,11 +30242,21 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Deccan_Riots": ["Deccan riots"],
 "Tata_Steel": ["Tata Iron and Steel Company","TISCO"],
 "Hill_station": ["hill stations"],
-"1817–1824_cholera_pandemic": ["First cholera pandemic","first cholera pandemic","1817–1824 cholera pandemic","1817 cholera pandemic"]
+"1817–1824_cholera_pandemic": ["First cholera pandemic","first cholera pandemic","1817–1824 cholera pandemic","1817 cholera pandemic"],
+"Sun_Tzu": ["Sunzi","Sun Zi","Sun Wu","Sun Tzŭ"],
+"Helü_of_Wu": ["Helü","Helu","King Helü","King Helü of Wu"],
+"Wu_(state)": ["State of Wu"],
+"Ye_Shi": ["Yeh Shih"],
+"Yinqueshan_Han_Slips": ["Yinqueshan slips","Yinqueshan Han slips","Yinqueshan manuscripts"],
+"Sun_Bin": ["Sun Pin"],
+"Jean_Joseph_Marie_Amiot": ["Joseph Amiot","Joseph-Marie Amiot","Père Amiot","Amiot"],
+"Jesus": ["Jesus of Nazareth"],
+"Baltic_states": ["Baltic States","Baltic countries","Baltic republics","Baltics"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
 window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {}, {
+"Time_of_Troubles": true,
 "Leslie_Groves": true,
 "Medina": true,
 "Mecca": true,
@@ -44511,7 +44539,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Bombay_Spinning_and_Weaving_Company": ["industry","textiles","mumbai","parsis"],
 "Tata_Steel": ["industry","steel","jharkhand","parsis"],
 "Hill_station": ["place","colonialism","towns","health"],
-"1817–1824_cholera_pandemic": ["event","disease","medicine","asia"]
+"1817–1824_cholera_pandemic": ["event","disease","medicine","asia"],
+"Sun_Tzu": ["person","warfare","history","zhou dynasty","literature"],
+"Helü_of_Wu": ["person","ruler","king","history","zhou dynasty"],
+"Wu_(state)": ["state","place","history","zhou dynasty"],
+"Ye_Shi": ["person","philosophy","history","song dynasty"],
+"Yinqueshan_Han_Slips": ["text","object","archaeology","history","han dynasty","warfare"],
+"Sun_Bin": ["person","warfare","history","zhou dynasty","warring states"],
+"Jean_Joseph_Marie_Amiot": ["person","religion","history","france","literature"],
+"Lionel_Giles": ["person","literature","history","britain","writing"],
+"Jesus": ["person","religion","history","christianity","judaea"],
+"Baltic_states": ["place","geography","history","politics","europe","baltic states"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

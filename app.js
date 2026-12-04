@@ -656,7 +656,7 @@
   /* …and 25 more cards (2026-11-28): the admin editor's own per-card removals (`ADMIN_EDITS.glossOff`), baked in from the published overlay */
   /* …and three China cards (2026-12-03, with the Three Kingdoms glossary terms): cnh-339 and cnh-344's "Emperor Jing" is the boy emperor of
      Northern Zhou who abdicated to Yang Jian in 581, and cnh-381's "Lu Zhi" the Tang minister of the 790s — not the Han men of those names */
-  const GLOSS_OFF_CARD = {"cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"]};   // gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province
+  const GLOSS_OFF_CARD = {"cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [], sh = (id && GLOSS_OFF_CARD[id]) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
@@ -921,6 +921,25 @@
   // edit the card's source footnotes — one Chicago note-form citation per line. Same delta shape as the
   // question pool above (whole array replaced; a null tombstone hides a shipped list). Citations are NOT
   // translated, so they live on the base card and not in the i18n blocks, exactly like image credits.
+  // the date line's per-row citations (`dateCites`, see dateCitesOf): null or undefined clears the override
+  function setCardDateCitesEdit(id, value) {
+    const c = CARD_BY_ID[id]; if (!c) return;
+    const val = Array.isArray(value) && value.some((x) => Array.isArray(x)) ? value.map((x) => (Array.isArray(x) ? x.slice() : null)) : undefined;
+    if (val) c.dateCites = val; else delete c.dateCites;
+    if (isCreatedCard(id)) {
+      if (val) ADMIN_EDITS.created[id].dateCites = val; else delete ADMIN_EDITS.created[id].dateCites;
+    } else {
+      const orig = PRISTINE_CARDS[id] ? PRISTINE_CARDS[id].dateCites : undefined;
+      if (JSON.stringify(val || null) === JSON.stringify(orig || null)) {
+        if (ADMIN_EDITS.cards[id]) { delete ADMIN_EDITS.cards[id].dateCites; if (!Object.keys(ADMIN_EDITS.cards[id]).length) delete ADMIN_EDITS.cards[id]; }
+      } else {
+        if (!ADMIN_EDITS.cards[id]) ADMIN_EDITS.cards[id] = {};
+        ADMIN_EDITS.cards[id].dateCites = val || null;
+      }
+    }
+    touchModified(id);
+    queueAdminSave();
+  }
   function setCardSourcesEdit(id, value) {
     const c = CARD_BY_ID[id]; if (!c) return;
     const next = normSources(Array.isArray(value) ? value : String(value == null ? "" : value).split("\n"));
@@ -1415,7 +1434,7 @@
     if (w.kind === "capital" && GLOSS_NOT_CAPITAL.has(key)) w = Object.assign({}, w, { kind: "city" });
     const said = (w.face ? name + " shaded on an interactive globe" + (w.year ? ", at its greatest extent in " + yearLabel(w.year) : "") : name + " marked on an interactive globe") + ". Drag to turn it; pinch, scroll or use the zoom buttons to zoom; the arrow keys turn it and + and − zoom.";
     const kind = w.face ? "region" : GLOSS_POINT_KINDS.indexOf(w.kind) >= 0 ? "point" : "region";   // "region": no dot, the name centred on the point — a face carries its own shading
-    return '<div class="map-card map-gloss" data-map-layer="world" data-map-named data-map-at="' + w.lon + "," + w.lat + '" data-map-atname="' + esc(name) + '" data-map-kind="' + kind + '"' + (w.kind ? ' data-map-placekind="' + esc(w.kind) + '"' : "") +
+    return '<div class="map-card map-gloss" data-map-layer="world" data-map-named data-map-at="' + w.lon + "," + w.lat + '" data-map-atname="' + esc(name) + '" data-map-kind="' + kind + '" data-map-gloss="' + esc(key) + '"' + (w.kind ? ' data-map-placekind="' + esc(w.kind) + '"' : "") +
       (w.face ? ' data-map-face="' + esc(w.face) + '" data-map-facekind="' + esc(w.kind) + '"' : "") + (w.year ? ' data-map-year="' + w.year + '"' : "") + (w.zoom ? ' data-map-zoom="' + w.zoom + '"' : "") + ">" +
       '<canvas class="mc-canvas" tabindex="0" role="img" aria-label="' + esc(said) + '"></canvas>' + GLOSS_ZOOM_HTML + "</div>" +
       // the year whose borders are drawn, under every window that shades a state (2026-11-13, on request)
@@ -4384,6 +4403,9 @@
      none of it, and this is the point past which a reader waiting for words is worse served than a reader
      watching them reflow once. */
   const GLOSS_IMG_WAIT = 420;
+  /* How long a new gloss popup's links stay dead (ms), so a hurried second tap cannot open a term inside it. */
+  const GLOSS_LINK_HOLD = 1000;
+  function glossLinkHeld(win) { const t = +win.dataset.opened || 0; return Date.now() - t < GLOSS_LINK_HOLD; }
   let glossZ = GLOSS_Z_BASE;
   let glossGlobalsWired = false;
   const glossMobileMQ = window.matchMedia("(max-width: 640px)");
@@ -4870,6 +4892,21 @@
       }
     }
     document.body.appendChild(win);
+    /* NOTHING INSIDE A NEW POPUP CAN BE CLICKED FOR ITS FIRST SECOND (Dec 2026, on request: "sometimes when I
+       open one I instantly click a second gloss term inside it and I'm left looking at the wrong thing"). A
+       quick second tap lands where the popup has just appeared, on a term or a link in it. A capture-phase
+       listener on the window swallows a click on any term or link of the body until GLOSS_LINK_HOLD has
+       passed; the bar (close, pin, edit) answers at once, and so does a footnote marker (it opens nothing
+       new) or plain text. `glossLinkHeld` is the one test. */
+    win.dataset.opened = String(Date.now());
+    win.addEventListener("click", (e) => {
+      if (!glossLinkHeld(win)) return;
+      const t = e.target.closest && e.target.closest(".gloss-body .ttip, .gloss-body a");
+      if (t && win.contains(t)) { e.preventDefault(); e.stopPropagation(); }
+    }, true);
+    win.addEventListener("keydown", (e) => {
+      if ((e.key === "Enter" || e.key === " ") && glossLinkHeld(win) && e.target.closest && e.target.closest(".gloss-body .ttip, .gloss-body a")) { e.preventDefault(); e.stopPropagation(); }
+    }, true);
     setupTooltips(win.querySelector(".gloss-body")); // wire nested glossary terms
     wireFootnotes(win.querySelector(".gloss-body")); // and the description's footnote markers
 
@@ -11996,6 +12033,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     atlas2nbr: { files: ["atlas/data/card-neighbours.js"] },   // Settings → Describe geography maps: the neighbours sentence of a map card (Phase 5)
     // a members window's SET OF AREAS (`members.areas`, 2026-11-20, us-084): two parts of rings painted by the window, generated by .claude/atlas-build/build-area-sets.js; one bundle per set, named `area:<set>`
     "area:us-reservations": { files: ["atlas/data/us-reservations.js"] },
+    atlas2areas: { files: ["atlas/data/area-outlines.js"] },   // an area's own outline — an island, a lake, a range, a region, a sea — shaded in a card or glossary window instead of a dot (atlas-windows.js ownOutline, 2026-12-04)
     atlas2waters: { files: ["atlas/data/findit-waters.js"] },   // a card or glossary window whose place is a sea, a gulf or a strait shades its outline (atlas-windows.js waterRings, 2026-11-14)
     atlas2findit: { files: ["atlas/data/findit-areas.js", "atlas/data/findit-waters.js"] },   // Find it's area rounds that have a Cliopatria series behind them, frozen from the retired polities.js (Phase 5)
     atlas2places: { files: ["atlas/data/card-places.js"] },   // card → registry places (62 KB): the "Discovered!" chip on a card's window asks it
@@ -21993,7 +22031,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // …and `of` joins the two figures of a FRACTION ("92,963 of the 282,870 square kilometres"), where the
   // bracket states both — so a run stopping at the second figure leaves imperial mode rendering
   // "40.1 of its 15 of 40 square miles". The determiner has to be swallowed with it, or `of the` breaks it.
-  const U_JOIN = "(?:\\s*(?:–|—|-|,)\\s*|\\s+(?:to|and|or|by|of(?:\\s+(?:its|the|their|his|her))?)\\s+)";
+  /* …and `×` joins the figures of a SIZE ("82 × 73 m (269 × 240 ft)", 2026-12-04, on request: wh-440's date line showed both to every reader) */
+  const U_JOIN = "(?:\\s*(?:–|—|-|,|×)\\s*|\\s+(?:to|and|or|by|of(?:\\s+(?:its|the|their|his|her))?)\\s+)";
   // a dimension qualifier standing between the number and its unit ("7,600 square metres", "129 cubic
   // kilometres"); the gap group is otherwise whitespace-only, which is what made those brackets invisible
   const U_DIM = "(?:square|cubic|sq|cu)";
@@ -22016,7 +22055,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // any of the three dashes beside it — "(−129 °F)" was the fourth unseen shape
   // …and the denominators U_RATE now knows, or a bracket reading "(4,860 feet per second)" is not an
   // imperial parenthetical as far as `isImperialParen` is concerned and the whole match is left alone
-  const U_FILL = "(?:and|or|to|by|of|its|the|per|each|hours?|seconds?|minutes?|days?|weeks?|months?|years?|square|cubic|sq|cu|fluid|about|roughly|nearly|over|under|some|almost|just|in|mi|hundred|thousand|million|billion|trillion|–|—|−|-|,|/|\\s)";
+  const U_FILL = "(?:and|or|to|by|of|its|the|per|each|hours?|seconds?|minutes?|days?|weeks?|months?|years?|square|cubic|sq|cu|fluid|about|roughly|nearly|over|under|some|almost|just|in|mi|hundred|thousand|million|billion|trillion|–|—|−|-|,|×|/|\\s)";
   const U_IMP = "(?:miles?|sq\\s*mi|feet|foot|ft|inch(?:es)?|yards?|yd|pounds?|lbs?|ounces?|oz|acres?|tons?|gallons?|°F)";
   const U_ONLY_RX = new RegExp("^(?:" + U_NW + "|" + U_IMP + "|" + U_FILL + ")+$", "i");
   const U_HAS_IMP_RX = new RegExp("(?:^|[^A-Za-z])" + U_IMP + "(?![A-Za-z])", "i");
@@ -37071,7 +37110,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "Rwanda", "Saint_Barthélemy", "Saint_Helena", "Saint_Kitts_and_Nevis", "Saint_Lucia", "Saint_Martin",
     "Saint_Pierre_and_Miquelon", "Saint_Vincent_and_the_Grenadines", "Samoa", "San_Marino", "Saudi_Arabia",
     "Senegal", "Serbia", "Seychelles", "Sierra_Leone", "Singapore", "Sint_Maarten", "Slovakia", "Slovenia",
-    "Solomon_Islands", "Somalia", "South_Africa", "South_Korea", "South_Sudan", "Spain", "Sri_Lanka", "Sudan",
+    "Solomon_Islands", "Somalia", "South_Africa", "South_Korea", "South_Sudan", "Spain", "Spratly_Islands", "Sri_Lanka", "Sudan",
     "Suriname", "Sweden", "Switzerland", "Syria", "São_Tomé_and_Príncipe", "Taiwan", "Tajikistan", "Tanzania",
     "Thailand", "The_Bahamas", "The_Gambia", "Togo", "Tonga", "Trinidad_and_Tobago", "Tunisia", "Turkey",
     "Turkmenistan", "Turks_and_Caicos_Islands", "Tuvalu", "Uganda", "Ukraine", "United_Arab_Emirates",
@@ -46789,12 +46828,27 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       return { label: r.k, value: r.v, nums: [], how: "" };
     });
   }
+  /* A ROW'S CITATION SET BY HAND (Dec 2026, on request: "I am unable to see or edit source citations in the dating
+     sections of cards in the card edit page"). The light field `dateCites` is one entry per row of the date line,
+     in order: an array of source numbers (that row's markers, `[]` for none) or null (derive it as above). It is
+     written only by the admin editor's citations panel (`dateCitesPanel` in wireLiveCardEditor) and baked by
+     serializeCardData; a number past the end of the card's source list is never printed. */
+  function dateCitesOf(c) { return c && Array.isArray(c.dateCites) ? c.dateCites : null; }
+  // the citation each row of the date line prints: the override where there is one, else the derived one
+  function dateLineRowCites(c, html) {
+    const n = cardSources(c).length, ov = dateCitesOf(c);
+    let cites;
+    try { cites = dateLineCites(html, c.abstract, cardSources(c)); } catch (e) { cites = []; }
+    return cites.map((r, i) => {
+      const o = ov && Array.isArray(ov[i]) ? ov[i] : null;
+      return o ? Object.assign({}, r, { nums: o.filter((x) => x >= 1 && x <= n), how: "set" }) : r;
+    });
+  }
   // the date line as the card back prints it: each row's value closed by its markers (wireFootnotes numbers them)
   function dateLineCitedHTML(c) {
     const html = String((c && c.answerDate) || "");
     if (!html || html.indexOf('<sup class="fn"') >= 0) return html;
-    let cites;
-    try { cites = dateLineCites(html, c.abstract, cardSources(c)); } catch (e) { return html; }
+    const cites = dateLineRowCites(c, html);
     let i = 0;
     return html.replace(/(<span class="dt-k">[^<]*<\/span>\s*<span class="dt-v">[\s\S]*?)(<\/span>)/g, (all, head, close) => {
       const r = cites[i++];
@@ -55966,7 +56020,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function adminSetListCount(n, noun) { const el = document.getElementById("adminListCount"); if (el) el.textContent = n + " " + noun + (n === 1 ? "" : "s"); }
   // serialize the live (delta-applied) in-memory data back into data.js / glossary.js source text
   function serializeCardData() {
-    const cards = CARDS.map((c) => { const o = { id: c.id }; CARD_FIELDS.forEach((f) => { o[f] = c[f] == null ? "" : c[f]; }); if (Array.isArray(c.questions) && c.questions.length) o.questions = c.questions; if (Array.isArray(c.tags) && c.tags.length) o.tags = c.tags; if (Array.isArray(c.sources) && c.sources.length) o.sources = c.sources; if (cardDifficulty(c)) o.difficulty = cardDifficulty(c); if (cardUndatable(c)) o.undatable = true; if (cardTimelineField(c)) o.timeline = cardTimelineField(c); if (typeof c.sourcesBlocked === "string" && c.sourcesBlocked.trim()) o.sourcesBlocked = c.sourcesBlocked; if (cardMapSpec(c)) o.map = c.map; if (c.artwork === true) o.artwork = true; if (c.flagCard === true) o.flagCard = true; if (c.drawCard === true) o.drawCard = true; if (cardFacts(c).length) o.facts = c.facts; if (answerFlag(c)) o.answerFlag = c.answerFlag; if (cardLocator(c)) o.locator = c.locator; if (cardWar(c)) o.war = c.war; if (cardMembers(c)) o.members = c.members; if (cardQuote(c)) o.quote = c.quote; if (cardWhy(c).length) o.why = c.why; if (cardLeadsTo(c).length) o.leadsTo = c.leadsTo; if (c.example && typeof c.example === "object") o.example = c.example; if (c.i18n) o.i18n = c.i18n; if (c.image && c.image.src) o.image = c.image; else if (c.video && c.video.src) o.video = c.video; return o; });   // extra question phrasings, categorising tags, source footnotes + i18n translations ride along untouched; the card's ONE frame is its image or its video
+    const cards = CARDS.map((c) => { const o = { id: c.id }; CARD_FIELDS.forEach((f) => { o[f] = c[f] == null ? "" : c[f]; }); if (Array.isArray(c.questions) && c.questions.length) o.questions = c.questions; if (Array.isArray(c.tags) && c.tags.length) o.tags = c.tags; if (Array.isArray(c.sources) && c.sources.length) o.sources = c.sources; if (cardDifficulty(c)) o.difficulty = cardDifficulty(c); if (cardUndatable(c)) o.undatable = true; if (cardTimelineField(c)) o.timeline = cardTimelineField(c); if (dateCitesOf(c) && dateCitesOf(c).some((x) => Array.isArray(x))) o.dateCites = c.dateCites; if (typeof c.sourcesBlocked === "string" && c.sourcesBlocked.trim()) o.sourcesBlocked = c.sourcesBlocked; if (cardMapSpec(c)) o.map = c.map; if (c.artwork === true) o.artwork = true; if (c.flagCard === true) o.flagCard = true; if (c.drawCard === true) o.drawCard = true; if (cardFacts(c).length) o.facts = c.facts; if (answerFlag(c)) o.answerFlag = c.answerFlag; if (cardLocator(c)) o.locator = c.locator; if (cardWar(c)) o.war = c.war; if (cardMembers(c)) o.members = c.members; if (cardQuote(c)) o.quote = c.quote; if (cardWhy(c).length) o.why = c.why; if (cardLeadsTo(c).length) o.leadsTo = c.leadsTo; if (c.example && typeof c.example === "object") o.example = c.example; if (c.i18n) o.i18n = c.i18n; if (c.image && c.image.src) o.image = c.image; else if (c.video && c.video.src) o.video = c.video; return o; });   // extra question phrasings, categorising tags, source footnotes + i18n translations ride along untouched; the card's ONE frame is its image or its video
     const countIds = (node) => { const s = new Set(); (function w(n) { (n.cardIds || []).forEach((i) => s.add(i)); (n.children || []).forEach(w); })(node); return s.size; };
     function ser(node, isTop) {
       const o = { id: node.id, title: node.title };
@@ -56732,6 +56786,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             '<div class="answer"><div class="answer-main"><span class="label">Answer</span>' +
               '<div class="answer-av">' + live("answer", "val") + '<div class="av-row">' + live("answerDate", "ces-date") + '</div>' +
                 '<div class="ces-qtools ces-dttools"><button type="button" class="ces-qtool" id="cesDtAdd" title="Adds a row like the generated ones: a label on the left, the date on the right">+ Add a date row</button></div>' +
+                (o.dateCitesPanel ? '<div class="ces-dtcites" id="cesDtCites" aria-label="The date line\'s citations"></div>' : "") +
               '</div></div></div>' +
             '<span class="label">Background</span>' +
             '<div id="cesMediaSlot"></div>' + mediaPanelHtml +
@@ -57023,7 +57078,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // the working list, like the question pool: blanks are kept while editing (a just-added line must survive
     // the next keystroke elsewhere) and normSources drops them on the way to the store
     let srcItems = srcOn ? normSources(o.getSources()) : [];
-    const srcCommit = () => { if (srcOn) { o.setSources(normSources(srcItems)); afterEdit("sources"); } };
+    const srcCommit = () => { if (srcOn) { o.setSources(normSources(srcItems)); afterEdit("sources"); host.dispatchEvent(new CustomEvent("ces:sources")); } };
     const SRC_PH = "Author, “Title,” Journal 546 (2017): 289–92, https://doi.org/… [Open access]";
     function renderSrcRows(focusIdx) {
       if (!srcOn) return;
@@ -57120,6 +57175,54 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       el.dispatchEvent(new Event("input", { bubbles: true }));
     });
 
+    /* ---- the date line's citations (Dec 2026, on request: "I am unable to see or edit source citations in the dating
+       sections of cards in the card edit page"). The card back cites each row of the date line (dateLineRowCites): derived
+       from the background's markers, or set by hand in `dateCites`. The field itself shows the stored date line, which holds
+       no markers, so this panel lists the rows: each one's label, and an input holding the source numbers it cites. Empty
+       is automatic (the derived numbers are its placeholder); "none" cites nothing; "1, 3" cites sources 1 and 3. It is
+       repainted whenever the date line, the background or the source list changes. */
+    const dtcBox = host.querySelector("#cesDtCites");
+    const dtcRender = () => {
+      if (!dtcBox || !o.getDateCites || !o.setDateCites) return;
+      if (dtcBox.contains(document.activeElement)) return;   // never repaint under the caret
+      const dEl = host.querySelector('[data-field="answerDate"]'), aEl = host.querySelector('[data-field="abstract"]');
+      const html = dEl ? fieldVal(dEl) : o.getField("answerDate");
+      const srcs = srcOn ? normSources(srcItems) : (o.getSources ? o.getSources() : []);
+      const probe = { abstract: aEl ? fieldVal(aEl) : o.getField("abstract"), sources: srcs, dateCites: o.getDateCites() };
+      const ov = probe.dateCites || [];
+      let derived = [];
+      try { derived = dateLineCites(html, probe.abstract, srcs); } catch (e) { derived = []; }
+      if (!derived.length) { dtcBox.innerHTML = ""; dtcBox.hidden = true; return; }
+      dtcBox.hidden = false;
+      dtcBox.innerHTML = '<span class="ces-dtc-head">Citations for the date line</span>' + derived.map((r, i) => {
+        const set = Array.isArray(ov[i]) ? ov[i] : null;
+        const auto = r.nums.length ? r.nums.join(", ") : "none";
+        const bad = set ? set.filter((x) => !(x >= 1 && x <= srcs.length)) : [];
+        const lbl = String(r.label || "").trim() || String(r.value || "").replace(/<[^>]+>/g, "").trim().slice(0, 24) || "Row " + (i + 1);
+        return '<label class="ces-dtc-row"><span class="ces-dtc-k">' + esc(lbl) + '</span>' +
+          '<input class="ces-dtc-in" type="text" inputmode="numeric" data-i="' + i + '" value="' + esc(set ? (set.length ? set.join(", ") : "none") : "") + '" placeholder="auto: ' + esc(auto) + '" aria-label="Sources cited by the row ' + esc(lbl) + '">' +
+          (bad.length ? '<span class="ces-dtc-bad">no source ' + esc(bad.join(", ")) + '</span>' : "") + "</label>";
+      }).join("") + '<span class="ces-dtc-note">Empty = automatic, from the background\'s markers. "none" cites nothing.</span>';
+    };
+    if (dtcBox) {
+      dtcBox.addEventListener("input", (e) => {
+        const inp = e.target.closest && e.target.closest(".ces-dtc-in"); if (!inp) return;
+        const rows = dtcBox.querySelectorAll(".ces-dtc-in"), next = [];
+        rows.forEach((x) => {
+          const t = x.value.trim().toLowerCase();
+          if (!t) next.push(null);
+          else if (/^(none|-|0)$/.test(t)) next.push([]);
+          else { const ns = (t.match(/\d+/g) || []).map(Number).filter((n, k, a) => n > 0 && a.indexOf(n) === k); next.push(ns.length ? ns : null); }
+        });
+        while (next.length && next[next.length - 1] === null) next.pop();
+        o.setDateCites(next.length ? next : null);
+        afterEdit("dateCites");
+      });
+      dtcBox.addEventListener("focusout", () => setTimeout(dtcRender, 0));
+      host.addEventListener("ces:sources", dtcRender);   // the source list changed: the numbers and the warnings follow
+      dtcRender();
+    }
+
     // ---- live-field saves (the card IS the preview — no separate re-render, focus is never lost) ----
     host.querySelectorAll(".ces-field").forEach((el) => el.addEventListener("input", () => {
       const f = el.dataset.field;
@@ -57128,6 +57231,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       syncEmpty(el);
       syncSrc();
       afterEdit(f);
+      if (f === "answerDate" || f === "abstract") dtcRender();
     }));
 
     // ---- collapsible HTML source for the whole card (marker-delimited sections, two-way sync) ----
@@ -57438,7 +57542,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     host.innerHTML =
       '<div class="admin-ed-head"><div class="admin-ed-headinfo"><h2 class="admin-ed-title">' + esc(c.answer || "(untitled)") + '</h2><div class="admin-ed-key">' + esc(id) + (whereTxt ? ' &middot; ' + esc(whereTxt) : "") + '</div></div>' +
       '<div class="admin-ed-actions">' + (studyHold ? '<button class="admin-tostudy" id="adminToStudy" type="button">&#8617; Back to studying</button>' : "") + '<span class="admin-saved" id="adminSaved"></span><button class="admin-preview" id="adminPreview" type="button">Preview</button><button class="admin-revert" id="adminRevert" type="button"' + (cardIsEdited(id) ? "" : " hidden") + '>Revert card</button><button class="admin-delete" id="adminDelete" type="button">Delete card</button></div></div>' +
-      liveCardEditorHTML({ dirAttr: dirAttr, metaHtml: metaRow, imagePanel: isEnLang, videoPanel: isEnLang, sourcesPanel: isEnLang });
+      liveCardEditorHTML({ dirAttr: dirAttr, metaHtml: metaRow, imagePanel: isEnLang, videoPanel: isEnLang, sourcesPanel: isEnLang, dateCitesPanel: isEnLang });
     const editedFx = () => {
       const row = adminFindRow("card", id); if (row) row.classList.toggle("edited", cardIsEdited(id));
       const rev0 = host.querySelector("#adminRevert"); if (rev0) rev0.hidden = !cardIsEdited(id);
@@ -57465,6 +57569,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       },
       getSources: () => c.sources || [],
       setSources: (list) => setCardSourcesEdit(id, list),
+      // the date line's citations panel (English only: the citations are not per language)
+      getDateCites: isEnLang ? () => dateCitesOf(c) : null,
+      setDateCites: isEnLang ? (v) => setCardDateCitesEdit(id, v) : null,
       getImage: () => c.image || null,
       setImage: (f, v) => setCardImageEdit(id, f, v),
       getVideo: () => c.video || null,
