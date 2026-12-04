@@ -3427,6 +3427,44 @@
    "offIn": [
    ]
   },
+  "anna-komnene-alexiad": {
+   "off": [
+    ["Battle_of_Dyrrhachium", "'Dyrrachium', the city on the Adriatic that Robert and Bohemund besiege — the town, not Caesar's battle of 48 BCE"],
+    ["Latins", "'as indeed the Latins assert', 'the Latins' habit' — Anna's word for the Western Europeans, not the ancient people of Latium"],
+    ["Latin", "'there was a Latin, an envoy', 'the Latin cavalry', 'the customary Latin oath' — a Western European (a Frank), not the language"],
+    ["Julius_Caesar", "'the Cæsar Nicephorus Bryennius', 'the Cæsar Melissenus' — the court title, not the Roman dictator"],
+    ["Internet", "'the Internet Medieval Sourcebook' in the front matter — the name of a website"],
+    ["Immortals", "'a few “Immortals” who had only recently grasped spear and sword' — the Byzantine regiment of that name, not the Persian guard"],
+    ["Scythians", "'the Scythians who dwelt by the Danube', 'war with the Patzinaks' — Anna's classicising name for the Patzinaks and other steppe peoples of her day, not the Iron Age Scythians"],
+    ["Persia", "'the campaign he was conducting against the Persians', 'robbing Persia' — Anna's name for the Seljuk Turks and their lands, not the Achaemenid kingdom"],
+    ["Babylon", "'Amerimnes, Prince of Babylon' — Babylon in Egypt (Cairo) and the Fatimid vizier, not the Mesopotamian city"],
+    ["Babylonia", "'to prepare an army to fight the Babylonians' — the Fatimid Egyptians, not the people of Babylonia"],
+    ["Helen_of_Troy", "'this despot's daughter (Helen by name)', 'my daughter Helen' — Robert Guiscard's daughter, not Helen of Troy"],
+    ["Iberia", "'his mother was an Iberian', 'the Iberian nuns' — Caucasian Iberia (Georgia), not the Spanish peninsula"],
+    ["Tripoli", "'he marched to Tripolis', 'anchor off Tripoli' — Tripoli in Syria (Lebanon), not the capital of Libya"],
+    ["Mount_Olympus", "'the mountain-ridges of Olympus', 'between the ridges of Olympus and of the mountains called Malagni' — the Olympus of Asia Minor, on the emperor's march against the Turks, not the mountain in Thessaly"],
+    ["Overseer", "'our Supreme Magistrate and Overseer of dignities' — a Byzantine court office, not a plantation overseer"],
+    ["Cyrene", "'sailed down to Cyprus … he took Cyrene' — Kyrenia on Cyprus, not the city in Libya"],
+    ["Megalopolis", "'it both was, and was called, a great city, namely, Megalopolis' — the Greek name Anna gives Pristhlava on the Ister, not the city in Arcadia"],
+    ["Abydos,_Egypt", "'Tzachas travelled to Abydos' — Abydos on the Hellespont, not the Egyptian site"],
+    ["Battle_of_Heraclea", "'governor of Heraclea in Pontus' — the town, not Pyrrhus's battle of 280 BCE"],
+    ["Paris", "'the fate of Menelaus, when fighting against Paris' — the Trojan prince, not the French city"],
+    ["Dog", "'the Rising of the Dog Star' — the star Sirius, not the animal"],
+    ["Marcus_Antonius_Pallas", "'a second Pallas, if not an Athene' — Pallas Athene, not Claudius's freedman"],
+    ["Set_(deity)", "'a certain mathematician named Seth who boasted much of his knowledge of astrology' — an astrologer of the eleventh century, not the Egyptian god"],
+    ["Iron", "'it got the name of ‘Iron’', 'this ‘Iron Tower’' — the name of a fortress, not the metal"],
+    ["Cell_(biology)", "'the hill of the Cells' near Larissa — a place-name, not the unit of life"],
+    ["Kellia", "'a place called Cellia by the natives' in Asia Minor — not the Egyptian monastic settlement"],
+    ["Dromos", "'the so-called Oxys Dromos' — a road's name, not the entrance passage of a tomb"],
+    ["Elephantine", "'the prison called Elephantine' in Constantinople — not the island on the Nile"],
+    ["Hadrian", "'the Dalassenian Hadrians and Charons' — Byzantine family names, not the Roman emperor"]
+   ],
+   "offIn": [
+    ["Pyrrhus_of_Epirus", [5, 7], "'George Pyrrhus, a famous archer', 'George, called Pyrrhus' — a Byzantine officer; the Epirote king of Book III is right"],
+    ["Hades", [7], "'a place called Hades', where the Scythians camped — a place-name; the 'helmet of Hades' of Book XII is right"],
+    ["Jerusalem", [6], "'On that [Ithaca] a large town was built long ago called Jerusalem' — the ruined town of the prophecy of Robert's death, not the Holy City; the Jerusalem of Books VII, X and XI is right"]
+   ]
+  },
   "jefferson-notes-virginia": {
    "off": [
     ["Commonwealth_of_Nations", "'the Commonwealths of Virginia and Pennsylvania', 'Forfeiture of lands and goods to the Commonwealth' — the Commonwealth of Virginia, not the association of states of 1931"],

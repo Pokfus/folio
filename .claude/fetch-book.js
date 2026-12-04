@@ -31166,6 +31166,110 @@ const BOOKS = {
     titleOf: (n) => "Book " + ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"][n - 1],
     minChars: 1000,
   },
+  "anna-komnene-alexiad": {
+    title: "The Alexiad",
+    subtitle: "The History of the Reign of Her Father, Alexius I, Emperor of the Romans, 1081–1118",
+    author: "Anna Komnene",
+    translator: "Elizabeth A. S. Dawes",
+    edition: "The Alexiad of the Princess Anna Comnena, being the History of the Reign of her Father, Alexius I, Emperor of the Romans, 1081–1118 A.D., translated by Elizabeth A. S. Dawes, Kegan Paul, London, 1928; the text of the In parentheses Publications edition, Byzantine Series, Cambridge, Ontario, 2000",
+    written: "c. 1148 CE",
+    year: 1148,
+    /* ---------- THE LICENCE, AND WHY THIS TEXT ----------
+       Anna Komnene wrote in Greek in the twelfth century. Elizabeth Dawes's translation was published in London
+       in 1928 (Kegan Paul), so it is public domain in the United States (published before 1929); Dawes lived
+       1864–1954 (Wikidata Q18528543), so it is also out of copyright wherever the term is life plus seventy
+       years or less, since 2025. Wikisource tags its copy the same way (PD-US, translator died 1954).
+       THERE ARE TWO TRANSCRIPTIONS AND NO SCAN. No scan of the 1928 printing is open (Internet Archive's copy
+       of the 1967 reprint is a lending-library item, HathiTrust has none), and English Wikisource's `The
+       Alexiad` is not scan-backed: it is a copy of the Sourcebook's text below (it keeps its slips, "Eurpides",
+       "youngman") with notes of its own added. The two transcriptions are:
+       · the In parentheses Publications edition (David and Ross Arthur, Cambridge, Ontario, 2000), a PDF
+         typeset in WordPerfect whose text layer is exact — it keeps the printing's æ, œ, rôle, Gaïta, viâ,
+         "to-day", curled quotation marks and Dawes's footnotes (in braces) — mirrored on Internet Archive as
+         `alexiad_dawes`. It is the BASE text, read by `extractInParen`;
+       · Paul Halsall's transcription in the Internet Medieval Sourcebook (Fordham, 2001), made by OCR, with
+         the printed page numbers. Its foot claims copyright in the electronic form; it is used only as a
+         witness, to correct the base, and nothing of its own (its comments, its added notes, its headings)
+         is taken.
+       The two were aligned word by word over all fifteen Books (208,000 tokens; 1,477 places differ). The
+       Sourcebook loses almost all of them by its OCR ("bad" for "had", "Nima" for Nicaea, "comer" for corner),
+       but the base has three kinds of fault of its own, which are the `fixes` rows
+       (`.claude/book-fixes/anna-komnene-alexiad.json`, each [from, to, why], each found once):
+       · A HYPHEN LOST WHERE THE PRINTING BROKE A COMPOUND AT A LINE END ("hot headed", "mother in-law",
+         "Commander-in Chief"; the PDF itself prints them so). Restored where the Sourcebook prints the
+         compound with a hyphen, unless the Sourcebook's hyphen is its own line-end break ("shrewd-ness") or a
+         dash ("soldiers-seized"), both struck out by hand.
+       · A DASH SET AS A HYPHEN ("actions-the fathers", "God-for it was"), where the Sourcebook has a dash:
+         made an em dash, as the edition sets its other dashes.
+       · ITS OWN MISREADINGS, a few dozen ("on the cast" for east, "relapse into case" for ease, "in his own
+         rain" for ruin, "Andd"), each read against the Sourcebook and the sense; and two words run together
+         ("manor beast", "comeback") or split ("him self").
+       Where the two differ only in punctuation the base is kept (the Sourcebook's OCR drops and invents stops
+       and commas freely).
+       ---------- WHAT IS TAKEN ----------
+       Anna's Preface and her fifteen Books, with Dawes's footnotes and the one passage of Greek (the soldiers'
+       song in Book II, which the edition prints in Greek type). Not taken: Dawes's Introduction (as Morley's
+       and Chamberlain's are not), and the Sourcebook's Book summaries, which are Halsall's. Dawes's footnotes
+       are short glosses ("= Vardar", "Gregory VII"); the printing has no others. */
+    rights:
+      "Public domain in the United States, where Elizabeth Dawes's translation was published in 1928. Anna " +
+      "Komnene wrote the Alexiad in Greek in the twelfth century; Dawes died in 1954, so the translation is also " +
+      "out of copyright in countries where copyright lasts for the author's life plus seventy years or less. The " +
+      "text is the In parentheses Publications edition (Cambridge, Ontario, 2000), checked word by word against " +
+      "Paul Halsall's transcription in the Internet Medieval Sourcebook.",
+    sourceName: "In parentheses Publications",
+    sourceUrl: "https://archive.org/details/alexiad_dawes",
+    url: "https://archive.org/download/alexiad_dawes/alexiad_dawes.pdf",
+    layout: "inparen",
+    keepParas: true,
+    fixes: JSON.parse(fs.readFileSync(path.join(__dirname, "book-fixes", "anna-komnene-alexiad.json"), "utf8")),
+    inparen: {
+      body: 18, head: 27, pageNum: 21,
+      /* the Ismini font's glyphs in the song of Book II (two lines), read off the page: "|A" is the capital
+         alpha with its breathing, the bar standing for the breathing */
+      greek: {
+        "t": "τ", "Ø": "ὸ", "s": "σ", "å": "ά", "b": "β", "a": "α", "o": "ο", "n": "ν", "∂": "ῆ", "q": "ς",
+        "y": "υ", "r": "ρ", "i": "ι", "x": "χ", "e": "ε", "¡": "ῖ", "|": "", "A": "Ἀ", "l": "λ", "™": "έ",
+        "j": "ξ", "®": "ἐ", "ø": "ό", "h": "η", "k": "κ", "Á": "ὶ", "Ó": "ὴ", "d": "δ", "u": "υ", "p": "π",
+        "v": "ω", "›": "ῒ", "‹": "ὕ", "©": "ῶ", "g": "γ", "m": "μ",
+      },
+    },
+    /* THE FRONT MATTER — chapter 0, read off the text: the Preface (Anna, daughter of Alexius and Irene, born in
+       the purple; her husband the Caesar Nicephorus Bryennius, whose history she takes up; her grief), Book I
+       (Alexius under Romanus Diogenes and Michael Ducas, Ursel), Books IV–VI and XII–XIII (Robert Guiscard,
+       Bohemund, Dyrrachium, the treaty at the end of XIII), VIII (Lebunium, 1091), X–XI (the Crusade), V and X
+       (John Italus, Nilus), XV (the Orphanage, the Bogomils, Alexius's death). The reign's years are Dawes's
+       title; the date of writing is Wikipedia's "around 1148". */
+    about: [
+      "The <b>Alexiad</b> is the history of the Byzantine emperor Alexius I Comnenus, who reigned from 1081 to " +
+        "1118, written by his daughter. Anna tells us in her Preface who she is — the daughter of Alexius and the " +
+        "empress Irene, born in the purple room of the palace, schooled in Greek letters, rhetoric, Aristotle and " +
+        "Plato — and why she writes: her husband, the Caesar Nicephorus Bryennius, had begun a history of her " +
+        "father and died with it unfinished, and she means to save her father's deeds from the stream of time.",
+      "She begins with Alexius as a young general under the emperors before him, and follows him through the " +
+        "revolt that put him on the throne in 1081 and the wars of the thirty-seven years that followed: against " +
+        "the Normans of Robert Guiscard and his son Bohemund at Dyrrachium and in the Balkans, against the " +
+        "Scythians of the north, crushed beneath the hill of Lebunium in 1091, and against the Turks in Asia Minor. In the tenth " +
+        "and eleventh books the armies of the First Crusade pass through Constantinople, seen from the " +
+        "palace; the thirteenth ends with Bohemund's submission and the treaty he " +
+        "swore to the emperor.",
+      "Between the campaigns are the plots against the throne, the trials of the philosopher John Italus and " +
+        "of the Bogomil heretics, the emperor's orphanage, and portraits of the family and court — Anna's " +
+        "grandmother Anna Dalassena, who governed while Alexius was at war, and her mother Irene." +
+        " The last book ends with her father's death and her own lament. Anna saw much of what she tells; " +
+        "for the rest she names her sources — simple commentaries, and old soldiers of her father's who had " +
+        "retired to monasteries. She wrote in seclusion, by common account around 1148, some thirty years after " +
+        "his death.",
+      "This is <b>Elizabeth Dawes</b>'s translation of 1928, the first complete one in English, which she made " +
+        "as literal as she could. Her footnotes are short glosses and stand in the notes. The text is the In " +
+        "parentheses Publications edition of 2000, checked word by word against Paul Halsall's transcription in " +
+        "the Internet Medieval Sourcebook.",
+    ],
+    chapterWord: "Book",
+    chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+    titleOf: (n) => "Book " + toRoman(n),
+    minChars: 1000,
+  },
   "kojiki": {
     title: "Kojiki",
     subtitle: "Records of Ancient Matters",
@@ -50412,6 +50516,189 @@ function whistonNum(s) {
 }
 
 /* ============================================================
+   DAWES'S ALEXIAD, OUT OF AN IN PARENTHESES PDF                 (layout: "inparen")
+   ============================================================
+   Dec 2026, adding Anna Komnene's Alexiad in Elizabeth Dawes's translation (London, 1928). The text is the
+   In parentheses Publications edition (Byzantine Series, Cambridge, Ontario, 2000), one PDF typeset in
+   WordPerfect with a real text layer, cached as `en.pdf` and read by poppler's `pdftohtml -xml` (cached as
+   `en.xml`), which gives every line with its position and font. What it settled, each a quiet failure if
+   missed:
+   · THE TEXT LAYER IS MacRoman WEARING WinAnsi. The PDF was made on a Macintosh and its fonts carry no
+     Unicode map, so poppler hands back each byte as the Windows character of that number: Ò Ó for “ ”,
+     Õ for ’, ¾ for æ, Ñ for an em dash, É for an ellipsis. Every body line is taken back to its bytes
+     through windows-1252 and decoded as MacRoman; a character that has no WinAnsi byte is reported.
+   · A LINE IS SEVERAL <text> RUNS WHEN ITS FONT CHANGES (an italic "or" inside a note, the Greek), so runs
+     are grouped by page and top (within 3 px) and joined left to right, a space where the gap is wider than
+     2 px. Rows of the body size (18) at the body's left edge continue a paragraph; a row indented to the
+     paragraph indent opens one. Heads are the size-27 rows ("PREFACE", "BOOK I" … "BOOK XV"), page numbers
+     the size-21 rows, and both go; the title page is before the first head.
+   · A LINE THAT ENDS ON A HYPHEN (eight in the book) is a compound broken at the line end and is joined
+     without a space ("saddle-" + "cloths"), except before "or", where the hyphen is suspended ("good- or
+     ill-will"). The edition does not break plain words at line ends.
+   · A CHAPTER OF A BOOK opens on its numeral ("II. The barbarian Tutach …"); it becomes the paragraph's
+     `<span class="bk-n">2</span>`, checked to run 1, 2, 3 … through every Book. The Preface's four numerals
+     are left as printed, since the Preface opens tab 1 above Book I's head and a second run of bk-n figures
+     in one tab would read as Book I's chapters.
+   · DAWES'S FOOTNOTES are set inline by the edition, in braces at the word they gloss ("the river Bardarius
+     {= Vardar}"); each is lifted to the notes fold at that point, numbered from 1 per tab, its italic kept.
+     The Sourcebook transcription carries the same notes in the same places, in square brackets, which is
+     what shows they are the printing's and not the edition's.
+   · THE ONE GREEK PASSAGE (the soldiers' song of Book II) is set in the Ismini font, whose glyphs are
+     Latin letters; `inparen.greek` maps each glyph to its Greek letter, read off the page, and the two
+     lines are kept as verse. A glyph not in the map throws.
+   Every correction of the WORDS is a `fixes` row (see the entry), applied after the extraction. */
+function extractInParen(xml, BOOK, warn) {
+  const P = BOOK.inparen;
+  const c = { pages: 0, rows: 0, heads: 0, chapters: 0, paras: 0, notes: 0, hyphens: 0, suspended: 0, greek: 0, pageNums: 0, bare: 0 };
+  /* windows-1252 character → byte, then MacRoman */
+  const win = new TextDecoder("windows-1252"), mac = new TextDecoder("macintosh");
+  const toByte = {};
+  for (let b = 0x80; b <= 0xff; b++) toByte[win.decode(Uint8Array.of(b))] = b;
+  const unmac = (s) => {
+    const bytes = [];
+    for (const ch of s) {
+      const cp = ch.codePointAt(0);
+      if (cp < 0x80) bytes.push(cp);
+      else if (ch in toByte) bytes.push(toByte[ch]);
+      else { warn("a character with no WinAnsi byte: " + ch + " (U+" + cp.toString(16) + ")"); bytes.push(0x3f); }
+    }
+    return mac.decode(Uint8Array.from(bytes));
+  };
+  const ent = (s) => s.replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+  const fonts = {};
+  for (const m of xml.matchAll(/<fontspec id="(\d+)" size="(\d+)" family="([^"]+)"/g)) fonts[m[1]] = { size: +m[2], family: m[3] };
+  /* the rows of each page */
+  const rows = [];
+  for (const pm of xml.matchAll(/<page number="(\d+)"[^>]*>([\s\S]*?)<\/page>/g)) {
+    c.pages++;
+    const runs = [];
+    for (const m of pm[2].matchAll(/<text top="(\d+)" left="(\d+)" width="(\d+)" height="(\d+)" font="(\d+)">([\s\S]*?)<\/text>/g)) {
+      const f = fonts[m[5]];
+      if (!f) throw new Error("inparen: a run in an undeclared font " + m[5]);
+      runs.push({ top: +m[1], left: +m[2], width: +m[3], f, html: m[6] });
+    }
+    runs.sort((a, b) => a.top - b.top || a.left - b.left);
+    const lines = [];
+    for (const r of runs) {
+      const L = lines.find((l) => Math.abs(l.top - r.top) <= 3);
+      if (L) L.runs.push(r); else lines.push({ top: r.top, runs: [r] });
+    }
+    for (const L of lines) {
+      L.runs.sort((a, b) => a.left - b.left);
+      let text = "", end = null, greek = false;
+      for (const r of L.runs) {
+        let t;
+        if (/Ismini/.test(r.f.family)) {
+          greek = true;
+          t = [...ent(r.html)].map((ch) => {
+            if (ch === " ") return " ";
+            if (!(ch in P.greek)) throw new Error("inparen: a Greek glyph not in the map: " + ch);
+            return P.greek[ch];
+          }).join("");
+        } else {
+          t = unmac(ent(r.html.replace(/<\/?i>/g, (w) => (w === "<i>" ? "\u0001" : "\u0002"))))
+            .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\u0001/g, "<i>").replace(/\u0002/g, "</i>");
+        }
+        if (end !== null && r.left > end + 2 && !/\s$/.test(text) && !/^\s/.test(t)) text += " ";
+        text += t;
+        end = r.left + r.width;
+      }
+      const size = Math.max(...L.runs.map((r) => r.f.size));
+      rows.push({ page: +pm[1], top: L.top, left: L.runs[0].left, size, text: text.replace(/\s+/g, " ").trim(), greek });
+    }
+  }
+  /* the body's left edge and its paragraph indent: the two commonest lefts of body rows */
+  const lefts = {};
+  for (const r of rows) if (r.size === P.body) lefts[r.left] = (lefts[r.left] || 0) + 1;
+  const [edge, indent] = Object.entries(lefts).sort((a, b) => b[1] - a[1]).slice(0, 2).map((e) => +e[0]).sort((a, b) => a - b);
+  /* the stream of paragraphs, cut at the heads */
+  const tabs = [];
+  let tab = null, para = null;
+  const flush = () => {
+    if (para && tab) tab.paras.push(para);
+    para = null;
+  };
+  for (const r of rows) {
+    if (!r.text) continue;
+    if (r.size === P.head) {
+      flush();
+      if (r.text === "PREFACE") { tab = { n: 1, paras: [{ head: "Preface" }], preface: true }; tabs.push(tab); c.heads++; continue; }
+      const bm = /^BOOK ([IVXL]+)$/.exec(r.text);
+      if (bm && tab) {
+        const n = romanValue(bm[1]);
+        if (n !== (tab.preface ? 1 : tab.n + 1)) throw new Error("inparen: the Book heads run out of order at " + r.text);
+        if (tab.preface) { tab.preface = false; tab.paras.push({ head: "Book I" }); }
+        else { tab = { n, paras: [] }; tabs.push(tab); }
+        c.heads++;
+        continue;
+      }
+      if (!tab) continue;                                   // the title page
+      throw new Error("inparen: a head this reader does not know: " + r.text);
+    }
+    if (!tab) continue;
+    if (r.size === P.pageNum) { if (!/^\d+$/.test(r.text)) warn("a page-number row that is not a number: " + r.text); c.pageNums++; continue; }
+    if (r.size !== P.body) { warn("a row of size " + r.size + " this reader does not know: " + r.text.slice(0, 60)); continue; }
+    c.rows++;
+    if (r.greek) {
+      if (!para || !para.verse) { flush(); para = { verse: true, lines: [] }; }
+      para.lines.push(r.text);
+      c.greek++;
+      continue;
+    }
+    /* the song's quotation marks are body runs on the Greek rows themselves, so they come through with them */
+    if (para && para.verse) flush();
+    if (r.left >= indent - 3 || !para) { flush(); para = { text: r.text }; c.paras++; continue; }
+    if (/-$/.test(para.text) && /[A-Za-z]-$/.test(para.text)) {
+      if (/^or\b/.test(r.text)) { para.text += " " + r.text; c.suspended++; }
+      else { para.text += r.text; c.hyphens++; }
+    } else para.text += " " + r.text;
+  }
+  flush();
+  /* each tab: chapter numerals, notes, paragraphs */
+  const out = tabs.map((t) => {
+    const notes = [], html = [];
+    let last = 0;
+    for (const p of t.paras) {
+      if (p.head) { html.push('<p class="bk-head">' + p.head + "</p>"); continue; }
+      if (p.verse) {
+        html.push("<blockquote><p>" + p.lines.join("<br>") + "</p></blockquote>");
+        continue;
+      }
+      let x = p.text;
+      /* a chapter numeral at the head of a paragraph (the Preface's are left as printed) */
+      /* seven numerals are printed without their stop, or with a comma ("IV As it was", "VI, At sunrise"):
+         taken only where the figure is the next in the run, so that a paragraph opening on "I" stays */
+      const nm = /^([IVXL]+)(\.|,?)\s+(?=[A-Z“‘])/.exec(x);
+      let lead = "";
+      if (nm && romanValue(nm[1]) && (nm[2] === "." || romanValue(nm[1]) === last + 1)) {
+        const n = romanValue(nm[1]);
+        if (nm[2] !== ".") c.bare++;
+        const inPreface = t.n === 1 && !html.some((h) => h === '<p class="bk-head">Book I</p>');
+        if (!inPreface) {
+          if (n !== last + 1) warn("Book " + t.n + ": chapter " + n + " follows chapter " + last);
+          last = n;
+          c.chapters++;
+          lead = '<span class="bk-n">' + n + "</span> ";
+          x = x.slice(nm[0].length);
+        }
+      }
+      /* the braced notes, nested braces never occurring (checked) */
+      x = x.replace(/\s*\{([^{}]*)\}/g, (w, body) => {
+        notes.push(body.replace(/\s+/g, " ").trim());
+        c.notes++;
+        return "@@FN" + notes.length + "@@";
+      });
+      if (/[{}]/.test(x)) warn("Book " + t.n + ": a brace left in the text: " + x.slice(Math.max(0, x.search(/[{}]/) - 40), x.search(/[{}]/) + 40));
+      html.push("<p>" + lead + x + "</p>");
+    }
+    let h = html.join("\n").replace(/@@FN(\d+)@@/g, '<sup class="fn" data-fn="$1"></sup>');
+    return { n: t.n, html: h, notes };
+  });
+  if (out.length !== BOOK.chapters.length) throw new Error("inparen: " + out.length + " Books found; " + BOOK.chapters.length + " expected");
+  return { chapters: out, counts: c };
+}
+
+/* ============================================================
    BREHAUT'S GREGORY OF TOURS, OUT OF ONE SOURCEBOOK PAGE        (layout: "brehaut")
    ============================================================
    Dec 2026, adding Gregory of Tours's History of the Franks in Ernest Brehaut's abridged translation
@@ -54822,6 +55109,29 @@ async function fetchEnglish() {
       " given a capital or a stop, " + c.noteFigs + " stray figure(s) dropped, " + c.noteDropped + " transcriber's note(s) left out), " +
       c.quotes + " quoted block(s), " + c.incipits + " incipit(s) and explicit(s); " + c.dropped + " transcriber's insertion(s) and " +
       c.stray + " stray mark(s) left out, " + c.raw + " raw repair(s)");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
+  /* DAWES'S ALEXIAD — one In parentheses PDF, read by poppler's pdftohtml; see the block above extractInParen. */
+  if (BOOK.layout === "inparen") {
+    const warn = (m) => warnings.push(m);
+    const pdf = path.join(CACHE, "en.pdf"), cx = path.join(CACHE, "en.xml");
+    if (FORCE || !fs.existsSync(pdf)) {
+      fs.mkdirSync(CACHE, { recursive: true });
+      fs.writeFileSync(pdf, Buffer.from(await fetchBuffer(BOOK.url)));
+    }
+    if (FORCE || !fs.existsSync(cx))
+      require("child_process").execFileSync("pdftohtml", ["-xml", "-i", "-q", "-stdout", pdf], { maxBuffer: 1 << 28, stdio: ["ignore", fs.openSync(cx, "w"), "inherit"] });
+    const g = correctGot(extractInParen(fs.readFileSync(cx, "utf8"), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " tabs (the Preface opening Book I), " + c.heads + " heads, " + c.pages + " pages, " + c.paras +
+      " paragraphs, " + c.chapters + " chapter numerals (" + c.bare + " printed without their stop), " + c.notes + " notes, " + c.greek + " line(s) of Greek, " + c.hyphens +
+      " compound(s) joined at a line end and " + c.suspended + " suspended hyphen(s), " + c.pageNums + " page numbers left out");
     g.chapters.forEach((ch) => {
       if (ch.n < FROM || ch.n > TO) return;
       if (ch.html.length < (BOOK.minChars || 200))
