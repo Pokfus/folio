@@ -28,7 +28,10 @@
    numbers are checked (so they continue the list: existing count + 1, + 2 …). Every cite number must name a source.
 
    WHEN A CARD GETS AN OVERVIEW its date line's "Troops" and "Forces" rows are removed (the estimate now lives in
-   the overview's Troops subsection, per side); every other row stays. Goes through card-io like every writer. */
+   the overview's Troops subsection, per side), and so are its "Result" / "Results" rows (2026-12-04, on request:
+   "Any information like Troops and Results are already in that overview section, so those lines can be removed
+   entirely from the dating section" — the outcome is the overview's `ended` and `consequences`); every other row
+   stays. `node .claude/set-overview.js --strip` applies that to every card that already has an overview. Goes through card-io like every writer. */
 "use strict";
 const fs = require("fs");
 const { loadCards, writeCards } = require("./card-io");
@@ -38,7 +41,7 @@ const dry = args.includes("--dry");
 const { cards, tree } = loadCards();
 const byId = new Map(cards.map((c) => [c.id, c]));
 
-const ROW_RX = /<span class="dt-k">(?:Troops|Forces)<\/span><span class="dt-v">[\s\S]*?<\/span>/g;
+const ROW_RX = /<span class="dt-k">(?:Troops|Forces|Results?)<\/span><span class="dt-v">[\s\S]*?<\/span>(?:<span class="dt-v dt-sub">[\s\S]*?<\/span>)*/g;
 function dropTroops(c) {
   const before = String(c.answerDate || "");
   const after = before.replace(ROW_RX, "");
@@ -46,6 +49,12 @@ function dropTroops(c) {
   return after !== before;
 }
 
+if (args[0] === "--strip") {
+  const done = cards.filter((c) => c.overview && dropTroops(c)).map((c) => c.id);
+  if (!dry && done.length) writeCards(cards, tree);
+  console.log("set-overview: stripped the Troops / Forces / Result rows of " + done.length + " card(s)" + (done.length ? ": " + done.join(", ") : ""));
+  process.exit(0);
+}
 if (args[0] === "--none") {
   const c = byId.get(args[1]);
   if (!c) die("no card " + args[1]);
@@ -56,7 +65,7 @@ if (args[0] === "--none") {
 }
 
 const file = args.find((a) => !a.startsWith("--"));
-if (!file) die("usage: <file.json> [--dry] | --none <id>");
+if (!file) die("usage: <file.json> [--dry] | --none <id> | --strip [--dry]");
 const input = JSON.parse(fs.readFileSync(file, "utf8"));
 
 const str = (v) => typeof v === "string" && v.trim() && !/[<>]/.test(v);
