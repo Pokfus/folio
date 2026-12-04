@@ -29,7 +29,7 @@
     },
     "republic-before-caesar": {
       "states": {
-        "roman_republic_pre_caesar": { "label": "Roman Republic before Caesar's conquests", "cliopatria": ["Roman Republic"], "years": [-44], "cards": ["rm-343"], "why": "rm-343: the Republic as it stood in 59 BCE, before the Gallic War, drawn in the window's year 44 BCE; the card's second group is the Republic of 44 BCE minus this (members.groups[].minus)" }
+        "roman_republic_pre_caesar": { "label": "Roman Republic before Caesar's conquests", "cliopatria": ["Roman Republic"], "years": [-44], "rowYears": {"-44":-59}, "cards": ["rm-343"], "why": "rm-343: the Republic as it stood in 59 BCE, before the Gallic War, drawn in the window's year 44 BCE; the card's second group is the Republic of 44 BCE minus this (members.groups[].minus)" }
       }
     },
     "roman-republic": {
