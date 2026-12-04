@@ -30407,6 +30407,88 @@ const BOOKS = {
       "Of the Provinces of Florida", "Of the Plate-River, That Is, the Silver-River",
       "Of the Vast Kingdoms and Spatious Provinces of Perusia", "Of the New Kingdom of Granada"][n - 1],
   },
+  "froissart-chronicles": {
+    title: "The Chronicles of Froissart",
+    subtitle: "Crécy, Poitiers, the Peasants' Revolt and Otterburn",
+    author: "Jean Froissart",
+    translator: "John Bourchier, Lord Berners",
+    edition: "The Chronicles of Froissart, translated by John Bourchier, Lord Berners, edited by G. C. Macaulay (Macmillan, 1895), four narratives in Chronicle and Romance: Froissart, Malory, Holinshed, The Harvard Classics, edited by Charles W. Eliot, P. F. Collier & Son, New York, 1910",
+    written: "c. 1369–1400; translated 1523–1525",
+    year: 1369,
+    /* ---------- THE LICENCE, AND WHAT THE TEXT IS ----------
+       Froissart (born at Valenciennes in 1337, died about 1410) wrote and kept revising the Chronicles from the 1360s
+       to the end of his life; the volume's own introductory note says the first book was written in its earliest form
+       by 1369. Lord Berners's English translation was printed by Pynson in 1523–25; Berners died in 1533. G. C.
+       Macaulay (d. 1915) edited it into one volume for Macmillan's Globe series in 1895, with notes, and the Harvard
+       Classics (New York, 1910) reprinted four of its narratives with those notes. All public domain everywhere. The
+       text is Project Gutenberg 13674 (Distributed Proofreaders, from Million Book Project images), read in its UTF-8
+       plain text on PGLAF's mirror because gutenberg.org answered 503. Wikisource has no transcription of any English
+       Froissart, only links to the scans of Johnes's translation (1805). NOT TAKEN: Eliot's introductory note (the
+       series editor's), the frontispiece, and the volume's Malory and Holinshed. This is a SELECTION — four
+       narratives, 34 of the chapters of a work that runs to several hundred — and the front matter says so. */
+    rights:
+      "Public domain. Jean Froissart wrote his Chronicles in French in the late fourteenth century and died about " +
+      "1410. Lord Berners's English translation was printed in 1523–25; G. C. Macaulay's edition of it was " +
+      "published in 1895 and these four narratives from it in the Harvard Classics in 1910. The text is Project " +
+      "Gutenberg's transcription of the 1910 volume.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/13674",
+    url: "https://gutenberg.pglaf.org/1/3/6/7/13674/13674-0.txt",
+    layout: "froissart",
+    // the four narrative labels, each alone in its block, once, in order; and the head of the next work in the volume
+    sections: ["THE CAMPAIGN OF CRECY", "THE BATTLE OF POITIERS", "WAT TYLER'S REBELLION", "THE BATTLE OF OTTERBURN"],
+    stopAt: "THE HOLY GRAIL FROM THE BOOK OF KING ARTHUR",
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every fact in it about the
+       narratives was read off this text (the fleet at Hampton bound for Gascony and turned to Normandy by Godfrey of
+       Harcourt; Caen; the ford of Blanche-taque; the Genoese crossbowmen at Crécy, the blind king of Bohemia led into
+       the battle with his knights' reins tied to his, the prince left to win his spurs; the cardinal of Périgord's
+       mediation before Poitiers, King John taken and served at supper by the prince, Audley's gift to his squires;
+       John Ball's Sunday sermons, Wat Tyler and Jack Straw, Mile End, Smithfield, the mayor's stroke and John
+       Standish; the Douglas and Percy's pennon at Newcastle, Otterburn, Froissart's witnesses at Orthez and his own
+       stay at Dalkeith, the earl's burial at Melrose). Froissart's life is the volume's introductory note; Berners's
+       and Macaulay's dates are the standard ones. */
+    about: [
+      "<b>The Chronicles of Froissart</b> are the history of the wars of England, France, Scotland, Spain and the " +
+        "Low Countries in the fourteenth century — the first half of what was later called the Hundred Years' War — " +
+        "written by Jean Froissart, a poet and clerk of Valenciennes in Hainault. Froissart served Queen Philippa, " +
+        "the Hainaulter wife of Edward III of England, travelled the courts of Europe, and gathered his story, " +
+        "as he says here, from the knights and squires who had fought and the heralds who had watched. He began " +
+        "the Chronicles young, had the first book written by 1369, and kept enlarging and revising them until " +
+        "his death, about 1410.",
+      "This is not the whole work, which fills several volumes, but four of its most famous narratives. " +
+        "<b>The Campaign of Crécy</b> (1346): Edward III's fleet sails from Hampton for Gascony, is turned toward " +
+        "Normandy by Godfrey of Harcourt, takes Caen, forces the ford of Blanche-taque across the Somme and meets " +
+        "Philip VI at Crécy, where the Genoese crossbowmen break before the English archers, the blind king of " +
+        "Bohemia rides into the battle with his knights' bridles tied to his own, and Edward will not send help " +
+        "to his son, the prince of Wales, so that the boy may win his spurs. <b>The Battle of Poitiers</b> " +
+        "(1356): the cardinal of Périgord rides between the hosts trying to make peace; the prince wins; King John " +
+        "of France is taken, and the prince serves him at supper the same night.",
+      "<b>Wat Tyler's Rebellion</b> (1381): the priest John Ball preaches on Sundays that all men came from Adam " +
+        "and Eve, the commons of Kent and Essex rise under Wat Tyler and Jack Straw, enter London and kill the " +
+        "archbishop of Canterbury, and meet the young Richard II at Mile End and at Smithfield, where the mayor of " +
+        "London strikes Tyler from his horse. Froissart wrote as a courtier, and his account is " +
+        "hostile to the rebels. <b>The Battle of Otterburn</b> (1388): the earl of Douglas wins Sir Henry " +
+        "Percy's pennon before Newcastle, Percy follows him to Otterburn, and the Scots win a night battle in " +
+        "which Douglas is killed and both Percys are taken. Froissart heard of it from English and Scottish " +
+        "witnesses, and had stayed as a young man in the house of the earl's father.",
+      "The translation is the Tudor English of John Bourchier, Lord Berners, printed in " +
+        "1523–25, in the text of G. C. Macaulay's one-volume edition (1895), whose modernised " +
+        "spelling it keeps — <i>Cressy</i>, <i>Genoways</i> for the Genoese, <i>brent</i> for burned, " +
+        "<i>battles</i> for the divisions of an army. The notes are Macaulay's, often setting Berners beside " +
+        "Froissart's French or correcting his figures; the words in round brackets are Macaulay's too. The " +
+        "chapter titles are Berners's. Not included: the introductory note of the Harvard Classics, whose " +
+        "volume of 1910 is the source, and the rest of the Chronicles.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 34 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "The Campaign of Crécy", from: 1, to: 12 },
+      { n: 2, label: "The Battle of Poitiers", from: 13, to: 23 },
+      { n: 3, label: "Wat Tyler's Rebellion", from: 24, to: 27 },
+      { n: 4, label: "The Battle of Otterburn", from: 28, to: 34 },
+    ],
+    minChars: 1200,
+  },
   "breasted-ancient-records": {
     title: "Ancient Records of Egypt",
     subtitle: "Historical Documents from the Earliest Times to the Persian Conquest",
@@ -31217,6 +31299,110 @@ const BOOKS = {
     chapterWord: "Book",
     chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
     titleOf: (n) => "Book " + ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"][n - 1],
+    minChars: 1000,
+  },
+  "anna-komnene-alexiad": {
+    title: "The Alexiad",
+    subtitle: "The History of the Reign of Her Father, Alexius I, Emperor of the Romans, 1081–1118",
+    author: "Anna Komnene",
+    translator: "Elizabeth A. S. Dawes",
+    edition: "The Alexiad of the Princess Anna Comnena, being the History of the Reign of her Father, Alexius I, Emperor of the Romans, 1081–1118 A.D., translated by Elizabeth A. S. Dawes, Kegan Paul, London, 1928; the text of the In parentheses Publications edition, Byzantine Series, Cambridge, Ontario, 2000",
+    written: "c. 1148 CE",
+    year: 1148,
+    /* ---------- THE LICENCE, AND WHY THIS TEXT ----------
+       Anna Komnene wrote in Greek in the twelfth century. Elizabeth Dawes's translation was published in London
+       in 1928 (Kegan Paul), so it is public domain in the United States (published before 1929); Dawes lived
+       1864–1954 (Wikidata Q18528543), so it is also out of copyright wherever the term is life plus seventy
+       years or less, since 2025. Wikisource tags its copy the same way (PD-US, translator died 1954).
+       THERE ARE TWO TRANSCRIPTIONS AND NO SCAN. No scan of the 1928 printing is open (Internet Archive's copy
+       of the 1967 reprint is a lending-library item, HathiTrust has none), and English Wikisource's `The
+       Alexiad` is not scan-backed: it is a copy of the Sourcebook's text below (it keeps its slips, "Eurpides",
+       "youngman") with notes of its own added. The two transcriptions are:
+       · the In parentheses Publications edition (David and Ross Arthur, Cambridge, Ontario, 2000), a PDF
+         typeset in WordPerfect whose text layer is exact — it keeps the printing's æ, œ, rôle, Gaïta, viâ,
+         "to-day", curled quotation marks and Dawes's footnotes (in braces) — mirrored on Internet Archive as
+         `alexiad_dawes`. It is the BASE text, read by `extractInParen`;
+       · Paul Halsall's transcription in the Internet Medieval Sourcebook (Fordham, 2001), made by OCR, with
+         the printed page numbers. Its foot claims copyright in the electronic form; it is used only as a
+         witness, to correct the base, and nothing of its own (its comments, its added notes, its headings)
+         is taken.
+       The two were aligned word by word over all fifteen Books (208,000 tokens; 1,477 places differ). The
+       Sourcebook loses almost all of them by its OCR ("bad" for "had", "Nima" for Nicaea, "comer" for corner),
+       but the base has three kinds of fault of its own, which are the `fixes` rows
+       (`.claude/book-fixes/anna-komnene-alexiad.json`, each [from, to, why], each found once):
+       · A HYPHEN LOST WHERE THE PRINTING BROKE A COMPOUND AT A LINE END ("hot headed", "mother in-law",
+         "Commander-in Chief"; the PDF itself prints them so). Restored where the Sourcebook prints the
+         compound with a hyphen, unless the Sourcebook's hyphen is its own line-end break ("shrewd-ness") or a
+         dash ("soldiers-seized"), both struck out by hand.
+       · A DASH SET AS A HYPHEN ("actions-the fathers", "God-for it was"), where the Sourcebook has a dash:
+         made an em dash, as the edition sets its other dashes.
+       · ITS OWN MISREADINGS, a few dozen ("on the cast" for east, "relapse into case" for ease, "in his own
+         rain" for ruin, "Andd"), each read against the Sourcebook and the sense; and two words run together
+         ("manor beast", "comeback") or split ("him self").
+       Where the two differ only in punctuation the base is kept (the Sourcebook's OCR drops and invents stops
+       and commas freely).
+       ---------- WHAT IS TAKEN ----------
+       Anna's Preface and her fifteen Books, with Dawes's footnotes and the one passage of Greek (the soldiers'
+       song in Book II, which the edition prints in Greek type). Not taken: Dawes's Introduction (as Morley's
+       and Chamberlain's are not), and the Sourcebook's Book summaries, which are Halsall's. Dawes's footnotes
+       are short glosses ("= Vardar", "Gregory VII"); the printing has no others. */
+    rights:
+      "Public domain in the United States, where Elizabeth Dawes's translation was published in 1928. Anna " +
+      "Komnene wrote the Alexiad in Greek in the twelfth century; Dawes died in 1954, so the translation is also " +
+      "out of copyright in countries where copyright lasts for the author's life plus seventy years or less. The " +
+      "text is the In parentheses Publications edition (Cambridge, Ontario, 2000), checked word by word against " +
+      "Paul Halsall's transcription in the Internet Medieval Sourcebook.",
+    sourceName: "In parentheses Publications",
+    sourceUrl: "https://archive.org/details/alexiad_dawes",
+    url: "https://archive.org/download/alexiad_dawes/alexiad_dawes.pdf",
+    layout: "inparen",
+    keepParas: true,
+    fixes: JSON.parse(fs.readFileSync(path.join(__dirname, "book-fixes", "anna-komnene-alexiad.json"), "utf8")),
+    inparen: {
+      body: 18, head: 27, pageNum: 21,
+      /* the Ismini font's glyphs in the song of Book II (two lines), read off the page: "|A" is the capital
+         alpha with its breathing, the bar standing for the breathing */
+      greek: {
+        "t": "τ", "Ø": "ὸ", "s": "σ", "å": "ά", "b": "β", "a": "α", "o": "ο", "n": "ν", "∂": "ῆ", "q": "ς",
+        "y": "υ", "r": "ρ", "i": "ι", "x": "χ", "e": "ε", "¡": "ῖ", "|": "", "A": "Ἀ", "l": "λ", "™": "έ",
+        "j": "ξ", "®": "ἐ", "ø": "ό", "h": "η", "k": "κ", "Á": "ὶ", "Ó": "ὴ", "d": "δ", "u": "υ", "p": "π",
+        "v": "ω", "›": "ῒ", "‹": "ὕ", "©": "ῶ", "g": "γ", "m": "μ",
+      },
+    },
+    /* THE FRONT MATTER — chapter 0, read off the text: the Preface (Anna, daughter of Alexius and Irene, born in
+       the purple; her husband the Caesar Nicephorus Bryennius, whose history she takes up; her grief), Book I
+       (Alexius under Romanus Diogenes and Michael Ducas, Ursel), Books IV–VI and XII–XIII (Robert Guiscard,
+       Bohemund, Dyrrachium, the treaty at the end of XIII), VIII (Lebunium, 1091), X–XI (the Crusade), V and X
+       (John Italus, Nilus), XV (the Orphanage, the Bogomils, Alexius's death). The reign's years are Dawes's
+       title; the date of writing is Wikipedia's "around 1148". */
+    about: [
+      "The <b>Alexiad</b> is the history of the Byzantine emperor Alexius I Comnenus, who reigned from 1081 to " +
+        "1118, written by his daughter. Anna tells us in her Preface who she is — the daughter of Alexius and the " +
+        "empress Irene, born in the purple room of the palace, schooled in Greek letters, rhetoric, Aristotle and " +
+        "Plato — and why she writes: her husband, the Caesar Nicephorus Bryennius, had begun a history of her " +
+        "father and died with it unfinished, and she means to save her father's deeds from the stream of time.",
+      "She begins with Alexius as a young general under the emperors before him, and follows him through the " +
+        "revolt that put him on the throne in 1081 and the wars of the thirty-seven years that followed: against " +
+        "the Normans of Robert Guiscard and his son Bohemund at Dyrrachium and in the Balkans, against the " +
+        "Scythians of the north, crushed beneath the hill of Lebunium in 1091, and against the Turks in Asia Minor. In the tenth " +
+        "and eleventh books the armies of the First Crusade pass through Constantinople, seen from the " +
+        "palace; the thirteenth ends with Bohemund's submission and the treaty he " +
+        "swore to the emperor.",
+      "Between the campaigns are the plots against the throne, the trials of the philosopher John Italus and " +
+        "of the Bogomil heretics, the emperor's orphanage, and portraits of the family and court — Anna's " +
+        "grandmother Anna Dalassena, who governed while Alexius was at war, and her mother Irene." +
+        " The last book ends with her father's death and her own lament. Anna saw much of what she tells; " +
+        "for the rest she names her sources — simple commentaries, and old soldiers of her father's who had " +
+        "retired to monasteries. She wrote in seclusion, by common account around 1148, some thirty years after " +
+        "his death.",
+      "This is <b>Elizabeth Dawes</b>'s translation of 1928, the first complete one in English, which she made " +
+        "as literal as she could. Her footnotes are short glosses and stand in the notes. The text is the In " +
+        "parentheses Publications edition of 2000, checked word by word against Paul Halsall's transcription in " +
+        "the Internet Medieval Sourcebook.",
+    ],
+    chapterWord: "Book",
+    chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+    titleOf: (n) => "Book " + toRoman(n),
     minChars: 1000,
   },
   "kojiki": {
@@ -32553,6 +32739,87 @@ const BOOKS = {
     /* the Preface is about 1,100 characters */
     minChars: 800,
   },
+  "diaz-conquest-new-spain": {
+    title: "The True History of the Conquest of New Spain",
+    author: "Bernal Díaz del Castillo",
+    translator: "John Ingram Lockhart",
+    edition: "The Memoirs of the Conquistador Bernal Diaz del Castillo, Written by Himself, Containing a True and Full Account of the Discovery and Conquest of Mexico and New Spain, translated from the Madrid edition of 1632, 2 vols., J. Hatchard and Son, London, 1844",
+    written: "finished 1568, printed 1632",
+    year: 1568,
+    /* ---------- THE LICENCE, AND WHICH TRANSLATION ----------
+       Díaz finished the book in Guatemala on 26 February 1568 (his own preface, in this text) and died there in 1584;
+       it was first printed at Madrid in 1632, edited by the friar Alonso Remón. Lockhart translated that printing
+       ("from the old edition printed at Madrid in 1632", his preface) and Hatchard published it in London in 1844, so
+       the translation is public domain in the United States on the pre-1929 rule; Lockhart's dates are not on record
+       where they were looked for (Wikisource's author page gives none), so the rights line says only when it was
+       published, which no life term reaches. THE TITLE IS THE WORK'S, not the 1844 printing's: Lockhart calls the
+       book "The Memoirs of the Conquistador", and says in his preface that Díaz "justly gives the title of 'The True
+       History of the Conquest of New Spain'" — the Las Casas row's rule (the work's title, the printing named in
+       `edition`). MAUDSLAY'S translation (Hakluyt Society, 1908–16) is from Díaz's own manuscript in Guatemala, as
+       García printed it in 1904–05, and is the better text; it was not taken because no transcription of it exists
+       anywhere (Wikisource's page is a red link, and the Internet Archive and Digital Library of India hold only
+       uncorrected scans of its five volumes). The text is Project Gutenberg 32474 and 32475 (proofread, the printed
+       errata applied by the transcriber), read on PGLAF's mirror because gutenberg.org answered 503 (4 Dec 2026).
+       Lockhart's preface, the title pages, the contents and the errata are not imported. */
+    rights:
+      "Public domain. Bernal Díaz del Castillo finished this history in Guatemala in 1568 and died there in 1584; it " +
+      "was first printed at Madrid in 1632. John Ingram Lockhart's translation of that printing was published in " +
+      "London in 1844. The text is Project Gutenberg's transcription of the 1844 edition.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/32474",
+    urls: [
+      "https://gutenberg.pglaf.org/3/2/4/7/32474/32474-h/32474-h.htm",
+      "https://gutenberg.pglaf.org/3/2/4/7/32475/32475-h/32475-h.htm",
+    ],
+    charset: "iso-8859-1",
+    layout: "lockhart",
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text. */
+    about: [
+      "<b>The True History of the Conquest of New Spain</b> is the account of the Spanish conquest of Mexico by one " +
+        "of the soldiers who made it. Bernal Díaz del Castillo sailed with Hernando Cortes in 1519 and wrote his " +
+        "history as an old man in Guatemala, <i>from my day-book and memory</i>, finishing it, his preface says, on " +
+        "the 26th of February 1568. He wrote against the official histories, above all Francisco López de Gómara's, " +
+        "which gave the glory to Cortes alone: <i>you have only to read my history and you see it is true</i>.",
+      "It begins with his own departure from Castile in 1514 and the two voyages to the coast of Yucatán that " +
+        "came before Cortes's. Then it follows the expedition of 1519 from Cuba: the landing on the Mexican coast, " +
+        "the founding of Vera Cruz, the march inland, the battles with the Tlascallans and their alliance, and the " +
+        "entry into the city of Mexico, whose temples and towers <i>resembled the fairy castles we read of in Amadis " +
+        "de Gaul</i>, so that <i>many of our men believed what they saw was a mere dream</i>. Motecusuma is seized in " +
+        "his own city; Cortes marches to the coast to defeat Narvaez, sent by the governor of Cuba to arrest him; " +
+        "the city rises, Motecusuma dies, and the Spaniards break out by night with heavy losses. The middle of the " +
+        "book is the building of the brigantines and the siege of Mexico, to the capture of Quauhtemoctzin in 1521. " +
+        "The later chapters follow the settling of the country, the march to Honduras of 1524–26, and Cortes's last " +
+        "years, and end with Díaz's portraits of his fellow soldiers, his claims for the <i>true Conquistadores</i>, " +
+        "his answers to the remarks made about his history, and the signs in the heavens said to have foretold " +
+        "the Spaniards' coming.",
+      "Díaz was born in Medina del Campo in Castile about 1492 and came to the Indies in the following of Pedro Arias " +
+        "de Avila. After the conquest he settled in Guatemala, where he held Indians in encomienda and was a " +
+        "regidor of the city, and he died there in 1584. He writes as one of the men who did the fighting, with " +
+        "Cortes's merits always shared among <i>all of us</i>, and without hiding what was done: the branding of " +
+        "slaves, the killings at Cholulla, which he defends as forestalling a plot, the torture of Quauhtemoctzin " +
+        "for the treasure, his hanging on the march to Honduras. He calls the peoples of Mexico idolaters and their gods devils, and justifies the conquest " +
+        "by the abolition of their human sacrifices; his language is a conquistador's and his time's, and is given " +
+        "here as he wrote it, in Lockhart's English.",
+      "The book was first printed at Madrid in 1632, prepared by the friar Alonso Remón, and the translation here, " +
+        "John Ingram Lockhart's of 1844, is of that printing; Lockhart spells the Mexican names after the " +
+        "Franciscan Torquemada (<i>Motecusuma</i>, <i>Tlascalla</i>, <i>Quauhtemoctzin</i>). Díaz's own manuscript, " +
+        "kept in Guatemala, was printed only in 1904, and differs from the 1632 text in places; the later English " +
+        "translation by A. P. Maudslay is made from it. Section 1 is the Author's Preface and each section after it " +
+        "one of Díaz's chapters, under its own summary, so a tab's number runs one ahead of the chapter's; Lockhart's " +
+        "notes, printed at the end of each volume, are kept under the chapters they belong to. Not included: " +
+        "Lockhart's preface, the title pages, the contents and the errata, which the transcription has applied.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 214 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 137 },
+      { n: 2, label: "Volume II", from: 138, to: 214 },
+    ],
+    /* the Author's Preface is about 2,300 characters */
+    minChars: 800,
+  },
   "jefferson-notes-virginia": {
     title: "Notes on the State of Virginia",
     author: "Thomas Jefferson",
@@ -32955,6 +33222,146 @@ const BOOKS = {
         "ch. VI note 3: the two quotation marks turned the wrong way; the scan (p. 25) closes the one and opens the other"],
     ],
     minChars: 450,   // chapter X, Gandhara, is one paragraph of four legends
+  },
+  "equiano-interesting-narrative": {
+    title: "The Interesting Narrative",
+    // the title page's full title, after the short one every reader knows it by
+    subtitle: "Of the Life of Olaudah Equiano, or Gustavus Vassa, the African. Written by Himself",
+    author: "Olaudah Equiano",
+    /* NO `translator`: written in English. */
+    edition: "The ninth edition, enlarged, printed for and sold by the author, London, 1794",
+    written: "1789",
+    year: 1789,
+    /* ---------- THE LICENCE, and it needs no qualification ----------
+       Equiano published the Narrative himself in London in 1789 and died there in 1797; the ninth edition, the last
+       of his lifetime, is of 1794. There is no copyright in it anywhere. The transcription is Wikisource's, of the
+       scan `The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African.pdf` (Index:
+       Publisher Olaudah Equiano, London, 1794, OCLC 470255901; title page "NINTH EDITION ENLARGED", "Printed for,
+       and sold by the AUTHOR"), and PROOFREAD, not validated: Progress=V, and most pages fetched carry
+       `data-page-quality="3"`, a few 4. So the rights line says "proofread", not "validated".
+       Wikisource's pages and this entry's tabs, in the printing's own order: To the Reader (the 1792 answer to the
+       newspapers, with the letters it prints), the dedication to Parliament of March 1789, chapters I–X, the
+       Miscellaneous Verses (which the printing sets between X and XI), chapters XI–XII. NOT taken: the title page,
+       the testimonials (`/To the Chairmen of the Committees…`, `/Letters and Reviews`), the list of subscribers,
+       the contents, and the plate between VII and VIII (`/Illustration`). The footnotes are Equiano's own. */
+    rights:
+      "Public domain worldwide. Olaudah Equiano published The Interesting Narrative in London in 1789 and died in " +
+      "1797. The text is the proofread Wikisource transcription of the ninth edition of 1794, from a scan.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/The_Interesting_Narrative_of_the_Life_of_Olaudah_Equiano,_or_Gustavus_Vassa,_the_African",
+
+    /* THE FRONT MATTER — chapter 0. The story is read off this text (Essaka, Eboe, the kidnapping, Barbados and
+       Virginia, Pascal, Lagos under Boscawen in IV, Robert King and the forty pounds in VII, the Phipps voyage and
+       the Mosquito Shore, the Sierra Leone commission and the petition to the Queen in XII, the marriage, the
+       answer of 1792 in To the Reader); the dates outside it (the baptism of 1759, the muster roll of 1773, the
+       manumission, the Zong note of 1783, the dismissal of 1787, nine editions 1789–94, the marriage of 7 April 1792,
+       the death of 31 March 1797) are the ones card wh-742 cites to Carey, Hoare, Matiu and Westminster Abbey. */
+    about: [
+      "<b>The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African</b> is the " +
+        "autobiography of a man who was enslaved as a boy, bought his own freedom, and became one of the best-known " +
+        "Black writers and campaigners in eighteenth-century Britain. Equiano published it himself in London in " +
+        "1789, by subscription, as part of the campaign to abolish the British slave trade, and dedicated it to " +
+        "Parliament in the hope of moving its members before they debated the question. It ran to nine editions " +
+        "in his lifetime, the last of them this one of 1794, and he sold it himself on long tours of Britain and Ireland.",
+      "It opens in Africa. Equiano says he was born in 1745 in a vale called Essaka, in a remote province of the " +
+        "kingdom of Benin, and his first chapter describes the life of his people: their justice, marriages, dances, " +
+        "farming, war and religion, which he compares with the customs of the ancient Jews. At eleven he and his " +
+        "sister were kidnapped. Sold on from hand to hand inland, he reached the coast and was carried across the " +
+        "Atlantic in a slave ship, whose horrors the second chapter describes, to Barbados and then to Virginia. " +
+        "There Michael Henry Pascal, a lieutenant of the Royal Navy, bought him and renamed him Gustavus Vassa. " +
+        "With Pascal he served at sea in the Seven Years' War, at the siege of Louisbourg in 1758 and the battle " +
+        "off Lagos in 1759, was taught to write, and was baptised; and at the war's end Pascal, instead of freeing " +
+        "him, sold him to a captain bound for the West Indies.",
+      "On Montserrat he was bought by Robert King, a Quaker merchant, and worked on King's vessels among the islands " +
+        "and to Georgia and Philadelphia, trading on his own account from a start of three pence, until he could pay " +
+        "King the forty pounds sterling he had cost; the manumission, dated 10 July 1766, is printed in chapter VII. " +
+        "As a free man he sailed to the Mediterranean and Turkey, went towards the North Pole with Captain Phipps, " +
+        "and helped Dr Charles Irving set up a plantation on the Mosquito Shore of Central America. Chapter X tells of " +
+        "his conversion to evangelical Christianity, and the Miscellaneous Verses that follow it are his own poem about it.",
+      "The last chapter brings the story up to the time of writing: the expedition that took London's Black poor to " +
+        "Sierra Leone in 1787, for which the Navy appointed him commissary in November 1786 and from which he was " +
+        "dismissed after protesting at abuses by its agent (his petitions to the Treasury and to the Queen are " +
+        "printed), and, in the later editions, his marriage to Susanna Cullen at Soham in Cambridgeshire on 7 April " +
+        "1792. Equiano died in London on 31 March 1797.",
+      "His account of his African childhood has been questioned. A baptismal entry of 9 February 1759 in Westminster " +
+        "calls him a Black born in Carolina, and a muster roll of the Arctic voyage of 1773 gives South Carolina. One " +
+        "scholar has argued that these records may be right, another defends his birth in Africa, and a third judges " +
+        "that neither case has been proved. In 1792 two London newspapers claimed that he was born in the West Indies, " +
+        "and this edition opens with his answer, the address To the Reader, and the two letters it prints.",
+      "The text here is the ninth edition, <i>enlarged</i>, which Equiano printed and sold himself in London in 1794, " +
+        "in its own spelling (<i>Barbadoes</i>, <i>Martinico</i>, <i>shew'd</i>). It is given in the book's own order: " +
+        "the address To the Reader of 1792, the dedication to Parliament of March 1789, and the twelve chapters, with " +
+        "the Miscellaneous Verses where the book sets them, between chapters X and XI; so a section's number is not " +
+        "its chapter's. Each chapter opens on the book's own summary of it, in italics, and the footnotes are " +
+        "Equiano's own. The book's language about race is that of its century. Not included: the title page, the " +
+        "letters of recommendation and the reviews, the list of subscribers, the contents, and the plate after " +
+        "chapter VII.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 15 }, (_, i) => i + 1),
+    page: (n) => "The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African/" +
+      (n === 1 ? "To the Reader"
+       : n === 2 ? "To the Lord Spiritual and Temporal, and the Commons of the Parliament of Great Britain"
+       : n === 13 ? "Miscellaneous Verses"
+       : "Chapter " + (n <= 12 ? n - 2 : n - 3)),
+    /* The book prints its chapters with a numeral over an argument (kept: it is the printed text); titles are
+       transcribed, never composed. The dedication's is its printed head. */
+    titleOf: (n) => n === 1 ? "To the Reader"
+      : n === 2 ? "To the Lords Spiritual and Temporal, and the Commons of the Parliament of Great Britain"
+      : n === 13 ? "Miscellaneous Verses"
+      : "Chapter " + toRoman(n <= 12 ? n - 2 : n - 3),
+    minChars: 1500,
+    /* The printed heads, which the tab already says: To the Reader's; the half-title over chapter I with its
+       numeral; every other chapter's centred "CHAP. II."; the Verses' "MISCELLANEOUS VERSES;" (its "OR," and
+       subtitle are a reFixes row, so the subtitle reads as one line); and the "THE END." under XII. */
+    dropHeads: [/^TO THE READER$/, /^THE LIFE OF GUSTAVUS VASSA\. CHAPTER I$/, /^CHAP\. [IVXL]+\.$/,
+      /^MISCELLANEOUS VERSES;$/],
+    dropTail: [/^THE END\.$/],
+    dropBlankParas: true,
+    /* THE PRINTED PAGE READS X AND THE TRANSCRIPTION READS Y — read off the 1794 scan (Commons, the file above). */
+    fixes: [
+      ["what paper we had taked the article", "what paper we had taken the article",
+        "To the Reader, Tilloch's letter: the scan (p. v) prints “had taken”"],
+      ["weakening he force of the evidence", "weakening the force of the evidence",
+        "To the Reader, Tilloch's letter: the scan (p. vi) prints “the force”"],
+      ["Dr. J. Baker, or May Fair Chapel", "Dr. J. Baker, of May Fair Chapel",
+        "To the Reader, Baker's letter head: the scan (p. vi) prints “of”"],
+    ],
+    reFixes: [
+      /* RIGHT-ALIGNED LINES in Equiano's own two addresses — a place and date, a letter's closing, a signature — arrive
+         as blocks, i.e. blockquotes, which would read as quotations: set as plain lines. The letters he copies into
+         his chapters keep their blocks: there they ARE quotations, of documents. */
+      [/<blockquote>\n<p><i>Edinburgh, June 1792\.<\/i><\/p>\n<\/blockquote>/g, "<p><i>Edinburgh, June 1792.</i></p>",
+       "To the Reader: its right-aligned place and date"],
+      [/<blockquote>\n<p>Alex\. Tilloch\.<\/p>\n<\/blockquote>/g, "<p>Alex. Tilloch.</p>",
+       "To the Reader: Tilloch's right-aligned signature"],
+      [/<blockquote>\n<p>J\. Baker<\/p>\n<\/blockquote>/g, "<p>J. Baker</p>",
+       "To the Reader: Baker's right-aligned signature"],
+      [/<blockquote>\n<p>I am,<br>My Lords and Gentlemen,<br>Your most obedient,<br>And devoted humble servant,<br>Olaudah Equiano,<br>or<br>Gustavus Vassa\.<\/p>\n<\/blockquote>/g, "<p>I am,<br>My Lords and Gentlemen,<br>Your most obedient,<br>And devoted humble servant,<br>Olaudah Equiano,<br>or<br>Gustavus Vassa.</p>",
+       "the dedication: its right-aligned closing and signature"],
+      [/<br><blockquote>\n<p>Dear Sir,<br>Your most humble Servant,<\/p>\n<\/blockquote>/g, "<p>Dear Sir,<br>Your most humble Servant,</p>",
+       "To the Reader: Tilloch's closing, a block after a stray line break"],
+      /* The two letters' centred heads, in one block of three lines and in a block that opens on a bare run. */
+      [/<blockquote>\n<p>LETTER<\/p><p>OF<\/p><p>Alexander Tillock to John Monteith, Esq\. Glasgow\.<\/p>\n<\/blockquote>/g,
+       "<p>Letter of Alexander Tillock to John Monteith, Esq. Glasgow.</p>", "To the Reader: the head of Tilloch's letter"],
+      [/<blockquote>LETTER\nFrom the Rev\. Dr\. J\. Baker, of May Fair Chapel, London, to Mr\. Gustavus Vassa, at David Dale's Esq\. Glasgow\.<\/blockquote>/g,
+       "<p>Letter from the Rev. Dr. J. Baker, of May Fair Chapel, London, to Mr. Gustavus Vassa, at David Dale's Esq. Glasgow.</p>",
+       "To the Reader: the head of Baker's letter"],
+      /* The dedication's own head, which the tab already says, is a plain first paragraph (dropHeads takes a block). */
+      [/^<p>To the Lords Spiritual and Temporal, and the Commons of the Parliament of Great Britain\.<\/p>/g, "",
+       "the dedication: its printed head"],
+      /* The Verses' "OR," over the subtitle: one line. */
+      /* XII: the Navy order's three signatures arrive as a block whose opening tag the transclusion lost, leaving a
+         closing tag with nothing open: set them as one plain line under the address. */
+      [/\nTo Mr\. Gustavus Vassa, Commissary of Provisions, and Stores for the Black Poor to Sierra Leona\nJ\. Hinslow<br> Geo\. Marsh\.<br>W\. Palmer\.\n<\/blockquote>/g,
+       "\n<p>To Mr. Gustavus Vassa, Commissary of Provisions, and Stores for the Black Poor to Sierra Leona</p>\n<p>J. Hinslow<br>Geo. Marsh.<br>W. Palmer.</p>", "XII: the Navy order's signatures, a block with no opening tag"],
+      /* XII: the memorial to the Treasury opens on a centred head (to whom, and from whom) whose block the
+         transclusion never closes; it is closed after the head, as the Navy order's just above is. */
+      [/(?<=<i>a black man, late Commissary to the Black Poor going to<\/i> Africa\.<\/p>)\n(?=<p>HUMBLY SHEWETH,)/g, "\n</blockquote>\n",
+       "XII: the memorial's head, a block left open"],
+      [/^<blockquote>\n<p>OR,<\/p>\n<\/blockquote>\n<p>Reflections on the State/g, "<p>Or, Reflections on the State",
+       "the Verses: the subtitle under the head"],
+    ],
   },
 };
 
@@ -41274,6 +41681,89 @@ function extractLasCasas(text, book, warn) {
       html.push(p);
     }
     return { n: k + 1, html: html.join("\n") };
+  });
+  return { chapters, counts: c };
+}
+/* ---------- FROISSART'S CHRONICLES (Berners, ed. Macaulay) — one narrative out of a plain-text Gutenberg anthology ----------
+   (Dec 2026; `layout: "froissart"`.) Gutenberg 13674 is the Harvard Classics volume 35, *Chronicle and Romance*
+   (P. F. Collier & Son, New York, 1910), whose first part is four narratives of Lord Berners's translation (1523–25)
+   in G. C. Macaulay's text (the Globe edition, Macmillan, 1895), with Macaulay's notes. What it settled, each a
+   quiet failure if missed:
+   · THE FILE IS A WHOLE VOLUME: the Chronicles are cut from the first of the four narrative labels (`sections`,
+     "THE CAMPAIGN OF CRECY") to the head of the next work (`stopAt`, Malory's Holy Grail), each standing once.
+     Eliot's introductory note above it is the series editor's and is not carried.
+   · A BLOCK SET WHOLLY IN CAPITALS is a head. One of the four `sections` labels opens a part and is no chapter
+     (its block must stand once, in order); every other is a chapter head, wrapped over up to five lines, which is
+     joined and given in title case as the tab's title (Macaulay's spellings kept: Cressy, Brent, Scrimmish).
+     The count of heads must be the entry's, and each section's chapters its `parts` range.
+   · AN INDENTED BLOCK is a note: `[N]` opens it, numbered from 1 in each chapter, printed after the paragraph that
+     cites it. A note goes to the chapter whose marker cites it, in the order cited; a marker with no note, or a note
+     nothing cites, is warned about. Every indented block opens on a `[N]`, or it throws.
+   · Underscores are italic, `--` a dash; Macaulay's round brackets (words he supplies from the French) stay. */
+function extractFroissart(text, book, warn) {
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const tc = (s) => require("./book-emend.js").titleCase(s);
+  let t = text.replace(/\r\n?/g, "\n");
+  const c = { paras: 0, notes: 0, marks: 0, italics: 0, dashes: 0, heads: 0 };
+  const blocks = t.split(/\n[^\S\n]*\n/).map((b) => b.split("\n").filter((l) => l.trim())).filter((ls) => ls.length);
+  const once = (s) => {
+    const hits = blocks.map((ls, i) => (ls.length === 1 && ls[0].trim() === s ? i : -1)).filter((i) => i >= 0);
+    if (hits.length !== 1) throw new Error("froissart: the line " + JSON.stringify(s) + " stands alone in " + hits.length + " block(s), not 1");
+    return hits[0];
+  };
+  const secAt = book.sections.map(once);
+  secAt.forEach((i, k) => { if (k && i <= secAt[k - 1]) throw new Error("froissart: the section " + JSON.stringify(book.sections[k]) + " is out of order"); });
+  const stop = once(book.stopAt);
+  if (stop < secAt[secAt.length - 1]) throw new Error("froissart: the stop line stands before the last section");
+  const isHead = (ls) => ls.every((l) => !/^\s/.test(l) && /[A-Z]/.test(l) && !/[a-z]/.test(l));
+  const fmt = (s) => esc(s).replace(/-{2,}/g, () => { c.dashes++; return "—"; }).replace(/ {2,}/g, " ")
+    .replace(/_([^_]+)_/g, (m, x) => { c.italics++; return "<i>" + x + "</i>"; });
+  const chapters = [];
+  let cur = null, sec = 0;
+  for (let i = secAt[0]; i < stop; i++) {
+    const ls = blocks[i];
+    const k = secAt.indexOf(i);
+    if (k >= 0) {
+      sec = k + 1;
+      if (cur && cur.p === sec) throw new Error("froissart: section " + sec + " opens inside a chapter");
+      continue;
+    }
+    if (isHead(ls)) {
+      c.heads++;
+      cur = { n: chapters.length + 1, p: sec, t: tc(ls.map((l) => l.trim()).join(" ")).replace(/\bDu Fay\b/, "du Fay").replace("Blanche-Taque", "Blanche-taque"), paras: [], notes: {} };
+      chapters.push(cur);
+      continue;
+    }
+    if (!cur) throw new Error("froissart: text before the first chapter head: " + ls[0].slice(0, 60));
+    if (/^\s/.test(ls[0])) {
+      const m = /^\[(\d+)\]\s*/.exec(ls[0].trim());
+      if (!m || !ls.every((l) => /^\s/.test(l))) throw new Error("froissart: chapter " + cur.n + ": an indented block that is no note: " + ls[0].trim().slice(0, 60));
+      if (cur.notes[m[1]] !== undefined) warn("chapter " + cur.n + ": note " + m[1] + " printed twice");
+      cur.notes[m[1]] = fmt(ls.map((l) => l.trim()).join(" ").slice(m[0].length));
+      c.notes++;
+      continue;
+    }
+    if (ls.some((l) => /^\s/.test(l))) warn("chapter " + cur.n + ": a paragraph with an indented line: " + ls[0].slice(0, 60));
+    c.paras++;
+    cur.paras.push(fmt(ls.map((l) => l.trim()).join(" ")));
+  }
+  for (const ch of chapters) {
+    const seen = [], map = {};
+    const html = ch.paras.map((p) => "<p>" + p.replace(/\[(\d+)\]/g, (w, k) => {
+      c.marks++;
+      if (ch.notes[k] === undefined) { warn("chapter " + ch.n + " cites a note " + k + " that is not printed"); return ""; }
+      if (!map[k]) { seen.push(ch.notes[k]); map[k] = seen.length; }
+      return '<sup class="fn" data-fn="' + map[k] + '"></sup>';
+    }) + "</p>");
+    for (const k of Object.keys(ch.notes)) if (!map[k]) warn("chapter " + ch.n + ": note " + k + " is cited nowhere");
+    html.forEach((p) => { if (/_/.test(p)) warn("chapter " + ch.n + ": a paragraph left with an underscore: " + p.slice(0, 90)); });
+    ch.html = html.join("\n");
+    ch.notes = seen;
+  }
+  (book.parts || []).forEach((P) => {
+    const got = chapters.filter((ch) => ch.p === P.n).map((ch) => ch.n);
+    if (!got.length || got[0] !== P.from || got[got.length - 1] !== P.to)
+      warn("section " + P.n + " holds chapters " + (got[0] || "-") + "–" + (got[got.length - 1] || "-") + ", the entry says " + P.from + "–" + P.to);
   });
   return { chapters, counts: c };
 }
@@ -49855,6 +50345,147 @@ function extractLincoln(h, BOOK, warn) {
 }
 
 /* ============================================================
+   LOCKHART'S BERNAL DÍAZ, TWO GUTENBERG HTML FILES                  (layout: "lockhart")
+   ============================================================
+   Dec 2026, adding The True History of the Conquest of New Spain. Wikisource has no transcription of any
+   English translation of it (Maudslay's Hakluyt translation of 1908–16 is a red link and exists only as
+   uncorrected scans), so the text is John Ingram Lockhart's of 1844 in Project Gutenberg's ebooks 32474 and
+   32475, one ISO-8859-1 HTML file per printed volume (`urls`, cached as `en-vol<N>.html`), read on PGLAF's
+   mirror because gutenberg.org answered 503. `pgchapters` cannot read them (no `<hr class="chap">`, every note
+   at the END of its volume), so this reader does. What it settled, each a quiet failure if missed:
+   · SECTION 1 IS THE AUTHOR'S PREFACE (its `<h2>` up to the volume's CONTENTS); sections 2–214 are the chapters
+     I–CCXIII, cut at their `<h2>` "CHAPTER N." up to the next head or the volume's NOTES head, the numerals
+     checked as ONE run over both files (Volume II opens on CXXXVII). Lockhart's own preface, the title pages,
+     the contents and the errata lists (the transcriber applied them) are not taken.
+   · A CHAPTER'S SUMMARY IS ITS TITLE. It is the first block after the head — a `blockquot` div holding one italic
+     paragraph, or once (XLI) the italic paragraph bare — and becomes the tab title "N. summary", as Grant's
+     chapters are titled; it is taken out of the body, unless it carries a note marker: then it also
+     stays as a `bk-head` line holding the marker (CIII and CCII). A chapter with no such block is reported.
+   · THE NOTES ARE ALL AT THE END OF EACH VOLUME, `<div class="footnote">`, keyed by the SECOND number of their
+     anchor (`Footnote_17_18`): the first is the printed label and repeats (two notes print "17"). Each tab gets
+     the notes its markers cite, renumbered from 1; a marker with no note, or a note nothing cites, is reported.
+     A note's back-reference "(p. N.)" (to the printed page) is taken off; a note of several paragraphs is joined
+     with `<br><br>`, and verse inside a note keeps its lines with `<br>`.
+   · VERSE IN THE TEXT (`<div class="poem">`, one `stanza`, lines as `<span class="i0">`) becomes a quotation of
+     one paragraph, its lines kept with `<br>`. Page marks go with nothing in their place: several fall INSIDE a
+     word ("oc[Pg 110]currence"), measured, and none between two words without a space.
+   Named entities are written as characters; an unknown one is reported. */
+function extractLockhart(vols, BOOK, warn) {
+  const c = { chapters: 0, notes: 0, marks: 0, pages: 0, verses: 0, noteVerses: 0, noteParas: 0, headNotes: 0 };
+  const LAT = { ntilde: "ñ", Ntilde: "Ñ", oelig: "œ", aelig: "æ", eacute: "é", euml: "ë", iuml: "ï", oacute: "ó",
+    iacute: "í", aacute: "á", Iacute: "Í", uacute: "ú", Eacute: "É", agrave: "à", egrave: "è" };
+  const ents = (x) => x.replace(/&#(\d+);/g, (w, d) => String.fromCharCode(+d)).replace(/&([a-zA-Z]+);/g, (m, e) => {
+    if (e === "amp" || e === "lt" || e === "gt" || e === "quot") return m;
+    if (PG_ENTITIES[e] !== undefined) return PG_ENTITIES[e];
+    if (LAT[e] !== undefined) return LAT[e];
+    warn("an entity the edition uses and this reader does not know: " + m);
+    return m;
+  });
+  const verse = (blk) => {
+    const lines = [...blk.matchAll(/<span class="i\d+">([\s\S]*?)<\/span>/g)].map((m) => pgFlat(m[1].replace(/<br\s*\/?>/g, " ")));
+    if (!lines.length) warn("a verse block with no lines: " + pgFlat(blk).slice(0, 60));
+    return lines.join("<br>");
+  };
+  const segs = [];
+  const notes = [];   // per volume: serial → text
+  vols.forEach((raw, v) => {
+    const s0 = raw.indexOf("*** START OF"), e0 = raw.indexOf("*** END OF");
+    if (s0 < 0 || e0 < 0) throw new Error("lockhart: volume " + (v + 1) + " lacks Gutenberg's START and END lines");
+    let h = ents(raw.slice(s0, e0));
+    const nAt = h.search(/<h2><a name="NOTES"[^>]*>(?:<\/a>)?\s*NOTES TO THE (?:FIRST|SECOND) VOLUME/);
+    if (nAt < 0) throw new Error("lockhart: volume " + (v + 1) + "'s NOTES head is missing");
+    /* the notes */
+    const vn = {};
+    pgTakeDivs(h.slice(nAt), "footnote", (blk) => {
+      const k = /id="Footnote_\d+_(\d+)"/.exec(blk);
+      let t = blk.replace(/^<div[^>]*>/, "").replace(/<\/div>\s*$/, "");
+      t = t.replace(/<a name="Footnote_[^"]*" id="Footnote_[^"]*"><\/a>\s*<a href="#FNanchor_[^"]*">\s*<span class="label">[^<]*<\/span>\s*<\/a>\s*/, "");
+      t = t.replace(/<span class='pagenum'>[\s\S]*?<\/span>/g, "");
+      /* the back-reference to the printed page closes the note — once (note 14) inside its last verse line, with a stray ">" */
+      t = t.replace(/\s*\(p\.\s*<a href="#Page_\w+">\w+<\/a>\.\)>?(?=(?:\s*<\/(?:p|span|div)>)*\s*$)/, "");
+      t = pgTakeDivs(t, "poem", (p) => { c.noteVerses++; return "<p>" + verse(p) + "</p>"; });
+      const paras = [...t.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map((m) => pgFlat(m[1].replace(/<\/?a\b[^>]*>/g, ""))).filter(Boolean);
+      const rest = pgFlat(t.replace(/<p\b[^>]*>[\s\S]*?<\/p>/g, ""));
+      if (rest) warn("volume " + (v + 1) + ": a note has text outside its paragraphs: " + rest.slice(0, 60));
+      if (!k) { warn("volume " + (v + 1) + ": a note without its anchor: " + paras.join(" ").slice(0, 60)); return ""; }
+      if (!paras.length) warn("volume " + (v + 1) + ": note " + k[1] + " came back empty");
+      if (paras.length > 1) c.noteParas++;
+      if (/\(p\.\s*\d+\.\)/.test(paras.join(" "))) warn("volume " + (v + 1) + ": note " + k[1] + " keeps a page reference");
+      c.notes++;
+      vn[k[1]] = paras.join("<br><br>");
+      return "";
+    });
+    notes.push(vn);
+    const body = h.slice(0, nAt);
+    if (v === 0) {
+      const a = body.indexOf("<h2>AUTHOR'S PREFACE.</h2>"), b = body.indexOf("<h2>CONTENTS</h2>");
+      if (a < 0 || b < a) throw new Error("lockhart: the Author's Preface is not where it was");
+      segs.push({ n: 1, v, t: "The Author's Preface", seg: body.slice(a + "<h2>AUTHOR'S PREFACE.</h2>".length, b) });
+    }
+    const heads = [...body.matchAll(/<h2><a name="CHAPTER_[IVXLC]+" id="CHAPTER_[IVXLC]+"><\/a>CHAPTER ([IVXLC]+)\.<\/h2>/g)];
+    heads.forEach((m, i) => {
+      const end = i + 1 < heads.length ? heads[i + 1].index : body.length;
+      segs.push({ roman: m[1], v, seg: body.slice(m.index + m[0].length, end) });
+    });
+  });
+  segs.filter((d) => d.roman).forEach((d, i) => {
+    if (d.roman !== toRoman(i + 1)) warn("chapter " + (i + 1) + " is headed " + d.roman + " in the edition");
+    d.n = i + 2;
+  });
+  c.chapters = segs.length - 1;
+  const used = notes.map(() => ({}));
+  const out = segs.map((d) => {
+    let s = d.seg;
+    if (d.roman) {
+      /* the summary: the first block after the head */
+      const m = /^\s*(?:<div class="blockquot">\s*<p>([\s\S]*?)<\/p>\s*<\/div>|<p><i>([\s\S]*?)<\/i><\/p>)/.exec(s);
+      if (!m) { warn("chapter " + d.roman + " has no summary under its head"); d.t = d.roman + "."; }
+      else {
+        const sum = m[1] !== undefined ? m[1] : m[2];
+        const fn = /<a href="#Footnote_/.test(sum);
+        d.t = d.roman + ". " + pgFlat(sum.replace(/<a name="FNanchor_[^"]*"[^>]*><\/a><a href="#Footnote_[^"]*" class="fnanchor">[^<]*<\/a>/g, ""))
+          .replace(/<\/?i>/g, "").replace(/<br>/g, " ").replace(/&amp;/g, "&");
+        /* a summary that carries a note (CCII) stays in the body as a head line with its marker, as the Kojiki's */
+        s = (fn ? "<p>@@LKH" + sum.replace(/<\/?i>/g, "") + "</p>" : "") + s.slice(m[0].length);
+        if (fn) c.headNotes++;
+      }
+    }
+    if (/class="blockquot"/.test(s)) warn("section " + d.n + ": a quotation block other than the summary");
+    s = s.replace(/<a name="FNanchor_[^"]*" id="FNanchor_[^"]*"><\/a><a href="#Footnote_\d+_(\d+)" class="fnanchor">[^<]*<\/a>/g,
+      (w, k) => { c.marks++; return '<sup class="fn" data-fn="' + k + '"></sup>'; });
+    if (/fnanchor/.test(s)) warn("section " + d.n + ": a note marker was not recognised");
+    c.pages += (s.match(/<span class='pagenum'>/g) || []).length;
+    s = s.replace(/<span class='pagenum'>[\s\S]*?<\/span>/g, "");
+    s = pgTakeDivs(s, "poem", (p) => { c.verses++; return "<blockquote><p>" + verse(p) + "</p></blockquote>"; });
+    s = s.replace(/<hr\b[^>]*>/g, "").replace(/<\/?a\b[^>]*>/g, "");
+    if (/<(?:div|table|img|h\d|pre)\b/.test(s)) warn("section " + d.n + ": a block this reader does not know: " + (s.match(/<(?:div|table|img|h\d|pre)\b[^>]*>/) || [""])[0]);
+    s = stripTags(s);
+    s = s.replace(/[ \t\n\r]+/g, " ").replace(/\s*<br>\s*/g, "<br>");
+    s = s.replace(/<p>\s*/g, "<p>").replace(/\s*<\/p>/g, "</p>").replace(/<p><\/p>/g, "");
+    s = s.replace(/\s*(<\/?(?:p|blockquote)\b[^>]*>)\s*/g, "$1");
+    s = s.replace(/(<\/p>|<\/blockquote>)(?=<)/g, "$1\n").replace(/(<blockquote>)(?=<p)/g, "$1\n").trim();
+    s = s.replace(/<p>@@LKH/g, '<p class="bk-head">');
+    if (/@@/.test(s)) warn("section " + d.n + ": a placeholder was left in the text");
+    const loose = s.replace(/<p\b[^>]*>[\s\S]*?<\/p>|<\/?blockquote>/g, "").trim();
+    if (loose) warn("section " + d.n + ": text outside every paragraph: " + loose.slice(0, 80));
+    const seen = [], map = {};
+    s = s.replace(/<sup class="fn" data-fn="(\d+)"><\/sup>/g, (w, k) => {
+      if (!map[k]) {
+        if (notes[d.v][k] === undefined) { warn("section " + d.n + " cites a note " + k + " that is not printed"); return ""; }
+        seen.push(notes[d.v][k]); map[k] = seen.length; used[d.v][k] = 1;
+      }
+      return '<sup class="fn" data-fn="' + map[k] + '"></sup>';
+    });
+    return { n: d.n, t: d.t, html: s, notes: seen };
+  });
+  notes.forEach((vn, v) => {
+    const orphan = Object.keys(vn).filter((k) => !used[v][k]);
+    if (orphan.length) warn("volume " + (v + 1) + ": note(s) " + orphan.join(", ") + " printed but never cited");
+  });
+  return { chapters: out.sort((a, b) => a.n - b.n), counts: c };
+}
+
+/* ============================================================
    WHISTON'S JOSEPHUS, ONE GUTENBERG HTML FILE PER WORK              (layout: "whiston")
    ============================================================
    Dec 2026, adding The Jewish War (Gutenberg 2850) and the Antiquities of the Jews (Gutenberg 2848), both
@@ -50017,6 +50648,189 @@ function whistonNum(s) {
     n += nx && nx > v ? -v : v;
   }
   return n;
+}
+
+/* ============================================================
+   DAWES'S ALEXIAD, OUT OF AN IN PARENTHESES PDF                 (layout: "inparen")
+   ============================================================
+   Dec 2026, adding Anna Komnene's Alexiad in Elizabeth Dawes's translation (London, 1928). The text is the
+   In parentheses Publications edition (Byzantine Series, Cambridge, Ontario, 2000), one PDF typeset in
+   WordPerfect with a real text layer, cached as `en.pdf` and read by poppler's `pdftohtml -xml` (cached as
+   `en.xml`), which gives every line with its position and font. What it settled, each a quiet failure if
+   missed:
+   · THE TEXT LAYER IS MacRoman WEARING WinAnsi. The PDF was made on a Macintosh and its fonts carry no
+     Unicode map, so poppler hands back each byte as the Windows character of that number: Ò Ó for “ ”,
+     Õ for ’, ¾ for æ, Ñ for an em dash, É for an ellipsis. Every body line is taken back to its bytes
+     through windows-1252 and decoded as MacRoman; a character that has no WinAnsi byte is reported.
+   · A LINE IS SEVERAL <text> RUNS WHEN ITS FONT CHANGES (an italic "or" inside a note, the Greek), so runs
+     are grouped by page and top (within 3 px) and joined left to right, a space where the gap is wider than
+     2 px. Rows of the body size (18) at the body's left edge continue a paragraph; a row indented to the
+     paragraph indent opens one. Heads are the size-27 rows ("PREFACE", "BOOK I" … "BOOK XV"), page numbers
+     the size-21 rows, and both go; the title page is before the first head.
+   · A LINE THAT ENDS ON A HYPHEN (eight in the book) is a compound broken at the line end and is joined
+     without a space ("saddle-" + "cloths"), except before "or", where the hyphen is suspended ("good- or
+     ill-will"). The edition does not break plain words at line ends.
+   · A CHAPTER OF A BOOK opens on its numeral ("II. The barbarian Tutach …"); it becomes the paragraph's
+     `<span class="bk-n">2</span>`, checked to run 1, 2, 3 … through every Book. The Preface's four numerals
+     are left as printed, since the Preface opens tab 1 above Book I's head and a second run of bk-n figures
+     in one tab would read as Book I's chapters.
+   · DAWES'S FOOTNOTES are set inline by the edition, in braces at the word they gloss ("the river Bardarius
+     {= Vardar}"); each is lifted to the notes fold at that point, numbered from 1 per tab, its italic kept.
+     The Sourcebook transcription carries the same notes in the same places, in square brackets, which is
+     what shows they are the printing's and not the edition's.
+   · THE ONE GREEK PASSAGE (the soldiers' song of Book II) is set in the Ismini font, whose glyphs are
+     Latin letters; `inparen.greek` maps each glyph to its Greek letter, read off the page, and the two
+     lines are kept as verse. A glyph not in the map throws.
+   Every correction of the WORDS is a `fixes` row (see the entry), applied after the extraction. */
+function extractInParen(xml, BOOK, warn) {
+  const P = BOOK.inparen;
+  const c = { pages: 0, rows: 0, heads: 0, chapters: 0, paras: 0, notes: 0, hyphens: 0, suspended: 0, greek: 0, pageNums: 0, bare: 0 };
+  /* windows-1252 character → byte, then MacRoman */
+  const win = new TextDecoder("windows-1252"), mac = new TextDecoder("macintosh");
+  const toByte = {};
+  for (let b = 0x80; b <= 0xff; b++) toByte[win.decode(Uint8Array.of(b))] = b;
+  const unmac = (s) => {
+    const bytes = [];
+    for (const ch of s) {
+      const cp = ch.codePointAt(0);
+      if (cp < 0x80) bytes.push(cp);
+      else if (ch in toByte) bytes.push(toByte[ch]);
+      else { warn("a character with no WinAnsi byte: " + ch + " (U+" + cp.toString(16) + ")"); bytes.push(0x3f); }
+    }
+    return mac.decode(Uint8Array.from(bytes));
+  };
+  const ent = (s) => s.replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+  const fonts = {};
+  for (const m of xml.matchAll(/<fontspec id="(\d+)" size="(\d+)" family="([^"]+)"/g)) fonts[m[1]] = { size: +m[2], family: m[3] };
+  /* the rows of each page */
+  const rows = [];
+  for (const pm of xml.matchAll(/<page number="(\d+)"[^>]*>([\s\S]*?)<\/page>/g)) {
+    c.pages++;
+    const runs = [];
+    for (const m of pm[2].matchAll(/<text top="(\d+)" left="(\d+)" width="(\d+)" height="(\d+)" font="(\d+)">([\s\S]*?)<\/text>/g)) {
+      const f = fonts[m[5]];
+      if (!f) throw new Error("inparen: a run in an undeclared font " + m[5]);
+      runs.push({ top: +m[1], left: +m[2], width: +m[3], f, html: m[6] });
+    }
+    runs.sort((a, b) => a.top - b.top || a.left - b.left);
+    const lines = [];
+    for (const r of runs) {
+      const L = lines.find((l) => Math.abs(l.top - r.top) <= 3);
+      if (L) L.runs.push(r); else lines.push({ top: r.top, runs: [r] });
+    }
+    for (const L of lines) {
+      L.runs.sort((a, b) => a.left - b.left);
+      let text = "", end = null, greek = false;
+      for (const r of L.runs) {
+        let t;
+        if (/Ismini/.test(r.f.family)) {
+          greek = true;
+          t = [...ent(r.html)].map((ch) => {
+            if (ch === " ") return " ";
+            if (!(ch in P.greek)) throw new Error("inparen: a Greek glyph not in the map: " + ch);
+            return P.greek[ch];
+          }).join("");
+        } else {
+          t = unmac(ent(r.html.replace(/<\/?i>/g, (w) => (w === "<i>" ? "\u0001" : "\u0002"))))
+            .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\u0001/g, "<i>").replace(/\u0002/g, "</i>");
+        }
+        if (end !== null && r.left > end + 2 && !/\s$/.test(text) && !/^\s/.test(t)) text += " ";
+        text += t;
+        end = r.left + r.width;
+      }
+      const size = Math.max(...L.runs.map((r) => r.f.size));
+      rows.push({ page: +pm[1], top: L.top, left: L.runs[0].left, size, text: text.replace(/\s+/g, " ").trim(), greek });
+    }
+  }
+  /* the body's left edge and its paragraph indent: the two commonest lefts of body rows */
+  const lefts = {};
+  for (const r of rows) if (r.size === P.body) lefts[r.left] = (lefts[r.left] || 0) + 1;
+  const [edge, indent] = Object.entries(lefts).sort((a, b) => b[1] - a[1]).slice(0, 2).map((e) => +e[0]).sort((a, b) => a - b);
+  /* the stream of paragraphs, cut at the heads */
+  const tabs = [];
+  let tab = null, para = null;
+  const flush = () => {
+    if (para && tab) tab.paras.push(para);
+    para = null;
+  };
+  for (const r of rows) {
+    if (!r.text) continue;
+    if (r.size === P.head) {
+      flush();
+      if (r.text === "PREFACE") { tab = { n: 1, paras: [{ head: "Preface" }], preface: true }; tabs.push(tab); c.heads++; continue; }
+      const bm = /^BOOK ([IVXL]+)$/.exec(r.text);
+      if (bm && tab) {
+        const n = romanValue(bm[1]);
+        if (n !== (tab.preface ? 1 : tab.n + 1)) throw new Error("inparen: the Book heads run out of order at " + r.text);
+        if (tab.preface) { tab.preface = false; tab.paras.push({ head: "Book I" }); }
+        else { tab = { n, paras: [] }; tabs.push(tab); }
+        c.heads++;
+        continue;
+      }
+      if (!tab) continue;                                   // the title page
+      throw new Error("inparen: a head this reader does not know: " + r.text);
+    }
+    if (!tab) continue;
+    if (r.size === P.pageNum) { if (!/^\d+$/.test(r.text)) warn("a page-number row that is not a number: " + r.text); c.pageNums++; continue; }
+    if (r.size !== P.body) { warn("a row of size " + r.size + " this reader does not know: " + r.text.slice(0, 60)); continue; }
+    c.rows++;
+    if (r.greek) {
+      if (!para || !para.verse) { flush(); para = { verse: true, lines: [] }; }
+      para.lines.push(r.text);
+      c.greek++;
+      continue;
+    }
+    /* the song's quotation marks are body runs on the Greek rows themselves, so they come through with them */
+    if (para && para.verse) flush();
+    if (r.left >= indent - 3 || !para) { flush(); para = { text: r.text }; c.paras++; continue; }
+    if (/-$/.test(para.text) && /[A-Za-z]-$/.test(para.text)) {
+      if (/^or\b/.test(r.text)) { para.text += " " + r.text; c.suspended++; }
+      else { para.text += r.text; c.hyphens++; }
+    } else para.text += " " + r.text;
+  }
+  flush();
+  /* each tab: chapter numerals, notes, paragraphs */
+  const out = tabs.map((t) => {
+    const notes = [], html = [];
+    let last = 0;
+    for (const p of t.paras) {
+      if (p.head) { html.push('<p class="bk-head">' + p.head + "</p>"); continue; }
+      if (p.verse) {
+        html.push("<blockquote><p>" + p.lines.join("<br>") + "</p></blockquote>");
+        continue;
+      }
+      let x = p.text;
+      /* a chapter numeral at the head of a paragraph (the Preface's are left as printed) */
+      /* seven numerals are printed without their stop, or with a comma ("IV As it was", "VI, At sunrise"):
+         taken only where the figure is the next in the run, so that a paragraph opening on "I" stays */
+      const nm = /^([IVXL]+)(\.|,?)\s+(?=[A-Z“‘])/.exec(x);
+      let lead = "";
+      if (nm && romanValue(nm[1]) && (nm[2] === "." || romanValue(nm[1]) === last + 1)) {
+        const n = romanValue(nm[1]);
+        if (nm[2] !== ".") c.bare++;
+        const inPreface = t.n === 1 && !html.some((h) => h === '<p class="bk-head">Book I</p>');
+        if (!inPreface) {
+          if (n !== last + 1) warn("Book " + t.n + ": chapter " + n + " follows chapter " + last);
+          last = n;
+          c.chapters++;
+          lead = '<span class="bk-n">' + n + "</span> ";
+          x = x.slice(nm[0].length);
+        }
+      }
+      /* the braced notes, nested braces never occurring (checked) */
+      x = x.replace(/\s*\{([^{}]*)\}/g, (w, body) => {
+        notes.push(body.replace(/\s+/g, " ").trim());
+        c.notes++;
+        return "@@FN" + notes.length + "@@";
+      });
+      if (/[{}]/.test(x)) warn("Book " + t.n + ": a brace left in the text: " + x.slice(Math.max(0, x.search(/[{}]/) - 40), x.search(/[{}]/) + 40));
+      html.push("<p>" + lead + x + "</p>");
+    }
+    let h = html.join("\n").replace(/@@FN(\d+)@@/g, '<sup class="fn" data-fn="$1"></sup>');
+    return { n: t.n, html: h, notes };
+  });
+  if (out.length !== BOOK.chapters.length) throw new Error("inparen: " + out.length + " Books found; " + BOOK.chapters.length + " expected");
+  return { chapters: out, counts: c };
 }
 
 /* ============================================================
@@ -54438,6 +55252,57 @@ async function fetchEnglish() {
     });
     return writeEnglish(chapters, warnings);
   }
+  /* DAWES'S ALEXIAD — one In parentheses PDF, read by poppler's pdftohtml; see the block above extractInParen. */
+  if (BOOK.layout === "inparen") {
+    const warn = (m) => warnings.push(m);
+    const pdf = path.join(CACHE, "en.pdf"), cx = path.join(CACHE, "en.xml");
+    if (FORCE || !fs.existsSync(pdf)) {
+      fs.mkdirSync(CACHE, { recursive: true });
+      fs.writeFileSync(pdf, Buffer.from(await fetchBuffer(BOOK.url)));
+    }
+    if (FORCE || !fs.existsSync(cx))
+      require("child_process").execFileSync("pdftohtml", ["-xml", "-i", "-q", "-stdout", pdf], { maxBuffer: 1 << 28, stdio: ["ignore", fs.openSync(cx, "w"), "inherit"] });
+    const g = correctGot(extractInParen(fs.readFileSync(cx, "utf8"), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " tabs (the Preface opening Book I), " + c.heads + " heads, " + c.pages + " pages, " + c.paras +
+      " paragraphs, " + c.chapters + " chapter numerals (" + c.bare + " printed without their stop), " + c.notes + " notes, " + c.greek + " line(s) of Greek, " + c.hyphens +
+      " compound(s) joined at a line end and " + c.suspended + " suspended hyphen(s), " + c.pageNums + " page numbers left out");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
+  /* LOCKHART'S BERNAL DÍAZ — two Gutenberg HTML files, one per printed volume; see the block above extractLockhart. */
+  if (BOOK.layout === "lockhart") {
+    const warn = (m) => warnings.push(m);
+    const vols = [];
+    for (let v = 0; v < BOOK.urls.length; v++) {
+      const cf = path.join(CACHE, "en-vol" + (v + 1) + ".html");
+      if (!FORCE && fs.existsSync(cf)) vols.push(fs.readFileSync(cf, "utf8"));
+      else {
+        const raw = new TextDecoder(BOOK.charset || "utf-8").decode(await fetchBuffer(BOOK.urls[v]));
+        fs.mkdirSync(CACHE, { recursive: true });
+        fs.writeFileSync(cf, raw);
+        vols.push(raw);
+        await sleep(500);
+      }
+    }
+    const g = correctGot(extractLockhart(vols.map((x) => x.replace(/\r\n?/g, "\n")), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " sections (the Author's Preface and " + c.chapters + " chapters), " + c.notes +
+      " notes (" + c.marks + " markers, " + c.noteParas + " of several paragraphs, " + c.noteVerses + " verse block(s) in a note, " + c.headNotes + " on a summary), " +
+      c.verses + " verse quotation(s) in the text, " + c.pages + " printed page mark(s) removed");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: ch.t, p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
   /* WHISTON'S JOSEPHUS — one Gutenberg HTML file per work, cut at its Books; see the block above extractWhiston. */
   if (BOOK.layout === "whiston") {
     const warn = (m) => warnings.push(m);
@@ -54614,6 +55479,29 @@ async function fetchEnglish() {
     console.log("  " + chapters.length + " chapters, " + c.paras + " paragraphs, " + c.quotes + " quoted block(s) (" +
       c.verse + " in verse), " + c.italics + " italic passage(s), " + c.dashes + " dash(es), " + c.joins +
       " compound(s) broken at a line end joined; " + c.rules + " rule line(s) dropped");
+    return writeEnglish(chapters, warnings);
+  }
+  /* FROISSART'S CHRONICLES — one plain-text Gutenberg anthology, cached whole; cut to the four narratives and at their
+     printed heads. See the block above extractFroissart. */
+  if (BOOK.layout === "froissart") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-text.txt");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else { raw = await fetchText(BOOK.url); fs.mkdirSync(CACHE, { recursive: true }); fs.writeFileSync(cf, raw); }
+    raw = correctRaw(raw.replace(/\r\n?/g, "\n"));
+    const got = extractFroissart(raw, BOOK, warn);
+    const c = got.counts;
+    if (got.chapters.length !== BOOK.chapters.length)
+      throw new Error("the transcription yields " + got.chapters.length + " chapters; the entry expects " + BOOK.chapters.length);
+    got.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || ch.t, p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    console.log("  " + chapters.length + " chapters, " + c.paras + " paragraphs, " + c.notes + " notes (" + c.marks +
+      " markers), " + c.italics + " italic passage(s), " + c.dashes + " dash(es)");
     return writeEnglish(chapters, warnings);
   }
   /* THE TAO TE CHING — one plain-text Gutenberg file, cut at its chapter numbers (see extractTaote). */

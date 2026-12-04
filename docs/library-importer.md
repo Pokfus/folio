@@ -4129,6 +4129,98 @@ Joly's translation (chapters 1–56, all he published) is two Gutenberg plain-te
 Re-run after touching: `node .claude/fetch-book.js dream-of-the-red-chamber` (cached), check "56 chapters from 2 files",
 "373 wrapped line(s) joined", "648 of 648 declared names", no warning, and "2 of 2 emendation(s) fired".
 
+## The `froissart` layout — four narratives out of a plain-text Gutenberg anthology (Dec 2026, Froissart's Chronicles)
+
+Wikisource has no English Froissart, only links to the scans of Johnes's twelve volumes (1805). The text is Project
+Gutenberg 13674, the Harvard Classics' *Chronicle and Romance* (New York, 1910), whose first part reprints four narratives
+of Lord Berners's translation in G. C. Macaulay's Globe edition (1895), with his notes (`url` on PGLAF's mirror;
+gutenberg.org answered 503). It is a SELECTION, 34 chapters, and the front matter says so. `extractFroissart` reads it:
+- **The file is a whole volume**: cut from the first narrative label (`sections[0]`) to the head of Malory's Holy Grail
+  (`stopAt`), each alone in its block once. Eliot's introductory note above it is the series editor's and is not carried.
+- **A block wholly in capitals is a head.** The four `sections` labels open the parts and are no chapters; every other is a
+  chapter head (up to five wrapped lines), joined and title-cased for the tab (`du Fay`, `Blanche-taque` as the body spells
+  them). The chapter count and each part's range must match the entry.
+- **An indented block is a note**, `[N]`, numbered from 1 per chapter and printed after the paragraph citing it; it throws on
+  an indented block that opens on no `[N]`, and warns on a marker with no note or a note nothing cites.
+- Macaulay's round brackets (words he supplies from the French) stay. Four slips are rows in `book-emend.json`.
+
+Re-run after touching: `node .claude/fetch-book.js froissart-chronicles` (cached as `en-text.txt`), check "34 chapters, 136
+paragraphs, 86 notes (86 markers), 1 italic passage(s), 4 dash(es)", no warnings, and the emendations on the lock's digest.
+## `layout: "lockhart"` — two Gutenberg HTML volumes, every note at the end of its volume (Dec 2026, Bernal Díaz)
+
+Bernal Díaz's *True History of the Conquest of New Spain* in John Ingram Lockhart's translation of 1844 (from Remón's
+Madrid printing of 1632), Project Gutenberg 32474 and 32475, one ISO-8859-1 file per printed volume (`urls`, `charset`,
+cached as `en-vol<N>.html`; read on gutenberg.pglaf.org — www.gutenberg.org answered 503). Maudslay's translation from
+the Guatemala manuscript (1908–16) would be the better text but has no transcription anywhere (Wikisource red link;
+only uncorrected scans on the Internet Archive and the DLI), so the Library shelves Lockhart under the work's title.
+`pgchapters` cannot read the files (no `<hr class="chap">`, notes at the volume's end), so `extractLockhart` does:
+- **Section 1 is the Author's Preface; sections 2–214 the chapters I–CCXIII**, cut at their `<h2>` "CHAPTER N." up to
+  the next head or the volume's NOTES head, the numerals checked as ONE run over both files (Volume II opens on CXXXVII).
+- **A chapter's summary is its title** ("I. The time of my departure…", Grant's form): the first block under the head,
+  a `blockquot` div or once (XLI) a bare italic paragraph; it leaves the body, except where it carries a note marker
+  (CIII, CCII), which keeps it as a `bk-head` line with the marker. A chapter without one is reported.
+- **A note is keyed by the SECOND number of its anchor** (`Footnote_17_18`) — the printed label repeats — and each tab
+  gets the notes it cites, renumbered from 1. The note's closing "(p. N.)" back-reference goes; once (Volume I note 14)
+  it stands inside the note's last verse line with a stray ">", so the strip runs before the verse is flattened.
+- Verse (`poem` / `stanza` / `i0` lines) becomes one quoted paragraph with `<br>`; page marks go with nothing in their
+  place (several stand inside a word, "oc[Pg 110]currence"); `&amp;` in a summary is written as "&" in the title.
+
+Re-run after touching: `node .claude/fetch-book.js diaz-conquest-new-spain` (cached), check "214 sections (the Author's
+Preface and 213 chapters), 170 notes (170 markers, … 2 on a summary)", "2 verse quotation(s)", "798 printed page
+mark(s)", no warning.
+
+## The Interesting Narrative — a proofread scan-backed transclusion, three addresses and the Verses in place (Dec 2026, Equiano, ninth edition 1794)
+
+Wikisource's `The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African` transcludes one PDF
+of the ninth edition ("NINTH EDITION ENLARGED", London, printed for the author, 1794), one subpage per chapter, so the entry
+needs no layout. It is PROOFREAD, not validated (Index Progress=V; most pages quality 3), and the rights line says so. The
+fifteen tabs follow the printing: To the Reader (1792, with the two letters it prints), the dedication to Parliament (the
+wiki's page name says "Lord", the head "Lords"), chapters I–X, the Miscellaneous Verses, chapters XI–XII. What it needed:
+- **dropHeads** for the centred "CHAP. II." heads and the half-title over chapter I; the dedication's head is a plain first
+  paragraph, so a `reFixes` row takes it. "THE END." goes by `dropTail`.
+- **Right-aligned lines** in Equiano's own two addresses (place and date, closings, signatures) are unwrapped; the letters
+  and petitions he copies into his chapters keep their blocks, being quotations of documents.
+- **Two blocks the transclusion leaves unbalanced in XII**: the Navy order's signatures (a close with no opening) and the
+  Treasury memorial's head (an opening never closed). book-audit's "unbalanced tags" gate found both.
+- **The scan answers the slips in To the Reader**: three were transcription (`fixes`); four are letters the scanned copy
+  itself lost at the page edge, which are in `book-emend.json` with the other 35 typing slips. The printing's own spellings
+  (*cloathing*, *cruize*, *foretel*, *extacy*) are left.
+
+Re-run after touching: `node .claude/fetch-book.js equiano-interesting-narrative --force` (15 fetches), check every refix
+applied, "39 of 39 emendation(s) fired", 15 sections and 42 notes.
+
+## The `inparen` layout — an In parentheses PDF, checked against a second transcription (Dec 2026, the Alexiad)
+
+Dawes's *Alexiad* (London, 1928) has no open scan and no scan-backed Wikisource text (Wikisource's `The Alexiad` is a
+copy of the Sourcebook's, slips and all). There are two transcriptions: the In parentheses Publications edition
+(Cambridge, Ontario, 2000; a WordPerfect PDF with an exact text layer, mirrored as Internet Archive's `alexiad_dawes`)
+and Halsall's OCR in the Internet Medieval Sourcebook. The PDF is the base, read by `extractInParen` from poppler's
+`pdftohtml -xml -i -q` (cached `en.pdf` / `en.xml`; poppler is the same dependency `ocr-vote.js` has). What was settled:
+- **The text layer is MacRoman read as WinAnsi** (Ò Ó for curled double quotes, Õ for ’, ¾ for æ, Ñ for a dash): each run
+  goes back to its bytes through windows-1252 and is decoded as `macintosh`. A character with no WinAnsi byte is reported.
+- A line is several `<text>` runs where the font changes; they are grouped by page and top (±3 px). Size 27 is a head,
+  21 a page number, 18 the body; a row at the paragraph indent opens a paragraph. A line-end hyphen joins without a space,
+  except before "or" (a suspended hyphen, "good- or ill-will").
+- A chapter numeral opens its paragraph and becomes `bk-n` in arabic, checked to run on; eight are printed without the
+  stop or with a comma and are taken only when they are the next figure. The Preface opens tab 1 under a "Preface" head,
+  its four numerals left as printed; "Book I" follows as a `bk-head`.
+- Dawes's footnotes are set in braces at the word; they are lifted to the notes fold (the Sourcebook has the same notes
+  at the same places, in square brackets).
+- The song of Book II is in the Ismini Greek font; `inparen.greek` maps its glyphs, read off the page; an unknown glyph
+  throws.
+- **The corrections** are `.claude/book-fixes/anna-komnene-alexiad.json` (184 rows, `[from, to, why]`, each applied once).
+  The two texts were aligned word by word per Book (208,000 tokens, 1,477 differences; the Sourcebook's OCR is wrong in
+  nearly all). Three kinds of base fault were taken from the Sourcebook: a hyphen the edition lost where the printing
+  broke a compound at a line end (133 rows; the Sourcebook's own line-break hyphens and dashes struck out — a second
+  part that is a function word, and a short list); a dash the edition set as a hyphen (23 rows, made an em dash); and 28
+  hand rows (misreadings such as "on the cast", "in his own rain", an ï for è / ê in "cortïge" and "mïlée", run-together
+  and split words, three quotation marks). Punctuation-only differences keep the base.
+- Not taken: Dawes's Introduction, and the Sourcebook's summaries and added notes.
+
+Re-run after touching: `node .claude/fetch-book.js anna-komnene-alexiad --force` — 15 tabs, 16 heads, 380 paragraphs,
+165 chapter numerals (8 without their stop), 74 notes, 2 lines of Greek, 184 fixes each applied once — then
+`node .claude/book-checks.js anna-komnene-alexiad`.
+
 ## Witness correction — a transcription put back to its printing word by word (Dec 2026, Dewing's Procopius)
 
 `procopius-wars` is the `lacus` layout (Thayer's 51 one-asterisk pages of Dewing's Loeb, 1914–1928) plus one new
