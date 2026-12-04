@@ -103,8 +103,8 @@ const blocks = (page, rows, step) => page.evaluate(([rows, step]) => {
 }, [rows, step]);
 const near = (a, b, t) => a.every((v, i) => Math.abs(v - b[i]) <= t);
 /* Spotlight (2026-12-04): the pixel a state's fill gives over the flat land — its slot's colour (`fillAudit().slotColours`, `histSlot`) at the slot alpha; null for no slot */
-const slotWant = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), land = c.palette().land.map((v) => v * 255), out = {}; for (const id of ids) { const k = c.histSlot(id); if (k < 0) { out[id] = null; continue; } const h = f.slotColours[k]; out[id] = [1, 3, 5].map((j, n) => Math.round(land[n] + (parseInt(h.slice(j, j + 2), 16) - land[n]) * f.slotAlpha)); } return out; }, ids);
-const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), out = {}; for (const id of ids) { const k = c.histSlot(id); out[id] = k < 0 ? null : [1, 3, 5].map((j) => parseInt(f.slotColours[k].slice(j, j + 2), 16)); } return { a: f.slotAlpha, col: out }; }, ids);
+const slotWant = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), land = c.palette().land.map((v) => v * 255), out = {}; for (const id of ids) { const k = c.histSlot(id); if (k < 0) { out[id] = null; continue; } const h = f.slotColours[k]; const col = [1, 3, 5].map((j) => parseInt(h.slice(j, j + 2), 16) / 255), mx = f.fillBlend === "hue" ? Math.max(...col, 0.02) : 1; out[id] = col.map((v, n) => Math.round(f.fillBlend ? land[n] * (1 - f.slotAlpha + f.slotAlpha * v / mx) : land[n] + (v * 255 - land[n]) * f.slotAlpha)); } return out; }, ids);   // fillBlend (2026-12-04): the slot MULTIPLIES the land — by its colour by day, by its hue at full brightness at night
+const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), out = {}; for (const id of ids) { const k = c.histSlot(id); out[id] = k < 0 ? null : [1, 3, 5].map((j) => parseInt(f.slotColours[k].slice(j, j + 2), 16)); } return { a: f.slotAlpha, blend: f.fillBlend, col: out }; }, ids);
 
 (async () => {
   await new Promise((r) => server.listen(PORT, r));
@@ -176,8 +176,8 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
     for (const [name, lon, lat, k] of [["Europe", 10, 50, 3], ["the Antarctic", 0, -78, 12]]) {
       await viewAt(page, lon, lat, k, 2026); await pixels(page);
       // Spotlight's second pass (2026-12-04): today's countries take the five slots too — every flat land window is one of them over the land, never darkened
-      const sl = await A(page, (c) => { const f = c.fillAudit(); return { cols: f.slotColours, a: f.slotAlpha }; });
-      const want5 = sl.cols.map((h) => [1, 3, 5].map((j, n) => Math.round(land[n] + (parseInt(h.slice(j, j + 2), 16) - land[n]) * sl.a)));
+      const sl = await A(page, (c) => { const f = c.fillAudit(); return { cols: f.slotColours, a: f.slotAlpha, blend: f.fillBlend }; });
+      const want5 = sl.cols.map((h) => { const col = [1, 3, 5].map((j) => parseInt(h.slice(j, j + 2), 16)), mx = sl.blend === "hue" ? Math.max(...col, 5) : 255; return col.map((v, n) => Math.round(sl.blend ? land[n] * (1 - sl.a + sl.a * v / mx) : land[n] + (v - land[n]) * sl.a)); });
       const now = ofKind(await scan(page, 40), "empty").filter((r) => r.flat), offN = now.filter((r) => !want5.some((q) => near(r.rgb, q, 2))).length;
       check(`${th}, ${name} today: every flat land window is a country's slot colour over the land (${now.length - offN} of ${now.length})`, now.length >= 10 && offN === 0, offN ? now.filter((r) => !want5.some((q) => near(r.rgb, q, 2))).slice(0, 3).map((r) => r.rgb.join(",")).join(" ") : "");
     }
@@ -285,7 +285,7 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
       for (const r of rows) {
         const cx = Math.round(r.x * k), cy = Math.round(r.y * k); if (cx < 6 || cy < 6 || cx >= H.w - 6 || cy >= H.h - 6) continue;
         if (lineNear(H, cx, cy) || lineNear(N, cx, cy)) { onLine++; continue; }
-        if (r.state && r.kind === "polity" && !r.people) { const col = slots4.col[r.state]; if (!col) continue; let j = 0; const d = diff(cx, cy, (v) => { const w = v + (col[j % 3] - v) * slots4.a; j++; return w; }, 1); st.n++; st.worst = Math.max(st.worst, d); if (d > 3) st.bad++; }
+        if (r.state && r.kind === "polity" && !r.people) { const col = slots4.col[r.state]; if (!col) continue; let j = 0; const mx = slots4.blend === "hue" ? Math.max(...col, 5) : 255; const d = diff(cx, cy, (v) => { const w = slots4.blend ? v * (1 - slots4.a + slots4.a * col[j % 3] / mx) : v + (col[j % 3] - v) * slots4.a; j++; return w; }, 1); st.n++; st.worst = Math.max(st.worst, d); if (d > 3) st.bad++; }
         else if (!r.state && !r.people && nbEmpty(r)) { const d = diff(cx, cy, (v) => v * EMPTY_K, 0); em.n++; em.worst = Math.max(em.worst, d); if (d > dimTol) { em.bad++; em.pts.push(r.x + "," + r.y + " hist " + [0, 1, 2].map((j) => H.d[4 * (cy * H.w + cx) + j]).join("/") + " now " + [0, 1, 2].map((j) => N.d[4 * (cy * H.w + cx) + j]).join("/")); } }
       }
       return { st, em, onLine };

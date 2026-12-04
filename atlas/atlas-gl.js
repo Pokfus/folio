@@ -283,6 +283,7 @@
     uniform sampler2D uStyle; uniform float uIdPass; uniform vec4 uFlat; uniform float uUseFlat;
     uniform float uIdOffset;         // the history faces live above 2^18 in the id space (Phase 2a)
     uniform float uHatch; uniform vec3 uHatchB;   // a contested face: stripes of its two claimants' colours, in screen space
+    uniform float uHue;              // fillBlend "hue" (a dark theme): the colour scaled to full brightness, so a multiply keeps its hue and the relief under it
     out vec4 o;
     void main() {
       if (vZ < 0.0) discard;
@@ -298,6 +299,7 @@
       if (s.a < 0.006) { o = vec4(0.0); return; }   // a state with NO fill (BARE_ALPHA in atlas.js, 2026-10-18 c): nothing is drawn, but the fragment is not discarded, so the stencil still says HIST
       vec3 c = s.rgb;
       if (uHatch > 0.5) { float d = mod(gl_FragCoord.x + gl_FragCoord.y, 12.0); c = d < 6.0 ? s.rgb : uHatchB; }
+      if (uHue > 0.5) c = c / max(max(c.r, c.g), max(c.b, 0.02));
       o = vec4(c * s.a, s.a);
     }`;
   // the stencil pass: tile extents as triangles on the sphere, colour writes off; only z matters
@@ -567,6 +569,15 @@
     let faceCount = 0, selected = -1, selMap = null, faceBase = null, baseAlpha = 0.78;   // faceBase (Spotlight, 2026-12-04): face index → [r,g,b], a country of today's own colour on the Atlas page, laid at baseAlpha   // selMap (Phase 4): face index → [r,g,b] for a HIGHLIGHT of many faces in their own colours (a card window's state, a war's two sides)
     let histBorderColor = [0.4, 0.4, 0.45], histBorderWidth = 1.1;
     let presenceDark = false;                 // 2c: screen instead of multiply on a dark theme
+    /* RELIEF UNDER THE FILLS (2026-12-04, the owner: "I can hardly see the relief map within greyed or colored countries"). The slot colours were laid at 0.78 by the
+       ordinary "over" blend, which put back 78 % of a flat colour over the hillshade. With fillBlend on, a state's fill and a country's base tint MULTIPLY the land under them
+       on a light theme (dst · (1 − a + a·c)) and SCREEN it on a dark one (dst + a·c − dst·a·c), as the peoples' stipple does: on flat land the colour is within a few levels
+       of the old one (the land is near white by day), and every shade of the relief survives inside it. Off for Find it's mask pass and the suites' debugFill (atlas.js). */
+    let fillBlend = null;                     // null | "multiply" (light) | "hue" (dark: a multiply by the colour scaled to full brightness — a screen washed the night slots out to one mauve)
+    let pastCoast = true;                     // a past year's coast takes the history border's ink and width (2026-12-04: "land borders extra thick while coastal borders are non-existent")
+    const fillBlendOn = () => { if (!fillBlend) return; gl.blendFuncSeparate(gl.DST_COLOR, gl.ONE_MINUS_SRC_ALPHA, gl.ZERO, gl.ONE); const P = prog.face; gl.useProgram(P.p); gl.uniform1f(P.u.uHue, fillBlend === "hue" ? 1 : 0); };
+    const fillBlendOff = () => { if (!fillBlend) return; gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); const P = prog.face; gl.useProgram(P.p); gl.uniform1f(P.u.uHue, 0); };
+    const ST_FILL = 0x80;                     // a state's fill drew this pixel (fillBlend only): its coast stroke skips it, so the strip is never multiplied twice
     let pickOpts = null;                      // 2c: an ID pass may draw one layer only ("states" | "presence") and skip faces already found
     let dpr = 1, W = 0, H = 0;
     const landChanges = new Map();   // id → { data, gpu } (the dated land-change layer, 2026-10-18)
@@ -816,10 +827,12 @@
       gl.uniform1f(P.u.uIdPad, idPad || 0);
       gl.uniform2f(P.u.uPickOff, pickOff[0], pickOff[1]);
       widths[0] = 1.0 * dpr; widths[1] = 0.9 * dpr; widths[2] = 0.8 * dpr; widths[3] = 0.6 * dpr; widths[4] = 0.9 * dpr; widths[5] = 0.6 * dpr; widths[6] = 0; widths[7] = histBorderWidth * dpr;
+      const past = !flat && pastCoast && view.history && view.history.present === false;   // a past year: the coast in the history border's ink and width, so a state's sea edge is drawn as its land edge is
+      if (past) widths[0] = histBorderWidth * dpr;
       if (flat) for (let i = 0; i < 8; i++) widths[i] = flat.width * dpr;
       gl.uniform1fv(P.u.uWidth, widths);
       gl.uniform1f(P.u.uArcTabOn, 0); gl.uniform1f(P.u.uBorders, view.history && view.history.present === false ? 0 : 1);
-      const C = flat ? [flat.color, flat.color, flat.color, flat.color, flat.color, flat.color, flat.color, flat.color] : [palette.coast, palette.border, palette.river, palette.lakeShore, palette.border, palette.admin1, palette.border, histBorderColor];
+      const C = flat ? [flat.color, flat.color, flat.color, flat.color, flat.color, flat.color, flat.color, flat.color] : [past ? histBorderColor : palette.coast, palette.border, palette.river, palette.lakeShore, palette.border, palette.admin1, palette.border, histBorderColor];
       for (let i = 0; i < 8; i++) { colors[3 * i] = C[i][0]; colors[3 * i + 1] = C[i][1]; colors[3 * i + 2] = C[i][2]; }
       gl.uniform3fv(P.u.uColor, colors);
       gl.uniform1f(P.u.uAdmin1, view.admin1 ? 1 : 0);
@@ -955,12 +968,14 @@
       // only where the land fills wrote the LAND bit: the fill is masked by the land, whatever level drew it. With the darkening on (hv.dim, a past year on the Atlas
       // page), a fill that is not fading out also marks the HIST bit — the cover the darkening pass leaves alone (a fading fill is last year's: its land darkens at once)
       const mark = useStencil && !idPass && hv.dim > 0;
-      if (useStencil) { gl.stencilFunc(gl.EQUAL, ST_LAND | (mark ? ST_HIST : 0), ST_LAND); gl.stencilOp(gl.KEEP, gl.KEEP, mark ? gl.REPLACE : gl.KEEP); gl.stencilMask(0); }
+      const mul = !idPass && !!fillBlend && !A1, fm = mul && useStencil ? ST_FILL : 0;   // fm: the fill marks its pixels for the coast stroke below
+      if (mul) fillBlendOn();
+      if (useStencil) { gl.stencilFunc(gl.EQUAL, ST_LAND | (mark ? ST_HIST : 0) | fm, ST_LAND); gl.stencilOp(gl.KEEP, gl.KEEP, mark || fm ? gl.REPLACE : gl.KEEP); gl.stencilMask(fm); }
       let tris = 0, drawn = 0, marking = false;
       const strokes = [];
       for (const f of (A1 && hv.fillFaces) || hv.faces) {
         const m = histMeshFor(f.face, A1 ? view.level : view.historyLevel != null ? view.historyLevel : view.level, S); if (!m) continue;   // one level coarser during a gesture at stage ≥ 1 (atlas.js)
-        if (mark && marking !== !f.fading) { marking = !f.fading; gl.stencilMask(marking ? ST_HIST : 0); }
+        if (mark && marking !== !f.fading) { marking = !f.fading; gl.stencilMask((marking ? ST_HIST : 0) | fm); }
         gl.uniform1f(P.u.uHatch, f.hatch ? 1 : 0); if (f.hatch) gl.uniform3f(P.u.uHatchB, f.hatch[0], f.hatch[1], f.hatch[2]);
         gl.bindVertexArray(m.gpu.vao); gl.drawElements(gl.TRIANGLES, m.gpu.count, m.gpu.u16 ? gl.UNSIGNED_SHORT : gl.UNSIGNED_INT, 0); stats.draws++;
         tris += m.gpu.count / 3; drawn++;
@@ -968,21 +983,28 @@
       }
       gl.bindVertexArray(null);
       gl.uniform1f(P.u.uHatch, 0); gl.uniform1f(P.u.uIdOffset, 0);
-      if (mark) { gl.stencilMask(0); gl.stencilOp(gl.KEEP, gl.KEEP, gl.KEEP); }
+      if (mark || fm) { gl.stencilMask(0); gl.stencilOp(gl.KEEP, gl.KEEP, gl.KEEP); }
       // the coast stroke in the fill colour (its alpha), as wide as the level's tolerance: the fill never stops short of the finer coast
       if (strokes.length) {
         let colorOff = false;
         const A = prog.arc; arcUniforms(A, view, R, false, 0);
         widths[HIST_KIND] = Math.max(1, hv.strokePx) * dpr; gl.uniform1fv(A.u.uWidth, widths);
+        // fillBlend: the stroke is the fill's own colour at the fill's alpha, drawn only where no fill did (ST_FILL), and marks what it drew
+        const sb = mul ? S.styleBytes : null;
+        if (fm) { gl.stencilFunc(gl.EQUAL, ST_LAND, ST_LAND | ST_FILL); gl.stencilOp(gl.KEEP, gl.KEEP, gl.REPLACE); gl.stencilMask(ST_FILL); }
         for (const { m, f } of strokes) {
           // a face with NO fill (f.bare): its coast stroke writes the HIST bit and no colour — a stroke in the land colour would paint over the relief along every coast
-          if (!!f.bare !== colorOff) { colorOff = !!f.bare; gl.colorMask(!colorOff, !colorOff, !colorOff, !colorOff); if (mark) { gl.stencilMask(colorOff ? ST_HIST : 0); gl.stencilOp(gl.KEEP, gl.KEEP, colorOff ? gl.REPLACE : gl.KEEP); } }
-          const c = f.rgb || histBorderColor; colors[3 * HIST_KIND] = c[0]; colors[3 * HIST_KIND + 1] = c[1]; colors[3 * HIST_KIND + 2] = c[2]; gl.uniform3fv(A.u.uColor, colors);
+          if (!!f.bare !== colorOff) { colorOff = !!f.bare; gl.colorMask(!colorOff, !colorOff, !colorOff, !colorOff); if (mark) { gl.stencilFunc(gl.EQUAL, ST_LAND | (colorOff ? ST_HIST : 0) | (fm && !colorOff ? ST_FILL : 0), ST_LAND | (fm && !colorOff ? ST_FILL : 0)); gl.stencilMask((colorOff ? ST_HIST : 0) | (colorOff ? 0 : fm)); gl.stencilOp(gl.KEEP, gl.KEEP, colorOff || fm ? gl.REPLACE : gl.KEEP); } }
+          let c = f.rgb || histBorderColor;
+          if (sb) { const a = (sb[4 * f.face + 3] || 0) / 255, k = fillBlend === "hue" ? 1 / Math.max(c[0], c[1], c[2], 0.02) : 1; c = [1 - a * (1 - c[0] * k), 1 - a * (1 - c[1] * k), 1 - a * (1 - c[2] * k)]; }
+          colors[3 * HIST_KIND] = c[0]; colors[3 * HIST_KIND + 1] = c[1]; colors[3 * HIST_KIND + 2] = c[2]; gl.uniform3fv(A.u.uColor, colors);
           gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, m.gpu.coast.tex); gl.uniform1i(A.u.uSeg, 1);
           gl.bindVertexArray(emptyVao); gl.drawArrays(gl.TRIANGLES, 0, m.gpu.coast.count * 3); stats.draws++;
         }
-        if (colorOff) { gl.colorMask(true, true, true, true); if (mark) { gl.stencilMask(0); gl.stencilOp(gl.KEEP, gl.KEEP, gl.KEEP); } }
+        if (colorOff) gl.colorMask(true, true, true, true);
+        if (mark || fm) { gl.stencilMask(0); gl.stencilOp(gl.KEEP, gl.KEEP, gl.KEEP); }
       }
+      if (mul) fillBlendOff();
       if (useStencil) { gl.stencilFunc(gl.ALWAYS, 0, 0xff); gl.stencilMask(0xff); }
       if (A1) { stats.admin1Triangles = tris; stats.admin1Faces = drawn; } else { stats.historyTriangles = tris; stats.historyFaces = drawn; }
     }
@@ -1210,11 +1232,11 @@
         /* the selected and highlighted faces once more, OVER the relief (2026-10-24, the owner's phone: a US state map card with relief on showed only its gold outline —
            the land pass is blended over the faces, so at full strength it painted their fill out). Same tile stencil as the face pass; the relief still shows through. */
         if (tintOn && debug.faces) {
-          styleOverride = tintTex;
+          styleOverride = tintTex; fillBlendOn();
           if (Lv && !complete) { faceStencil(0); drawFaces(Lv, view, idPass, R); }
           if (parents.length) { faceStencil(1); for (const t of parents) drawFaces(t, view, idPass, R); }
           if (own.length) { faceStencil(2); for (const t of own) drawFaces(t, view, idPass, R); }
-          styleOverride = null;
+          styleOverride = null; fillBlendOff();
           if (useStencil) { gl.stencilOp(gl.KEEP, gl.KEEP, gl.KEEP); gl.stencilMask(0xff); gl.stencilFunc(gl.ALWAYS, 0, 0xff); }
         }
       }
@@ -1281,7 +1303,7 @@
       const drawLinesLayer = (target) => {
       // the line layer: a texture while the view is still (its key: the view, the sizes, every upload), else drawn here
       if (!idPass && lines.on) {
-        const key = Array.from(rot).map((v) => v.toFixed(6)).join(",") + "|" + radius.toFixed(2) + "|" + cx.toFixed(1) + "|" + cy.toFixed(1) + "|" + W + "x" + H + "|" + view.level + "|" + (view.kmpp || 0).toFixed(4) + "|" + (view.tiles || []).join(",") + "|" + (view.waterTiles || []).join(",") + "|" + (view.rivers ? 1 : 0) + (view.lakes ? 1 : 0) + (view.smoothRivers ? 1 : 0) + (debug.water ? 1 : 0) + (debug.arcs ? 1 : 0) + "|" + (view.landChanges || []).join(",") + "|" + dataGen + "|" + (personal && view.landDim > 0 ? pGen : 0);
+        const key = Array.from(rot).map((v) => v.toFixed(6)).join(",") + "|" + radius.toFixed(2) + "|" + cx.toFixed(1) + "|" + cy.toFixed(1) + "|" + W + "x" + H + "|" + view.level + "|" + (view.kmpp || 0).toFixed(4) + "|" + (view.tiles || []).join(",") + "|" + (view.waterTiles || []).join(",") + "|" + (view.rivers ? 1 : 0) + (view.lakes ? 1 : 0) + (view.smoothRivers ? 1 : 0) + (debug.water ? 1 : 0) + (debug.arcs ? 1 : 0) + "|" + (view.landChanges || []).join(",") + "|" + dataGen + "|" + (pastCoast && view.history && view.history.present === false ? "past" + histBorderWidth + histBorderColor.join(",") : "now") + "|" + (personal && view.landDim > 0 ? pGen : 0);
         if (linesTarget()) {
           if (lines.key !== key) {
             const before = snapCounts();
@@ -1436,9 +1458,12 @@
       setAdmin1RefTable(n, bytes) { if (lost) return; const h = Math.max(1, Math.ceil(n / 256)); adm1.refTex = uploadTable(adm1.refTex, 256, h, bytes.length === 256 * h ? bytes : (() => { const b = new Uint8Array(256 * h); b.set(bytes.subarray(0, Math.min(bytes.length, b.length))); return b; })(), true); },
       setAdmin1ArcTable(n, bytes) { if (lost) return; const h = Math.max(1, Math.ceil(n / 256)); adm1.arcTex = uploadTable(adm1.arcTex, 256, h, bytes.length === 256 * h ? bytes : (() => { const b = new Uint8Array(256 * h); b.set(bytes.subarray(0, Math.min(bytes.length, b.length))); return b; })(), true); adm1.arcN = n; },
       // the face style table: RGBA bytes per history face (alpha 0 = not alive); the arc table: alpha per history arc
-      setHistoryStyle(n, bytes) { if (lost) return; const h = Math.max(1, Math.ceil(n / 256)); const px = bytes.length === 256 * h * 4 ? bytes : (() => { const b = new Uint8Array(256 * h * 4); b.set(bytes.subarray(0, Math.min(bytes.length, b.length))); return b; })(); hist.sIdx = (hist.sIdx | 0) ^ 1; hist.sTex = hist.sTex || [null, null]; hist.sTex[hist.sIdx] = uploadTable(hist.sTex[hist.sIdx], 256, h, px); hist.styleTex = hist.sTex[hist.sIdx]; hist.styleN = n; },   // two textures in turn: an upload never touches the one the last frame still reads (a scrub re-uploads every frame)
+      setHistoryStyle(n, bytes) { if (lost) return; const h = Math.max(1, Math.ceil(n / 256)); const px = bytes.length === 256 * h * 4 ? bytes : (() => { const b = new Uint8Array(256 * h * 4); b.set(bytes.subarray(0, Math.min(bytes.length, b.length))); return b; })(); hist.sIdx = (hist.sIdx | 0) ^ 1; hist.sTex = hist.sTex || [null, null]; hist.sTex[hist.sIdx] = uploadTable(hist.sTex[hist.sIdx], 256, h, px); hist.styleTex = hist.sTex[hist.sIdx]; hist.styleN = n; hist.styleBytes = px; },   // two textures in turn: an upload never touches the one the last frame still reads (a scrub re-uploads every frame)
       setHistoryArcTable(n, bytes) { if (lost) return; const h = Math.max(1, Math.ceil(n / 256)); const px = bytes.length === 256 * h ? bytes : (() => { const b = new Uint8Array(256 * h); b.set(bytes.subarray(0, Math.min(bytes.length, b.length))); return b; })(); hist.aIdx = (hist.aIdx | 0) ^ 1; hist.aTex = hist.aTex || [null, null]; hist.aTex[hist.aIdx] = uploadTable(hist.aTex[hist.aIdx], 256, h, px, true); hist.arcTex = hist.aTex[hist.aIdx]; hist.arcN = n; },
       setPresenceTheme(dark) { presenceDark = !!dark; },
+      setFillBlend(mode) { const m = mode === "multiply" || mode === "hue" ? mode : null; if (m !== fillBlend) { fillBlend = m; dataGen++; } },   // dataGen: the still cache's key (the tint pass is in it)
+      fillBlendNow() { return fillBlend; },
+      setPastCoast(on) { if (!!on !== pastCoast) { pastCoast = !!on; dataGen++; } },
       setHistoryBorderWidth(w) { histBorderWidth = w; },
       setHistoryBorderColor(c) { histBorderColor = typeof c === "string" ? hex2rgb(c) : c; },
       clearHistory() { for (const k of [...hist.meshes.keys()]) this.dropHistoryMesh(k); },

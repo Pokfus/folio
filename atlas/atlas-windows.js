@@ -128,6 +128,12 @@
        areas that he added"): memGroups keeps the ids drawn, memMinus beside it the ids cut out (pack states or extents, painted by paintExtents) */
     const memRaw = memYear != null ? String(host.getAttribute("data-map-groups") || "").split(";").map((g) => g.split("|").filter(Boolean)).filter((g) => g.some((x) => x[0] !== "-")) : [];
     const memGroups = memRaw.map((g) => g.filter((x) => x[0] !== "-")), memMinus = memRaw.map((g) => g.filter((x) => x[0] === "-").map((x) => x.slice(1)));
+    /* A GROUP THAT IS ONE STATE IS NAMED IN THE POSTER (2026-12-04, the owner: "in atlas windows highlighted states don't seem to have highlighted or poster text labels"): ru-616's Soviet Union,
+       a ruler's realm. `data-map-group-names` (app.js) gives each group's name; a group of ONE id is named on the largest piece of its shade once the answer is shown (`groupLabels`), and the
+       Atlas's plain name for that state is not written a second time (otherStateNames). A group of many states (the League's members) keeps the legend alone. */
+    const memNames = memYear != null ? (() => { const raw = String(host.getAttribute("data-map-groups") || "").split(";"), nm = String(host.getAttribute("data-map-group-names") || "").split(";"); return raw.map((g, i) => [g, nm[i] || ""]).filter((q) => q[0].split("|").filter(Boolean).some((x) => x[0] !== "-")).map((q) => q[1].trim()); })() : [];
+    const memSolo = memGroups.map((g, i) => (g.length === 1 && memNames[i] ? { id: g[0], n: memNames[i], i } : null)).filter(Boolean);
+    const grpR = { key: "", asked: "", rings: null };
     let memHist = false;
     /* AN EXTENT AS A MEMBERS GROUP (2026-11-19, on request: gr-231's window "must show the borders of the whole Spartan state"; docs/atlas-v2-card-windows.md "An extent as a members
        group"). A group may name history.bin EXTENTS (`pol:ext_…`, the authored or derived war extents) — Lacedaemon's two halves, `pol:ext_sparta` and `pol:ext_messenia`. The engine
@@ -403,14 +409,14 @@
     const inView = (api, p) => p[2] >= 0 && p[0] > -20 && p[1] > -20 && p[0] < api.cw + 20 && p[1] < api.ch + 20;
     let areaCv = null;
     /* an authored area is painted only where it is land (or, for a sea, only where it is water): painted on its own canvas, cut by the engine's land mask, then laid on the window */
-    function paintMasked(ctx, api, paint, water2) {
+    function paintMasked(ctx, api, paint, water2, blend) {   // blend "multiply" (2026-12-04): a shade multiplies the land and relief under it, as the engine's fills do (atlas-gl.js `fillBlend`), instead of covering the hillshade
       if (!areaCv) areaCv = document.createElement("canvas");
       if (areaCv.width !== cv.width || areaCv.height !== cv.height) { areaCv.width = cv.width; areaCv.height = cv.height; }
       const a = areaCv.getContext("2d"); a.setTransform(1, 0, 0, 1, 0, 0); a.clearRect(0, 0, areaCv.width, areaCv.height);
       a.setTransform(api.dpr, 0, 0, api.dpr, 0, 0); paint(a);
       const mask = api.landMask ? api.landMask(water2) : null;
       if (mask) { a.setTransform(1, 0, 0, 1, 0, 0); a.globalCompositeOperation = "destination-in"; a.drawImage(mask, 0, 0, mask.width, mask.height, 0, 0, areaCv.width, areaCv.height); a.globalCompositeOperation = "source-over"; }
-      ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(areaCv, 0, 0); ctx.restore();
+      ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); if (blend) ctx.globalCompositeOperation = blend; ctx.drawImage(areaCv, 0, 0); ctx.restore();
     }
     /* WAR WINDOWS: THE TWO PRINCIPAL SIDES ARE NAMED ON THE MAP and nothing else is written over it. `ATLAS_WARS` carries the card's name for each side ("Rome", "Carthage", "Han, Zhao, Wei, Chu, Yan and Qi"); the names stand where
        each side stands in the war's years (the engine's `warSides`: the mean direction of the side's faces). THE ONE LEGEND is the plain-text one under the window (`cardWarKeyHTML`, app.js: the swatches, "victors" and "defeated", the card's own
@@ -442,12 +448,13 @@
       const skipNames = new Set((lastLabels || []).map((l) => String(l.n || "").trim().toLowerCase()));
       /* a state of the past (pastLayer) is named once, by its card's answer at its label point: the Atlas's own name for it that year (the layer's key) is not written a second time */
       if (pastOK) { if (key) skipNames.add(key.split("|")[0].trim().toLowerCase()); if (targets.length) skipNames.add(String(targets[0].n || "").trim().toLowerCase()); }
+      const soloIds = new Set(memHist ? memSolo.map((g) => g.id) : []); for (const g of memHist ? memSolo : []) skipNames.add(g.n.toLowerCase());   // a members group of one state is named in the Poster (groupLabels)
       ctx.save(); ctx.font = "500 11px " + areaFont; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.lineJoin = "round"; ctx.lineWidth = 3;
       const hit = (b, o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1], placed = taken.slice(), out = [];
       const rows = stN.rows.filter((r) => r.v && stN.byFace.has(r.face) && !skipFaces.has(r.face)).sort((a, b) => (b.km2 || 1) * Math.max(0.02, b.vis) - (a.km2 || 1) * Math.max(0.02, a.vis));
       const seen = new Set();
       for (const r of rows) {
-        const sx = stN.byFace.get(r.face), text = String(sx.n).trim(), lk = text.toLowerCase(); if (seen.has(lk) || skipNames.has(lk)) continue;
+        const sx = stN.byFace.get(r.face), text = String(sx.n).trim(), lk = text.toLowerCase(); if (seen.has(lk) || skipNames.has(lk) || soloIds.has(sx.id)) continue;
         const bw = ctx.measureText(text).width / 2 + 3, bh = 8; let at = null;
         for (const q of r.pts && r.pts.length ? r.pts : [{ v: r.v }]) {
           const p = api.projectV(q.v[0], q.v[1], q.v[2]); if (p[2] <= 0.02) continue;
@@ -485,20 +492,22 @@
       const cvR = cv.getBoundingClientRect(), zc = host.querySelector(".mc-zoom");
       if (!api.fast || !warMarks.ctl) { const zr = zc ? zc.getBoundingClientRect() : null; warMarks.ctl = zr && zr.width ? [zr.left - cvR.left - 6, zr.top - cvR.top - 6, zr.right - cvR.left + 6, zr.bottom - cvR.top + 6] : null; }
       const ctl = warMarks.ctl;
-      ctx.save(); ctx.font = "600 12.5px " + areaFont; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      /* THE SIDES' NAMES ARE THE POSTER (2026-12-04, the owner: "in atlas windows highlighted states don't seem to have highlighted or poster text labels"): a war side is a highlighted
+         state, so its name is set as a window's own shaded name is — capitals, bold, the solid shadow and outline (`paintPoster`) — measured in that face */
+      ctx.save(); ctx.font = "700 " + (W < 420 ? 13 : 14) + "px " + areaFont; ctx.textAlign = "center"; ctx.textBaseline = "middle";
       const placed2 = [], named = [], labelsNow = [];
       const hit = (b, o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1];
       // per side: its name, the name's width, and the points inside its faces (the biggest face on screen first, each face's best point first) that are on the globe's near side
       const info = sides.map(([k]) => {
         const sd = warSides[k], text = String(sd.n || "").trim(); if (!text) return null;
-        const faceSet = new Set(sd.faces || []), w = ctx.measureText(text).width;
+        const faceSet = new Set(sd.faces || []), w = ctx.measureText(text.toUpperCase()).width + 3;   // + 3: the poster's shadow
         let cands = (anch.rows || []).filter((r) => r.v && faceSet.has(r.face)).sort((a, b2) => (b2.km2 || 1) * Math.max(0.02, b2.vis) - (a.km2 || 1) * Math.max(0.02, a.vis));
         /* THE NAME STANDS ON THE PRINCIPAL ENTITY'S OWN FACE (Oct 2026): "Rome" on Rome's face, not on an ally's strip that happens to be bigger on screen. Only when the principal has no face in the display year (or none of it
            is on the visible globe, so no point of it can be asked) does the name fall back to the side's biggest face, as before. */
         const own = sd.pface != null && sd.pface >= 0 ? cands.filter((r) => r.face === sd.pface) : [];
         if (own.length) cands = own;
         const pts = []; for (const r of cands) for (const q of r.pts && r.pts.length ? r.pts : [{ v: r.v }]) { const p = api.projectV(q.v[0], q.v[1], q.v[2]); if (p[2] > 0.02) { p.face = r.face; pts.push(p); } }
-        return { k, sd, text, w, bw: w / 2 + 3, bh: 9, pts, principal: !!own.length };
+        return { k, sd, text, w, bw: w / 2 + 3, bh: 10, pts, principal: !!own.length };
       }).filter(Boolean);
       const boxAt = (o, x, y) => [x - o.bw, y - o.bh, x + o.bw, y + o.bh];
       const sbW = scaleBar(api, st), sbB = sbW ? sbW.box : null;
@@ -523,7 +532,7 @@
           at = [x, y]; pt = p; ground = false;
         }
         placed2.push(boxAt(o, at[0], at[1]));
-        ctx.lineWidth = 3.4; ctx.lineJoin = "round"; ctx.strokeStyle = halo; ctx.strokeText(o.text, at[0], at[1]); ctx.fillStyle = ink; ctx.fillText(o.text, at[0], at[1]); named.push(o.text); labelsNow.push({ k: o.k, n: o.text, x: pt[0], y: pt[1], tx: at[0], ty: at[1], w: o.w, ground, beside, face: pt.face == null ? -1 : pt.face, pface: o.sd.pface == null ? -1 : o.sd.pface, principal: o.principal });
+        paintPoster(ctx, o.text.toUpperCase(), at[0] - 1.5, at[1] - 1); named.push(o.text); labelsNow.push({ k: o.k, n: o.text, x: pt[0], y: pt[1], tx: at[0], ty: at[1], w: o.w, ground, beside, face: pt.face == null ? -1 : pt.face, pface: o.sd.pface == null ? -1 : o.sd.pface, principal: o.principal });
       });
       lastNames = named; lastLabels = labelsNow;
       ctx.restore();
@@ -557,6 +566,12 @@
     const SCALE_FONT = () => "500 10.5px " + font;
     const scaleW = new Map();
     function wOfScale(text) { const k = font + "|" + text; let w = scaleW.get(k); if (w == null) { const c = (wOfScale.c || (wOfScale.c = document.createElement("canvas").getContext("2d"))); c.font = SCALE_FONT(); w = c.measureText(text).width; scaleW.set(k, w); } return w; }
+    // the Poster: a solid shadow 3 px down and right, a 4 px outline, cream letters (black shadow and outline, pale gold letters at night); the caller sets the font and alignment
+    function paintPoster(ctx, text, x, y) {
+      const deep = winDark ? "#000000" : "#5c3d00";
+      ctx.lineJoin = "round"; ctx.lineWidth = 4; ctx.strokeStyle = deep; ctx.fillStyle = deep; ctx.strokeText(text, x + 3, y + 3); ctx.fillText(text, x + 3, y + 3);
+      ctx.strokeText(text, x, y); ctx.fillStyle = winDark ? "#ffd27a" : "#fffaf0"; ctx.fillText(text, x, y);
+    }
     function paintScaleBar(ctx, sb) {
       const x0 = sb.x0, x1 = sb.x0 + sb.len, y = sb.y0;
       ctx.save(); ctx.lineCap = "round"; ctx.lineJoin = "round";
@@ -582,6 +597,43 @@
         }
       }
     }
+    // the rings of each one-state group at the window's year (an extent or a state of history.bin through `entityRings`, a pack's state through `packRings`), for its Poster label
+    function groupLabelRings(api) {
+      if (!memHist || !memSolo.length || !winHub || !winHub.entityRings) return null;
+      const key = extKey(Math.min(1, api.level | 0));
+      if (grpR.key !== key && grpR.asked !== key) {
+        grpR.asked = key; const y = extYear(), lv = Math.min(1, api.level | 0);
+        Promise.all(memSolo.map((g) => { const p = packOf(g.id); return p ? (winHub.packRings ? winHub.packRings(p, [g.id], y, lv) : Promise.resolve(null)) : winHub.entityRings([g.id], y, lv); })).then((rs) => {
+          if (stopped || grpR.asked !== key) return;
+          if (rs.some((r) => r == null)) { grpR.asked = ""; return; }   // the history or the pack is not in yet: asked again at the next frame
+          grpR.key = key; grpR.rings = rs.map((r) => r.rings || []); if (win) win.schedule();
+        }, () => { grpR.asked = ""; });
+      }
+      return grpR.key === key ? grpR.rings : null;
+    }
+    /* a point to stand a group's name on: inside the largest piece of its shade on screen — the piece's centroid when that is inside it and in the window, else the inside point
+       of a coarse grid over the piece nearest the centroid; null when no piece is on screen */
+    function groupLabelPoint(api, rings) {
+      const W = api.cw, H = api.ch; let best = null;
+      for (const ring of rings) {
+        const n = ring.length / 3, pts = [];
+        for (let i = 0; i < n; i++) { const p = api.projectV(ring[3 * i], ring[3 * i + 1], ring[3 * i + 2]); if (p[2] < 0.002) { pts.length = 0; break; } pts.push(p); }
+        if (pts.length < 3) continue;
+        let a = 0, cx = 0, cy = 0; for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) { const f = pts[j][0] * pts[i][1] - pts[i][0] * pts[j][1]; a += f; cx += (pts[j][0] + pts[i][0]) * f; cy += (pts[j][1] + pts[i][1]) * f; }
+        if (Math.abs(a) < 1e-6) continue;
+        const area = Math.abs(a) / 2; if (best && best.area >= area) continue;
+        best = { area, pts, c: [cx / (3 * a), cy / (3 * a)] };
+      }
+      if (!best || best.area < 400) return null;
+      const inside = (x, y) => { let o = false; const P = best.pts; for (let i = 0, j = P.length - 1; i < P.length; j = i++) { if ((P[i][1] > y) !== (P[j][1] > y) && x < (P[j][0] - P[i][0]) * (y - P[i][1]) / (P[j][1] - P[i][1]) + P[i][0]) o = !o; } return o; };
+      const onWin = (x, y) => x > 30 && x < W - 30 && y > 14 && y < H - 14;
+      if (inside(best.c[0], best.c[1]) && onWin(best.c[0], best.c[1])) return best.c;
+      let bx0 = Infinity, by0 = Infinity, bx1 = -Infinity, by1 = -Infinity; for (const p of best.pts) { bx0 = Math.min(bx0, p[0]); by0 = Math.min(by0, p[1]); bx1 = Math.max(bx1, p[0]); by1 = Math.max(by1, p[1]); }
+      bx0 = Math.max(bx0, 0); by0 = Math.max(by0, 0); bx1 = Math.min(bx1, W); by1 = Math.min(by1, H);
+      let pick = null, pd = Infinity;
+      for (let k = 1; k < 12; k++) for (let m = 1; m < 12; m++) { const x = bx0 + (bx1 - bx0) * k / 12, y = by0 + (by1 - by0) * m / 12; if (!onWin(x, y) || !inside(x, y)) continue; const d = Math.hypot(x - best.c[0], y - best.c[1]); if (d < pd) { pd = d; pick = [x, y]; } }
+      return pick;
+    }
     function paintExtents(ctx, api) {
       const key = extKey(api.level);
       if (extR.key !== key && extR.asked !== key && winHub && winHub.entityRings) {
@@ -606,7 +658,7 @@
         // the fill: the group's tint over the land (the land mask keeps it off the sea where the window's coast is finer than the rings' level)
         // a group with `minus` rings is clipped to everything OUTSIDE them: a huge rectangle and the minus rings, even-odd
         const cutMinus = (m) => { if (!g.minus || !g.minus.length) return; m.beginPath(); m.rect(-1e5, -1e5, 2e5, 2e5); extPath(m, api, g.minus); m.clip("evenodd"); };
-        paintMasked(ctx, api, (m) => { m.save(); cutMinus(m); m.beginPath(); extPath(m, api, g.rings); m.fillStyle = "rgba(" + t.rgb + "," + t.fillA + ")"; m.fill(); m.restore(); });
+        paintMasked(ctx, api, (m) => { m.save(); cutMinus(m); m.beginPath(); extPath(m, api, g.rings); m.fillStyle = "rgba(" + t.rgb + "," + t.fillA + ")"; m.fill(); m.restore(); }, undefined, "multiply");
         // the outline: a band OUTSIDE the union only, stroked at twice the width with the union's own fill then cut out of it, so a line two of the group's extents share is not drawn
         if (!extCv) extCv = document.createElement("canvas");
         if (extCv.width !== cv.width || extCv.height !== cv.height) { extCv.width = cv.width; extCv.height = cv.height; }
@@ -639,7 +691,7 @@
         m.save(); m.setTransform(1, 0, 0, 1, 0, 0); m.drawImage(landCv, 0, 0); m.restore();
       });
       if (oo && !oo.water) {   // a land area's own outline: the selection's gold over the land, and the band round it (a water's is filled below, as a sea, then banded)
-        paintMasked(ctx, api, (m) => { m.beginPath(); for (const ring of oo.rings) addPath(m, api, ring, true); m.fillStyle = tintFill; m.fill(); }, false);
+        paintMasked(ctx, api, (m) => { m.beginPath(); for (const ring of oo.rings) addPath(m, api, ring, true); m.fillStyle = tintFill; m.fill(); }, false, "multiply");
         ownEdge(false);
       }
       if (areaRings) {
@@ -658,7 +710,7 @@
           } else if (locArea) { m.setLineDash([7, 5]); m.strokeStyle = sea ? water : selLine(TINT_SEL.line); m.lineWidth = 2; m.stroke(); m.setLineDash([]); }   // Find it's marine outline is filled only: Natural Earth splits a sea into several polygons, whose shared edges would show as seams
         };
         const ownLake = !!(oo && oo.lake && !wr && !locArea);
-        if (shelf || ownLake) paintArea(ctx); else paintMasked(ctx, api, paintArea, sea);
+        if (shelf || ownLake) paintArea(ctx); else paintMasked(ctx, api, paintArea, sea, sea ? undefined : "multiply");
         if (oo && oo.water && !wr && !locArea) ownEdge(true, ownLake);
       }
       if (areaSet) {   // a set of areas in two shades (members.areas): the lighter second part first, the first part over it; even-odd, so a ring's holes stay open
@@ -670,7 +722,7 @@
             m.fillStyle = "rgba(" + t.rgb + "," + t.fillA + ")"; m.fill("evenodd");
             m.strokeStyle = t.line; m.lineWidth = thin; m.stroke();
           }
-        }, false);
+        }, false, "multiply");
       }
       /* THE WINDOW'S NAMES, LAID OUT BY THE LABEL ENGINE'S RULES (Oct 2026, the owner's phone: on the Tiber's window "Pyrgi", "Veii" and "Tiber" ran into one another and into the dots). Everything that is not a name is a MARK and
          is ground no name may cover — every sibling's dot (whether or not its name is placed), the home square, the card's own dot, the range's peaks — and the zoom controls are ground too. The names are then placed one at a time
@@ -799,6 +851,10 @@
           placeName(nm0, ownFont, (w) => beside ? around(p[0], p[1], 7, w, 8).map((c, n) => (n === 0 ? Object.assign(c, { x: p[0] + 10, box: [p[0] + 8, c.y - 8, p[0] + 12 + w, c.y + 8] }) : c)) : [centred(p[0], p[1], w, 8), centred(p[0], p[1] - 18, w, 8), centred(p[0], p[1] + 18, w, 8), centred(p[0] - w / 2 - 14, p[1], w, 8), centred(p[0] + w / 2 + 14, p[1], w, 8)], Object.assign({ must: true, own: true, color: isWater ? waterInk : ink }, posterOwn ? { poster: true } : {}));   // the shaded area's own name is highlighted with it: black on the selection's gold (2026-11-29, on request)
         }
       }
+      if (memHist && revealed && memSolo.length) {   // a members group of one state: its name in the Poster on its own ground (groupLabelRings)
+        const rr = groupLabelRings(api);
+        if (rr) memSolo.forEach((g, n) => { const p = rr[n] && rr[n].length ? groupLabelPoint(api, rr[n]) : null; if (p) placeName(gameCapFirst(g.n), "700 " + (W < 420 ? 16 : 19) + "px " + areaFont, (w) => [centred(p[0], p[1], w + 3, 11), centred(p[0], p[1] - 22, w + 3, 11), centred(p[0], p[1] + 22, w + 3, 11)], { own: true, poster: true }); });
+      }
       if (anchorAt) placeName(anchor.n, "600 11.5px " + font, (w) => around(anchorAt[0], anchorAt[1], 5.6, w, 8), {});
       for (const aa of alsoAt) { const nm = gameCapFirst(aa[2]); if (nm) placeName(nm, "600 12px " + font, (w) => around(aa[0], aa[1], 6, w, 8), { own: true }); }   // the card's own further places (a person's birth and death, a ruler's capital) outrank the siblings
       /* a studied sea's or desert's name (2026-11-19: it was a dot with its name beside it, laid with the siblings; now a name alone it stands on open ground, so it is laid before the
@@ -857,11 +913,7 @@
       ctx.textBaseline = "middle"; ctx.lineJoin = "round";
       for (const n of plan) {
         ctx.font = n.font; ctx.textAlign = n.align;
-        if (n.poster) {   // the Poster: a solid shadow 3 px down and right, a 4 px outline, cream letters (black shadow and outline, pale gold letters at night)
-          const deep = winDark ? "#000000" : "#5c3d00";
-          ctx.lineWidth = 4; ctx.strokeStyle = deep; ctx.fillStyle = deep; ctx.strokeText(n.text, n.x + 3, n.y + 3); ctx.fillText(n.text, n.x + 3, n.y + 3);
-          ctx.strokeText(n.text, n.x, n.y); ctx.fillStyle = winDark ? "#ffd27a" : "#fffaf0"; ctx.fillText(n.text, n.x, n.y); continue;
-        }
+        if (n.poster) { paintPoster(ctx, n.text, n.x, n.y); continue; }
         ctx.lineWidth = n.lw; ctx.strokeStyle = n.halo || halo; ctx.strokeText(n.text, n.x, n.y); ctx.fillStyle = n.color; ctx.fillText(n.text, n.x, n.y);
       }
       if (isWar || memHist || (pastOK && revealed)) {   // the other states' names, last: they give way to every mark and every name above (otherStateNames); on a state of the past only once the answer is shown
