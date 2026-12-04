@@ -30467,15 +30467,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      a different term's name: { surface: key } links that surface to the right term by hand (autoLinkGlossary
      keeps a hand link), { surface: "" } keeps it plain — those surfaces ride on the figcaption and
      wireDailyQuote turns them into the keys it leaves off. A hand link goes on the surface's first appearance
-     in the English caption only. */
+     in the English caption only — or, written "src:<surface>", on its first appearance in the SOURCE line (Dec 2026:
+     "Zhuangzi | Zhuangzi, ch. 3" names the man and then the book, and "Mencius | Mencius IV.B.12" the same). */
   function dqCaptionGloss(g, cap) {
     if (!g) return cap;
     const plain = [];
-    Object.keys(g).forEach((surf) => {
-      if (!g[surf]) { plain.push(surf); return; }
-      const at = cap.indexOf('<span class="dq-live">');
+    Object.keys(g).forEach((key) => {
+      const inSrc = key.indexOf("src:") === 0, surf = inSrc ? key.slice(4) : key;
+      if (!g[key]) { plain.push(surf); return; }
+      const at = cap.indexOf(inSrc ? '<span class="dq-src">' : '<span class="dq-live">');
       const hit = at < 0 ? -1 : cap.indexOf(esc(surf), at);
-      if (hit >= 0) cap = cap.slice(0, hit) + '<span class="ttip" data-k="' + esc(g[surf]) + '">' + esc(surf) + "</span>" + cap.slice(hit + esc(surf).length);
+      if (hit >= 0) cap = cap.slice(0, hit) + '<span class="ttip" data-k="' + esc(g[key]) + '">' + esc(surf) + "</span>" + cap.slice(hit + esc(surf).length);
     });
     return plain.length ? cap.replace("<figcaption>", '<figcaption data-gloss-plain="' + esc(JSON.stringify(plain)) + '">') : cap;
   }
@@ -30550,6 +30552,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (e.pseudoElement !== "::before" || !/^dq-dash/.test(e.animationName) || e.elapsedTime < DQ_PERIOD / 1000 - 1) return;
       if (_dqTimer) { clearTimeout(_dqTimer); advance(); }
     });
+    /* THE AUTHOR AND THE WORK ARE GLOSSARY TERMS (Sep 2026, on request: "in the daily quote section on the
+       home page, authors and their works should (in english) be clickable as gloss terms"). Every other
+       surface on the site that names a person or a book links it — a card background, a glossary
+       description, an Atlas panel, a Library chapter — and this one named Confucius, Thucydides and the
+       Analects in plain text on the page a reader opens first.
+       THE CAPTION ONLY, NEVER THE QUOTATION. The words in the blockquote are the author's, and threading
+       links through somebody's sentence is an editorial act on a passage that is quoted verbatim; the
+       caption is Folio's own line about it and is where a reference belongs.
+       AND THE ENGLISH SIDE ONLY, which is what "(in english)" is about: `.dq-orig` is the passage in
+       Greek, Latin or Chinese, and the index is built on English surfaces, so linking there would match
+       nothing at best and the wrong thing at worst. `.dq-src` may carry no `.dq-live` at all — an
+       inscription has no title of its own, so `srcPair` emits it unpaired (see dailyQuoteHTML) — and that
+       bare line is linked directly. It runs BEFORE `lockHeight`, though it moves no text: a term becomes
+       a span around the same words, so the wrap cannot change, and doing it first is what keeps that
+       true if the styling ever gives a linked term a different weight.
+       AND BEFORE THE NO-FLIP RETURN (Dec 2026, on request: every daily quote's author and source linked):
+       it used to sit after it, so the 23 quotes with no documented original — Bacon, Newton, Darwin,
+       Shakespeare, Tolkien… — were never linked at all. */
+    const cap = fig.querySelector("figcaption");
+    if (cap && uiLang() === "en") {
+      try {
+        // the surfaces the quote's `g` keeps plain (dailyQuoteHTML), resolved here to the keys they would link to
+        let plain = null;
+        try { plain = JSON.parse(cap.getAttribute("data-gloss-plain") || "null"); } catch (e) {}
+        const idx = plain && glossIndexFor("site");
+        const off = idx ? plain.map((sf) => resolveGlossKey(idx, sf)).filter(Boolean) : null;
+        const live = cap.querySelectorAll(".dq-live");
+        if (live.length) live.forEach((el) => autoLinkGlossary(el, "", off, "site"));
+        const src = cap.querySelector(".dq-src");
+        if (src && !src.querySelector(".dq-live")) autoLinkGlossary(src, "", off, "site");
+        setupTooltips(cap);
+      } catch (e) { /* a quote with no linkable term is the ordinary case, not a fault */ }
+    }
     if (!fig.classList.contains("dq-flip")) return;   // a quote with no documented original: no flip, but it still moves on
     let busy = false;
     const show = (toOriginal) => {
@@ -30576,36 +30611,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       show(wasOriginal);
       fig.style.minHeight = Math.max(a, b) + "px";
     };
-    /* THE AUTHOR AND THE WORK ARE GLOSSARY TERMS (Sep 2026, on request: "in the daily quote section on the
-       home page, authors and their works should (in english) be clickable as gloss terms"). Every other
-       surface on the site that names a person or a book links it — a card background, a glossary
-       description, an Atlas panel, a Library chapter — and this one named Confucius, Thucydides and the
-       Analects in plain text on the page a reader opens first.
-       THE CAPTION ONLY, NEVER THE QUOTATION. The words in the blockquote are the author's, and threading
-       links through somebody's sentence is an editorial act on a passage that is quoted verbatim; the
-       caption is Folio's own line about it and is where a reference belongs.
-       AND THE ENGLISH SIDE ONLY, which is what "(in english)" is about: `.dq-orig` is the passage in
-       Greek, Latin or Chinese, and the index is built on English surfaces, so linking there would match
-       nothing at best and the wrong thing at worst. `.dq-src` may carry no `.dq-live` at all — an
-       inscription has no title of its own, so `srcPair` emits it unpaired (see dailyQuoteHTML) — and that
-       bare line is linked directly. It runs BEFORE `lockHeight`, though it moves no text: a term becomes
-       a span around the same words, so the wrap cannot change, and doing it first is what keeps that
-       true if the styling ever gives a linked term a different weight. */
-    const cap = fig.querySelector("figcaption");
-    if (cap && uiLang() === "en") {
-      try {
-        // the surfaces the quote's `g` keeps plain (dailyQuoteHTML), resolved here to the keys they would link to
-        let plain = null;
-        try { plain = JSON.parse(cap.getAttribute("data-gloss-plain") || "null"); } catch (e) {}
-        const idx = plain && glossIndexFor("site");
-        const off = idx ? plain.map((sf) => resolveGlossKey(idx, sf)).filter(Boolean) : null;
-        const live = cap.querySelectorAll(".dq-live");
-        if (live.length) live.forEach((el) => autoLinkGlossary(el, "", off, "site"));
-        const src = cap.querySelector(".dq-src");
-        if (src && !src.querySelector(".dq-live")) autoLinkGlossary(src, "", off, "site");
-        setupTooltips(cap);
-      } catch (e) { /* a quote with no linkable term is the ordinary case, not a fault */ }
-    }
     const relock = () => { if (!busy && document.body.contains(fig)) lockHeight(); };
     lockHeight();
     // …and again once the things that change the wrap have landed: the i18n observer rewrites the quote a
