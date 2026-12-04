@@ -13719,6 +13719,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      this deep plum, 10.9 from Polybius, 11.0 from the King James Bible and 11.1 from Euripides, none read beside it; its
      nearest Chinese ink is Laozi's at 19.4, Wu Cheng'en's 24.1. It reads 7.24:1 on the tightest light paper. */
   "Liezi": "#5A1569",
+  /* Dec 2026, adding the Zhuangzi: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest
+     light paper, #CBC9BF), maximising the CIE76 distance from the 136 inks above (the indigo first taken, #3F3378, was
+     Laozi's, placed the same day). THE EURIPIDES TEST: held 19 or more from the Chinese books read beside it (Laozi,
+     the Liezi, Confucius, Mencius, the Xunzi, the Mozi, Sun Tzu, Faxian, Cao Xueqin, Wu Cheng'en, Luo Guanzhong): this
+     dark olive stands 11.3 from its nearest, Frederick Douglass, 34.4 from the nearest companion, Confucius, 88.6 from
+     Laozi, and reads 5.67:1. */
+  "Zhuangzi": "#334E00",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -19962,6 +19969,44 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Book",
       count: 7,
       total: 7,
+    },
+    {
+      id: "zhuangzi",
+      title: "Zhuangzi",
+      subtitle: "The Writings of Kwang-dze",
+      author: "Zhuangzi",
+      /* Zhuang Zhou taught in the fourth century BCE; the Outer and Miscellaneous Books are his school's, after him. */
+      written: "4th–3rd century BCE",
+      year: -400,
+      added: "2026-12-03",
+      tradition: "China",
+      form: "Philosophy",
+      translator: "James Legge",
+      edition: "The Sacred Books of the East, Vols. XXXIX and XL: The Texts of Tâoism, Parts I and II, Clarendon Press, Oxford, 1891",
+      /* Legge d. 1897: public domain everywhere. */
+      rights:
+        "Public domain worldwide. James Legge published this translation at Oxford in 1891 — before 1929, so its " +
+        "United States copyright has expired — and he died in 1897, so it is out of copyright wherever the term runs " +
+        "for the author's life plus seventy or even a hundred years. The Chinese work is more than two thousand years " +
+        "old. Legge's introduction, his notes on each Book and his footnotes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/sacredbooksofeas39oxfo",
+      /* NO TRANSCRIPTION EXISTS: read off four OCRs of each of the two 1891 volumes by the `ocrvote` layout. The
+         thirty-three Books in Guo Xiang's three groups. */
+      chapterWord: "Book",
+      count: 33,
+      parts: [
+        { n: 1, label: "Part I", note: "Books I–VII, the Inner Books" },
+        { n: 2, label: "Part II", note: "Books VIII–XXII, the Outer Books" },
+        { n: 3, label: "Part III", note: "Books XXIII–XXXIII, the Miscellaneous Books" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the About text and all 33 Books (book-gloss-sweep, 35 keys,
+         Dec 2026). SHANG is the state of Shang (Song), not the dynasty; HUIZI is the philosopher, not the Song paper
+         money; the SOUTHERN OCEAN and NORTH SEA are the mythical seas of the Books, not Antarctica's or Europe's; the
+         PENUMBRA is the shadow's shadow of a parable and EVOLUTION Legge's gloss on the great Machinery; ANT is
+         Ant-hill, a place; the rest are common words other books switch off as well. */
+      glossOff: ["Shang_dynasty", "Huizi_(currency)", "Southern_Ocean", "North_Sea", "Penumbra", "Evolution", "Ant",
+        "Earth", "Horse", "Bird", "Wolf", "Water", "Truth"],
     },
     {
       id: "ibn-battuta-travels",

@@ -3103,13 +3103,19 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   before it throws. `opt.starRow` takes a row of two to four short, spread, indented tokens with one star-like glyph
   (the scans read his asterisks as `♦ 米 水 % *`) as a section break — and a star row always ends a note run, or the note
   swallowed the body after it. The wiki's transcription (it rewords Giles in about 270 places) was used only to audit.
+- **Legge's *Zhuangzi* (Dec 2026)** added two more, both inert unless declared: `verseShort` makes a verse row a SHORT row
+  only (a full-width row measured deep was a column the OCR set off its edge — forty mid-sentence rows had become
+  verse), and `preHead` (a RegExp) drops a block above a chapter's head on its opening leaf that is the work's own
+  title. `ocr.post(got, BOOK)` is the entry's own pass over the voted chapters, before its `reFixes`: the Zhuangzi's
+  `zhuangziPost` puts each Book's first words in place of its title rows, sets Legge's paragraph numbers at a
+  paragraph's head, drops the footnote figures, reads his Ȝ as d and places the single quotation marks.
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 
 Re-run after touching: `node .claude/fetch-book.js xunzi`, `node .claude/fetch-book.js mozi` and
-`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` and `node .claude/fetch-book.js liezi` (cached; the output should be byte-identical to the committed files —
+`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` `node .claude/fetch-book.js liezi` and `node .claude/fetch-book.js zhuangzi` (cached; the output should be byte-identical to the committed files —
 see the Xunzi note above), check that every `refix`
-fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters" / "37 chapters" (14 + 12 + 11 over the three volumes), "7 chapters" with "117 note(s) lifted from the small type" and 50 star breaks, "18 row(s) of asterisks", and `node .claude/book-audit.js`.
+fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters" / "37 chapters" (14 + 12 + 11 over the three volumes), "7 chapters" with "117 note(s) lifted from the small type" and 50 star breaks, "33 chapters" (17 + 16), "18 row(s) of asterisks", and `node .claude/book-audit.js`.
 
 
 ## `prep: "ebbinghaus"` — a report of experiments: tables, formulas, numbered sections (Nov 2026, Ebbinghaus's Memory)
