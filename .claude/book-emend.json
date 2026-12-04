@@ -716,6 +716,10 @@
   {"ch":9,"in":"text","from":"came to the same concluson in","to":"came to the same conclusion in","kind":"typo","why":"dropped letter; non-word"},
   {"ch":14,"in":"text","from":"in the same indivividual embryo","to":"in the same individual embryo","kind":"typo","why":"a syllable doubled; non-word"}
  ],
+ "diaz-conquest-new-spain": [
+  {"ch":2,"in":"text","from":"called Beruardino Miguez","to":"called Bernardino Miguez","kind":"scan misreading","why":"n read as u; non-word, the name Bernardino"},
+  {"ch":184,"in":"text","from":"one of the brigantiues with","to":"one of the brigantines with","kind":"scan misreading","why":"n read as u; non-word, 'brigantines' 128 times in the book"}
+ ],
  "diodorus-library": [
   {"ch":12,"in":"text","from":"usual punishment, fledfor refuge","to":"usual punishment, fled for refuge","kind":"run-together","why":"'fled for' run together"},
   {"ch":15,"in":"text","from":"were unworthy offirst rank","to":"were unworthy of first rank","kind":"run-together","why":"'of first' run together"},
@@ -4919,5 +4923,11 @@
   {"ch":14,"in":"text","from":"reflectively, \"Too had, too bad","to":"reflectively, \"Too bad, too bad","kind":"scan misreading","why":"b read as h; the phrase is repeated; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'Too bad, too bad'"},
   {"ch":16,"in":"text","from":"vouchsafe that this my hook fall not","to":"vouchsafe that this my book fall not","kind":"scan misreading","why":"b read as h; 'this my hook' cannot be meant; the first edition's scan (archive.org soulsblackfolke01boisgoog) reads 'this my book'"},
   {"ch":3,"in":"text","from":"The~annals of this Ninth Crusade","to":"The annals of this Ninth Crusade","kind":"typo","why":"a tilde typed for a space"}
+ ],
+ "froissart-chronicles": [
+  {"ch":3,"in":"text","from":"the king o£ England","to":"the king of England","kind":"typo","why":"a pound sign keyed for f; non-word"},
+  {"ch":3,"in":"text","from":"men o£ arms","to":"men of arms","kind":"typo","why":"a pound sign keyed for f; non-word"},
+  {"ch":16,"in":"text","from":"the lord d'Aubrecieourt rescued","to":"the lord d'Aubrecicourt rescued","kind":"scan misreading","why":"c read as e; the name is d'Aubrecicourt five times elsewhere in the book"},
+  {"ch":26,"in":"note","from":"Hospitallers had suceeded","to":"Hospitallers had succeeded","kind":"typo","why":"letter lost; non-word"}
  ]
 }

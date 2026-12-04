@@ -1,5 +1,5 @@
 {
- "about": "Commons files already LOOKED AT for a card and rejected, by the picture rounds of PRs #902, #905, #912, #919, #923 and the round after them (Dec 2026). A later round skips these files for that card; a different file for the card may still be tried. Lead images of earlier rounds are included where the file name was known. Not part of the site.",
+ "about": "Commons files already LOOKED AT for a card and rejected, by the picture rounds of PRs #902, #905, #912, #919, #923, #929, #934 and the round after them (Dec 2026). A later round skips these files for that card; a different file for the card may still be tried. Lead images of earlier rounds are included where the file name was known. Not part of the site.",
  "rejected": {
   "astro-094": [
    "NASA-14114-HubbleSpaceTelescope-DebrisDisks-20140424.jpg",
@@ -83,8 +83,20 @@
    "Rigvedic geography.jpg",
    "Sarasvati river.jpg"
   ],
+  "in-060": [
+   "The Rig Veda.jpg"
+  ],
   "in-071": [
    "1200-1000 BCE, Vajasneyi samhita sample i, Shukla Yajurveda, Sanskrit, Devanagari.jpg"
+  ],
+  "in-075": [
+   "Guru and DiscipleI.jpg"
+  ],
+  "in-103": [
+   "Buddhist Ordination Ceremony.jpg"
+  ],
+  "in-108": [
+   "Four Scenes from the Life of the Buddha - Parinirvana - Kushan dynasty, late 2nd to early 3rd century AD, Gandhara, schist - Freer Gallery of Art - DSC05119.JPG"
   ],
   "in-117": [
    "Chandragupt maurya Birla mandir 6 dec 2009 (31) (cropped).JPG",
@@ -116,6 +128,9 @@
    "Relics of Mahinda Thera at Wat Pathum Wanaram Temple, Bangkok (2025) 11.jpg",
    "Mihintale Mahindas bett 2017-10-16 (28).jpg",
    "Rajagala Archaeological Site 5.jpg"
+  ],
+  "in-140": [
+   "Dhamma Mahaamaataa.jpg"
   ],
   "in-149": [
    "Lomas Rishi entrance.jpg",
@@ -221,6 +236,9 @@
    "Last tanka poems by Miyazawa Kenji.jpg",
    "Ceremony of the Utakai Hajime around 1950.jpg"
   ],
+  "in-331": [
+   "Talisman Louvre MAO905.jpg"
+  ],
   "in-358": [
    "Karnataka topo deu.png"
   ],
@@ -249,6 +267,9 @@
   "jp-110": [
    "Wooden tablets (copy) in 7-8th c.jpg"
   ],
+  "jp-131": [
+   "Japanese embassy to the Tang court.jpg"
+  ],
   "jp-183": [
    "Taira no Masakado 01.jpg",
    "Sagami Jiro and Taira no Masakado Attacking an Opponent on Horseback LACMA M.84.31.433.jpg",
@@ -264,6 +285,9 @@
   "jp-261": [
    "Emperor Go-Kameyama.jpg"
   ],
+  "jp-268": [
+   "Kanto Kubos-Mansion-in-Kamakura.jpg"
+  ],
   "jp-274": [
    "Jigenin Izumisano02s3872.jpg",
    "HineJinjaHonden.jpg",
@@ -272,6 +296,9 @@
    "Hinenosyou3.JPG",
    "Hinenosyou4.JPG",
    "Hinenosyou5.JPG"
+  ],
+  "jp-283": [
+   "Strings for night firing.jpg"
   ],
   "jp-290": [
    "Sousetsubon fushikaden 7 part.PNG"
@@ -334,6 +361,9 @@
    "Hungarian migration.png",
    "Mansi people. Bronze items used as amulets and offerings to spirits. 1909-1910 years 02.jpg"
   ],
+  "ru-105": [
+   "Mongol Rider with Administrator.jpg"
+  ],
   "ru-166": [
    "Facial Chronicle - b.16, p. 462 - Great standing on the Ugra.jpg"
   ],
@@ -349,17 +379,29 @@
    "Serbian Double Eagle Serb Dynasty Nemanjic Ljubostinja monastery.png",
    "Serbian Double Eagle Serb Dynasty Nemanjic Žiča monastery.png"
   ],
+  "ru-207": [
+   "Siege of Narva 1558.jpg"
+  ],
+  "ru-213": [
+   "Oprichnik by Vasnetsov.jpg"
+  ],
   "ru-215": [
    "Facial Chronicle - b.22, p. 202.gif"
   ],
   "ru-244": [
    "RU COA Lyapunow IV, 16.png"
   ],
+  "ru-265": [
+   "Meshcherinov.jpg"
+  ],
   "ru-268": [
    "Osada Liahovich 1660.jpg"
   ],
   "ru-282": [
    "Capture of Azov 1696.png"
+  ],
+  "ru-283": [
+   "Member of Grand Embassy of Peter the Great by Flemish anonim (1687, priv.coll).png"
   ],
   "ru-354": [
    "1800 Novoros gov.jpg",
@@ -373,6 +415,9 @@
    "Дом-музей Емельяна Пугачева - panoramio (12).jpg",
    "Перов Суд Пугачева (ГИМ).jpg"
   ],
+  "ru-366": [
+   "Viktor Kovalyov (mid-19th century) Last Rada on Sich.jpg"
+  ],
   "ru-396": [
    "Gulistan-Treaty.jpg"
   ],
@@ -382,8 +427,14 @@
   "ru-435": [
    "B pokrovsky kazn 1849.jpg"
   ],
+  "ru-485": [
+   "Branobel.jpg"
+  ],
   "ru-510": [
    "May Laws (1898).jpg"
+  ],
+  "ru-511": [
+   "Bloody Sunday in 1905 by Wojciech Kossak.png"
   ],
   "ru-513": [
    "St. Petersburg academy.jpg",
@@ -392,8 +443,17 @@
   "ru-555": [
    "Manifestation of war veterans and invalids in Petrograd on Apr 17 1917 against Lenin arrival.jpg"
   ],
+  "ru-556": [
+   "Выступление Ленина с Апрельскими тезисами в Таврическом дворце.gif"
+  ],
+  "ru-600": [
+   "Rastrel.jpg"
+  ],
   "ru-609": [
    "Fires in Bukhara 1920.jpg"
+  ],
+  "ru-639": [
+   "ALAGolod.jpg"
   ],
   "ru-648": [
    "NKVD Order No. 00447.jpg"
@@ -402,6 +462,24 @@
    "Road of life. 1941 December.jpg",
    "Broken circle element.JPG",
    "Locomotive at Petrokrepost station (monument).jpg"
+  ],
+  "ru-676": [
+   "Расчет советской 76,2-мм пушки ЗиС-3 ведет огонь в Сталинграде. Ноябрь 1942 г.jpg"
+  ],
+  "ru-683": [
+   "Pražská ofenzíva.jpg"
+  ],
+  "ru-689": [
+   "Заместитель командира 46-го гвардейского НБАП С. Амосова ставит боевую задачу летчикам.jpg"
+  ],
+  "ru-707": [
+   "Mao Tsé-toung, portrait en buste, assis, faisant face à Nikita Khrouchtchev, pendant la visite du chef russe 1958 à Pékin.jpg"
+  ],
+  "ru-724": [
+   "West and East Germans at the Brandenburg Gate in 1989.jpg"
+  ],
+  "ru-739": [
+   "Russian troops on their way to Grozny, 1999.jpg"
   ],
   "ru-752": [
    "Land ocean ice cloud hires.jpg"
@@ -442,6 +520,12 @@
   "ru-779": [
    "West Siberia oil and gas fields.png"
   ],
+  "ru-783": [
+   "Pavlovsky Posad Market Square 1900s.jpg"
+  ],
+  "ru-792": [
+   "İdel-Ural tatarları.jpg"
+  ],
   "ru-806": [
    "Map of North Caucasus.png",
    "Life expectancy in Russia -North Caucasus.png",
@@ -462,6 +546,15 @@
    "Denver International Airport Main Terminal early morning1.jpg",
    "Pavilion Hotel.jpg"
   ],
+  "ru-857": [
+   "Старообрядцы Русский-север.jpg"
+  ],
+  "ru-868": [
+   "Ченці - криваві вороги трудящих.jpg"
+  ],
+  "ru-899": [
+   "Окрошка Okroshka 05.jpg"
+  ],
   "ru-900": [
    "Smirnoff Red Label 8213.jpg",
    "Erica's Vodka Sauce - 16784035738.jpg",
@@ -471,6 +564,9 @@
    "Flessen drank.jpg",
    "UkrainianVodkaStill.jpg"
   ],
+  "ru-901": [
+   "Ryabushkin merchant 17.JPG"
+  ],
   "ru-902": [
    "I. Nivinskiy - Women, Go into Cooperatives (1918) 2.jpeg"
   ],
@@ -479,8 +575,23 @@
    "Orenburg, Orenburg Oblast, Russia - panoramio.jpg",
    "Усадьба Саламатиных.JPG"
   ],
+  "ru-933": [
+   "Alexandre Benois 004.jpg"
+  ],
   "ru-934": [
    "Lermontov's poem 'On the death of the poet', 1837.jpg"
+  ],
+  "ru-996": [
+   "Nijinsky - Poster-2008-17-08.jpeg"
+  ],
+  "us-108": [
+   "Francisco Hernandez Giron 2.jpg"
+  ],
+  "us-116": [
+   "La Vérendrye.jpg"
+  ],
+  "us-130": [
+   "Sickness at Jamestown pp41 historyofvirgini00smith 0047 1898.jpg"
   ],
   "us-151": [
    "Anne Hutchinson statue.jpeg",
@@ -498,8 +609,26 @@
    "British Empire 1897.jpg",
    "Kitfry-1-.jpg"
   ],
+  "us-197": [
+   "WCJefferys Battle of Grand Pre.png"
+  ],
+  "us-199": [
+   "Washington the soldier.jpg"
+  ],
   "us-219": [
    "Captain Preston addresses the troops.jpg"
+  ],
+  "us-221": [
+   "Liberty Tree.jpg"
+  ],
+  "us-226": [
+   "Flickr - USCapitol - The First Continental Congress, 1774.jpg"
+  ],
+  "us-247": [
+   "BattleofLongisland.jpg"
+  ],
+  "us-257": [
+   "The Battle of Cowpens by Don Troiani (cropped).jpg"
   ],
   "us-268": [
    "Surrender of Lord Cornwallis.jpg",
@@ -512,6 +641,12 @@
    "Deborah Sampson Gannett. Robert Shurtleff. The female soldier, service 1781-1783 - DPLA - 190857378f4057e49dfdda7424135002.jpg",
    "Deborah Sampson Gannett House, East Street, Sharon, Mass. - DPLA - 140d51deac5a798216a1eb7b348189b2.jpg",
    "Sharon-public-library.jpeg"
+  ],
+  "us-325": [
+   "USSConstellationVsInsurgente.jpg"
+  ],
+  "us-382": [
+   "Democracy-1832-1864-Jackson.jpg"
   ],
   "us-407": [
    "Mexican Cession.png",
@@ -531,8 +666,17 @@
    "Incendie de la Plaine du Cap. Massacre des Blancs par les esclaves noirs révoltés. France militaire. Martinet et Masson.jpg",
    "Wooden rice mortar 3.jpg"
   ],
+  "us-546": [
+   "Thomas Hicks - Leopold Grozelier - Presidential Candidate Abraham Lincoln 1860.jpg"
+  ],
+  "us-548": [
+   "Image OfficialDemocrat.png"
+  ],
   "us-550": [
    "An address - setting forth the declaration of the immediate causes which induce and justify the secession of Mississippi from the Federal Union and the ordinance of secession (IA addresssettingfo01miss).pdf"
+  ],
+  "us-554": [
+   "Alexander Hamilton Stephens.jpg"
   ],
   "us-563": [
    "Scott-anaconda.jpg"
@@ -545,6 +689,9 @@
   ],
   "us-581": [
    "New orleans 1862.jpg"
+  ],
+  "us-591": [
+   "Francis Lieber - Brady-Handy.jpg"
   ],
   "us-594": [
    "Battle of Hampton Roads 3g01752u (cropped).jpg"
@@ -560,6 +707,18 @@
    "Gullah basket.JPG",
    "Wooden rice mortar 3.jpg"
   ],
+  "us-672": [
+   "Wyoming women voting.jpg"
+  ],
+  "us-673": [
+   "Exodusters on a Mississippi levee, c. 1897.jpeg"
+  ],
+  "us-693": [
+   "A321 final assembly (9351765668).jpg"
+  ],
+  "us-695": [
+   "View of Willis Tower, formerly known as Sears Tower Designed and built in 1973 by the architectural firm Skidmore, Owings & Merrill for Sears, Roebuck & Company, the world's largest retailer LCCN2011631755.tif"
+  ],
   "us-697": [
    "8 HOUR DAY SIGNS LOC hec.07566.tif"
   ],
@@ -572,6 +731,21 @@
    "Shady Dr East brick houses Lebo jeh.jpg",
    "Toronto Transit Co. car No. 2438 (Queen-Woodbine), Connaught Ave. looking south from Queen Street.jpg"
   ],
+  "us-774": [
+   "Suffragists Parade Down Fifth Avenue, 1917.JPG"
+  ],
+  "us-784": [
+   "Tulsa Aftermath.jpg"
+  ],
+  "us-837": [
+   "Victims of the Zoot Suit Riots.jpg"
+  ],
+  "us-840": [
+   "Time, 3-22 p.m, December 2, 1942. Place, Racquets Court under West Stands of Stagg Field, University of Chicago.... - NARA - 542144.tif"
+  ],
+  "us-842": [
+   "Trinity shot color.jpg"
+  ],
   "us-855": [
    "Crocodylus acutus mexico 02.jpg"
   ],
@@ -583,23 +757,56 @@
    "2022-07-31 12 16 28 View west along Interstate 76 (Pennsylvania Turnpike Philadelphia Extension) just west of Exit 320 in Charlestown Township, Chester County, Pennsylvania.jpg",
    "Interstate 5 in the Central Valley.jpg"
   ],
+  "us-886": [
+   "Burroughs1983 crop b.jpg"
+  ],
+  "us-918": [
+   "Martin Luther King Jr National Historic Site (36233249121).jpg"
+  ],
+  "us-922": [
+   "Abernathy Children on front line leading the SELMA TO MONTGOMERY MARCH for the RIGHT TO VOTE.JPG"
+  ],
   "us-932": [
    "Tonkingunboats.jpg"
   ],
   "us-945": [
    "My Lai massacre woman and children.jpg"
   ],
+  "us-947": [
+   "Daniel Ellsberg at Boston federal building, 1971.jpg"
+  ],
   "us-948": [
    "Helicopter evacuation of Saigon atop 22 Gia Long Street.webp"
   ],
+  "us-956": [
+   "Cesar chavez visita a colegio cesar chavez.jpg"
+  ],
+  "ww2-202": [
+   "Sir Winston Churchill - 19086236948 (cropped2).jpg"
+  ],
+  "ww2-309": [
+   "Bundesarchiv Bild 101I-457-0065-36, Russland, Panzer VI (Tiger I) und T34.jpg"
+  ],
   "ww2-411": [
    "IJA, Battle of Changsha, China, September 1939.jpg"
+  ],
+  "ww2-413": [
+   "Japanese soldiers burn village.png"
+  ],
+  "ww2-722": [
+   "Sobibór extermination camp (crop).jpg"
   ],
   "ww2-753": [
    "Sobibor extermination camp view, summer 1943 (retouched).jpg"
   ],
   "ww2-770": [
    "Dworzec Gdański i płonące getto 1943.jpg"
+  ],
+  "ww2-785": [
+   "Marcharmenians.jpg"
+  ],
+  "ww2-790": [
+   "Советские солдаты общаются с детьми, освобожденными из Освенцима.jpeg"
   ],
   "ww2-801": [
    "Japanese atrocities. Philippines, China, Burma, Japan - NARA - 292598.jpg"
@@ -617,6 +824,9 @@
   ],
   "ww2-866": [
    "Approval of National Mobilization Law.jpg"
+  ],
+  "ww2-878": [
+   "Hyundai car assembly line.jpg"
   ],
   "ww2-882": [
    "Radar antenna.jpg"
