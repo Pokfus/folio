@@ -13726,6 +13726,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      dark olive stands 11.3 from its nearest, Frederick Douglass, 34.4 from the nearest companion, Confucius, 88.6 from
      Laozi, and reads 5.67:1. */
   "Zhuangzi": "#334E00",
+  /* Dec 2026, adding Froissart's Chronicles: the Xunzi's sweep (step 1 over L 12.3–47.8, chroma 18–85, at least 4.5:1 on
+     the tightest light paper, #DAD8CF), maximising the CIE76 distance from the 137 inks here. THE EURIPIDES TEST: held 19
+     or more from Chaucer, Bede, Marco Polo, Ibn Battuta, Gibbon, Einhard and Gregory of Tours, read beside it, this dark
+     ochre stands 12.0 from its nearest, Vyasa, 29.9 from the nearest of those, and reads 4.64:1. */
+  "Jean Froissart": "#815301",
   /* Dec 2026, adding Bernal Díaz's True History: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on
      both tightest light papers, #CBC9BF and #DAD8CF), maximising the CIE76 distance from the 137 inks above. THE
      EURIPIDES TEST: held 19 or more from the books read beside it (Columbus, Las Casas): this near-black plum stands
@@ -20886,6 +20891,42 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 40,
       total: 40,
+    },
+    {
+      id: "froissart-chronicles",
+      title: "The Chronicles of Froissart",
+      subtitle: "Crécy, Poitiers, the Peasants' Revolt and Otterburn",
+      author: "Jean Froissart",
+      // the volume's introductory note: the first book written in its earliest form by 1369, revised to his death (c. 1410)
+      written: "c. 1369–1400; translated 1523–1525",
+      year: 1369,
+      added: "2026-12-04",
+      tradition: "Medieval Europe",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Froissart died about 1410
+      glossUntil: 1410,
+      translator: "John Bourchier, Lord Berners",
+      edition: "The Chronicles of Froissart, translated by John Bourchier, Lord Berners, edited by G. C. Macaulay (Macmillan, 1895), four narratives in Chronicle and Romance: Froissart, Malory, Holinshed, The Harvard Classics, edited by Charles W. Eliot, P. F. Collier & Son, New York, 1910",
+      /* Froissart d. c. 1410; Berners's translation 1523–25, Berners d. 1533; Macaulay's edition 1895, Macaulay d. 1915;
+         Gutenberg 13674's transcription of the Harvard Classics volume of 1910. A selection: four narratives, 34
+         chapters. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Jean Froissart wrote his Chronicles in French in the late fourteenth century and died about " +
+        "1410. Lord Berners's English translation was printed in 1523–25; G. C. Macaulay's edition of it was " +
+        "published in 1895 and these four narratives from it in the Harvard Classics in 1910. The text is Project " +
+        "Gutenberg's transcription of the 1910 volume.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/13674",
+      /* NO `origLang`: Froissart's French is not carried. One chapter per printed head, under Berners's titles. */
+      chapterWord: "Chapter",
+      count: 34,
+      total: 34,
+      parts: [
+        { n: 1, label: "The Campaign of Crécy", note: "1346: Normandy, Caen, Blanche-taque, Crécy" },
+        { n: 2, label: "The Battle of Poitiers", note: "1356: the battle and King John taken" },
+        { n: 3, label: "Wat Tyler's Rebellion", note: "1381: the Peasants' Revolt in Kent, Essex and London" },
+        { n: 4, label: "The Battle of Otterburn", note: "1388: Douglas and Percy on the Border" },
+      ],
     },
   ];
   const BOOK_BY_ID = {};

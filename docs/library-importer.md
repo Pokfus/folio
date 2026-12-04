@@ -4129,6 +4129,23 @@ Joly's translation (chapters 1–56, all he published) is two Gutenberg plain-te
 Re-run after touching: `node .claude/fetch-book.js dream-of-the-red-chamber` (cached), check "56 chapters from 2 files",
 "373 wrapped line(s) joined", "648 of 648 declared names", no warning, and "2 of 2 emendation(s) fired".
 
+## The `froissart` layout — four narratives out of a plain-text Gutenberg anthology (Dec 2026, Froissart's Chronicles)
+
+Wikisource has no English Froissart, only links to the scans of Johnes's twelve volumes (1805). The text is Project
+Gutenberg 13674, the Harvard Classics' *Chronicle and Romance* (New York, 1910), whose first part reprints four narratives
+of Lord Berners's translation in G. C. Macaulay's Globe edition (1895), with his notes (`url` on PGLAF's mirror;
+gutenberg.org answered 503). It is a SELECTION, 34 chapters, and the front matter says so. `extractFroissart` reads it:
+- **The file is a whole volume**: cut from the first narrative label (`sections[0]`) to the head of Malory's Holy Grail
+  (`stopAt`), each alone in its block once. Eliot's introductory note above it is the series editor's and is not carried.
+- **A block wholly in capitals is a head.** The four `sections` labels open the parts and are no chapters; every other is a
+  chapter head (up to five wrapped lines), joined and title-cased for the tab (`du Fay`, `Blanche-taque` as the body spells
+  them). The chapter count and each part's range must match the entry.
+- **An indented block is a note**, `[N]`, numbered from 1 per chapter and printed after the paragraph citing it; it throws on
+  an indented block that opens on no `[N]`, and warns on a marker with no note or a note nothing cites.
+- Macaulay's round brackets (words he supplies from the French) stay. Four slips are rows in `book-emend.json`.
+
+Re-run after touching: `node .claude/fetch-book.js froissart-chronicles` (cached as `en-text.txt`), check "34 chapters, 136
+paragraphs, 86 notes (86 markers), 1 italic passage(s), 4 dash(es)", no warnings, and the emendations on the lock's digest.
 ## `layout: "lockhart"` — two Gutenberg HTML volumes, every note at the end of its volume (Dec 2026, Bernal Díaz)
 
 Bernal Díaz's *True History of the Conquest of New Spain* in John Ingram Lockhart's translation of 1844 (from Remón's

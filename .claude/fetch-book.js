@@ -30272,6 +30272,88 @@ const BOOKS = {
       "Of the Provinces of Florida", "Of the Plate-River, That Is, the Silver-River",
       "Of the Vast Kingdoms and Spatious Provinces of Perusia", "Of the New Kingdom of Granada"][n - 1],
   },
+  "froissart-chronicles": {
+    title: "The Chronicles of Froissart",
+    subtitle: "Crécy, Poitiers, the Peasants' Revolt and Otterburn",
+    author: "Jean Froissart",
+    translator: "John Bourchier, Lord Berners",
+    edition: "The Chronicles of Froissart, translated by John Bourchier, Lord Berners, edited by G. C. Macaulay (Macmillan, 1895), four narratives in Chronicle and Romance: Froissart, Malory, Holinshed, The Harvard Classics, edited by Charles W. Eliot, P. F. Collier & Son, New York, 1910",
+    written: "c. 1369–1400; translated 1523–1525",
+    year: 1369,
+    /* ---------- THE LICENCE, AND WHAT THE TEXT IS ----------
+       Froissart (born at Valenciennes in 1337, died about 1410) wrote and kept revising the Chronicles from the 1360s
+       to the end of his life; the volume's own introductory note says the first book was written in its earliest form
+       by 1369. Lord Berners's English translation was printed by Pynson in 1523–25; Berners died in 1533. G. C.
+       Macaulay (d. 1915) edited it into one volume for Macmillan's Globe series in 1895, with notes, and the Harvard
+       Classics (New York, 1910) reprinted four of its narratives with those notes. All public domain everywhere. The
+       text is Project Gutenberg 13674 (Distributed Proofreaders, from Million Book Project images), read in its UTF-8
+       plain text on PGLAF's mirror because gutenberg.org answered 503. Wikisource has no transcription of any English
+       Froissart, only links to the scans of Johnes's translation (1805). NOT TAKEN: Eliot's introductory note (the
+       series editor's), the frontispiece, and the volume's Malory and Holinshed. This is a SELECTION — four
+       narratives, 34 of the chapters of a work that runs to several hundred — and the front matter says so. */
+    rights:
+      "Public domain. Jean Froissart wrote his Chronicles in French in the late fourteenth century and died about " +
+      "1410. Lord Berners's English translation was printed in 1523–25; G. C. Macaulay's edition of it was " +
+      "published in 1895 and these four narratives from it in the Harvard Classics in 1910. The text is Project " +
+      "Gutenberg's transcription of the 1910 volume.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/13674",
+    url: "https://gutenberg.pglaf.org/1/3/6/7/13674/13674-0.txt",
+    layout: "froissart",
+    // the four narrative labels, each alone in its block, once, in order; and the head of the next work in the volume
+    sections: ["THE CAMPAIGN OF CRECY", "THE BATTLE OF POITIERS", "WAT TYLER'S REBELLION", "THE BATTLE OF OTTERBURN"],
+    stopAt: "THE HOLY GRAIL FROM THE BOOK OF KING ARTHUR",
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every fact in it about the
+       narratives was read off this text (the fleet at Hampton bound for Gascony and turned to Normandy by Godfrey of
+       Harcourt; Caen; the ford of Blanche-taque; the Genoese crossbowmen at Crécy, the blind king of Bohemia led into
+       the battle with his knights' reins tied to his, the prince left to win his spurs; the cardinal of Périgord's
+       mediation before Poitiers, King John taken and served at supper by the prince, Audley's gift to his squires;
+       John Ball's Sunday sermons, Wat Tyler and Jack Straw, Mile End, Smithfield, the mayor's stroke and John
+       Standish; the Douglas and Percy's pennon at Newcastle, Otterburn, Froissart's witnesses at Orthez and his own
+       stay at Dalkeith, the earl's burial at Melrose). Froissart's life is the volume's introductory note; Berners's
+       and Macaulay's dates are the standard ones. */
+    about: [
+      "<b>The Chronicles of Froissart</b> are the history of the wars of England, France, Scotland, Spain and the " +
+        "Low Countries in the fourteenth century — the first half of what was later called the Hundred Years' War — " +
+        "written by Jean Froissart, a poet and clerk of Valenciennes in Hainault. Froissart served Queen Philippa, " +
+        "the Hainaulter wife of Edward III of England, travelled the courts of Europe, and gathered his story, " +
+        "as he says here, from the knights and squires who had fought and the heralds who had watched. He began " +
+        "the Chronicles young, had the first book written by 1369, and kept enlarging and revising them until " +
+        "his death, about 1410.",
+      "This is not the whole work, which fills several volumes, but four of its most famous narratives. " +
+        "<b>The Campaign of Crécy</b> (1346): Edward III's fleet sails from Hampton for Gascony, is turned toward " +
+        "Normandy by Godfrey of Harcourt, takes Caen, forces the ford of Blanche-taque across the Somme and meets " +
+        "Philip VI at Crécy, where the Genoese crossbowmen break before the English archers, the blind king of " +
+        "Bohemia rides into the battle with his knights' bridles tied to his own, and Edward will not send help " +
+        "to his son, the prince of Wales, so that the boy may win his spurs. <b>The Battle of Poitiers</b> " +
+        "(1356): the cardinal of Périgord rides between the hosts trying to make peace; the prince wins; King John " +
+        "of France is taken, and the prince serves him at supper the same night.",
+      "<b>Wat Tyler's Rebellion</b> (1381): the priest John Ball preaches on Sundays that all men came from Adam " +
+        "and Eve, the commons of Kent and Essex rise under Wat Tyler and Jack Straw, enter London and kill the " +
+        "archbishop of Canterbury, and meet the young Richard II at Mile End and at Smithfield, where the mayor of " +
+        "London strikes Tyler from his horse. Froissart wrote as a courtier, and his account is " +
+        "hostile to the rebels. <b>The Battle of Otterburn</b> (1388): the earl of Douglas wins Sir Henry " +
+        "Percy's pennon before Newcastle, Percy follows him to Otterburn, and the Scots win a night battle in " +
+        "which Douglas is killed and both Percys are taken. Froissart heard of it from English and Scottish " +
+        "witnesses, and had stayed as a young man in the house of the earl's father.",
+      "The translation is the Tudor English of John Bourchier, Lord Berners, printed in " +
+        "1523–25, in the text of G. C. Macaulay's one-volume edition (1895), whose modernised " +
+        "spelling it keeps — <i>Cressy</i>, <i>Genoways</i> for the Genoese, <i>brent</i> for burned, " +
+        "<i>battles</i> for the divisions of an army. The notes are Macaulay's, often setting Berners beside " +
+        "Froissart's French or correcting his figures; the words in round brackets are Macaulay's too. The " +
+        "chapter titles are Berners's. Not included: the introductory note of the Harvard Classics, whose " +
+        "volume of 1910 is the source, and the rest of the Chronicles.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 34 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "The Campaign of Crécy", from: 1, to: 12 },
+      { n: 2, label: "The Battle of Poitiers", from: 13, to: 23 },
+      { n: 3, label: "Wat Tyler's Rebellion", from: 24, to: 27 },
+      { n: 4, label: "The Battle of Otterburn", from: 28, to: 34 },
+    ],
+    minChars: 1200,
+  },
   "breasted-ancient-records": {
     title: "Ancient Records of Egypt",
     subtitle: "Historical Documents from the Earliest Times to the Persian Conquest",
@@ -41220,6 +41302,89 @@ function extractLasCasas(text, book, warn) {
       html.push(p);
     }
     return { n: k + 1, html: html.join("\n") };
+  });
+  return { chapters, counts: c };
+}
+/* ---------- FROISSART'S CHRONICLES (Berners, ed. Macaulay) — one narrative out of a plain-text Gutenberg anthology ----------
+   (Dec 2026; `layout: "froissart"`.) Gutenberg 13674 is the Harvard Classics volume 35, *Chronicle and Romance*
+   (P. F. Collier & Son, New York, 1910), whose first part is four narratives of Lord Berners's translation (1523–25)
+   in G. C. Macaulay's text (the Globe edition, Macmillan, 1895), with Macaulay's notes. What it settled, each a
+   quiet failure if missed:
+   · THE FILE IS A WHOLE VOLUME: the Chronicles are cut from the first of the four narrative labels (`sections`,
+     "THE CAMPAIGN OF CRECY") to the head of the next work (`stopAt`, Malory's Holy Grail), each standing once.
+     Eliot's introductory note above it is the series editor's and is not carried.
+   · A BLOCK SET WHOLLY IN CAPITALS is a head. One of the four `sections` labels opens a part and is no chapter
+     (its block must stand once, in order); every other is a chapter head, wrapped over up to five lines, which is
+     joined and given in title case as the tab's title (Macaulay's spellings kept: Cressy, Brent, Scrimmish).
+     The count of heads must be the entry's, and each section's chapters its `parts` range.
+   · AN INDENTED BLOCK is a note: `[N]` opens it, numbered from 1 in each chapter, printed after the paragraph that
+     cites it. A note goes to the chapter whose marker cites it, in the order cited; a marker with no note, or a note
+     nothing cites, is warned about. Every indented block opens on a `[N]`, or it throws.
+   · Underscores are italic, `--` a dash; Macaulay's round brackets (words he supplies from the French) stay. */
+function extractFroissart(text, book, warn) {
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const tc = (s) => require("./book-emend.js").titleCase(s);
+  let t = text.replace(/\r\n?/g, "\n");
+  const c = { paras: 0, notes: 0, marks: 0, italics: 0, dashes: 0, heads: 0 };
+  const blocks = t.split(/\n[^\S\n]*\n/).map((b) => b.split("\n").filter((l) => l.trim())).filter((ls) => ls.length);
+  const once = (s) => {
+    const hits = blocks.map((ls, i) => (ls.length === 1 && ls[0].trim() === s ? i : -1)).filter((i) => i >= 0);
+    if (hits.length !== 1) throw new Error("froissart: the line " + JSON.stringify(s) + " stands alone in " + hits.length + " block(s), not 1");
+    return hits[0];
+  };
+  const secAt = book.sections.map(once);
+  secAt.forEach((i, k) => { if (k && i <= secAt[k - 1]) throw new Error("froissart: the section " + JSON.stringify(book.sections[k]) + " is out of order"); });
+  const stop = once(book.stopAt);
+  if (stop < secAt[secAt.length - 1]) throw new Error("froissart: the stop line stands before the last section");
+  const isHead = (ls) => ls.every((l) => !/^\s/.test(l) && /[A-Z]/.test(l) && !/[a-z]/.test(l));
+  const fmt = (s) => esc(s).replace(/-{2,}/g, () => { c.dashes++; return "—"; }).replace(/ {2,}/g, " ")
+    .replace(/_([^_]+)_/g, (m, x) => { c.italics++; return "<i>" + x + "</i>"; });
+  const chapters = [];
+  let cur = null, sec = 0;
+  for (let i = secAt[0]; i < stop; i++) {
+    const ls = blocks[i];
+    const k = secAt.indexOf(i);
+    if (k >= 0) {
+      sec = k + 1;
+      if (cur && cur.p === sec) throw new Error("froissart: section " + sec + " opens inside a chapter");
+      continue;
+    }
+    if (isHead(ls)) {
+      c.heads++;
+      cur = { n: chapters.length + 1, p: sec, t: tc(ls.map((l) => l.trim()).join(" ")).replace(/\bDu Fay\b/, "du Fay").replace("Blanche-Taque", "Blanche-taque"), paras: [], notes: {} };
+      chapters.push(cur);
+      continue;
+    }
+    if (!cur) throw new Error("froissart: text before the first chapter head: " + ls[0].slice(0, 60));
+    if (/^\s/.test(ls[0])) {
+      const m = /^\[(\d+)\]\s*/.exec(ls[0].trim());
+      if (!m || !ls.every((l) => /^\s/.test(l))) throw new Error("froissart: chapter " + cur.n + ": an indented block that is no note: " + ls[0].trim().slice(0, 60));
+      if (cur.notes[m[1]] !== undefined) warn("chapter " + cur.n + ": note " + m[1] + " printed twice");
+      cur.notes[m[1]] = fmt(ls.map((l) => l.trim()).join(" ").slice(m[0].length));
+      c.notes++;
+      continue;
+    }
+    if (ls.some((l) => /^\s/.test(l))) warn("chapter " + cur.n + ": a paragraph with an indented line: " + ls[0].slice(0, 60));
+    c.paras++;
+    cur.paras.push(fmt(ls.map((l) => l.trim()).join(" ")));
+  }
+  for (const ch of chapters) {
+    const seen = [], map = {};
+    const html = ch.paras.map((p) => "<p>" + p.replace(/\[(\d+)\]/g, (w, k) => {
+      c.marks++;
+      if (ch.notes[k] === undefined) { warn("chapter " + ch.n + " cites a note " + k + " that is not printed"); return ""; }
+      if (!map[k]) { seen.push(ch.notes[k]); map[k] = seen.length; }
+      return '<sup class="fn" data-fn="' + map[k] + '"></sup>';
+    }) + "</p>");
+    for (const k of Object.keys(ch.notes)) if (!map[k]) warn("chapter " + ch.n + ": note " + k + " is cited nowhere");
+    html.forEach((p) => { if (/_/.test(p)) warn("chapter " + ch.n + ": a paragraph left with an underscore: " + p.slice(0, 90)); });
+    ch.html = html.join("\n");
+    ch.notes = seen;
+  }
+  (book.parts || []).forEach((P) => {
+    const got = chapters.filter((ch) => ch.p === P.n).map((ch) => ch.n);
+    if (!got.length || got[0] !== P.from || got[got.length - 1] !== P.to)
+      warn("section " + P.n + " holds chapters " + (got[0] || "-") + "–" + (got[got.length - 1] || "-") + ", the entry says " + P.from + "–" + P.to);
   });
   return { chapters, counts: c };
 }
@@ -54729,6 +54894,29 @@ async function fetchEnglish() {
     console.log("  " + chapters.length + " chapters, " + c.paras + " paragraphs, " + c.quotes + " quoted block(s) (" +
       c.verse + " in verse), " + c.italics + " italic passage(s), " + c.dashes + " dash(es), " + c.joins +
       " compound(s) broken at a line end joined; " + c.rules + " rule line(s) dropped");
+    return writeEnglish(chapters, warnings);
+  }
+  /* FROISSART'S CHRONICLES — one plain-text Gutenberg anthology, cached whole; cut to the four narratives and at their
+     printed heads. See the block above extractFroissart. */
+  if (BOOK.layout === "froissart") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-text.txt");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else { raw = await fetchText(BOOK.url); fs.mkdirSync(CACHE, { recursive: true }); fs.writeFileSync(cf, raw); }
+    raw = correctRaw(raw.replace(/\r\n?/g, "\n"));
+    const got = extractFroissart(raw, BOOK, warn);
+    const c = got.counts;
+    if (got.chapters.length !== BOOK.chapters.length)
+      throw new Error("the transcription yields " + got.chapters.length + " chapters; the entry expects " + BOOK.chapters.length);
+    got.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || ch.t, p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    console.log("  " + chapters.length + " chapters, " + c.paras + " paragraphs, " + c.notes + " notes (" + c.marks +
+      " markers), " + c.italics + " italic passage(s), " + c.dashes + " dash(es)");
     return writeEnglish(chapters, warnings);
   }
   /* THE TAO TE CHING — one plain-text Gutenberg file, cut at its chapter numbers (see extractTaote). */
