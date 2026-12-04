@@ -19718,7 +19718,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Caishi": "1161",
 "Drogön_Chögyal_Phagpa": "1235–1280",
 "Fifth_Dynasty_of_Egypt": "c. 2494 – 2345 BCE",
-"Eleventh_Dynasty_of_Egypt": "c. 2150 – 1991 BCE",
+"Eleventh_Dynasty_of_Egypt": "c. 2125 – 1985 BCE",
 "Twelfth_Dynasty_of_Egypt": "c. 1991 – 1802 BCE",
 "Theatre_of_Pompey": "built 55 BCE",
 "Ennius": "c. 239 – 169 BCE",
@@ -21004,7 +21004,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dominion_of_India": "1947–1950",
 "Constituent_Assembly_of_India": "1946–1950",
 "Constitution_of_India": "1949–1950",
-"Directive_Principles_in_India": "1950"
+"Directive_Principles_in_India": "1950",
+"Seventh_Dynasty_of_Egypt": "c. 2181 – 2160 BCE",
+"Eighth_Dynasty_of_Egypt": "c. 2181 – 2160 BCE",
+"Tenth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -24196,7 +24199,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Giza_West_Field": ["Western Field at Giza","Giza Western Cemetery"],
 "4.2-kiloyear_event": ["4.2 ka event","4.2 kiloyear event","4.2 ka BP event"],
 "Coptos_Decrees": ["Koptos Decrees"],
-"Heracleopolis_Magna": ["Herakleopolis Magna","Herakleopolis","Heracleopolis","Ihnasya el-Medina","Ehnasya"],
+"Heracleopolis_Magna": ["Herakleopolis Magna","Herakleopolis","Heracleopolis","Ihnasya el-Medina","Ehnasya","Nen-nesut","Henen-suten"],
 "Seventh_Dynasty_of_Egypt": ["7th Dynasty of Egypt","Seventh Dynasty","7th Dynasty","Dynasty VII"],
 "Eighth_Dynasty_of_Egypt": ["8th Dynasty of Egypt","Eighth Dynasty","8th Dynasty","Dynasty VIII"],
 "Meryibre_Khety": ["Achthoes","Akhthoes","Meribre Khety","Meryibre Kheti"],

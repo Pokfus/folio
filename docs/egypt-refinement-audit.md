@@ -348,7 +348,7 @@ from main on 2026-12-04, with the second hundred's 33 protected cards in the blo
 | B12 | The Old Kingdom (`eg-old-kingdom`) | `eg-111`–`eg-120` | 10 | 68 | 49 | **done 2026-12-04** |
 | B13 | The Old Kingdom (`eg-old-kingdom`) | `eg-121`–`eg-130` | 10 | 67 | 49 | **done 2026-12-04** |
 | B14 | The Old Kingdom (`eg-old-kingdom`) | `eg-131`–`eg-140` | 10 | 60 | 40 | **done 2026-12-04** |
-| B15 | The First Intermediate Period (`eg-first-intermediate`) | `eg-141`–`eg-150` | 10 | 64 | 36 | — |
+| B15 | The First Intermediate Period (`eg-first-intermediate`) | `eg-141`–`eg-150` | 10 | 64 | 36 | **done 2026-12-04** |
 | B16 | The First Intermediate Period (`eg-first-intermediate`) | `eg-151`–`eg-160` | 10 | 61 | 42 | — |
 | B17 | The First Intermediate Period (`eg-first-intermediate`) | `eg-161`–`eg-170` | 10 | 60 | 27 | — |
 | B18 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-171`–`eg-180` | 10 | 63 | 41 | — |
@@ -485,6 +485,7 @@ none.
 - B12: `eg-111` ok; `eg-112` ok; `eg-113` none (a photo of the site or the Wall of the Crow would serve); `eg-114` none; `eg-115` none; `eg-116` none; `eg-117` none; `eg-118` none; `eg-119` ok (probably the Abusir greywacke head); `eg-120` none (as each agent judged).
 - B13: `eg-121` none; `eg-122` ok (a Met statue group); `eg-123` none; `eg-124` none; `eg-125` ok; `eg-126` none; `eg-127` none; `eg-128` none; `eg-129` ok; `eg-130` none (as each agent judged).
 - B14: `eg-131` none; `eg-132` none; `eg-133` none; `eg-134` **fix the description** (names a publisher); `eg-135` none; `eg-136` none; `eg-137` ok; `eg-138` **replace** (a labelled plan; a photograph of the mastaba streets would serve); `eg-139` none; `eg-140` ok (as each agent judged).
+- B15: `eg-141` none; `eg-142` none; `eg-143` none; `eg-144` none; `eg-145` none; `eg-146` ok (its description overstates "founder of the Eleventh Dynasty"); `eg-147` none; `eg-148` ok; `eg-149` **check the licence** (a 19th-century drawing tagged CC BY-SA 4.0); `eg-150` ok (as each agent judged).
 
 ## Glossary candidates
 
@@ -1118,3 +1119,34 @@ at least 30 years, perhaps 62) and Manetho's 94 as a variant (`eg-131`; "some 64
 the First Intermediate Period confirmed as a contested reading (`eg-139`). **Sixth Dynasty and First Intermediate Period
 rows**: confirmed from the Art Institute (`eg-128`, earlier). **For the owner**: `eg-138`'s locator point, labelled "Giza",
 lies between the pyramids of Khufu and Khafre, not on the West Field; `eg-140`'s locator label should read Coptos, not Qift.
+
+### B15 — `eg-141`–`eg-150`, the First Intermediate Period: Heracleopolis Magna to Ankhtifi (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; of 93 cited URLs (25 distinct) one answered 403 (a PNAS DOI, the bot wall), no citation mismatch; every field
+equal to its draft after the apply. Five are protected (`eg-144`, `146`, `148`, `149`, `150`): no date line in their patches,
+the 45 lines diffed after the apply (none differs). Lead edits: `eg-141`'s phrasing on the Asyut governor's fleet replaced by
+the burned tombs of the Spanish mission's cemetery (`eg-145` keeps the fleet); `eg-142`'s Eusebius phrasing reworded twice
+(a spelled-out 75, then a figure the audit reads as a date); six sentences that opened on "One" reworded; `eg-145`'s label
+"Ruled with 9th" set to "Ruled". The dynasty cards carry no `timeline`, as in the first hundred (`eg-092`, `eg-098`), so none
+was set. Ten glossary entries rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-141` Heracleopolis Magna | 4 | 8 → 7 | "Peak c. 2181 – 2055 BCE", the period's span, struck; Waddell and the Manetho clue gone; two Persée items (503) replaced by Pérez Die's open summary; Herishef, the burned tombs and Harpeson's Libyan family as clues |
+| `eg-142` 7th Dynasty of Egypt | 5 | 5 → 5 | "Dated c. 2181 – 2160 BCE", Shaw's span for the Seventh and Eighth together, said so in prose; Manetho's seventy kings from Cory, the Eusebius variants and the case that the dynasty never existed (Mahieu 2025) |
+| `eg-143` 8th Dynasty of Egypt | 4 | 7 → 7 | The Coptos decrees' dates struck; Shaw's joint span, and Hornung, Krauss and Warburton's 2150 – 2120 for the Eighth alone (as Bárta prints it); Breasted's "no pyramids" replaced by Ibi's pyramid; a wrong Wadi Hammamat claim dropped |
+| `eg-144` Meryibre Khety | 5 | 6 → 5 | Protected line kept (the Met's date for his ivory veneer, inside Shaw's 2160–2025); "founder" hedged — a 2025 study makes him the second king and gives Manetho's crocodile to an earlier Khety |
+| `eg-145` 10th Dynasty of Egypt | 4 | 7 → 6 | "Ended by c. 2055" replaced by Shaw's joint Ninth-and-Tenth span; Merykara at the end of the Ninth in one study (Mahieu); Waddell, Hall and Lichtheim out |
+| `eg-146` Intef the Elder | 5 | 6 → 5 | Protected (empty) line kept; Intef II's "2108 BCE" dropped from his card; his date hedged between a Heracleopolitan overlord and the last Memphite kings; Senusret I's Karnak statue and the Karnak ancestor list |
+| `eg-147` 11th Dynasty of Egypt | 3 | 8 → 7 | "Ended c. 1981", Amenemhat I's accession on the Met's scheme, replaced by Shaw's two printed rows joined (2125 – 1985) and the split at 2055; Waddell replaced by Cory; Breasted's Turin "160 years" dropped |
+| `eg-148` Intef II | 4 | 6 → 7 | Protected line kept, the Met's date for his stela; the Bibliotheca Alexandrina's 2112 – 2063 after Shaw beside it; the tomb at el-Tarif (Saff el-Kisasiya); the Abbott Papyrus's dog stela |
+| `eg-149` Tefibi | 5 | 5 → 5 | Protected (empty) line kept; Lichtheim and Hall out; his son the Khety of tomb IV (Breasted, Mahieu), not unsettled; the war lines plastered over |
+| `eg-150` Ankhtifi | 4 | 6 → 7 | Protected line kept, though no open page prints "c. 2100" for him; Vandier, Posener (Persée, 503) and Lichtheim out; the famine his own boast, read two ways (Weiss; Coulon) |
+
+Read by eye. **Myth register**: famine in the First Intermediate Period confirmed, with Coulon's correction — a new rhetoric
+of the nomarch as food-giver rather than a stock boast (`eg-150`); Manetho's Achthoes killed by a crocodile, and the seventy
+kings of seventy days, told in his voice (`eg-144`, `eg-142`). **Chronology**: the First Intermediate Period's rows confirmed
+from the Art Institute (Dynasties 7–8 2181–2160, the period 2160–2055, Dynasties 9–10 2160–2025, the Theban Eleventh 2125–2055).
+**For the owner**: `eg-150`'s "c. 2100" is printed by no open scholarly page reached (only by Wikipedia and blogs);
+`eg-148`'s line is the Met's, against the Bibliotheca Alexandrina's 2112 – 2063; `eg-151`'s line (B16) is the whole period's span.
