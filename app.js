@@ -4335,7 +4335,7 @@
     while ((m = re.exec(text))) {
       const key = resolveGlossKey(idx, m[0]);
       out += escHtml(text.slice(last, m.index));
-      if (key && key !== selfKey && !seen.has(key) && glossScopedOk(key, selfKey)) {   // link only the first occurrence of each term in the popup (case routing handled by resolveGlossKey)
+      if (key && key !== selfKey && !seen.has(key) && glossScopedOk(key, selfKey) && glossSurfaceOk(m[0], null, selfKey || "")) {   // link only the first occurrence of each term in the popup (case routing handled by resolveGlossKey)
         seen.add(key);
         out += '<span class="ttip" data-k="' + key + '">' + escHtml(m[0]) + "</span>";
       } else {
@@ -4380,6 +4380,9 @@
     Memory: { roots: ["psych"], tags: ["psychology", "neuroscience"] },
     /* "no god stood higher in Egyptian eyes" is not the organ (2026-12-03, on request, eg-663: "'eyes' should never be glossed outside of the Biology collection") */
     Human_eye: { roots: ["bio"], tags: ["biology", "anatomy"] },
+    /* "the sound of the drums" in a Japanese card is not acoustics (2026-12-04, on request, jp-098: "ensure 'sound' is only gloss linked in the
+       Biology, Psychology, Chemistry and Philosophy collections"; there is no Chemistry collection yet, so "chem" is reserved for it) */
+    Sound: { roots: ["bio", "psych", "phil", "chem"], tags: ["biology", "psychology", "philosophy", "chemistry", "physics", "hearing", "neuroscience"] },
     /* the inference, not the kidnapping: "abduction" links by itself only in Philosophy (2026-11-26, on request, phi-026) */
     Abductive_reasoning: { roots: ["phil"], tags: ["philosophy", "logic", "epistemology"] },
     /* 2026-11-26, on request: the Roman auxilia link by themselves only in Ancient Rome ("auxiliaries" in a Chinese or
@@ -4410,7 +4413,29 @@
      auto-links only (pass `cardId`); a hand-written data-k is left as written. */
   const GLOSS_REDIRECT_IN = {
     egypt: { Egypt: "Ancient_Egypt" },
+    /* 2026-12-04, on request: "in the Ancient Rome collection, gloss words like 'Rome' or 'Roman' refer to the 'Ancient Rome' gloss
+       rather than the modern city" ("Roman" and "Romans" are Ancient_Rome's own aliases, bound to this collection by GLOSS_SURFACE_ONLY_IN) */
+    "col-40": { Rome: "Ancient_Rome" },
   };
+  /* ONE SURFACE OF A TERM THAT LINKS ONLY INSIDE NAMED COLLECTIONS (2026-12-04, on request). GLOSS_ONLY_IN binds a whole term; this binds
+     one lowercased SURFACE of it (a title or an alias) and leaves the term's other surfaces free: "backbone" opens Spinal_column only in
+     Biology ("'backbone' should not be an alias for spinal column outside the Biology collection", rm-002: the Apennines are Italy's
+     backbone), while "spinal column" still links everywhere; "Roman" / "Romans" open Ancient_Rome only in Ancient Rome. A popup applies
+     `tags` to the term being read, as GLOSS_ONLY_IN does. A hand-written data-k still links. */
+  const GLOSS_SURFACE_ONLY_IN = {
+    backbone: { roots: ["bio"], tags: ["biology", "anatomy"] },
+    backbones: { roots: ["bio"], tags: ["biology", "anatomy"] },
+    roman: { roots: ["col-40"], tags: ["rome", "roman"] },
+    romans: { roots: ["col-40"], tags: ["rome", "roman"] },
+    /* the Twenty-Four Histories are China's: "the standard histories" of Rome in rm-716 are not Sima Qian's (2026-12-04, on request) */
+    "standard histories": { roots: ["china", "korea", "japan"], tags: ["china", "korea", "japan", "historiography"] },
+  };
+  function glossSurfaceOk(surface, rootId, hostKey) {
+    const r = GLOSS_SURFACE_ONLY_IN[String(surface || "").toLowerCase()];
+    if (!r) return true;
+    if (hostKey !== undefined) { const t = ((window.GLOSSARY_TAGS || {})[hostKey]) || []; return t.some((x) => r.tags.includes(x)); }
+    return !!(rootId && r.roots.includes(rootId));
+  }
   function glossRedirectsFor(cardId) {
     const root = cardId ? cardCollectionRoot(cardId) : null;
     return (root && GLOSS_REDIRECT_IN[root.id]) || null;
@@ -4454,6 +4479,7 @@
     let nd;
     while ((nd = walk.nextNode())) nodes.push(nd);
     const redir = (!scope || scope === GLOSS_SCOPE_SITE) ? glossRedirectsFor(cardId) : null;   // GLOSS_REDIRECT_IN
+    const surfRoot = cardId ? ((cardCollectionRoot(cardId) || {}).id || null) : null;   // GLOSS_SURFACE_ONLY_IN
     for (const tn of nodes) {
       const text = tn.nodeValue;
       idx.re.lastIndex = 0;
@@ -4480,6 +4506,7 @@
            search now resumes one character in, where "Go-Shirakawa" alone is found. */
         if (!key) { idx.re.lastIndex = m.index + 1; continue; }
         if (linked.has(key) || surface.toLowerCase() === answer) continue;
+        if ((!scope || scope === GLOSS_SCOPE_SITE) && !glossSurfaceOk(surface, surfRoot)) continue;   // GLOSS_SURFACE_ONLY_IN
         if (!frag) frag = document.createDocumentFragment();
         if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
         const span = document.createElement("span");
@@ -44630,7 +44657,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      screen together. Hoisted here rather than copied: the Atlas closes over this, so there is one triple.
      `line` and `glow` are written out rather than derived from `rgb`, which is the Atlas's own note — its
      outline is a LIGHTER amber than its fill, and deriving them would quietly have flattened that. */
-  const TINT_SEL = { rgb: "255,178,46", fillA: 0.24, line: "rgba(255,192,74,1)", glow: "rgba(255,184,60,0.75)" };
+  /* SPOTLIGHT (2026-12-04, on request: "implement this design to all atlases"): the shaded place is the Atlas page's selected state — its amber laid strongly (0.7, it was
+     a 0.24 wash), a DARK outline (white in a dark theme: atlas-embed.js `themedLine`) and a soft dark shadow round it in place of the gold glow */
+  const TINT_SEL = { rgb: "255,178,46", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
   /* ---------- AND THE TWO SIDES OF A WAR (Sep 2026, on request) ----------
      "Cards in which the main answer term is a war, should in their atlas window highlight the countries
      of the two different sides in the conflict in two different colours — the victors green, the losers
@@ -44648,16 +44677,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      GREEN AND RED IS THE ONE PAIR ABOUT 8% OF MEN CANNOT SEPARATE, and the request asks for it by name.
      What answers that here is not a third colour but the LEGEND under the map, which names which side is
      which — so the colour is the quick read and the words are the answer. See `cardWarKeyHTML`. */
-  const TINT_WIN = { rgb: "36,148,84", fillA: 0.34, line: "rgba(58,184,108,1)", glow: "rgba(48,168,96,0.7)" };
-  const TINT_LOSE = { rgb: "198,54,48", fillA: 0.32, line: "rgba(230,92,84,1)", glow: "rgba(216,72,64,0.7)" };
+  const TINT_WIN = { rgb: "36,148,84", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
+  const TINT_LOSE = { rgb: "198,54,48", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
   // an organisation's LATER members beside its original ones in the selection gold (`cardMembers` groups, 2026-10-25): a blue no reader can take for the gold, the green or the red
-  const TINT_LATE = { rgb: "64,128,214", fillA: 0.3, line: "rgba(96,156,236,1)", glow: "rgba(80,140,226,0.7)" };
+  const TINT_LATE = { rgb: "64,128,214", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
   // a third group (2026-10-29, the Three Kingdoms: three states, three colours): a plum, apart from the gold, the blue and the war's green and red
-  const TINT_THIRD = { rgb: "160,72,170", fillA: 0.3, line: "rgba(176,92,190,1)", glow: "rgba(168,84,180,0.7)" };
+  const TINT_THIRD = { rgb: "160,72,170", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
   /* a members window's set of areas (`members.areas`, 2026-11-20): the first part in the card's gold, filled more strongly than a state (a reservation is a few
      pixels across at the whole country's zoom, and at 0.24 it vanished), the second in a LIGHTER gold — the same hue, so the two read as one kind of thing */
-  const TINT_AREA1 = { rgb: "236,150,20", fillA: 0.78, line: "rgba(168,98,0,0.95)", glow: "rgba(255,184,60,0.75)" };
-  const TINT_AREA2 = { rgb: "255,200,110", fillA: 0.4, line: "rgba(214,150,40,0.9)", glow: "rgba(255,184,60,0.5)" };
+  const TINT_AREA1 = { rgb: "255,178,46", fillA: 0.7, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.42)" };
+  const TINT_AREA2 = { rgb: "255,210,130", fillA: 0.6, line: "rgba(27,23,18,1)", glow: "rgba(0,0,0,0.32)" };
   const CARD_MAP_LAYERS = {
     /* A layer names the words a card window and its question use (`what`, `plural`, `dotWhat`) and — where the layer has one — says that a card may put a dot on a city (`points`, `pointsAlt`: the names of the old point tables). Since
        Phase 5 the SHAPES and the DOTS are the engine's (atlas/data/card-faces.js: layer → key → entity, layer → dot → point; the old bundles us-states.js, china-provinces.js, russia-subjects.js, world.js and the capitals tables are gone) and
@@ -49320,7 +49349,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      sweep (books, poems, plays, dialogues, treatises, histories; never a scripture's whole canon, a law, a treaty, an
      inscription or a king list) — declared, never a tag test, for the reason CHRONO_WORKS gives below. */
   const GLOSS_WORK_KEYS = new Set(["A_Defence_of_Common_Sense", "On_Computable_Numbers,_with_an_Application_to_the_Entscheidungsproblem", "Aegyptiaca", "Aeneid", "Aetia_(Callimachus)", "Against_Apion", "Ajax_(play)", "An_Essay_Concerning_Human_Understanding", "Anabasis", "Analects", "Andromache_(play)", "Antigone", "Apology_(Plato)", "Argonautica", "Arthashastra", "Atharvaveda", "Bacchae", "Bamboo_Annals", "Baopuzi", "Bencao_Gangmu", "Birds_(play)", "Book_of_Documents", "Book_of_Han", "Book_of_Rites", "Book_of_the_Dead", "Caesars_Commentaries", "Chuci", "Classic_of_Mountains_and_Seas", "Classic_of_Poetry", "Clouds_(play)", "Commentariolum_Petitionis", "Common_Sense_(pamphlet)", "Complaints_of_Khakheperraseneb", "Constitution_of_the_Athenians", "Cypria", "De_Ceremoniis", "De_Officiis", "De_agri_cultura", "De_rerum_natura", "Diamond_Sutra", "Diary_of_a_Madman_(Lu_Xun)", "Discourses_on_Salt_and_Iron", "Dispute_Between_a_Man_and_His_Ba", "Doctrine_of_the_Mean", "Dongjing_Meng_Hua_Lu", "Dream_Pool_Essays", "Dream_of_the_Red_Chamber", "Encyclopédie", "Enuma_Elish", "Epic_Cycle", "Epic_of_Gilgamesh", "Epistulae_Morales_ad_Lucilium", "Epistulae_ad_Atticum", "Essays_in_Positive_Economics", "Euclid's_Elements", "Fan_Shengzhi_shu", "Frogs_(play)", "Garakguk-gi", "Georgics", "Gongyang_Zhuan", "Great_Cloud_Sutra", "Great_Hymn_to_the_Aten", "Great_Learning", "Guilty_Men", "Guliang_Zhuan", "Hellenica", "Hippocratic_Corpus", "Hippolytus", "Historia_Augusta", "Histories_(Herodotus)", "History_of_Animals", "Homeric_Hymn_to_Demeter", "Hou_Han_shu", "How_the_Other_Half_Lives", "Huainanzi", "Huangdi_Neijing", "I_quattro_libri_dell'architettura", "Iliad", "Illustrated_Chronicle_of_Ivan_the_Terrible", "Incidents_in_the_Life_of_a_Slave_Girl", "Institutio_Oratoria", "Instruction_of_Vladimir_Monomakh", "Instructions_of_Amenemhat", "Jewang_ungi", "Jin_Ping_Mei", "Journey_to_the_West", "Kagerō_Nikki", "Kangxi_Dictionary", "Kaogongji", "Kojiki", "Kokin_Wakashū", "Konjaku_Monogatarishū", "Lantingji_Xu", "Letter_of_Aristeas", "Letters_on_the_Equality_of_the_Sexes", "Li_Sao", "Liber_Spectaculorum", "Lienü_zhuan", "Liezi", "Life_of_Constantine", "Loyalist_Teaching", "Lysistrata", "Lüshi_Chunqiu", "Man'yōshū", "Medea_(play)", "Meditations", "Mein_Kampf", "Melian_Dialogue", "Memorabilia", "Mencius_(book)", "Mengliang_lu", "Metamorphoses", "Micrographia", "Milinda_Panha", "Mustard_Seed_Garden_Manual_of_Painting", "Narrative_of_the_Life_of_Frederick_Douglass", "Nicomachean_Ethics", "Nihon_Shoki", "Nineteen_Old_Poems", "Nostoi", "Notes_on_Muscovite_Affairs", "Odyssey", "Oedipus_Tyrannus", "Oedipus_at_Colonus", "Ogura_Hyakunin_Isshu", "On_the_Origin_of_Species", "Oresteia", "Persians_(play)", "Pharsalia", "Philippicae", "Philippics", "Philoctetes", "Pinakes", "Platform_Sutra", "Politics_(Aristotle)", "Primary_Chronicle", "Prometheus_Bound", "Prophecy_of_Neferti", "Qieyun", "Qimin_Yaoshu", "Quanxue_pian", "Quotations_from_Chairman_Mao_Tse-tung", "Recipes_from_the_Garden_of_Contentment", "Republic_(Plato)", "Res_Gestae_Divi_Augusti", "Rhetorica_ad_Herennium", "Rigveda", "Romance_of_the_Three_Kingdoms", "Romance_of_the_Western_Chamber", "Sakuteiki", "Samguk_sagi", "Samguk_yusa", "Sanguozhi", "Satyricon", "Sermon_on_Law_and_Grace", "Sevastopol_Sketches", "Seven_Against_Thebes", "Shiji", "Shitong", "Shuowen_Jiezi", "Siku_Quanshu", "Silent_Spring", "Songs_of_the_Five_Sons", "Soushen_ji", "Spring_and_Autumn_Annals", "Story_of_Sinuhe", "Story_of_Wenamun", "Strange_Defeat", "Strange_Tales_from_a_Chinese_Studio", "Strategemata", "Suda", "Taijitu_shuo", "Tale_of_Two_Brothers", "Tale_of_the_Shipwrecked_Sailor", "Teaching_for_King_Merykara", "Ten_Wings", "The_1619_Project", "The_American_Crisis", "The_Anarchical_Society", "The_Art_of_War", "The_City_of_God", "The_Classic_of_Tea", "The_Communist_Manifesto", "The_Eloquent_Peasant", "The_Federalist_Papers", "The_Golden_Ass", "The_Impending_Crisis_of_the_South", "The_Nine_Chapters_on_the_Mathematical_Art", "The_Peach_Blossom_Spring", "The_Peony_Pavilion", "The_Pillow_Book", "The_Principles_of_Psychology", "The_Quarrel_of_Apophis_and_Seqenenre", "The_Satire_of_the_Trades", "The_State_and_Revolution", "The_Tale_of_Genji", "The_Tale_of_Igor's_Campaign", "The_Tale_of_the_Heike", "The_Travels_of_Marco_Polo", "The_Twelve_Caesars", "The_World_at_War", "Theogony", "Three_Character_Classic", "Three_Hundred_Tang_Poems", "Tianzhu_shiyi", "Tosa_Nikki", "Tribute_of_Yu", "Tristia", "Trojan_Women", "Uncle_Tom's_Cabin", "Verbal_Behavior", "Water_Margin", "Wen_Xuan", "Wenxin_Diaolong", "What_Is_to_Be_Done?", "Women_of_Aetna", "Works_and_Days", "Wujing_Zongyao", "Yajurveda", "Yiwenzhi", "Yongle_Encyclopedia", "Yuanye", "Zhanguo_Ce", "Zhongyuan_Yinyun", "Zhoubi_Suanjing", "Zizhi_Tongjian", "Zuo_Zhuan", "Ōjōyōshū"]);
-  const WORK_CARD_IDS = new Set(["gr-130", "gr-131", "gr-141", "gr-142", "wh-183", "wh-193", "cnh-028", "cnh-029", "wh-215", "wh-241", "cnh-056", "cnh-059", "cnh-060", "cnh-067", "wh-385", "wh-403", "gr-439", "gr-441", "bio-093", "ww2-047", "ko-049", "ko-087", "ko-089", "jp-042", "jp-098", "jp-099", "cnh-126", "cnh-127", "cnh-143", "cnh-144", "cnh-185", "cnh-187", "gr-550", "gr-592", "gr-593", "gr-594", "gr-596", "gr-597", "gr-598", "gr-599", "gr-601", "gr-602", "gr-603", "gr-604", "gr-608", "gr-609", "gr-610", "gr-611", "gr-620", "gr-621", "gr-630", "gr-631", "gr-633", "gr-679", "gr-684", "gr-685", "gr-686", "gr-693", "cnh-235", "cnh-241", "rm-351", "wh-543", "ww2-120", "cnh-260", "gr-786", "rm-396", "wh-751", "wh-794", "rm-476", "ru-038", "ru-047", "ru-062", "ru-073", "ru-086", "gr-808", "gr-810", "gr-814", "gr-818", "gr-907", "gr-953", "gr-954", "cnh-290", "cnh-291", "rm-520", "rm-616", "rm-693", "wh-823", "rm-703", "cnh-342", "eg-055", "cnh-433", "cnh-435", "cnh-458", "cnh-495", "cnh-499", "eg-159", "eg-160", "eg-161", "eg-162", "eg-171", "eg-178", "eg-179", "eg-181", "rm-860", "rm-890", "rm-941", "rm-942", "rm-944", "rm-945", "rm-950", "rm-951", "rm-954", "rm-955", "rm-961", "rm-962", "rm-965", "rm-967", "rm-968", "cnh-513", "cnh-552", "cnh-672", "cnh-736", "cnh-754", "cnh-763", "gga-134", "cnh-802", "cnh-827", "cnh-831", "cnh-841", "cnh-851", "cnh-853", "cnh-859", "cnh-866", "cnh-878", "cnh-890", "cnh-896", "cnh-898", "cnh-911", "cnh-912", "cnh-913", "cnh-914", "cnh-918", "cnh-919", "cnh-920", "cnh-925", "cnh-926", "cnh-927", "cnh-929", "cnh-930", "cnh-931", "cnh-932", "cnh-933", "cnh-934", "cnh-935", "cnh-939", "cnh-944", "cnh-947", "cnh-965", "cnh-976", "cnh-978", "cnh-980", "cnh-986", "cnh-987", "cnh-995", "cnh-998", "cnh-999", "ko-047", "ww2-200", "us-171", "ps-054", "ps-085", "us-229", "us-248", "us-300", "ru-225", "ko-197", "eg-227", "eg-201", "eg-202", "eg-237", "eg-300", "us-475", "us-432", "us-516", "us-523", "ec-045", "jp-101", "jp-139", "jp-146", "jp-150", "jp-152", "jp-153", "jp-155", "jp-171", "jp-174", "jp-175", "jp-199", "in-043", "in-071", "in-072", "eg-377", "eg-380", "ru-440", "us-725", "us-964", "ru-506"]);
+  const WORK_CARD_IDS = new Set(["gr-130", "gr-131", "gr-141", "gr-142", "wh-183", "wh-193", "cnh-028", "cnh-029", "wh-215", "wh-241", "cnh-056", "cnh-059", "cnh-060", "cnh-067", "wh-385", "wh-403", "gr-439", "gr-441", "bio-093", "ww2-047", "ko-049", "ko-087", "ko-089", "jp-042", "jp-098", "jp-099", "cnh-126", "cnh-127", "cnh-143", "cnh-144", "cnh-185", "cnh-187", "gr-550", "gr-592", "gr-593", "gr-594", "gr-596", "gr-597", "gr-598", "gr-599", "gr-601", "gr-602", "gr-603", "gr-604", "gr-608", "gr-609", "gr-610", "gr-611", "gr-620", "gr-621", "gr-630", "gr-631", "gr-633", "gr-679", "gr-684", "gr-685", "gr-686", "gr-693", "cnh-235", "cnh-241", "rm-351", "wh-543", "ww2-120", "cnh-260", "gr-786", "rm-396", "wh-751", "wh-794", "rm-476", "ru-038", "ru-047", "ru-062", "ru-073", "ru-086", "gr-808", "gr-810", "gr-814", "gr-818", "gr-907", "gr-953", "gr-954", "cnh-290", "cnh-291", "rm-520", "rm-616", "rm-693", "wh-823", "rm-703", "cnh-342", "eg-055", "cnh-433", "cnh-435", "cnh-458", "cnh-495", "cnh-499", "eg-159", "eg-160", "eg-161", "eg-162", "eg-171", "eg-178", "eg-179", "eg-181", "rm-860", "rm-890", "rm-941", "rm-942", "rm-944", "rm-945", "rm-950", "rm-951", "rm-954", "rm-955", "rm-961", "rm-962", "rm-965", "rm-967", "rm-968", "cnh-513", "cnh-552", "cnh-672", "cnh-736", "cnh-754", "cnh-763", "gga-134", "cnh-802", "cnh-827", "cnh-831", "cnh-841", "cnh-851", "cnh-853", "cnh-859", "cnh-866", "cnh-878", "cnh-890", "cnh-896", "cnh-898", "cnh-911", "cnh-912", "cnh-913", "cnh-914", "cnh-918", "cnh-919", "cnh-920", "cnh-925", "cnh-926", "cnh-927", "cnh-929", "cnh-930", "cnh-931", "cnh-932", "cnh-933", "cnh-934", "cnh-935", "cnh-939", "cnh-944", "cnh-947", "cnh-965", "cnh-976", "cnh-978", "cnh-986", "cnh-987", "cnh-995", "cnh-998", "cnh-999", "ko-047", "ww2-200", "us-171", "ps-054", "ps-085", "us-229", "us-248", "us-300", "ru-225", "ko-197", "eg-227", "eg-201", "eg-202", "eg-237", "eg-300", "us-475", "us-432", "us-516", "us-523", "ec-045", "jp-101", "jp-139", "jp-146", "jp-150", "jp-152", "jp-153", "jp-155", "jp-171", "jp-174", "jp-175", "jp-199", "in-043", "in-071", "in-072", "eg-377", "eg-380", "ru-440", "us-725", "us-964", "ru-506"]);
   function workAnswerHTML(c) { const a = String((c && c.answer) || ""); return c && WORK_CARD_IDS.has(c.id) && !/<i[ >]/.test(a) ? "<i>" + a + "</i>" : a; }
   const CHRONO_WORKS = {
     // Greece

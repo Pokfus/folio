@@ -564,7 +564,7 @@
         gl.deleteQuery(h.q);
       }
     }
-    let faceCount = 0, selected = -1, selMap = null;   // selMap (Phase 4): face index → [r,g,b] for a HIGHLIGHT of many faces in their own colours (a card window's state, a war's two sides)
+    let faceCount = 0, selected = -1, selMap = null, faceBase = null, baseAlpha = 0.78;   // faceBase (Spotlight, 2026-12-04): face index → [r,g,b], a country of today's own colour on the Atlas page, laid at baseAlpha   // selMap (Phase 4): face index → [r,g,b] for a HIGHLIGHT of many faces in their own colours (a card window's state, a war's two sides)
     let histBorderColor = [0.4, 0.4, 0.45], histBorderWidth = 1.1;
     let presenceDark = false;                 // 2c: screen instead of multiply on a dark theme
     let pickOpts = null;                      // 2c: an ID pass may draw one layer only ("states" | "presence") and skip faces already found
@@ -709,9 +709,13 @@
       const land = palette.land, sel = palette.selected;
       let tint = false;
       for (let i = 0; i < faceCount; i++) {
-        const hl = i !== selected && selMap && selMap.get(i), c = i === selected ? sel : hl || land;
+        const hl = i !== selected && selMap && selMap.get(i), base = !hl && faceBase && faceBase.get(i);
+        /* a base face (Spotlight): its colour at baseAlpha over the land in the face pass, and laid again at baseAlpha over the relief in the tint pass, as a past state's slot
+           colour is; a selected face that has one keeps it (the page greys the others instead of gilding the one) */
+        const c = base ? [land[0] + (base[0] - land[0]) * baseAlpha, land[1] + (base[1] - land[1]) * baseAlpha, land[2] + (base[2] - land[2]) * baseAlpha] : i === selected ? sel : hl || land;
         px[4 * i] = c[0] * 255; px[4 * i + 1] = c[1] * 255; px[4 * i + 2] = c[2] * 255; px[4 * i + 3] = hl ? 254 : 255;   // 254: a highlighted face — the second face pass draws only these
-        if (i === selected || hl) { tp[4 * i] = c[0] * 255; tp[4 * i + 1] = c[1] * 255; tp[4 * i + 2] = c[2] * 255; tp[4 * i + 3] = 255 * TINT_ALPHA; tint = true; }
+        if (base) { tp[4 * i] = base[0] * 255; tp[4 * i + 1] = base[1] * 255; tp[4 * i + 2] = base[2] * 255; tp[4 * i + 3] = 255 * baseAlpha; tint = true; }
+        else if (i === selected || hl) { tp[4 * i] = c[0] * 255; tp[4 * i + 1] = c[1] * 255; tp[4 * i + 2] = c[2] * 255; tp[4 * i + 3] = 255 * TINT_ALPHA; tint = true; }
       }
       const up = (t, b) => {
         gl.bindTexture(gl.TEXTURE_2D, t);
@@ -1447,6 +1451,8 @@
       select(face) { selected = face == null ? -1 : face; if (faceCount && !lost) buildStyle(); },
       /* Phase 4: highlight many faces at once, each in its own colour — a Map of face index → [r,g,b] (0–1), or null to clear. The face fill is the only thing it changes; the outline is the window's. */
       highlight(map) { selMap = map && map.size ? map : null; if (faceCount && !lost) buildStyle(); },
+      faceBaseNow() { return [faceBase, baseAlpha]; },
+      setFaceBase(map, alpha) { faceBase = map && map.size ? map : null; if (alpha != null) baseAlpha = alpha; if (faceCount && !lost) buildStyle(); },
       resize(cssW, cssH, ratio) {
         dpr = Math.min(2, ratio || 1);
         W = Math.max(1, Math.round(cssW * dpr)); H = Math.max(1, Math.round(cssH * dpr));

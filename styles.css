@@ -2062,7 +2062,8 @@ body.no-tts .ans-cn .ac-say{display:none;}
 .mc-scope{position:absolute; left:9px; top:9px; display:flex; border:1px solid var(--rule); border-radius:8px; overflow:hidden; background:color-mix(in srgb, var(--card) 88%, transparent);}
 .mc-scope button{border:0; background:transparent; color:var(--ink-soft); font:600 calc(11px * var(--fs, 1))/1 var(--sans); padding:7px 9px; min-height:29px; cursor:pointer;}
 .mc-scope button + button{border-left:1px solid var(--rule);}
-.mc-scope button.on{background:var(--ink); color:var(--card);}
+/* by day the chosen half is the answer box's soft blue (`.answer`'s --indigo-wash, indigo ink), not a slab of black ink (2026-12-04, on request) */
+.mc-scope button.on{background:var(--indigo-wash); color:var(--indigo);}
 /* at night the chosen half is the relief button's pressed look (.mc-relief[aria-pressed="true"]), not a slab of near-white ink (2026-11-19, on request) */
 .night .mc-scope button.on{background:var(--card); color:var(--indigo); box-shadow:inset 0 0 0 1px var(--indigo);}
 /* the halves round their own outer corners to the frame's inner radius (8px less the 1px border), so the chosen half's inset ring follows the curve instead of being shaved off by the frame's overflow:hidden (Dec 2026, on request) */
@@ -2406,6 +2407,13 @@ body.wb-down .study-card.draw-card .scratch{display:none;}
 }
 .war-key .wk-name{font-weight:600; color:var(--ink);}
 .war-key .wk-role{color:var(--ink-faint); font-size:calc(11px * var(--fs));}
+/* the legend's notes (2026-12-04, on request: "not aligned properly or neatly"): the global `.wk-note` of another page lent them a
+   16 px top margin, so the explanatory note hung beside the name, lower and to the right. Each note is now its own full line under the
+   rows — the card's note indented to the names' edge, past the swatch; the "Borders of …" line flush left, tucked under it. */
+.war-key .wk-note{flex-basis:100%; margin-top:0; font-size:inherit;}
+.war-key .wk-note:not(.wk-borders){margin-top:-2px; padding-left:calc(11px * var(--fs) + 6px);}
+.war-key .wk-note .wk-role{line-height:1.45;}
+.war-key .wk-borders{margin-top:4px;}
 /* ---------- the timeline under a war window (2026-10-19; atlas-windows.js mountTimeline) ----------
    A slim rail that spans only the war's own years: step buttons and play at the left, the track and its pin at the right, the step's month and year under the pin and the war's two end years
    under the rail's two ends. It follows Text size (--fs) and wraps to 360 px: the buttons keep their size, the rail takes what is left. It sits inside .card-loc, after the map and before the key. */

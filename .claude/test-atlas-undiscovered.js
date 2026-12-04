@@ -57,6 +57,8 @@ async function open(browser, ids) {
   await page.waitForSelector(".atlas2[data-ready='1']", { timeout: 120000 });
   await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.waterSettled() && c.labelsReady() && c.study.ready(); }, null, { timeout: 120000 });
   await A(page, (c) => c.setLayers({ rivers: true, lakes: true, countries: true, places: true, physical: true, cities: true, provinces: true, relief: false }));
+  // Spotlight (2026-12-04) colours every state and country; this suite reads WHERE a face is drawn off the plain land colour, so the fills are switched off for it
+  await A(page, (c) => { if (c.spotlight) c.spotlight(false); });
   return { ctx, page, errors };
 }
 const A = (page, fn, arg) => page.evaluate(`(() => { const c = document.querySelector(".atlas2").__atlas2; return (${fn.toString()})(c, ${JSON.stringify(arg === undefined ? null : arg)}); })()`);
@@ -196,9 +198,15 @@ const stats = (page) => A(page, (c) => { const s = c.statsNow(); return { faces:
       check(`${name}: five interior points of its plain ground, clear of every mark, name and control (${s.plainPts.length} candidates)`, pts0.length === 5, String(pts0.length));
       for (const m of ["personal", "map"]) {
         let pts = pts0;
-        if (m === "map") { await mode(page, "map"); pts = spread(await clearOf(own), 5); }   // the plain Map names every state, so the points are chosen again clear of ITS names (a tap on a name opens that name's popup)
+        if (m === "map") {
+          await mode(page, "map"); pts = spread(await clearOf(own), 5);
+          /* Spotlight's names (2026-12-04, bold capitals) cover more of a state in the Map: the Map's own plain
+             ground inside the state is scanned again for spare points (a river under one is passed over below) */
+          { await A(page, (c) => c.clearSelection()); await sleep(300); const s2 = await scan(page), ins = await A(page, (c, a) => a.p.filter(([x, y]) => c.stackAt(x, y).includes(a.id)), { p: s2.plainPts, id }); const more = (await clearOf(ins)).filter((q) => !pts.some((p) => Math.abs(p[0] - q[0]) < 12 && Math.abs(p[1] - q[1]) < 12)); pts = pts.concat(spread(more, 12)); }
+        }   // the plain Map names every state, so the points are chosen again clear of ITS names (a tap on a name opens that name's popup)
         const res = [];
-        for (const [x, yy] of pts) { await A(page, (c) => c.clearSelection()); await sleep(200); await tap(x, yy); res.push(await state()); }
+        // a river's tap area wins in the Map (by design): a point that lands on one is passed over for the next candidate, until five state taps are read
+        for (const [x, yy] of pts) { if (res.length >= 5) break; await A(page, (c) => c.clearSelection()); await sleep(200); await tap(x, yy); const r = await state(); if (m === "map" && /^river:/.test(r.id || "")) continue; res.push(r); }
         check(`${m}: ${name} — a tap on each of the five selects ${id} and opens its popup`, res.length === 5 && res.every((r) => r.id === id && r.open && r.cid === id), JSON.stringify(res));
         if (m === "personal" && id === "pol:rome") await shot(page, "select-rome-200bce");
       }
