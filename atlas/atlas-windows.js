@@ -129,10 +129,10 @@
     const memRaw = memYear != null ? String(host.getAttribute("data-map-groups") || "").split(";").map((g) => g.split("|").filter(Boolean)).filter((g) => g.some((x) => x[0] !== "-")) : [];
     const memGroups = memRaw.map((g) => g.filter((x) => x[0] !== "-")), memMinus = memRaw.map((g) => g.filter((x) => x[0] === "-").map((x) => x.slice(1)));
     /* A GROUP THAT IS ONE STATE IS NAMED IN THE POSTER (2026-12-04, the owner: "in atlas windows highlighted states don't seem to have highlighted or poster text labels"): ru-616's Soviet Union,
-       a ruler's realm. `data-map-group-names` (app.js) gives each group's name; a group of ONE id is named on the largest piece of its shade once the answer is shown (`groupLabels`), and the
+       a ruler's realm. `data-map-group-names` (app.js) gives each group's name; a window whose ONLY group is ONE id is named on the largest piece of its shade once the answer is shown (`groupLabels`), and the
        Atlas's plain name for that state is not written a second time (otherStateNames). A group of many states (the League's members) keeps the legend alone. */
     const memNames = memYear != null ? (() => { const raw = String(host.getAttribute("data-map-groups") || "").split(";"), nm = String(host.getAttribute("data-map-group-names") || "").split(";"); return raw.map((g, i) => [g, nm[i] || ""]).filter((q) => q[0].split("|").filter(Boolean).some((x) => x[0] !== "-")).map((q) => q[1].trim()); })() : [];
-    const memSolo = memGroups.map((g, i) => (g.length === 1 && memNames[i] ? { id: g[0], n: memNames[i], i } : null)).filter(Boolean);
+    const memSolo = memGroups.length === 1 && memGroups[0].length === 1 && memNames[0] ? [{ id: memGroups[0][0], n: memNames[0], i: 0 }] : [];   // a window of two or more groups (gr-521's two alliances) keeps its legend alone
     const grpR = { key: "", asked: "", rings: null };
     let memHist = false;
     /* AN EXTENT AS A MEMBERS GROUP (2026-11-19, on request: gr-231's window "must show the borders of the whole Spartan state"; docs/atlas-v2-card-windows.md "An extent as a members

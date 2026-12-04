@@ -723,7 +723,9 @@
         const hl = i !== selected && selMap && selMap.get(i), base = !hl && faceBase && faceBase.get(i);
         /* a base face (Spotlight): its colour at baseAlpha over the land in the face pass, and laid again at baseAlpha over the relief in the tint pass, as a past state's slot
            colour is; a selected face that has one keeps it (the page greys the others instead of gilding the one) */
-        const c = base ? [land[0] + (base[0] - land[0]) * baseAlpha, land[1] + (base[1] - land[1]) * baseAlpha, land[2] + (base[2] - land[2]) * baseAlpha] : i === selected ? sel : hl || land;
+        // with fillBlend the pre-mixed colour is the multiply's (land · (1 − a + a·c), c at full brightness for "hue"), so today's countries match the past years' fills with the relief off
+        const bk = base && fillBlend === "hue" ? 1 / Math.max(base[0], base[1], base[2], 0.02) : 1;
+        const c = base ? (fillBlend ? [0, 1, 2].map((j) => land[j] * (1 - baseAlpha + baseAlpha * base[j] * bk)) : [land[0] + (base[0] - land[0]) * baseAlpha, land[1] + (base[1] - land[1]) * baseAlpha, land[2] + (base[2] - land[2]) * baseAlpha]) : i === selected ? sel : hl || land;
         px[4 * i] = c[0] * 255; px[4 * i + 1] = c[1] * 255; px[4 * i + 2] = c[2] * 255; px[4 * i + 3] = hl ? 254 : 255;   // 254: a highlighted face — the second face pass draws only these
         if (base) { tp[4 * i] = base[0] * 255; tp[4 * i + 1] = base[1] * 255; tp[4 * i + 2] = base[2] * 255; tp[4 * i + 3] = 255 * baseAlpha; tint = true; }
         else if (i === selected || hl) { tp[4 * i] = c[0] * 255; tp[4 * i + 1] = c[1] * 255; tp[4 * i + 2] = c[2] * 255; tp[4 * i + 3] = 255 * TINT_ALPHA; tint = true; }
@@ -1461,7 +1463,7 @@
       setHistoryStyle(n, bytes) { if (lost) return; const h = Math.max(1, Math.ceil(n / 256)); const px = bytes.length === 256 * h * 4 ? bytes : (() => { const b = new Uint8Array(256 * h * 4); b.set(bytes.subarray(0, Math.min(bytes.length, b.length))); return b; })(); hist.sIdx = (hist.sIdx | 0) ^ 1; hist.sTex = hist.sTex || [null, null]; hist.sTex[hist.sIdx] = uploadTable(hist.sTex[hist.sIdx], 256, h, px); hist.styleTex = hist.sTex[hist.sIdx]; hist.styleN = n; hist.styleBytes = px; },   // two textures in turn: an upload never touches the one the last frame still reads (a scrub re-uploads every frame)
       setHistoryArcTable(n, bytes) { if (lost) return; const h = Math.max(1, Math.ceil(n / 256)); const px = bytes.length === 256 * h ? bytes : (() => { const b = new Uint8Array(256 * h); b.set(bytes.subarray(0, Math.min(bytes.length, b.length))); return b; })(); hist.aIdx = (hist.aIdx | 0) ^ 1; hist.aTex = hist.aTex || [null, null]; hist.aTex[hist.aIdx] = uploadTable(hist.aTex[hist.aIdx], 256, h, px, true); hist.arcTex = hist.aTex[hist.aIdx]; hist.arcN = n; },
       setPresenceTheme(dark) { presenceDark = !!dark; },
-      setFillBlend(mode) { const m = mode === "multiply" || mode === "hue" ? mode : null; if (m !== fillBlend) { fillBlend = m; dataGen++; } },   // dataGen: the still cache's key (the tint pass is in it)
+      setFillBlend(mode) { const m = mode === "multiply" || mode === "hue" ? mode : null; if (m !== fillBlend) { fillBlend = m; dataGen++; if (faceCount && !lost) buildStyle(); } },   // dataGen: the still cache's key (the tint pass is in it)
       fillBlendNow() { return fillBlend; },
       setPastCoast(on) { if (!!on !== pastCoast) { pastCoast = !!on; dataGen++; } },
       setHistoryBorderWidth(w) { histBorderWidth = w; },
