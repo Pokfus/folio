@@ -8,7 +8,7 @@
      · A YEAR GIVES EXACTLY THE ALIVE FACES: the controller's alive set at twelve years equals the set this suite computes
        itself from atlas/data/history.bin's steps (atlas/atlas-format.js in Node — an independent reading of the same file);
      · GAPS DRAW NOTHING: in a year inside an entity's gap its face is not alive, the ID pass under its last-step centre names no
-       polity, and the pixel there is the plain land colour; one step later the fill is back;
+       polity, and the pixel there is its own Spotlight slot colour over the land (2026-12-04; the plain land colour before); one step later the fill is back;
      · THE CROSSFADE runs about 250 ms when the reader steps, none while the pin is dragged, none under reduced motion;
      · THE RAIL: the knee (10,000 BCE at 0, 2,500 years ago at 30 %, today at 100 %), the pin's slider semantics
        (aria-valuenow, aria-valuetext naming the year), a mouse drag moving the year and showing the magnifier, the fine mode
@@ -130,8 +130,15 @@ const near = (a, b, tol) => a && b && Math.abs(a[0] - b[0]) <= tol && Math.abs(a
       check(`${e.name}: the ID pass under its last face's anchor names it in ${gap.before[2]} and not in ${gap.y}`, stackBefore.includes(e.id) && !stackGap.includes(e.id), `before ${stackBefore.join(">")}, gap ${stackGap.join(">") || "nothing"}`);
       // 2026-10-18 (one neutral fill, darker empty land): alive, the pixel is the land colour (the fill at its alpha over the land IS the land); in the gap year it is the
       // darker empty land where no other polity holds the spot, or the land again where one does (Macedon holds Egypt in 323 BCE) — read off the stack
-      const otherState = stackGap.some((id) => /^pol:/.test(id) && id !== e.id);
-      check(`${e.name}: its fill in ${gap.before[2]} is the land colour, and in ${gap.y} the spot is ${otherState ? "another polity's, the land again" : "empty, the darker land"}`, near(pxBefore, land, 6) && (otherState ? near(pxGap, land, 6) : !near(pxGap, land, 6) && pxGap[1] < land[1] * 0.7), `before ${pxBefore}, gap ${pxGap}, land ${land}`);
+      // Spotlight (2026-12-04): a past state is its own slot colour over the land (`fillAudit().slotColours` at `slotAlpha`); `slotPx` is that pixel for an id, read
+      // in the year the page shows (a slot is the year's: the greedy pass may move a state where a new neighbour holds its colour)
+      const otherState = stackGap.find((id) => /^pol:/.test(id) && id !== e.id);
+      const slotPx = (id) => C(page, (id) => { const c = document.querySelector(".atlas2").__atlas2, f = c.fillAudit(), k = c.histSlot(id), land = c.palette().land; if (k < 0) return null; const h = f.slotColours[k]; return [1, 3, 5].map((j, n) => Math.round(255 * land[n] + (parseInt(h.slice(j, j + 2), 16) - 255 * land[n]) * f.slotAlpha)); }, id);
+      const gapWant = otherState ? await slotPx(otherState) : null;
+      await C(page, (yy) => document.querySelector(".atlas2").__atlas2.setYear(yy), gap.before[2]); await settle(page); await sleep(200);
+      const beforeWant = await slotPx(e.id);
+      await C(page, (yy) => document.querySelector(".atlas2").__atlas2.setYear(yy), gap.y); await settle(page);
+      check(`${e.name}: its fill in ${gap.before[2]} is its own slot colour over the land, and in ${gap.y} the spot is ${otherState ? "another polity's, in that polity's colour" : "empty, the darker land"}`, !!beforeWant && near(pxBefore, beforeWant, 6) && (otherState ? !!gapWant && near(pxGap, gapWant, 6) : !near(pxGap, land, 6) && pxGap[1] < land[1] * 0.7), `before ${pxBefore} (want ${beforeWant}), gap ${pxGap} (want ${gapWant || "darker land"}), land ${land}`);
     }
   }
 

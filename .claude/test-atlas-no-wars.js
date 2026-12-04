@@ -9,7 +9,7 @@
    WHAT IT PROVES
      1  on the wire: a cold load of #map, the Personal, the Map and the Full Atlas in 216 BCE and 1942, and a deep link with `&war=` fetch no war file — not atlas/data/wars.js, not
         atlas/data/history-wars.bin or its twin (`--report` prints the bytes the page fetched)
-     2  on the pixels: no war tint — in 216 BCE the ground of Latium and of Carthage is the plain neutral land (no green victor, no red loser: the chroma of the pixel stays under 12 of 255) in all
+     2  on the pixels: no war tint — in 216 BCE the ground of Latium and of Carthage is plain land or its state's own Spotlight slot colour (no green victor, no red loser) in all
         three modes; in November 1942 the ground of Moscow and Kyiv is as neutral too (no Allied green, no Axis red, no occupied tint), and the engine's own report says no war and no front is shown
      3  in the Legend: no Wars switch, no front-line switch, no key of victors, losers or washes, no "open a war from a card" sentence; no front stepper in the page; the saved layers lose their `wars`
         and `fronts` the first time the legend is saved
@@ -52,6 +52,11 @@ async function viewAt(page, lon, lat, kmpp, year) {
 }
 const pixelAtLonLat = (page, lon, lat) => A(page, (c, p) => { const v = c.view, lo = p[0] * Math.PI / 180, la = p[1] * Math.PI / 180; const w = [Math.cos(la) * Math.cos(lo), Math.cos(la) * Math.sin(lo), Math.sin(la)], m = v.rot; const x = v.cx + v.radius * (m[0] * w[0] + m[1] * w[1] + m[2] * w[2]), y = v.cy - v.radius * (m[3] * w[0] + m[4] * w[1] + m[5] * w[2]); return c.pixelAt(x, y); }, [lon, lat]);
 const chroma = (c) => Math.max(c[0], c[1], c[2]) - Math.min(c[0], c[1], c[2]);
+/* Spotlight (2026-12-04): a past state has its own colour, one of five slots laid over the land at the slot alpha (`fillAudit`) — so a "neutral" ground is
+   either achromatic (empty land, Personal's undiscovered ground) or exactly one of those five over the land; a war's green or red is neither */
+let SLOTS = null;
+const hexRGB = (h) => [1, 3, 5].map((k) => parseInt(h.slice(k, k + 2), 16));
+const ownColour = (c) => chroma(c) < 12 || (SLOTS && SLOTS.some((q) => q.every((v, k) => Math.abs(v - c[k]) <= 6)));
 
 async function open(browser, hash) {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
@@ -80,15 +85,16 @@ async function open(browser, hash) {
     await A(page, (c, m) => c.study.setMode(m), mode); await settle(page);
     await viewAt(page, 12, 38.5, 6, -216);
     const rome = await pixelAtLonLat(page, 12.5, 41.9), carth = await pixelAtLonLat(page, 10.2, 35.9);
+    if (!SLOTS) { const a = await A(page, (c) => ({ f: c.fillAudit(), land: c.palette().land })); const land = a.land.map((v) => v * 255); SLOTS = (a.f.slotColours || []).map((h) => hexRGB(h).map((v, k) => Math.round(land[k] + (v - land[k]) * a.f.slotAlpha))); }
     const w = await A(page, (c) => ({ wars: c.wars(), fronts: c.fronts() }));
     modes.push([mode, rome, carth]);
-    check(`216 BCE, ${mode}: Latium and the Carthaginian homeland are neutral ground — no green victor, no red loser (chroma ${chroma(rome)} and ${chroma(carth)} of 255, rgb ${rome.slice(0, 3)} / ${carth.slice(0, 3)})`, chroma(rome) < 12 && chroma(carth) < 12 && w.wars.shown.length === 0 && w.wars.roles.length === 0 && w.wars.tinted === 0 && !w.wars.ready, JSON.stringify([w.wars.shown, w.wars.roles.length, w.wars.ready]));
+    check(`216 BCE, ${mode}: Latium and the Carthaginian homeland are their own ground — each state its own Spotlight colour or plain land, no green victor, no red loser (rgb ${rome.slice(0, 3)} / ${carth.slice(0, 3)})`, ownColour(rome) && ownColour(carth) && w.wars.shown.length === 0 && w.wars.roles.length === 0 && w.wars.tinted === 0 && !w.wars.ready, JSON.stringify([w.wars.shown, w.wars.roles.length, w.wars.ready]));
   }
   await A(page, (c, m) => c.study.setMode(m), "map"); await settle(page);
   await viewAt(page, 40, 52, 12, 1942);
   const moscow = await pixelAtLonLat(page, 37.6, 55.75), kyiv = await pixelAtLonLat(page, 30.5, 50.45), berlin = await pixelAtLonLat(page, 13.4, 52.5);
   const f = await A(page, (c) => c.fronts());
-  check(`1942: Moscow, Kyiv and Berlin are neutral ground — no Allied green, no occupied tint, no Axis red (chroma ${chroma(moscow)}, ${chroma(kyiv)}, ${chroma(berlin)})`, chroma(moscow) < 12 && chroma(kyiv) < 12 && chroma(berlin) < 12 && f.shown.length === 0 && f.drawn.length === 0, JSON.stringify([f.shown.length, f.drawn.length, f.visible]));
+  check(`1942: Moscow, Kyiv and Berlin are their own ground — no Allied green, no occupied tint, no Axis red (rgb ${moscow.slice(0, 3)} / ${kyiv.slice(0, 3)} / ${berlin.slice(0, 3)})`, ownColour(moscow) && ownColour(kyiv) && ownColour(berlin) && f.shown.length === 0 && f.drawn.length === 0, JSON.stringify([f.shown.length, f.drawn.length, f.visible]));
 
   console.log("\n\x1b[1m3) the Legend and the page\x1b[0m\n");
   await page.evaluate(() => document.querySelector(".atlas2-layers-btn").click()); await sleep(300);

@@ -4,6 +4,10 @@
      NODE_PATH="$SCRATCH/pw/node_modules" node .claude/test-atlas-neutral.js
      FOLIO_CHROMIUM=/path/to/chrome
 
+   SPOTLIGHT (2026-12-04; the owner: unhighlighted states "look indistinguishable from each other and regions around them"): sections 1, 2 and 4 now prove
+   the opposite of the neutral fill described below — every past state of the Atlas PAGE is one of five slot colours, no two neighbours alike, at the slot
+   alpha over the land and the relief (`assignSlots`, `fillAudit().slots / clashes`); the peoples' one ink, the empty land and the windows' relief are unchanged.
+
    WHAT IT PROVES, off the GL canvas's own pixels (names are on their own canvas and are switched off anyway; relief off; wars off):
      1  ONE FILL FOR EVERY STATE: at Europe in 1500 (6 km/px) at least six states of the year, each read at a point the ID pass puts inside it on a flat
         3 × 3 window, sample to the SAME colour (±1 per channel), and that colour is the land's; the controller's own list (`fillAudit`) says every alive
@@ -98,12 +102,15 @@ const blocks = (page, rows, step) => page.evaluate(([rows, step]) => {
   return out;
 }, [rows, step]);
 const near = (a, b, t) => a.every((v, i) => Math.abs(v - b[i]) <= t);
+/* Spotlight (2026-12-04): the pixel a state's fill gives over the flat land — its slot's colour (`fillAudit().slotColours`, `histSlot`) at the slot alpha; null for no slot */
+const slotWant = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), land = c.palette().land.map((v) => v * 255), out = {}; for (const id of ids) { const k = c.histSlot(id); if (k < 0) { out[id] = null; continue; } const h = f.slotColours[k]; out[id] = [1, 3, 5].map((j, n) => Math.round(land[n] + (parseInt(h.slice(j, j + 2), 16) - land[n]) * f.slotAlpha)); } return out; }, ids);
+const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), out = {}; for (const id of ids) { const k = c.histSlot(id); out[id] = k < 0 ? null : [1, 3, 5].map((j) => parseInt(f.slotColours[k].slice(j, j + 2), 16)); } return { a: f.slotAlpha, col: out }; }, ids);
 
 (async () => {
   await new Promise((r) => server.listen(PORT, r));
   const browser = await chromium.launch(LAUNCH);
 
-  sect("1) one neutral fill for every state, and one neutral ink for every people's stipple");
+  sect("1) every state its own slot colour (five, no two neighbours alike), and one neutral ink for every people's stipple");
   {
     const { ctx, page } = await openAtlas(browser, [960, 640], false);
     await viewAt(page, 10, 47, 6, 1500);   // 6 km/px: Iberia to Poland, Britain to Sicily — a dozen states of the year
@@ -113,12 +120,14 @@ const near = (a, b, t) => a.every((v, i) => Math.abs(v - b[i]) <= t);
     const byState = new Map(); for (const r of rows) if (!byState.has(r.state)) byState.set(r.state, r);
     const states = [...byState.values()];
     check(`Europe in 1500: at least six states of the year read on a flat window (${states.length}: ${states.slice(0, 8).map((s) => s.state).join(", ")})`, states.length >= 6);
-    const first = states.length ? states[0].rgb : land;
-    const same = states.filter((s) => near(s.rgb, first, 1));
-    check(`...and every one samples to the SAME colour (±1 per channel): ${same.length} of ${states.length}`, states.length >= 6 && same.length === states.length, states.map((s) => s.state + " " + s.rgb.join(",")).join("; "));
-    check(`...which is the land colour ${land.join(",")} (the fill at its alpha over the land is the land)`, states.length >= 6 && states.every((s) => near(s.rgb, land, 1)), first.join(","));
-    const audit = await A(page, (c) => (c.fillAudit ? c.fillAudit() : { entities: 0, same: 0, differing: [] }));
-    check(`the controller hands the renderer the land colour for every alive state (${audit.same} of ${audit.entities})`, audit.entities >= 6 && audit.same === audit.entities, audit.differing.slice(0, 5).join(", "));
+    const want = await slotWant(page, states.map((s) => s.state));
+    const own = states.filter((s) => want[s.state] && near(s.rgb, want[s.state], 2));
+    check(`...and every one samples to its OWN slot colour over the land (±2 per channel): ${own.length} of ${states.length}`, states.length >= 6 && own.length === states.length, states.map((s) => s.state + " " + s.rgb.join(",") + " want " + want[s.state]).join("; "));
+    const distinct = new Set(states.map((s) => s.rgb.join(","))).size;
+    check(`...and the states are told apart: ${distinct} different colours among the ${states.length}`, distinct >= 3);
+    const audit = await A(page, (c) => (c.fillAudit ? c.fillAudit() : { entities: 0, same: 0, differing: [], clashes: ["no audit"] }));
+    check(`the controller hands the renderer each alive state's own slot colour (${audit.same} of ${audit.entities}; slots ${(audit.slots || []).join("/")})`, audit.entities >= 6 && audit.same === audit.entities && (audit.slots || []).filter((n) => n > 0).length >= 4, audit.differing.slice(0, 5).join(", "));
+    check(`no two states that share a border hold the same slot (${(audit.clashes || []).length} pairs)`, Array.isArray(audit.clashes) && audit.clashes.length === 0, (audit.clashes || []).slice(0, 5).join(", "));
     // a people: the Scythians over the Black Sea, 450 BCE (peoples "all")
     await viewAt(page, 34, 45, 4, -450);
     await pixels(page);
@@ -140,7 +149,7 @@ const near = (a, b, t) => a.every((v, i) => Math.abs(v - b[i]) <= t);
   /* 2026-10-25 (the owner: "random squares or blocky patches missing"): the darkening is the PERSONAL Atlas's only — on Map, where this suite runs, the land no state
      covers is the land, like a state's (test-atlas-personal.js and test-atlas-popups.js keep the Personal darkening) */
   const EMPTY_K = 0.88;   // HIST_DIM_MAP (2026-11-29: slightly darker on Map and Full; 1 from 2026-10-25, 0.5 before)
-  sect("2) on Map the land no state or people covers is slightly darker (EMPTY_K; Personal's darkening is 0.5); a state's, a people's and the present day's are the land");
+  sect("2) on Map the land no state or people covers is slightly darker (EMPTY_K; Personal's darkening is 0.5); a state's is its slot colour; a people's and the present day's are the land");
   for (const night of [false, true]) {
     const th = night ? "folio night" : "folio light";
     const { ctx, page } = await openAtlas(browser, [960, 640], night);
@@ -152,8 +161,9 @@ const near = (a, b, t) => a.every((v, i) => Math.abs(v - b[i]) <= t);
     const ratios = empty.map((r) => lum(r.rgb) / landL), offE = ratios.filter((q) => Math.abs(q - EMPTY_K) > 0.03).length;
     check(`${th}, Europe in 1500: ${empty.length} flat windows of empty land (≥ 20)`, empty.length >= 20);
     check(`${th}: every one reads at the land's luminance (${EMPTY_K} ± 0.03): ${empty.length - offE} of ${empty.length}`, empty.length >= 20 && offE === 0, ratios.length ? `min ${Math.min(...ratios).toFixed(3)} max ${Math.max(...ratios).toFixed(3)}` : "");
-    const offS = states.filter((r) => !near(r.rgb, land, 1)).length;
-    check(`${th}: a state's ground is still the land colour (${states.length - offS} of ${states.length} windows)`, states.length >= 6 && offS === 0);
+    const want2 = await slotWant(page, [...new Set(states.map((r) => r.state))]);
+    const offS = states.filter((r) => !want2[r.state] || !near(r.rgb, want2[r.state], 2)).length;
+    check(`${th}: a state's ground is its own slot colour over the land, never darkened (${states.length - offS} of ${states.length} windows)`, states.length >= 6 && offS === 0);
     // under a people: the land between the dots
     await viewAt(page, 34, 45, 4, -450); await pixels(page);
     const pplRows2 = ofKind(await scan(page, 24), "people"), ppl = await blocks(page, pplRows2, 24);
@@ -235,7 +245,8 @@ const near = (a, b, t) => a.every((v, i) => Math.abs(v - b[i]) <= t);
     }
   }
 
-  sect("4) a state has NO fill: its pixels are the pixels of the same place with no state, at full opacity, relief on and off; on Map the empty land is the same (EMPTY_K)");
+  sect("4) a state's fill is its slot colour over the same place with no state, the relief showing through, relief on and off; on Map the empty land is EMPTY_K of it");
+  /* Spotlight (2026-12-04, the owner: states "indistinguishable from each other and regions around them"): the bare state of 2026-10-18 c below became a translucent slot colour */
   /* 2026-10-18 c (the owner's phone: "states, instead of having a grey hue, should have no hue at all ... polities should show the relief and landmass inside them at
      full opacity"). The reference for "the same place with no state" is the SAME view in the present day (2026): the history is off there, every land face is a country's and
      nothing is drawn over the land or the relief. Pixel for pixel, at every probed point the ID pass puts inside a state of 276 CE (East Asia, 10 km/px, 960 x 640) and
@@ -253,9 +264,10 @@ const near = (a, b, t) => a.every((v, i) => Math.abs(v - b[i]) <= t);
     await viewAt(page, 108, 32, 10, 276);
     await pixels(page); await page.evaluate(() => { window.__pxHist = window.__px; });
     const rows = await scan(page, 36);
+    const slots4 = await slotRaw(page, [...new Set(rows.filter((r) => r.state).map((r) => r.state))]);
     await viewAt(page, 108, 32, 10, 2026);
     await pixels(page); await page.evaluate(() => { window.__pxNow = window.__px; });
-    const cmp = await page.evaluate(([rows, dimTol, EMPTY_K]) => {
+    const cmp = await page.evaluate(([rows, dimTol, EMPTY_K, slots4]) => {
       const H = window.__pxHist, N = window.__pxNow, c = document.querySelector(".atlas2").__atlas2, [W] = c.frame(), k = H.w / W;
       const diff = (cx, cy, f, win) => { let worst = 0; for (let dy = -win; dy <= win; dy++) for (let dx = -win; dx <= win; dx++) { const i = 4 * ((cy + dy) * H.w + cx + dx); for (let j = 0; j < 3; j++) worst = Math.max(worst, Math.abs(H.d[i + j] - f(N.d[i + j]))); } return worst; };
       /* a LINE within 4 device px in either frame — a border of 276 CE, a modern line or a coast edge of the present-day frame — is not what this compares: the second difference
@@ -268,15 +280,15 @@ const near = (a, b, t) => a.every((v, i) => Math.abs(v - b[i]) <= t);
       for (const r of rows) {
         const cx = Math.round(r.x * k), cy = Math.round(r.y * k); if (cx < 6 || cy < 6 || cx >= H.w - 6 || cy >= H.h - 6) continue;
         if (lineNear(H, cx, cy) || lineNear(N, cx, cy)) { onLine++; continue; }
-        if (r.state && r.kind === "polity" && !r.people) { const d = diff(cx, cy, (v) => v, 1); st.n++; st.worst = Math.max(st.worst, d); if (d > 1) st.bad++; }
+        if (r.state && r.kind === "polity" && !r.people) { const col = slots4.col[r.state]; if (!col) continue; let j = 0; const d = diff(cx, cy, (v) => { const w = v + (col[j % 3] - v) * slots4.a; j++; return w; }, 1); st.n++; st.worst = Math.max(st.worst, d); if (d > 3) st.bad++; }
         else if (!r.state && !r.people && nbEmpty(r)) { const d = diff(cx, cy, (v) => v * EMPTY_K, 0); em.n++; em.worst = Math.max(em.worst, d); if (d > dimTol) { em.bad++; em.pts.push(r.x + "," + r.y + " hist " + [0, 1, 2].map((j) => H.d[4 * (cy * H.w + cx) + j]).join("/") + " now " + [0, 1, 2].map((j) => N.d[4 * (cy * H.w + cx) + j]).join("/")); } }
       }
       return { st, em, onLine };
-    }, [rows, 3, EMPTY_K]);
+    }, [rows, 3, EMPTY_K, slots4]);
     const stRows = rows.filter((r) => r.state && r.kind === "polity" && !r.people);
     const shaded = await page.evaluate(([rows, land]) => { const N = window.__pxNow, c = document.querySelector(".atlas2").__atlas2, [W] = c.frame(), k = N.w / W; let n = 0, s = 0; for (const r of rows) { const cx = Math.round(r.x * k), cy = Math.round(r.y * k); if (cx < 2 || cy < 2 || cx >= N.w - 2 || cy >= N.h - 2) continue; const i = 4 * (cy * N.w + cx); n++; if (Math.max(Math.abs(N.d[i] - land[0]), Math.abs(N.d[i + 1] - land[1]), Math.abs(N.d[i + 2] - land[2])) > 8) s++; } return n ? s / n : 0; }, [stRows, land]);
     check(th + ": 276 CE, East Asia: states and empty land are both probed (" + cmp.st.n + " state points, " + cmp.em.n + " empty-land points; " + cmp.onLine + " more skipped, a line within 4 px)", cmp.st.n >= 10 && cmp.em.n >= 10);
-    check(th + ": inside a state the pixels equal the present-day pixels of the same place (every channel within 1 level): " + (cmp.st.n - cmp.st.bad) + " of " + cmp.st.n, cmp.st.n >= 10 && cmp.st.bad === 0, "worst difference " + cmp.st.worst + " levels");
+    check(th + ": inside a state the pixels are the present-day pixels of the same place under the state's slot colour at the slot alpha — the relief shows through (every channel within 3 levels): " + (cmp.st.n - cmp.st.bad) + " of " + cmp.st.n, cmp.st.n >= 10 && cmp.st.bad === 0, "worst difference " + cmp.st.worst + " levels");
     check(th + ": the empty land is " + EMPTY_K + " x the present-day pixel (every channel within 3 levels): " + (cmp.em.n - cmp.em.bad) + " of " + cmp.em.n, cmp.em.n >= 10 && cmp.em.bad === 0, "worst difference " + cmp.em.worst + " levels" + (cmp.em.pts.length ? "; " + cmp.em.pts.slice(0, 3).join("; ") : ""));
     if (relief) check(th + ": the view has relief inside its states (" + (shaded * 100).toFixed(0) + " % of the state windows differ from the flat land by more than 8 levels, >= 15 %)", shaded >= 0.15);
     await ctx.close();

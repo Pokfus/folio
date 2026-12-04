@@ -93,6 +93,7 @@ const FAMILIES = [
   "Oswald:wght@400;500;600;700",
   "PT+Serif:ital,wght@0,400;0,700;1,400;1,700",
   "Special+Elite",
+  "Archivo+Narrow:ital,wght@0,500;0,600;0,700;1,500",   // the Atlas's names (Spotlight design, Dec 2026)
 ];
 
 const CSS_URL =

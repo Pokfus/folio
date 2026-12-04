@@ -319,7 +319,7 @@
       home = { lon, lat, zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || z)) };
     }
     // colours of the marks' labels, from the theme as V1 read them
-    let ink = "#221808", halo = "rgba(255,255,255,0.94)", font = "system-ui, sans-serif", areaFont = "Georgia, serif", water = "rgba(31,122,170,0.72)", waterInk = "#204d6f";
+    let winDark = false, faceAsked = false, ink = "#221808", halo = "rgba(255,255,255,0.94)", font = "system-ui, sans-serif", areaFont = "Georgia, serif", water = "rgba(31,122,170,0.72)", waterInk = "#204d6f";
     function cols() {
       const cs = getComputedStyle(document.body), g = (n) => (cs.getPropertyValue(n) || "").trim();
       const rgb = (h) => { h = String(h).replace("#", ""); if (h.length === 3) h = h.split("").map((c) => c + c).join(""); const n = parseInt(h, 16) || 0; return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; };
@@ -329,6 +329,10 @@
          point locations — a serif"): a state, a war side, a region, a water, a range is set in the theme's serif (study.js areaSerif: --serif, else --display, else Lora, all already loaded);
          a city's, a site's, a battle's, a building's or a peak's name keeps the sans */
       areaFont = (window.AtlasStudy && window.AtlasStudy.areaSerif) ? window.AtlasStudy.areaSerif(g("--serif"), g("--display")) : (g("--serif") || "Georgia, serif");
+      /* THE SPOTLIGHT NAMES (2026-12-04, on request: one design for every atlas): an area's name is in the Atlas page's face, Archivo Narrow (fonts.css), and the shaded area's
+         own name is the Poster (`poster` in the plan: cream capitals on a dark outline and a solid shadow, black at night) */
+      areaFont = '"Archivo Narrow", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif'; winDark = dark;
+      if (!faceAsked && document.fonts && document.fonts.load) { faceAsked = true; for (const f of ["700 19px", "500 11px", "italic 500 11px"]) document.fonts.load(f + ' "Archivo Narrow"').catch(() => {}); }   // the face loads on first use: ask for it before the first window needs it
       water = dark ? "rgba(120,170,220,0.8)" : "rgba(31,122,170,0.72)";
       /* a water NAME's ink (2026-11-14, the owner: "a blue italicised label to indicate it's a body of water"): the Atlas page's own `waterInk` (atlas.js readPalette, the one
          definition) — a deep blue-ink by day (the ink mixed half toward rgb(31,122,170)), a pale blue at night (rgb(140,204,255) a little toward the paper) */
@@ -636,7 +640,8 @@
       // a name: its candidate places in preference order; `must` = never dropped (the first candidate stands when none is clear)
       const placeName = (text, font2, cands, o) => {
         text = String(text).replace(/(^|[\s(])St\.? (?=[A-ZÀ-Þ])/g, "$1Saint ");   // Saint in full (2026-11-13), as the Atlas page's worker writes it
-        const w = wOf(font2, text); const list = typeof cands === "function" ? cands(w) : cands; if (!list.length) return null;
+        const shown = o.poster ? text.toUpperCase() : text;   // the Poster is drawn in capitals; the boxes keep the name as written
+        const w = wOf(font2, shown); const list = typeof cands === "function" ? cands(w) : cands; if (!list.length) return null;
         const at = list.find((c) => clear(c.box)) || (o.must ? list[0] : null);
         if (!at) { droppedNames.push(text); return null; }
         /* THE CARD'S OWN NAME OUTRANKS A SIBLING'S DOT (2026-11-13; test-card-windows-fixes §3, the Tiber): a name that must stand and found
@@ -649,7 +654,7 @@
             if (k >= 0) { sibAt.splice(k, 1); markBoxes.splice(i, 1); }
           }
         }
-        nameBoxes.push({ text, box: at.box, own: !!o.own }); plan.push({ text, font: font2, x: at.x, y: at.y, align: at.align, color: o.color || ink, lw: o.lw || 3, halo: o.halo || null });
+        nameBoxes.push({ text, box: at.box, own: !!o.own }); plan.push({ text: shown, font: font2, x: at.x, y: at.y, align: at.align, color: o.color || ink, lw: o.lw || 3, halo: o.halo || null, poster: !!o.poster });
         return at;
       };
       const droppedNames = [];
@@ -727,9 +732,10 @@
           const beside = !!dot && !noDotWater && locKind !== "region" && locKind !== "range" && !isWall && locKind !== "sea" && locKind !== "shelf";
           /* AN AREA'S NAME IS ITALIC (2026-11-14, the owner: "region labels (e.g. Faiyum, Cyclades, Eastern Desert etc.) should be italicised"): every own name that stands ON its ground rather than
              beside a mark — a region, a range, a sea, a shelf, a water place, a glossary area or state — as the Atlas page sets its areas; a point's name beside its dot, and a wall's, stay upright */
-          const ownFont = (!beside && !isWall ? "italic " : "") + "600 13px " + (beside || isWall ? font : areaFont);
+          const posterOwn = !beside && !isWater && !isWall && locKind !== "range";   // the shaded area's own name: the Poster (it was black on the gold halo, 2026-11-29)
+          const ownFont = posterOwn ? "700 19px " + areaFont : (!beside && !isWall ? "italic " : "") + "600 13px " + (beside || isWall ? font : areaFont);
           // beside a dot: to its right as always (10 px from its centre), then the other places round it; on an area or a range: centred on its label point, then above and below it
-          placeName(nm0, ownFont, (w) => beside ? around(p[0], p[1], 7, w, 8).map((c, n) => (n === 0 ? Object.assign(c, { x: p[0] + 10, box: [p[0] + 8, c.y - 8, p[0] + 12 + w, c.y + 8] }) : c)) : [centred(p[0], p[1], w, 8), centred(p[0], p[1] - 18, w, 8), centred(p[0], p[1] + 18, w, 8), centred(p[0] - w / 2 - 14, p[1], w, 8), centred(p[0] + w / 2 + 14, p[1], w, 8)], Object.assign({ must: true, own: true, color: isWater ? waterInk : ink }, !beside && !isWater && !isWall && locKind !== "range" ? { color: "#000000", halo: "rgba(" + TINT_SEL.rgb + ",1)", lw: 3.4 } : {}));   // the shaded area's own name is highlighted with it: black on the selection's gold (2026-11-29, on request)
+          placeName(nm0, ownFont, (w) => beside ? around(p[0], p[1], 7, w, 8).map((c, n) => (n === 0 ? Object.assign(c, { x: p[0] + 10, box: [p[0] + 8, c.y - 8, p[0] + 12 + w, c.y + 8] }) : c)) : [centred(p[0], p[1], w, 8), centred(p[0], p[1] - 18, w, 8), centred(p[0], p[1] + 18, w, 8), centred(p[0] - w / 2 - 14, p[1], w, 8), centred(p[0] + w / 2 + 14, p[1], w, 8)], Object.assign({ must: true, own: true, color: isWater ? waterInk : ink }, posterOwn ? { poster: true } : {}));   // the shaded area's own name is highlighted with it: black on the selection's gold (2026-11-29, on request)
         }
       }
       if (anchorAt) placeName(anchor.n, "600 11.5px " + font, (w) => around(anchorAt[0], anchorAt[1], 5.6, w, 8), {});
@@ -788,7 +794,15 @@
       if (sb) paintScaleBar(ctx, sb);
       if (isWar) warMarks(st, ctx, api);
       ctx.textBaseline = "middle"; ctx.lineJoin = "round";
-      for (const n of plan) { ctx.font = n.font; ctx.textAlign = n.align; ctx.lineWidth = n.lw; ctx.strokeStyle = n.halo || halo; ctx.strokeText(n.text, n.x, n.y); ctx.fillStyle = n.color; ctx.fillText(n.text, n.x, n.y); }
+      for (const n of plan) {
+        ctx.font = n.font; ctx.textAlign = n.align;
+        if (n.poster) {   // the Poster: a solid shadow 3 px down and right, a 4 px outline, cream letters (black shadow and outline, pale gold letters at night)
+          const deep = winDark ? "#000000" : "#5c3d00";
+          ctx.lineWidth = 4; ctx.strokeStyle = deep; ctx.fillStyle = deep; ctx.strokeText(n.text, n.x + 3, n.y + 3); ctx.fillText(n.text, n.x + 3, n.y + 3);
+          ctx.strokeText(n.text, n.x, n.y); ctx.fillStyle = winDark ? "#ffd27a" : "#fffaf0"; ctx.fillText(n.text, n.x, n.y); continue;
+        }
+        ctx.lineWidth = n.lw; ctx.strokeStyle = n.halo || halo; ctx.strokeText(n.text, n.x, n.y); ctx.fillStyle = n.color; ctx.fillText(n.text, n.x, n.y);
+      }
       if (isWar || memHist || (pastOK && revealed)) {   // the other states' names, last: they give way to every mark and every name above (otherStateNames); on a state of the past only once the answer is shown
         const taken = markBoxes.map((m) => m.box).concat(nameBoxes.map((q) => q.box), (lastLabels || []).map((l) => [l.tx - l.w / 2 - 3, l.ty - 9, l.tx + l.w / 2 + 3, l.ty + 9]));
         if (ctlR) taken.push(ctlR); if (sbR) taken.push(sbR); if (scopeR) taken.push(scopeR);
