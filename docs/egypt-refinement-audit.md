@@ -352,7 +352,7 @@ from main on 2026-12-04, with the second hundred's 33 protected cards in the blo
 | B15 | The First Intermediate Period (`eg-first-intermediate`) | `eg-141`–`eg-150` | 10 | 64 | 36 | **done 2026-12-04** |
 | B16 | The First Intermediate Period (`eg-first-intermediate`) | `eg-151`–`eg-160` | 10 | 61 | 42 | **done 2026-12-04** |
 | B17 | The First Intermediate Period (`eg-first-intermediate`) | `eg-161`–`eg-170` | 10 | 60 | 27 | **done 2026-12-04** |
-| B18 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-171`–`eg-180` | 10 | 63 | 41 | — |
+| B18 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-171`–`eg-180` | 10 | 63 | 41 | **done 2026-12-04** |
 | B19 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-181`–`eg-190` | 10 | 63 | 32 | — |
 | B20 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-191`–`eg-200` | 10 | 68 | 49 | — |
 | B21 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-201`–`eg-210` | 10 | 56 | 50 | — |
@@ -489,6 +489,7 @@ none.
 - B15: `eg-141` none; `eg-142` none; `eg-143` none; `eg-144` none; `eg-145` none; `eg-146` ok (its description overstates "founder of the Eleventh Dynasty"); `eg-147` none; `eg-148` ok; `eg-149` **check the licence** (a 19th-century drawing tagged CC BY-SA 4.0); `eg-150` ok (as each agent judged).
 - B16: `eg-151` none; `eg-152` none; `eg-153` none; `eg-154` none; `eg-155` none; `eg-156` none; `eg-157` none; `eg-158` none; `eg-159` none; `eg-160` ok (as each agent judged).
 - B17: `eg-161` none; `eg-162` none; `eg-163` none; `eg-164` none; `eg-165` ok (check its "about 1900 BCE" against a page); `eg-166` none; `eg-167` none; `eg-168` ok; `eg-169` none; `eg-170` ok (as each agent judged).
+- B18: `eg-171` ok (a LACMA ostracon of the text); `eg-172` ok (a Met boat model from the tomb); `eg-173` ok (one scene of the sarcophagus; a photograph of the whole would be better); `eg-174` none; `eg-175` none; `eg-176` ok; `eg-177` none (a photograph of the Lisht North pyramid, captioned as the pyramid, not the city); `eg-178` **fix the description** (a facsimile photographed in an exhibition, described as the British Museum's papyrus); `eg-179` none; `eg-180` ok (as each agent judged).
 
 ## Glossary candidates
 
@@ -1214,3 +1215,33 @@ Read by eye. **Myth register**: Merykara confirmed as literature with correction
 literature (`eg-163`); Diodorus's Lykopolis wolves told as his (`eg-164`). **For the owner**: `eg-167`'s span, if one is wanted,
 is printed only as a thesis title (Anderson, c. 2200 – 1500 BCE); `eg-165` and `eg-166` still carry the tag "first
 intermediate period", which no longer fits their text.
+
+### B18 — `eg-171`–`eg-180`, the Middle Kingdom: the Prophecy of Neferti to Senusret I (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; all 89 cited URLs (47 distinct) answered, no citation mismatch; every field equal to its draft but the benign
+`undatable: false`. Five are protected (`eg-172`, `eg-173`, `eg-174`, `eg-176`, `eg-180`): no date line in their patches,
+the 45 lines diffed after the apply (none differs). Lead edits: `eg-178`'s phrasing on the pupils' copies and `eg-180`'s main
+question and third phrasing reworded (a clue another card owns, and a sentence opening on a number word). `eg-177` has no
+locator, as before: Itjtawy has never been found. Ten glossary entries rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-171` Prophecy of Neferti | 4 | 6 → 6 | Line empty (no page prints a BCE date for P. Hermitage 1116 B: "the 18th Dynasty", a regnal year of Amenhotep II); Erman (Digital Library of India) out; Gardiner 1914, the Hermitage's own account and Stauder 2013 for the text, the copy and the dating debate |
+| `eg-172` Meketre | 4 | 7 → 6 | Protected line kept; seven Met records cut to two, Winlock 1942 (Digital Library of India) out for his own 1920 Met *Bulletin* report; David 2021 for TT 280 and the date debate; the avenue's length dropped (the scan garbles it) |
+| `eg-173` Kawit | 5 | 5 → 5 | Protected line kept; Naville 1907 read on the page; Winlock 1942 out; the claim that her title "can hardly have meant what it says" (no page makes it) replaced by Naville's own reading; the shaft depth dropped (printed in feet only) |
+| `eg-174` Mentuhotep IV | 5 | 6 → 5 | Protected line kept; Ryholt on the Turin list's lacuna of seven years, Breasted's Hammamat translation for the quarry expedition; the mother-as-regent guess and the Konosso tablet dropped (Petrie 1897, not re-verified) |
+| `eg-175` 12th Dynasty of Egypt | 3 | 7 → 8 | "Ruled c. 1981 – 1800 BCE" (the Met's start and an unsourced end) → Shaw's c. 1985 – 1773 BCE, the Art Institute's table, a dynasty card's own span; Manetho from Cory (seven kings), the Turin total re-sourced to Breasted, the Sothic date told as a debated anchor, co-regencies as debated |
+| `eg-176` Amenemhat I | 3 | 7 → 7 | Protected line kept; "the conventional chronology used by the Met" corrected: 1981 – 1952 is the Met's own, Shaw's 1985 – 1956 given beside it; Manetho's king "murdered by his eunuchs" dropped (Cory prints it of the second Ammanemes); Neferti's Ameny and Sinuhe left to their cards |
+| `eg-177` Itjtawy | 4 | 6 → 6 | "Founding c. 1981 – 1952, under Amenemhat I / Peak 12th – 13th Dynasties" (a reign and two dynasties as dates) struck, line empty; Erman–Blackman (Digital Library of India) and three uploaded Met records out; Arnold and Jánosi in the Met's open PDFs for Lisht |
+| `eg-178` Instructions of Amenemhat | 4 | 6 → 6 | Empty line → "Copied c. 1543 – 1080 BCE", Vachala's range for the school copies of the 18th – 20th Dynasties (the prose says "most surviving copies": a Berlin copy is later); Erman–Blackman and Waddell out, Cory in; the murder in the bedchamber told as the text's, and argued |
+| `eg-179` Satire of the Trades | 4 | 6 → 6 | Empty line → "Copied c. 1500 – 550 BCE", Vachala's span for the copies; the half of the old card on `eg-178`'s text dropped; "complete in two papyri" → only Sallier II complete; Stauder's linguistic dating beside the conventional one |
+| `eg-180` Senusret I | 3 | 7 → 7 | Protected line kept; "about 1961 to 1917 on the conventional chronology" corrected: it is the Met's, Shaw's 1956 – 1911 given beside it; Waddell and five uploaded Met records out; Sinuhe, the leather roll, the Buhen stela and the co-regency left to their cards; Ameni's tomb and the ten Lisht statues as clues |
+
+Read by eye. **Myth register**: Neferti confirmed as literature (`eg-171`); the Instruction of Amenemhat and the king's murder
+confirmed as literature, the murder argued (`eg-178`); Herodotus's Sesostris told as Herodotus's (`eg-175`, `eg-180`). **For
+the owner**: the protected lines of `eg-172` (tomb models, c. 1981 – 1975), `eg-173`, `eg-174`, `eg-176` and `eg-180` are the
+Metropolitan Museum's reckonings, not Shaw's (Mentuhotep IV 1992 – 1985, Amenemhat I 1985 – 1956, Senusret I 1956 – 1911 in
+Shaw); `eg-176`'s co-regency row (c. 1961 – 1952) is printed on no page the agent could open. `eg-180`'s main question (the
+Heliopolis obelisk) shares its clue with `eg-214`'s first phrasing — the obelisk is the king's best-known monument, so
+`eg-214` should steer when its batch comes. `eg-177`: Itjtawy unlocated; a point, if one is wanted, would be a guess at Lisht.
