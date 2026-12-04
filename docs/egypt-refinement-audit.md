@@ -253,8 +253,9 @@ rows for the stories `eg-101`–`eg-200` tell, each PROVISIONAL until the batch 
 | Nitocris | a queen who avenged her brother by drowning his murderers at a feast in an underground hall, then threw herself into a room of ashes (Herodotus 2.100, c. 430 BCE); Manetho's Nitocris, the last ruler of the Sixth Dynasty, "the noblest and loveliest woman of her time", builder of the third pyramid (Africanus's excerpt); the Turin King List's Neitiqerty, read since Ryholt (2000) as a male king whose name was misread — **provisional, B11–B20** | — | `eg-128` | `eg-801` |
 | Pepi II's long reign | Manetho's Phiops, who came to the throne at six and reigned to his hundredth year (Cory's excerpt; 94 years in another); the Turin King List's figure read as 90; his highest known cattle count is the year after the 31st (a Hatnub graffito), at least 30 years if counted yearly, perhaps 62 if every other year; an Elephantine inscription naming his second sed festival suggests at least 60 — confirmed, B13–B14 | — | `eg-131`, `eg-128` | — |
 | Teti murdered by his guards | Manetho's Othoes, first king of the Sixth Dynasty, "killed by his guards" (Syncellus's excerpt, Cory 1876); the identification with Teti is modern, and the erased names of some of his officials and his hasty burial are read as signs of court trouble, firm evidence lacking — **provisional, B11–B20** | — | `eg-129` | — |
+| Khufu the builder of Dendera | Ptolemaic temple texts at Dendera make Khufu the builder of a temple of Hathor there; older buildings on the site reach back to Pepi I — a Ptolemaic tradition (Breasted 1909) — **provisional, B11–B20** | — | `eg-154` | — |
 | Famine in the First Intermediate Period | Ankhtifi's tomb at el-Moalla: all Upper Egypt dying of hunger and people eating their children, the nomarch alone feeding them (his autobiography, contemporary); read as a record of famine, and of the 4.2-kiloyear drought, or as a stock boast of the good official in hard times — **provisional, B11–B20** | — | `eg-150`, `eg-139`, `eg-153` | — |
-| The Admonitions of Ipuwer as history | a sage's lament of a land upside down, "the river is blood", servants become masters; one copy, Papyrus Leiden I 344, of the Nineteenth Dynasty, composed in the Middle Kingdom or later; read by some as an eyewitness of the First Intermediate Period (Gardiner 1909) and by others as a description of the plagues of the Exodus — both readings of a literary text, now read by most as literature with a topos of chaos — **provisional, B11–B20** | `eg-160` | `eg-153`, `eg-159` | — |
+| The Admonitions of Ipuwer as history | a sage's lament of a land upside down, "the river is blood", servants become masters; one copy, Papyrus Leiden I 344, of the Nineteenth Dynasty, composed in the Middle Kingdom or later; read by some as an eyewitness of the First Intermediate Period (Gardiner 1909) and by others as a description of the plagues of the Exodus — both readings of a literary text, now read by most as literature with a topos of chaos — confirmed B16, with a correction: Gardiner allowed a later date and judged only that some real history lay behind it | `eg-160` | `eg-153`, `eg-159` | — |
 | The Teaching for King Merykara | a king of Heracleopolis, a Khety, instructing his son Merykara on kingship, the Asiatics and the sack of Thinis; copies of the Eighteenth Dynasty (papyri in St Petersburg, Moscow and Copenhagen); composed in the Heracleopolitan period or, in another view, in the Twelfth Dynasty as literature — **provisional, B11–B20** | `eg-162` | `eg-141`, `eg-144`, `eg-145`, `eg-165`, `eg-169` | — |
 | The Eloquent Peasant | the peasant Khunanup robbed on the road and pleading nine times before the steward Rensi, set in the reign of the Heracleopolitan king Nebkaure; copies of the late Middle Kingdom — **provisional, B11–B20** | `eg-163` | `eg-141` | — |
 | The Prophecy of Neferti | the sage Neferti foretelling at Sneferu's court a time of chaos and a saviour king, "Ameny", from the south; told as literature composed for Amenemhat I's rule, read by many as propaganda for him; the earliest copy of the Eighteenth Dynasty (Papyrus Hermitage 1116B) — **provisional, B11–B20** | `eg-171` | `eg-176`, `eg-175` | — |
@@ -349,7 +350,7 @@ from main on 2026-12-04, with the second hundred's 33 protected cards in the blo
 | B13 | The Old Kingdom (`eg-old-kingdom`) | `eg-121`–`eg-130` | 10 | 67 | 49 | **done 2026-12-04** |
 | B14 | The Old Kingdom (`eg-old-kingdom`) | `eg-131`–`eg-140` | 10 | 60 | 40 | **done 2026-12-04** |
 | B15 | The First Intermediate Period (`eg-first-intermediate`) | `eg-141`–`eg-150` | 10 | 64 | 36 | **done 2026-12-04** |
-| B16 | The First Intermediate Period (`eg-first-intermediate`) | `eg-151`–`eg-160` | 10 | 61 | 42 | — |
+| B16 | The First Intermediate Period (`eg-first-intermediate`) | `eg-151`–`eg-160` | 10 | 61 | 42 | **done 2026-12-04** |
 | B17 | The First Intermediate Period (`eg-first-intermediate`) | `eg-161`–`eg-170` | 10 | 60 | 27 | — |
 | B18 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-171`–`eg-180` | 10 | 63 | 41 | — |
 | B19 | The Middle Kingdom (`eg-middle-kingdom`) | `eg-181`–`eg-190` | 10 | 63 | 32 | — |
@@ -486,6 +487,7 @@ none.
 - B13: `eg-121` none; `eg-122` ok (a Met statue group); `eg-123` none; `eg-124` none; `eg-125` ok; `eg-126` none; `eg-127` none; `eg-128` none; `eg-129` ok; `eg-130` none (as each agent judged).
 - B14: `eg-131` none; `eg-132` none; `eg-133` none; `eg-134` **fix the description** (names a publisher); `eg-135` none; `eg-136` none; `eg-137` ok; `eg-138` **replace** (a labelled plan; a photograph of the mastaba streets would serve); `eg-139` none; `eg-140` ok (as each agent judged).
 - B15: `eg-141` none; `eg-142` none; `eg-143` none; `eg-144` none; `eg-145` none; `eg-146` ok (its description overstates "founder of the Eleventh Dynasty"); `eg-147` none; `eg-148` ok; `eg-149` **check the licence** (a 19th-century drawing tagged CC BY-SA 4.0); `eg-150` ok (as each agent judged).
+- B16: `eg-151` none; `eg-152` none; `eg-153` none; `eg-154` none; `eg-155` none; `eg-156` none; `eg-157` none; `eg-158` none; `eg-159` none; `eg-160` ok (as each agent judged).
 
 ## Glossary candidates
 
@@ -1150,3 +1152,35 @@ kings of seventy days, told in his voice (`eg-144`, `eg-142`). **Chronology**: t
 from the Art Institute (Dynasties 7–8 2181–2160, the period 2160–2055, Dynasties 9–10 2160–2025, the Theban Eleventh 2125–2055).
 **For the owner**: `eg-150`'s "c. 2100" is printed by no open scholarly page reached (only by Wikipedia and blogs);
 `eg-148`'s line is the Met's, against the Bibliotheca Alexandrina's 2112 – 2063; `eg-151`'s line (B16) is the whole period's span.
+
+### B16 — `eg-151`–`eg-160`, the First Intermediate Period: Khety I to the Admonitions of Ipuwer (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; of 88 cited URLs (51 distinct) one gave no answer (`eg-157`'s DOI 10.5115/acb.25.119: Crossref has it, the
+publisher's server returns an empty reply), no citation mismatch; every field equal to its draft after the apply but the
+benign `undatable: false` on `eg-155` and `eg-156`, which `add-card.js` drops. One is protected (`eg-151`): no date line in
+its patch, the 45 lines diffed after the apply (none differs). Lead edits: six sentences that opened on a number word reworded
+(the `eg-151` one twice, the first reword pushing its mean sentence length 0.1 over the limit, fixed after the apply);
+`eg-158`'s "12th Dynasty" in a phrasing written out. **Dynasty spans kept, and why**: `eg-159`'s copies are dated by their
+holders to the Second Intermediate Period (Hagen 2019, on palaeography) and the Eighteenth Dynasty (the British Museum's
+board) and no closer, so the line gives those periods' conventional spans, labelled as copies; `eg-160`'s "Copied c. 1307 –
+1196 BCE" is the Leiden museum's own figure for its Nineteenth Dynasty dating. Ten glossary entries rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-151` Khety I | 5 | 5 → 5 | Protected line kept (the whole period's span, for the owner); Breasted's numbering of the two Khetys untangled — the big flotilla and Merykara are Khety II's (tomb IV), this card keeps tomb V's canal, grain and swimming lessons |
+| `eg-152` Gebelein | 4 | 6 → 6 | Iti's stela dropped as the lead clue (its town is Iu-mitru); the painted linen (3600 – 3350 BCE, Turin), the radiocarbon-dated tattooed bodies, the Fourth Dynasty papyri and the Nubian soldiers' stelae, in prose |
+| `eg-153` Societal collapse | 3 | 8 → 7 | "Egypt's nadir", the Seventh and Eighth Dynasties' span, struck; Butzer (unreachable) out with its claims; Hoyer et al., Moeller and Morris in; the famine boasts read both ways |
+| `eg-154` Dendera | 3 | 7 → 8 | A Digital Library of India scan and Pliny out; Pepi I as the ministry states it; the temple's foundation on 16 July 54 BCE (Aubourg, in French) in prose; Strabo's crocodile hunters |
+| `eg-155` Ancient Egyptian funerary texts | 4 | 6 → 7 | The democratisation questions left to `eg-710`; the genre's first and last attestations (c. 2350 BCE, c. 200 – 300 CE) from the Oriental Institute's timeline after Shaw |
+| `eg-156` Coffin Texts | 3 | 7 → 8 | "In use c. 2160 – 1640" (Shaw's start of the period and one Met coffin's end) replaced by "First attested c. 2170 BCE" (the same timeline); Breasted's "half from the Pyramid Texts" corrected to Dorman's "a third"; Winlock (Digital Library of India) out |
+| `eg-157` Qaw el-Kebir | 5 | 5 → 6 | Montonati 2024 (free from Archaeopress) the main source; "modelled on Mentuhotep's temple" (Smith, a banned scan) dropped; Petrie's Tenth Dynasty date given and rejected for the Twelfth |
+| `eg-158` MMA 507 | 5 | 5 → 5 | "Burial c. 1961 – 1917", the Met's span for Senusret I's reign, struck; Winlock 1942 (Digital Library of India) replaced by his open 1928 report; the reassessment told from the Met's records |
+| `eg-159` Complaints of Khakheperraseneb | 5 | 5 → 6 | "Composed c. 1900", on no page, struck; the copies dated as above; Erman (Digital Library of India) out |
+| `eg-160` Admonitions of Ipuwer | 4 | 7 → 6 | Shaw's Middle Kingdom span as "Composed" struck; the copy's date; both readings attributed |
+
+Read by eye. **Myth register**: the Admonitions of Ipuwer as history — confirmed with a correction: Gardiner (1909) allowed
+that the text was written later and judged only that some real history lay behind it, so he is not the eyewitness reading's
+champion (`eg-160`, `eg-153`); famine in the First Intermediate Period confirmed (`eg-153`, `eg-151`); a new provisional row
+for Khufu as builder of Dendera's Hathor temple, a Ptolemaic tradition (`eg-154`). **For the owner**: the locator points of
+`eg-154` and `eg-157` sit on the modern villages, not the sites; `eg-151`'s line is the period's span, not a life.

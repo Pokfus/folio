@@ -24215,7 +24215,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_funerary_texts": ["Egyptian funerary texts"],
 "Qaw_el-Kebir": ["Antaeopolis","Qau el-Kebir"],
 "MMA_507": ["tomb of the slain soldiers"],
-"Complaints_of_Khakheperraseneb": ["Lamentations of Khakheperraseneb","Complaint of Khakheperre-sonbu"],
+"Complaints_of_Khakheperraseneb": ["Lamentations of Khakheperraseneb","Complaint of Khakheperre-sonbu","Words of Khakheperresoneb"],
 "Ipuwer_Papyrus": ["Admonitions of Ipuwer","Admonitions of an Egyptian Sage","Papyrus Leiden I 344"],
 "Dispute_Between_a_Man_and_His_Ba": ["Dialogue of a Man with His Ba","Dispute between a man and his Ba","Man Who Was Tired of Life"],
 "Teaching_for_King_Merykara": ["Instructions of Merikare","Instruction for King Merikare","Teaching for Merikare"],
