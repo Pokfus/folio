@@ -35,9 +35,16 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1531", released: "2026-12-03T23:55Z" };
+window.FOLIO_VERSION = { v: "1.1532", released: "2026-12-04T00:12Z" };
 
 window.CHANGELOG = [
+  {
+    d: "2026-12-04",
+    t: "Two paragraphs of the Descent of Man made whole",
+    items: [
+      "Two paragraphs of Darwin's <b>Descent of Man</b> in the Library that were broken at a page turn now read as one.",
+    ],
+  },
   {
     d: "2026-12-03",
     t: "Listen to the Library; Egypt rewritten; 48 new books; battle overviews",
@@ -111,7 +118,7 @@ window.CHANGELOG = [
       "The <b>Collection / All</b> switch on card maps no longer cuts off the chosen option's outline at its corners.",
       "<b>499 cards gain a picture</b> across Russia, India, the United States, Astronomy, Korea, Biology, Palaeontology, Japan, Psychology and the Second World War.",
       "Darwin's <b>Expression of the Emotions</b> in the Library now shows its 21 woodcuts and 7 photographic plates where the 1872 edition set them.",
-      "Euclid's <b>Elements</b>, Ebbinghaus's <b>Memory</b> and Darwin's <b>Origin of Species</b> in the Library now show their editions' own figures, 277, 6 and 1, beside their text.",
+      "Euclid's <b>Elements</b>, Ebbinghaus's <b>Memory</b>, Darwin's <b>Origin</b> and <b>Descent of Man</b>, <b>Uncle Tom's Cabin</b> and <b>Walden</b> in the Library now show their editions' own pictures beside their text.",
       "The <b>Zhuangzi</b> joins the Library: all thirty-three Books of the Daoist classic, in James Legge's translation of 1891.",
     ],
   },

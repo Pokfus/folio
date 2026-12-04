@@ -18960,6 +18960,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Section",
       count: 22,
       total: 22,
+      /* 23 of the second edition's 78 figures, the ones Commons has from the 1875 scan itself (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       /* The glossary sweep's wrong links (Dec 2026). PEOPLE who share a name with a term: Pallas is Peter
          Simon Pallas the naturalist, Wolf the animal painter Joseph Wolf, Hermann Muller the botanist, Maine
          Sir Henry Maine the jurist, Cambridge the Rev. O. P. Cambridge, York Minster a Fuegian on the Beagle;
@@ -19377,6 +19380,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 18,
       total: 18,
+      /* the first edition's one plate, Thoreau's plan of the pond, back in The Pond in Winter (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
     },
     {
       id: "stowe-uncle-toms-cabin",
@@ -19405,6 +19411,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 45,
       total: 45,
+      /* the first edition's six plates, three to a volume, back where it bound them (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
     },
     {
       id: "washington-up-from-slavery",

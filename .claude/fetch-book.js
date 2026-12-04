@@ -27003,8 +27003,11 @@ const BOOKS = {
         "Darwin's own summary of its contents, printed under the chapter heading, and the italic lines inside " +
         "a chapter are its printed heads. Passages the edition sets in smaller type, such as the supplement on " +
         "the numbers of the two sexes in chapter VIII, are given as ordinary paragraphs. His footnotes are kept " +
-        "under each chapter. The book's seventy-eight figures are not reproduced, so where Darwin writes " +
-        "<i>see fig. 65</i> there is no picture to see. Not included: the title page, the contents and the index.",
+        "under each chapter. Twenty-three of the book's seventy-eight figures, figs. 29–31 and 33–36 in chapter " +
+        "XII and figs. 63–78 in chapters XVII and XVIII, stand where the 1875 printing set them, with their printed " +
+        "captions, from scans of it on Wikimedia Commons. The others are not reproduced, since no scan of this " +
+        "printing's page is to be had for them, so where Darwin writes <i>see fig. 12</i> there is no picture to " +
+        "see. Not included: the title page, the contents and the index.",
     ],
     chapterWord: "Section",
     chapters: Array.from({ length: 22 }, (_, i) => i + 1),
@@ -27038,7 +27041,9 @@ const BOOKS = {
     /* THE TEXT'S OWN FIGURES AND TABLES. `dropFreedImg` takes 69 of the 78 woodcuts with their captions; the
        rows below are the nine set some other way (an unexpanded template, a caption typed into the paragraph,
        a legend of lettered parts), each read in its place, and the two tables, which the tag strip flattens
-       into a column of loose figures. Each table keeps every word and figure, in the printed order. */
+       into a column of loose figures. Each table keeps every word and figure, in the printed order. 23 of the
+       woodcuts, those Commons has from this scan, are put back BESIDE the text (Dec 2026,
+       .claude/book-figures.json and books/figures/<id>.js), and the front matter says which. */
     fixes: [
       ["projects</p>\n<p><i>a</i>. Fore-brain, cerebral hemispheres, &amp;c.<br>\n<i>b</i>. Mid-brain, corpora quadrigemina.<br>\n<i>c</i>. Hind-brain, cerebellum, medulla oblongata.<br>\n<i>d</i>. Eye.<br>\n<i>e</i>. Ear.<br>\n<i>f</i>. First visceral arch.</p>\n<p><i>g</i>. Second visceral arch.<br>\nH. Vertebral columns and muscles process of development.<br></p>\n<i>i</i>. Anterior\n} extremities\nK. Posterior\n<p>L. Tail or os coccyx.</p>\nlike", "projects like", "I: the legend of fig. 1 (the embryos), set mid-sentence where the woodcut stood"],
       ["<p>{{centerFig 28 Head of female salmon.}}</p>", "", "XII: fig. 28's caption, an unexpanded template in the transcription"],
@@ -27093,6 +27098,12 @@ const BOOKS = {
        "XVI: the same paragraph, broken at the page turn inside the small-type block"],
       ["(figs. 72 to 76)</p>\n<p>serve to shew", "(figs. 72 to 76) serve to shew",
        "XVIII: a sentence broken where the table of figs. 73–76 stood"],
+      ["The slightly-curved horns of the</p>\n<p><i>Oryx leucoryx</i> (fig. 63)", "The slightly-curved horns of the <i>Oryx leucoryx</i> (fig. 63)",
+       "XVII: a sentence broken where fig. 63 stood"],
+      ["primarily applied to the male.</p>\nThe same conclusion may perhaps", "primarily applied to the male.</p>\n<p>The same conclusion may perhaps",
+       "XVIII: the tiger and zebra paragraph, left bare at the page turn (open it)"],
+      ["the Royal Tiger and beautiful Zebra.\n<p>We have seen", "the Royal Tiger and beautiful Zebra.</p>\n<p>We have seen",
+       "XVIII: close it"],
     ],
     /* THE PRINTED HEADS. Every chapter's page opens on its centred head — the part's title over chapters I,
        VIII and XIX, "CHAPTER IV.", the chapter's title — and the transcription sets it in five different
@@ -27664,7 +27675,9 @@ const BOOKS = {
         "Volume II chapters XIX–XLV. The chapter titles are the book's own. Its dialect speech is Stowe's " +
         "rendering of how her characters talked, and its language about race is that of 1852, including a slur " +
         "put in the mouths of slaveholders and traders, and ideas about race that the book shares with its time. " +
-        "Not included: the title pages, the tables of contents and the illustrations. Another printing of " +
+        "The edition's six full-page plates stand where its binder set them, each with the line printed " +
+        "under it, from scans on Wikimedia Commons. Not included: the title pages and " +
+        "the tables of contents. Another printing of " +
         "1852 opens on a short preface by Stowe; the scan of this one has none, and it is not included.",
     ],
     parts: [
@@ -28115,7 +28128,8 @@ const BOOKS = {
        (Ticknor and Fields, Boston, 1854), and VALIDATED: the index is marked done (Progress=T, February 2019) and
        every page fetched carries `data-page-quality="4"`. One subpage per chapter, eighteen, titled from the contents
        page (p. 3). No notes. Its spellings are the printing's own ("neighbor", "labor") and are left. The plate
-       facing p. 307 (the plan of the pond) is not taken. */
+       facing p. 307 (the plan of the pond) is not in the text; it is put back BESIDE it (Dec 2026,
+       .claude/book-figures.json and books/figures/<id>.js), and the front matter says where it stands. */
     rights:
       "Public domain worldwide. Henry David Thoreau published Walden in Boston in 1854 and died in 1862. The text " +
       "is the validated Wikisource transcription of the first edition, from a scan.",
@@ -28156,9 +28170,11 @@ const BOOKS = {
         "known as <i>Civil Disobedience</i>. He died of tuberculosis in Concord in 1862.",
       "The text here is the first edition, published by Ticknor and Fields of Boston in 1854, in its own American " +
         "spelling (<i>neighbor</i>, <i>labor</i>). The chapter titles are the book's own. Thoreau's accounts in " +
-        "<i>Economy</i> are given as tables, every figure the printing's. Not included: the title page, with its " +
-        "motto from <i>Where I Lived</i> (<i>I do not propose to write an ode to dejection…</i>), the table of " +
-        "contents, and the plate of Thoreau's plan of the pond.",
+        "<i>Economy</i> are given as tables, every figure the printing's. The book's one plate, Thoreau's plan of " +
+        "the pond, stands in <i>The Pond in Winter</i> before the paragraph on his survey, near where it was bound " +
+        "to face page 307, from a scan on Wikimedia Commons; its title is lettered on the plan. Not included: the " +
+        "title page, with its motto from <i>Where I Lived</i> (<i>I do not propose to write an ode to " +
+        "dejection…</i>), and the table of contents.",
     ],
     chapterWord: "Chapter",
     chapters: Array.from({ length: 18 }, (_, i) => i + 1),
@@ -28263,7 +28279,8 @@ const BOOKS = {
         [/this means\.<\/p>\nThis further experience/g, "this means.</p>\n<p>This further experience",
           "The Bean-Field: a paragraph opened"],
         [/on the ground:— <blockquote>/g, "on the ground:—</p>\n<blockquote>", "The Bean-Field: the same paragraph closed before its quotation"],
-        /* The plate facing p. 307 (the plan of the pond) is not taken; its lithographer's line stays behind. */
+        /* The plate facing p. 307 (the plan of the pond) is not taken into the text (it stands beside it, from
+           .claude/book-figures.json); its lithographer's line stays behind. */
         [/<i>S\. W\. Chandler &amp; Bro\. Lith\. 204 Wash<sup>n<\/sup> St\. Boston<\/i>\n<i>To face page 307\.<\/i>\n/g, "",
           "The Pond in Winter: the plate's credit lines"],
         // the row of stars marking an omission in the verse stands on its own line, as printed

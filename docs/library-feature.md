@@ -1425,6 +1425,29 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   The plate prints no title or number, so label and caption are empty. No `pageWidth`: a folding plate wider than
   the page is drawn across the measure. Chosen over Candide (Klee's 26 decorative pictures, which the text never
   names); Freud, Pavlov, Thorndike, Franklin and James have no cropped pictures on Commons.
+  *Uncle Tom's Cabin* (Stowe, Dec 2026; 6 plates — the full-page plates of the 1852 first edition, three to a
+  volume, in chapters V, XII, XVII, XXII, XXXIV and XXXVII). The Commons files are cut from the very scans Wikisource
+  proofreads (Volume I by Wikisource, Volume II from the same Internet Archive copy). Each plate is a leaf bound after
+  the page its caption names ("Page 62."), read on the scans, and an independent copy of the edition (IA
+  `uncletomscabin01/02stowrich`) has its plate leaves at the same six places. It added a printed CAPTION with no label:
+  the plates are unnumbered, so `label` is "" and `cap` is the line printed under the plate, without its page
+  reference. No `pageWidth`: printed sideways, each fills its page.
+  *Walden* (Thoreau, Dec 2026; 1 plate — Thoreau's lithographed plan of the pond, the one illustration of the 1854
+  first edition, in The Pond in Winter). The transcription sets a CC BY-SA redrawing (`Waldenpond.png`), which is
+  passed over; the Commons file is the Library of Congress's scan of a loose print of the plate itself, its imprint and
+  "To face page 307." under the frame, checked line for line against the plate in the scan Wikisource proofreads.
+  Bound between pp. 306 and 307, mid-word, 635 characters into the paragraph of Thoreau's survey ("As I was desirous
+  to recover the long lost bottom"), so it follows the paragraph before. Its title is lettered inside the frame, so
+  label and caption are empty; no `pageWidth`.
+  *The Descent of Man* (Darwin, Dec 2026; 23 of its 78 figures — Figs. 29–31 and 33–36 in chapter XII, 63–78 in
+  XVII and XVIII). Only these 23 Commons files are cut from the 1875 Appleton scan Wikisource proofreads; the
+  transcription shows the rest from the German and Swedish translations' scans and a later A. L. Burt reprint, which
+  are not the edition's page, so they are left out and the front matter says which figures are here. Each file was
+  found on its scan page by template matching, which also gave its printed share of the measure: one book-level
+  `pageWidth` (1,400) fits all fifteen measurable figures within 3 %, and files cut wider than it are held to the
+  measure. Figs. 72–76 follow one paragraph (the block of four steps back past an empty line the chapter repeats);
+  Fig. 63 stands where the transcription splits a printed paragraph mid-sentence, Fig. 71 in one it holds as a loose
+  paragraph and a bare run — both measured on the printed paragraph. Labels and captions are the printed ones.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
