@@ -21,6 +21,7 @@ const PERSON_FIRST = "Birth";
      WAR     Start <date> / <opening event>   End <date> / <peace treaty>   Casualties <total>   Result(s) <…>
      BATTLE  Date <date>   Location <place>   Casualties <total>   Result(s) <…>
      CITY    Founding <date>   Peak <year or period>   Population <historical estimate>
+     PLANET  Mean distance   Distance change   Orbital period   Circumference   Max./Min. temperature
    A template may carry rows that state no date (a result, a place, a period's name): `text` lists the
    labels allowed to, and every other labelled row still needs its number. Written by
    `set-template-dates.js`; inventoried by `template-cards.js`. */
@@ -29,6 +30,9 @@ const TEMPLATES = {
   Start: { max: 6, text: ["Result", "Results"] },
   Date: { max: 4, text: ["Location", "Result", "Results"] },
   Founding: { max: 3, text: ["Peak"] },
+  /* PLANET (2026-12-04, on request, astro-112): Mean distance, Distance change, Orbital period, Circumference, the
+     surface's highest and lowest temperatures — six figures, every one a number */
+  "Mean distance": { max: 6, text: [] },
 };
 const templateOf = (firstLabel) => TEMPLATES[String(firstLabel || "").trim()] || null;
 const maxRowsFor = (firstLabel) => { const t = templateOf(firstLabel); return t ? t.max : MAX_ROWS; };

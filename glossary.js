@@ -22634,7 +22634,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Chemical_bond": ["chemical bonds"],
 "Covalent_bond": ["covalent bonds"],
 "Ionic_bonding": ["ionic bond","ionic bonds"],
-"Hydrogen_bond": ["hydrogen bonds","hydrogen bonding"],
+"Hydrogen_bond": ["hydrogen bonds","hydrogen bonding","hydrogen-bond"],
 "Chemical_polarity": ["polar molecules","chemical polarity"],
 "Specific_heat_capacity": ["heat capacity"],
 "Solvent": ["solvents"],
@@ -25497,7 +25497,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Atbarah_River": ["Atbara","Atbara River"],
 "Sobat_River": ["Sobat"],
 "Biology": ["biological"],
-"Paleontology": ["palaeontology"],
+"Paleontology": ["palaeontology","palaeontologist","paleontologist"],
 "Archaea": ["archaeans"],
 "DNA": ["deoxyribonucleic acid"],
 "Drosophila_melanogaster": ["fruit fly","fruit flies"],
@@ -26481,10 +26481,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Existential_therapy": ["existential psychology","existential psychotherapy"],
 "Ivan_Pavlov": ["Pavlov","Ivan Petrovich Pavlov"],
 "Classical_conditioning": ["Pavlovian conditioning"],
-"John_B._Watson": ["John Broadus Watson"],
+"John_B._Watson": ["John Broadus Watson","Watson"],
 "Behaviorism": ["behaviourism"],
 "Little_Albert_experiment": ["Little Albert"],
-"Edward_Thorndike": ["Edward L. Thorndike","E. L. Thorndike","Edward Lee Thorndike"],
+"Edward_Thorndike": ["Edward L. Thorndike","E. L. Thorndike","Edward Lee Thorndike","Thorndike"],
 "B._F._Skinner": ["B.F. Skinner","Burrhus Frederic Skinner"],
 "Radical_behaviorism": ["radical behaviourism"],
 "Operant_conditioning_chamber": ["Skinner box","operant chamber"],
@@ -29643,7 +29643,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Cosmic_microwave_background": ["cosmic microwave background radiation","CMB"],
 "Semi-major_and_semi-minor_axes": ["semi-major axis","semi-minor axis"],
 "Orbital_eccentricity": ["eccentricity"],
-"Apsis": ["perihelion","aphelion","perigee","apogee"],
+"Apsis": ["perihelion","perigee","apogee"],
 "Anomalistic_year": ["anomalistic"],
 "Gaogouli_County": ["Gaogouli"],
 "Kyeru": ["Gyeru","Gyeru-bu","Gyerubu"],
@@ -30899,7 +30899,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "UNESCO_Global_Geoparks": ["Global Geopark","Global Geoparks","UNESCO Global Geopark","UNESCO Global Geoparks","Global Geoparks Network"],
 "Basalt": ["basalts"],
 "Haenyeo": ["haenyeo","haenyo"],
-"Taehwa_River": ["Taehwa","Taehwagang","Taewha River"]
+"Taehwa_River": ["Taehwa","Taehwagang","Taewha River"],
+"John_Locke": ["Locke"],
+"Mercury_(planet)": ["Mercury"],
+"Venus_(planet)": ["Venus"],
+"Mars_(planet)": ["Mars"],
+"Neptune_(planet)": ["Neptune"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
