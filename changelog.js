@@ -35,25 +35,26 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1555", released: "2026-12-04T02:58Z" };
+window.FOLIO_VERSION = { v: "1.1557", released: "2026-12-04T03:01Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-04",
-    t: "Five books join the Library; 100 new Korea cards",
+    t: "Five books join the Library; 200 new Korea and India cards",
     items: [
       "Procopius's <b>History of the Wars</b> joins the Library: Justinian's wars with Persia, the Vandals and the Goths, in Dewing's Loeb translation with his notes.",
       "Anna Komnene's <b>Alexiad</b> joins the Library in Elizabeth Dawes's 1928 translation, checked word by word against a second transcription.",
       "<b>The Chronicles of Froissart</b> join the Library: Crécy, Poitiers, the Peasants' Revolt and Otterburn in Lord Berners's Tudor English, with Macaulay's notes.",
       "Bernal Díaz's <b>True History of the Conquest of New Spain</b> joins the Library, in Lockhart's 1844 translation with his notes.",
       "Olaudah Equiano's <b>Interesting Narrative</b> (1789) joins the Library, in the ninth edition of 1794 that he sold himself.",
+      "Grant's <b>Personal Memoirs</b> (its 43 maps), <b>Aesop's Fables</b> (Weir's woodcuts) and Jefferson's <b>Notes on Virginia</b> (its plates) now show their pictures.",
       "In the Library, <b>the Quran and the Bible</b> no longer list their author as Unknown; they name only their translators.",
       "Two paragraphs of Darwin's <b>Descent of Man</b> in the Library that were broken at a page turn now read as one.",
       "<b>193 cards gain a picture</b> across Russia, the United States, India, Japan, the Second World War, Astronomy and Palaeontology.",
       "Dates on <b>133 United States cards</b> now cite their sources, and dates no source backs are removed.",
       "<b>512 battle and war cards</b> gain an Overview: each side's states, leaders, troops and losses, how it ended and what followed.",
       "On the <b>24 battle and war cards</b> with an Overview, the dating section no longer repeats the result the Overview states.",
-      "<b>100 new cards in Korea</b>, from Three Kingdoms culture through Unified Silla, Balhae and the fall of Silla to the founding of Goryeo, with 93 new glossary terms.",
+      "<b>200 new cards</b>: Korea from the Three Kingdoms to the founding of Goryeo, and India from Babur to the successor states, with 166 new glossary terms.",
     ],
   },
   {

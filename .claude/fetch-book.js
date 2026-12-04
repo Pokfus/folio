@@ -7320,7 +7320,10 @@ const BOOKS = {
         "titles with no numbering anywhere. Two unnumbered collections of different sizes in " +
         "different orders have nothing to pair on, and matching them fable by fable would mean " +
         "several hundred judgements made by eye, which " +
-        "would be guesswork rather than editing. Better to say so than to guess three hundred times.",
+        "would be guesswork rather than editing. Better to say so than to guess three hundred times. " +
+        "The edition's title page promises fifty illustrations by Harrison Weir; the <b>43</b> " +
+        "woodcuts that head their fables in the scan on Wikimedia Commons are here, each after its " +
+        "fable's first paragraph, because a picture here can only follow one. The frontispiece is not.",
     ],
 
     /* ---------- ONE FABLE, ONE CHAPTER — 313 of them, the most on the shelf ----------
@@ -7349,7 +7352,8 @@ const BOOKS = {
        distinguishing two tabs even on a wide screen.
 
        THE EDITION'S OWN FRONT MATTER IS NOT IMPORTED — its Preface, its Life of Æsop and its list of
-       illustrations. That is the Republic's precedent, where the 1901 printing's added introduction
+       illustrations (Weir's woodcuts themselves are put back beside their fables, Dec 2026 —
+       .claude/book-figures.json and docs/library-feature.md "A book's own pictures"). That is the Republic's precedent, where the 1901 printing's added introduction
        was left behind and what was taken was the translation; here the ground is the same and one
        more besides, that chapter 0 already covers the history in prose written for a reader now, and
        Townsend's preface is confident about Aesop's biography in a way the evidence does not support.
@@ -29994,7 +29998,9 @@ const BOOKS = {
        ---------- WHAT IS TAKEN ----------
        The Preface, the seventy chapters, the Conclusion and the Appendix (Grant's report of 22 July 1865 to the
        Secretary of War), which close Volume II. Left out: the contents, the list of maps and illustrations, the maps
-       and pictures themselves, and the "ORGANIZATION CHARTS—UNION AND CONFEDERATE" the transcriber appended under
+       and pictures themselves (Gutenberg's are not taken; 43 maps and two etchings are put back beside the text, from
+       Commons crops of the 1885–86 scans: .claude/book-figures.json, docs/library-feature.md "A book's own pictures"),
+       and the "ORGANIZATION CHARTS—UNION AND CONFEDERATE" the transcriber appended under
        the head "FOOTNOTE", which are marked "[COMPILED.]" and are not in Grant's volumes. See `grantPrep`. */
     rights:
       "Public domain. Ulysses S. Grant died in 1885, and Charles L. Webster & Company published the Personal Memoirs " +
@@ -30043,10 +30049,12 @@ const BOOKS = {
         "It is given in its own order: the Preface, the seventy chapters, the Conclusion and the Appendix — Grant's " +
         "official report of 22 July 1865 on the operations of the armies in 1864–65 — so a tab's number runs one " +
         "ahead of the chapter's, whose Roman numeral opens each title; the two volumes are the two parts. The " +
-        "bracketed notes inside some chapters are the book's own, and so are the two tables of losses. Not " +
-        "included: the title pages, the contents, the list of maps and illustrations, the maps, portraits and " +
-        "pictures themselves, so where the text refers to a map there is none to see, and the organisation charts " +
-        "the transcriber appended, which are not in Grant's volumes. Where the transcription runs a long line of " +
+        "bracketed notes inside some chapters are the book's own, and so are the two tables of losses. Every one " +
+        "of the volumes' forty-three maps is here, with the etchings of Grant's birthplace and of McLean's house at " +
+        "Appomattox, each where the first edition sets it, from scans of that edition on Wikimedia Commons; the " +
+        "maps' titles are lettered on them. Not included: the title pages, the contents, the list of maps and " +
+        "illustrations, the two frontispiece portraits, the facsimiles of letters and of the terms of surrender, " +
+        "and the organisation charts the transcriber appended, which are not in Grant's volumes. Where the transcription runs a long line of " +
         "asterisks to mark an omission in a quoted order or letter, it is set here as five.",
     ],
     chapterWord: "Section",
@@ -32844,7 +32852,8 @@ const BOOKS = {
        the "Translations of notes" (an English version of the French, Spanish and Italian passages Jefferson
        quotes in his notes, which this edition prints at the back). Not taken: the publisher's preface (1853,
        Randolph's, not Jefferson's — the front matter says what it says), the contents, and the plates, which
-       are pictures. The titles are the edition's own contents page (on the work's Wikisource page), each
+       are pictures (put back beside the text since Dec 2026, with the syphon figure of Query VI —
+       .claude/book-figures.json and docs/library-feature.md "A book's own pictures"). The titles are the edition's own contents page (on the work's Wikisource page), each
        Query numbered as the text numbers it; the heads above the text — "QUERY I." and the Query's question
        in capitals — are dropped, the tab naming the part. The 48 tables — see jeffersonPrep. */
     rights:
@@ -32891,8 +32900,11 @@ const BOOKS = {
         "constitution; the Act for Religious Freedom; and papers of 1797–1800 on the murder of Logan's family, " +
         "in which Jefferson answers the charge that he had wrongly blamed Colonel Cresap. Last comes an English " +
         "version of the French, Spanish and Italian passages quoted in the notes. The tables are kept as tables " +
-        "and the spelling is the edition's. Not included: the publisher's preface, the contents, the map and the " +
-        "plates. The text comes from Wikisource, where it has been proofread against the scan.",
+        "and the spelling is the edition's. Not included: the publisher's preface, the contents and the map. The " +
+        "edition's four plates, which its title page calls never before published, are at the end of the last part, " +
+        "where they are printed: plans of Mammoth Cave, of Madison's and Amen's caverns, and of two groups of " +
+        "ancient earthworks in Ohio. The small diagram of a syphon fountain stands by its passage in Query VI. All " +
+        "five come from scans on Wikimedia Commons. The text comes from Wikisource, where it has been proofread against the scan.",
     ],
     chapterWord: "Part",
     chapters: Array.from({ length: 29 }, (_, i) => i + 1),
