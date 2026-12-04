@@ -343,7 +343,7 @@ from main on 2026-12-04, with the second hundred's 33 protected cards in the blo
 | B8 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-071`–`eg-080` | 10 | 62 | 55 | **done 2026-11-29** |
 | B9 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-081`–`eg-090` | 10 | 62 | 55 | **done 2026-11-29** |
 | B10 | The Old Kingdom (`eg-old-kingdom`) | `eg-091`–`eg-100` | 10 | 72 | 49 | **done 2026-11-29** |
-| B11 | The Old Kingdom (`eg-old-kingdom`) | `eg-101`–`eg-110` | 10 | 76 | 43 | — |
+| B11 | The Old Kingdom (`eg-old-kingdom`) | `eg-101`–`eg-110` | 10 | 76 | 43 | **done 2026-12-04** |
 | B12 | The Old Kingdom (`eg-old-kingdom`) | `eg-111`–`eg-120` | 10 | 68 | 49 | — |
 | B13 | The Old Kingdom (`eg-old-kingdom`) | `eg-121`–`eg-130` | 10 | 67 | 49 | — |
 | B14 | The Old Kingdom (`eg-old-kingdom`) | `eg-131`–`eg-140` | 10 | 60 | 40 | — |
@@ -480,6 +480,7 @@ none.
 - B8: `eg-071` none; `eg-072` none; `eg-073` ok; `eg-074` none; `eg-075` none; `eg-076` **fix the description** (names a British Museum number); `eg-077` ok; `eg-078` none; `eg-079` ok; `eg-080` ok.
 - B9: `eg-081` none; `eg-082` ok; `eg-083` none; `eg-084` none; `eg-085` ok; `eg-086` none; `eg-087` none; `eg-088` none; `eg-089` none; `eg-090` none (as each agent judged).
 - B10: `eg-091` ok; `eg-092` none; `eg-093` ok; `eg-094` none; `eg-095` ok; `eg-096` none; `eg-097` **fix the description** (names its photographer); `eg-098` none; `eg-099` ok; `eg-100` none (as each agent judged).
+- B11: `eg-101` ok; `eg-102` ok; `eg-103` ok; `eg-104` ok; `eg-105` none; `eg-106` ok; `eg-107` **replace** (a lantern slide with a handwritten label burned in; the glossary's Louvre sphinx head would serve); `eg-108` ok; `eg-109` ok; `eg-110` ok (as each agent judged).
 
 ## Glossary candidates
 
@@ -983,3 +984,37 @@ owner removed it from every card but the hand-curated `wh-001`–`wh-070` (`cb03
 hand-curated World History sets remain"), so this hundred's drafts carry no `why` and `precheck.js` reads `W.count` as a
 note. **For the owner**: that removal left 29 of the first hundred's cards with a source only a Think-it-through answer
 pointed at (`S.unreferenced` in `eg-audit.js --range=eg-001:eg-100`); this run leaves them. Nothing on any card changed.
+
+### B11 — `eg-101`–`eg-110`, the Old Kingdom: the Bent Pyramid to Khafre Enthroned (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked (`fncheck`) before
+`batch.sh` applied it; all 100 cited URLs (50 distinct) answered 2xx, no citation mismatch; every field compared with its
+draft after the apply. Four of the ten are protected (`eg-103`, `104`, `107`, `108`): no date line in their patches, and the
+45 protected lines diffed against the snapshot after the apply (none differs). **All ten cited Edwards's *The Pyramids of
+Egypt*** (in copyright, read through the Digital Library of India or an archive.org scan) and two Waddell's Manetho; all gone,
+with the figures that rested only on them. Lead edits: `eg-106`'s Djedefre-graffiti phrasing replaced by the boat's
+papyriform shape (`eg-107` owns the graffiti); `eg-111`'s and `eg-119`'s computed reign lengths cut (B12, read now); four
+glossary dates that were a king's reign (`Bent_Pyramid`, `Red_Pyramid`, `Pyramid_of_Khafre`, `Khafre_Enthroned`) deleted
+from `glossary.js` by hand, since `add-glossary.js` keeps an old date when the draft's is empty; `eg-101` and `eg-102`
+allowlisted in `check-cards.js` (`SAME_LANGUAGE_OK`): Monnier and Puchkov 2016 is English, and "revue" is only in ENiM's URL.
+Ten glossary entries rewritten.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-101` Bent Pyramid | 3 | 8 → 7 | Sneferu's reign as "Built" struck; the line empty (the one dated page, the DAI's "um 2650", is not the building's own date on Shaw's scheme); Dorner's 104.71 m through Monnier and Puchkov, Perring's figures attributed |
+| `eg-102` Red Pyramid | 3 | 8 → 7 | Sneferu's reign struck, the line empty; the regnal "begun in his 13th year" left regnal, unconverted; the heights given by source (Perring, Dorner) |
+| `eg-103` Khufu | 3 | 8 → 8 | Protected line kept (Shaw's 2589–2566, the Art Institute); Waddell and Edwards out; Herodotus on Cheops told in his voice from Godley, dated by Ziegler |
+| `eg-104` Hemiunu | 4 | 8 → 6 | Protected line kept; the Great Pyramid attribution told as a modern inference from his title; Edwards out |
+| `eg-105` Giza pyramid complex | 2 | 8 → 8 | The dynasty span and Khufu's reign struck; "Built c. 2551 – 2472 BCE", AERA's printed historical range for the Giza pyramids (not Shaw's; said so in prose) |
+| `eg-106` Khufu ship | 3 | 7 → 7 | Khufu's reign struck; "Dated c. 2500 BCE" (the INA) and "Found 1954"; the western pit's boat kept apart; one Japanese source, quoted from its English abstract |
+| `eg-107` Djedefre | 4 | 7 → 6 | Protected line kept; Shaw's table prints no Djedefre, so the background gives the line as Shaw's neighbouring figures, beside AERA's 2528–2520 and Valloggia's own reckoning, attributed |
+| `eg-108` Khafre | 3 | 7 → 9 | Protected line kept, called the ministry's dates (Shaw's printing names no Khafre); Waddell and Edwards out; AERA's 2520–2494 given as another reckoning |
+| `eg-109` Pyramid of Khafre | 3 | 8 → 8 | Khafre's reign as "Built" struck, the line empty; the casing from Tura (the ministry), Petrie's granite course attributed |
+| `eg-110` Khafre Enthroned | 4 | 7 → 7 | Khafre's reign struck, the line empty; the Met's 1999 catalogue read from an Internet Archive staff upload (the `americana` collection, the Met's free title; not a lending scan); Leclant and Grimal's disagreement on Mariette's find given both ways |
+
+Read by eye. **Myth register**: Herodotus on Cheops confirmed and widened (`eg-103`, `eg-105`); Mycerinus noted for B12. The
+Westcar copy (Berlin P 3033) is dated 1645–1550 BCE on the Berlin museum's record (smb.museum-digital.de, object 279732) —
+the row confirmed. **Chronology**: no new provisional period touched. **Spellings**: no variant in the ten. **For the owner**:
+`eg-105`'s line is AERA's range, not Shaw's; `eg-107`'s and `eg-108`'s protected figures are printed for those kings on no
+Shaw page reached (the neighbours' figures and the ministry's, respectively); `eg-104`'s "Active" is Khufu's reign lent to
+his vizier.
