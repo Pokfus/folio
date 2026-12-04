@@ -37110,7 +37110,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "Rwanda", "Saint_Barthélemy", "Saint_Helena", "Saint_Kitts_and_Nevis", "Saint_Lucia", "Saint_Martin",
     "Saint_Pierre_and_Miquelon", "Saint_Vincent_and_the_Grenadines", "Samoa", "San_Marino", "Saudi_Arabia",
     "Senegal", "Serbia", "Seychelles", "Sierra_Leone", "Singapore", "Sint_Maarten", "Slovakia", "Slovenia",
-    "Solomon_Islands", "Somalia", "South_Africa", "South_Korea", "South_Sudan", "Spain", "Sri_Lanka", "Sudan",
+    "Solomon_Islands", "Somalia", "South_Africa", "South_Korea", "South_Sudan", "Spain", "Spratly_Islands", "Sri_Lanka", "Sudan",
     "Suriname", "Sweden", "Switzerland", "Syria", "São_Tomé_and_Príncipe", "Taiwan", "Tajikistan", "Tanzania",
     "Thailand", "The_Bahamas", "The_Gambia", "Togo", "Tonga", "Trinidad_and_Tobago", "Tunisia", "Turkey",
     "Turkmenistan", "Turks_and_Caicos_Islands", "Tuvalu", "Uganda", "Ukraine", "United_Arab_Emirates",
