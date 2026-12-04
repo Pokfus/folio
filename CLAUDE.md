@@ -119,7 +119,8 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
   them into data files, remind the user to reset that row to `{}`. Dev origins never publish or adopt.
   📖 `docs/admin-editor.md` — READ BEFORE TOUCHING THE ADMIN AREA.
 - **Accounts/sync**: offline-first, `progressBlob()` PATCHed whole; anything that grows per review gets
-  its own table, never `PROGRESS_FIELDS`. 📖 `docs/accounts-sync.md` — READ BEFORE TOUCHING SIGN-IN OR SYNC.
+  its own table, never `PROGRESS_FIELDS`. **A push is conditional on `updated_at` and a reconcile merges per field against `S._supaBase`** — never adopt one
+  blob over another (2026-12-04, study lost between two devices; `test-account-switch.js` §6b). 📖 `docs/accounts-sync.md` — READ BEFORE TOUCHING SIGN-IN OR SYNC.
 - **Scheduler** (`sched*`, FSRS) is pure and arithmetic-tested. 📖 `docs/scheduler.md` — READ BEFORE TOUCHING THE SCHEDULE.
 - **Daily study / deck limits**: 📖 `docs/daily-study.md` — READ BEFORE TOUCHING THE REVIEW OR A DECK'S OPTIONS.
 - **Minigames** draw cards only through `gameCardIdSet()`; daily draws only through `dayPick()`.
