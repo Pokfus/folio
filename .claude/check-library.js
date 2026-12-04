@@ -128,12 +128,15 @@ for (const b of BOOKS) {
   if (ONLY && b.id !== ONLY) continue;
   const id = b.id, t = EN[id];
   if (!t) { fail(id, "app.js lists it but books/" + id + ".js is missing or pushed nothing — the tile opens an empty book"); continue; }
-  for (const k of ["title", "author", "written", "edition", "rights", "sourceName", "sourceUrl", "chapterWord"])
+  // a scripture names no author (Dec 2026): an empty `author` is allowed where a translator is named
+  if (typeof b.author !== "string" || (!b.author.trim() && !b.translator)) fail(id, "the row has no `author` (an empty one needs a `translator`)");
+  for (const k of ["title", "written", "edition", "rights", "sourceName", "sourceUrl", "chapterWord"])
     if (typeof b[k] !== "string" || !b[k].trim()) fail(id, "the row has no `" + k + "`");
   if (TRADITIONS.indexOf(b.tradition) < 0) fail(id, "`tradition` is " + JSON.stringify(b.tradition) + " — the Library's filters need one of: " + TRADITIONS.join(" | "));
   if (FORMS.indexOf(b.form) < 0) fail(id, "`form` is " + JSON.stringify(b.form) + " — the Library's filters need one of: " + FORMS.join(" | "));
   if (typeof b.year !== "number") fail(id, "the row has no numeric `year` — the Date order has nothing to sort it by");
-  if (!colour[b.author === "Unknown" ? id : b.author]) fail(id, "no BOOK_AUTHOR_COLOR row for " + JSON.stringify(b.author === "Unknown" ? id : b.author) + " — the tile falls back to the generic indigo");
+  const ck = !b.author || b.author === "Unknown" ? id : b.author;
+  if (!colour[ck]) fail(id, "no BOOK_AUTHOR_COLOR row for " + JSON.stringify(ck) + " — the tile falls back to the generic indigo");
   if (typeof t.intro !== "string" || t.intro.length < 200) fail(id, "the book ships no About essay (`intro`)");
   // chapters
   const ch = t.chapters || [];

@@ -23987,8 +23987,9 @@ const BOOKS = {
     /* NO AUTHOR TO NAME. The Bible is the work of many hands over more than a thousand years, and
        tradition's attributions (Moses, David, Solomon, the evangelists, Paul) cover only part of it and
        are argued over for most of what they cover. So it is shelved as the Rigveda and the Epic of
-       Gilgamesh are, and its colour keys on its id. */
-    author: "Unknown",
+       Gilgamesh are, and its colour keys on its id; since Dec 2026 it names NO author, like the Quran
+       (the byline is the translators). */
+    author: "",
     /* The translators are a company of about fifty scholars, not one name, so the byline names them
        as a body, as the Summa's names the English Dominicans. */
     translator: "the King James translators",
@@ -24093,9 +24094,10 @@ const BOOKS = {
     /* NO AUTHOR TO NAME, AND THE REASON DIFFERS FROM THE BIBLE'S. Muslims hold the Quran to be the word
        of God revealed to Muhammad, not a book he wrote, and to file it under "Muhammad" would assert the
        one thing about it that its readers most deny; library catalogues enter it under its title. So it
-       is shelved as the King James Bible is, and its colour keys on its id. The front matter says who
-       received it and how it was gathered. */
-    author: "Unknown",
+       is shelved as the King James Bible is, with NO author (Dec 2026: "Unknown" read as a verdict; the
+       byline is the translator), and its colour keys on its id. The front matter says who received it
+       and how it was gathered. */
+    author: "",
     translator: "Marmaduke Pickthall",
     edition: "The Meaning of the Glorious Koran: An Explanatory Translation, London, 1930 — the printed text, " +
       "restored from scans of it over Project Gutenberg's transcription (eBook #16955)",
@@ -56370,7 +56372,7 @@ function writeEnglish(chapters, warnings) {
   /* A book with no `translator` was written in English and has none — see the note above the run
      header. It is named by its EDITOR's edition instead of being announced as "translated by
      undefined", which is a claim about the text rather than a cosmetic slip. */
-  lines.push("/* " + BOOK.title + " — " + BOOK.author +
+  lines.push("/* " + BOOK.title + (BOOK.author ? " — " + BOOK.author : "") +
     (BOOK.translator ? ", translated by " + BOOK.translator : "") + ".");
   lines.push("   " + BOOK.edition + ". " + BOOK.rights);
   lines.push("   Source: " + BOOK.sourceName + " — " + BOOK.sourceUrl);
