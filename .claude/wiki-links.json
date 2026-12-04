@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-04T15:57Z",
+ "generated": "2026-12-04T18:15Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9394,
-  "redirect-broader": 889,
-  "redirect-variant": 504,
-  "section-redirect": 202,
-  "disambiguation": 155,
-  "none": 1016,
+  "ok": 9475,
+  "redirect-broader": 896,
+  "redirect-variant": 511,
+  "section-redirect": 203,
+  "disambiguation": 157,
+  "none": 1018,
   "disambig-resolved": 108,
   "list-page": 5,
   "search-match": 10,
@@ -95887,6 +95887,763 @@
    "url": "https://en.wikipedia.org/wiki/Federalism_in_India",
    "via": "glossary",
    "status": "ok"
+  },
+  "in-711": {
+   "answer": "Andhra State",
+   "title": "Andhra State",
+   "url": "https://en.wikipedia.org/wiki/Andhra_State",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-712": {
+   "answer": "Non-Aligned Movement",
+   "title": "Non-Aligned Movement",
+   "url": "https://en.wikipedia.org/wiki/Non-Aligned_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-713": {
+   "answer": "Bandung Conference",
+   "title": "Bandung Conference",
+   "url": "https://en.wikipedia.org/wiki/Bandung_Conference",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-714": {
+   "answer": "Panchsheel",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Pañcasīla",
+   "suggestions": [
+    "Panchsheel Nagar district",
+    "Panchsheel Park metro station"
+   ]
+  },
+  "in-715": {
+   "answer": "Annexation of Goa",
+   "title": "Indian annexation of Goa",
+   "url": "https://en.wikipedia.org/wiki/Indian_annexation_of_Goa",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Annexation of Goa"
+  },
+  "in-716": {
+   "answer": "Sino-Indian War",
+   "title": "Sino-Indian War",
+   "url": "https://en.wikipedia.org/wiki/Sino-Indian_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-717": {
+   "answer": "Gulzarilal Nanda",
+   "title": "Gulzarilal Nanda",
+   "url": "https://en.wikipedia.org/wiki/Gulzarilal_Nanda",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-718": {
+   "answer": "Lal Bahadur Shastri",
+   "title": "Lal Bahadur Shastri",
+   "url": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-719": {
+   "answer": "Indo-Pakistani War of 1965",
+   "title": "India–Pakistan war of 1965",
+   "url": "https://en.wikipedia.org/wiki/India%E2%80%93Pakistan_war_of_1965",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Indo-Pakistani War of 1965"
+  },
+  "in-720": {
+   "answer": "Green Revolution in India",
+   "title": "Green Revolution in India",
+   "url": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-721": {
+   "answer": "Indira Gandhi",
+   "title": "Indira Gandhi",
+   "url": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-722": {
+   "answer": "Syndicate",
+   "title": "Syndicate",
+   "url": "https://en.wikipedia.org/wiki/Syndicate",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-723": {
+   "answer": "Privy purse",
+   "title": "Privy Purse",
+   "url": "https://en.wikipedia.org/wiki/Privy_Purse",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Privy purse"
+  },
+  "in-724": {
+   "answer": "Mukti Bahini",
+   "title": "Mukti Bahini",
+   "url": "https://en.wikipedia.org/wiki/Mukti_Bahini",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-725": {
+   "answer": "Indo-Pakistani War of 1971",
+   "title": "India–Pakistan war of 1971",
+   "url": "https://en.wikipedia.org/wiki/India%E2%80%93Pakistan_war_of_1971",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Indo-Pakistani War of 1971"
+  },
+  "in-726": {
+   "answer": "Smiling Buddha",
+   "title": "Smiling Buddha",
+   "url": "https://en.wikipedia.org/wiki/Smiling_Buddha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-727": {
+   "answer": "Emergency",
+   "title": "The Emergency (India)",
+   "url": "https://en.wikipedia.org/wiki/The_Emergency_(India)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-728": {
+   "answer": "Compulsory sterilisation",
+   "title": "Compulsory sterilization",
+   "url": "https://en.wikipedia.org/wiki/Compulsory_sterilization",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Compulsory sterilisation"
+  },
+  "in-729": {
+   "answer": "Janata Party",
+   "title": "Janata Party",
+   "url": "https://en.wikipedia.org/wiki/Janata_Party",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-730": {
+   "answer": "Operation Blue Star",
+   "title": "Operation Blue Star",
+   "url": "https://en.wikipedia.org/wiki/Operation_Blue_Star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-741": {
+   "answer": "Manmohan Singh",
+   "title": "Manmohan Singh",
+   "url": "https://en.wikipedia.org/wiki/Manmohan_Singh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-742": {
+   "answer": "Licence Raj",
+   "title": "Licence Raj",
+   "url": "https://en.wikipedia.org/wiki/Licence_Raj",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-743": {
+   "answer": "Indian IT industry",
+   "title": "Information technology in India",
+   "url": "https://en.wikipedia.org/wiki/Information_technology_in_India",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Indian IT industry"
+  },
+  "in-744": {
+   "answer": "Pokhran-II",
+   "title": "Pokhran-II",
+   "url": "https://en.wikipedia.org/wiki/Pokhran-II",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-745": {
+   "answer": "Kargil War",
+   "title": "Kargil War",
+   "url": "https://en.wikipedia.org/wiki/Kargil_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-746": {
+   "answer": "Kashmir conflict",
+   "title": "Kashmir conflict",
+   "url": "https://en.wikipedia.org/wiki/Kashmir_conflict",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-747": {
+   "answer": "Naxalism",
+   "title": "Naxalism",
+   "url": "https://en.wikipedia.org/wiki/Naxalism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-748": {
+   "answer": "National Democratic Alliance",
+   "title": "National Democratic Alliance",
+   "url": "https://en.wikipedia.org/wiki/National_Democratic_Alliance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-749": {
+   "answer": "Narendra Modi",
+   "title": "Narendra Modi",
+   "url": "https://en.wikipedia.org/wiki/Narendra_Modi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-750": {
+   "answer": "Aadhaar",
+   "title": "Aadhaar",
+   "url": "https://en.wikipedia.org/wiki/Aadhaar",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-751": {
+   "answer": "Hinduism",
+   "title": "Hinduism",
+   "url": "https://en.wikipedia.org/wiki/Hinduism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-752": {
+   "answer": "Hindu",
+   "title": "Hindus",
+   "url": "https://en.wikipedia.org/wiki/Hindus",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Hindu"
+  },
+  "in-753": {
+   "answer": "Dharma",
+   "title": "Dharma",
+   "url": "https://en.wikipedia.org/wiki/Dharma",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-754": {
+   "answer": "Purushartha",
+   "title": "Puruṣārtha",
+   "url": "https://en.wikipedia.org/wiki/Puru%E1%B9%A3%C4%81rtha",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Purushartha"
+  },
+  "in-755": {
+   "answer": "Ashrama",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Ashram (disambiguation)",
+   "suggestions": [
+    "Ashrama, California",
+    "Ashrama (stage)"
+   ]
+  },
+  "in-756": {
+   "answer": "Sanatana dharma",
+   "title": "Sanatan Dharma",
+   "url": "https://en.wikipedia.org/wiki/Sanatan_Dharma",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sanatana dharma"
+  },
+  "in-757": {
+   "answer": "Vedanta",
+   "title": "Vedanta",
+   "url": "https://en.wikipedia.org/wiki/Vedanta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-758": {
+   "answer": "Adi Shankara",
+   "title": "Adi Shankara",
+   "url": "https://en.wikipedia.org/wiki/Adi_Shankara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-759": {
+   "answer": "Advaita Vedanta",
+   "title": "Advaita Vedanta",
+   "url": "https://en.wikipedia.org/wiki/Advaita_Vedanta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-760": {
+   "answer": "Samkhya",
+   "title": "Samkhya",
+   "url": "https://en.wikipedia.org/wiki/Samkhya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-761": {
+   "answer": "Yoga",
+   "title": "Yoga",
+   "url": "https://en.wikipedia.org/wiki/Yoga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-762": {
+   "answer": "Yoga Sutras of Patanjali",
+   "title": "Yoga Sutras of Patanjali",
+   "url": "https://en.wikipedia.org/wiki/Yoga_Sutras_of_Patanjali",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-763": {
+   "answer": "Nyaya",
+   "title": "Nyaya",
+   "url": "https://en.wikipedia.org/wiki/Nyaya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-764": {
+   "answer": "Mimamsa",
+   "title": "Mīmāṃsā",
+   "url": "https://en.wikipedia.org/wiki/M%C4%ABm%C4%81%E1%B9%83s%C4%81",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-765": {
+   "answer": "Six darshanas",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Darshana Banik",
+    "Darshan (Indian religions)",
+    "Ministry of Railways (India)",
+    "List of Hindi films of 2026",
+    "Shad-darshana Darpana"
+   ]
+  },
+  "in-766": {
+   "answer": "Vishnu",
+   "title": "Vishnu",
+   "url": "https://en.wikipedia.org/wiki/Vishnu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-767": {
+   "answer": "Dashavatara",
+   "title": "Dashavatara",
+   "url": "https://en.wikipedia.org/wiki/Dashavatara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-768": {
+   "answer": "Shiva",
+   "title": "Shiva",
+   "url": "https://en.wikipedia.org/wiki/Shiva",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-769": {
+   "answer": "Lingam",
+   "title": "Lingam",
+   "url": "https://en.wikipedia.org/wiki/Lingam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-770": {
+   "answer": "Devi",
+   "title": "Devi",
+   "url": "https://en.wikipedia.org/wiki/Devi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-771": {
+   "answer": "Durga",
+   "title": "Durga",
+   "url": "https://en.wikipedia.org/wiki/Durga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-772": {
+   "answer": "Kali",
+   "title": "Kali",
+   "url": "https://en.wikipedia.org/wiki/Kali",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-773": {
+   "answer": "Ganesha",
+   "title": "Ganesha",
+   "url": "https://en.wikipedia.org/wiki/Ganesha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-774": {
+   "answer": "Hanuman",
+   "title": "Hanuman",
+   "url": "https://en.wikipedia.org/wiki/Hanuman",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-775": {
+   "answer": "Krishna",
+   "title": "Krishna",
+   "url": "https://en.wikipedia.org/wiki/Krishna",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-776": {
+   "answer": "Rama",
+   "title": "Rama",
+   "url": "https://en.wikipedia.org/wiki/Rama",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-777": {
+   "answer": "Ramayana",
+   "title": "Ramayana",
+   "url": "https://en.wikipedia.org/wiki/Ramayana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-778": {
+   "answer": "Mahabharata",
+   "title": "Mahabharata",
+   "url": "https://en.wikipedia.org/wiki/Mahabharata",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-779": {
+   "answer": "Bhagavad Gita",
+   "title": "Bhagavad Gita",
+   "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-780": {
+   "answer": "Vaishnavism",
+   "title": "Vaishnavism",
+   "url": "https://en.wikipedia.org/wiki/Vaishnavism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-781": {
+   "answer": "Shaivism",
+   "title": "Shaivism",
+   "url": "https://en.wikipedia.org/wiki/Shaivism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-782": {
+   "answer": "Shaktism",
+   "title": "Shaktism",
+   "url": "https://en.wikipedia.org/wiki/Shaktism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-783": {
+   "answer": "Tantra",
+   "title": "Tantra",
+   "url": "https://en.wikipedia.org/wiki/Tantra",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-784": {
+   "answer": "Puja",
+   "title": "Puja (Hinduism)",
+   "url": "https://en.wikipedia.org/wiki/Puja_(Hinduism)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-785": {
+   "answer": "Murti",
+   "title": "Murti",
+   "url": "https://en.wikipedia.org/wiki/Murti",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-786": {
+   "answer": "Tirtha",
+   "title": "Tirtha (Hinduism)",
+   "url": "https://en.wikipedia.org/wiki/Tirtha_(Hinduism)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-787": {
+   "answer": "Kumbh Mela",
+   "title": "Kumbh Mela",
+   "url": "https://en.wikipedia.org/wiki/Kumbh_Mela",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-788": {
+   "answer": "Varanasi",
+   "title": "Varanasi",
+   "url": "https://en.wikipedia.org/wiki/Varanasi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-789": {
+   "answer": "Ganges",
+   "title": "Ganges",
+   "url": "https://en.wikipedia.org/wiki/Ganges",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-790": {
+   "answer": "Hindu calendar",
+   "title": "Hindu calendar",
+   "url": "https://en.wikipedia.org/wiki/Hindu_calendar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-791": {
+   "answer": "Diwali",
+   "title": "Diwali",
+   "url": "https://en.wikipedia.org/wiki/Diwali",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-792": {
+   "answer": "Bhakti movement",
+   "title": "Bhakti movement",
+   "url": "https://en.wikipedia.org/wiki/Bhakti_movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-793": {
+   "answer": "Kabir",
+   "title": "Kabir",
+   "url": "https://en.wikipedia.org/wiki/Kabir",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-794": {
+   "answer": "Mirabai",
+   "title": "Mirabai",
+   "url": "https://en.wikipedia.org/wiki/Mirabai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-795": {
+   "answer": "Hindutva",
+   "title": "Hindutva",
+   "url": "https://en.wikipedia.org/wiki/Hindutva",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-796": {
+   "answer": "Buddhism",
+   "title": "Buddhism",
+   "url": "https://en.wikipedia.org/wiki/Buddhism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-797": {
+   "answer": "Tripitaka",
+   "title": "Buddhist canons",
+   "url": "https://en.wikipedia.org/wiki/Buddhist_canons",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Tripitaka"
+  },
+  "in-798": {
+   "answer": "Pali Canon",
+   "title": "Pali Canon",
+   "url": "https://en.wikipedia.org/wiki/Pali_Canon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-799": {
+   "answer": "Theravada",
+   "title": "Theravada",
+   "url": "https://en.wikipedia.org/wiki/Theravada",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-800": {
+   "answer": "First Buddhist council",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "First Buddhist council",
+   "target": "Buddhist councils#First Buddhist council"
+  },
+  "in-701": {
+   "answer": "Reservation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Reservation",
+   "suggestions": [
+    "Reservation (law)",
+    "Reservation in India",
+    "Indian reservation",
+    "Disallowance and reservation",
+    "Reservation (mixtape)",
+    "Table reservation"
+   ]
+  },
+  "in-702": {
+   "answer": "Article 17",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Constitution of India",
+    "Article 370 of the Constitution of India",
+    "President's rule",
+    "Article 74 of the Constitution of India",
+    "India"
+   ]
+  },
+  "in-703": {
+   "answer": "Hindu Code Bill",
+   "title": "Hindu code bills",
+   "url": "https://en.wikipedia.org/wiki/Hindu_code_bills",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Hindu Code Bill"
+  },
+  "in-704": {
+   "answer": "Indo-Pakistani War of 1947–1948",
+   "title": "India–Pakistan war of 1947–1948",
+   "url": "https://en.wikipedia.org/wiki/India%E2%80%93Pakistan_war_of_1947%E2%80%931948",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Indo-Pakistani War of 1947–1948"
+  },
+  "in-705": {
+   "answer": "1951–52 Indian general election",
+   "title": "1951–52 Indian general election",
+   "url": "https://en.wikipedia.org/wiki/1951%E2%80%9352_Indian_general_election",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-706": {
+   "answer": "Five-Year Plans",
+   "title": "Five-year plan",
+   "url": "https://en.wikipedia.org/wiki/Five-year_plan",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Five-Year Plans"
+  },
+  "in-707": {
+   "answer": "Bhakra Dam",
+   "title": "Bhakra Dam",
+   "url": "https://en.wikipedia.org/wiki/Bhakra_Dam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-708": {
+   "answer": "Public sector undertakings",
+   "title": "Public Sector Undertakings in India",
+   "url": "https://en.wikipedia.org/wiki/Public_Sector_Undertakings_in_India",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Public sector undertakings"
+  },
+  "in-709": {
+   "answer": "Land reform",
+   "title": "Land reform",
+   "url": "https://en.wikipedia.org/wiki/Land_reform",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-710": {
+   "answer": "States Reorganisation Act",
+   "title": "States Reorganisation Act, 1956",
+   "url": "https://en.wikipedia.org/wiki/States_Reorganisation_Act,_1956",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-731": {
+   "answer": "Assassination of Indira Gandhi",
+   "title": "Assassination of Indira Gandhi",
+   "url": "https://en.wikipedia.org/wiki/Assassination_of_Indira_Gandhi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-732": {
+   "answer": "1984 anti-Sikh riots",
+   "title": "1984 anti-Sikh riots",
+   "url": "https://en.wikipedia.org/wiki/1984_anti-Sikh_riots",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-733": {
+   "answer": "Bhopal disaster",
+   "title": "Bhopal disaster",
+   "url": "https://en.wikipedia.org/wiki/Bhopal_disaster",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-734": {
+   "answer": "Rajiv Gandhi",
+   "title": "Rajiv Gandhi",
+   "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-735": {
+   "answer": "Indian Peace Keeping Force",
+   "title": "Indian Peace Keeping Force",
+   "url": "https://en.wikipedia.org/wiki/Indian_Peace_Keeping_Force",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-736": {
+   "answer": "Mandal Commission",
+   "title": "Mandal Commission",
+   "url": "https://en.wikipedia.org/wiki/Mandal_Commission",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-737": {
+   "answer": "Bharatiya Janata Party",
+   "title": "Bharatiya Janata Party",
+   "url": "https://en.wikipedia.org/wiki/Bharatiya_Janata_Party",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-738": {
+   "answer": "Ram Janmabhoomi movement",
+   "title": "Ram Janmabhoomi",
+   "url": "https://en.wikipedia.org/wiki/Ram_Janmabhoomi",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ram Janmabhoomi movement"
+  },
+  "in-739": {
+   "answer": "Demolition of the Babri Masjid",
+   "title": "Demolition of the Babri Masjid",
+   "url": "https://en.wikipedia.org/wiki/Demolition_of_the_Babri_Masjid",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-740": {
+   "answer": "1991 economic reforms",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economic liberalisation in India",
+    "1991 Indian economic crisis",
+    "Economy of India",
+    "Reform and opening up",
+    "Economic development in India"
+   ]
   }
  }
 }

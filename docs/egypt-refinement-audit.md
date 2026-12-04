@@ -1310,3 +1310,71 @@ Labyrinth builder told as Manetho's (`eg-196`); the Hyksos sphinxes added and co
 `eg-192`'s locator point looks like Semna's, not Mirgissa's, and `eg-193`'s and `eg-194`'s points mark drowned sites.
 `eg-198`'s line could carry a museum's "Dated c. 1831 – 1786 BCE" (the Waldenburg photo record), but it is the reign on
 Shaw's table, so it is left out.
+
+### The second hundred, in sum
+
+`eg-101`–`eg-200` (the rest of the Old Kingdom, the First Intermediate Period and the Middle Kingdom to the 13th Dynasty) are
+done: 650 sources became 656 and 92 glossary entries were rewritten. `eg-audit.js --range=eg-101:eg-200` reads no card clean
+only because every card carries `W.count` (Think it through is retired, a note) and 57 have no picture (pictures stayed
+paused); beyond those it finds 4 `L.missing` (`eg-133` Yam, `eg-169` Thinis, `eg-177` Itjtawy, `eg-191` Wawat: an unlocated
+land, an unlocated town, an unfound city and a region, none with a locator before), 2 `Q.sibling` leads read and kept
+(`eg-180` and `eg-214`, the Heliopolis obelisk, for `eg-214` to steer; `eg-188` and `eg-440`, another place) and 3 `S.chip?`
+false positives (English articles under a foreign-titled journal or report: `eg-119`, `eg-161`, `eg-168`).
+`check-eg-spellings.js` reads two cards with a variant, both Manetho's own forms told as his (`eg-126`'s Onnos, `eg-129`'s
+Othoes). Fifty agents worked two cards each, never more than ten at once, with a running USED CLUES list in their brief; one
+was resumed to cite a figure it had left unsourced (`eg-130`). Each batch was applied alone, verified field by field against
+its drafts, diffed for the protected lines (45, none changed in any apply) and checked against the style count (461 before,
+461 after every batch), then committed with its ledger, chronology rows and pins.
+
+What the hundred found, again and again:
+- **A reign as a date.** The first hundred's fault was the dynasty; this hundred's was the king. A pyramid "Built c. 1887 –
+  1878", a fortress "Built c. 1965 – 1920", a lake, a chapel, a papyrus, a city and a set of sphinxes each dated by the reign
+  of the king who made or used them — usually on the Metropolitan Museum's figures, called "conventional". 28 lines were
+  emptied; 6 empty lines gained a date a page prints for the thing itself (a museum's date for a papyrus or a stela, a
+  scholar's range for the copies of a text).
+- **The Met's chronology called Shaw's.** Most protected lines of the Old and Middle Kingdom rulers are the Metropolitan
+  Museum's reckonings, a few the ministry's or Hayes's. They stand as the other thread wrote them, each background now
+  names whose they are and gives Shaw's beside it, from the Art Institute's table or, king by king, the Bibliotheca
+  Alexandrina's list after Shaw 2000 (the Art Institute prints only the kings in its catalogue).
+- **Literature told as history.** Neferti, Merykara, the Eloquent Peasant, Sinuhe, the Instruction of Amenemhat, the Satire
+  of the Trades, Khakheperraseneb and the Admonitions are now dated by their own copies (or left empty where no page prints a
+  year) and told as literature; Amenemhat I's murder is the Instruction's, and argued.
+- **Banned sources.** The Digital Library of India (Erman, Gardiner 1916, Winlock 1942, Edwards), archive.org uploads of
+  Met records and of books in copyright, and Waddell's Manetho, replaced by Cory throughout (whose excerpts say Lachares, not
+  "Lamares", and give the murder by eunuchs to the second Ammanemes, not Amenemhat I).
+- **Sibling clues.** A card's main question was often another card's clue word for word (Senusret III's Semna stela was
+  `eg-194`'s, Thinis's question was `eg-148`'s); each was replaced.
+
+**The conventional periods**: the Sixth Dynasty, the First Intermediate Period, the Middle Kingdom and the Second
+Intermediate Period are confirmed from the Art Institute's table. The Old Kingdom row stays provisional: the same table, which
+follows Shaw elsewhere, prints it as c. 2686 – 2125 BCE, not c. 2686 – 2160 — for the owner (`docs/egypt-chronology.md`).
+
+**The myth register**: confirmed — Pepi II's long reign, Merykara, the Eloquent Peasant, Neferti, the Instruction of
+Amenemhat, Sinuhe (with the Berlin museum's dates), Herodotus's Lake Moeris and Labyrinth, the Admonitions (with the Gardiner
+correction); added — Teti murdered by his guards and Khufu the builder of Dendera (both still provisional), the Hyksos
+sphinxes (confirmed).
+
+**Timelines** moved with their lines: `eg-139` (`set-timeline.js`, at -2200). The rulers' timelines follow their protected
+lines, which did not change.
+
+**For the owner**: the protected lines that are not Shaw's (each listed in its batch's "For the owner" paragraph:
+`eg-172`–`eg-176`, `eg-180`, `eg-183`, `eg-184`, `eg-188`–`eg-190`, `eg-196`, `eg-199` and those of B11–B16); `eg-176`'s
+co-regency row, printed on no page found; `eg-150`'s "about 2100", unsourced, kept in the prose because its protected line carries it.
+
+**The merge of main (2026-12-04)**: main had rewritten the main question of 20 of this hundred's person cards to ask about
+the whole career (its "885 cards about a person" change) and italicised foreign words. The career questions were adopted, the
+refined phrasings and backgrounds kept, and each career question was checked against the refined background: claims the
+batches had dropped were taken out again (`eg-174`'s Konosso tablet; `eg-183`'s and `eg-184`'s Sinai mines, Nubian gold and
+Punt; `eg-180`'s ten-year co-regency; `eg-196`'s "most fertile area in Egypt"), `eg-199`'s daughter of Amenemhat III became
+"perhaps", Abu Gurab became the house Abu Gorab, and reign lengths in years were reworded (`Q.date`). The italics were carried
+onto the new text (`akh`, `heb-sed`, `deben`, `nemes`); main's new locators and places on `eg-122`–`eg-130` and `eg-182` were
+taken as they are.
+
+### Locators, the second hundred
+
+Locators stayed paused with the pictures (Wikipedia's API answered 429). The agents judged each point from its coordinates
+and label only. To fix when the locator pass comes: `eg-192` Mirgissa's point looks like Semna's; `eg-138`'s point, labelled
+"Giza", lies between the pyramids of Khufu and Khafre, not on the West Field; `eg-140`'s label should read Coptos, not Qift;
+`eg-154`'s and `eg-157`'s points sit on the modern villages, not the sites; `eg-182` the White Chapel's marks the whole of
+Karnak. `eg-193` Buhen and `eg-194` Semna mark sites now under Lake Nasser, which is right. No locator for `eg-133`, `eg-169`,
+`eg-177` and `eg-191`; Itjtawy's point, if one is wanted, would be a guess at Lisht.

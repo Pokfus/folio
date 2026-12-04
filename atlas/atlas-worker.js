@@ -1527,6 +1527,10 @@
      with the view's own projection: no mask pass, no read-back, exact at any pan, pinch or turn. A ring an arc of the level leaves out (arcMinLod) is left out. */
   function handleFaceRings(msg, post) {
     const rings = [], faces = [], transfer = [];
+    if (msg.core) {   // a country of today (Spotlight's second pass, 2026-12-04): its rings on the core topology, the core's own unit vectors
+      if (CORE) { const level = Math.max(0, Math.min(2, msg.level | 0)); for (const fi of msg.faces || []) { const f = CORE.T.faces[fi]; if (!f) continue; faces.push(fi); for (const ring of faceRings(CORE.T, f, level)) { const a = new Float32Array(ring.length * 3); let k = 0; for (const i of ring) { a[k++] = CORE.pos[3 * i]; a[k++] = CORE.pos[3 * i + 1]; a[k++] = CORE.pos[3 * i + 2]; } rings.push(a); transfer.push(a.buffer); } } }
+      post({ type: "face-rings", seq: msg.seq, faces, rings }, transfer); return;
+    }
     const S = msg.slot ? slotOf(msg) : HIST;   // a border pack's faces name their slot (2026-11-20); every other caller asks the history's
     if (S) {
       const level = Math.max(0, Math.min(2, msg.level | 0)), L = histLevel(level, S);

@@ -1107,23 +1107,23 @@ description that must not be written from one tradition's usage alone.
     in-698  Constitution of India
     in-699  Directive Principles of State Policy
     in-700  Federalism in India
-    in-701  Reservation in India
-    in-702  The abolition of untouchability
-    in-703  Hindu Code Bills
+    in-701  Reservation
+    in-702  Article 17
+    in-703  Hindu Code Bill
     in-704  Indo-Pakistani War of 1947–1948
-    in-705  The first Indian general election
-    in-706  The Five-Year Plans of India
-    in-707  The big dams of independent India
-    in-708  The Indian public sector
-    in-709  Land reform in India
+    in-705  1951–52 Indian general election
+    in-706  Five-Year Plans
+    in-707  Bhakra Dam
+    in-708  Public sector undertakings
+    in-709  Land reform
     in-710  States Reorganisation Act
-    in-711  The linguistic states movement
+    in-711  Andhra State
     in-712  Non-Aligned Movement
     in-713  Bandung Conference
     in-714  Panchsheel
-    in-715  The annexation of Goa
+    in-715  Annexation of Goa
     in-716  Sino-Indian War
-    in-717  The death of Nehru
+    in-717  Gulzarilal Nanda
     in-718  Lal Bahadur Shastri
     in-719  Indo-Pakistani War of 1965
     in-720  Green Revolution in India
@@ -1131,42 +1131,42 @@ description that must not be written from one tradition's usage alone.
 ### India since 1964 — `in-modern`
 
     in-721  Indira Gandhi
-    in-722  The Congress split of 1969
-    in-723  Bank nationalisation and the privy purses
-    in-724  India and the Bangladesh Liberation War
+    in-722  Syndicate
+    in-723  Privy purse
+    in-724  Mukti Bahini
     in-725  Indo-Pakistani War of 1971
     in-726  Smiling Buddha
-    in-727  The Emergency
-    in-728  The sterilisation campaign
-    in-729  The Janata government
+    in-727  Emergency
+    in-728  Compulsory sterilisation
+    in-729  Janata Party
     in-730  Operation Blue Star
-    in-731  The assassination of Indira Gandhi
-    in-732  The anti-Sikh riots of 1984
+    in-731  Assassination of Indira Gandhi
+    in-732  1984 anti-Sikh riots
     in-733  Bhopal disaster
     in-734  Rajiv Gandhi
-    in-735  The Indian intervention in Sri Lanka
+    in-735  Indian Peace Keeping Force
     in-736  Mandal Commission
-    in-737  The rise of the Bharatiya Janata Party
-    in-738  The Ram Janmabhoomi movement
-    in-739  The demolition of the Babri Masjid
-    in-740  The Indian economic reforms of 1991
+    in-737  Bharatiya Janata Party
+    in-738  Ram Janmabhoomi movement
+    in-739  Demolition of the Babri Masjid
+    in-740  1991 economic reforms
     in-741  Manmohan Singh
-    in-742  Liberalisation and its results
-    in-743  The Indian information technology industry
+    in-742  Licence Raj
+    in-743  Indian IT industry
     in-744  Pokhran-II
     in-745  Kargil War
-    in-746  The Kashmir conflict
+    in-746  Kashmir conflict
     in-747  Naxalism
-    in-748  Coalition politics in India
+    in-748  National Democratic Alliance
     in-749  Narendra Modi
-    in-750  India in the twenty-first century
+    in-750  Aadhaar
 
 ## Religion and Philosophy
 
 ### Hindu traditions — `in-hinduism`
 
     in-751  Hinduism
-    in-752  The word Hindu
+    in-752  Hindu
     in-753  Dharma
     in-754  Purushartha
     in-755  Ashrama
@@ -1177,9 +1177,9 @@ description that must not be written from one tradition's usage alone.
     in-760  Samkhya
     in-761  Yoga
     in-762  Yoga Sutras of Patanjali
-    in-763  Nyaya and Vaisheshika
+    in-763  Nyaya
     in-764  Mimamsa
-    in-765  The six darshanas
+    in-765  Six darshanas
     in-766  Vishnu
     in-767  Dashavatara
     in-768  Shiva
@@ -1199,25 +1199,25 @@ description that must not be written from one tradition's usage alone.
     in-782  Shaktism
     in-783  Tantra
     in-784  Puja
-    in-785  Murti and temple worship
-    in-786  Pilgrimage in India
+    in-785  Murti
+    in-786  Tirtha
     in-787  Kumbh Mela
     in-788  Varanasi
-    in-789  The Ganges as a sacred river
-    in-790  The Hindu calendar
-    in-791  Diwali and Holi
+    in-789  Ganges
+    in-790  Hindu calendar
+    in-791  Diwali
     in-792  Bhakti movement
     in-793  Kabir
     in-794  Mirabai
-    in-795  Hindu reform movements and Hindutva
+    in-795  Hindutva
 
 ### Buddhism and Jainism — `in-buddhism-jainism`
 
     in-796  Buddhism
-    in-797  Buddhist texts
+    in-797  Tripitaka
     in-798  Pali Canon
     in-799  Theravada
-    in-800  The Buddhist councils
+    in-800  First Buddhist council
     in-801  Buddhist monasticism in India
     in-802  Stupa
     in-803  Buddhist cave monasteries of India
@@ -1340,7 +1340,7 @@ description that must not be written from one tradition's usage alone.
     in-909  Indian craft production
     in-910  Indian labour history
     in-911  Industrialisation in independent India
-    in-912  Licence Raj
+    in-912  Bombay Plan
     in-913  Poverty in India and its measurement
     in-914  The Indian informal economy
     in-915  India in the world economy

@@ -84,14 +84,14 @@ from a page that prints it**, and is marked so with the batch and the source.
 | Early Dynastic Period (First and Second Dynasties) | c. 3000 – 2686 BCE | confirmed B6 (the Art Institute of Chicago, after Shaw; `eg-056`) |
 | First Dynasty | c. 3000 – 2890 BCE | confirmed B6 (a timeline that names Shaw; `eg-057`) |
 | Second Dynasty | c. 2890 – 2686 BCE | confirmed B7 (Muhs 2016, after Shaw; `eg-067`) |
-| Old Kingdom (Third to Eighth Dynasties) | c. 2686 – 2160 BCE | provisional |
+| Old Kingdom (Third to Eighth Dynasties) | c. 2686 – 2160 BCE | provisional — the Art Institute of Chicago's table, which follows Shaw for every other row, prints the Old Kingdom as c. 2686 – 2125 BCE; for the owner (B11–B20) |
 | Third Dynasty | c. 2686 – 2613 BCE | confirmed B10 (the Art Institute of Chicago, after Shaw; `eg-092`) |
 | Fourth Dynasty | c. 2613 – 2494 BCE | confirmed B10 (the same page; `eg-098`) |
 | Fifth Dynasty | c. 2494 – 2345 BCE | confirmed B9 (the Art Institute of Chicago, after Shaw; `eg-082`) |
-| Sixth Dynasty | c. 2345 – 2181 BCE | provisional |
-| First Intermediate Period | c. 2160 – 2055 BCE | provisional |
-| Middle Kingdom | c. 2055 – 1650 BCE | provisional |
-| Second Intermediate Period | c. 1650 – 1550 BCE | provisional |
+| Sixth Dynasty | c. 2345 – 2181 BCE | confirmed B13 (the Art Institute of Chicago, after Shaw; `eg-128`) |
+| First Intermediate Period | c. 2160 – 2055 BCE | confirmed B15 (the Art Institute of Chicago, after Shaw; `eg-150`, `eg-153`) |
+| Middle Kingdom | c. 2055 – 1650 BCE | confirmed B20 (the Art Institute of Chicago, after Shaw; `eg-147`, `eg-175`, `eg-200`) |
+| Second Intermediate Period | c. 1650 – 1550 BCE | confirmed B16 (the Art Institute of Chicago, after Shaw; `eg-159`) |
 | New Kingdom | c. 1550 – 1069 BCE | provisional |
 | Third Intermediate Period | c. 1069 – 664 BCE | provisional |
 | Late Period | 664 – 332 BCE | provisional |

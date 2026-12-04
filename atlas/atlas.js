@@ -240,7 +240,7 @@
     let riverDark = dim(RIVER_DARK_F); for (let f = RIVER_DARK_F; f < 1 && (ratio(riverDark, land) < 3 || ratio(riverDark, ocean) < 3); f += 0.02) riverDark = dim(Math.min(1, f + 0.02));
     return {
       ocean, lake: ocean,
-      land, coast: mix(paper, ink, 0.32), border: mix(paper, ink, 0.46), admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
+      land, coast: mix(paper, ink, 0.32), border: dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255] /* Spotlight (2026-12-04, third pass): the dark border of the slot colours, on every map */, admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
       river: dark ? riverDark : [31 / 255, 122 / 255, 170 / 255], waterInk, lakeShore: dark ? mix(ocean, paper, 0.3) : mix(ocean, ink, 0.35),
       halo: dark ? mix(paper2, indigo, 0.6) : mix(paper, indigo, 0.35), grat: ink, selected: mix(paper, ochre, 0.55),
     };
@@ -296,7 +296,7 @@
      worker, so a warm first window is a read and a draw. The revision is a hash of everything that shapes that output (atlas-worker.js, atlas-format.js, vendor/earcut.js and topology.bin's build id);
      `.claude/atlas-build/check-core-cache.js` fails CI when it lags and `--install` rewrites it. A stale or unreadable cache is ignored, never an error; the worker's own `meta` replaces the cached header
      if its build id differs. Since Oct 2026 the Atlas page uses it as well, for its FIRST FRAME ONLY: it is still `ready` when every level has arrived from the worker, but the coarse globe no longer waits for the file. */
-  const CORE_CACHE_REV = "00d1d6d1bf:9bde0dc16ffce93f";
+  const CORE_CACHE_REV = "78faa6065a:9bde0dc16ffce93f";
   const idbOpen = () => new Promise((res, rej) => { try { const r = indexedDB.open("folio-atlas2", 1); r.onupgradeneeded = () => r.result.createObjectStore("core"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); r.onblocked = () => rej(new Error("blocked")); } catch (e) { rej(e); } });
   const idbGet = (key) => idbOpen().then((db) => new Promise((res, rej) => { const q = db.transaction("core").objectStore("core").get(key); q.onsuccess = () => { db.close(); res(q.result || null); }; q.onerror = () => { db.close(); rej(q.error); }; }));
   const idbPut = (key, val) => idbOpen().then((db) => new Promise((res, rej) => { const t = db.transaction("core", "readwrite"); t.objectStore("core").put(val, key); t.oncomplete = () => { db.close(); res(true); }; t.onerror = () => { db.close(); rej(t.error); }; t.onabort = () => { db.close(); rej(t.error); }; }));
@@ -1583,13 +1583,13 @@
        (`view.history.dim`, atlas-gl.js). */
     let histBorderCss = "", histDark = false, flatBorderOn = false, presInk = [0.5, 0.5, 0.5];   // histDark: the theme's darkness, read by histColours() when the theme changes (a year change reads it, never the computed style: 0d)
     function histColours() {
-      const { ink, paper, dark } = themeTokens(); histDark = dark;
+      const { ink, paper, dark } = themeTokens(); const themeFlip = histDark !== dark; histDark = dark; if (themeFlip) setTimeout(refreshModernBase, 0);
       const hsl = (h, sat, lum) => { const c = (1 - Math.abs(2 * lum - 1)) * sat, x = c * (1 - Math.abs((h / 60) % 2 - 1)), mm = lum - c / 2; const [r, g, b] = h < 60 ? [c, x, 0] : h < 120 ? [x, c, 0] : h < 180 ? [0, c, x] : h < 240 ? [0, x, c] : h < 300 ? [x, 0, c] : [c, 0, x]; return [r + mm, g + mm, b + mm]; };
       // the war tints (2d): a green and a red (hue 138° and 4°), each blended with the theme's ink (light) or paper (dark)
       warRGB = { victor: dark ? mix(hsl(138, 0.6, 0.55), paper, 0.08) : mix(hsl(138, 0.62, 0.34), ink, 0.1), loser: dark ? mix(hsl(4, 0.75, 0.6), paper, 0.08) : mix(hsl(4, 0.72, 0.44), ink, 0.1) };
       // the borders of a past year: 2026-10-25 (the owner's phone: "I do not see the borders between states") from 0.58 / 0.35 of the ink and 1.1 px to 0.8 / 0.6 and 1.6 px, so they
       // hold against the relief; the peoples' stipple keeps the old, lighter ink
-      histBorderCss = EMBED ? mix(paper, ink, 0.58) : dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255];   /* the page: Spotlight's dark border (2026-12-04); a window keeps 0.58 of the ink (0.58 again 2026-11-29; 0.8, 0.6 dark, from 2026-10-25) */  presInk = dark ? mix(paper, ink, 0.35) : mix(paper, ink, 0.58); histBorderStyle();   // 2c: the presences' stipple follows the theme too (screen on a dark one, multiply on a light one)
+      histBorderCss = dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255];   /* Spotlight's dark border (2026-12-04), on every map, the windows included since the third pass the same day (a window kept 0.58 of the ink until then) */  presInk = dark ? mix(paper, ink, 0.35) : mix(paper, ink, 0.58); histBorderStyle();   // 2c: the presences' stipple follows the theme too (screen on a dark one, multiply on a light one)
       void paper;
     }
     /* Phase 2d: a side's ground is tinted by its ROLE in the year (victor green, loser red; the legend says so). The tint replaces the entity's own slot colour, so a
@@ -1611,7 +1611,7 @@
     const idHash = (str) => { let h = 2166136261; for (let k = 0; k < str.length; k++) { h ^= str.charCodeAt(k); h = Math.imul(h, 16777619); } return h >>> 0; };
     function slotOf(i) { if (i == null || i < 0) return -1; const v = time.slot.get(ownEnt(i)); return v == null ? -1 : v; }
     function assignSlots(alive) {
-      if (EMBED || !time.faceArcOff || !time.faceArcs) return;
+      if (!time.faceArcOff || !time.faceArcs) return;
       const owner = new Map(), nb = new Map();
       for (const a of alive) {
         const ei = ownEnt(a.ent), e = time.ents[ei]; if (!e || (e.kind !== "polity" && e.kind !== "extent")) continue;
@@ -1628,11 +1628,16 @@
       }
       for (const [i, v] of fresh) time.slot.set(i, v);
     }
-    const pageFill = () => !EMBED && !flatBorderOn && !time.gameMask;
+    let spotOff = false;   // the suites only (`spotlight(false)`): the page's fills off, past and present, for a suite that reads WHERE things are drawn off the land colour (test-atlas-undiscovered.js)
+    /* EVERY MAP (2026-12-04, third pass; the owner: "no maps or atlas should be left out — the minigames and all atlas windows"): the hub's windows and games fill too.
+       `time.spot` is set per window draw by atlas-embed.js (`setSpot`): `grey` when the window shades something (its other states and countries turn grey, as the page's
+       do round a selection; Find it and How far? keep the full colours), `present` when it draws no past year (today's countries take their slots) */
+    time.spot = { grey: false, present: true };
+    const pageFill = () => !time.gameMask && !spotOff;
     const slotRGB = (i) => { const k = slotOf(i); return k < 0 ? null : root.AtlasGL.hex2rgb((histDark ? SLOT_NIGHT : SLOT_DAY)[k]); };
     const greyOf = (c) => { const l = 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; return mix([l, l, l], palette.land, 0.25); };
     const dimmedBySel = (i) => time.selected >= 0 && ownEnt(i) !== time.selected;
-    const slotColour = (i) => { if (!pageFill()) return null; const c = slotRGB(i); return c ? (dimmedBySel(i) ? greyOf(c) : c) : null; };
+    const slotColour = (i) => { if (!pageFill()) return null; const c = slotRGB(i); return c ? (dimmedBySel(i) || (EMBED && time.spot.grey) ? greyOf(c) : c) : null; };
     let debugFill = null;   // the suites only (test-atlas-review.js): a visible fill in place of the neutral, so a fold or a crack in a mesh can still be read off the pixels
     const entColour = (i) => time.gameMask ? (gameColourOf(i) || [0, 0, 0]) : gameColourOf(i) || warColourOf(i) || debugFill || slotColour(i) || (!EMBED && time.selected === i ? SEL_GOLD.rgb : palette.land);   // a war window: the states that did not fight are plain land, so a green or a red on the map is a side
     /* A STATE HAS NO FILL (2026-10-18 c; the owner's phone: "states, instead of having a grey hue, should have no hue at all"). Until now a state was the land colour at
@@ -1671,7 +1676,47 @@
        border or admin-1 line is drawn only where a face of the reader's lies on a side of it — a border shared with a country the reader has not met is the met country's edge. The renderer gets two byte
        tables (`R.setPersonalPresent`: a byte a core face, a byte an arc) and `view.landDim` switches them on in a present year; the names and marks were already the reader's (the worker's gazetteer loop). */
     let arcFaceCSR = null, ppKey = "";
+    /* SPOTLIGHT FOR THE PRESENT DAY (2026-12-04, second pass; the owner: "only the fonts updated" — the Atlas opens on today): every country of today takes one of the
+       five slots, no two that share a border alike (neighbours off `arcFaceCSR`), an admin-1 face its country's, so a country reads as one; the page only, the present
+       only (a past year draws its own states over the land), on the Personal Atlas a discovered country only. A selected country or unit keeps its colour and every other
+       turns grey (`greyOf`), and `drawSelection` lifts it from its core rings. The renderer lays the colour at the slot alpha (`R.setFaceBase`). */
+    let modernSlot = null, modernCountry = null, modernSelFace = -1;
+    function modernSlots() {
+      if (modernSlot || !header || !faceEntity || !arcFaceCSR) return modernSlot;
+      const ents = header.entities, idx = new Map(); ents.forEach((e, i) => { if (e && e.id) idx.set(e.id, i); });
+      const nF = faceEntity.length, country = new Int32Array(nF);
+      for (let f = 0; f < nF; f++) { const ei = faceEntity[f], e = ents[ei], pi = e && e.parent ? idx.get(e.parent) : null; country[f] = pi != null ? pi : ei; }
+      const nb = new Map(), add = (a, b) => { let q = nb.get(a); if (!q) nb.set(a, q = new Set()); if (b != null) q.add(b); };
+      for (let f = 0; f < nF; f++) add(country[f]);
+      const nA = arcFaceCSR.off.length - 1;
+      for (let a = 0; a < nA; a++) { const s0 = arcFaceCSR.off[a], s1 = arcFaceCSR.off[a + 1]; for (let i = s0; i < s1; i++) for (let j = i + 1; j < s1; j++) { const x = country[arcFaceCSR.faces[i]], y = country[arcFaceCSR.faces[j]]; if (x !== y) { add(x, y); add(y, x); } } }
+      const order = [...nb.keys()].sort((a, b) => nb.get(b).size - nb.get(a).size || a - b), slot = new Map();
+      for (const i of order) {
+        const used = new Set(); for (const j of nb.get(i)) if (slot.has(j)) used.add(slot.get(j));
+        const pref = idHash(String((ents[i] && ents[i].id) || i)) % SLOT_DAY.length; let pick = pref;
+        for (let t = 0; t < SLOT_DAY.length; t++) { const c = (pref + t) % SLOT_DAY.length; if (!used.has(c)) { pick = c; break; } }
+        slot.set(i, pick);
+      }
+      modernCountry = country; modernSlot = slot; return slot;
+    }
+    function refreshModernBase() {
+      if (!R.setFaceBase) return;
+      const slots = (EMBED ? time.spot.present : time.present) && !spotOff ? modernSlots() : null;
+      if (!slots) { R.setFaceBase(null); invalidate(); return; }
+      const ents = header.entities, rgbs = (histDark ? SLOT_NIGHT : SLOT_DAY).map((h) => hexRGB01(h)), base = new Map(), pers = !EMBED && personalOnly();
+      const selE = !EMBED && modernSelFace >= 0 ? faceEntity[modernSelFace] : -1, allGrey = EMBED && time.spot.grey;
+      for (let f = 0; f < faceEntity.length; f++) {
+        const k = slots.get(modernCountry[f]); if (k == null) continue;
+        if (pers) { const e = ents[faceEntity[f]]; if (!(e && (ST.flags.get(e.id) === 2 || (e.parent && ST.flags.get(e.parent) === 2)))) continue; }
+        const lit = !allGrey && (selE < 0 || faceEntity[f] === selE || modernCountry[f] === selE);
+        base.set(f, lit ? rgbs[k] : greyOf(rgbs[k]));
+      }
+      R.setFaceBase(base, histDark ? SLOT_ALPHA_DARK : SLOT_ALPHA); invalidate();
+    }
+    const hexRGB01 = (h) => [1, 3, 5].map((k) => parseInt(h.slice(k, k + 2), 16) / 255);
+    function modernSelFaces() { if (EMBED || modernSelFace < 0 || !time.present || !faceEntity) return []; const selE = faceEntity[modernSelFace], out = []; for (let f = 0; f < faceEntity.length; f++) if (faceEntity[f] === selE) out.push(f); return out; }
     function refreshPersonalPresent() {
+      refreshModernBase();
       if (EMBED || !R.setPersonalPresent) return;
       const on = !!(personalOnly() && header && faceEntity && arcFaceCSR);
       if (!on) { if (adm1.keep) { adm1.keep = null; adm1Style(); } if (ppKey) { ppKey = ""; R.setPersonalPresent(null); invalidate(); } return; }
@@ -1833,6 +1878,7 @@
       const wasPresent = time.present;
       time.dir = y >= time.lastYear ? 1 : -1; time.lastYear = time.year; time.year = y;
       time.present = y >= PRESENT_YEAR;
+      if (wasPresent !== time.present) refreshModernBase();
       applyNames(y);
       if (!time.present && !histStarted) ensureHistory();
       railPin.setAttribute("aria-valuenow", String(y)); railPin.setAttribute("aria-valuetext", fmtYear(y));
@@ -2513,14 +2559,16 @@
        the entity alive; a year it is not alive in draws nothing and the next year it is draws it again; a tap elsewhere or Close clears it (`clearSelection`). */
     let selRings = null, selRingsPending = null;
     function selectedFaces() { if (EMBED || time.selected < 0 || !time.hist) return []; const out = []; for (const a of time.alive) if (a.ent === time.selected) out.push(a.face); for (const a of time.palive) if (a.ent === time.selected) out.push(a.face); return out; }
-    function wantSelRings(faces) {
-      const key = faces.join(",") + "@" + Math.min(2, view.level);
+    function wantSelRings(faces, core) {
+      const key = (core ? "c" : "") + faces.join(",") + "@" + Math.min(2, view.level);
       if ((selRings && selRings.key === key) || selRingsPending === key) return;
-      selRingsPending = key; postToWorker({ type: "face-rings", seq: key, faces, level: Math.min(2, view.level) });
+      selRingsPending = key; postToWorker({ type: "face-rings", seq: key, faces, core: !!core, level: Math.min(2, view.level) });
     }
     function drawSelection(ctx) {
-      const faces = selectedFaces(); if (!faces.length) { if (selRings) selRings = null; return; }
-      wantSelRings(faces);
+      let faces = selectedFaces(), core = false; if (!faces.length) { faces = modernSelFaces(); core = faces.length > 0; }   // a country of today (Spotlight's second pass): its core rings
+      if (!faces.length) { if (selRings) selRings = null; return; }
+      wantSelRings(faces, core);
+      if (selRings && (selRings.key.charAt(0) === "c") !== core) return;
       if (!selRings || !selRings.faces.length || !selRings.faces.every((f) => faces.indexOf(f) >= 0)) return;   // the entity's face changed with the year: nothing until the new rings land
       const rot = view.rot, r = view.radius, cx = view.cx, cy = view.cy;
       ctx.save(); ctx.beginPath();
@@ -2654,7 +2702,7 @@
       if (!o.stack) { sel.stack = []; sel.index = 0; sel.at = null; }   // the "Also here" list is the tap's; a search, the keys or Back start afresh (2026-10-18)
       sel.id = row.id;
       const face = (row.kind === "country" || row.kind === "admin1") && time.present ? faceOfId(row.id) : null;
-      R.select(face);
+      R.select(face); modernSelFace = face == null ? -1 : face; refreshModernBase();
       time.selected = row.hist && row.ent != null ? row.ent : -1; if (time.hist) { restyleHist(); if (time.view) time.view.pfaces = presenceDraw(time.fade ? time.fade.fromP : null, time.fade ? Math.min(1, (performance.now() - time.fade.t0) / FADE_MS) : 1); }
       caption.textContent = "";
       announce(row.name + ", " + (KIND_LABEL[row.kind] || row.kind).toLowerCase() + (sel.stack.length > 1 ? "; " + sel.stack.length + " places here" : ""));
@@ -2678,7 +2726,7 @@
     function clearSelection() {
       const had = sel.id;
       sel.id = null; sel.stack = []; sel.index = 0; sel.at = null;
-      R.select(null); caption.textContent = ""; stackBtn.hidden = true;
+      R.select(null); caption.textContent = ""; stackBtn.hidden = true; if (modernSelFace >= 0) { modernSelFace = -1; refreshModernBase(); }
       if (time.selected >= 0) { time.selected = -1; if (time.hist) { restyleHist(); if (time.view) time.view.pfaces = presenceDraw(time.fade ? time.fade.fromP : null, time.fade ? Math.min(1, (performance.now() - time.fade.t0) / FADE_MS) : 1); } }
       if (had) announce("Nothing selected");
       closeCard();
@@ -3566,7 +3614,7 @@
       && (!view.relief.on || !reliefStarted || reliefFailed || (!!reliefIndex && R.reliefLoaded("0") && view.relief.tiles.every((k) => R.reliefLoaded(k)) && reliefTiles.pending.size === 0
         && view.relief.detail.every((k) => R.reliefDetailLoaded(k)) && detailTiles.pending.size === 0));
     const waterSettled = () => (!waterStarted || waterFailed || (!!waterHeader && R.waterLevelLoaded(2))) && landChangesSettled();
-    const controller = { embed: EMBED ? { plan: () => plan(), layout: () => layout(), setRes: (sc) => setRes(sc), el, setHook: (f) => { embedHook = f; }, startAdmin1: () => ensureAdmin1(), startPack: (name) => { ensurePack(name); }, packState: (name) => { const P = packs.get(name); return !P ? null : P.failed ? "failed" : P.ready ? "ready" : "loading"; }, packRings: (name, ids, y, level, cb) => packRings(name, ids, y, level, cb), admin1FacesOf: (id) => admin1FacesOf(id), setAdmin1Tints: (map) => setAdmin1Tints(map), setAdmin1Mask: (set) => setAdmin1Mask(set), admin1Settled: (level) => admin1Settled(level), admin1Failed: () => adm1.failed, admin1Ready: () => !!(adm1.ready && adm1.faceEntity), webgl: !STATIC2D, base: () => base, size: () => [cssW, cssH], rotation: () => { rotation(); return view.rot; }, startHistory: (kind) => ensureHistory(kind), historyKind: () => (histStarted ? histKind : null), historyFailed: () => !!time.failed /* the history file did not arrive (a refused fetch; the file copy of the site has no twin of the whole history): a window that cannot be drawn without it says so (atlas-windows.js `pastLayer`, 2026-11-19) */, warFrame: (id, short, share) => warFrame(id, short, share), warSides: (id, year) => warSidesOf(id, year), statesAt: (y) => statesAt(y), entityRings: (ids, y, level, cb) => entityRings(ids, y, level, cb), faceAnchors: (faces, cb, near) => faceAnchors(faces, cb, near), warColours: () => ({ victor: warRGB.victor.slice(), loser: warRGB.loser.slice() }), refreshPresence: () => refreshPresence(), setTints: (map) => { time.gameTints = map && map.size ? map : null; if (time.view && !time.fade && time.presEnts && time.presEnts.length) time.view.pfaces = presenceDraw(null, 1); if (time.hist) { uploadStyle(); invalidate(); } }, kindOfId: (id) => { const i = time.hist ? entityIndexOfId(id) : -1; const e = i >= 0 && time.ents[i]; return e ? e.kind : null; }, setFlat: (on) => { on = !!on; if (!!layers.flat !== on || flatBorderOn !== on) { layers.flat = on; flatBorderOn = on; histBorderStyle(); if (time.hist) { restyleHist(); invalidate(); } } }, setMask: (map) => { if (map) { if (!time.gameMask) time.gameStash = time.gameTints; time.gameTints = map; time.gameMask = true; } else if (time.gameMask) { time.gameTints = time.gameStash; time.gameStash = null; time.gameMask = false; } histBorderStyle(); restyleHist(); },
+    const controller = { embed: EMBED ? { plan: () => plan(), layout: () => layout(), setRes: (sc) => setRes(sc), el, setHook: (f) => { embedHook = f; }, startAdmin1: () => ensureAdmin1(), startPack: (name) => { ensurePack(name); }, packState: (name) => { const P = packs.get(name); return !P ? null : P.failed ? "failed" : P.ready ? "ready" : "loading"; }, packRings: (name, ids, y, level, cb) => packRings(name, ids, y, level, cb), admin1FacesOf: (id) => admin1FacesOf(id), setAdmin1Tints: (map) => setAdmin1Tints(map), setAdmin1Mask: (set) => setAdmin1Mask(set), admin1Settled: (level) => admin1Settled(level), admin1Failed: () => adm1.failed, admin1Ready: () => !!(adm1.ready && adm1.faceEntity), webgl: !STATIC2D, base: () => base, size: () => [cssW, cssH], rotation: () => { rotation(); return view.rot; }, startHistory: (kind) => ensureHistory(kind), historyKind: () => (histStarted ? histKind : null), historyFailed: () => !!time.failed /* the history file did not arrive (a refused fetch; the file copy of the site has no twin of the whole history): a window that cannot be drawn without it says so (atlas-windows.js `pastLayer`, 2026-11-19) */, warFrame: (id, short, share) => warFrame(id, short, share), warSides: (id, year) => warSidesOf(id, year), statesAt: (y) => statesAt(y), entityRings: (ids, y, level, cb) => entityRings(ids, y, level, cb), faceAnchors: (faces, cb, near) => faceAnchors(faces, cb, near), warColours: () => ({ victor: warRGB.victor.slice(), loser: warRGB.loser.slice() }), refreshPresence: () => refreshPresence(), setTints: (map) => { time.gameTints = map && map.size ? map : null; if (time.view && !time.fade && time.presEnts && time.presEnts.length) time.view.pfaces = presenceDraw(null, 1); if (time.hist) { uploadStyle(); invalidate(); } }, kindOfId: (id) => { const i = time.hist ? entityIndexOfId(id) : -1; const e = i >= 0 && time.ents[i]; return e ? e.kind : null; }, setSpot: (grey, present) => { grey = !!grey; present = !!present; if (time.spot.grey === grey && time.spot.present === present) return; time.spot = { grey, present }; refreshModernBase(); if (time.hist) restyleHist(); invalidate(); }, setFlat: (on) => { on = !!on; if (!!layers.flat !== on || flatBorderOn !== on) { layers.flat = on; flatBorderOn = on; histBorderStyle(); if (time.hist) { restyleHist(); invalidate(); } } }, setMask: (map) => { if (map) { if (!time.gameMask) time.gameStash = time.gameTints; time.gameTints = map; time.gameMask = true; } else if (time.gameMask) { time.gameTints = time.gameStash; time.gameStash = null; time.gameMask = false; } histBorderStyle(); restyleHist(); },
         lonLatAt: (x, y) => { const p = unproject(x, y); return p ? [p.lon, p.lat] : null; },
         /* the entity ids under a point in the year the controller is at — Find-it's ID-pass scoring: the states (a contested face's two claimants too) in a past year, the country or admin-1 unit in a present one */
         idsAt: (x, y) => {
@@ -3627,7 +3675,7 @@
       // one CSS row of the GL canvas as [r,g,b,a,…] per CSS pixel (one render, one readback — a scan by pixelAt would render once per pixel)
       pixelRow: (y) => { const g = R.gl; if (!g) return null; R.render(view); const d = Math.min(2, (window.devicePixelRatio || 1) * resScale); const w = g.drawingBufferWidth; const row = new Uint8Array(w * 4); g.readPixels(0, g.drawingBufferHeight - 1 - Math.round(y * d), w, 1, g.RGBA, g.UNSIGNED_BYTE, row); const n = Math.floor(w / d); const out = new Array(n * 4); for (let i = 0; i < n; i++) { const j = Math.round(i * d) * 4; out[i * 4] = row[j]; out[i * 4 + 1] = row[j + 1]; out[i * 4 + 2] = row[j + 2]; out[i * 4 + 3] = row[j + 3]; } return out; },
       pixelAt: (x, y) => { const g = R.gl; if (!g) return null; R.render(view); const d = Math.min(2, (window.devicePixelRatio || 1) * resScale); const px = new Uint8Array(4); g.readPixels(Math.round(x * d), g.drawingBufferHeight - 1 - Math.round(y * d), 1, 1, g.RGBA, g.UNSIGNED_BYTE, px); return [px[0], px[1], px[2], px[3]]; },
-      parseYear, fmtYear, railX, railYearAt, histColour: (id) => { const i = entityIndexOfId(id); return i < 0 ? null : entColour(i); }, histSlot: (id) => { const i = entityIndexOfId(id); return i < 0 ? -1 : slotOf(i); },
+      parseYear, fmtYear, railX, railYearAt, histColour: (id) => { const i = entityIndexOfId(id); return i < 0 ? null : entColour(i); }, spotlight: (on) => { spotOff = !on; if (time.hist) restyleHist(); refreshModernBase(); invalidate(); }, histSlot: (id) => { const i = entityIndexOfId(id); return i < 0 ? -1 : slotOf(i); },
       /* Phase 2b, for the suites: the colouring over every epoch, the label contrast per theme, the largest face on screen */
       /* 2026-10-18: the fills. `fillAudit` — every alive entity's fill in the year against the one neutral (the land colour); `contrastAudit` — the label ink against the
          neutral fill and against the darker land no state covers, in the theme the page is in (test-atlas-time.js runs it over every theme) */

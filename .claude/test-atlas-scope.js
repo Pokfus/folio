@@ -66,6 +66,11 @@ const srv = http.createServer((rq, rs) => {
   check("a studied mountain is the peak triangle on another card's window (Mount Olympus, gr-905)", g.names.some((n) => n.text === "Mount Olympus") && g.marks.some((m) => m.kind === "peak"), g.marks.map((m) => m.kind).join(","));
   const chip = await page.evaluate(() => { const c = document.querySelector(".card-loc .mc-new"); return { inHead: !!(c && c.parentElement.classList.contains("loc-head") && c.previousElementSibling && c.previousElementSibling.classList.contains("label")), inWindow: !!document.querySelector(".card-loc .map-card > .mc-new") }; });
   check("\"Discovered!\" stands after the Location heading, not inside the window over the switch", chip.inHead && !chip.inWindow, JSON.stringify(chip));
+  const day = await page.evaluate(() => {
+    const on = document.querySelector(".card-loc .mc-scope button.on"), probe = document.createElement("span"); probe.style.cssText = "background:var(--indigo-wash);color:var(--indigo)"; document.body.appendChild(probe);
+    const a = getComputedStyle(on), p = getComputedStyle(probe), r = { bg: a.backgroundColor, fg: a.color, wantBg: p.backgroundColor, wantFg: p.color }; probe.remove(); return r;
+  });
+  check("by day the chosen scope is the answer box's soft blue (indigo wash, indigo ink), not black", day.bg === day.wantBg && day.fg === day.wantFg, JSON.stringify(day));
   const night = await page.evaluate(() => {
     document.body.classList.add("night");
     const on = document.querySelector(".card-loc .mc-scope button.on"), probe = document.createElement("span"); probe.style.cssText = "background:var(--card);color:var(--indigo)"; document.body.appendChild(probe);

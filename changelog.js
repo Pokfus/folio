@@ -35,16 +35,26 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1567", released: "2026-12-04T17:21Z" };
+window.FOLIO_VERSION = { v: "1.1571", released: "2026-12-04T19:29Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-04",
-    t: "Five books join the Library; 400 new Korea and India cards",
+    t: "Five books join the Library; 500 new Korea and India cards",
     items: [
+      "<b>885 cards about a person</b> now ask about their whole career and greatest achievements, not one moment of it.",
+      "<b>100 Ancient Egypt cards are rewritten</b>, with new sources and dates, and backgrounds that say whose chronology they follow.",
+      "<b>763 Atlas window points</b> named after an event or a building now name the city they stand in.",
+      "Uncapitalised words from other languages are now <i>italicised</i> on <b>1,885 cards</b>.",
+      "<b>68 new glossary terms</b>, with links on 27 cards; Rome and Roman open Ancient Rome in Ancient Rome cards, and three everyday words link only in their own subjects.",
+      "Stalin, Gorbachev and Mao's Atlas windows show the borders of the state each led, and two cards gain a shaded map of their area.",
+      "About 30 cards get new pictures, dating rows, questions, quotations or an Overview, and 14 picture captions are now in English.",
+      "In Atlas windows, the chosen half of the Collection / All switch is now the answer box's soft blue instead of black.",
       "The legend above a card's Atlas window is tidier: its note now sits on its own line under the name instead of hanging beside it.",
       "Study progress now <b>syncs the moment a session ends</b>, and a device that synced late merges its study with your others instead of losing it.",
       "The Atlas has a new look: past states in five colours with dark borders, new map lettering, and a bold <b>poster</b> name for the state you select.",
+      "Card and glossary maps now shade their place in a strong colour with a dark outline, instead of a pale gold wash.",
+      "Every map window and the <b>Find it</b> and <b>How far?</b> games now use the same five colours and dark borders as the Atlas.",
       "Procopius's <b>History of the Wars</b> joins the Library: Justinian's wars with Persia, the Vandals and the Goths, in Dewing's Loeb translation with his notes.",
       "Anna Komnene's <b>Alexiad</b> joins the Library in Elizabeth Dawes's 1928 translation, checked word by word against a second transcription.",
       "<b>The Chronicles of Froissart</b> join the Library: Crécy, Poitiers, the Peasants' Revolt and Otterburn in Lord Berners's Tudor English, with Macaulay's notes.",
@@ -57,7 +67,7 @@ window.CHANGELOG = [
       "Dates on <b>133 United States cards</b> now cite their sources, and dates no source backs are removed.",
       "<b>512 battle and war cards</b> gain an Overview: each side's states, leaders, troops and losses, how it ended and what followed.",
       "On the <b>24 battle and war cards</b> with an Overview, the dating section no longer repeats the result the Overview states.",
-      "<b>400 new cards</b>: Korea from the Three Kingdoms to the founding of Goryeo, and India from Babur to Independence and the Constitution, with 347 new glossary terms.",
+      "<b>500 new cards</b>: Korea from the Three Kingdoms to the founding of Goryeo, and India from Babur through the republic since 1947 to Hindu traditions and Buddhism, with 433 new glossary terms.",
       "Dates on <b>180 India cards</b> now cite their sources, and dates no source backs are removed.",
       "Numbers above twenty are now written as numerals on <b>134 cards</b> across 17 collections and in 22 glossary terms.",
       "<b>Think it through</b> is removed from 100 Ancient Egypt cards; only the hand-curated World History sets remain.",
