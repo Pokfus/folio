@@ -4396,6 +4396,15 @@
     Orbital_eccentricity: { roots: ["astro"], tags: ["astronomy"] },
     "Jupiter_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     "Saturn_(planet)": { roots: ["astro"], tags: ["astronomy"] },
+    /* 2026-12-04, on request (pal-731: "the word 'moon' should never be gloss linked except in the Astronomy collection" — its "half-moon-shaped
+       wrist bone" linked the Moon). The planets' bare names are aliases here only, as Jupiter's and Saturn's are: in a Roman card
+       Mercury, Venus, Mars and Neptune are the gods, and Pluto in a Greek or Egyptian card is the god of the dead */
+    Moon: { roots: ["astro"], tags: ["astronomy"] },
+    "Mercury_(planet)": { roots: ["astro"], tags: ["astronomy"] },
+    "Venus_(planet)": { roots: ["astro"], tags: ["astronomy"] },
+    "Mars_(planet)": { roots: ["astro"], tags: ["astronomy"] },
+    "Neptune_(planet)": { roots: ["astro"], tags: ["astronomy"] },
+    Pluto: { roots: ["astro"], tags: ["astronomy"] },
     "Theme_(Byzantine_district)": { roots: [], text: /Byzantine (?:Empire|empire|emperors?|state|army|provinces?)|Byzantium|Eastern Roman Empire/, tags: ["byzantium", "byzantine", "byzantine empire"] },
     /* 2026-11-29: the Egyptian god's bare alias "Shu" took the Shu Wang Fu, a Ming prince's residence in Chengdu (gc-505),
        and the astronomer's black hole took Calcutta's "Black Hole" (gin-504); each now links by itself only where it belongs */
@@ -4432,6 +4441,10 @@
     /* the haenyeo's "tolerance of cold water" in ko-018 is not Drug_tolerance (2026-12-04, on request: "'tolerance' should not link to drug
        tolerance (except in the science collections)"); "drug tolerance" still links everywhere. "chem" is reserved, as for Sound */
     tolerance: { roots: ["bio", "psych", "paleo", "astro", "chem"], tags: ["biology", "psychology", "pharmacology", "medicine", "neuroscience", "addiction"] },
+    /* bare surnames (2026-12-04, on request, ps-061, phi-034): "Watson" is John B. Watson only in Psychology (us-530's Watson Brown,
+       in-510's Admiral Watson); "Locke" is John Locke only in Philosophy and Psychology (us-790's Alain Locke, wh-825's Richard Adams Locke) */
+    watson: { roots: ["psych"], tags: ["psychology", "behaviourism"] },
+    locke: { roots: ["phil", "psych"], tags: ["philosophy", "psychology"] },
   };
   function glossSurfaceOk(surface, rootId, hostKey) {
     const r = GLOSS_SURFACE_ONLY_IN[String(surface || "").toLowerCase()];

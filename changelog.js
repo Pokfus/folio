@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1574", released: "2026-12-04T20:49Z" };
+window.FOLIO_VERSION = { v: "1.1575", released: "2026-12-04T21:51Z" };
 
 window.CHANGELOG = [
   {
@@ -48,9 +48,9 @@ window.CHANGELOG = [
       "<b>100 Ancient Egypt cards are rewritten</b>, with new sources and dates, and backgrounds that say whose chronology they follow.",
       "<b>763 Atlas window points</b> named after an event or a building now name the city they stand in.",
       "Uncapitalised words from other languages are now <i>italicised</i> on <b>1,885 cards</b>.",
-      "<b>97 new glossary terms</b>, with links on 32 cards; Rome and Roman open Ancient Rome in Ancient Rome cards, and four everyday words link only in their own subjects.",
+      "<b>137 new glossary terms</b>, with links on 43 cards; Rome and Roman open Ancient Rome in Ancient Rome cards, and five everyday words and the planets link only in their own subjects.",
       "Stalin, Gorbachev and Mao's Atlas windows show the borders of the state each led, and two cards gain a shaded map of their area.",
-      "About 40 cards get new pictures, dating rows, questions, backgrounds, quotations or an Overview, and 14 picture captions are now in English.",
+      "About 45 cards get new pictures, dating rows, questions, backgrounds, quotations or an Overview, and 14 picture captions are now in English.",
       "Three Korea cards gain Atlas windows: Jeju shaded, Goryeo at its widest with its capital, and Baekje beside its neighbours in 370.",
       "The <b>Korea</b> and <b>Korean Peninsula</b> labels now appear only on their own cards' Atlas windows.",
       "In Atlas windows, the chosen half of the Collection / All switch is now the answer box's soft blue instead of black.",
