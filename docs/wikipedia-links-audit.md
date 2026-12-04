@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9240 | the title is the article |
-| `redirect-variant` | 498 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9314 | the title is the article |
+| `redirect-variant` | 501 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 108 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 860 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 877 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 201 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 152 | only a disambiguation page; no link could be chosen |
-| `none` | 1009 | nothing matched; no link |
+| `disambiguation` | 154 | only a disambiguation page; no link could be chosen |
+| `none` | 1013 | nothing matched; no link |
 
-**10724 of 12091 cards get a link.** The three "no link" rows are the honest state: a card whose
+**10817 of 12191 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (860)
+## Redirected to a differently named article — check each (877)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -393,6 +393,23 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-485` **Baji Rao I** → [Bajirao I](https://en.wikipedia.org/wiki/Bajirao_I) (from `Baji Rao I`)
 - `in-486` **Maratha Confederacy** → [Maratha Empire](https://en.wikipedia.org/wiki/Maratha_Empire) (from `Maratha Confederacy`)
 - `in-497` **Jai Singh II** → [Sawai Jai Singh](https://en.wikipedia.org/wiki/Sawai_Jai_Singh) (from `Jai Singh II`)
+- `in-504` **Presidency towns** → [Presidencies and provinces of British India](https://en.wikipedia.org/wiki/Presidencies_and_provinces_of_British_India) (from `Presidency towns`)
+- `in-505` **Child's War** → [Anglo-Mughal war (1686–1690)](https://en.wikipedia.org/wiki/Anglo-Mughal_war_(1686%E2%80%931690)) (from `Child's War`)
+- `in-511` **Siraj ud-Daulah** → [Siraj-ud-Daulah](https://en.wikipedia.org/wiki/Siraj-ud-Daulah) (from `Siraj ud-Daulah`)
+- `in-516` **Regulating Act of 1773** → [Regulating Act 1773](https://en.wikipedia.org/wiki/Regulating_Act_1773) (from `Regulating Act of 1773`)
+- `in-522` **Ryotwari system** → [Ryotwari](https://en.wikipedia.org/wiki/Ryotwari) (from `Ryotwari system`)
+- `in-533` **District collector** → [District magistrate](https://en.wikipedia.org/wiki/District_magistrate) (from `District collector`)
+- `in-535` **Charter Act of 1813** → [Charter Act 1813](https://en.wikipedia.org/wiki/Charter_Act_1813) (from `Charter Act of 1813`)
+- `in-536` **Charter Act of 1833** → [Government of India Act 1833](https://en.wikipedia.org/wiki/Government_of_India_Act_1833) (from `Charter Act of 1833`)
+- `in-537` **Jardine Matheson** → [Jardines (company)](https://en.wikipedia.org/wiki/Jardines_(company)) (from `Jardine Matheson`)
+- `in-539` **Company Raj** → [Company rule in India](https://en.wikipedia.org/wiki/Company_rule_in_India) (from `Company Raj`)
+- `in-547` **Rani of Jhansi** → [Lakshmibai, Rani of Jhansi](https://en.wikipedia.org/wiki/Lakshmibai,_Rani_of_Jhansi) (from `Rani of Jhansi`)
+- `in-548` **Tantia Tope** → [Tatya Tope](https://en.wikipedia.org/wiki/Tatya_Tope) (from `Tantia Tope`)
+- `in-553` **Viceroy of India** → [Governor-General of India](https://en.wikipedia.org/wiki/Governor-General_of_India) (from `Viceroy of India`)
+- `in-559` **Indian Post Office** → [India Post](https://en.wikipedia.org/wiki/India_Post) (from `Indian Post Office`)
+- `in-566` **Lord Curzon** → [George Curzon, 1st Marquess Curzon of Kedleston](https://en.wikipedia.org/wiki/George_Curzon,_1st_Marquess_Curzon_of_Kedleston) (from `Lord Curzon`)
+- `in-588` **Tata Iron and Steel Company** → [Tata Steel](https://en.wikipedia.org/wiki/Tata_Steel) (from `Tata Iron and Steel Company`)
+- `in-590` **First cholera pandemic** → [1817–1824 cholera pandemic](https://en.wikipedia.org/wiki/1817%E2%80%931824_cholera_pandemic) (from `First cholera pandemic`)
 - `jp-009` **pit dwelling** → [Pit-house](https://en.wikipedia.org/wiki/Pit-house) (from `Pit dwelling`)
 - `jp-014` **azuki bean** → [Adzuki bean](https://en.wikipedia.org/wiki/Adzuki_bean) (from `Azuki bean`)
 - `jp-020` **Late Jōmon** → [Jōmon period](https://en.wikipedia.org/wiki/J%C5%8Dmon_period) (from `Late Jōmon`)
@@ -1033,7 +1050,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (152)
+## Disambiguation pages that could not be settled (154)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1119,6 +1136,8 @@ Pick the right article by hand, or leave the card without a link.
 - `in-287` **Nagaram** — `Nagaram` is a disambiguation page; its links: `Nagaram, Bapatla district`, `Nagaram, Medchal–Malkajgiri district`, `Nagaram, Suryapet district`, `Nagaram, Mamidikuduru mandal`, `Nagaram (2007 film)`, `Nagaram (2008 film)`
 - `in-386` **Zain-ul-Abidin** — `Zayn al-Abidin` is a disambiguation page
 - `in-457` **Mughal war of succession** — `Mughal war of succession` is a disambiguation page; its links: `Mughal war of succession (1658–1659)`, `Mughal war of succession (1707–1709)`, `Mughal war of succession (1712–1720)`
+- `in-506` **French East India Company** — `Compagnie des Indes` is a disambiguation page
+- `in-530` **Anglo-Sikh Wars** — `Anglo-Sikh war` is a disambiguation page; its links: `First Anglo-Sikh War`, `Second Anglo-Sikh War`
 - `jp-072` **Tenji** — `Tenji` is a disambiguation page; its links: `Emperor Tenji`
 - `jp-093` **kokubunji** — `Kokubunji` is a disambiguation page; its links: `Kokubunji, Tokyo`, `Kokubunji, Kagawa`, `Kokubunji, Tochigi`, `87271 Kokubunji`, `Seibu Kokubunji Line`, `Kokubunji Station`
 - `jp-100` **Jinmu** — `Jinmu` is a disambiguation page; its links: `Jinmu Cape`
@@ -1406,7 +1425,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1009)
+## No article found (1013)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1988,6 +2007,10 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `in-474` **Death of Aurangzeb** — search suggests `Aurangzeb`, `Deccan wars`, `Execution of Sambhaji`, `Bahadur Shah I`, `Guru Tegh Bahadur`
 - `in-476` **Later Mughals** — search suggests `Mughal Empire`, `Mughal–Portuguese conflicts`, `Nader Shah's invasion of India`, `Mughal dynasty`, `List of battles involving the Mughal Empire`
 - `in-480` **Nader Shah's sack of Delhi** — search suggests `Nader Shah's invasion of India`, `Ahmad Shah Durrani`, `Muhammad Shah`, `Campaigns of Nader Shah`, `Nader Shah's Central Asian campaign`
+- `in-514` **Dual government** — search suggests `Government of India`, `Government of India Act 1919`, `Pitt's India Act`, `Overseas Citizenship of India`, `Tibetan dual system of government`
+- `in-573` **Indian Army in the First World War** — search suggests `Indian Army during World War I`, `Indian Army during World War II`, `India in World War II`, `Indian War of Independence`, `Indian Army`
+- `in-574` **Indian Army in the Second World War** — search suggests `India in World War II`, `Indian Army during World War I`, `Indian Army during World War II`, `British Indian Army`, `Indian Army`
+- `in-577` **Drain of wealth** — search suggests `Drain of Wealth Theory`, `Dadabhai Naoroji`, `India`, `Wealth tax`, `Reverse brain drain`
 - `jp-004` **dual structure model** — search suggests `Tesla Cybertruck`, `Phoenix Wright: Ace Attorney – Dual Destinies`, `PlayStation 2 models`, `Toyota Corolla (E140)`, `Large language model`
 - `jp-007` **Odai Yamamoto I** — search suggests `Ōdai Yamamoto I Site`, `List of Japanese actors`, `Japanese Paleolithic`, `Jōmon pottery`, `Index of Japan-related articles (Y–Z)`
 - `jp-008` **Incipient Jōmon** — search suggests `Jōmon pottery`, `Jōmon period`, `Jōmon people`, `Japanese lacquerware`, `Japanese Paleolithic`
