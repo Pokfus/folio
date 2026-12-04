@@ -167,7 +167,7 @@ async function goldShare(page, key) {
     check("drawn at 561, the year of its greatest extent, the one highlight pol:byzantium, exact, other states neutral", s.probe && s.probe.year === 561 && s.probe.hl.length === 1 && s.probe.hl[0].ids.join() === "pol:byzantium" && s.probe.hl[0].exact === true && s.probe.layers.neutral === true, JSON.stringify(s.probe && { y: s.probe.year, hl: s.probe.hl.map((h) => h.ids), n: s.probe.layers.neutral }));
     await sleep(800);
     const g = await goldShare(page, "Byzantine_Empire");
-    check("the selection gold is on the pixels (the empire's faces are shaded)", g > 0.01, (g * 100).toFixed(1) + " % of the canvas");
+    check("the selection colour is on the pixels (the empire's faces are shaded; Spotlight's Poster name stands over part of them, 2026-12-04)", g > 0.004, (g * 100).toFixed(1) + " % of the canvas");
     check("its name is drawn, and only its name", s.boxes && s.boxes.names.length === 1 && s.boxes.names[0].text === "Byzantine Empire" && s.boxes.marks.length === 0, JSON.stringify(s.boxes && s.boxes.names.map((n) => n.text)));
     const pr = await progress(page);
     check("no placesSeen", pr.placesSeen.length === 0, JSON.stringify(pr.placesSeen));

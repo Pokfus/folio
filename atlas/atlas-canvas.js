@@ -86,6 +86,7 @@
       for (let lat = -75; lat <= 75; lat += 15) { let first = true; for (let lon = -180; lon <= 180; lon += 2) first = !put(lon, lat, first); }
       ctx.stroke(); stats.draws++;
     }
+    let faceBase = null, baseAlpha = 0.78;   // Spotlight (2026-12-04, third pass): today's countries in their slot colours, as the WebGL2 renderer's setFaceBase
     let personal = null, personalKeep = new Set();   // { keep, arcMask } (setPersonalPresent), as the WebGL2 renderer's
     const drawnArc = (view, k, a) => !(personal && view.landDim > 0) || personal.arcMask[a] === 1;
     function render(view) {
@@ -106,6 +107,11 @@
         ctx.fillStyle = pers ? css(palette.land.map((v) => v * view.landDim)) : css(palette.land);
         stats.trianglesDrawn += fillTriangles(D.facePos, D.faceIdx, rot, cx, cy, r, null);
         if (pers && personalKeep.size) { ctx.fillStyle = css(palette.land); fillTriangles(D.facePos, D.faceIdx, rot, cx, cy, r, personalKeep); }
+        if (faceBase) {   // one path per slot colour, blended over the land at the slot alpha
+          const by = new Map(), ld = palette.land;
+          for (const [f, c] of faceBase) { if (tints && tints.has(f)) continue; const k = css([0, 1, 2].map((j) => ld[j] + (c[j] - ld[j]) * baseAlpha)); let g = by.get(k); if (!g) by.set(k, g = new Set()); g.add(f); }
+          for (const [k, set] of by) { ctx.fillStyle = k; fillTriangles(D.facePos, D.faceIdx, rot, cx, cy, r, set); }
+        }
         if (selected >= 0) { ctx.fillStyle = css(palette.selected); fillTriangles(D.facePos, D.faceIdx, rot, cx, cy, r, selected); }
         if (tints && tints.size) {   // the faces a window highlights: one path per colour (the colour is already blended over the land, as the WebGL2 path's texel is)
           const by = new Map(); for (const [f, c] of tints) { const k = css(c); let g = by.get(k); if (!g) by.set(k, g = new Set()); g.add(f); }
@@ -184,6 +190,8 @@
       select(face) { selected = face == null ? -1 : face; },
       setPersonalPresent(p) { personal = p; personalKeep = new Set(); if (p) for (let i = 0; i < p.keep.length; i++) if (p.keep[i]) personalKeep.add(i); },
       highlight(map) { tints = map && map.size ? map : null; },
+      faceBaseNow() { return [faceBase, baseAlpha]; },
+      setFaceBase(map, alpha) { faceBase = map && map.size ? map : null; if (alpha != null) baseAlpha = alpha; },
       resize(cssW, cssH, ratio) { dpr = Math.min(2, ratio || 1); W = Math.max(1, Math.round(cssW * dpr)); H = Math.max(1, Math.round(cssH * dpr)); if (canvas.width !== W || canvas.height !== H) { canvas.width = W; canvas.height = H; snapshot = null; } },
       render,
       // the last frame moved by (dx, dy) CSS px: what a drag shows until the pointer lifts

@@ -204,6 +204,7 @@
      setTints re-uploads the history's style and calls invalidate(), which in a hub fires the onChange hook — and every window not yet settled redraws, whose draw set the same tints again:
      a past-year window redrew back to back (a full draw and a mask pass every frame) for the whole of its wait, starving the worker's messages it was waiting for, and for ever if it never
      settled. The same tints are now set once; a new history, year or war sets them again. */
+  const lay0 = (spec) => spec.layers || {};
   function setTintsOnce(h, tm) {
     let key = h.E.historyOK() + "|" + h.year + "|" + h.war + "|";
     if (tm) for (const [id, c] of tm) key += id + ":" + c.join(",") + ";"; else key += "-";
@@ -239,6 +240,9 @@
     }
     if (wantAdm1) h.startAdmin1();
     if (!h.canvas2d && E.setAdmin1Tints) E.setAdmin1Tints(a1Tints);
+    /* SPOTLIGHT IN EVERY WINDOW (2026-12-04, third pass): a card or glossary window greys every state and country it does not shade (as the page greys round a selection), so
+       its place, its sides and its red marks stand out; a game's board (`spec.game`: Find it, How far?) keeps the five slot colours, greyed only round a pick (never in an area round, `flat`). `present`: no past year drawn, so today's countries take their slots */
+    if (E.setSpot) E.setSpot(spec.game ? !lay0(spec).flat && (spec.highlights || []).some((hl) => (hl.ids || []).length) : true, spec.year == null);
     R.highlight(fills);
     R.render(v);
     const dpr = o.dpr || Math.min(2, window.devicePixelRatio || 1), W = ctx.canvas.width, H = ctx.canvas.height;
@@ -264,6 +268,11 @@
     const pal = ctl.palette(), black = [0, 0, 0], white = [1, 1, 1];
     R.setPalette(Object.assign({}, pal, { ocean: black, land: black, coast: black, border: black, admin1: black, river: black, lake: black, lakeShore: black, rim: black, halo: black, grat: black, selected: white }));
     v.borders = false; v.admin1 = false; v.rivers = false; v.lakes = false; v.graticule = false; if (v.relief) v.relief.on = false;   // 2026-10-18: with relief in the window the hillshade lit the black land and the mask read the mountains as the shape — the mask pass draws no relief
+    /* Spotlight (2026-12-04, third pass): the slot colours must not reach the mask — today's countries' base fill is lifted for the pass, and a modern group over a loaded history
+       blackens the history's states as a past-year group does (an empty mask), else the whole land read as the shape and the outline traced the coast */
+    const base = R.faceBaseNow ? R.faceBaseNow() : null, maskAll = !g.hist && !g.adm1 && E.historyOK && E.historyOK();
+    if (base && base[0]) R.setFaceBase(null);
+    if (maskAll) E.setMask(new Map());
     if (g.hist) { const tm = new Map(); for (const id of g.ids) tm.set(id, [1, 1, 1, 1]); E.setMask(tm); R.highlight(null); }   // a past year: the group's states white at full alpha, every other state black (atlas.js setMask)
     else if (g.adm1) { R.highlight(null); E.setAdmin1Mask(new Set(g.adm1)); }   // an admin1.bin face: white through the slot's style table, every other face of the file bare (the land black under it)
     else { const m = new Map(); for (const f of g.faces) m.set(f, white); R.highlight(m); if (E.setAdmin1Mask) E.setAdmin1Mask(new Set()); }
@@ -272,7 +281,7 @@
     if (gl) { w = gl.drawingBufferWidth; hh = gl.drawingBufferHeight; px = new Uint8Array(w * hh * 4); gl.readPixels(0, 0, w, hh, gl.RGBA, gl.UNSIGNED_BYTE, px); }
     else { w = h.glCanvas.width; hh = h.glCanvas.height; px = h.glCanvas.getContext("2d").getImageData(0, 0, w, hh).data; }
     // restore the hub's state for the next window
-    R.setPalette(pal); Object.assign(v, keep); if (v.relief) v.relief.on = keepRelief; if (g.hist) E.setMask(null); if (E.setAdmin1Mask) E.setAdmin1Mask(null);
+    R.setPalette(pal); Object.assign(v, keep); if (v.relief) v.relief.on = keepRelief; if (g.hist || maskAll) E.setMask(null); if (E.setAdmin1Mask) E.setAdmin1Mask(null); if (base && base[0]) R.setFaceBase(base[0], base[1]);
     // mask[y][x] = 1 where the pixel is white
     const mask = new Uint8Array(w * hh);
     for (let y = 0; y < hh; y++) { const src = (gl ? hh - 1 - y : y) * w * 4, dst = y * w; for (let x = 0; x < w; x++) mask[dst + x] = px[src + 4 * x] > 127 && px[src + 4 * x + 3] > 127 ? 1 : 0; }
@@ -287,7 +296,7 @@
     const outer = dilate(mask, r, false), inner = dilate(mask, r, true);   // outer: within r of the shape; inner: within r of the outside
     const band = document.createElement("canvas"); band.width = w; band.height = hh;
     const bctx = band.getContext("2d"), img = bctx.createImageData(w, hh);
-    const col = cssRGBA(g.hl.line || "rgba(0,0,0,0)"); let any = false;
+    const col = cssRGBA(themedLine(h, g.hl.line) || "rgba(0,0,0,0)"); let any = false;
     for (let i = 0; i < w * hh; i++) if (outer[i] && inner[i]) { img.data[4 * i] = col[0]; img.data[4 * i + 1] = col[1]; img.data[4 * i + 2] = col[2]; img.data[4 * i + 3] = Math.round(255 * col[3]); any = true; }
     if (!any) return;
     bctx.putImageData(img, 0, 0);
@@ -315,10 +324,16 @@
     }
     return { pts: out, n: k };
   }
+  /* Spotlight's outline is dark (#1b1712, TINT_SEL.line); on a dark theme's land it is white instead, as the Atlas page's selection is */
+  function themedLine(h, css) {
+    if (!css || !/^rgba\(27,\s*23,\s*18/.test(css)) return css;
+    const land = h && h.ctl && h.ctl.palette ? h.ctl.palette().land : null, dark = land && (0.299 * land[0] + 0.587 * land[1] + 0.114 * land[2]) < 0.5;
+    return dark ? "rgba(255,255,255,1)" : css;
+  }
   function drawRim(h, g, ctx, spec, dpr, rims, rot) {
     const rim = rims.get(rimKey(g)); if (!rim || !rim.n) return;
     const v = h.ctl.view, sx = ctx.canvas.width / spec.w, sy = ctx.canvas.height / spec.h, px = Math.max(1.5, (g.hl.lineWidth || 2.6) * dpr / (window.devicePixelRatio || 1)), qx = px * sx, qy = px * sy, P = rim.pts;
-    const col = cssRGBA(g.hl.line);
+    const col = cssRGBA(themedLine(h, g.hl.line));
     ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = "rgba(" + col[0] + "," + col[1] + "," + col[2] + "," + col[3] + ")"; ctx.beginPath();
     for (let i = 0; i < rim.n; i++) {
       const X = P[3 * i], Y = P[3 * i + 1], Z = P[3 * i + 2];
