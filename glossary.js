@@ -14319,7 +14319,19 @@ window.GLOSSARY = {
 "Ichthyornis": "",
 "Richard_Owen": "",
 "Tyrannosauridae": "",
-"Vertebrate": ""
+"Vertebrate": "",
+"Anacanthotermes": "",
+"Anomer": "",
+"Flagellate": "",
+"Glycosidic_bond": "",
+"Metagenomics": "",
+"Microfibril": "",
+"Nanometre": "",
+"Nuclear_magnetic_resonance": "",
+"Symbiosis": "",
+"Teleostei": "",
+"Termite": "",
+"X-ray": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -30957,7 +30969,18 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ichthyornis": ["ichthyornithine","ichthyornithines"],
 "Richard_Owen": ["Sir Richard Owen"],
 "Tyrannosauridae": ["tyrannosaurid","tyrannosaurids"],
-"Vertebrate": ["vertebrates"]
+"Vertebrate": ["vertebrates"],
+"Anomer": ["α configuration","β configuration","alpha configuration","beta configuration"],
+"Flagellate": ["flagellated protist","flagellates"],
+"Glycosidic_bond": ["glycosidic bonds","glycosidic linkage"],
+"Metagenomics": ["metagenomic"],
+"Microfibril": ["cellulose microfibril"],
+"Nanometre": ["nanometer"],
+"Nuclear_magnetic_resonance": ["NMR","NMR spectroscopy","solid-state NMR"],
+"Symbiosis": ["symbiont","symbiotic"],
+"Teleostei": ["teleost","teleosts"],
+"Termite": ["termites"],
+"X-ray": ["X-rays"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -45581,7 +45604,19 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ichthyornis": ["animal","birds","palaeontology","cretaceous","evolution"],
 "Richard_Owen": ["person","science","palaeontology","dinosaurs","england"],
 "Tyrannosauridae": ["dinosaurs","theropod","cretaceous","palaeontology","animal"],
-"Vertebrate": ["animal","zoology","biology","evolution","taxonomy"]
+"Vertebrate": ["animal","zoology","biology","evolution","taxonomy"],
+"Anacanthotermes": ["animal","insects","science","biology"],
+"Anomer": ["concept","science","chemistry","biology"],
+"Flagellate": ["microbiology","science","biology"],
+"Glycosidic_bond": ["concept","science","chemistry","biology"],
+"Metagenomics": ["microbiology","science","biology","technique"],
+"Microfibril": ["concept","science","biology","chemistry"],
+"Nanometre": ["units","science","physics"],
+"Nuclear_magnetic_resonance": ["concept","science","physics","chemistry","technique"],
+"Symbiosis": ["concept","science","biology"],
+"Teleostei": ["animal","science","fish","biology"],
+"Termite": ["animal","insects","science","biology"],
+"X-ray": ["concept","science","physics","technique"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
