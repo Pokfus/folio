@@ -2837,7 +2837,7 @@
     const headers = Object.assign({ apikey: SUPA_KEY, "Content-Type": "application/json" }, opts.headers || {});
     if (opts.auth !== false && SUPA && SUPA.access_token) headers.Authorization = "Bearer " + SUPA.access_token;
     let res;
-    try { res = await fetch(SUPA_URL + path, { method: opts.method || "GET", headers, body: opts.body !== undefined ? JSON.stringify(opts.body) : undefined }); }
+    try { res = await fetch(SUPA_URL + path, { method: opts.method || "GET", headers, body: opts.body !== undefined ? JSON.stringify(opts.body) : undefined, keepalive: !!opts.keepalive }); }
     catch (e) { return { ok: false, status: 0, data: null }; }   // offline / network error
     if (res.status === 401 && opts.auth !== false && SUPA && SUPA.refresh_token && !opts._retried) {
       if (await supaRefresh()) return supaFetch(path, Object.assign({}, opts, { _retried: true }));   // expired token → refresh once, retry
@@ -3088,27 +3088,152 @@
     }
     return r.data[0];
   }
-  async function supaPush() {
+  /* ---------- PROGRESS IS NEVER OVERWRITTEN BY AN OLDER COPY (Dec 2026, on a bug report: "I studied cards on
+     my tablet, opened the app on my phone and the decks were unstudied … re-opened the tablet, refreshed, and
+     my study progress had been removed there also") ----------
+     Two faults, one after the other. (1) The push waited for SIX QUIET SECONDS after the last save, and a
+     reader answers a card every few seconds: the whole session was pushed only once they stopped — and a
+     tablet put down at "Session complete" is a page frozen before its timer ever fires, so nothing reached the
+     server. (2) The phone then wrote its own (older) blob, which bumped `updated_at`; the tablet's next boot
+     read "another device wrote" and ADOPTED the server copy over its own unsent study. Server-wins on a
+     changed timestamp cannot tell "the other device moved on" from "the other device was simply behind".
+     So now:
+     · `S._supaBase` — device-local like `_supaTs` — is a hash per field of the blob this device last agreed
+       with the server. A field whose local hash differs from it is UNSENT WORK, and a field whose server hash
+       differs is the other device's work; only a field changed on BOTH sides needs a rule (`supaMergeField`:
+       cards by their newest review, counts by the larger, maps unioned), so a reconcile never discards a
+       review either device made.
+     · Every push is CONDITIONAL on the server still holding the copy this device last saw
+       (`updated_at=eq.<_supaTs>`); when another device wrote in between, the PATCH matches no row, and the
+       push pulls, merges and pushes the merge — a stale device can no longer write over a newer one.
+     · The push is prompt: 2.5 s after a save, never more than 15 s behind a reader who keeps answering,
+       IMMEDIATELY at "Session complete" (`supaFlush`), and when the page is hidden or closed (keepalive).
+     · A device brought back to the front after 20 s pulls again (`supaReconcile`), so the phone picked up
+       after the tablet shows the tablet's session without a reload.
+     `test-account-switch.js` section 6b guards it. */
+  const SUPA_FIELDS = PROGRESS_FIELDS.concat("studySettings");
+  function supaHash(v) {   // FNV-1a over the order-insensitive JSON: a field's identity, cheap to store
+    const s = stableJson(v === undefined ? null : v);
+    let h = 0x811c9dc5;
+    for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+    return (h >>> 0).toString(36) + "." + s.length;
+  }
+  function supaHashes(blob) { const o = {}; SUPA_FIELDS.forEach((k) => { o[k] = supaHash(blob && blob[k]); }); return o; }
+  function supaSetBase(blob, ts) { S._supaTs = ts; S._supaBase = supaHashes(blob); }
+  function supaPersist() { try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); } catch (e) {} }   // save() would re-queue a push
+  const isPlainObj = (x) => !!x && typeof x === "object" && !Array.isArray(x);
+  /* One field changed on BOTH devices since they last agreed. `preferLocal` says whose copy wins where the
+     two cannot be combined: this device's when it knows it has unsent work, the server's when there is no
+     record of the last sync (a device that synced before `_supaBase` existed), as the reconcile always did. */
+  function supaMergeField(k, l, s, preferLocal) {
+    if (l === undefined) return s;
+    if (s === undefined) return l;
+    if (k === "cards" && isPlainObj(l) && isPlainObj(s)) {   // per card: the record reviewed most recently
+      const out = Object.assign({}, s);
+      Object.keys(l).forEach((id) => {
+        const a = l[id], b = s[id];
+        if (!b) { out[id] = a; return; }
+        const ta = (a && a.last) || 0, tb = (b && b.last) || 0;
+        out[id] = ta > tb ? a : tb > ta ? b : (((a && a.reps) || 0) >= ((b && b.reps) || 0) ? a : b);
+      });
+      return out;
+    }
+    if (typeof l === "number" && typeof s === "number") return Math.max(l, s);
+    if (isPlainObj(l) && isPlainObj(s)) {
+      // a day record ({ d|date|last: "YYYY-MM-DD", n, ms, count… }): the later day; on the same day the larger counts
+      const dk = ["d", "date", "last"].find((x) => typeof l[x] === "string" && typeof s[x] === "string");
+      if (dk) {
+        if (l[dk] !== s[dk]) return l[dk] > s[dk] ? l : s;
+        const out = Object.assign({}, preferLocal ? s : l, preferLocal ? l : s);
+        Object.keys(out).forEach((x) => { if (typeof l[x] === "number" && typeof s[x] === "number") out[x] = Math.max(l[x], s[x]); });
+        return out;
+      }
+      return preferLocal ? Object.assign({}, s, l) : Object.assign({}, l, s);   // a map: both devices' keys
+    }
+    return preferLocal ? l : s;
+  }
+  function supaMerge(local, server, base, keepLocal) {
+    const out = {};
+    SUPA_FIELDS.forEach((k) => {
+      const l = local[k], s = server[k];
+      if (!(k in server)) { out[k] = l; return; }   // an older row without the field: ours stands
+      const lh = supaHash(l), sh = supaHash(s), b = base && base[k];
+      if (lh === sh) out[k] = s;
+      else if (keepLocal && keepLocal[k]) out[k] = l;   // written while the pull was in flight: the newest write
+      else if (b && lh === b) out[k] = s;               // only the other device moved
+      else if (b && sh === b) out[k] = l;               // only this device moved
+      else out[k] = supaMergeField(k, l, s, !!b);       // both moved, or no record of the last sync
+    });
+    return out;
+  }
+  /* Install a merged blob and record the server's copy as the new baseline. Returns whether anything a
+     reader sees changed. Persists without queueing; the caller pushes when the merge is not the server's. */
+  function supaAdoptMerged(merged, row) {
+    const local = progressBlob(), changed = stableJson(merged) !== stableJson(local);
+    if (changed) applyProgress(merged, true);   // the same account on the same device: its review log is not in the row and must not go
+    supaSetBase(row.data || {}, row.updated_at);
+    _supaLastSent = stableJson(row.data || {});
+    if (SUPA_PROFILE && SUPA_PROFILE.name) S.user.name = SUPA_PROFILE.name;
+    supaPersist();
+    return changed;
+  }
+  function supaRepaint() { if (current && ["home", "decks", "account"].includes(current.name)) render(); }
+  // push and reconcile run one at a time: two in flight would each read a baseline the other is about to move
+  let _supaChain = Promise.resolve();
+  function supaSerial(fn) { const p = _supaChain.then(fn, fn); _supaChain = p.catch(() => {}); return p; }
+  function supaPush(opts) { return supaSerial(() => supaPushNow(opts || {}, 0)); }
+  async function supaPushNow(opts, depth) {
     if (!supaLoggedIn()) return false;
     const p = progressBlob(), sent = stableJson(p);   // …the blob, never the review log — see progressBlob
-    const r = await supaFetch("/rest/v1/progress?user_id=eq." + SUPA.user.id + "&select=updated_at", { method: "PATCH", body: { data: p }, headers: { Prefer: "return=representation" } });
-    if (r.ok && Array.isArray(r.data) && r.data.length) {
+    const cond = S._supaTs ? "&updated_at=eq." + encodeURIComponent(S._supaTs) : "";
+    const body = { data: p };
+    const keepalive = !!opts.keepalive && JSON.stringify(body).length < 60000;   // a keepalive body is capped at 64 KB
+    const r = await supaFetch("/rest/v1/progress?user_id=eq." + SUPA.user.id + cond + "&select=updated_at", { method: "PATCH", body, keepalive, headers: { Prefer: "return=representation" } });
+    if (!r.ok || !Array.isArray(r.data)) return false;
+    if (r.data.length) {
       _supaLastSent = sent;
-      S._supaTs = r.data[0].updated_at;   // device-local sync baseline (not in PROGRESS_FIELDS, so it never syncs itself)
-      try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); } catch (e) {}   // write directly — save() would re-queue a push
+      supaSetBase(p, r.data[0].updated_at);   // device-local sync baseline (not in PROGRESS_FIELDS, so it never syncs itself)
+      supaPersist();
       return true;
     }
-    return false;
+    if (!cond || depth >= 2) return false;
+    /* No row matched: another device wrote since this one last synced. Take its write in, field by field,
+       and push the merge — never this device's blob over it. */
+    const row = await supaPull();
+    if (!row || !supaLoggedIn()) return false;
+    const changed = supaAdoptMerged(supaMerge(progressBlob(), row.data || {}, S._supaBase || null), row);
+    if (changed) supaRepaint();
+    if (stableJson(progressBlob()) === _supaLastSent) return true;   // the merge IS the server's copy
+    return supaPushNow(opts, depth + 1);
   }
-  function supaQueuePush() {   // called from save(); waits for a quiet moment, skips when nothing changed
+  let _supaQueuedAt = 0;
+  function supaQueuePush() {   // called from save(); a short quiet moment, but never more than 15 s behind
     if (!supaLoggedIn()) return;
     clearTimeout(_supaPushTimer);
+    if (!_supaQueuedAt) _supaQueuedAt = Date.now();
+    const wait = Math.max(0, Math.min(2500, _supaQueuedAt + 15000 - Date.now()));
     _supaPushTimer = setTimeout(() => {
-      _supaPushTimer = null;
+      _supaPushTimer = null; _supaQueuedAt = 0;
       if (stableJson(progressBlob()) !== _supaLastSent) supaPush();
-    }, 6000);
+    }, wait);
+  }
+  // push now: a session just finished, or the page is going away. Resolves when the push has landed (or failed).
+  function supaFlush(opts) {
+    if (!supaLoggedIn()) return Promise.resolve(false);
+    clearTimeout(_supaPushTimer); _supaPushTimer = null; _supaQueuedAt = 0;
+    if (stableJson(progressBlob()) === _supaLastSent) return Promise.resolve(true);
+    return supaPush(opts);
   }
   window.addEventListener("online", () => supaQueuePush());   // flush anything written while offline
+  let _supaHiddenAt = 0;
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) { _supaHiddenAt = Date.now(); supaFlush({ keepalive: true }); return; }
+    // back in front after a while: another device may have studied meanwhile. Not mid-session — the
+    // session's own pushes merge anything new, and a card swapped under the reader's hand helps nobody.
+    if (_supaHiddenAt && Date.now() - _supaHiddenAt > 20000 && supaLoggedIn() && !(current && current.name === "study")) supaReconcile();
+    _supaHiddenAt = 0;
+  });
+  window.addEventListener("pagehide", () => { supaFlush({ keepalive: true }); });
   /* ---------- THE REVIEW LOG'S OWN TABLE (Aug 2026, on request) ----------
      `S.revlog` is a rolling WINDOW so that Card info, the answer-buttons chart and a signed-out reader all
      work offline and instantly; `public.review_log` is the whole of it, for ever. The split exists because
@@ -3246,7 +3371,12 @@
     // new account silently adopts — and then permanently owns, since we push it up — a stranger's history.
     const claimedByOther = !!(S._supaOwner && S._supaOwner !== SUPA.user.id);
     // the account's saved progress wins on sign-in — and the device's review log stays if it is this account's own
-    if (serverHas) { applyProgress(serverP, S._supaOwner === SUPA.user.id); S._supaTs = row.updated_at; }
+    if (serverHas && S._supaOwner === SUPA.user.id) {
+      // this account's own progress is already here, perhaps with study the server never received (a session
+      // that expired offline): merge, as the boot reconcile does, rather than adopt over it
+      supaAdoptMerged(supaMerge(progressBlob(), serverP, S._supaBase || null), row);
+      if (stableJson(progressBlob()) !== _supaLastSent) await supaPush();
+    } else if (serverHas) { applyProgress(serverP, false); supaSetBase(serverP, row.updated_at); _supaLastSent = stableJson(serverP); }
     else if (localHas && !claimedByOther) {
       await supaPush();                       // first sign-in with unclaimed local study history → migrate it up
       supaClaimGuestStash();                  // …and mark the stash claimed, so signing out and into a THIRD account starts clean
@@ -3347,7 +3477,7 @@
     try { localStorage.removeItem(SUPA_GUEST_KEY); } catch (e) {}
     const base = g || { name: "Scholar", joined: Date.now(), progress: emptyProgress(), owner: null };
     applyProgress(base.progress); S.user.name = base.name; S.user.joined = base.joined || Date.now();
-    delete S._supaTs; _supaLastSent = null;
+    delete S._supaTs; delete S._supaBase; _supaLastSent = null;
     if (base.owner) S._supaOwner = base.owner; else delete S._supaOwner;   // hand the restored progress back with its ownership intact
     save();
     applyMode();
@@ -3502,6 +3632,32 @@
     }
   }
 
+  /* THE RECONCILE (boot, and a device brought back to the front): pull, then merge field by field against
+     the baseline this device last agreed with the server (see "PROGRESS IS NEVER OVERWRITTEN" above). The
+     blob is snapshotted before the pull as well, so a field written while the request was in the air is the
+     newest write and stands outright (Aug 2026, deck limits that "won't save"); a field the other device
+     changed and this one did not is adopted (an idle device still adopts); a field both changed is merged,
+     never one blob over the other. */
+  function supaReconcile() { return supaSerial(supaReconcileNow); }
+  async function supaReconcileNow() {
+    if (!supaLoggedIn()) return false;
+    const beforePull = progressBlob();
+    const row = await supaPull();
+    if (!row || !supaLoggedIn()) return false;
+    const local = progressBlob(), server = row.data || {};
+    if (row.updated_at && row.updated_at !== S._supaTs) {
+      const moved = {};
+      SUPA_FIELDS.forEach((k) => { if (stableJson(local[k]) !== stableJson(beforePull[k])) moved[k] = true; });
+      const changed = supaAdoptMerged(supaMerge(local, server, S._supaBase || null, moved), row);
+      if (stableJson(progressBlob()) !== _supaLastSent) await supaPushNow({}, 0);   // this device's own work → up, at once
+      if (changed) supaRepaint();
+      return changed;
+    }
+    if (stableJson(local) !== stableJson(server)) { await supaPushNow({}, 0); return false; }   // this device moved ahead while offline → send it up
+    _supaLastSent = stableJson(server);   // in sync — remember it so the next save() can no-op
+    if (!S._supaBase && row.updated_at) { supaSetBase(server, row.updated_at); supaPersist(); }
+    return false;
+  }
   /* --- boot: restore the session, handle emailed links, reconcile progress --- */
   async function supaBoot() {
     // a Supabase email link (recovery / confirmation) lands with tokens in the URL hash — adopt them, clean the URL
@@ -3541,61 +3697,8 @@
     supaRemember();
     applyMode();
     bootAdminSettled();   // the role has arrived: send an admin back to the page they reloaded
-    /* THE PULL IS A NETWORK ROUND TRIP AND THE READER IS ALREADY USING THE PAGE (Aug 2026, on a bug
-       report: deck settings that "won't save"). `applyProgress` REPLACES every progress field, `deckOpts`
-       among them — so a reader who opens a deck's Daily limits and presses Save while this is still in
-       flight has their change overwritten the moment the row lands, silently, having just been told
-       "Daily limits saved". On a slow connection that window is seconds wide, which is why it reads as a
-       connectivity fault; it is not one, and a fast connection only makes it rarer.
-       So the blob is snapshotted BEFORE the wait and compared after it: if the reader wrote in the
-       meantime, theirs is the newer write and it wins outright — which is the same last-write-wins rule
-       this reconcile already runs on, applied to the one writer it could not see. It is pushed rather
-       than merged, so the device that wrote first converges on the next pull. Field-by-field merging was
-       the alternative and is refused: two devices editing one deck's limits have no arithmetic answer,
-       and a half-adopted blob is a state neither reader chose. */
-    const beforePull = progressBlob();
-    const beforeJson = stableJson(beforePull);
-    const row = await supaPull();
-    const afterPull = progressBlob();
-    const movedDuringPull = stableJson(afterPull) !== beforeJson;
-    if (row && row.updated_at && row.updated_at !== S._supaTs) {
-      /* Another device wrote since this one last synced → adopt the server copy (last write wins), FIELD
-         BY FIELD, keeping any field this device changed while the request was in the air.
-         It is a three-way merge on the three blobs to hand — what was local when the pull started, what is
-         local now, and what the server holds — and the tie-break is unambiguous because the granularity is
-         a whole PROGRESS_FIELD: a field the reader did not touch takes the server's copy, and one they did
-         is theirs. That is NOT the arithmetic merge refused above, which was merging WITHIN a field (two
-         devices editing one deck's limits have no answer); this only decides which whole field wins.
-         The first cut skipped the adopt outright when anything had moved, which is wrong in a way that
-         only showed up on merging main: `setFriendCount` writes `S.friendCount` from the friends list, so
-         a reader sitting on the account page at boot could have a BACKGROUND write suppress the adopt and
-         push a stale blob over the other device's — the very fault this closes, through a different door.
-         Merging per field needs no list of "fields a reader may edit" and so cannot rot as more background
-         writers arrive. */
-      const merged = Object.assign({}, row.data || {});
-      if (movedDuringPull) {
-        PROGRESS_FIELDS.concat("studySettings").forEach((k) => {
-          if (stableJson(afterPull[k]) !== stableJson(beforePull[k])) merged[k] = afterPull[k];
-        });
-      }
-      applyProgress(merged, true);   // the same account on the same device: its review log is not in the row and must not go
-      S._supaTs = row.updated_at;
-      if (SUPA_PROFILE && SUPA_PROFILE.name) S.user.name = SUPA_PROFILE.name;
-      save();   // …which queues the debounced push, so a kept field reaches the server on its own
-      if (current && ["home", "decks"].includes(current.name)) render();
-    } else if (row && stableJson(progressBlob()) !== stableJson(row.data || {})) {
-      /* COMPARE THE BLOB THAT IS ACTUALLY SENT, WHICH IS `progressBlob()` AND NOT `extractProgress()`
-         (Aug 2026). The latter appends `revlog`, which has a table of its own and so is never in
-         `progress.data` — the two could therefore NEVER be equal, the "in sync" branch below was dead
-         code, and every signed-in boot re-uploaded the whole blob. That is a wasted upload per launch on
-         exactly the slow connections that can least afford one, and worse: each of those pushes bumps
-         `updated_at`, so for a reader with two devices the "another device wrote" test above was true on
-         essentially every launch — which is the condition that opens the overwrite window this same
-         batch closes. */
-      supaPush();   // this device moved ahead while offline → send it up
-    } else {
-      _supaLastSent = row ? stableJson(row.data || {}) : null;   // in sync — remember it so the next save() can no-op
-    }
+    // the pull is a round trip the reader is not waiting for — see supaReconcile for what it may and may not overwrite
+    await supaReconcile();
     if (current && current.name === "account") render();   // session/profile just arrived — swap the sign-in form for the signed-in view
     // The session is settled only here, so this is the call that covers an ordinary reload (communityBoot's
     // own fires first and finds nobody signed in whenever the token had to be refreshed).
@@ -43406,6 +43509,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // and no other device should be offered one either
       // …except a cram, which wrote neither record and must not clear another device's handoff (see startCram)
       if (!cram) { clearStudySession(); clearHandoff(); save(); }
+      supaFlush();   // a finished session reaches the account at once, not after a quiet spell the closed tablet never has
       if (studiedThisSession > 0 || (how && how.timeUp)) sfx(how && how.timeUp ? "timeup" : "complete");
       hideGradeBar();
       hideWBTools();
