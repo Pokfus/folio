@@ -35,12 +35,12 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1566", released: "2026-12-04T16:12Z" };
+window.FOLIO_VERSION = { v: "1.1567", released: "2026-12-04T18:26Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-04",
-    t: "Five books join the Library; 400 new Korea and India cards",
+    t: "Five books join the Library; 500 new Korea and India cards",
     items: [
       "Study progress now <b>syncs the moment a session ends</b>, and a device that synced late merges its study with your others instead of losing it.",
       "The Atlas has a new look: past states in five colours with dark borders, new map lettering, and a bold <b>poster</b> name for the state you select.",
@@ -56,7 +56,7 @@ window.CHANGELOG = [
       "Dates on <b>133 United States cards</b> now cite their sources, and dates no source backs are removed.",
       "<b>512 battle and war cards</b> gain an Overview: each side's states, leaders, troops and losses, how it ended and what followed.",
       "On the <b>24 battle and war cards</b> with an Overview, the dating section no longer repeats the result the Overview states.",
-      "<b>400 new cards</b>: Korea from the Three Kingdoms to the founding of Goryeo, and India from Babur to Independence and the Constitution, with 347 new glossary terms.",
+      "<b>500 new cards</b>: Korea from the Three Kingdoms to the founding of Goryeo, and India from Babur through the republic since 1947 to Hindu traditions and Buddhism, with 433 new glossary terms.",
       "Dates on <b>180 India cards</b> now cite their sources, and dates no source backs are removed.",
       "Numbers above twenty are now written as numerals on <b>134 cards</b> across 17 collections and in 22 glossary terms.",
       "<b>Think it through</b> is removed from 100 Ancient Egypt cards; only the hand-curated World History sets remain.",

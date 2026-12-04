@@ -8544,6 +8544,27 @@
    },
    "cards": 0
   },
+  "pl:q1779576": {
+   "name": "Pokhran",
+   "kind": "town",
+   "sub": "",
+   "qid": "Q1779576",
+   "at": [
+    71.9208,
+    26.9194
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Pokhran",
+   "manual": true,
+   "reason": "Pokhran: in-726 and in-744's nuclear tests were near it",
+   "evidence": {
+    "classes": [
+     "Q3957"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q178813": {
    "name": "Herculaneum",
    "kind": "site",
@@ -8714,6 +8735,29 @@
     "km": 0
    },
    "cards": 35
+  },
+  "pl:q180422": {
+   "name": "Golden Temple",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q180422",
+   "at": [
+    74.8767,
+    31.62
+   ],
+   "within": "",
+   "aliases": [
+    "Harmandir Sahib"
+   ],
+   "wiki": "Golden Temple",
+   "manual": true,
+   "reason": "Golden Temple: in-730 Operation Blue Star",
+   "evidence": {
+    "classes": [
+     "Q337986"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q180773": {
    "name": "Susa",
@@ -9230,6 +9274,27 @@
    "evidence": {
     "classes": [
      "Q8502"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q186040": {
+   "name": "Ayodhya",
+   "kind": "city",
+   "sub": "",
+   "qid": "Q186040",
+   "at": [
+    82.2044,
+    26.7992
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Ayodhya",
+   "manual": true,
+   "reason": "Ayodhya: in-738 Ram Janmabhoomi movement",
+   "evidence": {
+    "classes": [
+     "Q515"
     ],
     "via": "add-place"
    }
@@ -11585,6 +11650,27 @@
     "via": "add-place"
    }
   },
+  "pl:q2088176": {
+   "name": "Kargil",
+   "kind": "city",
+   "sub": "",
+   "qid": "Q2088176",
+   "at": [
+    76.1256,
+    34.5594
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Kargil",
+   "manual": true,
+   "reason": "Kargil: in-745 Kargil War",
+   "evidence": {
+    "classes": [
+     "Q515"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q209010": {
    "name": "Karelian Isthmus",
    "kind": "region",
@@ -12067,6 +12153,28 @@
     "km": 1
    },
    "cards": 1
+  },
+  "pl:q215277": {
+   "name": "Jaffna",
+   "kind": "city",
+   "sub": "",
+   "qid": "Q215277",
+   "at": [
+    80.0167,
+    9.6647
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Jaffna",
+   "manual": true,
+   "reason": "Jaffna: in-735 Indian Peace Keeping Force",
+   "evidence": {
+    "classes": [
+     "Q515",
+     "Q486972"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q215516": {
    "name": "Mount Helicon",
@@ -23737,6 +23845,27 @@
    "cards": 1,
    "kindWas": "region"
   },
+  "pl:q656765": {
+   "name": "Babri Masjid",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q656765",
+   "at": [
+    82.1944,
+    26.7956
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Babri Masjid",
+   "manual": true,
+   "reason": "Babri Masjid: in-738 and in-739",
+   "evidence": {
+    "classes": [
+     "Q96382832"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q656999": {
    "name": "Raynham, Norfolk",
    "kind": "town",
@@ -26714,6 +26843,28 @@
     "km": 0
    },
    "cards": 2
+  },
+  "pl:q83436": {
+   "name": "Bhakra Dam",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q83436",
+   "at": [
+    76.4333,
+    31.4108
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Bhakra Dam",
+   "manual": true,
+   "reason": "Bhakra Dam: in-707",
+   "evidence": {
+    "classes": [
+     "Q3497167",
+     "Q15911738"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q83497": {
    "name": "Mount Rushmore",
