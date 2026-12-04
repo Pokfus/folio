@@ -748,6 +748,27 @@
    "offIn": [
    ]
   },
+  "equiano-interesting-narrative": {
+   "off": [
+    ["Providence", "the ways of Providence, divine — not the city in Rhode Island"],
+    ["Turkey", "Turkey and the Turks of the 1760s, the Ottoman Empire, and a Turkey ship of the Levant trade — the entry is the present-day republic"],
+    ["Greece", "the Greeks he saw kept under by the Turks in the Ottoman Archipelago — the entry is the present-day state"],
+    ["India", "Indian corn, and the Musquito Indians and other peoples of the Americas — not the country"],
+    ["Savanna", "Savannah, the town in Georgia — not the grassland"],
+    ["St._Paul", "St. Paul's Church yard in London, and the apostle — not the capital of Minnesota"],
+    ["Truth", "Clarke's book, the Truth of the Christian Religion, and the truths of the Gospel — not the entry's concept"],
+    ["Helen_of_Troy", "St. Helen's, the anchorage off the Isle of Wight — not Helen of Troy"],
+    ["Lyon", "the gulf of Lyons, the sea off Provence — not the city"],
+    ["Horse", "the Race Horse, Phipps's sloop of war — not the animal"],
+    ["Titus", "Titus i. 15, the epistle — not the Roman emperor"],
+    ["Castle", "Cape Coast Castle, the slave fort on the Gold Coast — not the entry's castle"],
+    ["Archipelago", "the Archipelago, the eighteenth century's name for the Aegean islands — the entry is the general term"],
+    ["Ethiopia", "the Ethiopian, Equiano's word for himself and for Black Africans generally — not the country"],
+    ["Mosquito", "the Mosquito Shore of Central America (the book's Musquito shore) — not the insect"]
+   ],
+   "offIn": [
+   ]
+  },
   "erman-egyptian-literature": {
    "off": [
     ["Truth", "in these translations 'Truth' is Maat — the goddess and the Egyptian idea of right order ('Lord of Truth', 'Tribunal of Truth', 'Beloved of Truth', 'who liveth "],

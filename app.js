@@ -13446,6 +13446,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      12.1 from Augustus, 12.6 from Luther and 13.2 from Ebbinghaus, none read beside Jacobs; Paine stands 34.0
      off, Franklin 52.2, Bradford 64.1, Jefferson 85.8, Douglass 92.1. It reads 5.92:1 on the tightest light paper. */
   "Harriet Jacobs": "#810069",
+  /* Dec 2026, adding The Interesting Narrative, measured as the rows above (a sweep of the cube at a step of 3 over
+     L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest light paper, #CBC9BF, maximising the CIE76 distance from the 137
+     inks here; the blue-violets left out, as the generic `--tile` fallback). THE EURIPIDES TEST: held 25 or more from
+     Douglass, Jacobs, Washington, Stowe, Paine, Franklin, Jefferson and Rousseau, the sweep's best still stands: this
+     deep red, 10.1 from Turner, 10.3 from Malory and 10.4 from the Poetic Edda, none read beside Equiano; Washington
+     stands 32.1 off, Paine 34.9, Rousseau 37.8, Douglass 67.1. It reads 5.85:1 on the tightest light paper. */
+  "Olaudah Equiano": "#871800",
   /* Dec 2026, adding Up from Slavery, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three distinct light papers, cards and second papers, 22 or more from the fifteen light inks; a sweep of the
      cube at a step of 3). THE EURIPIDES TEST: held 25 or more from Douglass, Jacobs, Du Bois, Turner, Franklin, Lincoln
@@ -19424,6 +19431,31 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* the first edition's six plates, three to a volume, back where it bound them (Dec 2026):
          books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
       figures: true,
+    },
+    {
+      id: "equiano-interesting-narrative",
+      title: "The Interesting Narrative",
+      subtitle: "Of the Life of Olaudah Equiano, or Gustavus Vassa, the African. Written by Himself",
+      author: "Olaudah Equiano",
+      written: "1789",
+      year: 1789,
+      added: "2026-12-04",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      /* NO `translator`: written in English. */
+      edition: "The ninth edition, enlarged, printed for and sold by the author, London, 1794",
+      /* No limit to state: printed in 1789–94, its author dead since 1797. See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. Olaudah Equiano published The Interesting Narrative in London in 1789 and died in " +
+        "1797. The text is the proofread Wikisource transcription of the ninth edition of 1794, from a scan.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Interesting_Narrative_of_the_Life_of_Olaudah_Equiano,_or_Gustavus_Vassa,_the_African",
+      /* NO `origLang`: the book is English. Fifteen sections — To the Reader (1792), the dedication to Parliament
+         (1789), chapters I–X, the Miscellaneous Verses, chapters XI–XII — so a tab's number is not its chapter's (the
+         front matter says so). No `parts`: the ninth edition is one volume. */
+      chapterWord: "Section",
+      count: 15,
+      total: 15,
     },
     {
       id: "washington-up-from-slavery",
