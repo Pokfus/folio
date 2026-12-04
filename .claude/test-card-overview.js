@@ -8,7 +8,7 @@
    · the section is AFTER the answer box and BEFORE the Background;
    · "Ended by" and "Consequences" span the full width;
    · the card's date line no longer carries a Troops row (set-overview.js lifted it into the sides);
-   · a battle without the field (us-238, Bunker Hill) has no section;
+   · a war card without the field (ru-120, the Great Troubles: left without one, no two sides) has no section;
    · on a phone the two sides stay side by side and the page does not scroll sideways;
    and since 2026-12-03 ("gloss linked", "a balance of power", "small flags", "source citations"):
    · every cell of us-575 ends in a numbered footnote marker, and the markers point into the card's sources;
@@ -86,8 +86,8 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...every leader wears his side's flag before his name", t.leaders > 0 && t.leaderFlags === t.leaders, t.leaderFlags + " of " + t.leaders);
     check("...and a battle's Ended by names no treaty", !t.treaty);
     check("...and the section is glossary-linked", t.gloss > 0, t.gloss + " links");
-    const n = await open(page, "us-238");
-    check("us-238 (no overview field) has no section", !n.has);
+    const n = await open(page, "ru-120");
+    check("ru-120 (no overview field) has no section", !n.has);
     await page.close();
   }
   check("no page errors", !errs.length, errs.slice(0, 3).join(" | "));
