@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-11-28",
+ "retrieved": "2026-12-04",
  "titles": {
   "Lomekwi 3": null,
   "Olduvai Gorge": {
@@ -97572,6 +97572,74 @@
    ],
    "label": "Shivpuri",
    "title": "Shivpuri"
+  },
+  "Q2600301": {
+   "coord": [
+    83.5833,
+    26.6333
+   ],
+   "classes": [
+    "Q486972"
+   ],
+   "label": "Chauri Chaura",
+   "title": "Chauri Chaura"
+  },
+  "Q10904104": {
+   "coord": [
+    74.8806,
+    31.6205
+   ],
+   "classes": [
+    "Q1081138",
+    "Q5003624"
+   ],
+   "label": "Jallianwala Bagh",
+   "title": "Jallianwala Bagh"
+  },
+  "Q11864": {
+   "coord": [
+    70.47,
+    21.52
+   ],
+   "classes": [
+    "Q515"
+   ],
+   "label": "Junagadh",
+   "title": "Junagadh"
+  },
+  "Q1381516": {
+   "coord": [
+    77.2144,
+    28.6019
+   ],
+   "classes": [
+    "Q3947",
+    "Q33506"
+   ],
+   "label": "Gandhi Smriti",
+   "title": "Gandhi Smriti"
+  },
+  "Q48723573": {
+   "coord": [
+    85.1133,
+    26.3577
+   ],
+   "classes": [
+    "Q82794"
+   ],
+   "label": "Champaran",
+   "title": "Champaran"
+  },
+  "Q2238564": {
+   "coord": [
+    73.417,
+    18.083
+   ],
+   "classes": [
+    "Q486972"
+   ],
+   "label": "Mahad",
+   "title": "Mahad"
   }
  },
  "links": {

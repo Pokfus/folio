@@ -35,14 +35,16 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1565", released: "2026-12-04T16:06Z" };
+window.FOLIO_VERSION = { v: "1.1568", released: "2026-12-04T17:44Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-04",
-    t: "Five books join the Library; 300 new Korea and India cards",
+    t: "Five books join the Library; 400 new Korea and India cards",
     items: [
-      "The Atlas has a new look: states past and present in five colours, new map lettering, and a bold <b>poster</b> name for the state you select.",
+      "The legend above a card's Atlas window is tidier: its note now sits on its own line under the name instead of hanging beside it.",
+      "Study progress now <b>syncs the moment a session ends</b>, and a device that synced late merges its study with your others instead of losing it.",
+      "The Atlas has a new look: past states in five colours with dark borders, new map lettering, and a bold <b>poster</b> name for the state you select.",
       "Card and glossary maps now shade their place in a strong colour with a dark outline, instead of a pale gold wash.",
       "Every map window and the <b>Find it</b> and <b>How far?</b> games now use the same five colours and dark borders as the Atlas.",
       "Procopius's <b>History of the Wars</b> joins the Library: Justinian's wars with Persia, the Vandals and the Goths, in Dewing's Loeb translation with his notes.",
@@ -57,7 +59,7 @@ window.CHANGELOG = [
       "Dates on <b>133 United States cards</b> now cite their sources, and dates no source backs are removed.",
       "<b>512 battle and war cards</b> gain an Overview: each side's states, leaders, troops and losses, how it ended and what followed.",
       "On the <b>24 battle and war cards</b> with an Overview, the dating section no longer repeats the result the Overview states.",
-      "<b>300 new cards</b>: Korea from the Three Kingdoms to the founding of Goryeo, and India from Babur to the East India Company and the Raj, with 255 new glossary terms.",
+      "<b>400 new cards</b>: Korea from the Three Kingdoms to the founding of Goryeo, and India from Babur to Independence and the Constitution, with 347 new glossary terms.",
       "Dates on <b>180 India cards</b> now cite their sources, and dates no source backs are removed.",
       "Numbers above twenty are now written as numerals on <b>134 cards</b> across 17 collections and in 22 glossary terms.",
       "<b>Think it through</b> is removed from 100 Ancient Egypt cards; only the hand-curated World History sets remain.",
@@ -65,8 +67,10 @@ window.CHANGELOG = [
       "Card and glossary maps now <b>shade an island, lake, sea, mountain range or region</b> by its outline instead of marking it with a dot.",
       "The card editor shows each dating row's source citations and lets an editor change them.",
       "Sizes written with × (as in 30 × 20 metres) now follow your choice of metric or imperial units.",
-      "<b>Six World History cards</b> and one China card corrected: dates, pictures, places, glossary links and Background sentences.",
-      "<b>10 new glossary terms</b> and <b>4 terms revised</b>, from Sun Tzu to the Baltic states.",
+      "<b>11 World History cards</b>, six Ancient Egypt cards and one China card corrected: dates, pictures, places, glossary links and Background sentences.",
+      "<b>13 new glossary terms</b> and <b>4 terms revised</b>, from Sun Tzu to the Baltic states.",
+      "A card's map now shades only <b>that card's own area</b>; other cards' islands, deserts and regions show by their name alone.",
+      "The atomic bombs are no longer named as places on the map or in Find it: their cards mark Hiroshima and Nagasaki.",
     ],
   },
   {

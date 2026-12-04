@@ -119,7 +119,8 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
   them into data files, remind the user to reset that row to `{}`. Dev origins never publish or adopt.
   📖 `docs/admin-editor.md` — READ BEFORE TOUCHING THE ADMIN AREA.
 - **Accounts/sync**: offline-first, `progressBlob()` PATCHed whole; anything that grows per review gets
-  its own table, never `PROGRESS_FIELDS`. 📖 `docs/accounts-sync.md` — READ BEFORE TOUCHING SIGN-IN OR SYNC.
+  its own table, never `PROGRESS_FIELDS`. **A push is conditional on `updated_at` and a reconcile merges per field against `S._supaBase`** — never adopt one
+  blob over another (2026-12-04, study lost between two devices; `test-account-switch.js` §6b). 📖 `docs/accounts-sync.md` — READ BEFORE TOUCHING SIGN-IN OR SYNC.
 - **Scheduler** (`sched*`, FSRS) is pure and arithmetic-tested. 📖 `docs/scheduler.md` — READ BEFORE TOUCHING THE SCHEDULE.
 - **Daily study / deck limits**: 📖 `docs/daily-study.md` — READ BEFORE TOUCHING THE REVIEW OR A DECK'S OPTIONS.
 - **Minigames** draw cards only through `gameCardIdSet()`; daily draws only through `dayPick()`.
@@ -254,7 +255,7 @@ have not this session.
 
 | United States | `col-41` | `us-` | `docs/us-card-plan.md` | 9 / 33 | complete: 1000 plan lines, 1000 cards |
 | Russia | `col-42` | `ru-` | `docs/russia-card-plan.md` | 9 / 29 | complete: 1000 plan lines, 1000 cards |
-| India | `col-43` | `in-` | `docs/india-card-plan.md` | 9 / 31 | live: `in-001`–`600` written, next is `in-601` |
+| India | `col-43` | `in-` | `docs/india-card-plan.md` | 9 / 31 | live: `in-001`–`700` written, next is `in-701` |
 | China | `china` | `cnh-` | `docs/china-card-plan.md` | 7 / 39 | complete: 1000 plan lines, 1000 cards (`cnh-070` retired in Sep 2026, rewritten as *Shang bronze inscriptions* in Oct 2026 on request); all 1000 refined, Nov 2026 (pictures and locators still to redo) |
 
 📖 `docs/china-refinement-audit.md` — READ BEFORE TOUCHING ANY `cnh-` CARD (the Nov 2026 refinement: Greece's rules plus legend against history, the PROTECTED date lines of the individuals, the Chinese name, house spellings, the myth register, batches, ledger; `node .claude/cnh-audit.js`, `node .claude/check-cnh-spellings.js`; the harness is `.claude/wh-refine/` with `REFINE_PREFIX=cnh-`). 📖 `docs/china-chronology.md` — READ BEFORE WRITING A DATE OR A NAME ON A `cnh-` CARD.
