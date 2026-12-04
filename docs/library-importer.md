@@ -4128,3 +4128,26 @@ Joly's translation (chapters 1–56, all he published) is two Gutenberg plain-te
 
 Re-run after touching: `node .claude/fetch-book.js dream-of-the-red-chamber` (cached), check "56 chapters from 2 files",
 "373 wrapped line(s) joined", "648 of 648 declared names", no warning, and "2 of 2 emendation(s) fired".
+
+## `layout: "lockhart"` — two Gutenberg HTML volumes, every note at the end of its volume (Dec 2026, Bernal Díaz)
+
+Bernal Díaz's *True History of the Conquest of New Spain* in John Ingram Lockhart's translation of 1844 (from Remón's
+Madrid printing of 1632), Project Gutenberg 32474 and 32475, one ISO-8859-1 file per printed volume (`urls`, `charset`,
+cached as `en-vol<N>.html`; read on gutenberg.pglaf.org — www.gutenberg.org answered 503). Maudslay's translation from
+the Guatemala manuscript (1908–16) would be the better text but has no transcription anywhere (Wikisource red link;
+only uncorrected scans on the Internet Archive and the DLI), so the Library shelves Lockhart under the work's title.
+`pgchapters` cannot read the files (no `<hr class="chap">`, notes at the volume's end), so `extractLockhart` does:
+- **Section 1 is the Author's Preface; sections 2–214 the chapters I–CCXIII**, cut at their `<h2>` "CHAPTER N." up to
+  the next head or the volume's NOTES head, the numerals checked as ONE run over both files (Volume II opens on CXXXVII).
+- **A chapter's summary is its title** ("I. The time of my departure…", Grant's form): the first block under the head,
+  a `blockquot` div or once (XLI) a bare italic paragraph; it leaves the body, except where it carries a note marker
+  (CIII, CCII), which keeps it as a `bk-head` line with the marker. A chapter without one is reported.
+- **A note is keyed by the SECOND number of its anchor** (`Footnote_17_18`) — the printed label repeats — and each tab
+  gets the notes it cites, renumbered from 1. The note's closing "(p. N.)" back-reference goes; once (Volume I note 14)
+  it stands inside the note's last verse line with a stray ">", so the strip runs before the verse is flattened.
+- Verse (`poem` / `stanza` / `i0` lines) becomes one quoted paragraph with `<br>`; page marks go with nothing in their
+  place (several stand inside a word, "oc[Pg 110]currence"); `&amp;` in a summary is written as "&" in the title.
+
+Re-run after touching: `node .claude/fetch-book.js diaz-conquest-new-spain` (cached), check "214 sections (the Author's
+Preface and 213 chapters), 170 notes (170 markers, … 2 on a summary)", "2 verse quotation(s)", "798 printed page
+mark(s)", no warning.

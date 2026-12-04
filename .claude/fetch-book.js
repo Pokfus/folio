@@ -32418,6 +32418,87 @@ const BOOKS = {
     /* the Preface is about 1,100 characters */
     minChars: 800,
   },
+  "diaz-conquest-new-spain": {
+    title: "The True History of the Conquest of New Spain",
+    author: "Bernal Díaz del Castillo",
+    translator: "John Ingram Lockhart",
+    edition: "The Memoirs of the Conquistador Bernal Diaz del Castillo, Written by Himself, Containing a True and Full Account of the Discovery and Conquest of Mexico and New Spain, translated from the Madrid edition of 1632, 2 vols., J. Hatchard and Son, London, 1844",
+    written: "finished 1568, printed 1632",
+    year: 1568,
+    /* ---------- THE LICENCE, AND WHICH TRANSLATION ----------
+       Díaz finished the book in Guatemala on 26 February 1568 (his own preface, in this text) and died there in 1584;
+       it was first printed at Madrid in 1632, edited by the friar Alonso Remón. Lockhart translated that printing
+       ("from the old edition printed at Madrid in 1632", his preface) and Hatchard published it in London in 1844, so
+       the translation is public domain in the United States on the pre-1929 rule; Lockhart's dates are not on record
+       where they were looked for (Wikisource's author page gives none), so the rights line says only when it was
+       published, which no life term reaches. THE TITLE IS THE WORK'S, not the 1844 printing's: Lockhart calls the
+       book "The Memoirs of the Conquistador", and says in his preface that Díaz "justly gives the title of 'The True
+       History of the Conquest of New Spain'" — the Las Casas row's rule (the work's title, the printing named in
+       `edition`). MAUDSLAY'S translation (Hakluyt Society, 1908–16) is from Díaz's own manuscript in Guatemala, as
+       García printed it in 1904–05, and is the better text; it was not taken because no transcription of it exists
+       anywhere (Wikisource's page is a red link, and the Internet Archive and Digital Library of India hold only
+       uncorrected scans of its five volumes). The text is Project Gutenberg 32474 and 32475 (proofread, the printed
+       errata applied by the transcriber), read on PGLAF's mirror because gutenberg.org answered 503 (4 Dec 2026).
+       Lockhart's preface, the title pages, the contents and the errata are not imported. */
+    rights:
+      "Public domain. Bernal Díaz del Castillo finished this history in Guatemala in 1568 and died there in 1584; it " +
+      "was first printed at Madrid in 1632. John Ingram Lockhart's translation of that printing was published in " +
+      "London in 1844. The text is Project Gutenberg's transcription of the 1844 edition.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/32474",
+    urls: [
+      "https://gutenberg.pglaf.org/3/2/4/7/32474/32474-h/32474-h.htm",
+      "https://gutenberg.pglaf.org/3/2/4/7/32475/32475-h/32475-h.htm",
+    ],
+    charset: "iso-8859-1",
+    layout: "lockhart",
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text. */
+    about: [
+      "<b>The True History of the Conquest of New Spain</b> is the account of the Spanish conquest of Mexico by one " +
+        "of the soldiers who made it. Bernal Díaz del Castillo sailed with Hernando Cortes in 1519 and wrote his " +
+        "history as an old man in Guatemala, <i>from my day-book and memory</i>, finishing it, his preface says, on " +
+        "the 26th of February 1568. He wrote against the official histories, above all Francisco López de Gómara's, " +
+        "which gave the glory to Cortes alone: <i>you have only to read my history and you see it is true</i>.",
+      "It begins with his own departure from Castile in 1514 and the two voyages to the coast of Yucatán that " +
+        "came before Cortes's. Then it follows the expedition of 1519 from Cuba: the landing on the Mexican coast, " +
+        "the founding of Vera Cruz, the march inland, the battles with the Tlascallans and their alliance, and the " +
+        "entry into the city of Mexico, whose temples and towers <i>resembled the fairy castles we read of in Amadis " +
+        "de Gaul</i>, so that <i>many of our men believed what they saw was a mere dream</i>. Motecusuma is seized in " +
+        "his own city; Cortes marches to the coast to defeat Narvaez, sent by the governor of Cuba to arrest him; " +
+        "the city rises, Motecusuma dies, and the Spaniards break out by night with heavy losses. The middle of the " +
+        "book is the building of the brigantines and the siege of Mexico, to the capture of Quauhtemoctzin in 1521. " +
+        "The later chapters follow the settling of the country, the march to Honduras of 1524–26, and Cortes's last " +
+        "years, and end with Díaz's portraits of his fellow soldiers, his claims for the <i>true Conquistadores</i>, " +
+        "his answers to the remarks made about his history, and the signs in the heavens said to have foretold " +
+        "the Spaniards' coming.",
+      "Díaz was born in Medina del Campo in Castile about 1492 and came to the Indies in the following of Pedro Arias " +
+        "de Avila. After the conquest he settled in Guatemala, where he held Indians in encomienda and was a " +
+        "regidor of the city, and he died there in 1584. He writes as one of the men who did the fighting, with " +
+        "Cortes's merits always shared among <i>all of us</i>, and without hiding what was done: the branding of " +
+        "slaves, the killings at Cholulla, which he defends as forestalling a plot, the torture of Quauhtemoctzin " +
+        "for the treasure, his hanging on the march to Honduras. He calls the peoples of Mexico idolaters and their gods devils, and justifies the conquest " +
+        "by the abolition of their human sacrifices; his language is a conquistador's and his time's, and is given " +
+        "here as he wrote it, in Lockhart's English.",
+      "The book was first printed at Madrid in 1632, prepared by the friar Alonso Remón, and the translation here, " +
+        "John Ingram Lockhart's of 1844, is of that printing; Lockhart spells the Mexican names after the " +
+        "Franciscan Torquemada (<i>Motecusuma</i>, <i>Tlascalla</i>, <i>Quauhtemoctzin</i>). Díaz's own manuscript, " +
+        "kept in Guatemala, was printed only in 1904, and differs from the 1632 text in places; the later English " +
+        "translation by A. P. Maudslay is made from it. Section 1 is the Author's Preface and each section after it " +
+        "one of Díaz's chapters, under its own summary, so a tab's number runs one ahead of the chapter's; Lockhart's " +
+        "notes, printed at the end of each volume, are kept under the chapters they belong to. Not included: " +
+        "Lockhart's preface, the title pages, the contents and the errata, which the transcription has applied.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 214 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 137 },
+      { n: 2, label: "Volume II", from: 138, to: 214 },
+    ],
+    /* the Author's Preface is about 2,300 characters */
+    minChars: 800,
+  },
   "jefferson-notes-virginia": {
     title: "Notes on the State of Virginia",
     author: "Thomas Jefferson",
@@ -49720,6 +49801,147 @@ function extractLincoln(h, BOOK, warn) {
 }
 
 /* ============================================================
+   LOCKHART'S BERNAL DÍAZ, TWO GUTENBERG HTML FILES                  (layout: "lockhart")
+   ============================================================
+   Dec 2026, adding The True History of the Conquest of New Spain. Wikisource has no transcription of any
+   English translation of it (Maudslay's Hakluyt translation of 1908–16 is a red link and exists only as
+   uncorrected scans), so the text is John Ingram Lockhart's of 1844 in Project Gutenberg's ebooks 32474 and
+   32475, one ISO-8859-1 HTML file per printed volume (`urls`, cached as `en-vol<N>.html`), read on PGLAF's
+   mirror because gutenberg.org answered 503. `pgchapters` cannot read them (no `<hr class="chap">`, every note
+   at the END of its volume), so this reader does. What it settled, each a quiet failure if missed:
+   · SECTION 1 IS THE AUTHOR'S PREFACE (its `<h2>` up to the volume's CONTENTS); sections 2–214 are the chapters
+     I–CCXIII, cut at their `<h2>` "CHAPTER N." up to the next head or the volume's NOTES head, the numerals
+     checked as ONE run over both files (Volume II opens on CXXXVII). Lockhart's own preface, the title pages,
+     the contents and the errata lists (the transcriber applied them) are not taken.
+   · A CHAPTER'S SUMMARY IS ITS TITLE. It is the first block after the head — a `blockquot` div holding one italic
+     paragraph, or once (XLI) the italic paragraph bare — and becomes the tab title "N. summary", as Grant's
+     chapters are titled; it is taken out of the body, unless it carries a note marker: then it also
+     stays as a `bk-head` line holding the marker (CIII and CCII). A chapter with no such block is reported.
+   · THE NOTES ARE ALL AT THE END OF EACH VOLUME, `<div class="footnote">`, keyed by the SECOND number of their
+     anchor (`Footnote_17_18`): the first is the printed label and repeats (two notes print "17"). Each tab gets
+     the notes its markers cite, renumbered from 1; a marker with no note, or a note nothing cites, is reported.
+     A note's back-reference "(p. N.)" (to the printed page) is taken off; a note of several paragraphs is joined
+     with `<br><br>`, and verse inside a note keeps its lines with `<br>`.
+   · VERSE IN THE TEXT (`<div class="poem">`, one `stanza`, lines as `<span class="i0">`) becomes a quotation of
+     one paragraph, its lines kept with `<br>`. Page marks go with nothing in their place: several fall INSIDE a
+     word ("oc[Pg 110]currence"), measured, and none between two words without a space.
+   Named entities are written as characters; an unknown one is reported. */
+function extractLockhart(vols, BOOK, warn) {
+  const c = { chapters: 0, notes: 0, marks: 0, pages: 0, verses: 0, noteVerses: 0, noteParas: 0, headNotes: 0 };
+  const LAT = { ntilde: "ñ", Ntilde: "Ñ", oelig: "œ", aelig: "æ", eacute: "é", euml: "ë", iuml: "ï", oacute: "ó",
+    iacute: "í", aacute: "á", Iacute: "Í", uacute: "ú", Eacute: "É", agrave: "à", egrave: "è" };
+  const ents = (x) => x.replace(/&#(\d+);/g, (w, d) => String.fromCharCode(+d)).replace(/&([a-zA-Z]+);/g, (m, e) => {
+    if (e === "amp" || e === "lt" || e === "gt" || e === "quot") return m;
+    if (PG_ENTITIES[e] !== undefined) return PG_ENTITIES[e];
+    if (LAT[e] !== undefined) return LAT[e];
+    warn("an entity the edition uses and this reader does not know: " + m);
+    return m;
+  });
+  const verse = (blk) => {
+    const lines = [...blk.matchAll(/<span class="i\d+">([\s\S]*?)<\/span>/g)].map((m) => pgFlat(m[1].replace(/<br\s*\/?>/g, " ")));
+    if (!lines.length) warn("a verse block with no lines: " + pgFlat(blk).slice(0, 60));
+    return lines.join("<br>");
+  };
+  const segs = [];
+  const notes = [];   // per volume: serial → text
+  vols.forEach((raw, v) => {
+    const s0 = raw.indexOf("*** START OF"), e0 = raw.indexOf("*** END OF");
+    if (s0 < 0 || e0 < 0) throw new Error("lockhart: volume " + (v + 1) + " lacks Gutenberg's START and END lines");
+    let h = ents(raw.slice(s0, e0));
+    const nAt = h.search(/<h2><a name="NOTES"[^>]*>(?:<\/a>)?\s*NOTES TO THE (?:FIRST|SECOND) VOLUME/);
+    if (nAt < 0) throw new Error("lockhart: volume " + (v + 1) + "'s NOTES head is missing");
+    /* the notes */
+    const vn = {};
+    pgTakeDivs(h.slice(nAt), "footnote", (blk) => {
+      const k = /id="Footnote_\d+_(\d+)"/.exec(blk);
+      let t = blk.replace(/^<div[^>]*>/, "").replace(/<\/div>\s*$/, "");
+      t = t.replace(/<a name="Footnote_[^"]*" id="Footnote_[^"]*"><\/a>\s*<a href="#FNanchor_[^"]*">\s*<span class="label">[^<]*<\/span>\s*<\/a>\s*/, "");
+      t = t.replace(/<span class='pagenum'>[\s\S]*?<\/span>/g, "");
+      /* the back-reference to the printed page closes the note — once (note 14) inside its last verse line, with a stray ">" */
+      t = t.replace(/\s*\(p\.\s*<a href="#Page_\w+">\w+<\/a>\.\)>?(?=(?:\s*<\/(?:p|span|div)>)*\s*$)/, "");
+      t = pgTakeDivs(t, "poem", (p) => { c.noteVerses++; return "<p>" + verse(p) + "</p>"; });
+      const paras = [...t.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map((m) => pgFlat(m[1].replace(/<\/?a\b[^>]*>/g, ""))).filter(Boolean);
+      const rest = pgFlat(t.replace(/<p\b[^>]*>[\s\S]*?<\/p>/g, ""));
+      if (rest) warn("volume " + (v + 1) + ": a note has text outside its paragraphs: " + rest.slice(0, 60));
+      if (!k) { warn("volume " + (v + 1) + ": a note without its anchor: " + paras.join(" ").slice(0, 60)); return ""; }
+      if (!paras.length) warn("volume " + (v + 1) + ": note " + k[1] + " came back empty");
+      if (paras.length > 1) c.noteParas++;
+      if (/\(p\.\s*\d+\.\)/.test(paras.join(" "))) warn("volume " + (v + 1) + ": note " + k[1] + " keeps a page reference");
+      c.notes++;
+      vn[k[1]] = paras.join("<br><br>");
+      return "";
+    });
+    notes.push(vn);
+    const body = h.slice(0, nAt);
+    if (v === 0) {
+      const a = body.indexOf("<h2>AUTHOR'S PREFACE.</h2>"), b = body.indexOf("<h2>CONTENTS</h2>");
+      if (a < 0 || b < a) throw new Error("lockhart: the Author's Preface is not where it was");
+      segs.push({ n: 1, v, t: "The Author's Preface", seg: body.slice(a + "<h2>AUTHOR'S PREFACE.</h2>".length, b) });
+    }
+    const heads = [...body.matchAll(/<h2><a name="CHAPTER_[IVXLC]+" id="CHAPTER_[IVXLC]+"><\/a>CHAPTER ([IVXLC]+)\.<\/h2>/g)];
+    heads.forEach((m, i) => {
+      const end = i + 1 < heads.length ? heads[i + 1].index : body.length;
+      segs.push({ roman: m[1], v, seg: body.slice(m.index + m[0].length, end) });
+    });
+  });
+  segs.filter((d) => d.roman).forEach((d, i) => {
+    if (d.roman !== toRoman(i + 1)) warn("chapter " + (i + 1) + " is headed " + d.roman + " in the edition");
+    d.n = i + 2;
+  });
+  c.chapters = segs.length - 1;
+  const used = notes.map(() => ({}));
+  const out = segs.map((d) => {
+    let s = d.seg;
+    if (d.roman) {
+      /* the summary: the first block after the head */
+      const m = /^\s*(?:<div class="blockquot">\s*<p>([\s\S]*?)<\/p>\s*<\/div>|<p><i>([\s\S]*?)<\/i><\/p>)/.exec(s);
+      if (!m) { warn("chapter " + d.roman + " has no summary under its head"); d.t = d.roman + "."; }
+      else {
+        const sum = m[1] !== undefined ? m[1] : m[2];
+        const fn = /<a href="#Footnote_/.test(sum);
+        d.t = d.roman + ". " + pgFlat(sum.replace(/<a name="FNanchor_[^"]*"[^>]*><\/a><a href="#Footnote_[^"]*" class="fnanchor">[^<]*<\/a>/g, ""))
+          .replace(/<\/?i>/g, "").replace(/<br>/g, " ").replace(/&amp;/g, "&");
+        /* a summary that carries a note (CCII) stays in the body as a head line with its marker, as the Kojiki's */
+        s = (fn ? "<p>@@LKH" + sum.replace(/<\/?i>/g, "") + "</p>" : "") + s.slice(m[0].length);
+        if (fn) c.headNotes++;
+      }
+    }
+    if (/class="blockquot"/.test(s)) warn("section " + d.n + ": a quotation block other than the summary");
+    s = s.replace(/<a name="FNanchor_[^"]*" id="FNanchor_[^"]*"><\/a><a href="#Footnote_\d+_(\d+)" class="fnanchor">[^<]*<\/a>/g,
+      (w, k) => { c.marks++; return '<sup class="fn" data-fn="' + k + '"></sup>'; });
+    if (/fnanchor/.test(s)) warn("section " + d.n + ": a note marker was not recognised");
+    c.pages += (s.match(/<span class='pagenum'>/g) || []).length;
+    s = s.replace(/<span class='pagenum'>[\s\S]*?<\/span>/g, "");
+    s = pgTakeDivs(s, "poem", (p) => { c.verses++; return "<blockquote><p>" + verse(p) + "</p></blockquote>"; });
+    s = s.replace(/<hr\b[^>]*>/g, "").replace(/<\/?a\b[^>]*>/g, "");
+    if (/<(?:div|table|img|h\d|pre)\b/.test(s)) warn("section " + d.n + ": a block this reader does not know: " + (s.match(/<(?:div|table|img|h\d|pre)\b[^>]*>/) || [""])[0]);
+    s = stripTags(s);
+    s = s.replace(/[ \t\n\r]+/g, " ").replace(/\s*<br>\s*/g, "<br>");
+    s = s.replace(/<p>\s*/g, "<p>").replace(/\s*<\/p>/g, "</p>").replace(/<p><\/p>/g, "");
+    s = s.replace(/\s*(<\/?(?:p|blockquote)\b[^>]*>)\s*/g, "$1");
+    s = s.replace(/(<\/p>|<\/blockquote>)(?=<)/g, "$1\n").replace(/(<blockquote>)(?=<p)/g, "$1\n").trim();
+    s = s.replace(/<p>@@LKH/g, '<p class="bk-head">');
+    if (/@@/.test(s)) warn("section " + d.n + ": a placeholder was left in the text");
+    const loose = s.replace(/<p\b[^>]*>[\s\S]*?<\/p>|<\/?blockquote>/g, "").trim();
+    if (loose) warn("section " + d.n + ": text outside every paragraph: " + loose.slice(0, 80));
+    const seen = [], map = {};
+    s = s.replace(/<sup class="fn" data-fn="(\d+)"><\/sup>/g, (w, k) => {
+      if (!map[k]) {
+        if (notes[d.v][k] === undefined) { warn("section " + d.n + " cites a note " + k + " that is not printed"); return ""; }
+        seen.push(notes[d.v][k]); map[k] = seen.length; used[d.v][k] = 1;
+      }
+      return '<sup class="fn" data-fn="' + map[k] + '"></sup>';
+    });
+    return { n: d.n, t: d.t, html: s, notes: seen };
+  });
+  notes.forEach((vn, v) => {
+    const orphan = Object.keys(vn).filter((k) => !used[v][k]);
+    if (orphan.length) warn("volume " + (v + 1) + ": note(s) " + orphan.join(", ") + " printed but never cited");
+  });
+  return { chapters: out.sort((a, b) => a.n - b.n), counts: c };
+}
+
+/* ============================================================
    WHISTON'S JOSEPHUS, ONE GUTENBERG HTML FILE PER WORK              (layout: "whiston")
    ============================================================
    Dec 2026, adding The Jewish War (Gutenberg 2850) and the Antiquities of the Jews (Gutenberg 2848), both
@@ -54300,6 +54522,34 @@ async function fetchEnglish() {
       if (ch.html.length < (BOOK.minChars || 200))
         throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
       chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
+  /* LOCKHART'S BERNAL DÍAZ — two Gutenberg HTML files, one per printed volume; see the block above extractLockhart. */
+  if (BOOK.layout === "lockhart") {
+    const warn = (m) => warnings.push(m);
+    const vols = [];
+    for (let v = 0; v < BOOK.urls.length; v++) {
+      const cf = path.join(CACHE, "en-vol" + (v + 1) + ".html");
+      if (!FORCE && fs.existsSync(cf)) vols.push(fs.readFileSync(cf, "utf8"));
+      else {
+        const raw = new TextDecoder(BOOK.charset || "utf-8").decode(await fetchBuffer(BOOK.urls[v]));
+        fs.mkdirSync(CACHE, { recursive: true });
+        fs.writeFileSync(cf, raw);
+        vols.push(raw);
+        await sleep(500);
+      }
+    }
+    const g = correctGot(extractLockhart(vols.map((x) => x.replace(/\r\n?/g, "\n")), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " sections (the Author's Preface and " + c.chapters + " chapters), " + c.notes +
+      " notes (" + c.marks + " markers, " + c.noteParas + " of several paragraphs, " + c.noteVerses + " verse block(s) in a note, " + c.headNotes + " on a summary), " +
+      c.verses + " verse quotation(s) in the text, " + c.pages + " printed page mark(s) removed");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: ch.t, p: partOf(ch.n), html: ch.html, notes: ch.notes });
     });
     return writeEnglish(chapters, warnings);
   }
