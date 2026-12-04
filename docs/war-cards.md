@@ -721,7 +721,7 @@ lives per side) — and, since 2026-12-04, its `Result` / `Results` row too (on 
 side, and a casualty figure the card's background already gives is used as given. A figure nobody can source is
 "Unknown" or a stated range, never a guess. `node .claude/test-card-overview.js` guards the layout.
 
-**Coverage, Dec 2026: 495 of the 546 battle and war cards.** The first 24 (Marathon, Thermopylae and Cannae in both their
+**Coverage, Dec 2026: 536 of the 546 battle and war cards.** The first 24 (Marathon, Thermopylae and Cannae in both their
 collections, Gaugamela, Waterloo, Borodino, Poltava, Stalingrad ×3, Kursk ×2, the Normandy landings ×2, Gettysburg,
 Yorktown, the American Civil War, the Vietnam War, the Gulf War, Okinawa, the Mexican–American War) were written by hand;
 the rest are written in batches of about 50, collection by collection (ww2, ru, us, cnh, gr, wh, rm, jp, in, eg, ko), each
@@ -730,8 +730,12 @@ figure checked against the card's sources and an unsourced one left "Unknown". W
 tooling: its 17-character "From the Marianas" label fails `buildDateLine`); China, 52 (`cnh-138`–`cnh-798`, none with a Troops row; ancient figures name their
 writer, "by the Shiji"); the United States, 37 (`us-069`–`us-567`) and 34 (`us-569`–`us-992`; `us-935`, the Tet Offensive, left: no source on
 the card names a North Vietnamese commander; `us-948`, the fall of Saigon, left: its sources give no forces, losses or
-commander); Ancient Greece, 48 (`gr-271`–`gr-874`); Ancient Rome, 39 (`rm-123`–`rm-772`); Japan 17, India 14, Egypt 13 and Korea 8. Cards still without one keep
-their Troops and Result rows until theirs is written.
+commander); Ancient Greece, 48 (`gr-271`–`gr-874`); Ancient Rome, 39 (`rm-123`–`rm-772`); Japan 17, India 14, Egypt 13 and Korea 8;
+World History, 41 (`wh-226`–`wh-969`; `wh-976`, the Arab–Israeli conflict, has an empty date line and no two sides;
+`wh-991`, the Yugoslav Wars, is five wars with shifting sides; `wh-996`, the War on terror, has no single enemy and no
+end — all three left). Three cards are tagged `war` but are people, not wars, and get none: `wh-762` (Napoleon),
+`wh-770` (Bolívar), `wh-771` (San Martín). The ten still without one keep their Troops and Result
+rows.
 
 **Namesakes switched off with `glossOff` in the batches**: `Commonwealth_of_Nations` (the Polish–Lithuanian
 Commonwealth), `Operation_Bagration` (Pyotr Bagration), `Ludwig_Wittgenstein` (Peter Wittgenstein), `Augustus`
@@ -757,7 +761,8 @@ Nero), `Mark_Antony` (Antonius Primus), `Pilgrims_(Plymouth_Colony)`, `Truth`, `
 `Porus` and `Suda` (the Purus, Sudas), `Water`, `Copper`, `Muhammad` (Pir Muhammad), `Mahmud_of_Ghazni` (Mahmud Shah),
 `Obshchina` (Mir Hashim), `Ancient_Egypt` (Egypt in 1509, Roman and Byzantine Egypt), `State_of_Palestine` (ancient
 Palestine), `Cleopatra_VII` (Cleopatra I), `Probus_(emperor)` (the admiral), `Babylon` (the Egyptian fortress),
-`Cyrus_the_Great` (the patriarch Cyrus), `Theodore_Roosevelt` (Theodore Roosevelt Jr.), and the common words
+`Cyrus_the_Great` (the patriarch Cyrus), `Turkmenistan`, `Wellington` (the Duke), `Sucre` (Antonio José de Sucre),
+`South_Africa`, `Socialism`, `Theodore_Roosevelt` (Theodore Roosevelt Jr.), and the common words
 `Skeleton`, `Logic` and `Tide`.
 
 
