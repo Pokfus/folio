@@ -14282,7 +14282,16 @@ window.GLOSSARY = {
 "Swat_District": "",
 "Sŏ_Hŭi": "",
 "Wihwa_Island": "",
-"Yamuna": ""
+"Yamuna": "",
+"Korea_Strait": "",
+"Hallasan": "",
+"Oreum": "",
+"Liverwort": "",
+"Hornwort": "",
+"UNESCO_Global_Geoparks": "",
+"Basalt": "",
+"Haenyeo": "",
+"Taehwa_River": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -30882,7 +30891,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Swat_District": ["Swat","Swat valley","Swat Valley"],
 "Sŏ_Hŭi": ["Seo Hui","So Hui","Sŏ Hŭi"],
 "Wihwa_Island": ["Wihwado","Wihwa-do"],
-"Yamuna": ["Jumna","Yamuna River"]
+"Yamuna": ["Jumna","Yamuna River"],
+"Korea_Strait": ["Korean Strait"],
+"Hallasan": ["Mount Halla","Mt. Halla","Hallasan Mountain"],
+"Oreum": ["oreums"],
+"Liverwort": ["liverworts","Marchantiophyta"],
+"Hornwort": ["hornworts","Anthocerotophyta"],
+"UNESCO_Global_Geoparks": ["Global Geopark","Global Geoparks","UNESCO Global Geopark","UNESCO Global Geoparks","Global Geoparks Network"],
+"Basalt": ["basalts"],
+"Haenyeo": ["haenyeo","haenyo"],
+"Taehwa_River": ["Taehwa","Taehwagang","Taewha River"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -45469,7 +45487,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Swat_District": ["place","pakistan","buddhism","geography","archaeology"],
 "Sŏ_Hŭi": ["person","korea","goryeo","diplomacy","history"],
 "Wihwa_Island": ["island","korea","north korea","river","history"],
-"Yamuna": ["river","india","geography"]
+"Yamuna": ["river","india","geography"],
+"Korea_Strait": ["sea","korea","japan","geography","asia"],
+"Hallasan": ["mountain","korea","geography","volcano","asia"],
+"Oreum": ["mountain","korea","geography","volcano","asia"],
+"Liverwort": ["plant","biology","botany","bryophyte"],
+"Hornwort": ["plant","biology","botany","bryophyte"],
+"UNESCO_Global_Geoparks": ["institution","geology","conservation","geography","united nations"],
+"Basalt": ["object","geology","science","volcano"],
+"Haenyeo": ["people","korea","heritage","women","asia"],
+"Taehwa_River": ["river","korea","geography","asia","nature"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

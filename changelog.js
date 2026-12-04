@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1570", released: "2026-12-04T18:49Z" };
+window.FOLIO_VERSION = { v: "1.1571", released: "2026-12-04T19:45Z" };
 
 window.CHANGELOG = [
   {
@@ -45,9 +45,11 @@ window.CHANGELOG = [
       "<b>885 cards about a person</b> now ask about their whole career and greatest achievements, not one moment of it.",
       "<b>763 Atlas window points</b> named after an event or a building now name the city they stand in.",
       "Uncapitalised words from other languages are now <i>italicised</i> on <b>1,885 cards</b>.",
-      "<b>68 new glossary terms</b>, with links on 27 cards; Rome and Roman open Ancient Rome in Ancient Rome cards, and three everyday words link only in their own subjects.",
+      "<b>97 new glossary terms</b>, with links on 32 cards; Rome and Roman open Ancient Rome in Ancient Rome cards, and four everyday words link only in their own subjects.",
       "Stalin, Gorbachev and Mao's Atlas windows show the borders of the state each led, and two cards gain a shaded map of their area.",
-      "About 30 cards get new pictures, dating rows, questions, quotations or an Overview, and 14 picture captions are now in English.",
+      "About 40 cards get new pictures, dating rows, questions, backgrounds, quotations or an Overview, and 14 picture captions are now in English.",
+      "Three Korea cards gain Atlas windows: Jeju shaded, Goryeo at its widest with its capital, and Baekje beside its neighbours in 370.",
+      "The <b>Korea</b> and <b>Korean Peninsula</b> labels now appear only on their own cards' Atlas windows.",
       "In Atlas windows, the chosen half of the Collection / All switch is now the answer box's soft blue instead of black.",
       "The legend above a card's Atlas window is tidier: its note now sits on its own line under the name instead of hanging beside it.",
       "Study progress now <b>syncs the moment a session ends</b>, and a device that synced late merges its study with your others instead of losing it.",
