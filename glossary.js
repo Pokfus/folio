@@ -14291,7 +14291,16 @@ window.GLOSSARY = {
 "UNESCO_Global_Geoparks": "",
 "Basalt": "",
 "Haenyeo": "",
-"Taehwa_River": ""
+"Taehwa_River": "",
+"Aphelion": "",
+"BepiColombo": "",
+"Exosphere": "",
+"Hydrogen": "",
+"Kuiper_belt": "",
+"MESSENGER": "",
+"Meteoroid": "",
+"Oort_cloud": "",
+"Pluto": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21244,7 +21253,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "House_of_Wang": "918–1392",
 "Munjong_of_Goryeo": "reigned 1046–1083",
 "Peter_Mundy": "c. 1596–1667",
-"Sŏ_Hŭi": "942–998"
+"Sŏ_Hŭi": "942–998",
+"BepiColombo": "2018–",
+"MESSENGER": "2004–2015"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -30904,7 +30915,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mercury_(planet)": ["Mercury"],
 "Venus_(planet)": ["Venus"],
 "Mars_(planet)": ["Mars"],
-"Neptune_(planet)": ["Neptune"]
+"Neptune_(planet)": ["Neptune"],
+"Kuiper_belt": ["Kuiper Belt"],
+"Meteoroid": ["meteoroids"],
+"Oort_cloud": ["Oort Cloud"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -45500,7 +45514,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "UNESCO_Global_Geoparks": ["institution","geology","conservation","geography","united nations"],
 "Basalt": ["object","geology","science","volcano"],
 "Haenyeo": ["people","korea","heritage","women","asia"],
-"Taehwa_River": ["river","korea","geography","asia","nature"]
+"Taehwa_River": ["river","korea","geography","asia","nature"],
+"Aphelion": ["concept","science","astronomy","orbits"],
+"BepiColombo": ["spacecraft","science","astronomy","mercury"],
+"Exosphere": ["concept","science","astronomy","mercury"],
+"Hydrogen": ["concept","science","chemistry","astronomy"],
+"Kuiper_belt": ["object","science","astronomy","solar system","dwarf planets"],
+"MESSENGER": ["spacecraft","science","astronomy","mercury"],
+"Meteoroid": ["object","science","astronomy","solar system"],
+"Oort_cloud": ["object","science","astronomy","solar system"],
+"Pluto": ["object","science","astronomy","solar system","dwarf planets"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
