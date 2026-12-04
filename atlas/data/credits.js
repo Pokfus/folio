@@ -7,7 +7,7 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-11-28T04:14:30.105Z",
+ "generated": "2026-12-04T05:39:28.498Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
  "filesRead": 683,
  "sources": [
