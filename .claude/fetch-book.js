@@ -7185,7 +7185,10 @@ const BOOKS = {
         "titles with no numbering anywhere. Two unnumbered collections of different sizes in " +
         "different orders have nothing to pair on, and matching them fable by fable would mean " +
         "several hundred judgements made by eye, which " +
-        "would be guesswork rather than editing. Better to say so than to guess three hundred times.",
+        "would be guesswork rather than editing. Better to say so than to guess three hundred times. " +
+        "The edition's title page promises fifty illustrations by Harrison Weir; the <b>43</b> " +
+        "woodcuts that head their fables in the scan on Wikimedia Commons are here, each after its " +
+        "fable's first paragraph, because a picture here can only follow one. The frontispiece is not.",
     ],
 
     /* ---------- ONE FABLE, ONE CHAPTER — 313 of them, the most on the shelf ----------
@@ -7214,7 +7217,8 @@ const BOOKS = {
        distinguishing two tabs even on a wide screen.
 
        THE EDITION'S OWN FRONT MATTER IS NOT IMPORTED — its Preface, its Life of Æsop and its list of
-       illustrations. That is the Republic's precedent, where the 1901 printing's added introduction
+       illustrations (Weir's woodcuts themselves are put back beside their fables, Dec 2026 —
+       .claude/book-figures.json and docs/library-feature.md "A book's own pictures"). That is the Republic's precedent, where the 1901 printing's added introduction
        was left behind and what was taken was the translation; here the ground is the same and one
        more besides, that chapter 0 already covers the history in prose written for a reader now, and
        Townsend's preface is confident about Aesop's biography in a way the evidence does not support.

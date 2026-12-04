@@ -1457,6 +1457,13 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   put a picture AFTER a paragraph, and a frontispiece precedes the text), the facsimiles and the cover medallions. Map
   titles are lettered inside the frames, several maps carry none, so label and caption are empty; the two engravings
   carry their printed caption line. No `pageWidth`.
+  *Aesop's Fables* (Dec 2026; 43 of Harrison Weir's woodcuts in Townsend's Routledge edition). They are the Commons
+  files the Wikisource transcription shows: 41 are cut from Commons' djvu of the scan, and pp. 31 and 33 are higher-resolution
+  crops of the same Internet Archive copy. Each woodcut heads its fable above the title, and every chapter is one fable,
+  so each goes after ¶1 (the nearer boundary going forward), anchored by its shortest unique opening run. There are no
+  captions; the fable title is the heading. Template matching put the scan's measure at 558–569 px of the djvu crops,
+  and every picture meets it except four narrow ones, which carry their own measured `pageWidth` (pp. 33, 103, 129, 161).
+  Left out: the frontispiece (no place before the text), the binding and the p. xxiv tailpiece.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
