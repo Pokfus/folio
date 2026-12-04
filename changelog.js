@@ -46,7 +46,7 @@ window.CHANGELOG = [
       "<b>193 cards gain a picture</b> across Russia, the United States, India, Japan, the Second World War, Astronomy and Palaeontology.",
       "Dates on <b>133 United States cards</b> now cite their sources, and dates no source backs are removed.",
       "On the <b>24 battle and war cards</b> with an Overview, the dating section no longer repeats the result the Overview states.",
-      "Dates on <b>135 India cards</b> now cite their sources, and dates no source backs are removed.",
+      "Dates on <b>180 India cards</b> now cite their sources, and dates no source backs are removed.",
     ],
   },
   {
