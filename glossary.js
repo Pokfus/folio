@@ -19717,7 +19717,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yue_Fei": "1103–1142",
 "Battle_of_Caishi": "1161",
 "Drogön_Chögyal_Phagpa": "1235–1280",
-"Fifth_Dynasty_of_Egypt": "c. 2498 – 2345 BCE",
+"Fifth_Dynasty_of_Egypt": "c. 2494 – 2345 BCE",
 "Eleventh_Dynasty_of_Egypt": "c. 2150 – 1991 BCE",
 "Twelfth_Dynasty_of_Egypt": "c. 1991 – 1802 BCE",
 "Theatre_of_Pompey": "built 55 BCE",

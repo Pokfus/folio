@@ -344,7 +344,7 @@ from main on 2026-12-04, with the second hundred's 33 protected cards in the blo
 | B9 | Early Dynastic Egypt (`eg-early-dynastic`) | `eg-081`–`eg-090` | 10 | 62 | 55 | **done 2026-11-29** |
 | B10 | The Old Kingdom (`eg-old-kingdom`) | `eg-091`–`eg-100` | 10 | 72 | 49 | **done 2026-11-29** |
 | B11 | The Old Kingdom (`eg-old-kingdom`) | `eg-101`–`eg-110` | 10 | 76 | 43 | **done 2026-12-04** |
-| B12 | The Old Kingdom (`eg-old-kingdom`) | `eg-111`–`eg-120` | 10 | 68 | 49 | — |
+| B12 | The Old Kingdom (`eg-old-kingdom`) | `eg-111`–`eg-120` | 10 | 68 | 49 | **done 2026-12-04** |
 | B13 | The Old Kingdom (`eg-old-kingdom`) | `eg-121`–`eg-130` | 10 | 67 | 49 | — |
 | B14 | The Old Kingdom (`eg-old-kingdom`) | `eg-131`–`eg-140` | 10 | 60 | 40 | — |
 | B15 | The First Intermediate Period (`eg-first-intermediate`) | `eg-141`–`eg-150` | 10 | 64 | 36 | — |
@@ -481,6 +481,7 @@ none.
 - B9: `eg-081` none; `eg-082` ok; `eg-083` none; `eg-084` none; `eg-085` ok; `eg-086` none; `eg-087` none; `eg-088` none; `eg-089` none; `eg-090` none (as each agent judged).
 - B10: `eg-091` ok; `eg-092` none; `eg-093` ok; `eg-094` none; `eg-095` ok; `eg-096` none; `eg-097` **fix the description** (names its photographer); `eg-098` none; `eg-099` ok; `eg-100` none (as each agent judged).
 - B11: `eg-101` ok; `eg-102` ok; `eg-103` ok; `eg-104` ok; `eg-105` none; `eg-106` ok; `eg-107` **replace** (a lantern slide with a handwritten label burned in; the glossary's Louvre sphinx head would serve); `eg-108` ok; `eg-109` ok; `eg-110` ok (as each agent judged).
+- B12: `eg-111` ok; `eg-112` ok; `eg-113` none (a photo of the site or the Wall of the Crow would serve); `eg-114` none; `eg-115` none; `eg-116` none; `eg-117` none; `eg-118` none; `eg-119` ok (probably the Abusir greywacke head); `eg-120` none (as each agent judged).
 
 ## Glossary candidates
 
@@ -1018,3 +1019,33 @@ the row confirmed. **Chronology**: no new provisional period touched. **Spelling
 `eg-105`'s line is AERA's range, not Shaw's; `eg-107`'s and `eg-108`'s protected figures are printed for those kings on no
 Shaw page reached (the neighbours' figures and the ministry's, respectively); `eg-104`'s "Active" is Khufu's reign lent to
 his vizier.
+
+### B12 — `eg-111`–`eg-120`, the Old Kingdom: Menkaure to Abu Gorab (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; of 98 cited URLs (54 distinct) one answered 403 (`eg-114`'s PNAS DOI, the publisher's bot wall; the article
+is open), no citation mismatch; every field equal to its draft after the apply. Five of the ten are protected (`eg-111`,
+`116`, `117`, `119`, and `eg-118`'s dynasty span is Shaw's): no date line in the protected patches, the 45 lines diffed after
+the apply (none differs). Lead edits before the apply: `eg-111`'s "which would allow him about 18 years" (the agent's own
+subtraction) replaced by the Met's dated statue as another reckoning; `eg-119`'s "That puts him about 2494 – 2487 BCE on the
+conventional table" reworded as a count from the dynasty's start, since Shaw's printing names no Userkaf. Eight glossary
+entries rewritten; `Fifth_Dynasty_of_Egypt`'s date corrected from 2498 to Shaw's 2494. Edwards (Digital Library of India)
+and Waddell's Manetho gone from every card that cited them.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-111` Menkaure | 3 | 8 → 7 | Protected line kept; Manetho's Mencheres and 63 years and Edwards's 18-year estimate dropped with their sources; the dynasty span as a date gone; Herodotus's Mycerinus told in his voice |
+| `eg-112` Pyramid of Menkaure | 4 | 7 → 8 | The dynasty span and the sizes struck from the line, now empty (no page dates the building); Edwards's base and heights dropped |
+| `eg-113` Heit el-Ghurab | 5 | 6 → 6 | The dynasty span struck, the line empty; AERA's "c. 2600 BC" city kept in prose as the excavators' figure; a phrasing that gave away the answer's translation rewritten |
+| `eg-114` construction of the Egyptian pyramids | 3 | 8 → 8 | The dynasty span and Khufu's reign struck, the line empty; figures resting on an OCR of Lehner dropped |
+| `eg-115` Diary of Merer | 4 | 9 → 6 | Khufu's reign struck, the line empty; the papyri dated in prose by their own regnal year, unconverted; Hawass cited from IFAO's own PDF |
+| `eg-116` Hetepheres I | 4 | 6 → 7 | Protected (empty) line kept; Der Manuelian's pages corrected from Crossref; wife of Sneferu and mother of Khufu told from the carrying chair's titles |
+| `eg-117` Khentkaus I | 5 | 5 → 7 | Protected (empty) line kept; "the Fourth Pyramid" and the "sarcophagus-shaped superstructure" dropped (AERA describes a square mastaba); the Westcar link told as the early scholars' |
+| `eg-118` 5th Dynasty of Egypt | 3 | 7 → 8 | Unas's reign struck as a second row; Shaw's c. 2494 – 2345 BCE kept; Waddell, Edwards, Petrie and Breasted out, Cory, Bárta and Nolan in |
+| `eg-119` Userkaf | 4 | 7 → 8 | Protected line kept; Manetho's 28 years, the Heliopolitan priesthood and "the first of its kind" dropped as unsourced; Turin and Manetho's seven years from Verner |
+| `eg-120` Abu Gorab | 5 | 5 → 5 | The dynasty span struck, the line empty; all five sources replaced; the court's size, the basins and the "blood channels" dropped as unsourced |
+
+Read by eye. **Myth register**: Herodotus on Mycerinus confirmed (`eg-111`); the Westcar tale of the three sons of Ruddedet
+told as literature in `eg-117`, `eg-118`, `eg-119`. **Spellings**: no variant. **For the owner**: `eg-111`'s line mixes
+the ministry's 2532 with an 18-year length that no open page prints with it; `eg-119`'s figures are counted from the dynasty's
+start, not printed by Shaw for Userkaf; `eg-116`'s and `eg-117`'s lines stay empty as protected.

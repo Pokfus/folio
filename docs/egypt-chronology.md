@@ -271,6 +271,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Meidum Pyramid built (the ministry's date) | c. 2613 – 2589 BCE | the Ministry of Tourism and Antiquities (`eg-100`) |
 | the Giza pyramids built (AERA's historical range, not Shaw's) | c. 2551 – 2472 BCE | AERA (`eg-105`) |
 | Khufu's first boat (the INA's date) / found | c. 2500 BCE / 1954 | the Institute of Nautical Archaeology (`eg-106`) |
+| the Fifth Dynasty (conventional) | c. 2494 – 2345 BCE | the Art Institute of Chicago, after Shaw (`eg-118`) |
 
 ## Chronology pins
 
@@ -381,4 +382,5 @@ eg-098: 2613; 2494
 eg-100: 2613; 2589
 eg-105: 2551; 2472
 eg-106: 2500; 1954
+eg-118: 2494; 2345
 ```
