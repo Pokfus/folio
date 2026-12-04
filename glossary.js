@@ -14108,7 +14108,35 @@ window.GLOSSARY = {
 "Federalism_in_India": "",
 "Crocodilopolis": "",
 "Ministry_of_Tourism_and_Antiquities": "",
-"Phoenix_(mythology)": ""
+"Phoenix_(mythology)": "",
+"Report_on_an_Investigation_of_the_Peasant_Movement_in_Hunan": "",
+"Politburo_of_the_Chinese_Communist_Party": "",
+"Secretariat_of_the_Chinese_Communist_Party": "",
+"Peng_Dehuai": "",
+"Xu_Zheng_(Eastern_Wu)": "",
+"Huainan_Kingdom": "",
+"Liu_An": "",
+"Shen_Kuo": "",
+"Lodestone": "",
+"Selden_Map": "",
+"Jiaolong": "",
+"Pig_dragon": "",
+"Leto": "",
+"Homeric_Hymns": "",
+"Temple_of_Apollo_(Delphi)": "",
+"Python_(mythology)": "",
+"Sicyon": "",
+"Apulia": "",
+"Amatrice": "",
+"Norcia": "",
+"Rieti": "",
+"Saepinum": "",
+"Adriatic_Sea": "",
+"Gaius_(jurist)": "",
+"Luke_the_Evangelist": "",
+"Acts_of_the_Apostles": "",
+"Paul_the_Apostle": "",
+"Battle_of_the_Silarius_River": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21008,7 +21036,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dominion_of_India": "1947–1950",
 "Constituent_Assembly_of_India": "1946–1950",
 "Constitution_of_India": "1949–1950",
-"Directive_Principles_in_India": "1950"
+"Directive_Principles_in_India": "1950",
+"Report_on_an_Investigation_of_the_Peasant_Movement_in_Hunan": "1927",
+"Peng_Dehuai": "1898–1974",
+"Xu_Zheng_(Eastern_Wu)": "3rd century CE",
+"Liu_An": "c. 179–122 BCE",
+"Shen_Kuo": "1031–1095",
+"Gaius_(jurist)": "2nd century CE",
+"Battle_of_the_Silarius_River": "71 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -25309,7 +25344,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "National_Assembly_(France)": ["French National Assembly"],
 "Himalayas": ["Himalaya","Himalayan"],
 "Tarim_Basin": ["Tarim basin"],
-"Yangtze": ["Yangtze River","Chang Jiang"],
+"Yangtze": ["Yangtze River","Chang Jiang","Yangzi"],
 "Yellow_River": ["Huang He"],
 "Oolite": ["oolitic","oolitic limestone","oolites"],
 "Iron_oxide": ["iron oxides"],
@@ -25520,7 +25555,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mosquito": ["mosquitoes"],
 "Yarrow": ["milfoil"],
 "Joseon": ["Joseon dynasty"],
-"Feng_shui": ["geomancy","geomantic"],
+"Feng_shui": ["geomancy","geomantic","geomancer","geomancers"],
 "Gyeongbokgung": ["Gyeongbok Palace"],
 "Ise_Grand_Shrine": ["Ise"],
 "Macedonia_(ancient_kingdom)": ["Macedon","ancient Macedonia"],
@@ -30511,7 +30546,24 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Directive_Principles_in_India": ["Directive Principles of State Policy","Directive Principles","DPSP"],
 "Federalism_in_India": ["Indian federalism","Federal system of India"],
 "Phoenix_(mythology)": ["phoenix"],
-"Ancient_Rome": ["Roman"]
+"Ancient_Rome": ["Roman"],
+"Report_on_an_Investigation_of_the_Peasant_Movement_in_Hunan": ["Hunan Report"],
+"Politburo_of_the_Chinese_Communist_Party": ["Political Bureau of the Chinese Communist Party","CCP Politburo"],
+"Secretariat_of_the_Chinese_Communist_Party": ["Secretariat of the Central Committee of the Chinese Communist Party","CCP Secretariat"],
+"Peng_Dehuai": ["P'eng Te-huai"],
+"Xu_Zheng_(Eastern_Wu)": ["Xu Zheng"],
+"Huainan_Kingdom": ["Huainan","Kingdom of Huainan"],
+"Shen_Kuo": ["Shen Kua"],
+"Lodestone": ["lodestones","loadstone"],
+"Jiaolong": ["jiao","jiao dragon","kiao-lung"],
+"Pig_dragon": ["pig-dragon","pig-dragons","pig dragons"],
+"Homeric_Hymns": ["Homeric Hymn"],
+"Temple_of_Apollo_(Delphi)": ["Delphi temple","temple of Apollo at Delphi"],
+"Sicyon": ["Sicyonian","Sikyon"],
+"Apulia": ["Puglia"],
+"Norcia": ["Nursia"],
+"Rieti": ["Reate"],
+"Adriatic_Sea": ["Adriatic"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -30803,7 +30855,8 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "1946_Cabinet_Mission_to_India": true,
 "Interim_Government_of_India": true,
 "Independence_Day_(India)": true,
-"Phoenix_(mythology)": true
+"Phoenix_(mythology)": true,
+"Jiaolong": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -44915,7 +44968,35 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Federalism_in_India": ["concept","law","politics","india"],
 "Crocodilopolis": ["place","city","egypt","faiyum","religion"],
 "Ministry_of_Tourism_and_Antiquities": ["institution","government","egypt","archaeology","tourism"],
-"Phoenix_(mythology)": ["creature","mythology","religion","greece","egypt"]
+"Phoenix_(mythology)": ["creature","mythology","religion","greece","egypt"],
+"Report_on_an_Investigation_of_the_Peasant_Movement_in_Hunan": ["text","history","politics","communism","china"],
+"Politburo_of_the_Chinese_Communist_Party": ["institution","politics","government","communism","china"],
+"Secretariat_of_the_Chinese_Communist_Party": ["institution","politics","government","communism","china"],
+"Peng_Dehuai": ["person","military","politics","communism","china"],
+"Xu_Zheng_(Eastern_Wu)": ["person","scholar","mythology","three kingdoms","china"],
+"Huainan_Kingdom": ["state","kingdom","history","han dynasty","china"],
+"Liu_An": ["person","ruler","writer","han dynasty","china"],
+"Shen_Kuo": ["person","scholar","science","song dynasty","china"],
+"Lodestone": ["mineral","geology","science","physics","navigation"],
+"Selden_Map": ["artefact","navigation","history","ming dynasty","china"],
+"Jiaolong": ["creature","mythology","folklore","china"],
+"Pig_dragon": ["art","prehistory","neolithic","mythology","china"],
+"Leto": ["deity","mythology","religion","greece"],
+"Homeric_Hymns": ["text","literature","poetry","religion","greece","archaic"],
+"Temple_of_Apollo_(Delphi)": ["building","religion","archaeology","greece","archaic"],
+"Python_(mythology)": ["creature","mythology","religion","greece"],
+"Sicyon": ["city","place","history","greece"],
+"Apulia": ["region","place","geography","history","italy"],
+"Amatrice": ["city","place","geography","geology","italy"],
+"Norcia": ["city","place","history","geography","italy"],
+"Rieti": ["city","place","history","italy"],
+"Saepinum": ["city","place","archaeology","history","italy","rome"],
+"Adriatic_Sea": ["sea","place","geography","europe","italy"],
+"Gaius_(jurist)": ["person","law","history","rome"],
+"Luke_the_Evangelist": ["person","religion","christianity","history"],
+"Acts_of_the_Apostles": ["text","religion","christianity","history"],
+"Paul_the_Apostle": ["person","religion","christianity","history","rome"],
+"Battle_of_the_Silarius_River": ["battle","event","history","warfare","rome","classical"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
