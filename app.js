@@ -15448,6 +15448,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       form: "Tales and fiction",
       translator: "George Fyler Townsend",
       edition: "George Routledge and Sons, London, 1867",
+      /* 43 of Harrison Weir's woodcuts, each after its fable's first paragraph (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       /* The fourth licence here that needs no qualification at all, after the Republic, the Analects
          and the Peloponnesian War — and the shortest, because both layers are long gone and neither
          carries a modern editorial layer of the kind the Histories and the Meditations' Greek do. */
@@ -20360,6 +20363,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 1, label: "Volume I", note: "The Preface and chapters I–XXXIX — boyhood, West Point, the Mexican War, Fort Donelson, Shiloh, Vicksburg" },
         { n: 2, label: "Volume II", note: "Chapters XL–LXX, the Conclusion and the Appendix — Chattanooga, the Virginia campaign of 1864, Appomattox" },
       ],
+      /* 43 maps and two engravings of the first edition, back where the scans set them (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
     },
     {
       id: "fdr-fireside-chats-speeches",
@@ -20965,6 +20971,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       form: "Law and politics",
       /* NO `translator`: written in English. */
       edition: "Notes on the State of Virginia, a new edition prepared by the author, J. W. Randolph, Richmond, 1853",
+      /* The four plates and the syphon figure of the 1853 edition (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       /* No limit to state: written 1781–83, its author dead since 1826, this printing of 1853. Wikisource's proofread
          transcription of Randolph's edition, set from Jefferson's own annotated copy. See .claude/fetch-book.js. */
       rights:

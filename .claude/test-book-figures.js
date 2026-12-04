@@ -203,7 +203,7 @@ const ready = (page) => page.waitForSelector(".bk-prose p", { timeout: 20000 });
 
   /* ---- 5. a book with no pictures asks for no figures file ---- */
   asked.length = 0;
-  const p2 = await open(ctx, "#book/aesop-fables/1");
+  const p2 = await open(ctx, "#book/zhuangzi/1"); // Aesop gained its woodcuts in Dec 2026
   await ready(p2);
   check("a book with no pictures asks for no figures file", !asked.some((u) => u.startsWith("/books/figures/")), JSON.stringify(asked.filter((u) => u.startsWith("/books"))));
   check("…and draws none", (await p2.$$(".bk-fig")).length === 0);

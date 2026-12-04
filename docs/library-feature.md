@@ -1448,6 +1448,28 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   measure. Figs. 72–76 follow one paragraph (the block of four steps back past an empty line the chapter repeats);
   Fig. 63 stands where the transcription splits a printed paragraph mid-sentence, Fig. 71 in one it holds as a loose
   paragraph and a bare run — both measured on the printed paragraph. Labels and captions are the printed ones.
+  *Personal Memoirs of U. S. Grant* (Dec 2026; 45 pictures — all 43 maps of the Webster first edition, 1885–86, and
+  the etchings of Grant's birthplace and of McLean's house). The Commons files are crops from the Internet Archive scans
+  of that edition (`personalmemoirsof01gran`, `personalmemoirso02gran_1`), so Gutenberg's own copies are passed over.
+  Every map is a full page between two pages of text that runs on across it; the break was found in this text from the
+  scan's hOCR page index (the last 40 letters before the map) and each picture goes to the nearer end of that paragraph
+  — usually a paragraph from where Gutenberg puts its copy. Left out: the two frontispiece portraits (the table can only
+  put a picture AFTER a paragraph, and a frontispiece precedes the text), the facsimiles and the cover medallions. Map
+  titles are lettered inside the frames, several maps carry none, so label and caption are empty; the two engravings
+  carry their printed caption line. No `pageWidth`.
+  *Aesop's Fables* (Dec 2026; 43 of Harrison Weir's woodcuts in Townsend's Routledge edition). They are the Commons
+  files the Wikisource transcription shows: 41 are cut from Commons' djvu of the scan, and pp. 31 and 33 are higher-resolution
+  crops of the same Internet Archive copy. Each woodcut heads its fable above the title, and every chapter is one fable,
+  so each goes after ¶1 (the nearer boundary going forward), anchored by its shortest unique opening run. There are no
+  captions; the fable title is the heading. Template matching put the scan's measure at 558–569 px of the djvu crops,
+  and every picture meets it except four narrow ones, which carry their own measured `pageWidth` (pp. 33, 103, 129, 161).
+  Left out: the frontispiece (no place before the text), the binding and the p. xxiv tailpiece.
+  *Notes on the State of Virginia* (Dec 2026; the 1853 Randolph edition's four plates and its syphon figure). The plates
+  are printed as a section after the Translations of notes, and the text names none of them, so they keep that place:
+  after the last paragraph of the last part, in plate order, each labelled "No. 1."–"No. 4." as printed above it. The
+  title page's "plates never before published" is the evidence that they are this printing's own. The syphon figure
+  heads a paragraph of Query VI and goes to the end of the paragraph before. Its `pageWidth` (1,413) is measured off the
+  page-53 scan by template match. Left out: the folding map, which the transcription lacks.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
