@@ -252,6 +252,7 @@ rows for the stories `eg-101`–`eg-200` tell, each PROVISIONAL until the batch 
 | Mycerinus the just king | Mycerinus reopening the temples, given six years by the oracle of Buto, burying his daughter in a gilded wooden cow at Saïs (Herodotus 2.129–133, c. 430 BCE); the Greek tale that the courtesan Rhodopis built the third pyramid, which Herodotus himself rejects (2.134) — **provisional, B11–B20** | — | `eg-111`, `eg-112` | — |
 | Nitocris | a queen who avenged her brother by drowning his murderers at a feast in an underground hall, then threw herself into a room of ashes (Herodotus 2.100, c. 430 BCE); Manetho's Nitocris, the last ruler of the Sixth Dynasty, "the noblest and loveliest woman of her time", builder of the third pyramid (Africanus's excerpt); the Turin King List's Neitiqerty, read since Ryholt (2000) as a male king whose name was misread — **provisional, B11–B20** | — | `eg-128` | `eg-801` |
 | Pepi II's long reign | Manetho's Phiops, who came to the throne at six and reigned to his hundredth year (Africanus's excerpt); the Turin King List's figure, damaged, read as 90 and more years; the highest year his monuments attest is far lower, and some scholars give him some 64 years — **provisional, B11–B20** | — | `eg-131`, `eg-128` | — |
+| Teti murdered by his guards | Manetho's Othoes, first king of the Sixth Dynasty, "killed by his guards" (Syncellus's excerpt, Cory 1876); the identification with Teti is modern, and the erased names of some of his officials and his hasty burial are read as signs of court trouble, firm evidence lacking — **provisional, B11–B20** | — | `eg-129` | — |
 | Famine in the First Intermediate Period | Ankhtifi's tomb at el-Moalla: all Upper Egypt dying of hunger and people eating their children, the nomarch alone feeding them (his autobiography, contemporary); read as a record of famine, and of the 4.2-kiloyear drought, or as a stock boast of the good official in hard times — **provisional, B11–B20** | — | `eg-150`, `eg-139`, `eg-153` | — |
 | The Admonitions of Ipuwer as history | a sage's lament of a land upside down, "the river is blood", servants become masters; one copy, Papyrus Leiden I 344, of the Nineteenth Dynasty, composed in the Middle Kingdom or later; read by some as an eyewitness of the First Intermediate Period (Gardiner 1909) and by others as a description of the plagues of the Exodus — both readings of a literary text, now read by most as literature with a topos of chaos — **provisional, B11–B20** | `eg-160` | `eg-153`, `eg-159` | — |
 | The Teaching for King Merykara | a king of Heracleopolis, a Khety, instructing his son Merykara on kingship, the Asiatics and the sack of Thinis; copies of the Eighteenth Dynasty (papyri in St Petersburg, Moscow and Copenhagen); composed in the Heracleopolitan period or, in another view, in the Twelfth Dynasty as literature — **provisional, B11–B20** | `eg-162` | `eg-141`, `eg-144`, `eg-145`, `eg-165`, `eg-169` | — |
@@ -345,7 +346,7 @@ from main on 2026-12-04, with the second hundred's 33 protected cards in the blo
 | B10 | The Old Kingdom (`eg-old-kingdom`) | `eg-091`–`eg-100` | 10 | 72 | 49 | **done 2026-11-29** |
 | B11 | The Old Kingdom (`eg-old-kingdom`) | `eg-101`–`eg-110` | 10 | 76 | 43 | **done 2026-12-04** |
 | B12 | The Old Kingdom (`eg-old-kingdom`) | `eg-111`–`eg-120` | 10 | 68 | 49 | **done 2026-12-04** |
-| B13 | The Old Kingdom (`eg-old-kingdom`) | `eg-121`–`eg-130` | 10 | 67 | 49 | — |
+| B13 | The Old Kingdom (`eg-old-kingdom`) | `eg-121`–`eg-130` | 10 | 67 | 49 | **done 2026-12-04** |
 | B14 | The Old Kingdom (`eg-old-kingdom`) | `eg-131`–`eg-140` | 10 | 60 | 40 | — |
 | B15 | The First Intermediate Period (`eg-first-intermediate`) | `eg-141`–`eg-150` | 10 | 64 | 36 | — |
 | B16 | The First Intermediate Period (`eg-first-intermediate`) | `eg-151`–`eg-160` | 10 | 61 | 42 | — |
@@ -482,6 +483,7 @@ none.
 - B10: `eg-091` ok; `eg-092` none; `eg-093` ok; `eg-094` none; `eg-095` ok; `eg-096` none; `eg-097` **fix the description** (names its photographer); `eg-098` none; `eg-099` ok; `eg-100` none (as each agent judged).
 - B11: `eg-101` ok; `eg-102` ok; `eg-103` ok; `eg-104` ok; `eg-105` none; `eg-106` ok; `eg-107` **replace** (a lantern slide with a handwritten label burned in; the glossary's Louvre sphinx head would serve); `eg-108` ok; `eg-109` ok; `eg-110` ok (as each agent judged).
 - B12: `eg-111` ok; `eg-112` ok; `eg-113` none (a photo of the site or the Wall of the Crow would serve); `eg-114` none; `eg-115` none; `eg-116` none; `eg-117` none; `eg-118` none; `eg-119` ok (probably the Abusir greywacke head); `eg-120` none (as each agent judged).
+- B13: `eg-121` none; `eg-122` ok (a Met statue group); `eg-123` none; `eg-124` none; `eg-125` ok; `eg-126` none; `eg-127` none; `eg-128` none; `eg-129` ok; `eg-130` none (as each agent judged).
 
 ## Glossary candidates
 
@@ -1049,3 +1051,37 @@ Read by eye. **Myth register**: Herodotus on Mycerinus confirmed (`eg-111`); the
 told as literature in `eg-117`, `eg-118`, `eg-119`. **Spellings**: no variant. **For the owner**: `eg-111`'s line mixes
 the ministry's 2532 with an 18-year length that no open page prints with it; `eg-119`'s figures are counted from the dynasty's
 start, not printed by Shaw for Userkaf; `eg-116`'s and `eg-117`'s lines stay empty as protected.
+
+### B13 — `eg-121`–`eg-130`, the Old Kingdom: the Westcar Papyrus to Pepi I (2026-12-04)
+
+Five agents, two cards each; every draft read by eye, prechecked, spell-checked and footnote-checked before `batch.sh`
+applied it; all 89 cited URLs (38 distinct) answered 2xx, no citation mismatch; every field equal to its draft after the
+apply. Six are protected (`eg-122`, `125`, `126`, `129`, `130`, and `eg-128`'s dynasty span is Shaw's): no date line in the
+protected patches, the 45 lines diffed after the apply (none differs). **A new chronology source**: the Bibliotheca
+Alexandrina's *Ancient Egyptian Kings List*, after Shaw (2000), prints a reign for every king the Art Institute's table
+leaves out (Userkaf, Sahure, Nyuserre, Unas, Pepi I and II, the Intefs, every Middle Kingdom king); it now stands beside the
+Art Institute in the agents' brief. Lead edits: three sentences and two phrasings that opened on a number word reworded
+(`eg-121`, `eg-126`, `eg-127`); `eg-125`'s Ptahshepses phrasing replaced by its L-shaped temple (`eg-123` keeps the
+hairdresser-vizier); `eg-130` sent back to cite the Bibliotheca Alexandrina for its 2321–2287, which no page it had cited
+printed; "third millennium" set to "3rd millennium" in `eg-122` and `Sahure` (`check-style`). Eight glossary entries
+rewritten. Edwards and Waddell gone from every card that cited them.
+
+| card | bar | sources | the main changes |
+|---|---|---|---|
+| `eg-121` Westcar Papyrus | 4 | 7 → 6 | The copy dated by the Berlin museum's own record, c. 1645 – 1550 BCE; "Acquired 1886" dropped; the tales told as literature composed between the Middle Kingdom and the Second Intermediate Period, Djedi's severed heads its main clue |
+| `eg-122` Sahure | 4 | 7 → 6 | Protected line kept, Shaw's (the Thesaurus Linguae Aegyptiae); Berlin's and the Met's other reckonings attributed; the Palermo Stone's Punt entry and the Syrian bears as new clues |
+| `eg-123` Abusir | 4 | 7 → 6 | The dynasty span struck, the line empty; the cemetery from the Second Dynasty to a Saite shaft tomb of 529 or 528 BCE, in prose |
+| `eg-124` Abusir Papyri | 5 | 6 → 6 | The dynasty span struck, the line empty (the archive is dated only by the kings it names, Isesi to Teti); the phyle rosters, inventories and supply accounts |
+| `eg-125` Nyuserre Ini | 5 | 6 → 6 | Protected line kept, Shaw's (the Bibliotheca Alexandrina); Edwards out; the sun temple left to `eg-120`; the borrowed causeway and the family's monuments finished |
+| `eg-126` Unas | 4 | 7 → 7 | Protected line kept, Shaw's; Manetho's Onnos from Cory; the famine reliefs hedged against Sahure's; Khufu's reused hippopotamus blocks and the Elephantine granite shipment |
+| `eg-127` Pyramid Texts | 3 | 7 → 8 | Two reigns as "First carved" and "First phase ends" struck, the line empty, the reigns in prose; Edwards's "blue pigment" corrected from Maspero 1894 (green); Ibi's copy and Hays's older-than-the-carving view |
+| `eg-128` 6th Dynasty of Egypt | 4 | 7 → 7 | Shaw's span kept; three phrasings that reused siblings' clues replaced; Nitocris told as Herodotus's, the Turin list's Neitiqerty as a disputed male king's name (Mahieu 2025) |
+| `eg-129` Teti | 4 | 6 → 6 | Protected line kept, Shaw's; Waddell replaced by Cory (Othoes "killed by his guards", told in Manetho's voice); the South Saqqara Stone's 12 years beside it |
+| `eg-130` Pepi I | 4 | 7 → 7 | Protected line kept, now cited to the Bibliotheca Alexandrina; Men-nefer's name passing to Memphis, Khui's daughters, the Hammamat jubilee as clues; Waddell, Edwards and Hays out |
+
+Read by eye. **Myth register**: the Westcar row confirmed with the copy date (`eg-121`); Nitocris told in Herodotus's
+voice (`eg-128`, `eg-801` keeps the card); Pepi II's long reign counted three ways (the Elephantine inscription's 60, Turin's
+90, Manetho's hundredth year; `eg-128`) — the row is widened; a new provisional row for Manetho's murdered Othoes, the
+identification with Teti modern (`eg-129`). **Spellings**: Onnos and Othoes are Manetho's, named as his. **For the owner**:
+`eg-130`'s and `eg-125`'s lines now rest on the Bibliotheca Alexandrina's printing of Shaw; the Art Institute prints the Old
+Kingdom to 2125 BCE while the collection's period row says 2160 (`eg-128`'s notes).
