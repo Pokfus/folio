@@ -13731,6 +13731,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      or more from Chaucer, Bede, Marco Polo, Ibn Battuta, Gibbon, Einhard and Gregory of Tours, read beside it, this dark
      ochre stands 12.0 from its nearest, Vyasa, 29.9 from the nearest of those, and reads 4.64:1. */
   "Jean Froissart": "#815301",
+  /* Dec 2026, adding Bernal Díaz's True History: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on
+     both tightest light papers, #CBC9BF and #DAD8CF), maximising the CIE76 distance from the 137 inks above. THE
+     EURIPIDES TEST: held 19 or more from the books read beside it (Columbus, Las Casas): this near-black plum stands
+     11.3 from its nearest, Petrie's Egyptian Tales, 20.4 from the nearer companion, and reads 9.81:1. */
+  "Bernal Díaz del Castillo": "#2C1930",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. */
@@ -20156,6 +20161,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       parts: [
         { n: 1, label: "1492", note: "The prologue; August–December" },
         { n: 2, label: "1493", note: "January–March" },
+      ],
+    },
+    {
+      id: "diaz-conquest-new-spain",
+      title: "The True History of the Conquest of New Spain",
+      author: "Bernal Díaz del Castillo",
+      written: "finished 1568, printed 1632",
+      year: 1568,
+      added: "2026-12-04",
+      tradition: "Renaissance and early modern",
+      form: "History",
+      translator: "John Ingram Lockhart",
+      edition: "The Memoirs of the Conquistador Bernal Diaz del Castillo, Written by Himself, Containing a True and Full Account of the Discovery and Conquest of Mexico and New Spain, translated from the Madrid edition of 1632, 2 vols., J. Hatchard and Son, London, 1844",
+      /* Díaz finished it in 1568 and died in 1584; first printed Madrid 1632; Lockhart's translation London 1844 (his
+         dates not on record, so the rights line gives none); Gutenberg 32474–32475's transcription. Maudslay's
+         translation from the manuscript (1908–16) has no transcription anywhere. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Bernal Díaz del Castillo finished this history in Guatemala in 1568 and died there in 1584; it " +
+        "was first printed at Madrid in 1632. John Ingram Lockhart's translation of that printing was published in " +
+        "London in 1844. The text is Project Gutenberg's transcription of the 1844 edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/32474",
+      /* NO `origLang`: Díaz's Spanish is not carried. The Author's Preface, then one section per chapter (I–CCXIII),
+         each titled by its own summary after its numeral, so a tab's number runs one ahead of the chapter's; the two
+         volumes of 1844 are the two parts. */
+      chapterWord: "Section",
+      count: 214,
+      total: 214,
+      parts: [
+        { n: 1, label: "Volume I", note: "The Author's Preface and chapters I–CXXXVI — the first voyages, Cortes's march, Motecusuma, Narvaez, the retreat from Mexico" },
+        { n: 2, label: "Volume II", note: "Chapters CXXXVII–CCXIII — the siege of Mexico, the march to Honduras, the later years and the conquerors" },
       ],
     },
     {

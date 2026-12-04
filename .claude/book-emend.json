@@ -716,6 +716,10 @@
   {"ch":9,"in":"text","from":"came to the same concluson in","to":"came to the same conclusion in","kind":"typo","why":"dropped letter; non-word"},
   {"ch":14,"in":"text","from":"in the same indivividual embryo","to":"in the same individual embryo","kind":"typo","why":"a syllable doubled; non-word"}
  ],
+ "diaz-conquest-new-spain": [
+  {"ch":2,"in":"text","from":"called Beruardino Miguez","to":"called Bernardino Miguez","kind":"scan misreading","why":"n read as u; non-word, the name Bernardino"},
+  {"ch":184,"in":"text","from":"one of the brigantiues with","to":"one of the brigantines with","kind":"scan misreading","why":"n read as u; non-word, 'brigantines' 128 times in the book"}
+ ],
  "diodorus-library": [
   {"ch":12,"in":"text","from":"usual punishment, fledfor refuge","to":"usual punishment, fled for refuge","kind":"run-together","why":"'fled for' run together"},
   {"ch":15,"in":"text","from":"were unworthy offirst rank","to":"were unworthy of first rank","kind":"run-together","why":"'of first' run together"},
