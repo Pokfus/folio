@@ -35,7 +35,10 @@ models (Bronk Ramsey and others 2010; Dee and others 2013 for the First Dynasty,
 *Proceedings of the Royal Society A*). The Oxford History is in copyright and is not cited from a scan:
 **a row below is taken from a page a batch read that prints the figure** — a museum or university page that
 reproduces the Oxford History's table, an open article that quotes it — and the prose says it is "the
-conventional chronology" or names whose figure it is when it is someone else's.
+conventional chronology" or says that another chronology or model differs ("a radiocarbon model puts it…", "an older
+table gives…"), and the footnote names whose it is. **The prose never names a modern scholar** (2026-12-05, on
+request: "Richard Parker combined it…", "Rolf Krauss put it…", "Dee and others' model" are faults; `B.modern-scholar`,
+`.claude/scholar-names.js`, docs/card-authoring.md "Background").
 
 | case | write | not | why |
 |---|---|---|---|
@@ -46,13 +49,13 @@ conventional chronology" or names whose figure it is when it is someone else's.
 | a period or dynasty's dates | the conventional range, e.g. the Old Kingdom `c. 2686 – 2160 BCE`, with "on the conventional chronology" in prose | a dynasty's dates as if recorded | a dynasty is Manetho's scheme (c. 280 BCE) laid on a reckoning |
 | a dynasty or reign AS a date | the years themselves, with the dynasty in prose ("under Sneferu, c. 2613 – 2589 BCE on the conventional chronology") | `Sneferu's reign`, `Old Kingdom`, `Dynasty 2` as a label or a value | a label names no man, place, text, dynasty or state (`D.eg-dynasty`, `D.eg-name?`) |
 | a regnal year | the year as the source gives it ("year 13 of Den") in prose; a BCE year only where a page prints it | a BCE year computed by the writer | a conversion is a figure no source gives |
-| a radiocarbon result | the range as published, with its probability where given and whose model it is ("Dee and others' model, 68%"): `c. 3111 – 3045 BCE` on the line, the model named in prose | a modelled range as the conventional date; a mean as a year | radiocarbon is a measurement with an interval, not a year |
+| a radiocarbon result | the range as published, with its probability where given ("one radiocarbon model, 68%"): `c. 3111 – 3045 BCE` on the line, the model's authors in the footnote only | a modelled range as the conventional date; a mean as a year | radiocarbon is a measurement with an interval, not a year |
 | calibrated and uncalibrated | `BP` as the source prints it, or BCE as the source prints it — never converted by the writer | cal BP turned into BCE by subtraction | the China run's `cnh-042`, `cnh-047` fault |
 | deep time | the compact form: `c. 40,000 – 35,000 BP`, `c. 9000 – 7600 BCE`, `c. 15,000 – 5,500 BP` | "40,000 years ago" in a question | questions carry no dates at all |
 | a text, monument or object | its own making or first attestation (`Made`, `Carved`, `Written`, `Copied`, `Attested`) | a king's reign as its date; an excavation year | the date of the thing, not of its owner or its finder |
 | an excavation, purchase or arrival | a `Found` / `Acquired` row only AFTER the thing's own date | a discovery row first, or alone | a discovery year sorts the card into the modern period (`D.eg-found-first`) |
 | a modern edition, translation, reprint or listing | nothing on the line | `Published 1906` (Breasted), `Translated 1940` (Waddell) | the line dates the past (`D.eg-modern-row?`) |
-| a disputed date | two rows (`Dated` / `Also dated`), or in prose "X puts it…; Y puts it…" | `X or Y` in one value; `Or` as a label | one value a row (`D.eg-or`) |
+| a disputed date | two rows (`Dated` / `Also dated`), or in prose "one table puts it…; radiocarbon puts it…" (X and Y an ancient writer, a museum, a method — never a modern scholar) | `X or Y` in one value; `Or` as a label | one value a row (`D.eg-or`) |
 | legend | `Attested` with the text's date (Herodotus c. 430 BCE, Manetho c. 280 BCE) | Menes's "founding" as a year | a story is dated by the text that tells it |
 | no date a source gives | omit it | an estimate | never estimated |
 
