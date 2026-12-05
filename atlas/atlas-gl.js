@@ -835,7 +835,7 @@
       widths[0] = 1.0 * dpr; widths[1] = 0.9 * dpr; widths[2] = 0.8 * dpr; widths[3] = 0.6 * dpr; widths[4] = 0.9 * dpr; widths[5] = 0.6 * dpr; widths[6] = 0; widths[7] = histBorderWidth * dpr;
       if (flat) for (let i = 0; i < 8; i++) widths[i] = flat.width * dpr;
       gl.uniform1fv(P.u.uWidth, widths);
-      gl.uniform1f(P.u.uArcTabOn, 0); gl.uniform1f(P.u.uBorders, view.history && view.history.present === false ? 0 : 1);
+      gl.uniform1f(P.u.uArcTabOn, 0); gl.uniform1f(P.u.uBorders, (view.history && view.history.present === false) || view.borders === false ? 0 : 1);   // view.borders false (2026-12-05): a history collection's locator draws no present-day line (atlas-windows.js histPlain), and the page's Borders switch now holds on WebGL2 too
       const C = flat ? [flat.color, flat.color, flat.color, flat.color, flat.color, flat.color, flat.color, flat.color] : [palette.coast, palette.border, palette.river, palette.lakeShore, palette.border, palette.admin1, palette.border, histBorderColor];
       for (let i = 0; i < 8; i++) { colors[3 * i] = C[i][0]; colors[3 * i + 1] = C[i][1]; colors[3 * i + 2] = C[i][2]; }
       gl.uniform3fv(P.u.uColor, colors);

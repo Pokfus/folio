@@ -243,6 +243,11 @@
     const onCellular = (() => { try { return !!(typeof navigator !== "undefined" && navigator.connection && navigator.connection.type === "cellular"); } catch (e) { return false; } })();
     const reliefNow = () => { const r = !lightReader && !onCellular && window.AtlasEmbed && window.AtlasEmbed.reliefSetting ? window.AtlasEmbed.reliefSetting() : null; return r && r.on ? { relief: true, strength: r.strength } : { relief: false }; };
     const subdiv = sibCard ? (CMAP_SUBDIV[(root0 || {}).id] || null) : null;
+    /* A HISTORY COLLECTION'S LOCATOR DRAWS NO MODERN BORDER (2026-12-05, the owner: "historical atlas windows should not feature modern borders"): a locator of a History
+       section collection (app.js sectionOf) with no year and nothing shaded is the plain land, coast, water and relief — no country line and no slot or grey fill of today's
+       countries (`noModern`: atlas-embed.js setSpot's `present`), so no state reads brighter than another and the hillshade is the only tone. A war, members or past-state
+       window draws its own year as before; Geography, Science and Philosophy keep today's map; the Second World War's US state lines stay (usStates, the owner's request of 2026-11-18). */
+    const histPlain = !!sibCard && !isWar && !isMembers && !!root0 && !!X.sectionOf && X.sectionOf(root0.id) === "History";
     /* a map card's window draws the collection's studied places too (app.js cardMapHTML `data-map-sib`, 2026-11-07); it stays a map card in everything else */
     const sibOf = sibCard || (!isGloss && !isWar && !pastLayer ? host.getAttribute("data-map-sib") || "" : "");
     /* THE SCOPE SWITCH (2026-11-18, on request: "in the top left of every atlas window should be a switch to depict either all the locations within the collection (current system) or all
@@ -1060,6 +1065,7 @@
       window.addEventListener("folio:winscope", onScope);
       paint(); host.appendChild(el);
     }
+    const noModernNow = () => histPlain && !targets.length && !tlStep();   // a locator of a history collection on today's map: no modern line or fill (histPlain)
     function mountWindow(hub, warYear) {
         winHub = hub;
         mountScope();
@@ -1074,7 +1080,8 @@
         win = window.AtlasEmbed.view(cv, {
           zmin: CMAP_ZMIN, zmax: CMAP_ZMAX,
           spec: () => ({
-            layers: Object.assign({ borders: true, provinces: usStates || (!isWar && !pastLayer && (layerName !== "world" || !!subdiv)), admin1Box: usStates ? US_STATES_BOX : undefined, admin1Max: 60, neutral: isWar || glossYear != null || memHist || pastOK, rivers: wantWater && !isWar, lakes: wantWater && !isWar, riverFine: isWaterSubject(), peoples: glossPeople || memHist ? "all" : undefined, peopleOnly: glossPeople ? glossFace : memHist ? [].concat.apply([], memGroups).join("|") : undefined }, reliefNow()),
+            layers: Object.assign({ borders: !noModernNow(), provinces: usStates || (!isWar && !pastLayer && !noModernNow() && (layerName !== "world" || !!subdiv)), admin1Box: usStates ? US_STATES_BOX : undefined, admin1Max: 60, neutral: isWar || glossYear != null || memHist || pastOK, rivers: wantWater && !isWar, lakes: wantWater && !isWar, riverFine: isWaterSubject(), peoples: glossPeople || memHist ? "all" : undefined, peopleOnly: glossPeople ? glossFace : memHist ? [].concat.apply([], memGroups).join("|") : undefined }, reliefNow()),
+            noModern: noModernNow(),
             year: glossYear != null ? glossYear : pastOK ? pastYear : memHist ? (tlStep() ? tlStep().year : memYear) : tlStep() ? tlStep().year : warYear != null ? warYear : undefined, war: isWar ? sibCard : undefined, history: wantsFront ? "ww2" : undefined, front: !!(tlStep() && tlStep().front), frontDate: tlStep() && tlStep().front ? tlStep().date : null,
             highlights: memHist ? memGroups.map((ids, i) => { const t = memTint(i); return { ids: ids.filter((id) => !painted(id)), rgb: t.rgb.split(",").map(Number), a: t.fillA, line: t.line, lineWidth: 2.2, glow: t.glow, glowBlur: 7, exact: true }; }).filter((h) => h.ids.length) : targets.length && !memHasExt ? [{ ids: targets.map((t) => t.id), rgb: TINT_SEL.rgb.split(",").map(Number), a: TINT_SEL.fillA, line: TINT_SEL.line, lineWidth: 2.6, glow: TINT_SEL.glow, glowBlur: 9, exact: glossYear != null || pastOK }] : [],
           }),

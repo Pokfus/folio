@@ -242,7 +242,7 @@
     if (!h.canvas2d && E.setAdmin1Tints) E.setAdmin1Tints(a1Tints);
     /* SPOTLIGHT IN EVERY WINDOW (2026-12-04, third pass): a card or glossary window greys every state and country it does not shade (as the page greys round a selection), so
        its place, its sides and its red marks stand out; a game's board (`spec.game`: Find it, How far?) keeps the five slot colours, greyed only round a pick (never in an area round, `flat`). `present`: no past year drawn, so today's countries take their slots */
-    if (E.setSpot) E.setSpot(spec.game ? !lay0(spec).flat && (spec.highlights || []).some((hl) => (hl.ids || []).length) : true, spec.year == null);
+    if (E.setSpot) E.setSpot(spec.game ? !lay0(spec).flat && (spec.highlights || []).some((hl) => (hl.ids || []).length) : true, spec.year == null && !spec.noModern);   // `noModern`: a history collection's locator — no country of today in a slot or a grey (atlas-windows.js histPlain)
     R.highlight(fills);
     R.render(v);
     const dpr = o.dpr || Math.min(2, window.devicePixelRatio || 1), W = ctx.canvas.width, H = ctx.canvas.height;
@@ -393,7 +393,7 @@
     R.setPalette(pal); Object.assign(v, keep); if (v.relief) v.relief.on = keepRelief;
     const cv = document.createElement("canvas"); cv.width = w; cv.height = hh;
     const c = cv.getContext("2d"), img = c.createImageData(w, hh);
-    for (let y = 0; y < hh; y++) { const src = (hh - 1 - y) * w * 4, dst = y * w * 4; for (let x = 0; x < w; x++) { const land = px[src + 4 * x] > 127 && px[src + 4 * x + 3] > 127; const on = water ? !land : land; img.data[dst + 4 * x + 3] = on ? 255 : 0; } }
+    for (let y = 0; y < hh; y++) { const src = (hh - 1 - y) * w * 4, dst = y * w * 4; for (let x = 0; x < w; x++) { const land = Math.max(px[src + 4 * x], px[src + 4 * x + 1], px[src + 4 * x + 2]) > 24 && px[src + 4 * x + 3] > 127;   /* NOT BLACK, not "white" (2026-12-05, the owner: rm-343's shaded areas had no fill): Spotlight lays every state and country in its slot or grey (setSpot, setFaceBase) over this pass's white land too, and a dark theme's grey read below 127, so the whole land was sea and every masked fill was cut away; the sea, rivers, lakes and rim are black, and a fill at ≤ 0.85 over white keeps every channel ≥ 38 */ const on = water ? !land : land; img.data[dst + 4 * x + 3] = on ? 255 : 0; } }
     c.putImageData(img, 0, 0);
     return cv;
   }

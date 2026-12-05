@@ -51,8 +51,12 @@ function gateCard(card, corpus, opts) {
   const special = !!(card.map || card.artwork || card.flagCard || card.drawCard || (card.locator && card.locator.ask));
   const hasWhy = Array.isArray(card.why) && card.why.length > 0;
   const keep = ([rule]) => !(special && /^Q\./.test(rule)) && !(!hasWhy && /^W\./.test(rule));
-  const found = eng.audit(card).filter(keep);
-  const had = before ? new Set(eng.audit(before).filter(keep).map(([r]) => r)) : new Set();
+  /* B.modern-scholar (2026-12-05): no modern scholar named in a history or geography background
+     (scholar-names.js; science and philosophy collections are out of its scope). */
+  const { scholarFaults } = require(path.join(__dirname, "scholar-names.js"));
+  const scholarRule = (c) => { const n = scholarFaults(c); return n.length ? [["B.modern-scholar", "the background names a modern scholar: " + n.join(", ") + " — state the view and let the footnote carry the name (docs/card-authoring.md); a coiner of the answer term or a writer of the period goes in .claude/scholar-allow.json"]] : []; };
+  const found = eng.audit(card).filter(keep).concat(scholarRule(card));
+  const had = before ? new Set(eng.audit(before).filter(keep).concat(scholarRule(before)).map(([r]) => r)) : new Set();
   const faults = [], leads = [];
   for (const [rule, msg] of found) {
     if (eng.isLead(rule)) leads.push([rule, msg]);
