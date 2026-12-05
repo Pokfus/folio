@@ -120,7 +120,7 @@ head("4) #u/<username> is registered everywhere a route has to be");
 {
   const places = [
     ["PAGES", /PAGES\.u\s*=\s*PAGES_u/],
-    ["the valid list", /const valid = \[[^\]]*"u"\]/],
+    ["the valid list", /const valid = \[[^\]]*"u"[,\]]/],   // anywhere in the list: routes added since ("timeline", "weak", "year") follow it
     ["PAGE_META", /\n\s*u:\s*\["A profile/],
     ["the boot parser", /initName === "u"/],
     ["the hashchange parser", /parts\[0\] === "u"/],

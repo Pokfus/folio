@@ -53,6 +53,8 @@ const ADJUDICATED = {
   "gw-196": ["150"],    // "3,800 mm (150 inches)" of rain, against an area of 150 sq mi
   "gw-571": ["1.8 million"], // "1.8 million cubic feet" of debris, against a capital of 1.8m people
   "gw-707": ["3,000"],  // "3,000 millimetres (118 inches)" of rain, against a town of 3,000 people
+  "geo-008": ["5 million"],  // "5 million hours of labour" at Poverty Point, against a state of 4.60M people (Dec 2026)
+  "gw-612": ["1 million"],   // the study's class of "city of over 1 million people", against the city's own 1.10M (Dec 2026)
 };
 
 const strip = h => String(h || "")

@@ -107,7 +107,8 @@ const PINNED_FIELDS = ["cards", "suspended", "buried", "flags", "notes", "handof
 
   /* ---- 3. the cap ---- */
   console.log("\n3. SEEN_CAP");
-  const cap = 9000;
+  // read from app.js, so a raise of the cap (9,000 → 18,000, Dec 2026) cannot leave this suite behind
+  const cap = +(fs.readFileSync(path.join(ROOT, "app.js"), "latin1").match(/const SEEN_CAP = (\d+);/) || [])[1];
   const junk = (n) => { const o = {}; for (let k = 0; k < n; k++) o["Nowhere " + k] = T0 + k; return o; };
   const two_old = oldNames.slice(0, 2);
   const atCap = Object.assign(junk(cap - 2), { [two_old[0]]: T0, [two_old[1]]: T0 + 1 });

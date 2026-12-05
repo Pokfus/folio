@@ -230,7 +230,11 @@ console.log("\n2c) Phase 3c: island and polis, Wikidata-linked period settlement
   /* the real data */
   const regNow = R.loadRegistry();
   const rowOf = (n) => (regNow.byName.get(R.fold(n)) || []).filter((r) => r.id.startsWith("pl:"));
-  check("3c: the Palatine, the Temple Mount and the Capitoline are `hill` in the real registry", ["Palatine Hill", "Temple Mount", "Capitoline Hill"].every((n) => rowOf(n).some((r) => r.kind === "hill")), ["Palatine Hill", "Temple Mount", "Capitoline Hill"].map((n) => n + ":" + rowOf(n).map((r) => r.kind).join("/")).join(" "));
+  check("3c: the Palatine and the Capitoline are `hill` in the real registry", ["Palatine Hill", "Capitoline Hill"].every((n) => rowOf(n).some((r) => r.kind === "hill")), ["Palatine Hill", "Capitoline Hill"].map((n) => n + ":" + rowOf(n).map((r) => r.kind).join("/")).join(" "));
+  /* the Temple Mount has had no row since its two cards (rm-470, wh-508) took Jerusalem as their locator (8bd85cec, 2026-12-04:
+     locators named for their cities): a migration row lives only while a card names it. Its cached item still reads as a hill */
+  { const tm = (M.loadCache().items || {}).Q193163, k = tm ? M.kindOf(M.loadCache(), tm.classes) : null;
+    check("3c: the Temple Mount's Wikidata item (Q193163, cached) reads as `hill`, and any row it has is a hill", !!k && k.kind === "hill" && rowOf("Temple Mount").every((r) => r.kind === "hill"), k ? k.kind : "not cached"); }
   check("3c: Mount Olympus and Mount Etna are still `mountain`", ["Mount Olympus", "Mount Etna"].every((n) => rowOf(n).some((r) => r.kind === "mountain")));
   const placeRows = [...regNow.rows.values()].filter((r) => r.id.startsWith("pl:"));
   check("3c: no hill-classed row is left as a mountain (every row whose cached classes include only the hill class is a hill)", placeRows.filter((r) => r.kind === "mountain").every((r) => { const it = (M.loadCache().items || {})[r.qid]; return !it || !(it.classes || []).includes(HILL) || (it.classes || []).includes(MOUNTAIN); }), placeRows.filter((r) => r.kind === "hill").length + " hills, " + placeRows.filter((r) => r.kind === "mountain").length + " mountains");
@@ -287,7 +291,10 @@ console.log("\n2f) point-like features are sites and settlements, not areas (202
   check("a historical region and a desert stay regions; an island stays an island", k(["Q1620908"]) === "region" && k(["Q8514"]) === "region" && k(["Q23442"]) === "island");
   check("the point-like class lists have no class in two lists, and none is a catch-all top", [].concat(M.POINT_SITE, M.POINT_BUILDING, M.POINT_TOWN).every((q, i, a) => a.indexOf(q) === i && !["Q82794", "Q2221906", "Q4835091", "Q1048835"].includes(q)));
   const rows = R.readTable(B.TARGET, "ATLAS_PLACES").rows, C = M.loadCache();
-  for (const name of ["Tiananmen Square", "Gwanghwamun Square", "Liberty Square (Taipei)"]) { const r = rows.find((x) => x.name === name); check(name + " is a site with a mark (markClass site), not a region", !!r && r.kind === "site" && AS.markClass(r.kind, r.sub, false) === "site", r ? r.kind + "/" + (r.sub || "") + " → " + AS.markClass(r.kind, r.sub, false) : "no row"); }
+  /* the three squares lost their rows when the cards that named them took their cities as locators (8bd85cec, 2026-12-04: a
+     migration row lives only while a card names it); where a row is gone, the item cached in places-wikidata.json is classified
+     the way the migration would file it */
+  for (const [name, qid] of [["Tiananmen Square", "Q164055"], ["Gwanghwamun Square", "Q5623300"], ["Liberty Square (Taipei)", "Q6541958"]]) { const row = rows.find((x) => x.name === name), it = C.items[qid], r = row || (it ? M.kindOf(C, it.classes) : null); check(name + " is a site with a mark (markClass site), not a region" + (row ? "" : " (its cached item; no card names it now)"), !!r && r.kind === "site" && AS.markClass(r.kind, r.sub, false) === "site", r ? r.kind + "/" + (r.sub || "") + " → " + AS.markClass(r.kind, r.sub, false) : "not cached"); }
   const POINT = new Set([].concat(M.POINT_SITE, M.POINT_BUILDING, M.POINT_TOWN));
   const stale = rows.filter((r) => r.kind === "region" && (C.items[r.qid] ? C.items[r.qid].classes : []).some((c) => POINT.has(c) || ((C.classes[c] || {}).tops || []).some((t) => POINT.has(t))));
   check("no region row of the registry carries a point-like class (own or reached by subclass-of)", stale.length === 0, stale.map((r) => r.name).join(", "));

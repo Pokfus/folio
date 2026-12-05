@@ -1996,8 +1996,11 @@
      terms (the cap, 6,000, had been outgrown) and 1,211 distinct clickable place names (258 present-day +
      1,194 across the 13 shipped eras, overlapping). Fully seen, glossSeen is ~187 KB and placesSeen ~34 KB
      of the progress blob; the cap (9,000, 20 % over the larger register) is only a backstop against
-     unbounded growth, and test-discovery.js demands that 20 % so a glossary batch cannot outgrow it again. */
-  const SEEN_CAP = 9000;
+     unbounded growth, and test-discovery.js demands that 20 % so a glossary batch cannot outgrow it again.
+     Dec 2026: the glossary reached 14,376 terms (needs 17,252 with the 20 %) and the fast job went red at
+     test-discovery again; raised to 18,000. Fully seen, glossSeen is then ~446 KB of the blob (31 bytes a
+     term), the price of a count that never goes backwards. */
+  const SEEN_CAP = 18000;
   function markSeen(field, key) {
     if (!key) return false;
     if (!S[field] || typeof S[field] !== "object") S[field] = {};   // back-fill for saves made before the register existed

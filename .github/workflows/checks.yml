@@ -10,7 +10,7 @@ name: checks
 #
 #   fast   -- the eight suites and four checkers that need no browser. Seconds, no
 #             install, no network. This is the gate: it must stay green.
-#   browser-- the Playwright suites, in four shards (Oct 2026). Slower and heavier than the gate; a red
+#   browser-- the Playwright suites, in six shards (four in Oct 2026, six since Dec 2026). Slower and heavier than the gate; a red
 #             suite fails its shard and the run, and is named (see the job).
 #
 # Playwright is installed HERE and never into the repo: the zero-dependency rule is
@@ -692,7 +692,7 @@ jobs:
   # cancel the other three. This job no longer carries `continue-on-error` (it did from Aug 2026, "a slow second opinion, not the gate"): the owner asked that a failing suite in any shard fail the
   # workflow. A red suite therefore means a red run; it is named, not hidden.
   browser:
-    name: Playwright suites (shard ${{ matrix.shard }} of 4)
+    name: Playwright suites (shard ${{ matrix.shard }} of 6)
     runs-on: ubuntu-latest
     # A CEILING, BECAUSE THE DEFAULT IS SIX HOURS AND THE RUNNER COUNT IS ONE (Sep 2026). A shard is predicted at 28 minutes at most with its install, so 40 is wide enough that a slow runner never fails on time
     # alone and narrow enough that a suite which HANGS (a `page.waitFor` on something that never appears is the shape) gives the runner back inside the hour instead of holding it until the afternoon.
@@ -708,7 +708,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4]
+        shard: [1, 2, 3, 4, 5, 6]   # six since Dec 2026 (.claude/ci-shards.js SHARDS): four were predicted at 34 min, over the 28-min cap
     steps:
       - uses: actions/checkout@v4
 

@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1581", released: "2026-12-05T01:54Z" };
+window.FOLIO_VERSION = { v: "1.1582", released: "2026-12-05T02:06Z" };
 
 window.CHANGELOG = [
   {
@@ -51,6 +51,12 @@ window.CHANGELOG = [
       "Highlighted areas on the Atlas and in card maps now have a white outline instead of a black one.",
       "<b>16 new glossary terms</b>, and their words now link on one World History card and four Ancient Egypt cards.",
       "<b>Four Ancient Egypt cards are refined</b>: three gain pictures, two gain date lines, and one is rewritten around what its dynasty achieved.",
+      "Date lines on 73 cards, most of them India, Russia and Egypt, now give years, so each sorts in its place in its deck.",
+      "Thirteen India card questions now name people in full rather than by their initials.",
+      "Fourteen <b>Timeline</b> game clues no longer give away their own answer or carry a number.",
+      "Three map cards' backgrounds no longer repeat the population printed just above them.",
+      "The glossary terms you have opened are no longer forgotten once you pass 9,000 of them.",
+      "One China card's war map is now drawn in the year of its battle rather than the traditional date.",
     ],
   },
   {

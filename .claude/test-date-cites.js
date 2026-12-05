@@ -21,7 +21,7 @@ const ROOT = path.join(__dirname, "..");
 const { loadCards } = require("./card-io.js");
 
 // rows a background sentence or a source cannot vouch for: these need a source found by hand
-const UNCITED_CEILING = 1555;
+const UNCITED_CEILING = 1553;   // Dec 2026: 32 rows of the in-701–800 batch closed; five new rows stay (astro-112 Orbital period and Circumference, the births/death of in-646, in-717, in-734 — no sentence or source title on those cards states them)
 
 const src = fs.readFileSync(path.join(ROOT, "app.js"), "utf8");
 const a = src.indexOf("const DATE_CITE_STOP = ");
