@@ -242,7 +242,7 @@
     if (!h.canvas2d && E.setAdmin1Tints) E.setAdmin1Tints(a1Tints);
     /* SPOTLIGHT IN EVERY WINDOW (2026-12-04, third pass): a card or glossary window greys every state and country it does not shade (as the page greys round a selection), so
        its place, its sides and its red marks stand out; a game's board (`spec.game`: Find it, How far?) keeps the five slot colours, greyed only round a pick (never in an area round, `flat`). `present`: no past year drawn, so today's countries take their slots */
-    if (E.setSpot) E.setSpot(spec.game ? !lay0(spec).flat && (spec.highlights || []).some((hl) => (hl.ids || []).length) : true, spec.year == null);
+    if (E.setSpot) E.setSpot(spec.game ? !lay0(spec).flat && (spec.highlights || []).some((hl) => (hl.ids || []).length) : true, spec.year == null && !spec.noModern);   // `noModern`: a history collection's locator — no country of today in a slot or a grey (atlas-windows.js histPlain)
     R.highlight(fills);
     R.render(v);
     const dpr = o.dpr || Math.min(2, window.devicePixelRatio || 1), W = ctx.canvas.width, H = ctx.canvas.height;
