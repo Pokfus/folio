@@ -2596,7 +2596,7 @@
         ctx.save(); ctx.shadowColor = histDark ? "rgba(0,0,0,0.7)" : "rgba(0,0,0,0.38)"; ctx.shadowOffsetY = 5; ctx.shadowBlur = 10; ctx.fillStyle = "#000"; ctx.fill("evenodd"); ctx.restore();
         ctx.save(); ctx.globalCompositeOperation = "destination-out"; ctx.fill("evenodd"); ctx.restore();
       }
-      ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.lineWidth = 2.4; ctx.strokeStyle = histDark ? "#ffffff" : "#1b1712";
+      ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.lineWidth = 2.4; ctx.strokeStyle = "#ffffff";   // white in every theme (2026-12-05, the owner: "highlighted areas should have a white outline, not black")
       ctx.stroke(); ctx.restore();
     }
     function drawLabels() {
