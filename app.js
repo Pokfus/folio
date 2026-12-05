@@ -22246,7 +22246,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      whatever the setting). `in` is in U_FILL as the preposition, so "(4 in)" carried no imperial unit as far as
      U_HAS_IMP_RX could see and the bracket was left alone; "(3 ft 5 in)" worked only because of its `ft`. */
   const U_IN_RX = /\d\s*in\.?\s*$/i;
-  function isImperialParen(s) { return U_ONLY_RX.test(s) && (U_HAS_IMP_RX.test(s) || U_IN_RX.test(s)) && U_HAS_NUM_RX.test(s); }
+  /* …AND A BARE "mi" AFTER A FIGURE IS MILES (2026-12-05, on request: cnh-512's "a little over 1 kilometre (0.6 mi)" showed both figures; 172 brackets of the corpus
+     end in "<number> mi", all of them miles). The same shape as the inches rule: the figure, the abbreviation, the end of the bracket. */
+  const U_MI_RX = /\d\s*(?:sq\.?\s*)?mi\.?\s*$/i;
+  function isImperialParen(s) { return U_ONLY_RX.test(s) && (U_HAS_IMP_RX.test(s) || U_IN_RX.test(s) || U_MI_RX.test(s)) && U_HAS_NUM_RX.test(s); }
   // plain text in, plain text out — never HTML: this runs on text NODES, so a tag can never be inside a match
   function unitizeText(text, imperial) {
     if (!text || text.indexOf("(") < 0) return text;
@@ -46689,7 +46692,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          exactly so (atlas-windows.js: centred on its point, no mark). */
       if (l && l.alone) { /* drawn on its own card only (cardLocator `alone`) */ }
       else if (l && l.kind === "region" && l.name) dots.push({ id: cid, n: l.name, c: l.label || l.at, kind: "regionname", within: "" });
-      else if (l && l.kind !== "region" && l.kind !== "range" && l.kind !== "river" && l.kind !== "wall") dots.push({ id: cid, n: l.name, c: l.at, kind: l.kind, within: l.within });
+      /* A ROUTE IS LEFT OFF THEM TOO (2026-12-05, on request, cnh-512: "I'm seeing 'Silk Road' as a dot location … That term should never be located with a dot"):
+         a route is its lines on its own card, and its `at` is only where the window centres. */
+      else if (l && l.kind !== "region" && l.kind !== "range" && l.kind !== "river" && l.kind !== "wall" && l.kind !== "route") dots.push({ id: cid, n: l.name, c: l.at, kind: l.kind, within: l.within });
       /* A GEOGRAPHY MAP CARD IS A SIBLING TOO (2026-11-07, on request: "once a card has been studied once, its location should be displayed within all other
          cards within that collection", as the history collections' places are). A capital card (`map.dot`) is a red dot with its name; a shaded state or country
          is its NAME alone at its label point — a shape is drawn with its extent or not at all, so it gets no dot. The coordinates are in the lazy card-faces
@@ -47406,7 +47411,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const root = cardCollectionRoot(c.id);
     if (!root) return null;
     const pool = subtreeCardIds(root).map(cardById).filter(Boolean)
-      .map((o) => ({ c: o, s: cardTimelineSpan(o) })).filter((x) => x.s)
+      .map((o) => ({ c: o, s: cardTimelineSpan(o) })).filter((x) => x.s && (x.c.id === c.id || !cardTimelineField(x.c).alone))   // `alone`: on its own card's timeline only (2026-12-05, on request: ww2-723 German resistance to Nazism)
       .sort((a, b) => a.s.start - b.s.start || (a.c.id < b.c.id ? -1 : a.c.id > b.c.id ? 1 : 0));
     const i = pool.findIndex((x) => x.c.id === c.id);
     if (i < 0) return null;
