@@ -292,7 +292,7 @@
       for (let x = 0; x < w; x++) { for (let y = 0; y < hh; y++) { let hit = 0; const a = Math.max(0, y - rad), b = Math.min(hh - 1, y + rad); for (let k = a; k <= b; k++) if (tmp[k * w + x]) { hit = 1; break; } out[y * w + x] = hit; } }
       return out;
     };
-    if (rims) { rims.set(rimKey(g), rimOf(mask, w, hh, spec, v, rot)); if (rims.size > 8) rims.delete(rims.keys().next().value); }   // the shape's rim as points on the sphere, for the frames of a gesture (drawRim)
+    if (rims) { rims.set(rimKey(g), rimOf(mask, w, hh, spec, v, rot)); if (rims.size > 12) { const q = [...rims.keys()].find((x) => !x.startsWith("rings|")); if (q != null) rims.delete(q); } wantRimRings(h, g, spec, rims, v.level); }   // the shape's rim as points on the sphere, for the frames of a gesture (drawRim)
     const outer = dilate(mask, r, false), inner = dilate(mask, r, true);   // outer: within r of the shape; inner: within r of the outside
     const band = document.createElement("canvas"); band.width = w; band.height = hh;
     const bctx = band.getContext("2d"), img = bctx.createImageData(w, hh);
@@ -330,7 +330,42 @@
     const land = h && h.ctl && h.ctl.palette ? h.ctl.palette().land : null, dark = land && (0.299 * land[0] + 0.587 * land[1] + 0.114 * land[2]) < 0.5;
     return dark ? "rgba(255,255,255,1)" : css;
   }
+  /* THE WHOLE STATE THROUGH A GESTURE (2026-12-05; the owner: "the highlighted border is only loaded for the part of the state depicted on screen, so when I drag or zoom out, part of the
+     state appears without a highlighted border"). The mask's rim holds only the edge that was ON SCREEN at the last full frame. A state of a past year (`g.hist`) also asks the history for its
+     whole rings in the window's year (`entityRings`, the extents' path), once per state, year and level, kept beside the pixel rims; a gesture frame strokes those, so the part a drag or a pinch
+     brings in is outlined too. The band is laid OUTSIDE the union (stroked twice as wide, the union cut out), so an edge two of the group's faces share is not drawn. */
+  const ringKey = (g, spec, lv) => "rings|" + rimKey(g) + "|" + spec.year + "|" + lv;
+  function wantRimRings(h, g, spec, rims, level) {
+    if (!g.hist || spec.year == null || !h.E.entityRings) return;
+    const lv = Math.max(0, Math.min(2, level | 0)), k = ringKey(g, spec, lv);
+    if (rims.has(k) || (rims.asked && rims.asked.has(k))) return;
+    (rims.asked || (rims.asked = new Set())).add(k);
+    h.E.entityRings(g.ids, spec.year, lv, (r) => { rims.asked.delete(k); if (!r) return; for (const q of [...rims.keys()]) if (q.startsWith("rings|" + rimKey(g) + "|")) rims.delete(q); rims.set(k, r.rings || []); });
+  }
+  function ringsFor(g, spec, rims) { for (let lv = 2; lv >= 0; lv--) { const r = rims.get(ringKey(g, spec, lv)); if (r && r.length) return r; } return null; }
+  let rimCv = null;
+  function drawRingRim(h, g, ctx, spec, dpr, rings, rot) {
+    const v = h.ctl.view, sx = ctx.canvas.width / spec.w, sy = ctx.canvas.height / spec.h, lw = Math.max(1.5, (g.hl.lineWidth || 2.6) * dpr / (window.devicePixelRatio || 1));
+    if (!rimCv) rimCv = document.createElement("canvas");
+    if (rimCv.width !== ctx.canvas.width || rimCv.height !== ctx.canvas.height) { rimCv.width = ctx.canvas.width; rimCv.height = ctx.canvas.height; }
+    const o = rimCv.getContext("2d"); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, rimCv.width, rimCv.height); o.setTransform(sx, 0, 0, sy, 0, 0);
+    o.beginPath();
+    for (const ring of rings) {
+      const n = ring.length / 3; let pen = false;
+      for (let i = 0; i <= n; i++) {
+        const j = (i % n) * 3, X = ring[j], Y = ring[j + 1], Z = ring[j + 2];
+        if (rot[6] * X + rot[7] * Y + rot[8] * Z < 0.002) { pen = false; continue; }   // behind the horizon: the pen lifts
+        const x = v.cx + v.radius * (rot[0] * X + rot[1] * Y + rot[2] * Z), y = v.cy - v.radius * (rot[3] * X + rot[4] * Y + rot[5] * Z);
+        if (pen) o.lineTo(x, y); else { o.moveTo(x, y); pen = true; }
+      }
+    }
+    const col = cssRGBA(themedLine(h, g.hl.line));
+    o.lineJoin = "round"; o.lineCap = "round"; o.lineWidth = 2 * lw; o.strokeStyle = "rgba(" + col[0] + "," + col[1] + "," + col[2] + "," + col[3] + ")"; o.stroke();
+    o.globalCompositeOperation = "destination-out"; o.fillStyle = "#000"; o.fill(); o.globalCompositeOperation = "source-over";
+    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(rimCv, 0, 0); ctx.restore();
+  }
   function drawRim(h, g, ctx, spec, dpr, rims, rot) {
+    const rings = g.hist ? ringsFor(g, spec, rims) : null; if (rings) { drawRingRim(h, g, ctx, spec, dpr, rings, rot); return; }
     const rim = rims.get(rimKey(g)); if (!rim || !rim.n) return;
     const v = h.ctl.view, sx = ctx.canvas.width / spec.w, sy = ctx.canvas.height / spec.h, px = Math.max(1.5, (g.hl.lineWidth || 2.6) * dpr / (window.devicePixelRatio || 1)), qx = px * sx, qy = px * sy, P = rim.pts;
     const col = cssRGBA(themedLine(h, g.hl.line));
