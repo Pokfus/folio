@@ -4658,7 +4658,7 @@
    "kindWas": "region"
   },
   "pl:q1363688": {
-   "name": "Ancient Corinth",
+   "name": "Corinth",
    "kind": "site",
    "sub": "site",
    "qid": "Q1363688",
@@ -4668,7 +4668,7 @@
    ],
    "within": "",
    "aliases": [
-    "Corinth",
+    "Ancient Corinth",
     "Corinth (modern city)"
    ],
    "wiki": "Ancient Corinth",
@@ -4688,7 +4688,9 @@
      "name": "Corinth (modern city)",
      "how": "toponym"
     }
-   ]
+   ],
+   "manual": true,
+   "reason": "the Atlas names the ancient city Corinth, as its cards do (owner's request, 2026-12-05); Wikidata's label and the article stay Ancient Corinth — manual, so a migration run never writes the label back"
   },
   "pl:q1363807": {
    "name": "Erythraean Sea",
@@ -5846,7 +5848,12 @@
      "Q1620908"
     ],
     "via": "add-place"
-   }
+   },
+   "years": [
+    1920,
+    1939
+   ],
+   "yearsReason": "the corridor existed from the Treaty of Versailles's entry into force (10 January 1920) to the German invasion of Poland (September 1939); the Atlas names it only in those years (owner's request, 2026-12-05)"
   },
   "pl:q1567353": {
    "name": "Hadar, Ethiopia",
@@ -10934,7 +10941,7 @@
   },
   "pl:q216551": {
    "name": "Actium",
-   "kind": "cape",
+   "kind": "site",
    "sub": "",
    "qid": "Q216551",
    "at": [
@@ -10953,7 +10960,10 @@
     "via": "title",
     "km": 4.9
    },
-   "cards": 2
+   "cards": 2,
+   "kindWas": "cape",
+   "forced": true,
+   "reason": "the promontory is studied as the site of the battle and the ancient town: a site's diamond, never a peak's triangle (owner's request, 2026-12-05)"
   },
   "pl:q216794": {
    "name": "Staraya Ladoga",

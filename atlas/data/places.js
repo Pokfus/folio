@@ -3,12 +3,12 @@
    §7 "Phase 3a — as built"). Do not edit. The places the cards need that gazetteer.js does not carry — one row per Wikidata
    item, id pl:q<number>, read with the gazetteer as one registry (.claude/places-registry.js; the worker in Phase 3b). Rows
    under `cols` (trailing zeros trimmed; 0 = none): `qid` the item's number, `within` the containing row's id, `at` the item's
-   coordinate (lon, lat), `sub` the finer kind (battle, cave, building), `wiki` the enwiki title (1 = the name itself). `alias` (when
+   coordinate (lon, lat), `sub` the finer kind (battle, cave, building), `wiki` the enwiki title (1 = the name itself), `years` [from, to] the only years it is named. `alias` (when
    present) is { gazetteer row id: [names] }: the period names the migration folded into a row this file does not own.
    FOLDS ON WIKIDATA'S OWN WORD (Phase 2c, Task 0a, owner's decision of 2026-10-12): a period settlement folds into a modern one on
    P1366 replaced by, P1365 replaces, a shared Wikipedia article, or P460 "said to be the same as" — and P460 counts only when the
    two items are under 25 km apart and in the same kind family (both settlements). Never on distance alone. */
-window.ATLAS_PLACES = {"format":1,"generated":"2026-12-05","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki"],"counts":{"city":136,"town":181,"sea":1,"strait":3,"gulf":8,"lake":12,"river":41,"island":34,"island-group":6,"range":21,"region":166,"site":421,"mountain":47,"cape":3,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
+window.ATLAS_PLACES = {"format":1,"generated":"2026-12-05","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":136,"town":181,"sea":1,"strait":3,"gulf":8,"lake":12,"river":41,"island":34,"island-group":6,"range":21,"region":166,"site":422,"mountain":47,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
 ["pl:q380096","Adwa","city",0,380096,0,[38.9,14.1667],0,1],
 ["pl:q324293","Anyang","city",0,324293,0,[114.3461,36.0956],0,1],
 ["pl:q2749","Augsburg","city",0,2749,0,[10.8978,48.3689],0,1],
@@ -687,7 +687,7 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-12-05","generator":"folio at
 ["pl:q19890323","Phocis","region",0,19890323,0,[22.25,38.5],
 ["Phocis Regional Unit"],1],
 ["pl:q1929568","Pine Ridge Indian Reservation","region",0,1929568,0,[-102.0892,43.3533],0,1],
-["pl:q156654","Polish Corridor","region",0,156654,0,[18.3333,54.35],0,1],
+["pl:q156654","Polish Corridor","region",0,156654,0,[18.3333,54.35],0,1,[1920,1939]],
 ["pl:q621672","Pontus (region)","region",0,621672,0,[37.83,40.68],
 ["Pontus"],1],
 ["pl:q1198543","Qi County, Kaifeng","region",0,1198543,0,[114.7692,34.5543],
@@ -763,6 +763,7 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-12-05","generator":"folio at
 ["pl:q192268","Abydos, Egypt","site","site",192268,0,[31.9189,26.1852],
 ["Abydos"],1],
 ["pl:q420810","Acrocorinth","site","site",420810,0,[22.8709,37.8914],0,1],
+["pl:q216551","Actium","site",0,216551,0,[20.768,38.953],0,1],
 ["pl:q16963755","Aegae (Macedonia)","site","site",16963755,0,[22.3228,40.478],
 ["Aegae"],1],
 ["pl:q60790078","Aegium","site","site",60790078,0,[22.082,38.2527],0,1],
@@ -777,8 +778,6 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-12-05","generator":"folio at
 ["pl:q217414","Amphipolis","site","site",217414,0,[23.8478,40.8238],0,1],
 ["pl:q2647314","Amsa-dong","site","site",2647314,0,[127.1302,37.5605],0,1],
 ["pl:q13074886","Amyclae","site","site",13074886,0,[22.4502,37.0363],0,1],
-["pl:q1363688","Ancient Corinth","site","site",1363688,0,[22.8787,37.9058],
-["Corinth","Corinth (modern city)"],1],
 ["pl:q529246","Anemospilia","site","site",529246,0,[25.1444,35.2556],0,1],
 ["pl:q165366","Anne Frank House","site","building",165366,0,[4.884,52.3751],0,1],
 ["pl:q124281","Antinoöpolis","site","site",124281,0,[30.8728,27.8075],0,1],
@@ -862,6 +861,8 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-12-05","generator":"folio at
 ["pl:q1933754","Claros","site","site",1933754,0,[27.1931,38.005],0,1],
 ["pl:q1108919","Collatia","site","site",1108919,0,[12.6666,41.9251],0,1],
 ["pl:q2428630","Corfinium","site","site",2428630,0,[13.8352,42.1174],0,1],
+["pl:q1363688","Corinth","site","site",1363688,0,[22.8787,37.9058],
+["Ancient Corinth","Corinth (modern city)"],"Ancient Corinth"],
 ["pl:q747992","Cosquer Cave","site","cave",747992,0,[5.4492,43.2028],0,1],
 ["pl:q56427665","Cranon","site","site",56427665,0,[22.3025,39.5005],
 ["Crannon"],1],
@@ -1315,7 +1316,6 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-12-05","generator":"folio at
 ["pl:q1518125","Qubbet el-Hawa","mountain",0,1518125,0,[32.8903,24.103],0,1],
 ["pl:q697937","Similaun","mountain",0,697937,0,[10.8806,46.7636],0,1],
 ["pl:q609700","Stone Mountain","mountain",0,609700,0,[-84.1454,33.8059],0,1],
-["pl:q216551","Actium","cape",0,216551,0,[20.768,38.953],0,1],
 ["pl:q193401","Cape Canaveral","cape",0,193401,0,[-80.5278,28.4556],0,1],
 ["pl:q4092","Cape of Good Hope","cape",0,4092,0,[18.4719,-34.3581],0,1],
 ["pl:q202487","Areopagus","hill",0,202487,0,[23.7236,37.9722],0,1],

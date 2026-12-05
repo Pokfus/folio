@@ -5,7 +5,7 @@
    centre, the registry kind ("coord" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"722b4c0693479158","counts":{"terms":1732,"points":1496,"countries":236,"windows":2616,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"787cb3a9ab64ec82","counts":{"terms":1732,"points":1496,"countries":236,"windows":2616,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1760,7 +1760,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"722b4c0693479158","counts":
 "Acragas":[13.594,37.292,"coord",0,0,0],
 "Acrocorinth":[22.871,37.891,"site",0,0,0],
 "Acropolis":[23.728,37.969,"town",0,0,0],
-"Actium":[20.768,38.953,"cape",0,0,0],
+"Actium":[20.768,38.953,"site",0,0,0],
 "Adamstown,_Pitcairn_Islands":[-130.1,-25.067,"town",0,0,0],
 "Addis_Ababa":[38.698,9.035,"capital",0,0,0],
 "Adirondack_Mountains":[-74.531,43.976,"range",0,0,0],

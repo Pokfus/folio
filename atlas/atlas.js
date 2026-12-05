@@ -178,7 +178,7 @@
     { id: "country-l", face: "atlas", size: 17, weight: 700, caps: true, small: 1, track: 1 },
     { id: "country-m", face: "atlas", size: 13.6, weight: 700, caps: true, small: 1, track: 0.8 },
     { id: "country-s", face: "atlas", size: 11.2, weight: 700, caps: true, small: 1, track: 0.66 },
-    { id: "admin1", face: "atlas", size: 10.5, weight: 600, caps: true, small: 1, track: 0.8 },
+    { id: "admin1", face: "atlas", size: 8.6, weight: 600, caps: true, small: 1, track: 0.6 },   // a province's or state's name is clearly smaller than the smallest country's (2026-12-05, on request: was 10.5 against 11.2)
     { id: "capital", face: "sans", size: 12.5, weight: 700, caps: false, track: 0 },
     { id: "city", face: "sans", size: 11.5, weight: 600, caps: false, track: 0 },
     { id: "town", face: "sans", size: 10, weight: 500, caps: false, track: 0 },
@@ -312,7 +312,7 @@
      worker, so a warm first window is a read and a draw. The revision is a hash of everything that shapes that output (atlas-worker.js, atlas-format.js, vendor/earcut.js and topology.bin's build id);
      `.claude/atlas-build/check-core-cache.js` fails CI when it lags and `--install` rewrites it. A stale or unreadable cache is ignored, never an error; the worker's own `meta` replaces the cached header
      if its build id differs. Since Oct 2026 the Atlas page uses it as well, for its FIRST FRAME ONLY: it is still `ready` when every level has arrived from the worker, but the coarse globe no longer waits for the file. */
-  const CORE_CACHE_REV = "78faa6065a:9bde0dc16ffce93f";
+  const CORE_CACHE_REV = "27b065d640:9bde0dc16ffce93f";
   const idbOpen = () => new Promise((res, rej) => { try { const r = indexedDB.open("folio-atlas2", 1); r.onupgradeneeded = () => r.result.createObjectStore("core"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); r.onblocked = () => rej(new Error("blocked")); } catch (e) { rej(e); } });
   const idbGet = (key) => idbOpen().then((db) => new Promise((res, rej) => { const q = db.transaction("core").objectStore("core").get(key); q.onsuccess = () => { db.close(); res(q.result || null); }; q.onerror = () => { db.close(); rej(q.error); }; }));
   const idbPut = (key, val) => idbOpen().then((db) => new Promise((res, rej) => { const t = db.transaction("core", "readwrite"); t.objectStore("core").put(val, key); t.oncomplete = () => { db.close(); res(true); }; t.onerror = () => { db.close(); rej(t.error); }; t.onabort = () => { db.close(); rej(t.error); }; }));
@@ -2158,6 +2158,7 @@
         if (pendingPlace && stats.ready && selectById(pendingPlace, { open: true, fly: pendingFly, push: false })) pendingPlace = null;
         postToWorker({ type: "gazetteer", table: T });
         loadStudy();   // the study layer's two lazy files, once the gazetteer's rows are in G (Phase 3b)
+        loadPolityNames();   // the dated names (4 KB) carry REGISTRY rows' names too — Serbia's, the IJsselmeer's — which the present day needs without the history file (2026-12-05)
         measureMetrics();
         if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (!disposed) measureMetrics(); });
         // the Spotlight face is inert until asked for (an @font-face loads on first use): ask for it, then measure again with its real advances
@@ -3424,7 +3425,7 @@
         if (!POINT_KIND.test(row.kind) && !own) continue;   // a gazetteer area is drawn by the ordinary pass, flagged only
         const par = row.within && typeof row.within === "string" ? G.byId.get(row.within) : null;   // a gazetteer row's `within` is a country index, not a parent place
         if (par) names[par.id] = par.name;
-        rows.push({ id, name: row.name, aliases: Array.isArray(row.aliases) ? row.aliases.slice(0, 8) : [], kind: row.kind, sub: row.sub || "", cap: caps.has(id), lon: row.at[0], lat: row.at[1], n: (ST.idx.cardsOfPlace.get(id) || []).length, pd: !own && POINT_KIND.test(row.kind), within: par ? par.id : "", pk: par ? par.kind : "" });
+        rows.push({ id, name: row.name, aliases: Array.isArray(row.aliases) ? row.aliases.slice(0, 8) : [], kind: row.kind, sub: row.sub || "", cap: caps.has(id), lon: row.at[0], lat: row.at[1], n: (ST.idx.cardsOfPlace.get(id) || []).length, pd: !own && POINT_KIND.test(row.kind), within: par ? par.id : "", pk: par ? par.kind : "", years: Array.isArray(row.years) ? row.years : null });
       }
       postToWorker({ type: "study-rows", rows, names });
     }
