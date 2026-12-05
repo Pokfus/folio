@@ -393,7 +393,7 @@
     R.setPalette(pal); Object.assign(v, keep); if (v.relief) v.relief.on = keepRelief;
     const cv = document.createElement("canvas"); cv.width = w; cv.height = hh;
     const c = cv.getContext("2d"), img = c.createImageData(w, hh);
-    for (let y = 0; y < hh; y++) { const src = (hh - 1 - y) * w * 4, dst = y * w * 4; for (let x = 0; x < w; x++) { const land = px[src + 4 * x] > 127 && px[src + 4 * x + 3] > 127; const on = water ? !land : land; img.data[dst + 4 * x + 3] = on ? 255 : 0; } }
+    for (let y = 0; y < hh; y++) { const src = (hh - 1 - y) * w * 4, dst = y * w * 4; for (let x = 0; x < w; x++) { const land = Math.max(px[src + 4 * x], px[src + 4 * x + 1], px[src + 4 * x + 2]) > 24 && px[src + 4 * x + 3] > 127;   /* NOT BLACK, not "white" (2026-12-05, the owner: rm-343's shaded areas had no fill): Spotlight lays every state and country in its slot or grey (setSpot, setFaceBase) over this pass's white land too, and a dark theme's grey read below 127, so the whole land was sea and every masked fill was cut away; the sea, rivers, lakes and rim are black, and a fill at ≤ 0.85 over white keeps every channel ≥ 38 */ const on = water ? !land : land; img.data[dst + 4 * x + 3] = on ? 255 : 0; } }
     c.putImageData(img, 0, 0);
     return cv;
   }
