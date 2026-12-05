@@ -35,13 +35,14 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1591", released: "2026-12-05T19:44Z" };
+window.FOLIO_VERSION = { v: "1.1597", released: "2026-12-05T19:45Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-05",
     t: "A grey Atlas, colour only for the selection; 114 new glossary terms",
     items: [
+      "Fourteen more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "The Atlas and its windows now draw every state and country in one <b>grey</b>; only the state you select shows its colour.",
       "About 2,750 cards now ask their main question without naming a year or date.",
       "The first 20 <b>Biology</b> cards are rewritten in plain words for readers new to the subject.",
@@ -115,7 +116,7 @@ window.CHANGELOG = [
       "Dates on <b>180 India cards</b> now cite their sources, and dates no source backs are removed.",
       "Numbers above twenty are now written as numerals on <b>134 cards</b> across 17 collections and in 22 glossary terms.",
       "<b>Think it through</b> is removed from 100 Ancient Egypt cards; only the hand-curated World History sets remain.",
-      "Ten more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
+      "Sixteen more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "A glossary popup's links wait one second after it opens, so a quick second click no longer opens a term by accident.",
       "Card and glossary maps now <b>shade an island, lake, sea, mountain range or region</b> by its outline instead of marking it with a dot.",
       "The card editor shows each dating row's source citations and lets an editor change them.",
