@@ -199,7 +199,7 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
     /* THE PROPERTY: at each view, every flagged place whose own position is on screen, clear of the frame's edge and of every control,
        has a mark exactly there — one mark, at its own position, whatever lies beside it — and nothing is drawn that is not flagged. */
     const flagsF = new Map((await study(page)).flags);
-    const placesWithAt = await A(page, (c) => { const out = []; for (const [id] of c.study.flags()) { const r = c.gazetteer().byId.get(id); if (r && r.at && !id.startsWith("pol:")) out.push([id, r.at[0], r.at[1], r.kind]); } return out; });
+    const placesWithAt = await A(page, (c) => { const out = []; for (const [id] of c.study.flags()) { const r = c.gazetteer().byId.get(id); if (r && r.at && !id.startsWith("pol:")) out.push([id, r.at[0], r.at[1], r.kind, r.sub || ""]); } return out; });
     check("the Full Atlas has a position for " + placesWithAt.length + " of its " + flagsF.size + " ids (the rest are polities, drawn where they stand in a year)", placesWithAt.length === IDX.ids.filter((id) => !id.startsWith("pol:")).length, placesWithAt.length + " places");
     let totalSeen = 0, totalMissing = [], extra = [], dup = [], offBy = 0, shapes = new Set(), maxLayerBack = false, stacked = 0;
     for (const [lon, lat, k] of [[10, 25, 90], [100, 20, 90], [-80, 10, 90], [12, 48, 6], [23, 38, 6], [12.5, 41.9, 6], [4.6, 51.2, 1.5], [120, 35, 6], [-100, 40, 12]]) {
@@ -207,8 +207,9 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
       const r = await A(page, (c, pl) => {
         const rot = c.view.rot, A = window.AtlasStudy, half = A.markHalf(c.view.kmpp), ch = c.chromeRects(), [W, H] = c.frame();
         const must = [], may = new Set();
-        for (const [id, lo, la, kind] of pl) {
+        for (const [id, lo, la, kind, sub] of pl) {
           if (!A.markClass(kind)) continue;   // an AREA has no mark since 2026-10-17 (decision e): a name only
+          if (sub === "battle") continue;   // a registry battle row is marked in its own year only (2026-12-05; test-atlas-years.js §4) — this view is today’s
           const a = la * Math.PI / 180, o = lo * Math.PI / 180, ca = Math.cos(a), v = [ca * Math.cos(o), ca * Math.sin(o), Math.sin(a)];
           const z = rot[6] * v[0] + rot[7] * v[1] + rot[8] * v[2]; if (z < 0.005) continue;
           const x = c.view.cx + (rot[0] * v[0] + rot[1] * v[1] + rot[2] * v[2]) * c.view.radius, y = c.view.cy - (rot[3] * v[0] + rot[4] * v[1] + rot[5] * v[2]) * c.view.radius, e = half * A.markScale(kind) + 1;

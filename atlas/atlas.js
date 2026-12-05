@@ -182,6 +182,7 @@
     { id: "capital", face: "sans", size: 12.5, weight: 700, caps: false, track: 0 },
     { id: "city", face: "sans", size: 11.5, weight: 600, caps: false, track: 0 },
     { id: "town", face: "sans", size: 10, weight: 500, caps: false, track: 0 },
+    { id: "battle", face: "sans", size: 11.5, weight: 700, caps: false, track: 0 },   // a battle's name in its own year (2026-12-05): bold, beside the large saltire
     { id: "water-l", face: "atlas", size: 17, weight: 500, italic: true, caps: false, track: 1.2 },
     { id: "water-m", face: "atlas", size: 13.5, weight: 500, italic: true, caps: false, track: 1 },
     { id: "water-s", face: "atlas", size: 12, weight: 500, italic: true, caps: false, track: 0.6 },
@@ -312,7 +313,7 @@
      worker, so a warm first window is a read and a draw. The revision is a hash of everything that shapes that output (atlas-worker.js, atlas-format.js, vendor/earcut.js and topology.bin's build id);
      `.claude/atlas-build/check-core-cache.js` fails CI when it lags and `--install` rewrites it. A stale or unreadable cache is ignored, never an error; the worker's own `meta` replaces the cached header
      if its build id differs. Since Oct 2026 the Atlas page uses it as well, for its FIRST FRAME ONLY: it is still `ready` when every level has arrived from the worker, but the coarse globe no longer waits for the file. */
-  const CORE_CACHE_REV = "112ab78b8a:9bde0dc16ffce93f";
+  const CORE_CACHE_REV = "6b8ca638ac:9bde0dc16ffce93f";
   const idbOpen = () => new Promise((res, rej) => { try { const r = indexedDB.open("folio-atlas2", 1); r.onupgradeneeded = () => r.result.createObjectStore("core"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); r.onblocked = () => rej(new Error("blocked")); } catch (e) { rej(e); } });
   const idbGet = (key) => idbOpen().then((db) => new Promise((res, rej) => { const q = db.transaction("core").objectStore("core").get(key); q.onsuccess = () => { db.close(); res(q.result || null); }; q.onerror = () => { db.close(); rej(q.error); }; }));
   const idbPut = (key, val) => idbOpen().then((db) => new Promise((res, rej) => { const t = db.transaction("core", "readwrite"); t.objectStore("core").put(val, key); t.oncomplete = () => { db.close(); res(true); }; t.onerror = () => { db.close(); rej(t.error); }; t.onabort = () => { db.close(); rej(t.error); }; }));
@@ -2472,7 +2473,7 @@
       const faint = [], hair = [];
       ctx.globalAlpha = 1;
       for (const g of L.markGroups) {
-        const shape = g.shape, stack = g.stack, h = stack ? (shape === "square" ? A.squareHalf(half, LS) : A.ringHalf(half, LS)) : half * g.scale, lw = markLine(h), e = h + 1, idx = g.idx;   // the drawn size (decision a, 2026-10-18): half for every class but the capital; a stack the ring's size, or the capital square's when its city is a capital (decision d); the outline follows it
+        const shape = g.shape, stack = g.stack, h = stack ? (shape === "square" ? A.squareHalf(half, LS) : A.ringHalf(half, LS)) : shape === "cross" ? A.battleHalf(PHONE, LS) : half * g.scale, lw = markLine(h), e = h + 1, idx = g.idx;   // the saltire is a battle in its own year: the large mark (2026-12-05)   // the drawn size (decision a, 2026-10-18): half for every class but the capital; a stack the ring's size, or the capital square's when its city is a capital (decision d); the outline follows it
         const sp = stack ? null : markSprite(shape, h, lw, g.mine, 0);   // a stack's sprite carries its count: fetched per mark
         for (let k = 0; k < idx.length; k++) {
           const i = idx[k], j = 3 * i, a0 = ax[j], a1 = ax[j + 1], a2 = ax[j + 2];
@@ -2555,12 +2556,15 @@
       if (EMBED || !SU) return true;
       if (typeof id === "string" && id.charCodeAt(0) === 115 && id.startsWith("stk:")) return true;   // a city stack: made only of places with cards
       if (!ST.ready || !ST.tappable) return false;
-      return ST.tappable.has(id);
+      return ST.tappable.has(placeOf(id));   // a battle's mark and name open the place it stands on (2026-12-05)
     }
+    const placeOf = (id) => (root.AtlasStudy && root.AtlasStudy.battlePlace ? root.AtlasStudy.battlePlace(id) : id);   // "btl:<place>:<year>" → the place (study.js)
     const stackMark = (id) => (L.markIndex.has(id) ? L.marks[L.markIndex.get(id)] : null);
     function marksNear(x, y, radius) {
       const A = root.AtlasStudy; if (!A || !L.ln) return [];
-      const near = liveEntries(x, y, radius).filter((e) => tappable(e.m.id));
+      const near0 = liveEntries(x, y, radius).filter((e) => tappable(e.m.id));
+      const bp = new Set(); for (const e of near0) if (e.m.battle) bp.add(placeOf(e.m.id));   // a battle and the mark of the place it stands on are ONE target — both open the place (2026-12-05): never a fan of the two
+      const near = bp.size ? near0.filter((e) => e.m.battle || !bp.has(e.m.id)) : near0;
       return near.length < 2 ? near : A.nearMarks(near, x, y, radius).map((i) => near[i]);
     }
     function fanSig() { return view.lon.toFixed(5) + "," + view.lat.toFixed(5) + "," + view.zoom.toFixed(5) + "," + cssW + "x" + cssH; }
@@ -2568,7 +2572,7 @@
     function openFan(x, y, near) {
       const A = root.AtlasStudy, ctx = lctx, st = STYLE_BY_ID.town || STYLE_BY_ID.city;
       ctx.font = fontOf(st, 12 * LS);
-      const mem = near.slice(0, FAN_MAX).map((e) => { const row = G.byId.get(e.m.id), rn = placeRenames(); const name = e.m.members ? e.m.name + " — " + e.m.count + " places" : row ? A.labelText((rn && (rn[row.kind + "|" + row.name] || rn[row.name])) || row.name, row.aliases).text : e.m.id; return { e, name, x: e.x, y: e.y, w: ctx.measureText(name).width }; });
+      const mem = near.slice(0, FAN_MAX).map((e) => { const row = G.byId.get(e.m.id), rn = placeRenames(); const name = e.m.members ? e.m.name + " — " + e.m.count + " places" : e.m.battle ? e.m.name : row ? A.labelText((rn && (rn[row.kind + "|" + row.name] || rn[row.name])) || row.name, row.aliases).text : e.m.id; return { e, name, x: e.x, y: e.y, w: ctx.measureText(name).width }; });
       const f = A.fanOut(mem, { x, y }, { W: cssW, H: cssH, chrome: L.chrome || [], max: FAN_MAX, half: 9 * LS });
       fan = { x, y, sig: fanSig(), mem, slots: f.slots.map((sl) => Object.assign({}, sl, { mem: mem[sl.i] })), clear: f.clear };
       sel.stack = []; sel.at = null; stackBtn.hidden = true;
@@ -2597,7 +2601,7 @@
       ctx.textAlign = "left";
     }
     function pickMark(m) {
-      const row = G.byId.get(m.id);
+      const row = G.byId.get(placeOf(m.id));
       closeFan(true);
       sel.stack = []; sel.index = 0; sel.at = null; stackBtn.hidden = true;
       if (m.members) { openStack(m); return; }
@@ -2724,7 +2728,7 @@
     function stackAt(x, y) {
       const out = [], seen = new Set();
       const add = (row) => { if (row && !seen.has(row.id) && tappable(row.id)) { seen.add(row.id); out.push(row); } };   // only what has a card (the tap rules)
-      for (const h of hitAt(x, y)) add(G.byId.get(h.p.id));
+      for (const h of hitAt(x, y)) add(G.byId.get(placeOf(h.p.id)));
       if (R.levelLoaded(0)) {
         const w = R.pick(view, x, y, "water");
         if (w && w.waterArc != null && arcRiver) { const ri = arcRiver[w.waterArc]; if (ri >= 0) add(G.byRiver.get(ri)); }
@@ -3302,10 +3306,10 @@
       if (ids === L.keyIds) return;
       L.keyIds = ids;
       const had = document.activeElement && keysUl.contains(document.activeElement) ? document.activeElement.getAttribute("data-id") : null;
-      keysUl.innerHTML = list.map((p) => { const row = G.byId.get(p.id), sm = row ? null : stackMark(p.id); return `<li><button type="button" data-id="${escText(p.id)}">${escText(sm ? sm.name + ", " + sm.count + " places" : row ? row.name : p.name)}, ${escText(sm ? "several places of one city" : KIND_LABEL[p.kind] || p.kind)}</button></li>`; }).join("");
+      keysUl.innerHTML = list.map((p) => { const row = G.byId.get(p.id), sm = row ? null : stackMark(p.id); const bt = sm && sm.battle; return `<li><button type="button" data-id="${escText(p.id)}">${escText(bt ? sm.name : sm ? sm.name + ", " + sm.count + " places" : row ? row.name : p.name)}, ${escText(bt ? "Battle" : sm ? "several places of one city" : KIND_LABEL[p.kind] || p.kind)}</button></li>`; }).join("");
       if (had) { const b = keysUl.querySelector(`button[data-id="${had.replace(/"/g, '\\"')}"]`); if (b) b.focus({ preventScroll: true }); }
     }
-    keysUl.addEventListener("click", (e) => { const b = e.target.closest("button[data-id]"); if (!b) return; closeFan(); const id = b.getAttribute("data-id"), row = G.byId.get(id); if (row) selectRow(row, { open: true, push: true }); else { const m = stackMark(id); if (m) openStack(m); } });
+    keysUl.addEventListener("click", (e) => { const b = e.target.closest("button[data-id]"); if (!b) return; closeFan(); const id = b.getAttribute("data-id"), row = G.byId.get(placeOf(id)); if (row) selectRow(row, { open: true, push: true }); else { const m = stackMark(id); if (m) openStack(m); } });
     keysUl.addEventListener("focusin", (e) => { const b = e.target.closest("button[data-id]"); focusId = b ? b.getAttribute("data-id") : null; if (focusId) { const row = G.byId.get(focusId); caption.textContent = row ? row.name : ""; } invalidate(); });
     keysUl.addEventListener("focusout", () => { focusId = null; invalidate(); });
 
@@ -3402,6 +3406,8 @@
       }
       // the alias overlay: the period names folded into a gazetteer row (Epidamnos for Durrës), which the file does not own
       for (const [id, names] of Object.entries(T.alias || {})) { const row = G.byId.get(id); if (!row) continue; if (!Array.isArray(row.aliases)) row.aliases = []; for (const nm of names) if (!row.aliases.includes(nm)) row.aliases.push(nm); }
+      // the years overlay (2026-12-05): the generated years of the gazetteer's settlements, which the gazetteer has no column for — read by the study rows (a city's stack follows them)
+      for (const [id, ys] of Object.entries(T.years || {})) { const row = G.byId.get(id); if (row && Array.isArray(ys) && ys.length === 2) row.years = ys; }
       for (const o of G.rows) { o.key = fold(o.name); o.akeys = (o.aliases || []).map(fold); }
       return n;
     }
@@ -3475,7 +3481,8 @@
       ST.tappable = AS.tappableSet(ST.ready ? ST.idx : null, ST.mode, ST.flags);   // what a tap may open (the tap rules, 2026-10-17)
       PI.mode = ST.ready ? ST.mode : "map"; PI.flags = ST.flags; refreshPresence();   // 2c: the Personal and Full Atlas decide which peoples a reader sees
       ST.rev++; refreshPersonalPresent();
-      postToWorker({ type: "study-flags", mode: ST.mode === "map" ? "" : ST.mode, entries: [...ST.flags], rev: ST.rev });
+      ST.battles = ST.ready && AS.battleMarks ? AS.battleMarks(ST.idx, ST.st, ST.mode, ST.hidden, info) : [];   // the battles the page may mark in their own year (2026-12-05)
+      postToWorker({ type: "study-flags", mode: ST.mode === "map" ? "" : ST.mode, entries: [...ST.flags], rev: ST.rev, battles: ST.battles });
       renderStudyPanel();
       if (cardOpen && cardRow) appendStudyCards(cardRow);
       invalidateLabels(); requestLayout("study", true);

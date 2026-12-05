@@ -756,7 +756,7 @@
   }
   function setStudyFlags(msg) {
     const f = new Map(); for (const [id, v] of msg.entries || []) if (v) f.set(id, v);
-    STUDY = Object.assign(STUDY || { rows: new Map(), points: new Set() }, { flags: f, mode: msg.mode || "", rev: msg.rev || 0 });
+    STUDY = Object.assign(STUDY || { rows: new Map(), points: new Set() }, { flags: f, mode: msg.mode || "", rev: msg.rev || 0, battles: Array.isArray(msg.battles) ? msg.battles : [] });   // `battles`: the dated battles the page may mark (AtlasStudy.battleMarks, 2026-12-05)
   }
   function loadGazetteer(table) {
     const col = {}; table.cols.forEach((c, i) => { col[c] = i; });
@@ -855,6 +855,18 @@
        towns are not alive and are not named (the owner's decision: hide the anachronistic ones; the physical names stay);
        the alive polities are named along a path of their own, and the period capitals of the year are marked and named */
     const present = q.present !== false;
+    /* PLACES BY YEAR (2026-12-05, the owner's decision "Generate, tradition counts"; docs/atlas-v2-design.md §7 "Places by year, battles in their year"). A study row
+       whose registry row carries `years` [from, to] (places.js: generated from the item's Wikidata dates, with sourced overrides; null = an open side) is not marked, not
+       named, not a stack member and so not tappable in a year outside them. In a PRESENT year a point place (a city, a site, a building) shows as today whatever its
+       end — a ruin is there to visit — while an area with years (the Polish Corridor) and a battle keep them. A BATTLE row (sub `battle`) is marked in its own years only
+       and never without a date; where a battle card's dated mark stands on the row (`battlePl`), the card's mark is the one drawn. */
+    const battlePl = new Set(); if (STUDY && STUDY.battles) for (const b of STUDY.battles) battlePl.add(b.place);
+    const yearIn = (ys) => (ys[0] == null || q.year >= ys[0]) && (ys[1] == null || q.year <= ys[1]);
+    const rowAlive = (r) => {
+      if (r.kind === "site" && r.sub === "battle") return !battlePl.has(r.id) && !!r.years && yearIn(r.years);
+      if (!r.years || (present && STUDY_POINT[r.kind])) return true;
+      return yearIn(r.years);
+    };
     const study = STUDY && STUDY.mode ? STUDY : null;   // the study layer is on (3b); with NO flags Personal is still Personal — an empty one (decision a, 2026-10-18: land, water and the empty-state sentence, no name of any kind), where before it fell back to the plain map's names
     const histRows = [];
     if (HIST && q.aliveFaces && q.aliveFaces.length) {
@@ -893,7 +905,7 @@
       // the reader's town marks: a flagged settlement or capital itself, or a city two or more flagged places belong to (its stack)
       const perCity = new Map();
       for (const [id, f] of study.flags) {
-        const r = f && study.rows.get(id); if (!r || !r.a || (!present && r.pd)) continue;
+        const r = f && study.rows.get(id); if (!r || !r.a || (!present && r.pd) || !rowAlive(r)) continue;
         if (SETTLE[r.kind] || r.cap) studyTowns.push(r.a);
         const cid = study.city && study.city.get(id); if (cid && cid !== id) perCity.set(cid, (perCity.get(cid) || 0) + 1);
       }
@@ -1265,7 +1277,7 @@
         const srow = study.rows.get(id);
         if (srow) {
           if (!present && srow.pd) continue;   // a present-day city is not alive in a past year
-          if (srow.years && (q.year < srow.years[0] || q.year > srow.years[1])) continue;   // a place that existed only in some years (places.js `years`: the Polish Corridor, 1920–1939) is not named in any other (2026-12-05)
+          if (!rowAlive(srow)) continue;   // a place that existed only in some years (places.js `years`: the Polish Corridor, 1920–1939) is not named in any other (2026-12-05)
           kind = srow.kind; name = srow.name; n = srow.n; unit = srow.a; own = srow;
           a = proj(unit); x = a[0]; y = a[1]; z = a[2];
         } else if (histAt.has(id)) {
@@ -1280,7 +1292,22 @@
         const sub = srow ? srow.sub : "", cap = !!(srow && srow.cap), cls = AS.markClass(kind, sub, cap);
         if (cls && show[CLASS_SWITCH[cls]] === false) continue;   // its legend switch is off (decision d, 2026-10-19): no mark, no name, no stack member
         // the glyph class (decision e; a capital's square, decision b of 2026-10-17); null for an area: a name, no mark
-        list.push({ id, kind, sub, cls, name, n, f, unit, x, y, z, own, shape: cls ? AS.markShape(kind, sub, cap) : null, layer: AS.markLayer(kind, f), h: cls ? h0 * AS.markScale(kind, cls) : 0 });   // the drawn size: half for every class but the capital (decision a, 2026-10-18)
+        list.push({ id, kind, sub, cls, name, n, f, unit, x, y, z, own, shape: cls ? AS.markShape(kind, sub, cap) : null, layer: AS.markLayer(kind, f), h: cls ? (cls === "battle" ? AS.battleHalf(q.phone, FS) : h0 * AS.markScale(kind, cls)) : 0, battle: cls === "battle" });   // the drawn size: half for every class but the capital (decision a, 2026-10-18)
+      }
+      /* THE BATTLES OF THE YEAR (2026-12-05, the owner's decision "Large, label wins"). A battle is marked in its own year only — the years of the battle card's timeline
+         (`study.battles`, from card-places.js through AtlasStudy.battleMarks), or a registry battle row's own (above) — at the place it was fought, as the LARGE saltire
+         (AtlasStudy.battleHalf: 12 px half-extent, 10 on a phone; every other glyph keeps its size) with the card's answer as its name, in bold, right or left of it by the
+         side rule and laid BEFORE every other name of the pass, the stacks' included, so a battle's name outranks a city's. The place's own ordinary mark is unchanged
+         (its name stands clear of the saltire). It follows the Legend's Places switch, is never a stack member, and its id `btl:<place>:<year>` opens the place's popup. */
+      const NO_BATTLE_AT = { region: 1, range: 1, "island-group": 1, sea: 1, ocean: 1, gulf: 1, lake: 1, country: 1, admin1: 1 };   // an area's label point is not where a battle was fought
+      const battleAt = new Map();
+      if (study.battles && show.places !== false) for (const b of study.battles) {
+        if (!b.f || q.year < b.y0 || q.year > b.y1) continue;
+        const prow = study.rows.get(b.place) || (GZ && GZ.byId ? GZ.byId.get(b.place) : null); if (!prow || !prow.a || NO_BATTLE_AT[prow.kind]) continue;
+        const a = proj(prow.a), x = a[0], y = a[1], z = a[2];
+        if (z < 0.02 || !onScreen(x, y, MARGIN)) continue;
+        const bm = { id: b.id, kind: "site", sub: "battle", cls: "battle", battle: true, name: b.name, n: (b.cards || []).length || 1, f: b.f, unit: prow.a, x, y, z, own: { id: b.id, name: b.name, kind: "site", sub: "battle", aliases: [], a: prow.a }, shape: "cross", layer: AS.markLayer("site", b.f), h: AS.battleHalf(q.phone, FS) };
+        list.push(bm); battleAt.set(b.place, bm);
       }
       /* CITY STACKS (2026-10-17, decision d): the marks of ONE CITY within STACK_PX (28) of one another on screen become one mark with a count,
          at their mean position, named for the city; its members are not drawn (the page's popup pages through them). Never across cities, never
@@ -1288,7 +1315,7 @@
          members lie farther apart than 28 px they are drawn singly again — this is decided per layout, so a pinch holds the last decision. */
       if (study.city && study.city.size && list.length > 1) {
         const byCity = new Map();
-        for (let i = 0; i < list.length; i++) { if (!list[i].cls) continue; const cid = study.city.get(list[i].id); if (!cid) continue; let l = byCity.get(cid); if (!l) byCity.set(cid, l = []); l.push(i); }
+        for (let i = 0; i < list.length; i++) { if (!list[i].cls || list[i].battle) continue; const cid = study.city.get(list[i].id); if (!cid) continue; const cyr = !present && study.rows.get(cid); if (cyr && cyr.years && !yearIn(cyr.years)) continue;   /* a city that is not there in this year has no stack: its places stand singly (2026-12-05) */  let l = byCity.get(cid); if (!l) byCity.set(cid, l = []); l.push(i); }
         const drop2 = new Set(), stacks = [];
         for (const [cid, idxs] of byCity) {
           if (idxs.length < 2) continue;
@@ -1323,7 +1350,7 @@
       }
       /* THE STACKS' NAMES COME FIRST (decision a): a city's ring is named before any other name — "Rome" beside the "41" — and the names that would
          collide with it yield; then the reader's own, then the rest by their cards */
-      list.sort((p, r) => (r.members ? 1 : 0) - (p.members ? 1 : 0) || r.f - p.f || r.n - p.n || (p.id < r.id ? -1 : 1));
+      list.sort((p, r) => (r.battle ? 1 : 0) - (p.battle ? 1 : 0) || (r.members ? 1 : 0) - (p.members ? 1 : 0) || r.f - p.f || r.n - p.n || (p.id < r.id ? -1 : 1));
       for (const m of list) if (m.own && m.own.name && !m.members) addBare(m.own.name);   // the study names count toward the bare names of this layout (decision d, 2026-10-17)
       /* EVERY MARK IS AN OBSTACLE TO EVERY NAME (2026-10-17, decision d: "Lake Regillus" and "Appian Way", area names laid centred on their points,
          sat on the diamonds of other places; then decision a: every name of every pass). The marks' ground is taken BEFORE any name is laid, all of
@@ -1338,13 +1365,14 @@
         dropping = m.own || { name: m.id };
         const base = { id: m.id, kind: m.kind, cls: m.cls, shape: m.shape, layer: m.layer, st: m.f, a: m.unit, sx: m.x, sy: m.y, h: hh, n: m.n, clear: m.clear, score: -300 - m.f * 10 - Math.min(9, m.n / 100) };
         if (m.members) { base.members = m.members; base.count = m.count; base.name = m.name; base.city = m.city; base.cap = !!m.cap; }   // a city stack (decision d); `cap`: a capital's, drawn as the square (decision d of 2026-10-18)
+        if (m.battle) { base.battle = true; base.name = m.name; }   // a battle in its year (2026-12-05): the large saltire; `name` is what the keys and the fan call it
         if (m.ox || m.oy) { base.ox = Math.round(m.ox * 10) / 10; base.oy = Math.round(m.oy * 10) / 10; }   // nudged off its true point (decision c): the page adds the offset and draws the hairline
         if (m.cls) { marks.push(base); markById.set(m.id, base); }   // an AREA (no class) has no mark: its name stands at its point (decision e)
         if (!m.own) { const c2 = candById.get(m.id); if (c2) { done.add(c2); layCand(c2, true); } continue; }   // a flagged polity, country, sea or river: its name is laid HERE, at its flag's turn, by the ordinary code (decision b)
         if (!m.clear) continue;   // under a control or past the frame's edge: no name either (the page checks the mark again on every frame)
         const row = m.own;
         if (row && row.name && !(!m.cls && PHYSICAL[row.kind] && show.physical === false)) {   // (2026-10-19) a mark of an off class never gets here; a flagged physical AREA of places.js (a range, a region) follows Physical
-          const style = STUDY_POINT[row.kind] ? (row.kind === "capital" ? "capital" : row.kind === "city" ? "city" : "town") : styleFor(row, 0, q.selected), st2 = METRICS[style];
+          const style = m.battle && METRICS.battle ? "battle" : STUDY_POINT[row.kind] ? (row.kind === "capital" ? "capital" : row.kind === "city" ? "city" : "town") : styleFor(row, 0, q.selected), st2 = METRICS[style];
           if (st2) {
             /* THE LABEL'S TEXT (decision f): no parenthetical, the short name past 28 characters, two lines past 22 (AtlasStudy.labelText); the popup keeps the full name */
             const lt = AS.labelText(rn(row.name, row.kind), row.aliases, { qualified: qualified(row.name) });
@@ -1369,7 +1397,7 @@
                trying right, left, above, then below. An AREA's name (no mark) keeps
                its tries: on its point, then above, below and beside, then 10 px farther. The name may lie over its OWN mark only (`free`'s skip; it never
                does at this gap) and never over another's; test-atlas-overlaps.js reads the drawn boxes against the drawn marks at every view. */
-            const NAME_GAP = 3 * FS, own0 = markRect.get(m.id), w2 = sh.w / 2, h2 = sh.h / 2, g = hh + NAME_GAP;
+            const NAME_GAP = 3 * FS, own0 = markRect.get(m.id), w2 = sh.w / 2, h2 = sh.h / 2, cov = !m.battle && !m.members ? battleAt.get(m.id) : null, g = (cov && cov.clear ? Math.max(hh, cov.h) : hh) + NAME_GAP;   // `cov`: the year's battle stands on this place — its name stands clear of the saltire
             const capStack = !!(m.members && m.cap);   // a capital's stack (its square with the count): its own name may stand above or below at ANY zoom (2026-10-19, decision c), never over another mark
             const tries = m.cls
               ? [[m.x + g + w2, m.y], [m.x - g - w2, m.y]].concat(atCap || capStack ? [[m.x, m.y - g - h2], [m.x, m.y + g + h2]] : [])

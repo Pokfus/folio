@@ -30,7 +30,7 @@
   /* the raw table → lookups. `raw` is window.ATLAS_CARD_PLACES: { ids: [registry ids], cards: { cardId: [indices into ids] } }.
      A malformed entry (an index outside `ids`) is ignored, never thrown: a half-loaded or stale file must not take the map down. */
   function parse(raw) {
-    const out = { ids: [], cardIds: [], placesOfCard: new Map(), cardsOfPlace: new Map(), digest: "" };
+    const out = { ids: [], cardIds: [], placesOfCard: new Map(), cardsOfPlace: new Map(), digest: "", battles: [] };
     if (!raw || !Array.isArray(raw.ids) || !raw.cards || typeof raw.cards !== "object") return out;
     out.ids = raw.ids.slice(); out.digest = String(raw.digest || "");
     for (const cid of Object.keys(raw.cards)) {
@@ -39,6 +39,11 @@
       if (!ids.length) continue;
       out.cardIds.push(cid); out.placesOfCard.set(cid, ids);
       for (const id of ids) { let l = out.cardsOfPlace.get(id); if (!l) out.cardsOfPlace.set(id, l = []); l.push(cid); }
+    }
+    // the dated battles (2026-12-05): [card id, index into ids, first year, last year, name] — a malformed row is ignored
+    for (const b of Array.isArray(raw.battles) ? raw.battles : []) {
+      if (!Array.isArray(b) || typeof b[0] !== "string" || typeof out.ids[b[1]] !== "string" || !Number.isInteger(b[2]) || !Number.isInteger(b[3]) || b[2] > b[3] || typeof b[4] !== "string" || !b[4]) continue;
+      out.battles.push({ card: b[0], place: out.ids[b[1]], y0: b[2], y1: b[3], name: b[4] });
     }
     return out;
   }
@@ -91,6 +96,37 @@
       for (const id of ids) { const f = isMine ? 2 : 1; if ((out.get(id) || 0) < f) out.set(id, f); }
     }
     return out;
+  }
+
+  /* PLACES BY YEAR, BATTLES IN THEIR YEAR (2026-12-05, the owner's decisions "Generate, tradition counts" and "Large, label wins";
+     docs/atlas-v2-design.md §7 "Places by year, battles in their year").
+     `alive(years, year)`: is a place whose registry row carries `years` [from, to] (places.js; null = an open side) there in the rail's
+     year? No years: always. The rail's year is the world at its end, so a place founded during the year is alive in it.
+     `battleMarks(idx, st, mode, hidden, info)`: the battles the page may mark — one per place and span, from the index's `battles` (a
+     battle card with a dated timeline and one point place), flagged as `flags` flags a place: 2 the reader has studied the card, 1 a
+     card of a collection that is on (Full only); Personal lists only the reader's own. Each { id: "btl:<place>:<first year>", place,
+     y0, y1, name, f, cards }. The worker draws one in the years y0…y1 only, as the LARGE saltire (`battleHalf`: 12 px half-extent,
+     10 on a phone — about three times a glyph's drawn size) with its name in bold beside it, laid before every other name.
+     `battlePlace(id)`: the registry id of the place a battle mark stands on (what a tap opens), or the id itself. */
+  const alive = (years, year) => !Array.isArray(years) || ((years[0] == null || year >= years[0]) && (years[1] == null || year <= years[1]));
+  const BATTLE_HALF = 12, BATTLE_HALF_PHONE = 10;
+  const battleHalf = (phone, scale) => (phone ? BATTLE_HALF_PHONE : BATTLE_HALF) * (scale > 0 ? scale : 1);
+  const battlePlace = (id) => (typeof id === "string" && id.charCodeAt(0) === 98 && id.startsWith("btl:") ? id.slice(4, id.lastIndexOf(":")) : id);
+  function battleMarks(idx, st, mode, hidden, info) {
+    const out = new Map();
+    if (!idx || !idx.battles || (mode !== "personal" && mode !== "full")) return [];
+    const off = hidden instanceof Set ? hidden : new Set(hidden || []), mine = new Set(st ? st.cards : []);
+    for (const b of idx.battles) {
+      const i = info(b.card), coll = i ? i.collId : "";
+      if (coll && off.has(coll)) continue;
+      const isMine = mine.has(b.card);
+      if (mode === "personal" && !isMine) continue;
+      const key = b.place + "|" + b.y0 + "|" + b.y1, f = isMine ? 2 : 1;
+      const m = out.get(key);
+      if (!m) out.set(key, { id: "btl:" + b.place + ":" + b.y0, place: b.place, y0: b.y0, y1: b.y1, name: b.name, f, cards: [b.card] });
+      else { m.cards.push(b.card); if (f > m.f) m.f = f; }
+    }
+    return [...out.values()];
   }
 
   /* THE TAP RULES (2026-10-17; the owner's phone, decision b): the registry ids a tap may open — those with at least one card. Personal: one of the
@@ -206,7 +242,7 @@
     { cls: "capital", shape: "square", word: "Capital, present or past" },
     { cls: "settlement", shape: "disc", word: "City or town" },
     { cls: "site", shape: "diamond", word: "Archaeological site or cave" },
-    { cls: "battle", shape: "cross", word: "Battle" },
+    { cls: "battle", shape: "cross", word: "Battle, in its own year" },
     { cls: "peak", shape: "triangle", word: "Mountain, hill or cape" },
     { cls: "building", shape: "house", word: "Building, monument or wall" },
     { cls: "stack", shape: "stack", word: "Several places of one city, with their count" },
@@ -541,7 +577,7 @@
     }
     return out;
   }
-  const api = { fmtN, LIST_CAP, parse, studied, collections, flags, tappableSet, STACK_PX, cityMembership, stackGroups, MARK_CLASSES, markClass, areaOf, areaSerif, capitalIds, LABEL_WRAP, LABEL_SHORT, labelText, bareName, shortName, summary, cardsFor, markHalf, markShape, markScale, markLine, ringHalf, squareHalf, MARK_SMALL, MARK_LINE_MIN, RING_MIN_PX, SQUARE_STACK_PX, STACK_FONT_PX, markLayer, nearMarks, fanOut, yearsNote, framing, isNewDiscovery, isPresence, layerOf, kindWord, PEOPLES_POSITIONS, PEOPLES_DEFAULT, PEOPLES_LABEL, normalizePeoples, peoplesShown, linkedPolities, peoplesNote, splitAlive, isExtent, isFront, fmtDate, dateInt, dateOf, autoFrontDate, platesAt, plateDates, stepPlate, ROLE, warRoles };
+  const api = { fmtN, LIST_CAP, parse, studied, collections, flags, tappableSet, STACK_PX, cityMembership, stackGroups, MARK_CLASSES, markClass, areaOf, areaSerif, capitalIds, LABEL_WRAP, LABEL_SHORT, labelText, bareName, shortName, summary, cardsFor, markHalf, markShape, markScale, alive, battleHalf, battlePlace, battleMarks, BATTLE_HALF, BATTLE_HALF_PHONE, markLine, ringHalf, squareHalf, MARK_SMALL, MARK_LINE_MIN, RING_MIN_PX, SQUARE_STACK_PX, STACK_FONT_PX, markLayer, nearMarks, fanOut, yearsNote, framing, isNewDiscovery, isPresence, layerOf, kindWord, PEOPLES_POSITIONS, PEOPLES_DEFAULT, PEOPLES_LABEL, normalizePeoples, peoplesShown, linkedPolities, peoplesNote, splitAlive, isExtent, isFront, fmtDate, dateInt, dateOf, autoFrontDate, platesAt, plateDates, stepPlate, ROLE, warRoles };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.AtlasStudy = api;
 })(typeof window !== "undefined" ? window : globalThis);

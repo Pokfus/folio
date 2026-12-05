@@ -380,7 +380,9 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
       if (!lone) { const l = lv.find((m) => m.cls && m.cls !== "stack" && !lv.some((o) => o !== m && Math.hypot(o.x - m.x, o.y - m.y) < 40)); if (l) lone = { id: l.id, hit: (await A(page, (c, p) => c.study.near(p[0] + 15, p[1], false), [l.x, l.y])).includes(l.id) }; }   // asked in this view, before the next moves it
       mk = mk.concat(await marks(page));
     }
-    check("three views at 1.5 km/px draw marks of the settlement, site, battle and peak classes (and a stack) at 6 px or larger", ["settlement", "site", "battle", "peak", "stack"].every((c) => seenCls[c]), Object.entries(seenCls).map(([c, n]) => c + " " + n).join(", "));
+    // 2026-12-05: `battle` left this list ON PURPOSE. A battle is marked in its own year only (the large saltire; test-atlas-years.js §3 measures its size and
+    // its name) and these three views are today's, so El Alamein's and Dunkirk's saltires are lawfully absent — asserted below
+    check("three views at 1.5 km/px draw marks of the settlement, site and peak classes (and a stack) at 6 px or larger, and no battle: a battle is marked in its own year only (2026-12-05)", ["settlement", "site", "peak", "stack"].every((c) => seenCls[c]) && !seenCls.battle, Object.entries(seenCls).map(([c, n]) => c + " " + n).join(", "));
     check("each sampled glyph has ink (at least 12 outline pixels at 8 px, 16 for the capital's square): " + Object.keys(sample).join(", "), Object.keys(sample).length >= 4 && Object.values(sample).every((s) => s.mask.n >= 12), Object.entries(sample).map(([c, s]) => c + " " + s.mask.n + "px").join(", "));
     // THE DRAWN SIZES (decision a, 2026-10-18; the owner's phone: "circles, diamonds and every other icon except the capital-city squares should be about
     // 50 % smaller"): the ink's span, read off the canvas — a disc's and a diamond's are about half the capital square's (before: the same 15–16 px)
@@ -574,7 +576,8 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
     check("Taranto is a living city: a disc (or a capital's square), not a site's diamond", !!tar && (tar.cls === "settlement" || tar.cls === "capital") && tar.marker !== "diamond", JSON.stringify(tar));
     await view(page, 30.6528, -28.3589, 3);
     const isa = await markOf("pl:q3782078");
-    check("Isandlwana is a battle: a saltire", !!isa && isa.cls === "battle" && isa.marker === "cross", JSON.stringify(isa));
+    // 2026-12-05: was "Isandlwana is a battle: a saltire" in today's view. Its class is still the battle's, but a battle is marked in its own year only, so today it has no mark
+    check("Isandlwana is a battle by class (a saltire's) and is not marked today: a battle is marked in its own year only", !isa && (await A(page, (c) => c.study.classOf("pl:q3782078"))) === "battle", JSON.stringify(isa || null));
     await view(page, -108.5172, 37.15, 3);
     const mv = await markOf("pl:q49693597");
     check("Mesa Verde is a site: a diamond", !!mv && mv.cls === "site" && mv.marker === "diamond", JSON.stringify(mv));
