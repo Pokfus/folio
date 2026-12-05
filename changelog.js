@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1577", released: "2026-12-05T00:27Z" };
+window.FOLIO_VERSION = { v: "1.1578", released: "2026-12-05T01:40Z" };
 
 window.CHANGELOG = [
   {
@@ -46,6 +46,11 @@ window.CHANGELOG = [
       "In card maps, a highlighted state of the past keeps its whole outline while you drag or zoom.",
       "Borders and coastlines on the Atlas and in card maps are softer; highlighted outlines stay strong.",
       "Greyed-out states on the Atlas and in card maps are now all the same shade of grey.",
+      "Date lines on 73 cards, most of them India, Russia and Egypt, now give years, so each sorts in its place in its deck.",
+      "Thirteen India card questions now name people in full rather than by their initials.",
+      "Fourteen <b>Timeline</b> game clues no longer give away their own answer or carry a number.",
+      "Three map cards' backgrounds no longer repeat the population printed just above them.",
+      "The glossary terms you have opened are no longer forgotten once you pass 9,000 of them.",
     ],
   },
   {
