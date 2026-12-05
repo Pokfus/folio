@@ -901,7 +901,8 @@
     }
     const CAP_SAME_CHORD = 3 / 6371;   // 3 km on the unit sphere
     const ownTownAt = (u) => studyTowns.some((b) => { const dx = u[0] - b[0], dy = u[1] - b[1], dz = u[2] - b[2]; return dx * dx + dy * dy + dz * dz < CAP_SAME_CHORD * CAP_SAME_CHORD; });
-    for (const c of q.capitals || []) { const a = proj(unitOf(c.lon, c.lat)); if (a[2] < LIMB_Z || !onScreen(a[0], a[1], 200)) continue; if (!show.cities) continue; if (studyTowns.length && ownTownAt(unitOf(c.lon, c.lat))) continue; cands.push({ row: { id: "cap:" + c.entity + ":" + c.name, name: c.name, kind: "capital", rank: 0, a: unitOf(c.lon, c.lat) }, chordPx: 0, a, score: (CAPITAL_AFTER_RANK + 1) * 10 + KW.capital, hist: true }); }
+    const capSeen = new Set();   // two capital statements of one state for one city that overlap in time (Rome, −500…475 and −27…395) are ONE square and one name (2026-12-05)
+    for (const c of q.capitals || []) { const cid = "cap:" + c.entity + ":" + c.name; if (capSeen.has(cid)) continue; capSeen.add(cid); const a = proj(unitOf(c.lon, c.lat)); if (a[2] < LIMB_Z || !onScreen(a[0], a[1], 200)) continue; if (!show.cities) continue; if (studyTowns.length && ownTownAt(unitOf(c.lon, c.lat))) continue; cands.push({ row: { id: "cap:" + c.entity + ":" + c.name, name: c.name, kind: "capital", rank: 0, a: unitOf(c.lon, c.lat) }, chordPx: 0, a, score: (CAPITAL_AFTER_RANK + 1) * 10 + KW.capital, hist: true }); }
     for (const row of GZ.rows) {
       const k = row.kind;
       if (NO_PAGE_NAME.has(row.id) && row.id !== q.selected) continue;   // a continent, the Indian subcontinent: never named on the page (2026-12-05)
@@ -1002,8 +1003,8 @@
     // the period capitals' MARKERS are reserved before any label (task 0a): a polity name placed earlier in the order is laid
     // round them, and the marker itself cannot be lost to a name; the capital's own name is placed in its turn
     // (with the study layer on, a PRESENT-DAY capital's dot is not reserved: the reader's own marks take the ground first, and the dot yields)
-    const reservedMarker = new Map();
-    for (const c of cands) { if (c.row.kind !== "capital" || (study && !c.hist)) continue; const r = MARKER_R.capital * FS, x = c.a[0], y = c.a[1]; const m = [x - r - 1, y - r - 1, x + r + 1, y + r + 1]; if (fullyOn(m) && free(m)) { take(m, true); reservedMarker.set(c.row.id, m); } }
+    const reservedMarker = new Map(), reservedIdx = new Map();   // reservedIdx: the reserved square's index in `rects`, so the capital's OWN name is not blocked by it (2026-12-05: at the 3 px gap of 2026-10-18 c every period capital's name met its own square's pad and none was ever drawn at Normal density)
+    for (const c of cands) { if (c.row.kind !== "capital" || (study && !c.hist)) continue; const r = MARKER_R.capital * FS, x = c.a[0], y = c.a[1]; const m = [x - r - 1, y - r - 1, x + r + 1, y + r + 1]; if (fullyOn(m) && free(m)) { reservedIdx.set(c.row.id, rects.length); take(m, true); reservedMarker.set(c.row.id, m); } }
     const union = (list) => { let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity; for (const r of list) { if (r[0] < x0) x0 = r[0]; if (r[1] < y0) y0 = r[1]; if (r[2] > x1) x1 = r[2]; if (r[3] > y1) y1 = r[3]; } return [x0, y0, x1, y1]; };
     /* a straight run of glyphs centred at (x, y) at angle `ang` (radians, screen y down): glyph origins and one rect */
     const straight = (sh, x, y, ang) => {
@@ -1158,7 +1159,7 @@
         const g3 = 3 * FS, rr = studyPass && mk0 ? Math.max(r, mk0.h) : r;
         const tries = [[x + rr + g3 + sh.w / 2, y, 0], [x - rr - g3 - sh.w / 2, y, 0]].concat(studyPass && mk0 && !atCap ? [] : [[x, y - rr - g3 - sh.h / 2, 0], [x, y + rr + g3 + sh.h / 2, 0]]);
         let got = null;
-        for (const [tx, ty, ang] of tries) { const g = straight(sh, tx, ty, ang); if (fullyOn(g.rects[0]) && free(g.rects[0], null, own0)) { got = g; break; } }
+        for (const [tx, ty, ang] of tries) { const g = straight(sh, tx, ty, ang); if (fullyOn(g.rects[0]) && free(g.rects[0], null, own0 != null ? own0 : reservedIdx.get(row.id))) { got = g; break; } }
         if (!got) {
           // a reserved capital marker whose name finds no free side keeps its marker (task 0a): the square under the empire's
           // name still says where the capital is, and a tap answers with the name; an unreserved one drops as before
