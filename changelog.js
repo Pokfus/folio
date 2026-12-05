@@ -42,7 +42,7 @@ window.CHANGELOG = [
     d: "2026-12-05",
     t: "Gentler relief under the Atlas's colours; 16 new glossary terms",
     items: [
-      "Reworded the backgrounds of 202 history and geography cards so they state scholars' views without naming them.",
+      "Reworded the backgrounds of 235 history and geography cards so they state scholars' views without naming them.",
       "In a dark theme, relief under coloured or greyed states no longer glares white over high ground.",
       "In card maps, a highlighted state of the past keeps its whole outline while you drag or zoom.",
       "Borders and coastlines on the Atlas and in card maps are softer; highlighted outlines stay strong.",
