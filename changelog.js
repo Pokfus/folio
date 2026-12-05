@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1599", released: "2026-12-05T20:27Z" };
+window.FOLIO_VERSION = { v: "1.1600", released: "2026-12-05T20:42Z" };
 
 window.CHANGELOG = [
   {
@@ -45,6 +45,7 @@ window.CHANGELOG = [
       "Fourteen more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "The Atlas and its windows now draw every state and country in one <b>grey</b>; only the state you select shows its colour.",
       "The Atlas and its windows now colour the land by <b>biome</b> (forest, grassland, desert, tundra, ice); a Legend switch and a window button turn it off.",
+      "With biomes and relief both on, the Atlas now keeps the <b>mountains</b> clearly visible: deeper shading, and heights tinted over the biome colour.",
       "About 2,750 cards now ask their main question without naming a year or date.",
       "All 199 <b>Biology</b> cards are rewritten in plain words for readers new to the subject.",
       "One Biology card now names the treaty whose definition of an ecosystem it gives, and quotes it word for word.",

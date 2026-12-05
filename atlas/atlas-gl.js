@@ -159,11 +159,17 @@
       vec4 cls = vec4(texelFetch(uBio0, ivec2(x0, y0), 0).r, texelFetch(uBio0, ivec2(x1, y0), 0).r, texelFetch(uBio0, ivec2(x0, y1), 0).r, texelFetch(uBio0, ivec2(x1, y1), 0).r) * 255.0;
       return bioMix(cls, fr);
     }
-    /* the land colour: the biome's tint (whole, the reader's relief strength setting only how deep the hillshade goes) or the height ramp's at the strength */
+    /* the land colour: the biome's tint (whole) or the height ramp's at the strength. Over a biome the relief must still read (2026-12-05, the owner:
+       "I struggle to see the relief map when both are turned on"): the ramp's change from sea level — warmer through the uplands, greyer on the
+       plateaux, whiter at the peaks — is added to the biome's hue (the ramp's colour less its sea-level colour, scaled by the strength), and the hillshade is
+       deepened (1.35 × the strength, at most 1.25) since a biome's mid-tone hides the shading the ramp's light land showed. */
     vec4 landColour(vec3 rampTint, float lit, float strength, vec2 ll) {
       vec4 b = biomeAt(ll);
-      vec3 tint = mix(rampTint, b.rgb, b.a);
-      float l = mix(lit, mix(1.02, lit, strength), b.a);
+      vec3 sea = texture(uRamp, vec2(0.5 / 256.0, 0.5)).rgb;
+      vec3 bio = clamp(b.rgb + (rampTint - sea) * strength, 0.0, 1.0);
+      vec3 tint = mix(rampTint, bio, b.a);
+      float bl = 1.02 + (lit - 1.02) * min(1.25, 1.35 * strength);   // level ground stays 1.02, so the flat sheet (relief off) is unchanged
+      float l = mix(lit, bl, b.a);
       return vec4(tint * l, mix(strength, 1.0, b.a));
     }`;
   // the graticule, every 15°, drawn by the sphere pass and — relief on — by the sea passes that paint over it
