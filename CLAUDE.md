@@ -57,7 +57,8 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
 - **Touch only what the task needs.** Small, surgical diffs. Don't reformat or rename unrelated code.
 - **No modern scholar named in a history or geography background** (2026-12-04, repeated 2026-12-05 after
   Egypt and India cards still named them): never "Parker dated…", "Macdonell called…"; state the view, let
-  the footnote carry the name. Exceptions: whoever coined the answer term, and writers of the period itself.
+  the footnote carry the name. "Modern" means born after 1800. Exceptions: whoever coined, devised or discovered
+  the answer term, writers of the period itself, and a person named for what they did (explorer, general, witness).
   Science and philosophy collections may name researchers. `add-card.js` refuses it (`B.modern-scholar`,
   `.claude/scholar-names.js`, allowlist `.claude/scholar-allow.json`); `node .claude/scholar-names.js --list`
   lists the cards still breaking it (📖 `docs/modern-scholars-audit.md` — READ BEFORE FIXING A NAMED SCHOLAR). Never mention Wikipedia in a background.
