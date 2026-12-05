@@ -14392,7 +14392,21 @@ window.GLOSSARY = {
 "Old_Egyptian": "",
 "Phrygian_language": "",
 "Dagi": "",
-"Ramesside_period": ""
+"Ramesside_period": "",
+"Potnia_Theron": "",
+"Lyre": "",
+"Charites": "",
+"Brauron": "",
+"Actaeon": "",
+"Polar_desert": "",
+"Fossil_fuel": "",
+"Kuchum_Khan": "",
+"Qashliq": "",
+"Ofonius_Tigellinus": "",
+"Gardens_of_Maecenas": "",
+"Iliupersis": "",
+"Iceni": "",
+"Prasutagus": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21393,7 +21407,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "William_Faulkner": "1897–1962",
 "Muhammad_al-Bukhari": "810–870",
 "Muslim_ibn_al-Hajjaj": "c. 817–875",
-"Ramesside_period": "c. 1295–1069 BCE"
+"Ramesside_period": "c. 1295–1069 BCE",
+"Ofonius_Tigellinus": "died 69 CE",
+"Prasutagus": "died c. 60 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31116,7 +31132,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Liturgy": ["liturgical","liturgies"],
 "Old_Egyptian": ["Old Egyptian","Old Egyptian language"],
 "Phrygian_language": ["Phrygian"],
-"Ramesside_period": ["Ramesside","Ramesside age","Ramesside era"]
+"Ramesside_period": ["Ramesside","Ramesside age","Ramesside era"],
+"Potnia_Theron": ["Mistress of Wild Animals","Mistress of Animals","Mistress of the Animals"],
+"Charites": ["Graces","Charis"],
+"Kuchum_Khan": ["Kuchum"],
+"Qashliq": ["Isker","Kashlyk"],
+"Ofonius_Tigellinus": ["Tigellinus"],
+"Gardens_of_Maecenas": ["Horti Maecenatiani","Horti Maecenatis","tower of Maecenas"],
+"Iliupersis": ["Sack of Ilium","Sack of Troy","Ilioupersis","Iliou Persis","Fall of Troy"],
+"Iceni": ["Icenians"],
+"Prasutagus": ["King Prasutagus"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -31425,7 +31450,8 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Muhammad_al-Bukhari": true,
 "Shia_Islam": true,
 "Sunni_Islam": true,
-"Dagi": true
+"Dagi": true,
+"Charites": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -45821,7 +45847,21 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Old_Egyptian": ["concept","language","egypt","old kingdom"],
 "Phrygian_language": ["concept","language","history","anatolia","iron age"],
 "Dagi": ["person","history","politics","egypt","middle kingdom","thebes"],
-"Ramesside_period": ["era","history","politics","egypt","new kingdom","bronze age"]
+"Ramesside_period": ["era","history","politics","egypt","new kingdom","bronze age"],
+"Potnia_Theron": ["deity","mythology","religion","art","archaeology","greece"],
+"Lyre": ["music","art","mythology","greece"],
+"Charites": ["deity","mythology","religion","greece"],
+"Brauron": ["place","religion","archaeology","greece","athens"],
+"Actaeon": ["mythology","hero","person","greece"],
+"Polar_desert": ["concept","geography","climate","desert","arctic"],
+"Fossil_fuel": ["concept","energy","environment","science","geology"],
+"Kuchum_Khan": ["person","ruler","history","russia","siberia","tatars"],
+"Qashliq": ["city","place","history","siberia","tatars","russia"],
+"Ofonius_Tigellinus": ["person","politics","history","rome"],
+"Gardens_of_Maecenas": ["place","building","history","rome","city"],
+"Iliupersis": ["text","literature","mythology","greece","troy"],
+"Iceni": ["people","history","britain","rome","classical"],
+"Prasutagus": ["person","ruler","history","britain","rome","classical"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

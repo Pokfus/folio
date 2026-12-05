@@ -656,7 +656,8 @@
   /* …and 25 more cards (2026-11-28): the admin editor's own per-card removals (`ADMIN_EDITS.glossOff`), baked in from the published overlay */
   /* …and three China cards (2026-12-03, with the Three Kingdoms glossary terms): cnh-339 and cnh-344's "Emperor Jing" is the boy emperor of
      Northern Zhou who abdicated to Yang Jian in 581, and cnh-381's "Lu Zhi" the Tang minister of the 790s — not the Han men of those names */
-  const GLOSS_OFF_CARD = {"eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
+  /* …and ru-754 (2026-12-05, on request): "the tide of migration" is a figure of speech, not the sea's Tide */
+  const GLOSS_OFF_CARD = {"ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [], sh = (id && GLOSS_OFF_CARD[id]) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
@@ -1996,8 +1997,11 @@
      terms (the cap, 6,000, had been outgrown) and 1,211 distinct clickable place names (258 present-day +
      1,194 across the 13 shipped eras, overlapping). Fully seen, glossSeen is ~187 KB and placesSeen ~34 KB
      of the progress blob; the cap (9,000, 20 % over the larger register) is only a backstop against
-     unbounded growth, and test-discovery.js demands that 20 % so a glossary batch cannot outgrow it again. */
-  const SEEN_CAP = 9000;
+     unbounded growth, and test-discovery.js demands that 20 % so a glossary batch cannot outgrow it again.
+     Dec 2026: the glossary reached 14,376 terms (needs 17,252 with the 20 %) and the fast job went red at
+     test-discovery again; raised to 18,000. Fully seen, glossSeen is then ~446 KB of the blob (31 bytes a
+     term), the price of a count that never goes backwards. */
+  const SEEN_CAP = 18000;
   function markSeen(field, key) {
     if (!key) return false;
     if (!S[field] || typeof S[field] !== "object") S[field] = {};   // back-fill for saves made before the register existed
@@ -47474,10 +47478,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const W = ol.clientWidth;
     if (!W || !items.length) return;
     const win = tlWindow(items), clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
-    ol.classList.toggle("two", tablet);   // on a tablet a name's date goes on the line below it (on request); a desktop keeps it behind
-    if (!phone) {
+    /* THE RAIL ON EVERY WIDTH (2026-12-05, on request: "make Timeline sections on mobile format appear horizontal instead of
+       vertical, like on other devices"): the phone's vertical ledger is gone; a phone lays the tablet's rail, two each side. */
+    ol.classList.toggle("two", tablet || phone);   // on a tablet or a phone a name's date goes on the line below it (on request); a desktop keeps it behind
+    {
       /* THE RAIL: labels measured first, then packed into lanes with their marks; lane 0 is nearest the axis */
-      const X = (t) => (t - win.a) / (win.b - win.a) * W, laneH = tablet ? 50 : 34, axisH = 26;
+      const X = (t) => (t - win.a) / (win.b - win.a) * W, laneH = tablet || phone ? 50 : 34, axisH = 26;
       items.forEach((i) => {
         i.x0 = X(i.s); i.clip = i.e != null && X(i.e) > W + 1; i.x1 = i.e == null ? i.x0 : Math.min(X(i.e), W);
         i.lw = Math.min(W, i.lab.scrollWidth + 2); i.lx = clamp(i.x0, 0, W - i.lw);   // scrollWidth: the name's full width even where its own ellipsis rule is clipping it
@@ -47506,38 +47512,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ol.appendChild(axis);
       return;
     }
-    /* THE LEDGER: time runs down; bars are columns beside the spine, names to the right with leaders */
-    const H = 280, Y = (t) => (t - win.a) / (win.b - win.a) * H, L = 62, laneW = 14, labH = 34, gap = 6;
-    items.forEach((i) => { i.y0 = Y(i.s); i.clip = i.e != null && Y(i.e) > H + 1; i.y1 = i.e == null ? i.y0 : Math.min(Y(i.e), H); i.f0 = i.y0 - 2; i.f1 = Math.max(i.y1, i.y0 + 4); });
-    const n = tlPack(items.slice().sort((a, b) => a.f0 - b.f0 || a.s - b.s), gap), lx = L + 10 + n * laneW + 22;
-    const byY = items.slice().sort((a, b) => a.y0 - b.y0 || a.s - b.s);
-    let prev = -1e9;
-    byY.forEach((i) => { i.ly = Math.max(i.y0 - 8, prev + labH + gap); prev = i.ly; });
-    const over = prev + labH - (H + 8);
-    if (over > 0) { let p = -1e9; byY.forEach((i) => { i.ly = Math.max(i.ly - over, p + labH + gap, -4); p = i.ly; }); }
-    ol.style.height = (H + 24) + "px";
-    tlTicks(win.a, win.b, H * 1.6).forEach((k) => {
-      const y = Y(k.t);
-      ol.appendChild(tlDeco("tl-hair", "left:" + L + "px;width:" + (10 + n * laneW) + "px;top:" + y.toFixed(1) + "px"));   // a short tick across the bars' lanes only, never out under the names (on request)
-      ol.appendChild(tlDeco("tl-ytick", "width:" + (L - 10) + "px;top:" + (y - 7).toFixed(1) + "px", k.label));
-    });
-    ol.appendChild(tlDeco("tl-spine", "left:" + L + "px;height:" + H + "px"));
-    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-    svg.setAttribute("class", "tl-deco tl-leaders"); svg.setAttribute("aria-hidden", "true");
-    items.forEach((i) => {
-      const mx = L + 10 + i.lane * laneW;
-      i.li.style.cssText = "left:" + lx + "px;top:" + i.ly.toFixed(1) + "px;width:" + (W - lx) + "px";
-      if (i.e == null) i.mark.style.cssText = "left:" + (mx - 3 - lx) + "px;top:" + (i.y0 - i.ly - 1).toFixed(1) + "px;width:14px;height:" + (i.self ? 3 : 2) + "px";
-      else {
-        i.mark.className = "tl-mark" + (i.clip ? " clip-v" : "");
-        i.mark.style.cssText = "left:" + (mx - lx) + "px;top:" + (i.y0 - i.ly).toFixed(1) + "px;width:8px;height:" + Math.max(6, i.y1 - i.y0).toFixed(1) + "px;border-radius:4px";
-      }
-      const p = document.createElementNS("http://www.w3.org/2000/svg", "polyline");
-      const ty = i.ly + 8;
-      p.setAttribute("points", (mx + (i.e == null ? 12 : 9)) + "," + i.y0.toFixed(1) + " " + (lx - 14) + "," + ty + " " + (lx - 6) + "," + ty);
-      svg.appendChild(p);
-    });
-    ol.appendChild(svg);
   }
   /* Lay out every timeline inside `root` and keep it laid as the card's width changes. Called from the same
      four places as mountCardMaps: the card page, the study reveal, a card back and the editor preview. */

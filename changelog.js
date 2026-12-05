@@ -35,12 +35,12 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1582", released: "2026-12-05T03:33Z" };
+window.FOLIO_VERSION = { v: "1.1584", released: "2026-12-05T08:37Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-05",
-    t: "Gentler relief under the Atlas's colours; 16 new glossary terms",
+    t: "Gentler relief under the Atlas's colours; 30 new glossary terms",
     items: [
       "Reworded the backgrounds of 327 history and geography cards so they state scholars' views without naming them.",
       "In a dark theme, relief under coloured or greyed states no longer glares white over high ground.",
@@ -50,8 +50,16 @@ window.CHANGELOG = [
       "Location maps on history cards no longer draw modern borders or country shading: plain land with its relief.",
       "Shaded areas in card maps, such as a realm and its conquests, are filled in again in a dark theme.",
       "Highlighted areas on the Atlas and in card maps now have a white outline instead of a black one.",
-      "<b>16 new glossary terms</b>, and their words now link on one World History card and four Ancient Egypt cards.",
+      "<b>30 new glossary terms</b>, and their words now link on one World History, four Ancient Egypt, three Russia, one Ancient Greece and two Ancient Rome cards.",
+      "On a phone, a card's <b>Timeline</b> now runs across the screen, as it does on a tablet or a computer.",
+      "Eight Russia, Ancient Greece and Ancient Rome cards are revised: three gain pictures, four card maps are added or redrawn, two date lines are added or extended.",
       "<b>Four Ancient Egypt cards are refined</b>: three gain pictures, two gain date lines, and one is rewritten around what its dynasty achieved.",
+      "Date lines on 73 cards, most of them India, Russia and Egypt, now give years, so each sorts in its place in its deck.",
+      "Thirteen India card questions now name people in full rather than by their initials.",
+      "Fourteen <b>Timeline</b> game clues no longer give away their own answer or carry a number.",
+      "Three map cards' backgrounds no longer repeat the population printed just above them.",
+      "The glossary terms you have opened are no longer forgotten once you pass 9,000 of them.",
+      "One China card's war map is now drawn in the year of its battle rather than the traditional date.",
     ],
   },
   {
