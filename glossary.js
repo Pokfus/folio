@@ -31141,7 +31141,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Gardens_of_Maecenas": ["Horti Maecenatiani","Horti Maecenatis","tower of Maecenas"],
 "Iliupersis": ["Sack of Ilium","Sack of Troy","Ilioupersis","Iliou Persis","Fall of Troy"],
 "Iceni": ["Icenians"],
-"Prasutagus": ["King Prasutagus"]
+"Prasutagus": ["King Prasutagus"],
+"Adolf_Eichmann": ["Eichmann"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
