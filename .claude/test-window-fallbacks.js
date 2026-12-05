@@ -38,6 +38,9 @@ async function newPage(browser, o) {
   o = o || {};
   const ctx = await browser.newContext({ viewport: o.viewport || { width: 1100, height: 900 }, deviceScaleFactor: 1 });
   await ctx.addInitScript(TOURS);
+  /* relief OFF (2026-12-05): a new reader has relief on in the windows (2026-11-22), and a fill over the hillshade is a multiply (atlas-gl.js uMul), so f)'s tint is no longer
+     one blended colour; the control compares the full window with the still renderer, which has no relief, so both read the plain fills */
+  await ctx.addInitScript(() => { try { localStorage.setItem("folio_window_relief_v1", "0"); } catch (e) {} });
   if (o.session) await ctx.addInitScript((s) => { try { if (!sessionStorage.getItem("folio_study_v1")) sessionStorage.setItem("folio_study_v1", JSON.stringify(s)); } catch (e) {} }, o.session);
   if (o.refuse) await ctx.route(/\/atlas\/atlas-(embed|windows)\.js/, (r) => r.abort());
   const page = await ctx.newPage();
