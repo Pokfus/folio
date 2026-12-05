@@ -45,6 +45,7 @@ window.CHANGELOG = [
       "In a dark theme, relief under coloured or greyed states no longer glares white over high ground.",
       "In card maps, a highlighted state of the past keeps its whole outline while you drag or zoom.",
       "Borders and coastlines on the Atlas and in card maps are softer; highlighted outlines stay strong.",
+      "Greyed-out states on the Atlas and in card maps are now all the same shade of grey.",
     ],
   },
   {
