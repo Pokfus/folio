@@ -163,6 +163,9 @@
        relief.json, the L0 sheet and the L1 patches of the window's view exactly as the page does (atlas.js startRelief / plan), lazily, on the first draw that asks. Never on
        the still renderer (it has no relief), never for Find it (its spec never asks: its pixel tests read exact tints). With no spec asking, nothing is fetched — same bytes. */
     L.relief = !!lay.relief && !h.canvas2d; if (lay.relief && lay.strength > 0) L.strength = Math.max(0.2, Math.min(1, Number(lay.strength) || 0.7));
+    /* THE BIOMES IN A WINDOW (2026-12-05): `biome: true` in a spec draws the biome tint (atlas-windows.js asks through biomeSetting() below: the window's
+       own switch, on unless the reader turned it off); never on the still renderer, never for Find it (its spec never asks: its tests read exact tints) */
+    L.biomes = !!lay.biome && !h.canvas2d;
     v.graticule = false; v.rivers = L.rivers; v.lakes = L.lakes;
     v.riverLevelBias = lay.riverFine ? 1 : 0;   // Phase 4c: the Atlas's own density by default; one resident level finer only for a card whose subject is water (atlas-windows.js)
     v.lon = spec.lon; v.lat = spec.lat; v.zoom = spec.zoom;
@@ -276,10 +279,10 @@
   function outline(h, g, ctx, spec, dpr, rims, rot) {
     const ctl = h.ctl, R = ctl.renderer, v = ctl.view, gl = R.gl, E = h.E; if (!gl && !R.static2d) return;
     counters.masks++;
-    const keep = { borders: v.borders, admin1: v.admin1, rivers: v.rivers, lakes: v.lakes, graticule: v.graticule }, keepRelief = v.relief ? v.relief.on : false;
+    const keep = { borders: v.borders, admin1: v.admin1, rivers: v.rivers, lakes: v.lakes, graticule: v.graticule }, keepRelief = v.relief ? v.relief.on : false, keepBiome = v.biome ? v.biome.on : false;
     const pal = ctl.palette(), black = [0, 0, 0], white = [1, 1, 1];
     R.setPalette(Object.assign({}, pal, { ocean: black, land: black, coast: black, border: black, admin1: black, river: black, lake: black, lakeShore: black, rim: black, halo: black, grat: black, selected: white }));
-    v.borders = false; v.admin1 = false; v.rivers = false; v.lakes = false; v.graticule = false; if (v.relief) v.relief.on = false;   // 2026-10-18: with relief in the window the hillshade lit the black land and the mask read the mountains as the shape — the mask pass draws no relief
+    v.borders = false; v.admin1 = false; v.rivers = false; v.lakes = false; v.graticule = false; if (v.relief) v.relief.on = false; if (v.biome) v.biome.on = false;   // 2026-10-18: with relief in the window the hillshade lit the black land and the mask read the mountains as the shape — the mask pass draws no relief
     /* Spotlight (2026-12-04, third pass): the slot colours must not reach the mask — today's countries' base fill is lifted for the pass, and a modern group over a loaded history
        blackens the history's states as a past-year group does (an empty mask), else the whole land read as the shape and the outline traced the coast */
     const base = R.faceBaseNow ? R.faceBaseNow() : null, maskAll = !g.hist && !g.adm1 && E.historyOK && E.historyOK();
@@ -293,7 +296,7 @@
     if (gl) { w = gl.drawingBufferWidth; hh = gl.drawingBufferHeight; px = new Uint8Array(w * hh * 4); gl.readPixels(0, 0, w, hh, gl.RGBA, gl.UNSIGNED_BYTE, px); }
     else { w = h.glCanvas.width; hh = h.glCanvas.height; px = h.glCanvas.getContext("2d").getImageData(0, 0, w, hh).data; }
     // restore the hub's state for the next window
-    R.setPalette(pal); Object.assign(v, keep); if (v.relief) v.relief.on = keepRelief; if (g.hist || maskAll) E.setMask(null); if (E.setAdmin1Mask) E.setAdmin1Mask(null); if (base && base[0]) R.setFaceBase(base[0], base[1]);
+    R.setPalette(pal); Object.assign(v, keep); if (v.relief) v.relief.on = keepRelief; if (v.biome) v.biome.on = keepBiome; if (g.hist || maskAll) E.setMask(null); if (E.setAdmin1Mask) E.setAdmin1Mask(null); if (base && base[0]) R.setFaceBase(base[0], base[1]);
     // mask[y][x] = 1 where the pixel is white
     const mask = new Uint8Array(w * hh);
     for (let y = 0; y < hh; y++) { const src = (gl ? hh - 1 - y : y) * w * 4, dst = y * w; for (let x = 0; x < w; x++) mask[dst + x] = px[src + 4 * x] > 127 && px[src + 4 * x + 3] > 127 ? 1 : 0; }
@@ -399,14 +402,14 @@
   function landMask(h, spec, water) {
     const ctl = h.ctl, R = ctl.renderer, v = ctl.view, gl = R.gl; if (!gl) return null;
     setup(h, spec);
-    const keep = { borders: v.borders, admin1: v.admin1, rivers: v.rivers, lakes: v.lakes, graticule: v.graticule }, keepRelief = v.relief ? v.relief.on : false;
+    const keep = { borders: v.borders, admin1: v.admin1, rivers: v.rivers, lakes: v.lakes, graticule: v.graticule }, keepRelief = v.relief ? v.relief.on : false, keepBiome = v.biome ? v.biome.on : false;
     const pal = ctl.palette(), black = [0, 0, 0], white = [1, 1, 1];
     R.setPalette(Object.assign({}, pal, { ocean: black, land: white, coast: white, border: white, admin1: white, river: black, lake: black, lakeShore: black, rim: black, halo: black, grat: black, selected: white }));
-    v.borders = false; v.admin1 = false; v.rivers = false; v.lakes = false; v.graticule = false; if (v.relief) v.relief.on = false;   // no relief in a mask pass (2026-10-18; a shadowed slope would punch a hole in the land)
+    v.borders = false; v.admin1 = false; v.rivers = false; v.lakes = false; v.graticule = false; if (v.relief) v.relief.on = false; if (v.biome) v.biome.on = false;   // no relief (nor biome tint, 2026-12-05) in a mask pass (2026-10-18; a shadowed slope would punch a hole in the land)
     R.highlight(null); R.render(v);
     const w = gl.drawingBufferWidth, hh = gl.drawingBufferHeight, px = new Uint8Array(w * hh * 4);
     gl.readPixels(0, 0, w, hh, gl.RGBA, gl.UNSIGNED_BYTE, px);
-    R.setPalette(pal); Object.assign(v, keep); if (v.relief) v.relief.on = keepRelief;
+    R.setPalette(pal); Object.assign(v, keep); if (v.relief) v.relief.on = keepRelief; if (v.biome) v.biome.on = keepBiome;
     const cv = document.createElement("canvas"); cv.width = w; cv.height = hh;
     const c = cv.getContext("2d"), img = c.createImageData(w, hh);
     for (let y = 0; y < hh; y++) { const src = (hh - 1 - y) * w * 4, dst = y * w * 4; for (let x = 0; x < w; x++) { const land = Math.max(px[src + 4 * x], px[src + 4 * x + 1], px[src + 4 * x + 2]) > 24 && px[src + 4 * x + 3] > 127;   /* NOT BLACK, not "white" (2026-12-05, the owner: rm-343's shaded areas had no fill): Spotlight lays every state and country in its slot or grey (setSpot, setFaceBase) over this pass's white land too, and a dark theme's grey read below 127, so the whole land was sea and every masked fill was cut away; the sea, rivers, lakes and rim are black, and a fill at ≤ 0.85 over white keeps every channel ≥ 38 */ const on = water ? !land : land; img.data[dst + 4 * x + 3] = on ? 255 : 0; } }
@@ -444,6 +447,15 @@
     return reliefCache;
   }
   const RELIEF_PREF_KEY = "folio_window_relief_v1";
+  /* THE WINDOWS' BIOME SWITCH (2026-12-05, on request: "toggleable individually … turned on by default"): a device-local preference of the windows'
+     own, apart from the Atlas page's Biomes switch and from relief. Absent = on. Every window's button follows it (atlas2:windowbiome). */
+  const BIOME_PREF_KEY = "folio_window_biome_v1";
+  function biomeSetting() { let v = null; try { v = localStorage.getItem(BIOME_PREF_KEY); } catch (e) { v = null; } return v !== "0"; }
+  function setWindowBiome(on) {
+    try { localStorage.setItem(BIOME_PREF_KEY, on ? "1" : "0"); } catch (e) { /* no storage: the windows keep the default */ }
+    for (const w of windows) { try { if (w.schedule) w.schedule(); } catch (e) { /* one window's redraw must not stop the others */ } }
+    try { window.dispatchEvent(new CustomEvent("atlas2:windowbiome", { detail: { on: !!on } })); } catch (e) { /* no CustomEvent: the buttons catch up on the next draw */ }
+  }
   function setWindowRelief(on) {
     try { localStorage.setItem(RELIEF_PREF_KEY, on ? "1" : "0"); } catch (e) { /* no storage: nothing to remember, the window keeps what the Atlas says */ }
     reliefChanged();
@@ -534,5 +546,5 @@
   }
   function release0() { release(); }
 
-  root.AtlasEmbed = { ensure, warm, hold, view, release, reliefSetting, setWindowRelief, isCanvas2D: () => canvas2d, stats: () => ({ live: hub && !hub.disposed ? 1 : 0, created: counters.created, disposed: counters.disposed, windows: windows.size, draws: counters.draws, masks: counters.masks, ready: !!(hub && hub.ready()) }), hub: () => hub, setIdleMs: (ms) => { idleMs = ms; } };
+  root.AtlasEmbed = { ensure, warm, hold, view, release, reliefSetting, setWindowRelief, biomeSetting, setWindowBiome, isCanvas2D: () => canvas2d, stats: () => ({ live: hub && !hub.disposed ? 1 : 0, created: counters.created, disposed: counters.disposed, windows: windows.size, draws: counters.draws, masks: counters.masks, ready: !!(hub && hub.ready()) }), hub: () => hub, setIdleMs: (ms) => { idleMs = ms; } };
 })(typeof window !== "undefined" ? window : globalThis);

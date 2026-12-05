@@ -14,13 +14,17 @@
      R.setRelief(key, { w, h, rgb, tile })      one relief texture (Phase 1b): "0" is the resident L0 sheet, "1:x-y"
                                                 an L1 tile drawn as a patch on the sphere
      R.setRamp(bytes)                           the 256-texel hypsometric ramp, RGB, built from the theme's tokens
+     R.setBiomeB0({ bitmap, w, h })             the whole-world BIOME class sheet (2026-12-05; atlas/data/biomes/B0.png, one byte a class)
+     R.setBiomeTile(key, { bitmap, x, y }) / R.dropBiomeTile(key)   one 10° class tile at 0.01° (column x from 180° W, row y from 90° S)
+     R.setBiomePalette(bytes)                   17 RGB triples, the colour of each class for the theme (atlas.js BIOME_PALETTE)
      R.setPalette({ ocean, land, coast, border, admin1, river, lake, lakeShore, rim, halo, grat, selected })
      R.resize(cssW, cssH, dpr)
      R.render(view)                             view = { rot: Float32Array(9) row-major, radius, cx, cy (CSS px),
                                                          level (0–4), graticule, admin1, rivers, lakes (bool),
                                                          tiles: [keys at the level], parents: [keys at level−1],
                                                          waterTiles: [keys], smoothRivers (bool),
-                                                         relief: { on, strength, fade, tiles: [keys] } }
+                                                         relief: { on, strength, fade, tiles: [keys] },
+                                                         biome: { on } — the biome tint in place of the height ramp, with or without relief }
      R.pick(view, x, y)                         → { face } | { arc } | null, from a 1×1 ID pass at (x, y)
      R.stats()                                  → { triangles, segments, draws, riverSegments, lakeSegments, lakeTriangles, … }
      R.dispose()
@@ -116,6 +120,52 @@
       float lon = degrees(atan(w.y, w.x)), lat = degrees(asin(clamp(w.z, -1.0, 1.0)));
       return vec2((lon + 180.0) / 360.0, (90.0 - lat) / 180.0);
     }`;
+  /* THE BIOME TINT (2026-12-05; build-biomes.js, docs/atlas.md §2 "Biomes"). A texel of the class textures is a CLASS (0 no data, 1–16), coloured
+     through the 32 × 1 palette texture of the theme; four taps blended bilinearly, class 0 weightless, and the blend narrowed to one screen pixel
+     when the texels are magnified (so a class edge stays crisp to the zoom cap instead of smearing over seven pixels). The 10° tiles at 0.01°
+     sit in one texture array, found through a 36 × 18 index (layer + 1, 0 = none resident); where a tile is missing or has no class under the
+     pixel, the whole-world sheet B0 (4096 × 2048, every texel classed) answers. biomeAt(lon, lat) → (rgb, 1) or (0, 0) when the layer is off. */
+  const GLSL_BIOME = `
+    uniform float uBioOn;
+    uniform highp sampler2D uBio0; uniform highp sampler2DArray uBioArr; uniform highp sampler2D uBioIdx; uniform highp sampler2D uBioPal;
+    vec3 bioPal(float c) { return texelFetch(uBioPal, ivec2(int(c + 0.5), 0), 0).rgb; }
+    vec4 bioMix(vec4 cls, vec2 fr) {
+      vec4 w = vec4((1.0 - fr.x) * (1.0 - fr.y), fr.x * (1.0 - fr.y), (1.0 - fr.x) * fr.y, fr.x * fr.y) * step(0.5, cls);
+      float s = w.x + w.y + w.z + w.w;
+      if (s < 1e-4) return vec4(0.0);
+      return vec4((bioPal(cls.x) * w.x + bioPal(cls.y) * w.y + bioPal(cls.z) * w.z + bioPal(cls.w) * w.w) / s, 1.0);
+    }
+    vec2 bioSharp(vec2 fr, vec2 tpp) { vec2 k = clamp(1.0 / max(tpp, vec2(1e-4)), 1.0, 64.0); return clamp((fr - 0.5) * k + 0.5, 0.0, 1.0); }
+    vec4 biomeAt(vec2 ll) {
+      if (uBioOn < 0.5) return vec4(0.0);
+      vec2 g = vec2(ll.x + 180.0, 90.0 - ll.y);          // degrees east of 180° W, south of 90° N
+      vec2 dg = fwidth(g);
+      ivec2 cell = clamp(ivec2(floor(vec2(g.x, 180.0 - g.y) / 10.0)), ivec2(0), ivec2(35, 17));
+      float layer = texelFetch(uBioIdx, cell, 0).r * 255.0;
+      if (layer > 0.5) {
+        int L = int(layer + 0.5) - 1;
+        vec2 f = (g - vec2(float(cell.x) * 10.0, float(17 - cell.y) * 10.0)) * 100.0 - 0.5;
+        vec2 i0 = floor(f), fr = bioSharp(f - i0, dg * 100.0);
+        ivec2 a = clamp(ivec2(i0), ivec2(0), ivec2(999)), b = clamp(ivec2(i0) + 1, ivec2(0), ivec2(999));
+        vec4 cls = vec4(texelFetch(uBioArr, ivec3(a.x, a.y, L), 0).r, texelFetch(uBioArr, ivec3(b.x, a.y, L), 0).r, texelFetch(uBioArr, ivec3(a.x, b.y, L), 0).r, texelFetch(uBioArr, ivec3(b.x, b.y, L), 0).r) * 255.0;
+        vec4 c = bioMix(cls, fr);
+        if (c.a > 0.0) return c;
+      }
+      vec2 sz = vec2(textureSize(uBio0, 0)), tpd = sz / vec2(360.0, 180.0);
+      vec2 f = g * tpd - 0.5;
+      vec2 i0 = floor(f), fr = bioSharp(f - i0, dg * tpd);
+      int w = int(sz.x), h = int(sz.y);
+      int x0 = ((int(i0.x) % w) + w) % w, x1 = (x0 + 1) % w, y0 = clamp(int(i0.y), 0, h - 1), y1 = clamp(int(i0.y) + 1, 0, h - 1);
+      vec4 cls = vec4(texelFetch(uBio0, ivec2(x0, y0), 0).r, texelFetch(uBio0, ivec2(x1, y0), 0).r, texelFetch(uBio0, ivec2(x0, y1), 0).r, texelFetch(uBio0, ivec2(x1, y1), 0).r) * 255.0;
+      return bioMix(cls, fr);
+    }
+    /* the land colour: the biome's tint (whole, the reader's relief strength setting only how deep the hillshade goes) or the height ramp's at the strength */
+    vec4 landColour(vec3 rampTint, float lit, float strength, vec2 ll) {
+      vec4 b = biomeAt(ll);
+      vec3 tint = mix(rampTint, b.rgb, b.a);
+      float l = mix(lit, mix(1.02, lit, strength), b.a);
+      return vec4(tint * l, mix(strength, 1.0, b.a));
+    }`;
   // the graticule, every 15°, drawn by the sphere pass and — relief on — by the sea passes that paint over it
   const GLSL_GRAT = `
     uniform vec3 uGrat; uniform float uGratOn;
@@ -207,7 +257,9 @@
     uniform vec2 uCenter; uniform float uRadius, uHeight; uniform mat3 uRotT;
     uniform float uFromRay, uMode, uStrength, uFade;
     uniform vec3 uOcean, uRim; uniform sampler2D uRamp;
+    uniform vec4 uTileLL;                // a patch's tile: lon0, lat1, Δlon, Δlat (the biome lookup; the ray path has its own)
     ${GLSL_RELIEF}
+    ${GLSL_BIOME}
     ${GLSL_GRAT}
     out vec4 o;
     void main() {
@@ -234,8 +286,10 @@
         float t = sqrt(clamp(hgt / 6000.0, 0.0, 1.0));
         vec3 tint = texture(uRamp, vec2(t * (255.0 / 256.0) + 0.5 / 256.0, 0.5)).rgb;
         float lit = 0.35 + 0.95 * hs.y;          // level ground (shade 0.707) ≈ 1.02; a lit slope brighter, a shadowed one darker
-        vec3 c = tint * lit * shade;
-        float a = uStrength * uFade * edge;
+        vec2 ll = uFromRay > 0.5 ? vec2(uv.x * 360.0 - 180.0, 90.0 - uv.y * 180.0) : vec2(uTileLL.x + vUV.x * uTileLL.z, uTileLL.y - vUV.y * uTileLL.w);
+        vec4 lc = landColour(tint, lit, uStrength, ll);   // the biome's tint where the layer is on (2026-12-05), else the ramp's
+        vec3 c = lc.rgb * shade;
+        float a = lc.a * uFade * edge;
         o = vec4(c * a, a);
       }
     }`;
@@ -250,7 +304,9 @@
     uniform float uRadius, uStrength, uFade, uMix;
     uniform vec2 uCoarseOff, uCoarseScale;
     uniform sampler2D uDetail, uRamp;
+    uniform vec4 uTileLL;
     ${GLSL_RELIEF}
+    ${GLSL_BIOME}
     out vec4 o;
     void main() {
       float z = vZ; if (z < 0.0) discard;
@@ -261,8 +317,9 @@
       float shade = mix(1.0, 0.70, pow(1.0 - z, 2.2));
       float t = sqrt(clamp(max(hs.x, 0.0) / 6000.0, 0.0, 1.0));
       vec3 tint = texture(uRamp, vec2(t * (255.0 / 256.0) + 0.5 / 256.0, 0.5)).rgb;
-      vec3 c = tint * (0.35 + 0.95 * sh) * shade;      // the land branch of FS_RELIEF with the finer shade
-      float a = uStrength * uFade * edge;
+      vec4 lc = landColour(tint, 0.35 + 0.95 * sh, uStrength, vec2(uTileLL.x + vUV.x * uTileLL.z, uTileLL.y - vUV.y * uTileLL.w));
+      vec3 c = lc.rgb * shade;      // the land branch of FS_RELIEF with the finer shade
+      float a = lc.a * uFade * edge;
       o = vec4(c * a, a);
     }`;
 
@@ -544,6 +601,10 @@
     const still = { fbo: null, tex: null, rb: null, scratch: null, scratchTex: null, scratchRb: null, w: 0, h: 0, key: "", lastKey: "", on: true, reused: 0, rendered: 0 };   // the still cache: the base while the view does not move
     const cover = { fbo: null, tex: null, none: null, w: 0, h: 0, on: true };   // the presences' cover for the empty-land darkening (FS_DIM): an R8 target at the canvas's size, made on first use; `none` a 1 × 1 zero texture bound when no presence is on screen
     let ramp = null, rampTex = null;
+    /* the biome layer (2026-12-05): the B0 sheet, the 10° tiles in one array (BIO_LAYERS deep), their index, the palette, and the FLAT relief —
+       a 1 × 1 sheet of level ground at sea level that stands in for the L0 sheet when the biomes are on and the relief is off */
+    const BIO_LAYERS = 32, BIO_SIZE = 1000, BIO_COLS = 36, BIO_ROWS = 18;
+    const bio = { b0: null, b0Tex: null, arrTex: null, idxTex: null, palTex: null, idx: new Uint8Array(BIO_COLS * BIO_ROWS), tiles: new Map(), free: [], pal: null, flat: null };
     let palette = { ocean: [0.70, 0.92, 1.0], land: [0.9, 0.9, 0.92], coast: [0.55, 0.55, 0.6], border: [0.45, 0.45, 0.5], admin1: [0.6, 0.6, 0.66], river: [0.3, 0.55, 0.8], lake: [0.70, 0.92, 1.0], lakeShore: [0.55, 0.55, 0.6], rim: [0.5, 0.5, 0.55], halo: [0.6, 0.65, 0.9], grat: [0.2, 0.2, 0.3], selected: [0.95, 0.75, 0.3] };
     let prog = null, styleTex = null, emptyVao = null, idFbo = null, idTex = null, lost = false;
     /* THE PERSONAL ATLAS'S PRESENT DAY (2026-10-18; the owner: modern countries are states like any other): `personal` = { keep: a byte a core face (1 = the reader's), arcMask: a byte an arc (1 = a face of the
@@ -551,6 +612,7 @@
        (drawHistoryDim: LAND and not HIST) shades every other country, and `maskTex` the arc table the border shader reads. `styleOverride` swaps the face pass's texture for that pass. */
     let personal = null, keepTex = null, maskTex = null, styleOverride = null, pGen = 0;
     let relOn = false;   // this frame draws relief: the fills over it multiply (FS_FACE uMul)
+    let bioFrame = false;   // this frame tints the land by biome (2026-12-05): the relief passes' land branch reads the class textures
     /* the divisor is the land the relief paints, the ramp's sea-level texel (a dark theme's is far lighter than its palette land), so a fill keeps its colour on the lowlands */
     const mulFill = (P, on) => { gl.uniform1f(P.u.uMul, on ? 1 : 0); if (on) { const L = ramp && ramp.length >= 3 ? [ramp[0] / 255, ramp[1] / 255, ramp[2] / 255] : palette.land; gl.uniform3f(P.u.uLand, L[0], L[1], L[2]); gl.blendFuncSeparate(gl.DST_COLOR, gl.ZERO, gl.ZERO, gl.ONE); } };
     const mulScreen = (P) => { gl.uniform1f(P.u.uMul, 2); gl.blendFuncSeparate(gl.ONE, gl.ONE_MINUS_SRC_COLOR, gl.ZERO, gl.ONE); };   // the second pass of a fill over the relief (FS_FACE uMul 2)
@@ -586,7 +648,7 @@
     const landChanges = new Map();   // id → { data, gpu } (the dated land-change layer, 2026-10-18)
     const stats = { frames: 0, lastMs: 0, draws: 0, historyTriangles: 0, historySegments: 0, historyFaces: 0, trianglesDrawn: 0, segmentsDrawn: 0, riverSegments: 0, lakeSegments: 0, lakeTriangles: 0, lakeCulled: 0, lakeSegCulled: 0, reliefPatches: 0, visibleAngle: 0, tilesDrawn: 0, parentsDrawn: 0, waterTilesDrawn: 0, level: 0, coreLevel: -1, waterLevel: -1, restores: 0, reliefL0: -1, gpuBytes: 0, gpuTextureBytes: 0 };   // gpuBytes: every buffer and texture uploaded and not yet deleted (Phase 1d's memory session reads it)
     const onRestore = typeof opts.onRestore === "function" ? opts.onRestore : null;
-    const debug = { sphere: true, faces: true, arcs: true, water: true, relief: true, detail: true, cull: true };   // toggles for the perf suite's breakdown; always on in use
+    const debug = { sphere: true, faces: true, arcs: true, water: true, relief: true, detail: true, cull: true, biome: true };   // toggles for the perf suite's breakdown; always on in use
 
     function setup() {
       lines.fbo = null; lines.tex = null; lines.rb = null; lines.key = "";   // a restored context rebuilds the line layer
@@ -596,6 +658,7 @@
       emptyVao = gl.createVertexArray();
       styleTex = gl.createTexture(); tintTex = gl.createTexture(); keepTex = gl.createTexture(); maskTex = gl.createTexture();
       rampTex = gl.createTexture();
+      setupBiome();
       idTex = gl.createTexture();
       gl.bindTexture(gl.TEXTURE_2D, idTex);
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
@@ -690,6 +753,33 @@
       const m = extentMesh(Dl.tile, 4); g.ext = uploadFill(m.pos, m.idx, m.uv);   // 2.5°: four quads a side follow the sphere closely enough
       if (Dl.bitmap && Dl.bitmap.close) Dl.bitmap.close();
       Dl.bitmap = null; Dl.bytes = null;
+    }
+    function bioTex(target) { const t = gl.createTexture(); gl.bindTexture(target, t); gl.texParameteri(target, gl.TEXTURE_MIN_FILTER, gl.NEAREST); gl.texParameteri(target, gl.TEXTURE_MAG_FILTER, gl.NEAREST); gl.texParameteri(target, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(target, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE); return t; }
+    function setupBiome() {   // every texture exists from the start (each sampler has a unit of its own type: two sampler types on one unit fail the draw); a lost context drops the classes, atlas.js fetches them again
+      bio.b0 = null; bio.tiles.clear(); bio.idx.fill(0); bio.free = []; for (let i = BIO_LAYERS - 1; i >= 0; i--) bio.free.push(i);
+      gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
+      bio.b0Tex = bioTex(gl.TEXTURE_2D); gl.texImage2D(gl.TEXTURE_2D, 0, gl.R8, 1, 1, 0, gl.RED, gl.UNSIGNED_BYTE, new Uint8Array(1));
+      bio.idxTex = bioTex(gl.TEXTURE_2D); gl.texImage2D(gl.TEXTURE_2D, 0, gl.R8, BIO_COLS, BIO_ROWS, 0, gl.RED, gl.UNSIGNED_BYTE, bio.idx);
+      bio.arrTex = null;   // made on the first tile (32 MB of texture memory only when a reader zooms in)
+      bio.palTex = bioTex(gl.TEXTURE_2D); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB8, 32, 1, 0, gl.RGB, gl.UNSIGNED_BYTE, new Uint8Array(96));
+      bio.dummyArr = bioTex(gl.TEXTURE_2D_ARRAY); gl.texImage3D(gl.TEXTURE_2D_ARRAY, 0, gl.R8, 1, 1, 1, 0, gl.RED, gl.UNSIGNED_BYTE, new Uint8Array(1));
+      const ft = bioTex(gl.TEXTURE_2D); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB8, 1, 1, 0, gl.RGB, gl.UNSIGNED_BYTE, new Uint8Array([180, 128, 0]));   // shade 180 (level ground), height 0
+      bio.flat = { w: 1, h: 1, tile: null, gpu: { tex: ft } };
+      gl.pixelStorei(gl.UNPACK_ALIGNMENT, 4);
+      if (bio.pal) uploadBioPal();
+    }
+    function uploadBioPal() { const b = new Uint8Array(96); b.set(bio.pal.subarray(0, Math.min(96, bio.pal.length))); gl.bindTexture(gl.TEXTURE_2D, bio.palTex); gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1); gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, 32, 1, gl.RGB, gl.UNSIGNED_BYTE, b); gl.pixelStorei(gl.UNPACK_ALIGNMENT, 4); }
+    const bioUnpack = (on) => { gl.pixelStorei(gl.UNPACK_ALIGNMENT, on ? 1 : 4); gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL, on ? gl.NONE : gl.BROWSER_DEFAULT_WEBGL); if (on) { gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false); } };
+    function uploadBioIdx() { gl.bindTexture(gl.TEXTURE_2D, bio.idxTex); gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1); gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, BIO_COLS, BIO_ROWS, gl.RED, gl.UNSIGNED_BYTE, bio.idx); gl.pixelStorei(gl.UNPACK_ALIGNMENT, 4); }
+    function bioReady() { return !!(bio.b0 && bio.pal); }
+    /* the biome uniforms of a relief program: units 5–8, always assigned (see setupBiome); on only when the sheet and the palette are in */
+    function bindBio(P, on) {
+      gl.uniform1f(P.u.uBioOn, on ? 1 : 0);
+      gl.uniform1i(P.u.uBio0, 5); gl.uniform1i(P.u.uBioArr, 6); gl.uniform1i(P.u.uBioIdx, 7); gl.uniform1i(P.u.uBioPal, 8);
+      gl.activeTexture(gl.TEXTURE5); gl.bindTexture(gl.TEXTURE_2D, bio.b0Tex);
+      gl.activeTexture(gl.TEXTURE6); gl.bindTexture(gl.TEXTURE_2D_ARRAY, bio.arrTex || bio.dummyArr);
+      gl.activeTexture(gl.TEXTURE7); gl.bindTexture(gl.TEXTURE_2D, bio.idxTex);
+      gl.activeTexture(gl.TEXTURE8); gl.bindTexture(gl.TEXTURE_2D, bio.palTex);
     }
     function uploadRamp() {
       gl.bindTexture(gl.TEXTURE_2D, rampTex);
@@ -884,6 +974,8 @@
       gl.uniform3fv(P.u.uOcean, palette.ocean); gl.uniform3fv(P.u.uRim, palette.rim); gl.uniform3fv(P.u.uGrat, palette.grat); gl.uniform1f(P.u.uGratOn, view.graticule ? 1 : 0);
       gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D, Rl.gpu.tex); gl.uniform1i(P.u.uRelief, 2); gl.uniform2f(P.u.uReliefSize, Rl.w, Rl.h);
       gl.activeTexture(gl.TEXTURE3); gl.bindTexture(gl.TEXTURE_2D, rampTex); gl.uniform1i(P.u.uRamp, 3);
+      if (Rl.tile) gl.uniform4f(P.u.uTileLL, Rl.tile.lon0, Rl.tile.lat1, Rl.tile.lon1 - Rl.tile.lon0, Rl.tile.lat1 - Rl.tile.lat0);
+      bindBio(P, bioFrame && mode === 1); gl.activeTexture(gl.TEXTURE0);
       if (Rl.tile) { gl.bindVertexArray(Rl.gpu.ext.vao); gl.drawElements(gl.TRIANGLES, Rl.gpu.ext.count, gl.UNSIGNED_SHORT, 0); gl.bindVertexArray(null); }
       else { gl.bindVertexArray(emptyVao); gl.drawArrays(gl.TRIANGLES, 0, 6); }
       stats.draws++;
@@ -904,6 +996,7 @@
       gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D, Rl.gpu.tex); gl.uniform1i(P.u.uRelief, 2); gl.uniform2f(P.u.uReliefSize, Rl.w, Rl.h);
       gl.activeTexture(gl.TEXTURE3); gl.bindTexture(gl.TEXTURE_2D, rampTex); gl.uniform1i(P.u.uRamp, 3);
       gl.activeTexture(gl.TEXTURE4); gl.bindTexture(gl.TEXTURE_2D, Dl.gpu.tex); gl.uniform1i(P.u.uDetail, 4);
+      gl.uniform4f(P.u.uTileLL, t.lon0, t.lat1, t.lon1 - t.lon0, t.lat1 - t.lat0); bindBio(P, bioFrame);
       gl.bindVertexArray(Dl.gpu.ext.vao); gl.drawElements(gl.TRIANGLES, Dl.gpu.ext.count, gl.UNSIGNED_SHORT, 0); gl.bindVertexArray(null);
       gl.activeTexture(gl.TEXTURE0);
       stats.draws++;
@@ -1136,7 +1229,12 @@
     }
     function drawScene(view, idPass) {
       const rot = view.rot, cx = view.cx * dpr, cy = view.cy * dpr, radius = view.radius * dpr;
-      const rel = !idPass && debug.relief && view.relief && view.relief.on && relief.get("0") && relief.get("0").gpu && ramp ? view.relief : null;
+      const relReal = !idPass && debug.relief && view.relief && view.relief.on && relief.get("0") && relief.get("0").gpu && ramp ? view.relief : null;
+      /* THE BIOMES (2026-12-05): with the layer on and the relief off, the relief's land pass still runs over the L0 path, on the FLAT sheet (level ground
+         at sea level, full strength): the biome tint with no hillshade. With the relief on, the same passes read the biome tint in place of the ramp. */
+      bioFrame = !idPass && debug.biome && !!(view.biome && view.biome.on) && bioReady() && !!ramp;
+      const rel = relReal || (bioFrame ? { on: true, strength: 1, fade: 1, tiles: [], detail: [], detailMix: 0, flat: true } : null);
+      const R0 = relReal ? relief.get("0") : bio.flat;
       relOn = !!rel;
       const strength = rel ? rel.strength : 0, fade = rel ? rel.fade : 0;
       const patches = [];
@@ -1179,7 +1277,7 @@
         gl.uniform3fv(P.u.uOcean, palette.ocean); gl.uniform3fv(P.u.uRim, palette.rim); gl.uniform3fv(P.u.uHalo, palette.halo); gl.uniform3fv(P.u.uGrat, palette.grat);
         gl.uniform1f(P.u.uGratOn, view.graticule ? 1 : 0); gl.uniform1f(P.u.uHaloW, 0.06);
         // with no L1 patch on screen the bathymetry rides on this pass (one disc pass fewer); with patches the sea passes below paint it
-        const sphereRelief = rel && !patches.length;
+        const sphereRelief = relReal && !patches.length;
         gl.uniform1f(P.u.uReliefOn, sphereRelief ? 1 : 0); gl.uniform1f(P.u.uStrength, strength);
         if (sphereRelief) { const r0 = relief.get("0"); gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D, r0.gpu.tex); gl.uniform1i(P.u.uRelief, 2); gl.uniform2f(P.u.uReliefSize, r0.w, r0.h); }
         gl.drawArrays(gl.TRIANGLES, 0, 6); stats.draws++;
@@ -1223,7 +1321,7 @@
       if (rel && useStencil && patches.length) {
         seaStencil(ST_SEAP, ST_LAND, ST_SEAP);              // LAND clear → paint, mark SEAP
         for (const r of patches) drawRelief(r, view, R, 0, strength, fade);
-        if (l0Needed) { seaStencil(0, ST_LAND | ST_SEAP, 0); drawRelief(relief.get("0"), view, R, 0, strength, fade); }   // LAND and SEAP clear → the L0 sea
+        if (l0Needed) { seaStencil(0, ST_LAND | ST_SEAP, 0); drawRelief(R0, view, R, 0, strength, fade); }   // LAND and SEAP clear → the L0 sea
         gl.stencilMask(0xff); gl.stencilFunc(gl.ALWAYS, 0, 0xff);
       }
       // relief over the land: the patches first (each marks its pixels), then the L0 sheet where no patch did
@@ -1234,7 +1332,7 @@
         for (const d of details) drawDetail(d, view, R, strength, fade, rel.detailMix, patches);
         for (const r of patches) drawRelief(r, view, R, 1, strength, fade);
         gl.stencilOp(gl.KEEP, gl.KEEP, gl.KEEP); gl.stencilMask(0xff);
-        if (l0Needed) { gl.stencilFunc(gl.EQUAL, ST_LAND, ST_LAND | ST_PATCH); drawRelief(relief.get("0"), view, R, 1, strength, fade); }
+        if (l0Needed) { gl.stencilFunc(gl.EQUAL, ST_LAND, ST_LAND | ST_PATCH); drawRelief(R0, view, R, 1, strength, fade); }
         gl.stencilFunc(gl.ALWAYS, 0, 0xff);
         /* the selected and highlighted faces once more, OVER the relief (2026-10-24, the owner's phone: a US state map card with relief on showed only its gold outline —
            the land pass is blended over the faces, so at full strength it painted their fill out). Same tile stencil as the face pass; the relief still shows through. */
@@ -1333,7 +1431,7 @@
         } else drawWaterAndArcs();
       } else drawWaterAndArcs();
       };
-      const stillKey = !idPass && still.on ? Array.from(rot).map((v) => v.toFixed(6)).join(",") + "|" + radius.toFixed(2) + "|" + cx.toFixed(1) + "|" + cy.toFixed(1) + "|" + W + "x" + H + "|" + view.level + "|" + (view.kmpp || 0).toFixed(4) + "|" + (view.tiles || []).join(",") + "|" + (view.parents || []).join(",") + "|" + (view.graticule ? 1 : 0) + (debug.sphere ? 1 : 0) + (debug.faces ? 1 : 0) + "|" + (rel ? strength.toFixed(3) + "/" + fade.toFixed(3) + "/" + patches.map((r) => r.key || "").join(",") + "/" + details.length + "@" + (rel.detailMix || 0).toFixed(3) : "-") + "|" + dataGen + "|" + (personal && view.landDim > 0 ? pGen : 0) : null;
+      const stillKey = !idPass && still.on ? Array.from(rot).map((v) => v.toFixed(6)).join(",") + "|" + radius.toFixed(2) + "|" + cx.toFixed(1) + "|" + cy.toFixed(1) + "|" + W + "x" + H + "|" + view.level + "|" + (view.kmpp || 0).toFixed(4) + "|" + (view.tiles || []).join(",") + "|" + (view.parents || []).join(",") + "|" + (view.graticule ? 1 : 0) + (debug.sphere ? 1 : 0) + (debug.faces ? 1 : 0) + "|" + (rel ? strength.toFixed(3) + "/" + fade.toFixed(3) + "/" + patches.map((r) => r.key || "").join(",") + "/" + details.length + "@" + (rel.detailMix || 0).toFixed(3) : "-") + "|" + (bioFrame ? "bio" : "-") + "|" + dataGen + "|" + (personal && view.landDim > 0 ? pGen : 0) : null;
       if (stillKey && stillKey === still.lastKey && stillTargets()) {
         if (still.key !== stillKey) {
           const before = snapCounts();
@@ -1439,6 +1537,27 @@
       reliefLoaded(key) { const r = relief.get(key); return !!(r && r.gpu); },
       reliefCount() { return relief.size; },
       setRamp(bytes) { dataGen++; ramp = bytes; if (!lost) uploadRamp(); },
+      /* the biome layer (2026-12-05; atlas.js loads, build-biomes.js makes): the class sheet, the tiles, the palette */
+      setBiomeB0(b) {
+        dataGen++; if (lost) return;
+        gl.bindTexture(gl.TEXTURE_2D, bio.b0Tex); bioUnpack(true);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.R8, b.w, b.h, 0, gl.RED, gl.UNSIGNED_BYTE, b.bitmap); bioUnpack(false);
+        bio.b0 = { w: b.w, h: b.h }; stats.gpuTextureBytes += b.w * b.h; stats.gpuBytes += b.w * b.h;
+      },
+      biomeB0Loaded() { return !!bio.b0; },
+      setBiomeTile(key, t) {
+        dataGen++; if (lost) return;
+        if (bio.tiles.has(key)) this.dropBiomeTile(key);
+        if (!bio.free.length) return;
+        if (!bio.arrTex) { bio.arrTex = bioTex(gl.TEXTURE_2D_ARRAY); gl.texStorage3D(gl.TEXTURE_2D_ARRAY, 1, gl.R8, BIO_SIZE, BIO_SIZE, BIO_LAYERS); stats.gpuTextureBytes += BIO_SIZE * BIO_SIZE * BIO_LAYERS; stats.gpuBytes += BIO_SIZE * BIO_SIZE * BIO_LAYERS; }
+        const layer = bio.free.pop();
+        gl.bindTexture(gl.TEXTURE_2D_ARRAY, bio.arrTex); bioUnpack(true);
+        gl.texSubImage3D(gl.TEXTURE_2D_ARRAY, 0, 0, 0, layer, BIO_SIZE, BIO_SIZE, 1, gl.RED, gl.UNSIGNED_BYTE, t.bitmap); bioUnpack(false);
+        bio.tiles.set(key, { layer, x: t.x, y: t.y }); bio.idx[t.y * BIO_COLS + t.x] = layer + 1; uploadBioIdx();
+      },
+      biomeTileLoaded(key) { return bio.tiles.has(key); },
+      dropBiomeTile(key) { const e = bio.tiles.get(key); if (!e) return; dataGen++; bio.tiles.delete(key); bio.free.push(e.layer); bio.idx[e.y * BIO_COLS + e.x] = 0; if (!lost) uploadBioIdx(); },
+      setBiomePalette(bytes) { dataGen++; bio.pal = bytes; if (!lost) uploadBioPal(); },
       /* Phase 2a: the step topology */
       setHistorySegs() {},   // 2b: the borders travel with each face's mesh; nothing per level
       historySegsLoaded() { return true; },
@@ -1543,7 +1662,7 @@
       },
       linesCache(on) { lines.on = on !== false; lines.key = ""; },
       stillCache(on) { still.on = on !== false; still.key = ""; still.lastKey = ""; },
-      stats() { return { linesReused: lines.reused, linesRendered: lines.rendered, linesOn: lines.on, baseReused: still.reused, baseRendered: still.rendered, baseOn: still.on, triangles: stats.trianglesDrawn, segments: stats.segmentsDrawn, historyTriangles: stats.historyTriangles, presenceTriangles: stats.presenceTriangles || 0, presenceFaces: stats.presenceFaces || 0, historySegments: stats.historySegments, historyFaces: stats.historyFaces, historyMeshes: hist.meshes.size, admin1Segments: stats.admin1Segments || 0, admin1Faces: stats.admin1Faces || 0, admin1Triangles: stats.admin1Triangles || 0, riverSegments: stats.riverSegments, lakeSegments: stats.lakeSegments, lakeTriangles: stats.lakeTriangles, lakeCulled: Math.round(stats.lakeCulled), lakeSegCulled: stats.lakeSegCulled, reliefPatches: stats.reliefPatches, reliefDetail: stats.reliefDetail || 0, reliefDetailResident: detail.size, draws: stats.draws, level: stats.level, coreLevel: stats.coreLevel, waterLevel: stats.waterLevel, tilesDrawn: stats.tilesDrawn, parentsDrawn: stats.parentsDrawn, waterTilesDrawn: stats.waterTilesDrawn, landChangesDrawn: stats.landChangesDrawn || 0, complete: !!stats.complete, tilesResident: tiles.size, waterTilesResident: waterTiles.size, reliefResident: relief.size, reliefL0: stats.reliefL0, lastMs: stats.lastMs, frames: stats.frames, visibleAngle: stats.visibleAngle, restores: stats.restores, gpuBytes: stats.gpuBytes, gpuTextureBytes: stats.gpuTextureBytes }; },
+      stats() { return { linesReused: lines.reused, linesRendered: lines.rendered, linesOn: lines.on, baseReused: still.reused, baseRendered: still.rendered, baseOn: still.on, triangles: stats.trianglesDrawn, segments: stats.segmentsDrawn, historyTriangles: stats.historyTriangles, presenceTriangles: stats.presenceTriangles || 0, presenceFaces: stats.presenceFaces || 0, historySegments: stats.historySegments, historyFaces: stats.historyFaces, historyMeshes: hist.meshes.size, admin1Segments: stats.admin1Segments || 0, admin1Faces: stats.admin1Faces || 0, admin1Triangles: stats.admin1Triangles || 0, riverSegments: stats.riverSegments, lakeSegments: stats.lakeSegments, lakeTriangles: stats.lakeTriangles, lakeCulled: Math.round(stats.lakeCulled), lakeSegCulled: stats.lakeSegCulled, reliefPatches: stats.reliefPatches, reliefDetail: stats.reliefDetail || 0, reliefDetailResident: detail.size, biome: bioFrame, biomeB0: !!bio.b0, biomeTilesResident: bio.tiles.size, draws: stats.draws, level: stats.level, coreLevel: stats.coreLevel, waterLevel: stats.waterLevel, tilesDrawn: stats.tilesDrawn, parentsDrawn: stats.parentsDrawn, waterTilesDrawn: stats.waterTilesDrawn, landChangesDrawn: stats.landChangesDrawn || 0, complete: !!stats.complete, tilesResident: tiles.size, waterTilesResident: waterTiles.size, reliefResident: relief.size, reliefL0: stats.reliefL0, lastMs: stats.lastMs, frames: stats.frames, visibleAngle: stats.visibleAngle, restores: stats.restores, gpuBytes: stats.gpuBytes, gpuTextureBytes: stats.gpuTextureBytes }; },
       rawStats: stats,
       dispose() {
         try { const ext = gl.getExtension("WEBGL_lose_context"); if (ext) ext.loseContext(); } catch (e) {}

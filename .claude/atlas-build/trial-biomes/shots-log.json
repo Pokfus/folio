@@ -1,0 +1,49 @@
+{
+ "light": {
+  "errors": [
+   "[.WebGL-0x1634003bec00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+   "[.WebGL-0x1634003bec00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+   "[.WebGL-0x1634003bec00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+   "[.WebGL-0x1634003bec00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+  ],
+  "sel": {
+   "current": {
+    "id": "pol:rome",
+    "ent": 30
+   },
+   "sage": {
+    "id": "pol:rome",
+    "ent": 30
+   },
+   "atlas": {
+    "id": "pol:rome",
+    "ent": 30
+   },
+   "paper": {
+    "id": "pol:rome",
+    "ent": 30
+   }
+  }
+ },
+ "dark": {
+  "errors": [],
+  "sel": {
+   "current": {
+    "id": "pol:rome",
+    "ent": 30
+   },
+   "sage": {
+    "id": "pol:rome",
+    "ent": 30
+   },
+   "atlas": {
+    "id": "pol:rome",
+    "ent": 30
+   },
+   "paper": {
+    "id": "pol:rome",
+    "ent": 30
+   }
+  }
+ }
+}
