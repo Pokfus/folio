@@ -1760,6 +1760,49 @@
       "usedBy": [
         "build-area-sets.js (2026-11-20: atlas/data/us-reservations.js, the reservations window of us-084)"
       ]
+    },
+    {
+      "id": "resolve-ecoregions-2017",
+      "name": "RESOLVE Ecoregions 2017 — terrestrial ecoregions and biomes of the world (shapefile)",
+      "version": "2017 (Ecoregions2017.zip, files dated 2018-11-07 / 2019-05-07), as served on 2026-12-05",
+      "url": "https://storage.googleapis.com/teow2016/Ecoregions2017.zip",
+      "sha256": "be36d6209e443038d02e309f0447c6e7f2a62f5fe60c605ffe90d064952f2a60",
+      "bytes": 149248653,
+      "licence": "CC-BY-4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Dinerstein, E. et al. (2017). An Ecoregion-Based Approach to Protecting Half the Terrestrial Realm. BioScience 67(6): 534–545, doi:10.1093/biosci/bix014. Data: RESOLVE Ecoregions 2017 (ecoregions.appspot.com), CC BY 4.0. Rasterised by biome and coloured by Folio.",
+      "retrieved": "2026-12-05",
+      "reachable": "2026-12-05 200 through the agent proxy (storage.googleapis.com); the download page ecoregions.appspot.com reads \"Shapefile (150mb zip) Licensed under CC-BY 4.0\" and every record's LICENSE field reads \"CC-BY 4.0\"",
+      "files": [
+        "Ecoregions2017.shp",
+        "Ecoregions2017.dbf",
+        "Ecoregions2017.shx",
+        "Ecoregions2017.prj"
+      ],
+      "usedBy": [
+        "build-biomes.js (2026-12-05: atlas/data/biomes/, the biome land tint)"
+      ]
+    },
+    {
+      "id": "ne-10m-glaciated-areas",
+      "name": "Natural Earth 1:10m Physical Vectors — Glaciated Areas",
+      "version": "4.1.0",
+      "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_glaciated_areas.zip",
+      "sha256": "de6ff396ab7eee8cbe2146030cc29278ef67c468e5675c748b1372e241ecbbff",
+      "bytes": 1644604,
+      "licence": "PD",
+      "licenceUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "attribution": "Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com.",
+      "retrieved": "2026-12-05",
+      "reachable": "2026-12-05 200 through the agent proxy",
+      "files": [
+        "ne_10m_glaciated_areas.shp",
+        "ne_10m_glaciated_areas.dbf",
+        "ne_10m_glaciated_areas.shx"
+      ],
+      "usedBy": [
+        "build-biomes.js (2026-12-05: permanent ice over the biomes)"
+      ]
     }
   ],
   "blocked": [

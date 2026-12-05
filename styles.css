@@ -2080,7 +2080,7 @@ body.no-tts .ans-cn .ac-say{display:none;}
 .mc-btn:hover{background:var(--card); color:var(--ink);}
 .mc-btn svg{width:14px; height:14px;}
 .mc-btn[hidden]{display:none;}
-.mc-relief[aria-pressed="true"]{background:var(--card); color:var(--indigo); border-color:var(--indigo);}
+.mc-relief[aria-pressed="true"], .mc-biome[aria-pressed="true"]{background:var(--card); color:var(--indigo); border-color:var(--indigo);}
 /* "Discovered!" — top LEFT, opposite the control stack, on a card whose reveal has just earned the
    reader somewhere new (Sep 2026, on request). It takes --newterm, which is the ink the site already
    uses for a term met for the first time, so a discovery looks the same wherever it happens. */

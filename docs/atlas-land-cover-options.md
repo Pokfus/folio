@@ -1,7 +1,9 @@
 # Atlas: a land-cover map (vegetation, snow, deserts) — options (2026-12-05, exploration only)
 
 The owner asked what a "high quality map with vegetation, snow, deserts" would mean for the Atlas and whether it can be done.
-Nothing is built. Licences marked *verify* were not re-read for this note.
+Licences marked *verify* were not re-read for this note.
+
+**Built (2026-12-05):** the first choice, as a raster — the trial is `.claude/atlas-build/trial-biomes/`, the layer `docs/atlas.md` §2 "Biomes". RESOLVE's licence was read (CC BY 4.0), and the ice comes from Natural Earth's glaciated areas (public domain) rather than ESA WorldCover. The state fills stay on (the Monochrome grey multiplies over the tint).
 
 ## What the Atlas draws today
 

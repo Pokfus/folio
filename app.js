@@ -1442,7 +1442,7 @@
       (w.face && w.year ? '<p class="map-borders">Borders of ' + esc(yearLabel(w.year)) + (w.kind === "people" || w.kind === "culture" ? "" : ", at its greatest extent") + "</p>" : "");
   }
   /* THE WINDOW'S BUTTONS (2026-10-24, on request: "they do not have any buttons like we have in the atlas windows of the cards to zoom in or turn on and off the relief"): the card windows' own column —
-     zoom in, zoom out, recentre, relief — and nothing more (no globe button: the bar's Atlas pin is that). atlas-windows.js wires `.mc-btn` for every host, and shows the relief button only where relief can draw. */
+     zoom in, zoom out, recentre, relief, biomes (2026-12-05) — and nothing more (no globe button: the bar's Atlas pin is that). atlas-windows.js wires `.mc-btn` for every host, and shows the relief and biome buttons only where they can draw. */
   const GLOSS_ZOOM_HTML = '<div class="mc-zoom">' +
     '<button type="button" class="mc-btn" data-mc="in" aria-label="Zoom in" title="Zoom in">+</button>' +
     '<button type="button" class="mc-btn" data-mc="out" aria-label="Zoom out" title="Zoom out">&minus;</button>' +
@@ -1450,6 +1450,8 @@
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></button>' +
     '<button type="button" class="mc-btn mc-relief" data-mc="relief" aria-pressed="false" aria-label="Show or hide relief" title="Show or hide relief" hidden>' +
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 19 9 7.5l4 6.5 2.5-3.5L21.5 19z"/></svg></button>' +
+    '<button type="button" class="mc-btn mc-biome" data-mc="biome" aria-pressed="false" aria-label="Show or hide biomes" title="Show or hide biomes" hidden>' +
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4.2 3.2 6.5 6.4 6.5 9.6a6.5 6.5 0 0 1-13 0C5.5 9.4 7.8 6.2 12 3z"/><path d="M12 21v-8.5"/></svg></button>' +
     "</div>";
   function mountGlossAtlas(win, key) {
     const slot = win.querySelector(".gloss-atlas"); if (!slot || slot.firstChild || !win.isConnected) return;
@@ -44899,6 +44901,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></button>' +
       '<button type="button" class="mc-btn mc-relief" data-mc="relief" aria-pressed="false" aria-label="Show or hide relief" title="Show or hide relief" hidden>' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 19 9 7.5l4 6.5 2.5-3.5L21.5 19z"/></svg></button>' +
+    '<button type="button" class="mc-btn mc-biome" data-mc="biome" aria-pressed="false" aria-label="Show or hide biomes" title="Show or hide biomes" hidden>' +
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4.2 3.2 6.5 6.4 6.5 9.6a6.5 6.5 0 0 1-13 0C5.5 9.4 7.8 6.2 12 3z"/><path d="M12 21v-8.5"/></svg></button>' +
       "</div>" +
       /* The slot is always in the markup and HIDDEN, never created on demand: it is filled after the
          shapes bundle lands, and a live region announced at the moment it is inserted is one the screen
@@ -46833,6 +46837,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></button>' +
       '<button type="button" class="mc-btn mc-relief" data-mc="relief" aria-pressed="false" aria-label="Show or hide relief" title="Show or hide relief" hidden>' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 19 9 7.5l4 6.5 2.5-3.5L21.5 19z"/></svg></button>' +
+    '<button type="button" class="mc-btn mc-biome" data-mc="biome" aria-pressed="false" aria-label="Show or hide biomes" title="Show or hide biomes" hidden>' +
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4.2 3.2 6.5 6.4 6.5 9.6a6.5 6.5 0 0 1-13 0C5.5 9.4 7.8 6.2 12 3z"/><path d="M12 21v-8.5"/></svg></button>' +
       /* …AND A WAY THROUGH TO THE READER'S OWN GLOBE (Sep 2026, on request: "each atlas window should
          have an icon button to take the user to that location on the personal atlas page, where there
          should then be a 'Back' button to go back to the card study the user was in"). It carries
