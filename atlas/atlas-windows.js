@@ -628,11 +628,11 @@
         const o = extCv.getContext("2d"); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, extCv.width, extCv.height); o.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
         o.save(); cutMinus(o);
         o.beginPath(); extPath(o, api, g.rings);
-        o.lineJoin = "round"; o.lineCap = "round"; o.lineWidth = 2 * 2.2; o.strokeStyle = t.line; o.stroke();
+        o.lineJoin = "round"; o.lineCap = "round"; o.lineWidth = 2 * 1.1; o.strokeStyle = t.line; o.stroke();   // 1.1 px outside (2026-12-05: half the 2.2 it was)
         o.globalCompositeOperation = "destination-out"; o.fillStyle = "#000"; o.fill(); o.globalCompositeOperation = "source-over";
         o.restore();
         ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
-        if (!api.fast && t.glow) { ctx.shadowColor = t.glow; ctx.shadowBlur = 7 * api.dpr; ctx.drawImage(extCv, 0, 0); ctx.shadowBlur = 0; ctx.shadowColor = "transparent"; }
+        if (t.glow) { ctx.shadowColor = t.glow; ctx.shadowBlur = 7 * api.dpr; ctx.drawImage(extCv, 0, 0); ctx.shadowBlur = 0; ctx.shadowColor = "transparent"; }
         ctx.drawImage(extCv, 0, 0); ctx.restore();
       }
     }
@@ -649,7 +649,7 @@
         if (landCv.width !== cv.width || landCv.height !== cv.height) { landCv.width = cv.width; landCv.height = cv.height; }
         const o = landCv.getContext("2d"); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, landCv.width, landCv.height); o.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
         o.beginPath(); for (const ring of oo.rings) addPath(o, api, ring, true);
-        o.lineJoin = "round"; o.strokeStyle = wet ? waterInk : selLine(TINT_SEL.line); o.lineWidth = wet ? 4 : 4.4; o.stroke();
+        o.lineJoin = "round"; o.strokeStyle = wet ? waterInk : selLine(TINT_SEL.line); o.lineWidth = wet ? 2 : 2.2; o.stroke();
         o.globalCompositeOperation = "destination-in"; o.fillStyle = "#000"; o.fill(); o.globalCompositeOperation = "source-over";   // the half of the stroke INSIDE the area: outside it an island's band would be cut away with the sea
         m.save(); m.setTransform(1, 0, 0, 1, 0, 0); m.drawImage(landCv, 0, 0); m.restore();
       });
@@ -667,7 +667,7 @@
             if (landCv.width !== cv.width || landCv.height !== cv.height) { landCv.width = cv.width; landCv.height = cv.height; }
             const o = landCv.getContext("2d"); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, landCv.width, landCv.height); o.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
             o.beginPath(); for (const ring of areaRings) addPath(o, api, ring, true);
-            o.setLineDash([7, 5]); o.strokeStyle = selLine(TINT_SEL.line); o.lineWidth = 4; o.stroke(); o.setLineDash([]);
+            o.setLineDash([7, 5]); o.strokeStyle = selLine(TINT_SEL.line); o.lineWidth = 2; o.stroke(); o.setLineDash([]);
             o.globalCompositeOperation = "destination-out"; o.fillStyle = "#000"; o.fill(); o.globalCompositeOperation = "source-over";
             m.save(); m.setTransform(1, 0, 0, 1, 0, 0); m.drawImage(landCv, 0, 0); m.restore();
           } else if (locArea) { m.setLineDash([7, 5]); m.strokeStyle = sea ? water : selLine(TINT_SEL.line); m.lineWidth = 2; m.stroke(); m.setLineDash([]); }   // Find it's marine outline is filled only: Natural Earth splits a sea into several polygons, whose shared edges would show as seams
@@ -1083,7 +1083,7 @@
             layers: Object.assign({ borders: !noModernNow(), provinces: usStates || (!isWar && !pastLayer && !noModernNow() && (layerName !== "world" || !!subdiv)), admin1Box: usStates ? US_STATES_BOX : undefined, admin1Max: 60, neutral: isWar || glossYear != null || memHist || pastOK, rivers: wantWater && !isWar, lakes: wantWater && !isWar, riverFine: isWaterSubject(), peoples: glossPeople || memHist ? "all" : undefined, peopleOnly: glossPeople ? glossFace : memHist ? [].concat.apply([], memGroups).join("|") : undefined }, reliefNow()),
             noModern: noModernNow(),
             year: glossYear != null ? glossYear : pastOK ? pastYear : memHist ? (tlStep() ? tlStep().year : memYear) : tlStep() ? tlStep().year : warYear != null ? warYear : undefined, war: isWar ? sibCard : undefined, history: wantsFront ? "ww2" : undefined, front: !!(tlStep() && tlStep().front), frontDate: tlStep() && tlStep().front ? tlStep().date : null,
-            highlights: memHist ? memGroups.map((ids, i) => { const t = memTint(i); return { ids: ids.filter((id) => !painted(id)), rgb: t.rgb.split(",").map(Number), a: t.fillA, line: t.line, lineWidth: 2.2, glow: t.glow, glowBlur: 7, exact: true }; }).filter((h) => h.ids.length) : targets.length && !memHasExt ? [{ ids: targets.map((t) => t.id), rgb: TINT_SEL.rgb.split(",").map(Number), a: TINT_SEL.fillA, line: TINT_SEL.line, lineWidth: 2.6, glow: TINT_SEL.glow, glowBlur: 9, exact: glossYear != null || pastOK }] : [],
+            highlights: memHist ? memGroups.map((ids, i) => { const t = memTint(i); return { ids: ids.filter((id) => !painted(id)), rgb: t.rgb.split(",").map(Number), a: t.fillA, line: t.line, lineWidth: 1.1, glow: t.glow, glowBlur: 7, exact: true }; }).filter((h) => h.ids.length) : targets.length && !memHasExt ? [{ ids: targets.map((t) => t.id), rgb: TINT_SEL.rgb.split(",").map(Number), a: TINT_SEL.fillA, line: TINT_SEL.line, lineWidth: 1.3, glow: TINT_SEL.glow, glowBlur: 9, exact: glossYear != null || pastOK }] : [],
           }),
           draw: (st, api, ctx) => marks(st, api, ctx),
           extraSettled: (st, o) => anchorsCurrent(st, o) && extCurrent(o),

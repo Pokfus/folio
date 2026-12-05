@@ -14406,7 +14406,23 @@ window.GLOSSARY = {
 "Gardens_of_Maecenas": "",
 "Iliupersis": "",
 "Iceni": "",
-"Prasutagus": ""
+"Prasutagus": "",
+"American_Philosophical_Society": "",
+"Bełżec_extermination_camp": "",
+"Colonial_history_of_the_United_States": "",
+"Copley_Medal": "",
+"Friedrich_Nietzsche": "",
+"Gilbert_Tennent": "",
+"Istituto_Luce": "",
+"Italian_colonial_empire": "",
+"Junto_(club)": "",
+"Lublin": "",
+"Samuel_Keimer": "",
+"Sobibor_extermination_camp": "",
+"The_Pennsylvania_Gazette": "",
+"Treblinka_extermination_camp": "",
+"University_of_Pennsylvania": "",
+"Yiddish": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21409,7 +21425,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Muslim_ibn_al-Hajjaj": "c. 817–875",
 "Ramesside_period": "c. 1295–1069 BCE",
 "Ofonius_Tigellinus": "died 69 CE",
-"Prasutagus": "died c. 60 CE"
+"Prasutagus": "died c. 60 CE",
+"American_Philosophical_Society": "founded 1743",
+"Bełżec_extermination_camp": "1941–1943",
+"Friedrich_Nietzsche": "1844–1900",
+"Gilbert_Tennent": "1703–1764",
+"Istituto_Luce": "1924–present",
+"Italian_colonial_empire": "1890–1947",
+"Sobibor_extermination_camp": "1942–1943",
+"Treblinka_extermination_camp": "1942–1943"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31141,7 +31165,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Gardens_of_Maecenas": ["Horti Maecenatiani","Horti Maecenatis","tower of Maecenas"],
 "Iliupersis": ["Sack of Ilium","Sack of Troy","Ilioupersis","Iliou Persis","Fall of Troy"],
 "Iceni": ["Icenians"],
-"Prasutagus": ["King Prasutagus"]
+"Prasutagus": ["King Prasutagus"],
+"Adolf_Eichmann": ["Eichmann"],
+"Bełżec_extermination_camp": ["Bełżec","Belzec"],
+"Colonial_history_of_the_United_States": ["colonial America"],
+"Friedrich_Nietzsche": ["Nietzsche","Nietzschean"],
+"Italian_colonial_empire": ["Italian Empire"],
+"Junto_(club)": ["Junto"],
+"Sobibor_extermination_camp": ["Sobibór","Sobibor"],
+"The_Pennsylvania_Gazette": ["Pennsylvania Gazette"],
+"Treblinka_extermination_camp": ["Treblinka"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -31451,7 +31484,21 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Shia_Islam": true,
 "Sunni_Islam": true,
 "Dagi": true,
-"Charites": true
+"Charites": true,
+"American_Philosophical_Society": true,
+"Bełżec_extermination_camp": true,
+"Copley_Medal": true,
+"Friedrich_Nietzsche": true,
+"Gilbert_Tennent": true,
+"Istituto_Luce": true,
+"Italian_colonial_empire": true,
+"Junto_(club)": true,
+"Lublin": true,
+"Samuel_Keimer": true,
+"Sobibor_extermination_camp": true,
+"The_Pennsylvania_Gazette": true,
+"Treblinka_extermination_camp": true,
+"Yiddish": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -45861,7 +45908,23 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Gardens_of_Maecenas": ["place","building","history","rome","city"],
 "Iliupersis": ["text","literature","mythology","greece","troy"],
 "Iceni": ["people","history","britain","rome","classical"],
-"Prasutagus": ["person","ruler","history","britain","rome","classical"]
+"Prasutagus": ["person","ruler","history","britain","rome","classical"],
+"American_Philosophical_Society": ["institution","science","history","united states","pennsylvania"],
+"Bełżec_extermination_camp": ["place","history","second world war","holocaust","poland"],
+"Colonial_history_of_the_United_States": ["era","history","united states","colonial america"],
+"Copley_Medal": ["award","science","history","britain"],
+"Friedrich_Nietzsche": ["person","philosopher","philosophy","germany"],
+"Gilbert_Tennent": ["person","religion","christianity","history","colonial america"],
+"Istituto_Luce": ["institution","film","propaganda","italy","20th century"],
+"Italian_colonial_empire": ["state","empire","history","colonialism","italy","africa"],
+"Junto_(club)": ["institution","society","history","colonial america","pennsylvania"],
+"Lublin": ["place","city","geography","history","poland","europe"],
+"Samuel_Keimer": ["person","history","printing","journalism","colonial america"],
+"Sobibor_extermination_camp": ["place","history","second world war","holocaust","poland"],
+"The_Pennsylvania_Gazette": ["text","history","journalism","colonial america","pennsylvania"],
+"Treblinka_extermination_camp": ["place","history","second world war","holocaust","poland"],
+"University_of_Pennsylvania": ["institution","education","history","united states","pennsylvania"],
+"Yiddish": ["concept","language","history","religion","europe"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

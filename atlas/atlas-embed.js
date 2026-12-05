@@ -251,7 +251,17 @@
     if (low) E.setRes(1);
     // the outline and the glow of each group, from a mask pass (only on request: a gesture frame skips the pass — and keeps the outline: the rim the last full frame left, laid on the new view)
     const rot = Array.from(E.rotation());
-    if (!o.fast) { for (const g of groups) if ((g.hl.line || g.hl.glow) && (!h.canvas2d || g.hl.exact)) outline(h, g, ctx, spec, dpr, o.rims, rot); }   // the still renderer outlines only a highlight that asks (`exact`: Find-it's pick), as the card windows' fallback has none
+    /* ONE LOOK AT REST AND IN MOTION (2026-12-05; the owner: "while I'm dragging … an outside outline without shadows, but when I stop moving it switches to an inside outline with shadows"):
+       a state of a past year whose whole rings have arrived is outlined from those rings on EVERY frame, a full one and a gesture's alike (`drawRingRim`: the band outside the union, with its shadow);
+       the mask pass runs for it only until they arrive. Every other highlight keeps the mask's band at rest and its rim during a gesture, both centred on the edge, the same width, with the shadow. */
+    if (!o.fast) {
+      for (const g of groups) {
+        if (!((g.hl.line || g.hl.glow) && (!h.canvas2d || g.hl.exact))) continue;   // the still renderer outlines only a highlight that asks (`exact`: Find-it's pick), as the card windows' fallback has none
+        const rings = o.rims && g.hist ? ringsFor(g, spec, o.rims) : null;
+        if (rings) { wantRimRings(h, g, spec, o.rims, v.level); drawRingRim(h, g, ctx, spec, dpr, rings, rot); }
+        else outline(h, g, ctx, spec, dpr, o.rims, rot);
+      }
+    }
     else if (o.rims) for (const g of groups) if (g.hl.line) drawRim(h, g, ctx, spec, dpr, o.rims, rot);
     const pr = project(rot, v.radius, v.cx, v.cy);
     h.last = { rot, radius: v.radius, cx: v.cx, cy: v.cy, kmpp: v.kmpp, level: v.level };
@@ -285,7 +295,7 @@
     // mask[y][x] = 1 where the pixel is white
     const mask = new Uint8Array(w * hh);
     for (let y = 0; y < hh; y++) { const src = (gl ? hh - 1 - y : y) * w * 4, dst = y * w; for (let x = 0; x < w; x++) mask[dst + x] = px[src + 4 * x] > 127 && px[src + 4 * x + 3] > 127 ? 1 : 0; }
-    const lw = Math.max(1, (g.hl.lineWidth || 2.6) * dpr), r = Math.max(1, Math.round(lw / 2));
+    const lw = Math.max(1, Math.round((g.hl.lineWidth || LINE_W) * dpr)), ro = Math.ceil(lw / 2), ri = Math.floor(lw / 2);   // a band `lw` device px wide, centred on the edge (ro outside, ri inside)
     const dilate = (src, rad, inv) => {   // separable max filter over `src` (or its complement), radius rad
       const tmp = new Uint8Array(w * hh), out = new Uint8Array(w * hh);
       for (let y = 0; y < hh; y++) { const row = y * w; for (let x = 0; x < w; x++) { let hit = 0; const a = Math.max(0, x - rad), b = Math.min(w - 1, x + rad); for (let k = a; k <= b; k++) { const s = inv ? 1 - src[row + k] : src[row + k]; if (s) { hit = 1; break; } } tmp[row + x] = hit; } }
@@ -293,7 +303,7 @@
       return out;
     };
     if (rims) { rims.set(rimKey(g), rimOf(mask, w, hh, spec, v, rot)); if (rims.size > 12) { const q = [...rims.keys()].find((x) => !x.startsWith("rings|")); if (q != null) rims.delete(q); } wantRimRings(h, g, spec, rims, v.level); }   // the shape's rim as points on the sphere, for the frames of a gesture (drawRim)
-    const outer = dilate(mask, r, false), inner = dilate(mask, r, true);   // outer: within r of the shape; inner: within r of the outside
+    const outer = dilate(mask, ro, false), inner = ri > 0 ? dilate(mask, ri, true) : mask.map((x) => 1 - x);   // outer: within ro of the shape; inner: within ri of the outside
     const band = document.createElement("canvas"); band.width = w; band.height = hh;
     const bctx = band.getContext("2d"), img = bctx.createImageData(w, hh);
     const col = cssRGBA(themedLine(h, g.hl.line) || "rgba(0,0,0,0)"); let any = false;
@@ -311,6 +321,7 @@
      no render, no read-back, the outline exactly on the shape at any pan, pinch or turn (the points were found on the shape; at the next full frame they are found again, at the level the view then has). It has
      no glow — that follows with the full frame, within 140 ms of the last move (view(): `fastTimer`). A window that has not had a full frame yet has no rim and, as before, no outline. */
   const RIM_MAX = 5000;
+  const LINE_W = 1.3;   // a highlight's white outline, CSS px, when it names none (2026-12-05, the owner: "only half as thick"; it was 2.6)
   const rimKey = (g) => (g.hl.line || "") + "|" + (g.hist ? "h:" + g.ids.join(",") : g.adm1 ? "a:" + g.adm1.join(",") : g.faces.length + ":" + g.faces[0] + ":" + g.faces[g.faces.length - 1]);
   function rimOf(mask, w, hh, spec, v, rot) {
     let n = 0; const edge = (i) => mask[i] && !(mask[i - 1] && mask[i + 1] && mask[i - w] && mask[i + w]);
@@ -340,12 +351,12 @@
     const lv = Math.max(0, Math.min(2, level | 0)), k = ringKey(g, spec, lv);
     if (rims.has(k) || (rims.asked && rims.asked.has(k))) return;
     (rims.asked || (rims.asked = new Set())).add(k);
-    h.E.entityRings(g.ids, spec.year, lv, (r) => { rims.asked.delete(k); if (!r) return; for (const q of [...rims.keys()]) if (q.startsWith("rings|" + rimKey(g) + "|")) rims.delete(q); rims.set(k, r.rings || []); });
+    h.E.entityRings(g.ids, spec.year, lv, (r) => { rims.asked.delete(k); if (!r) return; for (const q of [...rims.keys()]) if (q.startsWith("rings|" + rimKey(g) + "|")) rims.delete(q); rims.set(k, r.rings || []); for (const w of windows) if (w.rims === rims && w.schedule) { try { w.schedule(); } catch (e) { /* a stopped window */ } } });   // the full frame draws the rings now: redraw with them
   }
   function ringsFor(g, spec, rims) { for (let lv = 2; lv >= 0; lv--) { const r = rims.get(ringKey(g, spec, lv)); if (r && r.length) return r; } return null; }
   let rimCv = null;
   function drawRingRim(h, g, ctx, spec, dpr, rings, rot) {
-    const v = h.ctl.view, sx = ctx.canvas.width / spec.w, sy = ctx.canvas.height / spec.h, lw = Math.max(1.5, (g.hl.lineWidth || 2.6) * dpr / (window.devicePixelRatio || 1));
+    const v = h.ctl.view, sx = ctx.canvas.width / spec.w, sy = ctx.canvas.height / spec.h, lw = Math.max(1, (g.hl.lineWidth || LINE_W) * dpr / (window.devicePixelRatio || 1));
     if (!rimCv) rimCv = document.createElement("canvas");
     if (rimCv.width !== ctx.canvas.width || rimCv.height !== ctx.canvas.height) { rimCv.width = ctx.canvas.width; rimCv.height = ctx.canvas.height; }
     const o = rimCv.getContext("2d"); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, rimCv.width, rimCv.height); o.setTransform(sx, 0, 0, sy, 0, 0);
@@ -362,12 +373,14 @@
     const col = cssRGBA(themedLine(h, g.hl.line));
     o.lineJoin = "round"; o.lineCap = "round"; o.lineWidth = 2 * lw; o.strokeStyle = "rgba(" + col[0] + "," + col[1] + "," + col[2] + "," + col[3] + ")"; o.stroke();
     o.globalCompositeOperation = "destination-out"; o.fillStyle = "#000"; o.fill(); o.globalCompositeOperation = "source-over";
-    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(rimCv, 0, 0); ctx.restore();
+    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+    if (g.hl.glow) { ctx.shadowColor = g.hl.glow; ctx.shadowBlur = (g.hl.glowBlur || 9) * dpr; ctx.drawImage(rimCv, 0, 0); ctx.shadowBlur = 0; ctx.shadowColor = "transparent"; }   // the shadow on every frame, as at rest
+    ctx.drawImage(rimCv, 0, 0); ctx.restore();
   }
   function drawRim(h, g, ctx, spec, dpr, rims, rot) {
     const rings = g.hist ? ringsFor(g, spec, rims) : null; if (rings) { drawRingRim(h, g, ctx, spec, dpr, rings, rot); return; }
     const rim = rims.get(rimKey(g)); if (!rim || !rim.n) return;
-    const v = h.ctl.view, sx = ctx.canvas.width / spec.w, sy = ctx.canvas.height / spec.h, px = Math.max(1.5, (g.hl.lineWidth || 2.6) * dpr / (window.devicePixelRatio || 1)), qx = px * sx, qy = px * sy, P = rim.pts;
+    const v = h.ctl.view, sx = ctx.canvas.width / spec.w, sy = ctx.canvas.height / spec.h, px = Math.max(1, Math.round((g.hl.lineWidth || LINE_W) * dpr) / sx), qx = px * sx, qy = px * sy, P = rim.pts;   // the mask band's own width
     const col = cssRGBA(themedLine(h, g.hl.line));
     ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = "rgba(" + col[0] + "," + col[1] + "," + col[2] + "," + col[3] + ")"; ctx.beginPath();
     for (let i = 0; i < rim.n; i++) {
@@ -376,6 +389,7 @@
       const x = (v.cx + v.radius * (rot[0] * X + rot[1] * Y + rot[2] * Z)) * sx, y = (v.cy - v.radius * (rot[3] * X + rot[4] * Y + rot[5] * Z)) * sy;
       ctx.rect(x - qx / 2, y - qy / 2, qx, qy);
     }
+    if (g.hl.glow) { ctx.shadowColor = g.hl.glow; ctx.shadowBlur = (g.hl.glowBlur || 9) * dpr; ctx.fill(); ctx.shadowBlur = 0; ctx.shadowColor = "transparent"; }   // the shadow through the gesture too
     ctx.fill(); ctx.restore();
   }
   /* the land (or the water) of the current view as an alpha mask the size of the window's canvas, for painting an authored area only where it is land (or sea): the same view
