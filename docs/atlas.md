@@ -48,8 +48,10 @@ There is **no per-viewer preview switch** any more: `localStorage["folio.atlas2.
 
 * **Names the page never lays; dated places (2026-12-05, on request).** The continents, the Indian subcontinent and the Eurasian Steppe are never named on the
   Atlas page, in any mode (`NO_PAGE_NAME` in `atlas-worker.js`, by registry id; a search selection still names one); their own card's window draws its own
-  name. A places.js row may carry `years` [from, to] (with a `yearsReason` in `places-spec.json`): the study pass names it only in those years (the Polish
-  Corridor, 1920–1939). A registry row's display name is corrected through `place-names.json` (Serbia, not Natural Earth's "Republic of Serbia"), and
+  name. **Places by year, battles in their year (2026-12-05)**: every places.js row's `years` [from, to] is GENERATED from the item's Wikidata dates (`build-places.js`,
+  `lib/place-years.js`, sourced overrides in `place-years.json`; the gazetteer's card-linked settlements in the table's `years` side table), or a hand row's own
+  (the Polish Corridor, 1920–1939, with a `yearsReason`); in a past year outside them the page neither marks nor names the place. A battle is marked in its own year
+  only, as the large saltire with its name in bold (`card-places.js` `battles`). `docs/atlas-v2-design.md` §7 "Places by year, battles in their year". A registry row's display name is corrected through `place-names.json` (Serbia, not Natural Earth's "Republic of Serbia"), and
   `polity-names.js` is loaded once the gazetteer is in, so the present day has those names without the history file. A province's name (`admin1`, 8.6 px)
   is clearly smaller than the smallest country's (11.2 px). Corinth's row is `manual` (its label, not Wikidata's "Ancient Corinth"); Actium's kind is `forced`
   to `site`.
@@ -147,6 +149,7 @@ every old spelling and proves it.
 | the keyboard and screen-reader path | `test-atlas-a11y.js` |
 | phones | `test-atlas-phone.js`, `test-card-windows-fixes.js` |
 | the study layer | `test-study.js` (no browser), `test-atlas-study.js`, `test-places.js`, `test-discovery.js` |
+| a place's years, the battles of a year (`rowAlive`, the worker's battles block, `placeYears`, `battlesOf`, `battleMarks`, `battleHalf`, `placeOf`; 2026-12-05) | `test-atlas-years.js`, `test-study.js`, `test-places.js`, `check-places.js` |
 | the tap rules, the popup's rows, city stacks, the glyphs, the labels' text (2026-10-17) | `test-atlas-popups.js`, `test-study.js` §11–14 (`docs/atlas-v2-design.md` §7 "Popups and stacks") |
 | the Personal Atlas's present day (`refreshPersonalPresent`, `setPersonalPresent`, the keep pass and `uMask` in `atlas-gl.js`, `drawnArc` in `atlas-canvas.js`, the worker's `arc-faces`) (2026-10-18) | `test-atlas-undiscovered.js`, `test-atlas-personal.js`, then `test-atlas-render.js`, `test-atlas-neutral.js`, `test-atlas-perf.js`; `check-core-cache.js --install` after the worker edit |
 | the whole-state selection (`SEL_GOLD`, `entColour` / `uploadStyle`'s selected alpha, `selectedFaces`, `wantSelRings`, `drawSelection`, the worker's `handleFaceRings`) (2026-10-18) | `test-atlas-popups.js` §12, then `test-atlas-render.js` §2c, `test-atlas-neutral.js`, `test-atlas-perf.js` (`docs/atlas-v2-design.md` §7 "Whole-state selection") |

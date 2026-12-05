@@ -357,5 +357,32 @@ console.log("\n4) the tooling refuses what it should\n");
   check("a valid row has no faults", f("pl:q1", { name: "A", kind: "site", qid: "Q1", at: [0, 0], within: "city:1159151545", aliases: ["B"], wiki: "A" }).length === 0);
   if (fs.existsSync(B.TARGET)) { const s = B.build({ check: true, log: () => {} }); check("atlas/data/places.js is in step with places-spec.json", s.ok, s.why); }
 }
+
+/* THE YEARS A PLACE EXISTS (2026-12-05; lib/place-years.js, build-places.js placeYears, place-years.json) */
+console.log("\nthe years a place exists");
+{
+  const PY = require("./atlas-build/lib/place-years.js");
+  const t = (y, p) => [(y < 0 ? "-" : "") + String(Math.abs(y)).padStart(4, "0") + "-01-01T00:00:00Z", p == null ? 9 : p];
+  check("a Wikidata time is astronomical: -0752 is 753 BCE, the Atlas's -753; a CE year is itself", PY.yearOf(["-0752-04-13T00:00:00Z", 11]) === -753 && PY.yearOf(t(1703)) === 1703 && PY.yearOf(["0000-01-01T00:00:00Z", 9]) === -1);
+  check("a precision coarser than a century is ignored; a century or a decade is read at its generous end", PY.yearOf(t(-7000, 6)) === null && PY.yearOf(t(601, 7), false) === 601 && PY.yearOf(t(700, 7), false) === 601 && PY.yearOf(t(700, 7), true) === 700 && PY.yearOf(t(1945, 8), false) === 1941 && PY.yearOf(t(1945, 8), true) === 1950 && PY.yearOf(t(-599, 7), false) === -600 && PY.yearOf(t(-599, 7), true) === -501);
+  check("a city: from the earliest inception, to the latest end, an open side null", JSON.stringify(PY.yearsOf("city", "", { P571: [t(1574)] })) === "[1574,null]" && JSON.stringify(PY.yearsOf("town", "", { P571: [t(1325), t(1300)], P576: [t(1521)] })) === "[1300,1521]" && JSON.stringify(PY.yearsOf("site", "site", { P576: [t(79)] })) === "[null,79]");
+  check("a place founded again after its end has no end (so from is never after to)", JSON.stringify(PY.yearsOf("site", "site", { P571: [t(-899), t(-43)], P576: [t(-145)] })) === "[-900,null]" && JSON.stringify(PY.yearsOf("city", "", { P571: [t(1950)], P576: [t(1900)] })) === "[1950,null]");
+  check("a building with no inception takes its opening; a cave, a river, a mountain, an island have no years", JSON.stringify(PY.yearsOf("site", "building", { P1619: [t(1889)] })) === "[1889,null]" && PY.yearsOf("site", "cave", { P571: [t(100)] }) === null && PY.yearsOf("river", "", { P571: [t(100)] }) === null && PY.yearsOf("mountain", "", { P571: [t(100)] }) === null && PY.yearsOf("island", "", { P571: [t(100)], P576: [t(200)] }) === null);
+  check("a region only with both an inception and an end", PY.yearsOf("region", "", { P571: [t(1920)] }) === null && JSON.stringify(PY.yearsOf("region", "", { P571: [t(1920)], P576: [t(1945)] })) === "[1920,1945]");
+  check("a battle: its point in time both ends, else its start and end; none without a date", JSON.stringify(PY.yearsOf("site", "battle", { P585: [t(1764)] })) === "[1764,1764]" && JSON.stringify(PY.yearsOf("site", "battle", { P580: [t(1944)], P582: [t(1944)] })) === "[1944,1944]" && PY.yearsOf("site", "battle", {}) === null && PY.yearsOf("site", "battle", { P571: [t(100)] }) === null);
+  const src = "https://example.org/a";
+  const thrown = (fn) => { try { fn(); return ""; } catch (e) { return e.message; } };
+  check("an override replaces a side, opens an end, flags a tradition — and is refused without a source URL", JSON.stringify(PY.resolve("site", "site", {}, { from: 100, source: src })) === JSON.stringify({ years: [100, null], tradition: false, how: "override" }) && JSON.stringify(PY.resolve("site", "site", { P571: [t(-899)], P576: [t(-145)] }, { to: null, source: src }).years) === "[-900,null]" && PY.resolve("capital", "", { P571: [t(-752)] }, { tradition: true, source: src }).tradition === true && /source/.test(thrown(() => PY.resolve("site", "site", {}, { from: 100 }))) && /after/.test(thrown(() => PY.resolve("site", "site", { P576: [t(50)] }, { from: 100, source: src }))));
+  check("a drop removes the years; no dates and no override is no years (always shown)", PY.resolve("city", "", { P571: [t(1950)] }, { drop: true, note: "x" }) === null && PY.resolve("city", "", {}, null) === null && PY.resolve("city", "", undefined, null) === null);
+  const cache = B.loadCache(), ov = B.loadYears(), spec = B.loadSpec();
+  const rowsFx = Object.entries(spec.rows).map(([id, r]) => Object.assign({ id }, r));
+  const Yr = B.placeYears(rowsFx, cache, ov);
+  check("the build: every override names a registry row and resolves; a hand row's own years are never replaced", Yr.stats.override > 0 && !Yr.rows.has("pl:q156654") && spec.rows["pl:q156654"].years.join() === "1920,1939", JSON.stringify(Yr.stats));
+  check("the build refuses an override for an item no row carries, and a drop without a note", /no registry row/.test(thrown(() => B.placeYears(rowsFx, cache, Object.assign({}, ov, { Q999999999: { drop: true, note: "x" } })))) && /note/.test(thrown(() => B.placeYears(rowsFx, cache, Object.assign({}, ov, { [rowsFx[0].qid]: { drop: true } })))));
+  const w3 = {}; new Function("window", fs.readFileSync(B.TARGET, "utf8"))(w3); const T3 = w3.ATLAS_PLACES, yc = T3.cols.indexOf("years");   // eslint-disable-line no-new-func
+  const rome = Object.entries(T3.years || {}).find(([id]) => R.readTable(R.GAZETTEER, "ATLAS_GAZETTEER").rows.some((g) => g.id === id && g.name === "Rome"));
+  check("the shipped file: Rome begins in 753 BCE and is flagged traditional; Timgad begins in 100 CE (an override); the Polish Corridor keeps 1920–1939", !!rome && rome[1][0] === -753 && (T3.tradition || []).includes(rome[0]) && T3.rows.some((r) => r[1] === "Timgad" && r[yc] && r[yc][0] === 100) && T3.rows.some((r) => r[0] === "pl:q156654" && r[yc].join() === "1920,1939"));
+  check("the header credits the date properties", /P571/.test(fs.readFileSync(B.TARGET, "utf8").split("\n")[0]) && /P585/.test(fs.readFileSync(B.TARGET, "utf8").split("\n")[0]));
+}
 console.log(`\n${pass} ok, ${fail} failed\n`);
 process.exit(fail ? 1 : 0);
