@@ -31,7 +31,7 @@ function readSpec() {
 /* every state of every pack, validated: a key no other source of entities carries (history.bin's spec, the war series, another pack) */
 function allStates(spec) {
   spec = spec || readSpec();
-  const main = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, ".claude", "polity-spec.json"), "utf8")).polities).concat(Object.keys(JSON.parse(fs.readFileSync(path.join(HERE, "war-series.json"), "utf8")).polities)));
+  const main = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, ".claude", "polity-spec.json"), "utf8")).polities).concat(Object.keys(JSON.parse(fs.readFileSync(path.join(HERE, "war-series.json"), "utf8")).polities)).concat(Object.keys(JSON.parse(fs.readFileSync(path.join(HERE, "unlinked-series.json"), "utf8")).polities)));   // and the unlinked series (2026-12-05)
   const out = [], seen = new Map();
   for (const name of Object.keys(spec.packs).sort()) {
     if (!NAME_RE.test(name)) throw new Error(`border-packs.json: pack "${name}" — lowercase letters, digits and hyphens`);
@@ -39,7 +39,7 @@ function allStates(spec) {
     for (const key of Object.keys(p.states)) {
       const st = p.states[key];
       if (!KEY_RE.test(key)) throw new Error(`border-packs.json: ${name}: state key "${key}" — lowercase letters, digits and underscores (the entity id is pol:<key>)`);
-      if (main.has(key)) throw new Error(`border-packs.json: ${name}: "${key}" is a series of polity-spec.json or war-series.json — history.bin carries pol:${key}, so a pack must not (one id, one source)`);
+      if (main.has(key)) throw new Error(`border-packs.json: ${name}: "${key}" is a series of polity-spec.json, war-series.json or unlinked-series.json — history.bin carries pol:${key}, so a pack must not (one id, one source)`);
       if (seen.has(key)) throw new Error(`border-packs.json: "${key}" is in packs ${seen.get(key)} and ${name}`);
       seen.set(key, name);
       if (typeof st.label !== "string" || !st.label.trim()) throw new Error(`border-packs.json: ${key}: no label`);

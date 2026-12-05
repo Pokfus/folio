@@ -65,7 +65,7 @@ function cut(fullBytes, wars) {
   const stepKeep = new Array(M.steps.length).fill(false);
   M.steps.forEach((st, i) => {
     const [ei, from, to] = st;
-    if (!NOT_DRAWN.has(ents[ei].kind) && yearList.some((y) => from <= y && y <= to)) stepKeep[i] = true;
+    if (!NOT_DRAWN.has(ents[ei].kind) && !ents[ei].unlinked && yearList.some((y) => from <= y && y <= to)) stepKeep[i] = true;   // an unlinked state (2026-12-05) is the Atlas page's alone: no window draws it
     for (const s of sides) if (s.ei === ei && to >= s.y0 && from <= s.y1) stepKeep[i] = true;
   });
   const { bytes, report } = cutModel(R, M, stepKeep, {
@@ -107,6 +107,7 @@ function proof(fullBytes, sliceBytes, wars) {
     // A: the states alive in the display year are exactly the full file's
     for (const [eid, list] of stepsA) {
       const kind = A.header.entities[idA.indexOf(eid)].kind; if (NOT_DRAWN.has(kind)) continue;
+      if (A.header.entities[idA.indexOf(eid)].unlinked) { if (stepsB.has(eid)) fails.push(`${id} @${y}: the slice carries the unlinked state ${eid}`); continue; }   // 2026-12-05: no window draws an unlinked state
       const a = list.filter((st) => st[1] <= y && y <= st[2]), b = (stepsB.get(eid) || []).filter((st) => st[1] <= y && y <= st[2]);
       if (a.length !== b.length) { fails.push(`${id} @${y}: ${eid} has ${a.length} steps alive in the full file, ${b.length} in the slice`); continue; }
       a.forEach((st, i) => { checkedFaces++; if (st[1] !== b[i][1] || st[2] !== b[i][2]) fails.push(`${id} @${y}: ${eid}'s step years differ`); else if (gA(st[3]) !== gB(b[i][3])) fails.push(`${id} @${y}: ${eid}'s face differs at some level`); else if (A.header.faceClass[st[3]] !== B.header.faceClass[b[i][3]]) fails.push(`${id}: ${eid}'s face class differs`); });
