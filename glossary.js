@@ -14438,7 +14438,23 @@ window.GLOSSARY = {
 "Zhang_Yu_(Han_dynasty)": "",
 "Jukjuk": "",
 "Kukhak": "",
-"Classic_of_Filial_Piety": ""
+"Classic_of_Filial_Piety": "",
+"Mahatma": "",
+"Porbandar": "",
+"Kathiawar": "",
+"Baptists": "",
+"Joseph_Doke": "",
+"Hind_Swaraj_or_Indian_Home_Rule": "",
+"Ashram": "",
+"Sabarmati_River": "",
+"Champaran": "",
+"Indigo_dye": "",
+"Hartal": "",
+"Young_India": "",
+"History_of_the_salt_tax_in_British_India": "",
+"Dandi,_Navsari": "",
+"Nathuram_Godse": "",
+"Gandhi_Smriti": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -31199,7 +31215,18 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kamikaze_(typhoon)": ["divine wind","divine winds"],
 "Gyeyang_District": ["Gyeyang"],
 "Kukhak": ["Gukhak"],
-"Classic_of_Filial_Piety": ["Xiaojing"]
+"Classic_of_Filial_Piety": ["Xiaojing"],
+"Kathiawar": ["Kathiawad"],
+"Baptists": ["Baptist"],
+"Joseph_Doke": ["Joseph J. Doke"],
+"Hind_Swaraj_or_Indian_Home_Rule": ["Hind Swaraj","Indian Home Rule"],
+"Ashram": ["ashram","ashrams"],
+"Sabarmati_River": ["Sabarmati"],
+"Indigo_dye": ["indigo"],
+"Hartal": ["hartal","hartals"],
+"History_of_the_salt_tax_in_British_India": ["salt laws","Salt Act"],
+"Dandi,_Navsari": ["Dandi"],
+"Gandhi_Smriti": ["Birla House"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -45965,7 +45992,23 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Zhang_Yu_(Han_dynasty)": ["person","history","china","han-dynasty","confucianism"],
 "Jukjuk": ["person","history","korea","silla","three-kingdoms"],
 "Kukhak": ["institution","history","education","korea","silla","confucianism"],
-"Classic_of_Filial_Piety": ["text","philosophy","confucianism","china","korea"]
+"Classic_of_Filial_Piety": ["text","philosophy","confucianism","china","korea"],
+"Mahatma": ["title","history","india","religion"],
+"Porbandar": ["place","city","geography","history","india"],
+"Kathiawar": ["region","geography","history","india"],
+"Baptists": ["religion","christianity","history"],
+"Joseph_Doke": ["person","history","religion","south-africa"],
+"Hind_Swaraj_or_Indian_Home_Rule": ["text","history","india","politics"],
+"Ashram": ["institution","religion","hinduism","india"],
+"Sabarmati_River": ["river","geography","india","gujarat"],
+"Champaran": ["region","geography","history","india","bihar"],
+"Indigo_dye": ["object","history","botany","trade","india"],
+"Hartal": ["practice","history","politics","india"],
+"Young_India": ["text","history","journalism","india"],
+"History_of_the_salt_tax_in_British_India": ["concept","history","economics","india"],
+"Dandi,_Navsari": ["place","geography","history","india","gujarat"],
+"Nathuram_Godse": ["person","history","india"],
+"Gandhi_Smriti": ["site","history","india","delhi"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

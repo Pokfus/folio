@@ -35,13 +35,17 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1586", released: "2026-12-05T14:57Z" };
+window.FOLIO_VERSION = { v: "1.1587", released: "2026-12-05T16:04Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-05",
-    t: "Gentler relief under the Atlas's colours; 46 new glossary terms",
+    t: "Gentler relief under the Atlas's colours; 79 new glossary terms",
     items: [
+      "About 2,750 cards now ask their main question without naming a year or date.",
+      "Nine China, Japan, Korea and India cards are revised: seven gain pictures, two gain card maps, two gain date lines.",
+      "A battle overview now shows a ruling dynasty's crest where a state had no flag.",
+      "In card maps, a highlighted kingdom drawn from its own borders now carries its name in large capitals.",
       "An Atlas window still loading its borders now shows a <b>loading bar</b> inside the map until they arrive.",
       "Reworded the backgrounds of 327 history and geography cards so they state scholars' views without naming them.",
       "In a dark theme, relief under coloured or greyed states no longer glares white over high ground.",
@@ -56,7 +60,7 @@ window.CHANGELOG = [
       "Routes such as the Silk Road are no longer shown as a single dot on other cards' maps.",
       "A card can now be kept off other cards' <b>Timelines</b>; one Second World War card now appears only on its own.",
       "Six China, United States, Second World War and World History cards are revised: three gain pictures, two card maps are added or redrawn, one gains a war overview.",
-      "<b>46 new glossary terms</b>, and their words now link on 14 World History, Ancient Egypt, Russia, Greece, Rome, Second World War and United States cards.",
+      "<b>79 new glossary terms</b>, and their words now link on 18 cards across ten collections; the vague term for scrolls is gone.",
       "On a phone, a card's <b>Timeline</b> now runs across the screen, as it does on a tablet or a computer.",
       "Eight Russia, Ancient Greece and Ancient Rome cards are revised: three gain pictures, four card maps are added or redrawn, two date lines are added or extended.",
       "<b>Four Ancient Egypt cards are refined</b>: three gain pictures, two gain date lines, and one is rewritten around what its dynasty achieved.",

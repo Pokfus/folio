@@ -21200,6 +21200,27 @@
     "via": "add-place"
    }
   },
+  "pl:q6419912": {
+   "name": "Porbandar",
+   "kind": "city",
+   "sub": "",
+   "qid": "Q6419912",
+   "at": [
+    69.6047,
+    21.6425
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Porbandar",
+   "manual": true,
+   "reason": "Porbandar: Gandhi's birthplace (in-636 locator)",
+   "evidence": {
+    "classes": [
+     "Q515"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q643026": {
    "name": "Xochimilco",
    "kind": "region",
