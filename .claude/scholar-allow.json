@@ -853,7 +853,8 @@
   "Hawkins": "PRE1800: 17th-c East India captain"
  },
  "in-476": {
-  "Sadiki": "PRE1800: 18th-c chronicler"
+  "Sadiki": "PRE1800: 18th-c chronicler",
+  "Irvine": "ORIGINATOR: William Irvine's history Later Mughals gave the answer term its name"
  },
  "in-522": {
   "Munro": "PRE1800: born 1761, administrator"
@@ -2119,5 +2120,11 @@
  },
  "gru-925": {
   "Keyserling": "ACTOR: the first scientific visitor, named for reaching the pillars in 1843"
+ },
+ "in-185": {
+  "Gupta": "NOMATCH: the sentence names the Gupta dynasty (Chandragupta II), not the cited author G. K. Gupta"
+ },
+ "in-328": {
+  "Nizami": "NOMATCH: the sentence names the 12th-century Persian poet Nizami Ganjavi, not K. A. Nizami"
  }
 }
