@@ -87,6 +87,28 @@
       pan(dx, dy) { if (win) win.panBy(dx, dy); },
     };
     host.classList.add("mc-loading");
+    /* THE LOADING BAR (2026-12-05, on request: "when an atlas window is still loading its borders, there is no indication that it is loading"). The home page's bar (`.dl-bar`) inside the window:
+       under "Loading the map…" until the window mounts, then at the top of the map while a frame's borders are still on their way (`bordersPending`: the history or its year, India's states)
+       or a border pack is loading. Determinate from the history file's bytes (`historyProgress`) where this window waits for the history and the server says its length — the last tenth is
+       the worker's parse —, a sweep otherwise. Hidden with the plain sentence or the failure (styles.css). `loadTick` runs on every paint and, only while the bar shows, every 200 ms. */
+    const lb = document.createElement("div"); lb.className = "mc-loadbar"; lb.setAttribute("role", "progressbar"); lb.setAttribute("aria-label", "Loading the map"); lb.setAttribute("aria-valuemin", "0"); lb.setAttribute("aria-valuemax", "100");
+    lb.innerHTML = "<i></i>"; host.appendChild(lb);
+    let lbTimer = 0, lbPacks = [], lbHist = false;
+    function loadTick() {
+      if (!lb.isConnected) { if (lbTimer) clearInterval(lbTimer); lbTimer = 0; return; }
+      const hb = W.AtlasEmbed && W.AtlasEmbed.hub ? W.AtlasEmbed.hub() : null;
+      const pre = host.classList.contains("mc-loading");
+      const packs = !!(hb && lbPacks.length && lbPacks.some((p) => hb.packState(p) === "loading"));
+      const on = !stopped && (pre || packs || !!(win && win.api && win.api.bordersPending));
+      lb.hidden = !on;
+      if (!on) { if (lbTimer) clearInterval(lbTimer); lbTimer = 0; return; }
+      if (!lbTimer) lbTimer = setInterval(loadTick, 200);
+      let frac = null;
+      try { if ((lbHist || (win && win.api && win.api.spec && win.api.spec.year != null)) && hb && hb.historyKind() && !hb.historyOK() && hb.historyProgress) frac = hb.historyProgress(); } catch (e) { frac = null; }
+      const fill = lb.firstChild;
+      if (frac == null) { lb.classList.add("mc-lb-sweep"); lb.removeAttribute("aria-valuenow"); fill.style.width = ""; }
+      else { const pct = Math.round(frac * 90); lb.classList.remove("mc-lb-sweep"); fill.style.width = pct + "%"; lb.setAttribute("aria-valuenow", String(pct)); }
+    }
     const sibCard = host.getAttribute("data-map-card") || "";
     /* THE SECOND WORLD WAR'S WINDOWS DRAW THE US STATES (2026-11-18, on request: "all atlas windows within the World War II collection should also show US state borders"):
        the core's admin-1 lines inside the contiguous states' box only (atlas-embed.js `admin1Box`) — never China's, Russia's or Britain's — in a war window's year too (the 48
@@ -953,6 +975,7 @@
     }
     /* the hub is created as soon as the engine's two bundles are in — in parallel with the card-faces join and the rest, not after them (Phase 4b: it was 45 ms of a warm first window) */
     const hubP = Promise.all([need[0], need[1]]).then((ok) => (ok.every(Boolean) && window.AtlasEmbed ? window.AtlasEmbed.ensure(hubOptions) : null));
+    lbHist = !!hubOptions.needHistory; loadTick();
     hubP.then((hub) => { if (hub && stopped && window.AtlasEmbed) window.AtlasEmbed.release(); }).catch(() => {});   // the card was left before its window mounted: the hub it asked for must not outlive the idle time
     Promise.all(need).then((ok) => {
       mark("a2:window-data");
@@ -1011,6 +1034,7 @@
           const memPacks = [...new Set([].concat.apply([], memGroups.concat(memMinus)).map(packOf).filter(Boolean))];
           if (memPacks.length) {
             for (const p of memPacks) hub.startPack(p);
+            lbPacks = memPacks;
             const packFailed = () => memPacks.some((p) => hub.packState(p) === "failed");
             if (packFailed()) { plain("This map needs a state’s borders that could not be loaded here. The rest of the card is all there."); return; }
             const offPk = hub.onChange(() => { if (!stopped && packFailed()) { offPk(); plain("This map needs a state’s borders that could not be loaded here. The rest of the card is all there."); } });
@@ -1069,7 +1093,7 @@
     function mountWindow(hub, warYear) {
         winHub = hub;
         mountScope();
-        host.classList.remove("mc-loading"); host.setAttribute("data-map-engine", hub.canvas2d ? "v2-2d" : "v2");
+        host.classList.remove("mc-loading"); host.setAttribute("data-map-engine", hub.canvas2d ? "v2-2d" : "v2"); loadTick();
         if (wantsAlt) describeMap();
         if (isWar) { try { warHub = hub; warSides = hub.warSides(sibCard, warYear); } catch (e) { warSides = null; } }
         fit();
@@ -1087,6 +1111,7 @@
           }),
           draw: (st, api, ctx) => marks(st, api, ctx),
           extraSettled: (st, o) => anchorsCurrent(st, o) && extCurrent(o),
+          onPaint: () => loadTick(),
         });
         mark("a2:window-mounted");
         win.setHome(home.lon, home.lat, home.zoom); win.setView(home.lon, home.lat, home.zoom);

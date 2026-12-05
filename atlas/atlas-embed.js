@@ -74,6 +74,7 @@
         startHistory: (kind) => E.startHistory(kind),
         historyKind: () => E.historyKind(),   // null (not started), "wars" (the war-window slice), "ww2" (the Second World War window's) or "full"
         historyOK: () => E.historyOK(),
+        historyProgress: () => (E.historyProgress ? E.historyProgress() : null),   // the share of the history file's bytes in (0–1), or null when unknown: a window's loading bar (atlas-windows.js `loadTick`)
         historyFailed: () => !!(E.historyFailed && E.historyFailed()),   // the history file did not arrive: a window whose question is a state of the past prints the plain sentence (atlas-windows.js `pastLayer`)
         warView: (id, short, share) => E.warFrame(id, short, share),
         warSides: (id, year) => E.warSides(id, year),
@@ -266,8 +267,9 @@
     const pr = project(rot, v.radius, v.cx, v.cy);
     h.last = { rot, radius: v.radius, cx: v.cx, cy: v.cy, kmpp: v.kmpp, level: v.level };
     const settled = E.landSettled() && ctl.tilesSettled() && ctl.waterSettled() && (!wantAdm1 || E.admin1Settled()) && (spec.year == null || (E.historyOK() && h.year === spec.year && (!spec.war || (h.frontDate == null ? null : h.frontDate) === (spec.front && spec.frontDate != null ? spec.frontDate : null))));
+    const bordersPending = !h.canvas2d && ((wantAdm1 && !E.admin1Settled()) || (spec.year != null && !(E.historyOK() && h.year === spec.year)));   // the borders this frame wants are still on their way (the history, its year, India's states): a window shows its loading bar
     const projectV = (X, Y, Z) => [v.cx + v.radius * (rot[0] * X + rot[1] * Y + rot[2] * Z), v.cy - v.radius * (rot[3] * X + rot[4] * Y + rot[5] * Z), rot[6] * X + rot[7] * Y + rot[8] * Z];   // a point on the sphere (a unit vector) → the window's CSS px and its depth
-    return { settled, landMask: (water) => landMask(h, spec, water), project: pr, projectV, radius: v.radius, cx: v.cx, cy: v.cy, kmpp: v.kmpp, level: v.level };
+    return { settled, bordersPending, landMask: (water) => landMask(h, spec, water), project: pr, projectV, radius: v.radius, cx: v.cx, cy: v.cy, kmpp: v.kmpp, level: v.level };
   }
 
   /* the mask pass: the same view with only the group's faces white on black, read back, and turned into a ±width/2 band round the edge plus a soft glow */
@@ -479,7 +481,7 @@
         if (hb.canvas2d && fast && w.painted) { if (!w.fastTimer) w.fastTimer = setTimeout(() => { w.fastTimer = 0; dirty = true; schedule(); }, 140); return; }   // the still renderer redraws when the gesture pauses (a frame is tens to hundreds of ms in software)
         const res = hb.draw(spec, ctx, { dpr, fast, lowRes: fast && !w.painted, rims: w.rims }); w.painted = true;
         settled = res.settled && !fast && (!opts.extraSettled || !!opts.extraSettled(st, { cw, ch, level: res.level }));   // the window's own conditions (a war window's names wait for the worker's anchors)
-        w.api = { project: res.project, projectV: res.projectV, level: res.level, landMask: res.landMask, cw, ch, dpr, radius: res.radius, cx: res.cx, cy: res.cy, kmpp: res.kmpp, settled, fast, spec };
+        w.api = { project: res.project, projectV: res.projectV, level: res.level, landMask: res.landMask, cw, ch, dpr, radius: res.radius, cx: res.cx, cy: res.cy, kmpp: res.kmpp, settled, bordersPending: !!res.bordersPending, fast, spec };
         if (opts.draw) opts.draw(st, w.api, ctx);
         if (!w.firstMarked) { w.firstMarked = true; try { performance.mark("a2:first-draw"); } catch (e) {} }
         if (fast) { if (!w.fastTimer) w.fastTimer = setTimeout(() => { w.fastTimer = 0; dirty = true; schedule(); }, 140); }
