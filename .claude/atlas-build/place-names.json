@@ -16,6 +16,14 @@
    "name": "IJsselmeer",
    "qid": "Q4121",
    "evidence": "Wikidata Q4121, English label \"IJsselmeer\" (the gazetteer spells it \"Ijsselmeer\", HydroLAKES' own capitalisation), inception 1932, \"artificial lake in the Netherlands\"; Q240960 (Afsluitdijk) inception 1932 (read 2026-10-18)."
+  },
+  {
+   "id": "adm0:srb",
+   "from": 2006,
+   "to": 9999,
+   "name": "Serbia",
+   "qid": "Q403",
+   "evidence": "Wikidata Q403, English label \"Serbia\", and its English Wikipedia title \"Serbia\" (wiki-sitelinks.json); the gazetteer carries Natural Earth's long form \"Republic of Serbia\", the only present-day country so named on the map (owner's request, 2026-12-05). From 2006, the year the state took the name Republic of Serbia after Montenegro's independence: the present-day countries are named only in the present."
   }
  ]
 }

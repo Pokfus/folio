@@ -694,6 +694,11 @@
      classes is made of the members whose class is on, its count is theirs, and it is not made at all when none is. Countries, Provinces and Peoples are not marks and keep their meaning. */
   const CLASS_SWITCH = { capital: "cities", settlement: "cities", stack: "cities", site: "places", battle: "places", building: "places", peak: "physical" };
   const STUDY_POINT = { capital: 1, city: 1, town: 1, site: 1, mountain: 1, hill: 1, cape: 1 };
+  /* NAMES THE ATLAS PAGE NEVER LAYS (2026-12-05, on request): the continents, the Indian subcontinent and the Eurasian Steppe are not named on the
+     page in any mode — not by the ordinary pass, not as a study place — unless the reader selected the row (the search). Their own card's window
+     names them itself (the hub's windows run no gazetteer pass). Antarctica and Australia the COUNTRIES (adm0:) keep their names. */
+  const NO_PAGE_NAME = new Set(["reg:1159104365", "reg:1159104367", "reg:1159104597", "reg:1159104363", "reg:1159104603", "reg:1159104607", "reg:1159104361",   // Africa, Antarctica, Asia, Australia, Europe, North America, South America
+    "reg:1159104327", "pl:q77120"]);   // the Indian subcontinent, the Eurasian Steppe
   const SETTLE = { capital: 1, city: 1, town: 1 };
   /* the nudge of decision c (see the study pass): `list` is the layout's marks with their on-screen positions and half-extents; a stack (`members`) that
      overlaps another mark's box moves along the line between the two centres by the overlap (both move, half each, when both are stacks), never more than
@@ -738,7 +743,7 @@
   }
   function setStudyRows(rows, names) {
     const m = new Map(), points = new Set();
-    for (const r of rows || []) { if (!r || !r.id || !isFinite(r.lon) || !isFinite(r.lat)) continue; m.set(r.id, { id: r.id, name: r.name || "", aliases: Array.isArray(r.aliases) ? r.aliases : [], kind: r.kind, sub: r.sub || "", cap: !!r.cap, a: unitOf(r.lon, r.lat), n: r.n || 0, pd: !!r.pd, within: r.within || "", pk: r.pk || "" }); if (STUDY_POINT[r.kind]) points.add(r.id); }
+    for (const r of rows || []) { if (!r || !r.id || !isFinite(r.lon) || !isFinite(r.lat)) continue; m.set(r.id, { id: r.id, name: r.name || "", aliases: Array.isArray(r.aliases) ? r.aliases : [], kind: r.kind, sub: r.sub || "", cap: !!r.cap, a: unitOf(r.lon, r.lat), n: r.n || 0, pd: !!r.pd, within: r.within || "", pk: r.pk || "", years: Array.isArray(r.years) && r.years.length === 2 ? r.years : null }); if (STUDY_POINT[r.kind]) points.add(r.id); }
     /* CITY MEMBERSHIP (2026-10-17, decision d): which city each study place belongs to — the registry's parent, else the nearest settlement of the
        whole registry (the gazetteer's capitals, cities and towns and the study rows' own) within 3 km (AtlasStudy.cityMembership). Computed once,
        here, off the main thread; `cityName` is what a stack is called. */
@@ -899,6 +904,7 @@
     for (const c of q.capitals || []) { const a = proj(unitOf(c.lon, c.lat)); if (a[2] < LIMB_Z || !onScreen(a[0], a[1], 200)) continue; if (!show.cities) continue; if (studyTowns.length && ownTownAt(unitOf(c.lon, c.lat))) continue; cands.push({ row: { id: "cap:" + c.entity + ":" + c.name, name: c.name, kind: "capital", rank: 0, a: unitOf(c.lon, c.lat) }, chordPx: 0, a, score: (CAPITAL_AFTER_RANK + 1) * 10 + KW.capital, hist: true }); }
     for (const row of GZ.rows) {
       const k = row.kind;
+      if (NO_PAGE_NAME.has(row.id) && row.id !== q.selected) continue;   // a continent, the Indian subcontinent: never named on the page (2026-12-05)
       if (!present && (k === "country" || k === "admin1" || k === "capital" || k === "city" || k === "town")) continue;
       /* a study place (3b) is lifted past the density rules: a country, a province, a sea, a river, a lake, an island the reader's cards are
          about is drawn whatever the density, the zoom band or the Names toggles say (the present-day rules above still hold: a past year has
@@ -1253,9 +1259,11 @@
       let list = [];
       for (const [id, f] of study.flags) {
         let kind, name = "", n = 0, a, x, y, z, unit, own = null;
+        if (NO_PAGE_NAME.has(id) && id !== q.selected) continue;   // never named on the page (2026-12-05), whatever the cards say
         const srow = study.rows.get(id);
         if (srow) {
           if (!present && srow.pd) continue;   // a present-day city is not alive in a past year
+          if (srow.years && (q.year < srow.years[0] || q.year > srow.years[1])) continue;   // a place that existed only in some years (places.js `years`: the Polish Corridor, 1920–1939) is not named in any other (2026-12-05)
           kind = srow.kind; name = srow.name; n = srow.n; unit = srow.a; own = srow;
           a = proj(unit); x = a[0]; y = a[1]; z = a[2];
         } else if (histAt.has(id)) {

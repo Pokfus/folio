@@ -46,6 +46,14 @@ There is **no per-viewer preview switch** any more: `localStorage["folio.atlas2.
   level — `gestureFrame` in `atlas.js`; design §7 Phase 1d). Since Phase 5 the gate no longer runs v1 beside v2: its "at most 40 % of v1's p90" bounds are against `V1_REF`, v1's last measured numbers kept as constants in the suite; the drag's frames DURING the gesture over 100 ms are at most 0.5 % of the sample and none over 200 ms, and its release frames (after the mouse-up) are held apart, as the pinch's are: the first full frame ≤ 300 ms, none over 300 (2026-10-16; `--rule-selftest`).
   **The heap rule is an absolute budget read off CI** (`HEAP_BUDGET_MB` = 38: the frame-gate job of run 3567 printed 30 MB after the gestures and after the rail scrub, + 25 %; `FOLIO_HEAP_BUDGET_MB` overrides it on a machine whose Chromium reads differently). The sandbox's older Chromium reads 87 MB for the same page: 38 MB of that is memory V8 holds for the idle-loaded prose (glossary citations, artefacts, card extras — compiled and run as data scripts) for the seconds after a burst of gestures and gives back when the page is quiet (45 MB twenty seconds later; 46–49 MB with the three prose files refused). It is a peak, not retained data, and the same file against the Phase 4c tree reads the same 84–88 MB, so it is not a code change. Re-read the budget from CI's log when a deliberate change moves it.
 
+* **Names the page never lays; dated places (2026-12-05, on request).** The continents, the Indian subcontinent and the Eurasian Steppe are never named on the
+  Atlas page, in any mode (`NO_PAGE_NAME` in `atlas-worker.js`, by registry id; a search selection still names one); their own card's window draws its own
+  name. A places.js row may carry `years` [from, to] (with a `yearsReason` in `places-spec.json`): the study pass names it only in those years (the Polish
+  Corridor, 1920–1939). A registry row's display name is corrected through `place-names.json` (Serbia, not Natural Earth's "Republic of Serbia"), and
+  `polity-names.js` is loaded once the gazetteer is in, so the present day has those names without the history file. A province's name (`admin1`, 8.6 px)
+  is clearly smaller than the smallest country's (11.2 px). Corinth's row is `manual` (its label, not Wikidata's "Ancient Corinth"); Actium's kind is `forced`
+  to `site`.
+
 ## 3. Data (everything under `atlas/data/` is GENERATED)
 
 Each file carries a `sources` header and is built by a script in `.claude/atlas-build/` (`docs/atlas-v2-build.md` has the order, every checker and every CI job). **Never hand-edit one**;
