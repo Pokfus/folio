@@ -68,7 +68,8 @@ const boxOf = (page, sel) => page.$eval(sel, (e) => { const b = e.getBoundingCli
 /* the selection gold's outline and glow on the window's canvas: the line colour (255,192,74) and the glow round it; the fill is a pale tint (blue channel well above 150) and the capital's square is
    (255,178,46) — a card with a dot is not used for this count */
 /* Spotlight (2026-12-04): the outline is TINT_SEL's dark line (27,23,18) — darker than every border (59,48,42 by day), so a pixel below 44 a channel is the outline or its shadow's core */
-const OUTLINE_PX = `(d,i)=>d[i+3]>200&&d[i]<44&&d[i+1]<40&&d[i+2]<36`;
+/* 2026-12-05: the outline is WHITE in every theme (the owner: "highlighted areas should have a white outline, not black"); no land, fill or halo of a light theme is pure white */
+const OUTLINE_PX = `(d,i)=>d[i+3]>200&&d[i]>=250&&d[i+1]>=250&&d[i+2]>=250`;
 const outlinePixels = (page, sel) => page.evaluate(([s, src]) => { const c = document.querySelector(s), x = c.getContext("2d"), d = x.getImageData(0, 0, c.width, c.height).data; const f = new Function("d", "i", "return (" + src + ")(d,i);"); let n = 0; for (let i = 0; i < d.length; i += 4) if (f(d, i)) n++; return n; }, [sel || ".map-card .mc-canvas", OUTLINE_PX]);
 
 /* a CDP touch gesture: points is a function of the step number → the touch points, steps the number of moves; `during` is called after each move while the fingers are still down */

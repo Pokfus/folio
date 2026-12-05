@@ -646,10 +646,10 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
     const bb = await box(page);
     const tap = async (x, y) => { if (phone) await page.touchscreen.tap(bb.x + x, bb.y + y); else await page.mouse.click(bb.x + x, bb.y + y); await sleep(900); };
     // the gold line's pixels on the label canvas (the outline; the glow is paler and is not counted)
-    /* Spotlight (2026-12-04): the selection is no longer gold — the state keeps its own colour, lifted on a shadow and outlined in #1b1712 by day (white at night),
+    /* Spotlight (2026-12-04): the selection is no longer gold — the state keeps its own colour, lifted on a shadow and outlined in white (#1b1712 by day until 2026-12-05, the owner: "highlighted areas should have a white outline, not black"),
        and every other state turns grey. `goldInk` (the name kept) counts the outline's opaque pixels on the label canvas (a name's black glyphs are #000, its halo light; their anti-aliased edges over the halo
        give a few hundred pixels of the same dark, so "none" is under 400 and an outline is over 1500 — 500 with the pointer down, at the gesture's resolution) */
-    const goldInk = () => page.evaluate(() => { const cv = document.querySelector(".atlas2-labels"), d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 200 && Math.abs(d[i] - 27) <= 6 && Math.abs(d[i + 1] - 23) <= 6 && Math.abs(d[i + 2] - 18) <= 6) n++; return n; });
+    const goldInk = () => page.evaluate(() => { const cv = document.querySelector(".atlas2-labels"), d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 200 && d[i] >= 250 && d[i + 1] >= 250 && d[i + 2] >= 250) n++; return n; });
     const tinted = (a, b) => near(a, b, 6) && Math.max(a[0], a[1], a[2]) - Math.min(a[0], a[1], a[2]) >= 20;   // the tapped ground keeps the state's own slot colour (not greyed)
     const before = await pixel(page, clear[0], clear[1]);
     await tap(clear[0], clear[1]);
