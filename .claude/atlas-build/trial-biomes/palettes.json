@@ -1,0 +1,18 @@
+{
+ "_": "Candidate biome tints, index = class (1-14 RESOLVE BIOME_NUM, 15 Natural Earth ice, 16 RESOLVE Rock and Ice). Multiplied by the hillshade exactly as the height ramp is. Class 9 (flooded grasslands) was first a blue-green in every palette; it read as water (the Nile valley, the Qattara Depression) and was moved to a yellow-green.",
+ "names": ["", "Tropical & subtropical moist broadleaf forests", "Tropical & subtropical dry broadleaf forests", "Tropical & subtropical coniferous forests", "Temperate broadleaf & mixed forests", "Temperate conifer forests", "Boreal forests / taiga", "Tropical & subtropical grasslands, savannas & shrublands", "Temperate grasslands, savannas & shrublands", "Flooded grasslands & savannas", "Montane grasslands & shrublands", "Tundra", "Mediterranean forests, woodlands & scrub", "Deserts & xeric shrublands", "Mangroves", "Permanent ice (Natural Earth)", "Rock and ice (RESOLVE)"],
+ "palettes": {
+  "sage": {
+   "light": ["#ffffff", "#a9c99a", "#c9d29c", "#b3c79c", "#c4d3a8", "#aec4a0", "#b7c6aa", "#dcd6a0", "#dfdcb0", "#cbd89a", "#d2cfb4", "#d6d8cc", "#d3d4a6", "#ece0bf", "#a8c4b0", "#f8fbfd", "#e4e4e2"],
+   "dark": ["#000000", "#334a30", "#48492f", "#3a4734", "#3d4a33", "#344535", "#39443a", "#55502f", "#545137", "#46512e", "#4a4839", "#47483f", "#4a4a30", "#5a4f38", "#2f4337", "#c9d2d8", "#6a6a68"]
+  },
+  "atlas": {
+   "light": ["#ffffff", "#8fc283", "#c6cf86", "#a3c291", "#b5cf95", "#9fc29a", "#a9c6a6", "#e2d68d", "#e8df9f", "#bcd585", "#d6c9a2", "#d9dccd", "#d4cb8e", "#f0dcae", "#8dbfa8", "#ffffff", "#dedad4"],
+   "dark": ["#000000", "#2a4a26", "#4a4b26", "#33452b", "#34492a", "#2c4430", "#314436", "#5b5226", "#5b5532", "#3f5324", "#4f4632", "#464a42", "#524c27", "#63502f", "#24423a", "#d5dde2", "#66625c"]
+  },
+  "paper": {
+   "light": ["#ffffff", "#cdd9bd", "#d9dcbf", "#d0d9be", "#d2dbbf", "#c8d4bc", "#ccd5c1", "#e3dfc0", "#e3e0c8", "#d6ddb6", "#dcd8c6", "#dcdcd4", "#dad9bd", "#eee5cf", "#c6d5c9", "#fbfcfd", "#e6e5e1"],
+   "dark": ["#000000", "#3c4536", "#45473a", "#3e4538", "#3f4638", "#394237", "#3c433b", "#4d4a3a", "#4c4a3e", "#434a34", "#474539", "#46473f", "#464535", "#524b3c", "#374239", "#bfc7cc", "#5d5d5a"]
+  }
+ }
+}
