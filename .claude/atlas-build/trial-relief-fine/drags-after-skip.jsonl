@@ -1,0 +1,12 @@
+{"profile":"desktop","rep":0,"mode":"fineWarm","frames":846,"over100":5,"over200":0,"max":133,"p95":33.400000000001455}
+{"profile":"desktop","rep":0,"mode":"current","frames":853,"over100":5,"over200":0,"max":133,"p95":33.30000000000291}
+{"profile":"desktop","rep":1,"mode":"current","frames":851,"over100":1,"over200":0,"max":133,"p95":33.30000000000291}
+{"profile":"desktop","rep":1,"mode":"fineWarm","frames":863,"over100":7,"over200":0,"max":167,"p95":33.39999999999418}
+{"profile":"desktop","rep":2,"mode":"fineWarm","frames":851,"over100":5,"over200":0,"max":133,"p95":33.30000000000291}
+{"profile":"desktop","rep":2,"mode":"current","frames":865,"over100":4,"over200":0,"max":117,"p95":33.29999999999927}
+{"profile":"phone","rep":0,"mode":"fineWarm","frames":826,"over100":7,"over200":4,"max":267,"p95":33.30000000000291}
+{"profile":"phone","rep":0,"mode":"current","frames":793,"over100":10,"over200":5,"max":233,"p95":33.29999999999927}
+{"profile":"phone","rep":1,"mode":"current","frames":825,"over100":10,"over200":4,"max":250,"p95":33.29999999999927}
+{"profile":"phone","rep":1,"mode":"fineWarm","frames":785,"over100":6,"over200":1,"max":283,"p95":33.29999999999927}
+{"profile":"phone","rep":2,"mode":"fineWarm","frames":789,"over100":7,"over200":3,"max":250,"p95":33.20000000000073}
+{"profile":"phone","rep":2,"mode":"current","frames":795,"over100":10,"over200":4,"max":250,"p95":33.29999999999927}
