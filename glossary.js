@@ -14473,7 +14473,23 @@ window.GLOSSARY = {
 "Sensorineural_hearing_loss": "",
 "The_Interpretation_of_Dreams": "",
 "Thesis": "",
-"World_Health_Organization": ""
+"World_Health_Organization": "",
+"Artery": "",
+"Aspartic_acid": "",
+"Carbonate": "",
+"Carboxylic_acid": "",
+"Convention_on_Biological_Diversity": "",
+"Cryptobiosis": "",
+"Elastin": "",
+"Hydronium": "",
+"Hydroxide": "",
+"Logarithmic_scale": "",
+"Lung": "",
+"Lysine": "",
+"Oxyplasma_meridianum": "",
+"Pocillopora": "",
+"Tardigrade": "",
+"Vulcano": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21492,7 +21508,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Jean-Martin_Charcot": "1825–1893",
 "Josef_Breuer": "1842–1925",
 "Karl_Popper": "1902–1994",
-"The_Interpretation_of_Dreams": "1899"
+"The_Interpretation_of_Dreams": "1899",
+"Convention_on_Biological_Diversity": "1992"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -25746,7 +25763,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sobat_River": ["Sobat"],
 "Biology": ["biological"],
 "Paleontology": ["palaeontology","palaeontologist","paleontologist"],
-"Archaea": ["archaeans"],
+"Archaea": ["archaeans","archaeon"],
 "DNA": ["deoxyribonucleic acid"],
 "Drosophila_melanogaster": ["fruit fly","fruit flies"],
 "RNA": ["ribonucleic acid"],
@@ -31263,7 +31280,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sensorineural_hearing_loss": ["sensorineural","sensorineural deafness","nerve deafness"],
 "World_Health_Organization": ["WHO"],
 "Vienna": ["Viennese"],
-"David_Hume": ["Hume"]
+"David_Hume": ["Hume"],
+"Aspartic_acid": ["aspartate"],
+"Carboxylic_acid": ["carboxyl group","carboxyl"],
+"Cryptobiosis": ["anhydrobiosis"],
+"Ecology": ["ecologist","ecological"],
+"Hydronium": ["hydronium ion"],
+"Hydroxide": ["hydroxide ion","hydroxyl ion"],
+"Logarithmic_scale": ["logarithmic"],
+"Tardigrade": ["water bear"],
+"Vulcano": ["Vulcano Island"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46064,7 +46090,23 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Sensorineural_hearing_loss": ["concept","hearing","medicine","health"],
 "The_Interpretation_of_Dreams": ["text","psychology","science"],
 "Thesis": ["concept","language","philosophy"],
-"World_Health_Organization": ["institution","medicine","health","united nations"]
+"World_Health_Organization": ["institution","medicine","health","united nations"],
+"Artery": ["object","science","biology","anatomy"],
+"Aspartic_acid": ["object","science","biology","chemistry"],
+"Carbonate": ["concept","science","chemistry","nature"],
+"Carboxylic_acid": ["concept","science","chemistry","biology"],
+"Convention_on_Biological_Diversity": ["document","treaty","environment","nature","law"],
+"Cryptobiosis": ["concept","science","biology","animal"],
+"Elastin": ["object","science","biology","anatomy"],
+"Hydronium": ["concept","science","chemistry","biology"],
+"Hydroxide": ["concept","science","chemistry","biology"],
+"Logarithmic_scale": ["concept","science","mathematics","chemistry"],
+"Lung": ["object","science","biology","anatomy"],
+"Lysine": ["object","science","biology","chemistry"],
+"Oxyplasma_meridianum": ["organism","science","biology","italy"],
+"Pocillopora": ["animal","science","biology","nature"],
+"Tardigrade": ["animal","science","biology","nature"],
+"Vulcano": ["place","geology","nature","italy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
