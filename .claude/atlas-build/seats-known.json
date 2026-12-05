@@ -584,26 +584,6 @@
     "why": "the raw row leaves it 110.0 km outside"
    }
   ],
-  "pol:vladimir_suzdal|Vladimir-Suzdal|card": [
-   {
-    "cause": "source",
-    "years": [
-     [
-      1108,
-      1108
-     ],
-     [
-      1157,
-      1157
-     ],
-     [
-      1238,
-      1238
-     ]
-    ],
-    "why": "the raw row leaves it 10.3 km outside"
-   }
-  ],
   "pol:western_jin|Eastern Jin|card": [
    {
     "cause": "source",
