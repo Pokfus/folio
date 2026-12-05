@@ -47591,7 +47591,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const src = sanitizeUrl(String(f.src || "").trim(), ["https"]);
     const credit = String(f.credit || "").trim();
     if (!src || !credit) return "";   // uncredited is the same as absent, as for every picture
-    const alt = "The flag of " + name;
+    /* A STATE WITH NO FLAG MAY WEAR ITS RULING DYNASTY'S CREST (2026-12-05, on request, jp-236: "if a state flag cannot be
+       found, or a state has no flag, the sigil or crest of its ruling dynasty may be used as alternative"): such an entry
+       carries its own `alt` ("The crest of the Hōjō clan, regents of the Kamakura shogunate"), so it never claims to be a flag. */
+    const alt = String(f.alt || "").trim() || "The flag of " + name;
     return '<img class="ov-flag" role="button" tabindex="0" src="' + esc(src) + '" alt="' + esc(alt) + '" title="' + esc(credit) + '" loading="lazy"' +
       ' data-img-src="' + esc(src) + '" data-img-title="' + esc(alt) + '" data-img-desc="" data-img-credit="' + esc(credit) + '">';
   }

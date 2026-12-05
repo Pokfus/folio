@@ -80,6 +80,7 @@
       settled() { return !!(win && win.isSettled()); },
       names() { return lastNames.slice(); },
       stateNames() { return stN.out.map((o) => Object.assign({}, o)); },   // the other states named on a history window (otherStateNames)
+      packNames() { return packNames.map((o) => Object.assign({}, o)); },   // a border pack's state named on its ground (packStateNames)
       boxes() { return JSON.parse(JSON.stringify(lastBoxes)); },   // every name drawn and every mark standing in the last frame, as boxes in the window's CSS px, the names dropped for want of room, the controls' box — for the suites
       labels() { return lastLabels.map((l) => Object.assign({}, l)); },   // the war window's two names as drawn: { k: "v" | "l", n, x, y (the LABEL'S POINT, CSS px of the window: inside a face of the side when `ground`), tx, ty (the text's centre: the point itself, or beside it when `beside`), w (its width), ground, beside } — for the suites
       probe() { return win && win.api ? { spec: win.api.spec, dpr: win.api.dpr, cw: win.api.cw, ch: win.api.ch } : null; },   // the frame the window last drew: its engine spec and size — for the suites   // Phase 4b: the war window's two sides as drawn on it ("Rome", "Carthage"), for the suites   // Phase 4b: the engine's levels, tiles and water for THIS view are all in (ready() is the window being mounted)
@@ -269,7 +270,11 @@
        section collection (app.js sectionOf) with no year and nothing shaded is the plain land, coast, water and relief — no country line and no slot or grey fill of today's
        countries (`noModern`: atlas-embed.js setSpot's `present`), so no state reads brighter than another and the hillshade is the only tone. A war, members or past-state
        window draws its own year as before; Geography, Science and Philosophy keep today's map; the Second World War's US state lines stay (usStates, the owner's request of 2026-11-18). */
-    const histPlain = !!sibCard && !isWar && !isMembers && !!root0 && !!X.sectionOf && X.sectionOf(root0.id) === "History";
+    /* …AND NEITHER DOES A DEAD PERSON'S, IN ANY COLLECTION BUT GEOGRAPHY (2026-12-05, the owner on ps-071, Freud: "this particular card shouldn't display modern borders at all since
+       Freud died long before today"): a card whose date line has a Death row is a life that ended before today's map, so a Science or Philosophy person's locator is plain too */
+    const secNow = !!sibCard && !!root0 && !!X.sectionOf ? X.sectionOf(root0.id) : "";
+    const diedCard = (() => { const c = sibCard && X.CARD_BY_ID ? X.CARD_BY_ID[sibCard] : null; return !!c && /class="dt-k">Death</.test(String(c.answerDate || "")); })();
+    const histPlain = !!sibCard && !isWar && !isMembers && !!root0 && (secNow === "History" || (diedCard && secNow !== "Geography"));
     /* a map card's window draws the collection's studied places too (app.js cardMapHTML `data-map-sib`, 2026-11-07); it stays a map card in everything else */
     const sibOf = sibCard || (!isGloss && !isWar && !pastLayer ? host.getAttribute("data-map-sib") || "" : "");
     /* THE SCOPE SWITCH (2026-11-18, on request: "in the top left of every atlas window should be a switch to depict either all the locations within the collection (current system) or all
@@ -462,6 +467,50 @@
       ctx.lineJoin = "round"; ctx.lineWidth = 4; ctx.strokeStyle = deep; ctx.fillStyle = deep; ctx.strokeText(text, x + 3, y + 3); ctx.fillText(text, x + 3, y + 3);
       ctx.strokeText(text, x, y); ctx.fillStyle = winDark ? "#ffd27a" : "#fffaf0"; ctx.fillText(text, x, y);
     }
+    /* A BORDER PACK'S STATE IS NAMED ON ITS GROUND (2026-12-05, on request, ko-161: "the atlas window is lacking a poster text label for the highlighted
+       state"). otherStateNames names the states of history.bin (`statesAt`), and a pack state (`pol:silla`) is not one, so a members window shaded Silla
+       and wrote only "Tang dynasty". The name is the pack index's (`ATLAS_BORDER_PACKS.ids[id].name`), drawn as the Poster at a point INSIDE the group's
+       biggest piece on screen: the middle of the longest inside run along that piece's horizontal midline (a bounding box's centre can fall in the sea of a
+       bay or between islands); left out where its box would leave the frame or meet a mark or name already placed. Its box joins `taken`, and its name is
+       skipped by otherStateNames, so it is never written twice. `packNames` is what a suite reads. */
+    let packNames = [];
+    function packStateNames(api, ctx, taken) {
+      packNames = [];
+      const X = window.ATLAS_BORDER_PACKS; if (!extR.groups || !X || !X.ids) return;
+      const W = api.cw, H = api.ch, hit = (b, o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1];
+      ctx.save(); ctx.font = posterFont(W); ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      extR.groups.forEach((g, i) => {
+        const id = (memPaint[i] || []).find((x) => packOf(x)); if (!id || !g.rings.length) return;
+        const text = String((X.ids[id] || {}).name || "").trim(); if (!text) return;
+        // each ring on screen: its projected points (front side only) and its area
+        const pieces = g.rings.map((ring) => {
+          const pts = []; for (let j = 0; j < ring.length; j += 3) { const p = api.projectV(ring[j], ring[j + 1], ring[j + 2]); if (p[2] > 0.002) pts.push(p); }
+          let a = 0; for (let k = 0; k < pts.length; k++) { const p = pts[k], q = pts[(k + 1) % pts.length]; a += p[0] * q[1] - q[0] * p[1]; }
+          return { pts, area: Math.abs(a / 2) };
+        }).filter((x) => x.pts.length >= 3).sort((a, b) => b.area - a.area);
+        const shown = text.toUpperCase(), bw = ctx.measureText(shown).width / 2 + 5, bh = 11;
+        for (const pc of pieces.slice(0, 3)) {
+          const path = new Path2D(); pc.pts.forEach((p, k) => (k ? path.lineTo(p[0], p[1]) : path.moveTo(p[0], p[1]))); path.closePath();
+          let y0 = Infinity, y1 = -Infinity, x0 = Infinity, x1 = -Infinity; for (const p of pc.pts) { y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); }
+          const tries = [0.5, 0.4, 0.6, 0.3, 0.7].map((f) => y0 + (y1 - y0) * f);
+          let at = null;
+          for (const y of tries) {
+            let best = null, run = null;
+            for (let x = Math.max(x0, 0); x <= Math.min(x1, W); x += 2) {
+              const inside = ctx.isPointInPath(path, x * api.dpr, y * api.dpr);   // the point in device px; the path under the window's dpr transform
+              if (inside) { if (!run) run = [x, x]; run[1] = x; } else if (run) { if (!best || run[1] - run[0] > best[1] - best[0]) best = run; run = null; }
+            }
+            if (run && (!best || run[1] - run[0] > best[1] - best[0])) best = run;
+            if (!best) continue;
+            const x = (best[0] + best[1]) / 2, b = [x - bw, y - bh, x + bw, y + bh];
+            if (b[0] < 3 || b[2] > W - 3 || b[1] < 3 || b[3] > H - 3 || taken.some((o) => hit(b, o))) continue;
+            at = [x, y]; taken.push(b); break;
+          }
+          if (at) { paintPoster(ctx, shown, at[0], at[1]); packNames.push({ id, n: text, x: at[0], y: at[1], poster: true }); break; }
+        }
+      });
+      ctx.restore();
+    }
     function otherStateNames(st, api, ctx, taken, yearNow) {
       if (!winHub || winHub.canvas2d || !winHub.statesAt || !winHub.faceAnchors || yearNow == null) return;
       const W = api.cw, H = api.ch;
@@ -474,7 +523,7 @@
       }
       if (!stN.rows) return;
       const skipFaces = new Set((lastLabels || []).filter((l) => l.principal || l.ground).map((l) => l.face));
-      const skipNames = new Set((lastLabels || []).map((l) => String(l.n || "").trim().toLowerCase()));
+      const skipNames = new Set((lastLabels || []).map((l) => String(l.n || "").trim().toLowerCase()).concat(packNames.map((l) => l.n.toLowerCase())));
       /* a state of the past (pastLayer) is named once, by its card's answer at its label point: the Atlas's own name for it that year (the layer's key) is not written a second time */
       if (pastOK) { if (key) skipNames.add(key.split("|")[0].trim().toLowerCase()); if (targets.length) skipNames.add(String(targets[0].n || "").trim().toLowerCase()); }
       ctx.save(); ctx.font = "500 11px " + areaFont; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.lineJoin = "round"; ctx.lineWidth = 3;
@@ -900,6 +949,7 @@
       if (isWar || memHist || (pastOK && revealed)) {   // the other states' names, last: they give way to every mark and every name above (otherStateNames); on a state of the past only once the answer is shown
         const taken = markBoxes.map((m) => m.box).concat(nameBoxes.map((q) => q.box), (lastLabels || []).map((l) => [l.tx - l.w / 2 - 3, l.ty - 11, l.tx + l.w / 2 + 3, l.ty + 11]));
         if (ctlR) taken.push(ctlR); if (sbR) taken.push(sbR); if (scopeR) taken.push(scopeR);
+        if (memHist && memHasPaint) packStateNames(api, ctx, taken);   // a border pack's state is named as the Poster, before the other states give way to it
         otherStateNames(st, api, ctx, taken, pastOK ? pastYear : memHist ? (tlStep() ? tlStep().year : memYear) : tlStep() ? tlStep().year : Number(host.getAttribute("data-map-year")));
       }
       ctx.restore();

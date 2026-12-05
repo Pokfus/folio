@@ -1732,7 +1732,11 @@
         const k = slots.get(modernCountry[f]); if (k == null) continue;
         if (pers) { const e = ents[faceEntity[f]]; if (!(e && (ST.flags.get(e.id) === 2 || (e.parent && ST.flags.get(e.parent) === 2)))) continue; }
         const lit = !allGrey && selE >= 0 && (faceEntity[f] === selE || modernCountry[f] === selE);   // monochrome (2026-12-05): only the selected country keeps its slot
-        base.set(f, lit ? rgbs[k] : greyOf(rgbs[k]));
+        /* an admin-1 unit (a face whose entity has a parent: the core's US, Chinese, Russian and British units) lies OVER its country's own face, and the renderer's tint pass
+           lays both at the slot alpha, so those four countries read a tone apart from every other (2026-12-05, the owner on ps-071: "the modern UK and Russia areas displayed
+           with a brighter filled in area than other countries"); the child keeps the colour for the opaque face pass, flagged `a1` so the tint pass lays it once, by the country */
+        const c = lit ? rgbs[k] : greyOf(rgbs[k]), e = ents[faceEntity[f]];
+        base.set(f, e && e.parent ? Object.assign(c.slice(), { a1: 1 }) : c);
       }
       R.setFaceBase(base, histDark ? SLOT_ALPHA_DARK : SLOT_ALPHA); invalidate();
     }
