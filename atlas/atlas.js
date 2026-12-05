@@ -131,6 +131,12 @@
   const SLOT_TINT_NIGHT = ["#ffd08a", "#ffb3a8", "#c2e4ac", "#e2cbf6", "#f4e49a"];
   const SLOT_ALPHA = 0.78, SLOT_ALPHA_DARK = 0.85;   // a state's fill over the land: enough for a flat colour, a little relief still showing through
   const SLOT_DIM_ALPHA = 0.55;   // every other state while one is selected: grey, at this share of its alpha
+  /* THE EDGE INK (2026-12-05, the owner: "I dislike the strong black outline that all states and coastlines have, make the borders more subtle for non-highlighted areas"):
+     Spotlight's near-black border and coast ink (2026-12-04) moved EDGE_SOFT of the way toward the theme's land, every border, coast and past year's border alike; the
+     highlighted outlines (a selection's, a window's shaded place, a war side's) draw their own line and are unchanged */
+  /* by day toward the land; at night toward the theme's light ink, because a dark theme's fills (its slot colours and greys) are LIGHT over a dark land, and a line moved toward that land stayed black on them */
+  const EDGE_SOFT = { light: 0.45, dark: 0.3 };
+  const edgeInk = (dark, land, ink) => { const k = dark ? EDGE_SOFT.dark : EDGE_SOFT.light, c = dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255], t = dark ? ink : land; return [0, 1, 2].map((j) => c[j] + (t[j] - c[j]) * k); };
   const HIST_BORDER_W = 1.0;   // CSS px: a past year's borders, dark — the coast's width, so a state's outline is ONE line, land and sea (2026-12-04, the owner: "land borders on historical maps are extra thick while coastal borders are non-existent"; 1.4 that morning, 1.1 from 2026-11-29)
   const HIST_DIM_MAP = 0.88;   // 2026-11-29, on request ("countries should be contrasted from stateless areas by those stateless areas being slightly darker on historical maps"): on Map and Full the land no state or people covers in a past year is slightly darker — the borders went back to 1.1 px at the same time; Personal keeps HIST_DIM
   const HIST_DIM = 0.5;   // 2026-10-18: the land no state or people covers in a past year is drawn at half its luminance (the owner's 50 %; v1's Full Atlas measured 0.78, outside the 10 points that would have kept its number), on the Atlas page only — a card window and Find it never darken; since 2026-10-25 the Personal Atlas only (its undiscovered ground), never Map or Full
@@ -240,7 +246,7 @@
     let riverDark = dim(RIVER_DARK_F); for (let f = RIVER_DARK_F; f < 1 && (ratio(riverDark, land) < 3 || ratio(riverDark, ocean) < 3); f += 0.02) riverDark = dim(Math.min(1, f + 0.02));
     return {
       ocean, lake: ocean,
-      land, coast: dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255] /* the border's dark ink (2026-12-04): the coast was a pale grey that vanished beside the dark borders */, border: dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255] /* Spotlight (2026-12-04, third pass): the dark border of the slot colours, on every map */, admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
+      land, coast: edgeInk(dark, land, ink) /* the border's ink (2026-12-04): the coast was a pale grey that vanished beside the dark borders */, border: edgeInk(dark, land, ink) /* Spotlight (2026-12-04, third pass): the dark border of the slot colours, on every map */, admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
       river: dark ? riverDark : [31 / 255, 122 / 255, 170 / 255], waterInk, lakeShore: dark ? mix(ocean, paper, 0.3) : mix(ocean, ink, 0.35),
       halo: dark ? mix(paper2, indigo, 0.6) : mix(paper, indigo, 0.35), grat: ink, selected: mix(paper, ochre, 0.55),
     };
@@ -1589,7 +1595,7 @@
       warRGB = { victor: dark ? mix(hsl(138, 0.6, 0.55), paper, 0.08) : mix(hsl(138, 0.62, 0.34), ink, 0.1), loser: dark ? mix(hsl(4, 0.75, 0.6), paper, 0.08) : mix(hsl(4, 0.72, 0.44), ink, 0.1) };
       // the borders of a past year: 2026-10-25 (the owner's phone: "I do not see the borders between states") from 0.58 / 0.35 of the ink and 1.1 px to 0.8 / 0.6 and 1.6 px, so they
       // hold against the relief; the peoples' stipple keeps the old, lighter ink
-      histBorderCss = dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255];   /* Spotlight's dark border (2026-12-04), on every map, the windows included since the third pass the same day (a window kept 0.58 of the ink until then) */  presInk = dark ? mix(paper, ink, 0.35) : mix(paper, ink, 0.58); histBorderStyle();   // 2c: the presences' stipple follows the theme too (screen on a dark one, multiply on a light one)
+      histBorderCss = edgeInk(dark, mix(paper, ink, 0.10), ink);   /* Spotlight's dark border (2026-12-04), on every map, the windows included since the third pass the same day (a window kept 0.58 of the ink until then) */  presInk = dark ? mix(paper, ink, 0.35) : mix(paper, ink, 0.58); histBorderStyle();   // 2c: the presences' stipple follows the theme too (screen on a dark one, multiply on a light one)
       void paper;
     }
     /* Phase 2d: a side's ground is tinted by its ROLE in the year (victor green, loser red; the legend says so). The tint replaces the entity's own slot colour, so a
@@ -1635,7 +1641,9 @@
     time.spot = { grey: false, present: true };
     const pageFill = () => !time.gameMask && !spotOff;
     const slotRGB = (i) => { const k = slotOf(i); return k < 0 ? null : root.AtlasGL.hex2rgb((histDark ? SLOT_NIGHT : SLOT_DAY)[k]); };
-    const greyOf = (c) => { const l = 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; return mix([l, l, l], palette.land, 0.25); };
+    /* ONE GREY (2026-12-05, the owner: "when states are greyed out, they all have the same shade of grey"): the grey was each slot's own luminance, so the five slots gave five
+       greys; it is now the MEAN luminance of the theme's five slots, the same for every state, blended a quarter toward the land as before (`c` is ignored) */
+    const greyOf = () => { const S = (histDark ? SLOT_NIGHT : SLOT_DAY).map((h) => root.AtlasGL.hex2rgb(h)); let l = 0; for (const c of S) l += 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; l /= S.length; return mix([l, l, l], palette.land, 0.25); };
     const dimmedBySel = (i) => time.selected >= 0 && ownEnt(i) !== time.selected;
     const slotColour = (i) => { if (!pageFill()) return null; const c = slotRGB(i); return c ? (dimmedBySel(i) || (EMBED && time.spot.grey) ? greyOf(c) : c) : null; };
     let debugFill = null;   // the suites only (test-atlas-review.js): a visible fill in place of the neutral, so a fold or a crack in a mesh can still be read off the pixels
