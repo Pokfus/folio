@@ -133,7 +133,7 @@ const near = (a, b, tol) => a && b && Math.abs(a[0] - b[0]) <= tol && Math.abs(a
       // Spotlight (2026-12-04): a past state is its own slot colour over the land (`fillAudit().slotColours` at `slotAlpha`); `slotPx` is that pixel for an id, read
       // in the year the page shows (a slot is the year's: the greedy pass may move a state where a new neighbour holds its colour)
       const otherState = stackGap.find((id) => /^pol:/.test(id) && id !== e.id);
-      const slotPx = (id) => C(page, (id) => { const c = document.querySelector(".atlas2").__atlas2, f = c.fillAudit(), k = c.histSlot(id), land = c.palette().land; if (k < 0) return null; const h = f.slotColours[k]; return [1, 3, 5].map((j, n) => Math.round(255 * land[n] + (parseInt(h.slice(j, j + 2), 16) - 255 * land[n]) * f.slotAlpha)); }, id);
+      const slotPx = (id) => C(page, (id) => { const c = document.querySelector(".atlas2").__atlas2, f = c.fillAudit(), h = c.histFill(id), land = c.palette().land; if (!h) return null;   /* monochrome (2026-12-05): its fill, the one grey */ return [1, 3, 5].map((j, n) => Math.round(255 * land[n] + (parseInt(h.slice(j, j + 2), 16) - 255 * land[n]) * f.slotAlpha)); }, id);
       const gapWant = otherState ? await slotPx(otherState) : null;
       await C(page, (yy) => document.querySelector(".atlas2").__atlas2.setYear(yy), gap.before[2]); await settle(page); await sleep(200);
       const beforeWant = await slotPx(e.id);

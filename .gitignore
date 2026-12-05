@@ -331,3 +331,4 @@ countries-info.json
 # extract, the subtitle frequency list and the Tatoeba exports (~300 MB) — and
 # the intermediate files between its stages. The decks it writes ARE committed.
 .claude/bulgarian-cache/
+dist/

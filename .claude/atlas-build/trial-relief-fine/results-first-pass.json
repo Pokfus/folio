@@ -1,0 +1,188 @@
+{
+ "desktop": {
+  "views": [
+   {
+    "name": "Mont Blanc",
+    "k": 0.6,
+    "fineWanted": 0,
+    "fineDrawn": 0,
+    "fineMix": 0,
+    "energyFine": 4.27,
+    "energyCurrent": 4.27,
+    "ratio": 1
+   },
+   {
+    "name": "Mont Blanc",
+    "k": 0.3,
+    "fineWanted": 4,
+    "fineDrawn": 4,
+    "fineMix": 1,
+    "energyFine": 4.86,
+    "energyCurrent": 3.76,
+    "ratio": 1.29
+   },
+   {
+    "name": "Mont Blanc",
+    "k": 0.15,
+    "fineWanted": 2,
+    "fineDrawn": 2,
+    "fineMix": 1,
+    "energyFine": 3.45,
+    "energyCurrent": 2.04,
+    "ratio": 1.69
+   },
+   {
+    "name": "Dolomites",
+    "k": 0.15,
+    "fineWanted": 2,
+    "fineDrawn": 2,
+    "fineMix": 1,
+    "energyFine": 3.64,
+    "energyCurrent": 2.01,
+    "ratio": 1.81
+   },
+   {
+    "name": "Bernese Oberland",
+    "k": 0.3,
+    "fineWanted": 2,
+    "fineDrawn": 2,
+    "fineMix": 1,
+    "energyFine": 5.04,
+    "energyCurrent": 3.91,
+    "ratio": 1.29
+   }
+  ],
+  "cost": {
+   "on": 20.675,
+   "off": 19.152499999999417
+  },
+  "upload": {
+   "detail600": 4.400000000023283,
+   "fine1200": 10.900000000023283
+  },
+  "errors": [],
+  "dragFine": {
+   "frames": 867,
+   "p50": 16.700000000000728,
+   "p95": 33.399999999999636,
+   "max": 133.29999999999927,
+   "over100": 10,
+   "over200": 0,
+   "end": {
+    "lon": 8.513797978462776,
+    "k": 0.15000000000000002,
+    "fineBytes": 750452,
+    "detailBytes": 254297,
+    "fineResident": 4
+   }
+  },
+  "dragCurrent": {
+   "frames": 841,
+   "p50": 16.69999999999891,
+   "p95": 33.29999999999927,
+   "max": 116.60000000000218,
+   "over100": 1,
+   "over200": 0,
+   "end": {
+    "lon": 8.513797978462776,
+    "k": 0.15000000000000002,
+    "fineBytes": 0,
+    "detailBytes": 254297,
+    "fineResident": 0
+   }
+  }
+ },
+ "phone": {
+  "views": [
+   {
+    "name": "Mont Blanc",
+    "k": 0.6,
+    "fineWanted": 0,
+    "fineDrawn": 0,
+    "fineMix": 0,
+    "energyFine": 3.31,
+    "energyCurrent": 3.31,
+    "ratio": 1
+   },
+   {
+    "name": "Mont Blanc",
+    "k": 0.3,
+    "fineWanted": 4,
+    "fineDrawn": 4,
+    "fineMix": 1,
+    "energyFine": 3.42,
+    "energyCurrent": 2,
+    "ratio": 1.71
+   },
+   {
+    "name": "Mont Blanc",
+    "k": 0.15,
+    "fineWanted": 1,
+    "fineDrawn": 1,
+    "fineMix": 1,
+    "energyFine": 1.76,
+    "energyCurrent": 1.04,
+    "ratio": 1.69
+   },
+   {
+    "name": "Dolomites",
+    "k": 0.15,
+    "fineWanted": 1,
+    "fineDrawn": 1,
+    "fineMix": 1,
+    "energyFine": 1.94,
+    "energyCurrent": 1.06,
+    "ratio": 1.84
+   },
+   {
+    "name": "Bernese Oberland",
+    "k": 0.3,
+    "fineWanted": 2,
+    "fineDrawn": 2,
+    "fineMix": 1,
+    "energyFine": 3.42,
+    "energyCurrent": 2.01,
+    "ratio": 1.7
+   }
+  ],
+  "cost": {
+   "on": 51.81499999999651,
+   "off": 45.56999999999825
+  },
+  "upload": {
+   "detail600": 3.5,
+   "fine1200": 11.300000000046566
+  },
+  "errors": [],
+  "dragFine": {
+   "frames": 773,
+   "p50": 16.69999999999891,
+   "p95": 16.80000000000291,
+   "max": 299.8999999999978,
+   "over100": 11,
+   "over200": 8,
+   "end": {
+    "lon": 7.02047651450107,
+    "k": 0.15,
+    "fineBytes": 416360,
+    "detailBytes": 103783,
+    "fineResident": 2
+   }
+  },
+  "dragCurrent": {
+   "frames": 792,
+   "p50": 16.700000000000728,
+   "p95": 33.39999999999782,
+   "max": 216.6999999999989,
+   "over100": 12,
+   "over200": 2,
+   "end": {
+    "lon": 7.02047651450107,
+    "k": 0.15,
+    "fineBytes": 0,
+    "detailBytes": 103783,
+    "fineResident": 0
+   }
+  }
+ }
+}

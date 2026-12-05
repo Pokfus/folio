@@ -167,7 +167,7 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
       const pPers = await read();
       await mode(page, "full"); const pFull = await read();
       // Spotlight (2026-12-04): in Full the face is the state's own slot colour at the slot alpha over the land (it was the plain land from 2026-10-18 c)
-      const slot = await A(page, (c, id) => { const f = c.fillAudit(), k = c.histSlot(id); return k < 0 ? null : { a: f.slotAlpha, rgb: [1, 3, 5].map((j) => parseInt(f.slotColours[k].slice(j, j + 2), 16)) }; }, probe.id);
+      const slot = await A(page, (c, id) => { const f = c.fillAudit(), h = c.histFill(id); return !h ? null : { a: f.slotAlpha, rgb: [1, 3, 5].map((j) => parseInt(h.slice(j, j + 2), 16)) };   /* monochrome (2026-12-05): its fill, the one grey */ }, probe.id);
       await year(page, 2025); await mode(page, "map"); const pLand = await read();
       const landish = pts.map((_, i) => near(pLand[i], pLand[0], 4) || near(pLand[i], pLand[1], 4));   // the land's own colour: what most points read in the present
       const want = pts.map((_, i) => slot ? pLand[i].slice(0, 3).map((v, j) => Math.round(v + (slot.rgb[j] - v) * slot.a)) : null);

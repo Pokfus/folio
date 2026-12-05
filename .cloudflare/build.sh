@@ -1,0 +1,25 @@
+#!/bin/sh
+# .cloudflare/build.sh — the Cloudflare Pages deploy copy (2026-12-05). NOT a build step of the site: nothing is compiled,
+# bundled or rewritten, and the site still runs from index.html as it is in the repo. It copies the repo root into dist/
+# WITHOUT the files that are not the site, which Pages otherwise publishes (folio.study/CLAUDE.md, /docs/…, /.claude/…
+# were all public) and which counted against Pages' 20,000-file limit:
+#   every dot-entry at the root (.claude/ — tooling and tests, .github/, .git/, .cloudflare/, .gitignore …),
+#   docs/, and the Markdown files at the root (CLAUDE.md, CHANGELOG.md).
+# Everything else is copied, so a NEW site folder ships without editing this file (an exclude list, never an include list).
+#
+# Pages settings (dashboard → the project → Settings → Builds & deployments):
+#   Build command:           sh .cloudflare/build.sh
+#   Build output directory:  dist
+# Run it locally the same way; it fails if index.html is missing or the copy is over the file limit.
+set -eu
+cd "$(dirname "$0")/.."
+OUT=dist
+LIMIT=20000
+rm -rf "$OUT"
+mkdir "$OUT"
+find . -mindepth 1 -maxdepth 1 ! -name '.*' ! -name "$OUT" ! -name docs ! -name '*.md' -exec cp -R {} "$OUT"/ \;
+[ -f "$OUT/index.html" ] || { echo "build.sh: index.html missing from $OUT" >&2; exit 1; }
+[ -f "$OUT/_headers" ] || { echo "build.sh: _headers missing from $OUT (the CSP)" >&2; exit 1; }
+n=$(find "$OUT" -type f | wc -l | tr -d ' ')
+echo "build.sh: $n files in $OUT (limit $LIMIT)"
+[ "$n" -le "$LIMIT" ] || { echo "build.sh: over Cloudflare Pages' file limit" >&2; exit 1; }
