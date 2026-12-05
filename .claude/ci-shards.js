@@ -1,8 +1,8 @@
-/* ci-shards.js — splits CI's Playwright suites into four shards of about the same measured duration, and runs one shard.
+/* ci-shards.js — splits CI's Playwright suites into SHARDS (six, Dec 2026) shards of about the same measured duration, and runs one shard.
 
-     node .claude/ci-shards.js --plan            the four shards, their suites and their predicted minutes
+     node .claude/ci-shards.js --plan            the shards, their suites and their predicted minutes
      node .claude/ci-shards.js --check           the gate (fast job): every Playwright suite is in exactly one shard, the plan fits the cap
-     node .claude/ci-shards.js --list N          shard N's units, one per line (N = 1..4)
+     node .claude/ci-shards.js --list N          shard N's units, one per line (N = 1..SHARDS)
      node .claude/ci-shards.js --run N           run shard N, name every failure, exit 1 if any failed
 
    WHY (Oct 2026). The one shared Playwright job took 75-85 of its 90 minutes and the card-window phone-fix suite had to be split off just to stay under the cap. It became a matrix of three shards, and then the Atlas threads
@@ -23,7 +23,9 @@
 "use strict";
 const fs = require("fs"), path = require("path"), cp = require("child_process");
 const DIR = __dirname;
-const SHARDS = 4, SHARD_CAP_MIN = 28, SETUP_MIN = 1.2, DEFAULT_SEC = 120;   // SETUP_MIN: checkout + the Playwright and Chromium install, 55-67 s (1.1 min at most) in the twenty shard jobs of runs 3774, 3784, 3785 and 3787; 1.2 min is the longest seen, rounded up
+/* SIX SHARDS (Dec 2026): the suites had grown to ~131 predicted minutes, so four shards were 34.0 min each with setup, over the cap (the
+   fast job did not run between 2026-12-03 and 12-05 and nobody saw it). Five would fit by 0.6 min; six leave ~6 min of room. Nothing dropped. */
+const SHARDS = 6, SHARD_CAP_MIN = 28, SETUP_MIN = 1.2, DEFAULT_SEC = 120;   // SETUP_MIN: checkout + the Playwright and Chromium install, 55-67 s (1.1 min at most) in the twenty shard jobs of runs 3774, 3784, 3785 and 3787; 1.2 min is the longest seen, rounded up
 const EXCLUDE = new Set(["test-atlas-perf.js", "test-card-windows-fixes.js", "test-war-timeline.js", "test-atlas-no-wars.js", "test-ww2-slice.js", "test-atlas-capital-names.js", "test-quotes-verbatim.js", "test-atlas-relief-detail.js"]);   // each has a job of its own (the last six ride in the card-window job, 2026-10-19: the shards had 0.1 minute of room each, and two more suites put the heaviest one over its 28-minute cap)
 const MEASURED_FROM = "runs 3784, 3785 and 3787 (checks.yml, 2026-10-18 and 19), the mean of each suite's PASS lines on a GitHub runner (one suite varies by 30-70 % from runner to runner: zoom-layers 192-330 s, findit-pick 105-286 s); test-land-changes from run 3787 alone, the first on its faster code; test-tour from run 3774, its last PASS (it is red on main, and its 60 s wait for a passage that never arrives is not its weight); test-minigames from runs 3784 and 3785 (red since 2026-10-19)";
 const MEASURED = {   // seconds

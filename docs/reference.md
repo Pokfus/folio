@@ -9130,7 +9130,7 @@ division-capital city tier are inert dead code.
   `test-date-line`, `test-difficulty`, `test-discovery`, `test-scheduler`, `test-streak-chest`,
   `test-tense-notes`) and the
   three checkers (`check-docs`, `check-questions`, `check-style`). Seconds, no install, no network.
-  **`browser`** runs the Playwright suites, since Oct 2026 as a matrix of shards (three at first, FOUR since 2026-10-19; `.claude/ci-shards.js` plans them from each suite's
+  **`browser`** runs the Playwright suites, since Oct 2026 as a matrix of shards (three at first, four since 2026-10-19, SIX since 2026-12-05 — the suites had grown to ~131 predicted minutes and four shards were 34 min each, over the cap; `.claude/ci-shards.js` plans them from each suite's
   measured duration, so the 75-minute single job is four of at most 28 minutes with their install, and `ci-shards.js --check` in `fast` fails when a suite is in no shard or the
   heaviest is predicted over `SHARD_CAP_MIN` = 28). **Why four (2026-10-19):** nine browser suites were added in a day (land-changes alone is about six minutes) and the plan was re-measured
   piecemeal; the three-shard plan predicted 35.5 minutes for its heaviest shard, over its own 35-minute cap, and shard 3 of run 3785 ran to the job's 40-minute ceiling. The suites sum to about 107
