@@ -90,6 +90,7 @@ const ORDER_FILE = path.join(HERE, "russian-order.json");
 const argv = process.argv.slice(2);
 const CHECK = argv.includes("--check"), VERBOSE = argv.includes("--verbose"), SEED = argv.includes("--seed-ids");
 const fail = (m) => { console.error("FAIL  " + m); process.exit(1); };
+const { withBlock: withFormsTable } = require("./forms-table-fix.js");
 const readJson = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
 const writePin = (pin) => fs.writeFileSync(IDS_FILE, "{\n" + Object.keys(pin).map((k) => JSON.stringify(k) + ":" + JSON.stringify(pin[k])).join(",\n") + "\n}\n");
 
@@ -276,7 +277,9 @@ for (const id of order) {
   }
   recount(d);
   for (const c of d.cards) wrapOwn(c);
-  d.meta.types.torfl.css = d.meta.types.torfl.css.replace(/\n\/\* a bracket that prints the card's own Russian word[\s\S]*$/, "") + EG_CSS;
+  /* forms-table-fix.js appends its block AFTER this one, so the strip below (to the end of the CSS) took it
+     away and --check failed on every deck (Dec 2026): re-append it through that tool's own withBlock. */
+  d.meta.types.torfl.css = withFormsTable(d.meta.types.torfl.css.replace(/\n\/\* a bracket that prints the card's own Russian word[\s\S]*$/, "") + EG_CSS);
   // 5. the pinned ids
   const pin = PIN[id] || (PIN[id] = {}), ret = (PIN._retired = PIN._retired || {}), retired = ret[id] || {};
   const have = new Set(d.cards.map((c) => c.fields.Word));
