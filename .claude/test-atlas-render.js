@@ -232,7 +232,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     await page.mouse.click(bb.x + cx, bb.y + cy); await sleep(400);
     const sel2 = await A(() => document.querySelector(".atlas2").__atlas2.selectedId());
     check("a second tap at the spot cycles to the state", sel2 === "pol:byzantium", sel2);
-    await A(() => document.querySelector(".atlas2-card-close").click()); await sleep(200);
+    await A(() => { document.querySelector(".atlas2-card-close").click(); document.querySelector(".atlas2").__atlas2.clearSelection(); }); await sleep(200);   // Close keeps the selection since 2026-12-05; the shots want none
     await setPeoples("off"); const stackOff = await centreStack(), off = await shot();
     await setPeoples("linked"); const on = await shot();
     check("with Peoples off the stack names the state alone", !stackOff.includes("pol:huns") && stackOff.includes("pol:byzantium"), stackOff.join(" > "));

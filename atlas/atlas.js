@@ -1167,6 +1167,7 @@
       if (!sheet.hidden && sheet.contains(e.target)) { openSheet(false); (PHONE ? menuRows.layers : layersBtn).focus({ preventScroll: true }); return; }   // then the legend, focus back on its button
       if (menuOpen) { showMenu(false); return; }                                            // then the phone's menu
       const inCard = cardEl.contains(e.target);
+      if (inCard && cardOpen) { closeCard(); invalidate(); return; }   // Escape in the card shuts the card only; the selection stays (2026-12-05)
       clearSelection();                                   // closeCard sends focus back to the card's opener
       if (!inCard) canvas.focus({ preventScroll: true });
     });
@@ -2641,7 +2642,7 @@
        unit vectors), kept until the faces or the level change, and stroked here every frame under the marks and the names — the line in the gold, the glow only on a
        settled frame (a gesture frame draws the line alone, as a card window's rim does; `gestureLive`). A point behind the horizon breaks the path. The fill is the
        history style's (SEL_GOLD in `entColour` / `uploadStyle`). The selection lives in `time.selected` and so survives a drag, a zoom and a year change that keeps
-       the entity alive; a year it is not alive in draws nothing and the next year it is draws it again; a tap elsewhere or Close clears it (`clearSelection`). */
+       the entity alive; a year it is not alive in draws nothing and the next year it is draws it again; a tap on stateless ground clears it (`clearSelection`); Close shuts the card and keeps it (2026-12-05). */
     let selRings = null, selRingsPending = null;
     function selectedFaces() { if (EMBED || time.selected < 0 || !time.hist) return []; const out = []; for (const a of time.alive) if (a.ent === time.selected) out.push(a.face); for (const a of time.palive) if (a.ent === time.selected) out.push(a.face); return out; }
     function wantSelRings(faces, core) {
@@ -2948,7 +2949,8 @@
       }
       cardOpener = null;
     }
-    el.querySelector(".atlas2-card-close").addEventListener("click", () => clearSelection());
+    /* closing the card keeps the selection (2026-12-05, the owner): the state stays highlighted until another is tapped or a tap lands on stateless ground */
+    el.querySelector(".atlas2-card-close").addEventListener("click", () => { closeCard(); invalidate(); });
     /* THE PHONE'S BOTTOM SHEET (2026-10-18, the popup redesign; docs/atlas-v2-design.md §7 "The popup as a bottom sheet"): the card is docked on the frame's bottom edge
        (above the site's tab bar; the year rail steps aside under it, as it does under the menu) at one of THREE SNAP HEIGHTS — the peek (since 2026-10-19 the height of its
        content: the head and one to three rows, never over the half), the half (50 %) and the full (the frame less the 68 px of the search and menu buttons). A touch on the handle or the head drags it; a
@@ -3002,7 +3004,7 @@
       const d = sheetDrag; sheetDrag = null; if (!d || !d.moved) return;
       cardEl.classList.remove("atlas2-card-dragging"); if (e.cancelable) e.preventDefault();   // no click after a drag
       const dy = (e.changedTouches[0] ? e.changedTouches[0].clientY : d.y0) - d.y0, v = dy / Math.max(1, performance.now() - d.t0), hs = sheetHeights();
-      if (d.h < hs.peek * 0.6 || (d.from === "peek" && v > FLICK && dy > 24)) { clearSelection(); return; }   // pulled down past the peek, or flicked down from it: closed
+      if (d.h < hs.peek * 0.6 || (d.from === "peek" && v > FLICK && dy > 24)) { closeCard(); invalidate(); return; }   // pulled down past the peek, or flicked down from it: closed
       let k = SNAPS.reduce((best, s) => (Math.abs(hs[s] - d.h) < Math.abs(hs[best] - d.h) ? s : best), "peek");
       if (Math.abs(v) > FLICK) { const i = SNAPS.indexOf(d.from), j = SNAPS.indexOf(k); if (v < 0 && j <= i) k = SNAPS[Math.min(2, i + 1)]; else if (v > 0 && j >= i) k = SNAPS[Math.max(0, i - 1)]; }
       setSnap(k);
