@@ -122,6 +122,12 @@ exists).
   the footnote carry the name. The one exception is the person who coined or originated the answer term
   itself (John Lubbock, who named the Neolithic). Writers of the period the card is about (Peter Mundy,
   Tavernier, Bernier) are sources of the past, not modern historians, and may be named.
+  **History and geography collections only** (2026-12-05, on request): a Psychology, Philosophy, Biology,
+  Palaeontology, Astronomy or Economics card may name the researcher. `add-card.js` refuses a background that
+  names a modern author of one of the card's own sources (`B.modern-scholar`, `.claude/scholar-names.js`); a
+  coiner of the answer term, or a period writer it misreads, goes in `.claude/scholar-allow.json`.
+- **Never mention Wikipedia in a background** (2026-12-05, on request) — not as a source, a comparison or
+  a date ("Wikipedia gives…"); it is a checklist only.
 - **Mean sentence length ≤ 25 words** (up to 28.5 where the word floor forces it): split a long sentence.
 - Do not end a sentence on a lone capital letter or abbreviation ("the letters A and N."); reword.
 - Never put a double space inside the background.

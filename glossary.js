@@ -14376,7 +14376,23 @@ window.GLOSSARY = {
 "The_Life_of_Reason": "",
 "The_Two_Towers": "",
 "William_Faulkner": "",
-"Yoda": ""
+"Yoda": "",
+"Hadith": "",
+"Muhammad_al-Bukhari": "",
+"Muslim_ibn_al-Hajjaj": "",
+"Muslims": "",
+"Sharia": "",
+"Shia_Islam": "",
+"Sunni_Islam": "",
+"Berber_languages": "",
+"Carians": "",
+"Chadic_languages": "",
+"Hebrew_language": "",
+"Liturgy": "",
+"Old_Egyptian": "",
+"Phrygian_language": "",
+"Dagi": "",
+"Ramesside_period": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21374,7 +21390,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "The_Historian's_Craft": "1949",
 "The_Life_of_Reason": "1905–1906",
 "The_Two_Towers": "1954",
-"William_Faulkner": "1897–1962"
+"William_Faulkner": "1897–1962",
+"Muhammad_al-Bukhari": "810–870",
+"Muslim_ibn_al-Hajjaj": "c. 817–875",
+"Ramesside_period": "c. 1295–1069 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31082,7 +31101,22 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "The_Empire_Strikes_Back": ["Star Wars: The Empire Strikes Back"],
 "The_Historian's_Craft": ["Apologie pour l'histoire","Métier d'historien"],
 "The_Life_of_Reason": ["The Phases of Human Progress"],
-"Yoda": ["Master Yoda"]
+"Yoda": ["Master Yoda"],
+"Hadith": ["hadith","hadiths","ahadith"],
+"Muhammad_al-Bukhari": ["Bukhari","al-Bukhari"],
+"Muslim_ibn_al-Hajjaj": ["Muslim ibn al-Hajjaj"],
+"Muslims": ["Muslim community"],
+"Sharia": ["sharia","Islamic law"],
+"Shia_Islam": ["Shia","Shiʿa","Shi'a","Shias","Shiites","Shia Muslims"],
+"Sunni_Islam": ["Sunnis","Sunni","Sunni Muslims"],
+"Berber_languages": ["Berber","Amazigh languages","Tamazight"],
+"Carians": ["Carian","Karians"],
+"Chadic_languages": ["Chadic"],
+"Hebrew_language": ["Hebrew"],
+"Liturgy": ["liturgical","liturgies"],
+"Old_Egyptian": ["Old Egyptian","Old Egyptian language"],
+"Phrygian_language": ["Phrygian"],
+"Ramesside_period": ["Ramesside","Ramesside age","Ramesside era"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -31387,7 +31421,11 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Diwan_(poetry)": true,
 "Hamlet": true,
 "Orator_(Cicero)": true,
-"Yoda": true
+"Yoda": true,
+"Muhammad_al-Bukhari": true,
+"Shia_Islam": true,
+"Sunni_Islam": true,
+"Dagi": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -45767,7 +45805,23 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "The_Life_of_Reason": ["text","philosophy","united states"],
 "The_Two_Towers": ["text","literature","fiction","fantasy","novel","england"],
 "William_Faulkner": ["person","writer","novel","literature","united states"],
-"Yoda": ["character","film","fiction","science fiction","star wars"]
+"Yoda": ["character","film","fiction","science fiction","star wars"],
+"Hadith": ["text","religion","islam","law","literature"],
+"Muhammad_al-Bukhari": ["person","religion","islam","scholar","asia"],
+"Muslim_ibn_al-Hajjaj": ["person","religion","islam","scholar","asia"],
+"Muslims": ["people","religion","islam","history"],
+"Sharia": ["concept","religion","islam","law"],
+"Shia_Islam": ["religion","islam","history"],
+"Sunni_Islam": ["religion","islam","history","law"],
+"Berber_languages": ["concept","language","history","africa"],
+"Carians": ["people","history","anatolia","egypt","iron age"],
+"Chadic_languages": ["concept","language","history","africa"],
+"Hebrew_language": ["concept","language","history","religion","israel"],
+"Liturgy": ["practice","religion","worship"],
+"Old_Egyptian": ["concept","language","egypt","old kingdom"],
+"Phrygian_language": ["concept","language","history","anatolia","iron age"],
+"Dagi": ["person","history","politics","egypt","middle kingdom","thebes"],
+"Ramesside_period": ["era","history","politics","egypt","new kingdom","bronze age"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
