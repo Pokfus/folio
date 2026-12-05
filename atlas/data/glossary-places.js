@@ -5,7 +5,7 @@
    centre, the registry kind ("coord" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4fa75bbdfbc218a9","counts":{"terms":1730,"points":1494,"countries":236,"windows":2612,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"722b4c0693479158","counts":{"terms":1732,"points":1496,"countries":236,"windows":2616,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -862,6 +862,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4fa75bbdfbc218a9","counts":
 "Lower_Austria":"pl:q42497",
 "Lower_Egypt":"pl:q463871",
 "Luanda":"city:1159151469",
+"Lublin":"city:1159139095",
 "Lucknow":"city:1159150147",
 "Lugdunum":"pl:q665",
 "Luoyang":"city:1159147063",
@@ -1202,6 +1203,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4fa75bbdfbc218a9","counts":
 "Pompeion":"pl:q2372311",
 "Pontic-Caspian_steppe":"reg:1730073981",
 "Pontus_(region)":"pl:q621672",
+"Porbandar":"pl:q6419912",
 "Poros":"pl:q724394",
 "Port-au-Prince":"city:1159150589",
 "Port-of-Spain":"city:1159149307",
@@ -2267,6 +2269,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4fa75bbdfbc218a9","counts":
 "Damanhur":[30.47,31.05,"town",0,0,0],
 "Damascus":[36.298,33.502,"capital",0,0,0],
 "Damietta":[31.82,31.42,"town",0,0,0],
+"Dandi,_Navsari":[72.801,20.887,"coord",0,0,0],
 "Danube":[29.743,45.222,"coord",0,0,0],
 "Danubian_Limes":[16.861,48.113,"coord",0,0,0],
 "Dar_es_Salaam":[39.266,-6.798,"capital",0,0,0],
@@ -3026,6 +3029,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4fa75bbdfbc218a9","counts":
 "Lower_city_of_Troy":[26.239,39.958,"coord",0,0,0],
 "Lu_(state)":[116.983,35.6,"coord",0,0,0],
 "Luanda":[13.232,-8.836,"capital",0,0,0],
+"Lublin":[22.573,51.25,"town",0,0,0],
 "Lucknow":[80.913,26.857,"city",0,0,0],
 "Ludus_Magnus":[12.481,41.898,"coord",0,0,0],
 "Lugdunum":[4.819,45.76,"site",0,0,0],
@@ -3523,6 +3527,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4fa75bbdfbc218a9","counts":
 "Pontic-Caspian_steppe":[48.083,51.739,"region",0,0,0],
 "Pontus_(region)":[37.83,40.68,"region",0,0,0],
 "Popigai_impact_structure":[111.183,71.65,"coord",0,0,0],
+"Porbandar":[69.605,21.643,"city",0,0,0],
 "Poros":[23.467,37.517,"island",0,0,0],
 "Port-au-Prince":[-72.338,18.543,"capital",0,0,0],
 "Port-of-Spain":[-61.517,10.652,"capital",0,0,0],
@@ -3833,6 +3838,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4fa75bbdfbc218a9","counts":
 "Snake_River":[-119.029,46.186,"coord",0,0,0],
 "Sobaek_Mountains":[127.731,35.338,"range",0,0,0],
 "Sobat_River":[33.113,8.566,"river",0,0,0],
+"Sobibor_extermination_camp":[23.65,51.483,"coord",0,0,0],
 "Soburi_Province":[126.913,36.282,"coord",0,0,0],
 "Sofia":[23.315,42.685,"capital",0,0,0],
 "Sogdiana":[66.976,39.655,"coord",0,0,0],
