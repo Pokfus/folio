@@ -14392,7 +14392,12 @@ window.GLOSSARY = {
 "Old_Egyptian": "",
 "Phrygian_language": "",
 "Dagi": "",
-"Ramesside_period": ""
+"Ramesside_period": "",
+"Potnia_Theron": "",
+"Lyre": "",
+"Charites": "",
+"Brauron": "",
+"Actaeon": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -31116,7 +31121,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Liturgy": ["liturgical","liturgies"],
 "Old_Egyptian": ["Old Egyptian","Old Egyptian language"],
 "Phrygian_language": ["Phrygian"],
-"Ramesside_period": ["Ramesside","Ramesside age","Ramesside era"]
+"Ramesside_period": ["Ramesside","Ramesside age","Ramesside era"],
+"Potnia_Theron": ["Mistress of Wild Animals","Mistress of Animals","Mistress of the Animals"],
+"Charites": ["Graces","Charis"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -31425,7 +31432,8 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Muhammad_al-Bukhari": true,
 "Shia_Islam": true,
 "Sunni_Islam": true,
-"Dagi": true
+"Dagi": true,
+"Charites": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -45821,7 +45829,12 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Old_Egyptian": ["concept","language","egypt","old kingdom"],
 "Phrygian_language": ["concept","language","history","anatolia","iron age"],
 "Dagi": ["person","history","politics","egypt","middle kingdom","thebes"],
-"Ramesside_period": ["era","history","politics","egypt","new kingdom","bronze age"]
+"Ramesside_period": ["era","history","politics","egypt","new kingdom","bronze age"],
+"Potnia_Theron": ["deity","mythology","religion","art","archaeology","greece"],
+"Lyre": ["music","art","mythology","greece"],
+"Charites": ["deity","mythology","religion","greece"],
+"Brauron": ["place","religion","archaeology","greece","athens"],
+"Actaeon": ["mythology","hero","person","greece"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
