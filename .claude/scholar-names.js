@@ -25,7 +25,7 @@
  * "of"). Each author's SURNAME is then looked for, whole-word and case-sensitive, in the background's
  * plain text. A surname that appears in the card's answer is allowed (the coiner, or the card about the
  * scholar), and so is one listed for the card in `.claude/scholar-allow.json` ({ "<cardId>": ["Lubbock"] }),
- * which is where a coiner whose name is not in the answer goes, with a reason beside it.
+ * which is where a coiner whose name is not in the answer goes ({ "<cardId>": { "<Surname>": "<why>" } }, or a plain list).
  *
  * WHAT IT CANNOT SEE: a scholar named in the background whom no source of the card cites (rare: the rule's own
  * examples were all cited), and a modern scholar whose book is cited in translation (Erman, "trans. Tirard"),
@@ -79,58 +79,137 @@ function allowList() {
 const plain = (s) => String(s || "").replace(/<sup[^>]*>.*?<\/sup>/g, "").replace(/<[^>]+>/g, " ").replace(/&[a-z]+;/g, " ").replace(/\s+/g, " ");
 
 /* The surnames of a citation's personal authors, or [] for a translation, an institution or an anonymous record. */
-function sourceSurnames(src) {
+/* The cited printing's year: the first year inside parentheses, else the latest year outside the URL and
+   the "accessed" date. null when the citation prints none. */
+function printYear(raw) {
+  const t = raw.replace(/<[^>]+>/g, "").replace(/https?:\/\/\S+/g, "").replace(/accessed [^.,;]*?\d{4}/gi, "");
+  const par = /\([^()]*?\b(1[5-9]\d\d|20[0-2]\d)\b[^()]*\)/.exec(t);
+  if (par) return +par[1];
+  const all = t.match(/\b(1[5-9]\d\d|20[0-2]\d)\b/g);
+  return all ? Math.max(...all.map(Number)) : null;
+}
+
+/* The personal authors of a citation, [{ full, surname, year }], or [] for a translation, an institution or an
+   anonymous record. */
+function sourceAuthors(src) {
   const raw = String(src || "");
   if (/\btrans\.|\btranslated by\b/i.test(raw)) return [];
   const ends = ["“", "\"", "‘", "<i>"].map((q) => raw.indexOf(q)).filter((i) => i > 0);
   if (!ends.length) return [];
   const head = raw.slice(0, Math.min(...ends)).replace(/<[^>]+>/g, "").replace(/\bet al\.?/g, "").replace(/[,\s]+$/, "");
   if (!head || INSTITUTION.test(head) || /\b(of|the|for|on|in)\b/.test(head)) return [];
-  const out = [];
+  const year = printYear(raw), out = [];
   for (const person of head.split(/,|\band\b|&/)) {
     const toks = person.trim().split(/\s+/).filter(Boolean);
     if (toks.length < 2 || toks.length > 5) continue;
     if (!toks.every((t) => NAME.test(t) || PARTICLE.has(t))) continue;
     const last = toks[toks.length - 1].replace(/[.’']+$/, "");
-    if (last.length >= 3 && !/^[A-Z]\.?$/.test(last)) out.push(last);
+    if (last.length >= 3 && !/^[A-Z]\.?$/.test(last)) out.push({ full: toks.join(" "), surname: last, year });
   }
   return out;
+}
+const sourceSurnames = (src) => sourceAuthors(src).map((a) => a.surname);
+
+/* BORN AFTER 1800 (2026-12-05, on request: "with 'modern scholars' I meant those born after 1800"). The birth
+   year comes from .claude/scholar-births.json (scholar-births.js, Wikidata); where it has none, a work printed
+   before 1830 is taken to be by someone born before 1800. */
+let BIRTHS = null;
+function bornAfter1800(a) {
+  if (!BIRTHS) { try { BIRTHS = JSON.parse(fs.readFileSync(path.join(__dirname, "scholar-births.json"), "utf8")); } catch (e) { BIRTHS = {}; } }
+  const b = BIRTHS[a.full];
+  if (typeof b === "number") return { modern: b > 1800, why: "born " + b };
+  if (a.year && a.year < 1830) return { modern: false, why: "cited work printed " + a.year };
+  return { modern: true, why: b === null ? "birth year not found" : "not looked up" };
+}
+
+/* WHO COINED, INVENTED OR DISCOVERED THE ANSWER TERM may be named (2026-12-05, on request: Thomsen and Lubbock
+   invented the three-age system, Dubois discovered Java Man, Wrangham set out the cooking hypothesis). Read
+   off the sentence that names the person: a discovery verb, or a coining verb with the answer term, or a
+   word such as "name", "term", "concept", in the same sentence. ONLY A HINT, printed beside a flagged name:
+   it misread "found" (judged) and "called" (described as) too often to let anything through on its own
+   (2026-12-05). Who coined or discovered the answer is decided by a reader and recorded in
+   .claude/scholar-allow.json, as are the non-scholars (explorers, officials, witnesses) and false matches. */
+const DISCOVER = /\b(discover(?:ed|er|ers|y)|found(?! that)|unearthed|uncovered|finders?|first identified|first described|first recogni[sz]ed)\b/i;
+const COIN = /\b(named|coined|introduced|invented|devised|proposed|set out|set it out|called|termed|dubbed|gave (?:it|them|the \w+) (?:its|their|the) names?|first used|formulated|put forward|originated|defined)\b/i;
+const ABOUT = /\b(names?|terms?|words?|concepts?|ideas?|hypothes[ie]s|theor(?:y|ies)|schemes?|systems?|models?|labels?)\b/i;
+function sentenceOf(text, sur) {
+  const re = new RegExp("(^|[^\\p{L}])" + sur.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}])", "u");
+  return text.split(/(?<=[.!?])\s+(?=[A-Z‘“"])/).filter((x) => re.test(x));
+}
+function originator(sents, answer) {
+  const head = answer.toLowerCase().replace(/^(the|a|an) /, "").split(/[\s,()]+/).filter((w) => w.length > 3);
+  for (const s of sents) {
+    if (DISCOVER.test(s)) return "discovered: " + s.match(DISCOVER)[0];
+    if (COIN.test(s) && (ABOUT.test(s) || head.some((w) => s.toLowerCase().includes(w)))) return "coined: " + s.match(COIN)[0];
+  }
+  return null;
+}
+
+/* Every modern scholar a card's background names, with the sentence, and every name let through, with why. */
+function scholarReport(card, allow) {
+  const rep = { flagged: [], allowed: [] };
+  const m = /^([a-z0-9]+)-/.exec(String((card && card.id) || ""));
+  if (!m || !IN_SCOPE.has(m[1])) return rep;
+  allow = allow || allowList();
+  const av = allow[card.id] || [], ok = new Set(Array.isArray(av) ? av : Object.keys(av));
+  const answer = String(card.answerText || card.answer || "").replace(/<[^>]+>/g, "");
+  const text = plain(card.abstract).trim();
+  const seen = new Set();
+  for (const src of card.sources || []) {
+    for (const a of sourceAuthors(src)) {
+      const sur = a.surname;
+      if (seen.has(sur)) continue;
+      const sents = sentenceOf(text, sur);
+      if (!sents.length) continue;
+      seen.add(sur);
+      const out = (why) => rep.allowed.push({ name: a.full, why, sentence: sents[0] });
+      if (ok.has(sur)) { out("in scholar-allow.json"); continue; }
+      if (answer.includes(sur)) { out("in the answer"); continue; }
+      if (glossPeople().has(sur)) { out("a historical figure in the glossary"); continue; }
+      const born = bornAfter1800(a);
+      if (!born.modern) { out(born.why); continue; }
+      const orig = originator(sents, answer);   // a hint only: never lets a name through (see below)
+      rep.flagged.push({ name: a.full, why: born.why + (orig ? "; may have " + orig.replace(":", " —") : ""), sentence: sents[0] });
+    }
+  }
+  return rep;
 }
 
 /* The modern scholars' surnames a card's background names; [] when none, or when the card is out of scope. */
 function scholarFaults(card, allow) {
-  const m = /^([a-z0-9]+)-/.exec(String((card && card.id) || ""));
-  if (!m || !IN_SCOPE.has(m[1])) return [];
-  allow = allow || allowList();
-  const ok = new Set(allow[card.id] || []);
-  const answer = String(card.answerText || card.answer || "");
-  const text = plain(card.abstract);
-  const hit = new Set();
-  for (const src of card.sources || []) {
-    for (const sur of sourceSurnames(src)) {
-      if (ok.has(sur) || answer.includes(sur) || glossPeople().has(sur)) continue;
-      const re = new RegExp("(^|[^\\p{L}])" + sur.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}])", "u");
-      if (re.test(text)) hit.add(sur);
-    }
-  }
-  return [...hit];
+  return scholarReport(card, allow).flagged.map((f) => f.name.split(" ").pop().replace(/[.’']+$/, ""));
 }
 
-module.exports = { scholarFaults, sourceSurnames, IN_SCOPE };
+module.exports = { scholarFaults, scholarReport, sourceAuthors, sourceSurnames, IN_SCOPE };
 
 if (require.main === module) {
   const args = process.argv.slice(2);
-  if (!args.includes("--list")) { console.error("usage: node .claude/scholar-names.js --list [prefix]"); process.exit(1); }
-  const only = args.find((a) => a !== "--list") || null;
+  if (!args.includes("--list")) { console.error("usage: node .claude/scholar-names.js --list [prefix] [--md]"); process.exit(1); }
+  const md = args.includes("--md");
+  const only = args.find((a) => !a.startsWith("--")) || null;
   const { cards } = require("./card-io.js").loadCards();
-  const allow = allowList(), by = {};
+  const allow = allowList(), flagged = {}, allowed = {};
+  let nf = 0, na = 0;
   for (const c of cards) {
     const p = (/^([a-z0-9]+)-/.exec(c.id) || [])[1];
     if (only && p !== only) continue;
-    const f = scholarFaults(c, allow);
-    if (f.length) (by[p] = by[p] || []).push(c.id + "  " + f.join(", "));
+    const r = scholarReport(c, allow);
+    const ans = String(c.answerText || c.answer || "").replace(/<[^>]+>/g, "");
+    if (r.flagged.length) { (flagged[p] = flagged[p] || []).push({ id: c.id, ans, items: r.flagged }); nf++; }
+    if (r.allowed.length) { (allowed[p] = allowed[p] || []).push({ id: c.id, ans, items: r.allowed }); na++; }
   }
-  let n = 0;
-  for (const p of Object.keys(by).sort()) { console.log("## " + p + " — " + by[p].length + " card(s)"); by[p].forEach((l) => console.log("  " + l)); n += by[p].length; }
-  console.log(n + " card(s) name a modern scholar in the background (history and geography collections).");
+  const bold = (sent, name) => { const sur = name.split(" ").pop().replace(/[.’']+$/, ""); return sent.replace(new RegExp("(^|[^\\p{L}])(" + sur.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")(?![\\p{L}])", "gu"), "$1**$2**"); };
+  const dump = (by, title) => {
+    for (const p of Object.keys(by).sort()) {
+      console.log((md ? "### " : "## ") + p + " — " + by[p].length + " card(s)" + (md ? "\n" : ""));
+      for (const e of by[p]) {
+        if (md) { console.log("- **" + e.id + "** " + e.ans + " — " + e.items.map((x) => x.name + " (" + x.why + ")").join("; ")); e.items.forEach((x) => console.log("  - " + bold(x.sentence, x.name))); }
+        else console.log("  " + e.id + "  " + e.items.map((x) => x.name + " [" + x.why + "]").join(", "));
+      }
+      if (md) console.log("");
+    }
+  };
+  console.log((md ? "## " : "# ") + "Flagged: " + nf + " card(s) name a modern scholar (born after 1800) in the background\n");
+  dump(flagged);
+  if (md || args.includes("--allowed")) { console.log((md ? "## " : "# ") + "Let through: " + na + " card(s) name someone the rule allows\n"); dump(allowed); }
 }

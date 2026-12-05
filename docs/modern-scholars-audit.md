@@ -1,1083 +1,904 @@
 # Modern scholars named in backgrounds — the cards to fix
 
-The rule (docs/card-authoring.md "Background", `CLAUDE.md`): a history or geography card's background never
-names a modern (post-1800) scholar, except whoever coined the answer term and writers of the period itself.
-Science and philosophy collections are exempt. Written 2026-12-05, on request, after Egypt and India cards
-were found still naming them a day after the rule was written. The rule was a sentence in the authoring spec
-with no check, the Egypt chronology told writers to name "whose figure it is", and no card written before it
-was swept.
+**The rule** (`CLAUDE.md` golden rules, `docs/card-authoring.md` "Background"): a history or geography card's
+background never names a modern scholar — one **born after 1800** — with two exceptions: whoever **coined,
+devised or discovered the answer term** (Thomsen and Lubbock on the three-age system, Dubois on *Pithecanthropus*,
+Wrangham on the cooking hypothesis), and writers of the period itself. A person named for what they DID rather
+than what they argued — an explorer, a general, a witness, an official — is not a scholar for this rule. Science
+and philosophy collections are exempt. Never mention Wikipedia in a background. Written 2026-12-05, on request,
+after Egypt and India cards were found still naming them a day after the rule was written; refined the same day
+(born after 1800, the discoverer exception).
 
-**What this list is.** The output of `node .claude/scholar-names.js --list` on 2026-12-05: every card in a
-history or geography collection whose background contains the surname of a modern author of one of its own
-sources. It is a list TO READ, not a verdict:
-- **It over-reads**: a period writer the rule allows (Paul Le Jeune, a Jesuit of the 1630s), an author's
-  surname that is also a place or a dynasty (Anzick, Gupta), the subject of the card (the founder of a survey,
-  the decipherer of a script, which may be the coiner exception), and modern authors who are not Western.
-- **It under-reads**: a scholar the background names but no source cites, and a modern book cited in
-  translation (read as an ancient text).
+**How the list is made.** `node .claude/scholar-names.js --list` reads every in-scope card, takes the personal
+authors of its own sources, and reports a surname the background contains, unless:
+- the card's entry in `.claude/scholar-allow.json` lets it through (`{cardId: {Surname: "VERDICT: why"}}`);
+- it is in the answer, or is a historical figure with a glossary term;
+- the author was born before 1800 (`.claude/scholar-births.json`, filled from Wikidata by
+  `NODE_USE_ENV_PROXY=1 node .claude/scholar-births.js`; with no birth year, a work printed before 1830).
+
+The allowlist was written from a reading of all 1,220 remaining name-in-sentence pairs (2026-12-05): 467 were
+modern scholars (the list below); 53 coined or discovered the answer (ORIGINATOR), 417 were actors not scholars
+(ACTOR), 155 were born before 1800 where the birth cache had the wrong person (PRE1800), and 128 sentences
+named someone else of the same surname (NOMATCH). `add-card.js` refuses a NEW named scholar through the audit
+gate's `B.modern-scholar` rule; a name the shipped card already had is printed as a lead.
+
+**What it misses.** A scholar the background names but no source cites, and a modern book cited in translation.
 
 **How to fix a card.** Restate the view without the name ("one radiocarbon model puts it…", "an older reading
-held…") and leave the name in the footnote; `node .claude/add-card.js <patch.json> --replace` then accepts it
-(a patch may keep a name the shipped card had, as a lead, but never add one). A name the rule allows goes in
-`.claude/scholar-allow.json` with the card id. Strike a card from this list when it is fixed, or re-run the
-script and replace the list.
+held…") and leave the name in the footnote; `node .claude/add-card.js <patch.json> --replace` then accepts it.
+A name the rule allows goes in `.claude/scholar-allow.json`. Re-run `node .claude/scholar-names.js --list --md`
+and replace the list below when cards are fixed.
 
-## The list
+## The list — flagged: 362 card(s) name a modern scholar (born after 1800) in the background
 
-```
-## cnh — 104 card(s)
-  cnh-037  Menglong
-  cnh-038  Lin
-  cnh-059  Yao
-  cnh-067  Wang
-  cnh-069  Huan
-  cnh-071  Wang
-  cnh-077  Medhurst, Legge
-  cnh-080  Huan
-  cnh-103  Liu
-  cnh-104  Liu
-  cnh-143  Chavannes
-  cnh-191  Liu
-  cnh-235  Kuan
-  cnh-270  Shou
-  cnh-277  Shou
-  cnh-283  Shou
-  cnh-285  Shou
-  cnh-286  Shou
-  cnh-291  Guanzhong
-  cnh-314  Wang
-  cnh-321  Xuanling
-  cnh-331  Shou
-  cnh-335  Shou
-  cnh-348  Theobald, Biot
-  cnh-417  Parker, Cordier
-  cnh-419  Parker
-  cnh-420  Parker
-  cnh-423  Tao
-  cnh-438  Yule
-  cnh-444  Chun
-  cnh-471  Stein
-  cnh-498  Zongyi
-  cnh-499  Zhen
-  cnh-500  Hobson
-  cnh-504  Chen
-  cnh-520  Wang
-  cnh-524  Youguang
-  cnh-533  Chen
-  cnh-537  Martini
-  cnh-539  Martini
-  cnh-540  Martini
-  cnh-541  Martini
-  cnh-542  Xiuchu
-  cnh-546  Gerbillon
-  cnh-552  Yun, Xixiong
-  cnh-553  Wang
-  cnh-559  Morse
-  cnh-564  Morse
-  cnh-568  Guifen
-  cnh-569  Carl
-  cnh-572  Klein
-  cnh-605  Dewey
-  cnh-606  Rummel
-  cnh-627  Tongfa
-  cnh-657  Shaoqi
-  cnh-658  Kuisong
-  cnh-669  Shaoqi
-  cnh-684  International
-  cnh-719  Wallace
-  cnh-729  Fund
-  cnh-735  Baoqi
-  cnh-736  Zhiji
-  cnh-751  Wang
-  cnh-753  Little
-  cnh-754  Wang
-  cnh-758  Lin
-  cnh-759  Lin, Doolittle
-  cnh-770  Chen
-  cnh-772  Chengdu
-  cnh-783  Tibetan
-  cnh-802  Sixie
-  cnh-812  Blakiston, Bird
-  cnh-813  Chen
-  cnh-815  Hosie
-  cnh-816  Hosie, Rockhill
-  cnh-819  Yule, Burnell
-  cnh-820  Hunter, Yule, Burnell
-  cnh-824  Zongyi
-  cnh-851  Deming
-  cnh-853  Legge
-  cnh-859  Dunyi
-  cnh-869  Yuanlao
-  cnh-876  Hongjing
-  cnh-878  Hong
-  cnh-891  Edkins
-  cnh-893  Stein
-  cnh-902  Groot
-  cnh-911  Deqing
-  cnh-917  Wade
-  cnh-920  Tong
-  cnh-923  Deqing
-  cnh-937  Stein, Pelliot
-  cnh-943  Hirth
-  cnh-950  Qichang, Wang
-  cnh-951  Yanyuan
-  cnh-960  Jia
-  cnh-966  Chavannes
-  cnh-970  Defu
-  cnh-982  Stein
-  cnh-987  Wylie
-  cnh-990  Jiazhen
-  cnh-994  Yingxing, Hosie
-  cnh-998  Shizhen
-  cnh-1000  Hong
-## eg — 27 card(s)
-  eg-025  Dee
-  eg-026  Dee
-  eg-027  Wengrow
-  eg-029  Petrie
-  eg-037  Dee
-  eg-038  Dee
-  eg-050  Dee
-  eg-051  Dee
-  eg-053  Dee
-  eg-056  Dee
-  eg-057  Dee
-  eg-058  Dee
-  eg-059  Dee
-  eg-060  Dee
-  eg-061  Dee
-  eg-062  Dee
-  eg-064  Dee
-  eg-107  Associates
-  eg-108  Lehner, Associates
-  eg-109  Petrie
-  eg-127  Sethe
-  eg-160  Oudheden
-  eg-197  Petrie
-  eg-343  Shelley, Oldfather
-  eg-738  Oldfather
-  eg-899  Champollion
-  eg-970  Piranesi, Denon
-## gc — 47 card(s)
-  gc-004  Zhu
-  gc-005  Liu
-  gc-504  Zhu
-  gc-505  Wang
-  gc-016  Chang
-  gc-018  Liu
-  gc-516  Zhu
-  gc-518  Wang
-  gc-030  Chang
-  gc-531  Chang
-  gc-031  Chang
-  gc-801  Liu, Bird
-  gc-805  Garnier
-  gc-806  Hunter
-  gc-812  Bailey, Ward
-  gc-813  Chen
-  gc-815  Zhongyan
-  gc-816  Zhu
-  gc-817  Ward
-  gc-821  Chengda
-  gc-822  Liu
-  gc-823  Needham
-  gc-827  Hedin
-  gc-829  Littledale, Hedin
-  gc-830  Bird
-  gc-832  Hosie
-  gc-836  Colquhoun
-  gc-905  Little, Bird
-  gc-906  Stein, Hedin
-  gc-908  Xiake, Qianyi
-  gc-910  Houston
-  gc-911  Stein
-  gc-912  Merzbacher
-  gc-914  Chengda, Little
-  gc-915  Wang
-  gc-916  Xiake
-  gc-917  Wang
-  gc-918  Kawaguchi, Hedin, Thubron
-  gc-921  Xiake
-  gc-922  Xiake
-  gc-927  Rock, Ward
-  gc-928  Ward
-  gc-929  Zhu, Xiake
-  gc-930  Xiake, Fortune, Hong
-  gc-932  Ward
-  gc-935  Tilman, Hedin
-  gc-936  Ward
-## geo — 27 card(s)
-  geo-749  Roberts
-  geo-801  Schoolcraft, Twain
-  geo-901  Bird, Canada
-  geo-802  Guard, Longfellow
-  geo-914  Ellis
-  geo-918  Hitchcock
-  geo-919  Dodge
-  geo-910  Manly
-  geo-911  Brewer
-  geo-804  Frémont, Stansbury
-  geo-805  Powell
-  geo-806  Marquette
-  geo-808  Hennepin, Canada
-  geo-812  Clark
-  geo-902  Ives, Powell
-  geo-904  Stuck
-  geo-905  Vancouver
-  geo-816  Frémont, Twain
-  geo-817  House
-  geo-832  Fitzgerald
-  geo-836  Clark
-  geo-839  Fisheries
-  geo-916  Whitney, Hittell
-  geo-917  Bates, Climb
-  geo-920  Kephart
-  geo-923  Vancouver
-  geo-939  Hawthorne
-## gr — 15 card(s)
-  gr-008  Evans
-  gr-010  Evans
-  gr-019  Evans
-  gr-020  Evans
-  gr-022  Evans
-  gr-023  Evans
-  gr-024  Evans
-  gr-030  Evans
-  gr-062  Schliemann
-  gr-092  Tsountas
-  gr-668  Bury
-  gr-790  Ampelius
-  gr-874  Mark
-  gr-876  Mark
-  gr-924  Games
-## gru — 32 card(s)
-  gru-015  Kennan
-  gru-018  Murchison
-  gru-026  Kennan
-  gru-042  Reclus
-  gru-043  Reclus
-  gru-044  Reclus
-  gru-045  Reclus
-  gru-046  Reclus
-  gru-047  Reclus
-  gru-505  Kennan
-  gru-509  Kennan
-  gru-520  Murchison
-  gru-522  Murchison
-  gru-517  Meerovich
-  gru-548  Reclus
-  gru-551  Reclus
-  gru-543  Reclus
-  gru-831  Nansen
-  gru-834  Déchy
-  gru-836  Cochrane
-  gru-810  Melville
-  gru-901  Kennan
-  gru-905  Sauer, Kennan
-  gru-906  Kennan
-  gru-907  Reserve
-  gru-914  Fersman
-  gru-915  Gmelin
-  gru-917  Turner, Roerich
-  gru-919  Kennan
-  gru-936  Mummery, Cockin, Holder, Woolley
-  gru-925  Keyserling
-  gru-931  Lesseps
-## gw — 61 card(s)
-  gw-515  Stanley
-  gw-752  Winter
-  gw-718  Saint-Martin
-  gw-802  Initiative, Speke
-  gw-807  Lynch
-  gw-809  Livingstone
-  gw-810  Nansen, Canada
-  gw-813  Speke, Burton
-  gw-818  Kennan
-  gw-819  Exquemelin
-  gw-821  Shackleton
-  gw-827  Livingstone, Stanley, Casement
-  gw-833  Livingstone
-  gw-834  Burton, Stanley, Cameron
-  gw-835  Lander
-  gw-840  Australia, Sturt
-  gw-901  Hillary
-  gw-903  Whymper
-  gw-905  Herzog, Buhl
-  gw-906  Krapf
-  gw-907  Alcock
-  gw-912  Livingstone
-  gw-917  Shelley
-  gw-918  Whymper, Lunn
-  gw-920  FitzGerald
-  gw-925  Stoker
-  gw-927  Bryce
-  gw-928  Burnes, Robertson, Streather
-  gw-929  Tod
-  gw-932  Australia, Blaxland, Strzelecki
-  gw-933  Krapf, Mackinder
-  gw-940  Whitehead, John
-  gw-841  Twain
-  gw-842  Rockhill, Bird
-  gw-843  Dickens
-  gw-845  Longfellow, Canada
-  gw-941  Canada, Bird
-  gw-942  Ives, Powell
-  gw-943  Houston
-  gw-946  Stuck
-  gw-947  Merzbacher
-  gw-948  Canada
-  gw-949  Vancouver
-  gw-302  Wallace
-  gw-303  Wallace
-  gw-304  Sibree, Ellis
-  gw-305  Boas
-  gw-308  Simpson, Jenness
-  gw-310  Greely, Sverdrup, Canada
-  gw-311  Wallace
-  gw-312  Zealand
-  gw-313  Wallace
-  gw-314  Zealand
-  gw-315  Canada
-  gw-317  Morga
-  gw-319  Morga
-  gw-321  Capron, Bird
-  gw-324  McClure
-  gw-327  Canada, Parry
-  gw-328  Bellingshausen
-  gw-329  Chile
-## in — 178 card(s)
-  in-007  Cunningham
-  in-044  Macdonell
-  in-045  Macdonell
-  in-134  Prinsep
-  in-135  Bühler
-  in-185  Gupta
-  in-199  Watters
-  in-284  Venkayya
-  in-290  Sastri
-  in-241  Burgess
-  in-248  Fergusson
-  in-249  Fergusson
-  in-251  Bhandarkar
-  in-256  Caldwell
-  in-260  Chambers
-  in-301  Barani
-  in-302  Nizami
-  in-303  Barani
-  in-305  Nizami
-  in-308  Barani
-  in-311  Barani
-  in-312  Barani
-  in-313  Barani
-  in-314  Barani
-  in-315  Barani
-  in-316  Barani
-  in-317  Barani
-  in-319  Barani
-  in-320  Haig, Barani
-  in-321  Barani
-  in-322  Afif
-  in-323  Barani
-  in-324  Qureshi, Barani, Afif
-  in-325  Qureshi, Barani, Afif
-  in-326  Barani
-  in-328  Nizami
-  in-331  Barani
-  in-333  Yazdi, Ahmad
-  in-334  Yazdi, Ahmad
-  in-335  Ahmad
-  in-342  Nuniz
-  in-348  Nuniz, Sewell
-  in-349  Nuniz
-  in-350  Nuniz
-  in-367  Sherwani
-  in-381  Tod
-  in-382  Tod
-  in-394  Linschoten
-  in-410  Kipling
-  in-415  Yadgar
-  in-420  Tod
-  in-421  Tod
-  in-441  Hawkins
-  in-451  Fergusson
-  in-453  Fergusson
-  in-455  Moreland
-  in-456  Qanungo, Sarkar
-  in-458  Sarkar, Sharma, Faruki
-  in-459  Sharma, Faruki
-  in-460  Sarkar, Sharma, Faruki
-  in-464  Duff
-  in-465  Duff
-  in-466  Duff
-  in-467  Cunningham, Malcolm
-  in-468  Macauliffe, Malcolm, Cunningham
-  in-469  Malcolm
-  in-471  Sarkar
-  in-472  Moreland, Haig
-  in-473  Moreland, Fraser
-  in-474  Irvine, Fraser
-  in-475  Sarkar, Haig, Moreland, Duff
-  in-476  Sarkar, Irvine, Sadiki
-  in-477  Fraser
-  in-479  Sarkar, Fraser, Hanway
-  in-480  Sarkar, Fraser, Hanway
-  in-488  Irvine
-  in-489  Sarkar
-  in-490  Sarkar
-  in-492  Sarkar
-  in-494  Wilks
-  in-498  Sarkar
-  in-513  West
-  in-515  Hunter, Dutt
-  in-519  Dutt
-  in-520  Dutt
-  in-521  Dutt
-  in-522  Dutt, Munro
-  in-525  Duff
-  in-526  Munro
-  in-529  Sleeman
-  in-530  Cunningham
-  in-553  Curzon
-  in-554  Banerjea
-  in-556  Roberts
-  in-557  Roberts, MacMunn
-  in-558  Dutt
-  in-509  Orme
-  in-510  Orme
-  in-541  Sen, Majumdar
-  in-542  Sen, Holmes, Majumdar, Disraeli
-  in-543  Sen, Kaye, Majumdar
-  in-544  Engels
-  in-545  Sen
-  in-546  Inglis
-  in-547  Sen, Holmes, Majumdar
-  in-548  Holmes
-  in-549  Kaye
-  in-550  Disraeli, Azad, Sen, Majumdar
-  in-561  Stephen
-  in-563  Prinsep
-  in-565  Banerjea
-  in-568  Digby
-  in-569  Dutt, Digby
-  in-570  McNeill, Lal, Curzon
-  in-575  Ghosh
-  in-576  Dutt
-  in-577  Dutt, Morison
-  in-579  Dutt
-  in-592  Pant
-  in-593  Lambton
-  in-595  Prinsep, Lambton
-  in-535  Wilberforce
-  in-584  Dutt
-  in-585  Darling, Chirol, Calvert
-  in-586  Darling, Dutt
-  in-601  Farquhar
-  in-603  Fergusson, Havell
-  in-604  Byron, Havell
-  in-605  Chirol
-  in-606  Banerjea, Chirol, Strachey, Rai
-  in-607  Sastri, Farquhar
-  in-610  Sastri, Banerjea
-  in-624  Rai
-  in-625  Morley
-  in-627  Morley
-  in-629  Rai
-  in-633  Curtis
-  in-636  Doke
-  in-637  Polak
-  in-638  Doke
-  in-639  Prasad
-  in-649  Miller
-  in-653  Coupland, Sitaramayya
-  in-654  Keer
-  in-655  Coupland
-  in-656  Sitaramayya
-  in-657  Coupland
-  in-658  Sitaramayya
-  in-660  Coupland
-  in-661  Sitaramayya
-  in-663  Prasad
-  in-664  Prasad
-  in-665  Prasad
-  in-667  Cousins
-  in-670  Sitaramayya
-  in-672  Azad
-  in-673  Azad
-  in-674  Azad
-  in-675  Tuker, Azad
-  in-676  Azad
-  in-677  Azad
-  in-679  Azad
-  in-682  Moon, Khosla
-  in-683  Radcliffe
-  in-684  Radcliffe
-  in-685  Menon
-  in-687  Menon, Moon
-  in-688  Moon
-  in-689  Menon, Moon
-  in-690  Menon
-  in-694  Smriti
-  in-695  Prasad, Morley
-  in-745  India
-  in-756  College
-  in-784  Kane
-  in-786  Kane
-  in-795  Savarkar
-  in-734  Sabha
-## jp — 2 card(s)
-  jp-256  Jinja
-  jp-224  Kuonji, Shū
-## ko — 15 card(s)
-  ko-016  Yun
-  ko-018  Province
-  ko-126  Busik
-  ko-128  Busik
-  ko-132  Kim
-  ko-161  Kim
-  ko-177  Jongjik
-  ko-204  Suiliang
-  ko-229  Busik, Kim
-  ko-235  Kim
-  ko-279  Deuk-gong, Yak-yong
-  ko-285  Kim
-  ko-287  Kim
-  ko-289  Kim
-  ko-296  Kim
-## rm — 86 card(s)
-  rm-047  Rome
-  rm-067  Rome
-  rm-068  Rome
-  rm-093  Rose, Capitolini
-  rm-106  Abbott
-  rm-122  Forsythe
-  rm-131  Abbott, Greenidge, Botsford, Lendering
-  rm-132  Abbott, Greenidge, Lendering
-  rm-139  Lanciani
-  rm-140  Mattingly, Forsythe
-  rm-144  Festus
-  rm-170  Brunt
-  rm-178  Haverfield
-  rm-179  Buck
-  rm-180  Forsythe
-  rm-183  Gsell
-  rm-184  Tarn, Gsell
-  rm-197  Scullard, Tarn
-  rm-198  Scullard, Schulten
-  rm-207  Hallward, Schulten, Lendering
-  rm-208  Hallward, Schulten
-  rm-214  Ihne
-  rm-216  Dodge
-  rm-219  Hart, Schlieffen
-  rm-223  Hallward, Lendering
-  rm-224  Hallward, Hart
-  rm-228  Hallward
-  rm-231  Dodge, Ihne
-  rm-232  Hallward
-  rm-235  Ridley
-  rm-237  Holleaux
-  rm-238  Holleaux
-  rm-245  Holleaux
-  rm-246  Holleaux
-  rm-247  Bevan, Shuckburgh
-  rm-248  Bevan
-  rm-253  Benecke
-  rm-263  Schulten
-  rm-264  Schulten, Martins
-  rm-265  Schulten
-  rm-267  Long
-  rm-268  Malmendier, Poitras, Geranio, Cimma
-  rm-278  Brunt
-  rm-283  Greenidge
-  rm-285  Last
-  rm-286  Last, Rickman
-  rm-287  Brunt
-  rm-289  Beard
-  rm-291  Syme
-  rm-309  Broughton
-  rm-311  Reinach
-  rm-312  Reinach
-  rm-321  Syme
-  rm-348  Lintott, Nippel
-  rm-395  Mommsen, Syme
-  rm-396  Shipley
-  rm-487  Platner, Ashby
-  rm-491  Gibbon
-  rm-504  Rawlinson
-  rm-508  Pontificalis
-  rm-534  Lanciani
-  rm-556  Victor
-  rm-559  Victor
-  rm-560  Victor
-  rm-564  Victor
-  rm-565  Victor
-  rm-568  Bury
-  rm-571  Bury, Segrè
-  rm-572  Kropff
-  rm-621  Gibbon
-  rm-639  Gibbon
-  rm-656  Starr
-  rm-655  Starr
-  rm-707  Abbott
-  rm-708  Abbott
-  rm-782  Haverfield
-  rm-816  Lanciani
-  rm-825  Lanciani
-  rm-827  Storey
-  rm-841  Platner, Ashby
-  rm-842  Platner, Ashby
-  rm-849  Augusta
-  rm-877  Nibby
-  rm-921  Platner, Ashby
-  rm-979  Nîmes
-  rm-1000  Palladio
-## ru — 57 card(s)
-  ru-004  Krzewińska
-  ru-006  Sadykov
-  ru-007  Krzewińska
-  ru-009  Rostovtzeff
-  ru-010  Minns
-  ru-019  Bury
-  ru-021  Gretzinger
-  ru-042  Howard-Johnston
-  ru-080  Dimnik
-  ru-082  Dimnik
-  ru-092  Sagaster
-  ru-094  Ostrowski
-  ru-112  Hrytsak
-  ru-114  Wynar
-  ru-161  Krom
-  ru-168  Thyrêt
-  ru-184  Krom
-  ru-188  Zajc
-  ru-232  Margeret
-  ru-281  Gordon
-  ru-282  Gordon
-  ru-284  Gordon
-  ru-342  Dashkova
-  ru-347  Morley
-  ru-328  Bain
-  ru-374  Wiener
-  ru-375  Wiener
-  ru-378  Waliszewski
-  ru-382  Czartoryski
-  ru-384  Czartoryski
-  ru-354  Holderness
-  ru-420  Kennan
-  ru-432  Moltke
-  ru-434  Görgei
-  ru-459  Kipling
-  ru-474  Wallace
-  ru-475  Wallace
-  ru-477  Lowe
-  ru-564  Reed
-  ru-571  Reed
-  ru-572  Reed
-  ru-594  Graves
-  ru-595  DuGarm
-  ru-600  Graves
-  ru-602  Nansen
-  ru-603  Nansen
-  ru-625  Mandel
-  ru-629  Gregory
-  ru-646  Dewey
-  ru-651  Knight
-  ru-667  Berggolts
-  ru-696  Yevtushenko
-  ru-941  Denner
-  ru-949  Denner
-  ru-910  Glinski
-  ru-927  Mirsky
-  ru-984  Izenberg
-## us — 103 card(s)
-  us-002  Anzick
-  us-006  Anzick
-  us-013  Kidder
-  us-096  Meriam
-  us-111  Francis
-  us-118  Jeune
-  us-123  Donck
-  us-126  White
-  us-127  White
-  us-153  Underhill
-  us-168  Burke
-  us-170  America
-  us-171  Malthus
-  us-172  Blackstone, Cooper
-  us-193  Brattle
-  us-194  Brattle
-  us-195  Boylston
-  us-196  Canada
-  us-202  Miquelon
-  us-205  Blackstone
-  us-212  Dulany
-  us-213  Whately, Dulany, Otis
-  us-251  Burgoyne
-  us-298  Montpelier
-  us-340  Clark
-  us-345  Montpelier
-  us-366  Latrobe
-  us-389  Purvis
-  us-454  Ball
-  us-455  Northup
-  us-457  Helper
-  us-472  Northup, Kemble
-  us-473  Northup
-  us-474  Kemble
-  us-475  Jacobs
-  us-476  Kemble
-  us-478  Kemble
-  us-479  Jacobs
-  us-480  Northup, Kemble
-  us-462  Northup
-  us-466  Northup
-  us-483  Jacobs
-  us-486  Higginson
-  us-487  Higginson
-  us-431  Grimké
-  us-432  Grimké
-  us-440  Melville
-  us-427  Dickens
-  us-413  Vallejo
-  us-414  Gregg
-  us-419  Pike
-  us-491  Olmsted, Grandy
-  us-492  Grandy, Olmsted
-  us-493  Olmsted, Grandy
-  us-499  Dew
-  us-532  Webster
-  us-535  Seward
-  us-536  Webster
-  us-505  Chandler
-  us-553  Stephens
-  us-554  Stephens
-  us-513  Heyrick
-  us-517  Gilbert
-  us-589  Davis
-  us-651  Turner
-  us-681  Twain, Warner
-  us-685  Tarbell
-  us-687  Brandeis
-  us-665  Turner
-  us-670  Wilber, Powell
-  us-618  Bellows
-  us-677  Blount
-  us-691  Cooke
-  us-696  Frederick
-  us-704  Altgeld
-  us-770  Creel
-  us-781  Palmer
-  us-782  Mitchell
-  us-783  McKay
-  us-790  McKay
-  us-799  Wright
-  us-721  Steffens
-  us-722  Steffens
-  us-723  Burnham, Bennett
-  us-728  Sullivan
-  us-734  Zangwill, Kallen, Bourne
-  us-735  Kellor
-  us-743  Steffens, Tarbell
-  us-744  Sinclair
-  us-755  Dewey
-  us-851  Compton, Lawrence, Bard
-  us-853  Hersey
-  us-858  Kennan
-  us-890  Productions
-  us-904  Defense, Fund
-  us-908  Wright
-  us-925  Wright
-  us-939  Humphrey
-  us-964  Carson
-  us-967  Goldwater
-  us-992  Count
-  us-996  Institution
-  us-981  Walsh
-## wh — 209 card(s)
-  wh-002  Thomsen
-  wh-003  Thomsen, Lubbock
-  wh-024  Dubois
-  wh-028  Frere, Prestwich
-  wh-042  Linnaeus
-  wh-046  Lubbock
-  wh-055  Goodwin, Lowe
-  wh-067  Lartet
-  wh-068  Lartet
-  wh-078  Cartailhac
-  wh-094  Bowler
-  wh-106  Westropp
-  wh-031  Wrangham
-  wh-111  Lubbock
-  wh-112  Childe
-  wh-115  Breasted
-  wh-120  Zeder
-  wh-163  Wengrow, Graeber
-  wh-170  Childe
-  wh-259  Lazaridis
-  wh-270  Petrie
-  wh-281  Thomsen
-  wh-290  Finkelstein
-  wh-369  Gibbon
-  wh-370  Gibbon
-  wh-375  Gibbon
-  wh-376  Davids, Raychaudhuri
-  wh-377  Macdonell
-  wh-387  Prinsep
-  wh-391  Falk, Cribb
-  wh-392  Coomaraswamy
-  wh-412  Hou
-  wh-422  Tallet
-  wh-435  Haas, Creamer, Shady
-  wh-461  Muslim
-  wh-486  Hallam
-  wh-497  Bryce
-  wh-502  Reynolds
-  wh-506  Choniates
-  wh-512  XIII
-  wh-532  Zhen
-  wh-544  Nitobe
-  wh-549  Sewell
-  wh-557  Mouhot
-  wh-560  Mabbett, Vickery, Coedès
-  wh-561  Raffles
-  wh-562  Sastri
-  wh-565  Groeneveldt
-  wh-566  Conrad, Fisher, Masonen
-  wh-573  Barth, Haour
-  wh-574  Barth, Last, Hunwick, Hallam
-  wh-575  Roth
-  wh-576  Pitt-Rivers
-  wh-579  Bent, Randall-MacIver
-  wh-580  Lopes
-  wh-583  Mollien
-  wh-581  Derat, Piovanelli, Muehlbauer, Gervers
-  wh-582  Gervers, Phillipson
-  wh-591  Thomsen
-  wh-596  Pegolotti
-  wh-598  Halperin
-  wh-605  Sahagún
-  wh-606  Sahagún
-  wh-610  Lima
-  wh-614  Burger, Bingham
-  wh-629  Alberti
-  wh-635  Schaff
-  wh-638  Pollard, Helmer
-  wh-643  Polanco
-  wh-646  Outram, White
-  wh-648  Leeson, Russ, Scot
-  wh-653  Stukeley
-  wh-662  Payne
-  wh-666  Sahagún
-  wh-667  Prescott, Kolata
-  wh-671  Bakewell
-  wh-673  Bourne
-  wh-674  Bourne
-  wh-676  Vink
-  wh-679  Percy
-  wh-684  Mun
-  wh-687  Lybyer, Getz
-  wh-688  Nicol
-  wh-689  Veinstein, Gül, Ágoston
-  wh-690  Emecen, Atçıl, Ágoston, Dede
-  wh-699  Richards
-  wh-700  Lane-Poole, Dale
-  wh-702  Sarkar, Havell, Bernier
-  wh-703  Bernier, Sarkar
-  wh-704  Sarkar, Lane-Poole, Bernier
-  wh-707  Sarkar, Sardesai, Duff
-  wh-710  Horsey, Kizilov
-  wh-713  Sirén
-  wh-714  Morse
-  wh-718  Walravens
-  wh-719  Hunter, Morse
-  wh-720  Staunton, Backhouse, Bland, Platt, Kitson
-  wh-723  Castle
-  wh-726  Clarkson, Buxton
-  wh-727  Falconbridge
-  wh-729  Harlow
-  wh-730  Ligon, Harlow, Beckles
-  wh-731  Ligon
-  wh-733  Initiative
-  wh-734  Dallas
-  wh-739  Livingstone
-  wh-740  Lyon
-  wh-743  Clarkson, Buxton
-  wh-744  Long
-  wh-750  Cole
-  wh-753  Cain
-  wh-757  Versailles
-  wh-759  Gouges
-  wh-760  Linton, Hesse, Biard
-  wh-762  Fontainebleau
-  wh-763  Rey, Foord, Bourrienne
-  wh-764  Delage, Lentz, Scalise, Cases
-  wh-768  Beard
-  wh-773  Bundestag, Maurice
-  wh-774  Hobhouse
-  wh-775  Mazzini
-  wh-776  Toynbee, Blanqui
-  wh-777  Tull
-  wh-778  Slater
-  wh-780  Hills, Smiles
-  wh-781  Baines
-  wh-782  Ure, Toynbee
-  wh-783  Wrigley, Wagner, Galloway
-  wh-784  Bishop, Turner, Spring
-  wh-785  Circle
-  wh-786  Smiles
-  wh-787  Smiles
-  wh-788  Chadwick
-  wh-789  Hutchins, Ure
-  wh-790  Hutchins, Ure
-  wh-791  Sherwood
-  wh-793  Engels
-  wh-794  Engels
-  wh-795  Itoh
-  wh-796  Mokyr, Geddes, Homburg, Gordon, Wengenroth
-  wh-799  Smil
-  wh-801  Renan
-  wh-807  Seton-Watson
-  wh-808  Engelhardt
-  wh-809  Wallace
-  wh-810  Wallace
-  wh-811  Wallace
-  wh-815  Foner, Initiative
-  wh-826  Hopkins, Hobson, Ferry
-  wh-830  Stead
-  wh-821  Lister, Koch
-  wh-816  Denial
-  wh-817  Nation
-  wh-818  Fawcett
-  wh-819  Godwin, Fawcett
-  wh-820  Chadwick, Snow
-  wh-839  Wedderburn, Nevinson
-  wh-848  Austin, Day, Lugard
-  wh-850  Patterson
-  wh-831  Laband, Guy
-  wh-832  Heyningen, Hobhouse
-  wh-834  Bundestag
-  wh-835  Götzen, Steinmeier
-  wh-851  Livingstone
-  wh-852  Tuck, Wakefield, Bennoune
-  wh-854  Tribunal
-  wh-842  Morse, Meadows
-  wh-878  Matters, Perris, Kluck, Falkenhayn
-  wh-879  Falkenhayn
-  wh-856  Hatton, Williamson, Foerster
-  wh-858  Alberdi
-  wh-859  Markham
-  wh-887  Kévorkian
-  wh-863  Sykes, Curzon
-  wh-866  Herzl
-  wh-867  Keynes
-  wh-868  Field
-  wh-870  Williamson, Keynes
-  wh-893  Keynes, Feldman
-  wh-896  Reed
-  wh-899  Werth
-  wh-910  Orwell
-  wh-954  Snow
-  wh-955  Kim
-  wh-942  Tribunal
-  wh-946  Orwell
-  wh-947  Snowden, Siegelbaum, Berghahn, Poiger
-  wh-948  Siegelbaum
-  wh-949  Hogan, Long, Eichengreen
-  wh-921  Ramsay
-  wh-934  Vashem, Tribunal
-  wh-935  Vashem
-  wh-936  Tse-tung
-  wh-940  District
-  wh-957  McNamara
-  wh-960  Castro
-  wh-973  Reddy
-  wh-974  Attlee
-  wh-986  International
-  wh-987  Siegelbaum, Yekelchyk
-  wh-988  Kramer, Sarotte
-  wh-989  Schuman
-  wh-993  Lab
-  wh-979  Macmillan, Lumumba
-  wh-997  Lynch
-  wh-998  Weart
-  wh-1000  Crutzen, Stoermer
-  wh-968  Walder
-  wh-981  Conference
-## ww2 — 76 card(s)
-  ww2-148  Daladier
-  ww2-200  Bloch
-  ww2-189  Attlee, Ciano
-  ww2-163  Tribunal
-  ww2-164  Tribunal
-  ww2-241  Wavell
-  ww2-244  Wavell
-  ww2-245  Wavell
-  ww2-246  Wavell
-  ww2-247  Cunningham
-  ww2-248  Cunningham
-  ww2-292  Reichenau
-  ww2-294  Reichenau
-  ww2-295  Bundestag
-  ww2-299  Blau
-  ww2-281  Mikoyan
-  ww2-284  Mikoyan
-  ww2-378  Wittmer
-  ww2-365  Schlabrendorff
-  ww2-366  Plötzensee
-  ww2-319  Harriman
-  ww2-392  Tribunal
-  ww2-382  Berlin
-  ww2-386  Berlin
-  ww2-464  Nagumo
-  ww2-466  Nagumo
-  ww2-408  Carlson
-  ww2-409  Muscolino
-  ww2-442  Headquarters
-  ww2-447  Headquarters
-  ww2-449  Percival
-  ww2-450  Percival
-  ww2-424  Chennault
-  ww2-428  White, Jacoby
-  ww2-454  Canada
-  ww2-473  Area
-  ww2-582  Attlee
-  ww2-584  Anderson
-  ww2-585  Staff
-  ww2-560  Tovey
-  ww2-512  Wavell
-  ww2-518  Giffard
-  ww2-519  Wavell, Leese
-  ww2-520  Leese
-  ww2-572  Wavell
-  ww2-573  Auchinleck
-  ww2-576  Auchinleck
-  ww2-612  Nikolai
-  ww2-614  Arnsberg
-  ww2-674  House
-  ww2-675  Tribunal
-  ww2-719  Stroop
-  ww2-731  Tribunal
-  ww2-752  Treblinka
-  ww2-753  Treblinka
-  ww2-761  Dossin
-  ww2-773  Shoah
-  ww2-776  CDEC
-  ww2-791  Tribunal
-  ww2-813  Fund
-  ww2-819  Tribunal
-  ww2-849  White
-  ww2-851  Canada
-  ww2-895  Morse
-  ww2-837  Radcliffe
-  ww2-838  Price
-  ww2-972  Tribunal
-  ww2-973  Tribunal
-  ww2-981  Weizsäcker, Steinmeier
-  ww2-982  Kōno
-  ww2-985  Kennan
-  ww2-991  Beveridge
-  ww2-996  Arnold-Forster
-  ww2-998  Habermas
-  ww2-999  Holocaust
-  ww2-936  Compton, Lawrence, Bard
-1039 card(s) name a modern scholar in the background (history and geography collections).
-```
+### cnh — 28 card(s)
+
+- **cnh-067** Basic Annals of Yin — Q. Edward Wang (born 1958)
+  - The scholar **Wang** Guowei later argued from the oracle-bone inscriptions, written by the Shang kings’ own diviners, that this line of kings could be trusted.
+- **cnh-143** Spring and Autumn Annals — Édouard Chavannes (born 1865; may have discovered — found)
+  - One Han writer called Confucius an uncrowned king whose work could be seen in this chronicle, though the French scholar Édouard **Chavannes** found it arid and dead beside Herodotus.
+- **cnh-348** jinshi — Ulrich Theobald (birth year not found); Édouard Biot (born 1803)
+  - **Theobald** calls the Sui examinations the germ of a system abolished only in 1905, yet dates the system itself to the Tang, which by one modern view built on Sui foundations.
+  - Giles dates its founding to 606 CE, a year the Tang scholar Du You does not give, and **Biot** calls the new tests at the capital questions on politics.
+- **cnh-417** Chanyuan Treaty — E. H. Parker (born 1849); Henri Cordier (born 1856)
+  - In 1042, amid the Tangut revolt of Li Yuanhao, the Liao demanded land again, and the envoy Fu Bi bought them off with a larger payment, by **Parker**'s reading 100,000 more in each.
+  - **Cordier** dates the settlement to 1004, while Giles places it in 1005, when markets opened on the frontier and the yearly subsidy was promised.
+- **cnh-419** Alliance Conducted at Sea — E. H. Parker (born 1849)
+  - The Song in turn were to hand the Jurchen the yearly subsidy they had paid the Liao, which **Parker** reckons at 400,000 strings of cash.
+- **cnh-420** Emperor Tianzuo of Liao — E. H. Parker (born 1849)
+  - Giles calls him a wild youth fond of the chase, and **Parker** a grasping, violent man whose subject peoples all became disaffected.
+- **cnh-438** watertight compartment — Henry Yule (born 1820)
+  - That passage appears only in the edition printed by Ramusio, and the translator Henry **Yule** noted that Europe had adopted the system only in his own day.
+- **cnh-471** Khara-Khoto — Aurel Stein (born 1862)
+  - The Russian explorer Colonel Kozlov dug there in 1908 and 1909 and Aurel **Stein** in 1914, and they recovered thousands of manuscripts and printed books, many in Tangut.
+- **cnh-500** David Vases — R. L. Hobson (birth year not found)
+  - The Yuan history lists a porcelain bureau at Fuliang among the court's workshops, and an early 14th-century account of Jingdezhen, **Hobson** wrote, ends by attacking officials banded together to rob the people.
+- **cnh-504** Hongwu Emperor — Xudong Chen (birth year not found)
+  - After defeating his rivals **Chen** Youliang and Zhang Shicheng, he took the throne in 1368 as first emperor of the Great Ming, and his armies captured the Yuan capital Dadu that year.
+- **cnh-520** Wokou — Yinggang Wang (birth year not found)
+  - Their chiefs were often Chinese merchant-pirates such as **Wang** Zhi of Huizhou, who based himself on Japan’s Gotō Islands, enlisted Japanese fighters and ran shipping between Japan, China and Southeast Asia.
+- **cnh-559** opium trade — Hosea Ballou Morse (born 1855)
+  - The figures count chests of about 63 kilograms (140 lb): **Morse**'s yearly averages rise from 9,708 in 1821–1828 to at least 30,000 before 1839, and another tally gives 40,000.
+- **cnh-564** Taiping Rebellion — Hosea Ballou Morse (born 1855)
+  - Nobody counted the dead: a 19th-century estimate of 20 million, repeated by the historian Hosea Ballou **Morse**, long served, modern accounts give 20 to 50 million, and some estimates reach 100 million.
+- **cnh-572** Boxer Rebellion — Thoralf Klein (born 1967)
+  - Thoralf **Klein** counts about 250 foreigners killed, among them many missionaries, and Chinese dead estimated from several thousand to tens of thousands, besides an untold number killed by foreign troops.
+- **cnh-606** Chinese Civil War — R. J. Rummel (born 1932)
+  - **Rummel**'s figures fold the civil war's dead into a single total for all China's wars from 1900 to 1949.
+- **cnh-627** Great Retreat — Lin Tongfa (birth year not found)
+  - Arrivals peaked from June to December, and on 8 December the government announced it would work from Taiwan, setting off a third wave, the historian Lin **Tongfa** finds.
+- **cnh-658** Campaign to Suppress Counterrevolutionaries — Yang Kuisong (born 1953)
+  - Mao later spoke of 700,000 killed, 1.2 million imprisoned and 1.2 million supervised, figures the historian Yang **Kuisong** traces to a January 1954 report by the deputy minister of public security.
+- **cnh-735** Tiandihui — Qin Baoqi (birth year not found)
+  - Working from Qing archives, the historian Qin **Baoqi** dates its founding to 1761 or 1762 in Fujian province, as a mutual-aid and self-protection association of poor people.
+- **cnh-751** Marriage Law of 1950 — Juan Wang (born 1980)
+  - One recent study argues that its first draft was the work of **Wang** Ruqi, a legal specialist whose part had long been forgotten.
+- **cnh-819** Junk — Henry Yule (born 1820); Arthur Coke Burnell (born 1840)
+  - The word is probably not Chinese, for **Yule** and Burnell traced it to the Javanese and Malay jong , ‘a ship or large vessel’, used in a Persian history of about 1300.
+  - The word is probably not Chinese, for Yule and **Burnell** traced it to the Javanese and Malay jong , ‘a ship or large vessel’, used in a Persian history of about 1300.
+- **cnh-820** Comprador — Henry Yule (born 1820); Arthur Coke Burnell (born 1840)
+  - **Yule** and Burnell’s earliest quotation, from Portuguese India, is dated 1533, and in Madras the word meant a house steward who kept accounts and bought necessaries.
+  - Yule and **Burnell**’s earliest quotation, from Portuguese India, is dated 1533, and in Madras the word meant a house steward who kept accounts and bought necessaries.
+- **cnh-853** Great Learning — James Legge (born 1814)
+  - One modern view dates it to the 3rd century BCE, between about 300 and 200 BCE and probably after 221 BCE, while the translator James **Legge** placed it in the 5th century BCE.
+- **cnh-891** Baizhang Huaihai — Joseph Edkins (born 1823)
+  - The legend grew anyway, crediting him with the lost “Rules of Purity” and the saying “a day without work is a day without food”, and in 1880 the missionary Joseph **Edkins** still called him the manual's author.
+- **cnh-902** Chinese folk religion — J. J. M. de Groot (born 1854; may have coined — called)
+  - In 1910 the Dutch scholar de **Groot** called animism the core of Chinese religion, describing a universe crowded with gods and spectres.
+- **cnh-937** Wang Yuanlu — Paul Pelliot (born 1878)
+  - Wang Yuanlu was a Daoist priest, born about 1849, who made himself guardian of the Mogao cave-temples near Dunhuang, nearly 500 caves by Paul **Pelliot**’s count, the finest decorated between the 6th and 10th centuries.
+- **cnh-943** Six principles of Chinese painting — Friedrich Hirth (born 1845; may have coined — called)
+  - In **Hirth**'s literal rendering they are spiritual expression and life-movement, structure and style, form according to the object, colour according to its nature, positions according to the space, and tracing and copying.
+- **cnh-966** Wu Liang Shrine — Édouard Chavannes (born 1865; may have coined — called)
+  - In 1913 the French scholar Édouard **Chavannes** still called the attribution badly founded, but Japanese reference works, citing the stele, accept that Wu Liang’s sons built a shrine there.
+- **cnh-987** Nine Chapters on the Mathematical Art — Alexander Wylie (born 1815)
+  - A later general history of China credited it to Li Shou, a minister of the legendary Yellow Emperor, but **Wylie** doubted that the sage had ever seen it.
+
+### eg — 22 card(s)
+
+- **eg-025** state formation — Michael Dee (born 1973)
+  - On the radiocarbon model of Michael **Dee** and colleagues, it ran from the end of the culture archaeologists call Badarian, about 3800 to 3667 BCE, to King Aha's accession, about 3111 to 3045 BCE.
+- **eg-026** Predynastic period — Michael Dee (born 1973)
+  - On the radiocarbon model of Michael **Dee** and colleagues, the Badarian began about 4407 to 4308 BCE, and the period closed with King Aha's accession about 3111 to 3045 BCE.
+- **eg-027** Badarian culture — David Wengrow (born 1972)
+  - Radiocarbon dates summarised in one review fall between 4400 and 4000 BCE, a newer model by **Wengrow** and colleagues stretches it to 4400–3800 BCE, and an older scheme starts it as early as 5500 BCE.
+- **eg-037** Tomb 100 — Michael Dee (born 1973)
+  - On **Dee** and colleagues’ radiocarbon model, Naqada IIC began between about 3498 and 3413 BCE, when Upper Egyptian burial customs began appearing in the north.
+- **eg-038** Naqada — Michael Dee (born 1973)
+  - On **Dee** and colleagues’ radiocarbon model, which used 22 new measurements from Naqada, that period ran from the end of the Badarian, between about 3800 and 3667 BCE, to King Aha’s accession, between about 3111 and 3045 BCE.
+- **eg-050** Narmer Palette — Michael Dee (born 1973)
+  - Writers in one catalogue date it about 3150 BCE and about 3000 BCE, and **Dee** and colleagues’ radiocarbon model puts the next king’s accession at 3111–3045 BCE, with 68% probability.
+- **eg-051** Narmer — Michael Dee (born 1973)
+  - A radiocarbon model by **Dee** and colleagues puts the accession of his successor Aha between 3111 and 3045 BCE at 68% probability, and judges that Narmer most probably already ruled the whole state.
+- **eg-053** Dynasty 0 — Michael Dee (born 1973)
+  - Radiocarbon modelling by **Dee** and colleagues dates the accession of Aha, the First Dynasty’s first king, to 3111–3045 BCE at 68% probability, so the phase ended about then.
+- **eg-056** Early Dynastic Period of Egypt — Michael Dee (born 1973)
+  - Radiocarbon modelling by **Dee** and colleagues dates the accession of Aha, the first king of the First Dynasty, to 3111 to 3045 BCE at 68% probability.
+- **eg-057** 1st Dynasty of Egypt — Michael Dee (born 1973)
+  - **Dee** and colleagues’ radiocarbon model places Aha’s accession at 3111–3045 BCE and Qaa’s at 2906–2886 BCE, at 68% probability, though some scholars count Aha’s predecessor Narmer as the first king.
+- **eg-058** Hor-Aha — Michael Dee (born 1973)
+  - **Dee** and colleagues’ radiocarbon model places his accession at 3111–3045 BCE, at 68% probability, and takes it as the foundation date of the Egyptian state.
+- **eg-059** Djer — Michael Dee (born 1973)
+  - On **Dee** and colleagues’ radiocarbon model his accession fell between about 3073 and 3036 BCE, at 68% probability.
+- **eg-060** Den — Michael Dee (born 1973)
+  - Merneith may have reigned alone or as co-regent while he was a child, and **Dee** and colleagues’ radiocarbon model puts his accession between about 2928 and 2911 BCE.
+- **eg-061** Merneith — Michael Dee (born 1973)
+  - A radiocarbon model by **Dee** and colleagues calls her an ambiguous case, a sole ruler or a regent for the child Den, and puts the start of her tenure between 2946 and 2916 BCE at 68% probability.
+- **eg-062** Djet — Michael Dee (born 1973)
+  - A radiocarbon model by **Dee** and colleagues puts his accession between 2989 and 2941 BCE at 68% probability, after a gap so long that Djer may have reigned over 50 years, unless rule was broken.
+- **eg-064** retainer sacrifice — Michael Dee (born 1973)
+  - On **Dee** and colleagues' radiocarbon model, Aha, who began the custom, took the throne between 3111 and 3045 BCE, and Qa'a, the last to keep it, between 2906 and 2886 BCE, both ranges at 68% probability.
+- **eg-108** Khafre — Mark Lehner (born 1950)
+  - That attribution is an inference, argued chiefly by Mark **Lehner**, who traced the Sphinx Temple’s blocks to the Sphinx’s quarry and concluded Khafre made most of it, though Khufu may have begun it.
+- **eg-109** Pyramid of Khafre — W. M. Flinders Petrie (born 1853)
+  - Flinders **Petrie**'s survey, published in 1883, gives sides about 215 metres (706 ft) long and faces rising at about 53 degrees, with a lowest casing course of granite, a stone quarried mainly near Aswan.
+- **eg-127** Pyramid Texts — Kurt Sethe (born 1869)
+  - Just over 900 compositions are known, numbered in Kurt **Sethe**'s edition of 1908 to 1922, but no pyramid holds them all and no two hold exactly the same set.
+- **eg-197** Labyrinth of Egypt — W. M. Flinders Petrie (born 1853)
+  - Railway builders took the last remains in the 19th century, leaving a bed of stone chips that **Petrie** traced over about 305 by 245 metres (1,000 by 800 ft).
+- **eg-343** Ozymandias — C. H. Oldfather (born 1887)
+  - **Oldfather** dates to 60/59 – 57/56 BCE.
+- **eg-738** Diodorus Siculus — C. H. Oldfather (born 1887)
+  - **Oldfather** dates that Olympiad to 60/59–57/6 BCE, so the visit fell between 60 and 56 BCE.
+
+### gc — 4 card(s)
+
+- **gc-823** Min River — Joseph Needham (born 1900)
+  - Following the 4th-century Huayang guozhi , **Needham** dated Li Bing's appointment to 250 BCE and the completion of the works under his son to about 230 BCE, noting that modern authors often place Li Bing half a century earlier.
+- **gc-906** Taklamakan Desert — M. Aurel Stein (birth year not found)
+  - In 1900 and 1901 Aurel **Stein** dug ruined settlements out of the sand beyond Khotan, among them hundreds of documents on wood and leather written as early as the 3rd century CE.
+- **gc-911** Kunlun Mountains — M. Aurel Stein (birth year not found)
+  - When Aurel **Stein** came there in 1900 the poor farmers of Khotan still 'fished' for jade in the riverbeds after the summer floods, just as the old Chinese chronicles described, and treated the search as a lottery.
+- **gc-912** Tian Shan — Gottfried Merzbacher (born 1843)
+  - In 1902 and 1903 Gottfried **Merzbacher** mapped the glaciers around Khan Tengri, and in 2013 the Chinese part was inscribed as the World Heritage Site of Xinjiang Tianshan, the western end following in 2016.
+
+### geo — 2 card(s)
+
+- **geo-918** Mount Washington — Charles H. Hitchcock (birth year not found)
+  - Charles **Hitchcock**'s expedition spent the winter of 1870–71 on the summit, making daily weather observations that were sent down to the valley by telegraph.
+- **geo-916** Half Dome — J. D. Whitney (birth year not found; may have discovered — found)
+  - In 1865 the state's Geological Survey under Josiah **Whitney** called it an inaccessible crest of granite, and **Whitney**'s guidebook added that it never had been, and never would be, trodden by human foot.
+
+### gr — 3 card(s)
+
+- **gr-668** Epaminondas — J. B. Bury (born 1861)
+  - Nepos adds that he would not lie even in jest and kept secrets well, and **Bury** says he was indifferent to money and died poor.
+- **gr-874** Battle of Actium — Joshua J. Mark (birth year not found)
+  - The Battle of Actium was a sea fight on 2 September 31 BCE at the mouth of the Ambracian Gulf in western Greece, between **Mark** Antony and Cleopatra and Octavian, the future Augustus.
+- **gr-876** Cleopatra VII — Joshua J. Mark (birth year not found)
+  - Her alliance with **Mark** Antony brought conflict with Octavian, who defeated the pair at Actium in 31 BCE and so ended her reign.
+
+### gru — 12 card(s)
+
+- **gru-042** Kirov Oblast — Élisée Reclus (born 1830)
+  - At the mouth of the Khlynovitsa they built Khlynov, which became Vyatka and the capital of all their colonies, though **Reclus** dated the town's founding 7 years later, to 1181.
+- **gru-043** Lipetsk Oblast — Élisée Reclus (born 1830)
+  - Lipetsk Oblast lies in the upper Don basin of European Russia, in country **Reclus** counted one of the most fertile of the black lands.
+- **gru-044** Kursk Oblast — Élisée Reclus (born 1830)
+  - **Reclus** called that town a large Great Russian one joined by railway to Kiev, Moscow and Kharkov, whose fair had been the most frequented in the south and still did about 4 million roubles of business.
+- **gru-045** Ryazan Oblast — Élisée Reclus (born 1830)
+  - Ryazan Oblast lies along the winding south-east course of the Oka in central European Russia, and its capital, once a principality's seat, kept its picturesque kremlin into **Reclus**'s day.
+- **gru-046** Tomsk Oblast — Élisée Reclus (born 1830; may have discovered — found)
+  - Between Tomsk and the Irtysh confluence, more than 1,540 kilometres (960 miles) of river, **Reclus** found nothing but the two small towns of Narym, a name meaning swamp in Ostyak, and Surgut.
+- **gru-047** Sakha (Yakutia) — Élisée Reclus (born 1830)
+  - **Reclus** called Yakutsk, after Verkhoyansk, the coldest town in the world, with a mean temperature about that of the summit of Mont Blanc and ground frozen the year round.
+- **gru-517** Kemerovo — Mark Meerovich (born 1956)
+  - **Meerovich** reads that policy as having pushed local conditions into the background or given them up altogether, leaving the three towns with no qualities of their own.
+- **gru-548** Kaluga — Élisée Reclus (born 1830; may have discovered — found)
+  - **Reclus** found the town set apart as a residence for Moslem princes interned in Russia.
+- **gru-551** Chita — Élisée Reclus (born 1830)
+  - Nothing of the sort registers in summer, the warm trace can be followed 7 to 10 kilometres (4 to 6 miles) downstream, and **Reclus** reported that no case of consumption had ever occurred in a town where the mercury stays frozen for weeks together.
+- **gru-543** Lipetsk — Élisée Reclus (born 1830)
+  - **Reclus**, listing the chief towns of that governorate later in the century, gave it 14,213 inhabitants, fourth among them.
+- **gru-914** Khibiny Mountains — A. E. Fersman (birth year not found; may have discovered — found)
+  - The first scientific results on the massif came from an expedition led by the Finnish geologist Wilhelm Ramsay in the 1890s, and **Fersman** later named passes, rivers and a mountain after its members.
+- **gru-925** Manpupuner rock formations — A. Keyserling (birth year not found)
+  - The first scientific visitor, Alexander **Keyserling**, reached them in July 1843 by reindeer sledge with Mansi herders, counted eight pillars with five in a line, and put the tallest at over 100 feet.
+
+### gw — 3 card(s)
+
+- **gw-918** Matterhorn — Arnold Lunn (born 1888)
+  - Whymper's suspicions of the surviving Taugwalders made him unpopular in the Zermatt valley, and Arnold **Lunn** wrote in 1946 that his attack on them still rankled there.
+- **gw-947** Tian Shan — Gottfried Merzbacher (born 1843; may have discovered — found)
+  - His translator Samuel Beal placed that crossing at the Muzart pass, where in 1902 Gottfried **Merzbacher** found guards cutting staircases in the ice so that caravans could pass between the skeletons of pack animals.
+- **gw-308** Victoria Island — Diamond Jenness (born 1886)
+  - Vilhjalmur Stefansson arrived in 1910, Diamond **Jenness** studied the Inuinnait for the Canadian Arctic Expedition, and the Hudson's Bay Company opened posts at Cambridge Bay, Walker Bay and Ulukhaktok from the early 1920s.
+
+### in — 72 card(s)
+
+- **in-044** Vedic Sanskrit — Arthur Anthony Macdonell (born 1854)
+  - **Macdonell** dated the beginning of the Vedic age perhaps as early as 1500 BCE, and the second of its literary strata no later than 500 BCE.
+- **in-045** Vedic chant — Arthur A. Macdonell (birth year not found)
+  - **Macdonell** dated the creation of the Samhita text, the fixed form these methods guarded, to about 600 BCE.
+- **in-135** Brahmi script — Georg Bühler (born 1837)
+  - **Bühler**'s handbook treats its ancient form as the script of about 350 BCE to about 450 CE.
+- **in-185** Iron pillar of Delhi — G. K. Gupta (birth year not found)
+  - Most scholars identify Chandra with the **Gupta** king Chandragupta II, but the inscription gives no lineage, and others have proposed a king Chandravarman or a Naga ruler instead.
+- **in-199** Xuanzang — Thomas Watters (born 1840)
+  - **Watters** gave the year of his birth as 600 and of his death as 664.
+- **in-284** Uttiramerur inscriptions — V. Venkayya (born 1864)
+  - **Venkayya**, who published both records, dated the revised rules to 920–21 CE.
+- **in-290** Chudamani Vihara — K. A. Nilakanta Sastri (born 1892)
+  - Nilakanta **Sastri** dates that embassy to about 1090.
+- **in-241** Elephanta Caves — James Burgess (born 1832)
+  - Though long out of regular worship, it still held a fair at the Shiva festival of Shivaratri when **Burgess** described it in 1871.
+- **in-248** Hoysala architecture — James Fergusson (born 1832; may have coined — named)
+  - **Fergusson** grouped it with the temples of the Chalukyas under the name Chalukyan, but a Mysore archaeologist argued in 1919 that it should be named after the Hoysalas, under whom every such building in Mysore was raised.
+- **in-249** Chennakeshava Temple — James Fergusson (born 1832)
+  - Its fame rests on its carving, and **Fergusson** believed that no surface of equal size in any building in the world had received as much labour as the porch.
+- **in-251** Basava — R. G. Bhandarkar (born 1837)
+  - **Bhandarkar** concluded that earlier teachers had shaped the creed and that Basava used his political power to spread it, giving it a firmly anti-Brahmanical turn.
+- **in-256** Tamilakam — Robert Caldwell (born 1843)
+  - The word Tamil itself appears in Pali as Damila, and the grammarian Robert **Caldwell** argued that Tamil and the Sanskrit Dravida share one origin.
+- **in-320** Transfer of the capital to Daulatabad — Wolseley Haig (born 1865)
+  - **Haig** places the order that emptied Delhi after a Mongol raid of 1328 or early 1329.
+- **in-324** Administration of the Delhi Sultanate — Ishtiaq Husain Qureshi (birth year not found)
+  - **Qureshi** dates it from 1206, when Aibak became the first independent sultan, to the conquest by Babur in 1526.
+- **in-325** Army of the Delhi Sultanate — Ishtiaq Husain Qureshi (birth year not found)
+  - **Qureshi** dates the sultanate from 1206, when Aibak became its first independent sultan, to the conquest by Babur in 1526.
+- **in-328** Amir Khusrau — Khaliq Ahmad Nizami (born 1925)
+  - His works include long historical poems on the events of his own day, a prose history of Alauddin Khalji’s conquests, and a set of five poems written in answer to the Persian poet **Nizami**.
+- **in-348** Mahanavami — Robert Sewell (born 1845)
+  - **Sewell** dated the narrative of Paes to about 1520 and the chronicle of Nuniz to about 1536 or 1537.
+- **in-367** Mahmud Gawan — Haroon Khan Sherwani (birth year not found)
+  - **Sherwani** argued that he was born in 1411, against the 1406 of Ferishta.
+- **in-451** Red Fort — James Fergusson (born 1832; may have coined — called)
+  - The fort is an oblong about 945 m (3,100 feet) long and 500 m (1,650 feet) wide, and its main entrance, the Lahore Gate, leads from the city into a vaulted arcade that **Fergusson** called the noblest entrance of any palace.
+- **in-453** Mughal architecture under Shah Jahan — James Fergusson (born 1832)
+  - **Fergusson** judged the Delhi palace the most magnificent in the East, perhaps in the world, though he thought what Shah Jahan built at Agra soberer and in better taste.
+- **in-455** Deccan famine of 1630–1632 — W. H. Moreland (born 1868)
+  - **Moreland** judged that death and migration broke the economic life of Gujarat in a way that later railways made impossible, and the trade of the province was slow to recover.
+- **in-456** Dara Shikoh — Kalika-Ranjan Qanungo (birth year not found); Jadunath Sarkar (birth year not found; may have discovered — found)
+  - In his tract the Mingling of the Two Oceans, written about 1650 to 1656, he set out to show where Islam and Hinduism meet, and his biographer **Qanungo** called it the first fruit of that comparative study.
+  - Bernier found him courteous, quick at repartee and extremely liberal but too proud of his own judgement, and Jadunath **Sarkar** argued that his studies did not make him a heretic from Islam.
+- **in-458** Aurangzeb — Jadunath Sarkar (birth year not found); Sri Ram Sharma (birth year not found); Zahiruddin Faruki (birth year not found)
+  - His admirer Zahiruddin Faruki praised his piety, plain dress and sense of duty, while Jadunath **Sarkar** judged that his lifelong effort to govern justly and strongly ended in anarchy and disruption.
+  - In 1669 he ordered the destruction of temples, and in 1679 he reimposed the jizya on non-Muslims, a return, Sri Ram **Sharma** argued, to the usual practice of Muslim kings before Akbar.
+  - His admirer Zahiruddin **Faruki** praised his piety, plain dress and sense of duty, while Jadunath Sarkar judged that his lifelong effort to govern justly and strongly ended in anarchy and disruption.
+- **in-459** Aurangzeb's religious policy — Sri Ram Sharma (birth year not found); Zahiruddin Faruki (birth year not found)
+  - Sri Ram **Sharma**, writing in 1940, held that Aurangzeb meant to rule like other kings of his age as a servant of his God, and that his error was to disregard the wishes and interests of the Hindu majority.
+  - Zahiruddin **Faruki** defended him, arguing that the temple orders were limited, that conversions were not forced and that many Hindus still held high rank, and the policy remains much debated.
+- **in-460** Reimposition of the jizya — Sri Ram Sharma (birth year not found; may have discovered — found); Zahiruddin Faruki (birth year not found; may have discovered — found)
+  - Sri Ram **Sharma** noted that, unlike earlier levies, it fell on everyone, Brahmans and officials alike, and even on the people of the Rajput states that owed the emperor allegiance.
+  - A letter of protest attributed to Shivaji was accepted as his by Jadunath Sarkar, but Zahiruddin **Faruki** doubted it because its copies disagree and name four different authors.
+- **in-467** Miri piri — Joseph Davey Cunningham (born 1812)
+  - In that account he answered critics that he wore two swords as emblems of spiritual and temporal authority, and **Cunningham** compared the pair to the Muslim terms piri and miri, the saint's and the ruler's power.
+- **in-468** Execution of Guru Tegh Bahadur — Max Arthur Macauliffe (born 1841); Joseph Davey Cunningham (born 1812)
+  - Sikh tradition, gathered by **Macauliffe**, holds that Kashmiri Pandits facing forced conversion appealed to the Guru at Anandpur for protection, and that he offered himself in their place.
+  - **Cunningham** records that the body was exposed in the streets of Delhi, and Malcolm that men of the sweeper caste were sent to carry it away, a deed the Sikhs rewarded.
+- **in-471** Umara — Jadunath Sarkar (birth year not found)
+  - Jadunath **Sarkar** later traced the empire's decline partly to this peerage, arguing that its great men left no capable heirs and that the flow of recruits from Central Asia and Iran dried up.
+- **in-472** Jagirdari crisis — W. H. Moreland (born 1868); Wolseley Haig (born 1865)
+  - **Moreland** blamed the pressure of the revenue system on producers, and Wolseley Haig noted that great nobles came to keep the assignments that paid their troops as their own.
+  - Moreland blamed the pressure of the revenue system on producers, and Wolseley **Haig** noted that great nobles came to keep the assignments that paid their troops as their own.
+- **in-473** Mughal economy — W. H. Moreland (born 1868)
+  - **Moreland** reckoned that India at Akbar's death in 1605 held somewhere about 100 million people, about a third of the same area's population in 1911.
+- **in-474** Death of Aurangzeb — William Irvine (born 1858)
+  - William **Irvine** judged it authentic because it matched the provinces Aurangzeb had already assigned, and James Fraser printed a translation of it in London in 1742.
+- **in-475** Decline of the Mughal Empire — Jadunath Sarkar (birth year not found); Wolseley Haig (born 1865; may have discovered — found); W. H. Moreland (born 1868)
+  - Jadunath **Sarkar** stressed a nobility thinned by seven battles of succession in 13 years, and the alienation of Rajputs and Shias by Aurangzeb's religious policy.
+  - Wolseley **Haig** found the weakness in an army of nobles' contingents paid from assignments, riddled with jealousy and collusion, which took only one fortress by storm in a quarter of a century of Deccan war.
+  - **Moreland**, working from the trading companies' records, argued that rising revenue demands and frequent transfers of assignments were already wearing down production under Jahangir and Shah Jahan.
+- **in-476** Later Mughals — Jadunath Sarkar (birth year not found); William Irvine (born 1858)
+  - William Irvine's history and Jadunath **Sarkar**'s continuation gave the name to this century of shrinking power, and **Sarkar** counted the emperors' weak characters among the causes of the decline of the nobility.
+  - William **Irvine**'s history and Jadunath Sarkar's continuation gave the name to this century of shrinking power, and Sarkar counted the emperors' weak characters among the causes of the decline of the nobility.
+- **in-479** Battle of Karnal — Jadunath Sarkar (birth year not found)
+  - Rustam Ali put the Persian army at 55,000 horse, and Jadunath **Sarkar** reckoned the Indian fighting force at no more than 75,000 in a camp of perhaps a million people.
+- **in-480** Nader Shah's sack of Delhi — Jadunath Sarkar (birth year not found)
+  - Jadunath **Sarkar** judged 20,000 the most probable figure, and Rustam Ali repeated the even larger story of 100,000 slain in nine hours.
+- **in-488** Nizam of Hyderabad — William Irvine (born 1858)
+  - The historian William **Irvine** dated the Nizam's virtual independence from this victory, for he now granted offices, titles and land assignments at his own will.
+- **in-489** Nawab of Bengal — Jadunath Sarkar (birth year not found)
+  - His grandson Siraj-ud-daulah succeeded in April 1756 and lost his throne little more than a year later, when an English force defeated him at Plassey on 23 June 1757. 6 days later Robert Clive led Mir Jafar to the throne at Murshidabad and saluted him as Nawab of the three provinces, and in Jadunath **Sarkar**'s words the foreign master of the sword had become king-maker.
+- **in-490** Murshid Quli Khan — Jadunath Sarkar (birth year not found)
+  - Jadunath **Sarkar**, while praising his honesty and industry, called him a glorified civil servant rather than a statesman, who cut the province's standing force to 2,000 horse and 4,000 foot and left it weak against later invaders.
+- **in-492** Rohillas — Jadunath Sarkar (birth year not found; may have discovered — found)
+  - Jadunath **Sarkar** judged that as rulers they protected peasants and traders and left their revenue to Hindu ministers, and a British traveller of 1783 found their country populous and opulent.
+- **in-498** Successor states — Jadunath Sarkar (birth year not found)
+  - The first detailed histories of the period, by William Irvine and Jadunath **Sarkar**, told it as decline, and to **Sarkar** the empire after 1707 was ‘a spent bullet’, brought down by ‘a succession of weaklings and imbeciles’.
+- **in-515** Bengal famine of 1770 — W. W. Hunter (birth year not found); Romesh Chunder Dutt (born 1848)
+  - The toll is contested: the Council’s third, which Warren Hastings repeated in 1772, would mean about 10 million dead if, as **Hunter** reckoned from later estimates, 24 to 30 million survived, but both numbers rest on guesses about a population no one had counted.
+  - **Dutt**, an Indian economic historian writing under British rule, took the famine as proof that the Company had collected the land tax with rigour while a third of the people died.
+- **in-519** Pitt’s India Act — Romesh Chunder Dutt (born 1848)
+  - **Dutt** saw in it a sincere desire to relieve the people from the oppression of the first period of British rule, and the double government it created lasted until 1858.
+- **in-520** Charles Cornwallis — Romesh Chunder Dutt (born 1848)
+  - **Dutt**’s judgement made them honest officers and founded the civil service of India.
+- **in-521** Permanent Settlement — Romesh Chunder Dutt (born 1848)
+  - The revenue for 1790–91 was set at about 26.8 million rupees, and the economic historian Romesh Chunder **Dutt** judged it “as severe as it could possibly be made”.
+- **in-522** Ryotwari system — Romesh Chunder Dutt (born 1848)
+  - Munro presented the assessment as permanent, but the economic historian Romesh Chunder **Dutt** complained that the promise was ignored after 1862, and that an early settlement claimed about half of a village’s produce.
+- **in-558** Indian railways — Romesh Chunder Dutt (born 1848)
+  - The economist Romesh Chunder **Dutt** answered that railways were multiplied beyond India's needs under pressure from British manufacturers while irrigation, which paid and averted famine, was neglected, though modern estimates find that they lowered trade costs and raised real incomes.
+- **in-541** Indian Rebellion of 1857 — Surendra Nath Sen (birth year not found); R. C. Majumdar (birth year not found)
+  - **Sen** wrote in 1957 that “what began as a fight for religion ended as a war of independence”, while Majumdar denied that it could be called a national rising at all.
+  - Sen wrote in 1957 that “what began as a fight for religion ended as a war of independence”, while **Majumdar** denied that it could be called a national rising at all.
+- **in-542** Enfield rifle — Surendra Nath Sen (birth year not found); T. Rice Holmes (born 1855); R. C. Majumdar (birth year not found)
+  - **Sen** ended his account of one hard-won British victory with the verdict that if the Enfield caused the Mutiny, the Enfield also helped to overthrow the mutineers.
+  - The Imperial Gazetteer blamed the tallow on culpable ignorance, **Holmes** held that no cow- or swine-greased cartridge was ever meant for the sepoys, and Majumdar called the lascar's taunt true in every detail.
+  - The Imperial Gazetteer blamed the tallow on culpable ignorance, Holmes held that no cow- or swine-greased cartridge was ever meant for the sepoys, and **Majumdar** called the lascar's taunt true in every detail.
+- **in-543** Mangal Pandey — Surendra Nath Sen (birth year not found; may have discovered — found); John William Kaye (born 1814; may have discovered — found); R. C. Majumdar (birth year not found)
+  - Kaye called him a drugged fanatic, but **Sen** thought it unnecessary to ask whether he had taken bhang and found no conspiracy behind the attack.
+  - **Kaye** called him a drugged fanatic, but Sen thought it unnecessary to ask whether he had taken bhang and found no conspiracy behind the attack.
+  - From his surname, common among high-caste Bengal sepoys, British soldiers called the mutineers ‘Pandies’, and **Majumdar** wrote that he deserved the honour of first martyr that posterity gave him.
+- **in-545** Bahadur Shah Zafar — Surendra Nath Sen (birth year not found)
+  - **Sen** judged him a victim of circumstances, who neither incited the mutiny nor had the power to prevent the murders of Europeans in his palace.
+- **in-547** Rani of Jhansi — Surendra Nath Sen (birth year not found; may have discovered — found); T. Rice Holmes (born 1855; may have discovered — found); R. C. Majumdar (birth year not found)
+  - When the garrison mutinied in June 1857, the Europeans who surrendered were massacred on 8 June, a crime **Sen** found pinned on the Rani mostly by hearsay, though Holmes held that she had planned revenge.
+  - When the garrison mutinied in June 1857, the Europeans who surrendered were massacred on 8 June, a crime Sen found pinned on the Rani mostly by hearsay, though **Holmes** held that she had planned revenge.
+  - Rose esteemed her “the best and bravest military leader of the rebels”, yet **Majumdar** thought nothing more erroneous than to link her with a struggle for the independence of Jhansi or of India.
+- **in-548** Tantia Tope — T. Rice Holmes (born 1855)
+  - Some argued that his execution was unjust, since he had not been charged with murder, but **Holmes** replied that as a British subject he had plainly rebelled.
+- **in-549** Blowing from a gun — John William Kaye (born 1814)
+  - **Kaye** praised it as a wonderful display of moral force, and wrote that later captives asked to die like soldiers at the cannon's mouth, not as dogs in the noose.
+- **in-550** Indian War of Independence — Surendra Nath Sen (birth year not found; may have discovered — found); R. C. Majumdar (birth year not found)
+  - In the centenary year of 1957, **Sen** concluded that “what began as a fight for religion ended as a war of independence”, though he found no general sympathy for it outside Oudh and Shahabad.
+  - **Majumdar**, who avoided both ‘Sepoy Mutiny’ and ‘War of Independence’ in his own title, concluded that the outbreak could not be regarded as a national rising, far less a war of independence.
+- **in-569** Indian Famine Codes — Romesh C. Dutt (birth year not found)
+  - Romesh Chunder **Dutt** argued in 1900 that the provinces hit hardest in 1877, 1897 and 1900 were those where the government fixed the land revenue too high, leaving cultivators with no reserves when the rains failed.
+- **in-575** Bengal famine of 1943 — Kali Charan Ghosh (born 1895)
+  - Writing in 1944, the Bengali historian Kali Charan **Ghosh** laid the largest share of blame on the central government, which alone controlled prices, transport and imports and had ordered the denial of boats.
+- **in-576** Great Divergence — Romesh Dutt (birth year not found)
+  - The Raj built a great railway network, from about 430 kilometres (270 miles) of line in 1857 to 45,148 kilometres (28,054 miles) in 1905, though Romesh Chunder **Dutt** complained that lines built beyond India's needs had swollen its public debt.
+- **in-577** Drain of wealth — Romesh Dutt (birth year not found); Theodore Morison (born 1863)
+  - Romesh Chunder **Dutt** traced it to the first years of Company rule, finding that nearly one-third of the net revenue of Bengal was remitted out of the province in the first 6 years after the Company won the diwani .
+  - Theodore **Morison** restated that reply in lectures published in 1911, insisting that India paid no tribute to anyone and that interest sent abroad was the price of the foreign capital its industries needed.
+- **in-579** Deindustrialisation — Romesh Dutt (birth year not found)
+  - Nationalist writers blamed British policy, and Romesh Chunder **Dutt** quoted the historian H.
+- **in-584** Opium Wars — Romesh Chunder Dutt (born 1848; may have discovered — found)
+  - Romesh Chunder **Dutt** wrote in 1904 that no impartial historian had defended Palmerston’s wars to force Indian opium on China, although a Royal Commission had found in 1895 that banning the poppy in British India was not shown to be necessary.
+- **in-586** Deccan Riots — Romesh Chunder Dutt (born 1848)
+  - The Deccan Agriculturists’ Relief Act of 1879 let courts look behind a bond and brought village munsifs , or local judges, and registration of bonds to four districts, though Romesh Chunder **Dutt** complained that it restrained lenders and left the revenue demand alone.
+- **in-601** Age of Consent Act — J. N. Farquhar (born 1861)
+  - **Farquhar** wrote in 1915 that it had proved impossible to enforce with anything like strictness.
+- **in-603** Indo-Saracenic architecture — James Fergusson (born 1832); E. B. Havell (born 1861)
+  - ‘Saracenic’ was the word then used for the style of India's Muslim rulers from about the end of the 12th century, to which James **Fergusson**'s history of Indian architecture gave a whole book.
+  - **Havell**, who in 1913 mocked the official architect who chose a ‘style’ from pattern-books of Renaissance, Gothic and Indo-Saracenic, at so much per square foot.
+- **in-604** New Delhi — E. B. Havell (born 1861)
+  - **Havell** had warned in 1913 that departmental methods were ruinous to Indian handicraft.
+- **in-607** Bengal Renaissance — J. N. Farquhar (born 1861)
+  - **Farquhar** called the first and most influential of India's modern religious movements.
+- **in-653** Poona Pact — R. Coupland (birth year not found)
+  - **Coupland** records that both the Hindu and the depressed-class leaders disliked the compromise but felt compelled to accept it to save Gandhi's life.
+- **in-654** Mahad Satyagraha — Dhananjay Keer (born 1913)
+  - On 19 – 20 March 1927 a conference of the depressed classes met at Mahad under Ambedkar, attended by over 2,500 according to Ambedkar and the Bombay Chronicle , though his biographer Dhananjay **Keer** gave about 10,000.
+- **in-655** Government of India Act 1935 — R. Coupland (birth year not found)
+  - **Coupland** recorded in 1944 that no state had yet acceded, so the federal part of the Act had never come into force.
+- **in-657** Jawaharlal Nehru — R. Coupland (birth year not found)
+  - In 1939, after Subhas Chandra Bose resigned the presidency, Nehru declined to serve on the new Working Committee, his sympathies, **Coupland** noted, lying further left than Gandhi's.
+- **in-660** Day of Deliverance — R. Coupland (birth year not found; may have discovered — found)
+  - **Coupland** found it observed with more enthusiasm in the former Congress provinces than elsewhere, and Ambedkar wrote that it showed the depth of Muslim resentment against the Congress.
+- **in-784** Puja — P. V. Kane (born 1880)
+  - **Kane** argued that it grew out of these older honours.
+- **in-786** Tirtha — P. V. Kane (born 1880)
+  - **Kane** complained that faith in the tirthas was being weakened by the greed and ignorance of the ministrants who served them.
+
+### ko — 7 card(s)
+
+- **ko-132** Tomb of King Tongmyong — Inwook Kim (birth year not found)
+  - North Korean scholars at first doubted it, a survey of 1954 calling it a 19th-century governor's invention, but in 1974 **Kim** Il-sung University excavated it on **Kim** Il-sung's instruction and declared it genuine.
+- **ko-229** Manpasikjeok — Bo-kwang Kim (birth year not found)
+  - The diviner in the story explains that the gift came from two sages, Munmu, who had become a dragon guarding the Three Han, and **Kim** Yusin, who had returned as a god of heaven.
+- **ko-235** iltong samhan — Bo-kwang Kim (birth year not found)
+  - King Sinmun's court replied that Muyeol, with his minister **Kim** Yusin, had united the Three Han into one, a deed great enough to justify the name, and the Tang sent no further order.
+- **ko-285** Gyeon Hwon — Bo-kwang Kim (birth year not found)
+  - At the height of his power in 927 CE he took the Silla capital, forced King Gyeongae to kill himself, put **Kim** Bu on the throne and routed Wang Geon at Gongsan.
+- **ko-287** Battle of Gochang — Bo-kwang Kim (birth year not found)
+  - The fighting lasted until dark in the first month of 930 CE by the lunar calendar and ended with Gyeon Hwon in flight and his minister **Kim** Ak taken prisoner.
+- **ko-289** Gyeongsun — Bo-kwang Kim (birth year not found; may have coined — named)
+  - Gyeongsun , personally named **Kim** Bu, was the 56th and last king of Silla, who reigned from 927 to 935 CE and ended the kingdom by surrendering it to Wang Geon of Goryeo.
+- **ko-296** sasimgwan — Bo-kwang Kim (birth year not found)
+  - The Goryeosa says that Wang Geon turned the kingdom of Silla into the district of Gyeongju and made its former king, **Kim** Bu, its sasim , in charge of the local officials from the deputy headman down.
+
+### rm — 65 card(s)
+
+- **rm-093** Fasti Consulares — Charles Brian Rose (born 1956)
+  - Where it first stood is debated, for Simpson put it on the walls of the Regia, the chief priest's building, while **Rose** argues that it lined Augustus's Parthian arch nearby.
+- **rm-106** aedileship — Frank Frost Abbott (born 1860)
+  - **Abbott** dates the curule aedileship to 366 BCE; four aediles, two plebeian and two curule, were then elected yearly, and only the curule pair had the chair and bordered toga.
+- **rm-122** stipendium — Gary Forsythe (born 1952)
+  - Later reckonings differ: **Forsythe** and the 1890 edition of a standard dictionary give 406 BCE, its 1875 edition 405 BCE, and that edition dates pay for the knights to 403 BCE.
+- **rm-131** cursus honorum — Frank Frost Abbott (born 1860); A. H. J. Greenidge (birth year not found); George Willis Botsford (birth year not found); Jona Lendering (born 1964)
+  - It was never one written ladder: Greenidge quotes Cicero's phrase for magistracies with a fixed order, and **Abbott** says that order rested partly on law and partly on custom.
+  - It was never one written ladder: **Greenidge** quotes Cicero's phrase for magistracies with a fixed order, and Abbott says that order rested partly on law and partly on custom.
+  - **Botsford** adds that the law probably set a 2-year gap between offices, though no ancient writer assigns the gap to it.
+  - Livy gives no ages, and modern books differ on the quaestor's minimum: **Lendering** says 30, Abbott and Smith's dictionary 31, and Botsford, for Sulla's law, 37.
+- **rm-132** praetorship — Frank Frost Abbott (born 1860); A. H. J. Greenidge (birth year not found); Jona Lendering (born 1964)
+  - Greenidge dates this to 366 BCE and **Abbott** to 367, and Livy names the first praetor as Spurius Furius, son of Camillus.
+  - **Greenidge** dates this to 366 BCE and Abbott to 367, and Livy names the first praetor as Spurius Furius, son of Camillus.
+  - The title needs care: **Lendering** notes that praetor was certainly used for the first consuls, and Smith's dictionary reports Cicero's view that it named the consuls as army leaders.
+- **rm-139** Aqua Appia — Rodolfo Lanciani (born 1845)
+  - Its springs have never been satisfactorily identified, but **Lanciani** looked for them near La Rustica, on the Via Collatina, and gave the channel's length as 16,445 metres.
+- **rm-140** aes grave — Harold Mattingly (born 1884); Gary Forsythe (born 1952)
+  - The coins themselves, however, are judged too late in style for that, and **Mattingly** thought casting began a little before or after 300 BCE.
+  - Pliny says silver was first stamped 5 years before the First Punic War, a year that **Forsythe** gives as 269 BCE and Mattingly as 269 or 268 BCE.
+- **rm-170** Roman confederation — P. A. Brunt (born 1917)
+  - **Brunt** traces them to Fabius Pictor, who flourished in the Hannibalic war, and argues that Fabius seems to have counted some 210,000 men twice, so the grand totals are without value.
+- **rm-179** Latin — Carl Darling Buck (born 1866)
+  - Oscan ceased to be used in official documents after the Social War, though **Buck** thinks it lingered locally, its last known writing being graffiti at Pompeii from the 1st century CE.
+- **rm-180** Roman Italy — Gary Forsythe (born 1952)
+  - **Forsythe** judges the conquest complete in 264 BCE, when the consul Appius Claudius Caudex crossed the strait to Sicily and so began the First Punic War.
+- **rm-183** Carthaginian constitution — Stéphane Gsell (born 1864; may have discovered — found)
+  - Aristotle, whose Politics **Gsell** dates to about 335 BCE, thought it good and most like Sparta’s, since the people stayed loyal and neither serious strife nor a tyrant arose.
+- **rm-184** Carthaginian navy — W. W. Tarn (born 1869); Stéphane Gsell (born 1864; may have discovered — found)
+  - **Tarn** argued that Carthage’s greatest efforts at sea were nearer 200 ships, a tradition he thought older than the war, and Gsell finds most ancient fleet figures untrustworthy.
+  - Appian wrote in the second century CE, so his 220 describes the harbour the Romans found, and **Gsell** thinks that layout no older than the 4th century BCE.
+- **rm-197** siege of Lilybaeum — H. H. Scullard (born 1903); W. W. Tarn (born 1869)
+  - Fleet sizes are uncertain: Polybius gives 200 ships, Diodorus 240 warships and 60 light vessels, **Scullard** 120, and Tarn doubted some of Polybius’s fleet totals.
+  - Fleet sizes are uncertain: Polybius gives 200 ships, Diodorus 240 warships and 60 light vessels, Scullard 120, and **Tarn** doubted some of Polybius’s fleet totals.
+- **rm-198** Hamilcar Barca — H. H. Scullard (born 1903); A. Schulten (birth year not found)
+  - Which mountain this was is disputed: Mommsen names Monte Pellegrino, **Scullard** prefers Monte Castellaccio and Frank says it is not known.
+  - He then crushed the mercenaries’ revolt and, by **Schulten**’s dating, landed at Gades in Iberia in 237 BCE, where Livy places his 9 years’ war.
+- **rm-207** Ebro treaty — B. L. Hallward (birth year not found); A. Schulten (birth year not found); Jona Lendering (born 1964)
+  - Modern accounts date it about 226 BCE, Schulten printing 226 and **Hallward** 226 or 225, and **Hallward** assumes the Ebro was chosen to shelter Rome's ally Massilia.
+  - Modern accounts date it about 226 BCE, **Schulten** printing 226 and Hallward 226 or 225, and Hallward assumes the Ebro was chosen to shelter Rome's ally Massilia.
+  - Scholars disagree: one view is that Polybius's silence shows Saguntum cannot have been named, another that Rome's alliance breached no sphere of influence, and **Lendering** calls the question impossible to solve.
+- **rm-208** Saguntum — B. L. Hallward (birth year not found); A. Schulten (birth year not found)
+  - Modern accounts put the siege in 219 BCE, from spring on **Hallward**'s reckoning to autumn on Schulten's, with both consuls busy in Illyria.
+  - **Schulten** calls it an Iberian town of the Arsetani, and Frank says excavations show it was Spanish, though Roman writers derived its name from the Greek island of Zacynthus.
+- **rm-214** Battle of the Trebia — Wilhelm Ihne (born 1821)
+  - Neither ancient historian gives a total for the dead, and the field is uncertain: Mommsen put it on the left bank of the Trebia, which **Ihne** rejects.
+- **rm-216** Quintus Fabius Maximus — Theodore Ayrault Dodge (born 1842)
+  - Hannibal hid about 5,000 infantry and 500 horse round a treeless hill, and Minucius was nearly destroyed until Fabius came up, whereupon, **Dodge** says, he offered to serve under him.
+- **rm-219** double envelopment — B. H. Liddell Hart (born 1895)
+  - Liddell **Hart** praised Scipio's blows at both enemy wings at Ilipa as an envelopment, but another historian says he lacked the cavalry to do more than outflank, so the claim is disputed.
+- **rm-223** Spanish campaigns of the Scipios — B. L. Hallward (birth year not found); Jona Lendering (born 1964)
+  - In 215 BCE they routed Hasdrubal Barca near the Ebro, cutting his army in two, a victory **Hallward** says restored Roman confidence after Cannae.
+  - Hallward says the disaster cost Rome all Spain south of the Ebro, and **Lendering** says a son of Publius with the same name reached Tarraco late in 210 BCE.
+- **rm-224** Scipio Africanus — B. L. Hallward (birth year not found); B. H. Liddell Hart (born 1895)
+  - Scipio Africanus was the Roman general Publius Cornelius Scipio, who fought Carthage in Spain and then in Africa and, **Hallward** says, held command almost continuously from 210 BCE to 201 BCE.
+  - Modern verdicts differ: Liddell **Hart** accepts Polybius's calculating Scipio, while Hallward sees a genuinely religious and mystic man whom Polybius's rationalism failed to understand.
+- **rm-228** Battle of the Metaurus — B. L. Hallward (birth year not found)
+  - The field is uncertain: **Hallward** finds no certain identification possible, and Henderson counted three contending sites, two on the left bank of the Metaurus and one on the right.
+- **rm-231** Battle of Zama — Theodore Ayrault Dodge (born 1842); Wilhelm Ihne (born 1821)
+  - Polybius and Livy give the fullest accounts, while Appian gives other casualty totals and adds duels between the generals that **Dodge** called Homeric.
+  - The site is uncertain too: Polybius places the town of Zama 5 days' journey west of Carthage, but **Ihne** argued that the fighting took place farther west, perhaps at Naraggara.
+- **rm-232** Peace of 201 BCE — B. L. Hallward (birth year not found)
+  - An earlier draft, which **Hallward** dates to autumn 203 BCE, had asked 5,000 talents and all warships but twenty before Carthage broke the truce.
+- **rm-235** Destruction of Carthage — R. T. Ridley (born 1940; may have discovered — found)
+  - The tale of salt sown in the soil is a modern myth that **Ridley** found in no ancient writer, and Gaius Gracchus tried to plant a colony there in 122 BCE.
+- **rm-237** Illyrian Wars — Maurice Holleaux (born 1861)
+  - Appian differs, with Agron alive and Illyrian ships killing Coruncanius and an envoy of Issa, and **Holleaux** doubts anyone can say if Teuta ordered it, though Rome believed so.
+- **rm-238** First Macedonian War — Maurice Holleaux (born 1861)
+  - Polybius survives here only in fragments, so Livy carries much of the story, though **Holleaux** warns that his account mixes Polybius with Roman annalists and has mistakes.
+- **rm-245** Roman-Seleucid War — Maurice Holleaux (born 1861)
+  - Livy, following an ancient annalist, reports a talk with Scipio at Ephesus in which Hannibal put Alexander first, Pyrrhus second and himself third among generals, a story **Holleaux** calls a legend.
+- **rm-246** Battle of Thermopylae, 191 BCE — Maurice Holleaux (born 1861)
+  - Antiochus fled through Elatea and Chalcis to Ephesus, and **Holleaux** notes that Cato's march repeated the historic manoeuvre of Hydarnes, which the king had feared.
+- **rm-247** Battle of Magnesia — Edwyn Robert Bevan (born 1870); Evelyn Shirley Shuckburgh (born 1843)
+  - Livy reports up to 50,000 foot and 3,000 horse killed against about 300 Roman foot and 24 horse, but **Bevan** says the official Roman figures should not be pressed.
+  - **Shuckburgh** dates it to late 190 BCE, while the Cambridge Ancient History prefers a rainy winter morning, probably in January 189 BCE.
+- **rm-248** Treaty of Apamea — Edwyn Robert Bevan (born 1870; may have coined — named)
+  - Rome's Senate and People ratified these preliminaries that winter, **Bevan** says, and ten commissioners were named to draw up the final treaty on the spot.
+- **rm-253** settlement of Macedonia — P. V. M. Benecke (birth year not found)
+  - **Benecke** records that the mines reopened in 158 BCE and that the four divisions were dropped once a pretender's rising had led Rome to make Macedonia a single province.
+- **rm-263** Lusitanian War — A. Schulten (birth year not found)
+  - The Lusitanian War was Rome's struggle with the Lusitanians of western Iberia, dated to 155 to 139 BCE in one recent book and 154 to 138 by **Schulten**.
+- **rm-264** Viriathus — A. Schulten (birth year not found); Ana Cristina Martins (born 1980)
+  - Viriathus was the Lusitanian leader who fought Rome in the 2nd century BCE, and **Schulten** counts his leadership from 146 to 138 BCE.
+  - **Martins** notes that he appears in nationalist stories of identity in Spain and Portugal, especially from the 19th century and, in Portugal, under the Estado Novo regime of 1926 or 1933 to 1974.
+- **rm-265** Numantine War — A. Schulten (birth year not found)
+  - Pompeius made peace for 30 talents of silver, then denied it in 139 BCE when his successor arrived, the third such betrayal in 12 years, **Schulten** says.
+- **rm-268** publicani — Ulrike Malmendier (born 1973); Geoffrey Poitras (birth year not found); Manuela Geranio (birth year not found); Maria Rosa Cimma (birth year not found)
+  - **Malmendier** reports that Dionysius of Halicarnassus dates contracting for temples as early as 493 BCE, and that Livy describes army supply contracts for Spain in 216 BCE.
+  - **Poitras** and Geranio argue the sources cannot support trading in shares, and Cimma's Italian note says Malmendier's book judged the system largely a good bargain for the treasury.
+  - Poitras and **Geranio** argue the sources cannot support trading in shares, and Cimma's Italian note says Malmendier's book judged the system largely a good bargain for the treasury.
+  - Poitras and Geranio argue the sources cannot support trading in shares, and **Cimma**'s Italian note says Malmendier's book judged the system largely a good bargain for the treasury.
+- **rm-278** decline of the Italian smallholder — P. A. Brunt (born 1917)
+  - **Brunt** read the difficulty of raising soldiers, and a cut in the property qualification from 4,000 to 1,500 asses, as signs that peasant farmers had been expropriated.
+- **rm-283** Gracchan land commission — A. H. J. Greenidge (birth year not found)
+  - Appian says the Italian allies chose Scipio Aemilianus, and the consul Tuditanus, given the cases, marched against the Illyrians, leaving the board idle, a stall **Greenidge** dates to 129 BCE.
+- **rm-285** Gaius Gracchus — Hugh Last (born 1894)
+  - He oversaw the colony of Junonia on the site of Carthage, where Plutarch reports wolves pulling up the boundary markers, an omen story that **Last** suspects his enemies spread.
+- **rm-286** lex frumentaria — Hugh Last (born 1894); Geoffrey Rickman (born 1932)
+  - Livy's summary gives the price as six and one-third asses, which **Last** and Rickman take to be the sum for each modius of grain.
+  - Livy's summary gives the price as six and one-third asses, which Last and **Rickman** take to be the sum for each modius of grain.
+- **rm-287** equestrian order — P. A. Brunt (born 1917)
+  - Some members made money from state tax contracts, but **Brunt** thinks most were landowners with no single economic interest set against the Senate.
+- **rm-289** senatus consultum ultimum — Mary Beard (born 1955)
+  - A 2013 study argues instead that it did not legalise bypassing the law but was only a public statement that an emergency existed, though **Beard** calls it in practice a thin legal cover for violence.
+- **rm-291** optimates and populares — Ronald Syme (born 1903; may have coined — called)
+  - **Syme**, crediting Münzer's study of noble families, held that noble rivalry, not parties, drove politics, and made Cato the Younger the centre of one part of the oligarchy that called itself optimates.
+- **rm-309** Sulla — T. Robert S. Broughton (born 1900)
+  - Moderns disagree over when he was praetor, **Broughton** saying 93 BCE and Badian 97, before he went east to restore a king to Cappadocia.
+- **rm-311** Mithridates VI — Théodore Reinach (born 1860)
+  - His birth year is uncertain: **Reinach** put it at Sinope in 132 BCE, reckoning from Appian's figures, a modern study gives 135 BCE, and some ancient writers made him older.
+- **rm-321** fall of the Roman Republic — Ronald Syme (born 1903)
+  - In The Roman Revolution of 1939, Ronald **Syme** described a violent transfer of power and property to a new governing class, which the rule of Augustus then made permanent.
+- **rm-348** political violence in the late Republic — Andrew Lintott (born 1936); Wilfried Nippel (born 1950)
+  - Historians debate the causes: Andrew **Lintott** argues that Romans long accepted force as a sanction when law failed, while Wilfried Nippel doubts that the lack of a police force explains the collapse.
+  - Historians debate the causes: Andrew Lintott argues that Romans long accepted force as a sanction when law failed, while Wilfried **Nippel** doubts that the lack of a police force explains the collapse.
+- **rm-395** Principate — Theodor Mommsen (born 1817); Ronald Syme (born 1903)
+  - Historians usually begin it with the settlement of 28 and 27 BCE, the standard view since the German scholar Theodor **Mommsen**.
+  - In 1939 Ronald **Syme** called it the consolidation of a violent revolution and admitted that it baffles definition, while T.
+- **rm-396** Res Gestae Divi Augusti — Frederick W. Shipley (born 1871)
+  - It ends by saying he wrote it in his 76th year, 14 CE, the year he died; Frederick **Shipley** thought a draft existed by 2 BCE, while Alison Cooley dates it to that final year.
+- **rm-487** Flavian Palace — Samuel Ball Platner (born 1863); Thomas Ashby (born 1874)
+  - Beside the private wing lay a long sunken garden shaped like a racecourse, which **Platner** and Ashby measure at 160 metres (525 ft) by 50 metres (164 ft).
+  - Beside the private wing lay a long sunken garden shaped like a racecourse, which Platner and **Ashby** measure at 160 metres (525 ft) by 50 metres (164 ft).
+- **rm-504** Parthamaspates — George Rawlinson (born 1812)
+  - Which realm that was is uncertain: its Loeb editor and a modern online account place him in Osroene, whose capital was Edessa, while **Rawlinson** preferred Armenia and judged weak the coin evidence offered for Osroene.
+- **rm-534** Monte Testaccio — Rodolfo Lanciani (born 1845)
+  - Dated by consuls, the labels Heinrich Dressel published run from 140 to 251 CE in a 1929 topographical dictionary, but from 140 to 255 in Rodolfo **Lanciani**'s 1897 guide.
+- **rm-568** Dominate — J. B. Bury (born 1861)
+  - **Bury** saw the move from Principate to autocracy as a deep break.
+- **rm-571** capitatio-iugatio — J. B. Bury (born 1861); Angelo Segrè (born 1891)
+  - **Bury**, summing up a Syriac law book, reports seven classes of land in Syria, so that 5 acres of vineyard paid as much as 20 of the best ploughland or 225 of olive land.
+  - Some modern scholars, Jones and **Segrè** among them, preferred to write of capitatio and iugatio as two separate words.
+- **rm-572** Edict on Maximum Prices — Antony Kropff (birth year not found)
+  - In the wage list, as **Kropff** translates it, a farm labourer could be paid at most 25 denarii a day with his keep, a stonemason 50 and a wall painter 75.
+- **rm-656** Classis Misenensis — Chester G. Starr (born 1914)
+  - The year is uncertain: **Starr** assumed it was another result of Augustus's reorganisation of 27 to 15 BCE, and thought most ships of the older squadron at Forum Julii moved to Misenum before 22 BCE.
+- **rm-655** Roman navy — Chester G. Starr (born 1914)
+  - **Starr** notes that the great fleets of the Punic wars were followed by a gap of some 80 years in naval history, until Sulla's makeshift fleet of 84 BCE.
+- **rm-707** praetor — Frank Frost Abbott (born 1860)
+  - **Abbott** dates the first praetor to 366 BCE, and Livy says he was created to give justice in the city, which the consuls often left for war.
+- **rm-708** aedile — Frank Frost Abbott (born 1860)
+  - **Abbott** dates this curule pair to 366 BCE, marked out by the curule chair and the bordered toga, and within a few years plebeians could hold the post too.
+- **rm-816** puticuli — Rodolfo Lanciani (born 1845)
+  - In the 1870s the archaeologist Rodolfo **Lanciani** dug rows of stone-lined pits near the modern Piazza Vittorio Emanuele and identified them with the puticuli .
+- **rm-825** columbarium — Rodolfo Lanciani (born 1845)
+  - **Lanciani** reported a Via Latina inscription recording that in 6 BCE 36 men formed a company to build one, later sharing its 180 niches by lot.
+- **rm-827** Regionary Catalogues — Glenn R. Storey (born 1955)
+  - Historians disagree on what an insula meant here: **Storey** argues for a dwelling unit inside a block, perhaps marked by its own staircase, others for a block owned by one interest.
+- **rm-841** Horologium Augusti — Samuel Ball Platner (born 1863); Thomas Ashby (born 1874)
+  - **Platner** and Ashby date its arrival to 10 BCE, and a recent study puts the inauguration after 10/9 BCE, soon after Augustus became chief priest in 12 BCE.
+  - Platner and **Ashby** date its arrival to 10 BCE, and a recent study puts the inauguration after 10/9 BCE, soon after Augustus became chief priest in 12 BCE.
+- **rm-842** macellum — Samuel Ball Platner (born 1863); Thomas Ashby (born 1874)
+  - Rome's first macellum stood just north of the Forum, and **Platner** and Ashby record that it burned in 210 BCE and was rebuilt.
+  - Rome's first macellum stood just north of the Forum, and Platner and **Ashby** record that it burned in 210 BCE and was rebuilt.
+- **rm-921** Tiber Island — Samuel Ball Platner (born 1863; may have coined — called); Thomas Ashby (born 1874; may have coined — called)
+  - **Platner** and Ashby give it as 269 metres (883 ft) long and at most 67 metres (220 ft) wide, and Romans often called it simply 'the island' or the island of Aesculapius.
+  - Platner and **Ashby** give it as 269 metres (883 ft) long and at most 67 metres (220 ft) wide, and Romans often called it simply 'the island' or the island of Aesculapius.
+
+### ru — 32 card(s)
+
+- **ru-004** Cimmerians — Maja Krzewińska (born 1978)
+  - **Krzewińska** and colleagues write that in the 7th century BCE the Scythians succeeded them, plausibly pushing them into Asia Minor.
+- **ru-006** animal style — Timur Sadykov (born 1976)
+  - **Sadykov** and colleagues put the whole period of its production in the 8th to 2nd centuries BCE.
+- **ru-007** kurgan — Maja Krzewińska (born 1978)
+  - The Scythians, whose royal mounds are the best known, dominated the steppe from the Altai to the Carpathians between 700 and 300 BCE on **Krzewińska** and colleagues’ dating.
+- **ru-009** Olbia — M. Rostovtzeff (born 1870)
+  - **Rostovtzeff** puts the founding of Olbia at about the same time as that village, so in the 7th or 6th century BCE.
+- **ru-010** Bosporan Kingdom — Ellis H. Minns (birth year not found)
+  - **Minns** notes that the series of dated royal coins fails after 341 – 342 CE, the date on the last, poorly struck issues of Rhescuporis.
+- **ru-019** Magyars — J. B. Bury (born 1861)
+  - **Bury** dates their first move west of the Dnieper probably to 860 – 861 CE, and Árpád’s election followed it.
+- **ru-021** Proto-Slavic — Joscha Gretzinger (birth year not found)
+  - **Gretzinger** and colleagues note that the first longer texts in Slavic were written in the late 9th century.
+- **ru-042** Askold and Dir — James Howard-Johnston (born 1942)
+  - James **Howard-Johnston** has suggested that the site began as one of the Khazar forts guarding the river and land routes above the Dnieper rapids, which would fit the tribute the chronicle reports.
+- **ru-080** Andrey Bogolyubsky — Martin Dimnik (birth year not found)
+  - Martin **Dimnik**’s entry in the Encyclopedia of Russian History dates his birth to about 1112.
+- **ru-082** Vsevolod the Big Nest — Martin Dimnik (birth year not found)
+  - Martin **Dimnik**’s entry in the Encyclopedia of Russian History gives his birth year as 1154.
+- **ru-092** Genghis Khan — Klaus Sagaster (birth year not found)
+  - Klaus **Sagaster**’s entry in the Encyclopedia of Religion gives his dates as 1162 to 1227.
+- **ru-094** Batu Khan — Donald Ostrowski (birth year not found)
+  - Donald **Ostrowski**’s entry in the Encyclopedia of Russian History gives his dates as about 1206 to 1255.
+- **ru-112** Daniel of Galicia — Pavlo Hrytsak (birth year not found)
+  - Pavlo **Hrytsak**’s entry in the Encyclopedia of Ukraine has him born in 1201 and dying at Kholm in 1264.
+- **ru-114** Algirdas — Lubomyr Wynar (born 1932)
+  - Lubomyr **Wynar**’s entry in the Encyclopedia of Ukraine dates his birth to about 1296 and his death to May 1377.
+- **ru-161** Ivan III — Mikhail M. Krom (birth year not found)
+  - Mikhail **Krom**’s entry in the Encyclopedia of Russian History gives his dates as 1440 to 1505.
+- **ru-168** Sophia Palaiologina — Isolde Thyrêt (birth year not found)
+  - Isolde **Thyrêt**’s entry in the Encyclopedia of Russian History dates her death to 1503.
+- **ru-184** Vasily III — Mikhail M. Krom (birth year not found)
+  - Mikhail **Krom**’s entry in the Encyclopedia of Russian History gives his dates as 1479 to 1533.
+- **ru-347** Denis Diderot — John Morley (born 1838)
+  - John **Morley** dates his birth at Langres to 1713.
+- **ru-328** moratorium on the death penalty — R. Nisbet Bain (born 1854)
+  - When a draft code of 1754 restored harsh penalties, **Bain** reports that she refused to sign it as 'written not with ink, but with blood', while Kluchevsky has her yielding in tears to the Holy Synod.
+- **ru-374** Alexander Radishchev — Leo Wiener (born 1862)
+  - Leo **Wiener**’s anthology dates his life 1749 to 1802.
+- **ru-375** Nikolay Novikov — Leo Wiener (born 1862)
+  - Leo **Wiener**’s anthology dates his life 1744 to 1818.
+- **ru-378** Paul I — K. Waliszewski (birth year not found)
+  - **Waliszewski** dates his birth 20 September 1754, Old Style.
+- **ru-477** Alexander III — Charles Lowe (born 1848)
+  - Charles **Lowe**’s biography gives his birth at Saint Petersburg as 10 March 1845, 26 February by the Old Style, and dates his coronation at Moscow to May 1883.
+- **ru-595** Green armies — A. Delano DuGarm (birth year not found)
+  - Delano **DuGarm** dates the first rebellions to 1918 and the collapse of the movement to September 1921, after which most of its leaders were hunted down, Antonov dying in a shootout in June 1922.
+- **ru-625** Ramón Mercader — Ernest Mandel (birth year not found)
+  - Ernest **Mandel** records that he was buried in Moscow in 1978 without ever having spoken.
+- **ru-629** Material balance planning — Paul Gregory (born 1952)
+  - Paul **Gregory** dates the laying down of the basic principles of Soviet planning to 1928 to 1932, and Gosplan remained the chief planning body until the Soviet collapse in December 1991.
+- **ru-651** Lavrentiy Beria — Amy Knight (born 1962)
+  - Amy **Knight**'s entry in the Encyclopedia of Russian History records that he was born in 1899 in Merkheuli, a village in Georgia.
+- **ru-941** Ivan Turgenev — Michael A. Denner (birth year not found)
+  - **Denner**'s entry in the Encyclopedia of Russian History gives his life as 1818 to 1883, places his birth on a family estate near Oryol and dates Fathers and Sons to 1862.
+- **ru-949** Leo Tolstoy — Michael A. Denner (birth year not found)
+  - **Denner**'s entry in the Encyclopedia of Russian History gives 1828 as the year of his birth and has him at work on War and Peace from 1863 to 1869.
+- **ru-910** Alexander Herzen — Dmitri Glinski (born 1971)
+  - In the Encyclopedia of Russian History, Dmitri **Glinski** dates his life from 1812, in Moscow, to 1870, in Paris.
+- **ru-927** Old Russian literature — D. S. Mirsky (born 1890)
+  - **Mirsky** placed it between 1040 and 1050.
+- **ru-984** Wassily Kandinsky — Gerald N. Izenberg (born 1939)
+  - **Izenberg** records that he died at Neuilly-sur-Seine near Paris on 13 December 1944.
+
+### us — 4 card(s)
+
+- **us-013** Poverty Point — Tristram R. Kidder (birth year not found)
+  - That largest mound, Mound A, was raised within 90 days, on Ortmann and **Kidder**'s estimate.
+- **us-202** Treaty of Paris (1763) — Dale Miquelon (born 1940)
+  - France got back the sugar islands of Martinique and Guadeloupe and kept fishing rights off Newfoundland, with the small islands of Saint-Pierre and **Miquelon** as a fishing station.
+- **us-651** American frontier — Frederick Jackson Turner (born 1861)
+  - In 1893 a young Wisconsin historian, Frederick Jackson **Turner**, quoted those words to argue that the closing of the frontier marked the end of a great historic movement, noting how the Pacific Railroad had sped the far western frontier.
+- **us-734** melting pot — Horace M. Kallen (birth year not found; may have coined — called)
+  - The sharpest answer came from the philosopher Horace **Kallen**, who in 1915 published an essay in The Nation called 'Democracy Versus the Melting-Pot'.
+
+### wh — 106 card(s)
+
+- **wh-028** Hand axe — Joseph Prestwich (born 1812)
+  - In 1859 the geologist Joseph **Prestwich** and the antiquary John Evans saw a worked flint still lying in the Somme gravel and came away convinced the tools were as old as the extinct animals.
+- **wh-078** Cave of Altamira — Émile Cartailhac (born 1845; may have coined — called)
+  - In 1902 the French scholar Émile **Cartailhac** admitted his error in an article called Mea culpa d’un sceptique , and in 1985 UNESCO listed the cave as World Heritage.
+- **wh-120** animal domestication — Melinda A. Zeder (born 1952; may have coined — set out)
+  - Modern researchers sort the routes into domestication into three pathways, a framework set out by the archaeologist Melinda **Zeder**: commensal, prey and directed.
+- **wh-163** origins of social inequality — David Wengrow (born 1972); David Graeber (born 1961)
+  - The anthropologists David Graeber and David **Wengrow** argue that Ice Age foragers switched between equal and ranked ways of life with the seasons, and that lasting inequality came from politics, not farming.
+  - The anthropologists David **Graeber** and David Wengrow argue that Ice Age foragers switched between equal and ranked ways of life with the seasons, and that lasting inequality came from politics, not farming.
+- **wh-259** Indo-European languages — Iosif Lazaridis (birth year not found)
+  - A genetic study led by Iosif **Lazaridis** instead places the last shared ancestor of Anatolian and the other branches among people of the Caucasus and Lower Volga between 4400 and 4000 BCE.
+- **wh-270** Amarna letters — W. M. Flinders Petrie (born 1853)
+  - They came to light in 1887, and the archaeologist Flinders **Petrie** later pinpointed the block of rooms where they had lain and recovered further fragments there.
+- **wh-290** Israel and Judah — Israel Finkelstein (born 1949)
+  - The excavators of Khirbet Qeiyafa, a fortified town above the Elah Valley, credited it to King David, while Israel **Finkelstein** and Alexander Fantalkin made it a stronghold of Saul's separate kingdom.
+- **wh-376** mahajanapadas — T. W. Rhys Davids (born 1843); Hemchandra Raychaudhuri (birth year not found)
+  - Rhys **Davids** that whoever drew up the list still thought tribally, not geographically.
+  - Other lists differ: the Jain Bhagavati Sutra also names sixteen but shares only six names for certain, and Hemchandra **Raychaudhuri** judged its wider horizon a sign that it was later.
+- **wh-377** Upanishads — Arthur A. Macdonell (birth year not found)
+  - Their dates are estimates from language, style and ideas: in 1900 the Sanskrit scholar Arthur **Macdonell** put the earliest no later than about 600 BCE, since Buddhism presupposes their doctrines.
+- **wh-391** Kushan Empire — Harry Falk (born 1947); Joe Cribb (born 1947)
+  - In 2001 Harry **Falk** read a Sanskrit astronomical text, the Yavanajataka , as placing year one in 127 CE, and Joe Cribb's study of the coins supports him, so most specialists now accept it.
+  - In 2001 Harry Falk read a Sanskrit astronomical text, the Yavanajataka , as placing year one in 127 CE, and Joe **Cribb**'s study of the coins supports him, so most specialists now accept it.
+- **wh-392** Greco-Buddhist art — Ananda K. Coomaraswamy (born 1877)
+  - Ananda **Coomaraswamy** answered that the image was Indian in idea and style, pointing to early Buddhas from Mathura, whose type led on to the Buddhas of later India and Southeast Asia.
+- **wh-422** Land of Punt — Pierre Tallet (born 1966)
+  - Where Punt lay is disputed: Mariette chose the Somali coast, Herzog the Upper Nile, Kitchen eastern Sudan and Eritrea, and Meeks and **Tallet** Arabia, for the Egyptians left no map.
+- **wh-435** Norte Chico civilisation — Jonathan Haas (born 1954); Winifred Creamer (born 1951); Ruth Shady (born 1946)
+  - Shady reads a state governed from a capital city, whereas **Haas** and Creamer describe complex, centralised societies, and in 2005 the rival teams were locked in a nasty public dispute.
+  - Shady reads a state governed from a capital city, whereas Haas and **Creamer** describe complex, centralised societies, and in 2005 the rival teams were locked in a nasty public dispute.
+  - **Shady** reads a state governed from a capital city, whereas Haas and Creamer describe complex, centralised societies, and in 2005 the rival teams were locked in a nasty public dispute.
+- **wh-497** Holy Roman Empire — James Bryce (born 1838)
+  - Voltaire wrote that this body was in no way holy, Roman or an empire, a jibe later quoted by the historian James **Bryce**.
+- **wh-502** feudalism — Susan Reynolds (born 1929)
+  - In 1994 Susan **Reynolds** argued, following Elizabeth Brown, that documents fit the model only if read expecting it, and that before 1200 feudum and vassallus seldom meant what it needs.
+- **wh-549** Vijayanagara Empire — Robert Sewell (born 1845)
+  - Its beginnings come down in rival stories that **Sewell** gathered in 1900; one names the brothers Harihara and Bukka and a hermit, Madhava Vidyaranya, said to have told them where to build.
+- **wh-560** Indianisation — I. W. Mabbett (birth year not found); Michael Vickery (born 1947)
+  - Who carried the ideas is unsettled, for Vickery suggests many Brahmins were locals who studied in India, while **Mabbett** finds a mixed explanation most convincing.
+  - Pierre-Yves Manguin, quoted by the historian Michael **Vickery**, argues that Indianisation followed a long period of steady exchange with India, in which Southeast Asian peoples played a decisive part.
+- **wh-562** Anuradhapura — K. A. Nilakanta Sastri (born 1892)
+  - **Sastri** dates the Chola conquest of the north to 993, from Rajaraja’s inscriptions, and says his armies destroyed Anuradhapura, after which Polonnaruwa became the Chola capital.
+- **wh-565** Malacca Sultanate — W. P. Groeneveldt (birth year not found)
+  - Ma Huan's book, in **Groeneveldt**'s translation, instead has Zheng He bring two silver seals in 1409, so sources disagree on which visit conferred recognition.
+- **wh-566** Ghana Empire — David Conrad (born 1967); Humphrey Fisher (birth year not found); Pekka Masonen (birth year not found)
+  - The date 1076 often given for that conquest rests on a passage of al-Zuhri that **Conrad** and Fisher call dubious, and Masonen and Fisher call the whole story a myth.
+  - The date 1076 often given for that conquest rests on a passage of al-Zuhri that Conrad and **Fisher** call dubious, and Masonen and **Fisher** call the whole story a myth.
+  - The date 1076 often given for that conquest rests on a passage of al-Zuhri that Conrad and Fisher call dubious, and **Masonen** and Fisher call the whole story a myth.
+- **wh-573** Kanem-Bornu — Anne Haour (born 1973)
+  - After a civil war with the Bulala, kinsmen of the royal house, the court left Kanem for Bornu about 1400; tradition names Garumele in Niger as a later capital, which **Haour** has begun to excavate.
+- **wh-574** Hausa Kingdoms — Murray Last (birth year not found); John Hunwick (born 1936); W. K. R. Hallam (birth year not found)
+  - **Last** argued that its first edition dates from the mid-17th century, and Hunwick later reopened who wrote it and when.
+  - Last argued that its first edition dates from the mid-17th century, and **Hunwick** later reopened who wrote it and when.
+  - Tradition derives the ruling houses from Bayajidda, a prince of Baghdad who killed the snake in the well at Daura and married its queen, a legend **Hallam** linked to events of the 10th century.
+- **wh-575** Kingdom of Benin — H. Ling Roth (birth year not found)
+  - Ling **Roth** putting it in 1486, when the king is said to have sent an ambassador to Portugal.
+- **wh-576** Benin Bronzes — Augustus Henry Lane-Fox Pitt-Rivers (born 1827)
+  - In 1900 General **Pitt-Rivers** put such art down to European influence, probably Portuguese, and judged from their features that some of the figures were not African.
+- **wh-579** Great Zimbabwe — David Randall-MacIver (born 1873)
+  - **Randall-MacIver** in 1906 judged the ruins medieval and African from their imports and huts, and Caton-Thompson’s excavations later agreed, though settlers largely rejected such findings.
+- **wh-581** Zagwe dynasty — Marie-Laure Derat (born 1971); Pierluigi Piovanelli (born 1961); Mikael Muehlbauer (birth year not found); Michael Gervers (born 1942)
+  - Piovanelli gives about 1137 to 1270 CE for the line, **Derat** places its start in the 11th century, and Muehlbauer sees the kings emerging in the 12th century.
+  - **Piovanelli** gives about 1137 to 1270 CE for the line, Derat places its start in the 11th century, and Muehlbauer sees the kings emerging in the 12th century.
+  - Piovanelli gives about 1137 to 1270 CE for the line, Derat places its start in the 11th century, and **Muehlbauer** sees the kings emerging in the 12th century.
+  - Yet the Zagwe kings were also revered as saints, five of them with written lives, and **Gervers** thinks Church and State worked to rehabilitate the dynasty in the mid-15th century.
+- **wh-582** Lalibela — Michael Gervers (born 1942; may have coined — called); David W. Phillipson (born 1942)
+  - The place was once called Roha, and **Gervers** thinks it took the name Lalibela, after the king credited with the churches, in the mid-15th century.
+  - One scholar argued that the churches were meant to evoke Jerusalem, Aksum and Edessa, though **Phillipson** thinks the links with Jerusalem were weaker than some writers believed.
+- **wh-591** Göktürks — Vilhelm Thomsen (born 1842)
+  - Expeditions recorded the stones in the early 1890s and Vilhelm **Thomsen** read their script in 1893; one Turkish study calls them Turkish history’s earliest written monuments, though they give only the rulers’ account.
+- **wh-598** Golden Horde — Charles J. Halperin (born 1946)
+  - At Kulikovo in 1380 Moscow's grand prince beat the emir Mamai, but Toqtamysh sacked Moscow in 1382, and **Halperin** finds the phrase Tatar yoke in no Slavic text before the 1660s.
+- **wh-614** Machu Picchu — Richard L. Burger (born 1950)
+  - In 2021 Richard **Burger** and colleagues radiocarbon dated bone and teeth from burials in caves at four cemeteries and concluded that the site was occupied from about 1420 to 1532 CE.
+- **wh-635** Reformation — Philip Schaff (birth year not found)
+  - Its dates are not agreed, but the commonest convention, used by the historian Philip **Schaff**, runs from Luther’s Theses in 1517 to the Peace of Westphalia in 1648.
+- **wh-638** Protestantism — A. F. Pollard (born 1869); Christine Helmer (born 1965)
+  - **Pollard** has the Protest read out on 19 April, saying the decree could not bind those who had not agreed, while Helmer dates its Letter of Protestation to 20 April and the appeal to 25 April.
+  - Pollard has the Protest read out on 19 April, saying the decree could not bind those who had not agreed, while **Helmer** dates its Letter of Protestation to 20 April and the appeal to 25 April.
+- **wh-646** Thirty Years' War — Quentin Outram (birth year not found)
+  - The human cost is contested: Franz suggested losses of about 40% of rural people, though **Outram** says this counts every cause, and dated building timbers fell by 43% in northern central Europe.
+- **wh-648** witch trials — Peter T. Leeson (birth year not found); Jacob W. Russ (birth year not found)
+  - The toll is uncertain: **Leeson** and Russ report a consensus of 100,000 to 110,000 tried, about half executed, while an Oregon course gives about 50,000 executions as the best guess.
+  - The toll is uncertain: Leeson and **Russ** report a consensus of 100,000 to 110,000 tried, about half executed, while an Oregon course gives about 50,000 executions as the best guess.
+- **wh-662** Treaty of Tordesillas — E. J. Payne (birth year not found; may have discovered — found)
+  - Other powers refused the division: **Payne** reports Francis I of France jokingly refusing to recognise it until the will of Adam was produced, and the line later helped found Portugal's claim to Brazil.
+- **wh-667** Francisco Pizarro — Alan L. Kolata (birth year not found)
+  - Atahualpa was to fill a large room with gold and two more with silver, but the Spaniards accused him of plotting and strangled him, on a day **Kolata** gives as 26 July 1533 and Prescott as 29 August.
+- **wh-671** Potosí — Peter Bakewell (birth year not found)
+  - Output boomed once mercury refining arrived, dated to 1571 by **Bakewell** and Acosta, who names Pedro Fernández de Velasco, but to 1570 or 1572 by other studies.
+- **wh-673** encomienda — Edward Gaylord Bourne (born 1860; may have coined — called)
+  - On Hispaniola, **Bourne** dates Columbus's allotment of land to Roldán's rebels to 1497, an encyclopedia to 1499, and a royal order of December 1503 compelled the Indians to work for wages.
+- **wh-674** Spanish Empire — Edward Gaylord Bourne (born 1860)
+  - **Bourne** wrote that Spanish America belonged to the sovereigns of Castile, but later historians call the monarchy composite and debate whether the Indies were colonies.
+- **wh-676** Dutch East India Company — Markus Vink (birth year not found)
+  - In 1621 it conquered the Banda Islands, whose people, Markus **Vink** writes, were deported, driven away, starved or massacred and replaced by planters using slave labour.
+- **wh-687** Ottoman Empire — Albert Howe Lybyer (born 1876); Trevor Getz (birth year not found; may have coined — called)
+  - Albert **Lybyer** described Suleiman's government as a ruling institution of the sultan, his household and his army, nearly all Christian-born men who entered as the sultan's slaves.
+  - Hodgson and McNeill called the Ottoman, Safavid and Mughal states gunpowder empires, but guns also helped build states elsewhere, Trevor **Getz** notes, and were not the only cause.
+- **wh-688** Mehmed II — Donald M. Nicol (born 1923)
+  - **Nicol** writes that in January 1454 the sultan, as successor to the Christian emperor, invested the monk Gennadios as patriarch, and an Armenian Church account dates its patriarchate to 1461. İnalcık reports that he had his infant brother Ahmed strangled on taking the throne and ruled that killing brothers is permitted for the order of the world.
+- **wh-689** janissary — Gilles Veinstein (born 1945); Abdulkasım Gül (birth year not found); Gábor Ágoston (birth year not found)
+  - Its origins are debated: **Veinstein** dates its creation to the second half of the 14th century, between about 1350 and 1400 and probably under Murad I.
+  - Recruitment slackened and costs rose from the late 16th century, and the Bektashi order became the corps' official order, not before 1591 by Veinstein's account and in the early 17th century by **Gül**'s.
+  - Counts are hypothetical: about 2,000 men in 1389, 13,000 under Suleiman and 35,000 by 1597 on Veinstein's figures, against 15,000 to 19,000 salaried standing troops of the Porte before 1571 on **Ágoston**'s.
+- **wh-690** Suleiman the Magnificent — Feridun Emecen (born 1958); Zahit Atçıl (birth year not found); Gábor Ágoston (birth year not found); Mevlüt Dede (birth year not found; may have discovered — found)
+  - Suleiman the Magnificent reigned over the Ottoman Empire from 1520 to 1566, which Feridun **Emecen** counts as the longest reign in its history.
+  - In October 1553 he had his eldest son Mustafa strangled in camp; Busbecq says Turks blamed Rüstem's slanders and Roxolana's spells, while **Atçıl** argues the army's love for the prince tested the sultan's authority.
+  - He took Belgrade in 1521, won the surrender of Rhodes on 20 December 1522 and, at Mohács on 29 August 1526, fought the short battle in which the Hungarian king died. **Ágoston** estimates revenue at almost 11.5 million gold ducats in the reign's first decade and says he routinely mobilised 60,000 to 70,000 troops, against 160,000 to 220,000 for the Habsburg brothers in 1532.
+  - Western writers of his day called him Magnificent, a title **Dede** links to Europe's view of his authority and wealth, while Kanuni, Lawgiver, is first found in an 18th-century history by Cantemir.
+- **wh-699** Mughal Empire — John F. Richards (born 1938)
+  - **Richards** judges its centralised system beyond repair by 1720, but Smith dates the dynasty’s end to 1858, when the last emperor was exiled to Rangoon after the rising of 1857.
+- **wh-700** Babur — Stanley Lane-Poole (born 1854)
+  - He linked about 700 carts with twisted bull-hide, an arrangement **Lane-Poole** says Babur calls Ottoman, and sent flanking parties to wheel round and shoot into the enemy’s rear.
+- **wh-702** Shah Jahan — Jadunath Sarkar (birth year not found); E. B. Havell (born 1861)
+  - Accounts of the captivity also differ: Bernier says the gates were walled up and **Sarkar** finds a harsh keeper, whereas Havell judged that he was not kept a close prisoner.
+  - Accounts of the captivity also differ: Bernier says the gates were walled up and Sarkar finds a harsh keeper, whereas **Havell** judged that he was not kept a close prisoner.
+- **wh-703** Taj Mahal — Jadunath Sarkar (birth year not found)
+  - Dates differ by source: a university text gives 1632 – 1653 for the complex, chronicles quoted by **Sarkar** give January 1643 for completion, and a state tourism department says 1648 for the tomb and 1653 for the rest.
+- **wh-704** Aurangzeb — Jadunath Sarkar (birth year not found); Stanley Lane-Poole (born 1854)
+  - **Sarkar** listed temples destroyed on his orders from 1669, but a university overview says the circumstances need study and cites work showing a larger share of Hindu officers than under Shah Jahan.
+  - **Lane-Poole** called him a stern Puritan who made skull-caps and copied the Koran twice, while another historian says he spent 30 years fostering a more properly Islamic regime.
+- **wh-707** Maratha Empire — Jadunath Sarkar (birth year not found); Govind Sakharam Sardesai (born 1865)
+  - **Sarkar** and Sardesai both date Shivaji's coronation at Raigarh to 6 June 1674, after a Benares priest, Gaga Bhatta, accepted a Rajput pedigree for him and rites made him a Kshatriya.
+  - Sarkar and **Sardesai** both date Shivaji's coronation at Raigarh to 6 June 1674, after a Benares priest, Gaga Bhatta, accepted a Rajput pedigree for him and rites made him a Kshatriya.
+- **wh-710** Crimean Khanate — Mikhail Kizilov (born 1974)
+  - **Kizilov** calls the trade in captives a main source of the khanate's income and cites contested estimates: 150,000 to 200,000 captives in the first half of the 17th century, against about 10,000 a year across 1500 to 1700.
+- **wh-713** Forbidden City — Osvald Sirén (born 1879)
+  - Its Chinese name means ‘Purple Forbidden City’, and Osvald **Sirén** wrote in 1926 that the purple refers to the Pole Star, the centre of the heavens, as the emperor was of the earth.
+- **wh-714** haijin — Hosea Ballou Morse (born 1855)
+  - After the Zheng defeat in 1683, the Kangxi emperor lifted the ban in 1684 and began a customs system, and **Morse** dated a decree opening every port to foreign trade to 1685.
+- **wh-718** Qianlong Emperor — Hartmut Walravens (born 1944)
+  - By 1792 he had listed ten great victories of his reign, a list that **Walravens** notes included only the campaigns he counted as successful.
+- **wh-719** Canton System — Hosea Ballou Morse (born 1855)
+  - Dates are disputed, since **Morse** reports an imperial edict of 1757 restricting trade to Canton, whereas Liu Yong dates its official introduction to 1760.
+- **wh-720** Macartney Embassy — E. Backhouse (birth year not found); J. O. P. Bland (born 1863); Stephen R. Platt (birth year not found); Peter J. Kitson (born 1958; may have coined — called)
+  - On 3 October he received the emperor's letter, whose 1914 translation by **Backhouse** and Bland reads ‘we possess all things’, and a second reply refusing each request came as he left on 7 October.
+  - On 3 October he received the emperor's letter, whose 1914 translation by Backhouse and **Bland** reads ‘we possess all things’, and a second reply refusing each request came as he left on 7 October.
+  - **Platt** describes the kowtow as nine kneeling bows to the ground and says Macartney saw Qianlong as owed only the respect he would give his own king.
+  - How far this departed from the kowtow is uncertain, for **Kitson** calls the question murky and reports a later claim that Staunton called Macartney's act a polite hybrid.
+- **wh-729** Plantation economy — Vincent T. Harlow (born 1898)
+  - **Harlow** inferred very high mortality from Barbados taking over 5,000 enslaved people a year after about 1680, and a 2026 review estimates that one in five of those enslaved in the Caribbean died within 5 years.
+- **wh-730** Sugar plantations in the Caribbean — Vincent T. Harlow (born 1898); Hilary Beckles (born 1955)
+  - **Harlow**, quoting a contemporary report, says Dutch merchants gave credit and supplied enslaved Africans, coppers and stills during England’s civil war, and Barbados became a leading sugar colony in under 10 years.
+  - Harlow inferred very high mortality from Barbados taking over 5,000 enslaved people a year after about 1680, and **Beckles** and colleagues estimate that a third of those brought to Jamaica died within 5 years.
+- **wh-750** Jean-Jacques Rousseau — G. D. H. Cole (born 1889)
+  - By the late 1780s, one historian writes, he had become a major point of reference, and **Cole** wrote that the revolutionaries studied him closely but often seemed to misunderstand him.
+- **wh-753** American Revolution — Alexander Cain (birth year not found)
+  - By Alexander **Cain**'s estimate, Loyalists were about 15 to 20% of the colonists and 80,000 to 100,000 fled, while most Haudenosaunee nations, says the National Park Service, sided with Britain.
+- **wh-760** Reign of Terror — Marisa Linton (born 1959); Carla Hesse (born 1956); Michel Biard (born 1964)
+  - Older books began it on 5 September 1793, when Claude Royer urged the Convention to make terror the order of the day, which Marisa **Linton** says it never decreed.
+  - Carla **Hesse** notes that treason convictions by that tribunal accelerated in the 5 weeks after the military triumph, a rise often called the "Prairial problem".
+  - The coup of 9 Thermidor, 27 July 1794, broke the committee's power, though Michel **Biard** reports a view that terror was neither a period nor a system, but a Thermidorian image.
+- **wh-763** Napoleonic Wars — Edward Foord (born 1825)
+  - In June 1812 the invasion of Russia began, and **Foord** counts nearly 450,000 men gathered by mid-May, while Rey puts the force on the Niemen at close to 440,000.
+- **wh-764** Napoleonic Code — Thierry Lentz (born 1959); Ronald Scalise (birth year not found)
+  - **Lentz** writes that Napoleon supported placing wives and daughters in the position of minors, as Cambacérès, Portalis and most of the Council did, and that the system went unchallenged until the 1890s.
+  - Conquest carried it to Belgium, Luxembourg, Holland, Italy and some German lands, **Scalise** says Chile copied or imitated it, and on Saint Helena Napoleon asked why it could not have been the groundwork for a European code.
+- **wh-773** Revolutions of 1848 — C. Edmund Maurice (born 1843)
+  - Imperial troops retook Vienna at the end of October 1848, on 30 October in the Library of Congress account but on 1 November in **Maurice**'s table of dates.
+- **wh-774** liberalism — L. T. Hobhouse (born 1864)
+  - Classical liberals tie liberty to private property, whereas **Hobhouse** argued in 1911 that the state must secure the conditions in which citizens can win by their own efforts what they need to be effective citizens.
+- **wh-776** Industrial Revolution — Arnold Toynbee (born 1852)
+  - Arnold **Toynbee** tied the machinery to the factory system, where, as an early report put it, work was done by persons who have no property in the goods they manufacture.
+- **wh-778** enclosure — Gilbert Slater (born 1864)
+  - In 1801 a General Enclosure Act gathered the usual clauses without replacing private acts, and **Slater** counted 1,385 acts enclosing commons and waste between 1727 and 1845, covering 715,000 hectares (1,765,711 acres).
+- **wh-780** James Watt — Richard L. Hills (born 1936); Samuel Smiles (born 1812)
+  - The firm took a yearly premium of one-third of the fuel costs saved, and built 451 engines by 1800 on the Science Museum Group's count or 496 on **Hills**'s, most rotative.
+  - His biographer Samuel **Smiles** doubted the old tale of the boy and the kettle; the real idea was to condense steam in a separate cool vessel while the cylinder stayed hot.
+- **wh-782** factory system — Arnold Toynbee (born 1852)
+  - **Toynbee**’s lectures of 1884 instead said that Boulton and Watt’s steam engine for a cotton mill in 1785, with the end of Arkwright’s patent, marked the introduction of the factory system.
+- **wh-783** coal mining — E. A. Wrigley (born 1931); Donald B. Wagner (birth year not found; may have discovered — found); Robert L. Galloway (birth year not found; may have discovered — found)
+  - **Wrigley**, is that earlier societies depended on each year's plant growth, so that coal let energy use rise massively.
+  - It has no single start: the colliery historian Robert Galloway found Romans using some coal in Britain, and Donald **Wagner** describes widespread use of mineral coal in Northern Song China as wood ran short.
+  - It has no single start: the colliery historian Robert **Galloway** found Romans using some coal in Britain, and Donald Wagner describes widespread use of mineral coal in Northern Song China as wood ran short.
+- **wh-784** Bessemer process — Philip W. Bishop (birth year not found); Thomas Turner (born 1861); La Verne W. Spring (birth year not found)
+  - He announced it to the British Association at Cheltenham in a paper on iron without fuel, which **Bishop** dates to 13 August 1856, though Turner gives 11 August.
+  - Before it, steel was a luxury used mainly for cutlery and edge tools, and **Turner** says cast steel never sold in Sheffield for under £50 per ton.
+  - In 1878 Sidney Gilchrist Thomas and Percy Gilchrist lined converters with lime-rich material that drew out phosphorus, and **Spring** credits this basic process with making Germany's industrial growth possible.
+- **wh-786** Stephenson's Rocket — Samuel Smiles (born 1812)
+  - Exhaust steam was turned up the chimney, and **Smiles** reports that narrowing the pipes sharpened the draught, so the fire burned hard enough to raise steam quickly.
+- **wh-787** Bridgewater Canal — Samuel Smiles (born 1812)
+  - Samuel **Smiles** wrote that an unnamed engineer, consulted on the plan, said he had often heard of castles in the air but never seen where one was to be erected.
+- **wh-789** child labour — B. L. Hutchins (birth year not found; may have coined — called)
+  - In Britain the first mill laws grew from the poor law, since parishes bound pauper children to mill owners, and **Hutchins** and Harrison called the 1802 act an extension of it.
+- **wh-790** Factory Acts — B. L. Hutchins (birth year not found)
+  - **Hutchins** and Harrison, in 1903, called it an extension of the Elizabethan poor law for parish apprentices, not a regulation of industry, and judged it utterly ineffective.
+- **wh-795** Socialism — Makoto Itoh (born 1936)
+  - One account, which the economist Makoto **Itoh** draws from Beer, places the word's first appearance in November 1827 in the Co-operative Magazine, under the influence of Robert Owen.
+- **wh-796** Second Industrial Revolution — Joel Mokyr (born 1946); Ernst Homburg (born 1952); Robert J. Gordon (born 1947); Ulrich Wengenroth (born 1949)
+  - Its dates are disputed: Joel **Mokyr** says it is usually dated between 1870 and 1914, while Ernst Homburg gives about 1870 – 1900 and Robert Gordon 1870 – 1900.
+  - Its dates are disputed: Joel Mokyr says it is usually dated between 1870 and 1914, while Ernst **Homburg** gives about 1870 – 1900 and Robert Gordon 1870 – 1900.
+  - Its dates are disputed: Joel Mokyr says it is usually dated between 1870 and 1914, while Ernst Homburg gives about 1870 – 1900 and Robert **Gordon** 1870 – 1900.
+  - Ulrich **Wengenroth** reports that American steel output passed Britain's by the late 1880s and German output by the early 1890s, so the United States and Germany became the leaders.
+- **wh-799** Steamship — Vaclav Smil (born 1943)
+  - Vaclav **Smil** notes that the Quebec-built Royal William made the first eastward crossing in 1833, but only after stopping in Nova Scotia for coal.
+- **wh-801** nation state — Ernest Renan (born 1823; may have coined — called)
+  - In a Sorbonne lecture on 11 March 1882 Ernest **Renan** called a nation a spiritual principle of shared memories and present consent, a plebiscite of every day.
+- **wh-807** Austria-Hungary — R. W. Seton-Watson (birth year not found)
+  - **Seton-Watson**’s 1908 table of the census of 1900 gave the Magyars 45.4% of all Transleithania, though 51.4% of Hungary without Croatia-Slavonia.
+- **wh-815** Reconstruction era — Eric Foner (born 1943)
+  - Eric **Foner** dates it from 1865 to 1877, but the National Park Service’s Reconstruction Era network counts a longer span, from 1861 to 1900.
+- **wh-826** New Imperialism — A. G. Hopkins (born 1938); J. A. Hobson (born 1858)
+  - **Hopkins**, centres on the financial and service interests of southern England, an order they called gentlemanly capitalism.
+  - Its dates are a convention: one historian puts the Scramble for Africa from the late 1870s to the First World War, and the English writer **Hobson**, as Lenin reports, marked 1884 – 1900 as the peak.
+- **wh-816** manifest destiny — Catherine Denial (birth year not found)
+  - Historian Catherine **Denial** notes that the idea had older roots and rested on pushing aside American Indian peoples, with little place for African Americans.
+- **wh-848** cash crop — Gareth Austin (born 1956); Clive Day (born 1871)
+  - **Austin** finds that cocoa and groundnuts spread largely at the initiative of African producers and traders, and southern Ghana and Nigeria had cash-crop booms without direct taxation.
+  - Clive **Day**, writing in 1904, said cultivators had to plant earlier-ripening rice so fields came free sooner for cane, and put deaths in the famine of 1849–50 at over a third of a million.
+- **wh-831** Anglo-Zulu War — John Laband (born 1947); Jeff Guy (born 1940)
+  - John **Laband** adds that Cetshwayo lacked the resources for an offensive war, so he chose a defensive strategy.
+  - Jeff **Guy** says Frere ignored the Colonial Secretary’s warning, and on 31 March 1879 the Commons rejected by 306 votes to 246 a motion regretting that the ultimatum was sent without authority.
+- **wh-832** Second Boer War — Elizabeth van Heyningen (birth year not found)
+  - The National Army Museum says 28,000 Boers died in the camps, mainly women and children, though Elizabeth van **Heyningen** calls the official figure inaccurate, and 14,154 Black deaths are known, possibly 20,000.
+- **wh-852** settler colonialism — Eve Tuck (birth year not found); Mahfoud Bennoune (born 1936)
+  - **Tuck** and Yang argue that decolonisation in such states means the repatriation of Indigenous land and life, not a metaphor for other aims.
+  - France took Algiers on 5 July 1830, organised the occupied lands as departments of France in 1848, and by 1954 settlers privately owned about 3 million hectares (7.5 million acres), by Mahfoud **Bennoune**’s count.
+- **wh-842** Taiping Rebellion — Hosea Ballou Morse (born 1855)
+  - **Morse** reports that Hong came to claim a place in the Trinity as Jesus’s younger brother, and Meadows relayed his tale of an elder brother who helped him slay evil spirits.
+- **wh-856** European emigration — Timothy J. Hatton (born 1949; may have coined — called); Jeffrey G. Williamson (born 1935; may have coined — called); Robert F. Foerster (birth year not found)
+  - European emigration was the movement of millions out of Europe from the 1840s, called the Age of Mass Migration after a 1998 book title by **Hatton** and Williamson.
+  - European emigration was the movement of millions out of Europe from the 1840s, called the Age of Mass Migration after a 1998 book title by Hatton and **Williamson**.
+  - Many returned: **Foerster** judged in 1919 that two-thirds of Italian emigration, moves within Europe included, was temporary, and shipping records of 1899 – 1910 showed 37 eastbound steerage passengers per 100 westbound.
+- **wh-859** War of the Pacific — Clements R. Markham (born 1830)
+  - Chile objected, though Clements **Markham**, writing in 1882, called the duty very moderate, and when the company refused to pay, Chilean troops landed at Antofagasta on 14 February 1879.
+- **wh-887** Armenian genocide — Raymond Kévorkian (birth year not found)
+  - On 24 April 1915 police began arresting Armenian leaders in Constantinople, 240 by the museum’s count and several hundred by the historian Raymond **Kévorkian**’s, and Armenians mark it as the genocide’s start.
+- **wh-863** Qajar Iran — P. M. Sykes (birth year not found)
+  - Turkmenchay also gave Russia Erivan and Nakhchivan and an indemnity that **Sykes** put at more than £3,000,000.
+- **wh-867** gold standard — John Maynard Keynes (born 1883)
+  - Germany led the way with laws of 1871–73, though **Keynes** wrote in 1913 that such countries copied the form of the British system, not its substance.
+- **wh-870** great power — Jeffrey G. Williamson (born 1935)
+  - Two economic historians, O'Rourke and **Williamson**, hold that the world economy of 1913 was extremely well integrated, with Liverpool's wheat premium over Chicago falling from 57.6% in 1870 to 15.6% in 1912.
+- **wh-893** Treaty of Versailles — Gerald D. Feldman (born 1937)
+  - Historians still debate whether it was too harsh or too lenient, and Gerald **Feldman** wrote that most would call it too hard to enforce yet too easy to stop a second German bid for power.
+- **wh-899** Russian Civil War — Nicolas Werth (birth year not found)
+  - Accounts date it differently: one country study has the Reds clearly victorious by the end of 1920, **Werth**’s survey covers 1918 to 1921, and the last foreign troops left Siberia in 1922.
+- **wh-955** Korean War — Donggil Kim (birth year not found)
+  - Pyongyang radio claimed the south attacked first, which the ambassador called absurd, but Soviet records show that **Kim** Il Sung pressed Stalin and won his approval in April, though one historian held the question open.
+- **wh-947** Iron Curtain — Lewis Siegelbaum (birth year not found); Volker Berghahn (birth year not found); Uta Poiger (birth year not found)
+  - By September 1947, **Siegelbaum** notes, Communists governed Yugoslavia, Hungary, Romania, Poland and Bulgaria; Berlin was divided by barbed wire on 13 August 1961, and Hungary took down its own wire on 11 September 1989.
+  - **Berghahn** and Poiger write that the West saw Stalin’s Russia as expansionist while Stalin saw the United States as a capitalist-imperialist power.
+  - Berghahn and **Poiger** write that the West saw Stalin’s Russia as expansionist while Stalin saw the United States as a capitalist-imperialist power.
+- **wh-948** Truman Doctrine — Lewis Siegelbaum (birth year not found)
+  - Zhdanov told the Cominform that Turkey and Greece backed an American-led “imperialist camp”, while **Siegelbaum** notes scholars disagree over who started the Cold War.
+- **wh-949** Marshall Plan — Michael J. Hogan (born 1943); J. Bradford De Long (born 1960); Barry Eichengreen (born 1952)
+  - **Hogan** about $12 billion spent by mid-1951.
+  - Others differ: the Harvard Gazette says nearly $13 billion, De **Long** and Eichengreen $13.2 billion for 1948 to 1951, and Michael J.
+  - Others differ: the Harvard Gazette says nearly $13 billion, De Long and **Eichengreen** $13.2 billion for 1948 to 1951, and Michael J.
+- **wh-973** Mahatma Gandhi — E. S. Reddy (birth year not found)
+  - **Reddy** says he shared the prejudices around him in Natal and later shed them, while Ghanaian campaigners cited them against his statue.
+- **wh-987** Dissolution of the Soviet Union — Lewis Siegelbaum (birth year not found); Serhy Yekelchyk (born 1966)
+  - By the account of the historian Lewis **Siegelbaum**, 76.4% of voters in the all-Union referendum of 17 March 1991 backed a renewed federation, though six republics stayed out.
+  - Serhy **Yekelchyk** reports that 90.3% of Ukrainian voters approved independence on 1 December, against 70.2% there for the renewed federation in March.
+- **wh-988** German reunification — Mark Kramer (birth year not found); Mary Elise Sarotte (born 1968)
+  - The National Security Archive says Gorbachev was "led to believe" it would not, Mark **Kramer** says enlargement beyond Germany was never discussed, and Mary Sarotte finds there was no formal deal.
+  - The National Security Archive says Gorbachev was "led to believe" it would not, Mark Kramer says enlargement beyond Germany was never discussed, and Mary **Sarotte** finds there was no formal deal.
+- **wh-997** Arab Spring — Marc Lynch (born 1969)
+  - The phrase was used for the Beirut protests of 2005, and a post in Foreign Policy on 6 January 2011 by Marc **Lynch**, a political scientist, asked whether the unrest was its equivalent.
+- **wh-998** Climate change — Spencer Weart (birth year not found)
+  - In the Kyoto Protocol of 1997 the industrialised countries it listed agreed to cut emissions at least 5% below 1990 levels in 2008 to 2012, which the historian Spencer **Weart** judged wholly insufficient.
+- **wh-968** Cultural Revolution — Andrew G. Walder (born 1953)
+  - **Walder** and Su, using 1,520 county annals, estimated 750,000 to 1.5 million killed in rural China, nearly all in 1968 to 1971; **Walder**, using 2,213 annals, later put national deaths at 1.1 to 1.6 million.
+
+### ww2 — 2 card(s)
+
+- **ww2-378** Western betrayal — Felix Wittmer (born 1902)
+  - Books such as Felix **Wittmer**'s The Yalta Betrayal of 1953 argued that the pact itself betrayed American principles, and President Eisenhower told Congress that year that he would seek a resolution rejecting any such secret commitment.
+- **ww2-409** 1938 Yellow River flood — Micah Muscolino (birth year not found)
+  - How many died is still argued over, and the fullest count, a Nationalist survey of 1948 on which Micah **Muscolino** draws, gives 893,303 deaths and 3,911,354 people displaced in the three provinces.
+
