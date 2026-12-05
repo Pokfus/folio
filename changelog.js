@@ -51,6 +51,7 @@ window.CHANGELOG = [
       "Fourteen <b>Timeline</b> game clues no longer give away their own answer or carry a number.",
       "Three map cards' backgrounds no longer repeat the population printed just above them.",
       "The glossary terms you have opened are no longer forgotten once you pass 9,000 of them.",
+      "One China card's war map is now drawn in the year of its battle rather than the traditional date.",
     ],
   },
   {
