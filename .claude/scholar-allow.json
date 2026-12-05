@@ -1722,7 +1722,8 @@
   "Koch": "ORIGINATOR: demonstrated/coined answer term"
  },
  "wh-826": {
-  "Ferry": "ACTOR: participant or contemporary witness"
+  "Ferry": "ACTOR: participant or contemporary witness",
+  "Hobson": "ACTOR: writer of the period itself; his Imperialism of 1902 is a contemporary text, cited through Lenin"
  },
  "wh-830": {
   "Stead": "ACTOR: participant or contemporary witness"
@@ -2126,5 +2127,29 @@
  },
  "in-328": {
   "Nizami": "NOMATCH: the sentence names the 12th-century Persian poet Nizami Ganjavi, not K. A. Nizami"
+ },
+ "wh-028": {
+  "Prestwich": "ACTOR: named as the geologist who saw a worked flint in situ in the Somme gravel in 1859 (a witness), not for an argument"
+ },
+ "wh-270": {
+  "Petrie": "ACTOR: named as the excavator who located the room where the tablets lay and recovered further Amarna letters (finding the very thing)"
+ },
+ "wh-801": {
+  "Renan": "ACTOR: period writer; his 1882 Sorbonne lecture is a primary text of the nationalist age, quoted as such beside Mill"
+ },
+ "wh-807": {
+  "Seton-Watson": "ACTOR: contemporary observer of Austria-Hungary, tabulating the 1900 census in 1908 while the monarchy stood"
+ },
+ "wh-859": {
+  "Markham": "ACTOR: contemporary writer on the war, reporting in 1882 while it was still being fought"
+ },
+ "wh-867": {
+  "Keynes": "ACTOR: writer of the period itself, describing the working gold standard in 1913"
+ },
+ "wh-955": {
+  "Kim": "NOMATCH: the sentence names Kim Il Sung, not the cited historian Donggil Kim"
+ },
+ "wh-997": {
+  "Lynch": "ORIGINATOR: his Foreign Policy post of 6 January 2011 is credited with coining the answer term Arab Spring for these protests"
  }
 }
