@@ -5388,7 +5388,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     shown as progress towards completion, so a prune makes a count go backwards; `test-discovery.js`
     asserts the clearance (universe × 1.2) against the real data files, and **if it fires, raise the cap, don't
     trim data.** Oct 2026: the glossary (6,058 terms) outgrew the old 6,000 and CI's fast job went red at
-    test-discovery; the cap is now 9,000. Worst case for the synced blob, measured with the real slugs and a
+    test-discovery; the cap became 9,000. Dec 2026: 14,376 terms outgrew that too, and the cap is now 18,000 (fully seen, glossSeen ~446 KB). Worst case for the synced blob, measured with the real slugs and a
     13-digit timestamp (~31 bytes a glossary entry, ~28 a place): a reader who has opened every term and
     place carries 187 KB (glossSeen) + 34 KB (placesSeen) = 221 KB, the growth the raise allows over the old
     cap being 58 terms (1.8 KB); the 9,000 backstop itself would be ≤ 529 KB if both registers ever filled it.
