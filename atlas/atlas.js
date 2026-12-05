@@ -1655,8 +1655,12 @@
     /* ONE GREY (2026-12-05, the owner: "when states are greyed out, they all have the same shade of grey"): the grey was each slot's own luminance, so the five slots gave five
        greys; it is now the MEAN luminance of the theme's five slots, the same for every state, blended a quarter toward the land as before (`c` is ignored) */
     const greyOf = () => { const S = (histDark ? SLOT_NIGHT : SLOT_DAY).map((h) => root.AtlasGL.hex2rgb(h)); let l = 0; for (const c of S) l += 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; l /= S.length; return mix([l, l, l], palette.land, 0.25); };
-    const dimmedBySel = (i) => time.selected >= 0 && ownEnt(i) !== time.selected;
-    const slotColour = (i) => { if (!pageFill()) return null; const c = slotRGB(i); return c ? (dimmedBySel(i) || (EMBED && time.spot.grey) ? greyOf(c) : c) : null; };
+    /* MONOCHROME (2026-12-05, the owner: "change all the colored country maps to the monochrome grey country maps (except when a state is highlighted)"): every state
+       and country is the one grey, on the page and in every window and game; only the SELECTED state on the page shows its slot colour (the slots are still assigned, so a
+       selection never paints two neighbours alike and its Poster keeps its deep colour). A window's own highlight is its tint (TINT_SEL, the war and members tints), not a slot. */
+    const litBySel = (i) => !EMBED && time.selected >= 0 && ownEnt(i) === time.selected;
+    const dimmedBySel = () => false;   // monochrome: ONE grey at the slot alpha everywhere — the page's past states, today's countries (setFaceBase) and every window alike (SLOT_DIM_ALPHA is no longer used)
+    const slotColour = (i) => { if (!pageFill()) return null; const c = slotRGB(i); return c ? (litBySel(i) ? c : greyOf(c)) : null; };
     let debugFill = null;   // the suites only (test-atlas-review.js): a visible fill in place of the neutral, so a fold or a crack in a mesh can still be read off the pixels
     const entColour = (i) => time.gameMask ? (gameColourOf(i) || [0, 0, 0]) : gameColourOf(i) || warColourOf(i) || debugFill || slotColour(i) || (!EMBED && time.selected === i ? SEL_GOLD.rgb : palette.land);   // a war window: the states that did not fight are plain land, so a green or a red on the map is a side
     /* A STATE HAS NO FILL (2026-10-18 c; the owner's phone: "states, instead of having a grey hue, should have no hue at all"). Until now a state was the land colour at
@@ -1727,7 +1731,7 @@
       for (let f = 0; f < faceEntity.length; f++) {
         const k = slots.get(modernCountry[f]); if (k == null) continue;
         if (pers) { const e = ents[faceEntity[f]]; if (!(e && (ST.flags.get(e.id) === 2 || (e.parent && ST.flags.get(e.parent) === 2)))) continue; }
-        const lit = !allGrey && (selE < 0 || faceEntity[f] === selE || modernCountry[f] === selE);
+        const lit = !allGrey && selE >= 0 && (faceEntity[f] === selE || modernCountry[f] === selE);   // monochrome (2026-12-05): only the selected country keeps its slot
         base.set(f, lit ? rgbs[k] : greyOf(rgbs[k]));
       }
       R.setFaceBase(base, histDark ? SLOT_ALPHA_DARK : SLOT_ALPHA); invalidate();
@@ -3695,7 +3699,7 @@
       // one CSS row of the GL canvas as [r,g,b,a,…] per CSS pixel (one render, one readback — a scan by pixelAt would render once per pixel)
       pixelRow: (y) => { const g = R.gl; if (!g) return null; R.render(view); const d = Math.min(2, (window.devicePixelRatio || 1) * resScale); const w = g.drawingBufferWidth; const row = new Uint8Array(w * 4); g.readPixels(0, g.drawingBufferHeight - 1 - Math.round(y * d), w, 1, g.RGBA, g.UNSIGNED_BYTE, row); const n = Math.floor(w / d); const out = new Array(n * 4); for (let i = 0; i < n; i++) { const j = Math.round(i * d) * 4; out[i * 4] = row[j]; out[i * 4 + 1] = row[j + 1]; out[i * 4 + 2] = row[j + 2]; out[i * 4 + 3] = row[j + 3]; } return out; },
       pixelAt: (x, y) => { const g = R.gl; if (!g) return null; R.render(view); const d = Math.min(2, (window.devicePixelRatio || 1) * resScale); const px = new Uint8Array(4); g.readPixels(Math.round(x * d), g.drawingBufferHeight - 1 - Math.round(y * d), 1, 1, g.RGBA, g.UNSIGNED_BYTE, px); return [px[0], px[1], px[2], px[3]]; },
-      parseYear, fmtYear, railX, railYearAt, histColour: (id) => { const i = entityIndexOfId(id); return i < 0 ? null : entColour(i); }, spotlight: (on) => { spotOff = !on; if (time.hist) restyleHist(); refreshModernBase(); invalidate(); }, histSlot: (id) => { const i = entityIndexOfId(id); return i < 0 ? -1 : slotOf(i); },
+      parseYear, fmtYear, railX, railYearAt, histColour: (id) => { const i = entityIndexOfId(id); return i < 0 ? null : entColour(i); }, spotlight: (on) => { spotOff = !on; if (time.hist) restyleHist(); refreshModernBase(); invalidate(); }, histSlot: (id) => { const i = entityIndexOfId(id); return i < 0 ? -1 : slotOf(i); }, histFill: (id) => { const i = entityIndexOfId(id); const c = i < 0 ? null : slotColour(i); return c ? "#" + c.map((v) => Math.round(v * 255).toString(16).padStart(2, "0")).join("") : null; },   // monochrome (2026-12-05): the colour a state is filled with — the one grey, or its slot's when it is the selection
       /* Phase 2b, for the suites: the colouring over every epoch, the label contrast per theme, the largest face on screen */
       /* 2026-10-18: the fills. `fillAudit` — every alive entity's fill in the year against the one neutral (the land colour); `contrastAudit` — the label ink against the
          neutral fill and against the darker land no state covers, in the theme the page is in (test-atlas-time.js runs it over every theme) */
@@ -3708,7 +3712,7 @@
         for (const a of time.alive) { if (seen.has(a.ent)) continue; seen.add(a.ent); if (warColourOf(a.ent) || time.selected >= 0) continue; const want = slotColour(a.ent) || land, c = entColour(a.ent); if (c.every((v, k) => Math.abs(v - want[k]) < 1 / 255)) same++; else differing.push(time.ents[a.ent].id); if (isBare(a.ent)) bare++; const k = slotOf(a.ent); if (k >= 0) slots[k]++; }
         const owner = new Map(), clashes = new Set();
         if (time.faceArcOff) for (const a of time.alive) { const ei = ownEnt(a.ent); if (slotOf(ei) < 0) continue; for (let k = time.faceArcOff[a.face]; k < time.faceArcOff[a.face + 1]; k++) { const arc = time.faceArcs[k], o = owner.get(arc); if (o == null) owner.set(arc, ei); else if (o !== ei && slotOf(o) === slotOf(ei)) clashes.add([time.ents[o].id, time.ents[ei].id].sort().join("|")); } }
-        return { entities: seen.size, neutral: land.slice(), same, bare, differing, slots, clashes: [...clashes], slotColours: (histDark ? SLOT_NIGHT : SLOT_DAY).slice(), slotAlpha: histDark ? SLOT_ALPHA_DARK : SLOT_ALPHA, presInk: presInk.slice() };   // `bare` (2026-10-18 c): the states drawn with NO fill — every one of them but a war side's, the selection and a game's tint
+        return { entities: seen.size, neutral: land.slice(), same, bare, differing, slots, clashes: [...clashes], slotColours: (histDark ? SLOT_NIGHT : SLOT_DAY).slice(), grey: "#" + greyOf().map((v) => Math.round(v * 255).toString(16).padStart(2, "0")).join(""), slotAlpha: histDark ? SLOT_ALPHA_DARK : SLOT_ALPHA, presInk: presInk.slice() };   // `bare` (2026-10-18 c): the states drawn with NO fill — every one of them but a war side's, the selection and a game's tint
       },
       contrastAudit: () => {
         const pal = readPalette(); const landC = pal.land, dim = landC.map((v) => v * HIST_DIM);

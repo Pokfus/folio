@@ -21,6 +21,19 @@ measured numbers, `trial-fine.js` the builder, `fine-relief-trial.patch` the ren
 - `check-relief-fine.js` budget: start at 300 MB; set it to the measured build × 1.15.
 - GPU: a 1200² R8 texture with mipmaps is about 1.9 MB; cache 16 → about 31 MB at most.
 
+## The file limit (owner, 2026-12-05: "consider what we can do about the file limit")
+
+- **Packs with byte ranges (recommended).** `https://folio.study` answers `Range: bytes=0-99` with `206 Partial Content` (checked
+  2026-12-05 on `relief-detail/0-0.jpg`), so many tiles can live in one file: e.g. one pack per 15° block (≈100 land packs instead
+  of ≈5,000 tiles), `fine.json` giving each tile's `[pack, offset, length]`, the loader doing `fetch(pack, { headers: { Range } })` and
+  `createImageBitmap` on the slice. Keep each pack well under 25 MiB. The same treatment can later take `relief-detail/` (5,017 files)
+  and `audio/cards/` (2,086) down to a few hundred. Check that the service worker (`sw.js`) passes a Range request through untouched.
+- **Ship only the site.** `.claude/` (1,281 files) and `docs/` (679) are deployed today for nothing, because Pages publishes the repo
+  root. A Pages build command that copies the site into an output folder would drop them; it is a deploy-time copy, not a build step of
+  the site, but it is the owner's call under the "no build step" rule.
+- **Elsewhere**: R2 behind the same domain (no file limit; a CSP and hosting change), or Workers static assets on a paid plan (said to
+  allow more files: verify the current limit first).
+
 ## Steps
 
 1. **Source pin.** Add a fileset `copernicus-dem-glo90` to `.claude/atlas-build/sources.json`, in the style of `etopo-2022-15s`
