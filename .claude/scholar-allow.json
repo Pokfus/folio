@@ -193,7 +193,8 @@
   "Deqing": "PRE1800: born before 1800"
  },
  "cnh-937": {
-  "Stein": "ACTOR: participant/official/writer of the time"
+  "Stein": "ACTOR: participant/official/writer of the time",
+  "Pelliot": "ACTOR: Paul Pelliot named for coming to Dunhuang and taking manuscripts from Wang Yuanlu; his cave count in sentence 1 is rephrased"
  },
  "cnh-950": {
   "Qichang": "PRE1800: born before 1800",
@@ -2151,5 +2152,20 @@
  },
  "wh-997": {
   "Lynch": "ORIGINATOR: his Foreign Policy post of 6 January 2011 is credited with coining the answer term Arab Spring for these protests"
+ },
+ "rm-816": {
+  "Lanciani": "ACTOR: named as the archaeologist who dug the very pits identified with the puticuli in the 1870s"
+ },
+ "cnh-471": {
+  "Stein": "ACTOR: Aurel Stein named as the explorer who dug Khara-Khoto in 1914; his scholarly judgement in the last sentence is rephrased"
+ },
+ "cnh-504": {
+  "Chen": "NOMATCH: the sentence names Chen Youliang, the Hongwu Emperor's 14th-century rival, not the cited author"
+ },
+ "cnh-520": {
+  "Wang": "NOMATCH: the sentence names Wang Zhi, the 16th-century merchant-pirate, not the cited author"
+ },
+ "cnh-751": {
+  "Wang": "NOMATCH: the sentence names Wang Ruqi, the legal specialist who drafted the 1950 law, not the cited author"
  }
 }
