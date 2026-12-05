@@ -193,7 +193,8 @@
   "Deqing": "PRE1800: born before 1800"
  },
  "cnh-937": {
-  "Stein": "ACTOR: participant/official/writer of the time"
+  "Stein": "ACTOR: participant/official/writer of the time",
+  "Pelliot": "ACTOR: Paul Pelliot named for coming to Dunhuang and taking manuscripts from Wang Yuanlu; his cave count in sentence 1 is rephrased"
  },
  "cnh-950": {
   "Qichang": "PRE1800: born before 1800",
@@ -322,7 +323,8 @@
   "Bird": "ACTOR: traveller, writer or participant"
  },
  "gc-906": {
-  "Hedin": "ACTOR: traveller, writer or participant"
+  "Hedin": "ACTOR: traveller, writer or participant",
+  "Stein": "ACTOR: explorer and excavator named for digging out the Khotan sites"
  },
  "gc-908": {
   "Qianyi": "PRE1800: born 1800 or earlier",
@@ -437,7 +439,8 @@
   "Brewer": "ACTOR: participant/official/writer of the time"
  },
  "geo-916": {
-  "Hittell": "ACTOR: traveller, writer or participant"
+  "Hittell": "ACTOR: traveller, writer or participant",
+  "Whitney": "ACTOR: head of the California Geological Survey whose 1865 verdict on the dome is itself the historical event"
  },
  "geo-917": {
   "Bates": "ACTOR: traveller, writer or participant",
@@ -556,7 +559,8 @@
   "Boas": "ACTOR: participant or witness, not scholar"
  },
  "gw-308": {
-  "Simpson": "ACTOR: participant or witness, not scholar"
+  "Simpson": "ACTOR: participant or witness, not scholar",
+  "Jenness": "ACTOR: member of the Canadian Arctic Expedition, named for his fieldwork among the Inuinnait in the island's history"
  },
  "gw-310": {
   "Greely": "ACTOR: participant or witness, not scholar",
@@ -850,7 +854,8 @@
   "Hawkins": "PRE1800: 17th-c East India captain"
  },
  "in-476": {
-  "Sadiki": "PRE1800: 18th-c chronicler"
+  "Sadiki": "PRE1800: 18th-c chronicler",
+  "Irvine": "ORIGINATOR: William Irvine's history Later Mughals gave the answer term its name"
  },
  "in-522": {
   "Munro": "PRE1800: born 1761, administrator"
@@ -1094,7 +1099,8 @@
   "Suiliang": "PRE1800: Tang officer"
  },
  "ko-229": {
-  "Busik": "PRE1800: 12th-c compiler"
+  "Busik": "PRE1800: 12th-c compiler",
+  "Kim": "NOMATCH: Kim Yusin, the Silla general, not Bo-kwang Kim"
  },
  "ko-279": {
   "Yak-yong": "PRE1800: born 1762"
@@ -1427,7 +1433,8 @@
  },
  "us-734": {
   "Zangwill": "ORIGINATOR: coined, wrote or devised the answer term",
-  "Bourne": "ACTOR: participant or witness, not scholar"
+  "Bourne": "ACTOR: participant or witness, not scholar",
+  "Kallen": "ACTOR: Kallen's 1915 essay is a period answer in the melting-pot debate itself, on the date line as 'Kallen's reply'"
  },
  "us-735": {
   "Kellor": "ACTOR: participant or witness, not scholar"
@@ -1716,7 +1723,8 @@
   "Koch": "ORIGINATOR: demonstrated/coined answer term"
  },
  "wh-826": {
-  "Ferry": "ACTOR: participant or contemporary witness"
+  "Ferry": "ACTOR: participant or contemporary witness",
+  "Hobson": "ACTOR: writer of the period itself; his Imperialism of 1902 is a contemporary text, cited through Lenin"
  },
  "wh-830": {
   "Stead": "ACTOR: participant or contemporary witness"
@@ -2063,5 +2071,104 @@
  },
  "ww2-999": {
   "Holocaust": "NOMATCH: institution, not a person"
+ },
+ "gr-874": {
+  "Mark": "NOMATCH: the sentence names Mark Antony, not Joshua J. Mark"
+ },
+ "gr-876": {
+  "Mark": "NOMATCH: the sentence names Mark Antony, not Joshua J. Mark"
+ },
+ "us-202": {
+  "Miquelon": "NOMATCH: the island of Saint-Pierre and Miquelon, not Dale Miquelon"
+ },
+ "us-651": {
+  "Turner": "ACTOR: Turner's 1893 frontier address is itself a primary document of the frontier idea the card describes (source 3 is the address)"
+ },
+ "ww2-378": {
+  "Wittmer": "ACTOR: a 1953 polemic that made the charge itself, a primary source of the Western-betrayal argument, not a scholar of it"
+ },
+ "ko-132": {
+  "Kim": "NOMATCH: the sentence names Kim Il-sung and Kim Il-sung University, not Inwook Kim"
+ },
+ "ko-235": {
+  "Kim": "NOMATCH: Kim Yusin, the Silla general, not Bo-kwang Kim"
+ },
+ "ko-285": {
+  "Kim": "NOMATCH: Kim Bu, King Gyeongsun, not Bo-kwang Kim"
+ },
+ "ko-287": {
+  "Kim": "NOMATCH: Kim Ak, Gyeon Hwon's minister, not Bo-kwang Kim"
+ },
+ "ko-289": {
+  "Kim": "NOMATCH: Kim Bu, the king's personal name, not Bo-kwang Kim"
+ },
+ "ko-296": {
+  "Kim": "NOMATCH: Kim Bu, the former king of Silla, not Bo-kwang Kim"
+ },
+ "geo-918": {
+  "Hitchcock": "ACTOR: led the 1870-71 winter expedition on the summit, named for what he did"
+ },
+ "gw-947": {
+  "Merzbacher": "ACTOR: explorer named for what he found and mapped on his 1902-03 expedition"
+ },
+ "gc-911": {
+  "Stein": "ACTOR: explorer named as an eyewitness of the jade fishing in 1900"
+ },
+ "gc-912": {
+  "Merzbacher": "ACTOR: explorer named for mapping the Khan Tengri glaciers in 1902-03"
+ },
+ "gru-914": {
+  "Fersman": "ACTOR: named for naming passes, rivers and a mountain of the massif, an act not an argument"
+ },
+ "gru-925": {
+  "Keyserling": "ACTOR: the first scientific visitor, named for reaching the pillars in 1843"
+ },
+ "in-185": {
+  "Gupta": "NOMATCH: the sentence names the Gupta dynasty (Chandragupta II), not the cited author G. K. Gupta"
+ },
+ "in-328": {
+  "Nizami": "NOMATCH: the sentence names the 12th-century Persian poet Nizami Ganjavi, not K. A. Nizami"
+ },
+ "wh-028": {
+  "Prestwich": "ACTOR: named as the geologist who saw a worked flint in situ in the Somme gravel in 1859 (a witness), not for an argument"
+ },
+ "wh-270": {
+  "Petrie": "ACTOR: named as the excavator who located the room where the tablets lay and recovered further Amarna letters (finding the very thing)"
+ },
+ "wh-801": {
+  "Renan": "ACTOR: period writer; his 1882 Sorbonne lecture is a primary text of the nationalist age, quoted as such beside Mill"
+ },
+ "wh-807": {
+  "Seton-Watson": "ACTOR: contemporary observer of Austria-Hungary, tabulating the 1900 census in 1908 while the monarchy stood"
+ },
+ "wh-859": {
+  "Markham": "ACTOR: contemporary writer on the war, reporting in 1882 while it was still being fought"
+ },
+ "wh-867": {
+  "Keynes": "ACTOR: writer of the period itself, describing the working gold standard in 1913"
+ },
+ "wh-955": {
+  "Kim": "NOMATCH: the sentence names Kim Il Sung, not the cited historian Donggil Kim"
+ },
+ "wh-997": {
+  "Lynch": "ORIGINATOR: his Foreign Policy post of 6 January 2011 is credited with coining the answer term Arab Spring for these protests"
+ },
+ "rm-816": {
+  "Lanciani": "ACTOR: named as the archaeologist who dug the very pits identified with the puticuli in the 1870s"
+ },
+ "cnh-471": {
+  "Stein": "ACTOR: Aurel Stein named as the explorer who dug Khara-Khoto in 1914; his scholarly judgement in the last sentence is rephrased"
+ },
+ "cnh-504": {
+  "Chen": "NOMATCH: the sentence names Chen Youliang, the Hongwu Emperor's 14th-century rival, not the cited author"
+ },
+ "cnh-520": {
+  "Wang": "NOMATCH: the sentence names Wang Zhi, the 16th-century merchant-pirate, not the cited author"
+ },
+ "cnh-751": {
+  "Wang": "NOMATCH: the sentence names Wang Ruqi, the legal specialist who drafted the 1950 law, not the cited author"
+ },
+ "wh-786": {
+  "Booth": "PRE1800: Henry Booth, born 1788, the railway treasurer who designed the Rocket’s boiler and wrote the 1830 account"
  }
 }
