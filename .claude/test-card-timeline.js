@@ -12,7 +12,7 @@
    · A PERIOD is a bar wider than a dash; an EVENT is a dash; the card's own item is marked `self` and is
      not a button, while every neighbour is a `data-kin` button like the "Nearby" rail's.
    · TWO DESIGNS: the rail (one axis, lanes) wide — the date behind the name on a desktop, under it on a
-     tablet (641 – 1024 px) — and the ledger (a spine, columns) on a phone; in none does a name overlap another.
+     tablet (641 – 1024 px) — and, since 2026-12-05, the rail on a phone too (the ledger is gone); in none does a name overlap another.
    · THE SECTION SITS BELOW THE ATLAS BOX, a neighbour's name opens its GLOSSARY TERM (`data-tlterm`), and the
      ADMIN EDITOR's switch (`#adminTlMode`, the `ADMIN_EDITS.cardTimeline` delta) turns a card's place on the
      timelines on or off and sets its dates, which the card page then draws.
@@ -147,16 +147,17 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...nothing runs past the box", tv.wider);
   }
 
-  console.log("\n4) on a phone, the ledger");
+  console.log("\n4) on a phone, the rail too (2026-12-05, on request: horizontal, like on other devices)");
   const ph = await browser.newPage({ viewport: { width: 390, height: 800 } });
   ph.on("pageerror", (e) => errs.push(String(e))); ph.on("console", (m) => { if (m.type() === "error") errs.push(m.text()); });
   const p = await open(ph, "ww2-004");
-  check("the same card lays out as the ledger: a spine, no axis", !!p && p.laid && p.spine && !p.axis);
+  check("the same card lays out as the rail: an axis, no spine", !!p && p.laid && p.axis && !p.spine);
   if (p) {
     check("...only five items: two before, the card, two after (the outer pair hidden)", p.items.map((i) => i.id).join(" ") === "ww2-003 ww2-031 self ww2-017 ww2-009", p.items.map((i) => i.id).join(" "));
-    check("...and the ledger's axis is in months again (the hidden pair is out of its window)", p.ticks.some((t) => /^[A-Z][a-z]{2} \d{4}$/.test(t)), p.ticks.join(", "));
+    check("...and the axis carries at least two labelled ticks (years or months, as the narrow width allows)", p.ticks.length >= 2, p.ticks.join(", "));
     const rev = p.items.find((i) => i.id === "ww2-003");
-    check("...a period is a column, taller than it is wide", rev && rev.mark.h > rev.mark.w, rev && JSON.stringify(rev.mark));
+    check("...a period is a bar, wider than it is tall", rev && rev.mark.w > rev.mark.h, rev && JSON.stringify(rev.mark));
+    check("...each name is two lines tall: the date sits under it", p.items.every((i) => i.box.h >= 26 && i.box.h < 44), p.items.map((i) => Math.round(i.box.h)).join(" "));
     check("...no two names overlap", p.overlaps === 0, String(p.overlaps));
     check("...nothing runs past the box", p.wider);
   }

@@ -789,6 +789,15 @@ Palestine), `Cleopatra_VII` (Cleopatra I), `Probus_(emperor)` (the admiral), `Ba
   credit. A state with no flag in the modern sense has none: the poleis, Persia, Carthage, Rome, Macedon, groups of
   allies, and the Duchy of Warsaw, whose only image is a 2024 drawing of a standard. The flag is the one in use at the
   date (the US star count, Great Britain before 1801, the 1935–45 German flag as Wikipedia's infoboxes show it).
+  **A dynasty's crest where there is no flag** (2026-12-05, on request, jp-236: "for all war and battle overviews on
+  all cards: if a state flag cannot be found, or a state has no flag, the sigil or crest of its ruling dynasty may be
+  used as alternative"): the entry is `{ src, credit, alt }`, and `alt` names what it shows ("The three-scale crest
+  of the Hōjō clan, regents who ran the Kamakura shogunate") — `ovFlagHTML` reads it instead of "The flag of …", and
+  `set-overview.js` refuses an `alt` that does not say crest, sigil, emblem, mon, seal, banner or standard. Use a
+  crest the ruling house really bore at the date (the Hōjō scales for the shogunate of 1274–81, not the Minamoto
+  gentian of 1192); a modern reconstruction or a fan-drawn "flag" is still refused. A state with neither flag nor
+  dynasty (a polis, a republic, a league, a people) keeps its name alone. Only `jp-236` carries one so far; the other
+  overviews were not swept.
 - **Citations**: `side.cite[k]` and `ov.cite.ended|consequences` are lists of source numbers in the card's own
   `sources`, drawn as empty `sup.fn` markers that `wireFootnotes` numbers with the Background's. A source the table
   needed and the card lacked was appended (`newSources` in `set-overview.js`). Every figure was checked against the

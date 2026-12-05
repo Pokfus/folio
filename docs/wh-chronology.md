@@ -24,7 +24,7 @@ card whose date line does not carry its pinned figures.
 | thousands of years | `c. 300,000 years ago` or `c. 45,000 BP` (calibrated) | `45 ka`, `45 kyr` | one form per card; `BP` means before 1950 and is used only where the source gives it |
 | a span across the BCE line | `c. 2.6 Mya – 9700 BCE` | | parsed, and reads as the period it is |
 | a radiocarbon date | the calibrated figure the source gives, as BP or BCE | an uncalibrated figure as if calendar years | say "radiocarbon years" in prose if a source gives only uncalibrated |
-| a disputed date | two rows (`Dated` / `Also dated`), or in prose "X puts it…; Y puts it…" | one figure chosen silently | the Greece rule |
+| a disputed date | two rows (`Dated` / `Also dated`), or in prose "X puts it…; Y puts it…" (X and Y an ancient writer, a museum, a method — never a modern scholar) | one figure chosen silently | the Greece rule |
 | a discovery | a `Found` row only on a fossil, site or find card, after the dates of the thing itself | a discovery year as the card's only date | a discovery year sorts the card into the 20th century |
 | no date a source gives | omit it | an estimate | never estimated |
 

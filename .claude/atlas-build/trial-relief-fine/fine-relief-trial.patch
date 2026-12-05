@@ -1,0 +1,248 @@
+diff --git a/atlas/atlas-gl.js b/atlas/atlas-gl.js
+index 9be0f0aa..8168885b 100644
+--- a/atlas/atlas-gl.js
++++ b/atlas/atlas-gl.js
+@@ -266,6 +266,29 @@
+       o = vec4(c * a, a);
+     }`;
+ 
++  /* TRIAL (fine relief): the 7.5″ hillshade over the same 2.5° tile; its shade mixed from the 15″ tile's (same key, same UV) by uMixF */
++  const FS_FINE = `#version 300 es
++    precision highp float; precision highp int;
++    in vec3 vWorld; in float vZ; in vec2 vUV;
++    uniform float uRadius, uStrength, uFade, uMix, uMixF;
++    uniform vec2 uCoarseOff, uCoarseScale;
++    uniform sampler2D uDetail, uFine, uRamp;
++    ${GLSL_RELIEF}
++    out vec4 o;
++    void main() {
++      float z = vZ; if (z < 0.0) discard;
++      float r = sqrt(max(0.0, 1.0 - z * z)), px = 1.0 / uRadius;
++      float edge = 1.0 - smoothstep(1.0 - px, 1.0, r);
++      vec2 hs = reliefAt(uCoarseOff + vUV * uCoarseScale);
++      float sh = mix(mix(hs.y, texture(uDetail, vUV).r, uMix), texture(uFine, vUV).r, uMixF);
++      float shade = mix(1.0, 0.70, pow(1.0 - z, 2.2));
++      float t = sqrt(clamp(max(hs.x, 0.0) / 6000.0, 0.0, 1.0));
++      vec3 tint = texture(uRamp, vec2(t * (255.0 / 256.0) + 0.5 / 256.0, 0.5)).rgb;
++      vec3 c = tint * (0.35 + 0.95 * sh) * shade;
++      float a = uStrength * uFade * edge;
++      o = vec4(c * a, a);
++    }`;
++
+   const VS_FACE = `#version 300 es
+     precision highp float; precision highp int;
+     in vec3 aPos; in float aFace;
+@@ -530,6 +553,7 @@
+     const water = {};             // level → { data, gpu }
+     const waterTiles = new Map(); // key → { data, gpu, tile }
+     const relief = new Map();     // key → { w, h, rgb, tile, gpu }
++    const fine = new Map();       // TRIAL: key → the 7.5″ hillshade tiles
+     const detail = new Map();     // key → { w, h, bitmap, tile, gpu } — the relief's 15″ hillshade tiles (2026-10-25)
+     /* THE STEP TOPOLOGY (Phase 2a): one bucketed segment list per resident level for the historical borders (drawn through a
+        per-arc alpha table, so a year costs a table, not geometry), and one small mesh per (face, level) the main thread has asked
+@@ -586,13 +610,13 @@
+     const landChanges = new Map();   // id → { data, gpu } (the dated land-change layer, 2026-10-18)
+     const stats = { frames: 0, lastMs: 0, draws: 0, historyTriangles: 0, historySegments: 0, historyFaces: 0, trianglesDrawn: 0, segmentsDrawn: 0, riverSegments: 0, lakeSegments: 0, lakeTriangles: 0, lakeCulled: 0, lakeSegCulled: 0, reliefPatches: 0, visibleAngle: 0, tilesDrawn: 0, parentsDrawn: 0, waterTilesDrawn: 0, level: 0, coreLevel: -1, waterLevel: -1, restores: 0, reliefL0: -1, gpuBytes: 0, gpuTextureBytes: 0 };   // gpuBytes: every buffer and texture uploaded and not yet deleted (Phase 1d's memory session reads it)
+     const onRestore = typeof opts.onRestore === "function" ? opts.onRestore : null;
+-    const debug = { sphere: true, faces: true, arcs: true, water: true, relief: true, detail: true, cull: true };   // toggles for the perf suite's breakdown; always on in use
++    const debug = { sphere: true, faces: true, arcs: true, water: true, relief: true, detail: true, fine: true, cull: true };   // toggles for the perf suite's breakdown; always on in use
+ 
+     function setup() {
+       lines.fbo = null; lines.tex = null; lines.rb = null; lines.key = "";   // a restored context rebuilds the line layer
+       still.fbo = null; still.tex = null; still.rb = null; still.scratch = null; still.scratchTex = null; still.scratchRb = null; still.key = ""; still.lastKey = "";
+       cover.fbo = null; cover.tex = null; cover.none = null; cover.w = 0; cover.h = 0;   // the cover target is rebuilt on first use after a restore
+-      prog = { blit: compile(gl, VS_BLIT, FS_BLIT, "blit"), sphere: compile(gl, VS_SPHERE, FS_SPHERE, "sphere"), face: compile(gl, VS_FACE, FS_FACE, "face"), presence: compile(gl, VS_PRES, FS_PRES, "presence"), extent: compile(gl, VS_FACE, FS_EXTENT, "extent"), arc: compile(gl, VS_ARC, FS_ARC, "arc"), reliefL0: compile(gl, VS_SPHERE, FS_RELIEF, "relief"), reliefPatch: compile(gl, VS_PATCH, FS_RELIEF, "relief patch"), reliefDetail: compile(gl, VS_PATCH, FS_DETAIL, "relief detail"), dim: compile(gl, VS_BLIT, FS_DIM, "dim") };
++      prog = { blit: compile(gl, VS_BLIT, FS_BLIT, "blit"), sphere: compile(gl, VS_SPHERE, FS_SPHERE, "sphere"), face: compile(gl, VS_FACE, FS_FACE, "face"), presence: compile(gl, VS_PRES, FS_PRES, "presence"), extent: compile(gl, VS_FACE, FS_EXTENT, "extent"), arc: compile(gl, VS_ARC, FS_ARC, "arc"), reliefL0: compile(gl, VS_SPHERE, FS_RELIEF, "relief"), reliefPatch: compile(gl, VS_PATCH, FS_RELIEF, "relief patch"), reliefDetail: compile(gl, VS_PATCH, FS_DETAIL, "relief detail"), reliefFine: compile(gl, VS_PATCH, FS_FINE, "relief fine"), dim: compile(gl, VS_BLIT, FS_DIM, "dim") };
+       emptyVao = gl.createVertexArray();
+       styleTex = gl.createTexture(); tintTex = gl.createTexture(); keepTex = gl.createTexture(); maskTex = gl.createTexture();
+       rampTex = gl.createTexture();
+@@ -764,7 +788,7 @@
+       lost = false;
+       for (const k of Object.keys(levels)) delete levels[k];
+       for (const k of Object.keys(water)) delete water[k];
+-      tiles.clear(); waterTiles.clear(); relief.clear(); detail.clear(); landChanges.clear();
++      tiles.clear(); waterTiles.clear(); relief.clear(); detail.clear(); fine.clear(); landChanges.clear();
+       stats.gpuBytes = 0; stats.gpuTextureBytes = 0;
+       setup(); stats.restores++;
+       if (onRestore) onRestore();
+@@ -907,6 +931,26 @@
+       gl.activeTexture(gl.TEXTURE0);
+       stats.draws++;
+     }
++    function drawFine(Fl, Dl, view, R, strength, fade, mix, mixF, patches) {
++      const P = prog.reliefFine, t = Fl.tile;
++      gl.useProgram(P.p);
++      gl.uniform2f(P.u.uCenter, view.cx * dpr, view.cy * dpr); gl.uniform1f(P.u.uRadius, view.radius * dpr); gl.uniform2f(P.u.uSize, W, H);
++      gl.uniformMatrix3fv(P.u.uRot, false, R);
++      gl.uniform1f(P.u.uStrength, strength); gl.uniform1f(P.u.uFade, fade); gl.uniform1f(P.u.uMix, Dl ? mix : 0); gl.uniform1f(P.u.uMixF, mixF);
++      const cLon = (t.lon0 + t.lon1) / 2, cLat = (t.lat0 + t.lat1) / 2;
++      const c = patches.find((r) => cLon > r.tile.lon0 && cLon < r.tile.lon1 && cLat > r.tile.lat0 && cLat < r.tile.lat1);
++      const Rl = c || relief.get("0"), b = c ? c.tile : { lon0: -180, lon1: 180, lat0: -90, lat1: 90 };
++      gl.uniform2f(P.u.uCoarseOff, (t.lon0 - b.lon0) / (b.lon1 - b.lon0), (b.lat1 - t.lat1) / (b.lat1 - b.lat0));
++      gl.uniform2f(P.u.uCoarseScale, (t.lon1 - t.lon0) / (b.lon1 - b.lon0), (t.lat1 - t.lat0) / (b.lat1 - b.lat0));
++      gl.uniform1f(P.u.uWrap, c ? 0 : 1);
++      gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D, Rl.gpu.tex); gl.uniform1i(P.u.uRelief, 2); gl.uniform2f(P.u.uReliefSize, Rl.w, Rl.h);
++      gl.activeTexture(gl.TEXTURE3); gl.bindTexture(gl.TEXTURE_2D, rampTex); gl.uniform1i(P.u.uRamp, 3);
++      gl.activeTexture(gl.TEXTURE4); gl.bindTexture(gl.TEXTURE_2D, (Dl || Fl).gpu.tex); gl.uniform1i(P.u.uDetail, 4);
++      gl.activeTexture(gl.TEXTURE5); gl.bindTexture(gl.TEXTURE_2D, Fl.gpu.tex); gl.uniform1i(P.u.uFine, 5);
++      gl.bindVertexArray(Fl.gpu.ext.vao); gl.drawElements(gl.TRIANGLES, Fl.gpu.ext.count, gl.UNSIGNED_SHORT, 0); gl.bindVertexArray(null);
++      gl.activeTexture(gl.TEXTURE0);
++      stats.draws++;
++    }
+     /* do the loaded L1 patches cover everything the viewport shows of the disc? Nine sample points, unprojected on
+        the CPU; when they do, the L0 passes are skipped — on software GL a stencil-rejected fragment is not a free
+        fragment, so the sheet must not be drawn at all where a patch will paint over it (Phase 1c, measured) */
+@@ -1145,6 +1189,10 @@
+       const details = [];
+       if (rel && fade > 0 && rel.detailMix > 0 && debug.detail) for (const k of rel.detail || []) { const d = detail.get(k); if (d && d.gpu) details.push(d); }
+       stats.reliefDetail = details.length;
++      const fines = [];
++      if (rel && fade > 0 && rel.fineMix > 0 && debug.fine) for (const k of rel.fine || []) { const f = fine.get(k); if (f && f.gpu) fines.push(f); }
++      stats.reliefFine = fines.length;
++      if (rel && rel.fineMix >= 1 && fines.length) { const covered = new Set(fines.map((f) => "d:" + f.key)); for (let i = details.length - 1; i >= 0; i--) if (covered.has(details[i].keyD)) details.splice(i, 1); stats.reliefDetail = details.length; }   // TRIAL: a fine tile at full mix hides its 15″ tile: don't rasterise it
+       const useStencil = !idPass;
+       const R = transposed(rot);
+       const Lv = pickLevel(levels, view.level, 2);
+@@ -1230,6 +1278,7 @@
+         // a patch draws where the LAND bit is set and the PATCH bit clear, and sets PATCH (INVERT through the PATCH write mask): the detail
+         // tiles first, then the L1 patches where no detail tile shaded, then the L0 sheet where neither did
+         gl.stencilFunc(gl.EQUAL, ST_LAND, ST_LAND | ST_PATCH); gl.stencilOp(gl.KEEP, gl.KEEP, gl.INVERT); gl.stencilMask(ST_PATCH);
++        for (const f of fines) { const d = detail.get("d:" + f.key); drawFine(f, d && d.gpu ? d : null, view, R, strength, fade, rel.detailMix, rel.fineMix, patches); }
+         for (const d of details) drawDetail(d, view, R, strength, fade, rel.detailMix, patches);
+         for (const r of patches) drawRelief(r, view, R, 1, strength, fade);
+         gl.stencilOp(gl.KEEP, gl.KEEP, gl.KEEP); gl.stencilMask(0xff);
+@@ -1332,7 +1381,7 @@
+         } else drawWaterAndArcs();
+       } else drawWaterAndArcs();
+       };
+-      const stillKey = !idPass && still.on ? Array.from(rot).map((v) => v.toFixed(6)).join(",") + "|" + radius.toFixed(2) + "|" + cx.toFixed(1) + "|" + cy.toFixed(1) + "|" + W + "x" + H + "|" + view.level + "|" + (view.kmpp || 0).toFixed(4) + "|" + (view.tiles || []).join(",") + "|" + (view.parents || []).join(",") + "|" + (view.graticule ? 1 : 0) + (debug.sphere ? 1 : 0) + (debug.faces ? 1 : 0) + "|" + (rel ? strength.toFixed(3) + "/" + fade.toFixed(3) + "/" + patches.map((r) => r.key || "").join(",") + "/" + details.length + "@" + (rel.detailMix || 0).toFixed(3) : "-") + "|" + dataGen + "|" + (personal && view.landDim > 0 ? pGen : 0) : null;
++      const stillKey = !idPass && still.on ? Array.from(rot).map((v) => v.toFixed(6)).join(",") + "|" + radius.toFixed(2) + "|" + cx.toFixed(1) + "|" + cy.toFixed(1) + "|" + W + "x" + H + "|" + view.level + "|" + (view.kmpp || 0).toFixed(4) + "|" + (view.tiles || []).join(",") + "|" + (view.parents || []).join(",") + "|" + (view.graticule ? 1 : 0) + (debug.sphere ? 1 : 0) + (debug.faces ? 1 : 0) + "|" + (rel ? strength.toFixed(3) + "/" + fade.toFixed(3) + "/" + patches.map((r) => r.key || "").join(",") + "/" + details.length + "@" + (rel.detailMix || 0).toFixed(3) + "/" + fines.length + "@" + (rel.fineMix || 0).toFixed(3) : "-") + "|" + dataGen + "|" + (personal && view.landDim > 0 ? pGen : 0) : null;
+       if (stillKey && stillKey === still.lastKey && stillTargets()) {
+         if (still.key !== stillKey) {
+           const before = snapCounts();
+@@ -1432,8 +1481,11 @@
+       setRelief(key, r) { dataGen++; if (relief.has(key)) releaseRelief(relief.get(key)); const e = { w: r.w, h: r.h, rgb: r.rgb, tile: r.tile || null }; relief.set(key, e); if (!lost) uploadRelief(e); },
+       dropRelief(key) { dataGen++; const r = relief.get(key); if (!r) return; releaseRelief(r); relief.delete(key); },
+       // a relief DETAIL tile (2026-10-25): { w, h, bitmap (an ImageBitmap of the grey JPEG) | bytes (Uint8Array, one byte a texel), tile: { lon0, lon1, lat0, lat1 } }
+-      setReliefDetail(key, d) { dataGen++; if (detail.has(key)) releaseDetail(detail.get(key)); const e = { w: d.w, h: d.h, bitmap: d.bitmap || null, bytes: d.bytes || null, tile: d.tile }; detail.set(key, e); if (!lost) uploadDetail(e); },
++      setReliefDetail(key, d) { dataGen++; if (detail.has(key)) releaseDetail(detail.get(key)); const e = { keyD: key, w: d.w, h: d.h, bitmap: d.bitmap || null, bytes: d.bytes || null, tile: d.tile }; detail.set(key, e); if (!lost) uploadDetail(e); },
+       reliefDetailLoaded(key) { const d = detail.get(key); return !!(d && d.gpu); },
++      setReliefFine(key, d) { dataGen++; if (fine.has(key)) releaseDetail(fine.get(key)); const e = { key: key.slice(2), w: d.w, h: d.h, bitmap: d.bitmap || null, bytes: d.bytes || null, tile: d.tile }; fine.set(key, e); if (!lost) uploadDetail(e); },
++      reliefFineLoaded(key) { const d = fine.get(key); return !!(d && d.gpu); },
++      dropReliefFine(key) { dataGen++; const d = fine.get(key); if (!d) return; releaseDetail(d); fine.delete(key); },
+       dropReliefDetail(key) { dataGen++; const d = detail.get(key); if (!d) return; releaseDetail(d); detail.delete(key); },
+       reliefLoaded(key) { const r = relief.get(key); return !!(r && r.gpu); },
+       reliefCount() { return relief.size; },
+@@ -1542,7 +1594,7 @@
+       },
+       linesCache(on) { lines.on = on !== false; lines.key = ""; },
+       stillCache(on) { still.on = on !== false; still.key = ""; still.lastKey = ""; },
+-      stats() { return { linesReused: lines.reused, linesRendered: lines.rendered, linesOn: lines.on, baseReused: still.reused, baseRendered: still.rendered, baseOn: still.on, triangles: stats.trianglesDrawn, segments: stats.segmentsDrawn, historyTriangles: stats.historyTriangles, presenceTriangles: stats.presenceTriangles || 0, presenceFaces: stats.presenceFaces || 0, historySegments: stats.historySegments, historyFaces: stats.historyFaces, historyMeshes: hist.meshes.size, admin1Segments: stats.admin1Segments || 0, admin1Faces: stats.admin1Faces || 0, admin1Triangles: stats.admin1Triangles || 0, riverSegments: stats.riverSegments, lakeSegments: stats.lakeSegments, lakeTriangles: stats.lakeTriangles, lakeCulled: Math.round(stats.lakeCulled), lakeSegCulled: stats.lakeSegCulled, reliefPatches: stats.reliefPatches, reliefDetail: stats.reliefDetail || 0, reliefDetailResident: detail.size, draws: stats.draws, level: stats.level, coreLevel: stats.coreLevel, waterLevel: stats.waterLevel, tilesDrawn: stats.tilesDrawn, parentsDrawn: stats.parentsDrawn, waterTilesDrawn: stats.waterTilesDrawn, landChangesDrawn: stats.landChangesDrawn || 0, complete: !!stats.complete, tilesResident: tiles.size, waterTilesResident: waterTiles.size, reliefResident: relief.size, reliefL0: stats.reliefL0, lastMs: stats.lastMs, frames: stats.frames, visibleAngle: stats.visibleAngle, restores: stats.restores, gpuBytes: stats.gpuBytes, gpuTextureBytes: stats.gpuTextureBytes }; },
++      stats() { return { linesReused: lines.reused, linesRendered: lines.rendered, linesOn: lines.on, baseReused: still.reused, baseRendered: still.rendered, baseOn: still.on, triangles: stats.trianglesDrawn, segments: stats.segmentsDrawn, historyTriangles: stats.historyTriangles, presenceTriangles: stats.presenceTriangles || 0, presenceFaces: stats.presenceFaces || 0, historySegments: stats.historySegments, historyFaces: stats.historyFaces, historyMeshes: hist.meshes.size, admin1Segments: stats.admin1Segments || 0, admin1Faces: stats.admin1Faces || 0, admin1Triangles: stats.admin1Triangles || 0, riverSegments: stats.riverSegments, lakeSegments: stats.lakeSegments, lakeTriangles: stats.lakeTriangles, lakeCulled: Math.round(stats.lakeCulled), lakeSegCulled: stats.lakeSegCulled, reliefPatches: stats.reliefPatches, reliefDetail: stats.reliefDetail || 0, reliefDetailResident: detail.size, reliefFine: stats.reliefFine || 0, reliefFineResident: fine.size, draws: stats.draws, level: stats.level, coreLevel: stats.coreLevel, waterLevel: stats.waterLevel, tilesDrawn: stats.tilesDrawn, parentsDrawn: stats.parentsDrawn, waterTilesDrawn: stats.waterTilesDrawn, landChangesDrawn: stats.landChangesDrawn || 0, complete: !!stats.complete, tilesResident: tiles.size, waterTilesResident: waterTiles.size, reliefResident: relief.size, reliefL0: stats.reliefL0, lastMs: stats.lastMs, frames: stats.frames, visibleAngle: stats.visibleAngle, restores: stats.restores, gpuBytes: stats.gpuBytes, gpuTextureBytes: stats.gpuTextureBytes }; },
+       rawStats: stats,
+       dispose() {
+         try { const ext = gl.getExtension("WEBGL_lose_context"); if (ext) ext.loseContext(); } catch (e) {}
+diff --git a/atlas/atlas.js b/atlas/atlas.js
+index f63051af..49dd36d7 100644
+--- a/atlas/atlas.js
++++ b/atlas/atlas.js
+@@ -99,7 +99,8 @@
+   const RELIEF_DETAIL_KM_PER_PX = 2.5;       // the 15″ hillshade tiles are wanted below this (L1's 4.9 km texel is two pixels here)…
+   const RELIEF_DETAIL_FULL_KM_PER_PX = 1.5;  // …and their shade has replaced L1's at this zoom (a linear fade between: no pop)
+   const RELIEF_DETAIL_MAX = 40;              // a view needing more 2.5° tiles than this takes none (each is 0.5 MB on the GPU)
+-  const RELIEF_DETAIL_CACHE = 56;            // resident detail tiles (about 27 MB of GPU memory at most)
++  const RELIEF_DETAIL_CACHE = 56;
++  const RELIEF_FINE_KM_PER_PX = 0.6, RELIEF_FINE_FULL_KM_PER_PX = 0.35, RELIEF_FINE_MAX = 16, RELIEF_FINE_CACHE = 16;   // TRIAL: the 7.5″ hillshade            // resident detail tiles (about 27 MB of GPU memory at most)
+   const LAYERS_KEY = "folio_atlas2_layers_v2";   // v2 (Phase 1c): the legend's fields replace the layers control's
+   const PERF_KEY = "folio_atlas2_perf";           // Phase 2a: the About sheet's "Show frame statistics" switch
+   /* TIME (Phase 2a; docs/atlas-v2-design.md §2.4, §7 "Phase 2a — as built"). The rail runs from 10,000 BCE to today, piecewise
+@@ -315,6 +316,7 @@
+     const waterTileUrl = opts.waterTileUrl || "atlas/data/water/";
+     const reliefUrl = opts.reliefUrl || "atlas/data/relief/";
+     const reliefDetailUrl = opts.reliefDetailUrl || "atlas/data/relief-detail/";
++    const reliefFineUrl = opts.reliefFineUrl || "atlas/data/relief-fine/";
+     const gazetteerUrl = opts.gazetteerUrl || "atlas/data/gazetteer.js";
+     const H = opts.host || {};
+     const studyPanel = H.study && root.AtlasStudy ? `
+@@ -500,7 +502,7 @@
+     const EMBED = !!opts.embed;
+     let embedHook = null;   // atlas-embed.js: told when a tile, a water level or the history has arrived (the hub has no frame loop of its own)
+     const layers = EMBED ? Object.assign({}, DEFAULT_LAYERS, { countries: false, places: false, physical: false, cities: false, relief: false, graticule: false, rivers: false, lakes: false, peoples: "off" }, opts.layers || {}) : loadLayers();
+-    const view = { history: null, lon: H.home && isFinite(H.home.lon) ? H.home.lon : 10, lat: H.home && isFinite(H.home.lat) ? H.home.lat : 20, zoom: 1, graticule: layers.graticule, level: 0, admin1: false, borders: layers.borders, kmpp: 24, tiles: [], parents: [], waterTiles: [], rivers: layers.rivers, lakes: layers.lakes, smoothRivers: false, landChanges: [], relief: { on: layers.relief, strength: layers.strength, fade: 1, tiles: [], detail: [], detailMix: 0 }, radius: 100, cx: 0, cy: 0, rot: new Float32Array(9) };
++    const view = { history: null, lon: H.home && isFinite(H.home.lon) ? H.home.lon : 10, lat: H.home && isFinite(H.home.lat) ? H.home.lat : 20, zoom: 1, graticule: layers.graticule, level: 0, admin1: false, borders: layers.borders, kmpp: 24, tiles: [], parents: [], waterTiles: [], rivers: layers.rivers, lakes: layers.lakes, smoothRivers: false, landChanges: [], relief: { on: layers.relief, strength: layers.strength, fade: 1, tiles: [], detail: [], detailMix: 0, fine: [], fineMix: 0 }, radius: 100, cx: 0, cy: 0, rot: new Float32Array(9) };
+     let cssW = 0, cssH = 0, base = 100, dprNow = 1;
+     /* ADAPTIVE DEGRADATION DURING A GESTURE (Phase 1d). The owner's gate holds every frame of a gesture to 100 ms, and on
+        a slow GPU a full-screen frame does not fit it: on software GL the globe costs 100–130 ms at full resolution (fill
+@@ -747,6 +749,18 @@
+       },
+       wanted: () => new Set(view.relief.detail), cacheSize: RELIEF_DETAIL_CACHE, drop: (k) => R.dropReliefDetail(k),
+     });
++    let fineIndex = null;   // TRIAL
++    const fineTiles = TileLoader({
++      fetch: (key, ac) => fetch(reliefFineUrl + key.slice(2) + ".jpg", ac ? { signal: ac.signal } : undefined).then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return res.blob(); })
++        .then((blob) => createImageBitmap(blob, { colorSpaceConversion: "none", premultiplyAlpha: "none" }).then((bitmap) => ({ bitmap, bytes: blob.size }))),
++      toWorker: (key, p) => {
++        const [x, y] = key.slice(2).split("-").map(Number), d = fineIndex.deg;
++        const tile = { lon0: -180 + x * d, lon1: -180 + (x + 1) * d, lat0: -90 + y * d, lat1: -90 + (y + 1) * d };
++        bracket(() => R.setReliefFine(key, { w: p.bitmap.width, h: p.bitmap.height, bitmap: p.bitmap, tile }), "reliefFine");
++        fineTiles.arrived(key, { tile });
++      },
++      wanted: () => new Set(view.relief.fine), cacheSize: RELIEF_FINE_CACHE, drop: (k) => R.dropReliefFine(k),
++    });
+     function reliefTileOf(key) { const lv = reliefIndex.levels.find((l) => l.level === Number(key.split(":")[0])); const [x, y] = key.split(":")[1].split("-").map(Number); const cols = lv.cols, rows = lv.rows; return { lon0: -180 + 360 * x / cols, lon1: -180 + 360 * (x + 1) / cols, lat0: 90 - 180 * (y + 1) / rows, lat1: 90 - 180 * y / rows }; }
+     // relief tiles are indexed north-down (row 0 at 90° N) in relief.json; the grid helper counts rows from the south
+     function reliefKeysFor(level) {
+@@ -885,6 +899,14 @@
+           view.relief.detailMix = Math.max(0, Math.min(1, (RELIEF_DETAIL_KM_PER_PX - k) / (RELIEF_DETAIL_KM_PER_PX - RELIEF_DETAIL_FULL_KM_PER_PX)));
+         }
+       }
++      view.relief.fine = []; view.relief.fineMix = 0;
++      if (layers.relief && fineIndex && k < RELIEF_FINE_KM_PER_PX) {
++        const keys = cellsFor(fineIndex.cols, fineIndex.rows, fineIndex.present, box || viewBox());
++        if (keys.length <= RELIEF_FINE_MAX) {
++          view.relief.fine = keys.map((x) => "f:" + x); fineTiles.want(view.relief.fine);
++          view.relief.fineMix = Math.max(0, Math.min(1, (RELIEF_FINE_KM_PER_PX - k) / (RELIEF_FINE_KM_PER_PX - RELIEF_FINE_FULL_KM_PER_PX)));
++        }
++      }
+       stats.level = view.level;
+       refreshOnScreen();   // with the rotation and the level of THIS view (the change years, [ ] and the "no states" note follow the view)
+     }
+@@ -1215,7 +1237,7 @@
+     /* a restored GL context (Phase 1c): the renderer dropped everything; the worker sends the resident levels
+        again from the files it kept, the loaders fetch their tiles again, relief is asked for again */
+     function restoreAfterLoss() {
+-      landTiles.reset(); waterTiles.reset(); reliefTiles.reset(); detailTiles.reset();
++      landTiles.reset(); waterTiles.reset(); reliefTiles.reset(); detailTiles.reset(); fineTiles.reset();
+       time.resident.clear(); time.lru.length = 0; time.wanted.clear();
+       postToWorker({ type: "rebuild" });
+       if (layers.relief && reliefIndex) reliefTiles.want(["0"]);
+@@ -1368,6 +1390,11 @@
+         detailIndex = { cols: idx.grid.cols, rows: idx.grid.rows, deg: idx.grid.degrees, present: new Set(idx.tiles) };
+         invalidate();
+       }).catch(() => {});
++      fetch(reliefFineUrl + "fine.json").then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return res.json(); }).then((idx) => {
++        if (disposed) return;
++        fineIndex = { cols: idx.grid.cols, rows: idx.grid.rows, deg: idx.grid.degrees, present: new Set(idx.tiles) };
++        invalidate();
++      }).catch(() => {});
+     }
+ 
+     /* ================= Phase 2a: time — the step topology, the year, the rail, playback =================
+@@ -3632,7 +3659,7 @@
+     const tilesSettled = () => view.tiles.every((k) => R.tileLoaded(k)) && (view.level !== 4 || view.parents.every((k) => R.tileLoaded(k))) && landTiles.pending.size === 0
+       && (!view.lakes || !waterStarted || waterFailed || (view.waterTiles.every((k) => R.waterTileLoaded(k)) && waterTiles.pending.size === 0))
+       && (!view.relief.on || !reliefStarted || reliefFailed || (!!reliefIndex && R.reliefLoaded("0") && view.relief.tiles.every((k) => R.reliefLoaded(k)) && reliefTiles.pending.size === 0
+-        && view.relief.detail.every((k) => R.reliefDetailLoaded(k)) && detailTiles.pending.size === 0));
++        && view.relief.detail.every((k) => R.reliefDetailLoaded(k)) && detailTiles.pending.size === 0 && view.relief.fine.every((k) => R.reliefFineLoaded(k)) && fineTiles.pending.size === 0));
+     const waterSettled = () => (!waterStarted || waterFailed || (!!waterHeader && R.waterLevelLoaded(2))) && landChangesSettled();
+     const controller = { embed: EMBED ? { plan: () => plan(), layout: () => layout(), setRes: (sc) => setRes(sc), el, setHook: (f) => { embedHook = f; }, startAdmin1: () => ensureAdmin1(), startPack: (name) => { ensurePack(name); }, packState: (name) => { const P = packs.get(name); return !P ? null : P.failed ? "failed" : P.ready ? "ready" : "loading"; }, packRings: (name, ids, y, level, cb) => packRings(name, ids, y, level, cb), admin1FacesOf: (id) => admin1FacesOf(id), setAdmin1Tints: (map) => setAdmin1Tints(map), setAdmin1Mask: (set) => setAdmin1Mask(set), admin1Settled: (level) => admin1Settled(level), admin1Failed: () => adm1.failed, admin1Ready: () => !!(adm1.ready && adm1.faceEntity), webgl: !STATIC2D, base: () => base, size: () => [cssW, cssH], rotation: () => { rotation(); return view.rot; }, startHistory: (kind) => ensureHistory(kind), historyKind: () => (histStarted ? histKind : null), historyProgress: () => (time.histTotal ? Math.min(1, (time.histGot || 0) / time.histTotal) : null), historyFailed: () => !!time.failed /* the history file did not arrive (a refused fetch; the file copy of the site has no twin of the whole history): a window that cannot be drawn without it says so (atlas-windows.js `pastLayer`, 2026-11-19) */, warFrame: (id, short, share) => warFrame(id, short, share), warSides: (id, year) => warSidesOf(id, year), statesAt: (y) => statesAt(y), entityRings: (ids, y, level, cb) => entityRings(ids, y, level, cb), faceAnchors: (faces, cb, near) => faceAnchors(faces, cb, near), warColours: () => ({ victor: warRGB.victor.slice(), loser: warRGB.loser.slice() }), refreshPresence: () => refreshPresence(), setTints: (map) => { time.gameTints = map && map.size ? map : null; if (time.view && !time.fade && time.presEnts && time.presEnts.length) time.view.pfaces = presenceDraw(null, 1); if (time.hist) { uploadStyle(); invalidate(); } }, kindOfId: (id) => { const i = time.hist ? entityIndexOfId(id) : -1; const e = i >= 0 && time.ents[i]; return e ? e.kind : null; }, setSpot: (grey, present) => { grey = !!grey; present = !!present; if (time.spot.grey === grey && time.spot.present === present) return; time.spot = { grey, present }; refreshModernBase(); if (time.hist) restyleHist(); invalidate(); }, setFlat: (on) => { on = !!on; if (!!layers.flat !== on || flatBorderOn !== on) { layers.flat = on; flatBorderOn = on; histBorderStyle(); if (time.hist) { restyleHist(); invalidate(); } } }, setMask: (map) => { if (map) { if (!time.gameMask) time.gameStash = time.gameTints; time.gameTints = map; time.gameMask = true; } else if (time.gameMask) { time.gameTints = time.gameStash; time.gameStash = null; time.gameMask = false; } histBorderStyle(); restyleHist(); },
+         lonLatAt: (x, y) => { const p = unproject(x, y); return p ? [p.lon, p.lat] : null; },
+@@ -3652,7 +3679,7 @@
+       perfOn: () => perfOn,
+       mode: () => ({ file: FILE, static2d: STATIC2D, shim: !!shim, worker: !!worker, resScale, stage, lodBias: lodBias(), shimWhy: stats.shim || null, workerError: stats.workerError || null, twinVerified: stats.twinVerified || 0 }),
+       input: () => ({ pointers: [...ptrs.entries()].map(([id, p]) => [id, Math.round(p.x), Math.round(p.y)]), dragging, moved, pinch: Math.round(pinch), coasting, flying: !!flying }),   // for the suites
+-      statsNow: () => Object.assign(R.stats(), { landChanges: { started: lcStarted, failed: lcFailed, rows: lcTable ? lcTable.rows.length : 0, ready: lcReady.size, alive: view.landChanges.slice(), year: time.year, meshes: Object.fromEntries(lcStats) }, frameTrace: stats.frameTrace ? stats.frameTrace.slice() : null, taskMs: stats.taskMs ? Object.fromEntries(Object.entries(stats.taskMs).map(([k, v]) => [k, Math.round(v)])) : null, frameMsP95: pct95(stats.frames), frameMsMean: stats.frames.length ? Math.round(stats.frames.reduce((p, q) => p + q, 0) / stats.frames.length) : 0, kmPerPx: kmPerPx(), wanted: view.tiles.length, resScale, stage, lodBias: lodBias(), mode: STATIC2D ? "canvas2d" : "webgl2", pending: landTiles.pending.size, resident: landTiles.stats.resident, fetched: landTiles.stats.fetched, tileBytes: landTiles.stats.bytes, evicted: landTiles.stats.evicted, waterWanted: view.waterTiles.length, waterPending: waterTiles.pending.size, reliefWanted: view.relief.tiles.length, reliefPending: reliefTiles.pending.size, reliefBytes: reliefTiles.stats.bytes, detailWanted: view.relief.detail.length, detailPending: detailTiles.pending.size, detailBytes: detailTiles.stats.bytes, detailMix: view.relief.detailMix, detailIndex: !!detailIndex, reliefFade: view.relief.fade, riversOn: view.rivers, lakesOn: view.lakes, reliefOn: view.relief.on, phone: PHONE,
++      statsNow: () => Object.assign(R.stats(), { landChanges: { started: lcStarted, failed: lcFailed, rows: lcTable ? lcTable.rows.length : 0, ready: lcReady.size, alive: view.landChanges.slice(), year: time.year, meshes: Object.fromEntries(lcStats) }, frameTrace: stats.frameTrace ? stats.frameTrace.slice() : null, taskMs: stats.taskMs ? Object.fromEntries(Object.entries(stats.taskMs).map(([k, v]) => [k, Math.round(v)])) : null, frameMsP95: pct95(stats.frames), frameMsMean: stats.frames.length ? Math.round(stats.frames.reduce((p, q) => p + q, 0) / stats.frames.length) : 0, kmPerPx: kmPerPx(), wanted: view.tiles.length, resScale, stage, lodBias: lodBias(), mode: STATIC2D ? "canvas2d" : "webgl2", pending: landTiles.pending.size, resident: landTiles.stats.resident, fetched: landTiles.stats.fetched, tileBytes: landTiles.stats.bytes, evicted: landTiles.stats.evicted, waterWanted: view.waterTiles.length, waterPending: waterTiles.pending.size, reliefWanted: view.relief.tiles.length, reliefPending: reliefTiles.pending.size, reliefBytes: reliefTiles.stats.bytes, fineWanted: view.relief.fine.length, finePending: fineTiles.pending.size, fineBytes: fineTiles.stats.bytes, fineMix: view.relief.fineMix, fineIndex: !!fineIndex, detailWanted: view.relief.detail.length, detailPending: detailTiles.pending.size, detailBytes: detailTiles.stats.bytes, detailMix: view.relief.detailMix, detailIndex: !!detailIndex, reliefFade: view.relief.fade, riversOn: view.rivers, lakesOn: view.lakes, reliefOn: view.relief.on, phone: PHONE,
+         year: time.year, historyFaces: time.alive.length, labelsPlaced: L.placed.length, labelCandidates: L.candidates, labelCap: L.cap, labelLayoutMs: L.lastLayoutMs, labelLayoutP95: pct95(stats.labelLayout), labelSpriteMs: L.lastSpriteMs || 0, labelSpriteP95: pct95(stats.labelSprite), labelDrawMs: L.lastDrawMs, labelDrawP95: pct95(stats.labelDraw), markDrawMs: L.lastMarkMs, markDrawP95: pct95(stats.markDraw), marksDrawn: L.ln,  marksLaid: L.marks.length, labelBudgets: { drawMs: LABEL_DRAW_BUDGET_MS, layoutMs: LABEL_LAYOUT_BUDGET_MS }, heapMB: heapMB(), density: layers.density, zoomLevel: zoomLevel() }),
+       // Phase 1c, for the suites and the console
+       study: { enabled: () => !!(SU && AS), ready: () => ST.ready, mode: () => ST.mode, setMode: setStudyMode, open: () => ST.open, setOpen: setStudyOpen, summary: () => (ST.ready ? Object.assign(AS.summary(ST.st, ST.mode, ST.flags), { studiedCards: ST.st.cards.length, studiedPlaces: ST.st.all.size, noPlace: ST.st.noPlace, total: ST.st.total }) : null),

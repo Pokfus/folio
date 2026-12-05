@@ -131,6 +131,12 @@
   const SLOT_TINT_NIGHT = ["#ffd08a", "#ffb3a8", "#c2e4ac", "#e2cbf6", "#f4e49a"];
   const SLOT_ALPHA = 0.78, SLOT_ALPHA_DARK = 0.85;   // a state's fill over the land: enough for a flat colour, a little relief still showing through
   const SLOT_DIM_ALPHA = 0.55;   // every other state while one is selected: grey, at this share of its alpha
+  /* THE EDGE INK (2026-12-05, the owner: "I dislike the strong black outline that all states and coastlines have, make the borders more subtle for non-highlighted areas"):
+     Spotlight's near-black border and coast ink (2026-12-04) moved EDGE_SOFT of the way toward the theme's land, every border, coast and past year's border alike; the
+     highlighted outlines (a selection's, a window's shaded place, a war side's) draw their own line and are unchanged */
+  /* by day toward the land; at night toward the theme's light ink, because a dark theme's fills (its slot colours and greys) are LIGHT over a dark land, and a line moved toward that land stayed black on them */
+  const EDGE_SOFT = { light: 0.45, dark: 0.3 };
+  const edgeInk = (dark, land, ink) => { const k = dark ? EDGE_SOFT.dark : EDGE_SOFT.light, c = dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255], t = dark ? ink : land; return [0, 1, 2].map((j) => c[j] + (t[j] - c[j]) * k); };
   const HIST_BORDER_W = 1.0;   // CSS px: a past year's borders, dark — the coast's width, so a state's outline is ONE line, land and sea (2026-12-04, the owner: "land borders on historical maps are extra thick while coastal borders are non-existent"; 1.4 that morning, 1.1 from 2026-11-29)
   const HIST_DIM_MAP = 0.88;   // 2026-11-29, on request ("countries should be contrasted from stateless areas by those stateless areas being slightly darker on historical maps"): on Map and Full the land no state or people covers in a past year is slightly darker — the borders went back to 1.1 px at the same time; Personal keeps HIST_DIM
   const HIST_DIM = 0.5;   // 2026-10-18: the land no state or people covers in a past year is drawn at half its luminance (the owner's 50 %; v1's Full Atlas measured 0.78, outside the 10 points that would have kept its number), on the Atlas page only — a card window and Find it never darken; since 2026-10-25 the Personal Atlas only (its undiscovered ground), never Map or Full
@@ -240,7 +246,7 @@
     let riverDark = dim(RIVER_DARK_F); for (let f = RIVER_DARK_F; f < 1 && (ratio(riverDark, land) < 3 || ratio(riverDark, ocean) < 3); f += 0.02) riverDark = dim(Math.min(1, f + 0.02));
     return {
       ocean, lake: ocean,
-      land, coast: dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255] /* the border's dark ink (2026-12-04): the coast was a pale grey that vanished beside the dark borders */, border: dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255] /* Spotlight (2026-12-04, third pass): the dark border of the slot colours, on every map */, admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
+      land, coast: edgeInk(dark, land, ink) /* the border's ink (2026-12-04): the coast was a pale grey that vanished beside the dark borders */, border: edgeInk(dark, land, ink) /* Spotlight (2026-12-04, third pass): the dark border of the slot colours, on every map */, admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
       river: dark ? riverDark : [31 / 255, 122 / 255, 170 / 255], waterInk, lakeShore: dark ? mix(ocean, paper, 0.3) : mix(ocean, ink, 0.35),
       halo: dark ? mix(paper2, indigo, 0.6) : mix(paper, indigo, 0.35), grat: ink, selected: mix(paper, ochre, 0.55),
     };
@@ -1403,12 +1409,23 @@
     /* the rail's scale: piecewise linear with the knee (Q-T2 a) */
     const railX = (y) => (y <= RAIL_KNEE_YEAR ? (y - RAIL_FROM) / (RAIL_KNEE_YEAR - RAIL_FROM) * RAIL_KNEE_X : RAIL_KNEE_X + (y - RAIL_KNEE_YEAR) / (TODAY - RAIL_KNEE_YEAR) * (1 - RAIL_KNEE_X));
     const railYearAt = (x) => (x <= RAIL_KNEE_X ? RAIL_FROM + x / RAIL_KNEE_X * (RAIL_KNEE_YEAR - RAIL_FROM) : RAIL_KNEE_YEAR + (x - RAIL_KNEE_X) / (1 - RAIL_KNEE_X) * (TODAY - RAIL_KNEE_YEAR));
+    /* the history's bytes as they arrive (2026-12-05, on request: a card window waiting for its borders said nothing): `time.histGot` / `time.histTotal`, read by a window's loading bar through
+       the hub's `historyProgress()`. A response with no Content-Length (or no stream) is read whole and the bar stays indeterminate. */
+    async function readCounted(res) {
+      const total = Number(res.headers.get("Content-Length")) || 0;
+      if (!res.body || !total) return res.arrayBuffer();
+      time.histTotal = total; time.histGot = 0;
+      const reader = res.body.getReader(), chunks = []; let got = 0;
+      for (;;) { const { done, value } = await reader.read(); if (done) break; chunks.push(value); got += value.length; time.histGot = got; }
+      const u8 = new Uint8Array(got); let o = 0; for (const c of chunks) { u8.set(c, o); o += c.length; }
+      return u8.buffer;
+    }
     function startHistory() {
       histStarted = true; time.histStarted = true;
       railNote.hidden = false; railNote.textContent = "Loading the years…";   // the quiet loading state: never a blank rail while the file is on its way
       const t = performance.now();
       const SLICE = histKind !== "full", file = histKind === "wars" ? "history-wars.bin" : histKind === "ww2" ? "history-ww2.bin" : "history.bin", url = opts.historyUrl || "atlas/data/" + file;
-      (FILE ? loadTwin(file, histKind === "wars" ? "the states of the wars" : histKind === "ww2" ? "the Second World War" : "the borders of the past") : fetch(url).then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return res.arrayBuffer(); })).then((buffer) => {
+      (FILE ? loadTwin(file, histKind === "wars" ? "the states of the wars" : histKind === "ww2" ? "the Second World War" : "the borders of the past") : fetch(url).then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return readCounted(res); })).then((buffer) => {
         if (disposed) return;
         time.loadMs = Math.round(performance.now() - t); time.bytes = buffer.byteLength;
         postToWorker({ type: "history", buffer });
@@ -1589,7 +1606,7 @@
       warRGB = { victor: dark ? mix(hsl(138, 0.6, 0.55), paper, 0.08) : mix(hsl(138, 0.62, 0.34), ink, 0.1), loser: dark ? mix(hsl(4, 0.75, 0.6), paper, 0.08) : mix(hsl(4, 0.72, 0.44), ink, 0.1) };
       // the borders of a past year: 2026-10-25 (the owner's phone: "I do not see the borders between states") from 0.58 / 0.35 of the ink and 1.1 px to 0.8 / 0.6 and 1.6 px, so they
       // hold against the relief; the peoples' stipple keeps the old, lighter ink
-      histBorderCss = dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255];   /* Spotlight's dark border (2026-12-04), on every map, the windows included since the third pass the same day (a window kept 0.58 of the ink until then) */  presInk = dark ? mix(paper, ink, 0.35) : mix(paper, ink, 0.58); histBorderStyle();   // 2c: the presences' stipple follows the theme too (screen on a dark one, multiply on a light one)
+      histBorderCss = edgeInk(dark, mix(paper, ink, 0.10), ink);   /* Spotlight's dark border (2026-12-04), on every map, the windows included since the third pass the same day (a window kept 0.58 of the ink until then) */  presInk = dark ? mix(paper, ink, 0.35) : mix(paper, ink, 0.58); histBorderStyle();   // 2c: the presences' stipple follows the theme too (screen on a dark one, multiply on a light one)
       void paper;
     }
     /* Phase 2d: a side's ground is tinted by its ROLE in the year (victor green, loser red; the legend says so). The tint replaces the entity's own slot colour, so a
@@ -1635,9 +1652,15 @@
     time.spot = { grey: false, present: true };
     const pageFill = () => !time.gameMask && !spotOff;
     const slotRGB = (i) => { const k = slotOf(i); return k < 0 ? null : root.AtlasGL.hex2rgb((histDark ? SLOT_NIGHT : SLOT_DAY)[k]); };
-    const greyOf = (c) => { const l = 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; return mix([l, l, l], palette.land, 0.25); };
-    const dimmedBySel = (i) => time.selected >= 0 && ownEnt(i) !== time.selected;
-    const slotColour = (i) => { if (!pageFill()) return null; const c = slotRGB(i); return c ? (dimmedBySel(i) || (EMBED && time.spot.grey) ? greyOf(c) : c) : null; };
+    /* ONE GREY (2026-12-05, the owner: "when states are greyed out, they all have the same shade of grey"): the grey was each slot's own luminance, so the five slots gave five
+       greys; it is now the MEAN luminance of the theme's five slots, the same for every state, blended a quarter toward the land as before (`c` is ignored) */
+    const greyOf = () => { const S = (histDark ? SLOT_NIGHT : SLOT_DAY).map((h) => root.AtlasGL.hex2rgb(h)); let l = 0; for (const c of S) l += 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; l /= S.length; return mix([l, l, l], palette.land, 0.25); };
+    /* MONOCHROME (2026-12-05, the owner: "change all the colored country maps to the monochrome grey country maps (except when a state is highlighted)"): every state
+       and country is the one grey, on the page and in every window and game; only the SELECTED state on the page shows its slot colour (the slots are still assigned, so a
+       selection never paints two neighbours alike and its Poster keeps its deep colour). A window's own highlight is its tint (TINT_SEL, the war and members tints), not a slot. */
+    const litBySel = (i) => !EMBED && time.selected >= 0 && ownEnt(i) === time.selected;
+    const dimmedBySel = () => false;   // monochrome: ONE grey at the slot alpha everywhere — the page's past states, today's countries (setFaceBase) and every window alike (SLOT_DIM_ALPHA is no longer used)
+    const slotColour = (i) => { if (!pageFill()) return null; const c = slotRGB(i); return c ? (litBySel(i) ? c : greyOf(c)) : null; };
     let debugFill = null;   // the suites only (test-atlas-review.js): a visible fill in place of the neutral, so a fold or a crack in a mesh can still be read off the pixels
     const entColour = (i) => time.gameMask ? (gameColourOf(i) || [0, 0, 0]) : gameColourOf(i) || warColourOf(i) || debugFill || slotColour(i) || (!EMBED && time.selected === i ? SEL_GOLD.rgb : palette.land);   // a war window: the states that did not fight are plain land, so a green or a red on the map is a side
     /* A STATE HAS NO FILL (2026-10-18 c; the owner's phone: "states, instead of having a grey hue, should have no hue at all"). Until now a state was the land colour at
@@ -1708,8 +1731,12 @@
       for (let f = 0; f < faceEntity.length; f++) {
         const k = slots.get(modernCountry[f]); if (k == null) continue;
         if (pers) { const e = ents[faceEntity[f]]; if (!(e && (ST.flags.get(e.id) === 2 || (e.parent && ST.flags.get(e.parent) === 2)))) continue; }
-        const lit = !allGrey && (selE < 0 || faceEntity[f] === selE || modernCountry[f] === selE);
-        base.set(f, lit ? rgbs[k] : greyOf(rgbs[k]));
+        const lit = !allGrey && selE >= 0 && (faceEntity[f] === selE || modernCountry[f] === selE);   // monochrome (2026-12-05): only the selected country keeps its slot
+        /* an admin-1 unit (a face whose entity has a parent: the core's US, Chinese, Russian and British units) lies OVER its country's own face, and the renderer's tint pass
+           lays both at the slot alpha, so those four countries read a tone apart from every other (2026-12-05, the owner on ps-071: "the modern UK and Russia areas displayed
+           with a brighter filled in area than other countries"); the child keeps the colour for the opaque face pass, flagged `a1` so the tint pass lays it once, by the country */
+        const c = lit ? rgbs[k] : greyOf(rgbs[k]), e = ents[faceEntity[f]];
+        base.set(f, e && e.parent ? Object.assign(c.slice(), { a1: 1 }) : c);
       }
       R.setFaceBase(base, histDark ? SLOT_ALPHA_DARK : SLOT_ALPHA); invalidate();
     }
@@ -2588,7 +2615,8 @@
         ctx.save(); ctx.shadowColor = histDark ? "rgba(0,0,0,0.7)" : "rgba(0,0,0,0.38)"; ctx.shadowOffsetY = 5; ctx.shadowBlur = 10; ctx.fillStyle = "#000"; ctx.fill("evenodd"); ctx.restore();
         ctx.save(); ctx.globalCompositeOperation = "destination-out"; ctx.fill("evenodd"); ctx.restore();
       }
-      ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.lineWidth = 2.4; ctx.strokeStyle = histDark ? "#ffffff" : "#1b1712";
+      ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.lineWidth = 1.2; ctx.strokeStyle = "#ffffff";   // 1.2 px (2026-12-05, the owner: half as thick as the 2.4 it was)
+        // white in every theme (2026-12-05, the owner: "highlighted areas should have a white outline, not black")
       ctx.stroke(); ctx.restore();
     }
     function drawLabels() {
@@ -3614,7 +3642,7 @@
       && (!view.relief.on || !reliefStarted || reliefFailed || (!!reliefIndex && R.reliefLoaded("0") && view.relief.tiles.every((k) => R.reliefLoaded(k)) && reliefTiles.pending.size === 0
         && view.relief.detail.every((k) => R.reliefDetailLoaded(k)) && detailTiles.pending.size === 0));
     const waterSettled = () => (!waterStarted || waterFailed || (!!waterHeader && R.waterLevelLoaded(2))) && landChangesSettled();
-    const controller = { embed: EMBED ? { plan: () => plan(), layout: () => layout(), setRes: (sc) => setRes(sc), el, setHook: (f) => { embedHook = f; }, startAdmin1: () => ensureAdmin1(), startPack: (name) => { ensurePack(name); }, packState: (name) => { const P = packs.get(name); return !P ? null : P.failed ? "failed" : P.ready ? "ready" : "loading"; }, packRings: (name, ids, y, level, cb) => packRings(name, ids, y, level, cb), admin1FacesOf: (id) => admin1FacesOf(id), setAdmin1Tints: (map) => setAdmin1Tints(map), setAdmin1Mask: (set) => setAdmin1Mask(set), admin1Settled: (level) => admin1Settled(level), admin1Failed: () => adm1.failed, admin1Ready: () => !!(adm1.ready && adm1.faceEntity), webgl: !STATIC2D, base: () => base, size: () => [cssW, cssH], rotation: () => { rotation(); return view.rot; }, startHistory: (kind) => ensureHistory(kind), historyKind: () => (histStarted ? histKind : null), historyFailed: () => !!time.failed /* the history file did not arrive (a refused fetch; the file copy of the site has no twin of the whole history): a window that cannot be drawn without it says so (atlas-windows.js `pastLayer`, 2026-11-19) */, warFrame: (id, short, share) => warFrame(id, short, share), warSides: (id, year) => warSidesOf(id, year), statesAt: (y) => statesAt(y), entityRings: (ids, y, level, cb) => entityRings(ids, y, level, cb), faceAnchors: (faces, cb, near) => faceAnchors(faces, cb, near), warColours: () => ({ victor: warRGB.victor.slice(), loser: warRGB.loser.slice() }), refreshPresence: () => refreshPresence(), setTints: (map) => { time.gameTints = map && map.size ? map : null; if (time.view && !time.fade && time.presEnts && time.presEnts.length) time.view.pfaces = presenceDraw(null, 1); if (time.hist) { uploadStyle(); invalidate(); } }, kindOfId: (id) => { const i = time.hist ? entityIndexOfId(id) : -1; const e = i >= 0 && time.ents[i]; return e ? e.kind : null; }, setSpot: (grey, present) => { grey = !!grey; present = !!present; if (time.spot.grey === grey && time.spot.present === present) return; time.spot = { grey, present }; refreshModernBase(); if (time.hist) restyleHist(); invalidate(); }, setFlat: (on) => { on = !!on; if (!!layers.flat !== on || flatBorderOn !== on) { layers.flat = on; flatBorderOn = on; histBorderStyle(); if (time.hist) { restyleHist(); invalidate(); } } }, setMask: (map) => { if (map) { if (!time.gameMask) time.gameStash = time.gameTints; time.gameTints = map; time.gameMask = true; } else if (time.gameMask) { time.gameTints = time.gameStash; time.gameStash = null; time.gameMask = false; } histBorderStyle(); restyleHist(); },
+    const controller = { embed: EMBED ? { plan: () => plan(), layout: () => layout(), setRes: (sc) => setRes(sc), el, setHook: (f) => { embedHook = f; }, startAdmin1: () => ensureAdmin1(), startPack: (name) => { ensurePack(name); }, packState: (name) => { const P = packs.get(name); return !P ? null : P.failed ? "failed" : P.ready ? "ready" : "loading"; }, packRings: (name, ids, y, level, cb) => packRings(name, ids, y, level, cb), admin1FacesOf: (id) => admin1FacesOf(id), setAdmin1Tints: (map) => setAdmin1Tints(map), setAdmin1Mask: (set) => setAdmin1Mask(set), admin1Settled: (level) => admin1Settled(level), admin1Failed: () => adm1.failed, admin1Ready: () => !!(adm1.ready && adm1.faceEntity), webgl: !STATIC2D, base: () => base, size: () => [cssW, cssH], rotation: () => { rotation(); return view.rot; }, startHistory: (kind) => ensureHistory(kind), historyKind: () => (histStarted ? histKind : null), historyProgress: () => (time.histTotal ? Math.min(1, (time.histGot || 0) / time.histTotal) : null), historyFailed: () => !!time.failed /* the history file did not arrive (a refused fetch; the file copy of the site has no twin of the whole history): a window that cannot be drawn without it says so (atlas-windows.js `pastLayer`, 2026-11-19) */, warFrame: (id, short, share) => warFrame(id, short, share), warSides: (id, year) => warSidesOf(id, year), statesAt: (y) => statesAt(y), entityRings: (ids, y, level, cb) => entityRings(ids, y, level, cb), faceAnchors: (faces, cb, near) => faceAnchors(faces, cb, near), warColours: () => ({ victor: warRGB.victor.slice(), loser: warRGB.loser.slice() }), refreshPresence: () => refreshPresence(), setTints: (map) => { time.gameTints = map && map.size ? map : null; if (time.view && !time.fade && time.presEnts && time.presEnts.length) time.view.pfaces = presenceDraw(null, 1); if (time.hist) { uploadStyle(); invalidate(); } }, kindOfId: (id) => { const i = time.hist ? entityIndexOfId(id) : -1; const e = i >= 0 && time.ents[i]; return e ? e.kind : null; }, setSpot: (grey, present) => { grey = !!grey; present = !!present; if (time.spot.grey === grey && time.spot.present === present) return; time.spot = { grey, present }; refreshModernBase(); if (time.hist) restyleHist(); invalidate(); }, setFlat: (on) => { on = !!on; if (!!layers.flat !== on || flatBorderOn !== on) { layers.flat = on; flatBorderOn = on; histBorderStyle(); if (time.hist) { restyleHist(); invalidate(); } } }, setMask: (map) => { if (map) { if (!time.gameMask) time.gameStash = time.gameTints; time.gameTints = map; time.gameMask = true; } else if (time.gameMask) { time.gameTints = time.gameStash; time.gameStash = null; time.gameMask = false; } histBorderStyle(); restyleHist(); },
         lonLatAt: (x, y) => { const p = unproject(x, y); return p ? [p.lon, p.lat] : null; },
         /* the entity ids under a point in the year the controller is at — Find-it's ID-pass scoring: the states (a contested face's two claimants too) in a past year, the country or admin-1 unit in a present one */
         idsAt: (x, y) => {
@@ -3675,7 +3703,7 @@
       // one CSS row of the GL canvas as [r,g,b,a,…] per CSS pixel (one render, one readback — a scan by pixelAt would render once per pixel)
       pixelRow: (y) => { const g = R.gl; if (!g) return null; R.render(view); const d = Math.min(2, (window.devicePixelRatio || 1) * resScale); const w = g.drawingBufferWidth; const row = new Uint8Array(w * 4); g.readPixels(0, g.drawingBufferHeight - 1 - Math.round(y * d), w, 1, g.RGBA, g.UNSIGNED_BYTE, row); const n = Math.floor(w / d); const out = new Array(n * 4); for (let i = 0; i < n; i++) { const j = Math.round(i * d) * 4; out[i * 4] = row[j]; out[i * 4 + 1] = row[j + 1]; out[i * 4 + 2] = row[j + 2]; out[i * 4 + 3] = row[j + 3]; } return out; },
       pixelAt: (x, y) => { const g = R.gl; if (!g) return null; R.render(view); const d = Math.min(2, (window.devicePixelRatio || 1) * resScale); const px = new Uint8Array(4); g.readPixels(Math.round(x * d), g.drawingBufferHeight - 1 - Math.round(y * d), 1, 1, g.RGBA, g.UNSIGNED_BYTE, px); return [px[0], px[1], px[2], px[3]]; },
-      parseYear, fmtYear, railX, railYearAt, histColour: (id) => { const i = entityIndexOfId(id); return i < 0 ? null : entColour(i); }, spotlight: (on) => { spotOff = !on; if (time.hist) restyleHist(); refreshModernBase(); invalidate(); }, histSlot: (id) => { const i = entityIndexOfId(id); return i < 0 ? -1 : slotOf(i); },
+      parseYear, fmtYear, railX, railYearAt, histColour: (id) => { const i = entityIndexOfId(id); return i < 0 ? null : entColour(i); }, spotlight: (on) => { spotOff = !on; if (time.hist) restyleHist(); refreshModernBase(); invalidate(); }, histSlot: (id) => { const i = entityIndexOfId(id); return i < 0 ? -1 : slotOf(i); }, histFill: (id) => { const i = entityIndexOfId(id); const c = i < 0 ? null : slotColour(i); return c ? "#" + c.map((v) => Math.round(v * 255).toString(16).padStart(2, "0")).join("") : null; },   // monochrome (2026-12-05): the colour a state is filled with — the one grey, or its slot's when it is the selection
       /* Phase 2b, for the suites: the colouring over every epoch, the label contrast per theme, the largest face on screen */
       /* 2026-10-18: the fills. `fillAudit` — every alive entity's fill in the year against the one neutral (the land colour); `contrastAudit` — the label ink against the
          neutral fill and against the darker land no state covers, in the theme the page is in (test-atlas-time.js runs it over every theme) */
@@ -3688,7 +3716,7 @@
         for (const a of time.alive) { if (seen.has(a.ent)) continue; seen.add(a.ent); if (warColourOf(a.ent) || time.selected >= 0) continue; const want = slotColour(a.ent) || land, c = entColour(a.ent); if (c.every((v, k) => Math.abs(v - want[k]) < 1 / 255)) same++; else differing.push(time.ents[a.ent].id); if (isBare(a.ent)) bare++; const k = slotOf(a.ent); if (k >= 0) slots[k]++; }
         const owner = new Map(), clashes = new Set();
         if (time.faceArcOff) for (const a of time.alive) { const ei = ownEnt(a.ent); if (slotOf(ei) < 0) continue; for (let k = time.faceArcOff[a.face]; k < time.faceArcOff[a.face + 1]; k++) { const arc = time.faceArcs[k], o = owner.get(arc); if (o == null) owner.set(arc, ei); else if (o !== ei && slotOf(o) === slotOf(ei)) clashes.add([time.ents[o].id, time.ents[ei].id].sort().join("|")); } }
-        return { entities: seen.size, neutral: land.slice(), same, bare, differing, slots, clashes: [...clashes], slotColours: (histDark ? SLOT_NIGHT : SLOT_DAY).slice(), slotAlpha: histDark ? SLOT_ALPHA_DARK : SLOT_ALPHA, presInk: presInk.slice() };   // `bare` (2026-10-18 c): the states drawn with NO fill — every one of them but a war side's, the selection and a game's tint
+        return { entities: seen.size, neutral: land.slice(), same, bare, differing, slots, clashes: [...clashes], slotColours: (histDark ? SLOT_NIGHT : SLOT_DAY).slice(), grey: "#" + greyOf().map((v) => Math.round(v * 255).toString(16).padStart(2, "0")).join(""), slotAlpha: histDark ? SLOT_ALPHA_DARK : SLOT_ALPHA, presInk: presInk.slice() };   // `bare` (2026-10-18 c): the states drawn with NO fill — every one of them but a war side's, the selection and a game's tint
       },
       contrastAudit: () => {
         const pal = readPalette(); const landC = pal.land, dim = landC.map((v) => v * HIST_DIM);

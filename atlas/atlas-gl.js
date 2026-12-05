@@ -285,7 +285,11 @@
     uniform float uHatch; uniform vec3 uHatchB;   // a contested face: stripes of its two claimants' colours, in screen space
     /* uMul (2026-12-04, the owner: "I can hardly see the relief map within greyed or colored countries"): with relief on, a fill is laid as a MULTIPLY — the
        frame's colour × mix(1, fill ÷ land, alpha), under the blend (DST_COLOR, SRC_COLOR) = 2 · dst · src, hence the half — so on flat land it is exactly the
-       colour it is without relief and every shade of the hillshade stays under it */
+       colour it is without relief and every shade of the hillshade stays under it.
+       2026-12-05 (the owner: "way too excessively contrasted in some places"): a multiply BRIGHTENS where the fill is lighter than the land — a dark theme's greys over its
+       dark ramp, up to 2× — and the light uplands clipped to white. Now TWO passes per channel: uMul 1, a multiply by min(1, fill ÷ land) (blend DST_COLOR, ZERO) — the
+       channels the fill darkens, exactly as before; uMul 2, a SCREEN by max(0, (fill − land) ÷ (1 − land)) (blend ONE, ONE_MINUS_SRC_COLOR) — the channels it lightens,
+       out = dst + s·(1 − dst), which never passes 1. Flat land (dst = land) is still exactly the fill in every channel; the hillshade is kept, never clipped */
     uniform float uMul; uniform vec3 uLand;
     out vec4 o;
     void main() {
@@ -299,10 +303,10 @@
       if (uUseFlat > 0.5) { o = vec4(uFlat.rgb * uFlat.a, uFlat.a); return; }   // lakes: one colour, no style texel
       vec4 s = texelFetch(uStyle, ivec2(id & 255, id >> 8), 0);
       if (s.a < 0.002) discard;
-      if (s.a < 0.006) { o = uMul > 0.5 ? vec4(0.5, 0.5, 0.5, 1.0) : vec4(0.0); return; }   // a state with NO fill (BARE_ALPHA in atlas.js, 2026-10-18 c): nothing is drawn, but the fragment is not discarded, so the stencil still says HIST
+      if (s.a < 0.006) { o = uMul > 1.5 ? vec4(0.0, 0.0, 0.0, 1.0) : uMul > 0.5 ? vec4(1.0) : vec4(0.0); return; }   // a state with NO fill (BARE_ALPHA in atlas.js, 2026-10-18 c): nothing is drawn, but the fragment is not discarded, so the stencil still says HIST
       vec3 c = s.rgb;
       if (uHatch > 0.5) { float d = mod(gl_FragCoord.x + gl_FragCoord.y, 12.0); c = d < 6.0 ? s.rgb : uHatchB; }
-      if (uMul > 0.5) { vec3 r = mix(vec3(1.0), c / max(uLand, vec3(0.03)), s.a); float m = max(r.r, max(r.g, r.b)); if (m > 2.0) r *= 2.0 / m; o = vec4(0.5 * r, 1.0); return; }   // past 2 (a dark theme's land), the ratio is scaled whole, so the hue holds
+      if (uMul > 0.5) { vec3 L = clamp(uLand, vec3(0.03), vec3(0.97)), f = mix(L, c, s.a); o = uMul > 1.5 ? vec4(max((f - L) / (1.0 - L), vec3(0.0)), 1.0) : vec4(min(f / L, vec3(1.0)), 1.0); return; }   // 1: the multiply (darkening channels), 2: the screen (lightening ones)
       o = vec4(c * s.a, s.a);
     }`;
   // the stencil pass: tile extents as triangles on the sphere, colour writes off; only z matters
@@ -548,7 +552,8 @@
     let personal = null, keepTex = null, maskTex = null, styleOverride = null, pGen = 0;
     let relOn = false;   // this frame draws relief: the fills over it multiply (FS_FACE uMul)
     /* the divisor is the land the relief paints, the ramp's sea-level texel (a dark theme's is far lighter than its palette land), so a fill keeps its colour on the lowlands */
-    const mulFill = (P, on) => { gl.uniform1f(P.u.uMul, on ? 1 : 0); if (on) { const L = ramp && ramp.length >= 3 ? [ramp[0] / 255, ramp[1] / 255, ramp[2] / 255] : palette.land; gl.uniform3f(P.u.uLand, L[0], L[1], L[2]); gl.blendFunc(gl.DST_COLOR, gl.SRC_COLOR); } };
+    const mulFill = (P, on) => { gl.uniform1f(P.u.uMul, on ? 1 : 0); if (on) { const L = ramp && ramp.length >= 3 ? [ramp[0] / 255, ramp[1] / 255, ramp[2] / 255] : palette.land; gl.uniform3f(P.u.uLand, L[0], L[1], L[2]); gl.blendFuncSeparate(gl.DST_COLOR, gl.ZERO, gl.ZERO, gl.ONE); } };
+    const mulScreen = (P) => { gl.uniform1f(P.u.uMul, 2); gl.blendFuncSeparate(gl.ONE, gl.ONE_MINUS_SRC_COLOR, gl.ZERO, gl.ONE); };   // the second pass of a fill over the relief (FS_FACE uMul 2)
     const mulDone = (on) => { if (on) gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); };
     let tintTex = null, tintOn = false;   // 2026-10-24: the selected and highlighted faces only, at TINT_ALPHA — laid again over the relief, which otherwise covers their fill (a map card's gold state showed only its outline)
     const TINT_ALPHA = 0.8;
@@ -723,7 +728,8 @@
            colour is; a selected face that has one keeps it (the page greys the others instead of gilding the one) */
         const c = base ? [land[0] + (base[0] - land[0]) * baseAlpha, land[1] + (base[1] - land[1]) * baseAlpha, land[2] + (base[2] - land[2]) * baseAlpha] : i === selected ? sel : hl || land;
         px[4 * i] = c[0] * 255; px[4 * i + 1] = c[1] * 255; px[4 * i + 2] = c[2] * 255; px[4 * i + 3] = hl ? 254 : 255;   // 254: a highlighted face — the second face pass draws only these
-        if (base) { tp[4 * i] = base[0] * 255; tp[4 * i + 1] = base[1] * 255; tp[4 * i + 2] = base[2] * 255; tp[4 * i + 3] = 255 * baseAlpha; tint = true; }
+        if (base && base.a1) { /* an admin-1 unit over its country's face: the country's own face lays the tint once (atlas.js refreshModernBase) */ }
+        else if (base) { tp[4 * i] = base[0] * 255; tp[4 * i + 1] = base[1] * 255; tp[4 * i + 2] = base[2] * 255; tp[4 * i + 3] = 255 * baseAlpha; tint = true; }
         else if (i === selected || hl) { tp[4 * i] = c[0] * 255; tp[4 * i + 1] = c[1] * 255; tp[4 * i + 2] = c[2] * 255; tp[4 * i + 3] = 255; tint = true; }   // the face's own colour, whole: the multiply (FS_FACE uMul) makes it that colour on flat land, the hillshade kept
       }
       const up = (t, b) => {
@@ -809,7 +815,9 @@
       if (flat) { gl.uniform1f(P.u.uUseFlat, 1); gl.uniform4f(P.u.uFlat, flat[0], flat[1], flat[2], 1); } else gl.uniform1f(P.u.uUseFlat, 0);
       gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, styleOverride || styleTex); gl.uniform1i(P.u.uStyle, 0);
       gl.bindVertexArray(vao);
-      for (const [start, count] of visibleRuns(range, cap, rot, radius, cx, cy, margin)) { gl.drawElements(gl.TRIANGLES, count, u16 ? gl.UNSIGNED_SHORT : gl.UNSIGNED_INT, start * (u16 ? 2 : 4)); stats.draws++; stats[counter] += count / 3; }
+      const runs = visibleRuns(range, cap, rot, radius, cx, cy, margin);
+      for (const [start, count] of runs) { gl.drawElements(gl.TRIANGLES, count, u16 ? gl.UNSIGNED_SHORT : gl.UNSIGNED_INT, start * (u16 ? 2 : 4)); stats.draws++; stats[counter] += count / 3; }
+      if (mul) { mulScreen(P); for (const [start, count] of runs) { gl.drawElements(gl.TRIANGLES, count, u16 ? gl.UNSIGNED_SHORT : gl.UNSIGNED_INT, start * (u16 ? 2 : 4)); stats.draws++; } }
       gl.bindVertexArray(null); mulDone(mul); if (mul) gl.uniform1f(P.u.uMul, 0);
     }
     /* a country's face, then the admin-1 faces that overlap it (Phase 4b: a second bucketed list in the same index buffer, drawn after every parent triangle — the order that keeps a selected state whole) */
@@ -828,7 +836,7 @@
       widths[0] = 1.0 * dpr; widths[1] = 0.9 * dpr; widths[2] = 0.8 * dpr; widths[3] = 0.6 * dpr; widths[4] = 0.9 * dpr; widths[5] = 0.6 * dpr; widths[6] = 0; widths[7] = histBorderWidth * dpr;
       if (flat) for (let i = 0; i < 8; i++) widths[i] = flat.width * dpr;
       gl.uniform1fv(P.u.uWidth, widths);
-      gl.uniform1f(P.u.uArcTabOn, 0); gl.uniform1f(P.u.uBorders, view.history && view.history.present === false ? 0 : 1);
+      gl.uniform1f(P.u.uArcTabOn, 0); gl.uniform1f(P.u.uBorders, (view.history && view.history.present === false) || view.borders === false ? 0 : 1);   // view.borders false (2026-12-05): a history collection's locator draws no present-day line (atlas-windows.js histPlain), and the page's Borders switch now holds on WebGL2 too
       const C = flat ? [flat.color, flat.color, flat.color, flat.color, flat.color, flat.color, flat.color, flat.color] : [palette.coast, palette.border, palette.river, palette.lakeShore, palette.border, palette.admin1, palette.border, histBorderColor];
       for (let i = 0; i < 8; i++) { colors[3 * i] = C[i][0]; colors[3 * i + 1] = C[i][1]; colors[3 * i + 2] = C[i][2]; }
       gl.uniform3fv(P.u.uColor, colors);
@@ -976,6 +984,15 @@
         gl.bindVertexArray(m.gpu.vao); gl.drawElements(gl.TRIANGLES, m.gpu.count, m.gpu.u16 ? gl.UNSIGNED_SHORT : gl.UNSIGNED_INT, 0); stats.draws++;
         tris += m.gpu.count / 3; drawn++;
         if (!idPass && hv.strokePx > 0 && m.gpu.coast) strokes.push({ m, f });
+      }
+      if (mul) {   // the screen pass over the same faces (FS_FACE uMul 2); the stencil was marked by the first
+        if (mark) gl.stencilMask(0);
+        mulScreen(P);
+        for (const f of (A1 && hv.fillFaces) || hv.faces) {
+          const m = histMeshFor(f.face, A1 ? view.level : view.historyLevel != null ? view.historyLevel : view.level, S); if (!m) continue;
+          gl.uniform1f(P.u.uHatch, f.hatch ? 1 : 0); if (f.hatch) gl.uniform3f(P.u.uHatchB, f.hatch[0], f.hatch[1], f.hatch[2]);
+          gl.bindVertexArray(m.gpu.vao); gl.drawElements(gl.TRIANGLES, m.gpu.count, m.gpu.u16 ? gl.UNSIGNED_SHORT : gl.UNSIGNED_INT, 0); stats.draws++;
+        }
       }
       gl.bindVertexArray(null);
       gl.uniform1f(P.u.uHatch, 0); gl.uniform1f(P.u.uIdOffset, 0); mulDone(mul); gl.uniform1f(P.u.uMul, 0);

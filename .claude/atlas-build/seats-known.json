@@ -589,16 +589,8 @@
     "cause": "source",
     "years": [
      [
-      1108,
-      1108
-     ],
-     [
-      1157,
-      1157
-     ],
-     [
-      1238,
-      1238
+      1200,
+      1200
      ]
     ],
     "why": "the raw row leaves it 10.3 km outside"

@@ -1,0 +1,2174 @@
+{
+ "cnh-037": {
+  "Menglong": "PRE1800: born in or before 1800"
+ },
+ "cnh-038": {
+  "Lin": "NOMATCH: different person, place or body"
+ },
+ "cnh-059": {
+  "Yao": "NOMATCH: different person, place or body"
+ },
+ "cnh-069": {
+  "Huan": "NOMATCH: different person, place or body"
+ },
+ "cnh-071": {
+  "Wang": "ORIGINATOR: identified oracle bone script"
+ },
+ "cnh-077": {
+  "Legge": "ACTOR: not acting as modern scholar"
+ },
+ "cnh-080": {
+  "Huan": "NOMATCH: different person, place or body"
+ },
+ "cnh-1000": {
+  "Hong": "PRE1800: born before 1800"
+ },
+ "cnh-103": {
+  "Liu": "PRE1800: born in or before 1800"
+ },
+ "cnh-104": {
+  "Liu": "PRE1800: born in or before 1800"
+ },
+ "cnh-191": {
+  "Liu": "NOMATCH: different person, place or body"
+ },
+ "cnh-235": {
+  "Kuan": "PRE1800: born in or before 1800"
+ },
+ "cnh-270": {
+  "Shou": "PRE1800: born in or before 1800"
+ },
+ "cnh-277": {
+  "Shou": "PRE1800: born in or before 1800"
+ },
+ "cnh-283": {
+  "Shou": "PRE1800: born in or before 1800"
+ },
+ "cnh-285": {
+  "Shou": "PRE1800: born in or before 1800"
+ },
+ "cnh-286": {
+  "Shou": "PRE1800: born in or before 1800"
+ },
+ "cnh-291": {
+  "Guanzhong": "PRE1800: born in or before 1800"
+ },
+ "cnh-314": {
+  "Wang": "NOMATCH: place or organisation, not a person"
+ },
+ "cnh-321": {
+  "Xuanling": "PRE1800: born in or before 1800"
+ },
+ "cnh-331": {
+  "Shou": "PRE1800: born in or before 1800"
+ },
+ "cnh-335": {
+  "Shou": "PRE1800: born in or before 1800"
+ },
+ "cnh-423": {
+  "Tao": "PRE1800: born before 1800"
+ },
+ "cnh-444": {
+  "Chun": "PRE1800: born before 1800"
+ },
+ "cnh-498": {
+  "Zongyi": "PRE1800: born before 1800"
+ },
+ "cnh-499": {
+  "Zhen": "PRE1800: born before 1800"
+ },
+ "cnh-524": {
+  "Youguang": "PRE1800: born before 1800"
+ },
+ "cnh-542": {
+  "Xiuchu": "PRE1800: born before 1800"
+ },
+ "cnh-552": {
+  "Yun": "PRE1800: born before 1800",
+  "Xixiong": "PRE1800: born before 1800"
+ },
+ "cnh-553": {
+  "Wang": "NOMATCH: different person than the one cited"
+ },
+ "cnh-568": {
+  "Guifen": "ACTOR: participant/official/writer of the time"
+ },
+ "cnh-569": {
+  "Carl": "ACTOR: participant/official/writer of the time"
+ },
+ "cnh-605": {
+  "Dewey": "ACTOR: participant/official/writer of the time"
+ },
+ "cnh-657": {
+  "Shaoqi": "ACTOR: participant/official/writer of the time"
+ },
+ "cnh-669": {
+  "Shaoqi": "ACTOR: participant/official/writer of the time"
+ },
+ "cnh-684": {
+  "International": "ACTOR: organisation, not a scholar"
+ },
+ "cnh-719": {
+  "Wallace": "ACTOR: participant/official/writer of the time"
+ },
+ "cnh-729": {
+  "Fund": "ACTOR: organisation, not a scholar"
+ },
+ "cnh-736": {
+  "Zhiji": "PRE1800: born before 1800"
+ },
+ "cnh-753": {
+  "Little": "ACTOR: participant/official/writer of the time"
+ },
+ "cnh-754": {
+  "Wang": "NOMATCH: different person than the one cited"
+ },
+ "cnh-758": {
+  "Lin": "NOMATCH: different person than the one cited"
+ },
+ "cnh-759": {
+  "Lin": "PRE1800: born before 1800",
+  "Doolittle": "ACTOR: participant/official/writer of the time"
+ },
+ "cnh-770": {
+  "Chen": "NOMATCH: different person than the one cited"
+ },
+ "cnh-772": {
+  "Chengdu": "ACTOR: organisation, not a scholar"
+ },
+ "cnh-783": {
+  "Tibetan": "NOMATCH: different person than the one cited"
+ },
+ "cnh-802": {
+  "Sixie": "PRE1800: born before 1800"
+ },
+ "cnh-812": {
+  "Bird": "ACTOR: participant/official/writer of the time",
+  "Blakiston": "ACTOR: participant/official/writer of the time"
+ },
+ "cnh-813": {
+  "Chen": "NOMATCH: different person than the one cited"
+ },
+ "cnh-815": {
+  "Hosie": "ACTOR: participant/official/writer of the time"
+ },
+ "cnh-816": {
+  "Hosie": "ACTOR: participant/official/writer of the time",
+  "Rockhill": "ACTOR: participant/official/writer of the time"
+ },
+ "cnh-820": {
+  "Hunter": "ACTOR: participant/official/writer of the time"
+ },
+ "cnh-824": {
+  "Zongyi": "PRE1800: born before 1800"
+ },
+ "cnh-851": {
+  "Deming": "PRE1800: born before 1800"
+ },
+ "cnh-859": {
+  "Dunyi": "PRE1800: born before 1800"
+ },
+ "cnh-869": {
+  "Yuanlao": "PRE1800: born before 1800"
+ },
+ "cnh-876": {
+  "Hongjing": "PRE1800: born before 1800"
+ },
+ "cnh-878": {
+  "Hong": "PRE1800: born before 1800"
+ },
+ "cnh-893": {
+  "Stein": "ACTOR: participant/official/writer of the time"
+ },
+ "cnh-911": {
+  "Deqing": "PRE1800: born before 1800"
+ },
+ "cnh-917": {
+  "Wade": "ACTOR: diplomat; system name only"
+ },
+ "cnh-920": {
+  "Tong": "PRE1800: born before 1800"
+ },
+ "cnh-923": {
+  "Deqing": "PRE1800: born before 1800"
+ },
+ "cnh-937": {
+  "Stein": "ACTOR: participant/official/writer of the time",
+  "Pelliot": "ACTOR: Paul Pelliot named for coming to Dunhuang and taking manuscripts from Wang Yuanlu; his cave count in sentence 1 is rephrased"
+ },
+ "cnh-950": {
+  "Qichang": "PRE1800: born before 1800",
+  "Wang": "NOMATCH: different person than the one cited"
+ },
+ "cnh-951": {
+  "Yanyuan": "PRE1800: born before 1800"
+ },
+ "cnh-960": {
+  "Jia": "PRE1800: born before 1800"
+ },
+ "cnh-970": {
+  "Defu": "PRE1800: born before 1800"
+ },
+ "cnh-982": {
+  "Stein": "ORIGINATOR: Stein acquired the chart from Cave 17"
+ },
+ "cnh-990": {
+  "Jiazhen": "PRE1800: born before 1800"
+ },
+ "cnh-994": {
+  "Yingxing": "PRE1800: born before 1800",
+  "Hosie": "ACTOR: participant/official/writer of the time"
+ },
+ "cnh-998": {
+  "Shizhen": "PRE1800: born before 1800"
+ },
+ "eg-029": {
+  "Petrie": "ORIGINATOR: Petrie devised sequence dating, Naqada"
+ },
+ "eg-107": {
+  "Associates": "ACTOR: organisation, not a scholar"
+ },
+ "eg-108": {
+  "Associates": "ACTOR: organisation, not a scholar"
+ },
+ "eg-160": {
+  "Oudheden": "ACTOR: organisation, not a scholar"
+ },
+ "eg-343": {
+  "Shelley": "PRE1800: born 1800 or earlier"
+ },
+ "gc-004": {
+  "Zhu": "NOMATCH: different person, place or body"
+ },
+ "gc-005": {
+  "Liu": "NOMATCH: different person, place or body"
+ },
+ "gc-016": {
+  "Chang": "NOMATCH: different person, place or body"
+ },
+ "gc-018": {
+  "Liu": "NOMATCH: different person, place or body"
+ },
+ "gc-030": {
+  "Chang": "NOMATCH: different person, place or body"
+ },
+ "gc-031": {
+  "Chang": "NOMATCH: different person, place or body"
+ },
+ "gc-504": {
+  "Zhu": "NOMATCH: different person, place or body"
+ },
+ "gc-505": {
+  "Wang": "NOMATCH: different person, place or body"
+ },
+ "gc-516": {
+  "Zhu": "NOMATCH: different person, place or body"
+ },
+ "gc-518": {
+  "Wang": "NOMATCH: different person, place or body"
+ },
+ "gc-531": {
+  "Chang": "NOMATCH: different person, place or body"
+ },
+ "gc-801": {
+  "Liu": "NOMATCH: not a person / different match",
+  "Bird": "ACTOR: traveller, writer or participant"
+ },
+ "gc-805": {
+  "Garnier": "ACTOR: traveller, writer or participant"
+ },
+ "gc-806": {
+  "Hunter": "ACTOR: traveller, writer or participant"
+ },
+ "gc-812": {
+  "Bailey": "ACTOR: traveller, writer or participant",
+  "Ward": "ACTOR: traveller, writer or participant"
+ },
+ "gc-813": {
+  "Chen": "NOMATCH: not a person / different match"
+ },
+ "gc-815": {
+  "Zhongyan": "PRE1800: born 1800 or earlier"
+ },
+ "gc-816": {
+  "Zhu": "NOMATCH: not a person / different match"
+ },
+ "gc-817": {
+  "Ward": "ACTOR: traveller, writer or participant"
+ },
+ "gc-821": {
+  "Chengda": "PRE1800: born 1800 or earlier"
+ },
+ "gc-822": {
+  "Liu": "NOMATCH: not a person / different match"
+ },
+ "gc-827": {
+  "Hedin": "ACTOR: traveller, writer or participant"
+ },
+ "gc-829": {
+  "Littledale": "ACTOR: traveller, writer or participant",
+  "Hedin": "ACTOR: traveller, writer or participant"
+ },
+ "gc-830": {
+  "Bird": "ACTOR: traveller, writer or participant"
+ },
+ "gc-832": {
+  "Hosie": "ACTOR: traveller, writer or participant"
+ },
+ "gc-836": {
+  "Colquhoun": "ACTOR: traveller, writer or participant"
+ },
+ "gc-905": {
+  "Little": "ACTOR: traveller, writer or participant",
+  "Bird": "ACTOR: traveller, writer or participant"
+ },
+ "gc-906": {
+  "Hedin": "ACTOR: traveller, writer or participant",
+  "Stein": "ACTOR: explorer and excavator named for digging out the Khotan sites"
+ },
+ "gc-908": {
+  "Qianyi": "PRE1800: born 1800 or earlier",
+  "Xiake": "PRE1800: born 1800 or earlier"
+ },
+ "gc-910": {
+  "Houston": "ACTOR: traveller, writer or participant"
+ },
+ "gc-914": {
+  "Chengda": "PRE1800: born 1800 or earlier",
+  "Little": "ACTOR: traveller, writer or participant"
+ },
+ "gc-915": {
+  "Wang": "NOMATCH: not a person / different match"
+ },
+ "gc-916": {
+  "Xiake": "PRE1800: born 1800 or earlier"
+ },
+ "gc-917": {
+  "Wang": "NOMATCH: not a person / different match"
+ },
+ "gc-918": {
+  "Kawaguchi": "ACTOR: traveller, writer or participant",
+  "Hedin": "ACTOR: traveller, writer or participant",
+  "Thubron": "ACTOR: traveller, writer or participant"
+ },
+ "gc-921": {
+  "Xiake": "PRE1800: born 1800 or earlier"
+ },
+ "gc-922": {
+  "Xiake": "PRE1800: born 1800 or earlier"
+ },
+ "gc-927": {
+  "Ward": "ACTOR: traveller, writer or participant",
+  "Rock": "ACTOR: traveller, writer or participant"
+ },
+ "gc-928": {
+  "Ward": "NOMATCH: not a person / different match"
+ },
+ "gc-929": {
+  "Zhu": "PRE1800: born 1800 or earlier",
+  "Xiake": "PRE1800: born 1800 or earlier"
+ },
+ "gc-930": {
+  "Xiake": "PRE1800: born 1800 or earlier",
+  "Fortune": "ACTOR: traveller, writer or participant",
+  "Hong": "NOMATCH: not a person / different match"
+ },
+ "gc-932": {
+  "Ward": "ACTOR: traveller, writer or participant"
+ },
+ "gc-935": {
+  "Tilman": "ACTOR: traveller, writer or participant",
+  "Hedin": "ACTOR: traveller, writer or participant"
+ },
+ "gc-936": {
+  "Ward": "ACTOR: traveller, writer or participant"
+ },
+ "geo-749": {
+  "Roberts": "ACTOR: participant or contemporary witness"
+ },
+ "geo-801": {
+  "Twain": "ACTOR: participant/official/writer of the time",
+  "Schoolcraft": "ACTOR: participant/official/writer of the time"
+ },
+ "geo-802": {
+  "Guard": "ACTOR: organisation, not a scholar",
+  "Longfellow": "ACTOR: participant/official/writer of the time"
+ },
+ "geo-804": {
+  "Stansbury": "ACTOR: participant/official/writer of the time",
+  "Frémont": "ACTOR: participant/official/writer of the time"
+ },
+ "geo-805": {
+  "Powell": "ACTOR: participant/official/writer of the time"
+ },
+ "geo-806": {
+  "Marquette": "ACTOR: participant/official/writer of the time"
+ },
+ "geo-808": {
+  "Hennepin": "PRE1800: born before 1800",
+  "Canada": "ACTOR: organisation, not a scholar"
+ },
+ "geo-816": {
+  "Frémont": "ACTOR: participant/official/writer of the time",
+  "Twain": "ACTOR: participant/official/writer of the time"
+ },
+ "geo-817": {
+  "House": "ACTOR: organisation, not a scholar"
+ },
+ "geo-832": {
+  "Fitzgerald": "ACTOR: traveller, writer or participant"
+ },
+ "geo-839": {
+  "Fisheries": "NOMATCH: not a person / different match"
+ },
+ "geo-901": {
+  "Bird": "ACTOR: participant/official/writer of the time",
+  "Canada": "ACTOR: organisation, not a scholar"
+ },
+ "geo-902": {
+  "Ives": "ACTOR: participant/official/writer of the time",
+  "Powell": "ACTOR: participant/official/writer of the time"
+ },
+ "geo-904": {
+  "Stuck": "ACTOR: participant/official/writer of the time"
+ },
+ "geo-910": {
+  "Manly": "ACTOR: participant/official/writer of the time"
+ },
+ "geo-911": {
+  "Brewer": "ACTOR: participant/official/writer of the time"
+ },
+ "geo-916": {
+  "Hittell": "ACTOR: traveller, writer or participant",
+  "Whitney": "ACTOR: head of the California Geological Survey whose 1865 verdict on the dome is itself the historical event"
+ },
+ "geo-917": {
+  "Bates": "ACTOR: traveller, writer or participant",
+  "Climb": "NOMATCH: not a person / different match"
+ },
+ "geo-919": {
+  "Dodge": "ACTOR: participant/official/writer of the time"
+ },
+ "geo-920": {
+  "Kephart": "ACTOR: traveller, writer or participant"
+ },
+ "geo-939": {
+  "Hawthorne": "ACTOR: traveller, writer or participant"
+ },
+ "gr-008": {
+  "Evans": "ORIGINATOR: Evans excavated/named Minoan subject"
+ },
+ "gr-010": {
+  "Evans": "ORIGINATOR: Evans excavated/named Minoan subject"
+ },
+ "gr-019": {
+  "Evans": "ORIGINATOR: Evans excavated/named Minoan subject"
+ },
+ "gr-020": {
+  "Evans": "ORIGINATOR: Evans excavated/named Minoan subject"
+ },
+ "gr-022": {
+  "Evans": "ORIGINATOR: Evans excavated/named Minoan subject"
+ },
+ "gr-023": {
+  "Evans": "ORIGINATOR: Evans excavated/named Minoan subject"
+ },
+ "gr-024": {
+  "Evans": "ORIGINATOR: Evans excavated/named Minoan subject"
+ },
+ "gr-030": {
+  "Evans": "ORIGINATOR: Evans excavated/named Minoan subject"
+ },
+ "gr-062": {
+  "Schliemann": "ORIGINATOR: discovered or excavated the answer itself"
+ },
+ "gr-092": {
+  "Tsountas": "ORIGINATOR: discovered or excavated the answer itself"
+ },
+ "gr-790": {
+  "Ampelius": "PRE1800: born in or before 1800"
+ },
+ "gr-924": {
+  "Games": "NOMATCH: place or organisation, not a person"
+ },
+ "gru-015": {
+  "Kennan": "ACTOR: participant or contemporary witness"
+ },
+ "gru-018": {
+  "Murchison": "PRE1800: born in or before 1800"
+ },
+ "gru-026": {
+  "Kennan": "ACTOR: participant or contemporary witness"
+ },
+ "gru-505": {
+  "Kennan": "ACTOR: participant or contemporary witness"
+ },
+ "gru-509": {
+  "Kennan": "ACTOR: participant or contemporary witness"
+ },
+ "gru-520": {
+  "Murchison": "PRE1800: born in or before 1800"
+ },
+ "gru-522": {
+  "Murchison": "PRE1800: born in or before 1800"
+ },
+ "gru-810": {
+  "Melville": "ACTOR: traveller, writer or participant"
+ },
+ "gru-831": {
+  "Nansen": "ACTOR: traveller, writer or participant"
+ },
+ "gru-834": {
+  "Déchy": "ACTOR: traveller, writer or participant"
+ },
+ "gru-901": {
+  "Kennan": "ACTOR: traveller, writer or participant"
+ },
+ "gru-905": {
+  "Kennan": "ACTOR: traveller, writer or participant"
+ },
+ "gru-906": {
+  "Kennan": "ACTOR: traveller, writer or participant"
+ },
+ "gru-907": {
+  "Reserve": "NOMATCH: not a person / different match"
+ },
+ "gru-917": {
+  "Turner": "ACTOR: traveller, writer or participant",
+  "Roerich": "ACTOR: traveller, writer or participant"
+ },
+ "gru-919": {
+  "Kennan": "ACTOR: traveller, writer or participant"
+ },
+ "gru-936": {
+  "Mummery": "ACTOR: traveller, writer or participant",
+  "Cockin": "ACTOR: traveller, writer or participant",
+  "Holder": "ACTOR: traveller, writer or participant",
+  "Woolley": "ACTOR: traveller, writer or participant"
+ },
+ "gw-302": {
+  "Wallace": "ACTOR: participant or witness, not scholar"
+ },
+ "gw-303": {
+  "Wallace": "ACTOR: participant or witness, not scholar"
+ },
+ "gw-304": {
+  "Sibree": "ACTOR: participant or witness, not scholar"
+ },
+ "gw-305": {
+  "Boas": "ACTOR: participant or witness, not scholar"
+ },
+ "gw-308": {
+  "Simpson": "ACTOR: participant or witness, not scholar",
+  "Jenness": "ACTOR: member of the Canadian Arctic Expedition, named for his fieldwork among the Inuinnait in the island's history"
+ },
+ "gw-310": {
+  "Greely": "ACTOR: participant or witness, not scholar",
+  "Sverdrup": "ACTOR: participant or witness, not scholar",
+  "Canada": "NOMATCH: institution, not a person"
+ },
+ "gw-311": {
+  "Wallace": "ACTOR: participant or witness, not scholar"
+ },
+ "gw-312": {
+  "Zealand": "NOMATCH: institution, not a person"
+ },
+ "gw-313": {
+  "Wallace": "ACTOR: participant or witness, not scholar"
+ },
+ "gw-314": {
+  "Zealand": "NOMATCH: institution, not a person"
+ },
+ "gw-315": {
+  "Canada": "NOMATCH: institution, not a person"
+ },
+ "gw-321": {
+  "Capron": "ACTOR: participant or witness, not scholar",
+  "Bird": "ACTOR: participant or witness, not scholar"
+ },
+ "gw-327": {
+  "Canada": "NOMATCH: institution, not a person"
+ },
+ "gw-328": {
+  "Bellingshausen": "PRE1800: born 1800 or earlier"
+ },
+ "gw-329": {
+  "Chile": "NOMATCH: institution, not a person"
+ },
+ "gw-515": {
+  "Stanley": "ACTOR: not acting as modern scholar"
+ },
+ "gw-718": {
+  "Saint-Martin": "NOMATCH: different person, place or body"
+ },
+ "gw-752": {
+  "Winter": "NOMATCH: different person, place or body"
+ },
+ "gw-802": {
+  "Initiative": "NOMATCH: not a person / different match",
+  "Speke": "ACTOR: traveller, writer or participant"
+ },
+ "gw-807": {
+  "Lynch": "ACTOR: traveller, writer or participant"
+ },
+ "gw-809": {
+  "Livingstone": "ACTOR: traveller, writer or participant"
+ },
+ "gw-810": {
+  "Nansen": "ACTOR: traveller, writer or participant",
+  "Canada": "NOMATCH: not a person / different match"
+ },
+ "gw-813": {
+  "Burton": "ACTOR: traveller, writer or participant",
+  "Speke": "ACTOR: traveller, writer or participant"
+ },
+ "gw-818": {
+  "Kennan": "ACTOR: traveller, writer or participant"
+ },
+ "gw-819": {
+  "Exquemelin": "PRE1800: born 1800 or earlier"
+ },
+ "gw-821": {
+  "Shackleton": "ACTOR: traveller, writer or participant"
+ },
+ "gw-827": {
+  "Casement": "ACTOR: traveller, writer or participant",
+  "Livingstone": "ACTOR: traveller, writer or participant",
+  "Stanley": "ACTOR: traveller, writer or participant"
+ },
+ "gw-833": {
+  "Livingstone": "ACTOR: traveller, writer or participant"
+ },
+ "gw-834": {
+  "Burton": "ACTOR: traveller, writer or participant",
+  "Cameron": "ACTOR: traveller, writer or participant",
+  "Stanley": "ACTOR: traveller, writer or participant"
+ },
+ "gw-835": {
+  "Lander": "ACTOR: traveller, writer or participant"
+ },
+ "gw-840": {
+  "Australia": "NOMATCH: not a person / different match"
+ },
+ "gw-841": {
+  "Twain": "ACTOR: traveller, writer or participant"
+ },
+ "gw-842": {
+  "Rockhill": "ACTOR: traveller, writer or participant",
+  "Bird": "ACTOR: traveller, writer or participant"
+ },
+ "gw-843": {
+  "Dickens": "ACTOR: traveller, writer or participant"
+ },
+ "gw-845": {
+  "Canada": "NOMATCH: not a person / different match",
+  "Longfellow": "ACTOR: traveller, writer or participant"
+ },
+ "gw-901": {
+  "Hillary": "ACTOR: traveller, writer or participant"
+ },
+ "gw-903": {
+  "Whymper": "ACTOR: traveller, writer or participant"
+ },
+ "gw-905": {
+  "Herzog": "ACTOR: traveller, writer or participant",
+  "Buhl": "ACTOR: traveller, writer or participant"
+ },
+ "gw-906": {
+  "Krapf": "ACTOR: traveller, writer or participant"
+ },
+ "gw-907": {
+  "Alcock": "ACTOR: traveller, writer or participant"
+ },
+ "gw-912": {
+  "Livingstone": "ACTOR: traveller, writer or participant"
+ },
+ "gw-917": {
+  "Shelley": "PRE1800: born 1800 or earlier"
+ },
+ "gw-918": {
+  "Whymper": "ACTOR: traveller, writer or participant"
+ },
+ "gw-920": {
+  "FitzGerald": "ACTOR: traveller, writer or participant"
+ },
+ "gw-925": {
+  "Stoker": "ACTOR: traveller, writer or participant"
+ },
+ "gw-927": {
+  "Bryce": "ACTOR: traveller, writer or participant"
+ },
+ "gw-928": {
+  "Burnes": "ACTOR: traveller, writer or participant",
+  "Robertson": "ACTOR: traveller, writer or participant",
+  "Streather": "ACTOR: traveller, writer or participant"
+ },
+ "gw-929": {
+  "Tod": "PRE1800: born 1800 or earlier"
+ },
+ "gw-932": {
+  "Australia": "NOMATCH: not a person / different match",
+  "Blaxland": "PRE1800: born 1800 or earlier"
+ },
+ "gw-933": {
+  "Krapf": "ACTOR: traveller, writer or participant",
+  "Mackinder": "ACTOR: traveller, writer or participant"
+ },
+ "gw-940": {
+  "Whitehead": "ACTOR: traveller, writer or participant",
+  "John": "ACTOR: traveller, writer or participant"
+ },
+ "gw-941": {
+  "Bird": "ACTOR: traveller, writer or participant",
+  "Canada": "NOMATCH: not a person / different match"
+ },
+ "gw-942": {
+  "Ives": "ACTOR: traveller, writer or participant",
+  "Powell": "ACTOR: traveller, writer or participant"
+ },
+ "gw-943": {
+  "Houston": "ACTOR: traveller, writer or participant"
+ },
+ "gw-946": {
+  "Stuck": "ACTOR: traveller, writer or participant"
+ },
+ "gw-948": {
+  "Canada": "NOMATCH: not a person / different match"
+ },
+ "in-007": {
+  "Cunningham": "ORIGINATOR: coined, wrote or devised the answer term"
+ },
+ "in-260": {
+  "Chambers": "PRE1800: born 1800 or earlier"
+ },
+ "in-301": {
+  "Barani": "PRE1800: born 1800 or earlier"
+ },
+ "in-302": {
+  "Nizami": "PRE1800: born 1800 or earlier"
+ },
+ "in-303": {
+  "Barani": "PRE1800: born 1800 or earlier"
+ },
+ "in-305": {
+  "Nizami": "PRE1800: born 1800 or earlier"
+ },
+ "in-308": {
+  "Barani": "PRE1800: born 1800 or earlier"
+ },
+ "in-311": {
+  "Barani": "PRE1800: born 1800 or earlier"
+ },
+ "in-312": {
+  "Barani": "PRE1800: born 1800 or earlier"
+ },
+ "in-313": {
+  "Barani": "PRE1800: born 1800 or earlier"
+ },
+ "in-314": {
+  "Barani": "PRE1800: born 1800 or earlier"
+ },
+ "in-315": {
+  "Barani": "PRE1800: born 1800 or earlier"
+ },
+ "in-316": {
+  "Barani": "PRE1800: born 1800 or earlier"
+ },
+ "in-317": {
+  "Barani": "PRE1800: born 1800 or earlier"
+ },
+ "in-319": {
+  "Barani": "PRE1800: medieval chronicler"
+ },
+ "in-320": {
+  "Barani": "PRE1800: medieval chronicler"
+ },
+ "in-321": {
+  "Barani": "PRE1800: medieval chronicler"
+ },
+ "in-322": {
+  "Afif": "PRE1800: medieval courtier chronicler"
+ },
+ "in-323": {
+  "Barani": "PRE1800: medieval chronicler"
+ },
+ "in-324": {
+  "Barani": "PRE1800: medieval chronicler",
+  "Afif": "PRE1800: medieval courtier chronicler"
+ },
+ "in-325": {
+  "Barani": "PRE1800: medieval chronicler",
+  "Afif": "PRE1800: medieval courtier chronicler"
+ },
+ "in-326": {
+  "Barani": "PRE1800: medieval chronicler"
+ },
+ "in-331": {
+  "Barani": "PRE1800: medieval chronicler"
+ },
+ "in-333": {
+  "Yazdi": "PRE1800: 15th-c chronicler",
+  "Ahmad": "PRE1800: 15th-c chronicler"
+ },
+ "in-334": {
+  "Yazdi": "PRE1800: 15th-c chronicler",
+  "Ahmad": "PRE1800: 15th-c chronicler"
+ },
+ "in-335": {
+  "Ahmad": "PRE1800: 15th-c chronicler"
+ },
+ "in-342": {
+  "Nuniz": "PRE1800: 16th-c Portuguese chronicler"
+ },
+ "in-348": {
+  "Nuniz": "PRE1800: 16th-c Portuguese chronicler"
+ },
+ "in-349": {
+  "Nuniz": "PRE1800: 16th-c Portuguese chronicler"
+ },
+ "in-350": {
+  "Nuniz": "PRE1800: 16th-c Portuguese chronicler"
+ },
+ "in-381": {
+  "Tod": "PRE1800: born 1782"
+ },
+ "in-382": {
+  "Tod": "PRE1800: born 1782"
+ },
+ "in-394": {
+  "Linschoten": "PRE1800: born 1563"
+ },
+ "in-410": {
+  "Kipling": "ACTOR: not a scholar here: a participant, witness, explorer or body"
+ },
+ "in-415": {
+  "Yadgar": "PRE1800: 16th-17th c chronicler"
+ },
+ "in-420": {
+  "Tod": "PRE1800: born 1782"
+ },
+ "in-421": {
+  "Tod": "PRE1800: born 1782"
+ },
+ "in-441": {
+  "Hawkins": "PRE1800: 17th-c East India captain"
+ },
+ "in-476": {
+  "Sadiki": "PRE1800: 18th-c chronicler",
+  "Irvine": "ORIGINATOR: William Irvine's history Later Mughals gave the answer term its name"
+ },
+ "in-522": {
+  "Munro": "PRE1800: born 1761, administrator"
+ },
+ "in-526": {
+  "Munro": "PRE1800: born 1761, administrator"
+ },
+ "in-529": {
+  "Sleeman": "PRE1800: born 1788"
+ },
+ "in-530": {
+  "Cunningham": "ACTOR: officer in the war"
+ },
+ "in-542": {
+  "Disraeli": "ACTOR: politician"
+ },
+ "in-544": {
+  "Engels": "ACTOR: contemporary commentator"
+ },
+ "in-546": {
+  "Inglis": "ACTOR: siege diarist"
+ },
+ "in-550": {
+  "Disraeli": "ACTOR: politician",
+  "Azad": "ACTOR: politician"
+ },
+ "in-553": {
+  "Curzon": "ACTOR: not a scholar here: a participant, witness, explorer or body"
+ },
+ "in-554": {
+  "Banerjea": "ACTOR: nationalist leader"
+ },
+ "in-556": {
+  "Roberts": "ACTOR: commander-in-chief"
+ },
+ "in-557": {
+  "Roberts": "ACTOR: commander-in-chief",
+  "MacMunn": "ACTOR: army officer"
+ },
+ "in-561": {
+  "Stephen": "ACTOR: legislator"
+ },
+ "in-563": {
+  "Prinsep": "PRE1800: born 1792"
+ },
+ "in-565": {
+  "Banerjea": "ACTOR: nationalist leader"
+ },
+ "in-568": {
+  "Digby": "ACTOR: journalist"
+ },
+ "in-569": {
+  "Digby": "ACTOR: journalist"
+ },
+ "in-570": {
+  "McNeill": "ACTOR: official inquiry",
+  "Lal": "ACTOR: official inquiry",
+  "Curzon": "ACTOR: not a scholar here: a participant, witness, explorer or body"
+ },
+ "in-585": {
+  "Calvert": "ACTOR: colonial official",
+  "Darling": "ACTOR: colonial official",
+  "Chirol": "ACTOR: journalist"
+ },
+ "in-586": {
+  "Darling": "ACTOR: colonial official"
+ },
+ "in-592": {
+  "Pant": "ACTOR: politician"
+ },
+ "in-604": {
+  "Byron": "ACTOR: travel writer"
+ },
+ "in-605": {
+  "Chirol": "ACTOR: journalist"
+ },
+ "in-606": {
+  "Banerjea": "ACTOR: nationalist leader",
+  "Chirol": "ACTOR: journalist",
+  "Strachey": "ACTOR: administrator",
+  "Rai": "ACTOR: nationalist leader"
+ },
+ "in-607": {
+  "Sastri": "ACTOR: Brahmo leader, participant"
+ },
+ "in-610": {
+  "Sastri": "ACTOR: Brahmo leader, participant",
+  "Banerjea": "ACTOR: nationalist leader"
+ },
+ "in-624": {
+  "Rai": "ACTOR: nationalist leader"
+ },
+ "in-625": {
+  "Morley": "ACTOR: Secretary of State"
+ },
+ "in-627": {
+  "Morley": "ACTOR: Secretary of State"
+ },
+ "in-629": {
+  "Rai": "ACTOR: nationalist leader"
+ },
+ "in-633": {
+  "Curtis": "ACTOR: official, reforms author"
+ },
+ "in-636": {
+  "Doke": "ACTOR: contemporary biographer, witness"
+ },
+ "in-637": {
+  "Polak": "ACTOR: participant"
+ },
+ "in-638": {
+  "Doke": "ACTOR: contemporary biographer, witness"
+ },
+ "in-639": {
+  "Prasad": "ACTOR: politician"
+ },
+ "in-649": {
+  "Miller": "ACTOR: reporter, witness"
+ },
+ "in-653": {
+  "Sitaramayya": "ACTOR: Congress participant"
+ },
+ "in-656": {
+  "Sitaramayya": "ACTOR: Congress participant"
+ },
+ "in-658": {
+  "Sitaramayya": "ACTOR: Congress participant"
+ },
+ "in-661": {
+  "Sitaramayya": "ACTOR: Congress participant"
+ },
+ "in-663": {
+  "Prasad": "ACTOR: politician"
+ },
+ "in-664": {
+  "Prasad": "ACTOR: politician"
+ },
+ "in-665": {
+  "Prasad": "ACTOR: politician"
+ },
+ "in-667": {
+  "Cousins": "ACTOR: participant"
+ },
+ "in-670": {
+  "Sitaramayya": "ACTOR: Congress participant"
+ },
+ "in-672": {
+  "Azad": "ACTOR: politician"
+ },
+ "in-673": {
+  "Azad": "ACTOR: politician"
+ },
+ "in-674": {
+  "Azad": "ACTOR: politician"
+ },
+ "in-675": {
+  "Tuker": "ACTOR: army commander",
+  "Azad": "ACTOR: politician"
+ },
+ "in-676": {
+  "Azad": "ACTOR: politician"
+ },
+ "in-677": {
+  "Azad": "ACTOR: politician"
+ },
+ "in-679": {
+  "Azad": "ACTOR: politician"
+ },
+ "in-682": {
+  "Moon": "ACTOR: official, witness",
+  "Khosla": "ACTOR: judge, witness"
+ },
+ "in-683": {
+  "Radcliffe": "ACTOR: boundary chairman"
+ },
+ "in-684": {
+  "Radcliffe": "ACTOR: boundary chairman"
+ },
+ "in-685": {
+  "Menon": "ACTOR: official, participant"
+ },
+ "in-687": {
+  "Menon": "ACTOR: official, participant",
+  "Moon": "ACTOR: official, witness"
+ },
+ "in-688": {
+  "Moon": "ACTOR: official, witness"
+ },
+ "in-689": {
+  "Menon": "ACTOR: official, participant",
+  "Moon": "ACTOR: official, witness"
+ },
+ "in-690": {
+  "Menon": "ACTOR: official, participant"
+ },
+ "in-694": {
+  "Smriti": "NOMATCH: memorial, not person"
+ },
+ "in-695": {
+  "Morley": "ACTOR: Secretary of State",
+  "Prasad": "ACTOR: politician"
+ },
+ "in-734": {
+  "Sabha": "NOMATCH: parliament"
+ },
+ "in-745": {
+  "India": "NOMATCH: institution"
+ },
+ "in-756": {
+  "College": "NOMATCH: institution"
+ },
+ "in-795": {
+  "Savarkar": "ORIGINATOR: coined Hindutva as political term"
+ },
+ "jp-224": {
+  "Kuonji": "NOMATCH: institution, not a person",
+  "Shū": "NOMATCH: institution, not a person"
+ },
+ "jp-256": {
+  "Jinja": "NOMATCH: institution, not a person"
+ },
+ "ko-016": {
+  "Yun": "NOMATCH: different person, place or body"
+ },
+ "ko-018": {
+  "Province": "NOMATCH: different person, place or body"
+ },
+ "ko-126": {
+  "Busik": "PRE1800: born 1800 or earlier"
+ },
+ "ko-128": {
+  "Busik": "PRE1800: born 1800 or earlier"
+ },
+ "ko-161": {
+  "Kim": "NOMATCH: different person sharing surname"
+ },
+ "ko-177": {
+  "Jongjik": "PRE1800: born 1800 or earlier"
+ },
+ "ko-204": {
+  "Suiliang": "PRE1800: Tang officer"
+ },
+ "ko-229": {
+  "Busik": "PRE1800: 12th-c compiler",
+  "Kim": "NOMATCH: Kim Yusin, the Silla general, not Bo-kwang Kim"
+ },
+ "ko-279": {
+  "Yak-yong": "PRE1800: born 1762"
+ },
+ "rm-047": {
+  "Rome": "NOMATCH: different person, place or body"
+ },
+ "rm-067": {
+  "Rome": "NOMATCH: different person, place or body"
+ },
+ "rm-068": {
+  "Rome": "NOMATCH: different person, place or body"
+ },
+ "rm-093": {
+  "Capitolini": "NOMATCH: different person, place or body"
+ },
+ "rm-144": {
+  "Festus": "PRE1800: born in or before 1800"
+ },
+ "rm-178": {
+  "Haverfield": "ORIGINATOR: coined or devised the term"
+ },
+ "rm-219": {
+  "Schlieffen": "ACTOR: not acting as modern scholar"
+ },
+ "rm-267": {
+  "Long": "PRE1800: born in or before 1800"
+ },
+ "rm-312": {
+  "Reinach": "ORIGINATOR: coined or devised the term"
+ },
+ "rm-491": {
+  "Gibbon": "PRE1800: born in or before 1800"
+ },
+ "rm-508": {
+  "Pontificalis": "NOMATCH: place or organisation, not a person"
+ },
+ "rm-556": {
+  "Victor": "PRE1800: born in or before 1800"
+ },
+ "rm-559": {
+  "Victor": "PRE1800: born in or before 1800"
+ },
+ "rm-560": {
+  "Victor": "PRE1800: born in or before 1800"
+ },
+ "rm-564": {
+  "Victor": "PRE1800: born in or before 1800"
+ },
+ "rm-565": {
+  "Victor": "PRE1800: born in or before 1800"
+ },
+ "rm-621": {
+  "Gibbon": "PRE1800: born in or before 1800"
+ },
+ "rm-639": {
+  "Gibbon": "PRE1800: born in or before 1800"
+ },
+ "rm-782": {
+  "Haverfield": "ORIGINATOR: coined term"
+ },
+ "rm-849": {
+  "Augusta": "PRE1800: born before 1800"
+ },
+ "rm-979": {
+  "Nîmes": "ACTOR: organisation, not a scholar"
+ },
+ "ru-232": {
+  "Margeret": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-281": {
+  "Gordon": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-282": {
+  "Gordon": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-284": {
+  "Gordon": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-342": {
+  "Dashkova": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-382": {
+  "Czartoryski": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-384": {
+  "Czartoryski": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-420": {
+  "Kennan": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-432": {
+  "Moltke": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-434": {
+  "Görgei": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-459": {
+  "Kipling": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-474": {
+  "Wallace": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-475": {
+  "Wallace": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-564": {
+  "Reed": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-571": {
+  "Reed": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-572": {
+  "Reed": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-594": {
+  "Graves": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-600": {
+  "Graves": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-602": {
+  "Nansen": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-603": {
+  "Nansen": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-646": {
+  "Dewey": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-667": {
+  "Berggolts": "ACTOR: participant or witness, not scholar"
+ },
+ "ru-696": {
+  "Yevtushenko": "ACTOR: participant or witness, not scholar"
+ },
+ "us-002": {
+  "Anzick": "NOMATCH: different person, place or body"
+ },
+ "us-006": {
+  "Anzick": "NOMATCH: different person, place or body"
+ },
+ "us-096": {
+  "Meriam": "ACTOR: not acting as modern scholar"
+ },
+ "us-111": {
+  "Francis": "ACTOR: traveller, writer or participant"
+ },
+ "us-118": {
+  "Jeune": "PRE1800: born 1800 or earlier"
+ },
+ "us-123": {
+  "Donck": "PRE1800: born 1800 or earlier"
+ },
+ "us-168": {
+  "Burke": "PRE1800: born 1800 or earlier"
+ },
+ "us-170": {
+  "America": "NOMATCH: not a person / different match"
+ },
+ "us-172": {
+  "Blackstone": "PRE1800: born 1800 or earlier"
+ },
+ "us-193": {
+  "Brattle": "PRE1800: born 1800 or earlier"
+ },
+ "us-194": {
+  "Brattle": "PRE1800: born 1800 or earlier"
+ },
+ "us-196": {
+  "Canada": "NOMATCH: not a person / different match"
+ },
+ "us-205": {
+  "Blackstone": "PRE1800: born 1800 or earlier"
+ },
+ "us-298": {
+  "Montpelier": "NOMATCH: not a person / different match"
+ },
+ "us-345": {
+  "Montpelier": "NOMATCH: institution, not a person"
+ },
+ "us-366": {
+  "Latrobe": "ACTOR: participant or witness, not scholar"
+ },
+ "us-389": {
+  "Purvis": "ACTOR: participant or witness, not scholar"
+ },
+ "us-413": {
+  "Vallejo": "ACTOR: participant or witness, not scholar"
+ },
+ "us-414": {
+  "Gregg": "ACTOR: participant or witness, not scholar"
+ },
+ "us-419": {
+  "Pike": "PRE1800: born 1800 or earlier"
+ },
+ "us-427": {
+  "Dickens": "ACTOR: participant or witness, not scholar"
+ },
+ "us-431": {
+  "Grimké": "PRE1800: born 1800 or earlier"
+ },
+ "us-432": {
+  "Grimké": "PRE1800: born 1800 or earlier"
+ },
+ "us-440": {
+  "Melville": "ACTOR: participant or witness, not scholar"
+ },
+ "us-455": {
+  "Northup": "ACTOR: participant or witness, not scholar"
+ },
+ "us-457": {
+  "Helper": "ORIGINATOR: coined, wrote or devised the answer term"
+ },
+ "us-462": {
+  "Northup": "ACTOR: participant or witness, not scholar"
+ },
+ "us-466": {
+  "Northup": "ACTOR: participant or witness, not scholar"
+ },
+ "us-472": {
+  "Northup": "ACTOR: participant or witness, not scholar",
+  "Kemble": "ACTOR: participant or witness, not scholar"
+ },
+ "us-473": {
+  "Northup": "ACTOR: participant or witness, not scholar"
+ },
+ "us-474": {
+  "Kemble": "ACTOR: participant or witness, not scholar"
+ },
+ "us-475": {
+  "Jacobs": "ORIGINATOR: coined, wrote or devised the answer term"
+ },
+ "us-476": {
+  "Kemble": "ACTOR: participant or witness, not scholar"
+ },
+ "us-478": {
+  "Kemble": "ACTOR: participant or witness, not scholar"
+ },
+ "us-479": {
+  "Jacobs": "ACTOR: participant or witness, not scholar"
+ },
+ "us-480": {
+  "Northup": "ACTOR: participant or witness, not scholar",
+  "Kemble": "ACTOR: participant or witness, not scholar"
+ },
+ "us-483": {
+  "Jacobs": "ACTOR: participant or witness, not scholar"
+ },
+ "us-486": {
+  "Higginson": "ACTOR: participant or witness, not scholar"
+ },
+ "us-487": {
+  "Higginson": "ACTOR: participant or witness, not scholar"
+ },
+ "us-491": {
+  "Olmsted": "ACTOR: participant or witness, not scholar"
+ },
+ "us-492": {
+  "Olmsted": "ACTOR: participant or witness, not scholar"
+ },
+ "us-493": {
+  "Olmsted": "ACTOR: participant or witness, not scholar"
+ },
+ "us-499": {
+  "Dew": "ACTOR: participant or witness, not scholar"
+ },
+ "us-505": {
+  "Chandler": "ACTOR: participant or witness, not scholar"
+ },
+ "us-517": {
+  "Gilbert": "ACTOR: participant or witness, not scholar"
+ },
+ "us-535": {
+  "Seward": "ACTOR: participant or witness, not scholar"
+ },
+ "us-553": {
+  "Stephens": "ACTOR: participant or witness, not scholar"
+ },
+ "us-554": {
+  "Stephens": "ACTOR: participant or witness, not scholar"
+ },
+ "us-589": {
+  "Davis": "NOMATCH: different person sharing surname"
+ },
+ "us-618": {
+  "Bellows": "ACTOR: participant or witness, not scholar"
+ },
+ "us-665": {
+  "Turner": "ORIGINATOR: coined, wrote or devised the answer term"
+ },
+ "us-670": {
+  "Wilber": "ACTOR: participant or witness, not scholar",
+  "Powell": "ACTOR: participant or witness, not scholar"
+ },
+ "us-677": {
+  "Blount": "ACTOR: participant or witness, not scholar"
+ },
+ "us-681": {
+  "Twain": "ORIGINATOR: coined, wrote or devised the answer term",
+  "Warner": "ORIGINATOR: coined, wrote or devised the answer term"
+ },
+ "us-685": {
+  "Tarbell": "ACTOR: participant or witness, not scholar"
+ },
+ "us-687": {
+  "Brandeis": "ACTOR: participant or witness, not scholar"
+ },
+ "us-691": {
+  "Cooke": "ACTOR: participant or witness, not scholar"
+ },
+ "us-696": {
+  "Frederick": "ACTOR: participant or witness, not scholar"
+ },
+ "us-704": {
+  "Altgeld": "ACTOR: participant or witness, not scholar"
+ },
+ "us-721": {
+  "Steffens": "ACTOR: participant or witness, not scholar"
+ },
+ "us-722": {
+  "Steffens": "ACTOR: participant or witness, not scholar"
+ },
+ "us-723": {
+  "Burnham": "ACTOR: participant or witness, not scholar",
+  "Bennett": "ACTOR: participant or witness, not scholar"
+ },
+ "us-728": {
+  "Sullivan": "ACTOR: participant or witness, not scholar"
+ },
+ "us-734": {
+  "Zangwill": "ORIGINATOR: coined, wrote or devised the answer term",
+  "Bourne": "ACTOR: participant or witness, not scholar",
+  "Kallen": "ACTOR: Kallen's 1915 essay is a period answer in the melting-pot debate itself, on the date line as 'Kallen's reply'"
+ },
+ "us-735": {
+  "Kellor": "ACTOR: participant or witness, not scholar"
+ },
+ "us-743": {
+  "Steffens": "ACTOR: participant or witness, not scholar",
+  "Tarbell": "ACTOR: participant or witness, not scholar"
+ },
+ "us-744": {
+  "Sinclair": "ORIGINATOR: coined, wrote or devised the answer term"
+ },
+ "us-755": {
+  "Dewey": "ACTOR: participant or witness, not scholar"
+ },
+ "us-770": {
+  "Creel": "ACTOR: participant or witness, not scholar"
+ },
+ "us-781": {
+  "Palmer": "ACTOR: participant or witness, not scholar"
+ },
+ "us-782": {
+  "Mitchell": "NOMATCH: different person sharing surname"
+ },
+ "us-783": {
+  "McKay": "ACTOR: participant or witness, not scholar"
+ },
+ "us-790": {
+  "McKay": "ACTOR: participant or witness, not scholar"
+ },
+ "us-799": {
+  "Wright": "NOMATCH: different person sharing surname"
+ },
+ "us-851": {
+  "Compton": "ACTOR: participant or witness, not scholar",
+  "Lawrence": "ACTOR: participant or witness, not scholar",
+  "Bard": "ACTOR: participant or witness, not scholar"
+ },
+ "us-853": {
+  "Hersey": "ACTOR: participant or witness, not scholar"
+ },
+ "us-858": {
+  "Kennan": "ORIGINATOR: coined, wrote or devised the answer term"
+ },
+ "us-890": {
+  "Productions": "NOMATCH: institution, not a person"
+ },
+ "us-904": {
+  "Defense": "NOMATCH: institution, not a person",
+  "Fund": "NOMATCH: institution, not a person"
+ },
+ "us-908": {
+  "Wright": "NOMATCH: different person sharing surname"
+ },
+ "us-925": {
+  "Wright": "NOMATCH: different person sharing surname"
+ },
+ "us-939": {
+  "Humphrey": "ACTOR: participant or witness, not scholar"
+ },
+ "us-964": {
+  "Carson": "ORIGINATOR: coined, wrote or devised the answer term"
+ },
+ "us-967": {
+  "Goldwater": "ACTOR: participant or witness, not scholar"
+ },
+ "us-981": {
+  "Walsh": "ACTOR: participant or witness, not scholar"
+ },
+ "us-992": {
+  "Count": "NOMATCH: institution, not a person"
+ },
+ "us-996": {
+  "Institution": "NOMATCH: institution, not a person"
+ },
+ "wh-002": {
+  "Thomsen": "ORIGINATOR: coined or devised the term"
+ },
+ "wh-003": {
+  "Lubbock": "ORIGINATOR: coined or devised the term"
+ },
+ "wh-024": {
+  "Dubois": "ORIGINATOR: discovered or excavated the answer itself"
+ },
+ "wh-031": {
+  "Wrangham": "ORIGINATOR: coined or devised the term"
+ },
+ "wh-046": {
+  "Lubbock": "ORIGINATOR: coined or devised the term"
+ },
+ "wh-055": {
+  "Goodwin": "ORIGINATOR: coined or devised the term",
+  "Lowe": "ORIGINATOR: coined or devised the term"
+ },
+ "wh-067": {
+  "Lartet": "ORIGINATOR: discovered or excavated the answer itself"
+ },
+ "wh-068": {
+  "Lartet": "ORIGINATOR: discovered or excavated the answer itself"
+ },
+ "wh-094": {
+  "Bowler": "ORIGINATOR: discovered or excavated the answer itself"
+ },
+ "wh-1000": {
+  "Crutzen": "ORIGINATOR: coined term",
+  "Stoermer": "ORIGINATOR: coined term"
+ },
+ "wh-106": {
+  "Westropp": "ORIGINATOR: coined Mesolithic"
+ },
+ "wh-111": {
+  "Lubbock": "ORIGINATOR: coined or devised the term"
+ },
+ "wh-112": {
+  "Childe": "ORIGINATOR: coined or devised the term"
+ },
+ "wh-115": {
+  "Breasted": "ORIGINATOR: coined or devised the term"
+ },
+ "wh-170": {
+  "Childe": "ORIGINATOR: coined or devised the term"
+ },
+ "wh-281": {
+  "Thomsen": "ORIGINATOR: coined or devised the term"
+ },
+ "wh-369": {
+  "Gibbon": "PRE1800: born in or before 1800"
+ },
+ "wh-370": {
+  "Gibbon": "PRE1800: born in or before 1800"
+ },
+ "wh-375": {
+  "Gibbon": "PRE1800: born in or before 1800"
+ },
+ "wh-412": {
+  "Hou": "NOMATCH: different person, place or body"
+ },
+ "wh-461": {
+  "Muslim": "PRE1800: born in or before 1800"
+ },
+ "wh-486": {
+  "Hallam": "PRE1800: born in or before 1800"
+ },
+ "wh-506": {
+  "Choniates": "PRE1800: born in or before 1800"
+ },
+ "wh-512": {
+  "XIII": "ACTOR: not acting as modern scholar"
+ },
+ "wh-532": {
+  "Zhen": "PRE1800: born in or before 1800"
+ },
+ "wh-544": {
+  "Nitobe": "ACTOR: not acting as modern scholar"
+ },
+ "wh-557": {
+  "Mouhot": "ACTOR: not acting as modern scholar"
+ },
+ "wh-560": {
+  "Coedès": "ORIGINATOR: coined or devised the term"
+ },
+ "wh-573": {
+  "Barth": "ACTOR: not acting as modern scholar"
+ },
+ "wh-574": {
+  "Barth": "ACTOR: not acting as modern scholar"
+ },
+ "wh-579": {
+  "Bent": "ORIGINATOR: excavated Great Zimbabwe"
+ },
+ "wh-580": {
+  "Lopes": "PRE1800: born in or before 1800"
+ },
+ "wh-596": {
+  "Pegolotti": "PRE1800: born in or before 1800"
+ },
+ "wh-610": {
+  "Lima": "NOMATCH: place or organisation, not a person"
+ },
+ "wh-614": {
+  "Bingham": "ORIGINATOR: discovered Machu Picchu"
+ },
+ "wh-646": {
+  "White": "NOMATCH: place or organisation, not a person"
+ },
+ "wh-648": {
+  "Scot": "PRE1800: born in or before 1800"
+ },
+ "wh-653": {
+  "Stukeley": "PRE1800: born in or before 1800"
+ },
+ "wh-679": {
+  "Percy": "PRE1800: born in or before 1800"
+ },
+ "wh-702": {
+  "Bernier": "PRE1800: born in or before 1800"
+ },
+ "wh-703": {
+  "Bernier": "PRE1800: born in or before 1800"
+ },
+ "wh-704": {
+  "Bernier": "PRE1800: born in or before 1800"
+ },
+ "wh-710": {
+  "Horsey": "PRE1800: born in or before 1800"
+ },
+ "wh-719": {
+  "Hunter": "ACTOR: participant or contemporary witness"
+ },
+ "wh-723": {
+  "Castle": "NOMATCH: place or organisation, not a person"
+ },
+ "wh-733": {
+  "Initiative": "NOMATCH: place or organisation, not a person"
+ },
+ "wh-739": {
+  "Livingstone": "ACTOR: participant or contemporary witness"
+ },
+ "wh-757": {
+  "Versailles": "NOMATCH: place or organisation, not a person"
+ },
+ "wh-762": {
+  "Fontainebleau": "NOMATCH: place or organisation, not a person"
+ },
+ "wh-763": {
+  "Bourrienne": "PRE1800: born in or before 1800"
+ },
+ "wh-764": {
+  "Cases": "PRE1800: born in or before 1800"
+ },
+ "wh-768": {
+  "Beard": "PRE1800: born in or before 1800"
+ },
+ "wh-773": {
+  "Bundestag": "NOMATCH: place or organisation, not a person"
+ },
+ "wh-775": {
+  "Mazzini": "ACTOR: participant or contemporary witness"
+ },
+ "wh-776": {
+  "Blanqui": "PRE1800: born in or before 1800"
+ },
+ "wh-785": {
+  "Circle": "NOMATCH: place or organisation, not a person"
+ },
+ "wh-791": {
+  "Sherwood": "NOMATCH: place or organisation, not a person"
+ },
+ "wh-793": {
+  "Engels": "ACTOR: participant or contemporary witness"
+ },
+ "wh-794": {
+  "Engels": "ACTOR: participant or contemporary witness"
+ },
+ "wh-796": {
+  "Geddes": "ORIGINATOR: demonstrated/coined answer term"
+ },
+ "wh-808": {
+  "Engelhardt": "ACTOR: participant or contemporary witness"
+ },
+ "wh-809": {
+  "Wallace": "ACTOR: participant or contemporary witness"
+ },
+ "wh-810": {
+  "Wallace": "ACTOR: participant or contemporary witness"
+ },
+ "wh-811": {
+  "Wallace": "ACTOR: participant or contemporary witness"
+ },
+ "wh-815": {
+  "Initiative": "NOMATCH: place or organisation, not a person"
+ },
+ "wh-817": {
+  "Nation": "NOMATCH: place or organisation, not a person"
+ },
+ "wh-818": {
+  "Fawcett": "ACTOR: participant or contemporary witness"
+ },
+ "wh-819": {
+  "Fawcett": "ACTOR: participant or contemporary witness"
+ },
+ "wh-820": {
+  "Snow": "ACTOR: participant or contemporary witness"
+ },
+ "wh-821": {
+  "Lister": "ACTOR: participant or contemporary witness",
+  "Koch": "ORIGINATOR: demonstrated/coined answer term"
+ },
+ "wh-826": {
+  "Ferry": "ACTOR: participant or contemporary witness",
+  "Hobson": "ACTOR: writer of the period itself; his Imperialism of 1902 is a contemporary text, cited through Lenin"
+ },
+ "wh-830": {
+  "Stead": "ACTOR: participant or contemporary witness"
+ },
+ "wh-832": {
+  "Hobhouse": "ACTOR: participant or contemporary witness"
+ },
+ "wh-834": {
+  "Bundestag": "NOMATCH: place or organisation, not a person"
+ },
+ "wh-835": {
+  "Götzen": "ACTOR: participant or contemporary witness",
+  "Steinmeier": "ACTOR: participant or contemporary witness"
+ },
+ "wh-839": {
+  "Wedderburn": "ACTOR: participant or contemporary witness",
+  "Nevinson": "ACTOR: participant or contemporary witness"
+ },
+ "wh-842": {
+  "Meadows": "ACTOR: participant or contemporary witness"
+ },
+ "wh-848": {
+  "Lugard": "ACTOR: participant or contemporary witness"
+ },
+ "wh-850": {
+  "Patterson": "NOMATCH: place or organisation, not a person"
+ },
+ "wh-851": {
+  "Livingstone": "ACTOR: participant or contemporary witness"
+ },
+ "wh-854": {
+  "Tribunal": "NOMATCH: place or organisation, not a person"
+ },
+ "wh-858": {
+  "Alberdi": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-863": {
+  "Curzon": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-866": {
+  "Herzl": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-868": {
+  "Field": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-870": {
+  "Keynes": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-878": {
+  "Matters": "NOMATCH: place or organisation, not a person",
+  "Perris": "ACTOR: participant or contemporary witness",
+  "Kluck": "ACTOR: participant or contemporary witness",
+  "Falkenhayn": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-879": {
+  "Falkenhayn": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-893": {
+  "Keynes": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-896": {
+  "Reed": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-910": {
+  "Orwell": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-921": {
+  "Ramsay": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-934": {
+  "Vashem": "ACTOR: organisation, not a scholar",
+  "Tribunal": "ACTOR: organisation, not a scholar"
+ },
+ "wh-935": {
+  "Vashem": "ACTOR: organisation, not a scholar"
+ },
+ "wh-936": {
+  "Tse-tung": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-940": {
+  "District": "ACTOR: organisation, not a scholar"
+ },
+ "wh-942": {
+  "Tribunal": "ACTOR: organisation, not a scholar"
+ },
+ "wh-946": {
+  "Orwell": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-947": {
+  "Snowden": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-954": {
+  "Snow": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-957": {
+  "McNamara": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-960": {
+  "Castro": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-974": {
+  "Attlee": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-979": {
+  "Macmillan": "ACTOR: participant/official/writer of the time",
+  "Lumumba": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-981": {
+  "Conference": "ACTOR: organisation, not a scholar"
+ },
+ "wh-986": {
+  "International": "ACTOR: organisation, not a scholar"
+ },
+ "wh-989": {
+  "Schuman": "ACTOR: participant/official/writer of the time"
+ },
+ "wh-993": {
+  "Lab": "ACTOR: organisation, not a scholar"
+ },
+ "ww2-148": {
+  "Daladier": "ACTOR: not acting as modern scholar"
+ },
+ "ww2-163": {
+  "Tribunal": "NOMATCH: not a person / different match"
+ },
+ "ww2-164": {
+  "Tribunal": "NOMATCH: not a person / different match"
+ },
+ "ww2-189": {
+  "Attlee": "ACTOR: traveller, writer or participant",
+  "Ciano": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-200": {
+  "Bloch": "ORIGINATOR: Bloch wrote the answer book"
+ },
+ "ww2-241": {
+  "Wavell": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-244": {
+  "Wavell": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-245": {
+  "Wavell": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-246": {
+  "Wavell": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-247": {
+  "Cunningham": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-248": {
+  "Cunningham": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-281": {
+  "Mikoyan": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-284": {
+  "Mikoyan": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-292": {
+  "Reichenau": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-294": {
+  "Reichenau": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-295": {
+  "Bundestag": "NOMATCH: not a person / different match"
+ },
+ "ww2-299": {
+  "Blau": "NOMATCH: not a person / different match"
+ },
+ "ww2-319": {
+  "Harriman": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-365": {
+  "Schlabrendorff": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-366": {
+  "Plötzensee": "NOMATCH: not a person / different match"
+ },
+ "ww2-382": {
+  "Berlin": "NOMATCH: not a person / different match"
+ },
+ "ww2-386": {
+  "Berlin": "NOMATCH: not a person / different match"
+ },
+ "ww2-392": {
+  "Tribunal": "NOMATCH: not a person / different match"
+ },
+ "ww2-408": {
+  "Carlson": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-424": {
+  "Chennault": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-428": {
+  "White": "ACTOR: traveller, writer or participant",
+  "Jacoby": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-442": {
+  "Headquarters": "NOMATCH: not a person / different match"
+ },
+ "ww2-447": {
+  "Headquarters": "NOMATCH: not a person / different match"
+ },
+ "ww2-449": {
+  "Percival": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-450": {
+  "Percival": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-454": {
+  "Canada": "NOMATCH: not a person / different match"
+ },
+ "ww2-464": {
+  "Nagumo": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-466": {
+  "Nagumo": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-473": {
+  "Area": "NOMATCH: not a person / different match"
+ },
+ "ww2-512": {
+  "Wavell": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-518": {
+  "Giffard": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-519": {
+  "Wavell": "ACTOR: traveller, writer or participant",
+  "Leese": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-520": {
+  "Leese": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-560": {
+  "Tovey": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-572": {
+  "Wavell": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-573": {
+  "Auchinleck": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-576": {
+  "Auchinleck": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-582": {
+  "Attlee": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-584": {
+  "Anderson": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-585": {
+  "Staff": "NOMATCH: not a person / different match"
+ },
+ "ww2-612": {
+  "Nikolai": "NOMATCH: not a person / different match"
+ },
+ "ww2-614": {
+  "Arnsberg": "NOMATCH: not a person / different match"
+ },
+ "ww2-674": {
+  "House": "NOMATCH: not a person / different match"
+ },
+ "ww2-675": {
+  "Tribunal": "NOMATCH: not a person / different match"
+ },
+ "ww2-719": {
+  "Stroop": "ACTOR: traveller, writer or participant"
+ },
+ "ww2-731": {
+  "Tribunal": "NOMATCH: not a person / different match"
+ },
+ "ww2-752": {
+  "Treblinka": "NOMATCH: not a person / different match"
+ },
+ "ww2-753": {
+  "Treblinka": "NOMATCH: institution, not a person"
+ },
+ "ww2-761": {
+  "Dossin": "NOMATCH: institution, not a person"
+ },
+ "ww2-773": {
+  "Shoah": "NOMATCH: institution, not a person"
+ },
+ "ww2-776": {
+  "CDEC": "NOMATCH: institution, not a person"
+ },
+ "ww2-791": {
+  "Tribunal": "NOMATCH: institution, not a person"
+ },
+ "ww2-813": {
+  "Fund": "NOMATCH: institution, not a person"
+ },
+ "ww2-819": {
+  "Tribunal": "NOMATCH: institution, not a person"
+ },
+ "ww2-837": {
+  "Radcliffe": "ACTOR: participant or witness, not scholar"
+ },
+ "ww2-838": {
+  "Price": "ACTOR: participant or witness, not scholar"
+ },
+ "ww2-849": {
+  "White": "ACTOR: participant or witness, not scholar"
+ },
+ "ww2-851": {
+  "Canada": "NOMATCH: institution, not a person"
+ },
+ "ww2-895": {
+  "Morse": "ACTOR: participant or witness, not scholar"
+ },
+ "ww2-936": {
+  "Compton": "ACTOR: participant or witness, not scholar",
+  "Lawrence": "ACTOR: participant or witness, not scholar",
+  "Bard": "ACTOR: participant or witness, not scholar"
+ },
+ "ww2-972": {
+  "Tribunal": "NOMATCH: institution, not a person"
+ },
+ "ww2-973": {
+  "Tribunal": "NOMATCH: institution, not a person"
+ },
+ "ww2-981": {
+  "Weizsäcker": "ACTOR: participant or witness, not scholar",
+  "Steinmeier": "ACTOR: participant or witness, not scholar"
+ },
+ "ww2-982": {
+  "Kōno": "ACTOR: participant or witness, not scholar"
+ },
+ "ww2-985": {
+  "Kennan": "ORIGINATOR: coined, wrote or devised the answer term"
+ },
+ "ww2-991": {
+  "Beveridge": "ACTOR: participant or witness, not scholar"
+ },
+ "ww2-996": {
+  "Arnold-Forster": "ACTOR: participant or witness, not scholar"
+ },
+ "ww2-998": {
+  "Habermas": "ORIGINATOR: coined, wrote or devised the answer term"
+ },
+ "ww2-999": {
+  "Holocaust": "NOMATCH: institution, not a person"
+ },
+ "gr-874": {
+  "Mark": "NOMATCH: the sentence names Mark Antony, not Joshua J. Mark"
+ },
+ "gr-876": {
+  "Mark": "NOMATCH: the sentence names Mark Antony, not Joshua J. Mark"
+ },
+ "us-202": {
+  "Miquelon": "NOMATCH: the island of Saint-Pierre and Miquelon, not Dale Miquelon"
+ },
+ "us-651": {
+  "Turner": "ACTOR: Turner's 1893 frontier address is itself a primary document of the frontier idea the card describes (source 3 is the address)"
+ },
+ "ww2-378": {
+  "Wittmer": "ACTOR: a 1953 polemic that made the charge itself, a primary source of the Western-betrayal argument, not a scholar of it"
+ },
+ "ko-132": {
+  "Kim": "NOMATCH: the sentence names Kim Il-sung and Kim Il-sung University, not Inwook Kim"
+ },
+ "ko-235": {
+  "Kim": "NOMATCH: Kim Yusin, the Silla general, not Bo-kwang Kim"
+ },
+ "ko-285": {
+  "Kim": "NOMATCH: Kim Bu, King Gyeongsun, not Bo-kwang Kim"
+ },
+ "ko-287": {
+  "Kim": "NOMATCH: Kim Ak, Gyeon Hwon's minister, not Bo-kwang Kim"
+ },
+ "ko-289": {
+  "Kim": "NOMATCH: Kim Bu, the king's personal name, not Bo-kwang Kim"
+ },
+ "ko-296": {
+  "Kim": "NOMATCH: Kim Bu, the former king of Silla, not Bo-kwang Kim"
+ },
+ "geo-918": {
+  "Hitchcock": "ACTOR: led the 1870-71 winter expedition on the summit, named for what he did"
+ },
+ "gw-947": {
+  "Merzbacher": "ACTOR: explorer named for what he found and mapped on his 1902-03 expedition"
+ },
+ "gc-911": {
+  "Stein": "ACTOR: explorer named as an eyewitness of the jade fishing in 1900"
+ },
+ "gc-912": {
+  "Merzbacher": "ACTOR: explorer named for mapping the Khan Tengri glaciers in 1902-03"
+ },
+ "gru-914": {
+  "Fersman": "ACTOR: named for naming passes, rivers and a mountain of the massif, an act not an argument"
+ },
+ "gru-925": {
+  "Keyserling": "ACTOR: the first scientific visitor, named for reaching the pillars in 1843"
+ },
+ "in-185": {
+  "Gupta": "NOMATCH: the sentence names the Gupta dynasty (Chandragupta II), not the cited author G. K. Gupta"
+ },
+ "in-328": {
+  "Nizami": "NOMATCH: the sentence names the 12th-century Persian poet Nizami Ganjavi, not K. A. Nizami"
+ },
+ "wh-028": {
+  "Prestwich": "ACTOR: named as the geologist who saw a worked flint in situ in the Somme gravel in 1859 (a witness), not for an argument"
+ },
+ "wh-270": {
+  "Petrie": "ACTOR: named as the excavator who located the room where the tablets lay and recovered further Amarna letters (finding the very thing)"
+ },
+ "wh-801": {
+  "Renan": "ACTOR: period writer; his 1882 Sorbonne lecture is a primary text of the nationalist age, quoted as such beside Mill"
+ },
+ "wh-807": {
+  "Seton-Watson": "ACTOR: contemporary observer of Austria-Hungary, tabulating the 1900 census in 1908 while the monarchy stood"
+ },
+ "wh-859": {
+  "Markham": "ACTOR: contemporary writer on the war, reporting in 1882 while it was still being fought"
+ },
+ "wh-867": {
+  "Keynes": "ACTOR: writer of the period itself, describing the working gold standard in 1913"
+ },
+ "wh-955": {
+  "Kim": "NOMATCH: the sentence names Kim Il Sung, not the cited historian Donggil Kim"
+ },
+ "wh-997": {
+  "Lynch": "ORIGINATOR: his Foreign Policy post of 6 January 2011 is credited with coining the answer term Arab Spring for these protests"
+ },
+ "rm-816": {
+  "Lanciani": "ACTOR: named as the archaeologist who dug the very pits identified with the puticuli in the 1870s"
+ },
+ "cnh-471": {
+  "Stein": "ACTOR: Aurel Stein named as the explorer who dug Khara-Khoto in 1914; his scholarly judgement in the last sentence is rephrased"
+ },
+ "cnh-504": {
+  "Chen": "NOMATCH: the sentence names Chen Youliang, the Hongwu Emperor's 14th-century rival, not the cited author"
+ },
+ "cnh-520": {
+  "Wang": "NOMATCH: the sentence names Wang Zhi, the 16th-century merchant-pirate, not the cited author"
+ },
+ "cnh-751": {
+  "Wang": "NOMATCH: the sentence names Wang Ruqi, the legal specialist who drafted the 1950 law, not the cited author"
+ },
+ "wh-786": {
+  "Booth": "PRE1800: Henry Booth, born 1788, the railway treasurer who designed the Rocket’s boiler and wrote the 1830 account"
+ }
+}

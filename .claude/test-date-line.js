@@ -74,7 +74,13 @@ ok(isDateList(""), "an empty date line is a finished date line, not a failure");
 
 // ---- 2. the date line still feeds the study order ----
 console.log("\n-- the sort year --");
-const undated = CARDS.filter((c) => c.answerDate && startYear(c) === null);
+/* "STATES A DATE" IS READ OFF THE LINE (Dec 2026). The templates the owner asked for since include lines of
+   figures with no date in them at all — a planet's distance and period (astro-112), an island's area, a legion's
+   strength — and an empty sort year is right for those. A line is held to the rule when it names an era, a
+   century, a millennium, a decade, a regnal year or a four-digit year; a century or decade alone still fails,
+   which is the failure this assertion exists for. */
+const STATES_DATE = /\b(?:BCE|BC|CE|AD|BP|Mya|kya|Gya)\b|centur|millenni|\b\d{1,4}s\b|\byear\b|\b1\d{3}\b|\b20\d{2}\b/i;
+const undated = CARDS.filter((c) => c.answerDate && STATES_DATE.test(String(c.answerDate).replace(/<[^>]+>/g, " ")) && startYear(c) === null);
 ok(!undated.length, "every card that states a date yields a sort year from it",
   undated.length ? undated.map((c) => c.id).join(", ") : CARDS.length + " cards");
 

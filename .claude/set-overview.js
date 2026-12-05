@@ -23,7 +23,10 @@
      ov.leaderStates = { "<leader as written>": "<state as written>" }   whose flag a leader wears, where a side has
                                                                           several states (a one-state side lends its own)
      ov.glossOff = ["<glossary key>", …]   keys this table must not link (a namesake: Wellington the city, not the Duke)
-     ov.flags = { "<state as written in states>": { src: "https://upload.wikimedia.org/…", credit: "…" } }
+     ov.flags = { "<state as written in states>": { src: "https://upload.wikimedia.org/…", credit: "…", alt?: "…" } }
+                    a state with no flag (or none to be found) may wear its RULING DYNASTY's sigil or crest instead
+                    (2026-12-05, on request); such an entry MUST carry `alt` naming it ("The crest of the Hōjō clan, …"),
+                    so the picture never claims to be a flag (docs/war-cards.md "Glossary links, share bars, flags …")
    and an entry may bring `newSources: ["<Chicago citation>", …]`, APPENDED to the card's `sources` before the cite
    numbers are checked (so they continue the list: existing count + 1, + 2 …). Every cite number must name a source.
 
@@ -109,6 +112,7 @@ function check(id, ov, nSrc) {
       for (const [k, f] of Object.entries(ov.flags)) {
         if (!named.has(k)) errs.push("flag for " + k + ", which no side names");
         else if (!f || !/^https:\/\/upload\.wikimedia\.org\//.test(f.src || "") || !str(f.credit)) errs.push("flag for " + k + " needs an upload.wikimedia.org src and a credit");
+        else if (f.alt != null && (!str(f.alt) || !/\b(crest|sigil|emblem|mon|seal|banner|standard)\b/i.test(f.alt))) errs.push("flag for " + k + ": an `alt` names the dynasty's crest, sigil or emblem it shows");
       }
     }
   }
@@ -155,7 +159,7 @@ for (const [id, ov] of Object.entries(input)) {
   if (ov.cite) { c.overview.cite = {}; for (const k of ["ended", "consequences"]) if (ov.cite[k] && ov.cite[k].length) c.overview.cite[k] = trimList(ov.cite[k]); }
   if (ov.leaderStates && Object.keys(ov.leaderStates).length) c.overview.leaderStates = Object.assign({}, ov.leaderStates);
   if (ov.glossOff && ov.glossOff.length) c.overview.glossOff = ov.glossOff.slice();
-  if (ov.flags && Object.keys(ov.flags).length) c.overview.flags = Object.fromEntries(Object.entries(ov.flags).map(([k, f]) => [k, { src: f.src.trim(), credit: f.credit.trim() }]));
+  if (ov.flags && Object.keys(ov.flags).length) c.overview.flags = Object.fromEntries(Object.entries(ov.flags).map(([k, f]) => [k, Object.assign({ src: f.src.trim(), credit: f.credit.trim() }, f.alt ? { alt: f.alt.trim() } : {})]));
   const uncited = [];
   c.overview.sides.forEach((s, i) => { for (const k of ["states", "leaders", "troops", "casualties"]) if (!(s.cite && s.cite[k])) uncited.push("side " + (i + 1) + " " + k); });
   for (const k of ["ended", "consequences"]) if (!(c.overview.cite && c.overview.cite[k])) uncited.push(k);

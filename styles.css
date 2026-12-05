@@ -2105,6 +2105,19 @@ body.no-tts .ans-cn .ac-say{display:none;}
 }
 .map-card.mc-failed::after{content:"This map could not be loaded. The answer is below.";}
 .map-card.mc-loading .mc-zoom, .map-card.mc-failed .mc-zoom{display:none;}
+/* the loading bar (2026-12-05, on request; atlas-windows.js `loadTick`): the home page's `.dl-bar` inside the window — under "Loading the map…" until the window mounts, then at
+   the top of the map, between the scope switch and the zoom buttons, while its borders are still arriving. Determinate where the history's bytes are known, a sweep otherwise. */
+.map-card .mc-loadbar{
+  position:absolute; z-index:3; left:50%; top:16px; transform:translateX(-50%); width:min(140px, 30%); height:5px; border-radius:99px; overflow:hidden;
+  background:var(--paper-2); border:1px solid var(--rule); box-shadow:0 0 0 2px color-mix(in srgb, var(--paper-2) 70%, transparent); pointer-events:none;
+}
+.map-card.mc-loading .mc-loadbar{top:calc(50% + 16px); width:min(200px, 60%); box-shadow:none;}
+.map-card.mc-loading::after{padding-bottom:30px;}
+.map-card .mc-loadbar i{display:block; height:100%; width:0; border-radius:99px; background:var(--indigo); transition:width .28s var(--ease);}
+.map-card .mc-loadbar.mc-lb-sweep i{width:36%; transition:none; animation:mc-lb-sweep 1.3s var(--ease) infinite;}
+@keyframes mc-lb-sweep{from{transform:translateX(-100%);} to{transform:translateX(280%);}}
+.map-card .mc-loadbar[hidden], .map-card.mc-failed .mc-loadbar, .map-card.mc-plain .mc-loadbar{display:none;}
+@media (prefers-reduced-motion:reduce){ .map-card .mc-loadbar.mc-lb-sweep i{animation:none; transform:none; width:50%; opacity:.6;} }
 
 /* ---------- an artwork card's picture (see cardArtSpec in app.js) ----------
    The question, on a card whose answer is the work in it. THREE THINGS ARE DELIBERATE.

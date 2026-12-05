@@ -90,7 +90,10 @@ f = AS.flags(idx, st, "full", hide, info);
 check("…and in the Full Atlas it removes the collection's unstudied places too, keeping a studied place whose studied card is in a collection still on", [...f.keys()].every((id) => idx.cardsOfPlace.get(id).some((c) => info(c).collId !== "c-gr")) && [...rmOnly].every((id) => f.get(id) === 2));
 const cols = AS.collections(idx, st, info);
 check("only collections that have places are listed, largest first, each with how many places are the reader's", cols.length > 0 && cols.every((c) => c.places > 0) && cols.every((c, i) => !i || cols[i - 1].places >= c.places) && cols.find((c) => c.id === "c-gr").mine > 0, cols.slice(0, 3).map((c) => c.name + " " + c.mine + "/" + c.places).join(", "));
-check("a collection with no card that names a place is not listed", !cols.some((c) => c.id === "c-ps"));
+/* Psychology was the collection with no place until its person cards took birth and death locators (PR #888, 2026-12-03);
+   the collection is now chosen from the cards themselves: a prefix with cards and none that names a place */
+const placeless = [...new Set(cards.map((c) => c.id.replace(/-\d+$/, "")))].find((p) => !cards.some((c) => c.id.startsWith(p + "-") && c.places && c.places.length));
+check("a collection with no card that names a place is not listed", !!placeless && !cols.some((c) => c.id === "c-" + placeless), placeless || "every collection has a place");
 let sm = AS.summary(st, "personal", AS.flags(idx, st, "personal", none, info));
 check("the count line reads \"N places … from M cards\"", /^\d[\d,]* places?( and \d+ polit(y|ies))? from \d+ cards$/.test(sm.text) && sm.text.includes("from " + reader.length + " cards"), sm.text);
 check("the honest note says how many of the reader's cards have no place yet", sm.note === (noPlace.length + 1) + " of your cards have no place on the map yet", sm.note);
@@ -300,9 +303,11 @@ console.log("\n12) city stacks: membership by the registry's parent or the neare
   const top = [...perCity].filter(([c, n]) => n >= 2 && c !== undefined).sort((a, b) => b[1] - a[1]).map(([c, n]) => (by.get(c) ? by.get(c).name : c) + " " + n);
   const rome = "city:1159151593";
   console.log("  (membership over the " + linked.length + " card-linked places: by the registry's parent " + cm.how.parent + ", by the 3 km rule " + cm.how.near + ", settlements their own city " + cm.how.self + "; cities with two or more members: " + top.slice(0, 12).join(", ") + ")");
-  check("Rome has the most members, and more than 20 of them", perCity.get(rome) >= 20 && [...perCity].every(([c, n]) => c === rome || n <= perCity.get(rome)), perCity.get(rome) + " in Rome");
+  /* 41 members once; 8 since the locators were named for their cities (8bd85cec, 2026-12-04: the Forum, the temples and the
+     Lapis Niger cards point at Rome itself, so those sites left the registry) */
+  check("Rome has the most members, and at least 5 of them", perCity.get(rome) >= 5 && [...perCity].every(([c, n]) => c === rome || n <= perCity.get(rome)), perCity.get(rome) + " in Rome");
   check("every member of Rome is within Rome by the registry's parent or within 3 km of its centre", [...cm.of].filter(([, c]) => c === rome).every(([id]) => { const r = by.get(id); if (r.within === rome) return true; const d = ((a, b) => { const R = 6371, dLa = (b[1] - a[1]) * Math.PI / 180, dLo = (b[0] - a[0]) * Math.PI / 180, x = Math.sin(dLa / 2) ** 2 + Math.cos(a[1] * Math.PI / 180) * Math.cos(b[1] * Math.PI / 180) * Math.sin(dLo / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); })(r.at, by.get(rome).at); return d <= 3; }));
-  check("the registry's parent wins over distance (Veii, 'within' Rome though 16 km from its centre, is Rome's; so is the Lapis Niger)", cm.of.get("pl:q677935") === rome && cm.of.get("pl:q841388") === rome);
+  check("the registry's parent wins over distance (Veii, 'within' Rome though 16 km from its centre, is Rome's; so is Monte Cavo, 25 km)", cm.of.get("pl:q677935") === rome && cm.of.get("pl:q1729630") === rome);
   const RK = { capital: 0, city: 1, town: 2 };
   check("a settlement with no parent is its own city unless a LARGER kind lies within 3 km (a town joins the capital it is in; two towns stay two)", linked.filter((p) => /^(capital|city|town)$/.test(p.kind) && !p.within).every((p) => { const c = cm.of.get(p.id); return c === p.id || (by.has(c) && RK[by.get(c).kind] < RK[p.kind]); }));
   check("the largest settlement within 3 km wins: the Acropolis's sites — and the 'Acropolis (neighbourhood)' row itself — are Athens's (a capital)", [...cm.of].some(([, c]) => by.get(c) && by.get(c).name === "Athens") && ![...cm.of].some(([, c]) => by.get(c) && /^Acropolis/.test(by.get(c).name)));
@@ -415,7 +420,9 @@ console.log("\n14) the labels' text: no parenthetical, two lines past 22 charact
   console.log("  (decision d: " + qual.length + " labels drop a ', <country or region>' qualifier; the bare name is shared by " + amb.length + " pairs — " + amb.map(([b, l]) => b + ": " + l.join(" / ")).join("; ") + ")");
   check("the qualifier rule changes some labels and the registry has few shared bare names among the card-linked places", qual.length >= 30 && amb.length <= 4, qual.length + " / " + amb.length);
   console.log("  (over " + rows.length + " card-linked places: " + strip.length + " lose a parenthetical, " + short.length + " use their short name, " + wrap.length + " wrap onto two lines; e.g. " + changed.slice(0, 6).map((x) => "'" + x.r.name + "' → " + (x.t.lines ? x.t.lines.join(" / ") : x.t.text)).join("; ") + ")");
-  check("the report's numbers are the registry's (28 parentheticals among the places; some wraps; a short name only where a long name has no qualifier to drop, decision d)", strip.length >= 25 && short.length >= 0 && wrap.length >= 15, strip.length + " / " + short.length + " / " + wrap.length);
+  /* 28 parentheticals and 15+ wraps before the locators were named for their cities (8bd85cec, 2026-12-04): the long site
+     names that wrapped ('Temple of Jupiter Optimus Maximus' …) are no longer card-linked; 25 and 2 after it */
+  check("the report's numbers are the registry's (25 parentheticals among the places; some wraps; a short name only where a long name has no qualifier to drop, decision d)", strip.length >= 20 && short.length >= 0 && wrap.length >= 1, strip.length + " / " + short.length + " / " + wrap.length);
   check("every label text is at most 28 characters a line", changed.every((x) => (x.t.lines ? Math.max(x.t.lines[0].length, x.t.lines[1].length) : x.t.text.length) <= 28 || !/ /.test(x.t.text)));
 }
 

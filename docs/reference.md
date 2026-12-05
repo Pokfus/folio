@@ -4660,6 +4660,13 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     figcaption's own `.dq-live` spans after the flip has settled, English only (`uiLang() === "en"`,
     the surfaces being English), and the flip handler returns early on a press that landed inside a
     `.ttip` — without that, reaching for the definition turns the quotation into Greek.
+    **EVERY QUOTE, NOT ONLY A FLIPPING ONE** (Dec 2026, on request): the linking block sat after
+    `wireDailyQuote`'s no-flip return, so the 23 quotes with no `o` linked nothing; it now runs first. A quote's
+    `g` may write `"src:<surface>"` to hand-link the surface's first appearance in the SOURCE line (Zhuangzi |
+    Zhuangzi, ch. 3; Mencius | Mencius IV.B.12), and a work whose term is a parenthetical key (`Orator_(Cicero)`,
+    `Diwan_(poetry)`) needs a `g` hand link because such a key never claims its bare name. The gaps with no term
+    (no Wikipedia article) are listed with reasons in `test-daily-quote-gloss.js`. Re-run after touching
+    `wireDailyQuote`, `dqCaptionGloss` or a quote's caption: `node .claude/test-daily-quote-gloss.js`.
   · **A PERFECT MINIGAME TURNS ITS PIP GOLD** (`sweepRowHTML`, `.sw-chip.won`). The meter's nine pips said
     played-or-not where the tile above says played, won or neither, so the two disagreed about the day;
     the aria-label names how many were perfect, a colour being no answer for a reader who cannot see it.
@@ -5381,7 +5388,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     shown as progress towards completion, so a prune makes a count go backwards; `test-discovery.js`
     asserts the clearance (universe × 1.2) against the real data files, and **if it fires, raise the cap, don't
     trim data.** Oct 2026: the glossary (6,058 terms) outgrew the old 6,000 and CI's fast job went red at
-    test-discovery; the cap is now 9,000. Worst case for the synced blob, measured with the real slugs and a
+    test-discovery; the cap became 9,000. Dec 2026: 14,376 terms outgrew that too, and the cap is now 18,000 (fully seen, glossSeen ~446 KB). Worst case for the synced blob, measured with the real slugs and a
     13-digit timestamp (~31 bytes a glossary entry, ~28 a place): a reader who has opened every term and
     place carries 187 KB (glossSeen) + 34 KB (placesSeen) = 221 KB, the growth the raise allows over the old
     cap being 58 terms (1.8 KB); the 9,000 backstop itself would be ≤ 529 KB if both registers ever filled it.
@@ -5708,7 +5715,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   carrying cards of `cardCollectionRoot`, by start date then id (`cardTimelineItems`); a card with no neighbour
   draws nothing. Two designs, chosen by the 640 px phone query at layout: the RAIL (one axis, marks packed into
   lanes, each name with its date behind it on a desktop and UNDER it on a tablet, 641 – 1024 px, the `.two` class the layout sets) and the LEDGER (time down a spine, a bar a column, names
-  pushed apart with leader lines) — six were mocked in `docs/timeline-designs.html` and these two chosen. The
+  pushed apart with leader lines) — six were mocked in `docs/timeline-designs.html` and these two chosen. **THE LEDGER IS GONE (2026-12-05, on request: "make Timeline sections on mobile format appear horizontal instead of vertical, like on other devices")**: a phone now lays the rail too, with the tablet's two-line names and lane height, still two each side (`tlLayout`). The
   window is the span of the five starts and the card's own end; a neighbour's end widens it only by less than the
   spread of the five starts, else its bar runs off the edge with an arrowhead. The markup is a plain `<ol>` of the
   five items (`.tl-list`), laid out in place by `mountCardTimelines` (called beside every `mountCardMaps` that
@@ -9123,7 +9130,7 @@ division-capital city tier are inert dead code.
   `test-date-line`, `test-difficulty`, `test-discovery`, `test-scheduler`, `test-streak-chest`,
   `test-tense-notes`) and the
   three checkers (`check-docs`, `check-questions`, `check-style`). Seconds, no install, no network.
-  **`browser`** runs the Playwright suites, since Oct 2026 as a matrix of shards (three at first, FOUR since 2026-10-19; `.claude/ci-shards.js` plans them from each suite's
+  **`browser`** runs the Playwright suites, since Oct 2026 as a matrix of shards (three at first, four since 2026-10-19, SIX since 2026-12-05 — the suites had grown to ~131 predicted minutes and four shards were 34 min each, over the cap; `.claude/ci-shards.js` plans them from each suite's
   measured duration, so the 75-minute single job is four of at most 28 minutes with their install, and `ci-shards.js --check` in `fast` fails when a suite is in no shard or the
   heaviest is predicted over `SHARD_CAP_MIN` = 28). **Why four (2026-10-19):** nine browser suites were added in a day (land-changes alone is about six minutes) and the plan was re-measured
   piecemeal; the three-shard plan predicted 35.5 minutes for its heaviest shard, over its own 35-minute cap, and shard 3 of run 3785 ran to the job's 40-minute ceiling. The suites sum to about 107
