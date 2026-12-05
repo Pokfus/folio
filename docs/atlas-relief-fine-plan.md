@@ -28,7 +28,7 @@ measured numbers, `trial-fine.js` the builder, `fine-relief-trial.patch` the ren
   of ≈5,000 tiles), `fine.json` giving each tile's `[pack, offset, length]`, the loader doing `fetch(pack, { headers: { Range } })` and
   `createImageBitmap` on the slice. Keep each pack well under 25 MiB. The same treatment can later take `relief-detail/` (5,017 files)
   and `audio/cards/` (2,086) down to a few hundred. Check that the service worker (`sw.js`) passes a Range request through untouched.
-- **Ship only the site.** `.claude/` (1,281 files) and `docs/` (679) are deployed today for nothing, because Pages publishes the repo
+- **Ship only the site** (done 2026-12-05 on the branch: `.cloudflare/build.sh`, `docs/deploy.md`; live once the owner sets the Pages build command). `.claude/` (1,281 files) and `docs/` (679) are deployed today for nothing, because Pages publishes the repo
   root. A Pages build command that copies the site into an output folder would drop them; it is a deploy-time copy, not a build step of
   the site, but it is the owner's call under the "no build step" rule.
 - **Elsewhere**: R2 behind the same domain (no file limit; a CSP and hosting change), or Workers static assets on a paid plan (said to
