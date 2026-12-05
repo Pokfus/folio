@@ -270,7 +270,11 @@
        section collection (app.js sectionOf) with no year and nothing shaded is the plain land, coast, water and relief — no country line and no slot or grey fill of today's
        countries (`noModern`: atlas-embed.js setSpot's `present`), so no state reads brighter than another and the hillshade is the only tone. A war, members or past-state
        window draws its own year as before; Geography, Science and Philosophy keep today's map; the Second World War's US state lines stay (usStates, the owner's request of 2026-11-18). */
-    const histPlain = !!sibCard && !isWar && !isMembers && !!root0 && !!X.sectionOf && X.sectionOf(root0.id) === "History";
+    /* …AND NEITHER DOES A DEAD PERSON'S, IN ANY COLLECTION BUT GEOGRAPHY (2026-12-05, the owner on ps-071, Freud: "this particular card shouldn't display modern borders at all since
+       Freud died long before today"): a card whose date line has a Death row is a life that ended before today's map, so a Science or Philosophy person's locator is plain too */
+    const secNow = !!sibCard && !!root0 && !!X.sectionOf ? X.sectionOf(root0.id) : "";
+    const diedCard = (() => { const c = sibCard && X.CARD_BY_ID ? X.CARD_BY_ID[sibCard] : null; return !!c && /class="dt-k">Death</.test(String(c.answerDate || "")); })();
+    const histPlain = !!sibCard && !isWar && !isMembers && !!root0 && (secNow === "History" || (diedCard && secNow !== "Geography"));
     /* a map card's window draws the collection's studied places too (app.js cardMapHTML `data-map-sib`, 2026-11-07); it stays a map card in everything else */
     const sibOf = sibCard || (!isGloss && !isWar && !pastLayer ? host.getAttribute("data-map-sib") || "" : "");
     /* THE SCOPE SWITCH (2026-11-18, on request: "in the top left of every atlas window should be a switch to depict either all the locations within the collection (current system) or all

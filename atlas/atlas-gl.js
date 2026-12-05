@@ -728,7 +728,8 @@
            colour is; a selected face that has one keeps it (the page greys the others instead of gilding the one) */
         const c = base ? [land[0] + (base[0] - land[0]) * baseAlpha, land[1] + (base[1] - land[1]) * baseAlpha, land[2] + (base[2] - land[2]) * baseAlpha] : i === selected ? sel : hl || land;
         px[4 * i] = c[0] * 255; px[4 * i + 1] = c[1] * 255; px[4 * i + 2] = c[2] * 255; px[4 * i + 3] = hl ? 254 : 255;   // 254: a highlighted face — the second face pass draws only these
-        if (base) { tp[4 * i] = base[0] * 255; tp[4 * i + 1] = base[1] * 255; tp[4 * i + 2] = base[2] * 255; tp[4 * i + 3] = 255 * baseAlpha; tint = true; }
+        if (base && base.a1) { /* an admin-1 unit over its country's face: the country's own face lays the tint once (atlas.js refreshModernBase) */ }
+        else if (base) { tp[4 * i] = base[0] * 255; tp[4 * i + 1] = base[1] * 255; tp[4 * i + 2] = base[2] * 255; tp[4 * i + 3] = 255 * baseAlpha; tint = true; }
         else if (i === selected || hl) { tp[4 * i] = c[0] * 255; tp[4 * i + 1] = c[1] * 255; tp[4 * i + 2] = c[2] * 255; tp[4 * i + 3] = 255; tint = true; }   // the face's own colour, whole: the multiply (FS_FACE uMul) makes it that colour on flat land, the hillshade kept
       }
       const up = (t, b) => {
