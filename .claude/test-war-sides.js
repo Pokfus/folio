@@ -77,7 +77,11 @@ const warHash = crypto.createHash("sha256").update(JSON.stringify(warCards.map((
    the fit of the poleis of Sicily, the Hellespont and Thrace opened the window on the whole Mediterranean. Before it: 61e5ff91…. */
 /* Re-pinned 2026-11-20 for ONE deliberate change: gr-521 carries `year: -431` (the owner: "a single map showing the two sides at the start of the war"; the window draws that
    year alone, with no timeline — docs/war-cards.md "One map: `year`"). Before it: 9c772585…. */
-const WAR_FIELD_SHA = "fab869b6c62669d4a7411a0c98e051a21efad42954ba88d2f45654a79972758b";
+/* Re-pinned 2026-12-05 for ONE deliberate change: cnh-103 carries `years: [-1046, -1046]`. Its date line lists three competing datings of one
+   event (1046 BCE, the Xia–Shang–Zhou Chronology Project's; 1040; the traditional 1122, Liu Xin's — its abstract says so), not a span, so the
+   derived war ran 1122–1040 and drew the Zhou side at −1122, where history.bin's authored extent is not alive (it was built at −1046, the
+   card's own timeline year; docs/atlas-v2-border-packs.md §5). The §5 override of docs/war-cards.md, as rm-152/158/159/162 took. Before it: fab869b6…. */
+const WAR_FIELD_SHA = "c1c7dd792c96474f4fb3a4ecf00a721f5f5d44c13baf13f05d069ae3ab28ce21";
 check("the cards' `war` blocks are byte-identical to main's (v1 reads them until Phase 5)", warHash === WAR_FIELD_SHA, warHash.slice(0, 16));
 
 console.log("\n2) the table is derived\n");
