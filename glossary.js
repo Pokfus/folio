@@ -14454,7 +14454,26 @@ window.GLOSSARY = {
 "History_of_the_salt_tax_in_British_India": "",
 "Dandi,_Navsari": "",
 "Nathuram_Godse": "",
-"Gandhi_Smriti": ""
+"Gandhi_Smriti": "",
+"2020_Lancet_Commission": "",
+"ACHIEVE_trial": "",
+"Clark_University": "",
+"Cochlear_nerve": "",
+"Dementia": "",
+"Ernst_Wilhelm_von_Brücke": "",
+"Hysteria": "",
+"Jean-Martin_Charcot": "",
+"Josef_Breuer": "",
+"Karl_Popper": "",
+"Measles": "",
+"Mumps": "",
+"Ossicles": "",
+"Ototoxicity": "",
+"Příbor": "",
+"Sensorineural_hearing_loss": "",
+"The_Interpretation_of_Dreams": "",
+"Thesis": "",
+"World_Health_Organization": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21468,7 +21487,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Treblinka_extermination_camp": "1942–1943",
 "Justus_Doolittle": "1824–1880",
 "Ministry_of_Culture_(China)": "1949–2018",
-"Kamikaze_(typhoon)": "1274–1281"
+"Kamikaze_(typhoon)": "1274–1281",
+"Ernst_Wilhelm_von_Brücke": "1819–1892",
+"Jean-Martin_Charcot": "1825–1893",
+"Josef_Breuer": "1842–1925",
+"Karl_Popper": "1902–1994",
+"The_Interpretation_of_Dreams": "1899"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -21670,7 +21694,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Nauru": ["Nauruan"],
 "Tuvalu": ["Tuvaluan"],
 "Canada": ["Canadian"],
-"United_States": ["United States of America","USA"],
+"United_States": ["United States of America","USA","American"],
 "Mexico": ["Mexican"],
 "Guatemala": ["Guatemalan"],
 "Belize": ["Belizean","British Honduras"],
@@ -31226,7 +31250,20 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Hartal": ["hartal","hartals"],
 "History_of_the_salt_tax_in_British_India": ["salt laws","Salt Act"],
 "Dandi,_Navsari": ["Dandi"],
-"Gandhi_Smriti": ["Birla House"]
+"Gandhi_Smriti": ["Birla House"],
+"2020_Lancet_Commission": ["Lancet Commission"],
+"ACHIEVE_trial": ["ACHIEVE"],
+"Cochlear_nerve": ["auditory nerve","acoustic nerve"],
+"Ernst_Wilhelm_von_Brücke": ["Ernst Brücke"],
+"Jean-Martin_Charcot": ["Charcot","Jean Charcot"],
+"Josef_Breuer": ["Breuer","Joseph Breuer"],
+"Ossicles": ["ossicle"],
+"Ototoxicity": ["ototoxic","ototoxic medicines"],
+"Příbor": ["Pribor","Freiberg in Moravia"],
+"Sensorineural_hearing_loss": ["sensorineural","sensorineural deafness","nerve deafness"],
+"World_Health_Organization": ["WHO"],
+"Vienna": ["Viennese"],
+"David_Hume": ["Hume"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46008,7 +46045,26 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "History_of_the_salt_tax_in_British_India": ["concept","history","economics","india"],
 "Dandi,_Navsari": ["place","geography","history","india","gujarat"],
 "Nathuram_Godse": ["person","history","india"],
-"Gandhi_Smriti": ["site","history","india","delhi"]
+"Gandhi_Smriti": ["site","history","india","delhi"],
+"2020_Lancet_Commission": ["medicine","health","neuroscience"],
+"ACHIEVE_trial": ["medicine","hearing","neuroscience"],
+"Clark_University": ["institution","education","united states","massachusetts"],
+"Cochlear_nerve": ["anatomy","hearing","neuroscience"],
+"Dementia": ["concept","medicine","health","neuroscience"],
+"Ernst_Wilhelm_von_Brücke": ["person","science","biology","austria"],
+"Hysteria": ["concept","medicine","psychology","mental health"],
+"Jean-Martin_Charcot": ["person","medicine","neuroscience","france"],
+"Josef_Breuer": ["person","medicine","psychology","austria"],
+"Karl_Popper": ["person","philosophy","science","austria"],
+"Measles": ["disease","medicine","health"],
+"Mumps": ["disease","medicine","health"],
+"Ossicles": ["anatomy","hearing","biology"],
+"Ototoxicity": ["concept","medicine","hearing"],
+"Příbor": ["place","town","czech republic"],
+"Sensorineural_hearing_loss": ["concept","hearing","medicine","health"],
+"The_Interpretation_of_Dreams": ["text","psychology","science"],
+"Thesis": ["concept","language","philosophy"],
+"World_Health_Organization": ["institution","medicine","health","united nations"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
