@@ -901,8 +901,9 @@
     }
     const CAP_SAME_CHORD = 3 / 6371;   // 3 km on the unit sphere
     const ownTownAt = (u) => studyTowns.some((b) => { const dx = u[0] - b[0], dy = u[1] - b[1], dz = u[2] - b[2]; return dx * dx + dy * dy + dz * dz < CAP_SAME_CHORD * CAP_SAME_CHORD; });
+    let capRank = CAPITAL_AFTER_RANK; for (const row of histRows) if (row.rank > capRank) capRank = row.rank;   // a capital's NAME is laid after every state's name of the view (2026-12-05: its square is reserved up front, so only the name waits — named capitals had taken the Ottoman Empire's one place on the phone's globe)
     const capSeen = new Set();   // two capital statements of one state for one city that overlap in time (Rome, −500…475 and −27…395) are ONE square and one name (2026-12-05)
-    for (const c of q.capitals || []) { const cid = "cap:" + c.entity + ":" + c.name; if (capSeen.has(cid)) continue; capSeen.add(cid); const a = proj(unitOf(c.lon, c.lat)); if (a[2] < LIMB_Z || !onScreen(a[0], a[1], 200)) continue; if (!show.cities) continue; if (studyTowns.length && ownTownAt(unitOf(c.lon, c.lat))) continue; cands.push({ row: { id: "cap:" + c.entity + ":" + c.name, name: c.name, kind: "capital", rank: 0, a: unitOf(c.lon, c.lat) }, chordPx: 0, a, score: (CAPITAL_AFTER_RANK + 1) * 10 + KW.capital, hist: true }); }
+    for (const c of q.capitals || []) { const cid = "cap:" + c.entity + ":" + c.name; if (capSeen.has(cid)) continue; capSeen.add(cid); const a = proj(unitOf(c.lon, c.lat)); if (a[2] < LIMB_Z || !onScreen(a[0], a[1], 200)) continue; if (!show.cities) continue; if (studyTowns.length && ownTownAt(unitOf(c.lon, c.lat))) continue; cands.push({ row: { id: "cap:" + c.entity + ":" + c.name, name: c.name, kind: "capital", rank: 0, a: unitOf(c.lon, c.lat) }, chordPx: 0, a, score: (capRank + 1) * 10 + KW.capital, hist: true }); }
     for (const row of GZ.rows) {
       const k = row.kind;
       if (NO_PAGE_NAME.has(row.id) && row.id !== q.selected) continue;   // a continent, the Indian subcontinent: never named on the page (2026-12-05)
