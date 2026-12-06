@@ -260,8 +260,21 @@ const zoomTrail = async (page, btn, n) => { const z = []; for (let i = 0; i < n;
     await openCard(page, "geo-002", "v2");
     const h = await hostState(page);
     check("the window is data-map-engine=v2, ready, not failed", h.eng === "v2" && h.ready && !h.failed && !h.plain, JSON.stringify(h));
+    /* RELIEF AND BIOMES ARE ON IN A NEW READER'S WINDOW, NEVER ON THE STILL RENDERER (relief: 2026-11-22, atlas-embed.js `reliefSetting`, "no window switch and no saved
+       Atlas layers at all → relief ON in the windows"; biomes: 2026-12-05, docs/atlas.md §2 "Biomes", on by default; since 2026-12-04 the shaded place is a multiply over
+       the hillshade, Spotlight (7)). The control compared the engine's window with the still renderer's by the FLAT colour of the land and of the tint over it; with the
+       biome tint and the hillshade under both, the two checks below read land 1103, tint 0. So the control first asserts the default it found (both window switches on,
+       the flat land colour and the flat tint all but gone from the canvas), then switches the windows' own Relief and Biomes off (`AtlasEmbed.setWindowRelief` /
+       `setWindowBiome`, the two buttons' own calls) and compares like with like, as strictly as before. */
+    const bio = await page.evaluate(() => { const e = document.querySelector(".map-card"), b = e.querySelector(".mc-biome"), M = e._folioMap; return { button: !!b, pressed: b ? b.getAttribute("aria-pressed") : null, on: window.AtlasEmbed.biomeSetting(), spec: M.probe && M.probe() ? !!M.probe().spec.layers.biome : null, relief: window.AtlasEmbed.reliefSetting().on, specRelief: M.probe && M.probe() ? !!M.probe().spec.layers.relief : null }; });
+    const pxBio = await classify(page);
+    check("by default (a new reader) the window's Relief and Biomes switches are on and the land is drawn shaded, in its biomes: the flat land colour and the flat tint are all but gone", bio.button && bio.pressed === "true" && bio.on === true && bio.spec === true && bio.relief === true && bio.specRelief === true && pxBio.sea > 2000 && pxBio.land < 5000 && pxBio.tint < 3000, JSON.stringify({ bio, sea: pxBio.sea, land: pxBio.land, tint: pxBio.tint }));
+    const d0 = await page.evaluate(() => window.AtlasEmbed.stats().draws);
+    await page.evaluate(() => { window.AtlasEmbed.setWindowBiome(false); window.AtlasEmbed.setWindowRelief(false); });
+    await page.waitForFunction((n) => window.AtlasEmbed.stats().draws > n && document.querySelector(".map-card")._folioMap.settled(), d0, { timeout: 60000 }).catch(() => {});
+    await page.waitForTimeout(400);
     const px = await classify(page);
-    check("it draws sea, land and the tint (the same pixel reading as the still renderer's)", px.sea > 2000 && px.land > 5000 && px.tint > 3000, JSON.stringify({ sea: px.sea, land: px.land, tint: px.tint }));
+    check("with the window's Relief and Biomes switched off it draws sea, land and the tint (the same pixel reading as the still renderer's)", px.sea > 2000 && px.land > 5000 && px.tint > 3000, JSON.stringify({ sea: px.sea, land: px.land, tint: px.tint }));
     check("...and its tint covers about the same area as the still renderer's (within 35 %)", tint2d > 0 && Math.abs(px.tint - tint2d) / tint2d < 0.35, `${px.tint} vs ${tint2d} on the still renderer`);
     const ins = await zoomTrail(page, "in", 7);
     check("its zoom goes PAST 8 (the 8 ceiling is the still renderer's alone)", Math.max.apply(null, ins) > 8.5, ins.map((z) => z.toFixed(2)).join(","));
