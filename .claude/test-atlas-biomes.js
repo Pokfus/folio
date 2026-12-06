@@ -111,7 +111,7 @@ const shot = async (page, name) => { if (SHOTS) { fs.mkdirSync(SHOTS, { recursiv
     await o.ctx.close();
   }
 
-  sect("5) a window: its own switch, on by default");
+  sect("5) a window: its own switch, OFF by default (2026-12-06, the owner: windows pale/dark like the page)");
   {
     const ctx2 = await browser.newContext({ viewport: { width: 1280, height: 800 } });
     await ctx2.addInitScript(TOURS);
@@ -121,18 +121,18 @@ const shot = async (page, name) => { if (SHOTS) { fs.mkdirSync(SHOTS, { recursiv
     const HOST = '.gloss-win[data-k="Tanzania"] .gloss-atlas .map-card';
     await p.waitForFunction((h) => { const e = document.querySelector(h); return !!(e && e._folioMap && e._folioMap.settled()); }, HOST, { timeout: 180000 }).catch(() => {});
     const st = await p.evaluate((h) => { const e = document.querySelector(h), b = e && e.querySelector(".mc-biome"), M = e && e._folioMap; return { shown: b ? !b.hidden : null, pressed: b ? b.getAttribute("aria-pressed") : null, biome: M && M.probe() ? M.probe().spec.layers.biome : null }; }, HOST);
-    check("the biome button is shown and pressed, the spec asks for the tint", st.shown === true && st.pressed === "true" && st.biome === true, JSON.stringify(st));
+    check("the biome button is shown and NOT pressed, the spec asks for no tint", st.shown === true && st.pressed === "false" && st.biome === false, JSON.stringify(st));
     const pix = () => p.evaluate((h) => { const cv = document.querySelector(h + " .mc-canvas"), d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data; let s = 0; for (let i = 0; i < d.length; i += 64) s += d[i] * 3 + d[i + 1] * 5 + d[i + 2] * 7; return s; }, HOST);
     const before = await pix();
-    if (SHOTS) await p.locator(HOST).screenshot({ path: path.join(SHOTS, "window-tanzania-biomes.png") });
+    if (SHOTS) await p.locator(HOST).screenshot({ path: path.join(SHOTS, "window-tanzania-plain.png") });
     await p.click(HOST + " .mc-biome"); await sleep(400);
     await p.waitForFunction((h) => { const e = document.querySelector(h); return !!(e && e._folioMap && e._folioMap.settled()); }, HOST, { timeout: 60000 }).catch(() => {}); await sleep(600);
-    const st2 = await p.evaluate((h) => { const e = document.querySelector(h), b = e.querySelector(".mc-biome"), M = e._folioMap; return { pressed: b.getAttribute("aria-pressed"), biome: M.probe() ? M.probe().spec.layers.biome : null, pref: localStorage.getItem("folio_window_biome_v1"), page: JSON.parse(localStorage.getItem("folio_atlas2_layers_v2") || "null") }; }, HOST);
+    const st2 = await p.evaluate((h) => { const e = document.querySelector(h), b = e.querySelector(".mc-biome"), M = e._folioMap; return { pressed: b.getAttribute("aria-pressed"), biome: M.probe() ? M.probe().spec.layers.biome : null, pref: localStorage.getItem("folio_window_biome_v2"), page: JSON.parse(localStorage.getItem("folio_atlas2_layers_v2") || "null") }; }, HOST);
     const after = await pix();
-    check("a click turns the window's tint off (button, spec, preference)", st2.pressed === "false" && st2.biome === false && st2.pref === "0", JSON.stringify(st2));
+    check("a click turns the window's tint on (button, spec, preference)", st2.pressed === "true" && st2.biome === true && st2.pref === "1", JSON.stringify(st2));
     check("the window's picture changes", before !== after, before + " → " + after);
     check("the Atlas page's own switch is untouched", st2.page === null || st2.page.biomes !== false, JSON.stringify(st2.page));
-    if (SHOTS) await p.locator(HOST).screenshot({ path: path.join(SHOTS, "window-tanzania-plain.png") });
+    if (SHOTS) await p.locator(HOST).screenshot({ path: path.join(SHOTS, "window-tanzania-biomes.png") });
     await ctx2.close();
   }
 

@@ -506,6 +506,7 @@
     precision highp float; precision highp int;
     flat in vec2 vA; flat in vec2 vB; flat in float vHw; flat in float vKind; flat in float vFlags; flat in float vArc; flat in vec2 vZ;
     uniform float uHeight; uniform vec3 uColor[8]; uniform float uIdPass; uniform float uIdBase; uniform float uIdPad;
+    uniform float uDots, uDotHist;   // 2026-12-06 (the owner: "on all maps, second level jurisdictions (like Karnataka, Guangdong) have dotted borders instead of lines"): an admin-1 line (kind 5, and the admin-1 slot's inner lines drawn as kind 7 while uDotHist is 1) is a row of round dots; uDots 0 for the land-change layer's erasing stroke
     uniform sampler2D uArcTab; uniform float uArcTabOn;   // Phase 2a: per-arc alpha for the historical borders (0 = not alive this year)
     uniform sampler2D uMask; uniform float uMaskOn;       // 2026-10-18: the Personal Atlas's present day — a border or admin-1 arc is drawn only where a face of the reader's lies on a side of it (1 = drawn); the table is indexed by the arc id the tag carries (a tile piece carries its core arc's)
     uniform vec2 uPickOff;           // a pick shifts the viewport so one device pixel lands on a 1×1 target: gl_FragCoord is then
@@ -530,6 +531,8 @@
       if (uMaskOn > 0.5 && ((vKind > 0.5 && vKind < 1.5) || (vKind > 4.5 && vKind < 5.5))) { int mi = int(vArc + 0.5); if (texelFetch(uMask, ivec2(mi & 255, mi >> 8), 0).r < 0.5) discard; }
       // a DISPUTED line (flag 1) and an INTERMITTENT river (flag 4) are dashed: 6 px on, 4 px off
       if (mod(vFlags, 2.0) >= 1.0 || mod(floor(vFlags / 4.0), 2.0) >= 1.0) { float along = t * sqrt(l2); if (mod(along, 10.0) > 6.0) discard; }
+      // a second-level border is DOTTED: round dots of radius r every per device px, phased by the screen position along the segment's direction (not from the segment's start: an admin-1 arc is many short segments, and a per-segment phase left most of them without a dot)
+      if (uDots > 0.5 && ((vKind > 4.5 && vKind < 5.5) || (uDotHist > 0.5 && vKind > 6.5))) { float r = max(vHw * 1.3, 0.85), per = max(r * 6.0, 5.0); vec2 dd = l2 > 0.0 ? ab / sqrt(l2) : vec2(1.0, 0.0); float s = mod(dot(p, dd), per) - per * 0.5; a = 1.0 - smoothstep(r - 0.5, r + 0.5, length(vec2(s, dist))); if (a <= 0.003) discard; if (uArcTabOn > 0.5) { int ai2 = int(vArc + 0.5); a *= texelFetch(uArcTab, ivec2(ai2 & 255, ai2 >> 8), 0).r; } }
       a *= smoothstep(-0.002, 0.03, z);                   // fade a line into the horizon instead of cutting it
       vec3 c = uColor[int(vKind + 0.5)];
       o = vec4(c * a, a);
@@ -929,6 +932,7 @@
       gl.uniform1f(P.u.uHeight, H);
       gl.uniform1f(P.u.uIdPad, idPad || 0);
       gl.uniform2f(P.u.uPickOff, pickOff[0], pickOff[1]);
+      gl.uniform1f(P.u.uDots, flat || idPass ? 0 : 1); gl.uniform1f(P.u.uDotHist, 0);
       widths[0] = 1.0 * dpr; widths[1] = 0.9 * dpr; widths[2] = 0.8 * dpr; widths[3] = 0.6 * dpr; widths[4] = 0.9 * dpr; widths[5] = 0.6 * dpr; widths[6] = 0; widths[7] = histBorderWidth * dpr;
       if (flat) for (let i = 0; i < 8; i++) widths[i] = flat.width * dpr;
       gl.uniform1fv(P.u.uWidth, widths);
@@ -1213,6 +1217,7 @@
       gl.bindVertexArray(emptyVao);
       for (const [tab, col, wd] of passes) {
         if (col) { widths[HIST_KIND] = wd; gl.uniform1fv(P.u.uWidth, widths); colors[3 * HIST_KIND] = col[0]; colors[3 * HIST_KIND + 1] = col[1]; colors[3 * HIST_KIND + 2] = col[2]; gl.uniform3fv(P.u.uColor, colors); }
+        gl.uniform1f(P.u.uDotHist, A1 && col === palette.admin1 ? 1 : 0);   // the admin-1 slot's inner lines are dotted; its references to the international border stay solid
         gl.activeTexture(gl.TEXTURE3); gl.bindTexture(gl.TEXTURE_2D, tab); gl.uniform1i(P.u.uArcTab, 3); gl.uniform1f(P.u.uArcTabOn, 1);
         for (const f of hv.faces) {
           const m = histMeshFor(f.face, A1 ? view.level : view.historyLevel != null ? view.historyLevel : view.level, S); if (!m || !m.gpu.border) continue;
@@ -1220,7 +1225,7 @@
           gl.drawArrays(gl.TRIANGLES, 0, m.gpu.border.count * 3); stats.draws++; if (A1) stats.admin1Segments += m.gpu.border.count; else stats.historySegments += m.gpu.border.count;
         }
       }
-      gl.uniform1f(P.u.uArcTabOn, 0);
+      gl.uniform1f(P.u.uArcTabOn, 0); gl.uniform1f(P.u.uDotHist, 0);
     }
     const tableSize = new WeakMap();   // texture → "w×h": a same-size table is re-filled in place (texSubImage2D), never reallocated — a year change uploads two tables a frame
     function uploadTable(tex, w, h, bytes, r8) {   // r8: one byte a texel (the arc table since 2b), else RGBA
