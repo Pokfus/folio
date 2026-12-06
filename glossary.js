@@ -14489,7 +14489,29 @@ window.GLOSSARY = {
 "Oxyplasma_meridianum": "",
 "Pocillopora": "",
 "Tardigrade": "",
-"Vulcano": ""
+"Vulcano": "",
+"Bishop": "",
+"Cratylus": "",
+"Dayr_al-Maymūn": "",
+"Diogenes_Laertius": "",
+"Dion_of_Syracuse": "",
+"Dionysius_II_of_Syracuse": "",
+"Dionysius_I_of_Syracuse": "",
+"Hermippus_of_Smyrna": "",
+"Isfet_(Egyptian_mythology)": "",
+"Jerome": "",
+"Laws_(dialogue)": "",
+"Maximinus_Daza": "",
+"Monastery": "",
+"Polytheism": "",
+"Qiman_al-Arus": "",
+"Trier": "",
+"Academus": "",
+"Adeimantus_of_Collytus": "",
+"Allegory_of_the_cave": "",
+"Form_of_the_Good": "",
+"Glaucon": "",
+"Speusippus": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21509,7 +21531,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Josef_Breuer": "1842–1925",
 "Karl_Popper": "1902–1994",
 "The_Interpretation_of_Dreams": "1899",
-"Convention_on_Biological_Diversity": "1992"
+"Convention_on_Biological_Diversity": "1992",
+"Cratylus": "late 5th – early 4th century BCE",
+"Diogenes_Laertius": "fl. c. 210–220 CE",
+"Dion_of_Syracuse": "c. 408 – 354 BCE",
+"Dionysius_II_of_Syracuse": "ruled 367 – 357 and 346 – 344/343 BCE",
+"Dionysius_I_of_Syracuse": "ruled 405 – 367 BCE",
+"Hermippus_of_Smyrna": "fl. late 3rd century BCE",
+"Jerome": "c. 340–420 CE",
+"Maximinus_Daza": "c. 270–313 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31289,7 +31319,23 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Hydroxide": ["hydroxide ion","hydroxyl ion"],
 "Logarithmic_scale": ["logarithmic"],
 "Tardigrade": ["water bear"],
-"Vulcano": ["Vulcano Island"]
+"Vulcano": ["Vulcano Island"],
+"Bishop": ["bishops"],
+"Dayr_al-Maymūn": ["Pispir","Der el-Memun"],
+"Diogenes_Laertius": ["Diogenes Laërtius"],
+"Dionysius_II_of_Syracuse": ["Dionysius II","Dionysius the Younger"],
+"Dionysius_I_of_Syracuse": ["Dionysius I","Dionysius the Elder"],
+"Isfet_(Egyptian_mythology)": ["isfet"],
+"Laws_(dialogue)": ["Plato's Laws","Plato’s Laws"],
+"Maximinus_Daza": ["Maximinus II","Maximinus Daia"],
+"Monastery": ["monasteries"],
+"Polytheism": ["polytheistic"],
+"Qiman_al-Arus": ["Coma"],
+"Trier": ["Augusta Treverorum"],
+"Academus": ["Hecademus"],
+"Adeimantus_of_Collytus": ["Adeimantus"],
+"Allegory_of_the_cave": ["allegory of the cave","Plato's cave","cave allegory"],
+"Form_of_the_Good": ["Form of the Good"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -31613,7 +31659,14 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Sobibor_extermination_camp": true,
 "The_Pennsylvania_Gazette": true,
 "Treblinka_extermination_camp": true,
-"Yiddish": true
+"Yiddish": true,
+"Cratylus": true,
+"Diogenes_Laertius": true,
+"Jerome": true,
+"Qiman_al-Arus": true,
+"Trier": true,
+"Glaucon": true,
+"Speusippus": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -46106,7 +46159,29 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Oxyplasma_meridianum": ["organism","science","biology","italy"],
 "Pocillopora": ["animal","science","biology","nature"],
 "Tardigrade": ["animal","science","biology","nature"],
-"Vulcano": ["place","geology","nature","italy"]
+"Vulcano": ["place","geology","nature","italy"],
+"Bishop": ["title","religion","christianity","institution","history"],
+"Cratylus": ["person","philosophy","athens","classical","greece"],
+"Dayr_al-Maymūn": ["place","egypt","christianity","history"],
+"Diogenes_Laertius": ["person","writer","philosophy","literature","history","greece"],
+"Dion_of_Syracuse": ["person","ruler","philosophy","history","sicily","greece"],
+"Dionysius_II_of_Syracuse": ["person","ruler","history","sicily","greece"],
+"Dionysius_I_of_Syracuse": ["person","ruler","history","sicily","greece"],
+"Hermippus_of_Smyrna": ["person","writer","literature","history","hellenistic","greece"],
+"Isfet_(Egyptian_mythology)": ["concept","religion","egypt"],
+"Jerome": ["person","religion","christianity","literature","history"],
+"Laws_(dialogue)": ["text","philosophy","politics","greece"],
+"Maximinus_Daza": ["person","ruler","rome","christianity","history"],
+"Monastery": ["institution","building","religion","christianity","history"],
+"Polytheism": ["concept","religion","history"],
+"Qiman_al-Arus": ["place","egypt","christianity","history"],
+"Trier": ["place","city","germany","rome","history"],
+"Academus": ["person","myth","greece","athens","mythology"],
+"Adeimantus_of_Collytus": ["person","philosophy","greece","athens","classical"],
+"Allegory_of_the_cave": ["concept","philosophy","greece","classical"],
+"Form_of_the_Good": ["concept","philosophy","greece","classical"],
+"Glaucon": ["person","philosophy","greece","athens","classical"],
+"Speusippus": ["person","philosophy","greece","athens","classical"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

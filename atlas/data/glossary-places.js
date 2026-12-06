@@ -5,7 +5,7 @@
    centre, the registry kind ("coord" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"787cb3a9ab64ec82","counts":{"terms":1732,"points":1496,"countries":236,"windows":2616,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0fca17c087a4535b","counts":{"terms":1732,"points":1496,"countries":236,"windows":2616,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1557,9 +1557,9 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"787cb3a9ab64ec82","counts":
 "Tonga":"adm0:ton",
 "Topeka":"city:1159149243",
 "Trenton":"city:1159146287",
+"Trier":"pl:q3138",
 "Trinidad_and_Tobago":"adm0:tto",
 "Tripoli":"city:1159151415",
-"Troezen":"pl:q581494",
 "Troy":"pl:q22647",
 "Trubizh":"pl:q1615667",
 "Tucson,_Arizona":"pl:q18575",
@@ -4098,10 +4098,10 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"787cb3a9ab64ec82","counts":
 "Treasuries_at_Delphi":[22.501,38.482,"coord",0,0,0],
 "Treasury_of_Atreus":[22.756,37.731,"coord",0,0,0],
 "Trenton":[-74.743,40.217,"town",0,0,0],
+"Trier":[6.639,49.756,"city",0,0,0],
 "Trinidad_and_Tobago":[-61.35,10.42,"country","adm0:tto",0,40],
 "Trinity_Lavra_of_St._Sergius":[38.131,56.31,"coord",0,0,0],
 "Tripoli":[13.18,32.893,"capital",0,0,0],
-"Troezen":[23.363,37.497,"town",0,0,0],
 "Troy":[26.239,39.958,"site",0,0,0],
 "Troy_VIIa":[26.239,39.958,"coord",0,0,0],
 "Trubizh":[31.426,50.029,"river",0,0,0],
