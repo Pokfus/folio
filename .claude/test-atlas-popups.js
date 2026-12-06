@@ -188,7 +188,8 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
   {
     const AF = require("../atlas/atlas-format.js");
     const HH = AF.read(new Uint8Array(fs.readFileSync(path.join(ROOT, "atlas/data/history.bin"))), { headerOnly: true }).header;
-    const entLose = HH.entities.filter((e) => !IDX.cardsOfPlace.has(e.id)), placeLose = [...REG.keys()].filter((id) => !IDX.cardsOfPlace.has(id));
+    const UNLINKED = HH.entities.filter((e) => e.unlinked).map((e) => e.id);   // 2026-12-05: the states no card links stay tappable on the Map and in the Full Atlas (test-atlas-personal.js §6)
+    const entLose = HH.entities.filter((e) => !IDX.cardsOfPlace.has(e.id) && !e.unlinked), placeLose = [...REG.keys()].filter((id) => !IDX.cardsOfPlace.has(id));
     console.log("  \x1b[2m(the numbers: of " + HH.entities.length + " history entities " + entLose.length + " have no card and lose their popup [" + Object.entries(entLose.reduce((a, e) => { a[e.kind] = (a[e.kind] || 0) + 1; return a; }, {})).map(([k, n]) => n + " " + k).join(", ") + "]; of " + REG.size + " registry places " + placeLose.length + " have no card and lose theirs; the data of every one stays)\x1b[0m");
     const { ctx, page, errors } = await open(browser, READER);
     const tapCentre = async (touch) => { const b = await box(page); const x = b.w / 2, y = b.h / 2; await A(page, (c, p) => c.pickAt(p[0], p[1], p[2]), [x, y, !!touch]); await sleep(300); return [x, y]; };
@@ -249,8 +250,8 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
     const tappable = new Set(await A(page, (c) => c.study.tappableIds()));
     const keys = await A(page, (c) => c.study.keys());
     check("the hidden list is one button per name or mark a tap may open — " + keys.length + " buttons, every one tappable (a city stack is made of places with cards)", keys.length > 0 && keys.every((k) => tappable.has(k.id) || /^stk:/.test(k.id)));
-    const tappableFull = AS.tappableSet(IDX, "full", AS.flags(IDX, ST, "full", [], (id) => ({ collId: "x" })));
-    check("…the Full Atlas's tappable set is exactly the ids any card links (" + tappableFull.size + ")", tappable.size === tappableFull.size && [...tappable].every((id) => tappableFull.has(id)));
+    const tappableFull = AS.tappableSet(IDX, "full", AS.flags(IDX, ST, "full", [], (id) => ({ collId: "x" })), UNLINKED);
+    check("…the Full Atlas's tappable set is exactly the ids any card links and the " + UNLINKED.length + " unlinked states of the history (" + tappableFull.size + ")", tappable.size === tappableFull.size && [...tappable].every((id) => tappableFull.has(id)));
     allErrors.push(...errors); await ctx.close();
   }
 

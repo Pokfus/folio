@@ -132,11 +132,16 @@
   /* THE TAP RULES (2026-10-17; the owner's phone, decision b): the registry ids a tap may open — those with at least one card. Personal: one of the
      reader's own (flag 2 is the only flag Personal sets); Full: any card of a collection that is on (flag > 0); the plain Map: any card at all
      (every id of the index). null before the index is read (nothing is tappable). A pure function of `flags()`'s result, so the page, the
-     hidden list and the tests cannot disagree. */
-  function tappableSet(idx, mode, flagMap) {
+     hidden list and the tests cannot disagree.
+     UNLINKED STATES (2026-12-05, the year audit of 100 CE; the owner: "selectable (i.e. highlighted), but not appearing in the Personal Atlas"): `unlinked` are the
+     ids of the history's states no card links (history.bin `unlinked: true`, .claude/atlas-build/unlinked-series.json). On the plain Map and in the Full Atlas a tap
+     selects one although it has no card (its popup is its name and no card row); in the Personal Atlas it is not drawn, so it is never tappable there. */
+  function tappableSet(idx, mode, flagMap, unlinked) {
     if (!idx) return null;
-    if (mode !== "personal" && mode !== "full") return new Set(idx.ids);
-    const out = new Set(); if (flagMap) for (const [id, f] of flagMap) if (f > 0 && (mode === "full" || f === 2)) out.add(id);
+    let out;
+    if (mode !== "personal" && mode !== "full") out = new Set(idx.ids);
+    else { out = new Set(); if (flagMap) for (const [id, f] of flagMap) if (f > 0 && (mode === "full" || f === 2)) out.add(id); }
+    if (unlinked && mode !== "personal") for (const id of unlinked) out.add(id);
     return out;
   }
 

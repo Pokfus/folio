@@ -298,6 +298,17 @@ if (!PACK) {
 const WAR_SPEC = JSON.parse(fs.readFileSync(path.join(HERE, "war-series.json"), "utf8"));
 for (const [k, p] of Object.entries(WAR_SPEC.polities)) { if (spec.polities[k]) throw new Error(`war-series.json redefines ${k}, which polity-spec.json holds`); spec.polities[k] = p; }
 for (const [card, l] of Object.entries(WAR_SPEC.links || {})) { const o = spec.links[card] || (spec.links[card] = {}); for (const k of ["v", "l", "area"]) if (l[k]) o[k] = [...new Set((o[k] || []).concat(l[k]))]; }
+/* THE UNLINKED SERIES (2026-12-05, the Atlas year audit of 100 CE; unlinked-series.json, same shape): states NO CARD LINKS, drawn so that a year is not seven states in an
+   empty world. Each is a state like any other in the conflation (it shares borders with the cards' states), but its entity carries `unlinked: true` and no cards, the header
+   lists the keys (`history.unlinked`), and nothing downstream may make it a card's place, a card face, a past-states question, a war side or a glossary place
+   (places-registry.js leaves it out). A key of the other two files, or a link naming one, stops the build. */
+const UNLINKED_SPEC = JSON.parse(fs.readFileSync(path.join(HERE, "unlinked-series.json"), "utf8"));
+for (const [k, p] of Object.entries(UNLINKED_SPEC.polities)) {
+  if (spec.polities[k]) throw new Error(`unlinked-series.json redefines ${k}, which polity-spec.json or war-series.json holds`);
+  if (p.unlinked !== true || !p.by) throw new Error(`unlinked-series.json: ${k} must carry "unlinked": true and a "by" note`);
+  spec.polities[k] = p;
+}
+for (const [card, l] of Object.entries(spec.links || {})) for (const k of [].concat(l.area || [], l.v || [], l.l || [])) if (UNLINKED_SPEC.polities[k]) throw new Error(`${card} links ${k}, an unlinked series: move it to polity-spec.json first`);
 }
 if (!PACK || PACK_EXTRACT) ensureSource(SRC.clio, { verifyOnly: true });
 const clioSrc = headerSources([SRC.clio])[0];
@@ -348,7 +359,7 @@ for (const [key, p] of Object.entries(spec.polities)) {
   if (!rows.length) { if (!BAND) deferred.push({ key, why: "no Cliopatria row for " + p.cliopatria.join(" / ") }); continue; }
   rows.sort((a, b) => a.from - b.from || a.name.localeCompare(b.name));
   for (let i = 1; i < rows.length; i++) if (rows[i].from <= rows[i - 1].to) throw new Error(`series ${key}: rows overlap in time (${rows[i - 1].name} ${rows[i - 1].from}–${rows[i - 1].to} and ${rows[i].name} ${rows[i].from}–${rows[i].to})`);
-  (presence ? presenceSeries : series).push(Object.assign({ key, label: p.label, rows, cards: (cardsOf.get(key) || []).slice().sort() }, presence ? { kind: "people", presence: true, src: SRC_IDX.clio, srcId: SRC.clio } : { kind: "polity", src: SRC_IDX.clio, srcId: SRC.clio }));
+  (presence ? presenceSeries : series).push(Object.assign({ key, label: p.label, rows, cards: (cardsOf.get(key) || []).slice().sort() }, presence ? { kind: "people", presence: true, src: SRC_IDX.clio, srcId: SRC.clio } : { kind: "polity", src: SRC_IDX.clio, srcId: SRC.clio }, p.unlinked ? { unlinked: true } : null));
 }
 say(`series: ${series.length} with rows in ${Y0}..${Y1} (${series.reduce((n, s) => n + s.rows.length, 0)} rows); deferred ${deferred.length}: ${deferred.map((d) => d.key + " (" + d.why + ")").join(", ")}`);
 
@@ -1325,7 +1336,7 @@ function conflate(alive, label) {
    the same functions in the same order) */
 const CACHE_DIR = (() => {
   const h = crypto.createHash("sha256");
-  h.update(JSON.stringify({ buildId, clio: clioSrc.sha256, spec: crypto.createHash("sha256").update(fs.readFileSync(path.join(ROOT, ".claude", "polity-spec.json"))).update(fs.readFileSync(path.join(HERE, "war-series.json"))).digest("hex"), years: [Y0, Y1], PEOPLES, D1_M, D1_SURE_M, RING_SNAP_FRAC, SMALL_RING_M, D2_M, D2_SURE_M, D3_M, SEA_M, RUN_FACTOR, RUN_MIN_M, SLIVER_KM2, SLIVER_WIDTH_M, LOD_M, DUP_U, NEST_SHARE, NEST_RATIO, TOLERANCE_M, MAX_CHORD_M, fixes: GEOM_FIXES_SHA, v: 9 }));
+  h.update(JSON.stringify({ buildId, clio: clioSrc.sha256, spec: crypto.createHash("sha256").update(fs.readFileSync(path.join(ROOT, ".claude", "polity-spec.json"))).update(fs.readFileSync(path.join(HERE, "war-series.json"))).update(fs.readFileSync(path.join(HERE, "unlinked-series.json"))).digest("hex"), years: [Y0, Y1], PEOPLES, D1_M, D1_SURE_M, RING_SNAP_FRAC, SMALL_RING_M, D2_M, D2_SURE_M, D3_M, SEA_M, RUN_FACTOR, RUN_MIN_M, SLIVER_KM2, SLIVER_WIDTH_M, LOD_M, DUP_U, NEST_SHARE, NEST_RATIO, TOLERANCE_M, MAX_CHORD_M, fixes: GEOM_FIXES_SHA, v: 9 }));
   return path.join(OUT, "history-cache", h.digest("hex").slice(0, 16));
 })();
 if (USE_CACHE) { fs.mkdirSync(CACHE_DIR, { recursive: true }); say(`epoch cache: ${path.relative(HERE, CACHE_DIR)} (${fs.readdirSync(CACHE_DIR).length} epochs cached)`); }
@@ -1425,6 +1436,7 @@ for (const e of entsOut) {
     e.sourceNames = [...new Set(rows.map((r) => r.name))];
     if (isPresenceKind(e.kind)) { e.src = s.srcId; if (PRESENCE_NOTES[s.key]) e.note = PRESENCE_NOTES[s.key]; if (e.kind === "front") { e.unit = "date"; e.front = s.fronts; e.srcs = [SRC.control, SRC.atlas]; e.note = "A front is the line of a redrawn map: the Atlas shows each plate of the Second World War as its source drew it, standing from its date until the next plate replaces it — monthly to 1942, fortnightly from July 1943, nothing for January–June 1943 (no source). Every plate carries its own uncertainty on the place card."; delete e.sourceNames; delete e.qid; delete e.wiki; } else if (e.kind === "extent" && s.derived) { e.authored = false; e.derived = true; e.srcs = s.derived.src.slice(); e.note = s.derived.note; delete e.qid; delete e.wiki; delete e.sourceNames; } else if (e.kind === "extent") { e.authored = true; e.note = "An authored extent: Folio’s own approximation of where this side’s ground lay in the war’s years, drawn from no dataset and without a border line. No open source draws it (docs/atlas-v2-coverage.md)."; delete e.qid; delete e.wiki; delete e.sourceNames; } }
     e.cards = s.cards;
+    if (s.unlinked) { if (e.cards.length) throw new Error("the unlinked series " + s.key + " has cards"); e.unlinked = true; }   // 2026-12-05: a state no card links (unlinked-series.json)
     { const bw = (s.rows || []).filter((r) => r.borrowed); if (bw.length && !e.note) e.note = "Cliopatria folds this state into another polity in " + bw.map((r) => r.from + (r.to !== r.from ? "–" + r.to : "")).join(", ") + "; the Atlas draws it there with Cliopatria's own row of " + [...new Set(bw.map((r) => r.borrowed))].join(", ") + ", the borders being the same in both years (polity-spec.json `rowsAt`)."; }   // the cards that link this polity (polity-spec.json links): Phase 3's `places` field, nothing drawn from them yet
     delete e.key;
   }
@@ -1551,7 +1563,8 @@ if (!PACK) {   // a pack names no period capitals: its cards carry their own mar
   const SC = FROZEN_CAPS.table || {};
   const ALIAS = { "ancient carthage": "carthage", "antigonid dynasty": "macedon" };
   const byTitle = new Map();
-  for (const s of keptSeries) { byTitle.set(s.label.toLowerCase(), s.key); for (const n of s.rows.map((r) => r.name)) byTitle.set(n.toLowerCase(), s.key); }
+  for (const s of keptSeries) { if (s.unlinked) continue;   // an unlinked state takes no card's capitals: it carries no card
+    byTitle.set(s.label.toLowerCase(), s.key); for (const n of s.rows.map((r) => r.name)) byTitle.set(n.toLowerCase(), s.key); }
   for (const [a, k] of Object.entries(ALIAS)) if (keptSeries.find((s) => s.key === k)) byTitle.set(a, k);
   const seen = new Set();
   const mapping = [];
@@ -1612,7 +1625,7 @@ const topology = {
   extra: {
     kindOf: "history", core: { file: "atlas/data/topology.bin", buildId, arcs: nCA },
     fronts: { unit: "date", note: "Dates are integers YYYYMMDD. A plate stands from its date until the next plate of its theatre, at most `stand` days; no source covers January–June 1943.", stand: FRONTS.stand, plates: FRONTS.plates, skipped: FRONTS.skipped, intervals: FRONTS.intervals, steps: FRONTS.steps },
-    history: { scope: "The states Folio's cards teach — every card-linked polity series of polity-spec.json with Cliopatria rows, less the series the audit keeps as peoples — not every state of the period; and, as a PRESENCE layer drawn over them (no border, a soft edge), the peoples and cultures the cards teach: eight Cliopatria peoples, the Cyclades and Crete as their islands, the Yangshao and Longshan as outlines of dated sites.", presence: presenceSeries.map((x) => ({ key: x.key, kind: x.kind, source: x.srcId })), years: [Y0, Y1], band: BAND, series: keptSeries.map((s) => s.key), deferred, peoples: PEOPLES, nest: { share: NEST_SHARE, ratio: NEST_RATIO }, epochs: epochs.length, tolerances_m: TOLERANCE_M, d1_m: D1_M, d2_m: D2_M, d3_m: D3_M, run_factor: RUN_FACTOR, sliver_km2: SLIVER_KM2, sliver_width_m: SLIVER_WIDTH_M, classes: CLS, licence: "ODbL-1.0 as a whole: the file embeds junctions snapped onto OpenStreetMap geometry and references the OSM coast by arc id; Cliopatria's rows (CC BY 4.0) are the borders, with the attribution above kept; flagged for counsel (Phase 2a)." },
+    history: { scope: "The states Folio's cards teach — every card-linked polity series of polity-spec.json with Cliopatria rows, less the series the audit keeps as peoples — not every state of the period; and, as a PRESENCE layer drawn over them (no border, a soft edge), the peoples and cultures the cards teach: eight Cliopatria peoples, the Cyclades and Crete as their islands, the Yangshao and Longshan as outlines of dated sites.", presence: presenceSeries.map((x) => ({ key: x.key, kind: x.kind, source: x.srcId })), years: [Y0, Y1], band: BAND, series: keptSeries.map((s) => s.key), deferred, peoples: PEOPLES, unlinked: keptSeries.filter((s) => s.unlinked).map((s) => s.key), unlinkedNote: "The series of `unlinked` are states no card links (unlinked-series.json, the Atlas year audit of 100 CE, 2026-12-05): drawn and selectable on the Atlas page in Map and Full, never on the Personal Atlas, in a card window, a game or the glossary.", nest: { share: NEST_SHARE, ratio: NEST_RATIO }, epochs: epochs.length, tolerances_m: TOLERANCE_M, d1_m: D1_M, d2_m: D2_M, d3_m: D3_M, run_factor: RUN_FACTOR, sliver_km2: SLIVER_KM2, sliver_width_m: SLIVER_WIDTH_M, classes: CLS, licence: "ODbL-1.0 as a whole: the file embeds junctions snapped onto OpenStreetMap geometry and references the OSM coast by arc id; Cliopatria's rows (CC BY 4.0) are the borders, with the attribution above kept; flagged for counsel (Phase 2a)." },
     faceClass: facesOut.map((f) => f.cls), arcClass: arcsOut.map((a) => a.cls), arcEmpty, cities,
     faceKm2: facesOut.map((f) => Math.round(f.km2)),
     faceAnchor: facesOut.map((f) => (f.anchor ? deg(f.anchor[0], f.anchor[1]) : null)),   // a point inside the face (the piece's first interior sample), for cards, tests and the fly-to
@@ -1681,7 +1694,7 @@ function writeCoverage(T, file) {
     const presentNames = [...new Set(aliveAll.filter((st) => ents[st[0]].kind === "people" || ents[st[0]].kind === "culture").map((st) => ents[st[0]].name))].sort();   // peoples and cultures only: an authored extent or a front is neither
     let covered = 0, contested = 0, nested = 0; const names = new Set();
     for (const st of alive) { const e = ents[st[0]], a = km2[st[3]] || 0; covered += a; if (e.kind === "contested") { contested += a; for (const p of e.partners) names.add(p); } else if (e.kind === "nested") { nested += a; names.add(e.partners[0]); names.add(e.partners[1]); } else names.add(e.id); }
-    rows.push({ year: y, polities: [...names].map((id) => { const e = ents.find((x) => x.id === id); return e ? e.name : id; }).sort(), presences: presentNames, covered, contested, nested });
+    rows.push({ year: y, polities: [...names].map((id) => { const e = ents.find((x) => x.id === id); return e ? (e.unlinked ? "*" + e.name + "*" : e.name) : id; }).sort((a, b) => { const x = a.replace(/\*/g, ""), z = b.replace(/\*/g, ""); return x < z ? -1 : x > z ? 1 : 0; }), presences: presentNames, covered, contested, nested });
   }
   const fmtY = (y) => (y < 0 ? (-y) + " BCE" : y + " CE");
   const pct = (v) => (100 * v / landKm2).toFixed(1) + " %";
@@ -1693,9 +1706,9 @@ function writeCoverage(T, file) {
     "",
     "GENERATED by `.claude/atlas-build/build-history.js --install` (Phase 2b; the presence layer, Phase 2c) from `atlas/data/history.bin` — never edit by hand; rebuild instead.",
     "",
-    "The historical layer draws **the states Folio's cards teach** — the card-linked polity series of `.claude/polity-spec.json` that Cliopatria v0.2.0 carries, " + T.entities.filter((e) => e.kind === "polity").length + " of them — not every state of the period. **Peoples and cultures (Phase 2c)** — " + T.entities.filter((e) => isPresenceKind(e.kind)).length + " series: eight Cliopatria peoples, the Cyclades and Crete as their islands, the Yangshao and Longshan as outlines of dated sites — are a presence drawn over the states (no border, a soft edge), so they are named in the last column and are NOT counted in the land share. The table reads each century at its first year (1 CE for the first century CE) and measures the land the alive faces cover against the land outside Antarctica in the core partition (" + Math.round(landKm2 / 1e6 * 10) / 10 + " million km²; Antarctica's " + Math.round(antKm2 / 1e6 * 10) / 10 + " million km² left out). \"Contested\" is land two polities claim in that year; \"nested\" is a member drawn inside its overlord.",
+    "The historical layer draws **the states Folio's cards teach** — the card-linked polity series of `.claude/polity-spec.json` that Cliopatria v0.2.0 carries, " + T.entities.filter((e) => e.kind === "polity" && !e.unlinked).length + " of them — and, since 2026-12-05, **" + T.entities.filter((e) => e.unlinked).length + " states no card links** (`.claude/atlas-build/unlinked-series.json`, from the Atlas year audit of 100 CE: drawn and selectable on the Atlas page's Map and Full views, never on the Personal Atlas or in a card window; *in italics* in the table) — not every state of the period. **Peoples and cultures (Phase 2c)** — " + T.entities.filter((e) => isPresenceKind(e.kind)).length + " series: eight Cliopatria peoples, the Cyclades and Crete as their islands, the Yangshao and Longshan as outlines of dated sites — are a presence drawn over the states (no border, a soft edge), so they are named in the last column and are NOT counted in the land share. The table reads each century at its first year (1 CE for the first century CE) and measures the land the alive faces cover against the land outside Antarctica in the core partition (" + Math.round(landKm2 / 1e6 * 10) / 10 + " million km²; Antarctica's " + Math.round(antKm2 / 1e6 * 10) / 10 + " million km² left out). \"Contested\" is land two polities claim in that year; \"nested\" is a member drawn inside its overlord.",
     "",
-    "**Where the layer is thin.** " + (runs.length ? "Under 2 % of the land is mapped in " + runs.map(([a, b]) => (a === b ? fmtY(a) : fmtY(a) + " – " + fmtY(b))).join(", ") + ": the cards' states are few and small there, or Cliopatria has no row for them." : "No century falls under 2 % of the land.") + " The fullest century is " + fmtY(peak.year) + " (" + pct(peak.covered) + " of the land, " + peak.polities.length + " polities). Everywhere else the plain land is not \"no state\": it is a state no card teaches yet, or one Cliopatria does not draw.",
+    "**Where the layer is thin.** " + (runs.length ? "Under 2 % of the land is mapped in " + runs.map(([a, b]) => (a === b ? fmtY(a) : fmtY(a) + " – " + fmtY(b))).join(", ") + ": the cards' states are few and small there, or Cliopatria has no row for them." : "No century falls under 2 % of the land.") + " The fullest century is " + fmtY(peak.year) + " (" + pct(peak.covered) + " of the land, " + peak.polities.length + " polities). Everywhere else the plain land is not \"no state\": it is a state the layer does not carry yet, or one Cliopatria does not draw.",
     "",
     "| century begins | polities alive | land covered | contested | nested | who | peoples and cultures (a presence over the states) |",
     "|---|---|---|---|---|---|---|",
@@ -1703,13 +1716,13 @@ function writeCoverage(T, file) {
   for (const r of rows) lines.push(`| ${fmtY(r.year)} | ${r.polities.length} | ${pct(r.covered)} | ${pct(r.contested)} | ${pct(r.nested)} | ${r.polities.join(", ") || "—"} | ${r.presences.join(", ") || "—"} |`);
   lines.push("", "Deferred to later phases (not in this file): " + deferred.map((d) => "`" + d.key + "` (" + d.why + ")").join(", ") + ".", "");
   // the inventory (Phase 2b, deliverable 1): every series of polity-spec.json — its kind, its years in the file, its cards, built or deferred
-  lines.push("## The inventory: every series of `polity-spec.json`", "", "| series | kind | Cliopatria names | years in the file | steps | cards | state |", "|---|---|---|---|---|---|---|");
+  lines.push("## The inventory: every series of `polity-spec.json`, `war-series.json` and `unlinked-series.json`", "", "| series | kind | Cliopatria names | years in the file | steps | cards | state |", "|---|---|---|---|---|---|---|");
   const entByKey = new Map(T.entities.filter((e) => isSeriesKind(e.kind)).map((e) => [e.id.slice(4), e]));
   for (const [key, p] of Object.entries(spec.polities)) {
     const d = deferred.find((x) => x.key === key); const e = entByKey.get(key);
     const kind = p.cliopatria ? (p.cliopatria.length > 1 ? "assembled from " + p.cliopatria.length + " Cliopatria series" : "Cliopatria state") : p.coast ? "coastline" : p.sites ? "site hull" : "—";
     const steps = e ? T.steps.filter((st) => T.entities[st[0]] === e).length : 0;
-    lines.push(`| \`${key}\` | ${kind}${PEOPLES.includes(key) ? " (a people: drawn as a presence)" : CULTURES.includes(key) ? " (a culture: drawn as a presence)" : ""} | ${(p.cliopatria || []).join(", ") || "—"} | ${e && e.span ? fmtY(e.span[0]) + " – " + fmtY(e.span[1]) : "—"} | ${steps || "—"} | ${(cardsOf.get(key) || []).join(", ") || "—"} | ${d ? "deferred: " + d.why : "built"} |`);
+    lines.push(`| \`${key}\` | ${kind}${PEOPLES.includes(key) ? " (a people: drawn as a presence)" : CULTURES.includes(key) ? " (a culture: drawn as a presence)" : ""} | ${(p.cliopatria || []).join(", ") || "—"} | ${e && e.span ? fmtY(e.span[0]) + " – " + fmtY(e.span[1]) : "—"} | ${steps || "—"} | ${(cardsOf.get(key) || []).join(", ") || "—"} | ${d ? "deferred: " + d.why : p.unlinked ? "built (unlinked: no card links it)" : "built"} |`);
   }
   lines.push("");
   lines.push("## The 24 war sides that resolved to no entity (Phase 2c's inventory) and what Phase 2d did with each", "", "The places registry's migration (`docs/atlas-places-report.md`) listed 24 war sides — an authored extent or a named side of a war card — that named no entity of this file. Phase 2d resolved each as far as an open source allows and **built nothing from a source that is not clearly open**: a side is **built** (a polity series answers it: Cliopatria's rows, or an assembly of series — membership by date over entities, never a new shape), **derived** (an extent made from a pinned open source: `.claude/atlas-build/war-extents.json`, hashes held against `sources.json`), **authored** (kept as the war card's own hand-drawn extent — an entity of kind `extent`, drawn as a soft, borderless wash in the side's tint and said on its card to be Folio's own approximation — and **deferred**, with the reason) or **unresolved** (named by the card's keys and drawn by nothing, said on the place card). The same table is held by `.claude/test-war-sides.js`.", "", "| war side | cards | status | what draws it | reason / audit batch |", "|---|---|---|---|---|");

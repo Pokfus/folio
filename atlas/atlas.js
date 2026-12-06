@@ -422,7 +422,7 @@
             <div class="atlas2-sheet-head"><strong id="atlas2-about-title">About this map</strong><button type="button" class="atlas2-sheet-close atlas2-about-close" aria-label="Close">×</button></div>
             <p class="atlas2-about-p atlas2-about-use"><b>Folio’s Atlas.</b> Drag the globe, scroll or pinch to zoom, and tap any place for its card — a country’s story, a battle, a city, a people. The <b>year rail</b> along the bottom takes you back through the states the cards teach, as they stood. The switch at the top left — on a phone, under the menu button at the top right — chooses between the plain <b>Map</b>, <b>your atlas</b> (the places on the cards you have studied) and the <b>full atlas</b> (every place any card is about); a place card lists its cards. Search (the magnifier on a phone) finds places, rivers, battles and states of any age. The same globe draws the maps on the cards and plays Find it.</p>
             <p class="atlas2-about-p">The present-day earth from open data: coastlines from OpenStreetMap, borders and places from Natural Earth, lakes from HydroLAKES, relief from ETOPO 2022, names checked against Wikidata. <a class="atlas2-about-credits" href="#credits">Sources and credits</a> lists every source with its licence.</p>
-            <p class="atlas2-about-p atlas2-about-history">The years before today draw <b>the states Folio’s cards teach</b> — their borders from Cliopatria (Seshat), conflated onto today’s coast — not every state of the period: plain land in a past year is a state no card covers yet, or one the source does not draw.</p>
+            <p class="atlas2-about-p atlas2-about-history">The years before today draw <b>the states Folio’s cards teach</b> and some others of their time that no card covers yet — their borders from Cliopatria (Seshat), conflated onto today’s coast — not every state of the period: plain land in a past year is a state not drawn yet, or one the source does not draw.</p>
             <p class="atlas2-about-p atlas2-about-caution">Every border and coastline here is a reconstruction from those sources, drawn at the resolution each allows and as it stood on the day it was retrieved; a border is a guide to where a boundary runs, not a judgement on where it lies.</p>
             <dl class="atlas2-keys-help" aria-label="Keyboard">
               <div><dt>Drag, arrow keys</dt><dd>turn the globe (Shift: faster)</dd></div>
@@ -1632,6 +1632,8 @@
       for (const [, l] of time.stepsOf) l.sort((a, b) => a[0] - b[0]);
       time.isFront = H.entities.map((e) => e.kind === "front"); time.frontEnts = []; time.isFront.forEach((b, i) => { if (b) time.frontEnts.push(i); }); time.fronts = H.fronts || null; time.frontPlates = (H.fronts && H.fronts.plates) || []; time.isExt = H.entities.map((e) => e.kind === "extent"); time.isPres = H.entities.map((e) => e.kind === "people" || e.kind === "culture" || e.kind === "extent"); time.presEnts = []; time.isPres.forEach((b, i) => { if (b) time.presEnts.push(i); });
       time.linkedIds = new Set(H.entities.filter((e) => (e.kind === "people" || e.kind === "culture") && (e.cards || []).length).map((e) => e.id));
+      // the states no card links (2026-12-05; history.bin `unlinked`): drawn and selectable on Map and Full — study.js `tappableSet` — never on the Personal Atlas (`aliveShown`: no card, no flag)
+      time.unlinkedIds = H.entities.filter((e) => e.unlinked).map((e) => e.id); if (SU && AS && ST.ready) ST.tappable = AS.tappableSet(ST.idx, ST.mode, ST.flags, time.unlinkedIds);
       // synthetic rows so the labels, the stack and the card know these places
       H.entities.forEach((e, i) => {
         const steps = time.stepsOf.get(i) || [];
@@ -1751,7 +1753,9 @@
        reader's. The Map and the Full Atlas draw every state of the year, as before. The Atlas page only: a card window and Find it have no reader. */
     const personalOnly = () => !EMBED && !!SU && ST.ready && ST.mode === "personal";
     const entMine = (i) => { const e = time.ents[i]; if (!e) return false; if (ST.flags.get(e.id) === 2) return true; return Array.isArray(e.partners) && e.partners.some((id) => ST.flags.get(id) === 2); };
-    function aliveShown(y) { const all = aliveAt(y); return personalOnly() ? all.filter((a) => entMine(a.ent)) : all; }
+    /* AN UNLINKED STATE (2026-12-05; history.bin `unlinked`, .claude/atlas-build/unlinked-series.json) is the Atlas PAGE's, on the Map and in the Full Atlas only: a hub —
+       the card windows, Find it, the glossary's window — never draws or names one (the war slices do not carry them either), and Personal never does (no card, so no flag) */
+    function aliveShown(y) { const all = aliveAt(y); if (EMBED) return time.unlinkedIds && time.unlinkedIds.length ? all.filter((a) => !time.ents[a.ent].unlinked) : all; return personalOnly() ? all.filter((a) => entMine(a.ent)) : all; }
     /* THE PERSONAL ATLAS'S PRESENT DAY (2026-10-18; the owner: "modern countries are states like any other"). The present-day country and admin-1 faces follow the same rule as a past year's states: a face
        is drawn plain only if a studied card discovered it (flag 2 of the study layer; an admin-1 face also when its country is the reader's), every other country's ground is the darker EMPTY land, and a
        border or admin-1 line is drawn only where a face of the reader's lies on a side of it — a border shared with a country the reader has not met is the met country's edge. The renderer gets two byte
@@ -3079,7 +3083,7 @@
     function statesAt(y) {
       if (!time.hist || !time.hist.ready || !time.stepsOf) return [];
       const out = [];
-      for (const a of aliveAt(y)) { const e = time.ents[a.ent]; if (!e || e.kind !== "polity") continue; out.push({ face: a.face, id: e.id, n: nameIn(e.id, y, e.name) }); }
+      for (const a of aliveAt(y)) { const e = time.ents[a.ent]; if (!e || e.kind !== "polity" || e.unlinked) continue; out.push({ face: a.face, id: e.id, n: nameIn(e.id, y, e.name) }); }
       return out;
     }
     function faceAnchors(faces, cb, near) {   // `near`: [{ face, lon, lat }] — for a face, the point (its principal's capital) whose nearest piece the anchor is searched in
@@ -3478,7 +3482,7 @@
     }
     function applyStudy() {
       ST.flags = ST.ready ? AS.flags(ST.idx, ST.st, ST.mode, ST.hidden, info) : new Map();
-      ST.tappable = AS.tappableSet(ST.ready ? ST.idx : null, ST.mode, ST.flags);   // what a tap may open (the tap rules, 2026-10-17)
+      ST.tappable = AS.tappableSet(ST.ready ? ST.idx : null, ST.mode, ST.flags, time.unlinkedIds);   // what a tap may open (the tap rules, 2026-10-17; an unlinked state on Map and Full, 2026-12-05)
       PI.mode = ST.ready ? ST.mode : "map"; PI.flags = ST.flags; refreshPresence();   // 2c: the Personal and Full Atlas decide which peoples a reader sees
       ST.rev++; refreshPersonalPresent();
       ST.battles = ST.ready && AS.battleMarks ? AS.battleMarks(ST.idx, ST.st, ST.mode, ST.hidden, info) : [];   // the battles the page may mark in their own year (2026-12-05)

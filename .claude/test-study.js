@@ -287,6 +287,9 @@ console.log("\n11) the tap rules: what a tap may open (tappableSet)\n");
   const off = AS.flags(idx, st, "full", [info(reader[0]).collId], info), tOff = AS.tappableSet(idx, "full", off);
   check("a collection switched off takes its own places out of the Full set", tOff.size < tF.size && tOff.size === off.size);
   check("an id no card links is in no set (a desert, an ocean, a town with no card)", !tP.has("sea:1159115079") && !tF.has("sea:1159115079") && !tM.has("sea:1159115079") && !tM.has("nothing"));
+  // an UNLINKED state (2026-12-05; history.bin `unlinked`): the page hands its ids as the fourth argument
+  const U = ["pol:parthia"], uP = AS.tappableSet(idx, "personal", fP, U), uF = AS.tappableSet(idx, "full", fF, U), uM = AS.tappableSet(idx, "map", new Map(), U);
+  check("an unlinked state is tappable on the Map and in the Full Atlas, never in Personal; the other ids are as before; still null before the index", uM.has(U[0]) && uF.has(U[0]) && !uP.has(U[0]) && uM.size === tM.size + 1 && uF.size === tF.size + 1 && uP.size === tP.size && AS.tappableSet(null, "map", new Map(), U) === null);
 }
 
 console.log("\n12) city stacks: membership by the registry's parent or the nearest settlement within 3 km, groups within 28 px, never across cities\n");

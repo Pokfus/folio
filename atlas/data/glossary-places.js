@@ -5,7 +5,7 @@
    centre, the registry kind ("coord" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"787cb3a9ab64ec82","counts":{"terms":1732,"points":1496,"countries":236,"windows":2616,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"97557756a8c87e30","counts":{"terms":1732,"points":1496,"countries":236,"windows":2616,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1939,7 +1939,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"787cb3a9ab64ec82","counts":
 "Badami_cave_temples":[75.68,15.92,"coord",0,0,0],
 "Badayev_warehouses":[30.309,59.938,"coord",0,0,0],
 "Badlands":[-102.5,43.75,"region",0,0,0],
-"Baekje":[127.228,36.584,"polity","pol:baekje",347,16.99],
+"Baekje":[127.228,36.584,"polity","pol:baekje",378,16.99],
 "Baffin_Island":[-70,68,"coord",0,0,0],
 "Baghdad":[44.392,33.341,"capital",0,0,0],
 "Bahr_Yussef":[30.811,27.559,"river",0,0,0],
@@ -2893,7 +2893,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"787cb3a9ab64ec82","counts":
 "Kursk":[36.19,51.74,"town",0,0,0],
 "Kursk_Oblast":[36.292,51.736,"admin1","adm1:rus:ru-krs",0,24.96],
 "Kurukshetra":[76.85,29.971,"city",0,0,0],
-"Kushan_Empire":[71.948,33.543,"polity","pol:kushan",127,2.97],
+"Kushan_Empire":[71.948,33.557,"polity","pol:kushan",127,2.97],
 "Kuwait":[47.31,29.41,"country","adm0:kwt",0,40],
 "Kuwait_City":[47.976,29.372,"capital",0,0,0],
 "Kyiv":[30.515,50.435,"capital",0,0,0],
