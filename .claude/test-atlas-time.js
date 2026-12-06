@@ -118,6 +118,9 @@ const near = (a, b, tol) => a && b && Math.abs(a[0] - b[0]) <= tol && Math.abs(a
       // of the face's bounding cap is what the stack uses, so take the entity's row anchor
       // the face's own interior anchor (the build's sample point, inside the piece), else the entity row's anchor
       const row = ((H.faceAnchor || (H.extra && H.extra.faceAnchor) || [])[gap.before[3]]) || await C(page, (id) => { const r = document.querySelector(".atlas2").__atlas2.gazetteer().byId.get(id); return r ? r.at : null; }, e.id);
+      /* biomes (2026-12-05, on by default; docs/atlas.md §2 "Biomes"): the sum below is the fill over the palette's ONE land colour, so the tint is off while these pixels are read
+         and back on after the check (test-atlas-neutral.js §4 proves the fill over the tint) */
+      await C(page, () => document.querySelector(".atlas2").__atlas2.setLayers({ biomes: false }));
       await at(page, row[0], row[1], 3, gap.before[2]);
       const stackBefore = await stackAtPlace(page, row[0], row[1]);
       const pxBefore = await C(page, () => { const c = document.querySelector(".atlas2").__atlas2; return c.pixelAt(c.view.cx, c.view.cy); });
@@ -139,6 +142,7 @@ const near = (a, b, tol) => a && b && Math.abs(a[0] - b[0]) <= tol && Math.abs(a
       const beforeWant = await slotPx(e.id);
       await C(page, (yy) => document.querySelector(".atlas2").__atlas2.setYear(yy), gap.y); await settle(page);
       check(`${e.name}: its fill in ${gap.before[2]} is its own slot colour over the land, and in ${gap.y} the spot is ${otherState ? "another polity's, in that polity's colour" : "empty, the darker land"}`, !!beforeWant && near(pxBefore, beforeWant, 6) && (otherState ? !!gapWant && near(pxGap, gapWant, 6) : !near(pxGap, land, 6) && pxGap[1] < land[1] * 0.7), `before ${pxBefore} (want ${beforeWant}), gap ${pxGap} (want ${gapWant || "darker land"}), land ${land}`);
+      await C(page, () => document.querySelector(".atlas2").__atlas2.setLayers({ biomes: true }));
     }
   }
 
