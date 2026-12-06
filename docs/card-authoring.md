@@ -142,8 +142,14 @@ exists).
 - **British spelling** (colour, civilisation, centre, defence, practise as a verb).
 - **BCE / CE, never BC / AD**; the numeral leads ("301 CE").
 - **A century named is a numeral ordinal**: "11th century", "2nd millennium BCE" (a COUNT of centuries is in words, below).
-- **Non-round numbers above 20 are numerals** ("27 chapters"); round ones below 100 may be words ("thirty
-  kings"). Write "32,000", never "32 thousand".
+- **Every number from 11 upwards is a numeral** (2026-12-06, on request — it replaces "round ones below 100 may be
+  words"): "aged 18", "about 20", "at 40", "13 letters", "27 chapters", never "eighteen", "twenty" or "forty". One to
+  ten may be words. A count of centuries stays in words (below), and quotations and proper names keep theirs (the
+  Twelve Tables, the Thirty Tyrants). Write "32,000", never "32 thousand". `add-card.js` refuses a new one and CI's
+  `house-numbers.js --check` fails on any card that gains one.
+- **A card's book quotation (`quote.cite`) never names its translator, translation or edition** (2026-12-06, on
+  request, after it was asked before): "Histories 1.32", never "Histories 1.32, trans. A. D. Godley" — the Library's
+  book says whose text it is. Enforced the same way.
 - **Troop numbers and army sizes are always numerals** (2026-11-13, on request): "10,000 men", "300 hoplites",
   "1 million soldiers", never "ten thousand men".
 - **Every number of a hundred or more is a numeral** (2026-11-28, on request): "600", "5,000", "100 ships",

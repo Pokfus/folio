@@ -7,9 +7,9 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-05T19:57:27.298Z",
+ "generated": "2026-12-06T01:09:40.892Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
- "filesRead": 688,
+ "filesRead": 689,
  "sources": [
   {
    "id": "cbs-wijken-buurten-2024",
@@ -79,7 +79,7 @@ window.ATLAS_CREDITS = {
      "files": [
       {
        "path": "atlas/data/borders/",
-       "count": 13
+       "count": 14
       },
       {
        "path": "atlas/data/card-faces.js",
@@ -269,7 +269,7 @@ window.ATLAS_CREDITS = {
       },
       {
        "path": "atlas/data/borders/",
-       "count": 13
+       "count": 14
       },
       {
        "path": "atlas/data/card-faces.js",
@@ -628,7 +628,7 @@ window.ATLAS_CREDITS = {
       },
       {
        "path": "atlas/data/borders/",
-       "count": 13
+       "count": 14
       },
       {
        "path": "atlas/data/gazetteer.js",

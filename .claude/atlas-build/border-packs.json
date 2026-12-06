@@ -17,6 +17,11 @@
         "byeonhan": { "label": "Byeonhan", "cliopatria": ["Byeonhan"], "years": [370], "cards": ["ko-136"], "why": "ko-136: the Byeonhan confederacy, the later Gaya lands, beside Baekje in 370" }
       }
     },
+    "egypt-early-dynastic": {
+      "states": {
+        "egypt_early_dynastic": { "label": "Early Dynastic Period of Egypt", "cliopatria": ["Early Dynastic Period of Egypt"], "years": [-2650], "cards": ["eg-092"], "why": "eg-092 (3rd Dynasty): the state the dynasty ruled, on the owner's request 2026-12-06" }
+      }
+    },
     "france-fifth": {
       "states": {
         "france_fifth": { "label": "French Fifth Republic", "cliopatria": ["French Fifth Republic"], "years": [1959], "cards": ["ww2-197"], "why": "ww2-197: France and its territories at the height of de Gaulle's presidency" }

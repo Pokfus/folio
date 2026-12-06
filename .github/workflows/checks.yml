@@ -344,6 +344,10 @@ jobs:
       - name: check-style
         if: ${{ !cancelled() }}
         run: node .claude/check-style.js
+      # check-style.js reports and exits 0; these two rules FAIL: numerals from 11 up, no translator in a quotation's cite (2026-12-06), against a ledger that only goes down
+      - name: "house-numbers --check (number words from 11 up, translators in quotation cites)"
+        if: ${{ !cancelled() }}
+        run: node .claude/house-numbers.js --check
       # What share?'s pool (pie.js, 2026-10-31): every question carries at least two different sources, cited by markers, in British spelling.
       - name: check-pie
         if: ${{ !cancelled() }}

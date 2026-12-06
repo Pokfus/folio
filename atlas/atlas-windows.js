@@ -268,7 +268,7 @@
        strength set there (AtlasEmbed.reliefSetting: the Atlas's saved layers, re-read on change), and never under light mode or on a cellular connection — the idle warm-up's own
        two rules (app.js lightMode / onCellular), since the L0 sheet alone is 9 MB. Find it never asks for it. */
     const onCellular = (() => { try { return !!(typeof navigator !== "undefined" && navigator.connection && navigator.connection.type === "cellular"); } catch (e) { return false; } })();
-    /* THE BIOMES (2026-12-05): every card and glossary window draws the biome tint unless the reader turned the windows' own switch off (AtlasEmbed.biomeSetting); not under light mode, never on the still renderer (atlas-embed.js), never for Find it */
+    /* THE BIOMES (2026-12-05; off by default since 2026-12-06): a card or glossary window draws the biome tint only when the reader turned the windows' own switch on (AtlasEmbed.biomeSetting); not under light mode, never on the still renderer (atlas-embed.js), never for Find it */
     const biomeNow = () => !lightReader && !!(window.AtlasEmbed && window.AtlasEmbed.biomeSetting && window.AtlasEmbed.biomeSetting());
     const reliefNow = () => { const r = !lightReader && !onCellular && window.AtlasEmbed && window.AtlasEmbed.reliefSetting ? window.AtlasEmbed.reliefSetting() : null; return r && r.on ? { relief: true, strength: r.strength } : { relief: false }; };
     const subdiv = sibCard ? (CMAP_SUBDIV[(root0 || {}).id] || null) : null;
