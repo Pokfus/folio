@@ -54,7 +54,7 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
   unless a reader needs them at boot. The offline generators in `.claude/` may use ANY Node library:
   their output is data files and the library never ships — install it outside the repo and reach it
   through `NODE_PATH`, exactly as Playwright is. 📖 `docs/reference.md` "Vendored libraries" has the reasoning.
-- **Deploy copy** (2026-12-05): Pages publishes `dist/`, made by `.cloudflare/build.sh` — the repo root WITHOUT dot-entries, `docs/` and root `.md` files (an exclude list; a deploy-time copy, not a build step — the site still runs from `index.html`). Never put a file the site loads in an excluded place. 📖 `docs/deploy.md`.
+- **Deploy copy** (2026-12-05): Pages publishes `dist/`, made by `.cloudflare/build.sh` — the repo root WITHOUT dot-entries, `docs/` and root `.md` files (an exclude list; a deploy-time copy, not a build step — the site still runs from `index.html`). Never put a file the site loads in an excluded place. 📖 `docs/deploy.md` — READ BEFORE CHANGING WHAT IS DEPLOYED OR MOVING A FILE THE SITE LOADS.
 - **Touch only what the task needs.** Small, surgical diffs. Don't reformat or rename unrelated code.
 - **No modern scholar named in a history or geography background** (2026-12-04, repeated 2026-12-05 after
   Egypt and India cards still named them): never "Parker dated…", "Macdonell called…"; state the view, let
