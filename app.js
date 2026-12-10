@@ -13970,6 +13970,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   "John Reed": "#023C25",
   "Alexander Herzen": "#66321C",
   "Sigismund von Herberstein": "#2C4F7E",
+  /* Dec 2026, adding the Tale of Igor's Campaign, Avvakum's Life and Kliuchevsky's History of Russia: the Xunzi's sweep
+     (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on both tightest light papers, #CBC9BF and #DAD8CF), maximising the
+     CIE76 distance from the inks above, each taken with the one before it counted. THE EURIPIDES TEST: each is held 19
+     or more from the Russian books read beside it (the Primary Chronicle, the Chronicle of Novgorod, Tolstoy, Custine,
+     Kropotkin, Gogol, Reed, Herzen, Herberstein) and from the other two. Re-swept on merging with Reed, Herzen and
+     Herberstein: Avvakum's first pick, a slate blue, stood 2.6 from Herberstein's. Igor's dark wine (keyed by id, the
+     poem being anonymous) stands 10.6 from its nearest, 24.0 from the nearest Russian book, and reads 8.79:1;
+     Kliuchevsky's forest green 10.5 from its nearest, 21.2 from the nearest Russian book (Reed), 4.95:1; Avvakum's red
+     10.4 from its nearest, Descartes, 24.2 from Herzen, 25.2 from Igor, and reads 6.87:1. */
+  "igor-tale": "#57002A",
+  "Avvakum Petrov": "#78061A",
+  "Vasily Kliuchevsky": "#215A24",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. A scripture
@@ -20449,6 +20461,93 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 1, label: "Volume I", note: "Ems, Berlin, the Baltic and St Petersburg" },
         { n: 2, label: "Volume II", note: "Peterhoff, Petersburg and the road to Moscow" },
         { n: 3, label: "Volume III", note: "Moscow, the Volga, Nijni-Novgorod and the return" },
+      ],
+    },
+    {
+      id: "igor-tale",
+      title: "The Tale of Igor's Campaign",
+      subtitle: "The Tale of the Armament of Igor, A.D. 1185: A Russian Historical Epic",
+      /* ANONYMOUS. Keyed for colour by id — see bookColor. */
+      author: "Unknown",
+      /* the campaign of 1185; the poem speaks of Yaroslav of Galicia (died 1187) as living */
+      written: "c. 1185–1187",
+      year: 1185,
+      added: "2026-12-10",
+      tradition: "Medieval Europe",
+      form: "Epic and poetry",
+      translator: "Leonard A. Magnus",
+      edition: "The Tale of the Armament of Igor, A.D. 1185: A Russian Historical Epic, edited and translated by Leonard A. Magnus, with revised Russian text, translation, notes, introduction and glossary, Oxford University Press, London, 1915",
+      rights:
+        "Public domain. The poem is anonymous and of the 12th century. Leonard A. Magnus's translation was published in " +
+        "London in 1915, and Magnus died in 1924, so it is in the public domain in the United States and in countries " +
+        "where copyright lasts for the author's life plus 70 years or less.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/taleofarmamentof00magnuoft",
+      /* NO TRANSCRIPTION EXISTS: three OCRs of the 1915 printing voted word by word (`ocrvote`). Magnus's three parts.
+         NO `origLang`: no scan reads the facing Russian reliably. */
+      chapterWord: "Part",
+      count: 3,
+      total: 3,
+    },
+    {
+      id: "avvakum-life",
+      title: "The Life of the Archpriest Avvakum",
+      subtitle: "By Himself",
+      author: "Avvakum Petrov",
+      /* Mirsky's preface: the Life "is dated, from internal evidence, 1672 or 1673" */
+      written: "c. 1672–1673",
+      year: 1672,
+      added: "2026-12-10",
+      tradition: "Renaissance and early modern",
+      form: "Travel and memoir",
+      translator: "Jane Harrison and Hope Mirrlees",
+      edition: "The Life of the Archpriest Avvakum by Himself, translated from the seventeenth-century Russian by Jane Harrison and Hope Mirrlees, with a preface by Prince D. S. Mirsky, Leonard and Virginia Woolf at the Hogarth Press, London, 1924",
+      /* A LIMIT TO STATE: published 1924 (public domain in the United States); Mirrlees died in 1978. */
+      rights:
+        "Public domain in the United States, with one limit. Avvakum wrote his Life in the 1670s. Jane Harrison and Hope " +
+        "Mirrlees's translation, with D. S. Mirsky's preface, was published by the Hogarth Press in London in 1924, and is " +
+        "in the public domain in the United States as a work published before 1931. Jane Harrison died in 1928 and Mirsky " +
+        "in 1939, but Hope Mirrlees lived until 1978, so the translation remains in copyright until the end of 2048 in " +
+        "countries that protect a work for seventy years after its author's death. The dedication, Mirsky's chronological " +
+        "table and the translators' footnotes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/bwb_C0-ARS-081",
+      /* NO TRANSCRIPTION EXISTS: the one open scan of the 1924 printing, read off its OCR (`ocrvote` with a single
+         witness). Mirsky's preface, then the Life in five parts that are Folio's, at the turns of the story. */
+      chapterWord: "Part",
+      count: 6,
+      total: 6,
+    },
+    {
+      id: "kliuchevsky-history-of-russia",
+      title: "A History of Russia",
+      subtitle: "Volumes I–III",
+      author: "Vasily Kliuchevsky",
+      /* the first three parts of his Course of Russian History, printed in Moscow in 1904, 1906 and 1908 */
+      written: "1904–1908",
+      year: 1904,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "History",
+      translator: "C. J. Hogarth",
+      edition: "A History of Russia, by V. O. Kluchevsky, late professor of Russian history in the University of Moscow, translated by C. J. Hogarth, volumes I–III, J. M. Dent & Sons, London, and E. P. Dutton & Co., New York, 1911–1913",
+      rights:
+        "Public domain. Vasily Kliuchevsky died in 1911. C. J. Hogarth's translation of the first three volumes of his " +
+        "Course of Russian History was published in London in 1911, 1912 and 1913, and Hogarth died in 1945, so it is in " +
+        "the public domain in the United States and in countries where copyright lasts for the author's life plus 70 years " +
+        "or less. The footnotes and the index are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/AHistoryOfRussiaVolI",
+      /* NO TRANSCRIPTION EXISTS: two or three OCRs of each volume voted word by word (`ocrvote`, `ocr.volumes`). Volume IV
+         has no scan on the Internet Archive and volume V (1931) is not yet public domain in the United States. The tab
+         carries the first topic of each chapter's printed argument, shortened. NO `origLang`. */
+      chapterWord: "Chapter",
+      count: 53,
+      total: 53,
+      parts: [
+        { n: 1, label: "Volume I", note: "From the Ancient Chronicle to Novgorod the Great" },
+        { n: 2, label: "Volume II", note: "Muscovy in the 15th and 16th centuries" },
+        { n: 3, label: "Volume III", note: "From the Period of Troubles to Golitzin" },
       ],
     },
     {

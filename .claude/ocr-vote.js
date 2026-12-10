@@ -66,7 +66,19 @@ function bboxPages(html) {
 }
 const med = (a) => { const s = a.slice().sort((x, y) => x - y); return s.length ? s[s.length >> 1] : 0; };
 /* rows: group all words of a page into visual rows by vertical overlap */
-function rowsOf(page) {
+function rowsOf(page, opt) {
+  /* `opt.ocrLines` (Dec 2026, Avvakum): the OCR's own LINE groups are the rows. That scan's pages are curved and
+     skewed, and grouping its words by height put a line's last words into the row below ("in no ordinary My way.
+     lady's hens"); the OCR, which read each line along its own baseline, had them in order. */
+  if (opt && opt.ocrLines) {
+    const rows = page.lines.map((lw) => lw.filter((w) => w.y1 > w.y0)).filter((lw) => lw.length).map((ws) => {
+      ws = ws.slice().sort((a, b) => a.x0 - b.x0);
+      return { ws, c: med(ws.map((x) => (x.y0 + x.y1) / 2)), h: med(ws.map((x) => x.y1 - x.y0)), x0: ws[0].x0, x1: ws[ws.length - 1].x1,
+        y0: Math.min(...ws.map((w) => w.y0)), y1: Math.max(...ws.map((w) => w.y1)) };
+    });
+    rows.sort((a, b) => a.c - b.c);
+    return rows;
+  }
   const ws = [].concat(...page.lines).filter((w) => w.y1 > w.y0);
   const big = ws.filter((w) => /[A-Za-z]{3}/.test(w.t));
   const H = med(big.map((w) => w.y1 - w.y0)) || 40;
@@ -95,7 +107,7 @@ function rowsOf(page) {
 /* ---------- body ---------- */
 /* classify one page's rows: returns {head, body:[{t, x0, x1, ind, words}], notes:[...], margin:[...], L, R, H} */
 function pageBody(p, opt = {}) {
-  let rows = rowsOf(p);
+  let rows = rowsOf(p, opt);
   const longRows = rows.filter((r) => r.ws.length >= 5);
   if (!longRows.length) return { body: [], notes: [], margin: [], drop: rows.map((r) => r.ws.map((w) => w.t).join(" ")) };
   const hs0 = longRows.map((r) => r.h).sort((a, b) => a - b); let H = opt.H || hs0[Math.floor(hs0.length * (opt.Hq || 0.75))];
@@ -150,9 +162,22 @@ function pageBody(p, opt = {}) {
   let head = null;
   const capsy = (t) => { const l = t.replace(/[^A-Za-z]/g, ""); return l.length >= 4 && l.replace(/[^A-Z]/g, "").length / l.length > 0.6; };
   while (out.length > 1 && out[0].c < p.h * 0.2 && !/[A-Za-z0-9]{2}/.test(out[0].t)) drop.push(out.shift().t);
+  /* `runHead` (Dec 2026, Avvakum): the printing's running heads, by their words. On that scan a speck row read as
+     letters ("eater eee oe") often stands above the head, so the head was no longer the top row and went into the
+     text; a row in the top fifth matching the pattern is the head, and every row above it goes with it. The same
+     option drops the foot's rows that hold no word (the page number with its gathering mark, "81 F", a pencil
+     stroke read as "' ti"), so a footnote above them is still the last thing on the page. `runHeadNot` lists the
+     leaves where a matching row is a chapter's own head (the Preface's opening page). */
+  if (opt.runHead && !(opt.runHeadNot || []).includes(p.leaf)) {
+    const k = out.findIndex((r, i) => i < 4 && r.c < p.h * 0.2 && opt.runHead.test(r.t.trim()));
+    if (k >= 0) head = out.splice(0, k + 1).map((r) => r.t).join(" | ");
+    while (out.length > 1 && out[out.length - 1].c > p.h * 0.8 && !/[A-Za-z]{3}/.test(out[out.length - 1].t)) drop.push(out.pop().t);
+  }
   /* `inlineNotes`: a note set straight under the running head, with the text's wider gap after it, is not a second
      head (the Liezi's V: "That is, the inhabited world …"); under that option only a row in capitals may follow one. */
-  while (out.length > 1 && out[0].c < p.h * (opt.headTop || 0.12) && !(opt.headExempt && opt.headExempt.test(out[0].t)) &&
+  /* `runHeadOnly` (Magnus's Igor): the pattern is the only test of a running head, because a section head in capitals
+     stands at the top of many pages under it and the generic test below took it for a second running head. */
+  while (!opt.runHeadOnly && out.length > 1 && out[0].c < p.h * (opt.headTop || 0.12) && !(opt.headExempt && opt.headExempt.test(out[0].t)) &&
     !(opt.inlineNotes && head && !capsy(out[0].t)) &&
     ((out[1].c - out[0].c) > S * 1.3 || capsy(out[0].t) || /W\S{1,3}KS\s+O/i.test(out[0].t) || out[0].h < H * 0.5)) { head = (head ? head + " | " : "") + out.shift().t; }
   // page number alone at the bottom
@@ -216,9 +241,13 @@ function isMarkTok(t, opt) {
   if (opt.digitMarks && /^\d{1,2}$/.test(t)) return true;
   return false;
 }
+/* `parity` (Dec 2026, Magnus's Igor): a facing-page edition whose English stands on every other leaf; only the
+   leaves of that parity (0 even, 1 odd) are read, the Russian between them never. `skip` lists leaves left out
+   (a plate, a page of genealogies inside the range). Both per witness, since each scan numbers its own leaves. */
+const offLeaf = (leaf, opt) => (opt.parity !== undefined && leaf % 2 !== opt.parity) || (opt.skip || []).includes(leaf);
 function calibrate(pages, opt) {
   const Ws = [], Hs = [], Ss = [];
-  for (const p of pages) { if (p.leaf < opt.from || p.leaf > opt.to) continue; const b = pageBody(p, Object.assign({}, opt, { W: 0 })); if (b.body && b.body.length > 15) { Ws.push(b.W); Hs.push(b.H); Ss.push(b.S); } }
+  for (const p of pages) { if (p.leaf < opt.from || p.leaf > opt.to || offLeaf(p.leaf, opt)) continue; const b = pageBody(p, Object.assign({}, opt, { W: 0 })); if (b.body && b.body.length > 15) { Ws.push(b.W); Hs.push(b.H); Ss.push(b.S); } }
   Ws.sort((a, b) => a - b); Hs.sort((a, b) => a - b); Ss.sort((a, b) => a - b);
   return { wr: Ws[Ws.length >> 1], Hglob: Hs[Hs.length >> 1], Sglob: Ss[Ss.length >> 1] };
 }
@@ -264,7 +293,7 @@ function bookStream(pages, opt) {
   let cur = null;
   const flush = () => { if (cur && cur.words.length) blocks.push(cur); cur = null; };
   for (const p of pages) {
-    if (p.leaf < opt.from || p.leaf > opt.to) continue;
+    if (p.leaf < opt.from || p.leaf > opt.to || offLeaf(p.leaf, opt)) continue;
     const b = pageBody(p, opt);
     stats.pages++;
     if (b.head) stats.heads++;
@@ -294,6 +323,15 @@ function bookStream(pages, opt) {
         if (isMarkTok(w.t, opt) || (raised && /^[\d*’'^®]{1,3}$/.test(w.t) && !/^[’']$/.test(w.t))) { stats.marks++; continue; }
         const t = cleanTok(w.t, opt); if (t !== w.t) stats.marks++;
         if (t) words.push(t);
+      }
+      /* `pencil` (Dec 2026, Avvakum): a copy a reader marked in the margins, whose strokes the OCR reads as |, _, /, \,
+         { or } at the start or end of a row. Left there, a stroke after a line-end hyphen took the hyphen join and the
+         half-word before it was lost ("pre- | decessors" read as "decessors"). Strokes at either edge are dropped. */
+      if (opt.pencil) {
+        while (words.length && /^[|_\\/{}~]+$/.test(words[0])) { words.shift(); stats.marks++; }
+        while (words.length && /^[|_\\/{}~]+$/.test(words[words.length - 1])) { words.pop(); stats.marks++; }
+        if (words.length) words[0] = words[0].replace(/^[|_\\/{}~]+(?=[A-Za-z“‘"'(\[])/, "");
+        if (words.length) words[words.length - 1] = words[words.length - 1].replace(/(?<=[A-Za-z.,;:!?”’"'-])[|\\/{}~]+$/, "");
       }
       // detached punctuation joins its word, as the other witnesses print it
       for (let k = 0; k < words.length; k++) {
@@ -328,6 +366,13 @@ function bookStream(pages, opt) {
          Zhuangzi had some forty mid-sentence rows set as verse. */
       const verse = !isHead && !afterHyphen && ((r.ind >= opt.verseInd && r.short > 1.0) || (!opt.verseShort && r.ind >= opt.verseInd + 1.2));
       const paraStart = !verse && !afterHyphen && r.ind >= 0.7 && r.ind < opt.verseInd + 1.2;
+      /* `argHang` (Dec 2026, Kliuchevsky): the argument is set in the body's type with a HANGING indent — its first row
+         at the margin, the rest indented — so nothing in its letters marks it. The row after the CHAPTER head opens it,
+         an indented row continues it, and the first row back at the margin is the body. */
+      const lastB = !cur && blocks.length ? blocks[blocks.length - 1] : null;
+      const hangArg = opt.argHang && !isHead && lastB && lastB.k === "h" && !afterHyphen && letters.length >= 3 &&
+        (lastB.arg ? r.ind > 1.2 : !!(opt.headExempt && opt.headExempt.test(lastB.words.join(" "))));
+      if (hangArg) { flush(); blocks.push({ k: "h", words, leaf: p.leaf, arg: true }); return; }
       if (isHead) { flush(); blocks.push({ k: "h", words, leaf: p.leaf }); return; }
       /* `inlineNotes`: a row in the small type is a note's; an indented one opens the next note. ocrVoteBook lifts each
          note into the chapter's notes, its marker after the text it follows. */
@@ -742,11 +787,14 @@ async function ocrVoteBook(BOOK, ctx) {
   const others = ws.slice(1).map((w) => ({ t: w.toks, m: align(A.toks, w.toks) }));
   others.forEach((x, k) => log("  witness " + (k + 2) + " aligned on " + x.m.filter((j) => j >= 0).length + " of " + A.toks.length + " words"));
   const extra = new Set();
-  let r = vote(A.toks, others, dict, extra);
+  /* ONE WITNESS (Dec 2026, Harrison and Mirrlees's Avvakum, of which one scan of the printing is open): nothing to
+     vote, so the primary's tokens stand as read, after the single-confusion repair and before `internalFix`. */
+  const alone = () => ({ out: A.toks.slice(), del: new Set(), ins: new Map(), pre: new Map(), ties: [], log: { sub: 0, ins: 0, del: 0, blocks: 0, ties: 0 } });
+  let r = others.length ? vote(A.toks, others, dict, extra) : alone();
   const lw = (x) => x.replace(/­/g, "").toLowerCase().replace(/[^a-z']/g, "");
   const words = new Set(); r.ties.forEach((t) => t.cands.forEach((c) => c.forEach((x) => words.add(lw(x)))));
   extra.bigram = shelfBigrams([...words]);
-  r = vote(A.toks, others, dict, extra);
+  if (others.length) r = vote(A.toks, others, dict, extra);
   if (o.tokenFix) log("  " + tokFixed + " token(s) read through the entry's tokenFix");
   log("  " + prefixed + " token(s) repaired by a single confusion; " + r.log.sub + " punctuation reading(s) and " + r.log.blocks +
     " disagreement(s) settled for another witness, " + (r.log.ties || 0) + " of them by the shelf's word pairs");
