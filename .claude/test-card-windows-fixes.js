@@ -145,8 +145,25 @@ const touchEnd = (cdp) => cdp.send("Input.dispatchTouchEvent", { type: "touchEnd
       await windowUp(page, ".map-card");
       const ids = await page.evaluate(() => Object.keys(window.ATLAS_WARS.wars));
       const bad = [], rows = [], noGround = [], offPrincipal = []; let onPrincipal = 0, alivePrincipals = 0;
+      /* A WAR CARD WHOSE WINDOW IS NOT A WAR WINDOW (docs/map-cards.md `members.overWar`, 2026-11-20, the owner on gr-521: "Remove the atlas map … rebuild it in
+         our usual style, showing the states of Athens and Sparta in 431"): the card keeps its `war` block, so it is still a row of wars.js, but its window is the
+         members window — no `.map-war`, no war side's name to stand anywhere. This loop waited 60 s for a war window that is never mounted and reported "gr-521:
+         the window did not settle". The set is read from the cards (never listed here); for each the rule asserted is the new one: the members window of the
+         card's own year, on the engine, settled, and NOT a war window. */
+      const overWar = new Map(require("./card-io.js").loadCards().cards.filter((c) => c.war && c.members && c.members.overWar).map((c) => [c.id, c.members]));
+      const members = [];
       for (const id of ids) {
         await page.evaluate((cid) => { location.hash = "#card/" + cid; }, id);
+        if (overWar.has(id)) {
+          const M = overWar.get(id);
+          try {
+            await page.waitForFunction((cid) => { const h = document.querySelector(".map-card"); return h && h.getAttribute("data-map-card") === cid && h.getAttribute("data-map-engine") === "v2" && h._folioMap && h._folioMap.ready() && h._folioMap.settled(); }, id, { timeout: 60000 });
+          } catch (e) { bad.push(id + ": the members window did not settle"); continue; }
+          const w = await page.evaluate(() => { const h = document.querySelector(".map-card"); return { war: h.classList.contains("map-war"), members: h.classList.contains("map-members"), hist: h.classList.contains("map-members-hist"), year: h.getAttribute("data-map-year"), labels: h._folioMap.labels().length, tl: !!document.querySelector(".war-tl") }; });
+          members.push(id);
+          if (w.war || !w.members || (M.year != null && (!w.hist || Number(w.year) !== Number(M.year))) || w.labels !== 0 || w.tl) bad.push(id + ": a `members.overWar` card's window must be the members window of " + M.year + ", not a war window (" + JSON.stringify(w) + ")");
+          continue;
+        }
         try {
           await page.waitForFunction((cid) => { const h = document.querySelector(".map-card.map-war"); return h && h.getAttribute("data-map-card") === cid && h.getAttribute("data-map-engine") === "v2" && h._folioMap && h._folioMap.ready() && h._folioMap.settled(); }, id, { timeout: 60000 });
         } catch (e) { bad.push(id + ": the window did not settle"); continue; }
@@ -192,7 +209,7 @@ const touchEnd = (cdp) => cdp.send("Input.dispatchTouchEvent", { type: "touchEnd
       const rome = at209 && at209.labels.find((l) => l.k === "v"), carth = at209 && at209.labels.find((l) => l.k === "l"), ital = (rows.find((r) => r.id === "ww2-042") || { labels: [] }).labels.find((l) => l.k === "v");
       check(label + ": rm-209 \"Rome\" stands on the Italian peninsula, \"Carthage\" on the coast of Africa east of Algiers", inBox(rome, [7, 18.6, 38.9, 47.1]) && inBox(carth, [6.3, 12, 30, 37.5]), (rome && rome.lonlat ? rome.lonlat.map((v) => v.toFixed(1)) : "no Rome") + " / " + (carth && carth.lonlat ? carth.lonlat.map((v) => v.toFixed(1)) : "no Carthage"));
       check(label + ": ww2-042 \"Italy\" stands in Italy, not on Italian Africa", inBox(ital, [6.6, 18.6, 36.6, 47.1]), ital && ital.lonlat ? ital.lonlat.map((v) => v.toFixed(1)).join(",") : "no label");
-      check(label + ": " + rows.length + " war windows: every side's name is on ground of its own side, whole inside the frame, off the controls, apart from the other", rows.length >= 45 && bad.length === 0, rows.length + " windows" + (noGround.length ? "; no face in the display year, so no ground: " + noGround.join(", ") : "") + (bad.length ? "; " + bad.length + " faults: " + bad.slice(0, 12).join(" | ") : ""));
+      check(label + ": " + rows.length + " war windows (and " + members.length + " war card" + (members.length === 1 ? "" : "s") + " whose window is the members window: " + members.join(", ") + "): every side's name is on ground of its own side, whole inside the frame, off the controls, apart from the other", rows.length >= 45 && rows.length + members.length === ids.length && members.length === overWar.size && bad.length === 0, rows.length + " windows" + (noGround.length ? "; no face in the display year, so no ground: " + noGround.join(", ") : "") + (bad.length ? "; " + bad.length + " faults: " + bad.slice(0, 12).join(" | ") : ""));
       await ctx.close();
     }
   }

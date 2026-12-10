@@ -1,4 +1,4 @@
-# Atlas v2 border audit — is every polity's seat inside its faces? (2026-10-16; the Roman Kingdom corrected 2026-10-18, §7)
+# Atlas v2 border audit — is every polity's seat inside its faces? (2026-10-16; the Roman Kingdom corrected 2026-10-18, §7; two Roman borders from AWMC and the island rule, 2026-12-06, §8–§9)
 
 Owner feedback: *the earliest borders of the Roman Kingdom do not include Rome.* This page answers it (§1), audits every
 card-linked polity the same way (§2), says what the build itself got wrong and what was fixed in the pipeline (§3), lists the
@@ -76,11 +76,11 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 
 <!-- generated:begin (audit-seats.js --write-doc; do not edit by hand) -->
 
-**259 seats** (117 capital statements, 142 card-place years) over the card-linked polities; **118 (polity, seat, step) rows fail**, which is **49 entries over 38 polities** once steps are merged into year intervals.
+**264 seats** (117 capital statements, 147 card-place years) over the card-linked polities; **121 (polity, seat, step) rows fail**, which is **50 entries over 39 polities** once steps are merged into year intervals.
 
 | cause | entries | rows |
 |---|---|---|
-| source | 48 | 114 |
+| source | 49 | 117 |
 | clip | 0 | 0 |
 | snap | 0 | 0 |
 | other | 1 | 4 |
@@ -89,19 +89,19 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 |---|---|---|---|---|---|---|
 | abbasid | Baghdad (capital, wh-469) | 947 CE–969 CE | 186.1 | 186.1 | source | the raw row leaves it 186.1 km outside |
 | aztec | Tenochtitlan (capital, wh-605) | 1429 CE–1439 CE | 6.4 | 6.4 | source | the raw row leaves it 6.4 km outside |
-| baekje | Wiryeseong (capital, jp-054) | 476 CE–660 CE | 63.4 | 63.5 | source | the raw row leaves it 63.5 km outside |
+| baekje | Wiryeseong (capital, jp-054) | 476 CE–660 CE | 63.4 | 63.5 | source | the raw row leaves it 63.5 km outside; the point lies in goguryeo_kingdom |
 | byzantium | Constantinople (capital, wh-436) | 674 CE–681 CE, 1206 CE–1226 CE | 2.6–435.7 | 6.2 | source | the raw row leaves it 6.2 km outside; **the build adds 7.1 km** |
 | chola | Puhar (capital, wh-547) | 850 CE–897 CE, 1241 CE–1259 CE | 15.2–291.7 | 2.8 | source | the raw row leaves it 79.7 km outside; **the build adds 12.4 km** |
 | fatimid | Cairo (capital, wh-478) | 1169 CE–1171 CE | 856.5 | 857.6 | source | the raw row leaves it 857.6 km outside |
 | georgia | Kutaisi (capital, wh-454) | 1085 CE–1098 CE | 27.2 | 27.1 | source | the raw row leaves it 27.1 km outside; the point lies in seljuk |
 | georgia | Tbilisi (capital, wh-454) | 1122 CE–1125 CE, 1236 CE–1240 CE, 1395 CE–1414 CE | 4.0–58.4 | 4.0 | source | the raw row leaves it 4.0 km outside; the point lies in seljuk, mongol |
-| golden_horde | Golden Horde (card, wh-598) | 1332 CE, 1334 CE, 1341 CE | 5.1 | 5.1 | source | the raw row leaves it 5.1 km outside; the point lies in genoa |
+| golden_horde | Golden Horde (card, wh-598) | 1341 CE, 1359 CE | 5.1 | 5.1 | source | the raw row leaves it 5.1 km outside; the point lies in genoa |
 | han | Chang'an (capital, cnh-213) | 6 CE–9 CE | 763.8 | 763.8 | source | the raw row leaves it 763.8 km outside; the point lies in xin |
 | han | Xuchang (capital, cnh-213) | 197 CE–220 CE | 58.4–260.1 | 58.5 | source | the raw row leaves it 58.5 km outside |
 | inca | Cusco (capital, wh-612) | 1440 CE–1449 CE, 1540 CE–1571 CE | 7.2–121.8 | 7.2 | source | the raw row leaves it 7.2 km outside; the point lies in spanish_empire |
 | indo_greeks | Alexandria on the Caucasus (capital, gr-784) | 111 BCE–79 BCE, 51 BCE–13 CE | 166.0–443.4 | 166.0 | source | the raw row leaves it 166.0 km outside |
 | jin_state | Jin (card, cnh-153) | 679 BCE | 40.0 | 40.1 | source | the raw row leaves it 40.1 km outside |
-| kanem_bornu | Kanem-Bornu (card, wh-573) | 1242 CE, 1252 CE | 312.5 | 312.5 | source | the raw row leaves it 312.5 km outside |
+| kanem_bornu | Kanem-Bornu (card, wh-573) | 1086 CE, 1097 CE | 312.5 | 312.5 | source | the raw row leaves it 312.5 km outside |
 | makuria | Old Dongola (capital, wh-585) | 347 CE–1278 CE, 1294 CE–1414 CE | 38.0 | 38.0 | source | the raw row leaves it 38.0 km outside |
 | malacca | Malacca (capital, wh-565) | 1459 CE–1511 CE | 108.0 | 102.2 | source | the raw row leaves it 102.2 km outside; **the build adds 5.8 km** |
 | mamluk_egypt | Cairo (capital, wh-485) | 1241 CE–1249 CE | 345.9 | 348.7 | source | the raw row leaves it 348.7 km outside |
@@ -109,10 +109,10 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | mughal | Agra (capital, wh-699) | 1540 CE | 440.8 | 440.8 | source | the raw row leaves it 440.8 km outside |
 | mughal | Old Delhi (capital, wh-699) | 1741 CE–1743 CE | 30.0 | 29.9 | source | the raw row leaves it 29.9 km outside |
 | northern_wei | Pingcheng (capital, cnh-330) | 402 CE–533 CE | 48.7 | 48.7 | source | the raw row leaves it 48.7 km outside |
-| ottoman | Constantinople (capital, wh-687) | 1919 CE–1922 CE | 27.6–40.8 | 27.4 | source | the raw row leaves it 27.4 km outside |
+| ottoman | Constantinople (capital, wh-687) | 1919 CE–1922 CE | 27.6–40.8 | 27.4 | source | the raw row leaves it 27.4 km outside; the point lies in uk_1920 |
 | ottoman | Didymoteicho (capital, wh-687) | 1361 CE–1363 CE | 67.6–107.4 | 67.6 | source | the raw row leaves it 111.5 km outside; the point lies in byzantium |
 | ottoman | Edirne (capital, wh-687) | 1365 CE–1374 CE | 98.8 | 98.8 | source | the raw row leaves it 98.8 km outside; the point lies in byzantium |
-| pagan | Bagan (capital, wh-558) | 850 CE–859 CE | 6.1 | 6.1 | source | the raw row leaves it 6.1 km outside |
+| pagan | Bagan (capital, wh-558) | 850 CE–859 CE | 6.1 | 6.1 | source | the raw row leaves it 6.1 km outside; the point lies in pyu_city_states |
 | portuguese_empire | Lisbon (capital, wh-675) | 1582 CE–1639 CE | 5529.0–7410.8 | 5526.5 | source | the raw row leaves it 7403.8 km outside; the point lies in spanish_empire; **the build adds 2.5 km** |
 | ptolemaic | Alexandria (capital, gr-767) | 171 BCE–166 BCE | 6.3 | 14.0 | source | the raw row leaves it 14.0 km outside; the point lies in seleucid |
 | qin | Xianyang (capital, cnh-191) | 751 BCE–352 BCE | 11.8–51.5 | 11.4 | other | the Xianyang row of the Qin-dynasty card (cnh-191) has no start or end qualifier and is read across the whole series (750 BCE on), while the dated Wikidata statement for the Qin state (cnh-155) reads 350–221 BCE: before 350 BCE the registry itself does not say Xianyang was Qin's seat |
@@ -122,14 +122,15 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | rome | Milan (capital, wh-358) | 402 CE | 18.1 | 17.9 | source | the raw row leaves it 17.9 km outside |
 | rome | Rome (capital, rm-091) | 481 BCE–339 BCE, 407 CE–413 CE, 455 CE–457 CE | 2.8–23.6 | 2.8 | source | the raw row leaves it 2.8 km outside |
 | rus | Kyiv (capital, ru-036) | 1236 CE–1240 CE | 711.8 | 711.1 | source | the raw row leaves it 711.1 km outside |
-| sasanian | Sasanian Empire (card, rm-553) | 224 CE | 347.8 | 347.7 | source | the raw row leaves it 347.7 km outside |
+| safavid | Safavid Empire (card, wh-695) | 1736 CE | 758.4 | 758.4 | source | the raw row leaves it 758.4 km outside |
+| sasanian | Sasanian Empire (card, rm-553) | 224 CE, 226 CE | 347.8 | 347.7 | source | the raw row leaves it 347.7 km outside; the point lies in parthia |
 | seleucid | Antioch (capital, gr-769) | 240 BCE–220 BCE | 25.2 | 25.2 | source | the raw row leaves it 25.2 km outside; the point lies in ptolemaic |
-| song_state | Song (card, cnh-157) | 639 BCE–638 BCE | 4.0 | 4.0 | source | the raw row leaves it 4.0 km outside; the point lies in chu |
+| song_state | Song (card, cnh-157) | 642 BCE, 638 BCE, 547 BCE, 287 BCE | 4.0 | 4.0 | source | the raw row leaves it 4.0 km outside; the point lies in chu |
 | songhai | Gao (capital, wh-572) | 1595 CE–1608 CE | 387.8–388.7 | 387.8 | source | the raw row leaves it 388.7 km outside |
 | spanish_empire | Madrid (capital, wh-674) | 1809 CE–1811 CE | 78.6–83.2 | 78.6 | source | the raw row leaves it 83.2 km outside |
 | sui | Chang'an (capital, wh-521) | 623 CE–627 CE | 176.6–392.2 | 176.6 | source | the raw row leaves it 176.6 km outside; the point lies in tang |
 | sumer | Sumer (card, wh-172) | 2005 BCE | 109.9 | 110.0 | source | the raw row leaves it 110.0 km outside |
-| vladimir_suzdal | Vladimir-Suzdal (card, ru-079) | 1108 CE, 1157 CE, 1238 CE | 10.3 | 10.3 | source | the raw row leaves it 10.3 km outside; the point lies in rus |
+| vladimir_suzdal | Vladimir-Suzdal (card, ru-079) | 1200 CE | 10.3 | 10.3 | source | the raw row leaves it 10.3 km outside; the point lies in rus |
 | western_jin | Eastern Jin (card, cnh-313) | 317 CE–318 CE | 130.6 | 131.0 | source | the raw row leaves it 131.0 km outside; the point lies in han_zhao |
 | western_jin | Jin dynasty (card, cnh-293) | 316 CE–317 CE | 125.5 | 125.9 | source | the raw row leaves it 125.9 km outside; the point lies in han_zhao |
 | yan | Yan (card, ko-056) | 301 BCE | 46.4 | 46.4 | source | the raw row leaves it 46.4 km outside |
@@ -333,3 +334,113 @@ any of the 48 other *source* entries of §2, which wait for the owner as §4 say
 > **What I did meanwhile.** Folio (folio.study), which draws Cliopatria's borders, opens the east edge around Rome by a 5.8 × 6.0 km notch
 > (+4 % of area) and treats that overlap as the Kingdom's, labelled as Folio's adaptation of your CC BY 4.0 data on its credits page. I will
 > drop the adaptation when a corrected row ships.
+
+## 8. The corrections of 2026-12-06: two areas added to Rome from a second open source
+
+**The decision.** The year audit of 100 CE (`docs/atlas-year-audits/100.md`) left four Roman borders unverified or wrong, and the owner
+answered: fetch the second source, and "override Cliopatria's own border faults to fix them for our website". Only where an open source
+gives the line: nothing here is drawn by hand.
+
+**The source.** The Ancient World Mapping Center's geodata (`AWMC/geodata` at commit 7ecf8bc; ODbL 1.0 — `LICENSE.txt` and the README's
+"License" section were read at that commit and are quoted in `sources.json` under `licenceRead`). Two files are pinned,
+`awmc-roman-extent-117` and `awmc-roman-extent-200`: the EXTENT of the Empire in 117 and in 200 CE, 112 unnamed polygons each. **They
+hold no province**: the catalogue's "Roman provinces 117/200 CE" was wrong, the 200 CE "provinces" file is unnamed linework, and there
+is no province file for 117. So AWMC can say "this land was Roman in 117 and in 200"; it cannot say where Arabia or Commagene ended.
+
+**The mechanism: an `add` fix.** `geometry-fixes.json` could only replace one row's ring (§7). An `add` fix appends a ring to every
+Cliopatria row of a series whose years lie inside the fix's `years`. Three rules keep it honest:
+
+- *The ring is derived.* `derive-awmc-fixes.js` intersects the two AWMC extents with one another and with the fix's `derive.box` and
+  keeps the largest piece, so every vertex is AWMC's or a point where an AWMC edge meets the box, and the land is land BOTH files call
+  Roman. The box's straight sides are chosen to fall inside Cliopatria's own Roman polygon, so the only new border is AWMC's.
+- *A stale fix stops the build.* The fix carries `pins` (the sha256 of each AWMC file; the build compares them with `sources.json`) and
+  `rows` (the sha256 of each Cliopatria row's geometry it was derived against). `derive-awmc-fixes.js --check` recomputes the ring.
+- *The row is not redrawn.* The ring is appended as one more part, not unioned: the Empire's own parts overlap one another (by
+  19,600 km² in the row of 91–105) and a boolean union would redraw the whole row by the even-odd rule. The build holds a point by the
+  non-zero rule and counts a ring against only when its first vertex lies inside another ring of the row, so the ring is rotated to
+  start at its vertex farthest outside the source's parts; the arcs it shares with them have the Empire on both sides and are dropped.
+  Unlike a ring fix, the row keeps the D2 snap everywhere.
+
+The years are 91–206: the Cliopatria rows that hold the years 100 to 200 (ten rows, 91/105 to 197/206). The two AWMC files bracket
+117–200; the row of 91/105 is included because it holds the audit's year and nothing is recorded as moving either frontier between 100
+and 117. Rows before 91 and after 206 are as the source draws them — the correction pops in and out at those years, which is the cost
+of claiming no more than the evidence.
+
+| fix | what is added | ring | grows the row by | check | over |
+|---|---|---|---|---|---|
+| `rome-rhine-mouth` (A1d) | the coast from Katwijk north to about 52.55° N and the land south of AWMC's line from there to the Waal | 50 vertices, 5,914 km² | 3,362 km² (3,191 in 114–126) | Utrecht 24.8 km inside | — |
+| `rome-dodekaschoinos` (A1b) | the Nile valley south of Syene to Hiera Sykaminos (about 23.0° N), AWMC's generalised wedge | 12 vertices, 18,086 km² | 12,085 km² | Talmis 55.6 km inside | `kush` |
+
+**Built, measured** (the faces of the committed `history.bin`, point in face at the finest level):
+
+| place | 89 CE | 100 CE | 120 CE | 210 CE |
+|---|---|---|---|---|
+| Katwijk (4.40, 52.20), Leiden, Velsen | nobody | **Rome** | **Rome** | nobody |
+| Utrecht, Nijmegen | Rome | Rome | Rome | Rome |
+| Talmis (32.82, 23.56), Pselchis, Hiera Sykaminos | Kush | **Rome** | **Rome** | Kush |
+| Primis (32.0, 22.65) | Kush | Kush | Kush | Kush |
+
+Rome prevails over Kush on one piece of about 12,070 km² in each of the ten epochs (`out/history-report.json`; the `prevails` counts
+there are the build's total, the Roman Kingdom's seven included). `check-history.js` passes unchanged and `seats-known.json` did not move.
+
+**Where it is said.** `history.bin`'s header names both fixes under Cliopatria's `adaptations` and lists the two AWMC files as its
+sources 12 and 13; the war and Second World War slices copy the header; the `#credits` page prints them. `build-credits.js` merged
+adaptations by series and date, which would have dropped the second fix of one day: it now compares the text too.
+
+**What AWMC did not settle, and was left.**
+
+- **Bostra and northern Nabataea (A1a).** There is no polygon of the province of Arabia. The 200 CE linework has unnamed lines round
+  it, but that is the province of about 200, which also holds Gerasa and Philadelphia — cities Cliopatria's own rows make Roman from
+  6 CE and 27 BCE — so "the province is what the Nabataeans held before 106" would hand two cities of the Decapolis to the kingdom.
+  Cliopatria gives Bostra to Rome from 63 BCE; its own earlier Nabataean rows (to 64 BCE) hold Bostra but also Gerasa, Philadelphia and
+  at one point Damascus. No open line separates the kingdom from the Decapolis: left, with the upstream issue.
+- **Commagene and Samosata (A1c).** The 117 extent holds all of Osroene (Trajan's conquest), so it gives no line for 72–113. The
+  200 CE linework has a line along the Euphrates, generalised to 20–30 km chords, that passes 0.33 km from Samosata's point: it cannot
+  put the city on the Roman side with any margin, so no `check` on Samosata could pass honestly. Left, with the upstream issue. (The
+  Osroene rows' lobe west of that line could be given to Rome from it; that would be a correction no named place verifies.)
+- **The Bosporan Kingdom over all Crimea (A1e).** AWMC's extents do not hold Chersonesus or Panticapaeum and there is no Bosporan
+  polygon. Left.
+- **Yongchang (A1f).** No open polygon. Left, with the upstream issue.
+- **Kush's capital (A5).** Wikidata's Q241790 has two P36 statements, Q743282 and Q5780, neither dated, and the capitals table
+  (`frozen/state-capitals.json`) is keyed by state cards, of which Kush has none. Left.
+
+## 9. Islands with no owner (2026-12-06)
+
+**The fault (finding A4a, systemic S3).** Cliopatria's polygons are generalised, so an island off a state's coast is often in nobody's
+polygon and was drawn a shade lighter than the mainland beside it.
+
+**The rule** (`ISLAND_NEAR_M`, `ISLAND_MIN_KM2`, `ISLAND_MAX_KM2` in `build-history.js`; the owner's decision 4). In an epoch of
+states, after the labelling and the sliver rule, a land piece that is a WHOLE closed coast ring of the core, claimed by no row of the
+epoch, of 30 to 5,000 km², goes to the ONE state that owns every claimed coast within 30 km of it (coast vertex to coast vertex). It
+is never assigned:
+
+- when the coasts within reach belong to two different states, or to a contested or nested piece — a strait two states share;
+- when ANY Cliopatria row alive in the epoch holds the island's interior, a polity Folio does not draw included: the island is
+  somebody's, and nobody Folio shows;
+- through another assigned island: the rule runs once, so no chain walks out to sea;
+- to or from a people, a culture, an extent or a front (they are conflated alone), nor in a border pack.
+
+**Only states count**: unclaimed mainland coast within 30 km does not stop an assignment. **The cap** is 5,000 km²: of the islands the
+audit found unowned off a state's coast the largest were 636 km² (Dahlak), 514 (Djerba) and 478 (Samos); 5,000 is under Crete (8,300),
+Corsica (8,700), Cyprus (9,250), Hainan (33,000) and Taiwan (36,000), each of which a source row must claim. **The floor** is 30 km²,
+the audit's own threshold, chosen before the build to keep the file in budget; smaller islands stay as they were (not measured without
+the floor).
+
+**Measured.** Over the 496 epochs: 211,963 candidate island-epochs, 56,120 assigned (5.92 million km²-epochs, about 113 islands an
+epoch), 1,415 refused as shared and 1,749 because a Cliopatria row Folio does not draw holds them. At 100 CE, 120 islands (13,690 km²):
+Rome 45, Han 31, Parthia 13, Mahan 13, the Goths 4, Aksum 3, Anurādhapura 3, Funan 3 and five others one each. Coast rings of 30 km² and
+over whose interior point no face holds, 100 CE (boxes of this session, lon/lat):
+
+| box | before | after | still unowned |
+|---|---|---|---|
+| Rome's seas (−10..42 E, 30..47 N) | 66 of 99 (7,563 km²) | 24 of 99 (2,401 km²) | Krk 406, Karpathos 300, Korčula 299, and 21 Aegean and Adriatic islands over 30 km from a claimed coast or between two |
+| Han's coast (105..125 E, 17..41 N) | 45 of 57 | 14 of 57 | Taiwan (over the cap), the Yaeyama and Batanes islands, Penghu |
+| the Red Sea (32..44 E, 12..30 N) | 15 of 15 (1,895 km²) | 9 of 15 (958 km²) | the Farasan islands 387 and 153, and seven others |
+
+`history.bin` went from 10,550,216 to 10,742,504 bytes (10.74 MB of the 12 MB stop rule) with the two `add` fixes and the Xiongnu's
+clip in the same build; the four `file://` twins total 10.9 MB of 12. `check-history.js` passes with no invariant changed.
+
+**What it is not.** It is an inference from distance, not a source, and it can be wrong where an island's holder is a state Cliopatria
+does not draw at all, or draws without the island, while another state's coast is within 30 km. The second refusal above removes the
+cases the source knows about; the rest are drawn in the class every face has, approximate. An island that formed later (Chongming, 7th
+century on) is assigned like any other: the coast is today's (finding D2).

@@ -72,7 +72,7 @@ function collect() {
       else for (const k of ["name", "url", "licence", "licenceUrl", "attribution"]) if (v[k] !== (s[k] == null ? null : s[k])) throw new Error(`${h.rel}: source ${s.id} carries a different ${k} from another file of the same version`);
       // Folio's ADAPTATIONS of a source's data (build-history.js, geometry-fixes.json: a dated geometry correction to one row, allowed by CC BY with attribution): the
       // union over the files, one line per (series, date), so the page names every adaptation the shipped data carries and nothing it does not
-      for (const a of s.adaptations || []) if (!v.adaptations.some((x) => x.series === a.series && x.date === a.date)) v.adaptations.push({ series: a.series, date: a.date, what: a.what, doc: a.doc });
+      for (const a of s.adaptations || []) if (!v.adaptations.some((x) => x.series === a.series && x.date === a.date && x.what === a.what)) v.adaptations.push({ series: a.series, date: a.date, what: a.what, doc: a.doc });
       // group by directory: the tiles are one line per level, the water tiles one, the relief planes one
       const dir = path.posix.dirname(h.rel), single = /^atlas\/data\/[^/]+$/.test(h.rel) || h.rel.endsWith("relief.json") || !h.rel.startsWith("atlas/data/");
       const g = single ? h.rel : dir + "/";

@@ -4674,6 +4674,554 @@
    "end": [],
    "state": false,
    "people": true
+  },
+  "Q5257": {
+   "label": "Satavahana dynasty",
+   "desc": "Indian dynasty (2nd century BCE–Early 3rd century CE)",
+   "enwiki": "Satavahana dynasty",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-0229-01-01"
+   ],
+   "end": [
+    "0220-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q5724": {
+   "label": "Anuradhapura",
+   "desc": "city in North Central Province, Sri Lanka",
+   "enwiki": "Anuradhapura",
+   "classes": [
+    "archaeological site",
+    "city",
+    "sacred place"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q19083": {
+   "label": "Kingdom of Iberia",
+   "desc": "ancient Georgian kingdom of Kartli",
+   "enwiki": "Kingdom of Iberia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-0298-01-01"
+   ],
+   "end": [
+    "0580-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q28370": {
+   "label": "Goguryeo",
+   "desc": "one of the Three Kingdoms of Korea (37 BC–668 AD), along with Baekje and Silla",
+   "enwiki": "Goguryeo",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-0036-01-01"
+   ],
+   "end": [
+    "0668-10-25"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q28567": {
+   "label": "Maya civilization",
+   "desc": "Mesoamerican former civilization",
+   "enwiki": "Maya civilization",
+   "classes": [
+    "ancient civilization",
+    "civilization",
+    "group",
+    "pre-Columbian era"
+   ],
+   "start": [
+    "-2000-01-01"
+   ],
+   "end": [
+    "1521-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q29237": {
+   "label": "Corduene",
+   "desc": "historical province of Greater Armenia",
+   "enwiki": "Gordyene",
+   "classes": [
+    "gavar"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q136884": {
+   "label": "Lazica",
+   "desc": "ancient kingdom in western Georgia",
+   "enwiki": "Lazica",
+   "classes": [
+    "historical country",
+    "historical region"
+   ],
+   "start": [
+    "-0100-01-01"
+   ],
+   "end": [
+    "0700-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q149747": {
+   "label": "Adiabene",
+   "desc": "kingdom in northern Mesopotamia (c.164 BC - c. 379 AD)",
+   "enwiki": "Adiabene",
+   "classes": [
+    "historical country",
+    "vassal state"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q172613": {
+   "label": "Teotihuacan",
+   "desc": "ancient Mesoamerican city",
+   "enwiki": "Teotihuacan",
+   "classes": [
+    "archaeological site",
+    "historic site"
+   ],
+   "start": [
+    "-0179-01-01"
+   ],
+   "end": [
+    "0750-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q177076": {
+   "label": "Caucasian Albania",
+   "desc": "historical state in the Caucasus region",
+   "enwiki": "Caucasian Albania",
+   "classes": [
+    "historical country",
+    "satrapy"
+   ],
+   "start": [
+    "-0001-01-01"
+   ],
+   "end": [
+    "0461-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q208404": {
+   "label": "Kingdom of Armenia",
+   "desc": "ancient state of Armenia",
+   "enwiki": "Kingdom of Armenia (antiquity)",
+   "classes": [
+    "Hellenistic kingdom"
+   ],
+   "start": [
+    "-0552-01-01"
+   ],
+   "end": [
+    "0428-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q220594": {
+   "label": "Nabataeans",
+   "desc": "Arab people who inhabited northern Arabia and the Southern Levant",
+   "enwiki": "Nabataeans",
+   "classes": [
+    "historical ethnic group"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q237234": {
+   "label": "Osroene",
+   "desc": "historical Arab kingdom in Upper Mesopotamia; semi-autonomous or independent from 132 BCE to 244 CE; Roman province from 244–608 CE",
+   "enwiki": "Osroene",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-0131-01-01"
+   ],
+   "end": [
+    "0214-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q240123": {
+   "label": "Indo-Scythians",
+   "desc": "former country",
+   "enwiki": "Indo-Scythian Kingdom",
+   "classes": [
+    "ethnic group",
+    "historical country"
+   ],
+   "start": [
+    "-0199-01-01"
+   ],
+   "end": [
+    "0400-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q289577": {
+   "label": "Himyarite kingdom",
+   "desc": "ancient kingdom in southern Arabia",
+   "enwiki": "Himyar",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-0109-01-01"
+   ],
+   "end": [
+    "0525-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q369778": {
+   "label": "Kingdom of Hadhramaut",
+   "desc": "ancient kingdom in southern Arabia",
+   "enwiki": "Kingdom of Hadhramaut",
+   "classes": [
+    "historical country"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q421372": {
+   "label": "Mahan",
+   "desc": "Wikimedia disambiguation page",
+   "enwiki": "Mahan",
+   "classes": [
+    "Wikimedia disambiguation page"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q701273": {
+   "label": "Jinhan confederacy",
+   "desc": "confederation of protostates in southeastern Korean peninsula",
+   "enwiki": "Jinhan confederacy",
+   "classes": [
+    "historical country"
+   ],
+   "start": [],
+   "end": [
+    "0356-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q704278": {
+   "label": "Mahan confederacy",
+   "desc": "former country on Korean peninsula",
+   "enwiki": "Mahan confederacy",
+   "classes": [
+    "confederation",
+    "historical country"
+   ],
+   "start": [
+    "0100-01-01"
+   ],
+   "end": [
+    "0300-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q713393": {
+   "label": "Okjeo",
+   "desc": "former tribal state on the Korean peninsula",
+   "enwiki": "Okjeo",
+   "classes": [
+    "tribe"
+   ],
+   "start": [
+    "-0300-01-01"
+   ],
+   "end": [
+    "0300-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q713397": {
+   "label": "Dongye",
+   "desc": "ancient state in Korea",
+   "enwiki": "Eastern Ye",
+   "classes": [
+    "chiefdom",
+    "historical country"
+   ],
+   "start": [
+    "-0300-01-01"
+   ],
+   "end": [
+    "0500-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q844750": {
+   "label": "Zapotec",
+   "desc": "Mesoamerican civilization that flourished in the Valley of Oaxaca in Mesoamerica",
+   "enwiki": "Zapotec civilization",
+   "classes": [
+    "Mesoamerican civilization",
+    "civilization"
+   ],
+   "start": [
+    "-6700-01-01"
+   ],
+   "end": [
+    "1201-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q854062": {
+   "label": "Wusun",
+   "desc": "ancient semi-nomadic steppe people (2nd century BC – 5th century AD)",
+   "enwiki": "Wusun",
+   "classes": [
+    "historical ethnic group"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q861054": {
+   "label": "Xianbei",
+   "desc": "ancient people in Manchuria and Mongolia (circa 3rd century BC–3rd century AD)",
+   "enwiki": "Xianbei",
+   "classes": [
+    "historical ethnic group"
+   ],
+   "start": [
+    "-0207-01-01"
+   ],
+   "end": [
+    "0670-01-01"
+   ],
+   "state": false,
+   "people": true
+  },
+  "Q867782": {
+   "label": "Funan",
+   "desc": "ancient kingdom located in southern Southeast Asian centered on the Mekong Delta",
+   "enwiki": "Funan",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0068-01-01"
+   ],
+   "end": [
+    "0550-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q877155": {
+   "label": "Chera dynasty",
+   "desc": "one of the three major kingdoms of ancient south India. Ruled over parts of present-day states of Kerala and Tamil Nadu in south India",
+   "enwiki": "Chera dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "0800-01-01"
+   ],
+   "end": [
+    "1102-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1378584": {
+   "label": "Byeonhan confederacy",
+   "desc": "former country on the Korean Penninsula",
+   "enwiki": "Byeonhan confederacy",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-0200-01-01"
+   ],
+   "end": [
+    "0400-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1517159": {
+   "label": "Hadhramaut",
+   "desc": "Geographic region in the Arabian Peninsula",
+   "enwiki": "Hadhramaut",
+   "classes": [
+    "historical region",
+    "region"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q1627675": {
+   "label": "Pyu city-states",
+   "desc": "group of city-states in present-day Myanmar",
+   "enwiki": "Pyu city-states",
+   "classes": [
+    "civilization",
+    "historical country",
+    "people"
+   ],
+   "start": [
+    "-0200-01-01"
+   ],
+   "end": [
+    "1050-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1986139": {
+   "label": "Parthian Empire",
+   "desc": "second ancient Iranian Empire (247 BC–224 AD)",
+   "enwiki": "Parthian Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-0246-01-01"
+   ],
+   "end": [
+    "0224-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2086608": {
+   "label": "Western Satraps",
+   "desc": "Indo-Scythian rulers of western and central India (35-405 CE)",
+   "enwiki": "Western Satraps",
+   "classes": [
+    "dynasty",
+    "historical country",
+    "satrapy"
+   ],
+   "start": [
+    "0035-01-01"
+   ],
+   "end": [
+    "0405-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2626105": {
+   "label": "Kingdom of Sophene",
+   "desc": "ancient Armenian Kingdom",
+   "enwiki": "Kingdom of Sophene",
+   "classes": [
+    "Hellenistic kingdom"
+   ],
+   "start": [
+    "-0201-01-01"
+   ],
+   "end": [
+    "-0093-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3532146": {
+   "label": "Early Cholas",
+   "desc": "One of three ancient Tamil kingdoms",
+   "enwiki": "Early Cholas",
+   "classes": [
+    "historical country"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q3532152": {
+   "label": "Early Pandyan kingdom",
+   "desc": "one of three ancient Tamil kingdoms",
+   "enwiki": "Early Pandyan kingdom",
+   "classes": [],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q11029653": {
+   "label": "Nabataean kingdom",
+   "desc": "ancient Arab Kingdom (3rd century BC - 106 AD)",
+   "enwiki": "Nabataean Kingdom",
+   "classes": [
+    "historical country",
+    "realm"
+   ],
+   "start": [
+    "-0400-01-01"
+   ],
+   "end": [
+    "0106-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q105946539": {
+   "label": "Dongye",
+   "desc": "Wikimedia disambiguation page",
+   "enwiki": "Dongye",
+   "classes": [
+    "Wikimedia disambiguation page"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
   }
  }
 }
