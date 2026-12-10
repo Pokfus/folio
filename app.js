@@ -14048,6 +14048,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   "igor-tale": "#57002A",
   "Avvakum Petrov": "#78061A",
   "Vasily Kliuchevsky": "#215A24",
+  /* Watson, Binet and Simon, and Wundt (Dec 2026), re-swept on merging with the Japanese books, whose inks the first
+     picks had matched: the Xunzi's sweep, each placed before the next, each held 19 or more from the psychologists
+     (Darwin, James, Freud, Pavlov, Thorndike, Köhler, Ebbinghaus, Jung and one another). Watson's wine stands 10.2
+     from its nearest, Virgil, and reads 7.48:1; Binet and Simon's plum 10.0 from Einhard, 5.38:1; Wundt's green 10.1
+     from Aesop, 4.80:1. */
+  "John B. Watson": "#5A212D",
+  "Alfred Binet and Théodore Simon": "#812754",
+  "Wilhelm Wundt": "#305A33",
   /* Dec 2026, adding Jung's Psychology of the Unconscious: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1
      on both tightest light papers, #CBC9BF and #DAD8CF), maximising the CIE76 distance from the 151 inks above. THE
      EURIPIDES TEST: held 19 or more from the books read beside it (Freud, James, Pavlov, Ebbinghaus, Thorndike, Darwin):
@@ -22199,6 +22207,93 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 1, label: "Volume I", note: "The name of Russia and its rulers, the inauguration of the grand dukes, the Church, marriage, war, law and money" },
         { n: 2, label: "Volume II", note: "The lands of Muscovy, the Tartars, Lithuania, the Frozen Ocean, ambassadors, and Herberstein's own journeys" },
       ],
+    },
+    {
+      id: "watson-behaviorism",
+      title: "Behaviorism",
+      author: "John B. Watson",
+      written: "1924–25",
+      year: 1924,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      edition: "W. W. Norton & Company, New York, 1925 (copyright The People's Institute Publishing Company, 1924, 1925)",
+      /* A LIMITED licence: public domain in the US (1924–25) and wherever copyright runs life + 60 or less, since
+         Watson died in 1958 — not yet where it runs seventy. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where it was published in 1924 and 1925. John B. Watson died in 1958, " +
+        "so it is also out of copyright in countries where copyright lasts for the author's life plus sixty years " +
+        "or less, but not yet where it lasts seventy. The text was read off three scans of the 1925 printing in the " +
+        "Internet Archive.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/behaviorism00wats",
+      chapterWord: "Lecture",
+      count: 12,
+      total: 12,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page (book-gloss-sweep, Dec 2026). NAMESAKES: Jack
+         London, Edgar Rice Burroughs, the "George Marshall" of an invented example, the economist "John Smith" of a
+         sceptic's joke; the Nutrition Laboratory of the Carnegie Institution; "Genetic Psychologists" (genetic
+         psychology, not genetics); the Congo Free State (not the river); the verb "dominate"; the Greek language Watson
+         "took" at college; the Internet Archive in the front matter. */
+      glossOff: ["London", "Rice", "George_C._Marshall", "John_Smith_(explorer)", "Nutrition", "Genetics", "Congo_River",
+        "Dominate", "Greece", "Internet"],
+    },
+    {
+      id: "binet-simon-intelligence",
+      title: "The Development of Intelligence in Children",
+      author: "Alfred Binet and Théodore Simon",
+      written: "1905–11",
+      year: 1905,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      translator: "Elizabeth S. Kite",
+      edition: "Publications of the Training School at Vineland, New Jersey, Department of Research, no. 11; Williams & Wilkins Company, Baltimore, 1916",
+      /* A LIMITED licence: public domain in the US (1916) and wherever copyright runs life + 60 or less, since
+         Simon died in 1961 — not yet where it runs seventy. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where this translation was published in 1916. Théodore Simon died in " +
+        "1961, so it is also out of copyright in countries where copyright lasts for the author's life plus sixty " +
+        "years or less, but not yet where it lasts seventy. The text was read off three scans of the 1916 printing " +
+        "in the Internet Archive; its tables were typed from the page images, and its figures and footnotes are not " +
+        "reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/developmentofint00bineuoft",
+      chapterWord: "Chapter",
+      count: 6,
+      total: 6,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page (book-gloss-sweep, Dec 2026). NAMESAKES: W. W.
+         Ireland, the physician; Miss Florence Mateer; a child the text calls "Pig ——"; the streets of Paris named for the
+         Sambre and for Saint-Martin; Levallois-Perret (not the stone tool technique); the test "Three Words in One
+         Sentence" (not the Chinese story collections); the drawing compass of a list of objects; "evolution" as a word
+         whose sense a child is asked; Turkish (the language), a "Greek design" and the British Association. */
+      glossOff: ["Ireland", "Florence", "Pig", "Sambre", "Saint_Martin", "Levallois", "Sanyan", "Compass", "Evolution",
+        "Turkey", "Greece", "Great_Britain"],
+    },
+    {
+      id: "wundt-physiological-psychology",
+      title: "Principles of Physiological Psychology",
+      author: "Wilhelm Wundt",
+      written: "1873–74, revised 1902",
+      year: 1873,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      translator: "Edward Bradford Titchener",
+      edition: "Volume I (Introduction and Part I), translated from the fifth German edition (1902); Swan Sonnenschein & Co., London, and The Macmillan Company, New York, 1904",
+      rights:
+        "Public domain: Wundt died in 1920 and Titchener in 1927, and the translation was published in 1904. The " +
+        "text was read off three scans of the 1904 printing in the Internet Archive; its one table and the text " +
+        "beside its figures were typed from the page images, and its figures and footnotes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/principlesofphys01wund",
+      chapterWord: "Chapter",
+      count: 10,
+      total: 10,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page (book-gloss-sweep, Dec 2026). NAMESAKES:
+         Plato's dialogue the Timaeus (not the historian); "Natural Science" as the name of a conference at Speyer;
+         "epoch-making"; the dog and the senses of taste and smell as words in section heads. */
+      glossOff: ["Timaeus_(historian)", "Natural_science", "Geological_epoch", "Dog", "Taste"],
     },
   ];
   const BOOK_BY_ID = {};
