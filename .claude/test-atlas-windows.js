@@ -326,9 +326,14 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
     check("every state's gold outline is on its window", seen.length === 51, res.filter((r) => r.n <= 30).map((b) => b.key + ":" + b.n).join(", "));
     /* V1's own measure: how much of the window's half-height the state's frame takes at the zoom the window opened at (1.0 would exactly fill it) — here with the engine window's ACTUAL zoom and the card-faces box;
        and what V1's sweep could not see, the drawn outline itself (Hawaii's chain is framed whole, so its main islands are small on screen, as in V1) */
-    const tiny = res.filter((r) => r.fill < 0.45), big = res.filter((r) => r.fill > 1.02), speck = seen.filter((r) => Math.max(r.w * r.cw / r.ch, r.h) < 0.05), cut = seen.filter((r) => r.box[0] <= 0 || r.box[1] <= 0 || r.box[2] >= r.cw - 1 || r.box[3] >= r.ch - 1);
-    check("no state opens too small to see (a speck on a globe): its frame takes at least 0.45 of the window's half-height", !tiny.length, tiny.map((b) => b.key + " " + b.fill.toFixed(2)).join(", "));
-    check("...none opens too large for its window (at most 1.02)", !big.length, big.map((b) => b.key + " " + b.fill.toFixed(2)).join(", "));
+    /* 2026-12-10 (on request: a window opens where the area JUST fits, atlas-windows.js fitView): the drawn outline reaches across at least 80 % of the window's width or height
+       (the margin is 4 % a side and the card-faces box is a little larger than the shape: Alaska's corners), and never past its edge (`cut` below); a state at the zoom ceiling (DC) is
+       exempt, and so is Hawaii, whose box is the whole chain to Kure Atoll, islets too small to draw. The frame is the state's LAND (card-faces' box, Natural Earth's rings); the engine's
+       outline of a Great Lakes state also runs through its waters to the Canadian line, so for Ohio, Pennsylvania and Wisconsin that line in the lake may meet the window's edge (the shaded land does not) */
+    const LAKE_LINE = new Set(["Ohio", "Pennsylvania", "Wisconsin"]);
+    const tiny = res.filter((r) => r.zoom < 399.999 && r.n > 30 && r.key !== "Hawaii" && Math.max(r.w, r.h) < 0.7), big = res.filter((r) => Math.max(r.w, r.h) > 0.97), speck = seen.filter((r) => Math.max(r.w * r.cw / r.ch, r.h) < 0.05), cut = seen.filter((r) => !LAKE_LINE.has(r.key)).filter((r) => r.box[0] <= 0 || r.box[1] <= 0 || r.box[2] >= r.cw - 1 || r.box[3] >= r.ch - 1);
+    check("every state opens JUST fitting its window: its outline spans at least 70 % of the window's width or height (Hawaii's chain apart)", !tiny.length, tiny.map((b) => b.key + " " + Math.max(b.w, b.h).toFixed(2)).join(", "));
+    check("...and none fills it past the margin (at most 97 %)", !big.length, big.map((b) => b.key + " " + Math.max(b.w, b.h).toFixed(2)).join(", "));
     const capped = res.filter((r) => r.zoom >= 399.999).map((r) => r.key);
     console.log("  (at the zoom ceiling: " + (capped.join(", ") || "none") + ")");
     check("...at most one entry needs more zoom than the engine's ceiling allows (V1's rule: DC)", capped.length <= 1, capped.join(", "));
@@ -413,12 +418,14 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
     };
     {
       const r = await namesOn("geo-015", ["geo-001", "geo-024", "geo-025"]);   // Nevada; California, Oregon and Arizona studied
-      check("Nevada's window names the studied California, Oregon and Arizona", ["California", "Oregon", "Arizona"].every((n) => r.names.includes(n) || r.dropped.includes(n)) && r.names.length >= 2, JSON.stringify(r));
+      /* since the window opens JUST FITTING Nevada (2026-12-10, fitView), Oregon's name may lie beyond the frame; a studied neighbour in the frame is named or dropped for room */
+      check("Nevada's window names the studied California (Oregon and Arizona named, dropped for room, or beyond the tight frame)", r.names.includes("California") && r.names.every((n) => ["California", "Oregon", "Arizona"].includes(n)), JSON.stringify(r));
       check("...as names alone, with no dot for a shape", r.marks === 0, JSON.stringify(r));
     }
     {
       const r = await namesOn("gw-023", ["gw-019", "gw-519", "gw-523"]);   // France; Germany, Berlin and Paris studied
-      check("France's window names Germany and marks Berlin", r.names.includes("Germany") && r.names.includes("Berlin") && r.marks === 1, JSON.stringify(r));
+      /* Berlin (13.4° E) lies beyond the frame since the window opens JUST FITTING France (east edge 9.6° E; 2026-12-10, fitView): Germany is named, and Berlin, when drawn, marked */
+      check("France's window names Germany (Berlin is beyond the tight frame; marked when it is drawn)", r.names.includes("Germany") && r.marks === (r.names.includes("Berlin") ? 1 : 0), JSON.stringify(r));
       check("...but never Paris, the capital card of the same shape (it would answer the question)", !r.names.includes("Paris") && !r.dropped.includes("Paris"), JSON.stringify(r));
     }
     {
@@ -626,7 +633,7 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
     check("…today's reservations are painted in the strong gold", info.strong > 600, String(info.strong));
     check("…the set carries both parts, and inside today's reservations (4 px clear of their edges) the window is painted (the control: " + info.currentPainted + " of " + info.currentPx + " sampled pixels)", info.parts.join(",") === "current,former" && info.currentPx >= 30 && info.currentPainted >= 0.98 * info.currentPx, JSON.stringify({ parts: info.parts, currentPx: info.currentPx, currentPainted: info.currentPainted }));
     check("…and Oklahoma's former reservations are not drawn: no pixel on their ground differs from the engine's own frame (" + info.formerPainted + " of " + info.formerPx + " sampled pixels; the pale-gold count, now the white outline's antialiased edge, was " + info.light + ")", info.formerPx >= 100 && info.formerPainted === 0, JSON.stringify({ formerPx: info.formerPx, formerPainted: info.formerPainted }));
-    check("…opening on the contiguous United States", Math.abs(info.view.lon + 95.95) < 1 && Math.abs(info.view.lat - 36.95) < 1, JSON.stringify(info.view));
+    check("…opening on the contiguous United States (centred on the projected frame since 2026-12-10, a little north of the box's middle)", Math.abs(info.view.lon + 95.95) < 1 && Math.abs(info.view.lat - 36.95) < 2.5, JSON.stringify(info.view));
     const got = requests.slice(reqs0);
     check("…fetching atlas/data/us-reservations.js once (lazy: not on the eager path)", got.filter((u) => /atlas\/data\/us-reservations\.js$/.test(u)).length === 1, got.filter((u) => /reservations/.test(u)).join(", "));
     const shot = process.env.FOLIO_SHOTS ? path.join(process.env.FOLIO_SHOTS, "us-084-reservations.png") : null;

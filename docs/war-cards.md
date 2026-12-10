@@ -810,6 +810,7 @@ Palestine), `Cleopatra_VII` (Cleopatra I), `Probus_(emperor)` (the admiral), `Ba
   need to mention any treaties"): how the fighting stopped (the surrender, the retreat, the rout), never "no treaty was
   made" or the treaty and the surrender that ended the WAR. A war card's row still names its treaty. Any source that
   only backed the dropped clause left the cell, and the sources this pass had appended for it alone left the card.
+- **A skull marks a leader who died in the battle** (2026-12-10, on request): `ov.fell = ["<leader as written>", …]`, each a listed leader whose death in that battle (or, on a war card, in its fighting) the card's own sourced text states; `cardOverviewHTML` draws `OV_SKULL` after the name (titled "Died in the battle") and drops a trailing "(killed)" / "(mortally wounded)" from it; `set-overview.js` refuses a name no side lists. 50 cards carry it.
 - **Leaders wear flags too**: `ov.leaderStates[leader] = state` names whose flag a leader wears where a side has
   several states (Wellington Britain, Blücher Prussia, Khalid bin Sultan Saudi Arabia); a side of one state lends its
   flag to all its leaders. A state with no flag leaves its leaders unflagged (Rochambeau and de Grasse; France in 1781
