@@ -172,6 +172,12 @@ function pageBody(p, opt = {}) {
   /* `inlineNotes` (Dec 2026, Giles's Liezi): the notes are set in small type straight after the sentence they belong
      to, so a run of small rows at the foot is a note like any other, not the page's footnotes; bookStream reads them. */
   else if (opt.inlineNotes) fi = out.length;
+  /* `figNote` (Dec 2026, Breasted's Development of Religion and Thought): a printing whose notes' boxes are as tall as
+     the text's, so size says nothing (nor `lastBig`, which a long note's full rows push to the foot); there the notes
+     begin at the first row set off by a gap whose first token the pattern accepts (the note's figure, or a letter the
+     scans read for it), below the top fifth of the page. The gap is `figGap` line spaces (default 1.1: these notes
+     stand 1.13–1.25 below the text, under the 1.25 of `gapAbove`). It adds to the size rule below, never replaces it:
+     the notes begin at whichever row the two find first. */
   else for (let i = Math.max(1, lastBig + 1); i < out.length; i++) {
     const r = out[i];
     /* `markNote` (Dec 2026, Custine): a note's first row, its mark making the box tall, is not small; a row opening on
@@ -186,6 +192,7 @@ function pageBody(p, opt = {}) {
       if (nsmall >= rest.length * 0.6 || (opt.markNote && rest.length <= 3 && /^[*†‡§]\s*\S*[A-Za-z]{3}/.test(r.t))) { fi = i; break; }
     }
   }
+  if (opt.figNote && !smallBody && !opt.inlineNotes) { const k = out.findIndex((r, i) => i > 0 && i < fi && r.c - out[i - 1].c > S * (opt.figGap || 1.1) && r.c > p.h * 0.2 && opt.figNote.test(r.t)); if (k > 0) fi = k; }
   const notes = out.slice(fi).map((r) => r.t);
   const body = out.slice(0, fi).map((r) => ({ t: r.t, ws: r.ws, ind: (r.x0 - L) / H, short: (R - r.x1) / H, c: r.c, h: r.h }));
   return { head, body, notes, margin, drop, L, R, H, S, W: R - L };

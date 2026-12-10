@@ -24,7 +24,18 @@
         a settle, the lit pixels are still lit through a drag (mid-gesture and after) and Clear puts it out;
      2  an area round: at least five different states of the year sample to the SAME land colour (±1 per channel), the colour of a modern country; the same tint, outline and glow on a tapped state; lit through a drag;
         nothing but the picked region is lit (the other states stay land); Clear and the next round clear it;
-     3  a place round: the marker is gold (the selection's colour), not blue. */
+     3  a place round: the marker is gold (the selection's colour), not blue.
+
+   SPOTLIGHT AND MONOCHROME (2026-12-04 / 2026-12-05; docs/atlas.md §2 "The Spotlight design" (5), (6), (8), (9) and "Monochrome"). The owner's later decisions changed what every check above
+   reads, and the checks were left asserting the looks of October (20 red). The rules now, asserted as strictly:
+     - UNLIT ground is no longer the bare land: every country of today and every state of an area round is the ONE grey (`greyOf`: the mean luminance of the theme's five slots, a quarter toward
+       the land) at the slot alpha over the land — "(6) Every map … the minigames" and Monochrome's "every card window, glossary window and game board". GREY is computed here from atlas.js's own
+       constants (SLOT_DAY, SLOT_ALPHA) and the palette's land, and checked against the controller's `fillAudit().grey` in the area round; "the same colour, like modern states" (the owner's
+       second report of 2026-10-16) still stands and is still asserted: a state of the year reads the grey a modern country reads, ±1.
+     - THE PICK is TINT_SEL as app.js defines it now: its amber at 0.7 (was 0.24) laid over the LAND in place of the grey, a WHITE outline 1.3 px wide ((8), (9); was gold 2.6 px) and a dark
+       shadow in place of the gold glow. The tint's triple and alpha are read from app.js. The outline is counted as near-white pixels (no ground of the board is white: the land is
+       225,224,230 at its lightest), where the gold count had become vacuous — the 0.7 fill itself is inside the old gold range.
+     - "only the picked region is lit" and "Clear puts it out" read the grey, not the land. */
 "use strict";
 const fs = require("fs"), path = require("path");
 const { chromium } = require("playwright");
@@ -37,8 +48,15 @@ const check = (name, ok, extra) => { if (ok) { pass++; console.log("  \x1b[32mok
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const errors = [];
 const TOURS = `localStorage.setItem("folio_tour_v1","1");localStorage.setItem("folio_atlas_tour_v1","1");localStorage.setItem("folio_library_tour_v1","1");localStorage.setItem("folio_mine_tour_v1","1");`;
-const GOLD = [255, 178, 46], A = 0.24;   // TINT_SEL
-const GLOW_REACH = 2.6 + 9 + 2;   // the highlight spec (atlas-windows.js `hl`: lineWidth 2.6, glowBlur 9) + 2 px: how far from the outline its glow can reach, in CSS px
+/* the constants are READ from the product's source, never restated: TINT_SEL (app.js), the day slots and the slot alpha (atlas/atlas.js) */
+const SRC_APP = fs.readFileSync(path.resolve(__dirname, "..", "app.js"), "utf8"), SRC_ATLAS = fs.readFileSync(path.resolve(__dirname, "..", "atlas", "atlas.js"), "utf8");
+const mSel = /const TINT_SEL = \{ rgb: "(\d+),(\d+),(\d+)", fillA: ([\d.]+), line: "rgba\((\d+),(\d+),(\d+),1\)"/.exec(SRC_APP), mSlots = /const SLOT_DAY = (\[[^\]]+\]);/.exec(SRC_ATLAS), mAlpha = /const SLOT_ALPHA = ([\d.]+),/.exec(SRC_ATLAS);
+if (!mSel || !mSlots || !mAlpha) { console.error("test-findit-pick: TINT_SEL (app.js), SLOT_DAY or SLOT_ALPHA (atlas/atlas.js) not found in the source"); process.exit(1); }
+const GOLD = [+mSel[1], +mSel[2], +mSel[3]], A = +mSel[4], LINE = [+mSel[5], +mSel[6], +mSel[7]];   // TINT_SEL: the amber, its fill alpha (0.7 since 2026-12-04), its outline (white since 2026-12-05)
+const SLOT_DAY = JSON.parse(mSlots[1]).map((h) => [1, 3, 5].map((j) => parseInt(h.substr(j, 2), 16))), SLOT_ALPHA = +mAlpha[1];
+/* the one grey over the land (atlas.js `greyOf` at the slot alpha): what an unlit country or state reads on the board, 0–255 */
+const greyOver = (land) => { let l = 0; for (const c of SLOT_DAY) l += 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; l /= SLOT_DAY.length; return land.map((v) => { const g = l + (v - l) * 0.25; return v + (g - v) * SLOT_ALPHA; }); };
+const GLOW_REACH = 2.6 + 9 + 2;   // how far from the outline its shadow can reach, in CSS px: October's figure (lineWidth 2.6 + glowBlur 9 + 2), kept as the clearance of the sample point round today's narrower line (1.3 px) and its shadow
 const SLOW = Number(process.env.FOLIO_SLOW_FRAMES) || 0;
 
 let base;
@@ -60,8 +78,10 @@ const px = (page, x, y) => page.evaluate(([x, y]) => { const c = document.getEle
 const near = (a, b, t) => a.every((v, i) => Math.abs(v - b[i]) <= t);
 const lit3 = (c, base) => c[2] <= base[2] - 25;   // lit: the gold tint takes the blue channel down (by 44 on the land), the outline and glow further
 const blend = (land) => land.map((l, i) => l + (GOLD[i] - l) * A);
-/* the number of canvas pixels in the outline's gold (255,192,74): opaque enough to be the line, not the 0.24 wash (the wash is within ~25 of land) */
-const outlinePx = (page) => page.evaluate(() => { const c = document.getElementById("fi2Board"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] > 235 && d[i + 1] > 170 && d[i + 1] < 215 && d[i + 2] > 40 && d[i + 2] < 120) n++; return n; });
+/* the number of canvas pixels in the MARKER's gold (§3, a place round's pick): the old outline's gold range, which the 0.7 tint's fill is inside too — so it no longer counts an outline */
+const goldPx = (page) => page.evaluate(() => { const c = document.getElementById("fi2Board"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] > 235 && d[i + 1] > 170 && d[i + 1] < 215 && d[i + 2] > 40 && d[i + 2] < 120) n++; return n; });
+/* the number of canvas pixels of the pick's OUTLINE: TINT_SEL.line, white since 2026-12-05 — every channel within 12 of it (an antialiased 1.3 px line; nothing else on the board is white) */
+const outlinePx = (page) => page.evaluate((L) => { const c = document.getElementById("fi2Board"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - L[0]) <= 12 && Math.abs(d[i + 1] - L[1]) <= 12 && Math.abs(d[i + 2] - L[2]) <= 12) n++; return n; }, LINE);
 const frames = (page, n) => page.evaluate((n) => new Promise((res) => { let i = 0; const f = () => { if (++i >= n) res(); else requestAnimationFrame(f); }; requestAnimationFrame(f); }), n);
 const landOf = (page) => page.evaluate(() => window.AtlasEmbed.hub().landRGB().map((v) => v * 255));
 
@@ -124,7 +144,7 @@ async function run(browser, vp, label) {
   const { ctx, page } = await open(browser, vp), touch = !!vp.mobile;
   const box0 = await (await page.$("#fi2Board")).boundingBox(), box = { x: box0.x, y: box0.y, width: box0.width, height: box0.height };
   await settle(page);
-  const land = await landOf(page);
+  const land = await landOf(page), grey = greyOver(land);
 
   // ---- 1) a modern round ----
   const q1 = await page.textContent("#mgQ");
@@ -134,22 +154,22 @@ async function run(browser, vp, label) {
   const P = cand.length ? cand[0] : null;
   check(`1. round 1 ("${q1.slice(0, 40)}"): a point deep inside a country, ${GLOW_REACH} px clear of its outline, is found on the board`, !!P, cand.length + " candidates");
   const before = await px(page, P.x, P.y);
-  check("1. ...it is unlit land before the tap (the palette's land colour, ±2)", near(before, land, 2), JSON.stringify({ before, land: land.map(Math.round) }));
+  check("1. ...it is unlit ground before the tap: the ONE grey of Monochrome over the land (greyOf at the slot alpha, ±2), not the bare land", near(before, grey, 2) && !near(before, land, 8), JSON.stringify({ before, grey: grey.map(Math.round), land: land.map(Math.round) }));
   const o0 = await outlinePx(page);
   await tap(page, box, P.x, P.y, touch);
   await frames(page, 2);
   const lit = await px(page, P.x, P.y);
-  check("1. one tap, two frames later: the picked country's pixels (beyond the glow's reach) differ from the unlit land by the gold tint (land + (gold − land) × 0.24, ±4)", near(lit, blend(before), 4) && !near(lit, before, 3), JSON.stringify({ before, lit, want: blend(before).map(Math.round) }));
+  check("1. one tap, two frames later: the picked country's pixels (beyond the shadow's reach) are TINT_SEL over the land, in place of the grey (land + (amber − land) × " + A + ", ±4)", near(lit, blend(land), 4) && !near(lit, before, 3), JSON.stringify({ before, lit, want: blend(land).map(Math.round) }));
   await settle(page);
   const litSettled = await px(page, P.x, P.y);
-  check("1. ...and settled, with the outline and glow drawn, the same pixel still reads the tint (±4): the sample point is beyond the glow", near(litSettled, blend(before), 4), JSON.stringify({ litSettled, want: blend(before).map(Math.round) }));
+  check("1. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4): the sample point is beyond the shadow", near(litSettled, blend(land), 4), JSON.stringify({ litSettled, want: blend(land).map(Math.round) }));
   const o1 = await outlinePx(page);
-  check("1. ...and, settled, its gold outline and glow are on the canvas (the outline's pixels went from " + o0 + " to " + o1 + ")", o1 - o0 > 40, String(o1 - o0));
+  check("1. ...and, settled, its white outline is on the canvas (the outline's pixels went from " + o0 + " to " + o1 + ")", o1 - o0 > 40, String(o1 - o0));
   if (SHOTS) { try { fs.mkdirSync(SHOTS, { recursive: true }); await page.screenshot({ path: path.join(SHOTS, `findit-pick-country-${vp.width}.png`) }); } catch (e) {} }
   let mid = null;
   await drag(page, box, P.x + 4, P.y + 4, 10, 6, async () => { await frames(page, 2); const q = await proj(page, P.ll); mid = await px(page, q[0], q[1]); });
   await frames(page, 2); const aq = await proj(page, P.ll), after = await px(page, aq[0], aq[1]);
-  check("1. it stays lit while the map is dragged (mid-gesture) and after the drag (its pixel still carries the tint: blue channel down by ≥ 25)", mid && after && lit3(mid, before) && lit3(after, before), JSON.stringify({ mid, after }));
+  check("1. it stays lit while the map is dragged (mid-gesture) and after the drag (its pixel still carries the tint: blue channel down by ≥ 25 from the grey)", mid && after && lit3(mid, before) && lit3(after, before), JSON.stringify({ mid, after }));
   // another country: the first goes out
   const cand2 = await findPoint(page, (ids) => ids.some((i) => /^adm0:/.test(i)), 0, 0, GLOW_REACH, P.key, "^adm0:");
   if (cand2.length) {
@@ -157,30 +177,36 @@ async function run(browser, vp, label) {
     await tap(page, box, Q.x, Q.y, touch); await frames(page, 2);
     const qlit = await px(page, Q.x, Q.y), pnow = await px(page, P.x, P.y);
     const pq = await proj(page, P.ll), pn = await px(page, pq[0], pq[1]);
-    check("1. a tap on another country lights it and the first goes out (only the picked region is lit)", near(qlit, blend(qb), 4) && near(pn, land, 3), JSON.stringify({ qlit, pn }));
+    check("1. a tap on another country lights it and the first goes out (only the picked region is lit)", near(qb, grey, 2) && near(qlit, blend(land), 4) && near(pn, grey, 3), JSON.stringify({ qb, qlit, pn }));
   } else check("1. a second country was found on the board", false);
   await page.click("#mgClear"); await frames(page, 3);
-  { const q = await proj(page, P.ll); check("1. Clear puts the light out", near(await px(page, q[0], q[1]), land, 3)); }
+  { const q = await proj(page, P.ll); const c = await px(page, q[0], q[1]); check("1. Clear puts the light out (the grey again, ±3)", near(c, grey, 3), JSON.stringify(c)); }
   // play the round out, then round 2
   await playOut(page, box, touch); await nextRound(page);
 
   // ---- 2) an area round ----
   const q2 = await page.textContent("#mgQ");
   check(`2. round 2 is an area round ("${q2.slice(0, 50)}")`, /as it stood in/.test(q2));
-  const landNow = await landOf(page), seen = new Map();
+  const landNow = await landOf(page), greyNow = greyOver(landNow), seen = new Map(), perView = new Map();   // perView: view → (state id → its sample in THAT view), for the pick's view and its other states
   for (const v of [[15, 25, 0.95], [20, 38, 2.6], [12, 42, 4.5], [40, 33, 2.4], [30, 31, 3.4], [10, 43, 3.2], [60, 33, 2.4], [23, 39, 7], [12, 42, 6]]) {   // the Mediterranean, Egypt, Persia: wherever the year has states
     if (seen.size >= 7) break;
     await api(page, (h, v) => h._finditApi.win().setView(v[0], v[1], v[2]), v); await settle(page); await sleep(600);
-    for (const s of await findPoint(page, (ids) => ids.filter((i) => /^(pol|ext):/.test(i)).length === 1, 0, 0.03)) { const id = s.ids.find((i) => /^(pol|ext):/.test(i)); if (s.kinds[s.ids.indexOf(id)] === "polity" && !seen.has(id)) seen.set(id, Object.assign(s, { view: v })); }   // a STATE (kind polity): a people or a culture is a stipple, not a state
+    /* THE SAMPLE IS A FILL, NOT A LINE (2026-12-10; the deal of that day, "Find Han dynasty — as it stood in 7", on the phone): the first view is the whole globe, and at its limb a
+       state's 3 × 3 device pixels can be all border and coast ink (pol:xin at 117.7° E 39.3° N on the Bohai coast, 34 px from the limb, read 134,127,127 — the edge ink, flat). So a sample
+       needs 2 CSS px of one flat colour round it (a 1 px line cannot give that), and a state seen in several views keeps its DEEPEST sample (farthest from anything else). The rule
+       asserted is unchanged: every state's flat colour is the one grey. */
+    for (const s of await findPoint(page, (ids) => ids.filter((i) => /^(pol|ext):/.test(i)).length === 1, 2, 0.03)) { const id = s.ids.find((i) => /^(pol|ext):/.test(i)); if (s.kinds[s.ids.indexOf(id)] !== "polity") continue; Object.assign(s, { view: v }); const pv = perView.get(v.join(",")) || perView.set(v.join(","), new Map()).get(v.join(",")); if (!pv.has(id)) pv.set(id, s); if (!seen.has(id) || seen.get(id).depth < s.depth) seen.set(id, s); }   // a STATE (kind polity): a people or a culture is a stipple, not a state
   }
+  { /* after the views above: the year's history is in and drawn */ const f = await page.evaluate(() => { const a = window.AtlasEmbed.hub().ctl.fillAudit(); return { grey: a.grey, slotAlpha: a.slotAlpha }; }), g = [1, 3, 5].map((j) => parseInt(String(f.grey).substr(j, 2), 16)), want = landNow.map((v, i) => v + (g[i] - v) * f.slotAlpha);
+    check("2. the grey this suite computes from atlas.js's constants is the controller's own (fillAudit().grey at its slotAlpha over the land, ±1)", near(greyNow, want, 1), JSON.stringify({ computed: greyNow.map(Math.round), audit: f })); }
   const states = [...seen.values()];
   check(`2. at least five different states of the year are on the board (${states.length})`, states.length >= 5, [...seen.keys()].join(" "));
-  const same = states.filter((s) => near(s.rgb, landNow, 1));
-  check(`2. ...and they sample to the SAME land colour, the colour of a modern country (±1 per channel): ${same.length} of ${states.length}`, same.length === states.length && states.length >= 5, JSON.stringify(states.map((s) => s.rgb.join(","))));
+  const same = states.filter((s) => near(s.rgb, greyNow, 1) && near(s.rgb, before, 1));
+  check(`2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): ${same.length} of ${states.length}`, same.length === states.length && states.length >= 5, JSON.stringify({ states: states.map((s) => s.rgb.join(",")), modern: before, grey: greyNow.map(Math.round), off: states.filter((s) => same.indexOf(s) < 0).map((s) => ({ ids: s.ids, view: s.view, at: [Math.round(s.x), Math.round(s.y)], ll: s.ll && s.ll.map((v) => +v.toFixed(2)), depth: Math.round(s.depth) })) }));
   if (SHOTS) { try { await page.screenshot({ path: path.join(SHOTS, `findit-pick-area-flat-${vp.width}.png`) }); } catch (e) {} }
   // a pick on a state: in the view that showed the most of them
   // among the CLOSER views (zoom ≥ 2): on the whole globe (the first view, zoom 0.95) no state of a phone's board holds a sample point GLOW_REACH px clear of its outline
-  const byView = new Map(); for (const s of states) { if (s.view[2] < 2 && states.some((t) => t.view[2] >= 2)) continue; const k = s.view.join(","); byView.set(k, (byView.get(k) || 0) + 1); }
+  const byView = new Map(), closer = [...perView.keys()].some((k) => Number(k.split(",")[2]) >= 2 && perView.get(k).size); for (const [k, m] of perView) { if (!m.size || (Number(k.split(",")[2]) < 2 && closer)) continue; byView.set(k, m.size); }
   const bestView = [...byView.entries()].sort((a, b) => b[1] - a[1])[0][0].split(",").map(Number);
   await api(page, (h, v) => h._finditApi.win().setView(v[0], v[1], v[2]), bestView); await settle(page); await sleep(600);
   let inView = [];   // the states of this view with room round them: a fill pixel beyond the outline's glow (GLOW_REACH px of the state's own ids all round it; 10 px of flat colour, else 5, else 2, else none)
@@ -193,23 +219,23 @@ async function run(browser, vp, label) {
   const so0 = await outlinePx(page);
   await tap(page, box, T.x, T.y, touch); await frames(page, 2);
   const tl = await px(page, T.x, T.y);
-  check("2. a tap on a state: two frames later its pixels (beyond the glow's reach) differ from the flat land by the same gold tint (±4)", near(tl, blend(landNow), 4) && !near(tl, landNow, 3), JSON.stringify({ tl, want: blend(landNow).map(Math.round), ids: T.ids }));
+  check("2. a tap on a state: two frames later its pixels (beyond the glow's reach) are the same TINT_SEL over the land, in place of the grey (±4)", near(tl, blend(landNow), 4) && !near(tl, greyNow, 3), JSON.stringify({ tl, want: blend(landNow).map(Math.round), ids: T.ids }));
   await settle(page);
   const tlSettled = await px(page, T.x, T.y);
-  check("2. ...and settled, with the outline and glow drawn, the same pixel still reads the tint (±4)", near(tlSettled, blend(landNow), 4), JSON.stringify({ tlSettled, want: blend(landNow).map(Math.round) }));
-  const others = states.filter((s) => s.view.join(',') === bestView.join(',') && s.ids.every((i) => T.ids.indexOf(i) < 0) && Math.hypot(s.x - T.x, s.y - T.y) > 40);
+  check("2. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4)", near(tlSettled, blend(landNow), 4), JSON.stringify({ tlSettled, want: blend(landNow).map(Math.round) }));
+  const others = [...(perView.get(bestView.join(",")) || new Map()).values()].filter((s) => s.ids.every((i) => T.ids.indexOf(i) < 0) && Math.hypot(s.x - T.x, s.y - T.y) > 40);
   const olit = []; for (const s of others) olit.push(await px(page, s.x, s.y));
-  check("2. ...only the picked region is lit: every other state stays the land colour (not the tint; the glow of a neighbour's outline may bleed a few levels) (" + others.length + " read)", others.length >= 1 && olit.every((c) => !lit3(c, landNow) && near(c, landNow, 14)), JSON.stringify(olit.slice(0, 4)));
+  check("2. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (" + others.length + " read)", others.length >= 1 && olit.every((c) => !lit3(c, greyNow) && near(c, greyNow, 14)), JSON.stringify(olit.slice(0, 4)));
   await settle(page);
   const so1 = await outlinePx(page);
-  check("2. ...its gold outline and glow are on the canvas, for a historical area too (" + so0 + " → " + so1 + " outline pixels)", so1 - so0 > 40, String(so1 - so0));
+  check("2. ...its white outline is on the canvas, for a historical area too (" + so0 + " → " + so1 + " outline pixels)", so1 - so0 > 40, String(so1 - so0));
   if (SHOTS) { try { await page.screenshot({ path: path.join(SHOTS, `findit-pick-area-${vp.width}.png`) }); } catch (e) {} }
   let mid2 = null;
   await drag(page, box, T.x + 6, T.y + 6, 8, 5, async () => { await frames(page, 2); const q = await proj(page, T.ll); mid2 = await px(page, q[0], q[1]); });
   await frames(page, 2); const aq2 = await proj(page, T.ll), after2 = await px(page, aq2[0], aq2[1]);
-  check("2. the state stays lit while the map is dragged, and after (the tint, or its outline)", mid2 && after2 && lit3(mid2, landNow) && lit3(after2, landNow), JSON.stringify({ mid2, after2 }));
+  check("2. the state stays lit while the map is dragged, and after (the tint: blue channel down by ≥ 25 from the grey)", mid2 && after2 && lit3(mid2, greyNow) && lit3(after2, greyNow), JSON.stringify({ mid2, after2 }));
   await page.click("#mgClear"); await frames(page, 3);
-  { const q = await proj(page, T.ll); check("2. Clear puts the state's light out", near(await px(page, q[0], q[1]), landNow, 2)); }
+  { const q = await proj(page, T.ll); const c = await px(page, q[0], q[1]); check("2. Clear puts the state's light out (the grey again, ±2)", near(c, greyNow, 2), JSON.stringify(c)); }
   await playOut(page, box, touch);   // a guess ends it (right or wrong); the pick is cleared on the commit
   if (await page.isVisible("#mgNext")) await nextRound(page);
   const gone = await findPoint(page, (ids) => ids.some((i) => /^adm0:/.test(i)));
@@ -220,7 +246,7 @@ async function run(browser, vp, label) {
   const kind = await api(page, (h) => h._finditApi.rounds()[h._finditApi.round()].kind, null);
   if (kind === "point") {
     await settle(page); await tap(page, box, box.width * 0.5, box.height * 0.5, touch); await frames(page, 3);
-    const gold = await outlinePx(page);
+    const gold = await goldPx(page);
     const blue = await page.evaluate(() => { const c = document.getElementById("fi2Board"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] < 90 && d[i + 1] > 90 && d[i + 1] < 130 && d[i + 2] > 190) n++; return n; });
     check("3. a place round: the pick is the gold marker (outline pixels " + gold + "), not the old blue cross (" + blue + ")", gold > 20 && blue === 0, JSON.stringify({ gold, blue }));
   } else check("3. the place round was reached", false, kind);

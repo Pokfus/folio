@@ -3109,6 +3109,14 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   title. `ocr.post(got, BOOK)` is the entry's own pass over the voted chapters, before its `reFixes`: the Zhuangzi's
   `zhuangziPost` puts each Book's first words in place of its title rows, sets Legge's paragraph numbers at a
   paragraph's head, drops the footnote figures, reads his Ȝ as d and places the single quotation marks.
+- **Breasted's *Religion and Thought* and Maspero's *Popular Stories* (Dec 2026)** added `figNote` (a RegExp), inert unless
+  declared: their footnotes are set nearly as tall as the text, so the size rule kept them as body; with it, the notes also
+  begin at the first row set off by a gap of `figGap` line spaces (default 1.1) below the top fifth of the page whose
+  first token the pattern accepts (a figure, or the OCR's reading of one: `l`, `x`, `'`, `*`). It only ever moves the
+  notes' start UP from where the size rule put it. Keep `‘` and `“` out of the pattern: a speech that opens a row after a
+  gap at a page's foot is body (Maspero's "‘Oh, our great lord…" was lost that way). A `reFixes` replacement may now be a
+  function, called as `String.replace` calls one; a string is still put in literally, with no `$1` (Ibn Battuta's entry
+  wrote `"$1$2-"` and its shipped text carries that literally, e.g. "al-Malik $1$2-Zahir" — not yet corrected).
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 
@@ -4263,3 +4271,21 @@ compared with a second witness) — not checked here.
 Re-run after touching `witness-correct.js` or the `lacus` extractor: `node .claude/fetch-book.js procopius-wars`
 (reads the caches; 51 pages and 15 witnesses), check "51 books, 243 chapter numbers, 655 notes, 0 uncited", the
 witness line's counts, both `fixes` rows applied, then `node .claude/book-emend.js --apply procopius-wars`.
+
+## `prep: "kropotkin"` and `prep: "gogol"` — two Gutenberg files reshaped into the `pgchapters` form (Dec 2026, Kropotkin's Memoirs and Dead Souls)
+
+Both are `riisPrep`'s pattern: rewrite the file into James's form, every count checked and throwing on a mismatch.
+- **Kropotkin** (ebook 73882, Swan Sonnenschein 1906): current ebookmaker markup, so the rules are
+  `<hr class="chap x-ebookmaker-drop">` and the page marks `<span class="pagenum" id="Page_1">(1)</span>` — neither
+  is seen by the reader's `class="chap"` / bare-span rules, and both are rewritten. The sections are bare `<h3>`
+  numerals that restart in each Part; they are checked I..k against the counts (10, 9, 8, 16, 5, 17, also in
+  `KROP_PARTS`) and numbered straight through. An `<h4>` is put over the untitled note of 1899 so `front` can name it.
+  The h2 count left over includes Gutenberg's own header and footer heads.
+- **Gogol** (ebook 1081, Hogarth's Everyman of 1915, an old file): **HTML comments pass `stripTags` as text** (its
+  tag regex needs a letter after `<`) and the four-`<br>` spacer divs would leave text outside every paragraph, so
+  both go first. The 52 notes are one list at the end; 1–3 belong to Cournos's Introduction (not imported) and go
+  with it, the rest move to the foot of the division that cites them. Gutenberg prints the translator as "D. J."
+  Hogarth; he is C. J. (Charles James) Hogarth.
+
+Re-run after touching: `node .claude/fetch-book.js kropotkin-memoirs` (reads the cache; check "68 divisions, 0 notes …
+483 printed page mark(s)") and `node .claude/fetch-book.js gogol-dead-souls` ("16 divisions, 49 notes (49 markers …)").
