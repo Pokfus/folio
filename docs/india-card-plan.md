@@ -1218,117 +1218,117 @@ description that must not be written from one tradition's usage alone.
     in-798  Pali Canon
     in-799  Theravada
     in-800  First Buddhist council
-    in-801  Buddhist monasticism in India
+    in-801  Vihara
     in-802  Stupa
-    in-803  Buddhist cave monasteries of India
-    in-804  Amaravati and the Andhra Buddhist sites
+    in-803  Chaitya
+    in-804  Amaravati Stupa
     in-805  Bodh Gaya
     in-806  The Bodhi tree
     in-807  Nagarjuna
     in-808  Madhyamaka
     in-809  Yogachara
     in-810  Vajrayana
-    in-811  The Buddhist universities of eastern India
-    in-812  The spread of Buddhism beyond India
-    in-813  Buddhism in Sri Lanka and Southeast Asia
+    in-811  Odantapuri
+    in-812  Silk Road transmission of Buddhism
+    in-813  Buddhaghosa
     in-814  The decline of Buddhism in India
     in-815  Navayana
     in-816  Jain cosmology
     in-817  Tirthankara
     in-818  Parshvanatha
-    in-819  Digambara and Svetambara
+    in-819  Digambara
     in-820  Jain monasticism
-    in-821  Jain literature
-    in-822  Jain temples and art
+    in-821  Jain Agamas
+    in-822  Jain temple
     in-823  Gommateshwara
-    in-824  Jain merchants and Indian commerce
-    in-825  Jainism today
+    in-824  Jagat Seth
+    in-825  Jainism in India
 
 ### Islam, Sikhism and India's other faiths — `in-other-faiths`
 
     in-826  Islam in India
     in-827  The Arab conquest of Sindh
-    in-828  Muslim traders on the Malabar coast
-    in-829  Conversion to Islam in South Asia
-    in-830  Sufism in India
+    in-828  Mappila
+    in-829  Conversion to Islam
+    in-830  Sufism
     in-831  Dargah
     in-832  Moinuddin Chishti
-    in-833  The Suhrawardi, Qadiri and Naqshbandi orders in India
-    in-834  Islamic scholarship in India
+    in-833  Naqshbandi order
+    in-834  Dars-i Nizami
     in-835  Darul Uloom Deoband
     in-836  The Barelvi movement
-    in-837  Urdu and Muslim culture in India
-    in-838  Mosque architecture in India
+    in-837  Urdu
+    in-838  Jama Masjid
     in-839  Sikhism
     in-840  Guru Nanak
-    in-841  The ten Sikh gurus
+    in-841  Sikh gurus
     in-842  Guru Granth Sahib
-    in-843  Gurdwara and langar
+    in-843  Gurdwara
     in-844  Golden Temple
     in-845  Khalsa
     in-846  The Five Ks
     in-847  The Singh Sabha movement
     in-848  Christianity in India
     in-849  Saint Thomas Christians
-    in-850  Catholic missions in India
-    in-851  Protestant missions and Indian Christianity
+    in-850  Padroado
+    in-851  Church of South India
     in-852  Zoroastrianism
     in-853  Parsis
-    in-854  Jewish communities in India
-    in-855  Folk religion in India
-    in-856  Adivasi religion
-    in-857  Shared shrines and syncretic traditions
-    in-858  Religious conversion and its politics in India
+    in-854  Bene Israel
+    in-855  Gramadevata
+    in-856  Sarnaism
+    in-857  Satya Pir
+    in-858  Anti-conversion laws
     in-859  Communalism
-    in-860  Secularism in India
+    in-860  Indian secularism
 
 ## Society, Economy and Culture
 
 ### Caste, family and society — `in-society`
 
-    in-861  Indian society
+    in-861  Jajmani system
     in-862  Caste
-    in-863  Varna and jati
+    in-863  Jati
     in-864  Untouchability
     in-865  Dalit
     in-866  Adivasi
-    in-867  The making of caste under colonial rule
-    in-868  Caste and politics in modern India
-    in-869  The Indian family
+    in-867  Scheduled Castes
+    in-868  Bahujan Samaj Party
+    in-869  Marumakkathayam
     in-870  The joint family
-    in-871  Marriage in India
+    in-871  Child Marriage Restraint Act
     in-872  Dowry
-    in-873  Women in Indian history
+    in-873  Stridhan
     in-874  Purdah
     in-875  Devadasi
-    in-876  The Indian women's movement
-    in-877  Childhood and schooling in India
-    in-878  Indian cuisine
-    in-879  Vegetarianism in India
-    in-880  Indian clothing
-    in-881  The Indian village
-    in-882  Indian cities
-    in-883  The population history of India
-    in-884  Migration within India
-    in-885  Indian healing traditions
+    in-876  Committee on the Status of Women in India
+    in-877  Midday Meal Scheme
+    in-878  Curry
+    in-879  Vegetarianism
+    in-880  Sari
+    in-881  Gram panchayat
+    in-882  Urbanisation in India
+    in-883  Population of India
+    in-884  Internal migration
+    in-885  AYUSH
     in-886  Ayurveda
     in-887  Unani medicine
-    in-888  Indian sports and games
-    in-889  Festivals and public life in India
-    in-890  Indian social change since 1947
+    in-888  Chaturanga
+    in-889  Durga Puja
+    in-890  Sanskritisation
 
 ### Land, trade and the economy — `in-economy`
 
     in-891  The economic history of India
-    in-892  Indian agriculture
-    in-893  Irrigation in India
-    in-894  Land tenure in India
-    in-895  The Indian peasantry
-    in-896  Indian textiles
-    in-897  Cotton in India
-    in-898  Indian silk and wool
-    in-899  Indian dyes and printed cloth
-    in-900  The Indian spice trade
+    in-892  Kharif
+    in-893  Grand Anicut
+    in-894  Zamindar
+    in-895  Ryot
+    in-896  Calico
+    in-897  Tree cotton
+    in-898  Kashmir shawl
+    in-899  Chintz
+    in-900  Muziris papyrus
     in-901  Indian metallurgy
     in-902  Wootz steel
     in-903  Indian shipbuilding

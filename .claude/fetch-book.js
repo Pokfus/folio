@@ -2136,6 +2136,17 @@ function battutaToken(t, prev, isWord, lex) {
   return m[1] + c + m[3].replace(/^([,;.:])\?$/, "$1").replace(/[\^™%_\\]+/g, "");
 }
 
+/* Kropotkin's Memoirs: the three prefatory divisions, then the six Parts as the edition titles them; the section
+   counts were read off the text and `kropotkinPrep` checks them on every run. */
+const KROP_PARTS = (() => {
+  const heads = ["Part First: Childhood", "Part Second: The Corps of Pages", "Part Third: Siberia",
+    "Part Fourth: St. Petersburg—First Journey to Western Europe", "Part Fifth: The Fortress—The Escape", "Part Sixth: Western Europe"];
+  const counts = [10, 9, 8, 16, 5, 17];
+  let from = 4;
+  return [{ n: 1, label: "Prefaces", from: 1, to: 3 }].concat(heads.map((label, i) => {
+    const p = { n: i + 2, label, from, to: from + counts[i] - 1 }; from = p.to + 1; return p;
+  }));
+})();
 /* War and Peace's seventeen divisions, as the Gutenberg text heads them; the chapter counts were read off the text
    and `extractWarPeace` checks them on every run. */
 const WP_PARTS = (() => {
@@ -32749,6 +32760,149 @@ const BOOKS = {
     /* the Preface is about 1,100 characters */
     minChars: 800,
   },
+  "kropotkin-memoirs": {
+    title: "Memoirs of a Revolutionist",
+    author: "Peter Kropotkin",
+    /* NO `translator`: Kropotkin wrote the book in English, for the Atlantic Monthly. */
+    edition: "Swan Sonnenschein & Co., London, 1906 (the second edition: the text of 1899, with George Brandes's Preface and a Preface to this edition by Kropotkin)",
+    /* Serialised in the Atlantic Monthly from September 1898 to September 1899 (Kropotkin's own note, in this text),
+       enlarged and published as a book at the end of 1899. `year` is the earliest year `written` states. */
+    written: "1898–1899",
+    year: 1898,
+    /* ---------- THE LICENCE ----------
+       Kropotkin died in 1921 and George Brandes, whose Preface the edition carries, in 1927; the edition was printed
+       in London in 1906. So the book is free wherever the term is life plus seventy (or plus eighty) and in the
+       United States (published before 1931); only a life-plus-a-hundred country waits on Brandes's Preface until
+       2028, which is why the rights box says "almost everywhere" rather than "everywhere". THE SOURCE IS PROJECT
+       GUTENBERG EBOOK 73882 (2024), a proofread transcription of the London edition of 1906 (title page: "LONDON /
+       SWAN SONNENSCHEIN & CO., LTD. … 1906"; printed by the Aberdeen University Press). Its transcriber corrected
+       23 readings and lists each; they stand as corrected. The 1899 text is the same book with the same six Parts:
+       the edition of 1906 adds the second Preface and leaves the rest as it was. Wikisource has no transcription. */
+    rights:
+      "Public domain in the United States and almost everywhere else. Peter Kropotkin wrote the Memoirs in English " +
+      "and published them in 1899; he died in 1921, and George Brandes, whose Preface the edition carries, died in " +
+      "1927. The text is Project Gutenberg's transcription of the London edition of 1906.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/73882",
+    urls: ["https://www.gutenberg.org/cache/epub/73882/pg73882-images.html"],
+    layout: "pgchapters",
+    /* the file's heads, rules, page marks and verse are reshaped into James's form first — see `kropotkinPrep` */
+    prep: "kropotkin",
+    chapterHead: /<h5 id="KROP_([IVXL]+)">/,
+    front: [
+      { n: 1, vol: 1, anchor: 'id="KROP_NOTE"' },
+      { n: 2, vol: 1, anchor: 'id="PREFACE"' },
+      { n: 3, vol: 1, anchor: 'id="PREFACE_SECOND"' },
+    ],
+    glossUntil: 1906,
+    about: [
+      "<b>Memoirs of a Revolutionist</b> is the life of Peter Kropotkin — prince, page to the Tsar, explorer of " +
+        "Siberia, geographer and anarchist — told by himself from his childhood in Moscow, which <i>is a city of slow " +
+        "historical growth</i>, to his settling in England in 1886. Its six Parts follow the life: a childhood in a " +
+        "noble house of the Old Equerries' Quarter among the serfs of the household; the Corps of Pages in St. " +
+        "Petersburg, and the years of reform round the abolition of serfdom in 1861; five years as an officer in " +
+        "Siberia, which were for him <i>a genuine education in life and human character</i>, and the journeys of " +
+        "exploration he made there; St. Petersburg again, a first journey to Western Europe, among the watchmakers of " +
+        "the Swiss Jura, and the secret work of the circle of Tchaykóvsky; his arrest in 1874, the fortress of St. " +
+        "Peter and St. Paul, and his escape from the military hospital two years later; and Western Europe — " +
+        "Switzerland, France and its prison of Clairvaux, and England.",
+      "Kropotkin was born in Moscow in 1842 and died at Dmitrov, near Moscow, in 1921. He wrote the book in English, " +
+        "at the invitation of the <i>Atlantic Monthly</i>, which printed it from September 1898 to September 1899 as " +
+        "the <i>Autobiography of a Revolutionist</i>; for the book, published at the end of 1899, he added a great " +
+        "deal on his youth, on Siberia and on his life in Western Europe, as his short note at the front says. George " +
+        "Brandes, the Danish critic, wrote the Preface: <i>He is a revolutionist without emphasis and without " +
+        "emblem.</i>",
+      "The text here is the second edition, printed in London in 1906, which keeps the book of 1899 as it was and " +
+        "adds a Preface by Kropotkin on the revolution of 1905 and the events in Russia up to 1906. It is given in " +
+        "its own order: Kropotkin's note of 1899, Brandes's Preface, the Preface to the second edition, then the six " +
+        "Parts. The edition numbers its sections from I in each Part and gives them no titles, so each tab names its " +
+        "Part and its section, and a tab's number runs on through the book. The accent over a vowel in a Russian " +
+        "name (Románoff, Tchaykóvsky) marks the syllable that carries the stress. Project Gutenberg's transcriber " +
+        "corrected 23 slips of the printing, which stand as corrected. Not included: the portrait, the title page " +
+        "and the contents.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 68 }, (_, i) => i + 1),
+    parts: KROP_PARTS,
+    titleOf: (n) => {
+      if (n <= 3) return ["Note", "Preface, by George Brandes", "Preface to the Second Edition"][n - 1];
+      const p = KROP_PARTS.find((x) => n >= x.from && n <= x.to);
+      return p.label.replace(/:.*/, "") + ", " + toRoman(n - p.from + 1);
+    },
+    /* the note of 1899 is about 800 characters */
+    minChars: 600,
+  },
+  "gogol-dead-souls": {
+    title: "Dead Souls",
+    subtitle: "Мёртвые души",
+    author: "Nikolai Gogol",
+    /* Gutenberg's file prints the initials as "D. J."; the translator is Charles James Hogarth (born 1869), who
+       translated Dostoevsky, Goncharov and Tolstoy for Everyman's Library in the same years. */
+    translator: "C. J. Hogarth",
+    edition: "Translated by C. J. Hogarth, Everyman's Library, J. M. Dent & Sons, London, and E. P. Dutton, New York, 1915",
+    /* Gogol began the book in 1835; Part I came out in 1842 (its second edition, with the Preface, in 1846); he
+       burned the manuscript of Part II shortly before his death in 1852, and what survived of it was printed in
+       1855. `year` is the earliest year `written` states. */
+    written: "1835–1852",
+    year: 1835,
+    /* ---------- THE LICENCE ----------
+       Gogol died in 1852. Hogarth's translation was first published in Everyman's Library in 1915 (no. 726; Open
+       Library's record of the volume: "first published in this edition, 1915"), so it is public domain in the United
+       States. Charles James Hogarth was born on 7 December 1869; the record of his death is split between 1942
+       (LibraryThing) and 1945 (Wikipedia), so the box says "in 1945 at the latest" and claims life plus seventy
+       (run out by 2016 either way), not life plus a hundred. THE SOURCE IS PROJECT GUTENBERG EBOOK 1081 (1997), whose preparer says it was typed from
+       a printing holding all of Part I and the surviving part of Part II, with the foreign words' italic and the
+       accents left out. It does not name the printing; the Introduction is John Cournos's, written for the
+       Everyman edition, which is not imported. */
+    rights:
+      "Public domain in the United States. Nikolai Gogol died in 1852, so the novel itself has long been out of " +
+      "copyright. C. J. Hogarth's English translation was first published in Everyman's Library in 1915, before " +
+      "1931, and Hogarth died in 1945 at the latest, so it is also out of copyright where copyright lasts for the " +
+      "translator's life plus seventy years or less. The text is Project Gutenberg's transcription.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/1081",
+    urls: ["https://www.gutenberg.org/cache/epub/1081/pg1081-images.html"],
+    layout: "pgchapters",
+    /* the file's comments, spacers, heads and notes are reshaped into James's form first — see `gogolPrep` */
+    prep: "gogol",
+    chapterHead: /<h5 id="GOGOL_([IVXL]+)">/,
+    front: [{ n: 1, vol: 1, anchor: 'id="GOGOL_PREFACE"' }],
+    glossUntil: 1852,
+    about: [
+      "<b>Dead Souls</b> follows Paul Ivanovitch Chichikov, a former official of modest looks and perfect manners, " +
+        "who drives into a provincial town in a light <i>britchka</i>, charms its officials, and then visits the " +
+        "landowners round about with an odd proposal: to buy the serfs of theirs who have died since the last census. " +
+        "A serf was a <i>soul</i>, and an owner paid the poll tax on each one the census listed until the next census " +
+        "struck him off, so a dead soul was a cost to his master and, on paper, a living one; as one landowner says, " +
+        "<i>never before have I sold dead souls</i>. Chichikov's round of visits — the sentimental Manilov, the " +
+        "widow Korobotchka, the brawling Nozdrev, the bearish Sobakevitch and the miser Plushkin — makes up most of " +
+        "Part I; the town then talks itself into a frenzy about who he is, and he leaves it, at full speed, in his " +
+        "troika.",
+      "Nikolai Gogol was born in 1809 in the province of Poltava, in what is now Ukraine, and made his name in St. " +
+        "Petersburg with stories of Ukrainian village life and of the capital, and with the comedy <i>The Government " +
+        "Inspector</i>. He began Dead Souls in 1835 and wrote much of it in Rome; Part I was published in 1842, and a " +
+        "second edition in 1846 with the Preface given here, in which Gogol asks every reader to send him " +
+        "corrections. He worked for years on a second part, burned its manuscript shortly before he died in 1852, " +
+        "and what survived of it was printed after his death. Part II here is that fragment: four chapters with " +
+        "gaps, which ends in mid-sentence.",
+      "This is the translation of C. J. Hogarth, first published in Everyman's Library in 1915. Project " +
+        "Gutenberg's transcription prints his initials as \"D. J.\" and does not say which printing it was typed " +
+        "from. Its preparer left out the italic of the foreign words and the accents, and a word stressed in the " +
+        "translation is in capitals. Hogarth's notes, which explain Russian words and things, are kept under each " +
+        "chapter; the bracketed lines where the manuscript of Part II breaks off are his. The tabs run from 1 to 16: " +
+        "Gogol's Preface, the eleven chapters of Part I and the four of Part II, each title giving its Part and " +
+        "chapter. Not included: John Cournos's Introduction and the preparer's note.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 16 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "Author's Preface", from: 1, to: 1 },
+      { n: 2, label: "Part I", from: 2, to: 12 },
+      { n: 3, label: "Part II", from: 13, to: 16 },
+    ],
+    titleOf: (n) => (n === 1 ? "Author's Preface" : n <= 12 ? "Part I, Chapter " + toRoman(n - 1) : "Part II, Chapter " + toRoman(n - 12)),
+    minChars: 800,
+  },
   "diaz-conquest-new-spain": {
     title: "The True History of the Conquest of New Spain",
     author: "Bernal Díaz del Castillo",
@@ -33376,6 +33530,1260 @@ const BOOKS = {
       [/^<blockquote>\n<p>OR,<\/p>\n<\/blockquote>\n<p>Reflections on the State/g, "<p>Or, Reflections on the State",
        "the Verses: the subtitle under the head"],
     ],
+  },
+
+  "igor-tale": {
+    title: "The Tale of Igor's Campaign",
+    subtitle: "The Tale of the Armament of Igor, A.D. 1185: A Russian Historical Epic",
+    author: "Unknown",
+    translator: "Leonard A. Magnus",
+    edition: "The Tale of the Armament of Igor, A.D. 1185: A Russian Historical Epic, edited and translated by Leonard A. Magnus, with revised Russian text, translation, notes, introduction and glossary, Oxford University Press, London, 1915",
+    /* The poem tells of the campaign of 1185 and speaks of Yaroslav of Galicia (died 1187) as living; it is dated
+       by that to the years just after the campaign. Its date and its authenticity have both been disputed, and the
+       About page says so. */
+    written: "c. 1185–1187",
+    year: 1185,
+    /* ---------- THE LICENCE ----------
+       Leonard Arthur Magnus was born in 1879 and died in 1924 (Wikidata Q23719265); his translation was published in
+       London in 1915. It is in the public domain in the United States (published before 1931) and wherever the term
+       is the author's life plus seventy years or less. The poem is anonymous and of the 12th century.
+       ---------- WHAT IS TAKEN ----------
+       The translation of the poem (pp. 1–24 of the printing), in Magnus's three parts and his numbered sections.
+       NOT taken: the introduction, the chronicle and the notes, the glossary, the Russian text on the facing pages
+       (`parity: 1`; no scan reads its Cyrillic reliably), and the footnotes. Three scans of the one printing are
+       voted (Toronto twice, and a third copy). */
+    rights:
+      "Public domain. The poem is anonymous and of the 12th century. Leonard A. Magnus's translation was published in " +
+      "London in 1915, and Magnus died in 1924, so it is in the public domain in the United States and in countries " +
+      "where copyright lasts for the author's life plus 70 years or less.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/taleofarmamentof00magnuoft",
+    about: [
+      "The Tale of Igor's Campaign is the most famous poem of early Rus'. It tells of a small, failed raid: in the " +
+        "spring of 1185 Igor Svyatoslavic, prince of Novgorod-Seversk, rode out against the Polovtsy of the steppe, " +
+        "was beaten on the river Kayala and taken prisoner, and later escaped home. The poet makes of it a lament for " +
+        "the quarrels of the Russian princes, which left the land open to its enemies, and an appeal to them to unite.",
+      "The poem is known from a single manuscript, found in the 1790s and printed in 1800; the manuscript itself was " +
+        "lost when Moscow burned in 1812. Its date and even its authenticity have been argued over ever since, though " +
+        "most scholars hold it to be a work of the late 12th century.",
+      "Leonard A. Magnus (1879–1924), a British scholar of Russian, published this translation with his own edition " +
+        "of the Russian text in 1915. His English keeps the poem's strangeness: the singer Boyan, the omens of the " +
+        "darkened sun, Yaroslavna's lament on the walls of Putivl' as she calls on the wind, the Dnepr and the sun. " +
+        "Words in square brackets are his own additions to make the sense. Magnus marks the stress of every Russian " +
+        "name and writes č, š and ž with a háček (Pólovtsy, Končák); here the names are printed in plain letters, and " +
+        "his footnotes, introduction and Russian text are not included.",
+    ],
+    /* WHAT THE VOTE LEAVES (Dec 2026), each read off the page images of the Toronto (Robarts) scan.
+       1. THE HEADS. The engine reads a numeral alone on its row, or a head in small capitals run into the line under
+       it, as prose; each is set as the printed head, in the printed order. */
+    reFixes: [
+      [/<p>V\. THE ARRIVAL OF VSEVOLOD SVYATOSLAVIC\. \/ /g, '<p class="bk-head">V. The Arrival of Vsevolod Svyatoslavic</p>\n<p>', "I.V: its head, run into the first line"],
+      [/<p class="bk-head">VI\. Igors March<\/p>/g, '<p class="bk-head">VI. Igor\'s March</p>', "I.VI: the head prints IGOR'S"],
+      [/<p>XI\.<\/p>\n<p>THE EXALTATION OF VSEVOLOD SVYATOSLAVIC\.<\/p>/g, '<p class="bk-head">XI. The Exaltation of Vsevolod Svyatoslavic</p>', "I.XI: its numeral and title on two rows, read as prose"],
+      [/<p class="bk-head">XII\. The Feats of Oleg Svyatoslavic\.f<\/p>/g, '<p class="bk-head">XII. The Feats of Oleg Svyatoslavic</p>', "I.XII: a footnote mark (†) after the head"],
+      [/<p class="bk-head">XIII\. The Third Day S Battle<\/p>/g, '<p class="bk-head">XIII. The Third Day\'s Battle</p>', "I.XIII: the head prints DAY'S"],
+      [/<p class="bk-head">III\. The Consequences of Igor S Defeat<\/p>/g, '<p class="bk-head">III. The Consequences of Igor\'s Defeat</p>', "II.III: the head prints IGOR'S"],
+      [/<p>IV\. THE DREAM OF SVYATOSLAV VSEVOLODIC\.<\/p>/g, '<p class="bk-head">IV. The Dream of Svyatoslav Vsevolodic</p>', "II.IV: its head, read as prose"],
+      [/<p>VI\. THE LAMENT OF SVYATOSLAV VSEVOLODIC\.<\/p>/g, '<p class="bk-head">VI. The Lament of Svyatoslav Vsevolodic</p>', "II.VI: its head, read as prose"],
+      [/<p class="bk-head">VII\. The Appeal to the Princes\. \(1\) to Vsevolod Yurevltf of Suzdal<\/p>/g, '<p class="bk-head">VII. The Appeal to the Princes</p>\n<p class="bk-head">(1) To Vsevolod Yurevic of Suzdal\'</p>', "II.VII: its head and first sub-head run together"],
+      [/<p class="bk-head">\(2\) to Rurik and David Rostislavic<\/p>/g, '<p class="bk-head">(2) To Rurik and David Rostislavic</p>', "II.VII (2): the head's case"],
+      [/ \(3\) To YAROSLAV VLADIMIRKOVI OF GALICIA\.<\/p>/g, '</p>\n<p class="bk-head">(3) To Yaroslav Vladimirkovic of Galicia</p>', "II.VII (3): its head, run onto the paragraph above"],
+      [/ \(4\) To ROMAN AND MSTISLAV ROSTISLAVI&amp; /g, '</p>\n<p class="bk-head">(4) To Roman and Mstislav Rostislavic</p>\n<p>', "II.VII (4): its head, run between two paragraphs"],
+      [/ ov \(6\) REMINISCENCE OF IZYASLAV VA8II\/KOVI&amp; /g, '</p>\n<p class="bk-head">(6) Reminiscence of Izyaslav Vasil\'kovic</p>\n<p>', "II.VII (6): its head, run between two paragraphs, with a speck"],
+      [/ The trumpets of Gorodno blare\. and the princes\.<\/p>\n<p class="bk-head">And the Princes<\/p>/g, ' The trumpets of Gorodno blare.</p>\n<p class="bk-head">VIII. Reproach to Yaroslav Vsevolodic and the Princes</p>', "II.VIII: its head on two rows, the first read into the paragraph above"],
+      [/ \(1\) OF Vseslav BiiVACisLAvic\.f<\/p>\n<p class="bk-head">IX\. Reminiscences\. \(1\) of Vsesla\.v<\/p>/g, '</p>\n<p class="bk-head">IX. Reminiscences</p>\n<p class="bk-head">(1) Of Vseslav Bryacislavic</p>', "II.IX: its head and sub-head, read twice and out of order"],
+      [/ \(2\) OF Saint Vladimir\.<\/p>\n<p class="bk-head">\(2\) of Saint Vladimir<\/p>/g, '</p>\n<p class="bk-head">(2) Of Saint Vladimir</p>', "II.IX (2): its head, read twice"],
+      [/<p class="bk-head">X\. The Lamb Nt of Yaroslavna<\/p>/g, '<p class="bk-head">X. The Lament of Yaroslavna</p>', "II.X: LAMENT, the E read as a space"],
+      [/<p>\(1\) The mourners sing on the Danube\.<\/p>/g, '<p class="bk-head">(1) The Mourners Sing on the Danube</p>', "II.X (1): its head"],
+      [/<p class="bk-head">\(2\) Thb Incantation of the Wind<\/p>/g, '<p class="bk-head">(2) The Incantation of the Wind</p>', "II.X (2): THE, its E read as b"],
+      [/<p class="bk-head">\(3\) the Incantation of the Water<\/p>/g, '<p class="bk-head">(3) The Incantation of the Water</p>', "II.X (3): the head's case"],
+      [/<p class="bk-head">\(4\) the Incantation of the Sun<\/p>/g, '<p class="bk-head">(4) The Incantation of the Sun</p>', "II.X (4): the head's case"],
+      [/ \(5\) To ING ?VAR AND VSEVOLOD YAROSLAVIC\.<\/p>/g, '</p>\n<p class="bk-head">(5) To Ingvar and Vsevolod Yaroslavic</p>', "II.VII (5): its head, run onto the paragraph above"],
+      [/<p>II\. \(1\) IGOR SPEAKS WITH THE RIVER DONETS\.<\/p>/g, '<p class="bk-head">II</p>\n<p class="bk-head">(1) Igor Speaks with the River Donets</p>', "III.II: its numeral and sub-head, read as prose"],
+      [/ \(2\) RE\s?COLLECTION OF ROSTISLAV VSEVOLODIC, /g, '</p>\n<p class="bk-head">(2) Recollection of Rostislav Vsevolodic</p>\n<p>', "III.II (2): its head, run between two paragraphs"],
+      [/ bowed low to earth\. in\.<\/p>\n<p class="bk-head">\(1\) the Pursuit After I'gor<\/p>/g, ' bowed low to earth.</p>\n<p class="bk-head">III</p>\n<p class="bk-head">(1) The Pursuit After Igor</p>', "III.III: its numeral read into the line above (in.)"],
+      [/ \(2\) THE CONVERSATION OF GZAK AND KoNCAK\.<\/p>/g, '</p>\n<p class="bk-head">(2) The Conversation of Gzak and Koncak</p>', "III.III (2): its head, run onto the paragraph above"],
+      [/ Amen,<\/p>\n<p class="bk-head">Amen<\/p>\n<p>f The re\S{0,2}arrangement[\s\S]*$/g, '</p>\n<p>Amen.</p>', "III, the end: AMEN., and the editor's footnote on p. 24 after it"],
+      /* 2. FOOTNOTES THE ENGINE LEFT IN THE TEXT (the poem's few notes are Magnus's pointers to his own; none is taken) */
+      [/ f Grandfather of Igor\./g, "", "I.XII: the footnote “† Grandfather of Igor.”"],
+      [/ f For reconstruction of this passage vide page 24\./g, "", "II.IX: the footnote “† For reconstruction of this passage vide page 24.”"],
+      [/(?<=Oh fierce bull) (?=\[\?\])/g, " ", "I.XI: the footnote mark after “bull” (the engine drops the mark; the space is the row's)"],
+      /* 3. NAMES. Magnus marks the stress of every Russian name with an acute and writes č, š, ž with a háček (Íg-oŕ,
+         Pólovtsy, Končák); the scans read the marks as digits, letters or nothing. They are given here in plain letters,
+         as most of the scans read them, and the About page says so; these rows mend what a mark broke. */
+      [/P61ovt[s8]y/g, "Polovtsy", "Pólovtsy, ó read as 61"],
+      [/\bPol6tsk\b/g, "Polotsk", "Polótsk, ó read as 6"],
+      [/\bSvyatosldv\b/g, "Svyatoslav", "Svyatosláv, á read as d"],
+      [/\bSvyatoslavi[CSe]\b/g, "Svyatoslavic", "Svyatoslávič, č read as C, S or e"],
+      [/\bIgof\b/g, "Igor", "Ígoŕ, ŕ read as f"],
+      [/\[got\b/g, "Igor", "Ígoŕ, Í read as ["],
+      [/\bBoy tin\b|\bBoydn\b/g, "Boyan", "Boyán, án read as tin or dn"],
+      [/\bRedely a\b/g, "Redelya", "a space read inside the name"],
+      [/\bPutivT/g, "Putivl'", "Putívl', l' read as T"],
+      [/\bVoles\b/g, "Veles", "Vélés, é read as o"],
+      [/\bOJgovici\b|\bOlgovicl\b/g, "Olgovici", "Ólgoviči, l read as J, i as l"],
+      [/\bPolovcm\b/g, "Polovcin", "Polóvčin, in read as m (the JHU scan reads Polovéin)"],
+      [/\bClog\b/g, "Oleg", "Olég, read as Clog"],
+      [/\bVyac'esltivic'/g, "Vyaceslavic", "Vyačeslávič, its marks read as ' and ti"],
+      [/\bDaXbog\b|\bDabog\b/g, "Dazbog", "Dažbog, ž read as X or lost (the JHU scan reads Dazbog)"],
+      [/\bTroydn\b|\bTroyau\b/g, "Troyan", "Troyán, án read as dn or au"],
+      [/\bBryaSislav\b/g, "Bryacislav", "Bryáčislav, č read as S"],
+      [/\bVast 1'ko\b/g, "Vasil'ko", "Vasíl'ko, íl read as t 1"],
+      [/\bKoby\/ik\b|\bKobydk\b/g, "Kobyak", "Kobyák, á read as /i or d"],
+      [/\bSloviitic\b/g, "Slovutic", "Slovútič, ú read as ii"],
+      [/\bPirogoSc\b/g, "Pirogosc", "Pirogóšč, its marks read as S"],
+      [/\bTmutarokaii\b/g, "Tmutarokan", "Tmutarokán, n read as ii"],
+      [/\bTmutarakaii\b/g, "Tmutarakan", "Tmutarakáń, n read as ii"],
+      [/\bTmutorokari\b/g, "Tmutorokan", "Tmutorokán, n read as ri"],
+      [/\bKonc(?:dk|tik)\b|\bKoneak\b|\bKoNCAK\b/g, "Koncak", "Končák, á read as d or ti, č as e"],
+      [/\bDvind\b/g, "Dvina", "Dviná, á read as d"],
+      [/\bPereydslavl'/g, "Pereyaslavl'", "Pereyáslavl', á read as d"],
+      [/\bKayAls\b/g, "Kayala", "Kayála, read as KayAls"],
+      [/\btheJight\b/g, "the light", "the page sets “thelight” close; l read as J"],
+      [/\bCernlgov V with\b/g, "Cernigov with", "Černígov: the háček read as a V on the line, í as l"],
+      [/\bVseVolodiS\b/g, "Vsevolodic", "Vsévolodič, é read as V, č as S"],
+      [/\bVseVolod\b/g, "Vsevolod", "Vsévolod, é read as V"],
+      [/\bVse'slav\b/g, "Vseslav", "Vséslav, é read as e'"],
+      [/\bOle'g's\b/g, "Oleg's", "Olég's, é read as e'"],
+      [/\bIgorevic'/g, "Igorevic", "Ígorevič, č read as c'"],
+      [/\bYaroslavie\b/g, "Yaroslavic", "Yaroslávič, č read as e"],
+      [/\bSulA\b/g, "Sula", "Sulá, read as SulA"],
+      [/\bTetra\b/g, "Tatra", "Tátra, á read as e"],
+      /* 4. THE REST: a word a scan misread and the vote kept */
+      [/\bbic west\b/g, "blowest", "“wherefore, Master, blowest thou with violence?”: read as bic west"],
+      [/\bnest\., by in glorious\b/g, "nest., by inglorious", "the page's “in-glorious” broken at a line end (the JHU scan reads inglorious)"],
+      [/\[theis banners\]/g, "[their banners]", "their, s for r"],
+      [/\bto and for at the hafts\b/g, "to and fro at the hafts", "fro, its letters transposed"],
+      [/\bcounsel counsel\. them\b/g, "counsel counsel them", "a speck read as a stop"],
+      [/lands\.<\/p>\n<p>But the princes themselves forged discord/g, "lands. But the princes themselves forged discord", "II.II: one paragraph on the page (p. 11), broken by the engine at a line end"],
+      [/\bhereafter the the young\b/g, "hereafter the young", "III.V: “the the”, doubled across a line end on p. 24"],
+      [/<p>But the on trackless roads/g, "<p>But the Polovtsy on trackless roads", "I.VII: “Pólovtsy” lost by every scan where a reader's pencil bracket crosses it (p. 5)"],
+      [/(?<=omen\.<\/p>\n<p>)I wish," he said/g, '"I wish," he said', "I.IV: the opening quotation mark, lost at the paragraph's indent"],
+      [/(?<=Russian land\.) \\ (?=Oh, far)/g, " ", "II.I: a reader's pencil bracket after “land.” (p. 10), read as a backslash"],
+      [/(?<=from the Don and the sea) \/ (?=and from)/g, " ", "I.IX: a pencil stroke read as a slash"],
+      [/Thus 'it was/g, "Thus it was", "a speck before “it” read as a quotation mark"],
+      [/foundered his abundance in, the bed/g, "foundered his abundance in the bed", "a speck read as a comma"],
+      [/(?<=Russian land without Igor!') V\. Igor's return to Russia\./g, "", "III.IV: the next head, read twice"],
+      [/(?<=over the sea! ") f(?=<\/p>)/g, "", "II.X (3): a footnote mark after the paragraph"],
+      [/Polovtsy,-but/g, "Polovtsy,—but", "the printed dash, read as a hyphen"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Part",
+    chapters: [1, 2, 3],
+    titleOf: (n) => ["Part I", "Part II", "Part III"][n - 1],
+    minChars: 1500,
+    ocr: {
+      opt: { noteRatio: 0.8, verseInd: 1.7, headExempt: /^PART\b/i, parity: 1,
+        runHead: /T\S{0,2}\s?[EK]\s+TA\S{1,3}\s+O|EXP|EXF|KXP|ARMAMENT/i, runHeadOnly: true,
+        preHead: /^\W*\S{3,4}\s+SVYATOSLA/ },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      tokenFix: (t) => t,
+      witnesses: [
+        { url: "https://archive.org/download/taleofarmamentof00magnuoft/taleofarmamentof00magnuoft_djvu.xml", from: 83, to: 127 },
+        { url: "https://archive.org/download/taleofarmamento00magn/taleofarmamento00magn_djvu.xml", from: 83, to: 127 },
+        { url: "https://archive.org/download/bib_fict_1857338/bib_fict_1857338_djvu.xml", from: 87, to: 131 },
+      ],
+      starts: [[83, 1], [99, 2], [121, 3]],
+      // the heads' numerals, which the engine's title case writes "Iii.", and the word after them
+      post: (got) => got.map((c) => Object.assign({}, c, { html: c.html.replace(/<p class="bk-head">([IVXivx]+)\. (\w)/g, (m, r, w) => '<p class="bk-head">' + r.toUpperCase() + ". " + w.toUpperCase()) })),
+    },
+  },
+
+  "avvakum-life": {
+    title: "The Life of the Archpriest Avvakum",
+    // the title page's own words (leaf 7): "The Life of the Archpriest Avvakum by Himself"
+    subtitle: "By Himself",
+    author: "Avvakum Petrov",
+    translator: "Jane Harrison and Hope Mirrlees",
+    edition: "The Life of the Archpriest Avvakum by Himself, translated from the seventeenth-century Russian by Jane Harrison and Hope Mirrlees, with a preface by Prince D. S. Mirsky, Leonard and Virginia Woolf at the Hogarth Press, London, 1924",
+    /* Mirsky's preface: the Life "is dated, from internal evidence, 1672 or 1673"; his chronological table: "c. 1673.
+       Avvakum writes his Life." */
+    written: "c. 1672–1673",
+    year: 1672,
+
+    /* ---------- THE LICENCE ----------
+       THE GROUND IS THE PUBLICATION DATE: the translation was published in London in 1924 (the title page), before
+       1931, so it is in the public domain in the United States. Jane Harrison died in 1928 and D. S. Mirsky in 1939,
+       but HOPE MIRRLEES LIVED UNTIL 1978, so the translation stays in copyright where the term is the author's life
+       plus seventy years until the end of 2048, and the rights box says so. Avvakum wrote in the 1670s.
+       WHAT WAS LOOKED AT AND WHY THIS ONE: neither Wikisource nor Project Gutenberg holds this translation (Dec 2026).
+       The Internet Archive has ONE open scan of the 1924 printing (the General Theological Seminary's copy, OCR by
+       Tesseract 5.3); the two scans of the 1963 reprint are lending-library items and were not used. So the
+       `ocrvote` layout runs with a single witness (nothing to vote: the engine's repairs and these rows only),
+       reading the OCR's own lines (`ocrLines`: the pages are curved, and regrouped by height a line's last words
+       fell into the row below) and the running heads by their words (`runHead`).
+       ---------- WHAT IS TAKEN ----------
+       Mirsky's preface (with his signature, place and date) and the whole of the Life. NOT taken: the dedication to
+       A. M. Remizov and S. P. Remizova-Dowgiello, Mirsky's chronological table (its first page is a column of dates
+       the OCR read out of order), and the translators' footnotes, which the engine drops with the foot of the page
+       (87 rows). The Life is one unbroken text in the printing; its parts here are Folio's (`cuts`), at the turns of
+       Avvakum's story, each tab naming its years from Mirsky's table. */
+    rights:
+      "Public domain in the United States, with one limit. Avvakum wrote his Life in the 1670s. Jane Harrison and Hope " +
+      "Mirrlees's translation, with D. S. Mirsky's preface, was published by the Hogarth Press in London in 1924, and is " +
+      "in the public domain in the United States as a work published before 1931. Jane Harrison died in 1928 and Mirsky " +
+      "in 1939, but Hope Mirrlees lived until 1978, so the translation remains in copyright until the end of 2048 in " +
+      "countries that protect a work for seventy years after its author's death. The dedication, Mirsky's chronological " +
+      "table and the translators' footnotes are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/bwb_C0-ARS-081",
+    about: [
+      "<b>Avvakum Petrov</b> (1620 or 1621–1682) was a parish priest from the country near Nizhny Novgorod who rose to " +
+        "be an archpriest, served in Moscow in the church of his confessor Ivan Neronov, and became the most stubborn opponent of the " +
+        "Patriarch Nikon's reform of the Russian Church. From the 1650s Nikon brought the Russian service books and rites " +
+        "into line with the Greek: the sign of the cross with three fingers instead of two, the triple Alleluia, the new " +
+        "spelling of the name of Jesus. To Avvakum and those who thought like him every one of these changes was a " +
+        "betrayal of the true faith, which Russia alone had kept. The quarrel split the Church: those who held to the old " +
+        "books and rites became the Old Believers, and Avvakum is their most honoured martyr.",
+      "He tells his own story here. He was exiled to Siberia in 1653 with his wife and children and spent years in " +
+        "Dauria, beyond Lake Baikal, with the expedition of the governor Athanasius Pashkov, who beat and starved him; was " +
+        "recalled to Moscow, where the Tsar Alexis received him kindly; was exiled again, to Mezen in the far north, for " +
+        "refusing to submit; was condemned and unfrocked by the Church Council of 1666–1667; and was sent to Pustozersk, " +
+        "a fortress near the Arctic coast, where he spent the rest of his life in a pit dug in the earth. He wrote the Life " +
+        "there, at the bidding of his confessor and fellow prisoner, the monk Epiphanius, about 1672 or 1673. In 1682 he " +
+        "and his companions were burnt at the stake.",
+      "<b>The book</b> is often called the first Russian autobiography and a landmark of Russian prose. Avvakum wrote in the spoken " +
+        "language of his day rather than in the bookish Church Slavonic, and the Life moves from scripture and polemic to " +
+        "the plainest talk of a man suffering, joking and quarrelling with his enemies, his God and himself. Its opening " +
+        "pages argue, from Dionysius the Areopagite and Athanasius, the doctrine of the old books; as Mirsky's preface " +
+        "advises, a reader may begin instead at the words <i>I was born</i>.",
+      "<b>This translation</b> is by the classical scholar Jane Harrison (1850–1928) and the poet and novelist Hope " +
+        "Mirrlees (1887–1978), who studied Russian together in Harrison's last years, and it was published in 1924 " +
+        "by Leonard and Virginia Woolf at the Hogarth Press. The preface is by the critic Prince D. S. Mirsky, who sets the " +
+        "Life in its history: the reform, the Schism and the Old Believers. The translators keep Avvakum's own turns of " +
+        "speech in an English coloured by the Authorised Version.",
+      "<b>How it is divided.</b> The Life has no chapters: it is one unbroken text. The parts here are Folio's, cut at " +
+        "the turns of the story, and each tab names its years, which are taken from the chronological table in this " +
+        "edition. The first part is Mirsky's preface.",
+      "<b>How this text was made.</b> No transcription of this translation exists, and only one scan of the 1924 printing " +
+        "is open, so the text was read from that scan's machine reading (OCR), with the scanner's commonest misreadings " +
+        "corrected by rule. A misreading that is itself a real word can survive. The dedication, Mirsky's chronological " +
+        "table and the translators' footnotes are not included.",
+    ],
+    layout: "ocrvote",
+    chapterWord: "Part",
+    chapters: [1, 2, 3, 4, 5, 6],
+    /* Folio's tabs: the Preface's printed head, then the Life's runs of years, from Mirsky's chronological table
+       (exiled to Siberia 1653, Pashkov's campaign in Dauria 1656–1662, back in Moscow and exiled to Mezen 1664,
+       sentenced by the Synod 1667, brought to Pustozersk December 1667). */
+    titleOf: (n) => ["Preface", "To 1653: The Old Books, and the First Persecutions", "1653–1662: Tobolsk and Dauria",
+      "1662–1664: The Journey Back", "1664–1667: Moscow, Mezen and the Synod", "1667 Onwards: Pustozersk"][n - 1],
+    minChars: 1500,
+    reFixes: [
+      [/<p class="bk-head">D\. \$8\. Mirsky<\/p>/g, "<p>D. S. Mirsky.</p>", "the preface's signature (p. 30), read as a head; the page prints D. S. MIRSKY."],
+      [/<p>ABBAYE DE PonticNny \(YONNE\), August 1924\.<\/p>/g, "<p>Abbaye de Pontigny (Yonne), August 1924.</p>", "the preface's place and date (p. 30), in small capitals on the page"],
+      /* THE SCAN'S COMMONEST MISREADINGS, by rule. The pencil strokes in the scanned copy's margins, read as \ } / _ and
+         set into the line; the book prints none of these characters. */
+      [/\s*[\\}_]+\s*(?=[.,;:!?’”)])/g, "", "a pencil stroke in the margin, read as \\ } or _ before a stop"],
+      [/(?<=\w)[\\}_]+(?=\w)/g, " ", "a pencil stroke read between two words"],
+      [/\s*[\\}_]+\s*/g, " ", "a pencil stroke in the margin, read as \\ } or _"],
+      [/(?<=[a-z.,;:!?”’])\/ ?(?=\w|“|‘)/g, " ", "a pencil stroke read as / between two words"],
+      [/ \/ /g, " ", "a pencil stroke read as /"],
+      /* the face's capital T, whose serif the OCR reads as an opening quotation mark (‘The, ‘This, ‘T'sar) */
+      [/‘T(?=[a-z’'])/g, "T", "a capital T read with a quotation mark before it"],
+      [/“‘(?=[A-Z])/g, "“", "an opening double quotation mark read as two marks"],
+      [/‘‘/g, "“", "an opening double quotation mark read as two single ones"],
+      /* the italic of Avvakum's quotations from Dionysius, whose i and s the OCR reads as t, z, 1 and w */
+      [/\b(?:ts|zs|1s)\b/g, "is", "italic is, read as ts, zs or 1s"],
+      [/\bwt\b/g, "it", "italic it, read as wt"],
+      [/\bLzfe\b/g, "Life", "italic Life, read as Lzfe"],
+      /* THE REST, each read off the page images of the scan: the pencil marks of a reader down both margins, read
+         as quotation marks, stops, + or letters, and the misreadings a single scan cannot outvote. */
+      [/ ['‘’] (?=\S)/g, " ", "a pencil speck read as a quotation mark standing alone between words (10 places)"],
+      [/ ‘(?=(?:shall|clad|and his|though|how he|will, helping|doing|baggage|continue|hide|children|time as|bread|dearly|concerning|convicts|felt|smooth|hap|cut out|he hada|laid down)\b)/g, " ", "a pencil speck at the start of a line read as an opening quotation mark (22 places)"],
+      [/‘foshua/g, "Joshua", "italic J read as f, with a speck before it"],
+      [/(?<=“Bless me”, said he, )‘and pray/g, "“and pray", "the opening double quotation mark, read as single"],
+      [/ 'placed its fingers/g, " placed its fingers", "a speck"],
+      [/It’ 's a hopeless/g, "It’s a hopeless", "the apostrophe read twice"],
+      [/Muscovite \(, tradition\. Butit/g, "Muscovite tradition. But it", "pencil marks in the margin; the space lost"],
+      [/\bliberal’ reforms/g, "liberal reforms", "a speck"],
+      [/\bhad’ not\b/g, "had not", "a speck"],
+      [/\bwould‘be\b/g, "would be", "a speck"],
+      [/\bI\/was\b/g, "I was", "a pencil stroke read as a slash"],
+      [/\bIt\. is unnecessary/g, "It is unnecessary", "a speck read as a stop"],
+      [/Nicholas I\. there\. began/g, "Nicholas I. there began", "a speck read as a stop"],
+      [/(?<=Christ)!\+ (?=Forgive)/g, "! ", "a footnote mark read as +"],
+      [/(?<=Amen)\.\+ (?=So be it)/g, ". ", "a footnote mark read as +"],
+      [/(?<=forgiven,) \+ (?=and for my children)/g, " ", "a pencil mark read as +"],
+      [/(?<=something else!)\) (?=That death)/g, " ", "a pencil mark read as a bracket"],
+      [/order was given to han my two sons/g, "order was given to hang my two sons", "the g under a pencil stroke"],
+      [/were weak\+ linga and never thought them to lay hold on\. the crowns/g, "were weaklings and never thought them to lay hold on the crowns", "“weak-lings”, broken at a line end under pencil marks"],
+      [/ Repent as ye sit theré, /g, " Repent as ye sit there, ", "a pencil mark read as an accent"],
+      [/(?<=Christ’s) 1 Cf\. these words to the well-known passage in Tolstoy’s Confession\. (?=sake)/g, " ", "the footnote “Cf. these words to the well-known passage in Tolstoy’s Confession”, run into the text"],
+      [/(?<=the other sort are) 1 In the original manuscript this is in the writing of Epiphanius\.:/g, "", "the footnote “In the original manuscript this is in the writing of Epiphanius”, run into the text"],
+      [/(?<=myrrh and oil,) 1 In the original manuscript this is in the writing of Epiphanius,/g, "", "the same footnote, run into the text"],
+      [/(?<=much to be said) 3 (?=God forgive them)/g, "; ", "the semicolon read as 3"],
+      [/(?<=be done) 1 tina thereon Adam/g, "”. And thereon Adam", "the closing quotation mark and “And”, read as 1 tina"],
+      [/(?<=[.,]) 1 (?=should|wrote|and the children|began|had bartered|wished)| 1 (?=should marry|wrote out)/g, " I ", "I read as 1"],
+      [/\bjenough\b/g, "enough", "a pencil stroke before “enough” read as j"],
+      [/In the Day o Fudgement/g, "In the Day of Judgement", "italic f and J, read as a space and F"],
+      [/\beven lgh x fin the city\b/g, "even in the city", "pencil marks at the page's end and the next page's start"],
+      [/(?<=for the Son,) nia for the Holy Ghost/g, " uia for the Holy Ghost", "italic uia, read as nia"],
+      [/even unto ‘oc did not betray/g, "even unto death did not betray", "the word under a pencil stroke"],
+      [/supreme contempt Pp p p not only, for modern knowledge/g, "supreme contempt not only for modern knowledge", "pencil marks in the margin"],
+      [/\bPetro--vitch\b/g, "Petrovitch", "the line-end hyphen read twice"],
+      [/\bcon--viction\b/g, "conviction", "the line-end hyphen read twice"],
+      [/\bAthena-' sius\b/g, "Athanasius", "“Athana-sius”, broken at a line end under a pencil mark"],
+      [/\borthe-' doxy\b/g, "orthodoxy", "“ortho-doxy”, broken at a line end under a pencil mark"],
+      [/Lord’ssake\. Whoam I,adead dog/g, "Lord’s sake. Who am I, a dead dog", "the spaces lost"],
+      [/\bAs I was atilla priest\b/g, "As I was still a priest", "“still a”, read as one word"],
+      [/the devil would remp within him/g, "the devil would ramp within him", "ramp, a read as e"],
+      [/for the ee of two years as tho’ he hada tongue/g, "for the space of two years as tho’ he had a tongue", "“space” under a pencil stroke; the space lost"],
+      [/my bones began|“Then m bones began/g, "“Then my bones began", "y lost"],
+      [/went away enitychandel and I carried/g, "went away empty-handed, and I carried", "“empty-handed,” under a pencil stroke"],
+      [/And when the vhad searched/g, "And when they had searched", "under a pencil stroke"],
+      [/God’s sake forgive me—lI lied that day, and ‘I said, ‘“He is not here’’/g, "God’s sake forgive me—I lied that day, and I said, “He is not here”", "pencil marks in the margin read as l and quotation marks"],
+      [/thickness of aman\. I began to want to drink, aud I/g, "thickness of a man. I began to want to drink, and I", "the space lost; n read as u"],
+      [/\bisa matter of historical\b/g, "is a matter of historical", "the space lost"],
+      [/\bmondstery\b/g, "monastery", "a read as d"],
+      [/hanged him ona railing/g, "hanged him on a railing", "the space lost"],
+      [/out of tts wont/g, "out of its wont", "i read as t"],
+      [/\bttre de noblesse\b/g, "titre de noblesse", "italic titre"],
+      [/we allremember/g, "we all remember", "the space lost"],
+      [/their fathers andthe Russian/g, "their fathers and the Russian", "the space lost"],
+      [/For whom the ces loveth/g, "For whom the Lord loveth", "“Lord” under a pencil stroke (Hebrews 12:6)"],
+      [/sat on the erating with/g, "sat on the grating with", "g read as e"],
+      [/known by its frut\./g, "known by its fruit.", "i lost"],
+      [/old-established harmon was/g, "old-established harmony was", "y lost at the line end"],
+      [/to thrust at meand to beat/g, "to thrust at me and to beat", "the space lost"],
+      [/the eikon onthe sledge-rail/g, "the eikon on the sledge-rail", "the space lost"],
+      [/Knowing my own rgnorance/g, "Knowing my own ignorance", "i read as r"],
+      [/which i; unworthy one, desire/g, "which I, unworthy one, desire", "the capital and the comma"],
+      [/fell uponhim, but/g, "fell upon him, but", "the space lost"],
+      [/cares for usall\./g, "cares for us all.", "the space lost"],
+      [/if they werealive or dead/g, "if they were alive or dead", "the space lost"],
+      [/My wifeand children/g, "My wife and children", "the space lost"],
+      [/utilitarian and mami ecclesiastic/g, "utilitarian and mainly ecclesiastic", "mainly, read as mami"],
+      [/one first begany'to thaw/g, "one first began to thaw", "a speck"],
+      [/a prayer in the darknessjand, taking/g, "a prayer in the darkness and, taking", "a speck read as j"],
+      [/being in H\. eliopolis/g, "being in Heliopolis", "italic H, read apart"],
+      [/I fell'to crying/g, "I fell to crying", "a speck"],
+      [/\? T\. have been through them indeed and I found nothonly emptiness, and he who readeth under stands:/g, "? I have been through them indeed and I found nothing, only emptiness, and he who readeth understands:", "italic, under pencil marks: “noth-ing,” and “under-stands” broken at line ends"],
+      [/shelter from the waves ontheshore\./g, "shelter from the waves on the shore.", "the spaces lost"],
+      [/it suficeth me/g, "it sufficeth me", "f lost"],
+      [/waving and wasfcoloured with/g, "waving and was coloured with", "a speck read as f"],
+      [/took the priest azorus,/g, "took the priest Lazarus,", "L lost at the line start"],
+      [/from is throat/g, "from his throat", "h lost at the line start"],
+      [/Ivan and Pros copius/g, "Ivan and Procopius", "“Pro-copius”, broken at a line end under a pencil mark"],
+      [/my heart to palpitate, ee D I was dying/g, "my heart to palpitate, verily, I was dying", "“verily,” under a pencil stroke"],
+      [/to the scaffold, and ee ETUDE ee when/g, "to the scaffold, and when", "pencil marks at the foot of p. 127"],
+      [/Then they sat oc, I went away/g, "Then they sat down. I went away", "“down.” under a pencil stroke"],
+      [/straightway perform’ your office/g, "straightway perform your office", "a speck"],
+      [/When they at shorn him/g, "When they had shorn him", "had, read as at"],
+      [/preservers of prePetrine Russian/g, "preservers of pre-Petrine Russian", "the hyphen of “pre-Petrine” at the line end"],
+      [/communities of modern OldBelieverdom/g, "communities of modern Old Believerdom", "the space lost"],
+      [/Thus do 1, the archpriest/g, "Thus do I, the archpriest", "I read as 1"],
+      [/What must Ido\?/g, "What must I do?", "the space lost"],
+      [/\baiméd\b/g, "aimed", "a speck read as an accent"],
+      [/in his Léfe,/g, "in his Life,", "italic Life"],
+      [/business of théChurch/g, "business of the Church", "a speck; the space lost"],
+      [/one’s feet onthe brick floor/g, "one’s feet on the brick floor", "the space lost"],
+      [/\bThera-pont\b/g, "Therapont", "the line-end hyphen kept"],
+      [/(?<=with much violence of words, and) J sent/g, " I sent", "I read as J"],
+    ],
+    ocr: {
+      opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^CHAP/i, ocrLines: true, pencil: true,
+        runHead: /^\W{0,3}(?:T\S{1,3}[\s.,:-]*\S{3,5}[\s.,:-]*\S{1,3}\b|THE ARCHPRIEST|PREFACE|CHRONOLOGICAL TABLE$)/, runHeadNot: [11] },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      tokenFix: (t) => t,
+      witnesses: [
+        { url: "https://archive.org/download/bwb_C0-ARS-081/bwb_C0-ARS-081_djvu.xml", from: 11, to: 159 },
+      ],
+      starts: [[11, 1]],
+      post: (got, BOOK) => cutPost(got, BOOK),
+      cutDrop: [["CHRONOLOGICAL TABLE OF THE LIFE AND TIMES OF AVVAKUM", "Avvakum, archpriest, was bidden"]],
+      cuts: [[2, "Avvakum, archpriest, was bidden"], [3, "And I, too, while I was celebrating vespers"],
+        [4, "And then from the Nercha River we began to journey back"], [5, "So we reached Russian settlements"],
+        [6, "After scourging my friends, but not me"]],
+    },
+  },
+
+  "kliuchevsky-history-of-russia": {
+    title: "A History of Russia",
+    subtitle: "Volumes I–III",
+    author: "Vasily Kliuchevsky",
+    translator: "C. J. Hogarth",
+    edition: "A History of Russia, by V. O. Kluchevsky, late professor of Russian history in the University of Moscow, translated by C. J. Hogarth, volumes I–III, J. M. Dent & Sons, London, and E. P. Dutton & Co., New York, 1911–1913",
+    /* Kliuchevsky's Course of Russian History grew out of his Moscow lectures; Hogarth's three volumes are its first
+       three parts, printed in Moscow in 1904, 1906 and 1908. */
+    written: "1904–1908",
+    year: 1904,
+    /* ---------- THE LICENCE ----------
+       Kliuchevsky died in 1911 (Wikidata Q379584) and Charles James Hogarth in 1945 (Wikidata Q16944155, year only);
+       the three volumes were published in London in 1911, 1912 and 1913. Public domain in the United States (published
+       before 1931) and wherever the term is the author's life plus seventy years.
+       ---------- WHAT IS TAKEN, AND WHAT IS NOT ----------
+       Hogarth's first three volumes, to the reign of Tsar Alexis and the forerunners of Peter the Great. Volume IV
+       (Dent, 1926) has no scan on the Internet Archive (Dec 2026), and volume V (1931) is not yet in the public domain
+       in the United States (it will be on 1 January 2027); the shelf says so. Each volume is read off two or three
+       OCRs and voted word by word (`ocrvote`, `ocr.volumes`); two of the Internet Archive's items for volume I carry
+       the same OCR, so volume I has two witnesses. NOT taken: the contents, the index, the footnotes, and each
+       chapter's printed argument (a paragraph of topics under the head); the tab carries the argument's first topic,
+       shortened. */
+    rights:
+      "Public domain. Vasily Kliuchevsky died in 1911. C. J. Hogarth's translation of the first three volumes of his " +
+      "Course of Russian History was published in London in 1911, 1912 and 1913, and Hogarth died in 1945, so it is in " +
+      "the public domain in the United States and in countries where copyright lasts for the author's life plus 70 years " +
+      "or less. The footnotes and the index are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/AHistoryOfRussiaVolI",
+    about: [
+      "<b>Vasily Kliuchevsky</b> (1841–1911) was the most celebrated Russian historian of his age. The son of a village " +
+        "priest, he studied at Moscow under Sergei Solovyov and succeeded him in the chair of Russian history there, and " +
+        "his lectures were famous. His Course of Russian History, written up from those lectures and " +
+        "printed from 1904, is a history of the Russian people more than of its rulers: of how the land was settled, " +
+        "how its classes formed and how the state grew out of them.",
+      "Kliuchevsky divides the story into periods by where the Russian people lived and what they lived on: the Dnieper " +
+        "and its trade, under the princes of Kiev; the Upper Volga, its forests and its appanage princes; Great Russia " +
+        "gathered under Moscow, with the Tsar, the boyars and the service class; and the expansion that followed. " +
+        "These three volumes carry the story from the Ancient Chronicle and the settlement of the Eastern Slavs to the " +
+        "Period of Troubles, the Church schism and the eve of Peter the Great. He writes with a gift for the telling " +
+        "portrait, of Ivan IV, Tsar Alexis or Ordin-Nastchokin, and with an eye always on the life of the ordinary " +
+        "people.",
+      "<b>This translation</b> is by C. J. Hogarth, the English translator of Gogol and Dostoevsky, published " +
+        "by J. M. Dent in five volumes between 1911 and 1931. Only the first three are given here: no scan of the " +
+        "fourth is available, and the fifth, published in 1931, is not yet in the public domain in the United States. " +
+        "Hogarth's spellings of Russian names are kept (Kluchevsky on his title page; Rus, Pomiestie, Otchina); his " +
+        "footnotes, the chapters' printed summaries and the index are not included. The text is read from scans of the " +
+        "printed volumes and may contain errors the scans could not settle.",
+    ],
+    reFixes: [
+      [/<p>or “world” monasteries—Founders of desert monasteries—Wanderings and desert settlements of anchorites—The common life monastery\.<\/p>\n/g, "", "ch. 29 (II.X): the argument's last row, set back at the margin, read as prose"],
+      /* misreadings the vote kept, each a non-word one letter or one space from the word the sentence needs */
+      [/\badsolutely\b/g, "absolutely", "absolutely, misread"],
+      [/\bchonicler\b/g, "chronicler", "chronicler, misread"],
+      [/\bconventent\b/g, "convenient", "convenient, misread"],
+      [/\bcountiy\b/g, "country", "country, misread"],
+      [/\bdefore\b/g, "before", "before, misread"],
+      [/\bdehind\b/g, "behind", "behind, misread"],
+      [/\bdiffeient\b/g, "different", "different, misread"],
+      [/\bdrigandage\b/g, "brigandage", "brigandage, misread"],
+      [/\bedected\b/g, "elected", "elected, misread"],
+      [/\bexpeiienced\b/g, "experienced", "experienced, misread"],
+      [/\blandowneis\b/g, "landowners", "landowners, misread"],
+      [/\bpiivate\b/g, "private", "private, misread"],
+      [/\brepregentation\b/g, "representation", "representation, misread"],
+      [/\brigime\b/g, "regime", "regime, misread"],
+      [/\bsersonal\b/g, "personal", "personal, misread"],
+      [/\bsetve\b/g, "serve", "serve, misread"],
+      [/\bethnoraphical\b/g, "ethnographical", "ethnographical, misread"],
+      [/\bguondam\b/g, "quondam", "quondam, misread"],
+      [/\bjaigon\b/g, "jargon", "jargon, misread"],
+      [/\bpeiceptible\b/g, "perceptible", "perceptible, misread"],
+      [/\bcdterie\b/g, "coterie", "coterie, misread"],
+      [/\bcdteries\b/g, "coteries", "coteries, misread"],
+      [/\bbefoie\b/g, "before", "before, misread"],
+      [/\bboirow\b/g, "borrow", "borrow, misread"],
+      [/\baad\b/g, "and", "and, misread"],
+      [/\bintoa\b/g, "into a", "into a, misread"],
+      [/\bofa\b/g, "of a", "of a, misread"],
+      [/\btoa\b/g, "to a", "to a, misread"],
+      [/\ballin\b/g, "all in", "all in, misread"],
+      [/\bhehad\b/g, "he had", "he had, misread"],
+      [/\btothe\b/g, "to the", "to the, misread"],
+      [/\bknownin\b/g, "known in", "known in, misread"],
+      [/\battentionwas\b/g, "attention was", "attention was, misread"],
+      [/\blimiteditself\b/g, "limited itself", "limited itself, misread"],
+      [/\blando'wnership\b/g, "landownership", "landownership, misread"],
+      /* a compound hyphenated at a line end, joined by the engine: the hyphen is restored (Hogarth hyphenates these) */
+      [/\barmsbearing\b/g, "arms-bearing", "arms-bearing, broken at a line end"],
+      [/\bfootsoldiers\b/g, "foot-soldiers", "foot-soldiers, broken at a line end"],
+      [/\bsaltmakers\b/g, "salt-makers", "salt-makers, broken at a line end"],
+      [/\bnamedays\b/g, "name-days", "name-days, broken at a line end"],
+      [/\brestingplace\b/g, "resting-place", "resting-place, broken at a line end"],
+      [/\btaxpayment\b/g, "tax-payment", "tax-payment, broken at a line end"],
+      [/\bpeaceloving\b/g, "peace-loving", "peace-loving, broken at a line end"],
+      [/\bwhitefaced\b/g, "white-faced", "white-faced, broken at a line end"],
+      [/\boldtime\b/g, "old-time", "old-time, broken at a line end"],
+      [/\bnursegirl\b/g, "nurse-girl", "nurse-girl, broken at a line end"],
+      [/\bbooklearned\b/g, "book-learned", "book-learned, broken at a line end"],
+      [/\bhighmindedness\b/g, "high-mindedness", "high-mindedness, broken at a line end"],
+      [/\bfreethought\b/g, "free-thought", "free-thought, broken at a line end"],
+      [/\babovementioned\b/g, "above-mentioned", "above-mentioned, broken at a line end"],
+      [/\blandownersteward\b/g, "landowner-steward", "landowner-steward, broken at a line end"],
+      [/\bslavehomesteaders\b/g, "slave-homesteaders", "slave-homesteaders, broken at a line end"],
+      [/\bexcesspayers\b/g, "excess-payers", "excess-payers, broken at a line end"],
+      [/\btenancyagreement\b/g, "tenancy-agreement", "tenancy-agreement, broken at a line end"],
+      [/\btenancyagreements\b/g, "tenancy-agreements", "tenancy-agreements, broken at a line end"],
+      [/\bsaltboiling\b/g, "salt-boiling", "salt-boiling, broken at a line end"],
+      [/\bgoto rack\b/g, "go to rack", "the space lost"],
+      [/\bto bea taxpayer\b/g, "to be a taxpayer", "the space lost"],
+      [/\bseasons ona given\b/g, "seasons on a given", "the space lost"],
+      [/\bthe mem bers\b/g, "the members", "a space inside the word"],
+      [/(?<=[a-z])-<\/p>\n<p>(?=[a-z])/g, "", "a word broken at the foot of a page, read as two paragraphs (insti- tutions)"],
+      [/\bseven-teenth\b/g, "seventeenth", "the line-end hyphen kept"],
+      [/\binfringe-ments\b/g, "infringements", "the line-end hyphen kept"],
+      [/\bmenat-arms\b/g, "men-at-arms", "a hyphen lost"],
+      [/\bSeptember ist, 1648\b/g, "September 1st, 1648", "1st, read as ist"],
+      [/\bhalfz\. pound\b/g, "half a pound", "a read as z."],
+      [/\bno w’ay\b/g, "no way", "a speck"],
+      [/\byee versa\b/g, "vice versa", "vice, read as yee"],
+      [/\bthr ee-grivni\b/g, "three-grivni", "a space inside the word"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 53 }, (_, i) => i + 1),
+    titleOf: (n) => [
+      "The Two Points of View in the Study of History", "The Ancient Chronicle", "The Races of Southern Russia",
+      "The Settlement of the Eastern Slavs", "The Political Results of the Settlement", "The Policy of the Early Kievan Princes",
+      "Princely Rule and the Rota System", "The Results of the Rota System", "The Civil Order and the Russkaia Pravda",
+      "The Composition of the Russkaia Pravda", "The Church Ordinances", "The Second Period",
+      "The Colonisation of the Upper Volga", "Andrew Bogoliubski", "The Appanage System",
+      "The Importance of the Appanage Period", "Moscow Begins to Combine the Appanages", "The Muscovite Princes and Their Succession",
+      "Novgorod the Great",
+      "The Third Period", "The Growth of Political Self-Realisation", "The Muscovite Boyars", "The Boyars and the Tsar",
+      "The Oprichnina", "Ivan IV: A Character Sketch", "The Muscovite Official Class", "Pomiestie Land Tenure",
+      "The Results of the Pomiestie System", "The Monasteries and Their Lands", "How the Monasteries Acquired Their Lands",
+      "Monastic Landownership and the Peasantry", "The Attachment of the Peasantry", "The Administration of the Muscovite Empire",
+      "Changes in the Provincial Administration", "The Muscovite Administration and the Community",
+      "The Fourth Period", "The Classes in the Period of Troubles", "The Causes of the Period of Troubles",
+      "The Results of the Period of Troubles", "Foreign Policy under the New Dynasty", "The Little Russian Cossacks",
+      "The Internal Life of the Muscovite Empire", "The Centralisation of the Local Administrations",
+      "The Peasantry on Private Estates", "Masters and Serfs: the Zemski Sobor", "War and Finance", "Popular Risings",
+      "Western Influence", "The Reaction against Western Influence", "Nikon and the Church", "Tsar Alexis and Rtistchev",
+      "A. L. Ordin-Nastchokin", "Prince V. V. Golitzin",
+    ][n - 1],
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 19 },
+      { n: 2, label: "Volume II", from: 20, to: 35 },
+      { n: 3, label: "Volume III", from: 36, to: 53 },
+    ],
+    minChars: 4000,
+    ocr: {
+      opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^CHAP/i, argument: true, argHang: true, notSign: true },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      /* the primary scan's OCR reads the italic of the Russian terms with marks inside the word: italic m as "?n"
+         (po?niestie, na?niestnik), n as "?i" (krestia?iin, otchi?ia) and l as "/" (se/o, vo/ost, war/ike) */
+      tokenFix: (t) => t.replace(/(?<=[a-z])\?n(?=[a-z])/g, "m").replace(/(?<=[a-z])\?i(?=[a-z])/g, "n").replace(/(?<=[a-z])\/(?=[a-z])/g, "l"),
+      /* WHAT THE VOTE LEAVES, mended per chapter:
+         1. THE ARGUMENT, set with a hanging indent in the body's type, is read as the chapter's head by `argHang`
+            (.claude/ocr-vote.js) and dropped with it.
+         2. A RUNNING HEAD READ INTO THE PAGE'S FIRST LINE ("202 HISTORY OF RUSSIA was forced to retreat…"), set as a
+            head: the head's words go, and the line rejoins its paragraph (or opens one, after a stop).
+         3. THE GATHERING SIGNATURES at the foot of a page ("VOL. II. N"), set as heads: dropped. */
+      post: (got) => got.map((c) => {
+        let html = c.html;
+        html = html.replace(/<p class="bk-head">(?:[VY]ol[.,]?\s*)?[IVXil1\\, .]{0,8}\s*(?:\S{1,2}|&amp;)?<\/p>\n?/g, (m) => /^<p class="bk-head">[A-Z][a-z]{3,}/.test(m) ? m : "");
+        html = html.replace(/<\/p>\n<p class="bk-head">[\dIlYoO ]{1,5}History of Russia ?([^<]*)<\/p>/g, (m, rest) => !rest ? "</p>" : /^[a-z]/.test(rest) ? " " + rest + "</p>" : "</p>\n<p>" + rest + "</p>");
+        return Object.assign({}, c, { html });
+      }),
+      /* each volume: the Universal Library's scan (primary; its OCR is also the DLI item's, so that one is not used),
+         then the others; `starts` is the primary's leaf on which each chapter opens */
+      volumes: [
+        { witnesses: [
+            { url: "https://archive.org/download/AHistoryOfRussiaVolI/AHistoryOfRussiaVolI_djvu.xml", from: 9, to: 358 },
+            { url: "https://archive.org/download/in.ernet.dli.2015.79986/2015.79986.A-History-Of-Russia-Vol-I_djvu.xml", from: 16, to: 381 },
+          ],
+          starts: [[9, 1], [27, 2], [36, 3], [47, 4], [63, 5], [85, 6], [102, 7], [122, 8], [136, 9], [152, 10], [173, 11],
+            [190, 12], [211, 13], [229, 14], [247, 15], [262, 16], [280, 17], [302, 18], [327, 19]] },
+        { witnesses: [
+            { url: "https://archive.org/download/AHistoryOfRussiaVolII/AHistoryOfRussiaVolII_djvu.xml", from: 8, to: 329 },
+            { url: "https://archive.org/download/india.history.resource.87849/87849_djvu.xml", from: 10, to: 331 },
+            { url: "https://archive.org/download/bwb_S0-BAF-778_2/bwb_S0-BAF-778_2_djvu.xml", from: 9, to: 334 },
+          ],
+          starts: [[8, 20], [23, 21], [45, 22], [65, 23], [81, 24], [98, 25], [111, 26], [128, 27], [140, 28], [156, 29],
+            [176, 30], [204, 31], [226, 32], [249, 33], [272, 34], [295, 35]] },
+        { witnesses: [
+            { url: "https://archive.org/download/AHistoryOfRussiaVolIII/AHistoryOfRussiaVolIII_djvu.xml", from: 8, to: 383 },
+            { url: "https://archive.org/download/india.history.resource.91917/91917_djvu.xml", from: 10, to: 385 },
+            { url: "https://archive.org/download/in.ernet.dli.2015.173053/2015.173053.A-History-Of-Russia-Vol-iii_djvu.xml", from: 8, to: 383 },
+          ],
+          starts: [[8, 36], [32, 37], [54, 38], [71, 39], [98, 40], [120, 41], [137, 42], [157, 43], [174, 44], [200, 45],
+            [228, 46], [254, 47], [273, 48], [299, 49], [318, 50], [338, 51], [353, 52], [372, 53]] },
+      ],
+    },
+  },
+
+  "reed-ten-days": {
+    title: "Ten Days That Shook the World",
+    author: "John Reed",
+    /* NO `translator`: written in English. */
+    edition: "Boni and Liveright, New York, 1919",
+    written: "1918",
+    year: 1918,
+    /* ---------- THE LICENCE, AND WHY THIS SOURCE ----------
+       Reed wrote the book in New York in 1918 (the Preface is dated 1 January 1919) and Boni and Liveright
+       published it in March 1919; he died in Moscow in October 1920. Published in the United States before
+       1931, its author dead for more than a hundred years: public domain everywhere. THE TEXT IS PROJECT
+       GUTENBERG EBOOK 3076, an old etext (Norman Wolcott, corrected by Andrew Sly and Stefan Malte
+       Schumacher) that names no printing but follows the 1919 one page for page — its pictures are cited by
+       that printing's page numbers. It is taken because it is the WHOLE book: Wikisource holds a
+       scan-backed transcription of the 1919 printing
+       (`Index:John Reed - Ten Days that Shook the World - 1919, Boni and Liveright.djvu`), proofread from the
+       Preface to the end of chapter XII, but its Appendix is unproofread OCR for printed pp. 315–325 and not
+       transcribed at all after that (djvu 386–431 have no pages), and its work page transcludes only the
+       front matter. So the Wikisource pages are the WITNESS: the etext's twelve chapters, Preface and Notes
+       were compared word by word with one parse of djvu 7–385 (10 Dec 2026), and every difference that is a
+       slip of the etext is a row of `.claude/book-fixes/reed-ten-days.json` (lost hyphens, run-together and
+       split words, misspellings, a dropped word). The Appendix has no proofread witness; it is the etext's.
+       ---------- WHAT IS TAKEN, AND HOW ----------
+       `reedPrep` (see it): 26 sections — the Preface, Notes and Explanations, chapters I–XII and the twelve
+       Appendices to Chapters I–XII — with the etext's 17 notes under their chapters. The appendix
+       references the printing sets as raised figures are written out by the etext as "(See App. I, Sect.
+       2)" and are kept so. NOT taken: the 17 pictures (facsimiles of posters, proclamations and Reed's
+       passes) and the captions and translations printed with them, the title page and the contents. */
+    rights:
+      "Public domain worldwide. John Reed published Ten Days That Shook the World in New York in 1919 and died " +
+      "in 1920. The text is Project Gutenberg's transcription of the book, corrected against Wikisource's " +
+      "proofread transcription of the first edition (Boni and Liveright, 1919).",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/3076",
+    urls: ["https://www.gutenberg.org/cache/epub/3076/pg3076-images.html"],
+    layout: "pgchapters",
+    prep: "reed",
+    chapterHead: /<h3 class="won">([IVXL]+)<\/h3>/,
+    fixes: JSON.parse(fs.readFileSync(path.join(__dirname, "book-fixes", "reed-ten-days.json"), "utf8")),
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every
+       quotation in it was found in this text; the dates are the record's. */
+    about: [
+      "<b>Ten Days That Shook the World</b> is an American journalist's account of the October Revolution of " +
+        "1917, when the Bolsheviks took power in Petrograd. <i>This book is a slice of intensified history—history " +
+        "as I saw it</i>, John Reed begins, and it is a reporter's book: what he saw in the streets, the barracks " +
+        "and the meeting halls, and the posters, decrees and newspapers he gathered from the walls of the city. " +
+        "<i>In the struggle my sympathies were not neutral</i>, he admits, but he had tried <i>to see events " +
+        "with the eye of a conscientious reporter, interested in setting down the truth.</i>",
+      "The first chapters set the scene in the autumn of 1917: a Provisional Government under Kerensky, a war " +
+        "the soldiers would no longer fight, hunger in the cities, and the Soviets of workers' and soldiers' " +
+        "deputies swinging to the Bolsheviks and their slogan, <i>All Power to the Soviets!</i> Then Reed follows " +
+        "the rising itself, day by day: Smolny Institute, the headquarters of the Soviets; the night the Winter " +
+        "Palace was taken; the Congress of Soviets, where Lenin rose and said simply, <i>We shall now proceed to " +
+        "construct the Socialist order!</i>; the counter-attack of the yunkers (the officer cadets) and of " +
+        "Kerensky's Cossacks; the fighting in Moscow; and the struggle to make the new government work against " +
+        "the strike of the old officials. The dates are given in the Western calendar, thirteen days ahead of " +
+        "the one Russia then used, so the revolution of 25 October falls on 7 November.",
+      "Reed was born in Portland, Oregon, in 1887 and went to Harvard. He made his name reporting the Mexican " +
+        "Revolution and then the war in Europe, and in 1917 he travelled to Petrograd with his wife, the " +
+        "journalist Louise Bryant. He was there through the revolution, came home in 1918, and wrote the book in " +
+        "New York, where it was published in March 1919. He became a founder of one of the first American " +
+        "communist parties, returned to Russia, and died of typhus in Moscow in October 1920, aged 32; he is " +
+        "buried beside the Kremlin wall.",
+      "The book's portraits have lasted as well as its narrative. Lenin appears as <i>a strange popular " +
+        "leader—a leader purely by virtue of intellect; colourless, humourless, uncompromising and " +
+        "detached</i>, with <i>the power of explaining profound ideas in simple terms</i>. Reed is open about his " +
+        "side, yet he quotes the Bolsheviks' opponents at length, and the documents he reprints, from all " +
+        "parties, make up much of the book. <i>No matter what one thinks of Bolshevism</i>, he wrote, <i>it is " +
+        "undeniable that the Russian Revolution is one of the great events of human history.</i>",
+      "The text here is the first edition of 1919. It opens with Reed's Preface and his Notes and " +
+        "Explanations, a guide to the Russian parties, councils and committees named in the book; then the " +
+        "twelve chapters; then the Appendix, which collects the documents and notes for each chapter in turn and " +
+        "is given here as twelve sections. Where the narrative refers to the Appendix the reference is written " +
+        "out, as <i>(See App. I, Sect. 2)</i>. The footnotes are kept under each chapter. Not included: the " +
+        "title page, the contents, and the 17 pictures — facsimiles of posters, proclamations and Reed's own " +
+        "passes — with the captions and translations printed beside them.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 26 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Preface", "Notes and Explanations",
+      "I. Background", "II. The Coming Storm", "III. On the Eve", "IV. The Fall of the Provisional Government",
+      "V. Plunging Ahead", "VI. The Committee for Salvation", "VII. The Revolutionary Front", "VIII. Counter-Revolution",
+      "IX. Victory", "X. Moscow", "XI. The Conquest of Power", "XII. The Peasants’ Congress",
+      ...Array.from({ length: 12 }, (_, i) => "Appendix to Chapter " + toRoman(i + 1))][n],
+    parts: [
+      { n: 1, label: "The Book", from: 1, to: 14 },
+      { n: 2, label: "Appendix", from: 15, to: 26 },
+    ],
+    minChars: 1000,
+  },
+
+  "herzen-my-past-and-thoughts": {
+    title: "My Past and Thoughts",
+    subtitle: "The Memoirs of Alexander Herzen",
+    author: "Alexander Herzen",
+    translator: "Constance Garnett",
+    edition: "The Authorised Translation, Alfred A. Knopf, New York, 1924–1928 (six volumes)",
+    written: "1852–1868",
+    year: 1852,
+    /* ---------- THE LICENCE, AND WHY THIS SOURCE ----------
+       Herzen wrote the memoirs in London and abroad from 1852 to 1868 and died in 1870; they were first printed
+       whole in Russian at Berlin in 1921. Constance Garnett's translation of that edition was published in New
+       York by Alfred A. Knopf in six volumes (I–III 1924, IV 1925, V 1926, VI 1928; printed in Edinburgh by
+       T. and A. Constable); she died in 1946. Published in the United States before 1929, its translator dead
+       for more than seventy years: public domain in the United States and on life-plus-seventy. THE TEXT IS
+       PROJECT GUTENBERG'S SIX EBOOKS of that printing (76599, 78332, 78336, 78360, 78361, 78377, 2025–26),
+       each a volume, produced from page scans with the page numbers kept: the only complete transcription of
+       the translation (Wikisource has none).
+       ---------- WHAT IS TAKEN, AND HOW ----------
+       `herzenPrep` (see it): 77 sections — every chapter, appendix and separate piece of the six volumes, the
+       heads of the Parts and Sections on the section each opens — with Herzen's notes, Garnett's
+       ("Translator's Note") and the Russian edition's under the section that cites them. Volume VI ends with
+       Herzen's open letter to Michelet, The Russian People and Socialism (1851), which Garnett added to the
+       memoirs (her note to the volume says so); it is kept, as her edition prints it. NOT taken: the title
+       pages and contents, Garnett's Translator's Notes to Volumes I and VI, and Volume VI's Introduction,
+       Garnett's extracts from the reminiscences of Natalya Tuchkova-Ogaryova. */
+    rights:
+      "Public domain in the United States and wherever the term is the author's life plus 70 years. Alexander " +
+      "Herzen died in 1870; Constance Garnett's translation was published in New York in 1924–1928, and she died " +
+      "in 1946. The text is Project Gutenberg's transcription of the six volumes.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/76599",
+    urls: ["https://www.gutenberg.org/cache/epub/76599/pg76599-images.html", "https://www.gutenberg.org/cache/epub/78332/pg78332-images.html", "https://www.gutenberg.org/cache/epub/78336/pg78336-images.html", "https://www.gutenberg.org/cache/epub/78360/pg78360-images.html", "https://www.gutenberg.org/cache/epub/78361/pg78361-images.html", "https://www.gutenberg.org/cache/epub/78377/pg78377-images.html"],
+    layout: "pgchapters",
+    prep: "herzen",
+    chapterHead: /<h3 class="won">([IVXL]+)<\/h3>/,
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every
+       quotation in it was found in this text; the dates are the record's. */
+    about: [
+      "<b>My Past and Thoughts</b> is the autobiography of Alexander Herzen, the Russian writer who left his " +
+        "country in 1847, never returned, and founded the first free Russian press abroad. In a preface to one of its parts he warned that it <i>is not an historical " +
+        "monograph, but the reflection of historical events on a man who has accidentally been thrown into " +
+        "contact with them.</i> It runs from his childhood in Moscow in the year of Napoleon's invasion to his " +
+        "exile in London and the Europe of the 1860s.",
+      "Herzen was born in Moscow in 1812, a few months before the French army entered the city, the son of a " +
+        "rich nobleman, Ivan Yakovlev, and a young German woman his father never married; the name Herzen was " +
+        "his father's invention. The first parts tell of his childhood, of the friend of his life, the poet " +
+        "Nikolai Ogaryov, with whom he <i>vowed in sight of all Moscow to sacrifice our lives to the struggle we " +
+        "had chosen</i>, of Moscow University, of his arrest in 1834 and his exile to Perm, Vyatka and Vladimir, " +
+        "and of his love for his cousin Natalie, with whom he eloped in 1838. Then come the Moscow circles of the " +
+        "1840s — the quarrels of the Westerners and the Slavophils, Belinsky and Bakunin — and the death of his " +
+        "father, whose fortune let him leave.",
+      "The fifth part is the heart of the book. Herzen reached Paris in 1847 and saw the revolution of 1848 rise " +
+        "and fail; then his private life fell apart. His wife's love for the German poet Georg Herwegh, the " +
+        "drowning of his mother and his young son Kolya in a shipwreck in 1851 and Natalie's death in 1852 are " +
+        "told in <i>A Family Drama</i>, the chapters for which, the Russian editors noted, he wrote all the rest. " +
+        "The later parts describe the exiles of London — Mazzini, Kossuth, Garibaldi, Louis Blanc, Victor Hugo, " +
+        "the Poles and the French — and the work of Herzen and Ogaryov's Free Russian Press, whose journals " +
+        "<i>The Polar Star</i> and <i>The Bell</i> were smuggled into Russia in the years before the " +
+        "serfs were freed in 1861. Herzen wrote the memoirs between 1852 and 1868; he died in " +
+        "Paris in 1870, aged 57.",
+      "Herzen was a socialist and a revolutionary who said what the revolution had cost, and a stylist with an eye for character, and the book is full of portraits: the eccentrics of " +
+        "his father's house, the officials of the provinces, the émigrés of every nation, the spies. The last " +
+        "pieces, <i>Ends and Beginnings</i> and the letters that follow, are his argument with Europe and with " +
+        "the younger Russian radicals of the 1860s.",
+      "The text here is Constance Garnett's translation, published in six volumes in 1924–1928 from the first " +
+        "complete Russian edition (Berlin, 1921). It is given in 77 sections: the chapters and appendices of " +
+        "Parts I to V in order, the separate pieces of the later parts as Garnett's fifth and sixth volumes " +
+        "print them, and, last, Herzen's open letter to the French historian Jules Michelet, <i>The Russian " +
+        "People and Socialism</i> (1851), which Garnett added to her final volume. The notes are Herzen's own, " +
+        "Garnett's (marked <i>Translator's Note</i>) and the Russian editors'. Not included: the title pages, " +
+        "the contents, Garnett's prefatory notes and the introduction to her sixth volume, extracts from the " +
+        "reminiscences of Natalya Tuchkova-Ogaryova.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 77 }, (_, i) => i + 1),
+    titleOf: (n) => [null,
+      "1. My Nurse and the Grande Armée",
+      "2. The Talk of Nurses and of Generals",
+      "3. The Death of Alexander I. and the Fourteenth of December",
+      "4. Nick and the Sparrow Hills",
+      "5. Details of Home Life",
+      "6. The Kremlin Department",
+      "7. The End of my Studies",
+      "Appendix: A. Polezhaev",
+      "8. A Prediction",
+      "9. Arrest",
+      "10. Under the Watch Tower",
+      "11. Krutitsky Barracks",
+      "12. The Investigation",
+      "13. Exile",
+      "14. Vyatka",
+      "15. Officials",
+      "16. Alexander Lavrentyevitch Vitberg",
+      "17. The Tsarevitch at Vyatka",
+      "18. The Beginning of my Life at Vladimir",
+      "19. The Two Princesses",
+      "20. The Forlorn Child",
+      "21. Separation",
+      "22. In Moscow while I was away",
+      "23. The Third of March and the Ninth of May 1838",
+      "24. The Thirteenth of June 1839",
+      "25. Dissonance",
+      "26. Warnings",
+      "27. The Provincial Government",
+      "28. Grübelei",
+      "29. Our Friends",
+      "30. Our ‘Opponents’",
+      "31. My Father’s Death",
+      "32. The Last Visit to Sokolovo",
+      "33. A Police-Officer in the Part of a Valet",
+      "Appendix to Chapter 29",
+      "34. The Journey",
+      "35. The Honeymoon of the Republic",
+      "Appendix I",
+      "36. La Tribune des Peuples",
+      "37. A Babel of Tongues",
+      "38. Switzerland",
+      "Appendix II",
+      "39. Money and Police",
+      "40. The European Committee",
+      "41. P. J. Proudhon",
+      "Appendix to Chapter 41",
+      "42. The Coup d’État",
+      "Russian Shadows: N. I. Sazonov",
+      "Russian Shadows: The Engelsons",
+      "A Family Drama: The Year 1848",
+      "A Family Drama: The Year 1849",
+      "A Family Drama: The Year 1851",
+      "A Family Drama: The Year 1852",
+      "Addenda: Extracts from a Diary",
+      "Selections from Correspondence",
+      "1. The Fogs of London",
+      "2. The Mountain Heights",
+      "3. The Exiles in London",
+      "4. Polish Refugees",
+      "5. Golovin",
+      "6. London Exiles of the ’Fifties",
+      "Camicia Rossa",
+      "Apogee and Perigee",
+      "Behind the Scenes (1863 to 1864)",
+      "The Common Fund",
+      "Bakunin and the Cause of Poland",
+      "Appendix to Bakunin and the Cause of Poland",
+      "Fragments (1867 to 1868)",
+      "Venezia la Bella",
+      "La Belle France",
+      "The Emperor Alexander I. and V. N. Karazin",
+      "Ends and Beginnings",
+      "Another Variation on an Old Theme",
+      "The Superfluous and the Embittered",
+      "Princess Ekaterina Romanovna Dashkov",
+      "Bazarov",
+      "The Russian People and Socialism"][n],
+    parts: [
+      { n: 1, label: "Part I: Nursery and University", from: 1, to: 8 },
+      { n: 2, label: "Part II: Prison and Exile", from: 9, to: 19 },
+      { n: 3, label: "Part III: Vladimir on the Klyazma", from: 20, to: 25 },
+      { n: 4, label: "Part IV: Moscow, Petersburg and Novgorod", from: 26, to: 35 },
+      { n: 5, label: "Part V: Before the Revolution and After It", from: 36, to: 47 },
+      { n: 6, label: "Part V: Russian Shadows", from: 48, to: 49 },
+      { n: 7, label: "Part V: A Family Drama", from: 50, to: 55 },
+      { n: 8, label: "Part V: England", from: 56, to: 61 },
+      { n: 9, label: "Volume V: Later Chapters", from: 62, to: 71 },
+      { n: 10, label: "Volume VI: Last Pieces", from: 72, to: 77 },
+    ],
+    minChars: 1000,
+  },
+
+  "herberstein-notes-upon-russia": {
+    title: "Notes upon Russia",
+    subtitle: "Rerum Moscoviticarum Commentarii",
+    author: "Sigismund von Herberstein",
+    translator: "R. H. Major",
+    edition: "Hakluyt Society, London, 1851–1852 (two volumes)",
+    written: "1549",
+    year: 1549,
+    /* ---------- THE LICENCE, AND WHY THIS SOURCE ----------
+       Herberstein (1486–1566) published the Rerum Moscoviticarum Commentarii in Latin at Vienna in 1549 (the
+       dedication to King Ferdinand is dated 1 March 1549). R. H. Major (1818–1891) translated and edited it for the
+       Hakluyt Society, London, in two volumes (1851–52). Public domain everywhere. THE TEXT IS WIKISOURCE'S
+       SCAN-BACKED TRANSCRIPTION (`Index:Notes upon Russia (volume 1, 1851).djvu`, every page of the text proofread
+       and most validated; `Index:Notes upon Russia (volume 2, 1851).djvu`, every page of the text proofread but
+       its first, djvu 29), read as ONE API parse of each volume's run of scan pages (`urls`; volume II's work page
+       is not transcluded). Djvu 29 was read off the scan (Internet Archive, notesuponrussiab02herbuoft, leaf 28):
+       its black-letter first line, which the OCR garbled, is set in `herbersteinPrep`, and its two misreadings of
+       "werst" are `fixes`.
+       ---------- WHAT IS TAKEN, AND HOW ----------
+       `herbersteinPrep` (see it): 19 sections — Herberstein's dedication and address to the reader, the six
+       divisions of Volume I under its printed heads, and the eleven of Volume II — with Major's notes under the
+       section that cites them. NOT taken: Major's dedication, preface and 162-page Introduction (a survey of
+       earlier travellers to Russia, which is his book, not Herberstein's), the facsimile of the 1549 title page,
+       the frontispieces and the plate of Russian horsemen, and, at the end of Volume II, Major's reprint of
+       Richard Eden's sixteenth-century English version of Paolo Giovio's account of Muscovy ("Of the North-east
+       Frostie Seas"), which is another book and is not proofread. */
+    rights:
+      "Public domain. Sigismund von Herberstein published the Rerum Moscoviticarum Commentarii in 1549; R. H. Major's " +
+      "translation was published by the Hakluyt Society in 1851–1852, and he died in 1891. The text is Wikisource's " +
+      "proofread transcription of that edition, checked against the scans.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Index:Notes_upon_Russia_(volume_1,_1851).djvu",
+    urls: [1, 2].map((v) => "https://en.wikisource.org/w/api.php?format=json&formatversion=2&action=parse&prop=text" +
+      "&contentmodel=wikitext&disablelimitreport=1&title=Notes_upon_Russia&text=" +
+      encodeURIComponent('<pages index="Notes upon Russia (volume ' + v + ', 1851).djvu" ' +
+        (v === 1 ? "from=187 to=310" : "from=29 to=202") + " />\n<references/>")),
+    layout: "pgchapters",
+    prep: "herberstein",
+    chapterHead: /<h3 class="won">([IVXL]+)<\/h3>/,
+    fixes: [
+      ["seventy worsts above Mosaisko (a worst is", "seventy wersts above Mosaisko (a werst is",
+        "IX, printed vol. II p. 1 (djvu 29, never proofread): the scan reads \"wersts\" and \"werst\", as every later page spells it"],
+      /* letters the transcription misread on proofread pages, each read off the scan (Internet Archive) */
+      ["the adulterous Ovezina was cut to picces", "the adulterous Ovczina was cut to pieces",
+        "IV, printed vol. I p. 53: the scan reads \"Ovczina\", as the name is spelt twice before, and \"pieces\""],
+      ["a fort, the remams of which", "a fort, the remains of which", "IX, printed vol. II p. 13: the scan reads \"remains\""],
+      ["to the Emperor Maxmiilian, Vladislaus", "to the Emperor Maximilian, Vladislaus",
+        "XVII, printed vol. II p. 143: the scan reads \"Maximilian\""],
+      ["a man who said that five mcn, availing", "a man who said that five men, availing", "VII, printed vol. I p. 86: the scan reads \"men\""],
+      ["the flight of Dimitry's owm son", "the flight of Dimitry's own son", "IX, printed vol. II p. 17: the scan reads \"own\""],
+      ["is marshy and woodv, so", "is marshy and woody, so", "IX, printed vol. II p. 35: the scan reads \"woody\""],
+    ],
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every
+       quotation in it was found in this text; the dates are the record's. */
+    about: [
+      "<b>Notes upon Russia</b> is the book that first described Muscovy to Western Europe at length. Its author, " +
+        "Sigismund von Herberstein, was a diplomat in the service of the Habsburgs who went to Moscow twice as an " +
+        "ambassador, on embassies that set out in 1516 and 1526, and who could question the Russians himself in " +
+        "the Slavonic language of his native Carniola. Back in Vienna he spent years putting his notes in " +
+        "order, and in 1549 he published them in Latin as the <i>Rerum Moscoviticarum Commentarii</i>, dedicated to " +
+        "King Ferdinand.",
+      "The book opens with the origin of the name of Russia and a history of its rulers, drawn from the Russian " +
+        "chronicles, down to Herberstein's own host, the Grand Duke Vasily III. Then it describes how the grand " +
+        "dukes were inaugurated, the faith and rites of the Orthodox Church — with the canons of a metropolitan and a " +
+        "churchman's questions to a bishop of Novgorod, which Herberstein collected — marriage, warfare, the law and the coinage. The second volume is a " +
+        "<i>Chorography</i>, a tour of the lands of the grand duke, from Moscow out to the far north and the River " +
+        "Obi, followed by chapters on the Tartars, on Lithuania and its wild beasts, on the voyage of a Russian envoy " +
+        "to Denmark round the north of Europe by the Frozen Ocean, on the way Moscow received ambassadors, and last on his own " +
+        "journeys there and back.",
+      "Its portrait of the grand duke's power was the one Europe remembered. <i>In the sway which he holds over " +
+        "his people, he surpasses all the monarchs of the whole world</i>, Herberstein writes, and the Russians " +
+        "<i>openly confess that the will of the prince is the will of God</i>. He wonders <i>whether the brutality " +
+        "of the people has made the prince a tyrant, or whether the people themselves have become thus brutal and " +
+        "cruel through the tyranny of their prince.</i> He is also a curious and exact observer of the cold, the " +
+        "rivers and the roads, of the sledges, the furs and the bison, and of the ceremony of a court where an " +
+        "ambassador's every step was prescribed.",
+      "Herberstein was born in 1486 at Vipava, in Carniola, and served three emperors — Maximilian I, Charles V " +
+        "and Ferdinand I — on dozens of missions across Europe and to the Ottoman Sultan. His book was reprinted " +
+        "and translated many times, and he issued a German version of his own in 1557; he died in Vienna in 1566. " +
+        "He tells his readers in his dedication that if the ancient custom of recording embassies had been kept " +
+        "up, <i>we should perhaps have had more light, and certainly less trash, infused into history.</i>",
+      "The text here is the English translation by R. H. Major, published by the Hakluyt Society in London in two " +
+        "volumes in 1851 and 1852. It keeps Herberstein's dedication, his address to the reader and every part of " +
+        "his book, with Major's footnotes. The years in the history are often given as Herberstein gives them, in " +
+        "the Russian reckoning from the creation of the world, with the Christian year beside them. Not included: " +
+        "Major's own long introduction on earlier travellers to Russia, the title pages, the plates and Major's " +
+        "appendix of an older English account of Muscovy.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 19 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Dedication", "To the Reader", "Notes upon Russia", "The Mode of Inaugurating Their Princes",
+      "Religion", "Baptism", "Their Mode of Contracting Marriages", "The Ordinances of Grand Duke Ivan Vasilievich",
+      "The Chorography of Muscovy", "Journey to Petchora, Jugaria and the River Obi", "The Principalities of Moscow",
+      "Of the Tartars", "Of Lithuania", "Of Their Wild Beasts", "The Navigation of the Frozen Ocean",
+      "On Receiving and Treating Ambassadors", "My Journeys into Russia", "My Return", "My Route on My Second Embassy"][n],
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 8 },
+      { n: 2, label: "Volume II", from: 9, to: 19 },
+    ],
+    minChars: 300,
+  },
+
+  "maspero-popular-stories": {
+    title: "Popular Stories of Ancient Egypt",
+    author: "Gaston Maspero",
+    // the title page: "Translated by Mrs. C. H. W. Johns"; the translator's preface is signed "A. S. Johns, Cambridge, 1915"
+    translator: "Mrs. C. H. W. Johns",
+    edition: "Popular Stories of Ancient Egypt, translated by Mrs. C. H. W. Johns from the fourth French edition, revised by Sir G. Maspero, H. Grevel & Co., London, and G. P. Putnam's Sons, New York, 1915",
+    // Les Contes populaires de l'Égypte ancienne first appeared in Paris in 1882; this is its last revision, in English, 1915
+    written: "1882–1915",
+    year: 1882,
+
+    /* ---------- THE LICENCE, WITH A LIMIT TO STATE ----------
+       Published in London and New York in 1915 (the title page of all three scans), so the translation is in the United
+       States public domain. Maspero died in 1916, so his French is out of copyright everywhere. The book gives the
+       translator only as "Mrs. C. H. W. Johns" and "A. S. Johns"; no dates are supplied for her, so the rights line
+       does not claim a life-plus term for the translation. The stories themselves are ancient.
+
+       NO TRANSCRIPTION EXISTS (Dec 2026): neither Wikisource nor Gutenberg holds this translation (Gutenberg's
+       Egyptian tales are Petrie's, on this shelf). Read by the `ocrvote` layout off THREE archive.org scans of the 1915
+       printing (Hazell, Watson and Viney): Better World Books' copy as the primary (the cleanest OCR, and the only one
+       that reads every story's head as a head), Cornell University Library's and the Digital Library of India's
+       (india.history.resource.110627; it lacks some leaves, which only costs it votes there).
+       ---------- WHAT IS TAKEN ----------
+       Maspero's Introduction, the eighteen complete stories in their twelve tabs (each cycle — Satni-Khamois, Ramses
+       II, Petubastis — is one tab with its parts under their own heads, since a part may open mid-page), and the seven
+       fragments, each with the notice Maspero sets before it: where the manuscript is, who published it, and his
+       remarks on it. That notice is the author's own text and is kept. Not taken: the translator's preface (its
+       substance is on the About page), the contents, the two indexes, the footnotes (which the engine drops with their
+       marks), and two small genealogical diagrams in the Introduction that the scans could not read. */
+    rights:
+      "Public domain in the United States: this translation was published in London and New York in 1915. Gaston " +
+      "Maspero died in 1916, so his French original is out of copyright everywhere. The book names its translator only " +
+      "as Mrs. C. H. W. Johns and does not give her dates. The stories themselves are between two and four thousand " +
+      "years old. The translator's preface, the footnotes and the indexes are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/bwb_KV-267-797",
+
+    about: [
+      "<b>Popular Stories of Ancient Egypt</b> is the classic collection of Egyptian fiction: every story and " +
+        "fragment of a story known when Gaston Maspero made it, from the Middle Kingdom to the Coptic romance of " +
+        "Alexander, translated, introduced and annotated. It holds the Story of the Two Brothers, the tales of the " +
+        "magicians told at the court of King Khufu (Khufui here), the Eloquent Peasant (here the Lamentations of " +
+        "the Fellah), the memoirs of Sinuhe (Sinuhit), the Shipwrecked Sailor, the taking of Joppa, the demotic tales " +
+        "of Prince Khaemwaset (Satni-Khamois) and his son, the possessed princess of Bakhtan, the Doomed Prince, " +
+        "Herodotus's story of Rhampsinitus and the thief, the report of Wenamun (Unamunu) on his voyage to Syria, and " +
+        "the two romances of the cycle of King Petubastis.",
+      "<b>Gaston Maspero</b> (1846–1916), born in Paris to Italian parents, was the leading French Egyptologist of his " +
+        "generation. He held the chair of Egyptology at the Collège de France and twice directed the Egyptian " +
+        "government's Service of Antiquities, from 1881 to 1886 and from 1899 to 1914. He first published these " +
+        "stories in French in 1882, as <i>Les Contes populaires de l'Égypte ancienne</i>, and enlarged the book " +
+        "with each edition as new papyri were found and read.",
+      "<b>This translation</b> was made by Mrs. C. H. W. Johns from the fourth French edition and published in 1915. " +
+        "Her preface says that it is not merely a translation of the published French: Maspero revised the work " +
+        "throughout for it, with new renderings of the Egyptian texts and new readings of names and titles. It is " +
+        "the last form the book took in his lifetime.",
+      "<b>Before each story</b> Maspero sets a notice of the manuscript — where it is, who first published and " +
+        "translated it, and what he makes of it — and his long Introduction is a study of the stories as literature: " +
+        "how they were composed, what they borrow from one another, and what they show of Egyptian life. Read them " +
+        "as the scholarship of their time. The names are spelt as Maspero spelt them, and the dates by dynasty, under " +
+        "each title, are his.",
+      "<b>How this text was made.</b> No transcription of this translation exists, so Folio read it off three scans " +
+        "of the 1915 printing, comparing their machine readings (OCR) word by word and taking, where they disagree, " +
+        "the reading that is an English word. Every word comes from one of the scans and none is supplied, but a " +
+        "misreading that is itself a real word can survive, and the French, German and Latin titles in Maspero's " +
+        "lists of editions come through less well than the English. The footnotes, the indexes and two small " +
+        "genealogical diagrams in the Introduction are not included.",
+    ],
+
+    /* WHAT THE VOTE LEAVES (Dec 2026), each read against the primary's page */
+    reFixes: [
+      // the Introduction's two genealogical diagrams (pp. xli–xlii), which the scans read as scattered names
+      [/<blockquote><p>Uasimariya Ramses II<br>Khamois Mineputran I<\/p><\/blockquote>\n/g, "", "the first genealogical diagram"],
+      [/<blockquote><p>MinrpPHTaH<br>A<br>Nenoferkephtah Ahuri[^<]*<\/p><\/blockquote>\n<p class="bk-head">Uasimariya<\/p>\n<blockquote><p>Satni Khamois,<br>The son Minibphtah has become an ancestor and remote<br>pre-<\/p><\/blockquote>\n<p>decessor/g,
+        "<p>The son Minibphtah has become an ancestor and remote predecessor", "the second diagram, and the sentence after it, which the scans set inside it"],
+      [/<\/p>\n<p class="bk-head">Mdccolxxviii, 12Mo<\/p>\n<p>/g, " ", "the last line of a footnote (Devic's Merveilles de l'Inde, Lemerre, 1878) read as a head across a sentence"],
+      // the two letters in Sinuhit, whose heads run over two rows the scans split
+      [/<p>Copy OF THE COMMAND BROUGHT To THE SERVANT HERE<\/p>\n<p class="bk-head">Present on the Subject of His Recall to Egypt<\/p>/g,
+        "<p class=\"bk-head\">Copy of the Command Brought to the Servant Here Present on the Subject of His Recall to Egypt</p>", "the first letter's head"],
+      [/ Copy of<\/p>\n<p class="bk-head">Copy of the Acknowledgment/g, "</p>\n<p class=\"bk-head\">Copy of the Acknowledgment", "the second letter's head, its first words at the end of the paragraph before"],
+      // the cycles' part numerals, centred over each part's head, which the scans read as text
+      [/<p>II<\/p>\n(?=<p class="bk-head">The Veritable History)/g, "", "Satni-Khamois, part II's numeral"],
+      [/ il<\/p>\n(?=<p class="bk-head">How Satni)/g, "</p>\n", "Satni-Khamois, part III's numeral"],
+      [/ III<\/p>\n(?=<p class="bk-head">The Exploits of Osimandyas)/g, "</p>\n", "Ramses II, part III's numeral"],
+      [/Satni-khamo[(?f]s/g, "Satni-Khamois", "the parts' heads: the î of Khamoîs read as (, ? or f; the text spells it Khamois"],
+      [/<p>\((Persian|Ptolemaic) Period\)<\/p>/g, (m, p) => "<p class=\"bk-head\">(" + p + " Period)</p>", "a part's period line, read as text"],
+      [/<p class="bk-head">Chapter Xxxiii on Those Who Caused Alexander to Drink the Death Potion<\/p>/g,
+        "<p class=\"bk-head\">Chapter XXXIII: On Those Who Caused Alexander to Drink the Death Potion</p>", "the epigraph's head, its numeral in capitals"],
+      /* note figures the scans read as ? or ! (a comma, a semicolon or a stop followed by them is never the book's own
+         punctuation), and a figure glued to the stop of a sentence or the end of a quotation */
+      [/([a-z)][,;:.])[!?]{1,2}(?= |<\/p>)/g, (m, p) => p, "a note figure read as ? or !"],
+      [/([a-z]{2}[.,;:!?]["”’]?|["”’])\d{1,2}(?=\s+[A-Z“"‘(])/g, (m, p) => p, "a note figure glued to the stop"],
+      [/\bSatni-Kh4mois\b/g, "Satni-Khamois", "a read as 4"],
+      [/almost Fechn/g, "almost opposite Fechn", "a word the vote lost (the primary reads opp&lt;site)"],
+      // names the vote left misread, each against the book's own spelling
+      [/\bKhufut\b/g, "Khufui", "i read as t; the book spells it Khufui"],
+      [/\bThutiyt\b/g, "Thutiyi", "i read as t; the book spells it Thutiyi"],
+      [/from\ it\ thata\ Russian|aman\ of\ the\ Sokhit|oh\ longlived\ King|would\ bca\ double|I\ goto\ complain|rolled\ ina\ mat|whom\ thoa\ hast|commen\ people|forthe\ Throne|that\ ithe\ end|contest\ beyan|Asin\ Europe|He\ isa\ lord|spake\ tohim|ethnicterm|XVIlIth|XI\ Ith/g, (k) => ({ "from it thata Russian": "from it that a Russian", "aman of the Sokhit": "a man of the Sokhit", "oh longlived King": "oh long-lived King", "would bca double": "would be a double", "I goto complain": "I go to complain", "rolled ina mat": "rolled in a mat", "whom thoa hast": "whom thou hast", "commen people": "common people", "forthe Throne": "for the Throne", "that ithe end": "that the end", "contest beyan": "contest began", "Asin Europe": "As in Europe", "He isa lord": "He is a lord", "spake tohim": "spake to him", "ethnicterm": "ethnic term", "XVIlIth": "XVIIIth", "XI Ith": "XIIth" })[k], "words run together or split, and letters misread, each read against the sense"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Story",
+    chapters: Array.from({ length: 20 }, (_, i) => i + 1),
+    /* TRANSCRIBED: each story's head as printed over its first page (the contents, pp. vii–viii, word two of them
+       differently: "King Khufui and the Magicians", "anterior to the XVIIIth Dynasty"); in title case, the house form. */
+    titleOf: (n) => [
+      "Introduction", "The Story of the Two Brothers", "The King Khufui and the Magicians", "The Lamentations of the Fellah",
+      "The Memoirs of Sinuhit", "The Shipwrecked Sailor", "How Thutiyi Took the City of Joppa", "The Cycle of Satni-Khamois",
+      "The Cycle of Ramses II", "The Doomed Prince", "The Story of Rhampsinitus", "The Voyage of Unamunu to the Coasts of Syria",
+      "The Cycle of Petubastis", "Introductory Note", "Fragment of a Fantastic Story, Anterior to the Eighteenth Dynasty",
+      "The Quarrel of Apopi and Saqnunriya", "Fragments of a Ghost Story", "Story of a Mariner",
+      "The Adventure of the Sculptor Petesis and King Nectonabo", "Fragments of the Theban-Coptic Version of the Romance of Alexander",
+    ][n - 1],
+    parts: [
+      { n: 1, from: 1, to: 1, t: "Introduction" },
+      { n: 2, from: 2, to: 13, t: "Complete Stories" },
+      { n: 3, from: 14, to: 20, t: "Fragments" },
+    ],
+    minChars: 800,
+    ocr: {
+      /* the engine's options for this printing (docs/library-importer.md, "ocrvote"): preHead — the book's title set
+         once over the first story, and a speck row over a head, are not the head; headExempt — the FRAGMENTS heads and
+         the epigraph's CHAPTER head belong to the chapter's head. */
+      opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^(?:CHAPTER|FRAGMENTS?\b)/i, figNote: /^(?:\d{1,2}|['*»«])\s*[A-Z(]/, preHead: /^(?:POPUL\S* STORIES\b|(?![\s\S]*[A-Za-z]{3}))/ },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      // an identity tokenFix, for the frequent-token protection it switches on (the book's names: Satni, Senosiris)
+      tokenFix: (t) => t,
+      witnesses: [
+        { url: "https://archive.org/download/bwb_KV-267-797/bwb_KV-267-797_djvu.xml", from: 13, to: 384 },
+        { url: "https://archive.org/download/cu31924091207393/cu31924091207393_djvu.xml", from: 16, to: 387 },
+        { url: "https://archive.org/download/india.history.resource.110627/110627_djvu.xml", from: 12, to: 373 },
+      ],
+      // the primary's leaf on which each tab opens (Cornell's is three leaves later throughout)
+      starts: [[13, 1], [81, 2], [101, 3], [123, 4], [148, 5], [178, 6], [188, 7], [195, 8], [252, 9], [265, 10],
+        [276, 11], [282, 12], [297, 13], [343, 14], [345, 15], [349, 16], [355, 17], [360, 18], [365, 19], [370, 20]],
+      /* each tab opens on the printed head — the title over one to three rows, a cycle's numeral and first part's title,
+         the period line — which the scans read partly as heads and partly as text, the period's numerals mangled.
+         The leading blocks of the head are replaced by the period line as printed (the tab carries the title) and,
+         in a cycle, the first part's title; then the drop capital the scans misread opens the first paragraph again. */
+      post: (got) => {
+        const lead = {
+          2: ["(XIXth Dynasty)"], 3: ["(XVIIIth Dynasty)"], 4: ["(XIIIth Dynasty)"], 6: ["(XIIth Dynasty)"], 7: ["(XXth Dynasty)"],
+          8: ["The Adventure of Satni-Khamois with the Mummies"], 9: ["The Daughter of the Prince of Bakhtan and the Possessing Spirit"],
+          10: ["(XXth Dynasty)"], 11: ["(Saite Period)"], 13: ["The High Emprise for the Cuirass"], 16: ["(XIXth Dynasty)"],
+          17: ["(XXth Dynasty)"], 18: ["(Ptolemaic Period)"], 19: ["(Ptolemaic Period)"], 20: ["(Arab Period)"],
+        };
+        const cap = { THE: "The", Tue: "The", Tur: "The", TuE: "The", Tne: "The", THa: "The", Tus: "This", Tuts: "This", THs: "This", Tis: "This", THIS: "This", THESE: "These" };
+        return got.map((ch) => {
+          const bl = ch.html.split("\n");
+          let k = 0;
+          while (k < 4 && k < bl.length && (/^<p class="bk-head">/.test(bl[k]) || (/^<p>/.test(bl[k]) && bl[k].length < 90 &&
+            bl[k].replace(/<[^>]+>|[^A-Za-z]/g, "").replace(/[a-z]/g, "").length > 0.5 * bl[k].replace(/<[^>]+>|[^A-Za-z]/g, "").length))) k++;
+          const body = bl.slice(k);
+          // the drop capital opens the tab's first paragraph and the first paragraph after each part's head
+          body.forEach((x, i) => { if (i === 0 || /^<p class="bk-head">/.test(body[i - 1])) body[i] = x.replace(/^<p>([A-Za-z]+)(?= )/, (m, w) => "<p>" + (cap[w] || w)); });
+          const heads = (lead[ch.n] || []).map((t) => '<p class="bk-head">' + t + "</p>");
+          return Object.assign({}, ch, { html: heads.concat(body).join("\n") });
+        });
+      },
+    },
+  },
+  "breasted-religion-and-thought": {
+    title: "Development of Religion and Thought in Ancient Egypt",
+    // the title page's own words (leaf 7 of the Princeton scan)
+    subtitle: "Lectures Delivered on the Morse Foundation at Union Theological Seminary",
+    author: "James Henry Breasted",
+    /* NO `translator`: Breasted's English; the Egyptian passages he quotes are his own translations. */
+    edition: "Development of Religion and Thought in Ancient Egypt, Lectures Delivered on the Morse Foundation at Union Theological Seminary, Charles Scribner's Sons, New York, 1912",
+    // the preface is signed "The University of Chicago, April, 1912"; the lectures were given and printed that year
+    written: "1912",
+    year: 1912,
+
+    /* ---------- THE LICENCE, WITH A LIMIT TO STATE ----------
+       Scribner published the lectures in New York in 1912 (the title page of all three scans), so the book is in the
+       United States public domain. Breasted died in 1935: it cleared the author's life plus seventy years in 2005, and
+       where the term is life plus a hundred it is in copyright until the end of 2035 — the rights line says so, as the
+       Ancient Records row does. The Egyptian texts he quotes are ancient.
+
+       NO TRANSCRIPTION EXISTS (Dec 2026): neither Wikisource nor Gutenberg holds the book. Read by the `ocrvote`
+       layout off THREE archive.org scans of the Scribner printing of 1912: Princeton Theological Seminary's copy as
+       the primary (the only one whose OCR reads all ten lecture heads), the University of Toronto's and the Getty
+       Research Institute's. ---------- WHAT IS TAKEN ----------
+       The ten lectures. Not taken: the preface, the contents (each lecture's printed summary of topics), the index,
+       and the footnotes — nearly all of them references to the Pyramid Texts by paragraph and to Breasted's Ancient
+       Records — which the engine drops with their figures. Two of the printing's three corrigenda (leaf 25 of the
+       Princeton scan) are applied below; the third is to a footnote. THE NOTES are set in a type whose word boxes are
+       as tall as the text's, so the engine's size rule missed most of them; `figNote` (a row opening on its figure,
+       after a gap) finds them. The figures in the text are old-style, at x-height, so `digitMarks` drops a figure
+       glued to a word or standing alone; where a scan read one as a letter (l, x) a refix below takes it. */
+    rights:
+      "Public domain in the United States: James Henry Breasted published these lectures in New York in 1912. " +
+      "Breasted died in 1935, so the book also cleared the author's life plus seventy years in 2005; where the term " +
+      "is life plus a hundred it remains in copyright until the end of 2035. The Egyptian texts he translates are " +
+      "ancient. The preface, the footnotes and the index are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/developmentofrel00brea",
+
+    about: [
+      "<b>Development of Religion and Thought in Ancient Egypt</b> is the first history of Egyptian religion " +
+        "written as a history of ideas: how the Egyptians came to think about the gods, the dead, right and wrong, " +
+        "and the world, and how that thinking changed over some three thousand years. James Henry Breasted gave it " +
+        "as the Morse Lectures at Union Theological Seminary in New York and published it in 1912.",
+      "Breasted (1865–1935), born in Illinois, studied Egyptology at Berlin and became the first American to take a " +
+        "doctorate in the subject. He taught at the University of Chicago, where in 1919 he founded the Oriental " +
+        "Institute. His <i>Ancient Records of Egypt</i>, also on this shelf, had put the historical inscriptions into " +
+        "English six years earlier, and his references to it in these lectures are to that work.",
+      "<b>The ten lectures</b> follow one argument. The sun and the Nile give Egyptian religion its first content, " +
+        "and the kingdom gives it a state god. The tomb, the pyramid and the Pyramid Texts show a king's hope of " +
+        "climbing to the sky to live with the Sun-god; Osiris, the god who died and rose, takes that hereafter over " +
+        "and opens it to everyone. Then come the moral sense and the judgement of the dead; the scepticism and social " +
+        "protest of the Middle Kingdom, read in the Song of the Harper, the dialogue of a man weary of life, Ipuwer, " +
+        "the Eloquent Peasant and Ptahhotep; the spread of magic through the Book of the Dead; Ikhnaton's worship of " +
+        "the Aton as the one god of the world, with his great hymn in full; and the personal piety of ordinary people " +
+        "in the later New Kingdom, before religion settles into priesthood and ritual.",
+      "It is a book of 1912, and reads like one. The names are spelt as Breasted spelt them: Akhenaten is " +
+        "Ikhnaton, Amun is Amon, the Aten is Aton, Ra is Re. His dates for the Old Kingdom are some centuries higher " +
+        "than those used today, and many of his readings and judgements have been revised since, partly by Breasted " +
+        "himself, who returned to the theme in <i>The Dawn of Conscience</i> (1933). Read the argument as the work " +
+        "of its time, and the translations as those of the scholar who did most to make the field readable in English.",
+      "<b>How this text was made.</b> No transcription of this book exists, so Folio read it off three scans of " +
+        "the 1912 printing, comparing their machine readings (OCR) word by word and taking, where they disagree, the " +
+        "reading that is an English word. Every word comes from one of the scans and none is supplied, but a " +
+        "misreading that is itself a real word can survive, and some short lines of verse are run together as " +
+        "prose. The two corrections Breasted printed in the book are made. In his translations, square brackets " +
+        "enclose words he restored and half-brackets ⌈ ⌉ words whose rendering he thought uncertain; the scans " +
+        "kept the half-brackets in only a few places, so most of them are lost. His footnotes, which are almost all " +
+        "references to the Egyptian sources, are not included, nor are the preface and the index.",
+    ],
+
+    /* WHAT THE VOTE LEAVES (Dec 2026), each read against the primary's page */
+    reFixes: [
+      // THE CORRIGENDA, printed on the leaf before Lecture I (leaf 25 of the Princeton scan)
+      [/rise of the Fifth Dynasty, in the middle of the twenty-fifth century/g, "rise of the Fifth Dynasty, in the middle of the twenty-eighth century", "the corrigenda: p. 363, line 21, \"twenty-fifth century\" should read \"twenty-eighth century\""],
+      [/The Book of the Dead, which now received its last redaction,/g, "The Book of the Dead, still undergoing further redaction,", "the corrigenda: p. 366, line 8, \"which now received its last redaction\" should read \"still undergoing further redaction\""],
+      // two notes that run on from the page before, with no figure to open them (leaves 53 and 316)
+      [/Horus hath emergit in earn\." Pyr\. 632, and again less clearly in Pyr\. 1636\. come that/g, "Horus hath come that", "the end of p. 28's second note, run on at the foot of p. 29"],
+      [/a chapter seventeenth century B\. C\. Published by Erman, Zaubersprueche fur Mutter und Kind \(Abhandl\. der Kgl\. Preuss\. Akad\. der Wiss\. zu Berlin, 1901\)\.<\/p>\n<p>Erman, ibid\., 14-15\. which/g, "a chapter which", "the end of p. 291's note, run on at the foot of p. 292, and its first note"],
+      /* a note figure read as a letter, alone after the closing punctuation of a sentence or quotation (53); one read
+         as I before a quotation; one glued to the word */
+      [/([.!?;:,)]["”’']*|["”’]) ?(?:l V|[lx])(?= [A-Z“"(]|<\/p>|<br>)/g, (m, p) => p, "a note figure read as l or x"],
+      [/material things\. I "It was he/g, "material things. \"It was he", "a note figure read as I"],
+      [/just in suffering1\.\.\.\./g, "just in suffering....", "a note figure glued to the word"],
+      // the scans read the printing's ,’ as a slash, and ’ alone as one
+      [/(\w)\/(?= say)/g, (m, c) => c + ",'", "the comma and closing quotation mark read as a slash"],
+      [/(\w)\/(?=[\s.'"]|<\/p>)/g, (m, c) => c + "'", "the closing quotation mark read as a slash"],
+      /* BREASTED'S HALF-BRACKETS, ⌈ ⌉ round a word whose translation he thought uncertain, which the scans read as an r
+         glued to the first word and a 1 glued to the last (digitMarks drops most of the 1s, as it should a note
+         figure). Where both survive the pair is restored; then a leftover r before a word that is one without it, and a
+         leftover 1 glued to a word, are taken off. */
+      [/(?<=[\s"“(\['‘—-])r(alike|bandages|nether|who|bank|not|because|fills|the|came|that|they|he|shall|vizierial|crown|thy|to|a)\b([^⌈⌉<]{0,100}?[A-Za-z.])1(?=[^\w])/g,
+        (m, w, rest) => "⌈" + w + rest + "⌉", "a half-bracket pair read as r … 1"],
+      [/'"company1/g, "⌈company⌉", "a half-bracket pair read as '\" … 1"],
+      [/\bffearl\b/g, "⌈fear⌉", "a half-bracket pair read as f … l"],
+      [/\brcenserr\b/g, "⌈censer⌉", "a half-bracket pair read as r … r"],
+      [/(?<=[\s"“(\['‘—-])r(alike|bandages|who|bank|not|because|the|they|vizierial|crown)\b/g, (m, w) => w, "an opening half-bracket read as r"],
+      [/([a-z])1(?=[\]\s,.;:!?'"”’)]|<)/g, (m, c) => c, "a closing half-bracket read as 1"],
+      // a word broken at the line end and joined with a space (or the hyphen kept), each read in its sentence
+      [/\b(ceme tery|evi dent|exter nais|intelli gence|knowl edge|valu able|pros perity|demi nant|an cestors|Pha raoh|recon struction|assos sination|pict ures|vult ures|jubi lees|im poverish|ex ecuted|ecc nomic|re sembles|in stallation|glen fication|tuum phant|dis-cernible|Right eousness|denuncia-, tion|mainte-nonce|arestopped|makethe)\b/g,
+        (m) => ({ "ceme tery": "cemetery", "evi dent": "evident", "exter nais": "externals", "intelli gence": "intelligence",
+          "knowl edge": "knowledge", "valu able": "valuable", "pros perity": "prosperity", "demi nant": "dominant",
+          "an cestors": "ancestors", "Pha raoh": "Pharaoh", "recon struction": "reconstruction", "assos sination": "assassination",
+          "pict ures": "pictures", "vult ures": "vultures", "jubi lees": "jubilees", "im poverish": "impoverish",
+          "ex ecuted": "executed", "ecc nomic": "economic", "re sembles": "resembles", "in stallation": "installation",
+          "glen fication": "glorification", "tuum phant": "triumphant", "dis-cernible": "discernible",
+          "Right eousness": "Righteousness", "denuncia-, tion": "denunciation", "mainte-nonce": "maintenance",
+          "arestopped": "are stopped", "makethe": "make the" })[m], "a word split at the line end, or two run together"],
+      // letters misread, each certain in its sentence; æ is read as "se" or "iE" by the scans, œ as "ce"
+      [/There can bo no doubt/g, "There can be no doubt", "e read as o"],
+      [/\binfluonce\b/g, "influence", "e read as o"],
+      [/\bcontribnfed\b/g, "contributed", "ut read as nf"],
+      [/\bsupenor\b/g, "superior", "ri read as n"],
+      [/\bthe'earth\b/g, "the earth", "a speck read as an apostrophe"],
+      [/\byode mecum\b/g, "vade mecum", "va read as yo"],
+      [/\bsol inmctus\b/g, "sol invictus", "vi read as m"],
+      [/\bHop zefi's\b/g, "Hepzefi's", "e read as o, and the name split"],
+      [/\bseons\b/g, "æons", "the æ ligature read as se"],
+      [/\bstelse\b/g, "stelæ", "the æ ligature read as se"],
+      [/\(Egeans\)|' OEgeans\)/g, (m) => (m[0] === "'" ? "' " : "") + "(Ægeans)", "the Æ ligature read as E, and with the bracket as OE"],
+      [/\bPhcenix\b/g, "Phoenix", "oe read as ce; the book spells it Phoenix twelve times"],
+      // a note's line run into the text across a word broken at the line end (p. 199): "thou com- | 1 … With refer- | mandest"
+      [/thou comIpuwer are prophecy throughout \(see infra, p\. 215\)\. With refermandest to make answer/g, "thou commandest to make answer", "a footnote's line run into a word broken at the line end"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Lecture",
+    chapters: Array.from({ length: 10 }, (_, i) => i + 1),
+    /* TRANSCRIBED: each lecture's head as printed over its first page (the contents words two of them differently:
+       Lecture I "Nature and the State Make Their Impression on Religion", Lecture VII without "the Rise of Social
+       Reformers"). The heads are in capitals; they are given here in title case, the house form. */
+    titleOf: (n) => [
+      "The Origins: Nature and the State in Their Impression on Religion—Earliest Systems",
+      "Life after Death—the Sojourn in the Tomb—Death Makes Its Impression on Religion",
+      "The Realms of the Dead—the Pyramid Texts—the Ascent to the Sky",
+      "Realms of the Dead—the Earliest Celestial Hereafter",
+      "The Osirianization of the Hereafter",
+      "The Emergence of the Moral Sense—Moral Worthiness and the Hereafter—Scepticism and the Problem of Suffering",
+      "The Social Forces Make Their Impression on Religion—the Rise of Social Reformers—the Earliest Social Regeneration",
+      "Popularization of the Old Royal Hereafter—Triumph of Osiris—Conscience and the Book of the Dead—Magic and Morals",
+      "The Imperial Age—the World-State Makes Its Impression on Religion—Triumph of Re—Earliest Monotheism—Ikhnaton (Amenhotep IV)",
+      "The Age of Personal Piety—Sacerdotalism and Final Decadence",
+    ][n - 1],
+    minChars: 1500,
+    ocr: {
+      /* the engine's options for this printing (docs/library-importer.md, "ocrvote"): digitMarks — the note figures are
+         old-style, at x-height, and survive as digits glued to a word or alone; verseShort — a full-width row the OCR
+         measured off the column's edge is prose, not verse (59 blocks of prose had become verse); figNote — the notes'
+         boxes are as tall as the text's, so a note opens at a row that begins with its figure (or a letter or sign a
+         scan read for it) after a gap. */
+      opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^LECTURE/i, digitMarks: true, verseShort: true, figNote: /^(?:\d{1,2}|[ilIix*»«])\s*[A-Z(]/ },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      // an identity tokenFix, for the frequent-token protection it switches on (Custine's Neva; here Unis, Teti, Pepi)
+      tokenFix: (t) => t,
+      witnesses: [
+        { url: "https://archive.org/download/developmentofrel00brea/developmentofrel00brea_djvu.xml", from: 27, to: 394 },
+        { url: "https://archive.org/download/developmentofrel00breauoft/developmentofrel00breauoft_djvu.xml", from: 25, to: 392 },
+        { url: "https://archive.org/download/developmentofrel00brea_1/developmentofrel00brea_1_djvu.xml", from: 27, to: 396 },
+      ],
+      // the primary's leaf on which each lecture opens
+      starts: [[27, 1], [73, 2], [94, 3], [142, 4], [166, 5], [189, 6], [223, 7], [281, 8], [336, 9], [368, 10]],
+      /* each lecture's head runs over two or three rows, and the scans read its first row in small capitals as text:
+         the leading blocks that are a head, a row in capitals or a row broken at a hyphen are the printed title,
+         which the tab carries */
+      post: (got) => got.map((ch) => {
+        const bl = ch.html.split("\n");
+        let k = 0;
+        while (k < 3 && k < bl.length && (/^<p class="bk-head">/.test(bl[k]) || (/^<p>/.test(bl[k]) && bl[k].length < 160 &&
+          (/-<\/p>$/.test(bl[k]) || bl[k].replace(/<[^>]+>|[^A-Za-z]/g, "").replace(/[a-z]/g, "").length > 0.6 * bl[k].replace(/<[^>]+>|[^A-Za-z]/g, "").length)))) k++;
+        return Object.assign({}, ch, { html: bl.slice(k).join("\n") });
+      }),
+    },
   },
 };
 
@@ -35874,6 +37282,33 @@ function zhuangziQuotes(t, c) {
   }
   return out;
 }
+/* ONE RUN OF TEXT CUT INTO FOLIO'S PARTS (Dec 2026, Avvakum's Life, which the printing sets as one unbroken
+   text after Mirsky's preface). `ocr.cuts` is [[n, words], …]: part n opens on the paragraph that opens on
+   those words, which must stand at the head of exactly one paragraph of the run, or the run throws.
+   `ocr.cutDrop` is [[from, to], …]: the html from the paragraph opening on `from` up to the one opening on `to`
+   (not included) is not taken. Part 1 is what precedes the first cut. */
+function cutPost(got, BOOK) {
+  if (got.length !== 1) throw new Error("cutPost: expects one voted chapter, got " + got.length);
+  let h = got[0].html;
+  const at = (w) => {
+    const k = "<p>" + w;
+    const i = h.indexOf(k);
+    if (i < 0 || h.indexOf(k, i + 1) >= 0) throw new Error("cutPost: " + JSON.stringify(w) + " opens " + (i < 0 ? "no" : "more than one") + " paragraph");
+    return i;
+  };
+  for (const [a, b] of BOOK.ocr.cutDrop || []) { const i = at(a), j = at(b); if (j <= i) throw new Error("cutPost: drop out of order"); h = h.slice(0, i) + h.slice(j); }
+  const out = [];
+  let prev = 0, n = got[0].n;
+  for (const [m, w] of BOOK.ocr.cuts) {
+    const i = at(w);
+    if (i <= prev) throw new Error("cutPost: cut " + m + " out of order");
+    out.push({ n, html: h.slice(prev, i).trim(), notes: [] });
+    prev = i; n = m;
+  }
+  out.push({ n, html: h.slice(prev).trim(), notes: [] });
+  console.log("  cut into " + out.length + " parts: " + out.map((c) => c.n + " (" + Math.round(c.html.length / 1000) + "K)").join(", "));
+  return out;
+}
 function zhuangziPost(got, BOOK) {
   const c = { titles: 0, paras: 0, gaps: 0, figs: 0, alone: 0, d: 0, quotes: 0, li: 0, opened: 0, closed: 0, twice: 0 };
   const units = /^(?:li|years?|feet|cubits|days|months|inches|times|men|ounces|piculs|thousand|hundred|o'clock)\b/;
@@ -35979,7 +37414,8 @@ function applyReFixes(h) {
       throw new Error("a reFixes row needs a global RegExp: " + rx);
     const key = String(rx);
     if (!(key in REFIX_HITS)) REFIX_HITS[key] = 0;
-    h = h.replace(rx, (...a) => { REFIX_HITS[key]++; return to; });
+    // `to` is the text put in, literally (no $1); a function is called as String.replace calls one (Dec 2026, Breasted)
+    h = h.replace(rx, (...a) => { REFIX_HITS[key]++; return typeof to === "function" ? to(...a) : to; });
   }
   return h;
 }
@@ -48902,6 +50338,373 @@ function smithPrep(h, warn) {
   h = h.replace(/<span class="ft30">\}<\/span>\s*/g, "");
   return h;
 }
+
+/* `prep: "reed"` — Project Gutenberg 3076, Reed's Ten Days That Shook the World, reshaped into the
+   `pgchapters` form (Dec 2026). The file is an old plain etext later marked up as HTML (no anchors on
+   notes, no page marks), so every structure is rebuilt here and every count throws on a mismatch:
+   · 26 DIVISIONS, each given a `<hr class="chap">` and a sequential `<h3 class="won">` numeral: the
+     Preface, the Notes and Explanations, the twelve chapters (`<h2>Chapter N<br>Title</h2>`) and the
+     twelve Appendices to Chapters I–XII (`<h3>APPENDIX TO CHAPTER N</h3>`), each titled by its own `<h4>`.
+   · THE 17 NOTES are paragraphs "[N] text" set after the paragraph that cites them, numbered through the
+     book; each becomes a Gutenberg footnote div and each "[N]" in the text its marker (18: note 2 is
+     cited twice, both times "See Notes and Explanations").
+   · THE 17 PICTURES are marked "[Graphic, page N: …]" and followed by the plate's caption or its
+     translation; the marker and the caption blocks under it (`REED_FIGS`, counted by eye) go, as the
+     Library sets no pictures. The appendix's p. 354 questionnaire is a bare picture, so its heading stays.
+   · A centred line is a head (an appendix item's number and title, a document's name), a capitals one in
+     title case; an `<h5>` is a line of a quoted document (a proclamation's heading, a signature) and stays
+     a paragraph; `p.letter` is a quotation; `p.right` a paragraph; each table is kept (`<div class="center">`).
+   · Chapter XI's title carries an appendix reference, "(See App. XI, Sect. 1)", which goes from the title. */
+const REED_FIGS = { 33: 1, 46: 1, 49: 4, 96: 1, 104: 1, 166: 3, 184: 2, 205: 1, 224: 1, 227: 1, 251: 1, 254: 1,
+  276: 1, 279: 1, 281: 1, 287: 1, 354: 0 };
+function reedPrep(h, warn) {
+  const want = (what, n, k) => { if (k !== n) throw new Error("reed: expected " + n + " " + what + ", found " + k); };
+  const a = h.indexOf('<h2><a id="pref01"></a>Preface</h2>'), e = h.indexOf("*** END OF");
+  if (a < 0 || e < 0 || h.indexOf("*** START OF") < 0) throw new Error("reed: the Preface head or Gutenberg's START/END lines are missing");
+  let s = h.slice(a, e).replace(/<!--[\s\S]*?-->/g, "").replace(/<\/?div\b[^>]*>/g, "");
+  s = s.replace(/<p>\s*Ten Days That Shook The World\s*<\/p>/, () => "");
+  /* the pictures and their captions */
+  const blk = /\s*<(p|h5)\b[^>]*>[\s\S]*?<\/\1>/y;
+  let figs = 0;
+  s = s.replace(/<p>\s*\[Graphic, page (\d+)(?::[^\]]*)?\]\s*<\/p>/g, (w, pg) => {
+    if (!(pg in REED_FIGS)) throw new Error("reed: a picture the table does not name: page " + pg);
+    figs++;
+    return "@@FIG" + pg + "@@";
+  });
+  want("pictures", Object.keys(REED_FIGS).length, figs);
+  for (const pg of Object.keys(REED_FIGS)) {
+    const at = s.indexOf("@@FIG" + pg + "@@");
+    let end = at + ("@@FIG" + pg + "@@").length;
+    for (let k = 0; k < REED_FIGS[pg]; k++) {
+      blk.lastIndex = end;
+      const m = blk.exec(s);
+      if (!m) throw new Error("reed: picture of page " + pg + " has fewer caption blocks than the table says");
+      end = blk.lastIndex;
+    }
+    s = s.slice(0, at) + '<div class="figcenter"></div>' + s.slice(end);
+  }
+  /* the notes, then their markers */
+  let notes = 0, marks = 0;
+  s = s.replace(/<p>\s*\[(\d+)\]\s*([\s\S]*?)<\/p>/g, (w, n, t) => {
+    notes++;
+    return '<div class="footnote"><a id="Footnote_' + n + "_" + n + '"></a><p>' + t.trim() + "</p></div>";
+  });
+  s = s.replace(/\[(\d+)\]/g, (w, n) => { marks++; return '<a href="#Footnote_' + n + "_" + n + '" class="fnanchor">[' + n + "]</a>"; });
+  want("notes", 17, notes);
+  want("note markers", 18, marks);
+  /* the divisions */
+  let div = 0;
+  const open = (title) => '<hr class="chap">\n<h3 class="won">' + toRoman(++div) + "</h3>\n<h4>" + title + "</h4>";
+  s = s.replace(/<h2><a id="pref0([12])"><\/a>([^<]*)<\/h2>/g, (w, k, t) => open(t.trim()));
+  s = s.replace(/<h2><a id="chap\d+"><\/a>Chapter ([IVX]+)<br>\s*([\s\S]*?)<\/h2>/g, (w, r, t) =>
+    open(t.replace(/\s*\(See App\. XI, Sect\. 1\)/, "").replace(/\s+/g, " ").trim()));
+  s = s.replace(/<h3>(?:<a id="chap13"><\/a>)?APPENDIX TO CHAPTER ([IVX]+)<\/h3>/g, (w, r) => open("Appendix to Chapter " + r));
+  want("divisions", 26, div);
+  if (/<h2\b/.test(s)) throw new Error("reed: an <h2> is left after the divisions were cut");
+  /* the Notes and Explanations' own heads, and every other line */
+  let heads = 0;
+  s = s.replace(/<h3>([^<]*)<\/h3>/g, (w, t) => { heads++; return "<h4>" + t.trim() + "</h4>"; });
+  want("heads in the Notes and Explanations", 7, heads);
+  s = s.replace(/<p class="center">([\s\S]*?)<\/p>/g, (w, t) => {
+    const x = t.replace(/\s*<br>\s*/g, " ").replace(/\s+/g, " ").trim();
+    const letters = x.replace(/<[^>]+>/g, "").replace(/[^A-Za-z]/g, "");
+    return "<h4>" + (letters.length >= 4 && letters === letters.toUpperCase() ? titleCaseHead(x) : x) + "</h4>";
+  });
+  s = s.replace(/<h5>([\s\S]*?)<\/h5>/g, "<p>$1</p>");
+  s = s.replace(/<p class="letter">([\s\S]*?)<\/p>/g, "<blockquote><p>$1</p></blockquote>");
+  s = s.replace(/<p class="right">/g, "<p>");
+  let tables = 0;
+  s = s.replace(/<table\b[\s\S]*?<\/table>/g, (t) => { tables++; return '<div class="center">' + t + "</div>"; });
+  want("tables", 7, tables);
+  if (/<p class=/.test(s)) warn("reed: a paragraph class the prep does not know: " + s.match(/<p class="[^"]*"/)[0]);
+  return h.slice(0, h.indexOf("*** START OF")) + "*** START OF THE TEXT ***\n" + s + '\n<hr class="chap">\n' + h.slice(e);
+}
+/* `prep: "herzen"` — Constance Garnett's translation of Herzen's My Past and Thoughts (Knopf, 1924–28) in
+   six Project Gutenberg ebooks (76599, 78332, 78336, 78360, 78361, 78377; `urls`, cached as `en-vol<N>.html`),
+   reshaped into the `pgchapters` form (Dec 2026). Volume I and Volumes II–VI were produced by two hands, so
+   both markups are read; each volume is known by its START line ("VOL. N (OF 6)"), and every count throws:
+   · 77 DIVISIONS cut at the heads `HERZEN_DIVS` names, in order, in each volume (a Part's or a Section's head
+     starts the division its first chapter is in, so the Part's epigraph or preface stays with it); each is
+     given a `<hr class="chap">` and a numeral that runs on through the six volumes. What comes before a
+     volume's first division is the translator's front matter — the title pages, the contents, Garnett's
+     Translator's Notes and Volume VI's Introduction, which is hers and not Herzen's — and is left out.
+   · EVERY HEAD becomes an `<h4>` line: "Chapter N" goes (the division's title carries it), the chapter's
+     printed synopsis stays as a line of its own, and a head set in capitals is put in title case; a numeral
+     and its title are joined by a stop ("II. On the Grave of a Friend"). A note on a head is moved to its end.
+   · THE NOTES are printed at the end of each volume (Volume I as "N. text" under `id="fN"`, Volumes II–VI
+     under a FOOTNOTES head as "[N] text"); each goes into the division that cites it, as a Gutenberg note div,
+     and each marker becomes the reader's. A note cited only in the left-out front matter goes with it.
+   · VERSE (Volume I's `lg-container`, the others' `poetry-container`) becomes a quotation, a stanza a
+     paragraph, a line a `<br>`; page marks, small-capital spans and the word joiners before markers go. */
+const HERZEN_DIVS = {
+  1: ["PART I", "Chapter 2", "Chapter 3", "Chapter 4", "Chapter 5", "Chapter 6", "Chapter 7", "Appendix A.",
+    "PART II", "Chapter 9", "Chapter 10", "Chapter 11", "Chapter 12", "Chapter 13", "Chapter 14", "Chapter 15",
+    "Chapter 16", "Chapter 17", "Chapter 18"],
+  2: ["PART III", "Chapter 20", "Chapter 21", "Chapter 22", "Chapter 23", "Chapter 24", "PART IV", "Chapter 26",
+    "Chapter 27", "Chapter 28", "Chapter 29", "Chapter 30", "Chapter 31", "Chapter 32", "Chapter 33",
+    "Appendix (To Chapter 29)"],
+  3: ["PART V", "Chapter 35", "Appendix I", "Chapter 36", "Chapter 37", "Chapter 38", "Appendix II", "Chapter 39",
+    "Chapter 40", "Chapter 41", "Appendix (To Chapter 41)", "Chapter 42", "SECTION TWO", "II The Engelsons"],
+  4: ["SECTION THREE", "II THE YEAR 1849", "III THE YEAR 1851", "IV THE YEAR 1852", "ADDENDA TO SECTION THREE",
+    "SELECTIONS FROM CORRESPONDENCE", "SECTION FOUR", "Chapter 2", "Chapter 3", "Chapter 4", "Chapter 5"],
+  5: ["SECTION FOUR (continued)", "CAMICIA ROSSA", "APOGEE AND PERIGEE", "BEHIND THE SCENES", "THE COMMON FUND",
+    "BAKUNIN AND THE CAUSE OF POLAND", "APPENDIX", "FRAGMENTS", "VENEZIA LA BELLA", "LA BELLE FRANCE",
+    "THE EMPEROR ALEXANDER I."],
+  6: ["ENDS AND BEGINNINGS", "ANOTHER VARIATION ON AN OLD THEME", "THE SUPERFLUOUS AND THE EMBITTERED",
+    "PRINCESS EKATERINA ROMANOVNA DASHKOV", "BAZAROV", "THE RUSSIAN PEOPLE AND SOCIALISM"],
+};
+const HERZEN_NOTES = { 1: 156, 2: 137, 3: 101, 4: 83, 5: 112, 6: 92 };
+function herzenPrep(h, warn) {
+  const want = (what, n, k) => { if (k !== n) throw new Error("herzen: expected " + n + " " + what + ", found " + k); };
+  const vm = /\*\*\* START OF THE PROJECT GUTENBERG EBOOK MY PAST AND THOUGHTS, VOL\. (\d) \(OF 6\) \*\*\*/.exec(h);
+  const e = h.indexOf("*** END OF");
+  if (!vm || e < 0) throw new Error("herzen: a volume's START line (\"VOL. N (OF 6)\") or its END line is missing");
+  const vol = +vm[1], first = Object.keys(HERZEN_DIVS).filter((k) => +k < vol).reduce((n, k) => n + HERZEN_DIVS[k].length, 0);
+  let s = h.slice(h.indexOf("\n", vm.index) + 1, e).replace(/<!--[\s\S]*?-->/g, "").replace(/⁠/g, "");
+  /* a balanced <div> block opened at `at` */
+  const block = (str, at) => {
+    const rx = /<(\/?)div\b[^>]*>/g;
+    rx.lastIndex = at;
+    let depth = 0, m;
+    while ((m = rx.exec(str))) { depth += m[1] ? -1 : 1; if (!depth) return rx.lastIndex; }
+    throw new Error("herzen: an unclosed <div> at offset " + at + " of volume " + vol);
+  };
+  /* verse */
+  let verse = 0;
+  for (let at; (at = s.search(/<div class="(?:poetry-container|lg-container-b)\b/)) >= 0;) {
+    const end = block(s, at), blk = s.slice(at, end);
+    const stanzas = blk.split(/<div class="(?:stanza|group)">/).slice(1).map((st) =>
+      [...st.matchAll(/<div class="(?:verse|line|center)\b[^"]*">([\s\S]*?)<\/div>/g)].map((m) => m[1].trim()).join("<br>"))
+      .filter(Boolean);
+    if (!stanzas.length) throw new Error("herzen: a verse block with no lines in volume " + vol);
+    verse++;
+    s = s.slice(0, at) + "<blockquote>" + stanzas.map((x) => "<p>" + x + "</p>").join("") + "</blockquote>" + s.slice(end);
+  }
+  /* the notes, taken out of the volume's end */
+  const notes = {};
+  const nrx = vol === 1 ? /<div class="footnote" id="f(\d+)">\s*<p[^>]*><a href="#r\1"[^>]*>\1<\/a>\.\s*/g
+    : /<div class="footnote"><p><a class="label pginternal" href="#FNanchor_(\d+)" id="Footnote_\1">\[\1\]<\/a>\s*/g;
+  const firstNote = s.search(vol === 1 ? /<div class="footnote"/ : /<div class="footnotes">/);
+  if (firstNote < 0) throw new Error("herzen: volume " + vol + " has no notes where expected");
+  const tail = s.slice(firstNote);
+  for (const m of tail.matchAll(nrx)) {
+    const at = m.index, end = block(tail, at);
+    notes[m[1]] = "<p>" + tail.slice(at + m[0].length, end).replace(/<\/div>\s*$/, "").trim();
+  }
+  want("notes in volume " + vol, HERZEN_NOTES[vol], Object.keys(notes).length);
+  s = s.slice(0, firstNote);
+  /* markers, page marks, spans */
+  let marks = 0;
+  const mrx = vol === 1 ? /<a id="r(\d+)"><\/a><a class="[^"]*pginternal" href="#f\1"><sup>\[\1\]<\/sup><\/a>/g
+    : /<a class="fnanchor pginternal" href="#Footnote_(\d+)"(?: id="FNanchor_\1")?>\[\1\]<\/a>/g;
+  s = s.replace(mrx, (w, n) => { marks++; return "@@FN" + n + "@@"; });
+  if (/href="#(?:f|Footnote_)\d+"/.test(s)) throw new Error("herzen: a note marker in volume " + vol + " was not recognised");
+  s = s.replace(/<span class="page(?:no|num)"[^>]*>[\s\S]*?<\/span>/g, "");
+  const fixNote = (t) => t.replace(/<span class="page(?:no|num)"[^>]*>[\s\S]*?<\/span>/g, "");
+  /* the divisions */
+  const names = HERZEN_DIVS[vol];
+  const heads = [...s.matchAll(/<h([23])\b[^>]*>([\s\S]*?)<\/h\1>/g)];
+  const flat = (x) => x.replace(/@@FN\d+@@/g, "").replace(/<br\s*\/?>/g, " ").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+  const starts = [];
+  let hi = 0;
+  for (const nm of names) {
+    while (hi < heads.length && !(flat(heads[hi][2]) === nm || flat(heads[hi][2]).startsWith(nm + " "))) hi++;
+    if (hi >= heads.length) throw new Error("herzen: the head \"" + nm + "\" is not found in order in volume " + vol);
+    starts.push(heads[hi].index);
+    hi++;
+  }
+  /* a head as `<h4>` lines */
+  const line = (inner, chapter) => {
+    const fns = inner.match(/@@FN\d+@@/g) || [];
+    let parts = inner.replace(/@@FN\d+@@/g, "").replace(/<\/?(?:span|a)\b[^>]*>/g, "").split(/<br\s*\/?>/)
+      .map((x) => x.replace(/\s+/g, " ").replace(/\(\s+/g, "(").replace(/\s+\)/g, ")").trim()).filter(Boolean);
+    if (chapter) parts = parts.filter((x) => !/^Chapter \d+$/.test(x));
+    const caps = (x) => {
+      const letters = x.replace(/<[^>]+>/g, "").replace(/&amp;/g, "").replace(/[^A-Za-z]/g, "");
+      return letters.length >= 2 && letters === letters.toUpperCase() && !/^[IVXL]+$/.test(letters);
+    };
+    parts = parts.map((x) => x.replace(/^<i>SECTION ([A-Z]+)<\/i>/, (w, k) => "Section " + k[0] + k.slice(1).toLowerCase()));
+    const wasCaps = parts.map(caps);
+    parts = parts.map((x, i) => !wasCaps[i] ? x : titleCaseHead(x.replace(/<\/?(?:i|em)>/g, "").replace(/&amp;/g, "&"))
+      .replace(/&/g, "&amp;").replace(/\((\d+) To (\d+)\)/g, "($1 to $2)").replace(/^Venezia La Bella$/, "Venezia la Bella"));
+    let out;
+    if (chapter) out = parts;
+    else {
+      /* a numeral, a Part's or a Section's label and "Appendix" stand before a stop (a colon for "Appendix",
+         whose next line may open on an initial); two lines of capitals, or two of mixed case, are one line
+         broken in the printing; a capital line over a mixed one is a title over its subtitle */
+      let t = "";
+      parts.forEach((x, i) => {
+        if (!i) { t = x; return; }
+        const prev = parts[i - 1];
+        const label = /^(?:[IVXL]+|\d+)\.?$/.test(prev) || /^(?:Part|Section) [A-Z][a-z]*(?: [A-Z]+)?(?: \(continued\))?$/i.test(prev.replace(/<[^>]+>/g, ""));
+        const sep = x[0] === "(" ? " " : prev === "Appendix" ? ": " : label ? ". " : wasCaps[i - 1] === wasCaps[i] ? " " : ". ";
+        t += (sep === ". " && /[.:!?]$/.test(t) ? " " : sep) + x;
+      });
+      out = t ? [t] : [];
+    }
+    if (fns.length) { if (!out.length) out = [""]; out[out.length - 1] += fns.join(""); }
+    return out.map((x) => "<h4>" + x + "</h4>").join("\n");
+  };
+  const divs = [];
+  starts.forEach((at, i) => {
+    let d = s.slice(at, i + 1 < starts.length ? starts[i + 1] : s.length);
+    const titles = [];
+    d = d.replace(/<h([2-5])\b[^>]*>([\s\S]*?)<\/h\1>/g, (w, lv, inner) => {
+      const x = line(inner, /^Chapter \d+\b/.test(flat(inner)));
+      titles.push(x);
+      return x;
+    });
+    d = d.replace(/<\/?(?:div|figure)\b[^>]*>/g, "").replace(/<span\b[^>]*>|<\/span>/g, "").replace(/<img\b[^>]*>/g, "");
+    if (/<(?:table|h[1-3]|ul|li)\b/.test(d)) throw new Error("herzen: a table, list or high head left in division " + (first + i + 1));
+    const cited = [];
+    d = d.replace(/@@FN(\d+)@@/g, (w, n) => {
+      if (!(n in notes)) throw new Error("herzen: volume " + vol + " cites a note " + n + " that is not printed");
+      if (!cited.includes(n)) cited.push(n);
+      return '<a href="#Footnote_' + n + "_" + n + '" class="fnanchor">[' + n + "]</a>";
+    });
+    const nd = cited.map((n) => '<div class="footnote"><a id="Footnote_' + n + "_" + n + '"></a>' +
+      fixNote(notes[n]).replace(/<\/?(?:div|span)\b[^>]*>/g, "") + "</div>").join("\n");
+    divs.push('<hr class="chap">\n<h3 class="won">' + toRoman(first + i + 1) + "</h3>\n<h4>" +
+      flat(titles[0] || "").slice(0, 80) + "</h4>\n" + d + "\n" + nd);
+  });
+  want("divisions in volume " + vol, names.length, divs.length);
+  if (!marks) throw new Error("herzen: no note markers in volume " + vol);
+  if (verse < 1) warn("herzen: no verse in volume " + vol);
+  return h.slice(0, vm.index) + "*** START OF THE TEXT ***\n" + divs.join("\n") + '\n<hr class="chap">\n' + h.slice(e);
+}
+/* `prep: "herberstein"` — R. H. Major's translation of Herberstein's Rerum Moscoviticarum Commentarii (Hakluyt
+   Society, 1851–52), read off Wikisource's scan pages and reshaped into the `pgchapters` form (Dec 2026). Each
+   `urls` entry is ONE API parse of a run of scan pages (`<pages index=… from to />`), so the cached file is the
+   API's JSON; the volume is known by the page names in it. Every count throws:
+   · 19 DIVISIONS cut at the centred heads `HERB_DIVS` names, in order (the head itself goes: the division's title
+     carries it). Volume II's text opens on no head at all — its first lines, set in black letter and small
+     capitals, announce the "Chorography" — so its first division starts with the parse. Every other centred
+     block is a head line (`<h4>`) where it is set in black letter, else a paragraph (the stars that mark the
+     editor's omissions, the dedication's subscription); "END OF THE FIRST VOLUME." and "THE END." go.
+   · THE NOTES are the parse's reference list (Volume I's `{{smallrefs}}` on its last page gathers them all);
+     each goes into the division that cites it as a Gutenberg note div, and each marker becomes the reader's.
+   · Page marks, the wiki's style blocks, spacing divs, its brackets round a reconstructed letter (the letter is
+     kept) and the one picture (the Russian cavalry plate, Volume I) go; spans are unwrapped. */
+const HERB_DIVS = {
+  1: ["DEDICATION.", "TO THE READER.", "NOTES UPON RUSSIA.", "Mode of Inaugurating their Princes.", "Religion.", "Baptism.",
+    "Their mode of contracting Marriages.", "The following are Ordinances made by the Grand"],
+  2: [null, "Journey to Petchora Jugaria, as far as the River Obi", "I now return to the Principalities of Moscow.",
+    "Of the Tartars.", "Of Lithuania.", "Of their Wild Beasts.", "The Navigation of the Frozen Ocean.",
+    "On their Manner of receiving and treating Ambassadors.", "My Journeys into Russia.", "My Return",
+    "My Route on my Second Embassy."],
+};
+const HERB_NOTES = { 1: 77, 2: 25 };
+function herbersteinPrep(raw, warn) {
+  const want = (what, n, k) => { if (k !== n) throw new Error("herberstein: expected " + n + " " + what + ", found " + k); };
+  let s = JSON.parse(raw).parse.text;
+  const vm = /data-page-name="Page:Notes upon Russia \(volume (\d), 1851\)\.djvu\//.exec(s);
+  if (!vm) throw new Error("herberstein: no scan page of either volume in the parse");
+  const vol = +vm[1], first = vol === 1 ? 0 : HERB_DIVS[1].length;
+  const flat = (x) => x.replace(/<sup[\s\S]*?<\/sup>/g, "").replace(/<br\s*\/?>/g, " ").replace(/<[^>]+>/g, "")
+    .replace(/&#160;|&#32;/g, " ").replace(/&#8203;/g, "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+  /* the wiki's own furniture */
+  let pages = 0;
+  s = s.replace(/<style\b[\s\S]*?<\/style>|<link\b[^>]*>/g, "");
+  s = s.replace(/<span><span class="pagenum ws-pagenum"[\s\S]*?<\/span><\/span><\/span>/g, () => { pages++; return ""; });
+  s = s.replace(/<span class="[^"]*ws-noexport[^"]*">[^<]*<\/span>/g, "");
+  s = s.replace(/<div class="(?:wst-dhr|&#95;&#95;nop wst-nop|paragraphbreak)"[^>]*>[\s\S]*?<\/div>/g, "");
+  s = s.replace(/<hr\b[^>]*>/g, "");
+  let figs = 0;
+  s = s.replace(/<figure\b[\s\S]*?<\/figure>/g, () => { figs++; return ""; });
+  want("pictures in volume " + vol, vol === 1 ? 1 : 0, figs);
+  /* the notes */
+  const notes = {};
+  /* a note is keyed by its serial in the list: the wiki names a note that runs over a page ("p197") */
+  const serial = {};
+  for (const m of s.matchAll(/<li id="cite&#95;note-([^"]+)">([\s\S]*?)<\/li>/g)) {
+    const t = /<span class="reference-text">([\s\S]*)<\/span>\s*$/.exec(m[2]);
+    if (!t) throw new Error("herberstein: note " + m[1] + " of volume " + vol + " has no text");
+    serial[m[1].replace(/&#95;/g, "_")] = String(Object.keys(serial).length + 1);
+    notes[serial[m[1].replace(/&#95;/g, "_")]] = t[1].trim();
+  }
+  want("notes in volume " + vol, HERB_NOTES[vol], Object.keys(notes).length);
+  const refAt = s.search(/<ol class="references">/);
+  if (refAt < 0) throw new Error("herberstein: the reference list of volume " + vol + " is not where expected");
+  s = s.slice(0, refAt);
+  let marks = 0;
+  s = s.replace(/<sup id="cite&#95;ref-[^"]*" class="reference"><a href="#cite_note-([^"]+)">[\s\S]*?<\/a><\/sup>/g, (w, k) => {
+    if (!serial[k]) throw new Error("herberstein: a marker for a note not in the list: " + k);
+    marks++;
+    return "@@FN" + serial[k] + "@@";
+  });
+  if (/class="reference"/.test(s)) throw new Error("herberstein: a note marker in volume " + vol + " was not recognised");
+  /* Volume II's opening, its first line in black letter misread by the OCR and never proofread (djvu 29, read off
+     the scan): the running title "NOTES UPON RUSSIA." goes, and the announcement, printed in capitals after a
+     black-letter first line, is set as a paragraph in ordinary case. */
+  if (vol === 2) {
+    const rx = /<p>NOTES UPON RUSSIA\.\s*<\/p>\s*<p>H s\(\}all noixi[\s\S]*?MORE REMARKABLE PLACES\.\s*<\/p>/;
+    want("openings of volume II", 1, (s.match(new RegExp(rx.source, "g")) || []).length);
+    s = s.replace(rx, "<p>I shall now undertake the “Chorography” of the principality and lordship of the Grand Duke " +
+      "of Muscovy, taking Moscow, the principal city, as the starting point; and proceeding thence, I shall describe " +
+      "the surrounding and more famous principalities only, for in so great an expanse I have not been able to trace " +
+      "exactly the names of all the provinces. The reader must, therefore, content himself with the names of the " +
+      "cities, rivers, mountains, and some of the more remarkable places.</p>");
+  }
+  /* the centred blocks: division heads, head lines, plain lines */
+  const names = HERB_DIVS[vol];
+  const starts = [];
+  if (names[0] === null) starts.push({ at: s.indexOf('<div class="prp-pages-output"'), end: s.indexOf('<div class="prp-pages-output"') });
+  const blocks = [];
+  for (const m of s.matchAll(/<div class="wst-center[^"]*"[^>]*>/g)) {
+    const e = blockEnd(s, m.index, "div");
+    if (e < 0) throw new Error("herberstein: an unbalanced centred block in volume " + vol);
+    blocks.push({ at: m.index, end: e, html: s.slice(m.index, e) });
+  }
+  let ni = names[0] === null ? 1 : 0;
+  const role = new Map();
+  for (const b of blocks) {
+    const t = flat(b.html);
+    if (ni < names.length && t.startsWith(names[ni])) { starts.push(b); role.set(b, "div"); ni++; }
+    else if (/^(?:END OF THE FIRST VOLUME\.|the end\.)$/i.test(t)) role.set(b, "drop");
+    else role.set(b, /class="blackletter/.test(b.html) ? "head" : "line");
+  }
+  want("division heads in volume " + vol, names.length, starts.length);
+  const inner = (b) => b.html.replace(/^<div[^>]*>/, "").replace(/<\/div>$/, "").replace(/<\/?p>/g, " ").trim();
+  let out = s;
+  for (const b of blocks.slice().reverse()) {
+    const r = role.get(b);
+    const x = r === "div" ? "@@DIV@@" : r === "drop" ? "" : r === "head" ? "<h4>" + inner(b).replace(/<br\s*\/?>/g, " ") + "</h4>"
+      : "<p>" + inner(b).replace(/<span class="wst-gap[^"]*"[^>]*><\/span>/g, " ") + "</p>";
+    out = out.slice(0, b.at) + x + out.slice(b.end);
+  }
+  if (names[0] === null) out = out.replace('<div class="prp-pages-output"', '@@DIV@@<div class="prp-pages-output"');
+  /* the other blocks become paragraphs; the parser's containers go */
+  out = out.replace(/<div class="(?:wst-right|wst-hanging-indent)[^"]*"[^>]*>\s*([\s\S]*?)\s*<\/div>/g, "$1");
+  out = out.replace(/<div style="text-align:left; margin-left:3em">([\s\S]*?)<\/div>/g, "<p>$1</p>");
+  out = out.replace(/<\/?div\b[^>]*>/g, "").replace(/<span\b[^>]*>|<\/span>/g, "").replace(/&#32;/g, " ");
+  /* a run the parser left bare (the dedication's hanging-indent address; two paragraphs that open a scan page with
+     no blank line before them) is a paragraph of its own; a <p> opened inside an unclosed one closes it */
+  let bare = 0;
+  out = out.split(/(<(?:p|h4|blockquote)\b[^>]*>[\s\S]*?<\/(?:p|h4|blockquote)>|@@DIV@@)/).map((x, i) => {
+    if (i % 2 || !x.replace(/<\/?p>|<br\s*\/?>/g, "").trim()) return i % 2 ? x : x.replace(/<\/?p>/g, "");
+    bare++;
+    return "<p>" + x.replace(/<\/?p>/g, "").trim() + "</p>";
+  }).join("");
+  warn("herberstein: volume " + vol + ": " + bare + " bare run(s) of text set as paragraphs");
+  const parts = out.split("@@DIV@@");
+  const lead = flat(parts.shift());
+  if (lead) throw new Error("herberstein: text before the first division of volume " + vol + ": " + lead.slice(0, 60));
+  want("divisions in volume " + vol, names.length, parts.length);
+  const divs = parts.map((d, i) => {
+    const cited = [];
+    d = d.replace(/@@FN(\d+)@@/g, (w, n) => {
+      if (!(n in notes)) throw new Error("herberstein: volume " + vol + " cites a note " + n + " that is not printed");
+      if (!cited.includes(n)) cited.push(n);
+      return '<a href="#Footnote_' + n + "_" + n + '" class="fnanchor">[' + n + "]</a>";
+    });
+    const nd = cited.map((n) => '<div class="footnote"><a id="Footnote_' + n + "_" + n + '"></a><p>' +
+      notes[n].replace(/<span\b[^>]*>|<\/span>/g, "") + "</p></div>").join("\n");
+    return '<hr class="chap">\n<h3 class="won">' + toRoman(first + i + 1) + "</h3>\n<h4>" + (names[i] || "Chorography") + "</h4>\n" + d + "\n" + nd;
+  });
+  want("note markers in volume " + vol, vol === 1 ? HERB_NOTES[1] : HERB_NOTES[2], marks);
+  return "*** START OF THE TEXT ***\n" + divs.join("\n") + '\n<hr class="chap">\n*** END OF THE TEXT ***\n';
+}
 /* A head set in capitals, in title case — the house form's own rule (book-emend.js), a numeral kept. */
 function titleCaseHead(t) {
   return require("./book-emend.js").titleCase(t).replace(/\bArt\b\./g, "Art.");
@@ -49375,6 +51178,157 @@ function riisPrep(h, warn) {
     return "<blockquote>" + paras.map((p) => "<p>" + p + "</p>").join("") + "</blockquote>";
   });
   want("verse lines left", 0, /<div class="line">/g);
+  return h;
+}
+
+/* ============================================================
+   KROPOTKIN'S MEMOIRS OF A REVOLUTIONIST — a Gutenberg file reshaped into the `pgchapters` form   (prep: "kropotkin")
+   ============================================================
+   Dec 2026. Gutenberg ebook 73882 is a proofread transcription of Swan Sonnenschein's London edition of 1906 (the
+   second edition: the text of 1899, Brandes's Preface, and Kropotkin's new Preface on Russia up to 1906), in
+   ebookmaker's current markup. This rewrites it into the shape `extractPgChapters` reads, every count checked and
+   THROWING on a mismatch:
+   · SIXTY-EIGHT DIVISIONS: Kropotkin's untitled note of October 1899 (a `<h4 id="KROP_NOTE">` is put over it for
+     `front`), Brandes's Preface, the Preface to the Second Edition, then the sixty-five sections of the six Parts.
+     The sections are headed by a bare `<h3>` numeral that restarts in each Part; the numerals are checked as I..k
+     against the Part counts (10, 9, 8, 16, 5, 17) and each becomes a sequential `<h5 id="KROP_N">` for
+     `chapterHead`, opened by `<hr class="chap" />`. The Part title pages (`<h2>PART FIRST<br>CHILDHOOD</h2>`) go;
+     the tab names the Part.
+   · THE RULES are `<hr class="chap x-ebookmaker-drop">`, which the reader's `class="chap"` cannot see; the page
+     marks carry an id and brackets (`<span class="pagenum" id="Page_1">(1)</span>`), which its span rule cannot
+     see. Both are put in James's form. None of the 494 page marks falls inside a word (measured: each has a space
+     on one side at least, and none follows a hyphen).
+   · THE VERSE (three lines quoted from Racine, a song, a couplet: `poetry-container`) becomes a quotation.
+   · THE TRANSCRIBER'S 23 CORRECTIONS (`<span class="cor" title="Source: …">`) stand as corrected; the span goes in
+     the tag strip. The printer's line under the last page and the transcriber's notes are left out; there are no
+     footnotes in the book. */
+function kropotkinPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("kropotkin: expected " + n + " " + what + ", found " + k); };
+  const odd = [...new Set(h.match(/&[A-Za-z0-9#]+;/g) || [])].filter((e) => !/^&(?:amp|lt|gt|quot|nbsp);$/.test(e));
+  if (odd.length) warn("kropotkin: entities the prep does not know: " + odd.join(" "));
+  want("division rules", 13, /<hr class="chap x-ebookmaker-drop">/g);
+  h = h.replace(/<hr class="chap x-ebookmaker-drop">/g, '<hr class="chap" />');
+  want("page marks", 494, /<span class="pagenum" id="Page_[0-9ivxl]+">\([0-9ivxl]+\)<\/span>/g);
+  h = h.replace(/<span class="pagenum" id="Page_[0-9ivxl]+">\(([0-9ivxl]+)\)<\/span>/g, '<span class="pagenum">$1</span>');
+  /* the front matter */
+  const note = /(<div class="chapter">\s*<p><span class="pagenum">v<\/span><\/p>\s*)(<p class="noindent">This book would not probably have been written)/;
+  if (!note.test(h)) throw new Error("kropotkin: the note of 1899 is not where it was");
+  h = h.replace(note, '$1<h4 id="KROP_NOTE">NOTE</h4>\n$2');
+  want("Brandes's Preface heads", 1, /<h2 class="nobreak" id="PREFACE">PREFACE<\/h2>/g);
+  h = h.replace(/<h2 class="nobreak" id="PREFACE">PREFACE<\/h2>/, '<h4 id="PREFACE">PREFACE</h4>');
+  const second = /<h2 class="nobreak" id="PREFACE_SECOND">PREFACE<br>\s*<span class="title">TO THE SECOND EDITION<\/span>\s*<\/h2>/;
+  if (!second.test(h)) throw new Error("kropotkin: the second Preface's head is not where it was");
+  h = h.replace(second, '<h4 id="PREFACE_SECOND">PREFACE TO THE SECOND EDITION</h4>');
+  /* the Part title pages, and the sections under them */
+  const PARTS = ["FIRST", "SECOND", "THIRD", "FOURTH", "FIFTH", "SIXTH"], COUNTS = [10, 9, 8, 16, 5, 17];
+  const partRx = /<div class="chapter">\s*<p><span class="pagenum">\d+<\/span><\/p>\s*<h2 class="nobreak" id="PART_[A-Z]+">PART ([A-Z]+)<br>\s*<span class="title">[^<]*<\/span><\/h2>\s*<\/div>/g;
+  const seen = [];
+  h = h.replace(partRx, (w, p) => { seen.push(p); return "@@KROP_PART@@"; });
+  if (seen.join() !== PARTS.join()) throw new Error("kropotkin: the Part heads read " + seen.join(", "));
+  want("section heads", 65, /<h3>[IVXL]+<\/h3>/g);
+  let part = 0, inPart = 0, k = 0;
+  const per = [];
+  h = h.replace(/@@KROP_PART@@|<h3>([IVXL]+)<\/h3>/g, (w, r) => {
+    if (!r) { part++; inPart = 0; per.push(0); return ""; }
+    if (!part) throw new Error("kropotkin: a section head before the first Part");
+    if (r !== toRoman(++inPart)) throw new Error("kropotkin: Part " + PARTS[part - 1] + ", section " + inPart + " is headed " + r);
+    per[part - 1]++;
+    k++;
+    return '<hr class="chap" />\n<h5 id="KROP_' + toRoman(k) + '">' + toRoman(k) + "</h5>";
+  });
+  if (per.join() !== COUNTS.join()) throw new Error("kropotkin: the Parts hold " + per.join(", ") + " sections");
+  want("h2 heads left (Gutenberg's header and footer, the contents and the transcriber's notes: outside every division)", 4, /<h2\b/g);
+  /* the printer's line under the last page */
+  want("printer's lines", 1, /<p class="p2 center small">THE ABERDEEN UNIVERSITY PRESS LIMITED<\/p>/g);
+  h = h.replace(/<p class="p2 center small">THE ABERDEEN UNIVERSITY PRESS LIMITED<\/p>/, "");
+  /* verse */
+  want("verse blocks", 3, /<div class="poetry-container">/g);
+  h = pgTakeDivs(h, "poetry-container", (blk) => {
+    const st = blk.split('<div class="stanza">').slice(1);
+    const paras = st.map((s) => [...s.matchAll(/<div class="verse[^"]*">([\s\S]*?)<\/div>/g)].map((m) => m[1].replace(/\s+/g, " ").trim()).join("<br>"));
+    if (!paras.length || paras.some((p) => !p)) throw new Error("kropotkin: a verse block with an empty stanza: " + blk.slice(0, 80));
+    return "<blockquote>" + paras.map((p) => "<p>" + p + "</p>").join("") + "</blockquote>";
+  });
+  want("verse lines left", 0, /<div class="verse/g);
+  return h;
+}
+
+/* ============================================================
+   GOGOL'S DEAD SOULS — Hogarth's translation, a Gutenberg file reshaped into the `pgchapters` form   (prep: "gogol")
+   ============================================================
+   Dec 2026. Gutenberg ebook 1081 (1997, re-marked by David Widger) is D. J. Hogarth's translation as Everyman's
+   Library printed it (J. M. Dent, 1915), with John Cournos's Introduction. An old file: every head an `<h2>` or `<h3>`
+   between two anchor paragraphs that hold an HTML comment, a spacer `<div>` of four `<br>`s before each, and the
+   notes in one list at the end. This rewrites it into the shape `extractPgChapters` reads, every count checked and
+   THROWING on a mismatch:
+   · SIXTEEN DIVISIONS: Gogol's Preface to the second edition of 1846 ("From the Author to the Reader"), the eleven
+     chapters of Part I and the four of Part II. Each `<h3>CHAPTER N</h3>` is checked as I..k within its Part
+     (11, 4) and becomes a sequential `<h5 id="GOGOL_N">`, opened by `<hr class="chap" />`; the Part heads and the
+     running title "DEAD SOULS" go. Cournos's Introduction, the preparer's note and the contents are left out.
+   · THE COMMENTS (`<!-- H2 anchor -->`) would pass the tag strip as text, and the spacers would leave `<br>`s
+     outside every paragraph; both go first.
+   · THE NOTES: 52, in one list after Part II, `<p class="foot">N (return)<br> [ text]</p>`. Notes 1–3 are on
+     Cournos's Introduction and go with it; the other 49 each go to the foot of the division whose marker cites them,
+     in James's anchor form, their brackets dropped. A marker is a bare `<small>N</small>` link set after a space
+     ("Kotzebue’s 6 plays"); the space goes with it.
+   · THE TRANSLATOR'S BRACKETED LINES where the manuscript of Part II breaks off ("[At this point there is a long
+     hiatus in the original.]") are the edition's, and stay as paragraphs. */
+function gogolPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("gogol: expected " + n + " " + what + ", found " + k); };
+  const odd = [...new Set(h.match(/&[A-Za-z0-9#]+;/g) || [])].filter((e) => !/^&(?:amp|lt|gt|quot|nbsp);$/.test(e));
+  if (odd.length) warn("gogol: entities the prep does not know: " + odd.join(" "));
+  want("division rules already in the file", 0, /<hr class="chap"/g);
+  h = h.replace(/<!--[\s\S]*?-->/g, "");
+  h = h.replace(/<div style="height: 4em;">\s*(?:<br>\s*)*<\/div>/g, "");
+  /* the notes, out of their list */
+  const f0 = h.search(/<h2>\s*FOOTNOTES:\s*<\/h2>/);
+  if (f0 < 0) throw new Error("gogol: no FOOTNOTES head");
+  const notes = [];
+  h = h.slice(0, f0) + h.slice(f0).replace(/<p class="foot">\s*(\d+) \(<a href="#linknoteref-\1" class="pginternal">return<\/a>\)<br>\s*\[\s*([\s\S]*?)\]\s*<\/p>/g, (w, n, t) => {
+    notes.push({ n: +n, t: t.replace(/\s+/g, " ").trim() });
+    return "";
+  });
+  if (notes.length !== 52 || notes.some((x, i) => x.n !== i + 1)) throw new Error("gogol: the notes do not run 1–52");
+  want("note markers", 52, /<a href="#linknote-(\d+)" id="linknoteref-\1" class="pginternal"><small>\1<\/small><\/a>/g);
+  h = h.replace(/\s*<a href="#linknote-(\d+)" id="linknoteref-\1" class="pginternal"><small>\1<\/small><\/a>/g,
+    (w, n) => (+n <= 3 ? w : '<a href="#Footnote_' + n + "_" + n + '" class="fnanchor">[' + n + "]</a>"));
+  /* the heads */
+  const pref = /<h2>\s*AUTHOR’S PREFACE TO THE FIRST PORTION OF THIS WORK\s*<\/h2>\s*<h3>\s*Second Edition published in 1846\s*<\/h3>/;
+  if (!pref.test(h)) throw new Error("gogol: the Preface's head is not where it was");
+  h = h.replace(pref, '<hr class="chap" />\n<h4 id="GOGOL_PREFACE">AUTHOR’S PREFACE</h4>');
+  want("running titles", 1, /<p class="center xbig">\s*DEAD SOULS\s*<\/p>/g);
+  h = h.replace(/<p class="center xbig">\s*DEAD SOULS\s*<\/p>/, "");
+  want("Part heads", 2, /<h2>\s*PART I{1,2}\s*<\/h2>/g);
+  h = h.replace(/<h2>\s*PART I{1,2}\s*<\/h2>/g, "@@GOGOL_PART@@");
+  want("chapter heads", 15, /<h3>\s*CHAPTER [IVXL]+\s*<\/h3>/g);
+  let part = 0, inPart = 0, k = 0;
+  const per = [];
+  h = h.replace(/@@GOGOL_PART@@|<h3>\s*CHAPTER ([IVXL]+)\s*<\/h3>/g, (w, r) => {
+    if (!r) { part++; inPart = 0; per.push(0); return ""; }
+    if (!part) throw new Error("gogol: a chapter head before Part I");
+    if (r !== toRoman(++inPart)) throw new Error("gogol: Part " + part + ", chapter " + inPart + " is headed " + r);
+    per[part - 1]++;
+    k++;
+    return '<hr class="chap" />\n<h5 id="GOGOL_' + toRoman(k) + '">' + toRoman(k) + "</h5>";
+  });
+  if (per.join() !== "11,4") throw new Error("gogol: the Parts hold " + per.join(", ") + " chapters");
+  /* the rule that closes Part II, in the notes' old place */
+  const f1 = h.search(/<h2>\s*FOOTNOTES:\s*<\/h2>/);
+  h = h.slice(0, f1) + '<hr class="chap" />\n' + h.slice(f1);
+  /* each note to the foot of the division that cites it */
+  const ins = new Map();
+  for (const x of notes) {
+    if (x.n <= 3) continue;
+    const at = h.indexOf('href="#Footnote_' + x.n + "_" + x.n + '"');
+    if (at < 0) throw new Error("gogol: note " + x.n + " is never cited");
+    const hr = h.indexOf('<hr class="chap" />', at);
+    if (hr < 0) throw new Error("gogol: no rule after note " + x.n + "'s marker");
+    ins.set(hr, (ins.get(hr) || "") + '\n<div class="footnote"><p><a id="Footnote_' + x.n + "_" + x.n + '"></a><a href="#FNanchor_' +
+      x.n + "_" + x.n + '"><span class="label">[' + x.n + "]</span></a>" + x.t + "</p></div>\n");
+  }
+  [...ins.keys()].sort((a, b) => b - a).forEach((at) => { h = h.slice(0, at) + ins.get(at) + h.slice(at); });
   return h;
 }
 /* A bare table into the centred block `extractPgChapters` keeps (or, in a note, sets a row to a line), the paragraph
@@ -54758,7 +56712,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "kropotkin" ? kropotkinPrep(x, warn) : BOOK.prep === "gogol" ? gogolPrep(x, warn) : BOOK.prep === "reed" ? reedPrep(x, warn) : BOOK.prep === "herzen" ? herzenPrep(x, warn) : BOOK.prep === "herberstein" ? herbersteinPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +

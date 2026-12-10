@@ -175,7 +175,13 @@ function staticChecks() {
          three and cannot admit a card pointing at a different city: no two capitals in the table differ
          only by that word. */
       const dotBare = String(c.map.dot).replace(/^City of /, "").replace(/ City$/, "");
-      ok((c.answerText || "").trim() === c.map.dot || (c.answerText || "").trim() === dotBare || (P && P[3] && (c.answerText || "").trim() === P[3]),
+      /* AND THE ANSWER WRITES "Saint" IN FULL WHERE THE DOT'S KEY ABBREVIATES IT (docs/card-authoring.md, 2026-11-13, on request: "Saint is written in full in a
+         name … never St or St."). The dot's key is Natural Earth's spelling, generated (`St. Paul`); the card's answer is prose and follows the later rule
+         (`Saint Paul`, geo-517) — which this assertion, written when the deck was aligned on the data's spelling (docs/geography-card-plan.md "`Ohio` AND
+         `St._Paul`"), refused. So: equality, OR the answer with every whole word "Saint" abbreviated to "St." being the dot — and then the answer may NOT
+         itself carry "St." or "St", which is the rule's own half. It cannot admit a different city: no two capitals differ only by that word's spelling. */
+      const ansSt = (c.answerText || "").trim(), saintOK = /\bSaint\b/.test(ansSt) && !/\bSt\.?(\s|$)/.test(ansSt) && ansSt.replace(/\bSaint\b/g, "St.") === c.map.dot;
+      ok(saintOK || (c.answerText || "").trim() === c.map.dot || (c.answerText || "").trim() === dotBare || (P && P[3] && (c.answerText || "").trim() === P[3]),
         c.id + ": …and the answer is that city", c.answerText + " / " + c.map.dot);
     }
   });
@@ -241,8 +247,11 @@ function staticChecks() {
   ok(withMem.length >= 1, "a card carries members (the League of Nations)", withMem.length);
   withMem.forEach((c) => {
     const m = c.members, keys = Array.isArray(m.keys) ? m.keys : [];
-    /* `members.areas` (2026-11-20, us-084): a generated set of areas in two shades instead of member countries — the set's file exists, carries both parts,
-       and the card names one shade per part (build-area-sets.js --check holds the file itself) */
+    /* `members.areas` (2026-11-20, us-084): a generated set of areas in shades instead of member countries — the set's file exists, carries both parts
+       (build-area-sets.js --check holds the file itself), and the card names a shade for the parts it DRAWS: the set's first n parts, n = the shades it names
+       (atlas-windows.js `data-map-areas-n`). Since 2026-11-26 (on request: "Remove the former Oklahoma territories from the atlas") us-084 names ONE shade and
+       the window draws today's reservations alone; "a shade for each part" (two) was the rule of 2026-11-20 and went red. Asserted now: one to parts.length
+       shades, every one named — and us-084 exactly one, whose part is the set's first, "current". */
     const ar = m.areas;
     if (ar) {
       const file = path.join(ROOT, "atlas", "data", String(ar.set || "") + ".js"), W = {};
@@ -250,7 +259,8 @@ function staticChecks() {
       if (fs.existsSync(file)) new Function("window", fs.readFileSync(file, "utf8"))(W);
       const A = W.ATLAS_AREA_SETS && W.ATLAS_AREA_SETS[ar.set];
       ok(!!A && A.parts.length === 2 && A.parts.every((p) => p.rings.length > 0), c.id + ": …which defines its two parts", A ? A.parts.map((p) => p.id + " " + p.rings.length).join(", ") : "none");
-      ok(Array.isArray(ar.shades) && ar.shades.length === 2 && ar.shades.every((s) => String((s && s.name) || "").trim()), c.id + ": …and the card names a shade for each part");
+      ok(Array.isArray(ar.shades) && ar.shades.length >= 1 && !!A && ar.shades.length <= A.parts.length && ar.shades.every((s) => String((s && s.name) || "").trim()), c.id + ": …and the card names a shade for each part it draws (the set's first n parts)", JSON.stringify(ar.shades));
+      if (c.id === "us-084") ok(Array.isArray(ar.shades) && ar.shades.length === 1 && !!A && A.parts[0].id === "current" && /today/i.test(ar.shades[0].name), "us-084: …one shade, today's reservations — Oklahoma's former ones are not drawn (2026-11-26)", JSON.stringify(ar.shades));
       ok(fs.readFileSync(path.join(ROOT, "app.js"), "utf8").indexOf('"area:' + ar.set + '": { files: ["atlas/data/' + ar.set + '.js"] }') >= 0, c.id + ": …and app.js has its lazy bundle `area:" + ar.set + "`");
     }
     ok(String(m.name || "").trim().length > 0 && (keys.length > 0 || !!ar), c.id + ": the members block names its group and lists countries (or a set of areas)");
@@ -374,6 +384,18 @@ async function browserChecks(page) {
        which on a fitted map card is inside the shaded shape by construction: `fitTarget` centres the view
        on the target's own label point, and Natural Earth's label point is inside its polygon. That is
        what makes the fill readable exactly, with no guessing at which histogram entry it is. */
+    /* THE WINDOW'S RELIEF AND BIOMES ARE SWITCHED OFF FOR THIS READING (2026-12-06). A new reader's window has the relief on (2026-11-22, atlas-embed.js
+       `reliefSetting`) and the biome tint on (2026-12-05), and over a hillshade the shaded place is a multiply (Spotlight (7), 2026-12-04) — so the land under the
+       centre pixel is no one colour and "TINT_SEL at fillA over the map's own land colour" has nothing to be solved for (it read 230,156,63 ⇒ under 172,105,103).
+       The rule is the flat map's; the two buttons' own calls give it that map, and every assertion below is as it was. */
+    {
+      const d0 = await page.evaluate(() => window.AtlasEmbed.stats().draws);
+      await page.evaluate(() => { window.AtlasEmbed.setWindowRelief(false); window.AtlasEmbed.setWindowBiome(false); });
+      await page.waitForFunction((n) => window.AtlasEmbed.stats().draws > n && document.querySelector(".map-card")._folioMap.settled(), d0, { timeout: 60000 }).catch(() => {});
+      await page.waitForTimeout(400);
+      const sw = await page.evaluate(() => { const P = document.querySelector(".map-card")._folioMap.probe(); return P ? [!!P.spec.layers.relief, !!P.spec.layers.biome] : null; });
+      ok(!!sw && sw[0] === false && sw[1] === false, "the window's Relief and Biomes switches turn both off for the tint reading", JSON.stringify(sw));
+    }
     const shot = await page.evaluate(() => {
       const cv = document.querySelector(".mc-canvas"), g = cv.getContext("2d");
       const d = g.getImageData(0, 0, cv.width, cv.height).data, seen = new Map();
@@ -407,10 +429,25 @@ async function browserChecks(page) {
        centre pixel is the shaded shape itself and admits neither. */
     const fill = shot.mid;
     ok(!fill.every((v, i) => v === RGB[i]), "the shaded place is a translucent tint, not a solid fill", fill.join(","));
-    const under = fill.map((v, i) => (v - FILL_A * RGB[i]) / (1 - FILL_A));
-    const land = bulk.find((e) => e.c.every((v, i) => Math.abs(v - under[i]) <= 2));
+    /* THE LAND IS NO LONGER SOLVED FOR OUT OF THE BLEND (2026-12-06), for two reasons that both date from Spotlight and Monochrome (docs/atlas.md §2, 2026-12-04/05).
+       (1) fillA is 0.7 where it was 0.24: dividing by 1 − fillA turns one level of rounding in the fill into 3.3 levels of "land" (246,191,101 solved to
+       225,221,229 against a land of 225,224,230, outside the ±2 this allowed). (2) the bare land is no bulk colour of the canvas any more: every country round
+       the shaded one is the ONE grey over it. So the same rule is asserted FORWARD, and tighter: the centre pixel is TINT_SEL.rgb at TINT_SEL.fillA over the
+       engine's own land colour (`hub.landRGB()`), ±1 a channel — and that land is tied to THIS canvas by its commonest ground: a bulk colour that is the one
+       grey (atlas.js `greyOf`: the mean luminance of SLOT_DAY, a quarter toward the land) at SLOT_ALPHA over the same land, ±1. */
+    const ATLAS_SRC = fs.readFileSync(path.join(ROOT, "atlas", "atlas.js"), "utf8"), mSlots = /const SLOT_DAY = (\[[^\]]+\]);/.exec(ATLAS_SRC), mSlotA = /const SLOT_ALPHA = ([\d.]+),/.exec(ATLAS_SRC);
+    ok(!!mSlots && !!mSlotA, "atlas.js names the day slots and the slot alpha the grey is made of");
+    const hubLand = await page.evaluate(() => window.AtlasEmbed.hub().landRGB().map((v) => v * 255));
+    const want = hubLand.map((v, i) => v + (RGB[i] - v) * FILL_A);
+    const land = fill.every((v, i) => Math.abs(v - want[i]) <= 1) ? { c: hubLand.map(Math.round) } : null;
     ok(!!land, "…of exactly TINT_SEL.rgb at TINT_SEL.fillA over the map's own land colour",
-      fill.join(",") + " ⇒ under " + under.map((v) => Math.round(v)).join(",") + (land ? " = land " + land.c.join(",") : " — no such colour on the canvas"));
+      fill.join(",") + " against " + want.map((v) => Math.round(v)).join(",") + " = the tint over land " + hubLand.map((v) => Math.round(v)).join(","));
+    if (mSlots && mSlotA) {
+      const S = JSON.parse(mSlots[1]).map((h) => [1, 3, 5].map((j) => parseInt(h.substr(j, 2), 16))); let lum = 0; for (const c of S) lum += 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; lum /= S.length;
+      const grey = hubLand.map((v) => { const g = lum + (v - lum) * 0.25; return v + (g - v) * Number(mSlotA[1]); });
+      const ground = bulk.find((e) => e.c.every((v, i) => Math.abs(v - grey[i]) <= 1));
+      ok(!!ground && ground.n > 500, "…and that land is this canvas's own: the countries round the shaded one are the one grey over it, a real area", grey.map((v) => Math.round(v)).join(",") + (ground ? " × " + ground.n : " — no such colour on the canvas: " + bulk.slice(0, 5).map((e) => e.c.join(",")).join(" / ")));
+    }
     const area = bulk.find((e) => e.c.every((v, i) => v === fill[i]));
     ok(area && area.n > 500, "…over a real area of the window rather than a hairline", area && area.n);
   }
@@ -562,7 +599,9 @@ async function browserChecks(page) {
        atlas. Pinned by NAME rather than by count, because the count was what this asserted and a count
        cannot tell a button that was added from one that was renamed — and the window's own handler
        dispatches on exactly these names, so a rename here is a control that silently does nothing. */
-    ok(loc.mcKinds === "go,home,in,out", "it carries the map card's three zoom controls plus the atlas button", loc.mcKinds);
+    /* Two more since: the window's own Relief button (Oct 2026, on request; `folio_window_relief_v1`) and its Biomes leaf button (2026-12-05, docs/atlas.md §2
+       "Biomes": "a leaf button in every window's top-right column"). Still pinned by name, all six. */
+    ok(loc.mcKinds === "biome,go,home,in,out,relief", "it carries the map card's three zoom controls, the relief and biome switches, plus the atlas button", loc.mcKinds);
     /* A locator is an ANNOTATION on a card whose answer is already showing, so unlike a map card's window
        it NAMES the place from the start — holding it back would be asking a question nobody was asked. */
     ok(/knossos/i.test(loc.said), "the canvas names the place, this being the back of the card", loc.said);

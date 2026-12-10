@@ -1803,6 +1803,46 @@
       "usedBy": [
         "build-biomes.js (2026-12-05: permanent ice over the biomes)"
       ]
+    },
+    {
+      "id": "awmc-roman-extent-117",
+      "name": "Ancient World Mapping Center (AWMC) geodata — political shading: the extent of the Roman Empire in 117 CE (roman_empire_ce_117_extent.geojson, 112 unnamed polygons)",
+      "version": "AWMC/geodata commit 7ecf8bccea2efe1e1e9df2daf6001942de73fb87 (the repository's master on 2026-12-06)",
+      "url": "https://raw.githubusercontent.com/AWMC/geodata/7ecf8bccea2efe1e1e9df2daf6001942de73fb87/Cultural-Data/political_shading/roman_empire_ce_117_extent/roman_empire_ce_117_extent.geojson",
+      "sha256": "1ddd9ac15006e8b9ffd4d185d0302295c3d7c321e9bc8ae3fd627e12d128ba29",
+      "bytes": 563590,
+      "licence": "ODbL-1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "Ancient World Mapping Center, “Roman Empire, 117 CE (extent)”, AWMC geodata, https://github.com/AWMC/geodata, made available under the Open Database License (ODbL) 1.0; derived from the Barrington Atlas of the Greek and Roman World, with AWMC’s modifications to OpenStreetMap (© OpenStreetMap contributors, ODbL).",
+      "retrieved": "2026-12-06",
+      "reachable": "2026-12-06 200 through the agent proxy (raw.githubusercontent.com, pinned to a commit; the same sha256 from the raw URL and from a clone of the repository)",
+      "licenceRead": "2026-12-06, read in the repository at the pinned commit. LICENSE.txt (sha256 d9685b90fa7d223f5cb0e7f57d00d5b63de69638c9de0340be2e7cf4dc6ecab3) is the full text of the “ODC Open Database License (ODbL)”. README.md, section “License”: “The GeoJson files are offered under the ODC Open Database License (http://opendatacommons.org/licenses/odbl/1.0/). Data is derived from the Barrington Atlas of the Greek and Roman World, and uses AWMC modifications to OpenStreetMap (https://www.openstreetmap.org/), which is under the ODC Open Database License.” This agrees with docs/atlas-borders-audit.md §3. The file carries NO province names and no dates beyond its title: its polygons are pieces of the empire’s extent, not provinces.",
+      "files": [
+        "roman_empire_ce_117_extent.geojson"
+      ],
+      "usedBy": [
+        "derive-awmc-fixes.js (2026-12-06, the year audit of 100 CE: the two `add` corrections of geometry-fixes.json — the Rhine mouth and the Nile south of Syene — are this file’s polygons clipped to a box; build-history.js checks the fix file against this pin). ODbL share-alike: its geometry enters history.bin only, which is already an ODbL derivative of the OSM coast and says so in its header."
+      ]
+    },
+    {
+      "id": "awmc-roman-extent-200",
+      "name": "Ancient World Mapping Center (AWMC) geodata — political shading: the extent of the Roman Empire in 200 CE (roman_empire_ce_200_extent.geojson, 112 unnamed polygons)",
+      "version": "AWMC/geodata commit 7ecf8bccea2efe1e1e9df2daf6001942de73fb87 (the repository's master on 2026-12-06)",
+      "url": "https://raw.githubusercontent.com/AWMC/geodata/7ecf8bccea2efe1e1e9df2daf6001942de73fb87/Cultural-Data/political_shading/roman_empire_ce_200_extent/roman_empire_ce_200_extent.geojson",
+      "sha256": "b1517aa96d43547925985069f8beefa761c361cad5986d35c7d607e86821527d",
+      "bytes": 566644,
+      "licence": "ODbL-1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "Ancient World Mapping Center, “Roman Empire, 200 CE (extent)”, AWMC geodata, https://github.com/AWMC/geodata, made available under the Open Database License (ODbL) 1.0; derived from the Barrington Atlas of the Greek and Roman World, with AWMC’s modifications to OpenStreetMap (© OpenStreetMap contributors, ODbL).",
+      "retrieved": "2026-12-06",
+      "reachable": "2026-12-06 200 through the agent proxy (raw.githubusercontent.com, pinned to a commit; the same sha256 from the raw URL and from a clone of the repository)",
+      "licenceRead": "2026-12-06, read in the repository at the pinned commit. LICENSE.txt (sha256 d9685b90fa7d223f5cb0e7f57d00d5b63de69638c9de0340be2e7cf4dc6ecab3) is the full text of the “ODC Open Database License (ODbL)”. README.md, section “License”: “The GeoJson files are offered under the ODC Open Database License (http://opendatacommons.org/licenses/odbl/1.0/). Data is derived from the Barrington Atlas of the Greek and Roman World, and uses AWMC modifications to OpenStreetMap (https://www.openstreetmap.org/), which is under the ODC Open Database License.” This agrees with docs/atlas-borders-audit.md §3. The file carries NO province names and no dates beyond its title: its polygons are pieces of the empire’s extent, not provinces.",
+      "files": [
+        "roman_empire_ce_200_extent.geojson"
+      ],
+      "usedBy": [
+        "derive-awmc-fixes.js (2026-12-06, the year audit of 100 CE: the two `add` corrections of geometry-fixes.json — the Rhine mouth and the Nile south of Syene — are this file’s polygons clipped to a box; build-history.js checks the fix file against this pin). ODbL share-alike: its geometry enters history.bin only, which is already an ODbL derivative of the OSM coast and says so in its header."
+      ]
     }
   ],
   "blocked": [

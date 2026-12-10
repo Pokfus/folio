@@ -9,7 +9,7 @@
    WHAT IT PROVES
      1  on the wire: a cold load of #map, the Personal, the Map and the Full Atlas in 216 BCE and 1942, and a deep link with `&war=` fetch no war file — not atlas/data/wars.js, not
         atlas/data/history-wars.bin or its twin (`--report` prints the bytes the page fetched)
-     2  on the pixels: no war tint — in 216 BCE the ground of Latium and of Carthage is plain land or its state's own Spotlight slot colour (no green victor, no red loser) in all
+     2  on the pixels: no war tint — in 216 BCE the ground of Latium and of Carthage is plain land or the one grey of Monochrome (2026-12-05; the seeded reader has Biomes and the relief off) (no green victor, no red loser) in all
         three modes; in November 1942 the ground of Moscow and Kyiv is as neutral too (no Allied green, no Axis red, no occupied tint), and the engine's own report says no war and no front is shown
      3  in the Legend: no Wars switch, no front-line switch, no key of victors, losers or washes, no "open a war from a card" sentence; no front stepper in the page; the saved layers lose their `wars`
         and `fronts` the first time the legend is saved
@@ -42,7 +42,7 @@ const warBytes = () => served.filter((s) => WAR_FILE.test(s.p));
 const READER = ["rm-209", "ww2-001"];
 const seed = `try { if (!localStorage.getItem("folio_v1_seeded")) { localStorage.setItem("folio_v1", JSON.stringify({ cards: Object.fromEntries(${JSON.stringify(READER)}.map((id) => [id, { due: Date.now() + 9e8, ivl: 9, ease: 2.5, status: "review", reps: 2, first: "2026-08-01" }])), settings: { newPerDay: 5 } })); localStorage.setItem("folio_v1_seeded", "1"); }
   localStorage.setItem("folio_tour_v1", "1"); localStorage.setItem("folio_atlas_tour_v1", "1");
-  if (!localStorage.getItem("folio_layers_seeded")) { localStorage.setItem("folio_atlas2_layers_v2", JSON.stringify({ borders: true, provinces: true, countries: false, places: false, physical: false, cities: false, rivers: false, lakes: false, relief: false, strength: 0.7, graticule: false, density: "normal", peoples: "linked", wars: "on", fronts: true })); localStorage.setItem("folio_layers_seeded", "1"); } } catch (e) {}`;
+  if (!localStorage.getItem("folio_layers_seeded")) { localStorage.setItem("folio_atlas2_layers_v2", JSON.stringify({ borders: true, provinces: true, countries: false, places: false, physical: false, cities: false, rivers: false, lakes: false, relief: false, biomes: false, strength: 0.7, graticule: false, density: "normal", peoples: "linked", wars: "on", fronts: true })); localStorage.setItem("folio_layers_seeded", "1"); } } catch (e) {}`;
 
 const A = (page, fn, arg) => page.evaluate(`(() => { const c = document.querySelector(".atlas2").__atlas2; return (${fn.toString()})(c, ${JSON.stringify(arg === undefined ? null : arg)}); })()`);
 const settle = (page) => page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.tilesSettled() && c.waterSettled() && c.historySettled(); }, null, { timeout: 120000 }).then(() => true, () => false);
@@ -52,8 +52,12 @@ async function viewAt(page, lon, lat, kmpp, year) {
 }
 const pixelAtLonLat = (page, lon, lat) => A(page, (c, p) => { const v = c.view, lo = p[0] * Math.PI / 180, la = p[1] * Math.PI / 180; const w = [Math.cos(la) * Math.cos(lo), Math.cos(la) * Math.sin(lo), Math.sin(la)], m = v.rot; const x = v.cx + v.radius * (m[0] * w[0] + m[1] * w[1] + m[2] * w[2]), y = v.cy - v.radius * (m[3] * w[0] + m[4] * w[1] + m[5] * w[2]); return c.pixelAt(x, y); }, [lon, lat]);
 const chroma = (c) => Math.max(c[0], c[1], c[2]) - Math.min(c[0], c[1], c[2]);
-/* Spotlight (2026-12-04): a past state has its own colour, one of five slots laid over the land at the slot alpha (`fillAudit`) — so a "neutral" ground is
-   either achromatic (empty land, Personal's undiscovered ground) or exactly one of those five over the land; a war's green or red is neither */
+/* MONOCHROME (2026-12-05, docs/atlas.md §2; it superseded Spotlight's five visible slot colours of 2026-12-04, which this check allowed): with nothing selected every past
+   state is the ONE grey (`fillAudit().grey`) laid over the land at the slot alpha — so the ground is either achromatic (empty land, Personal's undiscovered ground) or
+   exactly that grey over the land (±6); a slot colour is no longer an own colour, and a war's green or red never was.
+   BIOMES (2026-12-05, on by default) tint the land by biome and the grey multiplies over the tint, so Latium read 183,184,142 — a biome's sage, not a war's green, and the
+   four pixel checks went red. The seeded reader therefore has the Biomes switch OFF, as it has the relief off: the ground under the states is then the flat land and the
+   expected pixel is exact. (test-atlas-biomes.js is the suite for the tint.) */
 let SLOTS = null;
 const hexRGB = (h) => [1, 3, 5].map((k) => parseInt(h.slice(k, k + 2), 16));
 const ownColour = (c) => chroma(c) < 12 || (SLOTS && SLOTS.some((q) => q.every((v, k) => Math.abs(v - c[k]) <= 6)));
@@ -85,10 +89,10 @@ async function open(browser, hash) {
     await A(page, (c, m) => c.study.setMode(m), mode); await settle(page);
     await viewAt(page, 12, 38.5, 6, -216);
     const rome = await pixelAtLonLat(page, 12.5, 41.9), carth = await pixelAtLonLat(page, 10.2, 35.9);
-    if (!SLOTS) { const a = await A(page, (c) => ({ f: c.fillAudit(), land: c.palette().land })); const land = a.land.map((v) => v * 255); SLOTS = (a.f.slotColours || []).map((h) => hexRGB(h).map((v, k) => Math.round(land[k] + (v - land[k]) * a.f.slotAlpha))); }
+    if (!SLOTS) { const a = await A(page, (c) => ({ f: c.fillAudit(), land: c.palette().land })); const land = a.land.map((v) => v * 255); SLOTS = [a.f.grey].map((h) => hexRGB(h).map((v, k) => Math.round(land[k] + (v - land[k]) * a.f.slotAlpha))); }
     const w = await A(page, (c) => ({ wars: c.wars(), fronts: c.fronts() }));
     modes.push([mode, rome, carth]);
-    check(`216 BCE, ${mode}: Latium and the Carthaginian homeland are their own ground — each state its own Spotlight colour or plain land, no green victor, no red loser (rgb ${rome.slice(0, 3)} / ${carth.slice(0, 3)})`, ownColour(rome) && ownColour(carth) && w.wars.shown.length === 0 && w.wars.roles.length === 0 && w.wars.tinted === 0 && !w.wars.ready, JSON.stringify([w.wars.shown, w.wars.roles.length, w.wars.ready]));
+    check(`216 BCE, ${mode}: Latium and the Carthaginian homeland are their own ground — each state the one grey of Monochrome or plain land, no green victor, no red loser (rgb ${rome.slice(0, 3)} / ${carth.slice(0, 3)})`, ownColour(rome) && ownColour(carth) && w.wars.shown.length === 0 && w.wars.roles.length === 0 && w.wars.tinted === 0 && !w.wars.ready, JSON.stringify([w.wars.shown, w.wars.roles.length, w.wars.ready]));
   }
   await A(page, (c, m) => c.study.setMode(m), "map"); await settle(page);
   await viewAt(page, 40, 52, 12, 1942);

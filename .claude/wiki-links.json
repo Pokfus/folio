@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-04T18:15Z",
+ "generated": "2026-12-10T04:30Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9475,
-  "redirect-broader": 896,
-  "redirect-variant": 511,
+  "ok": 9553,
+  "redirect-broader": 907,
+  "redirect-variant": 517,
   "section-redirect": 203,
-  "disambiguation": 157,
-  "none": 1018,
+  "disambiguation": 159,
+  "none": 1021,
   "disambig-resolved": 108,
   "list-page": 5,
   "search-match": 10,
@@ -96644,6 +96644,760 @@
     "Reform and opening up",
     "Economic development in India"
    ]
+  },
+  "in-811": {
+   "answer": "Odantapuri",
+   "title": "Odantapuri",
+   "url": "https://en.wikipedia.org/wiki/Odantapuri",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-812": {
+   "answer": "Silk Road transmission of Buddhism",
+   "title": "Silk Road transmission of Buddhism",
+   "url": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-813": {
+   "answer": "Buddhaghosa",
+   "title": "Buddhaghosa",
+   "url": "https://en.wikipedia.org/wiki/Buddhaghosa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-814": {
+   "answer": "Decline of Buddhism in India",
+   "title": "Decline of Buddhism in the Indian subcontinent",
+   "url": "https://en.wikipedia.org/wiki/Decline_of_Buddhism_in_the_Indian_subcontinent",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Decline of Buddhism in India"
+  },
+  "in-815": {
+   "answer": "Navayana",
+   "title": "Navayana",
+   "url": "https://en.wikipedia.org/wiki/Navayana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-816": {
+   "answer": "Jain cosmology",
+   "title": "Jain cosmology",
+   "url": "https://en.wikipedia.org/wiki/Jain_cosmology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-817": {
+   "answer": "Tirthankara",
+   "title": "Tirthankara",
+   "url": "https://en.wikipedia.org/wiki/Tirthankara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-818": {
+   "answer": "Parshvanatha",
+   "title": "Pārśvanātha",
+   "url": "https://en.wikipedia.org/wiki/P%C4%81r%C5%9Bvan%C4%81tha",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Parshvanatha"
+  },
+  "in-819": {
+   "answer": "Digambara",
+   "title": "Digambara",
+   "url": "https://en.wikipedia.org/wiki/Digambara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-820": {
+   "answer": "Jain monasticism",
+   "title": "Jain monasticism",
+   "url": "https://en.wikipedia.org/wiki/Jain_monasticism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-841": {
+   "answer": "Sikh gurus",
+   "title": "Sikh gurus",
+   "url": "https://en.wikipedia.org/wiki/Sikh_gurus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-842": {
+   "answer": "Guru Granth Sahib",
+   "title": "Guru Granth Sahib",
+   "url": "https://en.wikipedia.org/wiki/Guru_Granth_Sahib",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-843": {
+   "answer": "Gurdwara",
+   "title": "Gurdwara",
+   "url": "https://en.wikipedia.org/wiki/Gurdwara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-844": {
+   "answer": "Golden Temple",
+   "title": "Golden Temple",
+   "url": "https://en.wikipedia.org/wiki/Golden_Temple",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-845": {
+   "answer": "Khalsa",
+   "title": "Khalsa",
+   "url": "https://en.wikipedia.org/wiki/Khalsa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-846": {
+   "answer": "Five Ks",
+   "title": "Five Ks",
+   "url": "https://en.wikipedia.org/wiki/Five_Ks",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-847": {
+   "answer": "Singh Sabha movement",
+   "title": "Singh Sabha movement",
+   "url": "https://en.wikipedia.org/wiki/Singh_Sabha_movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-848": {
+   "answer": "Christianity in India",
+   "title": "Christianity in India",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-849": {
+   "answer": "Saint Thomas Christians",
+   "title": "Saint Thomas Christians",
+   "url": "https://en.wikipedia.org/wiki/Saint_Thomas_Christians",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-850": {
+   "answer": "Padroado",
+   "title": "Padroado",
+   "url": "https://en.wikipedia.org/wiki/Padroado",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-891": {
+   "answer": "Economic history of India",
+   "title": "Economic history of India",
+   "url": "https://en.wikipedia.org/wiki/Economic_history_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-892": {
+   "answer": "Kharif",
+   "title": "Kharif crop",
+   "url": "https://en.wikipedia.org/wiki/Kharif_crop",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Kharif"
+  },
+  "in-893": {
+   "answer": "Grand Anicut",
+   "title": "Kallanai Dam",
+   "url": "https://en.wikipedia.org/wiki/Kallanai_Dam",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Grand Anicut"
+  },
+  "in-894": {
+   "answer": "Zamindar",
+   "title": "Zamindar",
+   "url": "https://en.wikipedia.org/wiki/Zamindar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-895": {
+   "answer": "Ryot",
+   "title": "Ryot",
+   "url": "https://en.wikipedia.org/wiki/Ryot",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-896": {
+   "answer": "Calico",
+   "title": "Calico",
+   "url": "https://en.wikipedia.org/wiki/Calico",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-897": {
+   "answer": "Tree cotton",
+   "title": "Gossypium arboreum",
+   "url": "https://en.wikipedia.org/wiki/Gossypium_arboreum",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Tree cotton"
+  },
+  "in-898": {
+   "answer": "Kashmir shawl",
+   "title": "Kashmir shawl",
+   "url": "https://en.wikipedia.org/wiki/Kashmir_shawl",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-899": {
+   "answer": "Chintz",
+   "title": "Chintz",
+   "url": "https://en.wikipedia.org/wiki/Chintz",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-900": {
+   "answer": "Muziris papyrus",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Muziris",
+    "Ancient Greece–Ancient India relations",
+    "Nelcynda",
+    "Thomas the Apostle",
+    "Sea Peoples"
+   ]
+  },
+  "in-801": {
+   "answer": "Vihara",
+   "title": "Vihāra",
+   "url": "https://en.wikipedia.org/wiki/Vih%C4%81ra",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Vihara"
+  },
+  "in-802": {
+   "answer": "Stupa",
+   "title": "Stupa",
+   "url": "https://en.wikipedia.org/wiki/Stupa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-803": {
+   "answer": "Chaitya",
+   "title": "Chaitya",
+   "url": "https://en.wikipedia.org/wiki/Chaitya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-804": {
+   "answer": "Amaravati Stupa",
+   "title": "Amaravati Stupa",
+   "url": "https://en.wikipedia.org/wiki/Amaravati_Stupa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-805": {
+   "answer": "Bodh Gaya",
+   "title": "Bodh Gaya",
+   "url": "https://en.wikipedia.org/wiki/Bodh_Gaya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-806": {
+   "answer": "Bodhi Tree",
+   "title": "Bodhi tree",
+   "url": "https://en.wikipedia.org/wiki/Bodhi_tree",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Bodhi Tree"
+  },
+  "in-807": {
+   "answer": "Nagarjuna",
+   "title": "Nagarjuna",
+   "url": "https://en.wikipedia.org/wiki/Nagarjuna",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-808": {
+   "answer": "Madhyamaka",
+   "title": "Madhyamaka",
+   "url": "https://en.wikipedia.org/wiki/Madhyamaka",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-809": {
+   "answer": "Yogachara",
+   "title": "Yogachara",
+   "url": "https://en.wikipedia.org/wiki/Yogachara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-810": {
+   "answer": "Vajrayana",
+   "title": "Vajrayana",
+   "url": "https://en.wikipedia.org/wiki/Vajrayana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-821": {
+   "answer": "Jain Agamas",
+   "title": "Jain literature",
+   "url": "https://en.wikipedia.org/wiki/Jain_literature",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Jain Agamas"
+  },
+  "in-822": {
+   "answer": "Jain temple",
+   "title": "Jain temple",
+   "url": "https://en.wikipedia.org/wiki/Jain_temple",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-823": {
+   "answer": "Gommateshwara",
+   "title": "Gommateshwara statue",
+   "url": "https://en.wikipedia.org/wiki/Gommateshwara_statue",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Gommateshwara"
+  },
+  "in-824": {
+   "answer": "Jagat Seth",
+   "title": "Jagat Seth family",
+   "url": "https://en.wikipedia.org/wiki/Jagat_Seth_family",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Jagat Seth"
+  },
+  "in-825": {
+   "answer": "Jainism in India",
+   "title": "Jainism in India",
+   "url": "https://en.wikipedia.org/wiki/Jainism_in_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-826": {
+   "answer": "Islam in India",
+   "title": "Islam in India",
+   "url": "https://en.wikipedia.org/wiki/Islam_in_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-827": {
+   "answer": "Arab conquest of Sindh",
+   "title": "Arab conquest of Sindh",
+   "url": "https://en.wikipedia.org/wiki/Arab_conquest_of_Sindh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-828": {
+   "answer": "Mappila",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Mappila",
+   "suggestions": [
+    "Juda Mappila",
+    "Mappila Malayalam",
+    "Nasrani Mappila",
+    "Mappila songs"
+   ]
+  },
+  "in-829": {
+   "answer": "Conversion to Islam",
+   "title": "Conversion to Islam",
+   "url": "https://en.wikipedia.org/wiki/Conversion_to_Islam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-830": {
+   "answer": "Sufism",
+   "title": "Sufism",
+   "url": "https://en.wikipedia.org/wiki/Sufism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-861": {
+   "answer": "Jajmani system",
+   "title": "Jajmani system",
+   "url": "https://en.wikipedia.org/wiki/Jajmani_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-862": {
+   "answer": "Caste",
+   "title": "Caste",
+   "url": "https://en.wikipedia.org/wiki/Caste",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-863": {
+   "answer": "Jati",
+   "title": "Jāti",
+   "url": "https://en.wikipedia.org/wiki/J%C4%81ti",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-864": {
+   "answer": "Untouchability",
+   "title": "Untouchability",
+   "url": "https://en.wikipedia.org/wiki/Untouchability",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-865": {
+   "answer": "Dalit",
+   "title": "Dalit",
+   "url": "https://en.wikipedia.org/wiki/Dalit",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-866": {
+   "answer": "Adivasi",
+   "title": "Adivasi",
+   "url": "https://en.wikipedia.org/wiki/Adivasi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-867": {
+   "answer": "Scheduled Castes",
+   "title": "Scheduled Castes and Scheduled Tribes",
+   "url": "https://en.wikipedia.org/wiki/Scheduled_Castes_and_Scheduled_Tribes",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Scheduled Castes"
+  },
+  "in-868": {
+   "answer": "Bahujan Samaj Party",
+   "title": "Bahujan Samaj Party",
+   "url": "https://en.wikipedia.org/wiki/Bahujan_Samaj_Party",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-869": {
+   "answer": "Marumakkathayam",
+   "title": "Marumakkathayam",
+   "url": "https://en.wikipedia.org/wiki/Marumakkathayam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-870": {
+   "answer": "Joint family",
+   "title": "Extended family",
+   "url": "https://en.wikipedia.org/wiki/Extended_family",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Joint family"
+  },
+  "in-851": {
+   "answer": "Church of South India",
+   "title": "Church of South India",
+   "url": "https://en.wikipedia.org/wiki/Church_of_South_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-852": {
+   "answer": "Zoroastrianism",
+   "title": "Zoroastrianism",
+   "url": "https://en.wikipedia.org/wiki/Zoroastrianism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-853": {
+   "answer": "Parsis",
+   "title": "Parsis",
+   "url": "https://en.wikipedia.org/wiki/Parsis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-854": {
+   "answer": "Bene Israel",
+   "title": "Bene Israel",
+   "url": "https://en.wikipedia.org/wiki/Bene_Israel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-855": {
+   "answer": "Gramadevata",
+   "title": "Gramadevata",
+   "url": "https://en.wikipedia.org/wiki/Gramadevata",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-856": {
+   "answer": "Sarnaism",
+   "title": "Sarnaism",
+   "url": "https://en.wikipedia.org/wiki/Sarnaism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-857": {
+   "answer": "Satya Pir",
+   "title": "Satya Pir",
+   "url": "https://en.wikipedia.org/wiki/Satya_Pir",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-858": {
+   "answer": "Anti-conversion laws",
+   "title": "Anti-conversion law",
+   "url": "https://en.wikipedia.org/wiki/Anti-conversion_law",
+   "via": "variant",
+   "status": "ok"
+  },
+  "in-859": {
+   "answer": "Communalism",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Communalism",
+   "suggestions": [
+    "African communalism",
+    "Communalism (Bookchin)",
+    "Communalism (disambiguation)",
+    "Communalism (historiography)",
+    "Medieval communalism",
+    "Communalism (South Asia)"
+   ]
+  },
+  "in-860": {
+   "answer": "Indian secularism",
+   "title": "Secularism in India",
+   "url": "https://en.wikipedia.org/wiki/Secularism_in_India",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Indian secularism"
+  },
+  "in-831": {
+   "answer": "Dargah",
+   "title": "Dargah",
+   "url": "https://en.wikipedia.org/wiki/Dargah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-832": {
+   "answer": "Moinuddin Chishti",
+   "title": "Mu'in al-Din Chishti",
+   "url": "https://en.wikipedia.org/wiki/Mu'in_al-Din_Chishti",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Moinuddin Chishti"
+  },
+  "in-833": {
+   "answer": "Naqshbandi order",
+   "title": "Naqshbandi Order",
+   "url": "https://en.wikipedia.org/wiki/Naqshbandi_Order",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-834": {
+   "answer": "Dars-i Nizami",
+   "title": "Dars-i Nizami",
+   "url": "https://en.wikipedia.org/wiki/Dars-i_Nizami",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-835": {
+   "answer": "Darul Uloom Deoband",
+   "title": "Darul Uloom Deoband",
+   "url": "https://en.wikipedia.org/wiki/Darul_Uloom_Deoband",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-836": {
+   "answer": "Barelvi movement",
+   "title": "Barelvi movement",
+   "url": "https://en.wikipedia.org/wiki/Barelvi_movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-837": {
+   "answer": "Urdu",
+   "title": "Urdu",
+   "url": "https://en.wikipedia.org/wiki/Urdu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-838": {
+   "answer": "Jama Masjid",
+   "title": "Jama Masjid, Delhi",
+   "url": "https://en.wikipedia.org/wiki/Jama_Masjid,_Delhi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-839": {
+   "answer": "Sikhism",
+   "title": "Sikhism",
+   "url": "https://en.wikipedia.org/wiki/Sikhism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-840": {
+   "answer": "Guru Nanak",
+   "title": "Guru Nanak",
+   "url": "https://en.wikipedia.org/wiki/Guru_Nanak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-871": {
+   "answer": "Child Marriage Restraint Act",
+   "title": "Child Marriage Restraint Act, 1929",
+   "url": "https://en.wikipedia.org/wiki/Child_Marriage_Restraint_Act,_1929",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Child Marriage Restraint Act"
+  },
+  "in-872": {
+   "answer": "Dowry",
+   "title": "Dowry",
+   "url": "https://en.wikipedia.org/wiki/Dowry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-873": {
+   "answer": "Stridhan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stridhana",
+    "Dowry system in India",
+    "Aditi Sharma (actress, born 1996)",
+    "Marriage in Hinduism",
+    "Patola sari"
+   ]
+  },
+  "in-874": {
+   "answer": "Purdah",
+   "title": "Purdah",
+   "url": "https://en.wikipedia.org/wiki/Purdah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-875": {
+   "answer": "Devadasi",
+   "title": "Devadasi",
+   "url": "https://en.wikipedia.org/wiki/Devadasi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-876": {
+   "answer": "Committee on the Status of Women in India",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Women in India",
+    "Women's suffrage in India",
+    "India women's national cricket team",
+    "Pornography in India",
+    "Indian Police Service"
+   ]
+  },
+  "in-877": {
+   "answer": "Midday Meal Scheme",
+   "title": "Midday Meal Scheme",
+   "url": "https://en.wikipedia.org/wiki/Midday_Meal_Scheme",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-878": {
+   "answer": "Curry",
+   "title": "Curry",
+   "url": "https://en.wikipedia.org/wiki/Curry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-879": {
+   "answer": "Vegetarianism",
+   "title": "Vegetarianism",
+   "url": "https://en.wikipedia.org/wiki/Vegetarianism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-880": {
+   "answer": "Sari",
+   "title": "Sari",
+   "url": "https://en.wikipedia.org/wiki/Sari",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-881": {
+   "answer": "Gram panchayat",
+   "title": "Gram panchayat",
+   "url": "https://en.wikipedia.org/wiki/Gram_panchayat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-882": {
+   "answer": "Urbanisation in India",
+   "title": "Urbanisation in India",
+   "url": "https://en.wikipedia.org/wiki/Urbanisation_in_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-883": {
+   "answer": "Population of India",
+   "title": "Demographics of India",
+   "url": "https://en.wikipedia.org/wiki/Demographics_of_India",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Population of India"
+  },
+  "in-884": {
+   "answer": "Internal migration",
+   "title": "Internal migration",
+   "url": "https://en.wikipedia.org/wiki/Internal_migration",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-885": {
+   "answer": "AYUSH",
+   "title": "Ministry of Ayush",
+   "url": "https://en.wikipedia.org/wiki/Ministry_of_Ayush",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "AYUSH"
+  },
+  "in-886": {
+   "answer": "Ayurveda",
+   "title": "Ayurveda",
+   "url": "https://en.wikipedia.org/wiki/Ayurveda",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-887": {
+   "answer": "Unani medicine",
+   "title": "Unani medicine",
+   "url": "https://en.wikipedia.org/wiki/Unani_medicine",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-888": {
+   "answer": "Chaturanga",
+   "title": "Chaturanga",
+   "url": "https://en.wikipedia.org/wiki/Chaturanga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-889": {
+   "answer": "Durga Puja",
+   "title": "Durga Puja",
+   "url": "https://en.wikipedia.org/wiki/Durga_Puja",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-890": {
+   "answer": "Sanskritisation",
+   "title": "Sanskritisation",
+   "url": "https://en.wikipedia.org/wiki/Sanskritisation",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

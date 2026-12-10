@@ -108,12 +108,18 @@ const waitProse = (page) => page.waitForFunction(() => !document.querySelector("
     const HH = global.AtlasFormat.read(new Uint8Array(fs.readFileSync(path.join(ROOT, "atlas/data/history.bin"))), { headerOnly: true }).header;
     const have = new Set(HH.sources.map((x) => x.id));
     /* what the card must say for a source id: a row per id in the built file (a new source is a new row — the test fails until it has one, so a card can never go to a reader unattributed) */
-    const SAYS = { cliopatria: /Cliopatria/, "hosner-2016": /Hosner/, "osm-land-polygons": /OpenStreetMap/, "folio-authored-extents": /authored extent/i, "ohm-lacedaemon": /OpenHistoricalMap/, "usfs-royce-cessions": /Royce/, "ww2-atlas-control": /Wikimedia Commons/ };
+    const SAYS = { cliopatria: /Cliopatria/, "hosner-2016": /Hosner/, "osm-land-polygons": /OpenStreetMap/, "folio-authored-extents": /authored (war )?extent/i, "ohm-lacedaemon": /OpenHistoricalMap/, "usfs-royce-cessions": /Royce/, "ww2-atlas-control": /Wikimedia Commons/,
+      /* the poleis of the Peloponnesian War's two sides (war-poleis.json → build-war-extents.js, 2026-11-19): each polis's point is Pleiades's */
+      "pleiades-places": /Pleiades/ };
     const LICENCE = /CC BY|ODbL|CC0|public domain/i;
     const ents = HH.entities.filter((e) => e.kind !== "capital");
     const usedSrc = new Set(ents.map((e) => ((e.kind === "people" || e.kind === "culture" || e.kind === "extent" || e.kind === "front") && e.src) || "cliopatria"));
     const unknownSrc = [...usedSrc].filter((id) => !SAYS[id] || !have.has(id));
+    /* the wording is read off the built file's own source row (what the #credits page prints since the popup names no source, 2026-10-19), so a row here cannot be a bare id */
+    const srcRow = new Map(HH.sources.map((x) => [x.id, [x.name, x.attribution, x.url].filter(Boolean).join(" · ")]));
+    const misworded = [...usedSrc].filter((id) => SAYS[id] && have.has(id) && !SAYS[id].test(srcRow.get(id)));
     check(`every source id the ${ents.length} history entities use is in the file's source list and has an expected wording here`, unknownSrc.length === 0, unknownSrc.join(", ") || [...usedSrc].join(", "));
+    check(`…and each one's row in the file says what is expected of it (${[...usedSrc].length} sources)`, misworded.length === 0, misworded.map((id) => id + ": “" + String(srcRow.get(id)).slice(0, 80) + "”").join("; "));
     await page.evaluate(() => document.querySelector(".atlas2").__atlas2.ensureHistory());
     await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.historyStarted() && c.historyReady(); }, null, { timeout: 180000 });
     // CHANGED 2026-10-19: a card no longer names its source and licence (the popup is its name and its cards); the sources are on #credits. What survives: every entity opens, and its popup holds nothing out of place.
