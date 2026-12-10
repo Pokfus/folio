@@ -21252,7 +21252,7 @@ const BOOKS = {
       /* KARSKI'S PAGE NUMBERS THE OCR MANGLED — found by walking the run of markers for gaps (the run is
          1–286, with 241–255 standing in Appendix I, where the Testament stands in the manuscript). */
       ["Ls] Thus Shem, Ham", "[5] Thus Shem, Ham", "[5] read as `Ls]` (p. 137)"],
-      ["she left to pay 60] tribute", "she left to pay [60] tribute", "[60] with its opening bracket lost (p. 168)"],
+      ["she left to pay 60] tribute", "she left to pay [60] tribute", "[60] with its opening bracket lost"],
       ["tree of life. [ros] As", "tree of life. [105] As", "[105] in old-style figures read as `[ros]` (p. 196)"],
       ["baptized himself {131 ] and", "baptized himself [131] and", "[131] read as `{131 ]` (p. 213)"],
       ["for vassals L199] can", "for vassals [199] can", "[199] read as `L199]` (p. 254)"],
@@ -21849,7 +21849,7 @@ const BOOKS = {
       ["and A'i?wf'/.yz merchants", "and Nemetski merchants",
         "the italic Nemetski misread (p. 151)"],
       ["Knyaz Grigori Ostafievicii,", "Knyaz Grigori Ostafievich,",
-        "`ch` read as `cii` (p. 168)"],
+        "`ch` read as `cii`"],
       ["and the Posadnik,\\.]ieTysyatski,d,n6. the w'hole of Grea", "and the Posadnik, the Tysyatski, and the whole of Grea",
         "the italics run together and misread (p. 169)"],
       ["his displeasure, anji he", "his displeasure, and he",
@@ -21921,7 +21921,7 @@ const BOOKS = {
       ["Vseslav, iwj'az of Polotsk", "Vseslav, Knyaz of Polotsk",
         "the italic Knyaz misread (p. 7)"],
       ["The same jear the men", "The same year the men",
-        "`year` read as `jear` (p. 26)"],
+        "`year` read as `jear`"],
       ["appointed F/«(ya of Novgorod", "appointed Vladyka of Novgorod",
         "the italic Vladyka misread (p. 33)"],
       ["Afonasi- Romanovich", "Afonasi⟦2@171⟧ Romanovich",
@@ -21933,7 +21933,7 @@ const BOOKS = {
       ["and the Tsanisa Alexandra", "and the Tsaritsa Alexandra",
         "the italic Tsaritsa misread (p. 57)"],
       ["Moscow from Tsargi-ad from", "Moscow from Tsargrad from",
-        "`r` read as `i-` (p. 168)"],
+        "`r` read as `i-`"],
       ["Voyevodas Mikhali Danilovich", "Voyevodas Mikhail Danilovich",
         "two letters transposed (p. 172)"],
       ["where they liid themselves", "where they hid themselves",
@@ -22053,7 +22053,7 @@ const BOOKS = {
       ["his nephew: \" and they drove", "his nephew:\" and they drove",
         "the closing quotation mark after a colon, set off by a space (p. 12)"],
       ["the autumn was rain}', from", "the autumn was rainy, from",
-        "a y read as `}'` (p. 18)"],
+        "a y read as `}'`"],
       ["the spring they \\ let no man", "the spring they let no man",
         "a speck read as `\\` (p. 23)"],
       ["to the Hoi}'' Apostles", "to the Holy Apostles",
@@ -27050,6 +27050,153 @@ const BOOKS = {
     minChars: 1500,
   },
 
+  "kohler-mentality-of-apes": {
+    title: "The Mentality of Apes",
+    author: "Wolfgang Köhler",
+    translator: "Ella Winter",
+    edition: "Kegan Paul, Trench, Trubner & Co., London, and Harcourt, Brace & Company, New York, 1927: the second edition, revised and reset, of Ella Winter's translation (first published 1925) from the second German edition of Intelligenzprüfungen an Menschenaffen (1921)",
+    // Intelligenzprüfungen an Anthropoiden appeared in Berlin in 1917; the experiments ran on Tenerife, 1913–1917
+    written: "1917–1921",
+    year: 1917,
+
+    /* ---------- THE LICENCE, WITH A LIMIT TO STATE ----------
+       Published in New York and London in 1927 (the title page of the 1927 printing), so this edition entered the
+       United States public domain in 2023. Köhler died in 1967 and Ella Winter in 1980, so it is in copyright almost
+       everywhere else; the rights line says so.
+       ---------- WHICH PRINTING ----------
+       The first English edition (1925) has no open scan this session could reach (Dec 2026): HathiTrust holds three
+       (Michigan, California) behind a challenge page, Google's API was out of quota, and every archive.org item dated
+       1925 is in fact the second edition — its title page reads "Second edition (revised and reset) 1927" (the DLI's
+       three copies are reprints of 1931 and later; mentalityofapes0000kohl lists the series to the 1950s). So the
+       text is the 1927 second edition: Winter's translation, revised by her and reset. NO TRANSCRIPTION EXISTS
+       (neither Wikisource nor Gutenberg). Read by the `ocrvote` layout off FOUR scans of the 1927 setting: the
+       Internet Archive's own scan of a later reprint (`mentalityofapes0000kohl`, the cleanest OCR) as the primary,
+       the 1927 printing itself (a Google scan, `kohler-1927-the-mentality-of-apes`), and two Digital Library of India
+       copies (in.ernet.dli.2015.187610, .218383; the first lacks some leaves, which only costs it votes there).
+       ---------- WHAT IS TAKEN ----------
+       Köhler's Preface and Winter's Translator's Note (one tab), the Introduction, the eight chapters, the Conclusion
+       and the Appendix. Not taken: the contents and list of plates, the 9 plates and 19 figures, the index, and the
+       footnotes, which the engine drops with their marks. */
+    rights:
+      "Public domain in the United States, where this edition of Ella Winter's translation was published in 1927. " +
+      "Wolfgang Köhler died in 1967 and Ella Winter in 1980, so the book is still in copyright in most other " +
+      "countries. The plates, figures, footnotes and index are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/kohler-1927-the-mentality-of-apes",
+
+    about: [
+      "<b>The Mentality of Apes</b> is Wolfgang Köhler's account of the experiments he made on chimpanzees at the " +
+        "anthropoid station the Prussian Academy of Science kept on Tenerife between 1913 and 1917. He set his apes problems they " +
+        "could see whole — food beyond a fence, out of reach behind bars, hung from the roof — and watched how they " +
+        "solved them: by going round, by pulling in a string or reaching with a stick, by dragging a box under the " +
+        "fruit and, later, piling one box on another. The most famous scene is Sultan's: after failing with two " +
+        "short sticks, he fitted one into the other, then <i>with the greatest assurance, pushes the thinner one in " +
+        "again, so that it is firmly wedged, and fetches a fruit with the lengthened implement.</i>",
+      "Köhler's argument is against the view, then usual in animal psychology, that such feats come from blind " +
+        "trial and error rewarded by chance. He describes solutions that appear suddenly, as a whole, once the " +
+        "animal has grasped the shape of the situation — what he calls insight — and he tests where his apes fail " +
+        "as carefully as where they succeed. His Conclusion begins: <i>The chimpanzees manifest intelligent " +
+        "behaviour of the general kind familiar in human beings.</i> The Appendix gathers his observations of the " +
+        "apes' everyday life: their play, their fears, their dances and their dealings with one another.",
+      "Köhler (1887–1967) was one of the founders of Gestalt psychology, and the book is one of its classic " +
+        "studies. The German original appeared in 1917 and in a second edition in 1921. Ella Winter's English " +
+        "translation was first published in 1925; this is its second edition, revised and reset, of 1927.",
+      "<b>How this text was made.</b> No transcription of the book exists, so Folio read it off four scans of " +
+        "the 1927 setting, comparing their machine readings (OCR) word by word and taking, where they disagree, " +
+        "the reading that is an English word. A misreading that is itself a real word can survive. The plates, " +
+        "the figures, the footnotes and the index are not included; the survey of the board test in Chapter " +
+        "VIII, printed in two columns, is set as a table.",
+    ],
+
+    /* WHAT THE VOTE LEAVES (Dec 2026), each read against the primary's page */
+    reFixes: [
+      [/<p class="bk-head">W\. Kohler<\/p>\n<p>Berlin, October 1924\.<\/p>/g, "<p>W. Kohler<br>Berlin, October 1924.</p>", "the Preface's signature, read as a head"],
+      [/<p class="bk-head">Ella Winter<\/p>$/g, "<p>Ella Winter</p>", "the Translator's Note's signature, read as a head"],
+      [/^<p class="bk-head">Introduction<\/p>\n/g, "", "the Introduction's head under the book's title (the tab carries it)"],
+      [/^<p>Handling of Objects (?=Experimental)/g, "<p>", "the second line of chapter III's head, read as text"],
+      [/^<p>V Building (?=When)/g, "<p>", "chapter V's numeral and the second line of its head, read as text"],
+      [/^<p class="bk-head">Some Contributions to the Psychology of Chimpanzees1<\/p>\n/g, "", "the Appendix's own head (the tab carries it)"],
+      [/ (?:II|VII|Ill)<\/p>$/g, "</p>", "the next chapter's numeral, read onto the last line of the one before"],
+      [/with children and The example quoted on p\. 39 shows that the results sometimes<\/p>$/g, "with children and primitive peoples (for more advanced problems), and perhaps also with imbeciles and mental defectives.</p>", "the last page of chapter II is mostly footnote: its two lines of text were taken for the note, and the note's first line for text"],
+      [/ redoubtable Grande for instance, approaches, with unmisadvantage\./g, " redoubtable Grande for instance, approaches, with unmistakable intent to use the first animal\u2019s efforts for her own advantage.", "the first line of p. 172, lost under the running head"],
+      [/aggressor,!<\/p>$/g, "aggressor.</p>", "a note figure read as ,!"],
+      [/survey:<\/p>\n<p>Chica\.[\s\S]*?(?=<p>These results prove)/g, "survey:</p>\n<p>Chica.</p>\n<div class=\"bk-table\"><table><tr><td>(18.3 and 20.3) Normal position of the board.</td><td>The direction 0\u00b0 is steadily adhered to.</td></tr><tr><td>(18.3) The board is turned as shown in Fig. 18.</td><td>Chica is so violent, that the objective bounces and jumps towards the opening; immediately thereupon the solution occurs. (At a repetition, the solution occurs only after the same assistance of chance.)</td></tr><tr><td>(20.3) Same position.</td><td>Direction 0\u00b0 to begin with; banana jumps away, solution follows. In two repetitions, clear solution from the very beginning. (However, compare below.)</td></tr><tr><td>Two months later (16.4) Normal position.</td><td>Direction 0\u00b0, objective actually lifted over the edge. At repetition, direction 0\u00b0 is maintained, in spite of strong chance aids; almost from the open side itself, objective is brought back at 0\u00b0. But suddenly, sharply distinguished, the solution occurs (180\u00b0, and so forth). In two further repetitions the circuitous curve is entered upon correctly from the beginning; but at the same time there are several \u201csudden reversals\u201d, such as we are used to in Nueva (by no means mere \u201ctrying-around\u201d). Last repetition: even this disturbance disappears.</td></tr></table></div>\n<p>In the experiments of March 20th, Chica obtains for herself very characteristic aid. She does not, as she used to, work from the ground, but sits down on a cross-beam of the bars about seventy centimetres up, not in the middle of the arrangement, but at point C (cf. Fig. 18). One can see at a glance how the circuitous route is thus facilitated, and not only from a motor standpoint.</p>\n<p>Grande.</p>\n<div class=\"bk-table\"><table><tr><td>(18.3 and 14.5) Normal position.</td><td>Direction 0\u00b0 is persisted in, in spite of chance aids. Grande beats the board with rage.</td></tr><tr><td>(14.5) Quarter turn to the left.</td><td>Grande keeps the primitive direction.</td></tr><tr><td>Further quarter turn. (Opening to the side.)</td><td>Problem solved at once at 90\u00b0.</td></tr><tr><td>Quarter turn backwards.</td><td>This problem, too, perfectly plainly solved now. (Direction 135\u00b0.)</td></tr><tr><td>Normal position.</td><td>From the beginning 180\u00b0, and faultless solution.</td></tr><tr><td>One month later (18.6) Normal position.</td><td>Clear solution from the very first moment.</td></tr></table></div>\n<p>[Grande tries at times to shorten the proceedings by drawing the whole board with the stick, or with her free hand, towards the bars. The direction 90\u00b0 occurs for the first time with this animal when the board is lying at right angles, turned sideways; it occurred immediately under these conditions. That the solution is afterwards quite naturally transferred to the two more difficult positions, although they require modified movements, that this change is taken into consideration, shows the grasping of \u201cstructural relation.\u201d A further test was added to the one on May 14th (when the board was in its normal position), by giving the board a quarter turn to the right from its normal position; the solution came at once, the curve being made to the right corresponding to the change of position (right and left being here always reckoned from the animal).]</p>\n<p>Tercera.</p>\n<div class=\"bk-table\"><table><tr><td>(18.3; 20.3; 18.6) Normal position.</td><td>Direction always 0\u00b0, although there are chance aids.</td></tr><tr><td>(20.3; 18.6) Quarter turn to left.</td><td>Clumsy movements at 0\u00b0, in spite of chance aids; the animal looks extremely stupid and lazy.</td></tr><tr><td>(18.6) Further quarter turn to left (opening to the side).</td><td>Solution occurs immediately at 90\u00b0.</td></tr><tr><td>(18.6) Quarter turn back again.</td><td>Tercera begins at 0\u00b0, discovers the solution immediately by chance aid (beginning at about 135\u00b0). In two repetitions the circuitous curve is entered upon from the very beginning.</td></tr></table></div>\n<p>Tercera, who is usually very lively, but immediately falls into a kind of stupor when she is to perform experiments, shows quite a striking difference between the stick movements before the beginning of the solution and after the critical moment (e.g. after the aid of chance); at first, she vaguely fumbled, but her movements became precise the moment the direction of the solution appeared. Though her working remains always clumsy.</p>\n<p>Tschego.</p>\n<div class=\"bk-table\"><table><tr><td>(20.3) Normal position.</td><td>Direction 0\u00b0 without any deviation.</td></tr><tr><td>Quarter turn to the left.</td><td>The direction remains for a long time 0\u00b0, until Tschego finally in a great rage breaks the stick to pieces on the board.</td></tr><tr><td>Further quarter turn to left (opening at side).</td><td>Tschego remains at 0\u00b0 for a while, then suddenly changes over to a clear and careful solution (i.e. beginning with 90\u00b0). On repetition the direction is again 0\u00b0 to begin with, but changes abruptly to the right one.</td></tr></table></div>\n<p>During Tschego\u2019s solutions, a remarkable motor phenomenon takes place; when the objective is already nearly at the opening, the animal changes the stick from its right to its left hand, presumably because the right is tired, and now for a moment performs with its left hand movements in symmetrical relation to the foregoing ones (i.e. to the right at 90\u00b0), so that the banana is pushed a few centimetres back into the drawer. This error, it is true, is immediately corrected, but occurs again every time the stick is changed from left to right hand for a moment. This phenomenon has nothing in common with the sudden change from the new direction to the biologically primitive one, noticed in Chica and Nueva, but may be due to the co-ordination of motor functions of both arms, which with us too, will often make symmetrical transfers from one side of the body to the other in preference to identical ones.</p>\n<p>Rana.</p>\n<div class=\"bk-table\"><table><tr><td>(19.6) Normal position.</td><td>Works all the time at 0\u00b0.</td></tr><tr><td>Quarter turn to left.</td><td>Remains at 0\u00b0 without any deviation.</td></tr><tr><td>Further quarter turn to left (opening sideways).</td><td>Rana keeps on for a little time at 0\u00b0, but afterwards goes over to the solution. On a first repetition the same procedure takes place, i.e. beginning at 0\u00b0 and later transition to 90\u00b0; on the second repetition Rana keeps obstinately to the primitive direction and does not leave it, even when the objective is quite close to the opening.</td></tr></table></div>\n", "the survey of the board test (pp. 235\u2013240), set in two columns \u2014 the conditions, the result \u2014 which the scans read across, row by row; rebuilt as a table from the primary's rows, with the Grande paragraph's \\\"right\\\" the vote lost and the closing bracket of Rana's \\\"(19.6)\\\""],
+      [/himself \(about 45\)—/g, "himself (about 45°)—", "a degree sign read as 0, then dropped"],
+      [/\bcomer(s?)\b/g, (m, s) => "corner" + s, "rn read as m (the book has no comer)"],
+      [/deviating by 90 from/g, "deviating by 90° from", "a degree sign the vote dropped"],
+      [/ ?(?:photo)?PLATE (?:II|III|V|IX)\.(?: [A-Z][A-Z,’\x27-]*)+(?= )/g, "", "the captions of Plates II, III, V and IX, which the scans read into the sentence they interrupt"],
+      [/photoPLATE VIII\. WOODEN BANANA-BASKET, FULL AND EMPTY graph/g, "photograph", "Plate VIII's caption, read into the middle of \"photograph\""],
+      [/the spring IV\. GRANDE ON AN INSECURE CONSTRUCTION \(NOTE<\/p>\n<p class="bk-head">Sultan’s Sympathetic Left Hand\)<\/p>\n<p>of 1916/g, "the spring of 1916", "Plate IV's caption, read as a head across a sentence"],
+      [/(["“])do the job And we human<\/p>\n<p class="bk-head">[^<]*?Chica<\/p>\n<p>beings, too,/gi, (m, q) => q + "do the job" + (q === "“" ? "”" : "\"") + ". And we human beings, too,", "Plate VII's caption, read as a head across a sentence; the closing quotation mark as the 1927 printing has it"],
+      [/ a few moments and APE<\/p>\n<p class="bk-head">Oooooooooooo Oooo<\/p>\n<p>Fig\. 17\. then/g, " a few moments and then", "Fig. 17 (the board and its marks), read as a head across a sentence"],
+      [/the objective C am ‘Bars in 3 3\) “3 T X Fig 2\. Fig\. 3\. hung/g, "the objective hung", "the labels of Figs. 2 and 3, read into the sentence"],
+      [/In their Fig oscillations/g, "In their oscillations", "Fig. 4's label, read into the sentence"],
+      [/a third example Fig\. io\. may be added/g, "a third example may be added", "Fig. 10's label, read into the sentence"],
+      [/at one THE USE OF IMPLEMENTS 29 metre’s/g, "at one metre’s", "the running head of p. 29, a page that is mostly figure"],
+      [/approaching go\.! To/g, "approaching 90°. To", "90\u00b0 read as go, its note figure as !"],
+      [/\(“Cest alien”:/g, "(\u201cGestalten\u201d:", "the German word misread"],
+      [/\(cf\. Fig\. i\)/g, "(cf. Fig. 1)", "1 read as i"],
+      [/\bFig\. io\b/g, "Fig. 10", "10 read as io"],
+      [/(?<=[a-z.,;:’”)])\}/g, "", "a note figure read as }"],
+      [/\s*oo\.["”] De,\. pane[\s\S]*?Door Fig\. 8\.<\/p>\n/g, "</p>\n", "Fig. 8 (the four doors and the objective), its marks and labels read as a line of text and a row of asterisks"],
+      [/\bjote de vivre/g, "joie de vivre", "i read as t (the primary reads joie)"],
+      [/\bcon structed\b/g, "constructed", "a word broken at a line end without its hyphen"],
+      [/\bcircum-\. stances\b/g, "circumstances", "a word broken across a page, the running head's stop left between"],
+      [/\bnotstand\b/g, "not stand", "two words run together at a line end"],
+      [/bounces awayf rom her/g, "bounces away from her", "a space set one letter late"],
+      [/([a-z])[!?](?= [a-z])/g, (m, p) => p, "a note figure read as ! or ? after a word, the sentence running on (the book has no such mark mid-sentence)"],
+      [/([a-z)][.,;:])[!?*]+(?= |<\/p>)/g, (m, p) => p, "a note figure read as ! ? or * after the stop"],
+      [/([a-z][.,;:!?’”)])[12](?= [A-Z“‘(])/g, (m, p) => p, "a note figure glued to the stop"],
+      [/had been used a a footstool/g, "had been used as a footstool", "s read as ? (the note-figure rule above takes the ?)"],
+      // figure labels and captions the OCR read into the text, and misreadings — each read off the 1927 page image
+      [/ Inside Corridor Fig\. 5\.<\/p>/g, "</p>", "Fig. 5's labels and caption"],
+      [/behind Di\. Both have often perched on the doors; at 6 \+ \+ Objective\.<\/p>\n<p>Fig\. 9\. one time/g, "behind D1. Both have often perched on the doors; at one time", "Fig. 9's labels and caption; D1 as the figure labels it"],
+      [/\bDi to D4 represent/g, "D1 to D4 represent", "D1 read as Di"],
+      [/\(instead of a box or a table, Plone of the ladder see p\. 48 above\)/g, "(instead of a box or a table, see p. 48 above)", "Fig. 11's label “Plane of the ladder”"],
+      [/directly under the objective Fig\. 11\. in a vertical/g, "directly under the objective in a vertical", "Fig. 11's caption"],
+      [/by means of the small Objective Fig\. 12\. stick/g, "by means of the small stick", "Fig. 12's label and caption"],
+      [/in Fig\. ya\)/g, "in Fig. 7a)", "7a read as ya"],
+      [/in contrast to 46\)/g, "in contrast to 4 b)", "4 b read as 46"],
+      [/to knock or Jasso it down/g, "to knock or lasso it down", "the serifed l read as J by every OCR"],
+      [/connects them again’’, The keeper/g, "connects them again”. The keeper", "the closing quote and stop read as ’’, (the 1927 page: again ”.1 — the note figure dropped with the notes)"],
+      [/\bcomphcated\b/g, "complicated", "li read as h"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Section",
+    chapters: Array.from({ length: 12 }, (_, i) => i + 1),
+    titleOf: (n) => [
+      "Preface", "Introduction", "Roundabout Methods", "The Use of Implements", "The Use of Implements (Continued): Handling of Objects",
+      "The Making of Implements", "The Making of Implements (Continued): Building", "Detours with Intermediate Objectives",
+      "“Chance” and “Imitation”", "The Handling of Forms", "Conclusion", "Appendix: Some Contributions to the Psychology of Chimpanzees",
+    ][n - 1],
+    parts: [
+      { n: 1, from: 1, to: 2, t: "Preface and Introduction" },
+      { n: 2, from: 3, to: 10, t: "The Experiments" },
+      { n: 3, from: 11, to: 12, t: "Conclusion and Appendix" },
+    ],
+    minChars: 800,
+    ocr: {
+      /* the engine's options for this printing (docs/library-importer.md, "ocrvote"): headExempt — a chapter's
+         numeral, set on its own row over the title; figNote — the footnotes are set nearly as tall as the text, so
+         they begin at the first row set off by a gap whose first token is a note figure or the OCR's reading of one
+         (», *, ^, a digit); noteRatio — how much shorter than the page's text a row may be and still start the
+         notes; Hq: 0.5 — the page's text height is the median row, not the 75th percentile (the default let the
+         body of short pages fall into the notes); preHead — the numeral row that stands over a chapter's head is
+         part of the head; degree — keep the many angles ("45°", "90°") the OCR glues to their figure. */
+      opt: { Hq: 0.5, degree: true, headExempt: /^(?:[IVXL]{1,4}|Ill|IT|Il)$/, preHead: /^(?:[IVXL]{1,4}|Ill|IT|Il)$/, figNote: /^(?:\d{1,2}|[»«*'^l])\s*[A-Z(]/, noteRatio: 0.88 },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      // an identity tokenFix, for the frequent-token protection it switches on (the apes' names: Tschego, Rana, Koko)
+      tokenFix: (t) => t,
+      witnesses: [
+        { url: "https://archive.org/download/mentalityofapes0000kohl/mentalityofapes0000kohl_djvu.xml", from: 13, to: 360 },
+        { url: "https://archive.org/download/kohler-1927-the-mentality-of-apes/Kohler%201927%20The_Mentality_of_Apes_djvu.xml", from: 15, to: 362 },
+        { url: "https://archive.org/download/in.ernet.dli.2015.218383/2015.218383.The-Mentality_djvu.xml", from: 11, to: 358 },
+        { url: "https://archive.org/download/in.ernet.dli.2015.187610/2015.187610.The-Mentality-Of-Apes_djvu.xml", from: 4, to: 331 },
+      ],
+      // the primary's leaf on which each tab opens
+      starts: [[13, 1], [15, 2], [25, 3], [39, 4], [81, 5], [115, 6], [153, 7], [199, 8], [211, 9], [251, 10], [291, 11], [297, 12]],
+    },
+  },
   "nietzsche-zarathustra": {
     title: "Thus Spake Zarathustra",
     subtitle: "A Book for All and None",

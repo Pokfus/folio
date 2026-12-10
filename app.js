@@ -19542,6 +19542,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "Domestication"],
     },
     {
+      id: "kohler-mentality-of-apes",
+      title: "The Mentality of Apes",
+      author: "Wolfgang Köhler",
+      translator: "Ella Winter",
+      written: "1917–1921",
+      year: 1917,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      edition: "Kegan Paul, Trench, Trubner & Co., London, and Harcourt, Brace & Company, New York, 1927: the second edition, revised and reset, of Ella Winter's translation (first published 1925) from the second German edition of Intelligenzprüfungen an Menschenaffen (1921)",
+      /* A LIMITED licence: public domain in the US (1927) only — Köhler died in 1967, Winter in 1980. The 1925
+         first edition had no reachable open scan, so this is the 1927 second edition. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where this edition of Ella Winter's translation was published in 1927. " +
+        "Wolfgang Köhler died in 1967 and Ella Winter in 1980, so the book is still in copyright in most other " +
+        "countries. The plates, figures, footnotes and index are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/kohler-1927-the-mentality-of-apes",
+      /* Twelve sections: the Preface with the Translator's Note, the Introduction, the eight chapters, the
+         Conclusion and the Appendix. */
+      chapterWord: "Section",
+      count: 12,
+      total: 12,
+      parts: [
+        { n: 1, label: "Preface and Introduction", note: "The apes of the Tenerife station" },
+        { n: 2, label: "The Experiments", note: "8 chapters — detours, implements, building, chance and imitation, forms" },
+        { n: 3, label: "Conclusion and Appendix", note: "Insight; the apes' everyday life" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page: the Prussian Academy of Science is not
+         Plato's Academy, "Mother Earth" is the ground, and "street Arabs" are street children. */
+      glossOff: ["Academy", "Earth", "Arabs"],
+    },
+    {
       id: "le-bon-crowd",
       title: "The Crowd",
       subtitle: "A Study of the Popular Mind",

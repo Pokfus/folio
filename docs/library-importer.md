@@ -3132,6 +3132,12 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   gap at a page's foot is body (Maspero's "‘Oh, our great lord…" was lost that way). A `reFixes` replacement may now be a
   function, called as `String.replace` calls one; a string is still put in literally, with no `$1` (Ibn Battuta's entry
   wrote `"$1$2-"` and its shipped text carries that literally, e.g. "al-Malik $1$2-Zahir" — not yet corrected).
+- **Köhler's *The Mentality of Apes* (Dec 2026)** added `degree`, inert unless declared: the book measures its angles
+  ("about 45°", "deviating by 90°") and the token cleaner stripped every `°` as a mark. With it, a figure glued to `°`
+  (an `o` read for the 0 made 0, an opening bracket or quote and closing stops kept) passes whole, and a lone `°` joins the
+  figure before it. It also needed `Hq: 0.5`: its footnotes are set nearly as tall as the text, so `figNote` and
+  `noteRatio: 0.88` find them, and at the default quartile the height of a page with a long note was the note's, so
+  body rows fell into the notes.
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 
@@ -4370,3 +4376,57 @@ Both are `riisPrep`'s pattern: rewrite the file into James's form, every count c
 
 Re-run after touching: `node .claude/fetch-book.js kropotkin-memoirs` (reads the cache; check "68 divisions, 0 notes …
 483 printed page mark(s)") and `node .claude/fetch-book.js gogol-dead-souls` ("16 divisions, 49 notes (49 markers …)").
+
+## `prep: "lebon"` — a 1996 etext with no markup, rebuilt into the `pgchapters` form (Dec 2026, Le Bon's The Crowd)
+
+Gutenberg's ebook 445 is one run of bare `<p>`s and heads at any level: no rules, anchors or italics. `lebonPrep`
+rebuilds it as James's form, every count asserted (14 chapters after the Preface, 29 notes):
+- The divisions are the untitled Preface (`front`), the Introduction and the chapters of Books I–III, whose numerals
+  restart in each Book; each gets a rule and a sequential `<h5 id="CHAPTER_N">`. The Book heads and the contents go.
+- Each chapter's argument (the dashed list of its matters, small type in 1896) becomes a head line; the numbered section
+  heads inside a chapter, typed at `<h3>`–`<h5>` alike, become head lines in title case.
+- A note is a paragraph opening on `[n]`; **its later paragraphs are the ones the file sets without its `margin-top`** —
+  read off the 1896 scans, where they are the note's small type (notes 6, 8, 9, 12, 18, 20, 23).
+- **Italics were typed as capitals**: a run of capitals with a word of three letters or more is made italic in lower
+  case; a Roman numeral, a lone capital ("M. X——") and the printer's capital on a chapter's first word are not.
+The witness is two scans of the 1896 printing (`crowdastudypopu00bongoog`, `b21272244`); aligned word by word, they
+disagree with the etext together in three places — the entry's three `fixes`.
+
+Re-run after touching: `node .claude/fetch-book.js le-bon-crowd` ("15 chapters, 29 notes": the Preface and 14).
+
+## The `galton` layout — a Word-exported HTML transcription read by its paragraph classes (Dec 2026, Hereditary Genius)
+
+The source is galton.org's transcription of the 1869 first edition, a Word export; neither Wikisource nor Gutenberg
+has the book. `extractGalton` reads it by Word's paragraph classes, every count asserted or reported:
+- The divisions are the `<h1>`s from the Preface to the Appendix (`galtonFrom` / `galtonSkip` leave out the 1892
+  Prefatory Chapter, the contents, the errata and the binder's directions); the index ends the book.
+- `NormalCtd` / `NamesCtd` resume a paragraph cut by a page break and are joined to it.
+- **The dictionaries of kinships**: an entry is a `Names` paragraph opening on a bold name and its `NameInher` lines,
+  set as one paragraph, a kinsman to a line. The classes are not always right — a `Names` with no bold name continues
+  the line before, a `NameInher` with one opens an entry; a `NameInher` with no letters of kinship is Galton's remark.
+- **The pedigrees** (`FamilyTree`, and trees typed in `|` and `_`) cannot be reflowed and are left out, counted, with
+  the eight pictures and the line "See pedigree opposite". Tables are kept, each cell flattened.
+- The notes are Word's footnote list, cited by `mso-footnote-id`, renumbered per chapter. `galtonFlat` keeps `<sup>`
+  except an ordinal ending (st, nd, rd, th, d), so the formula's square survives.
+- `galtonPost(chapters, warn)`, an entry hook run before `correctGot`, does what the markup cannot: the second half of
+  the Pangenesis note, typed as body, goes back into its note; the site's own "[Ed.]" note and marker go; the one table
+  a reader needs is set as `|` lines.
+The `fixes` (about 75) are each read off both 1869 scans (`hereditarygenius1869galt`, `b21908692`); keep a fix's text
+long enough to be unique as a word — short ones matched inside words ("allogether", "Pontanelle").
+
+Re-run after touching: `node .claude/fetch-book.js galton-hereditary-genius` ("24 chapters, 29 notes").
+
+## Köhler's *The Mentality of Apes* — `ocrvote` over four scans of the 1927 setting (Dec 2026)
+
+Asked for as Winter's translation of 1925; **no open scan of the 1925 first edition could be reached** (HathiTrust sits
+behind a challenge page; every archive.org copy is the 1927 second edition, revised and reset, or a reprint from its
+plates), so the book is the 1927 edition, public domain in the US only. It is read by `ocrvote` off four OCRs
+(`mentalityofapes0000kohl`, the primary; `kohler-1927-the-mentality-of-apes`; DLI `2015.218383` and `2015.187610`),
+with the options `Hq`, `degree`, `headExempt`, `preHead`, `figNote` and `noteRatio` (see the `ocrvote` section). The
+footnotes, the plates and the figures are dropped; their captions and the figure labels the OCR read as text are taken
+out by `reFixes` row by row. Chapter VIII's board-test survey, two columns per ape, is rebuilt by a `reFixes` row as five
+`bk-table` tables from the primary's rows. Printer's slips that both the 1927 scan and a later reprint carry are
+`book-emend.json` rows (11).
+
+Re-run after touching: `node .claude/fetch-book.js kohler-mentality-of-apes` ("12 chapters, 0 notes"; no `reFixes`
+row should report "matched nothing").
