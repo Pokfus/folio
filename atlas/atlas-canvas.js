@@ -134,7 +134,7 @@
           ctx.setLineDash([3, 3]);
           stats.segmentsDrawn += strokeSegments(D.segs, rot, cx, cy, r, (k, f, a) => (k === KIND_BORDER || k === 4) && !!(f & FLAG_DISPUTED) && drawnArc(view, k, a));
           ctx.setLineDash([]);
-          if (view.admin1) { ctx.lineWidth = 0.6; ctx.strokeStyle = css(palette.admin1); const b = view.admin1Box, inBox = (x, y, z) => { if (!b) return true; const lon = Math.atan2(y, x) * 180 / Math.PI, lat = Math.asin(Math.max(-1, Math.min(1, z))) * 180 / Math.PI; return lon >= b[0] && lon <= b[2] && lat >= b[1] && lat <= b[3]; }; stats.segmentsDrawn += strokeSegments(D.segs, rot, cx, cy, r, (k, f, a, x, y, z) => k === KIND_ADMIN1 && drawnArc(view, k, a) && inBox(x, y, z)); }   // a window's admin-1 box (2026-11-18): its lines only
+          if (view.admin1) { ctx.lineWidth = 1.2; ctx.lineCap = "round"; ctx.setLineDash([0, 3.4]); ctx.strokeStyle = css(palette.admin1); const b = view.admin1Box, inBox = (x, y, z) => { if (!b) return true; const lon = Math.atan2(y, x) * 180 / Math.PI, lat = Math.asin(Math.max(-1, Math.min(1, z))) * 180 / Math.PI; return lon >= b[0] && lon <= b[2] && lat >= b[1] && lat <= b[3]; }; stats.segmentsDrawn += strokeSegments(D.segs, rot, cx, cy, r, (k, f, a, x, y, z) => k === KIND_ADMIN1 && drawnArc(view, k, a) && inBox(x, y, z)); ctx.setLineDash([]); ctx.lineCap = "round"; }   // 2026-12-06: dotted (round dots, the owner: second-level borders "dotted … instead of lines"); a window's admin-1 box (2026-11-18): its lines only
         }
       }
       if (Wl) {

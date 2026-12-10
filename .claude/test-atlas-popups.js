@@ -675,6 +675,10 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
     await year(page, 2025); const y2 = await A(page, (c) => ({ id: c.selectedId(), faces: c.selection().faces.length })), inkY2 = await goldInk();
     await year(page, -100); await sleep(600); const y3 = await A(page, (c) => ({ id: c.selectedId(), faces: c.selection().faces.length })), inkY3 = await goldInk();
     check("a year change that keeps Rome alive keeps it selected and outlined (50 BCE); the present day draws no face of it; 100 BCE again draws it again", y1.id === "pol:rome" && y1.faces > 0 && y1.rings > 0 && inkY1 > 1500 && y2.id === "pol:rome" && y2.faces === 0 && inkY2 < 400 && y3.faces > 0 && inkY3 > 1500, JSON.stringify({ y1, inkY1, y2, inkY2, y3, inkY3 }));
+    // CLOSE KEEPS IT (2026-12-05, the owner): the popup's close button shuts the drawer, the state stays selected and outlined
+    await A(page, () => document.querySelector(".atlas2-card-close").click()); await sleep(400);
+    const sc = await A(page, (c) => ({ id: c.selectedId(), card: c.card().open })), inkC = await goldInk();
+    check("the popup's Close shuts the drawer and keeps the state selected and outlined", sc.id === "pol:rome" && !sc.card && inkC > 1500, JSON.stringify({ sc, inkC }));
     await view(page, -4, 40.3, 3);   // the view the drag moved, restored: `clear` is the same ground again
     // a tap on empty land ELSEWHERE closes it (a tap on no state, or on land no state covers)
     const sea = await A(page, (c, a) => { const [W, H] = c.frame(), ch = c.chromeRects(); const inChrome = (x, y) => ch.some((r) => x >= r[0] - 8 && x <= r[2] + 8 && y >= r[1] - 8 && y <= r[3] + 8); for (let y = 80; y < H * 0.6; y += 10) for (let x = 20; x < W - 20; x += 10) { if (inChrome(x, y) || c.study.near(x, y, a).length || c.hitAt(x, y).length) continue; if (!c.stackAt(x, y).length) return [x, y]; } return null; }, phone);

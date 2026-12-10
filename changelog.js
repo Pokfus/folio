@@ -35,23 +35,37 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1602", released: "2026-12-06T00:19Z" };
+window.FOLIO_VERSION = { v: "1.1606", released: "2026-12-10T03:53Z" };
 
 window.CHANGELOG = [
   {
-    d: "2026-12-06",
-    t: "The Atlas by year: battles, founding dates and more states",
+    d: "2026-12-10",
+    t: "The Atlas by year; two daily games retired; Kropotkin and Gogol",
     items: [
+      "Two new books in the Library: Kropotkin's <b>Memoirs of a Revolutionist</b> and Gogol's <b>Dead Souls</b>, in C. J. Hogarth's translation of 1915.",
+      "The <b>What year?</b> and <b>Who is this?</b> daily games are retired for now; four games remain on the home page.",
       "On the Atlas a <b>battle</b> now appears only in its own year, as a large crossed mark with its name beside it.",
-      "The Atlas hides a place in the years before it was founded or after it was abandoned, where a date is known.",
+      "The Atlas hides a place in the years before it was founded or first recorded, or after it was abandoned, where a date is known.",
       "The Atlas draws 34 more states of antiquity, among them <b>Parthia</b>, Armenia and the Satavahanas; tap one to highlight it.",
       "A past capital on the Atlas now shows its name beside its square, and a year shows the borders of 31 December.",
+      "Around 100 CE Rome's border on the Atlas reaches the Rhine's mouth and Lower Nubia, and a small island belongs to the state around it.",
     ],
+  },
+  {
+    d: "2026-12-06",
+    t: "Pale and dark card maps, dotted provinces; 22 new glossary terms",
+    items: [
+      "Card and glossary maps drop the colourful biome tint by default and, in a past year, darken the land no state held, as the Atlas does.",
+      "The borders of states and provinces such as Karnataka and Guangdong are now <b>dotted</b> on every map.",
+      "22 new glossary terms, more glossary links on 5 cards, pictures on 3 Ancient Egypt cards and new or moved maps on 5 cards.",
+      "Numbers from 11 up are written as numerals on 4 cards, and book quotations on 23 cards no longer name their translator."
+    ]
   },
   {
     d: "2026-12-05",
     t: "A grey Atlas coloured by biome; 114 new glossary terms",
     items: [
+      "On the Atlas, closing a state's drawer now keeps the state <b>selected</b>; tap another state or empty ground to change or clear it.",
       "The Atlas tidies its names: <b>Corinth</b> and <b>Serbia</b> plainly, no continent, subcontinent or steppe names, and smaller province names.",
       "On the Atlas, Actium is now marked as a site, and the <b>Polish Corridor</b> is named only in 1920–1939, the years it existed.",
       "Fourteen more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",

@@ -55,8 +55,10 @@ function gateCard(card, corpus, opts) {
      (scholar-names.js; science and philosophy collections are out of its scope). */
   const { scholarFaults } = require(path.join(__dirname, "scholar-names.js"));
   const scholarRule = (c) => { const n = scholarFaults(c); return n.length ? [["B.modern-scholar", "the background names a modern scholar: " + n.join(", ") + " — state the view and let the footnote carry the name (docs/card-authoring.md); a coiner of the answer term or a writer of the period goes in .claude/scholar-allow.json"]] : []; };
-  const found = eng.audit(card).filter(keep).concat(scholarRule(card));
-  const had = before ? new Set(eng.audit(before).filter(keep).concat(scholarRule(before)).map(([r]) => r)) : new Set();
+  /* N.number-word, Q.translator (2026-12-06): numerals from 11 up, no translator in a quotation's cite (house-numbers.js, whose header says why they kept slipping) */
+  const { houseFaults } = require(path.join(__dirname, "house-numbers.js"));
+  const found = eng.audit(card).filter(keep).concat(scholarRule(card), houseFaults(card));
+  const had = before ? new Set(eng.audit(before).filter(keep).concat(scholarRule(before), houseFaults(before)).map(([r]) => r)) : new Set();
   const faults = [], leads = [];
   for (const [rule, msg] of found) {
     if (eng.isLead(rule)) leads.push([rule, msg]);

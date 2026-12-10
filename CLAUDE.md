@@ -63,6 +63,10 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
   Science and philosophy collections may name researchers. `add-card.js` refuses it (`B.modern-scholar`,
   `.claude/scholar-names.js`, allowlist `.claude/scholar-allow.json`); `node .claude/scholar-names.js --list`
   lists the cards still breaking it (📖 `docs/modern-scholars-audit.md` — READ BEFORE FIXING A NAMED SCHOLAR). Never mention Wikipedia in a background.
+- **Numbers from 11 up are numerals; a quotation's cite names no translator** (2026-12-06, asked several times): "aged 40",
+  "about 18", "13 letters" — never "forty"; `quote.cite` is "Histories 1.32", never "…, trans. A. D. Godley". Enforced by
+  `.claude/house-numbers.js` in `add-card.js`'s gate and in CI (`--check`, a ledger of the old backlog that only goes down);
+  fix the words on any card you touch. Its header says why the rule kept slipping (check-style.js exits 0; the old rule allowed round words).
 - **Never fabricate content.** No invented dates, names, figures, citations, authors, DOIs or page
   numbers. If a claim cannot be sourced, soften it or drop it, and say so.
 - **Be honest about scope and tradeoffs.** Flag limitations plainly.

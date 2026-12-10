@@ -2136,6 +2136,17 @@ function battutaToken(t, prev, isWord, lex) {
   return m[1] + c + m[3].replace(/^([,;.:])\?$/, "$1").replace(/[\^™%_\\]+/g, "");
 }
 
+/* Kropotkin's Memoirs: the three prefatory divisions, then the six Parts as the edition titles them; the section
+   counts were read off the text and `kropotkinPrep` checks them on every run. */
+const KROP_PARTS = (() => {
+  const heads = ["Part First: Childhood", "Part Second: The Corps of Pages", "Part Third: Siberia",
+    "Part Fourth: St. Petersburg—First Journey to Western Europe", "Part Fifth: The Fortress—The Escape", "Part Sixth: Western Europe"];
+  const counts = [10, 9, 8, 16, 5, 17];
+  let from = 4;
+  return [{ n: 1, label: "Prefaces", from: 1, to: 3 }].concat(heads.map((label, i) => {
+    const p = { n: i + 2, label, from, to: from + counts[i] - 1 }; from = p.to + 1; return p;
+  }));
+})();
 /* War and Peace's seventeen divisions, as the Gutenberg text heads them; the chapter counts were read off the text
    and `extractWarPeace` checks them on every run. */
 const WP_PARTS = (() => {
@@ -32749,6 +32760,149 @@ const BOOKS = {
     /* the Preface is about 1,100 characters */
     minChars: 800,
   },
+  "kropotkin-memoirs": {
+    title: "Memoirs of a Revolutionist",
+    author: "Peter Kropotkin",
+    /* NO `translator`: Kropotkin wrote the book in English, for the Atlantic Monthly. */
+    edition: "Swan Sonnenschein & Co., London, 1906 (the second edition: the text of 1899, with George Brandes's Preface and a Preface to this edition by Kropotkin)",
+    /* Serialised in the Atlantic Monthly from September 1898 to September 1899 (Kropotkin's own note, in this text),
+       enlarged and published as a book at the end of 1899. `year` is the earliest year `written` states. */
+    written: "1898–1899",
+    year: 1898,
+    /* ---------- THE LICENCE ----------
+       Kropotkin died in 1921 and George Brandes, whose Preface the edition carries, in 1927; the edition was printed
+       in London in 1906. So the book is free wherever the term is life plus seventy (or plus eighty) and in the
+       United States (published before 1931); only a life-plus-a-hundred country waits on Brandes's Preface until
+       2028, which is why the rights box says "almost everywhere" rather than "everywhere". THE SOURCE IS PROJECT
+       GUTENBERG EBOOK 73882 (2024), a proofread transcription of the London edition of 1906 (title page: "LONDON /
+       SWAN SONNENSCHEIN & CO., LTD. … 1906"; printed by the Aberdeen University Press). Its transcriber corrected
+       23 readings and lists each; they stand as corrected. The 1899 text is the same book with the same six Parts:
+       the edition of 1906 adds the second Preface and leaves the rest as it was. Wikisource has no transcription. */
+    rights:
+      "Public domain in the United States and almost everywhere else. Peter Kropotkin wrote the Memoirs in English " +
+      "and published them in 1899; he died in 1921, and George Brandes, whose Preface the edition carries, died in " +
+      "1927. The text is Project Gutenberg's transcription of the London edition of 1906.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/73882",
+    urls: ["https://www.gutenberg.org/cache/epub/73882/pg73882-images.html"],
+    layout: "pgchapters",
+    /* the file's heads, rules, page marks and verse are reshaped into James's form first — see `kropotkinPrep` */
+    prep: "kropotkin",
+    chapterHead: /<h5 id="KROP_([IVXL]+)">/,
+    front: [
+      { n: 1, vol: 1, anchor: 'id="KROP_NOTE"' },
+      { n: 2, vol: 1, anchor: 'id="PREFACE"' },
+      { n: 3, vol: 1, anchor: 'id="PREFACE_SECOND"' },
+    ],
+    glossUntil: 1906,
+    about: [
+      "<b>Memoirs of a Revolutionist</b> is the life of Peter Kropotkin — prince, page to the Tsar, explorer of " +
+        "Siberia, geographer and anarchist — told by himself from his childhood in Moscow, which <i>is a city of slow " +
+        "historical growth</i>, to his settling in England in 1886. Its six Parts follow the life: a childhood in a " +
+        "noble house of the Old Equerries' Quarter among the serfs of the household; the Corps of Pages in St. " +
+        "Petersburg, and the years of reform round the abolition of serfdom in 1861; five years as an officer in " +
+        "Siberia, which were for him <i>a genuine education in life and human character</i>, and the journeys of " +
+        "exploration he made there; St. Petersburg again, a first journey to Western Europe, among the watchmakers of " +
+        "the Swiss Jura, and the secret work of the circle of Tchaykóvsky; his arrest in 1874, the fortress of St. " +
+        "Peter and St. Paul, and his escape from the military hospital two years later; and Western Europe — " +
+        "Switzerland, France and its prison of Clairvaux, and England.",
+      "Kropotkin was born in Moscow in 1842 and died at Dmitrov, near Moscow, in 1921. He wrote the book in English, " +
+        "at the invitation of the <i>Atlantic Monthly</i>, which printed it from September 1898 to September 1899 as " +
+        "the <i>Autobiography of a Revolutionist</i>; for the book, published at the end of 1899, he added a great " +
+        "deal on his youth, on Siberia and on his life in Western Europe, as his short note at the front says. George " +
+        "Brandes, the Danish critic, wrote the Preface: <i>He is a revolutionist without emphasis and without " +
+        "emblem.</i>",
+      "The text here is the second edition, printed in London in 1906, which keeps the book of 1899 as it was and " +
+        "adds a Preface by Kropotkin on the revolution of 1905 and the events in Russia up to 1906. It is given in " +
+        "its own order: Kropotkin's note of 1899, Brandes's Preface, the Preface to the second edition, then the six " +
+        "Parts. The edition numbers its sections from I in each Part and gives them no titles, so each tab names its " +
+        "Part and its section, and a tab's number runs on through the book. The accent over a vowel in a Russian " +
+        "name (Románoff, Tchaykóvsky) marks the syllable that carries the stress. Project Gutenberg's transcriber " +
+        "corrected 23 slips of the printing, which stand as corrected. Not included: the portrait, the title page " +
+        "and the contents.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 68 }, (_, i) => i + 1),
+    parts: KROP_PARTS,
+    titleOf: (n) => {
+      if (n <= 3) return ["Note", "Preface, by George Brandes", "Preface to the Second Edition"][n - 1];
+      const p = KROP_PARTS.find((x) => n >= x.from && n <= x.to);
+      return p.label.replace(/:.*/, "") + ", " + toRoman(n - p.from + 1);
+    },
+    /* the note of 1899 is about 800 characters */
+    minChars: 600,
+  },
+  "gogol-dead-souls": {
+    title: "Dead Souls",
+    subtitle: "Мёртвые души",
+    author: "Nikolai Gogol",
+    /* Gutenberg's file prints the initials as "D. J."; the translator is Charles James Hogarth (born 1869), who
+       translated Dostoevsky, Goncharov and Tolstoy for Everyman's Library in the same years. */
+    translator: "C. J. Hogarth",
+    edition: "Translated by C. J. Hogarth, Everyman's Library, J. M. Dent & Sons, London, and E. P. Dutton, New York, 1915",
+    /* Gogol began the book in 1835; Part I came out in 1842 (its second edition, with the Preface, in 1846); he
+       burned the manuscript of Part II shortly before his death in 1852, and what survived of it was printed in
+       1855. `year` is the earliest year `written` states. */
+    written: "1835–1852",
+    year: 1835,
+    /* ---------- THE LICENCE ----------
+       Gogol died in 1852. Hogarth's translation was first published in Everyman's Library in 1915 (no. 726; Open
+       Library's record of the volume: "first published in this edition, 1915"), so it is public domain in the United
+       States. Charles James Hogarth was born on 7 December 1869; the record of his death is split between 1942
+       (LibraryThing) and 1945 (Wikipedia), so the box says "in 1945 at the latest" and claims life plus seventy
+       (run out by 2016 either way), not life plus a hundred. THE SOURCE IS PROJECT GUTENBERG EBOOK 1081 (1997), whose preparer says it was typed from
+       a printing holding all of Part I and the surviving part of Part II, with the foreign words' italic and the
+       accents left out. It does not name the printing; the Introduction is John Cournos's, written for the
+       Everyman edition, which is not imported. */
+    rights:
+      "Public domain in the United States. Nikolai Gogol died in 1852, so the novel itself has long been out of " +
+      "copyright. C. J. Hogarth's English translation was first published in Everyman's Library in 1915, before " +
+      "1931, and Hogarth died in 1945 at the latest, so it is also out of copyright where copyright lasts for the " +
+      "translator's life plus seventy years or less. The text is Project Gutenberg's transcription.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/1081",
+    urls: ["https://www.gutenberg.org/cache/epub/1081/pg1081-images.html"],
+    layout: "pgchapters",
+    /* the file's comments, spacers, heads and notes are reshaped into James's form first — see `gogolPrep` */
+    prep: "gogol",
+    chapterHead: /<h5 id="GOGOL_([IVXL]+)">/,
+    front: [{ n: 1, vol: 1, anchor: 'id="GOGOL_PREFACE"' }],
+    glossUntil: 1852,
+    about: [
+      "<b>Dead Souls</b> follows Paul Ivanovitch Chichikov, a former official of modest looks and perfect manners, " +
+        "who drives into a provincial town in a light <i>britchka</i>, charms its officials, and then visits the " +
+        "landowners round about with an odd proposal: to buy the serfs of theirs who have died since the last census. " +
+        "A serf was a <i>soul</i>, and an owner paid the poll tax on each one the census listed until the next census " +
+        "struck him off, so a dead soul was a cost to his master and, on paper, a living one; as one landowner says, " +
+        "<i>never before have I sold dead souls</i>. Chichikov's round of visits — the sentimental Manilov, the " +
+        "widow Korobotchka, the brawling Nozdrev, the bearish Sobakevitch and the miser Plushkin — makes up most of " +
+        "Part I; the town then talks itself into a frenzy about who he is, and he leaves it, at full speed, in his " +
+        "troika.",
+      "Nikolai Gogol was born in 1809 in the province of Poltava, in what is now Ukraine, and made his name in St. " +
+        "Petersburg with stories of Ukrainian village life and of the capital, and with the comedy <i>The Government " +
+        "Inspector</i>. He began Dead Souls in 1835 and wrote much of it in Rome; Part I was published in 1842, and a " +
+        "second edition in 1846 with the Preface given here, in which Gogol asks every reader to send him " +
+        "corrections. He worked for years on a second part, burned its manuscript shortly before he died in 1852, " +
+        "and what survived of it was printed after his death. Part II here is that fragment: four chapters with " +
+        "gaps, which ends in mid-sentence.",
+      "This is the translation of C. J. Hogarth, first published in Everyman's Library in 1915. Project " +
+        "Gutenberg's transcription prints his initials as \"D. J.\" and does not say which printing it was typed " +
+        "from. Its preparer left out the italic of the foreign words and the accents, and a word stressed in the " +
+        "translation is in capitals. Hogarth's notes, which explain Russian words and things, are kept under each " +
+        "chapter; the bracketed lines where the manuscript of Part II breaks off are his. The tabs run from 1 to 16: " +
+        "Gogol's Preface, the eleven chapters of Part I and the four of Part II, each title giving its Part and " +
+        "chapter. Not included: John Cournos's Introduction and the preparer's note.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 16 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "Author's Preface", from: 1, to: 1 },
+      { n: 2, label: "Part I", from: 2, to: 12 },
+      { n: 3, label: "Part II", from: 13, to: 16 },
+    ],
+    titleOf: (n) => (n === 1 ? "Author's Preface" : n <= 12 ? "Part I, Chapter " + toRoman(n - 1) : "Part II, Chapter " + toRoman(n - 12)),
+    minChars: 800,
+  },
   "diaz-conquest-new-spain": {
     title: "The True History of the Conquest of New Spain",
     author: "Bernal Díaz del Castillo",
@@ -49377,6 +49531,157 @@ function riisPrep(h, warn) {
   want("verse lines left", 0, /<div class="line">/g);
   return h;
 }
+
+/* ============================================================
+   KROPOTKIN'S MEMOIRS OF A REVOLUTIONIST — a Gutenberg file reshaped into the `pgchapters` form   (prep: "kropotkin")
+   ============================================================
+   Dec 2026. Gutenberg ebook 73882 is a proofread transcription of Swan Sonnenschein's London edition of 1906 (the
+   second edition: the text of 1899, Brandes's Preface, and Kropotkin's new Preface on Russia up to 1906), in
+   ebookmaker's current markup. This rewrites it into the shape `extractPgChapters` reads, every count checked and
+   THROWING on a mismatch:
+   · SIXTY-EIGHT DIVISIONS: Kropotkin's untitled note of October 1899 (a `<h4 id="KROP_NOTE">` is put over it for
+     `front`), Brandes's Preface, the Preface to the Second Edition, then the sixty-five sections of the six Parts.
+     The sections are headed by a bare `<h3>` numeral that restarts in each Part; the numerals are checked as I..k
+     against the Part counts (10, 9, 8, 16, 5, 17) and each becomes a sequential `<h5 id="KROP_N">` for
+     `chapterHead`, opened by `<hr class="chap" />`. The Part title pages (`<h2>PART FIRST<br>CHILDHOOD</h2>`) go;
+     the tab names the Part.
+   · THE RULES are `<hr class="chap x-ebookmaker-drop">`, which the reader's `class="chap"` cannot see; the page
+     marks carry an id and brackets (`<span class="pagenum" id="Page_1">(1)</span>`), which its span rule cannot
+     see. Both are put in James's form. None of the 494 page marks falls inside a word (measured: each has a space
+     on one side at least, and none follows a hyphen).
+   · THE VERSE (three lines quoted from Racine, a song, a couplet: `poetry-container`) becomes a quotation.
+   · THE TRANSCRIBER'S 23 CORRECTIONS (`<span class="cor" title="Source: …">`) stand as corrected; the span goes in
+     the tag strip. The printer's line under the last page and the transcriber's notes are left out; there are no
+     footnotes in the book. */
+function kropotkinPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("kropotkin: expected " + n + " " + what + ", found " + k); };
+  const odd = [...new Set(h.match(/&[A-Za-z0-9#]+;/g) || [])].filter((e) => !/^&(?:amp|lt|gt|quot|nbsp);$/.test(e));
+  if (odd.length) warn("kropotkin: entities the prep does not know: " + odd.join(" "));
+  want("division rules", 13, /<hr class="chap x-ebookmaker-drop">/g);
+  h = h.replace(/<hr class="chap x-ebookmaker-drop">/g, '<hr class="chap" />');
+  want("page marks", 494, /<span class="pagenum" id="Page_[0-9ivxl]+">\([0-9ivxl]+\)<\/span>/g);
+  h = h.replace(/<span class="pagenum" id="Page_[0-9ivxl]+">\(([0-9ivxl]+)\)<\/span>/g, '<span class="pagenum">$1</span>');
+  /* the front matter */
+  const note = /(<div class="chapter">\s*<p><span class="pagenum">v<\/span><\/p>\s*)(<p class="noindent">This book would not probably have been written)/;
+  if (!note.test(h)) throw new Error("kropotkin: the note of 1899 is not where it was");
+  h = h.replace(note, '$1<h4 id="KROP_NOTE">NOTE</h4>\n$2');
+  want("Brandes's Preface heads", 1, /<h2 class="nobreak" id="PREFACE">PREFACE<\/h2>/g);
+  h = h.replace(/<h2 class="nobreak" id="PREFACE">PREFACE<\/h2>/, '<h4 id="PREFACE">PREFACE</h4>');
+  const second = /<h2 class="nobreak" id="PREFACE_SECOND">PREFACE<br>\s*<span class="title">TO THE SECOND EDITION<\/span>\s*<\/h2>/;
+  if (!second.test(h)) throw new Error("kropotkin: the second Preface's head is not where it was");
+  h = h.replace(second, '<h4 id="PREFACE_SECOND">PREFACE TO THE SECOND EDITION</h4>');
+  /* the Part title pages, and the sections under them */
+  const PARTS = ["FIRST", "SECOND", "THIRD", "FOURTH", "FIFTH", "SIXTH"], COUNTS = [10, 9, 8, 16, 5, 17];
+  const partRx = /<div class="chapter">\s*<p><span class="pagenum">\d+<\/span><\/p>\s*<h2 class="nobreak" id="PART_[A-Z]+">PART ([A-Z]+)<br>\s*<span class="title">[^<]*<\/span><\/h2>\s*<\/div>/g;
+  const seen = [];
+  h = h.replace(partRx, (w, p) => { seen.push(p); return "@@KROP_PART@@"; });
+  if (seen.join() !== PARTS.join()) throw new Error("kropotkin: the Part heads read " + seen.join(", "));
+  want("section heads", 65, /<h3>[IVXL]+<\/h3>/g);
+  let part = 0, inPart = 0, k = 0;
+  const per = [];
+  h = h.replace(/@@KROP_PART@@|<h3>([IVXL]+)<\/h3>/g, (w, r) => {
+    if (!r) { part++; inPart = 0; per.push(0); return ""; }
+    if (!part) throw new Error("kropotkin: a section head before the first Part");
+    if (r !== toRoman(++inPart)) throw new Error("kropotkin: Part " + PARTS[part - 1] + ", section " + inPart + " is headed " + r);
+    per[part - 1]++;
+    k++;
+    return '<hr class="chap" />\n<h5 id="KROP_' + toRoman(k) + '">' + toRoman(k) + "</h5>";
+  });
+  if (per.join() !== COUNTS.join()) throw new Error("kropotkin: the Parts hold " + per.join(", ") + " sections");
+  want("h2 heads left (Gutenberg's header and footer, the contents and the transcriber's notes: outside every division)", 4, /<h2\b/g);
+  /* the printer's line under the last page */
+  want("printer's lines", 1, /<p class="p2 center small">THE ABERDEEN UNIVERSITY PRESS LIMITED<\/p>/g);
+  h = h.replace(/<p class="p2 center small">THE ABERDEEN UNIVERSITY PRESS LIMITED<\/p>/, "");
+  /* verse */
+  want("verse blocks", 3, /<div class="poetry-container">/g);
+  h = pgTakeDivs(h, "poetry-container", (blk) => {
+    const st = blk.split('<div class="stanza">').slice(1);
+    const paras = st.map((s) => [...s.matchAll(/<div class="verse[^"]*">([\s\S]*?)<\/div>/g)].map((m) => m[1].replace(/\s+/g, " ").trim()).join("<br>"));
+    if (!paras.length || paras.some((p) => !p)) throw new Error("kropotkin: a verse block with an empty stanza: " + blk.slice(0, 80));
+    return "<blockquote>" + paras.map((p) => "<p>" + p + "</p>").join("") + "</blockquote>";
+  });
+  want("verse lines left", 0, /<div class="verse/g);
+  return h;
+}
+
+/* ============================================================
+   GOGOL'S DEAD SOULS — Hogarth's translation, a Gutenberg file reshaped into the `pgchapters` form   (prep: "gogol")
+   ============================================================
+   Dec 2026. Gutenberg ebook 1081 (1997, re-marked by David Widger) is D. J. Hogarth's translation as Everyman's
+   Library printed it (J. M. Dent, 1915), with John Cournos's Introduction. An old file: every head an `<h2>` or `<h3>`
+   between two anchor paragraphs that hold an HTML comment, a spacer `<div>` of four `<br>`s before each, and the
+   notes in one list at the end. This rewrites it into the shape `extractPgChapters` reads, every count checked and
+   THROWING on a mismatch:
+   · SIXTEEN DIVISIONS: Gogol's Preface to the second edition of 1846 ("From the Author to the Reader"), the eleven
+     chapters of Part I and the four of Part II. Each `<h3>CHAPTER N</h3>` is checked as I..k within its Part
+     (11, 4) and becomes a sequential `<h5 id="GOGOL_N">`, opened by `<hr class="chap" />`; the Part heads and the
+     running title "DEAD SOULS" go. Cournos's Introduction, the preparer's note and the contents are left out.
+   · THE COMMENTS (`<!-- H2 anchor -->`) would pass the tag strip as text, and the spacers would leave `<br>`s
+     outside every paragraph; both go first.
+   · THE NOTES: 52, in one list after Part II, `<p class="foot">N (return)<br> [ text]</p>`. Notes 1–3 are on
+     Cournos's Introduction and go with it; the other 49 each go to the foot of the division whose marker cites them,
+     in James's anchor form, their brackets dropped. A marker is a bare `<small>N</small>` link set after a space
+     ("Kotzebue’s 6 plays"); the space goes with it.
+   · THE TRANSLATOR'S BRACKETED LINES where the manuscript of Part II breaks off ("[At this point there is a long
+     hiatus in the original.]") are the edition's, and stay as paragraphs. */
+function gogolPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("gogol: expected " + n + " " + what + ", found " + k); };
+  const odd = [...new Set(h.match(/&[A-Za-z0-9#]+;/g) || [])].filter((e) => !/^&(?:amp|lt|gt|quot|nbsp);$/.test(e));
+  if (odd.length) warn("gogol: entities the prep does not know: " + odd.join(" "));
+  want("division rules already in the file", 0, /<hr class="chap"/g);
+  h = h.replace(/<!--[\s\S]*?-->/g, "");
+  h = h.replace(/<div style="height: 4em;">\s*(?:<br>\s*)*<\/div>/g, "");
+  /* the notes, out of their list */
+  const f0 = h.search(/<h2>\s*FOOTNOTES:\s*<\/h2>/);
+  if (f0 < 0) throw new Error("gogol: no FOOTNOTES head");
+  const notes = [];
+  h = h.slice(0, f0) + h.slice(f0).replace(/<p class="foot">\s*(\d+) \(<a href="#linknoteref-\1" class="pginternal">return<\/a>\)<br>\s*\[\s*([\s\S]*?)\]\s*<\/p>/g, (w, n, t) => {
+    notes.push({ n: +n, t: t.replace(/\s+/g, " ").trim() });
+    return "";
+  });
+  if (notes.length !== 52 || notes.some((x, i) => x.n !== i + 1)) throw new Error("gogol: the notes do not run 1–52");
+  want("note markers", 52, /<a href="#linknote-(\d+)" id="linknoteref-\1" class="pginternal"><small>\1<\/small><\/a>/g);
+  h = h.replace(/\s*<a href="#linknote-(\d+)" id="linknoteref-\1" class="pginternal"><small>\1<\/small><\/a>/g,
+    (w, n) => (+n <= 3 ? w : '<a href="#Footnote_' + n + "_" + n + '" class="fnanchor">[' + n + "]</a>"));
+  /* the heads */
+  const pref = /<h2>\s*AUTHOR’S PREFACE TO THE FIRST PORTION OF THIS WORK\s*<\/h2>\s*<h3>\s*Second Edition published in 1846\s*<\/h3>/;
+  if (!pref.test(h)) throw new Error("gogol: the Preface's head is not where it was");
+  h = h.replace(pref, '<hr class="chap" />\n<h4 id="GOGOL_PREFACE">AUTHOR’S PREFACE</h4>');
+  want("running titles", 1, /<p class="center xbig">\s*DEAD SOULS\s*<\/p>/g);
+  h = h.replace(/<p class="center xbig">\s*DEAD SOULS\s*<\/p>/, "");
+  want("Part heads", 2, /<h2>\s*PART I{1,2}\s*<\/h2>/g);
+  h = h.replace(/<h2>\s*PART I{1,2}\s*<\/h2>/g, "@@GOGOL_PART@@");
+  want("chapter heads", 15, /<h3>\s*CHAPTER [IVXL]+\s*<\/h3>/g);
+  let part = 0, inPart = 0, k = 0;
+  const per = [];
+  h = h.replace(/@@GOGOL_PART@@|<h3>\s*CHAPTER ([IVXL]+)\s*<\/h3>/g, (w, r) => {
+    if (!r) { part++; inPart = 0; per.push(0); return ""; }
+    if (!part) throw new Error("gogol: a chapter head before Part I");
+    if (r !== toRoman(++inPart)) throw new Error("gogol: Part " + part + ", chapter " + inPart + " is headed " + r);
+    per[part - 1]++;
+    k++;
+    return '<hr class="chap" />\n<h5 id="GOGOL_' + toRoman(k) + '">' + toRoman(k) + "</h5>";
+  });
+  if (per.join() !== "11,4") throw new Error("gogol: the Parts hold " + per.join(", ") + " chapters");
+  /* the rule that closes Part II, in the notes' old place */
+  const f1 = h.search(/<h2>\s*FOOTNOTES:\s*<\/h2>/);
+  h = h.slice(0, f1) + '<hr class="chap" />\n' + h.slice(f1);
+  /* each note to the foot of the division that cites it */
+  const ins = new Map();
+  for (const x of notes) {
+    if (x.n <= 3) continue;
+    const at = h.indexOf('href="#Footnote_' + x.n + "_" + x.n + '"');
+    if (at < 0) throw new Error("gogol: note " + x.n + " is never cited");
+    const hr = h.indexOf('<hr class="chap" />', at);
+    if (hr < 0) throw new Error("gogol: no rule after note " + x.n + "'s marker");
+    ins.set(hr, (ins.get(hr) || "") + '\n<div class="footnote"><p><a id="Footnote_' + x.n + "_" + x.n + '"></a><a href="#FNanchor_' +
+      x.n + "_" + x.n + '"><span class="label">[' + x.n + "]</span></a>" + x.t + "</p></div>\n");
+  }
+  [...ins.keys()].sort((a, b) => b - a).forEach((at) => { h = h.slice(0, at) + ins.get(at) + h.slice(at); });
+  return h;
+}
 /* A bare table into the centred block `extractPgChapters` keeps (or, in a note, sets a row to a line), the paragraph
    inside a cell unwrapped. */
 function ricardoTables(s) {
@@ -54758,7 +55063,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "kropotkin" ? kropotkinPrep(x, warn) : BOOK.prep === "gogol" ? gogolPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +

@@ -164,7 +164,7 @@
        the still renderer (it has no relief), never for Find it (its spec never asks: its pixel tests read exact tints). With no spec asking, nothing is fetched — same bytes. */
     L.relief = !!lay.relief && !h.canvas2d; if (lay.relief && lay.strength > 0) L.strength = Math.max(0.2, Math.min(1, Number(lay.strength) || 0.7));
     /* THE BIOMES IN A WINDOW (2026-12-05): `biome: true` in a spec draws the biome tint (atlas-windows.js asks through biomeSetting() below: the window's
-       own switch, on unless the reader turned it off); never on the still renderer, never for Find it (its spec never asks: its tests read exact tints) */
+       own switch, off unless the reader turned it on — since 2026-12-06); never on the still renderer, never for Find it (its spec never asks: its tests read exact tints) */
     L.biomes = !!lay.biome && !h.canvas2d;
     v.graticule = false; v.rivers = L.rivers; v.lakes = L.lakes;
     v.riverLevelBias = lay.riverFine ? 1 : 0;   // Phase 4c: the Atlas's own density by default; one resident level finer only for a card whose subject is water (atlas-windows.js)
@@ -246,7 +246,7 @@
     if (!h.canvas2d && E.setAdmin1Tints) E.setAdmin1Tints(a1Tints);
     /* SPOTLIGHT IN EVERY WINDOW (2026-12-04, third pass): a card or glossary window greys every state and country it does not shade (as the page greys round a selection), so
        its place, its sides and its red marks stand out; a game's board (`spec.game`: Find it, How far?) keeps the five slot colours, greyed only round a pick (never in an area round, `flat`). `present`: no past year drawn, so today's countries take their slots */
-    if (E.setSpot) E.setSpot(spec.game ? !lay0(spec).flat && (spec.highlights || []).some((hl) => (hl.ids || []).length) : true, spec.year == null && !spec.noModern);   // `noModern`: a history collection's locator — no country of today in a slot or a grey (atlas-windows.js histPlain)
+    if (E.setSpot) E.setSpot(spec.game ? !lay0(spec).flat && (spec.highlights || []).some((hl) => (hl.ids || []).length) : true, spec.year == null && !spec.noModern, !spec.game && spec.year != null);   // the third: a card or glossary window of a past year darkens the land no state covers, as the page's Map does (2026-12-06; never a game — it would give the states away)   // `noModern`: a history collection's locator — no country of today in a slot or a grey (atlas-windows.js histPlain)
     R.highlight(fills);
     R.render(v);
     const dpr = o.dpr || Math.min(2, window.devicePixelRatio || 1), W = ctx.canvas.width, H = ctx.canvas.height;
@@ -448,9 +448,11 @@
   }
   const RELIEF_PREF_KEY = "folio_window_relief_v1";
   /* THE WINDOWS' BIOME SWITCH (2026-12-05, on request: "toggleable individually … turned on by default"): a device-local preference of the windows'
-     own, apart from the Atlas page's Biomes switch and from relief. Absent = on. Every window's button follows it (atlas2:windowbiome). */
-  const BIOME_PREF_KEY = "folio_window_biome_v1";
-  function biomeSetting() { let v = null; try { v = localStorage.getItem(BIOME_PREF_KEY); } catch (e) { v = null; } return v !== "0"; }
+     own, apart from the Atlas page's Biomes switch and from relief. Absent = off since 2026-12-06 (below). Every window's button follows it (atlas2:windowbiome). */
+  /* OFF BY DEFAULT SINCE 2026-12-06 (the owner: "I do not like the colourfulness of the new biome layer. Make the atlas window maps pale/dark like the atlas page"): absent = off,
+     and the key is new so a v1 "1" left by the first default does not keep the colours on; the leaf button still turns them on for a reader who wants them. */
+  const BIOME_PREF_KEY = "folio_window_biome_v2";
+  function biomeSetting() { let v = null; try { v = localStorage.getItem(BIOME_PREF_KEY); } catch (e) { v = null; } return v === "1"; }
   function setWindowBiome(on) {
     try { localStorage.setItem(BIOME_PREF_KEY, on ? "1" : "0"); } catch (e) { /* no storage: the windows keep the default */ }
     for (const w of windows) { try { if (w.schedule) w.schedule(); } catch (e) { /* one window's redraw must not stop the others */ } }
