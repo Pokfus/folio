@@ -14563,7 +14563,14 @@ window.GLOSSARY = {
 "Gobi-Altai_Mountains": "",
 "Great_Green_Wall_(China)": "",
 "Sven_Hedin": "",
-"Zaraa_Uul": ""
+"Zaraa_Uul": "",
+"Bessarabia": "",
+"Byelorussian_Soviet_Socialist_Republic": "",
+"Northern_Bukovina": "",
+"Secretariat_of_the_Communist_Party_of_the_Soviet_Union": "",
+"Supreme_Soviet_of_the_Soviet_Union": "",
+"Transcaucasian_Socialist_Federative_Soviet_Republic": "",
+"Yugoslavia": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21612,7 +21619,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Han_Gou": "486 BCE",
 "Tongji_Canal": "605",
 "William_Napier,_9th_Lord_Napier": "1786–1834",
-"Sven_Hedin": "1865–1952"
+"Sven_Hedin": "1865–1952",
+"Byelorussian_Soviet_Socialist_Republic": "1919–1991",
+"Supreme_Soviet_of_the_Soviet_Union": "1937–1991",
+"Transcaucasian_Socialist_Federative_Soviet_Republic": "1922–1936",
+"Yugoslavia": "1918–1992"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31447,7 +31458,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ejin_River": ["Etsin-gol","Etsin Gol","Ruo Shui","Ejina River"],
 "Gobi-Altai_Mountains": ["Gobi Altai","Gobi-Altay"],
 "Great_Green_Wall_(China)": ["Three-North Shelterbelt","Three-North Shelterbelt Program","Three-North Shelter Forest Program","Three North Shelterbelt"],
-"Sven_Hedin": ["Sven Anders Hedin"]
+"Sven_Hedin": ["Sven Anders Hedin"],
+"Byelorussian_Soviet_Socialist_Republic": ["Byelorussian SSR","Belorussian SSR","Belorussian Soviet Socialist Republic","Belarusian Soviet Socialist Republic"],
+"Northern_Bukovina": ["northern Bukovina"],
+"Secretariat_of_the_Communist_Party_of_the_Soviet_Union": ["Secretariat of the CPSU","CPSU Secretariat","Secretariat of the Central Committee of the CPSU"],
+"Supreme_Soviet_of_the_Soviet_Union": ["Supreme Soviet of the USSR","USSR Supreme Soviet","Supreme Soviet of the U.S.S.R."],
+"Transcaucasian_Socialist_Federative_Soviet_Republic": ["Transcaucasian SFSR","Transcaucasian Federation","Transcaucasian Soviet Federative Socialist Republic","Transcaucasian Socialist Federative Soviet Republic"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46345,7 +46361,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Gobi-Altai_Mountains": ["place","geography","mountain","mongolia","geology","asia"],
 "Great_Green_Wall_(China)": ["environment","china","asia","agriculture","20th century"],
 "Sven_Hedin": ["person","exploration","geography","sweden","asia","20th century"],
-"Zaraa_Uul": ["site","archaeology","prehistory","mongolia","asia"]
+"Zaraa_Uul": ["site","archaeology","prehistory","mongolia","asia"],
+"Bessarabia": ["region","history","geography","moldova","ukraine","romania"],
+"Byelorussian_Soviet_Socialist_Republic": ["state","history","soviet union","belarus","communism","20th century"],
+"Northern_Bukovina": ["region","history","geography","ukraine","romania"],
+"Secretariat_of_the_Communist_Party_of_the_Soviet_Union": ["institution","politics","soviet union","communism","20th century"],
+"Supreme_Soviet_of_the_Soviet_Union": ["institution","politics","government","soviet union","communism","20th century"],
+"Transcaucasian_Socialist_Federative_Soviet_Republic": ["state","history","soviet union","caucasus","georgia","armenia","azerbaijan","20th century"],
+"Yugoslavia": ["state","history","balkans","communism","20th century"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
