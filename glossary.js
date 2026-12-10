@@ -14829,7 +14829,17 @@ window.GLOSSARY = {
 "Unani_medicine": "",
 "Chaturanga": "",
 "Durga_Puja": "",
-"Sanskritisation": ""
+"Sanskritisation": "",
+"Barabar_Caves": "",
+"Kalighat_painting": "",
+"Bagh_Caves": "",
+"Hamzanama": "",
+"Rajput_painting": "",
+"Pahari_painting": "",
+"Company_painting": "",
+"Bengal_School_of_Art": "",
+"Bombay_Progressive_Artists'_Group": "",
+"Nastaliq": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21946,7 +21956,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mu'in_al-Din_Chishti": "c. 1142 – 1236",
 "Darul_Uloom_Deoband": "founded 1866",
 "Jama_Masjid,_Delhi": "1650",
-"Guru_Nanak": "1469 – 1539"
+"Guru_Nanak": "1469 – 1539",
+"Hamzanama": "c. 1562–1577"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31972,7 +31983,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Unani_medicine": ["Unani","Unani tibb","Tibb-e-Unani"],
 "Chaturanga": ["Caturanga"],
 "Durga_Puja": ["Durgotsava","Sharadotsav"],
-"Sanskritisation": ["Sanskritization"]
+"Sanskritisation": ["Sanskritization"],
+"Barabar_Caves": ["Barabar caves","Barabar Hill caves"],
+"Kalighat_painting": ["Kalighat paintings","Kalighat pat","Kalighat art"],
+"Bagh_Caves": ["Bagh caves","Caves of Bagh"],
+"Hamzanama": ["Hamza-nama","Hamzanameh","Book of Hamza"],
+"Rajput_painting": ["Rajput paintings","Rajput miniatures"],
+"Pahari_painting": ["Pahari paintings","Pahari miniatures","Pahari school"],
+"Company_painting": ["Company school","Company style","Firangi painting"],
+"Bengal_School_of_Art": ["Bengal School","Bengal school of art","Bengal school"],
+"Bombay_Progressive_Artists'_Group": ["Progressive Artists' Group","Progressive Artists Group","Bombay Progressives"],
+"Nastaliq": ["Nasta'liq","Nastaleeq","Nastalik"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -32303,7 +32324,8 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Qiman_al-Arus": true,
 "Trier": true,
 "Glaucon": true,
-"Speusippus": true
+"Speusippus": true,
+"Company_painting": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -47136,7 +47158,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Unani_medicine": ["practice","medicine","islam","india"],
 "Chaturanga": ["practice","games","chess","india"],
 "Durga_Puja": ["practice","religion","festival","bengal","india"],
-"Sanskritisation": ["concept","society","caste","india"]
+"Sanskritisation": ["concept","society","caste","india"],
+"Barabar_Caves": ["place","architecture","religion","india","maurya"],
+"Kalighat_painting": ["practice","art","painting","bengal","india"],
+"Bagh_Caves": ["building","art","buddhism","india","architecture"],
+"Hamzanama": ["text","art","painting","mughal empire","india"],
+"Rajput_painting": ["practice","art","painting","rajasthan","india"],
+"Pahari_painting": ["practice","art","painting","himalaya","india"],
+"Company_painting": ["practice","art","painting","east india company","india"],
+"Bengal_School_of_Art": ["culture","art","painting","bengal","india"],
+"Bombay_Progressive_Artists'_Group": ["institution","art","painting","bombay","india"],
+"Nastaliq": ["concept","art","writing","persia","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

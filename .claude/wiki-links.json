@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-10T04:30Z",
+ "generated": "2026-12-10T06:59Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9553,
-  "redirect-broader": 907,
-  "redirect-variant": 517,
+  "ok": 9561,
+  "redirect-broader": 908,
+  "redirect-variant": 518,
   "section-redirect": 203,
   "disambiguation": 159,
   "none": 1021,
@@ -97396,6 +97396,78 @@
    "answer": "Sanskritisation",
    "title": "Sanskritisation",
    "url": "https://en.wikipedia.org/wiki/Sanskritisation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-961": {
+   "answer": "Barabar Caves",
+   "title": "Barabar Caves",
+   "url": "https://en.wikipedia.org/wiki/Barabar_Caves",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-962": {
+   "answer": "Kalighat painting",
+   "title": "Kalighat painting",
+   "url": "https://en.wikipedia.org/wiki/Kalighat_painting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-963": {
+   "answer": "Bagh Caves",
+   "title": "Bagh Caves",
+   "url": "https://en.wikipedia.org/wiki/Bagh_Caves",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-964": {
+   "answer": "Hamzanama",
+   "title": "Hamzanama",
+   "url": "https://en.wikipedia.org/wiki/Hamzanama",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-965": {
+   "answer": "Rajput painting",
+   "title": "Rajput painting",
+   "url": "https://en.wikipedia.org/wiki/Rajput_painting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-966": {
+   "answer": "Pahari painting",
+   "title": "Pahari painting",
+   "url": "https://en.wikipedia.org/wiki/Pahari_painting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-967": {
+   "answer": "Company painting",
+   "title": "Company style",
+   "url": "https://en.wikipedia.org/wiki/Company_style",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Company painting"
+  },
+  "in-968": {
+   "answer": "Bengal School of Art",
+   "title": "Bengal School of Art",
+   "url": "https://en.wikipedia.org/wiki/Bengal_School_of_Art",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-969": {
+   "answer": "Progressive Artists' Group",
+   "title": "Bombay Progressive Artists' Group",
+   "url": "https://en.wikipedia.org/wiki/Bombay_Progressive_Artists'_Group",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Progressive Artists' Group"
+  },
+  "in-970": {
+   "answer": "Nastaliq",
+   "title": "Nastaliq",
+   "url": "https://en.wikipedia.org/wiki/Nastaliq",
    "via": "glossary",
    "status": "ok"
   }
