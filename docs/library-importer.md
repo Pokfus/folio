@@ -3132,11 +3132,19 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   gap at a page's foot is body (Maspero's "‘Oh, our great lord…" was lost that way). A `reFixes` replacement may now be a
   function, called as `String.replace` calls one; a string is still put in literally, with no `$1` (Ibn Battuta's entry
   wrote `"$1$2-"` and its shipped text carries that literally, e.g. "al-Malik $1$2-Zahir" — not yet corrected).
+- **Waley's *Pillow-Book* and Itō's *Commentaries* (Dec 2026)** added two options, inert unless declared. `ocr.keepMin`
+  lowers the frequent-token protection's threshold (default 3): with `keepMin: 1` (and a `tokenFix`) every token both
+  scans print alike is kept, or `mkFixer` turned Waley's Japanese words into English ones (Ise → "Iao", koso → "hose",
+  Iyo → "Ivo"). `opt.noMargin` (per witness) files every word of a row in the column: Nagoya's PDF text layer of
+  Itō's Commentaries spaces a justified line so widely that its last word ("of", "for") was dropped as a margin note
+  in 81 rows. Not for a page with a head set apart (the Preface lost its head to a speck when it was on). The Pillow-Book
+  votes the Boston 1929 scan with the London 1928 one (the same typesetting, two leaves apart); the Commentaries is one
+  witness, five PDFs as five `volumes`, each `kind: "pdf"`.
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 
 Re-run after touching: `node .claude/fetch-book.js xunzi`, `node .claude/fetch-book.js mozi` and
-`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` `node .claude/fetch-book.js liezi` and `node .claude/fetch-book.js zhuangzi`, and `igor-tale`, `avvakum-life`, `kliuchevsky-history-of-russia` (cached; the output should be byte-identical to the committed files —
+`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` `node .claude/fetch-book.js liezi` and `node .claude/fetch-book.js zhuangzi`, and `igor-tale`, `avvakum-life`, `kliuchevsky-history-of-russia`, `sei-shonagon-pillow-book`, `ito-commentaries-constitution` (cached; the output should be byte-identical to the committed files —
 see the Xunzi note above), check that every `refix`
 fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters" / "37 chapters" (14 + 12 + 11 over the three volumes), "7 chapters" with "117 note(s) lifted from the small type" and 50 star breaks, "33 chapters" (17 + 16), "18 row(s) of asterisks", and `node .claude/book-audit.js`.
 

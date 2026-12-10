@@ -1,6 +1,60 @@
 {
  "_about": "The reviewed result of sweeping every glossary link the reader draws in the Library (Nov 2026; .claude/book-gloss-sweep.js, then read against the sentence, book by book). books.<id>.off = wrong throughout that book; offIn = wrong in the listed chapters. doubtful = not applied: a policy question or an open case. book-emend.js writes off/offIn into books/<id>.js.",
  "books": {
+  "freud-psychopathology-everyday-life": {
+   "off": [
+    ["St._Augustine,_Florida", "'What St. Augustine said Concerning Women' — Augustine of Hippo, not the city in Florida"],
+    ["Titus_Annius_Milo", "'the Milo of Venus instead of the Venus of Milo' — the island of Milos and its statue, not the tribune"],
+    ["Alfalfa", "'the marble lion which I saw in Lucerne' — the Swiss city, not the fodder plant"],
+    ["Ode", "Keats's 'Ode to Apollo' — a word of a title"],
+    ["Forgetting", "'Forgetting a name or an intention' in the front matter — the ordinary word"],
+    ["House_of_Medici", "'Die Venus ist perdü — von Medici!' — the statue, the Venus de' Medici, not the family"],
+    ["Jersey", "'seashore on the Jersey coast' — New Jersey, not the Channel island"],
+    ["Greece", "'that belonged to Greek history' — ancient Greece, not the modern state"]
+   ],
+   "offIn": [
+   ]
+  },
+  "freud-general-introduction": {
+   "off": [
+    ["Stanley,_Falkland_Islands", "G. Stanley Hall, the psychologist — a man's name, not the Falklands' capital"],
+    ["Titus_Annius_Milo", "'the Milo of Venus' instead of 'the Venus of Milo' — the statue, not the tribune"],
+    ["Paris", "'the song of Paris, from The Beautiful Helen' — Offenbach's Paris of Troy, not the city"],
+    ["Mount_Ida", "'his interest was divided between an Ida and a Helen' — a woman's name"],
+    ["Earth", "'Mother Earth' of the cults — the goddess, not the planet"],
+    ["Alfred_Jodl", "'Wundt, Jodl and other newer philosophers' — Friedrich Jodl, not the general"],
+    ["Reconstruction_era", "'Reconstruction of the past is notoriously difficult' — the ordinary word"],
+    ["Abraham", "'Abraham only recently published material' — Karl Abraham, the psychoanalyst"],
+    ["Forgetting", "'Forgetting proper names is a very frequent occurrence' — the ordinary word"],
+    ["United_States_House_of_Representatives", "'a president of our House of Representatives' — the Austrian Abgeordnetenhaus, not the American house"]
+   ],
+   "offIn": [
+   ]
+  },
+  "jung-psychology-of-the-unconscious": {
+   "off": [
+    ["Abraham", "'the works of Riklin, Abraham, Rank' — Karl Abraham, the psychoanalyst"],
+    ["Alfred_Jodl", "'Jodl denies the identity of language and thought' — Friedrich Jodl, the philosopher"],
+    ["St._Augustine,_Florida", "'the passage of St. Augustine' — Augustine of Hippo, not the city"],
+    ["Earth", "Byron's 'Heaven and Earth' and Mother Earth — a title and the goddess, not the planet"],
+    ["Europa_(moon)", "'the capture of Proserpina, Deianira, Europa' — the princess of the myth, not the moon"],
+    ["Marcus_Antonius_Pallas", "'an Attic Pallas' — Pallas Athena, not the freedman"],
+    ["Mari_people", "'Ave Maris stella' — Latin, 'star of the sea', not the Volga people"],
+    ["Colossus_of_Rhodes", "'Then divided he the Colossus' — Tiamat's body in the Babylonian creation poem, not the statue"],
+    ["Roxana", "Roxane in Rostand's Cyrano — not Alexander's wife"],
+    ["Timaeus_(historian)", "'Plato in Timaeus' — the dialogue, not the historian"],
+    ["Set_(deity)", "'Seth had planted on his grave a branch' — Adam's son, not the Egyptian god"],
+    ["Psychology", "the title 'Psychology of the Unconscious' in the front matter — a word of the title"],
+    ["Hermes", "'the Gnosis of Hermes' — Hermes Trismegistus, not the Greek god"],
+    ["Treaty", "'the Treaty of Peace' of 1871 — the ordinary word"],
+    ["Hymn", "'the foregoing Hymn of Creation' — a word of Miss Miller's title"],
+    ["Hippolytus", "'the testimony of Hippolytus' — the Church father, not the hero of the myth"],
+    ["Baptists", "'John the Baptist' — not the Protestant denomination"],
+    ["Iron_Age", "'the race of men of the Iron Age' in Greek legend — Hesiod's age of iron, not the archaeological period"]
+   ],
+   "offIn": [
+   ]
+  },
   "avvakum-life": {
    "off": [
     ["Yaroslav_the_Wise", "'a deacon of Yaroslav' — the town of Yaroslavl, not the prince of Kiev"]

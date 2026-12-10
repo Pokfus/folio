@@ -25042,6 +25042,104 @@ const BOOKS = {
     ],
     minChars: 3000,
   },
+  "freud-general-introduction": {
+    title: "A General Introduction to Psychoanalysis",
+    subtitle: "Vorlesungen zur Einführung in die Psychoanalyse",
+    author: "Sigmund Freud",
+    /* NO `translator`: the book names none — its title page reads "Authorized translation with a preface by G.
+       Stanley Hall", and Hall wrote the Preface, not the translation. Not guessed. */
+    edition: "Authorized translation, with a preface by G. Stanley Hall, Horace Liveright, New York, 1920",
+    /* Freud gave the lectures at the University of Vienna in the winters of 1915–16 and 1916–17 and published them in
+       three parts, 1916–1917. `year` is the earliest year `written` states. */
+    written: "1915–1917",
+    year: 1915,
+    /* ---------- THE LICENCE ----------
+       Freud died in 1939, so his German text is out of copyright wherever the term is life plus eighty or less. The
+       translation was published in New York in 1920, before 1931, so it is public domain in the United States; the
+       translator is not named and G. Stanley Hall, who wrote the Preface (left out here), died in 1924. An anonymous
+       translation's term elsewhere runs from publication, so the rights box claims the United States and no more.
+       THE SOURCE IS PROJECT GUTENBERG EBOOK 38219 (2012), a transcription of the Liveright printing of 1920; its
+       transcriber corrected 17 typographical errors and lists each, and they stand as corrected. Wikisource
+       transcludes only the first three lectures (looked for, Dec 2026). */
+    rights:
+      "Public domain in the United States, where this translation was published in 1920. Sigmund Freud died in " +
+      "1939; the translator is not named in the book, so the translation is not claimed to be out of copyright " +
+      "elsewhere. The text is Project Gutenberg's transcription of the 1920 edition.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/38219",
+    urls: ["https://www.gutenberg.org/cache/epub/38219/pg38219-images.html"],
+    layout: "pgchapters",
+    /* the file's heads, notes, drop caps, verse tables and diagram are reshaped into James's form first — see `gipPrep` */
+    prep: "gip",
+    chapterHead: /<h5 id="GIP_([IVXL]+)">/,
+    /* THE FRONT MATTER — chapter 0. Every claim about the content was checked against this text (the audience
+       addressed as ladies and gentlemen and as students of medicine, the three Parts, repression, the
+       Oedipus-complex, narcism, transference, the diagram in lecture XXII); the history is the one every account gives. */
+    about: [
+      "<b>A General Introduction to Psychoanalysis</b> is Sigmund Freud's own account of psychoanalysis for " +
+        "beginners: twenty-eight lectures he gave at the University of Vienna in the winters of 1915–16 and 1916–17, " +
+        "to an audience he addresses as <i>ladies and gentlemen</i> and assumes knows nothing of the subject. He " +
+        "builds the theory from the ground up, moving from what every listener has experienced to what only the " +
+        "consulting room shows.",
+      "Part One (lectures I–IV) takes the slips and errors of ordinary life and shows that they have a meaning. " +
+        "Part Two (V–XV) turns to dreams — the manifest dream and the latent thoughts behind it, the dream censor, " +
+        "symbolism, the dream-work, the dreams of children and the wish a dream fulfils. Part Three (XVI–XXVIII), " +
+        "the longest, is a general theory of the neuroses: the meaning of symptoms, the unconscious, resistance and " +
+        "<i>repression</i>, the sexual life of man and the development of the libido, the Oedipus-complex, anxiety, " +
+        "the libido theory and narcism, and, in the last two lectures, transference and the work of analytic therapy.",
+      "Freud published the lectures in Vienna in three parts in 1916 and 1917, as <i>Vorlesungen zur Einführung " +
+        "in die Psychoanalyse</i>. They were the most complete statement of his ideas to that date and became the " +
+        "usual way into them; he added a further series, the <i>New Introductory Lectures</i>, in 1933.",
+      "This is the first English translation, published by Horace Liveright in New York in 1920 with a preface by " +
+        "G. Stanley Hall, the president of Clark University, where Freud had lectured in 1909. The translator is not " +
+        "named; the copyright was entered in the name of Edward L. Bernays, Freud's nephew. A British translation by " +
+        "Joan Riviere followed in 1922, and the version now usually read is James Strachey's <i>Introductory " +
+        "Lectures on Psycho-Analysis</i>, in the Standard Edition.",
+      "The text here gives the twenty-eight lectures in their three Parts, with Freud's footnotes and the " +
+        "translator's in the notes under each lecture. The verse the lectures quote, set in the edition in tables, is " +
+        "given as verse; the one diagram, of the causes of a neurosis in lecture XXII, is written out on two lines. " +
+        "Not included: the frontispiece (Schwind's <i>The Dream of the Prisoner</i>, which lecture VIII discusses), the " +
+        "title page, Hall's Preface, the contents and the index.",
+    ],
+    chapterWord: "Lecture",
+    chapters: Array.from({ length: 28 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "Part One: The Psychology of Errors", from: 1, to: 4 },
+      { n: 2, label: "Part Two: The Dream", from: 5, to: 15 },
+      { n: 3, label: "Part Three: General Theory of the Neuroses", from: 16, to: 28 },
+    ],
+    titleOf: (n) => [null,
+      "I. Introduction",
+      "II. The Psychology of Errors",
+      "III. The Psychology of Errors (Continued)",
+      "IV. The Psychology of Errors (Conclusion)",
+      "V. Difficulties and Preliminary Approach",
+      "VI. Hypothesis and Technique of Interpretation",
+      "VII. Manifest Dream Content and Latent Dream Thought",
+      "VIII. Dreams of Childhood",
+      "IX. The Dream Censor",
+      "X. Symbolism in the Dream",
+      "XI. The Dream-Work",
+      "XII. Analyses of Sample Dreams",
+      "XIII. Archaic Remnants and Infantilism in the Dream",
+      "XIV. Wish Fulfillment",
+      "XV. Doubtful Points and Criticism",
+      "XVI. Psychoanalysis and Psychiatry",
+      "XVII. The Meaning of the Symptoms",
+      "XVIII. Traumatic Fixation—the Unconscious",
+      "XIX. Resistance and Suppression",
+      "XX. The Sexual Life of Man",
+      "XXI. Development of the Libido and Sexual Organizations",
+      "XXII. Theories of Development and Regression—Etiology",
+      "XXIII. The Development of the Symptoms",
+      "XXIV. Ordinary Nervousness",
+      "XXV. Fear and Anxiety",
+      "XXVI. The Libido Theory and Narcism",
+      "XXVII. Transference",
+      "XXVIII. Analytical Therapy",
+    ][n],
+    minChars: 3000,
+  },
   "freud-interpretation-of-dreams": {
     title: "The Interpretation of Dreams",
     subtitle: "Die Traumdeutung",
@@ -25173,6 +25271,83 @@ const BOOKS = {
     // the shortest, the Literary Index, is about 12,000 characters of text
     minChars: 3000,
   },
+  "freud-psychopathology-everyday-life": {
+    title: "Psychopathology of Everyday Life",
+    subtitle: "Zur Psychopathologie des Alltagslebens",
+    author: "Sigmund Freud",
+    translator: "A. A. Brill",
+    edition: "Authorized English edition, with an introduction by A. A. Brill, The Macmillan Company, New York, 1914",
+    /* Printed in two parts in the Monatsschrift für Psychiatrie und Neurologie in 1901 and as a book in 1904; Brill translated the fourth German edition, of 1912 (his
+       Introduction: "This translation is made of the fourth German edition"). `year` is the earliest year. */
+    written: "1901",
+    year: 1901,
+    /* ---------- THE LICENCE ----------
+       Freud died in London in 1939. Brill's translation was published in New York in 1914, before 1931, so it is
+       public domain in the United States. Brill died in 1948, so the translation is out of copyright where the term
+       is the translator's life plus seventy-five years or less, NOT yet where it is life plus eighty — the rights box
+       says so, as the Interpretation of Dreams' does. THE SOURCE IS PROJECT GUTENBERG EBOOK 67332 (2022), a
+       proofread transcription of the Macmillan printing of 1914. Wikisource has the scan, proofread, but transcludes
+       only the Introduction and four chapters (looked for, Dec 2026). */
+    rights:
+      "Public domain in the United States, where A. A. Brill's translation was published in 1914. Sigmund Freud " +
+      "died in 1939 and Brill in 1948, so it is also out of copyright in countries where copyright lasts for the " +
+      "author's life plus seventy-five years or less. The text is Project Gutenberg's transcription of the 1914 " +
+      "edition.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/67332",
+    urls: ["https://www.gutenberg.org/cache/epub/67332/pg67332-images.html"],
+    layout: "pgchapters",
+    /* the file's rules, heads, notes, page marks, quotations and verse are reshaped into James's form first — see `pelPrep` */
+    prep: "pel",
+    chapterHead: /<h5 id="PEL_([IVX]+)">/,
+    /* THE FRONT MATTER — chapter 0. Every claim about the content was checked against this text (Signorelli, Botticelli
+       and Boltraffio, Orvieto and Herzegovina, the young man's aliquis, the principle opening chapter XII, Brill's
+       substitutions in his Introduction); the publishing history is the one every account gives. */
+    about: [
+      "<b>Psychopathology of Everyday Life</b> argues that the small failures of ordinary life are not accidents. " +
+        "Forgetting a name or an intention, a slip of the tongue or of the pen, a misreading, a mislaid object, a " +
+        "clumsy or apparently chance action: Sigmund Freud's claim, set down as a principle at the opening of the " +
+        "last chapter, is that such acts <i>prove to be well motivated when subjected to the psychoanalytic " +
+        "investigation</i>. Each is the work of a thought or wish the person has pushed out of mind, which finds its " +
+        "way out in the mistake.",
+      "The book opens with the case that started it: Freud's own failure, on a journey into Herzegovina, to recall " +
+        "the name of Signorelli, the painter of the frescoes of the Last Judgment at Orvieto, and the two wrong names, " +
+        "Botticelli and Boltraffio, that came to him instead (chapter I). Chapter II follows a young man's forgetting " +
+        "of the word <i>aliquis</i> in a line of Virgil. The chapters after it take in turn the forgetting of names " +
+        "and of the order of words, childhood memories that stand in for others (<i>concealing memories</i>), " +
+        "mistakes in speech, in reading and in writing, the forgetting of impressions and resolutions, erroneously " +
+        "carried-out actions, symptomatic and chance actions, errors, and faulty acts in combination. Chapter XII " +
+        "draws the conclusion — that such acts are determined — and turns to chance and superstitious belief.",
+      "Freud first printed the study in a journal of psychiatry and neurology in 1901 and as a book in 1904, and " +
+        "went on adding examples, his own and his colleagues', through edition after edition; Brill's introduction " +
+        "calls it the most popular of his works.",
+      "This is the first English translation, by A. A. Brill, published in New York in 1914 and made from the " +
+        "fourth German edition, of 1912. Brill says in his introduction that he followed the text strictly but " +
+        "sometimes had to change or replace one of Freud's examples with one an English-speaking reader could " +
+        "follow, so a few of the cases here are his. The translation now usually read is Alan Tyson's, of 1960, " +
+        "in the Standard Edition.",
+      "The text here gives the twelve chapters, with the headed sections inside some of them, and Freud's " +
+        "footnotes in the notes under each chapter. Not included: the title page, Brill's Introduction, the " +
+        "contents, the diagram of the Signorelli example in chapter I and the index.",
+    ],
+    chapterWord: "Chapter",
+    chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    titleOf: (n) => [null,
+      "I. Forgetting of Proper Names",
+      "II. Forgetting of Foreign Words",
+      "III. Forgetting of Names and Order of Words",
+      "IV. Childhood and Concealing Memories",
+      "V. Mistakes in Speech",
+      "VI. Mistakes in Reading and Writing",
+      "VII. Forgetting of Impressions and Resolutions",
+      "VIII. Erroneously Carried-Out Actions",
+      "IX. Symptomatic and Chance Actions",
+      "X. Errors",
+      "XI. Combined Faulty Acts",
+      "XII. Determinism—Chance—and Superstitious Beliefs",
+    ][n],
+    minChars: 3000,
+  },
   "ebbinghaus-memory": {
     title: "Memory",
     subtitle: "A Contribution to Experimental Psychology",
@@ -25244,6 +25419,90 @@ const BOOKS = {
       "IX. Retention as a Function of the Order of Succession of the Members of the Series",
     ][n],
     minChars: 3000,
+  },
+  "jung-psychology-of-the-unconscious": {
+    title: "Psychology of the Unconscious",
+    subtitle: "Wandlungen und Symbole der Libido",
+    author: "Carl Gustav Jung",
+    translator: "Beatrice M. Hinkle",
+    edition: "Authorized translation, with introduction, by Beatrice M. Hinkle, Moffat, Yard and Company, New York, 1916",
+    /* Published in two parts in the Jahrbuch für psychoanalytische und psychopathologische Forschungen in 1911 and
+       1912, and as a book in 1912. `year` is the earliest year `written` states. */
+    written: "1911–1912",
+    year: 1911,
+    /* ---------- THE LICENCE ----------
+       Jung died in 1961 and Hinkle in 1953 (Wikisource's licence box on the work: PD/US 1961 for the original, PD/US
+       1953 for the translation). The translation was published in New York in 1916, before 1931, so it is public
+       domain in the United States; Jung's own text is in copyright where the term is his life plus seventy until the
+       end of 2031, so the rights box claims the United States only. THE SOURCE IS PROJECT GUTENBERG EBOOK 65903
+       (2021), a transcription of the Moffat, Yard printing of 1916; its transcriber's corrections stand. Wikisource
+       transcludes only the front matter (looked for, Dec 2026). */
+    rights:
+      "Public domain in the United States, where Beatrice M. Hinkle's translation was published in 1916. Carl " +
+      "Gustav Jung died in 1961, so the book is not claimed to be out of copyright elsewhere. The text is Project " +
+      "Gutenberg's transcription of the 1916 edition.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/65903",
+    urls: ["https://www.gutenberg.org/cache/epub/65903/pg65903-images.html"],
+    layout: "pgchapters",
+    /* the file's heads, notes, page marks, verse and pictures are reshaped into James's form first — see `jungPrep` */
+    prep: "jung",
+    chapterHead: /<h5 id="JUNG_([IVXL]+)">/,
+    /* THE FRONT MATTER — chapter 0. Every claim about the content was checked against this text (Miss Frank
+       Miller and her article in the Archives de Psychologie of 1906, the Hymn of Creation, the Song of the Moth,
+       Chiwantopel and Hiawatha, the two kinds of thinking, "psychic energy" replaced by "libido" in Part II,
+       chapter II); the history is the one every account gives. */
+    about: [
+      "<b>Psychology of the Unconscious</b> takes as its material a few pages by a young American woman, Miss Frank " +
+        "Miller, printed in the <i>Archives de Psychologie</i> in 1906: a hymn that came to her in a dream, a " +
+        "poem of a moth and the sun, and a drama, <i>Chiwantopel</i>, that came to her as she was falling asleep. Carl Gustav Jung " +
+        "reads them as a psychiatrist reads a patient's fantasies, and follows their images — the sun, the hero, the " +
+        "mother, rebirth and sacrifice — out through the myths and religions of many peoples, from the Mithraic " +
+        "mysteries to Longfellow's <i>Hiawatha</i>.",
+      "Part I sets out the method. Its first chapter distinguishes <i>two kinds of thinking</i>: directed " +
+        "thinking, in words and adapted to reality, and dream or phantasy thinking, which Jung finds alike in the " +
+        "dream, the child and the thought of antiquity; the next three read Miss Miller's experiences, the Hymn of " +
+        "Creation and the Song of the Moth. Part II widens the idea of the libido: no longer the sexual drive alone, " +
+        "as Freud had defined it, but psychic energy in general, transformed into the symbols of the hero who " +
+        "struggles to be free of the mother, is reborn and sacrifices himself.",
+      "Jung was born in 1875 in Switzerland and worked as a psychiatrist at the Burghölzli clinic in Zurich. For " +
+        "some years he was Freud's closest ally and the first president of the International Psychoanalytical " +
+        "Association. The book appeared in two parts in 1911 and 1912 as <i>Wandlungen und Symbole der Libido</i>, " +
+        "and its widened libido was the break between them: within two years Jung had left the psychoanalytic " +
+        "movement to found his own analytical psychology. He rewrote the book in 1952 as <i>Symbols of " +
+        "Transformation</i>, and died in 1961.",
+      "This is the first English translation, by Beatrice M. Hinkle, an American psychiatrist, published in New " +
+        "York in 1916.",
+      "The text here gives Jung's Author's Note, the Introduction and the four chapters of Part I and the eight of " +
+        "Part II, with his notes (printed together at the end of the book) under each chapter; a note he set on one " +
+        "of his own notes is given inside it, in square brackets. The verse he quotes is given as verse. Not " +
+        "included: the frontispiece, the title page, Hinkle's note and her long introduction, the contents, the " +
+        "epigraph from Guglielmo Ferrero over Part I, the illustrations and the index.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 14 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "Author's Note", from: 1, to: 1 },
+      { n: 2, label: "Part I", from: 2, to: 6 },
+      { n: 3, label: "Part II", from: 7, to: 14 },
+    ],
+    titleOf: (n) => [null,
+      "Author's Note",
+      "Introduction",
+      "I. Concerning the Two Kinds of Thinking",
+      "II. The Miller Phantasies",
+      "III. The Hymn of Creation",
+      "IV. The Song of the Moth",
+      "I. Aspects of the Libido",
+      "II. The Conception and the Genetic Theory of Libido",
+      "III. The Transformation of the Libido: A Possible Source of Primitive Human Discoveries",
+      "IV. The Unconscious Origin of the Hero",
+      "V. Symbolism of the Mother and of Rebirth",
+      "VI. The Battle for Deliverance from the Mother",
+      "VII. The Dual Mother Rôle",
+      "VIII. The Sacrifice",
+    ][n],
+    minChars: 1000,
   },
   "jerome-letters": {
     title: "The Letters of St. Jerome",
@@ -31542,6 +31801,502 @@ const BOOKS = {
        "a song set as bare text in its block: close its <p>"],
     ],
     minChars: 200,
+  },
+  "okakura-book-of-tea": {
+    title: "The Book of Tea",
+    author: "Okakura Kakuzō",
+    edition: "The Book of Tea, by Okakura-Kakuzo, G. P. Putnam's Sons, London and New York, 1906 (copyright 1906 by Fox, Duffield & Company)",
+    written: "1906",
+    year: 1906,
+    glossUntil: 1906,
+    /* ---------- THE LICENCE ----------
+       Written in English and published in 1906 (the title page: G. P. Putnam's Sons, London and New York, 1906; the
+       verso: copyright 1906 by Fox Duffield & Company). Okakura died in 1913, so the text is in the public domain in
+       the United States (published before 1931) and wherever the term is the author's life plus 70 or 80 years.
+       Wikisource tags it PD-old. The transcription is of the scan `The Book of Tea.djvu` (Index Progress=T, the
+       chapter pages proofread to level 4), transcluded one wiki page per chapter.
+       ---------- WHAT IS TAKEN ----------
+       The seven chapters. Not taken: the title page, the dedication to John La Farge and the contents, whose argument
+       of each chapter Folio does not print. Okakura's ten footnotes (none in chapter VII) go to the notes fold. */
+    rights:
+      "Public domain. Okakura Kakuzō wrote The Book of Tea in English and published it in 1906; he died in 1913, so it " +
+      "is out of copyright in the United States and wherever the term is the author's life plus 70 or 80 years. The " +
+      "text is the Wikisource transcription of the 1906 printing issued by G. P. Putnam's Sons. The dedication and the " +
+      "table of contents are not reproduced.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/The_Book_of_Tea",
+    about: [
+      "<b>The Book of Tea</b> is a short book about the Japanese way of tea, written in English for Western readers " +
+        "and published in New York in 1906. It opens: <i>Tea began as a medicine and grew into a beverage.</i> Okakura " +
+        "calls the art that grew out of it <i>Teaism</i> — “a cult founded on the adoration of the beautiful among " +
+        "the sordid facts of everyday existence” — and uses it to explain to the West how Japan sees beauty, " +
+        "simplicity and the imperfect.",
+      "Its seven chapters move from the cup outward. The first sets East against West: the West, he says, thought " +
+        "Japan barbarous while it practised the gentle arts of peace and called it civilised once it began to win " +
+        "battles. The second follows tea through three schools in China — boiled under the Tang, whipped under the " +
+        "Song, steeped under the Ming — and Lu Yu, author of the <i>Classic of Tea</i>, its first apostle. The third " +
+        "finds the roots of Teaism in Taoism and Zen. The fourth describes the tea-room, a mere cottage, and the " +
+        "fifth the meeting of the artist's mind and the viewer's. The sixth is on flowers and their arrangement, and " +
+        "the last on the tea-masters, ending with the death of Sen no Rikyū, the greatest of them, ordered to take " +
+        "his own life by the ruler Toyotomi Hideyoshi in 1591.",
+      "<b>Okakura Kakuzō</b> (1863–1913), also known as Okakura Tenshin, was a Japanese scholar of art who worked to " +
+        "preserve Japan's traditional painting and temple treasures at a time when the country was rushing to adopt " +
+        "Western ways. He helped to found the Tokyo School of Fine Arts and became its head, and in his last years " +
+        "he advised the Museum of Fine Arts in Boston on its Chinese and Japanese collections. He wrote three books " +
+        "in English; this is the last and the most read. He dedicated it to the American painter John La Farge.",
+      "This text is the 1906 printing issued by G. P. Putnam's Sons in London and New York. Okakura's spellings of " +
+        "Chinese and Japanese names (Luwuh for Lu Yu, Rikiu for Rikyū, Laotse for Laozi) are kept as he printed them.",
+    ],
+    chapterWord: "Chapter",
+    chapters: [1, 2, 3, 4, 5, 6, 7],
+    // the contents page's own titles, in its words
+    titleOf: (n) => ["The Cup of Humanity", "The Schools of Tea", "Taoism and Zennism", "The Tea-Room",
+      "Art Appreciation", "Flowers", "Tea-Masters"][n - 1],
+    page: (n) => "The Book of Tea/Chapter " + toRoman(n),
+    /* the half-title over chapter I, then each chapter's numeral and title, centred and set in capitals; no chapter
+       of this book opens on a line in capitals */
+    dropHeads: [/^THE BOOK OF TEA$/, /^[IVX]+\.?$/, /^[-A-Z\s,.'?!;:—–]+$/],
+    minChars: 1000,
+  },
+  "sei-shonagon-pillow-book": {
+    title: "The Pillow-Book of Sei Shōnagon",
+    author: "Sei Shōnagon",
+    translator: "Arthur Waley",
+    edition: "The Pillow-Book of Sei Shonagon, translated by Arthur Waley, George Allen & Unwin, London, 1928",
+    /* Waley: the book "seems, with the possible exception of two or three entries, to have been written before the
+       twelfth month of 1000"; its passage on how it got about is dated 1002, and tells of 995 or 996 */
+    written: "c. 995–1002 CE",
+    year: 995,
+    glossUntil: 1928,
+
+    /* ---------- THE LICENCE ----------
+       THE GROUND IS THE PUBLICATION DATE: Waley's book was first published in London in 1928 (the verso: "FIRST
+       PUBLISHED IN 1928"), and in Boston by Houghton Mifflin in 1929 — both before 1931, so it is in the public domain
+       in the United States. ARTHUR WALEY DIED IN 1966, so it stays in copyright where the term is the author's life
+       plus seventy years until the end of 2036, and the rights box says so. Sei Shōnagon wrote about 1000.
+       WHAT WAS LOOKED AT AND WHY THESE: neither Wikisource nor Project Gutenberg holds this translation (Dec 2026).
+       The Internet Archive has two open scans of the one setting of type: the London printing of 1928 (UTSA's copy)
+       and the Boston issue of 1929 (the Boston Public Library's); their pages match line for line, the Boston leaf
+       always two ahead. The Boston scan reads better and is the primary; the London one votes.
+       ---------- WHAT IS TAKEN ----------
+       Waley's Preliminary Notes, his introduction "Japan in the Tenth Century" and the whole of the book that follows:
+       his own account of Shōnagon's years at court, with the passages of the Pillow-Book he translated set into it,
+       and his closing pages on what became of her and on her as a writer. NOT taken: the dedication, the two tables
+       comparing his pages with the sections of the original, the publisher's advertisements, and Waley's footnotes,
+       which the engine drops with the foot of the page. The book has no chapters after the introduction; its parts
+       here are Folio's (`cuts`), at the turns Waley's own narrative marks. */
+    rights:
+      "Public domain in the United States, with one limit. Sei Shōnagon wrote the Pillow-Book about the year 1000. " +
+      "Arthur Waley's translation of about a quarter of it, with his introduction and commentary, was published by " +
+      "George Allen & Unwin in London in 1928 and by Houghton Mifflin in Boston in 1929, and is in the public domain " +
+      "in the United States as a work published before 1931. Waley died in 1966, so the translation remains in " +
+      "copyright until the end of 2036 in countries that protect a work for 70 years after its author's death. " +
+      "The dedication, the tables comparing the translation with the original, and Waley's footnotes are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/pillowbookofseis00seis_0",
+    about: [
+      "<b>The Pillow-Book</b> (<i>Makura no Sōshi</i>) is a book of notes kept by Sei Shōnagon, a lady-in-waiting to " +
+        "the Empress Sadako at the Japanese court in Heian, today's Kyoto, in the last years of the tenth century. It " +
+        "is one of the two great prose works of that court, with Murasaki Shikibu's <i>Tale of Genji</i>. In it she " +
+        "set down what she saw and thought: scenes from the palace, conversations, quarrels and witty exchanges with " +
+        "the courtiers, and her famous lists — of hateful things, of things that make the heart beat faster, of " +
+        "things that give an uncomfortable feeling.",
+      "Sei Shōnagon's real name is not known; she was the daughter of the poet Kiyohara no Motosuke, and entered the " +
+        "Empress's service in about 993. Sadako's family, the Fujiwara of her father Michitaka, fell from power after " +
+        "his death in 995, when her brothers Korechika and Takaie were disgraced and sent from the capital; Shōnagon " +
+        "stayed with her mistress until the Empress died in childbirth at the end of the year 1000. Of her later life " +
+        "almost nothing is known.",
+      "<b>This book</b> is Arthur Waley's, published in 1928. He translated about a quarter of the Pillow-Book, " +
+        "leaving out, as he says in his notes, what was dull, unintelligible, repetitive or too full of allusion to " +
+        "explain. He did not keep the original's order: he set the passages he chose into his own account of " +
+        "Shōnagon's years at court, in the order of events where a passage can be dated, so that the book reads as a " +
+        "story of the Empress's household. It opens with his essay on Japan in the tenth century and closes with " +
+        "pages on Shōnagon's character and art. Waley (1889–1966) was an English scholar of Chinese and Japanese " +
+        "who never visited East Asia; he had already published the first volumes of his <i>Tale of Genji</i>.",
+      "<b>How it is divided.</b> After the introduction the book has no chapters. The parts here are Folio's, cut at " +
+        "the turns Waley's own narrative marks, and each tab names its years where he gives them.",
+      "<b>How this text was made.</b> No transcription of this translation exists. It was read from the machine " +
+        "reading (OCR) of two scans of the same printing, London 1928 and Boston 1929, compared word by word, with the " +
+        "scanners' commonest misreadings corrected by rule. A misreading that is itself a real word can survive. " +
+        "Waley's footnotes and his tables comparing his pages with the original are not included.",
+    ],
+    layout: "ocrvote",
+    chapterWord: "Part",
+    chapters: [1, 2, 3, 4, 5, 6, 7, 8],
+    titleOf: (n) => ["Preliminary Notes", "Japan in the Tenth Century", "993–995: At Court",
+      "995–997: The Fall of Korechika", "998–999: Back at the Palace", "Sketches, Lists and Stories",
+      "998–1000: The Empress's Last Years", "After the Empress"][n - 1],
+    minChars: 900,
+    reFixes: [
+      /* THE PRINTED HEADS. The half-title over the introduction ("THE PILLOW-BOOK OF SEI SHONAGON / JAPAN IN THE TENTH
+         CENTURY", p. 7), which the tab carries; its drop capital W, read as "Wu". */
+      [/\n?<p class="bk-head">The Pillow-book of Sei Shonagon<\/p>$/g, "", "the half-title over the introduction (p. 7)"],
+      [/^<p>JAPAN IN THE TENTH CENTURY Wuen the first/g, "<p>When the first", "the introduction's head, which the tab carries, and its drop capital W read as Wu"],
+      /* the heads Waley sets over a few passages, in small capitals, which the scans read in mixed case or ran into the text */
+      [/<p>Annoyinc THINGS When one sends a poem or a kayeshi \(‘return-<\/p>\n<blockquote><p>1 In 996\.<br>85<\/p><\/blockquote>\n<p>poem’\)/g,
+        '<p class="bk-head">Annoying Things</p>\n<p>When one sends a poem or a kayeshi (‘return-poem’)',
+        "p. 85: the head ANNOYING THINGS, read into the text; a footnote (“In 996.”) and the page number, read as a block between the halves of “return-poem”"],
+      [/<p class="bk-head">Very Tiresome Ji 'Hings<\/p>/g, '<p class="bk-head">Very Tiresome Things</p>', "the head VERY TIRESOME THINGS"],
+      [/<p>NarINoBU Captain Narinobu! is/g, '<p class="bk-head">Narinobu</p>\n<p>Captain Narinobu is', "the head NARINOBU, read into the text; a footnote mark read as !"],
+      [/<p class="bk-head">Pilgrimage to the Hasedera!<\/p>/g, '<p class="bk-head">Pilgrimage to the Hasedera</p>', "a footnote mark read as !"],
+      [/(?=<p>Among ‘deceptive things’ Shonagon mentions)/g, '<p class="bk-head">The Storm</p>\n', "the head THE STORM (p. 101), lost with the running head above it"],
+      [/<p>Pretty THINGS The face/g, '<p class="bk-head">Pretty Things</p>\n<p>The face', "the head PRETTY THINGS, read into the text"],
+      [/<p>THINGS THAT GIVE ME AN UNCOMFORTABLE<\/p>\n<p class="bk-head">Feeling<\/p>/g, '<p class="bk-head">Things That Give Me an Uncomfortable Feeling</p>',
+        "the head THINGS THAT GIVE ME AN UNCOMFORTABLE FEELING, over two rows"],
+      [/ ILLNEss It is the eighth month\./g, '</p>\n<p class="bk-head">Illness</p>\n<p>It is the eighth month.', "the head ILLNESS, read into the text"],
+      /* the footnotes on three pages, read as a block with the page number (pp. 64, 76, 89) */
+      [/(?<=if he has written a note)! he brings it in himself, saying that if<\/p>\n<blockquote><p>t For the Empress\.<br>64<\/p><\/blockquote>\n<p>anything/g,
+        " he brings it in himself, saying that if anything", "p. 64: a footnote and the page number, read as a block mid-sentence"],
+      [/\n<blockquote><p>\+ Out to the front of the house\.<br>76<\/p><\/blockquote>/g, "", "p. 76: a footnote and the page number, read as a block"],
+      [/while one watches him reading one<\/p>\n<blockquote><p>t Lespedeza bicolor\. 2 Eularia japonica\.<br>89<\/p><\/blockquote>\n<p>can hardly/g,
+        "while one watches him reading one can hardly", "p. 89: the footnotes and the page number, read as a block mid-sentence"],
+      /* FOOTNOTE MARKS read as letters or stops after a word (Waley's raised figures and daggers) */
+      [/(?<=\b(?:woman|taboo-ticket|go out|written a note|father, the late Emperor Enyii, once|raised the curtains|soft-boots|His lordship Yoshichika|capital at Heian|to the Analects|my lord Akinobu’s|In the days|One day|cloister-fashion|the Lord Abbot))[!?](?= )/g, "",
+        "a footnote mark read as ! or ? (15 places)"],
+      [/\bchige,t a person/g, "chige, a person", "a footnote mark read as t"],
+
+      [/\ban aster\? mantle/g, "an aster mantle", "a footnote mark read as ?"],
+      [/\bPillow-Book\.t Omissions/g, "Pillow-Book. Omissions", "Preliminary Notes: a footnote mark read as t"],
+      [/<p> ?MasaHIRO Everyone laughs/g, '<p class="bk-head">Masahiro</p>\n<p>Everyone laughs', "the head MASAHIRO, read into the text"],
+      [/(?<=Emperor Ichij)é\.1 /g, "ō. ", "ō read as é; a footnote mark read as 1"],
+      [/(?<=hang up Kuji)2 /g, " ", "a footnote mark read as 2"],
+      [/(?<=Tests)\.r /g, ". ", "a footnote mark read as r"],
+      /* WALEY PRINTS THE MACRONS (Shōnagon, Keichō: the page image of p. 25, and the running head SHŌNAGON). The scans
+         drop them or read the ō as 6, é, d or O and the ū as ii. Restored in the names where the scans show the mark,
+         and in Shōnagon throughout, which the running head prints on every page. */
+      [/\bSh(?:o|O|d|6|é)nagon\b/g, "Shōnagon", "Shōnagon: the macron, dropped or read as O, d, 6 or é"],
+      [/\bKeicho Period\b/g, "Keichō Period", "the macron (p. 25)"],
+      [/\bSaish6\b/g, "Saishō", "ō read as 6"],
+      [/\bMydbu\b/g, "Myōbu", "ō read as d"],
+      [/\bT(?:O|é|o)t(?:O|é|6|o)é?mi\b/g, "Tōtōmi", "the macrons, dropped or read as O, é or 6"],
+      [/\bEnyii\b/g, "Enyū", "ū read as ii"],
+      [/\bPo Chii-i\b/g, "Po Chü-i", "ü read as ii"],
+      [/\bManyoshi\b/g, "Manyōshū", "the macrons, dropped; ū read as i"],
+      [/\bHonen Shonin\b/g, "Hōnen Shōnin", "the macrons (p. 17)"],
+      [/\bH(?:é|o)nen\b/g, "Hōnen", "ō read as é, or dropped"],
+      [/\bMurasaki’s Toys \(/g, "Murasaki’s Tayū (", "Tayū (p. 17): one scan reads Taya, the other Tayu, and the vote took neither"],
+      [/\bthe Si[rx]es?\b|\bthe Siras\b/g, "the Sūtras", "Sūtras (p. 104), read as Siras and Sires"],
+      [/\bAbhidharma Kosa,"/g, "Abhidharma Kośa,", "ś dropped (p. 104); a footnote mark read as a quotation mark"],
+      [/<p>Stray Neros One writes/g, '<p class="bk-head">Stray Notes</p>\n<p>One writes', "the head STRAY NOTES (p. 116), read into the text"],
+      [/(?<=her father to )Ivo\b/g, "Iyo", "Iyo, read as Ivo"],
+      [/\bTou bite ni\b/g, "Tou hito ni", "hito, which both scans read, made bite by the repair"],
+      [/\bto wa e hose\b/g, "to wa e koso", "koso, which both scans read, made hose by the repair"],
+      [/\bthe native kavo\b/g, "the native kana", "kana, which one scan reads"],
+      [/\blike a gozo in\b/g, "like a gōna in", "gōna (p. 122), read as goza and gdva"],
+      [/\bcalled T'ao Tsuan\b/g, "called Tsa Tsuan", "Tsa Tsuan, as the book prints it elsewhere"],
+      [/\bthe Grand Secretariat' had\b/g, "the Grand Secretariat had", "a footnote mark read as a quotation mark"],
+      [/\bPrincess\. Sen-shi\b/g, "Princess Sen-shi", "a speck read as a stop; the other scan has none"],
+      [/\bideo-gram\. Fora butcher\b/g, "ideogram. For a butcher", "the line-end hyphen kept; the space lost"],
+      [/\bthe Scriptures\.: Things\b/g, "the Scriptures. Things", "a speck read as a colon"],
+      [/\bPillow- Book\b/g, "Pillow-Book", "the space after a line-end hyphen"],
+      [/\bPi\/low-Book\b/g, "Pillow-Book", "italic ll, read as /l"],
+      [/\blook, 1\.e\. air\b/g, "look, i.e. air", "i read as 1"],
+      [/\bAston’s Fapanese Literature/g, "Aston’s Japanese Literature", "italic J, read as F"],
+      [/Geschichte der ‘[tf]ap\. Litteratur \(1906\), and Revon’s Anthologie de ?la Littérature faponaise/g,
+        "Geschichte der Jap. Litteratur (1906), and Revon’s Anthologie de la Littérature japonaise", "italic J read as ‘t and f; “de la” run together"],
+      [/\bEshin Sozu's OZ Yoshi or\b/g, "Eshin Sōzu's Ōjō Yōshū or", "the italic title (p. 17), misread"],
+      [/\bnice Aagi or susuki,2 and/g, "nice hagi or susuki, and", "italic h read as A; a footnote mark read as 2"],
+      [/(?<=\b(?:Tsuneko|talents|Tsunefusa|Narimasa|Goya|boys)),[?!] /g, ", ", "a footnote mark read as ? or ! after a comma (6 places)"],
+      [/\bthe Ryd xo gige or\b/g, "the Ryō no Gige or", "the italic title, read as Ryd xo gige"],
+      [/\bas all the (?:ashi:|hashi\}) are\b/g, "as all the hashi are", "h lost, and a footnote mark read as : or }"],
+      [/\balmosta blank\b/g, "almost a blank", "the space lost"],
+      [/\bby us asa mere\b/g, "by us as a mere", "the space lost"],
+      [/\bto bea mere\b/g, "to be a mere", "the space lost"],
+      [/\bhave madea writer\b/g, "have made a writer", "the space lost"],
+      [/\bpilgrimage toa temple\b/g, "pilgrimage to a temple", "the space lost"],
+      [/\blike other prople\?/g, "like other people?", "e read as r"],
+      [/\bcalled for swo messengers\b/g, "called for two messengers", "t read as s"],
+      [/\bPilJow-Book\b/g, "Pillow-Book", "italic l read as J"],
+      [/\bindebted\. ‘The proofs\b/g, "indebted. The proofs", "a capital T read with a quotation mark before it"],
+      [/\bZoku Senzaisha\b/g, "Zoku Senzaishū", "ū read as a"],
+      /* THE POEM OF p. 148, printed in two columns, the romanised Japanese beside Waley's English, and read across the
+         columns line by line: set as two stanzas, the Japanese first. Ii-hatene's capital I is read as l. */
+      [/<p>Tou hito ni If to those who visit me ‘Ari’ to wa e koso ‘She is at home’ li-hatene I cannot bring myself to say Ware ya wa ware to Do not wonder, for often in consternation Odorokare-tsutsu\. I ask myself whether I am I\.<\/p>/g,
+        "<blockquote>\n<p>Tou hito ni<br>\n‘Ari’ to wa e koso<br>\nIi-hatene<br>\nWare ya wa ware to<br>\nOdorokare-tsutsu.</p>\n" +
+        "<p>If to those who visit me<br>\n‘She is at home’<br>\nI cannot bring myself to say<br>\nDo not wonder, for often in consternation<br>\nI ask myself whether I am I.</p>\n</blockquote>",
+        "the poem of p. 148: its two columns, read across, set apart"],
+      [/\bthe Mikasa\? Hills\b/g, "the Mikasa Hills", "a footnote mark read as ?"],
+      [/\bfriend Saisho\.r How\b/g, "friend Saishō. How", "the macron dropped; a footnote mark read as r"],
+      [/\bBut Saisho was\b|\bthat Saisho seemed\b/g, (m) => m.replace("Saisho", "Saishō"), "the macron dropped"],
+      [/\bManydsha\b/g, "Manyōshū", "ō read as d, ū as a"],
+      [/\bKokinsh[ia]\b/g, "Kokinshū", "ū read as i or a"],
+      [/\bGosenshi\b/g, "Gosenshū", "ū read as i"],
+      [/\bMakura no Sishi Hyoshaku\b/g, "Makura no Sōshi Hyōshaku", "ō read as i, and dropped"],
+    ],
+    ocr: {
+      opt: { noteRatio: 0.88, verseInd: 1.7, ocrLines: true, headExempt: /^PRELIMINARY NOTES/,
+        figNote: /^(?:\d{1,2}|[tl!?*\u2122\u2018'])\s*[A-Z(\u2018]/ },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      // an identity tokenFix with `keepMin: 1`: a word both scans print alike is never "repaired" (Ise had become Iao)
+      keepMin: 1,
+      tokenFix: (t) => t,
+      witnesses: [
+        { url: "https://archive.org/download/pillowbookofseis00seis_0/pillowbookofseis00seis_0_djvu.xml", from: 11, to: 166, opt: { skip: [57] } },
+        { url: "https://archive.org/download/pillowbookofseis0000arth_v1i4/pillowbookofseis0000arth_v1i4_djvu.xml", from: 9, to: 164, opt: { skip: [55] } },
+      ],
+      starts: [[11, 1]],
+      post: (got, BOOK) => cutPost(got, BOOK),
+      cuts: [[2, "JAPAN IN THE TENTH CENTURY Wuen the first volume"], [3, "ShOnagon protests, as do most diarists"],
+        [4, "We are now in the fourth month of 995"], [5, "The following extract dates from 998"],
+        [6, "When it is raining I fall into complete gloom"], [7, "In the eighth month of 998"],
+        [8, "What became of Sei Shonagon after her"]],
+    },
+  },
+  "ito-commentaries-constitution": {
+    title: "Commentaries on the Constitution of the Empire of Japan",
+    author: "Itō Hirobumi",
+    translator: "Itō Miyoji",
+    edition: "Commentaries on the Constitution of the Empire of Japan, by Count Hirobumi Ito, translated by Miyoji Ito, Igirisu-Horitsu Gakko, Tokyo, 1889",
+    /* the Preface is dated "The 4th month of the 22nd year of Meiji (1889)"; the Constitution was promulgated on the
+       11th day of the 2nd month of that year */
+    written: "1889",
+    year: 1889,
+    glossUntil: 1889,
+
+    /* ---------- THE LICENCE ----------
+       Published in Tokyo in 1889 (the title page: Igirisu-Horitsu Gakko, "22nd Year of Meiji (1889)"). Itō Hirobumi
+       died in 1909 and his translator Itō Miyoji in 1934, so the book is in the public domain in the United States
+       (published before 1931) and wherever the term is the author's life plus 70 or 80 years. The text of the
+       Constitution, the Preamble, the Oath and the Speech are acts of state besides.
+       WHAT WAS LOOKED AT AND WHY THIS ONE: neither Wikisource nor Project Gutenberg holds the Commentaries (Dec 2026;
+       Gutenberg's #613 is the bare Constitution). The Internet Archive's two scans are of the second edition (Chuo
+       Daigaku, Tokyo, 1906) and a 1978 reprint of it. The 1889 printing asked for is scanned by Nagoya University's
+       Japanese Law Information Infrastructure (JALII), one PDF per part of the book, each with a text layer; that is
+       the one witness (`ocrvote` with a single witness: nothing to vote, the engine's repairs and these rows only),
+       one PDF per `volumes` entry.
+       ---------- WHAT IS TAKEN ----------
+       Itō's Preface; the Preamble (the translator's note says it is not in the Japanese Commentaries and was added for
+       readers); the opening commentary; the seven chapters of the Constitution, each article followed by its
+       commentary; and the Appendix's note, the Imperial Oath at the Sanctuary and the Imperial Speech on the
+       promulgation. NOT taken: the publisher's Notice, the contents, the footnotes (dropped by the engine with the
+       foot of the page), and the rest of the Appendix — the bare texts of the Imperial House Law, the Ordinance
+       concerning the House of Peers, the Law of the Houses, the Law of Election and the Law of Finance, which carry
+       no commentary. */
+    rights:
+      "Public domain. Itō Hirobumi's Commentaries were translated into English by Itō Miyoji and published in Tokyo " +
+      "in 1889. Itō Hirobumi died in 1909 and Itō Miyoji in 1934, so the book is out of copyright in the United States " +
+      "and wherever the term is the author's life plus 70 or 80 years. The text is read from the scan of the 1889 " +
+      "printing made by Nagoya University's Japanese Law Information Infrastructure. The publisher's notice, the " +
+      "footnotes and the texts of the other laws printed in the Appendix are not reproduced.",
+    sourceName: "Nagoya University (JALII)",
+    sourceUrl: "https://jalii.law.nagoya-u.ac.jp/const/",
+    about: [
+      "<b>The Constitution of the Empire of Japan</b> — the Meiji Constitution — was granted by the Emperor Meiji on " +
+        "11 February 1889 and remained in force until 1947. It gave Japan an elected House of Representatives, but it " +
+        "was given by the Emperor rather than won from him, and it kept the sovereign power in his hands. The same year its chief author published these Commentaries, which " +
+        "go through the document article by article and say what each was meant to do and why.",
+      "The book opens with the Emperor's Preamble and a short account of the relation between sovereign and subject " +
+        "in Japan, then takes the seven chapters in turn: the Emperor, the rights and duties of subjects, the Imperial " +
+        "Diet, the Ministers of State and the Privy Council, the judicature, finance, and the rules for amendment. " +
+        "Each of the 76 articles is printed and followed by its commentary, which reaches back to the ancient " +
+        "records and the codes of the eighth century and across to the constitutions of Prussia, Belgium, England " +
+        "and France. It ends with the Emperor's oath at the palace sanctuary and his speech on the promulgation.",
+      "<b>Itō Hirobumi</b> (1841–1909) was one of the young samurai who built the Meiji state. He became Japan's " +
+        "first Prime Minister in 1885 and led the small group that drafted the Constitution in secret, after a " +
+        "journey to study the constitutions of Europe. He was Prime Minister four times, later Resident-General of " +
+        "Korea, and was assassinated at Harbin in 1909. The Commentaries appeared in Japanese in 1889 as " +
+        "<i>Kenpō Gikai</i>; the English translation is by <b>Itō Miyoji</b> (1857–1934), his secretary and one of " +
+        "the drafters.",
+      "This text is the first English edition, printed in Tokyo in 1889 for the Igirisu-Hōritsu Gakkō, read from a " +
+        "single scan. The translator's footnotes and the other laws printed in the Appendix are left out. The book " +
+        "printed long vowel marks on its Japanese words (<i>Daijō-kwan</i>, <i>Ōkura-Shō</i>); the scan's text layer " +
+        "lost almost all of them, and they are not restored here. Its American spellings are kept as printed.",
+    ],
+    layout: "ocrvote",
+    chapterWord: "Chapter",
+    chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+    titleOf: (n) => ["Preface", "Preamble", "The Constitution of the Empire of Japan", "Chapter I: The Emperor",
+      "Chapter II: Rights and Duties of Subjects", "Chapter III: The Imperial Diet",
+      "Chapter IV: The Ministers of State and the Privy Council", "Chapter V: The Judicature", "Chapter VI: Finance",
+      "Chapter VII: Supplementary Rules", "Appendix: The Imperial Oath and the Imperial Speech"][n - 1],
+    minChars: 900,
+    reFixes: [
+      /* ---- front matter ---- */
+      [/<p>HHHE Imperial House Law/g, "<p>The Imperial House Law", "the Preface's drop capital read as HHH"],
+      [/intended to be guide to posterity for all time io come/g, "intended to be a guide to posterity for all time to come", "a line-end \"a\" lost, and io for to (the scan)"],
+      [/ in the studyof these Laws/g, " in the study of these Laws", "fused"],
+      [/ and after YI revision of them/g, " and after revision of them", "the page number VI read into the line"],
+      [/ a task that is beyond any aspiration of mine\.<\/p>/g, " a task that is beyond any aspiration of mine.</p>\n<p>The 4th month of the 22nd year of Meiji (1889).</p>\n<p>Count Hirobumi Ito.</p>", "the Preface's date and signature, dropped with the foot of the page (the scan: \"The Jfth month\")"],
+      [/glories of Oar Ancestors/g, "glories of Our Ancestors", "Oar for Our"],
+      [/<p>XII The rights of sovereignty/g, "<p>The rights of sovereignty", "the page number XII read into the line"],
+      [/ the 23rd year ofMeiji, and/g, " the 23rd year of Meiji, and", "fused"],
+      [/<blockquote><p>XIII<br>Our Ministers of State, on Our behalf, shall be<\/p><\/blockquote>\n<p>held responsible for the carrying out of the present Constitution, and Our present and future subjects shall forever assume the duty of allegiance to the<\/p>\n<blockquote><p>present Constitution\.<br>/g, "<p>Our Ministers of State, on Our behalf, shall be held responsible for the carrying out of the present Constitution, and Our present and future subjects shall forever assume the duty of allegiance to the present Constitution.</p>\n<blockquote><p>", "the Preamble's last paragraph, split by the page number XIII and the short lines of the signatures"],
+      [/The llth day of the 2nd month/g, "The 11th day of the 2nd month", "ll for 11"],
+      [/<br>HomeAffairs\.<br>/g, "<br>Home Affairs.<br>", "fused"],
+      [/<p>CONSTITUTION OF THE EMPIRE OF JAPAN\.<\/p>\n<p class="bk-head">The Constitution of the Empire of Japan<\/p>\n/g, "", "the running title, which repeats the chapter's own"],
+      [/<p class="bk-head">Privy Council<\/p>\n/g, "", "the second line of Chapter IV's title, which the chapter's own title carries"],
+      [/<p class="bk-head">At Tite Sanctuary of the Imperial Palace<\/p>\n<p>åºSf#3 /g, "<p class=\"bk-head\">Imperial Oath at the Sanctuary of the Imperial Palace</p>\n<p>", "the Oath's title, its first line lost and its second misread, and the Japanese title read as junk"],
+      /* ---- the article heads: the engine title-cases them; the print has capital Roman numerals ---- */
+      [/<p class="bk-head">Article ([IVXLivxl]+)<\/p>/g, (m, r) => "<p class=\"bk-head\">Article " + ({ Xll: "XLI", Xlvl: "XLVI", Xlvil: "XLVII", Lxil: "LXII", Lxxl: "LXXI" }[r] || r.toUpperCase()) + "</p>", "the numerals in capitals, and five misread (Xll, Xlvl, Xlvil, Lxil, Lxxl)"],
+      /* ---- the page numbers of the left-hand pages, read into the line ---- */
+      [/([a-z])-(\d{1,3}) ([a-z])/g, (m, a, n, b) => a + b, "a word broken across a page, the page number between"],
+      [/([a-z,;]) (\d{2,3}) (?=[a-z])/g, (m, a, n) => (+n % 2 === 0 && +n >= 10 && +n <= 154 ? a + " " : m), "a left-hand page's number between two words"],
+      /* ---- quotation marks and dashes ---- */
+      [/\/'(?= )/g, "\"", "a closing quotation mark read as /'"],
+      [/[/']7(?= )/g, "\"", "a closing quotation mark read as '7 or /7"],
+      [/as follow:- 116 First/g, "as follow:\u2014First", "the dash after a colon, a page number after it"],
+      [/:- ?(?=["\w])/g, ":—", "the dash after a colon"],
+      [/\)-(?=these)/g, ")—", "a dash"],
+      /* ---- the pencil underlining of the scanned copy ---- */
+      [/privilege of the Diet\. A_ session comprises the time intervening between the convoking and the closing of__theJDJ£L\./g, "privilege of the Diet. A session comprises the time intervening between the convoking and the closing of the Diet.", "a reader's pencil underlining in the scanned copy"],
+      /* ---- Japanese words, read off the page images ---- */
+      [/the character \(law\) was read neri and pronounced the same as the 'character i\[\(a term/g, "the character 法 (law) was read nori and pronounced the same as the character 宣 (a term", "the two characters, lost; nori read as neri"],
+      [/Harimafu-doki/g, "Harima-fu-doki", "the page: Harima-fū-doki"],
+      [/\(0-neri\)/g, "(O-nori)", "the page: Ō-nori"],
+      [/Mononobe, YuMyebe and Kumebe/g, "Mononobe, Yukiyebe and Kumebe", "the page"],
+      [/\(wiin-yTi-chi\)/g, "(min-yu-chi)", "the page: min-yū-chi"],
+      [/compelled neleus volens/g, "compelled nolens volens", "the page"],
+      [/Kebiishino-suke/g, "Kebiishi-no-suke", "the page"],
+      [/The word homin \(the people\)/g, "The word komin (the people)", "the page: kōmin"],
+      [/O-mitalcara/g, "O-mitakara", "the page: Ō-mitakara"],
+      [/\(Dai-nagori\)f took part in advising/g, "(Dai-nagon) took part in advising", "the page; f is a footnote's dagger"],
+      [/Minister of the Nahalsiihasa-Sho inspected/g, "Minister of the Nakatsukasa-Sho inspected", "the page"],
+      [/viz:—the Nahatsuhasa-Sho,1 the Shikibti-Sho,2 the Jibu-Sho\? the Mimbu-Sho\? the Hyobu-Shd,5 the Gyobii'\/Sho the Okura-Sho,1 and the Kunai-8ho\.s Thus/g, "viz:—the Nakatsukasa-Sho, the Shikibu-Sho, the Jibu-Sho, the Mimbu-Sho, the Hyobu-Sho, the Gyobu-Sho, the Okura-Sho and the Kunai-Sho. Thus", "the eight Departments, misread with their footnote numbers (the page)"],
+      [/offices of Ee-gent and ofKwanbaku that of Dense,% and that of Giso/g, "offices of Regent and of Kwanbaku, that of Denso, and that of Giso", "the page; % is a footnote's double dagger"],
+      [/Code of Taibo \(Taibo jRyo\)/g, "Code of Taiho (Taiho Ryo)", "the page: Taihō Ryō"],
+      [/Code of Taibo/g, "Code of Taiho", "the page: Taihō"],
+      [/\(likeKbseM-hoorthe Census Law\), of ritsu \(likeShin-ritsu-koryo or the New Criminal Code\), of m \(like/g, "(like Koseki-ho or the Census Law), of ritsu (like Shin-ritsu-koryo or the New Criminal Code), of rei (like", "the page"],
+      [/ ofjorei \(Shimbun-jorei/g, " of jorei (Shimbun-jorei", "fused"],
+      [/ of kisohi \(like Fukenkai-Msoku or City and Prefect-ural Assembly/g, " of kisoku (like Fukenkai-kisoku or City and Prefectural Assembly", "the page"],
+      [/expressions Gosata-sho, fukohu and futatsu/g, "expressions Gosata-sho, fukoku and futatsu", "the page"],
+      [/Konomune fukohum/g, "Konomune fukoku", "the page's word, misread"],
+      [/Yamato-take-noMikoto/g, "Yamato-take-no-Mikoto", "fused"],
+      [/first JEmperor/g, "first Emperor", "a speck"],
+      [/All this ism strict/g, "All this is in strict", "fused and misread"],
+      [/the people migh! make/g, "the people might make", "t read as !"],
+      [/\bwT(?=[a-z])/g, "w", "w read as wT"],
+      [/interference of pewTer,/g, "interference of power,", "misread"],
+      [/ Avith /g, " with ", "w read as Av"],
+      [/House of Kepresentatives/g, "House of Representatives", "R read as K"],
+      [/the law\\ For,/g, "the law. For,", "a full stop read as \\"],
+      [/ eta (?=[a-z])/g, " of a ", "of a read as eta"],
+      [/\basa\b/g, "as a", "fused in the scan's text layer"],
+      [/\bandby\b/g, "and by", "fused in the scan's text layer"],
+      [/\bandof\b/g, "and of", "fused in the scan's text layer"],
+      [/\bandupon\b/g, "and upon", "fused in the scan's text layer"],
+      [/\bappointjudges\b/g, "appoint judges", "fused in the scan's text layer"],
+      [/\basto\b/g, "as to", "fused in the scan's text layer"],
+      [/\bbecomelaw\b/g, "become law", "fused in the scan's text layer"],
+      [/\bconscriptionlaw\b/g, "conscription law", "fused in the scan's text layer"],
+      [/\bconsentto\b/g, "consent to", "fused in the scan's text layer"],
+      [/\bformulain\b/g, "formula in", "fused in the scan's text layer"],
+      [/\bgeneralidea\b/g, "general idea", "fused in the scan's text layer"],
+      [/\bheartto\b/g, "heart to", "fused in the scan's text layer"],
+      [/\bhighestbody\b/g, "highest body", "fused in the scan's text layer"],
+      [/\bisjust\b/g, "is just", "fused in the scan's text layer"],
+      [/\bithas\b/g, "it has", "fused in the scan's text layer"],
+      [/\bleftto\b/g, "left to", "fused in the scan's text layer"],
+      [/\blikeevery\b/g, "like every", "fused in the scan's text layer"],
+      [/\bmeantthat\b/g, "meant that", "fused in the scan's text layer"],
+      [/\bmostimportant\b/g, "most important", "fused in the scan's text layer"],
+      [/\bnamesof\b/g, "names of", "fused in the scan's text layer"],
+      [/\bneverchange\b/g, "never change", "fused in the scan's text layer"],
+      [/\bnewenactments\b/g, "new enactments", "fused in the scan's text layer"],
+      [/\bnotto\b/g, "not to", "fused in the scan's text layer"],
+      [/\bnowreverently\b/g, "now reverently", "fused in the scan's text layer"],
+      [/\bobservedthat\b/g, "observed that", "fused in the scan's text layer"],
+      [/\bobtainedto\b/g, "obtained to", "fused in the scan's text layer"],
+      [/\bofexpenditures\b/g, "of expenditures", "fused in the scan's text layer"],
+      [/\boffamilies\b/g, "of families", "fused in the scan's text layer"],
+      [/\boftenants\b/g, "of tenants", "fused in the scan's text layer"],
+      [/\bsamelaw\b/g, "same law", "fused in the scan's text layer"],
+      [/\bsettledthat\b/g, "settled that", "fused in the scan's text layer"],
+      [/\bsubmitthem\b/g, "submit them", "fused in the scan's text layer"],
+      [/\bsubsequentyears\b/g, "subsequent years", "fused in the scan's text layer"],
+      [/\bthatthe\b/g, "that the", "fused in the scan's text layer"],
+      [/\bthebeginning\b/g, "the beginning", "fused in the scan's text layer"],
+      [/\bthejudiciary\b/g, "the judiciary", "fused in the scan's text layer"],
+      [/\bthejuncture\b/g, "the juncture", "fused in the scan's text layer"],
+      [/\bthelaw\b/g, "the law", "fused in the scan's text layer"],
+      [/\bthelevel\b/g, "the level", "fused in the scan's text layer"],
+      [/\btheplace\b/g, "the place", "fused in the scan's text layer"],
+      [/\bthispower\b/g, "this power", "fused in the scan's text layer"],
+      [/\btogive\b/g, "to give", "fused in the scan's text layer"],
+      [/\btoguarantee\b/g, "to guarantee", "fused in the scan's text layer"],
+      [/\bunderreview\b/g, "under review", "fused in the scan's text layer"],
+      [/\bwasmade\b/g, "was made", "fused in the scan's text layer"],
+      [/\bajustmean\b/g, "a just mean", "fused in the scan's text layer"],
+      [/\bandfukoku\b/g, "and fukoku", "fused in the scan's text layer"],
+      [/\bandfutatsu\b/g, "and futatsu", "fused in the scan's text layer"],
+      [/\bcalledalaw\b/g, "called a law", "fused in the scan's text layer"],
+      [/\bcaseofflagrant\b/g, "case of flagrant", "fused in the scan's text layer"],
+      [/\bforthatyear\b/g, "for that year", "fused in the scan's text layer"],
+      [/\binacourt\b/g, "in a court", "fused in the scan's text layer"],
+      [/\bisjustas\b/g, "is just as", "fused in the scan's text layer"],
+      [/\bitisheldthat\b/g, "it is held that", "fused in the scan's text layer"],
+      [/\bofnointerference\b/g, "of no interference", "fused in the scan's text layer"],
+      [/\boftenantry\b/g, "of tenantry", "fused in the scan's text layer"],
+      [/\bofthejudicature\b/g, "of the judicature", "fused in the scan's text layer"],
+      [/\bpeoplebeartheburden\b/g, "people bear the burden", "fused in the scan's text layer"],
+      [/\bthatalaw\b/g, "that a law", "fused in the scan's text layer"],
+      [/\bthatthisis\b/g, "that this is", "fused in the scan's text layer"],
+      [/\bthusbeseen\b/g, "thus be seen", "fused in the scan's text layer"],
+      [/\btopicofderogatory\b/g, "topic of derogatory", "fused in the scan's text layer"],
+      [/\byearsforcompletion\b/g, "years for completion", "fused in the scan's text layer"],
+      [/\bforthe\b/g, "for the", "fused in the scan's text layer"],
+      [/\bnotbe\b/g, "not be", "fused in the scan's text layer"],
+      [/\bitis\b/g, "it is", "fused in the scan's text layer"],
+      [/\bisit\b/g, "is it", "fused in the scan's text layer"],
+      [/\bofthatof\b/g, "of that of", "fused in the scan's text layer"],
+      [/\bThisistobe\b/g, "This is to be", "fused in the scan's text layer"],
+      [/\bInother\b/g, "In other", "fused in the scan's text layer"],
+      [/\bInEngland\b/g, "In England", "fused in the scan's text layer"],
+      [/\btheSovereign\b/g, "the Sovereign", "fused in the scan's text layer"],
+      [/\btheEmpire\b/g, "the Empire", "fused in the scan's text layer"],
+      [/\btotheHead\b/g, "to the Head", "fused in the scan's text layer"],
+      [/\bofStatewere\b/g, "of State were", "fused in the scan's text layer"],
+      [/\bofFinance\b/g, "of Finance", "fused in the scan's text layer"],
+      [/\bofTsukushi\b/g, "of Tsukushi", "fused in the scan's text layer"],
+      [/\bofSado\b/g, "of Sado", "fused in the scan's text layer"],
+      [/\bofOki\b/g, "of Oki", "fused in the scan's text layer"],
+      [/\bofMeiji\b/g, "of Meiji", "fused in the scan's text layer"],
+      [/\bthe4th\b/g, "the 4th", "fused in the scan's text layer"],
+      [/\b8thyear\b/g, "8th year", "fused in the scan's text layer"],
+      [/\bwasalso\b/g, "was also", "fused in the scan's text layer"],
+      [/\bentirley\b/g, "entirely", "misread"],
+      [/\bextraordiary\b/g, "extraordinary", "misread"],
+      [/\bfnterference\b/g, "interference", "misread"],
+      [/\bhietory\b/g, "history", "misread"],
+      [/\blawrs\b/g, "laws", "misread"],
+      [/\bmentiond\b/g, "mentioned", "misread"],
+      [/\bresponsiblity\b/g, "responsibility", "misread"],
+      [/\bsoveregin\b/g, "sovereign", "misread"],
+      [/\bthje\b/g, "the", "misread"],
+      [/\bconclution\b/g, "conclusion", "misread"],
+      [/\bminutise\b/g, "minutiae", "misread"],
+      [/\binflufice\b/g, "influence", "misread"],
+      [/\binstigatation\b/g, "instigation", "misread"],
+      [/of establ ishing &amp; two Houses/g, "of establishing two Houses", "a broken word and a speck (the page)"],
+      [/\bmeaaures\b/g, "measures", "misread"],
+      [/\(Hatsu-himi-shirasii Suntera-rnikoto\)/g, "(Hatsu-kuni-shirasu Sumera-mikoto)", "the page"],
+      [/The word roshimesu means/g, "The word shiroshimesu means", "the line-end shi- lost (the page)"],
+      [/\(dienst gehatt\)/g, "(dienst gehalt)", "misread"],
+      [/Council \(Gyosei-favan\)/g, "Council (Gyosei-kwan)", "misread"],
+      [/In the llth month/g, "In the 11th month", "ll for 11"],
+      [/this song:\u2014Does my way lead me over the sea, Let the waves entomb my corpse;<\/p>\n<p>Does my destiny lead me over the mountains, Let the grass cover my remains;<\/p>\n<p>Where'er I go, I shall by my lord's side expire;<\/p>\n<p>T'is not in peace and ease that I shall die\.<\/p>\n/g, "this song:\u2014</p>\n<blockquote><p>Does my way lead me over the sea,<br>Let the waves entomb my corpse;<br>Does my destiny lead me over the mountains,<br>Let the grass cover my remains;<br>Where'er I go, I shall by my lord's side expire;<br>T'is not in peace and ease that I shall die.</p></blockquote>\n", "the song's lines as verse"],
+      [/\bof Meiji\((?=\d)/g, "of Meiji (", "a space lost"],
+      [/(\d+)-(\d+)A\.D\./g, (m, a, b) => a + "\u2013" + b + " A.D.", "a span of years: the page's dash, and a space lost"],
+      [/(\d)A\.D\./g, (m, a) => a + " A.D.", "a space lost"],
+    ],
+    ocr: {
+      opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^(?:CHAPTER|PREFACE|PREAMBLE|APPENDIX|COMMENTARIES)\b/i },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      keepMin: 1,
+      tokenFix: (t) => t,
+      // one PDF per part of the book, as JALII serves it; `starts` is the PDF's own page (from 0) on which each chapter opens
+      volumes: [
+        { witnesses: [{ url: "https://jalii.law.nagoya-u.ac.jp/const/pdf/constjapan1889.comment.e_00/00/constjapan1889.comment.e_00_00010.a.00000.00000000_a.00022100.pdf", kind: "pdf", from: 8, to: 9 }],
+          starts: [[8, 1]] },
+        { witnesses: [{ url: "https://jalii.law.nagoya-u.ac.jp/const/pdf/constjapan1889.comment.e_00/01.constjapan1889comment/01.chap00.preamble/constjapan1889.comment.e_00_00150.x.00000.00000000_a.00023500.pdf", kind: "pdf", from: 0, to: 2, opt: { noMargin: true, smallBody: [[1, 2]] } }],
+          starts: [[0, 2]] },
+        { witnesses: [{ url: "https://jalii.law.nagoya-u.ac.jp/const/pdf/constjapan1889.comment.e_00/01.constjapan1889comment/02.chap01-03.comment/constjapan1889.comment.e_00_00190.x.00000.00000000_a.00023900.pdf", kind: "pdf", from: 0, to: 82, opt: { noMargin: true } }],
+          starts: [[0, 3], [1, 4], [34, 5], [61, 6]] },
+        { witnesses: [{ url: "https://jalii.law.nagoya-u.ac.jp/const/pdf/constjapan1889.comment.e_00/01.constjapan1889comment/03.chap04-07.comment/constjapan1889.comment.e_00_01020.b.00840.00000000_a.00032200.pdf", kind: "pdf", from: 0, to: 64, opt: { noMargin: true } }],
+          starts: [[0, 7], [16, 8], [29, 9], [55, 10]] },
+        { witnesses: [{ url: "https://jalii.law.nagoya-u.ac.jp/const/pdf/constjapan1889.comment.e_00/02.appendix/04.appendix.00-02.oathspeech/constjapan1889.comment.e_00_01670.x.00000.00000000_a.00038700.pdf", kind: "pdf", from: 0, to: 5, opt: { skip: [1] } }],
+          starts: [[0, 11]] },
+      ],
+    },
   },
   "gibbon-decline-and-fall": {
     title: "The History of the Decline and Fall of the Roman Empire",
@@ -52125,6 +52880,322 @@ function malthusPrep(h, warn) {
 }
 
 /* ============================================================
+   FREUD'S PSYCHOPATHOLOGY OF EVERYDAY LIFE — a Gutenberg file reshaped into the `pgchapters` form   (prep: "pel")
+   ============================================================
+   Dec 2026. Gutenberg ebook 67332 (2022) is A. A. Brill's authorised translation as the Macmillan Company printed it
+   in New York in 1914 (title page: "NEW YORK / THE MACMILLAN COMPANY / 1914"). The same transcriber's shape as
+   Thorndike's file, put into the form `extractPgChapters` reads, every count checked and THROWING on a mismatch:
+   · THE RULES are `<hr class="chap x-ebookmaker-drop">` (16); the divisions read are Freud's twelve chapters. Brill's
+     Introduction, the contents, the index and the notes' own division are not chapters; the Introduction is left out
+     (it is Brill's, not Freud's), the notes are moved, the rest falls outside every `chapterHead`.
+   · A CHAPTER HEAD is an `<h2 class="nobreak" id="IV">IV</h2>` and an `<h3>` title: the numeral becomes the `<h5>`
+     `chapterHead` finds, the title the `<h4>` the reader drops (the tab names it). The heads INSIDE a chapter are
+     `<h4>` ("A. Lapses in Reading.", "Points of View.", the title over a quoted poem) and move to `<h6>`, a head the
+     reader keeps — moved FIRST, so the chapter titles' `<h4>` are not caught.
+   · THE NOTES: 83, in one FOOTNOTES division after the index, numbered across the book with bare anchors
+     (`Footnote_12`). Each goes to the foot of the division holding its first marker, in James's anchor form.
+   · THE PAGE MARKS carry an id and "[Pg 10]" (`<span class="pagenum" id="Page_10">`), which the reader's bare span
+     rule cannot see; put in its form. None falls inside a word (measured: none follows a hyphen or a letter with a
+     letter after it).
+   · THE ONE FIGURE, the diagram of the forgotten name Signorelli in chapter I, goes (the reader sets no pictures);
+     its class carries a width (`figcenter illowp100`), cut to the bare class. A QUOTATION is `<div class="blockquot">`
+     (the Wallenstein scene, twice), made a `<blockquote>`; VERSE (`poetry-container`) a quotation, a stanza to a
+     paragraph; `<span class="italic">` an `<i>`. */
+function pelPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("pel: expected " + n + " " + what + ", found " + k); };
+  const odd = [...new Set(h.match(/&[A-Za-z0-9#]+;/g) || [])].filter((e) => !/^&(?:amp|lt|gt|quot|nbsp);$/.test(e));
+  if (odd.length) warn("pel: entities the prep does not know: " + odd.join(" "));
+  want("division rules", 16, /<hr class="chap x-ebookmaker-drop">/g);
+  h = h.replace(/<hr class="chap x-ebookmaker-drop">/g, '<hr class="chap">');
+  want("page marks", 316, /<span class="pagenum" id="Page_[0-9ivxl]+">\[Pg [0-9ivxl]+\]<\/span>/g);
+  h = h.replace(/<span class="pagenum" id="Page_[0-9ivxl]+">\[Pg ([0-9ivxl]+)\]<\/span>/g, '<span class="pagenum">$1</span>');
+  /* the notes, out of their own division */
+  const fs0 = h.indexOf('<h2 class="nobreak" id="FOOTNOTES">');
+  const fs1 = h.indexOf("<h4>Transcriber’s Note</h4>");
+  if (fs0 < 0 || fs1 < fs0) throw new Error("pel: the FOOTNOTES division is not where it was");
+  const notes = [];
+  pgTakeDivs(h.slice(fs0, fs1), "footnote", (blk) => {
+    const k = /<a class="label pginternal" href="#FNanchor_(\d+)" id="Footnote_\1">\[\1\]<\/a>\s*/.exec(blk);
+    if (!k) throw new Error("pel: a note without its label: " + blk.slice(0, 80));
+    notes.push({ n: +k[1], html: blk.replace(k[0], '<a id="Footnote_' + k[1] + "_" + k[1] + '"></a><a href="#FNanchor_' +
+      k[1] + "_" + k[1] + '"><span class="label">[' + k[1] + "]</span></a>") });
+    return "";
+  });
+  if (notes.length !== 83 || notes.some((x, i) => x.n !== i + 1)) throw new Error("pel: the notes do not run 1–83");
+  h = h.slice(0, h.lastIndexOf('<hr class="chap">', fs0)) + h.slice(fs1);
+  want("note markers", 83, /<a class="fnanchor pginternal" href="#Footnote_\d+" id="FNanchor_\d+">\[\d+\]<\/a>/g);
+  h = h.replace(/<a class="fnanchor pginternal" href="#Footnote_(\d+)" id="FNanchor_\1">\[\1\]<\/a>/g,
+    (w, k) => '<a href="#Footnote_' + k + "_" + k + '" class="fnanchor">[' + k + "]</a>");
+  want("rewritten note markers", 83, /class="fnanchor">/g);
+  const ins = new Map();
+  for (const x of notes) {
+    const at = h.indexOf('href="#Footnote_' + x.n + "_" + x.n + '"');
+    if (at < 0) throw new Error("pel: note " + x.n + " is never cited");
+    const hr = h.indexOf('<hr class="chap">', at);
+    if (hr < 0) throw new Error("pel: no rule after note " + x.n + "'s marker");
+    ins.set(hr, (ins.get(hr) || "") + "\n" + x.html + "\n");
+  }
+  [...ins.keys()].sort((a, b) => b - a).forEach((at) => { h = h.slice(0, at) + ins.get(at) + h.slice(at); });
+  /* the heads: inside a chapter first, then the chapters' own */
+  want("heads inside a chapter", 6, /<h4\b[^>]*>(?!Transcriber)/g);
+  h = h.replace(/<h4\b[^>]*>(?!Transcriber)([\s\S]*?)<\/h4>/g, (w, t) => "<h6>" + t.replace(/\s+/g, " ").trim() + "</h6>");
+  want("chapter heads", 12, /<h2 class="nobreak" id="[IVX]+">[IVX]+<\/h2>\s*(?:<\/div>\s*)?<h3>[\s\S]*?<\/h3>/g);
+  h = h.replace(/<h2 class="nobreak" id="([IVX]+)">\1<\/h2>(\s*(?:<\/div>\s*)?)<h3>([\s\S]*?)<\/h3>/g,
+    (w, r, gap, t) => '<h5 id="PEL_' + r + '">' + r + ".</h5>" + gap + "<h4>" + t.replace(/\s+/g, " ").trim() + "</h4>");
+  want("rewritten chapter heads", 12, /<h5 id="PEL_[IVX]+">/g);
+  /* the figure, quotations, verse, italics */
+  want("figures", 1, /<div class="figcenter illowp\d+"/g);
+  h = h.replace(/<div class="figcenter illowp\d+"/g, '<div class="figcenter"');
+  want("quotation blocks", 2, /<div class="blockquot">/g);
+  h = pgTakeDivs(h, "blockquot", (b) => "<blockquote>" + b.replace(/^<div[^>]*>/, "").replace(/<\/div>\s*$/, "") + "</blockquote>");
+  want("verse blocks", 9, /<div class="poetry-container">/g);
+  h = pgTakeDivs(h, "poetry-container", (blk) => {
+    const st = blk.split('<div class="stanza">').slice(1);
+    const paras = st.map((s) => [...s.matchAll(/<div class="verse[^"]*">([\s\S]*?)<\/div>/g)].map((m) => m[1].replace(/\s+/g, " ").trim()).join("<br>"));
+    if (!paras.length || paras.some((p) => !p)) throw new Error("pel: a verse block with an empty stanza: " + blk.slice(0, 80));
+    return "<blockquote>" + paras.map((p) => "<p>" + p + "</p>").join("") + "</blockquote>";
+  });
+  want("verse lines left", 0, /<div class="verse/g);
+  h = h.replace(/<span class="italic">([\s\S]*?)<\/span>/g, "<i>$1</i>");
+  return h;
+}
+
+/* ============================================================
+   FREUD'S GENERAL INTRODUCTION TO PSYCHOANALYSIS — a Gutenberg file reshaped into the `pgchapters` form   (prep: "gip")
+   ============================================================
+   Dec 2026. Gutenberg ebook 38219 (2012) is the authorised translation published by Boni and Liveright's successor
+   Horace Liveright in New York in 1920, with G. Stanley Hall's Preface (title page: "HORACE LIVERIGHT / PUBLISHER NEW
+   YORK … Published, 1920"). The translator is not named in the book. An older file than Thorndike's: no rules between
+   divisions, every head an `<h2>`, the notes in one list at the end. Rewritten into the shape `extractPgChapters`
+   reads, every count checked and THROWING on a mismatch:
+   · TWENTY-EIGHT DIVISIONS, the lectures. Each `<h2>` "FIFTH LECTURE<br><br><small>…</small>" becomes the `<h5>`
+     numeral `chapterHead` finds, opened by a `<hr class="chap">`, and its small line an `<h4>` the reader drops.
+     In lectures I–IV the small line is the lecture's title; from V on it repeats the Part's name ("THE DREAM") and
+     the title follows as a `<p class="subhead">`, which also goes — the tab names the lecture. The three Part heads
+     go (the reader's `parts` name them); Hall's Preface, the contents and the index fall outside every division, and
+     the "END" under the last lecture goes.
+   · THE NOTES: 39, numbered across the book in James's own anchor form, in one list after the index. Each goes to
+     the foot of the division holding its marker; the markers (`<a class="fnanchor pginternal" href=…>`) are put in
+     the reader's attribute order.
+   · THE OPENING OF EACH LECTURE is a drop cap (`<span class="letra">O</span>NE day`) with the rest of its word in
+     capitals, and "I DO not know", "I SAID": put in ordinary case, as the other books on the shelf open. A speaker's
+     name in small capitals (O<small>CTAVIO</small>) likewise.
+   · VERSE IS SET IN TABLES (Wallenstein, Portia twice, the Tannhäuser parody, Goethe's Suleika and Hatem): each
+     becomes a quotation, a line to a line, a speaker's name opening a paragraph of his own lines. THE ONE DIAGRAM
+     (lecture XXII: the cause of the neurosis as disposition plus accident, the disposition bracketed as sexual
+     constitution plus infantile experience) is a table drawn with borders, which the tag strip would scramble; it is
+     written out on two lines, the bracket as a second equation, and the front matter says so. */
+function gipPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("gip: expected " + n + " " + what + ", found " + k); };
+  const odd = [...new Set(h.match(/&[A-Za-z0-9#]+;/g) || [])].filter((e) => !/^&(?:amp|lt|gt|quot|nbsp);$/.test(e));
+  if (odd.length) warn("gip: entities the prep does not know: " + odd.join(" "));
+  want("existing rules", 0, /<hr class="chap/g);
+  /* the notes, out of their list */
+  const fs0 = h.indexOf('<div class="footnotes">');
+  if (fs0 < 0) throw new Error("gip: no FOOTNOTES list");
+  const fs1 = pgDivEnd(h, fs0);
+  const notes = [];
+  pgTakeDivs(h.slice(fs0, fs1), "footnote", (blk) => {
+    const k = /<a id="Footnote_(\d+)_\1"><\/a><a href="#FNanchor_\1_\1" class="pginternal"><span class="label">\[\1\]<\/span><\/a>/.exec(blk);
+    if (!k) throw new Error("gip: a note without its label: " + blk.slice(0, 80));
+    notes.push({ n: +k[1], html: blk });
+    return "";
+  });
+  if (notes.length !== 39 || notes.some((x, i) => x.n !== i + 1)) throw new Error("gip: the notes do not run 1–39");
+  h = h.slice(0, fs0) + h.slice(fs1);
+  want("note markers", 39, /<a id="FNanchor_(\d+)_\1"><\/a><a class="fnanchor pginternal" href="#Footnote_\1_\1">\[\1\]<\/a>/g);
+  h = h.replace(/<a id="FNanchor_(\d+)_\1"><\/a><a class="fnanchor pginternal" href="#Footnote_\1_\1">\[\1\]<\/a>/g,
+    (w, k) => '<a href="#Footnote_' + k + "_" + k + '" class="fnanchor">[' + k + "]</a>");
+  /* the divisions: a rule before each lecture, the index and the end of the book */
+  want("lecture heads", 28, /<h2><a id="LECTURE_\d+"><\/a>[A-Z-]+ LECTURE<br><br>\s*<small>(?:[^<]|<\/?i>)+<\/small><\/h2>/g);
+  let k = 0;
+  h = h.replace(/<h2><a id="LECTURE_(\d+)"><\/a>[A-Z-]+ LECTURE<br><br>\s*<small>((?:[^<]|<\/?i>)+)<\/small><\/h2>/g, (w, n, t) => {
+    if (+n !== ++k) throw new Error("gip: lecture " + k + " is anchored LECTURE_" + n);
+    return '<hr class="chap">\n<h5 id="GIP_' + toRoman(k) + '">' + toRoman(k) + ".</h5>\n<h4>" + t.trim() + "</h4>";
+  });
+  want("lecture titles set under the head (V–XXVIII)", 24, /<\/h4>\s*<p class="subhead"><i>[^<]+<\/i><\/p>/g);
+  h = h.replace(/(<\/h4>)\s*<p class="subhead"><i>[^<]+<\/i><\/p>/g, "$1");
+  want("subheads left", 0, /class="subhead"/g);
+  want("Part heads", 3, /<h2><a id="PART_I+"><\/a>[\s\S]*?<\/h2>/g);
+  h = h.replace(/<h2><a id="PART_I+"><\/a>[\s\S]*?<\/h2>/g, "");
+  want("index heads", 1, /<h2><a id="INDEX"><\/a>INDEX<\/h2>/g);
+  h = h.replace(/<h2><a id="INDEX"><\/a>INDEX<\/h2>/, '<hr class="chap">\n$&');
+  want("END lines", 1, /<p class="c"><br><br><br>END<\/p>/g);
+  h = h.replace(/<p class="c"><br><br><br>END<\/p>/, "");
+  /* each note to the foot of the division its marker stands in */
+  const ins = new Map();
+  for (const x of notes) {
+    const at = h.indexOf('href="#Footnote_' + x.n + "_" + x.n + '"');
+    if (at < 0) throw new Error("gip: note " + x.n + " is never cited");
+    const hr = h.indexOf('<hr class="chap">', at);
+    if (hr < 0) throw new Error("gip: no rule after note " + x.n + "'s marker");
+    ins.set(hr, (ins.get(hr) || "") + "\n" + x.html + "\n");
+  }
+  [...ins.keys()].sort((a, b) => b - a).forEach((at) => { h = h.slice(0, at) + ins.get(at) + h.slice(at); });
+  /* the drop caps, and the rest of the opening word set in capitals */
+  want("drop caps", 28, /<span class="letra">[A-Z]<\/span>/g);
+  h = h.replace(/<span class="letra">([A-Z])<\/span>([A-Z']*)(\s+[A-Z]{2,}\b)?/g, (w, a, b, c) => {
+    if (b && c) throw new Error("gip: a drop cap with two words in capitals after it: " + w);
+    return a + b.toLowerCase() + (c ? c.toLowerCase() : "");
+  });
+  /* a speaker's name in small capitals */
+  h = h.replace(/([A-Z])<small>([A-Z]+)<\/small>/g, (w, a, b) => a + b.toLowerCase());
+  /* the verse tables and the diagram */
+  const tables = [...h.matchAll(/<table\b[\s\S]*?<\/table>/g)];
+  const body0 = h.indexOf('<h5 id="GIP_I">'), body1 = h.indexOf('<h2><a id="INDEX">');
+  const inText = tables.filter((m) => m.index > body0 && m.index < body1);
+  if (inText.length !== 6) throw new Error("gip: expected 6 tables in the lectures, found " + inText.length);
+  let verse = 0, diagram = 0;
+  for (const m of inText.reverse()) {
+    let rep;
+    if (/Cause of the<br>\s*neurosis/.test(m[0])) {
+      diagram++;
+      rep = "<blockquote><p>Cause of the neurosis = Disposition as determined by libido fixation + accidental experiences " +
+        "(traumatic element)<br>Disposition as determined by libido fixation = Sexual constitution (pre-historic experience) + " +
+        "Infantile experience</p></blockquote>";
+    } else {
+      verse++;
+      const paras = [];
+      let cur = [];
+      for (const r of m[0].match(/<tr\b[\s\S]*?<\/tr>/g)) {
+        const cells = [...r.matchAll(/<td\b([^>]*)>([\s\S]*?)<\/td>/g)];
+        const speaker = cells.length > 1 && /rowspan/.test(cells[0][1]);
+        const txt = cells.map((c) => c[2].replace(/<\/?span[^>]*>/g, "").replace(/<a id="page_\d+"><\/a>/g, "")
+          .replace(/\s+/g, " ").trim()).filter((t) => t && t !== " ");
+        if (speaker || /^[A-Z][a-z]+:$/.test(txt[0] || "")) { if (cur.length) paras.push(cur); cur = []; }
+        if (!txt.length) { if (cur.length) paras.push(cur); cur = []; continue; }
+        cur.push(txt.join(" "));
+      }
+      if (cur.length) paras.push(cur);
+      if (!paras.length) throw new Error("gip: an empty verse table");
+      rep = "<blockquote>" + paras.map((p) => "<p>" + p.join("<br>") + "</p>").join("") + "</blockquote>";
+    }
+    h = h.slice(0, m.index) + rep + h.slice(m.index + m[0].length);
+  }
+  if (verse !== 5 || diagram !== 1) throw new Error("gip: " + verse + " verse tables and " + diagram + " diagram(s)");
+  return h;
+}
+
+/* ============================================================
+   JUNG'S PSYCHOLOGY OF THE UNCONSCIOUS — a Gutenberg file reshaped into the `pgchapters` form   (prep: "jung")
+   ============================================================
+   Dec 2026. Gutenberg ebook 65903 (2021) is Beatrice M. Hinkle's authorised translation as Moffat, Yard and Company
+   printed it in New York in 1916 (title page: "MOFFAT, YARD AND COMPANY / NEW YORK / 1916"). Rewritten into the shape
+   `extractPgChapters` reads, every count checked and THROWING on a mismatch:
+   · FOURTEEN DIVISIONS: Jung's Author's Note, the Introduction to Part I, Part I's four chapters and Part II's eight.
+     The chapter numbers restart in Part II, so each head becomes a SEQUENTIAL `<h5 id="JUNG_N">` (`chapterHead`),
+     opened by a `<hr class="chap">`, and its title an `<h4>` the reader drops (the tab names it); the Part heads go.
+     Hinkle's Translator's Note and her long Introduction, the contents, the epigraph from Ferrero over Part I and the
+     index fall outside every division (a rule closes the Author's Note before the contents).
+   · THE NOTES: 856, in one NOTES division after Part II, numbered across the book (`<div class="footnote" id="f12">`,
+     "12." a link back to `r12`). Notes 1–3 are on Hinkle's Introduction and go with it; each of the others goes to
+     the foot of the division holding its first marker, in James's anchor form. Three notes are cited twice (235,
+     443, 787: the second marker carries no anchor), which the reader already handles.
+   · THE PAGE MARKS are `<span class="pageno" id="Page_45">45</span>`, put in the reader's form; none falls inside
+     a word (measured), one stands inside a line of verse and goes with the others.
+   · VERSE (`lg-container-b`, 181 blocks, `group` per stanza and `line` per line) becomes a quotation, a stanza to a
+     paragraph — in the notes too; the signature lines of the Author's Note (`lg-container-r` / `-l`) plain
+     paragraphs. A centred block in the text (`nf-center`: Cyrano's stage directions between his lines, the "Om!"
+     over the Brihadaranyaka passage) becomes a quotation of its own.
+   · THE PICTURES (the Verona inscription, Frobenius's diagram and the seven plates, each with its caption) go —
+     the reader sets none; their classes carry an id (`figcenter id003`), cut to the bare class it drops. */
+function jungPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("jung: expected " + n + " " + what + ", found " + k); };
+  const odd = [...new Set(h.match(/&[A-Za-z0-9#]+;/g) || [])].filter((e) => !/^&(?:amp|lt|gt|quot|nbsp);$/.test(e));
+  if (odd.length) warn("jung: entities the prep does not know: " + odd.join(" "));
+  want("existing rules", 0, /<hr class="chap/g);
+  want("page marks", 613, /<span class="pageno" id="Page_[0-9ivxl]+">[0-9ivxl]+<\/span>/g);
+  h = h.replace(/<span class="pageno" id="Page_[0-9ivxl]+">([0-9ivxl]+)<\/span>/g, '<span class="pagenum">$1</span>');
+  /* the notes, out of their division (from its head's block to the index's) */
+  const n0 = h.indexOf('<h2 class="c005">NOTES</h2>'), i0 = h.indexOf('<h2 class="c005">INDEX</h2>');
+  if (n0 < 0 || i0 < n0) throw new Error("jung: the NOTES and INDEX heads are not where they were");
+  const ns = h.lastIndexOf('<div class="chapter">', n0), is = h.lastIndexOf('<div class="chapter">', i0);
+  const notes = [];
+  pgTakeDivs(h.slice(ns, is), "footnote", (blk) => {
+    const k = /^<div class="footnote" id="f(\d+)">\s*<p[^>]*><a href="#r\1" class="pginternal">\1<\/a>\.\s*/.exec(blk);
+    if (!k) throw new Error("jung: a note without its number: " + blk.slice(0, 80));
+    notes.push({ n: +k[1], html: '<div class="footnote">\n<p><a id="Footnote_' + k[1] + "_" + k[1] + '"></a><a href="#FNanchor_' +
+      k[1] + "_" + k[1] + '"><span class="label">[' + k[1] + "]</span></a> " + blk.slice(k[0].length).replace(/^<div[^>]*>/, "") });
+    return "";
+  });
+  if (notes.length !== 856 || notes.some((x, i) => x.n !== i + 1)) throw new Error("jung: the notes do not run 1–856");
+  /* A NOTE ON A NOTE: note 140 (the Mithraic liturgy's "whistle twice and snap twice") cites note 856, the last of
+     the book. A note cannot contain a note, so 856 is spliced into 140 at its marker, in square brackets (the Art
+     of War's rule), and leaves the list. */
+  const inner = notes.filter((x) => /href="#f\d+"/.test(x.html));
+  if (inner.length !== 1 || inner[0].n !== 140) throw new Error("jung: expected one note citing a note (140), found " + inner.map((x) => x.n).join(", "));
+  inner[0].html = inner[0].html.replace(/<a id="r856"><\/a><a class="c\d+ pginternal" href="#f856"><sup>\[856\]<\/sup><\/a>/, () => {
+    const t = notes[855].html.replace(/^[\s\S]*?<\/span><\/a> /, "").replace(/<\/div>\s*$/, "");
+    return " [" + t.replace(/<\/?p\b[^>]*>/g, " ").replace(/\s+/g, " ").trim() + "]";
+  });
+  if (/href="#f856"/.test(inner[0].html)) throw new Error("jung: note 856's marker in note 140 was not replaced");
+  notes.pop();
+  h = h.slice(0, ns) + '<hr class="chap">\n' + h.slice(is);
+  want("note markers", 858, /(?:<a id="r(\d+)"><\/a>)?<a class="c\d+ pginternal" href="#f\d+"><sup>\[\d+\]<\/sup><\/a>/g);
+  h = h.replace(/(?:<a id="r\d+"><\/a>)?<a class="c\d+ pginternal" href="#f(\d+)"><sup>\[\1\]<\/sup><\/a>/g,
+    (w, k) => '<a href="#Footnote_' + k + "_" + k + '" class="fnanchor">[' + k + "]</a>");
+  want("rewritten note markers", 858, /class="fnanchor">/g);
+  /* the divisions */
+  const heads = [];
+  const an = h.indexOf('<h2 class="c005">AUTHOR’S NOTE</h2>');
+  if (an < 0) throw new Error("jung: no Author's Note");
+  h = h.slice(0, an) + "@@JUNG_HEAD:AUTHOR’S NOTE@@" + h.slice(an + '<h2 class="c005">AUTHOR’S NOTE</h2>'.length);
+  const ct = h.indexOf('<h2 class="c005">CONTENTS</h2>');
+  if (ct < 0) throw new Error("jung: no contents");
+  const cs = h.lastIndexOf('<div class="chapter">', ct);
+  h = h.slice(0, cs) + '<hr class="chap">\n' + h.slice(cs);
+  want("Part heads", 2, /<h2 class="c005">PART I+<\/h2>/g);
+  h = h.replace(/<h2 class="c005">PART I+<\/h2>/g, "");
+  want("Part I's Introduction", 1, /<h3 class="c015">INTRODUCTION<\/h3>/g);
+  h = h.replace(/<h3 class="c015">INTRODUCTION<\/h3>/, "@@JUNG_HEAD:INTRODUCTION@@");
+  want("chapter heads", 12, /<h3 class="c0(?:02|15)">CHAPTER [IVX]+<br>\s*<span class="large">[^<]*<\/span><\/h3>/g);
+  h = h.replace(/<h3 class="c0(?:02|15)">CHAPTER [IVX]+<br>\s*<span class="large">([^<]*)<\/span><\/h3>/g, "@@JUNG_HEAD:$1@@");
+  let k = 0;
+  h = h.replace(/@@JUNG_HEAD:([^@]*)@@/g, (w, t) => {
+    k++;
+    heads.push(t);
+    return (k > 1 ? '<hr class="chap">\n' : "") + '<h5 id="JUNG_' + toRoman(k) + '">' + toRoman(k) + ".</h5>\n<h4>" + t + "</h4>";
+  });
+  if (k !== 14) throw new Error("jung: " + k + " divisions");
+  /* the rule before the Author's Note's own block, so the translator's matter before it is outside every division */
+  /* each note to the foot of the division its first marker stands in; notes 1–3 (Hinkle's Introduction) go */
+  const first = h.indexOf('<h5 id="JUNG_I">');
+  const ins = new Map();
+  let dropped = 0;
+  for (const x of notes) {
+    const at = h.indexOf('href="#Footnote_' + x.n + "_" + x.n + '"');
+    if (at < 0) throw new Error("jung: note " + x.n + " is never cited");
+    if (at < first) { dropped++; continue; }
+    const hr = h.indexOf('<hr class="chap">', at);
+    if (hr < 0) throw new Error("jung: no rule after note " + x.n + "'s marker");
+    ins.set(hr, (ins.get(hr) || "") + "\n" + x.html + "\n");
+  }
+  if (dropped !== 3) throw new Error("jung: " + dropped + " notes cited before the Author's Note (3 expected, Hinkle's)");
+  [...ins.keys()].sort((a, b) => b - a).forEach((at) => { h = h.slice(0, at) + ins.get(at) + h.slice(at); });
+  /* verse, signatures, centred blocks, pictures */
+  const lines = (blk) => blk.split(/<div class="group">/).slice(1).map((st) =>
+    [...st.matchAll(/<div class="line\b[^"]*">([\s\S]*?)<\/div>/g)].map((m) => m[1].replace(/\s+/g, " ").trim()).filter(Boolean).join("<br>"))
+    .filter(Boolean);
+  want("verse blocks", 181, /<div class="lg-container-b c01[69]">/g);
+  h = pgTakeDivs(h, "lg-container-b c01[69]", (blk) => {
+    const st = lines(blk);
+    if (!st.length) throw new Error("jung: a verse block with no lines: " + blk.slice(0, 80));
+    return "<blockquote>" + st.map((p) => "<p>" + p + "</p>").join("") + "</blockquote>";
+  });
+  h = pgTakeDivs(h, "lg-container-[rl]", (blk) => lines(blk).map((p) => "<p>" + p + "</p>").join(""));
+  want("verse lines left", 0, /<div class="line\b/g);
+  h = pgTakeDivs(h, "nf-center-c0", (blk) => {
+    const t = [...blk.matchAll(/<div>([\s\S]*?)<\/div>/g)].map((m) => m[1].trim()).join("<br>");
+    return "<blockquote><p>" + t + "</p></blockquote>";
+  });
+  h = h.replace(/<div class="figcenter id\d+"/g, '<div class="figcenter"');
+  return h;
+}
+
+/* ============================================================
    A GUTENBERG HTML EDITION WITH ITS NOTES COLLECTED AT THE END     (layout: "pglinknote")
    ============================================================
    Nov 2026, adding Darwin's The Expression of the Emotions in Man and Animals (Gutenberg ebook 1227).
@@ -57416,7 +58487,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "kropotkin" ? kropotkinPrep(x, warn) : BOOK.prep === "gogol" ? gogolPrep(x, warn) : BOOK.prep === "genji" ? genjiPrep(x, warn) : BOOK.prep === "reed" ? reedPrep(x, warn) : BOOK.prep === "herzen" ? herzenPrep(x, warn) : BOOK.prep === "herberstein" ? herbersteinPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "kropotkin" ? kropotkinPrep(x, warn) : BOOK.prep === "gogol" ? gogolPrep(x, warn) : BOOK.prep === "genji" ? genjiPrep(x, warn) : BOOK.prep === "reed" ? reedPrep(x, warn) : BOOK.prep === "herzen" ? herzenPrep(x, warn) : BOOK.prep === "herberstein" ? herbersteinPrep(x, warn) : BOOK.prep === "pel" ? pelPrep(x, warn) : BOOK.prep === "gip" ? gipPrep(x, warn) : BOOK.prep === "jung" ? jungPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +
