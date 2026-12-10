@@ -58,7 +58,7 @@ window.CHANGELOG = [
       "The Grand Canal's map now draws the canal as a line from Beijing to Hangzhou instead of a dot.",
       "<b>Graphs</b> on 227 World Geography country cards: a climate chart, a population pyramid, and religion and ethnic-group pies.",
       "A figure written like 3.5M km² now shows in one unit system only, as your Measurements setting asks.",
-      "Cards in the <b>Flags</b> collection now explain the flag itself — its history and meaning — with its own dates and sources (50 flags so far).",
+      "Cards in the <b>Flags</b> collection now explain the flag itself — its history and meaning — with its own dates and sources (60 flags so far).",
     ],
   },
   {
