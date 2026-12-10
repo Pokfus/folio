@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1622", released: "2026-12-10T15:39Z" };
+window.FOLIO_VERSION = { v: "1.1623", released: "2026-12-10T16:05Z" };
 
 window.CHANGELOG = [
   {
@@ -53,8 +53,8 @@ window.CHANGELOG = [
       "<b>Find it</b> skips a past state whose land the map gives to another that year (Han in 7 CE, held by Xin) and deals the next one.",
       "On a computer or tablet the <b>Atlas</b> now fills the whole page below the menu, as it already did on a phone.",
       "<b>100 new India cards</b> across Buddhism and Jainism, India's other faiths, caste and society, and the economy, with 92 new glossary terms.",
-      "531 new glossary terms and better links on cards across many collections, among them India, Korea and Japan.",
-      "New pictures on 46 cards, new figures in the number section of 25 more, and the Gobi Desert's box gives its highest point and average temperature.",
+      "558 new glossary terms and better links on cards across many collections, among them India, Korea and Japan.",
+      "New pictures on 47 cards, new figures in the number section of 25 more, and the Gobi Desert's box gives its highest point and average temperature.",
       "An Ancient Greece card's map now points at Mount Olympus.",
       "The Grand Canal's map now draws the canal as a line from Beijing to Hangzhou instead of a dot.",
       "<b>Graphs</b> on 227 World Geography country cards: a climate chart, a population pyramid, and religion and ethnic-group pies.",

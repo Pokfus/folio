@@ -15144,7 +15144,21 @@ window.GLOSSARY = {
 "Wei_Zhao_(Eastern_Wu)": "",
 "Yamashiro_Province": "",
 "Yuanshi_Tianzun": "",
-"Zhàng": ""
+"Zhàng": "",
+"Aluminium": "",
+"Annie_Moore_(immigrant)": "",
+"Castle_Clinton": "",
+"Immigration_Act_of_1891": "",
+"International_Geophysical_Year": "",
+"Mstislav_Keldysh": "",
+"New_York_Harbor": "",
+"Pravda": "",
+"Registry_Room_(Ellis_Island)": "",
+"Samuel_Ellis_(landowner)": "",
+"Statue_of_Liberty": "",
+"Töretam": "",
+"Wiman_of_Old_Chosŏn": "",
+"Ye_family_(Baekje)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22357,7 +22371,17 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Reich_Ministry_of_Public_Enlightenment_and_Propaganda": "1933–1945",
 "Ren_Fang": "460–508",
 "Tōgudō": "1486",
-"Wei_Zhao_(Eastern_Wu)": "c. 204–273"
+"Wei_Zhao_(Eastern_Wu)": "c. 204–273",
+"Castle_Clinton": "1808–1811",
+"Immigration_Act_of_1891": "1891",
+"International_Geophysical_Year": "1957–1958",
+"Mstislav_Keldysh": "1911–1978",
+"Pravda": "1912–1991",
+"Registry_Room_(Ellis_Island)": "1898–1900",
+"Samuel_Ellis_(landowner)": "d. 1794",
+"Statue_of_Liberty": "1886",
+"Wiman_of_Old_Chosŏn": "fl. 195 BCE",
+"Ye_family_(Baekje)": "7th–8th century"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32581,7 +32605,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Rhenish_Massif": ["Rhenish massif"],
 "Guanyin": ["Kannon"],
 "Tōgudō": ["Dōjinsai"],
-"Yuanshi_Tianzun": ["Yuanshi tianzun"]
+"Yuanshi_Tianzun": ["Yuanshi tianzun"],
+"Aluminium": ["aluminium","aluminum"],
+"Castle_Clinton": ["Castle Garden"],
+"Registry_Room_(Ellis_Island)": ["Registry Room"],
+"Statue_of_Liberty": ["Statue of Liberty National Monument"],
+"Ye_family_(Baekje)": ["Ye family"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -48066,7 +48095,21 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Wei_Zhao_(Eastern_Wu)": ["person","historian","three kingdoms","china","wu"],
 "Yamashiro_Province": ["province","geography","japan","kyoto","history"],
 "Yuanshi_Tianzun": ["deity","daoism","religion","china","mythology"],
-"Zhàng": ["unit","measurement","china","science","han dynasty"]
+"Zhàng": ["unit","measurement","china","science","han dynasty"],
+"Aluminium": ["element","metal","chemistry","science","industry"],
+"Annie_Moore_(immigrant)": ["person","immigration","ireland","new york","united states"],
+"Castle_Clinton": ["building","fort","immigration","new york","united states"],
+"Immigration_Act_of_1891": ["law","immigration","united states","gilded age","history"],
+"International_Geophysical_Year": ["science","cold war","space race","geophysics","event"],
+"Mstislav_Keldysh": ["person","mathematician","soviet union","space race","science"],
+"New_York_Harbor": ["place","harbour","new york","united states","geography"],
+"Pravda": ["newspaper","soviet union","russia","communism","media"],
+"Registry_Room_(Ellis_Island)": ["building","immigration","architecture","new york","united states"],
+"Samuel_Ellis_(landowner)": ["person","new york","united states","colonial america","immigration"],
+"Statue_of_Liberty": ["monument","sculpture","new york","united states","france"],
+"Töretam": ["place","kazakhstan","soviet union","space race","railway"],
+"Wiman_of_Old_Chosŏn": ["person","king","korea","gojoseon","history"],
+"Ye_family_(Baekje)": ["family","baekje","korea","tang dynasty","epitaph"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
