@@ -601,12 +601,31 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
         if (r > 200 && g > 130 && g < 195 && bl < 120) strong++;            // TINT_AREA1 over the day's land
         else if (r > 225 && g > 195 && g < 235 && bl > 140 && bl < 215 && r - bl > 25) light++;   // TINT_AREA2 over it
       }
-      return { engine: h.getAttribute("data-map-engine"), plain: h.classList.contains("mc-plain"), areas: h.getAttribute("data-map-areas"), key: [...document.querySelectorAll(".members-key .wk-side")].map((e) => e.textContent.replace(/\s+/g, " ").trim()), strong, light, view: h._folioMap.view() };
+      /* WHERE the former reservations lie (2026-12-06). `light` above counted a COLOUR — TINT_AREA2's pale gold — and since 2026-12-05 every highlight's outline is white
+         (docs/atlas.md §2 Spotlight (8)): the antialiased edge between the amber fill and the white line of TODAY's reservations is that pale gold, 492 pixels of it, with
+         no former reservation drawn. So the rule is now read off the GROUND: every window pixel whose lon/lat lies inside a ring of the set's "former" part (and not within
+         4 px of a ring of "current": the Osage reservation adjoins them) must be the engine's own frame — nothing painted over it — and, as the control, the pixels inside
+         "current" are painted. Even-odd over a part's rings, so a hole is a hole. */
+      const A = window.ATLAS_AREA_SETS["us-reservations"], dec = (e) => { const out = []; let x = e[0], y = e[1]; out.push([x / A.q, y / A.q]); for (let i = 2; i < e.length; i += 2) { x += e[i]; y += e[i + 1]; out.push([x / A.q, y / A.q]); } return out; };
+      const part = (id) => { const pt = A.parts.find((q) => q.id === id); return pt ? pt.rings.map(dec).map((r) => { let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; for (const q of r) { if (q[0] < x0) x0 = q[0]; if (q[0] > x1) x1 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[1] > y1) y1 = q[1]; } return { r, x0, x1, y0, y1 }; }) : []; };
+      const inside = (rings, ll) => { let odd = false; for (const g of rings) { if (ll[0] < g.x0 || ll[0] > g.x1 || ll[1] < g.y0 || ll[1] > g.y1) continue; const r = g.r; for (let i = 0, j = r.length - 1; i < r.length; j = i++) if ((r[i][1] > ll[1]) !== (r[j][1] > ll[1]) && ll[0] < (r[j][0] - r[i][0]) * (ll[1] - r[i][1]) / (r[j][1] - r[i][1]) + r[i][0]) odd = !odd; } return odd; };
+      const former = part("former"), current = part("current"), k = cv.width / P.cw, grid = new Map();
+      const llAt = (x, y) => { const key = x + "," + y; if (!grid.has(key)) grid.set(key, x < 0 || y < 0 || x >= P.cw || y >= P.ch ? null : hub.lonLatAt(P.spec, x, y)); return grid.get(key); };
+      const painted = (x, y) => { const i = 4 * (Math.round(y * k) * cv.width + Math.round(x * k)); return Math.abs(a[i] - b[i]) + Math.abs(a[i + 1] - b[i + 1]) + Math.abs(a[i + 2] - b[i + 2]) >= 30; };
+      let formerPx = 0, formerPainted = 0, currentPx = 0, currentPainted = 0;
+      for (let y = 0; y < P.ch; y += 2) for (let x = 0; x < P.cw; x += 2) {
+        const ll = llAt(x, y); if (!ll) continue;
+        const near = [[0, 0], [4, 0], [-4, 0], [0, 4], [0, -4]].map((o) => llAt(x + o[0], y + o[1]));
+        if (near.every((q) => q && inside(current, q))) { currentPx++; if (painted(x, y)) currentPainted++; }
+        else if (inside(former, ll) && near.every((q) => q && !inside(current, q))) { formerPx++; if (painted(x, y)) formerPainted++; }
+      }
+      return { engine: h.getAttribute("data-map-engine"), plain: h.classList.contains("mc-plain"), areas: h.getAttribute("data-map-areas"), key: [...document.querySelectorAll(".members-key .wk-side")].map((e) => e.textContent.replace(/\s+/g, " ").trim()), strong, light, formerPx, formerPainted, currentPx, currentPainted, parts: A.parts.map((q) => q.id), view: h._folioMap.view() };
     });
     check("the window is drawn on the engine (not the plain sentence) and names its area set", info.engine === "v2" && !info.plain && info.areas === "us-reservations", JSON.stringify({ engine: info.engine, plain: info.plain, areas: info.areas }));
     check("…its key names the one shade and the source note", info.key.length === 2 && /^Reservations today/.test(info.key[0]) && /Census Bureau/.test(info.key[1]), JSON.stringify(info.key));
     check("…today's reservations are painted in the strong gold", info.strong > 600, String(info.strong));
-    check("…and Oklahoma's former reservations are not drawn", info.light < 60, String(info.light));
+    check("…the set carries both parts, and inside today's reservations (4 px clear of their edges) the window is painted (the control: " + info.currentPainted + " of " + info.currentPx + " sampled pixels)", info.parts.join(",") === "current,former" && info.currentPx >= 30 && info.currentPainted >= 0.98 * info.currentPx, JSON.stringify({ parts: info.parts, currentPx: info.currentPx, currentPainted: info.currentPainted }));
+    check("…and Oklahoma's former reservations are not drawn: no pixel on their ground differs from the engine's own frame (" + info.formerPainted + " of " + info.formerPx + " sampled pixels; the pale-gold count, now the white outline's antialiased edge, was " + info.light + ")", info.formerPx >= 100 && info.formerPainted === 0, JSON.stringify({ formerPx: info.formerPx, formerPainted: info.formerPainted }));
     check("…opening on the contiguous United States", Math.abs(info.view.lon + 95.95) < 1 && Math.abs(info.view.lat - 36.95) < 1, JSON.stringify(info.view));
     const got = requests.slice(reqs0);
     check("…fetching atlas/data/us-reservations.js once (lazy: not on the eager path)", got.filter((u) => /atlas\/data\/us-reservations\.js$/.test(u)).length === 1, got.filter((u) => /reservations/.test(u)).join(", "));
