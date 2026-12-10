@@ -724,15 +724,15 @@ that comes to hand.
     jp-299  Sesshū Tōyō
     jp-300  Kanō school
     jp-301  Renga
-    jp-302  Medieval Japanese poetry
+    jp-302  Sōgi
     jp-303  Shinbutsu-shūgō
     jp-304  Honji suijaku
     jp-305  Ise Grand Shrine
-    jp-306  Pilgrimage in medieval Japan
+    jp-306  Saigoku Kannon Pilgrimage
     jp-307  Kumano Kodō
     jp-308  Biwa hōshi and oral literature
-    jp-309  Women in medieval Japan
-    jp-310  What the medieval age made
+    jp-309  Hino Tomiko
+    jp-310  Shoin-zukuri
 
 ## Unification
 
@@ -740,99 +740,99 @@ that comes to hand.
 
     jp-311  Sengoku period
     jp-312  Sengoku daimyō
-    jp-313  The daimyō domain and its law
+    jp-313  Kenka ryōseibai
     jp-314  Bunkokuhō
     jp-315  Kokudaka
     jp-316  Japanese castle
     jp-317  The castle town
-    jp-318  Sengoku warfare
-    jp-319  The spear and the massed infantry
+    jp-318  Gun'yaku
+    jp-319  Yari
     jp-320  Takeda Shingen
     jp-321  Uesugi Kenshin
     jp-322  Battles of Kawanakajima
-    jp-323  The Later Hōjō of Odawara
+    jp-323  Later Hōjō clan
     jp-324  Mōri Motonari
-    jp-325  The Chōsokabe and Shikoku
+    jp-325  Chōsokabe clan
     jp-326  Shimazu clan
     jp-327  Date Masamune
     jp-328  Imagawa Yoshimoto
     jp-329  Battle of Okehazama
-    jp-330  The Miyoshi and the eclipse of the shogunate
-    jp-331  The Ikkō-ikki against the daimyō
-    jp-332  Enryaku-ji and the warrior monks in the Sengoku
+    jp-330  Miyoshi Nagayoshi and the eclipse of the shogunate
+    jp-331  Sieges of Nagashima
+    jp-332  Negoro-ji and the warrior monks in the Sengoku
     jp-333  Ninja
-    jp-334  What ninja actually were
-    jp-335  Samurai warfare and its realities
-    jp-336  Sengoku society
-    jp-337  The village in the Sengoku age
-    jp-338  Sengoku women and marriage politics
-    jp-339  Sengoku diplomacy and hostages
-    jp-340  Mining and the Sengoku economy
+    jp-334  Iga ikki
+    jp-335  Tōsei gusoku
+    jp-336  Jizamurai
+    jp-337  Sōson
+    jp-338  Oichi
+    jp-339  Hitojichi
+    jp-340  Ikuno silver mine
     jp-341  Iwami Ginzan
-    jp-342  Japanese silver and world trade
-    jp-343  The sengoku daimyō and foreign trade
-    jp-344  Religion in the Sengoku age
-    jp-345  Japan in 1560
+    jp-342  Red seal ships
+    jp-343  Matsura Takanobu
+    jp-344  Yoshida Shintō
+    jp-345  Emperor Ōgimachi
 
 ### The Europeans and Christianity — `jp-nanban`
 
     jp-346  Nanban trade
-    jp-347  The arrival of the Portuguese
-    jp-348  Tanegashima and the introduction of firearms
-    jp-349  The Japanese adoption of the arquebus
-    jp-350  Japanese gunsmithing in the sixteenth century
+    jp-347  Tanegashima Tokitaka
+    jp-348  Tanegashima (gun)
+    jp-349  Negoro-shū
+    jp-350  Kunitomo
     jp-351  Francis Xavier
-    jp-352  The Jesuit mission in Japan
+    jp-352  Alessandro Valignano
     jp-353  Christianity in Japan
     jp-354  Kirishitan daimyō
     jp-355  Ōtomo Sōrin
     jp-356  Tenshō embassy
     jp-357  Nagasaki and the Jesuits
-    jp-358  How many Japanese Christians there were
+    jp-358  Kirishitan
     jp-359  Nanban art
-    jp-360  Japanese and European accounts of each other
+    jp-360  Nanbanjin
     jp-361  Luís Fróis
     jp-362  The Portuguese trade in Japanese slaves
-    jp-363  Hideyoshi's expulsion edict of 1587
+    jp-363  Bateren Edict
     jp-364  Twenty-Six Martyrs of Japan
-    jp-365  The Dutch and English arrivals
+    jp-365  Hirado Dutch Trading Post
     jp-366  William Adams
-    jp-367  The Tokugawa persecution of Christians
+    jp-367  Great Genna Martyrdom
     jp-368  Fumi-e
     jp-369  Shimabara Rebellion
     jp-370  Kakure Kirishitan
 
 ### The three unifiers — `jp-unifiers`
 
-    jp-371  The unification of Japan
+    jp-371  Azuchi–Momoyama period
     jp-372  Oda Nobunaga
-    jp-373  Nobunaga's rise in Owari
+    jp-373  Kiyosu Castle
     jp-374  Nobunaga and the last Ashikaga shogun
-    jp-375  The burning of Enryaku-ji
+    jp-375  Siege of Mount Hiei
     jp-376  The Ishiyama Hongan-ji War
     jp-377  Battle of Nagashino
-    jp-378  Nobunaga's use of firearms
+    jp-378  Volley fire
     jp-379  Azuchi Castle
-    jp-380  Nobunaga's economic policy
+    jp-380  Erizeni-rei
     jp-381  Rakuichi-rakuza
     jp-382  Honnō-ji incident
     jp-383  Akechi Mitsuhide
     jp-384  Toyotomi Hideyoshi
-    jp-385  Hideyoshi's rise from obscurity
+    jp-385  Taikōki
     jp-386  Battle of Yamazaki
-    jp-387  The Kiyosu conference and the Oda succession
-    jp-388  Hideyoshi's unification campaigns
+    jp-387  Kiyosu conference
+    jp-388  Kyushu campaign
     jp-389  Siege of Odawara
     jp-390  Taikō kenchi
     jp-391  Sword hunt
-    jp-392  The separation of warrior and peasant
-    jp-393  Hideyoshi's status legislation
+    jp-392  Heinō bunri
+    jp-393  Separation Edict
     jp-394  Osaka Castle
-    jp-395  Azuchi–Momoyama culture
+    jp-395  Kinpeki shōhekiga
     jp-396  Sen no Rikyū
-    jp-397  The death of Rikyū
-    jp-398  Japanese invasions of Korea
-    jp-399  The campaign of 1592
+    jp-397  Daitoku-ji
+    jp-398  Imjin War
+    jp-399  Siege of Busanjin
     jp-400  Yi Sun-sin and the naval war
     jp-401  The campaign of 1597 and the withdrawal
     jp-402  What the Korean invasions cost
