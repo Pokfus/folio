@@ -14518,7 +14518,13 @@ window.GLOSSARY = {
 "Castillo_de_San_Marcos": "",
 "Dry_Tortugas_National_Park": "",
 "Fort_Matanzas_National_Monument": "",
-"Gulf_Islands_National_Seashore": ""
+"Gulf_Islands_National_Seashore": "",
+"Caernarvon,_Louisiana": "",
+"Henry_Rowe_Schoolcraft": "",
+"Lake_Itasca": "",
+"Mark_Twain": "",
+"Ojibwe": "",
+"Ozaawindib_(Cass_Lake)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21553,7 +21559,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Castillo_de_San_Marcos": "1672–1695",
 "Dry_Tortugas_National_Park": "1992",
 "Fort_Matanzas_National_Monument": "1740–1742",
-"Gulf_Islands_National_Seashore": "1971"
+"Gulf_Islands_National_Seashore": "1971",
+"Henry_Rowe_Schoolcraft": "1793–1864",
+"Mark_Twain": "1835–1910"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31353,7 +31361,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Big_Cypress_National_Preserve": ["Big Cypress"],
 "Castillo_de_San_Marcos": ["Fort Marion"],
 "Dry_Tortugas_National_Park": ["Dry Tortugas"],
-"Fort_Matanzas_National_Monument": ["Fort Matanzas"]
+"Fort_Matanzas_National_Monument": ["Fort Matanzas"],
+"Henry_Rowe_Schoolcraft": ["Henry R. Schoolcraft"],
+"Lake_Itasca": ["Itasca Lake"],
+"Mark_Twain": ["Samuel Clemens"],
+"Ojibwe": ["Ojibwa","Chippewa"],
+"Ozaawindib_(Cass_Lake)": ["Ozawindib","Ozaawindib","Oza Windib"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46206,7 +46219,13 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Castillo_de_San_Marcos": ["building","architecture","colonial america","spain","florida","united states"],
 "Dry_Tortugas_National_Park": ["place","conservation","national parks","island","florida","united states"],
 "Fort_Matanzas_National_Monument": ["building","colonial america","spain","fortification","florida","united states"],
-"Gulf_Islands_National_Seashore": ["place","conservation","national parks","coast","florida","united states"]
+"Gulf_Islands_National_Seashore": ["place","conservation","national parks","coast","florida","united states"],
+"Caernarvon,_Louisiana": ["place","geography","history","united states","louisiana"],
+"Henry_Rowe_Schoolcraft": ["person","exploration","history","united states","19th century","minnesota"],
+"Lake_Itasca": ["place","lake","geography","united states","minnesota"],
+"Mark_Twain": ["person","literature","united states","19th century","missouri"],
+"Ojibwe": ["people","history","north america","united states","canada","minnesota"],
+"Ozaawindib_(Cass_Lake)": ["person","people","history","exploration","minnesota","19th century"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
