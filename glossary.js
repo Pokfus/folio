@@ -32610,7 +32610,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Castle_Clinton": ["Castle Garden"],
 "Registry_Room_(Ellis_Island)": ["Registry Room"],
 "Statue_of_Liberty": ["Statue of Liberty National Monument"],
-"Ye_family_(Baekje)": ["Ye family"]
+"Ye_family_(Baekje)": ["Ye family"],
+"Nuuk": ["Godthaab","Godthåb"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
