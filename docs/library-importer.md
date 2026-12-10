@@ -3139,7 +3139,8 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   takes a run of rows split by a gap wider than `gap` line heights as a TABLE, its cells read off the PRIMARY's geometry
   and not voted (the other witnesses drop the same rows by the same test); a "table" of non-words or holding "Fig." is a
   figure's labels and is dropped. It mistakes two-column question lists for tables (Binet and Simon), so declare it only
-  where the tables are simple; a mangled table is typed from the page image as a `reFixes` row. `numHead` (a RegExp)
+  where the tables are simple, or limit it with `tables.leaves` (a witness's own leaf ranges; `keep` stops a table of
+  names and figures being dropped as a figure); a mangled table is typed from the page image as a `reFixes` row. `numHead` (a RegExp)
   is a centred row that is the chapter's numeral alone; `centredHead` a centred row in upper and lower case (both
   margins over a line height, within one of each other, no closing stop); `capsHead` a row of twelve letters or more in
   capitals even at full width. `smallNote` (a RegExp, with `smallBody`) is the first row of a note on those leaves when
