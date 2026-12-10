@@ -26,7 +26,7 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9634 | the title is the article |
+| `ok` | 9643 | the title is the article |
 | `redirect-variant` | 522 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 109 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
@@ -34,9 +34,9 @@ accepted only when the title IS the answer. Nothing is guessed.
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
-| `none` | 1021 | nothing matched; no link |
+| `none` | 1022 | nothing matched; no link |
 
-**11203 of 12592 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11212 of 12602 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -1477,7 +1477,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1021)
+## No article found (1022)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2114,6 +2114,7 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-246` **ikoku keigo banyaku**
 - `jp-248` **Hachiman Gudokun** — search suggests `Mongol invasions of Japan`, `Empress Jingū`, `Azumi-no-isora`, `Ushi-oni`, `History of Shinto`
 - `jp-286` **doboshu** — search suggests `Taikomochi`, `Hon'ami Kōetsu`, `Nōami`, `Maeda Toshiie`, `Shingei`
+- `jp-380` **erizeni-rei**
 - `ko-016` **Goryeo long wall** — search suggests `Ch'ŏlli changsŏng`, `Goryeo`, `Mongol invasions of Korea`, `Timeline of Korean history`, `Ganghwasanseong Fortress`
 - `ko-021` **Palaeolithic Korea** — search suggests `Prehistoric Korea`, `Korea under Japanese rule`, `List of monarchs of Korea`, `Three Kingdoms of Korea`, `National Museum of Korea`
 - `ko-022` **Jeongok-ri** — search suggests `Jeongok station`, `List of archaeological sites in Korea`, `Jeongok Prehistory Museum`, `Yeoncheon County`, `Gyeongwon Line`

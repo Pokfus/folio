@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-10T14:55Z",
+ "generated": "2026-12-10T19:41Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9634,
+  "ok": 9643,
   "redirect-broader": 921,
   "redirect-variant": 522,
   "section-redirect": 203,
   "disambiguation": 159,
-  "none": 1021,
+  "none": 1022,
   "disambig-resolved": 109,
   "list-page": 5,
   "search-match": 10,
@@ -98125,6 +98125,77 @@
    "url": "https://en.wikipedia.org/wiki/Tokyo",
    "via": "glossary",
    "status": "ok"
+  },
+  "jp-371": {
+   "answer": "Azuchi–Momoyama period",
+   "title": "Azuchi–Momoyama period",
+   "url": "https://en.wikipedia.org/wiki/Azuchi%E2%80%93Momoyama_period",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-372": {
+   "answer": "Oda Nobunaga",
+   "title": "Oda Nobunaga",
+   "url": "https://en.wikipedia.org/wiki/Oda_Nobunaga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-373": {
+   "answer": "Kiyosu Castle",
+   "title": "Kiyosu Castle",
+   "url": "https://en.wikipedia.org/wiki/Kiyosu_Castle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-374": {
+   "answer": "Ashikaga Yoshiaki",
+   "title": "Ashikaga Yoshiaki",
+   "url": "https://en.wikipedia.org/wiki/Ashikaga_Yoshiaki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-375": {
+   "answer": "Siege of Mount Hiei",
+   "title": "Siege of Mount Hiei",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Mount_Hiei",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-376": {
+   "answer": "Ishiyama Hongan-ji War",
+   "title": "Ishiyama Hongan-ji War",
+   "url": "https://en.wikipedia.org/wiki/Ishiyama_Hongan-ji_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-377": {
+   "answer": "Battle of Nagashino",
+   "title": "Battle of Nagashino",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Nagashino",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-378": {
+   "answer": "volley fire",
+   "title": "Volley fire",
+   "url": "https://en.wikipedia.org/wiki/Volley_fire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-379": {
+   "answer": "Azuchi Castle",
+   "title": "Azuchi Castle",
+   "url": "https://en.wikipedia.org/wiki/Azuchi_Castle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-380": {
+   "answer": "erizeni-rei",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
   }
  }
 }

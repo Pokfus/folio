@@ -15322,7 +15322,17 @@ window.GLOSSARY = {
 "Nirukta": "",
 "Zij_as-Sindhind": "",
 "Raman_scattering": "",
-"Indian_Space_Research_Organisation": ""
+"Indian_Space_Research_Organisation": "",
+"Azuchi–Momoyama_period": "",
+"Oda_Nobunaga": "",
+"Kiyosu_Castle": "",
+"Ashikaga_Yoshiaki": "",
+"Siege_of_Mount_Hiei": "",
+"Ishiyama_Hongan-ji_War": "",
+"Battle_of_Nagashino": "",
+"Volley_fire": "",
+"Azuchi_Castle": "",
+"Erizeni-rei": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22575,7 +22585,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Jane_Addams": "1860–1935",
 "Sheikh_Mujibur_Rahman": "1920–1975",
 "Hamzanama": "c. 1562–1577",
-"Tulsidas": "c. 1532–1623"
+"Tulsidas": "c. 1532–1623",
+"Azuchi–Momoyama_period": "1568–1603",
+"Oda_Nobunaga": "1534–1582",
+"Kiyosu_Castle": "c. 1405–1610",
+"Ashikaga_Yoshiaki": "1537–1597",
+"Siege_of_Mount_Hiei": "1571",
+"Ishiyama_Hongan-ji_War": "1570–1580",
+"Battle_of_Nagashino": "1575",
+"Azuchi_Castle": "1576–1582"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32921,7 +32939,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Nirukta": ["Yaska's Nirukta","Nirukta of Yaska"],
 "Zij_as-Sindhind": ["Zij al-Sindhind","Sindhind","Zij al-Sindh","Sindhind zij"],
 "Raman_scattering": ["Raman effect","Raman scattering"],
-"Indian_Space_Research_Organisation": ["ISRO","Indian Space Research Organisation"]
+"Indian_Space_Research_Organisation": ["ISRO","Indian Space Research Organisation"],
+"Azuchi–Momoyama_period": ["Azuchi-Momoyama period","Momoyama period","Shokuhō period","Shokuho period"],
+"Oda_Nobunaga": ["Nobunaga"],
+"Kiyosu_Castle": ["Kiyosu-jō","Kiyosu-jo","Kiyosu"],
+"Siege_of_Mount_Hiei": ["burning of Enryaku-ji","burning of Mount Hiei"],
+"Ishiyama_Hongan-ji_War": ["Ishiyama Honganji War","Ishiyama kassen","Ishiyama War"],
+"Volley_fire": ["volley firing"],
+"Azuchi_Castle": ["Azuchi-jō","Azuchi-jo"],
+"Erizeni-rei": ["erizeni-rei","erizenirei","Erizenirei"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -48587,7 +48613,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Nirukta": ["text","linguistics","sanskrit","india"],
 "Zij_as-Sindhind": ["text","astronomy","mathematics","abbasid caliphate"],
 "Raman_scattering": ["concept","physics","optics","spectroscopy"],
-"Indian_Space_Research_Organisation": ["institution","space","technology","india"]
+"Indian_Space_Research_Organisation": ["institution","space","technology","india"],
+"Azuchi–Momoyama_period": ["era","history","japan","azuchi-momoyama"],
+"Oda_Nobunaga": ["person","history","japan","sengoku","warfare"],
+"Kiyosu_Castle": ["building","history","japan","sengoku"],
+"Ashikaga_Yoshiaki": ["person","history","japan","sengoku","politics"],
+"Siege_of_Mount_Hiei": ["battle","history","japan","sengoku","religion"],
+"Ishiyama_Hongan-ji_War": ["war","history","japan","sengoku","religion"],
+"Battle_of_Nagashino": ["battle","history","japan","sengoku","warfare"],
+"Volley_fire": ["practice","history","warfare","technology"],
+"Azuchi_Castle": ["building","history","japan","azuchi-momoyama","architecture"],
+"Erizeni-rei": ["text","history","japan","economy","sengoku"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
