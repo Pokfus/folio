@@ -355,20 +355,63 @@
     let home = { lon: 0, lat: 0, zoom: 1 };
     const DEG = CMAP_DEG;
     const ringsBox = (rings) => ringsBBox(rings);
-    function fit() {
-      /* AN OUTLINED AREA IS FRAMED ON ITS OUTLINE (2026-12-04, with AREAS SHADED, NEVER A DOT): where the window was given no zoom, it opens centred on the area's
-         box with the area about half the window across — Tanegashima at a continent's zoom was a shading too small to see, the Sahara at a city's too big to read */
-      const oo0 = !zoomAttr && !targets.length ? ownOutline() : null;
-      if (oo0) {
-        const b = ringsBox(oo0.rings);
-        if (b[2] - b[0] < 180) {
-          const lat0 = (b[1] + b[3]) / 2, span = Math.max(b[3] - b[1], (b[2] - b[0]) * Math.cos(lat0 * DEG), 0.05);
-          home = { lon: wrapLon((b[0] + b[2]) / 2), lat: lat0, zoom: Math.max(CMAP_ZMIN, Math.min(60, 0.5 / (0.46 * DEG * span))) };
-          return;
+    /* A WINDOW OPENS JUST FITTING WHAT IT HIGHLIGHTS (2026-12-10, on request: "the level of zoom that the card/gloss should open on is to where it just barely shows the entire area
+       within frame"). The shaded state, province, country, past state, outlined area, authored region, range, route or river (and a glossary term's face) is projected as the engine
+       projects it (orthographic, radius = 0.46 × the short side × zoom) and the zoom is the largest at which ALL of it lies inside the window's own width AND height, less a margin of
+       4 % of each side (at least 10 px: the outline's glow and the zoom buttons). The centre is the middle of the projected shape, not of its lon/lat box. Before this the zoom set
+       the shape's lon/lat span to a fixed share of the window's SHORT side (0.5 for an outline, 0.55 for a map card, 0.85 for a region), so a wide window framed it loosely.
+       `pts` are [lon, lat]; `c0`, when given, holds the centre (an organisation's seat) and only the zoom is fitted. A shape that reaches behind the globe fits the whole globe. */
+    function fitView(pts, c0, zmax) {
+      const cr = cv.getBoundingClientRect(), cw = cr.width > 2 ? cr.width : (host.clientWidth || 360), ch = cr.height > 2 ? cr.height : Math.round(cw * 0.6);
+      const step = Math.max(1, Math.floor(pts.length / 4000));
+      const ext = (lon0, lat0) => {
+        const s0 = Math.sin(lat0 * DEG), k0 = Math.cos(lat0 * DEG); let x0 = 0, x1 = 0, y0 = 0, y1 = 0, n = 0;
+        for (let i = 0; i < pts.length; i += step) {
+          const q = pts[i]; if (!q || !isFinite(q[0]) || !isFinite(q[1])) continue;
+          const f = q[1] * DEG, dl = (q[0] - lon0) * DEG, kf = Math.cos(f);
+          let x = kf * Math.sin(dl), y = k0 * Math.sin(f) - s0 * kf * Math.cos(dl);
+          if (s0 * Math.sin(f) + k0 * kf * Math.cos(dl) < 0) { const m = Math.hypot(x, y) || 1; x /= m; y /= m; }   // behind the globe: on the rim
+          if (!n++) { x0 = x1 = x; y0 = y1 = y; } else { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+        }
+        return n ? [x0, y0, x1, y1] : null;
+      };
+      let lon = c0 ? c0[0] : pts[0][0], lat = c0 ? c0[1] : pts[0][1];
+      if (!c0) {
+        const b = ringsBBox([pts]); if (b[2] - b[0] < 360) { lon = (b[0] + b[2]) / 2; lat = (b[1] + b[3]) / 2; }
+        for (let it = 0; it < 3; it++) {   // move the centre to the middle of the projected shape (the inverse orthographic of the box's middle)
+          const e = ext(lon, lat); if (!e) break;
+          const mx = (e[0] + e[2]) / 2, my = (e[1] + e[3]) / 2, rho = Math.hypot(mx, my); if (rho < 1e-6 || rho >= 1) break;
+          const c = Math.asin(rho), s0 = Math.sin(lat * DEG), k0 = Math.cos(lat * DEG);
+          const nlat = Math.asin(Math.max(-1, Math.min(1, Math.cos(c) * s0 + my * Math.sin(c) * k0 / rho))) / DEG;
+          lon = lon + Math.atan2(mx * Math.sin(c), rho * k0 * Math.cos(c) - my * s0 * Math.sin(c)) / DEG; lat = nlat;
         }
       }
-      if (isGloss) { const g = dot ? dot.c : [0, 0]; home = { lon: g[0], lat: g[1], zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || CMAP_ZLOC)) }; return; }   // the generator framed it (build-glossary-places.js)
-      if (pastLayer && pastView) { home = { lon: pastView[0], lat: pastView[1], zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || pastView[2] || 4)) }; return; }   // a state of the past: framed by its row (build-card-faces.js)
+      const e = ext(lon, lat); if (!e) return null;
+      const hx = Math.max(Math.abs(e[0]), Math.abs(e[2]), 1e-6), hy = Math.max(Math.abs(e[1]), Math.abs(e[3]), 1e-6);
+      const aw = cw - 2 * Math.max(10, 0.04 * cw), ah = ch - 2 * Math.max(10, 0.04 * ch);
+      const r = Math.min(Math.max(20, aw) / (2 * hx), Math.max(20, ah) / (2 * hy));
+      return { lon: wrapLon(lon), lat, zoom: Math.max(CMAP_ZMIN, Math.min(zmax || CMAP_ZMAX, r / (0.46 * Math.min(cw, ch)))) };
+    }
+    const boxPts = (b) => { const out = []; for (let i = 0; i <= 8; i++) { const t = i / 8, x = b[0] + (b[2] - b[0]) * t, y = b[1] + (b[3] - b[1]) * t; out.push([x, b[1]], [x, b[3]], [b[0], y], [b[2], y]); } return out; };   // a lon/lat box as points along its four edges
+    const flat = (rings) => [].concat.apply([], rings.filter((r) => r && r.length));
+    function fit() {
+      /* AN OUTLINED AREA IS FRAMED ON ITS OUTLINE (2026-12-04, with AREAS SHADED, NEVER A DOT): where the window was given no zoom, it opens on the area's outline,
+         just fitting it (fitView, 2026-12-10; it was about half the window across) — Tanegashima at a continent's zoom was a shading too small to see, the Sahara at a city's too big to read */
+      const oo0 = !zoomAttr && !targets.length ? ownOutline() : null;
+      if (oo0) {
+        const b = ringsBox(oo0.rings), f = b[2] - b[0] < 180 ? fitView(flat(oo0.rings), null, 60) : null;
+        if (f) { home = f; return; }
+      }
+      if (isGloss) {
+        /* a glossary term's face (a country, a province, a state or a people at its greatest extent) is fitted on its frame, the row's box (build-glossary-places.js); a point keeps the row's zoom */
+        const gb = (host.getAttribute("data-map-box") || "").split(",").map(Number), gf = glossFace && gb.length === 4 && gb.every(isFinite) && gb[2] - gb[0] < 180 ? fitView(boxPts(gb)) : null;
+        if (gf) { home = gf; return; }
+        const g = dot ? dot.c : [0, 0]; home = { lon: g[0], lat: g[1], zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || CMAP_ZLOC)) }; return;
+      }
+      if (pastLayer && pastView) {   // a state of the past: fitted on its row's frame (build-card-faces.js); one wider than half the globe keeps the row's own view
+        const b = targets.length ? targets[0].b : null, f = !zoomAttr && b && b[2] - b[0] < 180 ? fitView(boxPts(b)) : null;
+        home = f || { lon: pastView[0], lat: pastView[1], zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || pastView[2] || 4)) }; return;
+      }
       const at = targets.length ? targets[0].c : dot ? dot.c : [0, 0];
       let lon = at[0], lat = at[1], z = targets.length ? 4 : CMAP_ZLOC;
       /* a river that IS the question (app.js cardLocatorFront: the window on the card's front, not yet named) is framed on its own traced line rather than on its
@@ -378,6 +421,7 @@
       if (!targets.length && ext && ext.length) {
         const b = ringsBox(ext); lon = wrapLon((b[0] + b[2]) / 2); lat = (b[1] + b[3]) / 2;
         const span = Math.max(b[3] - b[1], (b[2] - b[0]) * Math.cos(lat * DEG), 0.2); z = 0.85 / (0.46 * DEG * span);
+        const f = b[2] - b[0] < 180 ? fitView(flat(ext)) : null; if (f) { lon = f.lon; lat = f.lat; z = f.zoom; }   // the region, range, route or river just fits (fitView)
       }
       /* A PERSON'S PLACES ARE FRAMED TOGETHER (2026-11-18): a locator whose `also` entries carry a role (birth, death, capital) opens on all of them, not on its first dot alone */
       if (!targets.length && !(ext && ext.length) && dot && sibOf && !isMembers) {
@@ -391,12 +435,16 @@
       if (!targets.length && areaSet && areaSet.frame) {   // a set of areas: its own frame (the contiguous United States for the reservations)
         const b = areaSet.frame; lon = (b[0] + b[2]) / 2; lat = (b[1] + b[3]) / 2;
         const span = Math.max(b[3] - b[1], (b[2] - b[0]) * Math.cos(lat * DEG), 0.2); z = 1.25 / (0.46 * DEG * span);   // the country fills the window (a reservation is small: every pixel counts)
+        const f = fitView(boxPts(b)); if (f) { lon = f.lon; lat = f.lat; z = f.zoom; }   // …just fitting it (fitView)
       }
       if (targets.length) {
         let x0 = 180, y0 = 90, x1 = -180, y1 = -90; for (const t of targets) { if (t.b[0] < x0) x0 = t.b[0]; if (t.b[1] < y0) y0 = t.b[1]; if (t.b[2] > x1) x1 = t.b[2]; if (t.b[3] > y1) y1 = t.b[3]; }
         if (targets.length > 1) { lon = (x0 + x1) / 2; lat = (y0 + y1) / 2; }
         const span = Math.max(y1 - y0, (x1 - x0) * Math.cos(lat * DEG), 0.2); z = 0.55 / (0.46 * DEG * span);
         if (isMembers && dot) { lon = dot.c[0]; lat = dot.c[1]; }   // an organisation's members (app.js cardMembers): framed on its seat, the members' extent setting only the zoom
+        /* the shaded shapes just fit (fitView): each target's own box, so two far shapes (Cyprus's list) are not one box over the sea between them; a members window keeps its seat as the centre */
+        const pts = []; for (const t of targets) if (t.b[2] - t.b[0] < 180) pts.push.apply(pts, boxPts(t.b));
+        const f = pts.length && !zoomAttr ? fitView(pts, isMembers && dot ? dot.c : null) : null; if (f) { lon = f.lon; lat = f.lat; z = f.zoom; }   // a card's own zoom keeps its own frame (Lakshadweep opens on one island)
       }
       home = { lon, lat, zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || z)) };
     }
@@ -1320,7 +1368,9 @@
     const used = new Set(); const pick = (pool) => { for (let i = 0; i < pool.length; i++) { const k = pool[i].n.toLowerCase(); if (!used.has(k)) { used.add(k); return pool[i]; } } return null; };
     const c1 = pick(countries), a1 = pick(areas), c2 = pick(countries), a2 = pick(areas), p1 = pick(places);
     const area = (a) => a && { kind: "area", n: a.n, year: a.shown, shown: a.shown, rings: a.rings, lon: a.lon, lat: a.lat, ids: a.ids, slugs: a.slugs };
-    return [c1 && { kind: "entity", n: c1.n, year: MAXY2 }, area(a1), c2 && { kind: "entity", n: c2.n, year: MAXY2 }, area(a2), p1 && { kind: "point", n: p1.n, lon: p1.lon, lat: p1.lat, tol: p1.tol, cap: p1.cap, ids: p1.ids, year: MAXY2 }].filter(Boolean);
+    const out = [c1 && { kind: "entity", n: c1.n, year: MAXY2 }, area(a1), c2 && { kind: "entity", n: c2.n, year: MAXY2 }, area(a2), p1 && { kind: "point", n: p1.n, lon: p1.lon, lat: p1.lat, tol: p1.tol, cap: p1.cap, ids: p1.ids, year: MAXY2 }].filter(Boolean);
+    out.spare = () => { const a = pick(areas); return a ? area(a) : null; };   // the next area of the day's seeded order: what replaces an area round whose answer has no ground of its own in its year (fi2AreaSound)
+    return out;
   }
   const FI2_NAMES = {   // = FINDIT_NAMES: a map label is not a question (see docs/minigames.md "A MAP LABEL IS NOT A QUESTION")
     "congo": "Republic of the Congo (Congo-Brazzaville)", "dem. rep. congo": "Democratic Republic of the Congo (Congo-Kinshasa)", "s. sudan": "South Sudan", "w. sahara": "Western Sahara", "central african rep.": "Central African Republic",
@@ -1331,6 +1381,28 @@
     "ashmore and cartier is.": "Ashmore and Cartier Islands", "clipperton i.": "Clipperton Island", "marshall is.": "Marshall Islands", "solomon is.": "Solomon Islands", "falkland is.": "Falkland Islands", "cayman is.": "Cayman Islands",
     "cook is.": "Cook Islands", "pitcairn is.": "Pitcairn Islands", "coral sea is.": "Coral Sea Islands", "spratly is.": "Spratly Islands",
   };
+  /* AN AREA ROUND'S ANSWER MUST HOLD ITS OWN GROUND IN ITS YEAR (2026-12-10, on a report: "Find Han dynasty — as it stood in 7" over a map whose
+     every Han face was the Xin dynasty's). A round's year is the midpoint of its cards' span, frozen in findit-areas.js with the rings the retired
+     polities.js gave the series then; history.bin can give that year to another polity (Cliopatria dates Xin from 6 CE, when Wang Mang became
+     regent, and leaves Han two specks for 6–13 — and the frozen rings are those specks too). So before an area round is shown, once the whole
+     history is in, the answer's faces in that year are measured: under FI2_AREA_FLOOR (deg², the longitude scaled by cos lat; about 120 km²) or
+     under FI2_AREA_SOUND of the frozen rings' area, the round is replaced by the next area of the day's seeded order (`rounds.spare`), as an area
+     with nothing to tap is never dealt. Measured on 2026-12-10 over all 103 frozen rounds: Han|7 and Malacca Sultanate|1460 are 0.003 and fail;
+     the smallest real answer, the Roman Kingdom of 630 BCE, is 0.028. The still renderer scores on the frozen rings and is never checked. */
+  const FI2_AREA_FLOOR = 0.01, FI2_AREA_SOUND = 0.25;
+  const fi2RingArea = (ring) => { let a = 0; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { let dx = ring[i][0] - ring[j][0]; if (dx > 180) dx -= 360; else if (dx < -180) dx += 360; a += dx * Math.cos((ring[i][1] + ring[j][1]) * Math.PI / 360) * (ring[i][1] + ring[j][1]); } return Math.abs(a / 2); };   // deg² of a lon/lat ring, the longitude scaled by cos(lat): enough for a ratio
+  const fi2VecRing = (v) => { const out = []; for (let k = 0; k + 2 < v.length; k += 3) out.push([Math.atan2(v[k + 1], v[k]) * 180 / Math.PI, Math.asin(Math.max(-1, Math.min(1, v[k + 2]))) * 180 / Math.PI]); return out; };
+  function fi2AreaSound(hub, r) {   // Promise of true / false; true whenever it cannot tell (no history, the still renderer, no frozen rings)
+    if (!hub || hub.canvas2d || !hub.entityRings || !r.slugs || !r.slugs.length || !r.rings || !r.rings.length) return Promise.resolve(true);
+    const want = r.rings.reduce((t, g) => t + fi2RingArea(g), 0); if (!(want > 0)) return Promise.resolve(true);
+    const t0 = Date.now();
+    const ask = () => hub.entityRings(r.slugs.map((s) => "pol:" + s), r.shown, 0).then((res) => {
+      if (!res || (hub.historyKind && hub.historyKind() !== "full")) { if (Date.now() - t0 > 20000 || (hub.historyFailed && hub.historyFailed())) return true; return new Promise((ok) => setTimeout(ok, 250)).then(ask); }   // the history is not in yet
+      const got = (res.rings || []).reduce((t, v) => t + fi2RingArea(fi2VecRing(v)), 0);
+      return got >= FI2_AREA_FLOOR && got >= want * FI2_AREA_SOUND;
+    }, () => true);
+    return ask();
+  }
   const fi2Name = (n) => FI2_NAMES[String(n || "").trim().toLowerCase()] || n;
   const fi2Year = (y) => (y >= new Date().getFullYear() ? "today" : y < 0 ? -y + (W.FolioEra && W.FolioEra() === "ad" ? " BC" : " BCE") : String(y));
   function run(root) {
@@ -1384,7 +1456,7 @@
         confirmEl.addEventListener("click", commit);
         clearEl.addEventListener("click", () => { clearPick(); win.schedule(); });
         board.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); if (pick && !confirmEl.hidden) commit(); else if (!pick) tapAt({ clientX: board.getBoundingClientRect().left + board.clientWidth / 2, clientY: board.getBoundingClientRect().top + board.clientHeight / 2 }); } });
-        mgEl.hidden = false; showRound();
+        mgEl.hidden = false; verifyAreas(); showRound();
       });
     }).catch(() => { if (!disposed) fail(); });
     new MutationObserver(() => { if (!root.isConnected) { disposed = true; if (win) win.stop(); } }).observe(document.body, { childList: true, subtree: true });
@@ -1456,10 +1528,34 @@
       namedNow = out;
       ctx.restore();
     }
+    /* every area round of the day is checked once (fi2AreaSound), in order, from the deal on — in the background while round 1 is played — and an unsound one is replaced by
+       the next area of the seeded order (checked in turn); a round is shown only once it is `sound`, so a replacement never swaps a question in front of the reader */
+    let areaCheck = null;
+    function verifyAreas() {
+      let chain = Promise.resolve();
+      rounds.forEach((r0, i) => {
+        if (r0.kind !== "area") return;
+        const chk = () => { const r = rounds[i]; if (!r || r.sound || disposed) return; return fi2AreaSound(hubRef, r).then((ok) => {
+          if (disposed) return; if (ok) { r.sound = true; return; }
+          const alt = rounds.spare && rounds.spare(); if (!alt) { r.sound = true; return; }   // nothing left to deal: keep it rather than lose the round
+          rounds[i] = alt; return chk();
+        }); };
+        chain = chain.then(chk);
+      });
+      return (areaCheck = chain.catch(() => { rounds.forEach((r) => { if (r.kind === "area") r.sound = true; }); }));
+    }
     // ---- the game (rules, scoring and wording as v1's) ----
     function clearPick() { pick = null; pickPin = null; marks = marks.filter((m) => !m.pick); confirmEl.hidden = true; clearEl.hidden = true; }
     function showRound() {
-      const r = rounds[ri]; tries = 0; lock = false; pulse = null; marks = []; pin = null; shown = null; named = null; namedNow = []; clearPick();
+      const r = rounds[ri];
+      if (r.kind === "area" && !r.sound) {   // its check (verifyAreas, begun at the deal) has not answered yet: the veil until it does
+        tries = 0; lock = true; marks = []; pin = null; shown = null; named = null; namedNow = []; clearPick(); fbEl.hidden = true; nextEl.hidden = true;
+        roundEl.textContent = "Round " + (ri + 1) + " / " + rounds.length; scoreEl.textContent = found + " found"; qEl.textContent = "…";
+        fly(15, 20, 1); startWait("Drawing the world of " + fi2Year(r.shown) + "…"); win.schedule();
+        const my = ri; (areaCheck || Promise.resolve()).then(() => (rounds[my] === r && r.sound ? null : verifyAreas())).then(() => { if (!disposed && ri === my) showRound(); });   // verifyAreas marks every area round sound or replaces it, so this ends
+        return;
+      }
+      tries = 0; lock = false; pulse = null; marks = []; pin = null; shown = null; named = null; namedNow = []; clearPick();
       roundEl.textContent = "Round " + (ri + 1) + " / " + rounds.length; scoreEl.textContent = found + " found";
       qEl.innerHTML = r.kind === "area" ? "Find <b>" + esc(r.n) + "</b> — as it stood in " + fi2Year(r.shown) : (r.kind === "point" && r.cap ? "Find the city of <b>" + esc(r.n) + "</b>" : "Find <b>" + esc(fi2Name(r.n)) + "</b>") + " on today's map";
       cart.textContent = r.kind === "area" ? "FULL ATLAS · " + fi2Year(r.shown) : "TODAY";

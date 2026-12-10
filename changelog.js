@@ -35,17 +35,32 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1608", released: "2026-12-10T06:43Z" };
+window.FOLIO_VERSION = { v: "1.1616", released: "2026-12-10T06:45Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-10",
-    t: "Centuries as numerals; 159 new glossary terms, pictures and maps",
+    t: "Country graphs, the Atlas by year, two games retired, ten books",
     items: [
+      "A card or glossary map that shades a state, a country or an area now opens zoomed so the whole of it <b>just fits the window</b>.",
+      "Ten new books in the Library, among them Kropotkin's and Herzen's memoirs, Gogol's <b>Dead Souls</b>, Reed's <b>Ten Days That Shook the World</b> and the <b>Tale of Igor's Campaign</b>.",
+      "The <b>What year?</b> and <b>Who is this?</b> daily games are retired for now; four games remain on the home page.",
+      "On the Atlas a <b>battle</b> now appears only in its own year, as a large crossed mark with its name beside it.",
+      "The Atlas hides a place in the years before it was founded or first recorded, or after it was abandoned, where a date is known.",
+      "The Atlas draws 34 more states of antiquity, among them <b>Parthia</b>, Armenia and the Satavahanas; tap one to highlight it.",
+      "A past capital on the Atlas now shows its name beside its square, and a year shows the borders of 31 December.",
+      "Around 100 CE Rome's border on the Atlas reaches the Rhine's mouth and Lower Nubia, and a small island belongs to the state around it.",
+      "<b>Find it</b> skips a past state whose land the map gives to another that year (Han in 7 CE, held by Xin) and deals the next one.",
+      "On a computer or tablet the <b>Atlas</b> now fills the whole page below the menu, as it already did on a phone.",
+      "<b>100 new India cards</b> across Buddhism and Jainism, India's other faiths, caste and society, and the economy, with 92 new glossary terms.",
+      "385 new glossary terms and better links on cards across many collections, among them India, Korea and Japan.",
+      "New pictures on 33 cards, new figures in the number section of 16 more, and the Gobi Desert's box gives its highest point and average temperature.",
+      "An Ancient Greece card's map now points at Mount Olympus.",
+      "The Grand Canal's map now draws the canal as a line from Beijing to Hangzhou instead of a dot.",
+      "<b>Graphs</b> on 227 World Geography country cards: a climate chart, a population pyramid, and religion and ethnic-group pies.",
+      "A figure written like 3.5M km² or 57.9 million km (36 million mi) now shows in one unit system only, as your Measurements setting asks.",
+      "Cards in the <b>Flags</b> collection now explain the flag itself — its history and meaning — with its own dates and sources (50 flags so far).",
       "Centuries are now written as numerals in card and glossary text: <b>19th-century</b>, never nineteenth-century.",
-      "<b>159 new glossary terms</b>, and new glossary links on 37 cards across a dozen collections, among them India, Korea and Japan.",
-      "Pictures on 17 cards and new figures in the number section of 16 cards.",
-      "A number section written in millions of miles now shows only the reader's own units, not both.",,
       "7 card maps now show the right year's borders, among them the Ming in 1421 and the Russian Empire at its greatest extent; 1 new map in India.",
       "The Great Wall's map now draws the wall's stretches as lines, and a China map no longer shows the Han in a year after it fell.",
       "A Roman card's <i>Jupiter</i> now opens the god, not the planet, and <i>talent</i> links to the weight only where it means one.",
@@ -58,7 +73,6 @@ window.CHANGELOG = [
       "On a phone, a place's drawer on the Atlas now opens just above the <b>timeline</b>, which stays in view; tap or drag it up for the cards.",
       "The Atlas timeline's back and forward arrows now move by the <b>years-per-second</b> setting; <b>[</b> and <b>]</b> still jump between changes.",
       "The Atlas no longer labels Mainland Southeast Asia, the Greater Sunda Islands or the Malay Archipelago.",
-      "Capital cities are named again on the Atlas's <b>Map</b> view.",
       "On a phone, a glossary entry opened from another now has a <b>back</b> button to return to the first.",
     ],
   },

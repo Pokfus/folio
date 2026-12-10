@@ -90,7 +90,7 @@ const zoomTrail = async (page, btn, n) => { const z = []; for (let i = 0; i < n;
 
   /* ---------------- a) a map card without WebGL2 ---------------- */
   sect("a) a map card (Texas) with no WebGL2: the still renderer draws it, and it zooms, turns and stops at 8");
-  let tint2d = 0;
+  let tint2d = 0, zoom2d = 0;
   {
     const { ctx, page } = await newPage(noGL);
     const gl = await page.evaluate(() => { const c = document.createElement("canvas"); return !!(c.getContext("webgl2") || c.getContext("webgl")); });
@@ -110,8 +110,13 @@ const zoomTrail = async (page, btn, n) => { const z = []; for (let i = 0; i < n;
     check("...and that tint is a TRANSLUCENT blend of TINT_SEL over the land (the land solved back out of the centre pixel is the engine's land colour)", px.landRGB && under.every((v, i) => Math.abs(v - px.landRGB[i]) < 8), `centre ${cen} → under ${under.map(Math.round)} vs land ${px.landRGB}`);
     // zoom: the buttons change view().zoom, and it stops at 8
     const v0 = await view(page);
+    zoom2d = v0.zoom;
+    /* 2026-12-10: the window opens JUST FITTING its state (atlas-windows.js fitView), which for this state is past the still renderer's ceiling of 8, so the window opens AT it:
+       one − press first, so the + presses have room to show the climb and the stop */
+    if (v0.zoom >= 8 - 1e-6) await zoomTrail(page, "out", 1);
+    const vIn = await view(page);
     const ins = await zoomTrail(page, "in", 7);
-    check("the + button raises the zoom", ins[0] > v0.zoom * 1.1, `${v0.zoom.toFixed(2)} → ${ins.map((z) => z.toFixed(2)).join(" → ")}`);
+    check("the + button raises the zoom", ins[0] > vIn.zoom * 1.1, `${vIn.zoom.toFixed(2)} → ${ins.map((z) => z.toFixed(2)).join(" → ")}`);
     const top = Math.max.apply(null, ins);
     check("...and the zoom STOPS at 8 on the still renderer (the last presses change nothing)", Math.abs(top - 8) < 1e-6 && Math.abs(ins[ins.length - 1] - ins[ins.length - 2]) < 1e-9, ins.map((z) => z.toFixed(2)).join(","));
     const outs = await zoomTrail(page, "out", 1);
@@ -260,9 +265,24 @@ const zoomTrail = async (page, btn, n) => { const z = []; for (let i = 0; i < n;
     await openCard(page, "geo-002", "v2");
     const h = await hostState(page);
     check("the window is data-map-engine=v2, ready, not failed", h.eng === "v2" && h.ready && !h.failed && !h.plain, JSON.stringify(h));
+    /* RELIEF AND BIOMES ARE ON IN A NEW READER'S WINDOW, NEVER ON THE STILL RENDERER (relief: 2026-11-22, atlas-embed.js `reliefSetting`, "no window switch and no saved
+       Atlas layers at all → relief ON in the windows"; biomes: 2026-12-05, docs/atlas.md §2 "Biomes", on by default; since 2026-12-04 the shaded place is a multiply over
+       the hillshade, Spotlight (7)). The control compared the engine's window with the still renderer's by the FLAT colour of the land and of the tint over it; with the
+       biome tint and the hillshade under both, the two checks below read land 1103, tint 0. So the control first asserts the default it found (both window switches on,
+       the flat land colour and the flat tint all but gone from the canvas), then switches the windows' own Relief and Biomes off (`AtlasEmbed.setWindowRelief` /
+       `setWindowBiome`, the two buttons' own calls) and compares like with like, as strictly as before. */
+    const bio = await page.evaluate(() => { const e = document.querySelector(".map-card"), b = e.querySelector(".mc-biome"), M = e._folioMap; return { button: !!b, pressed: b ? b.getAttribute("aria-pressed") : null, on: window.AtlasEmbed.biomeSetting(), spec: M.probe && M.probe() ? !!M.probe().spec.layers.biome : null, relief: window.AtlasEmbed.reliefSetting().on, specRelief: M.probe && M.probe() ? !!M.probe().spec.layers.relief : null }; });
+    const pxBio = await classify(page);
+    check("by default (a new reader) the window's Relief and Biomes switches are on and the land is drawn shaded, in its biomes: the flat land colour and the flat tint are all but gone", bio.button && bio.pressed === "true" && bio.on === true && bio.spec === true && bio.relief === true && bio.specRelief === true && pxBio.sea > 2000 && pxBio.land < 5000 && pxBio.tint < 3000, JSON.stringify({ bio, sea: pxBio.sea, land: pxBio.land, tint: pxBio.tint }));
+    const d0 = await page.evaluate(() => window.AtlasEmbed.stats().draws);
+    await page.evaluate(() => { window.AtlasEmbed.setWindowBiome(false); window.AtlasEmbed.setWindowRelief(false); });
+    await page.waitForFunction((n) => window.AtlasEmbed.stats().draws > n && document.querySelector(".map-card")._folioMap.settled(), d0, { timeout: 60000 }).catch(() => {});
+    await page.waitForTimeout(400);
     const px = await classify(page);
-    check("it draws sea, land and the tint (the same pixel reading as the still renderer's)", px.sea > 2000 && px.land > 5000 && px.tint > 3000, JSON.stringify({ sea: px.sea, land: px.land, tint: px.tint }));
-    check("...and its tint covers about the same area as the still renderer's (within 35 %)", tint2d > 0 && Math.abs(px.tint - tint2d) / tint2d < 0.35, `${px.tint} vs ${tint2d} on the still renderer`);
+    check("with the window's Relief and Biomes switched off it draws sea, land and the tint (the same pixel reading as the still renderer's)", px.sea > 2000 && px.land > 5000 && px.tint > 3000, JSON.stringify({ sea: px.sea, land: px.land, tint: px.tint }));
+    /* the two open at different zooms since the fit (2026-12-10): the still renderer stops at 8, so the area is compared at the still renderer's scale (area ∝ zoom²) */
+    const zGL = (await view(page)).zoom, tintAt2d = px.tint * Math.pow(zoom2d / zGL, 2);
+    check("...and its tint covers about the same area as the still renderer's, at the same scale (within 35 %)", tint2d > 0 && zoom2d > 0 && Math.abs(tintAt2d - tint2d) / tint2d < 0.35, `${Math.round(tintAt2d)} (${px.tint} at zoom ${zGL.toFixed(2)}) vs ${tint2d} on the still renderer at ${zoom2d.toFixed(2)}`);
     const ins = await zoomTrail(page, "in", 7);
     check("its zoom goes PAST 8 (the 8 ceiling is the still renderer's alone)", Math.max.apply(null, ins) > 8.5, ins.map((z) => z.toFixed(2)).join(","));
     await ctx.close();

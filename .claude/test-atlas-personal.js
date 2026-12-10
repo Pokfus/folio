@@ -23,7 +23,11 @@
      4  a sea a studied card discovered (the Aegean, gr-001) IS named in Personal; the river a studied card discovered (the Nile, eg-002) IS named in
         Personal for a reader who studied it, and a reader who did not sees the Nile's line but no name, while the Full Atlas names it for both
      5  the no-cards reader's Personal Atlas is land, water and the empty-state sentence: no name, no mark, no face
-     6  no console error on any of it
+     6  UNLINKED STATES (2026-12-05, the year audit of 100 CE; the owner: "add them, same grey, and selectable (i.e. highlighted), but not appearing in the Personal
+        Atlas"): a state no card links (history.bin `unlinked`, .claude/atlas-build/unlinked-series.json) — the Parthian Empire in 100 CE — is drawn and named on
+        the plain Map and in the Full Atlas in the one grey a card-linked state has, a tap on its land selects the whole of it (its slot colour, the outline, the
+        neighbour still grey) and its popup is its name with no card row; in the seeded reader's Personal Atlas it is not drawn, not named and not tappable
+     7  no console error on any of it
    Re-run after touching the Personal branch of atlas-worker.js's name passes, `aliveShown` in atlas.js, or atlas/study.js. */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path");
@@ -180,7 +184,50 @@ const YEARS = [-483, 2025];
     await shot(page, "personal-no-cards");
     allErrors.push(...errors); await ctx.close();
   }
-  console.log("\n\x1b[1m6) no console error\x1b[0m\n");
+  {
+    console.log("\n\x1b[1m6) a state no card links (the Parthian Empire, 100 CE): drawn, named and selectable on the Map and in the Full Atlas, its popup a name and no card row; absent from the Personal Atlas\x1b[0m\n");
+    const UNL = "pol:parthia", LINKED = "pol:kushan";
+    const HH = require("../atlas/atlas-format.js").read(new Uint8Array(fs.readFileSync(path.join(ROOT, "atlas/data/history.bin"))), { headerOnly: true }).header;
+    const SPEC = JSON.parse(fs.readFileSync(path.join(ROOT, ".claude/atlas-build/unlinked-series.json"), "utf8")).polities;
+    const ents = HH.entities.filter((e) => e.unlinked), ent = HH.entities.find((e) => e.id === UNL);
+    check("history.bin: every series of unlinked-series.json is a polity flagged `unlinked` with no card — " + ents.length + " of them, the Parthian Empire among them — and its header lists the same keys",
+      !!ent && !!ent.unlinked && ents.length === Object.keys(SPEC).length && ents.every((e) => e.kind === "polity" && !(e.cards || []).length && SPEC[e.id.slice(4)]) && JSON.stringify((HH.history.unlinked || []).slice().sort()) === JSON.stringify(Object.keys(SPEC).sort()), ents.length + " / " + Object.keys(SPEC).length);
+    check("no card's places name an unlinked state (card-places.js), so the Personal Atlas can never discover one", ents.every((e) => !(IDX.cardsOfPlace.get(e.id) || []).length));
+    const { ctx, page, errors } = await open(browser, READER);
+    const bb = await page.$eval(".atlas2", (e) => { const r = e.getBoundingClientRect(); return { x: r.left, y: r.top }; });
+    const tap = async (x, y) => { await page.mouse.click(bb.x + x, bb.y + y); await sleep(900); };
+    // a point of empty land where the ID pass answers the wanted state alone: clear of marks, names, controls and rivers
+    const findClear = (want) => A(page, (c, want) => { const [W, H] = c.frame(), ch = c.chromeRects(); const inChrome = (x, y) => ch.some((r) => x >= r[0] - 8 && x <= r[2] + 8 && y >= r[1] - 8 && y <= r[3] + 8); for (let y = 80; y < H * 0.7; y += 10) for (let x = 20; x < W - 20; x += 10) { if (inChrome(x, y) || c.study.near(x, y, false).length || c.hitAt(x, y).length) continue; const st = c.stackAt(x, y); if (st.length === 1 && st[0] === want) { const px = c.pixelAt(x, y); if (px && px[2] - px[0] > 40) continue; return [x, y]; } } return null; }, want);
+    const outline = () => page.evaluate(() => { const cv = document.querySelector(".atlas2-labels"), d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 200 && d[i] >= 250 && d[i + 1] >= 250 && d[i + 2] >= 250) n++; return n; });   // the selection's white outline on the label canvas (test-atlas-popups.js §12)
+    const histOK = () => page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.historyOK && c.historyOK(); }, null, { timeout: 120000 });
+    let clear = null;
+    for (const m of ["map", "full"]) {
+      await mode(page, m); await year(page, 100); await view(page, 54, 33, 5); await histOK(); await settle(page);   // the Iranian plateau in 100 CE: deep inside the Parthian Empire
+      await A(page, (c) => c.clearSelection()); await sleep(300); await settle(page);
+      const name = (await labels(page)).find((p) => p.id === UNL);
+      const fills = await A(page, (c, ids) => ids.map((id) => c.histFill(id)), [UNL, LINKED]);
+      check(m + ": the Parthian Empire is named on the map, and filled with the one grey a state a card links has (the Kushan Empire)", !!name && /parthian empire/i.test(name.text) && !!fills[0] && fills[0] === fills[1], JSON.stringify({ name: name && name.text, fills }));
+      clear = await findClear(UNL);
+      check(m + ": a point of empty land inside its face, where the ID pass answers the Parthian Empire alone — and it is tappable although no card links it", !!clear && await A(page, (c, id) => c.study.tappable(id), UNL), JSON.stringify(clear));
+      if (!clear) continue;
+      await tap(clear[0], clear[1]);
+      const s1 = await A(page, (c, ids) => ({ id: c.selectedId(), sel: c.selection(), card: c.card(), fills: ids.map((id) => c.histFill(id)) }), [UNL, LINKED]), ink = await outline();
+      const rows = await page.$$eval(".atlas2-card .atlas2-study-card", (as) => as.length), body = await page.$eval(".atlas2-card-body", (e) => e.children.length);
+      const shown = await page.$$eval(".atlas2-card *", (es) => [...new Set(es.filter((e) => e.getClientRects().length && !e.closest("[hidden]")).map((e) => e.tagName.toLowerCase() + (e.classList[0] ? "." + e.classList[0] : "")))]);
+      check(m + ": the tap selects the whole state — its own slot colour, the outline stroked, the linked neighbour still the grey", s1.id === UNL && s1.sel.ent >= 0 && s1.sel.rings > 0 && ink > 1500 && s1.fills[0] !== fills[0] && s1.fills[1] === fills[1], JSON.stringify({ id: s1.id, rings: s1.sel.rings, ink, fills: s1.fills }));
+      check(m + ": its popup is open with its name and NO card row — an empty body; only the head, the name and the close button show", s1.card.open && s1.card.id === UNL && s1.card.title === "Parthian Empire" && rows === 0 && body === 0 && shown.every((t) => /^(div\.atlas2-card-head|div\.atlas2-card-titles|h2\.atlas2-card-title|button\.atlas2-card-close|div\.atlas2-card-body|button\.atlas2-grip|i|svg|path|line)$/.test(t)), JSON.stringify({ card: s1.card, rows, body, shown }));
+      await shot(page, "unlinked-" + m);
+    }
+    // THE PERSONAL ATLAS, the seeded reader: not drawn, not named, not tappable
+    await A(page, (c) => c.clearSelection()); await sleep(200); await mode(page, "personal"); await histOK(); await settle(page);
+    const LP = await labels(page);
+    const p1 = await A(page, (c, a) => ({ tappable: c.study.tappable(a.id), stack: a.at ? c.stackAt(a.at[0], a.at[1]) : null, studied: c.study.summary().studiedCards }), { id: UNL, at: clear });
+    check("Personal, a reader with " + p1.studied + " studied cards: the Parthian Empire is not named, not drawn (no face under the same point) and not tappable", p1.studied > 0 && !LP.some((p) => p.id === UNL) && !p1.tappable && !!p1.stack && p1.stack.length === 0, JSON.stringify(p1));
+    if (clear) { await tap(clear[0], clear[1]); const s2 = await A(page, (c) => ({ id: c.selectedId(), card: c.card().open })); check("…and the same tap there does nothing: no selection, no popup", s2.id === null && !s2.card, JSON.stringify(s2)); }
+    await shot(page, "unlinked-personal");
+    allErrors.push(...errors); await ctx.close();
+  }
+  console.log("\n\x1b[1m7) no console error\x1b[0m\n");
   check("no console error", allErrors.length === 0, allErrors.slice(0, 5).join(" | "));
   await browser.close(); server.close();
   console.log(`\n${pass} passed, ${fail} failed`);
