@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"56097ec36746cd8c","counts":{"terms":1741,"points":1505,"countries":236,"windows":2636,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7edf96fe4c203802","counts":{"terms":1742,"points":1506,"countries":236,"windows":2637,"faces":442,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -33,6 +33,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"56097ec36746cd8c","counts":
 "Agri_Decumates":"pl:q396547",
 "Ahmedabad":"city:1159151433",
 "Ai-Khanoum":"pl:q857845",
+"Aichi_Prefecture":"adm1:jpn:jp-23",
 "Akita_Prefecture":"pl:q81863",
 "Aktau":"city:1159122651",
 "Alabama":"adm1:usa:us-al",
@@ -1784,6 +1785,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"56097ec36746cd8c","counts":
 "Agri_Decumates":[8.3,48.2,"region",0,0,0],
 "Ahmedabad":[72.578,23.032,"city",0,0,0],
 "Ai-Khanoum":[69.411,37.166,"site",0,0,0],
+"Aichi_Prefecture":[137.208,35.028,"admin1","adm1:jpn:jp-23",0,40,136.674,34.579,137.806,35.384],
 "Ajanta_Caves":[75.7,20.553,"coord",0,0,0],
 "Akbar's_tomb":[77.95,27.22,"coord",0,0,0],
 "Akhmim":[31.746,26.564,"coord",0,0,0],

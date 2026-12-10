@@ -24,7 +24,8 @@ and the facts grid, and 📖 **`docs/india-geography-card-plan.md`** is the clos
 admin-1 layer) — **read the sections each deck below points at before writing a card**. This file records only
 the running orders and the decisions particular to Japan.
 
-**Written so far: none.** The next card to write is the lowest `gjp-NNN` not in `data.js` — `gjp-001` Tokyo:
+**Written so far: six** — `gjp-501` Tokyo and the prefectures `gjp-001`–`gjp-005` (batch 1, below). The next card is
+the lowest `gjp-NNN` not in `data.js` — `gjp-006` Chiba:
 
     node .claude/next-cards.js gjp- 5
 
@@ -174,7 +175,11 @@ retitle a line in the same commit when research says so.
 
 ## Sourcing
 
-**Not measured at planning.** Run `node .claude/check-reach.js` before the first batch and record what answers here.
+**Measured 2026-12-10 (batch 1).** `stat.go.jp` answers and carries the facts grid: the 2020 census *Major Results*
+PDF (every prefecture and municipality) and the *Japan Statistical Yearbook 2027*, chapter 1 PDF (table 1-1, areas as of
+1 April 2026 from the GSI; table 1-10, the 1991–2020 normals of every prefectural capital's station — daily MEANS, not
+highs). `gsi.go.jp` and UNESCO's site do not answer. The prefectures' and Tokyo's English pages, J-STAGE and DOIs,
+Wikisource's 1911 Britannica, the IUCN World Heritage Outlook and `env.go.jp` answer. Was planned:
 Likely spines, to be checked rather than assumed: the Statistics Bureau of Japan (`stat.go.jp`, `e-stat.go.jp`) for
 population; the Geospatial Information Authority of Japan (`gsi.go.jp`) for areas, summit heights, lake areas and river
 lengths; the Japan Meteorological Agency (`jma.go.jp`) for the active volcanoes; the prefectures' own sites
@@ -191,6 +196,20 @@ Measured 2026-12-10: `Japan`, `Tokyo`, `Kyoto`, `Hokkaido`, `Fukuoka`, `Kamakura
 the city (or island) and the prefecture: read the existing term before keying a prefecture, and key the prefecture
 `Kyoto_Prefecture` etc. where the bare key is the city. Grep before every `add-glossary.js`, which overwrites in
 silence; the glossary carries both spellings as aliases where a macron differs (the history plan's rule).
+
+## As written: the batch log
+
+**Batch 1 (2026-12-10), `gjp-001`–`gjp-005`**: Tokyo, Kanagawa, Osaka, Aichi, Saitama.
+- **The facts grid** is `Kind | Capital | Population | Area` (Tokyo: `Seat | Shinjuku`), figures to three digits; Kind is
+  Metropolis, Urban prefecture (Osaka, Kyoto) or Prefecture. Population is S1 (2020 census), area the Yearbook's table 1-1.
+- **Answers**: `gjp-001` is *Tokyo* (added with `--allow-twin`: `gjp-501` answers Tokyo too — one is the shape, the other the
+  seat's dot); *Osaka Prefecture* and *Saitama Prefecture* where the bare name is the capital city; *Kanagawa*, *Aichi* bare.
+- **`gjp-001` does not repeat `gjp-501`**: no 1943 merger, Edo, 1923 or 1945 — its history is Musashi, the islands joining,
+  Tama's transfer in 1893 and Ogasawara; three of block 2's five sentences are Ogasawara's, for want of an opened source
+  on Tama's growth. No `map.zoom` was set: the window fits the whole shape, Ogasawara included — look at it before batch 2.
+- **Glossary**: `Osaka_Prefecture` and `Aichi_Prefecture` new; `Kanagawa_Prefecture`, `Saitama_Prefecture`, `Tokyo` existed.
+- **Dropped for want of an opened source**: the three unifiers (Aichi), the Chichibu Incident (Saitama), Expo 1970/2025 and
+  medieval Sakai (Osaka), Yokosuka's US base and the Tanzawa (Kanagawa), Ōta Dōkan and the 1964 Olympics (Tokyo).
 
 # The list
 

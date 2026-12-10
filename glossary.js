@@ -15322,7 +15322,9 @@ window.GLOSSARY = {
 "Nirukta": "",
 "Zij_as-Sindhind": "",
 "Raman_scattering": "",
-"Indian_Space_Research_Organisation": ""
+"Indian_Space_Research_Organisation": "",
+"Osaka_Prefecture": "",
+"Aichi_Prefecture": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -32921,7 +32923,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Nirukta": ["Yaska's Nirukta","Nirukta of Yaska"],
 "Zij_as-Sindhind": ["Zij al-Sindhind","Sindhind","Zij al-Sindh","Sindhind zij"],
 "Raman_scattering": ["Raman effect","Raman scattering"],
-"Indian_Space_Research_Organisation": ["ISRO","Indian Space Research Organisation"]
+"Indian_Space_Research_Organisation": ["ISRO","Indian Space Research Organisation"],
+"Osaka_Prefecture": ["Osaka Prefecture"],
+"Aichi_Prefecture": ["Aichi"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -48587,7 +48591,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Nirukta": ["text","linguistics","sanskrit","india"],
 "Zij_as-Sindhind": ["text","astronomy","mathematics","abbasid caliphate"],
 "Raman_scattering": ["concept","physics","optics","spectroscopy"],
-"Indian_Space_Research_Organisation": ["institution","space","technology","india"]
+"Indian_Space_Research_Organisation": ["institution","space","technology","india"],
+"Osaka_Prefecture": ["place","japan","prefecture","kansai"],
+"Aichi_Prefecture": ["place","geography","japan","prefecture","chubu"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
