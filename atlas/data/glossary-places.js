@@ -5,7 +5,7 @@
    centre, the registry kind ("coord" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0fca17c087a4535b","counts":{"terms":1732,"points":1496,"countries":236,"windows":2616,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"cf33832151997e0f","counts":{"terms":1733,"points":1497,"countries":236,"windows":2616,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1706,6 +1706,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0fca17c087a4535b","counts":
 "Yaroslavl":"adm1:rus:ru-yar",
 "Yaroslavl_Oblast":"adm1:rus:ru-yar",
 "Yauza_(river)":"pl:q1126808",
+"Ye_(Hebei)":"pl:q1274372",
 "Yekaterinburg":"city:1159150701",
 "Yellow_Sea":"sea:1159115999",
 "Yemen":"adm0:yem",
@@ -3788,7 +3789,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0fca17c087a4535b","counts":
 "Shanghai":[121.435,31.218,"city",0,0,0],
 "Shanghai_International_Settlement":[121.435,31.218,"coord",0,0,0],
 "Shangjing_Longquanfu":[129.142,44.131,"coord",0,0,0],
-"Shanhai_Pass":[119.776,39.979,"coord",0,0,0],
 "Shanxi":[112.389,37.759,"admin1","adm1:chn:cn-sx",0,11.12],
 "Shaoshan":[112.48,27.91,"town",0,0,0],
 "Shaqiu":[115.143,37.075,"coord",0,0,0],
@@ -4306,6 +4306,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0fca17c087a4535b","counts":
 "Yaroslavl":[39.255,57.733,"admin1","adm1:rus:ru-yar",0,28.36],
 "Yaroslavl_Oblast":[39.255,57.733,"admin1","adm1:rus:ru-yar",0,28.36],
 "Yauza_(river)":[37.64,55.747,"river",0,0,0],
+"Ye_(Hebei)":[114.4,36.275,"site",0,0,0],
 "Yekaterinburg":[60.598,56.852,"city",0,0,0],
 "Yellow_River":[119.162,37.763,"coord",0,0,0],
 "Yellow_Sea":[122.958,34.685,"sea",0,0,0],

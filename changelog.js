@@ -35,18 +35,20 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1604", released: "2026-12-10T03:27Z" };
+window.FOLIO_VERSION = { v: "1.1605", released: "2026-12-10T04:02Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-10",
-    t: "Centuries as numerals; 15 new glossary terms, pictures and maps",
+    t: "Centuries as numerals; 65 new glossary terms, pictures and maps",
     items: [
       "Centuries are now written as numerals in card and glossary text: <b>19th-century</b>, never nineteenth-century.",
-      "<b>15 new glossary terms</b>, and new glossary links on 5 cards in Ancient Rome, the United States, Russia and the Second World War.",
-      "Pictures on 3 cards and new figures in the date line of 5 cards in Ancient Rome, the United States, Russia and the Second World War.",
-      "4 card maps now show the right year's borders: Britain and Italy in 1940, Germany in 1919 and the Golden Horde at its height.",
-      "A Roman card's <i>Jupiter</i> now opens the god, not the planet.",
+      "<b>65 new glossary terms</b>, and new glossary links on 15 cards in Ancient Rome, the United States, Russia, the Second World War, China, Japan and Biology.",
+      "Pictures on 9 cards and new figures in the date line of 9 cards in seven collections.",
+      "6 card maps now show the right year's borders, among them the Ming in 1421 and the Kamakura shogunate in 1199.",
+      "The Great Wall's map now draws the wall's stretches as lines, and a China map no longer shows the Han in a year after it fell.",
+      "A Roman card's <i>Jupiter</i> now opens the god, not the planet, and <i>talent</i> links to the weight only where it means one.",
+      "A card whose answer is not a title is no longer shown in italics.",
     ],
   },
   {
