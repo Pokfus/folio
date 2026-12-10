@@ -272,6 +272,7 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     /* Phase 4b (the v1 Find-it rows with no engine twin): the reveal panel is gone (Oct 2026): a round ends on the question's own card and the Next button is the way on */
     check("a round ends on the question's own card — no reveal panel any more — with Next the way on", (await page.$("#fiReveal")) === null && (await page.$$(".fi2-reveal-head, .fi2-reveal-go")).length === 0 && (await page.isVisible("#mgNext")));
     await page.click("#mgNext"); await sleep(600);
+    await page.waitForFunction(() => document.querySelector("#mgQ").textContent !== "…", null, { timeout: 30000 }).catch(() => {});   // an area round is checked against the whole history before its question shows (atlas-windows.js fi2AreaSound, 2026-12-10)
     // round 2: an area round — the board is the year's states; a tap at the area's own centre in that year
     const r2 = (await page.evaluate(() => { const h = [...document.querySelectorAll("*")].find((e) => e._finditApi); const r = h._finditApi.rounds()[1]; return { lon: r.lon, lat: r.lat, slugs: r.slugs, shown: r.shown, n: r.n }; }));
     check("an area round reads \"as it stood in <year>\" and the cartouche says FULL ATLAS · <year>", /as it stood in/.test(await page.textContent("#mgQ")) && /^FULL ATLAS · /.test(await page.textContent("#mapCartouche")), (await page.textContent("#mgQ")) + " / " + (await page.textContent("#mapCartouche")));

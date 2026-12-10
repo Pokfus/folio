@@ -16,6 +16,8 @@
      anchors    (2026-10-18) every area place a card links (a region, an island, a sea, a lake …) has its label anchor inside the area the linking card
                 draws, or within 25 km of its outline or of the locator's own coordinate (lib/place-anchors.js); an exception is an `allow` entry with a
                 reason in place-anchors.json, a decision of the owner's. The gazetteer's own label points are listed, not gated
+     years      (2026-12-05) every `years` entry, a row's or the side table's for a gazetteer settlement, is what lib/place-years.js generates from the cache's
+                `dates` with place-years.json's overrides (each with a source URL and the day it was checked; a drop with a note), or a hand row's own
      size       the file is under 0.3 MB (decimal), so the registry's two files stay under 0.9 MB together */
 "use strict";
 const fs = require("fs"), path = require("path");
@@ -80,6 +82,39 @@ for (const r of rows) { const it = items[r.qid]; if (!it) { unchecked.push(r.id)
 unchecked.length ? bad("every row's item is in the Wikidata cache", unchecked.length + ": " + unchecked.slice(0, 5).join(", ")) : ok("every row's item is in the Wikidata cache", rows.length + " items, retrieved " + (cache.retrieved || "never"));
 far.length ? bad("every row's `at` is the item's coordinate (within 1 km)", far.slice(0, 5).join("; ")) : ok("every row's `at` is the item's coordinate (within 1 km)");
 noClass.length ? bad("every row's item carries classes", noClass.slice(0, 5).join(", ")) : ok("every row's item carries classes");
+/* THE YEARS (2026-12-05): every `years` entry — a row's column, or the table's side table for a gazetteer settlement — is what lib/place-years.js generates from the
+   cache's `dates` with place-years.json's overrides, or a hand row's own with its reason; [from, to], a non-zero integer or null a side, never both null, from ≤ to */
+{
+  const spec = B.loadSpec().rows || {}, ov = B.loadYears();
+  const shape = (y) => Array.isArray(y) && y.length === 2 && y.every((v) => v === null || (Number.isInteger(v) && v !== 0)) && (y[0] !== null || y[1] !== null) && (y[0] === null || y[1] === null || y[0] <= y[1]);
+  let PYR = null; try { PYR = B.placeYears(rows.map((r) => ({ id: r.id, kind: r.kind, sub: r.sub || "", qid: r.qid, years: (spec[r.id] && spec[r.id].years) || null })), cache, ov, B.loadSecond()); } catch (e) { bad("the years generate (place-years.json is well-formed)", e.message); }
+  if (PYR) {
+    const wrong = [];
+    for (const r of rows) {
+      const hand = spec[r.id] && spec[r.id].years, want = hand || PYR.rows.get(r.id) || null, have = r.years || null;
+      if (have && !shape(have)) wrong.push(r.id + " is not [from, to]");
+      else if (JSON.stringify(have) !== JSON.stringify(want)) wrong.push(r.id + " has " + JSON.stringify(have) + ", the build gives " + JSON.stringify(want));
+      if (hand && !spec[r.id].yearsReason) wrong.push(r.id + " is a hand row without a yearsReason");
+    }
+    const side = P.table.years || {};
+    for (const [id, y] of Object.entries(side)) { if (!gzId.has(id) || !/^city:/.test(id)) wrong.push(id + " is not a gazetteer settlement"); else if (!shape(y)) wrong.push(id + " is not [from, to]"); else if (JSON.stringify(y) !== JSON.stringify(PYR.gaz[id] || null)) wrong.push(id + " differs from the build"); }
+    for (const id of Object.keys(PYR.gaz)) if (!side[id]) wrong.push(id + " is missing from the side table");
+    if (JSON.stringify(P.table.tradition || []) !== JSON.stringify(PYR.tradition)) wrong.push("the tradition list differs");
+    if (JSON.stringify(P.table.how || {}) !== JSON.stringify(PYR.how)) wrong.push("the `how` codes differ");
+    if (JSON.stringify(P.table.attested || []) !== JSON.stringify(PYR.attested)) wrong.push("the attested list differs");
+    const unsourced = Object.entries(ov).filter(([, o]) => (o.drop || o.second ? !o.note : !/^https?:\/\/\S+$/.test(String(o.source || "")) || !o.checked)).map(([q]) => q);
+    wrong.length ? bad("every years entry is generated or overridden, [from, to] with from ≤ to", wrong.length + ": " + wrong.slice(0, 5).join("; ")) : ok("every years entry is generated or overridden, [from, to] with from ≤ to", rows.filter((r) => r.years).length + " rows, " + Object.keys(side).length + " gazetteer settlements, " + PYR.tradition.length + " traditional");
+    /* THE SECOND SOURCES (2026-12-06): place-dates.json is exactly what build-place-dates.js generates from the cards, the Wikidata cache and the Pleiades cache
+       (so a card dated before a place's second-source start, or a changed founding row, cannot go unseen), and every start it gives stands in no linked card's way */
+    try {
+      const D = require("./build-place-dates.js"), g = D.generate(), have = fs.existsSync(D.TARGET) ? fs.readFileSync(D.TARGET, "utf8") : "";
+      have === g.body ? ok("place-dates.json (the second sources of a first year) is in step with the cards and the caches", JSON.stringify(g.t.counts)) : bad("place-dates.json (the second sources of a first year) is in step with the cards and the caches", "it lags — run: node .claude/atlas-build/build-place-dates.js --install && node .claude/atlas-build/build-places.js --install");
+      const hdr = JSON.parse((/^\/\* sources: (.*) \*\/$/m.exec(fs.readFileSync(B.TARGET, "utf8")) || [0, "[]"])[1]), lic = g.t.counts.pleiades && !hdr.some((x) => x.id === "pleiades-places" && x.licence === "CC-BY-3.0" && x.sha256);
+      lic ? bad("a Pleiades start is credited in the file's sources header (CC BY 3.0, the dump's sha256)", "no pleiades-places source") : ok("a Pleiades start is credited in the file's sources header (CC BY 3.0, the dump's sha256)", g.t.counts.pleiades + " starts");
+    } catch (e) { bad("place-dates.json generates", e.message); }
+    unsourced.length ? bad("every override carries a source URL and the day it was checked (a drop: a note)", unsourced.join(", ")) : ok("every override carries a source URL and the day it was checked (a drop: a note)", Object.keys(ov).length + " overrides");
+  }
+}
 /* the area places' label anchors (2026-10-18): a region matched to a homonym stands in the wrong country */
 {
   const A = require("./lib/place-anchors.js");

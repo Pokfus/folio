@@ -142,7 +142,7 @@ function build() {
     const spec = JSON.parse(fs.readFileSync(path.join(ROOT, ".claude", "polity-spec.json"), "utf8")).polities;
     const PN = (() => { const g = {}; new Function("window", fs.readFileSync(path.join(ROOT, "atlas", "data", "polity-names.js"), "utf8"))(g); return g.ATLAS_POLITY_NAMES.names; })();
     const nameAt = (e, y) => { const r = (PN[e.id] || []).find((q) => q[0] <= y && y <= q[1]); return r ? r[2] : e.name; };
-    const isState = (e) => e.kind === "polity" && !((spec[e.id.replace(/^pol:/, "")] || {}).snapshot);
+    const isState = (e) => e.kind === "polity" && !e.unlinked && !((spec[e.id.replace(/^pol:/, "")] || {}).snapshot);   // an unlinked state (unlinked-series.json, 2026-12-05) is no question either
     const out = layers[PL.layer] = {}, nb = {}, rowOf = new Map();
     for (const e of H.entities) {
       if (!isState(e)) continue;
@@ -165,7 +165,7 @@ function build() {
       const ownerOf = (st) => { const o = H.entities[st[0]]; return o.kind === "polity" ? [o] : o.kind === "contested" || o.kind === "nested" ? (o.partners || []).slice(0, o.kind === "nested" ? 1 : 9).map((pid) => H.entities.find((q) => q.id === pid)).filter(Boolean) : []; };
       const mine = new Set(); for (const st of alive) if (ownerOf(st).some((o) => o.id === id)) for (const a of arcsOf(st[3])) mine.add(a);
       const n = new Set();
-      for (const st of alive) { const os = ownerOf(st).filter((o) => o.id !== id && o.kind === "polity"); if (!os.length) continue; let touch = false; for (const a of arcsOf(st[3])) if (mine.has(a)) { touch = true; break; } if (touch) for (const o of os) n.add(nameAt(o, r.year)); }
+      for (const st of alive) { const os = ownerOf(st).filter((o) => o.id !== id && o.kind === "polity" && !o.unlinked);   /* an unlinked state is not drawn in the window (2026-12-05), so the sentence does not name it */ if (!os.length) continue; let touch = false; for (const a of arcsOf(st[3])) if (mine.has(a)) { touch = true; break; } if (touch) for (const o of os) n.add(nameAt(o, r.year)); }
       nb[r.key] = [...n].sort((a, b) => a.localeCompare(b));
     }
     dots[PL.layer] = {};
