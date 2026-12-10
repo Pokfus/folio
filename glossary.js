@@ -15110,7 +15110,18 @@ window.GLOSSARY = {
 "Otrar": "",
 "Treaty_of_Karlowitz": "",
 "William_of_Rubruck": "",
-"Ögedei_Khan": ""
+"Ögedei_Khan": "",
+"Antiochus_of_Syracuse": "",
+"Book_of_Exodus": "",
+"Gnaeus_Flavius": "",
+"Institutes_(Justinian)": "",
+"King_Zhuangxiang_of_Qin": "",
+"Mercury_(element)": "",
+"Oenotrians": "",
+"Po_(river)": "",
+"Sextus_Pomponius": "",
+"Strait_of_Sicily": "",
+"Yuelu_Academy_Qin_slips": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22312,7 +22323,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Grand_National_Assembly_of_Turkey": "1920",
 "Treaty_of_Karlowitz": "1699",
 "William_of_Rubruck": "fl. 1253–1255",
-"Ögedei_Khan": "1185–1241"
+"Ögedei_Khan": "1185–1241",
+"Antiochus_of_Syracuse": "fl. c. 420 BCE",
+"Institutes_(Justinian)": "533 CE",
+"King_Zhuangxiang_of_Qin": "r. 250–247 BCE",
+"Sextus_Pomponius": "2nd century CE",
+"Yuelu_Academy_Qin_slips": "3rd century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32523,7 +32539,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Osman_I": ["Osman Gazi"],
 "Treaty_of_Karlowitz": ["Karlowitz","Peace of Karlowitz"],
 "William_of_Rubruck": ["Rubruck"],
-"Ögedei_Khan": ["Ögedei","Ogedei"]
+"Ögedei_Khan": ["Ögedei","Ogedei"],
+"Institutes_(Justinian)": ["Institutes of Justinian","Justinian's Institutes","Justinian’s Institutes"],
+"King_Zhuangxiang_of_Qin": ["King Zhuangxiang"],
+"Mercury_(element)": ["mercury"],
+"Oenotrians": ["Oenotria"],
+"Po_(river)": ["river Po","River Po","Po river","Po River"],
+"Yuelu_Academy_Qin_slips": ["Yuelu manuscripts"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -32859,7 +32881,8 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Trier": true,
 "Glaucon": true,
 "Speusippus": true,
-"United_States_House_of_Representatives": true
+"United_States_House_of_Representatives": true,
+"Mercury_(element)": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -47973,7 +47996,18 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Otrar": ["city","silk road","central asia","kazakhstan","mongol empire"],
 "Treaty_of_Karlowitz": ["treaty","ottoman empire","habsburg monarchy","hungary","17th century"],
 "William_of_Rubruck": ["explorer","franciscan","mongol empire","travel writing","13th century"],
-"Ögedei_Khan": ["mongol empire","ruler","khan","13th century","history"]
+"Ögedei_Khan": ["mongol empire","ruler","khan","13th century","history"],
+"Antiochus_of_Syracuse": ["person","historian","history","greece","sicily"],
+"Book_of_Exodus": ["text","religion","bible","judaism","egypt"],
+"Gnaeus_Flavius": ["person","law","history","rome","republic"],
+"Institutes_(Justinian)": ["text","law","history","rome","byzantine empire"],
+"King_Zhuangxiang_of_Qin": ["person","ruler","history","china","qin dynasty"],
+"Mercury_(element)": ["science","chemistry","element","mineral","medicine"],
+"Oenotrians": ["people","history","italy","greece","iron age"],
+"Po_(river)": ["place","geography","river","italy","rome"],
+"Sextus_Pomponius": ["person","law","history","rome","literature"],
+"Strait_of_Sicily": ["place","geography","sea","strait","mediterranean"],
+"Yuelu_Academy_Qin_slips": ["text","law","history","china","qin dynasty"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
