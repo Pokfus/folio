@@ -29,7 +29,8 @@ deck's term, and when the engine cannot draw (the bundle refused; no WebGL2 for 
   and the year after its last; the area in a year is the sum of `faceKm2` over its own faces alive then, a `contested:` face it
   shares at half, a `nested:` face it owns in full; the first year that attains the maximum wins. The centre is the area-weighted
   mean of the faces' `faceAnchor`s, the zoom frames their vertices (a face under 2 % of the total, an outlying island, does not
-  widen the frame; a face is never framed closer than zoom 40).
+  widen the frame; a face is never framed closer than zoom 40). Since 2026-12-10 a face's row also carries that frame, `[west, south, east, north]`,
+  and the window opens JUST FITTING it (`fitView`, docs/atlas-v2-card-windows.md "The opening view just fits"); the zoom is a fallback.
 * **Which terms**: the input file's 211 pins; a term whose tags make it a location (`locationClass` in the builder: the place tags,
   and the state/people tags when it joins a face; any event / person / thing tag excludes it) and that is the ANSWER of a card —
   or the name of a card's locator — whose `places` carry a registry row NAMED for it (tier 2); or whose such cards agree on one
