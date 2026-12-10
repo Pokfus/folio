@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"3c9e4020831e737c","counts":{"terms":1744,"points":1508,"countries":236,"windows":2638,"faces":444,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"66ba0d4b0b0ec344","counts":{"terms":1746,"points":1510,"countries":236,"windows":2640,"faces":446,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -614,6 +614,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"3c9e4020831e737c","counts":
 "Hyderabad":"city:1159151407",
 "Hyōgo_Prefecture":"adm1:jpn:jp-28",
 "Hōryū-ji":"pl:q261932",
+"Ibaraki_Prefecture":"adm1:jpn:jp-08",
 "Iberia":"reg:1159104343",
 "Iceland":"adm0:isl",
 "Idaean_Cave":"pl:q935991",
@@ -959,6 +960,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"3c9e4020831e737c","counts":
 "Mississippi_(state)":"adm1:usa:us-ms",
 "Missouri_(state)":"adm1:usa:us-mo",
 "Mittelbau-Dora_concentration_camp":"pl:q684424",
+"Miyagi_Prefecture":"adm1:jpn:jp-04",
 "Mochlos":"pl:q25094151",
 "Moesia":"pl:q199499",
 "Mogadishu":"city:1159150715",
@@ -2674,6 +2676,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"3c9e4020831e737c","counts":
 "Hyōgo_Prefecture":[134.764,35.052,"admin1","adm1:jpn:jp-28",0,40,134.257,34.191,135.449,35.672],
 "Hōryū-ji":[135.734,34.614,"site",0,0,0],
 "Ibadat_Khana":[77.661,27.091,"coord",0,0,0],
+"Ibaraki_Prefecture":[140.24,36.131,"admin1","adm1:jpn:jp-08",0,40,139.654,35.733,140.86,36.927],
 "Iberia":[-4.506,39.971,"region",0,0,0],
 "Iceland":[-18.67,64.78,"country","adm0:isl",0,14.67,-24.54,63.4,-13.5,66.54],
 "Idaean_Cave":[24.829,35.208,"site",0,0,0],
@@ -3202,6 +3205,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"3c9e4020831e737c","counts":
 "Missouri_River":[-90.12,38.814,"coord",0,0,0],
 "Mitanni":[39.497,35.912,"polity","pol:mitanni",-1500,9.88,35.771,34.165,44.357,38.158],
 "Mittelbau-Dora_concentration_camp":[10.749,51.535,"town",0,0,0],
+"Miyagi_Prefecture":[140.92,38.591,"admin1","adm1:jpn:jp-04",0,40,140.27,37.77,141.674,38.99],
 "Mochlos":[25.907,35.187,"island",0,0,0],
 "Moesia":[21.13,43.96,"region",0,0,0],
 "Mogadishu":[45.365,2.069,"capital",0,0,0],

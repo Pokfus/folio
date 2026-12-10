@@ -24,8 +24,8 @@ and the facts grid, and 📖 **`docs/india-geography-card-plan.md`** is the clos
 admin-1 layer) — **read the sections each deck below points at before writing a card**. This file records only
 the running orders and the decisions particular to Japan.
 
-**Written so far: eleven** — `gjp-501` Tokyo and the prefectures `gjp-001`–`gjp-010` (batches 1–2, below). The next
-card is the lowest `gjp-NNN` not in `data.js` — `gjp-011` Ibaraki:
+**Written so far: 16** — `gjp-501` Tokyo and the prefectures `gjp-001`–`gjp-015` (batches 1–3, below). The next
+card is the lowest `gjp-NNN` not in `data.js` — `gjp-016` Nagano:
 
     node .claude/next-cards.js gjp- 5
 
@@ -220,6 +220,16 @@ silence; the glossary carries both spellings as aliases where a macron differs (
 - **Dropped for want of an opened source**: Kasori and the Chiba clan (Chiba), Ōwada no tomari and the Rokkō range (Hyōgo),
   Daisetsuzan and the battle of Hakodate (Hokkaido), Okinoshima and the 1876 merger (Fukuoka), tea and the Tōkai
   earthquake risk (Shizuoka; tea because Kagoshima passed Shizuoka in 2024–25).
+
+**Batch 3 (2026-12-10), `gjp-011`–`gjp-015`**: Ibaraki, Hiroshima Prefecture, Kyoto Prefecture, Miyagi, Niigata Prefecture.
+- **The Yearbook citation names table 1-3 where a card gives an island's area** (`gjp-012`; `gjp-001` corrected after the
+  fact): "tables 1-1, 1-3 and 1-10".
+- **The city's own story is kept to a sentence** on Hiroshima (the bombing) and Kyoto (Heian-kyō, 1,100 years): both belong
+  to the capital cards `gjp-512` / `gjp-513`.
+- **Glossary**: `Ibaraki_`, `Hiroshima_`, `Kyoto_`, `Miyagi_` and `Niigata_Prefecture` new (`Kyoto` is the city).
+- **Dropped for want of an opened source**: Kashima Shrine and the Tengu rising (Ibaraki), Mōri Motonari by name and Mazda
+  (Hiroshima), the Ōnin War (Kyoto), Taga Castle's Emishi frontier and the 1876 borders (Miyagi), the 1858 treaty and 1869
+  opening of Niigata's port (Niigata).
 
 # The list
 

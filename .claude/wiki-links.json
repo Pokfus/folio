@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-10T19:56Z",
+ "generated": "2026-12-10T21:27Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9641,
+  "ok": 9644,
   "redirect-broader": 921,
   "redirect-variant": 525,
   "section-redirect": 203,
   "disambiguation": 159,
   "none": 1021,
-  "disambig-resolved": 109,
+  "disambig-resolved": 111,
   "list-page": 5,
   "search-match": 10,
   "no-article": 8
@@ -98196,6 +98196,43 @@
    "answer": "Shizuoka Prefecture",
    "title": "Shizuoka Prefecture",
    "url": "https://en.wikipedia.org/wiki/Shizuoka_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-011": {
+   "answer": "Ibaraki",
+   "title": "Ibaraki Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Ibaraki_Prefecture",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Ibaraki"
+  },
+  "gjp-012": {
+   "answer": "Hiroshima Prefecture",
+   "title": "Hiroshima Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-013": {
+   "answer": "Kyoto Prefecture",
+   "title": "Kyoto Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Kyoto_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-014": {
+   "answer": "Miyagi",
+   "title": "Miyagi Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Miyagi_Prefecture",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Miyagi"
+  },
+  "gjp-015": {
+   "answer": "Niigata Prefecture",
+   "title": "Niigata Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Niigata_Prefecture",
    "via": "glossary",
    "status": "ok"
   }
