@@ -14511,7 +14511,14 @@ window.GLOSSARY = {
 "Allegory_of_the_cave": "",
 "Form_of_the_Good": "",
 "Glaucon": "",
-"Speusippus": ""
+"Speusippus": "",
+"Big_Cypress_National_Preserve": "",
+"Biscayne_National_Park": "",
+"Canaveral_National_Seashore": "",
+"Castillo_de_San_Marcos": "",
+"Dry_Tortugas_National_Park": "",
+"Fort_Matanzas_National_Monument": "",
+"Gulf_Islands_National_Seashore": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21539,7 +21546,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dionysius_I_of_Syracuse": "ruled 405 – 367 BCE",
 "Hermippus_of_Smyrna": "fl. late 3rd century BCE",
 "Jerome": "c. 340–420 CE",
-"Maximinus_Daza": "c. 270–313 CE"
+"Maximinus_Daza": "c. 270–313 CE",
+"Big_Cypress_National_Preserve": "1974",
+"Biscayne_National_Park": "1980",
+"Canaveral_National_Seashore": "1975",
+"Castillo_de_San_Marcos": "1672–1695",
+"Dry_Tortugas_National_Park": "1992",
+"Fort_Matanzas_National_Monument": "1740–1742",
+"Gulf_Islands_National_Seashore": "1971"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31335,7 +31349,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Academus": ["Hecademus"],
 "Adeimantus_of_Collytus": ["Adeimantus"],
 "Allegory_of_the_cave": ["allegory of the cave","Plato's cave","cave allegory"],
-"Form_of_the_Good": ["Form of the Good"]
+"Form_of_the_Good": ["Form of the Good"],
+"Big_Cypress_National_Preserve": ["Big Cypress"],
+"Castillo_de_San_Marcos": ["Fort Marion"],
+"Dry_Tortugas_National_Park": ["Dry Tortugas"],
+"Fort_Matanzas_National_Monument": ["Fort Matanzas"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46181,7 +46199,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Allegory_of_the_cave": ["concept","philosophy","greece","classical"],
 "Form_of_the_Good": ["concept","philosophy","greece","classical"],
 "Glaucon": ["person","philosophy","greece","athens","classical"],
-"Speusippus": ["person","philosophy","greece","athens","classical"]
+"Speusippus": ["person","philosophy","greece","athens","classical"],
+"Big_Cypress_National_Preserve": ["place","conservation","national parks","wetland","florida","united states"],
+"Biscayne_National_Park": ["place","conservation","national parks","sea","florida","united states"],
+"Canaveral_National_Seashore": ["place","conservation","national parks","coast","florida","united states"],
+"Castillo_de_San_Marcos": ["building","architecture","colonial america","spain","florida","united states"],
+"Dry_Tortugas_National_Park": ["place","conservation","national parks","island","florida","united states"],
+"Fort_Matanzas_National_Monument": ["building","colonial america","spain","fortification","florida","united states"],
+"Gulf_Islands_National_Seashore": ["place","conservation","national parks","coast","florida","united states"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
