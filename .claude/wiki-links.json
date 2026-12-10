@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-10T04:30Z",
+ "generated": "2026-12-10T07:20Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9553,
-  "redirect-broader": 907,
-  "redirect-variant": 517,
+  "ok": 9633,
+  "redirect-broader": 921,
+  "redirect-variant": 522,
   "section-redirect": 203,
   "disambiguation": 159,
   "none": 1021,
-  "disambig-resolved": 108,
+  "disambig-resolved": 109,
   "list-page": 5,
   "search-match": 10,
   "no-article": 8
@@ -97398,6 +97398,726 @@
    "url": "https://en.wikipedia.org/wiki/Sanskritisation",
    "via": "glossary",
    "status": "ok"
+  },
+  "in-961": {
+   "answer": "Barabar Caves",
+   "title": "Barabar Caves",
+   "url": "https://en.wikipedia.org/wiki/Barabar_Caves",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-962": {
+   "answer": "Kalighat painting",
+   "title": "Kalighat painting",
+   "url": "https://en.wikipedia.org/wiki/Kalighat_painting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-963": {
+   "answer": "Bagh Caves",
+   "title": "Bagh Caves",
+   "url": "https://en.wikipedia.org/wiki/Bagh_Caves",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-964": {
+   "answer": "Hamzanama",
+   "title": "Hamzanama",
+   "url": "https://en.wikipedia.org/wiki/Hamzanama",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-965": {
+   "answer": "Rajput painting",
+   "title": "Rajput painting",
+   "url": "https://en.wikipedia.org/wiki/Rajput_painting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-966": {
+   "answer": "Pahari painting",
+   "title": "Pahari painting",
+   "url": "https://en.wikipedia.org/wiki/Pahari_painting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-967": {
+   "answer": "Company painting",
+   "title": "Company style",
+   "url": "https://en.wikipedia.org/wiki/Company_style",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Company painting"
+  },
+  "in-968": {
+   "answer": "Bengal School of Art",
+   "title": "Bengal School of Art",
+   "url": "https://en.wikipedia.org/wiki/Bengal_School_of_Art",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-969": {
+   "answer": "Progressive Artists' Group",
+   "title": "Bombay Progressive Artists' Group",
+   "url": "https://en.wikipedia.org/wiki/Bombay_Progressive_Artists'_Group",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Progressive Artists' Group"
+  },
+  "in-970": {
+   "answer": "Nastaliq",
+   "title": "Nastaliq",
+   "url": "https://en.wikipedia.org/wiki/Nastaliq",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-971": {
+   "answer": "Kundan",
+   "title": "Kundan",
+   "url": "https://en.wikipedia.org/wiki/Kundan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-972": {
+   "answer": "Bidriware",
+   "title": "Bidriware",
+   "url": "https://en.wikipedia.org/wiki/Bidriware",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-973": {
+   "answer": "Mughal gardens",
+   "title": "Mughal garden",
+   "url": "https://en.wikipedia.org/wiki/Mughal_garden",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Mughal gardens"
+  },
+  "in-974": {
+   "answer": "Indian classical music",
+   "title": "Indian classical music",
+   "url": "https://en.wikipedia.org/wiki/Indian_classical_music",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-975": {
+   "answer": "Raga",
+   "title": "Raga",
+   "url": "https://en.wikipedia.org/wiki/Raga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-976": {
+   "answer": "Tala",
+   "title": "Tala (music)",
+   "url": "https://en.wikipedia.org/wiki/Tala_(music)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-977": {
+   "answer": "Hindustani classical music",
+   "title": "Hindustani classical music",
+   "url": "https://en.wikipedia.org/wiki/Hindustani_classical_music",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-978": {
+   "answer": "Carnatic music",
+   "title": "Carnatic music",
+   "url": "https://en.wikipedia.org/wiki/Carnatic_music",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-979": {
+   "answer": "Sitar",
+   "title": "Sitar",
+   "url": "https://en.wikipedia.org/wiki/Sitar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-980": {
+   "answer": "Qawwali",
+   "title": "Qawwali",
+   "url": "https://en.wikipedia.org/wiki/Qawwali",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-921": {
+   "answer": "Prakrit",
+   "title": "Prakrit",
+   "url": "https://en.wikipedia.org/wiki/Prakrit",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-922": {
+   "answer": "Pali",
+   "title": "Pali",
+   "url": "https://en.wikipedia.org/wiki/Pali",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-923": {
+   "answer": "Apabhramsha",
+   "title": "Apabhraṃśa",
+   "url": "https://en.wikipedia.org/wiki/Apabhra%E1%B9%83%C5%9Ba",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Apabhramsha"
+  },
+  "in-924": {
+   "answer": "Sanskrit literature",
+   "title": "Sanskrit literature",
+   "url": "https://en.wikipedia.org/wiki/Sanskrit_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-925": {
+   "answer": "Sanskrit drama",
+   "title": "Indian classical drama",
+   "url": "https://en.wikipedia.org/wiki/Indian_classical_drama",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Sanskrit drama"
+  },
+  "in-926": {
+   "answer": "Rasa",
+   "title": "Rasa (aesthetics)",
+   "url": "https://en.wikipedia.org/wiki/Rasa_(aesthetics)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-927": {
+   "answer": "Panchatantra",
+   "title": "Panchatantra",
+   "url": "https://en.wikipedia.org/wiki/Panchatantra",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-928": {
+   "answer": "Jataka tales",
+   "title": "Jataka tales",
+   "url": "https://en.wikipedia.org/wiki/Jataka_tales",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-929": {
+   "answer": "Tamil",
+   "title": "Tamil language",
+   "url": "https://en.wikipedia.org/wiki/Tamil_language",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Tamil"
+  },
+  "in-930": {
+   "answer": "Sangam literature",
+   "title": "Sangam literature",
+   "url": "https://en.wikipedia.org/wiki/Sangam_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-931": {
+   "answer": "Tirukkural",
+   "title": "Kural",
+   "url": "https://en.wikipedia.org/wiki/Kural",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Tirukkural"
+  },
+  "in-932": {
+   "answer": "Naalayira Divya Prabandham",
+   "title": "Naalayira Divya Prabandham",
+   "url": "https://en.wikipedia.org/wiki/Naalayira_Divya_Prabandham",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-933": {
+   "answer": "Kannada literature",
+   "title": "Kannada literature",
+   "url": "https://en.wikipedia.org/wiki/Kannada_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-934": {
+   "answer": "Telugu literature",
+   "title": "Telugu literature",
+   "url": "https://en.wikipedia.org/wiki/Telugu_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-935": {
+   "answer": "Malayalam literature",
+   "title": "Malayalam literature",
+   "url": "https://en.wikipedia.org/wiki/Malayalam_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-936": {
+   "answer": "Marathi literature",
+   "title": "Marathi literature",
+   "url": "https://en.wikipedia.org/wiki/Marathi_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-937": {
+   "answer": "Bengali literature",
+   "title": "Bengali literature",
+   "url": "https://en.wikipedia.org/wiki/Bengali_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-938": {
+   "answer": "Hindi",
+   "title": "Hindi",
+   "url": "https://en.wikipedia.org/wiki/Hindi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-939": {
+   "answer": "Braj Bhasha",
+   "title": "Braj Bhasha",
+   "url": "https://en.wikipedia.org/wiki/Braj_Bhasha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-940": {
+   "answer": "Tulsidas",
+   "title": "Tulsidas",
+   "url": "https://en.wikipedia.org/wiki/Tulsidas",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-941": {
+   "answer": "Urdu literature",
+   "title": "Urdu literature",
+   "url": "https://en.wikipedia.org/wiki/Urdu_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-942": {
+   "answer": "Mirza Ghalib",
+   "title": "Ghalib",
+   "url": "https://en.wikipedia.org/wiki/Ghalib",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Mirza Ghalib"
+  },
+  "in-943": {
+   "answer": "Sabk-e Hindi",
+   "title": "Indian style (poetry)",
+   "url": "https://en.wikipedia.org/wiki/Indian_style_(poetry)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sabk-e Hindi"
+  },
+  "in-944": {
+   "answer": "Muntakhab-ut-Tawarikh",
+   "title": "Muntakhab-ut-Tawarikh",
+   "url": "https://en.wikipedia.org/wiki/Muntakhab-ut-Tawarikh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-945": {
+   "answer": "Serampore Mission Press",
+   "title": "Serampore Mission Press",
+   "url": "https://en.wikipedia.org/wiki/Serampore_Mission_Press",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-946": {
+   "answer": "Alaler Gharer Dulal",
+   "title": "Alaler Gharer Dulal",
+   "url": "https://en.wikipedia.org/wiki/Alaler_Gharer_Dulal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-947": {
+   "answer": "Bankim Chandra Chattopadhyay",
+   "title": "Bankim Chandra Chatterjee",
+   "url": "https://en.wikipedia.org/wiki/Bankim_Chandra_Chatterjee",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Bankim Chandra Chattopadhyay"
+  },
+  "in-948": {
+   "answer": "Rabindranath Tagore",
+   "title": "Rabindranath Tagore",
+   "url": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-949": {
+   "answer": "Premchand",
+   "title": "Premchand",
+   "url": "https://en.wikipedia.org/wiki/Premchand",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-950": {
+   "answer": "Indian English literature",
+   "title": "Indian English literature",
+   "url": "https://en.wikipedia.org/wiki/Indian_English_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-981": {
+   "answer": "Indian classical dance",
+   "title": "Indian classical dance",
+   "url": "https://en.wikipedia.org/wiki/Indian_classical_dance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-982": {
+   "answer": "Bharatanatyam",
+   "title": "Bharatanatyam",
+   "url": "https://en.wikipedia.org/wiki/Bharatanatyam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-983": {
+   "answer": "Kathak",
+   "title": "Kathak",
+   "url": "https://en.wikipedia.org/wiki/Kathak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-984": {
+   "answer": "Parsi theatre",
+   "title": "Parsi theatre",
+   "url": "https://en.wikipedia.org/wiki/Parsi_theatre",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-985": {
+   "answer": "Cinema of India",
+   "title": "Cinema of India",
+   "url": "https://en.wikipedia.org/wiki/Cinema_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-986": {
+   "answer": "Indian mathematics",
+   "title": "Indian mathematics",
+   "url": "https://en.wikipedia.org/wiki/Indian_mathematics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-987": {
+   "answer": "Hindu-Arabic numeral system",
+   "title": "Hindu–Arabic numeral system",
+   "url": "https://en.wikipedia.org/wiki/Hindu%E2%80%93Arabic_numeral_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-988": {
+   "answer": "Zero",
+   "title": "0",
+   "url": "https://en.wikipedia.org/wiki/0",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Zero"
+  },
+  "in-989": {
+   "answer": "Brahmagupta",
+   "title": "Brahmagupta",
+   "url": "https://en.wikipedia.org/wiki/Brahmagupta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-990": {
+   "answer": "Bhaskara II",
+   "title": "Bhāskara II",
+   "url": "https://en.wikipedia.org/wiki/Bh%C4%81skara_II",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Bhaskara II"
+  },
+  "in-951": {
+   "answer": "Progressive Writers' Movement",
+   "title": "Progressive Writers' Movement",
+   "url": "https://en.wikipedia.org/wiki/Progressive_Writers'_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-952": {
+   "answer": "Dalit literature",
+   "title": "Dalit literature",
+   "url": "https://en.wikipedia.org/wiki/Dalit_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-953": {
+   "answer": "Lihaaf",
+   "title": "Lihaaf",
+   "url": "https://en.wikipedia.org/wiki/Lihaaf",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-954": {
+   "answer": "Sahitya Akademi",
+   "title": "Sahitya Akademi",
+   "url": "https://en.wikipedia.org/wiki/Sahitya_Akademi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-955": {
+   "answer": "Fort William College",
+   "title": "Fort William College",
+   "url": "https://en.wikipedia.org/wiki/Fort_William_College",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-956": {
+   "answer": "Shilpa Shastras",
+   "title": "Shilpa Shastras",
+   "url": "https://en.wikipedia.org/wiki/Shilpa_Shastras",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-957": {
+   "answer": "Yaksha",
+   "title": "Yaksha",
+   "url": "https://en.wikipedia.org/wiki/Yaksha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-958": {
+   "answer": "Lost-wax casting",
+   "title": "Lost-wax casting",
+   "url": "https://en.wikipedia.org/wiki/Lost-wax_casting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-959": {
+   "answer": "Garbhagriha",
+   "title": "Garbhagriha",
+   "url": "https://en.wikipedia.org/wiki/Garbhagriha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-960": {
+   "answer": "Dravidian architecture",
+   "title": "Dravidian architecture",
+   "url": "https://en.wikipedia.org/wiki/Dravidian_architecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-901": {
+   "answer": "Zawar",
+   "title": "Zawar",
+   "url": "https://en.wikipedia.org/wiki/Zawar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-902": {
+   "answer": "Wootz steel",
+   "title": "Wootz steel",
+   "url": "https://en.wikipedia.org/wiki/Wootz_steel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-903": {
+   "answer": "Bombay Dockyard",
+   "title": "Bombay Dockyard (Royal Navy)",
+   "url": "https://en.wikipedia.org/wiki/Bombay_Dockyard_(Royal_Navy)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-904": {
+   "answer": "Khambhat",
+   "title": "Khambhāt",
+   "url": "https://en.wikipedia.org/wiki/Khambh%C4%81t",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-905": {
+   "answer": "Mohur",
+   "title": "Mohur",
+   "url": "https://en.wikipedia.org/wiki/Mohur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-906": {
+   "answer": "Shroff",
+   "title": "Shroff",
+   "url": "https://en.wikipedia.org/wiki/Shroff",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-907": {
+   "answer": "Hundi",
+   "title": "Hundi",
+   "url": "https://en.wikipedia.org/wiki/Hundi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-908": {
+   "answer": "Marwaris",
+   "title": "Marwari people",
+   "url": "https://en.wikipedia.org/wiki/Marwari_people",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Marwaris"
+  },
+  "in-909": {
+   "answer": "Karkhana",
+   "title": "Karkhana, Secunderabad",
+   "url": "https://en.wikipedia.org/wiki/Karkhana,_Secunderabad",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Karkhana"
+  },
+  "in-910": {
+   "answer": "Great Bombay textile strike",
+   "title": "Great Bombay textile strike",
+   "url": "https://en.wikipedia.org/wiki/Great_Bombay_textile_strike",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-911": {
+   "answer": "Mahalanobis model",
+   "title": "Feldman–Mahalanobis model",
+   "url": "https://en.wikipedia.org/wiki/Feldman%E2%80%93Mahalanobis_model",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Mahalanobis model"
+  },
+  "in-912": {
+   "answer": "Bombay Plan",
+   "title": "Bombay Plan",
+   "url": "https://en.wikipedia.org/wiki/Bombay_Plan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-913": {
+   "answer": "Poverty line",
+   "title": "Poverty threshold",
+   "url": "https://en.wikipedia.org/wiki/Poverty_threshold",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Poverty line"
+  },
+  "in-914": {
+   "answer": "Self Employed Women's Association",
+   "title": "Self Employed Women's Association",
+   "url": "https://en.wikipedia.org/wiki/Self_Employed_Women's_Association",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-915": {
+   "answer": "BRICS",
+   "title": "BRICS",
+   "url": "https://en.wikipedia.org/wiki/BRICS",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-916": {
+   "answer": "Eighth Schedule to the Constitution of India",
+   "title": "Eighth Schedule to the Constitution of India",
+   "url": "https://en.wikipedia.org/wiki/Eighth_Schedule_to_the_Constitution_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-917": {
+   "answer": "Sanskrit",
+   "title": "Sanskrit",
+   "url": "https://en.wikipedia.org/wiki/Sanskrit",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-918": {
+   "answer": "Panini",
+   "title": "Pāṇini",
+   "url": "https://en.wikipedia.org/wiki/P%C4%81%E1%B9%87ini",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-919": {
+   "answer": "Ashtadhyayi",
+   "title": "Aṣṭādhyāyī",
+   "url": "https://en.wikipedia.org/wiki/A%E1%B9%A3%E1%B9%AD%C4%81dhy%C4%81y%C4%AB",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ashtadhyayi"
+  },
+  "in-920": {
+   "answer": "Indo-European languages",
+   "title": "Indo-European languages",
+   "url": "https://en.wikipedia.org/wiki/Indo-European_languages",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-991": {
+   "answer": "Kerala school of astronomy and mathematics",
+   "title": "Kerala school of astronomy and mathematics",
+   "url": "https://en.wikipedia.org/wiki/Kerala_school_of_astronomy_and_mathematics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-992": {
+   "answer": "Surya Siddhanta",
+   "title": "Surya Siddhanta",
+   "url": "https://en.wikipedia.org/wiki/Surya_Siddhanta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-993": {
+   "answer": "Jantar Mantar",
+   "title": "Jantar Mantar",
+   "url": "https://en.wikipedia.org/wiki/Jantar_Mantar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-994": {
+   "answer": "Rasashastra",
+   "title": "Rasashastra",
+   "url": "https://en.wikipedia.org/wiki/Rasashastra",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-995": {
+   "answer": "Sushruta Samhita",
+   "title": "Sushruta Samhita",
+   "url": "https://en.wikipedia.org/wiki/Sushruta_Samhita",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-996": {
+   "answer": "Navya-Nyaya",
+   "title": "Navya-Nyāya",
+   "url": "https://en.wikipedia.org/wiki/Navya-Ny%C4%81ya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-997": {
+   "answer": "Nirukta",
+   "title": "Nirukta",
+   "url": "https://en.wikipedia.org/wiki/Nirukta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-998": {
+   "answer": "Zij al-Sindhind",
+   "title": "Zij as-Sindhind",
+   "url": "https://en.wikipedia.org/wiki/Zij_as-Sindhind",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Zij al-Sindhind"
+  },
+  "in-999": {
+   "answer": "Raman effect",
+   "title": "Raman scattering",
+   "url": "https://en.wikipedia.org/wiki/Raman_scattering",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Raman effect"
+  },
+  "in-1000": {
+   "answer": "Indian Space Research Organisation",
+   "title": "ISRO",
+   "url": "https://en.wikipedia.org/wiki/ISRO",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Indian Space Research Organisation"
   }
  }
 }

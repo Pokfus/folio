@@ -1329,96 +1329,96 @@ description that must not be written from one tradition's usage alone.
     in-898  Kashmir shawl
     in-899  Chintz
     in-900  Muziris papyrus
-    in-901  Indian metallurgy
+    in-901  Zawar
     in-902  Wootz steel
-    in-903  Indian shipbuilding
-    in-904  Indian ports
-    in-905  Coinage in India
-    in-906  Banking and credit in pre-colonial India
+    in-903  Bombay Dockyard
+    in-904  Khambhat
+    in-905  Mohur
+    in-906  Shroff
     in-907  Hundi
-    in-908  Indian merchant communities
-    in-909  Indian craft production
-    in-910  Indian labour history
-    in-911  Industrialisation in independent India
+    in-908  Marwaris
+    in-909  Karkhana
+    in-910  Great Bombay textile strike
+    in-911  Mahalanobis model
     in-912  Bombay Plan
-    in-913  Poverty in India and its measurement
-    in-914  The Indian informal economy
-    in-915  India in the world economy
+    in-913  Poverty line
+    in-914  Self Employed Women's Association
+    in-915  BRICS
 
 ### Languages and literatures — `in-languages`
 
-    in-916  Languages of India
+    in-916  Eighth Schedule to the Constitution of India
     in-917  Sanskrit
     in-918  Panini
     in-919  Ashtadhyayi
-    in-920  The discovery of the Indo-European family
+    in-920  Indo-European languages
     in-921  Prakrit
     in-922  Pali
     in-923  Apabhramsha
     in-924  Sanskrit literature
     in-925  Sanskrit drama
-    in-926  Sanskrit poetics
+    in-926  Rasa
     in-927  Panchatantra
     in-928  Jataka tales
-    in-929  Tamil language
+    in-929  Tamil
     in-930  Sangam literature
     in-931  Tirukkural
-    in-932  Tamil devotional literature
+    in-932  Naalayira Divya Prabandham
     in-933  Kannada literature
     in-934  Telugu literature
     in-935  Malayalam literature
     in-936  Marathi literature
     in-937  Bengali literature
     in-938  Hindi
-    in-939  Braj and Awadhi literature
+    in-939  Braj Bhasha
     in-940  Tulsidas
     in-941  Urdu literature
     in-942  Mirza Ghalib
-    in-943  Persian literature in India
-    in-944  Historical writing in pre-colonial India
-    in-945  Print and publishing in India
-    in-946  The Indian novel
+    in-943  Sabk-e Hindi
+    in-944  Muntakhab-ut-Tawarikh
+    in-945  Serampore Mission Press
+    in-946  Alaler Gharer Dulal
     in-947  Bankim Chandra Chattopadhyay
     in-948  Rabindranath Tagore
     in-949  Premchand
-    in-950  Indian writing in English
+    in-950  Indian English literature
     in-951  Progressive Writers' Movement
     in-952  Dalit literature
-    in-953  Indian women writers
-    in-954  Indian literature since independence
-    in-955  Translation and the Indian literary world
+    in-953  Lihaaf
+    in-954  Sahitya Akademi
+    in-955  Fort William College
 
 ### Art, architecture and music — `in-arts`
 
-    in-956  Indian art
-    in-957  Indian sculpture
-    in-958  Indian bronze casting
-    in-959  Hindu temple architecture
-    in-960  Nagara and dravida
-    in-961  Indian rock-cut architecture
-    in-962  Indian painting
-    in-963  Indian mural painting
-    in-964  The Mughal atelier
+    in-956  Shilpa Shastras
+    in-957  Yaksha
+    in-958  Lost-wax casting
+    in-959  Garbhagriha
+    in-960  Dravidian architecture
+    in-961  Barabar Caves
+    in-962  Kalighat painting
+    in-963  Bagh Caves
+    in-964  Hamzanama
     in-965  Rajput painting
     in-966  Pahari painting
     in-967  Company painting
     in-968  Bengal School of Art
-    in-969  Modern Indian art
-    in-970  Indian calligraphy
-    in-971  Indian jewellery
-    in-972  Indian metalwork and inlay
+    in-969  Progressive Artists' Group
+    in-970  Nastaliq
+    in-971  Kundan
+    in-972  Bidriware
     in-973  Mughal gardens
     in-974  Indian classical music
     in-975  Raga
     in-976  Tala
     in-977  Hindustani classical music
     in-978  Carnatic music
-    in-979  Indian musical instruments
-    in-980  Indian devotional music
+    in-979  Sitar
+    in-980  Qawwali
     in-981  Indian classical dance
     in-982  Bharatanatyam
     in-983  Kathak
-    in-984  Indian theatre
+    in-984  Parsi theatre
     in-985  Cinema of India
 
 ### Science, mathematics and medicine — `in-science`
@@ -1429,12 +1429,12 @@ description that must not be written from one tradition's usage alone.
     in-989  Brahmagupta
     in-990  Bhaskara II
     in-991  Kerala school of astronomy and mathematics
-    in-992  Indian astronomy
+    in-992  Surya Siddhanta
     in-993  Jantar Mantar
-    in-994  Indian alchemy and chemistry
+    in-994  Rasashastra
     in-995  Sushruta Samhita
-    in-996  Indian logic
-    in-997  Indian linguistics as a science
-    in-998  The westward transmission of Indian science
-    in-999  Science in colonial India
-    in-1000 Science in independent India
+    in-996  Navya-Nyaya
+    in-997  Nirukta
+    in-998  Zij al-Sindhind
+    in-999  Raman effect
+    in-1000 Indian Space Research Organisation
