@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1618", released: "2026-12-10T07:36Z" };
+window.FOLIO_VERSION = { v: "1.1619", released: "2026-12-10T09:03Z" };
 
 window.CHANGELOG = [
   {
@@ -52,6 +52,7 @@ window.CHANGELOG = [
       "Around 100 CE Rome's border on the Atlas reaches the Rhine's mouth, Lower Nubia and <b>Samosata</b> on the Euphrates, and a small island belongs to the state around it.",
       "<b>Find it</b> skips a past state whose land the map gives to another that year (Han in 7 CE, held by Xin) and deals the next one.",
       "On a computer or tablet the <b>Atlas</b> now fills the whole page below the menu, as it already did on a phone.",
+      "Three Library books now show their printed pictures: Riis's <b>How the Other Half Lives</b> (45), Reed's <b>Ten Days That Shook the World</b> (11) and James's brain figures (20).",
       "<b>200 new India cards</b> across faith, society, the economy, languages and literature, the arts and science, completing the collection, with 184 new glossary terms.",
       "385 new glossary terms and better links on cards across many collections, among them India, Korea and Japan.",
       "New pictures on 33 cards, new figures in the number section of 16 more, and the Gobi Desert's box gives its highest point and average temperature.",

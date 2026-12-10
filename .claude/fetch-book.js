@@ -26009,8 +26009,9 @@ const BOOKS = {
         "its own order: the Preface and the twenty-eight chapters, so a tab's number runs one ahead of the " +
         "chapter's, whose Roman numeral opens each title; the two volumes are the two parts. The head " +
         "lines inside a chapter are James's own. His footnotes are kept under each chapter. The " +
-        "book's figures — drawings of the brain, diagrams and optical illusions — are not reproduced, so " +
-        "where James writes <i>see Fig. 5</i> there is no figure to see. Not included: the title pages, the " +
+        "<b>20</b> figures of chapter II, his drawings and diagrams of the brain, are here from Wikisource's " +
+        "scan of volume I on Wikimedia Commons, each after the paragraph nearest its page, with its printed " +
+        "caption; no later chapter's figures are, so from chapter III a <i>see Fig.</i> has no figure to see. Not included: the title pages, the " +
         "dedication to François Pillon, the contents and the index.",
     ],
     chapterWord: "Section",
@@ -32723,8 +32724,11 @@ const BOOKS = {
         "given in its own order: the Preface; the Introduction, headed by the lines of James Russell Lowell that " +
         "stand on a page of their own before it; the twenty-five chapters, each title opening with its chapter's " +
         "numeral, so a tab's number runs two ahead of the chapter's; and the Appendix. The tables are Riis's, and " +
-        "his footnotes are kept under each chapter. The photographs and plans are not reproduced, and neither are " +
-        "the two footnotes set on their captions. Not included: the title page, the contents and the list of " +
+        "his footnotes are kept under each chapter. <b>45</b> of the book's pictures are here — its photographs, " +
+        "drawings and plans and three small tailpieces — from the scan on Wikimedia Commons, each after the " +
+        "paragraph nearest where it was printed, with its printed caption; the two footnotes set on captions are " +
+        "not. Not included: the frontispiece, Gotham Court, since a picture here can only follow a paragraph; " +
+        "<i>The Bend</i>, which has no copy cut from the book; the title page, the contents and the list of " +
         "illustrations.",
     ],
     chapterWord: "Section",
@@ -34168,9 +34172,12 @@ const BOOKS = {
         "Explanations, a guide to the Russian parties, councils and committees named in the book; then the " +
         "twelve chapters; then the Appendix, which collects the documents and notes for each chapter in turn and " +
         "is given here as twelve sections. Where the narrative refers to the Appendix the reference is written " +
-        "out, as <i>(See App. I, Sect. 2)</i>. The footnotes are kept under each chapter. Not included: the " +
-        "title page, the contents, and the 17 pictures — facsimiles of posters, proclamations and Reed's own " +
-        "passes — with the captions and translations printed beside them.",
+        "out, as <i>(See App. I, Sect. 2)</i>. The footnotes are kept under each chapter. <b>11</b> of the " +
+        "book's pictures are here — Reed's passes, a placard, a questionnaire, photographs and a cartoon — from " +
+        "scans of this printing on Wikimedia Commons, each after the paragraph nearest where it was printed, " +
+        "with its printed caption; the translations printed beside the documents are not. Not included: the " +
+        "title page, the contents, and the pictures that have no copy cut from the book, among them the " +
+        "frontispiece portrait of Lenin and most of the proclamations.",
     ],
     chapterWord: "Section",
     chapters: Array.from({ length: 26 }, (_, i) => i + 1),
