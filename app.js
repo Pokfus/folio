@@ -19502,6 +19502,46 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "Johannes_Gutenberg", "Psychology", "Comparative_psychology", "Unconscious_mind"],
     },
     {
+      id: "galton-hereditary-genius",
+      title: "Hereditary Genius",
+      subtitle: "An Inquiry into Its Laws and Consequences",
+      author: "Francis Galton",
+      written: "1869",
+      year: 1869,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      edition: "Macmillan and Co., London, 1869",
+      rights:
+        "Public domain worldwide. Francis Galton published Hereditary Genius in London in 1869 and died in 1911. " +
+        "The text is galton.org's transcription of the book (Gavan Tredoux's edition, 2019), checked against two " +
+        "scans of the 1869 printing.",
+      sourceName: "galton.org",
+      sourceUrl: "https://galton.org/books/hereditary-genius/",
+      /* Twenty-four sections: the Preface, the six chapters of method, the thirteen groups of eminent men with
+         their dictionaries of kinships, the four closing chapters and the Appendix. The 1892 reprint's Prefatory
+         Chapter, the 27 pedigrees and the 8 other illustrations are left out. See .claude/fetch-book.js. */
+      chapterWord: "Section",
+      count: 24,
+      total: 24,
+      parts: [
+        { n: 1, label: "The method", note: "Reputation and ability, the normal curve, the notation of kinships" },
+        { n: 2, label: "The kinships of eminent men", note: "13 groups, from the judges of England to the wrestlers of the North Country" },
+        { n: 3, label: "Conclusions", note: "Results compared, races, nations, general considerations, appendix" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 24 sections
+         (Dec 2026). NAMESAKES: Raleigh is Sir Walter, not North Carolina's capital; the Princes of Nassau a house,
+         not the Bahamas' capital; "Churchill" is Marlborough's family, not the prime minister born five years after
+         the book; the Dean of St. Paul's the cathedral's; the Academy the French one; the State Council Napoleon's;
+         Kimbolton's "Senate" Parliament. CROMWELL'S ENGLAND: "under the Commonwealth" and the Protectorate are the
+         1650s, not the modern association or a dependent territory. GALTON'S WORDS: "Anglo-Saxons" a people, not the
+         early kingdoms; "Italics" the type; "Pliny the Elder" no starets; "Principles of Taste" and Darwin's
+         "Domestication of Plants and Animals" titles. */
+      glossOff: ["Raleigh", "Nassau", "Winston_Churchill", "St._Paul", "Academy", "Council", "Senate",
+        "Commonwealth_of_Nations", "Protectorate", "Anglo-Saxon_England", "Italic_peoples", "Starets", "Taste",
+        "Domestication"],
+    },
+    {
       id: "le-bon-crowd",
       title: "The Crowd",
       subtitle: "A Study of the Popular Mind",
