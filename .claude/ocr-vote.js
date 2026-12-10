@@ -745,7 +745,11 @@ async function ocrVoteBook(BOOK, ctx) {
   }
   const dict = shelfDict();
   const never = new Set(o.never || []); for (const w of never) dict.delete(w.toLowerCase());
-  const fix = mkFixer(dict, never);
+  /* `noRepair` (Dec 2026, Porter's Tsurezuregusa): a book whose one scan reads well and whose words the shelf does
+     not know (Japanese names and terms on every page) is harmed by the repair, which only knows the shelf: it made
+     Ise Iao, Ninna Ninus, Hoken Hokeu, Koya Keys and mossy messy, and repaired the halves of a word broken at a line's
+     end before they were joined (noto-riety → noteriety). With it the tokens stand as the scan read them. */
+  const fix = o.noRepair ? (t) => t : mkFixer(dict, never);
   const isWord = (c) => { const l = c.toLowerCase().replace(/’/g, "'"); return dict.has(l) && !never.has(c); };
   let prefixed = 0, tokFixed = 0;
   const streams = o.witnesses.map((w, k) => {

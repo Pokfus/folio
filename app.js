@@ -13843,6 +13843,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      mulberry first taken here was Ashoka's, placed the same day): this blue stands 12.5 from its nearest, Luo
      Guanzhong, and reads 4.52:1 on the tightest light paper. */
   "Ō no Yasumaro": "#0048CC",
+  /* Dec 2026, adding the Tale of Genji, the Hōjōki and the Tsurezuregusa: the Xunzi's sweep (step 3 in chroma and hue,
+     1.5 in L, over L 12.3–47.8, chroma 18–85, 4.5:1 on every light paper, paper-2 and card in styles.css), maximising the
+     CIE76 distance from the inks above and from one another, in that order: a dark umber for Murasaki (11.1 from its
+     nearest), a plum for Chōmei (10.7) and an olive for Kenkō (10.3), each 6.8:1 or more on the tightest light paper. */
+  "Murasaki Shikibu": "#2D1D02",
+  "Kamo no Chōmei": "#592A47",
+  "Yoshida Kenkō": "#383D17",
   /* Dec 2026, adding The Wealth of Nations: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 108 inks above
      (the dusky rose first taken here was Ashoka's, placed the same day): this deep wine stands 12.4 from its nearest,
@@ -21163,6 +21170,87 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 181,
       total: 181,
+    },
+    {
+      id: "murasaki-tale-of-genji",
+      title: "The Tale of Genji",
+      subtitle: "Genji Monogatari, the first seventeen chapters",
+      author: "Murasaki Shikibu",
+      added: "2026-12-10",
+      written: "early 11th century CE",
+      // her diary shows the tale being read at court in 1008, its earliest dated notice
+      year: 1008,
+      tradition: "Japan",
+      form: "Tales and fiction",
+      translator: "Suematsu Kenchō",
+      edition: "Genji Monogatari, translated by Suyematz Kenchio (London, 1882), as reprinted in Japanese Literature, " +
+        "ed. Epiphanius Wilson, The Colonial Press, New York, revised edition, 1900",
+      glossUntil: 1882,
+      /* Suematsu d. 1920; Gutenberg 19264 transcribes the 1900 reprint. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Suematsu Kenchō's translation of the first seventeen chapters was published in London in 1882 " +
+        "and reprinted in New York in 1900; Suematsu died in 1920. The text is Project Gutenberg's proofread " +
+        "transcription of the 1900 reprint, in Epiphanius Wilson's anthology Japanese Literature.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/19264",
+      /* NO `origLang`: no Japanese text is shipped. The translator's Introduction, then his seventeen chapters; a
+         chapter's running number is one ahead of his numeral, as the Kojiki's is. */
+      chapterWord: "Chapter",
+      count: 18,
+      total: 18,
+    },
+    {
+      id: "chomei-hojoki",
+      title: "Hōjōki",
+      subtitle: "Notes from a Jō-square Hut",
+      author: "Kamo no Chōmei",
+      added: "2026-12-10",
+      written: "1212 CE",
+      year: 1212,
+      tradition: "Japan",
+      form: "Travel and memoir",
+      translator: "Minakata Kumagusu and F. Victor Dickins",
+      edition: "“A Japanese Thoreau of the Twelfth Century”, Journal of the Royal Asiatic Society of Great Britain and " +
+        "Ireland, April 1905, pp. 237–255",
+      /* Dickins d. 1915, Minakata d. 1941; read off one OCR and corrected against the page images. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Kamo no Chōmei finished the Hōjōki in 1212. This translation by Minakata Kumagusu and F. Victor " +
+        "Dickins was printed in the Journal of the Royal Asiatic Society in 1905; Dickins died in 1915 and Minakata in " +
+        "1941. No transcription exists: the text is read off an OCR of a scan of the 1905 journal on the Internet " +
+        "Archive and corrected by hand against the page images. The translators' footnotes and Minakata's notes on " +
+        "Chōmei are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/in.ernet.dli.2015.70554",
+      /* Dickins's numerals run VII, IX: the printing has no VIII, so a chapter's running number is one behind from IX on. */
+      chapterWord: "Chapter",
+      count: 16,
+      total: 16,
+    },
+    {
+      id: "kenko-tsurezuregusa",
+      title: "Tsurezuregusa",
+      subtitle: "The Miscellany of a Japanese Priest",
+      author: "Yoshida Kenkō",
+      added: "2026-12-10",
+      written: "c. 1330–1332 CE",
+      year: 1330,
+      tradition: "Japan",
+      form: "Philosophy",
+      translator: "William N. Porter",
+      edition: "The Miscellany of a Japanese Priest, being a translation of Tsure-zure Gusa, Humphrey Milford, London, 1914",
+      /* one OCR, slips corrected against the page images, not proofread line by line. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Yoshida Kenkō wrote the Tsurezuregusa in the fourteenth century. William N. Porter's " +
+        "translation was published in London in 1914. No transcription exists: the text is read off one OCR of a scan of " +
+        "the 1914 book on the Internet Archive, with the slips found corrected against the page images, but it has not " +
+        "been proofread line by line. The scan's OCR drops Porter's long vowels (Kōzei reads Kozei) and his italics. " +
+        "Porter's endnotes and the Introduction by Ichikawa Sanki are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/miscellanyofjapa00yosh",
+      /* the Preface, Kenkō's 243 sections (Porter's numbering) and the Appendix: a chapter is one ahead of its section */
+      chapterWord: "Section",
+      count: 245,
+      total: 245,
     },
     {
       id: "sei-shonagon-pillow-book",
