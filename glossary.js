@@ -14567,7 +14567,15 @@ window.GLOSSARY = {
 "Scheduled_Castes_and_Scheduled_Tribes": "",
 "Bahujan_Samaj_Party": "",
 "Marumakkathayam": "",
-"Hindu_joint_family": ""
+"Hindu_joint_family": "",
+"Church_of_South_India": "",
+"Bene_Israel": "",
+"Gramadevata": "",
+"Sarnaism": "",
+"Satya_Pir": "",
+"Anti-conversion_laws_in_India": "",
+"Communalism_(South_Asia)": "",
+"Secularism_in_India": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21604,7 +21612,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Khalsa": "1699–",
 "Singh_Sabha_movement": "1873–1920s",
 "Muziris_papyrus": "c. 150 CE",
-"Nagarjuna": "c. 150–250"
+"Nagarjuna": "c. 150–250",
+"Church_of_South_India": "1947–"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31453,7 +31462,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Scheduled_Castes_and_Scheduled_Tribes": ["Scheduled Castes","Scheduled Caste","Scheduled Tribes","Scheduled Tribe"],
 "Bahujan_Samaj_Party": ["BSP","Bahujan Samaj Party"],
 "Marumakkathayam": ["Marumakkattayam","Marumakkathayam system"],
-"Hindu_joint_family": ["Joint family","Hindu undivided family","Joint Hindu family"]
+"Hindu_joint_family": ["Joint family","Hindu undivided family","Joint Hindu family"],
+"Bene_Israel": ["Beni-Israel","Bene-Israel"],
+"Gramadevata": ["Grama devata","village deity"],
+"Sarnaism": ["Sarna Dharma","Sarna","Adi Dharma"],
+"Satya_Pir": ["Satyapir","Satya Peer"],
+"Anti-conversion_laws_in_India": ["Anti-conversion laws","Freedom of Religion Act","anti-conversion law"],
+"Communalism_(South_Asia)": ["Communalism","communal riot","communal violence in India"],
+"Secularism_in_India": ["Indian secularism"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46355,7 +46371,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Scheduled_Castes_and_Scheduled_Tribes": ["institution","law","caste","tribes","india"],
 "Bahujan_Samaj_Party": ["institution","politics","caste","dalit","india"],
 "Marumakkathayam": ["institution","law","family","kerala","india"],
-"Hindu_joint_family": ["institution","family","law","society","india"]
+"Hindu_joint_family": ["institution","family","law","society","india"],
+"Church_of_South_India": ["institution","religion","christianity","south india"],
+"Bene_Israel": ["people","religion","judaism","india","community"],
+"Gramadevata": ["deity","religion","hinduism","folk religion","village"],
+"Sarnaism": ["religion","adivasi","jharkhand","india"],
+"Satya_Pir": ["deity","religion","bengal","syncretism","sufism"],
+"Anti-conversion_laws_in_India": ["concept","law","religion","politics","india"],
+"Communalism_(South_Asia)": ["concept","politics","religion","south asia"],
+"Secularism_in_India": ["concept","law","politics","religion","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

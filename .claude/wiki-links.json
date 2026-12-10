@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T04:11Z",
+ "generated": "2026-12-10T04:14Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9521,
-  "redirect-broader": 903,
+  "ok": 9529,
+  "redirect-broader": 904,
   "redirect-variant": 516,
   "section-redirect": 203,
-  "disambiguation": 158,
+  "disambiguation": 159,
   "none": 1019,
   "disambig-resolved": 108,
   "list-page": 5,
@@ -97090,6 +97090,86 @@
    "via": "answer",
    "status": "redirect-broader",
    "from": "Joint family"
+  },
+  "in-851": {
+   "answer": "Church of South India",
+   "title": "Church of South India",
+   "url": "https://en.wikipedia.org/wiki/Church_of_South_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-852": {
+   "answer": "Zoroastrianism",
+   "title": "Zoroastrianism",
+   "url": "https://en.wikipedia.org/wiki/Zoroastrianism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-853": {
+   "answer": "Parsis",
+   "title": "Parsis",
+   "url": "https://en.wikipedia.org/wiki/Parsis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-854": {
+   "answer": "Bene Israel",
+   "title": "Bene Israel",
+   "url": "https://en.wikipedia.org/wiki/Bene_Israel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-855": {
+   "answer": "Gramadevata",
+   "title": "Gramadevata",
+   "url": "https://en.wikipedia.org/wiki/Gramadevata",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-856": {
+   "answer": "Sarnaism",
+   "title": "Sarnaism",
+   "url": "https://en.wikipedia.org/wiki/Sarnaism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-857": {
+   "answer": "Satya Pir",
+   "title": "Satya Pir",
+   "url": "https://en.wikipedia.org/wiki/Satya_Pir",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-858": {
+   "answer": "Anti-conversion laws",
+   "title": "Anti-conversion law",
+   "url": "https://en.wikipedia.org/wiki/Anti-conversion_law",
+   "via": "variant",
+   "status": "ok"
+  },
+  "in-859": {
+   "answer": "Communalism",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Communalism",
+   "suggestions": [
+    "African communalism",
+    "Communalism (Bookchin)",
+    "Communalism (disambiguation)",
+    "Communalism (historiography)",
+    "Medieval communalism",
+    "Communalism (South Asia)"
+   ]
+  },
+  "in-860": {
+   "answer": "Indian secularism",
+   "title": "Secularism in India",
+   "url": "https://en.wikipedia.org/wiki/Secularism_in_India",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Indian secularism"
   }
  }
 }

@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9521 | the title is the article |
+| `ok` | 9529 | the title is the article |
 | `redirect-variant` | 516 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 108 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 903 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 904 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 158 | only a disambiguation page; no link could be chosen |
+| `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
 | `none` | 1019 | nothing matched; no link |
 
-**11065 of 12451 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11074 of 12461 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (903)
+## Redirected to a differently named article — check each (904)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -432,6 +432,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-814` **Decline of Buddhism in India** → [Decline of Buddhism in the Indian subcontinent](https://en.wikipedia.org/wiki/Decline_of_Buddhism_in_the_Indian_subcontinent) (from `Decline of Buddhism in India`)
 - `in-818` **Parshvanatha** → [Pārśvanātha](https://en.wikipedia.org/wiki/P%C4%81r%C5%9Bvan%C4%81tha) (from `Parshvanatha`)
 - `in-821` **Jain Agamas** → [Jain literature](https://en.wikipedia.org/wiki/Jain_literature) (from `Jain Agamas`)
+- `in-860` **Indian secularism** → [Secularism in India](https://en.wikipedia.org/wiki/Secularism_in_India) (from `Indian secularism`)
 - `in-867` **Scheduled Castes** → [Scheduled Castes and Scheduled Tribes](https://en.wikipedia.org/wiki/Scheduled_Castes_and_Scheduled_Tribes) (from `Scheduled Castes`)
 - `in-870` **Joint family** → [Extended family](https://en.wikipedia.org/wiki/Extended_family) (from `Joint family`)
 - `in-893` **Grand Anicut** → [Kallanai Dam](https://en.wikipedia.org/wiki/Kallanai_Dam) (from `Grand Anicut`)
@@ -1076,7 +1077,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (158)
+## Disambiguation pages that could not be settled (159)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1168,6 +1169,7 @@ Pick the right article by hand, or leave the card without a link.
 - `in-714` **Panchsheel** — `Pañcasīla` is a disambiguation page; its links: `Panchsheel Nagar district`, `Panchsheel Park metro station`
 - `in-755` **Ashrama** — `Ashram (disambiguation)` is a disambiguation page; its links: `Ashrama, California`, `Ashrama (stage)`
 - `in-828` **Mappila** — `Mappila` is a disambiguation page; its links: `Juda Mappila`, `Mappila Malayalam`, `Nasrani Mappila`, `Mappila songs`
+- `in-859` **Communalism** — `Communalism` is a disambiguation page; its links: `African communalism`, `Communalism (Bookchin)`, `Communalism (disambiguation)`, `Communalism (historiography)`, `Medieval communalism`, `Communalism (South Asia)`
 - `jp-072` **Tenji** — `Tenji` is a disambiguation page; its links: `Emperor Tenji`
 - `jp-093` **kokubunji** — `Kokubunji` is a disambiguation page; its links: `Kokubunji, Tokyo`, `Kokubunji, Kagawa`, `Kokubunji, Tochigi`, `87271 Kokubunji`, `Seibu Kokubunji Line`, `Kokubunji Station`
 - `jp-100` **Jinmu** — `Jinmu` is a disambiguation page; its links: `Jinmu Cape`
