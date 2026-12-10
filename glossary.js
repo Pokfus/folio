@@ -14511,7 +14511,17 @@ window.GLOSSARY = {
 "Allegory_of_the_cave": "",
 "Form_of_the_Good": "",
 "Glaucon": "",
-"Speusippus": ""
+"Speusippus": "",
+"Odantapuri": "",
+"Silk_Road_transmission_of_Buddhism": "",
+"Buddhaghosa": "",
+"Decline_of_Buddhism_in_the_Indian_subcontinent": "",
+"Navayana": "",
+"Jain_cosmology": "",
+"Tirthankara": "",
+"Parshvanatha": "",
+"Digambara": "",
+"Jain_monasticism": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21539,7 +21549,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dionysius_I_of_Syracuse": "ruled 405 – 367 BCE",
 "Hermippus_of_Smyrna": "fl. late 3rd century BCE",
 "Jerome": "c. 340–420 CE",
-"Maximinus_Daza": "c. 270–313 CE"
+"Maximinus_Daza": "c. 270–313 CE",
+"Odantapuri": "c. 750–1200",
+"Silk_Road_transmission_of_Buddhism": "c. 1st–7th century CE",
+"Buddhaghosa": "5th century CE",
+"Navayana": "1956"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31335,7 +31349,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Academus": ["Hecademus"],
 "Adeimantus_of_Collytus": ["Adeimantus"],
 "Allegory_of_the_cave": ["allegory of the cave","Plato's cave","cave allegory"],
-"Form_of_the_Good": ["Form of the Good"]
+"Form_of_the_Good": ["Form of the Good"],
+"Odantapuri": ["Uddandapura","Odantapura","Udandapura"],
+"Silk_Road_transmission_of_Buddhism": ["Silk Road transmission","transmission of Buddhism to China"],
+"Buddhaghosa": ["Buddhaghosha"],
+"Decline_of_Buddhism_in_the_Indian_subcontinent": ["Decline of Buddhism in India","decline of Indian Buddhism"],
+"Navayana": ["Navayāna","Ambedkarite Buddhism","Neo-Buddhism"],
+"Jain_cosmology": ["Jaina cosmology"],
+"Tirthankara": ["Tirthankaras","Tirthakara","Tīrthaṅkara","ford-maker"],
+"Parshvanatha": ["Parshva","Parsvanatha","Parshvanath","Pārśvanātha","Parsva"],
+"Digambara": ["Digambaras","Digambar","Digambara Jainism","sky-clad"],
+"Jain_monasticism": ["Jain monks","Jain ascetics","Jain monk","Jain nuns"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46181,7 +46205,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Allegory_of_the_cave": ["concept","philosophy","greece","classical"],
 "Form_of_the_Good": ["concept","philosophy","greece","classical"],
 "Glaucon": ["person","philosophy","greece","athens","classical"],
-"Speusippus": ["person","philosophy","greece","athens","classical"]
+"Speusippus": ["person","philosophy","greece","athens","classical"],
+"Odantapuri": ["building","religion","history","buddhism","india"],
+"Silk_Road_transmission_of_Buddhism": ["event","religion","history","buddhism","china"],
+"Buddhaghosa": ["person","religion","buddhism","sri lanka","india"],
+"Decline_of_Buddhism_in_the_Indian_subcontinent": ["event","religion","history","buddhism","india"],
+"Navayana": ["religion","buddhism","history","india"],
+"Jain_cosmology": ["concept","religion","philosophy","jainism"],
+"Tirthankara": ["title","religion","jainism","india"],
+"Parshvanatha": ["person","religion","jainism","india"],
+"Digambara": ["religion","jainism","history","india"],
+"Jain_monasticism": ["practice","religion","jainism","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

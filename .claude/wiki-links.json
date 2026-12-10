@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-04T18:15Z",
+ "generated": "2026-12-10T03:57Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9475,
-  "redirect-broader": 896,
+  "ok": 9483,
+  "redirect-broader": 898,
   "redirect-variant": 511,
   "section-redirect": 203,
   "disambiguation": 157,
@@ -96644,6 +96644,78 @@
     "Reform and opening up",
     "Economic development in India"
    ]
+  },
+  "in-811": {
+   "answer": "Odantapuri",
+   "title": "Odantapuri",
+   "url": "https://en.wikipedia.org/wiki/Odantapuri",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-812": {
+   "answer": "Silk Road transmission of Buddhism",
+   "title": "Silk Road transmission of Buddhism",
+   "url": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-813": {
+   "answer": "Buddhaghosa",
+   "title": "Buddhaghosa",
+   "url": "https://en.wikipedia.org/wiki/Buddhaghosa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-814": {
+   "answer": "Decline of Buddhism in India",
+   "title": "Decline of Buddhism in the Indian subcontinent",
+   "url": "https://en.wikipedia.org/wiki/Decline_of_Buddhism_in_the_Indian_subcontinent",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Decline of Buddhism in India"
+  },
+  "in-815": {
+   "answer": "Navayana",
+   "title": "Navayana",
+   "url": "https://en.wikipedia.org/wiki/Navayana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-816": {
+   "answer": "Jain cosmology",
+   "title": "Jain cosmology",
+   "url": "https://en.wikipedia.org/wiki/Jain_cosmology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-817": {
+   "answer": "Tirthankara",
+   "title": "Tirthankara",
+   "url": "https://en.wikipedia.org/wiki/Tirthankara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-818": {
+   "answer": "Parshvanatha",
+   "title": "Pārśvanātha",
+   "url": "https://en.wikipedia.org/wiki/P%C4%81r%C5%9Bvan%C4%81tha",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Parshvanatha"
+  },
+  "in-819": {
+   "answer": "Digambara",
+   "title": "Digambara",
+   "url": "https://en.wikipedia.org/wiki/Digambara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-820": {
+   "answer": "Jain monasticism",
+   "title": "Jain monasticism",
+   "url": "https://en.wikipedia.org/wiki/Jain_monasticism",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }
