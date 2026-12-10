@@ -2324,6 +2324,19 @@
   {"ch":1085,"in":"text","from":"took all uncleaness,","to":"took all uncleanness,","kind":"typo","why":"1 Maccabees 14:7: keying slip, as at 1 Esdras 1:42"},
   {"ch":1101,"in":"text","from":"of them aforersaid.","to":"of them aforesaid.","kind":"typo","why":"2 Maccabees 14:8: keying slip, non-word"}
  ],
+ "kohler-mentality-of-apes": [
+  {"ch":4,"in":"text","from":"to somewhat different siuations.","to":"to somewhat different situations.","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":4,"in":"text","from":"returned to the gymnastc bar","to":"returned to the gymnastic bar","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":5,"in":"text","from":"promotion to the diginty of lever","to":"promotion to the dignity of lever","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":6,"in":"text","from":"with which he immeditaely pulls","to":"with which he immediately pulls","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":7,"in":"text","from":"laid undereneath the objective","to":"laid underneath the objective","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":7,"in":"text","from":"hardly be mere conincidence.","to":"hardly be mere coincidence.","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":7,"in":"text","from":"recently been inititated into","to":"recently been initiated into","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":7,"in":"text","from":"discover the oscillaiton;","to":"discover the oscillation;","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":7,"in":"text","from":"this particular work alene are","to":"this particular work alone are","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":7,"in":"text","from":"both a special orm and a special function","to":"both a special form and a special function","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":12,"in":"text","from":"larger and clearer repreductions,","to":"larger and clearer reproductions,","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"}
+ ],
  "kojiki": [
   {"ch":159,"in":"text","from":"Then the Great Deify, Lord of One Word","to":"Then the Great Deity, Lord of One Word","kind":"typo","why":"t set as f; 'the Great Deity, Lord of One Word' — the god's own title, as in the line before"},
   {"ch":4,"in":"text","from":"the two Deities His Augnstness","to":"the two Deities His Augustness","kind":"typo","why":"u and n transposed; non-word ('His Augustness' some six hundred times)"},
@@ -2391,6 +2404,9 @@
   {"ch":20,"in":"text","from":"greater Cruelies","to":"greater Cruelties","kind":"typo","why":"letter lost; non-word"},
   {"ch":21,"in":"text","from":"commanded himto be","to":"commanded him to be","kind":"run-together","why":"space lost between two words"},
   {"ch":21,"in":"text","from":"by servent Zeal","to":"by fervent Zeal","kind":"scan misreading","why":"f read as long s; 'servent' is no word"}
+ ],
+ "le-bon-crowd": [
+  {"ch":8,"in":"note","from":"date back to the seige of Paris","to":"date back to the siege of Paris","kind":"typo","why":"a printer's slip in the 1896 sheets ('seige'); the Benn reissue of the plates reads 'siege', as the book does elsewhere ('the siege of Paris')"}
  ],
  "lewis-clark-journals": [
   {"ch":19,"in":"text","from":"W. Brattin,_J. Colter","to":"W. Brattin, J. Colter","kind":"typo","why":"an underscore keyed for the space after a comma, in a list of the party's names"}

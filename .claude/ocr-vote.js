@@ -324,6 +324,15 @@ function bookStream(pages, opt) {
         // a figure in brackets is an enumeration, "(1) When …", never a footnote mark
         if (/^\d{1,2}\)?$/.test(w.t) && wi > 0 && /\($/.test(r.ws[wi - 1].t)) { words.push(w.t); continue; }
         const raised = (w.y1 - w.y0) < r.h * 0.62 && (w.y1 < r.c + r.h * 0.1);
+        /* `degree` (Dec 2026, Köhler's Mentality of Apes, whose detours are measured in degrees): a ° after a figure
+           — or after the old-style 0 the scans read as o — is the degree sign, not a footnote mark. Glued ("90°",
+           "o°") it is kept, the o made 0; alone ("90 °") it joins the figure before it. */
+        if (opt.degree) {
+          const dm = /^([(“]?)(\d{1,3}|[oO])\s*°([.,;:)”]*)$/.exec(w.t);
+          if (dm) { words.push(dm[1] + dm[2].replace(/^[oO]$/, "0") + "°" + dm[3]); continue; }
+          const lone = /^°([.,;:)]*)$/.exec(w.t);
+          if (lone && words.length && /^\(?(?:\d{1,3}|[oO])$/.test(words[words.length - 1])) { words[words.length - 1] = words[words.length - 1].replace(/[oO]$/, "0") + "°" + lone[1]; continue; }
+        }
         if (isMarkTok(w.t, opt) || (raised && /^[\d*’'^®]{1,3}$/.test(w.t) && !/^[’']$/.test(w.t))) { stats.marks++; continue; }
         const t = cleanTok(w.t, opt); if (t !== w.t) stats.marks++;
         if (t) words.push(t);

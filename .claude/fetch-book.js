@@ -21256,7 +21256,7 @@ const BOOKS = {
       /* KARSKI'S PAGE NUMBERS THE OCR MANGLED — found by walking the run of markers for gaps (the run is
          1–286, with 241–255 standing in Appendix I, where the Testament stands in the manuscript). */
       ["Ls] Thus Shem, Ham", "[5] Thus Shem, Ham", "[5] read as `Ls]` (p. 137)"],
-      ["she left to pay 60] tribute", "she left to pay [60] tribute", "[60] with its opening bracket lost (p. 168)"],
+      ["she left to pay 60] tribute", "she left to pay [60] tribute", "[60] with its opening bracket lost"],
       ["tree of life. [ros] As", "tree of life. [105] As", "[105] in old-style figures read as `[ros]` (p. 196)"],
       ["baptized himself {131 ] and", "baptized himself [131] and", "[131] read as `{131 ]` (p. 213)"],
       ["for vassals L199] can", "for vassals [199] can", "[199] read as `L199]` (p. 254)"],
@@ -21853,7 +21853,7 @@ const BOOKS = {
       ["and A'i?wf'/.yz merchants", "and Nemetski merchants",
         "the italic Nemetski misread (p. 151)"],
       ["Knyaz Grigori Ostafievicii,", "Knyaz Grigori Ostafievich,",
-        "`ch` read as `cii` (p. 168)"],
+        "`ch` read as `cii`"],
       ["and the Posadnik,\\.]ieTysyatski,d,n6. the w'hole of Grea", "and the Posadnik, the Tysyatski, and the whole of Grea",
         "the italics run together and misread (p. 169)"],
       ["his displeasure, anji he", "his displeasure, and he",
@@ -21925,7 +21925,7 @@ const BOOKS = {
       ["Vseslav, iwj'az of Polotsk", "Vseslav, Knyaz of Polotsk",
         "the italic Knyaz misread (p. 7)"],
       ["The same jear the men", "The same year the men",
-        "`year` read as `jear` (p. 26)"],
+        "`year` read as `jear`"],
       ["appointed F/«(ya of Novgorod", "appointed Vladyka of Novgorod",
         "the italic Vladyka misread (p. 33)"],
       ["Afonasi- Romanovich", "Afonasi⟦2@171⟧ Romanovich",
@@ -21937,7 +21937,7 @@ const BOOKS = {
       ["and the Tsanisa Alexandra", "and the Tsaritsa Alexandra",
         "the italic Tsaritsa misread (p. 57)"],
       ["Moscow from Tsargi-ad from", "Moscow from Tsargrad from",
-        "`r` read as `i-` (p. 168)"],
+        "`r` read as `i-`"],
       ["Voyevodas Mikhali Danilovich", "Voyevodas Mikhail Danilovich",
         "two letters transposed (p. 172)"],
       ["where they liid themselves", "where they hid themselves",
@@ -22057,7 +22057,7 @@ const BOOKS = {
       ["his nephew: \" and they drove", "his nephew:\" and they drove",
         "the closing quotation mark after a colon, set off by a space (p. 12)"],
       ["the autumn was rain}', from", "the autumn was rainy, from",
-        "a y read as `}'` (p. 18)"],
+        "a y read as `}'`"],
       ["the spring they \\ let no man", "the spring they let no man",
         "a speck read as `\\` (p. 23)"],
       ["to the Hoi}'' Apostles", "to the Holy Apostles",
@@ -27000,6 +27000,466 @@ const BOOKS = {
     minChars: 1500,
   },
 
+  "le-bon-crowd": {
+    title: "The Crowd",
+    subtitle: "A Study of the Popular Mind",
+    author: "Gustave Le Bon",
+    /* The translator is not named anywhere in the 1896 printing (title page, preface or notes), and no
+       record found names one; so NO `translator` — the edition line says the translation is anonymous. */
+    edition: "T. Fisher Unwin, London, 1896, in an anonymous translation of Psychologie des foules (1895)",
+    written: "1895",
+    year: 1895,
+    /* ---------- THE LICENCE ----------
+       Psychologie des foules was published in Paris in 1895; the English translation by T. Fisher Unwin in
+       London in 1896, before 1931, so public domain in the United States. Le Bon died on 13 December 1931,
+       so the book is out of copyright wherever copyright lasts for the author's life plus ninety years or less
+       (from 2022) — NOT where it runs a hundred years (to 2031), and the rights box says so rather than
+       claiming the world. The translator is anonymous, and an anonymous work's term (seventy years from
+       publication at most) ran out long ago. THE SOURCE IS PROJECT GUTENBERG (ebook 445, typed by OCR in 1996
+       from a printing it does not name; the advertisement of Unwin's Criminology Series before the title is
+       the 1896 London issue's). Wikisource has no English text (its Author page lists the book with no link,
+       Dec 2026). THE WITNESS is the Internet Archive's scans of the 1896 printing: Google's of the Macmillan
+       New York issue (`crowdastudypopu00bongoog`, the same sheets) and the Wellcome Library's of an Ernest
+       Benn reissue of the plates (`b21272244`); their OCRs, aligned word by word against the etext, disagree
+       with it together in three places, the three `fixes` below — and agree with it everywhere else. */
+    rights:
+      "Public domain in the United States, where the English translation was published in 1896. Gustave Le Bon " +
+      "died in 1931, so the book is also out of copyright in countries where copyright lasts for the author's " +
+      "life plus ninety years or less; the translator is anonymous. The text is Project Gutenberg's " +
+      "transcription of the 1896 translation, checked against two scans of that printing.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/445",
+    urls: ["https://www.gutenberg.org/cache/epub/445/pg445-images.html"],
+    layout: "pgchapters",
+    /* the 1996 etext is rebuilt in James's form first — see `lebonPrep` */
+    prep: "lebon",
+    chapterHead: /<h5 id="CHAPTER_([IVX]+)">/,
+    front: [{ n: 1, vol: 1, anchor: 'id="PREFACE"' }],
+    /* each read off both scans (crowdastudypopu00bongoog p. 11, 139 and 228 of the text; b21272244 the same) */
+    fixes: [
+      ["precede changes of civilisations such", "precede changes of civilisation, such", "Introduction: “changes of civilisation, such as the fall of the Roman Empire” in both scans"],
+      ["have been engulfed in", "have been engulphed in", "Book II ch. I: the printing spells “engulphed”"],
+      ["old Graco-Roman world", "old Graeco-Roman world", "Book II ch. III: “Graeco-Roman”, the etext dropped a letter"],
+      /* THE ETEXT IS ASCII and dropped every accent; each row below is one the scans show — an accented
+         letter is misread by the OCR as ^, 6, d, i, S or 4 (B^rard, Copp6e, Dibats, SiScle, lyc4es, rdle,
+         rigime). Where both scans read the plain letter (Francois, employes, fete, naive, Desfosses, the
+         capitals of L'Eclair and Regime) the etext is left as it is. */
+      ["M. Berard des", "M. Bérard des", "an accent the etext dropped, read off the 1896 scans"],
+      ["apply Berenger's", "apply Bérenger's", "an accent the etext dropped, read off the 1896 scans"],
+      ["such as Breal,", "such as Bréal,", "an accent the etext dropped, read off the 1896 scans"],
+      ["the great Conde,", "the great Condé,", "an accent the etext dropped, read off the 1896 scans"],
+      ["Coppee's play", "Coppée's play", "an accent the etext dropped, read off the 1896 scans"],
+      ["the Debats, or the Siecle", "the Débats, or the Siècle", "an accent the etext dropped, read off the 1896 scans"],
+      ["with Massena that", "with Masséna that", "an accent the etext dropped, read off the 1896 scans"],
+      ["M. Scherer,", "M. Schérer,", "an accent the etext dropped, read off the 1896 scans"],
+      ["Sainte Therese", "Sainte Thérèse", "an accent the etext dropped, read off the 1896 scans"],
+      ["the Vendeen war", "the Vendéen war", "an accent the etext dropped, read off the 1896 scans"],
+      ["French lycees", "French lycées", "an accent the etext dropped, read off the 1896 scans"],
+      ["Revue litteraire", "Revue littéraire", "an accent the etext dropped, read off the 1896 scans"],
+      ["Felix Pyat", "Félix Pyat", "an accent the etext dropped, read off the 1896 scans"],
+      [" role of ", " rôle of ", "an accent the etext dropped, read off the 1896 scans"],
+      [" regime,", " régime,", "an accent the etext dropped, read off the 1896 scans"],
+      ["such as Buchner", "such as Büchner", "an umlaut the etext dropped: both scans read “Biichner”"],
+    ],
+    parts: [
+      { n: 1, label: "Preface and Introduction", from: 1, to: 2 },
+      { n: 2, label: "Book I: The Mind of Crowds", from: 3, to: 6 },
+      { n: 3, label: "Book II: The Opinions and Beliefs of Crowds", from: 7, to: 10 },
+      { n: 4, label: "Book III: The Classification and Description of the Different Kinds of Crowds", from: 11, to: 15 },
+    ],
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the life is the record's. */
+    about: [
+      "<b>The Crowd</b> is Gustave Le Bon's study of how people behave when they act together. Its claim is " +
+        "that a gathering, under certain conditions, stops being a number of individuals and becomes <i>a " +
+        "single being</i> with a mind of its own, subject to what he calls <i>the law of the mental unity of " +
+        "crowds</i>: its members' conscious personalities vanish, their sentiments take one direction, and " +
+        "<i>by the mere fact that he forms part of an organised crowd, a man descends several rungs in the " +
+        "ladder of civilisation</i>. <i>Isolated, he may be a cultivated individual; in a crowd, he is a " +
+        "barbarian.</i>",
+      "The Introduction announces that <i>the age we are about to enter will in truth be the era of crowds</i>. " +
+        "Book I describes the crowd's mind — impulsive, credulous, exaggerated, intolerant, as capable of " +
+        "heroism as of crime, thinking in images rather than arguments, and giving every conviction a " +
+        "religious shape. Book II asks how its opinions are formed: the remote factors of race, tradition, " +
+        "time, institutions and education; the immediate ones of images, words and formulas, illusions, " +
+        "experience and reason; and the leaders who move it by <i>affirmation, repetition, contagion</i> " +
+        "and prestige. <i>The masses have never thirsted after truth.</i> Book III applies all this to " +
+        "particular crowds: criminal crowds, juries, electors and parliaments.",
+      "Le Bon was born at Nogent-le-Rotrou in 1841 and trained as a physician in Paris. He travelled, wrote " +
+        "on anthropology, archaeology and the physical sciences, and had set out his ideas on the character " +
+        "of races in a book he cites here, <i>The Psychological Laws of the Evolution of Peoples</i> (1894). " +
+        "<i>Psychologie des foules</i> appeared in Paris in 1895 and in this English translation in 1896; it " +
+        "was one of the most widely read works of social psychology of its time, and Freud's <i>Group " +
+        "Psychology and the Analysis of the Ego</i> (1921) gives its second chapter to it. Le Bon died " +
+        "in 1931.",
+      "The text here is the English translation published by T. Fisher Unwin in 1896, whose translator is not " +
+        "named. It is given in its own order: the Preface, the Introduction and the three Books, whose " +
+        "chapters are numbered afresh in each Book, so a tab's number is not the chapter's; each chapter opens " +
+        "on Le Bon's summary of its matters, and the numbered heads inside it are his. His notes, and the two " +
+        "the translator added, are kept under each chapter. The transcription typed the printing's italics " +
+        "as capitals and dropped its accents; both were put back from scans of the 1896 printing. Not " +
+        "included: the title page, the contents and the publisher's advertisement.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 15 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Preface", "Introduction: The Era of Crowds",
+      "I. General Characteristics of Crowds — Psychological Law of Their Mental Unity",
+      "II. The Sentiments and Morality of Crowds",
+      "III. The Ideas, Reasoning Power, and Imagination of Crowds",
+      "IV. A Religious Shape Assumed by All the Convictions of Crowds",
+      "I. Remote Factors of the Opinions and Beliefs of Crowds",
+      "II. The Immediate Factors of the Opinions of Crowds",
+      "III. The Leaders of Crowds and Their Means of Persuasion",
+      "IV. Limitations of the Variability of the Beliefs and Opinions of Crowds",
+      "I. The Classification of Crowds",
+      "II. Crowds Termed Criminal Crowds",
+      "III. Criminal Juries",
+      "IV. Electoral Crowds",
+      "V. Parliamentary Assemblies",
+    ][n],
+    minChars: 1500,
+  },
+
+  "galton-hereditary-genius": {
+    title: "Hereditary Genius",
+    subtitle: "An Inquiry into Its Laws and Consequences",
+    author: "Francis Galton",
+    /* NO `translator`: written in English. */
+    edition: "Macmillan and Co., London, 1869",
+    written: "1869",
+    year: 1869,
+    /* ---------- THE LICENCE ----------
+       Published in London in 1869; Galton died in 1911, so the book has been out of copyright everywhere for
+       decades. THE SOURCE IS galton.org (Gavan Tredoux's site): the only transcription anywhere — Wikisource and
+       Gutenberg have none (Dec 2026) — "Fifth corrected proof of the first electronic edition, 2019", Michał
+       Kulczycki's conversion edited by Tredoux. It follows the 1892 reprint page for page, and that reprint
+       printed the 1869 text unaltered (it carries the 1869 errata page and binder's directions); its one
+       addition, the Prefatory Chapter of 1892, is left out, so the book here is the 1869 text. The site claims no
+       rights over the text; a faithful transcription of a public-domain book adds none, and nothing editorial of
+       the site's is carried (its notes, if any, are not; every footnote here is Galton's). THE WITNESS is the
+       Internet Archive's OCR of two scans of the 1869 printing (`hereditarygenius1869galt`, `b21908692`),
+       aligned word by word against the transcription: the `fixes` below are the places where both read
+       otherwise, each read before it was written. */
+    rights:
+      "Public domain worldwide. Francis Galton published Hereditary Genius in London in 1869 and died in 1911. " +
+      "The text is galton.org's transcription of the book (Gavan Tredoux's edition, 2019), checked against two " +
+      "scans of the 1869 printing.",
+    sourceName: "galton.org",
+    sourceUrl: "https://galton.org/books/hereditary-genius/",
+    url: "https://galton.org/books/hereditary-genius/text/v5/galton-1869-hereditary-genius-v5.htm",
+    layout: "galton",
+    /* the first division read, and the ones left out (the Prefatory Chapter is the 1892 reprint's, not the
+       1869 book's; the contents and errata point at printed pages) */
+    galtonFrom: /^Prefatory Chapter/,
+    galtonSkip: /^(?:Prefatory Chapter|Contents|ERRATA)/,
+    /* THE NOTE ON PANGENESIS RUNS OVER TWO PAGES (pp. 371–372), and the transcription set its second half —
+       the table of gemmules, the series, and three paragraphs down to "(r/2)ⁿ." — in the body, between "the
+       means of foretelling" and "the average distribution", where it cuts Galton's sentence in two. It is moved
+       back into the note (the table as lines: a note carries no table), the sentence rejoined. The transcription
+       wrote the series' over-lined terms in square brackets and added a note of its own saying so ("[Ed.]");
+       that note and its marker go, and the brackets become parentheses, which is what the over-line means.
+       Every step throws if it does not find its text. */
+    galtonPost: (chapters) => {
+      const ch = chapters.find((c) => c.html.includes("means of foretelling</p>"));
+      if (!ch) throw new Error("galtonPost: the Pangenesis note's body break is gone");
+      const cut = "means of foretelling</p>\n", end = "the average distribution of characteristics";
+      const a = ch.html.indexOf(cut), z = ch.html.indexOf(end);
+      if (a < 0 || z < a) throw new Error("galtonPost: the Pangenesis note's run is not where it was");
+      let run = ch.html.slice(a + cut.length, z);
+      ch.html = ch.html.slice(0, a) + "means of foretelling " + ch.html.slice(z);
+      const ed = ch.notes.findIndex((n) => /over-lined\. \[Ed\.\]/.test(n));
+      if (ed < 0 || !run.includes('data-fn="' + (ed + 1) + '"')) throw new Error("galtonPost: the editor's note is not in the run");
+      run = run.replace(/<sup class="fn" data-fn="\d+"><\/sup>/, "");
+      ch.notes.splice(ed, 1);
+      ch.html = ch.html.replace(/<sup class="fn" data-fn="(\d+)"><\/sup>/g, (w, n) => '<sup class="fn" data-fn="' + (+n > ed + 1 ? n - 1 : n) + '"></sup>');
+      run = run.replace(/<div class="bk-table"><table>([\s\S]*?)<\/table><\/div>\n?/, (w, t) =>
+        t.split(/<\/tr>/).map((r) => r.split(/<\/td>/).map((c) => c.replace(/<\/?(?:tr|td)\b[^>]*>/g, "").trim()).filter(Boolean).join(" | "))
+          .filter(Boolean).join("<br>") + "<br>");
+      run = run.replace(/<\/p>\n<p>/g, "<br>").replace(/<\/?p>/g, "").replace(/\[([^\]]*)\]/g, "($1)").trim();
+      const fn = ch.notes.findIndex((n) => /Then—$/.test(n));
+      if (fn < 0) throw new Error("galtonPost: the Pangenesis note's first half is gone");
+      ch.notes[fn] += "<br>" + run;
+    },
+    fixes: [
+      ["to realise", "to realize", "read off both scans of the 1869 printing"],
+      ["alike, arid", "alike, and", "read off both scans of the 1869 printing"],
+      ["of Quetetet's", "of Quetelet's", "read off both scans of the 1869 printing"],
+      ["On other", "On either", "read off both scans of the 1869 printing"],
+      ["can utilise", "can utilize", "read off both scans of the 1869 printing"],
+      ["Just. C. F", "Just. C. P", "read off both scans of the 1869 printing"],
+      ["its connection", "its connexion", "read off both scans of the 1869 printing"],
+      ["Walpole (Earl of Oxford", "Walpole (Earl of Orford", "read off both scans of the 1869 printing"],
+      ["person if", "person is", "read off both scans of the 1869 printing"],
+      ["Lord. Homer", "Lord. Horner", "read off both scans of the 1869 printing"],
+      ["Earl (PHI", "Earl (Pitt", "read off both scans of the 1869 printing"],
+      ["is beat", "is best", "read off both scans of the 1869 printing"],
+      ["terrible comet", "terrible cornet", "read off both scans of the 1869 printing"],
+      ["created Earl of Oxford", "created Earl of Orford", "read off both scans of the 1869 printing"],
+      ["Mrs. Darner", "Mrs. Damer", "read off both scans of the 1869 printing"],
+      ["haute, d'ob", "haute, d'où", "read off both scans of the 1869 printing"],
+      ["qu'on pent", "qu'on peut", "read off both scans of the 1869 printing"],
+      ["first Earl of Oxford", "first Earl of Orford", "read off both scans of the 1869 printing"],
+      ["Ali. Marias", "Ali. Marius", "read off both scans of the 1869 printing"],
+      ["Geo. HI", "Geo. III", "read off both scans of the 1869 printing"],
+      ["writer, “Zeiuco", "writer, “Zeluco", "read off both scans of the 1869 printing"],
+      ["the Redmontese", "the Piedmontese", "read off both scans of the 1869 printing"],
+      ["Henry Champemoun", "Henry Champernoun", "read off both scans of the 1869 printing"],
+      ["Gawen Champemoun", "Gawen Champernoun", "read off both scans of the 1869 printing"],
+      ["Niebuhr, Person", "Niebuhr, Porson", "read off both scans of the 1869 printing"],
+      ["until at", "until aet", "read off both scans of the 1869 printing"],
+      ["weak arid", "weak and", "read off both scans of the 1869 printing"],
+      ["Meric Casaubom", "Meric Casaubon", "read off both scans of the 1869 printing"],
+      ["enjoying the tide", "enjoying the title", "read off both scans of the 1869 printing"],
+      ["of Font de", "of Pont de", "read off both scans of the 1869 printing"],
+      ["Beranger; Bums", "Beranger; Burns", "read off both scans of the 1869 printing"],
+      ["cold, stem", "cold, stern", "read off both scans of the 1869 printing"],
+      ["Miss Corn", "Miss Corri", "read off both scans of the 1869 printing"],
+      ["wretched hypochondrical", "wretched hypochondriacal", "read off both scans of the 1869 printing"],
+      ["Jean Pieriuigi", "Jean Pierluigi", "read off both scans of the 1869 printing"],
+      ["S. Carietto", "S. Carletto", "read off both scans of the 1869 printing"],
+      ["most nattering", "most flattering", "read off both scans of the 1869 printing"],
+      ["John Miens", "John Mieris", "read off both scans of the 1869 printing"],
+      ["are, singularity", "are, singularly", "read off both scans of the 1869 printing"],
+      ["Divines; if", "Divines; it", "read off both scans of the 1869 printing"],
+      ["attached appeals", "attached appears", "read off both scans of the 1869 printing"],
+      ["Renforth; Sculler", "Renforth; Sadler", "read off both scans of the 1869 printing"],
+      ["of alt Classes", "of all Classes", "read off both scans of the 1869 printing"],
+      ["<td>F, R BP. BPS. nS.", "<td>F. B. BP. BPS. nS.", "read off both scans of the 1869 printing"],
+      ["Wedderbum (", "Wedderburn (", "read off both scans of the 1869 printing"],
+      ["Walpole</b>, 1st Earl of Oxford", "Walpole</b>, 1st Earl of Orford", "read off both scans of the 1869 printing"],
+      ["[R] Died at sea", "[B.] Died at sea", "read off both scans of the 1869 printing"],
+      ["[P.] Captain Byron", "[F.] Captain Byron", "read off both scans of the 1869 printing"],
+      ["Urahnfraa", "Urahnfrau", "read off both scans of the 1869 printing"],
+      ["who are <i>italicised</i>", "who are <i>italicized</i>", "read off both scans of the 1869 printing"],
+      ["<b>Hillery</b> Jean Adam", "<b>Hiller</b>, Jean Adam", "read off both scans of the 1869 printing"],
+      ["Head Master of Harrow.<br>Rev. Dr. George Butler; Dean of Peterborough, previously<br>Head Master", "Head Master of Harrow.<br>F. Rev. Dr. George Butler; Dean of Peterborough, previously Head Master", "read off both scans of the 1869 printing"],
+      ["sqrt(<i>h*hb<sup>2</sup></i>)<i>, or</i> as <i>sqrt(hw).</i>", "√(<i>h</i> × <i>hb</i><sup>2</sup>), or as √(<i>hw</i>).", "the transcription's spelling of the printed radicals"],
+      ["varies as <i>hb<sup>2</sup>,</i>", "varies as <i>hb</i><sup>2</sup>,", "the comma out of the italic"],
+      ["pretty poem,<sup>1</sup> of", "pretty poem, of", "a marker whose note (the German verse) the transcription sets in the text, below"],
+      ["foot-note<sup>1</sup>—", "foot-note—", "a marker whose note, the table of the judges' kin, the transcription sets in the text"],
+      ["tena cious", "tenacious", "a word split at a line end in the printing, rejoined"],
+      ["com mended", "commended", "a word split at a line end in the printing, rejoined"],
+      ["penu-</p>\n<p>rious", "penurious", "a word split across a page in the printing, rejoined"],
+      ["conver-</p>\n<p>sation", "conversation", "a word split across a page in the printing, rejoined"],
+      ["bat- tery", "battery", "a word split at a line end in the printing, rejoined"],
+      ["re lationships", "relationships", "a word split at a line end in the printing, rejoined"],
+      ["intelli-gence", "intelligence", "a word split at a line end in the printing, rejoined"],
+      ["ille-gitimate", "illegitimate", "a word split at a line end in the printing, rejoined"],
+      ["impres-sions", "impressions", "a word split at a line end in the printing, rejoined"],
+      ["im-beciles", "imbeciles", "a word split at a line end in the printing, rejoined"],
+      ["in-formation", "information", "a word split at a line end in the printing, rejoined"],
+      ["parent-age", "parentage", "a word split at a line end in the printing, rejoined"],
+      ["sub-stance", "substance", "a word split across a page in the printing, rejoined"],
+      ["appear to-be light", "appear to be light", "a hyphen the printing does not have"],
+      ["1'", "l'", "the figure 1 for the letter l in the French quotations"],
+      ["KlNSHIP", "KINSHIP", "a lower-case l for the capital I in the transcription"],
+      ["remark able", "remarkable", "a word split at a line end in the printing, rejoined"],
+      [" Due d", " Duc d", "Duc in the printing (the transcription has Duc elsewhere; OCR reads the c as e)"],    ],
+    parts: [
+      { n: 1, label: "The method", from: 1, to: 6 },
+      { n: 2, label: "The kinships of eminent men", from: 7, to: 19 },
+      { n: 3, label: "Conclusions", from: 20, to: 24 },
+    ],
+    about: [
+      "<b>Hereditary Genius</b> is Francis Galton's attempt to prove by statistics that ability is inherited. " +
+        "It opens: <i>I propose to show in this book that a man's natural abilities are derived by " +
+        "inheritance, under exactly the same limitations as are the form and physical features of the whole " +
+        "organic world.</i> From this he drew the conclusion on which the rest of his career turned: that " +
+        "<i>it would be quite practicable to produce a highly-gifted race of men by judicious marriages during " +
+        "several consecutive generations.</i>",
+      "The first chapters argue that <i>high reputation is a pretty accurate test of high ability</i>, and " +
+        "borrow from Quetelet the <i>law of deviation from an average</i> — the normal curve — to grade men " +
+        "by natural gifts. The body of the book is a set of dictionaries: the judges of England from 1660, " +
+        "statesmen, commanders, writers, men of science, poets, musicians, painters, divines, Cambridge " +
+        "classics, oarsmen and wrestlers, each name followed by its eminent kinsmen, and each group summed up " +
+        "in tables of how often fathers, sons, brothers and more distant relations were eminent too. The last " +
+        "chapters compare <i>the comparative worth of different races</i> and the influences that raise or " +
+        "lower a nation's ability.",
+      "Galton, a half-cousin of Charles Darwin, had made his name as an explorer of south-west Africa and a " +
+        "geographer before he turned to heredity; this book grew out of two magazine articles of 1865. It " +
+        "counted achievement and gave little weight to wealth, schooling and opportunity, which critics " +
+        "pointed out at once, and its ranking of races — <i>about as much as our race is above that of the " +
+        "African negro</i> — is a prejudice of its time, not a finding. It was nonetheless a founding work of " +
+        "the statistical study of human differences, and of the eugenics Galton named in 1883.",
+      "This is the first edition of 1869. Its 27 pedigree charts and 8 other illustrations are left out, as is " +
+        "the Prefatory Chapter Galton added to the reprint of 1892.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 24 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Preface", "Introductory Chapter",
+      "Classification of Men According to Their Reputation",
+      "Classification of Men According to Their Natural Gifts",
+      "Comparison of the Two Classifications",
+      "Notation",
+      "The Judges of England Between 1660 and 1865",
+      "Statesmen",
+      "English Peerages; Their Influence upon Race",
+      "Commanders",
+      "Literary Men",
+      "Men of Science",
+      "Poets",
+      "Musicians",
+      "Painters",
+      "Divines",
+      "Senior Classics of Cambridge",
+      "Oarsmen",
+      "Wrestlers of the North Country",
+      "Comparison of Results",
+      "The Comparative Worth of Different Races",
+      "Influences That Affect the Natural Ability of Nations",
+      "General Considerations",
+      "Appendix",
+    ][n],
+    minChars: 1500,
+  },
+
+  "kohler-mentality-of-apes": {
+    title: "The Mentality of Apes",
+    author: "Wolfgang Köhler",
+    translator: "Ella Winter",
+    edition: "Kegan Paul, Trench, Trubner & Co., London, and Harcourt, Brace & Company, New York, 1927: the second edition, revised and reset, of Ella Winter's translation (first published 1925) from the second German edition of Intelligenzprüfungen an Menschenaffen (1921)",
+    // Intelligenzprüfungen an Anthropoiden appeared in Berlin in 1917; the experiments ran on Tenerife, 1913–1917
+    written: "1917–1921",
+    year: 1917,
+
+    /* ---------- THE LICENCE, WITH A LIMIT TO STATE ----------
+       Published in New York and London in 1927 (the title page of the 1927 printing), so this edition entered the
+       United States public domain in 2023. Köhler died in 1967 and Ella Winter in 1980, so it is in copyright almost
+       everywhere else; the rights line says so.
+       ---------- WHICH PRINTING ----------
+       The first English edition (1925) has no open scan this session could reach (Dec 2026): HathiTrust holds three
+       (Michigan, California) behind a challenge page, Google's API was out of quota, and every archive.org item dated
+       1925 is in fact the second edition — its title page reads "Second edition (revised and reset) 1927" (the DLI's
+       three copies are reprints of 1931 and later; mentalityofapes0000kohl lists the series to the 1950s). So the
+       text is the 1927 second edition: Winter's translation, revised by her and reset. NO TRANSCRIPTION EXISTS
+       (neither Wikisource nor Gutenberg). Read by the `ocrvote` layout off FOUR scans of the 1927 setting: the
+       Internet Archive's own scan of a later reprint (`mentalityofapes0000kohl`, the cleanest OCR) as the primary,
+       the 1927 printing itself (a Google scan, `kohler-1927-the-mentality-of-apes`), and two Digital Library of India
+       copies (in.ernet.dli.2015.187610, .218383; the first lacks some leaves, which only costs it votes there).
+       ---------- WHAT IS TAKEN ----------
+       Köhler's Preface and Winter's Translator's Note (one tab), the Introduction, the eight chapters, the Conclusion
+       and the Appendix. Not taken: the contents and list of plates, the 9 plates and 19 figures, the index, and the
+       footnotes, which the engine drops with their marks. */
+    rights:
+      "Public domain in the United States, where this edition of Ella Winter's translation was published in 1927. " +
+      "Wolfgang Köhler died in 1967 and Ella Winter in 1980, so the book is still in copyright in most other " +
+      "countries. The plates, figures, footnotes and index are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/kohler-1927-the-mentality-of-apes",
+
+    about: [
+      "<b>The Mentality of Apes</b> is Wolfgang Köhler's account of the experiments he made on chimpanzees at the " +
+        "anthropoid station the Prussian Academy of Science kept on Tenerife between 1913 and 1917. He set his apes problems they " +
+        "could see whole — food beyond a fence, out of reach behind bars, hung from the roof — and watched how they " +
+        "solved them: by going round, by pulling in a string or reaching with a stick, by dragging a box under the " +
+        "fruit and, later, piling one box on another. The most famous scene is Sultan's: after failing with two " +
+        "short sticks, he fitted one into the other, then <i>with the greatest assurance, pushes the thinner one in " +
+        "again, so that it is firmly wedged, and fetches a fruit with the lengthened implement.</i>",
+      "Köhler's argument is against the view, then usual in animal psychology, that such feats come from blind " +
+        "trial and error rewarded by chance. He describes solutions that appear suddenly, as a whole, once the " +
+        "animal has grasped the shape of the situation — what he calls insight — and he tests where his apes fail " +
+        "as carefully as where they succeed. His Conclusion begins: <i>The chimpanzees manifest intelligent " +
+        "behaviour of the general kind familiar in human beings.</i> The Appendix gathers his observations of the " +
+        "apes' everyday life: their play, their fears, their dances and their dealings with one another.",
+      "Köhler (1887–1967) was one of the founders of Gestalt psychology, and the book is one of its classic " +
+        "studies. The German original appeared in 1917 and in a second edition in 1921. Ella Winter's English " +
+        "translation was first published in 1925; this is its second edition, revised and reset, of 1927.",
+      "<b>How this text was made.</b> No transcription of the book exists, so Folio read it off four scans of " +
+        "the 1927 setting, comparing their machine readings (OCR) word by word and taking, where they disagree, " +
+        "the reading that is an English word. A misreading that is itself a real word can survive. The plates, " +
+        "the figures, the footnotes and the index are not included; the survey of the board test in Chapter " +
+        "VIII, printed in two columns, is set as a table.",
+    ],
+
+    /* WHAT THE VOTE LEAVES (Dec 2026), each read against the primary's page */
+    reFixes: [
+      [/<p class="bk-head">W\. Kohler<\/p>\n<p>Berlin, October 1924\.<\/p>/g, "<p>W. Kohler<br>Berlin, October 1924.</p>", "the Preface's signature, read as a head"],
+      [/<p class="bk-head">Ella Winter<\/p>$/g, "<p>Ella Winter</p>", "the Translator's Note's signature, read as a head"],
+      [/^<p class="bk-head">Introduction<\/p>\n/g, "", "the Introduction's head under the book's title (the tab carries it)"],
+      [/^<p>Handling of Objects (?=Experimental)/g, "<p>", "the second line of chapter III's head, read as text"],
+      [/^<p>V Building (?=When)/g, "<p>", "chapter V's numeral and the second line of its head, read as text"],
+      [/^<p class="bk-head">Some Contributions to the Psychology of Chimpanzees1<\/p>\n/g, "", "the Appendix's own head (the tab carries it)"],
+      [/ (?:II|VII|Ill)<\/p>$/g, "</p>", "the next chapter's numeral, read onto the last line of the one before"],
+      [/with children and The example quoted on p\. 39 shows that the results sometimes<\/p>$/g, "with children and primitive peoples (for more advanced problems), and perhaps also with imbeciles and mental defectives.</p>", "the last page of chapter II is mostly footnote: its two lines of text were taken for the note, and the note's first line for text"],
+      [/ redoubtable Grande for instance, approaches, with unmisadvantage\./g, " redoubtable Grande for instance, approaches, with unmistakable intent to use the first animal\u2019s efforts for her own advantage.", "the first line of p. 172, lost under the running head"],
+      [/aggressor,!<\/p>$/g, "aggressor.</p>", "a note figure read as ,!"],
+      [/survey:<\/p>\n<p>Chica\.[\s\S]*?(?=<p>These results prove)/g, "survey:</p>\n<p>Chica.</p>\n<div class=\"bk-table\"><table><tr><td>(18.3 and 20.3) Normal position of the board.</td><td>The direction 0\u00b0 is steadily adhered to.</td></tr><tr><td>(18.3) The board is turned as shown in Fig. 18.</td><td>Chica is so violent, that the objective bounces and jumps towards the opening; immediately thereupon the solution occurs. (At a repetition, the solution occurs only after the same assistance of chance.)</td></tr><tr><td>(20.3) Same position.</td><td>Direction 0\u00b0 to begin with; banana jumps away, solution follows. In two repetitions, clear solution from the very beginning. (However, compare below.)</td></tr><tr><td>Two months later (16.4) Normal position.</td><td>Direction 0\u00b0, objective actually lifted over the edge. At repetition, direction 0\u00b0 is maintained, in spite of strong chance aids; almost from the open side itself, objective is brought back at 0\u00b0. But suddenly, sharply distinguished, the solution occurs (180\u00b0, and so forth). In two further repetitions the circuitous curve is entered upon correctly from the beginning; but at the same time there are several \u201csudden reversals\u201d, such as we are used to in Nueva (by no means mere \u201ctrying-around\u201d). Last repetition: even this disturbance disappears.</td></tr></table></div>\n<p>In the experiments of March 20th, Chica obtains for herself very characteristic aid. She does not, as she used to, work from the ground, but sits down on a cross-beam of the bars about seventy centimetres up, not in the middle of the arrangement, but at point C (cf. Fig. 18). One can see at a glance how the circuitous route is thus facilitated, and not only from a motor standpoint.</p>\n<p>Grande.</p>\n<div class=\"bk-table\"><table><tr><td>(18.3 and 14.5) Normal position.</td><td>Direction 0\u00b0 is persisted in, in spite of chance aids. Grande beats the board with rage.</td></tr><tr><td>(14.5) Quarter turn to the left.</td><td>Grande keeps the primitive direction.</td></tr><tr><td>Further quarter turn. (Opening to the side.)</td><td>Problem solved at once at 90\u00b0.</td></tr><tr><td>Quarter turn backwards.</td><td>This problem, too, perfectly plainly solved now. (Direction 135\u00b0.)</td></tr><tr><td>Normal position.</td><td>From the beginning 180\u00b0, and faultless solution.</td></tr><tr><td>One month later (18.6) Normal position.</td><td>Clear solution from the very first moment.</td></tr></table></div>\n<p>[Grande tries at times to shorten the proceedings by drawing the whole board with the stick, or with her free hand, towards the bars. The direction 90\u00b0 occurs for the first time with this animal when the board is lying at right angles, turned sideways; it occurred immediately under these conditions. That the solution is afterwards quite naturally transferred to the two more difficult positions, although they require modified movements, that this change is taken into consideration, shows the grasping of \u201cstructural relation.\u201d A further test was added to the one on May 14th (when the board was in its normal position), by giving the board a quarter turn to the right from its normal position; the solution came at once, the curve being made to the right corresponding to the change of position (right and left being here always reckoned from the animal).]</p>\n<p>Tercera.</p>\n<div class=\"bk-table\"><table><tr><td>(18.3; 20.3; 18.6) Normal position.</td><td>Direction always 0\u00b0, although there are chance aids.</td></tr><tr><td>(20.3; 18.6) Quarter turn to left.</td><td>Clumsy movements at 0\u00b0, in spite of chance aids; the animal looks extremely stupid and lazy.</td></tr><tr><td>(18.6) Further quarter turn to left (opening to the side).</td><td>Solution occurs immediately at 90\u00b0.</td></tr><tr><td>(18.6) Quarter turn back again.</td><td>Tercera begins at 0\u00b0, discovers the solution immediately by chance aid (beginning at about 135\u00b0). In two repetitions the circuitous curve is entered upon from the very beginning.</td></tr></table></div>\n<p>Tercera, who is usually very lively, but immediately falls into a kind of stupor when she is to perform experiments, shows quite a striking difference between the stick movements before the beginning of the solution and after the critical moment (e.g. after the aid of chance); at first, she vaguely fumbled, but her movements became precise the moment the direction of the solution appeared. Though her working remains always clumsy.</p>\n<p>Tschego.</p>\n<div class=\"bk-table\"><table><tr><td>(20.3) Normal position.</td><td>Direction 0\u00b0 without any deviation.</td></tr><tr><td>Quarter turn to the left.</td><td>The direction remains for a long time 0\u00b0, until Tschego finally in a great rage breaks the stick to pieces on the board.</td></tr><tr><td>Further quarter turn to left (opening at side).</td><td>Tschego remains at 0\u00b0 for a while, then suddenly changes over to a clear and careful solution (i.e. beginning with 90\u00b0). On repetition the direction is again 0\u00b0 to begin with, but changes abruptly to the right one.</td></tr></table></div>\n<p>During Tschego\u2019s solutions, a remarkable motor phenomenon takes place; when the objective is already nearly at the opening, the animal changes the stick from its right to its left hand, presumably because the right is tired, and now for a moment performs with its left hand movements in symmetrical relation to the foregoing ones (i.e. to the right at 90\u00b0), so that the banana is pushed a few centimetres back into the drawer. This error, it is true, is immediately corrected, but occurs again every time the stick is changed from left to right hand for a moment. This phenomenon has nothing in common with the sudden change from the new direction to the biologically primitive one, noticed in Chica and Nueva, but may be due to the co-ordination of motor functions of both arms, which with us too, will often make symmetrical transfers from one side of the body to the other in preference to identical ones.</p>\n<p>Rana.</p>\n<div class=\"bk-table\"><table><tr><td>(19.6) Normal position.</td><td>Works all the time at 0\u00b0.</td></tr><tr><td>Quarter turn to left.</td><td>Remains at 0\u00b0 without any deviation.</td></tr><tr><td>Further quarter turn to left (opening sideways).</td><td>Rana keeps on for a little time at 0\u00b0, but afterwards goes over to the solution. On a first repetition the same procedure takes place, i.e. beginning at 0\u00b0 and later transition to 90\u00b0; on the second repetition Rana keeps obstinately to the primitive direction and does not leave it, even when the objective is quite close to the opening.</td></tr></table></div>\n", "the survey of the board test (pp. 235\u2013240), set in two columns \u2014 the conditions, the result \u2014 which the scans read across, row by row; rebuilt as a table from the primary's rows, with the Grande paragraph's \\\"right\\\" the vote lost and the closing bracket of Rana's \\\"(19.6)\\\""],
+      [/himself \(about 45\)—/g, "himself (about 45°)—", "a degree sign read as 0, then dropped"],
+      [/\bcomer(s?)\b/g, (m, s) => "corner" + s, "rn read as m (the book has no comer)"],
+      [/deviating by 90 from/g, "deviating by 90° from", "a degree sign the vote dropped"],
+      [/ ?(?:photo)?PLATE (?:II|III|V|IX)\.(?: [A-Z][A-Z,’\x27-]*)+(?= )/g, "", "the captions of Plates II, III, V and IX, which the scans read into the sentence they interrupt"],
+      [/photoPLATE VIII\. WOODEN BANANA-BASKET, FULL AND EMPTY graph/g, "photograph", "Plate VIII's caption, read into the middle of \"photograph\""],
+      [/the spring IV\. GRANDE ON AN INSECURE CONSTRUCTION \(NOTE<\/p>\n<p class="bk-head">Sultan’s Sympathetic Left Hand\)<\/p>\n<p>of 1916/g, "the spring of 1916", "Plate IV's caption, read as a head across a sentence"],
+      [/(["“])do the job And we human<\/p>\n<p class="bk-head">[^<]*?Chica<\/p>\n<p>beings, too,/gi, (m, q) => q + "do the job" + (q === "“" ? "”" : "\"") + ". And we human beings, too,", "Plate VII's caption, read as a head across a sentence; the closing quotation mark as the 1927 printing has it"],
+      [/ a few moments and APE<\/p>\n<p class="bk-head">Oooooooooooo Oooo<\/p>\n<p>Fig\. 17\. then/g, " a few moments and then", "Fig. 17 (the board and its marks), read as a head across a sentence"],
+      [/the objective C am ‘Bars in 3 3\) “3 T X Fig 2\. Fig\. 3\. hung/g, "the objective hung", "the labels of Figs. 2 and 3, read into the sentence"],
+      [/In their Fig oscillations/g, "In their oscillations", "Fig. 4's label, read into the sentence"],
+      [/a third example Fig\. io\. may be added/g, "a third example may be added", "Fig. 10's label, read into the sentence"],
+      [/at one THE USE OF IMPLEMENTS 29 metre’s/g, "at one metre’s", "the running head of p. 29, a page that is mostly figure"],
+      [/approaching go\.! To/g, "approaching 90°. To", "90\u00b0 read as go, its note figure as !"],
+      [/\(“Cest alien”:/g, "(\u201cGestalten\u201d:", "the German word misread"],
+      [/\(cf\. Fig\. i\)/g, "(cf. Fig. 1)", "1 read as i"],
+      [/\bFig\. io\b/g, "Fig. 10", "10 read as io"],
+      [/(?<=[a-z.,;:’”)])\}/g, "", "a note figure read as }"],
+      [/\s*oo\.["”] De,\. pane[\s\S]*?Door Fig\. 8\.<\/p>\n/g, "</p>\n", "Fig. 8 (the four doors and the objective), its marks and labels read as a line of text and a row of asterisks"],
+      [/\bjote de vivre/g, "joie de vivre", "i read as t (the primary reads joie)"],
+      [/\bcon structed\b/g, "constructed", "a word broken at a line end without its hyphen"],
+      [/\bcircum-\. stances\b/g, "circumstances", "a word broken across a page, the running head's stop left between"],
+      [/\bnotstand\b/g, "not stand", "two words run together at a line end"],
+      [/bounces awayf rom her/g, "bounces away from her", "a space set one letter late"],
+      [/([a-z])[!?](?= [a-z])/g, (m, p) => p, "a note figure read as ! or ? after a word, the sentence running on (the book has no such mark mid-sentence)"],
+      [/([a-z)][.,;:])[!?*]+(?= |<\/p>)/g, (m, p) => p, "a note figure read as ! ? or * after the stop"],
+      [/([a-z][.,;:!?’”)])[12](?= [A-Z“‘(])/g, (m, p) => p, "a note figure glued to the stop"],
+      [/had been used a a footstool/g, "had been used as a footstool", "s read as ? (the note-figure rule above takes the ?)"],
+      // figure labels and captions the OCR read into the text, and misreadings — each read off the 1927 page image
+      [/ Inside Corridor Fig\. 5\.<\/p>/g, "</p>", "Fig. 5's labels and caption"],
+      [/behind Di\. Both have often perched on the doors; at 6 \+ \+ Objective\.<\/p>\n<p>Fig\. 9\. one time/g, "behind D1. Both have often perched on the doors; at one time", "Fig. 9's labels and caption; D1 as the figure labels it"],
+      [/\bDi to D4 represent/g, "D1 to D4 represent", "D1 read as Di"],
+      [/\(instead of a box or a table, Plone of the ladder see p\. 48 above\)/g, "(instead of a box or a table, see p. 48 above)", "Fig. 11's label “Plane of the ladder”"],
+      [/directly under the objective Fig\. 11\. in a vertical/g, "directly under the objective in a vertical", "Fig. 11's caption"],
+      [/by means of the small Objective Fig\. 12\. stick/g, "by means of the small stick", "Fig. 12's label and caption"],
+      [/in Fig\. ya\)/g, "in Fig. 7a)", "7a read as ya"],
+      [/in contrast to 46\)/g, "in contrast to 4 b)", "4 b read as 46"],
+      [/to knock or Jasso it down/g, "to knock or lasso it down", "the serifed l read as J by every OCR"],
+      [/connects them again’’, The keeper/g, "connects them again”. The keeper", "the closing quote and stop read as ’’, (the 1927 page: again ”.1 — the note figure dropped with the notes)"],
+      [/\bcomphcated\b/g, "complicated", "li read as h"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Section",
+    chapters: Array.from({ length: 12 }, (_, i) => i + 1),
+    titleOf: (n) => [
+      "Preface", "Introduction", "Roundabout Methods", "The Use of Implements", "The Use of Implements (Continued): Handling of Objects",
+      "The Making of Implements", "The Making of Implements (Continued): Building", "Detours with Intermediate Objectives",
+      "“Chance” and “Imitation”", "The Handling of Forms", "Conclusion", "Appendix: Some Contributions to the Psychology of Chimpanzees",
+    ][n - 1],
+    parts: [
+      { n: 1, from: 1, to: 2, t: "Preface and Introduction" },
+      { n: 2, from: 3, to: 10, t: "The Experiments" },
+      { n: 3, from: 11, to: 12, t: "Conclusion and Appendix" },
+    ],
+    minChars: 800,
+    ocr: {
+      /* the engine's options for this printing (docs/library-importer.md, "ocrvote"): headExempt — a chapter's
+         numeral, set on its own row over the title; figNote — the footnotes are set nearly as tall as the text, so
+         they begin at the first row set off by a gap whose first token is a note figure or the OCR's reading of one
+         (», *, ^, a digit); noteRatio — how much shorter than the page's text a row may be and still start the
+         notes; Hq: 0.5 — the page's text height is the median row, not the 75th percentile (the default let the
+         body of short pages fall into the notes); preHead — the numeral row that stands over a chapter's head is
+         part of the head; degree — keep the many angles ("45°", "90°") the OCR glues to their figure. */
+      opt: { Hq: 0.5, degree: true, headExempt: /^(?:[IVXL]{1,4}|Ill|IT|Il)$/, preHead: /^(?:[IVXL]{1,4}|Ill|IT|Il)$/, figNote: /^(?:\d{1,2}|[»«*'^l])\s*[A-Z(]/, noteRatio: 0.88 },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      // an identity tokenFix, for the frequent-token protection it switches on (the apes' names: Tschego, Rana, Koko)
+      tokenFix: (t) => t,
+      witnesses: [
+        { url: "https://archive.org/download/mentalityofapes0000kohl/mentalityofapes0000kohl_djvu.xml", from: 13, to: 360 },
+        { url: "https://archive.org/download/kohler-1927-the-mentality-of-apes/Kohler%201927%20The_Mentality_of_Apes_djvu.xml", from: 15, to: 362 },
+        { url: "https://archive.org/download/in.ernet.dli.2015.218383/2015.218383.The-Mentality_djvu.xml", from: 11, to: 358 },
+        { url: "https://archive.org/download/in.ernet.dli.2015.187610/2015.187610.The-Mentality-Of-Apes_djvu.xml", from: 4, to: 331 },
+      ],
+      // the primary's leaf on which each tab opens
+      starts: [[13, 1], [15, 2], [25, 3], [39, 4], [81, 5], [115, 6], [153, 7], [199, 8], [211, 9], [251, 10], [291, 11], [297, 12]],
+    },
+  },
   "nietzsche-zarathustra": {
     title: "Thus Spake Zarathustra",
     subtitle: "A Book for All and None",
@@ -51435,6 +51895,265 @@ function thorndikePrep(h, warn) {
   return h;
 }
 
+/* ============================================================
+   LE BON'S THE CROWD — a 1996 etext rebuilt in the `pgchapters` form     (prep: "lebon")
+   ============================================================
+   Dec 2026. Project Gutenberg's ebook 445 is the anonymous English translation (T. Fisher Unwin, 1896),
+   typed by OCR in 1996 and later marked up as one run of bare `<p>`s and heads at any level: no rules, no
+   anchors, no italics. `lebonPrep` rebuilds it as James's form, every count asserted:
+   · THE DIVISIONS are the Preface (untitled in the file, the paragraphs between the author line and
+     CONTENTS), the Introduction and the chapters of Books I–III, whose numerals restart in each Book; each
+     gets a rule and a SEQUENTIAL `<h5 id="CHAPTER_N">` (the titles are the entry's `titleOf`). The Book
+     heads and their subtitles go (the parts name them), and so does the contents list.
+   · EACH CHAPTER OPENS ON LE BON'S ARGUMENT — the dashed list of its matters, set in small type under the
+     title in the 1896 printing — which becomes a head line, as the Origin's does; the numbered section heads
+     inside a chapter ("2. TRADITIONS", typed at <h3>, <h4> or <h5> alike) become head lines in title case.
+   · THE 29 NOTES are typed in the run as a paragraph opening on "[n]", and A NOTE'S LATER PARAGRAPHS are the
+     paragraphs after it that the file sets WITHOUT its `margin-top` (the body resumes on one that has it) —
+     read off the 1896 scans, where those paragraphs are the note's small type (notes 6, 8, 9, 12, 18, 20 and
+     23 run on, mostly as quotations). Each goes to the foot of its division in James's anchor form.
+   · ITALICS ARE TYPED AS CAPITALS ("the LAW OF THE MENTAL UNITY OF CROWDS"): a run of capitals in a paragraph
+     with a word of three letters or more is made italic in lower case; a Roman numeral and a lone capital
+     letter (M. X——, "L'Eclair") are not; a single capitalised word opening a paragraph is the printer's
+     capital for the first word after a head ("WHEN studying"), and an argument's section names, set in
+     capitals, take title case. A backtick is the etext's opening single quote. */
+const LEBON_CHAPTERS = 14; // the Introduction and 4 + 4 + 5 chapters (the Preface is `front`)
+function lebonPrep(h, warn) {
+  const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
+  if (s0 < 0 || e0 < 0) throw new Error("lebon: no START and END lines");
+  const body = h.slice(s0, e0);
+  let joins = 0; // a hyphen at a line's end is the word's own ("fellow-\nmen"): kept, the break closed up
+  let ticks = 0; // a single opening quote is typed as a backtick (`You are entirely in error,'): made ‘
+  const blocks = [...body.matchAll(/<(p|h[1-6])\b([^>]*)>([\s\S]*?)<\/\1>/g)].map((m) => ({
+    tag: m[1], margin: /margin-top/.test(m[2]), t: m[3].replace(/(\w)-\n\s*(?=\w)/g, (w, a) => (joins++, a + "-")).replace(/\s+/g, " ").replace(/`/g, () => (ticks++, "\u2018")).trim(),
+    id: (/id="(id\d+)"/.exec(m[2]) || [])[1] }));
+  const at = (id) => { const i = blocks.findIndex((b) => b.id === id); if (i < 0) throw new Error("lebon: no block " + id); return i; };
+  const c = { notes: 0, cont: 0, args: 0, heads: 0, caps: 0, marks: 0, opening: 0, argCaps: 0 };
+  const caps = (t) => t.replace(/\b[A-Z][A-Z'\-]*(?:[ ,]+[A-Z][A-Z'\-]*)*\b/g, (w, at) => {
+    if (!/[A-Z]{3}/.test(w) || /^[IVXLC]+$/.test(w)) return w;
+    const low = w.toLowerCase().replace(/\bi\b/g, "I");
+    /* the first word of a paragraph after a section head is set in capitals by the printer ("WHEN studying"):
+       a capital, not an italic */
+    if (!at && !/ /.test(w)) { c.opening++; return w.charAt(0) + low.slice(1); }
+    c.caps++;
+    const start = !at || /[.!?]["'”]?\s+$/.test(t.slice(0, at));
+    return "<i>" + (start ? low.charAt(0).toUpperCase() + low.slice(1) : low) + "</i>";
+  });
+  /* an argument names its sections in capitals ("1. IMPULSIVENESS, MOBILITY, AND IRRITABILITY OF CROWDS."):
+     title case, as the heads they name */
+  const argCaps = (t) => t.replace(/\b[A-Z][A-Z'\-]*(?:[ ,]+[A-Z][A-Z'\-]*)*\b/g, (w) =>
+    !/[A-Z]{3}/.test(w) || /^[IVXLC]+$/.test(w) ? w : (c.argCaps++, titleCaseHead(w)));
+  const headCase = (t) => titleCaseHead(t.replace(/\.$/, "")).replace(/^(\d+)\. ?/, "$1. ");
+  const divs = [];
+  /* the Preface */
+  const pre = blocks.slice(at("id00004"), at("id00016"));
+  if (pre.length !== 12 || pre.some((b) => b.tag !== "p")) throw new Error("lebon: the Preface is not 12 paragraphs");
+  divs.push({ head: '<h4 id="PREFACE">PREFACE</h4>', items: pre.map((b) => "<p>" + caps(b.t) + "</p>"), notes: [] });
+  /* the rest */
+  let cur = null, wantTitle = false, wantArg = false, skipSub = false, note = null;
+  for (const b of blocks.slice(at("id00034"))) {
+    const isHead = b.tag !== "p";
+    if (isHead && /^INTRODUCTION\. THE ERA OF CROWDS\.$/.test(b.t)) {
+      cur = { head: "", items: [], notes: [] }; divs.push(cur); wantArg = true; note = null; continue;
+    }
+    if (isHead && /^BOOK [IV]+$/.test(b.t)) { skipSub = true; cur = null; note = null; continue; }
+    if (isHead && /^CHAPTER [IVX]+$/.test(b.t)) {
+      cur = { head: "", items: [], notes: [] }; divs.push(cur); wantTitle = true; skipSub = false; note = null; continue;
+    }
+    if (isHead && skipSub) { skipSub = false; continue; }
+    if (!cur) throw new Error("lebon: a block outside every division: " + b.t.slice(0, 60));
+    if (isHead && wantTitle) { wantTitle = false; wantArg = true; continue; }
+    if (isHead) { c.heads++; note = null; cur.items.push("<h6>" + headCase(b.t) + "</h6>"); continue; }
+    const fn = /^\[(\d+)\] ?/.exec(b.t);
+    if (fn) { c.notes++; note = { n: +fn[1], paras: [caps(b.t.slice(fn[0].length))] }; cur.notes.push(note); continue; }
+    if (note && !b.margin) { c.cont++; note.paras.push(caps(b.t)); continue; }
+    note = null;
+    if (wantArg) { wantArg = false; c.args++; cur.items.push("<h6>" + argCaps(b.t) + "</h6>"); continue; }
+    cur.items.push("<p>" + caps(b.t) + "</p>");
+  }
+  if (divs.length !== LEBON_CHAPTERS + 1) throw new Error("lebon: " + (divs.length - 1) + " divisions after the Preface, expected " + LEBON_CHAPTERS);
+  if (c.notes !== 29 || divs.flatMap((d) => d.notes).some((x, i) => x.n !== i + 1)) throw new Error("lebon: the notes do not run 1–29");
+  if (c.args !== LEBON_CHAPTERS) throw new Error("lebon: " + c.args + " arguments, expected " + LEBON_CHAPTERS);
+  const out = divs.map((d, i) => {
+    let txt = d.items.join("\n").replace(/\[(\d+)\]/g, (w, n) => { c.marks++; return '<a href="#Footnote_' + n + "_" + n + '" class="fnanchor">[' + n + "]</a>"; });
+    const nd = d.notes.map((x) => '<div class="footnote"><a id="Footnote_' + x.n + "_" + x.n + '"></a><a href="#FNanchor_' + x.n + "_" + x.n +
+      '"><span class="label">[' + x.n + "]</span></a>" + x.paras.map((p) => "<p>" + p + "</p>").join("") + "</div>").join("\n");
+    const head = i ? '<h5 id="CHAPTER_' + toRoman(i) + '">CHAPTER ' + toRoman(i) + ".</h5>" : d.head;
+    return '<hr class="chap">\n' + head + "\n" + txt + "\n" + nd;
+  });
+  if (c.marks !== 29) throw new Error("lebon: " + c.marks + " note markers, expected 29");
+  console.log("  lebon: " + divs.length + " divisions, " + c.args + " arguments and " + c.heads + " section head(s) as head lines, " +
+    c.notes + " notes (" + c.cont + " paragraph(s) running on), " + c.caps + " run(s) of capitals set in italics, " +
+    c.opening + " opening word(s) and " + c.argCaps + " section name(s) in an argument out of capitals, " + ticks + " backtick(s) made an opening quote, " + joins + " hyphen(s) at a line's end closed up");
+  return "*** START OF THE TEXT ***\n" + out.join("\n") + '\n<hr class="chap">\n*** END OF THE TEXT ***\n';
+}
+
+/* ============================================================
+   GALTON'S HEREDITARY GENIUS — galton.org's Word export          (layout: "galton")
+   ============================================================
+   Dec 2026. The only transcription of the book is the one on galton.org (Gavan Tredoux's edition of Michał
+   Kulczycki's conversion, "Fifth corrected proof", 2019): ONE HTML file saved by Microsoft Word, set out page
+   for page after the 1892 reprint — which printed the 1869 text unaltered, its errata page included. Wikisource
+   and Gutenberg have no copy. `extractGalton` reads the Word markup by its paragraph CLASSES, every count
+   asserted or reported:
+   · THE DIVISIONS are the <h1>s from the Preface to the closing Appendix (`BOOK.galtonFrom` / `galtonSkip` name
+     what is left out: the 1892 Prefatory Chapter, the contents, the errata and the binder's directions); the
+     index, which follows the Appendix as plain paragraphs of class `Index`, ends the book. An <h2> ("Appendix to
+     Judges") is a head line inside its chapter.
+   · A PARAGRAPH CUT BY A PAGE BREAK is resumed in a paragraph of class `NormalCtd` or `NamesCtd`, which is
+     joined to the one before it.
+   · THE APPENDICES ARE DICTIONARIES OF KINSHIPS: an entry is a `Names` paragraph opening on the man's name in
+     bold, and each kinsman is a `NameInher` paragraph after it ("U. Sir Thomas Abney, …"); they are set as ONE
+     paragraph per entry, a kinsman to a line. The classes are not always right: a `Names` paragraph that does
+     not open on a bold name continues the line before it (a page break), and a `NameInher` that does opens a
+     new entry. The cross-references "See SCARLETT." are small capitals in lower case, given their capitals.
+     A `NameInher` line that opens on no letters of kinship is Galton's remark on the family: a line of the entry
+     it stands in, a paragraph where there is none, and the rest of the line before where it opens in lower case.
+   · THE PEDIGREES (class `FamilyTree`, and the trees typed as rows of | and _ in ordinary paragraphs and in
+     tables) cannot be reflowed and are left out, counted; so are the eight pictures (two curves of the law of
+     error, two charts and four pedigrees) with the line "See pedigree opposite".
+   · A head set in capitals (`Over`, a table's title) is a head line in title case; a page's carried-over head
+     ("Grenville, George, continued—") goes. `Over2` is a table's caption — a head line — except for the twelve
+     lines of Goethe's verse in the chapter on Poets, set as one quotation.
+   · THE TABLES are kept, each cell flattened to its text; an empty row goes, spans are kept.
+   · THE 31 NOTES (29 in the book, two in the 1892 chapter left out) stand in Word's footnote list at the end; each is cited from the text by an `mso-footnote-id`
+     anchor and renumbered from 1 in each chapter. */
+const GALTON_KIN = /^(?:<[ib]>|\[)*(?:\d+\s*)?[A-Za-z]{1,4}(?:<\/?[ib]>)*[.\]]|^(?:<[ib]>)*(?:\d+\s*)?[A-Za-z]{1,4}\.?(?:<\/?[ib]>)*\s+and\s+\d/;
+function extractGalton(raw, BOOK, warn) {
+  const c = { sections: 0, paras: 0, joined: 0, across: 0, remarks: 0, resumed: 0, entries: 0, kin: 0, heads: 0, tables: 0, trees: 0, pictures: 0, verse: 0, notes: 0, marks: 0, carried: 0 };
+  let b = raw.slice(raw.indexOf("<body"));
+  b = b.replace(/<!--[\s\S]*?-->/g, "");
+  b = b.replace(/<!\[if !supportFootnotes\]>([\s\S]*?)<!\[endif\]>/g, "$1").replace(/<!\[if[^>]*>[\s\S]*?<!\[endif\]>/g, "");
+  c.pictures = (b.match(/<v:imagedata\b/g) || []).length;
+  b = b.replace(/<v:shapetype\b[\s\S]*?<\/v:shapetype>|<v:shape\b[\s\S]*?<\/v:shape>/g, "");
+  /* the notes, out of Word's footnote list */
+  const notes = {};
+  b = b.replace(/<div style='mso-element:footnote' id=ftn(\d+)>([\s\S]*?)<\/div>/g, (w, n, body) => {
+    const t = [...body.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map((m) => galtonFlat(m[1].replace(/<a\b[^>]*href="#_ftnref\d+"[\s\S]*?<\/a>/, ""))).filter(Boolean);
+    notes[n] = t.join("<br><br>");
+    return "";
+  });
+  c.notes = Object.keys(notes).length;
+  b = b.replace(/<a\b[^>]*href="#_ftn(\d+)"[^>]*>[\s\S]*?<\/a>/g, (w, n) => { c.marks++; return "@@FN" + n + "@@"; });
+  /* the blocks, in order */
+  const blocks = [...b.matchAll(/<table\b[\s\S]*?<\/table>|<(h[12]|p)\b([^>]*)>([\s\S]*?)<\/\1>/g)];
+  const secs = [];
+  let cur = null, started = false, ended = false, last = null, entry = null, verse = null;
+  const push = (h, kind) => { cur.items.push({ h: h, kind: kind }); last = cur.items[cur.items.length - 1]; };
+  const isTree = (t) => (t.match(/\|/g) || []).length >= 3 && /_{3,}|\|\s*$|^\s*\|/.test(t) || /_{6,}\|/.test(t);
+  for (const m of blocks) {
+    if (ended) break;
+    if (m[0].startsWith("<table")) {
+      if (!cur) continue;
+      verse = null; // a table inside an entry (the Ptolemys, the Bonapartes) leaves the entry open
+      const rows = (m[0].match(/<tr\b[\s\S]*?<\/tr>/g) || []).map((r) => [...r.matchAll(/<td\b([^>]*)>([\s\S]*?)<\/td>/g)].map((x) => ({
+        span: (x[1].match(/\b(?:col|row)span=["']?\d+/gi) || []).map((s) => s.replace(/=["']?/, '="') + '"').join(" "), h: galtonFlat(x[2]) })));
+      const kept = rows.filter((r) => r.some((x) => x.h));
+      if (!kept.length) continue;
+      if (kept.some((r) => r.some((x) => isTree(x.h)))) { c.trees++; continue; }
+      c.tables++;
+      push('<div class="bk-table"><table>' + kept.map((r) => "<tr>" + r.map((x) => "<td" + (x.span ? " " + x.span : "") + ">" + x.h + "</td>").join("") + "</tr>").join("") + "</table></div>", "table");
+      continue;
+    }
+    const tag = m[1], cls = (/class=([A-Za-z0-9]+)/.exec(m[2]) || [])[1] || "";
+    const text = galtonFlat(m[3]);
+    if (tag === "h1") {
+      const t = text.replace(/<[^>]+>/g, "");
+      if (!started && !BOOK.galtonFrom.test(t)) continue;
+      started = true;
+      if (BOOK.galtonSkip && BOOK.galtonSkip.test(t)) { cur = null; continue; }
+      cur = { title: t, items: [] }; secs.push(cur); last = entry = verse = null; c.sections++;
+      continue;
+    }
+    if (!started) continue;
+    if (/^Index/.test(cls)) { ended = true; break; }
+    if (!cur) continue;
+    if (!text || /^Mso(?:Title|Toc)/.test(cls)) continue;
+    /* a pedigree stands inside the entry it illustrates: the entry goes on after it */
+    if (cls === "FamilyTree" || isTree(text)) { c.trees++; verse = null; continue; }
+    if (tag === "h2") { c.heads++; entry = verse = null; push(titleCaseHead(text.replace(/<[^>]+>/g, "").replace(/\.$/, "")), "head"); continue; }
+    /* a `Names` paragraph not opening on a bold name continues the line before when that line breaks off
+       mid-sentence or it opens in lower case; otherwise it is an entry whose name was not set in bold */
+    const namesCtd = cls === "Names" && !/^<b>/.test(text) && last && (last.kind === "entry" || last.kind === "p") &&
+      (/^[a-z]/.test(text) || !/[.!?:;”)\]]\s*$/.test(last.h.replace(/<[^>]+>/g, "")));
+    if (cls === "NormalCtd" || cls === "NamesCtd" || namesCtd) {
+      /* a table or a head set at the page's foot stands between the two halves: the paragraph before it is resumed */
+      const prev = [...cur.items].reverse().find((x) => x.kind === "p" || x.kind === "entry");
+      if (!prev) { warn("galton: a continued paragraph with nothing to continue: " + text.slice(0, 60)); push(text, "p"); continue; }
+      if (prev !== last) c.across++;
+      c.joined++; prev.h += (/[-—]$/.test(prev.h) ? "" : " ") + text; continue;
+    }
+    if (cls === "Names" || (cls === "NameInher" && /^<b>/.test(text))) { c.entries++; verse = null; push(text, "entry"); entry = last; continue; }
+    if (cls === "NameInher") {
+      /* a kinsman's line opens on his letters ("U.", "[F.]", "gB.", "B. and 2 S."); a `NameInher` that does not is
+         Galton's own prose set in the same indent — a paragraph, or, opening in lower case, the rest of one */
+      if (!GALTON_KIN.test(text)) {
+        if (/^[a-z]/.test(text) && last && (last.kind === "p" || last.kind === "entry")) { c.joined++; last.h += " " + text; continue; }
+        /* inside an entry it is Galton's remark on the family, a line of the entry like the kinsmen's */
+        if (entry) { c.remarks++; entry.h += "<br>" + text; last = entry; continue; }
+        c.paras++; push(text, "p"); continue;
+      }
+      c.kin++;
+      /* an entry whose name line was typed as an ordinary paragraph (Atkyns after a pedigree) */
+      if (!entry && last && last.kind === "p" && /^<b>/.test(last.h)) { last.kind = "entry"; entry = last; c.entries++; }
+      /* after an ordinary paragraph inside an entry (a table's caption, a note on the line): the entry above */
+      if (!entry) { entry = cur.items.filter((x) => x.kind === "entry").pop() || null; if (entry) c.resumed++; }
+      if (!entry) { push(text, "p"); entry = last; warn("galton: a kinsman with no entry before it: " + text.slice(0, 60)); continue; }
+      entry.h += "<br>" + text; last = entry; continue;
+    }
+    entry = null;
+    if (cls === "Over") {
+      if (/,? continued\W*$/i.test(text.replace(/<[^>]+>/g, ""))) { c.carried++; entry = cur.items.filter((x) => x.kind === "entry").pop() || null; continue; }
+      c.heads++; verse = null; push(/[a-z]/.test(text.replace(/<[^>]+>/g, "")) && !/^[A-Z ]+$/.test(text) ? text.replace(/<\/?[ib]>/g, "") : titleCaseHead(text.replace(/<[^>]+>/g, "")), "head"); continue;
+    }
+    if (cls === "Over2") {
+      if (/^See pedigree opposite\.?$/.test(text)) { c.trees++; continue; }
+      if (/^[“"]/.test(text) || verse) {
+        if (!verse) { c.verse++; push("", "verse"); verse = last; verse.lines = []; }
+        verse.lines.push(text);
+        if (/[”"]\s*$/.test(text)) verse = null;
+        continue;
+      }
+      c.heads++; push(text.replace(/<\/?[ib]>/g, "").replace(/[.,]$/, ""), "head"); continue;
+    }
+    verse = null;
+    c.paras++; push(text, "p");
+  }
+  if (verse) warn("galton: a verse quotation never closes");
+  if (secs.length !== BOOK.chapters.length) throw new Error("galton: " + secs.length + " divisions read, " + BOOK.chapters.length + " expected: " + secs.map((s) => s.title).join(" | "));
+  const chapters = secs.map((s, i) => {
+    const seen = [], map = {};
+    let html = s.items.map((x) => x.kind === "head" ? '<p class="bk-head">' + x.h + "</p>" : x.kind === "table" ? x.h :
+      x.kind === "verse" ? "<blockquote><p>" + x.lines.join("<br>") + "</p></blockquote>" : "<p>" + x.h + "</p>").join("\n");
+    html = html.replace(/@@FN(\d+)@@/gi, (w, k) => {
+      if (notes[k] === undefined) { warn("galton: section " + (i + 1) + " cites note " + k + ", which is not in the list"); return ""; }
+      if (!map[k]) { seen.push(notes[k]); map[k] = seen.length; }
+      return '<sup class="fn" data-fn="' + map[k] + '"></sup>';
+    });
+    if (/@@|<\/?(?:span|a|o:p|font)\b/.test(html)) warn("galton: markup left in section " + (i + 1));
+    return { n: i + 1, html: html, notes: seen };
+  });
+  return { chapters: chapters, counts: c };
+}
+/* One Word paragraph or cell, flattened to text with its italics and bold. */
+function galtonFlat(x) {
+  x = x.replace(/<span\b[^>]*font-variant:\s*small-caps[^>]*>([\s\S]*?)<\/span>/g, (w, t) =>
+    t.replace(/<[^>]+>/g, "").replace(/(^|[\s(—-])([a-z])/g, (m, a, l) => a + l.toUpperCase()));
+  /* a superscript is kept where it is mathematics (hb², rⁿ⁺¹ in the notes on shooting and on Pangenesis) and
+     flattened where it is an ordinal's ending ("1st Earl", "4th wife") */
+  x = x.replace(/<sup>([\s\S]*?)<\/sup>/g, (w, t) => /^\s*(?:st|nd|rd|th|d)\s*$/.test(t.replace(/<[^>]+>/g, "")) ? t
+    : "\u0001sup\u0002" + t + "\u0001/sup\u0002");
+  x = x.replace(/<br\b[^>]*>/gi, " ");
+  x = x.replace(/<(\/?)(i|b|u)\b[^>]*>/g, (w, s, t) => "\u0001" + s + (t === "u" ? "i" : t) + "\u0002");
+  x = x.replace(/<[^>]+>/g, "").replace(/\u0001/g, "<").replace(/\u0002/g, ">");
+  x = x.replace(/&nbsp;/g, " ").replace(/&amp;/g, "\u0003").replace(/&lt;/g, "‹").replace(/&gt;/g, "›").replace(/&quot;/g, '"')
+    .replace(/&#(\d+);/g, (w, n) => String.fromCharCode(+n)).replace(/\u0003/g, "&amp;").replace(/­/g, "");
+  x = x.replace(/[\s ]+/g, " ");
+  /* italics and bold that open and close on nothing, or on a space or a stop, are Word's leftovers */
+  for (let k = 0; k < 3; k++) x = x.replace(/<(i|b)>(\s*)<\/\1>/g, "$2").replace(/<\/(i|b)>(\s*)<\1>/g, "$2");
+  return x.trim();
+}
+
 /* `prep: "franklin"` — Nov 2026, adding Franklin's Autobiography (Gutenberg ebook 20203, Frank Woodworth Pine's
    edition, Henry Holt, 1916). An old Gutenberg file (2006, ASCII with named entities, attributes wrapped across
    lines), put into the shape `extractPgChapters` reads before it runs, so the reader is unchanged. Every count
@@ -58487,7 +59206,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "kropotkin" ? kropotkinPrep(x, warn) : BOOK.prep === "gogol" ? gogolPrep(x, warn) : BOOK.prep === "genji" ? genjiPrep(x, warn) : BOOK.prep === "reed" ? reedPrep(x, warn) : BOOK.prep === "herzen" ? herzenPrep(x, warn) : BOOK.prep === "herberstein" ? herbersteinPrep(x, warn) : BOOK.prep === "pel" ? pelPrep(x, warn) : BOOK.prep === "gip" ? gipPrep(x, warn) : BOOK.prep === "jung" ? jungPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "kropotkin" ? kropotkinPrep(x, warn) : BOOK.prep === "gogol" ? gogolPrep(x, warn) : BOOK.prep === "genji" ? genjiPrep(x, warn) : BOOK.prep === "reed" ? reedPrep(x, warn) : BOOK.prep === "herzen" ? herzenPrep(x, warn) : BOOK.prep === "herberstein" ? herbersteinPrep(x, warn) : BOOK.prep === "pel" ? pelPrep(x, warn) : BOOK.prep === "gip" ? gipPrep(x, warn) : BOOK.prep === "jung" ? jungPrep(x, warn) : BOOK.prep === "lebon" ? lebonPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +
@@ -58970,6 +59689,29 @@ async function fetchEnglish() {
   }
   /* BREHAUT'S GREGORY OF TOURS — one Sourcebook page of the whole book, cut at its Books; see the block above
      extractBrehaut. */
+  /* GALTON'S HEREDITARY GENIUS — galton.org's one Word-saved HTML file; see the block above extractGalton. */
+  if (BOOK.layout === "galton") {
+    const warn = (m) => warnings.push(m);
+    const cf = path.join(CACHE, "en-page.html");
+    let raw;
+    if (!FORCE && fs.existsSync(cf)) raw = fs.readFileSync(cf, "utf8");
+    else { raw = await fetchText(BOOK.url); fs.mkdirSync(CACHE, { recursive: true }); fs.writeFileSync(cf, raw); }
+    const g0 = extractGalton(raw.replace(/\r\n?/g, "\n"), BOOK, warn);
+    if (BOOK.galtonPost) BOOK.galtonPost(g0.chapters, warn);
+    const g = correctGot(g0);
+    const c = g.counts;
+    console.log("  " + g.chapters.length + " divisions; " + c.paras + " paragraphs (" + c.joined + " page-split paragraph(s) joined, " + c.across + " across a table or head), " +
+      c.entries + " kinship entries holding " + c.kin + " kinsmen and " + c.remarks + " remark(s) (" + c.resumed + " kinsman line(s) returned to the entry above), " + c.heads + " head line(s) (" + c.carried + " carried-over head(s) dropped), " +
+      c.tables + " table(s), " + c.verse + " verse quotation(s), " + c.marks + " note marker(s) into " + c.notes + " notes; " + c.trees +
+      " pedigree(s) and " + c.pictures + " picture(s) left out");
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
   if (BOOK.layout === "brehaut") {
     const warn = (m) => warnings.push(m);
     const cf = path.join(CACHE, "en-page.html");

@@ -13645,6 +13645,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Freud stands 36.7 off, Descartes 37.4, Darwin 41.9 and James 66.3. It reads 4.62:1 on the tightest light
      paper. */
   "Edward L. Thorndike": "#724560",
+  /* Dec 2026, adding Le Bon's The Crowd, Galton's Hereditary Genius and Köhler's The Mentality of Apes together,
+     each swept over the cube at a step of 3 (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest light
+     paper) and held 25 or more from the books read beside them (James, Thorndike, Freud, Darwin, Pavlov,
+     Ebbinghaus) and from one another. The shelf is full: the best point of each sweep stands about 10 from its
+     nearest ink. Le Bon's deep indigo stands 10.3 from Voltaire, its nearest, and 27.6 from the nearest of the
+     six; Galton's dark olive 10.5 from Douglass and 26.7 from the six; Köhler's red 10.1 from Malory and 35.3. */
+  "Gustave Le Bon": "#361E72",
+  "Francis Galton": "#424B1E",
+  "Wolfgang Köhler": "#AB0018",
   /* Nov 2026, adding Franklin's Autobiography, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85,
      4.5:1 on all forty-five light papers; a sweep of the cube at a step of 3, which tops out at 14.2). THE EURIPIDES
      TEST: held 25 or more from the books read beside Franklin (Paine, Jefferson, Washington, Douglass, Rousseau,
@@ -19604,6 +19613,121 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          Freud's unconscious. */
       glossOff: ["Ku_Klux_Klan", "River_delta", "Stanley,_Falkland_Islands", "John_Smith_(explorer)",
         "Johannes_Gutenberg", "Psychology", "Comparative_psychology", "Unconscious_mind"],
+    },
+    {
+      id: "galton-hereditary-genius",
+      title: "Hereditary Genius",
+      subtitle: "An Inquiry into Its Laws and Consequences",
+      author: "Francis Galton",
+      written: "1869",
+      year: 1869,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      edition: "Macmillan and Co., London, 1869",
+      rights:
+        "Public domain worldwide. Francis Galton published Hereditary Genius in London in 1869 and died in 1911. " +
+        "The text is galton.org's transcription of the book (Gavan Tredoux's edition, 2019), checked against two " +
+        "scans of the 1869 printing.",
+      sourceName: "galton.org",
+      sourceUrl: "https://galton.org/books/hereditary-genius/",
+      /* Twenty-four sections: the Preface, the six chapters of method, the thirteen groups of eminent men with
+         their dictionaries of kinships, the four closing chapters and the Appendix. The 1892 reprint's Prefatory
+         Chapter, the 27 pedigrees and the 8 other illustrations are left out. See .claude/fetch-book.js. */
+      chapterWord: "Section",
+      count: 24,
+      total: 24,
+      parts: [
+        { n: 1, label: "The method", note: "Reputation and ability, the normal curve, the notation of kinships" },
+        { n: 2, label: "The kinships of eminent men", note: "13 groups, from the judges of England to the wrestlers of the North Country" },
+        { n: 3, label: "Conclusions", note: "Results compared, races, nations, general considerations, appendix" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 24 sections
+         (Dec 2026). NAMESAKES: Raleigh is Sir Walter, not North Carolina's capital; the Princes of Nassau a house,
+         not the Bahamas' capital; "Churchill" is Marlborough's family, not the prime minister born five years after
+         the book; the Dean of St. Paul's the cathedral's; the Academy the French one; the State Council Napoleon's;
+         Kimbolton's "Senate" Parliament. CROMWELL'S ENGLAND: "under the Commonwealth" and the Protectorate are the
+         1650s, not the modern association or a dependent territory. GALTON'S WORDS: "Anglo-Saxons" a people, not the
+         early kingdoms; "Italics" the type; "Pliny the Elder" no starets; "Principles of Taste" and Darwin's
+         "Domestication of Plants and Animals" titles. */
+      glossOff: ["Raleigh", "Nassau", "Winston_Churchill", "St._Paul", "Academy", "Council", "Senate",
+        "Commonwealth_of_Nations", "Protectorate", "Anglo-Saxon_England", "Italic_peoples", "Starets", "Taste",
+        "Domestication"],
+    },
+    {
+      id: "kohler-mentality-of-apes",
+      title: "The Mentality of Apes",
+      author: "Wolfgang Köhler",
+      translator: "Ella Winter",
+      written: "1917–1921",
+      year: 1917,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      edition: "Kegan Paul, Trench, Trubner & Co., London, and Harcourt, Brace & Company, New York, 1927: the second edition, revised and reset, of Ella Winter's translation (first published 1925) from the second German edition of Intelligenzprüfungen an Menschenaffen (1921)",
+      /* A LIMITED licence: public domain in the US (1927) only — Köhler died in 1967, Winter in 1980. The 1925
+         first edition had no reachable open scan, so this is the 1927 second edition. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where this edition of Ella Winter's translation was published in 1927. " +
+        "Wolfgang Köhler died in 1967 and Ella Winter in 1980, so the book is still in copyright in most other " +
+        "countries. The plates, figures, footnotes and index are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/kohler-1927-the-mentality-of-apes",
+      /* Twelve sections: the Preface with the Translator's Note, the Introduction, the eight chapters, the
+         Conclusion and the Appendix. */
+      chapterWord: "Section",
+      count: 12,
+      total: 12,
+      parts: [
+        { n: 1, label: "Preface and Introduction", note: "The apes of the Tenerife station" },
+        { n: 2, label: "The Experiments", note: "8 chapters — detours, implements, building, chance and imitation, forms" },
+        { n: 3, label: "Conclusion and Appendix", note: "Insight; the apes' everyday life" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page: the Prussian Academy of Science is not
+         Plato's Academy, "Mother Earth" is the ground, and "street Arabs" are street children. */
+      glossOff: ["Academy", "Earth", "Arabs"],
+    },
+    {
+      id: "le-bon-crowd",
+      title: "The Crowd",
+      subtitle: "A Study of the Popular Mind",
+      author: "Gustave Le Bon",
+      written: "1895",
+      year: 1895,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      /* NO `translator`: the 1896 translation names none. */
+      edition: "T. Fisher Unwin, London, 1896, in an anonymous translation of Psychologie des foules (1895)",
+      /* A LIMITED licence: public domain in the US (1896) and wherever copyright runs life + 90 or less, since
+         Le Bon died in 1931 — not where it runs a hundred years. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where the English translation was published in 1896. Gustave Le Bon " +
+        "died in 1931, so the book is also out of copyright in countries where copyright lasts for the author's " +
+        "life plus ninety years or less; the translator is anonymous. The text is Project Gutenberg's " +
+        "transcription of the 1896 translation, checked against two scans of that printing.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/445",
+      /* NO `origLang`: Project Gutenberg has the French (ebook 24007), not added. Fifteen sections — the Preface,
+         the Introduction and the thirteen chapters of three Books, whose numerals restart in each Book. */
+      chapterWord: "Section",
+      count: 15,
+      total: 15,
+      parts: [
+        { n: 1, label: "Preface and Introduction", note: "The era of crowds" },
+        { n: 2, label: "Book I: The Mind of Crowds", note: "4 chapters — mental unity, sentiments, ideas, the religious shape of convictions" },
+        { n: 3, label: "Book II: The Opinions and Beliefs of Crowds", note: "4 — race and tradition, images and words, leaders and prestige" },
+        { n: 4, label: "Book III: The Different Kinds of Crowds", note: "5 — criminal crowds, juries, electors, parliaments" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 15 sections
+         (every `.ttip`, 101 keys, Dec 2026). LE BON'S RACES: his "Latin" and "Anglo-Saxon" crowds are peoples, not
+         the language or the early English kingdoms, and "the Arabian Empire" is the caliphate, not the peninsula.
+         NAMESAKES: St. Paul is the apostle, not Minnesota's capital; Maine the jurist Henry Maine; the Lower Niger
+         the river, not the country; the Council Napoleon's Council of State. ORDINARY WORDS: "a sort of
+         Providence", the "conservatism" of crowds, "Psychology of the authors of the September massacres", and the
+         Evolution in the title of Le Bon's own book on peoples. */
+      glossOff: ["Latin", "Anglo-Saxon_England", "Arabian_Peninsula", "St._Paul", "Maine", "Niger", "Council",
+        "Providence", "Conservatism", "Psychology", "Evolution"],
     },
     {
       id: "nietzsche-zarathustra",
