@@ -657,7 +657,8 @@
   /* …and three China cards (2026-12-03, with the Three Kingdoms glossary terms): cnh-339 and cnh-344's "Emperor Jing" is the boy emperor of
      Northern Zhou who abdicated to Yang Jian in 581, and cnh-381's "Lu Zhi" the Tang minister of the 790s — not the Han men of those names */
   /* …and ru-754 (2026-12-05, on request): "the tide of migration" is a figure of speech, not the sea's Tide */
-  const GLOSS_OFF_CARD = {"ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
+  /* …and bio-034 (2026-12-10, on request): where the lysosome and the mitochondria "touch" is contact, not the sense of touch */
+  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [], sh = (id && GLOSS_OFF_CARD[id]) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
@@ -4408,6 +4409,13 @@
        wrist bone" linked the Moon). The planets' bare names are aliases here only, as Jupiter's and Saturn's are: in a Roman card
        Mercury, Venus, Mars and Neptune are the gods, and Pluto in a Greek or Egyptian card is the god of the dead */
     Moon: { roots: ["astro"], tags: ["astronomy"] },
+    /* the weight of silver, never a gift: "men of talent" in a China card is ability (2026-12-10, on request, cnh-274: "'talent' is incorrect gloss in this context"); the six cards of these collections that mean ability are in GLOSS_OFF_CARD */
+    /* the Homeric hero (2026-12-10): elsewhere a Diomedes is a Roman grammarian or the islands of the Bering Strait */
+    Diomedes: { roots: ["col-13"], tags: ["greece", "mythology"] },
+    "Talent_(measurement)": { roots: ["col-13", "col-40", "egypt", "col-8"], tags: ["greece", "rome", "egypt", "unit", "economy"] },
+    /* 2026-12-10, on request (bio-047: "sugar (collection specific gloss)", "fats (collection specific gloss)"): the nutrients link by themselves only in Biology — "sugar plantations" and "the fat of the land" in a history card are not these terms */
+    Sugar: { roots: ["bio"], tags: ["biology", "nutrition", "chemistry"] },
+    Fat: { roots: ["bio"], tags: ["biology", "nutrition", "chemistry"] },
     "Mercury_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     "Venus_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     "Mars_(planet)": { roots: ["astro"], tags: ["astronomy"] },
@@ -4436,7 +4444,10 @@
     egypt: { Egypt: "Ancient_Egypt" },
     /* 2026-12-04, on request: "in the Ancient Rome collection, gloss words like 'Rome' or 'Roman' refer to the 'Ancient Rome' gloss
        rather than the modern city" ("Roman" and "Romans" are Ancient_Rome's own aliases, bound to this collection by GLOSS_SURFACE_ONLY_IN) */
-    "col-40": { Rome: "Ancient_Rome" },
+    "col-40": { Rome: "Ancient_Rome", "Jupiter_(planet)": "Jupiter_(god)" },
+    /* 2026-12-10, on request (gr-899: "Sun (collection specific gloss, only capitalised links)"): a capitalised "Sun" in a Greek card is the god Helios — the
+       star's key is case-sensitive, so "the sun" stays plain; gr-826 (Aristarchus' Sizes and Distances of the Sun and Moon) is the star and opts out */
+    "col-13": { Sun: "Helios" },   /* 2026-12-10, on request (rm-908): a bare "Jupiter" in a Roman card is the god (the planet's alias links by itself only in Astronomy) */
   };
   /* ONE SURFACE OF A TERM THAT LINKS ONLY INSIDE NAMED COLLECTIONS (2026-12-04, on request). GLOSS_ONLY_IN binds a whole term; this binds
      one lowercased SURFACE of it (a title or an alias) and leaves the term's other surfaces free: "backbone" opens Spinal_column only in
@@ -4457,6 +4468,15 @@
        in-510's Admiral Watson); "Locke" is John Locke only in Philosophy and Psychology (us-790's Alain Locke, wh-825's Richard Adams Locke) */
     watson: { roots: ["psych"], tags: ["psychology", "behaviourism"] },
     locke: { roots: ["phil", "psych"], tags: ["philosophy", "psychology"] },
+    /* 2026-12-10, on request (rm-909, us-378): a capitalised "Circus" in a Roman card is the Circus Maximus, and "House" / "Congress" in a
+       United States card are the chambers of Congress (each term is case-sensitive, so "the circus", "a house" stay plain) */
+    circus: { roots: ["col-40"], tags: ["italy", "rome", "roman"] },
+    house: { roots: ["col-41"], tags: ["united states"] },
+    congress: { roots: ["col-41"], tags: ["united states"] },
+    /* "Trinity" is the 1945 test only where the bomb is the subject (ru-296's Trinity Square and Cathedral were linking to it); "presidency"
+       is a presidency of British India only in India (us-378's "won the presidency" was linking to it) */
+    trinity: { roots: ["ww2", "col-41"], tags: ["second world war", "united states"] },
+    presidency: { roots: ["col-43"], tags: ["india", "colonial india"] },
   };
   function glossSurfaceOk(surface, rootId, hostKey) {
     const r = GLOSS_SURFACE_ONLY_IN[String(surface || "").toLowerCase()];
@@ -4555,6 +4575,11 @@
 
   /* ---------- glossary windows (desktop: draggable, up to 4; mobile: a single centred window) ---------- */
   const glossWins = [];
+  /* THE PHONE'S WAY BACK (2026-12-10, on request: "on phone format, only one gloss popup can be opened at a time. If a user clicks a second gloss link
+     within a gloss popup, the second popup should have a 'go back' button top left"): the keys of the popups a reader came through, oldest first. A
+     link inside a phone popup pushes the popup it left; the back button reopens the last and pops it; a popup opened from outside one, or closed,
+     starts again with none. The desktop keeps its several windows and has no stack. */
+  let glossBack = [];
   const GLOSS_Z_BASE = 8000, GLOSS_Z_CAP = 9400;   // stays below .img-viewer (9800) — see focusGlossWin
   /* How long the body of a popup waits for its picture's size before giving up and laying the words out
      without it — see the `imgwait` block in openGlossWin. A ceiling, not a delay: a cached picture takes
@@ -4728,6 +4753,7 @@
     stopGlossAtlas(win);   // its Atlas window, if it has one, stops drawing now (the hub lets go after its idle time)
     const i = glossWins.indexOf(win);
     if (i >= 0) glossWins.splice(i, 1);
+    if (!glossWins.length) glossBack = [];
     persistGlossOpen();
     syncGlossScrim();
     if (!glossWins.length && _achPending.length && !tourRunning()) setTimeout(() => { if (!glossWins.length && _achPending.length && !tourRunning()) openAchPop(_achPending.splice(0)); }, animate ? 240 : 0);
@@ -4740,6 +4766,7 @@
     }
   }
   function closeAllGloss() {
+    glossBack = [];
     glossWins.slice().forEach((w) => { stopGlossAtlas(w); w.remove(); });
     glossWins.length = 0;
     glossScrim(false);
@@ -4952,7 +4979,12 @@
     const existing = glossWins.find((w) => w.dataset.k === key);
     if (existing) { if (!mobile) { focusGlossWin(existing); flashGloss(existing); } return; }
 
-    if (mobile) closeAllGloss();
+    if (mobile) {
+      const from = triggerEl && triggerEl.closest ? triggerEl.closest(".gloss-win") : null;
+      const stack = pos && pos.back ? pos.stack : from && from.dataset.k ? glossBack.concat(from.dataset.k) : [];
+      closeAllGloss();
+      glossBack = stack;
+    }
     else while (glossWins.length >= 4) { glossWins.shift().remove(); }
 
     const win = document.createElement("div");
@@ -4960,6 +4992,7 @@
     win.dataset.k = key;
     win.innerHTML =
       '<div class="gloss-bar">' +
+        (mobile && glossBack.length ? '<button class="gloss-back" type="button" aria-label="Back to ' + esc(glossTitle(glossBack[glossBack.length - 1])) + '" title="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 5 8 12 15 19"/></svg></button>' : "") +
         '<span class="gloss-title"></span>' +
         // the discovery chip: shown only on the very first opening, and carrying the running count, because
         // the progress is the point — the account page's meter is not where a reader is looking just now
@@ -5081,6 +5114,8 @@
       glossScrim(true);          // the page behind goes soft while this is up
     }
     win.querySelector(".gloss-close").addEventListener("click", () => removeGlossWin(win, true));
+    { const bk = win.querySelector(".gloss-back");
+      if (bk) bk.addEventListener("click", (e) => { e.stopPropagation(); if (!glossBack.length) return; const prev = glossBack[glossBack.length - 1]; openGlossWin(prev, null, { back: true, stack: glossBack.slice(0, -1) }); }); }
     {
       // the map marker: close the popup and take the reader to the Atlas with this place in hand. The
       // popup goes because the Atlas is the answer to the question the button asks, and a window left
@@ -22637,7 +22672,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const U_IN_RX = /\d\s*in\.?\s*$/i;
   /* …AND A BARE "mi" AFTER A FIGURE IS MILES (2026-12-05, on request: cnh-512's "a little over 1 kilometre (0.6 mi)" showed both figures; 172 brackets of the corpus
      end in "<number> mi", all of them miles). The same shape as the inches rule: the figure, the abbreviation, the end of the bracket. */
-  const U_MI_RX = /\d\s*(?:sq\.?\s*)?mi\.?\s*$/i;
+  /* …and after a scale word too (2026-12-10, on request: astro-112's "57.9 million km (36 million mi)" showed both figures in its number section) */
+  const U_MI_RX = /(?:\d|\b(?:thousand|million|billion))\s*(?:sq\.?\s*)?mi\.?\s*$/i;
   function isImperialParen(s) { return U_ONLY_RX.test(s) && (U_HAS_IMP_RX.test(s) || U_IN_RX.test(s) || U_MI_RX.test(s)) && U_HAS_NUM_RX.test(s); }
   // plain text in, plain text out — never HTML: this runs on text NODES, so a tag can never be inside a match
   function unitizeText(text, imperial) {
@@ -30263,7 +30299,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const why = chestSrcLine(src);
     const ov = document.createElement("div");
     ov.className = "chest-pop" + (src === "gilded" ? " gilded" : "");
-    const nothingLeft = rollChestItem(src).kind === "mark";
+    /* THE ROLL AND ITS PICTURE START WHEN THE CHEST APPEARS (2026-12-10, on request: "the opening chests UI is sometimes a bit laggy"): the
+       item is rolled once here — the same roll the lid would have made, nothing claimed until it is shown — and its picture is fetched (and,
+       if it fails, a replacement tried) while the reader reads the hint, so the tap rarely waits on the network. The tap uses this roll. */
+    const preItem = rollChestItem(src), nothingLeft = preItem.kind === "mark";
+    let preSettled = null;
+    const preSettle = () => preSettled || (preSettled = (preItem.kind === "artefact" ? ensureData("artefactExtra") : Promise.resolve()).then(() => settleChestItem(preItem)));
+    if (preItem.kind === "artefact") setTimeout(() => { if (_chestClose === close) preSettle(); }, 0);
     const many = bannerChestCount();
     ov.innerHTML =
       '<div class="chest-stage" role="dialog" aria-live="polite">' +
@@ -30272,6 +30314,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           '<button type="button" class="chest-btn" id="chestBtn" aria-label="Open the chest">' + CHEST_SVG + '</button>' +
           '<div class="chest-rays" aria-hidden="true"></div>' +
         '</div>' +
+        '<div class="chest-loader" aria-hidden="true"><i></i></div>' +   // the loading bar (2026-12-10): shown, moving, whenever the chest waits on a file
         '<div class="chest-hint" id="chestHint">' + (nothingLeft
           ? "You have found every artefact and every theme Folio holds"
           : "Tap the chest") + '</div>' +
@@ -30319,14 +30362,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     function openLid(pre) {
       if (opening && !pre) return;
       opening = true;
-      const item = pre || rollChestItem(src);
+      const item = pre || preItem;
       /* The reveal draws a description, a citation list and a picture, all of which are in the lazy
          half — so on the rare tap that beats the idle warm, wait for it. A plate revealed with an empty
          description is the one outcome here worth a moment's delay: this is the site congratulating the
          reader, and it must not congratulate them with a blank. */
       if (item.kind === "artefact" && !dataReady("artefactExtra")) {
-        ov.querySelector("#chestHint").textContent = "Opening…";
-        ensureData("artefactExtra").then(() => { if (_chestClose === close) openLid(item); });
+        ov.querySelector("#chestHint").textContent = "Opening…"; ov.classList.add("loading");
+        ensureData("artefactExtra").then(() => { if (_chestClose === close) { ov.classList.remove("loading"); openLid(item); } });
         return;
       }
       /* A THEME OPENS AS AN EPIC, and that is a decision rather than a placeholder: the whole chest
@@ -30339,11 +30382,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          whose picture is still on its way keeps working (`.waiting`) rather than showing an empty frame. */
       const dur = prefersReducedMotion() ? 120 : (CHEST_MS[r] || 900);
       const clock = new Promise((res) => setTimeout(res, dur));
-      const settled = settleChestItem(item);
-      clock.then(() => { if (_chestClose === close) { ov.classList.add("waiting"); ov.querySelector("#chestHint").textContent = "Opening…"; } });
+      const settled = item === preItem ? preSettle() : settleChestItem(item);
+      clock.then(() => { if (_chestClose === close) { ov.classList.add("waiting", "loading"); ov.querySelector("#chestHint").textContent = "Opening…"; } });
       Promise.all([clock, settled]).then(([, fin]) => {
         if (_chestClose !== close) return;   // closed while waiting: nothing was shown, so nothing is claimed — the chest keeps
-        ov.classList.remove("waiting");
+        ov.classList.remove("waiting", "loading");
         ov.querySelector("#chestHint").textContent = "";
         const isTheme = fin.kind === "theme", isMark = fin.kind === "mark";
         const a = fin.artefact;
@@ -46798,7 +46841,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* `routes` (2026-11-20, on request: the Silk Road's window should "draw lines showing the common routes"): a ROUTE locator is one or more
        polylines, each an ordered list of [lon, lat] stopping places a source names (their coordinates the gazetteer's), drawn as dashed lines with
        no dot — schematic, the stops joined in order, never a traced road. A route that does not validate is dropped. */
-    const routes = kind === "route" && Array.isArray(l.routes) ? l.routes.map((r) => locPts(r)).filter(Boolean) : null;
+    /* …and a WALL of several stretches (2026-12-10, on request, cnh-722: "draw lines for the stretches of wall, similar to the atlas window we did for Hadrian's Wall") carries them as `routes`, drawn solid like a spine */
+    const routes = (kind === "route" || kind === "wall") && Array.isArray(l.routes) ? l.routes.map((r) => locPts(r)).filter(Boolean) : null;
     /* `within` names the CITY a place stands inside — "Rome" on the Forum, the hills and the Cloaca — and
        is what lets a map fold the collection's places in one city into one mark (see the sibling pass in
        startCardGlobe). `label` is where a REGION's name is written when its bbox centre is out at sea. */
@@ -48138,6 +48182,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        ancient polis, a group of allies) shows its name alone;
      · each cell ends with the footnote markers of `side.cite[k]` / `ov.cite.ended|consequences`, source numbers in
        the card's own list — `wireFootnotes` numbers them with the Background's. */
+  const OV_SKULL = '<svg class="ov-fell" viewBox="0 0 24 24" role="img" aria-label="died in the battle"><title>Died in the battle</title><path fill="currentColor" d="M12 2.5c-4.7 0-8 3.2-8 7.6 0 2.4 1 4.2 2.6 5.3v2.3c0 .8.6 1.4 1.4 1.4h.9v1.6c0 .5.4.8.8.8h.9v-2h1v2h.8v-2h1.2v2h.8v-2h1v2h.9c.4 0 .8-.3.8-.8v-1.6h.9c.8 0 1.4-.6 1.4-1.4v-2.3c1.6-1.1 2.6-2.9 2.6-5.3 0-4.4-3.3-7.6-8-7.6zm-3.3 7.3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm6.6 0a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM12 13.6l1.1 2.2h-2.2z"/></svg>';
   const OV_ROWS = [["states", "States"], ["leaders", "Leaders"], ["troops", "Troops"], ["casualties", "Casualties"]];
   function ovFns(list) {
     return (Array.isArray(list) ? list : []).filter((n) => Number.isInteger(n) && n > 0)
@@ -48182,9 +48227,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (k === "leaders") {
           const ls = (ov.leaderStates && typeof ov.leaderStates === "object") ? ov.leaderStates : {};
           const sts = (side.states || []).filter((x) => String(x || "").trim());
+          /* A LEADER WHO DIED IN THE BATTLE WEARS A SMALL SKULL after his name (2026-12-10, on request): `ov.fell` lists them, each a leader as written */
+          const fell = new Set(Array.isArray(ov.fell) ? ov.fell : []);
           return items.map((x, i) => {
             const st = ls[x] || (sts.length === 1 ? sts[0] : "");
-            return '<span class="ov-st">' + (st ? ovFlagHTML(flags[st], st) : "") + "<span>" + e(x) + (i === items.length - 1 ? cite : "") + "</span></span>";
+            return '<span class="ov-st">' + (st ? ovFlagHTML(flags[st], st) : "") + "<span>" + e(fell.has(x) ? x.replace(/\s*\((?:killed|mortally wounded)\)$/, "") : x) + (fell.has(x) ? OV_SKULL : "") + (i === items.length - 1 ? cite : "") + "</span></span>";
           }).join("");
         }
         return items.map(e).join("<br>") + cite;
@@ -49917,7 +49964,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      of another language, italic in the prose, gets the same italic heading as a work. Declared, as GLOSS_WORK_KEYS is. */
   const GLOSS_FOREIGN_KEYS = new Set(["Haenyeo"]);
   const GLOSS_WORK_KEYS = new Set(["A_Defence_of_Common_Sense", "On_Computable_Numbers,_with_an_Application_to_the_Entscheidungsproblem", "Aegyptiaca", "Aeneid", "Aetia_(Callimachus)", "Against_Apion", "Ajax_(play)", "An_Essay_Concerning_Human_Understanding", "Anabasis", "Analects", "Andromache_(play)", "Antigone", "Apology_(Plato)", "Argonautica", "Arthashastra", "Atharvaveda", "Bacchae", "Bamboo_Annals", "Baopuzi", "Bencao_Gangmu", "Birds_(play)", "Book_of_Documents", "Book_of_Han", "Book_of_Rites", "Book_of_the_Dead", "Caesars_Commentaries", "Chuci", "Classic_of_Mountains_and_Seas", "Classic_of_Poetry", "Clouds_(play)", "Commentariolum_Petitionis", "Common_Sense_(pamphlet)", "Complaints_of_Khakheperraseneb", "Constitution_of_the_Athenians", "Cypria", "De_Ceremoniis", "De_Officiis", "De_agri_cultura", "De_rerum_natura", "Diamond_Sutra", "Diary_of_a_Madman_(Lu_Xun)", "Discourses_on_Salt_and_Iron", "Dispute_Between_a_Man_and_His_Ba", "Doctrine_of_the_Mean", "Dongjing_Meng_Hua_Lu", "Dream_Pool_Essays", "Dream_of_the_Red_Chamber", "Encyclopédie", "Enuma_Elish", "Epic_Cycle", "Epic_of_Gilgamesh", "Epistulae_Morales_ad_Lucilium", "Epistulae_ad_Atticum", "Essays_in_Positive_Economics", "Euclid's_Elements", "Fan_Shengzhi_shu", "Frogs_(play)", "Garakguk-gi", "Georgics", "Gongyang_Zhuan", "Great_Cloud_Sutra", "Great_Hymn_to_the_Aten", "Great_Learning", "Guilty_Men", "Guliang_Zhuan", "Hellenica", "Hippocratic_Corpus", "Hippolytus", "Historia_Augusta", "Histories_(Herodotus)", "History_of_Animals", "Homeric_Hymn_to_Demeter", "Hou_Han_shu", "How_the_Other_Half_Lives", "Huainanzi", "Huangdi_Neijing", "I_quattro_libri_dell'architettura", "Iliad", "Illustrated_Chronicle_of_Ivan_the_Terrible", "Incidents_in_the_Life_of_a_Slave_Girl", "Institutio_Oratoria", "Instruction_of_Vladimir_Monomakh", "Instructions_of_Amenemhat", "Jewang_ungi", "Jin_Ping_Mei", "Journey_to_the_West", "Kagerō_Nikki", "Kangxi_Dictionary", "Kaogongji", "Kojiki", "Kokin_Wakashū", "Konjaku_Monogatarishū", "Lantingji_Xu", "Letter_of_Aristeas", "Letters_on_the_Equality_of_the_Sexes", "Li_Sao", "Liber_Spectaculorum", "Lienü_zhuan", "Liezi", "Life_of_Constantine", "Loyalist_Teaching", "Lysistrata", "Lüshi_Chunqiu", "Man'yōshū", "Medea_(play)", "Meditations", "Mein_Kampf", "Melian_Dialogue", "Memorabilia", "Mencius_(book)", "Mengliang_lu", "Metamorphoses", "Micrographia", "Milinda_Panha", "Mustard_Seed_Garden_Manual_of_Painting", "Narrative_of_the_Life_of_Frederick_Douglass", "Nicomachean_Ethics", "Nihon_Shoki", "Nineteen_Old_Poems", "Nostoi", "Notes_on_Muscovite_Affairs", "Odyssey", "Oedipus_Tyrannus", "Oedipus_at_Colonus", "Ogura_Hyakunin_Isshu", "On_the_Origin_of_Species", "Oresteia", "Persians_(play)", "Pharsalia", "Philippicae", "Philippics", "Philoctetes", "Pinakes", "Platform_Sutra", "Politics_(Aristotle)", "Primary_Chronicle", "Prometheus_Bound", "Prophecy_of_Neferti", "Qieyun", "Qimin_Yaoshu", "Quanxue_pian", "Quotations_from_Chairman_Mao_Tse-tung", "Recipes_from_the_Garden_of_Contentment", "Republic_(Plato)", "Res_Gestae_Divi_Augusti", "Rhetorica_ad_Herennium", "Rigveda", "Romance_of_the_Three_Kingdoms", "Romance_of_the_Western_Chamber", "Sakuteiki", "Samguk_sagi", "Samguk_yusa", "Sanguozhi", "Satyricon", "Sermon_on_Law_and_Grace", "Sevastopol_Sketches", "Seven_Against_Thebes", "Shiji", "Shitong", "Shuowen_Jiezi", "Siku_Quanshu", "Silent_Spring", "Songs_of_the_Five_Sons", "Soushen_ji", "Spring_and_Autumn_Annals", "Story_of_Sinuhe", "Story_of_Wenamun", "Strange_Defeat", "Strange_Tales_from_a_Chinese_Studio", "Strategemata", "Suda", "Taijitu_shuo", "Tale_of_Two_Brothers", "Tale_of_the_Shipwrecked_Sailor", "Teaching_for_King_Merykara", "Ten_Wings", "The_1619_Project", "The_American_Crisis", "The_Anarchical_Society", "The_Art_of_War", "The_City_of_God", "The_Classic_of_Tea", "The_Communist_Manifesto", "The_Eloquent_Peasant", "The_Federalist_Papers", "The_Golden_Ass", "The_Impending_Crisis_of_the_South", "The_Nine_Chapters_on_the_Mathematical_Art", "The_Peach_Blossom_Spring", "The_Peony_Pavilion", "The_Pillow_Book", "The_Principles_of_Psychology", "The_Quarrel_of_Apophis_and_Seqenenre", "The_Satire_of_the_Trades", "The_State_and_Revolution", "The_Tale_of_Genji", "The_Tale_of_Igor's_Campaign", "The_Tale_of_the_Heike", "The_Travels_of_Marco_Polo", "The_Twelve_Caesars", "The_World_at_War", "Theogony", "Three_Character_Classic", "Three_Hundred_Tang_Poems", "Tianzhu_shiyi", "Tosa_Nikki", "Tribute_of_Yu", "Tristia", "Trojan_Women", "Uncle_Tom's_Cabin", "Verbal_Behavior", "Water_Margin", "Wen_Xuan", "Wenxin_Diaolong", "What_Is_to_Be_Done?", "Women_of_Aetna", "Works_and_Days", "Wujing_Zongyao", "Yajurveda", "Yiwenzhi", "Yongle_Encyclopedia", "Yuanye", "Zhanguo_Ce", "Zhongyuan_Yinyun", "Zhoubi_Suanjing", "Zizhi_Tongjian", "Zuo_Zhuan", "Ōjōyōshū"]);
-  const WORK_CARD_IDS = new Set(["gr-130", "gr-131", "gr-141", "gr-142", "wh-183", "wh-193", "cnh-028", "cnh-029", "wh-215", "wh-241", "cnh-056", "cnh-059", "cnh-060", "cnh-067", "wh-385", "wh-403", "gr-439", "gr-441", "bio-093", "ww2-047", "ko-049", "ko-087", "ko-089", "jp-042", "jp-098", "jp-099", "cnh-126", "cnh-127", "cnh-143", "cnh-144", "cnh-185", "cnh-187", "gr-550", "gr-592", "gr-593", "gr-594", "gr-596", "gr-597", "gr-598", "gr-599", "gr-601", "gr-602", "gr-603", "gr-604", "gr-608", "gr-609", "gr-610", "gr-611", "gr-620", "gr-621", "gr-630", "gr-631", "gr-633", "gr-679", "gr-684", "gr-685", "gr-686", "gr-693", "cnh-235", "cnh-241", "rm-351", "wh-543", "ww2-120", "cnh-260", "gr-786", "rm-396", "wh-751", "wh-794", "rm-476", "ru-038", "ru-047", "ru-062", "ru-073", "ru-086", "gr-808", "gr-810", "gr-814", "gr-818", "gr-907", "gr-953", "gr-954", "cnh-290", "cnh-291", "rm-520", "rm-616", "rm-693", "wh-823", "rm-703", "cnh-342", "eg-055", "cnh-433", "cnh-435", "cnh-458", "cnh-495", "cnh-499", "eg-159", "eg-160", "eg-161", "eg-162", "eg-171", "eg-178", "eg-179", "eg-181", "rm-860", "rm-890", "rm-941", "rm-942", "rm-944", "rm-945", "rm-950", "rm-951", "rm-954", "rm-955", "rm-961", "rm-962", "rm-965", "rm-967", "rm-968", "cnh-513", "cnh-552", "cnh-672", "cnh-736", "cnh-754", "cnh-763", "gga-134", "cnh-802", "cnh-827", "cnh-831", "cnh-841", "cnh-851", "cnh-853", "cnh-859", "cnh-866", "cnh-878", "cnh-890", "cnh-896", "cnh-898", "cnh-911", "cnh-912", "cnh-913", "cnh-914", "cnh-918", "cnh-919", "cnh-920", "cnh-925", "cnh-926", "cnh-927", "cnh-929", "cnh-930", "cnh-931", "cnh-932", "cnh-933", "cnh-934", "cnh-935", "cnh-939", "cnh-944", "cnh-947", "cnh-965", "cnh-976", "cnh-978", "cnh-986", "cnh-987", "cnh-995", "cnh-998", "cnh-999", "ko-047", "ww2-200", "us-171", "ps-054", "ps-085", "us-229", "us-248", "us-300", "ru-225", "ko-197", "eg-227", "eg-201", "eg-202", "eg-237", "eg-300", "us-475", "us-432", "us-516", "us-523", "ec-045", "jp-101", "jp-139", "jp-146", "jp-150", "jp-152", "jp-153", "jp-155", "jp-171", "jp-174", "jp-175", "jp-199", "in-043", "in-071", "in-072", "eg-377", "eg-380", "ru-440", "us-725", "us-964", "ru-506"]);
+  const WORK_CARD_IDS = new Set(["gr-130", "gr-131", "gr-141", "gr-142", "wh-183", "wh-193", "cnh-028", "cnh-029", "wh-215", "wh-241", "cnh-056", "cnh-059", "cnh-060", "cnh-067", "wh-385", "wh-403", "gr-439", "gr-441", "bio-093", "ww2-047", "ko-049", "ko-087", "ko-089", "jp-042", "jp-098", "jp-099", "cnh-126", "cnh-127", "cnh-143", "cnh-144", "cnh-185", "cnh-187", "gr-550", "gr-592", "gr-593", "gr-594", "gr-596", "gr-597", "gr-598", "gr-599", "gr-601", "gr-602", "gr-603", "gr-604", "gr-608", "gr-609", "gr-610", "gr-611", "gr-620", "gr-621", "gr-630", "gr-631", "gr-633", "gr-679", "gr-684", "gr-685", "gr-686", "gr-693", "cnh-235", "cnh-241", "rm-351", "wh-543", "ww2-120", "cnh-260", "gr-786", "rm-396", "wh-751", "wh-794", "rm-476", "ru-038", "ru-047", "ru-062", "ru-073", "ru-086", "gr-808", "gr-810", "gr-814", "gr-818", "gr-907", "gr-953", "gr-954", "cnh-290", "cnh-291", "rm-520", "rm-616", "rm-693", "wh-823", "rm-703", "cnh-342", "eg-055", "cnh-433", "cnh-435", "cnh-458", "cnh-495", "cnh-499", "eg-159", "eg-160", "eg-161", "eg-162", "eg-171", "eg-178", "eg-179", "eg-181", "rm-860", "rm-890", "rm-941", "rm-942", "rm-944", "rm-945", "rm-950", "rm-951", "rm-954", "rm-955", "rm-961", "rm-962", "rm-965", "rm-967", "rm-968", "cnh-513", "cnh-552", "cnh-672", "cnh-736", "cnh-754", "cnh-763", "gga-134", "cnh-802", "cnh-827", "cnh-831", "cnh-841", "cnh-851", "cnh-853", "cnh-859", "cnh-866", "cnh-878", "cnh-890", "cnh-896", "cnh-898", "cnh-911", "cnh-912", "cnh-913", "cnh-914", "cnh-918", "cnh-919", "cnh-920", "cnh-925", "cnh-926", "cnh-927", "cnh-929", "cnh-930", "cnh-931", "cnh-932", "cnh-933", "cnh-934", "cnh-935", "cnh-939", "cnh-944", "cnh-947", "cnh-965", "cnh-976", "cnh-986", "cnh-987", "cnh-995", "cnh-998", "cnh-999", "ko-047", "ww2-200", "us-171", "ps-054", "ps-085", "us-229", "us-248", "us-300", "ru-225", "ko-197", "eg-227", "eg-201", "eg-202", "eg-237", "eg-300", "us-475", "us-432", "us-516", "us-523", "ec-045", "jp-101", "jp-139", "jp-146", "jp-150", "jp-152", "jp-153", "jp-155", "jp-171", "jp-174", "jp-175", "jp-199", "in-043", "in-071", "in-072", "eg-377", "eg-380", "ru-440", "us-725", "us-964", "ru-506"]);
   function workAnswerHTML(c) { const a = String((c && c.answer) || ""); return c && WORK_CARD_IDS.has(c.id) && !/<i[ >]/.test(a) ? "<i>" + a + "</i>" : a; }
   const CHRONO_WORKS = {
     // Greece
@@ -54991,7 +55038,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 'CARD 1\n' +
 'Question:\n' +
 'Answer:\n' +
-'Date line:\n' +
+'Number section:\n' +
 'Background:',
     },
     {
@@ -57424,7 +57471,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const LIVE_CARD_PH = {
     question: "Double-click to write the question (blank the answer as _____)…",
     answer: "Double-click to set the answer",
-    answerDate: "Double-click to add the date line",
+    answerDate: "Double-click to add the number section",
     abstract: "Double-click to write the background…",
   };
   /* …and what the same four say in the Studio (Nov 2026), where one tap edits a field (`tapEdit`) and the
@@ -57433,7 +57480,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const LIVE_CARD_PH_TAP = {
     question: "Write the question…",
     answer: "Write the answer",
-    answerDate: "A date line, if the answer has dates",
+    answerDate: "A number section: the answer's dates and figures",
     abstract: "Notes shown with the answer — optional",
   };
   const LIVE_CARD_FIELDS = ["question", "answer", "answerDate", "abstract"];
@@ -57487,7 +57534,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             '<div class="answer"><div class="answer-main"><span class="label">Answer</span>' +
               '<div class="answer-av">' + live("answer", "val") + '<div class="av-row">' + live("answerDate", "ces-date") + '</div>' +
                 '<div class="ces-qtools ces-dttools"><button type="button" class="ces-qtool" id="cesDtAdd" title="Adds a row like the generated ones: a label on the left, the date on the right">+ Add a date row</button></div>' +
-                (o.dateCitesPanel ? '<div class="ces-dtcites" id="cesDtCites" aria-label="The date line\'s citations"></div>' : "") +
+                (o.dateCitesPanel ? '<div class="ces-dtcites" id="cesDtCites" aria-label="The number section\'s citations"></div>' : "") +
               '</div></div></div>' +
             '<span class="label">Background</span>' +
             '<div id="cesMediaSlot"></div>' + mediaPanelHtml +
@@ -57895,7 +57942,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       try { derived = dateLineCites(html, probe.abstract, srcs); } catch (e) { derived = []; }
       if (!derived.length) { dtcBox.innerHTML = ""; dtcBox.hidden = true; return; }
       dtcBox.hidden = false;
-      dtcBox.innerHTML = '<span class="ces-dtc-head">Citations for the date line</span>' + derived.map((r, i) => {
+      dtcBox.innerHTML = '<span class="ces-dtc-head">Citations for the number section</span>' + derived.map((r, i) => {
         const set = Array.isArray(ov[i]) ? ov[i] : null;
         const auto = r.nums.length ? r.nums.join(", ") : "none";
         const bad = set ? set.filter((x) => !(x >= 1 && x <= srcs.length)) : [];

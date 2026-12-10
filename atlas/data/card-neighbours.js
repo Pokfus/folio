@@ -512,7 +512,7 @@ window.ATLAS_CARD_NEIGHBOURS = {"format":1,"layers":{"us-states":{"Alabama":["Fl
 "Eastern Wu":["Cao Wei"],
 "Sasanian Empire":["Eastern Roman Empire"],
 "Cao Wei":["Eastern Wu"],
-"Shu Han":["Cao Wei","Han dynasty"],
+"Shu Han":["Cao Wei","Eastern Wu"],
 "Gallic Empire":["Roman Empire"],
 "Palmyrene Empire":["Kingdom of Kush","Roman Empire","Sasanian Empire"],
 "Western Jin":[],

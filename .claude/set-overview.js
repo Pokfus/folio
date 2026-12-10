@@ -22,6 +22,9 @@
      ov.cite = { ended: [n], consequences: [n] }
      ov.leaderStates = { "<leader as written>": "<state as written>" }   whose flag a leader wears, where a side has
                                                                           several states (a one-state side lends its own)
+     ov.fell = ["<leader as written>", …]   the leaders who DIED in this battle (2026-12-10, on request: "if a commander died during the
+                                            battle, put a small skull icon behind their name"); each must be a listed leader and the
+                                            death must be in the card's own sourced text (the casualties cell or the Background)
      ov.glossOff = ["<glossary key>", …]   keys this table must not link (a namesake: Wellington the city, not the Duke)
      ov.flags = { "<state as written in states>": { src: "https://upload.wikimedia.org/…", credit: "…", alt?: "…" } }
                     a state with no flag (or none to be found) may wear its RULING DYNASTY's sigil or crest instead
@@ -116,7 +119,11 @@ function check(id, ov, nSrc) {
       }
     }
   }
-  const extra = Object.keys(ov).filter((k) => !["sides", "ended", "consequences", "cite", "flags", "newSources", "glossOff", "leaderStates"].includes(k));
+  const extra = Object.keys(ov).filter((k) => !["sides", "ended", "consequences", "cite", "flags", "newSources", "glossOff", "leaderStates", "fell"].includes(k));
+  if (ov.fell != null) {
+    if (!list(ov.fell)) errs.push("fell must be a list of leaders");
+    else (ov.sides || []).length === 2 && ov.fell.forEach((l) => { if (!ov.sides.some((sd) => (sd.leaders || []).includes(l))) errs.push("fell names " + l + ", whom no side lists"); });
+  }
   if (ov.leaderStates != null) {
     if (typeof ov.leaderStates !== "object") errs.push("leaderStates must be an object");
     else (ov.sides || []).length === 2 && Object.entries(ov.leaderStates).forEach(([l, st]) => {
@@ -158,6 +165,7 @@ for (const [id, ov] of Object.entries(input)) {
   };
   if (ov.cite) { c.overview.cite = {}; for (const k of ["ended", "consequences"]) if (ov.cite[k] && ov.cite[k].length) c.overview.cite[k] = trimList(ov.cite[k]); }
   if (ov.leaderStates && Object.keys(ov.leaderStates).length) c.overview.leaderStates = Object.assign({}, ov.leaderStates);
+  if (Array.isArray(ov.fell) && ov.fell.length) c.overview.fell = ov.fell.slice();
   if (ov.glossOff && ov.glossOff.length) c.overview.glossOff = ov.glossOff.slice();
   if (ov.flags && Object.keys(ov.flags).length) c.overview.flags = Object.fromEntries(Object.entries(ov.flags).map(([k, f]) => [k, Object.assign({ src: f.src.trim(), credit: f.credit.trim() }, f.alt ? { alt: f.alt.trim() } : {})]));
   const uncited = [];
