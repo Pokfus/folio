@@ -461,9 +461,9 @@
         <div class="atlas2-rail" role="group" aria-label="Year">
           <p class="atlas2-rail-note" hidden>No state taught by Folio’s cards is mapped for this year yet.</p>
           <div class="atlas2-rail-row" id="atlas2-rail-row">
-            <button type="button" class="atlas2-rail-btn atlas2-rail-prev" aria-label="Previous change year" title="Previous change year ([)">‹</button>
+            <button type="button" class="atlas2-rail-btn atlas2-rail-prev" aria-label="Back by the years per second" title="Back by the years per second (Previous change year: [)">‹</button>
             <div class="atlas2-rail-track"><div class="atlas2-rail-pin" role="slider" tabindex="0" aria-label="Year" aria-valuemin="${RAIL_FROM}" aria-valuemax="${TODAY}" aria-valuenow="${TODAY}" aria-valuetext="${TODAY}" aria-orientation="horizontal"></div><div class="atlas2-rail-mag" hidden aria-hidden="true"></div></div>
-            <button type="button" class="atlas2-rail-btn atlas2-rail-next" aria-label="Next change year" title="Next change year (])">›</button>
+            <button type="button" class="atlas2-rail-btn atlas2-rail-next" aria-label="Forward by the years per second" title="Forward by the years per second (Next change year: ])">›</button>
             <input class="atlas2-rail-year" type="text" inputmode="text" aria-label="Year — for example 500 BCE, 1066 or -44" autocomplete="off" spellcheck="false">
             <button type="button" class="atlas2-rail-btn atlas2-rail-play" aria-label="Play" aria-pressed="false" title="Play every year">▶</button>
             <button type="button" class="atlas2-rail-btn atlas2-rail-more" aria-expanded="false" aria-controls="atlas2-rail-row" aria-label="More time controls: step arrows and speed" title="More: step arrows and speed"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/></svg></button>
@@ -2117,8 +2117,16 @@
       else used = false;
       if (used) e.preventDefault();
     });
-    el.querySelector(".atlas2-rail-prev").addEventListener("click", () => stepChange(-1));
-    el.querySelector(".atlas2-rail-next").addEventListener("click", () => stepChange(1));
+    /* THE ARROWS STEP BY THE SPEED (2026-12-10, on request: "the go back/forward buttons, when clicked, should jump back however many years the user has
+       set the middle button to"): ‹ and › move the year by the years-per-second the speed menu shows (25/s → 25 years); [ and ] still step to the
+       previous and next change year. */
+    function stepBy(dir) {
+      if (!time.hist) ensureHistory();
+      const n = Number(time.speed) || 25, y = clampYear(time.year + dir * n);
+      if (y !== time.year) setYear(y);
+    }
+    el.querySelector(".atlas2-rail-prev").addEventListener("click", () => stepBy(-1));
+    el.querySelector(".atlas2-rail-next").addEventListener("click", () => stepBy(1));
     const commitYearInput = () => { const y = parseYear(railYear.value); if (y == null) { railYear.classList.add("atlas2-rail-bad"); railYear.setAttribute("aria-invalid", "true"); return false; } railYear.classList.remove("atlas2-rail-bad"); railYear.removeAttribute("aria-invalid"); setYear(y); return true; };
     railYear.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); if (commitYearInput()) railYear.blur(); } else if (e.key === "Escape") { railYear.value = fmtYear(time.year); railYear.blur(); } });
     railYear.addEventListener("change", commitYearInput);
@@ -2150,13 +2158,27 @@
     const reduced = () => { try { return H.reducedMotion ? !!H.reducedMotion() : matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) { return false; } };
 
     /* ---- the gazetteer: a plain script assigning window.ATLAS_GAZETTEER, read here and posted to the worker ---- */
+    /* ROWS THE ATLAS NEVER SHOWS (2026-12-10, on request: "'Mainland Southeast Asia' should not appear on the Atlas. Same for Greater Sunda
+       Islands, Malay Archipelago"). Taken out of the table as it is read, before anything indexes it — not drawn, not searchable, not
+       tappable — because rebuilding gazetteer.js needs the whole source pipeline. `within` stores a row's container as its index + 1, so it
+       is renumbered after the cut (a row inside a dropped one gets 0). Idempotent: a second read finds nothing to cut. */
+    const GAZ_DROP = new Set(["reg:1159104331", "reg:1159104287", "reg:1159104599"]);   // Mainland Southeast Asia, Greater Sunda Islands, Malay Archipelago
+    function dropGazRows(T) {
+      const ic = T.cols.indexOf("id"), wc = T.cols.indexOf("within");
+      if (ic < 0 || !T.rows.some((r) => GAZ_DROP.has(r[ic]))) return;
+      const newIdx = new Array(T.rows.length); let n = 0;
+      T.rows.forEach((r, i) => { newIdx[i] = GAZ_DROP.has(r[ic]) ? -1 : n++; });
+      T.rows = T.rows.filter((r) => !GAZ_DROP.has(r[ic]));
+      if (wc >= 0) for (const r of T.rows) { const w = r[wc]; if (typeof w === "number" && w > 0) r[wc] = newIdx[w - 1] >= 0 ? newIdx[w - 1] + 1 : 0; }
+    }
     function startGazetteer() {
       gazStarted = true;
       const t = performance.now();
       loadScript(gazetteerUrl).then(() => {
         const T = root.ATLAS_GAZETTEER;
         if (!T || !Array.isArray(T.rows) || !Array.isArray(T.cols)) throw new Error("no table");
-        G.rows = T.rows.map((r, i) => { const o = { i }; T.cols.forEach((c, j) => { o[c] = r[j] == null ? 0 : r[j]; }); o.key = fold(o.name); o.akeys = (o.aliases || []).map(fold); if (o.qid) o.qid = "Q" + o.qid; return o; });
+        dropGazRows(T);
+        G.rows =T.rows.map((r, i) => { const o = { i }; T.cols.forEach((c, j) => { o[c] = r[j] == null ? 0 : r[j]; }); o.key = fold(o.name); o.akeys = (o.aliases || []).map(fold); if (o.qid) o.qid = "Q" + o.qid; return o; });
         for (const o of G.rows) if (typeof o.within === "number") o.within = o.within > 0 && G.rows[o.within - 1] ? G.rows[o.within - 1].id : 0;   // the table stores the container's row index + 1
         for (const r of G.rows) { G.byId.set(r.id, r); if (typeof r.geom === "string" && r.geom[0] === "r") { G.byRiver.set(Number(r.geom.slice(1)), r); for (const ei of (Array.isArray(r.alt) ? r.alt : [])) G.byRiver.set(ei, r); } }   // a merged river answers for every stretch (Phase 1d)
         G.ready = true; adm1GRows(); maybeFrame();
@@ -2842,7 +2864,7 @@
     }
 
     /* ---- the place card: a side column, a bottom sheet on a phone that opens shut ---- */
-    let cardRow = null, cardOpen = false, sheetSnap = "peek", cardOpener = null;   // cardOpener: where focus was when the card opened; Escape and Close send it back there (§2.9); sheetSnap: the phone sheet's height, "peek" | "half" | "full" (2026-10-18)
+    let cardRow = null, cardOpen = false, sheetSnap = "tab", cardOpener = null;   // cardOpener: where focus was when the card opened; Escape and Close send it back there (§2.9); sheetSnap: the phone sheet's height, "peek" | "half" | "full" (2026-10-18)
     /* THE POPUP HAS THREE PARTS (2026-10-19, the owner's phone, decision a): the place's NAME, a close button, and the list of the cards set there
        (appendStudyCards). Nothing else — no kind chip, no "New discovery!" chip, no years, key facts, population grid, description, Wikipedia link,
        sources, or "N more cards in the Full Atlas" line. Two things stand beside them because they are navigation, not content: a city stack's pager
@@ -2862,7 +2884,7 @@
     function openCard(row) {
       if (PHONE && menuOpen) showMenu(false);   // the card is a bottom sheet too: one at a time
       const wasOpen = cardOpen;
-      if (!wasOpen) sheetSnap = "peek";   // a phone's sheet opens at its peek every time (2026-10-18; it opened shut since §7 Phase 1c); a second place while it is up keeps its height
+      if (!wasOpen) sheetSnap = "tab";   // a phone's sheet opens at its TAB every time (2026-12-10, on request: "it should open slightly until the horizontal drag bar at the top of the drawer is just above the timeline"; it opened at its peek from 2026-10-18); a second place while it is up keeps its height
       cardRow = row; cardOpen = true;
       cardEl.hidden = false;
       cardTitle.textContent = row.name;
@@ -2965,28 +2987,33 @@
        touch on the body drags it when the body is at its top and pulled down, or the sheet is not full and pulled up — otherwise the body scrolls. On release it snaps
        to the nearest height, a flick carrying it one height further; pulled below the peek it closes. A tap on the handle or the head goes to the next height. The map
        stays usable above it. .atlas2-card-up on the host (half or full) hides the zoom pill under it (styles.css); .atlas2-card-full the same for the full height. */
-    const SNAPS = ["peek", "half", "full"], SHEET_TOP_PX = 68, FLICK = 0.35;   // FLICK: px/ms — faster than this carries the sheet one snap further than the nearest
+    /* THE TAB (2026-12-10, on request): a fourth, lowest height under the peek — the sheet risen only until its handle stands just above the year rail, which stays
+       shown and in front of it (.atlas2-card-tab, styles.css). A place opens there; the reader drags the handle up for more, or down to close; a tap on the handle or
+       the head goes to the peek, as from any height to the next. */
+    const SNAPS = ["tab", "peek", "half", "full"], SHEET_TOP_PX = 68, FLICK = 0.35;   // FLICK: px/ms — faster than this carries the sheet one snap further than the nearest
     const sheetHead = el.querySelector(".atlas2-card-head"), sheetGrip = el.querySelector(".atlas2-grip");
     /* THE PEEK FITS ITS CONTENT (2026-10-19, decision b; it was 28 % of the frame whatever the popup held): the handle, the head (name, selector, pager), the body's padding, the sheet's
        border and the first one to three card rows — one card, one row; many, three — and never taller than the half. The half and the full are as before. */
     function sheetHeights() {
       const full = Math.max(120, cssH - SHEET_TOP_PX), half = Math.min(full, Math.round(cssH * 0.5));
-      if (cardEl.hidden) return { peek: Math.min(half, 160), half, full };
+      const tab = Math.round(railEl.offsetHeight + (parseFloat(getComputedStyle(railEl).bottom) || 12) + sheetGrip.offsetHeight + 4);   // the rail is shown at the tab (its class is set before this is read)
+      if (cardEl.hidden) return { tab, peek: Math.min(half, 160), half, full };
       const cs = getComputedStyle(cardBody), lis = cardBody.querySelectorAll(".atlas2-study-list > li");
       let rows = 0; for (let k = 0; k < Math.min(3, lis.length); k++) rows += lis[k].offsetHeight;
       const fit = sheetGrip.offsetHeight + sheetHead.offsetHeight + (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0) + rows + (cardEl.offsetHeight - cardEl.clientHeight);
-      return { peek: Math.min(half, Math.max(Math.ceil(fit), 96)), half, full };
+      return { tab: Math.min(tab, half), peek: Math.min(half, Math.max(Math.ceil(fit), 96, tab + 24)), half, full };
     }
     function reflectSheet() {
       const on = PHONE && cardOpen;
+      el.classList.toggle("atlas2-card-tab", on && sheetSnap === "tab");
       if (!PHONE) { cardEl.style.height = ""; }
       else cardEl.style.height = sheetHeights()[sheetSnap] + "px";
       for (const k of SNAPS) cardEl.classList.toggle("atlas2-card-" + k, on && sheetSnap === k);
       cardEl.setAttribute("data-snap", on ? sheetSnap : "");
-      el.classList.toggle("atlas2-card-up", on && sheetSnap !== "peek");
+      el.classList.toggle("atlas2-card-up", on && sheetSnap !== "peek" && sheetSnap !== "tab");
       el.classList.toggle("atlas2-card-full", on && sheetSnap === "full");
     }
-    function setSnap(k, silent) { if (SNAPS.indexOf(k) < 0) return; const was = sheetSnap; sheetSnap = k; reflectSheet(); if (!silent && was !== k && cardOpen) { announce("Place card " + (k === "full" ? "expanded" : k === "half" ? "at half height" : "at its peek")); requestLayout("select", true); } }
+    function setSnap(k, silent) { if (SNAPS.indexOf(k) < 0) return; const was = sheetSnap; sheetSnap = k; reflectSheet(); if (!silent && was !== k && cardOpen) { announce("Place card " + (k === "full" ? "expanded" : k === "half" ? "at half height" : k === "tab" ? "lowered to its handle" : "at its peek")); requestLayout("select", true); } }
     const nextSnap = () => setSnap(SNAPS[(SNAPS.indexOf(sheetSnap) + 1) % SNAPS.length]);
     sheetGrip.addEventListener("click", () => { if (PHONE) nextSnap(); });
     sheetHead.addEventListener("click", (e) => { if (PHONE && !e.target.closest("button")) nextSnap(); });
@@ -3006,15 +3033,15 @@
         sheetDrag.moved = true; cardEl.classList.add("atlas2-card-dragging");
       }
       if (e.cancelable) e.preventDefault();
-      const hs = sheetHeights(); sheetDrag.h = Math.max(Math.round(hs.peek * 0.4), Math.min(hs.full, sheetDrag.h0 - dy)); cardEl.style.height = sheetDrag.h + "px";
+      const hs = sheetHeights(); sheetDrag.h = Math.max(Math.round(hs.tab * 0.4), Math.min(hs.full, sheetDrag.h0 - dy)); cardEl.style.height = sheetDrag.h + "px";
     }, { passive: false });
     cardEl.addEventListener("touchend", (e) => {
       const d = sheetDrag; sheetDrag = null; if (!d || !d.moved) return;
       cardEl.classList.remove("atlas2-card-dragging"); if (e.cancelable) e.preventDefault();   // no click after a drag
       const dy = (e.changedTouches[0] ? e.changedTouches[0].clientY : d.y0) - d.y0, v = dy / Math.max(1, performance.now() - d.t0), hs = sheetHeights();
-      if (d.h < hs.peek * 0.6 || (d.from === "peek" && v > FLICK && dy > 24)) { closeCard(); invalidate(); return; }   // pulled down past the peek, or flicked down from it: closed
-      let k = SNAPS.reduce((best, s) => (Math.abs(hs[s] - d.h) < Math.abs(hs[best] - d.h) ? s : best), "peek");
-      if (Math.abs(v) > FLICK) { const i = SNAPS.indexOf(d.from), j = SNAPS.indexOf(k); if (v < 0 && j <= i) k = SNAPS[Math.min(2, i + 1)]; else if (v > 0 && j >= i) k = SNAPS[Math.max(0, i - 1)]; }
+      if (d.h < hs.tab * 0.75 || (d.from === "tab" && v > FLICK && dy > 12)) { closeCard(); invalidate(); return; }   // pulled down past the tab, or flicked down from it: closed
+      let k = SNAPS.reduce((best, s) => (Math.abs(hs[s] - d.h) < Math.abs(hs[best] - d.h) ? s : best), "tab");
+      if (Math.abs(v) > FLICK) { const i = SNAPS.indexOf(d.from), j = SNAPS.indexOf(k); if (v < 0 && j <= i) k = SNAPS[Math.min(SNAPS.length - 1, i + 1)]; else if (v > 0 && j >= i) k = SNAPS[Math.max(0, i - 1)]; }
       setSnap(k);
     }, { passive: false });
     cardEl.addEventListener("touchcancel", () => { if (sheetDrag && sheetDrag.moved) { cardEl.classList.remove("atlas2-card-dragging"); reflectSheet(); } sheetDrag = null; }, { passive: true });
