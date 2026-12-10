@@ -23,7 +23,8 @@
    · an AREA with no face (a region, a sea, a range, an island group): the same row, drawn as the name alone at its label point;
    · a PRESENT-DAY COUNTRY or PROVINCE (`adm0:` / `adm1:` rows): `face` is the row's id, the highlight the engine tints today (as a map card does); the centre and the zoom frame its bounding box
      (atlas/data/card-faces.js's, the same box a map card frames; the row's own `at` when the layer has no box);
-   · a STATE, AN EMPIRE, A PEOPLE OR A CULTURE (`pol:` entities of history.bin): `face` is the entity id, `year` THE YEAR OF ITS GREATEST EXTENT — the first year of its span in which the area of its faces is
+   · (2026-12-10) a face's row (the two kinds below and above) ends with its frame, [west, south, east, north]: the window opens JUST FITTING it (atlas-windows.js `fitView`), the zoom kept as a fallback;
+  · a STATE, AN EMPIRE, A PEOPLE OR A CULTURE (`pol:` entities of history.bin): `face` is the entity id, `year` THE YEAR OF ITS GREATEST EXTENT — the first year of its span in which the area of its faces is
      largest (its own faces in full, a `contested:` face it shares at half, a `nested:` face it owns in full; the areas are history.bin's own `faceKm2`), the centre the area-weighted mean of those faces'
      anchors (`faceAnchor`) and the zoom the frame of their vertices (a far outlier under 2 % of the total, an island, does not widen it) — the window asks the engine for the whole history at that year.
    THE RULE (the owner, 2026-10-23): ONLY A TERM THAT IS SPECIFICALLY ABOUT THAT LOCATION gets a window — the town of Versailles, never the Treaty of Versailles. The glossary's tags decide: a term tagged a place
@@ -182,11 +183,11 @@ function windowsOf({ ids, coords, reg, faces, extent }) {
     const r = reg.rows.get(ids[slug]); if (!r) continue;
     if (ENTITY_KINDS.includes(r.kind)) {
       const x = extent(r.id); if (!x) { left.push({ slug, via: "window", why: r.id + " has no step in history.bin" }); continue; }
-      out[slug] = [r3(x.lon), r3(x.lat), r.kind, r.id, x.year, r2(x.zoom)]; continue;
+      out[slug] = [r3(x.lon), r3(x.lat), r.kind, r.id, x.year, r2(x.zoom)].concat(x.box ? x.box.map(r3) : []); continue;   // + the frame, which the window fits (2026-12-10)
     }
     if (FACE_KINDS.includes(r.kind)) {
       const b = faceBox.get(r.id);
-      if (b) out[slug] = [r3(b[1]), r3(b[2]), r.kind, r.id, 0, r2(zoomFor([b[3], b[4], b[5], b[6]]))];
+      if (b) out[slug] = [r3(b[1]), r3(b[2]), r.kind, r.id, 0, r2(zoomFor([b[3], b[4], b[5], b[6]])), r3(b[3]), r3(b[4]), r3(b[5]), r3(b[6])];
       else if (r.at) out[slug] = [r3(r.at[0]), r3(r.at[1]), r.kind, r.id, 0, 0];
       else left.push({ slug, via: "window", why: r.id + " has neither a box nor a coordinate" });
       continue;
@@ -210,7 +211,8 @@ function render(ids, windows) {
     "   \"Phase 3c — as built\"; docs/glossary-atlas-windows.md). Do not edit. `ids`: which glossary terms the popup's \"show on the Atlas\" button can open\n" +
     "   on #map (term slug → registry id). `windows` (format 2, 2026-10-23): the popup's own Atlas window per term — [lon, lat, kind, face, year, zoom]: the\n" +
     "   centre, the registry kind (\"coord\" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),\n" +
-    "   the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default). Terms do not contribute to the Personal Atlas\n" +
+    "   the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],\n" +
+    "   which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas\n" +
     "   (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */\n" +
     "window.ATLAS_GLOSSARY_PLACES = " + head.slice(0, -1) + ",\"ids\":{\n" + keys.map((k) => JSON.stringify(k) + ":" + JSON.stringify(ids[k])).join(",\n") + "\n},\"windows\":{\n" +
     wkeys.map((k) => JSON.stringify(k) + ":" + JSON.stringify(windows[k])).join(",\n") + "\n}};\n";

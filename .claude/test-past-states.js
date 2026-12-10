@@ -105,7 +105,8 @@ const settled = (page, ms) => page.waitForFunction(() => { const h = document.qu
     check("the window stands on the layer's year", front.year === String(year) && !!front.spec && front.spec.year === year, front.year + " / " + (front.spec && front.spec.year));
     check("the state's entity is the one highlight, exact, on the neutral history, without today's provinces", !!front.spec && front.spec.neutral && !front.spec.provinces && front.spec.hl.length === 1 && front.spec.hl[0].exact && front.spec.hl[0].ids.join() === R.row[0], JSON.stringify(front.spec));
     check("the gold is on the pixels (the state is shaded)", front.gold > 0.004, (front.gold * 100).toFixed(2) + " % of the window");
-    check("framed by the layer's own view and zoom", Math.abs(front.view.home[0] - R.row[8]) < 0.01 && Math.abs(front.view.home[1] - R.row[9]) < 0.01 && Math.abs(front.view.home[2] - R.row[10]) < 0.01, JSON.stringify(front.view.home));
+    /* 2026-12-10 (on request: a window opens where the area JUST fits, atlas-windows.js fitView): framed on the row's box — centred inside it, and closer than the row's own zoom (0.55 of the short side) */
+    check("framed JUST fitting the layer's box: centred inside it, closer than the row's own zoom", front.view.home[0] > R.row[3] && front.view.home[0] < R.row[5] && front.view.home[1] > R.row[4] && front.view.home[1] < R.row[6] && front.view.home[2] > R.row[10], JSON.stringify({ home: front.view.home, box: R.row.slice(3, 7), rowZoom: R.row[10] }));
     check("NOTHING is named before the answer — no name of its own, no other state's", front.names.length === 0 && front.states === 0, front.names.join(", "));
     check("no Collection / All switch: a place studied in another year is not on this map", !front.scope);
     check("the canvas says what it shows without naming it", /year of the past/.test(front.label || "") && front.label.indexOf(answer) < 0);
