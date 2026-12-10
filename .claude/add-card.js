@@ -193,6 +193,9 @@ const MAP_LAYERS = {
      .claude/atlas-build/admin1-capitals.json; a seat that lies in ANOTHER unit by fact (Chandigarh, the capital of Punjab and of Haryana and a union
      territory of its own — gin-516 and gin-518) is accepted for the units it is the seat of, with a warning that the dot is outside the shape. */
   "india-states": { what: "state or union territory", points: "INDIA_CAPITALS", dotWhat: "capital", fromCardFaces: true, seats: "IND" },
+  /* Japan's 47 prefectures (2026-12-10, docs/japan-geography-card-plan.md): the second country of the lazy admin-1 file, read like India's. All 47 — the
+     Metropolis, the Circuit and the two urban prefectures included — are "prefectures" in English and in the Government of Japan's own usage. */
+  "japan-prefectures": { what: "prefecture", points: "JAPAN_CAPITALS", dotWhat: "capital", fromCardFaces: true, seats: "JPN" },
   /* The states of the past (2026-11-19, the Historical States collection; docs/historical-states-card-plan.md): the polities of atlas/data/history.bin, each at the year of its greatest
      extent, read from the generated atlas/data/card-faces.js (`fromCardFaces`). The key is the name the Atlas gives the state IN THAT YEAR ("Roman Empire", "Eastern Roman Empire"); the row's
      8th number is the year, and `past` holds the card to it: one key only, no dot, and the question must name that year, since the window is drawn in it. */

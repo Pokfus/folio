@@ -13645,6 +13645,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Freud stands 36.7 off, Descartes 37.4, Darwin 41.9 and James 66.3. It reads 4.62:1 on the tightest light
      paper. */
   "Edward L. Thorndike": "#724560",
+  /* Dec 2026, adding Le Bon's The Crowd, Galton's Hereditary Genius and Köhler's The Mentality of Apes together,
+     each swept over the cube at a step of 3 (CIE76 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest light
+     paper) and held 25 or more from the books read beside them (James, Thorndike, Freud, Darwin, Pavlov,
+     Ebbinghaus) and from one another. The shelf is full: the best point of each sweep stands about 10 from its
+     nearest ink. Le Bon's deep indigo stands 10.3 from Voltaire, its nearest, and 27.6 from the nearest of the
+     six; Galton's dark olive 10.5 from Douglass and 26.7 from the six; Köhler's red 10.1 from Malory and 35.3. */
+  "Gustave Le Bon": "#361E72",
+  "Francis Galton": "#424B1E",
+  "Wolfgang Köhler": "#AB0018",
   /* Nov 2026, adding Franklin's Autobiography, measured as the rows above (CIE76 over L 12.3–47.8, chroma 18–85,
      4.5:1 on all forty-five light papers; a sweep of the cube at a step of 3, which tops out at 14.2). THE EURIPIDES
      TEST: held 25 or more from the books read beside Franklin (Paine, Jefferson, Washington, Douglass, Rousseau,
@@ -13843,6 +13852,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      mulberry first taken here was Ashoka's, placed the same day): this blue stands 12.5 from its nearest, Luo
      Guanzhong, and reads 4.52:1 on the tightest light paper. */
   "Ō no Yasumaro": "#0048CC",
+  /* Dec 2026, adding the Tale of Genji, the Hōjōki and the Tsurezuregusa: the Xunzi's sweep (step 3 in chroma and hue,
+     1.5 in L, over L 12.3–47.8, chroma 18–85, 4.5:1 on every light paper, paper-2 and card in styles.css), maximising the
+     CIE76 distance from the inks above and from one another, in that order: a dark umber for Murasaki (11.1 from its
+     nearest), a plum for Chōmei (10.7) and an olive for Kenkō (10.3), each 6.8:1 or more on the tightest light paper. */
+  "Murasaki Shikibu": "#2D1D02",
+  "Kamo no Chōmei": "#592A47",
+  "Yoshida Kenkō": "#383D17",
   /* Dec 2026, adding The Wealth of Nations: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 108 inks above
      (the dusky rose first taken here was Ashoka's, placed the same day): this deep wine stands 12.4 from its nearest,
@@ -14029,6 +14045,26 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      EURIPIDES TEST: held 19 or more from the books read beside it (Freud, James, Pavlov, Ebbinghaus, Thorndike, Darwin):
      this dark olive stands 10.6 from its nearest, Bede, 36.6 from Freud, 21.9 from Pavlov, and reads 7.21:1. */
   "Carl Gustav Jung": "#363915",
+  /* Dec 2026, adding Okakura's Book of Tea, Waley's Pillow-Book and Itō's Commentaries: the same sweep, each taken with
+     the one before it counted, and each held 19 or more from the other Japanese books (the Kojiki and each other).
+     Okakura's tea brown stands 11.0 from its nearest ink and reads 9.82:1; Sei Shōnagon's plum 10.7, 6.85:1; Itō's
+     dark green 10.0, 8.32:1, 22.5 from the nearest Japanese book (re-swept on merging with Jung, whose olive Itō's
+     first pick, #373D19, stood 4 from). */
+  "Okakura Kakuzō": "#2F1C01",
+  "Sei Shōnagon": "#5A2948",
+  "Itō Hirobumi": "#1D3216",
+  /* Dec 2026, adding the Nihongi, Bushido and the Heike Monogatari, one after another: the Xunzi's sweep (step 3 over
+     L 12.3–47.8, chroma 18–85, 4.5:1 on both tightest light papers, #CBC9BF and #DAD8CF), maximising the CIE76
+     distance from the inks above and each placed before the next was swept. THE EURIPIDES TEST: held 19 or more from
+     the Japanese books read beside them (the Kojiki, Genji, the Hōjōki, the Tsurezuregusa, the Pillow Book, the Book
+     of Tea, Itō's Commentaries and one another). Prince Toneri's slate blue stands 10.2 from its nearest, the Classic
+     of Filial Piety, 35.0 from the nearest companion, and reads 5.55:1. */
+  "Prince Toneri": "#2E4389",
+  /* Nitobe's deep violet-blue stands 9.6 from its nearest, William James, 20.9 from Ō no Yasumaro, and reads 7.57:1. */
+  "Nitobe Inazō": "#2F1A90",
+  /* The Heike's plum (keyed by ID: the author is unknown) stands 9.3 from its nearest, Augustus, 25.6 from Prince
+     Toneri, and reads 4.97:1. */
+  "heike-monogatari": "#723582",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. A scripture
@@ -19143,6 +19179,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* NO `origLang`: the book is English. Twenty-nine sections — James's Preface and his twenty-eight
          chapters — so a tab's number runs one ahead of the chapter's, whose Roman numeral opens each title
          (the Origin of Species' arrangement); the two printed volumes are the parts. */
+      /* chapter II's 20 figures of the brain, each after the paragraph Gutenberg sets it by (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       chapterWord: "Section",
       count: 29,
       total: 29,
@@ -19589,6 +19628,121 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          Freud's unconscious. */
       glossOff: ["Ku_Klux_Klan", "River_delta", "Stanley,_Falkland_Islands", "John_Smith_(explorer)",
         "Johannes_Gutenberg", "Psychology", "Comparative_psychology", "Unconscious_mind"],
+    },
+    {
+      id: "galton-hereditary-genius",
+      title: "Hereditary Genius",
+      subtitle: "An Inquiry into Its Laws and Consequences",
+      author: "Francis Galton",
+      written: "1869",
+      year: 1869,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      edition: "Macmillan and Co., London, 1869",
+      rights:
+        "Public domain worldwide. Francis Galton published Hereditary Genius in London in 1869 and died in 1911. " +
+        "The text is galton.org's transcription of the book (Gavan Tredoux's edition, 2019), checked against two " +
+        "scans of the 1869 printing.",
+      sourceName: "galton.org",
+      sourceUrl: "https://galton.org/books/hereditary-genius/",
+      /* Twenty-four sections: the Preface, the six chapters of method, the thirteen groups of eminent men with
+         their dictionaries of kinships, the four closing chapters and the Appendix. The 1892 reprint's Prefatory
+         Chapter, the 27 pedigrees and the 8 other illustrations are left out. See .claude/fetch-book.js. */
+      chapterWord: "Section",
+      count: 24,
+      total: 24,
+      parts: [
+        { n: 1, label: "The method", note: "Reputation and ability, the normal curve, the notation of kinships" },
+        { n: 2, label: "The kinships of eminent men", note: "13 groups, from the judges of England to the wrestlers of the North Country" },
+        { n: 3, label: "Conclusions", note: "Results compared, races, nations, general considerations, appendix" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 24 sections
+         (Dec 2026). NAMESAKES: Raleigh is Sir Walter, not North Carolina's capital; the Princes of Nassau a house,
+         not the Bahamas' capital; "Churchill" is Marlborough's family, not the prime minister born five years after
+         the book; the Dean of St. Paul's the cathedral's; the Academy the French one; the State Council Napoleon's;
+         Kimbolton's "Senate" Parliament. CROMWELL'S ENGLAND: "under the Commonwealth" and the Protectorate are the
+         1650s, not the modern association or a dependent territory. GALTON'S WORDS: "Anglo-Saxons" a people, not the
+         early kingdoms; "Italics" the type; "Pliny the Elder" no starets; "Principles of Taste" and Darwin's
+         "Domestication of Plants and Animals" titles. */
+      glossOff: ["Raleigh", "Nassau", "Winston_Churchill", "St._Paul", "Academy", "Council", "Senate",
+        "Commonwealth_of_Nations", "Protectorate", "Anglo-Saxon_England", "Italic_peoples", "Starets", "Taste",
+        "Domestication"],
+    },
+    {
+      id: "kohler-mentality-of-apes",
+      title: "The Mentality of Apes",
+      author: "Wolfgang Köhler",
+      translator: "Ella Winter",
+      written: "1917–1921",
+      year: 1917,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      edition: "Kegan Paul, Trench, Trubner & Co., London, and Harcourt, Brace & Company, New York, 1927: the second edition, revised and reset, of Ella Winter's translation (first published 1925) from the second German edition of Intelligenzprüfungen an Menschenaffen (1921)",
+      /* A LIMITED licence: public domain in the US (1927) only — Köhler died in 1967, Winter in 1980. The 1925
+         first edition had no reachable open scan, so this is the 1927 second edition. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where this edition of Ella Winter's translation was published in 1927. " +
+        "Wolfgang Köhler died in 1967 and Ella Winter in 1980, so the book is still in copyright in most other " +
+        "countries. The plates, figures, footnotes and index are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/kohler-1927-the-mentality-of-apes",
+      /* Twelve sections: the Preface with the Translator's Note, the Introduction, the eight chapters, the
+         Conclusion and the Appendix. */
+      chapterWord: "Section",
+      count: 12,
+      total: 12,
+      parts: [
+        { n: 1, label: "Preface and Introduction", note: "The apes of the Tenerife station" },
+        { n: 2, label: "The Experiments", note: "8 chapters — detours, implements, building, chance and imitation, forms" },
+        { n: 3, label: "Conclusion and Appendix", note: "Insight; the apes' everyday life" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page: the Prussian Academy of Science is not
+         Plato's Academy, "Mother Earth" is the ground, and "street Arabs" are street children. */
+      glossOff: ["Academy", "Earth", "Arabs"],
+    },
+    {
+      id: "le-bon-crowd",
+      title: "The Crowd",
+      subtitle: "A Study of the Popular Mind",
+      author: "Gustave Le Bon",
+      written: "1895",
+      year: 1895,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      /* NO `translator`: the 1896 translation names none. */
+      edition: "T. Fisher Unwin, London, 1896, in an anonymous translation of Psychologie des foules (1895)",
+      /* A LIMITED licence: public domain in the US (1896) and wherever copyright runs life + 90 or less, since
+         Le Bon died in 1931 — not where it runs a hundred years. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where the English translation was published in 1896. Gustave Le Bon " +
+        "died in 1931, so the book is also out of copyright in countries where copyright lasts for the author's " +
+        "life plus ninety years or less; the translator is anonymous. The text is Project Gutenberg's " +
+        "transcription of the 1896 translation, checked against two scans of that printing.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/445",
+      /* NO `origLang`: Project Gutenberg has the French (ebook 24007), not added. Fifteen sections — the Preface,
+         the Introduction and the thirteen chapters of three Books, whose numerals restart in each Book. */
+      chapterWord: "Section",
+      count: 15,
+      total: 15,
+      parts: [
+        { n: 1, label: "Preface and Introduction", note: "The era of crowds" },
+        { n: 2, label: "Book I: The Mind of Crowds", note: "4 chapters — mental unity, sentiments, ideas, the religious shape of convictions" },
+        { n: 3, label: "Book II: The Opinions and Beliefs of Crowds", note: "4 — race and tradition, images and words, leaders and prestige" },
+        { n: 4, label: "Book III: The Different Kinds of Crowds", note: "5 — criminal crowds, juries, electors, parliaments" },
+      ],
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 15 sections
+         (every `.ttip`, 101 keys, Dec 2026). LE BON'S RACES: his "Latin" and "Anglo-Saxon" crowds are peoples, not
+         the language or the early English kingdoms, and "the Arabian Empire" is the caliphate, not the peninsula.
+         NAMESAKES: St. Paul is the apostle, not Minnesota's capital; Maine the jurist Henry Maine; the Lower Niger
+         the river, not the country; the Council Napoleon's Council of State. ORDINARY WORDS: "a sort of
+         Providence", the "conservatism" of crowds, "Psychology of the authors of the September massacres", and the
+         Evolution in the title of Le Bon's own book on peoples. */
+      glossOff: ["Latin", "Anglo-Saxon_England", "Arabian_Peninsula", "St._Paul", "Maine", "Niger", "Council",
+        "Providence", "Conservatism", "Psychology", "Evolution"],
     },
     {
       id: "nietzsche-zarathustra",
@@ -21157,6 +21311,271 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 181,
     },
     {
+      id: "murasaki-tale-of-genji",
+      title: "The Tale of Genji",
+      subtitle: "Genji Monogatari, the first seventeen chapters",
+      author: "Murasaki Shikibu",
+      added: "2026-12-10",
+      written: "early 11th century CE",
+      // her diary shows the tale being read at court in 1008, its earliest dated notice
+      year: 1008,
+      tradition: "Japan",
+      form: "Tales and fiction",
+      translator: "Suematsu Kenchō",
+      edition: "Genji Monogatari, translated by Suyematz Kenchio (London, 1882), as reprinted in Japanese Literature, " +
+        "ed. Epiphanius Wilson, The Colonial Press, New York, revised edition, 1900",
+      glossUntil: 1882,
+      /* Suematsu d. 1920; Gutenberg 19264 transcribes the 1900 reprint. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Suematsu Kenchō's translation of the first seventeen chapters was published in London in 1882 " +
+        "and reprinted in New York in 1900; Suematsu died in 1920. The text is Project Gutenberg's proofread " +
+        "transcription of the 1900 reprint, in Epiphanius Wilson's anthology Japanese Literature.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/19264",
+      /* NO `origLang`: no Japanese text is shipped. The translator's Introduction, then his seventeen chapters; a
+         chapter's running number is one ahead of his numeral, as the Kojiki's is. */
+      chapterWord: "Chapter",
+      count: 18,
+      total: 18,
+    },
+    {
+      id: "chomei-hojoki",
+      title: "Hōjōki",
+      subtitle: "Notes from a Jō-square Hut",
+      author: "Kamo no Chōmei",
+      added: "2026-12-10",
+      written: "1212 CE",
+      year: 1212,
+      tradition: "Japan",
+      form: "Travel and memoir",
+      translator: "Minakata Kumagusu and F. Victor Dickins",
+      edition: "“A Japanese Thoreau of the Twelfth Century”, Journal of the Royal Asiatic Society of Great Britain and " +
+        "Ireland, April 1905, pp. 237–255",
+      /* Dickins d. 1915, Minakata d. 1941; read off one OCR and corrected against the page images. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Kamo no Chōmei finished the Hōjōki in 1212. This translation by Minakata Kumagusu and F. Victor " +
+        "Dickins was printed in the Journal of the Royal Asiatic Society in 1905; Dickins died in 1915 and Minakata in " +
+        "1941. No transcription exists: the text is read off an OCR of a scan of the 1905 journal on the Internet " +
+        "Archive and corrected by hand against the page images. The translators' footnotes and Minakata's notes on " +
+        "Chōmei are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/in.ernet.dli.2015.70554",
+      /* Dickins's numerals run VII, IX: the printing has no VIII, so a chapter's running number is one behind from IX on. */
+      chapterWord: "Chapter",
+      count: 16,
+      total: 16,
+    },
+    {
+      id: "kenko-tsurezuregusa",
+      title: "Tsurezuregusa",
+      subtitle: "The Miscellany of a Japanese Priest",
+      author: "Yoshida Kenkō",
+      added: "2026-12-10",
+      written: "c. 1330–1332 CE",
+      year: 1330,
+      tradition: "Japan",
+      form: "Philosophy",
+      translator: "William N. Porter",
+      edition: "The Miscellany of a Japanese Priest, being a translation of Tsure-zure Gusa, Humphrey Milford, London, 1914",
+      /* one OCR, slips corrected against the page images, not proofread line by line. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Yoshida Kenkō wrote the Tsurezuregusa in the fourteenth century. William N. Porter's " +
+        "translation was published in London in 1914. No transcription exists: the text is read off one OCR of a scan of " +
+        "the 1914 book on the Internet Archive, with the slips found corrected against the page images, but it has not " +
+        "been proofread line by line. The scan's OCR drops Porter's long vowels (Kōzei reads Kozei) and his italics. " +
+        "Porter's endnotes and the Introduction by Ichikawa Sanki are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/miscellanyofjapa00yosh",
+      /* the Preface, Kenkō's 243 sections (Porter's numbering) and the Appendix: a chapter is one ahead of its section */
+      chapterWord: "Section",
+      count: 245,
+      total: 245,
+    },
+    {
+      id: "sei-shonagon-pillow-book",
+      title: "The Pillow-Book of Sei Shōnagon",
+      author: "Sei Shōnagon",
+      translator: "Arthur Waley",
+      written: "c. 995–1002 CE",
+      year: 995,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Waley's notes, 1928
+      glossUntil: 1928,
+      edition: "The Pillow-Book of Sei Shonagon, translated by Arthur Waley, George Allen & Unwin, London, 1928",
+      /* Waley d. 1966: public domain in the US (published before 1931), in copyright to the end of 2036 under life
+         plus 70. Two scans of the one typesetting (London 1928, Boston 1929) voted word by word. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States. Sei Shōnagon wrote the Pillow-Book about the year 1000; Arthur Waley's " +
+        "translation of about a quarter of it was published in London in 1928 and in Boston in 1929, and is in the " +
+        "public domain in the United States as a work published before 1931. Waley died in 1966, so the translation " +
+        "remains in copyright until the end of 2036 in countries that protect a work for 70 years after its author's " +
+        "death. The text is read from the Internet Archive's scans of both printings. The dedication, the tables " +
+        "comparing the translation with the original and Waley's footnotes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/pillowbookofseis00seis_0",
+      /* NO `origLang`: no Japanese text is shipped. Waley's Preliminary Notes and his seven chapters, his own
+         commentary running between the extracts. */
+      chapterWord: "Part",
+      count: 8,
+      total: 8,
+    },
+    {
+      id: "okakura-book-of-tea",
+      title: "The Book of Tea",
+      author: "Okakura Kakuzō",
+      written: "1906",
+      year: 1906,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "Philosophy",
+      glossUntil: 1906,
+      /* NO `translator`: written in English. */
+      edition: "The Book of Tea, by Okakura-Kakuzo, G. P. Putnam's Sons, London and New York, 1906 (copyright 1906 by Fox, Duffield & Company)",
+      /* Okakura d. 1913; Wikisource's validated transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Okakura Kakuzō wrote The Book of Tea in English and published it in 1906; he died in 1913, so it " +
+        "is out of copyright in the United States and wherever the term is the author's life plus 70 or 80 years. The " +
+        "text is the Wikisource transcription of the 1906 printing issued by G. P. Putnam's Sons. The dedication and the " +
+        "table of contents are not reproduced.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Book_of_Tea",
+      /* NO `origLang`. The seven chapters. */
+      chapterWord: "Chapter",
+      count: 7,
+      total: 7,
+    },
+    {
+      id: "ito-commentaries-constitution",
+      title: "Commentaries on the Constitution of the Empire of Japan",
+      author: "Itō Hirobumi",
+      translator: "Itō Miyoji",
+      written: "1889",
+      year: 1889,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "Law and politics",
+      glossUntil: 1889,
+      edition: "Commentaries on the Constitution of the Empire of Japan, by Count Hirobumi Ito, translated by Miyoji Ito, Igirisu-Horitsu Gakko, Tokyo, 1889",
+      /* Itō d. 1909, Miyoji d. 1934; one witness, Nagoya University's JALII scan of the 1889 printing. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Itō Hirobumi's Commentaries were translated into English by Itō Miyoji and published in Tokyo " +
+        "in 1889. Itō Hirobumi died in 1909 and Itō Miyoji in 1934, so the book is out of copyright in the United States " +
+        "and wherever the term is the author's life plus 70 or 80 years. The text is read from the scan of the 1889 " +
+        "printing made by Nagoya University's Japanese Law Information Infrastructure. The publisher's notice, the " +
+        "footnotes and the texts of the other laws printed in the Appendix are not reproduced.",
+      sourceName: "Nagoya University (JALII)",
+      sourceUrl: "https://jalii.law.nagoya-u.ac.jp/const/",
+      /* NO `origLang`. Itō's Preface, the Preamble, the opening commentary, the seven chapters of the Constitution
+         with their 76 articles, and the Imperial Oath and Speech. */
+      chapterWord: "Chapter",
+      count: 11,
+      total: 11,
+    },
+    {
+      id: "nihongi",
+      title: "Nihongi",
+      subtitle: "Chronicles of Japan from the Earliest Times to A.D. 697",
+      author: "Prince Toneri",
+      written: "720 CE",
+      year: 720,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Aston's translation, 1896
+      glossUntil: 1896,
+      translator: "W. G. Aston",
+      edition: "Nihongi: Chronicles of Japan from the Earliest Times to A.D. 697, Transactions and Proceedings of the Japan Society, London, Supplement I, 1896 (two volumes)",
+      /* compiled under Prince Toneri and presented in 720; Aston's translation was published in 1896 and he died in
+         1911. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. The Nihongi was completed at the Japanese court in 720. W. G. Aston's translation was published " +
+        "in London in 1896, and Aston died in 1911, so it is out of copyright everywhere. The text is the validated " +
+        "Wikisource transcription of the 1896 printing. Aston's preface, introduction and index are not reproduced.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Nihongi",
+      /* NO `origLang`: no Chinese or Japanese text is shipped. The thirty Books, in the two volumes of the edition. */
+      parts: [
+        { n: 1, label: "Volume I", note: "Books I–XVI: the age of the gods, then Jimmu to Muretsu" },
+        { n: 2, label: "Volume II", note: "Books XVII–XXX: Keidai to Jitō" },
+      ],
+      chapterWord: "Book",
+      count: 30,
+      total: 30,
+    },
+    {
+      id: "nitobe-bushido",
+      title: "Bushido",
+      subtitle: "The Soul of Japan",
+      author: "Nitobe Inazō",
+      written: "1899–1905",
+      year: 1899,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "Philosophy",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the second Preface, 1905
+      glossUntil: 1905,
+      /* NO `translator`: Nitobe wrote the book in English. */
+      edition: "Bushido, the Soul of Japan, Author's Edition, Revised and Enlarged, thirteenth edition, Teibi Publishing Company, Tokyo, 1908 (the text of the tenth and revised edition of 1905)",
+      /* first published in Philadelphia in 1900; Nitobe died in 1933. Gutenberg 12096. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Nitobe Inazō wrote Bushido in English and first published it in 1900; he died in 1933, so the " +
+        "book is out of copyright in the United States and wherever the term is the author's life plus 70 or 80 years. " +
+        "The text is Project Gutenberg's proofread transcription of the Tokyo edition of 1908, which carries the " +
+        "revised text of 1905.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/12096",
+      /* The two Prefaces, then the seventeen chapters. */
+      chapterWord: "Chapter",
+      count: 19,
+      total: 19,
+    },
+    {
+      id: "heike-monogatari",
+      title: "The Heike Monogatari",
+      subtitle: "The Tale of the Heike",
+      author: "Unknown",
+      // a sort key inside the century: composed before 1219 and enlarged after it, by the view Sadler reports
+      written: "13th century",
+      year: 1220,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "Epic and poetry",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the second part, 1921
+      glossUntil: 1921,
+      translator: "A. L. Sadler",
+      edition: "Transactions of the Asiatic Society of Japan, vol. XLVI, part II (1918) and vol. XLIX, part I (1921), Tokyo",
+      /* published 1918 and 1921, Sadler d. 1970: public domain in the US only. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States: A. L. Sadler's translation was published in Tokyo in 1918 and 1921 — " +
+        "before 1931. Sadler died in 1970, so in countries where copyright lasts for the author's life plus 70 years " +
+        "it remains in copyright until the end of 2040. The text is the University of Oregon's e-text of the " +
+        "Transactions of the Asiatic Society of Japan printing. Sadler's introduction and most of his notes are not " +
+        "reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/TheHeikeMonogatari",
+      /* NO `origLang`: no Japanese text is shipped. The twelve Volumes, a chapter to a tab; the Book of Swords
+         closes Volume XII. */
+      parts: [
+        { n: 1, label: "Volume I", note: "Kiyomori's rise; the plot of Shishi-no-tani" },
+        { n: 2, label: "Volume II", note: "The exiles; the Admonition of Shigemori" },
+        { n: 3, label: "Volume III", note: "Shunkwan on Kikaigashima; Shigemori's death" },
+        { n: 4, label: "Volume IV", note: "Prince Takakura's rising; the fight at the bridge of Uji" },
+        { n: 5, label: "Volume V", note: "The change of capital; Mongaku; Fujikawa; the burning of Nara" },
+        { n: 6, label: "Volume VI", note: "Kiyomori's death; Kiso Yoshinaka rises" },
+        { n: 7, label: "Volume VII", note: "Kurikara and Shinohara; the Heike leave the capital" },
+        { n: 8, label: "Volume VIII", note: "The Heike in the west; Kiso Yoshinaka in the capital" },
+        { n: 9, label: "Volume IX", note: "The death of Kiso; Ichi-no-tani and the death of Atsumori" },
+        { n: 10, label: "Volume X", note: "Shigehira a captive; Koremori drowns himself" },
+        { n: 11, label: "Volume XI", note: "Yashima and Dan-no-ura" },
+        { n: 12, label: "Volume XII", note: "The last of the Heike; the former Empress at Ohara; the Book of Swords" },
+      ],
+      chapterWord: "Chapter",
+      count: 190,
+      total: 190,
+    },
+    {
       id: "gibbon-decline-and-fall",
       title: "The History of the Decline and Fall of the Roman Empire",
       author: "Edward Gibbon",
@@ -21470,6 +21889,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       sourceUrl: "https://www.gutenberg.org/ebooks/45502",
       /* NO `origLang`: the book is English. Twenty-eight sections — the Preface, the Introduction, the twenty-five
          chapters and the Appendix — so a tab's number runs two ahead of the chapter's, whose numeral opens each title. */
+      /* 45 of the edition's photographs, drawings and plans, each after the paragraph nearest its page (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       chapterWord: "Section",
       count: 28,
       total: 28,
@@ -21691,6 +22113,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       sourceUrl: "https://www.gutenberg.org/ebooks/3076",
       /* NO `origLang`. The Preface, the Notes and Explanations and the twelve chapters, then Reed's Appendix as
          twelve sections, one per chapter. */
+      /* 11 of the 1919 printing's pictures — passes, documents, photographs, a cartoon (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       chapterWord: "Section",
       count: 26,
       total: 26,
@@ -28966,6 +29391,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        its physical geography turns on. `lotus` is the India HISTORY collection's and is deliberately not reused (the
        two Chinas' rule). Not drawn new, so not looked at small beyond what every other `drop` row already shows. */
     "geo-india": "drop",
+    /* Japan in the Geography section (2026-12-10) takes the EXISTING `sun`, which no collection wore. `torii` is the Japan HISTORY collection's and is
+       deliberately not reused (the two Chinas' rule). Not drawn new, so not looked at small beyond the symbol picker's own rows. */
+    "geo-japan": "sun",
     /* Historical States (2026-11-19) takes the EXISTING `crown`, which no collection wore: kingdoms and empires are what the
        collection is, and the mark is already drawn and already in the symbol picker. Not drawn new, so not looked at small
        beyond the picker's own rows. */
@@ -35450,7 +35878,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        course would be filed "Special" in COLLECTION_SECTION below, which is what keeps them out of History and gives the daily-study list its mark for them, and
        the Collections page draws them at the head of the Shared decks section (`specialCollections`). */
   ];
-  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts" };
+  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-japan": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts" };
   const sectionOf = (id) => COLLECTION_SECTION[id] || COLLECTION_SECTIONS[0].label;
   /* WHAT KIND OF CARDS ARE IN HERE — one mark per SECTION, for the daily-study list (Sep 2026, on
      request: "in the active decks section, instead of their golden collection icons on the left, they
@@ -35541,6 +35969,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "geo-us": 100, "geo-china": 58, "geo-world": 471, flags: 466, "geo-russia": 163,
     /* India's 190 planned (docs/india-geography-card-plan.md): 36 states and union territories, 34 capitals, 40 cities, 40 + 40 physical. */
     "geo-india": 190,
+    /* Japan's 274 planned (docs/japan-geography-card-plan.md): 47 prefectures, 47 capitals, 100 cities, 40 + 40 physical. */
+    "geo-japan": 274,
     /* Historical States' 137 (docs/historical-states-card-plan.md): the polities of the Atlas's history that are states, in seven period decks. */
     "geo-states": 137,
   };
@@ -36549,6 +36979,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        never read as one row), 29 from Russia's amber; 6.2:1 against white. Laterite is the subject's own argument: the word was coined
        for the red building earth of Malabar (Buchanan, 1807), and it takes none of the flag's colours. */
     "geo-india": { bg: "#934E3F" },
+    /* olive (Japan, in the Geography section, 2026-12-10) — MEASURED like the rest: swept in CIELAB inside the shelf's band (L 28-55, chroma 25-62,
+       4.5:1 against white), every red hue left out (the flag's colour, which on this shelf would be a claim) and the greens too (the section has two).
+       The sweep's best free colour: L 35, chroma 42, hue 99, ΔE 15.6 from its nearest neighbour across every shelf; 7.8:1 against white. */
+    "geo-japan": { bg: "#5A5404" },
     /* slate ink (Historical States, in the Geography section, 2026-11-19) — MEASURED like the rest: swept in CIELAB inside the shelf's band
        (L 28-55, chroma 25-62, 4.5:1 against white), the magenta band's standing rejection kept and the greens left out (the section has two).
        The shelf holds 85 hues now and the free peak was a burnt orange (ΔE 13.5), which on THIS section's shelf sits beside India's laterite
@@ -36917,7 +37351,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "geo-us": "2026-08-15", "geo-world": "2026-08-28", psych: "2026-08-28", "geo-china": "2026-08-29",
     ww2: "2026-09-05", bio: "2026-09-05", "col-42": "2026-09-05", korea: "2026-09-06", "col-41": "2026-09-06",
     japan: "2026-09-06", art: "2026-09-06", "geo-russia": "2026-09-14", egypt: "2026-09-18",
-    flags: "2026-09-18", "geo-india": "2026-10-30", "geo-states": "2026-11-19",
+    flags: "2026-09-18", "geo-india": "2026-10-30", "geo-japan": "2026-12-10", "geo-states": "2026-11-19",
   };
   function fmtYmd(s) {
     const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || ""));
@@ -45267,6 +45701,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* "india-states" (2026-11-14): India's 28 states and 8 union territories, which the core does not carry — their faces are the lazy atlas/data/admin1.bin (docs/atlas-v2-admin1-layer.md),
        loaded by the hub the first time a window names one; `what` is the deck's whole question shape ("the state or union territory shaded on the map", docs/india-geography-card-plan.md). */
     "india-states": { what: "state or union territory", plural: "states and union territories", points: "INDIA_CAPITALS", dotWhat: "city" },
+    /* "japan-prefectures" (2026-12-10): Japan's 47 prefectures, the second country of the lazy admin-1 file, read exactly as India's (docs/japan-geography-card-plan.md). */
+    "japan-prefectures": { what: "prefecture", plural: "prefectures", points: "JAPAN_CAPITALS", dotWhat: "city" },
     /* "past-states" (2026-11-19, the Historical States collection; docs/historical-states-card-plan.md): a state of the PAST as the question. Its shapes are the polities of the Atlas's
        history (atlas/data/history.bin), each drawn in the year of its greatest extent — the year, the view and the zoom are the layer's own row in card-faces.js (build-card-faces.js), and the
        card's question names that year. `past` is what the window reads (atlas-windows.js `pastLayer`): the whole history at that year, the state in gold, every other state plain, nothing named

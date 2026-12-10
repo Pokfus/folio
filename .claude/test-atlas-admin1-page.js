@@ -123,7 +123,7 @@ const groundAt = (page, pts) => A(page, (c, pts) => {
     console.log("\n\x1b[1m2) Map over India at 2 km/px: the file's inner lines and names\x1b[0m\n");
     await go(page, 2026, INDIA[0], INDIA[1], INDIA[2]); await waitAdmin1(page); await settle(page);
     const info = await A(page, (c) => c.admin1Info());
-    check("the file is fetched once and read (36 faces)", fetched.length === 1 && info.ready && !info.failed && info.faces === 36, JSON.stringify(info) + " " + fetched.length);
+    check("the file is fetched once and read (83 faces: India's 36 and Japan's 47, 2026-12-10)", fetched.length === 1 && info.ready && !info.failed && info.faces === 83, JSON.stringify(info) + " " + fetched.length);
     const m = await frame(page);
     check(`the renderer draws the file's inner lines and no fill pass (${m.segs} segments, ${m.faces} faces filled)`, m.segs > 50 && m.faces === 0);
     check(`the admin-1 line shows on the canvas (${m.green} green pixels, sampled 1 in 4)`, m.green > 40);

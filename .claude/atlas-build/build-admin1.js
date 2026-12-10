@@ -167,6 +167,17 @@ function build() {
       return { i, u, rings: kept };
     });
     rep.droppedRings = (country.dropRings || []).length;
+    // a recorded correction (the spec's moveRings, 2026-12-10, Japan's Amami Islands): the Natural Earth rings of unit `from` that lie wholly inside
+    // the box belong to unit `to`; exactly `rings` of them must match, or the correction is stale and the build stops
+    rep.movedRings = 0;
+    for (const mv of country.moveRings || []) {
+      const A = units.find((U) => U.u.iso === mv.from), Bu = units.find((U) => U.u.iso === mv.to);
+      if (!A || !Bu) throw new Error("moveRings names a unit the spec does not have: " + mv.from + " → " + mv.to);
+      const inBox = (r) => r.every((p) => p[0] * Q >= mv.within[0] && p[0] * Q <= mv.within[2] && p[1] * Q >= mv.within[1] && p[1] * Q <= mv.within[3]);
+      const moved = A.rings.filter(inBox);
+      if (moved.length !== mv.rings) throw new Error("moveRings " + mv.from + " → " + mv.to + " matches " + moved.length + " rings, not " + mv.rings + ": a stale correction");
+      A.rings = A.rings.filter((r) => !inBox(r)); Bu.rings = Bu.rings.concat(moved); rep.movedRings += moved.length;
+    }
     for (const U of units) { let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity; for (const r of U.rings) for (const p of r) { if (p[0] < x0) x0 = p[0]; if (p[0] > x1) x1 = p[0]; if (p[1] < y0) y0 = p[1]; if (p[1] > y1) y1 = p[1]; } U.box = [x0, y0, x1, y1]; }
     const unitHas = (U, x, y) => { if (x < U.box[0] || x > U.box[2] || y < U.box[1] || y > U.box[3]) return false; let inside = false; for (const r of U.rings) for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const a = r[j], b = r[i]; if ((a[1] > y) !== (b[1] > y) && x < a[0] + (y - a[1]) * (b[0] - a[0]) / (b[1] - a[1])) inside = !inside; } return inside; };
     const edges = new Map();   // undirected edge "ka,kb" (ka<kb) → Set of units
@@ -369,6 +380,9 @@ function build() {
       const nearestUnit = (x, y) => { let best = null; for (let rad = 4 * CELL_U; rad <= 400 * CELL_U && !best; rad *= 2) { const c0x = Math.floor((x - rad) / CELL_U), c1x = Math.floor((x + rad) / CELL_U), c0y = Math.floor((y - rad) / CELL_U), c1y = Math.floor((y + rad) / CELL_U); for (let cx = c0x; cx <= c1x; cx++) for (let cy = c0y; cy <= c1y; cy++) unitEdgeIdx.idx.cell(cx, cy, (i) => { const [ui, a, b] = unitEdgeIdx.segs[i]; const c = Math.cos(y * Q * Math.PI / 180), vx = (b[0] - a[0]) * c, vy = b[1] - a[1], L2 = vx * vx + vy * vy; let u = L2 ? ((x - a[0]) * c * vx + (y - a[1]) * vy) / L2 : 0; u = Math.max(0, Math.min(1, u)); const d = metres(x, y, a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u); if (!best || d < best.d || (d === best.d && ui < best.ui)) best = { d, ui }; }); } return best; };
       const holesOf = new Map(); for (const [h, o] of holeOf) { let l = holesOf.get(o); if (!l) holesOf.set(o, l = []); l.push(h); }
       const labelInfo = [];
+      // the spec's assignIslands (2026-12-10, Japan's Okinoshima): a face no Natural Earth ring reaches whose first point lies in the box goes to the unit named, not the nearest
+      const isleRules = (country.assignIslands || []).map((r) => ({ r, ui: units.findIndex((U) => U.u.iso === r.to), hits: 0 }));
+      for (const R of isleRules) if (R.ui < 0) throw new Error("assignIslands names a unit the spec does not have: " + R.r.to);
       polys.forEach((P, ci) => {
         if (P.area < 0) return;
         if (P.area === 0) {   // a zero-width ring of the core's (a coast segment walked out and back, kept as the core keeps it): the unit it lies in, else the nearest
@@ -385,7 +399,7 @@ function build() {
         if (!samples) { const g = Lbl.labelGeometry([P.pts.map((p) => [p[0] * Q, p[1] * Q])].concat(holes.map((h) => h.map((p) => [p[0] * Q, p[1] * Q])))); if (g) vote(g.at[0] / Q, g.at[1] / Q); }
         let best = -1, bv = 0; for (const [ui, v] of [...votes].sort((a, b) => a[0] - b[0])) if (v > bv) { bv = v; best = ui; }
         let how = "vote";
-        if (best < 0) { const p = P.pts[0]; const nu = nearestUnit(p[0], p[1]); if (!nu) throw new Error("a face no unit is near, at " + deg5(...p).join(",")); best = nu.ui; how = "nearest"; labelInfo.push({ ci, how, d: Math.round(nu.d), at: deg5(...p), unit: units[nu.ui].u.iso, km2: +(Math.abs(P.area) * Q * Q * 12364 * Math.cos(p[1] * Q * Math.PI / 180)).toFixed(3) }); }
+        if (best < 0) { const p = P.pts[0]; const nu = nearestUnit(p[0], p[1]); if (!nu) throw new Error("a face no unit is near, at " + deg5(...p).join(",")); best = nu.ui; how = "nearest"; for (const R of isleRules) { const w = R.r.within; if (p[0] * Q >= w[0] && p[0] * Q <= w[2] && p[1] * Q >= w[1] && p[1] * Q <= w[3]) { best = units[R.ui].i; how = "assigned"; R.hits++; } } labelInfo.push({ ci, how, d: Math.round(nu.d), at: deg5(...p), unit: units[best].u.iso, km2: +(Math.abs(P.area) * Q * Q * 12364 * Math.cos(p[1] * Q * Math.PI / 180)).toFixed(3) }); }
         cycLabel[ci] = best;
         void how;
       });
@@ -399,7 +413,7 @@ function build() {
         if (c1 === c2 || cycLabel[c1] === cycLabel[c2]) { drops++; if (process.env.DEBUG_A1) console.log("drop round", round, c1 === c2 ? "dead end" : "same unit " + units[cycLabel[c1]].u.iso, "from", deg5(...pc.pts[0]).join(","), "to", deg5(...pc.pts[pc.pts.length - 1]).join(","), pc.pts.length, "pts"); return; }
         keep.push(pc);
       });
-      if (!drops) { faces = { H, cyc, polys, holeOf, labelInfo }; break; }
+      if (!drops) { for (const R of isleRules) if (!R.hits) throw new Error("assignIslands " + JSON.stringify(R.r.within) + " → " + R.r.to + " matches no face: a stale correction"); faces = { H, cyc, polys, holeOf, labelInfo }; break; }
       active = keep;
       if (round > 50) throw new Error("the label/drop loop did not settle");
     }
@@ -556,7 +570,7 @@ const sha = crypto.createHash("sha256").update(bytes).digest("hex");
 for (const [a3, r] of Object.entries(report.countries)) {
   say(`${a3}: boundary ${r.boundary.rings} rings / ${r.boundary.points} points; Natural Earth ${r.innerEdges} inner edges in ${r.chains} lines (${r.outerEdges} outer edges left to the core)`);
   say(`${a3}: clip — ${r.clip.piecesKept} pieces on the land, ${r.clip.piecesOutside} off it; ${r.clip.carried} loose ends carried to the core's boundary (largest ${r.clip.carryMaxM} m, median ${r.clip.carryP50M} m), ${r.clip.danglingLeft} left loose`);
-  say(`${a3}: ${r.rounds} walk rounds; ${r.ownPieces} inner lines kept, ${r.merged} merges, ${r.untwisted} self-crossing(s) untwisted; ${r.nearestLabels} faces labelled by the nearest unit (farthest ${r.nearestMaxM} m); ${r.zeroWidthRings} zero-width core ring(s) kept with their unit; ${r.droppedRings} Natural Earth ring(s) dropped by the spec`);
+  say(`${a3}: ${r.rounds} walk rounds; ${r.ownPieces} inner lines kept, ${r.merged} merges, ${r.untwisted} self-crossing(s) untwisted; ${r.nearestLabels} faces labelled by the nearest unit (farthest ${r.nearestMaxM} m); ${r.zeroWidthRings} zero-width core ring(s) kept with their unit; ${r.droppedRings} Natural Earth ring(s) dropped by the spec; ${r.movedRings} moved to another unit by the spec`);
   for (const u of r.units) say(`   ${u.iso.padEnd(6)} ${u.name.padEnd(42)} ${String(u.rings).padStart(4)} rings  ${String(u.km2).padStart(8)} km²`);
 }
 say(`admin1.bin: ${bytes.length} bytes (${(bytes.length / 1024).toFixed(1)} KB; budget ${BUDGET_BYTES / 1024} KB), sha256 ${sha.slice(0, 16)}`);
