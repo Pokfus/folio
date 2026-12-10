@@ -15131,7 +15131,20 @@ window.GLOSSARY = {
 "Reich_Ministry_of_Public_Enlightenment_and_Propaganda": "",
 "Rhenish_Massif": "",
 "Semois": "",
-"Strait_of_Messina": ""
+"Strait_of_Messina": "",
+"Dongji_(book)": "",
+"Guanyin": "",
+"Huntian": "",
+"Jōdo-ji_(Kyoto)": "",
+"Lingnan": "",
+"Ren_Fang": "",
+"Sanwu_liji": "",
+"Shuyi_ji": "",
+"Tōgudō": "",
+"Wei_Zhao_(Eastern_Wu)": "",
+"Yamashiro_Province": "",
+"Yuanshi_Tianzun": "",
+"Zhàng": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22341,7 +22354,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yuelu_Academy_Qin_slips": "3rd century BCE",
 "Lex_Roscia": "49 BCE",
 "Magda_Goebbels": "1901–1945",
-"Reich_Ministry_of_Public_Enlightenment_and_Propaganda": "1933–1945"
+"Reich_Ministry_of_Public_Enlightenment_and_Propaganda": "1933–1945",
+"Ren_Fang": "460–508",
+"Tōgudō": "1486",
+"Wei_Zhao_(Eastern_Wu)": "c. 204–273"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32562,7 +32578,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Magda_Goebbels": ["Magda"],
 "Meuse": ["river Meuse"],
 "Reich_Ministry_of_Public_Enlightenment_and_Propaganda": ["Propaganda Ministry","minister for propaganda"],
-"Rhenish_Massif": ["Rhenish massif"]
+"Rhenish_Massif": ["Rhenish massif"],
+"Guanyin": ["Kannon"],
+"Tōgudō": ["Dōjinsai"],
+"Yuanshi_Tianzun": ["Yuanshi tianzun"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -48034,7 +48053,20 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Reich_Ministry_of_Public_Enlightenment_and_Propaganda": ["institution","propaganda","politics","history","germany","nazi germany"],
 "Rhenish_Massif": ["mountain range","geography","geology","germany","ardennes"],
 "Semois": ["river","geography","belgium","france","ardennes"],
-"Strait_of_Messina": ["strait","geography","italy","sicily","mediterranean"]
+"Strait_of_Messina": ["strait","geography","italy","sicily","mediterranean"],
+"Dongji_(book)": ["book","history","three kingdoms","china","mythology"],
+"Guanyin": ["deity","buddhism","religion","china","japan"],
+"Huntian": ["concept","astronomy","cosmology","china","science"],
+"Jōdo-ji_(Kyoto)": ["temple","buddhism","kyoto","japan","muromachi period"],
+"Lingnan": ["region","geography","china","tang dynasty","guangdong"],
+"Ren_Fang": ["person","writer","liang dynasty","china","literature"],
+"Sanwu_liji": ["book","mythology","three kingdoms","china","cosmology"],
+"Shuyi_ji": ["book","mythology","liang dynasty","china","literature"],
+"Tōgudō": ["building","architecture","buddhism","japan","kyoto"],
+"Wei_Zhao_(Eastern_Wu)": ["person","historian","three kingdoms","china","wu"],
+"Yamashiro_Province": ["province","geography","japan","kyoto","history"],
+"Yuanshi_Tianzun": ["deity","daoism","religion","china","mythology"],
+"Zhàng": ["unit","measurement","china","science","han dynasty"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
