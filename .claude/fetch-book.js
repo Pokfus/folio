@@ -32759,6 +32759,236 @@ const BOOKS = {
       ],
     },
   },
+  "nihongi": {
+    title: "Nihongi",
+    subtitle: "Chronicles of Japan from the Earliest Times to A.D. 697",
+    /* compiled at court under the direction of Prince Toneri, a son of the Emperor Temmu, and presented in 720 */
+    author: "Prince Toneri",
+    translator: "W. G. Aston",
+    edition: "Nihongi: Chronicles of Japan from the Earliest Times to A.D. 697, translated from the original Chinese and Japanese by W. G. Aston, Transactions and Proceedings of the Japan Society, London, Supplement I, Kegan Paul, Trench, Trübner & Co., London, 1896 (two volumes)",
+    written: "720 CE",
+    year: 720,
+    /* ---------- THE LICENCE ----------
+       The Nihon shoki was presented to the Empress Genshō in 720. Aston's translation was published in London in 1896
+       and Aston died in 1911: public domain everywhere. Wikisource tags it PD-old / PD-US. The transcription is of the
+       scans `Nihongi by Aston.djvu` and `Nihongi by Aston volume 2.djvu`, both Indexes VALIDATED (Progress=V) and
+       transcluded, one wiki page per Book.
+
+       ---------- WHAT IS TAKEN ----------
+       The thirty Books, in the two volumes of the edition. Not taken: Aston's Preface, his Introduction, the list of
+       abbreviations, the Errata et Addenda and the Index. His notes — about 2,900, citing the Japanese commentators,
+       the Kojiki (as "Ch. K.", Chamberlain's translation) and the Chinese histories — go to the notes fold. The
+       passages he set in Latin are his translation and stay; the Chinese characters he quotes stay. See
+       `nihongiPrep` for the margin, the glosses, the pictures and the tables. */
+    rights:
+      "Public domain. The Nihongi was completed at the Japanese court in 720. W. G. Aston's translation was published " +
+      "in London in 1896, and Aston died in 1911, so it is out of copyright everywhere. The text is the validated " +
+      "Wikisource transcription of the 1896 printing. Aston's preface, introduction and index are not reproduced.",
+    sourceName: "Wikisource",
+    sourceUrl: "https://en.wikisource.org/wiki/Nihongi",
+    prep: "nihongi",
+    glossUntil: 1896,
+    about: [
+      "The <b>Nihongi</b>, or <i>Nihon shoki</i>, the <i>Chronicles of Japan</i>, is the first of the official " +
+        "histories of the Japanese court and, after the <i>Kojiki</i>, the second-oldest Japanese book. It was " +
+        "finished in 720 by a commission headed by Prince Toneri, a son of the Emperor Temmu, and presented to " +
+        "the Empress Genshō. Unlike the <i>Kojiki</i> it is written in classical Chinese, in the manner of the " +
+        "Chinese dynastic histories, and it carries the story from the creation of heaven and earth to the " +
+        "abdication of the Empress Jitō in 697.",
+      "Its first two Books are the age of the gods: Izanagi and Izanami, the Sun-Goddess and her brother " +
+        "Sosa no wo, the descent of her grandson from heaven. They set beside the main story the versions of " +
+        "other records, each opening \"In one writing it is said\", so that a myth is often told five or six " +
+        "ways. From the third Book the chronicle runs reign by reign, from Jimmu, whose accession it dates to " +
+        "the year that Aston gives as 660 BC, down through the emperors and empresses, year by year and later " +
+        "day by day. It quotes the records of the Korean kingdom of Pèkché and the Chinese histories, tells of " +
+        "the coming of Buddhism from Pèkché under the Emperor Kimmei, of the reforms of the Emperor Kōtoku's " +
+        "reign, and gives two whole Books to Temmu, the first of them to the war of 672 that won him the " +
+        "throne. Songs are set into the prose, as in the <i>Kojiki</i>.",
+      "The translator, William George Aston (1841–1911), was born in Ireland and went to Japan in 1864 as a " +
+        "student interpreter at the British legation; he later served in Korea, and with Ernest Satow and " +
+        "Basil Hall Chamberlain was one of the first Western scholars of the Japanese language. His " +
+        "translation, the first complete one into English, was published in London in 1896 in two volumes " +
+        "as a supplement to the <i>Transactions and Proceedings of the Japan Society</i>. It gives the names " +
+        "of the gods and emperors in Japanese, in the spelling of his day (<i>Kahachi</i>, <i>Ohotomo</i>), " +
+        "and a few passages in Latin rather than English; they are printed here as he printed them. His " +
+        "notes, which lean on the Japanese commentators and compare the <i>Kojiki</i> (\"Ch. K.\", " +
+        "Chamberlain's translation), are kept in the notes.",
+      "The text here is the thirty Books, under the reigns Aston's contents give them. The years he set in " +
+        "the margin, by the Christian era, stand as head lines above the passage they date; his references " +
+        "in the margin to the volume and page of the Japanese edition he translated are left out, as are the " +
+        "24 small pictures set into the text and notes. Not included: Aston's Preface, his " +
+        "Introduction, the list of abbreviations, the errata and the index.",
+    ],
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 16 },
+      { n: 2, label: "Volume II", from: 17, to: 30 },
+    ],
+    chapterWord: "Book",
+    chapters: Array.from({ length: 30 }, (_, i) => i + 1),
+    page: (n) => "Nihongi/Book " + toRoman(n),
+    /* Aston's contents, a Book to a line; where a Book holds several reigns the contents lists each, and the tab
+       names them (Book IV holds eight: the first and the last) */
+    titleOf: (n) => NIHONGI_BOOKS[n - 1],
+    reFixes: [
+      /* the printer's imprint under the last page of Volume I, and "THE END." under the last of Volume II */
+      [/\n<blockquote>\n<p>LONDON:<br>\nPRINTED BY GILBERT AND RIVINGTON, LD\.,<br>\nST\. JOHN'S HOUSE, CLERKENWELL, E\.C\.<\/p>\n<\/blockquote>/g, "",
+       "Book XVI: the printer's imprint"],
+      [/\n<blockquote>\n<p>THE END\.<\/p>\n<\/blockquote>/g, "", "Book XXX: the closing \"THE END.\""],
+      /* the wiki's `{{default layout|Layout 2}}` arrives as the words "Layout 2" after every Book */
+      [/\n?<p>Layout 2<\/p>\s*$/g, "", "the wiki's layout switch, which is no part of the book"],
+    ],
+    minChars: 1000,
+  },
+  "nitobe-bushido": {
+    title: "Bushido",
+    subtitle: "The Soul of Japan",
+    author: "Nitobe Inazō",
+    /* NO `translator`: Nitobe wrote the book in English. */
+    edition: "Bushido, the Soul of Japan, Author's Edition, Revised and Enlarged, thirteenth edition, Teibi Publishing Company, Tokyo, 1908 (the text of the tenth and revised edition of 1905)",
+    /* The first Preface is dated Malvern, Pennsylvania, "Twelfth Month, 1899", and the book was first published in
+       Philadelphia in 1900; Nitobe revised and enlarged it for the tenth edition, whose Preface is dated Kyoto, 22 May
+       1905. `year` is the earliest year `written` states. */
+    written: "1899–1905",
+    year: 1899,
+    /* ---------- THE LICENCE ----------
+       Nitobe died in 1933, and every edition is older than 1931: public domain in the United States and wherever the
+       term is the author's life plus seventy or eighty years. THE SOURCE IS PROJECT GUTENBERG EBOOK 12096 (2004),
+       Distributed Proofreaders' transcription of a copy scanned by the Million Book Project; its title page reads
+       "Author's Edition, Revised and Enlarged / 13th EDITION / 1908", and its Japanese colophon names the thirteenth
+       printing of 25 March 1908 (Meiji 41) by the Teibi Publishing Company (丁未出版社), Tokyo. That edition carries the
+       text of the revision of 1905 and both Prefaces. Wikisource has no transcription of the book (searched, Dec 2026). */
+    rights:
+      "Public domain. Nitobe Inazō wrote Bushido in English and first published it in 1900; he died in 1933, so the " +
+      "book is out of copyright in the United States and wherever the term is the author's life plus 70 or 80 years. " +
+      "The text is Project Gutenberg's proofread transcription of the Tokyo edition of 1908, which carries the " +
+      "revised text of 1905.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/12096",
+    urls: ["https://www.gutenberg.org/cache/epub/12096/pg12096-images.html"],
+    layout: "pgchapters",
+    /* the file's heads, rules, notes and verse are reshaped into James's form first — see `bushidoPrep` */
+    prep: "bushido",
+    chapterHead: /<h5 id="BUSH_([IVXL]+)">/,
+    front: [
+      { n: 1, vol: 1, anchor: 'id="BUSH_PREFACE1"' },
+      { n: 2, vol: 1, anchor: 'id="BUSH_PREFACE2"' },
+    ],
+    glossUntil: 1905,
+    about: [
+      "<b>Bushido</b> is a short book about the moral code of the samurai, written in English by a Japanese author " +
+        "for Western readers. Nitobe tells in his Preface how it began: the Belgian jurist Émile de Laveleye asked " +
+        "him how moral education was given in Japan's schools without religion, and he could give no ready answer, " +
+        "until he found that it was Bushido, the way of the warrior, that had <i>breathed them into my nostrils</i>. " +
+        "His wife's questions about Japanese customs did the rest. He wrote the book in 1899 at Malvern, in " +
+        "Pennsylvania, while recovering from a long illness, and it was first published in Philadelphia in 1900.",
+      "After two chapters on Bushido as an ethical system and its sources — Buddhism, Shinto and the teaching of " +
+        "Confucius and Mencius — the book takes the virtues in turn: rectitude, courage, benevolence, politeness, " +
+        "veracity, honour, loyalty and self-control. Then come the education of a samurai, the institutions of " +
+        "suicide and redress (<i>seppuku</i> and the vendetta), the sword as the soul of the samurai, and the training " +
+        "and position of women; the last three chapters ask how Bushido spread to the people, whether it was still " +
+        "alive in the Japan of Meiji, and what its future would be. Throughout, Nitobe sets Japanese examples beside " +
+        "parallels from European history and literature, from the Bible to Shakespeare, Carlyle and Burke.",
+      "Nitobe Inazō (1862–1933) was born in Morioka, the son of a samurai family, studied at the Sapporo " +
+        "Agricultural College, where he became a Christian, and then in the United States and Germany; he joined the " +
+        "Society of Friends in America and married an American Quaker, Mary Elkinton. He later taught in Tokyo and " +
+        "Kyoto and served as an under-secretary-general of the League of Nations. The book was translated into many " +
+        "languages within a few years, as his second Preface records, and it was widely read in the West.",
+      "The text here is the revised and enlarged edition, as printed in Tokyo in 1908, which carries the revision " +
+        "Nitobe made in 1905 for the tenth edition and both his Prefaces, of 1899 and 1905. His footnotes are in the " +
+        "notes, and the American spelling of the edition (<i>honor</i>, <i>favor</i>) is kept. Not included: the " +
+        "frontispiece, the dedication to his uncle Ōta Tokitoshi, the epigraphs and the contents.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 19 }, (_, i) => i + 1),
+    titleOf: (n) => ["Preface", "Preface to the Tenth and Revised Edition", "Bushido as an Ethical System",
+      "Sources of Bushido", "Rectitude or Justice", "Courage, the Spirit of Daring and Bearing",
+      "Benevolence, the Feeling of Distress", "Politeness", "Veracity or Truthfulness", "Honor", "The Duty of Loyalty",
+      "Education and Training of a Samurai", "Self-Control", "The Institutions of Suicide and Redress",
+      "The Sword, the Soul of the Samurai", "The Training and Position of Woman", "The Influence of Bushido",
+      "Is Bushido Still Alive?", "The Future of Bushido"][n - 1],
+    minChars: 1000,
+  },
+  "heike-monogatari": {
+    title: "The Heike Monogatari",
+    subtitle: "The Tale of the Heike",
+    /* anonymous; the story was told by blind reciters to the biwa and grew in the telling (Sadler's Introduction) */
+    author: "Unknown",
+    translator: "A. L. Sadler",
+    edition: "The Heike Monogatari, translated by A. L. Sadler, Transactions of the Asiatic Society of Japan, vol. XLVI, part II (1918) and vol. XLIX, part I (1921), Tokyo",
+    /* A sort key inside the century: the Introduction reports the view that the work was composed before the
+       Shōkyū era (1219) and enlarged in the time of the Fujiwara shoguns (1219–52). */
+    written: "13th century",
+    year: 1220,
+    /* ---------- THE LICENCE ----------
+       Sadler's translation was published in Tokyo in two parts, in 1918 and 1921 — before 1931, so it is in the
+       public domain in the United States. Arthur Lindsay Sadler died in 1970, so in countries whose term is the
+       author's life plus 70 years it stays in copyright until the end of 2040. Said outright in `rights`, as the
+       Loeb Seneca's is. The Internet Archive item `TheHeikeMonogatari` (the University of Oregon's e-text, a PDF
+       made in Word in 2009) is marked CC0 for the typing.
+
+       ---------- WHAT IS TAKEN ----------
+       See `extractHeike`: the twelve Volumes and the Book of Swords, 190 chapters; not the Introduction, the
+       Preface to the second part, the corrigenda or the appendix; Sadler's NOTES lists of Volumes I–VI are not
+       carried (their numbering no longer meets the markers), the asterisk notes of the later Volumes are. */
+    rights:
+      "Public domain in the United States: A. L. Sadler's translation was published in Tokyo in 1918 and 1921 — " +
+      "before 1931. Sadler died in 1970, so in countries where copyright lasts for the author's life plus 70 years " +
+      "it remains in copyright until the end of 2040. The text is the University of Oregon's e-text of the " +
+      "Transactions of the Asiatic Society of Japan printing. Sadler's introduction and most of his notes are not " +
+      "reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/TheHeikeMonogatari",
+    url: "https://archive.org/download/TheHeikeMonogatari/HeikeMonogatari.pdf",
+    layout: "heike",
+    glossUntil: 1921,
+    about: [
+      "The <b>Heike Monogatari</b>, the <i>Tale of the Heike</i>, is the great war story of medieval Japan. It " +
+        "tells of the rise of the Taira family, called the Heike, under Taira no Kiyomori, who made himself master " +
+        "of the court at Kyoto and grandfather of an emperor, and of their destruction by their rivals the Minamoto, " +
+        "or Genji, in the war of 1180–85. Its opening words, on the bell of the Gion monastery that echoes the " +
+        "impermanence of all things, set its theme: the proud do not endure, and the mighty fall at last, \"but as " +
+        "the dust before the wind\".",
+      "The first Volumes follow Kiyomori's pride and his son Shigemori's restraint, the plot of Shishi-no-tani and " +
+        "the exiles it brought, and the rising of the old warrior Yorimasa, who fights his last fight at the bridge " +
+        "of Uji. After Kiyomori's death the Heike are driven from the capital by Kiso Yoshinaka, and then broken by " +
+        "Minamoto no Yoshitsune at Ichi-no-tani and Yashima, where Nasu no Yoichi shoots down the fan set up on a " +
+        "boat, and finally in the sea battle of Dan-no-ura, where the child Emperor Antoku is drowned. The last " +
+        "Volume ends with the Emperor's mother, the former Empress Kenrei-mon-in, living as a nun at Ohara, and " +
+        "her death. Episodes of love and parting, of retreat from the world and of Buddhist piety are set among the " +
+        "battles, and short poems, in Japanese and in English, among the prose.",
+      "No author is known. As Sadler's Introduction explains, the story was recited by blind priests to the " +
+        "lute called the biwa and grew as it was told; the writer Yoshida Kenkō, in the fourteenth century, names a " +
+        "courtier, Yukinaga, as its author and a blind man, Jobutsu, as the first to recite it. The translator, " +
+        "Arthur Lindsay Sadler (1882–1970), was born in London, studied at Oxford and went to Japan in 1909 as a " +
+        "teacher; he made this translation at Okayama, and from 1922 to 1948 was Professor of Oriental Studies at " +
+        "the University of Sydney. It was printed in two parts in the <i>Transactions of the Asiatic Society of " +
+        "Japan</i>, in 1918 and 1921.",
+      "The text here is the twelve Volumes, chapter by chapter under Sadler's titles, and the Book of Swords, an " +
+        "appendix on the famous swords of the Genji that he printed after the last Volume. It comes from the " +
+        "University of Oregon's typed e-text, which keeps the spelling of the printing (<i>Kwammu</i>, " +
+        "<i>Hōgwan</i>), and its typing slips; the paragraphs, which the typing does not mark, are restored from " +
+        "the length of its lines, so a few may run together. Not included: Sadler's Introduction, his preface to " +
+        "the second part, the corrigenda and appendix, and the notes to the first six Volumes, whose numbering in " +
+        "the e-text no longer meets their places in the text; the few notes of the later Volumes are kept.",
+    ],
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 15 },
+      { n: 2, label: "Volume II", from: 16, to: 30 },
+      { n: 3, label: "Volume III", from: 31, to: 48 },
+      { n: 4, label: "Volume IV", from: 49, to: 64 },
+      { n: 5, label: "Volume V", from: 65, to: 79 },
+      { n: 6, label: "Volume VI", from: 80, to: 92 },
+      { n: 7, label: "Volume VII", from: 93, to: 111 },
+      { n: 8, label: "Volume VIII", from: 112, to: 123 },
+      { n: 9, label: "Volume IX", from: 124, to: 142 },
+      { n: 10, label: "Volume X", from: 143, to: 157 },
+      { n: 11, label: "Volume XI", from: 158, to: 174 },
+      { n: 12, label: "Volume XII", from: 175, to: 190 },
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 190 }, (_, i) => i + 1),
+    minChars: 800,
+  },
   "gibbon-decline-and-fall": {
     title: "The History of the Decline and Fall of the Roman Empire",
     author: "Edward Gibbon",
@@ -53370,6 +53600,516 @@ function kropotkinPrep(h, warn) {
 }
 
 /* ============================================================
+   SADLER'S HEIKE MONOGATARI — a Word-made PDF read by poppler's `pdftotext -raw`   (layout: "heike")
+   ============================================================
+   Dec 2026. The only transcription of A. L. Sadler's translation is the University of Oregon's e-text (e-asia,
+   on the Internet Archive as `TheHeikeMonogatari`): the two parts of the Transactions of the Asiatic Society of
+   Japan that printed it (vol. XLVI part II, 1918, Volumes I to VI chapter VII; vol. XLIX part I, 1921, the rest)
+   typed into Word and saved as a PDF whose text layer is the typing itself, not an OCR. `-raw` reads it in the
+   order it was typed and, unlike poppler's default, keeps a hyphen that ends a line (the default joins
+   "Go-\nReizei" into "GoReizei"); the typed lines are the printed lines, the printed page numbers are typed as
+   `[p. 54]` on lines of their own, every head is a line of its own.
+   · KEPT: the twelve Volumes and their chapters, a chapter to a tab under its printed title ("GION SHOJA." →
+     "Gion Shoja"), the Volumes as the parts, and the Book of Swords printed after Volume XII as a last tab of that
+     Volume. Volume VI is split between the two parts; it is put back together.
+   · NOT KEPT, AND WHY: Sadler's Introduction and his Preface to the second part (the translator's, not the book);
+     the cover pages; the corrigenda, errata and appendix of Chinese characters after Volume XII. HIS NOTES, the
+     `NOTES` lists after Volumes I to VI: in Volume I they are numbered by the page and in the others by the
+     Volume, but the typing dropped and repeated markers (Volume I: 54 markers against 63 notes, chapter I's
+     markers run 1–7 and chapter II's 2, 1, 3, 4, 5, 9) and the lists of Volume III stop at its 31st of 58, so a
+     note cannot be put on its marker with any certainty. A note on the wrong word is worse than none: the
+     markers are taken out of the text and the lists left out, and the book's front matter says so. The later
+     Volumes' few notes are a different case, typed at the foot of their page and naming their words, and are
+     kept (see below).
+   · THE PARAGRAPHS are not marked in the typing. A typed line shorter than the measure (80 characters) that ends a
+     sentence ends a paragraph; one that ends without a stop is a line of verse and keeps its break (the poems,
+     the Japanese of a song and its English, are set line by line); a line ending in a full stop and followed by a
+     line opening a quotation starts a new speech. The line before a page number is cut where the page was, and
+     always runs on. A paragraph whose last line happens to fill the measure is joined to the next: the one
+     imperfection this reading has, and it loses no word.
+   · THE TYPIST'S MARKS: `„…‟` is a single quotation (`‘…’`), and `‟` alone an apostrophe; a space before a comma,
+     a full stop, a colon, a semicolon or a question mark is closed up; a hyphen at a line's end is kept (Word did
+     not break words, so every one is a compound's). */
+function extractHeike(raw, book, warn) {
+  const counts = { volumes: 0, chapters: 0, paras: 0, verse: 0, pages: 0, marks: 0, notes: 0, hyphens: 0, quotes: 0, starNotes: 0, starDropped: 0, starByWords: 0, starLeft: 0, rules: 0, swords: 0 };
+  let t = raw.replace(/\r\n?/g, "\n").replace(/\f/g, "\n");
+  const p2 = t.indexOf("\nFROM VOLUME VI, CHAPTER VIII TO THE END\n");
+  if (p2 < 0) throw new Error("heike: the second part's title page is not where it was");
+  const startAt = (s, from) => {
+    const i = s.indexOf("\nVOLUME ", from);
+    if (i < 0) throw new Error("heike: no Volume head after " + from);
+    return i + 1;
+  };
+  const a = t.search(/\nTHE HEIKE MONOGATARI\.\nVOLUME 1\.\n/);
+  if (a < 0) throw new Error("heike: the text's opening head is not where it was");
+  const end = t.indexOf("\nERRATA.\n", p2);
+  if (end < 0) throw new Error("heike: the errata that close the second part are not where they were");
+  // Part 1: from Volume I to the second part's title page; Part 2: from its first Volume head (VI, again) to the errata
+  const part1 = t.slice(t.indexOf("VOLUME 1.", a), p2);
+  const part2 = t.slice(startAt(t, p2), end);
+  const lose = (s) => s.replace(/(?:^|\n)NOTES\b[^\n]*\n[\s\S]*?(?=\nVOLUME [0-9IVXL]+\.?[ \t]*\n|$)/g, (m) => {
+    counts.notes += (m.match(/\n\[\d+\]/g) || []).length;
+    return "\n";
+  });
+  let body = lose(part1).replace(/\s+$/, "") + "\n" + lose(part2);
+  // the second part opens Volume VI again: its head goes, and its chapters follow on
+  const vi = [...body.matchAll(/\nVOLUME VI\.[ \t]*\n/g)];
+  if (vi.length !== 2) throw new Error("heike: expected Volume VI's head twice, found " + vi.length);
+  body = body.slice(0, vi[1].index) + "\n" + body.slice(vi[1].index + vi[1][0].length);
+  body = body.replace(/„/g, "‘").replace(/‟/g, "’");
+  const lines = body.split("\n");
+  const MEASURE = 80;
+  // the printed page numbers, typed "[p. 54]", "[p.2]", once "[p. ii}", and in the later Volumes "p. 111", "p.111" or "page 323"
+  const PAGE = /^(?:\[p\.?\s*[0-9ivxlcIVXLC]+[\]}]|p\.\s?\d+|page \d+)$/;
+  const vols = [];
+  let vol = null, ch = null;
+  for (let i = 0; i < lines.length; i++) {
+    const l = lines[i].replace(/\s+$/, "");
+    let m;
+    if ((m = /^VOLUME ([0-9IVXL]+)\.?$/.exec(l))) { vol = { n: vols.length + 1, label: m[1], chapters: [] }; vols.push(vol); continue; }
+    if ((m = /^CHAPTER ([IVXL]+)\.?$/.exec(l))) {
+      if (!vol) throw new Error("heike: a chapter before the first Volume");
+      let title = "";
+      const nx = (lines[i + 1] || "").trim();
+      if (nx.length < 80 && /[A-ZŌŪ]{3}/.test(nx) && !/[a-z]/.test(nx.replace(/\b(?:of|the|and|to|in|at|on|or)\b/g, "")) && !PAGE.test(nx))
+        title = lines[++i].trim().replace(/\.?\*?$/, "");
+      ch = { roman: m[1], title, lines: [] };
+      vol.chapters.push(ch);
+      continue;
+    }
+    // the Book of Swords, after the last chapter of Volume XII, is headed by its title alone: a tab of its own
+    if (/^THE BOOK OF SWORDS\.$/.test(l)) { ch = { roman: "", title: "THE BOOK OF SWORDS", lines: [] }; vol.chapters.push(ch); counts.swords++; continue; }
+    if (!ch) { if (l.trim()) throw new Error("heike: text outside any chapter: " + l.slice(0, 80)); continue; }
+    ch.lines.push(l);
+  }
+  counts.volumes = vols.length;
+  if (vols.length !== 12) throw new Error("heike: expected twelve Volumes, found " + vols.length);
+  const NUM = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
+  vols.forEach((v, k) => { if (v.label !== NUM[k] && !(k === 0 && v.label === "1")) throw new Error("heike: Volume " + (k + 1) + " is headed " + v.label); });
+  const ENDS = /[.!?;:)\]"”’'—]$/;
+  const QUOTE = /^["“‘']/;
+  const tidy = (s) => s
+    .replace(/\[\d+\]/g, () => { counts.marks++; return " "; })
+    .replace(/\s{2,}/g, " ")
+    .replace(/\s+([,.;:?!])(?=\s|$|["”’])/g, "$1")
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/\s{2,}/g, " ").trim()
+    .replace(/\uE002(\d+)\uE003/g, (m, k) => '<sup class="fn" data-fn="' + (+k + 1) + '"></sup>');
+  /* the typist spaced many a double quotation mark from its words (`singing " Ise heiji`, `" Why`). Only where the
+     side cannot be mistaken is it closed up: a mark opening the paragraph or after a bracket, before a word; a mark
+     after a word and before a stop, a bracket or the paragraph's end. A quotation nests inside another with the
+     same mark ("the "muku" leaves"), so pairing the marks would weld words together; the rest are left as typed. */
+  const quoteSpaces = (p) => p
+    .replace(/(^|\()" +(?=[A-Za-z])/g, (m, a) => { counts.quotes++; return a + '"'; })
+    .replace(/([A-Za-z,.!?]) +"(?=[,.;:!?)]|$)/g, (m, a) => { counts.quotes++; return a + '"'; });
+  /* a printed head in capitals, in the house's title case; a Japanese particle stays small ("Shishi no Tani",
+     "Takakura-no Miya"), a vowel after a hyphen is a long vowel's second half ("Ho-o"), and a head quoted in the
+     print keeps its quotation marks with a capital inside them */
+  const heikeTitle = (s) => titleCase(s.replace(/\s+;/g, ";"))
+    .replace(/(^|[\s-])No(?=[\s-])/g, "$1no")
+    .replace(/-([AEIOU])\b/g, (m, v) => "-" + v.toLowerCase())
+    .replace(/(^|\s)'([a-z\u014D])/g, (m, s0, c) => s0 + "\u2018" + c.toUpperCase())
+    .replace(/\.?'$/, "\u2019").replace(/^(\u2018[^\u2019]*)$/, "$1\u2019");
+  const out = [];
+  let running = 0;
+  vols.forEach((v) => {
+    v.chapters.forEach((c) => {
+      running++;
+      /* THE ASTERISK NOTES of the later Volumes: the typist set a note at the foot of its page, under a rule of
+         hyphens, opening "*" and naming the words it explains ("*Yui-en, etc. The meaning of this is …"); the marker
+         is an asterisk after a word — or is missing, or the note is on the next page. So a note is put where its
+         words are: on a marker those words stand before, else after the words' one appearance in the chapter;
+         a note whose words cannot be found once is not carried, and said. A marker no note claims is taken out. */
+      const notes = [];
+      const items = [];
+      let body = [];
+      let inNote = false;
+      c.lines.forEach((x) => {
+        const y = x.trim();
+        if (PAGE.test(y)) { inNote = false; body.push(x); return; }
+        if (/^-{5,}$/.test(y)) { inNote = true; counts.rules++; return; }
+        if (/^\*\s?\S/.test(y) && (inNote || /^\*\s?[A-Za-z][^.]{0,40}\./.test(y))) { inNote = true; items.push(y.replace(/^\*\s*/, "")); return; }
+        if (inNote && y) { const k = items.length - 1; if (k >= 0) { items[k] += (/[A-Za-z]-$/.test(items[k]) ? "" : " ") + y; return; } }
+        body.push(x);
+      });
+      let text = body.join("\n");
+      const fold = (z) => z.toLowerCase().replace(/[\u014D\u014C]/g, "o").replace(/[\u016B\u016A]/g, "u").replace(/[\u2018\u2019]/g, "'");
+      const STAR = /(\S)\*(?!\*)|(\s)\*(?=\s|$)/g;
+      items.forEach((it) => {
+        const lemma = fold(it.split(/[.,]/)[0].replace(/[\u3000-\u9FFF]+/g, "").trim());
+        if (lemma.length < 2) { counts.starDropped++; warn("an asterisk note with no words to place it by: " + it.slice(0, 60)); return; }
+        const F = fold(text);
+        const tag = "\uE002" + notes.length + "\uE003";
+        let placed = false;
+        /* on a marker, the note's words may be cut to their opening or closing words ("Dragon girl or Naga maiden"
+           on "the Dragon girl*", "The White Standard and Golden Axe" on "the Golden Axe*") */
+        const w = lemma.split(/\s+/);
+        const tries = [lemma];
+        for (let k = w.length - 1; k >= 1; k--) { tries.push(w.slice(0, k).join(" "), w.slice(w.length - k).join(" ")); }
+        const free = [...F.matchAll(STAR)].map((m) => m.index + (m[1] || m[2]).length);
+        for (const lm of tries.filter((x) => x.length >= 4)) {
+          const at = free.find((a) => F.slice(Math.max(0, a - lm.length - 8), a).replace(/[\s"',;:!?]+$/, "").replace(/\s+/g, " ").endsWith(lm));
+          if (at === undefined) continue;
+          text = text.slice(0, at) + tag + text.slice(at + 1);
+          placed = true; break;
+        }
+        if (!placed) {
+          const hits = [...F.matchAll(new RegExp(lemma.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+"), "g"))];
+          if (hits.length === 1) {
+            const at = hits[0].index + hits[0][0].length;
+            text = text.slice(0, at) + tag + text.slice(at);
+            placed = true; counts.starByWords++;
+          }
+        }
+        if (placed) { notes.push(it); counts.starNotes++; }
+        else { counts.starDropped++; warn((c.title || "chapter " + c.roman) + ": an asterisk note whose words are not found once in the chapter: " + it.slice(0, 60)); }
+      });
+      text = text.replace(STAR, (m, a, b) => { counts.starLeft++; return a || b || ""; })
+        .replace(/(^|\s)\*(?=[A-Za-z"\u201C])/gm, (m, a) => { counts.starLeft++; return a; });
+      // the notes in the order their markers come
+      const order = [...text.matchAll(/\uE002(\d+)\uE003/g)].map((m) => +m[1]);
+      text = text.replace(/\uE002(\d+)\uE003/g, (m, k) => "\uE002" + order.indexOf(+k) + "\uE003");
+      const sorted = order.map((k) => notes[k]);
+      notes.length = 0; notes.push(...sorted);
+      const L = text.split("\n");
+      const paras = [];
+      let cur = "";
+      for (let i = 0; i < L.length; i++) {
+        const l = L[i].trim();
+        if (!l) continue;
+        if (PAGE.test(l)) { counts.pages++; continue; }
+        let j = i + 1;
+        while (j < L.length && !L[j].trim()) j++;
+        const next = (L[j] || "").trim();
+        const beforePage = PAGE.test(next);
+        if (/[A-Za-z]-$/.test(l)) { counts.hyphens++; cur += l; continue; }
+        cur += l;
+        if (beforePage) { cur += " "; continue; }
+        // inside a poem a line closing on a semicolon or a colon is a line of the poem, not its end
+        if (l.length < MEASURE && /[;:]$/.test(l) && cur.indexOf("\u2028") >= 0 && next.length < MEASURE) { cur += "\u2028"; continue; }
+        if (l.length < MEASURE && ENDS.test(l)) { paras.push(cur); cur = ""; continue; }
+        if (l.length < MEASURE) { cur += "\u2028"; continue; }
+        if (/[.!?]["”’]?$/.test(l) && QUOTE.test(next)) { paras.push(cur); cur = ""; continue; }
+        cur += " ";
+      }
+      if (cur.trim()) paras.push(cur);
+      const html = paras.map((p) => {
+        const parts = quoteSpaces(p).split("\u2028").map(tidy).filter(Boolean);
+        if (parts.length > 1) counts.verse += parts.length - 1;
+        counts.paras++;
+        return "<p>" + parts.join("<br>") + "</p>";
+      }).join("\n");
+      counts.chapters++;
+      if (/[\uE002\uE003]/.test(html)) throw new Error("heike: a note marker was split: " + (c.title || c.roman));
+      out.push({ n: running, t: c.title ? heikeTitle(c.title) : "Chapter " + c.roman, vol: v.n, html, notes: notes.map(tidy) });
+    });
+  });
+  return { chapters: out, parts: vols.map((v) => ({ n: v.n, label: "Volume " + NUM[v.n - 1], from: out.find((c) => c.vol === v.n).n, to: out.filter((c) => c.vol === v.n).pop().n })), counts };
+}
+
+/* ============================================================
+   THE NIHONGI — Aston's translation, a validated scan-backed transclusion   (prep: "nihongi")
+   ============================================================
+   Dec 2026. `Nihongi` on Wikisource is the validated `Index:Nihongi by Aston.djvu` (Books I–XVI) and `Index:Nihongi
+   by Aston volume 2.djvu` (XVII–XXX), one page per Book, Aston's ~2,900 notes at the foot of each. Run on the RAW
+   page, before the notes are read and before `cleanBody`, since four things on it are no prose and the tag strip
+   would make nonsense of each without throwing:
+   · THE MARGIN (`wst-marginnote`, 1,500 or so) holds two things. A reference in brackets, "(XIX. 12.)", is the volume
+     and leaf of the Shukai edition of the Japanese text: it goes, and so does the one note Aston hung on the first
+     of them ("The marginal references are to the Shukai edition"), its list item with it, so every later marker still
+     resolves by its own href. A year, "A.D. 593." or "B.C. 660.", stands beside the entry it dates: it is fenced
+     here and lifted by `nihongiFinish` into a head line ABOVE that paragraph, as the Leviathan's marginal notes are.
+     Any other margin text throws.
+   · THE INTERLINEAR GLOSSES (`wst-interlinear`, in one long note of Book I, the genealogy of the Kiujiki): a name
+     printed with an English word under each of its parts. Set as the name, the words in brackets after it ("Ame no
+     mi-naka-nushi no Mikoto. (heaven middle master)"), and any comment the line carries; the screen-reader copy
+     (`wst-hidden_text`) goes.
+   · THE PICTURES: Aston's twenty-one plates and cuts, each a `<figure>` in a centred block with its printed caption
+     ("Magatama.", "Clepsydra."), go whole; one cut set inline in a sentence of Book XXVII ("Battering-engine.") too.
+   · THE TABLES: three are songs set round a brace — "In the high {castle / tree} of Uda", two words printed one over
+     the other as alternative readings, kept as "castle/tree"; a brace that only groups two lines is a line break —
+     and become verse; four are lists of the cap-ranks (Books XXII, XXV, XXVII), kept as tables, their dittoes
+     written out. A note marker inside a kept table is converted here, since the stash is put back after the
+     markers are read.
+   Re-run after touching: `node .claude/fetch-book.js nihongi --force` (30 fetches), and check the counts it prints. */
+const NIHONGI_BOOKS = ["Age of the Gods, Part I", "Age of the Gods, Part II", "Jimmu Tennō", "Suizei Tennō to Kaikwa Tennō",
+  "Sūjin Tennō", "Suinin Tennō", "Keikō Tennō and Seimu Tennō", "Chiuai Tennō", "Jingō Kōgu", "Ōjin Tennō", "Nintoku Tennō",
+  "Richiu Tennō and Hanzei Tennō", "Ingiō Tennō and Ankō Tennō", "Yūriaku Tennō", "Seinei Tennō, Kenzō Tennō and Ninken Tennō",
+  "Muretsu Tennō", "Keidai Tennō", "Ankan Tennō and Senkwa Tennō", "Kimmei Tennō", "Bidatsu Tennō", "Yomei Tennō and Sujun Tennō",
+  "Suiko Tennō", "Jomei Tennō", "Kōgyoku Tennō", "Kōtoku Tennō", "Saimei Tennō", "Tenchi Tennō", "Temmu Tennō, Part I",
+  "Temmu Tennō, Part II", "Jitō Tennō"];
+const NIHONGI = { shukai: 0, years: 0, gloss: 0, figures: 0, verse: 0, tables: 0, gaps: 0, loose: 0, lists: 0 };
+function nihongiPrep(h, n, warn) {
+  const eachBlock = (rx, tag, fn) => {
+    for (let guard = 0; guard < 5000; guard++) {
+      rx.lastIndex = 0;
+      const m = rx.exec(h);
+      if (!m) return;
+      const end = blockEnd(h, m.index, tag);
+      if (end < 0) throw new Error("nihongi: Book " + n + ": an unclosed " + tag + " near " + h.slice(m.index, m.index + 80));
+      h = h.slice(0, m.index) + fn(h.slice(m.index, end)) + h.slice(end);
+    }
+    throw new Error("nihongi: Book " + n + ": runaway block pass");
+  };
+  /* the API escapes every underscore inside an attribute (`wst-word&#95;block`, `cite&#95;note-6`); index.php, which
+     answers when the API is rate-limiting, does not — so both are read as one */
+  h = h.replace(/&#95;/g, "_");
+  /* A note that holds a numbered list (Book II's note on the pit-dwellings, quoting four observations) would end
+     `notesOf`'s reading of the list at its first `</li>` and lose every note after it: its items become numbered
+     paragraphs of the note. The notes' own list carries a class, so a bare `<ol>` is only ever this. */
+  h = h.replace(/<ol>((?:\s*<li>[\s\S]*?<\/li>)+\s*)<\/ol>/g, (m, inner) => {
+    let k = 0;
+    NIHONGI.lists++;
+    return inner.replace(/\s*<li>([\s\S]*?)<\/li>/g, (x, t) => "<p>" + ++k + ". " + t.trim() + "</p>");
+  });
+  const text = (s) => s.replace(/<style[\s\S]*?<\/style>/g, "").replace(/<[^>]*>/g, "").replace(/&nbsp;|&#160;/g, " ").replace(/\s+/g, " ").trim();
+  /* the margin */
+  eachBlock(/<span class="wst-marginnote"[^>]*>/g, "span", (blk) => {
+    const t = text(blk.replace(/<sup[\s\S]*?<\/sup>/g, ""));
+    for (const ref of blk.match(/href="#(cite_note-[^"]+)"/g) || []) {
+      const id = ref.slice(7, -1);
+      // the API escapes the underscore in a list item's id (`cite&#95;note-6`); index.php does not
+      const li = new RegExp('<li id="' + id.replace(/_/g, "(?:_|&#95;)") + '"[\\s\\S]*?<\\/li>');
+      if (!li.test(h)) throw new Error("nihongi: Book " + n + ": the note on a margin reference is not in the list");
+      h = h.replace(li, "");
+    }
+    if (/^\((?:[IVXL]+)\. \d+\.\)$/.test(t)) { NIHONGI.shukai++; return ""; }
+    /* three years in Books XIV, XV and XXX carry a stray closing bracket from the transcription ("A.D. 462.)") */
+    const y = /^((?:A\.D\.|B\.C\.) \d+\.)\)?$/.exec(t);
+    if (y) { NIHONGI.years++; return "" + y[1] + ""; }
+    throw new Error("nihongi: Book " + n + ": a margin note of an unknown kind: " + JSON.stringify(t));
+  });
+  /* the interlinear glosses */
+  h = h.replace(/<p class="wst-hidden_text">[\s\S]*?<\/p>/g, "");
+  eachBlock(/<div class="wst-interlinear">/g, "div", (blk) => {
+    NIHONGI.gloss++;
+    const words = [...blk.matchAll(/<div class="wst-word_block"><p class="wst-line-1">([\s\S]*?)<\/p><p class="wst-line-2">([\s\S]*?)<\/p><\/div>/g)];
+    if (!words.length) throw new Error("nihongi: Book " + n + ": an interlinear block with no words");
+    let name = "";
+    for (const w of words) {
+      const part = w[1].replace(/&nbsp;/g, " ").trim();
+      if (!part) continue;
+      name += name && !/-$/.test(name) && !/^-/.test(part) ? " " + part : part;
+    }
+    const gloss = words.map((w) => text(w[2])).filter(Boolean).join(" ");
+    const comment = [...blk.matchAll(/<div class="wst-comment_block">([\s\S]*?)<\/div>/g)].map((m) => text(m[1])).filter(Boolean).join(" ");
+    return " " + name + (gloss ? " (<i>" + gloss + "</i>)" : "") + (comment ? " " + comment : "") + " ";
+  });
+  if (/class="wst-(?:word_block|line-[12])"/.test(h)) throw new Error("nihongi: Book " + n + ": interlinear markup left over");
+  /* the pictures */
+  eachBlock(/<div class="wst-block-center"[^>]*>(?=\s*<figure)/g, "div", () => { NIHONGI.figures++; return ""; });
+  h = h.replace(/<figure\b[\s\S]*?<\/figure>/g, () => { NIHONGI.figures++; return ""; });
+  eachBlock(/<span class="img-(?:center|floatleft|floatright)"[^>]*>/g, "span", () => { NIHONGI.figures++; return ""; });
+  if (/<img\b[^>]*class="mw-file-element"/.test(h.split('<div class="reflist')[0].replace(/<div class="ws-noexport[\s\S]*?<\/ul>/g, "")))
+    warn("a picture left in the text");
+  /* the tables */
+  const body = h.indexOf('<ol class="references">');
+  const ids = body < 0 ? [] : [...h.slice(body).matchAll(/<li id="(cite[^"]*)"/g)].map((m) => m[1].replace(/&#95;/g, "_"));
+  const mark = (s) => s.replace(/<sup id="cite[^"]*" class="reference">\s*<a href="#([^"]*)"[\s\S]*?<\/sup>/g, (w, id) => {
+    const k = ids.indexOf(id);
+    if (k < 0) throw new Error("nihongi: Book " + n + ": a marker in a table points at no note");
+    return "@@FN" + (k + 1) + "@@";
+  });
+  const cellText = (c) => treatyInline(mark(c.replace(/<style[\s\S]*?<\/style>/g, "")
+    .replace(/<span class="__ditto"><span class="__ditto_hidden">([\s\S]*?)<\/span><span class="__ditto_text[^"]*">[\s\S]*?<\/span><\/span>/g, "$1")))
+    .replace(/@@FN(\d+)@@/g, '<sup class="fn" data-fn="$1"></sup>').trim();
+  const verse = (inner) => {
+    const rows = (inner.match(/<tr\b[\s\S]*?<\/tr>/g) || []).map((r) => [...r.matchAll(/<td\b([^>]*)>([\s\S]*?)<\/td>/g)]
+      .map((c) => ({ span: /rowspan="2"/.test(c[1]), brace: /(?:left|right)-brace|<math\b/.test(c[2]), html: cellText(c[2]) })));
+    const lines = [];
+    for (let i = 0; i < rows.length; i++) {
+      const r = rows[i].filter((c) => !c.brace && c.html);
+      const alt = rows[i].some((c) => c.span && !c.brace) && rows[i + 1] && rows[i + 1].length === 1;
+      if (alt) {
+        const k = r.findIndex((c) => !c.span);
+        r[k] = { html: r[k].html + "/" + rows[i + 1][0].html };
+        i++;
+      }
+      if (r.length) lines.push(r.map((c) => c.html).join(" "));
+    }
+    NIHONGI.verse++;
+    return "<blockquote><p>" + lines.join("<br>").split("<br>").map((l) => (/^[*\s]+$/.test(l) ? "* * * *" : l)).join("<br>") + "</p></blockquote>";
+  };
+  const ranks = (inner) => {
+    const rows = (inner.match(/<tr\b[\s\S]*?<\/tr>/g) || []).map((r) => [...r.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/g)]
+      .map((c) => cellText(c[1])).filter((c) => c && !/^[.\s]+$/.test(c)));
+    NIHONGI.tables++;
+    TREATY_STASH.push('<div class="bk-table"><table>' + rows.map((r) => "<tr>" + r.map((c) => "<td>" + c + "</td>").join("") + "</tr>").join("") + "</table></div>");
+    return "<p>" + TREATY_TABLE + (TREATY_STASH.length - 1) + "@@</p>";
+  };
+  /* a song is set round a brace; a list of ranks has two or three columns (Book XXII's middle one a dotted leader) */
+  const table = (inner) => (/(?:left|right)-brace|<math\b/.test(inner) ? verse(inner) : ranks(inner));
+  eachBlock(/<div class="wst-block-center"[^>]*>(?=(?:\s|<div[^>]*>)*<table)/g, "div", table);
+  h = h.replace(/<table\b[^>]*>([\s\S]*?)<\/table>/g, (m, inner) => table(inner));
+  /* A GAP IN A SONG. Aston marks a line he leaves out with three or four spaced asterisks, set by the wiki as
+     asterisks between `wst-gap` spans (and escaped `&#42;`, the wiki's way of keeping a `*` at a line's start
+     from being a list). Each run becomes "* * *" as printed, on a line of its own; the one Book XI centres
+     inside its poem loses its centring block. */
+  h = h.replace(/&#42;/g, "*");
+  h = h.replace(/\*(?:\s*(?:<span class="wst-gap[^"]*"[^>]*><\/span>)?\s*\*)+/g, (m) => {
+    NIHONGI.gaps++;
+    return Array(m.split("*").length - 1).fill("*").join(" ");
+  });
+  h = h.replace(/<span class="wst-asterisks[^"]*">(\* \* \*(?: \*)?)<\/span>/g, "$1<br>\n");
+  /* a song's line that ends a wiki paragraph runs on into the next: one stanza, not two */
+  h = h.replace(/<br>\s*<\/p>\s*<p>/g, "<br>\n");
+  h = h.replace(/<div class="wst-center tiInherit">\s*<p>(\* \* \*(?: \*)?(?:<sup\b[\s\S]*?<\/sup>)?)\s*<\/p>\s*<\/div>/g, "$1<br>\n");
+  /* LOOSE TEXT. Where a page turns after a quotation or a song, the wiki sets the rest of the paragraph as bare text
+     after the block, which `wrapLooseText` wraps only up to the first tag, leaving a note's marker and the words
+     after it outside any paragraph. A run of text between a block's end and the next block is made a paragraph
+     here, whole. */
+  const BLOCK = /<\/?(?:p|div|blockquote|table|h[1-6]|ul|ol|li|figure|dl|hr|center)\b[^>]*>/gi;
+  let out = "", at = 0;
+  for (const m of h.matchAll(BLOCK)) {
+    const run = h.slice(at, m.index);
+    const bare = run.replace(/<[^>]*>/g, "").replace(/[\uE000\uE001]/g, "");
+    const after = h.slice(Math.max(0, at - 16), at);
+    if (/[\p{L}\p{N}]/u.test(bare) && /<\/(?:p|div|blockquote|table|h[1-6]|ul|ol|figure|dl|center)>$|<hr[^>]*>$/i.test(after) &&
+        !/^<\/(?:p|li|h[1-6])>$/i.test(m[0])) {
+      NIHONGI.loose++;
+      out += "\n<p>" + run.trim().replace(/(?:<br\s*\/?>\s*)+$/, "") + "</p>\n";
+    } else out += run;
+    out += m[0];
+    at = m.index + m[0].length;
+  }
+  h = out + h.slice(at);
+  return h;
+}
+
+/* The years the prep fenced become head lines above the paragraph they date (see liftSidenotes, whose form this
+   is). A year outside any paragraph is still a head line, and said. Then the Book's own head: the centred block
+   that opens every page ("NIHONGI. / BOOK III. / THE EMPEROR KAMI-YAMATO IHARE-BIKO. / (JIMMU TENNŌ.)") loses the
+   running title and the Book's number, which the tab says, and the rest is one head line, carrying the notes the
+   dropped lines carried; the reign heads inside a Book ("THE EMPEROR SHIKI-TSU-HIKO-TAMA-DEMI. (ANNEI TENNŌ.)")
+   are head lines too. */
+function nihongiFinish(html, n, warn) {
+  html = html.replace(/<p>([\s\S]*?)<\/p>/g, (m, body) => {
+    if (body.indexOf("") < 0) return m;
+    const heads = [];
+    body = body.replace(/\s*([\s\S]*?)\s*/g, (x, t, at, all) => {
+      heads.push('<p class="bk-head">' + t.trim() + "</p>");
+      if (at !== 0 && at + x.length !== all.length) warn("a year in the margin beside the middle of a paragraph: " + t);
+      return at === 0 || at + x.length === all.length ? "" : " ";
+    });
+    return heads.join("\n") + (body.trim() ? "\n<p>" + body.trim() + "</p>" : "");
+  });
+  html = html.replace(/([\s\S]*?)/g, (x, t) => {
+    warn("a year in the margin outside a paragraph: " + t);
+    return '<p class="bk-head">' + t.trim() + "</p>";
+  });
+  const headOf = (inner) => {
+    const lines = [...inner.matchAll(/<p>([\s\S]*?)<\/p>/g)].map((m) => m[1].trim());
+    const keep = [], carry = [];
+    for (const l of lines) {
+      const bare = l.replace(/<sup class="fn"[^>]*><\/sup>/g, "").trim();
+      if (/^(?:NIHONGI\.|N I H O N G I\.|BOOK [IVXL]+\.)$/.test(bare)) carry.push(...(l.match(/<sup class="fn"[^>]*><\/sup>/g) || []));
+      else keep.push(l);
+    }
+    if (!keep.length) throw new Error("nihongi: Book " + n + ": a head with nothing left in it");
+    return '<p class="bk-head">' + keep.join(" ") + carry.join("") + "</p>";
+  };
+  const first = /^<blockquote>\s*([\s\S]*?)<\/blockquote>\n?/.exec(html);
+  if (!first || !/BOOK [IVXL]+\./.test(first[1])) throw new Error("nihongi: Book " + n + " does not open on its head");
+  html = headOf(first[1]) + "\n" + html.slice(first[0].length);
+  let reigns = 0;
+  html = html.replace(/<blockquote>\s*(<p>THE EMPEROR [\s\S]*?)<\/blockquote>/g, (m, inner) => { reigns++; return headOf(inner); });
+  return { html, reigns };
+}
+
+/* ============================================================
+   NITOBE'S BUSHIDO — a Gutenberg file reshaped into the `pgchapters` form   (prep: "bushido")
+   ============================================================
+   Dec 2026. Gutenberg ebook 12096 (2004) is Distributed Proofreaders' transcription of the Author's Edition, Revised
+   and Enlarged, thirteenth edition, printed for the Teibi Publishing Company, Tokyo, in 1908 (its Japanese colophon,
+   in the file: 明治四十一年三月二十五日第十三版發行, 丁未出版社) — the text of the tenth and revised edition of 1905, whose
+   Preface it carries beside the first one of 1899. An old-style file: every head an `<h2>` holding an anchor, the
+   notes a `<div class="note">` set after the paragraph that cites them, the verse a `poetry` block inside a centred
+   `<div>`. This rewrites it into the shape `extractPgChapters` reads, every count checked and THROWING on a mismatch:
+   · NINETEEN DIVISIONS: the two Prefaces (`front`), then the seventeen chapters, which the edition heads with their
+     titles alone; each chapter's `<h2>` becomes a sequential `<h5 id="BUSH_N">` for `chapterHead`, opened by
+     `<hr class="chap" />`, with the title kept as the `<h4>` the reader drops (the tab names it). The file's four
+     rules (round the contents) become division rules, and one more closes the last chapter above the colophon.
+   · THE 35 NOTES (one in the first Preface) are put in James's anchor form, and their markers too.
+   · THE VERSE (fifteen quotations, poems and impromptu couplets) becomes a quotation, a line to a `<br>`; its centred
+     wrapper must go first, as `extractPgChapters` reads a centred block as a table.
+   · Not carried: the frontispiece, title page, dedication and epigraphs (outside every division), the contents, and
+     the closing picture and Japanese colophon (after the last rule). */
+function bushidoPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("bushido: expected " + n + " " + what + ", found " + k); };
+  const odd = [...new Set(h.match(/&[A-Za-z0-9#]+;/g) || [])].filter((e) => !/^&(?:amp|lt|gt|quot|nbsp);$/.test(e));
+  if (odd.length) warn("bushido: entities the prep does not know: " + odd.join(" "));
+  want("rules", 4, /<hr style="width: 65%;">/g);
+  h = h.replace(/<hr style="width: 65%;">/g, '<hr class="chap" />');
+  /* the two Prefaces */
+  want("first Preface heads", 1, /<h2><a id="PREFACE1"><\/a>PREFACE<\/h2>/g);
+  h = h.replace(/<h2><a id="PREFACE1"><\/a>PREFACE<\/h2>/, '<h4 id="BUSH_PREFACE1">PREFACE</h4>');
+  const p2 = /<h2><a id="PREFACE2"><\/a>PREFACE<br>\s*TO THE TENTH AND REVISED EDITION<\/h2>/;
+  if (!p2.test(h)) throw new Error("bushido: the second Preface's head is not where it was");
+  h = h.replace(p2, '<h4 id="BUSH_PREFACE2">PREFACE TO THE TENTH AND REVISED EDITION</h4>');
+  /* the seventeen chapters */
+  const IDS = ["BUSHIDO", "SOURCES", "RECTITUDE", "COURAGE", "BENEVOLENCE", "POLITENESS", "VERACITY", "HONOR", "DUTY",
+    "EDUCATION", "SELF-CONTROL", "INSTITUTIONS", "SWORD", "TRAINING", "INFLUENCE", "ALIVE", "FUTURE"];
+  const seen = [];
+  let runIns = 0;
+  h = h.replace(/<h2><a id="([A-Z-]+)"><\/a>([\s\S]*?)<\/h2>/g, (w, id, t) => {
+    seen.push(id);
+    t = t.replace(/<br>\s*/g, " ").trim();
+    /* Nitobe runs most heads into the sentence on either side ("In Japan there were several / SOURCES OF BUSHIDO, /
+       of which I may begin with Buddhism"), so where the chapter opens mid-sentence the head is KEPT as a head line,
+       in title case, after the title the reader drops; three chapters open on a sentence of their own. */
+    const runIn = !/^(?:BUSHIDO|TRAINING|ALIVE)$/.test(id);
+    if (runIn) runIns++;
+    return '<hr class="chap" />\n<h5 id="BUSH_' + toRoman(seen.length) + '">' + toRoman(seen.length) + "</h5>\n<h4>" + t + "</h4>" +
+      (runIn ? "\n<h4>" + require("./book-emend.js").titleCase(t) + "</h4>" : "");
+  });
+  if (seen.join() !== IDS.join()) throw new Error("bushido: the chapter heads read " + seen.join(", "));
+  if (runIns !== 14) throw new Error("bushido: expected 14 run-in heads, found " + runIns);
+  /* the second Preface's signature and date, set as bare <div>s */
+  const sig = /<div style="margin-left: 70%;">I\.N\.<\/div>\s*<div><i><span style="margin-left: 1em;">Kyoto,<\/span><br>\s*Fifth Month twenty-second, 1905\.<\/i><\/div>/;
+  if (!sig.test(h)) throw new Error("bushido: the second Preface's signature is not where it was");
+  h = h.replace(sig, "<p>I.N.</p>\n<p><i>Kyoto, Fifth Month twenty-second, 1905.</i></p>");
+  /* note 3, printed at the foot of the page under the head of chapter II, is cited by chapter I: put it after the
+     paragraph that cites it */
+  const n3 = /\n<div class="note"><a id="Footnote_3"><\/a>[\s\S]*?<\/div>/.exec(h);
+  const a3 = h.indexOf('<a id="FNanchor_3">'), h2 = h.indexOf('<h5 id="BUSH_II">');
+  if (!n3 || !(a3 < h2 && h2 < n3.index)) throw new Error("bushido: note 3 is not where it was");
+  h = h.slice(0, n3.index) + h.slice(n3.index + n3[0].length);
+  const e3 = h.indexOf("</p>", a3) + 4;
+  h = h.slice(0, e3) + n3[0] + h.slice(e3);
+  /* the first chapter follows the rule under the contents: one rule, not two */
+  h = h.replace(/<hr class="chap" \/>\s*<hr class="chap" \/>(\n<h5 id="BUSH_I">)/, "<hr class=\"chap\" />$1");
+  want("rules", 4 + 17 - 1, /<hr class="chap" \/>/g);
+  /* the colophon: a rule closes the last chapter above it */
+  const colo = /<div class="center" style="margin-top: 10%;">\s*<img alt="scroll"/;
+  if (!colo.test(h)) throw new Error("bushido: the closing picture is not where it was");
+  h = h.replace(colo, (w) => '<hr class="chap" />\n' + w);
+  /* the notes and their markers, in James's form */
+  want("notes", 35, /<div class="note"><a id="Footnote_\d+"><\/a><a href="#FNanchor_\d+" class="pginternal">\[\d+\]<\/a>/g);
+  h = h.replace(/<div class="note"><a id="Footnote_(\d+)"><\/a><a href="#FNanchor_\d+" class="pginternal">\[\d+\]<\/a>([\s\S]*?)<\/div>/g,
+    (w, k, t) => '<div class="footnote"><a id="Footnote_' + k + '_1"></a><a href="#FNanchor_' + k + '_1"><span class="label">[' + k + "]</span></a><p>" + t.trim() + "</p></div>");
+  /* one marker (24) has a line break before its closing tag */
+  want("note markers", 35, /<a id="FNanchor_\d+"><\/a><a href="#Footnote_\d+" class="pginternal">\[\d+\]\s*<\/a>/g);
+  h = h.replace(/<a id="FNanchor_(\d+)"><\/a><a href="#Footnote_\d+" class="pginternal">\[(\d+)\]\s*<\/a>/g,
+    (w, k, l) => '<a id="FNanchor_' + k + '_1"></a><a href="#Footnote_' + k + '_1" class="fnanchor">[' + l + "]</a>");
+  /* the verse: the centred wrapper and the poetry block inside it become one quotation */
+  let verse = 0;
+  h = pgTakeDivs(h, "center", (blk) => {
+    if (!/<div class="poetry">/.test(blk)) return blk;
+    const st = blk.split('<div class="stanza">').slice(1);
+    const paras = st.map((s) => [...s.matchAll(/<div class="i\d+">([\s\S]*?)<\/div>/g)].map((m) => m[1].replace(/\s+/g, " ").trim()).join("<br>"));
+    if (!paras.length || paras.some((p) => !p)) throw new Error("bushido: a verse block with an empty stanza: " + blk.slice(0, 80));
+    verse++;
+    return "<blockquote>" + paras.map((p) => "<p>" + p + "</p>").join("") + "</blockquote>";
+  });
+  /* the dedication's verse (Browning) sits in a centred block of its own, outside every division: 16 in all */
+  if (verse !== 16) throw new Error("bushido: expected 16 verse blocks, found " + verse);
+  const inside = h.slice(h.indexOf('id="BUSH_PREFACE1"'), h.indexOf('<img alt="scroll"'));
+  if (/<div class="(?:i\d+|poetry|stanza)">/.test(inside)) throw new Error("bushido: a verse line was left inside a division");
+  return h;
+}
+
+/* ============================================================
    THE TALE OF GENJI — Suematsu's seventeen chapters, a Gutenberg anthology reshaped into the `pgchapters` form   (prep: "genji")
    ============================================================
    Dec 2026. Gutenberg ebook 19264 (2006, Distributed Proofreaders) is Epiphanius Wilson's anthology "Japanese
@@ -59213,7 +59953,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "kropotkin" ? kropotkinPrep(x, warn) : BOOK.prep === "gogol" ? gogolPrep(x, warn) : BOOK.prep === "genji" ? genjiPrep(x, warn) : BOOK.prep === "reed" ? reedPrep(x, warn) : BOOK.prep === "herzen" ? herzenPrep(x, warn) : BOOK.prep === "herberstein" ? herbersteinPrep(x, warn) : BOOK.prep === "pel" ? pelPrep(x, warn) : BOOK.prep === "gip" ? gipPrep(x, warn) : BOOK.prep === "jung" ? jungPrep(x, warn) : BOOK.prep === "lebon" ? lebonPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "kropotkin" ? kropotkinPrep(x, warn) : BOOK.prep === "gogol" ? gogolPrep(x, warn) : BOOK.prep === "genji" ? genjiPrep(x, warn) : BOOK.prep === "reed" ? reedPrep(x, warn) : BOOK.prep === "herzen" ? herzenPrep(x, warn) : BOOK.prep === "herberstein" ? herbersteinPrep(x, warn) : BOOK.prep === "pel" ? pelPrep(x, warn) : BOOK.prep === "gip" ? gipPrep(x, warn) : BOOK.prep === "jung" ? jungPrep(x, warn) : BOOK.prep === "lebon" ? lebonPrep(x, warn) : BOOK.prep === "bushido" ? bushidoPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +
@@ -59764,6 +60504,31 @@ async function fetchEnglish() {
       if (ch.html.length < (BOOK.minChars || 200))
         throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
       chapters.push({ n: ch.n, t: titles[ch.n] || chapterTitle(ch.n), p: partOf(ch.n), html: ch.html, notes: ch.notes });
+    });
+    return writeEnglish(chapters, warnings);
+  }
+  /* SADLER'S HEIKE — one Word-made PDF read by poppler's pdftotext -raw; see the block above extractHeike. */
+  if (BOOK.layout === "heike") {
+    const warn = (m) => warnings.push(m);
+    const pdf = path.join(CACHE, "en.pdf"), cx = path.join(CACHE, "en-text.txt");
+    if (FORCE || !fs.existsSync(pdf)) {
+      fs.mkdirSync(CACHE, { recursive: true });
+      fs.writeFileSync(pdf, Buffer.from(await fetchBuffer(BOOK.url)));
+    }
+    if (FORCE || !fs.existsSync(cx)) require("child_process").execFileSync("pdftotext", ["-raw", "-enc", "UTF-8", pdf, cx]);
+    const g = correctGot(extractHeike(fs.readFileSync(cx, "utf8"), BOOK, warn));
+    const c = g.counts;
+    console.log("  " + c.volumes + " Volumes, " + g.chapters.length + " tabs, " + c.paras + " paragraphs (" + c.verse + " verse line break(s) kept), " +
+      c.hyphens + " line-end hyphen(s) kept, " + c.pages + " printed page number(s) and " + c.marks + " note marker(s) taken out, " + c.notes +
+      " note(s) of the lists not carried, " + c.quotes + " spaced quotation mark(s) closed up; " +
+      c.starNotes + " asterisk note(s) placed (" + c.starByWords + " by their words alone), " + c.starDropped + " not placed, " + c.starLeft + " stray asterisk(s) removed");
+    const want = BOOK.parts.map((p) => p.from + "-" + p.to).join(" "), got = g.parts.map((p) => p.from + "-" + p.to).join(" ");
+    if (want !== got) throw new Error("heike: the Volumes' chapters moved: the entry's parts are " + want + ", the text's " + got);
+    g.chapters.forEach((ch) => {
+      if (ch.n < FROM || ch.n > TO) return;
+      if (ch.html.length < (BOOK.minChars || 200))
+        throw new Error(BOOK.chapterWord + " " + ch.n + " came back short (" + ch.html.length + " chars)");
+      chapters.push({ n: ch.n, t: ch.t, p: partOf(ch.n), html: ch.html, notes: ch.notes });
     });
     return writeEnglish(chapters, warnings);
   }
@@ -60341,6 +61106,7 @@ async function fetchEnglish() {
     if (BOOK.prep === "megasthenes") h = megasthenesPrep(h, warn);
     if (BOOK.prep === "capital") h = capitalPrep(h, warn);
     if (BOOK.prep === "nietzsche") h = nietzschePrep(h, warn);
+    if (BOOK.prep === "nihongi") h = nihongiPrep(h, n, warn);
     if (BOOK.prep === "manifesto") { MANIFESTO_BASE_PART = n === 1 ? "preface" : "opening"; h = manifestoPrep(h, pageNames[0], warn); }
     /* THE CHAPTER'S OWN PRINTED HEAD, read and then removed, for an edition whose titles are only on
        the chapter pages — see sanKuoHead for why the contents pages are the worse reading. It runs on
@@ -60402,7 +61168,8 @@ async function fetchEnglish() {
       const multi = pageNames.length > 1;
       html = cleanBody(h, got.ids, BOOK, multi ? (m) => { if (!/^no section numbers found/.test(m)) warn(m); } : warn);
       // the tables painePrep stashed, put back after the tag stripper, which keeps no table tags
-      if (BOOK.prep === "paine" || BOOK.prep === "jefferson") html = html.replace(/<p>\s*@@TVT(\d+)@@\s*<\/p>/g, (m, k) => TREATY_STASH[+k]);
+      if (BOOK.prep === "paine" || BOOK.prep === "jefferson" || BOOK.prep === "nihongi") html = html.replace(/<p>\s*@@TVT(\d+)@@\s*<\/p>/g, (m, k) => TREATY_STASH[+k]);
+      if (BOOK.prep === "nihongi") { const g = nihongiFinish(html, n, warn); html = g.html; NIHONGI.reigns = (NIHONGI.reigns || 0) + g.reigns; }
       if (BOOK.prep === "ebbinghaus") html = ebbinghausFinish(html);
       if (BOOK.prep === "capital") html = capitalFinish(html, warn);
       if (keep) html = pruneNotes(html, keep);
@@ -61064,6 +61831,11 @@ function writeEnglish(chapters, warnings) {
   if (MANIFESTO.heads || MANIFESTO.dropped)
     console.log("  " + MANIFESTO.dropped + " printed head(s) dropped, " + MANIFESTO.heads + " heading block(s) fenced, " +
       MANIFESTO.lifted + " lifted" + (MANIFESTO.heads === MANIFESTO.lifted ? "" : " — MISMATCH, a heading was lost or merged"));
+  if (BOOK.prep === "nihongi")
+    console.log("  nihongi: " + NIHONGI.years + " year(s) in the margin set as head lines, " + NIHONGI.shukai + " Shukai reference(s) dropped, " +
+      NIHONGI.gloss + " interlinear gloss(es) set in line, " + NIHONGI.figures + " picture(s) dropped, " + NIHONGI.verse + " song(s) out of a table, " +
+      NIHONGI.tables + " table(s) of ranks kept, " + (NIHONGI.reigns || 0) + " reign head(s) inside a Book, " +
+      NIHONGI.gaps + " gap(s) in a song, " + NIHONGI.loose + " loose run(s) made paragraphs, " + NIHONGI.lists + " list(s) inside a note");
   if (SIDENOTES.fenced || SIDENOTES.lifted)
     console.log("  " + SIDENOTES.fenced + " marginal note(s) fenced, " + SIDENOTES.lifted + " lifted" +
       (SIDENOTES.fenced === SIDENOTES.lifted ? "" : " — MISMATCH, a note was lost or doubled"));

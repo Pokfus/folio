@@ -35,15 +35,15 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1623", released: "2026-12-10T14:33Z" };
+window.FOLIO_VERSION = { v: "1.1624", released: "2026-12-10T14:36Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-10",
-    t: "Country graphs, the Atlas by year, two games retired, 22 books",
+    t: "Country graphs, the Atlas by year, two games retired, 25 books",
     items: [
       "A card or glossary map that shades a state, a country or an area now opens zoomed so the whole of it <b>just fits the window</b>.",
-      "22 new books in the Library, among them Jung's <b>Psychology of the Unconscious</b>, the <b>Tale of Genji</b>, Galton's <b>Hereditary Genius</b> and Köhler's <b>The Mentality of Apes</b>.",
+      "25 new books in the Library, among them the <b>Tale of Genji</b>, the <b>Nihongi</b>, the <b>Heike Monogatari</b>, Nitobe's <b>Bushido</b> and Jung's <b>Psychology of the Unconscious</b>.",
       "The <b>What year?</b> and <b>Who is this?</b> daily games are retired for now; four games remain on the home page.",
       "On the Atlas a <b>battle</b> now appears only in its own year, as a large crossed mark with its name beside it.",
       "The Atlas hides a place in the years before it was founded or first recorded, or after it was abandoned, where a date is known.",
