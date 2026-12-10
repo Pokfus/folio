@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9545 | the title is the article |
+| `ok` | 9553 | the title is the article |
 | `redirect-variant` | 517 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 108 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 905 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 907 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
 | `none` | 1021 | nothing matched; no link |
 
-**11092 of 12481 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11102 of 12491 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (905)
+## Redirected to a differently named article — check each (907)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -436,6 +436,8 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-860` **Indian secularism** → [Secularism in India](https://en.wikipedia.org/wiki/Secularism_in_India) (from `Indian secularism`)
 - `in-867` **Scheduled Castes** → [Scheduled Castes and Scheduled Tribes](https://en.wikipedia.org/wiki/Scheduled_Castes_and_Scheduled_Tribes) (from `Scheduled Castes`)
 - `in-870` **Joint family** → [Extended family](https://en.wikipedia.org/wiki/Extended_family) (from `Joint family`)
+- `in-883` **Population of India** → [Demographics of India](https://en.wikipedia.org/wiki/Demographics_of_India) (from `Population of India`)
+- `in-885` **AYUSH** → [Ministry of Ayush](https://en.wikipedia.org/wiki/Ministry_of_Ayush) (from `AYUSH`)
 - `in-893` **Grand Anicut** → [Kallanai Dam](https://en.wikipedia.org/wiki/Kallanai_Dam) (from `Grand Anicut`)
 - `in-897` **Tree cotton** → [Gossypium arboreum](https://en.wikipedia.org/wiki/Gossypium_arboreum) (from `Tree cotton`)
 - `jp-009` **pit dwelling** → [Pit-house](https://en.wikipedia.org/wiki/Pit-house) (from `Pit dwelling`)

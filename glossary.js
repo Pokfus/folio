@@ -14593,7 +14593,17 @@ window.GLOSSARY = {
 "Midday_Meal_Scheme": "",
 "Curry": "",
 "Vegetarianism": "",
-"Sari": ""
+"Sari": "",
+"Gram_panchayat": "",
+"Urbanisation_in_India": "",
+"Demographics_of_India": "",
+"Internal_migration": "",
+"Ministry_of_Ayush": "",
+"Ayurveda": "",
+"Unani_medicine": "",
+"Chaturanga": "",
+"Durga_Puja": "",
+"Sanskritisation": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -31508,7 +31518,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Midday_Meal_Scheme": ["Mid-day Meal Scheme","Mid-Day Meal Programme"],
 "Curry": ["Curries"],
 "Vegetarianism": ["Vegetarian","Vegetarian diet"],
-"Sari": ["Saree","Saris"]
+"Sari": ["Saree","Saris"],
+"Gram_panchayat": ["Village panchayat","Gram panchayats"],
+"Urbanisation_in_India": ["Urbanization in India"],
+"Demographics_of_India": ["Population of India"],
+"Internal_migration": ["Internal migrant","Internal migrants"],
+"Ministry_of_Ayush": ["AYUSH","Ayush"],
+"Unani_medicine": ["Unani","Unani tibb","Tibb-e-Unani"],
+"Chaturanga": ["Caturanga"],
+"Durga_Puja": ["Durgotsava","Sharadotsav"],
+"Sanskritisation": ["Sanskritization"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46436,7 +46455,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Midday_Meal_Scheme": ["institution","education","food","children","india"],
 "Curry": ["food","cuisine","trade","india"],
 "Vegetarianism": ["practice","food","religion","ethics"],
-"Sari": ["object","clothing","women","textiles","india"]
+"Sari": ["object","clothing","women","textiles","india"],
+"Gram_panchayat": ["institution","politics","village","india"],
+"Urbanisation_in_India": ["concept","geography","cities","india"],
+"Demographics_of_India": ["concept","demography","society","india"],
+"Internal_migration": ["concept","demography","society","economy"],
+"Ministry_of_Ayush": ["institution","medicine","politics","india"],
+"Ayurveda": ["practice","medicine","science","india"],
+"Unani_medicine": ["practice","medicine","islam","india"],
+"Chaturanga": ["practice","games","chess","india"],
+"Durga_Puja": ["practice","religion","festival","bengal","india"],
+"Sanskritisation": ["concept","society","caste","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-10T04:28Z",
+ "generated": "2026-12-10T04:30Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9545,
-  "redirect-broader": 905,
+  "ok": 9553,
+  "redirect-broader": 907,
   "redirect-variant": 517,
   "section-redirect": 203,
   "disambiguation": 159,
@@ -97324,6 +97324,78 @@
    "answer": "Sari",
    "title": "Sari",
    "url": "https://en.wikipedia.org/wiki/Sari",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-881": {
+   "answer": "Gram panchayat",
+   "title": "Gram panchayat",
+   "url": "https://en.wikipedia.org/wiki/Gram_panchayat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-882": {
+   "answer": "Urbanisation in India",
+   "title": "Urbanisation in India",
+   "url": "https://en.wikipedia.org/wiki/Urbanisation_in_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-883": {
+   "answer": "Population of India",
+   "title": "Demographics of India",
+   "url": "https://en.wikipedia.org/wiki/Demographics_of_India",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Population of India"
+  },
+  "in-884": {
+   "answer": "Internal migration",
+   "title": "Internal migration",
+   "url": "https://en.wikipedia.org/wiki/Internal_migration",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-885": {
+   "answer": "AYUSH",
+   "title": "Ministry of Ayush",
+   "url": "https://en.wikipedia.org/wiki/Ministry_of_Ayush",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "AYUSH"
+  },
+  "in-886": {
+   "answer": "Ayurveda",
+   "title": "Ayurveda",
+   "url": "https://en.wikipedia.org/wiki/Ayurveda",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-887": {
+   "answer": "Unani medicine",
+   "title": "Unani medicine",
+   "url": "https://en.wikipedia.org/wiki/Unani_medicine",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-888": {
+   "answer": "Chaturanga",
+   "title": "Chaturanga",
+   "url": "https://en.wikipedia.org/wiki/Chaturanga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-889": {
+   "answer": "Durga Puja",
+   "title": "Durga Puja",
+   "url": "https://en.wikipedia.org/wiki/Durga_Puja",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-890": {
+   "answer": "Sanskritisation",
+   "title": "Sanskritisation",
+   "url": "https://en.wikipedia.org/wiki/Sanskritisation",
    "via": "glossary",
    "status": "ok"
   }
