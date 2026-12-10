@@ -35,15 +35,15 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1619", released: "2026-12-10T09:03Z" };
+window.FOLIO_VERSION = { v: "1.1623", released: "2026-12-10T14:33Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-10",
-    t: "Country graphs, the Atlas by year, two games retired, ten books",
+    t: "Country graphs, the Atlas by year, two games retired, 22 books",
     items: [
       "A card or glossary map that shades a state, a country or an area now opens zoomed so the whole of it <b>just fits the window</b>.",
-      "Ten new books in the Library, among them Kropotkin's and Herzen's memoirs, Gogol's <b>Dead Souls</b>, Reed's <b>Ten Days That Shook the World</b> and the <b>Tale of Igor's Campaign</b>.",
+      "22 new books in the Library, among them Jung's <b>Psychology of the Unconscious</b>, the <b>Tale of Genji</b>, Galton's <b>Hereditary Genius</b> and Köhler's <b>The Mentality of Apes</b>.",
       "The <b>What year?</b> and <b>Who is this?</b> daily games are retired for now; four games remain on the home page.",
       "On the Atlas a <b>battle</b> now appears only in its own year, as a large crossed mark with its name beside it.",
       "The Atlas hides a place in the years before it was founded or first recorded, or after it was abandoned, where a date is known.",
@@ -60,7 +60,7 @@ window.CHANGELOG = [
       "The Grand Canal's map now draws the canal as a line from Beijing to Hangzhou instead of a dot.",
       "<b>Graphs</b> on 227 World Geography country cards: a climate chart, a population pyramid, and religion and ethnic-group pies.",
       "A figure written like 3.5M km² or 57.9 million km (36 million mi) now shows in one unit system only, as your Measurements setting asks.",
-      "Cards in the <b>Flags</b> collection now explain the flag itself — its history and meaning — with its own dates and sources (50 flags so far).",
+      "Cards in the <b>Flags</b> collection now explain the flag itself — its history and meaning — with its own dates and sources (100 flags so far).",
       "Centuries are now written as numerals in card and glossary text: <b>19th-century</b>, never nineteenth-century.",
       "7 card maps now show the right year's borders, among them the Ming in 1421 and the Russian Empire at its greatest extent; 1 new map in India.",
       "The Great Wall's map now draws the wall's stretches as lines, and a China map no longer shows the Han in a year after it fell.",
