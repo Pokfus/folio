@@ -61,7 +61,8 @@ There is **no per-viewer preview switch** any more: `localStorage["folio.atlas2.
   name. **Places by year, battles in their year (2026-12-05)**: every places.js row's `years` [from, to] is GENERATED from the item's Wikidata dates (`build-places.js`,
   `lib/place-years.js`, sourced overrides in `place-years.json`; the gazetteer's card-linked settlements in the table's `years` side table), or a hand row's own
   (the Polish Corridor, 1920–1939, with a `yearsReason`); in a past year outside them the page neither marks nor names the place. A battle is marked in its own year
-  only, as the large saltire with its name in bold (`card-places.js` `battles`). `docs/atlas-v2-design.md` §7 "Places by year, battles in their year". A registry row's display name is corrected through `place-names.json` (Serbia, not Natural Earth's "Republic of Serbia"), and
+  only, as the large saltire with its name in bold (`card-places.js` `battles`). `docs/atlas-v2-design.md` §7 "Places by year, battles in their year". **Second sources (2026-12-06)**: a place Wikidata dates no
+  beginning of takes its start from `place-dates.json` (`build-place-dates.js`: the place's own card's founding row, Wikidata's earliest written record, Pleiades' minDate, CC BY 3.0 — never a start later than a card that links the place); `places.js` `how` codes the source and `attested` lists the starts that are a first attestation. §7 "Places by year: the second sources". A registry row's display name is corrected through `place-names.json` (Serbia, not Natural Earth's "Republic of Serbia"), and
   `polity-names.js` is loaded once the gazetteer is in, so the present day has those names without the history file. A province's name (`admin1`, 8.6 px)
   is clearly smaller than the smallest country's (11.2 px). Corinth's row is `manual` (its label, not Wikidata's "Ancient Corinth"); Actium's kind is `forced`
   to `site`.
