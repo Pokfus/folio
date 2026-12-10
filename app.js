@@ -14025,6 +14025,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   "Avvakum Petrov": "#78061A",
   "Vasily Kliuchevsky": "#215A24",
   "John B. Watson": "#2D1E00",
+  /* Binet and Simon (Dec 2026): a plum, 10.8 from its nearest ink (Petrie's tales), at least 25 from Watson's, the other
+     psychologist on the shelf; it reads 6.80:1 on the paper. */
+  "Alfred Binet and Théodore Simon": "#5A2A48",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. A scripture
@@ -21699,6 +21702,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          "took" at college; the Internet Archive in the front matter. */
       glossOff: ["London", "Rice", "George_C._Marshall", "John_Smith_(explorer)", "Nutrition", "Genetics", "Congo_River",
         "Dominate", "Greece", "Internet"],
+    },
+    {
+      id: "binet-simon-intelligence",
+      title: "The Development of Intelligence in Children",
+      author: "Alfred Binet and Théodore Simon",
+      written: "1905–11",
+      year: 1905,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      translator: "Elizabeth S. Kite",
+      edition: "Publications of the Training School at Vineland, New Jersey, Department of Research, no. 11; Williams & Wilkins Company, Baltimore, 1916",
+      /* A LIMITED licence: public domain in the US (1916) and wherever copyright runs life + 60 or less, since
+         Simon died in 1961 — not yet where it runs seventy. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where this translation was published in 1916. Théodore Simon died in " +
+        "1961, so it is also out of copyright in countries where copyright lasts for the author's life plus sixty " +
+        "years or less, but not yet where it lasts seventy. The text was read off three scans of the 1916 printing " +
+        "in the Internet Archive; its tables were typed from the page images, and its figures and footnotes are not " +
+        "reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/developmentofint00bineuoft",
+      chapterWord: "Chapter",
+      count: 6,
+      total: 6,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page (book-gloss-sweep, Dec 2026). NAMESAKES: W. W.
+         Ireland, the physician; Miss Florence Mateer; a child the text calls "Pig ——"; the streets of Paris named for the
+         Sambre and for Saint-Martin; Levallois-Perret (not the stone tool technique); the test "Three Words in One
+         Sentence" (not the Chinese story collections); the drawing compass of a list of objects; "evolution" as a word
+         whose sense a child is asked; Turkish (the language), a "Greek design" and the British Association. */
+      glossOff: ["Ireland", "Florence", "Pig", "Sambre", "Saint_Martin", "Levallois", "Sanyan", "Compass", "Evolution",
+        "Turkey", "Greece", "Great_Britain"],
     },
   ];
   const BOOK_BY_ID = {};

@@ -141,6 +141,10 @@ function pageBody(p, opt = {}) {
   const en = colRows.map((r) => { const ws = r.ws.filter((w) => w.x1 <= R + H * 0.4); return ws.length ? ws[ws.length - 1].x1 : r.x1; });
   R = cluster(en, 1);
   if (opt.Wpx && Math.abs(L - (R - opt.Wpx)) > H * 1.5) L = R - opt.Wpx;
+  /* `colAt` (Dec 2026, Binet and Simon): {leaf: [l, r]} — the column's edges as fractions of the page width, for a
+     page whose long rows are mostly an indented list in small type: there the edges were found on the list, and every
+     full-width row lost its first or last word to the margin. The edges are read off the neighbouring pages. */
+  if (opt.colAt && opt.colAt[p.leaf]) { L = opt.colAt[p.leaf][0] * p.w; R = opt.colAt[p.leaf][1] * p.w; }
   for (const r of rows) {
     const keep = [], marg = [];
     // a word is margin if it lies outside the column, or is separated from the column words by a wide gap at the outer side
@@ -419,6 +423,13 @@ function bookStream(pages, opt) {
         const raised = (w.y1 - w.y0) < r.h * 0.62 && (w.y1 < r.c + r.h * 0.1);
         if (isMarkTok(w.t, opt) || (raised && /^[\d*’'^®]{1,3}$/.test(w.t) && !/^[’']$/.test(w.t))) { stats.marks++; continue; }
         const t = cleanTok(w.t, opt); if (t !== w.t) stats.marks++;
+        /* `dashGap` ([lo, hi] in row heights; Dec 2026, Binet and Simon): the printer's long dash "——" for a withheld
+           surname or a blank to fill ("Larche —— does", "born in ——"), which no scan reads: a gap that wide between two
+           words of a row is set as U+2E3A, the two-em dash, for the entry to place (its `reFixes`), from leaf `dashGap[2]` on (two-column lists before it). Inert unless declared. */
+        if (opt.dashGap && p.leaf >= (opt.dashGap[2] || 0) && wi > 0 && words.length && /[A-Za-z0-9.,;:?!"'”’)]$/.test(words[words.length - 1]) && /^[A-Za-z0-9"'“‘(,.;:?)]/.test(t || "")) {
+          const g = (w.x0 - r.ws[wi - 1].x1) / r.h;
+          if (g >= opt.dashGap[0] && g <= opt.dashGap[1]) { words.push("\u2E3A"); stats.dashes = (stats.dashes || 0) + 1; }
+        }
         if (t) words.push(t);
       }
       /* `pencil` (Dec 2026, Avvakum): a copy a reader marked in the margins, whose strokes the OCR reads as |, _, /, \,

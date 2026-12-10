@@ -5004,6 +5004,13 @@
   {"ch":16,"in":"text","from":"the lord d'Aubrecieourt rescued","to":"the lord d'Aubrecicourt rescued","kind":"scan misreading","why":"c read as e; the name is d'Aubrecicourt five times elsewhere in the book"},
   {"ch":26,"in":"note","from":"Hospitallers had suceeded","to":"Hospitallers had succeeded","kind":"typo","why":"letter lost; non-word"}
  ],
+ "binet-simon-intelligence": [
+  {"ch":2,"in":"text","from":"the second degrefe it","to":"the second degree it","kind":"typo","why":"non-word; all three scans read it so, 'degree' twice in the sentence"},
+  {"ch":2,"in":"text","from":"the idot is such","to":"the idiot is such","kind":"typo","why":"non-word; all three scans read it so"},
+  {"ch":4,"in":"text","from":"was always encourrged.","to":"was always encouraged.","kind":"typo","why":"non-word; all three scans read it so"},
+  {"ch":6,"in":"text","from":"there is persumably here","to":"there is presumably here","kind":"typo","why":"non-word; all three scans read it so"},
+  {"ch":4,"in":"text","from":"tendency toes dig-nate constantly","to":"tendency to designate constantly","kind":"typo","why":"non-words; all three scans read 'toes dig- nate'"}
+ ],
  "watson-behaviorism": [
   {"ch":12,"in":"text","from":"By analyis I mean","to":"By analysis I mean","kind":"typo","why":"non-word"},
   {"ch":12,"in":"text","from":"or benavior illnesses","to":"or behavior illnesses","kind":"scan misreading","why":"letters misread; non-word"},

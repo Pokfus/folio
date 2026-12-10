@@ -3146,6 +3146,19 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   capitals even at full width. `smallNote` (a RegExp, with `smallBody`) is the first row of a note on those leaves when
   the printing opens its notes on a figure ("1 In my third lecture") — it must follow a gap. Checked by reading the
   diff (each is behind its option); `mozi`, `liezi` and `breasted-religion-and-thought` were re-fetched to confirm.
+  Binet and Simon then added two more, also inert unless declared. `dashGap` (`[min, max, fromLeaf]`, in line heights)
+  reads a wide blank between two words of a row as the printed surname dash ("Le ——, eleven years"), which no scan
+  reads; it is set as U+2E3A for the entry's `reFixes` to place. `colAt` (`{ leaf: [l, r] }`, fractions of the page)
+  fixes a page's column edges where its long rows are mostly an indented list in small type: there the edges were
+  found on the list, and every full-width row lost its first or last word to the margin ("(there were 6)" read
+  "(there 6)"). Read the edges off the neighbouring pages of the same parity, a hair outside. Binet and Simon's
+  52 tables, its two-column questionnaire and its brace lists are typed from the page images (`BINET_TABLES` in
+  fetch-book.js: a box the primary drops, an anchor, the rows); the type is the entry's, not the engine's. **A box
+  is the primary's only**: where the two other scans read the boxed rows alike, the vote puts them back as prose
+  (twice in Binet, each removed by a reFix that names it) — after boxing, search the output for the table's words.
+  A token left at the box to stop the vote was tried and dropped: the row-builder and the repairs move it. The
+  scans' single-word misreadings are `BINET_WORDS`, each checked against the third scan, which keeps the accents
+  and the li the other two read as h.
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 
