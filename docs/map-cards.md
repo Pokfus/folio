@@ -94,6 +94,7 @@ dot, and the honest accessibility limitation.
     **`undatable` should NOT be set on one** — Timeline is behind that filter and can never reach it.
   · **THE FIT IS READ OFF THE SHAPE**, centred on Natural Earth's published label point and zoomed so the
     longest side fills a little over half the window, with `map.zoom` as an override no shipped card needs.
+    (2026-12-10: the engine window now opens JUST FITTING the shape in its width and height — `fitView`, docs/atlas-v2-card-windows.md "The opening view just fits".)
     Fifty hand-tuned numbers would be fifty things to keep right. Two subtleties: the fit is taken from the
     rings NEAR the label point (`nearRings`, ±25°), or **Alaska's bbox spans the antimeridian and it opens on
     the whole planet** — while every ring is still SHADED, or the Aleutians drop out of Alaska — and

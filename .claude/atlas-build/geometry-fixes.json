@@ -64,6 +64,30 @@
    "addKm2": 18085.9,
    "rows": {"91..105":"f56781e4ff921c60237f8599d6976513c40174133712ac733306067fd512afef","106..113":"38b2cdab7027c58cfeddf358f4bd3be9795bf179abc14e815228a6786d1c01fd","114..116":"4d58bef9dee7e22184af3423c79fa6da52d9197cfa3a00aaa010a493aa6a3117","117..126":"4f31953e9d955b691759634ced9b340a96f73c08f64e7504aee9f99e2029371a","127..153":"0eb99fd4d179c723f2716db46a04e48ccea0f1587831f0fe0b9ce8808f343ee0","154..160":"bf5f9b640dd4399179ee1a7976db56d295f8b8217664ed991e679e4545ecf736","161..164":"df00c28056f92ef4b870e9cdf37655f68003edb9d2b27096d8728692351fcc9f","165..183":"8d6eb4b9ff41cfe4ccf1b8f182981845e6337938bd8afe182046c3098af56070","184..196":"82e793792ddb0cfdba8f631be5c72246cfd20ef1eab43d512ca9bb2341fbde68","197..206":"2778e70918d139eeb195616685a6ed1922555d3e1fd99cea4918f618097aa7dc"},
    "pins": {"awmc-roman-extent-117":"1ddd9ac15006e8b9ffd4d185d0302295c3d7c321e9bc8ae3fd627e12d128ba29","awmc-roman-extent-200":"b1517aa96d43547925985069f8beefa761c361cad5986d35c7d607e86821527d"}
+  },
+  {
+   "id": "rome-samosata",
+   "series": "rome",
+   "name": "Roman Empire",
+   "years": [78,113],
+   "date": "2026-12-10",
+   "what": "Roman Empire, 78–113 CE: the part of Cliopatria's Osroene row (78–113) that lies west of the Euphrates round Samosata, the capital of Commagene, is added to the Empire's rows; where the two overlap it is the Empire's.",
+   "why": "Cliopatria v0.2.0 ends Commagene in 77 and draws the Kingdom of Osroene across the Euphrates for 78–113, so Samosata (38.52 E, 37.52 N) and the land north-west of it lie in Osroene while the rest of Commagene is Roman (finding A1c of the year audits of 100 and 99 CE). Commagene was annexed by Rome in Vespasian's fourth year (72 CE) and Samosata taken; Josephus places the city on the Euphrates and has the king's sons flee 'over Euphrates' to Parthia, so the river was the line. The area is Cliopatria's own Osroene polygon cut by Natural Earth's Euphrates centreline (public domain) inside a box whose sides do not meet the lobe; no vertex is drawn. It is applied to every Roman row of 78–113, the years of the Osroene row. Samosata itself lies 0.38 km west of the centreline, which runs through the Atatürk reservoir that now covers the site: the line is generalised, so the city's own margin is small.",
+   "evidence": [
+    "Cliopatria v0.2.0 (the pinned source), row Name=\"Kingdom of Osroene\" 78–113 holds Samosata; rows Name=\"Roman Empire\" 78–83, 84–90, 91–105 and 106–113 do not; rows 114–116 and 117–126 do",
+    "Josephus, The Jewish War 7.7.1–2 (tr. W. Whiston, public domain): 'Samoseta, the capital of Commagene, lies upon Euphrates' — https://www.gutenberg.org/cache/epub/2850/pg2850.txt (read 2026-12-10)",
+    "Wikidata Q332137 (Kingdom of Commagene), dissolved (P576) 72 — https://www.wikidata.org/wiki/Q332137",
+    "Natural Earth 10m rivers and lake centrelines (pinned as ne-10m-rivers, public domain): the parts named 'Euphrates' and 'Firat' (rivernum 62, river and lake centrelines)",
+    "docs/atlas-year-audits/99.md and 100.md finding A1c; docs/atlas-v2-border-audit.md §8"
+   ],
+   "licence": "Natural Earth is in the public domain. Cliopatria is CC BY 4.0, which permits adaptation with attribution; the adaptation is named in history.bin's header and on the Sources and credits page.",
+   "derive": {"row":{"name":"Kingdom of Osroene","from":78,"to":113},"side":{"source":"ne-10m-rivers","names":"^(Euphrates|Firat)$","keep":[38,37.85]},"box":[38,37.38,39.1,37.85],"rowSha":"90c2b8fbe8edd79e305ff93ae6dd61fd8dffb584ce2b03159f8e16987be1ec49"},
+   "over": ["osroene"],
+   "check": {"point":[38.52,37.52],"name":"Samosata","minInsideM":300,"minAddKm2":200,"maxAddKm2":3000},
+   "add": [[38.0596,37.43667],[38.06553,37.43688],[38.09448,37.45356],[38.1084,37.44094],[38.12549,37.43378],[38.17017,37.4256],[38.17505,37.42263],[38.17666,37.41376],[38.18018,37.41193],[38.18564,37.41291],[38.18823,37.41506],[38.19004,37.41718],[38.19312,37.41816],[38.19717,37.42365],[38.19678,37.43581],[38.198,37.44802],[38.20674,37.45356],[38.2499,37.44855],[38.26572,37.45446],[38.27197,37.47643],[38.28262,37.477],[38.3269,37.4903],[38.34082,37.49445],[38.37231,37.48395],[38.49487,37.50068],[38.51538,37.5111],[38.57529,37.56154],[38.58789,37.57954],[38.59736,37.58351],[38.64561,37.62421],[38.86836,37.65148],[38.81846,37.68093],[38.80039,37.69704],[38.8207,37.70673],[38.82275,37.70454],[38.83594,37.69477],[38.84121,37.69245],[38.84937,37.6933],[38.85605,37.69567],[38.86108,37.69819],[38.86475,37.69929],[38.86924,37.70314],[38.875,37.71047],[38.88242,37.71491],[38.89966,37.70624],[38.9082,37.70624],[38.91641,37.70905],[38.9231,37.71357],[38.91144,37.72381],[38.34909,37.77074],[38.33298,37.64175]],
+   "addKm2": 1154.6,
+   "rows": {"78..83":"f3fd6bc7710f009d1fb7110d29aa45ef96b4865b558dba83161aecf54699546d","84..90":"6285cb4bf5d139bc10561fec37c493e58bff6d9393eb777968419b404df9952d","91..105":"f56781e4ff921c60237f8599d6976513c40174133712ac733306067fd512afef","106..113":"38b2cdab7027c58cfeddf358f4bd3be9795bf179abc14e815228a6786d1c01fd"},
+   "pins": {"ne-10m-rivers":"a6fc02f8d663a0cb451b2564fbc361174410cd65d14c59d11ffb870ebb8c8566"}
   }
  ]
 }

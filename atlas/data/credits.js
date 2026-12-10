@@ -7,9 +7,9 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-10T03:54:07.074Z",
+ "generated": "2026-12-10T07:26:05.256Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
- "filesRead": 689,
+ "filesRead": 690,
  "sources": [
   {
    "id": "awmc-roman-extent-117",
@@ -162,12 +162,18 @@ window.ATLAS_CREDITS = {
        "date": "2026-12-06",
        "what": "Roman Empire, 91–206 CE: the Nile valley south of Syene that both AWMC extents (117 and 200 CE) draw as Roman, down to Hiera Sykaminos (about 23.0° N), is added to the Empire’s rows; where it overlaps Cliopatria’s Kingdom of Kush the land is the Empire’s.",
        "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "rome",
+       "date": "2026-12-10",
+       "what": "Roman Empire, 78–113 CE: the part of Cliopatria's Osroene row (78–113) that lies west of the Euphrates round Samosata, the capital of Commagene, is added to the Empire's rows; where the two overlap it is the Empire's.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
       }
      ],
      "files": [
       {
        "path": "atlas/data/borders/",
-       "count": 14
+       "count": 15
       },
       {
        "path": "atlas/data/card-faces.js",
@@ -357,7 +363,7 @@ window.ATLAS_CREDITS = {
       },
       {
        "path": "atlas/data/borders/",
-       "count": 14
+       "count": 15
       },
       {
        "path": "atlas/data/card-faces.js",
@@ -614,6 +620,26 @@ window.ATLAS_CREDITS = {
        "count": 1
       },
       {
+       "path": "atlas/data/history-wars.bin",
+       "count": 1
+      },
+      {
+       "path": "atlas/data/history-wars.bin.js",
+       "count": 1
+      },
+      {
+       "path": "atlas/data/history-ww2.bin",
+       "count": 1
+      },
+      {
+       "path": "atlas/data/history-ww2.bin.js",
+       "count": 1
+      },
+      {
+       "path": "atlas/data/history.bin",
+       "count": 1
+      },
+      {
        "path": "atlas/data/water.bin",
        "count": 1
       },
@@ -716,7 +742,7 @@ window.ATLAS_CREDITS = {
       },
       {
        "path": "atlas/data/borders/",
-       "count": 14
+       "count": 15
       },
       {
        "path": "atlas/data/gazetteer.js",
