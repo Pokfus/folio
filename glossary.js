@@ -14675,7 +14675,13 @@ window.GLOSSARY = {
 "International_Association_for_the_Study_of_Pain": "",
 "SCN9A": "",
 "JPL_Small-Body_Database": "",
-"Vera_C._Rubin_Observatory": ""
+"Vera_C._Rubin_Observatory": "",
+"Buffalo,_New_York": "",
+"Dutch_West_India_Company": "",
+"Great_Lakes": "",
+"Manhattan": "",
+"Peter_Minuit": "",
+"Rochester,_New_York": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21759,7 +21765,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Frederick_Hamilton-Temple-Blackwood,_1st_Marquess_of_Dufferin_and_Ava": "1826–1902",
 "Permian": "c. 298.9 – 251.9 million years ago",
 "Sciurumimus": "2012",
-"ICD-11": "2019"
+"ICD-11": "2019",
+"Dutch_West_India_Company": "1621",
+"Peter_Minuit": "c. 1585 – 1638"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31671,7 +31679,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "International_Association_for_the_Study_of_Pain": ["IASP"],
 "SCN9A": ["NaV1.7"],
 "JPL_Small-Body_Database": ["Small-Body Database"],
-"Vera_C._Rubin_Observatory": ["Vera Rubin Observatory","Rubin Observatory"]
+"Vera_C._Rubin_Observatory": ["Vera Rubin Observatory","Rubin Observatory"],
+"Dutch_West_India_Company": ["West India Company"],
+"Manhattan": ["Manhattan Island"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46681,7 +46691,13 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "International_Association_for_the_Study_of_Pain": ["institution","science","medicine","pain"],
 "SCN9A": ["concept","science","genetics","pain","neuroscience"],
 "JPL_Small-Body_Database": ["text","science","astronomy","asteroids"],
-"Vera_C._Rubin_Observatory": ["institution","science","astronomy","telescope"]
+"Vera_C._Rubin_Observatory": ["institution","science","astronomy","telescope"],
+"Buffalo,_New_York": ["place","city","geography","new york","united states"],
+"Dutch_West_India_Company": ["institution","company","trade","history","netherlands","colonial america","new york"],
+"Great_Lakes": ["place","lake","geography","north america","united states","canada"],
+"Manhattan": ["place","island","geography","new york","united states"],
+"Peter_Minuit": ["person","history","colonial america","netherlands","new york","united states"],
+"Rochester,_New_York": ["place","city","geography","new york","united states"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
