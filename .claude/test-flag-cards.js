@@ -22,8 +22,8 @@
 //  · CROPPING. Flags run 1:1 to 11:28 and Nepal's is not a rectangle, so a frame that fills rather than
 //    contains cuts the canton off the flags that most need it — and a cropped flag is still a picture of
 //    a flag, so nothing looks broken.
-//  · THE TWINNING. `fl-NNN` copies `gw-NNN`'s whole answer side, and a correction made to one and not
-//    the other leaves BOTH cards rendering perfectly while saying different things about one country.
+//  · THE TWINNING. `fl-NNN` copies `gw-NNN`'s term, figures grid and rating; its background, citations
+//    and date line are the FLAG's own since 2026-12-10 (its history and meaning, on request).
 //    `check-flag-twins.js` is the standing report; this asserts the rule itself holds today.
 //  · THE POOL. A flag card in a text-only game is a question whose answer term has a picture the game
 //    cannot show, and a card missing from a pool is a game that simply never deals it.
@@ -95,10 +95,13 @@ const server = http.createServer((req, res) => {
     const t = byId.get("gw-" + c.id.slice(3));
     ok(c.id + ": its World Geography twin exists", !!t, "gw-" + c.id.slice(3));
     if (t) {
-      ok(c.id + ": …and the background is the twin's, word for word", String(c.abstract || "") === String(t.abstract || ""));
-      ok(c.id + ": …and so are the citations", JSON.stringify(c.sources || []) === JSON.stringify(t.sources || []));
-      ok(c.id + ": …and the figures grid", JSON.stringify(c.facts || []) === JSON.stringify(t.facts || []));
-      ok(c.id + ": …and the date line", String(c.answerDate || "") === String(t.answerDate || ""));
+      /* THE BACKGROUND IS THE FLAG'S OWN (2026-12-10, on request): its history and meaning, its own
+         citations and its own adoption dates, opening "The flag of <b>X</b>". Until every card is rewritten
+         an unrewritten one still carries its twin's background, citations and date line whole. */
+      const own = /^The flag of (the )?<b>/.test(String(c.abstract || ""));
+      const copied = String(c.abstract || "") === String(t.abstract || "") && JSON.stringify(c.sources || []) === JSON.stringify(t.sources || []) && String(c.answerDate || "") === String(t.answerDate || "");
+      ok(c.id + ": …and the background is the flag's own, or (not yet rewritten) the twin's whole", own || copied, String(c.abstract || "").slice(0, 60));
+      ok(c.id + ": …and the figures grid is the twin's", JSON.stringify(c.facts || []) === JSON.stringify(t.facts || []));
       ok(c.id + ": …and the same flag file", String(fl.src) === String((t.answerFlag || {}).src || ""));
       /* the difficulty rates how well known the ANSWER TERM is, and the term is the same country, so the
          number is the same number — it does NOT rate how hard the flag is to recognise */

@@ -44493,7 +44493,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "Korean", "Hindi", "Sanskrit", "Thai", "Vietnamese", "Indonesian", "Catalan", "Basque", "Galician",
     "Estonian", "Latvian", "Lithuanian", "Slovak", "Slovene", "Albanian", "Armenian", "Georgian",
   ];
-  const SRC_LANG_RX = new RegExp("\\[in (" + SRC_LANG_NAMES.join("|") + ")\\]", "g");
+  /* ANY LANGUAGE MAY BE DECLARED (2026-12-10, on request: "sources in all languages are allowed, though
+     English is preferred"). The enumerated list above refused Malay and Malagasy, so a source in either had
+     to be dropped. The marker now takes any language NAME — one or two capitalised words ("Malay", "Old
+     Norse") — and SRC_LANG_NAMES stays only as the common names a tool may suggest. A typo is now a chip
+     with the typo in it, which is visible and fixable rather than a source refused. `.claude/src-langs.js`
+     slices SRC_LANG_NAME_PAT out of here, so the tools accept exactly what this draws. */
+  const SRC_LANG_NAME_PAT = "[A-Z][A-Za-z\u00C0-\u024F'-]+(?: [A-Z][A-Za-z\u00C0-\u024F'-]+)?";
+  const SRC_LANG_RX = new RegExp("\\[in (" + SRC_LANG_NAME_PAT + ")\\]", "g");
   // one text-node walk, one replacement rule — used for the URLs and then for the access chips
   function replaceInSrcText(li, rx, make, skipInsideLink) {
     const walk = document.createTreeWalker(li, NodeFilter.SHOW_TEXT, null);

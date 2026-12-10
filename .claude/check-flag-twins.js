@@ -23,8 +23,14 @@
  *
  * WHAT IT CHECKS
  *   1. Every shipped `fl-NNN` has a `gw-NNN`, and vice versa where the twin carries a flag.
- *   2. The COPIED fields are byte-identical: answer, answerText, answerDate, abstract, sources, facts,
- *      difficulty, category.
+ *   2. The COPIED fields are byte-identical: answer, answerText, facts, difficulty, category — and, for a
+ *      Draw card against its Flags twin, answerDate, abstract and sources as well.
+ *
+ * THE BACKGROUND IS THE FLAG'S OWN SINCE 2026-12-10 (on request: "rewrite all the background sections to
+ * give the history and meaning of the flag specifically"). An `fl-` card's abstract, sources and date line
+ * are no longer `gw-NNN`'s — they are the flag's history and meaning, with the flag's own citations and
+ * adoption dates — so the gw → fl link compares only the term, the figures grid and the rating. The fl → fd
+ * link still copies the whole answer side, so a correction to a FLAG background travels to its Draw twin.
  *   3. The two fields that legitimately differ, differ CORRECTLY: `answerFlag.src` and `.credit` are the
  *      same file and the same credit, `.alt` is NOT the twin's and does not name the answer, and `tags`
  *      is the twin's tags plus `flag`.
@@ -38,6 +44,9 @@ const { loadCards } = require("./card-io.js");
 
 const COPY = ["answer", "answerText", "answerDate", "abstract", "difficulty", "category"];
 const DEEP = ["sources", "facts"];
+// gw → fl: the flag's background, citations and date line are its own (2026-12-10), so they are not compared
+const GW_COPY = ["answer", "answerText", "difficulty", "category"];
+const GW_DEEP = ["facts"];
 const verbose = process.argv.includes("--verbose");
 
 const cards = loadCards().cards;
@@ -57,11 +66,11 @@ for (const c of flags) {
   const t = byId.get(twinId);
   if (!t) { note(c.id, "no twin", twinId + " is not in data.js"); continue; }
 
-  for (const f of COPY) {
+  for (const f of GW_COPY) {
     const a = c[f] == null ? "" : String(c[f]), b = t[f] == null ? "" : String(t[f]);
     if (a !== b) note(c.id, "`" + f + "` differs from " + twinId, first(a, b));
   }
-  for (const f of DEEP) {
+  for (const f of GW_DEEP) {
     const a = JSON.stringify(c[f] == null ? [] : c[f]), b = JSON.stringify(t[f] == null ? [] : t[f]);
     if (a !== b) note(c.id, "`" + f + "` differs from " + twinId, first(a, b));
   }
