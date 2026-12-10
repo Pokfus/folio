@@ -11972,3 +11972,56 @@ body.night .ls-seg button[aria-pressed="true"]{color:var(--paper);}
 }
 @keyframes lsSheetIn{from{transform:translateY(40px); opacity:0;} to{transform:none; opacity:1;}}
 @media (prefers-reduced-motion:reduce){ .ls-sheet:not([hidden]){animation:none;} }
+
+/* ---------- THE GRAPHS SECTION (2026-12-10, on request) — a country card's climate, population pyramid, religion and
+   ethnic groups, right above the Sources (app.js cardGraphsHTML / mountCardGraphs). One column on a phone, two from
+   about 560 px of card; every chart is an SVG scaled to its cell, so nothing overflows. The hues are the categorical
+   chart palette in fixed order (validated light and dark), the residual groups ("Other", "Unspecified") grey. */
+.card-graphs{margin:22px 0 0; padding-top:12px; border-top:1px solid var(--rule);
+  --cg1:#257de0; --cg2:#f47230; --cg3:#00b894; --cg4:#f2a600; --cg5:#ee7fac; --cg6:#008a17; --cg7:#6a4ce2; --cg8:#ec4647;
+  --cgg0:#9a96ad; --cgg1:#bdb9cc; --cgg2:#d6d3e0;}
+body.night .card-graphs{--cg1:#338ced; --cg2:#e76624; --cg3:#00a888; --cg4:#d28e05; --cg5:#e24d8b; --cg6:#0aac23; --cg7:#9887ef; --cg8:#eb6263;
+  --cgg0:#6f6a88; --cgg1:#57526f; --cgg2:#45415b;}
+.card-graphs > .label{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.13em; text-transform:uppercase; color:var(--ink-soft); display:block; margin:0 0 10px; opacity:1; font-weight:400;}
+.card-graphs .cg-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap:12px;}
+.card-graphs .cg-grid[aria-busy="true"]{min-height:120px;}
+.cg-fig{position:relative; container-type:inline-size; margin:0; padding:12px 12px 10px; border:1px solid var(--rule); border-radius:10px; background:var(--card); display:flex; flex-direction:column; min-width:0;}
+.cg-fig figcaption{display:flex; flex-direction:column; gap:2px; margin:0 0 8px;}
+.cg-title{font-family:var(--display); font-weight:600; font-size:calc(15px * var(--fs)); color:var(--ink); line-height:1.25;}
+.cg-sub{font-size:calc(12px * var(--fs)); color:var(--ink-soft); line-height:1.4;}
+.cg-src{margin:auto 0 0; padding-top:8px; font-size:calc(10.5px * var(--fs)); color:var(--ink-faint); line-height:1.35;}
+.cg-svg{display:block; width:100%; height:auto; overflow:visible;}
+.cg-ax{font-family:var(--mono); font-size:8.5px; fill:var(--ink-faint);}
+.cg-unit{fill:var(--ink-soft);}
+.cg-grid-l{stroke:var(--rule); stroke-width:.6;}
+.cg-base{stroke:var(--ink-faint); stroke-width:.8;}
+.cg-line{fill:none; stroke-width:2; stroke-linejoin:round; stroke-linecap:round;}
+.cg-dot{stroke:var(--card); stroke-width:1.2;}
+.cg-hit{fill:transparent; cursor:default;}
+.cg-hit.cg-on{fill:color-mix(in srgb, var(--ink) 7%, transparent);}
+.cg-c1{fill:var(--cg1);} .cg-c2{fill:var(--cg2);} .cg-c3{fill:var(--cg3);} .cg-c4{fill:var(--cg4);}
+.cg-c5{fill:var(--cg5);} .cg-c6{fill:var(--cg6);} .cg-c7{fill:var(--cg7);} .cg-c8{fill:var(--cg8);}
+.cg-g0{fill:var(--cgg0);} .cg-g1{fill:var(--cgg1);} .cg-g2{fill:var(--cgg2);}
+circle.cg-c1[fill="none"]{stroke:var(--cg1);}
+.cg-s2{stroke:var(--cg2);}
+.cg-seg{stroke:var(--card); stroke-width:1.5; stroke-linejoin:round; cursor:default; transition:opacity .15s;}
+.cg-donut:hover .cg-seg:not(.cg-on), .cg-donut:has(.cg-on) .cg-seg:not(.cg-on){opacity:.55;}
+.cg-key{display:flex; flex-wrap:wrap; gap:4px 14px; margin:0 0 6px; font-size:calc(11.5px * var(--fs)); color:var(--ink-soft);}
+.cg-key span{display:inline-flex; align-items:center; gap:6px;}
+.cg-key .cg-key-r{margin-left:auto; color:var(--ink-faint);}
+.cg-sw{display:inline-block; width:10px; height:10px; border-radius:3px; flex:0 0 auto;}
+.cg-sw.cg-c1{background:var(--cg1);} .cg-sw.cg-c2{background:var(--cg2);} .cg-sw.cg-c3{background:var(--cg3);} .cg-sw.cg-c4{background:var(--cg4);}
+.cg-sw.cg-c5{background:var(--cg5);} .cg-sw.cg-c6{background:var(--cg6);} .cg-sw.cg-c7{background:var(--cg7);} .cg-sw.cg-c8{background:var(--cg8);}
+.cg-sw.cg-g0{background:var(--cgg0);} .cg-sw.cg-g1{background:var(--cgg1);} .cg-sw.cg-g2{background:var(--cgg2);}
+.cg-sw-line{height:2px; width:14px; border-radius:1px;}
+.cg-pie-body{display:flex; align-items:center; gap:14px;}
+.cg-pie-body .cg-donut{width:118px; flex:0 0 118px;}
+.cg-legend{list-style:none; margin:0; padding:0; flex:1 1 auto; min-width:0; display:flex; flex-direction:column; gap:3px; font-size:calc(12px * var(--fs));}
+.cg-legend li{display:flex; align-items:center; gap:7px; min-width:0; padding:1px 4px; margin:0 -4px; border-radius:5px; cursor:default;}
+.cg-legend li.cg-on{background:color-mix(in srgb, var(--ink) 7%, transparent);}
+.cg-legend .cg-lab{flex:1 1 auto; min-width:0; color:var(--ink); line-height:1.3; overflow-wrap:anywhere;}
+.cg-legend .cg-pct{font-family:var(--mono); font-size:calc(11px * var(--fs)); color:var(--ink-soft); font-variant-numeric:tabular-nums; flex:0 0 auto;}
+/* a narrow cell stacks the legend under the donut */
+@container (max-width:290px){ .cg-pie-body{flex-direction:column; align-items:stretch;} .cg-pie-body .cg-donut{align-self:center;} }
+.cg-tip{position:absolute; z-index:5; pointer-events:none; padding:6px 9px; border-radius:7px; background:var(--ink); color:var(--card); font-size:calc(12px * var(--fs)); line-height:1.4; white-space:nowrap; box-shadow:0 4px 14px rgba(0,0,0,.18);}
+.cg-tip b{font-weight:600;}

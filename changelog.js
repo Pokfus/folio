@@ -35,12 +35,12 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1612", released: "2026-12-10T05:20Z" };
+window.FOLIO_VERSION = { v: "1.1613", released: "2026-12-10T05:46Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-10",
-    t: "The Atlas by year; two daily games retired; ten books; 100 India cards",
+    t: "Country graphs, the Atlas by year, two games retired, ten books",
     items: [
       "Ten new books in the Library, among them Kropotkin's and Herzen's memoirs, Gogol's <b>Dead Souls</b>, Reed's <b>Ten Days That Shook the World</b> and the <b>Tale of Igor's Campaign</b>.",
       "The <b>What year?</b> and <b>Who is this?</b> daily games are retired for now; four games remain on the home page.",
@@ -51,7 +51,13 @@ window.CHANGELOG = [
       "Around 100 CE Rome's border on the Atlas reaches the Rhine's mouth and Lower Nubia, and a small island belongs to the state around it.",
       "<b>Find it</b> skips a past state whose land the map gives to another that year (Han in 7 CE, held by Xin) and deals the next one.",
       "On a computer or tablet the <b>Atlas</b> now fills the whole page below the menu, as it already did on a phone.",
-      "<b>100 new India cards</b> across Buddhism and Jainism, India's other faiths, caste and society, and the economy, with 92 new glossary terms."
+      "<b>100 new India cards</b> across Buddhism and Jainism, India's other faiths, caste and society, and the economy, with 92 new glossary terms.",
+      "226 new glossary terms and better links on geography, history and science cards.",
+      "New pictures on 16 geography, history and science cards, and the Gobi Desert's box gives its highest point and average temperature.",
+      "An Ancient Greece card's map now points at Mount Olympus.",
+      "The Grand Canal's map now draws the canal as a line from Beijing to Hangzhou instead of a dot.",
+      "<b>Graphs</b> on 227 World Geography country cards: a climate chart, a population pyramid, and religion and ethnic-group pies.",
+      "A figure written like 3.5M km² now shows in one unit system only, as your Measurements setting asks."
     ],
   },
   {

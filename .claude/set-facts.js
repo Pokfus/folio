@@ -86,7 +86,7 @@ for (const [id, facts] of Object.entries(batch.cards)) {
   /* …AND SO DOES A PHYSICAL GEOGRAPHY CARD (Oct 2026): the United States water and mountains decks
      (geo-801+, geo-901+) are text cards with a locator, not map cards, and carry the same four-row grid
      (docs/geography-card-plan.md "The facts grid for these decks"), so they take the map card's bounds. */
-  const physical = /^geo-[89]\d\d$/.test(id) && !!card.locator;
+  const physical = /^(geo|gw|gc|gru|gin)-[3-9]\d\d$/.test(id) && !!card.locator;
   const kind = card.map || physical ? "map" : (card.artwork === true ? "artwork" : null);
   if (!kind) die(id + ": neither a map card, a physical geography card nor an artwork card — `facts` is those formats' figures grid");
   if (!Array.isArray(facts) || !facts.length) die(id + ": facts must be a non-empty array of [label, value]");
