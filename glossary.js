@@ -31403,7 +31403,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Poor_Richard's_Almanack": ["Poor Richard's Almanac"],
 "Swami_Vivekananda": ["Vivekananda","Narendranath Datta"],
 "Talmud": ["Babylonian Talmud"],
-"The_Descent_of_Man,_and_Selection_in_Relation_to_Sex": ["The Descent of Man"],
+"The_Descent_of_Man,_and_Selection_in_Relation_to_Sex": ["The Descent of Man","Descent of Man"],
 "The_Elder_Scrolls_V:_Skyrim": ["Skyrim"],
 "The_Empire_Strikes_Back": ["Star Wars: The Empire Strikes Back"],
 "The_Historian's_Craft": ["Apologie pour l'histoire","Métier d'historien"],
@@ -31577,7 +31577,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Marquis_de_Lafayette": ["Lafayette","Gilbert du Motier, Marquis de Lafayette"],
 "Mumbai": ["Bombay"],
 "Circus_Maximus": ["Circus"],
-"Treaty_of_Nystad": ["Nystad"]
+"Treaty_of_Nystad": ["Nystad"],
+"On_the_Origin_of_Species": ["Origin of Species"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

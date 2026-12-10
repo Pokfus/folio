@@ -22285,7 +22285,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const U_IN_RX = /\d\s*in\.?\s*$/i;
   /* …AND A BARE "mi" AFTER A FIGURE IS MILES (2026-12-05, on request: cnh-512's "a little over 1 kilometre (0.6 mi)" showed both figures; 172 brackets of the corpus
      end in "<number> mi", all of them miles). The same shape as the inches rule: the figure, the abbreviation, the end of the bracket. */
-  const U_MI_RX = /\d\s*(?:sq\.?\s*)?mi\.?\s*$/i;
+  /* …and after a scale word too (2026-12-10, on request: astro-112's "57.9 million km (36 million mi)" showed both figures in its number section) */
+  const U_MI_RX = /(?:\d|\b(?:thousand|million|billion))\s*(?:sq\.?\s*)?mi\.?\s*$/i;
   function isImperialParen(s) { return U_ONLY_RX.test(s) && (U_HAS_IMP_RX.test(s) || U_IN_RX.test(s) || U_MI_RX.test(s)) && U_HAS_NUM_RX.test(s); }
   // plain text in, plain text out — never HTML: this runs on text NODES, so a tag can never be inside a match
   function unitizeText(text, imperial) {
