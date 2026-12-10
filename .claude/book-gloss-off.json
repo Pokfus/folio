@@ -997,6 +997,21 @@
    "offIn": [
    ]
   },
+  "herberstein-notes-upon-russia": {
+   "off": [
+    ["Antipater", "the governor who crucified St. Andrew in the Peloponnesus, in the Russian annals — not Alexander's general"],
+    ["Battle_of_Heraclea", "Heraclea on the Black Sea, a city reached by a Russian prince — not the battle of 280 BCE"],
+    ["Earth", "the Girdle of the Earth, the Russian name of the Ural mountains — not the planet"],
+    ["Helen_of_Troy", "Olga, who took the name Helen at her baptism — not Helen of Troy"],
+    ["Israel", "the biblical people Israel in a coronation prayer — not the modern state"],
+    ["Latins", "the Latin-writing peoples of the West — not the ancient people of Latium"],
+    ["Marcus_Atilius_Regulus", "the regulus, the petty king, of the Kazan army — not the Roman consul"],
+    ["St._Paul", "the apostle Paul — not the capital of Minnesota"],
+    ["Starets", "Starosta, a Lithuanian governor, rendered Elder — not a monastic elder"]
+   ],
+   "offIn": [
+   ]
+  },
   "herodotus-histories": {
    "off": [
     ["Abydos,_Egypt", "every Abydos here is the town on the Hellespont where Xerxes bridged the strait (Daphnis of Abydos, Bisaltes of Abydos, the march to Abydos) — not the Egyptian "],
