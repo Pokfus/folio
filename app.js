@@ -14024,6 +14024,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   "igor-tale": "#57002A",
   "Avvakum Petrov": "#78061A",
   "Vasily Kliuchevsky": "#215A24",
+  /* Dec 2026, adding Okakura's Book of Tea, Waley's Pillow-Book and Itō's Commentaries: the same sweep, each taken with
+     the one before it counted, and each held 19 or more from the other Japanese books (the Kojiki and each other).
+     Okakura's tea brown stands 11.0 from its nearest ink and reads 9.82:1; Sei Shōnagon's plum 10.7, 6.85:1; Itō's
+     dark olive 10.2, 6.86:1, 19.9 from the nearest Japanese book. */
+  "Okakura Kakuzō": "#2F1C01",
+  "Sei Shōnagon": "#5A2948",
+  "Itō Hirobumi": "#373D19",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. A scripture
@@ -21057,6 +21064,88 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 181,
       total: 181,
+    },
+    {
+      id: "sei-shonagon-pillow-book",
+      title: "The Pillow-Book of Sei Shōnagon",
+      author: "Sei Shōnagon",
+      translator: "Arthur Waley",
+      written: "c. 995–1002 CE",
+      year: 995,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Waley's notes, 1928
+      glossUntil: 1928,
+      edition: "The Pillow-Book of Sei Shonagon, translated by Arthur Waley, George Allen & Unwin, London, 1928",
+      /* Waley d. 1966: public domain in the US (published before 1931), in copyright to the end of 2036 under life
+         plus 70. Two scans of the one typesetting (London 1928, Boston 1929) voted word by word. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States. Sei Shōnagon wrote the Pillow-Book about the year 1000; Arthur Waley's " +
+        "translation of about a quarter of it was published in London in 1928 and in Boston in 1929, and is in the " +
+        "public domain in the United States as a work published before 1931. Waley died in 1966, so the translation " +
+        "remains in copyright until the end of 2036 in countries that protect a work for 70 years after its author's " +
+        "death. The text is read from the Internet Archive's scans of both printings. The dedication, the tables " +
+        "comparing the translation with the original and Waley's footnotes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/pillowbookofseis00seis_0",
+      /* NO `origLang`: no Japanese text is shipped. Waley's Preliminary Notes and his seven chapters, his own
+         commentary running between the extracts. */
+      chapterWord: "Part",
+      count: 8,
+      total: 8,
+    },
+    {
+      id: "okakura-book-of-tea",
+      title: "The Book of Tea",
+      author: "Okakura Kakuzō",
+      written: "1906",
+      year: 1906,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "Philosophy",
+      glossUntil: 1906,
+      /* NO `translator`: written in English. */
+      edition: "The Book of Tea, by Okakura-Kakuzo, G. P. Putnam's Sons, London and New York, 1906 (copyright 1906 by Fox, Duffield & Company)",
+      /* Okakura d. 1913; Wikisource's validated transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Okakura Kakuzō wrote The Book of Tea in English and published it in 1906; he died in 1913, so it " +
+        "is out of copyright in the United States and wherever the term is the author's life plus 70 or 80 years. The " +
+        "text is the Wikisource transcription of the 1906 printing issued by G. P. Putnam's Sons. The dedication and the " +
+        "table of contents are not reproduced.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Book_of_Tea",
+      /* NO `origLang`. The seven chapters. */
+      chapterWord: "Chapter",
+      count: 7,
+      total: 7,
+    },
+    {
+      id: "ito-commentaries-constitution",
+      title: "Commentaries on the Constitution of the Empire of Japan",
+      author: "Itō Hirobumi",
+      translator: "Itō Miyoji",
+      written: "1889",
+      year: 1889,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "Law and politics",
+      glossUntil: 1889,
+      edition: "Commentaries on the Constitution of the Empire of Japan, by Count Hirobumi Ito, translated by Miyoji Ito, Igirisu-Horitsu Gakko, Tokyo, 1889",
+      /* Itō d. 1909, Miyoji d. 1934; one witness, Nagoya University's JALII scan of the 1889 printing. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Itō Hirobumi's Commentaries were translated into English by Itō Miyoji and published in Tokyo " +
+        "in 1889. Itō Hirobumi died in 1909 and Itō Miyoji in 1934, so the book is out of copyright in the United States " +
+        "and wherever the term is the author's life plus 70 or 80 years. The text is read from the scan of the 1889 " +
+        "printing made by Nagoya University's Japanese Law Information Infrastructure. The publisher's notice, the " +
+        "footnotes and the texts of the other laws printed in the Appendix are not reproduced.",
+      sourceName: "Nagoya University (JALII)",
+      sourceUrl: "https://jalii.law.nagoya-u.ac.jp/const/",
+      /* NO `origLang`. Itō's Preface, the Preamble, the opening commentary, the seven chapters of the Constitution
+         with their 76 articles, and the Imperial Oath and Speech. */
+      chapterWord: "Chapter",
+      count: 11,
+      total: 11,
     },
     {
       id: "gibbon-decline-and-fall",
