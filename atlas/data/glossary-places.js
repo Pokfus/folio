@@ -5,7 +5,7 @@
    centre, the registry kind ("coord" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e2c117d00c9e38a9","counts":{"terms":1732,"points":1496,"countries":236,"windows":2616,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d9f461ee6341a2a3","counts":{"terms":1732,"points":1496,"countries":236,"windows":2622,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1802,6 +1802,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e2c117d00c9e38a9","counts":
 "Altai_Republic":[86.937,50.978,"admin1","adm1:rus:ru-al",0,18.51],
 "Altiplano":[-68,-19,"coord",0,0,0],
 "Amara_West":[30.383,20.833,"coord",0,0,0],
+"Amaravati_Stupa":[80.358,16.575,"coord",0,0,0],
 "Amarna":[30.896,27.645,"coord",0,0,0],
 "Amazon_River":[-73.456,-4.448,"coord",0,0,0],
 "Ambracian_Gulf":[20.969,38.973,"gulf",0,0,0],
@@ -2029,6 +2030,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e2c117d00c9e38a9","counts":
 "Blue_Nile":[37.602,11.495,"river",0,0,0],
 "Blue_Ridge_Mountains":[-83.452,35.392,"range",0,0,0],
 "Bluefish_Caves":[-140.519,64.135,"site",0,0,0],
+"Bodh_Gaya":[84.993,24.695,"coord",0,0,0],
 "Boeotia":[22.883,38.433,"region",0,0,0],
 "Bogotá":[-74.085,4.598,"capital",0,0,0],
 "Bohai_Sea":[119.913,38.603,"sea",0,0,0],
@@ -2499,6 +2501,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e2c117d00c9e38a9","counts":
 "Golconda":[78.401,17.383,"coord",0,0,0],
 "Golden_Horde":[59.078,48.812,"polity","pol:golden_horde",1294,1.67],
 "Golden_Horn":[28.961,41.029,"gulf",0,0,0],
+"Golden_Temple":[74.876,31.62,"coord",0,0,0],
 "Gona,_Ethiopia":[39.233,12.233,"site",0,0,0],
 "Gori,_Georgia":[44.112,41.982,"coord",0,0,0],
 "Gorki_Leninskiye":[37.765,55.505,"coord",0,0,0],
@@ -2719,8 +2722,10 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e2c117d00c9e38a9","counts":
 "Izu_Province":[138.99,35.036,"region",0,0,0],
 "Jabal_al-Nour":[39.861,21.458,"mountain",0,0,0],
 "Jackson_(Mississippi)":[-90.185,32.299,"town",0,0,0],
+"Jain_temple":[71.794,21.483,"coord",0,0,0],
 "Jaipur":[75.808,26.923,"city",0,0,0],
 "Jakarta":[106.827,-6.172,"capital",0,0,0],
+"Jama_Masjid,_Delhi":[77.233,28.651,"coord",0,0,0],
 "Jamaica":[-77.32,18.14,"country","adm0:jam",0,33.06],
 "Jamestown,_Saint_Helena":[-5.718,-15.925,"city",0,0,0],
 "Jamestown,_Virginia":[-76.777,37.209,"town",0,0,0],
@@ -3386,6 +3391,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e2c117d00c9e38a9","counts":
 "Oak_Ridge,_Tennessee":[-84.262,36.013,"town",0,0,0],
 "Ob":[71.395,66.534,"coord",0,0,0],
 "Ocriculum":[12.467,42.411,"site",0,0,0],
+"Odantapuri":[85.518,25.197,"coord",0,0,0],
 "Odeon_of_Pericles":[23.731,37.985,"coord",0,0,0],
 "Oder–Neisse_line":[14.552,52.342,"coord",0,0,0],
 "Odisha":[84.631,20.899,"admin1","adm1:ind:in-od",0,11.99],
