@@ -57,6 +57,9 @@ for (const fx of todo) {
     rowSha = crypto.createHash("sha256").update(JSON.stringify(f.geometry.coordinates)).digest("hex");
     area = pc.intersection(area, polysOf(f.geometry).map((p) => p.map((r) => r.map((q) => [q[0], q[1]]))));
   }
+  /* `derive.minus` (2026-12-10, the year audit of 200 CE): Cliopatria rows taken OUT of the area (applied after the side below), each row's sha256 kept. */
+  const minusSha = [];
+  const minusRows = (fx.derive.minus || []).map((R) => { const f = G.features.find((x) => x.properties.Name === R.name && x.properties.FromYear === R.from && x.properties.ToYear === R.to); if (!f) throw new Error(`${fx.id}: no Cliopatria row ${R.name} ${R.from}..${R.to} to subtract`); minusSha.push(crypto.createHash("sha256").update(JSON.stringify(f.geometry.coordinates)).digest("hex")); return polysOf(f.geometry).map((p) => p.map((r) => r.map((q) => [q[0], q[1]]))); });
   /* `derive.side`: the side of a pinned river line (Natural Earth's centrelines, public domain) that holds the box corner `keep`. The line's parts whose name
      matches `names` are chained end to start; the chain must enter the box once and leave it once; the side is the chain inside the box closed along the box's
      edge through `keep`. So every vertex is the river's, a box corner or where the river meets the box — none is drawn. */
@@ -83,14 +86,16 @@ for (const fx of todo) {
     const ring = [run.entry.q, ...run.pts, run.exit.q, ...(has(ccw) ? ccw : cw)]; ring.push(ring[0]);
     area = pc.intersection(area, [ring]);
   }
+  for (const mp of minusRows) area = pc.difference(area, mp);
   if (!area.length) throw new Error(`${fx.id}: the sources share no area in the box`);
   const best = area.map((p) => ({ p, km2: ringKm2(p[0]) })).sort((a, b) => b.km2 - a.km2)[0];
   const ring = best.p[0].slice(0, -1).map((q) => [r5(q[0]), r5(q[1])]);
   const rows = {};
   for (const f of G.features) { const P = f.properties; if (P.Name !== fx.name || P.FromYear > fx.years[1] || P.ToYear < fx.years[0]) continue; rows[P.FromYear + ".." + P.ToYear] = crypto.createHash("sha256").update(JSON.stringify(f.geometry.coordinates)).digest("hex"); }
   const out = { add: ring, addKm2: +ringKm2(ring).toFixed(1), rows, pins };
-  const same = JSON.stringify(out) === JSON.stringify({ add: fx.add, addKm2: fx.addKm2, rows: fx.rows, pins: fx.pins }) && (!rowSha || fx.derive.rowSha === rowSha);
+  const same = JSON.stringify(out) === JSON.stringify({ add: fx.add, addKm2: fx.addKm2, rows: fx.rows, pins: fx.pins }) && (!rowSha || fx.derive.rowSha === rowSha) && (!minusSha.length || JSON.stringify(fx.derive.minusSha) === JSON.stringify(minusSha));
   if (rowSha && WRITE) fx.derive.rowSha = rowSha;
+  if (minusSha.length && WRITE) fx.derive.minusSha = minusSha;
   console.log(`${fx.id}: ${ring.length} vertices, ${out.addKm2} km², ${Object.keys(rows).length} rows (${Object.keys(rows).join(", ")}), other pieces dropped: ${area.length - 1}${same ? " — as committed" : " — DIFFERS from the committed file"}`);
   if (!same) { bad++; if (WRITE) Object.assign(fx, out); }
 }
