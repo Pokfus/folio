@@ -2384,6 +2384,9 @@
   {"ch":21,"in":"text","from":"commanded himto be","to":"commanded him to be","kind":"run-together","why":"space lost between two words"},
   {"ch":21,"in":"text","from":"by servent Zeal","to":"by fervent Zeal","kind":"scan misreading","why":"f read as long s; 'servent' is no word"}
  ],
+ "le-bon-crowd": [
+  {"ch":8,"in":"note","from":"date back to the seige of Paris","to":"date back to the siege of Paris","kind":"typo","why":"a printer's slip in the 1896 sheets ('seige'); the Benn reissue of the plates reads 'siege', as the book does elsewhere ('the siege of Paris')"}
+ ],
  "lewis-clark-journals": [
   {"ch":19,"in":"text","from":"W. Brattin,_J. Colter","to":"W. Brattin, J. Colter","kind":"typo","why":"an underscore keyed for the space after a comma, in a list of the party's names"}
  ],

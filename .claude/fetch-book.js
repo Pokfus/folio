@@ -26737,6 +26737,126 @@ const BOOKS = {
     minChars: 1500,
   },
 
+  "le-bon-crowd": {
+    title: "The Crowd",
+    subtitle: "A Study of the Popular Mind",
+    author: "Gustave Le Bon",
+    /* The translator is not named anywhere in the 1896 printing (title page, preface or notes), and no
+       record found names one; so NO `translator` — the edition line says the translation is anonymous. */
+    edition: "T. Fisher Unwin, London, 1896, in an anonymous translation of Psychologie des foules (1895)",
+    written: "1895",
+    year: 1895,
+    /* ---------- THE LICENCE ----------
+       Psychologie des foules was published in Paris in 1895; the English translation by T. Fisher Unwin in
+       London in 1896, before 1931, so public domain in the United States. Le Bon died on 13 December 1931,
+       so the book is out of copyright wherever copyright lasts for the author's life plus ninety years or less
+       (from 2022) — NOT where it runs a hundred years (to 2031), and the rights box says so rather than
+       claiming the world. The translator is anonymous, and an anonymous work's term (seventy years from
+       publication at most) ran out long ago. THE SOURCE IS PROJECT GUTENBERG (ebook 445, typed by OCR in 1996
+       from a printing it does not name; the advertisement of Unwin's Criminology Series before the title is
+       the 1896 London issue's). Wikisource has no English text (its Author page lists the book with no link,
+       Dec 2026). THE WITNESS is the Internet Archive's scans of the 1896 printing: Google's of the Macmillan
+       New York issue (`crowdastudypopu00bongoog`, the same sheets) and the Wellcome Library's of an Ernest
+       Benn reissue of the plates (`b21272244`); their OCRs, aligned word by word against the etext, disagree
+       with it together in three places, the three `fixes` below — and agree with it everywhere else. */
+    rights:
+      "Public domain in the United States, where the English translation was published in 1896. Gustave Le Bon " +
+      "died in 1931, so the book is also out of copyright in countries where copyright lasts for the author's " +
+      "life plus ninety years or less; the translator is anonymous. The text is Project Gutenberg's " +
+      "transcription of the 1896 translation, checked against two scans of that printing.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/445",
+    urls: ["https://www.gutenberg.org/cache/epub/445/pg445-images.html"],
+    layout: "pgchapters",
+    /* the 1996 etext is rebuilt in James's form first — see `lebonPrep` */
+    prep: "lebon",
+    chapterHead: /<h5 id="CHAPTER_([IVX]+)">/,
+    front: [{ n: 1, vol: 1, anchor: 'id="PREFACE"' }],
+    /* each read off both scans (crowdastudypopu00bongoog p. 11, 139 and 228 of the text; b21272244 the same) */
+    fixes: [
+      ["precede changes of civilisations such", "precede changes of civilisation, such", "Introduction: “changes of civilisation, such as the fall of the Roman Empire” in both scans"],
+      ["have been engulfed in", "have been engulphed in", "Book II ch. I: the printing spells “engulphed”"],
+      ["old Graco-Roman world", "old Graeco-Roman world", "Book II ch. III: “Graeco-Roman”, the etext dropped a letter"],
+      /* THE ETEXT IS ASCII and dropped every accent; each row below is one the scans show — an accented
+         letter is misread by the OCR as ^, 6, d, i, S or 4 (B^rard, Copp6e, Dibats, SiScle, lyc4es, rdle,
+         rigime). Where both scans read the plain letter (Francois, employes, fete, naive, Desfosses, the
+         capitals of L'Eclair and Regime) the etext is left as it is. */
+      ["M. Berard des", "M. Bérard des", "an accent the etext dropped, read off the 1896 scans"],
+      ["apply Berenger's", "apply Bérenger's", "an accent the etext dropped, read off the 1896 scans"],
+      ["such as Breal,", "such as Bréal,", "an accent the etext dropped, read off the 1896 scans"],
+      ["the great Conde,", "the great Condé,", "an accent the etext dropped, read off the 1896 scans"],
+      ["Coppee's play", "Coppée's play", "an accent the etext dropped, read off the 1896 scans"],
+      ["the Debats, or the Siecle", "the Débats, or the Siècle", "an accent the etext dropped, read off the 1896 scans"],
+      ["with Massena that", "with Masséna that", "an accent the etext dropped, read off the 1896 scans"],
+      ["M. Scherer,", "M. Schérer,", "an accent the etext dropped, read off the 1896 scans"],
+      ["Sainte Therese", "Sainte Thérèse", "an accent the etext dropped, read off the 1896 scans"],
+      ["the Vendeen war", "the Vendéen war", "an accent the etext dropped, read off the 1896 scans"],
+      ["French lycees", "French lycées", "an accent the etext dropped, read off the 1896 scans"],
+      ["Revue litteraire", "Revue littéraire", "an accent the etext dropped, read off the 1896 scans"],
+      ["Felix Pyat", "Félix Pyat", "an accent the etext dropped, read off the 1896 scans"],
+      [" role of ", " rôle of ", "an accent the etext dropped, read off the 1896 scans"],
+      [" regime,", " régime,", "an accent the etext dropped, read off the 1896 scans"],
+      ["such as Buchner", "such as Büchner", "an umlaut the etext dropped: both scans read “Biichner”"],
+    ],
+    parts: [
+      { n: 1, label: "Preface and Introduction", from: 1, to: 2 },
+      { n: 2, label: "Book I: The Mind of Crowds", from: 3, to: 6 },
+      { n: 3, label: "Book II: The Opinions and Beliefs of Crowds", from: 7, to: 10 },
+      { n: 4, label: "Book III: The Classification and Description of the Different Kinds of Crowds", from: 11, to: 15 },
+    ],
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every quotation in
+       it was found in this text; the life is the record's. */
+    about: [
+      "<b>The Crowd</b> is Gustave Le Bon's study of how people behave when they act together. Its claim is " +
+        "that a gathering, under certain conditions, stops being a number of individuals and becomes <i>a " +
+        "single being</i> with a mind of its own, subject to what he calls <i>the law of the mental unity of " +
+        "crowds</i>: its members' conscious personalities vanish, their sentiments take one direction, and " +
+        "<i>by the mere fact that he forms part of an organised crowd, a man descends several rungs in the " +
+        "ladder of civilisation</i>. <i>Isolated, he may be a cultivated individual; in a crowd, he is a " +
+        "barbarian.</i>",
+      "The Introduction announces that <i>the age we are about to enter will in truth be the era of crowds</i>. " +
+        "Book I describes the crowd's mind — impulsive, credulous, exaggerated, intolerant, as capable of " +
+        "heroism as of crime, thinking in images rather than arguments, and giving every conviction a " +
+        "religious shape. Book II asks how its opinions are formed: the remote factors of race, tradition, " +
+        "time, institutions and education; the immediate ones of images, words and formulas, illusions, " +
+        "experience and reason; and the leaders who move it by <i>affirmation, repetition, contagion</i> " +
+        "and prestige. <i>The masses have never thirsted after truth.</i> Book III applies all this to " +
+        "particular crowds: criminal crowds, juries, electors and parliaments.",
+      "Le Bon was born at Nogent-le-Rotrou in 1841 and trained as a physician in Paris. He travelled, wrote " +
+        "on anthropology, archaeology and the physical sciences, and had set out his ideas on the character " +
+        "of races in a book he cites here, <i>The Psychological Laws of the Evolution of Peoples</i> (1894). " +
+        "<i>Psychologie des foules</i> appeared in Paris in 1895 and in this English translation in 1896; it " +
+        "was one of the most widely read works of social psychology of its time, and Freud's <i>Group " +
+        "Psychology and the Analysis of the Ego</i> (1921) gives its second chapter to it. Le Bon died " +
+        "in 1931.",
+      "The text here is the English translation published by T. Fisher Unwin in 1896, whose translator is not " +
+        "named. It is given in its own order: the Preface, the Introduction and the three Books, whose " +
+        "chapters are numbered afresh in each Book, so a tab's number is not the chapter's; each chapter opens " +
+        "on Le Bon's summary of its matters, and the numbered heads inside it are his. His notes, and the two " +
+        "the translator added, are kept under each chapter. The transcription typed the printing's italics " +
+        "as capitals and dropped its accents; both were put back from scans of the 1896 printing. Not " +
+        "included: the title page, the contents and the publisher's advertisement.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 15 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Preface", "Introduction: The Era of Crowds",
+      "I. General Characteristics of Crowds — Psychological Law of Their Mental Unity",
+      "II. The Sentiments and Morality of Crowds",
+      "III. The Ideas, Reasoning Power, and Imagination of Crowds",
+      "IV. A Religious Shape Assumed by All the Convictions of Crowds",
+      "I. Remote Factors of the Opinions and Beliefs of Crowds",
+      "II. The Immediate Factors of the Opinions of Crowds",
+      "III. The Leaders of Crowds and Their Means of Persuasion",
+      "IV. Limitations of the Variability of the Beliefs and Opinions of Crowds",
+      "I. The Classification of Crowds",
+      "II. Crowds Termed Criminal Crowds",
+      "III. Criminal Juries",
+      "IV. Electoral Crowds",
+      "V. Parliamentary Assemblies",
+    ][n],
+    minChars: 1500,
+  },
+
   "nietzsche-zarathustra": {
     title: "Thus Spake Zarathustra",
     subtitle: "A Book for All and None",
@@ -50046,6 +50166,99 @@ function thorndikePrep(h, warn) {
   return h;
 }
 
+/* ============================================================
+   LE BON'S THE CROWD — a 1996 etext rebuilt in the `pgchapters` form     (prep: "lebon")
+   ============================================================
+   Dec 2026. Project Gutenberg's ebook 445 is the anonymous English translation (T. Fisher Unwin, 1896),
+   typed by OCR in 1996 and later marked up as one run of bare `<p>`s and heads at any level: no rules, no
+   anchors, no italics. `lebonPrep` rebuilds it as James's form, every count asserted:
+   · THE DIVISIONS are the Preface (untitled in the file, the paragraphs between the author line and
+     CONTENTS), the Introduction and the chapters of Books I–III, whose numerals restart in each Book; each
+     gets a rule and a SEQUENTIAL `<h5 id="CHAPTER_N">` (the titles are the entry's `titleOf`). The Book
+     heads and their subtitles go (the parts name them), and so does the contents list.
+   · EACH CHAPTER OPENS ON LE BON'S ARGUMENT — the dashed list of its matters, set in small type under the
+     title in the 1896 printing — which becomes a head line, as the Origin's does; the numbered section heads
+     inside a chapter ("2. TRADITIONS", typed at <h3>, <h4> or <h5> alike) become head lines in title case.
+   · THE 29 NOTES are typed in the run as a paragraph opening on "[n]", and A NOTE'S LATER PARAGRAPHS are the
+     paragraphs after it that the file sets WITHOUT its `margin-top` (the body resumes on one that has it) —
+     read off the 1896 scans, where those paragraphs are the note's small type (notes 6, 8, 9, 12, 18, 20 and
+     23 run on, mostly as quotations). Each goes to the foot of its division in James's anchor form.
+   · ITALICS ARE TYPED AS CAPITALS ("the LAW OF THE MENTAL UNITY OF CROWDS"): a run of capitals in a paragraph
+     with a word of three letters or more is made italic in lower case; a Roman numeral and a lone capital
+     letter (M. X——, "L'Eclair") are not; a single capitalised word opening a paragraph is the printer's
+     capital for the first word after a head ("WHEN studying"), and an argument's section names, set in
+     capitals, take title case. A backtick is the etext's opening single quote. */
+const LEBON_CHAPTERS = 14; // the Introduction and 4 + 4 + 5 chapters (the Preface is `front`)
+function lebonPrep(h, warn) {
+  const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
+  if (s0 < 0 || e0 < 0) throw new Error("lebon: no START and END lines");
+  const body = h.slice(s0, e0);
+  let joins = 0; // a hyphen at a line's end is the word's own ("fellow-\nmen"): kept, the break closed up
+  let ticks = 0; // a single opening quote is typed as a backtick (`You are entirely in error,'): made ‘
+  const blocks = [...body.matchAll(/<(p|h[1-6])\b([^>]*)>([\s\S]*?)<\/\1>/g)].map((m) => ({
+    tag: m[1], margin: /margin-top/.test(m[2]), t: m[3].replace(/(\w)-\n\s*(?=\w)/g, (w, a) => (joins++, a + "-")).replace(/\s+/g, " ").replace(/`/g, () => (ticks++, "\u2018")).trim(),
+    id: (/id="(id\d+)"/.exec(m[2]) || [])[1] }));
+  const at = (id) => { const i = blocks.findIndex((b) => b.id === id); if (i < 0) throw new Error("lebon: no block " + id); return i; };
+  const c = { notes: 0, cont: 0, args: 0, heads: 0, caps: 0, marks: 0, opening: 0, argCaps: 0 };
+  const caps = (t) => t.replace(/\b[A-Z][A-Z'\-]*(?:[ ,]+[A-Z][A-Z'\-]*)*\b/g, (w, at) => {
+    if (!/[A-Z]{3}/.test(w) || /^[IVXLC]+$/.test(w)) return w;
+    const low = w.toLowerCase().replace(/\bi\b/g, "I");
+    /* the first word of a paragraph after a section head is set in capitals by the printer ("WHEN studying"):
+       a capital, not an italic */
+    if (!at && !/ /.test(w)) { c.opening++; return w.charAt(0) + low.slice(1); }
+    c.caps++;
+    const start = !at || /[.!?]["'”]?\s+$/.test(t.slice(0, at));
+    return "<i>" + (start ? low.charAt(0).toUpperCase() + low.slice(1) : low) + "</i>";
+  });
+  /* an argument names its sections in capitals ("1. IMPULSIVENESS, MOBILITY, AND IRRITABILITY OF CROWDS."):
+     title case, as the heads they name */
+  const argCaps = (t) => t.replace(/\b[A-Z][A-Z'\-]*(?:[ ,]+[A-Z][A-Z'\-]*)*\b/g, (w) =>
+    !/[A-Z]{3}/.test(w) || /^[IVXLC]+$/.test(w) ? w : (c.argCaps++, titleCaseHead(w)));
+  const headCase = (t) => titleCaseHead(t.replace(/\.$/, "")).replace(/^(\d+)\. ?/, "$1. ");
+  const divs = [];
+  /* the Preface */
+  const pre = blocks.slice(at("id00004"), at("id00016"));
+  if (pre.length !== 12 || pre.some((b) => b.tag !== "p")) throw new Error("lebon: the Preface is not 12 paragraphs");
+  divs.push({ head: '<h4 id="PREFACE">PREFACE</h4>', items: pre.map((b) => "<p>" + caps(b.t) + "</p>"), notes: [] });
+  /* the rest */
+  let cur = null, wantTitle = false, wantArg = false, skipSub = false, note = null;
+  for (const b of blocks.slice(at("id00034"))) {
+    const isHead = b.tag !== "p";
+    if (isHead && /^INTRODUCTION\. THE ERA OF CROWDS\.$/.test(b.t)) {
+      cur = { head: "", items: [], notes: [] }; divs.push(cur); wantArg = true; note = null; continue;
+    }
+    if (isHead && /^BOOK [IV]+$/.test(b.t)) { skipSub = true; cur = null; note = null; continue; }
+    if (isHead && /^CHAPTER [IVX]+$/.test(b.t)) {
+      cur = { head: "", items: [], notes: [] }; divs.push(cur); wantTitle = true; skipSub = false; note = null; continue;
+    }
+    if (isHead && skipSub) { skipSub = false; continue; }
+    if (!cur) throw new Error("lebon: a block outside every division: " + b.t.slice(0, 60));
+    if (isHead && wantTitle) { wantTitle = false; wantArg = true; continue; }
+    if (isHead) { c.heads++; note = null; cur.items.push("<h6>" + headCase(b.t) + "</h6>"); continue; }
+    const fn = /^\[(\d+)\] ?/.exec(b.t);
+    if (fn) { c.notes++; note = { n: +fn[1], paras: [caps(b.t.slice(fn[0].length))] }; cur.notes.push(note); continue; }
+    if (note && !b.margin) { c.cont++; note.paras.push(caps(b.t)); continue; }
+    note = null;
+    if (wantArg) { wantArg = false; c.args++; cur.items.push("<h6>" + argCaps(b.t) + "</h6>"); continue; }
+    cur.items.push("<p>" + caps(b.t) + "</p>");
+  }
+  if (divs.length !== LEBON_CHAPTERS + 1) throw new Error("lebon: " + (divs.length - 1) + " divisions after the Preface, expected " + LEBON_CHAPTERS);
+  if (c.notes !== 29 || divs.flatMap((d) => d.notes).some((x, i) => x.n !== i + 1)) throw new Error("lebon: the notes do not run 1–29");
+  if (c.args !== LEBON_CHAPTERS) throw new Error("lebon: " + c.args + " arguments, expected " + LEBON_CHAPTERS);
+  const out = divs.map((d, i) => {
+    let txt = d.items.join("\n").replace(/\[(\d+)\]/g, (w, n) => { c.marks++; return '<a href="#Footnote_' + n + "_" + n + '" class="fnanchor">[' + n + "]</a>"; });
+    const nd = d.notes.map((x) => '<div class="footnote"><a id="Footnote_' + x.n + "_" + x.n + '"></a><a href="#FNanchor_' + x.n + "_" + x.n +
+      '"><span class="label">[' + x.n + "]</span></a>" + x.paras.map((p) => "<p>" + p + "</p>").join("") + "</div>").join("\n");
+    const head = i ? '<h5 id="CHAPTER_' + toRoman(i) + '">CHAPTER ' + toRoman(i) + ".</h5>" : d.head;
+    return '<hr class="chap">\n' + head + "\n" + txt + "\n" + nd;
+  });
+  if (c.marks !== 29) throw new Error("lebon: " + c.marks + " note markers, expected 29");
+  console.log("  lebon: " + divs.length + " divisions, " + c.args + " arguments and " + c.heads + " section head(s) as head lines, " +
+    c.notes + " notes (" + c.cont + " paragraph(s) running on), " + c.caps + " run(s) of capitals set in italics, " +
+    c.opening + " opening word(s) and " + c.argCaps + " section name(s) in an argument out of capitals, " + ticks + " backtick(s) made an opening quote, " + joins + " hyphen(s) at a line's end closed up");
+  return "*** START OF THE TEXT ***\n" + out.join("\n") + '\n<hr class="chap">\n*** END OF THE TEXT ***\n';
+}
+
 /* `prep: "franklin"` — Nov 2026, adding Franklin's Autobiography (Gutenberg ebook 20203, Frank Woodworth Pine's
    edition, Henry Holt, 1916). An old Gutenberg file (2006, ASCII with named entities, attributes wrapped across
    lines), put into the shape `extractPgChapters` reads before it runs, so the reader is unchanged. Every count
@@ -56712,7 +56925,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "kropotkin" ? kropotkinPrep(x, warn) : BOOK.prep === "gogol" ? gogolPrep(x, warn) : BOOK.prep === "reed" ? reedPrep(x, warn) : BOOK.prep === "herzen" ? herzenPrep(x, warn) : BOOK.prep === "herberstein" ? herbersteinPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "kropotkin" ? kropotkinPrep(x, warn) : BOOK.prep === "gogol" ? gogolPrep(x, warn) : BOOK.prep === "reed" ? reedPrep(x, warn) : BOOK.prep === "herzen" ? herzenPrep(x, warn) : BOOK.prep === "herberstein" ? herbersteinPrep(x, warn) : BOOK.prep === "lebon" ? lebonPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +
