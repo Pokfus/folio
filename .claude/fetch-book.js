@@ -2867,6 +2867,158 @@ const BINET_WORDS = [
 const binetWords = () => BINET_WORDS.map(([a, b, why]) => [new RegExp("(?<![\\w&\\u00c0-\\u024f])" + a + "(?![\\w\\u00c0-\\u024f])", "g"), () => b, "misreading: " + why]);
 const binetFixes = () => BINET_TABLES.filter((t) => t.after).map((t) => [new RegExp(t.after.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(</p>\\n| ?)", "g"),
   (m, g) => t.after + "</p>\n" + binetTable(t) + (g.startsWith("</p>") ? "" : "<p>"), "typed from the page image (p. " + (t.leaf - 8) + ")"]);
+/* Wundt's Principles (1904): the boxes of the 105 figures, found by ink the OCR has no word for and then checked
+   leaf by leaf against the page images (corrected by hand where a caption or a figure beside the text was missed),
+   and the one table, the faculties of Wolff's psychology on p. 22, typed from the page image. */
+const WUNDT_FIGS = { 52: [[0.564,0.359,0.985,0.657]], 55: [[0.012,0.51,0.934,0.768]], 57: [[0.008,0.169,0.928,0.379]], 58: [[0.064,0.428,0.498,0.86]], 59: [[0.0,0.41,0.5,0.835],[0.5,0.355,0.955,0.835]], 62: [[0.061,0.283,0.977,0.757]], 64: [[0.048,0.307,0.594,0.643]], 65: [[0.0,0.215,0.58,0.7],[0.58,0.15,0.96,0.7]], 66: [[0.076,0.164,0.993,0.626]], 67: [[0.6,0.235,0.96,0.745],[0.0,0.41,0.6,0.745]], 69: [[0.44,0.44,0.96,0.835]], 70: [[0.068,0.191,0.524,0.427]], 72: [[0.079,0.216,0.996,0.732]], 75: [[0.0,0.315,0.47,0.67],[0.47,0.435,0.955,0.67]], 89: [[0.22,0.765,0.965,0.818]], 90: [[0.0,0.562,0.745,0.633]], 92: [[0.0,0.728,0.965,0.836]], 94: [[0.0,0.235,0.72,0.43]], 95: [[0.33,0.5,0.96,0.57]], 96: [[0.0,0.195,0.965,0.308]], 97: [[0.38,0.235,0.96,0.6]], 108: [[0.0,0.615,0.965,0.678]], 111: [[0.0,0.4,0.485,0.468]], 112: [[0.0,0.48,0.96,0.605]], 121: [[0.5,0.15,0.96,0.34]], 129: [[0.561,0.149,0.914,0.649]], 130: [[0.0,0.145,0.465,0.79]], 131: [[0.0,0.385,0.53,0.89],[0.53,0.325,0.96,0.89]], 132: [[0.0,0.17,0.33,0.565],[0.0,0.66,0.96,0.955]], 133: [[0.614,0.295,0.904,0.715]], 134: [[0.0,0.37,0.3,0.615]], 135: [[0.426,0.371,0.916,0.835]], 137: [[0.501,0.287,0.92,0.744]], 138: [[0.0,0.12,0.72,0.895]], 140: [[0.0,0.31,1.0,0.565]], 141: [[0.37,0.115,0.93,0.795]], 142: [[0.068,0.169,0.621,0.731]], 143: [[0.5,0.208,0.917,0.475],[0.297,0.601,0.913,0.851]], 145: [[0.22,0.25,0.93,0.565]], 147: [[0.237,0.231,0.92,0.809]], 149: [[0,0.243,0.912,0.74]], 150: [[0.07,0.317,0.991,0.692]], 151: [[0.004,0.174,0.466,0.836]], 152: [[0.075,0.213,0.758,0.752]], 156: [[0.0,0.285,0.96,0.695]], 157: [[0.24,0.12,0.96,0.815]], 158: [[0.074,0.507,0.588,0.828]], 159: [[0.562,0.213,0.912,0.557]], 160: [[0.08,0.292,0.734,0.594]], 161: [[0.365,0.179,0.916,0.529]], 165: [[0.361,0.327,0.912,0.618]], 166: [[0.082,0.329,0.733,0.677]], 167: [[0.0,0.342,0.965,0.72]], 186: [[0.0,0.235,0.56,0.805]], 187: [[0.43,0.18,0.965,0.87]], 188: [[0.0,0.345,0.465,0.71],[0,0.895,1,1]], 191: [[0.464,0.206,0.915,0.827]], 193: [[0,0.258,0.913,0.718]], 196: [[0.082,0.344,0.665,0.895]], 198: [[0.0,0.155,0.53,0.92]], 200: [[0.086,0.391,0.769,0.682]], 201: [[0,0.292,0.919,0.713],[0,0.905,1,1]], 202: [[0.081,0.302,1,0.796]], 203: [[0.224,0.278,0.915,0.725]], 205: [[0,0.196,0.988,0.812]], 208: [[0.0,0.095,0.7,0.89]], 210: [[0.081,0.3,1,0.715]], 216: [[0.077,0.245,0.496,0.751]], 217: [[0.257,0.371,0.924,0.61]], 219: [[0.253,0.152,0.892,0.376],[0.253,0.381,0.894,0.613],[0.261,0.618,0.928,0.848]], 221: [[0.007,0.255,0.936,0.746]], 224: [[0.0,0.13,0.97,0.835]], 227: [[0.056,0.236,0.877,0.715]], 228: [[0.077,0.28,0.99,0.627]], 229: [[0.0,0.302,0.965,0.832],[0,0.836,1,1]], 236: [[0.08,0.443,0.496,0.797]], 237: [[0,0.297,0.917,0.733]], 241: [[0.009,0.119,0.929,0.957]], 243: [[0.47,0.211,0.921,0.791]], 244: [[0.08,0.228,0.711,0.736]], 253: [[0.455,0.245,0.923,0.743]], 255: [[0.405,0.211,0.921,0.37]], 257: [[0.47,0.27,0.965,0.762]], 307: [[0.004,0.31,0.916,0.685]], 325: [[0.001,0.347,0.913,0.65]], 328: [[0.0,0.21,0.625,0.51]], 335: [[0.044,0.426,0.818,0.609]], 340: [[0.0,0.355,0.49,0.735]], 44: [[0,0.588,1,0.733]], 48: [[0,0.86,1,0.9]], 49: [[0,0.05,1,0.09]], 29: [[0,0.85,1,1]] };
+/* the boxes on the third scan (Dec 2026): a box takes words from its own scan only, and where the two others agreed
+   the vote put a figure's labels and caption back, row by row among the text beside it. Carried over to the Google
+   scan by a straight fit, x and y apart, between the words the two pages share (once each, five letters or more; the
+   farthest third dropped; the worst remaining word within 0.014 of the page) and widened to the whole row, they leave
+   a label in the second scan alone, which loses the vote, and the text beside a figure in the first two, which win
+   it. (Boxed on the second scan as well, the text beside came out in a jumble: its rows fall on both sides of a box's
+   edge there.) */
+const WUNDT_FIGS_C = { 29: [[0,0.77,1,0.894]], 44: [[0,0.566,1,0.686]], 48: [[0,0.771,1,0.81]], 49: [[0,0.136,1,0.175]], 52: [[0,0.377,1,0.616]], 55: [[0,0.502,1,0.71]], 57: [[0,0.234,1,0.405]], 58: [[0,0.433,1,0.777]], 59: [[0,0.424,1,0.762],[0,0.382,1,0.762]], 62: [[0,0.324,1,0.701]], 64: [[0,0.342,1,0.611]], 65: [[0,0.272,1,0.656],[0,0.222,1,0.656]], 66: [[0,0.231,1,0.599]], 67: [[0,0.283,1,0.686],[0,0.419,1,0.686]], 69: [[0,0.446,1,0.761]], 70: [[0,0.253,1,0.444]], 72: [[0,0.272,1,0.681]], 75: [[0,0.349,1,0.632],[0,0.442,1,0.632]], 89: [[0,0.691,1,0.74]], 90: [[0,0.537,1,0.6]], 92: [[0,0.671,1,0.763]], 94: [[0,0.285,1,0.444]], 95: [[0,0.492,1,0.554]], 96: [[0,0.253,1,0.349]], 97: [[0,0.288,1,0.578]], 108: [[0,0.58,1,0.637]], 111: [[0,0.409,1,0.47]], 112: [[0,0.477,1,0.582]], 121: [[0,0.215,1,0.37]], 129: [[0,0.217,1,0.611]], 130: [[0,0.215,1,0.724]], 131: [[0,0.397,1,0.796],[0,0.35,1,0.796]], 132: [[0,0.234,1,0.549],[0,0.614,1,0.851]], 133: [[0,0.331,1,0.665]], 134: [[0,0.39,1,0.588]], 135: [[0,0.396,1,0.763]], 137: [[0,0.329,1,0.691]], 138: [[0,0.196,1,0.805]], 140: [[0,0.342,1,0.548]], 141: [[0,0.186,1,0.721]], 142: [[0,0.232,1,0.677]], 143: [[0,0.264,1,0.479],[0,0.569,1,0.771]], 145: [[0,0.29,1,0.542]], 147: [[0,0.28,1,0.736]], 149: [[0,0.295,1,0.688]], 150: [[0,0.35,1,0.649]], 151: [[0,0.244,1,0.765]], 152: [[0,0.268,1,0.695]], 156: [[0,0.333,1,0.66]], 157: [[0,0.198,1,0.745]], 158: [[0,0.495,1,0.752]], 159: [[0,0.266,1,0.541]], 160: [[0,0.331,1,0.574]], 161: [[0,0.246,1,0.525]], 165: [[0,0.352,1,0.586]], 166: [[0,0.358,1,0.637]], 167: [[0,0.369,1,0.67]], 186: [[0,0.286,1,0.736]], 187: [[0,0.241,1,0.784]], 188: [[0,0.373,1,0.664],[0,0.8,1,0.89]], 191: [[0,0.259,1,0.748]], 193: [[0,0.3,1,0.664]], 198: [[0,0.371,1,0.807]], 200: [[0,0.222,1,0.824]], 202: [[0,0.412,1,0.646]], 203: [[0,0.33,1,0.664],[0,0.805,1,0.886]], 204: [[0,0.338,1,0.73]], 205: [[0,0.32,1,0.675]], 207: [[0,0.258,1,0.743]], 210: [[0,0.176,1,0.801]], 212: [[0,0.334,1,0.665]], 218: [[0,0.293,1,0.695]], 219: [[0,0.387,1,0.58]], 221: [[0,0.221,1,0.403],[0,0.399,1,0.587],[0,0.583,1,0.77]], 223: [[0,0.304,1,0.693]], 226: [[0,0.21,1,0.767]], 229: [[0,0.29,1,0.67]], 230: [[0,0.318,1,0.596]], 231: [[0,0.332,1,0.751],[0,0.746,1,0.882]], 238: [[0,0.454,1,0.738]], 239: [[0,0.338,1,0.684]], 243: [[0,0.201,1,0.859]], 245: [[0,0.261,1,0.719]], 246: [[0,0.274,1,0.677]], 255: [[0,0.295,1,0.688]], 257: [[0,0.262,1,0.393]], 259: [[0,0.311,1,0.7]], 309: [[0,0.341,1,0.64]], 327: [[0,0.374,1,0.617]], 330: [[0,0.267,1,0.508]], 337: [[0,0.43,1,0.58]], 342: [[0,0.377,1,0.68]] };
+/* the leaves where Wundt's body is set, in whole or part, in the small type of his notes (his supplementary
+   discussions): there the notes begin at a row opening on a figure after a gap, never by size. */
+const WUNDT_SMALL = { a: [[28, 33], [42, 48], [54, 54], [73, 76], [102, 102], [106, 107], [168, 170], [177, 177], [223, 227], [233, 235], [240, 240], [261, 262], [288, 291], [298, 302], [316, 320], [340, 342], [351, 353]], b: [[26, 31], [40, 46], [52, 52], [71, 74], [100, 100], [104, 105], [166, 168], [175, 175], [221, 225], [231, 233], [238, 238], [259, 260], [286, 289], [296, 300], [314, 318], [338, 340], [349, 351]], c: [[28, 33], [42, 48], [54, 54], [73, 76], [102, 102], [106, 107], [168, 170], [177, 177], [225, 229], [235, 237], [242, 242], [263, 264], [290, 293], [300, 304], [318, 322], [342, 344], [354, 356]] };
+const WUNDT_NOTE = /^(?:[1-9]|[\^iIlt|_])\s+[A-Z‘“(]/;
+/* Wundt's section heads (Dec 2026), typed from the volume's contents (leaves 19–22) in the form the text prints them
+   ("§ 1." and "(a)—", its hyphens): the scans read § as I or a stray figure, (b) as (6) or (&), small capitals as
+   anything, and the engine set the heads now as a heading, now as verse, now inside a paragraph, two to a line. Each
+   is found by the first three letters of each of its words, in order through its chapter, and set as one head. */
+const WUNDT_HEADS = [
+  ["§ 1. The Problem of Physiological Psychology", "§ 2. Survey of the Subject", "§ 3. Prepsychological Concepts"],
+  ["§ 1. The Criteria of Mind and the Range of the Mental Life", "§ 2. The Differentiation of Mental Functions and of their Physical Substrate"],
+  ["§ 1. Morphological Elements", "(a)—The Nerve-Cells", "(b)—The Nerve-Fibres", "(c)—Peripheral Nerve-Terminations", "(d)—The Neurone Theory", "§ 2. Chemical Constituents"],
+  ["§ 1. General Principles and Problems of a Mechanics of Innervation", "(a)—Methods of a Mechanics of Innervation", "(b)—The Principle of the Conservation of Work",
+    "(c)—Application of the Principle of the Conservation of Work to the Vital Processes and the Nervous System", "§ 2. The Course of the Processes of Stimulation in the Nerve-Fibre",
+    "(a)—Course of the Muscular Contraction following Stimulation of the Motor Nerve", "(b)—Excitatory and Inhibitory Processes in Nerve-Stimulation",
+    "(c)—After-effects of Stimulation: Practice and Fatigue", "(d)—Stimulation of Nerve by the Galvanic Current", "§ 3. Theory of Nervous Excitation",
+    "§ 4. Influence of the Central Parts upon the Processes of Excitation", "(a)—Course of the Reflex Excitation", "(b)—Enhancement of Reflex Excitability",
+    "(c)—Inhibitions of Reflexes by Interference of Stimuli", "(d)—Chronic Effects of Excitation and Inhibition: Positive and Negative Tonus",
+    "§ 5. Theory of Central Innervation", "(a)—General Theory of the Molecular Processes in the Nerve-Cell", "(b)—Relation of Nervous to Psychical Processes"],
+  ["§ 1. General Survey", "(a)—Object of the Following Exposition", "(b)—The Neural Tube and the Three Main Divisions of the Brain",
+    "(c)—The Brain Ventricles and the Differentiation of the Parts of the Brain", "§ 2. The Myel in the Higher Vertebrates", "§ 3. The Oblongata", "§ 4. The Cerebellum",
+    "§ 5. The Mesencephalon", "§ 6. The Diencephalon", "§ 7. The Prosencephalon", "(a)—The Brain Cavities and the Surrounding Parts", "(b)—Fornix and Commissural System",
+    "(c)—The Development of the Outward Conformation of the Brain"],
+  ["§ 1. General Conditions of Conduction", "§ 2. Methods of Investigating the Conduction-Paths", "§ 3. Conduction in the Nerves and in the Myel",
+    "(a)—Origin and Distribution of the Nerves", "(b)—Physiology of the Conduction-Paths of the Myel", "(c)—Anatomical Results",
+    "§ 4. Paths of Conduction in Oblongata and Cerebellum", "(a)—General Characteristics of these Paths", "(b)—Continuations of the Motor and Sensory Paths",
+    "(c)—The Regions of Origin of the Cranial Nerves and the Nidi of Cinerea in the Oblongata", "(d)—Paths of Conduction in Pons and Cerebellum",
+    "§ 5. Cerebral Ganglia and Conduction Paths of the Higher Sensory Nerves", "(a)—The Cerebral Ganglia", "(b)—Conduction Paths of the Nerves of Taste and Smell",
+    "(c)—Conduction Paths of the Acoustic Nerve", "(d)—Conduction Paths of the Optic Nerve", "§ 6. Paths of Motor and Sensory Conduction to the Cerebral Cortex",
+    "(a)—General Methods for the Demonstration of the Cortical Centres", "(b)—Motor and Sensory Cortical Centres in the Brain of the Dog",
+    "(c)—Motor and Sensory Cortical Areas in the Monkey", "(d)—Motor and Sensory Cortical Centres in Man", "§ 7. Association Systems of the Cerebral Cortex",
+    "§ 8. Structure of the Cerebral Cortex", "§ 9. General Principles of the Processes of Central Conduction", "(a)—The Principle of Manifold Representation",
+    "(b)—Principle of the Ascending Complication of Conduction Paths", "(c)—The Principle of the Differentiation of Directions of Conduction",
+    "(d)—The Principle of the Central Colligation of Remote Functional Areas. Theory of Decussations"],
+  ["§ 1. Methods of Functional Analysis", "§ 2. Reflex Functions", "(a)—Spinal Reflexes", "(b)—Metencephalic (Oblongata) and Mesencephalic Reflexes",
+    "(c)—Purposiveness of the Reflexes. Extent of Reflex Phenomena", "§ 3. Automatic Excitations", "(a)—Automatic Excitations in Myel and Oblongata",
+    "(b)—Automatic Excitations in the Brain Cortex", "§ 4. Functions of the Mesencephalon and Diencephalon",
+    "(a)—Functions of the Mesencephalon and Diencephalon in the Lower Vertebrates", "(b)—Functions of the Mesencephalon and Diencephalon in Man",
+    "(c)—Striatum and Lenticula", "§ 5. Functions of the Cerebellum", "§ 6. Functions of the Cerebral Hemispheres",
+    "(a)—Phenomena of Abrogation after Partial Destruction of the Prosencephalon", "(b)—Phenomena of Abrogation after Total Loss of the Cerebral Hemispheres",
+    "(c)—Results from Comparative Anatomy and Anthropology", "(d)—The Hypotheses of Localisation and their Opponents. The Old and the New Phrenologies",
+    "§ 7. Illustrations of the Psychophysical Analysis of Complex Cerebral Functions", "(a)—The Visual Centres", "(b)—The Speech Centres", "(c)—The Apperception Centre",
+    "§ 8. General Principles of the Central Functions", "(a)—The Principle of Connexion of Elements", "(b)—The Principle of Original Indifference of Functions",
+    "(c)—The Principle of Practice and Adaptation", "(d)—The Principle of Vicarious Function", "(e)—The Principle of Relative Localisation"],
+];
+const WUNDT_HEAD_AT = [/The title of the present work is in itself/, /The mental functions form a part of the phenomena of life/,
+  /nervous system is made up of three kinds/, /Methods of a Mechanics/i, /In the preceding chapter we have attempted to analyse/,
+  /Our examination of the structural elements of the nervous system/, /Even if we knew the course and the interconnexions/];
+const WUNDT_HEAD_MISS = [];
+const wundtHeads = () => [[/^[\s\S]+$/g, (html) => {
+  const SEP = "(?:[^\\w<]|<br>|<\\/p>\\n?(?:<\\/blockquote>\\n?)?(?:<blockquote>)?<p[^>]*>|<\\/?i>){1,12}";
+  const MARK = "(?:(?<=^|>)\\s*[\\[({]?\\s*(?:§|\\$|%|S)?\\s*[IVXl1-9!][.,■-]?\\s+|(?<=^|>|[.;:!?'’”)] )\\s*[\\[({]\\s*(?:&amp;|[A-Za-z0-9&]{1,2})[,.)\\]}]*\\s*[-—]+\\s*)";
+  for (const group of WUNDT_HEADS) {
+    if (!WUNDT_HEAD_AT[WUNDT_HEADS.indexOf(group)].test(html)) continue;
+    let pos = 0;
+    for (const h of group) {
+      const words = h.replace(/^(§ \d+\.|\([a-e]\)—)\s*/, "").split(/[^A-Za-z]+/).filter(Boolean);
+      const re = new RegExp(MARK + words.map((w) => (w.length > 2 ? w[0] + "(?:" + w[1] + "." + "|." + w[2] + ")" : w) + "[\\w'’]*(?:-(?:\\s|<br>|<\\/p>\\n?<p[^>]*>)*[\\w'’]+)*").join(SEP), "gi");
+      re.lastIndex = pos;
+      const m = re.exec(html);
+      if (!m) { WUNDT_HEAD_MISS.push(h); continue; }
+      const rep = "</p>\n<p class=\"bk-head\">" + h + "</p>\n<p>";
+      html = html.slice(0, m.index) + rep + html.slice(m.index + m[0].length);
+      pos = m.index + rep.length;
+    }
+  }
+  return html;
+}, "the section heads, typed from the contents"]];
+const WUNDT_WORDS = [
+  ["activit}", "activity", "y read as }"], ["aie", "are", "r read as i"], ["alwavs", "always", "y read as v"], ["alwa57s", "always", "y read as 57"],
+  ["cort cal", "cortical", "i lost"], ["cen trosensory", "centrosensory", "word split"], ["ps3/cho-logical", "psychological", "y read as 3/"],
+  ["bra chy cephalic", "brachycephalic", "word split"], ["com pound", "compound", "word split"], ["concep-tual", "conceptual", "line-break hyphen"],
+  ["conequently", "consequently", "s lost"], ["contituents", "constituents", "s lost"], ["in-terior", "interior", "line-break hyphen"],
+  ["bonn-dary", "boundary", "u read as n"], ["dee'per", "deeper", "a speck read as '"], ["dia-meter", "diameter", "line-break hyphen"],
+  ["diffdrent", "different", "e read as d"], ["diredt", "direct", "c read as d"], ["cr3dng", "crying", "yi read as 3d"],
+  ["region of the e'er is situated in the same? way", "region of the ear is situated in the same way", "a read as ', a speck as ?"],
+  ["epuivalent", "equivalent", "q read as p"], ["especiall}/", "especially", "y read as }/"], ["exclusiveh'", "exclusively", "y read as h'"],
+  ["extraordinarly", "extraordinarily", "i lost"], ["extremi-ties", "extremities", "line-break hyphen"], ["facult\\-", "faculty", "y read as \\-"],
+  ["famihar", "familiar", "li read as h"], ["modi-fication", "modification", "line-break hyphen"], ["fiequent", "frequent", "r read as i"],
+  ["fjxp'iri- 134445 VI Author's Preface to First Edition ineHts", "experiments", "a running head and page number inside the word"],
+  ["follov/ed", "followed", "w read as v/"], ["gangha", "ganglia", "li read as h"], ["havd", "have", "e read as d"], ["nerve-hbre", "nerve-fibre", "fi read as h"],
+  ["hft", "lift", "li read as h"], ["hght", "light", "li read as h"], ["iheir", "their", "t read as i"], ["intei-woven", "interwoven", "r read as i"],
+  ["iri-excitability/", "inexcitability", "n read as ri"], ["irritabihty", "irritability", "li read as h"], ["jorce", "force", "f read as j"],
+  ["laiger", "larger", "r read as i"], ["lessa rhomboidalis", "fossa rhomboidalis", "fo read as le"], ["necessarj", "necessary", "y read as j"],
+  ["a\\oided", "avoided", "v read as \\"], ["onl}", "only", "y read as }"], ["m.ovements", "movements", "a speck read as ."], ["stil'", "still", "l read as '"],
+  ["por-tion", "portion", "line-break hyphen"], ["posi-five", "positive", "ti read as fi"], ["posi-i tion", "position", "line-break hyphen"],
+  ["prin cipally", "principally", "word split"], ["probabilit}/", "probability", "y read as }/"], ["prosence]:)halon", "prosencephalon", "p read as ]:)"],
+  ["puisue", "pursue", "r read as i"], ["pyschological", "psychological", "letters transposed"], ["recceived", "received", "c doubled"],
+  ["releted", "related", "a read as e"], ["is])rincipally", "is principally", "p read as ])"], ["sensorj", "sensory", "y read as j"],
+  ["shdrt", "short", "o read as d"], ["simpl})", "simply", "y read as })"], ["simplj", "simply", "y read as j"], ["somewnat", "somewhat", "h read as n"],
+  ["stimula-tion of an}", "stimulation of any", "line-break hyphen; y read as }"], ["stimulaition", "stimulation", "i doubled"],
+  ["surrrounding", "surrounding", "r doubled"], ["terrritory", "territory", "r doubled"], ["tius", "this", "h read as i"], ["undsr", "under", "e read as s"],
+  ["pro-vided", "provided", "line-break hyphen"], ["wnile", "while", "h read as n"], ["/agus", "vagus", "v read as /"],
+  ["the half he of the object ahc", "the half bc of the object abc", "b read as h"], ["brain-caiidex", "brain-caudex", "u read as ii"],
+  ["calrar", "calcar", "c read as r"], ["cerebellai", "cerebellar", "r read as i"], ["civihsation", "civilisation", "li read as h"],
+  ["connex ions", "connexions", "word split"], ["controverrsy", "controversy", "r doubled"], ["crossstriated", "cross-striated", "hyphen lost"],
+  ["decentrahsation", "decentralisation", "li read as h"], ["diencephalii", "diencephalic", "c read as i"], ["disordeis", "disorders", "r read as i"],
+  ["con-ditions", "conditions", "line-break hyphen"], ["emendedon", "emended on", "space lost"], ["employedlong", "employed long", "space lost"],
+  ["c o 11 s i d erable", "considerable", "letter-spaced, n read as 11"],
+  ["extraoidinary", "extraordinary", "r read as i"], ["imphibia", "amphibia", "a read as i"], ["inacessible", "inaccessible", "c lost"],
+  ["ofsensory", "of sensory", "space lost"], ["occiptal", "occipital", "i lost"], ["phsiologically", "physiologically", "y lost"],
+  ["fibre proprite", "fibrae propriae", "ae read as e and te"], ["schematiclly", "schematically", "a lost"],
+  ["studyingmanifest themselves, accordingly,in", "studying manifest themselves, accordingly, in", "spaces lost"],
+  ["})sychophysical", "psychophysical", "p read as })"], ["terminahs", "terminalis", "li read as h"], ["tri-geminus", "trigeminus", "line-break hyphen"],
+  ["verte-j brates", "vertebrates", "line-break hyphen, a stroke read as j"], ["Figg- 100 and loi", "Figg. 100 and 101", "101 read as loi"],
+  ["difjerentia", "differentia", "f read as j"], ["pane-ramic", "panoramic", "o read as e"], ["bige-mina", "bigemina", "line-break hyphen"],
+  ["e:- ception", "exception", "x read as :-"], ["corres-' pending", "corresponding", "o read as e; a speck read as '"],
+  ["fihing", "filling", "ll read as h"], ["epencephahc", "epencephalic", "li read as h"], ["gener-ally", "generally", "line-break hyphen"],
+  ["re-gion", "region", "line-break hyphen"], ["dogcentrbmotor", "dog centromotor", "space lost, o read as b"], [":holin/", ": cholin.", "c lost"],
+  ["marsu-})ials", "marsupials", "line-break hyphen, p read as })"], ["De iters", "Deiters", "word split"], ["neros", "nerves", "v lost"],
+  ["prosen cephalic", "prosencephalic", "word split"], ["responsiblity", "responsibility", "i lost"], ["rhein-boidalis", "rhomboidalis", "om read as ein-"],
+  ["ph/siial", "physical", "y read as /, c as i"], ["ph3siological", "physiological", "y read as 3"], ["ma-terials", "materials", "line-break hyphen"],
+  ["par-ticular", "particular", "line-break hyphen"], ["men tioned", "mentioned", "word split"], ["P5n:amidal", "pyramidal", "yr read as 5n:"],
+  ["casii}/", "easily", "e read as c, ly as i}/"], ["helen displaced", "been displaced", "b read as hel"], ["hemian aesthetic", "hemianaesthetic", "word split"],
+  ["mjelic", "myelic", "y read as j"], ["c ntral", "central", "e lost"], ["Fi.ourens", "Flourens", "l read as i."], ["reci-procal", "reciprocal", "line-break hyphen"],
+  ["con-stantly", "constantly", "line-break hyphen"], ["ep thelial", "epithelial", "i lost"], ["par-, ticularly", "particularly", "line-break hyphen"],
+  ["uinformities", "uniformities", "letters transposed"], ["untenabliity", "untenability", "letters transposed"], ["bj'paths", "by-paths", "y- read as j'"],
+  ["ccmflicative", "complicative", "o read as c, p as f"], ["ceintrosensory", "centrosensory", "i inserted"], ["centriftigal", "centrifugal", "u read as ti"],
+  ["degenera-tion", "degeneration", "line-break hyphen"], ["diacelel", "diacele", "a stroke read as l"], ["(.A.ffenspalte)", "(Affenspalte)", "specks read as ."],
+  ["from'either", "from either", "space read as '"], ["hitelligence", "intelligence", "in read as hi"], ["ifophic", "trophic", "tr read as if"],
+  ["iniernus", "internus", "t read as i"], ["interru2:)ted", "interrupted", "p read as 2:)"], ["myeldevelopes", "myel developes", "space lost"],
+  ["con' nexions", "connexions", "a speck read as '"], ["paracelesurface", "paracele surface", "space lost"], ["p o steriorly", "posteriorly", "letter-spaced"],
+  ["con-stituting", "constituting", "line-break hyphen"], ["in-tercalated", "intercalated", "line-break hyphen"], ["quadri-gemina", "quadrigemina", "line-break hyphen"],
+  ["that'as", "that as", "space read as '"], ["the'alba", "the alba", "space read as '"], ["tlfat", "that", "ha read as lf"], ["dis tribution", "distribution", "word split"],
+  ["veterbrates", "vertebrates", "letters transposed"], ["psycholological", "psychological", "lo doubled"], ["up-wards", "upwards", "line-break hyphen"],
+  ["trans-verse", "transverse", "line-break hyphen"], ["hippo-campus", "hippocampus", "line-break hyphen"], ["con-tact", "contact", "line-break hyphen"],
+  ["be-comes", "becomes", "line-break hyphen"], ["out-side", "outside", "line-break hyphen"], ["blind-ness", "blindness", "line-break hyphen"],
+  ["Ventr ally", "Ventrally", "word split"], ["rep-aced", "replaced", "l read as -"], ["pros-encephalon", "prosencephalon", "line-break hyphen"],
+  ["inlibited", "inhibited", "h read as l"], ["simpl}", "simply", "y read as }"], ["alwa3s", "always", "y read as 3"], ["Fig. loi", "Fig. 101", "101 read as loi"],
+  ["represents-tion", "representation", "line-break hyphen, a read as s"], ["con--- duction", "conduction", "line-break hyphen"], ["inter calary", "intercalary", "word split"],
+  ["alsohreceives", "also receives", "space read as h"], ["o'o8—01 sec", "0.08–0.1 sec", "decimal points read as ' or lost"],
+  ["i8gi", "1891", "1 read as i, 9 as g"], ["th? task", "the task", "e read as ?"], ["Psycho-log3%", "Psychology", "y read as 3%"], ["the function? of binocular", "the functions of binocular", "s read as ?"],
+  ["especially of the navel", "especially of the myel", "the dictionary's word for a misread myel"], ["stimuH", "stimuli", "li read as H"], ["impHcation", "implication", "li read as H"], ["that——apart", "that—apart", "a dash doubled"],
+  ["g3'res", "gyres", "y read as 3'"], ["subsyUdan", "subsylvian", "lvi read as Ud"],
+  ["o'ooo6 to 00007 sec", "0.0006 to 0.0007 sec", "decimal points read as ' or lost"],
+];
+const wundtWords = () => WUNDT_WORDS.map(([a, b, why]) => [new RegExp("(?<![\\w&\\u00c0-\\u024f])" + a.replace(/[.*+?^${}()|[\]\\\/]/g, "\\$&") + "(?![\\w\\u00c0-\\u024f])", "g"), () => b, "misreading: " + why]);
+const WUNDT_TABLE = { rows: ["I. Faculty of Knowledge|II. Faculty of Desire",
+  "1. <i>Lower Faculty of Knowledge.</i>—Sense, Imagination, Poetic faculty, Memory (remembering and forgetting).|1. <i>Lower Faculty of Desire.</i>—Pleasantness and unpleasantness, Sensuous desire and sensuous aversion. Emotions.",
+  "2. <i>Higher Faculty of Knowledge.</i>—Attention and reflection. Understanding.|2. <i>Higher Faculty of Desire.</i>—Volition (affirmation and negation). Freedom."] };
 const BOOKS = {
   "seneca-letters": {
     title: "Letters from a Stoic",
@@ -35727,6 +35879,154 @@ const BOOKS = {
         { url: "https://archive.org/download/b32756355/b32756355_djvu.xml", from: 11, to: 335, opt: { colAt: { 38: [0.160, 0.907], 39: [0.089, 0.835], 40: [0.160, 0.907], 85: [0.083, 0.829], 140: [0.191, 0.936], 141: [0.075, 0.818], 142: [0.189, 0.937], 143: [0.080, 0.822], 165: [0.084, 0.827], 170: [0.175, 0.912], 183: [0.097, 0.836], 200: [0.178, 0.921], 254: [0.181, 0.926] }, dashGap: [2.6, 3.7, 43], smallBody: [[22, 23], [26, 26], [32, 32], [34, 39], [125, 125], [131, 131], [134, 134], [142, 142], [157, 157], [162, 162], [169, 169], [172, 172], [244, 244], [285, 285], [289, 289], [316, 316], [325, 325], [330, 330]], smallNote: BINET_NOTE } },
       ],
       starts: [[13, 1], [17, 2], [45, 3], [99, 4], [190, 5], [282, 6]],
+    },
+  },
+  "wundt-physiological-psychology": {
+    title: "Principles of Physiological Psychology",
+    subtitle: "Volume I: Introduction and Part I, The Bodily Substrate of the Mental Life",
+    author: "Wilhelm Wundt",
+    translator: "Edward Bradford Titchener",
+    edition: "Translated from the fifth German edition (1902); Swan Sonnenschein & Co., London, and The Macmillan Company, New York, 1904",
+    written: "1873–74, revised 1902",
+    year: 1873,
+    /* ---------- THE LICENCE ----------
+       Published in London and New York in 1904; Wundt died in 1920 and Titchener in 1927, so the book is out of
+       copyright in the United States (published before 1930) and wherever copyright runs for life plus 70 or less. */
+    rights:
+      "Public domain: this translation was published in 1904, Wilhelm Wundt died in 1920 and Edward Bradford " +
+      "Titchener in 1927, so it is out of copyright in the United States and in countries where copyright lasts " +
+      "for the author's life plus seventy years or less. The text was read off three scans of the 1904 printing in " +
+      "the Internet Archive; its one table was typed from the page image, and its figures and footnotes are not " +
+      "reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/principlesofphys01wund",
+    /* THE ABOUT ESSAY. Every claim about the content was checked against the text below: the first preface's "new
+       domain of science" (Heidelberg, March 1874); the fifth preface (Leipsic, February 1902) on the 28 years since and
+       on Fechner's Elemente der Psychophysik as the one earlier attempt; the translator's preface (Leipsic in 1890, the
+       third edition of 1887, the edition of 1893, the first 338 pages of the German); the Introduction's § 1 on physiology and psychology and the life of an organism as one; the chapter and
+       section heads; myel as the spinal cord (Fig. 36's caption, "Med. spin. Myel"); Gall and the phrenologists in
+       chapter VI. The dates of Wundt and Titchener are the outline every account gives. */
+    about: [
+      "<b>Principles of Physiological Psychology</b> is the book with which Wilhelm Wundt claimed a new science. " +
+        "Its first preface, dated Heidelberg, March 1874, calls it “an attempt to mark out a new domain of science”: " +
+        "a psychology that would join the physiologist’s knowledge of the body to the experimental study of " +
+        "consciousness. Wundt revised it for 28 years, and by the fifth edition of 1902 it filled three volumes. " +
+        "This is the first of them, translated by Edward Bradford Titchener, an Englishman who had gone to Wundt’s " +
+        "Leipzig in 1890 and who rendered the book three times, for the editions of 1887, 1893 and 1902, before one " +
+        "translation reached print.",
+      "The Introduction sets the problem. Physiology and psychology share the facts of life, the one as bodily " +
+        "processes seen by the senses, the other as the processes of consciousness; but “the life of an organism is " +
+        "really one”, and the new discipline is to study the two together. Part I then builds the bodily ground: the " +
+        "evolution of mental function from the simplest organisms, the nerve-cell, the nerve-fibre and the new " +
+        "neurone theory, the mechanics of excitation and inhibition read from a muscle’s twitch, the growth of the " +
+        "brain from the three vesicles of the embryo, the paths of conduction up to the cortex, and finally what the " +
+        "central parts do, from the reflexes of the spinal cord to the speech centres, with a long look back at " +
+        "Gall’s phrenology and the quarrels over localisation that followed it.",
+      "The fifth preface looks back to a time when Fechner’s <i>Elemente der Psychophysik</i> stood alone, and " +
+        "forward to the laboratories now pouring out results; Titchener’s preface admits that Wundt’s German was " +
+        "“difficult”, a habit of “thinking two or three things at once”. The English keeps the anatomical words of its " +
+        "day: myel for the spinal cord, alba and cinerea for white and grey matter.",
+    ],
+    reFixes: [
+      [/shown in the following table\.(<\/p>\n| ?)/g, (m, g) => "shown in the following table.</p>\n" + binetTable(WUNDT_TABLE) + (g.startsWith("</p>") ? "" : "<p>"), "typed from the page image (p. 22)"],
+      [/^(?=<p>The title of the present work)/g, "<p class=\"bk-head\">§ 1. The Problem of Physiological Psychology</p>\n", "the first section's head, under the Introduction's, which the engine took with it"],
+      [/^<p class="bk-head">(?:The Bodily Substrate of the Mental Life Chapter I the Organic Evolution of Mental Function|Structural Elements of the Nervous System|Morphological Development of the Central Organs|The Physiological Function of the Central Parts) (?=I\. )/g, '<p class="bk-head">', "the chapter's own title, which the tab carries, run into its first section's head"],
+      [/^<p class="bk-head">(?:Course of the Paths of Nervous Conduction|Physiological Mechanics of Nerve-substance)<\/p>\n/g, "", "the chapter's own title, which the tab carries"],
+      ...wundtHeads(),
+      [/<p>7\. Illustrations of The Visual Centres /g, '<p class="bk-head">(a)—The Visual Centres</p>\n<p>', "the head of (a) under the section's, its first words read again from the head above"],
+      [/<p( class="bk-head")?>\s*<\/p>\n?/g, "", "the empty paragraphs the heads left behind"],
+      [/here the decussating fibres follow a horizontal[\s\S]*?a compact column of alba and cinerea, Clarke's column \(Fig\. 45 5\),/g, () => "here the decussating fibres follow a horizontal or oblique course; and the same directions are, naturally, taken for a short distance by the fibres which constitute the direct continuations centralward of the incoming nerve-roots. The grey cornua are of different shapes: the ventral, particularly in the lumbar region of the myel, are broader and shorter, the dorsal longer and narrower. The former contain a quantity of large multipolar ganglion-cells; the latter consist exclusively of smaller cells. A good portion of the dorsal cornua consists, further, of the nervous ground-reticulum and its interpenetrating fibrils. This gives them a peculiarly bright appearance, more especially as they approach the periphery of the myel: the region is known as the gelatinosa of Rolando. Passing centralward from this formation we find on either side of the central canal a compact column of alba and cinerea, Clarke’s column (Fig. 45 <i>B</i>),", "p. 116, the narrow column beside Fig. 45, typed from the page image: the scans ran it together with the figure's labels"],
+      [/in the mode sensory excitation\.<\/p>\n<p>The first form shows most plainly[\s\S]*?this cutaneous type\./g, () => "in the mode of sensory excitation. The first form shows most plainly in the terminations of sensory nerves in the skin. The neurite, as soon as it enters the lowermost epithelial layer of the cutis, breaks up into a reticulum of delicate fibrils, whose dendritic branches surround the separate epithelial cells (Fig. 18, <i>A</i>). In some cases, it is true, this arrangement is so modified as to approximate more or less closely to the second form: there are cutaneous nerve-fibres whose fibrils penetrate the cells of the epidermis, or pass into or between the cells of the deeper lying connective tissue, and thus transform these originally non-nervous elements into peculiar sense-organs (touch-cells, end bulbs, touch-corpuscles, etc.). The nerve-terminations in the organ of hearing also follow, in the main, this cutaneous type.", "p. 47, the column beside Fig. 18, typed from the page image"],
+      [/character-istic differences/g, "characteristic differences"],
+      [/With 42 stimuli in the [\s\S]*?voluntary innervation required [^<]*?sec\./g, () => "With 42 stimuli in the 1 sec., the muscle traced the upper curve when the motor nerve was stimulated, the lower, when the stimulation was applied to the myel, which had been severed below the oblongata. Closely connected with this is Baxt’s observation that voluntary movements, however simple they may be made, always last a considerably longer time than simple contractions, released by the stimulation of a motor nerve. Baxt found, e.g., in experiments upon himself, that the index finger of the right hand, moving in response to stimulation by the induction current, required on the average 0.166 sec., while movement initiated by voluntary innervation required 0.296 sec.", "p. 89, the column beside Fig. 32, typed from the page image"],
+      [/a principal and a secondary The original fore brain[\s\S]*?the undivided mid brain or mesencephalon developes/g, () => "a principal and a secondary vesicle. The original fore brain now consists of fore brain and ’tween brain, the original hind brain of hind brain and after brain (Fig. 36). Of the five brain divisions which have thus arisen from the three primary vesicles, the fore brain or prosencephalon corresponds to the future cerebral hemispheres; the ’tween brain or diencephalon becomes the thalami; the undivided mid brain or mesencephalon developes", "p. 107, the column beside Fig. 35, typed from the page image"],
+      [/whose parts intercommunicate by M ittelhirn way[\s\S]*?substance from within\. The level of development/g, () => "whose parts intercommunicate by way of the continuous central cavity. But the development of the two secondary vesicles from the first and third primary vesicles brings other changes with it. The roof of the fore and hind brains divides up longitudinally; so that two slit-like apertures appear lying exactly in the median line of the body, whereby the cavities of the fore and hind stem-vesicles are exposed. The anterior roof-slit divides the prosencephalon into its two hemispheres, and leaves the diencephalon open above. The mesencephalon, which does not share the advance in organisation characteristic of the rest of the brain, merely divides by a longitudinal furrow into two halves. The posterior roof-slit appears at the place where the neural tube passes over into the brain. The cerebellum, which grows out directly forwards from this point, is at first separated into two entirely distinct halves, but afterwards grows together again in the median line. The two roof-openings serve to admit blood-vessels into the brain-cavities. These ensure the food supply requisite for further growth and for the simultaneous thickening of the brain-walls by deposition of nerve-substance from within.</p>\n<p>The level of development", "p. 108, the column beside Fig. 36, typed from the page image"],
+      [/masses of h alba/g, "masses of alba"],
+      [/As we travel from the central cavity[\s\S]*?hitherto is accompanied, in all the verte[\s\S]*?brates,/g, () => "As we travel from the central cavity towards the periphery, we come first of all upon entocinerea, then upon alba, then upon the nidal cinerea, then again upon alba, and finally upon the ectocinerea.</p>\n<p>The series of changes that we have been describing hitherto is accompanied, in all the vertebrates,", "p. 112, the column beside Fig. 42, typed from the page image"],
+      [/stem- 3\. vesicle/g, "stem-vesicle"],
+      [/grey prominence' the tuber/g, "grey prominence, the tuber"],
+      [/the region is [\s\S]{0,12}the postcribrum[\s\S]*?cephalon, like the mesencephalon/g, () => "the region is termed the postcribrum (lamina perforata posterior; <i>pp</i> Figg. 47, 52). In the mammalian brain, two myelinated prominences, the albicantia (corpora candicantia or mammillaria; <i>cc</i>), issue ventrally from the floor of the diencephalon. Situated immediately in front of the anterior line of the pons, they bound the tuber posteriorly, as infundibulum and hypophysis bound it anteriorly. Their genetic signification is still uncertain.</p>\n<p>The diencephalon, like the mesencephalon", "p. 125, the column beside Fig. 52, typed from the page image"],
+      [/myel and cerebral cortex \(\/\)i p\)/g, () => "myel and cerebral cortex (<i>p</i><sub>1</sub> <i>p</i><sub>2</sub>, <i>p</i>)"],
+      [/interrupted in the mesencephalic region by masses Fig\. 71\.[\s\S]*?the lemniscal decussation \(k\)/g, () => "interrupted in the mesencephalic region by masses of cinerea. Some of these paths are continued in a new neurone chain, and extend to the cerebral cortex; other fibres of the same system probably terminate in the mesencephalic region itself (<i>vv′</i>). A considerable division of the sensory path (<i>gg′</i>), drawn from the dorsal columns, passes in the lemniscal decussation (<i>k</i><sub>2</sub>)", "p. 174, the column beside Fig. 71, typed from the page image"],
+      [/while the Tastsph\S* Fig\. 90\. Sensory areas on the median surface of the kind are always/g, () => "while the discrimination of colours, or the apprehension of forms, or the perception of the third dimension is seriously impaired. In some such cases, however, it is found that other parts of the brain, more especially the frontal and parietal lobes, are involved; occasionally, indeed, the seat of injury resides in these alone, while the posterior portions of the cerebral cortex are left comparatively unaffected. We may therefore suppose that symptoms of the kind are always", "p. 207, the lines under Fig. 90, typed from the page image: the box for the figure took them"],
+      [/\(i\) The system of transverse com-Fig\. 91\.[\s\S]*?great commis[\s\S]{0,60}?sure, but/g, () => "(1) The system of <i>transverse</i> commissures. This is principally composed of the callosum or great commissure, but", "p. 214, the column beside Fig. 91, typed from the page image"],
+      [/Fig- 53, P-I27/g, "Fig. 53, p. 127"],
+      [/ 1 In view of the close connexion of the olives[\s\S]*?xxxi\., 479\)\. /g, " ", "p. 276, a footnote the scans set in the body"],
+      [/ Cf\. with this WuNDT, Zur Frage der Localisation der Grosshirnrinde, in Philos\. Studien, vi\., 1891, i ff\. /g, " ", "p. 212, a footnote the scans set in the body"],
+      [/([a-z.)]) [123] (?=(?:I have also to thank|At the present time, we may|The statement, in its extreme|It should be mentioned, on the|At the same time, increasing|To the commissural fibres|Still, a certain contradiction|So, in the controversy))/g, (m, a) => a + " ", "footnote numbers left in the body"],
+      [/R\. Wagner 2 and/g, "R. Wagner and"],
+      [/induce 1 by/g, "induced by"],
+      [/we sha 1 show/g, "we shall show"],
+      [/prosenceph a 1 o n/g, "prosencephalon"],
+      [/in the i sec\./g, "in the 1 sec."],
+      [/a strong, 6 by a weak/g, "a strong, <i>b</i> by a weak"],
+      [/the ventral, 5 a cell of the dorsal/g, "the ventral, <i>S</i> a cell of the dorsal"],
+      [/\b(M and|centre|destruction of|script form) 5\b/g, (m, a) => a + " S"],
+      [/between 5 and M/g, "between S and M"],
+      [/breaks up by a process of decomposition into bul-up by a process later in its course, it becomes surrounded by a structureless membrane, evince this/g, () => "breaks up by a process of decomposition into bulbous masses; later in its course, it becomes surrounded by a structureless membrane, supplied at intervals with nuclei,—the primitive sheath of Schwann (Fig. 17). Most of the central nerve-fibres possess a myelinic sheath, but no primitive sheath; and within the grey substance the myelinic sheath itself not seldom disappears. In the sympathetic system, on the other hand, the neurite is, as a rule, enveloped directly by the nucleated primitive sheath, and lacks the intervening myelinic substance (Fig. 16, <i>c</i>). [With few exceptions,] the nerve-fibres of invertebrates evince this", "p. 45, the lines beside and under Figs 16 and 17, typed from the page image"],
+      [/a spacious 'epicele; but in all the mammals[\s\S]*?send out runners\./g, () => "a spacious epicele; but in all the mammals this has again disappeared. In the mammals, too, the lateral cavities of the mesencephalon (quadrigemina or bigemina) are lost; in all the lower vertebrates, from the fishes to the birds, they not only persist but develop prominences of cinerea upon their floor (Fig. 41). Similar growths, the striata, appear in the paraceles of the avian and mammalian brain.</p>\n<p>Both in the myel and in the brain (encephalon), the nervous mass is formed by proliferation of the cells constituting the walls of the original cavities. Many of these cells evince the character of the formative cells of connective tissue, and so mediate the secretion of the amorphous intercellular substance or neuroglia. Others become nerve-cells, and send out runners.", "p. 111, the column beside Fig. 41, typed from the page image"],
+      [/Behind it, a remnant of the of partly closed, c Epithelium myelomyelic cavity[\s\S]*?divide the vertebra\. myel into/g, () => "Behind it, a remnant of the myelic cavity persists as an extremely narrow canal, the myelocele or central canal of the myel, around which the two collections of cinerea enter into cross-connexion (Fig. 45 <i>A</i>). The dorsal and ventral sulci (fissurae medianae post. and ant.) divide the myel into", "p. 115, the column beside Fig. 44, typed from the page image"],
+      [/can still be rhomboidahs\. distinguished/g, "can still be distinguished", "p. 118, a figure label set in the text"],
+      [/These have been termed with the restes \(restiform bodies: pi Fig\. 48\)/g, "These have been termed the restes (restiform bodies: <i>pi</i> Fig. 48)", "p. 119, a figure label set in the text"],
+      [/They are charac- Fig\. cc Albicantia\. t Tuber with infundibulum\. terised by/g, "They are characterised by", "p. 119, a caption line set in the text"],
+      [/points of origin of the periduncles \(crura ad pontem\)\. ps Superior cerebellar i:\)heral nerves\./g, "points of origin of the peripheral nerves.", "p. 120, caption words set in the text"],
+      [/\(Fig\. 40, p\. no\)/g, "(Fig. 40, p. 110)"],
+      [/and de- \(Gallus bankiva\), after C\. G\. Carus\. cussate with/g, "and decussate with", "p. 121, caption words set in the text"],
+      [/cavities spread Ik fc ca over the entire floor/g, "cavities spread over the entire floor", "p. 130, figure labels set in the text"],
+      [/to attain t o their, goal\./g, "to attain to their goal."],
+      [/two olfactory bulbs or olfaccommissure and the hypophysis; on the right, it traverses the tory gyres/g, "two olfactory bulbs or olfactory gyres", "p. 130, caption words set in the text"],
+      [/the amygdala \[ink\)' These ganglionic nidi of the hemispheres take up many of the myelI'lG\. 55\. Thalami and striata of man; inated fibres/g, () => "the amygdala (<i>mk</i>). These ganglionic nidi of the hemispheres take up many of the myelinated fibres", "p. 129, a caption line set in the text"],
+      [/Above the nidi, the fx Anterior portion of fornix, hk anterior bundles coming up/g, "Above the nidi, the myelinated bundles coming up", "p. 129, caption words set in the text"],
+      [/we have followed the course been the the its of which it takes/g, "we have followed the course which it takes", "p. 134, figure labels set in the text"],
+      [/the lower surface of the callosal gyre, the surface adjacent to the callosum, and paracele of human brain\. Brain harsists of unmixed white matter\.[\s\S]*?posterior portion\.<\/p>\n<p>This is known as the fasciola/g, () => "the lower surface of the callosal gyre, the surface adjacent to the callosum, consists of unmixed white matter. The sole exception is a narrow stria of cinerea, isolated from the rest of the cortex, which has persisted in its posterior portion. This is known as the fasciola", "p. 135, the column beside Fig. 58, typed from the page"],
+      [/forms a partiIji tion between cinerea and eine-ije j rea\./g, "forms a partition between cinerea and cinerea.", "p. 136, figure labels set in the text"],
+      [/the cortex of the hippocampal exter-cornu of paracele\. y Grey cor-gyre \(r\); tex of uncus\. H Uncus with nally to that comes/g, () => "the cortex of the hippocampal gyre (<i>r</i>); externally to that comes", "p. 137, caption words set in the text"],
+      [/Both of these branches give minal ramifications stand/g, "Both of these branches give off numerous collaterals, whose terminal ramifications stand", "p. 165, a line the vote lost beside a figure (the primary reads it)"],
+      [/upon the cinerea of Fun\. the dorsal cornu\. Higher up, the it passes[\s\S]*?cross to the opposite side of the body\. The thoracic The division/g, () => "upon the cinerea of the dorsal cornu. Higher up, it passes over into the pyramids of the oblongata, and is accordingly known as the path of the pyramidal lateral column (Fig. 68). In the same way, the innermost division of the motor ventral columns, the part bordering directly upon the ventral sulcus, ascends uncrossed to the oblongata, where it too passes over into the pryamids. It is termed the path of the pyramidal ventral column, and is the only division of the pyramidal tracts to remain uncrossed in the oblongata. Of the more peripherally situated funicles of the ventral column, some take a straight course upwards, while others enter the ventral commissure and cross to the opposite side of the body. The division", "p. 166, the column beside Fig. 68, typed from the page image (pryamids is the printing's)"],
+      [/the fossa rhomdorsal columns\. ba Prepeduncles\.\. R boidalis \(metacele\)([\s\S]*?)a continuation of the central As a result/g, (m, mid) => "the fossa rhomboidalis (metacele)" + mid + "a continuation of the central canal.</p>\n<p>As a result", "p. 176, caption words set in the text"],
+      [/The nidi of, origin/g, "The nidi of origin"],
+      [/ \(parieto-occipital fissure\)\. O\S* Calcarine fissure \(lateral[^)]{0,12}occipital fissure\)\./g, "", "p. 144, caption words set in the text"],
+      [/they constitute the three fronts\. and temporal gyres \(F—F, T—T\)/g, () => "they constitute the three frontal and temporal gyres (<i>F</i><sub>1</sub>—<i>F</i><sub>3</sub>, <i>T</i><sub>1</sub>—<i>T</i><sub>3</sub>)"],
+      [/the three occipital gyres \(Ci—O3\)/g, () => "the three occipital gyres (<i>O</i><sub>1</sub>—<i>O</i><sub>3</sub>)"],
+      [/the dorsolongitudinal bundle \(A\/, Fig\. 72\), which in its further course through the pons makes connexions with the pontal nidi and more especially, as it ap-continuous[\s\S]*?co-excita-through the capsula of the lenticula\. tions in that region\./g, () => "the dorsolongitudinal bundle (<i>hl</i>, Fig. 72), which in its further course through the pons makes connexions with the pontal nidi and more especially, as it appears, with centres of origin of the oculomotor nerves and with the cerebellum. We may accordingly suppose that these branches of motor conduction which run to the mesencephalon serve to mediate co-excitations in that region.", "p. 169, the column beside Fig. 69, typed from the page image"],
+      [/the longitudinal fibre character-masses tex\. After Ramon y Cajal\. A Pyramidal cell\. B Inter-?calary cell\. C Stellate cells\. istic of the terminal/g, "the longitudinal fibre masses characteristic of the terminal", "p. 222, a caption set in the text"],
+      ...wundtWords(),
+      [/fibre-tracts that pass below V Quadrigeminal lamina[\s\S]*?are tracts of alba,/g, "fibre-tracts that pass below the Sylvian aqueduct. These are paired tracts of alba,", "p. 123, the column beside Fig. 51, typed from the page image"],
+      [/the mediating thought \(Starets\)/g, "the mediating thought (διάνοια)", "p. 21, a Greek word the scans read as Latin letters, typed from the page image"],
+      [/understanding \(voy\?, intellectus\)/g, () => "understanding (νοῦς, <i>intellectus</i>)", "p. 23, a Greek word the scans read as Latin letters, typed from the page image"],
+      [/Christian i, who was the first/g, "Christiani, who was the first", "a name split"],
+      [/<p class="bk-head">(W\. Wundt|E\. B\. Titchener)<\/p>/g, (m, a) => "<p>" + a + "</p>", "the prefaces' signatures, set as heads"],
+      [/(-?)<\/p>\n<blockquote><p>([^<]*?)(?:<br>)?<\/p>\n(<p class="bk-head">[^<]*<\/p>\n)<\/blockquote>\n/g, (m, h, t, head) => (h ? "" : " ") + t + "</p>\n" + head, "a paragraph's last row set as verse with the head under it: the row back to its paragraph"],
+      [/<blockquote>(<p class="bk-head">[^<]*<\/p>\n)<p><br><\/p>\n(<p class="bk-head">[^<]*<\/p>\n)<\/blockquote>\n/g, (m, a, b) => a + b, "two heads set as verse"],
+      [/ +<\/p>/g, "</p>", "a space before a paragraph's end, where a head was lifted out"],
+      [/<p> +/g, "<p>", "a space at a paragraph's start, where a head was lifted out"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 10 }, (_, i) => i + 1),
+    titleOf: (n) => [
+      "Author's Preface to the First Edition",
+      "Author's Preface to the Fifth Edition",
+      "Translator's Preface",
+      "Introduction",
+      "I. The Organic Evolution of Mental Function",
+      "II. Structural Elements of the Nervous System",
+      "III. Physiological Mechanics of Nerve-Substance",
+      "IV. Morphological Development of the Central Organs",
+      "V. Course of the Paths of Nervous Conduction",
+      "VI. The Physiological Function of the Central Parts",
+    ][n - 1],
+    minChars: 1500,
+    ocr: {
+      opt: { noteRatio: 0.88, verseInd: 1.7, verseShort: true, centredHead: true, capsHead: true, headExempt: /^INTRODUCTION$/, headTop: 0.067, figNote: /^(?:[1-9]|[\^iIlt|_]) +[A-Z‘“(]/ },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      tokenFix: (t) => t,
+      witnesses: [
+        { url: "https://archive.org/download/principlesofphys01wund/principlesofphys01wund_djvu.xml", from: 11, to: 353, opt: { figs: WUNDT_FIGS, skip: [18, 19, 20, 21, 22], smallBody: WUNDT_SMALL.a, smallNote: WUNDT_NOTE } },
+        { url: "https://archive.org/download/principlesofphys00wund/principlesofphys00wund_djvu.xml", from: 9, to: 351, opt: { skip: [16, 17, 18, 19, 20], smallBody: WUNDT_SMALL.b, smallNote: WUNDT_NOTE } },
+        { url: "https://archive.org/download/principlesphysi00wundgoog/principlesphysi00wundgoog_djvu.xml", from: 11, to: 356, opt: { figs: WUNDT_FIGS_C, skip: [17, 18, 19, 20, 21, 22], smallBody: WUNDT_SMALL.c, smallNote: WUNDT_NOTE } },
+      ],
+      starts: [[11, 1], [14, 2], [16, 3], [23, 4], [49, 5], [61, 6], [79, 7], [126, 8], [172, 9], [263, 10]],
     },
   },
 };

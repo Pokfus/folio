@@ -3159,6 +3159,19 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   A token left at the box to stop the vote was tried and dropped: the row-builder and the repairs move it. The
   scans' single-word misreadings are `BINET_WORDS`, each checked against the third scan, which keeps the accents
   and the li the other two read as h.
+- **Wundt's *Principles of Physiological Psychology* (Dec 2026)** used the same options and learned four things. **The
+  vote needs two witnesses**: a box in the primary alone lets the other two put the labels back, and a box in BOTH others
+  deletes the side column (one witness is left). So the primary keeps its boxes, the second scan has none, and the
+  third has the primary's boxes mapped by a per-leaf linear fit and widened to the full width (`WUNDT_FIGS_C`). Even so
+  about 20 side columns came out scrambled with labels, and each is typed from the page image as a `reFixes` row
+  that names its page. Search the output for `<blockquote>`, for "Fig. N. Capital" and run `book-spell.js`: a
+  scrambled column shows as words no dictionary has. **Small-type body passages** (Wundt's indented discussions)
+  read as notes by size; `smallBody` (leaf ranges, per witness) with `smallNote` (a note opens on a numeral after a
+  gap) keeps them. **`opt.headTop`** (default 0.12) is the top of the page in which a row can be dropped as a running
+  head: a section head at the top of a page was lost until it was 0.067. **Heads typed, not found**: the 98 section
+  heads are a typed list placed by a fuzzy match (`wundtHeads`: a marker, then the words with one slip each), checked
+  in context. A `reFixes` string replacement does not expand `$1` (write a function), and a row that runs after the
+  word list sees the words already corrected, while one before sees the scan's.
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 

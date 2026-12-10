@@ -14028,6 +14028,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* Binet and Simon (Dec 2026): a plum, 10.8 from its nearest ink (Petrie's tales), at least 25 from Watson's, the other
      psychologist on the shelf; it reads 6.80:1 on the paper. */
   "Alfred Binet and Théodore Simon": "#5A2A48",
+  /* Wundt (Dec 2026): a green, 10.1 from its nearest ink (Aesop's), at least 25 from Watson's and Binet and Simon's,
+     the other psychologists on the shelf; it reads 4.80:1 on the paper. */
+  "Wilhelm Wundt": "#305A33",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. A scripture
@@ -21734,6 +21737,31 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          whose sense a child is asked; Turkish (the language), a "Greek design" and the British Association. */
       glossOff: ["Ireland", "Florence", "Pig", "Sambre", "Saint_Martin", "Levallois", "Sanyan", "Compass", "Evolution",
         "Turkey", "Greece", "Great_Britain"],
+    },
+    {
+      id: "wundt-physiological-psychology",
+      title: "Principles of Physiological Psychology",
+      author: "Wilhelm Wundt",
+      written: "1873–74, revised 1902",
+      year: 1873,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      translator: "Edward Bradford Titchener",
+      edition: "Volume I (Introduction and Part I), translated from the fifth German edition (1902); Swan Sonnenschein & Co., London, and The Macmillan Company, New York, 1904",
+      rights:
+        "Public domain: Wundt died in 1920 and Titchener in 1927, and the translation was published in 1904. The " +
+        "text was read off three scans of the 1904 printing in the Internet Archive; its one table and the text " +
+        "beside its figures were typed from the page images, and its figures and footnotes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/principlesofphys01wund",
+      chapterWord: "Chapter",
+      count: 10,
+      total: 10,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page (book-gloss-sweep, Dec 2026). NAMESAKES:
+         Plato's dialogue the Timaeus (not the historian); "Natural Science" as the name of a conference at Speyer;
+         "epoch-making"; the dog and the senses of taste and smell as words in section heads. */
+      glossOff: ["Timaeus_(historian)", "Natural_science", "Geological_epoch", "Dog", "Taste"],
     },
   ];
   const BOOK_BY_ID = {};
