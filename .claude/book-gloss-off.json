@@ -1051,6 +1051,34 @@
     ["Caspian_Sea", [7], "\"The Caspians in the army\" are a people in Xerxes' host, not the sea"]
    ]
   },
+  "herzen-my-past-and-thoughts": {
+   "off": [
+    ["Academy", "the Academy of Medicine and Surgery in Moscow — not Plato's school"],
+    ["Babylon", "Paris called the old Babylon, a figure — not the ancient city"],
+    ["Battle_of_Thermopylae", "Thermopylae as a byword for heroic sacrifice beside Golgotha — not the battle's own account"],
+    ["Commonwealth_of_Nations", "The Commonwealth, an American ship in the West India Docks — not the association of states"],
+    ["Dover", "Dover in Kent, across from Calais — not the capital of Delaware"],
+    ["Earth", "earth scattered on a grave — not the planet"],
+    ["Greek_altar", "the Throne and the Altar, a figure for Church and Crown — not the Greek altar"],
+    ["Horse", "the Horse Guards, a regiment — not the animal"],
+    ["Israel", "a new stiff-necked Israel, a figure — not the modern state"],
+    ["Latins", "the Germano-Latins of a French phrase — not the ancient people of Latium"],
+    ["Marcus_Antonius_Pallas", "Peter Simon Pallas, the naturalist traveller in Russia — not Claudius's freedman"],
+    ["Mark_Antony", "Antony Bezdninsky, a peasant prophet — not the triumvir"],
+    ["Mina_(unit)", "Mina waltzes, a name — not the weight"],
+    ["Providence", "Providence as the hand of God — not the capital of Rhode Island"],
+    ["St._Augustine,_Florida", "St. Augustine the Church Father — not the Florida city"],
+    ["St._Paul", "St. Paul's Church in Frankfort — not the capital of Minnesota"],
+    ["Stanley,_Falkland_Islands", "Lord Stanley, a man — not the Falklands town"],
+    ["Starets", "Adlerberg the Elder, the senior of two men — not a monastic elder"],
+    ["Tripoli", "Tripoli beside Beyrout, in Syria — not the capital of Libya"],
+    ["Truth", "truth and faith in a verse — not the glossary's concept of truth"],
+    ["Wolf", "Christian Wolff, the philosopher of the manuals — not the animal"],
+    ["York", "the Hotel York in Geneva — not the English city"]
+   ],
+   "offIn": [
+   ]
+  },
   "hobbes-leviathan": {
    "off": [
     ["Landed_gentry_in_China", "'Gentry' is European hereditary honour 'derived from the Antient Germans' and the English gentry — not the Chinese shenshi"],
