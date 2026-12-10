@@ -73,7 +73,7 @@ background that is the flag's own or, until the pass is done, the twin's whole. 
 sandbox: Flags of the World (`crwflags.com/fotw`, at most two pages a card), constitutions on Constitute
 Project, flag laws and debates, government pages, and public-domain books on archive.org (Gordon 1915, the
 National Geographic *Flags of the World* of 1917); the CIA World Factbook was shut in February 2026 and
-Britannica is 403. **Rewritten so far**: `fl-001`–`fl-030` (batches 1–3), `fl-031`–`fl-041` (batch 4; `fl-036` is deferred), `fl-042`–`fl-051` (batch 5).
+Britannica is 403. **How a batch is done**: research helpers follow `.claude/flag-background-brief.md` and write one patch per card; `.claude/apply-flag-background.sh <dir> fl-NNN …` writes each through `add-card.js --replace` and copies it to its `fd-` twin. **Rewritten so far**: `fl-001`–`fl-030` (batches 1–3), `fl-031`–`fl-041` (batch 4; `fl-036` is deferred), `fl-042`–`fl-051` (batch 5).
 
 **NO TWO CARDS MAY CARRY THE SAME DESCRIPTION**, which is this deck's own form of a duplicate question
 and which nothing else in the pipeline can see: for a reader who cannot see the flags the alt IS the
