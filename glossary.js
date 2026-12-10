@@ -15063,7 +15063,25 @@ window.GLOSSARY = {
 "Ptolemy_IX_Soter": "",
 "Ptolemy_XIV_Philopator": "",
 "Ptolemy_of_Mauretania": "",
-"Tiberius_Claudius_Nero_(father_of_Tiberius_Caesar)": ""
+"Tiberius_Claudius_Nero_(father_of_Tiberius_Caesar)": "",
+"African_Americans": "",
+"Anna_Murray_Douglass": "",
+"Corinthian_Hall_(Rochester,_New_York)": "",
+"Independence_Day_(United_States)": "",
+"Nantucket": "",
+"Nathan_Johnson_(abolitionist)": "",
+"New_Bedford,_Massachusetts": "",
+"New_England_Anti-Slavery_Society": "",
+"Plenary_session": "",
+"President_of_Russia": "",
+"Rochester_Ladies'_Anti-Slavery_Society": "",
+"Talbot_County,_Maryland": "",
+"The_North_Star_(anti-slavery_newspaper)": "",
+"White_House": "",
+"Ganghwa_Island": "",
+"Proso_millet": "",
+"Ukikunden_site": "",
+"Xianren_Cave": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22251,7 +22269,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Arsinoe_IV": "after 69 – 41 BCE",
 "Berenice_IV": "c. 76 – 55 BCE",
 "Octavia_the_Younger": "69 – 11 or 10 BCE",
-"Ptolemy_XIV_Philopator": "c. 59 – 44 BCE"
+"Ptolemy_XIV_Philopator": "c. 59 – 44 BCE",
+"Anna_Murray_Douglass": "c. 1813–1882",
+"President_of_Russia": "1991–"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32417,7 +32437,26 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ptolemy_IX_Soter": ["Ptolemy IX","Ptolemy Soter II","Ptolemy IX Soter II"],
 "Ptolemy_XIV_Philopator": ["Ptolemy XIV","Ptolemy XIV of Egypt"],
 "Ptolemy_of_Mauretania": ["Ptolemy of Mauretania","King Ptolemy of Mauretania"],
-"Tiberius_Claudius_Nero_(father_of_Tiberius_Caesar)": ["Tiberius Claudius Nero"]
+"Tiberius_Claudius_Nero_(father_of_Tiberius_Caesar)": ["Tiberius Claudius Nero"],
+"African_Americans": ["African American","African-American","African-Americans","Black Americans"],
+"Anna_Murray_Douglass": ["Anna Murray","Anna Douglass","Anna Murray-Douglass"],
+"Corinthian_Hall_(Rochester,_New_York)": ["Corinthian Hall"],
+"Independence_Day_(United_States)": ["Fourth of July","the Fourth of July","July Fourth","4th of July","American Independence Day"],
+"Nantucket": ["Nantucket Island","Nantucket, Massachusetts"],
+"Nathan_Johnson_(abolitionist)": ["Nathan Johnson","Nathan and Polly Johnson"],
+"New_Bedford,_Massachusetts": ["New Bedford","New Bedford, Massachusetts"],
+"New_England_Anti-Slavery_Society": ["Massachusetts Anti-Slavery Society","Massachusetts anti-slavery society","New England Anti-Slavery Society","New England Anti-slavery Society"],
+"Plenary_session": ["plenum","Plenum","plenary session","Central Committee plenum","party plenum"],
+"President_of_Russia": ["President of the Russian Federation","Russian president","Russian President","presidency of Russia"],
+"Rochester_Ladies'_Anti-Slavery_Society": ["Rochester Ladies' Anti-Slavery Society","Rochester Ladies’ Anti-Slavery Society","Rochester Anti-Slavery Sewing Society","Rochester Ladies' Anti-Slavery Sewing Society"],
+"Talbot_County,_Maryland": ["Talbot County","Talbot county"],
+"The_North_Star_(anti-slavery_newspaper)": ["The North Star","North Star newspaper"],
+"White_House": ["the White House","White House, Washington"],
+"Maryland": ["Marylander","Marylanders"],
+"Ganghwa_Island": ["Ganghwa","Kanghwa Island"],
+"Proso_millet": ["broomcorn millet","proso millet","common millet"],
+"Ukikunden_site": ["Ukikunden"],
+"Xianren_Cave": ["Xianrendong Cave","Xianrendong"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -47818,7 +47857,25 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ptolemy_IX_Soter": ["people","egypt","ptolemaic","kings","hellenistic"],
 "Ptolemy_XIV_Philopator": ["people","egypt","ptolemaic","kings"],
 "Ptolemy_of_Mauretania": ["people","rome","africa","kings","mauretania"],
-"Tiberius_Claudius_Nero_(father_of_Tiberius_Caesar)": ["people","rome","julio-claudian","late republic"]
+"Tiberius_Claudius_Nero_(father_of_Tiberius_Caesar)": ["people","rome","julio-claudian","late republic"],
+"African_Americans": ["people","history","slavery","united states"],
+"Anna_Murray_Douglass": ["person","history","slavery","abolition","united states"],
+"Corinthian_Hall_(Rochester,_New_York)": ["building","history","abolition","rochester","united states"],
+"Independence_Day_(United_States)": ["event","holiday","history","american revolution","united states"],
+"Nantucket": ["place","history","whaling","abolition","united states"],
+"Nathan_Johnson_(abolitionist)": ["person","history","abolition","underground railroad","united states"],
+"New_Bedford,_Massachusetts": ["place","history","whaling","abolition","united states"],
+"New_England_Anti-Slavery_Society": ["organisation","history","abolition","slavery","united states"],
+"Plenary_session": ["institution","politics","communism","soviet union"],
+"President_of_Russia": ["office","politics","government","russia"],
+"Rochester_Ladies'_Anti-Slavery_Society": ["organisation","history","abolition","women","united states"],
+"Talbot_County,_Maryland": ["place","history","slavery","maryland","united states"],
+"The_North_Star_(anti-slavery_newspaper)": ["newspaper","history","abolition","journalism","united states"],
+"White_House": ["building","politics","government","washington, d.c.","united states"],
+"Ganghwa_Island": ["korea","island","goryeo","joseon","mongol invasions","geography"],
+"Proso_millet": ["agriculture","crops","neolithic","china","prehistory"],
+"Ukikunden_site": ["archaeology","japan","yayoi","rice","agriculture","prehistory"],
+"Xianren_Cave": ["archaeology","pottery","china","prehistory","palaeolithic"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

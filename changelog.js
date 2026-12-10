@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1619", released: "2026-12-10T08:49Z" };
+window.FOLIO_VERSION = { v: "1.1620", released: "2026-12-10T14:18Z" };
 
 window.CHANGELOG = [
   {
@@ -53,8 +53,8 @@ window.CHANGELOG = [
       "<b>Find it</b> skips a past state whose land the map gives to another that year (Han in 7 CE, held by Xin) and deals the next one.",
       "On a computer or tablet the <b>Atlas</b> now fills the whole page below the menu, as it already did on a phone.",
       "<b>100 new India cards</b> across Buddhism and Jainism, India's other faiths, caste and society, and the economy, with 92 new glossary terms.",
-      "463 new glossary terms and better links on cards across many collections, among them India, Korea and Japan.",
-      "New pictures on 40 cards, new figures in the number section of 23 more, and the Gobi Desert's box gives its highest point and average temperature.",
+      "481 new glossary terms and better links on cards across many collections, among them India, Korea and Japan.",
+      "New pictures on 41 cards, new figures in the number section of 23 more, and the Gobi Desert's box gives its highest point and average temperature.",
       "An Ancient Greece card's map now points at Mount Olympus.",
       "The Grand Canal's map now draws the canal as a line from Beijing to Hangzhou instead of a dot.",
       "<b>Graphs</b> on 227 World Geography country cards: a climate chart, a population pyramid, and religion and ethnic-group pies.",
@@ -71,8 +71,9 @@ window.CHANGELOG = [
       "Cards on gods, heroes and dynastic rulers get a <b>family tree</b>, two generations up and down, every name a glossary link (5 so far).",
       "The date line is now called the <b>number section</b>, since it holds figures as well as dates.",
       "A card map on a past year's borders now cites the sources of those borders as <b>numbered footnotes</b> in its legend.",
-      "4 rewritten card backgrounds in World History, Ancient Greece and Ancient Rome, 4 new main questions in Ancient Egypt and Ancient Rome and 2 new book quotations.",
+      "4 rewritten card backgrounds in World History, Ancient Greece and Ancient Rome, 5 new main questions in Ancient Egypt, Ancient Rome and Korea and 2 new book quotations.",
       "The maps of two Second World War campaign cards now show the two sides' states with a <b>timeline</b> of the front, month by month.",
+      "Card maps: the United States of 1796 now fills its window, the Comanche Nation shows today's states dotted, and Yeltsin and the Lakota get new maps.",
       "Opening a treasure chest now shows a <b>loading bar</b> and fetches its treasure as the chest appears, so the lid opens without a wait.",
       "On a phone, a place's drawer on the Atlas now opens just above the <b>timeline</b>, which stays in view; tap or drag it up for the cards.",
       "The Atlas timeline's back and forward arrows now move by the <b>years-per-second</b> setting; <b>[</b> and <b>]</b> still jump between changes.",

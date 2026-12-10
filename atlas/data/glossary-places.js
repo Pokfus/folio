@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"86ceac39b6f0653a","counts":{"terms":1736,"points":1500,"countries":236,"windows":2626,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a36cadea062cdffe","counts":{"terms":1736,"points":1500,"countries":236,"windows":2627,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3972,6 +3972,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"86ceac39b6f0653a","counts":
 "Tajikistan":[72.59,38.2,"country","adm0:tjk",0,11.26,67.35,36.69,75.16,41.03],
 "Takashima_Kōzaki_Site":[129.772,33.427,"site",0,0,0],
 "Taklamakan_Desert":[83.006,38.823,"region",0,0,0],
+"Talbot_County,_Maryland":[-76.18,38.75,"coord",0,0,0],
 "Tallahassee":[-84.28,30.45,"town",0,0,0],
 "Tambov":[41.595,52.781,"admin1","adm1:rus:ru-tam",0,30.73,39.951,51.594,43.238,53.823],
 "Tambov_Oblast":[41.595,52.781,"admin1","adm1:rus:ru-tam",0,30.73,39.951,51.594,43.238,53.823],

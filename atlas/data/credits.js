@@ -7,9 +7,9 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-10T08:20:20.308Z",
+ "generated": "2026-12-10T13:59:25.274Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
- "filesRead": 692,
+ "filesRead": 693,
  "sources": [
   {
    "id": "awmc-roman-extent-117",
@@ -123,6 +123,10 @@ window.ATLAS_CREDITS = {
      "sha256": "a7ff9b57b4346dd191d43719c7014f9abedcaabaf3ea9f4219cd3db2c307b19f",
      "shareAlike": false,
      "files": [
+      {
+       "path": "atlas/data/lakota-reservations.js",
+       "count": 1
+      },
       {
        "path": "atlas/data/us-reservations.js",
        "count": 1
