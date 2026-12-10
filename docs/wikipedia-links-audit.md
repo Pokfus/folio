@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9499 | the title is the article |
-| `redirect-variant` | 512 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9513 | the title is the article |
+| `redirect-variant` | 516 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 108 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 900 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 901 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 157 | only a disambiguation page; no link could be chosen |
+| `disambiguation` | 158 | only a disambiguation page; no link could be chosen |
 | `none` | 1019 | nothing matched; no link |
 
-**11036 of 12421 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11055 of 12441 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (900)
+## Redirected to a differently named article — check each (901)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -431,6 +431,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-797` **Tripitaka** → [Buddhist canons](https://en.wikipedia.org/wiki/Buddhist_canons) (from `Tripitaka`)
 - `in-814` **Decline of Buddhism in India** → [Decline of Buddhism in the Indian subcontinent](https://en.wikipedia.org/wiki/Decline_of_Buddhism_in_the_Indian_subcontinent) (from `Decline of Buddhism in India`)
 - `in-818` **Parshvanatha** → [Pārśvanātha](https://en.wikipedia.org/wiki/P%C4%81r%C5%9Bvan%C4%81tha) (from `Parshvanatha`)
+- `in-821` **Jain Agamas** → [Jain literature](https://en.wikipedia.org/wiki/Jain_literature) (from `Jain Agamas`)
 - `in-893` **Grand Anicut** → [Kallanai Dam](https://en.wikipedia.org/wiki/Kallanai_Dam) (from `Grand Anicut`)
 - `in-897` **Tree cotton** → [Gossypium arboreum](https://en.wikipedia.org/wiki/Gossypium_arboreum) (from `Tree cotton`)
 - `jp-009` **pit dwelling** → [Pit-house](https://en.wikipedia.org/wiki/Pit-house) (from `Pit dwelling`)
@@ -1073,7 +1074,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (157)
+## Disambiguation pages that could not be settled (158)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1164,6 +1165,7 @@ Pick the right article by hand, or leave the card without a link.
 - `in-701` **Reservation** — `Reservation` is a disambiguation page; its links: `Reservation (law)`, `Reservation in India`, `Indian reservation`, `Disallowance and reservation`, `Reservation (mixtape)`, `Table reservation`
 - `in-714` **Panchsheel** — `Pañcasīla` is a disambiguation page; its links: `Panchsheel Nagar district`, `Panchsheel Park metro station`
 - `in-755` **Ashrama** — `Ashram (disambiguation)` is a disambiguation page; its links: `Ashrama, California`, `Ashrama (stage)`
+- `in-828` **Mappila** — `Mappila` is a disambiguation page; its links: `Juda Mappila`, `Mappila Malayalam`, `Nasrani Mappila`, `Mappila songs`
 - `jp-072` **Tenji** — `Tenji` is a disambiguation page; its links: `Emperor Tenji`
 - `jp-093` **kokubunji** — `Kokubunji` is a disambiguation page; its links: `Kokubunji, Tokyo`, `Kokubunji, Kagawa`, `Kokubunji, Tochigi`, `87271 Kokubunji`, `Seibu Kokubunji Line`, `Kokubunji Station`
 - `jp-100` **Jinmu** — `Jinmu` is a disambiguation page; its links: `Jinmu Cape`

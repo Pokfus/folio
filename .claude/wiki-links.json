@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T04:05Z",
+ "generated": "2026-12-10T04:09Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9499,
-  "redirect-broader": 900,
-  "redirect-variant": 512,
+  "ok": 9513,
+  "redirect-broader": 901,
+  "redirect-variant": 516,
   "section-redirect": 203,
-  "disambiguation": 157,
+  "disambiguation": 158,
   "none": 1019,
   "disambig-resolved": 108,
   "list-page": 5,
@@ -96866,6 +96866,158 @@
     "Thomas the Apostle",
     "Sea Peoples"
    ]
+  },
+  "in-801": {
+   "answer": "Vihara",
+   "title": "Vihāra",
+   "url": "https://en.wikipedia.org/wiki/Vih%C4%81ra",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Vihara"
+  },
+  "in-802": {
+   "answer": "Stupa",
+   "title": "Stupa",
+   "url": "https://en.wikipedia.org/wiki/Stupa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-803": {
+   "answer": "Chaitya",
+   "title": "Chaitya",
+   "url": "https://en.wikipedia.org/wiki/Chaitya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-804": {
+   "answer": "Amaravati Stupa",
+   "title": "Amaravati Stupa",
+   "url": "https://en.wikipedia.org/wiki/Amaravati_Stupa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-805": {
+   "answer": "Bodh Gaya",
+   "title": "Bodh Gaya",
+   "url": "https://en.wikipedia.org/wiki/Bodh_Gaya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-806": {
+   "answer": "Bodhi Tree",
+   "title": "Bodhi tree",
+   "url": "https://en.wikipedia.org/wiki/Bodhi_tree",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Bodhi Tree"
+  },
+  "in-807": {
+   "answer": "Nagarjuna",
+   "title": "Nagarjuna",
+   "url": "https://en.wikipedia.org/wiki/Nagarjuna",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-808": {
+   "answer": "Madhyamaka",
+   "title": "Madhyamaka",
+   "url": "https://en.wikipedia.org/wiki/Madhyamaka",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-809": {
+   "answer": "Yogachara",
+   "title": "Yogachara",
+   "url": "https://en.wikipedia.org/wiki/Yogachara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-810": {
+   "answer": "Vajrayana",
+   "title": "Vajrayana",
+   "url": "https://en.wikipedia.org/wiki/Vajrayana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-821": {
+   "answer": "Jain Agamas",
+   "title": "Jain literature",
+   "url": "https://en.wikipedia.org/wiki/Jain_literature",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Jain Agamas"
+  },
+  "in-822": {
+   "answer": "Jain temple",
+   "title": "Jain temple",
+   "url": "https://en.wikipedia.org/wiki/Jain_temple",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-823": {
+   "answer": "Gommateshwara",
+   "title": "Gommateshwara statue",
+   "url": "https://en.wikipedia.org/wiki/Gommateshwara_statue",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Gommateshwara"
+  },
+  "in-824": {
+   "answer": "Jagat Seth",
+   "title": "Jagat Seth family",
+   "url": "https://en.wikipedia.org/wiki/Jagat_Seth_family",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Jagat Seth"
+  },
+  "in-825": {
+   "answer": "Jainism in India",
+   "title": "Jainism in India",
+   "url": "https://en.wikipedia.org/wiki/Jainism_in_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-826": {
+   "answer": "Islam in India",
+   "title": "Islam in India",
+   "url": "https://en.wikipedia.org/wiki/Islam_in_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-827": {
+   "answer": "Arab conquest of Sindh",
+   "title": "Arab conquest of Sindh",
+   "url": "https://en.wikipedia.org/wiki/Arab_conquest_of_Sindh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-828": {
+   "answer": "Mappila",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Mappila",
+   "suggestions": [
+    "Juda Mappila",
+    "Mappila Malayalam",
+    "Nasrani Mappila",
+    "Mappila songs"
+   ]
+  },
+  "in-829": {
+   "answer": "Conversion to Islam",
+   "title": "Conversion to Islam",
+   "url": "https://en.wikipedia.org/wiki/Conversion_to_Islam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-830": {
+   "answer": "Sufism",
+   "title": "Sufism",
+   "url": "https://en.wikipedia.org/wiki/Sufism",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

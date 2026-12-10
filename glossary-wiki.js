@@ -451,6 +451,7 @@ window.GLOSSARY_WIKI = {
 "Venus_(planet)": "Venus",
 "Venus_figurines": "Venus figurine",
 "Vesuvius": "Mount Vesuvius",
+"Vihara": "Vihāra",
 "Virgin_soil_epidemic": "Virgin-soil epidemic",
 "Virginia_(state)": "Virginia",
 "Virginia_Beach": "Virginia Beach, Virginia",

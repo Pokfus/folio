@@ -14541,7 +14541,23 @@ window.GLOSSARY = {
 "Gossypium_arboreum": "",
 "Kashmir_shawl": "",
 "Muziris_papyrus": "",
-"Chintz": ""
+"Chintz": "",
+"Vihara": "",
+"Chaitya": "",
+"Amaravati_Stupa": "",
+"Bodh_Gaya": "",
+"Bodhi_Tree": "",
+"Nagarjuna": "",
+"Madhyamaka": "",
+"Yogachara": "",
+"Jain_literature": "",
+"Jain_temple": "",
+"Gommateshwara_statue": "",
+"Jagat_Seth_family": "",
+"Jainism_in_India": "",
+"Arab_conquest_of_Sindh": "",
+"Malabar_Muslims": "",
+"Conversion_to_Islam": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21577,7 +21593,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sikh_gurus": "1469–1708",
 "Khalsa": "1699–",
 "Singh_Sabha_movement": "1873–1920s",
-"Muziris_papyrus": "c. 150 CE"
+"Muziris_papyrus": "c. 150 CE",
+"Nagarjuna": "c. 150–250"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31400,7 +31417,23 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ryot": ["Raiyat","Raiyot"],
 "Gossypium_arboreum": ["Tree cotton","Asiatic cotton"],
 "Kashmir_shawl": ["Kashmiri shawl","Cashmere shawl"],
-"Muziris_papyrus": ["P. Vindob. G 40822"]
+"Muziris_papyrus": ["P. Vindob. G 40822"],
+"Vihara": ["Vihāra","Viharas"],
+"Chaitya": ["Caitya","Chaitya hall","Chaityagriha"],
+"Amaravati_Stupa": ["Amaravati stupa","Amaravati Mahachaitya"],
+"Bodh_Gaya": ["Bodhgaya","Buddha Gaya","Bodh Gayā"],
+"Bodhi_Tree": ["Bodhi tree","Bo tree","Bo-tree","Mahabodhi tree"],
+"Nagarjuna": ["Nāgārjuna"],
+"Madhyamaka": ["Madhyamika","Mādhyamaka","Middle Way school"],
+"Yogachara": ["Yogacara","Yogācāra","Vijnanavada","Cittamatra"],
+"Jain_literature": ["Jain Agamas","Jain Agama","Agamas","Jain canon","Jaina literature"],
+"Jain_temple": ["Jain temples","Derasar","Basadi"],
+"Gommateshwara_statue": ["Gommateshwara","Gomateshwara","Gommatesvara","Bahubali statue"],
+"Jagat_Seth_family": ["Jagat Seth","Jagatseth","Jagat Seths","Jagat Sheth","House of Jagat Seth"],
+"Jainism_in_India": ["Indian Jains","Jains in India"],
+"Arab_conquest_of_Sindh": ["Umayyad conquest of Sindh","Arab conquest of Sind","conquest of Sind"],
+"Malabar_Muslims": ["Mappila","Mappilas","Moplah","Moplahs","Mappila Muslims"],
+"Conversion_to_Islam": ["conversion to Islam","Islamization","Islamisation","conversion to Islam in South Asia"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46276,7 +46309,23 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Gossypium_arboreum": ["plant","agriculture","textiles","india"],
 "Kashmir_shawl": ["object","textiles","kashmir","trade","india"],
 "Muziris_papyrus": ["text","trade","rome","india"],
-"Chintz": ["object","textiles","dyeing","trade","india"]
+"Chintz": ["object","textiles","dyeing","trade","india"],
+"Vihara": ["institution","religion","buddhism","architecture","india"],
+"Chaitya": ["building","religion","buddhism","architecture","india"],
+"Amaravati_Stupa": ["building","religion","buddhism","archaeology","india"],
+"Bodh_Gaya": ["place","religion","buddhism","pilgrimage","india"],
+"Bodhi_Tree": ["plant","religion","buddhism","pilgrimage","india"],
+"Nagarjuna": ["person","philosophy","buddhism","india"],
+"Madhyamaka": ["school of thought","philosophy","buddhism","india"],
+"Yogachara": ["school of thought","philosophy","buddhism","india"],
+"Jain_literature": ["text","religion","literature","jainism","india"],
+"Jain_temple": ["building","religion","architecture","jainism","india"],
+"Gommateshwara_statue": ["object","religion","art","jainism","india"],
+"Jagat_Seth_family": ["title","economy","history","bengal","india"],
+"Jainism_in_India": ["religion","society","jainism","india"],
+"Arab_conquest_of_Sindh": ["event","war","history","religion","india"],
+"Malabar_Muslims": ["people","religion","history","islam","india"],
+"Conversion_to_Islam": ["practice","religion","history","islam"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
