@@ -1316,7 +1316,9 @@
     const used = new Set(); const pick = (pool) => { for (let i = 0; i < pool.length; i++) { const k = pool[i].n.toLowerCase(); if (!used.has(k)) { used.add(k); return pool[i]; } } return null; };
     const c1 = pick(countries), a1 = pick(areas), c2 = pick(countries), a2 = pick(areas), p1 = pick(places);
     const area = (a) => a && { kind: "area", n: a.n, year: a.shown, shown: a.shown, rings: a.rings, lon: a.lon, lat: a.lat, ids: a.ids, slugs: a.slugs };
-    return [c1 && { kind: "entity", n: c1.n, year: MAXY2 }, area(a1), c2 && { kind: "entity", n: c2.n, year: MAXY2 }, area(a2), p1 && { kind: "point", n: p1.n, lon: p1.lon, lat: p1.lat, tol: p1.tol, cap: p1.cap, ids: p1.ids, year: MAXY2 }].filter(Boolean);
+    const out = [c1 && { kind: "entity", n: c1.n, year: MAXY2 }, area(a1), c2 && { kind: "entity", n: c2.n, year: MAXY2 }, area(a2), p1 && { kind: "point", n: p1.n, lon: p1.lon, lat: p1.lat, tol: p1.tol, cap: p1.cap, ids: p1.ids, year: MAXY2 }].filter(Boolean);
+    out.spare = () => { const a = pick(areas); return a ? area(a) : null; };   // the next area of the day's seeded order: what replaces an area round whose answer has no ground of its own in its year (fi2AreaSound)
+    return out;
   }
   const FI2_NAMES = {   // = FINDIT_NAMES: a map label is not a question (see docs/minigames.md "A MAP LABEL IS NOT A QUESTION")
     "congo": "Republic of the Congo (Congo-Brazzaville)", "dem. rep. congo": "Democratic Republic of the Congo (Congo-Kinshasa)", "s. sudan": "South Sudan", "w. sahara": "Western Sahara", "central african rep.": "Central African Republic",
@@ -1327,6 +1329,28 @@
     "ashmore and cartier is.": "Ashmore and Cartier Islands", "clipperton i.": "Clipperton Island", "marshall is.": "Marshall Islands", "solomon is.": "Solomon Islands", "falkland is.": "Falkland Islands", "cayman is.": "Cayman Islands",
     "cook is.": "Cook Islands", "pitcairn is.": "Pitcairn Islands", "coral sea is.": "Coral Sea Islands", "spratly is.": "Spratly Islands",
   };
+  /* AN AREA ROUND'S ANSWER MUST HOLD ITS OWN GROUND IN ITS YEAR (2026-12-10, on a report: "Find Han dynasty — as it stood in 7" over a map whose
+     every Han face was the Xin dynasty's). A round's year is the midpoint of its cards' span, frozen in findit-areas.js with the rings the retired
+     polities.js gave the series then; history.bin can give that year to another polity (Cliopatria dates Xin from 6 CE, when Wang Mang became
+     regent, and leaves Han two specks for 6–13 — and the frozen rings are those specks too). So before an area round is shown, once the whole
+     history is in, the answer's faces in that year are measured: under FI2_AREA_FLOOR (deg², the longitude scaled by cos lat; about 120 km²) or
+     under FI2_AREA_SOUND of the frozen rings' area, the round is replaced by the next area of the day's seeded order (`rounds.spare`), as an area
+     with nothing to tap is never dealt. Measured on 2026-12-10 over all 103 frozen rounds: Han|7 and Malacca Sultanate|1460 are 0.003 and fail;
+     the smallest real answer, the Roman Kingdom of 630 BCE, is 0.028. The still renderer scores on the frozen rings and is never checked. */
+  const FI2_AREA_FLOOR = 0.01, FI2_AREA_SOUND = 0.25;
+  const fi2RingArea = (ring) => { let a = 0; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { let dx = ring[i][0] - ring[j][0]; if (dx > 180) dx -= 360; else if (dx < -180) dx += 360; a += dx * Math.cos((ring[i][1] + ring[j][1]) * Math.PI / 360) * (ring[i][1] + ring[j][1]); } return Math.abs(a / 2); };   // deg² of a lon/lat ring, the longitude scaled by cos(lat): enough for a ratio
+  const fi2VecRing = (v) => { const out = []; for (let k = 0; k + 2 < v.length; k += 3) out.push([Math.atan2(v[k + 1], v[k]) * 180 / Math.PI, Math.asin(Math.max(-1, Math.min(1, v[k + 2]))) * 180 / Math.PI]); return out; };
+  function fi2AreaSound(hub, r) {   // Promise of true / false; true whenever it cannot tell (no history, the still renderer, no frozen rings)
+    if (!hub || hub.canvas2d || !hub.entityRings || !r.slugs || !r.slugs.length || !r.rings || !r.rings.length) return Promise.resolve(true);
+    const want = r.rings.reduce((t, g) => t + fi2RingArea(g), 0); if (!(want > 0)) return Promise.resolve(true);
+    const t0 = Date.now();
+    const ask = () => hub.entityRings(r.slugs.map((s) => "pol:" + s), r.shown, 0).then((res) => {
+      if (!res || (hub.historyKind && hub.historyKind() !== "full")) { if (Date.now() - t0 > 20000 || (hub.historyFailed && hub.historyFailed())) return true; return new Promise((ok) => setTimeout(ok, 250)).then(ask); }   // the history is not in yet
+      const got = (res.rings || []).reduce((t, v) => t + fi2RingArea(fi2VecRing(v)), 0);
+      return got >= FI2_AREA_FLOOR && got >= want * FI2_AREA_SOUND;
+    }, () => true);
+    return ask();
+  }
   const fi2Name = (n) => FI2_NAMES[String(n || "").trim().toLowerCase()] || n;
   const fi2Year = (y) => (y >= new Date().getFullYear() ? "today" : y < 0 ? -y + (W.FolioEra && W.FolioEra() === "ad" ? " BC" : " BCE") : String(y));
   function run(root) {
@@ -1380,7 +1404,7 @@
         confirmEl.addEventListener("click", commit);
         clearEl.addEventListener("click", () => { clearPick(); win.schedule(); });
         board.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); if (pick && !confirmEl.hidden) commit(); else if (!pick) tapAt({ clientX: board.getBoundingClientRect().left + board.clientWidth / 2, clientY: board.getBoundingClientRect().top + board.clientHeight / 2 }); } });
-        mgEl.hidden = false; showRound();
+        mgEl.hidden = false; verifyAreas(); showRound();
       });
     }).catch(() => { if (!disposed) fail(); });
     new MutationObserver(() => { if (!root.isConnected) { disposed = true; if (win) win.stop(); } }).observe(document.body, { childList: true, subtree: true });
@@ -1452,10 +1476,34 @@
       namedNow = out;
       ctx.restore();
     }
+    /* every area round of the day is checked once (fi2AreaSound), in order, from the deal on — in the background while round 1 is played — and an unsound one is replaced by
+       the next area of the seeded order (checked in turn); a round is shown only once it is `sound`, so a replacement never swaps a question in front of the reader */
+    let areaCheck = null;
+    function verifyAreas() {
+      let chain = Promise.resolve();
+      rounds.forEach((r0, i) => {
+        if (r0.kind !== "area") return;
+        const chk = () => { const r = rounds[i]; if (!r || r.sound || disposed) return; return fi2AreaSound(hubRef, r).then((ok) => {
+          if (disposed) return; if (ok) { r.sound = true; return; }
+          const alt = rounds.spare && rounds.spare(); if (!alt) { r.sound = true; return; }   // nothing left to deal: keep it rather than lose the round
+          rounds[i] = alt; return chk();
+        }); };
+        chain = chain.then(chk);
+      });
+      return (areaCheck = chain.catch(() => { rounds.forEach((r) => { if (r.kind === "area") r.sound = true; }); }));
+    }
     // ---- the game (rules, scoring and wording as v1's) ----
     function clearPick() { pick = null; pickPin = null; marks = marks.filter((m) => !m.pick); confirmEl.hidden = true; clearEl.hidden = true; }
     function showRound() {
-      const r = rounds[ri]; tries = 0; lock = false; pulse = null; marks = []; pin = null; shown = null; named = null; namedNow = []; clearPick();
+      const r = rounds[ri];
+      if (r.kind === "area" && !r.sound) {   // its check (verifyAreas, begun at the deal) has not answered yet: the veil until it does
+        tries = 0; lock = true; marks = []; pin = null; shown = null; named = null; namedNow = []; clearPick(); fbEl.hidden = true; nextEl.hidden = true;
+        roundEl.textContent = "Round " + (ri + 1) + " / " + rounds.length; scoreEl.textContent = found + " found"; qEl.textContent = "…";
+        fly(15, 20, 1); startWait("Drawing the world of " + fi2Year(r.shown) + "…"); win.schedule();
+        const my = ri; (areaCheck || Promise.resolve()).then(() => (rounds[my] === r && r.sound ? null : verifyAreas())).then(() => { if (!disposed && ri === my) showRound(); });   // verifyAreas marks every area round sound or replaces it, so this ends
+        return;
+      }
+      tries = 0; lock = false; pulse = null; marks = []; pin = null; shown = null; named = null; namedNow = []; clearPick();
       roundEl.textContent = "Round " + (ri + 1) + " / " + rounds.length; scoreEl.textContent = found + " found";
       qEl.innerHTML = r.kind === "area" ? "Find <b>" + esc(r.n) + "</b> — as it stood in " + fi2Year(r.shown) : (r.kind === "point" && r.cap ? "Find the city of <b>" + esc(r.n) + "</b>" : "Find <b>" + esc(fi2Name(r.n)) + "</b>") + " on today's map";
       cart.textContent = r.kind === "area" ? "FULL ATLAS · " + fi2Year(r.shown) : "TODAY";
