@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1639", released: "2026-12-10T21:14Z" };
+window.FOLIO_VERSION = { v: "1.1643", released: "2026-12-10T22:46Z" };
 
 window.CHANGELOG = [
   {
@@ -44,7 +44,7 @@ window.CHANGELOG = [
     items: [
       "1,028 more cards across 16 collections now quote the <b>Library</b> book they cite, with a button that opens the passage.",
       "Nineteen more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
-      "A new <b>Japan</b> geography collection opens with its first card, and the Atlas now draws Japan's 47 <b>prefectures</b> when States and provinces is on.",
+      "A new <b>Japan</b> geography collection opens with its first 26 cards, and the Atlas now draws Japan's 47 <b>prefectures</b> when States and provinces is on.",
       "A card or glossary map that shades a state, a country or an area now opens zoomed so the whole of it <b>just fits the window</b>.",
       "28 new books in the Library, among them the <b>Tale of Genji</b>, Nitobe's <b>Bushido</b>, Jung's <b>Psychology of the Unconscious</b> and Wundt's <b>Physiological Psychology</b>.",
       "The <b>What year?</b> and <b>Who is this?</b> daily games are retired for now; four games remain on the home page.",

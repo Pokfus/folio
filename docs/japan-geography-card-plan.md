@@ -24,7 +24,8 @@ and the facts grid, and 📖 **`docs/india-geography-card-plan.md`** is the clos
 admin-1 layer) — **read the sections each deck below points at before writing a card**. This file records only
 the running orders and the decisions particular to Japan.
 
-**Written so far: none.** The next card to write is the lowest `gjp-NNN` not in `data.js` — `gjp-001` Tokyo:
+**Written so far: 26** — `gjp-501` Tokyo and the prefectures `gjp-001`–`gjp-025` (batches 1–5, below). The next
+card is the lowest `gjp-NNN` not in `data.js` — `gjp-026` Shiga:
 
     node .claude/next-cards.js gjp- 5
 
@@ -174,7 +175,11 @@ retitle a line in the same commit when research says so.
 
 ## Sourcing
 
-**Not measured at planning.** Run `node .claude/check-reach.js` before the first batch and record what answers here.
+**Measured 2026-12-10 (batch 1).** `stat.go.jp` answers and carries the facts grid: the 2020 census *Major Results*
+PDF (every prefecture and municipality) and the *Japan Statistical Yearbook 2027*, chapter 1 PDF (table 1-1, areas as of
+1 April 2026 from the GSI; table 1-10, the 1991–2020 normals of every prefectural capital's station — daily MEANS, not
+highs). `gsi.go.jp` and UNESCO's site do not answer. The prefectures' and Tokyo's English pages, J-STAGE and DOIs,
+Wikisource's 1911 Britannica, the IUCN World Heritage Outlook and `env.go.jp` answer. Was planned:
 Likely spines, to be checked rather than assumed: the Statistics Bureau of Japan (`stat.go.jp`, `e-stat.go.jp`) for
 population; the Geospatial Information Authority of Japan (`gsi.go.jp`) for areas, summit heights, lake areas and river
 lengths; the Japan Meteorological Agency (`jma.go.jp`) for the active volcanoes; the prefectures' own sites
@@ -191,6 +196,58 @@ Measured 2026-12-10: `Japan`, `Tokyo`, `Kyoto`, `Hokkaido`, `Fukuoka`, `Kamakura
 the city (or island) and the prefecture: read the existing term before keying a prefecture, and key the prefecture
 `Kyoto_Prefecture` etc. where the bare key is the city. Grep before every `add-glossary.js`, which overwrites in
 silence; the glossary carries both spellings as aliases where a macron differs (the history plan's rule).
+
+## As written: the batch log
+
+**Batch 1 (2026-12-10), `gjp-001`–`gjp-005`**: Tokyo, Kanagawa, Osaka, Aichi, Saitama.
+- **The facts grid** is `Kind | Capital | Population | Area` (Tokyo: `Seat | Shinjuku`), figures to three digits; Kind is
+  Metropolis, Urban prefecture (Osaka, Kyoto) or Prefecture. Population is S1 (2020 census), area the Yearbook's table 1-1.
+- **Answers**: `gjp-001` is *Tokyo* (added with `--allow-twin`: `gjp-501` answers Tokyo too — one is the shape, the other the
+  seat's dot); *Osaka Prefecture* and *Saitama Prefecture* where the bare name is the capital city; *Kanagawa*, *Aichi* bare.
+- **`gjp-001` does not repeat `gjp-501`**: no 1943 merger, Edo, 1923 or 1945 — its history is Musashi, the islands joining,
+  Tama's transfer in 1893 and Ogasawara; three of block 2's five sentences are Ogasawara's, for want of an opened source
+  on Tama's growth. **`map.zoom: 30`** (set after batch 1): fitted whole, Ogasawara 1,000 km south left the mainland a sliver
+  at the window's top edge; at 30 it opens on the mainland and the Izu chain, Ogasawara off the frame (Lakshadweep's rule).
+- **Glossary**: `Osaka_Prefecture` and `Aichi_Prefecture` new; `Kanagawa_Prefecture`, `Saitama_Prefecture`, `Tokyo` existed.
+- **Dropped for want of an opened source**: the three unifiers (Aichi), the Chichibu Incident (Saitama), Expo 1970/2025 and
+  medieval Sakai (Osaka), Yokosuka's US base and the Tanzawa (Kanagawa), Ōta Dōkan and the 1964 Olympics (Tokyo).
+
+**Batch 2 (2026-12-10), `gjp-006`–`gjp-010`**: Chiba Prefecture, Hyōgo, Hokkaido, Fukuoka Prefecture, Shizuoka Prefecture.
+- **Hokkaido** is Kind `Circuit (dō)`; its area row is the official figure, which counts the disputed islands, and the card
+  says so in one sentence — "four islands off its north-east", never "the southern Kurils" (Japan's sources reject the name).
+  Its answer links the existing `Hokkaido` term (the island); no prefecture term was written.
+- **Glossary**: `Chiba_Prefecture`, `Hyōgo_Prefecture`, `Fukuoka_Prefecture`, `Shizuoka_Prefecture` new.
+- **Dropped for want of an opened source**: Kasori and the Chiba clan (Chiba), Ōwada no tomari and the Rokkō range (Hyōgo),
+  Daisetsuzan and the battle of Hakodate (Hokkaido), Okinoshima and the 1876 merger (Fukuoka), tea and the Tōkai
+  earthquake risk (Shizuoka; tea because Kagoshima passed Shizuoka in 2024–25).
+
+**Batch 3 (2026-12-10), `gjp-011`–`gjp-015`**: Ibaraki, Hiroshima Prefecture, Kyoto Prefecture, Miyagi, Niigata Prefecture.
+- **The Yearbook citation names table 1-3 where a card gives an island's area** (`gjp-012`; `gjp-001` corrected after the
+  fact): "tables 1-1, 1-3 and 1-10".
+- **The city's own story is kept to a sentence** on Hiroshima (the bombing) and Kyoto (Heian-kyō, 1,100 years): both belong
+  to the capital cards `gjp-512` / `gjp-513`.
+- **Glossary**: `Ibaraki_`, `Hiroshima_`, `Kyoto_`, `Miyagi_` and `Niigata_Prefecture` new (`Kyoto` is the city).
+- **Dropped for want of an opened source**: Kashima Shrine and the Tengu rising (Ibaraki), Mōri Motonari by name and Mazda
+  (Hiroshima), the Ōnin War (Kyoto), Taga Castle's Emishi frontier and the 1876 borders (Miyagi), the 1858 treaty and 1869
+  opening of Niigata's port (Niigata).
+
+**Batch 4 (2026-12-10), `gjp-016`–`gjp-020`**: Nagano Prefecture, Gifu Prefecture, Gunma, Tochigi, Okayama Prefecture.
+- **The Yearbook's other tables** carry the physical figures: 1-4 (lakes: Chūzenji), 1-5 (mountains: Okuhotaka, Nagano's 14 of
+  Japan's 21 peaks over 3,000 m) and 1-6 (river systems); each card's S2 citation names the tables it uses. Nagano's 965 mm
+  is the lowest annual rainfall of the 47 stations of table 1-10 (checked).
+- **Glossary**: `Nagano_`, `Gifu_`, `Gunma_`, `Tochigi_` and `Okayama_Prefecture` new.
+- **Dropped for want of an opened source**: Kawanakajima and Zenkōji (Nagano), Nobunaga's naming of Gifu (a capital-card
+  fact anyway) and Shirakawa-gō's inscription year (Gifu), Nakajima Aircraft and the capital's move to Maebashi (Gunma),
+  Kegon Falls and the Ashikaga clan (Tochigi), Bizen ware and Mizushima by name (Okayama).
+
+**Batch 5 (2026-12-10), `gjp-021`–`gjp-025`**: Fukushima Prefecture, Mie, Kumamoto Prefecture, Kagoshima Prefecture,
+Okinawa Prefecture.
+- **Okinawa answers "Okinawa Prefecture"**, the plan's full-name form: the alias "Okinawa" belongs to the glossary's
+  `Okinawa_Island`. The Senkaku Islands get one neutral sentence (included in the reversion of the Ryukyus in 1972).
+- **Glossary**: `Fukushima_`, `Mie_`, `Kagoshima_` and `Okinawa_Prefecture` new; Kumamoto reuses `Kumamoto_Prefecture`.
+- **Dropped for want of an opened source**: the Shirakawa barrier and the Jōban coalfield (Fukushima), the G7 summit and
+  Mikimoto's year (Mie), the decorated tombs and the Hosokawa dates (Kumamoto), the Hayato and Chiran (Kagoshima), the
+  1429 unification's wording and the 2019 Shuri fire (Okinawa).
 
 # The list
 
