@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1623", released: "2026-12-10T16:05Z" };
+window.FOLIO_VERSION = { v: "1.1624", released: "2026-12-10T16:49Z" };
 
 window.CHANGELOG = [
   {
@@ -53,8 +53,8 @@ window.CHANGELOG = [
       "<b>Find it</b> skips a past state whose land the map gives to another that year (Han in 7 CE, held by Xin) and deals the next one.",
       "On a computer or tablet the <b>Atlas</b> now fills the whole page below the menu, as it already did on a phone.",
       "<b>100 new India cards</b> across Buddhism and Jainism, India's other faiths, caste and society, and the economy, with 92 new glossary terms.",
-      "558 new glossary terms and better links on cards across many collections, among them India, Korea and Japan.",
-      "New pictures on 47 cards, new figures in the number section of 25 more, and the Gobi Desert's box gives its highest point and average temperature.",
+      "630 new glossary terms and better links on cards across many collections, among them India, Korea and Japan.",
+      "New pictures on 53 cards, new figures in the number section of 25 more, and the Gobi Desert's box gives its highest point and average temperature.",
       "An Ancient Greece card's map now points at Mount Olympus.",
       "The Grand Canal's map now draws the canal as a line from Beijing to Hangzhou instead of a dot.",
       "<b>Graphs</b> on 227 World Geography country cards: a climate chart, a population pyramid, and religion and ethnic-group pies.",
@@ -76,6 +76,7 @@ window.CHANGELOG = [
       "Card maps: the United States of 1796 now fills its window, the Comanche Nation shows today's states dotted, and Yeltsin and the Lakota get new maps.",
       "The Historical States cards now give each state's <b>population at its peak</b> in place of its heartland, and the Great Buddha of Kamakura gets a map.",
       "The Stone Age card gets a <b>timeline</b>, the Ardennes card a map, and a lowercase <i>mercury</i> now opens the metal, never the planet.",
+      "The Pacific card gives the ocean's <b>average depth</b>, Kilimanjaro's gives its prominence, and its map marks the mountain with a peak triangle.",
       "Opening a treasure chest now shows a <b>loading bar</b> and fetches its treasure as the chest appears, so the lid opens without a wait.",
       "On a phone, a place's drawer on the Atlas now opens just above the <b>timeline</b>, which stays in view; tap or drag it up for the cards.",
       "The Atlas timeline's back and forward arrows now move by the <b>years-per-second</b> setting; <b>[</b> and <b>]</b> still jump between changes.",
