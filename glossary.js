@@ -14540,7 +14540,8 @@ window.GLOSSARY = {
 "Calico": "",
 "Gossypium_arboreum": "",
 "Kashmir_shawl": "",
-"Muziris_papyrus": ""
+"Muziris_papyrus": "",
+"Chintz": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -46274,7 +46275,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Calico": ["object","textiles","trade","india"],
 "Gossypium_arboreum": ["plant","agriculture","textiles","india"],
 "Kashmir_shawl": ["object","textiles","kashmir","trade","india"],
-"Muziris_papyrus": ["text","trade","rome","india"]
+"Muziris_papyrus": ["text","trade","rome","india"],
+"Chintz": ["object","textiles","dyeing","trade","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
