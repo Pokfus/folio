@@ -78,7 +78,7 @@ window.CHANGELOG = [
       "On the Atlas, closing a state's drawer now keeps the state <b>selected</b>; tap another state or empty ground to change or clear it.",
       "The Atlas tidies its names: <b>Corinth</b> and <b>Serbia</b> plainly, no continent, subcontinent or steppe names, and smaller province names.",
       "On the Atlas, Actium is now marked as a site, and the <b>Polish Corridor</b> is named only in 1920–1939, the years it existed.",
-      "Fourteen more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
+      "Sixteen more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "The Atlas and its windows now draw every state and country in one <b>grey</b>; only the state you select shows its colour.",
       "The Atlas and its windows now colour the land by <b>biome</b> (forest, grassland, desert, tundra, ice); a Legend switch and a window button turn it off.",
       "With biomes and relief both on, the Atlas now keeps the <b>mountains</b> clearly visible: deeper shading, and heights tinted over the biome colour.",
