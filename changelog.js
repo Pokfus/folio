@@ -42,7 +42,7 @@ window.CHANGELOG = [
     d: "2026-12-10",
     t: "Flag cards tell the story of the flag",
     items: [
-      "Cards in the <b>Flags</b> collection now explain the flag itself — its history and meaning — with its own dates and sources (1 flag so far).",
+      "Cards in the <b>Flags</b> collection now explain the flag itself — its history and meaning — with its own dates and sources (4 flags so far).",
     ],
   },
   {
