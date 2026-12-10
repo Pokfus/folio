@@ -13945,6 +13945,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      EURIPIDES TEST: held 19 or more from the books read beside it (Columbus, Las Casas): this near-black plum stands
      11.3 from its nearest, Petrie's Egyptian Tales, 20.4 from the nearer companion, and reads 9.81:1. */
   "Bernal Díaz del Castillo": "#2C1930",
+  /* Dec 2026, adding Kropotkin's Memoirs and Gogol's Dead Souls: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85,
+     4.5:1 on all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 142
+     inks above: Kropotkin's violet 10.6 from its nearest, 5.56:1 on the tightest light paper; Gogol's plum, taken next
+     with Kropotkin's counted, 10.5 from its nearest, 6.21:1. */
+  "Peter Kropotkin": "#563F60",
+  "Nikolai Gogol": "#662667",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. A scripture
@@ -21126,6 +21132,76 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Section",
       count: 28,
       total: 28,
+    },
+    {
+      id: "kropotkin-memoirs",
+      title: "Memoirs of a Revolutionist",
+      author: "Peter Kropotkin",
+      written: "1898–1899",
+      year: 1898,
+      added: "2026-12-10",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the Preface of 1906
+      glossUntil: 1906,
+      /* NO `translator`: Kropotkin wrote the book in English. */
+      edition: "Swan Sonnenschein & Co., London, 1906 (the second edition: the text of 1899, with George Brandes's Preface and a Preface to this edition by Kropotkin)",
+      /* Kropotkin died in 1921, Brandes in 1927: free in the US and wherever the term is life plus eighty or less.
+         Gutenberg's ebook 73882. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States and almost everywhere else. Peter Kropotkin wrote the Memoirs in English " +
+        "and published them in 1899; he died in 1921, and George Brandes, whose Preface the edition carries, died in " +
+        "1927. The text is Project Gutenberg's transcription of the London edition of 1906.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/73882",
+      /* NO `origLang`: the book is English. Sixty-eight sections — Kropotkin's note of 1899, Brandes's Preface, the
+         Preface of 1906 and the sixty-five sections of the six Parts, which restart at I in each Part. */
+      chapterWord: "Section",
+      count: 68,
+      total: 68,
+      parts: [
+        { n: 1, label: "Prefaces", note: "Kropotkin's note of 1899, Brandes, the Preface of 1906" },
+        { n: 2, label: "Part First: Childhood", note: "10 sections — Moscow, the household, the serfs" },
+        { n: 3, label: "Part Second: The Corps of Pages", note: "9 — St. Petersburg, the emancipation of 1861" },
+        { n: 4, label: "Part Third: Siberia", note: "8 — Irkútsk, the Amúr, the expeditions" },
+        { n: 5, label: "Part Fourth: St. Petersburg—First Journey to Western Europe", note: "16 — the Jura, the circle of Tchaykóvsky, the arrest" },
+        { n: 6, label: "Part Fifth: The Fortress—The Escape", note: "5" },
+        { n: 7, label: "Part Sixth: Western Europe", note: "17 — Switzerland, France, Clairvaux, England" },
+      ],
+    },
+    {
+      id: "gogol-dead-souls",
+      title: "Dead Souls",
+      subtitle: "Мёртвые души",
+      author: "Nikolai Gogol",
+      written: "1835–1852",
+      year: 1835,
+      added: "2026-12-10",
+      tradition: "Enlightenment and revolution",
+      form: "Tales and fiction",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Gogol's death
+      glossUntil: 1852,
+      translator: "C. J. Hogarth",
+      edition: "Translated by C. J. Hogarth, Everyman's Library, J. M. Dent & Sons, London, and E. P. Dutton, New York, 1915",
+      /* Public domain in the US (first published 1915) and wherever the term is life plus seventy or less: Hogarth died
+         in 1942 or 1945. Gutenberg's ebook 1081. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States. Nikolai Gogol died in 1852, so the novel itself has long been out of " +
+        "copyright. C. J. Hogarth's English translation was first published in Everyman's Library in 1915, before " +
+        "1931, and Hogarth died in 1945 at the latest, so it is also out of copyright where copyright lasts for the " +
+        "translator's life plus seventy years or less. The text is Project Gutenberg's transcription.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/1081",
+      /* NO `origLang`: no Russian column. Sixteen tabs: Gogol's Preface of 1846, the eleven chapters of Part I and the
+         four that survive of Part II. */
+      chapterWord: "Chapter",
+      count: 16,
+      total: 16,
+      parts: [
+        { n: 1, label: "Author's Preface", note: "to the second edition, 1846" },
+        { n: 2, label: "Part I", note: "11 chapters — the town of N., the five landowners" },
+        { n: 3, label: "Part II", note: "4 chapters, unfinished — Tientietnikov, Kostanzhoglo, Khlobuev" },
+      ],
     },
     {
       id: "thoreau-civil-disobedience",
