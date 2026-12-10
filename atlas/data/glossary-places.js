@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"80cc6f5df8ea669e","counts":{"terms":1739,"points":1503,"countries":236,"windows":2629,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"93866c6bb9c7dfe5","counts":{"terms":1741,"points":1505,"countries":236,"windows":2631,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -787,6 +787,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"80cc6f5df8ea669e","counts":
 "Kültepe":"pl:q538605",
 "Kīlauea":"pl:q188698",
 "Kōtoku-in":"pl:q672056",
+"L'Anse_aux_Meadows":"pl:q189113",
 "La_Chapelle-aux-Saints":"pl:q63073",
 "La_Paz":"city:1159151133",
 "Laconia":"pl:q11723836",
@@ -1432,6 +1433,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"80cc6f5df8ea669e","counts":
 "Springfield_(Illinois)":"city:1159146271",
 "Sri_Jayawardenepura_Kotte":"pl:q41963",
 "Sri_Lanka":"adm0:lka",
+"St._Louis":"city:1159151231",
 "St._Paul":"city:1159149197",
 "St_George's_Church,_Gravesend":"pl:q7593137",
 "St_Mary's_Hospital,_London":"pl:q3495342",
@@ -2920,6 +2922,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"80cc6f5df8ea669e","counts":
 "Kültepe":[35.633,38.85,"site",0,0,0],
 "Kīlauea":[-155.287,19.421,"mountain",0,0,0],
 "Kōtoku-in":[139.536,35.317,"site",0,0,0],
+"L'Anse_aux_Meadows":[-55.531,51.595,"site",0,0,0],
 "La_Chapelle-aux-Saints":[1.713,44.982,"town",0,0,0],
 "La_Paz":[-68.152,-16.496,"capital",0,0,0],
 "Labyrinth_of_Egypt":[30.899,29.274,"coord",0,0,0],
@@ -3898,6 +3901,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"80cc6f5df8ea669e","counts":
 "Srirangam":[78.68,10.87,"coord",0,0,0],
 "Srivijaya":[103.207,-2.143,"polity","pol:srivijaya",718,4.34,98.211,-5.938,108.221,9.862],
 "St._Augustine,_Florida":[-81.304,29.889,"coord",0,0,0],
+"St._Louis":[-90.242,38.637,"city",0,0,0],
 "St._Paul":[-93.085,44.944,"town",0,0,0],
 "St_George's_Church,_Gravesend":[0.368,51.444,"site",0,0,0],
 "St_Mary's_Hospital,_London":[-0.173,51.517,"site",0,0,0],

@@ -15219,7 +15219,18 @@ window.GLOSSARY = {
 "Ring_of_Fire": "",
 "Society_Islands": "",
 "Trieste_(bathyscaphe)": "",
-"Vasco_Núñez_de_Balboa": ""
+"Vasco_Núñez_de_Balboa": "",
+"Brahmaputra_River": "",
+"Ellen_Gates_Starr": "",
+"George_Pullman": "",
+"Halsted_Street": "",
+"Hull_House": "",
+"Jane_Addams": "",
+"Meghna_River": "",
+"Prime_Minister_of_Bangladesh": "",
+"Rockford_University": "",
+"Sheikh_Mujibur_Rahman": "",
+"St._Louis": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22465,7 +22476,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ferdinand_Magellan": "c. 1480–1521",
 "Hindu_Marriage_Act,_1955": "1955",
 "Trieste_(bathyscaphe)": "1952",
-"Vasco_Núñez_de_Balboa": "c. 1475–1519"
+"Vasco_Núñez_de_Balboa": "c. 1475–1519",
+"Ellen_Gates_Starr": "1859–1940",
+"George_Pullman": "1831–1897",
+"Hull_House": "1889",
+"Jane_Addams": "1860–1935",
+"Sheikh_Mujibur_Rahman": "1920–1975"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32718,7 +32734,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Hindu_Marriage_Act,_1955": ["Hindu Marriage Act"],
 "Names_of_India": ["Bharatavarsha"],
 "Polynesia": ["East Polynesia"],
-"Ring_of_Fire": ["Pacific Ring of Fire"]
+"Ring_of_Fire": ["Pacific Ring of Fire"],
+"Hull_House": ["Hull-House"],
+"Rockford_University": ["Rockford Seminary"],
+"Sheikh_Mujibur_Rahman": ["Mujibur Rahman"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -48278,7 +48297,18 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ring_of_Fire": ["geology","volcano","earthquake","pacific ocean","plate tectonics"],
 "Society_Islands": ["islands","archipelago","polynesia","france","pacific ocean"],
 "Trieste_(bathyscaphe)": ["vessel","submersible","oceanography","exploration","united states navy"],
-"Vasco_Núñez_de_Balboa": ["person","explorer","conquistador","spain","panama"]
+"Vasco_Núñez_de_Balboa": ["person","explorer","conquistador","spain","panama"],
+"Brahmaputra_River": ["river","geography","tibet","india","bangladesh"],
+"Ellen_Gates_Starr": ["person","social reform","arts","chicago","united states"],
+"George_Pullman": ["person","industry","railways","chicago","united states"],
+"Halsted_Street": ["street","chicago","illinois","united states"],
+"Hull_House": ["building","social reform","chicago","united states"],
+"Jane_Addams": ["person","social reform","peace","chicago","united states"],
+"Meghna_River": ["river","geography","bangladesh","south asia"],
+"Prime_Minister_of_Bangladesh": ["office","politics","government","bangladesh","south asia"],
+"Rockford_University": ["university","education","illinois","united states"],
+"Sheikh_Mujibur_Rahman": ["person","politics","bangladesh","pakistan","south asia"],
+"St._Louis": ["city","missouri","united states","mississippi river"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
