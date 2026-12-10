@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-10T04:01Z",
+ "generated": "2026-12-10T04:05Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9493,
-  "redirect-broader": 898,
-  "redirect-variant": 511,
+  "ok": 9499,
+  "redirect-broader": 900,
+  "redirect-variant": 512,
   "section-redirect": 203,
   "disambiguation": 157,
-  "none": 1018,
+  "none": 1019,
   "disambig-resolved": 108,
   "list-page": 5,
   "search-match": 10,
@@ -96786,6 +96786,86 @@
    "url": "https://en.wikipedia.org/wiki/Padroado",
    "via": "glossary",
    "status": "ok"
+  },
+  "in-891": {
+   "answer": "Economic history of India",
+   "title": "Economic history of India",
+   "url": "https://en.wikipedia.org/wiki/Economic_history_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-892": {
+   "answer": "Kharif",
+   "title": "Kharif crop",
+   "url": "https://en.wikipedia.org/wiki/Kharif_crop",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Kharif"
+  },
+  "in-893": {
+   "answer": "Grand Anicut",
+   "title": "Kallanai Dam",
+   "url": "https://en.wikipedia.org/wiki/Kallanai_Dam",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Grand Anicut"
+  },
+  "in-894": {
+   "answer": "Zamindar",
+   "title": "Zamindar",
+   "url": "https://en.wikipedia.org/wiki/Zamindar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-895": {
+   "answer": "Ryot",
+   "title": "Ryot",
+   "url": "https://en.wikipedia.org/wiki/Ryot",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-896": {
+   "answer": "Calico",
+   "title": "Calico",
+   "url": "https://en.wikipedia.org/wiki/Calico",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-897": {
+   "answer": "Tree cotton",
+   "title": "Gossypium arboreum",
+   "url": "https://en.wikipedia.org/wiki/Gossypium_arboreum",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Tree cotton"
+  },
+  "in-898": {
+   "answer": "Kashmir shawl",
+   "title": "Kashmir shawl",
+   "url": "https://en.wikipedia.org/wiki/Kashmir_shawl",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-899": {
+   "answer": "Chintz",
+   "title": "Chintz",
+   "url": "https://en.wikipedia.org/wiki/Chintz",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-900": {
+   "answer": "Muziris papyrus",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Muziris",
+    "Ancient Greece–Ancient India relations",
+    "Nelcynda",
+    "Thomas the Apostle",
+    "Sea Peoples"
+   ]
   }
  }
 }

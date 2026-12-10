@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9493 | the title is the article |
-| `redirect-variant` | 511 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9499 | the title is the article |
+| `redirect-variant` | 512 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 108 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 898 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 900 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 157 | only a disambiguation page; no link could be chosen |
-| `none` | 1018 | nothing matched; no link |
+| `none` | 1019 | nothing matched; no link |
 
-**11027 of 12411 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11036 of 12421 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (898)
+## Redirected to a differently named article — check each (900)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -431,6 +431,8 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-797` **Tripitaka** → [Buddhist canons](https://en.wikipedia.org/wiki/Buddhist_canons) (from `Tripitaka`)
 - `in-814` **Decline of Buddhism in India** → [Decline of Buddhism in the Indian subcontinent](https://en.wikipedia.org/wiki/Decline_of_Buddhism_in_the_Indian_subcontinent) (from `Decline of Buddhism in India`)
 - `in-818` **Parshvanatha** → [Pārśvanātha](https://en.wikipedia.org/wiki/P%C4%81r%C5%9Bvan%C4%81tha) (from `Parshvanatha`)
+- `in-893` **Grand Anicut** → [Kallanai Dam](https://en.wikipedia.org/wiki/Kallanai_Dam) (from `Grand Anicut`)
+- `in-897` **Tree cotton** → [Gossypium arboreum](https://en.wikipedia.org/wiki/Gossypium_arboreum) (from `Tree cotton`)
 - `jp-009` **pit dwelling** → [Pit-house](https://en.wikipedia.org/wiki/Pit-house) (from `Pit dwelling`)
 - `jp-014` **azuki bean** → [Adzuki bean](https://en.wikipedia.org/wiki/Adzuki_bean) (from `Azuki bean`)
 - `jp-020` **Late Jōmon** → [Jōmon period](https://en.wikipedia.org/wiki/J%C5%8Dmon_period) (from `Late Jōmon`)
@@ -1451,7 +1453,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1018)
+## No article found (1019)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2042,6 +2044,7 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `in-702` **Article 17** — search suggests `Constitution of India`, `Article 370 of the Constitution of India`, `President's rule`, `Article 74 of the Constitution of India`, `India`
 - `in-740` **1991 economic reforms** — search suggests `Economic liberalisation in India`, `1991 Indian economic crisis`, `Economy of India`, `Reform and opening up`, `Economic development in India`
 - `in-765` **Six darshanas** — search suggests `Darshana Banik`, `Darshan (Indian religions)`, `Ministry of Railways (India)`, `List of Hindi films of 2026`, `Shad-darshana Darpana`
+- `in-900` **Muziris papyrus** — search suggests `Muziris`, `Ancient Greece–Ancient India relations`, `Nelcynda`, `Thomas the Apostle`, `Sea Peoples`
 - `jp-004` **dual structure model** — search suggests `Tesla Cybertruck`, `Phoenix Wright: Ace Attorney – Dual Destinies`, `PlayStation 2 models`, `Toyota Corolla (E140)`, `Large language model`
 - `jp-007` **Odai Yamamoto I** — search suggests `Ōdai Yamamoto I Site`, `List of Japanese actors`, `Japanese Paleolithic`, `Jōmon pottery`, `Index of Japan-related articles (Y–Z)`
 - `jp-008` **Incipient Jōmon** — search suggests `Jōmon pottery`, `Jōmon period`, `Jōmon people`, `Japanese lacquerware`, `Japanese Paleolithic`

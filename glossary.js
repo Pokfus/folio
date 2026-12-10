@@ -14531,7 +14531,16 @@ window.GLOSSARY = {
 "Singh_Sabha_movement": "",
 "Christianity_in_India": "",
 "Saint_Thomas_Christians": "",
-"Padroado": ""
+"Padroado": "",
+"Economic_history_of_India": "",
+"Kharif_crop": "",
+"Grand_Anicut": "",
+"Zamindar": "",
+"Ryot": "",
+"Calico": "",
+"Gossypium_arboreum": "",
+"Kashmir_shawl": "",
+"Muziris_papyrus": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21566,7 +21575,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Navayana": "1956",
 "Sikh_gurus": "1469–1708",
 "Khalsa": "1699–",
-"Singh_Sabha_movement": "1873–1920s"
+"Singh_Sabha_movement": "1873–1920s",
+"Muziris_papyrus": "c. 150 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31382,7 +31392,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Singh_Sabha_movement": ["Singh Sabha","Singh Sabha Movement"],
 "Christianity_in_India": ["Indian Christianity","Indian Christians"],
 "Saint_Thomas_Christians": ["Thomas Christians","Nasrani","Syrian Christians","Saint Thomas Christians","St Thomas Christians"],
-"Padroado": ["Padroado Real","Portuguese Padroado","Padroado Português"]
+"Padroado": ["Padroado Real","Portuguese Padroado","Padroado Português"],
+"Kharif_crop": ["Kharif","kharif crops"],
+"Grand_Anicut": ["Kallanai","Kallanai Dam"],
+"Zamindar": ["Zemindar","zamindari"],
+"Ryot": ["Raiyat","Raiyot"],
+"Gossypium_arboreum": ["Tree cotton","Asiatic cotton"],
+"Kashmir_shawl": ["Kashmiri shawl","Cashmere shawl"],
+"Muziris_papyrus": ["P. Vindob. G 40822"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46248,7 +46265,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Singh_Sabha_movement": ["movement","religion","sikhism","reform","india"],
 "Christianity_in_India": ["religion","christianity","india","kerala"],
 "Saint_Thomas_Christians": ["people","religion","christianity","kerala","india"],
-"Padroado": ["institution","religion","christianity","goa","india"]
+"Padroado": ["institution","religion","christianity","goa","india"],
+"Economic_history_of_India": ["concept","economics","history","india"],
+"Kharif_crop": ["concept","agriculture","monsoon","india"],
+"Grand_Anicut": ["building","irrigation","technology","tamil nadu","india"],
+"Zamindar": ["title","land","history","india"],
+"Ryot": ["title","agriculture","peasants","history","india"],
+"Calico": ["object","textiles","trade","india"],
+"Gossypium_arboreum": ["plant","agriculture","textiles","india"],
+"Kashmir_shawl": ["object","textiles","kashmir","trade","india"],
+"Muziris_papyrus": ["text","trade","rome","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
