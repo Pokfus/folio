@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-10T20:04Z",
+ "generated": "2026-12-10T22:45Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9713,
+  "ok": 9730,
   "redirect-broader": 924,
-  "redirect-variant": 524,
+  "redirect-variant": 528,
   "section-redirect": 203,
   "disambiguation": 159,
   "none": 1037,
-  "disambig-resolved": 109,
+  "disambig-resolved": 113,
   "list-page": 5,
   "search-match": 10,
   "no-article": 8
@@ -98909,6 +98909,189 @@
    "answer": "Yi Sun-sin",
    "title": "Yi Sun-sin",
    "url": "https://en.wikipedia.org/wiki/Yi_Sun-sin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-001": {
+   "answer": "Tokyo",
+   "title": "Tokyo",
+   "url": "https://en.wikipedia.org/wiki/Tokyo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-002": {
+   "answer": "Kanagawa",
+   "title": "Kanagawa Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Kanagawa_Prefecture",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Kanagawa"
+  },
+  "gjp-003": {
+   "answer": "Osaka Prefecture",
+   "title": "Osaka Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Osaka_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-004": {
+   "answer": "Aichi",
+   "title": "Aichi Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Aichi_Prefecture",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Aichi"
+  },
+  "gjp-005": {
+   "answer": "Saitama Prefecture",
+   "title": "Saitama Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Saitama_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-006": {
+   "answer": "Chiba Prefecture",
+   "title": "Chiba Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Chiba_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-007": {
+   "answer": "Hyōgo",
+   "title": "Hyōgo Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Hy%C5%8Dgo_Prefecture",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Hyōgo"
+  },
+  "gjp-008": {
+   "answer": "Hokkaido",
+   "title": "Hokkaido",
+   "url": "https://en.wikipedia.org/wiki/Hokkaido",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-009": {
+   "answer": "Fukuoka Prefecture",
+   "title": "Fukuoka Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Fukuoka_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-010": {
+   "answer": "Shizuoka Prefecture",
+   "title": "Shizuoka Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Shizuoka_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-011": {
+   "answer": "Ibaraki",
+   "title": "Ibaraki Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Ibaraki_Prefecture",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Ibaraki"
+  },
+  "gjp-012": {
+   "answer": "Hiroshima Prefecture",
+   "title": "Hiroshima Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-013": {
+   "answer": "Kyoto Prefecture",
+   "title": "Kyoto Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Kyoto_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-014": {
+   "answer": "Miyagi",
+   "title": "Miyagi Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Miyagi_Prefecture",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Miyagi"
+  },
+  "gjp-015": {
+   "answer": "Niigata Prefecture",
+   "title": "Niigata Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Niigata_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-016": {
+   "answer": "Nagano Prefecture",
+   "title": "Nagano Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Nagano_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-017": {
+   "answer": "Gifu Prefecture",
+   "title": "Gifu Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Gifu_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-018": {
+   "answer": "Gunma",
+   "title": "Gunma Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Gunma_Prefecture",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Gunma"
+  },
+  "gjp-019": {
+   "answer": "Tochigi",
+   "title": "Tochigi Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Tochigi_Prefecture",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Tochigi"
+  },
+  "gjp-020": {
+   "answer": "Okayama Prefecture",
+   "title": "Okayama Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Okayama_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-021": {
+   "answer": "Fukushima Prefecture",
+   "title": "Fukushima Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Fukushima_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-022": {
+   "answer": "Mie",
+   "title": "Mie Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Mie_Prefecture",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Mie"
+  },
+  "gjp-023": {
+   "answer": "Kumamoto Prefecture",
+   "title": "Kumamoto Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Kumamoto_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-024": {
+   "answer": "Kagoshima Prefecture",
+   "title": "Kagoshima Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Kagoshima_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-025": {
+   "answer": "Okinawa Prefecture",
+   "title": "Okinawa Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Okinawa_Prefecture",
    "via": "glossary",
    "status": "ok"
   }
