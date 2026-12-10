@@ -21290,6 +21290,74 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 2, label: "Appendix", note: "The documents and notes for each chapter in turn: proclamations, decrees, speeches, election returns" },
       ],
     },
+    {
+      id: "herzen-my-past-and-thoughts",
+      title: "My Past and Thoughts",
+      subtitle: "The Memoirs of Alexander Herzen",
+      author: "Alexander Herzen",
+      translator: "Constance Garnett",
+      written: "1852–1868",
+      year: 1852,
+      added: "2026-12-10",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      // the last year the TEXT may name: the latest pieces are of 1868, the Russian editors' notes of 1921
+      glossUntil: 1921,
+      edition: "The Authorised Translation, Alfred A. Knopf, New York, 1924–1928 (six volumes)",
+      /* Herzen d. 1870, Garnett d. 1946; Gutenberg's six ebooks of the Knopf printing. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States and wherever the term is the author's life plus 70 years. Alexander " +
+        "Herzen died in 1870; Constance Garnett's translation was published in New York in 1924–1928, and she died " +
+        "in 1946. The text is Project Gutenberg's transcription of the six volumes.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/76599",
+      /* NO `origLang`: no Russian text is shipped. Every chapter and piece of Garnett's six volumes, in order. */
+      chapterWord: "Section",
+      count: 77,
+      total: 77,
+      parts: [
+        { n: 1, label: "Part I: Nursery and University", note: "1812–1835: childhood in Moscow, Ogaryov, Moscow University" },
+        { n: 2, label: "Part II: Prison and Exile", note: "1834–1838: arrest, the investigation, exile to Perm, Vyatka and Vladimir" },
+        { n: 3, label: "Part III: Vladimir on the Klyazma", note: "1838–1839: Natalie, the elopement and the first years of marriage" },
+        { n: 4, label: "Part IV: Moscow, Petersburg and Novgorod", note: "1840–1847: the Westerners and the Slavophils, a second exile, his father's death" },
+        { n: 5, label: "Part V: Before the Revolution and After It", note: "1847–1852: Paris, Italy, the revolution of 1848, Switzerland, Proudhon, the coup d'état" },
+        { n: 6, label: "Part V: Russian Shadows", note: "Two portraits of Russians abroad: N. I. Sazonov and the Engelsons" },
+        { n: 7, label: "Part V: A Family Drama", note: "1848–1852: Natalie, Herwegh, the shipwreck and her death, with letters" },
+        { n: 8, label: "Part V: England", note: "1852–1855: London and its exiles, Mazzini, Kossuth, the Poles, three trials" },
+        { n: 9, label: "Volume V: Later Chapters", note: "Garibaldi in London, the Free Russian Press and The Bell, Bakunin, Venice, France" },
+        { n: 10, label: "Volume VI: Last Pieces", note: "Ends and Beginnings, Princess Dashkov, Bazarov, and the letter to Michelet" },
+      ],
+    },
+    {
+      id: "herberstein-notes-upon-russia",
+      title: "Notes upon Russia",
+      subtitle: "Rerum Moscoviticarum Commentarii",
+      author: "Sigismund von Herberstein",
+      translator: "R. H. Major",
+      written: "1549",
+      year: 1549,
+      added: "2026-12-10",
+      tradition: "Renaissance and early modern",
+      form: "Travel and memoir",
+      // the last year the TEXT may name: Major's notes, 1851–52
+      glossUntil: 1852,
+      edition: "Hakluyt Society, London, 1851–1852 (two volumes)",
+      /* Herberstein d. 1566, Major d. 1891; Wikisource's proofread scan pages, one parse per volume. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Sigismund von Herberstein published the Rerum Moscoviticarum Commentarii in 1549; R. H. Major's " +
+        "translation was published by the Hakluyt Society in 1851–1852, and he died in 1891. The text is Wikisource's " +
+        "proofread transcription of that edition, checked against the scans.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Index:Notes_upon_Russia_(volume_1,_1851).djvu",
+      /* NO `origLang`: no Latin text is shipped. The dedication, the address to the reader and the book's own divisions. */
+      chapterWord: "Section",
+      count: 19,
+      total: 19,
+      parts: [
+        { n: 1, label: "Volume I", note: "The name of Russia and its rulers, the inauguration of the grand dukes, the Church, marriage, war, law and money" },
+        { n: 2, label: "Volume II", note: "The lands of Muscovy, the Tartars, Lithuania, the Frozen Ocean, ambassadors, and Herberstein's own journeys" },
+      ],
+    },
   ];
   const BOOK_BY_ID = {};
   BOOKS.forEach((b) => (BOOK_BY_ID[b.id] = b));

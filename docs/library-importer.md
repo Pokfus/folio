@@ -4289,3 +4289,43 @@ book but is an old etext with a steady rate of keying slips. So the text is the 
 Re-run after touching `reedPrep`: `node .claude/fetch-book.js reed-ten-days` (reads the cache), check "26 divisions,
 17 notes (18 markers…), 43 head(s) inside a chapter, 7 table(s) kept, 17 figure(s) left out", 109 fixes applied and
 "7 of 7 emendation(s) fired".
+
+## `prep: "herzen"` — six Gutenberg volumes by two producers, read as one book (Dec 2026, My Past and Thoughts)
+
+Constance Garnett's translation (Knopf, 1924–28) is in Project Gutenberg as six ebooks, one per volume (76599, 78332,
+78336, 78360, 78361, 78377), cached as `en-vol1..6.html`. Volume I was produced by one hand (classes `c0xx`,
+`<span class="pageno">`, notes as "N. text" under `id="fN"`, verse in `lg-container` divs), Volumes II–VI by another
+(Distributed Proofreaders style: `pagenum`, notes under a FOOTNOTES head as "[N] text", verse in `poetry-container`
+divs, a U+2060 word joiner before every marker; one note marker in VI has no `id`). `herzenPrep` reads both:
+- **The divisions** are cut at the heads `HERZEN_DIVS` lists per volume, matched IN ORDER against each `<h2>`/`<h3>`'s
+  flattened text; a Part's or a Section's head starts the division of its first chapter, so Part V's preface and the
+  Parts' epigraphs stay with it. The numerals run through the six volumes (77). What precedes a volume's first
+  division is front matter and goes (title pages, contents, Garnett's notes, Volume VI's Introduction).
+- **The heads**: "Chapter N" goes (the title carries it); the printed synopsis is a line of its own; a numeral and its
+  title are joined by a stop, a capital line over a mixed one by a stop, two lines of one kind by a space; capitals go
+  to title case (`titleCaseHead`, then "(1863 to 1864)" and "Venezia la Bella" by hand).
+- **The notes** go into the division that cites them (a note cited only in left-out front matter goes with it).
+- Counts throw: notes per volume (`HERZEN_NOTES`), divisions per volume. Titles are `titleOf` in the entry, the
+  chapter's number and the first item of its synopsis.
+
+Re-run after touching `herzenPrep`: `node .claude/fetch-book.js herzen-my-past-and-thoughts` (reads the cache), check
+"77 divisions, 653 notes (654 markers…), 190 head(s) inside a chapter".
+
+## `prep: "herberstein"` — a Wikisource scan parse read through `pgchapters` (Dec 2026, Notes upon Russia)
+
+Major's translation (Hakluyt Society, 1851–52) is proofread on Wikisource but Volume II is not transcluded and its
+heads are centred black-letter blocks that none of the wiki cutters reads. So each `urls` entry is an API parse URL of
+one volume's run of scan pages (`<pages index=… from=… to=… />`): the cached `en-vol<N>.html` is the API's JSON, and
+`herbersteinPrep` turns it into the `pgchapters` form:
+- **Divisions** at the centred heads `HERB_DIVS` names in order (Volume II's first division starts with the parse: its
+  text opens on no head); other black-letter blocks are `<h4>` lines, other centred blocks paragraphs.
+- **Notes** from the parse's reference list, keyed by their serial (the wiki names a note that runs over a page, e.g.
+  `p197`); each goes into the division that cites it.
+- **Djvu 29** (Volume II's first page) is the one text page not proofread; its black-letter first line, garbled by the
+  OCR, is set in the prep from the scan (Internet Archive `notesuponrussiab02herbuoft`, leaf 28 — leaf = djvu − 1 for
+  Volume II). `fixes` holds that page's "worst" for "werst" and six letters the transcription misread on proofread
+  pages, each read off the scan. Not taken: Major's Introduction and the appendix reprint of Eden's "Of the North-east
+  Frostie Seas" (unproofread, another book).
+
+Re-run after touching `herbersteinPrep`: `node .claude/fetch-book.js herberstein-notes-upon-russia`, check "19
+divisions, 102 notes (102 markers…), 13 head(s) inside a chapter" and seven fixes applied.

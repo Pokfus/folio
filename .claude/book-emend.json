@@ -1314,6 +1314,9 @@
   {"ch":2,"in":"text","from":"speech once,<br>I but it was never acted","to":"speech once,<br>but it was never acted","kind":"scan misreading","why":"a stray 'I' at the head of the prose line; 'once, I but it was never acted' has no reading"},
   {"ch":5,"in":"text","from":"Couch we awhile. and mark.","to":"Couch we awhile, and mark.","kind":"scan misreading","why":"a full stop followed by a lower-case 'and' inside one clause; the comma of the line"}
  ],
+ "herberstein-notes-upon-russia": [
+  {"ch":12,"in":"note","from":"covered with scales,, and","to":"covered with scales, and","kind":"typo","why":"a stray mark after the comma, printed so (vol. II p. 75)"}
+ ],
  "herodotus-histories": [
   {"ch":1,"in":"text","from":"who set it up in the the temple of Hera","to":"who set it up in the temple of Hera","kind":"doubled word","why":"dittography; 'the the' cannot stand"},
   {"ch":1,"in":"text","from":"not a man of no ambitition,","to":"not a man of no ambition,","kind":"typo","why":"syllable doubled"},
@@ -1345,6 +1348,12 @@
   {"ch":8,"in":"text","from":"stature greater than human,they said,","to":"stature greater than human, they said,","kind":"run-together","why":"space lost after the comma"},
   {"ch":9,"in":"text","from":"handed over to to the Tyndaridae","to":"handed over to the Tyndaridae","kind":"doubled word","why":"dittography; 'to to' cannot stand"},
   {"ch":9,"in":"note","from":"<i>nh=sos</i>","to":"<i>νῆσος</i>","kind":"garbage","why":"the Greek word is left in its source transliteration code (beta code) instead of Greek letters, as every other Greek word in the notes is"}
+ ],
+ "herzen-my-past-and-thoughts": [
+  {"ch":1,"in":"text","from":"Elizaveta Alexeyevna Golobvastov’s footman","to":"Elizaveta Alexeyevna Golohvastov’s footman","kind":"scan misreading","why":"h read as b; Golohvastov 54 times in the book, the family of this aunt"},
+  {"ch":45,"in":"text","from":"man, woman, hemaphrodite, beast","to":"man, woman, hermaphrodite, beast","kind":"typo","why":"a letter lost; non-word"},
+  {"ch":71,"in":"text","from":"when he got to Araktcheyey, he did","to":"when he got to Araktcheyev, he did","kind":"scan misreading","why":"v read as y; Araktcheyev 52 times in the book"},
+  {"ch":31,"in":"text","from":"lass mich gehen<br>Shweifen auf","to":"lass mich gehen<br>Schweifen auf","kind":"typo","why":"a letter lost in the German; non-word (Schweifen, to roam)"}
  ],
  "hobbes-leviathan": [
   {"ch":3,"in":"text","from":"master and obseure them","to":"master and obscure them","kind":"scan misreading","why":"c read as e; 'obscure' x17 in the book"},
