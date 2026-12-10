@@ -174,6 +174,10 @@
     const extR = { key: "", asked: "", groups: null };
     // a members window may carry a timeline over its states' own years (`members.span`, 2026-10-29): "y0,y1"
     const memSpan = memYear != null && host.getAttribute("data-map-span") ? host.getAttribute("data-map-span").split(",").map(Number).filter((v) => isFinite(v)) : null;
+    /* a members window's FRONT timeline (2026-12-10, app.js cardMembers `front`): the Second World War front's plates between two dates (YYYYMMDD), from the whole history */
+    /* A MEMBERS WINDOW'S OWN FRAME (2026-12-10, us-239): `members.frame` [w, s, e, n] is the box it opens on, just fitting — for a group whose modern `keys` are far wider than its year's borders (the United States of 1796 against today's, Alaska included) */
+    const memFrame = isMembers && host.getAttribute("data-map-frame") ? host.getAttribute("data-map-frame").split(",").map(Number) : null;
+    const memFront = memYear != null && host.getAttribute("data-map-front") ? host.getAttribute("data-map-front").split(",").map(Number).filter((v) => isFinite(v)) : null;
     const readPts = (a) => (a ? a.trim().split(/\s+/).map((q) => q.split(",").map(Number)).filter((q) => q.length === 2 && isFinite(q[0]) && isFinite(q[1])) : null);
     const readRings = (a) => { if (!a) return null; const out = String(a).split(";").map((r) => readPts(r)).filter((r) => r && r.length >= 3); return out.length ? out : null; };
     const locArea = readRings(host.getAttribute("data-map-area")), locSpine = readPts(host.getAttribute("data-map-spine"));
@@ -280,7 +284,8 @@
        Freud died long before today"): a card whose date line has a Death row is a life that ended before today's map, so a Science or Philosophy person's locator is plain too */
     const secNow = !!sibCard && !!root0 && !!X.sectionOf ? X.sectionOf(root0.id) : "";
     const diedCard = (() => { const c = sibCard && X.CARD_BY_ID ? X.CARD_BY_ID[sibCard] : null; return !!c && /class="dt-k">Death</.test(String(c.answerDate || "")); })();
-    const histPlain = !!sibCard && !isWar && !isMembers && !!root0 && (secNow === "History" || (diedCard && secNow !== "Geography"));
+    const locModern = host.hasAttribute("data-map-modern");   // app.js cardLocator `modern` (2026-12-10, us-046): a present-day place in a History collection keeps today's map, its states dotted
+    const histPlain = !locModern && !!sibCard && !isWar && !isMembers && !!root0 && (secNow === "History" || (diedCard && secNow !== "Geography"));
     /* a map card's window draws the collection's studied places too (app.js cardMapHTML `data-map-sib`, 2026-11-07); it stays a map card in everything else */
     const sibOf = sibCard || (!isGloss && !isWar && !pastLayer ? host.getAttribute("data-map-sib") || "" : "");
     /* THE SCOPE SWITCH (2026-11-18, on request: "in the top left of every atlas window should be a switch to depict either all the locations within the collection (current system) or all
@@ -446,6 +451,7 @@
         const pts = []; for (const t of targets) if (t.b[2] - t.b[0] < 180) pts.push.apply(pts, boxPts(t.b));
         const f = pts.length && !zoomAttr ? fitView(pts, isMembers && dot ? dot.c : null) : null; if (f) { lon = f.lon; lat = f.lat; z = f.zoom; }   // a card's own zoom keeps its own frame (Lakshadweep opens on one island)
       }
+      if (memFrame && memFrame.length === 4 && memFrame.every(isFinite) && memFrame[2] - memFrame[0] < 180 && !zoomAttr) { const f = fitView(boxPts(memFrame)); if (f) { lon = f.lon; lat = f.lat; z = f.zoom; } }
       home = { lon, lat, zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || z)) };
     }
     // colours of the marks' labels, from the theme as V1 read them
@@ -1151,7 +1157,27 @@
         }
         if (memHist) host.classList.add("map-members-hist");
         mountWindow(hub, null);
-        if (memHist && memSpan && memSpan.length === 2 && hub.entsTimeline) {
+        if (memHist && memFront && memFront.length === 2 && hub.frontPlateDates) {
+          /* the front's steps: every plate date inside the card's dates, plus the last plate before the first (the line the campaign started from); the pin opens at the halfway point */
+          let off = null, tm = 0;
+          const tryFt = () => {
+            if (stopped || tlSteps.length) { if (off) off(); clearTimeout(tm); return true; }
+            if (!hub.historyOK || !hub.historyOK()) return false;
+            let all = []; try { all = hub.frontPlateDates() || []; } catch (e) { all = []; }
+            if (!all.length) return false;
+            if (off) off(); clearTimeout(tm);
+            const dates = [...new Set(all)].sort((p, q) => p - q), before = dates.filter((d) => d < memFront[0]).pop();
+            const pick = dates.filter((d) => d >= memFront[0] && d <= memFront[1]); if (before != null) pick.unshift(before);
+            const steps = timelineSteps({ front: true, plates: pick }); if (!steps.length) return true;
+            tlSteps = steps; tlSpan = [steps[0].year, steps[steps.length - 1].year];
+            tlIdx = Math.floor((tlSteps.length - 1) / 2);   // the middle plate: a campaign of months inside one year has no "halfway year" for startStep to find
+            host.setAttribute("data-map-year", String(tlSteps[tlIdx].year));
+            mountTimeline(hub); if (win) win.schedule();
+            return true;
+          };
+          if (!tryFt()) { off = hub.onChange(() => { tryFt(); }); tm = setTimeout(() => { if (off) off(); }, 150000); }
+        }
+        else if (memHist && memSpan && memSpan.length === 2 && hub.entsTimeline) {
           /* the members' timeline (2026-10-29): its steps are the years the states change inside the span, asked for once the history has arrived (it loads
              behind the window); the pin opens at the card's own year (`members.year`) where that is a step, else at the halfway point */
           let off = null, tm = 0;
@@ -1212,7 +1238,7 @@
         win = window.AtlasEmbed.view(cv, {
           zmin: CMAP_ZMIN, zmax: CMAP_ZMAX,
           spec: () => ({
-            layers: Object.assign({ borders: !noModernNow(), provinces: usStates || (!isWar && !pastLayer && !noModernNow() && (layerName !== "world" || !!subdiv)), admin1Box: usStates ? US_STATES_BOX : undefined, admin1Max: 60, neutral: isWar || glossYear != null || memHist || pastOK, rivers: wantWater && !isWar, lakes: wantWater && !isWar, riverFine: isWaterSubject(), peoples: glossPeople || memHist ? "all" : undefined, peopleOnly: glossPeople ? glossFace : memHist ? [].concat.apply([], memGroups).join("|") : undefined }, reliefNow(), { biome: biomeNow() }),
+            layers: Object.assign({ borders: !noModernNow(), provinces: usStates || locModern || (!isWar && !pastLayer && !noModernNow() && (layerName !== "world" || !!subdiv)), admin1Box: usStates ? US_STATES_BOX : undefined, admin1Max: 60, neutral: isWar || glossYear != null || memHist || pastOK, rivers: wantWater && !isWar, lakes: wantWater && !isWar, riverFine: isWaterSubject(), peoples: glossPeople || memHist ? "all" : undefined, peopleOnly: glossPeople ? glossFace : memHist ? [].concat.apply([], memGroups).join("|") : undefined }, reliefNow(), { biome: biomeNow() }),
             noModern: noModernNow(),
             year: glossYear != null ? glossYear : pastOK ? pastYear : memHist ? (tlStep() ? tlStep().year : memYear) : tlStep() ? tlStep().year : warYear != null ? warYear : undefined, war: isWar ? sibCard : undefined, history: wantsFront ? "ww2" : undefined, front: !!(tlStep() && tlStep().front), frontDate: tlStep() && tlStep().front ? tlStep().date : null,
             highlights: memHist ? memGroups.map((ids, i) => { const t = memTint(i); return { ids: ids.filter((id) => !painted(id)), rgb: t.rgb.split(",").map(Number), a: t.fillA, line: t.line, lineWidth: 1.1, glow: t.glow, glowBlur: 7, exact: true }; }).filter((h) => h.ids.length) : targets.length && !memHasExt ? [{ ids: targets.map((t) => t.id), rgb: TINT_SEL.rgb.split(",").map(Number), a: TINT_SEL.fillA, line: TINT_SEL.line, lineWidth: 1.3, glow: TINT_SEL.glow, glowBlur: 9, exact: glossYear != null || pastOK }] : [],

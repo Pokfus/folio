@@ -779,6 +779,9 @@ Palestine), `Cleopatra_VII` (Cleopatra I), `Probus_(emperor)` (the admiral), `Ba
   only the table obeys it: Wellington the city for the Duke, `Operation_Bagration` for Pyotr Bagration, the scholar
   Varro for the consul, and York, Gloucester, Nassau and Omaha the modern towns. **After writing an overview, read its
   links** (each `.ttip` text → `data-k`); twelve cards needed a `glossOff`.
+  `ov.links` (2026-12-10) is the reverse: `{ surface: key }`, the first occurrence of each surface in the table wrapped as
+  a hand link before the automatic pass — for a word no alias may claim site-wide (wh-321's "Thebes" is the Greek city;
+  the Egyptian one shares the name on other World History cards).
 - **Share bars**: a Troops or a Casualties row is followed by a bar across both columns, drawn from `side.troopsN` /
   `side.casualtiesN`, each side's share in per cent. The number is a range's midpoint. **It is null, and no bar is
   drawn, when either side's figure is Unknown or the two count different things**: Normandy's day against the whole
