@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7edf96fe4c203802","counts":{"terms":1742,"points":1506,"countries":236,"windows":2637,"faces":442,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"3c9e4020831e737c","counts":{"terms":1744,"points":1508,"countries":236,"windows":2638,"faces":444,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -595,6 +595,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7edf96fe4c203802","counts":
 "Hispellum":"pl:q4895226",
 "Hohhot":"city:1159149941",
 "Hohle_Fels":"pl:q875927",
+"Hokkaido":"adm1:jpn:jp-01",
 "Honduras":"adm0:hnd",
 "Hong_Kong":"city:1159151629",
 "Hongze_Lake":"pl:q1154914",
@@ -611,6 +612,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7edf96fe4c203802","counts":
 "Hunan":"adm1:chn:cn-hn",
 "Hungary":"adm0:hun",
 "Hyderabad":"city:1159151407",
+"Hyōgo_Prefecture":"adm1:jpn:jp-28",
 "Hōryū-ji":"pl:q261932",
 "Iberia":"reg:1159104343",
 "Iceland":"adm0:isl",
@@ -2641,7 +2643,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7edf96fe4c203802","counts":
 "Hohhot":[111.658,40.822,"city",0,0,0],
 "Hohle_Fels":[9.756,48.379,"site",0,0,0],
 "Hohlenstein-Stadel":[10.173,48.549,"coord",0,0,0],
-"Hokkaido":[142,43,"coord",0,0,0],
+"Hokkaido":[142.756,43.385,"admin1","adm1:jpn:jp-01",0,14.55,139.337,41.401,145.825,45.521],
 "Home_Insurance_Building":[-87.752,41.832,"coord",0,0,0],
 "Honduras":[-86.89,14.79,"country","adm0:hnd",0,11.37,-89.36,12.98,-83.13,16.52],
 "Hong_Kong":[114.183,22.307,"city",0,0,0],
@@ -2669,6 +2671,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7edf96fe4c203802","counts":
 "Hwangnyongsa":[129.217,35.85,"coord",0,0,0],
 "Hyderabad":[78.478,17.402,"city",0,0,0],
 "Hyphasis":[75.5,31.4,"coord",0,0,0],
+"Hyōgo_Prefecture":[134.764,35.052,"admin1","adm1:jpn:jp-28",0,40,134.257,34.191,135.449,35.672],
 "Hōryū-ji":[135.734,34.614,"site",0,0,0],
 "Ibadat_Khana":[77.661,27.091,"coord",0,0,0],
 "Iberia":[-4.506,39.971,"region",0,0,0],

@@ -15324,7 +15324,11 @@ window.GLOSSARY = {
 "Raman_scattering": "",
 "Indian_Space_Research_Organisation": "",
 "Osaka_Prefecture": "",
-"Aichi_Prefecture": ""
+"Aichi_Prefecture": "",
+"Chiba_Prefecture": "",
+"Hyōgo_Prefecture": "",
+"Fukuoka_Prefecture": "",
+"Shizuoka_Prefecture": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -32925,7 +32929,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Raman_scattering": ["Raman effect","Raman scattering"],
 "Indian_Space_Research_Organisation": ["ISRO","Indian Space Research Organisation"],
 "Osaka_Prefecture": ["Osaka Prefecture"],
-"Aichi_Prefecture": ["Aichi"]
+"Aichi_Prefecture": ["Aichi"],
+"Chiba_Prefecture": ["Chiba Prefecture"],
+"Hyōgo_Prefecture": ["Hyōgo","Hyogo","Hyogo Prefecture"],
+"Fukuoka_Prefecture": ["Fukuoka Prefecture"],
+"Shizuoka_Prefecture": ["Shizuoka Prefecture"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -48593,7 +48601,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Raman_scattering": ["concept","physics","optics","spectroscopy"],
 "Indian_Space_Research_Organisation": ["institution","space","technology","india"],
 "Osaka_Prefecture": ["place","japan","prefecture","kansai"],
-"Aichi_Prefecture": ["place","geography","japan","prefecture","chubu"]
+"Aichi_Prefecture": ["place","geography","japan","prefecture","chubu"],
+"Chiba_Prefecture": ["place","japan","prefecture","kanto"],
+"Hyōgo_Prefecture": ["place","geography","japan","prefecture","kansai"],
+"Fukuoka_Prefecture": ["place","japan","prefecture","kyushu"],
+"Shizuoka_Prefecture": ["place","geography","japan","prefecture","chubu"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

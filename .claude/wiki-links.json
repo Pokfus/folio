@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-10T19:22Z",
+ "generated": "2026-12-10T19:56Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9637,
+  "ok": 9641,
   "redirect-broader": 921,
-  "redirect-variant": 524,
+  "redirect-variant": 525,
   "section-redirect": 203,
   "disambiguation": 159,
   "none": 1021,
@@ -98160,6 +98160,42 @@
    "answer": "Saitama Prefecture",
    "title": "Saitama Prefecture",
    "url": "https://en.wikipedia.org/wiki/Saitama_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-006": {
+   "answer": "Chiba Prefecture",
+   "title": "Chiba Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Chiba_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-007": {
+   "answer": "Hyōgo",
+   "title": "Hyōgo Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Hy%C5%8Dgo_Prefecture",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Hyōgo"
+  },
+  "gjp-008": {
+   "answer": "Hokkaido",
+   "title": "Hokkaido",
+   "url": "https://en.wikipedia.org/wiki/Hokkaido",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-009": {
+   "answer": "Fukuoka Prefecture",
+   "title": "Fukuoka Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Fukuoka_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-010": {
+   "answer": "Shizuoka Prefecture",
+   "title": "Shizuoka Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Shizuoka_Prefecture",
    "via": "glossary",
    "status": "ok"
   }

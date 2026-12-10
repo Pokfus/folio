@@ -26,8 +26,8 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9637 | the title is the article |
-| `redirect-variant` | 524 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9641 | the title is the article |
+| `redirect-variant` | 525 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 109 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 921 | redirected to a differently named article — listed below, a glance each |
@@ -36,7 +36,7 @@ accepted only when the title IS the answer. Nothing is guessed.
 | `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
 | `none` | 1021 | nothing matched; no link |
 
-**11208 of 12597 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11213 of 12602 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 

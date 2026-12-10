@@ -24,8 +24,8 @@ and the facts grid, and 📖 **`docs/india-geography-card-plan.md`** is the clos
 admin-1 layer) — **read the sections each deck below points at before writing a card**. This file records only
 the running orders and the decisions particular to Japan.
 
-**Written so far: six** — `gjp-501` Tokyo and the prefectures `gjp-001`–`gjp-005` (batch 1, below). The next card is
-the lowest `gjp-NNN` not in `data.js` — `gjp-006` Chiba:
+**Written so far: eleven** — `gjp-501` Tokyo and the prefectures `gjp-001`–`gjp-010` (batches 1–2, below). The next
+card is the lowest `gjp-NNN` not in `data.js` — `gjp-011` Ibaraki:
 
     node .claude/next-cards.js gjp- 5
 
@@ -206,10 +206,20 @@ silence; the glossary carries both spellings as aliases where a macron differs (
   seat's dot); *Osaka Prefecture* and *Saitama Prefecture* where the bare name is the capital city; *Kanagawa*, *Aichi* bare.
 - **`gjp-001` does not repeat `gjp-501`**: no 1943 merger, Edo, 1923 or 1945 — its history is Musashi, the islands joining,
   Tama's transfer in 1893 and Ogasawara; three of block 2's five sentences are Ogasawara's, for want of an opened source
-  on Tama's growth. No `map.zoom` was set: the window fits the whole shape, Ogasawara included — look at it before batch 2.
+  on Tama's growth. **`map.zoom: 30`** (set after batch 1): fitted whole, Ogasawara 1,000 km south left the mainland a sliver
+  at the window's top edge; at 30 it opens on the mainland and the Izu chain, Ogasawara off the frame (Lakshadweep's rule).
 - **Glossary**: `Osaka_Prefecture` and `Aichi_Prefecture` new; `Kanagawa_Prefecture`, `Saitama_Prefecture`, `Tokyo` existed.
 - **Dropped for want of an opened source**: the three unifiers (Aichi), the Chichibu Incident (Saitama), Expo 1970/2025 and
   medieval Sakai (Osaka), Yokosuka's US base and the Tanzawa (Kanagawa), Ōta Dōkan and the 1964 Olympics (Tokyo).
+
+**Batch 2 (2026-12-10), `gjp-006`–`gjp-010`**: Chiba Prefecture, Hyōgo, Hokkaido, Fukuoka Prefecture, Shizuoka Prefecture.
+- **Hokkaido** is Kind `Circuit (dō)`; its area row is the official figure, which counts the disputed islands, and the card
+  says so in one sentence — "four islands off its north-east", never "the southern Kurils" (Japan's sources reject the name).
+  Its answer links the existing `Hokkaido` term (the island); no prefecture term was written.
+- **Glossary**: `Chiba_Prefecture`, `Hyōgo_Prefecture`, `Fukuoka_Prefecture`, `Shizuoka_Prefecture` new.
+- **Dropped for want of an opened source**: Kasori and the Chiba clan (Chiba), Ōwada no tomari and the Rokkō range (Hyōgo),
+  Daisetsuzan and the battle of Hakodate (Hokkaido), Okinoshima and the 1876 merger (Fukuoka), tea and the Tōkai
+  earthquake risk (Shizuoka; tea because Kagoshima passed Shizuoka in 2024–25).
 
 # The list
 
