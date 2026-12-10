@@ -200,7 +200,10 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
        has a mark exactly there — one mark, at its own position, whatever lies beside it — and nothing is drawn that is not flagged. */
     const flagsF = new Map((await study(page)).flags);
     const placesWithAt = await A(page, (c) => { const out = []; for (const [id] of c.study.flags()) { const r = c.gazetteer().byId.get(id); if (r && r.at && !id.startsWith("pol:")) out.push([id, r.at[0], r.at[1], r.kind, r.sub || ""]); } return out; });
-    check("the Full Atlas has a position for " + placesWithAt.length + " of its " + flagsF.size + " ids (the rest are polities, drawn where they stand in a year)", placesWithAt.length === IDX.ids.filter((id) => !id.startsWith("pol:")).length, placesWithAt.length + " places");
+    /* 2026-12-06: "the rest are polities" stopped being the whole of it on 2026-11-15, when the cards gained the states of India (`adm1:ind:…`, docs/atlas-v2-admin1-layer.md): units of the lazy
+       admin1.bin — faces the page draws under "States and provinces", like a polity's, with no gazetteer row and so no point. Every other id that is no polity still has a position. */
+    const noPoint = IDX.ids.filter((id) => !id.startsWith("pol:") && !placesWithAt.some((q) => q[0] === id));
+    check("the Full Atlas has a position for " + placesWithAt.length + " of its " + flagsF.size + " ids (the rest are polities, drawn where they stand in a year, and the " + noPoint.length + " states of the lazy admin-1 layer, drawn as faces)", placesWithAt.length + noPoint.length === IDX.ids.filter((id) => !id.startsWith("pol:")).length && noPoint.every((id) => /^adm1:[a-z]{3}:/.test(id)), placesWithAt.length + " places; without a point: " + noPoint.filter((id) => !/^adm1:[a-z]{3}:/.test(id)).slice(0, 5).join(", "));
     let totalSeen = 0, totalMissing = [], extra = [], dup = [], offBy = 0, shapes = new Set(), maxLayerBack = false, stacked = 0;
     for (const [lon, lat, k] of [[10, 25, 90], [100, 20, 90], [-80, 10, 90], [12, 48, 6], [23, 38, 6], [12.5, 41.9, 6], [4.6, 51.2, 1.5], [120, 35, 6], [-100, 40, 12]]) {
       await view(page, lon, lat, k);
@@ -244,7 +247,11 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
     await view(page, 10, 25, 90); const lg = await live(), hGlobe = pickH(lg), cGlobe = pickH(lg, true);
     await view(page, 12, 48, 6); const hEurope = pickH(await live());
     await view(page, 4.6, 51.2, 1.5); const lc = await live(), hCity = pickH(lc), cCity = pickH(lc, true);
-    check("a disc or a diamond is a dot 2 px across at the globe, grows with the zoom, and is 8 px by city scale (half the size of 2026-10-17); a capital's square keeps 4 and 16", Math.abs(hGlobe - 1) < 0.01 && hGlobe < hEurope && hEurope < hCity && Math.abs(hCity - 4) < 0.01 && (cGlobe == null || Math.abs(cGlobe - 2) < 0.01) && (cCity == null || Math.abs(cCity - 8) < 0.01), `${2 * hGlobe} → ${(2 * hEurope).toFixed(1)} → ${2 * hCity} px; a capital ${cGlobe == null ? "none" : 2 * cGlobe} → ${cCity == null ? "none" : 2 * cCity} px`);
+    /* × the Text size (2026-12-06): the marks follow Settings → Text size (`labelScaleNow`), and Large (--fs 1.14) is the default since Oct 2026 (app.js `fontSize: "large"`), so the 2 / 8 / 4 / 16 px
+       of Medium are × 1.14 on this page; the factor is the page's own, and must be the default's */
+    const LS = await A(page, (c) => c.labelScale());
+    check("the page is at the default Text size, Large: the names and marks are × 1.14 of Medium's", Math.abs(LS - 1.14) < 0.001 && (await page.evaluate(() => document.body.dataset.fs)) === "large", String(LS));
+    check("a disc or a diamond is a dot 2 px across at the globe, grows with the zoom, and is 8 px by city scale (half the size of 2026-10-17); a capital's square keeps 4 and 16 — each × the Text size (" + LS + ")", Math.abs(hGlobe - 1 * LS) < 0.01 && hGlobe < hEurope && hEurope < hCity && Math.abs(hCity - 4 * LS) < 0.01 && (cGlobe == null || Math.abs(cGlobe - 2 * LS) < 0.01) && (cCity == null || Math.abs(cCity - 8 * LS) < 0.01), `${2 * hGlobe} → ${(2 * hEurope).toFixed(1)} → ${2 * hCity} px; a capital ${cGlobe == null ? "none" : 2 * cGlobe} → ${cCity == null ? "none" : 2 * cCity} px`);
     // A LONE MARK: a tap within a finger picks it, at once, with no chip and no fan
     await view(page, 4.6, 51.2, 1.5);
     let lm = await live();
@@ -265,7 +272,9 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
       for (const a of lm) for (const b of lm) {
         if (pair || !(a.id < b.id)) continue;
         const d = Math.hypot(a.x - b.x, a.y - b.y), mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
-        if (d > 5 && d < 16 && mx > 330 && mx < 730 && my > 230 && my < 560 && lm.every((o) => o === a || o === b || Math.hypot(o.x - mx, o.y - my) > 30)) pair = [a, b];
+        /* mx < 380 (was 330 < mx < 730; 2026-12-06): picking a mark opens its popup, a 360 px panel on the frame's right, and a mark under it is not live — the pair the data gave since
+           2026-12-04 (Issus, at x 592) lay under the panel, so the second tap on "the same overlap" found no mark and the tap on empty ground after it selected a country */
+        if (d > 5 && d < 16 && mx > 140 && mx < 380 && my > 230 && my < 560 && lm.every((o) => o === a || o === b || Math.hypot(o.x - mx, o.y - my) > 30)) pair = [a, b];
       }
       if (pair) break;
     }
@@ -580,7 +589,10 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
     await page.fill(".atlas2-search-in", "hills"); await sleep(400); r = await list();
     check('"hills" lists hills (the kind is searched, not only the name)', r.length > 3 && r.filter((x) => x.chip === "Hill").length >= 3, r.slice(0, 5).map((x) => x.name + " [" + x.chip + "]").join(", "));
     await page.fill(".atlas2-search-in", "battles"); await sleep(400); r = await list();
-    check('"battles" lists battle sites', r.length >= 5 && r.every((x) => /Site/.test(x.chip) || /battle/i.test(x.name)), r.slice(0, 4).map((x) => x.name + " [" + x.chip + "]").join(", "));
+    /* from the data (2026-12-06): "at least five" was the registry before 2026-12-04, when most battle cards' locators were named for their towns and their battle rows left it; the search must
+       list EVERY row of places.js that is a battle (sub `battle`: four today), and nothing that is not a site or a battle */
+    const BATTLES = (() => { const pw = {}; new Function("window", fs.readFileSync(path.join(ROOT, "atlas/data/places.js"), "utf8"))(pw); const P = pw.ATLAS_PLACES, ni = P.cols.indexOf("name"), si = P.cols.indexOf("sub"); return P.rows.filter((q) => q[si] === "battle").map((q) => q[ni]); })();
+    check('"battles" lists battle sites: every battle row of places.js (' + BATTLES.length + '), and only sites', BATTLES.length >= 1 && BATTLES.every((n) => r.some((x) => x.name === n)) && r.length >= BATTLES.length && r.every((x) => /Site/.test(x.chip) || /battle/i.test(x.name)), r.slice(0, 4).map((x) => x.name + " [" + x.chip + "]").join(", "));
     await page.fill(".atlas2-search-in", "rivers"); await sleep(400); r = await list();
     check('"rivers" lists rivers', r.filter((x) => x.chip === "River").length >= 3, r.slice(0, 4).map((x) => x.name + " [" + x.chip + "]").join(", "));
     // arithmetic against the file, independent of the page: every offered year is an endpoint of one of the polity's own ranges
