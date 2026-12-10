@@ -21094,6 +21094,33 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 18,
     },
     {
+      id: "chomei-hojoki",
+      title: "Hōjōki",
+      subtitle: "Notes from a Jō-square Hut",
+      author: "Kamo no Chōmei",
+      added: "2026-12-10",
+      written: "1212 CE",
+      year: 1212,
+      tradition: "Japan",
+      form: "Travel and memoir",
+      translator: "Minakata Kumagusu and F. Victor Dickins",
+      edition: "“A Japanese Thoreau of the Twelfth Century”, Journal of the Royal Asiatic Society of Great Britain and " +
+        "Ireland, April 1905, pp. 237–255",
+      /* Dickins d. 1915, Minakata d. 1941; read off one OCR and corrected against the page images. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Kamo no Chōmei finished the Hōjōki in 1212. This translation by Minakata Kumagusu and F. Victor " +
+        "Dickins was printed in the Journal of the Royal Asiatic Society in 1905; Dickins died in 1915 and Minakata in " +
+        "1941. No transcription exists: the text is read off an OCR of a scan of the 1905 journal on the Internet " +
+        "Archive and corrected by hand against the page images. The translators' footnotes and Minakata's notes on " +
+        "Chōmei are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/in.ernet.dli.2015.70554",
+      /* Dickins's numerals run VII, IX: the printing has no VIII, so a chapter's running number is one behind from IX on. */
+      chapterWord: "Chapter",
+      count: 16,
+      total: 16,
+    },
+    {
       id: "gibbon-decline-and-fall",
       title: "The History of the Decline and Fall of the Roman Empire",
       author: "Edward Gibbon",

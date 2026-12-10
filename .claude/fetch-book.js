@@ -34855,6 +34855,89 @@ const BOOKS = {
     titleOf: (n) => (n === 1 ? "The Translator's Introduction" : toRoman(n - 1) + ". " + GENJI_TITLES[n - 2]),
     minChars: 800,
   },
+  "chomei-hojoki": {
+    title: "Hōjōki",
+    subtitle: "Notes from a Jō-square Hut",
+    author: "Kamo no Chōmei",
+    translator: "Minakata Kumagusu and F. Victor Dickins",
+    edition: "“A Japanese Thoreau of the Twelfth Century”, Journal of the Royal Asiatic Society of Great Britain and Ireland, April 1905, pp. 237–255",
+    /* the colophon: the last day of the third month of the second year of Kenryaku, which is 1212 */
+    written: "1212 CE",
+    year: 1212,
+    /* ---------- THE LICENCE ----------
+       Chōmei finished the work in 1212. The translation was printed in London in the Journal of the Royal Asiatic
+       Society for 1905; F. Victor Dickins died in 1915 and Minakata Kumagusu in 1941, so it is out of copyright in the
+       United States (published before 1931) and wherever the term is the author's life plus 70 years (Minakata's
+       ran out at the end of 2011). NO TRANSCRIPTION EXISTS (Dec 2026): neither Wikisource nor Gutenberg holds it. Read
+       by the `ocrvote` layout off ONE OCR, the Digital Library of India's scan of the journal's volume for 1905 on the
+       Internet Archive (in.ernet.dli.2015.70554; leaf 255 is p. 237). Two more OCRs exist (dli.ministry.15618 and
+       in.gov.ignca.24625), but they are the SAME IGNCA page images read twice: as witnesses they outvoted the DLI
+       scan two to one on their shared misreadings ("filed" for "tiled") and scrambled the word order where the
+       readings were aligned. So the DLI scan stands alone, and every slip of it was corrected by hand against its
+       page images (`https://archive.org/download/in.ernet.dli.2015.70554/page/n<leaf>_w1000.jpg`), each a row of
+       `.claude/book-fixes/chomei-hojoki.json` naming the page where it is not a plain misread letter: the opening
+       sentence's lost drop cap, three footnotes read into the text, the scrambled word order of two lines, and the
+       line the scan lost at the head of p. 255. The printed italics of Japanese words are restored.
+
+       ---------- WHAT IS TAKEN ----------
+       The translation, "Notes from a Jō-square Hut", pp. 237–255: Dickins's sixteen chapters (his numbering runs from
+       VII to IX; there is no VIII in the printing) and Chōmei's colophon and closing poem. NOT taken: the footnotes,
+       which the engine drops with the foot of the page — Dickins's note on Minakata (the translation "entirely remade
+       by myself upon the basis of that of Mr. Minakata", the notes "his, somewhat remodelled by myself") and Minakata's
+       glosses — and the "Life of Kamo no Chōmei" and Minakata's "Notes on Chōmei" after it (pp. 256–264), whose poems are
+       set as two columns, romanised Japanese beside English, which the OCRs read line across line. */
+    rights:
+      "Public domain. Kamo no Chōmei finished the Hōjōki in 1212. This translation by Minakata Kumagusu and F. Victor " +
+      "Dickins was printed in the Journal of the Royal Asiatic Society in 1905; Dickins died in 1915 and Minakata in " +
+      "1941. No transcription exists: the text is read off an OCR of a scan of the 1905 journal on the Internet " +
+      "Archive and corrected by hand against the page images. The translators' footnotes and Minakata's notes on Chōmei are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/in.ernet.dli.2015.70554",
+    about: [
+      "The <b>Hōjōki</b>, the <i>Account of a Ten-Foot-Square Hut</i>, is a short work of Japanese prose written in " +
+        "1212 by Kamo no Chōmei, a poet who had left the world and become a Buddhist monk. It opens on the river " +
+        "whose flood ever changes and the foam that gathers and vanishes on its still pools: such, it says, are men " +
+        "and the houses of men. A jō is a Japanese measure of about ten feet, and the title is the hut's.",
+      "Chōmei first sets down the disasters he saw in the capital, Kyoto, in his own lifetime: the great fire of " +
+        "1177, the whirlwind of 1180, the court's sudden removal of the capital to Settsu the same year, the " +
+        "famine and plague of the years after, when the dead lay unburied in the streets, and the earthquake of " +
+        "1185. Then he tells how he gave up the world, and how he came at last, near sixty, to build his small hut " +
+        "of thatch at Toyama on Mount Hino, with boxes of poetry and music, a koto, a lute and a picture of Amida. The " +
+        "rest is his life there through the seasons, and in the last chapter he asks himself whether even his love " +
+        "of the hut is an attachment the Buddha forbids.",
+      "This translation is the work of two men. <b>Minakata Kumagusu</b> (1867–1941), a Japanese naturalist and " +
+        "scholar who spent years in London, made the first version, and <b>Frederick Victor Dickins</b> (1838–1915), a " +
+        "translator of Japanese literature, remade it; they published it together in 1905 under the title \"A " +
+        "Japanese Thoreau of the Twelfth Century\". Dickins numbers the chapters, and the printing runs from VII to " +
+        "IX with no VIII; the numbering is kept as printed. The bracketed words and dates in the text are the " +
+        "translators'. The colophon's bracketed date, 1185, is the printing's: the second year of Kenryaku, which " +
+        "the colophon names, is 1212.",
+      "No transcription of this translation exists. The text here was read off an OCR of a scan of the " +
+        "journal and checked by hand, line by line, against the printed pages. The translators' footnotes, and the life of Chōmei " +
+        "and Minakata's notes on him printed after the translation, are not included.",
+    ],
+    layout: "ocrvote",
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 16 }, (_, i) => i + 1),
+    // Dickins's numerals, as printed: there is no VIII
+    titleOf: (n) => "Chapter " + HOJOKI_NUMERALS[n - 1],
+    minChars: 400,
+    fixes: JSON.parse(fs.readFileSync(path.join(__dirname, "book-fixes", "chomei-hojoki.json"), "utf8")),
+    reFixes: [
+      [/\ba\.d\. /g, "A.D. ", "the era is set in small capitals on the page; the OCR reads them lower case"],
+      [/(?<=\d)-(?=\d)/g, () => "\u2013", "a range of years or hours is printed with an en dash"],
+    ],
+    ocr: {
+      opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^CHAP/i },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      witnesses: [
+        { url: "https://archive.org/download/in.ernet.dli.2015.70554/2015.70554.Journal-Of-The-Royal-Asiatic-Society-Of-Great-Britain-And-Ireland-For-1905_djvu.xml", from: 255, to: 273 },
+      ],
+      starts: [[255, 1]],
+      /* the voted text is one stream; it is cut at Dickins's own heads (`hojokiPost`) */
+      post: (got) => hojokiPost(got),
+    },
+  },
 };
 
 /* ---------- args ---------- */
@@ -37357,6 +37440,35 @@ function zhuangziQuotes(t, c) {
    those words, which must stand at the head of exactly one paragraph of the run, or the run throws.
    `ocr.cutDrop` is [[from, to], …]: the html from the paragraph opening on `from` up to the one opening on `to`
    (not included) is not taken. Part 1 is what precedes the first cut. */
+/* THE HŌJŌKI (Dec 2026): the voted text is one stream from the article's head to Chōmei's closing poem; this cuts it
+   at Dickins's "Chapter N." heads, which the scans read as head lines, checking they run I–VII, IX–XVII as printed
+   (the printing has no VIII), and drops the heads (the tab names the chapter) and the article's title and byline. */
+const HOJOKI_NUMERALS = ["I", "II", "III", "IV", "V", "VI", "VII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII"];
+function hojokiPost(got) {
+  if (got.length !== 1) throw new Error("hojokiPost: expects one voted chapter, got " + got.length);
+  const blocks = got[0].html.split("\n");
+  const out = [];
+  let cur = null, lead = [];
+  for (const b of blocks) {
+    // the first head also holds the byline and the translation's title, which the scans read as one head with it
+    const m = (out.length ? /^<p class="bk-head">Chapter ([IVXL]+)\.?<\/p>$/i : /^<p class="bk-head">[^<]*\bChapter ([IVXL]+)\.?<\/p>$/i).exec(b);
+    if (m) {
+      const want = HOJOKI_NUMERALS[out.length];
+      if (m[1].toUpperCase() !== want) throw new Error("hojokiPost: chapter " + (out.length + 1) + " is headed " + m[1] + ", not " + want);
+      cur = { n: out.length + 1, html: [], notes: [] };
+      out.push(cur);
+      continue;
+    }
+    if (!cur) { lead.push(b); continue; }
+    if (/^<p class="bk-head">/.test(b)) throw new Error("hojokiPost: a head inside chapter " + HOJOKI_NUMERALS[cur.n - 1] + ": " + b);
+    cur.html.push(b);
+  }
+  if (out.length !== HOJOKI_NUMERALS.length) throw new Error("hojokiPost: " + out.length + " chapters cut, not " + HOJOKI_NUMERALS.length);
+  // before chapter I: the article's number and running title ("VIII. A JAPANESE THOREAU OF THE TWELFTH CENTURY."), nothing else
+  if (lead.some((b) => !/THOREA|TWELFTH/i.test(b) || b.length > 120)) throw new Error("hojokiPost: text before chapter I: " + lead.join(" ").slice(0, 160));
+  console.log("  cut at " + out.length + " chapter heads (the first holding the byline and the title)");
+  return out.map((c) => ({ n: c.n, html: c.html.join("\n"), notes: [] }));
+}
 function cutPost(got, BOOK) {
   if (got.length !== 1) throw new Error("cutPost: expects one voted chapter, got " + got.length);
   let h = got[0].html;
