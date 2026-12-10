@@ -14521,7 +14521,17 @@ window.GLOSSARY = {
 "Tirthankara": "",
 "Parshvanatha": "",
 "Digambara": "",
-"Jain_monasticism": ""
+"Jain_monasticism": "",
+"Sikh_gurus": "",
+"Guru_Granth_Sahib": "",
+"Gurdwara": "",
+"Golden_Temple": "",
+"Khalsa": "",
+"Five_Ks": "",
+"Singh_Sabha_movement": "",
+"Christianity_in_India": "",
+"Saint_Thomas_Christians": "",
+"Padroado": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21553,7 +21563,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Odantapuri": "c. 750–1200",
 "Silk_Road_transmission_of_Buddhism": "c. 1st–7th century CE",
 "Buddhaghosa": "5th century CE",
-"Navayana": "1956"
+"Navayana": "1956",
+"Sikh_gurus": "1469–1708",
+"Khalsa": "1699–",
+"Singh_Sabha_movement": "1873–1920s"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31359,7 +31372,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tirthankara": ["Tirthankaras","Tirthakara","Tīrthaṅkara","ford-maker"],
 "Parshvanatha": ["Parshva","Parsvanatha","Parshvanath","Pārśvanātha","Parsva"],
 "Digambara": ["Digambaras","Digambar","Digambara Jainism","sky-clad"],
-"Jain_monasticism": ["Jain monks","Jain ascetics","Jain monk","Jain nuns"]
+"Jain_monasticism": ["Jain monks","Jain ascetics","Jain monk","Jain nuns"],
+"Sikh_gurus": ["Sikh gurus","Ten Gurus","Sikh Gurus"],
+"Guru_Granth_Sahib": ["Adi Granth","Granth Sahib"],
+"Gurdwara": ["gurdwaras","Gurudwara","dharamsala"],
+"Golden_Temple": ["Harmandir Sahib","Harimandar","Darbar Sahib"],
+"Khalsa": ["Khalsa Panth"],
+"Five_Ks": ["Five Ks","panj kakar","Five K's","Five Symbols"],
+"Singh_Sabha_movement": ["Singh Sabha","Singh Sabha Movement"],
+"Christianity_in_India": ["Indian Christianity","Indian Christians"],
+"Saint_Thomas_Christians": ["Thomas Christians","Nasrani","Syrian Christians","Saint Thomas Christians","St Thomas Christians"],
+"Padroado": ["Padroado Real","Portuguese Padroado","Padroado Português"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46215,7 +46238,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Tirthankara": ["title","religion","jainism","india"],
 "Parshvanatha": ["person","religion","jainism","india"],
 "Digambara": ["religion","jainism","history","india"],
-"Jain_monasticism": ["practice","religion","jainism","india"]
+"Jain_monasticism": ["practice","religion","jainism","india"],
+"Sikh_gurus": ["institution","religion","sikhism","punjab","india"],
+"Guru_Granth_Sahib": ["text","religion","sikhism","scripture","india"],
+"Gurdwara": ["building","religion","sikhism","worship","india"],
+"Golden_Temple": ["building","religion","sikhism","amritsar","india"],
+"Khalsa": ["institution","religion","sikhism","punjab","india"],
+"Five_Ks": ["practice","religion","sikhism","khalsa","india"],
+"Singh_Sabha_movement": ["movement","religion","sikhism","reform","india"],
+"Christianity_in_India": ["religion","christianity","india","kerala"],
+"Saint_Thomas_Christians": ["people","religion","christianity","kerala","india"],
+"Padroado": ["institution","religion","christianity","goa","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

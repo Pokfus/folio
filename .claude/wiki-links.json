@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T03:57Z",
+ "generated": "2026-12-10T04:01Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9483,
+  "ok": 9493,
   "redirect-broader": 898,
   "redirect-variant": 511,
   "section-redirect": 203,
@@ -96714,6 +96714,76 @@
    "answer": "Jain monasticism",
    "title": "Jain monasticism",
    "url": "https://en.wikipedia.org/wiki/Jain_monasticism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-841": {
+   "answer": "Sikh gurus",
+   "title": "Sikh gurus",
+   "url": "https://en.wikipedia.org/wiki/Sikh_gurus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-842": {
+   "answer": "Guru Granth Sahib",
+   "title": "Guru Granth Sahib",
+   "url": "https://en.wikipedia.org/wiki/Guru_Granth_Sahib",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-843": {
+   "answer": "Gurdwara",
+   "title": "Gurdwara",
+   "url": "https://en.wikipedia.org/wiki/Gurdwara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-844": {
+   "answer": "Golden Temple",
+   "title": "Golden Temple",
+   "url": "https://en.wikipedia.org/wiki/Golden_Temple",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-845": {
+   "answer": "Khalsa",
+   "title": "Khalsa",
+   "url": "https://en.wikipedia.org/wiki/Khalsa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-846": {
+   "answer": "Five Ks",
+   "title": "Five Ks",
+   "url": "https://en.wikipedia.org/wiki/Five_Ks",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-847": {
+   "answer": "Singh Sabha movement",
+   "title": "Singh Sabha movement",
+   "url": "https://en.wikipedia.org/wiki/Singh_Sabha_movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-848": {
+   "answer": "Christianity in India",
+   "title": "Christianity in India",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-849": {
+   "answer": "Saint Thomas Christians",
+   "title": "Saint Thomas Christians",
+   "url": "https://en.wikipedia.org/wiki/Saint_Thomas_Christians",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-850": {
+   "answer": "Padroado",
+   "title": "Padroado",
+   "url": "https://en.wikipedia.org/wiki/Padroado",
    "via": "glossary",
    "status": "ok"
   }
