@@ -14985,7 +14985,12 @@ window.GLOSSARY = {
 "Unani_medicine": "",
 "Chaturanga": "",
 "Durga_Puja": "",
-"Sanskritisation": ""
+"Sanskritisation": "",
+"Hermit": "",
+"Huni": "",
+"Labdanum": "",
+"Sceptre": "",
+"TT50": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22150,7 +22155,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mu'in_al-Din_Chishti": "c. 1142 – 1236",
 "Darul_Uloom_Deoband": "founded 1866",
 "Jama_Masjid,_Delhi": "1650",
-"Guru_Nanak": "1469 – 1539"
+"Guru_Nanak": "1469 – 1539",
+"Huni": "died c. 2613 BCE",
+"TT50": "fl. c. 1320 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32272,7 +32279,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Unani_medicine": ["Unani","Unani tibb","Tibb-e-Unani"],
 "Chaturanga": ["Caturanga"],
 "Durga_Puja": ["Durgotsava","Sharadotsav"],
-"Sanskritisation": ["Sanskritization"]
+"Sanskritisation": ["Sanskritization"],
+"Hermit": ["hermits","eremite","eremites","eremitic"],
+"Huni": ["King Huni","Nisuteh"],
+"Labdanum": ["ladanum"],
+"Sceptre": ["sceptres","scepter","scepters"],
+"TT50": ["Tomb of Neferhotep","Theban Tomb 50"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -47595,7 +47607,12 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Unani_medicine": ["practice","medicine","islam","india"],
 "Chaturanga": ["practice","games","chess","india"],
 "Durga_Puja": ["practice","religion","festival","bengal","india"],
-"Sanskritisation": ["concept","society","caste","india"]
+"Sanskritisation": ["concept","society","caste","india"],
+"Hermit": ["concept","religion","christianity","monasticism","egypt"],
+"Huni": ["person","ruler","ancient egypt","old kingdom","3rd dynasty"],
+"Labdanum": ["plant","substance","trade","religion"],
+"Sceptre": ["object","regalia","politics","religion","ancient egypt"],
+"TT50": ["building","history","religion","egypt","thebes","new kingdom"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

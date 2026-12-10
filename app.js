@@ -658,7 +658,7 @@
      Northern Zhou who abdicated to Yang Jian in 581, and cnh-381's "Lu Zhi" the Tang minister of the 790s — not the Han men of those names */
   /* …and ru-754 (2026-12-05, on request): "the tide of migration" is a figure of speech, not the sea's Tide */
   /* …and bio-034 (2026-12-10, on request): where the lysosome and the mitochondria "touch" is contact, not the sense of touch */
-  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
+  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [], sh = (id && GLOSS_OFF_CARD[id]) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
@@ -44405,6 +44405,45 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      dies in the temporal dead zone and takes the whole IIFE with it. See the note at `let ARTEFACTS`. */
   refreshArtefacts();
   function cardSources(c) { return normSources(c && c.sources); }
+  /* THE BORDERS' SOURCES, CITED IN THE LEGEND (2026-12-10, on request: "for all atlas windows on all cards that display historical borders, in the
+     legend above the window, add superscript numbers to cite the sources of the border information"). A window on a past year's borders — a members
+     window with `year` + `groups`, or a war window — names the datasets its borders are drawn from as ordinary footnotes: they are appended, at render
+     time and never stored, after the card's own sources (so no stored marker moves), and the legend's "Borders of …" line carries their markers.
+     The citations are the pinned sources' own attributions (.claude/atlas-build/sources.json); `BORDER_EXT_SRC` adds the sources of the extents drawn
+     from other data than Cliopatria, and `BORDER_WAR_EXT` the war cards whose sides are such extents (from atlas/data/wars.js, which is lazy —
+     re-derive it there when a war card gains one). This does not bring back the old source LINE above the window (`membersNote` still drops it). */
+  const BORDER_SRC = {
+    clio: "Ed Chalstrey, James Bennett et al., <i>Cliopatria</i>, v0.2.0, Seshat: Global History Databank, https://github.com/Seshat-Global-History-Databank/cliopatria, doi:10.5281/zenodo.20274630. CC BY 4.0. [Open access]",
+    poleis: "Folio’s table of the poleis on each side of the Peloponnesian War, year by year, from Thucydides, <i>The Peloponnesian War</i>, trans. Richard Crawley, Xenophon, <i>Hellenica</i>, trans. Carleton L. Brownson, Diodorus Siculus and the Athenian Tribute Lists (IG I³ 259–290), https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200. [Open access]",
+    pleiades: "<i>Pleiades: A Gazetteer of Past Places</i> (Institute for the Study of the Ancient World, New York University, and contributors), https://pleiades.stoa.org. CC BY 3.0. [Open access]",
+    ohm: "OpenHistoricalMap, the polygon of Lacedaemon (relation 2849727), https://www.openhistoricalmap.org/relation/2849727. CC0 1.0. [Open access]",
+    royce: "Charles C. Royce, <i>Indian Land Cessions in the United States</i>, Eighteenth Annual Report of the Bureau of American Ethnology, part 2 (Washington, DC: Government Printing Office, 1899), digitised and georeferenced by the U.S. Forest Service, Office of Tribal Relations, https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_TribalCessionLands_01/MapServer. [Open access]",
+    awmc: "Ancient World Mapping Center, “Roman Empire, 117 CE (extent)” and “Roman Empire, 200 CE (extent)”, AWMC geodata, https://github.com/AWMC/geodata. ODbL 1.0. [Open access]",
+    ww2a: "San Jose, “Second World War Europe MM YYYY de.svg” (monthly maps, August 1939 – December 1942), Wikimedia Commons, vectorised by ww2-atlas, https://github.com/tanimutomo/ww2-atlas. Public domain. [Open access]",
+    ww2b: "United States War Department, General Staff, <i>Atlas of the World Battle Fronts in Semimonthly Phases to August 15, 1945</i>, Combined Arms Research Library, https://cgsc.contentdm.oclc.org/digital/api/collection/p4013coll8/id/3173/download. Public domain. [Open access]",
+  };
+  const BORDER_EXT_SRC = { "pol:ext_athens_and_its_empire": ["poleis", "pleiades"], "pol:ext_sparta_and_its_allies": ["poleis", "pleiades", "ohm"], "pol:ext_sparta": ["ohm"], "pol:ext_messenia": ["ohm"], "pol:ext_western_confederacy": ["royce"] };
+  const BORDER_WAR_EXT = { "gr-235": ["pol:ext_sparta", "pol:ext_messenia"], "gr-236": ["pol:ext_sparta", "pol:ext_messenia"], "gr-237": ["pol:ext_sparta", "pol:ext_messenia"], "gr-461": ["pol:ext_sparta", "pol:ext_messenia"], "gr-521": ["pol:ext_sparta_and_its_allies", "pol:ext_athens_and_its_empire"], "gr-552": ["pol:ext_athens_and_its_empire"], "gr-561": ["pol:ext_sparta_and_its_allies", "pol:ext_athens_and_its_empire"], "us-072": ["pol:ext_western_confederacy"], "wh-330": ["pol:ext_sparta_and_its_allies", "pol:ext_athens_and_its_empire"] };
+  const BORDER_FRONT_CARDS = { "ww2-001": 1 };   // atlas-windows.js WAR_FRONT_CARDS: the windows drawn on the Second World War front's plates
+  function cardBorderSources(c) {
+    if (!c || cardLocatorFront(c)) return [];
+    let ids = null, year = null;
+    const m = cardMembers(c), w = c.members && c.members.overWar ? null : cardWar(c);
+    if (w) { ids = BORDER_WAR_EXT[c.id] || []; }
+    else if (m && m.groups.length) { ids = [].concat.apply([], m.groups.map((g) => g.ids)); year = m.year; }
+    if (!ids) return [];
+    const keys = ["clio"];
+    ids.forEach((id) => (BORDER_EXT_SRC[id] || []).forEach((k) => { if (keys.indexOf(k) < 0) keys.push(k); }));
+    if (ids.indexOf("pol:rome") >= 0 && year != null && year >= 91 && year <= 206) keys.push("awmc");
+    if (w && BORDER_FRONT_CARDS[c.id]) keys.push("ww2a", "ww2b");
+    return keys.map((k) => BORDER_SRC[k]);
+  }
+  // the card's list as the back prints it: its own sources, then the borders' (cardBorderSources)
+  function cardSourcesShown(c) { return cardSources(c).concat(cardBorderSources(c)); }
+  function cardBorderMarks(c) {
+    const n = cardSources(c).length;
+    return cardBorderSources(c).map((_, i) => '<sup class="fn" data-fn="' + (n + i + 1) + '"></sup>').join("");
+  }
   function glossSources(k) {
     const u = uGlossParse(k);
     return normSources(u ? u.entry.sources : (window.GLOSSARY_SOURCES || {})[k]);
@@ -47226,9 +47265,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        the Atlas popup's `noLocator` lifts it out before it removes the window (mountCardBack), so it still survives there. */
     /* "DISCOVERED!" STANDS AFTER THE HEADING (2026-11-19, on request: the chip at the window's top left covered the Collection / All switch), inline, not over the map. */
     return '<div class="card-loc"><div class="loc-head"><span class="label">' + (w ? "Who fought" : m ? esc(m.label || "Members") : "Location") + "</span>" + mcNewHTML() + "</div>" +
-      cardWarKeyHTML(w) + cardMembersKeyHTML(m) +
+      cardBorderKey(c, cardWarKeyHTML(w) + cardMembersKeyHTML(m)) +
       cardLocatorWindowHTML(c, l, w, m, "map-loc" + (w ? " map-war" : m ? " map-members" : ""), said, true) +
       "</div>";
+  }
+  /* the borders' footnote markers (cardBorderSources) go at the end of the legend's "Borders of …" line; a legend with no such line (a war window, a
+     window with a timeline) gains one that says "Historical borders" */
+  function cardBorderKey(c, key) {
+    const marks = cardBorderMarks(c);
+    if (!marks || !key) return key;
+    const i = key.indexOf("wk-borders");
+    if (i >= 0) { const j = key.indexOf("</span></span>", i); if (j >= 0) return key.slice(0, j) + marks + key.slice(j); }
+    const k = key.lastIndexOf("</div>");
+    return key.slice(0, k) + '<span class="wk-side wk-note wk-borders"><span class="wk-role">Historical borders' + marks + "</span></span>" + key.slice(k);
   }
   function mcNewHTML() { return '<span class="mc-new" role="status" hidden>' + esc(t("Discovered!")) + "</span>"; }
   // the window itself: on the back (`named`, with the globe button) or, for a card whose locator asks (cardLocatorFront), as the question on the front
@@ -47478,7 +47527,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        citations and the fold is not the template's to reinvent. The successive-relearning row used to be
        appended here too; it now lives in the study card's HEADER (see critPipsHTML), which serves a typed
        card and a curated one alike and needs no branch of its own. */
-    if (typed != null) return typed + sourcesHTML(cardSources(c)) + cardReportHTML(c);
+    if (typed != null) return typed + sourcesHTML(cardSourcesShown(c)) + cardReportHTML(c);
     let html = "";
     if (c.answer) {
       html += '<div class="answer"><div class="answer-main"><span class="label">Answer' + ttsPlayHTML("answer", true, c) + "</span>";
@@ -47578,7 +47627,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // they can be checked without re-opening prose the reader has already read
     // the country's graphs, right above the Sources (2026-12-10, on request; see cardGraphsHTML)
     html += cardGraphsHTML(c);
-    html += sourcesHTML(cardSources(c));
+    html += sourcesHTML(cardSourcesShown(c));
     // …and, last of all, the way on: the answer's own Wikipedia article (see learnMoreHTML)
     html += learnMoreHTML(c);
     // …and the very last thing: one foot row — for an admin the card's id at the left (cardAdminIdHTML),
