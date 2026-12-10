@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-10T19:41Z",
+ "generated": "2026-12-10T20:04Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9643,
-  "redirect-broader": 921,
-  "redirect-variant": 522,
+  "ok": 9713,
+  "redirect-broader": 924,
+  "redirect-variant": 524,
   "section-redirect": 203,
   "disambiguation": 159,
-  "none": 1022,
+  "none": 1037,
   "disambig-resolved": 109,
   "list-page": 5,
   "search-match": 10,
@@ -98196,6 +98196,721 @@
    "via": null,
    "status": "none",
    "suggestions": []
+  },
+  "jp-311": {
+   "answer": "Sengoku period",
+   "title": "Sengoku period",
+   "url": "https://en.wikipedia.org/wiki/Sengoku_period",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-312": {
+   "answer": "sengoku daimyo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sengoku period",
+    "Daimyo",
+    "List of daimyo from the Sengoku period",
+    "Takeda Shingen",
+    "Jidaigeki"
+   ]
+  },
+  "jp-313": {
+   "answer": "kenka ryoseibai",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Law of Japan",
+    "Furuichi clan"
+   ]
+  },
+  "jp-314": {
+   "answer": "bunkokuho",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Law of Japan"
+   ]
+  },
+  "jp-315": {
+   "answer": "kokudaka",
+   "title": "Kokudaka",
+   "url": "https://en.wikipedia.org/wiki/Kokudaka",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-316": {
+   "answer": "Japanese castle",
+   "title": "Japanese castle",
+   "url": "https://en.wikipedia.org/wiki/Japanese_castle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-317": {
+   "answer": "jokamachi",
+   "title": "Jōkamachi",
+   "url": "https://en.wikipedia.org/wiki/J%C5%8Dkamachi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-318": {
+   "answer": "gun'yaku",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-319": {
+   "answer": "yari",
+   "title": "Yari",
+   "url": "https://en.wikipedia.org/wiki/Yari",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-320": {
+   "answer": "Takeda Shingen",
+   "title": "Takeda Shingen",
+   "url": "https://en.wikipedia.org/wiki/Takeda_Shingen",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-321": {
+   "answer": "Uesugi Kenshin",
+   "title": "Uesugi Kenshin",
+   "url": "https://en.wikipedia.org/wiki/Uesugi_Kenshin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-322": {
+   "answer": "Battles of Kawanakajima",
+   "title": "Battles of Kawanakajima",
+   "url": "https://en.wikipedia.org/wiki/Battles_of_Kawanakajima",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-323": {
+   "answer": "Later Hojo clan",
+   "title": "Later Hōjō clan",
+   "url": "https://en.wikipedia.org/wiki/Later_H%C5%8Dj%C5%8D_clan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-324": {
+   "answer": "Mori Motonari",
+   "title": "Mōri Motonari",
+   "url": "https://en.wikipedia.org/wiki/M%C5%8Dri_Motonari",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-325": {
+   "answer": "Chosokabe clan",
+   "title": "Chōsokabe clan",
+   "url": "https://en.wikipedia.org/wiki/Ch%C5%8Dsokabe_clan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-326": {
+   "answer": "Shimazu clan",
+   "title": "Shimazu clan",
+   "url": "https://en.wikipedia.org/wiki/Shimazu_clan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-327": {
+   "answer": "Date Masamune",
+   "title": "Date Masamune",
+   "url": "https://en.wikipedia.org/wiki/Date_Masamune",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-328": {
+   "answer": "Imagawa Yoshimoto",
+   "title": "Imagawa Yoshimoto",
+   "url": "https://en.wikipedia.org/wiki/Imagawa_Yoshimoto",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-329": {
+   "answer": "Battle of Okehazama",
+   "title": "Battle of Okehazama",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Okehazama",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-330": {
+   "answer": "Miyoshi Nagayoshi",
+   "title": "Miyoshi Nagayoshi",
+   "url": "https://en.wikipedia.org/wiki/Miyoshi_Nagayoshi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-351": {
+   "answer": "Francis Xavier",
+   "title": "Francis Xavier",
+   "url": "https://en.wikipedia.org/wiki/Francis_Xavier",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-352": {
+   "answer": "Alessandro Valignano",
+   "title": "Alessandro Valignano",
+   "url": "https://en.wikipedia.org/wiki/Alessandro_Valignano",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-353": {
+   "answer": "Christianity in Japan",
+   "title": "Christianity in Japan",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-354": {
+   "answer": "Kirishitan daimyo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kirishitan",
+    "History of the Catholic Church in Japan",
+    "Christianity in Japan",
+    "Shimabara Rebellion",
+    "Catholic Church in Japan"
+   ]
+  },
+  "jp-355": {
+   "answer": "Otomo Sorin",
+   "title": "Ōtomo Sōrin",
+   "url": "https://en.wikipedia.org/wiki/%C5%8Ctomo_S%C5%8Drin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-356": {
+   "answer": "Tensho embassy",
+   "title": "Tenshō embassy",
+   "url": "https://en.wikipedia.org/wiki/Tensh%C5%8D_embassy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-357": {
+   "answer": "Nagasaki",
+   "title": "Nagasaki",
+   "url": "https://en.wikipedia.org/wiki/Nagasaki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-358": {
+   "answer": "Kirishitan",
+   "title": "Kirishitan",
+   "url": "https://en.wikipedia.org/wiki/Kirishitan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-359": {
+   "answer": "Nanban art",
+   "title": "Nanban art",
+   "url": "https://en.wikipedia.org/wiki/Nanban_art",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-360": {
+   "answer": "Nanbanjin",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Prostitution in Japan",
+    "Gnecchi-Soldo Organtino",
+    "Gaijin",
+    "Cyril Pedrosa",
+    "Taiyō Matsumoto"
+   ]
+  },
+  "jp-381": {
+   "answer": "Rakuichi-rakuza",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Law of Japan",
+    "Jōkamachi",
+    "Dōjima Rice Exchange",
+    "Oda Nobunaga",
+    "Azuchi–Momoyama period"
+   ]
+  },
+  "jp-382": {
+   "answer": "Honno-ji incident",
+   "title": "Honnō-ji Incident",
+   "url": "https://en.wikipedia.org/wiki/Honn%C5%8D-ji_Incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-383": {
+   "answer": "Akechi Mitsuhide",
+   "title": "Akechi Mitsuhide",
+   "url": "https://en.wikipedia.org/wiki/Akechi_Mitsuhide",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-384": {
+   "answer": "Toyotomi Hideyoshi",
+   "title": "Toyotomi Hideyoshi",
+   "url": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-385": {
+   "answer": "Taikoki",
+   "title": "Taikōki",
+   "url": "https://en.wikipedia.org/wiki/Taik%C5%8Dki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-386": {
+   "answer": "Battle of Yamazaki",
+   "title": "Battle of Yamazaki",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Yamazaki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-387": {
+   "answer": "Kiyosu conference",
+   "title": "The Kiyosu Conference",
+   "url": "https://en.wikipedia.org/wiki/The_Kiyosu_Conference",
+   "via": "search",
+   "status": "ok"
+  },
+  "jp-388": {
+   "answer": "Kyushu campaign",
+   "title": "Kyūshū campaign",
+   "url": "https://en.wikipedia.org/wiki/Ky%C5%ABsh%C5%AB_campaign",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-389": {
+   "answer": "Siege of Odawara",
+   "title": "Siege of Odawara (1590)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Odawara_(1590)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-390": {
+   "answer": "Taiko kenchi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Azuchi–Momoyama period",
+    "List of cultural properties of Japan – historical materials (Kagoshima)",
+    "Oda Nobunaga"
+   ]
+  },
+  "jp-301": {
+   "answer": "renga",
+   "title": "Renga",
+   "url": "https://en.wikipedia.org/wiki/Renga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-302": {
+   "answer": "Sogi",
+   "title": "Sōgi",
+   "url": "https://en.wikipedia.org/wiki/S%C5%8Dgi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-303": {
+   "answer": "shinbutsu-shugo",
+   "title": "Shinbutsu-shūgō",
+   "url": "https://en.wikipedia.org/wiki/Shinbutsu-sh%C5%ABg%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-304": {
+   "answer": "honji suijaku",
+   "title": "Honji suijaku",
+   "url": "https://en.wikipedia.org/wiki/Honji_suijaku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-305": {
+   "answer": "Ise Grand Shrine",
+   "title": "Ise Shrine",
+   "url": "https://en.wikipedia.org/wiki/Ise_Shrine",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Ise Grand Shrine"
+  },
+  "jp-306": {
+   "answer": "Saigoku Kannon Pilgrimage",
+   "title": "Saigoku Kannon Pilgrimage",
+   "url": "https://en.wikipedia.org/wiki/Saigoku_Kannon_Pilgrimage",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-307": {
+   "answer": "Kumano Kodo",
+   "title": "Kumano Kodō",
+   "url": "https://en.wikipedia.org/wiki/Kumano_Kod%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-308": {
+   "answer": "biwa hoshi",
+   "title": "Biwa hōshi",
+   "url": "https://en.wikipedia.org/wiki/Biwa_h%C5%8Dshi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-309": {
+   "answer": "Hino Tomiko",
+   "title": "Hino Tomiko",
+   "url": "https://en.wikipedia.org/wiki/Hino_Tomiko",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-310": {
+   "answer": "shoin-zukuri",
+   "title": "Shoin-zukuri",
+   "url": "https://en.wikipedia.org/wiki/Shoin-zukuri",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-331": {
+   "answer": "Sieges of Nagashima",
+   "title": "Sieges of Nagashima",
+   "url": "https://en.wikipedia.org/wiki/Sieges_of_Nagashima",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-332": {
+   "answer": "Negoro-ji",
+   "title": "Negoro-ji",
+   "url": "https://en.wikipedia.org/wiki/Negoro-ji",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-333": {
+   "answer": "ninja",
+   "title": "Ninja",
+   "url": "https://en.wikipedia.org/wiki/Ninja",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-334": {
+   "answer": "Iga ikki",
+   "title": "Iga ikki",
+   "url": "https://en.wikipedia.org/wiki/Iga_ikki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-335": {
+   "answer": "tosei gusoku",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japanese armour",
+    "Dō (armour)",
+    "Plate armour",
+    "Children's Day (Japan)",
+    "Kabuto"
+   ]
+  },
+  "jp-336": {
+   "answer": "jizamurai",
+   "title": "Jizamurai",
+   "url": "https://en.wikipedia.org/wiki/Jizamurai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-337": {
+   "answer": "soson",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Pyongdok Line",
+    "Lee So-sun",
+    "Kōka ikki",
+    "Unnyul Line",
+    "Isleño Spanish"
+   ]
+  },
+  "jp-338": {
+   "answer": "Oichi",
+   "title": "Oichi",
+   "url": "https://en.wikipedia.org/wiki/Oichi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-339": {
+   "answer": "hitojichi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hostage justice",
+    "Criminal justice system of Japan",
+    "Japan Booksellers' Award",
+    "Daiyō kangoku",
+    "Carlos Ghosn"
+   ]
+  },
+  "jp-340": {
+   "answer": "Ikuno silver mine",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of mines in Japan",
+    "Ikuno",
+    "Sado mine",
+    "Ikuno Station (Hyōgo)",
+    "Tada Silver and Copper Mine"
+   ]
+  },
+  "jp-341": {
+   "answer": "Iwami Ginzan",
+   "title": "Iwami Ginzan Silver Mine",
+   "url": "https://en.wikipedia.org/wiki/Iwami_Ginzan_Silver_Mine",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Iwami Ginzan"
+  },
+  "jp-342": {
+   "answer": "red seal ships",
+   "title": "Red Seal ships",
+   "url": "https://en.wikipedia.org/wiki/Red_Seal_ships",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Red seal ships"
+  },
+  "jp-343": {
+   "answer": "Matsura Takanobu",
+   "title": "Matsura Takanobu",
+   "url": "https://en.wikipedia.org/wiki/Matsura_Takanobu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-344": {
+   "answer": "Yoshida Shinto",
+   "title": "Yoshida Shintō",
+   "url": "https://en.wikipedia.org/wiki/Yoshida_Shint%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-345": {
+   "answer": "Emperor Ogimachi",
+   "title": "Emperor Ōgimachi",
+   "url": "https://en.wikipedia.org/wiki/Emperor_%C5%8Cgimachi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-346": {
+   "answer": "Nanban trade",
+   "title": "Nanban trade",
+   "url": "https://en.wikipedia.org/wiki/Nanban_trade",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-347": {
+   "answer": "Tanegashima Tokitaka",
+   "title": "Tanegashima Tokitaka",
+   "url": "https://en.wikipedia.org/wiki/Tanegashima_Tokitaka",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-348": {
+   "answer": "tanegashima",
+   "title": "Tanegashima",
+   "url": "https://en.wikipedia.org/wiki/Tanegashima",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-349": {
+   "answer": "Negoro-shu",
+   "title": "Negoro-shū",
+   "url": "https://en.wikipedia.org/wiki/Negoro-sh%C5%AB",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-350": {
+   "answer": "Kunitomo",
+   "title": "Kunitomo Ikkansai",
+   "url": "https://en.wikipedia.org/wiki/Kunitomo_Ikkansai",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Kunitomo"
+  },
+  "jp-361": {
+   "answer": "Luís Fróis",
+   "title": "Luís Fróis",
+   "url": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Fr%C3%B3is",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-362": {
+   "answer": "Portuguese slave trade in Japan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Slavery in Japan",
+    "Slavery in Portugal",
+    "Indian Ocean slave trade",
+    "Prostitution in Japan",
+    "Black Sea slave trade"
+   ]
+  },
+  "jp-363": {
+   "answer": "Bateren Edict",
+   "title": "Bateren Edict",
+   "url": "https://en.wikipedia.org/wiki/Bateren_Edict",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-364": {
+   "answer": "Twenty-Six Martyrs of Japan",
+   "title": "26 Martyrs of Japan",
+   "url": "https://en.wikipedia.org/wiki/26_Martyrs_of_Japan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Twenty-Six Martyrs of Japan"
+  },
+  "jp-365": {
+   "answer": "Hirado Dutch Trading Post",
+   "title": "Hirado Dutch Trading Post",
+   "url": "https://en.wikipedia.org/wiki/Hirado_Dutch_Trading_Post",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-366": {
+   "answer": "William Adams",
+   "title": "William Adams (samurai)",
+   "url": "https://en.wikipedia.org/wiki/William_Adams_(samurai)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-367": {
+   "answer": "Great Genna Martyrdom",
+   "title": "Great Genna Martyrdom",
+   "url": "https://en.wikipedia.org/wiki/Great_Genna_Martyrdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-368": {
+   "answer": "fumi-e",
+   "title": "Fumi-e",
+   "url": "https://en.wikipedia.org/wiki/Fumi-e",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-369": {
+   "answer": "Shimabara Rebellion",
+   "title": "Shimabara Rebellion",
+   "url": "https://en.wikipedia.org/wiki/Shimabara_Rebellion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-370": {
+   "answer": "Kakure Kirishitan",
+   "title": "Kakure Kirishitan",
+   "url": "https://en.wikipedia.org/wiki/Kakure_Kirishitan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-391": {
+   "answer": "sword hunt",
+   "title": "Sword hunt",
+   "url": "https://en.wikipedia.org/wiki/Sword_hunt",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-392": {
+   "answer": "heino bunri",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kumazawa Banzan"
+   ]
+  },
+  "jp-393": {
+   "answer": "Separation Edict",
+   "title": "Separation Edict",
+   "url": "https://en.wikipedia.org/wiki/Separation_Edict",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-394": {
+   "answer": "Osaka Castle",
+   "title": "Osaka Castle",
+   "url": "https://en.wikipedia.org/wiki/Osaka_Castle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-395": {
+   "answer": "kinpeki shohekiga",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-396": {
+   "answer": "Sen no Rikyu",
+   "title": "Sen no Rikyū",
+   "url": "https://en.wikipedia.org/wiki/Sen_no_Riky%C5%AB",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-397": {
+   "answer": "Daitoku-ji",
+   "title": "Daitoku-ji",
+   "url": "https://en.wikipedia.org/wiki/Daitoku-ji",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-398": {
+   "answer": "Imjin War",
+   "title": "Imjin War",
+   "url": "https://en.wikipedia.org/wiki/Imjin_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-399": {
+   "answer": "Siege of Busanjin",
+   "title": "Siege of Busanjin",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Busanjin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-400": {
+   "answer": "Yi Sun-sin",
+   "title": "Yi Sun-sin",
+   "url": "https://en.wikipedia.org/wiki/Yi_Sun-sin",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }
