@@ -72,6 +72,9 @@
     "morgannwg": { "label": "Kingdom of Morgannwg", "cliopatria": ["Kingdom of Morgannwg"], "unlinked": true, "by": "atlas year audit 600 CE" },
     "lindsey": { "label": "Kingdom of Lindsey", "cliopatria": ["Kingdom of Lindsey"], "unlinked": true, "by": "atlas year audit 600 CE" },
     "wihtgar": { "label": "Wihtgar", "cliopatria": ["Wihtgar"], "unlinked": true, "by": "atlas year audit 600 CE" },
-    "classic_veracruz": { "label": "Classic Veracruz culture", "cliopatria": ["Classic Veracruz Culture"], "unlinked": true, "by": "atlas year audit 600 CE" }
+    "classic_veracruz": { "label": "Classic Veracruz culture", "cliopatria": ["Classic Veracruz Culture"], "unlinked": true, "by": "atlas year audit 600 CE" },
+    "gauda": { "label": "Gauda Kingdom", "cliopatria": ["Gauda Kingdom"], "unlinked": true, "by": "atlas year audit 600 CE" },
+    "magna_frisia": { "label": "Frisian Kingdom", "cliopatria": ["Magna Frisia"], "unlinked": true, "by": "atlas year audit 600 CE" },
+    "dumnonia": { "label": "Kingdom of Dumnonia", "cliopatria": ["Dumnonia"], "unlinked": true, "by": "atlas year audit 600 CE" }
   }
 }
