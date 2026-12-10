@@ -18852,6 +18852,293 @@
     "awmc-roman-extent-117": "1ddd9ac15006e8b9ffd4d185d0302295c3d7c321e9bc8ae3fd627e12d128ba29",
     "awmc-roman-extent-200": "b1517aa96d43547925985069f8beefa761c361cad5986d35c7d607e86821527d"
    }
+  },
+  {
+   "id": "sasanian-yemen-577",
+   "series": "sasanian",
+   "name": "Sasanian Empire",
+   "years": [
+    577,
+    601
+   ],
+   "date": "2026-12-10",
+   "what": "Sasanian Empire, 577–601 CE: the part of Cliopatria's own Sasanian row of 602–611 that lies in South Arabia — Yemen, from the Red Sea coast to Hadramawt — is added to the Sasanian rows of 577–601; where it overlaps Cliopatria's Kingdom of Axum (534–601) and Himyarite Kingdom (577–601) rows it is the Empire's.",
+   "why": "Cliopatria v0.2.0 draws Yemen for 577–601 as land claimed by both its Kingdom of Axum row of 534–601 and its Himyarite Kingdom rows of 577–601, so the Atlas showed it as contested between Aksum and Himyar, and gives it to the Sasanians only from 602. The Persians had driven the Abyssinians out of Yemen before the Roman–Persian war of 572 and ruled it through a Himyarite vassal and then their own governors (finding A3 of the year audit of 600 CE; the owner chose every Sasanian row after the conquest that a fix can span without cutting one, 577–601). The area is Cliopatria's own South Arabian polygon of the Sasanian row of 602–611, inside a box whose sides do not meet it; no vertex is drawn.",
+   "evidence": [
+    "Cliopatria v0.2.0 (the pinned source), rows Name=\"Kingdom of Axum\" 534–601 and Name=\"Himyarite Kingdom\" 577–591, 592–601 hold Sanaa (44.21, 15.35), Marib and Aden; row Name=\"Sasanian Empire\" 602–611 holds them, rows 577–586, 587–591 and 592–601 do not",
+    "E. Gibbon, The History of the Decline and Fall of the Roman Empire, ch. 46 (public domain): \"they chased the strangers of Abyssinia beyond the Red Sea; and a native prince of the ancient Homerites was restored to the throne as the vassal or viceroy of the great Nushirvan\" — https://www.gutenberg.org/cache/epub/734/pg734.txt (read 2026-12-10)",
+    "docs/atlas-year-audits/600.md finding A3"
+   ],
+   "licence": "Cliopatria is CC BY 4.0, which permits adaptation with attribution; the adaptation is named in history.bin's header and on the Sources and credits page.",
+   "derive": {
+    "row": {
+     "name": "Sasanian Empire",
+     "from": 602,
+     "to": 611
+    },
+    "box": [
+     42,
+     12,
+     53,
+     18.2
+    ],
+    "rowSha": "6efa582a6f17957d64ecb9ed58b3151e42eab7b7d8194df12a1bdf3b2f45709f"
+   },
+   "over": [
+    "aksum",
+    "himyar"
+   ],
+   "check": {
+    "point": [
+     44.2075,
+     15.3547
+    ],
+    "name": "Sanaa",
+    "minInsideM": 2000,
+    "minAddKm2": 200000,
+    "maxAddKm2": 400000
+   },
+   "add": [
+    [
+     42.47665,
+     17.00045
+    ],
+    [
+     42.82399,
+     16.61472
+    ],
+    [
+     42.78241,
+     15.84327
+    ],
+    [
+     42.70882,
+     15.84327
+    ],
+    [
+     42.74579,
+     15.1361
+    ],
+    [
+     42.88957,
+     15.07181
+    ],
+    [
+     42.95338,
+     14.87895
+    ],
+    [
+     43.05664,
+     13.97892
+    ],
+    [
+     43.26482,
+     13.72177
+    ],
+    [
+     43.23561,
+     13.07889
+    ],
+    [
+     43.44705,
+     12.88603
+    ],
+    [
+     43.4386,
+     12.69317
+    ],
+    [
+     44.38865,
+     12.62888
+    ],
+    [
+     44.61429,
+     12.75745
+    ],
+    [
+     45.05412,
+     12.75745
+    ],
+    [
+     45.74115,
+     13.33604
+    ],
+    [
+     46.84464,
+     13.40033
+    ],
+    [
+     47.66803,
+     13.72177
+    ],
+    [
+     47.7515,
+     13.91463
+    ],
+    [
+     48.78612,
+     14.04321
+    ],
+    [
+     49.40977,
+     14.68608
+    ],
+    [
+     50.22563,
+     14.81466
+    ],
+    [
+     50.75569,
+     15.07181
+    ],
+    [
+     51.2743,
+     15.1361
+    ],
+    [
+     51.88303,
+     15.45754
+    ],
+    [
+     52.10369,
+     15.45754
+    ],
+    [
+     52.25922,
+     15.58611
+    ],
+    [
+     52.38031,
+     16.29328
+    ],
+    [
+     51.88673,
+     16.61472
+    ],
+    [
+     51.08059,
+     16.67901
+    ],
+    [
+     50.48252,
+     16.55043
+    ],
+    [
+     50.11839,
+     16.61472
+    ],
+    [
+     49.59426,
+     16.48615
+    ],
+    [
+     47.671,
+     16.35757
+    ],
+    [
+     46.69815,
+     16.10042
+    ],
+    [
+     46.55471,
+     16.16471
+    ],
+    [
+     46.46971,
+     15.97184
+    ],
+    [
+     46.17527,
+     15.97184
+    ],
+    [
+     46.02062,
+     15.84327
+    ],
+    [
+     45.57904,
+     15.84327
+    ],
+    [
+     45.36557,
+     15.97184
+    ],
+    [
+     45.2147,
+     15.90755
+    ],
+    [
+     45.22568,
+     16.10042
+    ],
+    [
+     44.80965,
+     16.55043
+    ],
+    [
+     44.81337,
+     16.61472
+    ],
+    [
+     44.30496,
+     16.7433
+    ],
+    [
+     44.31236,
+     16.87187
+    ],
+    [
+     44.08755,
+     16.80759
+    ],
+    [
+     43.94748,
+     16.93616
+    ],
+    [
+     43.95854,
+     17.12903
+    ],
+    [
+     43.81844,
+     17.2576
+    ],
+    [
+     43.89962,
+     17.38618
+    ],
+    [
+     43.55294,
+     17.7719
+    ],
+    [
+     43.25033,
+     17.64333
+    ],
+    [
+     43.03258,
+     17.70762
+    ],
+    [
+     43.02164,
+     17.51475
+    ],
+    [
+     42.63478,
+     17.19331
+    ],
+    [
+     42.48729,
+     17.19331
+    ]
+   ],
+   "addKm2": 296136,
+   "rows": {
+    "577..586": "5993c2e99a8ef3f8f29965db9d17d1b4cd665e550240b9cdc67f6335954cf9fb",
+    "587..591": "d029f0c8f854a604df45107ab2da6a879296758dd66ddba836644abb0db1ff00",
+    "592..601": "1aeb96493d0c83fac91e86630c38c29d34225880dbbab5666edf79d9d381094b"
+   },
+   "pins": {}
   }
  ]
 }

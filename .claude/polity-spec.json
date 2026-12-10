@@ -394,6 +394,10 @@
       "cliopatria": [
         "Huns",
         "Hunnic Empire"
+      ],
+      "years": [
+        106,
+        468
       ]
     },
     "avars": {
@@ -1934,6 +1938,120 @@
         1920
       ],
       "snapshot": true
+    },
+    "silla_kingdom": {
+      "label": "Silla",
+      "cliopatria": [
+        "Silla"
+      ]
+    },
+    "tamna": {
+      "label": "Tamna",
+      "cliopatria": [
+        "Tamna"
+      ]
+    },
+    "asuka": {
+      "label": "Asuka Japan",
+      "cliopatria": [
+        "Asuka Japan"
+      ]
+    },
+    "western_gokturks": {
+      "label": "Western Göktürks",
+      "cliopatria": [
+        "Western Göktürks"
+      ]
+    },
+    "eastern_gokturks": {
+      "label": "Eastern Göktürks",
+      "cliopatria": [
+        "Eastern Göktürks"
+      ]
+    },
+    "visigoths": {
+      "label": "Visigothic Kingdom",
+      "cliopatria": [
+        "Visigothic Kingdom"
+      ]
+    },
+    "kent": {
+      "label": "Kingdom of Kent",
+      "cliopatria": [
+        "Kingdom of Kent"
+      ]
+    },
+    "sussex": {
+      "label": "Kingdom of Sussex",
+      "cliopatria": [
+        "Kingdom of Sussex"
+      ]
+    },
+    "wessex": {
+      "label": "Kingdom of Wessex",
+      "cliopatria": [
+        "Kingdom of Wessex"
+      ]
+    },
+    "essex": {
+      "label": "Kingdom of Essex",
+      "cliopatria": [
+        "Kingdom of Essex"
+      ]
+    },
+    "east_anglia": {
+      "label": "Kingdom of East Anglia",
+      "cliopatria": [
+        "Kingdom of East Anglia"
+      ]
+    },
+    "mercia": {
+      "label": "Kingdom of Mercia",
+      "cliopatria": [
+        "Kingdom of Mercia"
+      ]
+    },
+    "deira": {
+      "label": "Kingdom of Deira",
+      "cliopatria": [
+        "Kingdom of Deira"
+      ]
+    },
+    "bernicia": {
+      "label": "Kingdom of Bernicia",
+      "cliopatria": [
+        "Kingdom of Bernicia"
+      ]
+    },
+    "hwicce": {
+      "label": "Hwicce",
+      "cliopatria": [
+        "Hwicce"
+      ]
+    },
+    "maukhari": {
+      "label": "Maukhari dynasty",
+      "cliopatria": [
+        "Maukhari Dynasty"
+      ]
+    },
+    "chalukya": {
+      "label": "Chalukya dynasty",
+      "cliopatria": [
+        "Chalukya Dynasty"
+      ]
+    },
+    "late_pallava": {
+      "label": "Pallava dynasty",
+      "cliopatria": [
+        "Late Pallava Empire"
+      ]
+    },
+    "pandya": {
+      "label": "Pandya dynasty",
+      "cliopatria": [
+        "Pandya Dynasty"
+      ]
     }
   },
   "links": {
@@ -3003,6 +3121,65 @@
       ],
       "l": [
         "finland"
+      ]
+    },
+    "ko-161": {
+      "area": [
+        "silla_kingdom"
+      ]
+    },
+    "ko-226": {
+      "area": [
+        "tamna"
+      ]
+    },
+    "jp-061": {
+      "area": [
+        "asuka"
+      ]
+    },
+    "wh-591": {
+      "area": [
+        "western_gokturks",
+        "eastern_gokturks"
+      ]
+    },
+    "rm-626": {
+      "area": [
+        "visigoths"
+      ]
+    },
+    "wh-490": {
+      "area": [
+        "kent",
+        "sussex",
+        "wessex",
+        "essex",
+        "east_anglia",
+        "mercia",
+        "deira",
+        "bernicia",
+        "hwicce"
+      ]
+    },
+    "in-200": {
+      "area": [
+        "maukhari"
+      ]
+    },
+    "in-233": {
+      "area": [
+        "chalukya"
+      ]
+    },
+    "in-257": {
+      "area": [
+        "late_pallava"
+      ]
+    },
+    "in-265": {
+      "area": [
+        "pandya"
       ]
     }
   }
