@@ -228,7 +228,9 @@ function audit(c) {
   const bar = srcTargetFor(c);
   if (src.length < bar) finding(out, "S.bar", src.length + " sources, bar " + bar + " (difficulty " + c.difficulty + ")");
   const whyMarks = (Array.isArray(c.why) ? c.why : []).flatMap((w) => markers(w && w.a));
-  const allMarks = markers(c.abstract).concat(whyMarks);
+  /* a family tree cites its sources by number in `family.cite` (docs/family-trees.md), not by a marker */
+  const famMarks = c.family && Array.isArray(c.family.cite) ? c.family.cite.filter(Number.isInteger) : [];
+  const allMarks = markers(c.abstract).concat(whyMarks, famMarks);
   src.forEach((_, i) => { if (allMarks.indexOf(i + 1) < 0) finding(out, "S.unreferenced", "source " + (i + 1) + " is pointed at by no marker"); });
   const subj = String(c.answerText || "").toLowerCase();
   const modern = {}, ancient = {};

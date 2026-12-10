@@ -88,7 +88,8 @@
         packState: (name) => (E.packState ? E.packState(name) : "failed"),
         packRings: (name, ids, year, level) => new Promise((res) => { if (!E.packRings) { res(null); return; } E.packRings(name, ids, year, level, res); }),
         warTimeline: (id) => E.warTimeline(id),
-        entsTimeline: (ids, span) => (E.entsTimeline ? E.entsTimeline(ids, span) : null),   // a members window's steps: the years its states change inside its span (2026-10-29)   // the war's dated steps (years of change; the front's plate dates when the file has them): a war window's timeline
+        entsTimeline: (ids, span) => (E.entsTimeline ? E.entsTimeline(ids, span) : null),
+        frontPlateDates: () => (E.frontPlateDates ? E.frontPlateDates() : []),   // a members window's front timeline (2026-12-10, `members.front`): every plate date of the loaded history   // a members window's steps: the years its states change inside its span (2026-10-29)   // the war's dated steps (years of change; the front's plate dates when the file has them): a war window's timeline
         /* a point inside each of the faces, on the visible part of the view the hub is in now (the worker's label anchor; `near`, [{ face, lon, lat }], searches a face in the piece nearest that point — a war window passes each side's principal's capital): Promise of [{ face, v: unit vector | null (the best point), pts: [{ v, clear }] (up to twelve, best first), clear (px of the view it was asked in), vis, km2 }] — a point on the sphere, not a screen
            point, so a window can carry it through its next pan or pinch and ask again at rest */
         faceAnchors: (faces, near) => new Promise((res) => E.faceAnchors(faces, (rows, q) => res(q ? rows.map((r) => ({ face: r.face, vis: r.vis, km2: r.km2, clear: r.clear, v: r.anchor ? unitAt(q, r.anchor[0], r.anchor[1]) : null, pts: (r.pts || []).map((p) => ({ v: unitAt(q, p[0], p[1]), clear: p[2] })).filter((p) => p.v), piece: !!r.piece })) : []), near)),
@@ -186,7 +187,8 @@
     if (war !== h.war) { E.focusWarNow(war); h.war = war; h.year = null; if (!war) h.frontDate = null; }
     if (h.year !== want) { E.setYearNow(want); h.year = want; }
     /* a war window's timeline (2026-10-19): `spec.front` draws the front line standing on `spec.frontDate` (YYYYMMDD) in the war's year; moving the pin changes the year and the date of the SAME window, no reload */
-    if (war) { const fd = spec.front && spec.frontDate != null ? spec.frontDate : null; if (h.frontDate !== fd) { E.setWindowFront(fd != null, fd); h.frontDate = fd; } }
+    /* …and a members window's front timeline (2026-12-10, `members.front`): the same call with no war; a window without a front lets a members window's front go */
+    { const fd = spec.front && spec.frontDate != null ? spec.frontDate : null; if (h.frontDate !== fd) { E.setWindowFront(fd != null, fd); h.frontDate = fd; } }
     void ctl;
   }
   /* the unit vector under a screen point of an orthographic view { rot, radius, cx, cy } (the inverse of `project`; the rotation's rows are the view's axes in world coordinates) */

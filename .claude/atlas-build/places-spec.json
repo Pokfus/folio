@@ -22361,6 +22361,28 @@
    },
    "cards": 3
   },
+  "pl:q7296": {
+   "name": "Mount Kilimanjaro",
+   "kind": "mountain",
+   "sub": "",
+   "qid": "Q7296",
+   "at": [
+    37.3592,
+    -3.0667
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Mount Kilimanjaro",
+   "manual": true,
+   "reason": "Mount Kilimanjaro: gw-906's own place, drawn as the peak triangle",
+   "evidence": {
+    "classes": [
+     "Q1061151",
+     "Q1325302"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q729978": {
    "name": "Mediolanum",
    "kind": "site",

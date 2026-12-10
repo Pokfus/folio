@@ -879,7 +879,18 @@ reservations — is in the file and is not drawn. Name the second shade again to
   reservations in Oklahoma. **No open dataset classifies former reservations elsewhere** (the USFS digitisation of Royce 1899
   draws cessions and reservations without saying which is which), so the legend says "in Oklahoma", and the card's note
   says that courts since *McGirt v. Oklahoma* (2020) have held several of them never disestablished.
+- **A second set, `lakota-reservations`** (2026-12-10, us-048: "Add an atlas window depicting the current Lakota reservations"): one part,
+  the five reservations the Lakota card names (Pine Ridge, Rosebud, Cheyenne River, Standing Rock, Lower Brule), picked from the same
+  file by GEOID with their trust land, framed on the Dakotas; its own file and bundle `area:lakota-reservations`. The builder's `SETS`
+  array holds both; `us-reservations.js` is unchanged byte for byte.
 - Guarded by `build-area-sets.js --check` (CI, offline), `test-map-cards.js` §1 and `test-atlas-windows.js` §11.
+- **A members window's own frame (`members.frame`, 2026-12-10, us-239)**: `[w, s, e, n]`, the box the window opens on, just fitting — for
+  a group whose modern `keys` are far wider than its year's borders (the United States of 1796 against today's, Alaska included), or
+  a country across the antimeridian (Russia, ru-725). `cardMembers` parses it, the host writes `data-map-frame`, `atlas-windows.js`
+  fits it last (`memFrame`); a card zoom still wins.
+- **A present-day locator in a History collection (`locator.modern: true`, 2026-12-10, us-046)**: History locators are drawn plain
+  (`histPlain`, no modern line); a locator of a place that exists only today (a present-day reservation) sets `modern`, and the window
+  keeps today's borders with the admin-1 lines dotted, and the legend says "Present-day borders" (`data-map-modern`, `locModern`).
 
 ## A route as the locator (`kind: "route"`, `routes`, 2026-11-20, on request)
 
