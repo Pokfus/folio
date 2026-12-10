@@ -29391,6 +29391,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        its physical geography turns on. `lotus` is the India HISTORY collection's and is deliberately not reused (the
        two Chinas' rule). Not drawn new, so not looked at small beyond what every other `drop` row already shows. */
     "geo-india": "drop",
+    /* Japan in the Geography section (2026-12-10) takes the EXISTING `sun`, which no collection wore. `torii` is the Japan HISTORY collection's and is
+       deliberately not reused (the two Chinas' rule). Not drawn new, so not looked at small beyond the symbol picker's own rows. */
+    "geo-japan": "sun",
     /* Historical States (2026-11-19) takes the EXISTING `crown`, which no collection wore: kingdoms and empires are what the
        collection is, and the mark is already drawn and already in the symbol picker. Not drawn new, so not looked at small
        beyond the picker's own rows. */
@@ -35875,7 +35878,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        course would be filed "Special" in COLLECTION_SECTION below, which is what keeps them out of History and gives the daily-study list its mark for them, and
        the Collections page draws them at the head of the Shared decks section (`specialCollections`). */
   ];
-  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts" };
+  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-japan": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts" };
   const sectionOf = (id) => COLLECTION_SECTION[id] || COLLECTION_SECTIONS[0].label;
   /* WHAT KIND OF CARDS ARE IN HERE — one mark per SECTION, for the daily-study list (Sep 2026, on
      request: "in the active decks section, instead of their golden collection icons on the left, they
@@ -35966,6 +35969,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "geo-us": 100, "geo-china": 58, "geo-world": 471, flags: 466, "geo-russia": 163,
     /* India's 190 planned (docs/india-geography-card-plan.md): 36 states and union territories, 34 capitals, 40 cities, 40 + 40 physical. */
     "geo-india": 190,
+    /* Japan's 274 planned (docs/japan-geography-card-plan.md): 47 prefectures, 47 capitals, 100 cities, 40 + 40 physical. */
+    "geo-japan": 274,
     /* Historical States' 137 (docs/historical-states-card-plan.md): the polities of the Atlas's history that are states, in seven period decks. */
     "geo-states": 137,
   };
@@ -36974,6 +36979,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        never read as one row), 29 from Russia's amber; 6.2:1 against white. Laterite is the subject's own argument: the word was coined
        for the red building earth of Malabar (Buchanan, 1807), and it takes none of the flag's colours. */
     "geo-india": { bg: "#934E3F" },
+    /* olive (Japan, in the Geography section, 2026-12-10) — MEASURED like the rest: swept in CIELAB inside the shelf's band (L 28-55, chroma 25-62,
+       4.5:1 against white), every red hue left out (the flag's colour, which on this shelf would be a claim) and the greens too (the section has two).
+       The sweep's best free colour: L 35, chroma 42, hue 99, ΔE 15.6 from its nearest neighbour across every shelf; 7.8:1 against white. */
+    "geo-japan": { bg: "#5A5404" },
     /* slate ink (Historical States, in the Geography section, 2026-11-19) — MEASURED like the rest: swept in CIELAB inside the shelf's band
        (L 28-55, chroma 25-62, 4.5:1 against white), the magenta band's standing rejection kept and the greens left out (the section has two).
        The shelf holds 85 hues now and the free peak was a burnt orange (ΔE 13.5), which on THIS section's shelf sits beside India's laterite
@@ -37342,7 +37351,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "geo-us": "2026-08-15", "geo-world": "2026-08-28", psych: "2026-08-28", "geo-china": "2026-08-29",
     ww2: "2026-09-05", bio: "2026-09-05", "col-42": "2026-09-05", korea: "2026-09-06", "col-41": "2026-09-06",
     japan: "2026-09-06", art: "2026-09-06", "geo-russia": "2026-09-14", egypt: "2026-09-18",
-    flags: "2026-09-18", "geo-india": "2026-10-30", "geo-states": "2026-11-19",
+    flags: "2026-09-18", "geo-india": "2026-10-30", "geo-japan": "2026-12-10", "geo-states": "2026-11-19",
   };
   function fmtYmd(s) {
     const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || ""));
@@ -45692,6 +45701,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* "india-states" (2026-11-14): India's 28 states and 8 union territories, which the core does not carry — their faces are the lazy atlas/data/admin1.bin (docs/atlas-v2-admin1-layer.md),
        loaded by the hub the first time a window names one; `what` is the deck's whole question shape ("the state or union territory shaded on the map", docs/india-geography-card-plan.md). */
     "india-states": { what: "state or union territory", plural: "states and union territories", points: "INDIA_CAPITALS", dotWhat: "city" },
+    /* "japan-prefectures" (2026-12-10): Japan's 47 prefectures, the second country of the lazy admin-1 file, read exactly as India's (docs/japan-geography-card-plan.md). */
+    "japan-prefectures": { what: "prefecture", plural: "prefectures", points: "JAPAN_CAPITALS", dotWhat: "city" },
     /* "past-states" (2026-11-19, the Historical States collection; docs/historical-states-card-plan.md): a state of the PAST as the question. Its shapes are the polities of the Atlas's
        history (atlas/data/history.bin), each drawn in the year of its greatest extent — the year, the view and the zoom are the layer's own row in card-faces.js (build-card-faces.js), and the
        card's question names that year. `past` is what the window reads (atlas-windows.js `pastLayer`): the whole history at that year, the state in gold, every other state plain, nothing named

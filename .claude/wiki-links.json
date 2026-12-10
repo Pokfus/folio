@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T07:20Z",
+ "generated": "2026-12-10T14:55Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9633,
+  "ok": 9634,
   "redirect-broader": 921,
   "redirect-variant": 522,
   "section-redirect": 203,
@@ -98118,6 +98118,13 @@
    "via": "glossary",
    "status": "redirect-broader",
    "from": "Indian Space Research Organisation"
+  },
+  "gjp-501": {
+   "answer": "Tokyo",
+   "title": "Tokyo",
+   "url": "https://en.wikipedia.org/wiki/Tokyo",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

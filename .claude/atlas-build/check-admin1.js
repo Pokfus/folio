@@ -170,13 +170,13 @@ for (const c of spec.countries) {
   probs.length ? bad(`${c.a3}: the units tile ${c.parent}'s face`, probs.length + ": " + probs.slice(0, 4).join("; ")) : ok(`${c.a3}: the units tile ${c.parent}'s face`, `${wantDir.size} core arcs covered once, in the face's direction; every own arc used twice, once each way`);
   // areas at LOD 2
   const pArea = pFaces.reduce((s, f) => s + f.rings.reduce((t, ring) => { const pts = []; for (const ref of ring) { const a = Math.abs(ref) - 1, cs = C.arcOffset[a], n = C.arcOffset[a + 1] - cs; for (let j = 0; j + 1 < n; j++) { const o = ref > 0 ? j : n - 1 - j; pts.push([C.lon[cs + o], C.lat[cs + o]]); } } return t + area(pts); }, 0), 0);
-  const uArea = A.faces.reduce((s, f) => s + f.rings.reduce((t, ring) => t + area(ringPts(ring, A.lodCount - 1)), 0), 0);
+  const uArea = A.faces.reduce((s, f) => H.entities[f.entity].parent !== c.parent ? s : s + f.rings.reduce((t, ring) => t + area(ringPts(ring, A.lodCount - 1)), 0), 0);
   Math.abs(uArea - pArea) / pArea < 1e-6 ? ok(`${c.a3}: the units' areas sum to ${c.parent}'s`, `at LOD 2, to ${(Math.abs(uArea - pArea) / pArea * 1e6).toFixed(2)} parts per million (the junctions' rounding to the quantum)`) : bad(`${c.a3}: the units' areas sum to ${c.parent}'s`, `${uArea} vs ${pArea}`);
   // inside: every own vertex in the parent's face; each label point in its own face
   const pRings = []; for (const f of pFaces) for (const ring of f.rings) { const pts = []; for (const ref of ring) { const a = Math.abs(ref) - 1, cs = C.arcOffset[a], n = C.arcOffset[a + 1] - cs; for (let j = 0; j + 1 < n; j++) { const o = ref > 0 ? j : n - 1 - j; pts.push([C.lon[cs + o], C.lat[cs + o]]); } } pRings.push(pts); }
   const inRings = (rings, x, y) => { let inside = false; for (const r of rings) for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const p = r[j], q = r[i]; if ((p[1] > y) !== (q[1] > y) && x < p[0] + (y - p[1]) * (q[0] - p[0]) / (q[1] - p[1])) inside = !inside; } return inside; };
   const outside = [];
-  for (let i = 0; i < nA; i++) if (A.coreArc[i] < 0) for (let k = A.arcOffset[i] + 1; k < A.arcOffset[i + 1] - 1; k++) if (!inRings(pRings, A.lon[k], A.lat[k])) outside.push(dg(A.lon[k], A.lat[k]));
+  for (let i = 0; i < nA; i++) if (A.coreArc[i] < 0 && uses.has(i)) for (let k = A.arcOffset[i] + 1; k < A.arcOffset[i + 1] - 1; k++) if (!inRings(pRings, A.lon[k], A.lat[k])) outside.push(dg(A.lon[k], A.lat[k]));
   outside.length ? bad(`${c.a3}: no unit outside its parent (every inner-line vertex inside ${c.parent})`, outside.length + " outside, e.g. " + outside.slice(0, 3).join(" ")) : ok(`${c.a3}: no unit outside its parent`, "every inner-line vertex inside " + c.parent);
   const offLabel = [];
   A.faces.forEach((f, fi) => { const at = H.faceAnchor[fi]; const rings = f.rings.map((r) => ringPts(r, A.lodCount - 1)); if (!at || !inRings(rings, Math.round(at[0] / Q), Math.round(at[1] / Q))) offLabel.push(H.entities[f.entity].name); });

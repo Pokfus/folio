@@ -12597,7 +12597,8 @@ window.CARD_DATA = [
 {"id":"in-997","num":"997","category":"India","question":"Yaska’s <span class=\"blank\">_____</span>, counted among the six Vedangas, explains obscure words of the Vedic hymns by tracing them to verbal roots and comments on a word list called the <i>Nighantu</i>.","answer":"Nirukta","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Nirukta","tags":["text","linguistics","science","sanskrit","vedic","india"],"difficulty":4},
 {"id":"in-998","num":"998","category":"India","question":"Al-Khwarizmi based his astronomical tables, the <span class=\"blank\">_____</span>, on Indian methods brought to Baghdad when a mission from Sindh reached the court of the caliph al-Mansur.","answer":"Zij al-Sindhind","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Mission</span><span class=\"dt-v\">771 CE</span><span class=\"dt-k\">Revision</span><span class=\"dt-v\">c. 980 CE</span><span class=\"dt-k\">Al-Biruni</span><span class=\"dt-v\">c. 1030 CE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Zij al-Sindhind","tags":["text","astronomy","mathematics","science","abbasid caliphate","india"],"difficulty":5},
 {"id":"in-999","num":"999","category":"India","question":"Working at Calcutta under British rule, the physicist Raman and his research associate discovered the <span class=\"blank\">_____</span>, in which light scattered by molecules shows weak lines of changed frequency.","answer":"Raman effect","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Discovered</span><span class=\"dt-v\">1928</span><span class=\"dt-k\">Nobel Prize</span><span class=\"dt-v\">1930</span><span class=\"dt-k\">Academy founded</span><span class=\"dt-v\">1934</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Raman effect","tags":["theory","physics","science","calcutta","british raj","india"],"difficulty":3},
-{"id":"in-1000","num":"1000","category":"India","question":"Small sounding rockets fired from Thumba near the magnetic equator grew into the <span class=\"blank\">_____</span>, the national agency that later set the Chandrayaan-3 lander down near the Moon’s south pole.","answer":"Indian Space Research Organisation","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Founded</span><span class=\"dt-v\">1969</span><span class=\"dt-k\">First satellite</span><span class=\"dt-v\">1975</span><span class=\"dt-k\">SLV-3 launch</span><span class=\"dt-v\">1980</span><span class=\"dt-k\">Moon landing</span><span class=\"dt-v\">2023</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Indian Space Research Organisation","tags":["institution","science","technology","space","india"],"difficulty":3}
+{"id":"in-1000","num":"1000","category":"India","question":"Small sounding rockets fired from Thumba near the magnetic equator grew into the <span class=\"blank\">_____</span>, the national agency that later set the Chandrayaan-3 lander down near the Moon’s south pole.","answer":"Indian Space Research Organisation","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Founded</span><span class=\"dt-v\">1969</span><span class=\"dt-k\">First satellite</span><span class=\"dt-v\">1975</span><span class=\"dt-k\">SLV-3 launch</span><span class=\"dt-v\">1980</span><span class=\"dt-k\">Moon landing</span><span class=\"dt-v\">2023</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Indian Space Research Organisation","tags":["institution","science","technology","space","india"],"difficulty":3},
+{"id":"gjp-501","num":"501","category":"Geography","question":"The dot on the map marks <span class=\"blank\">_____</span>, the capital of the prefecture shaded around it.","answer":"Tokyo","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Renamed Tokyo</span><span class=\"dt-v\">1868</span><span class=\"dt-k\">Metropolis</span><span class=\"dt-v\">1943</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Tokyo","tags":["place","city","geography","capital","japan"],"difficulty":1,"map":{"layer":"japan-prefectures","dot":"Tokyo"},"facts":[["Prefecture","Tokyo"],["Population","9.73M (2020)"],["Area","628 km² (242 sq mi)"],["Seat","Shinjuku"]]}
 ];
 
 window.COLLECTION_TREE = {
@@ -32878,6 +32879,46 @@ window.COLLECTION_TREE = {
         {
           "id": "geo-india-mountains",
           "title": "Mountains, deserts and caves",
+          "placeholder": false,
+          "cardIds": []
+        }
+      ]
+    },
+    {
+      "id": "geo-japan",
+      "title": "Japan",
+      "total": 1,
+      "placeholder": false,
+      "children": [
+        {
+          "id": "geo-japan-prefectures",
+          "title": "The prefectures",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-japan-capitals",
+          "title": "The capitals",
+          "placeholder": false,
+          "cardIds": [
+            "gjp-501"
+          ]
+        },
+        {
+          "id": "geo-japan-cities",
+          "title": "Other great cities",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-japan-water",
+          "title": "Rivers, lakes and seas",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-japan-mountains",
+          "title": "Mountains, volcanoes and plains",
           "placeholder": false,
           "cardIds": []
         }
