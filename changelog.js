@@ -35,16 +35,17 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1607", released: "2026-12-10T05:48Z" };
+window.FOLIO_VERSION = { v: "1.1608", released: "2026-12-10T06:43Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-10",
-    t: "Centuries as numerals; 65 new glossary terms, pictures and maps",
+    t: "Centuries as numerals; 159 new glossary terms, pictures and maps",
     items: [
       "Centuries are now written as numerals in card and glossary text: <b>19th-century</b>, never nineteenth-century.",
-      "<b>124 new glossary terms</b>, and new glossary links on 29 cards in eleven collections, among them India and Korea.",
-      "Pictures on 14 cards and new figures in the number section of 12 cards in eight collections.",
+      "<b>159 new glossary terms</b>, and new glossary links on 37 cards across a dozen collections, among them India, Korea and Japan.",
+      "Pictures on 17 cards and new figures in the number section of 16 cards.",
+      "A number section written in millions of miles now shows only the reader's own units, not both.",,
       "7 card maps now show the right year's borders, among them the Ming in 1421 and the Russian Empire at its greatest extent; 1 new map in India.",
       "The Great Wall's map now draws the wall's stretches as lines, and a China map no longer shows the Han in a year after it fell.",
       "A Roman card's <i>Jupiter</i> now opens the god, not the planet, and <i>talent</i> links to the weight only where it means one.",
