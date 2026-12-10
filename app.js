@@ -4421,6 +4421,10 @@
        later chapters are switched off in .claude/book-gloss-off.json) */
     "Zhang_Liang_(Yellow_Turban)": { roots: [], text: /Yellow Turban|Zhang Jue|Zhang Jiao/, tags: ["yellow turban rebellion"] },
     "Zhang_Bao_(Yellow_Turban)": { roots: [], text: /Yellow Turban|Zhang Jue|Zhang Jiao/, tags: ["yellow turban rebellion"] },
+    /* 2026-12-10: the Danube's gorge; "the disaster at the Iron Gates in 1032" in ru-078 is another place of that name */
+    Iron_Gates: { roots: ["geo-world"], tags: ["danube", "serbia", "romania"] },
+    /* 2026-12-10: the town at the Nile mouth; "the Rosetta decree" (eg-) and the Rosetta spacecraft (astro-) are not it */
+    Rosetta: { roots: ["geo-world"], tags: ["nile", "egypt (geography)"] },
   };
   /* A TERM THAT MEANS SOMETHING ELSE INSIDE A COLLECTION (2026-11-16, on request: "in the Ancient Egypt collection,
      whenever the word Egypt is a gloss link, it should refer to the Ancient Egypt gloss, not the modern country").
