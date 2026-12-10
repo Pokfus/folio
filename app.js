@@ -19167,6 +19167,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* NO `origLang`: the book is English. Twenty-nine sections — James's Preface and his twenty-eight
          chapters — so a tab's number runs one ahead of the chapter's, whose Roman numeral opens each title
          (the Origin of Species' arrangement); the two printed volumes are the parts. */
+      /* chapter II's 20 figures of the brain, each after the paragraph Gutenberg sets it by (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       chapterWord: "Section",
       count: 29,
       total: 29,
@@ -21772,6 +21775,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       sourceUrl: "https://www.gutenberg.org/ebooks/45502",
       /* NO `origLang`: the book is English. Twenty-eight sections — the Preface, the Introduction, the twenty-five
          chapters and the Appendix — so a tab's number runs two ahead of the chapter's, whose numeral opens each title. */
+      /* 45 of the edition's photographs, drawings and plans, each after the paragraph nearest its page (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       chapterWord: "Section",
       count: 28,
       total: 28,
@@ -21993,6 +21999,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       sourceUrl: "https://www.gutenberg.org/ebooks/3076",
       /* NO `origLang`. The Preface, the Notes and Explanations and the twelve chapters, then Reed's Appendix as
          twelve sections, one per chapter. */
+      /* 11 of the 1919 printing's pictures — passes, documents, photographs, a cartoon (Dec 2026):
+         books/figures/<id>.js, from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       chapterWord: "Section",
       count: 26,
       total: 26,
