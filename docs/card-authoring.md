@@ -239,7 +239,7 @@ value ≤64 characters and ≤10 words; every labelled row contains a number. Fo
 - A translated ancient work is cited by its ancient author:
   `Livy, <i>The History of Rome</i> 2.1, trans. Canon Roberts (London: Dent, 1905), https://….`
 - A non-English source keeps its own title and adds ` [in French]` (or the language) before the
-  access tag. **English first; at most one source per non-English language.**
+  access tag. Any language may be declared (`[in Malay]`, `[in Old Norse]`). **English first; at most one source per non-English language.**
 - Examples of the form:
   - `Author Name, “Article Title,” <i>Journal</i> 12, no. 3 (2017): 289–92, https://doi.org/10.xxxx/yyyy. [Open access]`
   - `Author Name, <i>Book Title</i> (Place: Publisher, 2012), 84–86, https://archive.org/details/xxxx. [Open access]`
