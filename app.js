@@ -21121,6 +21121,32 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 16,
     },
     {
+      id: "kenko-tsurezuregusa",
+      title: "Tsurezuregusa",
+      subtitle: "The Miscellany of a Japanese Priest",
+      author: "Yoshida Kenkō",
+      added: "2026-12-10",
+      written: "c. 1330–1332 CE",
+      year: 1330,
+      tradition: "Japan",
+      form: "Philosophy",
+      translator: "William N. Porter",
+      edition: "The Miscellany of a Japanese Priest, being a translation of Tsure-zure Gusa, Humphrey Milford, London, 1914",
+      /* one OCR, slips corrected against the page images, not proofread line by line. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Yoshida Kenkō wrote the Tsurezuregusa in the fourteenth century. William N. Porter's " +
+        "translation was published in London in 1914. No transcription exists: the text is read off one OCR of a scan of " +
+        "the 1914 book on the Internet Archive, with the slips found corrected against the page images, but it has not " +
+        "been proofread line by line. The scan's OCR drops Porter's long vowels (Kōzei reads Kozei) and his italics. " +
+        "Porter's endnotes and the Introduction by Ichikawa Sanki are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/miscellanyofjapa00yosh",
+      /* the Preface, Kenkō's 243 sections (Porter's numbering) and the Appendix: a chapter is one ahead of its section */
+      chapterWord: "Section",
+      count: 245,
+      total: 245,
+    },
+    {
       id: "gibbon-decline-and-fall",
       title: "The History of the Decline and Fall of the Roman Empire",
       author: "Edward Gibbon",

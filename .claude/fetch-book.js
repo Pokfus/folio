@@ -34938,6 +34938,62 @@ const BOOKS = {
       post: (got) => hojokiPost(got),
     },
   },
+  "kenko-tsurezuregusa": {
+    title: "Tsurezuregusa",
+    subtitle: "The Miscellany of a Japanese Priest",
+    author: "Yoshida Kenkō",
+    translator: "William N. Porter",
+    edition: "The Miscellany of a Japanese Priest, being a translation of Tsure-zure Gusa, Humphrey Milford, London, 1914",
+    /* the dating usually given; Ichikawa's Introduction to this edition gives "about the years 1337-9" instead */
+    written: "c. 1330–1332 CE",
+    year: 1330,
+    rights:
+      "Public domain. Yoshida Kenkō wrote the Tsurezuregusa in the fourteenth century. William N. Porter's " +
+      "translation was published in London in 1914. No transcription exists: the text is read off one OCR of a scan of " +
+      "the 1914 book on the Internet Archive, with the slips found corrected against the page images, but it has not " +
+      "been proofread line by line. The scan's OCR drops Porter's long vowels (Kōzei reads Kozei) and his italics. " +
+      "Porter's endnotes and the Introduction by Ichikawa Sanki are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/miscellanyofjapa00yosh",
+    about: [
+      "The <b>Tsurezuregusa</b>, <i>Essays in Idleness</i>, is a miscellany of short pieces by <b>Yoshida Kenkō</b>, " +
+      "a court poet who became a Buddhist monk. Some sections run to a page, some to a sentence: on the beauty of " +
+      "things that do not last, on good taste and bad manners at court, on old customs, anecdotes of monks and " +
+      "nobles, and the shortness of life.",
+      "<b>William N. Porter</b> called his translation <i>The Miscellany of a Japanese Priest</i> and numbered it by " +
+      "Kenkō's sections, each with a title of his own. Here a chapter is one section. Kenkō's opening sentence, " +
+      "untitled in the printing, stands first as the Preface, and Porter's Appendix last: six short pieces which, " +
+      "his note says, are supposed to be by Kenkō. He left one section untranslated and says so in its place.",
+      "No transcription of this translation exists. The text was read off the OCR of one scan, and the slips found " +
+      "were corrected against the page images, but it has not been checked line by line, and the scan's OCR drops " +
+      "Porter's long vowels and italics. The verses are set as printed, the Japanese beside his English.",
+    ],
+    layout: "ocrvote",
+    chapterWord: "Section",
+    chapters: Array.from({ length: 245 }, (_, i) => i + 1),
+    titleOf: (n) => (n === 1 ? "Preface" : n === 245 ? "Appendix" : (n - 1) + ". " + TSURE_TITLES[n - 2]),
+    minChars: 40,
+    fixes: JSON.parse(fs.readFileSync(path.join(__dirname, "book-fixes", "kenko-tsurezuregusa.json"), "utf8")),
+    /* Opening quotation marks the OCR read as a digit (1, 4, 5, 6, 8) and closing ones read as 5. Every hit
+       of the three rules was read in context on 2026-12-10 (a numeral here is always a word in Porter below
+       11, and every real figure stands before a unit); "1" before a lower-case word is the quote and "I". */
+    reFixes: [
+      [/(?<=\b(?:said|says|replied|answered|added|observed|thought|agreed|saying|himself|was|out|answer|others)\)?, )1 (?=[a-z])/g, "'I ", "an opening quotation mark and I read together as 1"],
+      [/(?<=(?:[,;:)] |<p>|\b(?:as|say|of|to|instead|nicknamed|saying|and) ))[14568] (?=[A-Za-z])/g, "'", "an opening quotation mark read as a digit"],
+      [/(?<=[a-z][.!?])5(?= [A-Z])/g, "'", "a closing quotation mark read as 5"],
+      [/\bDai j in\b/g, "Daijin", "the title Daijin read as three words"],
+      [/\n?<p><\/p>/g, "", "an empty paragraph left where a plate label or note mark was dropped"],
+    ],
+    ocr: {
+      opt: { noteRatio: 0.3, verseInd: 1.7, headExempt: /^\s*THE MISCELLANY/, skip: [19, 27, 55, 83, 117, 149, 175] },
+      witnesses: [
+        { url: "https://archive.org/download/miscellanyofjapa00yosh/miscellanyofjapa00yosh_djvu.xml", from: 13, to: 205 },
+      ],
+      starts: [[13, 1]],
+      noRepair: true,
+      post: (got) => tsurePost(got),
+    },
+  },
 };
 
 /* ---------- args ---------- */
@@ -37468,6 +37524,402 @@ function hojokiPost(got) {
   if (lead.some((b) => !/THOREA|TWELFTH/i.test(b) || b.length > 120)) throw new Error("hojokiPost: text before chapter I: " + lead.join(" ").slice(0, 160));
   console.log("  cut at " + out.length + " chapter heads (the first holding the byline and the title)");
   return out.map((c) => ({ n: c.n, html: c.html.join("\n"), notes: [] }));
+}
+/* TSUREZUREGUSA (Dec 2026): Porter's 1914 printing heads each of Kenkō's 243 sections with a title line of his own and
+   opens the section "Section N." The voted stream keeps both as running text — the title line is ordinary type, so the
+   engine reads it into the paragraph before or after it, and at a page's foot into a two-line "verse" block with the
+   paragraph's last line. `tsurePost` finds each "<title> Section N." by the title as printed (TSURE_TITLES, read off
+   the title lines of the djvu text and checked against Porter's index), throws unless every one is found exactly once
+   and in order, and cuts there; the preface ("Leisurely I face my inkstone…") is part 1 and Porter's "Appendix" (the
+   items not in the received text he used) is the last. */
+const TSURE_TITLES = [
+  "One's Aim in Life",
+  "Against Extravagance",
+  "On a Man's Relations with Women",
+  "On Godliness",
+  "On a Life of Seclusion",
+  "Against Leaving any Descendants",
+  "Against a Prolonged Existence",
+  "On Love",
+  "On Women",
+  "The Home and its Master",
+  "A Charming Dwelling with one Defect",
+  "On Three Kinds of Acquaintances",
+  "On Reading",
+  "On Poetry",
+  "On Rustic Life",
+  "On Music",
+  "On a Mountain Retreat",
+  "The Simple Life",
+  "The Four Seasons",
+  "The Beauty of the Sky",
+  "The Charm of Nature",
+  "The Old is Better than the New",
+  "On Old Forms Retained in the Palace",
+  "The Shinto Temple",
+  "On the Vanity of Providing for the Future",
+  "Regret for the Quickly Passing Years",
+  "On Resigning the Throne",
+  "On the Death of the Emperor",
+  "On Relics of the Past",
+  "On the Death of a Friend",
+  "An Old Letter",
+  "A Man of Culture",
+  "An Example of Critical Observation",
+  "The Kaiko Shell",
+  "On Writing Letters",
+  "A Tactful Message",
+  "On Occasional Formality",
+  "On the Vanity of Human Desires",
+  "Three Maxims by the Rev. Honen",
+  "A Rustic Maiden",
+  "An Incident at a Horse-Race",
+  "The Sickness of Archdeacon Gyoga",
+  "A Cultivated Man at Home",
+  "On Refinement even in the Country",
+  "An Unworthy Prelate",
+  "A Worthy Priest",
+  "A Faithful Nurse",
+  "A Conscientious Librarian",
+  "On Impending Death",
+  "A Woman who Turned into a Devil",
+  "A Defective Water-wheel",
+  "A Pilgrim's Mistake",
+  "The Priests' Wine Party",
+  "The Priests' Picnic",
+  "On Building a House",
+  "On Correct Style in Conversation",
+  "On the Conversation of Amateurs",
+  "On Retiring from the World",
+  "On the Peril of Procrastination",
+  "An Eccentric Archdeacon",
+  "An Old Superstition",
+  "A Little Girl's Verse",
+  "An Inauspicious Custom",
+  "On Official Carriages",
+  "On Noblemen's Caps",
+  "A Ceremonial Gift of Game and Flowers",
+  "The Iwamoto and Hashimoto Temples",
+  "Toasted Radishes",
+  "Boiled Beans",
+  "On Preparation for Emergencies",
+  "On Phantasy",
+  "On Superabundance",
+  "On Exaggeration and Untruth",
+  "On the Vanity of Worldly Desires",
+  "On the Secluded Life",
+  "On Priests and Society",
+  "On Priests and Worldly Conversation",
+  "Against Modern Phraseology",
+  "On Becoming Modesty",
+  "Against Discontent",
+  "On the Indications of Vulgarity",
+  "Against Perfection and Uniformity",
+  "Against Boundless Ambition",
+  "The Homesickness of Hoken Sanzo",
+  "On Deceit",
+  "A Gentle Rebuke to Pride",
+  "A Drunken Groom",
+  "A Very Rare Book",
+  "The Goblin Cat",
+  "A Rt. Rev. Dai-nagon and his Servant",
+  "On Lucky and Unlucky Days",
+  "On the Waste of Time",
+  "On the Value of Time",
+  "The Imperial Messenger",
+  "On the Way to Tie up a Box",
+  "A Cure for Snake Bites",
+  "Parasites",
+  "Five Maxims",
+  "A Premier's Extravagance",
+  "A Premier's Simplicity",
+  "The Forgotten Document",
+  "The Forgotten Mat",
+  "A Court Riddle",
+  "The Lover's Visit",
+  "Two Lovers",
+  "A Forgiving Priest",
+  "On Women",
+  "On the Waste of Time",
+  "On the Difficulty of an Easy Task",
+  "Against Rash Temerity",
+  "Against too Great Fondness for Games",
+  "On Approaching Death",
+  "Some Incongruities",
+  "An Incident at a River Crossing",
+  "Two Gallant Priests",
+  "Against Pedantry",
+  "On Good and Bad Friends",
+  "On Fish and Game",
+  "On the Bonito Fish",
+  "Against the Importation of Luxuries",
+  "Against Keeping Pet Animals",
+  "The Accomplishments of a Gentleman",
+  "The Necessities of Life",
+  "An Example of Modesty",
+  "Two Very Foolish Sayings",
+  "A Good Rule for Gamblers",
+  "Against Modern Innovations",
+  "Against Cruelty to Animals",
+  "On Kind-heartedness",
+  "Against Vying with Others",
+  "On the Duty of Resignation",
+  "On the Name of an Old Road",
+  "On the Position of the Mikado's Bed",
+  "On Knowing Yourself",
+  "An Example of Pride",
+  "Another Example of Pride",
+  "On Different Points of View",
+  "On keeping up Faded Decorations",
+  "Proper Trees and Plants for the House",
+  "Against Leaving Property after Death",
+  "Two Ways of Refusing a Request for Alms",
+  "On Fellow-feeling",
+  "On Describing a Man's Last Hours",
+  "An Involuntary Prayer",
+  "A True Prediction",
+  "Another True Prediction",
+  "On Cauterizing too Frequently",
+  "On Cauterizing an Old Man",
+  "The Danger of Smelling Hartshorn",
+  "On Perseverance in Youth",
+  "Against Unreasonable Persistence in Old Age",
+  "A Sublime Picture",
+  "A Noble Example",
+  "On Deformities",
+  "On the Duty of Preparing for Death",
+  "A Daijin's Banquet",
+  "On Associated Ideas",
+  "The Dregs in a Wine Bowl",
+  "The Name of a Knot",
+  "Some Common Errors of Speech",
+  "The Time for Cherry Blossoms",
+  "A Dastardly Deed",
+  "A Point in Calligraphy",
+  "On Gossip",
+  "Against the Tendency to Wander",
+  "An Image of Snow",
+  "On Humility",
+  "On the Reputation of the Aged",
+  "A Mistaken Idea Corrected",
+  "On Visiting",
+  "On Right Self-Conduct",
+  "On Youth and Age",
+  "On the Poetess Ono no Komachi",
+  "On Following the Way",
+  "On Drinking",
+  "A Royal Example of Humility",
+  "On Timely Forethought",
+  "A Mistake Corrected",
+  "The Aspect of an Indian Temple",
+  "A Ceremony Explained",
+  "A Children's Verse",
+  "On Dried Salmon",
+  "On Dangerous Domestic Animals",
+  "A Wise Mother",
+  "The Perils of a Rider",
+  "Precautions before Mounting a Horse",
+  "On Taking Pains",
+  "On the Right Concentration of Effort",
+  "On the Uncertainty of the Future",
+  "On Married Life",
+  "On Keeping up Appearances",
+  "On Visiting Temples at Night",
+  "A Bad Judge of Character",
+  "A Good Judge of Character",
+  "An Escaped Imbecile",
+  "On Ordering a Procession",
+  "On the Use of the Word Jogaku",
+  "On the use of the Word Yomei",
+  "Chinese and Japanese Voices",
+  "On the Bamboo",
+  "The Notices on a Sacred Mountain",
+  "On the Godless Month",
+  "An Emblem of Punishment",
+  "On Flogging a Criminal",
+  "A Dedication Oath",
+  "An Ominous Incident",
+  "Another Ominous Incident",
+  "On the Way to Tie up a Scroll",
+  "An Absurd Deduction",
+  "A Mysterious Bird",
+  "Against Narrow-mindedness",
+  "The Autumn Moon",
+  "On Building His Majesty's Fire",
+  "On Some Musical Names",
+  "A Frugal and Informal Supper",
+  "A Friendly Action",
+  "On the Pursuit of Riches",
+  "Two Fox Stories",
+  "On Playing the Flute",
+  "On the Tone of Temple Bells",
+  "On Extravagant Ceremonial Costumes",
+  "A Question of Liturgy",
+  "On a Boy's Name",
+  "On the Waste of Land",
+  "On the Origin of Certain Dances",
+  "A Great Writer",
+  "The Origin of a Certain Prayer",
+  "The Origin of Another Prayer",
+  "A Wood-carver's Knife",
+  "A Ghost Story",
+  "Against Forced Wit",
+  "Against Presumptuous Conduct",
+  "On Good Manners",
+  "On the Advantage of Plain Speaking",
+  "On Emptiness",
+  "A Boys' Prank",
+  "How to Use a Wicker Stand",
+  "Self-Congratulations",
+  "Good Nights for Moon-gazing",
+  "On True Love",
+  "On Procrastination",
+  "On Desires",
+  "A Boy's Embarrassing Questions",
+];
+/* Porter's verses, as printed (Dec 2026, read off the page images): the romanised Japanese on the left, his English on
+   the right, row against row. The scan reads each row across both columns as one line, and the engine scatters the
+   rows over prose and "verse" blocks; `tsureVerses` finds each verse by the first words of its first row and the
+   last words of its last as the stream reads them (`from`, `to`, OCR slips and all), checks that nothing but the
+   verse's own words lies between them, and sets it as two stanzas, the Japanese and then the English. Where a line of
+   the printing runs over (the Chinese verse of section 21) the turned line is joined back. A verse of one column is
+   a single stanza. */
+const TSURE_VERSES = [
+  { from: "Nokoru matsu sae", to: "one that 's gone,", ja: ["Nokoru matsu sae", "Mine ni sabishiki"], en: ["But the lonely pine lives on", "Pining still for one that's gone,"] },
+  { from: "Gen Sho nichi", to: "to console.", ja: ["Gen Shō nichi ya higashi ni nagare-saru,", "Shūjin no tame ni todomaru koto shibaraku mo sezu."], en: ["The Gen and Shō flow ever to the east,", "But never stop, the captive to console."] },
+  { from: "Mukashi mishi", to: "uncultured growth.", ja: ["Mukashi mishi", "Imo ga kakine wa", "Are ni keri", "Tsubana majiri no", "Sumire no mishite."], en: ["It was long ago", "That we wooed a lovely maid", "In the garden here;", "Now the weeds and violets both", "Mingle in uncultured growth."] },
+  { from: "Tonomori no", to: "the petals gay.", ja: ["Tonomori no", "Tomo no mi yatsuko", "Yoso nishite", "Harawanu niwa ni", "Hana zo chiri-shiku."], en: ["All the serving men", "In attendance and on guard", "Having disappeared,", "From my garden paths to-day", "None have swept the petals gay."] },
+  { from: "Futatsu moji", to: "Your Majesty!", ja: ["Futatsu moji", "Ushi no tsuno moji", "Sugu na moji", "Yugami moji to zo", "Kimi wa oboyuru."], en: ["A letter of two strokes,", "One that's like a bullock's horn,", "One that's nearly straight,", "And a bent one—testify", "How I love Your Majesty!"] },
+  { from: "Kimi ga tame", to: "a flower for thee,", ja: ["Kimi ga tame ni to", "Oru hana wa", "Toki shi mo wakanu,"], en: ["Though 'tis not the time of year", "When the blossoms blow,", "I have picked a flower for thee,"] },
+  { from: "Tsuki wo mede", to: "Ariwara lived of old,", ja: ["Tsuki wo mede", "Hana wo nagameshi", "Inishie no", "Yasashiki hito wa", "Koko ni Ariwara"], en: ["Gazing at the flowers,", "Fascinated by the moon,", "Gentle and refined;", "Here, upon this spot, 'tis told", "Ariwara lived of old,"] },
+  { from: "Kakuredomo", to: "my lover's vow,", ja: ["Kakuredomo", "Kainaki mono wa", "Morotomo ni", "Misu no aui no", "Kare-ba nari-keri,"], en: ["Vain the hollyhocks", "Which we hung upon the screens", "My true love and I;", "Faded are the flowers now,", "Faded too my lover's vow,"] },
+  { from: "Ori naranu", to: "iris also dies,", ja: ["Ori naranu ne wo", "Nao zo kake-tsuru,"], en: ["Suddenly are heard our cries,", "And the iris also dies,"] },
+  { from: "Ayame no", to: "as you say.", ja: ["Ayame no kusa wa", "Ari nagara."], en: ["True the iris balls", "Hang there threaded as you say."] },
+  { from: "Fure fure", to: "powdered snow,</p>", ja: ["Fure fure ko-yuki", "Tamba no ko-yuki."], en: ["Fall, fall, powdered snow,", "Tamba's powdered snow,"] },
+  { from: "Kaki ya ki", to: "forks of trees.", ja: ["Kaki ya ki no mata ni"], en: ["On hedges and the forks of trees."] },
+  { from: "Kasumi tatsu", to: "days are lengthening", ja: ["Kasumi tatsu", "Nagaki haru-bi no"], en: ["Mists of spring arise", "And the days are lengthening"] },
+  { from: "Aki no no no", to: "his sleeve to me,", ja: ["Aki no no no", "Kusa no tamoto ka", "Hana susuki", "Ho ni dete maneku", "Sode to miyuran."], en: ["Autumn time is here,", "Grasses swaying in the fields", "Seem to wave their sleeves,", "As my lover frequently", "Beckons with his sleeve to me,"] },
+  { from: "written Mono to wa", to: "nashi ni.", ja: ["Mono to wa nashi ni."], keepBefore: "written" },
+];
+function tsureVerses(h) {
+  const words = (t) => t.replace(/<[^>]+>/g, " ").replace(/['’]/g, "").toLowerCase().split(/[^a-zāōū-]+/).filter(Boolean);
+  let n = 0;
+  for (const v of TSURE_VERSES) {
+    let a = h.indexOf(v.from);
+    if (a < 0 || h.indexOf(v.from, a + 1) >= 0) throw new Error("tsureVerses: " + JSON.stringify(v.from) + " found " + (a < 0 ? "nowhere" : "twice"));
+    if (v.keepBefore) a += v.keepBefore.length + 1;
+    const b0 = h.indexOf(v.to, a);
+    if (b0 < 0) throw new Error("tsureVerses: " + JSON.stringify(v.to) + " not after " + JSON.stringify(v.from));
+    const toText = v.to.replace(/<[^>]+>/g, "");
+    const b = b0 + toText.length;
+    // nothing but the verse in the span: every word of it is the verse's, give or take the scan's slips
+    const got = words(h.slice(a, b)), want = words([...v.ja, ...(v.en || [])].join(" "));
+    const pool = want.slice(); let stray = 0;
+    for (const w of got) { const i = pool.indexOf(w); if (i >= 0) pool.splice(i, 1); else stray++; }
+    if (stray > 8 || Math.abs(got.length - want.length) > 4) throw new Error("tsureVerses: the span of " + JSON.stringify(v.from) + " is not the verse (" + got.length + " words read, " + want.length + " printed, " + stray + " strange): " + h.slice(a, b).slice(0, 200));
+    const stanza = (ls) => "<p>" + ls.join("<br>") + "</p>";
+    const bq = "<blockquote>" + stanza(v.ja) + (v.en ? stanza(v.en) : "") + "</blockquote>";
+    // close the block the verse opens inside, and reopen the one it ends inside, keeping the prose either side
+    const ls = h.lastIndexOf("\n", a - 1) + 1, le = h.indexOf("\n", b) < 0 ? h.length : h.indexOf("\n", b);
+    const ms = h.lastIndexOf("\n", b - 1) + 1; // the line the verse ends in
+    const kind = (at) => /^(<blockquote>)?<p>/.exec(h.slice(at))[0];
+    const open = kind(ls), close = open === "<p>" ? "</p>" : "</p></blockquote>";
+    const open2 = kind(ms), close2 = open2 === "<p>" ? "</p>" : "</p></blockquote>";
+    if (!h.slice(0, le).endsWith(close2)) throw new Error("tsureVerses: the block the verse " + JSON.stringify(v.from) + " ends in is not closed as it opens");
+    const pre = h.slice(ls + open.length, a).replace(/(?:<br>|\s)+$/, ""), post = h.slice(b, le - close2.length).replace(/^(?:<br>|\s)+/, "");
+    const asP = (t, o, c) => (t.trim() ? o + t + c + "\n" : "");
+    h = h.slice(0, ls) + asP(pre, open, close) + bq + "\n" + asP(post, open2, close2).replace(/\n$/, "") + h.slice(le);
+    h = h.replace(/\n\n+/g, "\n");
+    n++;
+  }
+  return { h, n };
+}
+/* The scan's habits in Porter's prose, put right in every section (Dec 2026). Each count is printed.
+   1. Porter's note markers are the section's own number with a letter (section 14: "14a", "14b"; a lone note "66"),
+      set as superior figures; the scan reads them as words, often glued to the word before ("Hisho14d", "In,83a")
+      and the 1 as l or I ("la", "lb" in section 1). The notes themselves are at the back of the book and are not
+      taken, so the markers go. Only the section's own number is removed; a stray marker of another section is a row
+      of the book's fixes.
+   2. The plates' labels ("PP 817 B", the binder's sheet numbers under each wood-cut's tissue) are not text.
+   3. An opening quotation mark standing alone before a capital is read c, 6, 4 or \ ("said, c We have", "4 Help!").
+   4. The engine glues a quotation mark standing alone to the word before it, so an opening mark after a comma or a
+      colon reads "said,' Such": it is moved to the word it opens. */
+function tsureClean(html, k) {
+  const c = { marks: 0, plates: 0, opens: 0, moved: 0 };
+  let h = html;
+  h = h.replace(/\s*\bPP\s*817\s*[A-Za-z]\b/g, () => { c.plates++; return ""; });
+  if (k) {
+    const ks = String(k), end = "(?=[\\s,.;:)!?'\\\\]|<|$)";
+    // the figures as read, glued to the word or a space after it
+    h = h.replace(new RegExp("(?<=[A-Za-z.,;:!?')\\]])\\s?" + ks + "[a-m]?" + end, "g"), () => { c.marks++; return ""; });
+    // a 1 read as l or I: only a whole token, and only with its letter ("la", "lb", "le" for 1c), never "I" alone
+    if (/1/.test(ks)) h = h.replace(new RegExp("\\s" + ks.replace(/1/g, "[1lI]") + "[a-m]" + end, "g"), (m) => (/\d/.test(m) ? m : (c.marks++, "")));
+  }
+  h = h.replace(/(^|<p>|<br>|[,:;.!?—]\s)(?:c|6|4|\\)\s+(?=[A-Z])/g, (m, a) => { c.opens++; return a + "'"; });
+  h = h.replace(/\\(?=\s|<|$)/g, () => { c.opens++; return "'"; });
+  // before a capital it opens what follows ("said,' Such"); before a small letter it closes ("kusame,' as she")
+  h = h.replace(/([,:;—])'\s+(?=[A-Z(])/g, (m, a) => { c.moved++; return a + " '"; });
+  h = h.replace(/\b(and|or|as|of|the|called|say|says|said|word|words|name|it|a|use|uses|using)'\s+(?=[a-z])/g, (m, a) => { c.moved++; return a + " '"; });
+  h = h.replace(/(<p>|<br>)'\s+(?=[A-Za-z(])/g, (m, a) => { c.moved++; return a + "'"; });
+  h = h.replace(/(\s)'\s+(?=[A-Z(])/g, (m, a) => { c.moved++; return a + "'"; });
+  return { h, c };
+}
+function tsurePost(got) {
+  if (got.length !== 1) throw new Error("tsurePost: expects one voted chapter, got " + got.length);
+  let h = got[0].html;
+  const esc = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  // a title at a page's foot read as a verse block with the last line of the paragraph before it
+  let feet = 0;
+  h = h.replace(/([^\n]*?)<\/p>\n<blockquote><p>([^<]*)<br>([^<]*)<\/p><\/blockquote>\n<p>(?=Section \d+[.,])/g, (all, prev, tail, title) => {
+    if (!TSURE_TITLES.includes(title.trim())) return all;
+    feet++;
+    return (/-$/.test(prev) ? prev.slice(0, -1) + tail : prev + " " + tail) + "</p>\n<p>" + title.trim() + " ";
+  });
+  const vv = tsureVerses(h);
+  h = vv.h;
+  const head = /^<p class="bk-head">Japanese Priest<\/p>\n/;
+  if (!head.test(h)) throw new Error("tsurePost: the stream does not open on the book's title");
+  h = h.replace(head, "");
+  const segs = [];
+  let pos = 0, mid = 0, lost = [];
+  for (let k = 1; k <= TSURE_TITLES.length; k++) {
+    /* the title as printed, then "Section N." (the scan reads one comma for the full stop). A title at the head of a
+       page is sometimes taken for the running head and dropped; the "Section N." alone is then the cut, and the
+       title is recorded as lost (it is the tab's name either way). */
+    const rx = new RegExp("(<p>|\\s)(" + esc(TSURE_TITLES[k - 1]).replace(/ /g, "\\s+") + "\\s+)?Section\\s+" + k + "[.,]\\s*");
+    const m = rx.exec(h.slice(pos));
+    if (!m) throw new Error("tsurePost: section " + k + " (" + TSURE_TITLES[k - 1] + ") not found after section " + (k - 1));
+    if (!m[2]) lost.push(k);
+    const at = pos + m.index;
+    let before = h.slice(pos, at);
+    if (m[1] !== "<p>") { before += m[1].trim() + "</p>"; mid++; }
+    segs.push(before.trim());
+    pos = at + m[0].length;
+    // the next segment starts at the "<p>" written here
+    h = h.slice(0, pos) + "<p>" + h.slice(pos);
+  }
+  const rest = h.slice(pos);
+  const ap = rest.indexOf('<p class="bk-head">Appendix</p>');
+  if (ap < 0) throw new Error("tsurePost: no Appendix head after section 243");
+  segs.push(rest.slice(0, ap).trim());
+  segs.push(rest.slice(ap + '<p class="bk-head">Appendix</p>'.length).trim());
+  const tot = { marks: 0, plates: 0, opens: 0, moved: 0 };
+  for (let i = 0; i < segs.length; i++) {
+    const r = tsureClean(segs[i], i >= 1 && i <= TSURE_TITLES.length ? i : 0);
+    segs[i] = r.h;
+    for (const key in tot) tot[key] += r.c[key];
+  }
+  console.log("  tsurezuregusa: " + tot.marks + " note marker(s) and " + tot.plates + " plate label(s) dropped, " + tot.opens +
+    " opening quotation mark(s) read as c, 6, 4 or \\ restored, " + tot.moved + " moved to the word they open");
+  const out = segs.map((x, i) => {
+    if (/class="bk-head"/.test(x)) throw new Error("tsurePost: a head inside part " + (i + 1) + ": " + x.match(/<p class="bk-head">[^<]*/)[0]);
+    if (!x.startsWith("<p>") && !x.startsWith("<blockquote>")) throw new Error("tsurePost: part " + (i + 1) + " does not open on a paragraph: " + x.slice(0, 60));
+    return { n: i + 1, html: x, notes: [] };
+  });
+  console.log("  tsurezuregusa: cut at " + TSURE_TITLES.length + " section heads (" + mid + " inside a paragraph, " + feet +
+    " read into a verse block at a page's foot; the title line not in the stream at " + (lost.length ? "section(s) " + lost.join(", ") : "none") +
+    "), " + vv.n + " verses set as printed, the preface first and the Appendix last");
+  return out;
 }
 function cutPost(got, BOOK) {
   if (got.length !== 1) throw new Error("cutPost: expects one voted chapter, got " + got.length);

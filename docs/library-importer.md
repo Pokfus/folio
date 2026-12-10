@@ -4370,3 +4370,23 @@ Both are `riisPrep`'s pattern: rewrite the file into James's form, every count c
 
 Re-run after touching: `node .claude/fetch-book.js kropotkin-memoirs` (reads the cache; check "68 divisions, 0 notes …
 483 printed page mark(s)") and `node .claude/fetch-book.js gogol-dead-souls` ("16 divisions, 49 notes (49 markers …)").
+
+## `prep: genjiPrep`, `book-fixes/chomei-hojoki.json` and `tsurePost` — three Japanese books (Dec 2026, Genji, Hōjōki, Tsurezuregusa)
+
+- **The Tale of Genji** (Suematsu, 1882) is read from Gutenberg 19264, the 1900 Colonial Press anthology that reprints
+  it: `genjiPrep` cuts the anthology down to the Genji, puts back the drop capitals from their pictures' `alt`, sets the
+  verse as quotations and rewrites the note markers. Its header lists every case.
+- **The Hōjōki** (Minakata and Dickins, JRAS 1905) has ONE scan (the DLI copy) and no transcription. It goes through
+  `ocrvote` with one witness, and every slip read off the page images is a row of `.claude/book-fixes/chomei-hojoki.json`
+  (`[from, to, why]`, loaded into `fixes`). A row that stops firing is reported as dead, so a re-import cannot drop a
+  correction silently.
+- **The Tsurezuregusa** (Porter, 1914) is one scan too, but only the slips found were corrected
+  (`book-fixes/kenko-tsurezuregusa.json` and three quotation-mark `reFixes`), not every line. `tsurePost` cuts the stream
+  at the "Section N." heads (the title is optional, because the OCR sometimes drops it as a running head), sets the 15
+  two-column verses from `TSURE_VERSES` (read off the pages; a verse's words are checked against the span it replaces),
+  and `tsureClean` drops the plate labels and the superscript note marks and restores the opening quotation marks read
+  as c, 6, 4 or `\`. The scan's OCR has no macrons or italics. The plate captions are skipped with `opt.skip` (a `skip` on
+  the witness is ignored).
+- **`ocr.noRepair`** (`ocr-vote.js`) turns off the engine's one-confusion dictionary repair. With one witness and a book
+  full of Japanese names, the repair turned correct readings into English words (Ise → Iao, Ninna → Ninus,
+  mossy → messy). It defaults off, so no other book changes.
