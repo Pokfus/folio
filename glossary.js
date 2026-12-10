@@ -14536,7 +14536,23 @@ window.GLOSSARY = {
 "James_Whitcomb_Riley_Museum_Home": "",
 "Midwestern_United_States": "",
 "Romanesque_architecture": "",
-"Turners": ""
+"Turners": "",
+"16th_Street_(Denver)": "",
+"Auraria,_Denver": "",
+"Bullion": "",
+"Cherry_Creek_(Colorado)": "",
+"Clark,_Gruber_and_Company": "",
+"Colfax_Avenue": "",
+"Colorado_Territory": "",
+"Fifteenth_Street_(Denver)": "",
+"Fort_Union_National_Monument": "",
+"Highland,_Denver": "",
+"James_Knox_Taylor": "",
+"Market_Street_(Denver)": "",
+"Molly_Brown_House": "",
+"United_States_Department_of_the_Treasury": "",
+"United_States_Mint": "",
+"William_Larimer_Jr.": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21579,7 +21595,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cole_Motor_Car_Company": "1909–1925",
 "Hinkle_Fieldhouse": "1927–1928",
 "James_Whitcomb_Riley": "1849–1916",
-"James_Whitcomb_Riley_Museum_Home": "1872"
+"James_Whitcomb_Riley_Museum_Home": "1872",
+"James_Knox_Taylor": "1857–1929",
+"William_Larimer_Jr.": "1809–1875"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31396,7 +31414,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "James_Whitcomb_Riley_Museum_Home": ["James Whitcomb Riley Home","James Whitcomb Riley House","Riley Home"],
 "Midwestern_United_States": ["Midwest","American Midwest"],
 "Romanesque_architecture": ["Romanesque","Romanesque style","Romanesque Revival"],
-"Turners": ["Turnverein","Turnvereine","Turnvereins","Turner societies","Turner society","Socialer Turnverein"]
+"Turners": ["Turnverein","Turnvereine","Turnvereins","Turner societies","Turner society","Socialer Turnverein"],
+"16th_Street_(Denver)": ["16th Street Mall"],
+"Auraria,_Denver": ["Auraria"],
+"Cherry_Creek_(Colorado)": ["Cherry Creek"],
+"Clark,_Gruber_and_Company": ["Clark, Gruber & Company","Clark, Gruber & Co."],
+"Colorado_Territory": ["Territory of Colorado"],
+"Molly_Brown_House": ["House of Lions","Molly Brown House Museum"],
+"United_States_Department_of_the_Treasury": ["Department of the Treasury","Treasury Department"],
+"United_States_Mint": ["U.S. Mint","Bureau of the Mint"],
+"William_Larimer_Jr.": ["William E. Larimer Jr.","William E. Larimer","General Larimer"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46267,7 +46294,23 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "James_Whitcomb_Riley_Museum_Home": ["building","literature","united states","indiana"],
 "Midwestern_United_States": ["region","geography","united states"],
 "Romanesque_architecture": ["concept","architecture","art","europe"],
-"Turners": ["institution","immigration","society","united states","germany","19th century"]
+"Turners": ["institution","immigration","society","united states","germany","19th century"],
+"16th_Street_(Denver)": ["place","city","united states","colorado","architecture"],
+"Auraria,_Denver": ["place","city","history","united states","colorado"],
+"Bullion": ["concept","economics","finance","trade","measurement"],
+"Cherry_Creek_(Colorado)": ["river","geography","united states","colorado","nature"],
+"Clark,_Gruber_and_Company": ["institution","history","united states","colorado","finance"],
+"Colfax_Avenue": ["place","city","history","united states","colorado"],
+"Colorado_Territory": ["territory","history","united states","colorado","19th century"],
+"Fifteenth_Street_(Denver)": ["place","history","united states","colorado","city"],
+"Fort_Union_National_Monument": ["place","military","history","united states","site"],
+"Highland,_Denver": ["place","city","history","united states","colorado"],
+"James_Knox_Taylor": ["person","architecture","united states","19th century","government"],
+"Market_Street_(Denver)": ["place","city","history","united states","colorado"],
+"Molly_Brown_House": ["building","architecture","history","united states","colorado"],
+"United_States_Department_of_the_Treasury": ["institution","government","united states","economics","finance"],
+"United_States_Mint": ["institution","government","united states","economics","finance"],
+"William_Larimer_Jr.": ["person","history","united states","colorado","19th century"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
