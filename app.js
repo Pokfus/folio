@@ -476,7 +476,7 @@
      Keep this list in step with EXTRA_FIELDS in .claude/card-io.js — split-cards.js --check slices
      this declaration out by text and fails if the two have drifted, because a field app.js expects
      lazily and the splitter leaves eager is a field that ships twice. */
-  const CARD_EXTRA_FIELDS = ["abstract", "sources", "why", "quote", "image", "wiki", "questions", "places", "example", "overview"];   // `places` (Atlas v2 Phase 3a): the registry ids a card points at; nothing reads it until 3b
+  const CARD_EXTRA_FIELDS = ["abstract", "sources", "why", "quote", "image", "wiki", "questions", "places", "example", "overview", "family"];   // `places` (Atlas v2 Phase 3a): the registry ids a card points at; nothing reads it until 3b; `family` (2026-12-10): the family tree, cardFamilyHTML
   const cardExtraPrefix = (id) => String(id || "").replace(/-\d+$/, "");
   /* Has this card's heavy half arrived? A community card never has one (its whole record is in the
      deck file), and a card with no prefix we ship simply answers yes so nothing waits for ever. */
@@ -658,7 +658,7 @@
      Northern Zhou who abdicated to Yang Jian in 581, and cnh-381's "Lu Zhi" the Tang minister of the 790s — not the Han men of those names */
   /* …and ru-754 (2026-12-05, on request): "the tide of migration" is a figure of speech, not the sea's Tide */
   /* …and bio-034 (2026-12-10, on request): where the lysosome and the mitochondria "touch" is contact, not the sense of touch */
-  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
+  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "wh-394": ["Liber"], "wh-494": ["Liber"], "rm-508": ["Liber"], "rm-592": ["Liber"], "rm-593": ["Liber"], "rm-619": ["Liber"], "astro-071": ["Hercules"], "astro-108": ["Hercules"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [], sh = (id && GLOSS_OFF_CARD[id]) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
@@ -4444,7 +4444,7 @@
     egypt: { Egypt: "Ancient_Egypt" },
     /* 2026-12-04, on request: "in the Ancient Rome collection, gloss words like 'Rome' or 'Roman' refer to the 'Ancient Rome' gloss
        rather than the modern city" ("Roman" and "Romans" are Ancient_Rome's own aliases, bound to this collection by GLOSS_SURFACE_ONLY_IN) */
-    "col-40": { Rome: "Ancient_Rome", "Jupiter_(planet)": "Jupiter_(god)" },
+    "col-40": { Rome: "Ancient_Rome", "Jupiter_(planet)": "Jupiter_(god)", Italy: "Roman_Italy" },   /* 2026-12-10, on request (rm-716): "Italian should be an alias for Italia throughout the ancient Rome collection" */
     /* 2026-12-10, on request (gr-899: "Sun (collection specific gloss, only capitalised links)"): a capitalised "Sun" in a Greek card is the god Helios — the
        star's key is case-sensitive, so "the sun" stays plain; gr-826 (Aristarchus' Sizes and Distances of the Sun and Moon) is the star and opts out */
     "col-13": { Sun: "Helios" },   /* 2026-12-10, on request (rm-908): a bare "Jupiter" in a Roman card is the god (the planet's alias links by itself only in Astronomy) */
@@ -4458,6 +4458,9 @@
     backbone: { roots: ["bio"], tags: ["biology", "anatomy"] },
     backbones: { roots: ["bio"], tags: ["biology", "anatomy"] },
     roman: { roots: ["col-40"], tags: ["rome", "roman"] },
+    /* 2026-12-10, on request (rm-325: "knight (collection specific gloss for equites)"): a knight elsewhere is the medieval one */
+    knight: { roots: ["col-40"], tags: ["rome", "roman"] },
+    knights: { roots: ["col-40"], tags: ["rome", "roman"] },
     romans: { roots: ["col-40"], tags: ["rome", "roman"] },
     /* the Twenty-Four Histories are China's: "the standard histories" of Rome in rm-716 are not Sima Qian's (2026-12-04, on request) */
     "standard histories": { roots: ["china", "korea", "japan"], tags: ["china", "korea", "japan", "historiography"] },
@@ -47560,6 +47563,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     html += cardNoteHTML(c);   // the reader's own line about this card, under the answer it is about
     html += cardOverviewHTML(c);   // a battle's or a war's two sides, between the answer box and the Background
+    html += cardFamilyHTML(c);   // a god's, a hero's or a ruler's family, two generations up and down
     const hasImg = !!(c.image && c.image.src);
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
     // that carries both — and there the picture wins, so existing cards keep rendering as they always did.
@@ -48256,6 +48260,47 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return '<div class="ov-bar" role="img" aria-label="' + esc(kind + " share: " + an + " " + pa + "%, " + bn + " " + pb + "%") + '">' +
       '<span class="ov-bar-n">' + pa + '%</span><span class="ov-bar-track"><span class="ov-bar-l" style="width:' + pa + '%"></span>' +
       '<span class="ov-bar-r"></span></span><span class="ov-bar-n">' + pb + "%</span></div>";
+  }
+  /* THE FAMILY TREE (2026-12-10, on request: "for all cards about gods/goddesses, mythical heroes, or dynastic rulers, add a family tree
+     section, up to 2 generations up and down. Names in these sections should be clickable gloss links"). The heavy field `family`:
+       { grandparents, parents, siblings, spouses, children, grandchildren: [ "Name" | { n: "Name", k: "Glossary_key", note: "by Hera" } ],
+         cite: [n], note: "…" }
+     every list optional. A name opens its glossary term: the entry's `k`, else the name itself where it is a glossary key; a name with
+     neither is plain text. Drawn between the Overview and the Background, generation by generation, the card's own subject in the middle
+     row between its siblings and its spouses. `cite` numbers the card's own sources; `note` is one plain sentence (variant traditions). */
+  const FAM_ROWS = [["grandparents", "Grandparents"], ["parents", "Parents"], ["self", ""], ["children", "Children"], ["grandchildren", "Grandchildren"]];
+  function famPersonHTML(x) {
+    const o = typeof x === "string" ? { n: x } : (x && typeof x === "object" ? x : null);
+    if (!o || !String(o.n || "").trim()) return "";
+    const n = esc(String(o.n).trim()), G = window.GLOSSARY || {};
+    const k = o.k && (o.k in G) ? String(o.k) : (String(o.n).trim().replace(/ /g, "_") in G ? String(o.n).trim().replace(/ /g, "_") : "");
+    return '<span class="fam-p">' + (k ? '<span class="ttip" data-k="' + esc(k) + '">' + n + "</span>" : n) +
+      (o.note ? '<span class="fam-note">' + esc(String(o.note)) + "</span>" : "") + "</span>";
+  }
+  function cardFamilyHTML(c) {
+    const f = c && c.family;
+    if (!f || typeof f !== "object") return "";
+    const list = (k) => (Array.isArray(f[k]) ? f[k] : []).map(famPersonHTML).filter(Boolean);
+    let rows = "", any = false;
+    for (const [k, lbl] of FAM_ROWS) {
+      if (k === "self") {
+        const sib = list("siblings"), sp = list("spouses");
+        const me = '<span class="fam-p fam-me">' + esc(String(c.answerText || String(c.answer || "").replace(/<[^>]*>/g, ""))) + "</span>";
+        rows += '<div class="fam-gen fam-self">' +
+          (sib.length ? '<div class="fam-side"><span class="fam-k">Siblings</span><div class="fam-people">' + sib.join("") + "</div></div>" : "") +
+          '<div class="fam-side fam-mid">' + me + "</div>" +
+          (sp.length ? '<div class="fam-side"><span class="fam-k">Spouses</span><div class="fam-people">' + sp.join("") + "</div></div>" : "") + "</div>";
+        if (sib.length || sp.length) any = true;
+        continue;
+      }
+      const ps = list(k);
+      if (!ps.length) continue;
+      any = true;
+      rows += '<div class="fam-gen"><span class="fam-k">' + lbl + '</span><div class="fam-people">' + ps.join("") + "</div></div>";
+    }
+    if (!any) return "";
+    return '<div class="card-family"><span class="label">Family</span><div class="fam-tree">' + rows + "</div>" +
+      (f.note || (Array.isArray(f.cite) && f.cite.length) ? '<p class="fam-foot">' + esc(String(f.note || "")) + ovFns(f.cite) + "</p>" : "") + "</div>";
   }
   function cardOverviewHTML(c) {
     const ov = c && c.overview;
