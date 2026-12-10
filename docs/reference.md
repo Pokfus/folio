@@ -5664,6 +5664,11 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     **`.claude/src-langs.js` SLICES THE LIST OUT OF app.js AND STOPS IF THE SLICE FAILS**, and
     `add-card.js`, `add-sources.js` and `add-glossary.js` refuse a marker the site cannot draw — without
     that a typo ships as a citation with no chip, which nothing on the page can report.
+    **SINCE 2026-12-10 ANY LANGUAGE IS ALLOWED** (on request: "the site's citation checker shouldn't block
+    any languages; sources in all languages are allowed, though English is preferred"): the chip's pattern
+    is `SRC_LANG_NAME_PAT` (one or two capitalised words), sliced by `src-langs.js`, which now refuses only a
+    malformed marker (`[in french]`). This supersedes the enumerated alternation above; `SRC_LANG_NAMES`
+    remains as the list of common names.
     **381 citations are marked across nine languages**; count them rather than quoting that. Three rules
     came out of reading every proposal and are the ones to re-apply when marking more: a **REVIEW** is
     the reviewer's own prose (a German book reviewed in BMCR is an English source), an **`s.v.` HEADWORD

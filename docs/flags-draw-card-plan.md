@@ -53,6 +53,11 @@ and hands each finished card to `add-card.js`, so a draw card is no research and
 The standing cost is the one the Flags deck already carries and which `check-flag-twins.js` was written
 for: **a correction to a `gw-` background must now travel to TWO twins in the same commit.**
 
+**SINCE 2026-12-10 THE BACKGROUND, CITATIONS AND DATE LINE ARE THE FLAG'S, NOT THE COUNTRY'S** (on request; the
+Flags plan's opening section says how). The draw card still copies its `fl-` twin's whole answer side, so the
+chain for those three fields now starts at `fl-NNN`: a correction to a flag background travels to its `fd-`
+twin in the same commit, and a correction to a `gw-` background no longer reaches either.
+
 **THE PROMPT NAMES THE COUNTRY AND CARRIES NO CLOZE BLANK.** It is the one card format on the site with
 nothing to type: the answer is a drawing, and the reader grades it on the four buttons the grade bar
 already has, which is what self-assessment here has always been. `add-card.js` and `check-questions.js`
