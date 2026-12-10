@@ -187,22 +187,26 @@ async function run(browser, vp, label) {
   // ---- 2) an area round ----
   const q2 = await page.textContent("#mgQ");
   check(`2. round 2 is an area round ("${q2.slice(0, 50)}")`, /as it stood in/.test(q2));
-  const landNow = await landOf(page), greyNow = greyOver(landNow), seen = new Map();
+  const landNow = await landOf(page), greyNow = greyOver(landNow), seen = new Map(), perView = new Map();   // perView: view → (state id → its sample in THAT view), for the pick's view and its other states
   for (const v of [[15, 25, 0.95], [20, 38, 2.6], [12, 42, 4.5], [40, 33, 2.4], [30, 31, 3.4], [10, 43, 3.2], [60, 33, 2.4], [23, 39, 7], [12, 42, 6]]) {   // the Mediterranean, Egypt, Persia: wherever the year has states
     if (seen.size >= 7) break;
     await api(page, (h, v) => h._finditApi.win().setView(v[0], v[1], v[2]), v); await settle(page); await sleep(600);
-    for (const s of await findPoint(page, (ids) => ids.filter((i) => /^(pol|ext):/.test(i)).length === 1, 0, 0.03)) { const id = s.ids.find((i) => /^(pol|ext):/.test(i)); if (s.kinds[s.ids.indexOf(id)] === "polity" && !seen.has(id)) seen.set(id, Object.assign(s, { view: v })); }   // a STATE (kind polity): a people or a culture is a stipple, not a state
+    /* THE SAMPLE IS A FILL, NOT A LINE (2026-12-10; the deal of that day, "Find Han dynasty — as it stood in 7", on the phone): the first view is the whole globe, and at its limb a
+       state's 3 × 3 device pixels can be all border and coast ink (pol:xin at 117.7° E 39.3° N on the Bohai coast, 34 px from the limb, read 134,127,127 — the edge ink, flat). So a sample
+       needs 2 CSS px of one flat colour round it (a 1 px line cannot give that), and a state seen in several views keeps its DEEPEST sample (farthest from anything else). The rule
+       asserted is unchanged: every state's flat colour is the one grey. */
+    for (const s of await findPoint(page, (ids) => ids.filter((i) => /^(pol|ext):/.test(i)).length === 1, 2, 0.03)) { const id = s.ids.find((i) => /^(pol|ext):/.test(i)); if (s.kinds[s.ids.indexOf(id)] !== "polity") continue; Object.assign(s, { view: v }); const pv = perView.get(v.join(",")) || perView.set(v.join(","), new Map()).get(v.join(",")); if (!pv.has(id)) pv.set(id, s); if (!seen.has(id) || seen.get(id).depth < s.depth) seen.set(id, s); }   // a STATE (kind polity): a people or a culture is a stipple, not a state
   }
   { /* after the views above: the year's history is in and drawn */ const f = await page.evaluate(() => { const a = window.AtlasEmbed.hub().ctl.fillAudit(); return { grey: a.grey, slotAlpha: a.slotAlpha }; }), g = [1, 3, 5].map((j) => parseInt(String(f.grey).substr(j, 2), 16)), want = landNow.map((v, i) => v + (g[i] - v) * f.slotAlpha);
     check("2. the grey this suite computes from atlas.js's constants is the controller's own (fillAudit().grey at its slotAlpha over the land, ±1)", near(greyNow, want, 1), JSON.stringify({ computed: greyNow.map(Math.round), audit: f })); }
   const states = [...seen.values()];
   check(`2. at least five different states of the year are on the board (${states.length})`, states.length >= 5, [...seen.keys()].join(" "));
   const same = states.filter((s) => near(s.rgb, greyNow, 1) && near(s.rgb, before, 1));
-  check(`2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): ${same.length} of ${states.length}`, same.length === states.length && states.length >= 5, JSON.stringify({ states: states.map((s) => s.rgb.join(",")), modern: before, grey: greyNow.map(Math.round) }));
+  check(`2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): ${same.length} of ${states.length}`, same.length === states.length && states.length >= 5, JSON.stringify({ states: states.map((s) => s.rgb.join(",")), modern: before, grey: greyNow.map(Math.round), off: states.filter((s) => same.indexOf(s) < 0).map((s) => ({ ids: s.ids, view: s.view, at: [Math.round(s.x), Math.round(s.y)], ll: s.ll && s.ll.map((v) => +v.toFixed(2)), depth: Math.round(s.depth) })) }));
   if (SHOTS) { try { await page.screenshot({ path: path.join(SHOTS, `findit-pick-area-flat-${vp.width}.png`) }); } catch (e) {} }
   // a pick on a state: in the view that showed the most of them
   // among the CLOSER views (zoom ≥ 2): on the whole globe (the first view, zoom 0.95) no state of a phone's board holds a sample point GLOW_REACH px clear of its outline
-  const byView = new Map(); for (const s of states) { if (s.view[2] < 2 && states.some((t) => t.view[2] >= 2)) continue; const k = s.view.join(","); byView.set(k, (byView.get(k) || 0) + 1); }
+  const byView = new Map(), closer = [...perView.keys()].some((k) => Number(k.split(",")[2]) >= 2 && perView.get(k).size); for (const [k, m] of perView) { if (!m.size || (Number(k.split(",")[2]) < 2 && closer)) continue; byView.set(k, m.size); }
   const bestView = [...byView.entries()].sort((a, b) => b[1] - a[1])[0][0].split(",").map(Number);
   await api(page, (h, v) => h._finditApi.win().setView(v[0], v[1], v[2]), bestView); await settle(page); await sleep(600);
   let inView = [];   // the states of this view with room round them: a fill pixel beyond the outline's glow (GLOW_REACH px of the state's own ids all round it; 10 px of flat colour, else 5, else 2, else none)
@@ -219,7 +223,7 @@ async function run(browser, vp, label) {
   await settle(page);
   const tlSettled = await px(page, T.x, T.y);
   check("2. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4)", near(tlSettled, blend(landNow), 4), JSON.stringify({ tlSettled, want: blend(landNow).map(Math.round) }));
-  const others = states.filter((s) => s.view.join(',') === bestView.join(',') && s.ids.every((i) => T.ids.indexOf(i) < 0) && Math.hypot(s.x - T.x, s.y - T.y) > 40);
+  const others = [...(perView.get(bestView.join(",")) || new Map()).values()].filter((s) => s.ids.every((i) => T.ids.indexOf(i) < 0) && Math.hypot(s.x - T.x, s.y - T.y) > 40);
   const olit = []; for (const s of others) olit.push(await px(page, s.x, s.y));
   check("2. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (" + others.length + " read)", others.length >= 1 && olit.every((c) => !lit3(c, greyNow) && near(c, greyNow, 14)), JSON.stringify(olit.slice(0, 4)));
   await settle(page);
