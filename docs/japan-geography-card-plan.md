@@ -5,15 +5,15 @@ beside **World** (`geo-world`), **United States** (`geo-us`), **China** (`geo-ch
 and **India** (`geo-india`). It is **not** the Japan HISTORY collection (`japan`, prefix `jp-`), and its prefix is
 **`gjp-`** so the two can never share an id. It was planned on 2026-12-10, on request ("add a new geography
 collection for Japan"), on India's pattern: **the structure, the running orders and the Atlas layer, with no cards
-written**.
+written**. The first card, `gjp-501` Tokyo, was written the same day on request.
 
-It is **203 numbers in five decks**:
+It is **274 numbers in five decks** (100 cities and Tokyo's capital card added on request, 2026-12-10):
 
 | deck | id | numbers | format | can be written today? |
 |---|---|---|---|---|
 | The prefectures | `geo-japan-prefectures` | `gjp-001`–`gjp-047` | map card (a shaded shape) | **yes** — the `japan-prefectures` layer, built with this plan |
-| The capitals | `geo-japan-capitals` | `gjp-502`–`gjp-547` | map card with a dot | **yes** |
-| Other great cities | `geo-japan-cities` | `gjp-701`–`gjp-730` | map question on a locator | yes |
+| The capitals | `geo-japan-capitals` | `gjp-501`–`gjp-547` | map card with a dot | **yes** |
+| Other great cities | `geo-japan-cities` | `gjp-701`–`gjp-800` | map question on a locator | yes |
 | Rivers, lakes and seas | `geo-japan-water` | `gjp-801`–`gjp-840` | map question on a locator | yes |
 | Mountains, volcanoes and plains | `geo-japan-mountains` | `gjp-901`–`gjp-940` | map question on a locator | yes |
 
@@ -93,16 +93,17 @@ the last census with final figures, as tabulated by Wikipedia's *List of Japanes
 only neighbours: Fukuoka above Hokkaido, Kagawa above Akita, Nara above Yamaguchi and Ehime.) A card's own population figure is researched and cited when the card is written, from the
 Statistics Bureau (`stat.go.jp`, `e-stat.go.jp`); the snapshot decides the ORDER and nothing else.
 
-## The capitals: one number unused, and 29 that share their prefecture's name
+## The capitals: Tokyo, and 29 that share their prefecture's name
 
 A capital is numbered **500 above its own prefecture**, so the two decks pair by arithmetic. The seats and their
 coordinates are `admin1-capitals.json` (Wikidata P36 and P625, fetched 2026-12-10).
 
-- **`gjp-501` Tokyo is never written.** The Metropolis has no capital city in law: its government sits in **Shinjuku**,
-  one of the 23 special wards, and Wikidata gives Shinjuku, Chiyoda and "Tokyo" as P36 all at once. A dot on a ward
-  inside the shaded metropolis is not an honest question — the rule China and Russia follow for their municipalities
-  and federal cities, India for Delhi. (The seats table still carries Shinjuku, for the seats check.) **If the owner
-  wants it asked, it is written as Shinjuku, never renumbered.**
+- **`gjp-501` Tokyo is written, on the owner's request (2026-12-10).** The Metropolis has no capital city in law: its
+  government sits in **Shinjuku**, one of the 23 special wards, and Wikidata gives Shinjuku, Chiyoda and "Tokyo" as P36
+  all at once. The card's answer is **Tokyo**: the seats table names the dot "Tokyo" and keeps the point of the
+  Metropolitan Government's offices in Shinjuku, and the background says plainly that the dot is that seat, in a ward.
+  (It was first planned as never written, the rule China and Russia follow for their municipalities and federal cities,
+  India for Delhi; the owner asked for it.)
 - **29 of the other 46 capitals share their prefecture's name** (marked "same name" below). They are written all the
   same: the question is the dot inside a shape the reader must first recognise, and their backgrounds are the cities'
   own — Kyoto, Osaka, Hiroshima, Nagasaki, Fukuoka, Nara and Kagoshima would otherwise be missing from the collection.
@@ -113,20 +114,18 @@ coordinates are `admin1-capitals.json` (Wikidata P36 and P625, fetched 2026-12-1
 
 ## Other great cities — `geo-japan-cities` (a LOCATOR deck)
 
-Most of Japan's greatest cities are prefectural capitals and are in the capitals deck. This deck is **Japan's 30 most
-populous cities that are not a prefectural capital**, with one rule against the suburbs:
+Most of Japan's greatest cities are prefectural capitals and are in the capitals deck. This deck is **Japan's 100 most
+populous cities that are not a prefectural capital**, in order of population, `gjp-701`–`gjp-800`.
 
-> **A city within 20 km of a larger city, or of a capital, is left out** — it would be a dot beside a dot.
+**No distance rule** (2026-12-10, on the owner's request). The deck was first planned as 30 cities with a city within
+20 km of a larger city or of a capital left out, as a dot beside a dot; the owner asked that those cities be added. So
+the satellite cities of Tokyo, Osaka and Nagoya are in (Kawasaki, Sakai, Funabashi, Kawaguchi, Hachiōji, Matsudo …),
+beside the provincial cities the 20 km list held. The floor of 100 reaches Imabari (98th), the smallest of the first
+list, so nothing that list held is lost. A locator card's window zooms to its own point, so two neighbouring dots are
+two separate questions, never one map.
 
-India's rule is 40 km; Japan's Pacific belt is denser, and at 40 km the deck loses Toyota, Toyohashi, Yokkaichi,
-Kurume and Fuji and keeps obscure towns in their place. Even at 20 km the rule drops **Kawasaki, Sakai, Kurashiki,
-Shimonoseki, Takasaki, Okazaki** and the dormitory cities of Tokyo, Osaka and Nagoya (Funabashi, Kawaguchi, Hachiōji,
-Matsudo, Ichikawa, Higashiōsaka, Nishinomiya, Amagasaki, Fujisawa, Machida, Kashiwa, Toyonaka, Hirakata, Yokosuka,
-Suita, Ichinomiya, Kawagoe, Takatsuki, Koshigaya, Akashi, Ichihara, Fuchū, Hiratsuka). **If the owner wants Kawasaki,
-Sakai, Kurashiki or Shimonoseki, they are appended after `gjp-730`, never inserted.**
-
-The populations are **Wikidata's latest P1082 for every city of Japan over 100,000**, queried 2026-12-10 (dates 2020–2022,
-mostly March 2021), and the distances are from Wikidata's coordinates. The order is fixed; a card's own figure is
+The populations are **Wikidata's latest P1082 for every city of Japan over 100,000**, queried 2026-12-10 (dates 2020–2023,
+mostly March 2021). The order is fixed; a card's own figure is
 researched and cited when it is written.
 
 **The format is the physical decks'**: a map question on a point locator, **"The city marked on the map is ___."**, the
@@ -249,8 +248,9 @@ Forty-seven cards, by 2020 census population.
 
 ## The capitals — `geo-japan-capitals`
 
-Forty-six cards, each 500 above its prefecture; `gjp-501` (Tokyo) is unused.
+Forty-seven cards, each 500 above its prefecture.
 
+  gjp-501  Tokyo  [Tokyo]  (seat in Shinjuku)
   gjp-502  Yokohama  [Kanagawa]
   gjp-503  Osaka  [Osaka]  (same name)
   gjp-504  Nagoya  [Aichi]
@@ -300,38 +300,108 @@ Forty-six cards, each 500 above its prefecture; `gjp-501` (Tokyo) is unused.
 
 ## Other great cities — `geo-japan-cities`
 
-Thirty cards, by Wikidata population (2020–2022), the 20 km rule applied; locator map questions.
+One hundred cards, by Wikidata population (2020–2023), no distance rule; locator map questions.
 
-  gjp-701  Kitakyushu  [Fukuoka]
-  gjp-702  Hamamatsu  [Shizuoka]
-  gjp-703  Sagamihara  [Kanagawa]
-  gjp-704  Himeji  [Hyōgo]
-  gjp-705  Fukuyama  [Hiroshima]
-  gjp-706  Toyota  [Aichi]
-  gjp-707  Toyohashi  [Aichi]
-  gjp-708  Iwaki  [Fukushima]
-  gjp-709  Asahikawa  [Hokkaido]
-  gjp-710  Kōriyama  [Fukushima]
-  gjp-711  Yokkaichi  [Mie]
-  gjp-712  Kurume  [Fukuoka]
-  gjp-713  Hakodate  [Hokkaido]
-  gjp-714  Fuji  [Shizuoka]
-  gjp-715  Sasebo  [Nagasaki]
-  gjp-716  Matsumoto  [Nagano]
-  gjp-717  Hachinohe  [Aomori]
-  gjp-718  Higashihiroshima  [Hiroshima]
-  gjp-719  Jōetsu  [Niigata]
-  gjp-720  Hitachi  [Ibaraki]
-  gjp-721  Izumo  [Shimane]
-  gjp-722  Tomakomai  [Hokkaido]
-  gjp-723  Oyama  [Tochigi]
-  gjp-724  Hirosaki  [Aomori]
-  gjp-725  Kushiro  [Hokkaido]
-  gjp-726  Obihiro  [Hokkaido]
-  gjp-727  Ube  [Yamaguchi]
-  gjp-728  Miyakonojō  [Miyazaki]
-  gjp-729  Ueda  [Nagano]
-  gjp-730  Imabari  [Ehime]
+  gjp-701  Kawasaki  [Kanagawa]
+  gjp-702  Kitakyushu  [Fukuoka]
+  gjp-703  Sakai  [Osaka]
+  gjp-704  Hamamatsu  [Shizuoka]
+  gjp-705  Sagamihara  [Kanagawa]
+  gjp-706  Funabashi  [Chiba]
+  gjp-707  Kawaguchi  [Saitama]
+  gjp-708  Hachiōji  [Tokyo]
+  gjp-709  Himeji  [Hyōgo]
+  gjp-710  Matsudo  [Chiba]
+  gjp-711  Ichikawa  [Chiba]
+  gjp-712  Higashiōsaka  [Osaka]
+  gjp-713  Nishinomiya  [Hyōgo]
+  gjp-714  Kurashiki  [Okayama]
+  gjp-715  Fukuyama  [Hiroshima]
+  gjp-716  Amagasaki  [Hyōgo]
+  gjp-717  Fujisawa  [Kanagawa]
+  gjp-718  Machida  [Tokyo]
+  gjp-719  Kashiwa  [Chiba]
+  gjp-720  Toyota  [Aichi]
+  gjp-721  Toyonaka  [Osaka]
+  gjp-722  Hirakata  [Osaka]
+  gjp-723  Yokosuka  [Kanagawa]
+  gjp-724  Okazaki  [Aichi]
+  gjp-725  Suita  [Osaka]
+  gjp-726  Ichinomiya  [Aichi]
+  gjp-727  Takasaki  [Gunma]
+  gjp-728  Toyohashi  [Aichi]
+  gjp-729  Kawagoe  [Saitama]
+  gjp-730  Takatsuki  [Osaka]
+  gjp-731  Koshigaya  [Saitama]
+  gjp-732  Iwaki  [Fukushima]
+  gjp-733  Asahikawa  [Hokkaido]
+  gjp-734  Kōriyama  [Fukushima]
+  gjp-735  Yokkaichi  [Mie]
+  gjp-736  Kurume  [Fukuoka]
+  gjp-737  Akashi  [Hyōgo]
+  gjp-738  Ichihara  [Chiba]
+  gjp-739  Fuchū  [Tokyo]
+  gjp-740  Hiratsuka  [Kanagawa]
+  gjp-741  Shimonoseki  [Yamaguchi]
+  gjp-742  Hakodate  [Hokkaido]
+  gjp-743  Fuji  [Shizuoka]
+  gjp-744  Sasebo  [Nagasaki]
+  gjp-745  Chigasaki  [Kanagawa]
+  gjp-746  Chōfu  [Tokyo]
+  gjp-747  Matsumoto  [Nagano]
+  gjp-748  Neyagawa  [Osaka]
+  gjp-749  Ageo  [Saitama]
+  gjp-750  Atsugi  [Kanagawa]
+  gjp-751  Hachinohe  [Aomori]
+  gjp-752  Kure  [Hiroshima]
+  gjp-753  Nishitokyo  [Tokyo]
+  gjp-754  Yachiyo  [Chiba]
+  gjp-755  Nagareyama  [Chiba]
+  gjp-756  Itami  [Hyōgo]
+  gjp-757  Higashihiroshima  [Hiroshima]
+  gjp-758  Kodaira  [Tokyo]
+  gjp-759  Suzuka  [Mie]
+  gjp-760  Mitaka  [Tokyo]
+  gjp-761  Hino  [Tokyo]
+  gjp-762  Odawara  [Kanagawa]
+  gjp-763  Anjō  [Aichi]
+  gjp-764  Numazu  [Shizuoka]
+  gjp-765  Jōetsu  [Niigata]
+  gjp-766  Izumi  [Osaka]
+  gjp-767  Toyokawa  [Aichi]
+  gjp-768  Tachikawa  [Tokyo]
+  gjp-769  Uji  [Kyoto]
+  gjp-770  Narashino  [Chiba]
+  gjp-771  Kamakura  [Kanagawa]
+  gjp-772  Hitachi  [Ibaraki]
+  gjp-773  Izumo  [Shimane]
+  gjp-774  Tomakomai  [Hokkaido]
+  gjp-775  Urayasu  [Chiba]
+  gjp-776  Sakura  [Chiba]
+  gjp-777  Nishio  [Aichi]
+  gjp-778  Oyama  [Tochigi]
+  gjp-779  Hirosaki  [Aomori]
+  gjp-780  Niiza  [Saitama]
+  gjp-781  Takaoka  [Toyama]
+  gjp-782  Kushiro  [Hokkaido]
+  gjp-783  Iwata  [Shizuoka]
+  gjp-784  Obihiro  [Hokkaido]
+  gjp-785  Hadano  [Kanagawa]
+  gjp-786  Ube  [Yamaguchi]
+  gjp-787  Miyakonojō  [Miyazaki]
+  gjp-788  Matsusaka  [Mie]
+  gjp-789  Ōgaki  [Gifu]
+  gjp-790  Hitachinaka  [Ibaraki]
+  gjp-791  Tochigi  [Tochigi]
+  gjp-792  Kariya  [Aichi]
+  gjp-793  Ueda  [Nagano]
+  gjp-794  Noda  [Chiba]
+  gjp-795  Kawanishi  [Hyōgo]
+  gjp-796  Higashimurayama  [Tokyo]
+  gjp-797  Kuki  [Saitama]
+  gjp-798  Imabari  [Ehime]
+  gjp-799  Musashino  [Tokyo]
+  gjp-800  Sayama  [Saitama]
 
 ## Rivers, lakes and seas — `geo-japan-water`
 

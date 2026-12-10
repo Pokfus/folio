@@ -127,9 +127,9 @@ const PLANS = {
      (docs/historical-states-card-plan.md). The ranges are the plan's lines: every polity of the Atlas's history that is a state with a credible year. */
   "historical-states": ["geo-states", "hs-", [[1, 16], [101, 125], [201, 219], [301, 319], [401, 433], [501, 514], [601, 611]]],
   "india-geography": ["geo-india", "gin-", [[1, 36], [501, 518], [520, 530], [532, 536], [701, 740], [801, 840], [901, 940]]],
-  /* Japan (2026-12-10, planned with no cards): 47 prefectures, 46 capitals (501 Tokyo is never written: the Metropolis has no capital city in law, its
-     government sits in the Shinjuku ward), 701-730 the other great cities, and the two physical decks. */
-  "japan-geography": ["geo-japan", "gjp-", [[1, 47], [502, 547], [701, 730], [801, 840], [901, 940]]],
+  /* Japan (2026-12-10): 47 prefectures, 47 capitals (501 Tokyo written on request, its dot at the government's seat in
+     the Shinjuku ward), 701-800 the 100 most populous other cities (no distance rule, on request), and the two physical decks. */
+  "japan-geography": ["geo-japan", "gjp-", [[1, 47], [501, 547], [701, 800], [801, 840], [901, 940]]],
   "russia-geography": ["geo-russia", "gru-", [[1, 83], [502, 503], [505, 569], [571, 583], [801, 840], [901, 940]]],
   /* 801-850 and 901-950 are the world's two PHYSICAL decks (2026-10-29), the US and China pattern: rivers,
      lakes and seas, then mountains, deserts and caves — map questions on a locator. 301-330 is the largest

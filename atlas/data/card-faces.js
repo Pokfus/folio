@@ -1139,7 +1139,7 @@ window.ATLAS_CARD_FACES = {
 "Sri Vijaya Puram":[92.75,11.666666666,"Andaman and Nicobar Islands"],
 "Leh":[77.584722222,34.164166666,"Ladakh"],
 "Kavaratti":[72.638888888,10.566666666,"Lakshadweep"]},"japan-prefectures":{
-"Shinjuku":[139.703416666,35.693888888,"Tokyo"],
+"Tokyo":[139.703416666,35.693888888,"Tokyo"],
 "Yokohama":[139.634222222,35.450333333,"Kanagawa"],
 "Osaka":[135.502111111,34.69375,"Osaka"],
 "Nagoya":[136.906388888,35.181388888,"Aichi"],

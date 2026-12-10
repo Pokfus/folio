@@ -4,7 +4,7 @@
     "Retrieved 2026-11-14 from query.wikidata.org: SELECT ?unit ?iso ?cap ?coord WHERE { ?unit wdt:P300 ?iso . FILTER(STRSTARTS(?iso, \"IN-\")) ?unit p:P36 ?st . ?st ps:P36 ?cap . OPTIONAL { ?cap wdt:P625 ?coord } }. Never typed from memory.",
     "Where a unit has two P36 statements the card plan's choice is taken and the other named in `also` (docs/india-geography-card-plan.md \"The capitals\"): Jammu and Kashmir — Srinagar (summer) over Jammu (winter); Ladakh — Leh over Kargil; Karnataka — Bengaluru over Belagavi (the second legislature seat); Maharashtra — Mumbai over Nagpur (the winter session); Uttarakhand — Dehradun over Gairsain (named the summer capital in 2020); Madhya Pradesh — Bhopal (Nagpur's statement ended in 1956).",
     "`name` is the card plan's name for the seat (Sri Vijaya Puram for Wikidata's 'Srivijayapuram'; Puducherry for the city Wikidata labels 'Pondicherry'); `qid` the city item. `inUnit`: the seat lies in ANOTHER unit by fact — Chandigarh is the capital of Punjab and of Haryana and a union territory of its own (the plan's gin-516 and gin-518).",
-    "JAPAN, retrieved 2026-12-10 from query.wikidata.org: the same query with the prefix \"JP-\" (and ?unit wdt:P31 wd:Q50337). Two seats carry two P625 values (Morioka, Toyama): the one at the city hall is taken. Tokyo has three P36 statements (Shinjuku, Chiyoda and the item \"Tokyo\"): Shinjuku, the seat of the Tokyo Metropolitan Government, is taken and the others named in `also`; the plan never writes Tokyo's capital card (gjp-501). Names are Wikipedia's titles (Ōtsu, Kōfu, Kōchi, Ōita)."
+    "JAPAN, retrieved 2026-12-10 from query.wikidata.org: the same query with the prefix \"JP-\" (and ?unit wdt:P31 wd:Q50337). Two seats carry two P625 values (Morioka, Toyama): the one at the city hall is taken. Tokyo has three P36 statements (Shinjuku, Chiyoda and the item \"Tokyo\"): the dot is named \"Tokyo\" (the answer of gjp-501, the capital card) and stands at the seat of the Tokyo Metropolitan Government in Shinjuku, whose item (Q179645) and point are taken; Chiyoda is named in `also`. Names are Wikipedia's titles (Ōtsu, Kōfu, Kōchi, Ōita)."
   ],
   "retrieved": "2026-11-14",
   "countries": {
@@ -47,7 +47,7 @@
       "IN-LD": { "name": "Kavaratti", "qid": "Q271287", "lon": 72.638888888, "lat": 10.566666666 }
     },
     "JPN": {
-      "JP-13": { "name": "Shinjuku", "qid": "Q179645", "lon": 139.703416666, "lat": 35.693888888, "also": "Chiyoda (Q214051), Tokyo (Q7473516)" },
+      "JP-13": { "name": "Tokyo", "qid": "Q179645", "lon": 139.703416666, "lat": 35.693888888, "also": "Shinjuku (Q179645, the seat), Chiyoda (Q214051), Tokyo (Q7473516)" },
       "JP-14": { "name": "Yokohama", "qid": "Q38283", "lon": 139.634222222, "lat": 35.450333333 },
       "JP-27": { "name": "Osaka", "qid": "Q35765", "lon": 135.502111111, "lat": 34.69375 },
       "JP-23": { "name": "Nagoya", "qid": "Q11751", "lon": 136.906388888, "lat": 35.181388888 },

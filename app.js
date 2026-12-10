@@ -35969,8 +35969,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "geo-us": 100, "geo-china": 58, "geo-world": 471, flags: 466, "geo-russia": 163,
     /* India's 190 planned (docs/india-geography-card-plan.md): 36 states and union territories, 34 capitals, 40 cities, 40 + 40 physical. */
     "geo-india": 190,
-    /* Japan's 203 planned (docs/japan-geography-card-plan.md): 47 prefectures, 46 capitals, 30 cities, 40 + 40 physical. */
-    "geo-japan": 203,
+    /* Japan's 274 planned (docs/japan-geography-card-plan.md): 47 prefectures, 47 capitals, 100 cities, 40 + 40 physical. */
+    "geo-japan": 274,
     /* Historical States' 137 (docs/historical-states-card-plan.md): the polities of the Atlas's history that are states, in seven period decks. */
     "geo-states": 137,
   };
