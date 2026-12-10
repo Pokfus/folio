@@ -84,10 +84,16 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   });
   await page.goto(base + "#home", { waitUntil: "load" });
   await page.reload({ waitUntil: "load" });
+  /* each step waits for what it clicks, then the same beat as before (2026-12-06): on a loaded machine — this suite beside another, a software rasteriser — the
+     fixed 1.6 s / 1.2 s / 0.9 s ran out before the row or the Reveal button existed, the click was skipped in silence and every check below read a card that was
+     never turned ("the card carries a locator globe {there:false}", then a null canvas). Nothing about the page is asserted differently. */
+  await page.waitForSelector('[data-review="cotd:added"]', { timeout: 60000 }).catch(() => {});
   await page.waitForTimeout(1600);
   await page.evaluate(() => { const r = document.querySelector('[data-review="cotd:added"]'); if (r) r.click(); });
+  await page.waitForSelector("#reveal-btn", { timeout: 60000 }).catch(() => {});
   await page.waitForTimeout(1200);
   await page.evaluate(() => { const r = document.querySelector("#reveal-btn"); if (r) r.click(); });
+  await page.waitForSelector(".map-card.map-loc", { timeout: 60000 }).catch(() => {});
   await page.waitForTimeout(900);
 
   const l = await page.evaluate(() => {
