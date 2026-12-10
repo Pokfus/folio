@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9651 | the title is the article |
-| `redirect-variant` | 526 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9730 | the title is the article |
+| `redirect-variant` | 528 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 113 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 921 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 924 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
-| `none` | 1021 | nothing matched; no link |
+| `none` | 1037 | nothing matched; no link |
 
-**11228 of 12617 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11312 of 12717 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (921)
+## Redirected to a differently named article — check each (924)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -476,6 +476,9 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-292` **chanoyu** → [Japanese tea ceremony](https://en.wikipedia.org/wiki/Japanese_tea_ceremony) (from `Chanoyu`)
 - `jp-296` **karesansui** → [Japanese dry garden](https://en.wikipedia.org/wiki/Japanese_dry_garden) (from `Karesansui`)
 - `jp-298` **suibokuga** → [Ink wash painting](https://en.wikipedia.org/wiki/Ink_wash_painting) (from `Suibokuga`)
+- `jp-305` **Ise Grand Shrine** → [Ise Shrine](https://en.wikipedia.org/wiki/Ise_Shrine) (from `Ise Grand Shrine`)
+- `jp-341` **Iwami Ginzan** → [Iwami Ginzan Silver Mine](https://en.wikipedia.org/wiki/Iwami_Ginzan_Silver_Mine) (from `Iwami Ginzan`)
+- `jp-364` **Twenty-Six Martyrs of Japan** → [26 Martyrs of Japan](https://en.wikipedia.org/wiki/26_Martyrs_of_Japan) (from `Twenty-Six Martyrs of Japan`)
 - `ko-002` **Korean Peninsula** → [Korea](https://en.wikipedia.org/wiki/Korea) (from `Korean Peninsula`)
 - `ko-005` **Changma** → [East Asian rainy season](https://en.wikipedia.org/wiki/East_Asian_rainy_season) (from `Changma`)
 - `ko-014` **West Liao River** → [Xiliao River](https://en.wikipedia.org/wiki/Xiliao_River) (from `West Liao River`)
@@ -1481,7 +1484,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1021)
+## No article found (1037)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2118,6 +2121,22 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-246` **ikoku keigo banyaku**
 - `jp-248` **Hachiman Gudokun** — search suggests `Mongol invasions of Japan`, `Empress Jingū`, `Azumi-no-isora`, `Ushi-oni`, `History of Shinto`
 - `jp-286` **doboshu** — search suggests `Taikomochi`, `Hon'ami Kōetsu`, `Nōami`, `Maeda Toshiie`, `Shingei`
+- `jp-312` **sengoku daimyo** — search suggests `Sengoku period`, `Daimyo`, `List of daimyo from the Sengoku period`, `Takeda Shingen`, `Jidaigeki`
+- `jp-313` **kenka ryoseibai** — search suggests `Law of Japan`, `Furuichi clan`
+- `jp-314` **bunkokuho** — search suggests `Law of Japan`
+- `jp-318` **gun'yaku**
+- `jp-335` **tosei gusoku** — search suggests `Japanese armour`, `Dō (armour)`, `Plate armour`, `Children's Day (Japan)`, `Kabuto`
+- `jp-337` **soson** — search suggests `Pyongdok Line`, `Lee So-sun`, `Kōka ikki`, `Unnyul Line`, `Isleño Spanish`
+- `jp-339` **hitojichi** — search suggests `Hostage justice`, `Criminal justice system of Japan`, `Japan Booksellers' Award`, `Daiyō kangoku`, `Carlos Ghosn`
+- `jp-340` **Ikuno silver mine** — search suggests `List of mines in Japan`, `Ikuno`, `Sado mine`, `Ikuno Station (Hyōgo)`, `Tada Silver and Copper Mine`
+- `jp-354` **Kirishitan daimyo** — search suggests `Kirishitan`, `History of the Catholic Church in Japan`, `Christianity in Japan`, `Shimabara Rebellion`, `Catholic Church in Japan`
+- `jp-360` **Nanbanjin** — search suggests `Prostitution in Japan`, `Gnecchi-Soldo Organtino`, `Gaijin`, `Cyril Pedrosa`, `Taiyō Matsumoto`
+- `jp-362` **Portuguese slave trade in Japan** — search suggests `Slavery in Japan`, `Slavery in Portugal`, `Indian Ocean slave trade`, `Prostitution in Japan`, `Black Sea slave trade`
+- `jp-380` **erizeni-rei**
+- `jp-381` **Rakuichi-rakuza** — search suggests `Law of Japan`, `Jōkamachi`, `Dōjima Rice Exchange`, `Oda Nobunaga`, `Azuchi–Momoyama period`
+- `jp-390` **Taiko kenchi** — search suggests `Azuchi–Momoyama period`, `List of cultural properties of Japan – historical materials (Kagoshima)`, `Oda Nobunaga`
+- `jp-392` **heino bunri** — search suggests `Kumazawa Banzan`
+- `jp-395` **kinpeki shohekiga**
 - `ko-016` **Goryeo long wall** — search suggests `Ch'ŏlli changsŏng`, `Goryeo`, `Mongol invasions of Korea`, `Timeline of Korean history`, `Ganghwasanseong Fortress`
 - `ko-021` **Palaeolithic Korea** — search suggests `Prehistoric Korea`, `Korea under Japanese rule`, `List of monarchs of Korea`, `Three Kingdoms of Korea`, `National Museum of Korea`
 - `ko-022` **Jeongok-ri** — search suggests `Jeongok station`, `List of archaeological sites in Korea`, `Jeongok Prehistory Museum`, `Yeoncheon County`, `Gyeongwon Line`

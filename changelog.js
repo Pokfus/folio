@@ -35,13 +35,14 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1642", released: "2026-12-10T22:27Z" };
+window.FOLIO_VERSION = { v: "1.1643", released: "2026-12-10T22:46Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-10",
     t: "Country graphs, the Atlas by year, two games retired, 25 books",
     items: [
+      "1,028 more cards across 16 collections now quote the <b>Library</b> book they cite, with a button that opens the passage.",
       "Nineteen more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "A new <b>Japan</b> geography collection opens with its first 26 cards, and the Atlas now draws Japan's 47 <b>prefectures</b> when States and provinces is on.",
       "A card or glossary map that shades a state, a country or an area now opens zoomed so the whole of it <b>just fits the window</b>.",
@@ -55,7 +56,7 @@ window.CHANGELOG = [
       "<b>Find it</b> skips a past state whose land the map gives to another that year (Han in 7 CE, held by Xin) and deals the next one.",
       "On a computer or tablet the <b>Atlas</b> now fills the whole page below the menu, as it already did on a phone.",
       "Three Library books now show their printed pictures: Riis's <b>How the Other Half Lives</b> (45), Reed's <b>Ten Days That Shook the World</b> (11) and James's brain figures (20).",
-      "<b>200 new India cards</b> across faith, society, the economy, languages and literature, the arts and science, completing the collection, with 184 new glossary terms.",
+      "<b>300 new cards</b>: 200 India cards completing that collection, and 100 Japan cards from the Sengoku age to the invasions of Korea, with 281 new glossary terms.",
       "630 new glossary terms and better links on cards across many collections, among them India, Korea and Japan.",
       "New pictures on 53 cards, new figures in the number section of 25 more, and the Gobi Desert's box gives its highest point and average temperature.",
       "An Ancient Greece card's map now points at Mount Olympus.",
