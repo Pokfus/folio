@@ -1,4 +1,4 @@
-# Atlas v2 border audit — is every polity's seat inside its faces? (2026-10-16; the Roman Kingdom corrected 2026-10-18, §7; two Roman borders from AWMC and the island rule, 2026-12-06, §8–§9; Samosata, 2026-12-10, §8.1)
+# Atlas v2 border audit — is every polity's seat inside its faces? (2026-10-16; the Roman Kingdom corrected 2026-10-18, §7; two Roman borders from AWMC and the island rule, 2026-12-06, §8–§9; Samosata, 2026-12-10, §8.1; the audit of 200 CE, §8.2)
 
 Owner feedback: *the earliest borders of the Roman Kingdom do not include Rome.* This page answers it (§1), audits every
 card-linked polity the same way (§2), says what the build itself got wrong and what was fixed in the pipeline (§3), lists the
@@ -439,6 +439,29 @@ history.bin's header as its 15th source.
 city's mound is under the Atatürk reservoir and the centreline runs down the reservoir; a generalised line cannot give the city a wider
 margin, and none is claimed: the fix moves the lobe that Cliopatria draws across the river, and Samosata goes with it. `history.bin`
 10,742,504 → 10,744,092 bytes; the land files are byte-identical; `check-history.js` and `seats-known.json` unchanged.
+
+### 8.2 The year audit of 200 CE (2026-12-10): five more `add` fixes
+
+The owner's answers to the audit of 200 CE (`docs/atlas-year-audits/200.md`), each derived by `derive-awmc-fixes.js`, never drawn:
+
+| fix | years | derived from | what it changes at 200 |
+|---|---|---|---|
+| `han-cao-cao-197`, `-207`, `-215` | 197–206, 207–214, 215–223 | Cliopatria's own rows `Cao Cao` (one fix per row, box wide enough that no box side is used) | the Central Plain — Xu (Xuchang), Luoyang, Guandu, Ye — is Han's: Cliopatria drew the land Cao Cao governed in the emperor's name as a polity of its own, which Folio does not draw, so it was empty and Han's capital lay outside Han (`seats-known.json` lost its `pol:han|Xuchang` entry) |
+| `rome-samosata-184` | 184–206 | as `rome-samosata` (§8.1), on the Osroene row of 184–206 | Samosata is Roman again (the same lobe, 1,154.6 km²) |
+| `rome-mesopotamia` | 197–206 | AWMC 117 ∩ 200 ∩ box, **minus** Cliopatria's Osroene (184–206), Armenia (165–259) and Gordyene (165–214) rows — `derive.minus`, new | Severus's province: Nisibis (1.4 km inside: Cliopatria's Osroene edge) and Singara (37 km) are Roman, over the 'Adiabene' and Parthian rows; the client kingdoms keep their land. Cassius Dio 75.3.2 |
+| `rome-africa-limes` | 117–206 | AWMC 117 ∩ 200 ∩ box (the two box vertices lie inside every Roman row of the years) | the frontier zone south of the Tell and Tripolitania — Gemellae, Castellum Dimmidi, Bu Njem — is Roman (+417,000 km² in the row of 117–126); AWMC's line is generalised and reaches the desert edge: it claims the frontier zone, not a settled province |
+
+**`derive.minus`**: Cliopatria rows subtracted after every intersection, their geometries' sha256 kept in `derive.minusSha` and recomputed by `--check`.
+**The build's sign rule**: `build-history.js` counted a row's ring against the row when its first vertex lay inside another of the row's rings (holes). A
+derived ring that shares nearly all of its edge with the row it is added to (Cao Cao's land, enclosed by Han's on every side but the coast) has no vertex
+clearly outside the row, and was read as a hole: the land stayed empty. An `add` ring now always counts FOR its row (`ring.add` in `rowRings`); a union
+with a ring added is never smaller than the row. The earlier fixes probe as before (Katwijk, Talmis and Samosata Roman at 99 and 100). `history.bin` 10,744,092 →
+10,898,876 bytes, with the four unlinked states the same audit added.
+
+**Left** (no line derivable): Ctesiphon and the Euphrates below Dura, which Cliopatria's Roman row of 197–206 holds after Severus withdrew in 198
+(Cassius Dio 76.9.4) — the only line that would cut it off is a box side or Cliopatria's 184–196 row, which also takes Dura (Roman from 165); the land
+Cliopatria calls Roman and AWMC does not (Muntenia, the Banat, Mauretania south of Sala, Hegra, Colchis): there is no subtracting fix, and AWMC's extent
+is generalised there.
 
 ## 9. Islands with no owner (2026-12-06)
 
