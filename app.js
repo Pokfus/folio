@@ -13852,6 +13852,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      mulberry first taken here was Ashoka's, placed the same day): this blue stands 12.5 from its nearest, Luo
      Guanzhong, and reads 4.52:1 on the tightest light paper. */
   "Ō no Yasumaro": "#0048CC",
+  /* Dec 2026, adding the Tale of Genji, the Hōjōki and the Tsurezuregusa: the Xunzi's sweep (step 3 in chroma and hue,
+     1.5 in L, over L 12.3–47.8, chroma 18–85, 4.5:1 on every light paper, paper-2 and card in styles.css), maximising the
+     CIE76 distance from the inks above and from one another, in that order: a dark umber for Murasaki (11.1 from its
+     nearest), a plum for Chōmei (10.7) and an olive for Kenkō (10.3), each 6.8:1 or more on the tightest light paper. */
+  "Murasaki Shikibu": "#2D1D02",
+  "Kamo no Chōmei": "#592A47",
+  "Yoshida Kenkō": "#383D17",
   /* Dec 2026, adding The Wealth of Nations: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 108 inks above
      (the dusky rose first taken here was Ashoka's, placed the same day): this deep wine stands 12.4 from its nearest,
@@ -14033,6 +14040,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   "igor-tale": "#57002A",
   "Avvakum Petrov": "#78061A",
   "Vasily Kliuchevsky": "#215A24",
+  /* Dec 2026, adding Jung's Psychology of the Unconscious: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1
+     on both tightest light papers, #CBC9BF and #DAD8CF), maximising the CIE76 distance from the 151 inks above. THE
+     EURIPIDES TEST: held 19 or more from the books read beside it (Freud, James, Pavlov, Ebbinghaus, Thorndike, Darwin):
+     this dark olive stands 10.6 from its nearest, Bede, 36.6 from Freud, 21.9 from Pavlov, and reads 7.21:1. */
+  "Carl Gustav Jung": "#363915",
+  /* Dec 2026, adding Okakura's Book of Tea, Waley's Pillow-Book and Itō's Commentaries: the same sweep, each taken with
+     the one before it counted, and each held 19 or more from the other Japanese books (the Kojiki and each other).
+     Okakura's tea brown stands 11.0 from its nearest ink and reads 9.82:1; Sei Shōnagon's plum 10.7, 6.85:1; Itō's
+     dark green 10.0, 8.32:1, 22.5 from the nearest Japanese book (re-swept on merging with Jung, whose olive Itō's
+     first pick, #373D19, stood 4 from). */
+  "Okakura Kakuzō": "#2F1C01",
+  "Sei Shōnagon": "#5A2948",
+  "Itō Hirobumi": "#1D3216",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. A scripture
@@ -19376,6 +19396,99 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "Sui_dynasty", "Evolution", "Taste", "Pathology", "Psychology"],
     },
     {
+      id: "freud-psychopathology-everyday-life",
+      title: "Psychopathology of Everyday Life",
+      subtitle: "Zur Psychopathologie des Alltagslebens",
+      author: "Sigmund Freud",
+      written: "1901",
+      year: 1901,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Brill's edition
+      glossUntil: 1914,
+      translator: "A. A. Brill",
+      edition: "Authorized English edition, with an introduction by A. A. Brill, The Macmillan Company, New York, 1914",
+      /* A LIMITED licence, as the Interpretation of Dreams': public domain in the US (1914) and wherever copyright runs
+         life + 75 or less, since Brill died in 1948. Gutenberg's ebook 67332. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where A. A. Brill's translation was published in 1914. Sigmund Freud " +
+        "died in 1939 and Brill in 1948, so it is also out of copyright in countries where copyright lasts for the " +
+        "author's life plus seventy-five years or less. The text is Project Gutenberg's transcription of the 1914 " +
+        "edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/67332",
+      /* NO `origLang`: Brill translated the fourth German edition (1912), and no German text of it is on de.wikisource
+         to pair. Freud's twelve chapters, whose Roman numeral opens each title. No `parts`. */
+      chapterWord: "Chapter",
+      count: 12,
+      total: 12,
+    },
+    {
+      id: "freud-general-introduction",
+      title: "A General Introduction to Psychoanalysis",
+      subtitle: "Vorlesungen zur Einführung in die Psychoanalyse",
+      author: "Sigmund Freud",
+      written: "1915–1917",
+      year: 1915,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      // the last year the TEXT may name: the translation's
+      glossUntil: 1920,
+      /* NO `translator`: the book names none; G. Stanley Hall wrote its Preface. */
+      edition: "Authorized translation, with a preface by G. Stanley Hall, Horace Liveright, New York, 1920",
+      /* Public domain in the US (1920); the translator is anonymous, so nothing is claimed elsewhere. Gutenberg's
+         ebook 38219. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where this translation was published in 1920. Sigmund Freud died in " +
+        "1939; the translator is not named in the book, so the translation is not claimed to be out of copyright " +
+        "elsewhere. The text is Project Gutenberg's transcription of the 1920 edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/38219",
+      /* NO `origLang`. Twenty-eight lectures in Freud's three Parts, the Roman numeral opening each title. */
+      chapterWord: "Lecture",
+      count: 28,
+      total: 28,
+      parts: [
+        { n: 1, label: "Part One", note: "4 lectures — the psychology of errors" },
+        { n: 2, label: "Part Two", note: "11 lectures — the dream" },
+        { n: 3, label: "Part Three", note: "13 lectures — the general theory of the neuroses" },
+      ],
+    },
+    {
+      id: "jung-psychology-of-the-unconscious",
+      title: "Psychology of the Unconscious",
+      subtitle: "Wandlungen und Symbole der Libido",
+      author: "Carl Gustav Jung",
+      written: "1911–1912",
+      year: 1911,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      // the last year the TEXT may name: the translation's
+      glossUntil: 1916,
+      translator: "Beatrice M. Hinkle",
+      edition: "Authorized translation, with introduction, by Beatrice M. Hinkle, Moffat, Yard and Company, New York, 1916",
+      /* Public domain in the US (1916) only: Jung died in 1961. Gutenberg's ebook 65903. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where Beatrice M. Hinkle's translation was published in 1916. Carl " +
+        "Gustav Jung died in 1961, so the book is not claimed to be out of copyright elsewhere. The text is Project " +
+        "Gutenberg's transcription of the 1916 edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/65903",
+      /* NO `origLang`. Fourteen sections — Jung's Author's Note, the Introduction to Part I and the twelve chapters,
+         whose numbers restart in Part II — so a tab's number is not the chapter's (Kropotkin's arrangement). */
+      chapterWord: "Section",
+      count: 14,
+      total: 14,
+      parts: [
+        { n: 1, label: "Author's Note" },
+        { n: 2, label: "Part I", note: "the Introduction and 4 chapters — Miss Miller's phantasies" },
+        { n: 3, label: "Part II", note: "8 chapters — the libido, the hero, the mother and the sacrifice" },
+      ],
+    },
+    {
       id: "franklin-autobiography",
       title: "The Autobiography of Benjamin Franklin",
       author: "Benjamin Franklin",
@@ -21181,6 +21294,169 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 181,
       total: 181,
+    },
+    {
+      id: "murasaki-tale-of-genji",
+      title: "The Tale of Genji",
+      subtitle: "Genji Monogatari, the first seventeen chapters",
+      author: "Murasaki Shikibu",
+      added: "2026-12-10",
+      written: "early 11th century CE",
+      // her diary shows the tale being read at court in 1008, its earliest dated notice
+      year: 1008,
+      tradition: "Japan",
+      form: "Tales and fiction",
+      translator: "Suematsu Kenchō",
+      edition: "Genji Monogatari, translated by Suyematz Kenchio (London, 1882), as reprinted in Japanese Literature, " +
+        "ed. Epiphanius Wilson, The Colonial Press, New York, revised edition, 1900",
+      glossUntil: 1882,
+      /* Suematsu d. 1920; Gutenberg 19264 transcribes the 1900 reprint. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Suematsu Kenchō's translation of the first seventeen chapters was published in London in 1882 " +
+        "and reprinted in New York in 1900; Suematsu died in 1920. The text is Project Gutenberg's proofread " +
+        "transcription of the 1900 reprint, in Epiphanius Wilson's anthology Japanese Literature.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/19264",
+      /* NO `origLang`: no Japanese text is shipped. The translator's Introduction, then his seventeen chapters; a
+         chapter's running number is one ahead of his numeral, as the Kojiki's is. */
+      chapterWord: "Chapter",
+      count: 18,
+      total: 18,
+    },
+    {
+      id: "chomei-hojoki",
+      title: "Hōjōki",
+      subtitle: "Notes from a Jō-square Hut",
+      author: "Kamo no Chōmei",
+      added: "2026-12-10",
+      written: "1212 CE",
+      year: 1212,
+      tradition: "Japan",
+      form: "Travel and memoir",
+      translator: "Minakata Kumagusu and F. Victor Dickins",
+      edition: "“A Japanese Thoreau of the Twelfth Century”, Journal of the Royal Asiatic Society of Great Britain and " +
+        "Ireland, April 1905, pp. 237–255",
+      /* Dickins d. 1915, Minakata d. 1941; read off one OCR and corrected against the page images. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Kamo no Chōmei finished the Hōjōki in 1212. This translation by Minakata Kumagusu and F. Victor " +
+        "Dickins was printed in the Journal of the Royal Asiatic Society in 1905; Dickins died in 1915 and Minakata in " +
+        "1941. No transcription exists: the text is read off an OCR of a scan of the 1905 journal on the Internet " +
+        "Archive and corrected by hand against the page images. The translators' footnotes and Minakata's notes on " +
+        "Chōmei are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/in.ernet.dli.2015.70554",
+      /* Dickins's numerals run VII, IX: the printing has no VIII, so a chapter's running number is one behind from IX on. */
+      chapterWord: "Chapter",
+      count: 16,
+      total: 16,
+    },
+    {
+      id: "kenko-tsurezuregusa",
+      title: "Tsurezuregusa",
+      subtitle: "The Miscellany of a Japanese Priest",
+      author: "Yoshida Kenkō",
+      added: "2026-12-10",
+      written: "c. 1330–1332 CE",
+      year: 1330,
+      tradition: "Japan",
+      form: "Philosophy",
+      translator: "William N. Porter",
+      edition: "The Miscellany of a Japanese Priest, being a translation of Tsure-zure Gusa, Humphrey Milford, London, 1914",
+      /* one OCR, slips corrected against the page images, not proofread line by line. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Yoshida Kenkō wrote the Tsurezuregusa in the fourteenth century. William N. Porter's " +
+        "translation was published in London in 1914. No transcription exists: the text is read off one OCR of a scan of " +
+        "the 1914 book on the Internet Archive, with the slips found corrected against the page images, but it has not " +
+        "been proofread line by line. The scan's OCR drops Porter's long vowels (Kōzei reads Kozei) and his italics. " +
+        "Porter's endnotes and the Introduction by Ichikawa Sanki are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/miscellanyofjapa00yosh",
+      /* the Preface, Kenkō's 243 sections (Porter's numbering) and the Appendix: a chapter is one ahead of its section */
+      chapterWord: "Section",
+      count: 245,
+      total: 245,
+    },
+    {
+      id: "sei-shonagon-pillow-book",
+      title: "The Pillow-Book of Sei Shōnagon",
+      author: "Sei Shōnagon",
+      translator: "Arthur Waley",
+      written: "c. 995–1002 CE",
+      year: 995,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Waley's notes, 1928
+      glossUntil: 1928,
+      edition: "The Pillow-Book of Sei Shonagon, translated by Arthur Waley, George Allen & Unwin, London, 1928",
+      /* Waley d. 1966: public domain in the US (published before 1931), in copyright to the end of 2036 under life
+         plus 70. Two scans of the one typesetting (London 1928, Boston 1929) voted word by word. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States. Sei Shōnagon wrote the Pillow-Book about the year 1000; Arthur Waley's " +
+        "translation of about a quarter of it was published in London in 1928 and in Boston in 1929, and is in the " +
+        "public domain in the United States as a work published before 1931. Waley died in 1966, so the translation " +
+        "remains in copyright until the end of 2036 in countries that protect a work for 70 years after its author's " +
+        "death. The text is read from the Internet Archive's scans of both printings. The dedication, the tables " +
+        "comparing the translation with the original and Waley's footnotes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/pillowbookofseis00seis_0",
+      /* NO `origLang`: no Japanese text is shipped. Waley's Preliminary Notes and his seven chapters, his own
+         commentary running between the extracts. */
+      chapterWord: "Part",
+      count: 8,
+      total: 8,
+    },
+    {
+      id: "okakura-book-of-tea",
+      title: "The Book of Tea",
+      author: "Okakura Kakuzō",
+      written: "1906",
+      year: 1906,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "Philosophy",
+      glossUntil: 1906,
+      /* NO `translator`: written in English. */
+      edition: "The Book of Tea, by Okakura-Kakuzo, G. P. Putnam's Sons, London and New York, 1906 (copyright 1906 by Fox, Duffield & Company)",
+      /* Okakura d. 1913; Wikisource's validated transcription. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Okakura Kakuzō wrote The Book of Tea in English and published it in 1906; he died in 1913, so it " +
+        "is out of copyright in the United States and wherever the term is the author's life plus 70 or 80 years. The " +
+        "text is the Wikisource transcription of the 1906 printing issued by G. P. Putnam's Sons. The dedication and the " +
+        "table of contents are not reproduced.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/The_Book_of_Tea",
+      /* NO `origLang`. The seven chapters. */
+      chapterWord: "Chapter",
+      count: 7,
+      total: 7,
+    },
+    {
+      id: "ito-commentaries-constitution",
+      title: "Commentaries on the Constitution of the Empire of Japan",
+      author: "Itō Hirobumi",
+      translator: "Itō Miyoji",
+      written: "1889",
+      year: 1889,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "Law and politics",
+      glossUntil: 1889,
+      edition: "Commentaries on the Constitution of the Empire of Japan, by Count Hirobumi Ito, translated by Miyoji Ito, Igirisu-Horitsu Gakko, Tokyo, 1889",
+      /* Itō d. 1909, Miyoji d. 1934; one witness, Nagoya University's JALII scan of the 1889 printing. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Itō Hirobumi's Commentaries were translated into English by Itō Miyoji and published in Tokyo " +
+        "in 1889. Itō Hirobumi died in 1909 and Itō Miyoji in 1934, so the book is out of copyright in the United States " +
+        "and wherever the term is the author's life plus 70 or 80 years. The text is read from the scan of the 1889 " +
+        "printing made by Nagoya University's Japanese Law Information Infrastructure. The publisher's notice, the " +
+        "footnotes and the texts of the other laws printed in the Appendix are not reproduced.",
+      sourceName: "Nagoya University (JALII)",
+      sourceUrl: "https://jalii.law.nagoya-u.ac.jp/const/",
+      /* NO `origLang`. Itō's Preface, the Preamble, the opening commentary, the seven chapters of the Constitution
+         with their 76 articles, and the Imperial Oath and Speech. */
+      chapterWord: "Chapter",
+      count: 11,
+      total: 11,
     },
     {
       id: "gibbon-decline-and-fall",

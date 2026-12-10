@@ -3132,6 +3132,14 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   gap at a page's foot is body (Maspero's "‘Oh, our great lord…" was lost that way). A `reFixes` replacement may now be a
   function, called as `String.replace` calls one; a string is still put in literally, with no `$1` (Ibn Battuta's entry
   wrote `"$1$2-"` and its shipped text carries that literally, e.g. "al-Malik $1$2-Zahir" — not yet corrected).
+- **Waley's *Pillow-Book* and Itō's *Commentaries* (Dec 2026)** added two options, inert unless declared. `ocr.keepMin`
+  lowers the frequent-token protection's threshold (default 3): with `keepMin: 1` (and a `tokenFix`) every token both
+  scans print alike is kept, or `mkFixer` turned Waley's Japanese words into English ones (Ise → "Iao", koso → "hose",
+  Iyo → "Ivo"). `opt.noMargin` (per witness) files every word of a row in the column: Nagoya's PDF text layer of
+  Itō's Commentaries spaces a justified line so widely that its last word ("of", "for") was dropped as a margin note
+  in 81 rows. Not for a page with a head set apart (the Preface lost its head to a speck when it was on). The Pillow-Book
+  votes the Boston 1929 scan with the London 1928 one (the same typesetting, two leaves apart); the Commentaries is one
+  witness, five PDFs as five `volumes`, each `kind: "pdf"`.
 - **Köhler's *The Mentality of Apes* (Dec 2026)** added `degree`, inert unless declared: the book measures its angles
   ("about 45°", "deviating by 90°") and the token cleaner stripped every `°` as a mark. With it, a figure glued to `°`
   (an `o` read for the 0 made 0, an opening bracket or quote and closing stops kept) passes whole, and a lone `°` joins the
@@ -3142,7 +3150,7 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 
 Re-run after touching: `node .claude/fetch-book.js xunzi`, `node .claude/fetch-book.js mozi` and
-`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` `node .claude/fetch-book.js liezi` and `node .claude/fetch-book.js zhuangzi`, and `igor-tale`, `avvakum-life`, `kliuchevsky-history-of-russia` (cached; the output should be byte-identical to the committed files —
+`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` `node .claude/fetch-book.js liezi` and `node .claude/fetch-book.js zhuangzi`, and `igor-tale`, `avvakum-life`, `kliuchevsky-history-of-russia`, `sei-shonagon-pillow-book`, `ito-commentaries-constitution` (cached; the output should be byte-identical to the committed files —
 see the Xunzi note above), check that every `refix`
 fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters" / "37 chapters" (14 + 12 + 11 over the three volumes), "7 chapters" with "117 note(s) lifted from the small type" and 50 star breaks, "33 chapters" (17 + 16), "18 row(s) of asterisks", and `node .claude/book-audit.js`.
 
@@ -4376,6 +4384,26 @@ Both are `riisPrep`'s pattern: rewrite the file into James's form, every count c
 
 Re-run after touching: `node .claude/fetch-book.js kropotkin-memoirs` (reads the cache; check "68 divisions, 0 notes …
 483 printed page mark(s)") and `node .claude/fetch-book.js gogol-dead-souls` ("16 divisions, 49 notes (49 markers …)").
+
+## `prep: genjiPrep`, `book-fixes/chomei-hojoki.json` and `tsurePost` — three Japanese books (Dec 2026, Genji, Hōjōki, Tsurezuregusa)
+
+- **The Tale of Genji** (Suematsu, 1882) is read from Gutenberg 19264, the 1900 Colonial Press anthology that reprints
+  it: `genjiPrep` cuts the anthology down to the Genji, puts back the drop capitals from their pictures' `alt`, sets the
+  verse as quotations and rewrites the note markers. Its header lists every case.
+- **The Hōjōki** (Minakata and Dickins, JRAS 1905) has ONE scan (the DLI copy) and no transcription. It goes through
+  `ocrvote` with one witness, and every slip read off the page images is a row of `.claude/book-fixes/chomei-hojoki.json`
+  (`[from, to, why]`, loaded into `fixes`). A row that stops firing is reported as dead, so a re-import cannot drop a
+  correction silently.
+- **The Tsurezuregusa** (Porter, 1914) is one scan too, but only the slips found were corrected
+  (`book-fixes/kenko-tsurezuregusa.json` and three quotation-mark `reFixes`), not every line. `tsurePost` cuts the stream
+  at the "Section N." heads (the title is optional, because the OCR sometimes drops it as a running head), sets the 15
+  two-column verses from `TSURE_VERSES` (read off the pages; a verse's words are checked against the span it replaces),
+  and `tsureClean` drops the plate labels and the superscript note marks and restores the opening quotation marks read
+  as c, 6, 4 or `\`. The scan's OCR has no macrons or italics. The plate captions are skipped with `opt.skip` (a `skip` on
+  the witness is ignored).
+- **`ocr.noRepair`** (`ocr-vote.js`) turns off the engine's one-confusion dictionary repair. With one witness and a book
+  full of Japanese names, the repair turned correct readings into English words (Ise → Iao, Ninna → Ninus,
+  mossy → messy). It defaults off, so no other book changes.
 
 ## `prep: "lebon"` — a 1996 etext with no markup, rebuilt into the `pgchapters` form (Dec 2026, Le Bon's The Crowd)
 
