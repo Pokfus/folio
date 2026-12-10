@@ -14557,7 +14557,17 @@ window.GLOSSARY = {
 "Jainism_in_India": "",
 "Arab_conquest_of_Sindh": "",
 "Malabar_Muslims": "",
-"Conversion_to_Islam": ""
+"Conversion_to_Islam": "",
+"Jajmani_system": "",
+"Caste_system_in_India": "",
+"Jāti": "",
+"Untouchability": "",
+"Dalit": "",
+"Adivasi": "",
+"Scheduled_Castes_and_Scheduled_Tribes": "",
+"Bahujan_Samaj_Party": "",
+"Marumakkathayam": "",
+"Hindu_joint_family": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -31433,7 +31443,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Jainism_in_India": ["Indian Jains","Jains in India"],
 "Arab_conquest_of_Sindh": ["Umayyad conquest of Sindh","Arab conquest of Sind","conquest of Sind"],
 "Malabar_Muslims": ["Mappila","Mappilas","Moplah","Moplahs","Mappila Muslims"],
-"Conversion_to_Islam": ["conversion to Islam","Islamization","Islamisation","conversion to Islam in South Asia"]
+"Conversion_to_Islam": ["conversion to Islam","Islamization","Islamisation","conversion to Islam in South Asia"],
+"Jajmani_system": ["Jajmani","Jajmani relations"],
+"Caste_system_in_India": ["Caste","Caste system","Indian caste system"],
+"Jāti": ["Jati","Jatis","Jāti"],
+"Untouchability": ["Untouchable","Untouchables","Achhut"],
+"Dalit": ["Dalits"],
+"Adivasi": ["Adivasis","Adibasi"],
+"Scheduled_Castes_and_Scheduled_Tribes": ["Scheduled Castes","Scheduled Caste","Scheduled Tribes","Scheduled Tribe"],
+"Bahujan_Samaj_Party": ["BSP","Bahujan Samaj Party"],
+"Marumakkathayam": ["Marumakkattayam","Marumakkathayam system"],
+"Hindu_joint_family": ["Joint family","Hindu undivided family","Joint Hindu family"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46325,7 +46345,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Jainism_in_India": ["religion","society","jainism","india"],
 "Arab_conquest_of_Sindh": ["event","war","history","religion","india"],
 "Malabar_Muslims": ["people","religion","history","islam","india"],
-"Conversion_to_Islam": ["practice","religion","history","islam"]
+"Conversion_to_Islam": ["practice","religion","history","islam"],
+"Jajmani_system": ["institution","society","caste","economy","india"],
+"Caste_system_in_India": ["concept","society","caste","history","india"],
+"Jāti": ["concept","society","caste","family","india"],
+"Untouchability": ["practice","society","caste","law","india"],
+"Dalit": ["people","society","caste","politics","india"],
+"Adivasi": ["people","society","tribes","history","india"],
+"Scheduled_Castes_and_Scheduled_Tribes": ["institution","law","caste","tribes","india"],
+"Bahujan_Samaj_Party": ["institution","politics","caste","dalit","india"],
+"Marumakkathayam": ["institution","law","family","kerala","india"],
+"Hindu_joint_family": ["institution","family","law","society","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

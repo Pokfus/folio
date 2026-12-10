@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-10T04:09Z",
+ "generated": "2026-12-10T04:11Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9513,
-  "redirect-broader": 901,
+  "ok": 9521,
+  "redirect-broader": 903,
   "redirect-variant": 516,
   "section-redirect": 203,
   "disambiguation": 158,
@@ -97018,6 +97018,78 @@
    "url": "https://en.wikipedia.org/wiki/Sufism",
    "via": "glossary",
    "status": "ok"
+  },
+  "in-861": {
+   "answer": "Jajmani system",
+   "title": "Jajmani system",
+   "url": "https://en.wikipedia.org/wiki/Jajmani_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-862": {
+   "answer": "Caste",
+   "title": "Caste",
+   "url": "https://en.wikipedia.org/wiki/Caste",
+   "via": "answer",
+   "status": "ok"
+  },
+  "in-863": {
+   "answer": "Jati",
+   "title": "Jāti",
+   "url": "https://en.wikipedia.org/wiki/J%C4%81ti",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-864": {
+   "answer": "Untouchability",
+   "title": "Untouchability",
+   "url": "https://en.wikipedia.org/wiki/Untouchability",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-865": {
+   "answer": "Dalit",
+   "title": "Dalit",
+   "url": "https://en.wikipedia.org/wiki/Dalit",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-866": {
+   "answer": "Adivasi",
+   "title": "Adivasi",
+   "url": "https://en.wikipedia.org/wiki/Adivasi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-867": {
+   "answer": "Scheduled Castes",
+   "title": "Scheduled Castes and Scheduled Tribes",
+   "url": "https://en.wikipedia.org/wiki/Scheduled_Castes_and_Scheduled_Tribes",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Scheduled Castes"
+  },
+  "in-868": {
+   "answer": "Bahujan Samaj Party",
+   "title": "Bahujan Samaj Party",
+   "url": "https://en.wikipedia.org/wiki/Bahujan_Samaj_Party",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-869": {
+   "answer": "Marumakkathayam",
+   "title": "Marumakkathayam",
+   "url": "https://en.wikipedia.org/wiki/Marumakkathayam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-870": {
+   "answer": "Joint family",
+   "title": "Extended family",
+   "url": "https://en.wikipedia.org/wiki/Extended_family",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Joint family"
   }
  }
 }
