@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"13527d935fdb8900","counts":{"terms":1738,"points":1502,"countries":236,"windows":2629,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"80cc6f5df8ea669e","counts":{"terms":1739,"points":1503,"countries":236,"windows":2629,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -738,6 +738,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"13527d935fdb8900","counts":
 "Khartoum":"city:1159151275",
 "Khyber_Pass":"pl:q191333",
 "Kigali":"city:1159149385",
+"Kilimanjaro":"pl:q7296",
 "Kilwa_Kisiwani":"pl:q1741475",
 "Kingston":"city:1159150855",
 "Kingston,_Norfolk_Island":"pl:q30963",
@@ -2849,7 +2850,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"13527d935fdb8900","counts":
 "Khyber_Pass":[71.112,34.11,"region",0,0,0],
 "Kievan_Rus'":[33.06,55.414,"polity","pol:rus",1034,4.18,21.386,45.024,42.14,61.406],
 "Kigali":[30.059,-1.952,"capital",0,0,0],
-"Kilimanjaro":[37.359,-3.067,"coord",0,0,0],
+"Kilimanjaro":[37.359,-3.067,"mountain",0,0,0],
 "Kilwa_Kisiwani":[39.517,-8.982,"island",0,0,0],
 "Kingdom_of_Aksum":[46.756,15.507,"polity","pol:aksum",534,4.95,37.999,12.618,52.338,17.772],
 "Kingdom_of_Benin":[5.622,6.333,"coord",0,0,0],
