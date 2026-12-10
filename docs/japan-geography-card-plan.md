@@ -24,8 +24,8 @@ and the facts grid, and 📖 **`docs/india-geography-card-plan.md`** is the clos
 admin-1 layer) — **read the sections each deck below points at before writing a card**. This file records only
 the running orders and the decisions particular to Japan.
 
-**Written so far: 26** — `gjp-501` Tokyo and the prefectures `gjp-001`–`gjp-025` (batches 1–5, below). The next
-card is the lowest `gjp-NNN` not in `data.js` — `gjp-026` Shiga:
+**Written so far: 48** — `gjp-501` Tokyo and all 47 prefectures `gjp-001`–`gjp-047` (batches 1–6, below): the
+prefectures deck is complete. The next card is the lowest `gjp-NNN` not in `data.js` — `gjp-502` Yokohama:
 
     node .claude/next-cards.js gjp- 5
 
@@ -248,6 +248,32 @@ Okinawa Prefecture.
 - **Dropped for want of an opened source**: the Shirakawa barrier and the Jōban coalfield (Fukushima), the G7 summit and
   Mikimoto's year (Mie), the decorated tombs and the Hosokawa dates (Kumamoto), the Hayato and Chiran (Kagoshima), the
   1429 unification's wording and the 2019 Shuri fire (Okinawa).
+
+**Batch 6 (2026-12-10), `gjp-026`–`gjp-047`**: Shiga, Yamaguchi Prefecture, Ehime, Nara Prefecture, Nagasaki Prefecture,
+Aomori Prefecture, Iwate, Ishikawa, Ōita Prefecture, Miyazaki Prefecture, Yamagata Prefecture, Toyama Prefecture, Akita
+Prefecture, Kagawa, Wakayama Prefecture, Saga Prefecture, Yamanashi, Fukui Prefecture, Tokushima Prefecture, Kōchi Prefecture,
+Shimane, Tottori Prefecture — the last 22 (asked as 25; only 22 were left), which completes the deck.
+- **Checked against the tables**: Kagawa is the smallest prefecture by area (table 1-1: 1,876.83 km² against Osaka's 1,905.26),
+  Tottori the least populous (census: 553,407 against Shimane's 671,126), Kōchi's station the wettest of table 1-10's 47
+  (2,666 mm against Miyazaki's 2,626), and Nagasaki has the most islands (table 1-2: 1,479 against Hokkaido's 1,473). Shiga's
+  climate is Hikone's: table 1-10 has no Ōtsu station, and the card names Hikone.
+- **Founding years where the sources differ** follow the prefecture's own page: Iwate 1876 (nippon.com: 1871), Miyazaki 1873
+  and 1883, Toyama 1871 and 1883. Nara says only "took its present form in 1887" (its chronology PDFs refuse a plain request);
+  Shimane's row is 1881 (no page opened gives 1871); **Saga has no Prefecture row** — no readable source for its re-founding in
+  1883 opened, so its line ends at the domain's abolition in 1871.
+- **Shimane's Takeshima sentence** says only what each side holds and says, each cited to its own side's English page
+  (Shimane Prefecture; the Northeast Asian History Foundation). Nara cites the inscription of the Ancient Capitals of Asuka and
+  Fujiwara (July 2026) to one nippon.com article, as UNESCO's site does not answer.
+- **Glossary**: 18 new `_Prefecture` terms (Shiga, Yamaguchi, Ehime, Nara, Nagasaki, Iwate, Ishikawa, Ōita, Miyazaki, Yamagata,
+  Toyama, Kagawa, Wakayama, Yamanashi, Fukui, Tokushima, Kōchi, Tottori); Aomori, Akita, Saga and Shimane existed.
+- **Dropped for want of an opened source** (or for the two-per-organisation cap): Azuchi Castle and the Ōmi merchants (Shiga),
+  Dan-no-ura and the Treaty of Shimonoseki (Yamaguchi), the Shikoku pilgrimage (Ehime, Kagawa), Kasuga Taisha and the 1876–87
+  mergers (Nara), Hashima and Dejima's year (Nagasaki), the 1902 Hakkōda march and Shirakami-Sanchi (Aomori), the Fujiwara's
+  fall in 1189 (Iwate), Wajima lacquer (Ishikawa), the Usuki Buddhas and the Kunisaki temples (Ōita), Saitobaru's dates
+  (Miyazaki), Bashō's year at Yamadera and the Uesugi (Yamagata), the 1918 rice riots (Toyama), the Hachirōgata reclamation
+  and Akita Castle (Akita), Taiji's whaling and the Kishū Tokugawa's founder (Wakayama), the 1876 merger and the Mietsu dock
+  (Saga), the maglev line (Yamanashi), Tōjinbō (Fukui), the Naruto bridges (Tokushima), the Yamauchi lords and Ryōma's death
+  (Kōchi), Matsue Castle and Oki's geopark (Shimane), Hideyoshi's siege of Tottori in 1581 (Tottori).
 
 # The list
 
