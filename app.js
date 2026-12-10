@@ -22176,7 +22176,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      fields transform (up from 436), 30 brackets are newly recognised and every one is a real
      measurement, none lost its classification, and the 12 fields that changed all changed correctly. */
   const UNIT_SYSTEMS = ["metric", "imperial"];
-  const U_NW = "(?:\\d[\\d.,]*|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|half)";
+  /* A FIGURE MAY CARRY A K / M / B SUFFIX (2026-12-10, on request: gc-804's fact "about 3.5M km² (1.35M sq mi)" showed both figures whatever the
+     setting). The facts boxes abbreviate large figures that way; without the suffix the run stopped at "3.5" and the unit never followed it. */
+  const U_NW = "(?:\\d[\\d.,]*(?:[KMB](?![A-Za-z]))?|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|half)";
   const U_NUM = "(?:" + U_NW + "(?:\\s+(?:hundred|thousand|million|billion|trillion))?)";
   // `by` joins the two figures of a plan or a court ("54 by 27 metres"), so the run has to survive it or
   // U_CONV_RX starts at the SECOND number and imperial mode renders "54 by 177 by 89 feet"
