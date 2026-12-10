@@ -15121,7 +15121,17 @@ window.GLOSSARY = {
 "Po_(river)": "",
 "Sextus_Pomponius": "",
 "Strait_of_Sicily": "",
-"Yuelu_Academy_Qin_slips": ""
+"Yuelu_Academy_Qin_slips": "",
+"Celts": "",
+"Ischia": "",
+"Lex_Roscia": "",
+"Magda_Goebbels": "",
+"Meuse": "",
+"Ourthe": "",
+"Reich_Ministry_of_Public_Enlightenment_and_Propaganda": "",
+"Rhenish_Massif": "",
+"Semois": "",
+"Strait_of_Messina": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22328,7 +22338,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Institutes_(Justinian)": "533 CE",
 "King_Zhuangxiang_of_Qin": "r. 250–247 BCE",
 "Sextus_Pomponius": "2nd century CE",
-"Yuelu_Academy_Qin_slips": "3rd century BCE"
+"Yuelu_Academy_Qin_slips": "3rd century BCE",
+"Lex_Roscia": "49 BCE",
+"Magda_Goebbels": "1901–1945",
+"Reich_Ministry_of_Public_Enlightenment_and_Propaganda": "1933–1945"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32545,7 +32558,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mercury_(element)": ["mercury"],
 "Oenotrians": ["Oenotria"],
 "Po_(river)": ["river Po","River Po","Po river","Po River"],
-"Yuelu_Academy_Qin_slips": ["Yuelu manuscripts"]
+"Yuelu_Academy_Qin_slips": ["Yuelu manuscripts"],
+"Magda_Goebbels": ["Magda"],
+"Meuse": ["river Meuse"],
+"Reich_Ministry_of_Public_Enlightenment_and_Propaganda": ["Propaganda Ministry","minister for propaganda"],
+"Rhenish_Massif": ["Rhenish massif"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -48007,7 +48024,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Po_(river)": ["place","geography","river","italy","rome"],
 "Sextus_Pomponius": ["person","law","history","rome","literature"],
 "Strait_of_Sicily": ["place","geography","sea","strait","mediterranean"],
-"Yuelu_Academy_Qin_slips": ["text","law","history","china","qin dynasty"]
+"Yuelu_Academy_Qin_slips": ["text","law","history","china","qin dynasty"],
+"Celts": ["people","history","europe","iron age","gaul"],
+"Ischia": ["island","geography","italy","volcano","greek colonisation"],
+"Lex_Roscia": ["law","politics","history","rome","italy"],
+"Magda_Goebbels": ["person","politics","history","germany","nazi germany"],
+"Meuse": ["river","geography","france","belgium","netherlands"],
+"Ourthe": ["river","geography","belgium","ardennes"],
+"Reich_Ministry_of_Public_Enlightenment_and_Propaganda": ["institution","propaganda","politics","history","germany","nazi germany"],
+"Rhenish_Massif": ["mountain range","geography","geology","germany","ardennes"],
+"Semois": ["river","geography","belgium","france","ardennes"],
+"Strait_of_Messina": ["strait","geography","italy","sicily","mediterranean"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
