@@ -87,7 +87,7 @@ noClass.length ? bad("every row's item carries classes", noClass.slice(0, 5).joi
 {
   const spec = B.loadSpec().rows || {}, ov = B.loadYears();
   const shape = (y) => Array.isArray(y) && y.length === 2 && y.every((v) => v === null || (Number.isInteger(v) && v !== 0)) && (y[0] !== null || y[1] !== null) && (y[0] === null || y[1] === null || y[0] <= y[1]);
-  let PYR = null; try { PYR = B.placeYears(rows.map((r) => ({ id: r.id, kind: r.kind, sub: r.sub || "", qid: r.qid, years: (spec[r.id] && spec[r.id].years) || null })), cache, ov); } catch (e) { bad("the years generate (place-years.json is well-formed)", e.message); }
+  let PYR = null; try { PYR = B.placeYears(rows.map((r) => ({ id: r.id, kind: r.kind, sub: r.sub || "", qid: r.qid, years: (spec[r.id] && spec[r.id].years) || null })), cache, ov, B.loadSecond()); } catch (e) { bad("the years generate (place-years.json is well-formed)", e.message); }
   if (PYR) {
     const wrong = [];
     for (const r of rows) {
@@ -100,8 +100,18 @@ noClass.length ? bad("every row's item carries classes", noClass.slice(0, 5).joi
     for (const [id, y] of Object.entries(side)) { if (!gzId.has(id) || !/^city:/.test(id)) wrong.push(id + " is not a gazetteer settlement"); else if (!shape(y)) wrong.push(id + " is not [from, to]"); else if (JSON.stringify(y) !== JSON.stringify(PYR.gaz[id] || null)) wrong.push(id + " differs from the build"); }
     for (const id of Object.keys(PYR.gaz)) if (!side[id]) wrong.push(id + " is missing from the side table");
     if (JSON.stringify(P.table.tradition || []) !== JSON.stringify(PYR.tradition)) wrong.push("the tradition list differs");
-    const unsourced = Object.entries(ov).filter(([, o]) => (o.drop ? !o.note : !/^https?:\/\/\S+$/.test(String(o.source || "")) || !o.checked)).map(([q]) => q);
+    if (JSON.stringify(P.table.how || {}) !== JSON.stringify(PYR.how)) wrong.push("the `how` codes differ");
+    if (JSON.stringify(P.table.attested || []) !== JSON.stringify(PYR.attested)) wrong.push("the attested list differs");
+    const unsourced = Object.entries(ov).filter(([, o]) => (o.drop || o.second ? !o.note : !/^https?:\/\/\S+$/.test(String(o.source || "")) || !o.checked)).map(([q]) => q);
     wrong.length ? bad("every years entry is generated or overridden, [from, to] with from ≤ to", wrong.length + ": " + wrong.slice(0, 5).join("; ")) : ok("every years entry is generated or overridden, [from, to] with from ≤ to", rows.filter((r) => r.years).length + " rows, " + Object.keys(side).length + " gazetteer settlements, " + PYR.tradition.length + " traditional");
+    /* THE SECOND SOURCES (2026-12-06): place-dates.json is exactly what build-place-dates.js generates from the cards, the Wikidata cache and the Pleiades cache
+       (so a card dated before a place's second-source start, or a changed founding row, cannot go unseen), and every start it gives stands in no linked card's way */
+    try {
+      const D = require("./build-place-dates.js"), g = D.generate(), have = fs.existsSync(D.TARGET) ? fs.readFileSync(D.TARGET, "utf8") : "";
+      have === g.body ? ok("place-dates.json (the second sources of a first year) is in step with the cards and the caches", JSON.stringify(g.t.counts)) : bad("place-dates.json (the second sources of a first year) is in step with the cards and the caches", "it lags — run: node .claude/atlas-build/build-place-dates.js --install && node .claude/atlas-build/build-places.js --install");
+      const hdr = JSON.parse((/^\/\* sources: (.*) \*\/$/m.exec(fs.readFileSync(B.TARGET, "utf8")) || [0, "[]"])[1]), lic = g.t.counts.pleiades && !hdr.some((x) => x.id === "pleiades-places" && x.licence === "CC-BY-3.0" && x.sha256);
+      lic ? bad("a Pleiades start is credited in the file's sources header (CC BY 3.0, the dump's sha256)", "no pleiades-places source") : ok("a Pleiades start is credited in the file's sources header (CC BY 3.0, the dump's sha256)", g.t.counts.pleiades + " starts");
+    } catch (e) { bad("place-dates.json generates", e.message); }
     unsourced.length ? bad("every override carries a source URL and the day it was checked (a drop: a note)", unsourced.join(", ")) : ok("every override carries a source URL and the day it was checked (a drop: a note)", Object.keys(ov).length + " overrides");
   }
 }

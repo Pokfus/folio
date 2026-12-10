@@ -55,6 +55,12 @@ const prow = new Map(P.rows.map((r) => [r[0], { id: r[0], name: r[1], kind: r[2]
 const gazByName = (n) => { const r = G.rows.find((x) => x[1] === n && /^city:/.test(x[0])); return r ? { id: r[0], name: r[1], at: r[gcol("at")] } : null; };
 const AMRITSAR = gazByName("Amritsar"), PETERSBURG = gazByName("Saint Petersburg"), ROME = gazByName("Rome");
 const TEMPLE = [...prow.values()].find((r) => r.name === "Golden Temple");
+/* THE SECOND SOURCES (2026-12-06): a place Wikidata dates no beginning of, whose start is its own card's founding row (code c), Wikidata's
+   construction or earliest written record (b, s, w) or Pleiades' minDate (p) — picked from the data: a site or a town of places.js that is
+   no battle, begins in a year the rail reaches and has no end, the well-known ones first */
+const HOW = P.how || {}, linkedIds = new Set(CP.ids);
+const secondPick = (codes) => { const c = [...prow.values()].filter((r) => codes.includes(HOW[r.id]) && linkedIds.has(r.id) && r.sub !== "battle" && r.years && r.years[0] != null && r.years[1] == null && r.years[0] > -3000 && r.years[0] <= 1900 && r.years[0] !== 1); const want = ["Timbuktu", "Elmina", "Great Zimbabwe", "Persepolis", "Tikal", "Abomey", "Murom"]; return c.find((r) => want.includes(r.name)) || c[0] || null; };
+const SECOND_CARD = secondPick(["c"]), SECOND_ATT = secondPick(["p", "w"]);
 const battles = (CP.battles || []).map((b) => ({ card: b[0], place: CP.ids[b[1]], y0: b[2], y1: b[3], name: b[4] }));
 const PICK = battles.find((b) => b.y0 === b.y1 && prow.has(b.place) && prow.get(b.place).kind === "site" && prow.get(b.place).sub !== "battle" && battles.filter((o) => o.place === b.place).length === 1);
 
@@ -114,6 +120,21 @@ const PRESENT = new Date().getUTCFullYear();
     for (const [city, km] of [[AMRITSAR, 1], [PETERSBURG, 1], [ROME, 2]]) { s = await view(page, PRESENT, city.at, km); check(`${PRESENT}: ${city.name} is marked`, cityShown(s, city)); }
     s = await view(page, PRESENT, AMRITSAR.at, 1);
     check(`${PRESENT}: the Golden Temple is marked (itself or in Amritsar's stack)`, s.marks.some((m) => m.id === TEMPLE.id || (m.members || []).includes(TEMPLE.id)));
+
+    console.log("\n\x1b[1m2b  a start from a second source\x1b[0m");
+    check("places.js codes every start that is not Wikidata's inception, and lists the attested ones", Object.keys(HOW).length > 0 && (P.attested || []).every((id) => /^[wp]$/.test(HOW[id])), Object.keys(HOW).length + " coded, " + (P.attested || []).length + " attested");
+    check("a place dated by its own card's founding row was found in the data", !!SECOND_CARD, SECOND_CARD ? SECOND_CARD.name + " from " + SECOND_CARD.years[0] : "");
+    check("a place dated by a first attestation (Pleiades or Wikidata's earliest written record) was found in the data", !!SECOND_ATT && (P.attested || []).includes(SECOND_ATT.id), SECOND_ATT ? SECOND_ATT.name + " from " + SECOND_ATT.years[0] + " (" + HOW[SECOND_ATT.id] + ")" : "");
+    for (const pk of [SECOND_CARD, SECOND_ATT]) {
+      if (!pk) continue;
+      const y0 = pk.years[0], before = y0 - 1 === 0 ? -1 : y0 - 1, shown = (st) => st.marks.some((m) => m.id === pk.id || (m.members || []).includes(pk.id)) || st.labels.some((l) => l.id === pk.id);
+      s = await view(page, before, pk.at, 0.3);
+      check(`${pk.name} (${HOW[pk.id]}): the year before its start (${before}) it is not marked, not named, not in the keyboard list`, s.year === before && !shown(s) && !s.keys.some((k) => k.id === pk.id), JSON.stringify(s.marks.filter((m) => m.id === pk.id).map((m) => m.id)));
+      s = await view(page, y0, pk.at, 0.3);
+      check(`${pk.name}: in its first year (${y0}) it is marked`, s.year === y0 && shown(s), s.marks.length + " marks in view");
+      s = await view(page, PRESENT, pk.at, 0.3);
+      check(`${pk.name}: ${PRESENT}, it is marked`, shown(s));
+    }
 
     console.log("\n\x1b[1m3  a battle in its year: " + PICK.name + ", " + PICK.y0 + "\x1b[0m");
     const Y = PICK.y0, bid = "btl:" + PICK.place + ":" + Y;
