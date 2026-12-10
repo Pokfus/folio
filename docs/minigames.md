@@ -1120,3 +1120,13 @@ Re-run after touching `PAGES.whoisthis`, `whoIsThisPool`, `whoIsThisDecoys` or `
   not per scope). If it ever starves, the placard says so; there is no fallback to rating 2. `test-minigames.js`'s `[ct]`
   check re-derives the bar as 1.
 - **Every authored pool is editable in Admin → Minigames** — see `docs/admin-editor.md` "Admin → Minigames".
+
+## What year? and Who is this? are dormant (2026-12-10, on request)
+
+> "Remove the 'Who is this?' and 'What year' minigames."
+
+- Done with the one switch: `"whatyear"` and `"whoisthis"` added to `DORMANT_GAMES`. Four games stay in play (Find it, Common
+  Thread, How far?, What share?), so the sweep and the chest ask for four. Pages, pools (`whatyear.js`, `whoisthis.js`,
+  `build-whoisthis.js --check` in CI), names, meta and admin editing stay; reviving either is deleting its key again.
+- `test-minigames.js` plays What year? revived (its `revive` patch) and lists both in section 3a; `test-whoisthis.js` serves
+  `app.js` with `"whoisthis"` taken out of the list (so its tile check runs on the revived grid).

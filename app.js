@@ -2280,7 +2280,9 @@
      (The three dormant before this — picture, challenge, whatlang — are not in the grid's order and so also need a tile and a `valid`
      row back; see their notes above.) docs/minigames.md "Dormant games are one switch". */
   const DAILY_GAMES_ALL = ["chrono", "truefalse", "whosaid", "findit", "thread", "crossword", "whatyear", "howfar", "pie", "whoisthis"];
-  const DORMANT_GAMES = ["picture", "challenge", "whatlang", "chrono", "truefalse", "whosaid", "crossword"];
+  /* WHAT YEAR? AND WHO IS THIS? ARE DORMANT (2026-12-10, on request: "Remove the 'Who is this?' and 'What year' minigames") — the one
+     switch above; their pages, pools (whatyear.js, whoisthis.js) and admin editing stay. */
+  const DORMANT_GAMES = ["picture", "challenge", "whatlang", "chrono", "truefalse", "whosaid", "crossword", "whatyear", "whoisthis"];
   const DAILY_GAMES = DAILY_GAMES_ALL.filter((k) => DORMANT_GAMES.indexOf(k) < 0);
   function gameDormant(key) { return DORMANT_GAMES.indexOf(key) >= 0; }
   /* ---------- THE GAMES ARCHIVE (Nov 2026, on request: admins may play any past day's draw) ----------
@@ -13696,6 +13698,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Breasted. It reads 6.73:1 on the tightest light paper. (A plum first taken for this row stood 9.2 from Petrie's
      tales, placed the same day.) */
   "James Henry Breasted": "#06451E",
+  /* Dec 2026, adding Maspero's Popular Stories of Ancient Egypt, measured as the rows above (CIE76 over L 12.3–47.8,
+     chroma 18–85, 4.5:1 on the tightest light paper, #CBC9BF; a sweep of the cube at a step of 3 against the 142 inks
+     placed, the blue-violets left out as the generic `--tile` fallback). THE EURIPIDES TEST: held 25 or more from the
+     books read beside this one — Petrie's Egyptian Tales, Erman, Breasted, the Book of the Dead, Ptahhotep and
+     Herodotus — the sweep's best still stands: this deep brick red, 10.9 from Livy, 11.1 from Turner and 11.3 from
+     Descartes, none read beside Maspero; Erman stands 40.5 off, the Book of the Dead 47.8, Petrie 48.6, Breasted 66.7,
+     Ptahhotep 68.8, Herodotus 76.6. It reads 5.77:1 on the tightest light paper. */
+  "Gaston Maspero": "#7E271B",
   /* Nov 2026, adding Bradford's Of Plymouth Plantation, measured as the rows above (CIE76 over L 12.3–47.8, chroma
      18–85, 4.5:1 on all forty-three light papers, cards and second papers; a sweep of the cube at a step of 3
      against the 94 colours placed, which tops out at 13.8). THE EURIPIDES TEST: the sweep's best is this dark
@@ -13950,6 +13960,35 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      EURIPIDES TEST: held 19 or more from the books read beside it (Columbus, Las Casas): this near-black plum stands
      11.3 from its nearest, Petrie's Egyptian Tales, 20.4 from the nearer companion, and reads 9.81:1. */
   "Bernal Díaz del Castillo": "#2C1930",
+  /* Dec 2026, adding Kropotkin's Memoirs and Gogol's Dead Souls: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85,
+     4.5:1 on all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 142
+     inks above: Kropotkin's violet 10.6 from its nearest, 5.56:1 on the tightest light paper; Gogol's plum, taken next
+     with Kropotkin's counted, 10.5 from its nearest, 6.21:1. */
+  "Peter Kropotkin": "#563F60",
+  "Nikolai Gogol": "#662667",
+  /* Dec 2026, adding Reed's Ten Days That Shook the World, Herzen's My Past and Thoughts and Herberstein's Notes upon
+     Russia together: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on both tightest light papers,
+     #CBC9BF and #DAD8CF), maximising the CIE76 distance from the 144 inks above, each placed before the next is swept.
+     THE EURIPIDES TEST: held 19 or more from the Russian books read beside them (the Primary Chronicle, the Chronicle of
+     Novgorod, Tolstoy, Kropotkin, Gogol) and from one another. Re-swept on merging with Kropotkin, Gogol and Maspero,
+     which had taken the first picks. Reed's dark green stands 10.4 from its nearest, 41.4 from Tolstoy, and reads 7.55:1;
+     Herzen's brown 10.5 from its nearest, 22.4 from Tolstoy, 29.0 from the Primary Chronicle, and reads 6.21:1;
+     Herberstein's blue 10.2 from its nearest, 20.2 from Kropotkin, and reads 5.00:1. */
+  "John Reed": "#023C25",
+  "Alexander Herzen": "#66321C",
+  "Sigismund von Herberstein": "#2C4F7E",
+  /* Dec 2026, adding the Tale of Igor's Campaign, Avvakum's Life and Kliuchevsky's History of Russia: the Xunzi's sweep
+     (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on both tightest light papers, #CBC9BF and #DAD8CF), maximising the
+     CIE76 distance from the inks above, each taken with the one before it counted. THE EURIPIDES TEST: each is held 19
+     or more from the Russian books read beside it (the Primary Chronicle, the Chronicle of Novgorod, Tolstoy, Custine,
+     Kropotkin, Gogol, Reed, Herzen, Herberstein) and from the other two. Re-swept on merging with Reed, Herzen and
+     Herberstein: Avvakum's first pick, a slate blue, stood 2.6 from Herberstein's. Igor's dark wine (keyed by id, the
+     poem being anonymous) stands 10.6 from its nearest, 24.0 from the nearest Russian book, and reads 8.79:1;
+     Kliuchevsky's forest green 10.5 from its nearest, 21.2 from the nearest Russian book (Reed), 4.95:1; Avvakum's red
+     10.4 from its nearest, Descartes, 24.2 from Herzen, 25.2 from Igor, and reads 6.87:1. */
+  "igor-tale": "#57002A",
+  "Avvakum Petrov": "#78061A",
+  "Vasily Kliuchevsky": "#215A24",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. A scripture
@@ -20125,6 +20164,89 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "The_Valley,_Anguilla"],
     },
     {
+      id: "breasted-religion-and-thought",
+      title: "Development of Religion and Thought in Ancient Egypt",
+      subtitle: "Lectures Delivered on the Morse Foundation at Union Theological Seminary",
+      author: "James Henry Breasted",
+      /* the Morse Lectures; the preface is dated April 1912 and Scribner printed them that year. A modern scholar's
+         book about the ancient texts, so it is shelved at 1912, not at the texts' dates. */
+      written: "1912",
+      year: 1912,
+      added: "2026-12-10",
+      tradition: "Egypt and Mesopotamia",
+      form: "Scripture and religion",
+      edition: "Development of Religion and Thought in Ancient Egypt, Lectures Delivered on the Morse Foundation at " +
+        "Union Theological Seminary, Charles Scribner's Sons, New York, 1912",
+      /* US public domain (published 1912); Breasted d. 1935, so life plus a hundred runs to the end of 2035 — stated. */
+      rights:
+        "Public domain in the United States: James Henry Breasted published these lectures in New York in 1912. " +
+        "Breasted died in 1935, so the book also cleared the author's life plus seventy years in 2005; where the term " +
+        "is life plus a hundred it remains in copyright until the end of 2035. The Egyptian texts he translates are " +
+        "ancient. The preface, the footnotes and the index are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/developmentofrel00brea",
+      /* NO TRANSCRIPTION EXISTS: read off three OCRs of the 1912 printing and voted word by word (the `ocrvote`
+         layout, .claude/ocr-vote.js, with `figNote` for its footnotes). NO `origLang`: Breasted's English alone. One
+         tab per lecture, titled by the lecture's printed head. */
+      chapterWord: "Lecture",
+      count: 10,
+      total: 10,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered front matter and all ten lectures (book-gloss-sweep,
+         204 keys, Dec 2026). The GREEKS are the ancient people, PALESTINE, the SUDAN and the SOMALI coast ancient lands,
+         as in the Ancient Records row; Geb "the EARTH-god", "the Two TRUTHS", "TASTE, Knowledge, and Righteousness" (Hu and
+         Sia), a WOLF-god and a DOG- or Jackal-god are titles and epithets; the FEUDAL Age is Breasted's name for the Middle
+         Kingdom; the CAESARS are the Roman emperors; SATIS is the goddess, YEMEN the god Yemen-kau, and the ARABIAN Nights
+         the tales. */
+      glossOff: ["Greece", "State_of_Palestine", "Sudan", "Somalia", "Earth", "Truth", "Taste", "Wolf", "Dog", "Feudalism",
+        "Julius_Caesar", "Sati_(practice)", "Yemen", "Arabian_Peninsula"],
+    },
+    {
+      id: "maspero-popular-stories",
+      title: "Popular Stories of Ancient Egypt",
+      author: "Gaston Maspero",
+      /* Dated, as Erman's anthology is, by the scholar's book and not by the papyri: Les Contes populaires de l'Égypte
+         ancienne first appeared in 1882, and this translation of 1915 is its last revision. */
+      written: "1882–1915",
+      year: 1882,
+      added: "2026-12-10",
+      tradition: "Egypt and Mesopotamia",
+      form: "Tales and fiction",
+      translator: "Mrs. C. H. W. Johns",
+      edition: "H. Grevel & Co., London, and G. P. Putnam's Sons, New York, 1915 (from the fourth French edition, revised by Maspero)",
+      /* US public domain (published 1915); Maspero d. 1916. The book gives the translator no dates, so no life-plus
+         term is claimed for the translation. */
+      rights:
+        "Public domain in the United States: this translation was published in London and New York in 1915. Gaston " +
+        "Maspero died in 1916, so his French original is out of copyright everywhere. The book names its translator only " +
+        "as Mrs. C. H. W. Johns and does not give her dates. The stories themselves are between two and four thousand " +
+        "years old. The translator's preface, the footnotes and the indexes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/bwb_KV-267-797",
+      /* NO TRANSCRIPTION EXISTS: read off three OCRs of the 1915 printing and voted word by word (the `ocrvote`
+         layout, .claude/ocr-vote.js). NO `origLang`: the French is not shelved. One tab per story as the contents list
+         them; each cycle is one tab, its parts under their own heads. */
+      chapterWord: "Story",
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered front matter and all twenty chapters (book-gloss-sweep,
+         239 keys, Dec 2026). The GREEKS and the ETHIOPIANS are ancient peoples, as in Breasted's rows; PARIS, the ACADEMY, the
+         PRINTING Press and the Muse (Musée) stand in bibliographies; the ARABIAN Nights are the tales and the Arabian GULF the
+         Red Sea; "the Regent of the EARTH", "the Lady of PESTILENCE" and "TRUTH frequently suffered" are a title, an epithet
+         and an abstraction; Asien und EUROPA is a book, the Old Egyptian Stories a title, the PENINSULA the Sinaitic one; the
+         CAESARS are the emperors, the Saites the people of Sais, SAKA a town, SATI the name read in a papyrus, D. A. SPERANSKY
+         a translator, CONSOLIDATION a calendar's rubric; LEUCIPPUS, CLEOPATRA and ANTIPATER are romance characters; GREAT
+         BRITAIN is Roman Britain. */
+      glossOff: ["Greece", "Ethiopia", "Paris", "Academy", "Printing_press", "Muses", "Arabian_Peninsula", "Persian_Gulf",
+        "Earth", "Epidemic", "Truth", "Europa_(moon)", "Old_Egyptian", "Peninsula", "Julius_Caesar", "Salitis",
+        "Indo-Scythians", "Sati_(practice)", "Mikhail_Speransky", "Memory_consolidation", "Leucippus", "Cleopatra_VII",
+        "Antipater", "Great_Britain"],
+      count: 20,
+      total: 20,
+      parts: [
+        { n: 1, label: "Introduction", note: "Maspero on the stories as literature" },
+        { n: 2, label: "Complete Stories", note: "12 — the Two Brothers to the cycle of Petubastis" },
+        { n: 3, label: "Fragments", note: "7 — an introductory note and six fragments" },
+      ],
+    },
+    {
       id: "xunzi",
       title: "Xunzi",
       subtitle: "The Works of Hsüntze",
@@ -20346,6 +20468,93 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 1, label: "Volume I", note: "Ems, Berlin, the Baltic and St Petersburg" },
         { n: 2, label: "Volume II", note: "Peterhoff, Petersburg and the road to Moscow" },
         { n: 3, label: "Volume III", note: "Moscow, the Volga, Nijni-Novgorod and the return" },
+      ],
+    },
+    {
+      id: "igor-tale",
+      title: "The Tale of Igor's Campaign",
+      subtitle: "The Tale of the Armament of Igor, A.D. 1185: A Russian Historical Epic",
+      /* ANONYMOUS. Keyed for colour by id — see bookColor. */
+      author: "Unknown",
+      /* the campaign of 1185; the poem speaks of Yaroslav of Galicia (died 1187) as living */
+      written: "c. 1185–1187",
+      year: 1185,
+      added: "2026-12-10",
+      tradition: "Medieval Europe",
+      form: "Epic and poetry",
+      translator: "Leonard A. Magnus",
+      edition: "The Tale of the Armament of Igor, A.D. 1185: A Russian Historical Epic, edited and translated by Leonard A. Magnus, with revised Russian text, translation, notes, introduction and glossary, Oxford University Press, London, 1915",
+      rights:
+        "Public domain. The poem is anonymous and of the 12th century. Leonard A. Magnus's translation was published in " +
+        "London in 1915, and Magnus died in 1924, so it is in the public domain in the United States and in countries " +
+        "where copyright lasts for the author's life plus 70 years or less.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/taleofarmamentof00magnuoft",
+      /* NO TRANSCRIPTION EXISTS: three OCRs of the 1915 printing voted word by word (`ocrvote`). Magnus's three parts.
+         NO `origLang`: no scan reads the facing Russian reliably. */
+      chapterWord: "Part",
+      count: 3,
+      total: 3,
+    },
+    {
+      id: "avvakum-life",
+      title: "The Life of the Archpriest Avvakum",
+      subtitle: "By Himself",
+      author: "Avvakum Petrov",
+      /* Mirsky's preface: the Life "is dated, from internal evidence, 1672 or 1673" */
+      written: "c. 1672–1673",
+      year: 1672,
+      added: "2026-12-10",
+      tradition: "Renaissance and early modern",
+      form: "Travel and memoir",
+      translator: "Jane Harrison and Hope Mirrlees",
+      edition: "The Life of the Archpriest Avvakum by Himself, translated from the seventeenth-century Russian by Jane Harrison and Hope Mirrlees, with a preface by Prince D. S. Mirsky, Leonard and Virginia Woolf at the Hogarth Press, London, 1924",
+      /* A LIMIT TO STATE: published 1924 (public domain in the United States); Mirrlees died in 1978. */
+      rights:
+        "Public domain in the United States, with one limit. Avvakum wrote his Life in the 1670s. Jane Harrison and Hope " +
+        "Mirrlees's translation, with D. S. Mirsky's preface, was published by the Hogarth Press in London in 1924, and is " +
+        "in the public domain in the United States as a work published before 1931. Jane Harrison died in 1928 and Mirsky " +
+        "in 1939, but Hope Mirrlees lived until 1978, so the translation remains in copyright until the end of 2048 in " +
+        "countries that protect a work for seventy years after its author's death. The dedication, Mirsky's chronological " +
+        "table and the translators' footnotes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/bwb_C0-ARS-081",
+      /* NO TRANSCRIPTION EXISTS: the one open scan of the 1924 printing, read off its OCR (`ocrvote` with a single
+         witness). Mirsky's preface, then the Life in five parts that are Folio's, at the turns of the story. */
+      chapterWord: "Part",
+      count: 6,
+      total: 6,
+    },
+    {
+      id: "kliuchevsky-history-of-russia",
+      title: "A History of Russia",
+      subtitle: "Volumes I–III",
+      author: "Vasily Kliuchevsky",
+      /* the first three parts of his Course of Russian History, printed in Moscow in 1904, 1906 and 1908 */
+      written: "1904–1908",
+      year: 1904,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "History",
+      translator: "C. J. Hogarth",
+      edition: "A History of Russia, by V. O. Kluchevsky, late professor of Russian history in the University of Moscow, translated by C. J. Hogarth, volumes I–III, J. M. Dent & Sons, London, and E. P. Dutton & Co., New York, 1911–1913",
+      rights:
+        "Public domain. Vasily Kliuchevsky died in 1911. C. J. Hogarth's translation of the first three volumes of his " +
+        "Course of Russian History was published in London in 1911, 1912 and 1913, and Hogarth died in 1945, so it is in " +
+        "the public domain in the United States and in countries where copyright lasts for the author's life plus 70 years " +
+        "or less. The footnotes and the index are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/AHistoryOfRussiaVolI",
+      /* NO TRANSCRIPTION EXISTS: two or three OCRs of each volume voted word by word (`ocrvote`, `ocr.volumes`). Volume IV
+         has no scan on the Internet Archive and volume V (1931) is not yet public domain in the United States. The tab
+         carries the first topic of each chapter's printed argument, shortened. NO `origLang`. */
+      chapterWord: "Chapter",
+      count: 53,
+      total: 53,
+      parts: [
+        { n: 1, label: "Volume I", note: "From the Ancient Chronicle to Novgorod the Great" },
+        { n: 2, label: "Volume II", note: "Muscovy in the 15th and 16th centuries" },
+        { n: 3, label: "Volume III", note: "From the Period of Troubles to Golitzin" },
       ],
     },
     {
@@ -21133,6 +21342,76 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       total: 28,
     },
     {
+      id: "kropotkin-memoirs",
+      title: "Memoirs of a Revolutionist",
+      author: "Peter Kropotkin",
+      written: "1898–1899",
+      year: 1898,
+      added: "2026-12-10",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the Preface of 1906
+      glossUntil: 1906,
+      /* NO `translator`: Kropotkin wrote the book in English. */
+      edition: "Swan Sonnenschein & Co., London, 1906 (the second edition: the text of 1899, with George Brandes's Preface and a Preface to this edition by Kropotkin)",
+      /* Kropotkin died in 1921, Brandes in 1927: free in the US and wherever the term is life plus eighty or less.
+         Gutenberg's ebook 73882. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States and almost everywhere else. Peter Kropotkin wrote the Memoirs in English " +
+        "and published them in 1899; he died in 1921, and George Brandes, whose Preface the edition carries, died in " +
+        "1927. The text is Project Gutenberg's transcription of the London edition of 1906.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/73882",
+      /* NO `origLang`: the book is English. Sixty-eight sections — Kropotkin's note of 1899, Brandes's Preface, the
+         Preface of 1906 and the sixty-five sections of the six Parts, which restart at I in each Part. */
+      chapterWord: "Section",
+      count: 68,
+      total: 68,
+      parts: [
+        { n: 1, label: "Prefaces", note: "Kropotkin's note of 1899, Brandes, the Preface of 1906" },
+        { n: 2, label: "Part First: Childhood", note: "10 sections — Moscow, the household, the serfs" },
+        { n: 3, label: "Part Second: The Corps of Pages", note: "9 — St. Petersburg, the emancipation of 1861" },
+        { n: 4, label: "Part Third: Siberia", note: "8 — Irkútsk, the Amúr, the expeditions" },
+        { n: 5, label: "Part Fourth: St. Petersburg—First Journey to Western Europe", note: "16 — the Jura, the circle of Tchaykóvsky, the arrest" },
+        { n: 6, label: "Part Fifth: The Fortress—The Escape", note: "5" },
+        { n: 7, label: "Part Sixth: Western Europe", note: "17 — Switzerland, France, Clairvaux, England" },
+      ],
+    },
+    {
+      id: "gogol-dead-souls",
+      title: "Dead Souls",
+      subtitle: "Мёртвые души",
+      author: "Nikolai Gogol",
+      written: "1835–1852",
+      year: 1835,
+      added: "2026-12-10",
+      tradition: "Enlightenment and revolution",
+      form: "Tales and fiction",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Gogol's death
+      glossUntil: 1852,
+      translator: "C. J. Hogarth",
+      edition: "Translated by C. J. Hogarth, Everyman's Library, J. M. Dent & Sons, London, and E. P. Dutton, New York, 1915",
+      /* Public domain in the US (first published 1915) and wherever the term is life plus seventy or less: Hogarth died
+         in 1942 or 1945. Gutenberg's ebook 1081. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States. Nikolai Gogol died in 1852, so the novel itself has long been out of " +
+        "copyright. C. J. Hogarth's English translation was first published in Everyman's Library in 1915, before " +
+        "1931, and Hogarth died in 1945 at the latest, so it is also out of copyright where copyright lasts for the " +
+        "translator's life plus seventy years or less. The text is Project Gutenberg's transcription.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/1081",
+      /* NO `origLang`: no Russian column. Sixteen tabs: Gogol's Preface of 1846, the eleven chapters of Part I and the
+         four that survive of Part II. */
+      chapterWord: "Chapter",
+      count: 16,
+      total: 16,
+      parts: [
+        { n: 1, label: "Author's Preface", note: "to the second edition, 1846" },
+        { n: 2, label: "Part I", note: "11 chapters — the town of N., the five landowners" },
+        { n: 3, label: "Part II", note: "4 chapters, unfinished — Tientietnikov, Kostanzhoglo, Khlobuev" },
+      ],
+    },
+    {
       id: "thoreau-civil-disobedience",
       title: "Civil Disobedience",
       /* The title the essay was first printed under; "Civil Disobedience" is the reprint's of 1866. */
@@ -21254,6 +21533,105 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 2, label: "The Battle of Poitiers", note: "1356: the battle and King John taken" },
         { n: 3, label: "Wat Tyler's Rebellion", note: "1381: the Peasants' Revolt in Kent, Essex and London" },
         { n: 4, label: "The Battle of Otterburn", note: "1388: Douglas and Percy on the Border" },
+      ],
+    },
+    {
+      id: "reed-ten-days",
+      title: "Ten Days That Shook the World",
+      author: "John Reed",
+      written: "1918",
+      year: 1918,
+      added: "2026-12-10",
+      tradition: "Enlightenment and revolution",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the Preface, 1 January 1919
+      glossUntil: 1919,
+      /* NO `translator`: written in English. */
+      edition: "Boni and Liveright, New York, 1919",
+      /* Reed d. 1920; Gutenberg 3076's etext, corrected word by word against Wikisource's proofread transcription of
+         the 1919 printing (109 rows). See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. John Reed published Ten Days That Shook the World in New York in 1919 and died " +
+        "in 1920. The text is Project Gutenberg's transcription of the book, corrected against Wikisource's " +
+        "proofread transcription of the first edition (Boni and Liveright, 1919).",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/3076",
+      /* NO `origLang`. The Preface, the Notes and Explanations and the twelve chapters, then Reed's Appendix as
+         twelve sections, one per chapter. */
+      chapterWord: "Section",
+      count: 26,
+      total: 26,
+      parts: [
+        { n: 1, label: "The Book", note: "The Preface, the Notes and Explanations, and chapters I–XII: Petrograd and Moscow, September–November 1917" },
+        { n: 2, label: "Appendix", note: "The documents and notes for each chapter in turn: proclamations, decrees, speeches, election returns" },
+      ],
+    },
+    {
+      id: "herzen-my-past-and-thoughts",
+      title: "My Past and Thoughts",
+      subtitle: "The Memoirs of Alexander Herzen",
+      author: "Alexander Herzen",
+      translator: "Constance Garnett",
+      written: "1852–1868",
+      year: 1852,
+      added: "2026-12-10",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      // the last year the TEXT may name: the latest pieces are of 1868, the Russian editors' notes of 1921
+      glossUntil: 1921,
+      edition: "The Authorised Translation, Alfred A. Knopf, New York, 1924–1928 (six volumes)",
+      /* Herzen d. 1870, Garnett d. 1946; Gutenberg's six ebooks of the Knopf printing. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States and wherever the term is the author's life plus 70 years. Alexander " +
+        "Herzen died in 1870; Constance Garnett's translation was published in New York in 1924–1928, and she died " +
+        "in 1946. The text is Project Gutenberg's transcription of the six volumes.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/76599",
+      /* NO `origLang`: no Russian text is shipped. Every chapter and piece of Garnett's six volumes, in order. */
+      chapterWord: "Section",
+      count: 77,
+      total: 77,
+      parts: [
+        { n: 1, label: "Part I: Nursery and University", note: "1812–1835: childhood in Moscow, Ogaryov, Moscow University" },
+        { n: 2, label: "Part II: Prison and Exile", note: "1834–1838: arrest, the investigation, exile to Perm, Vyatka and Vladimir" },
+        { n: 3, label: "Part III: Vladimir on the Klyazma", note: "1838–1839: Natalie, the elopement and the first years of marriage" },
+        { n: 4, label: "Part IV: Moscow, Petersburg and Novgorod", note: "1840–1847: the Westerners and the Slavophils, a second exile, his father's death" },
+        { n: 5, label: "Part V: Before the Revolution and After It", note: "1847–1852: Paris, Italy, the revolution of 1848, Switzerland, Proudhon, the coup d'état" },
+        { n: 6, label: "Part V: Russian Shadows", note: "Two portraits of Russians abroad: N. I. Sazonov and the Engelsons" },
+        { n: 7, label: "Part V: A Family Drama", note: "1848–1852: Natalie, Herwegh, the shipwreck and her death, with letters" },
+        { n: 8, label: "Part V: England", note: "1852–1855: London and its exiles, Mazzini, Kossuth, the Poles, three trials" },
+        { n: 9, label: "Volume V: Later Chapters", note: "Garibaldi in London, the Free Russian Press and The Bell, Bakunin, Venice, France" },
+        { n: 10, label: "Volume VI: Last Pieces", note: "Ends and Beginnings, Princess Dashkov, Bazarov, and the letter to Michelet" },
+      ],
+    },
+    {
+      id: "herberstein-notes-upon-russia",
+      title: "Notes upon Russia",
+      subtitle: "Rerum Moscoviticarum Commentarii",
+      author: "Sigismund von Herberstein",
+      translator: "R. H. Major",
+      written: "1549",
+      year: 1549,
+      added: "2026-12-10",
+      tradition: "Renaissance and early modern",
+      form: "Travel and memoir",
+      // the last year the TEXT may name: Major's notes, 1851–52
+      glossUntil: 1852,
+      edition: "Hakluyt Society, London, 1851–1852 (two volumes)",
+      /* Herberstein d. 1566, Major d. 1891; Wikisource's proofread scan pages, one parse per volume. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Sigismund von Herberstein published the Rerum Moscoviticarum Commentarii in 1549; R. H. Major's " +
+        "translation was published by the Hakluyt Society in 1851–1852, and he died in 1891. The text is Wikisource's " +
+        "proofread transcription of that edition, checked against the scans.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Index:Notes_upon_Russia_(volume_1,_1851).djvu",
+      /* NO `origLang`: no Latin text is shipped. The dedication, the address to the reader and the book's own divisions. */
+      chapterWord: "Section",
+      count: 19,
+      total: 19,
+      parts: [
+        { n: 1, label: "Volume I", note: "The name of Russia and its rulers, the inauguration of the grand dukes, the Church, marriage, war, law and money" },
+        { n: 2, label: "Volume II", note: "The lands of Muscovy, the Tartars, Lithuania, the Frozen Ocean, ambassadors, and Herberstein's own journeys" },
       ],
     },
   ];

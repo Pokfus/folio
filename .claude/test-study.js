@@ -287,6 +287,9 @@ console.log("\n11) the tap rules: what a tap may open (tappableSet)\n");
   const off = AS.flags(idx, st, "full", [info(reader[0]).collId], info), tOff = AS.tappableSet(idx, "full", off);
   check("a collection switched off takes its own places out of the Full set", tOff.size < tF.size && tOff.size === off.size);
   check("an id no card links is in no set (a desert, an ocean, a town with no card)", !tP.has("sea:1159115079") && !tF.has("sea:1159115079") && !tM.has("sea:1159115079") && !tM.has("nothing"));
+  // an UNLINKED state (2026-12-05; history.bin `unlinked`): the page hands its ids as the fourth argument
+  const U = ["pol:parthia"], uP = AS.tappableSet(idx, "personal", fP, U), uF = AS.tappableSet(idx, "full", fF, U), uM = AS.tappableSet(idx, "map", new Map(), U);
+  check("an unlinked state is tappable on the Map and in the Full Atlas, never in Personal; the other ids are as before; still null before the index", uM.has(U[0]) && uF.has(U[0]) && !uP.has(U[0]) && uM.size === tM.size + 1 && uF.size === tF.size + 1 && uP.size === tP.size && AS.tappableSet(null, "map", new Map(), U) === null);
 }
 
 console.log("\n12) city stacks: membership by the registry's parent or the nearest settlement within 3 km, groups within 28 px, never across cities\n");
@@ -426,5 +429,35 @@ console.log("\n14) the labels' text: no parenthetical, two lines past 22 charact
   check("every label text is at most 28 characters a line", changed.every((x) => (x.t.lines ? Math.max(x.t.lines[0].length, x.t.lines[1].length) : x.t.text.length) <= 28 || !/ /.test(x.t.text)));
 }
 
+
+/* PLACES BY YEAR, BATTLES IN THEIR YEAR (2026-12-05; docs/atlas-v2-design.md §7 "Places by year, battles in their year") */
+console.log("\nplaces by year, battles in their year");
+{
+  check("alive: no years is always; a null side is open; the bounds are inclusive (a place founded during the year is there in it)", AS.alive(null, 100) && AS.alive(0, 100) && AS.alive([1574, null], 1574) && !AS.alive([1574, null], 1573) && AS.alive([null, 79], 79) && !AS.alive([null, 79], 80) && AS.alive([-753, null], 100) && !AS.alive([1920, 1939], 1940));
+  check("the battle's saltire is 12 px half-extent, 10 on a phone, times the text scale — about three times a glyph's drawn size at city scale", AS.battleHalf(false) === 12 && AS.battleHalf(true) === 10 && AS.battleHalf(false, 1.5) === 18 && AS.battleHalf(false) / (AS.markHalf(0.3) * AS.markScale("site", "site")) >= 2.9, (AS.battleHalf(false) / (AS.markHalf(0.3) * AS.markScale("site", "site"))).toFixed(2) + " × a site's glyph at 0.3 km/px");
+  check("battlePlace: a battle mark's id gives its place, any other id itself", AS.battlePlace("btl:pl:q568611:-216") === "pl:q568611" && AS.battlePlace("btl:city:1159151593:1527") === "city:1159151593" && AS.battlePlace("pl:q1") === "pl:q1" && AS.battlePlace("stk:city:1:0") === "stk:city:1:0");
+  const cardsFx = [
+    { id: "a-1", places: ["pl:q1"], tags: ["battle"], timeline: { at: "-0216-08-02" }, answer: "Battle of <i>Cannae</i>" },
+    { id: "a-2", places: ["pl:q1", "pol:rome"], tags: ["battle", "war"], timeline: { at: "-0216" }, answer: "Battle of Cannae" },   // the same battle on a second card: one mark
+    { id: "a-3", places: ["city:2"], tags: ["battle"], timeline: { from: "1941-09-08", to: "1944-01-27" }, answer: "siege of Leningrad" },
+    { id: "a-4", places: ["pl:q1"], tags: ["event"], timeline: { at: "0100" }, answer: "not a battle" },               // the kind is not battle
+    { id: "a-5", places: ["pl:q1"], tags: ["battle"], answer: "undated" },                                              // no timeline
+    { id: "a-6", places: ["pl:q1", "city:2"], tags: ["battle"], timeline: { at: "1066" }, answer: "two places" },      // two point places: which one?
+    { id: "a-7", places: ["pol:rome"], tags: ["battle"], timeline: { at: "0009" }, answer: "no point place" },
+  ];
+  const ix = C.indexOf(cardsFx), bt = ix.battles || [];
+  check("build-card-places: a battle row needs the battle kind, a dated timeline and exactly one point place; the name is the answer without markup", bt.length === 3 && JSON.stringify(bt[0]) === JSON.stringify(["a-1", ix.ids.indexOf("pl:q1"), -216, -216, "Battle of Cannae"]) && bt[2][2] === 1941 && bt[2][3] === 1944, JSON.stringify(bt));
+  check("yearOfDate reads a year, a month or a day, BCE with a leading minus, and refuses a year zero", C.yearOfDate("-0490-09") === -490 && C.yearOfDate("0101") === 101 && C.yearOfDate("1944-06-06") === 1944 && C.yearOfDate("0000") === null && C.yearOfDate("soon") === null);
+  check("an index with no battle keeps its old digest (the table is hashed only when there is one)", C.indexOf([{ id: "x-1", places: ["pl:q1"] }]).battles === undefined);
+  const idx = AS.parse(JSON.parse(JSON.stringify(ix)));
+  const infoFx = (cid) => ({ collId: cid === "a-3" ? "ww2" : "rm", coll: "x" });
+  const full = AS.battleMarks(idx, AS.studied(idx, ["a-2"]), "full", [], infoFx), mine = AS.battleMarks(idx, AS.studied(idx, ["a-2"]), "personal", [], infoFx);
+  check("parse reads the table; battleMarks gives one mark per place and span, flagged 2 when the reader has studied a card of it", idx.battles.length === 3 && full.length === 2 && full[0].id === "btl:pl:q1:-216" && full[0].f === 2 && full[0].cards.length === 2 && full[1].f === 1 && full[1].y1 === 1944, JSON.stringify(full.map((b) => [b.id, b.f])));
+  check("Personal lists only the reader's own battles; the plain Map none; a collection switched off removes its battles", mine.length === 1 && mine[0].place === "pl:q1" && AS.battleMarks(idx, AS.studied(idx, []), "map", [], infoFx).length === 0 && AS.battleMarks(idx, AS.studied(idx, []), "full", ["ww2"], infoFx).length === 1);
+  check("a malformed battle row is ignored, never thrown", AS.parse({ ids: ["pl:q1"], cards: { "a-1": [0] }, battles: [["a-1", 7, 1, 1, "x"], ["a-1", 0, 5, 1, "x"], "junk", ["a-1", 0, 1, 1, ""]] }).battles.length === 0);
+  const real = C.build({ dry: true, log: () => {} }).index, rb = real.battles || [];
+  check("the shipped index: every battle row is a battle card with a timeline and resolves to a pl: or city: id", rb.length >= 50 && rb.every((b) => /^(pl|city):/.test(real.ids[b[1]]) && b[2] <= b[3] && b[4]), rb.length + " battles");
+  check("the Legend's battle row says when it is shown", /own year/.test(AS.MARK_CLASSES.find((m) => m.cls === "battle").word));
+}
 console.log(`\n${pass} ok, ${fail} failed\n`);
 process.exit(fail ? 1 : 0);

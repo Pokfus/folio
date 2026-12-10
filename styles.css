@@ -11311,7 +11311,7 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 .atlas2-keys button{appearance:none; border:0; background:none; padding:0; font:inherit;}
 
 /* ---------- Atlas v2, Phase 3b: the study layer — the Map / Personal / Full switch, the collection switches, the cards about a place (Oct 2026) ---------- */
-.atlas2-study{position:absolute; left:12px; top:58px; z-index:3; box-sizing:border-box; width:min(300px, calc(100% - 90px)); display:flex; flex-direction:column; gap:5px; padding:6px; border-radius:12px; border:1px solid var(--rule); background:var(--card); color:var(--ink); font:calc(13px * var(--fs, 1))/1.35 var(--sans); box-shadow:0 2px 10px rgba(0,0,0,.1);}
+.atlas2-study{position:absolute; left:12px; top:calc(38.5px + 19.5px * var(--fs, 1)); z-index:3; box-sizing:border-box; width:min(300px, calc(100% - 90px)); display:flex; flex-direction:column; gap:5px; padding:6px; border-radius:12px; border:1px solid var(--rule); background:var(--card); color:var(--ink); font:calc(13px * var(--fs, 1))/1.35 var(--sans); box-shadow:0 2px 10px rgba(0,0,0,.1);}   /* top (2026-12-06): under the search box at every Text size — the box is 18 px + 19.5 px × --fs tall from 12 px, so this is 58 px at Medium as before and keeps the 8.5 px between them at Large (the default since Oct 2026: a fixed 58 px left 5.8) and Huge (2.3) */
 .atlas2-study[hidden]{display:none;}
 .atlas2-has-card .atlas2-study{width:min(300px, calc(100% - 486px));}
 .atlas2-study-modes{display:flex; gap:2px; padding:2px; border-radius:9px; background:var(--paper-2);}
@@ -11557,6 +11557,13 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
    type), play, "more" — with the step arrows and the speed on a second line behind "more". While the map is dragged or pinched the controls fade to 35 %
    and return 1.5 s after the last finger lifts. Every target is 44 px (the brief asked for 40 at least); every size that is text follows Text size. */
 .atlas2-search-btn, .atlas2-menu-btn, .atlas2-menu, .atlas2-rail-more{display:none;}
+/* FULL-BLEED ON EVERY SCREEN (2026-12-10, on request: "it should be fullscreen, except for the menu"): above 640 px the Atlas was an 800 px rounded card
+   inside the stage's padding, the page background showing round it; now it is the whole page below the top bar, as on a phone below the tab bar */
+@media (min-width:641px){
+  .stage:has(.atlas2){padding:0; max-width:none;}
+  html:has(.atlas2), body:has(.atlas2){overscroll-behavior:none;}
+  .atlas2{border-radius:0; min-height:0; height:calc(100vh - var(--bar-h)); height:calc(100dvh - var(--bar-h));}
+}
 @media (max-width:640px){
   .stage:has(.atlas2){padding:0; max-width:none;}
   html:has(.atlas2), body:has(.atlas2){overscroll-behavior:none;}
