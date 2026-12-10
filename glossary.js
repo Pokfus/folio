@@ -14556,7 +14556,14 @@ window.GLOSSARY = {
 "Han_Gou": "",
 "Nanwang_water_division_system": "",
 "Tongji_Canal": "",
-"William_Napier,_9th_Lord_Napier": ""
+"William_Napier,_9th_Lord_Napier": "",
+"Autonomous_regions_of_China": "",
+"Eastern_Steppe": "",
+"Ejin_River": "",
+"Gobi-Altai_Mountains": "",
+"Great_Green_Wall_(China)": "",
+"Sven_Hedin": "",
+"Zaraa_Uul": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21604,7 +21611,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "William_Larimer_Jr.": "1809–1875",
 "Han_Gou": "486 BCE",
 "Tongji_Canal": "605",
-"William_Napier,_9th_Lord_Napier": "1786–1834"
+"William_Napier,_9th_Lord_Napier": "1786–1834",
+"Sven_Hedin": "1865–1952"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31433,7 +31441,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "William_Larimer_Jr.": ["William E. Larimer Jr.","William E. Larimer","General Larimer"],
 "Han_Gou": ["Hangou","Hangou Canal"],
 "Nanwang_water_division_system": ["Nanwang water division system","Nanwang Water Diversion Hub","Nanwang Complex"],
-"William_Napier,_9th_Lord_Napier": ["William John Napier"]
+"William_Napier,_9th_Lord_Napier": ["William John Napier"],
+"Autonomous_regions_of_China": ["autonomous regions of China","autonomous region of China"],
+"Eastern_Steppe": ["Eastern Eurasian steppe"],
+"Ejin_River": ["Etsin-gol","Etsin Gol","Ruo Shui","Ejina River"],
+"Gobi-Altai_Mountains": ["Gobi Altai","Gobi-Altay"],
+"Great_Green_Wall_(China)": ["Three-North Shelterbelt","Three-North Shelterbelt Program","Three-North Shelter Forest Program","Three North Shelterbelt"],
+"Sven_Hedin": ["Sven Anders Hedin"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46324,7 +46338,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Han_Gou": ["place","china","history","engineering","zhou dynasty"],
 "Nanwang_water_division_system": ["site","china","engineering","ming dynasty"],
 "Tongji_Canal": ["place","china","history","engineering"],
-"William_Napier,_9th_Lord_Napier": ["person","britain","china","diplomacy","19th century","navy"]
+"William_Napier,_9th_Lord_Napier": ["person","britain","china","diplomacy","19th century","navy"],
+"Autonomous_regions_of_China": ["concept","government","china","asia","law"],
+"Eastern_Steppe": ["region","geography","history","mongolia","asia","prehistory"],
+"Ejin_River": ["river","geography","china","inner mongolia","asia"],
+"Gobi-Altai_Mountains": ["place","geography","mountain","mongolia","geology","asia"],
+"Great_Green_Wall_(China)": ["environment","china","asia","agriculture","20th century"],
+"Sven_Hedin": ["person","exploration","geography","sweden","asia","20th century"],
+"Zaraa_Uul": ["site","archaeology","prehistory","mongolia","asia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
