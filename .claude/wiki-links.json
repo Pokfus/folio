@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-10T07:13Z",
+ "generated": "2026-12-10T07:20Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9601,
-  "redirect-broader": 915,
-  "redirect-variant": 520,
+  "ok": 9633,
+  "redirect-broader": 921,
+  "redirect-variant": 522,
   "section-redirect": 203,
   "disambiguation": 159,
   "none": 1021,
@@ -97830,6 +97830,294 @@
    "via": "glossary",
    "status": "redirect-variant",
    "from": "Bhaskara II"
+  },
+  "in-951": {
+   "answer": "Progressive Writers' Movement",
+   "title": "Progressive Writers' Movement",
+   "url": "https://en.wikipedia.org/wiki/Progressive_Writers'_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-952": {
+   "answer": "Dalit literature",
+   "title": "Dalit literature",
+   "url": "https://en.wikipedia.org/wiki/Dalit_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-953": {
+   "answer": "Lihaaf",
+   "title": "Lihaaf",
+   "url": "https://en.wikipedia.org/wiki/Lihaaf",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-954": {
+   "answer": "Sahitya Akademi",
+   "title": "Sahitya Akademi",
+   "url": "https://en.wikipedia.org/wiki/Sahitya_Akademi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-955": {
+   "answer": "Fort William College",
+   "title": "Fort William College",
+   "url": "https://en.wikipedia.org/wiki/Fort_William_College",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-956": {
+   "answer": "Shilpa Shastras",
+   "title": "Shilpa Shastras",
+   "url": "https://en.wikipedia.org/wiki/Shilpa_Shastras",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-957": {
+   "answer": "Yaksha",
+   "title": "Yaksha",
+   "url": "https://en.wikipedia.org/wiki/Yaksha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-958": {
+   "answer": "Lost-wax casting",
+   "title": "Lost-wax casting",
+   "url": "https://en.wikipedia.org/wiki/Lost-wax_casting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-959": {
+   "answer": "Garbhagriha",
+   "title": "Garbhagriha",
+   "url": "https://en.wikipedia.org/wiki/Garbhagriha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-960": {
+   "answer": "Dravidian architecture",
+   "title": "Dravidian architecture",
+   "url": "https://en.wikipedia.org/wiki/Dravidian_architecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-901": {
+   "answer": "Zawar",
+   "title": "Zawar",
+   "url": "https://en.wikipedia.org/wiki/Zawar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-902": {
+   "answer": "Wootz steel",
+   "title": "Wootz steel",
+   "url": "https://en.wikipedia.org/wiki/Wootz_steel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-903": {
+   "answer": "Bombay Dockyard",
+   "title": "Bombay Dockyard (Royal Navy)",
+   "url": "https://en.wikipedia.org/wiki/Bombay_Dockyard_(Royal_Navy)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-904": {
+   "answer": "Khambhat",
+   "title": "Khambhāt",
+   "url": "https://en.wikipedia.org/wiki/Khambh%C4%81t",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-905": {
+   "answer": "Mohur",
+   "title": "Mohur",
+   "url": "https://en.wikipedia.org/wiki/Mohur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-906": {
+   "answer": "Shroff",
+   "title": "Shroff",
+   "url": "https://en.wikipedia.org/wiki/Shroff",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-907": {
+   "answer": "Hundi",
+   "title": "Hundi",
+   "url": "https://en.wikipedia.org/wiki/Hundi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-908": {
+   "answer": "Marwaris",
+   "title": "Marwari people",
+   "url": "https://en.wikipedia.org/wiki/Marwari_people",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Marwaris"
+  },
+  "in-909": {
+   "answer": "Karkhana",
+   "title": "Karkhana, Secunderabad",
+   "url": "https://en.wikipedia.org/wiki/Karkhana,_Secunderabad",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Karkhana"
+  },
+  "in-910": {
+   "answer": "Great Bombay textile strike",
+   "title": "Great Bombay textile strike",
+   "url": "https://en.wikipedia.org/wiki/Great_Bombay_textile_strike",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-911": {
+   "answer": "Mahalanobis model",
+   "title": "Feldman–Mahalanobis model",
+   "url": "https://en.wikipedia.org/wiki/Feldman%E2%80%93Mahalanobis_model",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Mahalanobis model"
+  },
+  "in-912": {
+   "answer": "Bombay Plan",
+   "title": "Bombay Plan",
+   "url": "https://en.wikipedia.org/wiki/Bombay_Plan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-913": {
+   "answer": "Poverty line",
+   "title": "Poverty threshold",
+   "url": "https://en.wikipedia.org/wiki/Poverty_threshold",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Poverty line"
+  },
+  "in-914": {
+   "answer": "Self Employed Women's Association",
+   "title": "Self Employed Women's Association",
+   "url": "https://en.wikipedia.org/wiki/Self_Employed_Women's_Association",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-915": {
+   "answer": "BRICS",
+   "title": "BRICS",
+   "url": "https://en.wikipedia.org/wiki/BRICS",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-916": {
+   "answer": "Eighth Schedule to the Constitution of India",
+   "title": "Eighth Schedule to the Constitution of India",
+   "url": "https://en.wikipedia.org/wiki/Eighth_Schedule_to_the_Constitution_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-917": {
+   "answer": "Sanskrit",
+   "title": "Sanskrit",
+   "url": "https://en.wikipedia.org/wiki/Sanskrit",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-918": {
+   "answer": "Panini",
+   "title": "Pāṇini",
+   "url": "https://en.wikipedia.org/wiki/P%C4%81%E1%B9%87ini",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-919": {
+   "answer": "Ashtadhyayi",
+   "title": "Aṣṭādhyāyī",
+   "url": "https://en.wikipedia.org/wiki/A%E1%B9%A3%E1%B9%AD%C4%81dhy%C4%81y%C4%AB",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ashtadhyayi"
+  },
+  "in-920": {
+   "answer": "Indo-European languages",
+   "title": "Indo-European languages",
+   "url": "https://en.wikipedia.org/wiki/Indo-European_languages",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-991": {
+   "answer": "Kerala school of astronomy and mathematics",
+   "title": "Kerala school of astronomy and mathematics",
+   "url": "https://en.wikipedia.org/wiki/Kerala_school_of_astronomy_and_mathematics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-992": {
+   "answer": "Surya Siddhanta",
+   "title": "Surya Siddhanta",
+   "url": "https://en.wikipedia.org/wiki/Surya_Siddhanta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-993": {
+   "answer": "Jantar Mantar",
+   "title": "Jantar Mantar",
+   "url": "https://en.wikipedia.org/wiki/Jantar_Mantar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-994": {
+   "answer": "Rasashastra",
+   "title": "Rasashastra",
+   "url": "https://en.wikipedia.org/wiki/Rasashastra",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-995": {
+   "answer": "Sushruta Samhita",
+   "title": "Sushruta Samhita",
+   "url": "https://en.wikipedia.org/wiki/Sushruta_Samhita",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-996": {
+   "answer": "Navya-Nyaya",
+   "title": "Navya-Nyāya",
+   "url": "https://en.wikipedia.org/wiki/Navya-Ny%C4%81ya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-997": {
+   "answer": "Nirukta",
+   "title": "Nirukta",
+   "url": "https://en.wikipedia.org/wiki/Nirukta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-998": {
+   "answer": "Zij al-Sindhind",
+   "title": "Zij as-Sindhind",
+   "url": "https://en.wikipedia.org/wiki/Zij_as-Sindhind",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Zij al-Sindhind"
+  },
+  "in-999": {
+   "answer": "Raman effect",
+   "title": "Raman scattering",
+   "url": "https://en.wikipedia.org/wiki/Raman_scattering",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Raman effect"
+  },
+  "in-1000": {
+   "answer": "Indian Space Research Organisation",
+   "title": "ISRO",
+   "url": "https://en.wikipedia.org/wiki/ISRO",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Indian Space Research Organisation"
   }
  }
 }
