@@ -2280,7 +2280,9 @@
      (The three dormant before this — picture, challenge, whatlang — are not in the grid's order and so also need a tile and a `valid`
      row back; see their notes above.) docs/minigames.md "Dormant games are one switch". */
   const DAILY_GAMES_ALL = ["chrono", "truefalse", "whosaid", "findit", "thread", "crossword", "whatyear", "howfar", "pie", "whoisthis"];
-  const DORMANT_GAMES = ["picture", "challenge", "whatlang", "chrono", "truefalse", "whosaid", "crossword"];
+  /* WHAT YEAR? AND WHO IS THIS? ARE DORMANT (2026-12-10, on request: "Remove the 'Who is this?' and 'What year' minigames") — the one
+     switch above; their pages, pools (whatyear.js, whoisthis.js) and admin editing stay. */
+  const DORMANT_GAMES = ["picture", "challenge", "whatlang", "chrono", "truefalse", "whosaid", "crossword", "whatyear", "whoisthis"];
   const DAILY_GAMES = DAILY_GAMES_ALL.filter((k) => DORMANT_GAMES.indexOf(k) < 0);
   function gameDormant(key) { return DORMANT_GAMES.indexOf(key) >= 0; }
   /* ---------- THE GAMES ARCHIVE (Nov 2026, on request: admins may play any past day's draw) ----------
