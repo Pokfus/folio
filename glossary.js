@@ -14575,7 +14575,16 @@ window.GLOSSARY = {
 "Satya_Pir": "",
 "Anti-conversion_laws_in_India": "",
 "Communalism_(South_Asia)": "",
-"Secularism_in_India": ""
+"Secularism_in_India": "",
+"Dargah": "",
+"Mu'in_al-Din_Chishti": "",
+"Naqshbandi_Order": "",
+"Dars-i_Nizami": "",
+"Darul_Uloom_Deoband": "",
+"Barelvi_movement": "",
+"Urdu": "",
+"Jama_Masjid,_Delhi": "",
+"Guru_Nanak": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21613,7 +21622,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Singh_Sabha_movement": "1873–1920s",
 "Muziris_papyrus": "c. 150 CE",
 "Nagarjuna": "c. 150–250",
-"Church_of_South_India": "1947–"
+"Church_of_South_India": "1947–",
+"Mu'in_al-Din_Chishti": "c. 1142 – 1236",
+"Darul_Uloom_Deoband": "founded 1866",
+"Jama_Masjid,_Delhi": "1650",
+"Guru_Nanak": "1469 – 1539"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31469,7 +31482,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Satya_Pir": ["Satyapir","Satya Peer"],
 "Anti-conversion_laws_in_India": ["Anti-conversion laws","Freedom of Religion Act","anti-conversion law"],
 "Communalism_(South_Asia)": ["Communalism","communal riot","communal violence in India"],
-"Secularism_in_India": ["Indian secularism"]
+"Secularism_in_India": ["Indian secularism"],
+"Mu'in_al-Din_Chishti": ["Moinuddin Chishti","Muinuddin Chishti","Mu'in al-Din Chishti","Khwaja Moinuddin Chishti"],
+"Naqshbandi_Order": ["Naqshbandi order","Naqshbandiyya","Naqshbandi","Mujaddidiyya"],
+"Dars-i_Nizami": ["Dars-e-Nizami","Dars-i-Nizami","Dars-i Nizami","Dars-e Nizami"],
+"Darul_Uloom_Deoband": ["Darul Uloom Deoband","Dar ul-Ulum Deoband","Dar al-Uloom Deoband","Deoband seminary"],
+"Barelvi_movement": ["Barelvi movement","Barelvi","Barelwi","Barelvis","Barelwis"],
+"Urdu": ["Urdu language"],
+"Jama_Masjid,_Delhi": ["Jama Masjid","Jama Masjid of Delhi","Masjid-i Jahan-Numa","Jami Masjid, Delhi"],
+"Guru_Nanak": ["Nanak","Guru Nanak Dev","Baba Nanak"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46379,7 +46400,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Satya_Pir": ["deity","religion","bengal","syncretism","sufism"],
 "Anti-conversion_laws_in_India": ["concept","law","religion","politics","india"],
 "Communalism_(South_Asia)": ["concept","politics","religion","south asia"],
-"Secularism_in_India": ["concept","law","politics","religion","india"]
+"Secularism_in_India": ["concept","law","politics","religion","india"],
+"Dargah": ["building","religion","sufism","islam","india"],
+"Mu'in_al-Din_Chishti": ["person","religion","sufism","ajmer","india"],
+"Naqshbandi_Order": ["institution","religion","sufism","islam"],
+"Dars-i_Nizami": ["practice","education","religion","islam","india"],
+"Darul_Uloom_Deoband": ["institution","religion","education","islam","india"],
+"Barelvi_movement": ["institution","religion","islam","sufism","india"],
+"Urdu": ["concept","language","literature","india","pakistan"],
+"Jama_Masjid,_Delhi": ["building","architecture","religion","mughal","delhi","india"],
+"Guru_Nanak": ["person","religion","sikhism","punjab","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

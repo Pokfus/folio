@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-10T04:14Z",
+ "generated": "2026-12-10T04:20Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9529,
-  "redirect-broader": 904,
+  "ok": 9538,
+  "redirect-broader": 905,
   "redirect-variant": 516,
   "section-redirect": 203,
   "disambiguation": 159,
@@ -97170,6 +97170,77 @@
    "via": "answer",
    "status": "redirect-broader",
    "from": "Indian secularism"
+  },
+  "in-831": {
+   "answer": "Dargah",
+   "title": "Dargah",
+   "url": "https://en.wikipedia.org/wiki/Dargah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-832": {
+   "answer": "Moinuddin Chishti",
+   "title": "Mu'in al-Din Chishti",
+   "url": "https://en.wikipedia.org/wiki/Mu'in_al-Din_Chishti",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Moinuddin Chishti"
+  },
+  "in-833": {
+   "answer": "Naqshbandi order",
+   "title": "Naqshbandi Order",
+   "url": "https://en.wikipedia.org/wiki/Naqshbandi_Order",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-834": {
+   "answer": "Dars-i Nizami",
+   "title": "Dars-i Nizami",
+   "url": "https://en.wikipedia.org/wiki/Dars-i_Nizami",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-835": {
+   "answer": "Darul Uloom Deoband",
+   "title": "Darul Uloom Deoband",
+   "url": "https://en.wikipedia.org/wiki/Darul_Uloom_Deoband",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-836": {
+   "answer": "Barelvi movement",
+   "title": "Barelvi movement",
+   "url": "https://en.wikipedia.org/wiki/Barelvi_movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-837": {
+   "answer": "Urdu",
+   "title": "Urdu",
+   "url": "https://en.wikipedia.org/wiki/Urdu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-838": {
+   "answer": "Jama Masjid",
+   "title": "Jama Masjid, Delhi",
+   "url": "https://en.wikipedia.org/wiki/Jama_Masjid,_Delhi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-839": {
+   "answer": "Sikhism",
+   "title": "Sikhism",
+   "url": "https://en.wikipedia.org/wiki/Sikhism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-840": {
+   "answer": "Guru Nanak",
+   "title": "Guru Nanak",
+   "url": "https://en.wikipedia.org/wiki/Guru_Nanak",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }
