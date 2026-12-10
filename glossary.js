@@ -14726,7 +14726,18 @@ window.GLOSSARY = {
 "Richard_Francis_Burton": "",
 "Ripon_Falls": "",
 "Rosetta": "",
-"Sudd": ""
+"Sudd": "",
+"Danakil_Depression": "",
+"Derg": "",
+"Horn_of_Africa": "",
+"Lake_Tana": "",
+"Mengistu_Haile_Mariam": "",
+"Simien_Mountains": "",
+"Kalimantan": "",
+"Lesser_Sunda_Islands": "",
+"Maluku_Islands": "",
+"Third_World": "",
+"Western_New_Guinea": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21827,7 +21838,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Grand_Ethiopian_Renaissance_Dam": "2011–2025",
 "John_Hanning_Speke": "1827–1864",
 "Nile_Basin_Initiative": "1999",
-"Richard_Francis_Burton": "1821–1890"
+"Richard_Francis_Burton": "1821–1890",
+"Derg": "1974–1987",
+"Third_World": "1952"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31760,7 +31773,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "John_Hanning_Speke": ["Speke"],
 "Kagera_River": ["Kagera headstream"],
 "Lake_Albert_(Africa)": ["Lake Albert"],
-"Richard_Francis_Burton": ["Richard Francis Burton","Sir Richard Burton"]
+"Richard_Francis_Burton": ["Richard Francis Burton","Sir Richard Burton"],
+"Danakil_Depression": ["Denakil Depression"],
+"Derg": ["Provisional Military Administrative Council"],
+"Mengistu_Haile_Mariam": ["Mengistu"],
+"Simien_Mountains": ["Semien Mountains"],
+"Lesser_Sunda_Islands": ["Nusa Tenggara","Kepulauan Sunda Kecil"],
+"Maluku_Islands": ["Maluku","Moluccas","Spice Islands"],
+"Western_New_Guinea": ["Indonesian Papua","West New Guinea","Irian Jaya"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46821,7 +46841,18 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Richard_Francis_Burton": ["person","exploration","britain","africa","19th century"],
 "Ripon_Falls": ["place","geography","africa","uganda","exploration"],
 "Rosetta": ["city","place","egypt","history","africa"],
-"Sudd": ["region","geography","africa","sudan","nature"]
+"Sudd": ["region","geography","africa","sudan","nature"],
+"Danakil_Depression": ["place","geography","geology","africa","ethiopia"],
+"Derg": ["institution","history","government","communism","cold war","ethiopia"],
+"Horn_of_Africa": ["region","geography","africa","ethiopia"],
+"Lake_Tana": ["lake","geography","nature","africa","ethiopia"],
+"Mengistu_Haile_Mariam": ["person","ruler","history","communism","cold war","ethiopia"],
+"Simien_Mountains": ["mountain","geography","nature","africa","ethiopia"],
+"Kalimantan": ["region","geography","asia","indonesia"],
+"Lesser_Sunda_Islands": ["island","geography","asia","indonesia"],
+"Maluku_Islands": ["island","geography","trade","asia","indonesia"],
+"Third_World": ["concept","history","cold war","international relations","development"],
+"Western_New_Guinea": ["region","geography","history","asia","indonesia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
