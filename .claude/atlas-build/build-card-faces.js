@@ -63,7 +63,7 @@ const LAYERS = [
 ];
 const r3 = (v) => Math.round(v * 1000) / 1000;
 // the layers whose units are in atlas/data/admin1.bin (docs/atlas-v2-admin1-layer.md), one per country of admin1-spec.json
-const ADMIN1_LAYERS = [{ layer: "india-states", a3: "IND", parent: "adm0:ind" }];
+const ADMIN1_LAYERS = [{ layer: "india-states", a3: "IND", parent: "adm0:ind" }, { layer: "japan-prefectures", a3: "JPN", parent: "adm0:jpn" }];
 /* the layers read off atlas/data/history.bin: the states of the past, each at the year of its greatest extent (the header above) */
 const PAST_LAYERS = [{ layer: "past-states" }];
 const Lbl = require("./lib/label.js");
@@ -113,9 +113,16 @@ function build() {
       if (usedIds.has(e.id) || ids.has(e.id)) problems.push(`${AL.layer}: ${e.id} twice`); ids.add(e.id);
       // the box and the label point from Natural Earth's own rings (public domain, as every other row of this file), not from admin1.bin's, which reference the OSM coast
       const rings = (EXTRACT.countries[AL.a3] || {})[e.iso]; if (!rings) { problems.push(`${AL.layer}: admin1-source.json has no rings for ${e.iso}`); continue; }
-      const drops = (SPEC.countries.find((c) => c.a3 === AL.a3).dropRings || []).filter((d) => d.iso === e.iso);
-      const pts = rings.map((flat) => { const out = [[flat[0], flat[1]]]; for (let j = 2; j < flat.length; j += 2) out.push([out[out.length - 1][0] + flat[j], out[out.length - 1][1] + flat[j + 1]]); return out.map((p) => [p[0] * EXTRACT.quantum, p[1] * EXTRACT.quantum]); })
-        .filter((r) => !drops.some((d) => r.every((p) => p[0] >= d.within[0] && p[0] <= d.within[2] && p[1] >= d.within[1] && p[1] <= d.within[3])));
+      const SC = SPEC.countries.find((c) => c.a3 === AL.a3);
+      const drops = (SC.dropRings || []).filter((d) => d.iso === e.iso);
+      const unq = (flat) => { const out = [[flat[0], flat[1]]]; for (let j = 2; j < flat.length; j += 2) out.push([out[out.length - 1][0] + flat[j], out[out.length - 1][1] + flat[j + 1]]); return out.map((p) => [p[0] * EXTRACT.quantum, p[1] * EXTRACT.quantum]); };
+      const inBox = (r, w) => r.every((p) => p[0] >= w[0] && p[0] <= w[2] && p[1] >= w[1] && p[1] <= w[3]);
+      // the spec's moveRings (2026-12-10, Japan's Amami Islands), as build-admin1.js applies them: rings moved away are not the unit's, rings moved in are
+      const moves = SC.moveRings || [];
+      const pts = rings.map(unq)
+        .filter((r) => !drops.some((d) => inBox(r, d.within)))
+        .filter((r) => !moves.some((m) => m.from === e.iso && inBox(r, m.within)))
+        .concat(...moves.filter((m) => m.to === e.iso).map((m) => ((EXTRACT.countries[AL.a3] || {})[m.from] || []).map(unq).filter((r) => inBox(r, m.within))));
       let x0 = 180, y0 = 90, x1 = -180, y1 = -90;
       for (const r of pts) for (const [x, y] of r) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
       const big = pts.slice().sort((a, b) => Math.abs(Lbl.labelGeometry([b]).areaKm2) - Math.abs(Lbl.labelGeometry([a]).areaKm2))[0];

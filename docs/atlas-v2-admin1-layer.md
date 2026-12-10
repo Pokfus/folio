@@ -3,7 +3,8 @@
 > **📖 READ BEFORE ADDING A COUNTRY'S STATES OR PROVINCES TO THE ATLAS, OR BUILDING ANY PART OF THIS.** The design for
 > giving more countries their states and provinces — shaded in a map card's window and drawn on the Personal Atlas —
 > **without rebuilding `topology.bin`**. India (`geo-india`, 📖 `docs/india-geography-card-plan.md`) is the first country.
-> Steps 1–3 of §6 are built for India (§8); step 4, the next country, is a spec row and a rebuild of this file alone.
+> Steps 1–3 of §6 are built for India (§8); step 4, the next country, is a spec row and a rebuild of this file alone —
+> **done for Japan on 2026-12-10 (§10)**.
 
 ## 1. The owner's requirements (2026-10-30)
 
@@ -249,3 +250,24 @@ section: the reader's `junctionAt` fallback is exact for a junction on one core 
   1,822; p90 49.9 ms), India Personal 0.12 % (2 of 1,640; p90 33–50 ms), both release rules green. An A/B under the same load (India 2 km/px, the
   switch on against off, four alternations of the drag) read p90 33.4 against 33.3 ms and 6 against 4 frames over 100 ms of ~1,800: the slot's
   lines cost nothing measurable. CI's frame-gate job is the reading that counts.
+
+## 10. As built (2026-12-10): step 4 — Japan, the second country
+
+Requirement 3 held: Japan's 47 prefectures (`geo-japan`, 📖 `docs/japan-geography-card-plan.md`) were a spec row
+(`admin1-spec.json` `JPN`, names, kinds, ISO codes and items from Wikidata), their seats (`admin1-capitals.json`), a
+re-extract and a rebuild of `admin1.bin` alone (88 KB; the five `file://` twins 10.96 MB of 12), a box in `atlas.js`
+`ADMIN1_FILE_BOXES` and a layer row in `build-card-faces.js` `ADMIN1_LAYERS` (`japan-prefectures`), plus one line each
+in `add-card.js` and `app.js`'s map-layer tables. `topology.bin`, the tiles, water, relief and the history did not change.
+
+What the second country taught the tooling:
+- **`check-admin1.js` summed every unit of the file against each country** (areas) and tested every inner-line vertex
+  against each country (inside): both now filter by the country's parent. India's figures are unchanged.
+- **Two new correction kinds in the spec**, each refusing a stale entry: `moveRings` (Natural Earth rings of one unit
+  inside a box belong to another — Natural Earth 5.1.1 files the Amami Islands under Okinawa; they are Kagoshima's), and
+  `assignIslands` (a face no Natural Earth ring reaches, inside a box, goes to the named unit rather than the nearest —
+  Okinoshima, Fukuoka's, fell to Nagasaki by distance). `build-card-faces.js` applies `moveRings` too, so a unit's box
+  and label point agree with its face.
+- The conflation: 2,809 inner edges in 86 lines, 89 pieces kept, 18 loose ends carried (largest 1.1 km), 359 small island
+  faces labelled by distance (the eight farthest read by hand). Hokkaido is drawn without the southern Kurils, which
+  the core's admin-0 draws as Russia administers them.
+

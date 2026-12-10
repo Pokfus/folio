@@ -445,6 +445,7 @@ function prepareRow(s, r) {
   if (!rs) {
     const g = r.f.geometry; let polys = g.type === "Polygon" ? [g.coordinates] : g.type === "MultiPolygon" ? g.coordinates : [];
     const adds = ADD_FIXES.filter((x) => x.series === s.key && x.name === r.name && r.f.properties.FromYear <= x.years[1] && r.f.properties.ToYear >= x.years[0]);
+    const nSrc = polys.length;   // the polygons from nSrc on are `add` rings: they always count FOR the row (rowRings' sign), never as a hole
     if (adds.length) {
       const P = r.f.properties, key = P.FromYear + ".." + P.ToYear, sha = crypto.createHash("sha256").update(JSON.stringify(g.coordinates)).digest("hex");
       const multiKm2 = (mp) => mp.reduce((t, poly) => t + poly.reduce((u, ring, i) => u + (i ? -1 : 1) * ringKm2Deg(ring.slice(0, -1)), 0), 0);
@@ -477,13 +478,15 @@ function prepareRow(s, r) {
       if (!sameRing4(src, fx.from)) throw new Error(`geometry-fixes.json: ${fx.series}: the source's ring of ${r.from}..${r.to} is no longer \`from\` (stale fix): ${JSON.stringify(src.map(r4))}`);
       polys = [[fx.ring.concat([fx.ring[0]])]]; r.fix = fx; r.over = fx.over || []; fx.used++;
     }
-    rs = [];
-    for (const poly of polys) for (const ring of poly) {
+    rs = []; const addIdx = [];
+    polys.forEach((poly, pi) => { for (const ring of poly) {
       let pts = ring.map((p) => R.qpt(p));
       pts = R.dedupeRing(pts); R.cutSpikes(pts, R.eqPt);   // in place
       if (pts.length < 3) continue;
+      if (pi >= nSrc) addIdx.push(rs.length);
       rs.push(densify(pts));
-    }
+    } });
+    if (addIdx.length) r.addIdx = new Set(addIdx);
   }
   r.series = s; r.rings = rs;
   let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity, nv = 0;
@@ -1226,10 +1229,10 @@ function conflate(alive, label) {
   const pieces = outers;
   /* ---- labelling: which rows contain a sample point of the piece ---- */
   const rowRings = new Map();   // row → [{ ring (unwrapped), hole }] of the row's final lines
-  for (const L of lines) { const pts = L.v.map((v) => [VX[v], VY[v]]); if (pts.length < 3) continue; let l = rowRings.get(L.row); if (!l) rowRings.set(L.row, l = []); l.push(unwrapRing(pts)); }
+  for (const L of lines) { const pts = L.v.map((v) => [VX[v], VY[v]]); if (pts.length < 3) continue; let l = rowRings.get(L.row); if (!l) rowRings.set(L.row, l = []); const u = unwrapRing(pts); if (L.row.addIdx && L.row.addIdx.has(L.idx)) u.add = true; l.push(u); }
   // a row holds a point by the NON-ZERO rule over its rings, holes (odd nesting depth) counting against: Cliopatria draws some
   // polygons as figure-eights (Carthage's Sicily at 301 BCE), whose even-odd interior leaves one lobe outside its own polity
-  for (const [, l] of rowRings) for (const ring of l) { let depth = 0; for (const o of l) if (o !== ring && pointIn(o, ring.X[0], ring.Y[0])) depth++; ring.sign = depth % 2 ? -1 : 1; }
+  for (const [, l] of rowRings) for (const ring of l) { let depth = 0; for (const o of l) if (o !== ring && pointIn(o, ring.X[0], ring.Y[0])) depth++; ring.sign = ring.add ? 1 : depth % 2 ? -1 : 1; }   // an `add` ring (geometry-fixes.json) always counts for its row: a derived ring that shares nearly all its edge with the row (Cao Cao's land beside Han's, 197–206) has no vertex clearly outside it, so its first vertex could test as nested (the year audit of 200 CE)
   const windIn = (ring, px, py) => { const { X, Y, n } = ring; for (const qx of [px, px + 2 * X180, px - 2 * X180]) { let w = 0; for (let i = 0, j = n - 1; i < n; j = i++) { if (Y[i] <= py) { if (Y[j] > py && (X[j] - X[i]) * (py - Y[i]) - (qx - X[i]) * (Y[j] - Y[i]) > 0) w++; } else if (Y[j] <= py && (X[j] - X[i]) * (py - Y[i]) - (qx - X[i]) * (Y[j] - Y[i]) < 0) w--; } if (w) return true; } return false; };
   const rowContains = (r, px, py) => { let n = 0; for (const ring of rowRings.get(r) || []) if (windIn(ring, px, py)) n += ring.sign; return n > 0; };
   // interior samples on a grid over the piece's box (inside the ring, outside its holes): the edge samples lie within 3 km of

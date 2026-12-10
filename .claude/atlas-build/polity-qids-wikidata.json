@@ -5222,6 +5222,64 @@
    "end": [],
    "state": false,
    "people": false
+  },
+  "Q911440": {
+   "label": "Protectorate of the Western Regions",
+   "desc": "region of Han dynasty suzerainty over previously independent states",
+   "enwiki": "Protectorate of the Western Regions",
+   "classes": [
+    "protectorate"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q13590051": {
+   "label": "Kingdom of the Burgundians",
+   "desc": "kingdom established by the Germanic Burgundians in the Rhineland and then in Savoy in the 5th century",
+   "enwiki": "Kingdom of the Burgundians",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "0411-01-01"
+   ],
+   "end": [
+    "0534-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q909583": {
+   "label": "Norse",
+   "desc": "Wikimedia disambiguation page",
+   "enwiki": "Norse",
+   "classes": [
+    "Wikimedia disambiguation page"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q940785": {
+   "label": "Sabaeans",
+   "desc": "ancient people of South Arabia",
+   "enwiki": "Sabaeans",
+   "classes": [
+    "historical country",
+    "historical ethnic group"
+   ],
+   "start": [
+    "-1199-01-01"
+   ],
+   "end": [
+    "0275-01-01"
+   ],
+   "state": true,
+   "people": true
   }
  }
 }
