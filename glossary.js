@@ -14587,7 +14587,20 @@ window.GLOSSARY = {
 "Peenya": "",
 "Raja": "",
 "Varthur_Lake": "",
-"Yelahanka": ""
+"Yelahanka": "",
+"Adyar_River": "",
+"Bay_of_Bengal": "",
+"Bertrand-François_Mahé_de_La_Bourdonnais": "",
+"Cooum_River": "",
+"Coromandel_Coast": "",
+"Cyclone_Nivar": "",
+"Fort_St._George": "",
+"Francis_Day_(Madras)": "",
+"George_Town,_Chennai": "",
+"Korattur_Aeri": "",
+"Nayak_(title)": "",
+"Thomas_Arthur,_comte_de_Lally": "",
+"Treaty_of_Aix-la-Chapelle_(1748)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21641,7 +21654,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Supreme_Soviet_of_the_Soviet_Union": "1937–1991",
 "Transcaucasian_Socialist_Federative_Soviet_Republic": "1922–1936",
 "Yugoslavia": "1918–1992",
-"Mir_Turab_Ali_Khan,_Salar_Jung_I": "1829–1883"
+"Mir_Turab_Ali_Khan,_Salar_Jung_I": "1829–1883",
+"Bertrand-François_Mahé_de_La_Bourdonnais": "1699–1753",
+"Cyclone_Nivar": "2020",
+"Thomas_Arthur,_comte_de_Lally": "1702–1766",
+"Treaty_of_Aix-la-Chapelle_(1748)": "1748"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31495,7 +31512,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kingdom_of_Mysore": ["Mysore kingdom"],
 "Peenya": ["Peenya Industrial Area"],
 "Raja": ["Rajah"],
-"Varthur_Lake": ["Varthur"]
+"Varthur_Lake": ["Varthur"],
+"Bertrand-François_Mahé_de_La_Bourdonnais": ["La Bourdonnais"],
+"Cooum_River": ["Cooum"],
+"Coromandel_Coast": ["Coromandel shore"],
+"Fort_St._George": ["Fort St George","Fort Saint George"],
+"Francis_Day_(Madras)": ["Francis Day"],
+"Korattur_Aeri": ["Korattur Lake"],
+"Thomas_Arthur,_comte_de_Lally": ["Comte de Lally"],
+"Treaty_of_Aix-la-Chapelle_(1748)": ["Treaty of Aix-la-Chapelle","Peace of Aix-la-Chapelle"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46417,7 +46442,20 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Peenya": ["place","industry","environment","karnataka","india"],
 "Raja": ["title","history","politics","india"],
 "Varthur_Lake": ["lake","geography","environment","karnataka","india"],
-"Yelahanka": ["place","city","history","karnataka","india"]
+"Yelahanka": ["place","city","history","karnataka","india"],
+"Adyar_River": ["river","geography","india","tamil nadu","environment"],
+"Bay_of_Bengal": ["place","geography","sea","india","asia"],
+"Bertrand-François_Mahé_de_La_Bourdonnais": ["person","history","france","navy","india","18th century"],
+"Cooum_River": ["river","geography","india","tamil nadu","environment"],
+"Coromandel_Coast": ["place","geography","coast","india","tamil nadu"],
+"Cyclone_Nivar": ["event","weather","climate","india","tamil nadu"],
+"Fort_St._George": ["building","history","architecture","india","east india company","tamil nadu"],
+"Francis_Day_(Madras)": ["person","history","east india company","india","17th century"],
+"George_Town,_Chennai": ["place","history","geography","india","tamil nadu"],
+"Korattur_Aeri": ["lake","geography","india","tamil nadu","environment"],
+"Nayak_(title)": ["title","history","india","vijayanagara"],
+"Thomas_Arthur,_comte_de_Lally": ["person","history","france","military","india","18th century"],
+"Treaty_of_Aix-la-Chapelle_(1748)": ["treaty","history","diplomacy","europe","18th century","france"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
