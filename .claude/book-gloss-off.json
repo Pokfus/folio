@@ -1011,6 +1011,21 @@
    "offIn": [
    ]
   },
+  "herberstein-notes-upon-russia": {
+   "off": [
+    ["Antipater", "the governor who crucified St. Andrew in the Peloponnesus, in the Russian annals — not Alexander's general"],
+    ["Battle_of_Heraclea", "Heraclea on the Black Sea, a city reached by a Russian prince — not the battle of 280 BCE"],
+    ["Earth", "the Girdle of the Earth, the Russian name of the Ural mountains — not the planet"],
+    ["Helen_of_Troy", "Olga, who took the name Helen at her baptism — not Helen of Troy"],
+    ["Israel", "the biblical people Israel in a coronation prayer — not the modern state"],
+    ["Latins", "the Latin-writing peoples of the West — not the ancient people of Latium"],
+    ["Marcus_Atilius_Regulus", "the regulus, the petty king, of the Kazan army — not the Roman consul"],
+    ["St._Paul", "the apostle Paul — not the capital of Minnesota"],
+    ["Starets", "Starosta, a Lithuanian governor, rendered Elder — not a monastic elder"]
+   ],
+   "offIn": [
+   ]
+  },
   "herodotus-histories": {
    "off": [
     ["Abydos,_Egypt", "every Abydos here is the town on the Hellespont where Xerxes bridged the strait (Daphnis of Abydos, Bisaltes of Abydos, the march to Abydos) — not the Egyptian "],
@@ -1063,6 +1078,34 @@
     ["Cleisthenes_of_Athens", [6], "the first Cleisthenes of ch6 is the tyrant of Sicyon, his grandfather (the wooing of Agariste)"],
     ["Cimon", [6], "\"Miltiades son of Cimon son of Stesagoras\" — the elder Cimon, father of Miltiades; the general Cimon son of Miltiades is meant in ch7"],
     ["Caspian_Sea", [7], "\"The Caspians in the army\" are a people in Xerxes' host, not the sea"]
+   ]
+  },
+  "herzen-my-past-and-thoughts": {
+   "off": [
+    ["Academy", "the Academy of Medicine and Surgery in Moscow — not Plato's school"],
+    ["Babylon", "Paris called the old Babylon, a figure — not the ancient city"],
+    ["Battle_of_Thermopylae", "Thermopylae as a byword for heroic sacrifice beside Golgotha — not the battle's own account"],
+    ["Commonwealth_of_Nations", "The Commonwealth, an American ship in the West India Docks — not the association of states"],
+    ["Dover", "Dover in Kent, across from Calais — not the capital of Delaware"],
+    ["Earth", "earth scattered on a grave — not the planet"],
+    ["Greek_altar", "the Throne and the Altar, a figure for Church and Crown — not the Greek altar"],
+    ["Horse", "the Horse Guards, a regiment — not the animal"],
+    ["Israel", "a new stiff-necked Israel, a figure — not the modern state"],
+    ["Latins", "the Germano-Latins of a French phrase — not the ancient people of Latium"],
+    ["Marcus_Antonius_Pallas", "Peter Simon Pallas, the naturalist traveller in Russia — not Claudius's freedman"],
+    ["Mark_Antony", "Antony Bezdninsky, a peasant prophet — not the triumvir"],
+    ["Mina_(unit)", "Mina waltzes, a name — not the weight"],
+    ["Providence", "Providence as the hand of God — not the capital of Rhode Island"],
+    ["St._Augustine,_Florida", "St. Augustine the Church Father — not the Florida city"],
+    ["St._Paul", "St. Paul's Church in Frankfort — not the capital of Minnesota"],
+    ["Stanley,_Falkland_Islands", "Lord Stanley, a man — not the Falklands town"],
+    ["Starets", "Adlerberg the Elder, the senior of two men — not a monastic elder"],
+    ["Tripoli", "Tripoli beside Beyrout, in Syria — not the capital of Libya"],
+    ["Truth", "truth and faith in a verse — not the glossary's concept of truth"],
+    ["Wolf", "Christian Wolff, the philosopher of the manuals — not the animal"],
+    ["York", "the Hotel York in Geneva — not the English city"]
+   ],
+   "offIn": [
    ]
   },
   "hobbes-leviathan": {
@@ -2487,6 +2530,34 @@
    "offIn": [
     ["Rajgir", [143], "the Girivraja reached by the envoys sent to fetch Bharat is the Kekaya capital in the north-west, not Rajgir in Magadha (ch34, Vasu's Girivraja, is right)"],
     ["Wheel", [415], "the verb: 'Around our heads in boding flight / Wheel hawk and vulture' (ch463 'Wheels, poles and yokes' is right)"]
+   ]
+  },
+  "reed-ten-days": {
+   "off": [
+    ["Dog", "'Sabatchikh Deputatov—Dogs’ Deputies' — a pun on the Soviets, not the animal"],
+    ["Ring_shout", "'Shouts, “What! You here still?”' — the hall's shouting, not the African American worship practice"],
+    ["Constitution", "'the decree of the Constitution of Power' — the new government's founding decree, not a written constitution"],
+    ["Starets", "'its Committee of Elders' — the City Duma's committee, not an Orthodox spiritual elder"],
+    ["Truth", "'we believe in spite of all that Truth is on our side' — a word of a proclamation, not the philosophical concept"],
+    ["Selo", "'Tsarskoye Selo' — part of a place name, not the kind of village"],
+    ["Leo_Tolstoy", "'Tolstoy’s “Death of Ivan the Terrible”' (by Alexey K. Tolstoy) and 'Count Tolstoy' the prisoner in Peter-Paul — not the novelist"],
+    ["War_and_Peace", "'on the same rock of War and Peace' — the question of the war, not Tolstoy's novel"],
+    ["Novorossiya", "'Novaya Rus (New Russia)' — a Monarchist newspaper, not the eighteenth-century governorate"],
+    ["Pyotr_Ilyich_Tchaikovsky", "'Tchaikovsky' — N. V. Tchaikovsky, the Populist Socialist leader, not the composer"],
+    ["Four_Hundred", "'four hundred members' — a number of delegates, not the Athenian oligarchy of 411 BCE"],
+    ["Committee_of_Five", "'a Committee of Five' — a committee of the Congress or the Duma, not the drafters of the Declaration of Independence"],
+    ["Nakaz", "'the “Nakaz” to Skobeliev' — the Tsay-ee-kah's instructions to its delegate, not Catherine the Great's Nakaz of 1767"],
+    ["Party_committee_(China)", "'Party Committees' — the Russian parties' committees, not the Chinese Communist Party's"],
+    ["World_Health_Organization", "'WHO' — the capitalised word in a proclamation, not the organisation"],
+    ["Consilium_principis", "'the Imperial Council' — the Tsar's State Council, not the Roman emperor's advisers"],
+    ["Letter_of_credence", "'the Credentials Committee' — the Congress's committee on delegates, not an ambassador's letter"],
+    ["German_revolution_of_1918–1919", "'the November Revolution' — Reed's name for the Bolshevik rising of November 1917 (Western calendar), not the German revolution"],
+    ["Iberia", "'the Iberian Gate' — the gate into the Red Square in Moscow, not the peninsula"],
+    ["Chronology", "'Chronology and Spelling' — the head of Reed's note on the calendar, not archaeological dating"],
+    ["Pig", "'“Brutes! Pigs!” shrilled the girls' — an insult, not the animal"],
+    ["Prikaz", "'Prikaz of the Minister-President Kerensky' — an order, not a Muscovite government department"],
+    ["Bombard", "'“Bombard the Kremlin?”' — the verb, not the cannon"],
+    ["Semitic_languages", "'anti-Semitic disturbances' — hostility to the Jews, not the language family"]
    ]
   },
   "rigveda": {

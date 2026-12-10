@@ -35,20 +35,23 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1608", released: "2026-12-10T04:18Z" };
+window.FOLIO_VERSION = { v: "1.1612", released: "2026-12-10T05:20Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-10",
-    t: "The Atlas by year; two daily games retired; seven books",
+    t: "The Atlas by year; two daily games retired; ten books; 100 India cards",
     items: [
-      "Seven new books in the Library, among them Kropotkin's <b>Memoirs of a Revolutionist</b>, Gogol's <b>Dead Souls</b>, the <b>Tale of Igor's Campaign</b> and Kliuchevsky's <b>History of Russia</b>.",
+      "Ten new books in the Library, among them Kropotkin's and Herzen's memoirs, Gogol's <b>Dead Souls</b>, Reed's <b>Ten Days That Shook the World</b> and the <b>Tale of Igor's Campaign</b>.",
       "The <b>What year?</b> and <b>Who is this?</b> daily games are retired for now; four games remain on the home page.",
       "On the Atlas a <b>battle</b> now appears only in its own year, as a large crossed mark with its name beside it.",
       "The Atlas hides a place in the years before it was founded or first recorded, or after it was abandoned, where a date is known.",
       "The Atlas draws 34 more states of antiquity, among them <b>Parthia</b>, Armenia and the Satavahanas; tap one to highlight it.",
       "A past capital on the Atlas now shows its name beside its square, and a year shows the borders of 31 December.",
       "Around 100 CE Rome's border on the Atlas reaches the Rhine's mouth and Lower Nubia, and a small island belongs to the state around it.",
+      "<b>Find it</b> skips a past state whose land the map gives to another that year (Han in 7 CE, held by Xin) and deals the next one.",
+      "On a computer or tablet the <b>Atlas</b> now fills the whole page below the menu, as it already did on a phone.",
+      "<b>100 new India cards</b> across Buddhism and Jainism, India's other faiths, caste and society, and the economy, with 92 new glossary terms."
     ],
   },
   {

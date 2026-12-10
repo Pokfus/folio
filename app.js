@@ -13959,16 +13959,28 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      with Kropotkin's counted, 10.5 from its nearest, 6.21:1. */
   "Peter Kropotkin": "#563F60",
   "Nikolai Gogol": "#662667",
+  /* Dec 2026, adding Reed's Ten Days That Shook the World, Herzen's My Past and Thoughts and Herberstein's Notes upon
+     Russia together: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on both tightest light papers,
+     #CBC9BF and #DAD8CF), maximising the CIE76 distance from the 144 inks above, each placed before the next is swept.
+     THE EURIPIDES TEST: held 19 or more from the Russian books read beside them (the Primary Chronicle, the Chronicle of
+     Novgorod, Tolstoy, Kropotkin, Gogol) and from one another. Re-swept on merging with Kropotkin, Gogol and Maspero,
+     which had taken the first picks. Reed's dark green stands 10.4 from its nearest, 41.4 from Tolstoy, and reads 7.55:1;
+     Herzen's brown 10.5 from its nearest, 22.4 from Tolstoy, 29.0 from the Primary Chronicle, and reads 6.21:1;
+     Herberstein's blue 10.2 from its nearest, 20.2 from Kropotkin, and reads 5.00:1. */
+  "John Reed": "#023C25",
+  "Alexander Herzen": "#66321C",
+  "Sigismund von Herberstein": "#2C4F7E",
   /* Dec 2026, adding the Tale of Igor's Campaign, Avvakum's Life and Kliuchevsky's History of Russia: the Xunzi's sweep
-     (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest light paper, #CBC9BF, held clear of every dark ink),
-     maximising the CIE76 distance from the 145 inks above, each taken with the one before it counted. THE EURIPIDES
-     TEST: each is held 19 or more from the Russian books read beside it — the Primary Chronicle, the Chronicle of
-     Novgorod, Custine, Kropotkin, Gogol — and from the other two. Igor's dark wine (keyed by id, the poem being
-     anonymous) stands 10.6 from its nearest, Adam Smith, 27.1 from Gogol, and reads 8.79:1; Avvakum's slate blue 10.5
-     from the Anglo-Saxon Chronicle, 19.9 from Kropotkin, 4.58:1; Kliuchevsky's forest green 10.5 from the Book of
-     Documents, 29.8 from Custine, 4.95:1. */
+     (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on both tightest light papers, #CBC9BF and #DAD8CF), maximising the
+     CIE76 distance from the inks above, each taken with the one before it counted. THE EURIPIDES TEST: each is held 19
+     or more from the Russian books read beside it (the Primary Chronicle, the Chronicle of Novgorod, Tolstoy, Custine,
+     Kropotkin, Gogol, Reed, Herzen, Herberstein) and from the other two. Re-swept on merging with Reed, Herzen and
+     Herberstein: Avvakum's first pick, a slate blue, stood 2.6 from Herberstein's. Igor's dark wine (keyed by id, the
+     poem being anonymous) stands 10.6 from its nearest, 24.0 from the nearest Russian book, and reads 8.79:1;
+     Kliuchevsky's forest green 10.5 from its nearest, 21.2 from the nearest Russian book (Reed), 4.95:1; Avvakum's red
+     10.4 from its nearest, Descartes, 24.2 from Herzen, 25.2 from Igor, and reads 6.87:1. */
   "igor-tale": "#57002A",
-  "Avvakum Petrov": "#365484",
+  "Avvakum Petrov": "#78061A",
   "Vasily Kliuchevsky": "#215A24",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
@@ -21514,6 +21526,105 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 2, label: "The Battle of Poitiers", note: "1356: the battle and King John taken" },
         { n: 3, label: "Wat Tyler's Rebellion", note: "1381: the Peasants' Revolt in Kent, Essex and London" },
         { n: 4, label: "The Battle of Otterburn", note: "1388: Douglas and Percy on the Border" },
+      ],
+    },
+    {
+      id: "reed-ten-days",
+      title: "Ten Days That Shook the World",
+      author: "John Reed",
+      written: "1918",
+      year: 1918,
+      added: "2026-12-10",
+      tradition: "Enlightenment and revolution",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the Preface, 1 January 1919
+      glossUntil: 1919,
+      /* NO `translator`: written in English. */
+      edition: "Boni and Liveright, New York, 1919",
+      /* Reed d. 1920; Gutenberg 3076's etext, corrected word by word against Wikisource's proofread transcription of
+         the 1919 printing (109 rows). See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. John Reed published Ten Days That Shook the World in New York in 1919 and died " +
+        "in 1920. The text is Project Gutenberg's transcription of the book, corrected against Wikisource's " +
+        "proofread transcription of the first edition (Boni and Liveright, 1919).",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/3076",
+      /* NO `origLang`. The Preface, the Notes and Explanations and the twelve chapters, then Reed's Appendix as
+         twelve sections, one per chapter. */
+      chapterWord: "Section",
+      count: 26,
+      total: 26,
+      parts: [
+        { n: 1, label: "The Book", note: "The Preface, the Notes and Explanations, and chapters I–XII: Petrograd and Moscow, September–November 1917" },
+        { n: 2, label: "Appendix", note: "The documents and notes for each chapter in turn: proclamations, decrees, speeches, election returns" },
+      ],
+    },
+    {
+      id: "herzen-my-past-and-thoughts",
+      title: "My Past and Thoughts",
+      subtitle: "The Memoirs of Alexander Herzen",
+      author: "Alexander Herzen",
+      translator: "Constance Garnett",
+      written: "1852–1868",
+      year: 1852,
+      added: "2026-12-10",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      // the last year the TEXT may name: the latest pieces are of 1868, the Russian editors' notes of 1921
+      glossUntil: 1921,
+      edition: "The Authorised Translation, Alfred A. Knopf, New York, 1924–1928 (six volumes)",
+      /* Herzen d. 1870, Garnett d. 1946; Gutenberg's six ebooks of the Knopf printing. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States and wherever the term is the author's life plus 70 years. Alexander " +
+        "Herzen died in 1870; Constance Garnett's translation was published in New York in 1924–1928, and she died " +
+        "in 1946. The text is Project Gutenberg's transcription of the six volumes.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/76599",
+      /* NO `origLang`: no Russian text is shipped. Every chapter and piece of Garnett's six volumes, in order. */
+      chapterWord: "Section",
+      count: 77,
+      total: 77,
+      parts: [
+        { n: 1, label: "Part I: Nursery and University", note: "1812–1835: childhood in Moscow, Ogaryov, Moscow University" },
+        { n: 2, label: "Part II: Prison and Exile", note: "1834–1838: arrest, the investigation, exile to Perm, Vyatka and Vladimir" },
+        { n: 3, label: "Part III: Vladimir on the Klyazma", note: "1838–1839: Natalie, the elopement and the first years of marriage" },
+        { n: 4, label: "Part IV: Moscow, Petersburg and Novgorod", note: "1840–1847: the Westerners and the Slavophils, a second exile, his father's death" },
+        { n: 5, label: "Part V: Before the Revolution and After It", note: "1847–1852: Paris, Italy, the revolution of 1848, Switzerland, Proudhon, the coup d'état" },
+        { n: 6, label: "Part V: Russian Shadows", note: "Two portraits of Russians abroad: N. I. Sazonov and the Engelsons" },
+        { n: 7, label: "Part V: A Family Drama", note: "1848–1852: Natalie, Herwegh, the shipwreck and her death, with letters" },
+        { n: 8, label: "Part V: England", note: "1852–1855: London and its exiles, Mazzini, Kossuth, the Poles, three trials" },
+        { n: 9, label: "Volume V: Later Chapters", note: "Garibaldi in London, the Free Russian Press and The Bell, Bakunin, Venice, France" },
+        { n: 10, label: "Volume VI: Last Pieces", note: "Ends and Beginnings, Princess Dashkov, Bazarov, and the letter to Michelet" },
+      ],
+    },
+    {
+      id: "herberstein-notes-upon-russia",
+      title: "Notes upon Russia",
+      subtitle: "Rerum Moscoviticarum Commentarii",
+      author: "Sigismund von Herberstein",
+      translator: "R. H. Major",
+      written: "1549",
+      year: 1549,
+      added: "2026-12-10",
+      tradition: "Renaissance and early modern",
+      form: "Travel and memoir",
+      // the last year the TEXT may name: Major's notes, 1851–52
+      glossUntil: 1852,
+      edition: "Hakluyt Society, London, 1851–1852 (two volumes)",
+      /* Herberstein d. 1566, Major d. 1891; Wikisource's proofread scan pages, one parse per volume. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Sigismund von Herberstein published the Rerum Moscoviticarum Commentarii in 1549; R. H. Major's " +
+        "translation was published by the Hakluyt Society in 1851–1852, and he died in 1891. The text is Wikisource's " +
+        "proofread transcription of that edition, checked against the scans.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Index:Notes_upon_Russia_(volume_1,_1851).djvu",
+      /* NO `origLang`: no Latin text is shipped. The dedication, the address to the reader and the book's own divisions. */
+      chapterWord: "Section",
+      count: 19,
+      total: 19,
+      parts: [
+        { n: 1, label: "Volume I", note: "The name of Russia and its rulers, the inauguration of the grand dukes, the Church, marriage, war, law and money" },
+        { n: 2, label: "Volume II", note: "The lands of Muscovy, the Tartars, Lithuania, the Frozen Ocean, ambassadors, and Herberstein's own journeys" },
       ],
     },
   ];
