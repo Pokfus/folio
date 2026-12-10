@@ -134,6 +134,8 @@ function staticChecks() {
     "china-provinces": { shapes: cpNames, points: CPCAP, what: "province" },
     "russia-subjects": { shapes: rsNames, points: RCEN, what: "federal subject" },
     "india-states": { shapes: inNames, points: INCAP, what: "state or union territory", seatOf: seatOfIN },
+    /* Japan's 47 prefectures (2026-12-10): the lazy admin-1 file's second country, the same shape as India's (docs/japan-geography-card-plan.md) */
+    "japan-prefectures": { shapes: new Set(Object.keys(cfWin.ATLAS_CARD_FACES.layers["japan-prefectures"] || {})), points: cfWin.ATLAS_CARD_FACES.dots["japan-prefectures"] || {}, what: "prefecture" },
     /* the sixth layer (2026-11-19): the states of the past, read off history.bin into card-faces.js — no dot table; its own suite is test-past-states.js (docs/map-cards.md, last section) */
     "past-states": { shapes: new Set(Object.keys(cfWin.ATLAS_CARD_FACES.layers["past-states"] || {})), points: {}, what: "state" },
   };
