@@ -3132,6 +3132,46 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   gap at a page's foot is body (Maspero's "‘Oh, our great lord…" was lost that way). A `reFixes` replacement may now be a
   function, called as `String.replace` calls one; a string is still put in literally, with no `$1` (Ibn Battuta's entry
   wrote `"$1$2-"` and its shipped text carries that literally, e.g. "al-Malik $1$2-Zahir" — not yet corrected).
+- **Watson's *Behaviorism* and Binet and Simon's *Development of Intelligence* (Dec 2026)** added six options, every one
+  inert unless declared. `figs` (a witness's opt: `{ leaf: [[x0, y0, x1, y1], …] }`, fractions of the page, read off
+  the page images) drops every word inside a figure's box (its labels, number and caption) and stretches the rows the
+  printer set beside it back across the column, or they read as verse. `tables` (`{ gap, bigGap, contInd, notLeader }`)
+  takes a run of rows split by a gap wider than `gap` line heights as a TABLE, its cells read off the PRIMARY's geometry
+  and not voted (the other witnesses drop the same rows by the same test); a "table" of non-words or holding "Fig." is a
+  figure's labels and is dropped. It mistakes two-column question lists for tables (Binet and Simon), so declare it only
+  where the tables are simple, or limit it with `tables.leaves` (a witness's own leaf ranges; `keep` stops a table of
+  names and figures being dropped as a figure); a mangled table is typed from the page image as a `reFixes` row. `numHead` (a RegExp)
+  is a centred row that is the chapter's numeral alone; `centredHead` a centred row in upper and lower case (both
+  margins over a line height, within one of each other, no closing stop); `capsHead` a row of twelve letters or more in
+  capitals even at full width. `smallNote` (a RegExp, with `smallBody`) is the first row of a note on those leaves when
+  the printing opens its notes on a figure ("1 In my third lecture") — it must follow a gap. Checked by reading the
+  diff (each is behind its option); `mozi`, `liezi` and `breasted-religion-and-thought` were re-fetched to confirm.
+  Binet and Simon then added two more, also inert unless declared. `dashGap` (`[min, max, fromLeaf]`, in line heights)
+  reads a wide blank between two words of a row as the printed surname dash ("Le ——, eleven years"), which no scan
+  reads; it is set as U+2E3A for the entry's `reFixes` to place. `colAt` (`{ leaf: [l, r] }`, fractions of the page)
+  fixes a page's column edges where its long rows are mostly an indented list in small type: there the edges were
+  found on the list, and every full-width row lost its first or last word to the margin ("(there were 6)" read
+  "(there 6)"). Read the edges off the neighbouring pages of the same parity, a hair outside. Binet and Simon's
+  52 tables, its two-column questionnaire and its brace lists are typed from the page images (`BINET_TABLES` in
+  fetch-book.js: a box the primary drops, an anchor, the rows); the type is the entry's, not the engine's. **A box
+  is the primary's only**: where the two other scans read the boxed rows alike, the vote puts them back as prose
+  (twice in Binet, each removed by a reFix that names it) — after boxing, search the output for the table's words.
+  A token left at the box to stop the vote was tried and dropped: the row-builder and the repairs move it. The
+  scans' single-word misreadings are `BINET_WORDS`, each checked against the third scan, which keeps the accents
+  and the li the other two read as h.
+- **Wundt's *Principles of Physiological Psychology* (Dec 2026)** used the same options and learned four things. **The
+  vote needs two witnesses**: a box in the primary alone lets the other two put the labels back, and a box in BOTH others
+  deletes the side column (one witness is left). So the primary keeps its boxes, the second scan has none, and the
+  third has the primary's boxes mapped by a per-leaf linear fit and widened to the full width (`WUNDT_FIGS_C`). Even so
+  about 20 side columns came out scrambled with labels, and each is typed from the page image as a `reFixes` row
+  that names its page. Search the output for `<blockquote>`, for "Fig. N. Capital" and run `book-spell.js`: a
+  scrambled column shows as words no dictionary has. **Small-type body passages** (Wundt's indented discussions)
+  read as notes by size; `smallBody` (leaf ranges, per witness) with `smallNote` (a note opens on a numeral after a
+  gap) keeps them. **`opt.headTop`** (default 0.12) is the top of the page in which a row can be dropped as a running
+  head: a section head at the top of a page was lost until it was 0.067. **Heads typed, not found**: the 98 section
+  heads are a typed list placed by a fuzzy match (`wundtHeads`: a marker, then the words with one slip each), checked
+  in context. A `reFixes` string replacement does not expand `$1` (write a function), and a row that runs after the
+  word list sees the words already corrected, while one before sees the scan's.
 - **Waley's *Pillow-Book* and Itō's *Commentaries* (Dec 2026)** added two options, inert unless declared. `ocr.keepMin`
   lowers the frequent-token protection's threshold (default 3): with `keepMin: 1` (and a `tokenFix`) every token both
   scans print alike is kept, or `mkFixer` turned Waley's Japanese words into English ones (Ise → "Iao", koso → "hose",

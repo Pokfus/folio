@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-06",
+ "retrieved": "2026-12-10",
  "titles": {
   "Lomekwi 3": null,
   "Olduvai Gorge": {
@@ -51579,6 +51579,14 @@
     "Q1370598",
     "Q41176"
    ]
+  },
+  "Q1325302": {
+   "label": "dormant volcano",
+   "tops": [
+    "Q2221906",
+    "Q8502",
+    "Q8072"
+   ]
   }
  },
  "labels": {
@@ -97737,6 +97745,18 @@
    ],
    "label": "Porbandar",
    "title": "Porbandar"
+  },
+  "Q7296": {
+   "coord": [
+    37.3592,
+    -3.0667
+   ],
+   "classes": [
+    "Q1061151",
+    "Q1325302"
+   ],
+   "label": "Mount Kilimanjaro",
+   "title": "Mount Kilimanjaro"
   }
  },
  "links": {

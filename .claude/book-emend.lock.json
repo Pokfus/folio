@@ -8,6 +8,7 @@
  "augustus-res-gestae": {"entries":1,"sha":"e19f675719a80b9e6fd816eb"},
  "bede-history": {"entries":6,"sha":"0f29f179a9cf9eca4d96f722"},
  "beowulf": {"entries":14,"sha":"b479da0d78b7e6feb48d4b30"},
+ "binet-simon-intelligence": {"entries":5,"sha":"12670e5c034c913d29d20269"},
  "boethius-consolation": {"entries":2,"sha":"fdab4df6d1da1fc74305e1fa"},
  "book-of-documents": {"entries":16,"sha":"2a2ffc057e718e89ab7838fd"},
  "book-of-rites": {"entries":56,"sha":"0e8258b9f378c6406d4f1ed0"},
@@ -130,5 +131,6 @@
  "treaty-of-versailles": {"entries":46,"sha":"e9ca58d5e6327cee4808ab95"},
  "virgil-aeneid": {"entries":58,"sha":"bfea6200d625db56826a1f02"},
  "voltaire-candide": {"entries":2,"sha":"8f32a8b19276ad6e6b6ee30d"},
+ "watson-behaviorism": {"entries":25,"sha":"859e62efbb62ffde0733e123"},
  "xunzi": {"entries":52,"sha":"955386521775372dfff82548"}
 }

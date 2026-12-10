@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1640", released: "2026-12-10T18:00Z" };
+window.FOLIO_VERSION = { v: "1.1641", released: "2026-12-10T18:01Z" };
 
 window.CHANGELOG = [
   {
@@ -45,7 +45,7 @@ window.CHANGELOG = [
       "Twenty-four more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "A new <b>Japan</b> geography collection opens with its first card, and the Atlas now draws Japan's 47 <b>prefectures</b> when States and provinces is on.",
       "A card or glossary map that shades a state, a country or an area now opens zoomed so the whole of it <b>just fits the window</b>.",
-      "25 new books in the Library, among them the <b>Tale of Genji</b>, the <b>Nihongi</b>, the <b>Heike Monogatari</b>, Nitobe's <b>Bushido</b> and Jung's <b>Psychology of the Unconscious</b>.",
+      "28 new books in the Library, among them the <b>Tale of Genji</b>, Nitobe's <b>Bushido</b>, Jung's <b>Psychology of the Unconscious</b> and Wundt's <b>Physiological Psychology</b>.",
       "The <b>What year?</b> and <b>Who is this?</b> daily games are retired for now; four games remain on the home page.",
       "On the Atlas a <b>battle</b> now appears only in its own year, as a large crossed mark with its name beside it.",
       "The Atlas hides a place in the years before it was founded or first recorded, or after it was abandoned, where a date is known.",
@@ -56,22 +56,30 @@ window.CHANGELOG = [
       "On a computer or tablet the <b>Atlas</b> now fills the whole page below the menu, as it already did on a phone.",
       "Three Library books now show their printed pictures: Riis's <b>How the Other Half Lives</b> (45), Reed's <b>Ten Days That Shook the World</b> (11) and James's brain figures (20).",
       "<b>200 new India cards</b> across faith, society, the economy, languages and literature, the arts and science, completing the collection, with 184 new glossary terms.",
-      "385 new glossary terms and better links on cards across many collections, among them India, Korea and Japan.",
-      "New pictures on 33 cards, new figures in the number section of 16 more, and the Gobi Desert's box gives its highest point and average temperature.",
+      "630 new glossary terms and better links on cards across many collections, among them India, Korea and Japan.",
+      "New pictures on 53 cards, new figures in the number section of 25 more, and the Gobi Desert's box gives its highest point and average temperature.",
       "An Ancient Greece card's map now points at Mount Olympus.",
       "The Grand Canal's map now draws the canal as a line from Beijing to Hangzhou instead of a dot.",
       "<b>Graphs</b> on 227 World Geography country cards: a climate chart, a population pyramid, and religion and ethnic-group pies.",
       "A figure written like 3.5M km² or 57.9 million km (36 million mi) now shows in one unit system only, as your Measurements setting asks.",
       "Cards in the <b>Flags</b> collection now explain the flag itself — its history and meaning — with its own dates and sources (222 flags so far).",
       "Centuries are now written as numerals in card and glossary text: <b>19th-century</b>, never nineteenth-century.",
-      "7 card maps now show the right year's borders, among them the Ming in 1421 and the Russian Empire at its greatest extent; 1 new map in India.",
+      "11 card maps now show the right year's borders, among them the Ming in 1421 and the Russian Empire at its greatest extent; 1 new map in India.",
       "The Great Wall's map now draws the wall's stretches as lines, and a China map no longer shows the Han in a year after it fell.",
       "A Roman card's <i>Jupiter</i> now opens the god, not the planet, and <i>talent</i> links to the weight only where it means one.",
       "A card whose answer is not a title is no longer shown in italics.",
       "Every map now calls the USSR the <b>Soviet Union</b>, never its full formal name.",
-      "A new Overview on 1 war card, and troop and casualty bars with period flags on another.",
+      "A new Overview on 4 war cards, and troop and casualty bars with period flags on another.",
       "A battle's or war's Overview now puts a small <b>skull</b> after each commander who died in the fighting, on 50 cards.",
+      "Cards on gods, heroes and dynastic rulers get a <b>family tree</b>, two generations up and down, every name a glossary link (5 so far).",
       "The date line is now called the <b>number section</b>, since it holds figures as well as dates.",
+      "A card map on a past year's borders now cites the sources of those borders as <b>numbered footnotes</b> in its legend.",
+      "4 rewritten card backgrounds in World History, Ancient Greece and Ancient Rome, 6 new main questions in Ancient Egypt, Ancient Rome, Korea and the Second World War and 2 new book quotations.",
+      "The maps of two Second World War campaign cards now show the two sides' states with a <b>timeline</b> of the front, month by month.",
+      "Card maps: the United States of 1796 now fills its window, the Comanche Nation shows today's states dotted, and Yeltsin and the Lakota get new maps.",
+      "The Historical States cards now give each state's <b>population at its peak</b> in place of its heartland, and the Great Buddha of Kamakura gets a map.",
+      "The Stone Age card gets a <b>timeline</b>, the Ardennes card a map, and a lowercase <i>mercury</i> now opens the metal, never the planet.",
+      "The Pacific card gives the ocean's <b>average depth</b>, Kilimanjaro's gives its prominence, and its map marks the mountain with a peak triangle.",
       "Opening a treasure chest now shows a <b>loading bar</b> and fetches its treasure as the chest appears, so the lid opens without a wait.",
       "On a phone, a place's drawer on the Atlas now opens just above the <b>timeline</b>, which stays in view; tap or drag it up for the cards.",
       "The Atlas timeline's back and forward arrows now move by the <b>years-per-second</b> setting; <b>[</b> and <b>]</b> still jump between changes.",

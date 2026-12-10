@@ -476,7 +476,7 @@
      Keep this list in step with EXTRA_FIELDS in .claude/card-io.js — split-cards.js --check slices
      this declaration out by text and fails if the two have drifted, because a field app.js expects
      lazily and the splitter leaves eager is a field that ships twice. */
-  const CARD_EXTRA_FIELDS = ["abstract", "sources", "why", "quote", "image", "wiki", "questions", "places", "example", "overview"];   // `places` (Atlas v2 Phase 3a): the registry ids a card points at; nothing reads it until 3b
+  const CARD_EXTRA_FIELDS = ["abstract", "sources", "why", "quote", "image", "wiki", "questions", "places", "example", "overview", "family"];   // `places` (Atlas v2 Phase 3a): the registry ids a card points at; nothing reads it until 3b; `family` (2026-12-10): the family tree, cardFamilyHTML
   const cardExtraPrefix = (id) => String(id || "").replace(/-\d+$/, "");
   /* Has this card's heavy half arrived? A community card never has one (its whole record is in the
      deck file), and a card with no prefix we ship simply answers yes so nothing waits for ever. */
@@ -658,7 +658,7 @@
      Northern Zhou who abdicated to Yang Jian in 581, and cnh-381's "Lu Zhi" the Tang minister of the 790s — not the Han men of those names */
   /* …and ru-754 (2026-12-05, on request): "the tide of migration" is a figure of speech, not the sea's Tide */
   /* …and bio-034 (2026-12-10, on request): where the lysosome and the mitochondria "touch" is contact, not the sense of touch */
-  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
+  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "us-144": ["Boston"], "us-515": ["Augustus"], "gw-801": ["First_settlement_of_27_BCE"], "gr-694": ["Ctesiphon"], "rm-569": ["Honorius"], "wh-321": ["Mali"], "rm-384": ["Ptolemy_II_Philadelphus"], "wh-394": ["Liber"], "wh-494": ["Liber"], "rm-508": ["Liber"], "rm-592": ["Liber"], "rm-593": ["Liber"], "rm-619": ["Liber"], "astro-071": ["Hercules"], "astro-108": ["Hercules"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [], sh = (id && GLOSS_OFF_CARD[id]) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
@@ -4442,11 +4442,15 @@
      auto-links only (pass `cardId`); a hand-written data-k is left as written. */
   const GLOSS_REDIRECT_IN = {
     egypt: { Egypt: "Ancient_Egypt" },
+    /* 2026-12-10, on request (us-515): in the United States collection, "Independence Day" is the Fourth of July, not India's */
+    "col-41": { "Independence_Day_(India)": "Independence_Day_(United_States)" },
     /* 2026-12-04, on request: "in the Ancient Rome collection, gloss words like 'Rome' or 'Roman' refer to the 'Ancient Rome' gloss
        rather than the modern city" ("Roman" and "Romans" are Ancient_Rome's own aliases, bound to this collection by GLOSS_SURFACE_ONLY_IN) */
-    "col-40": { Rome: "Ancient_Rome", "Jupiter_(planet)": "Jupiter_(god)" },
+    "col-40": { Rome: "Ancient_Rome", "Jupiter_(planet)": "Jupiter_(god)", Italy: "Roman_Italy" },   /* 2026-12-10, on request (rm-716): "Italian should be an alias for Italia throughout the ancient Rome collection" */
     /* 2026-12-10, on request (gr-899: "Sun (collection specific gloss, only capitalised links)"): a capitalised "Sun" in a Greek card is the god Helios — the
        star's key is case-sensitive, so "the sun" stays plain; gr-826 (Aristarchus' Sizes and Distances of the Sun and Moon) is the star and opts out */
+    /* 2026-12-10, on request (ww2-171: "armour is an incorrect gloss link here. For the ww2 collection, make collection specific gloss for armour"): the German armour is tanks, not body armour */
+    ww2: { Armour: "Armoured_warfare" },
     "col-13": { Sun: "Helios" },   /* 2026-12-10, on request (rm-908): a bare "Jupiter" in a Roman card is the god (the planet's alias links by itself only in Astronomy) */
   };
   /* ONE SURFACE OF A TERM THAT LINKS ONLY INSIDE NAMED COLLECTIONS (2026-12-04, on request). GLOSS_ONLY_IN binds a whole term; this binds
@@ -4458,6 +4462,9 @@
     backbone: { roots: ["bio"], tags: ["biology", "anatomy"] },
     backbones: { roots: ["bio"], tags: ["biology", "anatomy"] },
     roman: { roots: ["col-40"], tags: ["rome", "roman"] },
+    /* 2026-12-10, on request (rm-325: "knight (collection specific gloss for equites)"): a knight elsewhere is the medieval one */
+    knight: { roots: ["col-40"], tags: ["rome", "roman"] },
+    knights: { roots: ["col-40"], tags: ["rome", "roman"] },
     romans: { roots: ["col-40"], tags: ["rome", "roman"] },
     /* the Twenty-Four Histories are China's: "the standard histories" of Rome in rm-716 are not Sima Qian's (2026-12-04, on request) */
     "standard histories": { roots: ["china", "korea", "japan"], tags: ["china", "korea", "japan", "historiography"] },
@@ -12229,6 +12236,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     atlas2nbr: { files: ["atlas/data/card-neighbours.js"] },   // Settings → Describe geography maps: the neighbours sentence of a map card (Phase 5)
     // a members window's SET OF AREAS (`members.areas`, 2026-11-20, us-084): two parts of rings painted by the window, generated by .claude/atlas-build/build-area-sets.js; one bundle per set, named `area:<set>`
     "area:us-reservations": { files: ["atlas/data/us-reservations.js"] },
+    "area:lakota-reservations": { files: ["atlas/data/lakota-reservations.js"] },   // us-048 (2026-12-10): the five Lakota reservations today
     atlas2areas: { files: ["atlas/data/area-outlines.js"] },   // an area's own outline — an island, a lake, a range, a region, a sea — shaded in a card or glossary window instead of a dot (atlas-windows.js ownOutline, 2026-12-04)
     atlas2waters: { files: ["atlas/data/findit-waters.js"] },   // a card or glossary window whose place is a sea, a gulf or a strait shades its outline (atlas-windows.js waterRings, 2026-11-14)
     atlas2findit: { files: ["atlas/data/findit-areas.js", "atlas/data/findit-waters.js"] },   // Find it's area rounds that have a Cliopatria series behind them, frozen from the retired polities.js (Phase 5)
@@ -14040,6 +14048,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   "igor-tale": "#57002A",
   "Avvakum Petrov": "#78061A",
   "Vasily Kliuchevsky": "#215A24",
+  /* Watson, Binet and Simon, and Wundt (Dec 2026), re-swept on merging with the Japanese books, whose inks the first
+     picks had matched: the Xunzi's sweep, each placed before the next, each held 19 or more from the psychologists
+     (Darwin, James, Freud, Pavlov, Thorndike, Köhler, Ebbinghaus, Jung and one another). Watson's wine stands 10.2
+     from its nearest, Virgil, and reads 7.48:1; Binet and Simon's plum 10.0 from Einhard, 5.38:1; Wundt's green 10.1
+     from Aesop, 4.80:1. */
+  "John B. Watson": "#5A212D",
+  "Alfred Binet and Théodore Simon": "#812754",
+  "Wilhelm Wundt": "#305A33",
   /* Dec 2026, adding Jung's Psychology of the Unconscious: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1
      on both tightest light papers, #CBC9BF and #DAD8CF), maximising the CIE76 distance from the 151 inks above. THE
      EURIPIDES TEST: held 19 or more from the books read beside it (Freud, James, Pavlov, Ebbinghaus, Thorndike, Darwin):
@@ -22191,6 +22207,93 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 1, label: "Volume I", note: "The name of Russia and its rulers, the inauguration of the grand dukes, the Church, marriage, war, law and money" },
         { n: 2, label: "Volume II", note: "The lands of Muscovy, the Tartars, Lithuania, the Frozen Ocean, ambassadors, and Herberstein's own journeys" },
       ],
+    },
+    {
+      id: "watson-behaviorism",
+      title: "Behaviorism",
+      author: "John B. Watson",
+      written: "1924–25",
+      year: 1924,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      edition: "W. W. Norton & Company, New York, 1925 (copyright The People's Institute Publishing Company, 1924, 1925)",
+      /* A LIMITED licence: public domain in the US (1924–25) and wherever copyright runs life + 60 or less, since
+         Watson died in 1958 — not yet where it runs seventy. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where it was published in 1924 and 1925. John B. Watson died in 1958, " +
+        "so it is also out of copyright in countries where copyright lasts for the author's life plus sixty years " +
+        "or less, but not yet where it lasts seventy. The text was read off three scans of the 1925 printing in the " +
+        "Internet Archive.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/behaviorism00wats",
+      chapterWord: "Lecture",
+      count: 12,
+      total: 12,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page (book-gloss-sweep, Dec 2026). NAMESAKES: Jack
+         London, Edgar Rice Burroughs, the "George Marshall" of an invented example, the economist "John Smith" of a
+         sceptic's joke; the Nutrition Laboratory of the Carnegie Institution; "Genetic Psychologists" (genetic
+         psychology, not genetics); the Congo Free State (not the river); the verb "dominate"; the Greek language Watson
+         "took" at college; the Internet Archive in the front matter. */
+      glossOff: ["London", "Rice", "George_C._Marshall", "John_Smith_(explorer)", "Nutrition", "Genetics", "Congo_River",
+        "Dominate", "Greece", "Internet"],
+    },
+    {
+      id: "binet-simon-intelligence",
+      title: "The Development of Intelligence in Children",
+      author: "Alfred Binet and Théodore Simon",
+      written: "1905–11",
+      year: 1905,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      translator: "Elizabeth S. Kite",
+      edition: "Publications of the Training School at Vineland, New Jersey, Department of Research, no. 11; Williams & Wilkins Company, Baltimore, 1916",
+      /* A LIMITED licence: public domain in the US (1916) and wherever copyright runs life + 60 or less, since
+         Simon died in 1961 — not yet where it runs seventy. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where this translation was published in 1916. Théodore Simon died in " +
+        "1961, so it is also out of copyright in countries where copyright lasts for the author's life plus sixty " +
+        "years or less, but not yet where it lasts seventy. The text was read off three scans of the 1916 printing " +
+        "in the Internet Archive; its tables were typed from the page images, and its figures and footnotes are not " +
+        "reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/developmentofint00bineuoft",
+      chapterWord: "Chapter",
+      count: 6,
+      total: 6,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page (book-gloss-sweep, Dec 2026). NAMESAKES: W. W.
+         Ireland, the physician; Miss Florence Mateer; a child the text calls "Pig ——"; the streets of Paris named for the
+         Sambre and for Saint-Martin; Levallois-Perret (not the stone tool technique); the test "Three Words in One
+         Sentence" (not the Chinese story collections); the drawing compass of a list of objects; "evolution" as a word
+         whose sense a child is asked; Turkish (the language), a "Greek design" and the British Association. */
+      glossOff: ["Ireland", "Florence", "Pig", "Sambre", "Saint_Martin", "Levallois", "Sanyan", "Compass", "Evolution",
+        "Turkey", "Greece", "Great_Britain"],
+    },
+    {
+      id: "wundt-physiological-psychology",
+      title: "Principles of Physiological Psychology",
+      author: "Wilhelm Wundt",
+      written: "1873–74, revised 1902",
+      year: 1873,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      translator: "Edward Bradford Titchener",
+      edition: "Volume I (Introduction and Part I), translated from the fifth German edition (1902); Swan Sonnenschein & Co., London, and The Macmillan Company, New York, 1904",
+      rights:
+        "Public domain: Wundt died in 1920 and Titchener in 1927, and the translation was published in 1904. The " +
+        "text was read off three scans of the 1904 printing in the Internet Archive; its one table and the text " +
+        "beside its figures were typed from the page images, and its figures and footnotes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/principlesofphys01wund",
+      chapterWord: "Chapter",
+      count: 10,
+      total: 10,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page (book-gloss-sweep, Dec 2026). NAMESAKES:
+         Plato's dialogue the Timaeus (not the historian); "Natural Science" as the name of a conference at Speyer;
+         "epoch-making"; the dog and the senses of taste and smell as words in section heads. */
+      glossOff: ["Timaeus_(historian)", "Natural_science", "Geological_epoch", "Dog", "Taste"],
     },
   ];
   const BOOK_BY_ID = {};
@@ -44937,6 +45040,45 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      dies in the temporal dead zone and takes the whole IIFE with it. See the note at `let ARTEFACTS`. */
   refreshArtefacts();
   function cardSources(c) { return normSources(c && c.sources); }
+  /* THE BORDERS' SOURCES, CITED IN THE LEGEND (2026-12-10, on request: "for all atlas windows on all cards that display historical borders, in the
+     legend above the window, add superscript numbers to cite the sources of the border information"). A window on a past year's borders — a members
+     window with `year` + `groups`, or a war window — names the datasets its borders are drawn from as ordinary footnotes: they are appended, at render
+     time and never stored, after the card's own sources (so no stored marker moves), and the legend's "Borders of …" line carries their markers.
+     The citations are the pinned sources' own attributions (.claude/atlas-build/sources.json); `BORDER_EXT_SRC` adds the sources of the extents drawn
+     from other data than Cliopatria, and `BORDER_WAR_EXT` the war cards whose sides are such extents (from atlas/data/wars.js, which is lazy —
+     re-derive it there when a war card gains one). This does not bring back the old source LINE above the window (`membersNote` still drops it). */
+  const BORDER_SRC = {
+    clio: "Ed Chalstrey, James Bennett et al., <i>Cliopatria</i>, v0.2.0, Seshat: Global History Databank, https://github.com/Seshat-Global-History-Databank/cliopatria, doi:10.5281/zenodo.20274630. CC BY 4.0. [Open access]",
+    poleis: "Folio’s table of the poleis on each side of the Peloponnesian War, year by year, from Thucydides, <i>The Peloponnesian War</i>, trans. Richard Crawley, Xenophon, <i>Hellenica</i>, trans. Carleton L. Brownson, Diodorus Siculus and the Athenian Tribute Lists (IG I³ 259–290), https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200. [Open access]",
+    pleiades: "<i>Pleiades: A Gazetteer of Past Places</i> (Institute for the Study of the Ancient World, New York University, and contributors), https://pleiades.stoa.org. CC BY 3.0. [Open access]",
+    ohm: "OpenHistoricalMap, the polygon of Lacedaemon (relation 2849727), https://www.openhistoricalmap.org/relation/2849727. CC0 1.0. [Open access]",
+    royce: "Charles C. Royce, <i>Indian Land Cessions in the United States</i>, Eighteenth Annual Report of the Bureau of American Ethnology, part 2 (Washington, DC: Government Printing Office, 1899), digitised and georeferenced by the U.S. Forest Service, Office of Tribal Relations, https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_TribalCessionLands_01/MapServer. [Open access]",
+    awmc: "Ancient World Mapping Center, “Roman Empire, 117 CE (extent)” and “Roman Empire, 200 CE (extent)”, AWMC geodata, https://github.com/AWMC/geodata. ODbL 1.0. [Open access]",
+    ww2a: "San Jose, “Second World War Europe MM YYYY de.svg” (monthly maps, August 1939 – December 1942), Wikimedia Commons, vectorised by ww2-atlas, https://github.com/tanimutomo/ww2-atlas. Public domain. [Open access]",
+    ww2b: "United States War Department, General Staff, <i>Atlas of the World Battle Fronts in Semimonthly Phases to August 15, 1945</i>, Combined Arms Research Library, https://cgsc.contentdm.oclc.org/digital/api/collection/p4013coll8/id/3173/download. Public domain. [Open access]",
+  };
+  const BORDER_EXT_SRC = { "pol:ext_athens_and_its_empire": ["poleis", "pleiades"], "pol:ext_sparta_and_its_allies": ["poleis", "pleiades", "ohm"], "pol:ext_sparta": ["ohm"], "pol:ext_messenia": ["ohm"], "pol:ext_western_confederacy": ["royce"] };
+  const BORDER_WAR_EXT = { "gr-235": ["pol:ext_sparta", "pol:ext_messenia"], "gr-236": ["pol:ext_sparta", "pol:ext_messenia"], "gr-237": ["pol:ext_sparta", "pol:ext_messenia"], "gr-461": ["pol:ext_sparta", "pol:ext_messenia"], "gr-521": ["pol:ext_sparta_and_its_allies", "pol:ext_athens_and_its_empire"], "gr-552": ["pol:ext_athens_and_its_empire"], "gr-561": ["pol:ext_sparta_and_its_allies", "pol:ext_athens_and_its_empire"], "us-072": ["pol:ext_western_confederacy"], "wh-330": ["pol:ext_sparta_and_its_allies", "pol:ext_athens_and_its_empire"] };
+  const BORDER_FRONT_CARDS = { "ww2-001": 1 };   // atlas-windows.js WAR_FRONT_CARDS: the windows drawn on the Second World War front's plates
+  function cardBorderSources(c) {
+    if (!c || cardLocatorFront(c)) return [];
+    let ids = null, year = null;
+    const m = cardMembers(c), w = c.members && c.members.overWar ? null : cardWar(c);
+    if (w) { ids = BORDER_WAR_EXT[c.id] || []; }
+    else if (m && m.groups.length) { ids = [].concat.apply([], m.groups.map((g) => g.ids)); year = m.year; }
+    if (!ids) return [];
+    const keys = ["clio"];
+    ids.forEach((id) => (BORDER_EXT_SRC[id] || []).forEach((k) => { if (keys.indexOf(k) < 0) keys.push(k); }));
+    if (ids.indexOf("pol:rome") >= 0 && year != null && year >= 91 && year <= 206) keys.push("awmc");
+    if ((w && BORDER_FRONT_CARDS[c.id]) || (!w && m && m.front)) keys.push("ww2a", "ww2b");   // a members window's front timeline (`members.front`) draws the same plates
+    return keys.map((k) => BORDER_SRC[k]);
+  }
+  // the card's list as the back prints it: its own sources, then the borders' (cardBorderSources)
+  function cardSourcesShown(c) { return cardSources(c).concat(cardBorderSources(c)); }
+  function cardBorderMarks(c) {
+    const n = cardSources(c).length;
+    return cardBorderSources(c).map((_, i) => '<sup class="fn" data-fn="' + (n + i + 1) + '"></sup>').join("");
+  }
   function glossSources(k) {
     const u = uGlossParse(k);
     return normSources(u ? u.entry.sources : (window.GLOSSARY_SOURCES || {})[k]);
@@ -47400,7 +47542,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        drawn on the FRONT, unnamed until the answer is shown, and not again on the back (see cardLocatorFront). */
     /* `alone` (2026-11-18, on request: "the atlas tag 'Italian peninsula' should not be displayed in the atlas windows of other cards"): this card's
        place is drawn on its OWN window only — never as a sibling on another card's (locatorSiblings). `hide` is the viewing card's choice; this is the place's. */
-    return { name: String(l.name || "").trim(), at: [lon, lat], zoom: Number(l.zoom) || 0, kind: kind, area: area, spine: spine, routes: routes && routes.length ? routes : null, within: within, label: lab, hide: hide, also: also, ask: l.ask === true, alone: l.alone === true, land: l.land === true && !!area, role: /^(birth|death|capital)$/.test(String(l.role || "")) ? l.role : "" };   // `land` (2026-11-26): see LAND REGIONS in atlas-windows.js; `role` "capital": the card's own dot IS the ruler's capital, drawn as the square (2026-11-18)
+    return { name: String(l.name || "").trim(), at: [lon, lat], zoom: Number(l.zoom) || 0, kind: kind, area: area, spine: spine, routes: routes && routes.length ? routes : null, within: within, label: lab, hide: hide, also: also, ask: l.ask === true, alone: l.alone === true, land: l.land === true && !!area, modern: l.modern === true, role: /^(birth|death|capital)$/.test(String(l.role || "")) ? l.role : "" };   // `land` (2026-11-26): see LAND REGIONS in atlas-windows.js; `role` "capital": the card's own dot IS the ruler's capital, drawn as the square (2026-11-18)
   }
   /* ---------- WHO FOUGHT, AND WHO WON (`card.war`; Sep 2026, on request) ----------
      A war card's atlas window shades the two sides in two colours — the victors green, the defeated red
@@ -47489,6 +47631,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* `span: [y0, y1]` (2026-10-29, on request: the Three Kingdoms card's "atlas window with a timeline for the whole period"): a members window on a past
        year carries the war windows' timeline over those years, stepping where its states change (`entsTimeline` in atlas.js); `year` is where the pin opens. */
     const span = groups.length && Array.isArray(m.span) && m.span.length === 2 && Number.isInteger(m.span[0]) && Number.isInteger(m.span[1]) && m.span[0] < m.span[1] ? [m.span[0], m.span[1]] : null;
+    /* `front: [YYYYMMDD, YYYYMMDD]` (2026-12-10, on request: ww2-261 "only Nazi Germany and the Soviet Union as states, and show their change in borders on a timeline throughout the campaign"): the
+       timeline's steps are the Second World War front's monthly plates inside those dates (atlas.js `frontPlateDates`), each drawing the front line of its date over the members' states. */
+    const front = groups.length && Array.isArray(m.front) && m.front.length === 2 && Number.isInteger(m.front[0]) && Number.isInteger(m.front[1]) && m.front[0] < m.front[1] ? [m.front[0], m.front[1]] : null;
     /* `layer` (optional, 2026-10-30, on request: Manchuria's card shaded as China's three north-eastern provinces): the keys are names of that
        map-card layer (`china-provinces`, `us-states`, `russia-subjects`) instead of the `world` layer's countries. */
     const layer = m.layer && CARD_MAP_LAYERS[m.layer] ? String(m.layer) : "world";
@@ -47499,7 +47644,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const areaSet = m.areas && typeof m.areas === "object" && DATA_BUNDLES["area:" + m.areas.set] ? String(m.areas.set) : "";
     const shades = areaSet && Array.isArray(m.areas.shades) ? m.areas.shades.map((g) => ({ name: String((g && g.name) || "").trim(), note: String((g && g.note) || "").trim() })).filter((g) => g.name).slice(0, 2) : [];
     if (!keys.length && !shades.length) return null;
-    return { name: name, note: membersNote(m.note), keys: keys, at: at, atName: at ? String(m.atName || "").trim() : "", label: String(m.label || "").trim(), year: groups.length ? year : null, groups: groups, span: span, zoom: Number(m.zoom) || 0, layer: layer, areas: shades.length ? { set: areaSet, shades: shades } : null };
+    return { name: name, note: membersNote(m.note), keys: keys, at: at, atName: at ? String(m.atName || "").trim() : "", label: String(m.label || "").trim(), year: groups.length ? year : null, groups: groups, span: span, front: front, frame: Array.isArray(m.frame) && m.frame.length === 4 && m.frame.every((v) => isFinite(v)) && m.frame[0] < m.frame[2] && m.frame[1] < m.frame[3] ? m.frame.map(Number) : null, zoom: Number(m.zoom) || 0, layer: layer, areas: shades.length ? { set: areaSet, shades: shades } : null };
   }
   /* NO SOURCE LINE ABOVE A WINDOW (2026-11-19, on request: "remove the source attribution line above atlas windows"): a members note that only says whose
      borders these are ("borders as the Cliopatria dataset maps them") is dropped at render, and a note that starts with that clause keeps only what follows it;
@@ -47760,9 +47905,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        the Atlas popup's `noLocator` lifts it out before it removes the window (mountCardBack), so it still survives there. */
     /* "DISCOVERED!" STANDS AFTER THE HEADING (2026-11-19, on request: the chip at the window's top left covered the Collection / All switch), inline, not over the map. */
     return '<div class="card-loc"><div class="loc-head"><span class="label">' + (w ? "Who fought" : m ? esc(m.label || "Members") : "Location") + "</span>" + mcNewHTML() + "</div>" +
-      cardWarKeyHTML(w) + cardMembersKeyHTML(m) +
+      cardBorderKey(c, cardWarKeyHTML(w) + cardMembersKeyHTML(m)) + (!w && !m && l && l.modern ? '<div class="war-key members-key"><span class="wk-side wk-note wk-borders"><span class="wk-role">Present-day borders</span></span></div>' : "") +
       cardLocatorWindowHTML(c, l, w, m, "map-loc" + (w ? " map-war" : m ? " map-members" : ""), said, true) +
       "</div>";
+  }
+  /* the borders' footnote markers (cardBorderSources) go at the end of the legend's "Borders of …" line; a legend with no such line (a war window, a
+     window with a timeline) gains one that says "Historical borders" */
+  function cardBorderKey(c, key) {
+    const marks = cardBorderMarks(c);
+    if (!marks || !key) return key;
+    const i = key.indexOf("wk-borders");
+    if (i >= 0) { const j = key.indexOf("</span></span>", i); if (j >= 0) return key.slice(0, j) + marks + key.slice(j); }
+    const k = key.lastIndexOf("</div>");
+    return key.slice(0, k) + '<span class="wk-side wk-note wk-borders"><span class="wk-role">Historical borders' + marks + "</span></span>" + key.slice(k);
   }
   function mcNewHTML() { return '<span class="mc-new" role="status" hidden>' + esc(t("Discovered!")) + "</span>"; }
   // the window itself: on the back (`named`, with the globe button) or, for a card whose locator asks (cardLocatorFront), as the question on the front
@@ -47775,9 +47930,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       (m && m.areas ? ' data-map-areas="' + esc(m.areas.set) + '" data-map-areas-n="' + ((m.areas.shades || []).length || 2) + '"' : "") +
       // a present-day members window with no seat names its group, never its first key (Manchuria, not "Heilongjiang"; 2026-10-30)
       (m && !at && !m.groups.length && !m.areas ? ' data-map-name="' + esc(m.name) + '"' : "") +
-      (m && m.groups.length ? ' data-map-year="' + m.year + '" data-map-groups="' + esc(m.groups.map((g) => g.ids.concat((g.minus || []).map((x) => "-" + x)).join("|")).join(";")) + '"' + (m.span ? ' data-map-span="' + m.span[0] + "," + m.span[1] + '"' : "") : "") +
+      (m && m.groups.length ? ' data-map-year="' + m.year + '" data-map-groups="' + esc(m.groups.map((g) => g.ids.concat((g.minus || []).map((x) => "-" + x)).join("|")).join(";")) + '"' + (m.span ? ' data-map-span="' + m.span[0] + "," + m.span[1] + '"' : "") + (m.front ? ' data-map-front="' + m.front[0] + "," + m.front[1] + '"' : "") : "") + (m && m.frame ? ' data-map-frame="' + m.frame.join(",") + '"' : "") +
       (l && l.kind !== "point" ? ' data-map-kind="' + esc(l.kind) + '"' : "") +
       (l && l.within ? ' data-map-within="' + esc(l.within) + '"' : "") +
+      (l && l.modern ? ' data-map-modern="1"' : "") +   // `modern` (2026-12-10, us-046): a History locator of a PRESENT-DAY place — today's borders, the states dotted, and a "Present-day borders" line
       (l && l.label ? ' data-map-label="' + l.label[0] + "," + l.label[1] + '"' : "") +
       // "lon,lat lon,lat …" — a compact attribute rather than JSON, which would have to be escaped into
       // the markup and parsed back out again for a list of numbers
@@ -48012,7 +48168,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        citations and the fold is not the template's to reinvent. The successive-relearning row used to be
        appended here too; it now lives in the study card's HEADER (see critPipsHTML), which serves a typed
        card and a curated one alike and needs no branch of its own. */
-    if (typed != null) return typed + sourcesHTML(cardSources(c)) + cardReportHTML(c);
+    if (typed != null) return typed + sourcesHTML(cardSourcesShown(c)) + cardReportHTML(c);
     let html = "";
     if (c.answer) {
       html += '<div class="answer"><div class="answer-main"><span class="label">Answer' + ttsPlayHTML("answer", true, c) + "</span>";
@@ -48045,6 +48201,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     html += cardNoteHTML(c);   // the reader's own line about this card, under the answer it is about
     html += cardOverviewHTML(c);   // a battle's or a war's two sides, between the answer box and the Background
+    html += cardFamilyHTML(c);   // a god's, a hero's or a ruler's family, two generations up and down
     const hasImg = !!(c.image && c.image.src);
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
     // that carries both — and there the picture wins, so existing cards keep rendering as they always did.
@@ -48112,7 +48269,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // they can be checked without re-opening prose the reader has already read
     // the country's graphs, right above the Sources (2026-12-10, on request; see cardGraphsHTML)
     html += cardGraphsHTML(c);
-    html += sourcesHTML(cardSources(c));
+    html += sourcesHTML(cardSourcesShown(c));
     // …and, last of all, the way on: the answer's own Wikipedia article (see learnMoreHTML)
     html += learnMoreHTML(c);
     // …and the very last thing: one foot row — for an admin the card's id at the left (cardAdminIdHTML),
@@ -48335,7 +48492,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const TL_MON3 = TL_MONTHS.map((m) => m.slice(0, 3));
   // "YYYY" | "YYYY-MM" | "YYYY-MM-DD" (a leading "-" for BCE) → { y, mo, d, t, unit }: t is a fractional year, unit its precision
   function tlParse(s) {
-    const m = /^(-?\d{1,6})(?:-(\d{2}))?(?:-(\d{2}))?$/.exec(String(s == null ? "" : s).trim());
+    const m = /^(-?\d{1,7})(?:-(\d{2}))?(?:-(\d{2}))?$/.exec(String(s == null ? "" : s).trim());
     if (!m) return null;
     const y = +m[1], mo = m[2] ? +m[2] : 0, d = m[3] ? +m[3] : 0;
     if (!y || (mo && (mo < 1 || mo > 12)) || (d && (d < 1 || d > 31))) return null;
@@ -48577,7 +48734,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       (function () { const r = cardCollectionRoot(c.id); return r ? '<a class="tl-all" href="#timeline/' + encodeURIComponent(r.id) + '">' + esc(nodeTitle(r)) + "’s whole timeline →</a>" : ""; })() +   // the timeline page (Nov 2026)
       '</p></div>';
   }
-  // the axis: ~one tick per 95 px, from 1, 2, 5 … 500,000 years (World History's Palaeolithic spans 300,000), or 1 – 12 months when the window is under three years
+  // the axis: ~one tick per 95 px, from 1, 2, 5 … 2,500,000 years (World History's Stone Age spans 3.3 million, so a year may have 7 digits, 2026-12-10), or 1 – 12 months when the window is under three years
   function tlTicks(a, b, px) {
     const span = b - a, max = Math.max(3, Math.floor(px / 95)), out = [];
     if (span <= 3) {
@@ -48586,7 +48743,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       for (; k / 12 <= b; k += m) { const y = Math.floor(k / 12 + 1e-9), mo = k - y * 12; const yl = y < 0 ? (-y) + " BCE" : String(y); out.push({ t: k / 12, label: mo === 0 ? yl : TL_MON3[mo] + " " + yl }); }
       return out;
     }
-    const st = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000, 20000, 25000, 50000, 100000, 200000, 250000, 500000].find((s) => span / s <= max) || 500000;
+    const st = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000, 20000, 25000, 50000, 100000, 200000, 250000, 500000, 1000000, 2000000, 2500000].find((s) => span / s <= max) || 2500000;
     for (let v = Math.ceil(a / st) * st; v <= b + 1e-9; v += st) out.push({ t: v, label: v < 0 ? (-v).toLocaleString("en-GB") + " BCE" : String(v) });
     return out;
   }
@@ -48742,6 +48899,47 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<span class="ov-bar-n">' + pa + '%</span><span class="ov-bar-track"><span class="ov-bar-l" style="width:' + pa + '%"></span>' +
       '<span class="ov-bar-r"></span></span><span class="ov-bar-n">' + pb + "%</span></div>";
   }
+  /* THE FAMILY TREE (2026-12-10, on request: "for all cards about gods/goddesses, mythical heroes, or dynastic rulers, add a family tree
+     section, up to 2 generations up and down. Names in these sections should be clickable gloss links"). The heavy field `family`:
+       { grandparents, parents, siblings, spouses, children, grandchildren: [ "Name" | { n: "Name", k: "Glossary_key", note: "by Hera" } ],
+         cite: [n], note: "…" }
+     every list optional. A name opens its glossary term: the entry's `k`, else the name itself where it is a glossary key; a name with
+     neither is plain text. Drawn between the Overview and the Background, generation by generation, the card's own subject in the middle
+     row between its siblings and its spouses. `cite` numbers the card's own sources; `note` is one plain sentence (variant traditions). */
+  const FAM_ROWS = [["grandparents", "Grandparents"], ["parents", "Parents"], ["self", ""], ["children", "Children"], ["grandchildren", "Grandchildren"]];
+  function famPersonHTML(x) {
+    const o = typeof x === "string" ? { n: x } : (x && typeof x === "object" ? x : null);
+    if (!o || !String(o.n || "").trim()) return "";
+    const n = esc(String(o.n).trim()), G = window.GLOSSARY || {};
+    const k = o.k && (o.k in G) ? String(o.k) : (String(o.n).trim().replace(/ /g, "_") in G ? String(o.n).trim().replace(/ /g, "_") : "");
+    return '<span class="fam-p">' + (k ? '<span class="ttip" data-k="' + esc(k) + '">' + n + "</span>" : n) +
+      (o.note ? '<span class="fam-note">' + esc(String(o.note)) + "</span>" : "") + "</span>";
+  }
+  function cardFamilyHTML(c) {
+    const f = c && c.family;
+    if (!f || typeof f !== "object") return "";
+    const list = (k) => (Array.isArray(f[k]) ? f[k] : []).map(famPersonHTML).filter(Boolean);
+    let rows = "", any = false;
+    for (const [k, lbl] of FAM_ROWS) {
+      if (k === "self") {
+        const sib = list("siblings"), sp = list("spouses");
+        const me = '<span class="fam-p fam-me">' + esc(String(c.answerText || String(c.answer || "").replace(/<[^>]*>/g, ""))) + "</span>";
+        rows += '<div class="fam-gen fam-self">' +
+          (sib.length ? '<div class="fam-side"><span class="fam-k">Siblings</span><div class="fam-people">' + sib.join("") + "</div></div>" : "") +
+          '<div class="fam-side fam-mid">' + me + "</div>" +
+          (sp.length ? '<div class="fam-side"><span class="fam-k">Spouses</span><div class="fam-people">' + sp.join("") + "</div></div>" : "") + "</div>";
+        if (sib.length || sp.length) any = true;
+        continue;
+      }
+      const ps = list(k);
+      if (!ps.length) continue;
+      any = true;
+      rows += '<div class="fam-gen"><span class="fam-k">' + lbl + '</span><div class="fam-people">' + ps.join("") + "</div></div>";
+    }
+    if (!any) return "";
+    return '<div class="card-family"><span class="label">Family</span><div class="fam-tree">' + rows + "</div>" +
+      (f.note || (Array.isArray(f.cite) && f.cite.length) ? '<p class="fam-foot">' + esc(String(f.note || "")) + ovFns(f.cite) + "</p>" : "") + "</div>";
+  }
   function cardOverviewHTML(c) {
     const ov = c && c.overview;
     if (!ov || typeof ov !== "object" || !Array.isArray(ov.sides) || ov.sides.length !== 2) return "";
@@ -48796,6 +48994,24 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function linkOverviewGloss(container, card, off, scope) {
     const ov = card && card.overview, own = (ov && Array.isArray(ov.glossOff)) ? ov.glossOff : [];
     const offAll = (off || []).concat(own);
+    /* `ov.links` (2026-12-10, on request: wh-321's "Thebes" is the Greek city, which no alias may claim site-wide): { surface: glossary key }, the
+       first occurrence of each surface in the table's text wrapped as a hand link before the automatic pass, which then leaves it alone */
+    const links = (ov && ov.links && typeof ov.links === "object") ? ov.links : {};
+    for (const surf of Object.keys(links)) {
+      const key = String(links[surf] || ""); if (!surf || !key || !(key in window.GLOSSARY)) continue;
+      let done = false;
+      container.querySelectorAll(".card-overview .ov-v, .card-overview .ov-name").forEach((el) => {
+        if (done) return;
+        const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null); let n;
+        while (!done && (n = w.nextNode())) {
+          if (n.parentNode && n.parentNode.closest && n.parentNode.closest(".ttip")) continue;
+          const i = n.nodeValue.indexOf(surf); if (i < 0) continue;
+          const after = n.splitText(i); after.splitText(surf.length);
+          const sp = document.createElement("span"); sp.className = "ttip"; sp.setAttribute("data-k", key); sp.textContent = surf;
+          after.parentNode.replaceChild(sp, after); done = true;
+        }
+      });
+    }
     container.querySelectorAll(".card-overview .ov-v, .card-overview .ov-name").forEach((el) => {
       try { autoLinkGlossary(el, card && card.answer, offAll, scope, card && card.id); } catch (err) {}
     });

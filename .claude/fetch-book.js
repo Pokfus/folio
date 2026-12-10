@@ -2261,7 +2261,768 @@ const MEG_PAGES = [
 ];
 const megAt = (page) => MEG_PAGES.findIndex((p) => p[0] === page) + 1;
 const MEG_ARRIAN = megAt("Introduction (Arrian)");
-
+/* Binet and Simon's footnotes open on their figure, which the scans read as a figure, a quotation mark, a star or a
+   guillemet ("2« Les enfants", "i» See p. 67", "' Editor's note"), with a capital after it: the `smallNote` of the
+   leaves where the body is set in the small type too (see that entry). */
+const BINET_NOTE = /^(?:[*♦»«"'^’‘°]+\S*|\d{1,2}[°«»"'’]*|[il][»«°"'’^]+\S*)\s+[A-Z“"‘'(]/;
+/* Binet and Simon's tables, typed by hand from the page images of the 1916 printing (each read against the first
+   scan's OCR rows, which keep the figures but not the columns): `leaf` is the first scan's leaf, `y` the band of the
+   page the table (and its italic title) fills — its words are dropped there as a figure's are (`figs`) — and the table
+   goes back after the words `after`, which close a paragraph or are split from what follows (a table's later pages are
+   entries with a band and no `after`); `note` is the printed note under it. `heads` is the number of
+   heading rows (default 1), and a row opening on "#" is a heading row inside the table; a cell is "|"-separated, and one ending "^n" spans n columns. */
+const BINET_TABLES = [
+  { leaf: 86, y: [0.299, 0.505], after: "Here is the table:", cap: "Height in Meters for Children Classed by Order of Birth in a Family",
+    rows: ["Age|Only child|First|Second|Third|Fourth|Fifth|Sixth|Seventh",
+      "13|1.50|1.49|1.34|1.70|1.44|1.51|1.38|1.70", "12|1.44|1.40|1.41|1.40|1.42|1.39|1.53|1.23", "11|1.36|1.36|1.38|1.39|1.31|1.35|1.38|1.42",
+      "10|1.35|1.33|1.33|1.29|1.29|1.31|1.31|1.30", "9|1.30|1.27|1.29|1.30|1.31|1.30|1.22|", "8|1.25|1.24|1.23|1.24|1.21|1.26|1.21|",
+      "7|1.19|1.19|1.18|1.21|1.21|1.24||", "6|1.14|1.16|1.12|1.12|1.10|||"] },
+  { leaf: 87, y: [0.100, 0.335], after: "The smaller the figure the more precocious the child.", cap: "Precocity of Children Relative to their Order in the Family",
+    rows: ["Age|Only child|First|Second|Third|Fourth|Fifth|Sixth|Seventh|Ninth",
+      "14|1.25|1.50|1.50|1.25|2|2|1|2|", "13|1.50|2.40|2.21|3.14|1.80|3.50|2|6|6", "12|2.50|3.33|3.14|3.66|5.14|4.66|2.50|2|",
+      "11|5.45|5.52|4.82|4.36|5.50|5|5|4|", "10|6.16|6.92|6.52|5.75|7|6.50|7.50||", "9|8.14|7|7.95|7.88|8.4|8.75|10||",
+      "8|9.16|9.28|9.30|9.23|8.75|8|||", "7|9.50|9.87|9.80|9.80|10||||"] },
+  { leaf: 91, y: [0.320, 0.625], after: "There are 51 out of 187 who are", cap: "Limits for Subnormals (Boys)", heads: 2,
+    rows: ["Age|Height|Diameter ant.-post. cephalic|Diameter transverse cephalic|Sum of the two diameters", "|cm.|mm.|mm.|mm.",
+      "6|100.0|164|133.0|300", "7|105.0|166|135.0|", "8|110.0|169|136.0|306", "9|115.0|171|137|", "10|120.0|172|138|312", "11|125.0|173|139|",
+      "12|130.0|174|140.0|318", "13|135.0|175|141.0|", "14|140.0|178|142.0|322", "15|142.5|179|143.5|", "16|145.0|180|145.0|328",
+      "17|147.5|181|146.0|", "18|150.0|182|147.0|330"] },
+  { leaf: 110, y: [0.100, 0.595], after: "any child whatever.", cap: "Experiment of Reasoned Comparisons",
+    rows: ["Names|No reply|Reply to supplementary question|Reply to first question|One correct comparison|Two correct comparisons|Three correct comparisons|One repetition same response|Two repetitions same response|Absurdities",
+      "#Boys of Nine Years|||||||||",
+      "Altmaye||+||+|+||||", "Lamarq||+||+|+|+||+|", "Valent||+||+|?|+|||", "Guillerm||+||+|+|+|||",
+      "Baz|||+|+|+|+|+||", "Bonj|||+|+|+|+|||", "Dumo|||+|+|+|+|||", "Brie|||+|+|+|+|||",
+      "#Boys of Seven Years|||||||||",
+      "Larche|+||||||||", "Barr||+||||+|||+", "Pist||+|||+|+|||+", "Vagn||+||+||+|+||+", "Dast||+||+|+|+|+||?",
+      "Leho||+||+|+|+|+||?", "Vala||+||+|+|+||+|", "Girau||+||+|+|+|||", "Ab|||+|+|+|+||+|", "Dugues|||+|+|+|+||+|"] },
+  { leaf: 113, y: [0.252, 0.582], after: "precautions that should be taken.", heads: 3,
+    cap: "Averages Obtained in an Experiment of Verbal Memory of Immediate Repetition with Ten Children Each, of Seven, Nine and Eleven Years",
+    rows: ["Sentences to repeat|Number of exact repetitions^3|Number of incomplete repetitions^9", "||||More than half^3|Less than half^3|Absurdities and obscurities^3",
+      "|7 yrs.|9 yrs.|11 yrs.|7 yrs.|9 yrs.|11 yrs.|7 yrs.|9 yrs.|11 yrs.|7 yrs.|9 yrs.|11 yrs.",
+      "“I get up|8|9|9|2|2|3|0|0|0|2|1|1", "“In summer|8|10|10|2|0|1|0|1|0|2||", "“Germaine|8|10|8|2|0|2|0|0|0|||",
+      "“The horse|3|7|5|6|2|5|0|0|0|2||", "“It is one|0|1|3|4|5|4|6|4|3|5|1|", "“The chestnut tree|0|0|0|0|0|5|10|10|5|2||1",
+      "“One must not say|4|3|9|5|4|1|1|2|0|3|4|1", "“One must not confound|0|5|6|2|3|4|8|4|0|8|5|2", "Total|31|46|50|23|16|25|25|21|8|24|11|5"] },
+  { leaf: 116, y: [0.100, 0.860], after: "Here is the one that these results give us.",
+    cap: "Seriation of Results Obtained by the Immediate Repetition of Sentences of 14 to 15 Words Each",
+    rows: ["Names|Number of sentences exactly repeated|Number of the sentence exactly repeated|In which sentence the absurdity manifests itself",
+      "#Children of Seven Years|||",
+      "Leho|1|2|1, 5, 7", "Vala|2|1, 3|2, 4, 5, 6, 7, 8", "Dugues|2|2, 5|1, 7, 8", "Dast|3|1, 2, 3|5, 6", "Ab|3|1, 2, 3|7", "Larch|3|1, 2, 3|7",
+      "Pist|3|1, 3, 8|2, 4, 6", "Barr|4|1, 2, 3, 5|7", "Girau|5|1, 2, 3, 5, 8|6, 7", "Vagni|5|1, 2, 3, 5, 8|6, 7",
+      "#Children of Nine Years|||",
+      "Bonj|2|2, 3|1, 5, 7", "Dum|4|1, 2, 3, 8|5, 7", "Altma|4|1, 2, 3, 8|7", "Valent|4|1, 2, 3, 8|5, 7", "Guillerm|4|1, 2, 3, 8|7",
+      "Brie|5|1, 2, 3, 6, 7|5", "Berque|5|1, 2, 3, 5, 7|", "Lamar|5|1, 2, 3, 7, 8|6", "Bazi|6|1, 2, 3, 5, 7, 8|", "Gros|7|1, 2, 3, 5, 6, 7, 8|",
+      "#Children of Eleven Years|||",
+      "Corn|3|1, 2, 3|5, 7", "Lecle|3|1, 2, 5|4, 7", "Taudi|4|2, 3, 5, 7|1", "Bertra|4|1, 2, 3, 5|", "Calif|5|1, 2, 3, 5, 8|", "Lev|5|1, 2, 5, 6, 7|",
+      "Gorgi|6|1, 2, 3, 5, 7, 8|", "Leno|6|1, 2, 3, 5, 7, 8|", "Barr|7|1, 2, 3, 5, 6, 7, 8|", "Vign|7|1, 2, 3, 5, 6, 7, 8|"] },
+  { leaf: 117, y: [0.330, 0.600], after: "look than the younger ones.", heads: 2, cap: "Seriation of the results obtained by the Memory for 13 Pictures",
+    rows: ["Children of 7 years^2|Children of 9 years^2|Children of 11 years^2", "|Number of pictures||Number of pictures||Number of pictures",
+      "Leho|3|Bergue|2|Lecle|4", "Vala|3|Altma|4|Lév|5", "Dugues|3|Bonfi|5|Taudi|6", "Larch|3|Lamar|5|Barri|6", "Dast|4|Dumo|6|Bertra|7",
+      "Barri|4|Valen|6|Debr|7", "Vagn|5|Guillerm|8|Gorgi|8", "Abt|6|Brie|8|Calif|9", "Pist|6|Gros|8|Vign|10", "Gira|6|Bazi|10|Ga|10",
+      "Average|4.3|Average|6.2|Average|7.2"] },
+  { leaf: 119, y: [0.155, 0.415], after: "it is an omission to be corrected another time.", heads: 2, cap: "Seriation obtained from the memory for figures",
+    rows: ["Children of 7 years^2|Children of 9 years^2|Children of 11 years^2", "Names|Maximum series|Names|Maximum series|Names|Maximum series",
+      "Pist|3|Dumo|4|Bertra|5", "Leho|4|Bonfi|5|Calif|5", "Dugues|5|Altma|5|Lecle|6", "Girau|5|Guillerm|6|Levy|6", "Larch|5|Valen|6|Vign|6",
+      "Vagni|6|Berque|6|Gorgi|6", "Alt|6|Bazi|7|Gano|6", "Barri|6|Lamar|7|Taudi|7", "Vala|6|Gross|7|Debre|7", "Dast|7|Brie|7||",
+      "Average|5.3|Average|6.0|Average|6.0"] },
+  { leaf: 121, y: [0.335, 0.645], after: "but this is not very significant.", heads: 2, cap: "Test of the Short Lines. Seriation of the Number of Errors",
+    rows: ["Children of 7 years^3|Children of 9 years^3|Children of 11 years^3",
+      "Names|No. of errors|Number of the line where the error is made|Names|No. of errors|Number of the line where the error is made|Names|No. of errors|Number of the line where the error is made",
+      "Vala|4|10, 13, 14, 15|Berqu|2|12, 14|Lévy|2|9, 12", "Dast|3|9, 13, 15|Guill|2|11, 15|Taudi|0|", "Larch|3|11, 13, 15|Dumo|1|15|Barri|0|",
+      "Barri|2|12, 14|Lamar|1|11|Lecle|0|", "Abt|1|14|Bazi|1|15|Calif|0|", "Leho|1|11|Altma|1|9|Debr|0|", "Girau|1|13|Bonfi|1|14|Ganon|0|",
+      "Vagni|1|15|Valent|1|14|Bertra|0|", "Dugues|1|13|Brie|0|0|Vign|0|", "Pist|0|0|Bazi|0|0|Gorgi|0|", "|||Gros|0|0|||"] },
+  { leaf: 122, y: [0.100, 0.810], after: "it takes little more than a minute.", cap: "Comparison of Long Lines. Seriation of Number of Errors",
+    rows: ["Names|Number of errors|Number of line where error occurred", "#Children of Seven Years||",
+      "Barri|7|3, 5, 7, 8, 9, 10, 11", "Vala|6|3, 5, 6, 8, 9, 11", "Dugues|6|2, 6, 7, 8, 10, 11", "Leho|6|2, 6, 7, 8, 10, 11", "Dast|5|1, 4, 5, 9, 12",
+      "Larch|5|3, 4, 7, 8, 11", "Pist|4|6, 8, 9, 12", "Abt|4|3, 6, 10, 11", "Vagn|4|1, 5, 9, 12", "Girau|3|6, 7, 10", "Average|5.0|",
+      "#Children of Nine Years||",
+      "Valent|6|1, 2, 3, 5, 7, 10", "Dumo|6|4, 6, 7, 8, 10, 11", "Altma|6|2, 4, 6, 8, 10, 11", "Gross|5|3, 6, 8, 10, 11", "Berqu|5|2, 3, 6, 9, 12",
+      "Bonfi|3|7, 8, 12", "Guillerm|3|5, 8, 12", "Lamar|3|4, 7, 9", "Berqu|2|3, 11", "Bazi|2|5, 12", "Brie|1|9", "Average|4.2|",
+      "#Children of Eleven Years||",
+      "Bertra|7|3, 7, 8, 9, 10, 11, 12", "Lévy|6|2, 4, 6, 7, 8, 10", "Vign|5|2, 6, 7, 8, 10", "Barri|4|3, 6, 8, 12", "Gorgi|3|2, 6, 10", "Taudi|3|6, 10, 11",
+      "Lecle|2|7, 11", "Calif|2|7, 10", "Gano|2|2, 3", "Debra|1|3", "Average|3.5|"] },
+  { leaf: 124, y: [0.110, 0.840], after: "is a sign of the development of voluntary motor power.", cap: "Seriation of the Results Furnished by the Arrangement of Weights",
+    rows: ["Names|Total number of errors|Order given to the weights|Errors by test",
+      "#Children of Seven Years|||",
+      "Vagni|22|15, 6, 3, 9, 12|8",
+      "||15, 9, 6, 3, 12|6",
+      "||15, 3, 6, 9, 12|8",
+      "Valad|20|15, 3, 12, 9, 6|6",
+      "||12, 15, 6, 3, 9|6",
+      "||3, 15, 9, 6, 12|8",
+      "Dast|20|15, 3, 6, 9, 12|8",
+      "||15, 6, 12, 9, 3|4",
+      "||15, 3, 6, 9, 12|8",
+      "Larch|14|15, 12, 9, 3, 6|2",
+      "||15, 9, 3, 6, 12|6",
+      "||15, 6, 12, 3, 9|6",
+      "Dugue|13|15, 9, 12, 6, 3|2",
+      "||12, 15, 9, 3, 6|4",
+      "||9, 12, 6, 15, 3|7",
+      "Pist|10|15, 9, 12, 3, 6|4",
+      "||15, 6, 12, 9, 3|4",
+      "||15, 12, 9, 3, 6|2",
+      "Leho|6|15, 9, 12, 6, 3|2",
+      "||15, 9, 12, 6, 3|2",
+      "||15, 12, 6, 9, 3|2",
+      "Abt|6|12, 15, 9, 6, 3|2",
+      "||12, 15, 9, 6, 3|2",
+      "||15, 9, 12, 6, 3|2",
+      "Barri|2|15, 12, 9, 3, 6|2",
+      "||15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "Girau|0|15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "#Children of Nine Years|||",
+      "Altma|12|15, 12, 6, 9, 3|2",
+      "||15, 3, 9, 6, 12|6",
+      "||15, 9, 6, 12, 3|4",
+      "Lamar|10|15, 12, 9, 6, 3|0",
+      "||15, 12, 3, 6, 9|4",
+      "||15, 9, 6, 3, 12|6",
+      "Guillerm|6|15, 12, 9, 3, 6|2",
+      "||12, 15, 6, 9, 3|4",
+      "||15, 12, 9, 6, 3|0",
+      "Grapi|4|12, 15, 9, 6, 3|2",
+      "||15, 9, 12, 6, 3|2",
+      "||15, 12, 9, 6, 3|0",
+      "Berqui|2|15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "||15, 12, 6, 9, 3|2",
+      "Dumo|2|15, 12, 9, 6, 3|0",
+      "||15, 12, 6, 9, 3|2",
+      "||15, 12, 9, 6, 3|0",
+      "Bazi|2|15, 12, 9, 3, 6|2",
+      "||15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "Brie|2|15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "||12, 15, 9, 6, 3|2",
+      "Valent|0|15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "Bonfi|0|15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "Gros|0|15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "#Children of Eleven Years|||",
+      "Debra|10|9, 6, 12, 15, 3|8",
+      "||12, 15, 9, 6, 3|2",
+      "||15, 12, 9, 6, 3|0",
+      "Lecler|4|12, 15, 9, 6, 3|2",
+      "||15, 12, 9, 3, 6|2",
+      "||15, 12, 9, 6, 3|0",
+      "Barri|4|15, 12, 9, 3, 6|2",
+      "||15, 12, 9, 3, 6|2",
+      "||15, 12, 9, 6, 3|0",
+      "Lévy|2|15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "||12, 15, 9, 6, 3|2",
+      "Vign|2|15, 9, 12, 6, 3|2",
+      "||15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "Gorgi|2|15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "||12, 15, 9, 6, 3|2",
+      "Gan|0|15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "Tandi|0|15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "Bertra|0|15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "Calif|0|15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0",
+      "||15, 12, 9, 6, 3|0"] },
+  { leaf: 125, y: [0.100, 0.880] },
+  { leaf: 126, y: [0.100, 0.820] },
+  { leaf: 127, y: [0.755, 0.895], after: "are the details of the exactness of position.", heads: 2, cap: "Number of Times Each Weight Was Put in Correct Position",
+    rows: ["|Weight^5", "|15|12|9|6|3", "For 10 children of 11 years|25|24|28|26|27", "For 11 children of 9 years|29|24|23|24|26", "For 10 children of 7 years|24|10|12|12|15"] },
+  { leaf: 129, y: [0.370, 0.585], after: "(See p. 57, for the explanation).",
+    rows: ["Children of 7 years^2|Children of 9 years^2|Children of 11 years^2",
+      "Leho|0|Mont|0|Bertra|1 h", "Daste|0|Briet|0|Vigné|1 h", "Barri|0|Valent|1 h|Barri|1 h", "Larch|0|Dumo|1 h|Taud|2 h", "Abl|1 h|Gross|1 h|Lecler|3 h",
+      "Dugues|1 h|Lamar|2 h|Lévy|3 h", "Girau|2 h|Grap|2 h|Debr|2 av", "Vala|3 h|Altma|2 h|Gorgi|2 av", "Vagna|3 h|Bazi|3 av|Gano|3 av", "Pist|3 av|Berquin|3 av||"] },
+  { leaf: 132, y: [0.040, 0.960], after: "the silences and the absurd, ambiguous, nonsensical replies.", cap: "", rows: [
+      "Questions|Replies marked 1|Replies marked 2|Replies marked 3|Replies marked 4|Absurd replies",
+      "1. When one is sleepy what must one do?|One must sleep.—One must go to bed.—One undresses and goes to bed.|One must undress.|||",
+      "2. When it is cold what must one do?|One must cover up well.—One must get warm.—Cover up well so as not to take cold.|Get warm near the fire.—Make a fire.—Cover up your face.|Stay home.—Stay in the house.||",
+      "3. When one is in danger of being late for school what must one do?|One must hurry.—One must run.—One must go quickly.|Be a little quicker the next day.—Ring the bell.—One will be kept in.—One must get up early.|||",
+      "4. When one sees that it is raining, when one is going out, what must one do?|One must take an umbrella.—One must take a rain coat.—One must cover up well.|One must not go out.—Stay at home.—Do not go out.—Protect yourself.—One must stay at school.|||",
+      "5. When one is tired, and has not enough money to take the omnibus, what must one do?|Walk more slowly.—One should rest and then go on.—One must rest so as to be able to walk.|One must sit.—One must rest.—Rest on a bench.|One must go afoot.—One must walk.—Walk.—Go afoot.|One must make money.—One cannot go.—One must start earlier.—One must not go.—One must go home.—Take a taxi.|",
+      "6. When one has missed the train what must one do?|Wait for another.—Take the next.—Wait for the second.—One must take the one following.|One must wait.|One must try not to miss it again.—Take the trolley.—Walk.—Take the omnibus.—Go home.||Because one hasn’t enough money.",
+      "7. When one breaks something belonging to another what must one do?|One must pay and ask to be excused.—You must ask the person to whom it belongs to excuse you.|One must pay.—Replace it.—Pay for it.—Buy another.|Mend it.—Give it back.|We must fight.|Go to the doctor.",
+      "8. When one finds that one’s copy book has been stolen, what must one do?|Ask it of the teacher.—Take a complaint to the teacher.—Speak to the principal.|Ask for it.—Tell it.|Try to find the copy book.—Find the thief.—Hunt for it.|Buy another.—Replace it.—Go take it.—Take it from the person who stole it.—He must pay.|",
+      "9. When the house is on fire what must one do?|Call the fireman.—Telephone.|Save oneself.—Run into the street.—One must run so as not to be burned.|One must get away.—One must put out the fire.||",
+      "10. When one has been struck by a playmate who did not mean to do it, what must one do?|Pardon.|Do not tell it to the teacher.—One must not tell.—One must not complain.—Say nothing.|Do not hit back.—Do him no harm.—Tell him to pay attention.—Tell him like this: don’t do it again or you will be told on to the teacher.—You must not do to him, what he did to you.|Tell the teacher.—Defend yourself.|",
+      "11. When one has need of good advice, what must one do?|Ask it of the teacher.—Ask it of one’s parents.—Ask it of some person you can trust.—Ask it of someone older.|One must ask it of someone.|One must listen.—Listen well.||Take care of one’s self.—One has nothing to do.—Do nothing.—One must write.",
+      "12. When one is lazy, and does not wish to work, what happens?|Later it will happen that one is wanted nowhere.—One remains ignorant.—One remains always a block-head.—One can do nothing and cannot earn a living.—When one is grown he will repent.|One becomes a tramp.—One is in want.|He will have a fool’s cap.—One gets punished by the master.—It soon happens that one is the last of his class.—One gets bad marks. One is given blows with the ruler.—The master punishes him.—One is kept in.||",
+      "13. Why should one not spend all his money, but put some aside?|For when you are out of work.—Because if one is sick and has no money one will die.—For old age, or case of sickness.—It is for when one is old.|Because later one may be in need.—Because we are unhappy.—To buy things.—One must not spend everything.—To economize, buy clothes, food.|||",
+      "14. When one has received a punishment which one has not deserved, what must one do?|One must do it so as to discuss it afterwards with the teacher.|One must protest.—One must speak.—One must tell his father.—Tell the teacher. You must tell the teacher that it isn’t you.—One must try to have it amended.|One must do it.—One must do it just the same.—One does it just the same.|One must not do it.—One must not go.|You must excuse.—Be good.—Because one has not been good.",
+      "15. Before deciding an important matter what must one do?|One must consider.|One must think if one can do it.—Get information.—One must ask if one can do it.—Pay attention.|||One must go and see the doctor.—Eat.—One must run after it.",
+      "16. What can one do to earn 10 sous which one needs?|One must sell something.—One must sing.|One must work.—Go and work.—Work.|||That some one gives it to us.",
+      "17. When a person has offended you and comes to ask your pardon, what must one do?|One must forgive.—One must reconcile one’s self with them.|One must excuse them.|Thank them.—Receive them well.|Listen to them.—One must go and say to them to pay attention.—one must speak. One must not fight.|",
+      "18. If some one asks your opinion of a person whom you know but little what must one do?|One must say that one does not know what they are.—One must say nothing, or say that one does not know them well.—One must not speak without knowing.—One should say, I do not know that person well enough to give you an opinion.—One might say nothing since one scarcely knows them.|One must say nothing.—That one does not know.—One says nothing.—One does not talk about it.|||One must ask.—One does not recognize him any more.—Answer him.",
+      "19. When two persons discuss a question before coming to an understanding about the words, what happens?|It will happen that they contradict themselves.—They will talk nonsense.—They will not talk about the same thing.|It will happen that one does not know.|That they dispute.—One will quarrel.—They will get angry.—A quarrel.—They will end in a dispute.||",
+      "20. When a person always contradicts you no matter what you say, what must one do?|You must try to make him understand when you are right and when you are wrong.|You must let him say—You must not speak with them.—One must tell one’s parents.|One must revenge one’s self.||You must stay at home.—Because one quarreled.—Do not tell others.",
+      "21. Why must we judge a person by his acts rather than by his words?|Because one is more sure in seeing the acts than the words.—Because one cannot believe the word and if one has seen it one always believes.—Because when one says the words it is not certain that they will be put in action, but when they are put in action one is sure they are done.—Because words can lie but acts cannot.|Because one can tell lies.—Because words are deceitful.—Because they will lie.|||Because one does not know.—Because it is to know if one has committed a crime.—No not lie nor steal.",
+      "22. Why does one forgive a wrong action committed in anger more easily than a wrong action committed without anger?|Because when one is angry one hardly pays attention.—Because when one is angry one is forced to do the bad action.|Because anger may call itself.|Because it is bad.—Because one is angry.—That makes you angry.—Being angry one might tell.—Because he cries and upsets everything.|It is because one is not angry.|",
+      "23. Why is it better to persevere in what has been commenced than to abandon it to commence something else?|When one has commenced a thing one already knows something about it, while if one begins something else one knows nothing of it and one has lost uselessly one’s time.|Because one must not commence two things at once.—If we do not finish the teacher catches us.—One must finish what one does.|Because if one commences it is less hard than at the end.||",
+      "24. Why should we not remind a person of the service which we have rendered to him?|One should not because that is unkind.|Because one might easily ask another and perhaps they would do it.—Because a good act is never lost.—Perhaps they will render you one later.|||",
+      "25. What should one do when one has committed a wrong act that is irreparable?|One must beg pardon.|One must hide.—One should do one’s best to repair it.—One should all the same attempt to repair it.—One should avoid committing another.—One must go to another country.|||"] },
+  { leaf: 133, y: [0.040, 0.960] },
+  { leaf: 134, y: [0.040, 0.960] },
+  { leaf: 135, y: [0.040, 0.960] },
+  { leaf: 136, y: [0.040, 0.960] },
+  { leaf: 142, y: [0.185, 0.795], after: "an incapacity of replying.", heads: 3, cap: "Tables of Replies to Abstract Questions",
+    rows: ["Questions|Replies^18",
+      "|Children of 7 years^6|Children of 9 years^6|Children of 11 years^6",
+      "|1|2|3|4|S|A|1|2|3|4|S|A|1|2|3|4|S|A",
+      "#<i>Difficult</i>||||||||||||||||||",
+      "20|||||2|3||1|||7|2|1|3|2||4|",
+      "7|||||8|1||1||4|5||3|1|1|2|4|",
+      "14|||||5|5||1|1||8||4|4|||2|",
+      "18||2|||7|1||2|||6|2|5|3|||2|1",
+      "15||2||1|5|2||3|3||4||1|4|2||2|1",
+      "Total||4||1|27|12||8|4|4|30|4|14|15|5|2|14|2",
+      "#<i>Medium</i>||||||||||||||||||",
+      "19||1|||4|2|||6||1|1|3|2|6||1|",
+      "10||||5|5||2|2|1|3|1||2|1|3|5||",
+      "5|||3|4|2|||3|7||||3|3|3|2||",
+      "11||||1|7|2|1|2|3|1|3||5|4|2|||",
+      "8|2|1||5|3||4|1||4|2||5|1|3|2||",
+      "16|6||||1|2|10||||||11|||||",
+      "6|3|1|4||1|1|4|1|3||1||10|3||||",
+      "13||4|1||3||2|8|||||6|5||||",
+      "Total|11|7|8|15|26|7|23|17|20|8|8|1|45|19|17|9|1|",
+      "#<i>Easy</i>||||||||||||||||||",
+      "12|1||8||1||3|1|5||1||6|1|3||1|",
+      "4|4|6|||||2|7||||1|7|3||||",
+      "9|8|2|||||3|5|2||||5|5|1|||",
+      "3|6|2|||2||8|2|||||10|2||||",
+      "2|3|4|3||||7|3|||||9|2||||",
+      "1|10||||||9|1|||||11|||||",
+      "Total|32|14|11||3||33|19|7||1|1|48|13|4||1|"] },
+  { leaf: 146, y: [0.295, 0.485], after: "years, with a maximum of 11.", heads: 2, cap: "Tables of Replies to Abstract Questions",
+    note: "* This is a corrected average be it remembered.",
+    rows: ["|Silences^2|Absurdities^2", "|Average number|Maximum number|Average number|Maximum number",
+      "Seven years|6.5|11|1*|2", "Nine years|5.0|12|1|3", "Eleven years|2.0|5|0.5|2"] },
+  { leaf: 159, y: [0.588, 0.880], after: "such as to come, to sit, etc.", cap: "Schematic Table of the Intellectual Development of a Group of Idiot Children",
+    rows: ["|Gro.|Rich.|Meit.|Lapr.|Pitch.|Man.|Debr.",
+      "7. Indicating and naming of certain objects or pictures. Definition of objects by use|||||−|−|−",
+      "6. Indicating parts of the body|||||−|−|−",
+      "5. Distinction between that which is and is not food. Examination, refusal to give it back.|||−||+|+|+",
+      "Imitation of movements, and execution of simple orders by word or mimicry||−|−|−|+|+|∓",
+      "4. Prehension after visual perception||−|+|+|||", "3. Prehension by tactile excitation|−|+|||||",
+      "2. Reaction to light and sound|+|+|+|+|||", "1. Nothing|||||||", "|1|2|3^2|4^3"] },
+  { leaf: 166, y: [0.745, 0.900], after: "gets three, but with difficulty.",
+    rows: ["Figures given|Figures repeated", "2, 8, 7|7", "3, 6, 5|7", "1, 2, 9|1", "6, 1, 4|6, 1, 4", "2, 7, 3|7, 3", "4, 0, 2, 8|4, 0", "6, 1, 4, 7|no reply"] },
+  { leaf: 167, y: [0.165, 0.360], after: "showing that she succeeded four times.",
+    rows: ["Figures given|Figures repeated", "2, 8, 7|2, 8, 7", "3, 6, 5|3, 5", "1, 2, 9|1, 2, 9", "6, 1, 4|6, 1, 4", "2, 7, 3|2, 7, 3",
+      "4, 0, 2, 8|4. 0, 8", "6, 1, 4, 7|1, 2, 4, 5", "3, 2, 9, 5|3, 2, 5 . . . 8", "6, 4, 4, 9|6, 9, 4"] },
+  { leaf: 167, y: [0.430, 0.540], after: "can repeat as many as four figures:",
+    rows: ["Figures given|Figures repeated", "3, 2, 8|3, 2, 8", "4, 5, 9|5. 4, 9", "6, 2, 1, 8|2, 3, 4, 5, 8", "1, 0, 9, 7|1, 0, 9, 7"] },
+  { leaf: 167, y: [0.788, 0.827], after: "She succeeds at the second trial in repeating three figures:", heads: 0,
+    rows: ["3, 2, 8,|3, 8", "5, 1, 4,|5, 1, 4"] },
+  { leaf: 169, y: [0.300, 0.770], after: "and the oldest twenty years of age.", cap: "Schematic Table of the Intellectual Development of a Group of Imbecile Children",
+    rows: ["|Gav ——|Pig ——|Amy ——|Trompe ——|Ruz ——|Le Temple ——|Bouth ——|Delai ——|Bona ——|Vau ——|Til ——|Vas ——",
+      "14. Answers to abstract sentences||||||||||||", "13. Rhymes||||||||||||", "12. Placing 5 weights in order||||||||||||",
+      "11. Concrete differences|||||||||−|−|−|−", "10. Repetition of simple sentences|||||−|−|−|−|−|+|+|+",
+      "9. Comparison of lines||−|−|−|+|+|+|+|+|+|+|+", "8. Repetition of 3 figures|||−|−|+|+|+|+|+|+|+|+",
+      "7. Indicating and naming of certain objects or pictures|−|+|+|+|+|+|+|+||||", "6. Indicating parts of the body|+|+|+|+|+|+|+|||||",
+      "5. Distinction between what is food and what is not||||+||||||||", "Imitation and execution of simple orders|+|+||+||||||||",
+      "|1|2^3|3^4|4^4"] },
+  { leaf: 173, y: [0.155, 0.455], after: "They are therefore above the series.", cap: "Table of the Intellectual Development of a Group of Morons",
+    rows: ["|Ete ——|Lebo ——|Jann ——|Lizze ——|Gouve ——|Romo ——|Perous ——",
+      "17. Abstract differences|||||−|−|−", "16. Cutting out|||||−||−", "15. Sentence with three words||||||−|+",
+      "14. Answering abstract questions|−|−|−|−|−|+|+", "13. Rhymes||−|−|−|+|+|+", "12. Arranging five weights|−|+|+|+|+|+|+",
+      "11. Concrete differences|+|+|+|+|+|+|+", "10. Repetition of simple sentences|+|+|+|+|+|+|+", "9. Repetition of three figures|+|+|+|+|+|+|+",
+      "8. Comparison of lines|+|+|+|+|+|+|+", "|1|2^3|3|4|5"] },
+  { leaf: 174, y: [0.465, 0.815], after: "Let us again recall our classification:", heads: 0,
+    rows: ["<i>Idiocy</i> (Incapacity for naming, or recognizing familiar objects when named, or parts of the body, or objects in a picture. Aptitudes of normal children from 0 to 2 years.)|<i>Vegetative idiot.</i> No trace of ideas of relationships.",
+      "|<i>Idiot with visual coordination.</i> Follows with his eyes a moving object (lighted match).",
+      "|<i>Idiot with prehension.</i> Takes an object that touches his hand.—Takes an object that he sees.",
+      "|<i>Idiot who knows food.</i> Can distinguish between what is and what is not food.",
+      "|<i>Idiot who can imitate simple gestures.</i> Understands gestures, mimics, imitates and obeys.",
+      "<i>Imbecility</i> (Capability for verbal naming. Incapacity of finding the difference between known objects. Aptitude of normal children from 2 to 5 years).|<i>Imbeciles with faculty of naming.</i> Names and recognizes the principal parts of his body, familiar objects, pictures.",
+      "|<i>Imbeciles with faculty of comparison.</i> Compares two weights of 3 and 15 grams, two lines of 5 and 8 centimeters.",
+      "|<i>Imbeciles with faculty of repetition.</i> Repeats an easy sentence of 15 words."] },
+  { leaf: 183, y: [0.548, 0.606], after: "his manner of arranging:", heads: 0,
+    rows: ["9|3|6|12|15|", "15|9|3|6|12|24 errors", "15|9|3|6|12|"] },
+  { leaf: 184, y: [0.105, 0.216], after: "Here are his successive arrangements.", heads: 0,
+    rows: ["15|3|6|9|12|", "15|12|3|9|6|14 errors", "15|9|12|6|3|", "15|3|12|6|9|", "15|6|9|12|3|14 errors", "15|3|12|6|9|"] },
+  { leaf: 184, y: [0.438, 0.548], after: "the following arrangements:", heads: 0,
+    rows: ["15|9|6|12|3|", "15|12|6|9|3|12 errors", "15|6|9|3|12|", "12|6|15|3|9|", "15|6|12|9|3|18 errors", "15|9|3|6|12|"] },
+  { leaf: 260, y: [0.390, 0.570], after: "the result of many experiments, shows very clearly.",
+    cap: "Table showing the number of pupils intellectually at age, advanced, and retarded for the different ages of school life",
+    rows: ["Ages|3|4|5|6|7|8|9|10|11|12|Totals^2",
+      "At age|3|9|13|5|7|16|11|14|13|2|103|",
+      "Advanced by 1 year|3|2|6|8|7|5|9|2|||42|44",
+      "Advanced by 2 years||1||||1|||||2|",
+      "Retarded by 1 year|4|4|4|6|3|1|2|9|5|5|44|56",
+      "Retarded by 2 years||1||1|1||||3|2|4|12|"],
+    note: "[In the printed table a brace joins the two rows of the advanced (44 in all) and the two rows of the retarded (56 in all); the figures are given as printed.]" },
+  { leaf: 264, y: [0.105, 0.492], after: "Here are the results in number of letters crossed:", heads: 2,
+    rows: ["Names of pupils|Judged by teacher|Judged by us|Number of letters crossed in five minutes^3",
+      "|||In our presence|In our presence|Alone with their comrades",
+      "Dou|attentive|attentive|200|166|164", "Gr|attentive|attentive|126|125|118", "War|attentive|inattentive|84|91|60",
+      "Anth|attentive|inattentive|172|143|67", "Bertr|attentive|inattentive|154|180|56", "Bau|attentive|attentive|144|137|140",
+      "Dutir|attentive|attentive|152|162|173", "Dur|attentive|attentive|119|114|128", "March|inattentive|inattentive|87|102|69",
+      "Gay|inattentive|inattentive|129|157|94", "Dast|inattentive|inattentive|76|77|33", "Pasq|inattentive|inattentive|95|97|38",
+      "Coha|inattentive|inattentive|116|142|102", "Laug|inattentive|inattentive|80|90|48", "Plai|inattentive|inattentive|71|108|56",
+      "Barr|inattentive|inattentive|95|132|55", "Blia|inattentive|inattentive|47|73|57", "Ete|inattentive|inattentive|177||61"] },
+  { leaf: 287, y: [0.050, 0.897], after: "successes against 42 failures.", heads: 3,
+    cap: "Table II. Empirical table of the results obtained in the experiments relative to the intellectual level of Primary School children of Paris, belonging to a mediocre social level. The figures of the table indicate the number of children who for each test have furnished positive, negative, or doubtful results. Example: For the problem of several facts, which is a test of 15 years, 2 children of 10 replied correctly and 19 failed. These crude results need to be interpreted: see text.",
+    rows: ["Different tests|Age of the children^15", "|7 years^3|8 years^3|9 years^3|10 years^3|12 years^3", "|+|−|?|+|−|?|+|−|?|+|−|?|+|−|?", "#<i>Six years</i>^16", "Right hand, left ear|12|4|||||||||||||", "Compare 2 faces|13|6|||||||||||||", "Define by use|24|2|||||||||||||", "Execute 3 commissions|20|6|||||||||||||", "Distinguish morning and evening|16|3|||||||||||||", "#<i>Seven years</i>^16", "Indicate omission in picture|10|10||7|2||||||||||", "Copy a diamond|22|7||10|0||||||||||", "Repeat 5 digits|15|15||5|5||||||||||", "Describe a picture|23|7||13||2|||||||||", "Count 13 single sous|23|5||9|1||||||||||", "#<i>Eight years</i>^16", "Count 3 single and 3 double sous|17|7||37|6||18|0|||||||", "Name 4 colors|15|10||38|4|1|19|1|||||||", "Count from 20 to 0|12|13||36|7||27|2|||||||", "Compare 2 objects from memory|18|6|1|34|9||17|1|1||||||", "Suggestion of lines|||||||||||||||", "#<i>Nine years</i>^16", "Give the date|20|0||13|5||35|0||17|0||||", "Define better than by use|10|10||18|21|1|37|12||23|12||||", "Give change from 20 sous|3|16||17|23||46|4||29|10||||", "Place 5 weights in order|5|11||11|29||27|24||22|20||||", "Copy a design from memory|||||||||||||||", "#<i>Ten years</i>^16", "Name the months|||||||38|11||44|3||24|2|", "9 pieces of money|||||||40|6||41|6||23|3|", "Put 3 words into 2 sentences|||||||12|33|5|20|25|2|21|5|", "Comprehend 3 easy questions|||||||40|9|1|41|6||30|0|", "Comprehend 5 difficult questions|||||||10|37|3|14|32|2|22|7|2", "#<i>Twelve years</i>^16", "Criticize sentences|||||||14|25|3|15|25|2|23|10|", "Put 3 words into one sentence|||||||8|32|4|10|22||27|7|", "60 words in 3 minutes|||||||5|17||12|17||21|12|", "Abstract definitions|||||||4|36|5|12|28|3|12|19|2", "Words to be put in order|||||||3|20||10|12||22|11|", "#<i>Fifteen years</i>^16", "Repeat 7 digits||||||||||5|14||12|17|", "Rhymes||||||||||10|29|2|16|12|2", "Repeat 26 syllables||||||||||4|18||7|16|1", "Interpret pictures||||||||||3|36||9|17|1", "Problem of several facts||||||||||2|19||10|18|"] },
+  { leaf: 288, y: [0.092, 0.452], rows: [] },
+  { leaf: 291, y: [0.050, 0.915], after: "show their importance.", heads: 2,
+    cap: "Table III. Table-type of the results obtained in experiments upon the measure of the intellectual level, among children of the primary schools belonging to the average sections of Paris. The figures of the table are the proportion of successes obtained with 10 as a standard; for example, the figure 5 signifies that 5 out of 10, that is one-half, have passed the test.",
+    rows: ["Different tests|Schools of M. L. and of M. M. situated in Paris, Rue des Récollets and Rue Sambre-et-Meuse^5",
+      "|7 years|8 years|9 years|10 years|12 years",
+      "#<i>Six years</i>^6",
+      "Distinguish evening and morning|10|10|||", "Define by use|10|10|||", "Copy a diamond|9|10|||", "Count 13 single sous|9|10|||", "Compare 2 faces|9|10|||",
+      "#<i>Seven years</i>^6",
+      "Right hand, left ear|8|10|||", "Describe a picture|7|10|||", "Execute 3 commissions|7|10|||", "Count 3 single and 3 double sous|4|9|10||", "Name 4 colors|4|9|10||",
+      "#<i>Eight years</i>^6",
+      "Compare 2 objects from memory|4|8|10|10|", "Count from 20 to 0|3|9|10|9|", "Indicate lack in pictures|3|8|||", "Give the date|4|8|10|10|", "Repeat 5 digits|2|5|||",
+      "#<i>Nine years</i>^6",
+      "Give the change from 20 sous||4|10|9|10", "Define better than by use||3|6|7|7", "Pieces of money||2|10|9|9", "Months||2|8|10|9", "Comprehend easy questions||2|9|9|10",
+      "#<i>Ten years</i>^6",
+      "Arrange weights||1|5|6|", "Copy design from memory||2|4|5|", "Criticize absurd questions|||4|5|8", "Place 3 words in 2 sentences|||3|5|8", "Comprehend difficult questions|||3|3|7",
+      "#<i>Twelve years</i>^6",
+      "Suggestion of lines|||2|3|", "3 words in 1 sentence|||2|4|8", "60 words in 3 minutes|||2|4|5", "Abstract definitions|||1|2|4", "Disarranged sentences|||1|4|7"] },
+  { leaf: 292, y: [0.560, 0.624], after: "we have then the following order:", heads: 0,
+    rows: ["a &gt; b|g = h", "c &gt; d|i = j", "e &gt; f|k = l"] },
+  { leaf: 296, y: [0.400, 0.508], after: "out of this number, there have been", heads: 0,
+    rows: ["Regular||64", "In advance 12|advance of 1 year|12", "|advance of 2 years|0", "Retarded 21|retarded 1 year|17", "|retarded 2 year|3", "|retarded 3 year|1"] },
+  { leaf: 301, y: [0.466, 0.632], after: "passed at the first trial that were passed at the second.",
+    rows: ["Names of pupils|Number of new failures|Number of new successes|Total of the variations",
+      "Allain|1|3|4", "Bouchard|0|3|3", "Danel|1|2|3", "Guillemin|0|2|2", "Defremont|0|4|4", "|2|14|16"] },
+  { leaf: 318, y: [0.090, 0.870], after: "which we have here brought to trial, presents no advantage?",
+    rows: ["Name of the child|Age|Previous amount of schooling in years|Facts noted|Conclusion",
+      "Dess|7½|2|Does not know how to read in spite of 2 years of schooling.|Below the average",
+      "Mont|7|0|Ignorant, timid, does not reply.|Below the average",
+      "Par|7|0|Ignorant, embarrassed manner. Comes from the country.|Below the average",
+      "Mene|6½|0|Ignorant, expressionless face. Does not reply.|Below the average",
+      "Lal|6½|0|Unintelligent face. Does not reply to questions. A brother remained until he was 13 in an elementary class.|Below the average",
+      "Devo|7|1|Child stupid, sleepy. Does not reply. Some of the elements of reading.|Below the average",
+      "Dopf|6½|0|Unintelligent face, expressionless, small, weakly, brutal.|Below the average",
+      "Duval|6½|1|Elements of reading. Child difficult to interest.|Average",
+      "Drou|7|2|Elements of reading. Heedless. Lack of care probable cause of retardation.|Average",
+      "Subi|6|1|Fluent reading. Awkward replies. Face wide awake and animated.|Average",
+      "Bonnet|6|0|Ignorant. Interesting replies.|Average",
+      "Berma|6|1|Cannot read, but young, open countenance keen look, easy to interest.|Average",
+      "Besse|6½|1|Reads by syllables. Easy to interest. Air alert.|Superior",
+      "Heissle|7½|1|Reads by syllables. Replies often. Heedless.|Superior",
+      "May|6½|1|Fluent reading. Quick glance. Interest easy to excite. Replies well.|Superior",
+      "Dub|6½|1|Expressive reading. Face animated.|Superior",
+      "Belile|6|0|Ignorant, but child quick and animated.|Superior"] },
+  { leaf: 327, y: [0.522, 0.862], after: "Here is the list of tests for which their advance is particularly strong.",
+    rows: ["Tests for which the pupils of Decroly and Degand have an advance of more than a year and a half|Aptitudes which are probably correlated with these tests",
+      "Description of pictures; Interpretation of pictures|Intelligence and language",
+      "Count 13 sous.|Home training.", "Repeat 5 figures.|Attention.", "Name 4 colors.|Home training.",
+      "Comparisons from memory.|Faculty of language and observation.", "Lack in pictures.|Habit of looking at pictures, and language.",
+      "Arrangement of weights.|Attention.", "Naming the days of the week.|Home training.", "Abstract definitions.|Language.",
+      "Knowledge of pieces of money.|Practical life.", "Naming the months.|Home training.", "Finding 60 words.|Language.",
+      "Criticize sentences.|Comprehension and language.", "Repeat long sentence.|Attention."] },
+  { leaf: 329, y: [0.105, 0.330], after: "show an advance of less than a year and a half.",
+    rows: ["Tests for which the pupils of Decroly and Degand are advanced less than a year and a half|Aptitudes which are probably correlated with these tests",
+      "Copy a sentence.|Scholastic exercise.", "Reading.|Scholastic exercise.", "Counting 9 sous.|Practical life or home training.",
+      "Counting backwards.|Scholastic exercise.", "Writing from dictation.|Scholastic exercise.", "Copying a diamond.|Scholastic exercise.",
+      "Giving change from 20 sous.|Scholastic exercise.", "Putting 3 words into one sentence|Language.", "Finding rhymes.|Language.",
+      "Problem of different facts.|Judgment."] },
+  { leaf: 330, y: [0.448, 0.594], after: "Here is the exact statement.",
+    cap: "Intellectual Level of Primary School Children in Relation to their Social Condition",
+    rows: ["Intellectual level|Indigence|Poverty|Mediocrity|Ease", "Average|2|1|12|9", "Inferior|4|1|9|5", "Superior|4|1|2|4"] },
+  { leaf: 332, y: [0.722, 0.888], after: "calculated here is the table which one obtains.", heads: 2,
+    cap: "Distribution of Intellectual Levels of the Pupils in Miss Johnston’s Experiments at Sheffield",
+    rows: ["Intellectual level|Ages of children^6", "|6 years|7 years|8 years|9 years|10 years|11 years",
+      "Superior to the average|4|24|8|12|6|1", "Average||8|10|10|12|2", "Inferior to the average||5|2|8|17|17"] },
+  { leaf: 333, y: [0.545, 0.860], after: "are easiest but those which are the most difficult.", heads: 0,
+    rows: ["#<i>41 children of 7 years</i>|Failures",
+      "Lack in pictures|24", "Naming 4 pieces of money|19", "Repeating 5 figures|18", "Number of fingers|10", "Counting 13 sous|7", "Description of pictures|5", "Copying a diamond|4", "Copying a written model|2",
+      "#<i>22 children of 8 years</i>|Failures",
+      "Counting backwards|17", "Reading with 2 memories|16", "Dictation|3", "Naming of colors|2", "Comparing two objects from memory|2", "Counting 3 single and 3 double sous|1",
+      "#<i>30 children of 9 years</i>|Failures",
+      "Definitions superior to use|23", "Arranging weights|21", "Giving change from 20 sous|16", "Reading with 6 memories|14", "Date|10", "Days of the week|2",
+      "#<i>38 children of 10 years</i>|Failures",
+      "Difficult questions|26", "3 words in 2 sentences|21", "The 9 pieces of money|19", "Easy questions|6", "The months of the year|0",
+      "#<i>24 children of 12 years</i>|Failures",
+      "Abstract definitions|21", "Putting words in order|13", "3 words in 1 sentence|12", "Criticism of sentences|7", "More than 60 words|5"] },
+  { leaf: 334, y: [0.103, 0.488] },
+  { leaf: 335, y: [0.150, 0.342], after: "the distribution indicated by the following table:", heads: 2,
+    cap: "Comparison, from the Point of View of Intellectual Level, of a Primary School Attended by the Poorer Class, with a Primary School Attended by Those in Easy Circumstances",
+    rows: ["|Superior intellectual level^2|Level equal to the average|Inferior intellectual level^2", "|2 years|1 year||1 year|2 years",
+      "Poor Primary School|1|4|13|11|1", "Primary School Easy Circumstances|6|10|10|3|1"] },
+  { leaf: 335, y: [0.660, 0.818], after: "in the better school as the following table indicates:", heads: 2,
+    cap: "Comparison from the Point of View of Scholastic Level in a Poor Primary School, and in a Primary School of the Better Class",
+    rows: ["|Superior scholastic level^2|Average scholastic level|Inferior scholastic level^2", "|2 years|1 year||1 year|2 years",
+      "Poor School|0|3|18|7|0", "Better Class School|2|12|12|3|0"] },
+  { leaf: 220, y: [0.694, 0.796], after: "we can employ the following scale:", heads: 0,
+    rows: ["Average rapidity for reading a selection of 53 words|At 8 years; 45 seconds—or about one word a second",
+      "|At 9 years; 40 seconds", "|At 10 years; 30 seconds", "|At 11 years; 25 seconds—or about two words a second."] },
+  { leaf: 239, y: [0.542, 0.600], after: "find the sentence which they make.''", heads: 0,
+    rows: ["STARTED THE FOR|TO ASKED PAPER|A DEFENDS", "AN HOUR EARLY|MY I TEACHER|DOG GOOD HIS", "WE COUNTRY AT|CORRECT THE|MASTER BRAVELY"] },
+  { leaf: 285, y: [0.280, 0.505], after: "do not describe their results at present.",
+    cap: "Table I. Table showing the number of intellectually regular, advanced, or retarded children, for the different school ages",
+    rows: ["|7 years|8 years|9 years|10 years|12 years",
+      "Regular|5|9|17|9|8", "Advanced 1 year|1|4|6|1|1", "Advanced 2 years||1|1|4|2", "Advanced 3 years and more|||||4",
+      "Retarded 1 year|3|6|1|7|1", "Retarded 2 years|1||||4", "Retarded 3 years and more|||||3"] },
+  { leaf: 298, y: [0.383, 0.565], after: "These will be found in Table IV.",
+    cap: "Table IV. This table shows the relation between the intellectual level and the scholastic level",
+    rows: ["|Children behind in school instruction|Children regular in school instruction|Children advanced in school instruction",
+      "Intelligence above the average|1|16|7", "Average intelligence|9|33|5", "Intelligence below the average|14|16|0"] },
+  { leaf: 246, y: [0.170, 0.885], after: "Those who adopt our method will very often need to refer to it.", heads: 0,
+    cap: "(For discussion see pages indicated)",
+    rows: ["#<i>Three years</i>", "Show eyes, nose, mouth (p. 184).", "Name objects in a picture (p. 188).", "Repeat 2 figures (p. 187).", "Repeat a sentence of 6 syllables (p. 186).", "Give last name (p. 194).",
+      "#<i>Four years</i>", "Give sex (p. 195).", "Name key, knife, penny (p. 195).", "Repeat 3 figures (p. 196).", "Compare 2 lines (p. 196).",
+      "#<i>Five years</i>", "Compare 2 boxes of different weights (p. 196).", "Copy a square (p. 198).", "Repeat a sentence of 10 syllables (p. 186).", "Count 4 sous (p. 200).", "Put together two pieces in a “game of patience” (p. 198).",
+      "#<i>Six years</i>", "Repeat a sentence of 16 syllables (p. 186).", "Compare two figures from an esthetic point of view (p. 202).", "Define by use only, some simple objects (p. 202).", "Execute 3 simultaneous commissions (p. 205).", "Give one’s age (p. 206).", "Distinguish morning and evening (p. 206).",
+      "#<i>Seven years</i>", "Indicate omissions in drawings (p. 207).", "Give the number of fingers (p. 209).", "Copy a written sentence (p. 209).", "Copy a triangle and a diamond (p. 209).", "Repeat 5 figures (p. 210).", "Describe a picture (p. 210).", "Count 13 single sous (p. 210).", "Name 4 pieces of money (p. 211).",
+      "#<i>Eight years</i>", "Read selection and retain two memories (p. 211).", "Count 9 sous. (3 single and 3 double) (p. 214).", "Name four colors (p. 215).", "Count backward from 20–0 (p. 215).", "Compare 2 objects from memory (p. 216).", "Write from dictation (p. 216).",
+      "#<i>Nine years</i>", "Give the date complete (day, month, day of the month, year) (p. 217).", "Name the days of the week (p. 218).", "Give definitions superior to use (p. 205).", "Retain 6 memories after reading (p. 220).", "Make change, 4 sous from 20 sous (p. 218).", "Arrange 5 weights in order (p. 220).",
+      "#<i>Ten years</i>", "Name the months (p. 221).", "Name 9 pieces of money (p. 221).", "Place 3 words in 2 sentences (p. 222).", "Answer 3 comprehension questions (p. 224).", "Answer 5 comprehension questions (p. 224).",
+      "#<i>Eleven years</i>", "Criticize sentences containing absurdities (p. 227).", "Place 3 words in 1 sentence (p. 229).", "Find more than 60 words in 3 minutes (p. 229).", "Give abstract definitions (p. 230).", "Place disarranged words in order (p. 231).",
+      "#<i>Twelve years</i>", "Repeat 7 figures (p. 232).", "Find 3 rhymes (p. 232).", "Repeat a sentence of 26 syllables (p. 232).", "Interpret pictures (p. 193).", "Problem of facts (p. 233).",
+      "#<i>Thirteen years</i>", "Paper cutting (p. 234).", "Reversed triangle (p. 235).", "Give differences of meaning (p. 235)."] },
+  { leaf: 247, y: [0.100, 0.320] },
+  { leaf: 302, y: [0.505, 0.660], after: "retained under the head of a reserve supply.", heads: 0,
+    rows: ["Tests of 6 years|Tell the age.", "|Distinguish evening and morning.", "Tests of 7 years|The fingers of the hand.", "|Copy a written sentence.", "|Name 4 pieces of money.",
+      "Tests of 8 years|Read and remember two facts.", "|Write from dictation.", "Tests of 9 years|Days of the week.", "|Read and retain 6 facts."] },
+  { leaf: 36, y: [0.792, 0.895], after: "unconstitutionally.", heads: 0,
+    rows: ["##III. Name", "What is your name?<br>How old are you?<br>What are your given names?<br>In what year were you born?|Where do you live?<br>Date of birth.<br>Place of birth.<br>The department.", "##IV. Parents", "Are your parents living?<br>What do they do?<br>Have you brothers?<br>How many?<br>Have you sisters?<br>How many?<br>What are your brothers’ names?<br>And your sisters’?<br>Are your brothers older than you?|Are your sisters older than you?<br>How old are they?<br>What is your father’s first name?<br>What is your mother’s?<br>Where does your father work?<br>And your mother?<br>Where was your father born?<br>Where was your mother born?", "##V. Ideas of Age", "Are you young or old?<br>When will you be a man?<br>At what age is one a man?<br>At what age is one a soldier?|Are your father and mother old or young?<br>How old are they?<br>How do you know when one is old?", "##VI. Knowledge of the Body", "Show me your hands.<br>Put out your tongue.<br>What do you call the place that I am touching (cheek)?<br>Where is your foot?<br>Where is your leg?<br>Your thigh?<br>Your shoulder?<br>Where are your lips?|Close your eyes.<br>Put your finger on your right ear.<br>Your gums?<br>Your eyelids?<br>Your eyebrows?<br>Your forearm?<br>Where is your stomach?<br>Where is your brain?<br>Close your right eyelid.", "##VII. Movements", "Sit down.<br>Turn around.<br>Go to the wall and return.<br>Raise your arms.<br>Put you finger on your right ear.<br>Cross your arms.<br>Turn up your pantaloons.<br>Take off your jacket as quickly as possible and put it on as quickly as possible.|Thread a needle with a woolen thread.<br>Try to make some little stitches.<br>Sit on the floor, cross your arms, and rise with arms crossed.<br>Turn down your pantaloons without sitting down.", "##VIII. Ideas About Objects", "The child is shown different objects which he should name.^2", "Key.<br>Pin.<br>Pencil.<br>Book.<br>Photograph.<br>Compass.<br>Cross-ruled paper.<br>Table cloth.|Sponge.<br>Of what use is a pin?<br>Of what color is this pencil?<br>Of what color is mine?<br>Of what can a book cover be made?<br>What is a photograph?<br>What can it represent?", "##IX. Internal Sensations", "Did you enjoy your breakfast this morning?<br>Did you sleep well?<br>Are you thirsty?<br>Is your appetite ordinarily good?<br>What time of the day are you hungriest?<br>Are you often thirsty?|Are you less thirsty in summer than in winter?<br>Are you less thirsty when it is hot than when it is cold?<br>You are never thirsty, are you?<br>You are never hungry?<br>What did you dream last night?<br>What is a dream?<br>Do you often dream?", "##X. Ideas of Time", "Have you been here long?<br>What time is it?<br>Is a day longer than a week?<br>Is a week longer than a month?<br>How many hours are there in a day?<br>How many days are there in a month?<br>How many months are there in a year?<br>Is a month longer than a year?<br>When you get up tomorrow will it be morning or evening?<br>What day is this?<br>How many days ago did you come?|How many days is it since you saw your parents?<br>That makes how many days that you have been going to school?<br>And day after tomorrow?<br>And yesterday?<br>At what hour do you rise in the morning?<br>How many days are there in a year?<br>How many weeks are there in a year?<br>What season is this?<br>When is it winter?<br>And summer?", "##XI. Ideas of Place", "Where are you now?<br>Where were you before coming here?<br>Are we far from Paris?<br>Where in Paris do you live?<br>Is it far from the Seine? (One might ask the child at this point if his house is far from such or such a street or monument in order thoroughly to explore his ideas of place.)|In what ward of the city do your parents live?<br>In what department are we?<br>What is the principal city of this department.", "##XII. Patriotic Ideas", "From what country are you?<br>Are you French?<br>Were your father and mother born in France?<br>Are there other countries than France?<br>What are they?|Would you rather belong to another country than to France?<br>Why do you prefer to be French?<br>Do you know what it is that one calls his country?<br>Why should one love his country?<br>Is Brittany in France?<br>And Normandy?", "##XIII. Military Service", "Would you like to be a soldier?<br>Was your father a soldier?<br>Did he ride a horse?<br>What do soldiers wear on their heads?<br>What do you call the soldiers who have the cannon?|What soldiers ride horses?<br>If you were a soldier would you like better to fight on foot or on horse-back?<br>What is an officer?<br>What has the officer on his sleeves?<br>What officer has the highest rank?"] },
+  { leaf: 37, y: [0.050, 0.840] },
+  { leaf: 38, y: [0.050, 0.900] },
+  { leaf: 39, y: [0.050, 0.418] },
+  { leaf: 39, y: [0.665, 0.795], after: "to which we have added three lines of varying lengths.", heads: 0,
+    rows: ["##XVIII. Trades", "What trade does your father follow?<br>Is it a good trade?<br>What is a trade?<br>What does the baker do?<br>Are there other religions than yours?|What are they?<br>What is the difference between the Catholic religion and Protestant religion?<br>Between the Catholic religion and Jewish religion?"] },
+  { leaf: 41, y: [0.156, 0.690], after: "always has pain in her hands.", heads: 0,
+    rows: ["How does one walk when one is old?—Like everybody else.^2", "Can old people run?—No.^2",
+      "VI. Put out your tongue.|Good", "Close your eyes.|",
+      "Put your fingers on your right ear. (He puts his finger on his left ear.)^2", "What do you call the place (cheek) that I am touching?—Cheek.^2",
+      "Where is your heart?|Good.", "And your stomach?|", "And your brain? (He points to his neck.)^2",
+      "Your head?|Good.", "Your shoulder?|", "Your forearm? (He points to his arm.)^2",
+      "Your lips?|Good.", "Your gums?|", "Your eyelids? (He points to his teeth.)^2", "Close your right eyelid. (He shuts his eyes.)^2", "Where is your foot? (He shows his leg.)^2",
+      "Show me your leg?|Good.", "Your thigh.|", "Take off your jacket as quickly as possible.|Passable.", "Put it on as quickly as possible.|= 3",
+      "VII. Sit down here.|Good.", "Raise your arm.|", "Put your hands on your head. (He places but one.)^2",
+      "Both of them.|Good.", "Cross your arms.|", "Stand up.|", "Sit down on the ground.|",
+      "Cross your arms and get up with your arms crossed. (He cannot do it.)^2", "He threads the needle and turns up the lower edge of his pantaloons satisfactorily.|= 4"] },
+  /* footnotes the engine read as body (the printing sets some at full size): boxed out, as every other note is dropped */
+  { leaf: 23, y: [0.866, 0.892] }, { leaf: 26, y: [0.845, 0.890] }, { leaf: 32, y: [0.850, 0.892] }, { leaf: 83, y: [0.849, 0.892] }, { leaf: 119, y: [0.850, 0.892] }, { leaf: 130, y: [0.848, 0.892] },
+  { leaf: 284, y: [0.146, 0.790], after: "They will be found in UAnnee Psychologique, 1908, p.", heads: 0,
+    rows: ["#<i>Six years</i>", "Distinguish morning and evening (p. 206).", "Define by use (p. 204).", "Copy diamond (p. 209).", "Count 13 pennies (p. 210).", "Compare 2 pictures esthetically (p. 202).",
+      "#<i>Seven years</i>", "Right hand, left ear (p. 201).", "Describe a picture (p. 210).", "Execute 3 commissions (p. 205).", "Count 3 single and 3 double sous (p. 214).", "Name 4 colors (p. 215).",
+      "#<i>Eight years</i>", "Compare 2 objects from memory (p. 216).", "Count from 20 to 0 (p. 215).", "Indicate omission in pictures (p. 207).", "Give the date (p. 217).", "Repeat 5 digits (p. 210).",
+      "#<i>Nine years</i>", "Give change out of 20 sous (p. 218).", "Definitions superior to use (p. 205).", "Recognize the value of 9 pieces of money (p. 221).", "Name the months (p. 221).", "Comprehend easy questions (p. 224).",
+      "#<i>Ten years</i>", "Place 5 weights in order (p. 220).", "Copy a design from memory (p. 60, 282).", "Criticize absurd statements (p. 227).", "Comprehend difficult questions (p. 225).", "Place 3 words in 2 sentences (p. 222).",
+      "#<i>Twelve years</i>", "Resist the suggestion of lines (p. 284).", "Place 3 words in 1 sentence (p. 229).", "Give more than 60 words in 3 minutes (p. 229).", "Define 3 abstract words (p. 230).", "Comprehend a disarranged sentence (p. 231).",
+      "#<i>Fifteen years</i>", "Repeat 7 figures (p. 232).", "Find 3 rhymes (p. 232).", "Repeat a sentence of 26 syllables (p. 232).", "Interpret a picture (p. 193).", "Solve a problem composed of several facts (p. 233).",
+      "#<i>Adults</i>", "Comprehend a cut in a folded paper (p. 234).", "Reversed triangle (p. 235).", "Answer the question about the President (p. 287).", "Distinguish abstract words (p. 286).", "Give the sense of the quotation from Hervieu (p. 287)."] },
+];
+/* a row "##Title" closes the table and sets Title as a heading before the next one (Blin's questionnaire, whose
+   sections are each a pair of columns under their own heading) */
+const binetTable = (t) => { if (t.rows.some((r) => r.startsWith("##"))) { const parts = []; let cur = null;
+    for (const r of t.rows) { if (r.startsWith("##")) { cur = { h: r.slice(2), rows: [] }; parts.push(cur); } else cur.rows.push(r); }
+    return parts.map((g) => '<p class="bk-head">' + g.h + "</p>\n" + binetTable({ heads: t.heads, rows: g.rows })).join(""); }
+  return (t.cap ? "<p><i>" + t.cap + "</i></p>\n" : "") + '<div class="bk-table"><table>' +
+  t.rows.map((r, i) => { const th = i < (t.heads ?? 1) || r[0] === "#"; return "<tr>" + r.replace(/^#/, "").split("|").map((c) => { const m = /^(.*)\^(\d+)$/.exec(c), tag = th ? "th" : "td";
+    return "<" + tag + (m ? ' colspan="' + m[2] + '"' : "") + ">" + (m ? m[1] : c) + "</" + tag + ">"; }).join("") + "</tr>"; }).join("") +
+  "</table></div>\n" + (t.note ? "<p>" + t.note + "</p>\n" : ""); };
+const binetFigs = () => { const f = {}; for (const t of BINET_TABLES) (f[t.leaf] = f[t.leaf] || []).push([0, t.y[0], 1, t.y[1]]); return f; };
+/* the numbered replies of a stretch (the specimen children of chapter 4): the engine read them as verse here and as
+   prose there, a wrapped item as two; rebuilt as each child's sentence and then one block of its numbered replies. */
+const binetReplies = (from, to) => [new RegExp("<p>(" + from.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "[\\s\\S]*?)(?=<p>" + to + ")", "g"), (m, body) => {
+  const lines = body.replace(/<\/?blockquote>|<p[^>]*>/g, "").split(/<\/p>\n?|<br>/).map((l) => l.trim()).filter(Boolean);
+  const units = [];
+  for (const l of lines) {
+    if (/^\d+\. /.test(l) || /^[A-Z][a-z]+ ——,/.test(l) || !units.length) units.push(l);
+    else units[units.length - 1] = /[a-z]-$/.test(units[units.length - 1]) ? units[units.length - 1].slice(0, -1) + l : units[units.length - 1] + " " + l;
+  }
+  let out = "", list = [];
+  const flush = () => { if (list.length) out += "<blockquote><p>" + list.join("<br>") + "</p></blockquote>\n"; list = []; };
+  for (const u of units) { if (/^\d+\. /.test(u)) list.push(u.replace(/^(\d+\. )(.*)$/, (q, n, t) => n + ((t.match(/\b[A-Z][a-z]/g) || []).length < 0.6 * t.split(" ").length ? t : t.replace(/(?<=\s)([A-Z])(?=[a-z])/g, (c) => c.toLowerCase())))); else { flush(); out += "<p>" + u + "</p>\n"; } }
+  flush(); return out;
+}, "the specimen replies set as one numbered list for each child (the engine broke them into verse, prose and a heading)"];
+const H = (t) => '<p class="bk-head">' + t + "</p>";
+/* the headings the engine misread: a chapter's source line read with the tail of its title, a heading run into its
+   paragraph or its paragraph into a heading, a figure's caption read into the text, small capitals read as Op and He */
+const BINET_HEADS = [
+  [H("Scientific Diagnosis of Inferior States of Intelligence Uannee Psychologique 1905 Pp. 163-191"), "<p><i>L’Année Psychologique</i> 1905 pp. 163–191</p>"],
+  [H("Intellectual Level of Subnormals Uannee Psychologique, 1905, Vol. Xii, Pp. 191-244"), "<p><i>L’Année Psychologique</i>, 1905, Vol. XII, pp. 191–244</p>"],
+  [H("Diagnosis of the Intellectual Level Among Normal and Subnormal Children in Institu- Tions and in the Primary Schools") + "\n", ""],
+  [H("Uannee Psychologique 1908"), "<p><i>L’Année Psychologique</i> 1908</p>"],
+  [/<p class="bk-head">Intellectual Level Among School Children Uanne Psychologique, 1911 Y I4s-wi(<\/p>\n<p>| )the Faculty of Medicine /, "<p><i>L’Année Psychologique</i>, 1911, 145–201</p>\n<p>"],
+  [H('The Series of Tests 1. "Le Regard""'), H("The Series of Tests") + "\n" + H("1. “Le Regard”")],
+  ["<p>2. Prehension Provoked by a Tactile Stimulus ", H("2. Prehension Provoked by a Tactile Stimulus") + "\n<p>"],
+  ["<p>5. Quest of Food Complicated by a Slight Mechanical Difficulty ", H("5. Quest of Food Complicated by a Slight Mechanical Difficulty") + "\n<p>"],
+  ["<p>6. Execution of Simple Commands and Imitation of Simple Gestures ", H("6. Execution of Simple Commands and Imitation of Simple Gestures") + "\n<p>"],
+  [H("9, Naming of Designated Objects"), H("9. Naming of Designated Objects")],
+  ["<p>10. Immediate Comparison of Two Lines of Unequal Lengths ", H("10. Immediate Comparison of Two Lines of Unequal Lengths") + "\n<p>"],
+  ["<p>11. Repetition of Three Figures ", H("11. Repetition of Three Figures") + "\n<p>"],
+  [H("12. Comparison, of Two Weights'"), H("12. Comparison of Two Weights")],
+  [H("Is. Suggestibility"), H("13. Suggestibility")],
+  ["<p>14. Verbal Definition of Known Objects ", H("14. Verbal Definition of Known Objects") + "\n<p>"],
+  [H("Design to Be Drawn from Memory After Being Studied 10 Seconds") + "\n<p>he must then", "<p>he must then"],
+  ["<p>20. Resemblances of Several Known Objects Given from Memory ", H("20. Resemblances of Several Known Objects Given from Memory") + "\n<p>"],
+  [H("22. Five Weights to He Placed in Order"), H("22. Five Weights to Be Placed in Order")],
+  [H("23, Gap in Weights"), H("23. Gap in Weights")],
+  [H("24' Exercise Upon Rhymes"), H("24. Exercise Upon Rhymes")],
+  [H("25. Verbal Gaps to He Filled"), H("25. Verbal Gaps to Be Filled")],
+  ["<p>27. Reply to an Abstract Question ", H("27. Reply to an Abstract Question") + "\n<p>"],
+  [H('30. Definitions of Abstract Terms"'), H("30. Definitions of Abstract Terms")],
+  [H('Hereditary Influences "'), H("Hereditary Influences")],
+  ["<p>I. Normal Development of the Intelligence with Children</p>\n" + H("From Three to Twelve Years Old"), H("I. Normal Development of the Intelligence with Children from Three to Twelve Years Old")],
+  [H("Normal Children of Seven to Eleven Years 117") + "\n", ""],
+  [H("Xiv. Reading Xv. Writing"), H("XIV. Reading") + "\n" + H("XV. Writing")],
+  [H("I. the Psychological Method"), H("I. The Psychological Method")],
+  [' gentleman, hold-</p>\n<p class="bk-head">Ing a Cane, Has in His Hand She Replies "He Holds a Cake." ', ' gentleman, holding a cane, has in his hand she replies "he holds a cake." '],
+  [H("Morons (Dbiles)"), H("Morons (Débiles)")],
+  ['<p class="bk-head">We Have, However, Two Children Who Surpass This. ', "<p>We have, however, two children who surpass this. "],
+  [H("Q. When Someone Has Offended You and Comes to Ask Your Pardon?"), "<p>Q. When someone has offended you and comes to ask your pardon?</p>"],
+  [" an experimental Em-</p>\n" + H("Design to Be Drawn from Memory After Being Studied 10 Seconds") + "\n<p>curve;", " an experimental curve;"],
+  ["<p>What are the Relations Between the Intellectual Level</p>\n" + H("And the Scholastic Standing?"), H("What Are the Relations Between the Intellectual Level and the Scholastic Standing?")],
+  [" What Difference Exists in the Intelligence of Children</p>\n" + H("Belonging to Different Social Conditions?"), "</p>\n" + H("What Difference Exists in the Intelligence of Children Belonging to Different Social Conditions?")],
+];
+const binetHeads = () => BINET_HEADS.map(([a, b]) => [typeof a === "string" ? new RegExp(a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi") : new RegExp(a.source, "gi"), () => b, "heading: " + String(a.source || a).replace(/<[^>]+>/g, "").slice(0, 48)]);
+/* the scans' misreadings of single words (Dec 2026), each read against the third scan (b32756355), which keeps the
+   printing's accents and its li where the other two read h; [pattern, the printed word, how it was misread] */
+const BINET_WORDS = [
+  ["accomphshed", "accomplished", "h read for li"],
+  ["apphed", "applied", "h read for li"],
+  ["beheves", "believes", "h read for li"],
+  ["brilhant", "brilliant", "h read for li"],
+  ["comphcated", "complicated", "h read for li"],
+  ["estabhshed", "established", "h read for li"],
+  ["facihty", "facility", "h read for li"],
+  ["feehng", "feeling", "h read for li"],
+  ["hke", "like", "h read for li"],
+  ["hterature", "literature", "h read for li"],
+  ["imbecihty", "imbecility", "h read for li"],
+  ["motihty", "motility", "h read for li"],
+  ["shghtly", "slightly", "h read for li"],
+  ["ahenist", "alienist", "h read for li"],
+  ["pecuharity", "peculiarity", "h read for li"],
+  ["pubhshing", "publishing", "h read for li"],
+  ["ehminating", "eliminating", "h read for li"],
+  ["famiharized", "familiarized", "h read for li"],
+  ["rephes", "replies", "h read for li"],
+  ["Bhn", "Blin", "h read for li, the physician named on the same page"],
+  ["normaUty", "normality", "li read as U"],
+  ["verj", "very", "y read as j"],
+  ["deverly", "cleverly", "cl read as d"],
+  ["negotive", "negative", "a read as o"],
+  ["associaated", "associated", "a letter read twice"],
+  ["recommendationg", "recommendations", "s read as g"],
+  ["stunulus", "stimulus", "im read as un"],
+  ["unitation", "imitation", "im read as un"],
+  ["frogf", "frog?", "the question mark read as f (the third scan reads frog?)"],
+  ["cenfcime", "centime", "t read as fc"],
+  ["sufl&(?:amp;)?cient", "sufficient", "the ffi ligature read as fl&"],
+  ["alculations she showed that she had the power to reckon mentally, ut not", "calculations she showed that she had the power to reckon mentally, but not", "a letter lost at each line's edge"],
+  ["abo ve", "above", "a space read inside the word"],
+  ["attenti on", "attention.", "a space read inside the word, its full stop lost"],
+  ["diffi-on cult", "difficult", "a word of the margin read into the word"],
+  ["exam-motion that<\\/p>\\n<blockquote><p>variable element which one so justly wishes to elimi-nate\\. When<br>a questioner marks 5 for the total of replies, he is<\\/p><\\/blockquote>\\n<p>not certain", "examination that variable element which one so justly wishes to eliminate. When a questioner marks 5 for the total of replies, he is not certain", "pencil in the margin read into the word, and the two rows beside it set apart"],
+  ["choes-ing", "choosing", "o read as e"],
+  ["notio-ing", "noticing", "c read as o"],
+  ["fabula-tion", "tabulation", "t read as f"],
+  ["signi- \\\\ ties", "signifies", "a pencil stroke read inside the word"],
+  ["obj cots", "objects", "e read as c, a space inside"],
+  ["oheissanceJ", "obéissance?", "b read as h, the question mark as J"],
+  ["oheissance", "obéissance", "b read as h, é as e"],
+  ["hafouillage", "bafouillage", "b read as h"],
+  ["bdton", "bâton", "â read as d"],
+  ["Am61ie", "Amélie", "é read as 61 (the third scan reads Amélie)"],
+  ["Mile\\.", "Mlle.", "ll read as il (the third scan reads Mlle.)"],
+  ["FeUx", "Felix", "li read as U (the third scan reads Felix)"],
+  ["Marco,", "Marcé,", "é read as o (the third scan reads Marcé)"],
+  ["Morle", "Morlé", "é read as e (the third scan reads Morlé)"],
+  ["Morl[46]?", "Morlé", "é lost or read as a digit (the third scan reads Morlé)"],
+  ["The-venot", "Thévenot", "é lost at the line break (the third scan reads Thévenot)"],
+  ["Thevenot", "Thévenot", "é read as e (the third scan reads Thévenot)"],
+  ["Bicetre", "Bicêtre", "the accent lost"],
+  ["Salpetriere", "Salpêtrière", "the accents lost"],
+  ["debiles", "débiles", "é read as e (the third scan reads débiles)"],
+  ["obeissance", "obéissance", "é read as e (the third scan reads obéissance)"],
+  ["obissance", "obéissance", "é lost (the third scan reads obéissance)"],
+  ["obissant", "obéissant", "é lost (the third scan reads obéissant)"],
+  ["obir", "obéir", "é lost (the third scan reads obéir)"],
+  ["obeir", "obéir", "é read as e (the third scan reads obéir)"],
+  ["fobeis", "j’obéis", "j’ read as f, é as e (the third scan reads j’obéis)"],
+  ["desobeissance", "désobéissance", "é read as e (the third scan reads désobéissance)"],
+  ["desobeis", "désobéis", "é read as e (the third scan reads désobéis)"],
+  ["mechancete", "méchanceté", "é read as e (the third scan reads méchanceté)"],
+  ["obi, obeissante, sage, dissip\\.", "obéi, obéissante, sage, dissipé.", "é read as e or lost (the third scan reads obéi, obéissante, dissipé)"],
+  ["ecole", "école", "é read as e (the third scan reads école)"],
+  ["malgre", "malgré", "é read as e (the third scan reads malgré)"],
+  ["Medecin", "Médecin", "é read as e (the third scan reads Médecin)"],
+  ["naivete", "naiveté", "é read as e (the third scan reads naiveté)"],
+  ["Superieure", "Supérieure", "é read as e (the third scan reads Supérieure)"],
+  ["I'cartement", "l’écartement", "l read as I, é lost (the third scan reads l’écartement)"],
+  ["d'tudes", "d’études", "é lost (the third scan reads d’études)"],
+  ["Rcollets", "Récollets", "é lost (the third scan reads Récollets)"],
+  ["Tai donne", "J’ai donné", "J’ read as T, é as e"],
+  ["II nefaut pas fair e", "Il ne faut pas faire", "l read as I, two spaces misplaced"],
+  ["Levy", "Lévy", "é read as e (the third scan reads Lévy)"],
+];
+const binetWords = () => BINET_WORDS.map(([a, b, why]) => [new RegExp("(?<![\\w&\\u00c0-\\u024f])" + a + "(?![\\w\\u00c0-\\u024f])", "g"), () => b, "misreading: " + why]);
+const binetFixes = () => BINET_TABLES.filter((t) => t.after).map((t) => [new RegExp(t.after.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(</p>\\n| ?)", "g"),
+  (m, g) => t.after + "</p>\n" + binetTable(t) + (g.startsWith("</p>") ? "" : "<p>"), "typed from the page image (p. " + (t.leaf - 8) + ")"]);
+/* Wundt's Principles (1904): the boxes of the 105 figures, found by ink the OCR has no word for and then checked
+   leaf by leaf against the page images (corrected by hand where a caption or a figure beside the text was missed),
+   and the one table, the faculties of Wolff's psychology on p. 22, typed from the page image. */
+const WUNDT_FIGS = { 52: [[0.564,0.359,0.985,0.657]], 55: [[0.012,0.51,0.934,0.768]], 57: [[0.008,0.169,0.928,0.379]], 58: [[0.064,0.428,0.498,0.86]], 59: [[0.0,0.41,0.5,0.835],[0.5,0.355,0.955,0.835]], 62: [[0.061,0.283,0.977,0.757]], 64: [[0.048,0.307,0.594,0.643]], 65: [[0.0,0.215,0.58,0.7],[0.58,0.15,0.96,0.7]], 66: [[0.076,0.164,0.993,0.626]], 67: [[0.6,0.235,0.96,0.745],[0.0,0.41,0.6,0.745]], 69: [[0.44,0.44,0.96,0.835]], 70: [[0.068,0.191,0.524,0.427]], 72: [[0.079,0.216,0.996,0.732]], 75: [[0.0,0.315,0.47,0.67],[0.47,0.435,0.955,0.67]], 89: [[0.22,0.765,0.965,0.818]], 90: [[0.0,0.562,0.745,0.633]], 92: [[0.0,0.728,0.965,0.836]], 94: [[0.0,0.235,0.72,0.43]], 95: [[0.33,0.5,0.96,0.57]], 96: [[0.0,0.195,0.965,0.308]], 97: [[0.38,0.235,0.96,0.6]], 108: [[0.0,0.615,0.965,0.678]], 111: [[0.0,0.4,0.485,0.468]], 112: [[0.0,0.48,0.96,0.605]], 121: [[0.5,0.15,0.96,0.34]], 129: [[0.561,0.149,0.914,0.649]], 130: [[0.0,0.145,0.465,0.79]], 131: [[0.0,0.385,0.53,0.89],[0.53,0.325,0.96,0.89]], 132: [[0.0,0.17,0.33,0.565],[0.0,0.66,0.96,0.955]], 133: [[0.614,0.295,0.904,0.715]], 134: [[0.0,0.37,0.3,0.615]], 135: [[0.426,0.371,0.916,0.835]], 137: [[0.501,0.287,0.92,0.744]], 138: [[0.0,0.12,0.72,0.895]], 140: [[0.0,0.31,1.0,0.565]], 141: [[0.37,0.115,0.93,0.795]], 142: [[0.068,0.169,0.621,0.731]], 143: [[0.5,0.208,0.917,0.475],[0.297,0.601,0.913,0.851]], 145: [[0.22,0.25,0.93,0.565]], 147: [[0.237,0.231,0.92,0.809]], 149: [[0,0.243,0.912,0.74]], 150: [[0.07,0.317,0.991,0.692]], 151: [[0.004,0.174,0.466,0.836]], 152: [[0.075,0.213,0.758,0.752]], 156: [[0.0,0.285,0.96,0.695]], 157: [[0.24,0.12,0.96,0.815]], 158: [[0.074,0.507,0.588,0.828]], 159: [[0.562,0.213,0.912,0.557]], 160: [[0.08,0.292,0.734,0.594]], 161: [[0.365,0.179,0.916,0.529]], 165: [[0.361,0.327,0.912,0.618]], 166: [[0.082,0.329,0.733,0.677]], 167: [[0.0,0.342,0.965,0.72]], 186: [[0.0,0.235,0.56,0.805]], 187: [[0.43,0.18,0.965,0.87]], 188: [[0.0,0.345,0.465,0.71],[0,0.895,1,1]], 191: [[0.464,0.206,0.915,0.827]], 193: [[0,0.258,0.913,0.718]], 196: [[0.082,0.344,0.665,0.895]], 198: [[0.0,0.155,0.53,0.92]], 200: [[0.086,0.391,0.769,0.682]], 201: [[0,0.292,0.919,0.713],[0,0.905,1,1]], 202: [[0.081,0.302,1,0.796]], 203: [[0.224,0.278,0.915,0.725]], 205: [[0,0.196,0.988,0.812]], 208: [[0.0,0.095,0.7,0.89]], 210: [[0.081,0.3,1,0.715]], 216: [[0.077,0.245,0.496,0.751]], 217: [[0.257,0.371,0.924,0.61]], 219: [[0.253,0.152,0.892,0.376],[0.253,0.381,0.894,0.613],[0.261,0.618,0.928,0.848]], 221: [[0.007,0.255,0.936,0.746]], 224: [[0.0,0.13,0.97,0.835]], 227: [[0.056,0.236,0.877,0.715]], 228: [[0.077,0.28,0.99,0.627]], 229: [[0.0,0.302,0.965,0.832],[0,0.836,1,1]], 236: [[0.08,0.443,0.496,0.797]], 237: [[0,0.297,0.917,0.733]], 241: [[0.009,0.119,0.929,0.957]], 243: [[0.47,0.211,0.921,0.791]], 244: [[0.08,0.228,0.711,0.736]], 253: [[0.455,0.245,0.923,0.743]], 255: [[0.405,0.211,0.921,0.37]], 257: [[0.47,0.27,0.965,0.762]], 307: [[0.004,0.31,0.916,0.685]], 325: [[0.001,0.347,0.913,0.65]], 328: [[0.0,0.21,0.625,0.51]], 335: [[0.044,0.426,0.818,0.609]], 340: [[0.0,0.355,0.49,0.735]], 44: [[0,0.588,1,0.733]], 48: [[0,0.86,1,0.9]], 49: [[0,0.05,1,0.09]], 29: [[0,0.85,1,1]] };
+/* the boxes on the third scan (Dec 2026): a box takes words from its own scan only, and where the two others agreed
+   the vote put a figure's labels and caption back, row by row among the text beside it. Carried over to the Google
+   scan by a straight fit, x and y apart, between the words the two pages share (once each, five letters or more; the
+   farthest third dropped; the worst remaining word within 0.014 of the page) and widened to the whole row, they leave
+   a label in the second scan alone, which loses the vote, and the text beside a figure in the first two, which win
+   it. (Boxed on the second scan as well, the text beside came out in a jumble: its rows fall on both sides of a box's
+   edge there.) */
+const WUNDT_FIGS_C = { 29: [[0,0.77,1,0.894]], 44: [[0,0.566,1,0.686]], 48: [[0,0.771,1,0.81]], 49: [[0,0.136,1,0.175]], 52: [[0,0.377,1,0.616]], 55: [[0,0.502,1,0.71]], 57: [[0,0.234,1,0.405]], 58: [[0,0.433,1,0.777]], 59: [[0,0.424,1,0.762],[0,0.382,1,0.762]], 62: [[0,0.324,1,0.701]], 64: [[0,0.342,1,0.611]], 65: [[0,0.272,1,0.656],[0,0.222,1,0.656]], 66: [[0,0.231,1,0.599]], 67: [[0,0.283,1,0.686],[0,0.419,1,0.686]], 69: [[0,0.446,1,0.761]], 70: [[0,0.253,1,0.444]], 72: [[0,0.272,1,0.681]], 75: [[0,0.349,1,0.632],[0,0.442,1,0.632]], 89: [[0,0.691,1,0.74]], 90: [[0,0.537,1,0.6]], 92: [[0,0.671,1,0.763]], 94: [[0,0.285,1,0.444]], 95: [[0,0.492,1,0.554]], 96: [[0,0.253,1,0.349]], 97: [[0,0.288,1,0.578]], 108: [[0,0.58,1,0.637]], 111: [[0,0.409,1,0.47]], 112: [[0,0.477,1,0.582]], 121: [[0,0.215,1,0.37]], 129: [[0,0.217,1,0.611]], 130: [[0,0.215,1,0.724]], 131: [[0,0.397,1,0.796],[0,0.35,1,0.796]], 132: [[0,0.234,1,0.549],[0,0.614,1,0.851]], 133: [[0,0.331,1,0.665]], 134: [[0,0.39,1,0.588]], 135: [[0,0.396,1,0.763]], 137: [[0,0.329,1,0.691]], 138: [[0,0.196,1,0.805]], 140: [[0,0.342,1,0.548]], 141: [[0,0.186,1,0.721]], 142: [[0,0.232,1,0.677]], 143: [[0,0.264,1,0.479],[0,0.569,1,0.771]], 145: [[0,0.29,1,0.542]], 147: [[0,0.28,1,0.736]], 149: [[0,0.295,1,0.688]], 150: [[0,0.35,1,0.649]], 151: [[0,0.244,1,0.765]], 152: [[0,0.268,1,0.695]], 156: [[0,0.333,1,0.66]], 157: [[0,0.198,1,0.745]], 158: [[0,0.495,1,0.752]], 159: [[0,0.266,1,0.541]], 160: [[0,0.331,1,0.574]], 161: [[0,0.246,1,0.525]], 165: [[0,0.352,1,0.586]], 166: [[0,0.358,1,0.637]], 167: [[0,0.369,1,0.67]], 186: [[0,0.286,1,0.736]], 187: [[0,0.241,1,0.784]], 188: [[0,0.373,1,0.664],[0,0.8,1,0.89]], 191: [[0,0.259,1,0.748]], 193: [[0,0.3,1,0.664]], 198: [[0,0.371,1,0.807]], 200: [[0,0.222,1,0.824]], 202: [[0,0.412,1,0.646]], 203: [[0,0.33,1,0.664],[0,0.805,1,0.886]], 204: [[0,0.338,1,0.73]], 205: [[0,0.32,1,0.675]], 207: [[0,0.258,1,0.743]], 210: [[0,0.176,1,0.801]], 212: [[0,0.334,1,0.665]], 218: [[0,0.293,1,0.695]], 219: [[0,0.387,1,0.58]], 221: [[0,0.221,1,0.403],[0,0.399,1,0.587],[0,0.583,1,0.77]], 223: [[0,0.304,1,0.693]], 226: [[0,0.21,1,0.767]], 229: [[0,0.29,1,0.67]], 230: [[0,0.318,1,0.596]], 231: [[0,0.332,1,0.751],[0,0.746,1,0.882]], 238: [[0,0.454,1,0.738]], 239: [[0,0.338,1,0.684]], 243: [[0,0.201,1,0.859]], 245: [[0,0.261,1,0.719]], 246: [[0,0.274,1,0.677]], 255: [[0,0.295,1,0.688]], 257: [[0,0.262,1,0.393]], 259: [[0,0.311,1,0.7]], 309: [[0,0.341,1,0.64]], 327: [[0,0.374,1,0.617]], 330: [[0,0.267,1,0.508]], 337: [[0,0.43,1,0.58]], 342: [[0,0.377,1,0.68]] };
+/* the leaves where Wundt's body is set, in whole or part, in the small type of his notes (his supplementary
+   discussions): there the notes begin at a row opening on a figure after a gap, never by size. */
+const WUNDT_SMALL = { a: [[28, 33], [42, 48], [54, 54], [73, 76], [102, 102], [106, 107], [168, 170], [177, 177], [223, 227], [233, 235], [240, 240], [261, 262], [288, 291], [298, 302], [316, 320], [340, 342], [351, 353]], b: [[26, 31], [40, 46], [52, 52], [71, 74], [100, 100], [104, 105], [166, 168], [175, 175], [221, 225], [231, 233], [238, 238], [259, 260], [286, 289], [296, 300], [314, 318], [338, 340], [349, 351]], c: [[28, 33], [42, 48], [54, 54], [73, 76], [102, 102], [106, 107], [168, 170], [177, 177], [225, 229], [235, 237], [242, 242], [263, 264], [290, 293], [300, 304], [318, 322], [342, 344], [354, 356]] };
+const WUNDT_NOTE = /^(?:[1-9]|[\^iIlt|_])\s+[A-Z‘“(]/;
+/* Wundt's section heads (Dec 2026), typed from the volume's contents (leaves 19–22) in the form the text prints them
+   ("§ 1." and "(a)—", its hyphens): the scans read § as I or a stray figure, (b) as (6) or (&), small capitals as
+   anything, and the engine set the heads now as a heading, now as verse, now inside a paragraph, two to a line. Each
+   is found by the first three letters of each of its words, in order through its chapter, and set as one head. */
+const WUNDT_HEADS = [
+  ["§ 1. The Problem of Physiological Psychology", "§ 2. Survey of the Subject", "§ 3. Prepsychological Concepts"],
+  ["§ 1. The Criteria of Mind and the Range of the Mental Life", "§ 2. The Differentiation of Mental Functions and of their Physical Substrate"],
+  ["§ 1. Morphological Elements", "(a)—The Nerve-Cells", "(b)—The Nerve-Fibres", "(c)—Peripheral Nerve-Terminations", "(d)—The Neurone Theory", "§ 2. Chemical Constituents"],
+  ["§ 1. General Principles and Problems of a Mechanics of Innervation", "(a)—Methods of a Mechanics of Innervation", "(b)—The Principle of the Conservation of Work",
+    "(c)—Application of the Principle of the Conservation of Work to the Vital Processes and the Nervous System", "§ 2. The Course of the Processes of Stimulation in the Nerve-Fibre",
+    "(a)—Course of the Muscular Contraction following Stimulation of the Motor Nerve", "(b)—Excitatory and Inhibitory Processes in Nerve-Stimulation",
+    "(c)—After-effects of Stimulation: Practice and Fatigue", "(d)—Stimulation of Nerve by the Galvanic Current", "§ 3. Theory of Nervous Excitation",
+    "§ 4. Influence of the Central Parts upon the Processes of Excitation", "(a)—Course of the Reflex Excitation", "(b)—Enhancement of Reflex Excitability",
+    "(c)—Inhibitions of Reflexes by Interference of Stimuli", "(d)—Chronic Effects of Excitation and Inhibition: Positive and Negative Tonus",
+    "§ 5. Theory of Central Innervation", "(a)—General Theory of the Molecular Processes in the Nerve-Cell", "(b)—Relation of Nervous to Psychical Processes"],
+  ["§ 1. General Survey", "(a)—Object of the Following Exposition", "(b)—The Neural Tube and the Three Main Divisions of the Brain",
+    "(c)—The Brain Ventricles and the Differentiation of the Parts of the Brain", "§ 2. The Myel in the Higher Vertebrates", "§ 3. The Oblongata", "§ 4. The Cerebellum",
+    "§ 5. The Mesencephalon", "§ 6. The Diencephalon", "§ 7. The Prosencephalon", "(a)—The Brain Cavities and the Surrounding Parts", "(b)—Fornix and Commissural System",
+    "(c)—The Development of the Outward Conformation of the Brain"],
+  ["§ 1. General Conditions of Conduction", "§ 2. Methods of Investigating the Conduction-Paths", "§ 3. Conduction in the Nerves and in the Myel",
+    "(a)—Origin and Distribution of the Nerves", "(b)—Physiology of the Conduction-Paths of the Myel", "(c)—Anatomical Results",
+    "§ 4. Paths of Conduction in Oblongata and Cerebellum", "(a)—General Characteristics of these Paths", "(b)—Continuations of the Motor and Sensory Paths",
+    "(c)—The Regions of Origin of the Cranial Nerves and the Nidi of Cinerea in the Oblongata", "(d)—Paths of Conduction in Pons and Cerebellum",
+    "§ 5. Cerebral Ganglia and Conduction Paths of the Higher Sensory Nerves", "(a)—The Cerebral Ganglia", "(b)—Conduction Paths of the Nerves of Taste and Smell",
+    "(c)—Conduction Paths of the Acoustic Nerve", "(d)—Conduction Paths of the Optic Nerve", "§ 6. Paths of Motor and Sensory Conduction to the Cerebral Cortex",
+    "(a)—General Methods for the Demonstration of the Cortical Centres", "(b)—Motor and Sensory Cortical Centres in the Brain of the Dog",
+    "(c)—Motor and Sensory Cortical Areas in the Monkey", "(d)—Motor and Sensory Cortical Centres in Man", "§ 7. Association Systems of the Cerebral Cortex",
+    "§ 8. Structure of the Cerebral Cortex", "§ 9. General Principles of the Processes of Central Conduction", "(a)—The Principle of Manifold Representation",
+    "(b)—Principle of the Ascending Complication of Conduction Paths", "(c)—The Principle of the Differentiation of Directions of Conduction",
+    "(d)—The Principle of the Central Colligation of Remote Functional Areas. Theory of Decussations"],
+  ["§ 1. Methods of Functional Analysis", "§ 2. Reflex Functions", "(a)—Spinal Reflexes", "(b)—Metencephalic (Oblongata) and Mesencephalic Reflexes",
+    "(c)—Purposiveness of the Reflexes. Extent of Reflex Phenomena", "§ 3. Automatic Excitations", "(a)—Automatic Excitations in Myel and Oblongata",
+    "(b)—Automatic Excitations in the Brain Cortex", "§ 4. Functions of the Mesencephalon and Diencephalon",
+    "(a)—Functions of the Mesencephalon and Diencephalon in the Lower Vertebrates", "(b)—Functions of the Mesencephalon and Diencephalon in Man",
+    "(c)—Striatum and Lenticula", "§ 5. Functions of the Cerebellum", "§ 6. Functions of the Cerebral Hemispheres",
+    "(a)—Phenomena of Abrogation after Partial Destruction of the Prosencephalon", "(b)—Phenomena of Abrogation after Total Loss of the Cerebral Hemispheres",
+    "(c)—Results from Comparative Anatomy and Anthropology", "(d)—The Hypotheses of Localisation and their Opponents. The Old and the New Phrenologies",
+    "§ 7. Illustrations of the Psychophysical Analysis of Complex Cerebral Functions", "(a)—The Visual Centres", "(b)—The Speech Centres", "(c)—The Apperception Centre",
+    "§ 8. General Principles of the Central Functions", "(a)—The Principle of Connexion of Elements", "(b)—The Principle of Original Indifference of Functions",
+    "(c)—The Principle of Practice and Adaptation", "(d)—The Principle of Vicarious Function", "(e)—The Principle of Relative Localisation"],
+];
+const WUNDT_HEAD_AT = [/The title of the present work is in itself/, /The mental functions form a part of the phenomena of life/,
+  /nervous system is made up of three kinds/, /Methods of a Mechanics/i, /In the preceding chapter we have attempted to analyse/,
+  /Our examination of the structural elements of the nervous system/, /Even if we knew the course and the interconnexions/];
+const WUNDT_HEAD_MISS = [];
+const wundtHeads = () => [[/^[\s\S]+$/g, (html) => {
+  const SEP = "(?:[^\\w<]|<br>|<\\/p>\\n?(?:<\\/blockquote>\\n?)?(?:<blockquote>)?<p[^>]*>|<\\/?i>){1,12}";
+  const MARK = "(?:(?<=^|>)\\s*[\\[({]?\\s*(?:§|\\$|%|S)?\\s*[IVXl1-9!][.,■-]?\\s+|(?<=^|>|[.;:!?'’”)] )\\s*[\\[({]\\s*(?:&amp;|[A-Za-z0-9&]{1,2})[,.)\\]}]*\\s*[-—]+\\s*)";
+  for (const group of WUNDT_HEADS) {
+    if (!WUNDT_HEAD_AT[WUNDT_HEADS.indexOf(group)].test(html)) continue;
+    let pos = 0;
+    for (const h of group) {
+      const words = h.replace(/^(§ \d+\.|\([a-e]\)—)\s*/, "").split(/[^A-Za-z]+/).filter(Boolean);
+      const re = new RegExp(MARK + words.map((w) => (w.length > 2 ? w[0] + "(?:" + w[1] + "." + "|." + w[2] + ")" : w) + "[\\w'’]*(?:-(?:\\s|<br>|<\\/p>\\n?<p[^>]*>)*[\\w'’]+)*").join(SEP), "gi");
+      re.lastIndex = pos;
+      const m = re.exec(html);
+      if (!m) { WUNDT_HEAD_MISS.push(h); continue; }
+      const rep = "</p>\n<p class=\"bk-head\">" + h + "</p>\n<p>";
+      html = html.slice(0, m.index) + rep + html.slice(m.index + m[0].length);
+      pos = m.index + rep.length;
+    }
+  }
+  return html;
+}, "the section heads, typed from the contents"]];
+const WUNDT_WORDS = [
+  ["activit}", "activity", "y read as }"], ["aie", "are", "r read as i"], ["alwavs", "always", "y read as v"], ["alwa57s", "always", "y read as 57"],
+  ["cort cal", "cortical", "i lost"], ["cen trosensory", "centrosensory", "word split"], ["ps3/cho-logical", "psychological", "y read as 3/"],
+  ["bra chy cephalic", "brachycephalic", "word split"], ["com pound", "compound", "word split"], ["concep-tual", "conceptual", "line-break hyphen"],
+  ["conequently", "consequently", "s lost"], ["contituents", "constituents", "s lost"], ["in-terior", "interior", "line-break hyphen"],
+  ["bonn-dary", "boundary", "u read as n"], ["dee'per", "deeper", "a speck read as '"], ["dia-meter", "diameter", "line-break hyphen"],
+  ["diffdrent", "different", "e read as d"], ["diredt", "direct", "c read as d"], ["cr3dng", "crying", "yi read as 3d"],
+  ["region of the e'er is situated in the same? way", "region of the ear is situated in the same way", "a read as ', a speck as ?"],
+  ["epuivalent", "equivalent", "q read as p"], ["especiall}/", "especially", "y read as }/"], ["exclusiveh'", "exclusively", "y read as h'"],
+  ["extraordinarly", "extraordinarily", "i lost"], ["extremi-ties", "extremities", "line-break hyphen"], ["facult\\-", "faculty", "y read as \\-"],
+  ["famihar", "familiar", "li read as h"], ["modi-fication", "modification", "line-break hyphen"], ["fiequent", "frequent", "r read as i"],
+  ["fjxp'iri- 134445 VI Author's Preface to First Edition ineHts", "experiments", "a running head and page number inside the word"],
+  ["follov/ed", "followed", "w read as v/"], ["gangha", "ganglia", "li read as h"], ["havd", "have", "e read as d"], ["nerve-hbre", "nerve-fibre", "fi read as h"],
+  ["hft", "lift", "li read as h"], ["hght", "light", "li read as h"], ["iheir", "their", "t read as i"], ["intei-woven", "interwoven", "r read as i"],
+  ["iri-excitability/", "inexcitability", "n read as ri"], ["irritabihty", "irritability", "li read as h"], ["jorce", "force", "f read as j"],
+  ["laiger", "larger", "r read as i"], ["lessa rhomboidalis", "fossa rhomboidalis", "fo read as le"], ["necessarj", "necessary", "y read as j"],
+  ["a\\oided", "avoided", "v read as \\"], ["onl}", "only", "y read as }"], ["m.ovements", "movements", "a speck read as ."], ["stil'", "still", "l read as '"],
+  ["por-tion", "portion", "line-break hyphen"], ["posi-five", "positive", "ti read as fi"], ["posi-i tion", "position", "line-break hyphen"],
+  ["prin cipally", "principally", "word split"], ["probabilit}/", "probability", "y read as }/"], ["prosence]:)halon", "prosencephalon", "p read as ]:)"],
+  ["puisue", "pursue", "r read as i"], ["pyschological", "psychological", "letters transposed"], ["recceived", "received", "c doubled"],
+  ["releted", "related", "a read as e"], ["is])rincipally", "is principally", "p read as ])"], ["sensorj", "sensory", "y read as j"],
+  ["shdrt", "short", "o read as d"], ["simpl})", "simply", "y read as })"], ["simplj", "simply", "y read as j"], ["somewnat", "somewhat", "h read as n"],
+  ["stimula-tion of an}", "stimulation of any", "line-break hyphen; y read as }"], ["stimulaition", "stimulation", "i doubled"],
+  ["surrrounding", "surrounding", "r doubled"], ["terrritory", "territory", "r doubled"], ["tius", "this", "h read as i"], ["undsr", "under", "e read as s"],
+  ["pro-vided", "provided", "line-break hyphen"], ["wnile", "while", "h read as n"], ["/agus", "vagus", "v read as /"],
+  ["the half he of the object ahc", "the half bc of the object abc", "b read as h"], ["brain-caiidex", "brain-caudex", "u read as ii"],
+  ["calrar", "calcar", "c read as r"], ["cerebellai", "cerebellar", "r read as i"], ["civihsation", "civilisation", "li read as h"],
+  ["connex ions", "connexions", "word split"], ["controverrsy", "controversy", "r doubled"], ["crossstriated", "cross-striated", "hyphen lost"],
+  ["decentrahsation", "decentralisation", "li read as h"], ["diencephalii", "diencephalic", "c read as i"], ["disordeis", "disorders", "r read as i"],
+  ["con-ditions", "conditions", "line-break hyphen"], ["emendedon", "emended on", "space lost"], ["employedlong", "employed long", "space lost"],
+  ["c o 11 s i d erable", "considerable", "letter-spaced, n read as 11"],
+  ["extraoidinary", "extraordinary", "r read as i"], ["imphibia", "amphibia", "a read as i"], ["inacessible", "inaccessible", "c lost"],
+  ["ofsensory", "of sensory", "space lost"], ["occiptal", "occipital", "i lost"], ["phsiologically", "physiologically", "y lost"],
+  ["fibre proprite", "fibrae propriae", "ae read as e and te"], ["schematiclly", "schematically", "a lost"],
+  ["studyingmanifest themselves, accordingly,in", "studying manifest themselves, accordingly, in", "spaces lost"],
+  ["})sychophysical", "psychophysical", "p read as })"], ["terminahs", "terminalis", "li read as h"], ["tri-geminus", "trigeminus", "line-break hyphen"],
+  ["verte-j brates", "vertebrates", "line-break hyphen, a stroke read as j"], ["Figg- 100 and loi", "Figg. 100 and 101", "101 read as loi"],
+  ["difjerentia", "differentia", "f read as j"], ["pane-ramic", "panoramic", "o read as e"], ["bige-mina", "bigemina", "line-break hyphen"],
+  ["e:- ception", "exception", "x read as :-"], ["corres-' pending", "corresponding", "o read as e; a speck read as '"],
+  ["fihing", "filling", "ll read as h"], ["epencephahc", "epencephalic", "li read as h"], ["gener-ally", "generally", "line-break hyphen"],
+  ["re-gion", "region", "line-break hyphen"], ["dogcentrbmotor", "dog centromotor", "space lost, o read as b"], [":holin/", ": cholin.", "c lost"],
+  ["marsu-})ials", "marsupials", "line-break hyphen, p read as })"], ["De iters", "Deiters", "word split"], ["neros", "nerves", "v lost"],
+  ["prosen cephalic", "prosencephalic", "word split"], ["responsiblity", "responsibility", "i lost"], ["rhein-boidalis", "rhomboidalis", "om read as ein-"],
+  ["ph/siial", "physical", "y read as /, c as i"], ["ph3siological", "physiological", "y read as 3"], ["ma-terials", "materials", "line-break hyphen"],
+  ["par-ticular", "particular", "line-break hyphen"], ["men tioned", "mentioned", "word split"], ["P5n:amidal", "pyramidal", "yr read as 5n:"],
+  ["casii}/", "easily", "e read as c, ly as i}/"], ["helen displaced", "been displaced", "b read as hel"], ["hemian aesthetic", "hemianaesthetic", "word split"],
+  ["mjelic", "myelic", "y read as j"], ["c ntral", "central", "e lost"], ["Fi.ourens", "Flourens", "l read as i."], ["reci-procal", "reciprocal", "line-break hyphen"],
+  ["con-stantly", "constantly", "line-break hyphen"], ["ep thelial", "epithelial", "i lost"], ["par-, ticularly", "particularly", "line-break hyphen"],
+  ["uinformities", "uniformities", "letters transposed"], ["untenabliity", "untenability", "letters transposed"], ["bj'paths", "by-paths", "y- read as j'"],
+  ["ccmflicative", "complicative", "o read as c, p as f"], ["ceintrosensory", "centrosensory", "i inserted"], ["centriftigal", "centrifugal", "u read as ti"],
+  ["degenera-tion", "degeneration", "line-break hyphen"], ["diacelel", "diacele", "a stroke read as l"], ["(.A.ffenspalte)", "(Affenspalte)", "specks read as ."],
+  ["from'either", "from either", "space read as '"], ["hitelligence", "intelligence", "in read as hi"], ["ifophic", "trophic", "tr read as if"],
+  ["iniernus", "internus", "t read as i"], ["interru2:)ted", "interrupted", "p read as 2:)"], ["myeldevelopes", "myel developes", "space lost"],
+  ["con' nexions", "connexions", "a speck read as '"], ["paracelesurface", "paracele surface", "space lost"], ["p o steriorly", "posteriorly", "letter-spaced"],
+  ["con-stituting", "constituting", "line-break hyphen"], ["in-tercalated", "intercalated", "line-break hyphen"], ["quadri-gemina", "quadrigemina", "line-break hyphen"],
+  ["that'as", "that as", "space read as '"], ["the'alba", "the alba", "space read as '"], ["tlfat", "that", "ha read as lf"], ["dis tribution", "distribution", "word split"],
+  ["veterbrates", "vertebrates", "letters transposed"], ["psycholological", "psychological", "lo doubled"], ["up-wards", "upwards", "line-break hyphen"],
+  ["trans-verse", "transverse", "line-break hyphen"], ["hippo-campus", "hippocampus", "line-break hyphen"], ["con-tact", "contact", "line-break hyphen"],
+  ["be-comes", "becomes", "line-break hyphen"], ["out-side", "outside", "line-break hyphen"], ["blind-ness", "blindness", "line-break hyphen"],
+  ["Ventr ally", "Ventrally", "word split"], ["rep-aced", "replaced", "l read as -"], ["pros-encephalon", "prosencephalon", "line-break hyphen"],
+  ["inlibited", "inhibited", "h read as l"], ["simpl}", "simply", "y read as }"], ["alwa3s", "always", "y read as 3"], ["Fig. loi", "Fig. 101", "101 read as loi"],
+  ["represents-tion", "representation", "line-break hyphen, a read as s"], ["con--- duction", "conduction", "line-break hyphen"], ["inter calary", "intercalary", "word split"],
+  ["alsohreceives", "also receives", "space read as h"], ["o'o8—01 sec", "0.08–0.1 sec", "decimal points read as ' or lost"],
+  ["i8gi", "1891", "1 read as i, 9 as g"], ["th? task", "the task", "e read as ?"], ["Psycho-log3%", "Psychology", "y read as 3%"], ["the function? of binocular", "the functions of binocular", "s read as ?"],
+  ["especially of the navel", "especially of the myel", "the dictionary's word for a misread myel"], ["stimuH", "stimuli", "li read as H"], ["impHcation", "implication", "li read as H"], ["that——apart", "that—apart", "a dash doubled"],
+  ["g3'res", "gyres", "y read as 3'"], ["subsyUdan", "subsylvian", "lvi read as Ud"],
+  ["o'ooo6 to 00007 sec", "0.0006 to 0.0007 sec", "decimal points read as ' or lost"],
+];
+const wundtWords = () => WUNDT_WORDS.map(([a, b, why]) => [new RegExp("(?<![\\w&\\u00c0-\\u024f])" + a.replace(/[.*+?^${}()|[\]\\\/]/g, "\\$&") + "(?![\\w\\u00c0-\\u024f])", "g"), () => b, "misreading: " + why]);
+const WUNDT_TABLE = { rows: ["I. Faculty of Knowledge|II. Faculty of Desire",
+  "1. <i>Lower Faculty of Knowledge.</i>—Sense, Imagination, Poetic faculty, Memory (remembering and forgetting).|1. <i>Lower Faculty of Desire.</i>—Pleasantness and unpleasantness, Sensuous desire and sensuous aversion. Emotions.",
+  "2. <i>Higher Faculty of Knowledge.</i>—Attention and reflection. Understanding.|2. <i>Higher Faculty of Desire.</i>—Volition (affirmation and negation). Freedom."] };
 const BOOKS = {
   "seneca-letters": {
     title: "Letters from a Stoic",
@@ -36239,6 +37000,489 @@ const BOOKS = {
           (/-<\/p>$/.test(bl[k]) || bl[k].replace(/<[^>]+>|[^A-Za-z]/g, "").replace(/[a-z]/g, "").length > 0.6 * bl[k].replace(/<[^>]+>|[^A-Za-z]/g, "").length)))) k++;
         return Object.assign({}, ch, { html: bl.slice(k).join("\n") });
       }),
+    },
+  },
+
+  "watson-behaviorism": {
+    title: "Behaviorism",
+    author: "John B. Watson",
+    edition: "Behaviorism, W. W. Norton & Company, New York, 1925 (copyright The People's Institute Publishing Company, 1924, 1925)",
+    written: "1924–25",
+    year: 1924,
+    /* ---------- THE LICENCE ----------
+       Published in New York in 1924–25, so public domain in the United States (every work published there before
+       1930 is). Watson died in 1958: out of copyright where it runs for life plus 50 or 60 years, NOT YET where it
+       runs for life plus 70 (until 2029), so the rights box claims no more than that. */
+    rights:
+      "Public domain in the United States, where it was published in 1924 and 1925. John B. Watson died in 1958, " +
+      "so it is also out of copyright in countries where copyright lasts for the author's life plus sixty years " +
+      "or less, but not yet where it lasts seventy. The text was read off three scans of the 1925 printing in the " +
+      "Internet Archive.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/behaviorism00wats",
+    /* THE ABOUT ESSAY. Every claim about the content was checked against the text below (Albert and the white rat in
+       Lecture VII, Peter and the rabbit in VIII, the "dozen healthy infants" in V, thinking as talking "behind the
+       closed doors of the lips" in X); the life is the outline every account gives. */
+    about: [
+      "<b>Behaviorism</b> is John B. Watson's case for a psychology with no mind in it. Psychology, he argues, " +
+        "should drop consciousness, introspection and every word that names an inner state, and study only what a " +
+        "person can be seen to do: the <i>stimulus</i> that acts on the body and the <i>response</i> it calls out. " +
+        "Its aim is to predict the response from the stimulus, or the stimulus from the response, and so to control " +
+        "behaviour as a physical science controls its objects.",
+      "The twelve lectures build the case in order. The first two set out the programme and its method, the " +
+        "conditioned reflex, by which a new stimulus comes to call out an old response. Lectures III and IV describe " +
+        "the body's organs of response, the muscles and glands. V and VI deny that man inherits instincts or " +
+        "talents, and end with Watson's most quoted boast: give him a dozen healthy infants and he will train any " +
+        "one of them to become any type of specialist. VII and VIII find only three unlearned emotional responses, " +
+        "fear, rage and love, and report the experiments on Albert B., an infant conditioned to fear a white rat, " +
+        "and on Peter, a small boy whose fear of a rabbit was taken away. IX treats manual habits, X " +
+        "language, with thinking as talking carried on silently, XI thinking with the whole body, and XII " +
+        "personality as the sum of a person's habits.",
+      "Watson was born in South Carolina in 1878, studied at Chicago and became professor of psychology at Johns " +
+        "Hopkins, where in 1913 he launched behaviourism as a movement. He left the university in 1920 and spent " +
+        "the rest of his working life in advertising, writing for a general audience; he died in 1958. These " +
+        "lectures, given at the People's Institute in New York, were first issued by its publishing company in 1924 " +
+        "and 1925, and in one volume by W. W. Norton in 1925. He revised the book in 1930; this is the first edition.",
+      "How this text was made: no transcription of the book exists, so it was read off three scans of the 1925 " +
+        "printing in the Internet Archive, compared word by word. Watson's stimulus–response schemas and tables " +
+        "are set as tables; those the scans could not read in their columns were typed from the page images. His " +
+        "figures and their captions are not reproduced, nor are his footnotes. Reading slips may remain.",
+    ],
+    /* WHAT THE VOTE LEAVES (Dec 2026), each read against the primary's page image. The engine sets the simple
+       stimulus–response schemas as tables from the primary's columns (`tables`); the seven below are not simple and
+       are TYPED FROM THE PAGE IMAGES of the Princeton scan (leaves 29–30, 49, 50, 65, 112, 136 and 149), each
+       replacing what the OCR made of the page between two sentences of prose. */
+    reFixes: [
+      [/<p>Up to the Advent of Behaviorism Now Showing the Following<\/p>[\s\S]*?(?=<p>While this discussion)/g,
+        () => '<div class="bk-table"><table><tr><th>Up to the Advent of Behaviorism Dominated by Concept of Consciousness:</th><th>Now Showing the Following Leanings:</th></tr>' +
+          "<tr><td>Introspective psychology.<br>Functional psychology.</td><td>Behaviorism.</td></tr>" +
+          "<tr><td>Philosophy.</td><td>Gradually disappearing and becoming the history of science.</td></tr>" +
+          "<tr><td>Ethics.</td><td>Experimental ethics based entirely upon behavioristic methods.</td></tr>" +
+          "<tr><td>Social Psychology.</td><td>Rapidly becoming a behavioristic study of how groups—family, village, national, church and the like—build up habits (attitudes) in the individual during the formative period and thus maintain control of him throughout life.</td></tr>" +
+          "<tr><td>Sociology.</td><td>Merging into behavioristic social psychology and into economics.</td></tr>" +
+          "<tr><td>Religion.</td><td>Being replaced among the educated by experimental ethics.</td></tr>" +
+          "<tr><td>Psycho-Analysis (Based largely upon religion, introspective psychology, and Voodooism.)</td><td>Being replaced slowly by behavioristic studies on the human child where scientific methods are being established for conditioning and unconditioning the child. When such studies are carried to an ideal state, there should be no reason for psychopathic breakdowns or disturbances in the adult.</td></tr></table></div>\n",
+        "typed from the page images (pp. 17–18): the chart of the mental sciences, its head repeated over the page, set as one table"],
+      [/<div class="bk-table"><table><tr><td>Stimuli given<\/td>[\s\S]*?<p>hereditary wealth, etc\.<\/p>/g,
+        () => '<div class="bk-table"><table><tr><th>Stimuli given</th><th>Reaction—outcome—too complicated for prediction</th></tr><tr><th>S</th><th>R</th></tr>' +
+          ["Overthrow of monarchy; formation of Soviet government", "War", "Prohibition", "Easy divorce", "No marriage", "Children brought up in ignorance of their parents",
+            "Substitution of physiological ethics for religion", "Equalization of wealth", "Elimination of hereditary wealth, etc."].map((t) => "<tr><td>" + t + "</td><td>?</td></tr>").join("") + "</table></div>",
+        "typed from the page image (p. 37): the schema of social experiments with the outcome unknown"],
+      [/<div class="bk-table"><table><tr><th>S<\/th><th>R<\/th><\/tr><tr><td>\?<\/td><td>Marriage under modern[\s\S]*?Correct deportment etc\.<\/p><\/blockquote>/g,
+        () => '<div class="bk-table"><table><tr><th>S</th><th>R</th></tr>' +
+          ["Marriage under modern financial pressure", "Continence in great cities where social control is difficult", "Joining the church", "Truthfulness",
+            "Rapid acquisition of skill in a special line", "Correct deportment etc."].map((t) => "<tr><td>?</td><td>" + t + "</td></tr>").join("") + "</table></div>",
+        "typed from the page image (p. 38): the schema of approved reactions with the stimulus unknown"],
+      [/\(Z\) above\. Here the reaction/g, () => "(2) above. Here the reaction", "the figure 2 read as Z"],
+      [/<div class="bk-table"><table><tr><td>Sense organ:[\s\S]*?Change in position of head /g,
+        () => '<div class="bk-table"><table><tr><th></th><th>Sense organ:</th><th>Stimulated by:</th></tr>' +
+          [["(Visual sense)", "Eye", "Ether vibration"], ["(Auditory sense)", "Ear (cochlea)", "Air waves"], ["(Olfactory sense)", "Nose", "Gaseous particles"],
+            ["(Gustatory sense)", "Tongue", "Sapid fluids"], ["(Dermal sense—", "Skin", ""], ["a—temperature", "", "Warm objects<br>Cold objects"],
+            ["b—pressure", "", "Contact with any object"], ["c—pain)", "", "Cutting, burning, pricking"],
+            ["(So-called kinaesthetic sense)", "Muscles<br>Tendons", "Change in position of muscle<br>Change in position of tendon"],
+            ["(Equilibration sense)", "Ear (semi-circular canals)", "Change in position of head"]].map((r) => "<tr>" + r.map((c) => "<td>" + c + "</td>").join("") + "</tr>").join("") +
+          "</table></div>\n<p>",
+        "typed from the page image (p. 53): the sense organs and their stimuli"],
+      [/<p>Subject J<\/p>[\s\S]*?(?=<p>Chart I \(right two columns\))/g,
+        () => '<p>Subject J</p>\n<p class="bk-head">Chart I</p>\n<p>showing daily record of results on the two hands:</p>\n' +
+          '<div class="bk-table"><table><tr><th>Age</th><th>Time of suspension (in seconds)</th><th></th><th>Work done on adders (in inches)</th><th></th></tr>' +
+          "<tr><th>in Days</th><th>Right</th><th>Left</th><th>Right</th><th>Left</th></tr>" +
+          [["1", "1.2", "5.6", "16.16", "13.75"], ["2", "2.2", "3.0", "25.00", "15.00"], ["3", ".6", "1.4", "37.50", "36.25"], ["4", ".6", ".4", "12.00", "15.00"],
+            ["5", "1.2", "1.0", "15.00", "27.00"], ["6", "1.0", "1.6", "17.16", "16.00"], ["7", ".6", "3.2", "21.25", "29.37"], ["8", "1.0", "2.2", "24.16", "18.37"],
+            ["9", "1.8", "1.8", "17.25", "13.00"], ["10", "1.4", ".6", "28.00", "9.00"], ["Average", "1.16", "2.08", "21.34", "19.27"]]
+            .map((r) => "<tr>" + r.map((c) => "<td>" + c + "</td>").join("") + "</tr>").join("") + "</table></div>\n" +
+          '<div class="bk-table"><table><tr><td>Longer with right</td><td>3</td><td>More work with right</td><td>7</td></tr><tr><td>Longer with left</td><td>6</td><td>More work with left</td><td>3</td></tr><tr><td>Equal</td><td>1</td><td>Equal</td><td>0</td></tr></table></div>\n',
+        "typed from the page image (p. 100): Chart I, the two hands of Subject J"],
+      [/(?<=<p>The Activity Stream as a Substitute for James’ “Stream of Consciousness”<\/p>)|<p>(?=The Activity Stream as a Substitute for James’ “Stream of Consciousness”<\/p>)/g,
+        (m) => (m ? '<p class="bk-head">' : ""), "a centred head set wider than the column's head test allows"],
+      [/<div class="bk-table"><table><tr><th>S \(U\)<\/th><th>R<\/th><\/tr><tr><td>Loud sounds<\/td>[\s\S]*?erection of penis, etc\.<\/td><\/tr><\/table><\/div>/g,
+        () => '<div class="bk-table"><table><tr><th>(U)S</th><th>(U)R</th></tr><tr><td>Loud sounds<br>Loss of support</td><td>Checking of breathing, “jump” or start of whole body, crying, often defaecation and urination (and many others not worked out experimentally. Probably the largest group of part reactions are visceral).</td></tr></table></div>\n' +
+          "<p>(Ordinarily called Rage:)</p>\n" +
+          '<div class="bk-table"><table><tr><th>(U)S</th><th>(U)R</th></tr><tr><td>Restraint of bodily movement</td><td>Stiffening of whole body, screaming, temporary cessation of breathing, reddening of face changing to blueness of face, etc. It is obvious that while there are general overt responses, the greatest concentration of movement is in the visceral field. Blood tests of infants so manhandled show that there is an increase in blood sugar. This means probably an increase in the secretion of the adrenal glands.</td></tr></table></div>\n' +
+          "<p>(Ordinarily called Love:)</p>\n" +
+          '<div class="bk-table"><table><tr><th>(U)S</th><th>(U)R</th></tr><tr><td>Stroking skin and sex organs, rocking, riding on foot, etc.</td><td>Cessation of crying; gurgling, cooing and many others not determined. That visceral factors predominate is shown by changes in circulation and in respiration, erection of penis, etc.</td></tr></table></div>',
+        "typed from the page image (p. 124): the three schemas of fear, rage and love"],
+      [/<p>Play room and crib\. look his toys[\s\S]*?<\/blockquote>/g,
+        () => '<div class="bk-table"><table>' + [["Play room and crib", "Took his toys, got into crib without protest."], ["White ball rolled in", "Picked it up and held it."],
+          ["Fur rug hung over crib", "Cried until it was removed."], ["Fur coat hung over crib", "Cried until it was removed."], ["Cotton", "Whimpered, withdrew, cried."],
+          ["Hat with feathers", "Cried."], ["White toy rabbit of rough cloth", "Neither negative nor positive reaction."], ["Wooden doll", "Neither negative nor positive reaction."]]
+          .map((r) => "<tr><td>" + r[0] + "</td><td>" + r[1] + "</td></tr>").join("") + "</table></div>",
+        "typed from the page image (p. 137): Peter's reactions on the next day"],
+      [/<p class="bk-head">(?:Io Understand|What Ts a Stumulus\?|The Behaviorist’'s|Are ‘Mental Traits|The Conclusior|What 1S Thinking\?|Presenting the Thesis That Our Personality 1S|Use of Corporal Pumshment)/g,
+        (m) => m.replace("Io Understand", "To Understand").replace("What Ts a Stumulus?", "What Is a Stimulus?").replace("Behaviorist’'s", "Behaviorist’s")
+          .replace("‘Mental Traits", "‘Mental’ Traits").replace("Conclusior", "Conclusion").replace("1S", "Is").replace("Pumshment", "Punishment"),
+        "heads the primary misread, read off the other two scans (Io, Ts, Stumulus, ’', 1S, Conclusior, Pumshment, ‘Mental without its close)"],
+      [/, Is Behaviorism Merely a Methodological Approach to the Study of<\/p>\n<p class="bk-head">Psychological Problems/g,
+        () => '.</p>\n<p class="bk-head">Is Behaviorism Merely a Methodological Approach to the Study of Psychological Problems',
+        "a two-row head whose first row ran into the paragraph above it (p. 16)"],
+      [/<p>(Differences in Structure and Differences in Early Training Will Account|Substitution In the Field of Total Bodily Reactions \(Conditioned)<\/p>\n<p class="bk-head">/g,
+        (m, a) => '<p class="bk-head">' + a.replace("Substitution In", "Substitution in") + " ",
+        "two-row heads whose first row was read as a paragraph"],
+      [/<p>Simultaneous Acquisition of Manual, Language and Visceral Organizations (?=It certainly)/g,
+        () => '<p class="bk-head">Simultaneous Acquisition of Manual, Language and Visceral Organizations</p>\n<p>',
+        "a head run into the paragraph below it (p. 202)"],
+      [/<p class="bk-head">Problems, Methods, Technique, and Samples of Results Analyzing Psychological Problems<\/p>/g,
+        () => '<p class="bk-head">Analyzing Psychological Problems</p>', "the lecture's subtitle (the tab carries it) run into its first head"],
+      [/<p>PART II\. The Réle the Glands Play in Everyday Behavior \[TE Glands as Reacting Organs: (.*?) But big Ml peel/g,
+        (m, a) => "<p>The Glands as Reacting Organs: " + a + " But if I peel",
+        "Lecture IV's part title (the tab carries it) and its drop capital T, and “if I” read as “big Ml” (p. 61)"],
+      [/<p>NTRODUCTION:—/g, () => "<p>Introduction:—", "Lecture III's drop capital I"],
+      [/<div class="bk-table"><table><tr><td>Food, acid<\/td><td>Secretion of salivary fluid<\/td><\/tr><\/table><\/div>/g,
+        () => '<div class="bk-table"><table><tr><th>S</th><th>R</th></tr><tr><td>Food, acid</td><td>Secretion of salivary fluid</td></tr></table></div>',
+        "the schema's S……R row, a dotted leader the OCR dropped (p. 30)"],
+      [/<p class="bk-head">Oi a Ea Cs Oa Mia Oe an La R<\/p>\n<p>Food, acid<\/p>\n<p>Sight of pipette (?=We have thus)/g,
+        () => '<div class="bk-table"><table><tr><th>S</th><th>R</th></tr><tr><td>Food, acid<br>or<br>Sight of pipette</td><td>Salivary flow</td></tr></table></div>\n<p>',
+        "typed from the page image (p. 30): the conditioned salivary schema, its leader row read as noise"],
+      [/<p class="bk-head">Seine Ae Ce Salvtek Ne Aare Seen 6 R<\/p>\n<p>Electric Shock<\/p>\n<div class="bk-table"><table><tr><td>or<\/td><td>Withdrawal of foot<\/td><\/tr><tr><td>Buzzer<\/td><td><\/td><\/tr><\/table><\/div>/g,
+        () => '<div class="bk-table"><table><tr><th>S</th><th>R</th></tr><tr><td>Electric Shock<br>or<br>Buzzer</td><td>Withdrawal of foot</td></tr></table></div>',
+        "typed from the page image (p. 31): the conditioned withdrawal schema"],
+      [/<p class="bk-head">Cu Seen Aa Eer Trees \(Ue\) Re<\/p>\n<div class="bk-table"><table><tr><td>Contact with cornea<\/td><td>blink<\/td><\/tr><\/table><\/div>\n<p>but objects which touch the eye often cast a shadow, hence<\/p>/g,
+        () => '<div class="bk-table"><table><tr><th>(U)S</th><th>(U)R</th></tr><tr><td>Contact with cornea</td><td>blink</td></tr></table></div>\n' +
+          '<p>but objects which touch the eye often cast a shadow, hence</p>\n<div class="bk-table"><table><tr><th>(C)S</th><th>(U)R</th></tr><tr><td>Shadow</td><td>blink</td></tr></table></div>',
+        "typed from the page image (p. 99): the two blink schemas, the second lost"],
+      [/<p class="bk-head">\(Gh\) Is or Ece Noone Ne Meee Anette Ee \(Ugc\) a<\/p>\n<p>Sight \(or sound\) of loved object[^\n]*<\/p>/g,
+        () => '<div class="bk-table"><table><tr><th>(C) S</th><th>(U&amp;C) R</th></tr><tr><td>Sight (or sound) of loved object being tampered or interfered with.</td>' +
+          "<td><i>Stiffening of whole body,</i> clenching of hands, reddening and then blackening of face—pronounced breathing, fighting, verbal recrimination, etc.</td></tr></table></div>",
+        "typed from the page image (p. 154): the schema of jealousy"],
+      [/<p class="bk-head">Gey Ery Ete Mee Meer Nias Sne Ce \(Aan \(Gy<\/p>\n<div class="bk-table">[^\n]*<\/div>\n<p>Movement of muscle itself\. Can call out the identical response\. /g,
+        () => '<div class="bk-table"><table><tr><th>(C) S</th><th>(C) R</th></tr><tr><td>(1st order) Visual (circle)</td><td>Two steps to right (or any other muscular response called for by habit series)</td></tr>' +
+          "<tr><td>Then<br>(after further conditioning)<br><i>Movement of muscle itself.</i></td><td>Can call out the identical response.</td></tr></table></div>\n<p>",
+        "typed from the page image (p. 177): the schema of a kinaesthetic habit"],
+      [/let the kidney over-cells P xf Fox ether become excessive—then our whole conduct may become modified\. feelings/g,
+        () => "let the kidney over-secrete and keep the bladder overly full, or the secretions from the sex organs become excessive—then our whole conduct may become modified. Even our social behavior may become involved. We may insult or hurt the feelings",
+        "read off the page image (p. 62): five rows beside Fig. 13, whose caption the OCR set into them"],
+      [/<p>_\. By this the grieving person/g, () => "<p>“By this the grieving person", "Lange's opening quotation mark read as “_.” (p. 108)"],
+      [/We schematise may our/g, () => "We may schematise our", "a word the vote moved; all three scans read “We may schematise our” (p. 21)"],
+      [/and Ill guarantee/g, () => "and I’ll guarantee", "the apostrophe lost in all three scans (p. 82)"],
+      [/Case &amp;\.—-Bobby G\./g, () => "Case 8.—Bobby G.", "the figure 8 read as &amp;"],
+      [/<p class="bk-head">Table 1 Showing Diurnal Course[\s\S]*?(?=\(4\) Effects of Drugs)/g,
+        () => '<p class="bk-head">Table 1 Showing Diurnal Course of Efficiency in a Practised Function</p>\n<p><i>(Figures are given in inches from center of bull’s eye.)</i></p>\n' +
+          '<div class="bk-table"><table><tr><th></th>' + ["B", "Gich", "Gre", "H", "L", "Ray", "Rich", "G", "W", "Av."].map((c) => "<th>" + c + "</th>").join("") + "</tr>" +
+          [["8–9 AM—Av. end of 1st hr.", "6.3 10.3 12.5 11.5 10.2 10.4 7.0 11.8 5.6 10.7"], ["9–10 AM—Av. end of 2nd hr.", "7.2 9.5 11.1 9.9 9.2 11.6 6.9 11.4 6.9 9.3"],
+            ["10–11 AM—Av. end of 3rd hr.", "7.0 10.2 11.6 11.7 8.3 12.1 8.3 9.8 5.9 9.4"], ["11–12 AM—Av. end of 4th hr.", "8.8 9.7 9.6 10.9 8.9 12.3 7.2 11.7 6.3 9.5"],
+            ["12 Noon–1 PM—Av. end of 5th hr.", "10.0 9.7 9.7 12.7 11.3 8.4 8.4 12.5 5.1 8.7"], ["1–2 PM—Av. end of 6th hr.", "7.6 11.6 9.5 10.9 10.0 11.0 7.7 12.5 5.5 9.5"],
+            ["2–3 PM—Av. end of 7th hr.", "8.8 10.0 10.6 11.4 8.8 10.8 6.2 13.0 5.3 9.4"], ["3–4 PM—Av. end of 8th hr.", "6.9 9.8 9.6 12.2 10.0 10.4 5.5 12.1 5.6 9.1"],
+            ["4–5 PM—Av. end of 9th hr.", "7.6 13.3 12.5 9.8 8.7 10.2 5.7 11.0 4.9 9.3"], ["5–6 PM—Av. end of 10th hr.", "9.2 12.3 11.4 9.9 11.0 8.9 5.6 11.7 5.2 9.5"],
+            ["6–7 PM—Av. end of 11th hr.", "7.1 11.3 9.3 16.7 10.3 9.8 5.5 11.8 7.4 9.9"], ["7–8 PM—Av. end of 12th hr.", "8.8 …. 10.4 15.6 9.3 10.0 7.0 11.0 5.5 9.7"]]
+            .map((r) => "<tr><td>" + r[0] + "</td>" + r[1].split(" ").map((c) => "<td>" + c + "</td>").join("") + "</tr>").join("") + "</table></div>\n<p>",
+        "typed from the page image (p. 175): Table 1, the diurnal course of efficiency, checked against the three scans' readings of its rows"],
+      [/Fig\. 1 sh ee hrist-tHe thelial cells and Fig, 2/g, () => "Fig. 1 shows some individual epithelial cells and Fig. 2",
+        "read off the page image (p. 45): a row beside Fig. 1 whose labels the OCR set into it"],
+      [/such as_ the biceps of the arm, the muscles of the leg and\. tieten ke tongue, the six big muscles that control the eye ever movement/g,
+        () => "such as the biceps of the arm, the muscles of the leg and trunk, tongue, the six big muscles that control the eye are made up. Our striped muscles are used whenever movement",
+        "read off the page image (p. 47): the narrow column beside Fig. 4, set letter-spaced"],
+      [/\(those that connect the axone ends in the of this i ty ES: f meurone see Fig\. 8\)\./g,
+        () => "(those that connect the sense organs with the spinal cord—for details of this type of neurone see Fig. 8).",
+        "read off the page image (p. 50): the narrow column beside Fig. 8, whose caption the OCR set into it"],
+      [/It can ocr be shown/g, () => "It can be shown", "a speck at the foot of p. 76 read as “ocr”"],
+      [/If we diagram eua thus we have to put/g,
+        () => 'If we diagram thus</p>\n<div class="bk-table"><table><tr><th>S</th><th>R</th></tr><tr><td>?</td><td>?</td></tr></table></div>\n<p>we have to put',
+        "typed from the page image (p. 149): the schema with two question marks"],
+      [/in chance order:<\/p>\n<p>AL, 21, 3, 7[\s\S]*?On the tenth trial and all succeeding trials:<\/p>\n/g,
+        () => 'in chance order:</p>\n<div class="bk-table"><table>' + [["47, 21, 3, 7, 14, 16, 19, 38, 28, 2, etc.", "50"], ["On the second trial:", ""], ["18, 6, 9, 16, 47, 19, 23, 27, etc.", "50"],
+          ["On the third trial:", ""], ["17, 11, 29, 66, 71, 18, etc.", "50"], ["On the ninth trial:", ""], ["14, 18, etc.", "50"], ["On the tenth trial and all succeeding trials:", ""], ["", "50"]]
+          .map((r) => "<tr><td>" + r[0] + "</td><td>" + r[1] + "</td></tr>").join("") + "</table></div>\n",
+        "typed from the page image (p. 165): the trials of the puzzle box, set as rows ending in act 50"],
+      [/sounds as “a, “u,’ “nah,” “wah,” “wuh”’ appear, then later ‘‘la}’’ Vai Done eiete Wit aud " “da,” Mrs\. Blanton/g,
+        () => "sounds as “a,” “u,” “nah,” “wah,” “wuh” appear, then later “la,” “ah,” “ba,” “ahgoo,” “ma,” “da.” Mrs. Blanton",
+        "read off the page image (p. 181): the infant's sounds, a row of quotation marks the OCR could not read"],
+      [/We fitst took/g, () => "We first took", "one scan reads “first”, the vote took “fitst”"],
+      [/for some time, suchas “hello/g, () => "for some time, such as “hello", "one scan reads “such as”, the vote took “suchas”"],
+      [/sense organ r[dóo]les and the r[dé]?[éóo]?le of/g, () => "sense organ rôles and the rôle of", "the circumflex read as d or é (p. 34)"],
+      [/gradual elimination a many of the tests and the gradual development and standardizing of a ew\./g,
+        () => "gradual elimination of many of the tests and the gradual development and standardizing of a few.", "two rows' first letters lost at the page's edge (p. 35)"],
+      [/“Tntelligence” Tests/g, () => "“Intelligence” Tests", "I read as T (p. 35)"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Lecture",
+    chapters: Array.from({ length: 12 }, (_, i) => i + 1),
+    /* TRANSCRIBED: each lecture's head and subtitle as printed over its first page (heads in capitals there, given
+       here in title case, the house form). */
+    titleOf: (n) => [
+      "What Is Behaviorism? The Old and New Psychology Contrasted",
+      "How to Study Human Behavior: Problems, Methods, Technique, and Samples of Results",
+      "The Human Body, Part I: The Structures That Make Behavior Possible",
+      "The Human Body, Part II: The Rôle the Glands Play in Everyday Behavior",
+      "Are There Any Human Instincts? Part I: On the Subject of Talent, Tendencies and the Inheritance of All So-called ‘Mental’ Traits",
+      "Are There Any Human Instincts? Part II: What the Study of the Human Young Teaches Us",
+      "Emotions, Part I: A General Survey of the Field and Some Experimental Studies",
+      "Emotions, Part II: Further Experiments and Observations on How We Acquire, Shift and Lose Our Emotional Life",
+      "Our Manual Habits: How They Start; How We Retain Them and How We Discard Them",
+      "Talking and Thinking: Which, When Rightly Understood, Go Far in Breaking Down the Fiction That There Is Any Such Thing as ‘Mental’ Life",
+      "Do We Always Think in Words? Or Does Our Whole Body Do the Thinking?",
+      "Personality: Presenting the Thesis That Our Personality Is But the Out-growth of the Habits We Form",
+    ][n - 1],
+    minChars: 1500,
+    ocr: {
+      opt: { noteRatio: 0.88, verseInd: 1.7, verseShort: true, centredHead: true, tables: { gap: 5 }, numHead: /^[IVXLivxlitTh1|]{1,4}\.?$/, headExempt: /^[IVXLivxlitTh1|]{1,4}\.?$/ },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      tokenFix: (t) => t,
+      witnesses: [
+        /* THE FIGURES, boxed on the primary's leaves in fractions of the OCR's page (read off its rows; the archive's
+           page images are cropped, so their fractions differ): each drawing with its labels, number and caption.
+           Leaves 60, 64 and 118 are whole-page figures. */
+        { url: "https://archive.org/download/behaviorism00wats/behaviorism00wats_djvu.xml", from: 15, to: 260, opt: { figs: {
+          57: [[0, 0.165, 1, 0.48]], 58: [[0, 0.212, 1, 0.545]], 59: [[0, 0.10, 0.755, 0.39], [0, 0.444, 0.595, 0.654]],
+          60: [[0, 0.11, 1, 0.97]], 61: [[0, 0.59, 1, 0.78]], 62: [[0, 0.10, 0.70, 0.296]], 64: [[0, 0.10, 1, 0.97]],
+          65: [[0, 0.124, 0.63, 0.351]], 74: [[0, 0.42, 0.49, 0.75]], 70: [[0, 0.115, 0.655, 0.78]], 71: [[0, 0.10, 1, 0.455]], 82: [[0, 0.534, 1, 0.97]],
+          118: [[0, 0, 1, 1]], 181: [[0, 0.45, 1, 0.835]], 185: [[0, 0.272, 1, 0.778]], 215: [[0, 0.228, 1, 0.612]],
+          218: [[0, 0.10, 1, 0.374], [0, 0.528, 1, 0.778]], 219: [[0, 0.31, 1, 0.645]], 226: [[0, 0.10, 1, 0.50]],
+          233: [[0, 0.11, 1, 0.712]] }, smallBody: [[120, 121], [138, 138], [145, 145], [147, 147], [187, 187], [213, 213]], smallNote: /^(?:[12]|[ti_])\s+[A-Z‘“]/ } },
+        { url: "https://archive.org/download/bwb_S0-AJI-091/bwb_S0-AJI-091_djvu.xml", from: 17, to: 262, opt: { smallBody: [[122, 123], [140, 140], [147, 147], [149, 149], [189, 189], [215, 215]], smallNote: /^(?:[12]|[ti_])\s+[A-Z‘“]/ } },
+        { url: "https://archive.org/download/behaviorism0000john_l3n0/behaviorism0000john_l3n0_djvu.xml", from: 17, to: 262, opt: { smallBody: [[122, 123], [140, 140], [147, 147], [149, 149], [189, 189], [215, 215]], smallNote: /^(?:[12]|[ti_])\s+[A-Z‘“]/ } },
+      ],
+      starts: [[15, 1], [31, 2], [54, 3], [73, 4], [86, 5], [99, 6], [120, 7], [144, 8], [171, 9], [192, 10], [214, 11], [228, 12]],
+      /* each lecture's subtitle (and part title) stands under its head, and the column reads it as a head or a short
+         paragraph: the leading blocks counted here are that subtitle, which the tab carries. A count that would drop
+         prose (a long block, or the "Introduction") stops the import. */
+      post: (got) => got.map((ch, i) => {
+        const bl = ch.html.split("\n"), k = [1, 0, 3, 2, 1, 1, 1, 3, 1, 1, 1, 1][i];
+        for (const b of bl.slice(0, k)) if (b.length > 200 || /^<p>Introduction/.test(b)) throw new Error("watson post: lecture " + (i + 1) + " would drop " + b.slice(0, 80));
+        return Object.assign({}, ch, { html: bl.slice(k).join("\n") });
+      }),
+    },
+  },
+  "binet-simon-intelligence": {
+    title: "The Development of Intelligence in Children",
+    subtitle: "The Binet–Simon Scale",
+    author: "Alfred Binet and Théodore Simon",
+    translator: "Elizabeth S. Kite",
+    edition: "Publications of the Training School at Vineland, New Jersey, Department of Research, no. 11; Williams & Wilkins Company, Baltimore, 1916",
+    written: "1905–11",
+    year: 1905,
+    /* ---------- THE LICENCE ----------
+       Published at Vineland, New Jersey, in 1916, so public domain in the United States (every work published there
+       before 1930 is). Binet died in 1911, Kite in 1954 and Goddard, whose introduction opens it, in 1957; Simon lived
+       until 1961, so the book is out of copyright where it runs for life plus 60 years or less, NOT YET where it runs
+       for life plus 70 (until 2032). The rights box claims no more than that. */
+    rights:
+      "Public domain in the United States, where this translation was published in 1916. Théodore Simon died in " +
+      "1961, so it is also out of copyright in countries where copyright lasts for the author's life plus sixty " +
+      "years or less, but not yet where it lasts seventy. The text was read off three scans of the 1916 printing " +
+      "in the Internet Archive; its tables were typed from the page images, and its figures and footnotes are not " +
+      "reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/developmentofint00bineuoft",
+    /* THE ABOUT ESSAY. Every claim about the content was checked against the text below (Goddard's account of the
+       scale's arrival at Vineland in the introduction; the thirty numbered tests of chapter II; idiocy, imbecility
+       and moronity as the three degrees, with the ages of normal children they match, in chapter III; the scale by
+       years from three to thirteen in chapter IV; five tests an age and a fifth of a year for each test passed, and
+       the comparison of rich and poor schools, in chapter V); the lives are the outline every account gives. */
+    about: [
+      "<b>The Development of Intelligence in Children</b> is the first intelligence test, told by the two men who " +
+        "made it. In October 1904 the French Minister of Public Instruction set up a commission on the schooling " +
+        "of backward children, and the new classes it planned needed a sure way of telling which children belonged " +
+        "in them. Alfred Binet, a psychologist at the Sorbonne, and Théodore Simon, a young doctor, answered with a " +
+        "series of short tasks, and from it they built a scale of mental level by age. These five papers, written for Binet's journal <i>L’Année " +
+        "Psychologique</i> between 1905 and 1911, show the scale being invented, tried and corrected.",
+      "The first paper argues that the doctors' words for backward children, idiot, imbecile and moron, had no " +
+        "agreed meaning: physicians who used the same terms disagreed over the same child. The second " +
+        "sets out thirty tests in order of difficulty, from following a lighted match with the eyes to defining " +
+        "abstract words. The third tries them on normal children and on the children of institutions and schools, " +
+        "and fixes each degree of backwardness by the age of the normal child it matches. The fourth, of 1908, " +
+        "turns the series into a scale by years, from three to thirteen, so that a child's mental level can be " +
+        "set beside his age. The last, of 1911, revises the scale to five tests an age, counts a fifth of a year " +
+        "for each test passed beyond the last age passed in full, and asks how far school, attention and a rich " +
+        "or poor home change the result.",
+      "The authors insist throughout that the scale is a method, not a machine: its results need interpreting, " +
+        "and a test passed or failed means little without the child's own words, which they print at length. " +
+        "Binet died in 1911, the year of the last paper. The translation, by Elizabeth S. Kite, was published in " +
+        "1916 by the Training School at Vineland, New Jersey, whose director Henry H. Goddard had brought the " +
+        "tests to America; his introduction tells how. The same year Lewis Terman at Stanford published his own " +
+        "revision, from which the IQ test descends.",
+      "This edition is read off three scans of the 1916 printing. Its tables, its two-column questionnaire and its " +
+        "lists of replies were typed from the page images; its figures and footnotes are not reproduced. Where " +
+        "the text names a child it is as the original printed it, by a short form or a dash.",
+    ],
+    reFixes: [...binetFixes(),
+      [/<p>What trade does your father follow\? What are they\?[^<]*?Jewish religion\?<\/p>\n/g, "", "the questionnaire's XVIII again as prose: the two other scans read it alike, so the vote put back what the table's box took away"],
+      [/(<p>)Average Maximum Average Maximum number[^<]*?be it remembered /g, (m, p) => p, "the table on p. 138 again as prose, put back by the vote from the two other scans"],
+      [/UAnnee Psychologique, 1908, p\.<\/p>/g, "<i>L’Année Psychologique</i>, 1908, p. 59).</p>", "the page reference, read 69 (the printed 59), before the table typed in its place"],
+      [/(?:UAnnee|L'Anne) Psychologique/g, "<i>L’Année Psychologique</i>", "the journal's title, its L’ read as U and its é lost"],
+      [/UAnnee Psych\.,/g, "<i>L’Année Psych.</i>,", "the journal's short title, its L’ read as U"],
+      [/readers of UAnnee know/g, "readers of <i>L’Année</i> know", "the journal's short title, its L’ read as U"],
+      [/ *\u2E3A */g, " —— ", "the surname dash (the engine's `dashGap`), set apart by spaces as printed"],
+      [/ —— ([,.;:?!)”’])/g, (m, c) => " ——" + c, "no space between the dash and the stop after it"],
+      [/''/g, '"', "two single quotation marks read for one double"],
+      [/\?——(?=[A-Z])/g, "?—", "a reply's dash after a question, read double"],
+      [/ = ([2-5]) ([IVX]+)\. /g, (m, g, n) => " = " + g + "</p>\n<p>" + n + ". ", "the grade at a section's end, then the next section on a line of its own"],
+      binetReplies("Le ——, eleven years, normal, gave the poorest", "Another indication may be helpful."),
+      ...binetHeads(),
+      [/(<p class="bk-head">)([IVX][ivx]+)\. /g, (m, p, n) => p + n.toUpperCase() + ". ", "a heading's Roman number in capitals"],
+      [/(<p class="bk-head">[^<]*?) Op /g, (m, p) => p + " of ", "small capitals OF read as Op"],
+      [/(\w)-<\/p>\n<blockquote><p>([a-z][^<]*?)<br>/g, (m, a, b) => a + b + "</p>\n<blockquote><p>", "a word broken at the row before an indented list: its end belongs to the sentence, not the list"],
+      [/scale——being/g, "scale—being", "a dash between two words read as the surname dash"],
+      ...binetWords()],
+    layout: "ocrvote",
+    chapterWord: "Chapter",
+    chapters: [1, 2, 3, 4, 5, 6],
+    titleOf: (n) => [
+      "Editor's Introduction",
+      "I. Upon the Necessity of Establishing a Scientific Diagnosis of Inferior States of Intelligence",
+      "II. New Methods for the Diagnosis of the Intellectual Level of Subnormals",
+      "III. Application of the New Methods to the Diagnosis of the Intellectual Level among Normal and Subnormal Children in Institutions and in the Primary Schools",
+      "IV. The Development of Intelligence in the Child",
+      "V. New Investigation upon the Measure of the Intellectual Level among School Children",
+    ][n - 1],
+    minChars: 1500,
+    ocr: {
+      opt: { noteRatio: 0.88, verseInd: 1.7, verseShort: true, centredHead: true, capsHead: true, dashGap: [2.6, 3.7, 45], headExempt: /^INTRODUCTION$/ },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      tokenFix: (t) => t,
+      witnesses: [
+        { url: "https://archive.org/download/developmentofint00bineuoft/developmentofint00bineuoft_djvu.xml", from: 13, to: 337, opt: { figs: binetFigs(), colAt: { 40: [0.172, 0.942], 41: [0.077, 0.853], 42: [0.169, 0.931], 87: [0.094, 0.869], 142: [0.134, 0.907], 143: [0.101, 0.878], 144: [0.130, 0.904], 145: [0.101, 0.878], 167: [0.087, 0.862], 172: [0.151, 0.926], 185: [0.108, 0.883], 202: [0.129, 0.900], 256: [0.135, 0.911] }, smallBody: [[24, 25], [28, 28], [34, 34], [36, 41], [127, 127], [133, 133], [136, 136], [144, 144], [159, 159], [164, 164], [171, 171], [174, 174], [246, 246], [287, 287], [291, 291], [318, 318], [327, 327], [332, 332]], smallNote: BINET_NOTE } },
+        { url: "https://archive.org/download/developmentofint00binerich/developmentofint00binerich_djvu.xml", from: 13, to: 337, opt: { colAt: { 40: [0.153, 0.951], 41: [0.047, 0.854], 42: [0.153, 0.946], 87: [0.057, 0.864], 142: [0.160, 0.956], 143: [0.063, 0.863], 144: [0.160, 0.958], 145: [0.063, 0.864], 167: [0.057, 0.863], 172: [0.149, 0.946], 185: [0.056, 0.862], 202: [0.141, 0.942], 256: [0.147, 0.946] }, smallBody: [[24, 25], [28, 28], [34, 34], [36, 41], [127, 127], [133, 133], [136, 136], [144, 144], [159, 159], [164, 164], [171, 171], [174, 174], [246, 246], [287, 287], [291, 291], [318, 318], [327, 327], [332, 332]], smallNote: BINET_NOTE } },
+        { url: "https://archive.org/download/b32756355/b32756355_djvu.xml", from: 11, to: 335, opt: { colAt: { 38: [0.160, 0.907], 39: [0.089, 0.835], 40: [0.160, 0.907], 85: [0.083, 0.829], 140: [0.191, 0.936], 141: [0.075, 0.818], 142: [0.189, 0.937], 143: [0.080, 0.822], 165: [0.084, 0.827], 170: [0.175, 0.912], 183: [0.097, 0.836], 200: [0.178, 0.921], 254: [0.181, 0.926] }, dashGap: [2.6, 3.7, 43], smallBody: [[22, 23], [26, 26], [32, 32], [34, 39], [125, 125], [131, 131], [134, 134], [142, 142], [157, 157], [162, 162], [169, 169], [172, 172], [244, 244], [285, 285], [289, 289], [316, 316], [325, 325], [330, 330]], smallNote: BINET_NOTE } },
+      ],
+      starts: [[13, 1], [17, 2], [45, 3], [99, 4], [190, 5], [282, 6]],
+    },
+  },
+  "wundt-physiological-psychology": {
+    title: "Principles of Physiological Psychology",
+    subtitle: "Volume I: Introduction and Part I, The Bodily Substrate of the Mental Life",
+    author: "Wilhelm Wundt",
+    translator: "Edward Bradford Titchener",
+    edition: "Translated from the fifth German edition (1902); Swan Sonnenschein & Co., London, and The Macmillan Company, New York, 1904",
+    written: "1873–74, revised 1902",
+    year: 1873,
+    /* ---------- THE LICENCE ----------
+       Published in London and New York in 1904; Wundt died in 1920 and Titchener in 1927, so the book is out of
+       copyright in the United States (published before 1930) and wherever copyright runs for life plus 70 or less. */
+    rights:
+      "Public domain: this translation was published in 1904, Wilhelm Wundt died in 1920 and Edward Bradford " +
+      "Titchener in 1927, so it is out of copyright in the United States and in countries where copyright lasts " +
+      "for the author's life plus seventy years or less. The text was read off three scans of the 1904 printing in " +
+      "the Internet Archive; its one table was typed from the page image, and its figures and footnotes are not " +
+      "reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/principlesofphys01wund",
+    /* THE ABOUT ESSAY. Every claim about the content was checked against the text below: the first preface's "new
+       domain of science" (Heidelberg, March 1874); the fifth preface (Leipsic, February 1902) on the 28 years since and
+       on Fechner's Elemente der Psychophysik as the one earlier attempt; the translator's preface (Leipsic in 1890, the
+       third edition of 1887, the edition of 1893, the first 338 pages of the German); the Introduction's § 1 on physiology and psychology and the life of an organism as one; the chapter and
+       section heads; myel as the spinal cord (Fig. 36's caption, "Med. spin. Myel"); Gall and the phrenologists in
+       chapter VI. The dates of Wundt and Titchener are the outline every account gives. */
+    about: [
+      "<b>Principles of Physiological Psychology</b> is the book with which Wilhelm Wundt claimed a new science. " +
+        "Its first preface, dated Heidelberg, March 1874, calls it “an attempt to mark out a new domain of science”: " +
+        "a psychology that would join the physiologist’s knowledge of the body to the experimental study of " +
+        "consciousness. Wundt revised it for 28 years, and by the fifth edition of 1902 it filled three volumes. " +
+        "This is the first of them, translated by Edward Bradford Titchener, an Englishman who had gone to Wundt’s " +
+        "Leipzig in 1890 and who rendered the book three times, for the editions of 1887, 1893 and 1902, before one " +
+        "translation reached print.",
+      "The Introduction sets the problem. Physiology and psychology share the facts of life, the one as bodily " +
+        "processes seen by the senses, the other as the processes of consciousness; but “the life of an organism is " +
+        "really one”, and the new discipline is to study the two together. Part I then builds the bodily ground: the " +
+        "evolution of mental function from the simplest organisms, the nerve-cell, the nerve-fibre and the new " +
+        "neurone theory, the mechanics of excitation and inhibition read from a muscle’s twitch, the growth of the " +
+        "brain from the three vesicles of the embryo, the paths of conduction up to the cortex, and finally what the " +
+        "central parts do, from the reflexes of the spinal cord to the speech centres, with a long look back at " +
+        "Gall’s phrenology and the quarrels over localisation that followed it.",
+      "The fifth preface looks back to a time when Fechner’s <i>Elemente der Psychophysik</i> stood alone, and " +
+        "forward to the laboratories now pouring out results; Titchener’s preface admits that Wundt’s German was " +
+        "“difficult”, a habit of “thinking two or three things at once”. The English keeps the anatomical words of its " +
+        "day: myel for the spinal cord, alba and cinerea for white and grey matter.",
+    ],
+    reFixes: [
+      [/shown in the following table\.(<\/p>\n| ?)/g, (m, g) => "shown in the following table.</p>\n" + binetTable(WUNDT_TABLE) + (g.startsWith("</p>") ? "" : "<p>"), "typed from the page image (p. 22)"],
+      [/^(?=<p>The title of the present work)/g, "<p class=\"bk-head\">§ 1. The Problem of Physiological Psychology</p>\n", "the first section's head, under the Introduction's, which the engine took with it"],
+      [/^<p class="bk-head">(?:The Bodily Substrate of the Mental Life Chapter I the Organic Evolution of Mental Function|Structural Elements of the Nervous System|Morphological Development of the Central Organs|The Physiological Function of the Central Parts) (?=I\. )/g, '<p class="bk-head">', "the chapter's own title, which the tab carries, run into its first section's head"],
+      [/^<p class="bk-head">(?:Course of the Paths of Nervous Conduction|Physiological Mechanics of Nerve-substance)<\/p>\n/g, "", "the chapter's own title, which the tab carries"],
+      ...wundtHeads(),
+      [/<p>7\. Illustrations of The Visual Centres /g, '<p class="bk-head">(a)—The Visual Centres</p>\n<p>', "the head of (a) under the section's, its first words read again from the head above"],
+      [/<p( class="bk-head")?>\s*<\/p>\n?/g, "", "the empty paragraphs the heads left behind"],
+      [/here the decussating fibres follow a horizontal[\s\S]*?a compact column of alba and cinerea, Clarke's column \(Fig\. 45 5\),/g, () => "here the decussating fibres follow a horizontal or oblique course; and the same directions are, naturally, taken for a short distance by the fibres which constitute the direct continuations centralward of the incoming nerve-roots. The grey cornua are of different shapes: the ventral, particularly in the lumbar region of the myel, are broader and shorter, the dorsal longer and narrower. The former contain a quantity of large multipolar ganglion-cells; the latter consist exclusively of smaller cells. A good portion of the dorsal cornua consists, further, of the nervous ground-reticulum and its interpenetrating fibrils. This gives them a peculiarly bright appearance, more especially as they approach the periphery of the myel: the region is known as the gelatinosa of Rolando. Passing centralward from this formation we find on either side of the central canal a compact column of alba and cinerea, Clarke’s column (Fig. 45 <i>B</i>),", "p. 116, the narrow column beside Fig. 45, typed from the page image: the scans ran it together with the figure's labels"],
+      [/in the mode sensory excitation\.<\/p>\n<p>The first form shows most plainly[\s\S]*?this cutaneous type\./g, () => "in the mode of sensory excitation. The first form shows most plainly in the terminations of sensory nerves in the skin. The neurite, as soon as it enters the lowermost epithelial layer of the cutis, breaks up into a reticulum of delicate fibrils, whose dendritic branches surround the separate epithelial cells (Fig. 18, <i>A</i>). In some cases, it is true, this arrangement is so modified as to approximate more or less closely to the second form: there are cutaneous nerve-fibres whose fibrils penetrate the cells of the epidermis, or pass into or between the cells of the deeper lying connective tissue, and thus transform these originally non-nervous elements into peculiar sense-organs (touch-cells, end bulbs, touch-corpuscles, etc.). The nerve-terminations in the organ of hearing also follow, in the main, this cutaneous type.", "p. 47, the column beside Fig. 18, typed from the page image"],
+      [/character-istic differences/g, "characteristic differences"],
+      [/With 42 stimuli in the [\s\S]*?voluntary innervation required [^<]*?sec\./g, () => "With 42 stimuli in the 1 sec., the muscle traced the upper curve when the motor nerve was stimulated, the lower, when the stimulation was applied to the myel, which had been severed below the oblongata. Closely connected with this is Baxt’s observation that voluntary movements, however simple they may be made, always last a considerably longer time than simple contractions, released by the stimulation of a motor nerve. Baxt found, e.g., in experiments upon himself, that the index finger of the right hand, moving in response to stimulation by the induction current, required on the average 0.166 sec., while movement initiated by voluntary innervation required 0.296 sec.", "p. 89, the column beside Fig. 32, typed from the page image"],
+      [/a principal and a secondary The original fore brain[\s\S]*?the undivided mid brain or mesencephalon developes/g, () => "a principal and a secondary vesicle. The original fore brain now consists of fore brain and ’tween brain, the original hind brain of hind brain and after brain (Fig. 36). Of the five brain divisions which have thus arisen from the three primary vesicles, the fore brain or prosencephalon corresponds to the future cerebral hemispheres; the ’tween brain or diencephalon becomes the thalami; the undivided mid brain or mesencephalon developes", "p. 107, the column beside Fig. 35, typed from the page image"],
+      [/whose parts intercommunicate by M ittelhirn way[\s\S]*?substance from within\. The level of development/g, () => "whose parts intercommunicate by way of the continuous central cavity. But the development of the two secondary vesicles from the first and third primary vesicles brings other changes with it. The roof of the fore and hind brains divides up longitudinally; so that two slit-like apertures appear lying exactly in the median line of the body, whereby the cavities of the fore and hind stem-vesicles are exposed. The anterior roof-slit divides the prosencephalon into its two hemispheres, and leaves the diencephalon open above. The mesencephalon, which does not share the advance in organisation characteristic of the rest of the brain, merely divides by a longitudinal furrow into two halves. The posterior roof-slit appears at the place where the neural tube passes over into the brain. The cerebellum, which grows out directly forwards from this point, is at first separated into two entirely distinct halves, but afterwards grows together again in the median line. The two roof-openings serve to admit blood-vessels into the brain-cavities. These ensure the food supply requisite for further growth and for the simultaneous thickening of the brain-walls by deposition of nerve-substance from within.</p>\n<p>The level of development", "p. 108, the column beside Fig. 36, typed from the page image"],
+      [/masses of h alba/g, "masses of alba"],
+      [/As we travel from the central cavity[\s\S]*?hitherto is accompanied, in all the verte[\s\S]*?brates,/g, () => "As we travel from the central cavity towards the periphery, we come first of all upon entocinerea, then upon alba, then upon the nidal cinerea, then again upon alba, and finally upon the ectocinerea.</p>\n<p>The series of changes that we have been describing hitherto is accompanied, in all the vertebrates,", "p. 112, the column beside Fig. 42, typed from the page image"],
+      [/stem- 3\. vesicle/g, "stem-vesicle"],
+      [/grey prominence' the tuber/g, "grey prominence, the tuber"],
+      [/the region is [\s\S]{0,12}the postcribrum[\s\S]*?cephalon, like the mesencephalon/g, () => "the region is termed the postcribrum (lamina perforata posterior; <i>pp</i> Figg. 47, 52). In the mammalian brain, two myelinated prominences, the albicantia (corpora candicantia or mammillaria; <i>cc</i>), issue ventrally from the floor of the diencephalon. Situated immediately in front of the anterior line of the pons, they bound the tuber posteriorly, as infundibulum and hypophysis bound it anteriorly. Their genetic signification is still uncertain.</p>\n<p>The diencephalon, like the mesencephalon", "p. 125, the column beside Fig. 52, typed from the page image"],
+      [/myel and cerebral cortex \(\/\)i p\)/g, () => "myel and cerebral cortex (<i>p</i><sub>1</sub> <i>p</i><sub>2</sub>, <i>p</i>)"],
+      [/interrupted in the mesencephalic region by masses Fig\. 71\.[\s\S]*?the lemniscal decussation \(k\)/g, () => "interrupted in the mesencephalic region by masses of cinerea. Some of these paths are continued in a new neurone chain, and extend to the cerebral cortex; other fibres of the same system probably terminate in the mesencephalic region itself (<i>vv′</i>). A considerable division of the sensory path (<i>gg′</i>), drawn from the dorsal columns, passes in the lemniscal decussation (<i>k</i><sub>2</sub>)", "p. 174, the column beside Fig. 71, typed from the page image"],
+      [/while the Tastsph\S* Fig\. 90\. Sensory areas on the median surface of the kind are always/g, () => "while the discrimination of colours, or the apprehension of forms, or the perception of the third dimension is seriously impaired. In some such cases, however, it is found that other parts of the brain, more especially the frontal and parietal lobes, are involved; occasionally, indeed, the seat of injury resides in these alone, while the posterior portions of the cerebral cortex are left comparatively unaffected. We may therefore suppose that symptoms of the kind are always", "p. 207, the lines under Fig. 90, typed from the page image: the box for the figure took them"],
+      [/\(i\) The system of transverse com-Fig\. 91\.[\s\S]*?great commis[\s\S]{0,60}?sure, but/g, () => "(1) The system of <i>transverse</i> commissures. This is principally composed of the callosum or great commissure, but", "p. 214, the column beside Fig. 91, typed from the page image"],
+      [/Fig- 53, P-I27/g, "Fig. 53, p. 127"],
+      [/ 1 In view of the close connexion of the olives[\s\S]*?xxxi\., 479\)\. /g, " ", "p. 276, a footnote the scans set in the body"],
+      [/ Cf\. with this WuNDT, Zur Frage der Localisation der Grosshirnrinde, in Philos\. Studien, vi\., 1891, i ff\. /g, " ", "p. 212, a footnote the scans set in the body"],
+      [/([a-z.)]) [123] (?=(?:I have also to thank|At the present time, we may|The statement, in its extreme|It should be mentioned, on the|At the same time, increasing|To the commissural fibres|Still, a certain contradiction|So, in the controversy))/g, (m, a) => a + " ", "footnote numbers left in the body"],
+      [/R\. Wagner 2 and/g, "R. Wagner and"],
+      [/induce 1 by/g, "induced by"],
+      [/we sha 1 show/g, "we shall show"],
+      [/prosenceph a 1 o n/g, "prosencephalon"],
+      [/in the i sec\./g, "in the 1 sec."],
+      [/a strong, 6 by a weak/g, "a strong, <i>b</i> by a weak"],
+      [/the ventral, 5 a cell of the dorsal/g, "the ventral, <i>S</i> a cell of the dorsal"],
+      [/\b(M and|centre|destruction of|script form) 5\b/g, (m, a) => a + " S"],
+      [/between 5 and M/g, "between S and M"],
+      [/breaks up by a process of decomposition into bul-up by a process later in its course, it becomes surrounded by a structureless membrane, evince this/g, () => "breaks up by a process of decomposition into bulbous masses; later in its course, it becomes surrounded by a structureless membrane, supplied at intervals with nuclei,—the primitive sheath of Schwann (Fig. 17). Most of the central nerve-fibres possess a myelinic sheath, but no primitive sheath; and within the grey substance the myelinic sheath itself not seldom disappears. In the sympathetic system, on the other hand, the neurite is, as a rule, enveloped directly by the nucleated primitive sheath, and lacks the intervening myelinic substance (Fig. 16, <i>c</i>). [With few exceptions,] the nerve-fibres of invertebrates evince this", "p. 45, the lines beside and under Figs 16 and 17, typed from the page image"],
+      [/a spacious 'epicele; but in all the mammals[\s\S]*?send out runners\./g, () => "a spacious epicele; but in all the mammals this has again disappeared. In the mammals, too, the lateral cavities of the mesencephalon (quadrigemina or bigemina) are lost; in all the lower vertebrates, from the fishes to the birds, they not only persist but develop prominences of cinerea upon their floor (Fig. 41). Similar growths, the striata, appear in the paraceles of the avian and mammalian brain.</p>\n<p>Both in the myel and in the brain (encephalon), the nervous mass is formed by proliferation of the cells constituting the walls of the original cavities. Many of these cells evince the character of the formative cells of connective tissue, and so mediate the secretion of the amorphous intercellular substance or neuroglia. Others become nerve-cells, and send out runners.", "p. 111, the column beside Fig. 41, typed from the page image"],
+      [/Behind it, a remnant of the of partly closed, c Epithelium myelomyelic cavity[\s\S]*?divide the vertebra\. myel into/g, () => "Behind it, a remnant of the myelic cavity persists as an extremely narrow canal, the myelocele or central canal of the myel, around which the two collections of cinerea enter into cross-connexion (Fig. 45 <i>A</i>). The dorsal and ventral sulci (fissurae medianae post. and ant.) divide the myel into", "p. 115, the column beside Fig. 44, typed from the page image"],
+      [/can still be rhomboidahs\. distinguished/g, "can still be distinguished", "p. 118, a figure label set in the text"],
+      [/These have been termed with the restes \(restiform bodies: pi Fig\. 48\)/g, "These have been termed the restes (restiform bodies: <i>pi</i> Fig. 48)", "p. 119, a figure label set in the text"],
+      [/They are charac- Fig\. cc Albicantia\. t Tuber with infundibulum\. terised by/g, "They are characterised by", "p. 119, a caption line set in the text"],
+      [/points of origin of the periduncles \(crura ad pontem\)\. ps Superior cerebellar i:\)heral nerves\./g, "points of origin of the peripheral nerves.", "p. 120, caption words set in the text"],
+      [/\(Fig\. 40, p\. no\)/g, "(Fig. 40, p. 110)"],
+      [/and de- \(Gallus bankiva\), after C\. G\. Carus\. cussate with/g, "and decussate with", "p. 121, caption words set in the text"],
+      [/cavities spread Ik fc ca over the entire floor/g, "cavities spread over the entire floor", "p. 130, figure labels set in the text"],
+      [/to attain t o their, goal\./g, "to attain to their goal."],
+      [/two olfactory bulbs or olfaccommissure and the hypophysis; on the right, it traverses the tory gyres/g, "two olfactory bulbs or olfactory gyres", "p. 130, caption words set in the text"],
+      [/the amygdala \[ink\)' These ganglionic nidi of the hemispheres take up many of the myelI'lG\. 55\. Thalami and striata of man; inated fibres/g, () => "the amygdala (<i>mk</i>). These ganglionic nidi of the hemispheres take up many of the myelinated fibres", "p. 129, a caption line set in the text"],
+      [/Above the nidi, the fx Anterior portion of fornix, hk anterior bundles coming up/g, "Above the nidi, the myelinated bundles coming up", "p. 129, caption words set in the text"],
+      [/we have followed the course been the the its of which it takes/g, "we have followed the course which it takes", "p. 134, figure labels set in the text"],
+      [/the lower surface of the callosal gyre, the surface adjacent to the callosum, and paracele of human brain\. Brain harsists of unmixed white matter\.[\s\S]*?posterior portion\.<\/p>\n<p>This is known as the fasciola/g, () => "the lower surface of the callosal gyre, the surface adjacent to the callosum, consists of unmixed white matter. The sole exception is a narrow stria of cinerea, isolated from the rest of the cortex, which has persisted in its posterior portion. This is known as the fasciola", "p. 135, the column beside Fig. 58, typed from the page"],
+      [/forms a partiIji tion between cinerea and eine-ije j rea\./g, "forms a partition between cinerea and cinerea.", "p. 136, figure labels set in the text"],
+      [/the cortex of the hippocampal exter-cornu of paracele\. y Grey cor-gyre \(r\); tex of uncus\. H Uncus with nally to that comes/g, () => "the cortex of the hippocampal gyre (<i>r</i>); externally to that comes", "p. 137, caption words set in the text"],
+      [/Both of these branches give minal ramifications stand/g, "Both of these branches give off numerous collaterals, whose terminal ramifications stand", "p. 165, a line the vote lost beside a figure (the primary reads it)"],
+      [/upon the cinerea of Fun\. the dorsal cornu\. Higher up, the it passes[\s\S]*?cross to the opposite side of the body\. The thoracic The division/g, () => "upon the cinerea of the dorsal cornu. Higher up, it passes over into the pyramids of the oblongata, and is accordingly known as the path of the pyramidal lateral column (Fig. 68). In the same way, the innermost division of the motor ventral columns, the part bordering directly upon the ventral sulcus, ascends uncrossed to the oblongata, where it too passes over into the pryamids. It is termed the path of the pyramidal ventral column, and is the only division of the pyramidal tracts to remain uncrossed in the oblongata. Of the more peripherally situated funicles of the ventral column, some take a straight course upwards, while others enter the ventral commissure and cross to the opposite side of the body. The division", "p. 166, the column beside Fig. 68, typed from the page image (pryamids is the printing's)"],
+      [/the fossa rhomdorsal columns\. ba Prepeduncles\.\. R boidalis \(metacele\)([\s\S]*?)a continuation of the central As a result/g, (m, mid) => "the fossa rhomboidalis (metacele)" + mid + "a continuation of the central canal.</p>\n<p>As a result", "p. 176, caption words set in the text"],
+      [/The nidi of, origin/g, "The nidi of origin"],
+      [/ \(parieto-occipital fissure\)\. O\S* Calcarine fissure \(lateral[^)]{0,12}occipital fissure\)\./g, "", "p. 144, caption words set in the text"],
+      [/they constitute the three fronts\. and temporal gyres \(F—F, T—T\)/g, () => "they constitute the three frontal and temporal gyres (<i>F</i><sub>1</sub>—<i>F</i><sub>3</sub>, <i>T</i><sub>1</sub>—<i>T</i><sub>3</sub>)"],
+      [/the three occipital gyres \(Ci—O3\)/g, () => "the three occipital gyres (<i>O</i><sub>1</sub>—<i>O</i><sub>3</sub>)"],
+      [/the dorsolongitudinal bundle \(A\/, Fig\. 72\), which in its further course through the pons makes connexions with the pontal nidi and more especially, as it ap-continuous[\s\S]*?co-excita-through the capsula of the lenticula\. tions in that region\./g, () => "the dorsolongitudinal bundle (<i>hl</i>, Fig. 72), which in its further course through the pons makes connexions with the pontal nidi and more especially, as it appears, with centres of origin of the oculomotor nerves and with the cerebellum. We may accordingly suppose that these branches of motor conduction which run to the mesencephalon serve to mediate co-excitations in that region.", "p. 169, the column beside Fig. 69, typed from the page image"],
+      [/the longitudinal fibre character-masses tex\. After Ramon y Cajal\. A Pyramidal cell\. B Inter-?calary cell\. C Stellate cells\. istic of the terminal/g, "the longitudinal fibre masses characteristic of the terminal", "p. 222, a caption set in the text"],
+      ...wundtWords(),
+      [/fibre-tracts that pass below V Quadrigeminal lamina[\s\S]*?are tracts of alba,/g, "fibre-tracts that pass below the Sylvian aqueduct. These are paired tracts of alba,", "p. 123, the column beside Fig. 51, typed from the page image"],
+      [/the mediating thought \(Starets\)/g, "the mediating thought (διάνοια)", "p. 21, a Greek word the scans read as Latin letters, typed from the page image"],
+      [/understanding \(voy\?, intellectus\)/g, () => "understanding (νοῦς, <i>intellectus</i>)", "p. 23, a Greek word the scans read as Latin letters, typed from the page image"],
+      [/Christian i, who was the first/g, "Christiani, who was the first", "a name split"],
+      [/<p class="bk-head">(W\. Wundt|E\. B\. Titchener)<\/p>/g, (m, a) => "<p>" + a + "</p>", "the prefaces' signatures, set as heads"],
+      [/(-?)<\/p>\n<blockquote><p>([^<]*?)(?:<br>)?<\/p>\n(<p class="bk-head">[^<]*<\/p>\n)<\/blockquote>\n/g, (m, h, t, head) => (h ? "" : " ") + t + "</p>\n" + head, "a paragraph's last row set as verse with the head under it: the row back to its paragraph"],
+      [/<blockquote>(<p class="bk-head">[^<]*<\/p>\n)<p><br><\/p>\n(<p class="bk-head">[^<]*<\/p>\n)<\/blockquote>\n/g, (m, a, b) => a + b, "two heads set as verse"],
+      [/ +<\/p>/g, "</p>", "a space before a paragraph's end, where a head was lifted out"],
+      [/<p> +/g, "<p>", "a space at a paragraph's start, where a head was lifted out"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 10 }, (_, i) => i + 1),
+    titleOf: (n) => [
+      "Author's Preface to the First Edition",
+      "Author's Preface to the Fifth Edition",
+      "Translator's Preface",
+      "Introduction",
+      "I. The Organic Evolution of Mental Function",
+      "II. Structural Elements of the Nervous System",
+      "III. Physiological Mechanics of Nerve-Substance",
+      "IV. Morphological Development of the Central Organs",
+      "V. Course of the Paths of Nervous Conduction",
+      "VI. The Physiological Function of the Central Parts",
+    ][n - 1],
+    minChars: 1500,
+    ocr: {
+      opt: { noteRatio: 0.88, verseInd: 1.7, verseShort: true, centredHead: true, capsHead: true, headExempt: /^INTRODUCTION$/, headTop: 0.067, figNote: /^(?:[1-9]|[\^iIlt|_]) +[A-Z‘“(]/ },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      tokenFix: (t) => t,
+      witnesses: [
+        { url: "https://archive.org/download/principlesofphys01wund/principlesofphys01wund_djvu.xml", from: 11, to: 353, opt: { figs: WUNDT_FIGS, skip: [18, 19, 20, 21, 22], smallBody: WUNDT_SMALL.a, smallNote: WUNDT_NOTE } },
+        { url: "https://archive.org/download/principlesofphys00wund/principlesofphys00wund_djvu.xml", from: 9, to: 351, opt: { skip: [16, 17, 18, 19, 20], smallBody: WUNDT_SMALL.b, smallNote: WUNDT_NOTE } },
+        { url: "https://archive.org/download/principlesphysi00wundgoog/principlesphysi00wundgoog_djvu.xml", from: 11, to: 356, opt: { figs: WUNDT_FIGS_C, skip: [17, 18, 19, 20, 21, 22], smallBody: WUNDT_SMALL.c, smallNote: WUNDT_NOTE } },
+      ],
+      starts: [[11, 1], [14, 2], [16, 3], [23, 4], [49, 5], [61, 6], [79, 7], [126, 8], [172, 9], [263, 10]],
     },
   },
   "murasaki-tale-of-genji": {
