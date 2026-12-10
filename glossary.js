@@ -14839,7 +14839,17 @@ window.GLOSSARY = {
 "Company_painting": "",
 "Bengal_School_of_Art": "",
 "Bombay_Progressive_Artists'_Group": "",
-"Nastaliq": ""
+"Nastaliq": "",
+"Kundan": "",
+"Bidriware": "",
+"Mughal_gardens": "",
+"Indian_classical_music": "",
+"Raga": "",
+"Tala_(music)": "",
+"Hindustani_classical_music": "",
+"Carnatic_music": "",
+"Sitar": "",
+"Qawwali": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -31993,7 +32003,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Company_painting": ["Company school","Company style","Firangi painting"],
 "Bengal_School_of_Art": ["Bengal School","Bengal school of art","Bengal school"],
 "Bombay_Progressive_Artists'_Group": ["Progressive Artists' Group","Progressive Artists Group","Bombay Progressives"],
-"Nastaliq": ["Nasta'liq","Nastaleeq","Nastalik"]
+"Nastaliq": ["Nasta'liq","Nastaleeq","Nastalik"],
+"Kundan": ["Kundan setting","kundan"],
+"Bidriware": ["Bidri","Bidri ware","bidri"],
+"Mughal_gardens": ["Mughal garden","Mughal Gardens"],
+"Indian_classical_music": ["Indian art music","Indian classical"],
+"Raga": ["Rag","Raag","Ragam","raga"],
+"Tala_(music)": ["Tala","Tal","Taal","Talam"],
+"Hindustani_classical_music": ["Hindustani music","North Indian classical music"],
+"Carnatic_music": ["Karnatic music","Carnatic classical music"],
+"Sitar": ["sitar","sitars"],
+"Qawwali": ["Qawwal","Qawali","qawwali"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -47168,7 +47188,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Company_painting": ["practice","art","painting","east india company","india"],
 "Bengal_School_of_Art": ["culture","art","painting","bengal","india"],
 "Bombay_Progressive_Artists'_Group": ["institution","art","painting","bombay","india"],
-"Nastaliq": ["concept","art","writing","persia","india"]
+"Nastaliq": ["concept","art","writing","persia","india"],
+"Kundan": ["technology","art","jewellery","india"],
+"Bidriware": ["technology","art","metalwork","india"],
+"Mughal_gardens": ["building","architecture","gardens","mughal","india"],
+"Indian_classical_music": ["practice","music","art","india"],
+"Raga": ["concept","music","india"],
+"Tala_(music)": ["concept","music","rhythm","india"],
+"Hindustani_classical_music": ["practice","music","mughal","india"],
+"Carnatic_music": ["practice","music","tamil nadu","india"],
+"Sitar": ["object","music","instrument","india"],
+"Qawwali": ["practice","music","religion","sufism","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

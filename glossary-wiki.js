@@ -297,6 +297,7 @@ window.GLOSSARY_WIKI = {
 "Monopoly_(economics)": "Monopoly",
 "Montgomery_(Alabama)": "Montgomery, Alabama",
 "Moscow_Kremlin": "Kremlin",
+"Mughal_gardens": "Mughal garden",
 "Mukden_Incident": "Mukden incident",
 "Mulberry_harbour": "Mulberry harbours",
 "Mumun_pottery": "Mumun pottery period",

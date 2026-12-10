@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-10T06:59Z",
+ "generated": "2026-12-10T07:03Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9561,
+  "ok": 9570,
   "redirect-broader": 908,
-  "redirect-variant": 518,
+  "redirect-variant": 519,
   "section-redirect": 203,
   "disambiguation": 159,
   "none": 1021,
@@ -97468,6 +97468,77 @@
    "answer": "Nastaliq",
    "title": "Nastaliq",
    "url": "https://en.wikipedia.org/wiki/Nastaliq",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-971": {
+   "answer": "Kundan",
+   "title": "Kundan",
+   "url": "https://en.wikipedia.org/wiki/Kundan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-972": {
+   "answer": "Bidriware",
+   "title": "Bidriware",
+   "url": "https://en.wikipedia.org/wiki/Bidriware",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-973": {
+   "answer": "Mughal gardens",
+   "title": "Mughal garden",
+   "url": "https://en.wikipedia.org/wiki/Mughal_garden",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Mughal gardens"
+  },
+  "in-974": {
+   "answer": "Indian classical music",
+   "title": "Indian classical music",
+   "url": "https://en.wikipedia.org/wiki/Indian_classical_music",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-975": {
+   "answer": "Raga",
+   "title": "Raga",
+   "url": "https://en.wikipedia.org/wiki/Raga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-976": {
+   "answer": "Tala",
+   "title": "Tala (music)",
+   "url": "https://en.wikipedia.org/wiki/Tala_(music)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-977": {
+   "answer": "Hindustani classical music",
+   "title": "Hindustani classical music",
+   "url": "https://en.wikipedia.org/wiki/Hindustani_classical_music",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-978": {
+   "answer": "Carnatic music",
+   "title": "Carnatic music",
+   "url": "https://en.wikipedia.org/wiki/Carnatic_music",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-979": {
+   "answer": "Sitar",
+   "title": "Sitar",
+   "url": "https://en.wikipedia.org/wiki/Sitar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-980": {
+   "answer": "Qawwali",
+   "title": "Qawwali",
+   "url": "https://en.wikipedia.org/wiki/Qawwali",
    "via": "glossary",
    "status": "ok"
   }

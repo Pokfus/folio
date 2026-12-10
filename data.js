@@ -12507,7 +12507,17 @@ window.CARD_DATA = [
 {"id":"in-967","num":"967","category":"India","question":"Albums of watercolours showing the trades, castes and festivals of India, bought by officers of the East India Company, are the classic works of <span class=\"blank\">_____</span> from Patna and Murshidabad.","answer":"Company painting","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Move to Patna</span><span class=\"dt-v\">c. 1750 – 1760</span><span class=\"dt-k\">Opium series</span><span class=\"dt-v\">1857</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Company painting","tags":["practice","art","painting","history","east india company","india"],"difficulty":3},
 {"id":"in-968","num":"968","category":"India","question":"Rejecting the academic art of the government schools, the painters of the <span class=\"blank\">_____</span> under Abanindranath Tagore sought a national style in Mughal and Rajput miniatures and the murals of Ajanta.","answer":"Bengal School of Art","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Flourished</span><span class=\"dt-v\">1905 – 1920</span><span class=\"dt-k\">Kala Bhavana</span><span class=\"dt-v\">1919</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Bengal School of Art","tags":["culture","art","painting","history","bengal","india"],"difficulty":3},
 {"id":"in-969","num":"969","category":"India","question":"Founded in Bombay months after independence by Souza, Husain, Raza, Ara, Gade and Bakre, the <span class=\"blank\">_____</span> set out to make a modern Indian art free of any revival.","answer":"Progressive Artists' Group","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Founded</span><span class=\"dt-v\">15 December 1947</span><span class=\"dt-k\">First show</span><span class=\"dt-v\">1948 or 1949</span><span class=\"dt-k\">Ceased</span><span class=\"dt-v\">c. 1956</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Progressive Artists' Group","tags":["institution","art","painting","history","bombay","india"],"difficulty":3},
-{"id":"in-970","num":"970","category":"India","question":"Abu'l-Fazl praised Muhammad Husain of Kashmir, called the golden pen, as a master of <span class=\"blank\">_____</span>, the rounded Persian hand that gained new impetus at Akbar's court.","answer":"Nastaliq","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Nastaliq","tags":["concept","art","writing","history","mughal empire","india"],"difficulty":4}
+{"id":"in-970","num":"970","category":"India","question":"Abu'l-Fazl praised Muhammad Husain of Kashmir, called the golden pen, as a master of <span class=\"blank\">_____</span>, the rounded Persian hand that gained new impetus at Akbar's court.","answer":"Nastaliq","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Nastaliq","tags":["concept","art","writing","history","mughal empire","india"],"difficulty":4},
+{"id":"in-971","num":"971","category":"India","question":"Named for the purest gold, <span class=\"blank\">_____</span> is the Indian method of fixing gems with strips of soft, highly refined gold, so that stones of any size or shape can be set.","answer":"Kundan","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Kundan","tags":["technology","art","jewellery","mughal","india"],"difficulty":4,"undatable":true},
+{"id":"in-972","num":"972","category":"India","question":"Named after a Deccan city that served as a Bahmani capital, <span class=\"blank\">_____</span> is cast from a dark zinc alloy and inlaid with silver or brass, then blackened so the inlay gleams.","answer":"Bidriware","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Bidriware","tags":["technology","art","metalwork","deccan","india"],"difficulty":4,"undatable":true},
+{"id":"in-973","num":"973","category":"India","question":"Complaining that Hindustan lacked running water and symmetry, Babur began the tradition of <span class=\"blank\">_____</span> by laying out a walled garden with tanks on the far bank of the river at Agra.","answer":"Mughal gardens","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Earliest gardens</span><span class=\"dt-v\">1526 – 1530</span><span class=\"dt-k\">Nishat Bagh</span><span class=\"dt-v\">1633</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Mughal gardens","tags":["building","architecture","gardens","mughal","india"],"difficulty":3},
+{"id":"in-974","num":"974","category":"India","question":"Rooted in the melodic frameworks called ragas and the rhythmic cycles called talas, <span class=\"blank\">_____</span> divides into a northern Hindustani and a southern Carnatic tradition with shared ancient theory.","answer":"Indian classical music","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Indian classical music","tags":["practice","music","art","history","india"],"difficulty":2,"undatable":true},
+{"id":"in-975","num":"975","category":"India","question":"From a Sanskrit root meaning ‘to be dyed’ or ‘to glow’, the word <span class=\"blank\">_____</span> came to mean colour, above all the colour of a mood stirred in the listener.","answer":"Raga","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Raga","tags":["concept","music","art","india"],"difficulty":3,"undatable":true},
+{"id":"in-976","num":"976","category":"India","question":"Musicians keep the <span class=\"blank\">_____</span> by counting equal beats, marking some sections with a clap and others with a silent wave, until soloist and drummer meet again on the first beat.","answer":"Tala","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Tala","tags":["concept","music","rhythm","india"],"difficulty":4,"undatable":true},
+{"id":"in-977","num":"977","category":"India","question":"Composing khayals for the court of Muhammad Shah, the singer Sadarang moved a genre once left to qawwals into the heart of <span class=\"blank\">_____</span> as performed by hereditary court musicians.","answer":"Hindustani classical music","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Hindustani classical music","tags":["practice","music","art","mughal","india"],"difficulty":3,"undatable":true},
+{"id":"in-978","num":"978","category":"India","question":"The ascetic Tyagaraja, who wrote in Telugu and wove his own name into each of his devotional songs, is among the great composers of <span class=\"blank\">_____</span>, the classical music of southern India.","answer":"Carnatic music","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Carnatic music","tags":["practice","music","art","tamil nadu","india"],"difficulty":3,"undatable":true},
+{"id":"in-979","num":"979","category":"India","question":"With movable curved frets, a gourd body and a dozen sympathetic strings ringing beneath the main ones, the <span class=\"blank\">_____</span> is the long-necked plucked lute of northern Indian classical music.","answer":"Sitar","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Sitar","tags":["object","music","instrument","mughal","india"],"difficulty":2,"undatable":true},
+{"id":"in-980","num":"980","category":"India","question":"Sung by hereditary performers in the Sufi assemblies called sama, <span class=\"blank\">_____</span> sets Persian, Hindi and Urdu verses to harmonium, drums and rhythmic clapping at shrines across South Asia.","answer":"Qawwali","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Qawwali","tags":["practice","music","religion","sufism","india"],"difficulty":3,"undatable":true}
 ];
 
 window.COLLECTION_TREE = {
@@ -23943,7 +23953,7 @@ window.COLLECTION_TREE = {
     {
       "id": "col-43",
       "title": "India",
-      "total": 910,
+      "total": 920,
       "placeholder": false,
       "children": [
         {
@@ -25136,7 +25146,17 @@ window.COLLECTION_TREE = {
                 "in-967",
                 "in-968",
                 "in-969",
-                "in-970"
+                "in-970",
+                "in-971",
+                "in-972",
+                "in-973",
+                "in-974",
+                "in-975",
+                "in-976",
+                "in-977",
+                "in-978",
+                "in-979",
+                "in-980"
               ]
             },
             {
