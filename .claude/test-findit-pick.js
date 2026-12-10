@@ -137,7 +137,7 @@ async function playOut(page, box, touch) {   // tap a grid until Guess shows, Gu
     if (await page.isVisible("#mgNext")) break;
   }
 }
-const nextRound = async (page) => { await page.click("#mgNext"); await sleep(1200); };
+const nextRound = async (page) => { await page.click("#mgNext"); await sleep(1200); await page.waitForFunction(() => document.querySelector("#mgQ").textContent !== "…", null, { timeout: 30000 }).catch(() => {}); };   // an area round is checked against the whole history before its question shows (atlas-windows.js fi2AreaSound, 2026-12-10)
 
 async function run(browser, vp, label) {
   console.log("\n\x1b[1m" + label + "\x1b[0m\n");
