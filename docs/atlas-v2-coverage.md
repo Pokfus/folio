@@ -43,17 +43,17 @@ The historical layer draws **the states Folio's cards teach** — the card-linke
 | 200 BCE | 26 | 10.4 % | 0.0 % | 0.0 % | Achaean League, Aetolian League, *Anurādhapura*, Attalid dynasty, Bosporan Kingdom, Carthage, *Early Cheras*, *Early Cholas*, *Early Pandyas*, Graeco-Bactria, *Hadhramaut*, Han dynasty, Kingdom of Kush, *Kingdom of Sophene*, Macedon, Maurya Empire, *Maya city-states*, Nanyue, *Parthian Empire*, Pontus, Ptolemaic Egypt, Rome, *Satavahana dynasty*, Seleucid Empire, Xiongnu, *Zapotec civilization* | Galatia |
 | 100 BCE | 25 | 10.7 % | 0.0 % | 0.0 % | *Anurādhapura*, Bosporan Kingdom, *Early Cheras*, *Early Cholas*, *Early Pandyas*, *Hadhramaut*, Han dynasty, *Himyarite Kingdom*, Indo-Greek kingdom, *Indo-Scythians*, *Kingdom of Armenia*, Kingdom of Kush, *Kingdom of Sophene*, *Maya city-states*, *Nabataeans*, Numidia, *Parthian Empire*, Pontus, Ptolemaic Egypt, Rome, *Satavahana dynasty*, Seleucid Empire, Wiman Joseon, Xiongnu, *Zapotec civilization* | — |
 | 1 CE | 36 | 12.8 % | 0.0 % | 0.0 % | *Anurādhapura*, Bosporan Kingdom, *Byeonhan*, *Caucasian Albania*, *Caucasian Iberia*, *Dong-okjeo*, *Dongye*, *Early Cheras*, *Early Cholas*, *Early Pandyas*, *Goguryeo*, *Hadhramaut*, Han dynasty, *Himyarite Kingdom*, Indo-Greek kingdom, *Indo-Scythians*, *Jinhan*, *Kingdom of Adiabene*, Kingdom of Aksum, *Kingdom of Armenia*, *Kingdom of Gordyene*, Kingdom of Kush, *Kingdom of Osroene*, *Kingdom of Sophene*, *Lazica*, *Mahan*, *Maya city-states*, *Nabataeans*, *Parthian Empire*, Pontus, Rome, *Satavahana dynasty*, *Teotihuacan*, *Wusun*, Xiongnu, *Zapotec civilization* | — |
-| 100 CE | 41 | 14.7 % | 0.0 % | 0.0 % | *Anurādhapura*, Bosporan Kingdom, *Byeonhan*, *Caucasian Albania*, *Caucasian Iberia*, *Dong-okjeo*, *Dongye*, *Early Cheras*, *Early Cholas*, *Early Pandyas*, *Funan*, *Goguryeo*, *Goths*, *Hadhramaut*, Han dynasty, *Himyarite Kingdom*, *Indo-Scythians*, *Jinhan*, *Kingdom of Adiabene*, Kingdom of Aksum, *Kingdom of Armenia*, *Kingdom of Gordyene*, Kingdom of Kush, *Kingdom of Osroene*, *Kingdom of Sophene*, Kushan Empire, *Lazica*, *Mahan*, *Maya city-states*, *Nabataeans*, *Parthian Empire*, *Pyu city-states*, Rome, *Satavahana dynasty*, *Southern Xiongnu*, *Teotihuacan*, *Western Satraps*, *Wusun*, *Xianbei*, Xiongnu, *Zapotec civilization* | — |
+| 100 CE | 40 | 13.6 % | 0.0 % | 0.0 % | *Anurādhapura*, Bosporan Kingdom, *Byeonhan*, *Caucasian Albania*, *Caucasian Iberia*, *Dong-okjeo*, *Dongye*, *Early Cheras*, *Early Cholas*, *Early Pandyas*, *Funan*, *Goguryeo*, *Goths*, *Hadhramaut*, Han dynasty, *Himyarite Kingdom*, *Indo-Scythians*, *Jinhan*, *Kingdom of Adiabene*, Kingdom of Aksum, *Kingdom of Armenia*, *Kingdom of Gordyene*, Kingdom of Kush, *Kingdom of Osroene*, *Kingdom of Sophene*, Kushan Empire, *Lazica*, *Mahan*, *Maya city-states*, *Nabataeans*, *Parthian Empire*, *Pyu city-states*, Rome, *Satavahana dynasty*, *Southern Xiongnu*, *Teotihuacan*, *Western Satraps*, *Wusun*, *Xianbei*, *Zapotec civilization* | — |
 | 200 CE | 36 | 15.9 % | 0.0 % | 0.0 % | *Anurādhapura*, Bosporan Kingdom, *Byeonhan*, *Caucasian Albania*, *Caucasian Iberia*, *Dongye*, *Early Cheras*, *Early Cholas*, *Early Pandyas*, *Funan*, *Goguryeo*, *Goths*, *Hadhramaut*, Han dynasty, *Himyarite Kingdom*, *Indo-Scythians*, *Jinhan*, *Kingdom of Adiabene*, Kingdom of Aksum, *Kingdom of Armenia*, *Kingdom of Gordyene*, Kingdom of Kush, *Kingdom of Osroene*, Kushan Empire, *Lazica*, *Mahan*, *Maya city-states*, *Parthian Empire*, *Pyu city-states*, Rome, *Satavahana dynasty*, *Teotihuacan*, *Western Satraps*, *Wusun*, *Xianbei*, *Zapotec civilization* | Huns |
 | 300 CE | 29 | 10.8 % | 0.0 % | 0.0 % | *Anurādhapura*, Bosporan Kingdom, *Byeonhan*, *Caucasian Albania*, *Caucasian Iberia*, *Dongye*, *Early Cheras*, *Early Cholas*, *Early Pandyas*, *Funan*, *Goguryeo*, *Hadhramaut*, *Himyarite Kingdom*, *Jinhan*, *Kingdom of Adiabene*, Kingdom of Aksum, *Kingdom of Armenia*, Kingdom of Kush, *Lazica*, *Mahan*, *Maya city-states*, *Pyu city-states*, Rome, Sasanian Empire, *Teotihuacan*, Western Jin, *Western Satraps*, *Wusun*, *Zapotec civilization* | Gothia, Huns |
 | 400 CE | 23 | 10.4 % | 0.0 % | 0.0 % | *Anurādhapura*, Baekje, *Byeonhan*, *Caucasian Albania*, *Caucasian Iberia*, Eastern Roman Empire, *Funan*, *Goguryeo*, Gupta Empire, *Himyarite Kingdom*, Kingdom of Aksum, *Lazica*, Makuria, *Maya city-states*, Northern Wei, *Pyu city-states*, Rome, Sasanian Empire, *Teotihuacan*, Western Jin, *Western Satraps*, *Wusun*, *Zapotec civilization* | Huns |
-| 500 CE | 20 | 7.8 % | 0.0 % | 0.0 % | *Anurādhapura*, Baekje, *Byeonhan*, *Caucasian Albania*, *Caucasian Iberia*, Eastern Roman Empire, *Funan*, *Goguryeo*, Gupta Empire, *Himyarite Kingdom*, Kingdom of Aksum, *Lazica*, Makuria, *Maya city-states*, Northern Wei, *Pyu city-states*, Sasanian Empire, Southern Qi, *Teotihuacan*, *Zapotec civilization* | Huns |
+| 500 CE | 20 | 7.9 % | 0.0 % | 0.0 % | *Anurādhapura*, Baekje, *Byeonhan*, *Caucasian Albania*, *Caucasian Iberia*, Eastern Roman Empire, *Funan*, *Goguryeo*, Gupta Empire, *Himyarite Kingdom*, Kingdom of Aksum, *Lazica*, Makuria, *Maya city-states*, Northern Wei, *Pyu city-states*, Sasanian Empire, Southern Qi, *Teotihuacan*, *Zapotec civilization* | Huns |
 | 600 CE | 14 | 7.9 % | 0.2 % | 0.0 % | *Anurādhapura*, Baekje, Eastern Roman Empire, *Funan*, *Goguryeo*, *Himyarite Kingdom*, Kingdom of Aksum, Makuria, *Maya city-states*, *Pyu city-states*, Sasanian Empire, Sui dynasty, *Teotihuacan*, *Zapotec civilization* | Avars, Huns |
 | 700 CE | 13 | 11.4 % | 0.0 % | 0.0 % | *Anurādhapura*, Eastern Roman Empire, First Bulgarian Empire, Kingdom of Aksum, Makuria, *Maya city-states*, *Pyu city-states*, Srivijaya, Tang dynasty, *Teotihuacan*, Umayyad Caliphate, Volga Bulgaria, *Zapotec civilization* | Avars, Khazaria |
 | 800 CE | 15 | 10.0 % | 0.0 % | 0.0 % | Abbasid Caliphate, *Anurādhapura*, Eastern Roman Empire, First Bulgarian Empire, Ghana Empire, Kingdom of Aksum, Makuria, *Maya city-states*, Papal States, *Pyu city-states*, Srivijaya, Tang dynasty, Venice, Volga Bulgaria, *Zapotec civilization* | Avars, Khazaria |
 | 900 CE | 17 | 6.9 % | 0.0 % | 0.0 % | Abbasid Caliphate, *Anurādhapura*, Chola dynasty, Eastern Roman Empire, First Bulgarian Empire, Ghana Empire, Khmer Empire, Kievan Rus', Kingdom of Aksum, Makuria, Pagan Kingdom, Papal States, *Pyu city-states*, Srivijaya, Tang dynasty, Venice, Volga Bulgaria | Khazaria, Magyars |
 | 1000 CE | 22 | 6.9 % | 0.0 % | 0.0 % | *Anurādhapura*, Chola dynasty, Dai Viet, Eastern Roman Empire, England, Fatimid Caliphate, First Bulgarian Empire, France, Ghana Empire, Goryeo, Khmer Empire, Kievan Rus', Makuria, Normandy, Pagan Kingdom, Papal States, *Pyu city-states*, Song dynasty, Srivijaya, Venice, Volga Bulgaria, Zagwe dynasty | — |
-| 1100 CE | 25 | 8.3 % | 0.1 % | 0.3 % | Chola dynasty, Dai Viet, Eastern Roman Empire, Fatimid Caliphate, France, Genoa, Ghana Empire, Goryeo, Kanem-Bornu, Khmer Empire, Kievan Rus', Kingdom of Georgia, Makuria, Pagan Kingdom, Papal States, Pisa, Principality of Chernigov, Principality of Polotsk, Seljuk Empire, Song dynasty, Srivijaya, Venice, Vladimir-Suzdal, Volga Bulgaria, Zagwe dynasty | — |
+| 1100 CE | 25 | 8.4 % | 0.1 % | 0.3 % | Chola dynasty, Dai Viet, Eastern Roman Empire, Fatimid Caliphate, France, Genoa, Ghana Empire, Goryeo, Kanem-Bornu, Khmer Empire, Kievan Rus', Kingdom of Georgia, Makuria, Pagan Kingdom, Papal States, Pisa, Principality of Chernigov, Principality of Polotsk, Seljuk Empire, Song dynasty, Srivijaya, Venice, Vladimir-Suzdal, Volga Bulgaria, Zagwe dynasty | — |
 | 1200 CE | 25 | 6.1 % | 0.3 % | 0.1 % | Chola dynasty, Dai Viet, Eastern Roman Empire, France, Genoa, Ghana Empire, Goryeo, Kamakura shogunate, Kanem-Bornu, Khmer Empire, Kievan Rus', Kingdom of Georgia, Makuria, Novgorod Republic, Pagan Kingdom, Papal States, Pisa, Principality of Chernigov, Seljuk Empire, Song dynasty, Srivijaya, Venice, Vladimir-Suzdal, Volga Bulgaria, Zagwe dynasty | — |
 | 1300 CE | 23 | 19.1 % | 0.0 % | 0.0 % | Dai Viet, Delhi Sultanate, Eastern Roman Empire, England, Florence, France, Galicia–Volhynia, Genoa, Golden Horde, Kamakura shogunate, Kanem-Bornu, Khmer Empire, Majapahit, Makuria, Mali Empire, Mamluk Sultanate, Novgorod Republic, Papal States, Pisa, Savoy, Venice, Vladimir-Suzdal, Yuan dynasty | — |
 | 1400 CE | 24 | 12.3 % | 0.0 % | 0.0 % | Dai Viet, Delhi Sultanate, Eastern Roman Empire, England, Florence, France, Genoa, Golden Horde, Kanem-Bornu, Khmer Empire, Kingdom of Georgia, Majapahit, Makuria, Mali Empire, Mamluk Sultanate, Ming dynasty, Novgorod Republic, Ottoman Empire, Papal States, Pisa, Savoy, Venice, Vijayanagara Empire, Vladimir-Suzdal | — |
@@ -103,7 +103,7 @@ Deferred to later phases (not in this file): .
 | `yan` | Cliopatria state | Yan | 750 BCE – 204 BCE | 6 | cnh-164, cnh-188, ko-056 | built |
 | `qi` | Cliopatria state | Qi | 750 BCE – 204 BCE | 10 | cnh-152, cnh-164, cnh-188 | built |
 | `han` | Cliopatria state | Han Dynasty | 202 BCE – 237 CE | 28 | cnh-213, cnh-224, cnh-253, wh-408 | built |
-| `xiongnu` | Cliopatria state | Xiongnu | 208 BCE – 153 CE | 23 | cnh-224 | built |
+| `xiongnu` | Cliopatria state | Xiongnu | 208 BCE – 90 CE | 21 | cnh-224 | built |
 | `western_jin` | Cliopatria state | Western Jin | 265 CE – 425 CE | 21 | cnh-293, cnh-295, cnh-313 | built |
 | `eastern_wu` | Cliopatria state | Eastern Wu | 207 CE – 282 CE | 5 | cnh-284, cnh-295 | built |
 | `rashidun` | Cliopatria state | Rashidun Caliphate | 633 CE – 665 CE | 8 | wh-462, wh-463 | built |
@@ -133,7 +133,7 @@ Deferred to later phases (not in this file): .
 | `magyars` | Cliopatria state (a people: drawn as a presence) | Magyars | 840 CE – 910 CE | 9 | ru-019 | built |
 | `zhou` | assembled from 2 Cliopatria series | Zhou Dynasty, Later Zhou | 1000 BCE – 257 BCE | 6 | cnh-111, wh-251, wh-396 | built |
 | `indo_greeks` | Cliopatria state | Indo-Greeks | 126 BCE – 13 CE | 8 | gr-784, wh-390 | built |
-| `venice` | Cliopatria state | Republic of Venice | 705 CE – 1796 CE | 85 | wh-622 | built |
+| `venice` | Cliopatria state | Republic of Venice | 705 CE – 1796 CE | 87 | wh-622 | built |
 | `genoa` | Cliopatria state | Republic of Genoa | 1010 CE – 1795 CE | 57 | wh-622 | built |
 | `pisa` | Cliopatria state | Republic of Pisa | 1010 CE – 1401 CE | 13 | wh-622 | built |
 | `florence` | Cliopatria state | Republic of Florence | 1260 CE – 1737 CE | 19 | wh-622 | built |
@@ -155,7 +155,7 @@ Deferred to later phases (not in this file): .
 | `maurya` | Cliopatria state | Maurya Empire | 318 BCE – 171 BCE | 7 | wh-383 | built |
 | `kushan` | Cliopatria state | Kushan Empire | 43 CE – 237 CE | 11 | wh-391 | built |
 | `gupta` | Cliopatria state | Gupta Empire | 324 CE – 554 CE | 12 | wh-393 | built |
-| `kush` | Cliopatria state | Kingdom of Kush | 1000 BCE – 346 CE | 13 | wh-416 | built |
+| `kush` | Cliopatria state | Kingdom of Kush | 1000 BCE – 346 CE | 15 | wh-416 | built |
 | `aksum` | Cliopatria state | Kingdom of Axum | 50 BCE – 946 CE | 8 | wh-418 | built |
 | `bulgaria_first` | Cliopatria state | First Bulgarian Empire | 682 CE – 1017 CE | 30 | wh-449 | built |
 | `georgia` | Cliopatria state | Kingdom of Georgia | 1010 CE – 1802 CE | 41 | wh-454 | built |
@@ -185,7 +185,7 @@ Deferred to later phases (not in this file): .
 | `yuan` | Cliopatria state | Yuan Dynasty | 1294 CE – 1374 CE | 3 | wh-535 | built |
 | `goryeo` | Cliopatria state | Goryeo | 922 CE – 1394 CE | 7 | wh-540 | built |
 | `kamakura` | Cliopatria state | Kamakura Shogunate | 1188 CE – 1332 CE | 2 | wh-545 | built |
-| `chola` | Cliopatria state | Chola Empire | 850 CE – 1259 CE | 27 | wh-547 | built |
+| `chola` | Cliopatria state | Chola Empire | 850 CE – 1259 CE | 28 | wh-547 | built |
 | `delhi_sultanate` | Cliopatria state | (Delhi Sultanate) | 1210 CE – 1528 CE | 25 | wh-548 | built |
 | `vijayanagara` | Cliopatria state | Vijayanagara Empire | 1344 CE – 1571 CE | 14 | wh-549 | built |
 | `srivijaya` | Cliopatria state | Srivijaya | 674 CE – 1293 CE | 5 | wh-554 | built |
@@ -311,7 +311,7 @@ Deferred to later phases (not in this file): .
 | `aetolian_league` | Cliopatria state | Aetolian League | 284 BCE – 189 BCE | 13 | wh-349 | built |
 | `athenian_coalition` | Cliopatria state | Athenian Coalition | 323 BCE – 319 BCE | 1 | gr-755 | built |
 | `parthia` | Cliopatria state | Parthian Empire | 239 BCE – 237 CE | 29 | — | built (unlinked: no card links it) |
-| `xianbei` | Cliopatria state | Xianbei | 60 CE – 237 CE | 12 | — | built (unlinked: no card links it) |
+| `xianbei` | Cliopatria state | Xianbei | 60 CE – 237 CE | 13 | — | built (unlinked: no card links it) |
 | `satavahana` | Cliopatria state | Satavahana Dynasty | 225 BCE – 223 CE | 16 | — | built (unlinked: no card links it) |
 | `himyar` | Cliopatria state | Himyarite Kingdom | 110 BCE – 601 CE | 16 | — | built (unlinked: no card links it) |
 | `western_satraps` | Cliopatria state | Western Satraps | 43 CE – 489 CE | 18 | — | built (unlinked: no card links it) |

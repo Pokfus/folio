@@ -221,7 +221,12 @@
       "label": "Xiongnu",
       "cliopatria": [
         "Xiongnu"
-      ]
+      ],
+      "years": [
+        -208,
+        90
+      ],
+      "yearsWhy": "2026-12-06, the year audit of 100 CE (finding A1g, the owner's decision 2): the series ends with 90 CE, so the state is gone from 91, the year the northern chanyu was beaten and fled — Hou Hanshu 90: the Xianbei \"moved in and held his land\" (鮮卑因此轉徙據其地, https://zh.wikisource.org/wiki/後漢書/卷90). Cliopatria v0.2.0 draws the Xiongnu over central Mongolia to 105 (row 91..105, 1.44 million km²) and a remnant in Dzungaria to 153 (rows 106..126, 127..153); the Xianbei (unlinked-series.json) cover the years after. -208 is the first row's own start."
     },
     "western_jin": {
       "label": "Western Jin",
