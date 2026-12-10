@@ -2280,7 +2280,9 @@
      (The three dormant before this — picture, challenge, whatlang — are not in the grid's order and so also need a tile and a `valid`
      row back; see their notes above.) docs/minigames.md "Dormant games are one switch". */
   const DAILY_GAMES_ALL = ["chrono", "truefalse", "whosaid", "findit", "thread", "crossword", "whatyear", "howfar", "pie", "whoisthis"];
-  const DORMANT_GAMES = ["picture", "challenge", "whatlang", "chrono", "truefalse", "whosaid", "crossword"];
+  /* WHAT YEAR? AND WHO IS THIS? ARE DORMANT (2026-12-10, on request: "Remove the 'Who is this?' and 'What year' minigames") — the one
+     switch above; their pages, pools (whatyear.js, whoisthis.js) and admin editing stay. */
+  const DORMANT_GAMES = ["picture", "challenge", "whatlang", "chrono", "truefalse", "whosaid", "crossword", "whatyear", "whoisthis"];
   const DAILY_GAMES = DAILY_GAMES_ALL.filter((k) => DORMANT_GAMES.indexOf(k) < 0);
   function gameDormant(key) { return DORMANT_GAMES.indexOf(key) >= 0; }
   /* ---------- THE GAMES ARCHIVE (Nov 2026, on request: admins may play any past day's draw) ----------
@@ -13689,6 +13691,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Breasted. It reads 6.73:1 on the tightest light paper. (A plum first taken for this row stood 9.2 from Petrie's
      tales, placed the same day.) */
   "James Henry Breasted": "#06451E",
+  /* Dec 2026, adding Maspero's Popular Stories of Ancient Egypt, measured as the rows above (CIE76 over L 12.3–47.8,
+     chroma 18–85, 4.5:1 on the tightest light paper, #CBC9BF; a sweep of the cube at a step of 3 against the 142 inks
+     placed, the blue-violets left out as the generic `--tile` fallback). THE EURIPIDES TEST: held 25 or more from the
+     books read beside this one — Petrie's Egyptian Tales, Erman, Breasted, the Book of the Dead, Ptahhotep and
+     Herodotus — the sweep's best still stands: this deep brick red, 10.9 from Livy, 11.1 from Turner and 11.3 from
+     Descartes, none read beside Maspero; Erman stands 40.5 off, the Book of the Dead 47.8, Petrie 48.6, Breasted 66.7,
+     Ptahhotep 68.8, Herodotus 76.6. It reads 5.77:1 on the tightest light paper. */
+  "Gaston Maspero": "#7E271B",
   /* Nov 2026, adding Bradford's Of Plymouth Plantation, measured as the rows above (CIE76 over L 12.3–47.8, chroma
      18–85, 4.5:1 on all forty-three light papers, cards and second papers; a sweep of the cube at a step of 3
      against the 94 colours placed, which tops out at 13.8). THE EURIPIDES TEST: the sweep's best is this dark
@@ -13943,18 +13953,23 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      EURIPIDES TEST: held 19 or more from the books read beside it (Columbus, Las Casas): this near-black plum stands
      11.3 from its nearest, Petrie's Egyptian Tales, 20.4 from the nearer companion, and reads 9.81:1. */
   "Bernal Díaz del Castillo": "#2C1930",
-  /* Dec 2026, adding the Tale of Igor's Campaign and Avvakum's Life: the same sweep (step 3 over L 12.3–47.8, chroma
-     18–85, 4.5:1 on the tightest light paper, #CBC9BF, and held clear of every dark ink), maximising the CIE76 distance
-     from the 142 inks above. THE EURIPIDES TEST: the Russian books read beside them are the Primary Chronicle, the
-     Chronicle of Novgorod and Custine. Igor's dark brick (keyed by id, the poem being anonymous) stands 10.9 from its
-     nearest, Livy, 20.1 from the Primary Chronicle and reads 5.77:1; Avvakum's plum stands 11.0 from Jerome, 32.2 from
-     Novgorod and reads 6.28:1. */
-  "igor-tale": "#7E271B",
-  "Avvakum Petrov": "#632766",
-  /* Dec 2026, adding Kliuchevsky's History of Russia: the same sweep, held clear of the two rows above as well. This dark
-     plum-brown stands 10.8 from its nearest, Petrie's Egyptian Tales, and well off the Russian books read beside it (the
-     Primary Chronicle 58.0, Novgorod 51.2, Custine 48.5), reading 6.80:1. */
-  "Vasily Kliuchevsky": "#5A2A48",
+  /* Dec 2026, adding Kropotkin's Memoirs and Gogol's Dead Souls: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85,
+     4.5:1 on all forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 142
+     inks above: Kropotkin's violet 10.6 from its nearest, 5.56:1 on the tightest light paper; Gogol's plum, taken next
+     with Kropotkin's counted, 10.5 from its nearest, 6.21:1. */
+  "Peter Kropotkin": "#563F60",
+  "Nikolai Gogol": "#662667",
+  /* Dec 2026, adding the Tale of Igor's Campaign, Avvakum's Life and Kliuchevsky's History of Russia: the Xunzi's sweep
+     (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on the tightest light paper, #CBC9BF, held clear of every dark ink),
+     maximising the CIE76 distance from the 145 inks above, each taken with the one before it counted. THE EURIPIDES
+     TEST: each is held 19 or more from the Russian books read beside it — the Primary Chronicle, the Chronicle of
+     Novgorod, Custine, Kropotkin, Gogol — and from the other two. Igor's dark wine (keyed by id, the poem being
+     anonymous) stands 10.6 from its nearest, Adam Smith, 27.1 from Gogol, and reads 8.79:1; Avvakum's slate blue 10.5
+     from the Anglo-Saxon Chronicle, 19.9 from Kropotkin, 4.58:1; Kliuchevsky's forest green 10.5 from the Book of
+     Documents, 29.8 from Custine, 4.95:1. */
+  "igor-tale": "#57002A",
+  "Avvakum Petrov": "#365484",
+  "Vasily Kliuchevsky": "#215A24",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. A scripture
@@ -20130,6 +20145,89 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "The_Valley,_Anguilla"],
     },
     {
+      id: "breasted-religion-and-thought",
+      title: "Development of Religion and Thought in Ancient Egypt",
+      subtitle: "Lectures Delivered on the Morse Foundation at Union Theological Seminary",
+      author: "James Henry Breasted",
+      /* the Morse Lectures; the preface is dated April 1912 and Scribner printed them that year. A modern scholar's
+         book about the ancient texts, so it is shelved at 1912, not at the texts' dates. */
+      written: "1912",
+      year: 1912,
+      added: "2026-12-10",
+      tradition: "Egypt and Mesopotamia",
+      form: "Scripture and religion",
+      edition: "Development of Religion and Thought in Ancient Egypt, Lectures Delivered on the Morse Foundation at " +
+        "Union Theological Seminary, Charles Scribner's Sons, New York, 1912",
+      /* US public domain (published 1912); Breasted d. 1935, so life plus a hundred runs to the end of 2035 — stated. */
+      rights:
+        "Public domain in the United States: James Henry Breasted published these lectures in New York in 1912. " +
+        "Breasted died in 1935, so the book also cleared the author's life plus seventy years in 2005; where the term " +
+        "is life plus a hundred it remains in copyright until the end of 2035. The Egyptian texts he translates are " +
+        "ancient. The preface, the footnotes and the index are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/developmentofrel00brea",
+      /* NO TRANSCRIPTION EXISTS: read off three OCRs of the 1912 printing and voted word by word (the `ocrvote`
+         layout, .claude/ocr-vote.js, with `figNote` for its footnotes). NO `origLang`: Breasted's English alone. One
+         tab per lecture, titled by the lecture's printed head. */
+      chapterWord: "Lecture",
+      count: 10,
+      total: 10,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered front matter and all ten lectures (book-gloss-sweep,
+         204 keys, Dec 2026). The GREEKS are the ancient people, PALESTINE, the SUDAN and the SOMALI coast ancient lands,
+         as in the Ancient Records row; Geb "the EARTH-god", "the Two TRUTHS", "TASTE, Knowledge, and Righteousness" (Hu and
+         Sia), a WOLF-god and a DOG- or Jackal-god are titles and epithets; the FEUDAL Age is Breasted's name for the Middle
+         Kingdom; the CAESARS are the Roman emperors; SATIS is the goddess, YEMEN the god Yemen-kau, and the ARABIAN Nights
+         the tales. */
+      glossOff: ["Greece", "State_of_Palestine", "Sudan", "Somalia", "Earth", "Truth", "Taste", "Wolf", "Dog", "Feudalism",
+        "Julius_Caesar", "Sati_(practice)", "Yemen", "Arabian_Peninsula"],
+    },
+    {
+      id: "maspero-popular-stories",
+      title: "Popular Stories of Ancient Egypt",
+      author: "Gaston Maspero",
+      /* Dated, as Erman's anthology is, by the scholar's book and not by the papyri: Les Contes populaires de l'Égypte
+         ancienne first appeared in 1882, and this translation of 1915 is its last revision. */
+      written: "1882–1915",
+      year: 1882,
+      added: "2026-12-10",
+      tradition: "Egypt and Mesopotamia",
+      form: "Tales and fiction",
+      translator: "Mrs. C. H. W. Johns",
+      edition: "H. Grevel & Co., London, and G. P. Putnam's Sons, New York, 1915 (from the fourth French edition, revised by Maspero)",
+      /* US public domain (published 1915); Maspero d. 1916. The book gives the translator no dates, so no life-plus
+         term is claimed for the translation. */
+      rights:
+        "Public domain in the United States: this translation was published in London and New York in 1915. Gaston " +
+        "Maspero died in 1916, so his French original is out of copyright everywhere. The book names its translator only " +
+        "as Mrs. C. H. W. Johns and does not give her dates. The stories themselves are between two and four thousand " +
+        "years old. The translator's preface, the footnotes and the indexes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/bwb_KV-267-797",
+      /* NO TRANSCRIPTION EXISTS: read off three OCRs of the 1915 printing and voted word by word (the `ocrvote`
+         layout, .claude/ocr-vote.js). NO `origLang`: the French is not shelved. One tab per story as the contents list
+         them; each cycle is one tab, its parts under their own heads. */
+      chapterWord: "Story",
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered front matter and all twenty chapters (book-gloss-sweep,
+         239 keys, Dec 2026). The GREEKS and the ETHIOPIANS are ancient peoples, as in Breasted's rows; PARIS, the ACADEMY, the
+         PRINTING Press and the Muse (Musée) stand in bibliographies; the ARABIAN Nights are the tales and the Arabian GULF the
+         Red Sea; "the Regent of the EARTH", "the Lady of PESTILENCE" and "TRUTH frequently suffered" are a title, an epithet
+         and an abstraction; Asien und EUROPA is a book, the Old Egyptian Stories a title, the PENINSULA the Sinaitic one; the
+         CAESARS are the emperors, the Saites the people of Sais, SAKA a town, SATI the name read in a papyrus, D. A. SPERANSKY
+         a translator, CONSOLIDATION a calendar's rubric; LEUCIPPUS, CLEOPATRA and ANTIPATER are romance characters; GREAT
+         BRITAIN is Roman Britain. */
+      glossOff: ["Greece", "Ethiopia", "Paris", "Academy", "Printing_press", "Muses", "Arabian_Peninsula", "Persian_Gulf",
+        "Earth", "Epidemic", "Truth", "Europa_(moon)", "Old_Egyptian", "Peninsula", "Julius_Caesar", "Salitis",
+        "Indo-Scythians", "Sati_(practice)", "Mikhail_Speransky", "Memory_consolidation", "Leucippus", "Cleopatra_VII",
+        "Antipater", "Great_Britain"],
+      count: 20,
+      total: 20,
+      parts: [
+        { n: 1, label: "Introduction", note: "Maspero on the stories as literature" },
+        { n: 2, label: "Complete Stories", note: "12 — the Two Brothers to the cycle of Petubastis" },
+        { n: 3, label: "Fragments", note: "7 — an introductory note and six fragments" },
+      ],
+    },
+    {
       id: "xunzi",
       title: "Xunzi",
       subtitle: "The Works of Hsüntze",
@@ -21223,6 +21321,76 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Section",
       count: 28,
       total: 28,
+    },
+    {
+      id: "kropotkin-memoirs",
+      title: "Memoirs of a Revolutionist",
+      author: "Peter Kropotkin",
+      written: "1898–1899",
+      year: 1898,
+      added: "2026-12-10",
+      tradition: "Enlightenment and revolution",
+      form: "Travel and memoir",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the Preface of 1906
+      glossUntil: 1906,
+      /* NO `translator`: Kropotkin wrote the book in English. */
+      edition: "Swan Sonnenschein & Co., London, 1906 (the second edition: the text of 1899, with George Brandes's Preface and a Preface to this edition by Kropotkin)",
+      /* Kropotkin died in 1921, Brandes in 1927: free in the US and wherever the term is life plus eighty or less.
+         Gutenberg's ebook 73882. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States and almost everywhere else. Peter Kropotkin wrote the Memoirs in English " +
+        "and published them in 1899; he died in 1921, and George Brandes, whose Preface the edition carries, died in " +
+        "1927. The text is Project Gutenberg's transcription of the London edition of 1906.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/73882",
+      /* NO `origLang`: the book is English. Sixty-eight sections — Kropotkin's note of 1899, Brandes's Preface, the
+         Preface of 1906 and the sixty-five sections of the six Parts, which restart at I in each Part. */
+      chapterWord: "Section",
+      count: 68,
+      total: 68,
+      parts: [
+        { n: 1, label: "Prefaces", note: "Kropotkin's note of 1899, Brandes, the Preface of 1906" },
+        { n: 2, label: "Part First: Childhood", note: "10 sections — Moscow, the household, the serfs" },
+        { n: 3, label: "Part Second: The Corps of Pages", note: "9 — St. Petersburg, the emancipation of 1861" },
+        { n: 4, label: "Part Third: Siberia", note: "8 — Irkútsk, the Amúr, the expeditions" },
+        { n: 5, label: "Part Fourth: St. Petersburg—First Journey to Western Europe", note: "16 — the Jura, the circle of Tchaykóvsky, the arrest" },
+        { n: 6, label: "Part Fifth: The Fortress—The Escape", note: "5" },
+        { n: 7, label: "Part Sixth: Western Europe", note: "17 — Switzerland, France, Clairvaux, England" },
+      ],
+    },
+    {
+      id: "gogol-dead-souls",
+      title: "Dead Souls",
+      subtitle: "Мёртвые души",
+      author: "Nikolai Gogol",
+      written: "1835–1852",
+      year: 1835,
+      added: "2026-12-10",
+      tradition: "Enlightenment and revolution",
+      form: "Tales and fiction",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Gogol's death
+      glossUntil: 1852,
+      translator: "C. J. Hogarth",
+      edition: "Translated by C. J. Hogarth, Everyman's Library, J. M. Dent & Sons, London, and E. P. Dutton, New York, 1915",
+      /* Public domain in the US (first published 1915) and wherever the term is life plus seventy or less: Hogarth died
+         in 1942 or 1945. Gutenberg's ebook 1081. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States. Nikolai Gogol died in 1852, so the novel itself has long been out of " +
+        "copyright. C. J. Hogarth's English translation was first published in Everyman's Library in 1915, before " +
+        "1931, and Hogarth died in 1945 at the latest, so it is also out of copyright where copyright lasts for the " +
+        "translator's life plus seventy years or less. The text is Project Gutenberg's transcription.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/1081",
+      /* NO `origLang`: no Russian column. Sixteen tabs: Gogol's Preface of 1846, the eleven chapters of Part I and the
+         four that survive of Part II. */
+      chapterWord: "Chapter",
+      count: 16,
+      total: 16,
+      parts: [
+        { n: 1, label: "Author's Preface", note: "to the second edition, 1846" },
+        { n: 2, label: "Part I", note: "11 chapters — the town of N., the five landowners" },
+        { n: 3, label: "Part II", note: "4 chapters, unfinished — Tientietnikov, Kostanzhoglo, Khlobuev" },
+      ],
     },
     {
       id: "thoreau-civil-disobedience",
