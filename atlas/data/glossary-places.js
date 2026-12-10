@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a36cadea062cdffe","counts":{"terms":1736,"points":1500,"countries":236,"windows":2627,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"13527d935fdb8900","counts":{"terms":1738,"points":1502,"countries":236,"windows":2629,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -349,6 +349,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a36cadea062cdffe","counts":
 "Croatia":"adm0:hrv",
 "Croton":"pl:q13526919",
 "Crustumerium":"pl:q1142110",
+"Ctesiphon":"pl:q192541",
 "Cuba":"adm0:cub",
 "Cueva_de_las_Manos":"pl:q223385",
 "Cumae":"pl:q243456",
@@ -1718,6 +1719,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a36cadea062cdffe","counts":
 "Yerevan":"city:1159151119",
 "Yinchuan":"city:1159150889",
 "Yinxu":"pl:q464904",
+"Yokohama":"city:1159147167",
 "York":"pl:q42462",
 "Yoshkar-Ola":"city:1159137563",
 "Ypres":"pl:q102728",
@@ -2250,6 +2252,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a36cadea062cdffe","counts":
 "Cross-in-square":[30.523,50.45,"coord",0,0,0],
 "Croton":[17.127,39.081,"site",0,0,0],
 "Crustumerium":[12.548,42.013,"site",0,0,0],
+"Ctesiphon":[44.581,33.094,"site",0,0,0],
 "Cuba":[-77.98,21.33,"country","adm0:cub",0,6.81,-84.95,19.83,-74.14,23.22],
 "Cueva_de_las_Manos":[-70.667,-47.15,"site",0,0,0],
 "Cumae":[14.054,40.849,"site",0,0,0],
@@ -4333,6 +4336,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a36cadea062cdffe","counts":
 "Yerevan":[44.512,40.183,"capital",0,0,0],
 "Yinchuan":[106.271,38.47,"town",0,0,0],
 "Yinxu":[114.319,36.123,"site",0,0,0],
+"Yokohama":[139.602,35.431,"city",0,0,0],
 "York":[-1.083,53.95,"city",0,0,0],
 "Yoshkar-Ola":[47.875,56.635,"town",0,0,0],
 "Ypres":[2.885,50.851,"city",0,0,0],

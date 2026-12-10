@@ -15081,7 +15081,21 @@ window.GLOSSARY = {
 "Ganghwa_Island": "",
 "Proso_millet": "",
 "Ukikunden_site": "",
-"Xianren_Cave": ""
+"Xianren_Cave": "",
+"Amitābha": "",
+"Azuma_Kagami": "",
+"Ctesiphon": "",
+"Dacia": "",
+"Demophilus_of_Thespiae": "",
+"Honorius": "",
+"Hydarnes_the_Younger": "",
+"Locris": "",
+"Malians_(Greek_tribe)": "",
+"National_Treasure_(Japan)": "",
+"Richard_Whately": "",
+"Sukhavati": "",
+"Yokohama": "",
+"Yūten": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22271,7 +22285,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Octavia_the_Younger": "69 – 11 or 10 BCE",
 "Ptolemy_XIV_Philopator": "c. 59 – 44 BCE",
 "Anna_Murray_Douglass": "c. 1813–1882",
-"President_of_Russia": "1991–"
+"President_of_Russia": "1991–",
+"Azuma_Kagami": "covers 1180–1266",
+"Dacia": "Roman province 106 – c. 275 CE",
+"Honorius": "384–423",
+"National_Treasure_(Japan)": "law of 1950",
+"Richard_Whately": "1787–1863",
+"Yokohama": "port opened 1859",
+"Yūten": "1637–1718"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32457,7 +32478,18 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Proso_millet": ["broomcorn millet","proso millet","common millet"],
 "Ukikunden_site": ["Ukikunden"],
 "Xianren_Cave": ["Xianrendong Cave","Xianrendong"],
-"Phocis": ["Phocian","Phocians"]
+"Phocis": ["Phocian","Phocians"],
+"Amitābha": ["Amida","Amitabha","Amida Buddha"],
+"Azuma_Kagami": ["Azuma kagami","Azumakagami"],
+"Dacia": ["Dacian","Dacians"],
+"Honorius": ["Emperor Honorius"],
+"Hydarnes_the_Younger": ["Hydarnes","Hydarnes II"],
+"Locris": ["Locrian","Locrians"],
+"Malians_(Greek_tribe)": ["Malis"],
+"National_Treasure_(Japan)": ["National Treasure of Japan","National Treasures of Japan"],
+"Richard_Whately": ["Archbishop Whately"],
+"Sukhavati": ["Western Pure Land","Pure Land of the West"],
+"Yūten": ["Yuten"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -47876,7 +47908,21 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ganghwa_Island": ["korea","island","goryeo","joseon","mongol invasions","geography"],
 "Proso_millet": ["agriculture","crops","neolithic","china","prehistory"],
 "Ukikunden_site": ["archaeology","japan","yayoi","rice","agriculture","prehistory"],
-"Xianren_Cave": ["archaeology","pottery","china","prehistory","palaeolithic"]
+"Xianren_Cave": ["archaeology","pottery","china","prehistory","palaeolithic"],
+"Amitābha": ["buddhism","religion","japan","china","india"],
+"Azuma_Kagami": ["japan","history","chronicle","kamakura period","literature"],
+"Ctesiphon": ["parthia","sasanian empire","persia","mesopotamia","city"],
+"Dacia": ["ancient rome","geography","balkans","romania"],
+"Demophilus_of_Thespiae": ["ancient greece","persian wars","military"],
+"Honorius": ["ancient rome","emperor","late antiquity"],
+"Hydarnes_the_Younger": ["persia","achaemenid empire","persian wars","military"],
+"Locris": ["ancient greece","geography","persian wars"],
+"Malians_(Greek_tribe)": ["ancient greece","geography","persian wars"],
+"National_Treasure_(Japan)": ["japan","culture","heritage","art","law"],
+"Richard_Whately": ["logic","philosophy","religion","ireland","19th century"],
+"Sukhavati": ["buddhism","religion","japan","china"],
+"Yokohama": ["japan","city","port","trade","meiji"],
+"Yūten": ["buddhism","japan","edo period","religion"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
