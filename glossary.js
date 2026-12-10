@@ -14662,7 +14662,20 @@ window.GLOSSARY = {
 "Frederick_Hamilton-Temple-Blackwood,_1st_Marquess_of_Dufferin_and_Ava": "",
 "Gokuldas_Tejpal_Sanskrit_College": "",
 "Pune": "",
-"Womesh_Chunder_Bonnerjee": ""
+"Womesh_Chunder_Bonnerjee": "",
+"Archaeopteryx": "",
+"Kulindadromeus": "",
+"Megalosauroidea": "",
+"Pennaraptora": "",
+"Permian": "",
+"Sciurumimus": "",
+"Sinosauropteryx": "",
+"Hypnosis": "",
+"ICD-11": "",
+"International_Association_for_the_Study_of_Pain": "",
+"SCN9A": "",
+"JPL_Small-Body_Database": "",
+"Vera_C._Rubin_Observatory": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21743,7 +21756,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Securities_Exchange_Act_of_1934": "1934",
 "Fujiwara_no_Yoshifusa": "804–872",
 "Allan_Octavian_Hume": "1829–1912",
-"Frederick_Hamilton-Temple-Blackwood,_1st_Marquess_of_Dufferin_and_Ava": "1826–1902"
+"Frederick_Hamilton-Temple-Blackwood,_1st_Marquess_of_Dufferin_and_Ava": "1826–1902",
+"Permian": "c. 298.9 – 251.9 million years ago",
+"Sciurumimus": "2012",
+"ICD-11": "2019"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31648,7 +31664,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Frederick_Hamilton-Temple-Blackwood,_1st_Marquess_of_Dufferin_and_Ava": ["Lord Dufferin"],
 "Gokuldas_Tejpal_Sanskrit_College": ["Goculdas Tejpal Sanskrit College"],
 "Pune": ["Poona"],
-"Womesh_Chunder_Bonnerjee": ["W. C. Bonnerjee"]
+"Womesh_Chunder_Bonnerjee": ["W. C. Bonnerjee"],
+"Megalosauroidea": ["megalosauroid"],
+"Pennaraptora": ["pennaraptoran"],
+"Hypnosis": ["hypnotism","hypnotic suggestion"],
+"International_Association_for_the_Study_of_Pain": ["IASP"],
+"SCN9A": ["NaV1.7"],
+"JPL_Small-Body_Database": ["Small-Body Database"],
+"Vera_C._Rubin_Observatory": ["Vera Rubin Observatory","Rubin Observatory"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46645,7 +46668,20 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Frederick_Hamilton-Temple-Blackwood,_1st_Marquess_of_Dufferin_and_Ava": ["person","politics","diplomacy","history","india","canada","britain"],
 "Gokuldas_Tejpal_Sanskrit_College": ["building","institution","education","history","india"],
 "Pune": ["city","place","geography","history","india"],
-"Womesh_Chunder_Bonnerjee": ["person","law","politics","history","india","nationalism"]
+"Womesh_Chunder_Bonnerjee": ["person","law","politics","history","india","nationalism"],
+"Archaeopteryx": ["animal","dinosaurs","palaeontology","birds","evolution"],
+"Kulindadromeus": ["animal","dinosaurs","palaeontology","siberia","russia"],
+"Megalosauroidea": ["animal","dinosaurs","palaeontology","taxonomy"],
+"Pennaraptora": ["animal","dinosaurs","palaeontology","taxonomy","birds"],
+"Permian": ["era","science","geology","palaeontology","deep time"],
+"Sciurumimus": ["animal","dinosaurs","palaeontology","germany"],
+"Sinosauropteryx": ["animal","dinosaurs","palaeontology","china"],
+"Hypnosis": ["practice","science","psychology","medicine"],
+"ICD-11": ["text","medicine","health","statistics"],
+"International_Association_for_the_Study_of_Pain": ["institution","science","medicine","pain"],
+"SCN9A": ["concept","science","genetics","pain","neuroscience"],
+"JPL_Small-Body_Database": ["text","science","astronomy","asteroids"],
+"Vera_C._Rubin_Observatory": ["institution","science","astronomy","telescope"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
