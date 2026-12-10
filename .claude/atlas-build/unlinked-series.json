@@ -34,6 +34,10 @@
     "gordyene": { "label": "Kingdom of Gordyene", "cliopatria": ["Kingdom of Gordyene"], "unlinked": true, "by": "atlas year audit 100 CE" },
     "adiabene": { "label": "Kingdom of Adiabene", "cliopatria": ["Kingdom of Adiabene"], "unlinked": true, "by": "atlas year audit 100 CE" },
     "byeonhan_confederacy": { "label": "Byeonhan", "cliopatria": ["Byeonhan"], "unlinked": true, "by": "atlas year audit 100 CE" },
-    "teotihuacan": { "label": "Teotihuacan", "cliopatria": ["Teotihuacan"], "unlinked": true, "by": "atlas year audit 100 CE" }
+    "teotihuacan": { "label": "Teotihuacan", "cliopatria": ["Teotihuacan"], "unlinked": true, "by": "atlas year audit 100 CE" },
+    "western_regions": { "label": "Protectorate of the Western Regions", "cliopatria": ["Protectorate of the Western Regions"], "unlinked": true, "by": "atlas year audit 200 CE" },
+    "sabaeans": { "label": "Sabaeans", "cliopatria": ["Sabaeans"], "unlinked": true, "by": "atlas year audit 200 CE" },
+    "norse": { "label": "Norse", "cliopatria": ["Norse"], "unlinked": true, "by": "atlas year audit 200 CE" },
+    "burgundians": { "label": "Burgundians", "cliopatria": ["Burgundians"], "unlinked": true, "by": "atlas year audit 200 CE" }
   }
 }

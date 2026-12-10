@@ -7,7 +7,7 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-10T07:26:05.256Z",
+ "generated": "2026-12-10T09:43:11.654Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
  "filesRead": 690,
  "sources": [
@@ -164,9 +164,45 @@ window.ATLAS_CREDITS = {
        "doc": "docs/atlas-v2-border-audit.md §8"
       },
       {
+       "series": "han",
+       "date": "2026-12-10",
+       "what": "Han dynasty, 197–206 CE: Cliopatria's row \"Cao Cao\" (197–206) — the Central Plain round Xu (Xuchang), Luoyang and the Yellow River — is added to the Han rows of the same years.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "han",
+       "date": "2026-12-10",
+       "what": "Han dynasty, 207–214 CE: Cliopatria's row \"Cao Cao\" (207–214) — the Central Plain round Xu (Xuchang), Luoyang and the Yellow River — is added to the Han rows of the same years.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "han",
+       "date": "2026-12-10",
+       "what": "Han dynasty, 215–223 CE: Cliopatria's row \"Cao Cao\" (215–223) — the Central Plain round Xu (Xuchang), Luoyang and the Yellow River — is added to the Han rows of the same years.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
        "series": "rome",
        "date": "2026-12-10",
        "what": "Roman Empire, 78–113 CE: the part of Cliopatria's Osroene row (78–113) that lies west of the Euphrates round Samosata, the capital of Commagene, is added to the Empire's rows; where the two overlap it is the Empire's.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "rome",
+       "date": "2026-12-10",
+       "what": "Roman Empire, 184–206 CE: the part of Cliopatria's Osroene row (184–206) that lies west of the Euphrates round Samosata is added to the Empire's rows; where the two overlap it is the Empire's.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "rome",
+       "date": "2026-12-10",
+       "what": "Roman Empire, 117–206 CE: the frontier zone south of the Tell and of Tripolitania that both AWMC extents (117 and 200 CE) draw as Roman and Cliopatria leaves out — the forts of Gemellae, Castellum Dimmidi and Gholaia (Bu Njem) and the pre-desert to AWMC's line — is added to the Empire's rows.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "rome",
+       "date": "2026-12-10",
+       "what": "Roman Empire, 197–206 CE: Severus's province of Mesopotamia — the land both AWMC extents (117 and 200 CE) draw as Roman between Osroene and the Tigris, round Nisibis and Singara, less Cliopatria's own Osroene, Armenia and Gordyene rows — is added to the Empire's row; where it overlaps Cliopatria's 'Adiabene' and Parthian rows it is the Empire's.",
        "doc": "docs/atlas-v2-border-audit.md §8"
       }
      ],
