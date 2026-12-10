@@ -1404,7 +1404,7 @@
         confirmEl.addEventListener("click", commit);
         clearEl.addEventListener("click", () => { clearPick(); win.schedule(); });
         board.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); if (pick && !confirmEl.hidden) commit(); else if (!pick) tapAt({ clientX: board.getBoundingClientRect().left + board.clientWidth / 2, clientY: board.getBoundingClientRect().top + board.clientHeight / 2 }); } });
-        mgEl.hidden = false; showRound();
+        mgEl.hidden = false; verifyAreas(); showRound();
       });
     }).catch(() => { if (!disposed) fail(); });
     new MutationObserver(() => { if (!root.isConnected) { disposed = true; if (win) win.stop(); } }).observe(document.body, { childList: true, subtree: true });
@@ -1476,22 +1476,31 @@
       namedNow = out;
       ctx.restore();
     }
+    /* every area round of the day is checked once (fi2AreaSound), in order, from the deal on — in the background while round 1 is played — and an unsound one is replaced by
+       the next area of the seeded order (checked in turn); a round is shown only once it is `sound`, so a replacement never swaps a question in front of the reader */
+    let areaCheck = null;
+    function verifyAreas() {
+      let chain = Promise.resolve();
+      rounds.forEach((r0, i) => {
+        if (r0.kind !== "area") return;
+        const chk = () => { const r = rounds[i]; if (!r || r.sound || disposed) return; return fi2AreaSound(hubRef, r).then((ok) => {
+          if (disposed) return; if (ok) { r.sound = true; return; }
+          const alt = rounds.spare && rounds.spare(); if (!alt) { r.sound = true; return; }   // nothing left to deal: keep it rather than lose the round
+          rounds[i] = alt; return chk();
+        }); };
+        chain = chain.then(chk);
+      });
+      return (areaCheck = chain.catch(() => { rounds.forEach((r) => { if (r.kind === "area") r.sound = true; }); }));
+    }
     // ---- the game (rules, scoring and wording as v1's) ----
     function clearPick() { pick = null; pickPin = null; marks = marks.filter((m) => !m.pick); confirmEl.hidden = true; clearEl.hidden = true; }
     function showRound() {
       const r = rounds[ri];
-      if (r.kind === "area" && !r.sound) {   // checked once, before its question is shown (fi2AreaSound); a replacement is checked in turn
+      if (r.kind === "area" && !r.sound) {   // its check (verifyAreas, begun at the deal) has not answered yet: the veil until it does
         tries = 0; lock = true; marks = []; pin = null; shown = null; named = null; namedNow = []; clearPick(); fbEl.hidden = true; nextEl.hidden = true;
         roundEl.textContent = "Round " + (ri + 1) + " / " + rounds.length; scoreEl.textContent = found + " found"; qEl.textContent = "…";
         fly(15, 20, 1); startWait("Drawing the world of " + fi2Year(r.shown) + "…"); win.schedule();
-        const my = ri;
-        fi2AreaSound(hubRef, r).then((ok) => {
-          if (disposed || ri !== my || rounds[ri] !== r) return;
-          if (ok) { r.sound = true; showRound(); return; }
-          const alt = rounds.spare && rounds.spare();
-          if (alt) rounds[ri] = alt; else r.sound = true;   // nothing left to deal: keep it rather than lose the round
-          showRound();
-        });
+        const my = ri; (areaCheck || Promise.resolve()).then(() => (rounds[my] === r && r.sound ? null : verifyAreas())).then(() => { if (!disposed && ri === my) showRound(); });   // verifyAreas marks every area round sound or replaces it, so this ends
         return;
       }
       tries = 0; lock = false; pulse = null; marks = []; pin = null; shown = null; named = null; namedNow = []; clearPick();
