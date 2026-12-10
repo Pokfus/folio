@@ -14024,6 +14024,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   "igor-tale": "#57002A",
   "Avvakum Petrov": "#78061A",
   "Vasily Kliuchevsky": "#215A24",
+  /* Dec 2026, adding Jung's Psychology of the Unconscious: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1
+     on both tightest light papers, #CBC9BF and #DAD8CF), maximising the CIE76 distance from the 151 inks above. THE
+     EURIPIDES TEST: held 19 or more from the books read beside it (Freud, James, Pavlov, Ebbinghaus, Thorndike, Darwin):
+     this dark olive stands 10.6 from its nearest, Bede, 36.6 from Freud, 21.9 from Pavlov, and reads 7.21:1. */
+  "Carl Gustav Jung": "#363915",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. A scripture
@@ -19365,6 +19370,99 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       glossOff: ["Abraham", "Alfred_Jodl", "Maine", "Marcus_Antonius_Pallas", "Mora_(military_unit)", "Lyon",
         "St._Paul", "Jericho", "Anglo-Saxon_England", "Sexual_selection", "Israel", "Czech_Republic", "Turkey",
         "Sui_dynasty", "Evolution", "Taste", "Pathology", "Psychology"],
+    },
+    {
+      id: "freud-psychopathology-everyday-life",
+      title: "Psychopathology of Everyday Life",
+      subtitle: "Zur Psychopathologie des Alltagslebens",
+      author: "Sigmund Freud",
+      written: "1901",
+      year: 1901,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Brill's edition
+      glossUntil: 1914,
+      translator: "A. A. Brill",
+      edition: "Authorized English edition, with an introduction by A. A. Brill, The Macmillan Company, New York, 1914",
+      /* A LIMITED licence, as the Interpretation of Dreams': public domain in the US (1914) and wherever copyright runs
+         life + 75 or less, since Brill died in 1948. Gutenberg's ebook 67332. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where A. A. Brill's translation was published in 1914. Sigmund Freud " +
+        "died in 1939 and Brill in 1948, so it is also out of copyright in countries where copyright lasts for the " +
+        "author's life plus seventy-five years or less. The text is Project Gutenberg's transcription of the 1914 " +
+        "edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/67332",
+      /* NO `origLang`: Brill translated the fourth German edition (1912), and no German text of it is on de.wikisource
+         to pair. Freud's twelve chapters, whose Roman numeral opens each title. No `parts`. */
+      chapterWord: "Chapter",
+      count: 12,
+      total: 12,
+    },
+    {
+      id: "freud-general-introduction",
+      title: "A General Introduction to Psychoanalysis",
+      subtitle: "Vorlesungen zur Einführung in die Psychoanalyse",
+      author: "Sigmund Freud",
+      written: "1915–1917",
+      year: 1915,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      // the last year the TEXT may name: the translation's
+      glossUntil: 1920,
+      /* NO `translator`: the book names none; G. Stanley Hall wrote its Preface. */
+      edition: "Authorized translation, with a preface by G. Stanley Hall, Horace Liveright, New York, 1920",
+      /* Public domain in the US (1920); the translator is anonymous, so nothing is claimed elsewhere. Gutenberg's
+         ebook 38219. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where this translation was published in 1920. Sigmund Freud died in " +
+        "1939; the translator is not named in the book, so the translation is not claimed to be out of copyright " +
+        "elsewhere. The text is Project Gutenberg's transcription of the 1920 edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/38219",
+      /* NO `origLang`. Twenty-eight lectures in Freud's three Parts, the Roman numeral opening each title. */
+      chapterWord: "Lecture",
+      count: 28,
+      total: 28,
+      parts: [
+        { n: 1, label: "Part One", note: "4 lectures — the psychology of errors" },
+        { n: 2, label: "Part Two", note: "11 lectures — the dream" },
+        { n: 3, label: "Part Three", note: "13 lectures — the general theory of the neuroses" },
+      ],
+    },
+    {
+      id: "jung-psychology-of-the-unconscious",
+      title: "Psychology of the Unconscious",
+      subtitle: "Wandlungen und Symbole der Libido",
+      author: "Carl Gustav Jung",
+      written: "1911–1912",
+      year: 1911,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      // the last year the TEXT may name: the translation's
+      glossUntil: 1916,
+      translator: "Beatrice M. Hinkle",
+      edition: "Authorized translation, with introduction, by Beatrice M. Hinkle, Moffat, Yard and Company, New York, 1916",
+      /* Public domain in the US (1916) only: Jung died in 1961. Gutenberg's ebook 65903. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where Beatrice M. Hinkle's translation was published in 1916. Carl " +
+        "Gustav Jung died in 1961, so the book is not claimed to be out of copyright elsewhere. The text is Project " +
+        "Gutenberg's transcription of the 1916 edition.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/65903",
+      /* NO `origLang`. Fourteen sections — Jung's Author's Note, the Introduction to Part I and the twelve chapters,
+         whose numbers restart in Part II — so a tab's number is not the chapter's (Kropotkin's arrangement). */
+      chapterWord: "Section",
+      count: 14,
+      total: 14,
+      parts: [
+        { n: 1, label: "Author's Note" },
+        { n: 2, label: "Part I", note: "the Introduction and 4 chapters — Miss Miller's phantasies" },
+        { n: 3, label: "Part II", note: "8 chapters — the libido, the hero, the mother and the sacrifice" },
+      ],
     },
     {
       id: "franklin-autobiography",

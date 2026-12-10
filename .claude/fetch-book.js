@@ -25038,6 +25038,104 @@ const BOOKS = {
     ],
     minChars: 3000,
   },
+  "freud-general-introduction": {
+    title: "A General Introduction to Psychoanalysis",
+    subtitle: "Vorlesungen zur Einführung in die Psychoanalyse",
+    author: "Sigmund Freud",
+    /* NO `translator`: the book names none — its title page reads "Authorized translation with a preface by G.
+       Stanley Hall", and Hall wrote the Preface, not the translation. Not guessed. */
+    edition: "Authorized translation, with a preface by G. Stanley Hall, Horace Liveright, New York, 1920",
+    /* Freud gave the lectures at the University of Vienna in the winters of 1915–16 and 1916–17 and published them in
+       three parts, 1916–1917. `year` is the earliest year `written` states. */
+    written: "1915–1917",
+    year: 1915,
+    /* ---------- THE LICENCE ----------
+       Freud died in 1939, so his German text is out of copyright wherever the term is life plus eighty or less. The
+       translation was published in New York in 1920, before 1931, so it is public domain in the United States; the
+       translator is not named and G. Stanley Hall, who wrote the Preface (left out here), died in 1924. An anonymous
+       translation's term elsewhere runs from publication, so the rights box claims the United States and no more.
+       THE SOURCE IS PROJECT GUTENBERG EBOOK 38219 (2012), a transcription of the Liveright printing of 1920; its
+       transcriber corrected 17 typographical errors and lists each, and they stand as corrected. Wikisource
+       transcludes only the first three lectures (looked for, Dec 2026). */
+    rights:
+      "Public domain in the United States, where this translation was published in 1920. Sigmund Freud died in " +
+      "1939; the translator is not named in the book, so the translation is not claimed to be out of copyright " +
+      "elsewhere. The text is Project Gutenberg's transcription of the 1920 edition.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/38219",
+    urls: ["https://www.gutenberg.org/cache/epub/38219/pg38219-images.html"],
+    layout: "pgchapters",
+    /* the file's heads, notes, drop caps, verse tables and diagram are reshaped into James's form first — see `gipPrep` */
+    prep: "gip",
+    chapterHead: /<h5 id="GIP_([IVXL]+)">/,
+    /* THE FRONT MATTER — chapter 0. Every claim about the content was checked against this text (the audience
+       addressed as ladies and gentlemen and as students of medicine, the three Parts, repression, the
+       Oedipus-complex, narcism, transference, the diagram in lecture XXII); the history is the one every account gives. */
+    about: [
+      "<b>A General Introduction to Psychoanalysis</b> is Sigmund Freud's own account of psychoanalysis for " +
+        "beginners: twenty-eight lectures he gave at the University of Vienna in the winters of 1915–16 and 1916–17, " +
+        "to an audience he addresses as <i>ladies and gentlemen</i> and assumes knows nothing of the subject. He " +
+        "builds the theory from the ground up, moving from what every listener has experienced to what only the " +
+        "consulting room shows.",
+      "Part One (lectures I–IV) takes the slips and errors of ordinary life and shows that they have a meaning. " +
+        "Part Two (V–XV) turns to dreams — the manifest dream and the latent thoughts behind it, the dream censor, " +
+        "symbolism, the dream-work, the dreams of children and the wish a dream fulfils. Part Three (XVI–XXVIII), " +
+        "the longest, is a general theory of the neuroses: the meaning of symptoms, the unconscious, resistance and " +
+        "<i>repression</i>, the sexual life of man and the development of the libido, the Oedipus-complex, anxiety, " +
+        "the libido theory and narcism, and, in the last two lectures, transference and the work of analytic therapy.",
+      "Freud published the lectures in Vienna in three parts in 1916 and 1917, as <i>Vorlesungen zur Einführung " +
+        "in die Psychoanalyse</i>. They were the most complete statement of his ideas to that date and became the " +
+        "usual way into them; he added a further series, the <i>New Introductory Lectures</i>, in 1933.",
+      "This is the first English translation, published by Horace Liveright in New York in 1920 with a preface by " +
+        "G. Stanley Hall, the president of Clark University, where Freud had lectured in 1909. The translator is not " +
+        "named; the copyright was entered in the name of Edward L. Bernays, Freud's nephew. A British translation by " +
+        "Joan Riviere followed in 1922, and the version now usually read is James Strachey's <i>Introductory " +
+        "Lectures on Psycho-Analysis</i>, in the Standard Edition.",
+      "The text here gives the twenty-eight lectures in their three Parts, with Freud's footnotes and the " +
+        "translator's in the notes under each lecture. The verse the lectures quote, set in the edition in tables, is " +
+        "given as verse; the one diagram, of the causes of a neurosis in lecture XXII, is written out on two lines. " +
+        "Not included: the frontispiece (Schwind's <i>The Dream of the Prisoner</i>, which lecture VIII discusses), the " +
+        "title page, Hall's Preface, the contents and the index.",
+    ],
+    chapterWord: "Lecture",
+    chapters: Array.from({ length: 28 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "Part One: The Psychology of Errors", from: 1, to: 4 },
+      { n: 2, label: "Part Two: The Dream", from: 5, to: 15 },
+      { n: 3, label: "Part Three: General Theory of the Neuroses", from: 16, to: 28 },
+    ],
+    titleOf: (n) => [null,
+      "I. Introduction",
+      "II. The Psychology of Errors",
+      "III. The Psychology of Errors (Continued)",
+      "IV. The Psychology of Errors (Conclusion)",
+      "V. Difficulties and Preliminary Approach",
+      "VI. Hypothesis and Technique of Interpretation",
+      "VII. Manifest Dream Content and Latent Dream Thought",
+      "VIII. Dreams of Childhood",
+      "IX. The Dream Censor",
+      "X. Symbolism in the Dream",
+      "XI. The Dream-Work",
+      "XII. Analyses of Sample Dreams",
+      "XIII. Archaic Remnants and Infantilism in the Dream",
+      "XIV. Wish Fulfillment",
+      "XV. Doubtful Points and Criticism",
+      "XVI. Psychoanalysis and Psychiatry",
+      "XVII. The Meaning of the Symptoms",
+      "XVIII. Traumatic Fixation—the Unconscious",
+      "XIX. Resistance and Suppression",
+      "XX. The Sexual Life of Man",
+      "XXI. Development of the Libido and Sexual Organizations",
+      "XXII. Theories of Development and Regression—Etiology",
+      "XXIII. The Development of the Symptoms",
+      "XXIV. Ordinary Nervousness",
+      "XXV. Fear and Anxiety",
+      "XXVI. The Libido Theory and Narcism",
+      "XXVII. Transference",
+      "XXVIII. Analytical Therapy",
+    ][n],
+    minChars: 3000,
+  },
   "freud-interpretation-of-dreams": {
     title: "The Interpretation of Dreams",
     subtitle: "Die Traumdeutung",
@@ -25169,6 +25267,83 @@ const BOOKS = {
     // the shortest, the Literary Index, is about 12,000 characters of text
     minChars: 3000,
   },
+  "freud-psychopathology-everyday-life": {
+    title: "Psychopathology of Everyday Life",
+    subtitle: "Zur Psychopathologie des Alltagslebens",
+    author: "Sigmund Freud",
+    translator: "A. A. Brill",
+    edition: "Authorized English edition, with an introduction by A. A. Brill, The Macmillan Company, New York, 1914",
+    /* Printed in two parts in the Monatsschrift für Psychiatrie und Neurologie in 1901 and as a book in 1904; Brill translated the fourth German edition, of 1912 (his
+       Introduction: "This translation is made of the fourth German edition"). `year` is the earliest year. */
+    written: "1901",
+    year: 1901,
+    /* ---------- THE LICENCE ----------
+       Freud died in London in 1939. Brill's translation was published in New York in 1914, before 1931, so it is
+       public domain in the United States. Brill died in 1948, so the translation is out of copyright where the term
+       is the translator's life plus seventy-five years or less, NOT yet where it is life plus eighty — the rights box
+       says so, as the Interpretation of Dreams' does. THE SOURCE IS PROJECT GUTENBERG EBOOK 67332 (2022), a
+       proofread transcription of the Macmillan printing of 1914. Wikisource has the scan, proofread, but transcludes
+       only the Introduction and four chapters (looked for, Dec 2026). */
+    rights:
+      "Public domain in the United States, where A. A. Brill's translation was published in 1914. Sigmund Freud " +
+      "died in 1939 and Brill in 1948, so it is also out of copyright in countries where copyright lasts for the " +
+      "author's life plus seventy-five years or less. The text is Project Gutenberg's transcription of the 1914 " +
+      "edition.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/67332",
+    urls: ["https://www.gutenberg.org/cache/epub/67332/pg67332-images.html"],
+    layout: "pgchapters",
+    /* the file's rules, heads, notes, page marks, quotations and verse are reshaped into James's form first — see `pelPrep` */
+    prep: "pel",
+    chapterHead: /<h5 id="PEL_([IVX]+)">/,
+    /* THE FRONT MATTER — chapter 0. Every claim about the content was checked against this text (Signorelli, Botticelli
+       and Boltraffio, Orvieto and Herzegovina, the young man's aliquis, the principle opening chapter XII, Brill's
+       substitutions in his Introduction); the publishing history is the one every account gives. */
+    about: [
+      "<b>Psychopathology of Everyday Life</b> argues that the small failures of ordinary life are not accidents. " +
+        "Forgetting a name or an intention, a slip of the tongue or of the pen, a misreading, a mislaid object, a " +
+        "clumsy or apparently chance action: Sigmund Freud's claim, set down as a principle at the opening of the " +
+        "last chapter, is that such acts <i>prove to be well motivated when subjected to the psychoanalytic " +
+        "investigation</i>. Each is the work of a thought or wish the person has pushed out of mind, which finds its " +
+        "way out in the mistake.",
+      "The book opens with the case that started it: Freud's own failure, on a journey into Herzegovina, to recall " +
+        "the name of Signorelli, the painter of the frescoes of the Last Judgment at Orvieto, and the two wrong names, " +
+        "Botticelli and Boltraffio, that came to him instead (chapter I). Chapter II follows a young man's forgetting " +
+        "of the word <i>aliquis</i> in a line of Virgil. The chapters after it take in turn the forgetting of names " +
+        "and of the order of words, childhood memories that stand in for others (<i>concealing memories</i>), " +
+        "mistakes in speech, in reading and in writing, the forgetting of impressions and resolutions, erroneously " +
+        "carried-out actions, symptomatic and chance actions, errors, and faulty acts in combination. Chapter XII " +
+        "draws the conclusion — that such acts are determined — and turns to chance and superstitious belief.",
+      "Freud first printed the study in a journal of psychiatry and neurology in 1901 and as a book in 1904, and " +
+        "went on adding examples, his own and his colleagues', through edition after edition; Brill's introduction " +
+        "calls it the most popular of his works.",
+      "This is the first English translation, by A. A. Brill, published in New York in 1914 and made from the " +
+        "fourth German edition, of 1912. Brill says in his introduction that he followed the text strictly but " +
+        "sometimes had to change or replace one of Freud's examples with one an English-speaking reader could " +
+        "follow, so a few of the cases here are his. The translation now usually read is Alan Tyson's, of 1960, " +
+        "in the Standard Edition.",
+      "The text here gives the twelve chapters, with the headed sections inside some of them, and Freud's " +
+        "footnotes in the notes under each chapter. Not included: the title page, Brill's Introduction, the " +
+        "contents, the diagram of the Signorelli example in chapter I and the index.",
+    ],
+    chapterWord: "Chapter",
+    chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    titleOf: (n) => [null,
+      "I. Forgetting of Proper Names",
+      "II. Forgetting of Foreign Words",
+      "III. Forgetting of Names and Order of Words",
+      "IV. Childhood and Concealing Memories",
+      "V. Mistakes in Speech",
+      "VI. Mistakes in Reading and Writing",
+      "VII. Forgetting of Impressions and Resolutions",
+      "VIII. Erroneously Carried-Out Actions",
+      "IX. Symptomatic and Chance Actions",
+      "X. Errors",
+      "XI. Combined Faulty Acts",
+      "XII. Determinism—Chance—and Superstitious Beliefs",
+    ][n],
+    minChars: 3000,
+  },
   "ebbinghaus-memory": {
     title: "Memory",
     subtitle: "A Contribution to Experimental Psychology",
@@ -25240,6 +25415,90 @@ const BOOKS = {
       "IX. Retention as a Function of the Order of Succession of the Members of the Series",
     ][n],
     minChars: 3000,
+  },
+  "jung-psychology-of-the-unconscious": {
+    title: "Psychology of the Unconscious",
+    subtitle: "Wandlungen und Symbole der Libido",
+    author: "Carl Gustav Jung",
+    translator: "Beatrice M. Hinkle",
+    edition: "Authorized translation, with introduction, by Beatrice M. Hinkle, Moffat, Yard and Company, New York, 1916",
+    /* Published in two parts in the Jahrbuch für psychoanalytische und psychopathologische Forschungen in 1911 and
+       1912, and as a book in 1912. `year` is the earliest year `written` states. */
+    written: "1911–1912",
+    year: 1911,
+    /* ---------- THE LICENCE ----------
+       Jung died in 1961 and Hinkle in 1953 (Wikisource's licence box on the work: PD/US 1961 for the original, PD/US
+       1953 for the translation). The translation was published in New York in 1916, before 1931, so it is public
+       domain in the United States; Jung's own text is in copyright where the term is his life plus seventy until the
+       end of 2031, so the rights box claims the United States only. THE SOURCE IS PROJECT GUTENBERG EBOOK 65903
+       (2021), a transcription of the Moffat, Yard printing of 1916; its transcriber's corrections stand. Wikisource
+       transcludes only the front matter (looked for, Dec 2026). */
+    rights:
+      "Public domain in the United States, where Beatrice M. Hinkle's translation was published in 1916. Carl " +
+      "Gustav Jung died in 1961, so the book is not claimed to be out of copyright elsewhere. The text is Project " +
+      "Gutenberg's transcription of the 1916 edition.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/65903",
+    urls: ["https://www.gutenberg.org/cache/epub/65903/pg65903-images.html"],
+    layout: "pgchapters",
+    /* the file's heads, notes, page marks, verse and pictures are reshaped into James's form first — see `jungPrep` */
+    prep: "jung",
+    chapterHead: /<h5 id="JUNG_([IVXL]+)">/,
+    /* THE FRONT MATTER — chapter 0. Every claim about the content was checked against this text (Miss Frank
+       Miller and her article in the Archives de Psychologie of 1906, the Hymn of Creation, the Song of the Moth,
+       Chiwantopel and Hiawatha, the two kinds of thinking, "psychic energy" replaced by "libido" in Part II,
+       chapter II); the history is the one every account gives. */
+    about: [
+      "<b>Psychology of the Unconscious</b> takes as its material a few pages by a young American woman, Miss Frank " +
+        "Miller, printed in the <i>Archives de Psychologie</i> in 1906: a hymn that came to her in a dream, a " +
+        "poem of a moth and the sun, and a drama, <i>Chiwantopel</i>, that came to her as she was falling asleep. Carl Gustav Jung " +
+        "reads them as a psychiatrist reads a patient's fantasies, and follows their images — the sun, the hero, the " +
+        "mother, rebirth and sacrifice — out through the myths and religions of many peoples, from the Mithraic " +
+        "mysteries to Longfellow's <i>Hiawatha</i>.",
+      "Part I sets out the method. Its first chapter distinguishes <i>two kinds of thinking</i>: directed " +
+        "thinking, in words and adapted to reality, and dream or phantasy thinking, which Jung finds alike in the " +
+        "dream, the child and the thought of antiquity; the next three read Miss Miller's experiences, the Hymn of " +
+        "Creation and the Song of the Moth. Part II widens the idea of the libido: no longer the sexual drive alone, " +
+        "as Freud had defined it, but psychic energy in general, transformed into the symbols of the hero who " +
+        "struggles to be free of the mother, is reborn and sacrifices himself.",
+      "Jung was born in 1875 in Switzerland and worked as a psychiatrist at the Burghölzli clinic in Zurich. For " +
+        "some years he was Freud's closest ally and the first president of the International Psychoanalytical " +
+        "Association. The book appeared in two parts in 1911 and 1912 as <i>Wandlungen und Symbole der Libido</i>, " +
+        "and its widened libido was the break between them: within two years Jung had left the psychoanalytic " +
+        "movement to found his own analytical psychology. He rewrote the book in 1952 as <i>Symbols of " +
+        "Transformation</i>, and died in 1961.",
+      "This is the first English translation, by Beatrice M. Hinkle, an American psychiatrist, published in New " +
+        "York in 1916.",
+      "The text here gives Jung's Author's Note, the Introduction and the four chapters of Part I and the eight of " +
+        "Part II, with his notes (printed together at the end of the book) under each chapter; a note he set on one " +
+        "of his own notes is given inside it, in square brackets. The verse he quotes is given as verse. Not " +
+        "included: the frontispiece, the title page, Hinkle's note and her long introduction, the contents, the " +
+        "epigraph from Guglielmo Ferrero over Part I, the illustrations and the index.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 14 }, (_, i) => i + 1),
+    parts: [
+      { n: 1, label: "Author's Note", from: 1, to: 1 },
+      { n: 2, label: "Part I", from: 2, to: 6 },
+      { n: 3, label: "Part II", from: 7, to: 14 },
+    ],
+    titleOf: (n) => [null,
+      "Author's Note",
+      "Introduction",
+      "I. Concerning the Two Kinds of Thinking",
+      "II. The Miller Phantasies",
+      "III. The Hymn of Creation",
+      "IV. The Song of the Moth",
+      "I. Aspects of the Libido",
+      "II. The Conception and the Genetic Theory of Libido",
+      "III. The Transformation of the Libido: A Possible Source of Primitive Human Discoveries",
+      "IV. The Unconscious Origin of the Hero",
+      "V. Symbolism of the Mother and of Rebirth",
+      "VI. The Battle for Deliverance from the Mother",
+      "VII. The Dual Mother Rôle",
+      "VIII. The Sacrifice",
+    ][n],
+    minChars: 1000,
   },
   "jerome-letters": {
     title: "The Letters of St. Jerome",
@@ -51421,6 +51680,322 @@ function malthusPrep(h, warn) {
 }
 
 /* ============================================================
+   FREUD'S PSYCHOPATHOLOGY OF EVERYDAY LIFE — a Gutenberg file reshaped into the `pgchapters` form   (prep: "pel")
+   ============================================================
+   Dec 2026. Gutenberg ebook 67332 (2022) is A. A. Brill's authorised translation as the Macmillan Company printed it
+   in New York in 1914 (title page: "NEW YORK / THE MACMILLAN COMPANY / 1914"). The same transcriber's shape as
+   Thorndike's file, put into the form `extractPgChapters` reads, every count checked and THROWING on a mismatch:
+   · THE RULES are `<hr class="chap x-ebookmaker-drop">` (16); the divisions read are Freud's twelve chapters. Brill's
+     Introduction, the contents, the index and the notes' own division are not chapters; the Introduction is left out
+     (it is Brill's, not Freud's), the notes are moved, the rest falls outside every `chapterHead`.
+   · A CHAPTER HEAD is an `<h2 class="nobreak" id="IV">IV</h2>` and an `<h3>` title: the numeral becomes the `<h5>`
+     `chapterHead` finds, the title the `<h4>` the reader drops (the tab names it). The heads INSIDE a chapter are
+     `<h4>` ("A. Lapses in Reading.", "Points of View.", the title over a quoted poem) and move to `<h6>`, a head the
+     reader keeps — moved FIRST, so the chapter titles' `<h4>` are not caught.
+   · THE NOTES: 83, in one FOOTNOTES division after the index, numbered across the book with bare anchors
+     (`Footnote_12`). Each goes to the foot of the division holding its first marker, in James's anchor form.
+   · THE PAGE MARKS carry an id and "[Pg 10]" (`<span class="pagenum" id="Page_10">`), which the reader's bare span
+     rule cannot see; put in its form. None falls inside a word (measured: none follows a hyphen or a letter with a
+     letter after it).
+   · THE ONE FIGURE, the diagram of the forgotten name Signorelli in chapter I, goes (the reader sets no pictures);
+     its class carries a width (`figcenter illowp100`), cut to the bare class. A QUOTATION is `<div class="blockquot">`
+     (the Wallenstein scene, twice), made a `<blockquote>`; VERSE (`poetry-container`) a quotation, a stanza to a
+     paragraph; `<span class="italic">` an `<i>`. */
+function pelPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("pel: expected " + n + " " + what + ", found " + k); };
+  const odd = [...new Set(h.match(/&[A-Za-z0-9#]+;/g) || [])].filter((e) => !/^&(?:amp|lt|gt|quot|nbsp);$/.test(e));
+  if (odd.length) warn("pel: entities the prep does not know: " + odd.join(" "));
+  want("division rules", 16, /<hr class="chap x-ebookmaker-drop">/g);
+  h = h.replace(/<hr class="chap x-ebookmaker-drop">/g, '<hr class="chap">');
+  want("page marks", 316, /<span class="pagenum" id="Page_[0-9ivxl]+">\[Pg [0-9ivxl]+\]<\/span>/g);
+  h = h.replace(/<span class="pagenum" id="Page_[0-9ivxl]+">\[Pg ([0-9ivxl]+)\]<\/span>/g, '<span class="pagenum">$1</span>');
+  /* the notes, out of their own division */
+  const fs0 = h.indexOf('<h2 class="nobreak" id="FOOTNOTES">');
+  const fs1 = h.indexOf("<h4>Transcriber’s Note</h4>");
+  if (fs0 < 0 || fs1 < fs0) throw new Error("pel: the FOOTNOTES division is not where it was");
+  const notes = [];
+  pgTakeDivs(h.slice(fs0, fs1), "footnote", (blk) => {
+    const k = /<a class="label pginternal" href="#FNanchor_(\d+)" id="Footnote_\1">\[\1\]<\/a>\s*/.exec(blk);
+    if (!k) throw new Error("pel: a note without its label: " + blk.slice(0, 80));
+    notes.push({ n: +k[1], html: blk.replace(k[0], '<a id="Footnote_' + k[1] + "_" + k[1] + '"></a><a href="#FNanchor_' +
+      k[1] + "_" + k[1] + '"><span class="label">[' + k[1] + "]</span></a>") });
+    return "";
+  });
+  if (notes.length !== 83 || notes.some((x, i) => x.n !== i + 1)) throw new Error("pel: the notes do not run 1–83");
+  h = h.slice(0, h.lastIndexOf('<hr class="chap">', fs0)) + h.slice(fs1);
+  want("note markers", 83, /<a class="fnanchor pginternal" href="#Footnote_\d+" id="FNanchor_\d+">\[\d+\]<\/a>/g);
+  h = h.replace(/<a class="fnanchor pginternal" href="#Footnote_(\d+)" id="FNanchor_\1">\[\1\]<\/a>/g,
+    (w, k) => '<a href="#Footnote_' + k + "_" + k + '" class="fnanchor">[' + k + "]</a>");
+  want("rewritten note markers", 83, /class="fnanchor">/g);
+  const ins = new Map();
+  for (const x of notes) {
+    const at = h.indexOf('href="#Footnote_' + x.n + "_" + x.n + '"');
+    if (at < 0) throw new Error("pel: note " + x.n + " is never cited");
+    const hr = h.indexOf('<hr class="chap">', at);
+    if (hr < 0) throw new Error("pel: no rule after note " + x.n + "'s marker");
+    ins.set(hr, (ins.get(hr) || "") + "\n" + x.html + "\n");
+  }
+  [...ins.keys()].sort((a, b) => b - a).forEach((at) => { h = h.slice(0, at) + ins.get(at) + h.slice(at); });
+  /* the heads: inside a chapter first, then the chapters' own */
+  want("heads inside a chapter", 6, /<h4\b[^>]*>(?!Transcriber)/g);
+  h = h.replace(/<h4\b[^>]*>(?!Transcriber)([\s\S]*?)<\/h4>/g, (w, t) => "<h6>" + t.replace(/\s+/g, " ").trim() + "</h6>");
+  want("chapter heads", 12, /<h2 class="nobreak" id="[IVX]+">[IVX]+<\/h2>\s*(?:<\/div>\s*)?<h3>[\s\S]*?<\/h3>/g);
+  h = h.replace(/<h2 class="nobreak" id="([IVX]+)">\1<\/h2>(\s*(?:<\/div>\s*)?)<h3>([\s\S]*?)<\/h3>/g,
+    (w, r, gap, t) => '<h5 id="PEL_' + r + '">' + r + ".</h5>" + gap + "<h4>" + t.replace(/\s+/g, " ").trim() + "</h4>");
+  want("rewritten chapter heads", 12, /<h5 id="PEL_[IVX]+">/g);
+  /* the figure, quotations, verse, italics */
+  want("figures", 1, /<div class="figcenter illowp\d+"/g);
+  h = h.replace(/<div class="figcenter illowp\d+"/g, '<div class="figcenter"');
+  want("quotation blocks", 2, /<div class="blockquot">/g);
+  h = pgTakeDivs(h, "blockquot", (b) => "<blockquote>" + b.replace(/^<div[^>]*>/, "").replace(/<\/div>\s*$/, "") + "</blockquote>");
+  want("verse blocks", 9, /<div class="poetry-container">/g);
+  h = pgTakeDivs(h, "poetry-container", (blk) => {
+    const st = blk.split('<div class="stanza">').slice(1);
+    const paras = st.map((s) => [...s.matchAll(/<div class="verse[^"]*">([\s\S]*?)<\/div>/g)].map((m) => m[1].replace(/\s+/g, " ").trim()).join("<br>"));
+    if (!paras.length || paras.some((p) => !p)) throw new Error("pel: a verse block with an empty stanza: " + blk.slice(0, 80));
+    return "<blockquote>" + paras.map((p) => "<p>" + p + "</p>").join("") + "</blockquote>";
+  });
+  want("verse lines left", 0, /<div class="verse/g);
+  h = h.replace(/<span class="italic">([\s\S]*?)<\/span>/g, "<i>$1</i>");
+  return h;
+}
+
+/* ============================================================
+   FREUD'S GENERAL INTRODUCTION TO PSYCHOANALYSIS — a Gutenberg file reshaped into the `pgchapters` form   (prep: "gip")
+   ============================================================
+   Dec 2026. Gutenberg ebook 38219 (2012) is the authorised translation published by Boni and Liveright's successor
+   Horace Liveright in New York in 1920, with G. Stanley Hall's Preface (title page: "HORACE LIVERIGHT / PUBLISHER NEW
+   YORK … Published, 1920"). The translator is not named in the book. An older file than Thorndike's: no rules between
+   divisions, every head an `<h2>`, the notes in one list at the end. Rewritten into the shape `extractPgChapters`
+   reads, every count checked and THROWING on a mismatch:
+   · TWENTY-EIGHT DIVISIONS, the lectures. Each `<h2>` "FIFTH LECTURE<br><br><small>…</small>" becomes the `<h5>`
+     numeral `chapterHead` finds, opened by a `<hr class="chap">`, and its small line an `<h4>` the reader drops.
+     In lectures I–IV the small line is the lecture's title; from V on it repeats the Part's name ("THE DREAM") and
+     the title follows as a `<p class="subhead">`, which also goes — the tab names the lecture. The three Part heads
+     go (the reader's `parts` name them); Hall's Preface, the contents and the index fall outside every division, and
+     the "END" under the last lecture goes.
+   · THE NOTES: 39, numbered across the book in James's own anchor form, in one list after the index. Each goes to
+     the foot of the division holding its marker; the markers (`<a class="fnanchor pginternal" href=…>`) are put in
+     the reader's attribute order.
+   · THE OPENING OF EACH LECTURE is a drop cap (`<span class="letra">O</span>NE day`) with the rest of its word in
+     capitals, and "I DO not know", "I SAID": put in ordinary case, as the other books on the shelf open. A speaker's
+     name in small capitals (O<small>CTAVIO</small>) likewise.
+   · VERSE IS SET IN TABLES (Wallenstein, Portia twice, the Tannhäuser parody, Goethe's Suleika and Hatem): each
+     becomes a quotation, a line to a line, a speaker's name opening a paragraph of his own lines. THE ONE DIAGRAM
+     (lecture XXII: the cause of the neurosis as disposition plus accident, the disposition bracketed as sexual
+     constitution plus infantile experience) is a table drawn with borders, which the tag strip would scramble; it is
+     written out on two lines, the bracket as a second equation, and the front matter says so. */
+function gipPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("gip: expected " + n + " " + what + ", found " + k); };
+  const odd = [...new Set(h.match(/&[A-Za-z0-9#]+;/g) || [])].filter((e) => !/^&(?:amp|lt|gt|quot|nbsp);$/.test(e));
+  if (odd.length) warn("gip: entities the prep does not know: " + odd.join(" "));
+  want("existing rules", 0, /<hr class="chap/g);
+  /* the notes, out of their list */
+  const fs0 = h.indexOf('<div class="footnotes">');
+  if (fs0 < 0) throw new Error("gip: no FOOTNOTES list");
+  const fs1 = pgDivEnd(h, fs0);
+  const notes = [];
+  pgTakeDivs(h.slice(fs0, fs1), "footnote", (blk) => {
+    const k = /<a id="Footnote_(\d+)_\1"><\/a><a href="#FNanchor_\1_\1" class="pginternal"><span class="label">\[\1\]<\/span><\/a>/.exec(blk);
+    if (!k) throw new Error("gip: a note without its label: " + blk.slice(0, 80));
+    notes.push({ n: +k[1], html: blk });
+    return "";
+  });
+  if (notes.length !== 39 || notes.some((x, i) => x.n !== i + 1)) throw new Error("gip: the notes do not run 1–39");
+  h = h.slice(0, fs0) + h.slice(fs1);
+  want("note markers", 39, /<a id="FNanchor_(\d+)_\1"><\/a><a class="fnanchor pginternal" href="#Footnote_\1_\1">\[\1\]<\/a>/g);
+  h = h.replace(/<a id="FNanchor_(\d+)_\1"><\/a><a class="fnanchor pginternal" href="#Footnote_\1_\1">\[\1\]<\/a>/g,
+    (w, k) => '<a href="#Footnote_' + k + "_" + k + '" class="fnanchor">[' + k + "]</a>");
+  /* the divisions: a rule before each lecture, the index and the end of the book */
+  want("lecture heads", 28, /<h2><a id="LECTURE_\d+"><\/a>[A-Z-]+ LECTURE<br><br>\s*<small>(?:[^<]|<\/?i>)+<\/small><\/h2>/g);
+  let k = 0;
+  h = h.replace(/<h2><a id="LECTURE_(\d+)"><\/a>[A-Z-]+ LECTURE<br><br>\s*<small>((?:[^<]|<\/?i>)+)<\/small><\/h2>/g, (w, n, t) => {
+    if (+n !== ++k) throw new Error("gip: lecture " + k + " is anchored LECTURE_" + n);
+    return '<hr class="chap">\n<h5 id="GIP_' + toRoman(k) + '">' + toRoman(k) + ".</h5>\n<h4>" + t.trim() + "</h4>";
+  });
+  want("lecture titles set under the head (V–XXVIII)", 24, /<\/h4>\s*<p class="subhead"><i>[^<]+<\/i><\/p>/g);
+  h = h.replace(/(<\/h4>)\s*<p class="subhead"><i>[^<]+<\/i><\/p>/g, "$1");
+  want("subheads left", 0, /class="subhead"/g);
+  want("Part heads", 3, /<h2><a id="PART_I+"><\/a>[\s\S]*?<\/h2>/g);
+  h = h.replace(/<h2><a id="PART_I+"><\/a>[\s\S]*?<\/h2>/g, "");
+  want("index heads", 1, /<h2><a id="INDEX"><\/a>INDEX<\/h2>/g);
+  h = h.replace(/<h2><a id="INDEX"><\/a>INDEX<\/h2>/, '<hr class="chap">\n$&');
+  want("END lines", 1, /<p class="c"><br><br><br>END<\/p>/g);
+  h = h.replace(/<p class="c"><br><br><br>END<\/p>/, "");
+  /* each note to the foot of the division its marker stands in */
+  const ins = new Map();
+  for (const x of notes) {
+    const at = h.indexOf('href="#Footnote_' + x.n + "_" + x.n + '"');
+    if (at < 0) throw new Error("gip: note " + x.n + " is never cited");
+    const hr = h.indexOf('<hr class="chap">', at);
+    if (hr < 0) throw new Error("gip: no rule after note " + x.n + "'s marker");
+    ins.set(hr, (ins.get(hr) || "") + "\n" + x.html + "\n");
+  }
+  [...ins.keys()].sort((a, b) => b - a).forEach((at) => { h = h.slice(0, at) + ins.get(at) + h.slice(at); });
+  /* the drop caps, and the rest of the opening word set in capitals */
+  want("drop caps", 28, /<span class="letra">[A-Z]<\/span>/g);
+  h = h.replace(/<span class="letra">([A-Z])<\/span>([A-Z']*)(\s+[A-Z]{2,}\b)?/g, (w, a, b, c) => {
+    if (b && c) throw new Error("gip: a drop cap with two words in capitals after it: " + w);
+    return a + b.toLowerCase() + (c ? c.toLowerCase() : "");
+  });
+  /* a speaker's name in small capitals */
+  h = h.replace(/([A-Z])<small>([A-Z]+)<\/small>/g, (w, a, b) => a + b.toLowerCase());
+  /* the verse tables and the diagram */
+  const tables = [...h.matchAll(/<table\b[\s\S]*?<\/table>/g)];
+  const body0 = h.indexOf('<h5 id="GIP_I">'), body1 = h.indexOf('<h2><a id="INDEX">');
+  const inText = tables.filter((m) => m.index > body0 && m.index < body1);
+  if (inText.length !== 6) throw new Error("gip: expected 6 tables in the lectures, found " + inText.length);
+  let verse = 0, diagram = 0;
+  for (const m of inText.reverse()) {
+    let rep;
+    if (/Cause of the<br>\s*neurosis/.test(m[0])) {
+      diagram++;
+      rep = "<blockquote><p>Cause of the neurosis = Disposition as determined by libido fixation + accidental experiences " +
+        "(traumatic element)<br>Disposition as determined by libido fixation = Sexual constitution (pre-historic experience) + " +
+        "Infantile experience</p></blockquote>";
+    } else {
+      verse++;
+      const paras = [];
+      let cur = [];
+      for (const r of m[0].match(/<tr\b[\s\S]*?<\/tr>/g)) {
+        const cells = [...r.matchAll(/<td\b([^>]*)>([\s\S]*?)<\/td>/g)];
+        const speaker = cells.length > 1 && /rowspan/.test(cells[0][1]);
+        const txt = cells.map((c) => c[2].replace(/<\/?span[^>]*>/g, "").replace(/<a id="page_\d+"><\/a>/g, "")
+          .replace(/\s+/g, " ").trim()).filter((t) => t && t !== " ");
+        if (speaker || /^[A-Z][a-z]+:$/.test(txt[0] || "")) { if (cur.length) paras.push(cur); cur = []; }
+        if (!txt.length) { if (cur.length) paras.push(cur); cur = []; continue; }
+        cur.push(txt.join(" "));
+      }
+      if (cur.length) paras.push(cur);
+      if (!paras.length) throw new Error("gip: an empty verse table");
+      rep = "<blockquote>" + paras.map((p) => "<p>" + p.join("<br>") + "</p>").join("") + "</blockquote>";
+    }
+    h = h.slice(0, m.index) + rep + h.slice(m.index + m[0].length);
+  }
+  if (verse !== 5 || diagram !== 1) throw new Error("gip: " + verse + " verse tables and " + diagram + " diagram(s)");
+  return h;
+}
+
+/* ============================================================
+   JUNG'S PSYCHOLOGY OF THE UNCONSCIOUS — a Gutenberg file reshaped into the `pgchapters` form   (prep: "jung")
+   ============================================================
+   Dec 2026. Gutenberg ebook 65903 (2021) is Beatrice M. Hinkle's authorised translation as Moffat, Yard and Company
+   printed it in New York in 1916 (title page: "MOFFAT, YARD AND COMPANY / NEW YORK / 1916"). Rewritten into the shape
+   `extractPgChapters` reads, every count checked and THROWING on a mismatch:
+   · FOURTEEN DIVISIONS: Jung's Author's Note, the Introduction to Part I, Part I's four chapters and Part II's eight.
+     The chapter numbers restart in Part II, so each head becomes a SEQUENTIAL `<h5 id="JUNG_N">` (`chapterHead`),
+     opened by a `<hr class="chap">`, and its title an `<h4>` the reader drops (the tab names it); the Part heads go.
+     Hinkle's Translator's Note and her long Introduction, the contents, the epigraph from Ferrero over Part I and the
+     index fall outside every division (a rule closes the Author's Note before the contents).
+   · THE NOTES: 856, in one NOTES division after Part II, numbered across the book (`<div class="footnote" id="f12">`,
+     "12." a link back to `r12`). Notes 1–3 are on Hinkle's Introduction and go with it; each of the others goes to
+     the foot of the division holding its first marker, in James's anchor form. Three notes are cited twice (235,
+     443, 787: the second marker carries no anchor), which the reader already handles.
+   · THE PAGE MARKS are `<span class="pageno" id="Page_45">45</span>`, put in the reader's form; none falls inside
+     a word (measured), one stands inside a line of verse and goes with the others.
+   · VERSE (`lg-container-b`, 181 blocks, `group` per stanza and `line` per line) becomes a quotation, a stanza to a
+     paragraph — in the notes too; the signature lines of the Author's Note (`lg-container-r` / `-l`) plain
+     paragraphs. A centred block in the text (`nf-center`: Cyrano's stage directions between his lines, the "Om!"
+     over the Brihadaranyaka passage) becomes a quotation of its own.
+   · THE PICTURES (the Verona inscription, Frobenius's diagram and the seven plates, each with its caption) go —
+     the reader sets none; their classes carry an id (`figcenter id003`), cut to the bare class it drops. */
+function jungPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("jung: expected " + n + " " + what + ", found " + k); };
+  const odd = [...new Set(h.match(/&[A-Za-z0-9#]+;/g) || [])].filter((e) => !/^&(?:amp|lt|gt|quot|nbsp);$/.test(e));
+  if (odd.length) warn("jung: entities the prep does not know: " + odd.join(" "));
+  want("existing rules", 0, /<hr class="chap/g);
+  want("page marks", 613, /<span class="pageno" id="Page_[0-9ivxl]+">[0-9ivxl]+<\/span>/g);
+  h = h.replace(/<span class="pageno" id="Page_[0-9ivxl]+">([0-9ivxl]+)<\/span>/g, '<span class="pagenum">$1</span>');
+  /* the notes, out of their division (from its head's block to the index's) */
+  const n0 = h.indexOf('<h2 class="c005">NOTES</h2>'), i0 = h.indexOf('<h2 class="c005">INDEX</h2>');
+  if (n0 < 0 || i0 < n0) throw new Error("jung: the NOTES and INDEX heads are not where they were");
+  const ns = h.lastIndexOf('<div class="chapter">', n0), is = h.lastIndexOf('<div class="chapter">', i0);
+  const notes = [];
+  pgTakeDivs(h.slice(ns, is), "footnote", (blk) => {
+    const k = /^<div class="footnote" id="f(\d+)">\s*<p[^>]*><a href="#r\1" class="pginternal">\1<\/a>\.\s*/.exec(blk);
+    if (!k) throw new Error("jung: a note without its number: " + blk.slice(0, 80));
+    notes.push({ n: +k[1], html: '<div class="footnote">\n<p><a id="Footnote_' + k[1] + "_" + k[1] + '"></a><a href="#FNanchor_' +
+      k[1] + "_" + k[1] + '"><span class="label">[' + k[1] + "]</span></a> " + blk.slice(k[0].length).replace(/^<div[^>]*>/, "") });
+    return "";
+  });
+  if (notes.length !== 856 || notes.some((x, i) => x.n !== i + 1)) throw new Error("jung: the notes do not run 1–856");
+  /* A NOTE ON A NOTE: note 140 (the Mithraic liturgy's "whistle twice and snap twice") cites note 856, the last of
+     the book. A note cannot contain a note, so 856 is spliced into 140 at its marker, in square brackets (the Art
+     of War's rule), and leaves the list. */
+  const inner = notes.filter((x) => /href="#f\d+"/.test(x.html));
+  if (inner.length !== 1 || inner[0].n !== 140) throw new Error("jung: expected one note citing a note (140), found " + inner.map((x) => x.n).join(", "));
+  inner[0].html = inner[0].html.replace(/<a id="r856"><\/a><a class="c\d+ pginternal" href="#f856"><sup>\[856\]<\/sup><\/a>/, () => {
+    const t = notes[855].html.replace(/^[\s\S]*?<\/span><\/a> /, "").replace(/<\/div>\s*$/, "");
+    return " [" + t.replace(/<\/?p\b[^>]*>/g, " ").replace(/\s+/g, " ").trim() + "]";
+  });
+  if (/href="#f856"/.test(inner[0].html)) throw new Error("jung: note 856's marker in note 140 was not replaced");
+  notes.pop();
+  h = h.slice(0, ns) + '<hr class="chap">\n' + h.slice(is);
+  want("note markers", 858, /(?:<a id="r(\d+)"><\/a>)?<a class="c\d+ pginternal" href="#f\d+"><sup>\[\d+\]<\/sup><\/a>/g);
+  h = h.replace(/(?:<a id="r\d+"><\/a>)?<a class="c\d+ pginternal" href="#f(\d+)"><sup>\[\1\]<\/sup><\/a>/g,
+    (w, k) => '<a href="#Footnote_' + k + "_" + k + '" class="fnanchor">[' + k + "]</a>");
+  want("rewritten note markers", 858, /class="fnanchor">/g);
+  /* the divisions */
+  const heads = [];
+  const an = h.indexOf('<h2 class="c005">AUTHOR’S NOTE</h2>');
+  if (an < 0) throw new Error("jung: no Author's Note");
+  h = h.slice(0, an) + "@@JUNG_HEAD:AUTHOR’S NOTE@@" + h.slice(an + '<h2 class="c005">AUTHOR’S NOTE</h2>'.length);
+  const ct = h.indexOf('<h2 class="c005">CONTENTS</h2>');
+  if (ct < 0) throw new Error("jung: no contents");
+  const cs = h.lastIndexOf('<div class="chapter">', ct);
+  h = h.slice(0, cs) + '<hr class="chap">\n' + h.slice(cs);
+  want("Part heads", 2, /<h2 class="c005">PART I+<\/h2>/g);
+  h = h.replace(/<h2 class="c005">PART I+<\/h2>/g, "");
+  want("Part I's Introduction", 1, /<h3 class="c015">INTRODUCTION<\/h3>/g);
+  h = h.replace(/<h3 class="c015">INTRODUCTION<\/h3>/, "@@JUNG_HEAD:INTRODUCTION@@");
+  want("chapter heads", 12, /<h3 class="c0(?:02|15)">CHAPTER [IVX]+<br>\s*<span class="large">[^<]*<\/span><\/h3>/g);
+  h = h.replace(/<h3 class="c0(?:02|15)">CHAPTER [IVX]+<br>\s*<span class="large">([^<]*)<\/span><\/h3>/g, "@@JUNG_HEAD:$1@@");
+  let k = 0;
+  h = h.replace(/@@JUNG_HEAD:([^@]*)@@/g, (w, t) => {
+    k++;
+    heads.push(t);
+    return (k > 1 ? '<hr class="chap">\n' : "") + '<h5 id="JUNG_' + toRoman(k) + '">' + toRoman(k) + ".</h5>\n<h4>" + t + "</h4>";
+  });
+  if (k !== 14) throw new Error("jung: " + k + " divisions");
+  /* the rule before the Author's Note's own block, so the translator's matter before it is outside every division */
+  /* each note to the foot of the division its first marker stands in; notes 1–3 (Hinkle's Introduction) go */
+  const first = h.indexOf('<h5 id="JUNG_I">');
+  const ins = new Map();
+  let dropped = 0;
+  for (const x of notes) {
+    const at = h.indexOf('href="#Footnote_' + x.n + "_" + x.n + '"');
+    if (at < 0) throw new Error("jung: note " + x.n + " is never cited");
+    if (at < first) { dropped++; continue; }
+    const hr = h.indexOf('<hr class="chap">', at);
+    if (hr < 0) throw new Error("jung: no rule after note " + x.n + "'s marker");
+    ins.set(hr, (ins.get(hr) || "") + "\n" + x.html + "\n");
+  }
+  if (dropped !== 3) throw new Error("jung: " + dropped + " notes cited before the Author's Note (3 expected, Hinkle's)");
+  [...ins.keys()].sort((a, b) => b - a).forEach((at) => { h = h.slice(0, at) + ins.get(at) + h.slice(at); });
+  /* verse, signatures, centred blocks, pictures */
+  const lines = (blk) => blk.split(/<div class="group">/).slice(1).map((st) =>
+    [...st.matchAll(/<div class="line\b[^"]*">([\s\S]*?)<\/div>/g)].map((m) => m[1].replace(/\s+/g, " ").trim()).filter(Boolean).join("<br>"))
+    .filter(Boolean);
+  want("verse blocks", 181, /<div class="lg-container-b c01[69]">/g);
+  h = pgTakeDivs(h, "lg-container-b c01[69]", (blk) => {
+    const st = lines(blk);
+    if (!st.length) throw new Error("jung: a verse block with no lines: " + blk.slice(0, 80));
+    return "<blockquote>" + st.map((p) => "<p>" + p + "</p>").join("") + "</blockquote>";
+  });
+  h = pgTakeDivs(h, "lg-container-[rl]", (blk) => lines(blk).map((p) => "<p>" + p + "</p>").join(""));
+  want("verse lines left", 0, /<div class="line\b/g);
+  h = pgTakeDivs(h, "nf-center-c0", (blk) => {
+    const t = [...blk.matchAll(/<div>([\s\S]*?)<\/div>/g)].map((m) => m[1].trim()).join("<br>");
+    return "<blockquote><p>" + t + "</p></blockquote>";
+  });
+  h = h.replace(/<div class="figcenter id\d+"/g, '<div class="figcenter"');
+  return h;
+}
+
+/* ============================================================
    A GUTENBERG HTML EDITION WITH ITS NOTES COLLECTED AT THE END     (layout: "pglinknote")
    ============================================================
    Nov 2026, adding Darwin's The Expression of the Emotions in Man and Animals (Gutenberg ebook 1227).
@@ -56712,7 +57287,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "kropotkin" ? kropotkinPrep(x, warn) : BOOK.prep === "gogol" ? gogolPrep(x, warn) : BOOK.prep === "reed" ? reedPrep(x, warn) : BOOK.prep === "herzen" ? herzenPrep(x, warn) : BOOK.prep === "herberstein" ? herbersteinPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "kropotkin" ? kropotkinPrep(x, warn) : BOOK.prep === "gogol" ? gogolPrep(x, warn) : BOOK.prep === "reed" ? reedPrep(x, warn) : BOOK.prep === "herzen" ? herzenPrep(x, warn) : BOOK.prep === "herberstein" ? herbersteinPrep(x, warn) : BOOK.prep === "pel" ? pelPrep(x, warn) : BOOK.prep === "gip" ? gipPrep(x, warn) : BOOK.prep === "jung" ? jungPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +

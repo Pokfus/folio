@@ -1221,6 +1221,14 @@
  "franklin-autobiography": [
   {"ch":9,"in":"text","from":"or conversation.Examination of the day.","to":"or conversation. Examination of the day.","kind":"typo","why":"a space lost after the full stop; Gutenberg's Harvard Classics text (ebook 148) reads 'conversation. Examination of'"}
  ],
+ "freud-general-introduction": [
+  {"ch":21,"in":"text","from":"the direction of the libidio toward","to":"the direction of the libido toward","kind":"typo","why":"a letter doubled in; non-word ('libido' throughout the lecture)"},
+  {"ch":22,"in":"text","from":"learned that the libidio goes through","to":"learned that the libido goes through","kind":"typo","why":"a letter doubled in; non-word ('libido' throughout the lecture)"},
+  {"ch":14,"in":"text","from":"thank this noctural deposition","to":"thank this nocturnal deposition","kind":"typo","why":"a letter lost; non-word"},
+  {"ch":24,"in":"text","from":"with manual ononism, for","to":"with manual onanism, for","kind":"typo","why":"a vowel mistyped; non-word ('onanism' stands elsewhere in the book)"},
+  {"ch":16,"in":"text","from":"must evidence stubborness, a","to":"must evidence stubbornness, a","kind":"typo","why":"a letter lost; non-word"},
+  {"ch":27,"in":"text","from":"compared to the cambrium layer","to":"compared to the cambium layer","kind":"typo","why":"a letter added; the layer between a tree's wood and bark is the cambium"}
+ ],
  "freud-interpretation-of-dreams": [
   {"ch":6,"in":"text","from":"occur interruptions dsecribed in","to":"occur interruptions described in","kind":"typo","why":"transposed letters"},
   {"ch":7,"in":"text","from":"all subsequent psychicefforts a compulsion","to":"all subsequent psychic efforts a compulsion","kind":"run-together","why":"two words run together"},
