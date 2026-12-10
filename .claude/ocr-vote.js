@@ -146,6 +146,10 @@ function pageBody(p, opt = {}) {
     // a word is margin if it lies outside the column, or is separated from the column words by a wide gap at the outer side
     for (const w of r.ws) {
       const punct = !/[A-Za-z0-9]/.test(w.t);
+      /* `noMargin` (Dec 2026, Itō's Commentaries): a printing with no side-notes, read off a PDF text layer whose word
+         boxes are not where the type is — a line's last word ("of", "for") started past the measured edge and was
+         dropped as margin, 81 times in one part. Every word of a row is the column's. */
+      if (opt.noMargin) { keep.push(w); continue; }
       if ((w.x0 >= R - H * 0.05 && !(punct && w.x0 < R + H * 0.6)) || (w.x1 <= L + H * 0.05 && !(punct && w.x1 > L - H * 0.6)) || (keep.length === 0 && w.x0 < L - H * 0.8)) marg.push(w); else keep.push(w);
     }
     // a run at the row's outer end separated by >1.5H gap and crossing the edge
@@ -320,6 +324,15 @@ function bookStream(pages, opt) {
         // a figure in brackets is an enumeration, "(1) When …", never a footnote mark
         if (/^\d{1,2}\)?$/.test(w.t) && wi > 0 && /\($/.test(r.ws[wi - 1].t)) { words.push(w.t); continue; }
         const raised = (w.y1 - w.y0) < r.h * 0.62 && (w.y1 < r.c + r.h * 0.1);
+        /* `degree` (Dec 2026, Köhler's Mentality of Apes, whose detours are measured in degrees): a ° after a figure
+           — or after the old-style 0 the scans read as o — is the degree sign, not a footnote mark. Glued ("90°",
+           "o°") it is kept, the o made 0; alone ("90 °") it joins the figure before it. */
+        if (opt.degree) {
+          const dm = /^([(“]?)(\d{1,3}|[oO])\s*°([.,;:)”]*)$/.exec(w.t);
+          if (dm) { words.push(dm[1] + dm[2].replace(/^[oO]$/, "0") + "°" + dm[3]); continue; }
+          const lone = /^°([.,;:)]*)$/.exec(w.t);
+          if (lone && words.length && /^\(?(?:\d{1,3}|[oO])$/.test(words[words.length - 1])) { words[words.length - 1] = words[words.length - 1].replace(/[oO]$/, "0") + "°" + lone[1]; continue; }
+        }
         if (isMarkTok(w.t, opt) || (raised && /^[\d*’'^®]{1,3}$/.test(w.t) && !/^[’']$/.test(w.t))) { stats.marks++; continue; }
         const t = cleanTok(w.t, opt); if (t !== w.t) stats.marks++;
         if (t) words.push(t);
@@ -741,7 +754,11 @@ async function ocrVoteBook(BOOK, ctx) {
   }
   const dict = shelfDict();
   const never = new Set(o.never || []); for (const w of never) dict.delete(w.toLowerCase());
-  const fix = mkFixer(dict, never);
+  /* `noRepair` (Dec 2026, Porter's Tsurezuregusa): a book whose one scan reads well and whose words the shelf does
+     not know (Japanese names and terms on every page) is harmed by the repair, which only knows the shelf: it made
+     Ise Iao, Ninna Ninus, Hoken Hokeu, Koya Keys and mossy messy, and repaired the halves of a word broken at a line's
+     end before they were joined (noto-riety → noteriety). With it the tokens stand as the scan read them. */
+  const fix = o.noRepair ? (t) => t : mkFixer(dict, never);
   const isWord = (c) => { const l = c.toLowerCase().replace(/’/g, "'"); return dict.has(l) && !never.has(c); };
   let prefixed = 0, tokFixed = 0;
   const streams = o.witnesses.map((w, k) => {
@@ -755,7 +772,10 @@ async function ocrVoteBook(BOOK, ctx) {
      of the book and is not "repaired" (`mkFixer` had made Madina Medina, Hims Huns and dirham dirhem). */
   const coreOf = (x) => x.replace(/­/g, "").replace(/^[^A-Za-z]+|[^A-Za-z]+$/g, "");
   let lex = null, lexW = null;
-  const kept = (t) => { if (!lexW) return false; const c = coreOf(t); return !never.has(c) && (lex.get(c) || 0) >= 3 && (lexW.get(c) || 0) >= 2; };
+  /* `keepMin` (Dec 2026, Waley's Pillow-Book): the "three times or more" floor, lowered. That book's Japanese words
+     stand once or twice each (Ise, Iyo, koso, kana, gōna), and the repair made them Iao, Ivo, hose and kavo in both
+     scans alike; `keepMin: 1` keeps every token both scans print the same. Default 3, as before. */
+  const kept = (t) => { if (!lexW) return false; const c = coreOf(t); return !never.has(c) && (lex.get(c) || 0) >= (o.keepMin || 3) && (lexW.get(c) || 0) >= 2; };
   const tokens = (st, lexIn, count, k) => {
     const toks = [], pos = [];
     st.blocks.forEach((b, bi) => {

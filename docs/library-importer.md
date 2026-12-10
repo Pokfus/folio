@@ -3132,11 +3132,25 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   gap at a page's foot is body (Maspero's "‘Oh, our great lord…" was lost that way). A `reFixes` replacement may now be a
   function, called as `String.replace` calls one; a string is still put in literally, with no `$1` (Ibn Battuta's entry
   wrote `"$1$2-"` and its shipped text carries that literally, e.g. "al-Malik $1$2-Zahir" — not yet corrected).
+- **Waley's *Pillow-Book* and Itō's *Commentaries* (Dec 2026)** added two options, inert unless declared. `ocr.keepMin`
+  lowers the frequent-token protection's threshold (default 3): with `keepMin: 1` (and a `tokenFix`) every token both
+  scans print alike is kept, or `mkFixer` turned Waley's Japanese words into English ones (Ise → "Iao", koso → "hose",
+  Iyo → "Ivo"). `opt.noMargin` (per witness) files every word of a row in the column: Nagoya's PDF text layer of
+  Itō's Commentaries spaces a justified line so widely that its last word ("of", "for") was dropped as a margin note
+  in 81 rows. Not for a page with a head set apart (the Preface lost its head to a speck when it was on). The Pillow-Book
+  votes the Boston 1929 scan with the London 1928 one (the same typesetting, two leaves apart); the Commentaries is one
+  witness, five PDFs as five `volumes`, each `kind: "pdf"`.
+- **Köhler's *The Mentality of Apes* (Dec 2026)** added `degree`, inert unless declared: the book measures its angles
+  ("about 45°", "deviating by 90°") and the token cleaner stripped every `°` as a mark. With it, a figure glued to `°`
+  (an `o` read for the 0 made 0, an opening bracket or quote and closing stops kept) passes whole, and a lone `°` joins the
+  figure before it. It also needed `Hq: 0.5`: its footnotes are set nearly as tall as the text, so `figNote` and
+  `noteRatio: 0.88` find them, and at the default quartile the height of a page with a long note was the note's, so
+  body rows fell into the notes.
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 
 Re-run after touching: `node .claude/fetch-book.js xunzi`, `node .claude/fetch-book.js mozi` and
-`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` `node .claude/fetch-book.js liezi` and `node .claude/fetch-book.js zhuangzi`, and `igor-tale`, `avvakum-life`, `kliuchevsky-history-of-russia` (cached; the output should be byte-identical to the committed files —
+`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` `node .claude/fetch-book.js liezi` and `node .claude/fetch-book.js zhuangzi`, and `igor-tale`, `avvakum-life`, `kliuchevsky-history-of-russia`, `sei-shonagon-pillow-book`, `ito-commentaries-constitution` (cached; the output should be byte-identical to the committed files —
 see the Xunzi note above), check that every `refix`
 fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters" / "37 chapters" (14 + 12 + 11 over the three volumes), "7 chapters" with "117 note(s) lifted from the small type" and 50 star breaks, "33 chapters" (17 + 16), "18 row(s) of asterisks", and `node .claude/book-audit.js`.
 
@@ -4370,3 +4384,134 @@ Both are `riisPrep`'s pattern: rewrite the file into James's form, every count c
 
 Re-run after touching: `node .claude/fetch-book.js kropotkin-memoirs` (reads the cache; check "68 divisions, 0 notes …
 483 printed page mark(s)") and `node .claude/fetch-book.js gogol-dead-souls` ("16 divisions, 49 notes (49 markers …)").
+
+## `prep: genjiPrep`, `book-fixes/chomei-hojoki.json` and `tsurePost` — three Japanese books (Dec 2026, Genji, Hōjōki, Tsurezuregusa)
+
+- **The Tale of Genji** (Suematsu, 1882) is read from Gutenberg 19264, the 1900 Colonial Press anthology that reprints
+  it: `genjiPrep` cuts the anthology down to the Genji, puts back the drop capitals from their pictures' `alt`, sets the
+  verse as quotations and rewrites the note markers. Its header lists every case.
+- **The Hōjōki** (Minakata and Dickins, JRAS 1905) has ONE scan (the DLI copy) and no transcription. It goes through
+  `ocrvote` with one witness, and every slip read off the page images is a row of `.claude/book-fixes/chomei-hojoki.json`
+  (`[from, to, why]`, loaded into `fixes`). A row that stops firing is reported as dead, so a re-import cannot drop a
+  correction silently.
+- **The Tsurezuregusa** (Porter, 1914) is one scan too, but only the slips found were corrected
+  (`book-fixes/kenko-tsurezuregusa.json` and three quotation-mark `reFixes`), not every line. `tsurePost` cuts the stream
+  at the "Section N." heads (the title is optional, because the OCR sometimes drops it as a running head), sets the 15
+  two-column verses from `TSURE_VERSES` (read off the pages; a verse's words are checked against the span it replaces),
+  and `tsureClean` drops the plate labels and the superscript note marks and restores the opening quotation marks read
+  as c, 6, 4 or `\`. The scan's OCR has no macrons or italics. The plate captions are skipped with `opt.skip` (a `skip` on
+  the witness is ignored).
+- **`ocr.noRepair`** (`ocr-vote.js`) turns off the engine's one-confusion dictionary repair. With one witness and a book
+  full of Japanese names, the repair turned correct readings into English words (Ise → Iao, Ninna → Ninus,
+  mossy → messy). It defaults off, so no other book changes.
+
+## `prep: "lebon"` — a 1996 etext with no markup, rebuilt into the `pgchapters` form (Dec 2026, Le Bon's The Crowd)
+
+Gutenberg's ebook 445 is one run of bare `<p>`s and heads at any level: no rules, anchors or italics. `lebonPrep`
+rebuilds it as James's form, every count asserted (14 chapters after the Preface, 29 notes):
+- The divisions are the untitled Preface (`front`), the Introduction and the chapters of Books I–III, whose numerals
+  restart in each Book; each gets a rule and a sequential `<h5 id="CHAPTER_N">`. The Book heads and the contents go.
+- Each chapter's argument (the dashed list of its matters, small type in 1896) becomes a head line; the numbered section
+  heads inside a chapter, typed at `<h3>`–`<h5>` alike, become head lines in title case.
+- A note is a paragraph opening on `[n]`; **its later paragraphs are the ones the file sets without its `margin-top`** —
+  read off the 1896 scans, where they are the note's small type (notes 6, 8, 9, 12, 18, 20, 23).
+- **Italics were typed as capitals**: a run of capitals with a word of three letters or more is made italic in lower
+  case; a Roman numeral, a lone capital ("M. X——") and the printer's capital on a chapter's first word are not.
+The witness is two scans of the 1896 printing (`crowdastudypopu00bongoog`, `b21272244`); aligned word by word, they
+disagree with the etext together in three places — the entry's three `fixes`.
+
+Re-run after touching: `node .claude/fetch-book.js le-bon-crowd` ("15 chapters, 29 notes": the Preface and 14).
+
+## The `galton` layout — a Word-exported HTML transcription read by its paragraph classes (Dec 2026, Hereditary Genius)
+
+The source is galton.org's transcription of the 1869 first edition, a Word export; neither Wikisource nor Gutenberg
+has the book. `extractGalton` reads it by Word's paragraph classes, every count asserted or reported:
+- The divisions are the `<h1>`s from the Preface to the Appendix (`galtonFrom` / `galtonSkip` leave out the 1892
+  Prefatory Chapter, the contents, the errata and the binder's directions); the index ends the book.
+- `NormalCtd` / `NamesCtd` resume a paragraph cut by a page break and are joined to it.
+- **The dictionaries of kinships**: an entry is a `Names` paragraph opening on a bold name and its `NameInher` lines,
+  set as one paragraph, a kinsman to a line. The classes are not always right — a `Names` with no bold name continues
+  the line before, a `NameInher` with one opens an entry; a `NameInher` with no letters of kinship is Galton's remark.
+- **The pedigrees** (`FamilyTree`, and trees typed in `|` and `_`) cannot be reflowed and are left out, counted, with
+  the eight pictures and the line "See pedigree opposite". Tables are kept, each cell flattened.
+- The notes are Word's footnote list, cited by `mso-footnote-id`, renumbered per chapter. `galtonFlat` keeps `<sup>`
+  except an ordinal ending (st, nd, rd, th, d), so the formula's square survives.
+- `galtonPost(chapters, warn)`, an entry hook run before `correctGot`, does what the markup cannot: the second half of
+  the Pangenesis note, typed as body, goes back into its note; the site's own "[Ed.]" note and marker go; the one table
+  a reader needs is set as `|` lines.
+The `fixes` (about 75) are each read off both 1869 scans (`hereditarygenius1869galt`, `b21908692`); keep a fix's text
+long enough to be unique as a word — short ones matched inside words ("allogether", "Pontanelle").
+
+Re-run after touching: `node .claude/fetch-book.js galton-hereditary-genius` ("24 chapters, 29 notes").
+
+## Köhler's *The Mentality of Apes* — `ocrvote` over four scans of the 1927 setting (Dec 2026)
+
+Asked for as Winter's translation of 1925; **no open scan of the 1925 first edition could be reached** (HathiTrust sits
+behind a challenge page; every archive.org copy is the 1927 second edition, revised and reset, or a reprint from its
+plates), so the book is the 1927 edition, public domain in the US only. It is read by `ocrvote` off four OCRs
+(`mentalityofapes0000kohl`, the primary; `kohler-1927-the-mentality-of-apes`; DLI `2015.218383` and `2015.187610`),
+with the options `Hq`, `degree`, `headExempt`, `preHead`, `figNote` and `noteRatio` (see the `ocrvote` section). The
+footnotes, the plates and the figures are dropped; their captions and the figure labels the OCR read as text are taken
+out by `reFixes` row by row. Chapter VIII's board-test survey, two columns per ape, is rebuilt by a `reFixes` row as five
+`bk-table` tables from the primary's rows. Printer's slips that both the 1927 scan and a later reprint carry are
+`book-emend.json` rows (11).
+
+Re-run after touching: `node .claude/fetch-book.js kohler-mentality-of-apes` ("12 chapters, 0 notes"; no `reFixes`
+row should report "matched nothing").
+
+## `prep: "nihongi"` — a validated transclusion with years in the margin (Dec 2026, Aston's Nihongi, 1896)
+
+`Nihongi` on Wikisource is the two validated, transcluded Indexes of Aston's two volumes, one subpage per Book (`page`,
+`NIHONGI_BOOKS` from his contents). `nihongiPrep` reads the margin and the oddities before `cleanBody`, every kind counted
+and an unknown one THROWING:
+- **The margin** (`wst-marginnote`): Aston's references to the Japanese edition, `(XI. 5.)`, are dropped (908); the years,
+  `A.D. 264.` / `B.C. 660.`, are fenced and `nihongiFinish` lifts each to a `bk-head` above the paragraph it stands
+  beside (444), as `liftSidenotes` does; a margin note carrying a note marker takes its note with it.
+- **Interlinear glosses** become "name (*gloss*)" (38, one note of Book I); the 24 small pictures go; a song set round a
+  brace becomes a quotation with its alternatives joined by "/" (4); the three lists of ranks are tables (`TREATY_STASH`).
+- **A gap in a song** — asterisks between `wst-gap` spans, or the API's `&#42;` — becomes "* * *" on its own line.
+- **Loose text**: where a page turns after a quotation, the wiki leaves the rest of the paragraph bare after the block,
+  and `wrapLooseText` wraps it only up to its first note marker; the prep makes every such run a paragraph whole. The API
+  escapes `_` in attributes as `&#95;` and index.php (the fallback when the API answers 429) does not — normalised first.
+- `nihongiFinish` turns each Book's opening centred head into one `bk-head` (the running title and the Book's number go,
+  their notes carried) and the reign heads inside a Book (14) too. `reFixes` drop the Volume I imprint, "THE END." and the
+  wiki's `Layout 2` switch; three "EMPREROR" heads are rows of `book-emend.json`.
+
+Re-run after touching: `node .claude/fetch-book.js nihongi --force` (30 fetches); check "444 year(s) … 908 Shukai
+reference(s) … 14 reign head(s)", 30 chapters and 2,993 notes, no warning; then `node .claude/book-emend.js --apply nihongi`.
+
+## `prep: "bushido"` — Nitobe's Bushido reshaped into the `pgchapters` form (Dec 2026, the Tokyo edition of 1908)
+
+Gutenberg 12096, an old-style file, rewritten by `bushidoPrep` into James's form with every count checked: the two
+Prefaces (`front`, `BUSH_PREFACE1/2`) and seventeen chapters (`<h5 id="BUSH_N">`); the fourteen chapters whose opening
+words run into a printed head keep that head as a `bk-head` (`titleCase`); 35 notes and their markers in the anchor form
+(marker 24 has a line break inside its `<a>`); note 3, printed under chapter II's head, moved below the paragraph citing
+it; the verse in centred `poetry` blocks becomes quotations (a centred block would be read as a table); the second
+Preface's signature put into paragraphs. Not carried: the frontispiece, dedication, epigraphs, contents and colophon.
+
+Re-run after touching: `node .claude/fetch-book.js nitobe-bushido --force`; check 19 chapters and 35 notes.
+
+## `layout: "heike"` — a Word-made PDF read by `pdftotext -raw` (Dec 2026, Sadler's Heike Monogatari)
+
+The only transcription of Sadler's translation (TASJ 1918 and 1921) is the University of Oregon's typed e-text, a PDF
+made in Word (Internet Archive `TheHeikeMonogatari`). Its text layer is the typing, so `extractHeike` reads
+`pdftotext -raw` (cached as `en-text.txt` beside `en.pdf`; poppler's default mode drops a hyphen at a line's end and
+welds `Go-Reizei` into `GoReizei`, `-raw` keeps it). What it does, all counted in the log line:
+- the two parts are cut at their title pages and Volume VI, split between them, is joined; the twelve Volume heads are
+  checked I–XII and the entry's `parts` must equal the Volumes' chapter ranges (it throws otherwise); the Book of Swords
+  after Volume XII is a tab of its own; heads are title-cased with Japanese particles kept small (`heikeTitle`);
+- the printed page numbers have five typed forms (`[p. 54]`, `[p.2]`, `p. 111`, `p.111`, `page 323`) and the line
+  before one always runs on;
+- **paragraphs are not marked in the typing**: a line under 80 characters that ends a sentence ends one, a short line
+  without a stop is a line of verse (`<br>`); the text is ragged-right, so a paragraph whose last line fills the measure
+  runs into the next — the known imperfection, said in the book's front matter;
+- **Volumes I–VI's `NOTES` lists are not carried**: their numbers no longer meet the markers (Volume I is numbered by
+  page, Volume III's list stops at 31 of 58), so the markers are taken out. The later Volumes' asterisk notes, set
+  at the foot of their page under a rule and naming their words, are placed by those words (on a marker they stand
+  before, else after their one appearance in the chapter); the seven that cannot be placed are warned and left out;
+- `„…‟` is the typist's single quotation; a space before a stop is closed up, and a double quotation mark only where
+  its side is certain (quotations nest with the same mark).
+Four title slips are rows of `book-emend.json`. Sadler died in 1970: public domain in the US only, said in `rights`.
+
+Re-run after touching: `node .claude/fetch-book.js heike-monogatari --force`; check "12 Volumes, 190 tabs, 884
+paragraphs … 23 asterisk note(s) placed", the seven warnings, then `node .claude/book-emend.js --apply heike-monogatari`.
