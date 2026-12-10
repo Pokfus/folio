@@ -355,20 +355,63 @@
     let home = { lon: 0, lat: 0, zoom: 1 };
     const DEG = CMAP_DEG;
     const ringsBox = (rings) => ringsBBox(rings);
-    function fit() {
-      /* AN OUTLINED AREA IS FRAMED ON ITS OUTLINE (2026-12-04, with AREAS SHADED, NEVER A DOT): where the window was given no zoom, it opens centred on the area's
-         box with the area about half the window across — Tanegashima at a continent's zoom was a shading too small to see, the Sahara at a city's too big to read */
-      const oo0 = !zoomAttr && !targets.length ? ownOutline() : null;
-      if (oo0) {
-        const b = ringsBox(oo0.rings);
-        if (b[2] - b[0] < 180) {
-          const lat0 = (b[1] + b[3]) / 2, span = Math.max(b[3] - b[1], (b[2] - b[0]) * Math.cos(lat0 * DEG), 0.05);
-          home = { lon: wrapLon((b[0] + b[2]) / 2), lat: lat0, zoom: Math.max(CMAP_ZMIN, Math.min(60, 0.5 / (0.46 * DEG * span))) };
-          return;
+    /* A WINDOW OPENS JUST FITTING WHAT IT HIGHLIGHTS (2026-12-10, on request: "the level of zoom that the card/gloss should open on is to where it just barely shows the entire area
+       within frame"). The shaded state, province, country, past state, outlined area, authored region, range, route or river (and a glossary term's face) is projected as the engine
+       projects it (orthographic, radius = 0.46 × the short side × zoom) and the zoom is the largest at which ALL of it lies inside the window's own width AND height, less a margin of
+       4 % of each side (at least 10 px: the outline's glow and the zoom buttons). The centre is the middle of the projected shape, not of its lon/lat box. Before this the zoom set
+       the shape's lon/lat span to a fixed share of the window's SHORT side (0.5 for an outline, 0.55 for a map card, 0.85 for a region), so a wide window framed it loosely.
+       `pts` are [lon, lat]; `c0`, when given, holds the centre (an organisation's seat) and only the zoom is fitted. A shape that reaches behind the globe fits the whole globe. */
+    function fitView(pts, c0, zmax) {
+      const cr = cv.getBoundingClientRect(), cw = cr.width > 2 ? cr.width : (host.clientWidth || 360), ch = cr.height > 2 ? cr.height : Math.round(cw * 0.6);
+      const step = Math.max(1, Math.floor(pts.length / 4000));
+      const ext = (lon0, lat0) => {
+        const s0 = Math.sin(lat0 * DEG), k0 = Math.cos(lat0 * DEG); let x0 = 0, x1 = 0, y0 = 0, y1 = 0, n = 0;
+        for (let i = 0; i < pts.length; i += step) {
+          const q = pts[i]; if (!q || !isFinite(q[0]) || !isFinite(q[1])) continue;
+          const f = q[1] * DEG, dl = (q[0] - lon0) * DEG, kf = Math.cos(f);
+          let x = kf * Math.sin(dl), y = k0 * Math.sin(f) - s0 * kf * Math.cos(dl);
+          if (s0 * Math.sin(f) + k0 * kf * Math.cos(dl) < 0) { const m = Math.hypot(x, y) || 1; x /= m; y /= m; }   // behind the globe: on the rim
+          if (!n++) { x0 = x1 = x; y0 = y1 = y; } else { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+        }
+        return n ? [x0, y0, x1, y1] : null;
+      };
+      let lon = c0 ? c0[0] : pts[0][0], lat = c0 ? c0[1] : pts[0][1];
+      if (!c0) {
+        const b = ringsBBox([pts]); if (b[2] - b[0] < 360) { lon = (b[0] + b[2]) / 2; lat = (b[1] + b[3]) / 2; }
+        for (let it = 0; it < 3; it++) {   // move the centre to the middle of the projected shape (the inverse orthographic of the box's middle)
+          const e = ext(lon, lat); if (!e) break;
+          const mx = (e[0] + e[2]) / 2, my = (e[1] + e[3]) / 2, rho = Math.hypot(mx, my); if (rho < 1e-6 || rho >= 1) break;
+          const c = Math.asin(rho), s0 = Math.sin(lat * DEG), k0 = Math.cos(lat * DEG);
+          const nlat = Math.asin(Math.max(-1, Math.min(1, Math.cos(c) * s0 + my * Math.sin(c) * k0 / rho))) / DEG;
+          lon = lon + Math.atan2(mx * Math.sin(c), rho * k0 * Math.cos(c) - my * s0 * Math.sin(c)) / DEG; lat = nlat;
         }
       }
-      if (isGloss) { const g = dot ? dot.c : [0, 0]; home = { lon: g[0], lat: g[1], zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || CMAP_ZLOC)) }; return; }   // the generator framed it (build-glossary-places.js)
-      if (pastLayer && pastView) { home = { lon: pastView[0], lat: pastView[1], zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || pastView[2] || 4)) }; return; }   // a state of the past: framed by its row (build-card-faces.js)
+      const e = ext(lon, lat); if (!e) return null;
+      const hx = Math.max(Math.abs(e[0]), Math.abs(e[2]), 1e-6), hy = Math.max(Math.abs(e[1]), Math.abs(e[3]), 1e-6);
+      const aw = cw - 2 * Math.max(10, 0.04 * cw), ah = ch - 2 * Math.max(10, 0.04 * ch);
+      const r = Math.min(Math.max(20, aw) / (2 * hx), Math.max(20, ah) / (2 * hy));
+      return { lon: wrapLon(lon), lat, zoom: Math.max(CMAP_ZMIN, Math.min(zmax || CMAP_ZMAX, r / (0.46 * Math.min(cw, ch)))) };
+    }
+    const boxPts = (b) => { const out = []; for (let i = 0; i <= 8; i++) { const t = i / 8, x = b[0] + (b[2] - b[0]) * t, y = b[1] + (b[3] - b[1]) * t; out.push([x, b[1]], [x, b[3]], [b[0], y], [b[2], y]); } return out; };   // a lon/lat box as points along its four edges
+    const flat = (rings) => [].concat.apply([], rings.filter((r) => r && r.length));
+    function fit() {
+      /* AN OUTLINED AREA IS FRAMED ON ITS OUTLINE (2026-12-04, with AREAS SHADED, NEVER A DOT): where the window was given no zoom, it opens on the area's outline,
+         just fitting it (fitView, 2026-12-10; it was about half the window across) — Tanegashima at a continent's zoom was a shading too small to see, the Sahara at a city's too big to read */
+      const oo0 = !zoomAttr && !targets.length ? ownOutline() : null;
+      if (oo0) {
+        const b = ringsBox(oo0.rings), f = b[2] - b[0] < 180 ? fitView(flat(oo0.rings), null, 60) : null;
+        if (f) { home = f; return; }
+      }
+      if (isGloss) {
+        /* a glossary term's face (a country, a province, a state or a people at its greatest extent) is fitted on its frame, the row's box (build-glossary-places.js); a point keeps the row's zoom */
+        const gb = (host.getAttribute("data-map-box") || "").split(",").map(Number), gf = glossFace && gb.length === 4 && gb.every(isFinite) && gb[2] - gb[0] < 180 ? fitView(boxPts(gb)) : null;
+        if (gf) { home = gf; return; }
+        const g = dot ? dot.c : [0, 0]; home = { lon: g[0], lat: g[1], zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || CMAP_ZLOC)) }; return;
+      }
+      if (pastLayer && pastView) {   // a state of the past: fitted on its row's frame (build-card-faces.js); one wider than half the globe keeps the row's own view
+        const b = targets.length ? targets[0].b : null, f = !zoomAttr && b && b[2] - b[0] < 180 ? fitView(boxPts(b)) : null;
+        home = f || { lon: pastView[0], lat: pastView[1], zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || pastView[2] || 4)) }; return;
+      }
       const at = targets.length ? targets[0].c : dot ? dot.c : [0, 0];
       let lon = at[0], lat = at[1], z = targets.length ? 4 : CMAP_ZLOC;
       /* a river that IS the question (app.js cardLocatorFront: the window on the card's front, not yet named) is framed on its own traced line rather than on its
@@ -378,6 +421,7 @@
       if (!targets.length && ext && ext.length) {
         const b = ringsBox(ext); lon = wrapLon((b[0] + b[2]) / 2); lat = (b[1] + b[3]) / 2;
         const span = Math.max(b[3] - b[1], (b[2] - b[0]) * Math.cos(lat * DEG), 0.2); z = 0.85 / (0.46 * DEG * span);
+        const f = b[2] - b[0] < 180 ? fitView(flat(ext)) : null; if (f) { lon = f.lon; lat = f.lat; z = f.zoom; }   // the region, range, route or river just fits (fitView)
       }
       /* A PERSON'S PLACES ARE FRAMED TOGETHER (2026-11-18): a locator whose `also` entries carry a role (birth, death, capital) opens on all of them, not on its first dot alone */
       if (!targets.length && !(ext && ext.length) && dot && sibOf && !isMembers) {
@@ -391,12 +435,16 @@
       if (!targets.length && areaSet && areaSet.frame) {   // a set of areas: its own frame (the contiguous United States for the reservations)
         const b = areaSet.frame; lon = (b[0] + b[2]) / 2; lat = (b[1] + b[3]) / 2;
         const span = Math.max(b[3] - b[1], (b[2] - b[0]) * Math.cos(lat * DEG), 0.2); z = 1.25 / (0.46 * DEG * span);   // the country fills the window (a reservation is small: every pixel counts)
+        const f = fitView(boxPts(b)); if (f) { lon = f.lon; lat = f.lat; z = f.zoom; }   // …just fitting it (fitView)
       }
       if (targets.length) {
         let x0 = 180, y0 = 90, x1 = -180, y1 = -90; for (const t of targets) { if (t.b[0] < x0) x0 = t.b[0]; if (t.b[1] < y0) y0 = t.b[1]; if (t.b[2] > x1) x1 = t.b[2]; if (t.b[3] > y1) y1 = t.b[3]; }
         if (targets.length > 1) { lon = (x0 + x1) / 2; lat = (y0 + y1) / 2; }
         const span = Math.max(y1 - y0, (x1 - x0) * Math.cos(lat * DEG), 0.2); z = 0.55 / (0.46 * DEG * span);
         if (isMembers && dot) { lon = dot.c[0]; lat = dot.c[1]; }   // an organisation's members (app.js cardMembers): framed on its seat, the members' extent setting only the zoom
+        /* the shaded shapes just fit (fitView): each target's own box, so two far shapes (Cyprus's list) are not one box over the sea between them; a members window keeps its seat as the centre */
+        const pts = []; for (const t of targets) if (t.b[2] - t.b[0] < 180) pts.push.apply(pts, boxPts(t.b));
+        const f = pts.length && !zoomAttr ? fitView(pts, isMembers && dot ? dot.c : null) : null; if (f) { lon = f.lon; lat = f.lat; z = f.zoom; }   // a card's own zoom keeps its own frame (Lakshadweep opens on one island)
       }
       home = { lon, lat, zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || z)) };
     }
