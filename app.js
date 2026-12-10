@@ -47863,7 +47863,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const TL_MON3 = TL_MONTHS.map((m) => m.slice(0, 3));
   // "YYYY" | "YYYY-MM" | "YYYY-MM-DD" (a leading "-" for BCE) → { y, mo, d, t, unit }: t is a fractional year, unit its precision
   function tlParse(s) {
-    const m = /^(-?\d{1,6})(?:-(\d{2}))?(?:-(\d{2}))?$/.exec(String(s == null ? "" : s).trim());
+    const m = /^(-?\d{1,7})(?:-(\d{2}))?(?:-(\d{2}))?$/.exec(String(s == null ? "" : s).trim());
     if (!m) return null;
     const y = +m[1], mo = m[2] ? +m[2] : 0, d = m[3] ? +m[3] : 0;
     if (!y || (mo && (mo < 1 || mo > 12)) || (d && (d < 1 || d > 31))) return null;
@@ -48105,7 +48105,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       (function () { const r = cardCollectionRoot(c.id); return r ? '<a class="tl-all" href="#timeline/' + encodeURIComponent(r.id) + '">' + esc(nodeTitle(r)) + "’s whole timeline →</a>" : ""; })() +   // the timeline page (Nov 2026)
       '</p></div>';
   }
-  // the axis: ~one tick per 95 px, from 1, 2, 5 … 500,000 years (World History's Palaeolithic spans 300,000), or 1 – 12 months when the window is under three years
+  // the axis: ~one tick per 95 px, from 1, 2, 5 … 2,500,000 years (World History's Stone Age spans 3.3 million, so a year may have 7 digits, 2026-12-10), or 1 – 12 months when the window is under three years
   function tlTicks(a, b, px) {
     const span = b - a, max = Math.max(3, Math.floor(px / 95)), out = [];
     if (span <= 3) {
@@ -48114,7 +48114,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       for (; k / 12 <= b; k += m) { const y = Math.floor(k / 12 + 1e-9), mo = k - y * 12; const yl = y < 0 ? (-y) + " BCE" : String(y); out.push({ t: k / 12, label: mo === 0 ? yl : TL_MON3[mo] + " " + yl }); }
       return out;
     }
-    const st = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000, 20000, 25000, 50000, 100000, 200000, 250000, 500000].find((s) => span / s <= max) || 500000;
+    const st = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000, 20000, 25000, 50000, 100000, 200000, 250000, 500000, 1000000, 2000000, 2500000].find((s) => span / s <= max) || 2500000;
     for (let v = Math.ceil(a / st) * st; v <= b + 1e-9; v += st) out.push({ t: v, label: v < 0 ? (-v).toLocaleString("en-GB") + " BCE" : String(v) });
     return out;
   }

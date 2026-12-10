@@ -26,7 +26,7 @@
 "use strict";
 const { loadCards, writeCards } = require("./card-io");
 const KINDS = new Set(["event", "era", "battle", "war"]);
-const DATE = /^-?\d{1,6}(-\d{2})?(-\d{2})?$/;
+const DATE = /^-?\d{1,7}(-\d{2})?(-\d{2})?$/;   // 7 digits: the Stone Age begins 3.3 million years ago (2026-12-10)
 const args = process.argv.slice(2), force = args.includes("--force"), a = args.filter((x) => x !== "--force");
 const [id, mode] = a;
 const die = (m) => { console.error("set-timeline: " + m); process.exit(1); };
