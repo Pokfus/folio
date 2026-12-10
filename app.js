@@ -13843,6 +13843,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      mulberry first taken here was Ashoka's, placed the same day): this blue stands 12.5 from its nearest, Luo
      Guanzhong, and reads 4.52:1 on the tightest light paper. */
   "Ō no Yasumaro": "#0048CC",
+  /* Dec 2026, adding the Tale of Genji, the Hōjōki and the Tsurezuregusa: the Xunzi's sweep (step 3 in chroma and hue,
+     1.5 in L, over L 12.3–47.8, chroma 18–85, 4.5:1 on every light paper, paper-2 and card in styles.css), maximising the
+     CIE76 distance from the inks above and from one another, in that order: a dark umber for Murasaki (11.1 from its
+     nearest), a plum for Chōmei (10.7) and an olive for Kenkō (10.3), each 6.8:1 or more on the tightest light paper. */
+  "Murasaki Shikibu": "#2D1D02",
+  "Kamo no Chōmei": "#592A47",
+  "Yoshida Kenkō": "#383D17",
   /* Dec 2026, adding The Wealth of Nations: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on all
      forty-three light papers, papers-2 and cards in styles.css), maximising the CIE76 distance from the 108 inks above
      (the dusky rose first taken here was Ashoka's, placed the same day): this deep wine stands 12.4 from its nearest,
@@ -21057,6 +21064,34 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 181,
       total: 181,
+    },
+    {
+      id: "murasaki-tale-of-genji",
+      title: "The Tale of Genji",
+      subtitle: "Genji Monogatari, the first seventeen chapters",
+      author: "Murasaki Shikibu",
+      added: "2026-12-10",
+      written: "early 11th century CE",
+      // her diary shows the tale being read at court in 1008, its earliest dated notice
+      year: 1008,
+      tradition: "Japan",
+      form: "Tales and fiction",
+      translator: "Suematsu Kenchō",
+      edition: "Genji Monogatari, translated by Suyematz Kenchio (London, 1882), as reprinted in Japanese Literature, " +
+        "ed. Epiphanius Wilson, The Colonial Press, New York, revised edition, 1900",
+      glossUntil: 1882,
+      /* Suematsu d. 1920; Gutenberg 19264 transcribes the 1900 reprint. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Suematsu Kenchō's translation of the first seventeen chapters was published in London in 1882 " +
+        "and reprinted in New York in 1900; Suematsu died in 1920. The text is Project Gutenberg's proofread " +
+        "transcription of the 1900 reprint, in Epiphanius Wilson's anthology Japanese Literature.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/19264",
+      /* NO `origLang`: no Japanese text is shipped. The translator's Introduction, then his seventeen chapters; a
+         chapter's running number is one ahead of his numeral, as the Kojiki's is. */
+      chapterWord: "Chapter",
+      count: 18,
+      total: 18,
     },
     {
       id: "gibbon-decline-and-fall",

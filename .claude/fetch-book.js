@@ -275,6 +275,10 @@ const PRINCE_TITLES = [
    arithmetic the way the Republic's and Seneca's are. */
 /* The Kojiki's 180 sections, transcribed from the contents of Kojiki (Chamberlain, 1882) on Wikisource: the
    Roman numeral, the reign and part where the contents print one (its dittoes written out), and the title. */
+/* The Tale of Genji (Suematsu): the seventeen chapter titles, as the heads print them (the contents has "Maple Fete") */
+const GENJI_TITLES = ["The Chamber of Kiri", "The Broom-like Tree", "Beautiful Cicada", "Evening Glory", "Young Violet",
+  "Saffron Flower", "Maple Fête", "Flower-Feast", "Hollyhock", "Divine Tree", "Villa of Falling Flowers", "Exile at Suma",
+  "Exile at Akashi", "The Beacon", "Overgrown Mugwort", "Barrier House", "Competitive Show of Pictures"];
 const KOJIKI_SECTIONS = [
   "I. The Beginning of Heaven and Earth",
   "II. The Seven Divine Generations",
@@ -34785,6 +34789,72 @@ const BOOKS = {
       }),
     },
   },
+  "murasaki-tale-of-genji": {
+    title: "The Tale of Genji",
+    subtitle: "Genji Monogatari, the first seventeen chapters",
+    author: "Murasaki Shikibu",
+    translator: "Suematsu Kenchō",
+    edition: "Genji Monogatari, translated by Suyematz Kenchio (London, 1882), as reprinted in Japanese Literature, ed. Epiphanius Wilson, The Colonial Press, New York, revised edition, 1900",
+    /* Murasaki Shikibu wrote the tale at the Heian court in the first years of the 11th century; her own diary, which
+       runs from 1008 to 1010, shows it being read and copied at court in 1008, the earliest dated notice of it. */
+    written: "early 11th century CE",
+    year: 1008,
+    /* ---------- THE LICENCE ----------
+       Suematsu Kenchō (1855–1920) published his translation in London in 1882 (Trübner & Co.); Epiphanius Wilson's
+       anthology reprinted it in New York in 1900. Both are out of copyright in the United States and under any term of
+       life plus 70 or 80 years. THE SOURCE IS PROJECT GUTENBERG EBOOK 19264 (2006, Distributed Proofreaders), a proofread
+       transcription of Wilson's revised edition of 1900, checked here against the Internet Archive's scan of that
+       printing (japaneseliterat00wilsgoog). The 1882 London printing is not transcribed anywhere open: HathiTrust holds
+       a scan (uc1.aa0013065669) that could not be reached from here. The 1900 printing is set in American spelling
+       ("favor", "honor"); the London printing's spellings are not restored, since nothing open can say what they were.
+
+       ---------- WHAT IS TAKEN ----------
+       Suematsu's Introduction (chapter 1) and his seventeen chapters (2–18), with his 131 footnotes. Not taken: the
+       rest of Wilson's anthology (Chamberlain's poems, the No drama, Wilson's sketches), which is other books. */
+    rights:
+      "Public domain. Suematsu Kenchō's translation of the first seventeen chapters was published in London in 1882 " +
+      "and reprinted in New York in 1900; Suematsu died in 1920. The text is Project Gutenberg's proofread " +
+      "transcription of the 1900 reprint, in Epiphanius Wilson's anthology Japanese Literature.",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/19264",
+    urls: ["https://www.gutenberg.org/cache/epub/19264/pg19264-images.html"],
+    layout: "pgchapters",
+    /* the anthology is cut to the Genji and its heads, drop capitals, verse and markers reshaped — see `genjiPrep` */
+    prep: "genji",
+    chapterHead: /<h5 id="GENJI_([IVXL]+)">/,
+    front: [{ n: 1, vol: 1, anchor: 'id="GENJI_INTRO"' }],
+    glossUntil: 1882,
+    about: [
+      "<b>The Tale of Genji</b>, the <i>Genji Monogatari</i>, is the long prose romance of the Japanese imperial " +
+        "court, written in the first years of the 11th century by a lady-in-waiting known as Murasaki Shikibu. Her " +
+        "diary shows the tale already being read and copied at court in 1008. Its hero is the Shining Prince, Genji, " +
+        "son of an emperor and a lady of low rank whom the emperor loves above all his consorts; the court's jealousy " +
+        "wears her down, and she dies while the boy is small. Too lowly born to be heir, Genji is made a commoner and " +
+        "grows up at court, handsome, gifted and restless.",
+      "These seventeen chapters follow him from his birth through his youth and his loves: the rainy-night talk " +
+        "among young courtiers about the kinds of women, the cicada-shell lady who slips away from him, Yûgao, who " +
+        "dies in a deserted house, and the girl Violet (Murasaki), whom he finds as a child in the northern hills and " +
+        "brings up in his own house. A scandal sends him into exile on the shore at Suma and then at Akashi; recalled, " +
+        "he rises in power, and the last chapter here ends with a contest of pictures at court. The story runs on in " +
+        "the original for 54 chapters and some 60 years, beyond Genji's death to the generation after him.",
+      "The original sets nearly 800 short poems into the prose, most of them exchanged between its characters; in " +
+        "these chapters each is rendered as an English verse. The book's characters are mostly not named but called by their rank " +
+        "or by an image from their story, as the translator explains in his Introduction.",
+      "The translator, <b>Suematsu Kenchō</b> (1855–1920), here spelled Suyematz Kenchio, made this version as a " +
+        "young man studying in England; it was published in London in 1882, the first English translation of the " +
+        "tale, and he later became a statesman in Japan. He covered only the first seventeen chapters, and he says " +
+        "that he cut passages he thought superfluous. His Introduction is the first chapter here. It gives the " +
+        "traditions of his day about the author, including a death in 992, which modern dating does not accept: her " +
+        "diary places her at court after 1008.",
+      "The text is Project Gutenberg's transcription of the American reprint of 1900, in Epiphanius Wilson's " +
+        "anthology <i>Japanese Literature</i>, set in that printing's American spelling. Suematsu's footnotes are " +
+        "in the notes. A chapter's number here runs one ahead of the translator's numeral, which opens its title.",
+    ],
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 18 }, (_, i) => i + 1),
+    titleOf: (n) => (n === 1 ? "The Translator's Introduction" : toRoman(n - 1) + ". " + GENJI_TITLES[n - 2]),
+    minChars: 800,
+  },
 };
 
 /* ---------- args ---------- */
@@ -51255,6 +51325,76 @@ function kropotkinPrep(h, warn) {
 }
 
 /* ============================================================
+   THE TALE OF GENJI — Suematsu's seventeen chapters, a Gutenberg anthology reshaped into the `pgchapters` form   (prep: "genji")
+   ============================================================
+   Dec 2026. Gutenberg ebook 19264 (2006, Distributed Proofreaders) is Epiphanius Wilson's anthology "Japanese
+   Literature" (The Colonial Press, New York, revised edition, copyright 1900), whose first and longest part reprints
+   Suematsu Kenchō's translation of 1882 with his Introduction and his footnotes. This cuts the Genji out of the
+   anthology and rewrites it into the shape `extractPgChapters` reads, every count checked and THROWING on a mismatch:
+   · EIGHTEEN DIVISIONS: the translator's Introduction (an `<h4 id="GENJI_INTRO">`) and the seventeen chapters, each
+     `<h2>CHAPTER N</h2>` checked I..XVII and made `<h5 id="GENJI_N">`, its `<h3>` title an `<h4>` (dropped by the reader,
+     or kept as a head line where it carries a note: chapter I's "Kiri"); a rule opens every chapter and closes the last.
+     The running title "GENJI MONOGATARI" over chapter I goes; everything after chapter XVII — Chamberlain's poems, the
+     drama, Wilson's sketches — is another book and is cut.
+   · THE DROP CAPITALS are pictures (`<div class="figleft"><img alt="I">`) with the rest of the word in the paragraph
+     after a `<br>`; the letter is put back from the `alt` (18: the Introduction and every chapter).
+   · THE VERSE (`<div class="poem">`, one stanza each, 128) becomes a quotation of one paragraph, a line to a line;
+     the indented lines lose their indent. A `<div class="blockquot">` (9: songs and letters quoted) is a quotation.
+   · THE MARKERS put `class` before `href`, which the reader's pattern does not see; they are rewritten in James's form.
+   · ONE STRAY: "Niogo[76]" in chapter I is a marker typed as text (the printed page sets a star on both "Niogo" and
+     "Kôyi" for the one note, "Official titles held by Court ladies"; note 76 is in chapter VIII). It goes.
+   · "b.c." in small capitals is written out in capitals, as printed. */
+function genjiPrep(h, warn) {
+  const count = (rx) => (h.match(rx) || []).length;
+  const want = (what, n, rx) => { const k = count(rx); if (k !== n) throw new Error("genji: expected " + n + " " + what + ", found " + k); };
+  const s0 = h.indexOf("*** START OF"), e0 = h.indexOf("*** END OF");
+  const a = h.indexOf('<h2><a id="Introduction"></a>INTRODUCTION</h2>');
+  const b = h.indexOf('<h2><a id="CLASSICAL_POETRY_OF_JAPAN"></a>');
+  if (s0 < 0 || e0 < 0 || a < 0 || b < a) throw new Error("genji: the anthology's Genji is not where it was");
+  h = h.slice(s0, h.indexOf("\n", s0) + 1) + h.slice(a, b) + '<hr class="chap" />\n' + h.slice(e0);
+  const odd = [...new Set(h.match(/&[A-Za-z0-9#]+;/g) || [])].filter((e) => !/^&(?:amp|lt|gt|quot|nbsp);$/.test(e));
+  if (odd.length) warn("genji: entities the prep does not know: " + odd.join(" "));
+  want("division rules already in the file", 1, /<hr class="chap"/g);
+  /* the heads */
+  want("Introduction heads", 1, /<h2><a id="Introduction"><\/a>INTRODUCTION<\/h2>\s*<h3>BY THE TRANSLATOR<\/h3>/g);
+  h = h.replace(/<h2><a id="Introduction"><\/a>INTRODUCTION<\/h2>\s*<h3>BY THE TRANSLATOR<\/h3>/, '<h4 id="GENJI_INTRO">INTRODUCTION</h4>');
+  want("running titles", 1, /<h2><a id="GENJI_MONOGATARI"><\/a>GENJI MONOGATARI<\/h2>\s*/g);
+  h = h.replace(/<h2><a id="GENJI_MONOGATARI"><\/a>GENJI MONOGATARI<\/h2>\s*/, "");
+  let k = 0;
+  h = h.replace(/<h2>(?:<a id="[^"]*"><\/a>)?CHAPTER ([IVX]+)<\/h2>\s*<h3>(?:<a id="[^"]*"><\/a>)?([\s\S]*?)<\/h3>/g, (w, r, t) => {
+    if (r !== toRoman(++k)) throw new Error("genji: chapter " + k + " is headed " + r);
+    return '<hr class="chap" />\n<h5 id="GENJI_' + r + '">' + r + "</h5>\n<h4>" + t + "</h4>";
+  });
+  if (k !== 17) throw new Error("genji: " + k + " chapter heads, not 17");
+  const left = (h.slice(0, h.indexOf("*** END OF")).match(/<h2\b/g) || []).length;
+  if (left) throw new Error("genji: " + left + " h2 head(s) left in the Genji");
+  /* the drop capitals */
+  want("drop capitals", 18, /<div class="figleft"><img alt="[A-Z]"[^>]*><\/div>\s*<p>(?:<br>)?\s*/g);
+  h = h.replace(/<div class="figleft"><img alt="([A-Z])"[^>]*><\/div>\s*<p>(?:<br>)?\s*/g, "<p>$1");
+  /* the stray marker */
+  want("stray markers", 1, /Niogo\[76\]/g);
+  h = h.replace("Niogo[76]", "Niogo");
+  /* the markers */
+  want("note markers", 131, /<a class="fnanchor pginternal" href="#Footnote_(\d+)_\1">\[\1\]<\/a>/g);
+  h = h.replace(/<a class="fnanchor pginternal" href="#Footnote_(\d+)_\1">\[\1\]<\/a>/g, '<a href="#Footnote_$1_$1" class="fnanchor">[$1]</a>');
+  /* small capitals */
+  want("small-capital runs", 2, /<span class="smcap">[^<]*<\/span>/g);
+  h = h.replace(/<span class="smcap">([^<]*)<\/span>/g, (w, t) => t.toUpperCase());
+  /* verse and quotations */
+  want("verse blocks", 128, /<div class="poem">/g);
+  h = pgTakeDivs(h, "poem", (blk) => {
+    const st = blk.split('<div class="stanza">').slice(1);
+    const paras = st.map((s) => [...s.matchAll(/<span class="i\d">([\s\S]*?)(?:<br>)?\s*<\/span>/g)].map((m) => m[1].replace(/\s+/g, " ").trim()).join("<br>"));
+    if (!paras.length || paras.some((p) => !p)) throw new Error("genji: a verse block with an empty stanza: " + blk.slice(0, 80));
+    return "<blockquote>" + paras.map((p) => "<p>" + p + "</p>").join("") + "</blockquote>";
+  });
+  want("verse lines left", 0, /<span class="i\d"/g);
+  want("quotation blocks", 9, /<div class="blockquot">/g);
+  h = pgTakeDivs(h, "blockquot", (blk) => "<blockquote>" + blk.replace(/^<div[^>]*>/, "").replace(/<\/div>\s*$/, "") + "</blockquote>");
+  return h;
+}
+
+/* ============================================================
    GOGOL'S DEAD SOULS — Hogarth's translation, a Gutenberg file reshaped into the `pgchapters` form   (prep: "gogol")
    ============================================================
    Dec 2026. Gutenberg ebook 1081 (1997, re-marked by David Widger) is D. J. Hogarth's translation as Everyman's
@@ -56712,7 +56852,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "kropotkin" ? kropotkinPrep(x, warn) : BOOK.prep === "gogol" ? gogolPrep(x, warn) : BOOK.prep === "reed" ? reedPrep(x, warn) : BOOK.prep === "herzen" ? herzenPrep(x, warn) : BOOK.prep === "herberstein" ? herbersteinPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "kropotkin" ? kropotkinPrep(x, warn) : BOOK.prep === "gogol" ? gogolPrep(x, warn) : BOOK.prep === "genji" ? genjiPrep(x, warn) : BOOK.prep === "reed" ? reedPrep(x, warn) : BOOK.prep === "herzen" ? herzenPrep(x, warn) : BOOK.prep === "herberstein" ? herbersteinPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +
