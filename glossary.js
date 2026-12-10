@@ -14524,7 +14524,19 @@ window.GLOSSARY = {
 "Lake_Itasca": "",
 "Mark_Twain": "",
 "Ojibwe": "",
-"Ozaawindib_(Cass_Lake)": ""
+"Ozaawindib_(Cass_Lake)": "",
+"Athenæum_(Das_Deutsche_Haus)": "",
+"Benjamin_Harrison_Presidential_Site": "",
+"Cole_Motor_Car_Company": "",
+"Corydon,_Indiana": "",
+"German_Americans": "",
+"Hinkle_Fieldhouse": "",
+"Hoosier_hysteria": "",
+"James_Whitcomb_Riley": "",
+"James_Whitcomb_Riley_Museum_Home": "",
+"Midwestern_United_States": "",
+"Romanesque_architecture": "",
+"Turners": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21561,7 +21573,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Fort_Matanzas_National_Monument": "1740–1742",
 "Gulf_Islands_National_Seashore": "1971",
 "Henry_Rowe_Schoolcraft": "1793–1864",
-"Mark_Twain": "1835–1910"
+"Mark_Twain": "1835–1910",
+"Athenæum_(Das_Deutsche_Haus)": "1893–1898",
+"Benjamin_Harrison_Presidential_Site": "1874–1875",
+"Cole_Motor_Car_Company": "1909–1925",
+"Hinkle_Fieldhouse": "1927–1928",
+"James_Whitcomb_Riley": "1849–1916",
+"James_Whitcomb_Riley_Museum_Home": "1872"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31366,7 +31384,19 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Lake_Itasca": ["Itasca Lake"],
 "Mark_Twain": ["Samuel Clemens"],
 "Ojibwe": ["Ojibwa","Chippewa"],
-"Ozaawindib_(Cass_Lake)": ["Ozawindib","Ozaawindib","Oza Windib"]
+"Ozaawindib_(Cass_Lake)": ["Ozawindib","Ozaawindib","Oza Windib"],
+"Athenæum_(Das_Deutsche_Haus)": ["Das Deutsche Haus","Deutsche Haus"],
+"Benjamin_Harrison_Presidential_Site": ["Benjamin Harrison Home","Benjamin Harrison House"],
+"Cole_Motor_Car_Company": ["Joseph Jarrett Cole","Cole Motor Car"],
+"Corydon,_Indiana": ["Corydon"],
+"German_Americans": ["German Americans","German American","German-Americans","German-American"],
+"Hinkle_Fieldhouse": ["Butler Fieldhouse"],
+"Hoosier_hysteria": ["Hoosier Hysteria"],
+"James_Whitcomb_Riley": ["Hoosier Poet"],
+"James_Whitcomb_Riley_Museum_Home": ["James Whitcomb Riley Home","James Whitcomb Riley House","Riley Home"],
+"Midwestern_United_States": ["Midwest","American Midwest"],
+"Romanesque_architecture": ["Romanesque","Romanesque style","Romanesque Revival"],
+"Turners": ["Turnverein","Turnvereine","Turnvereins","Turner societies","Turner society","Socialer Turnverein"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46225,7 +46255,19 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Lake_Itasca": ["place","lake","geography","united states","minnesota"],
 "Mark_Twain": ["person","literature","united states","19th century","missouri"],
 "Ojibwe": ["people","history","north america","united states","canada","minnesota"],
-"Ozaawindib_(Cass_Lake)": ["person","people","history","exploration","minnesota","19th century"]
+"Ozaawindib_(Cass_Lake)": ["person","people","history","exploration","minnesota","19th century"],
+"Athenæum_(Das_Deutsche_Haus)": ["building","architecture","immigration","united states","indiana"],
+"Benjamin_Harrison_Presidential_Site": ["building","history","united states","indiana"],
+"Cole_Motor_Car_Company": ["institution","industry","technology","united states","indiana"],
+"Corydon,_Indiana": ["place","city","capital","history","united states","indiana"],
+"German_Americans": ["people","immigration","united states","germany"],
+"Hinkle_Fieldhouse": ["building","sport","united states","indiana"],
+"Hoosier_hysteria": ["concept","sport","united states","indiana"],
+"James_Whitcomb_Riley": ["person","literature","poetry","united states","indiana"],
+"James_Whitcomb_Riley_Museum_Home": ["building","literature","united states","indiana"],
+"Midwestern_United_States": ["region","geography","united states"],
+"Romanesque_architecture": ["concept","architecture","art","europe"],
+"Turners": ["institution","immigration","society","united states","germany","19th century"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
