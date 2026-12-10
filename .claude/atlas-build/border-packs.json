@@ -3,13 +3,13 @@
   "packs": {
     "british-africa-1945": {
       "states": {
-        "british_africa_1945": { "label": "British Africa", "cliopatria": ["British Africa"], "years": [1945], "cards": ["ww2-168"], "why": "ww2-168: the United Kingdom and its colonies in 1945, at the end of Churchill's wartime premiership" }
+        "british_africa_1945": { "label": "British Africa", "cliopatria": ["British Africa"], "years": [1940,1945], "cards": ["ww2-168"], "why": "ww2-168: the United Kingdom and its colonies in 1945, at the end of Churchill's wartime premiership" }
       }
     },
     "british-empire-1945": {
       "states": {
-        "british_colonies_1945": { "label": "British Colonial Empire", "cliopatria": ["British Colonial Empire"], "years": [1945], "cards": ["ww2-168"], "why": "ww2-168: the United Kingdom and its colonies in 1945, at the end of Churchill's wartime premiership" },
-        "uk_1945": { "label": "Kingdom of Great Britain", "cliopatria": ["Kingdom of Great Britain"], "years": [1945], "cards": ["ww2-168"], "why": "ww2-168: the United Kingdom and its colonies in 1945, at the end of Churchill's wartime premiership" }
+        "british_colonies_1945": { "label": "British Colonial Empire", "cliopatria": ["British Colonial Empire"], "years": [1940,1945], "cards": ["ww2-168"], "why": "ww2-168: the United Kingdom and its colonies in 1945, at the end of Churchill's wartime premiership" },
+        "uk_1945": { "label": "Kingdom of Great Britain", "cliopatria": ["Kingdom of Great Britain"], "years": [1940,1945], "cards": ["ww2-168"], "why": "ww2-168: the United Kingdom and its colonies in 1945, at the end of Churchill's wartime premiership" }
       }
     },
     "byeonhan": {
@@ -25,6 +25,11 @@
     "france-fifth": {
       "states": {
         "france_fifth": { "label": "French Fifth Republic", "cliopatria": ["French Fifth Republic"], "years": [1959], "cards": ["ww2-197"], "why": "ww2-197: France and its territories at the height of de Gaulle's presidency" }
+      }
+    },
+    "germany-1919": {
+      "states": {
+        "germany_1919": { "label": "Germany", "cliopatria": ["German Empire"], "years": [1919], "cards": ["ww2-043"], "why": "ww2-043: Germany in 1919, the year the party was founded in Munich (Cliopatria names the 1919 row German Empire)" }
       }
     },
     "goguryeo": {
