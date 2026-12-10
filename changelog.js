@@ -40,7 +40,7 @@ window.FOLIO_VERSION = { v: "1.1604", released: "2026-12-10T04:05Z" };
 window.CHANGELOG = [
   {
     d: "2026-12-10",
-    t: "52 new glossary terms on geography cards; the Grand Canal drawn as a line",
+    t: "52 new glossary terms on geography cards; the Grand Canal as a line",
     items: [
       "52 new glossary terms and better links on United States and China geography cards, with three wording fixes.",
       "New pictures on four China geography cards, and the Gobi Desert's box gives its highest point and average temperature.",
