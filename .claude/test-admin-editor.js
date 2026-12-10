@@ -165,7 +165,7 @@ const gm=await p.evaluate(()=>({
   dormant:[...document.querySelectorAll("[data-gmpick]")].filter(b=>/dormant/.test(b.textContent)).map(b=>b.dataset.gmpick),
   rows:document.querySelectorAll(".gm-row").length,
 }));
-check("Minigames tab lists every game, dormant ones marked", gm.tab&&["crossword","whatyear","pie","truefalse","whosaid","chrono","thread"].every(k=>gm.picks.includes(k))&&gm.dormant.includes("crossword")&&gm.dormant.includes("chrono")&&!gm.dormant.includes("whatyear"), JSON.stringify(gm));
+check("Minigames tab lists every game, dormant ones marked", gm.tab&&["crossword","whatyear","pie","truefalse","whosaid","chrono","thread"].every(k=>gm.picks.includes(k))&&gm.dormant.includes("crossword")&&gm.dormant.includes("chrono")&&gm.dormant.includes("whatyear")&&!gm.dormant.includes("pie"), JSON.stringify(gm));
 check("...and the crossword's pool is listed", gm.rows>20, String(gm.rows));
 await p.evaluate(()=>document.querySelector(".gm-row [data-gmedit]").click());
 await p.waitForTimeout(300);

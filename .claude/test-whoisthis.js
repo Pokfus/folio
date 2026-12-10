@@ -35,6 +35,12 @@ function serve() {
     if (p === "/") p = "/index.html";
     const f = path.join(ROOT, p);
     if (!f.startsWith(ROOT) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.writeHead(404); return res.end("not found"); }
+    /* Who is this? is DORMANT since 2026-12-10 (DORMANT_GAMES in app.js): the suite plays it revived, serving app.js with its key
+       taken out of that list — reviving it is exactly that edit — so the page and its dealer stay proven. */
+    if (p === "/app.js") {
+      res.writeHead(200, { "Content-Type": "text/javascript" });
+      return res.end(fs.readFileSync(f, "utf8").replace(/(const DORMANT_GAMES = \[[^\]]*?), "whoisthis"/, "$1"));
+    }
     res.writeHead(200, { "Content-Type": MIME[path.extname(f)] || "application/octet-stream" });
     fs.createReadStream(f).pipe(res);
   });
