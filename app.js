@@ -48365,6 +48365,24 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function linkOverviewGloss(container, card, off, scope) {
     const ov = card && card.overview, own = (ov && Array.isArray(ov.glossOff)) ? ov.glossOff : [];
     const offAll = (off || []).concat(own);
+    /* `ov.links` (2026-12-10, on request: wh-321's "Thebes" is the Greek city, which no alias may claim site-wide): { surface: glossary key }, the
+       first occurrence of each surface in the table's text wrapped as a hand link before the automatic pass, which then leaves it alone */
+    const links = (ov && ov.links && typeof ov.links === "object") ? ov.links : {};
+    for (const surf of Object.keys(links)) {
+      const key = String(links[surf] || ""); if (!surf || !key || !(key in window.GLOSSARY)) continue;
+      let done = false;
+      container.querySelectorAll(".card-overview .ov-v, .card-overview .ov-name").forEach((el) => {
+        if (done) return;
+        const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null); let n;
+        while (!done && (n = w.nextNode())) {
+          if (n.parentNode && n.parentNode.closest && n.parentNode.closest(".ttip")) continue;
+          const i = n.nodeValue.indexOf(surf); if (i < 0) continue;
+          const after = n.splitText(i); after.splitText(surf.length);
+          const sp = document.createElement("span"); sp.className = "ttip"; sp.setAttribute("data-k", key); sp.textContent = surf;
+          after.parentNode.replaceChild(sp, after); done = true;
+        }
+      });
+    }
     container.querySelectorAll(".card-overview .ov-v, .card-overview .ov-name").forEach((el) => {
       try { autoLinkGlossary(el, card && card.answer, offAll, scope, card && card.id); } catch (err) {}
     });

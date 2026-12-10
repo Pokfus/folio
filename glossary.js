@@ -26465,7 +26465,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Axis_powers": ["Axis alliance"],
 "Lebensraum": ["living space"],
 "Alaric_I": ["Alaric"],
-"Arcadia": ["Arkadia"],
+"Arcadia": ["Arkadia","Arcadian","Arcadians"],
 "Battle_of_Leuctra": ["Leuctra"],
 "Palatine_Hill": ["Palatine"],
 "Marcus_Terentius_Varro": ["Varro"],
@@ -26558,7 +26558,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Panhellenism": ["Panhellenistic","Panhellenic"],
 "Yuri_Dolgorukiy": ["Yuri Dolgoruki","Yuri Dolgorukiy","Yury Dolgoruky","Yuri Dolgoruky"],
 "Ivan_I_of_Moscow": ["Ivan I","Ivan Kalita","Ivan the Purse"],
-"Khan_(title)": ["khan","khans"],
+"Khan_(title)": ["khan","khans","Khans"],
 "Continental_climate": ["continental climate"],
 "Estuary": ["estuarine"],
 "River_delta": ["delta","deltaic"],
@@ -28908,7 +28908,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Shrauta": ["Srauta","Śrauta","Shrauta ritual"],
 "Yajna": ["Yagna","Yajña","Yagya"],
 "Ashvamedha": ["Asvamedha","Aśvamedha"],
-"Brahmin": ["Brahmins","Brahman priest"],
+"Brahmin": ["Brahmins","Brahman priest","Brahmans"],
 "Purusha_Sukta": ["Purusa Sukta","Puruṣa Sūkta","Hymn of Man"],
 "Later_Vedic_period": ["later Vedic age","Brahmana period"],
 "Videgha_Mathava": ["Mathava","Mathava the Videgha"],
@@ -32456,7 +32456,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ganghwa_Island": ["Ganghwa","Kanghwa Island"],
 "Proso_millet": ["broomcorn millet","proso millet","common millet"],
 "Ukikunden_site": ["Ukikunden"],
-"Xianren_Cave": ["Xianrendong Cave","Xianrendong"]
+"Xianren_Cave": ["Xianrendong Cave","Xianrendong"],
+"Phocis": ["Phocian","Phocians"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
