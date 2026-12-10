@@ -1,4 +1,4 @@
-# Atlas v2 border audit — is every polity's seat inside its faces? (2026-10-16; the Roman Kingdom corrected 2026-10-18, §7; two Roman borders from AWMC and the island rule, 2026-12-06, §8–§9)
+# Atlas v2 border audit — is every polity's seat inside its faces? (2026-10-16; the Roman Kingdom corrected 2026-10-18, §7; two Roman borders from AWMC and the island rule, 2026-12-06, §8–§9; Samosata, 2026-12-10, §8.1)
 
 Owner feedback: *the earliest borders of the Roman Kingdom do not include Rome.* This page answers it (§1), audits every
 card-linked polity the same way (§2), says what the build itself got wrong and what was fixed in the pipeline (§3), lists the
@@ -393,16 +393,52 @@ adaptations by series and date, which would have dropped the second fix of one d
   it, but that is the province of about 200, which also holds Gerasa and Philadelphia — cities Cliopatria's own rows make Roman from
   6 CE and 27 BCE — so "the province is what the Nabataeans held before 106" would hand two cities of the Decapolis to the kingdom.
   Cliopatria gives Bostra to Rome from 63 BCE; its own earlier Nabataean rows (to 64 BCE) hold Bostra but also Gerasa, Philadelphia and
-  at one point Damascus. No open line separates the kingdom from the Decapolis: left, with the upstream issue.
+  at one point Damascus. No open line separates the kingdom from the Decapolis: left, with the upstream issue. **Searched again 2026-12-10** (the year audit of 99 CE, on the owner's
+  request to fix it): AWMC's whole `political_shading` folder at the pinned commit (Alexander, the Hasmoneans, Herod, Persia, Rome in
+  60 BCE, 117 and 200 CE, the provinces of 200 CE and after Diocletian) has no Nabataean polygon and no extent between 60 BCE and 117 CE;
+  OpenHistoricalMap (CC0) has no Nabataean relation, and its `Imperium Romanum` of 80–106 CE (relation 2849323, tagged
+  `fixme:s = needs source for boundary lines`) leaves Bostra 70 km outside but also Gerasa (30 km), Philadelphia (36 km) and Madaba
+  — the same Decapolis fault the other way. Still left.
 - **Commagene and Samosata (A1c).** The 117 extent holds all of Osroene (Trajan's conquest), so it gives no line for 72–113. The
-  200 CE linework has a line along the Euphrates, generalised to 20–30 km chords, that passes 0.33 km from Samosata's point: it cannot
-  put the city on the Roman side with any margin, so no `check` on Samosata could pass honestly. Left, with the upstream issue. (The
-  Osroene rows' lobe west of that line could be given to Rome from it; that would be a correction no named place verifies.)
+  200 CE linework has a line along the Euphrates, generalised to 20–30 km chords, that passes 0.33 km from Samosata's point. **Fixed on
+  2026-12-10 without AWMC** (§8.1): Osroene's lobe west of the Euphrates, cut by Natural Earth's centreline.
 - **The Bosporan Kingdom over all Crimea (A1e).** AWMC's extents do not hold Chersonesus or Panticapaeum and there is no Bosporan
-  polygon. Left.
-- **Yongchang (A1f).** No open polygon. Left, with the upstream issue.
+  polygon. Left. 2026-12-10: OpenHistoricalMap has no boundary alive in 99–100 CE in Crimea (a box of 32–37.5 E, 44–46 N, 206
+  relations, none of them ancient), and Cliopatria's own rows give Chersonesus to Rome only in 68–77 CE. Still left.
+- **Yongchang (A1f).** No open polygon. Left, with the upstream issue. 2026-12-10: no Cliopatria row of 150 BCE – 400 CE holds Baoshan
+  or even Dali (Han, Xin, Shu Han, Cao Wei and Western Jin all stop east of them), so the source's own later rows give no line either;
+  OpenHistoricalMap has no boundary alive in 99–100 CE in Yunnan (96–103 E, 22–28 N). Still left.
 - **Kush's capital (A5).** Wikidata's Q241790 has two P36 statements, Q743282 and Q5780, neither dated, and the capitals table
   (`frozen/state-capitals.json`) is keyed by state cards, of which Kush has none. Left.
+
+### 8.1 Samosata (2026-12-10): Osroene's lobe west of the Euphrates
+
+**The fault.** Cliopatria's `Kingdom of Osroene` row of 78–113 crosses the Euphrates and holds Samosata and about 1,150 km² north-west of
+it, while every other city of Commagene (Perrhe, Arsameia, Nemrut Dağı, Doliche, Zeugma) is in the Roman rows; the Commagene rows end in 77.
+Commagene was annexed in Vespasian's fourth year (72 CE): Josephus, *Jewish War* 7.7.1–2 (Whiston, public domain;
+https://www.gutenberg.org/cache/epub/2850/pg2850.txt, read 2026-12-10) has Paetus take "Samoseta, the capital of Commagene, [which] lies upon
+Euphrates", and the king's sons flee "over Euphrates" to Parthia. The river was the line; Wikidata Q332137 dates the kingdom's end to 72.
+
+**The fix** `rome-samosata` (an `add` fix, `over: ["osroene"]`, years 78–113 — every Roman row of the Osroene row's years: 78–83, 84–90,
+91–105, 106–113). `derive-awmc-fixes.js` learnt two inputs for it: `derive.row`, a Cliopatria row itself as one of the areas intersected
+(its geometry's sha256 kept in `derive.rowSha`, recomputed by `--check`), and `derive.side`, the side of a pinned line — here Natural
+Earth's 10m river and lake centrelines (`ne-10m-rivers`, public domain; the parts named `Euphrates` and `Firat`), chained, crossing the box
+once, closed along the box through the corner `keep`. The ring is the Osroene row ∩ the box [38.0, 37.38, 39.1, 37.85] ∩ the river's west
+side: 51 vertices, 1,154.6 km², and no vertex on a side of the box, so every vertex is Cliopatria's or the river's. Natural Earth enters
+history.bin's header as its 15th source.
+
+**Measured** on the built file (point in face, the finest level):
+
+| place | 77 CE | 78 CE | 99 CE | 100 CE | 113 CE | 114 CE |
+|---|---|---|---|---|---|---|
+| Samosata (38.52, 37.52) | Osroene | **Rome** | **Rome** | **Rome** | **Rome** | Rome |
+| Edessa (38.79, 37.15) | Osroene | Osroene | Osroene | Osroene | Osroene | Rome |
+| Perrhe, Zeugma, Birecik | Rome | Rome | Rome | Rome | Rome | Rome |
+
+**What the margin is.** Samosata lies 0.38 km west of the centreline, so the check asks 300 m, not the 2 km of the other fixes. The
+city's mound is under the Atatürk reservoir and the centreline runs down the reservoir; a generalised line cannot give the city a wider
+margin, and none is claimed: the fix moves the lobe that Cliopatria draws across the river, and Samosata goes with it. `history.bin`
+10,742,504 → 10,744,092 bytes; the land files are byte-identical; `check-history.js` and `seats-known.json` unchanged.
 
 ## 9. Islands with no owner (2026-12-06)
 

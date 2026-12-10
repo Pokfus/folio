@@ -17,7 +17,12 @@
      pins     { <source id>: sha256 } of the sources the ring was derived from — the build refuses when sources.json pins other bytes
 
    --check recomputes all of it and fails when the committed file differs; --write rewrites geometry-fixes.json (one fix per line group, as committed). The script
-   never invents a vertex: every vertex of `add` is a vertex of an AWMC polygon or a point where an AWMC edge meets the box. */
+   never invents a vertex: every vertex of `add` is a vertex of an AWMC polygon or a point where an AWMC edge meets the box.
+
+   SINCE 2026-12-10 (the year audit of 99 CE; docs/atlas-v2-border-audit.md §8.1) a fix may also name `derive.row` {name, from, to} — a Cliopatria row
+   intersected as one more area (its geometry's sha256 kept in `derive.rowSha`) — and `derive.side` {source, names, keep} — the side of a pinned line
+   (Natural Earth's river centrelines) that holds the box corner `keep`; `derive.sources` may then be empty. Every vertex is still a source's or a box
+   point. Only `side.source` becomes a pin (Cliopatria is source 0 of history.bin already). */
 "use strict";
 const fs = require("fs"), path = require("path"), crypto = require("crypto");
 const pc = require("polygon-clipping");
