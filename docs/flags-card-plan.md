@@ -59,6 +59,22 @@ carried to its `fl-` twin in the same commit, since both cards render perfectly 
 things; `check-flag-twins.js` is what says so. And each deferral is a judgement about what Commons
 answers today, so if that answer changes, its own entry below says what would have to change with it.
 
+**THE BACKGROUND IS THE FLAG'S OWN SINCE 2026-12-10, AND THIS OVERRIDES "ITS WHOLE ANSWER SIDE IS `gw-NNN`'S"
+BELOW** (on request: "rewrite all the background sections to give the history and meaning of the flag
+specifically"). An `fl-` card's `abstract`, `sources` and `answerDate` are now the FLAG's: sentences 1–5 the
+flag as it is (design, colours, emblems, official or traditional meanings, its law), sentences 6–10 its history
+(earlier flags, designer, adoption, changes); the date line is the flag's own adoption dates (every year of it
+in the prose, `D.not-in-prose`); the citations are the flag's, at the difficulty's tiered bar. It opens `The flag
+of <b>X</b>` (article outside the bold) and is 270–285 words, since the mean-sentence rule (≤28.5) caps ten
+sentences at 285. **The term, the figures grid, the rating and the flag file stay `gw-NNN`'s** and
+`check-flag-twins.js` now compares only those on that link; the `fd-` twin still copies the whole answer side,
+so a correction to a flag background travels to its Draw twin in the same commit. `test-flag-cards.js` accepts a
+background that is the flag's own or, until the pass is done, the twin's whole. Sources that answer from the
+sandbox: Flags of the World (`crwflags.com/fotw`, at most two pages a card), constitutions on Constitute
+Project, flag laws and debates, government pages, and public-domain books on archive.org (Gordon 1915, the
+National Geographic *Flags of the World* of 1917); the CIA World Factbook was shut in February 2026 and
+Britannica is 403. **Rewritten so far**: `fl-001`.
+
 **NO TWO CARDS MAY CARRY THE SAME DESCRIPTION**, which is this deck's own form of a duplicate question
 and which nothing else in the pipeline can see: for a reader who cannot see the flags the alt IS the
 question, so two cards sharing one are two identical questions with different answers, and both cards
