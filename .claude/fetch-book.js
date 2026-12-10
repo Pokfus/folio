@@ -2257,7 +2257,6 @@ const MEG_PAGES = [
 ];
 const megAt = (page) => MEG_PAGES.findIndex((p) => p[0] === page) + 1;
 const MEG_ARRIAN = megAt("Introduction (Arrian)");
-
 const BOOKS = {
   "seneca-letters": {
     title: "Letters from a Stoic",
@@ -34781,6 +34780,246 @@ const BOOKS = {
         let k = 0;
         while (k < 3 && k < bl.length && (/^<p class="bk-head">/.test(bl[k]) || (/^<p>/.test(bl[k]) && bl[k].length < 160 &&
           (/-<\/p>$/.test(bl[k]) || bl[k].replace(/<[^>]+>|[^A-Za-z]/g, "").replace(/[a-z]/g, "").length > 0.6 * bl[k].replace(/<[^>]+>|[^A-Za-z]/g, "").length)))) k++;
+        return Object.assign({}, ch, { html: bl.slice(k).join("\n") });
+      }),
+    },
+  },
+
+  "watson-behaviorism": {
+    title: "Behaviorism",
+    author: "John B. Watson",
+    edition: "Behaviorism, W. W. Norton & Company, New York, 1925 (copyright The People's Institute Publishing Company, 1924, 1925)",
+    written: "1924–25",
+    year: 1924,
+    /* ---------- THE LICENCE ----------
+       Published in New York in 1924–25, so public domain in the United States (every work published there before
+       1930 is). Watson died in 1958: out of copyright where it runs for life plus 50 or 60 years, NOT YET where it
+       runs for life plus 70 (until 2029), so the rights box claims no more than that. */
+    rights:
+      "Public domain in the United States, where it was published in 1924 and 1925. John B. Watson died in 1958, " +
+      "so it is also out of copyright in countries where copyright lasts for the author's life plus sixty years " +
+      "or less, but not yet where it lasts seventy. The text was read off three scans of the 1925 printing in the " +
+      "Internet Archive.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/behaviorism00wats",
+    /* THE ABOUT ESSAY. Every claim about the content was checked against the text below (Albert and the white rat in
+       Lecture VII, Peter and the rabbit in VIII, the "dozen healthy infants" in V, thinking as talking "behind the
+       closed doors of the lips" in X); the life is the outline every account gives. */
+    about: [
+      "<b>Behaviorism</b> is John B. Watson's case for a psychology with no mind in it. Psychology, he argues, " +
+        "should drop consciousness, introspection and every word that names an inner state, and study only what a " +
+        "person can be seen to do: the <i>stimulus</i> that acts on the body and the <i>response</i> it calls out. " +
+        "Its aim is to predict the response from the stimulus, or the stimulus from the response, and so to control " +
+        "behaviour as a physical science controls its objects.",
+      "The twelve lectures build the case in order. The first two set out the programme and its method, the " +
+        "conditioned reflex, by which a new stimulus comes to call out an old response. Lectures III and IV describe " +
+        "the body's organs of response, the muscles and glands. V and VI deny that man inherits instincts or " +
+        "talents, and end with Watson's most quoted boast: give him a dozen healthy infants and he will train any " +
+        "one of them to become any type of specialist. VII and VIII find only three unlearned emotional responses, " +
+        "fear, rage and love, and report the experiments on Albert B., an infant conditioned to fear a white rat, " +
+        "and on Peter, a small boy whose fear of a rabbit was taken away. IX treats manual habits, X " +
+        "language, with thinking as talking carried on silently, XI thinking with the whole body, and XII " +
+        "personality as the sum of a person's habits.",
+      "Watson was born in South Carolina in 1878, studied at Chicago and became professor of psychology at Johns " +
+        "Hopkins, where in 1913 he launched behaviourism as a movement. He left the university in 1920 and spent " +
+        "the rest of his working life in advertising, writing for a general audience; he died in 1958. These " +
+        "lectures, given at the People's Institute in New York, were first issued by its publishing company in 1924 " +
+        "and 1925, and in one volume by W. W. Norton in 1925. He revised the book in 1930; this is the first edition.",
+      "How this text was made: no transcription of the book exists, so it was read off three scans of the 1925 " +
+        "printing in the Internet Archive, compared word by word. Watson's stimulus–response schemas and tables " +
+        "are set as tables; those the scans could not read in their columns were typed from the page images. His " +
+        "figures and their captions are not reproduced, nor are his footnotes. Reading slips may remain.",
+    ],
+    /* WHAT THE VOTE LEAVES (Dec 2026), each read against the primary's page image. The engine sets the simple
+       stimulus–response schemas as tables from the primary's columns (`tables`); the seven below are not simple and
+       are TYPED FROM THE PAGE IMAGES of the Princeton scan (leaves 29–30, 49, 50, 65, 112, 136 and 149), each
+       replacing what the OCR made of the page between two sentences of prose. */
+    reFixes: [
+      [/<p>Up to the Advent of Behaviorism Now Showing the Following<\/p>[\s\S]*?(?=<p>While this discussion)/g,
+        () => '<div class="bk-table"><table><tr><th>Up to the Advent of Behaviorism Dominated by Concept of Consciousness:</th><th>Now Showing the Following Leanings:</th></tr>' +
+          "<tr><td>Introspective psychology.<br>Functional psychology.</td><td>Behaviorism.</td></tr>" +
+          "<tr><td>Philosophy.</td><td>Gradually disappearing and becoming the history of science.</td></tr>" +
+          "<tr><td>Ethics.</td><td>Experimental ethics based entirely upon behavioristic methods.</td></tr>" +
+          "<tr><td>Social Psychology.</td><td>Rapidly becoming a behavioristic study of how groups—family, village, national, church and the like—build up habits (attitudes) in the individual during the formative period and thus maintain control of him throughout life.</td></tr>" +
+          "<tr><td>Sociology.</td><td>Merging into behavioristic social psychology and into economics.</td></tr>" +
+          "<tr><td>Religion.</td><td>Being replaced among the educated by experimental ethics.</td></tr>" +
+          "<tr><td>Psycho-Analysis (Based largely upon religion, introspective psychology, and Voodooism.)</td><td>Being replaced slowly by behavioristic studies on the human child where scientific methods are being established for conditioning and unconditioning the child. When such studies are carried to an ideal state, there should be no reason for psychopathic breakdowns or disturbances in the adult.</td></tr></table></div>\n",
+        "typed from the page images (pp. 17–18): the chart of the mental sciences, its head repeated over the page, set as one table"],
+      [/<div class="bk-table"><table><tr><td>Stimuli given<\/td>[\s\S]*?<p>hereditary wealth, etc\.<\/p>/g,
+        () => '<div class="bk-table"><table><tr><th>Stimuli given</th><th>Reaction—outcome—too complicated for prediction</th></tr><tr><th>S</th><th>R</th></tr>' +
+          ["Overthrow of monarchy; formation of Soviet government", "War", "Prohibition", "Easy divorce", "No marriage", "Children brought up in ignorance of their parents",
+            "Substitution of physiological ethics for religion", "Equalization of wealth", "Elimination of hereditary wealth, etc."].map((t) => "<tr><td>" + t + "</td><td>?</td></tr>").join("") + "</table></div>",
+        "typed from the page image (p. 37): the schema of social experiments with the outcome unknown"],
+      [/<div class="bk-table"><table><tr><th>S<\/th><th>R<\/th><\/tr><tr><td>\?<\/td><td>Marriage under modern[\s\S]*?Correct deportment etc\.<\/p><\/blockquote>/g,
+        () => '<div class="bk-table"><table><tr><th>S</th><th>R</th></tr>' +
+          ["Marriage under modern financial pressure", "Continence in great cities where social control is difficult", "Joining the church", "Truthfulness",
+            "Rapid acquisition of skill in a special line", "Correct deportment etc."].map((t) => "<tr><td>?</td><td>" + t + "</td></tr>").join("") + "</table></div>",
+        "typed from the page image (p. 38): the schema of approved reactions with the stimulus unknown"],
+      [/\(Z\) above\. Here the reaction/g, () => "(2) above. Here the reaction", "the figure 2 read as Z"],
+      [/<div class="bk-table"><table><tr><td>Sense organ:[\s\S]*?Change in position of head /g,
+        () => '<div class="bk-table"><table><tr><th></th><th>Sense organ:</th><th>Stimulated by:</th></tr>' +
+          [["(Visual sense)", "Eye", "Ether vibration"], ["(Auditory sense)", "Ear (cochlea)", "Air waves"], ["(Olfactory sense)", "Nose", "Gaseous particles"],
+            ["(Gustatory sense)", "Tongue", "Sapid fluids"], ["(Dermal sense—", "Skin", ""], ["a—temperature", "", "Warm objects<br>Cold objects"],
+            ["b—pressure", "", "Contact with any object"], ["c—pain)", "", "Cutting, burning, pricking"],
+            ["(So-called kinaesthetic sense)", "Muscles<br>Tendons", "Change in position of muscle<br>Change in position of tendon"],
+            ["(Equilibration sense)", "Ear (semi-circular canals)", "Change in position of head"]].map((r) => "<tr>" + r.map((c) => "<td>" + c + "</td>").join("") + "</tr>").join("") +
+          "</table></div>\n<p>",
+        "typed from the page image (p. 53): the sense organs and their stimuli"],
+      [/<p>Subject J<\/p>[\s\S]*?(?=<p>Chart I \(right two columns\))/g,
+        () => '<p>Subject J</p>\n<p class="bk-head">Chart I</p>\n<p>showing daily record of results on the two hands:</p>\n' +
+          '<div class="bk-table"><table><tr><th>Age</th><th>Time of suspension (in seconds)</th><th></th><th>Work done on adders (in inches)</th><th></th></tr>' +
+          "<tr><th>in Days</th><th>Right</th><th>Left</th><th>Right</th><th>Left</th></tr>" +
+          [["1", "1.2", "5.6", "16.16", "13.75"], ["2", "2.2", "3.0", "25.00", "15.00"], ["3", ".6", "1.4", "37.50", "36.25"], ["4", ".6", ".4", "12.00", "15.00"],
+            ["5", "1.2", "1.0", "15.00", "27.00"], ["6", "1.0", "1.6", "17.16", "16.00"], ["7", ".6", "3.2", "21.25", "29.37"], ["8", "1.0", "2.2", "24.16", "18.37"],
+            ["9", "1.8", "1.8", "17.25", "13.00"], ["10", "1.4", ".6", "28.00", "9.00"], ["Average", "1.16", "2.08", "21.34", "19.27"]]
+            .map((r) => "<tr>" + r.map((c) => "<td>" + c + "</td>").join("") + "</tr>").join("") + "</table></div>\n" +
+          '<div class="bk-table"><table><tr><td>Longer with right</td><td>3</td><td>More work with right</td><td>7</td></tr><tr><td>Longer with left</td><td>6</td><td>More work with left</td><td>3</td></tr><tr><td>Equal</td><td>1</td><td>Equal</td><td>0</td></tr></table></div>\n',
+        "typed from the page image (p. 100): Chart I, the two hands of Subject J"],
+      [/(?<=<p>The Activity Stream as a Substitute for James’ “Stream of Consciousness”<\/p>)|<p>(?=The Activity Stream as a Substitute for James’ “Stream of Consciousness”<\/p>)/g,
+        (m) => (m ? '<p class="bk-head">' : ""), "a centred head set wider than the column's head test allows"],
+      [/<div class="bk-table"><table><tr><th>S \(U\)<\/th><th>R<\/th><\/tr><tr><td>Loud sounds<\/td>[\s\S]*?erection of penis, etc\.<\/td><\/tr><\/table><\/div>/g,
+        () => '<div class="bk-table"><table><tr><th>(U)S</th><th>(U)R</th></tr><tr><td>Loud sounds<br>Loss of support</td><td>Checking of breathing, “jump” or start of whole body, crying, often defaecation and urination (and many others not worked out experimentally. Probably the largest group of part reactions are visceral).</td></tr></table></div>\n' +
+          "<p>(Ordinarily called Rage:)</p>\n" +
+          '<div class="bk-table"><table><tr><th>(U)S</th><th>(U)R</th></tr><tr><td>Restraint of bodily movement</td><td>Stiffening of whole body, screaming, temporary cessation of breathing, reddening of face changing to blueness of face, etc. It is obvious that while there are general overt responses, the greatest concentration of movement is in the visceral field. Blood tests of infants so manhandled show that there is an increase in blood sugar. This means probably an increase in the secretion of the adrenal glands.</td></tr></table></div>\n' +
+          "<p>(Ordinarily called Love:)</p>\n" +
+          '<div class="bk-table"><table><tr><th>(U)S</th><th>(U)R</th></tr><tr><td>Stroking skin and sex organs, rocking, riding on foot, etc.</td><td>Cessation of crying; gurgling, cooing and many others not determined. That visceral factors predominate is shown by changes in circulation and in respiration, erection of penis, etc.</td></tr></table></div>',
+        "typed from the page image (p. 124): the three schemas of fear, rage and love"],
+      [/<p>Play room and crib\. look his toys[\s\S]*?<\/blockquote>/g,
+        () => '<div class="bk-table"><table>' + [["Play room and crib", "Took his toys, got into crib without protest."], ["White ball rolled in", "Picked it up and held it."],
+          ["Fur rug hung over crib", "Cried until it was removed."], ["Fur coat hung over crib", "Cried until it was removed."], ["Cotton", "Whimpered, withdrew, cried."],
+          ["Hat with feathers", "Cried."], ["White toy rabbit of rough cloth", "Neither negative nor positive reaction."], ["Wooden doll", "Neither negative nor positive reaction."]]
+          .map((r) => "<tr><td>" + r[0] + "</td><td>" + r[1] + "</td></tr>").join("") + "</table></div>",
+        "typed from the page image (p. 137): Peter's reactions on the next day"],
+      [/<p class="bk-head">(?:Io Understand|What Ts a Stumulus\?|The Behaviorist’'s|Are ‘Mental Traits|The Conclusior|What 1S Thinking\?|Presenting the Thesis That Our Personality 1S|Use of Corporal Pumshment)/g,
+        (m) => m.replace("Io Understand", "To Understand").replace("What Ts a Stumulus?", "What Is a Stimulus?").replace("Behaviorist’'s", "Behaviorist’s")
+          .replace("‘Mental Traits", "‘Mental’ Traits").replace("Conclusior", "Conclusion").replace("1S", "Is").replace("Pumshment", "Punishment"),
+        "heads the primary misread, read off the other two scans (Io, Ts, Stumulus, ’', 1S, Conclusior, Pumshment, ‘Mental without its close)"],
+      [/, Is Behaviorism Merely a Methodological Approach to the Study of<\/p>\n<p class="bk-head">Psychological Problems/g,
+        () => '.</p>\n<p class="bk-head">Is Behaviorism Merely a Methodological Approach to the Study of Psychological Problems',
+        "a two-row head whose first row ran into the paragraph above it (p. 16)"],
+      [/<p>(Differences in Structure and Differences in Early Training Will Account|Substitution In the Field of Total Bodily Reactions \(Conditioned)<\/p>\n<p class="bk-head">/g,
+        (m, a) => '<p class="bk-head">' + a.replace("Substitution In", "Substitution in") + " ",
+        "two-row heads whose first row was read as a paragraph"],
+      [/<p>Simultaneous Acquisition of Manual, Language and Visceral Organizations (?=It certainly)/g,
+        () => '<p class="bk-head">Simultaneous Acquisition of Manual, Language and Visceral Organizations</p>\n<p>',
+        "a head run into the paragraph below it (p. 202)"],
+      [/<p class="bk-head">Problems, Methods, Technique, and Samples of Results Analyzing Psychological Problems<\/p>/g,
+        () => '<p class="bk-head">Analyzing Psychological Problems</p>', "the lecture's subtitle (the tab carries it) run into its first head"],
+      [/<p>PART II\. The Réle the Glands Play in Everyday Behavior \[TE Glands as Reacting Organs: (.*?) But big Ml peel/g,
+        (m, a) => "<p>The Glands as Reacting Organs: " + a + " But if I peel",
+        "Lecture IV's part title (the tab carries it) and its drop capital T, and “if I” read as “big Ml” (p. 61)"],
+      [/<p>NTRODUCTION:—/g, () => "<p>Introduction:—", "Lecture III's drop capital I"],
+      [/<div class="bk-table"><table><tr><td>Food, acid<\/td><td>Secretion of salivary fluid<\/td><\/tr><\/table><\/div>/g,
+        () => '<div class="bk-table"><table><tr><th>S</th><th>R</th></tr><tr><td>Food, acid</td><td>Secretion of salivary fluid</td></tr></table></div>',
+        "the schema's S……R row, a dotted leader the OCR dropped (p. 30)"],
+      [/<p class="bk-head">Oi a Ea Cs Oa Mia Oe an La R<\/p>\n<p>Food, acid<\/p>\n<p>Sight of pipette (?=We have thus)/g,
+        () => '<div class="bk-table"><table><tr><th>S</th><th>R</th></tr><tr><td>Food, acid<br>or<br>Sight of pipette</td><td>Salivary flow</td></tr></table></div>\n<p>',
+        "typed from the page image (p. 30): the conditioned salivary schema, its leader row read as noise"],
+      [/<p class="bk-head">Seine Ae Ce Salvtek Ne Aare Seen 6 R<\/p>\n<p>Electric Shock<\/p>\n<div class="bk-table"><table><tr><td>or<\/td><td>Withdrawal of foot<\/td><\/tr><tr><td>Buzzer<\/td><td><\/td><\/tr><\/table><\/div>/g,
+        () => '<div class="bk-table"><table><tr><th>S</th><th>R</th></tr><tr><td>Electric Shock<br>or<br>Buzzer</td><td>Withdrawal of foot</td></tr></table></div>',
+        "typed from the page image (p. 31): the conditioned withdrawal schema"],
+      [/<p class="bk-head">Cu Seen Aa Eer Trees \(Ue\) Re<\/p>\n<div class="bk-table"><table><tr><td>Contact with cornea<\/td><td>blink<\/td><\/tr><\/table><\/div>\n<p>but objects which touch the eye often cast a shadow, hence<\/p>/g,
+        () => '<div class="bk-table"><table><tr><th>(U)S</th><th>(U)R</th></tr><tr><td>Contact with cornea</td><td>blink</td></tr></table></div>\n' +
+          '<p>but objects which touch the eye often cast a shadow, hence</p>\n<div class="bk-table"><table><tr><th>(C)S</th><th>(U)R</th></tr><tr><td>Shadow</td><td>blink</td></tr></table></div>',
+        "typed from the page image (p. 99): the two blink schemas, the second lost"],
+      [/<p class="bk-head">\(Gh\) Is or Ece Noone Ne Meee Anette Ee \(Ugc\) a<\/p>\n<p>Sight \(or sound\) of loved object[^\n]*<\/p>/g,
+        () => '<div class="bk-table"><table><tr><th>(C) S</th><th>(U&amp;C) R</th></tr><tr><td>Sight (or sound) of loved object being tampered or interfered with.</td>' +
+          "<td><i>Stiffening of whole body,</i> clenching of hands, reddening and then blackening of face—pronounced breathing, fighting, verbal recrimination, etc.</td></tr></table></div>",
+        "typed from the page image (p. 154): the schema of jealousy"],
+      [/<p class="bk-head">Gey Ery Ete Mee Meer Nias Sne Ce \(Aan \(Gy<\/p>\n<div class="bk-table">[^\n]*<\/div>\n<p>Movement of muscle itself\. Can call out the identical response\. /g,
+        () => '<div class="bk-table"><table><tr><th>(C) S</th><th>(C) R</th></tr><tr><td>(1st order) Visual (circle)</td><td>Two steps to right (or any other muscular response called for by habit series)</td></tr>' +
+          "<tr><td>Then<br>(after further conditioning)<br><i>Movement of muscle itself.</i></td><td>Can call out the identical response.</td></tr></table></div>\n<p>",
+        "typed from the page image (p. 177): the schema of a kinaesthetic habit"],
+      [/let the kidney over-cells P xf Fox ether become excessive—then our whole conduct may become modified\. feelings/g,
+        () => "let the kidney over-secrete and keep the bladder overly full, or the secretions from the sex organs become excessive—then our whole conduct may become modified. Even our social behavior may become involved. We may insult or hurt the feelings",
+        "read off the page image (p. 62): five rows beside Fig. 13, whose caption the OCR set into them"],
+      [/<p>_\. By this the grieving person/g, () => "<p>“By this the grieving person", "Lange's opening quotation mark read as “_.” (p. 108)"],
+      [/We schematise may our/g, () => "We may schematise our", "a word the vote moved; all three scans read “We may schematise our” (p. 21)"],
+      [/and Ill guarantee/g, () => "and I’ll guarantee", "the apostrophe lost in all three scans (p. 82)"],
+      [/Case &amp;\.—-Bobby G\./g, () => "Case 8.—Bobby G.", "the figure 8 read as &amp;"],
+      [/<p class="bk-head">Table 1 Showing Diurnal Course[\s\S]*?(?=\(4\) Effects of Drugs)/g,
+        () => '<p class="bk-head">Table 1 Showing Diurnal Course of Efficiency in a Practised Function</p>\n<p><i>(Figures are given in inches from center of bull’s eye.)</i></p>\n' +
+          '<div class="bk-table"><table><tr><th></th>' + ["B", "Gich", "Gre", "H", "L", "Ray", "Rich", "G", "W", "Av."].map((c) => "<th>" + c + "</th>").join("") + "</tr>" +
+          [["8–9 AM—Av. end of 1st hr.", "6.3 10.3 12.5 11.5 10.2 10.4 7.0 11.8 5.6 10.7"], ["9–10 AM—Av. end of 2nd hr.", "7.2 9.5 11.1 9.9 9.2 11.6 6.9 11.4 6.9 9.3"],
+            ["10–11 AM—Av. end of 3rd hr.", "7.0 10.2 11.6 11.7 8.3 12.1 8.3 9.8 5.9 9.4"], ["11–12 AM—Av. end of 4th hr.", "8.8 9.7 9.6 10.9 8.9 12.3 7.2 11.7 6.3 9.5"],
+            ["12 Noon–1 PM—Av. end of 5th hr.", "10.0 9.7 9.7 12.7 11.3 8.4 8.4 12.5 5.1 8.7"], ["1–2 PM—Av. end of 6th hr.", "7.6 11.6 9.5 10.9 10.0 11.0 7.7 12.5 5.5 9.5"],
+            ["2–3 PM—Av. end of 7th hr.", "8.8 10.0 10.6 11.4 8.8 10.8 6.2 13.0 5.3 9.4"], ["3–4 PM—Av. end of 8th hr.", "6.9 9.8 9.6 12.2 10.0 10.4 5.5 12.1 5.6 9.1"],
+            ["4–5 PM—Av. end of 9th hr.", "7.6 13.3 12.5 9.8 8.7 10.2 5.7 11.0 4.9 9.3"], ["5–6 PM—Av. end of 10th hr.", "9.2 12.3 11.4 9.9 11.0 8.9 5.6 11.7 5.2 9.5"],
+            ["6–7 PM—Av. end of 11th hr.", "7.1 11.3 9.3 16.7 10.3 9.8 5.5 11.8 7.4 9.9"], ["7–8 PM—Av. end of 12th hr.", "8.8 …. 10.4 15.6 9.3 10.0 7.0 11.0 5.5 9.7"]]
+            .map((r) => "<tr><td>" + r[0] + "</td>" + r[1].split(" ").map((c) => "<td>" + c + "</td>").join("") + "</tr>").join("") + "</table></div>\n<p>",
+        "typed from the page image (p. 175): Table 1, the diurnal course of efficiency, checked against the three scans' readings of its rows"],
+      [/Fig\. 1 sh ee hrist-tHe thelial cells and Fig, 2/g, () => "Fig. 1 shows some individual epithelial cells and Fig. 2",
+        "read off the page image (p. 45): a row beside Fig. 1 whose labels the OCR set into it"],
+      [/such as_ the biceps of the arm, the muscles of the leg and\. tieten ke tongue, the six big muscles that control the eye ever movement/g,
+        () => "such as the biceps of the arm, the muscles of the leg and trunk, tongue, the six big muscles that control the eye are made up. Our striped muscles are used whenever movement",
+        "read off the page image (p. 47): the narrow column beside Fig. 4, set letter-spaced"],
+      [/\(those that connect the axone ends in the of this i ty ES: f meurone see Fig\. 8\)\./g,
+        () => "(those that connect the sense organs with the spinal cord—for details of this type of neurone see Fig. 8).",
+        "read off the page image (p. 50): the narrow column beside Fig. 8, whose caption the OCR set into it"],
+      [/It can ocr be shown/g, () => "It can be shown", "a speck at the foot of p. 76 read as “ocr”"],
+      [/If we diagram eua thus we have to put/g,
+        () => 'If we diagram thus</p>\n<div class="bk-table"><table><tr><th>S</th><th>R</th></tr><tr><td>?</td><td>?</td></tr></table></div>\n<p>we have to put',
+        "typed from the page image (p. 149): the schema with two question marks"],
+      [/in chance order:<\/p>\n<p>AL, 21, 3, 7[\s\S]*?On the tenth trial and all succeeding trials:<\/p>\n/g,
+        () => 'in chance order:</p>\n<div class="bk-table"><table>' + [["47, 21, 3, 7, 14, 16, 19, 38, 28, 2, etc.", "50"], ["On the second trial:", ""], ["18, 6, 9, 16, 47, 19, 23, 27, etc.", "50"],
+          ["On the third trial:", ""], ["17, 11, 29, 66, 71, 18, etc.", "50"], ["On the ninth trial:", ""], ["14, 18, etc.", "50"], ["On the tenth trial and all succeeding trials:", ""], ["", "50"]]
+          .map((r) => "<tr><td>" + r[0] + "</td><td>" + r[1] + "</td></tr>").join("") + "</table></div>\n",
+        "typed from the page image (p. 165): the trials of the puzzle box, set as rows ending in act 50"],
+      [/sounds as “a, “u,’ “nah,” “wah,” “wuh”’ appear, then later ‘‘la}’’ Vai Done eiete Wit aud " “da,” Mrs\. Blanton/g,
+        () => "sounds as “a,” “u,” “nah,” “wah,” “wuh” appear, then later “la,” “ah,” “ba,” “ahgoo,” “ma,” “da.” Mrs. Blanton",
+        "read off the page image (p. 181): the infant's sounds, a row of quotation marks the OCR could not read"],
+      [/We fitst took/g, () => "We first took", "one scan reads “first”, the vote took “fitst”"],
+      [/for some time, suchas “hello/g, () => "for some time, such as “hello", "one scan reads “such as”, the vote took “suchas”"],
+      [/sense organ r[dóo]les and the r[dé]?[éóo]?le of/g, () => "sense organ rôles and the rôle of", "the circumflex read as d or é (p. 34)"],
+      [/gradual elimination a many of the tests and the gradual development and standardizing of a ew\./g,
+        () => "gradual elimination of many of the tests and the gradual development and standardizing of a few.", "two rows' first letters lost at the page's edge (p. 35)"],
+      [/“Tntelligence” Tests/g, () => "“Intelligence” Tests", "I read as T (p. 35)"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Lecture",
+    chapters: Array.from({ length: 12 }, (_, i) => i + 1),
+    /* TRANSCRIBED: each lecture's head and subtitle as printed over its first page (heads in capitals there, given
+       here in title case, the house form). */
+    titleOf: (n) => [
+      "What Is Behaviorism? The Old and New Psychology Contrasted",
+      "How to Study Human Behavior: Problems, Methods, Technique, and Samples of Results",
+      "The Human Body, Part I: The Structures That Make Behavior Possible",
+      "The Human Body, Part II: The Rôle the Glands Play in Everyday Behavior",
+      "Are There Any Human Instincts? Part I: On the Subject of Talent, Tendencies and the Inheritance of All So-called ‘Mental’ Traits",
+      "Are There Any Human Instincts? Part II: What the Study of the Human Young Teaches Us",
+      "Emotions, Part I: A General Survey of the Field and Some Experimental Studies",
+      "Emotions, Part II: Further Experiments and Observations on How We Acquire, Shift and Lose Our Emotional Life",
+      "Our Manual Habits: How They Start; How We Retain Them and How We Discard Them",
+      "Talking and Thinking: Which, When Rightly Understood, Go Far in Breaking Down the Fiction That There Is Any Such Thing as ‘Mental’ Life",
+      "Do We Always Think in Words? Or Does Our Whole Body Do the Thinking?",
+      "Personality: Presenting the Thesis That Our Personality Is But the Out-growth of the Habits We Form",
+    ][n - 1],
+    minChars: 1500,
+    ocr: {
+      opt: { noteRatio: 0.88, verseInd: 1.7, verseShort: true, centredHead: true, tables: { gap: 5 }, numHead: /^[IVXLivxlitTh1|]{1,4}\.?$/, headExempt: /^[IVXLivxlitTh1|]{1,4}\.?$/ },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      tokenFix: (t) => t,
+      witnesses: [
+        /* THE FIGURES, boxed on the primary's leaves in fractions of the OCR's page (read off its rows; the archive's
+           page images are cropped, so their fractions differ): each drawing with its labels, number and caption.
+           Leaves 60, 64 and 118 are whole-page figures. */
+        { url: "https://archive.org/download/behaviorism00wats/behaviorism00wats_djvu.xml", from: 15, to: 260, opt: { figs: {
+          57: [[0, 0.165, 1, 0.48]], 58: [[0, 0.212, 1, 0.545]], 59: [[0, 0.10, 0.755, 0.39], [0, 0.444, 0.595, 0.654]],
+          60: [[0, 0.11, 1, 0.97]], 61: [[0, 0.59, 1, 0.78]], 62: [[0, 0.10, 0.70, 0.296]], 64: [[0, 0.10, 1, 0.97]],
+          65: [[0, 0.124, 0.63, 0.351]], 74: [[0, 0.42, 0.49, 0.75]], 70: [[0, 0.115, 0.655, 0.78]], 71: [[0, 0.10, 1, 0.455]], 82: [[0, 0.534, 1, 0.97]],
+          118: [[0, 0, 1, 1]], 181: [[0, 0.45, 1, 0.835]], 185: [[0, 0.272, 1, 0.778]], 215: [[0, 0.228, 1, 0.612]],
+          218: [[0, 0.10, 1, 0.374], [0, 0.528, 1, 0.778]], 219: [[0, 0.31, 1, 0.645]], 226: [[0, 0.10, 1, 0.50]],
+          233: [[0, 0.11, 1, 0.712]] }, smallBody: [[120, 121], [138, 138], [145, 145], [147, 147], [187, 187], [213, 213]], smallNote: /^(?:[12]|[ti_])\s+[A-Z‘“]/ } },
+        { url: "https://archive.org/download/bwb_S0-AJI-091/bwb_S0-AJI-091_djvu.xml", from: 17, to: 262, opt: { smallBody: [[122, 123], [140, 140], [147, 147], [149, 149], [189, 189], [215, 215]], smallNote: /^(?:[12]|[ti_])\s+[A-Z‘“]/ } },
+        { url: "https://archive.org/download/behaviorism0000john_l3n0/behaviorism0000john_l3n0_djvu.xml", from: 17, to: 262, opt: { smallBody: [[122, 123], [140, 140], [147, 147], [149, 149], [189, 189], [215, 215]], smallNote: /^(?:[12]|[ti_])\s+[A-Z‘“]/ } },
+      ],
+      starts: [[15, 1], [31, 2], [54, 3], [73, 4], [86, 5], [99, 6], [120, 7], [144, 8], [171, 9], [192, 10], [214, 11], [228, 12]],
+      /* each lecture's subtitle (and part title) stands under its head, and the column reads it as a head or a short
+         paragraph: the leading blocks counted here are that subtitle, which the tab carries. A count that would drop
+         prose (a long block, or the "Introduction") stops the import. */
+      post: (got) => got.map((ch, i) => {
+        const bl = ch.html.split("\n"), k = [1, 0, 3, 2, 1, 1, 1, 3, 1, 1, 1, 1][i];
+        for (const b of bl.slice(0, k)) if (b.length > 200 || /^<p>Introduction/.test(b)) throw new Error("watson post: lecture " + (i + 1) + " would drop " + b.slice(0, 80));
         return Object.assign({}, ch, { html: bl.slice(k).join("\n") });
       }),
     },

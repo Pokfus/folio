@@ -5003,5 +5003,32 @@
   {"ch":3,"in":"text","from":"men o£ arms","to":"men of arms","kind":"typo","why":"a pound sign keyed for f; non-word"},
   {"ch":16,"in":"text","from":"the lord d'Aubrecieourt rescued","to":"the lord d'Aubrecicourt rescued","kind":"scan misreading","why":"c read as e; the name is d'Aubrecicourt five times elsewhere in the book"},
   {"ch":26,"in":"note","from":"Hospitallers had suceeded","to":"Hospitallers had succeeded","kind":"typo","why":"letter lost; non-word"}
+ ],
+ "watson-behaviorism": [
+  {"ch":12,"in":"text","from":"By analyis I mean","to":"By analysis I mean","kind":"typo","why":"non-word"},
+  {"ch":12,"in":"text","from":"or benavior illnesses","to":"or behavior illnesses","kind":"scan misreading","why":"letters misread; non-word"},
+  {"ch":10,"in":"text","from":"On a few ocasions","to":"On a few occasions","kind":"typo","why":"non-word"},
+  {"ch":2,"in":"text","from":"go ona rampage","to":"go on a rampage","kind":"typo","why":"non-word"},
+  {"ch":10,"in":"text","from":"air from ouy lungs","to":"air from our lungs","kind":"scan misreading","why":"letters misread; non-word"},
+  {"ch":12,"in":"text","from":"a pyschological laboratory","to":"a psychological laboratory","kind":"typo","why":"non-word"},
+  {"ch":1,"in":"text","from":"organizations teday is","to":"organizations today is","kind":"typo","why":"non-word"},
+  {"ch":5,"in":"text","from":"Climbing, tmitation,","to":"Climbing, imitation,","kind":"scan misreading","why":"letters misread; non-word"},
+  {"ch":7,"in":"text","from":"feelings of tts bodily","to":"feelings of its bodily","kind":"scan misreading","why":"letters misread; non-word"},
+  {"ch":4,"in":"text","from":"and wken needed","to":"and when needed","kind":"scan misreading","why":"letters misread; non-word"},
+  {"ch":1,"in":"text","from":"the behavioristsic approach","to":"the behavioristic approach","kind":"typo","why":"non-word"},
+  {"ch":4,"in":"text","from":"a hostileenvironment","to":"a hostile environment","kind":"typo","why":"non-word"},
+  {"ch":12,"in":"text","from":"sophisticoted","to":"sophisticated","kind":"scan misreading","why":"letters misread; non-word"},
+  {"ch":4,"in":"text","from":"the spermatoza cannot","to":"the spermatozoa cannot","kind":"typo","why":"non-word"},
+  {"ch":5,"in":"text","from":"in syphillis and","to":"in syphilis and","kind":"typo","why":"non-word"},
+  {"ch":5,"in":"text","from":"resentment, sympthy,","to":"resentment, sympathy,","kind":"typo","why":"non-word"},
+  {"ch":9,"in":"text","from":"minimal tinte in","to":"minimal time in","kind":"scan misreading","why":"letters misread; non-word"},
+  {"ch":8,"in":"text","from":"the stibjects in","to":"the subjects in","kind":"scan misreading","why":"letters misread; non-word"},
+  {"ch":1,"in":"text","from":"distort the the behaviorist","to":"distort the behaviorist","kind":"typo","why":"a doubled word"},
+  {"ch":9,"in":"text","from":"gurgles and and coos","to":"gurgles and coos","kind":"typo","why":"a doubled word"},
+  {"ch":10,"in":"text","from":"verbal behavior and and visceral","to":"verbal behavior and visceral","kind":"typo","why":"a doubled word"},
+  {"ch":3,"in":"text","from":"wider rdle in","to":"wider rôle in","kind":"scan misreading","why":"the circumflex read as d or é; non-word (the book prints rôle)"},
+  {"ch":4,"in":"text","from":"important rdle both","to":"important rôle both","kind":"scan misreading","why":"the circumflex read as d or é; non-word (the book prints rôle)"},
+  {"ch":10,"in":"text","from":"play a réle in","to":"play a rôle in","kind":"scan misreading","why":"the circumflex read as d or é; non-word (the book prints rôle)"},
+  {"ch":11,"in":"text","from":"play a rdle in","to":"play a rôle in","kind":"scan misreading","why":"the circumflex read as d or é; non-word (the book prints rôle)"}
  ]
 }

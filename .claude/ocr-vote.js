@@ -193,7 +193,9 @@ function pageBody(p, opt = {}) {
   /* `smallBody` (Dec 2026, Custine): leaves [[a, b], …] where the BODY is set in the small type — a quoted ballad or
      fable, an author's note, an appendix — so size says nothing; there the notes begin at a row opening on a mark. */
   const smallBody = opt.smallBody && opt.smallBody.some(([a, b]) => p.leaf >= a && p.leaf <= b);
-  if (smallBody) { const k = out.findIndex((r, i) => i > 0 && /^[*†‡§]/.test(r.t)); fi = k < 0 ? out.length : k; }
+  /* `smallNote` (Dec 2026, Watson's Behaviorism): the pattern of a note's first row on those leaves, for a printing
+     whose notes open on a figure ("1 In my third lecture …") rather than a star or dagger; it must follow a gap. */
+  if (smallBody) { const k = out.findIndex((r, i) => i > 0 && (opt.smallNote ? opt.smallNote.test(r.t) && r.c - out[i - 1].c > S * 1.1 : /^[*†‡§]/.test(r.t))); fi = k < 0 ? out.length : k; }
   /* `inlineNotes` (Dec 2026, Giles's Liezi): the notes are set in small type straight after the sentence they belong
      to, so a run of small rows at the foot is a note like any other, not the page's footnotes; bookStream reads them. */
   else if (opt.inlineNotes) fi = out.length;
@@ -285,6 +287,92 @@ function markNoteRows(b, opt) {
   });
   close();
 }
+/* `figs` (a witness's opt, Dec 2026, Watson's Behaviorism): { leaf: [[x0, y0, x1, y1], …] } — a FIGURE's box on that
+   leaf, in fractions of the page. Every word whose centre is inside is dropped (the drawing's labels, its number and its
+   caption). The text the printer set BESIDE the figure is stretched back across the column — a box at the left edge
+   moves the rows on its right to the column's left edge, one at the right edge spreads the rows on its left to the
+   column's right edge — so its rows read as ordinary full rows (not verse, not a run of short paragraphs). The boxes
+   are read off the page images; inert unless declared. */
+function figPage(p, boxes) {
+  const all = p.lines.flat(), q = (a, f) => { const s = a.slice().sort((x, y) => x - y); return s.length ? s[Math.floor(f * (s.length - 1))] : 0; };
+  const px = boxes.map(([x0, y0, x1, y1]) => ({ x0: x0 * p.w, y0: y0 * p.h, x1: x1 * p.w, y1: y1 * p.h }));
+  const inBand = (w, b) => (w.y0 + w.y1) / 2 >= b.y0 && (w.y0 + w.y1) / 2 <= b.y1;
+  const free = p.lines.filter((lw) => !px.some((b) => lw.some((w) => inBand(w, b))));
+  const colL = q(free.map((lw) => lw[0].x0), 0.1), colR = q(free.map((lw) => lw[lw.length - 1].x1), 0.9);
+  const lines = p.lines.map((lw) => lw.filter((w) => !px.some((b) => inBand(w, b) && (w.x0 + w.x1) / 2 >= b.x0 && (w.x0 + w.x1) / 2 <= b.x1)).map((w) => Object.assign({}, w)));
+  /* the words keep their spacing (a stretch widened the gaps into "columns"): the rows on the right of a box move left
+     to the column's edge, and a row that ran to the narrow column's far edge has its last word reach the column's
+     far edge, so it is not read as a paragraph's short last row */
+  for (const b of px) {
+    const band = lines.filter((lw) => lw.some((w) => inBand(w, b)));
+    if (b.x0 < colL + 0.2 * (colR - colL)) {
+      const right = band.map((lw) => lw.filter((w) => w.x0 >= b.x1)).filter((lw) => lw.length);
+      if (right.length) {
+        const st = Math.min(...right.map((lw) => lw[0].x0)), en = Math.max(...right.map((lw) => lw[lw.length - 1].x1));
+        right.forEach((lw) => { const full = lw[lw.length - 1].x1 >= en - 0.02 * p.w; lw.forEach((w) => { w.x0 -= st - colL; w.x1 -= st - colL; }); if (full) lw[lw.length - 1].x1 = colR; });
+      }
+    }
+    if (b.x1 > colR - 0.2 * (colR - colL)) {
+      const left = band.map((lw) => lw.filter((w) => w.x1 <= b.x0)).filter((lw) => lw.length);
+      if (left.length) {
+        const en = Math.max(...left.map((lw) => lw[lw.length - 1].x1));
+        left.forEach((lw) => { if (lw[lw.length - 1].x1 >= en - 0.02 * p.w) lw[lw.length - 1].x1 = colR; });
+      }
+    }
+  }
+  return Object.assign({}, p, { lines: lines.filter((lw) => lw.length) });
+}
+/* `tables` (Dec 2026, Watson's Behaviorism): a TABLE is a run of rows set in columns — a row split by a gap wider than
+   `gap` line heights (default 3; justified prose never opens one wider than about 1.5), or the schematic "S ……… R"
+   rows that head Watson's stimulus–response pairs (a centred row of dots the OCR reads as letters, ending on R), or
+   a row standing alone in one of the run's columns. Two such rows at least. The cells are read off the PRIMARY's
+   geometry only and are not voted (a weaker scan reordered a schema's rows); the other witnesses drop the same rows
+   by the same test, so no table word strays into the prose. Inert unless declared. */
+function tableRuns(b, opt) {
+  const T = opt.tables === true ? {} : opt.tables, gap = T.gap || 3, runs = new Map();
+  // a segment with no run of two letters or figures is a speck (a dot, a stroke) and splits nothing
+  const segs = (r) => { const out = [[r.ws[0]]]; for (let i = 1; i < r.ws.length; i++) { if ((r.ws[i].x0 - r.ws[i - 1].x1) / b.H > gap) out.push([]); out[out.length - 1].push(r.ws[i]); }
+    const real = out.filter((sg) => /[A-Za-z0-9?]{2}|^\?$/.test(sg.map((w) => w.t).join(" "))); return real.length ? real : out; };
+  const leader = (r) => r.ws.length >= 2 && /R\.?$/.test(r.ws[r.ws.length - 1].t) && r.ind > 3 && r.short > 3 && !(T.notLeader && T.notLeader.test(r.t));
+  const kind = b.body.map((r) => leader(r) ? "L" : segs(r).length > 1 ? "S" : "");
+  for (let i = 0; i < b.body.length; i++) {
+    if (!kind[i]) continue;
+    let j = i; const rows = [];
+    while (j < b.body.length) {
+      const r = b.body[j];
+      if (kind[j]) { rows.push(r); j++; continue; }
+      // a row alone in one of the run's columns ("reflex)" under "Kickup of leg (patellar")
+      const starts = rows.filter((x) => kind[b.body.indexOf(x)] === "S").flatMap((x) => segs(x).map((sg) => sg[0].x0));
+      // (indented past a paragraph's first-line indent, which a prose row after a table opens with)
+      if (rows.length && starts.some((x) => Math.abs(x - r.ws[0].x0) < 1.5 * b.H) && r.ind > (T.contInd || 5) && !(r.ind > 1.5 && r.short > 1.5 && Math.abs(r.ind - r.short) < 1.2)) { rows.push(r); j++; continue; }
+      break;
+    }
+    const split = rows.filter((r) => kind[b.body.indexOf(r)] === "S");
+    const wide = (r) => segs(r).length > 1 && r.ws.some((w, k) => k && (w.x0 - r.ws[k - 1].x1) / b.H > (T.bigGap || 8));
+    if (split.length && (rows.length >= 2 || wide(rows[0]))) {
+      /* columns: as many as the widest split row has segments, each at the mean centre of that row's (and its
+         peers') segments; a cell set centred under its head goes to the nearest */
+      const k = Math.max(...split.map((r) => segs(r).length));
+      const cols = Array.from({ length: k }, (_, i) => { const cs = split.filter((r) => segs(r).length === k).map((r) => { const sg = segs(r)[i]; return (sg[0].x0 + sg[sg.length - 1].x1) / 2; }); return { x: cs.reduce((a, c) => a + c, 0) / cs.length }; });
+      const colOf = (x0, x1) => { const c = (x0 + x1) / 2; let best = 0; cols.forEach((col, i) => { if (Math.abs(col.x - c) < Math.abs(cols[best].x - c)) best = i; }); return best; };
+      const txt = (ws) => ws.map((w) => w.t).filter((t) => !isMarkTok(t, opt)).join(" ").replace(/\s+([,;:.)\]])/g, "$1");
+      const cells = [];
+      for (const r of rows) {
+        if (leader(r)) { const u = /\((?:U|C)\)/.exec(r.t); cells.push({ head: true, c: cols.map((c, k) => k === 0 ? "S" + (u ? " " + u[0] : "") : k === cols.length - 1 ? "R" : "") }); continue; }
+        const row = cols.map(() => "");
+        segs(r).forEach((sg) => { const k = colOf(sg[0].x0, sg[sg.length - 1].x1); row[k] = (row[k] ? row[k] + " " : "") + txt(sg); });
+        const prev = cells[cells.length - 1];
+        // a row whose first filled cell opens in lower case continues the row above
+        const first = row.find((c) => c);
+        if (prev && !prev.head && first && /^[a-z(]/.test(first) && !/^\(\d/.test(first)) { row.forEach((c, k) => { if (c) prev.c[k] = prev.c[k] ? (/-$/.test(prev.c[k]) ? prev.c[k].slice(0, -1) + c : prev.c[k] + " " + c) : c; }); continue; }
+        cells.push({ c: row });
+      }
+      runs.set(i, { end: j, cells });
+    }
+    i = j - 1;
+  }
+  return runs;
+}
 function bookStream(pages, opt) {
   const cal = calibrate(pages, opt);
   opt = Object.assign({}, opt, { Wpx: cal.wr, Hglob: cal.Hglob, Sglob: cal.Sglob });
@@ -294,12 +382,18 @@ function bookStream(pages, opt) {
   const flush = () => { if (cur && cur.words.length) blocks.push(cur); cur = null; };
   for (const p of pages) {
     if (p.leaf < opt.from || p.leaf > opt.to || offLeaf(p.leaf, opt)) continue;
-    const b = pageBody(p, opt);
+    const b = pageBody(opt.figs && opt.figs[p.leaf] ? figPage(p, opt.figs[p.leaf]) : p, opt);
     stats.pages++;
     if (b.head) stats.heads++;
     stats.notes += b.notes.length; stats.margin += b.margin.length;
     if (opt.inlineNotes) markNoteRows(b, opt);
+    const runs = opt.tables && b.body && b.body.length ? tableRuns(b, opt) : null;
+    let inTable = -1;
     (b.body || []).forEach((r, i) => {
+      if (runs) {
+        if (runs.has(i)) { flush(); const t = runs.get(i); blocks.push({ k: "t", words: [], cells: t.cells, leaf: p.leaf }); inTable = t.end; stats.tables = (stats.tables || 0) + 1; return; }
+        if (i < inTable) return;
+      }
       /* A ROW OF ASTERISKS, the printer's mark for a passage the translator left out: three to nine short tokens
          spread across the column, one of them a star (the OCR reads the rest as anything: "1|( * He 9it"). */
       const ts = r.ws.map((w) => w.t), span = (r.ws[r.ws.length - 1].x1 - r.ws[0].x0) / (b.R - b.L);
@@ -359,6 +453,16 @@ function bookStream(pages, opt) {
         (prevHead && (upper > 0.8 || r.h < b.H * 0.7) || (upper > 0.8 && r.ind > 2 && r.short > 2));
       const isHead = argRow || (letters.length > 3 && r.short > 1 && letters.replace(/[^A-Z]/g, "").length / letters.length > 0.8) ||
         (/^(BOOK|CHAPTER)\b/i.test(txt) && r.ind > 2) ||
+        /* `numHead` (a RegExp; Dec 2026, Watson's Behaviorism): a centred row that is the chapter's numeral ALONE
+           ("I", read "Il", "Ix", "Xx" by the scans) — too few letters for the capitals rule. Inert unless declared. */
+        (opt.numHead && r.ind > 2 && r.short > 2 && opt.numHead.test(txt)) ||
+        /* `capsHead` (Dec 2026, Binet and Simon): a row of twelve letters or more in capitals (nine in ten) is a head
+           even when it runs to the column's end — a chapter title set full width over three rows. Inert unless declared. */
+        (opt.capsHead && letters.length >= 12 && upper > 0.9) ||
+        /* `centredHead` (Dec 2026, Watson): a section head set CENTRED in upper and lower case, on its own row — both
+           margins wider than a line height and within one of each other. A paragraph's first row runs to the right
+           edge and its last starts at the left, so neither is centred. Inert unless declared. */
+        (opt.centredHead && letters.length > 3 && r.ind > 1.5 && r.short > 1.5 && Math.abs(r.ind - r.short) < 1.2 && !/[.,;:]$/.test(txt)) ||
         // a centred line straight after a BOOK / CHAPTER head is its title, whatever case the OCR read it in
         (r.ind > 2 && r.short > 2 && blocks.length && !cur && blocks[blocks.length - 1].k === "h" && opt.headExempt && opt.headExempt.test(blocks[blocks.length - 1].words.join(" ")));
       /* `verseShort` (Dec 2026, Legge's Zhuangzi): a verse line is a SHORT line. A row that runs to the column's end
@@ -627,7 +731,7 @@ const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, 
 function render(blocks, cfg, dict) {
   const counts = { joined: 0, junk: 0, prosed: 0 };
   // text of each block
-  let bs = blocks.map((b) => ({ k: b.k, leaf: b.leaf, open: b.open, lines: b.lines.map((l) => dehyphen(l.join(" "), dict)).filter((l) => l.trim()) })).filter((b) => b.lines.length);
+  let bs = blocks.map((b) => ({ k: b.k, leaf: b.leaf, open: b.open, cells: b.cells, lines: b.lines.map((l) => dehyphen(l.join(" "), dict)).filter((l) => l.trim()) })).filter((b) => b.lines.length);
   // junk: no word of 2+ letters
   bs = bs.filter((b) => { const ok = b.k === "o" || /[A-Za-z]{2}/.test(b.lines.join(" ")); if (!ok) counts.junk++; return ok; });
   // a one-line verse "block" that reads as prose goes back to prose
@@ -759,7 +863,7 @@ async function ocrVoteBook(BOOK, ctx) {
   const tokens = (st, lexIn, count, k) => {
     const toks = [], pos = [];
     st.blocks.forEach((b, bi) => {
-      if (b.k === "h" || b.k === "o") return;
+      if (b.k === "h" || b.k === "o" || b.k === "t") return;
       let ln = 0;
       b.words.forEach((t) => {
         if (t === "\n") { ln++; return; }
@@ -798,7 +902,7 @@ async function ocrVoteBook(BOOK, ctx) {
   if (o.tokenFix) log("  " + tokFixed + " token(s) read through the entry's tokenFix");
   log("  " + prefixed + " token(s) repaired by a single confusion; " + r.log.sub + " punctuation reading(s) and " + r.log.blocks +
     " disagreement(s) settled for another witness, " + (r.log.ties || 0) + " of them by the shelf's word pairs");
-  const blocks = A.st.blocks.map((b) => ({ k: b.k, leaf: b.leaf, open: b.open, lines: b.k === "h" ? [b.words.slice()] : b.k === "o" ? [["*"]] : [[]] }));
+  const blocks = A.st.blocks.map((b) => ({ k: b.k, leaf: b.leaf, open: b.open, cells: b.cells, lines: b.k === "h" ? [b.words.slice()] : b.k === "o" ? [["*"]] : b.k === "t" ? [["table"]] : [[]] }));
   const put = (i, t) => { const [bi, ln] = i < 0 ? [0, 0] : A.pos[i]; const L = blocks[bi].lines; while (L.length <= ln) L.push([]); L[ln].push(t); };
   for (let i = -1; i < A.toks.length; i++) {
     if (i >= 0 && r.pre.has(i)) r.pre.get(i).forEach((t) => put(i, t));
@@ -846,7 +950,7 @@ async function ocrVoteBook(BOOK, ctx) {
     cur.parts.push(b);
   }
   if (chapters.length !== starts.length) throw new Error("ocrvote: " + chapters.length + " chapters cut, " + starts.length + " declared");
-  let heads = 0, lifted = 0, rejoined = 0;
+  let heads = 0, lifted = 0, rejoined = 0, tables = 0, figs = 0;
   /* `inlineNotes`: each note block goes to the chapter's notes, its marker at the end of the paragraph before it; a
      paragraph the note interrupted (the row after it not indented, `open`) is joined back to that paragraph. */
   if (o.opt.inlineNotes) chapters.forEach((c) => {
@@ -872,6 +976,13 @@ async function ocrVoteBook(BOOK, ctx) {
   const out = chapters.map((c) => {
     const html = c.parts.map((b) => {
       if (b.k === "o") return "<p>* * * * *</p>";
+      /* a "table" whose cells are mostly not words, or that holds a figure's number, is a FIGURE's labels (Watson's
+         drawings of cells and muscles): dropped, and counted */
+      if (b.k === "t") {
+        const ws = b.cells.flatMap((r) => r.c.join(" ").split(/\s+/)).map((w) => w.replace(/^[^A-Za-z]+|[^A-Za-z]+$/g, "").toLowerCase()).filter((w) => w.length > 1);
+        if (b.cells.some((r) => r.c.some((c) => /^Fig\b/.test(c))) || ws.filter((w) => dict.has(w)).length < 0.7 * ws.length) { figs++; return ""; }
+      }
+      if (b.k === "t") { tables++; return '<div class="bk-table"><table>' + b.cells.map((r) => "<tr>" + r.c.map((c) => (r.head ? "<th>" : "<td>") + escH(spacing(c)) + (r.head ? "</th>" : "</td>")).join("") + "</tr>").join("") + "</table></div>"; }
       if (b.k === "h") { heads++; return '<p class="bk-head">' + escH(titleCase(spacing(b.t)).replace(/\.$/, "")) + "</p>"; }
       if (b.k !== "v") { const t = escH(tidy(spacing(I.apply(b.lines.join(" "))), o, counts)); return t ? "<p>" + t + "</p>" : ""; }
       const lines = b.lines.map((l) => escH(tidy(spacing(I.apply(l)), o, counts))).filter((l) => l);
@@ -880,7 +991,7 @@ async function ocrVoteBook(BOOK, ctx) {
     return { n: c.n, html, notes: c.notes || [] };
   });
   if (o.opt.inlineNotes) log("  " + lifted + " note(s) lifted from the small type; " + rejoined + " paragraph(s) a note had interrupted rejoined");
-  log("  " + out.length + " chapters; " + heads + " head(s) inside them; " + counts.specks + " speck token(s) dropped, " + counts.spaces + " misread space(s) restored" +
+  log("  " + out.length + " chapters; " + heads + " head(s) inside them; " + (o.opt.tables ? tables + " table(s) from the primary's columns, " + figs + " figure(s) of labels dropped; " : "") + counts.specks + " speck token(s) dropped, " + counts.spaces + " misread space(s) restored" +
     (o.curly ? "; " + counts.quotes + " straight double quote(s) paired, " + counts.oddQuotes + " paragraph(s) left with one open" : ""));
   return out;
 }

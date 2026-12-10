@@ -14024,6 +14024,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   "igor-tale": "#57002A",
   "Avvakum Petrov": "#78061A",
   "Vasily Kliuchevsky": "#215A24",
+  "John B. Watson": "#2D1E00",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. A scripture
@@ -21668,6 +21669,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 1, label: "Volume I", note: "The name of Russia and its rulers, the inauguration of the grand dukes, the Church, marriage, war, law and money" },
         { n: 2, label: "Volume II", note: "The lands of Muscovy, the Tartars, Lithuania, the Frozen Ocean, ambassadors, and Herberstein's own journeys" },
       ],
+    },
+    {
+      id: "watson-behaviorism",
+      title: "Behaviorism",
+      author: "John B. Watson",
+      written: "1924–25",
+      year: 1924,
+      added: "2026-12-10",
+      tradition: "Modern science and thought",
+      form: "Science",
+      edition: "W. W. Norton & Company, New York, 1925 (copyright The People's Institute Publishing Company, 1924, 1925)",
+      /* A LIMITED licence: public domain in the US (1924–25) and wherever copyright runs life + 60 or less, since
+         Watson died in 1958 — not yet where it runs seventy. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States, where it was published in 1924 and 1925. John B. Watson died in 1958, " +
+        "so it is also out of copyright in countries where copyright lasts for the author's life plus sixty years " +
+        "or less, but not yet where it lasts seventy. The text was read off three scans of the 1925 printing in the " +
+        "Internet Archive.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/behaviorism00wats",
+      chapterWord: "Lecture",
+      count: 12,
+      total: 12,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page (book-gloss-sweep, Dec 2026). NAMESAKES: Jack
+         London, Edgar Rice Burroughs, the "George Marshall" of an invented example, the economist "John Smith" of a
+         sceptic's joke; the Nutrition Laboratory of the Carnegie Institution; "Genetic Psychologists" (genetic
+         psychology, not genetics); the Congo Free State (not the river); the verb "dominate"; the Greek language Watson
+         "took" at college; the Internet Archive in the front matter. */
+      glossOff: ["London", "Rice", "George_C._Marshall", "John_Smith_(explorer)", "Nutrition", "Genetics", "Congo_River",
+        "Dominate", "Greece", "Internet"],
     },
   ];
   const BOOK_BY_ID = {};
