@@ -14024,6 +14024,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   "igor-tale": "#57002A",
   "Avvakum Petrov": "#78061A",
   "Vasily Kliuchevsky": "#215A24",
+  /* Dec 2026, adding the Nihongi, Bushido and the Heike Monogatari, one after another: the Xunzi's sweep (step 3 over
+     L 12.3–47.8, chroma 18–85, 4.5:1 on both tightest light papers, #CBC9BF and #DAD8CF), maximising the CIE76
+     distance from the inks above and each placed before the next was swept. THE EURIPIDES TEST: held 19 or more from
+     the Japanese books read beside them (the Kojiki and one another). Prince Toneri's near-black umber stands 11.1
+     from its nearest, William Bradford, 98.0 from Ō no Yasumaro, and reads 9.82:1. */
+  "Prince Toneri": "#2D1D02",
+  /* Nitobe's dark plum stands 10.7 from its nearest, Beowulf, 35.4 from Prince Toneri, and reads 6.85:1. */
+  "Nitobe Inazō": "#592A47",
+  /* The Heike's deep pine green (keyed by ID: the author is unknown) stands 10.2 from its nearest, John Reed, 21.4
+     from Prince Toneri, and reads 8.34:1. */
+  "heike-monogatari": "#1B3218",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. A scripture
@@ -21057,6 +21068,108 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 181,
       total: 181,
+    },
+    {
+      id: "nihongi",
+      title: "Nihongi",
+      subtitle: "Chronicles of Japan from the Earliest Times to A.D. 697",
+      author: "Prince Toneri",
+      written: "720 CE",
+      year: 720,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): Aston's translation, 1896
+      glossUntil: 1896,
+      translator: "W. G. Aston",
+      edition: "Nihongi: Chronicles of Japan from the Earliest Times to A.D. 697, Transactions and Proceedings of the Japan Society, London, Supplement I, 1896 (two volumes)",
+      /* compiled under Prince Toneri and presented in 720; Aston's translation was published in 1896 and he died in
+         1911. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. The Nihongi was completed at the Japanese court in 720. W. G. Aston's translation was published " +
+        "in London in 1896, and Aston died in 1911, so it is out of copyright everywhere. The text is the validated " +
+        "Wikisource transcription of the 1896 printing. Aston's preface, introduction and index are not reproduced.",
+      sourceName: "Wikisource",
+      sourceUrl: "https://en.wikisource.org/wiki/Nihongi",
+      /* NO `origLang`: no Chinese or Japanese text is shipped. The thirty Books, in the two volumes of the edition. */
+      parts: [
+        { n: 1, label: "Volume I", note: "Books I–XVI: the age of the gods, then Jimmu to Muretsu" },
+        { n: 2, label: "Volume II", note: "Books XVII–XXX: Keidai to Jitō" },
+      ],
+      chapterWord: "Book",
+      count: 30,
+      total: 30,
+    },
+    {
+      id: "nitobe-bushido",
+      title: "Bushido",
+      subtitle: "The Soul of Japan",
+      author: "Nitobe Inazō",
+      written: "1899–1905",
+      year: 1899,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "Philosophy",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the second Preface, 1905
+      glossUntil: 1905,
+      /* NO `translator`: Nitobe wrote the book in English. */
+      edition: "Bushido, the Soul of Japan, Author's Edition, Revised and Enlarged, thirteenth edition, Teibi Publishing Company, Tokyo, 1908 (the text of the tenth and revised edition of 1905)",
+      /* first published in Philadelphia in 1900; Nitobe died in 1933. Gutenberg 12096. See .claude/fetch-book.js. */
+      rights:
+        "Public domain. Nitobe Inazō wrote Bushido in English and first published it in 1900; he died in 1933, so the " +
+        "book is out of copyright in the United States and wherever the term is the author's life plus 70 or 80 years. " +
+        "The text is Project Gutenberg's proofread transcription of the Tokyo edition of 1908, which carries the " +
+        "revised text of 1905.",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/12096",
+      /* The two Prefaces, then the seventeen chapters. */
+      chapterWord: "Chapter",
+      count: 19,
+      total: 19,
+    },
+    {
+      id: "heike-monogatari",
+      title: "The Heike Monogatari",
+      subtitle: "The Tale of the Heike",
+      author: "Unknown",
+      // a sort key inside the century: composed before 1219 and enlarged after it, by the view Sadler reports
+      written: "13th century",
+      year: 1220,
+      added: "2026-12-10",
+      tradition: "Japan",
+      form: "Epic and poetry",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the second part, 1921
+      glossUntil: 1921,
+      translator: "A. L. Sadler",
+      edition: "Transactions of the Asiatic Society of Japan, vol. XLVI, part II (1918) and vol. XLIX, part I (1921), Tokyo",
+      /* published 1918 and 1921, Sadler d. 1970: public domain in the US only. See .claude/fetch-book.js. */
+      rights:
+        "Public domain in the United States: A. L. Sadler's translation was published in Tokyo in 1918 and 1921 — " +
+        "before 1931. Sadler died in 1970, so in countries where copyright lasts for the author's life plus 70 years " +
+        "it remains in copyright until the end of 2040. The text is the University of Oregon's e-text of the " +
+        "Transactions of the Asiatic Society of Japan printing. Sadler's introduction and most of his notes are not " +
+        "reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/TheHeikeMonogatari",
+      /* NO `origLang`: no Japanese text is shipped. The twelve Volumes, a chapter to a tab; the Book of Swords
+         closes Volume XII. */
+      parts: [
+        { n: 1, label: "Volume I", note: "Kiyomori's rise; the plot of Shishi-no-tani" },
+        { n: 2, label: "Volume II", note: "The exiles; the Admonition of Shigemori" },
+        { n: 3, label: "Volume III", note: "Shunkwan on Kikaigashima; Shigemori's death" },
+        { n: 4, label: "Volume IV", note: "Prince Takakura's rising; the fight at the bridge of Uji" },
+        { n: 5, label: "Volume V", note: "The change of capital; Mongaku; Fujikawa; the burning of Nara" },
+        { n: 6, label: "Volume VI", note: "Kiyomori's death; Kiso Yoshinaka rises" },
+        { n: 7, label: "Volume VII", note: "Kurikara and Shinohara; the Heike leave the capital" },
+        { n: 8, label: "Volume VIII", note: "The Heike in the west; Kiso Yoshinaka in the capital" },
+        { n: 9, label: "Volume IX", note: "The death of Kiso; Ichi-no-tani and the death of Atsumori" },
+        { n: 10, label: "Volume X", note: "Shigehira a captive; Koremori drowns himself" },
+        { n: 11, label: "Volume XI", note: "Yashima and Dan-no-ura" },
+        { n: 12, label: "Volume XII", note: "The last of the Heike; the former Empress at Ohara; the Book of Swords" },
+      ],
+      chapterWord: "Chapter",
+      count: 190,
+      total: 190,
     },
     {
       id: "gibbon-decline-and-fall",

@@ -4370,3 +4370,60 @@ Both are `riisPrep`'s pattern: rewrite the file into James's form, every count c
 
 Re-run after touching: `node .claude/fetch-book.js kropotkin-memoirs` (reads the cache; check "68 divisions, 0 notes …
 483 printed page mark(s)") and `node .claude/fetch-book.js gogol-dead-souls` ("16 divisions, 49 notes (49 markers …)").
+
+## `prep: "nihongi"` — a validated transclusion with years in the margin (Dec 2026, Aston's Nihongi, 1896)
+
+`Nihongi` on Wikisource is the two validated, transcluded Indexes of Aston's two volumes, one subpage per Book (`page`,
+`NIHONGI_BOOKS` from his contents). `nihongiPrep` reads the margin and the oddities before `cleanBody`, every kind counted
+and an unknown one THROWING:
+- **The margin** (`wst-marginnote`): Aston's references to the Japanese edition, `(XI. 5.)`, are dropped (908); the years,
+  `A.D. 264.` / `B.C. 660.`, are fenced and `nihongiFinish` lifts each to a `bk-head` above the paragraph it stands
+  beside (444), as `liftSidenotes` does; a margin note carrying a note marker takes its note with it.
+- **Interlinear glosses** become "name (*gloss*)" (38, one note of Book I); the 24 small pictures go; a song set round a
+  brace becomes a quotation with its alternatives joined by "/" (4); the three lists of ranks are tables (`TREATY_STASH`).
+- **A gap in a song** — asterisks between `wst-gap` spans, or the API's `&#42;` — becomes "* * *" on its own line.
+- **Loose text**: where a page turns after a quotation, the wiki leaves the rest of the paragraph bare after the block,
+  and `wrapLooseText` wraps it only up to its first note marker; the prep makes every such run a paragraph whole. The API
+  escapes `_` in attributes as `&#95;` and index.php (the fallback when the API answers 429) does not — normalised first.
+- `nihongiFinish` turns each Book's opening centred head into one `bk-head` (the running title and the Book's number go,
+  their notes carried) and the reign heads inside a Book (14) too. `reFixes` drop the Volume I imprint, "THE END." and the
+  wiki's `Layout 2` switch; three "EMPREROR" heads are rows of `book-emend.json`.
+
+Re-run after touching: `node .claude/fetch-book.js nihongi --force` (30 fetches); check "444 year(s) … 908 Shukai
+reference(s) … 14 reign head(s)", 30 chapters and 2,993 notes, no warning; then `node .claude/book-emend.js --apply nihongi`.
+
+## `prep: "bushido"` — Nitobe's Bushido reshaped into the `pgchapters` form (Dec 2026, the Tokyo edition of 1908)
+
+Gutenberg 12096, an old-style file, rewritten by `bushidoPrep` into James's form with every count checked: the two
+Prefaces (`front`, `BUSH_PREFACE1/2`) and seventeen chapters (`<h5 id="BUSH_N">`); the fourteen chapters whose opening
+words run into a printed head keep that head as a `bk-head` (`titleCase`); 35 notes and their markers in the anchor form
+(marker 24 has a line break inside its `<a>`); note 3, printed under chapter II's head, moved below the paragraph citing
+it; the verse in centred `poetry` blocks becomes quotations (a centred block would be read as a table); the second
+Preface's signature put into paragraphs. Not carried: the frontispiece, dedication, epigraphs, contents and colophon.
+
+Re-run after touching: `node .claude/fetch-book.js nitobe-bushido --force`; check 19 chapters and 35 notes.
+
+## `layout: "heike"` — a Word-made PDF read by `pdftotext -raw` (Dec 2026, Sadler's Heike Monogatari)
+
+The only transcription of Sadler's translation (TASJ 1918 and 1921) is the University of Oregon's typed e-text, a PDF
+made in Word (Internet Archive `TheHeikeMonogatari`). Its text layer is the typing, so `extractHeike` reads
+`pdftotext -raw` (cached as `en-text.txt` beside `en.pdf`; poppler's default mode drops a hyphen at a line's end and
+welds `Go-Reizei` into `GoReizei`, `-raw` keeps it). What it does, all counted in the log line:
+- the two parts are cut at their title pages and Volume VI, split between them, is joined; the twelve Volume heads are
+  checked I–XII and the entry's `parts` must equal the Volumes' chapter ranges (it throws otherwise); the Book of Swords
+  after Volume XII is a tab of its own; heads are title-cased with Japanese particles kept small (`heikeTitle`);
+- the printed page numbers have five typed forms (`[p. 54]`, `[p.2]`, `p. 111`, `p.111`, `page 323`) and the line
+  before one always runs on;
+- **paragraphs are not marked in the typing**: a line under 80 characters that ends a sentence ends one, a short line
+  without a stop is a line of verse (`<br>`); the text is ragged-right, so a paragraph whose last line fills the measure
+  runs into the next — the known imperfection, said in the book's front matter;
+- **Volumes I–VI's `NOTES` lists are not carried**: their numbers no longer meet the markers (Volume I is numbered by
+  page, Volume III's list stops at 31 of 58), so the markers are taken out. The later Volumes' asterisk notes, set
+  at the foot of their page under a rule and naming their words, are placed by those words (on a marker they stand
+  before, else after their one appearance in the chapter); the seven that cannot be placed are warned and left out;
+- `„…‟` is the typist's single quotation; a space before a stop is closed up, and a double quotation mark only where
+  its side is certain (quotations nest with the same mark).
+Four title slips are rows of `book-emend.json`. Sadler died in 1970: public domain in the US only, said in `rights`.
+
+Re-run after touching: `node .claude/fetch-book.js heike-monogatari --force`; check "12 Volumes, 190 tabs, 884
+paragraphs … 23 asterisk note(s) placed", the seven warnings, then `node .claude/book-emend.js --apply heike-monogatari`.
