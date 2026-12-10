@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9577 | the title is the article |
-| `redirect-variant` | 519 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9601 | the title is the article |
+| `redirect-variant` | 520 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 109 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 910 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 915 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
 | `none` | 1021 | nothing matched; no link |
 
-**11132 of 12521 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11162 of 12551 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (910)
+## Redirected to a differently named article — check each (915)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -442,7 +442,12 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-897` **Tree cotton** → [Gossypium arboreum](https://en.wikipedia.org/wiki/Gossypium_arboreum) (from `Tree cotton`)
 - `in-923` **Apabhramsha** → [Apabhraṃśa](https://en.wikipedia.org/wiki/Apabhra%E1%B9%83%C5%9Ba) (from `Apabhramsha`)
 - `in-925` **Sanskrit drama** → [Indian classical drama](https://en.wikipedia.org/wiki/Indian_classical_drama) (from `Sanskrit drama`)
+- `in-931` **Tirukkural** → [Kural](https://en.wikipedia.org/wiki/Kural) (from `Tirukkural`)
+- `in-942` **Mirza Ghalib** → [Ghalib](https://en.wikipedia.org/wiki/Ghalib) (from `Mirza Ghalib`)
+- `in-943` **Sabk-e Hindi** → [Indian style (poetry)](https://en.wikipedia.org/wiki/Indian_style_(poetry)) (from `Sabk-e Hindi`)
+- `in-947` **Bankim Chandra Chattopadhyay** → [Bankim Chandra Chatterjee](https://en.wikipedia.org/wiki/Bankim_Chandra_Chatterjee) (from `Bankim Chandra Chattopadhyay`)
 - `in-967` **Company painting** → [Company style](https://en.wikipedia.org/wiki/Company_style) (from `Company painting`)
+- `in-988` **Zero** → [0](https://en.wikipedia.org/wiki/0) (from `Zero`)
 - `jp-009` **pit dwelling** → [Pit-house](https://en.wikipedia.org/wiki/Pit-house) (from `Pit dwelling`)
 - `jp-014` **azuki bean** → [Adzuki bean](https://en.wikipedia.org/wiki/Adzuki_bean) (from `Azuki bean`)
 - `jp-020` **Late Jōmon** → [Jōmon period](https://en.wikipedia.org/wiki/J%C5%8Dmon_period) (from `Late Jōmon`)

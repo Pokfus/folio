@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-10T07:07Z",
+ "generated": "2026-12-10T07:13Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9577,
-  "redirect-broader": 910,
-  "redirect-variant": 519,
+  "ok": 9601,
+  "redirect-broader": 915,
+  "redirect-variant": 520,
   "section-redirect": 203,
   "disambiguation": 159,
   "none": 1021,
@@ -97614,6 +97614,222 @@
    "url": "https://en.wikipedia.org/wiki/Sangam_literature",
    "via": "glossary",
    "status": "ok"
+  },
+  "in-931": {
+   "answer": "Tirukkural",
+   "title": "Kural",
+   "url": "https://en.wikipedia.org/wiki/Kural",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Tirukkural"
+  },
+  "in-932": {
+   "answer": "Naalayira Divya Prabandham",
+   "title": "Naalayira Divya Prabandham",
+   "url": "https://en.wikipedia.org/wiki/Naalayira_Divya_Prabandham",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-933": {
+   "answer": "Kannada literature",
+   "title": "Kannada literature",
+   "url": "https://en.wikipedia.org/wiki/Kannada_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-934": {
+   "answer": "Telugu literature",
+   "title": "Telugu literature",
+   "url": "https://en.wikipedia.org/wiki/Telugu_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-935": {
+   "answer": "Malayalam literature",
+   "title": "Malayalam literature",
+   "url": "https://en.wikipedia.org/wiki/Malayalam_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-936": {
+   "answer": "Marathi literature",
+   "title": "Marathi literature",
+   "url": "https://en.wikipedia.org/wiki/Marathi_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-937": {
+   "answer": "Bengali literature",
+   "title": "Bengali literature",
+   "url": "https://en.wikipedia.org/wiki/Bengali_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-938": {
+   "answer": "Hindi",
+   "title": "Hindi",
+   "url": "https://en.wikipedia.org/wiki/Hindi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-939": {
+   "answer": "Braj Bhasha",
+   "title": "Braj Bhasha",
+   "url": "https://en.wikipedia.org/wiki/Braj_Bhasha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-940": {
+   "answer": "Tulsidas",
+   "title": "Tulsidas",
+   "url": "https://en.wikipedia.org/wiki/Tulsidas",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-941": {
+   "answer": "Urdu literature",
+   "title": "Urdu literature",
+   "url": "https://en.wikipedia.org/wiki/Urdu_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-942": {
+   "answer": "Mirza Ghalib",
+   "title": "Ghalib",
+   "url": "https://en.wikipedia.org/wiki/Ghalib",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Mirza Ghalib"
+  },
+  "in-943": {
+   "answer": "Sabk-e Hindi",
+   "title": "Indian style (poetry)",
+   "url": "https://en.wikipedia.org/wiki/Indian_style_(poetry)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sabk-e Hindi"
+  },
+  "in-944": {
+   "answer": "Muntakhab-ut-Tawarikh",
+   "title": "Muntakhab-ut-Tawarikh",
+   "url": "https://en.wikipedia.org/wiki/Muntakhab-ut-Tawarikh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-945": {
+   "answer": "Serampore Mission Press",
+   "title": "Serampore Mission Press",
+   "url": "https://en.wikipedia.org/wiki/Serampore_Mission_Press",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-946": {
+   "answer": "Alaler Gharer Dulal",
+   "title": "Alaler Gharer Dulal",
+   "url": "https://en.wikipedia.org/wiki/Alaler_Gharer_Dulal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-947": {
+   "answer": "Bankim Chandra Chattopadhyay",
+   "title": "Bankim Chandra Chatterjee",
+   "url": "https://en.wikipedia.org/wiki/Bankim_Chandra_Chatterjee",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Bankim Chandra Chattopadhyay"
+  },
+  "in-948": {
+   "answer": "Rabindranath Tagore",
+   "title": "Rabindranath Tagore",
+   "url": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-949": {
+   "answer": "Premchand",
+   "title": "Premchand",
+   "url": "https://en.wikipedia.org/wiki/Premchand",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-950": {
+   "answer": "Indian English literature",
+   "title": "Indian English literature",
+   "url": "https://en.wikipedia.org/wiki/Indian_English_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-981": {
+   "answer": "Indian classical dance",
+   "title": "Indian classical dance",
+   "url": "https://en.wikipedia.org/wiki/Indian_classical_dance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-982": {
+   "answer": "Bharatanatyam",
+   "title": "Bharatanatyam",
+   "url": "https://en.wikipedia.org/wiki/Bharatanatyam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-983": {
+   "answer": "Kathak",
+   "title": "Kathak",
+   "url": "https://en.wikipedia.org/wiki/Kathak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-984": {
+   "answer": "Parsi theatre",
+   "title": "Parsi theatre",
+   "url": "https://en.wikipedia.org/wiki/Parsi_theatre",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-985": {
+   "answer": "Cinema of India",
+   "title": "Cinema of India",
+   "url": "https://en.wikipedia.org/wiki/Cinema_of_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-986": {
+   "answer": "Indian mathematics",
+   "title": "Indian mathematics",
+   "url": "https://en.wikipedia.org/wiki/Indian_mathematics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-987": {
+   "answer": "Hindu-Arabic numeral system",
+   "title": "Hindu–Arabic numeral system",
+   "url": "https://en.wikipedia.org/wiki/Hindu%E2%80%93Arabic_numeral_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-988": {
+   "answer": "Zero",
+   "title": "0",
+   "url": "https://en.wikipedia.org/wiki/0",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Zero"
+  },
+  "in-989": {
+   "answer": "Brahmagupta",
+   "title": "Brahmagupta",
+   "url": "https://en.wikipedia.org/wiki/Brahmagupta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-990": {
+   "answer": "Bhaskara II",
+   "title": "Bhāskara II",
+   "url": "https://en.wikipedia.org/wiki/Bh%C4%81skara_II",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Bhaskara II"
   }
  }
 }

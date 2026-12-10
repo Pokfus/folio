@@ -14856,7 +14856,36 @@ window.GLOSSARY = {
 "Rasa_(aesthetics)": "",
 "Panchatantra": "",
 "Jataka_tales": "",
-"Sangam_literature": ""
+"Sangam_literature": "",
+"Tirukkural": "",
+"Naalayira_Divya_Prabandham": "",
+"Kannada_literature": "",
+"Telugu_literature": "",
+"Malayalam_literature": "",
+"Marathi_literature": "",
+"Bengali_literature": "",
+"Braj_Bhasha": "",
+"Tulsidas": "",
+"Urdu_literature": "",
+"Ghalib": "",
+"Indian_style_(poetry)": "",
+"Muntakhab-ut-Tawarikh": "",
+"Serampore_Mission_Press": "",
+"Alaler_Gharer_Dulal": "",
+"Bankim_Chandra_Chatterjee": "",
+"Rabindranath_Tagore": "",
+"Premchand": "",
+"Indian_English_literature": "",
+"Indian_classical_dance": "",
+"Bharatanatyam": "",
+"Kathak": "",
+"Parsi_theatre": "",
+"Cinema_of_India": "",
+"Indian_mathematics": "",
+"Hindu–Arabic_numeral_system": "",
+"Zero": "",
+"Brahmagupta": "",
+"Bhaskara_II": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21974,7 +22003,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Darul_Uloom_Deoband": "founded 1866",
 "Jama_Masjid,_Delhi": "1650",
 "Guru_Nanak": "1469 – 1539",
-"Hamzanama": "c. 1562–1577"
+"Hamzanama": "c. 1562–1577",
+"Tulsidas": "c. 1532–1623"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32027,7 +32057,34 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Rasa_(aesthetics)": ["Rasa","rasa theory","Navarasa"],
 "Panchatantra": ["Pancatantra","Panchatantra fables","Fables of Bidpai","Fables of Pilpay"],
 "Jataka_tales": ["Jataka","Jatakas","Jataka stories"],
-"Sangam_literature": ["Sangam poetry","Cankam literature","Sangam works"]
+"Sangam_literature": ["Sangam poetry","Cankam literature","Sangam works"],
+"Tirukkural": ["Kural","Thirukkural","Tirukural","Tamil Veda"],
+"Naalayira_Divya_Prabandham": ["Nalayira Divya Prabandham","Divya Prabandham","Nalayira Prabandham","Nalayiram","Four Thousand Sacred Hymns"],
+"Kannada_literature": ["Kanarese literature"],
+"Telugu_literature": ["Andhra literature"],
+"Bengali_literature": ["Bangla literature"],
+"Braj_Bhasha": ["Braj","Brij Bhasha","Brajbhasha","Braj Bhakha"],
+"Tulsidas": ["Tulsi Das","Tulasidas","Goswami Tulsidas"],
+"Urdu_literature": ["Urdu poetry","Rekhta"],
+"Ghalib": ["Mirza Ghalib","Galib"],
+"Indian_style_(poetry)": ["Sabk-e Hindi","Sabk-i Hindi","Indian style"],
+"Muntakhab-ut-Tawarikh": ["Muntakhab al-Tawarikh","Muntakhabu-t-Tawarikh"],
+"Serampore_Mission_Press": ["Serampore Press","Srirampur Press","Baptist Mission Press, Serampore"],
+"Alaler_Gharer_Dulal": ["The Spoilt Child","Alaler Ghare Dulal"],
+"Bankim_Chandra_Chatterjee": ["Bankim Chandra Chattopadhyay","Bankimchandra Chattopadhyay","Bankim Chandra Chattopadhyaya"],
+"Rabindranath_Tagore": ["Tagore","Rabindranath Thakur"],
+"Premchand": ["Munshi Premchand","Prem Chand","Dhanpat Rai"],
+"Indian_English_literature": ["Indian writing in English","Indo-Anglian literature","Indian English writing"],
+"Indian_classical_dance": ["Indian classical dances","classical Indian dance"],
+"Bharatanatyam": ["Bharata Natyam","Bharatnatyam","sadir"],
+"Kathak": ["kathak dance"],
+"Parsi_theatre": ["Parsi theater","Parsi stage"],
+"Cinema_of_India": ["Indian cinema","Indian film industry"],
+"Indian_mathematics": ["Hindu mathematics","mathematics in India"],
+"Hindu–Arabic_numeral_system": ["Hindu-Arabic numeral system","Hindu-Arabic numerals","Hindu–Arabic numerals","Arabic numerals","Indian numerals"],
+"Zero": ["sunya","shunya"],
+"Brahmagupta": ["Brahmagupta’s"],
+"Bhaskara_II": ["Bhaskaracharya","Bhāskara II"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -32359,7 +32416,9 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Trier": true,
 "Glaucon": true,
 "Speusippus": true,
-"Company_painting": true
+"Company_painting": true,
+"Indian_style_(poetry)": true,
+"Zero": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -47219,7 +47278,36 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Rasa_(aesthetics)": ["concept","aesthetics","literature","theatre","india"],
 "Panchatantra": ["text","literature","fable","india"],
 "Jataka_tales": ["text","literature","religion","buddhism","india"],
-"Sangam_literature": ["text","literature","poetry","tamil","india"]
+"Sangam_literature": ["text","literature","poetry","tamil","india"],
+"Tirukkural": ["text","literature","tamil nadu","india"],
+"Naalayira_Divya_Prabandham": ["text","religion","literature","hinduism","tamil nadu","india"],
+"Kannada_literature": ["literature","language","karnataka","india"],
+"Telugu_literature": ["literature","language","andhra pradesh","india"],
+"Malayalam_literature": ["literature","language","kerala","india"],
+"Marathi_literature": ["literature","language","maharashtra","india"],
+"Bengali_literature": ["literature","language","bengal","india","bangladesh"],
+"Braj_Bhasha": ["language","literature","uttar pradesh","india"],
+"Tulsidas": ["person","literature","religion","hinduism","india"],
+"Urdu_literature": ["literature","language","culture","india"],
+"Ghalib": ["person","literature","poetry","mughal","india"],
+"Indian_style_(poetry)": ["concept","literature","poetry","india"],
+"Muntakhab-ut-Tawarikh": ["book","history","mughal","india"],
+"Serampore_Mission_Press": ["place","printing","christianity","india"],
+"Alaler_Gharer_Dulal": ["book","literature","novel","india"],
+"Bankim_Chandra_Chatterjee": ["person","literature","novel","nationalism","india"],
+"Rabindranath_Tagore": ["person","literature","poetry","music","india"],
+"Premchand": ["person","literature","short story","india"],
+"Indian_English_literature": ["literature","language","culture","india"],
+"Indian_classical_dance": ["art","dance","performing arts","india"],
+"Bharatanatyam": ["art","dance","performing arts","india","tamil nadu"],
+"Kathak": ["art","dance","performing arts","india"],
+"Parsi_theatre": ["art","theatre","performing arts","india","colonial india"],
+"Cinema_of_India": ["art","film","india","culture"],
+"Indian_mathematics": ["mathematics","science","history","india"],
+"Hindu–Arabic_numeral_system": ["mathematics","science","history","india","numbers"],
+"Zero": ["mathematics","concept","numbers","india"],
+"Brahmagupta": ["person","mathematics","astronomy","science","india"],
+"Bhaskara_II": ["person","mathematics","astronomy","science","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

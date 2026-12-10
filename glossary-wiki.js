@@ -58,6 +58,7 @@ window.GLOSSARY_WIKI = {
 "Beta-lactam_antibiotic": "Β-Lactam antibiotic",
 "Bewegungskrieg": "Maneuver warfare",
 "Bełżec_extermination_camp": "Belzec extermination camp",
+"Bhaskara_II": "Bhāskara II",
 "Bibliotheca_(Pseudo-Apollodorus)": "Bibliotheca (Apollodorus)",
 "Birds_(play)": "The Birds (play)",
 "Black_Hills_Gold_Rush": "Black Hills gold rush",
