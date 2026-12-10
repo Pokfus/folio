@@ -14552,7 +14552,11 @@ window.GLOSSARY = {
 "Molly_Brown_House": "",
 "United_States_Department_of_the_Treasury": "",
 "United_States_Mint": "",
-"William_Larimer_Jr.": ""
+"William_Larimer_Jr.": "",
+"Han_Gou": "",
+"Nanwang_water_division_system": "",
+"Tongji_Canal": "",
+"William_Napier,_9th_Lord_Napier": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21597,7 +21601,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "James_Whitcomb_Riley": "1849–1916",
 "James_Whitcomb_Riley_Museum_Home": "1872",
 "James_Knox_Taylor": "1857–1929",
-"William_Larimer_Jr.": "1809–1875"
+"William_Larimer_Jr.": "1809–1875",
+"Han_Gou": "486 BCE",
+"Tongji_Canal": "605",
+"William_Napier,_9th_Lord_Napier": "1786–1834"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31423,7 +31430,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Molly_Brown_House": ["House of Lions","Molly Brown House Museum"],
 "United_States_Department_of_the_Treasury": ["Department of the Treasury","Treasury Department"],
 "United_States_Mint": ["U.S. Mint","Bureau of the Mint"],
-"William_Larimer_Jr.": ["William E. Larimer Jr.","William E. Larimer","General Larimer"]
+"William_Larimer_Jr.": ["William E. Larimer Jr.","William E. Larimer","General Larimer"],
+"Han_Gou": ["Hangou","Hangou Canal"],
+"Nanwang_water_division_system": ["Nanwang water division system","Nanwang Water Diversion Hub","Nanwang Complex"],
+"William_Napier,_9th_Lord_Napier": ["William John Napier"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46310,7 +46320,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Molly_Brown_House": ["building","architecture","history","united states","colorado"],
 "United_States_Department_of_the_Treasury": ["institution","government","united states","economics","finance"],
 "United_States_Mint": ["institution","government","united states","economics","finance"],
-"William_Larimer_Jr.": ["person","history","united states","colorado","19th century"]
+"William_Larimer_Jr.": ["person","history","united states","colorado","19th century"],
+"Han_Gou": ["place","china","history","engineering","zhou dynasty"],
+"Nanwang_water_division_system": ["site","china","engineering","ming dynasty"],
+"Tongji_Canal": ["place","china","history","engineering"],
+"William_Napier,_9th_Lord_Napier": ["person","britain","china","diplomacy","19th century","navy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
