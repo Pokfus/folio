@@ -710,7 +710,11 @@ for (const c of cards) {
      verbatim against what the reader sees was reported as "not in the book" (beowulf's prelude
      carries 128 of them).  Decode them before splitting, or the checker cries wolf on the one
      thing it exists to certify. */
-  const norm = t => " " + String(t).replace(/<[^>]*>/g, " ")
+  /* AN EMPTY FOOTNOTE MARKER IS NOT A WORD BREAK (2026-12-10).  `<sup class="fn" …></sup>` stands
+     flush against the word it annotates, often before a comma or full stop; turned into a space it
+     made "library;" read as "library ;", so a verbatim quotation could only pass by cutting the
+     punctuation.  The marker is dropped outright, on both sides, before other tags become spaces. */
+  const norm = t => " " + String(t).replace(/<sup class="fn"[^>]*><\/sup>/g, "").replace(/<[^>]*>/g, " ")
     .replace(/&#(?:32|160|8195|8201|8194|8202|8239);/g, " ").split(/\s+/)
     .filter(w => w && !/^\d+$/.test(w)).join(" ") + " ";
   const flat = norm(ch.html);
