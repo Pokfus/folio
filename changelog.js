@@ -35,14 +35,22 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1605", released: "2026-12-10T04:12Z" };
+window.FOLIO_VERSION = { v: "1.1610", released: "2026-12-10T05:11Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-10",
-    t: "Three books on Russia join the Library",
+    t: "The Atlas by year; two daily games retired; seven books",
     items: [
-      "Three books on Russia join the Library: Reed's <b>Ten Days That Shook the World</b>, Herberstein's <b>Notes upon Russia</b> and Herzen's memoirs, <b>My Past and Thoughts</b>.",
+      "Seven new books in the Library: Kropotkin's and Herzen's memoirs, Gogol's <b>Dead Souls</b>, Reed's <b>Ten Days That Shook the World</b>, Herberstein's <b>Notes upon Russia</b>, and two on ancient Egypt by Breasted and Maspero.",
+      "The <b>What year?</b> and <b>Who is this?</b> daily games are retired for now; four games remain on the home page.",
+      "On the Atlas a <b>battle</b> now appears only in its own year, as a large crossed mark with its name beside it.",
+      "The Atlas hides a place in the years before it was founded or first recorded, or after it was abandoned, where a date is known.",
+      "The Atlas draws 34 more states of antiquity, among them <b>Parthia</b>, Armenia and the Satavahanas; tap one to highlight it.",
+      "A past capital on the Atlas now shows its name beside its square, and a year shows the borders of 31 December.",
+      "Around 100 CE Rome's border on the Atlas reaches the Rhine's mouth and Lower Nubia, and a small island belongs to the state around it.",
+      "<b>Find it</b> skips a past state whose land the map gives to another that year (Han in 7 CE, held by Xin) and deals the next one.",
+      "On a computer or tablet the <b>Atlas</b> now fills the whole page below the menu, as it already did on a phone.",
     ],
   },
   {

@@ -8,6 +8,10 @@
    the opposite of the neutral fill described below — every past state of the Atlas PAGE is one of five slot colours, no two neighbours alike, at the slot
    alpha over the land and the relief (`assignSlots`, `fillAudit().slots / clashes`); the peoples' one ink, the empty land and the windows' relief are unchanged.
 
+   BIOMES (2026-12-05, docs/atlas.md §2 "Biomes": the land's colour is its biome, on by default). Every sum below that names "the land" means the palette's ONE land colour,
+   so `openAtlas` switches the Biomes layer off — the tint is test-atlas-biomes.js's — and section 4 switches it back on for two runs of its own (relief off: the default
+   look; and relief on), where a state's grey is laid over the tint as over the relief ("the grey states and the selection multiply over it as over the relief").
+
    WHAT IT PROVES, off the GL canvas's own pixels (names are on their own canvas and are switched off anyway; relief off; wars off):
      1  ONE FILL FOR EVERY STATE: at Europe in 1500 (6 km/px) at least six states of the year, each read at a point the ID pass puts inside it on a flat
         3 × 3 window, sample to the SAME colour (±1 per channel), and that colour is the land's; the controller's own list (`fillAudit`) says every alive
@@ -60,7 +64,7 @@ async function openAtlas(browser, vp, night) {
   page.on("console", (m) => { if (m.type() === "error" && !isNoise(m.text()) && !/GL_INVALID|WebGL/.test(m.text())) errors.push("console: " + m.text().slice(0, 200)); });
   await page.goto(`http://127.0.0.1:${PORT}/#map`, { waitUntil: "load" }); await page.reload({ waitUntil: "load" });
   await page.waitForSelector(".atlas2[data-ready='1']", { timeout: 180000 });
-  await A(page, (c) => { c.setLayers({ rivers: false, lakes: false, relief: false, countries: false, places: false, physical: false, cities: false, provinces: false, peoples: "all" }); if (c.study && c.study.setMode) c.study.setMode("map"); c.ensureHistory(); });
+  await A(page, (c) => { c.setLayers({ biomes: false, rivers: false, lakes: false, relief: false, countries: false, places: false, physical: false, cities: false, provinces: false, peoples: "all" }); if (c.study && c.study.setMode) c.study.setMode("map"); c.ensureHistory(); });
   await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.historyStarted() && c.historyReady(); }, null, { timeout: 180000 });
   return { ctx, page };
 }
@@ -268,10 +272,12 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
        · under no state and no people: EMPTY_K of it (every channel within 3 levels; 1 on Map since 2026-10-25, 0.5 before) — the darker land of the colours thread, relief and all;
        · and the share of probed state points that are NOT flat land is reported, so a run on a view with no relief cannot pass for free (>= 15 % of the state windows must
          differ from the flat land colour by more than 8 levels with the relief on). */
-  for (const night of [false, true]) for (const relief of [true, false]) {
-    const th = (night ? "folio night" : "folio light") + ", relief " + (relief ? "on" : "off");
+  /* the biomes (2026-12-05): with the tint on — relief off is what a reader has by default — the land pass runs and a state's fill is laid over it by the relief's rule (atlas.js `relOn`), so those
+     two runs use the relief's sum (one straight map per state and channel); the present-day frame of the same view carries the same tint, so "the same place with no state" still holds */
+  for (const night of [false, true]) for (const [relief, biomes] of [[true, false], [false, false], [false, true], [true, true]]) {
+    const th = (night ? "folio night" : "folio light") + ", relief " + (relief ? "on" : "off") + (biomes ? ", biomes on" : "");
     const { ctx, page } = await openAtlas(browser, [960, 640], night);
-    await A(page, (c, r) => c.setLayers({ relief: r }), relief);
+    await A(page, (c, r) => c.setLayers({ relief: r[0], biomes: r[1] }), [relief, biomes]);
     const land = await A(page, (c) => c.palette().land.map((v) => Math.round(v * 255)));
     await viewAt(page, 108, 32, 10, 276);
     await pixels(page); await page.evaluate(() => { window.__pxHist = window.__px; });
@@ -309,11 +315,11 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
         const fit = [0, 1, 2].map((j) => { let n = 0, sx = 0, sy = 0, sxx = 0, sxy = 0; for (const [cx, cy] of q) { const i = 4 * (cy * H.w + cx), x = N.d[i + j], y = H.d[i + j]; n++; sx += x; sy += y; sxx += x * x; sxy += x * y; } const den = n * sxx - sx * sx, k = den > 1e-6 ? (n * sxy - sx * sy) / den : 0; return [(sy - k * sx) / n, k]; });
         for (const [cx, cy] of q) { let j = 0; const d = diff(cx, cy, (v) => { const f = fit[j % 3]; j++; return f[0] + f[1] * v; }, 0); st.n++; st.worst = Math.max(st.worst, d); if (d > 4) st.bad++; } }
       return { st, em, onLine };
-    }, [rows, 3, EMPTY_K, slots4, relief]);
+    }, [rows, 3, EMPTY_K, slots4, relief || biomes]);
     const stRows = rows.filter((r) => r.state && r.kind === "polity" && !r.people);
     const shaded = await page.evaluate(([rows, land]) => { const N = window.__pxNow, c = document.querySelector(".atlas2").__atlas2, [W] = c.frame(), k = N.w / W; let n = 0, s = 0; for (const r of rows) { const cx = Math.round(r.x * k), cy = Math.round(r.y * k); if (cx < 2 || cy < 2 || cx >= N.w - 2 || cy >= N.h - 2) continue; const i = 4 * (cy * N.w + cx); n++; if (Math.max(Math.abs(N.d[i] - land[0]), Math.abs(N.d[i + 1] - land[1]), Math.abs(N.d[i + 2] - land[2])) > 8) s++; } return n ? s / n : 0; }, [stRows, land]);
     check(th + ": 276 CE, East Asia: states and empty land are both probed (" + cmp.st.n + " state points, " + cmp.em.n + " empty-land points; " + cmp.onLine + " more skipped, a line within 4 px)", cmp.st.n >= 10 && cmp.em.n >= 10);
-    check(th + (relief ? ": inside a state the pixels are the present-day pixels of the same place through one straight map per state — the relief shows through whole (every channel within 4 levels): " : ": inside a state the pixels are the present-day pixels of the same place under the state's slot colour at the slot alpha (every channel within 3 levels): ") + (cmp.st.n - cmp.st.bad) + " of " + cmp.st.n, cmp.st.n >= 10 && cmp.st.bad === 0, "worst difference " + cmp.st.worst + " levels");
+    check(th + (relief || biomes ? ": inside a state the pixels are the present-day pixels of the same place through one straight map per state — the " + (relief ? "relief" : "biome tint") + " shows through whole (every channel within 4 levels): " : ": inside a state the pixels are the present-day pixels of the same place under the state's slot colour at the slot alpha (every channel within 3 levels): ") + (cmp.st.n - cmp.st.bad) + " of " + cmp.st.n, cmp.st.n >= 10 && cmp.st.bad === 0, "worst difference " + cmp.st.worst + " levels");
     check(th + ": the empty land is " + EMPTY_K + " x the present-day pixel (every channel within 3 levels): " + (cmp.em.n - cmp.em.bad) + " of " + cmp.em.n, cmp.em.n >= 10 && cmp.em.bad === 0, "worst difference " + cmp.em.worst + " levels" + (cmp.em.pts.length ? "; " + cmp.em.pts.slice(0, 3).join("; ") : ""));
     if (relief) check(th + ": the view has relief inside its states (" + (shaded * 100).toFixed(0) + " % of the state windows differ from the flat land by more than 8 levels, >= 15 %)", shaded >= 0.15);
     await ctx.close();

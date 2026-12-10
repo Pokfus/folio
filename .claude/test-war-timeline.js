@@ -180,8 +180,16 @@ const tints = (page) => page.evaluate(() => { const c = document.querySelector("
     await openCard(page, "ww2-001");
     let t = await tl(page);
     const ww = by.get("ww2-001");
-    check(`the window reads the Second World War slice (not the whole history) and the rail has the front's ${ww.steps} plate dates, opening at the halfway point of the rail (1939 to 1945: mid-1942)`, !!t && t.n === ww.steps && t.idx > 0 && t.idx < ww.steps - 1 && /1942/.test(t.label) && (await page.evaluate(() => AtlasEmbed.hub().historyKind())) === "ww2", JSON.stringify(t && [t.n, t.idx]));
-    check("the label under the pin is a month and a year (\"Jun 1942\", the middle of the rail); the rail's ends are 1939 and 1945", t && /^[A-Z][a-z]{2} \d{4}$/.test(t.label) && /1942$/.test(t.label) && t.start === "1939" && t.end === "1945", JSON.stringify(t && [t.label, t.start, t.end]));
+    /* THE FIXTURE IS DERIVED (2026-12-06). These two checks named "1939 to 1945: mid-1942" and "Jun 1942". The card's own date line begins the war on 7 July 1937 (Japan invades
+       China), and since wars.js was regenerated on 2026-12-04 (08db756) the war's years are [1937, 1945]: the rail runs from 1937 to the year after 1945 and its halfway point is
+       mid-1941 — the rule (`startStep`: the step nearest the midpoint of the war's first year and the year after its last, a tie to the earlier) is unchanged and is asserted
+       exactly: the ends and the opening plate are computed here from the inventory's row (wars.js's years, the front's plate dates), never written down. */
+    const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    const frac = (d) => { const y = Math.floor(d / 10000), m = Math.floor(d / 100) % 100, dd = d % 100; return y + (Date.UTC(y, m - 1, dd) - Date.UTC(y, 0, 1)) / (365.25 * 86400000); };
+    const railMid = (ww.y[0] + ww.y[1] + 1) / 2; let midIdx = 0; ww.list.forEach((d, i) => { if (Math.abs(frac(d) - railMid) < Math.abs(frac(ww.list[midIdx]) - railMid)) midIdx = i; });
+    const midDate = ww.list[midIdx], midLabel = MON[Math.floor(midDate / 100) % 100 - 1] + " " + Math.floor(midDate / 10000);
+    check(`the window reads the Second World War slice (not the whole history) and the rail has the front's ${ww.steps} plate dates, opening at the halfway point of the rail (${ww.y[0]} to ${ww.y[1]}: plate ${midIdx}, ${midDate})`, !!t && t.n === ww.steps && midIdx > 0 && midIdx < ww.steps - 1 && t.idx === midIdx && t.date === String(midDate) && (await page.evaluate(() => AtlasEmbed.hub().historyKind())) === "ww2", JSON.stringify(t && [t.n, t.idx, t.date]));
+    check(`the label under the pin is a month and a year ("${midLabel}", the middle of the rail); the rail's ends are ${ww.y[0]} and ${ww.y[1]}, the war's own years`, t && /^[A-Z][a-z]{2} \d{4}$/.test(t.label) && t.label === midLabel && t.start === String(ww.y[0]) && t.end === String(ww.y[1]), JSON.stringify(t && [t.label, t.start, t.end]));
     const at = (date) => ww.list.indexOf(date);
     const goTo = async (i) => { const d0 = await draws(page); await page.evaluate((k) => document.querySelector(".map-card")._folioTimeline.go(k), i); await afterMove(page, d0); };
     await goTo(at(19440615)); await sleep(1500);

@@ -4949,6 +4949,16 @@
  "ricardo-principles": [
   {"ch":7,"in":"note","from":"in the followng proportions","to":"in the following proportions","kind":"typo","why":"a letter dropped in the transcription; non-word"}
  ],
+ "gogol-dead-souls": [
+  {"ch":9,"in":"text","from":"what inseperables this man","to":"what inseparables this man","kind":"typo","why":"non-word; 'inseparables'"},
+  {"ch":8,"in":"text","from":"donned no meritricious, purely","to":"donned no meretricious, purely","kind":"typo","why":"non-word; 'meretricious'"},
+  {"ch":3,"in":"text","from":"found himself esconsed between","to":"found himself ensconced between","kind":"typo","why":"non-word; 'ensconced'"},
+  {"ch":9,"in":"text","from":"with suave expressement and","to":"with suave empressement and","kind":"typo","why":"no such word; the French 'empressement', eagerness of greeting"},
+  {"ch":9,"in":"text","from":"exchange agreeable bandinage with","to":"exchange agreeable badinage with","kind":"typo","why":"non-word; 'badinage'"},
+  {"ch":16,"in":"text","from":"enabled Chichikov to weedle the infant","to":"enabled Chichikov to wheedle the infant","kind":"typo","why":"non-word; 'wheedle'"},
+  {"ch":8,"in":"text","from":"slippers of morroco leather","to":"slippers of morocco leather","kind":"typo","why":"non-word; 'morocco'"},
+  {"ch":12,"in":"text","from":"yards with seivefuls of oats","to":"yards with sievefuls of oats","kind":"typo","why":"letters transposed; 'sieve'"}
+ ],
  "riis-other-half": [
   {"ch":28,"in":"text","from":"New York in 1880(census)","to":"New York in 1880 (census)","kind":"run-together","why":"a space lost before the bracket; the four rows under it read \"in 1880 (census)\""}
  ],
