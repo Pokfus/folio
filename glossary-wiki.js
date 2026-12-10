@@ -395,6 +395,7 @@ window.GLOSSARY_WIKI = {
 "San_Marino_(city)": "City of San Marino",
 "Sana'a": "Sanaa",
 "Sannai-Maruyama": "Sannai-Maruyama Site",
+"Sanskrit_drama": "Indian classical drama",
 "Saturn_(planet)": "Saturn",
 "Scutum_(shield)": "Scutum",
 "Scyros": "Skyros",

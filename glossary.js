@@ -14849,7 +14849,14 @@ window.GLOSSARY = {
 "Hindustani_classical_music": "",
 "Carnatic_music": "",
 "Sitar": "",
-"Qawwali": ""
+"Qawwali": "",
+"Pali": "",
+"Apabhraṃśa": "",
+"Sanskrit_drama": "",
+"Rasa_(aesthetics)": "",
+"Panchatantra": "",
+"Jataka_tales": "",
+"Sangam_literature": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -32013,7 +32020,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Hindustani_classical_music": ["Hindustani music","North Indian classical music"],
 "Carnatic_music": ["Karnatic music","Carnatic classical music"],
 "Sitar": ["sitar","sitars"],
-"Qawwali": ["Qawwal","Qawali","qawwali"]
+"Qawwali": ["Qawwal","Qawali","qawwali"],
+"Pali": ["Pali language","Pāli"],
+"Apabhraṃśa": ["Apabhramsha","Apabhramsa","Apabhransha"],
+"Sanskrit_drama": ["Sanskrit theatre","classical Sanskrit drama","Sanskrit plays"],
+"Rasa_(aesthetics)": ["Rasa","rasa theory","Navarasa"],
+"Panchatantra": ["Pancatantra","Panchatantra fables","Fables of Bidpai","Fables of Pilpay"],
+"Jataka_tales": ["Jataka","Jatakas","Jataka stories"],
+"Sangam_literature": ["Sangam poetry","Cankam literature","Sangam works"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -47198,7 +47212,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Hindustani_classical_music": ["practice","music","mughal","india"],
 "Carnatic_music": ["practice","music","tamil nadu","india"],
 "Sitar": ["object","music","instrument","india"],
-"Qawwali": ["practice","music","religion","sufism","india"]
+"Qawwali": ["practice","music","religion","sufism","india"],
+"Pali": ["language","religion","buddhism","india"],
+"Apabhraṃśa": ["language","literature","history","india"],
+"Sanskrit_drama": ["theatre","literature","art","india"],
+"Rasa_(aesthetics)": ["concept","aesthetics","literature","theatre","india"],
+"Panchatantra": ["text","literature","fable","india"],
+"Jataka_tales": ["text","literature","religion","buddhism","india"],
+"Sangam_literature": ["text","literature","poetry","tamil","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

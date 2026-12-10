@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9570 | the title is the article |
+| `ok` | 9577 | the title is the article |
 | `redirect-variant` | 519 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 108 | chosen from a disambiguation page by hint words — listed below |
+| `disambig-resolved` | 109 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 908 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 910 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
 | `none` | 1021 | nothing matched; no link |
 
-**11122 of 12511 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11132 of 12521 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (908)
+## Redirected to a differently named article — check each (910)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -440,6 +440,8 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-885` **AYUSH** → [Ministry of Ayush](https://en.wikipedia.org/wiki/Ministry_of_Ayush) (from `AYUSH`)
 - `in-893` **Grand Anicut** → [Kallanai Dam](https://en.wikipedia.org/wiki/Kallanai_Dam) (from `Grand Anicut`)
 - `in-897` **Tree cotton** → [Gossypium arboreum](https://en.wikipedia.org/wiki/Gossypium_arboreum) (from `Tree cotton`)
+- `in-923` **Apabhramsha** → [Apabhraṃśa](https://en.wikipedia.org/wiki/Apabhra%E1%B9%83%C5%9Ba) (from `Apabhramsha`)
+- `in-925` **Sanskrit drama** → [Indian classical drama](https://en.wikipedia.org/wiki/Indian_classical_drama) (from `Sanskrit drama`)
 - `in-967` **Company painting** → [Company style](https://en.wikipedia.org/wiki/Company_style) (from `Company painting`)
 - `jp-009` **pit dwelling** → [Pit-house](https://en.wikipedia.org/wiki/Pit-house) (from `Pit dwelling`)
 - `jp-014` **azuki bean** → [Adzuki bean](https://en.wikipedia.org/wiki/Adzuki_bean) (from `Azuki bean`)
@@ -953,7 +955,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (108)
+## Settled from a disambiguation page (109)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1011,6 +1013,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `gw-690` **Saint George's** → [St. George's, Grenada](https://en.wikipedia.org/wiki/St._George's,_Grenada) (via the disambiguation page `Saint George (disambiguation)`)
 - `gw-710` **Philipsburg** → [Philipsburg, Sint Maarten](https://en.wikipedia.org/wiki/Philipsburg,_Sint_Maarten) (via the disambiguation page `Philipsburg`)
 - `in-229` **Battles of Tarain** → [Second Battle of Tarain](https://en.wikipedia.org/wiki/Second_Battle_of_Tarain) (via the disambiguation page `Battle of Tarain`)
+- `in-929` **Tamil** → [Tamil language](https://en.wikipedia.org/wiki/Tamil_language) (via the disambiguation page `Tamil`)
 - `jp-038` **Yoshinogari** → [Yoshinogari, Saga](https://en.wikipedia.org/wiki/Yoshinogari,_Saga) (via the disambiguation page `Yoshinogari`)
 - `ko-116` **Mohe** → [Mohe people](https://en.wikipedia.org/wiki/Mohe_people) (via the disambiguation page `Mohe`)
 - `ko-239` **Sinmun** → [Sinmun of Silla](https://en.wikipedia.org/wiki/Sinmun_of_Silla) (via the disambiguation page `Sinmun`)

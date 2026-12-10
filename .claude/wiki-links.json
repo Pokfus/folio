@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-10T07:03Z",
+ "generated": "2026-12-10T07:07Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9570,
-  "redirect-broader": 908,
+  "ok": 9577,
+  "redirect-broader": 910,
   "redirect-variant": 519,
   "section-redirect": 203,
   "disambiguation": 159,
   "none": 1021,
-  "disambig-resolved": 108,
+  "disambig-resolved": 109,
   "list-page": 5,
   "search-match": 10,
   "no-article": 8
@@ -97539,6 +97539,79 @@
    "answer": "Qawwali",
    "title": "Qawwali",
    "url": "https://en.wikipedia.org/wiki/Qawwali",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-921": {
+   "answer": "Prakrit",
+   "title": "Prakrit",
+   "url": "https://en.wikipedia.org/wiki/Prakrit",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-922": {
+   "answer": "Pali",
+   "title": "Pali",
+   "url": "https://en.wikipedia.org/wiki/Pali",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-923": {
+   "answer": "Apabhramsha",
+   "title": "Apabhraṃśa",
+   "url": "https://en.wikipedia.org/wiki/Apabhra%E1%B9%83%C5%9Ba",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Apabhramsha"
+  },
+  "in-924": {
+   "answer": "Sanskrit literature",
+   "title": "Sanskrit literature",
+   "url": "https://en.wikipedia.org/wiki/Sanskrit_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-925": {
+   "answer": "Sanskrit drama",
+   "title": "Indian classical drama",
+   "url": "https://en.wikipedia.org/wiki/Indian_classical_drama",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Sanskrit drama"
+  },
+  "in-926": {
+   "answer": "Rasa",
+   "title": "Rasa (aesthetics)",
+   "url": "https://en.wikipedia.org/wiki/Rasa_(aesthetics)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-927": {
+   "answer": "Panchatantra",
+   "title": "Panchatantra",
+   "url": "https://en.wikipedia.org/wiki/Panchatantra",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-928": {
+   "answer": "Jataka tales",
+   "title": "Jataka tales",
+   "url": "https://en.wikipedia.org/wiki/Jataka_tales",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-929": {
+   "answer": "Tamil",
+   "title": "Tamil language",
+   "url": "https://en.wikipedia.org/wiki/Tamil_language",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Tamil"
+  },
+  "in-930": {
+   "answer": "Sangam literature",
+   "title": "Sangam literature",
+   "url": "https://en.wikipedia.org/wiki/Sangam_literature",
    "via": "glossary",
    "status": "ok"
   }

@@ -12517,7 +12517,17 @@ window.CARD_DATA = [
 {"id":"in-977","num":"977","category":"India","question":"Composing khayals for the court of Muhammad Shah, the singer Sadarang moved a genre once left to qawwals into the heart of <span class=\"blank\">_____</span> as performed by hereditary court musicians.","answer":"Hindustani classical music","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Hindustani classical music","tags":["practice","music","art","mughal","india"],"difficulty":3,"undatable":true},
 {"id":"in-978","num":"978","category":"India","question":"The ascetic Tyagaraja, who wrote in Telugu and wove his own name into each of his devotional songs, is among the great composers of <span class=\"blank\">_____</span>, the classical music of southern India.","answer":"Carnatic music","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Carnatic music","tags":["practice","music","art","tamil nadu","india"],"difficulty":3,"undatable":true},
 {"id":"in-979","num":"979","category":"India","question":"With movable curved frets, a gourd body and a dozen sympathetic strings ringing beneath the main ones, the <span class=\"blank\">_____</span> is the long-necked plucked lute of northern Indian classical music.","answer":"Sitar","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Sitar","tags":["object","music","instrument","mughal","india"],"difficulty":2,"undatable":true},
-{"id":"in-980","num":"980","category":"India","question":"Sung by hereditary performers in the Sufi assemblies called sama, <span class=\"blank\">_____</span> sets Persian, Hindi and Urdu verses to harmonium, drums and rhythmic clapping at shrines across South Asia.","answer":"Qawwali","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Qawwali","tags":["practice","music","religion","sufism","india"],"difficulty":3,"undatable":true}
+{"id":"in-980","num":"980","category":"India","question":"Sung by hereditary performers in the Sufi assemblies called sama, <span class=\"blank\">_____</span> sets Persian, Hindi and Urdu verses to harmonium, drums and rhythmic clapping at shrines across South Asia.","answer":"Qawwali","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Qawwali","tags":["practice","music","religion","sufism","india"],"difficulty":3,"undatable":true},
+{"id":"in-921","num":"921","category":"India","question":"Named from a word meaning ‘natural’ or ‘ordinary’, <span class=\"blank\">_____</span> was spoken by women, servants and clowns in Sanskrit plays, while kings and men of rank spoke Sanskrit.","answer":"Prakrit","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Earliest records</span><span class=\"dt-v\">c. 250 BCE</span><span class=\"dt-k\">Classical status</span><span class=\"dt-v\">2024</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Prakrit","tags":["concept","language","literature","history","india"],"difficulty":3},
+{"id":"in-922","num":"922","category":"India","question":"Its name first meaning ‘text’ or ‘sacred text’, <span class=\"blank\">_____</span> is the language of the Theravada scriptures, which Sri Lankan tradition held to be the Buddha's own Magadhi speech.","answer":"Pali","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Pali","tags":["concept","language","religion","buddhism","history","india"],"difficulty":3},
+{"id":"in-923","num":"923","category":"India","question":"Named from a word meaning ‘deviation’, <span class=\"blank\">_____</span> was ranked by the poet Dandin beside Sanskrit and Prakrit as one of the three languages fit for literature.","answer":"Apabhramsha","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Named by Dandin</span><span class=\"dt-v\">c. 700 CE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Apabhramsha","tags":["concept","language","literature","history","india"],"difficulty":4},
+{"id":"in-924","num":"924","category":"India","question":"Two vast epics, the <i>Mahabharata</i> and the <i>Ramayana</i>, stand at the heart of <span class=\"blank\">_____</span>, a body of writing larger than the surviving works of Greece and Rome combined.","answer":"Sanskrit literature","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Earliest hymns</span><span class=\"dt-v\">c. 1500 BCE</span><span class=\"dt-k\">Junagadh record</span><span class=\"dt-v\">c. 150 CE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Sanskrit literature","tags":["concept","literature","language","history","india"],"difficulty":3},
+{"id":"in-925","num":"925","category":"India","question":"Created by Brahma as a fifth Veda for every class of people, according to the <i>Natyashastra</i>, <span class=\"blank\">_____</span> gave Sanskrit to its kings and Prakrit to its women and servants.","answer":"Sanskrit drama","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Sanskrit drama","tags":["concept","theatre","literature","art","history","india"],"difficulty":3},
+{"id":"in-926","num":"926","category":"India","question":"Named from a word for ‘taste’ or ‘juice’, <span class=\"blank\">_____</span> was said by the <i>Natyashastra</i> to arise from the causes, signs and passing moods of an emotion, as flavour arises from spices.","answer":"Rasa","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Rasa","tags":["concept","aesthetics","literature","theatre","philosophy","india"],"difficulty":4},
+{"id":"in-927","num":"927","category":"India","question":"Two scheming jackals, Karataka and Damanaka, appear in the <span class=\"blank\">_____</span>, a Sanskrit book of fables in which the Brahmin Vishnusharman teaches dull princes the wise conduct of life.","answer":"Panchatantra","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Persian version</span><span class=\"dt-v\">c. 531 – 579 CE</span><span class=\"dt-k\">Arabic version</span><span class=\"dt-v\">c. 750 CE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Panchatantra","tags":["text","literature","fable","history","india"],"difficulty":3},
+{"id":"in-928","num":"928","category":"India","question":"Prince Vessantara, who gave away his kingdom's white elephant and even his own children, is the hero of the last of the <span class=\"blank\">_____</span>, stories of the Buddha's former births.","answer":"Jataka tales","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Jataka tales","tags":["text","literature","religion","buddhism","history","india"],"difficulty":3},
+{"id":"in-929","num":"929","category":"India","question":"A classical register called Centamil uses far fewer Sanskrit words than everyday speech, for <span class=\"blank\">_____</span> belongs to the Dravidian family rather than descending from Sanskrit like the languages of the north.","answer":"Tamil","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Tamil","tags":["concept","language","literature","history","tamil","india"],"difficulty":2,"undatable":true},
+{"id":"in-930","num":"930","category":"India","question":"Hundreds of named poets, a few of them women, wrote the poems gathered in the eight anthologies and the Ten Idylls of <span class=\"blank\">_____</span>, the oldest body of Tamil poetry.","answer":"Sangam literature","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Main poems</span><span class=\"dt-v\">c. 100 – 250 CE</span><span class=\"dt-k\">Legend recorded</span><span class=\"dt-v\">c. 750 CE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Sangam literature","tags":["text","literature","poetry","history","tamil","india"],"difficulty":3}
 ];
 
 window.COLLECTION_TREE = {
@@ -23953,7 +23963,7 @@ window.COLLECTION_TREE = {
     {
       "id": "col-43",
       "title": "India",
-      "total": 920,
+      "total": 930,
       "placeholder": false,
       "children": [
         {
@@ -25129,7 +25139,17 @@ window.COLLECTION_TREE = {
               "title": "Languages and literatures",
               "placeholder": false,
               "cardIds": [
-                "in-189"
+                "in-189",
+                "in-921",
+                "in-922",
+                "in-923",
+                "in-924",
+                "in-925",
+                "in-926",
+                "in-927",
+                "in-928",
+                "in-929",
+                "in-930"
               ]
             },
             {
