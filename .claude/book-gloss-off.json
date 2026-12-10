@@ -2475,6 +2475,34 @@
     ["Wheel", [415], "the verb: 'Around our heads in boding flight / Wheel hawk and vulture' (ch463 'Wheels, poles and yokes' is right)"]
    ]
   },
+  "reed-ten-days": {
+   "off": [
+    ["Dog", "'Sabatchikh Deputatov—Dogs’ Deputies' — a pun on the Soviets, not the animal"],
+    ["Ring_shout", "'Shouts, “What! You here still?”' — the hall's shouting, not the African American worship practice"],
+    ["Constitution", "'the decree of the Constitution of Power' — the new government's founding decree, not a written constitution"],
+    ["Starets", "'its Committee of Elders' — the City Duma's committee, not an Orthodox spiritual elder"],
+    ["Truth", "'we believe in spite of all that Truth is on our side' — a word of a proclamation, not the philosophical concept"],
+    ["Selo", "'Tsarskoye Selo' — part of a place name, not the kind of village"],
+    ["Leo_Tolstoy", "'Tolstoy’s “Death of Ivan the Terrible”' (by Alexey K. Tolstoy) and 'Count Tolstoy' the prisoner in Peter-Paul — not the novelist"],
+    ["War_and_Peace", "'on the same rock of War and Peace' — the question of the war, not Tolstoy's novel"],
+    ["Novorossiya", "'Novaya Rus (New Russia)' — a Monarchist newspaper, not the eighteenth-century governorate"],
+    ["Pyotr_Ilyich_Tchaikovsky", "'Tchaikovsky' — N. V. Tchaikovsky, the Populist Socialist leader, not the composer"],
+    ["Four_Hundred", "'four hundred members' — a number of delegates, not the Athenian oligarchy of 411 BCE"],
+    ["Committee_of_Five", "'a Committee of Five' — a committee of the Congress or the Duma, not the drafters of the Declaration of Independence"],
+    ["Nakaz", "'the “Nakaz” to Skobeliev' — the Tsay-ee-kah's instructions to its delegate, not Catherine the Great's Nakaz of 1767"],
+    ["Party_committee_(China)", "'Party Committees' — the Russian parties' committees, not the Chinese Communist Party's"],
+    ["World_Health_Organization", "'WHO' — the capitalised word in a proclamation, not the organisation"],
+    ["Consilium_principis", "'the Imperial Council' — the Tsar's State Council, not the Roman emperor's advisers"],
+    ["Letter_of_credence", "'the Credentials Committee' — the Congress's committee on delegates, not an ambassador's letter"],
+    ["German_revolution_of_1918–1919", "'the November Revolution' — Reed's name for the Bolshevik rising of November 1917 (Western calendar), not the German revolution"],
+    ["Iberia", "'the Iberian Gate' — the gate into the Red Square in Moscow, not the peninsula"],
+    ["Chronology", "'Chronology and Spelling' — the head of Reed's note on the calendar, not archaeological dating"],
+    ["Pig", "'“Brutes! Pigs!” shrilled the girls' — an insult, not the animal"],
+    ["Prikaz", "'Prikaz of the Minister-President Kerensky' — an order, not a Muscovite government department"],
+    ["Bombard", "'“Bombard the Kremlin?”' — the verb, not the cannon"],
+    ["Semitic_languages", "'anti-Semitic disturbances' — hostility to the Jews, not the language family"]
+   ]
+  },
   "rigveda": {
    "off": [
     ["Suda", "Sudas, the Bharata king helped by Indra in the Battle of the Ten Kings — not the Byzantine lexicon"],

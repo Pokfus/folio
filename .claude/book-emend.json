@@ -3602,6 +3602,15 @@
   {"ch":3,"in":"note","from":"<i>cerbena</i> was by the Romans","to":"<i>verbena</i> was by the Romans","kind":"scan misreading","why":"the Roman sacred herb is verbena (the book says 'the verbena of the Romans' in another note)"},
   {"ch":39,"in":"note","from":"mutat latus, intre mere omnem","to":"mutat latus, intremere omnem","kind":"split word","why":"Virgil, Aen. 3.581: 'intremere omnem'; one Latin word split in two"}
  ],
+ "reed-ten-days": [
+  {"ch":4,"in":"note","from":"Members of the revoloutionary internationalist","to":"Members of the revolutionary internationalist","kind":"typo","why":"a letter added; non-word"},
+  {"ch":5,"in":"text","from":"the thin, bearded civillian whose","to":"the thin, bearded civilian whose","kind":"typo","why":"a letter doubled; non-word (the 1919 printing has it too)"},
+  {"ch":14,"in":"text","from":"was to be augumented by 108","to":"was to be augmented by 108","kind":"typo","why":"a letter added; non-word (the 1919 printing has it too)"},
+  {"ch":16,"in":"text","from":"Government is offically proclaimed","to":"Government is officially proclaimed","kind":"typo","why":"a letter lost; non-word (the 1919 printing has it too)"},
+  {"ch":18,"in":"text","from":"Soldiers’ Depulies, with participation","to":"Soldiers’ Deputies, with participation","kind":"scan misreading","why":"t read as l; non-word, Deputies 95 times in the book"},
+  {"ch":25,"in":"text","from":"allied with the bourgeoisic—in a word","to":"allied with the bourgeoisie—in a word","kind":"scan misreading","why":"e read as c; non-word, bourgeoisie 75 times in the book"},
+  {"ch":19,"in":"text","from":"See page 273. {of original volume}","to":"See page 273.","kind":"stray apparatus","why":"the etext's own bracketed gloss on the printed cross-reference"}
+ ],
  "rigveda": [
   {"ch":2,"in":"text","from":"Soma. presser hath","to":"Soma-presser hath","kind":"split word","why":"a point for the hyphen; Soma-presser sixteen times elsewhere"},
   {"ch":3,"in":"text","from":"inspirer o all","to":"inspirer of all","kind":"scan misreading","why":"the f of 'of' is lost"},

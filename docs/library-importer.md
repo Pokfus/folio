@@ -4263,3 +4263,29 @@ compared with a second witness) — not checked here.
 Re-run after touching `witness-correct.js` or the `lacus` extractor: `node .claude/fetch-book.js procopius-wars`
 (reads the caches; 51 pages and 15 witnesses), check "51 books, 243 chapter numbers, 655 notes, 0 uncited", the
 witness line's counts, both `fixes` rows applied, then `node .claude/book-emend.js --apply procopius-wars`.
+
+## `prep: "reed"` — an old etext checked against a proofread scan that stops short (Dec 2026, Ten Days That Shook the World)
+
+Wikisource has a scan-backed transcription of the first edition (Boni and Liveright, 1919), proofread from the Preface to
+the end of chapter XII, but its Appendix (printed pp. 315–371, about a quarter of the book) is unproofread OCR for eleven
+pages and missing after them, and the work page transcludes only the front matter. Project Gutenberg 3076 has the whole
+book but is an old etext with a steady rate of keying slips. So the text is the etext and the scan is the witness:
+- **`reedPrep`** rebuilds the `pgchapters` form from bare markup: 26 divisions (Preface, Notes and Explanations, chapters
+  I–XII, the twelve Appendices to Chapters I–XII) under sequential `won` numerals; the etext's 17 notes ("[N] text"
+  paragraphs after the citing paragraph, numbered through the book; note 2 is cited twice) become footnote divs; its 17
+  "[Graphic, page N: …]" markers go with the caption blocks under each (`REED_FIGS`, counted by eye — up to four, for a
+  pass and its translation); a centred line is a head, an `<h5>` a line of a quoted document. Every count throws.
+- **The witness**: one parse of djvu 7–385 (`<pages … from=7 to=385/>`), compared word by word with the shipped
+  chapters 1–14 (case and punctuation folded). 182 differences: picture captions (20, several for photographs the
+  etext never marked), the witness's own slips ("franch", "raiment", "toil-worm", "gen eral" — skipped), and 109 slips
+  of the etext, which are `.claude/book-fixes/reed-ten-days.json` (lost hyphens, words split or run together, dropped
+  words, misspellings, two `_underscore_` italics). Punctuation was taken only where the etext is plainly wrong; the
+  witness itself is not consistent about dashes and hyphens. The house form's `--` pass makes some of the etext's
+  hyphens into dashes ("ice—covered"), so rows are written against the shipped text, not the raw file.
+- The printing's own misprints ("augumented", "civillian", "offically") are emendations, as is the etext's gloss
+  "{of original volume}". The appendix references the printing sets as raised figures are written out by the etext as
+  "(See App. I, Sect. 2)" and kept.
+
+Re-run after touching `reedPrep`: `node .claude/fetch-book.js reed-ten-days` (reads the cache), check "26 divisions,
+17 notes (18 markers…), 43 head(s) inside a chapter, 7 table(s) kept, 17 figure(s) left out", 109 fixes applied and
+"7 of 7 emendation(s) fired".

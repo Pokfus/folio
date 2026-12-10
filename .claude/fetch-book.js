@@ -33377,6 +33377,98 @@ const BOOKS = {
        "the Verses: the subtitle under the head"],
     ],
   },
+
+  "reed-ten-days": {
+    title: "Ten Days That Shook the World",
+    author: "John Reed",
+    /* NO `translator`: written in English. */
+    edition: "Boni and Liveright, New York, 1919",
+    written: "1918",
+    year: 1918,
+    /* ---------- THE LICENCE, AND WHY THIS SOURCE ----------
+       Reed wrote the book in New York in 1918 (the Preface is dated 1 January 1919) and Boni and Liveright
+       published it in March 1919; he died in Moscow in October 1920. Published in the United States before
+       1931, its author dead for more than a hundred years: public domain everywhere. THE TEXT IS PROJECT
+       GUTENBERG EBOOK 3076, an old etext (Norman Wolcott, corrected by Andrew Sly and Stefan Malte
+       Schumacher) that names no printing but follows the 1919 one page for page — its pictures are cited by
+       that printing's page numbers. It is taken because it is the WHOLE book: Wikisource holds a
+       scan-backed transcription of the 1919 printing
+       (`Index:John Reed - Ten Days that Shook the World - 1919, Boni and Liveright.djvu`), proofread from the
+       Preface to the end of chapter XII, but its Appendix is unproofread OCR for printed pp. 315–325 and not
+       transcribed at all after that (djvu 386–431 have no pages), and its work page transcludes only the
+       front matter. So the Wikisource pages are the WITNESS: the etext's twelve chapters, Preface and Notes
+       were compared word by word with one parse of djvu 7–385 (10 Dec 2026), and every difference that is a
+       slip of the etext is a row of `.claude/book-fixes/reed-ten-days.json` (lost hyphens, run-together and
+       split words, misspellings, a dropped word). The Appendix has no proofread witness; it is the etext's.
+       ---------- WHAT IS TAKEN, AND HOW ----------
+       `reedPrep` (see it): 26 sections — the Preface, Notes and Explanations, chapters I–XII and the twelve
+       Appendices to Chapters I–XII — with the etext's 17 notes under their chapters. The appendix
+       references the printing sets as raised figures are written out by the etext as "(See App. I, Sect.
+       2)" and are kept so. NOT taken: the 17 pictures (facsimiles of posters, proclamations and Reed's
+       passes) and the captions and translations printed with them, the title page and the contents. */
+    rights:
+      "Public domain worldwide. John Reed published Ten Days That Shook the World in New York in 1919 and died " +
+      "in 1920. The text is Project Gutenberg's transcription of the book, corrected against Wikisource's " +
+      "proofread transcription of the first edition (Boni and Liveright, 1919).",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/3076",
+    urls: ["https://www.gutenberg.org/cache/epub/3076/pg3076-images.html"],
+    layout: "pgchapters",
+    prep: "reed",
+    chapterHead: /<h3 class="won">([IVXL]+)<\/h3>/,
+    fixes: JSON.parse(fs.readFileSync(path.join(__dirname, "book-fixes", "reed-ten-days.json"), "utf8")),
+
+    /* THE FRONT MATTER — chapter 0, authored here for the reasons the Seneca entry sets out. Every
+       quotation in it was found in this text; the dates are the record's. */
+    about: [
+      "<b>Ten Days That Shook the World</b> is an American journalist's account of the October Revolution of " +
+        "1917, when the Bolsheviks took power in Petrograd. <i>This book is a slice of intensified history—history " +
+        "as I saw it</i>, John Reed begins, and it is a reporter's book: what he saw in the streets, the barracks " +
+        "and the meeting halls, and the posters, decrees and newspapers he gathered from the walls of the city. " +
+        "<i>In the struggle my sympathies were not neutral</i>, he admits, but he had tried <i>to see events " +
+        "with the eye of a conscientious reporter, interested in setting down the truth.</i>",
+      "The first chapters set the scene in the autumn of 1917: a Provisional Government under Kerensky, a war " +
+        "the soldiers would no longer fight, hunger in the cities, and the Soviets of workers' and soldiers' " +
+        "deputies swinging to the Bolsheviks and their slogan, <i>All Power to the Soviets!</i> Then Reed follows " +
+        "the rising itself, day by day: Smolny Institute, the headquarters of the Soviets; the night the Winter " +
+        "Palace was taken; the Congress of Soviets, where Lenin rose and said simply, <i>We shall now proceed to " +
+        "construct the Socialist order!</i>; the counter-attack of the yunkers (the officer cadets) and of " +
+        "Kerensky's Cossacks; the fighting in Moscow; and the struggle to make the new government work against " +
+        "the strike of the old officials. The dates are given in the Western calendar, thirteen days ahead of " +
+        "the one Russia then used, so the revolution of 25 October falls on 7 November.",
+      "Reed was born in Portland, Oregon, in 1887 and went to Harvard. He made his name reporting the Mexican " +
+        "Revolution and then the war in Europe, and in 1917 he travelled to Petrograd with his wife, the " +
+        "journalist Louise Bryant. He was there through the revolution, came home in 1918, and wrote the book in " +
+        "New York, where it was published in March 1919. He became a founder of one of the first American " +
+        "communist parties, returned to Russia, and died of typhus in Moscow in October 1920, aged 32; he is " +
+        "buried beside the Kremlin wall.",
+      "The book's portraits have lasted as well as its narrative. Lenin appears as <i>a strange popular " +
+        "leader—a leader purely by virtue of intellect; colourless, humourless, uncompromising and " +
+        "detached</i>, with <i>the power of explaining profound ideas in simple terms</i>. Reed is open about his " +
+        "side, yet he quotes the Bolsheviks' opponents at length, and the documents he reprints, from all " +
+        "parties, make up much of the book. <i>No matter what one thinks of Bolshevism</i>, he wrote, <i>it is " +
+        "undeniable that the Russian Revolution is one of the great events of human history.</i>",
+      "The text here is the first edition of 1919. It opens with Reed's Preface and his Notes and " +
+        "Explanations, a guide to the Russian parties, councils and committees named in the book; then the " +
+        "twelve chapters; then the Appendix, which collects the documents and notes for each chapter in turn and " +
+        "is given here as twelve sections. Where the narrative refers to the Appendix the reference is written " +
+        "out, as <i>(See App. I, Sect. 2)</i>. The footnotes are kept under each chapter. Not included: the " +
+        "title page, the contents, and the 17 pictures — facsimiles of posters, proclamations and Reed's own " +
+        "passes — with the captions and translations printed beside them.",
+    ],
+    chapterWord: "Section",
+    chapters: Array.from({ length: 26 }, (_, i) => i + 1),
+    titleOf: (n) => [null, "Preface", "Notes and Explanations",
+      "I. Background", "II. The Coming Storm", "III. On the Eve", "IV. The Fall of the Provisional Government",
+      "V. Plunging Ahead", "VI. The Committee for Salvation", "VII. The Revolutionary Front", "VIII. Counter-Revolution",
+      "IX. Victory", "X. Moscow", "XI. The Conquest of Power", "XII. The Peasants’ Congress",
+      ...Array.from({ length: 12 }, (_, i) => "Appendix to Chapter " + toRoman(i + 1))][n],
+    parts: [
+      { n: 1, label: "The Book", from: 1, to: 14 },
+      { n: 2, label: "Appendix", from: 15, to: 26 },
+    ],
+    minChars: 1000,
+  },
 };
 
 /* ---------- args ---------- */
@@ -48902,6 +48994,87 @@ function smithPrep(h, warn) {
   h = h.replace(/<span class="ft30">\}<\/span>\s*/g, "");
   return h;
 }
+
+/* `prep: "reed"` — Project Gutenberg 3076, Reed's Ten Days That Shook the World, reshaped into the
+   `pgchapters` form (Dec 2026). The file is an old plain etext later marked up as HTML (no anchors on
+   notes, no page marks), so every structure is rebuilt here and every count throws on a mismatch:
+   · 26 DIVISIONS, each given a `<hr class="chap">` and a sequential `<h3 class="won">` numeral: the
+     Preface, the Notes and Explanations, the twelve chapters (`<h2>Chapter N<br>Title</h2>`) and the
+     twelve Appendices to Chapters I–XII (`<h3>APPENDIX TO CHAPTER N</h3>`), each titled by its own `<h4>`.
+   · THE 17 NOTES are paragraphs "[N] text" set after the paragraph that cites them, numbered through the
+     book; each becomes a Gutenberg footnote div and each "[N]" in the text its marker (18: note 2 is
+     cited twice, both times "See Notes and Explanations").
+   · THE 17 PICTURES are marked "[Graphic, page N: …]" and followed by the plate's caption or its
+     translation; the marker and the caption blocks under it (`REED_FIGS`, counted by eye) go, as the
+     Library sets no pictures. The appendix's p. 354 questionnaire is a bare picture, so its heading stays.
+   · A centred line is a head (an appendix item's number and title, a document's name), a capitals one in
+     title case; an `<h5>` is a line of a quoted document (a proclamation's heading, a signature) and stays
+     a paragraph; `p.letter` is a quotation; `p.right` a paragraph; each table is kept (`<div class="center">`).
+   · Chapter XI's title carries an appendix reference, "(See App. XI, Sect. 1)", which goes from the title. */
+const REED_FIGS = { 33: 1, 46: 1, 49: 4, 96: 1, 104: 1, 166: 3, 184: 2, 205: 1, 224: 1, 227: 1, 251: 1, 254: 1,
+  276: 1, 279: 1, 281: 1, 287: 1, 354: 0 };
+function reedPrep(h, warn) {
+  const want = (what, n, k) => { if (k !== n) throw new Error("reed: expected " + n + " " + what + ", found " + k); };
+  const a = h.indexOf('<h2><a id="pref01"></a>Preface</h2>'), e = h.indexOf("*** END OF");
+  if (a < 0 || e < 0 || h.indexOf("*** START OF") < 0) throw new Error("reed: the Preface head or Gutenberg's START/END lines are missing");
+  let s = h.slice(a, e).replace(/<!--[\s\S]*?-->/g, "").replace(/<\/?div\b[^>]*>/g, "");
+  s = s.replace(/<p>\s*Ten Days That Shook The World\s*<\/p>/, () => "");
+  /* the pictures and their captions */
+  const blk = /\s*<(p|h5)\b[^>]*>[\s\S]*?<\/\1>/y;
+  let figs = 0;
+  s = s.replace(/<p>\s*\[Graphic, page (\d+)(?::[^\]]*)?\]\s*<\/p>/g, (w, pg) => {
+    if (!(pg in REED_FIGS)) throw new Error("reed: a picture the table does not name: page " + pg);
+    figs++;
+    return "@@FIG" + pg + "@@";
+  });
+  want("pictures", Object.keys(REED_FIGS).length, figs);
+  for (const pg of Object.keys(REED_FIGS)) {
+    const at = s.indexOf("@@FIG" + pg + "@@");
+    let end = at + ("@@FIG" + pg + "@@").length;
+    for (let k = 0; k < REED_FIGS[pg]; k++) {
+      blk.lastIndex = end;
+      const m = blk.exec(s);
+      if (!m) throw new Error("reed: picture of page " + pg + " has fewer caption blocks than the table says");
+      end = blk.lastIndex;
+    }
+    s = s.slice(0, at) + '<div class="figcenter"></div>' + s.slice(end);
+  }
+  /* the notes, then their markers */
+  let notes = 0, marks = 0;
+  s = s.replace(/<p>\s*\[(\d+)\]\s*([\s\S]*?)<\/p>/g, (w, n, t) => {
+    notes++;
+    return '<div class="footnote"><a id="Footnote_' + n + "_" + n + '"></a><p>' + t.trim() + "</p></div>";
+  });
+  s = s.replace(/\[(\d+)\]/g, (w, n) => { marks++; return '<a href="#Footnote_' + n + "_" + n + '" class="fnanchor">[' + n + "]</a>"; });
+  want("notes", 17, notes);
+  want("note markers", 18, marks);
+  /* the divisions */
+  let div = 0;
+  const open = (title) => '<hr class="chap">\n<h3 class="won">' + toRoman(++div) + "</h3>\n<h4>" + title + "</h4>";
+  s = s.replace(/<h2><a id="pref0([12])"><\/a>([^<]*)<\/h2>/g, (w, k, t) => open(t.trim()));
+  s = s.replace(/<h2><a id="chap\d+"><\/a>Chapter ([IVX]+)<br>\s*([\s\S]*?)<\/h2>/g, (w, r, t) =>
+    open(t.replace(/\s*\(See App\. XI, Sect\. 1\)/, "").replace(/\s+/g, " ").trim()));
+  s = s.replace(/<h3>(?:<a id="chap13"><\/a>)?APPENDIX TO CHAPTER ([IVX]+)<\/h3>/g, (w, r) => open("Appendix to Chapter " + r));
+  want("divisions", 26, div);
+  if (/<h2\b/.test(s)) throw new Error("reed: an <h2> is left after the divisions were cut");
+  /* the Notes and Explanations' own heads, and every other line */
+  let heads = 0;
+  s = s.replace(/<h3>([^<]*)<\/h3>/g, (w, t) => { heads++; return "<h4>" + t.trim() + "</h4>"; });
+  want("heads in the Notes and Explanations", 7, heads);
+  s = s.replace(/<p class="center">([\s\S]*?)<\/p>/g, (w, t) => {
+    const x = t.replace(/\s*<br>\s*/g, " ").replace(/\s+/g, " ").trim();
+    const letters = x.replace(/<[^>]+>/g, "").replace(/[^A-Za-z]/g, "");
+    return "<h4>" + (letters.length >= 4 && letters === letters.toUpperCase() ? titleCaseHead(x) : x) + "</h4>";
+  });
+  s = s.replace(/<h5>([\s\S]*?)<\/h5>/g, "<p>$1</p>");
+  s = s.replace(/<p class="letter">([\s\S]*?)<\/p>/g, "<blockquote><p>$1</p></blockquote>");
+  s = s.replace(/<p class="right">/g, "<p>");
+  let tables = 0;
+  s = s.replace(/<table\b[\s\S]*?<\/table>/g, (t) => { tables++; return '<div class="center">' + t + "</div>"; });
+  want("tables", 7, tables);
+  if (/<p class=/.test(s)) warn("reed: a paragraph class the prep does not know: " + s.match(/<p class="[^"]*"/)[0]);
+  return h.slice(0, h.indexOf("*** START OF")) + "*** START OF THE TEXT ***\n" + s + '\n<hr class="chap">\n' + h.slice(e);
+}
 /* A head set in capitals, in title case — the house form's own rule (book-emend.js), a numeral kept. */
 function titleCaseHead(t) {
   return require("./book-emend.js").titleCase(t).replace(/\bArt\b\./g, "Art.");
@@ -54758,7 +54931,7 @@ async function fetchEnglish() {
       }
     }
     const g = correctGot(extractPgChapters(vols.map((x) => x.replace(/\r\n?/g, "\n"))
-      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : x)), BOOK, warn));
+      .map((x) => (BOOK.prep === "thorndike" ? thorndikePrep(x, warn) : BOOK.prep === "franklin" ? franklinPrep(x, warn) : BOOK.prep === "grant" ? grantPrep(x, warn) : BOOK.prep === "smith" ? smithPrep(x, warn) : BOOK.prep === "locke" ? lockePrep(x, warn) : BOOK.prep === "faxian" ? faxianPrep(x, warn) : BOOK.prep === "turner" ? turnerPrep(x, warn) : BOOK.prep === "malthus" ? malthusPrep(x, warn) : BOOK.prep === "ricardo" ? ricardoPrep(x, warn) : BOOK.prep === "riis" ? riisPrep(x, warn) : BOOK.prep === "reed" ? reedPrep(x, warn) : x)), BOOK, warn));
     const c = g.counts;
     console.log("  " + g.chapters.length + " divisions, " + c.notes + " notes (" + c.marks + " markers, " +
       c.headNotes + " on a chapter head, " + c.noteTables + " table(s) in a note set one row to a line), " +

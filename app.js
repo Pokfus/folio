@@ -13943,6 +13943,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      EURIPIDES TEST: held 19 or more from the books read beside it (Columbus, Las Casas): this near-black plum stands
      11.3 from its nearest, Petrie's Egyptian Tales, 20.4 from the nearer companion, and reads 9.81:1. */
   "Bernal Díaz del Castillo": "#2C1930",
+  /* Dec 2026, adding Reed's Ten Days That Shook the World, Herzen's My Past and Thoughts and Herberstein's Notes upon
+     Russia together: the Xunzi's sweep (step 3 over L 12.3–47.8, chroma 18–85, 4.5:1 on both tightest light papers,
+     #CBC9BF and #DAD8CF), maximising the CIE76 distance from the 142 inks above, each placed before the next is swept.
+     THE EURIPIDES TEST: held 19 or more from the Russian books read beside them (the Primary Chronicle, the Chronicle of
+     Novgorod, Tolstoy) and from one another. Reed's plum stands 11.0 from its nearest, 32.2 from Novgorod, and reads
+     6.28:1; Herzen's brick red 10.9 from its nearest, 20.1 from the Primary Chronicle, 33.3 from Tolstoy, and reads 5.77:1;
+     Herberstein's aubergine 10.8 from its nearest, 19.3 from Reed, 22.3 from Tolstoy, and reads 6.80:1. */
+  "John Reed": "#632766",
+  "Alexander Herzen": "#7E271B",
+  "Sigismund von Herberstein": "#5A2A48",
   };
   /* An ANONYMOUS book keys on its own id; everything else keys on its author. See the song-of-roland
      row above for why — "Unknown" (once "Anonymous") is not an author two books can share. A scripture
@@ -21247,6 +21257,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         { n: 2, label: "The Battle of Poitiers", note: "1356: the battle and King John taken" },
         { n: 3, label: "Wat Tyler's Rebellion", note: "1381: the Peasants' Revolt in Kent, Essex and London" },
         { n: 4, label: "The Battle of Otterburn", note: "1388: Douglas and Percy on the Border" },
+      ],
+    },
+    {
+      id: "reed-ten-days",
+      title: "Ten Days That Shook the World",
+      author: "John Reed",
+      written: "1918",
+      year: 1918,
+      added: "2026-12-10",
+      tradition: "Enlightenment and revolution",
+      form: "History",
+      // the last year the TEXT may name (the reader unlinks a glossary term dated after it): the Preface, 1 January 1919
+      glossUntil: 1919,
+      /* NO `translator`: written in English. */
+      edition: "Boni and Liveright, New York, 1919",
+      /* Reed d. 1920; Gutenberg 3076's etext, corrected word by word against Wikisource's proofread transcription of
+         the 1919 printing (109 rows). See .claude/fetch-book.js. */
+      rights:
+        "Public domain worldwide. John Reed published Ten Days That Shook the World in New York in 1919 and died " +
+        "in 1920. The text is Project Gutenberg's transcription of the book, corrected against Wikisource's " +
+        "proofread transcription of the first edition (Boni and Liveright, 1919).",
+      sourceName: "Project Gutenberg",
+      sourceUrl: "https://www.gutenberg.org/ebooks/3076",
+      /* NO `origLang`. The Preface, the Notes and Explanations and the twelve chapters, then Reed's Appendix as
+         twelve sections, one per chapter. */
+      chapterWord: "Section",
+      count: 26,
+      total: 26,
+      parts: [
+        { n: 1, label: "The Book", note: "The Preface, the Notes and Explanations, and chapters I–XII: Petrograd and Moscow, September–November 1917" },
+        { n: 2, label: "Appendix", note: "The documents and notes for each chapter in turn: proclamations, decrees, speeches, election returns" },
       ],
     },
   ];
