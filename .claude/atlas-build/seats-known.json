@@ -144,18 +144,6 @@
     "why": "the raw row leaves it 763.8 km outside"
    }
   ],
-  "pol:han|Xuchang|capital": [
-   {
-    "cause": "source",
-    "years": [
-     [
-      197,
-      220
-     ]
-    ],
-    "why": "the raw row leaves it 58.5 km outside"
-   }
-  ],
   "pol:inca|Cusco|capital": [
    {
     "cause": "source",
