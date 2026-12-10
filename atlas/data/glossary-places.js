@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"93866c6bb9c7dfe5","counts":{"terms":1741,"points":1505,"countries":236,"windows":2631,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"56097ec36746cd8c","counts":{"terms":1741,"points":1505,"countries":236,"windows":2636,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1952,6 +1952,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"93866c6bb9c7dfe5","counts":
 "Badlands":[-102.5,43.75,"region",0,0,0],
 "Baekje":[127.228,36.584,"polity","pol:baekje",378,16.31,125.928,34.152,128.09,38.352],
 "Baffin_Island":[-70,68,"coord",0,0,0],
+"Bagh_Caves":[74.806,22.323,"coord",0,0,0],
 "Baghdad":[44.392,33.341,"capital",0,0,0],
 "Bahr_Yussef":[30.811,27.559,"river",0,0,0],
 "Bahrain":[50.55,26.06,"country","adm0:bhr",0,40,50.39,25.58,50.8,26.28],
@@ -1973,6 +1974,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"93866c6bb9c7dfe5","counts":
 "Banjul":[-16.592,13.454,"capital",0,0,0],
 "Banks_Island":[-121.503,72.751,"coord",0,0,0],
 "Banpo":[109.048,34.274,"site",0,0,0],
+"Barabar_Caves":[85.063,25.005,"coord",0,0,0],
 "Barbados":[-59.57,13.16,"country","adm0:brb",0,40,-59.65,13.06,-59.43,13.33],
 "Barents_Sea":[40,75,"coord",0,0,0],
 "Barnaul":[83.745,53.355,"town",0,0,0],
@@ -2741,6 +2743,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"93866c6bb9c7dfe5","counts":
 "Jamestown,_Saint_Helena":[-5.718,-15.925,"city",0,0,0],
 "Jamestown,_Virginia":[-76.777,37.209,"town",0,0,0],
 "Janiculum":[12.461,41.892,"hill",0,0,0],
+"Jantar_Mantar":[75.824,26.925,"coord",0,0,0],
 "Japan":[138.44,36.14,"country","adm0:jpn",0,3.22,122.94,24.26,145.82,45.52],
 "Japanese_archipelago":[138,36,"island-group",0,0,0],
 "Jasenovac_concentration_camp":[16.828,45.294,"town",0,0,0],
@@ -2841,6 +2844,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"93866c6bb9c7dfe5","counts":
 "Khabarovsk_Krai":[135.443,57.023,"admin1","adm1:rus:ru-kha",0,4.3,130.393,46.626,147.159,62.573],
 "Khajuraho_Group_of_Monuments":[79.921,24.854,"coord",0,0,0],
 "Khakassia":[89.841,53.364,"admin1","adm1:rus:ru-kk",0,16.59,87.835,51.316,91.846,55.446],
+"Khambhāt":[72.62,22.3,"coord",0,0,0],
 "Khanty-Mansi_Autonomous_Okrug":[71.381,61.432,"admin1","adm1:rus:ru-khm",0,5.48,59.223,58.589,85.974,65.717],
 "Khanty-Mansiysk":[71.381,61.432,"admin1","adm1:rus:ru-khm",0,5.48,59.223,58.589,85.974,65.717],
 "Khara-Khoto":[100.318,41.746,"coord",0,0,0],
@@ -3792,6 +3796,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"93866c6bb9c7dfe5","counts":
 "Seokguram":[129.217,35.85,"coord",0,0,0],
 "Seoul":[126.998,37.568,"capital",0,0,0],
 "Serabit_el-Khadim":[33.459,29.037,"coord",0,0,0],
+"Serampore_Mission_Press":[88.34,22.75,"coord",0,0,0],
 "Serapeum_of_Alexandria":[29.897,31.182,"site",0,0,0],
 "Serapeum_of_Saqqara":[31.216,29.871,"coord",0,0,0],
 "Serbia":[20.79,44.19,"country","adm0:srb",0,17.39,18.84,42.23,22.98,46.17],

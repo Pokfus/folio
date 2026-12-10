@@ -91,7 +91,7 @@
   const ADMIN1_KM_PER_PX = 4;                // admin-1 borders are drawn below this
   // the countries atlas/data/admin1.bin carries (its header's `admin1.countries`), each with a lon/lat box holding all of it — the page fetches the file the first time the
   // Provinces lines are on over one of them (docs/atlas-v2-admin1-layer.md §8, step 3). check-admin1.js fails when a country of the file has no box here or reaches outside it
-  const ADMIN1_FILE_BOXES = { IND: [68, 6.5, 97.5, 35.5] };
+  const ADMIN1_FILE_BOXES = { IND: [68, 6.5, 97.5, 35.5], JPN: [122.5, 20, 154.5, 46] };
   const TILE_CACHE = 96, TILE_PARALLEL = 6;
   const WATER_TILE_CACHE = 64;
   const RELIEF_L1_KM_PER_PX = 6;             // L1 patches are wanted below this (L0's texel is 9.8 km: under two pixels here)

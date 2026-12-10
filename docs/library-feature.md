@@ -1470,6 +1470,18 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   title page's "plates never before published" is the evidence that they are this printing's own. The syphon figure
   heads a paragraph of Query VI and goes to the end of the paragraph before. Its `pageWidth` (1,413) is measured off the
   page-53 scan by template match. Left out: the folding map, which the transcription lacks.
+  *How the Other Half Lives* (Riis, Dec 2026; 45 pictures — the 1890 first edition's halftones, drawings, plans and three
+  tailpieces). The Commons files the Wikisource transcription of that edition shows; 33 are crops of its djvu or of
+  Harvard's scan, the other 12 (from outside sites) were each checked on a contact sheet against their djvu page. Left
+  out: the frontispiece and *The Bend*, whose file is a museum print of another photograph. Placement is the general
+  method for a scan-backed transcription: the page text before each picture in the proofread `Page:` wikitext is found
+  in the book, and the picture goes to the nearer end of that paragraph. Captions are the printed lines.
+  *Ten Days That Shook the World* (Reed, Dec 2026; 11 of the 1919 printing's pictures — the passes, the certificate,
+  the placard, the questionnaire, the appeal, three photographs, the cartoon), placed the same way; the rest have no
+  file cut from the book. Captions are the printed lines without the translations set under the documents.
+  *The Principles of Psychology* (James, Dec 2026; the 20 figures of chapter II, 19 files — the only figures cropped on
+  Commons, from the 1890 volume I scan). Placed by Gutenberg's layout of the same plates; one book `pageWidth` (1,600)
+  measured on pp. 14–33 of the djvu.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.

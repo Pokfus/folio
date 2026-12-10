@@ -1221,6 +1221,14 @@
  "franklin-autobiography": [
   {"ch":9,"in":"text","from":"or conversation.Examination of the day.","to":"or conversation. Examination of the day.","kind":"typo","why":"a space lost after the full stop; Gutenberg's Harvard Classics text (ebook 148) reads 'conversation. Examination of'"}
  ],
+ "freud-general-introduction": [
+  {"ch":21,"in":"text","from":"the direction of the libidio toward","to":"the direction of the libido toward","kind":"typo","why":"a letter doubled in; non-word ('libido' throughout the lecture)"},
+  {"ch":22,"in":"text","from":"learned that the libidio goes through","to":"learned that the libido goes through","kind":"typo","why":"a letter doubled in; non-word ('libido' throughout the lecture)"},
+  {"ch":14,"in":"text","from":"thank this noctural deposition","to":"thank this nocturnal deposition","kind":"typo","why":"a letter lost; non-word"},
+  {"ch":24,"in":"text","from":"with manual ononism, for","to":"with manual onanism, for","kind":"typo","why":"a vowel mistyped; non-word ('onanism' stands elsewhere in the book)"},
+  {"ch":16,"in":"text","from":"must evidence stubborness, a","to":"must evidence stubbornness, a","kind":"typo","why":"a letter lost; non-word"},
+  {"ch":27,"in":"text","from":"compared to the cambrium layer","to":"compared to the cambium layer","kind":"typo","why":"a letter added; the layer between a tree's wood and bark is the cambium"}
+ ],
  "freud-interpretation-of-dreams": [
   {"ch":6,"in":"text","from":"occur interruptions dsecribed in","to":"occur interruptions described in","kind":"typo","why":"transposed letters"},
   {"ch":7,"in":"text","from":"all subsequent psychicefforts a compulsion","to":"all subsequent psychic efforts a compulsion","kind":"run-together","why":"two words run together"},
@@ -2316,6 +2324,19 @@
   {"ch":1085,"in":"text","from":"took all uncleaness,","to":"took all uncleanness,","kind":"typo","why":"1 Maccabees 14:7: keying slip, as at 1 Esdras 1:42"},
   {"ch":1101,"in":"text","from":"of them aforersaid.","to":"of them aforesaid.","kind":"typo","why":"2 Maccabees 14:8: keying slip, non-word"}
  ],
+ "kohler-mentality-of-apes": [
+  {"ch":4,"in":"text","from":"to somewhat different siuations.","to":"to somewhat different situations.","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":4,"in":"text","from":"returned to the gymnastc bar","to":"returned to the gymnastic bar","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":5,"in":"text","from":"promotion to the diginty of lever","to":"promotion to the dignity of lever","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":6,"in":"text","from":"with which he immeditaely pulls","to":"with which he immediately pulls","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":7,"in":"text","from":"laid undereneath the objective","to":"laid underneath the objective","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":7,"in":"text","from":"hardly be mere conincidence.","to":"hardly be mere coincidence.","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":7,"in":"text","from":"recently been inititated into","to":"recently been initiated into","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":7,"in":"text","from":"discover the oscillaiton;","to":"discover the oscillation;","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":7,"in":"text","from":"this particular work alene are","to":"this particular work alone are","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":7,"in":"text","from":"both a special orm and a special function","to":"both a special form and a special function","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"},
+  {"ch":12,"in":"text","from":"larger and clearer repreductions,","to":"larger and clearer reproductions,","kind":"typo","why":"a printer's slip in the 1927 setting: the scan of the 1927 printing and that of a later reprint from the same plates both read it"}
+ ],
  "kojiki": [
   {"ch":159,"in":"text","from":"Then the Great Deify, Lord of One Word","to":"Then the Great Deity, Lord of One Word","kind":"typo","why":"t set as f; 'the Great Deity, Lord of One Word' — the god's own title, as in the line before"},
   {"ch":4,"in":"text","from":"the two Deities His Augnstness","to":"the two Deities His Augustness","kind":"typo","why":"u and n transposed; non-word ('His Augustness' some six hundred times)"},
@@ -2383,6 +2404,9 @@
   {"ch":20,"in":"text","from":"greater Cruelies","to":"greater Cruelties","kind":"typo","why":"letter lost; non-word"},
   {"ch":21,"in":"text","from":"commanded himto be","to":"commanded him to be","kind":"run-together","why":"space lost between two words"},
   {"ch":21,"in":"text","from":"by servent Zeal","to":"by fervent Zeal","kind":"scan misreading","why":"f read as long s; 'servent' is no word"}
+ ],
+ "le-bon-crowd": [
+  {"ch":8,"in":"note","from":"date back to the seige of Paris","to":"date back to the siege of Paris","kind":"typo","why":"a printer's slip in the 1896 sheets ('seige'); the Benn reissue of the plates reads 'siege', as the book does elsewhere ('the siege of Paris')"}
  ],
  "lewis-clark-journals": [
   {"ch":19,"in":"text","from":"W. Brattin,_J. Colter","to":"W. Brattin, J. Colter","kind":"typo","why":"an underscore keyed for the space after a comma, in a list of the party's names"}
@@ -5003,5 +5027,19 @@
   {"ch":3,"in":"text","from":"men o£ arms","to":"men of arms","kind":"typo","why":"a pound sign keyed for f; non-word"},
   {"ch":16,"in":"text","from":"the lord d'Aubrecieourt rescued","to":"the lord d'Aubrecicourt rescued","kind":"scan misreading","why":"c read as e; the name is d'Aubrecicourt five times elsewhere in the book"},
   {"ch":26,"in":"note","from":"Hospitallers had suceeded","to":"Hospitallers had succeeded","kind":"typo","why":"letter lost; non-word"}
+ ],
+ "nihongi": [
+  {"ch":25,"in":"text","from":"THE EMPREROR AME-YORODZU TOYO-HI.","to":"THE EMPEROR AME-YORODZU TOYO-HI.","kind":"typo","why":"a letter doubled in the reign's head; every other head reads THE EMPEROR"},
+  {"ch":27,"in":"text","from":"THE EMPREROR AME MIKOTO HIRAKASU WAKE.","to":"THE EMPEROR AME MIKOTO HIRAKASU WAKE.","kind":"typo","why":"a letter doubled in the reign's head; every other head reads THE EMPEROR"},
+  {"ch":28,"in":"text","from":"THE EMPREROR AMA NO NUNAHARA OKI NO MABITO.","to":"THE EMPEROR AMA NO NUNAHARA OKI NO MABITO.","kind":"typo","why":"a letter doubled in the reign's head; every other head reads THE EMPEROR"},
+  {"ch":9,"in":"note","from":"was the 6th King of Silia.","to":"was the 6th King of Silla.","kind":"scan misreading","why":"l read as i; Silla 515 times in the book"},
+  {"ch":1,"in":"note","from":"thousand-five-hundrcd-harvest","to":"thousand-five-hundred-harvest","kind":"scan misreading","why":"e read as c; non-word"},
+  {"ch":1,"in":"note","from":"The Be, or heredilary corporations","to":"The Be, or hereditary corporations","kind":"scan misreading","why":"t read as l; non-word"}
+ ],
+ "heike-monogatari": [
+  {"ch":2,"in":"title","from":"The Assasination at Court","to":"The Assassination at Court","kind":"typo","why":"a letter lost; non-word"},
+  {"ch":9,"in":"title","from":"Tile Conflagration at Kiyomizu","to":"The Conflagration at Kiyomizu","kind":"scan misreading","why":"h read as il: \"Tile\" makes no sense before \"Conflagration\"; the chapter tells of the burning of Kiyomizu"},
+  {"ch":38,"in":"title","from":"The Visit of Arid to the Island","to":"The Visit of Ario to the Island","kind":"scan misreading","why":"o read as d; the servant is Ario throughout the chapter"},
+  {"ch":103,"in":"title","from":"Combined Petition of Tae Heike","to":"Combined Petition of the Heike","kind":"scan misreading","why":"h read as a; non-word"}
  ]
 }

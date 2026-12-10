@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9553 | the title is the article |
-| `redirect-variant` | 517 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 108 | chosen from a disambiguation page by hint words — listed below |
+| `ok` | 9634 | the title is the article |
+| `redirect-variant` | 522 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 109 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 907 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 921 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
 | `none` | 1021 | nothing matched; no link |
 
-**11102 of 12491 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11203 of 12592 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (907)
+## Redirected to a differently named article — check each (921)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -359,6 +359,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-087` **Vajji** → [Vajjika League](https://en.wikipedia.org/wiki/Vajjika_League) (from `Vajji`)
 - `in-092` **Nanda dynasty** → [Nanda Empire](https://en.wikipedia.org/wiki/Nanda_Empire) (from `Nanda dynasty`)
 - `in-097` **Gautama Buddha** → [The Buddha](https://en.wikipedia.org/wiki/The_Buddha) (from `Gautama Buddha`)
+- `in-1000` **Indian Space Research Organisation** → [ISRO](https://en.wikipedia.org/wiki/ISRO) (from `Indian Space Research Organisation`)
 - `in-111` **Alexander's Indian campaign** → [Indian campaign of Alexander the Great](https://en.wikipedia.org/wiki/Indian_campaign_of_Alexander_the_Great) (from `Alexander's Indian campaign`)
 - `in-144` **Kumrahar** → [Kumhrar](https://en.wikipedia.org/wiki/Kumhrar) (from `Kumrahar`)
 - `in-170` **Sangam period** → [Sangam literature](https://en.wikipedia.org/wiki/Sangam_literature) (from `Sangam period`)
@@ -440,6 +441,19 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-885` **AYUSH** → [Ministry of Ayush](https://en.wikipedia.org/wiki/Ministry_of_Ayush) (from `AYUSH`)
 - `in-893` **Grand Anicut** → [Kallanai Dam](https://en.wikipedia.org/wiki/Kallanai_Dam) (from `Grand Anicut`)
 - `in-897` **Tree cotton** → [Gossypium arboreum](https://en.wikipedia.org/wiki/Gossypium_arboreum) (from `Tree cotton`)
+- `in-911` **Mahalanobis model** → [Feldman–Mahalanobis model](https://en.wikipedia.org/wiki/Feldman%E2%80%93Mahalanobis_model) (from `Mahalanobis model`)
+- `in-913` **Poverty line** → [Poverty threshold](https://en.wikipedia.org/wiki/Poverty_threshold) (from `Poverty line`)
+- `in-919` **Ashtadhyayi** → [Aṣṭādhyāyī](https://en.wikipedia.org/wiki/A%E1%B9%A3%E1%B9%AD%C4%81dhy%C4%81y%C4%AB) (from `Ashtadhyayi`)
+- `in-923` **Apabhramsha** → [Apabhraṃśa](https://en.wikipedia.org/wiki/Apabhra%E1%B9%83%C5%9Ba) (from `Apabhramsha`)
+- `in-925` **Sanskrit drama** → [Indian classical drama](https://en.wikipedia.org/wiki/Indian_classical_drama) (from `Sanskrit drama`)
+- `in-931` **Tirukkural** → [Kural](https://en.wikipedia.org/wiki/Kural) (from `Tirukkural`)
+- `in-942` **Mirza Ghalib** → [Ghalib](https://en.wikipedia.org/wiki/Ghalib) (from `Mirza Ghalib`)
+- `in-943` **Sabk-e Hindi** → [Indian style (poetry)](https://en.wikipedia.org/wiki/Indian_style_(poetry)) (from `Sabk-e Hindi`)
+- `in-947` **Bankim Chandra Chattopadhyay** → [Bankim Chandra Chatterjee](https://en.wikipedia.org/wiki/Bankim_Chandra_Chatterjee) (from `Bankim Chandra Chattopadhyay`)
+- `in-967` **Company painting** → [Company style](https://en.wikipedia.org/wiki/Company_style) (from `Company painting`)
+- `in-988` **Zero** → [0](https://en.wikipedia.org/wiki/0) (from `Zero`)
+- `in-998` **Zij al-Sindhind** → [Zij as-Sindhind](https://en.wikipedia.org/wiki/Zij_as-Sindhind) (from `Zij al-Sindhind`)
+- `in-999` **Raman effect** → [Raman scattering](https://en.wikipedia.org/wiki/Raman_scattering) (from `Raman effect`)
 - `jp-009` **pit dwelling** → [Pit-house](https://en.wikipedia.org/wiki/Pit-house) (from `Pit dwelling`)
 - `jp-014` **azuki bean** → [Adzuki bean](https://en.wikipedia.org/wiki/Adzuki_bean) (from `Azuki bean`)
 - `jp-020` **Late Jōmon** → [Jōmon period](https://en.wikipedia.org/wiki/J%C5%8Dmon_period) (from `Late Jōmon`)
@@ -952,7 +966,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (108)
+## Settled from a disambiguation page (109)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1010,6 +1024,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `gw-690` **Saint George's** → [St. George's, Grenada](https://en.wikipedia.org/wiki/St._George's,_Grenada) (via the disambiguation page `Saint George (disambiguation)`)
 - `gw-710` **Philipsburg** → [Philipsburg, Sint Maarten](https://en.wikipedia.org/wiki/Philipsburg,_Sint_Maarten) (via the disambiguation page `Philipsburg`)
 - `in-229` **Battles of Tarain** → [Second Battle of Tarain](https://en.wikipedia.org/wiki/Second_Battle_of_Tarain) (via the disambiguation page `Battle of Tarain`)
+- `in-929` **Tamil** → [Tamil language](https://en.wikipedia.org/wiki/Tamil_language) (via the disambiguation page `Tamil`)
 - `jp-038` **Yoshinogari** → [Yoshinogari, Saga](https://en.wikipedia.org/wiki/Yoshinogari,_Saga) (via the disambiguation page `Yoshinogari`)
 - `ko-116` **Mohe** → [Mohe people](https://en.wikipedia.org/wiki/Mohe_people) (via the disambiguation page `Mohe`)
 - `ko-239` **Sinmun** → [Sinmun of Silla](https://en.wikipedia.org/wiki/Sinmun_of_Silla) (via the disambiguation page `Sinmun`)
