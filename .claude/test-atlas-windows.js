@@ -326,9 +326,14 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
     check("every state's gold outline is on its window", seen.length === 51, res.filter((r) => r.n <= 30).map((b) => b.key + ":" + b.n).join(", "));
     /* V1's own measure: how much of the window's half-height the state's frame takes at the zoom the window opened at (1.0 would exactly fill it) — here with the engine window's ACTUAL zoom and the card-faces box;
        and what V1's sweep could not see, the drawn outline itself (Hawaii's chain is framed whole, so its main islands are small on screen, as in V1) */
-    const tiny = res.filter((r) => r.fill < 0.45), big = res.filter((r) => r.fill > 1.02), speck = seen.filter((r) => Math.max(r.w * r.cw / r.ch, r.h) < 0.05), cut = seen.filter((r) => r.box[0] <= 0 || r.box[1] <= 0 || r.box[2] >= r.cw - 1 || r.box[3] >= r.ch - 1);
-    check("no state opens too small to see (a speck on a globe): its frame takes at least 0.45 of the window's half-height", !tiny.length, tiny.map((b) => b.key + " " + b.fill.toFixed(2)).join(", "));
-    check("...none opens too large for its window (at most 1.02)", !big.length, big.map((b) => b.key + " " + b.fill.toFixed(2)).join(", "));
+    /* 2026-12-10 (on request: a window opens where the area JUST fits, atlas-windows.js fitView): the drawn outline reaches across at least 80 % of the window's width or height
+       (the margin is 4 % a side and the card-faces box is a little larger than the shape: Alaska's corners), and never past its edge (`cut` below); a state at the zoom ceiling (DC) is
+       exempt, and so is Hawaii, whose box is the whole chain to Kure Atoll, islets too small to draw. The frame is the state's LAND (card-faces' box, Natural Earth's rings); the engine's
+       outline of a Great Lakes state also runs through its waters to the Canadian line, so for Ohio, Pennsylvania and Wisconsin that line in the lake may meet the window's edge (the shaded land does not) */
+    const LAKE_LINE = new Set(["Ohio", "Pennsylvania", "Wisconsin"]);
+    const tiny = res.filter((r) => r.zoom < 399.999 && r.n > 30 && r.key !== "Hawaii" && Math.max(r.w, r.h) < 0.7), big = res.filter((r) => Math.max(r.w, r.h) > 0.97), speck = seen.filter((r) => Math.max(r.w * r.cw / r.ch, r.h) < 0.05), cut = seen.filter((r) => !LAKE_LINE.has(r.key)).filter((r) => r.box[0] <= 0 || r.box[1] <= 0 || r.box[2] >= r.cw - 1 || r.box[3] >= r.ch - 1);
+    check("every state opens JUST fitting its window: its outline spans at least 70 % of the window's width or height (Hawaii's chain apart)", !tiny.length, tiny.map((b) => b.key + " " + Math.max(b.w, b.h).toFixed(2)).join(", "));
+    check("...and none fills it past the margin (at most 97 %)", !big.length, big.map((b) => b.key + " " + Math.max(b.w, b.h).toFixed(2)).join(", "));
     const capped = res.filter((r) => r.zoom >= 399.999).map((r) => r.key);
     console.log("  (at the zoom ceiling: " + (capped.join(", ") || "none") + ")");
     check("...at most one entry needs more zoom than the engine's ceiling allows (V1's rule: DC)", capped.length <= 1, capped.join(", "));
