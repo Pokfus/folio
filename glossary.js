@@ -14650,7 +14650,19 @@ window.GLOSSARY = {
 "Black_Thursday_(1929)": "",
 "Economic_bubble": "",
 "New_York_Stock_Exchange": "",
-"Securities_Exchange_Act_of_1934": ""
+"Securities_Exchange_Act_of_1934": "",
+"Cishan_culture": "",
+"Shangshan_culture": "",
+"Yangtze_Delta": "",
+"Decline_of_the_Dharma": "",
+"Fujiwara_no_Yoshifusa": "",
+"Allan_Octavian_Hume": "",
+"Cholera": "",
+"Donald_Mackay,_11th_Lord_Reay": "",
+"Frederick_Hamilton-Temple-Blackwood,_1st_Marquess_of_Dufferin_and_Ava": "",
+"Gokuldas_Tejpal_Sanskrit_College": "",
+"Pune": "",
+"Womesh_Chunder_Bonnerjee": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21728,7 +21740,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Banking_Act_of_1933": "1933",
 "Black_Thursday_(1929)": "1929",
 "New_York_Stock_Exchange": "1792",
-"Securities_Exchange_Act_of_1934": "1934"
+"Securities_Exchange_Act_of_1934": "1934",
+"Fujiwara_no_Yoshifusa": "804–872",
+"Allan_Octavian_Hume": "1829–1912",
+"Frederick_Hamilton-Temple-Blackwood,_1st_Marquess_of_Dufferin_and_Ava": "1826–1902"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31622,7 +31637,18 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Pablo_Picasso": ["Picasso"],
 "Banking_Act_of_1933": ["Glass–Steagall Act","Glass-Steagall Act"],
 "Black_Thursday_(1929)": ["Black Thursday"],
-"Economic_bubble": ["speculative bubble"]
+"Economic_bubble": ["speculative bubble"],
+"Cishan_culture": ["Cishan"],
+"Shangshan_culture": ["Shangshan"],
+"Yangtze_Delta": ["Yangtze delta","Yangtze River Delta"],
+"Decline_of_the_Dharma": ["mappō","mappo","Latter Day of the Law"],
+"Fujiwara_no_Yoshifusa": ["Yoshifusa","Fujiwara Yoshifusa"],
+"Allan_Octavian_Hume": ["A. O. Hume"],
+"Donald_Mackay,_11th_Lord_Reay": ["Lord Reay"],
+"Frederick_Hamilton-Temple-Blackwood,_1st_Marquess_of_Dufferin_and_Ava": ["Lord Dufferin"],
+"Gokuldas_Tejpal_Sanskrit_College": ["Goculdas Tejpal Sanskrit College"],
+"Pune": ["Poona"],
+"Womesh_Chunder_Bonnerjee": ["W. C. Bonnerjee"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46607,7 +46633,19 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Black_Thursday_(1929)": ["event","economics","finance","new york","united states"],
 "Economic_bubble": ["concept","economics","finance"],
 "New_York_Stock_Exchange": ["institution","finance","economics","new york","united states"],
-"Securities_Exchange_Act_of_1934": ["law","economics","finance","united states"]
+"Securities_Exchange_Act_of_1934": ["law","economics","finance","united states"],
+"Cishan_culture": ["culture","archaeology","prehistory","agriculture","china"],
+"Shangshan_culture": ["culture","archaeology","prehistory","agriculture","china"],
+"Yangtze_Delta": ["region","place","geography","river","archaeology","china"],
+"Decline_of_the_Dharma": ["concept","religion","buddhism","japan","heian"],
+"Fujiwara_no_Yoshifusa": ["person","politics","history","japan","heian"],
+"Allan_Octavian_Hume": ["person","politics","history","india","nationalism","britain"],
+"Cholera": ["disease","medicine","biology","history"],
+"Donald_Mackay,_11th_Lord_Reay": ["person","politics","history","india","netherlands","britain"],
+"Frederick_Hamilton-Temple-Blackwood,_1st_Marquess_of_Dufferin_and_Ava": ["person","politics","diplomacy","history","india","canada","britain"],
+"Gokuldas_Tejpal_Sanskrit_College": ["building","institution","education","history","india"],
+"Pune": ["city","place","geography","history","india"],
+"Womesh_Chunder_Bonnerjee": ["person","law","politics","history","india","nationalism"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
