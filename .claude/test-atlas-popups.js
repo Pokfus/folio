@@ -676,7 +676,7 @@ const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console
     await drag(".atlas2-grip", hs.half - hs.peek + 10, 8, 40); g = await geo();
     check("…and down again at the peek", g.card.snap === "peek", g.card.snap);
     await drag(".atlas2-grip", 90, 3, 8); g = await geo();
-    check("a flick down from the peek closes the sheet and clears the selection", !g.card.open && g.sel === null, JSON.stringify({ open: g.card.open, sel: g.sel }));
+    check("a flick down from the peek closes the sheet and keeps the state selected (closing a drawer keeps the selection, 0601634, 2026-12-05, the owner)", !g.card.open && g.sel !== null, JSON.stringify({ open: g.card.open, sel: g.sel }));
     // the body: pulled up it raises the sheet; once the sheet is full the body scrolls instead
     await A(page, (c) => c.select("pol:rome", { open: true })); await sleep(400);
     await drag(".atlas2-card-body", -(hs.full - hs.peek + 10), 8, 40); g = await geo();
@@ -710,7 +710,7 @@ const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console
     await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.historyOK && c.historyOK(); }, null, { timeout: 120000 }); await settle(page);
     // a point of empty land: clear of marks, names and controls, inside the face alone — and not on a river's pixel (the Tiber, 1.5–2.4 CSS px wide since
     // 2026-10-18 decision b, is drawn over the fills, so its pixel does not take the gold; the ground is read before the tap and a blue pixel is passed over)
-    const findClear = (want, skip) => A(page, (c, a) => { const [W, H] = c.frame(), ch = c.chromeRects(); const inChrome = (x, y) => ch.some((r) => x >= r[0] - 8 && x <= r[2] + 8 && y >= r[1] - 8 && y <= r[3] + 8); const skipped = new Set(a.skip.map((q) => q.join(","))); for (let y = 80; y < H * 0.6; y += 10) for (let x = 20; x < W - 20; x += 10) { if (skipped.has(x + "," + y) || inChrome(x, y) || c.study.near(x, y, a.touch).length || c.hitAt(x, y).length) continue; const s = c.stackAt(x, y); if (s.length === 1 && s[0] === a.want) { const px = c.pixelAt(x, y); if (px && px[2] - px[0] > 40) continue; return [x, y]; } } return null; }, { want, touch: phone, skip: skip || [] });
+    const findClear = (want, skip) => A(page, (c, a) => { const [W, H] = c.frame(), ch = c.chromeRects(); const inChrome = (x, y) => ch.some((r) => x >= r[0] - 8 && x <= r[2] + 8 && y >= r[1] - 8 && y <= r[3] + 8); const skipped = new Set(a.skip.map((q) => q.join(","))); for (let y = 80; y < H * 0.6; y += 10) for (let x = 20; x < W - 20; x += 10) { if (skipped.has(x + "," + y) || inChrome(x, y) || c.study.near(x, y, a.touch).length || c.hitAt(x, y).length) continue; const s = c.stackAt(x, y); if (s.length === 1 && s[0] === a.want) { const px = c.pixelAt(x, y); if (px && px[2] - px[0] > 40) continue; /* flat ground only (2026-12-10): a point on the soft edge of a river or a border reads neither the fill nor the line */ if (px && [[3, 0], [-3, 0], [0, 3], [0, -3]].some((o) => { const q = c.pixelAt(x + o[0], y + o[1]); return !q || Math.abs(q[0] - px[0]) + Math.abs(q[1] - px[1]) + Math.abs(q[2] - px[2]) > 4; })) continue; return [x, y]; } } return null; }, { want, touch: phone, skip: skip || [] });
     const clear = await findClear("pol:rome");
     check(`${who}: a point of empty land inside Rome's face, clear of every mark, name and control`, !!clear, JSON.stringify(clear));
     if (!clear) { allErrors.push(...errors); await ctx.close(); continue; }
