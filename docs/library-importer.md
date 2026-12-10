@@ -3109,11 +3109,26 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   title. `ocr.post(got, BOOK)` is the entry's own pass over the voted chapters, before its `reFixes`: the Zhuangzi's
   `zhuangziPost` puts each Book's first words in place of its title rows, sets Legge's paragraph numbers at a
   paragraph's head, drops the footnote figures, reads his Ȝ as d and places the single quotation marks.
+- **Three Russian books (Dec 2026: Magnus's *Igor*, Harrison and Mirrlees's *Avvakum*, Hogarth's Kliuchevsky)** added
+  options, every one opt-in and inert for the books above. **One witness** is allowed (Avvakum: the one open scan of
+  the 1924 printing): `ocrVoteBook` then takes the witness's tokens as they are, with nothing to vote — the engine's
+  repairs and the entry's rows only. `ocrLines` uses the OCR's own LINE groups as the rows (a curved page regrouped by
+  height threw a line's last words into the row below). `runHead` (a RegExp) is the running head read by its words: a
+  matching row among the first four in the top fifth is the head, and the rows above it go (a speck row above the head
+  had made the head body); `runHeadNot` lists the leaves it skips (the Preface's own head), and `runHeadOnly` turns the
+  generic first-row head rule off (Igor's section heads at a page's top were eaten as running heads). `parity` keeps
+  only the leaves of one parity (Igor's Russian text faces the English) and `skip` drops listed leaves. `pencil` drops
+  a reader's pencil strokes read as | _ / \ { } at a row's either edge (left there, a stroke after a line-end hyphen
+  took the join and the half-word before it was lost: "pre- | decessors" → "decessors"). `argHang` reads an argument
+  set in the body's type with a hanging indent (Kliuchevsky): the row after the CHAPTER head opens it, indented rows
+  continue it, the first row back at the margin is the body. `cutPost` (fetch-book.js, an entry's `ocr.post`) splits one
+  voted chapter into parts at `ocr.cuts` ([n, the words opening a paragraph], each matching one paragraph exactly) and
+  drops `ocr.cutDrop` ranges — Avvakum's Life is one unbroken text, its parts are Folio's.
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 
 Re-run after touching: `node .claude/fetch-book.js xunzi`, `node .claude/fetch-book.js mozi` and
-`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` `node .claude/fetch-book.js liezi` and `node .claude/fetch-book.js zhuangzi` (cached; the output should be byte-identical to the committed files —
+`node .claude/fetch-book.js ibn-battuta-travels` and `node .claude/fetch-book.js custine-empire-of-the-czar` `node .claude/fetch-book.js liezi` and `node .claude/fetch-book.js zhuangzi`, and `igor-tale`, `avvakum-life`, `kliuchevsky-history-of-russia` (cached; the output should be byte-identical to the committed files —
 see the Xunzi note above), check that every `refix`
 fired, "20 chapters; 4 head(s)" / "36 chapters" / "14 chapters" / "37 chapters" (14 + 12 + 11 over the three volumes), "7 chapters" with "117 note(s) lifted from the small type" and 50 star breaks, "33 chapters" (17 + 16), "18 row(s) of asterisks", and `node .claude/book-audit.js`.
 

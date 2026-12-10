@@ -33377,6 +33377,566 @@ const BOOKS = {
        "the Verses: the subtitle under the head"],
     ],
   },
+
+  "igor-tale": {
+    title: "The Tale of Igor's Campaign",
+    subtitle: "The Tale of the Armament of Igor, A.D. 1185: A Russian Historical Epic",
+    author: "Unknown",
+    translator: "Leonard A. Magnus",
+    edition: "The Tale of the Armament of Igor, A.D. 1185: A Russian Historical Epic, edited and translated by Leonard A. Magnus, with revised Russian text, translation, notes, introduction and glossary, Oxford University Press, London, 1915",
+    /* The poem tells of the campaign of 1185 and speaks of Yaroslav of Galicia (died 1187) as living; it is dated
+       by that to the years just after the campaign. Its date and its authenticity have both been disputed, and the
+       About page says so. */
+    written: "c. 1185–1187",
+    year: 1185,
+    /* ---------- THE LICENCE ----------
+       Leonard Arthur Magnus was born in 1879 and died in 1924 (Wikidata Q23719265); his translation was published in
+       London in 1915. It is in the public domain in the United States (published before 1931) and wherever the term
+       is the author's life plus seventy years or less. The poem is anonymous and of the 12th century.
+       ---------- WHAT IS TAKEN ----------
+       The translation of the poem (pp. 1–24 of the printing), in Magnus's three parts and his numbered sections.
+       NOT taken: the introduction, the chronicle and the notes, the glossary, the Russian text on the facing pages
+       (`parity: 1`; no scan reads its Cyrillic reliably), and the footnotes. Three scans of the one printing are
+       voted (Toronto twice, and a third copy). */
+    rights:
+      "Public domain. The poem is anonymous and of the 12th century. Leonard A. Magnus's translation was published in " +
+      "London in 1915, and Magnus died in 1924, so it is in the public domain in the United States and in countries " +
+      "where copyright lasts for the author's life plus 70 years or less.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/taleofarmamentof00magnuoft",
+    about: [
+      "The Tale of Igor's Campaign is the most famous poem of early Rus'. It tells of a small, failed raid: in the " +
+        "spring of 1185 Igor Svyatoslavic, prince of Novgorod-Seversk, rode out against the Polovtsy of the steppe, " +
+        "was beaten on the river Kayala and taken prisoner, and later escaped home. The poet makes of it a lament for " +
+        "the quarrels of the Russian princes, which left the land open to its enemies, and an appeal to them to unite.",
+      "The poem is known from a single manuscript, found in the 1790s and printed in 1800; the manuscript itself was " +
+        "lost when Moscow burned in 1812. Its date and even its authenticity have been argued over ever since, though " +
+        "most scholars hold it to be a work of the late 12th century.",
+      "Leonard A. Magnus (1879–1924), a British scholar of Russian, published this translation with his own edition " +
+        "of the Russian text in 1915. His English keeps the poem's strangeness: the singer Boyan, the omens of the " +
+        "darkened sun, Yaroslavna's lament on the walls of Putivl' as she calls on the wind, the Dnepr and the sun. " +
+        "Words in square brackets are his own additions to make the sense. Magnus marks the stress of every Russian " +
+        "name and writes č, š and ž with a háček (Pólovtsy, Končák); here the names are printed in plain letters, and " +
+        "his footnotes, introduction and Russian text are not included.",
+    ],
+    /* WHAT THE VOTE LEAVES (Dec 2026), each read off the page images of the Toronto (Robarts) scan.
+       1. THE HEADS. The engine reads a numeral alone on its row, or a head in small capitals run into the line under
+       it, as prose; each is set as the printed head, in the printed order. */
+    reFixes: [
+      [/<p>V\. THE ARRIVAL OF VSEVOLOD SVYATOSLAVIC\. \/ /g, '<p class="bk-head">V. The Arrival of Vsevolod Svyatoslavic</p>\n<p>', "I.V: its head, run into the first line"],
+      [/<p class="bk-head">VI\. Igors March<\/p>/g, '<p class="bk-head">VI. Igor\'s March</p>', "I.VI: the head prints IGOR'S"],
+      [/<p>XI\.<\/p>\n<p>THE EXALTATION OF VSEVOLOD SVYATOSLAVIC\.<\/p>/g, '<p class="bk-head">XI. The Exaltation of Vsevolod Svyatoslavic</p>', "I.XI: its numeral and title on two rows, read as prose"],
+      [/<p class="bk-head">XII\. The Feats of Oleg Svyatoslavic\.f<\/p>/g, '<p class="bk-head">XII. The Feats of Oleg Svyatoslavic</p>', "I.XII: a footnote mark (†) after the head"],
+      [/<p class="bk-head">XIII\. The Third Day S Battle<\/p>/g, '<p class="bk-head">XIII. The Third Day\'s Battle</p>', "I.XIII: the head prints DAY'S"],
+      [/<p class="bk-head">III\. The Consequences of Igor S Defeat<\/p>/g, '<p class="bk-head">III. The Consequences of Igor\'s Defeat</p>', "II.III: the head prints IGOR'S"],
+      [/<p>IV\. THE DREAM OF SVYATOSLAV VSEVOLODIC\.<\/p>/g, '<p class="bk-head">IV. The Dream of Svyatoslav Vsevolodic</p>', "II.IV: its head, read as prose"],
+      [/<p>VI\. THE LAMENT OF SVYATOSLAV VSEVOLODIC\.<\/p>/g, '<p class="bk-head">VI. The Lament of Svyatoslav Vsevolodic</p>', "II.VI: its head, read as prose"],
+      [/<p class="bk-head">VII\. The Appeal to the Princes\. \(1\) to Vsevolod Yurevltf of Suzdal<\/p>/g, '<p class="bk-head">VII. The Appeal to the Princes</p>\n<p class="bk-head">(1) To Vsevolod Yurevic of Suzdal\'</p>', "II.VII: its head and first sub-head run together"],
+      [/<p class="bk-head">\(2\) to Rurik and David Rostislavic<\/p>/g, '<p class="bk-head">(2) To Rurik and David Rostislavic</p>', "II.VII (2): the head's case"],
+      [/ \(3\) To YAROSLAV VLADIMIRKOVI OF GALICIA\.<\/p>/g, '</p>\n<p class="bk-head">(3) To Yaroslav Vladimirkovic of Galicia</p>', "II.VII (3): its head, run onto the paragraph above"],
+      [/ \(4\) To ROMAN AND MSTISLAV ROSTISLAVI&amp; /g, '</p>\n<p class="bk-head">(4) To Roman and Mstislav Rostislavic</p>\n<p>', "II.VII (4): its head, run between two paragraphs"],
+      [/ ov \(6\) REMINISCENCE OF IZYASLAV VA8II\/KOVI&amp; /g, '</p>\n<p class="bk-head">(6) Reminiscence of Izyaslav Vasil\'kovic</p>\n<p>', "II.VII (6): its head, run between two paragraphs, with a speck"],
+      [/ The trumpets of Gorodno blare\. and the princes\.<\/p>\n<p class="bk-head">And the Princes<\/p>/g, ' The trumpets of Gorodno blare.</p>\n<p class="bk-head">VIII. Reproach to Yaroslav Vsevolodic and the Princes</p>', "II.VIII: its head on two rows, the first read into the paragraph above"],
+      [/ \(1\) OF Vseslav BiiVACisLAvic\.f<\/p>\n<p class="bk-head">IX\. Reminiscences\. \(1\) of Vsesla\.v<\/p>/g, '</p>\n<p class="bk-head">IX. Reminiscences</p>\n<p class="bk-head">(1) Of Vseslav Bryacislavic</p>', "II.IX: its head and sub-head, read twice and out of order"],
+      [/ \(2\) OF Saint Vladimir\.<\/p>\n<p class="bk-head">\(2\) of Saint Vladimir<\/p>/g, '</p>\n<p class="bk-head">(2) Of Saint Vladimir</p>', "II.IX (2): its head, read twice"],
+      [/<p class="bk-head">X\. The Lamb Nt of Yaroslavna<\/p>/g, '<p class="bk-head">X. The Lament of Yaroslavna</p>', "II.X: LAMENT, the E read as a space"],
+      [/<p>\(1\) The mourners sing on the Danube\.<\/p>/g, '<p class="bk-head">(1) The Mourners Sing on the Danube</p>', "II.X (1): its head"],
+      [/<p class="bk-head">\(2\) Thb Incantation of the Wind<\/p>/g, '<p class="bk-head">(2) The Incantation of the Wind</p>', "II.X (2): THE, its E read as b"],
+      [/<p class="bk-head">\(3\) the Incantation of the Water<\/p>/g, '<p class="bk-head">(3) The Incantation of the Water</p>', "II.X (3): the head's case"],
+      [/<p class="bk-head">\(4\) the Incantation of the Sun<\/p>/g, '<p class="bk-head">(4) The Incantation of the Sun</p>', "II.X (4): the head's case"],
+      [/ \(5\) To ING ?VAR AND VSEVOLOD YAROSLAVIC\.<\/p>/g, '</p>\n<p class="bk-head">(5) To Ingvar and Vsevolod Yaroslavic</p>', "II.VII (5): its head, run onto the paragraph above"],
+      [/<p>II\. \(1\) IGOR SPEAKS WITH THE RIVER DONETS\.<\/p>/g, '<p class="bk-head">II</p>\n<p class="bk-head">(1) Igor Speaks with the River Donets</p>', "III.II: its numeral and sub-head, read as prose"],
+      [/ \(2\) RE\s?COLLECTION OF ROSTISLAV VSEVOLODIC, /g, '</p>\n<p class="bk-head">(2) Recollection of Rostislav Vsevolodic</p>\n<p>', "III.II (2): its head, run between two paragraphs"],
+      [/ bowed low to earth\. in\.<\/p>\n<p class="bk-head">\(1\) the Pursuit After I'gor<\/p>/g, ' bowed low to earth.</p>\n<p class="bk-head">III</p>\n<p class="bk-head">(1) The Pursuit After Igor</p>', "III.III: its numeral read into the line above (in.)"],
+      [/ \(2\) THE CONVERSATION OF GZAK AND KoNCAK\.<\/p>/g, '</p>\n<p class="bk-head">(2) The Conversation of Gzak and Koncak</p>', "III.III (2): its head, run onto the paragraph above"],
+      [/ Amen,<\/p>\n<p class="bk-head">Amen<\/p>\n<p>f The re\S{0,2}arrangement[\s\S]*$/g, '</p>\n<p>Amen.</p>', "III, the end: AMEN., and the editor's footnote on p. 24 after it"],
+      /* 2. FOOTNOTES THE ENGINE LEFT IN THE TEXT (the poem's few notes are Magnus's pointers to his own; none is taken) */
+      [/ f Grandfather of Igor\./g, "", "I.XII: the footnote “† Grandfather of Igor.”"],
+      [/ f For reconstruction of this passage vide page 24\./g, "", "II.IX: the footnote “† For reconstruction of this passage vide page 24.”"],
+      [/(?<=Oh fierce bull) (?=\[\?\])/g, " ", "I.XI: the footnote mark after “bull” (the engine drops the mark; the space is the row's)"],
+      /* 3. NAMES. Magnus marks the stress of every Russian name with an acute and writes č, š, ž with a háček (Íg-oŕ,
+         Pólovtsy, Končák); the scans read the marks as digits, letters or nothing. They are given here in plain letters,
+         as most of the scans read them, and the About page says so; these rows mend what a mark broke. */
+      [/P61ovt[s8]y/g, "Polovtsy", "Pólovtsy, ó read as 61"],
+      [/\bPol6tsk\b/g, "Polotsk", "Polótsk, ó read as 6"],
+      [/\bSvyatosldv\b/g, "Svyatoslav", "Svyatosláv, á read as d"],
+      [/\bSvyatoslavi[CSe]\b/g, "Svyatoslavic", "Svyatoslávič, č read as C, S or e"],
+      [/\bIgof\b/g, "Igor", "Ígoŕ, ŕ read as f"],
+      [/\[got\b/g, "Igor", "Ígoŕ, Í read as ["],
+      [/\bBoy tin\b|\bBoydn\b/g, "Boyan", "Boyán, án read as tin or dn"],
+      [/\bRedely a\b/g, "Redelya", "a space read inside the name"],
+      [/\bPutivT/g, "Putivl'", "Putívl', l' read as T"],
+      [/\bVoles\b/g, "Veles", "Vélés, é read as o"],
+      [/\bOJgovici\b|\bOlgovicl\b/g, "Olgovici", "Ólgoviči, l read as J, i as l"],
+      [/\bPolovcm\b/g, "Polovcin", "Polóvčin, in read as m (the JHU scan reads Polovéin)"],
+      [/\bClog\b/g, "Oleg", "Olég, read as Clog"],
+      [/\bVyac'esltivic'/g, "Vyaceslavic", "Vyačeslávič, its marks read as ' and ti"],
+      [/\bDaXbog\b|\bDabog\b/g, "Dazbog", "Dažbog, ž read as X or lost (the JHU scan reads Dazbog)"],
+      [/\bTroydn\b|\bTroyau\b/g, "Troyan", "Troyán, án read as dn or au"],
+      [/\bBryaSislav\b/g, "Bryacislav", "Bryáčislav, č read as S"],
+      [/\bVast 1'ko\b/g, "Vasil'ko", "Vasíl'ko, íl read as t 1"],
+      [/\bKoby\/ik\b|\bKobydk\b/g, "Kobyak", "Kobyák, á read as /i or d"],
+      [/\bSloviitic\b/g, "Slovutic", "Slovútič, ú read as ii"],
+      [/\bPirogoSc\b/g, "Pirogosc", "Pirogóšč, its marks read as S"],
+      [/\bTmutarokaii\b/g, "Tmutarokan", "Tmutarokán, n read as ii"],
+      [/\bTmutarakaii\b/g, "Tmutarakan", "Tmutarakáń, n read as ii"],
+      [/\bTmutorokari\b/g, "Tmutorokan", "Tmutorokán, n read as ri"],
+      [/\bKonc(?:dk|tik)\b|\bKoneak\b|\bKoNCAK\b/g, "Koncak", "Končák, á read as d or ti, č as e"],
+      [/\bDvind\b/g, "Dvina", "Dviná, á read as d"],
+      [/\bPereydslavl'/g, "Pereyaslavl'", "Pereyáslavl', á read as d"],
+      [/\bKayAls\b/g, "Kayala", "Kayála, read as KayAls"],
+      [/\btheJight\b/g, "the light", "the page sets “thelight” close; l read as J"],
+      [/\bCernlgov V with\b/g, "Cernigov with", "Černígov: the háček read as a V on the line, í as l"],
+      [/\bVseVolodiS\b/g, "Vsevolodic", "Vsévolodič, é read as V, č as S"],
+      [/\bVseVolod\b/g, "Vsevolod", "Vsévolod, é read as V"],
+      [/\bVse'slav\b/g, "Vseslav", "Vséslav, é read as e'"],
+      [/\bOle'g's\b/g, "Oleg's", "Olég's, é read as e'"],
+      [/\bIgorevic'/g, "Igorevic", "Ígorevič, č read as c'"],
+      [/\bYaroslavie\b/g, "Yaroslavic", "Yaroslávič, č read as e"],
+      [/\bSulA\b/g, "Sula", "Sulá, read as SulA"],
+      [/\bTetra\b/g, "Tatra", "Tátra, á read as e"],
+      /* 4. THE REST: a word a scan misread and the vote kept */
+      [/\bbic west\b/g, "blowest", "“wherefore, Master, blowest thou with violence?”: read as bic west"],
+      [/\bnest\., by in glorious\b/g, "nest., by inglorious", "the page's “in-glorious” broken at a line end (the JHU scan reads inglorious)"],
+      [/\[theis banners\]/g, "[their banners]", "their, s for r"],
+      [/\bto and for at the hafts\b/g, "to and fro at the hafts", "fro, its letters transposed"],
+      [/\bcounsel counsel\. them\b/g, "counsel counsel them", "a speck read as a stop"],
+      [/lands\.<\/p>\n<p>But the princes themselves forged discord/g, "lands. But the princes themselves forged discord", "II.II: one paragraph on the page (p. 11), broken by the engine at a line end"],
+      [/\bhereafter the the young\b/g, "hereafter the young", "III.V: “the the”, doubled across a line end on p. 24"],
+      [/<p>But the on trackless roads/g, "<p>But the Polovtsy on trackless roads", "I.VII: “Pólovtsy” lost by every scan where a reader's pencil bracket crosses it (p. 5)"],
+      [/(?<=omen\.<\/p>\n<p>)I wish," he said/g, '"I wish," he said', "I.IV: the opening quotation mark, lost at the paragraph's indent"],
+      [/(?<=Russian land\.) \\ (?=Oh, far)/g, " ", "II.I: a reader's pencil bracket after “land.” (p. 10), read as a backslash"],
+      [/(?<=from the Don and the sea) \/ (?=and from)/g, " ", "I.IX: a pencil stroke read as a slash"],
+      [/Thus 'it was/g, "Thus it was", "a speck before “it” read as a quotation mark"],
+      [/foundered his abundance in, the bed/g, "foundered his abundance in the bed", "a speck read as a comma"],
+      [/(?<=Russian land without Igor!') V\. Igor's return to Russia\./g, "", "III.IV: the next head, read twice"],
+      [/(?<=over the sea! ") f(?=<\/p>)/g, "", "II.X (3): a footnote mark after the paragraph"],
+      [/Polovtsy,-but/g, "Polovtsy,—but", "the printed dash, read as a hyphen"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Part",
+    chapters: [1, 2, 3],
+    titleOf: (n) => ["Part I", "Part II", "Part III"][n - 1],
+    minChars: 1500,
+    ocr: {
+      opt: { noteRatio: 0.8, verseInd: 1.7, headExempt: /^PART\b/i, parity: 1,
+        runHead: /T\S{0,2}\s?[EK]\s+TA\S{1,3}\s+O|EXP|EXF|KXP|ARMAMENT/i, runHeadOnly: true,
+        preHead: /^\W*\S{3,4}\s+SVYATOSLA/ },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      tokenFix: (t) => t,
+      witnesses: [
+        { url: "https://archive.org/download/taleofarmamentof00magnuoft/taleofarmamentof00magnuoft_djvu.xml", from: 83, to: 127 },
+        { url: "https://archive.org/download/taleofarmamento00magn/taleofarmamento00magn_djvu.xml", from: 83, to: 127 },
+        { url: "https://archive.org/download/bib_fict_1857338/bib_fict_1857338_djvu.xml", from: 87, to: 131 },
+      ],
+      starts: [[83, 1], [99, 2], [121, 3]],
+      // the heads' numerals, which the engine's title case writes "Iii.", and the word after them
+      post: (got) => got.map((c) => Object.assign({}, c, { html: c.html.replace(/<p class="bk-head">([IVXivx]+)\. (\w)/g, (m, r, w) => '<p class="bk-head">' + r.toUpperCase() + ". " + w.toUpperCase()) })),
+    },
+  },
+
+  "avvakum-life": {
+    title: "The Life of the Archpriest Avvakum",
+    // the title page's own words (leaf 7): "The Life of the Archpriest Avvakum by Himself"
+    subtitle: "By Himself",
+    author: "Avvakum Petrov",
+    translator: "Jane Harrison and Hope Mirrlees",
+    edition: "The Life of the Archpriest Avvakum by Himself, translated from the seventeenth-century Russian by Jane Harrison and Hope Mirrlees, with a preface by Prince D. S. Mirsky, Leonard and Virginia Woolf at the Hogarth Press, London, 1924",
+    /* Mirsky's preface: the Life "is dated, from internal evidence, 1672 or 1673"; his chronological table: "c. 1673.
+       Avvakum writes his Life." */
+    written: "c. 1672–1673",
+    year: 1672,
+
+    /* ---------- THE LICENCE ----------
+       THE GROUND IS THE PUBLICATION DATE: the translation was published in London in 1924 (the title page), before
+       1931, so it is in the public domain in the United States. Jane Harrison died in 1928 and D. S. Mirsky in 1939,
+       but HOPE MIRRLEES LIVED UNTIL 1978, so the translation stays in copyright where the term is the author's life
+       plus seventy years until the end of 2048, and the rights box says so. Avvakum wrote in the 1670s.
+       WHAT WAS LOOKED AT AND WHY THIS ONE: neither Wikisource nor Project Gutenberg holds this translation (Dec 2026).
+       The Internet Archive has ONE open scan of the 1924 printing (the General Theological Seminary's copy, OCR by
+       Tesseract 5.3); the two scans of the 1963 reprint are lending-library items and were not used. So the
+       `ocrvote` layout runs with a single witness (nothing to vote: the engine's repairs and these rows only),
+       reading the OCR's own lines (`ocrLines`: the pages are curved, and regrouped by height a line's last words
+       fell into the row below) and the running heads by their words (`runHead`).
+       ---------- WHAT IS TAKEN ----------
+       Mirsky's preface (with his signature, place and date) and the whole of the Life. NOT taken: the dedication to
+       A. M. Remizov and S. P. Remizova-Dowgiello, Mirsky's chronological table (its first page is a column of dates
+       the OCR read out of order), and the translators' footnotes, which the engine drops with the foot of the page
+       (87 rows). The Life is one unbroken text in the printing; its parts here are Folio's (`cuts`), at the turns of
+       Avvakum's story, each tab naming its years from Mirsky's table. */
+    rights:
+      "Public domain in the United States, with one limit. Avvakum wrote his Life in the 1670s. Jane Harrison and Hope " +
+      "Mirrlees's translation, with D. S. Mirsky's preface, was published by the Hogarth Press in London in 1924, and is " +
+      "in the public domain in the United States as a work published before 1931. Jane Harrison died in 1928 and Mirsky " +
+      "in 1939, but Hope Mirrlees lived until 1978, so the translation remains in copyright until the end of 2048 in " +
+      "countries that protect a work for seventy years after its author's death. The dedication, Mirsky's chronological " +
+      "table and the translators' footnotes are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/bwb_C0-ARS-081",
+    about: [
+      "<b>Avvakum Petrov</b> (1620 or 1621–1682) was a parish priest from the country near Nizhny Novgorod who rose to " +
+        "be an archpriest, served in Moscow in the church of his confessor Ivan Neronov, and became the most stubborn opponent of the " +
+        "Patriarch Nikon's reform of the Russian Church. From the 1650s Nikon brought the Russian service books and rites " +
+        "into line with the Greek: the sign of the cross with three fingers instead of two, the triple Alleluia, the new " +
+        "spelling of the name of Jesus. To Avvakum and those who thought like him every one of these changes was a " +
+        "betrayal of the true faith, which Russia alone had kept. The quarrel split the Church: those who held to the old " +
+        "books and rites became the Old Believers, and Avvakum is their most honoured martyr.",
+      "He tells his own story here. He was exiled to Siberia in 1653 with his wife and children and spent years in " +
+        "Dauria, beyond Lake Baikal, with the expedition of the governor Athanasius Pashkov, who beat and starved him; was " +
+        "recalled to Moscow, where the Tsar Alexis received him kindly; was exiled again, to Mezen in the far north, for " +
+        "refusing to submit; was condemned and unfrocked by the Church Council of 1666–1667; and was sent to Pustozersk, " +
+        "a fortress near the Arctic coast, where he spent the rest of his life in a pit dug in the earth. He wrote the Life " +
+        "there, at the bidding of his confessor and fellow prisoner, the monk Epiphanius, about 1672 or 1673. In 1682 he " +
+        "and his companions were burnt at the stake.",
+      "<b>The book</b> is often called the first Russian autobiography and a landmark of Russian prose. Avvakum wrote in the spoken " +
+        "language of his day rather than in the bookish Church Slavonic, and the Life moves from scripture and polemic to " +
+        "the plainest talk of a man suffering, joking and quarrelling with his enemies, his God and himself. Its opening " +
+        "pages argue, from Dionysius the Areopagite and Athanasius, the doctrine of the old books; as Mirsky's preface " +
+        "advises, a reader may begin instead at the words <i>I was born</i>.",
+      "<b>This translation</b> is by the classical scholar Jane Harrison (1850–1928) and the poet and novelist Hope " +
+        "Mirrlees (1887–1978), who studied Russian together in Harrison's last years, and it was published in 1924 " +
+        "by Leonard and Virginia Woolf at the Hogarth Press. The preface is by the critic Prince D. S. Mirsky, who sets the " +
+        "Life in its history: the reform, the Schism and the Old Believers. The translators keep Avvakum's own turns of " +
+        "speech in an English coloured by the Authorised Version.",
+      "<b>How it is divided.</b> The Life has no chapters: it is one unbroken text. The parts here are Folio's, cut at " +
+        "the turns of the story, and each tab names its years, which are taken from the chronological table in this " +
+        "edition. The first part is Mirsky's preface.",
+      "<b>How this text was made.</b> No transcription of this translation exists, and only one scan of the 1924 printing " +
+        "is open, so the text was read from that scan's machine reading (OCR), with the scanner's commonest misreadings " +
+        "corrected by rule. A misreading that is itself a real word can survive. The dedication, Mirsky's chronological " +
+        "table and the translators' footnotes are not included.",
+    ],
+    layout: "ocrvote",
+    chapterWord: "Part",
+    chapters: [1, 2, 3, 4, 5, 6],
+    /* Folio's tabs: the Preface's printed head, then the Life's runs of years, from Mirsky's chronological table
+       (exiled to Siberia 1653, Pashkov's campaign in Dauria 1656–1662, back in Moscow and exiled to Mezen 1664,
+       sentenced by the Synod 1667, brought to Pustozersk December 1667). */
+    titleOf: (n) => ["Preface", "To 1653: The Old Books, and the First Persecutions", "1653–1662: Tobolsk and Dauria",
+      "1662–1664: The Journey Back", "1664–1667: Moscow, Mezen and the Synod", "1667 Onwards: Pustozersk"][n - 1],
+    minChars: 1500,
+    reFixes: [
+      [/<p class="bk-head">D\. \$8\. Mirsky<\/p>/g, "<p>D. S. Mirsky.</p>", "the preface's signature (p. 30), read as a head; the page prints D. S. MIRSKY."],
+      [/<p>ABBAYE DE PonticNny \(YONNE\), August 1924\.<\/p>/g, "<p>Abbaye de Pontigny (Yonne), August 1924.</p>", "the preface's place and date (p. 30), in small capitals on the page"],
+      /* THE SCAN'S COMMONEST MISREADINGS, by rule. The pencil strokes in the scanned copy's margins, read as \ } / _ and
+         set into the line; the book prints none of these characters. */
+      [/\s*[\\}_]+\s*(?=[.,;:!?’”)])/g, "", "a pencil stroke in the margin, read as \\ } or _ before a stop"],
+      [/(?<=\w)[\\}_]+(?=\w)/g, " ", "a pencil stroke read between two words"],
+      [/\s*[\\}_]+\s*/g, " ", "a pencil stroke in the margin, read as \\ } or _"],
+      [/(?<=[a-z.,;:!?”’])\/ ?(?=\w|“|‘)/g, " ", "a pencil stroke read as / between two words"],
+      [/ \/ /g, " ", "a pencil stroke read as /"],
+      /* the face's capital T, whose serif the OCR reads as an opening quotation mark (‘The, ‘This, ‘T'sar) */
+      [/‘T(?=[a-z’'])/g, "T", "a capital T read with a quotation mark before it"],
+      [/“‘(?=[A-Z])/g, "“", "an opening double quotation mark read as two marks"],
+      [/‘‘/g, "“", "an opening double quotation mark read as two single ones"],
+      /* the italic of Avvakum's quotations from Dionysius, whose i and s the OCR reads as t, z, 1 and w */
+      [/\b(?:ts|zs|1s)\b/g, "is", "italic is, read as ts, zs or 1s"],
+      [/\bwt\b/g, "it", "italic it, read as wt"],
+      [/\bLzfe\b/g, "Life", "italic Life, read as Lzfe"],
+      /* THE REST, each read off the page images of the scan: the pencil marks of a reader down both margins, read
+         as quotation marks, stops, + or letters, and the misreadings a single scan cannot outvote. */
+      [/ ['‘’] (?=\S)/g, " ", "a pencil speck read as a quotation mark standing alone between words (10 places)"],
+      [/ ‘(?=(?:shall|clad|and his|though|how he|will, helping|doing|baggage|continue|hide|children|time as|bread|dearly|concerning|convicts|felt|smooth|hap|cut out|he hada|laid down)\b)/g, " ", "a pencil speck at the start of a line read as an opening quotation mark (22 places)"],
+      [/‘foshua/g, "Joshua", "italic J read as f, with a speck before it"],
+      [/(?<=“Bless me”, said he, )‘and pray/g, "“and pray", "the opening double quotation mark, read as single"],
+      [/ 'placed its fingers/g, " placed its fingers", "a speck"],
+      [/It’ 's a hopeless/g, "It’s a hopeless", "the apostrophe read twice"],
+      [/Muscovite \(, tradition\. Butit/g, "Muscovite tradition. But it", "pencil marks in the margin; the space lost"],
+      [/\bliberal’ reforms/g, "liberal reforms", "a speck"],
+      [/\bhad’ not\b/g, "had not", "a speck"],
+      [/\bwould‘be\b/g, "would be", "a speck"],
+      [/\bI\/was\b/g, "I was", "a pencil stroke read as a slash"],
+      [/\bIt\. is unnecessary/g, "It is unnecessary", "a speck read as a stop"],
+      [/Nicholas I\. there\. began/g, "Nicholas I. there began", "a speck read as a stop"],
+      [/(?<=Christ)!\+ (?=Forgive)/g, "! ", "a footnote mark read as +"],
+      [/(?<=Amen)\.\+ (?=So be it)/g, ". ", "a footnote mark read as +"],
+      [/(?<=forgiven,) \+ (?=and for my children)/g, " ", "a pencil mark read as +"],
+      [/(?<=something else!)\) (?=That death)/g, " ", "a pencil mark read as a bracket"],
+      [/order was given to han my two sons/g, "order was given to hang my two sons", "the g under a pencil stroke"],
+      [/were weak\+ linga and never thought them to lay hold on\. the crowns/g, "were weaklings and never thought them to lay hold on the crowns", "“weak-lings”, broken at a line end under pencil marks"],
+      [/ Repent as ye sit theré, /g, " Repent as ye sit there, ", "a pencil mark read as an accent"],
+      [/(?<=Christ’s) 1 Cf\. these words to the well-known passage in Tolstoy’s Confession\. (?=sake)/g, " ", "the footnote “Cf. these words to the well-known passage in Tolstoy’s Confession”, run into the text"],
+      [/(?<=the other sort are) 1 In the original manuscript this is in the writing of Epiphanius\.:/g, "", "the footnote “In the original manuscript this is in the writing of Epiphanius”, run into the text"],
+      [/(?<=myrrh and oil,) 1 In the original manuscript this is in the writing of Epiphanius,/g, "", "the same footnote, run into the text"],
+      [/(?<=much to be said) 3 (?=God forgive them)/g, "; ", "the semicolon read as 3"],
+      [/(?<=be done) 1 tina thereon Adam/g, "”. And thereon Adam", "the closing quotation mark and “And”, read as 1 tina"],
+      [/(?<=[.,]) 1 (?=should|wrote|and the children|began|had bartered|wished)| 1 (?=should marry|wrote out)/g, " I ", "I read as 1"],
+      [/\bjenough\b/g, "enough", "a pencil stroke before “enough” read as j"],
+      [/In the Day o Fudgement/g, "In the Day of Judgement", "italic f and J, read as a space and F"],
+      [/\beven lgh x fin the city\b/g, "even in the city", "pencil marks at the page's end and the next page's start"],
+      [/(?<=for the Son,) nia for the Holy Ghost/g, " uia for the Holy Ghost", "italic uia, read as nia"],
+      [/even unto ‘oc did not betray/g, "even unto death did not betray", "the word under a pencil stroke"],
+      [/supreme contempt Pp p p not only, for modern knowledge/g, "supreme contempt not only for modern knowledge", "pencil marks in the margin"],
+      [/\bPetro--vitch\b/g, "Petrovitch", "the line-end hyphen read twice"],
+      [/\bcon--viction\b/g, "conviction", "the line-end hyphen read twice"],
+      [/\bAthena-' sius\b/g, "Athanasius", "“Athana-sius”, broken at a line end under a pencil mark"],
+      [/\borthe-' doxy\b/g, "orthodoxy", "“ortho-doxy”, broken at a line end under a pencil mark"],
+      [/Lord’ssake\. Whoam I,adead dog/g, "Lord’s sake. Who am I, a dead dog", "the spaces lost"],
+      [/\bAs I was atilla priest\b/g, "As I was still a priest", "“still a”, read as one word"],
+      [/the devil would remp within him/g, "the devil would ramp within him", "ramp, a read as e"],
+      [/for the ee of two years as tho’ he hada tongue/g, "for the space of two years as tho’ he had a tongue", "“space” under a pencil stroke; the space lost"],
+      [/my bones began|“Then m bones began/g, "“Then my bones began", "y lost"],
+      [/went away enitychandel and I carried/g, "went away empty-handed, and I carried", "“empty-handed,” under a pencil stroke"],
+      [/And when the vhad searched/g, "And when they had searched", "under a pencil stroke"],
+      [/God’s sake forgive me—lI lied that day, and ‘I said, ‘“He is not here’’/g, "God’s sake forgive me—I lied that day, and I said, “He is not here”", "pencil marks in the margin read as l and quotation marks"],
+      [/thickness of aman\. I began to want to drink, aud I/g, "thickness of a man. I began to want to drink, and I", "the space lost; n read as u"],
+      [/\bisa matter of historical\b/g, "is a matter of historical", "the space lost"],
+      [/\bmondstery\b/g, "monastery", "a read as d"],
+      [/hanged him ona railing/g, "hanged him on a railing", "the space lost"],
+      [/out of tts wont/g, "out of its wont", "i read as t"],
+      [/\bttre de noblesse\b/g, "titre de noblesse", "italic titre"],
+      [/we allremember/g, "we all remember", "the space lost"],
+      [/their fathers andthe Russian/g, "their fathers and the Russian", "the space lost"],
+      [/For whom the ces loveth/g, "For whom the Lord loveth", "“Lord” under a pencil stroke (Hebrews 12:6)"],
+      [/sat on the erating with/g, "sat on the grating with", "g read as e"],
+      [/known by its frut\./g, "known by its fruit.", "i lost"],
+      [/old-established harmon was/g, "old-established harmony was", "y lost at the line end"],
+      [/to thrust at meand to beat/g, "to thrust at me and to beat", "the space lost"],
+      [/the eikon onthe sledge-rail/g, "the eikon on the sledge-rail", "the space lost"],
+      [/Knowing my own rgnorance/g, "Knowing my own ignorance", "i read as r"],
+      [/which i; unworthy one, desire/g, "which I, unworthy one, desire", "the capital and the comma"],
+      [/fell uponhim, but/g, "fell upon him, but", "the space lost"],
+      [/cares for usall\./g, "cares for us all.", "the space lost"],
+      [/if they werealive or dead/g, "if they were alive or dead", "the space lost"],
+      [/My wifeand children/g, "My wife and children", "the space lost"],
+      [/utilitarian and mami ecclesiastic/g, "utilitarian and mainly ecclesiastic", "mainly, read as mami"],
+      [/one first begany'to thaw/g, "one first began to thaw", "a speck"],
+      [/a prayer in the darknessjand, taking/g, "a prayer in the darkness and, taking", "a speck read as j"],
+      [/being in H\. eliopolis/g, "being in Heliopolis", "italic H, read apart"],
+      [/I fell'to crying/g, "I fell to crying", "a speck"],
+      [/\? T\. have been through them indeed and I found nothonly emptiness, and he who readeth under stands:/g, "? I have been through them indeed and I found nothing, only emptiness, and he who readeth understands:", "italic, under pencil marks: “noth-ing,” and “under-stands” broken at line ends"],
+      [/shelter from the waves ontheshore\./g, "shelter from the waves on the shore.", "the spaces lost"],
+      [/it suficeth me/g, "it sufficeth me", "f lost"],
+      [/waving and wasfcoloured with/g, "waving and was coloured with", "a speck read as f"],
+      [/took the priest azorus,/g, "took the priest Lazarus,", "L lost at the line start"],
+      [/from is throat/g, "from his throat", "h lost at the line start"],
+      [/Ivan and Pros copius/g, "Ivan and Procopius", "“Pro-copius”, broken at a line end under a pencil mark"],
+      [/my heart to palpitate, ee D I was dying/g, "my heart to palpitate, verily, I was dying", "“verily,” under a pencil stroke"],
+      [/to the scaffold, and ee ETUDE ee when/g, "to the scaffold, and when", "pencil marks at the foot of p. 127"],
+      [/Then they sat oc, I went away/g, "Then they sat down. I went away", "“down.” under a pencil stroke"],
+      [/straightway perform’ your office/g, "straightway perform your office", "a speck"],
+      [/When they at shorn him/g, "When they had shorn him", "had, read as at"],
+      [/preservers of prePetrine Russian/g, "preservers of pre-Petrine Russian", "the hyphen of “pre-Petrine” at the line end"],
+      [/communities of modern OldBelieverdom/g, "communities of modern Old Believerdom", "the space lost"],
+      [/Thus do 1, the archpriest/g, "Thus do I, the archpriest", "I read as 1"],
+      [/What must Ido\?/g, "What must I do?", "the space lost"],
+      [/\baiméd\b/g, "aimed", "a speck read as an accent"],
+      [/in his Léfe,/g, "in his Life,", "italic Life"],
+      [/business of théChurch/g, "business of the Church", "a speck; the space lost"],
+      [/one’s feet onthe brick floor/g, "one’s feet on the brick floor", "the space lost"],
+    ],
+    ocr: {
+      opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^CHAP/i, ocrLines: true, pencil: true,
+        runHead: /^\W{0,3}(?:T\S{1,3}[\s.,:-]*\S{3,5}[\s.,:-]*\S{1,3}\b|THE ARCHPRIEST|PREFACE|CHRONOLOGICAL TABLE$)/, runHeadNot: [11] },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      tokenFix: (t) => t,
+      witnesses: [
+        { url: "https://archive.org/download/bwb_C0-ARS-081/bwb_C0-ARS-081_djvu.xml", from: 11, to: 159 },
+      ],
+      starts: [[11, 1]],
+      post: (got, BOOK) => cutPost(got, BOOK),
+      cutDrop: [["CHRONOLOGICAL TABLE OF THE LIFE AND TIMES OF AVVAKUM", "Avvakum, archpriest, was bidden"]],
+      cuts: [[2, "Avvakum, archpriest, was bidden"], [3, "And I, too, while I was celebrating vespers"],
+        [4, "And then from the Nercha River we began to journey back"], [5, "So we reached Russian settlements"],
+        [6, "After scourging my friends, but not me"]],
+    },
+  },
+
+  "kliuchevsky-history-of-russia": {
+    title: "A History of Russia",
+    subtitle: "Volumes I–III",
+    author: "Vasily Kliuchevsky",
+    translator: "C. J. Hogarth",
+    edition: "A History of Russia, by V. O. Kluchevsky, late professor of Russian history in the University of Moscow, translated by C. J. Hogarth, volumes I–III, J. M. Dent & Sons, London, and E. P. Dutton & Co., New York, 1911–1913",
+    /* Kliuchevsky's Course of Russian History grew out of his Moscow lectures; Hogarth's three volumes are its first
+       three parts, printed in Moscow in 1904, 1906 and 1908. */
+    written: "1904–1908",
+    year: 1904,
+    /* ---------- THE LICENCE ----------
+       Kliuchevsky died in 1911 (Wikidata Q379584) and Charles James Hogarth in 1945 (Wikidata Q16944155, year only);
+       the three volumes were published in London in 1911, 1912 and 1913. Public domain in the United States (published
+       before 1931) and wherever the term is the author's life plus seventy years.
+       ---------- WHAT IS TAKEN, AND WHAT IS NOT ----------
+       Hogarth's first three volumes, to the reign of Tsar Alexis and the forerunners of Peter the Great. Volume IV
+       (Dent, 1926) has no scan on the Internet Archive (Dec 2026), and volume V (1931) is not yet in the public domain
+       in the United States (it will be on 1 January 2027); the shelf says so. Each volume is read off two or three
+       OCRs and voted word by word (`ocrvote`, `ocr.volumes`); two of the Internet Archive's items for volume I carry
+       the same OCR, so volume I has two witnesses. NOT taken: the contents, the index, the footnotes, and each
+       chapter's printed argument (a paragraph of topics under the head); the tab carries the argument's first topic,
+       shortened. */
+    rights:
+      "Public domain. Vasily Kliuchevsky died in 1911. C. J. Hogarth's translation of the first three volumes of his " +
+      "Course of Russian History was published in London in 1911, 1912 and 1913, and Hogarth died in 1945, so it is in " +
+      "the public domain in the United States and in countries where copyright lasts for the author's life plus 70 years " +
+      "or less. The footnotes and the index are not reproduced.",
+    sourceName: "Internet Archive",
+    sourceUrl: "https://archive.org/details/AHistoryOfRussiaVolI",
+    about: [
+      "<b>Vasily Kliuchevsky</b> (1841–1911) was the most celebrated Russian historian of his age. The son of a village " +
+        "priest, he studied at Moscow under Sergei Solovyov and succeeded him in the chair of Russian history there, and " +
+        "his lectures were famous. His Course of Russian History, written up from those lectures and " +
+        "printed from 1904, is a history of the Russian people more than of its rulers: of how the land was settled, " +
+        "how its classes formed and how the state grew out of them.",
+      "Kliuchevsky divides the story into periods by where the Russian people lived and what they lived on: the Dnieper " +
+        "and its trade, under the princes of Kiev; the Upper Volga, its forests and its appanage princes; Great Russia " +
+        "gathered under Moscow, with the Tsar, the boyars and the service class; and the expansion that followed. " +
+        "These three volumes carry the story from the Ancient Chronicle and the settlement of the Eastern Slavs to the " +
+        "Period of Troubles, the Church schism and the eve of Peter the Great. He writes with a gift for the telling " +
+        "portrait, of Ivan IV, Tsar Alexis or Ordin-Nastchokin, and with an eye always on the life of the ordinary " +
+        "people.",
+      "<b>This translation</b> is by C. J. Hogarth, the English translator of Gogol and Dostoevsky, published " +
+        "by J. M. Dent in five volumes between 1911 and 1931. Only the first three are given here: no scan of the " +
+        "fourth is available, and the fifth, published in 1931, is not yet in the public domain in the United States. " +
+        "Hogarth's spellings of Russian names are kept (Kluchevsky on his title page; Rus, Pomiestie, Otchina); his " +
+        "footnotes, the chapters' printed summaries and the index are not included. The text is read from scans of the " +
+        "printed volumes and may contain errors the scans could not settle.",
+    ],
+    reFixes: [
+      [/<p>or “world” monasteries—Founders of desert monasteries—Wanderings and desert settlements of anchorites—The common life monastery\.<\/p>\n/g, "", "ch. 29 (II.X): the argument's last row, set back at the margin, read as prose"],
+      /* misreadings the vote kept, each a non-word one letter or one space from the word the sentence needs */
+      [/\badsolutely\b/g, "absolutely", "absolutely, misread"],
+      [/\bchonicler\b/g, "chronicler", "chronicler, misread"],
+      [/\bconventent\b/g, "convenient", "convenient, misread"],
+      [/\bcountiy\b/g, "country", "country, misread"],
+      [/\bdefore\b/g, "before", "before, misread"],
+      [/\bdehind\b/g, "behind", "behind, misread"],
+      [/\bdiffeient\b/g, "different", "different, misread"],
+      [/\bdrigandage\b/g, "brigandage", "brigandage, misread"],
+      [/\bedected\b/g, "elected", "elected, misread"],
+      [/\bexpeiienced\b/g, "experienced", "experienced, misread"],
+      [/\blandowneis\b/g, "landowners", "landowners, misread"],
+      [/\bpiivate\b/g, "private", "private, misread"],
+      [/\brepregentation\b/g, "representation", "representation, misread"],
+      [/\brigime\b/g, "regime", "regime, misread"],
+      [/\bsersonal\b/g, "personal", "personal, misread"],
+      [/\bsetve\b/g, "serve", "serve, misread"],
+      [/\bethnoraphical\b/g, "ethnographical", "ethnographical, misread"],
+      [/\bguondam\b/g, "quondam", "quondam, misread"],
+      [/\bjaigon\b/g, "jargon", "jargon, misread"],
+      [/\bpeiceptible\b/g, "perceptible", "perceptible, misread"],
+      [/\bcdterie\b/g, "coterie", "coterie, misread"],
+      [/\bcdteries\b/g, "coteries", "coteries, misread"],
+      [/\bbefoie\b/g, "before", "before, misread"],
+      [/\bboirow\b/g, "borrow", "borrow, misread"],
+      [/\baad\b/g, "and", "and, misread"],
+      [/\bintoa\b/g, "into a", "into a, misread"],
+      [/\bofa\b/g, "of a", "of a, misread"],
+      [/\btoa\b/g, "to a", "to a, misread"],
+      [/\ballin\b/g, "all in", "all in, misread"],
+      [/\bhehad\b/g, "he had", "he had, misread"],
+      [/\btothe\b/g, "to the", "to the, misread"],
+      [/\bknownin\b/g, "known in", "known in, misread"],
+      [/\battentionwas\b/g, "attention was", "attention was, misread"],
+      [/\blimiteditself\b/g, "limited itself", "limited itself, misread"],
+      [/\blando'wnership\b/g, "landownership", "landownership, misread"],
+      /* a compound hyphenated at a line end, joined by the engine: the hyphen is restored (Hogarth hyphenates these) */
+      [/\barmsbearing\b/g, "arms-bearing", "arms-bearing, broken at a line end"],
+      [/\bfootsoldiers\b/g, "foot-soldiers", "foot-soldiers, broken at a line end"],
+      [/\bsaltmakers\b/g, "salt-makers", "salt-makers, broken at a line end"],
+      [/\bnamedays\b/g, "name-days", "name-days, broken at a line end"],
+      [/\brestingplace\b/g, "resting-place", "resting-place, broken at a line end"],
+      [/\btaxpayment\b/g, "tax-payment", "tax-payment, broken at a line end"],
+      [/\bpeaceloving\b/g, "peace-loving", "peace-loving, broken at a line end"],
+      [/\bwhitefaced\b/g, "white-faced", "white-faced, broken at a line end"],
+      [/\boldtime\b/g, "old-time", "old-time, broken at a line end"],
+      [/\bnursegirl\b/g, "nurse-girl", "nurse-girl, broken at a line end"],
+      [/\bbooklearned\b/g, "book-learned", "book-learned, broken at a line end"],
+      [/\bhighmindedness\b/g, "high-mindedness", "high-mindedness, broken at a line end"],
+      [/\bfreethought\b/g, "free-thought", "free-thought, broken at a line end"],
+      [/\babovementioned\b/g, "above-mentioned", "above-mentioned, broken at a line end"],
+      [/\blandownersteward\b/g, "landowner-steward", "landowner-steward, broken at a line end"],
+      [/\bslavehomesteaders\b/g, "slave-homesteaders", "slave-homesteaders, broken at a line end"],
+      [/\bexcesspayers\b/g, "excess-payers", "excess-payers, broken at a line end"],
+      [/\btenancyagreement\b/g, "tenancy-agreement", "tenancy-agreement, broken at a line end"],
+      [/\btenancyagreements\b/g, "tenancy-agreements", "tenancy-agreements, broken at a line end"],
+      [/\bsaltboiling\b/g, "salt-boiling", "salt-boiling, broken at a line end"],
+      [/\bgoto rack\b/g, "go to rack", "the space lost"],
+      [/\bto bea taxpayer\b/g, "to be a taxpayer", "the space lost"],
+      [/\bseasons ona given\b/g, "seasons on a given", "the space lost"],
+      [/\bthe mem bers\b/g, "the members", "a space inside the word"],
+      [/(?<=[a-z])-<\/p>\n<p>(?=[a-z])/g, "", "a word broken at the foot of a page, read as two paragraphs (insti- tutions)"],
+      [/\bseven-teenth\b/g, "seventeenth", "the line-end hyphen kept"],
+      [/\binfringe-ments\b/g, "infringements", "the line-end hyphen kept"],
+      [/\bmenat-arms\b/g, "men-at-arms", "a hyphen lost"],
+      [/\bSeptember ist, 1648\b/g, "September 1st, 1648", "1st, read as ist"],
+      [/\bhalfz\. pound\b/g, "half a pound", "a read as z."],
+      [/\bno w’ay\b/g, "no way", "a speck"],
+      [/\byee versa\b/g, "vice versa", "vice, read as yee"],
+      [/\bthr ee-grivni\b/g, "three-grivni", "a space inside the word"],
+    ],
+    layout: "ocrvote",
+    chapterWord: "Chapter",
+    chapters: Array.from({ length: 53 }, (_, i) => i + 1),
+    titleOf: (n) => [
+      "The Two Points of View in the Study of History", "The Ancient Chronicle", "The Races of Southern Russia",
+      "The Settlement of the Eastern Slavs", "The Political Results of the Settlement", "The Policy of the Early Kievan Princes",
+      "Princely Rule and the Rota System", "The Results of the Rota System", "The Civil Order and the Russkaia Pravda",
+      "The Composition of the Russkaia Pravda", "The Church Ordinances", "The Second Period",
+      "The Colonisation of the Upper Volga", "Andrew Bogoliubski", "The Appanage System",
+      "The Importance of the Appanage Period", "Moscow Begins to Combine the Appanages", "The Muscovite Princes and Their Succession",
+      "Novgorod the Great",
+      "The Third Period", "The Growth of Political Self-Realisation", "The Muscovite Boyars", "The Boyars and the Tsar",
+      "The Oprichnina", "Ivan IV: A Character Sketch", "The Muscovite Official Class", "Pomiestie Land Tenure",
+      "The Results of the Pomiestie System", "The Monasteries and Their Lands", "How the Monasteries Acquired Their Lands",
+      "Monastic Landownership and the Peasantry", "The Attachment of the Peasantry", "The Administration of the Muscovite Empire",
+      "Changes in the Provincial Administration", "The Muscovite Administration and the Community",
+      "The Fourth Period", "The Classes in the Period of Troubles", "The Causes of the Period of Troubles",
+      "The Results of the Period of Troubles", "Foreign Policy under the New Dynasty", "The Little Russian Cossacks",
+      "The Internal Life of the Muscovite Empire", "The Centralisation of the Local Administrations",
+      "The Peasantry on Private Estates", "Masters and Serfs: the Zemski Sobor", "War and Finance", "Popular Risings",
+      "Western Influence", "The Reaction against Western Influence", "Nikon and the Church", "Tsar Alexis and Rtistchev",
+      "A. L. Ordin-Nastchokin", "Prince V. V. Golitzin",
+    ][n - 1],
+    parts: [
+      { n: 1, label: "Volume I", from: 1, to: 19 },
+      { n: 2, label: "Volume II", from: 20, to: 35 },
+      { n: 3, label: "Volume III", from: 36, to: 53 },
+    ],
+    minChars: 4000,
+    ocr: {
+      opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^CHAP/i, argument: true, argHang: true, notSign: true },
+      never: ["Ms", "Mm", "Hm", "bis", "tbe", "tlie", "wMch", "tMs"],
+      /* the primary scan's OCR reads the italic of the Russian terms with marks inside the word: italic m as "?n"
+         (po?niestie, na?niestnik), n as "?i" (krestia?iin, otchi?ia) and l as "/" (se/o, vo/ost, war/ike) */
+      tokenFix: (t) => t.replace(/(?<=[a-z])\?n(?=[a-z])/g, "m").replace(/(?<=[a-z])\?i(?=[a-z])/g, "n").replace(/(?<=[a-z])\/(?=[a-z])/g, "l"),
+      /* WHAT THE VOTE LEAVES, mended per chapter:
+         1. THE ARGUMENT, set with a hanging indent in the body's type, is read as the chapter's head by `argHang`
+            (.claude/ocr-vote.js) and dropped with it.
+         2. A RUNNING HEAD READ INTO THE PAGE'S FIRST LINE ("202 HISTORY OF RUSSIA was forced to retreat…"), set as a
+            head: the head's words go, and the line rejoins its paragraph (or opens one, after a stop).
+         3. THE GATHERING SIGNATURES at the foot of a page ("VOL. II. N"), set as heads: dropped. */
+      post: (got) => got.map((c) => {
+        let html = c.html;
+        html = html.replace(/<p class="bk-head">(?:[VY]ol[.,]?\s*)?[IVXil1\\, .]{0,8}\s*(?:\S{1,2}|&amp;)?<\/p>\n?/g, (m) => /^<p class="bk-head">[A-Z][a-z]{3,}/.test(m) ? m : "");
+        html = html.replace(/<\/p>\n<p class="bk-head">[\dIlYoO ]{1,5}History of Russia ?([^<]*)<\/p>/g, (m, rest) => !rest ? "</p>" : /^[a-z]/.test(rest) ? " " + rest + "</p>" : "</p>\n<p>" + rest + "</p>");
+        return Object.assign({}, c, { html });
+      }),
+      /* each volume: the Universal Library's scan (primary; its OCR is also the DLI item's, so that one is not used),
+         then the others; `starts` is the primary's leaf on which each chapter opens */
+      volumes: [
+        { witnesses: [
+            { url: "https://archive.org/download/AHistoryOfRussiaVolI/AHistoryOfRussiaVolI_djvu.xml", from: 9, to: 358 },
+            { url: "https://archive.org/download/in.ernet.dli.2015.79986/2015.79986.A-History-Of-Russia-Vol-I_djvu.xml", from: 16, to: 381 },
+          ],
+          starts: [[9, 1], [27, 2], [36, 3], [47, 4], [63, 5], [85, 6], [102, 7], [122, 8], [136, 9], [152, 10], [173, 11],
+            [190, 12], [211, 13], [229, 14], [247, 15], [262, 16], [280, 17], [302, 18], [327, 19]] },
+        { witnesses: [
+            { url: "https://archive.org/download/AHistoryOfRussiaVolII/AHistoryOfRussiaVolII_djvu.xml", from: 8, to: 329 },
+            { url: "https://archive.org/download/india.history.resource.87849/87849_djvu.xml", from: 10, to: 331 },
+            { url: "https://archive.org/download/bwb_S0-BAF-778_2/bwb_S0-BAF-778_2_djvu.xml", from: 9, to: 334 },
+          ],
+          starts: [[8, 20], [23, 21], [45, 22], [65, 23], [81, 24], [98, 25], [111, 26], [128, 27], [140, 28], [156, 29],
+            [176, 30], [204, 31], [226, 32], [249, 33], [272, 34], [295, 35]] },
+        { witnesses: [
+            { url: "https://archive.org/download/AHistoryOfRussiaVolIII/AHistoryOfRussiaVolIII_djvu.xml", from: 8, to: 383 },
+            { url: "https://archive.org/download/india.history.resource.91917/91917_djvu.xml", from: 10, to: 385 },
+            { url: "https://archive.org/download/in.ernet.dli.2015.173053/2015.173053.A-History-Of-Russia-Vol-iii_djvu.xml", from: 8, to: 383 },
+          ],
+          starts: [[8, 36], [32, 37], [54, 38], [71, 39], [98, 40], [120, 41], [137, 42], [157, 43], [174, 44], [200, 45],
+            [228, 46], [254, 47], [273, 48], [299, 49], [318, 50], [338, 51], [353, 52], [372, 53]] },
+      ],
+    },
+  },
 };
 
 /* ---------- args ---------- */
@@ -35872,6 +36432,33 @@ function zhuangziQuotes(t, c) {
       open = false;
     }
   }
+  return out;
+}
+/* ONE RUN OF TEXT CUT INTO FOLIO'S PARTS (Dec 2026, Avvakum's Life, which the printing sets as one unbroken
+   text after Mirsky's preface). `ocr.cuts` is [[n, words], …]: part n opens on the paragraph that opens on
+   those words, which must stand at the head of exactly one paragraph of the run, or the run throws.
+   `ocr.cutDrop` is [[from, to], …]: the html from the paragraph opening on `from` up to the one opening on `to`
+   (not included) is not taken. Part 1 is what precedes the first cut. */
+function cutPost(got, BOOK) {
+  if (got.length !== 1) throw new Error("cutPost: expects one voted chapter, got " + got.length);
+  let h = got[0].html;
+  const at = (w) => {
+    const k = "<p>" + w;
+    const i = h.indexOf(k);
+    if (i < 0 || h.indexOf(k, i + 1) >= 0) throw new Error("cutPost: " + JSON.stringify(w) + " opens " + (i < 0 ? "no" : "more than one") + " paragraph");
+    return i;
+  };
+  for (const [a, b] of BOOK.ocr.cutDrop || []) { const i = at(a), j = at(b); if (j <= i) throw new Error("cutPost: drop out of order"); h = h.slice(0, i) + h.slice(j); }
+  const out = [];
+  let prev = 0, n = got[0].n;
+  for (const [m, w] of BOOK.ocr.cuts) {
+    const i = at(w);
+    if (i <= prev) throw new Error("cutPost: cut " + m + " out of order");
+    out.push({ n, html: h.slice(prev, i).trim(), notes: [] });
+    prev = i; n = m;
+  }
+  out.push({ n, html: h.slice(prev).trim(), notes: [] });
+  console.log("  cut into " + out.length + " parts: " + out.map((c) => c.n + " (" + Math.round(c.html.length / 1000) + "K)").join(", "));
   return out;
 }
 function zhuangziPost(got, BOOK) {
