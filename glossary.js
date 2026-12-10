@@ -14570,7 +14570,24 @@ window.GLOSSARY = {
 "Secretariat_of_the_Communist_Party_of_the_Soviet_Union": "",
 "Supreme_Soviet_of_the_Soviet_Union": "",
 "Transcaucasian_Socialist_Federative_Soviet_Republic": "",
-"Yugoslavia": ""
+"Yugoslavia": "",
+"Afzal-ud-Daulah": "",
+"Mir_Turab_Ali_Khan,_Salar_Jung_I": "",
+"Muhammad_Quli_Qutb_Shah": "",
+"Musi_River_(India)": "",
+"Nizam-ul-Mulk,_Asaf_Jah_I": "",
+"Secunderabad": "",
+"Bellandur_Lake": "",
+"Chikka_Devaraja": "",
+"Eutrophication": "",
+"Kasim_Khan_(Mughal_general)": "",
+"Kempe_Gowda_I": "",
+"Kingdom_of_Mysore": "",
+"Lakh": "",
+"Peenya": "",
+"Raja": "",
+"Varthur_Lake": "",
+"Yelahanka": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21623,7 +21640,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Byelorussian_Soviet_Socialist_Republic": "1919–1991",
 "Supreme_Soviet_of_the_Soviet_Union": "1937–1991",
 "Transcaucasian_Socialist_Federative_Soviet_Republic": "1922–1936",
-"Yugoslavia": "1918–1992"
+"Yugoslavia": "1918–1992",
+"Mir_Turab_Ali_Khan,_Salar_Jung_I": "1829–1883"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31463,7 +31481,21 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Northern_Bukovina": ["northern Bukovina"],
 "Secretariat_of_the_Communist_Party_of_the_Soviet_Union": ["Secretariat of the CPSU","CPSU Secretariat","Secretariat of the Central Committee of the CPSU"],
 "Supreme_Soviet_of_the_Soviet_Union": ["Supreme Soviet of the USSR","USSR Supreme Soviet","Supreme Soviet of the U.S.S.R."],
-"Transcaucasian_Socialist_Federative_Soviet_Republic": ["Transcaucasian SFSR","Transcaucasian Federation","Transcaucasian Soviet Federative Socialist Republic","Transcaucasian Socialist Federative Soviet Republic"]
+"Transcaucasian_Socialist_Federative_Soviet_Republic": ["Transcaucasian SFSR","Transcaucasian Federation","Transcaucasian Soviet Federative Socialist Republic","Transcaucasian Socialist Federative Soviet Republic"],
+"Afzal-ud-Daulah": ["Afzal-ud-Daula","Afzal ud Daulah","Afzul-ud-Dowla"],
+"Mir_Turab_Ali_Khan,_Salar_Jung_I": ["Salar Jang I","Sir Salar Jang","Salar Jung I"],
+"Muhammad_Quli_Qutb_Shah": ["Muhammad Quli Qutub Shah"],
+"Musi_River_(India)": ["Musi","Musi River"],
+"Nizam-ul-Mulk,_Asaf_Jah_I": ["Asaf Jah","Asaf Jah I"],
+"Bellandur_Lake": ["Bellandur"],
+"Chikka_Devaraja": ["Chikka Deva Raja","Chikka Deva","Chikka Devaraja Wodeyar"],
+"Eutrophication": ["eutrophic"],
+"Kasim_Khan_(Mughal_general)": ["Kasim Khan","Khasim Khan"],
+"Kempe_Gowda_I": ["Kempe Gauda","Kempe Gowda"],
+"Kingdom_of_Mysore": ["Mysore kingdom"],
+"Peenya": ["Peenya Industrial Area"],
+"Raja": ["Rajah"],
+"Varthur_Lake": ["Varthur"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46368,7 +46400,24 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Secretariat_of_the_Communist_Party_of_the_Soviet_Union": ["institution","politics","soviet union","communism","20th century"],
 "Supreme_Soviet_of_the_Soviet_Union": ["institution","politics","government","soviet union","communism","20th century"],
 "Transcaucasian_Socialist_Federative_Soviet_Republic": ["state","history","soviet union","caucasus","georgia","armenia","azerbaijan","20th century"],
-"Yugoslavia": ["state","history","balkans","communism","20th century"]
+"Yugoslavia": ["state","history","balkans","communism","20th century"],
+"Afzal-ud-Daulah": ["person","ruler","history","deccan","india"],
+"Mir_Turab_Ali_Khan,_Salar_Jung_I": ["person","politics","history","deccan","india"],
+"Muhammad_Quli_Qutb_Shah": ["person","ruler","history","deccan","india"],
+"Musi_River_(India)": ["river","geography","deccan","telangana","india"],
+"Nizam-ul-Mulk,_Asaf_Jah_I": ["person","ruler","history","deccan","india"],
+"Secunderabad": ["city","history","military","telangana","india"],
+"Bellandur_Lake": ["lake","geography","environment","karnataka","india"],
+"Chikka_Devaraja": ["person","ruler","history","mysore","india"],
+"Eutrophication": ["concept","science","ecology","water","environment"],
+"Kasim_Khan_(Mughal_general)": ["person","military","history","mughal","india"],
+"Kempe_Gowda_I": ["person","ruler","history","karnataka","india"],
+"Kingdom_of_Mysore": ["kingdom","history","politics","mysore","india"],
+"Lakh": ["concept","measurement","mathematics","economics","india"],
+"Peenya": ["place","industry","environment","karnataka","india"],
+"Raja": ["title","history","politics","india"],
+"Varthur_Lake": ["lake","geography","environment","karnataka","india"],
+"Yelahanka": ["place","city","history","karnataka","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
