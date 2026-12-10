@@ -387,7 +387,10 @@ function bookStream(pages, opt) {
     if (b.head) stats.heads++;
     stats.notes += b.notes.length; stats.margin += b.margin.length;
     if (opt.inlineNotes) markNoteRows(b, opt);
-    const runs = opt.tables && b.body && b.body.length ? tableRuns(b, opt) : null;
+    /* `tables.leaves` ([[a, b], …], a witness's own leaf numbers): only those leaves are read for tables (Binet and
+       Simon, whose two-column question lists the test takes for tables) */
+    const tblLeaf = opt.tables && (!opt.tables.leaves || opt.tables.leaves.some(([x, y]) => p.leaf >= x && p.leaf <= y));
+    const runs = tblLeaf && b.body && b.body.length ? tableRuns(b, opt) : null;
     let inTable = -1;
     (b.body || []).forEach((r, i) => {
       if (runs) {
@@ -977,8 +980,9 @@ async function ocrVoteBook(BOOK, ctx) {
     const html = c.parts.map((b) => {
       if (b.k === "o") return "<p>* * * * *</p>";
       /* a "table" whose cells are mostly not words, or that holds a figure's number, is a FIGURE's labels (Watson's
-         drawings of cells and muscles): dropped, and counted */
-      if (b.k === "t") {
+         drawings of cells and muscles): dropped, and counted — unless `tables.keep` (Binet and Simon's tables of
+         names and figures) */
+      if (b.k === "t" && !(o.opt.tables && o.opt.tables.keep)) {
         const ws = b.cells.flatMap((r) => r.c.join(" ").split(/\s+/)).map((w) => w.replace(/^[^A-Za-z]+|[^A-Za-z]+$/g, "").toLowerCase()).filter((w) => w.length > 1);
         if (b.cells.some((r) => r.c.some((c) => /^Fig\b/.test(c))) || ws.filter((w) => dict.has(w)).length < 0.7 * ws.length) { figs++; return ""; }
       }

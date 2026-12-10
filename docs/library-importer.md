@@ -3132,6 +3132,19 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   gap at a page's foot is body (Maspero's "‘Oh, our great lord…" was lost that way). A `reFixes` replacement may now be a
   function, called as `String.replace` calls one; a string is still put in literally, with no `$1` (Ibn Battuta's entry
   wrote `"$1$2-"` and its shipped text carries that literally, e.g. "al-Malik $1$2-Zahir" — not yet corrected).
+- **Watson's *Behaviorism* and Binet and Simon's *Development of Intelligence* (Dec 2026)** added six options, every one
+  inert unless declared. `figs` (a witness's opt: `{ leaf: [[x0, y0, x1, y1], …] }`, fractions of the page, read off
+  the page images) drops every word inside a figure's box (its labels, number and caption) and stretches the rows the
+  printer set beside it back across the column, or they read as verse. `tables` (`{ gap, bigGap, contInd, notLeader }`)
+  takes a run of rows split by a gap wider than `gap` line heights as a TABLE, its cells read off the PRIMARY's geometry
+  and not voted (the other witnesses drop the same rows by the same test); a "table" of non-words or holding "Fig." is a
+  figure's labels and is dropped. It mistakes two-column question lists for tables (Binet and Simon), so declare it only
+  where the tables are simple; a mangled table is typed from the page image as a `reFixes` row. `numHead` (a RegExp)
+  is a centred row that is the chapter's numeral alone; `centredHead` a centred row in upper and lower case (both
+  margins over a line height, within one of each other, no closing stop); `capsHead` a row of twelve letters or more in
+  capitals even at full width. `smallNote` (a RegExp, with `smallBody`) is the first row of a note on those leaves when
+  the printing opens its notes on a figure ("1 In my third lecture") — it must follow a gap. Checked by reading the
+  diff (each is behind its option); `mozi`, `liezi` and `breasted-religion-and-thought` were re-fetched to confirm.
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 
