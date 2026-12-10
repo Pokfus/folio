@@ -15095,7 +15095,22 @@ window.GLOSSARY = {
 "Richard_Whately": "",
 "Sukhavati": "",
 "Yokohama": "",
-"Yūten": ""
+"Yūten": "",
+"Ariq_Böke": "",
+"Battle_of_Mohács": "",
+"Bursa": "",
+"Esztergom": "",
+"Gelibolu": "",
+"Grand_National_Assembly_of_Turkey": "",
+"Güyük_Khan": "",
+"Ilkhanate": "",
+"Möngke_Khan": "",
+"Onon_(river)": "",
+"Osman_I": "",
+"Otrar": "",
+"Treaty_of_Karlowitz": "",
+"William_of_Rubruck": "",
+"Ögedei_Khan": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22292,7 +22307,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "National_Treasure_(Japan)": "law of 1950",
 "Richard_Whately": "1787–1863",
 "Yokohama": "port opened 1859",
-"Yūten": "1637–1718"
+"Yūten": "1637–1718",
+"Battle_of_Mohács": "29 August 1526",
+"Grand_National_Assembly_of_Turkey": "1920",
+"Treaty_of_Karlowitz": "1699",
+"William_of_Rubruck": "fl. 1253–1255",
+"Ögedei_Khan": "1185–1241"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32489,7 +32509,21 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "National_Treasure_(Japan)": ["National Treasure of Japan","National Treasures of Japan"],
 "Richard_Whately": ["Archbishop Whately"],
 "Sukhavati": ["Western Pure Land","Pure Land of the West"],
-"Yūten": ["Yuten"]
+"Yūten": ["Yuten"],
+"Ariq_Böke": ["Ariq Böke","Arik Böke"],
+"Battle_of_Mohács": ["Mohács","battle of Mohács"],
+"Bursa": ["Brusa"],
+"Esztergom": ["Strigonium"],
+"Gelibolu": ["Gelibolu"],
+"Grand_National_Assembly_of_Turkey": ["Grand National Assembly"],
+"Güyük_Khan": ["Güyük","Guyuk"],
+"Ilkhanate": ["Il-khanate","Ilkhans"],
+"Möngke_Khan": ["Möngke","Mongke"],
+"Onon_(river)": ["Onon river","Onon"],
+"Osman_I": ["Osman Gazi"],
+"Treaty_of_Karlowitz": ["Karlowitz","Peace of Karlowitz"],
+"William_of_Rubruck": ["Rubruck"],
+"Ögedei_Khan": ["Ögedei","Ogedei"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -47922,7 +47956,22 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Richard_Whately": ["logic","philosophy","religion","ireland","19th century"],
 "Sukhavati": ["buddhism","religion","japan","china"],
 "Yokohama": ["japan","city","port","trade","meiji"],
-"Yūten": ["buddhism","japan","edo period","religion"]
+"Yūten": ["buddhism","japan","edo period","religion"],
+"Ariq_Böke": ["mongol empire","khan","13th century","history","civil war"],
+"Battle_of_Mohács": ["battle","ottoman empire","hungary","16th century","warfare"],
+"Bursa": ["city","turkey","ottoman empire","anatolia","history"],
+"Esztergom": ["city","hungary","christianity","middle ages","ottoman empire"],
+"Gelibolu": ["city","turkey","ottoman empire","dardanelles","thrace"],
+"Grand_National_Assembly_of_Turkey": ["parliament","turkey","government","20th century","politics"],
+"Güyük_Khan": ["mongol empire","ruler","khan","13th century","history"],
+"Ilkhanate": ["mongol empire","persia","iran","dynasty","13th century","14th century"],
+"Möngke_Khan": ["mongol empire","ruler","khan","13th century","history"],
+"Onon_(river)": ["geography","river","mongolia","russia","mongol empire"],
+"Osman_I": ["ottoman empire","ruler","sultan","anatolia","14th century"],
+"Otrar": ["city","silk road","central asia","kazakhstan","mongol empire"],
+"Treaty_of_Karlowitz": ["treaty","ottoman empire","habsburg monarchy","hungary","17th century"],
+"William_of_Rubruck": ["explorer","franciscan","mongol empire","travel writing","13th century"],
+"Ögedei_Khan": ["mongol empire","ruler","khan","13th century","history"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
