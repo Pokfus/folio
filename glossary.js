@@ -14600,7 +14600,16 @@ window.GLOSSARY = {
 "Korattur_Aeri": "",
 "Nayak_(title)": "",
 "Thomas_Arthur,_comte_de_Lally": "",
-"Treaty_of_Aix-la-Chapelle_(1748)": ""
+"Treaty_of_Aix-la-Chapelle_(1748)": "",
+"Beluga_(sturgeon)": "",
+"Burlak": "",
+"Claudius_Ptolemy": "",
+"Bernhard_Stermer": "",
+"Cabinet_of_Ministers_of_the_Russian_Empire": "",
+"Ural_Federal_District": "",
+"Southern_Urals": "",
+"Ufa-II_(hillfort)": "",
+"Ufa_Governorate": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21658,7 +21667,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bertrand-François_Mahé_de_La_Bourdonnais": "1699–1753",
 "Cyclone_Nivar": "2020",
 "Thomas_Arthur,_comte_de_Lally": "1702–1766",
-"Treaty_of_Aix-la-Chapelle_(1748)": "1748"
+"Treaty_of_Aix-la-Chapelle_(1748)": "1748",
+"Claudius_Ptolemy": "c. 85 – c. 165 CE",
+"Cabinet_of_Ministers_of_the_Russian_Empire": "1731–1741"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31520,7 +31531,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Francis_Day_(Madras)": ["Francis Day"],
 "Korattur_Aeri": ["Korattur Lake"],
 "Thomas_Arthur,_comte_de_Lally": ["Comte de Lally"],
-"Treaty_of_Aix-la-Chapelle_(1748)": ["Treaty of Aix-la-Chapelle","Peace of Aix-la-Chapelle"]
+"Treaty_of_Aix-la-Chapelle_(1748)": ["Treaty of Aix-la-Chapelle","Peace of Aix-la-Chapelle"],
+"Beluga_(sturgeon)": ["beluga sturgeon","Huso huso"],
+"Burlak": ["burlaki"],
+"Bernhard_Stermer": ["Bernhard Wilhelm Stermer"],
+"Southern_Urals": ["South Ural","South Urals","Southern Ural"],
+"Ufa-II_(hillfort)": ["Ufa-II","Ufa II"],
+"Ufa_Governorate": ["Ufa province"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46455,7 +46472,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Korattur_Aeri": ["lake","geography","india","tamil nadu","environment"],
 "Nayak_(title)": ["title","history","india","vijayanagara"],
 "Thomas_Arthur,_comte_de_Lally": ["person","history","france","military","india","18th century"],
-"Treaty_of_Aix-la-Chapelle_(1748)": ["treaty","history","diplomacy","europe","18th century","france"]
+"Treaty_of_Aix-la-Chapelle_(1748)": ["treaty","history","diplomacy","europe","18th century","france"],
+"Beluga_(sturgeon)": ["animal","biology","nature","environment","russia","volga"],
+"Burlak": ["occupation","labour","history","russia","volga","19th century"],
+"Claudius_Ptolemy": ["person","astronomy","geography","mathematics","science","egypt","history"],
+"Bernhard_Stermer": ["person","history","russia","18th century"],
+"Cabinet_of_Ministers_of_the_Russian_Empire": ["institution","history","politics","russia","18th century"],
+"Ural_Federal_District": ["place","geography","russia","region"],
+"Southern_Urals": ["place","geography","mountain","russia","urals"],
+"Ufa-II_(hillfort)": ["site","archaeology","history","russia","bashkortostan"],
+"Ufa_Governorate": ["state","history","politics","russia","bashkortostan"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
