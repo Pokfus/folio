@@ -9,7 +9,8 @@
     "(docs/india-geography-card-plan.md, the English Wikipedia article's name without its disambiguator); `kind` is the unit's constitutional kind; `iso` is its CURRENT",
     "ISO 3166-2 code and `qid` the Wikidata item that carries that code (P300), both as Wikidata's query service answered on 2026-11-14 for every item with an `IN-` code;",
     "`wiki` the item's English Wikipedia sitelink. The entity id is `adm1:<a3>:<iso, lower case>`, the core's own scheme. A correction to Natural Earth is listed under",
-    "the country's `corrections` with its reason. Rows are in the card plan's running order (gin-001 … gin-036); the order decides nothing else."
+    "the country's `corrections` with its reason. Rows are in the card plan's running order (gin-001 … gin-036); the order decides nothing else.",
+    "JAPAN (added 2026-12-10, docs/japan-geography-card-plan.md): the 47 prefectures — ISO 3166-2:JP codes JP-01 to JP-47 and the items carrying them (P300, instance of Q50337), as query.wikidata.org answered on 2026-12-10; rows in that plan's running order (gjp-001 … gjp-047, by the 2020 Census). `name` drops \"Prefecture\" (Hyōgo, Kōchi and Ōita keep their macrons, as Wikipedia's titles do); `kind` is the unit's own class: Tokyo the Metropolis (to), Hokkaido the Circuit (dō), Kyoto and Osaka urban prefectures (fu), the other 43 prefectures (ken)."
   ],
   "countries": [
     {
@@ -66,6 +67,71 @@
         { "iso": "IN-AN", "name": "Andaman and Nicobar Islands", "kind": "Union territory", "qid": "Q40888", "wiki": "Andaman and Nicobar Islands" },
         { "iso": "IN-LA", "name": "Ladakh", "kind": "Union territory", "qid": "Q200667", "wiki": "Ladakh" },
         { "iso": "IN-LD", "name": "Lakshadweep", "kind": "Union territory", "qid": "Q26927", "wiki": "Lakshadweep" }
+      ]
+    },
+    {
+      "a3": "JPN",
+      "parent": "adm0:jpn",
+      "present": 2022,
+      "plan": "docs/japan-geography-card-plan.md",
+      "corrections": [
+        { "what": "the Amami Islands", "reason": "Natural Earth 5.1.1 files the Amami Islands (Amami Ōshima, Kakeroma, Kikaijima, Tokunoshima, Okinoerabujima, Yoronjima) under Okinawa (JP-47); they belong to Kagoshima (JP-46), its Ōshima Subprefecture. Built from Natural Earth as it stands, Okinawa came out 3, 512 km² and Kagoshima 7, 659 km² against the official 2, 282 and 9, 186 — the difference is the islands' area. Their six rings are moved (`moveRings`); Iheya, Izena and Iōtorishima, which are Okinawa's, lie outside the box." },
+        { "what": "Okinoshima", "reason": "Natural Earth 5.1.1 has no ring for Okinoshima (34.24° N, 130.10° E), the island of Munakata in Fukuoka (JP-40); OSM's coast draws it, and the nearest Natural Earth unit (Nagasaki, by Iki) took it. It is assigned to Fukuoka (`assignIslands`). The other islands labelled by the nearest unit were read on 2026-12-10 (the build report's eight farthest) and are their nearest unit's." }
+      ],
+      "moveRings": [
+        { "from": "JP-47", "to": "JP-46", "within": [128.35, 26.95, 130.1, 28.6], "rings": 6, "why": "the Amami Islands (see corrections)" }
+      ],
+      "assignIslands": [
+        { "within": [130.0, 34.15, 130.2, 34.35], "to": "JP-40", "why": "Okinoshima (see corrections)" }
+      ],
+      "units": [
+        { "iso": "JP-13", "name": "Tokyo", "kind": "Metropolis", "qid": "Q1490", "wiki": "Tokyo" },
+        { "iso": "JP-14", "name": "Kanagawa", "kind": "Prefecture", "qid": "Q127513", "wiki": "Kanagawa Prefecture" },
+        { "iso": "JP-27", "name": "Osaka", "kind": "Urban prefecture", "qid": "Q122723", "wiki": "Osaka Prefecture" },
+        { "iso": "JP-23", "name": "Aichi", "kind": "Prefecture", "qid": "Q80434", "wiki": "Aichi Prefecture" },
+        { "iso": "JP-11", "name": "Saitama", "kind": "Prefecture", "qid": "Q128186", "wiki": "Saitama Prefecture" },
+        { "iso": "JP-12", "name": "Chiba", "kind": "Prefecture", "qid": "Q80011", "wiki": "Chiba Prefecture" },
+        { "iso": "JP-28", "name": "Hyōgo", "kind": "Prefecture", "qid": "Q130290", "wiki": "Hyōgo Prefecture" },
+        { "iso": "JP-01", "name": "Hokkaido", "kind": "Circuit", "qid": "Q1037393", "wiki": "Hokkaido Prefecture" },
+        { "iso": "JP-40", "name": "Fukuoka", "kind": "Prefecture", "qid": "Q123258", "wiki": "Fukuoka Prefecture" },
+        { "iso": "JP-22", "name": "Shizuoka", "kind": "Prefecture", "qid": "Q131320", "wiki": "Shizuoka Prefecture" },
+        { "iso": "JP-08", "name": "Ibaraki", "kind": "Prefecture", "qid": "Q83273", "wiki": "Ibaraki Prefecture" },
+        { "iso": "JP-34", "name": "Hiroshima", "kind": "Prefecture", "qid": "Q617375", "wiki": "Hiroshima Prefecture" },
+        { "iso": "JP-26", "name": "Kyoto", "kind": "Urban prefecture", "qid": "Q120730", "wiki": "Kyoto Prefecture" },
+        { "iso": "JP-04", "name": "Miyagi", "kind": "Prefecture", "qid": "Q47896", "wiki": "Miyagi Prefecture" },
+        { "iso": "JP-15", "name": "Niigata", "kind": "Prefecture", "qid": "Q132705", "wiki": "Niigata Prefecture" },
+        { "iso": "JP-20", "name": "Nagano", "kind": "Prefecture", "qid": "Q127877", "wiki": "Nagano Prefecture" },
+        { "iso": "JP-21", "name": "Gifu", "kind": "Prefecture", "qid": "Q131277", "wiki": "Gifu Prefecture" },
+        { "iso": "JP-10", "name": "Gunma", "kind": "Prefecture", "qid": "Q129499", "wiki": "Gunma Prefecture" },
+        { "iso": "JP-09", "name": "Tochigi", "kind": "Prefecture", "qid": "Q44843", "wiki": "Tochigi Prefecture" },
+        { "iso": "JP-33", "name": "Okayama", "kind": "Prefecture", "qid": "Q132936", "wiki": "Okayama Prefecture" },
+        { "iso": "JP-07", "name": "Fukushima", "kind": "Prefecture", "qid": "Q71707", "wiki": "Fukushima Prefecture" },
+        { "iso": "JP-24", "name": "Mie", "kind": "Prefecture", "qid": "Q128196", "wiki": "Mie Prefecture" },
+        { "iso": "JP-43", "name": "Kumamoto", "kind": "Prefecture", "qid": "Q130308", "wiki": "Kumamoto Prefecture" },
+        { "iso": "JP-46", "name": "Kagoshima", "kind": "Prefecture", "qid": "Q15701", "wiki": "Kagoshima Prefecture" },
+        { "iso": "JP-47", "name": "Okinawa", "kind": "Prefecture", "qid": "Q766445", "wiki": "Okinawa Prefecture" },
+        { "iso": "JP-25", "name": "Shiga", "kind": "Prefecture", "qid": "Q131358", "wiki": "Shiga Prefecture" },
+        { "iso": "JP-35", "name": "Yamaguchi", "kind": "Prefecture", "qid": "Q127264", "wiki": "Yamaguchi Prefecture" },
+        { "iso": "JP-38", "name": "Ehime", "kind": "Prefecture", "qid": "Q123376", "wiki": "Ehime Prefecture" },
+        { "iso": "JP-29", "name": "Nara", "kind": "Prefecture", "qid": "Q131287", "wiki": "Nara Prefecture" },
+        { "iso": "JP-42", "name": "Nagasaki", "kind": "Prefecture", "qid": "Q169376", "wiki": "Nagasaki Prefecture" },
+        { "iso": "JP-02", "name": "Aomori", "kind": "Prefecture", "qid": "Q71699", "wiki": "Aomori Prefecture" },
+        { "iso": "JP-03", "name": "Iwate", "kind": "Prefecture", "qid": "Q48326", "wiki": "Iwate Prefecture" },
+        { "iso": "JP-17", "name": "Ishikawa", "kind": "Prefecture", "qid": "Q131281", "wiki": "Ishikawa Prefecture" },
+        { "iso": "JP-44", "name": "Ōita", "kind": "Prefecture", "qid": "Q133924", "wiki": "Ōita Prefecture" },
+        { "iso": "JP-45", "name": "Miyazaki", "kind": "Prefecture", "qid": "Q130300", "wiki": "Miyazaki Prefecture" },
+        { "iso": "JP-06", "name": "Yamagata", "kind": "Prefecture", "qid": "Q125863", "wiki": "Yamagata Prefecture" },
+        { "iso": "JP-16", "name": "Toyama", "kind": "Prefecture", "qid": "Q132929", "wiki": "Toyama Prefecture" },
+        { "iso": "JP-05", "name": "Akita", "kind": "Prefecture", "qid": "Q81863", "wiki": "Akita Prefecture" },
+        { "iso": "JP-37", "name": "Kagawa", "kind": "Prefecture", "qid": "Q161454", "wiki": "Kagawa Prefecture" },
+        { "iso": "JP-30", "name": "Wakayama", "kind": "Prefecture", "qid": "Q131314", "wiki": "Wakayama Prefecture" },
+        { "iso": "JP-41", "name": "Saga", "kind": "Prefecture", "qid": "Q160420", "wiki": "Saga Prefecture" },
+        { "iso": "JP-19", "name": "Yamanashi", "kind": "Prefecture", "qid": "Q132720", "wiki": "Yamanashi Prefecture" },
+        { "iso": "JP-18", "name": "Fukui", "kind": "Prefecture", "qid": "Q133879", "wiki": "Fukui Prefecture" },
+        { "iso": "JP-36", "name": "Tokushima", "kind": "Prefecture", "qid": "Q160734", "wiki": "Tokushima Prefecture" },
+        { "iso": "JP-39", "name": "Kōchi", "kind": "Prefecture", "qid": "Q134093", "wiki": "Kōchi Prefecture" },
+        { "iso": "JP-32", "name": "Shimane", "kind": "Prefecture", "qid": "Q132751", "wiki": "Shimane Prefecture" },
+        { "iso": "JP-31", "name": "Tottori", "kind": "Prefecture", "qid": "Q133935", "wiki": "Tottori Prefecture" }
       ]
     }
   ]

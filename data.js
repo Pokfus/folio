@@ -32884,6 +32884,44 @@ window.COLLECTION_TREE = {
       ]
     },
     {
+      "id": "geo-japan",
+      "title": "Japan",
+      "total": 0,
+      "placeholder": false,
+      "children": [
+        {
+          "id": "geo-japan-prefectures",
+          "title": "The prefectures",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-japan-capitals",
+          "title": "The capitals",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-japan-cities",
+          "title": "Other great cities",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-japan-water",
+          "title": "Rivers, lakes and seas",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-japan-mountains",
+          "title": "Mountains, volcanoes and plains",
+          "placeholder": false,
+          "cardIds": []
+        }
+      ]
+    },
+    {
       "id": "geo-states",
       "title": "Historical States",
       "total": 14,
