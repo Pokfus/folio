@@ -24,8 +24,8 @@ and the facts grid, and 📖 **`docs/india-geography-card-plan.md`** is the clos
 admin-1 layer) — **read the sections each deck below points at before writing a card**. This file records only
 the running orders and the decisions particular to Japan.
 
-**Written so far: 21** — `gjp-501` Tokyo and the prefectures `gjp-001`–`gjp-020` (batches 1–4, below). The next
-card is the lowest `gjp-NNN` not in `data.js` — `gjp-021` Fukushima:
+**Written so far: 26** — `gjp-501` Tokyo and the prefectures `gjp-001`–`gjp-025` (batches 1–5, below). The next
+card is the lowest `gjp-NNN` not in `data.js` — `gjp-026` Shiga:
 
     node .claude/next-cards.js gjp- 5
 
@@ -239,6 +239,15 @@ silence; the glossary carries both spellings as aliases where a macron differs (
 - **Dropped for want of an opened source**: Kawanakajima and Zenkōji (Nagano), Nobunaga's naming of Gifu (a capital-card
   fact anyway) and Shirakawa-gō's inscription year (Gifu), Nakajima Aircraft and the capital's move to Maebashi (Gunma),
   Kegon Falls and the Ashikaga clan (Tochigi), Bizen ware and Mizushima by name (Okayama).
+
+**Batch 5 (2026-12-10), `gjp-021`–`gjp-025`**: Fukushima Prefecture, Mie, Kumamoto Prefecture, Kagoshima Prefecture,
+Okinawa Prefecture.
+- **Okinawa answers "Okinawa Prefecture"**, the plan's full-name form: the alias "Okinawa" belongs to the glossary's
+  `Okinawa_Island`. The Senkaku Islands get one neutral sentence (included in the reversion of the Ryukyus in 1972).
+- **Glossary**: `Fukushima_`, `Mie_`, `Kagoshima_` and `Okinawa_Prefecture` new; Kumamoto reuses `Kumamoto_Prefecture`.
+- **Dropped for want of an opened source**: the Shirakawa barrier and the Jōban coalfield (Fukushima), the G7 summit and
+  Mikimoto's year (Mie), the decorated tombs and the Hosokawa dates (Kumamoto), the Hayato and Chiran (Kagoshima), the
+  1429 unification's wording and the 2019 Shuri fire (Okinawa).
 
 # The list
 

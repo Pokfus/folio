@@ -15338,7 +15338,11 @@ window.GLOSSARY = {
 "Gifu_Prefecture": "",
 "Gunma_Prefecture": "",
 "Tochigi_Prefecture": "",
-"Okayama_Prefecture": ""
+"Okayama_Prefecture": "",
+"Fukushima_Prefecture": "",
+"Mie_Prefecture": "",
+"Kagoshima_Prefecture": "",
+"Okinawa_Prefecture": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -32953,7 +32957,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Gifu_Prefecture": ["Gifu Prefecture"],
 "Gunma_Prefecture": ["Gunma"],
 "Tochigi_Prefecture": ["Tochigi"],
-"Okayama_Prefecture": ["Okayama Prefecture"]
+"Okayama_Prefecture": ["Okayama Prefecture"],
+"Fukushima_Prefecture": ["Fukushima Prefecture"],
+"Mie_Prefecture": ["Mie","Mie Prefecture"],
+"Kagoshima_Prefecture": ["Kagoshima Prefecture"],
+"Okinawa_Prefecture": ["Okinawa Prefecture"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -48635,7 +48643,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Gifu_Prefecture": ["place","japan","prefecture","chubu"],
 "Gunma_Prefecture": ["place","geography","japan","prefecture","kanto"],
 "Tochigi_Prefecture": ["place","geography","japan","prefecture","kanto"],
-"Okayama_Prefecture": ["place","japan","prefecture","chugoku"]
+"Okayama_Prefecture": ["place","japan","prefecture","chugoku"],
+"Fukushima_Prefecture": ["place","geography","japan","prefecture","tohoku"],
+"Mie_Prefecture": ["place","japan","prefecture","kansai"],
+"Kagoshima_Prefecture": ["place","japan","prefecture","kyushu"],
+"Okinawa_Prefecture": ["place","geography","japan","prefecture","ryukyu"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

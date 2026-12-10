@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"15fa35f5d9665e70","counts":{"terms":1748,"points":1512,"countries":236,"windows":2642,"faces":448,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"36a84cf21523a236","counts":{"terms":1749,"points":1513,"countries":236,"windows":2643,"faces":449,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -951,6 +951,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"15fa35f5d9665e70","counts":
 "Middle_Egypt":"pl:q1422037",
 "Midea":"pl:q502897",
 "Midway_Atoll":"reg:1730070637",
+"Mie_Prefecture":"adm1:jpn:jp-24",
 "Milan":"city:1159151315",
 "Miletus":"pl:q169460",
 "Milwaukee":"city:1159150525",
@@ -3184,6 +3185,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"15fa35f5d9665e70","counts":
 "Middle_Egypt":[31.05,28.07,"region",0,0,0],
 "Midea":[22.841,37.65,"site",0,0,0],
 "Midway_Atoll":[-177.377,28.205,"island-group",0,0,0],
+"Mie_Prefecture":[136.426,34.448,"admin1","adm1:jpn:jp-24",0,40,135.847,33.686,136.926,35.232],
 "Milan":[9.203,45.472,"city",0,0,0],
 "Miletus":[27.276,37.531,"site",0,0,0],
 "Military_Gallery_of_the_Winter_Palace":[30.314,59.941,"coord",0,0,0],

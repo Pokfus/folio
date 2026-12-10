@@ -26,9 +26,9 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9647 | the title is the article |
+| `ok` | 9651 | the title is the article |
 | `redirect-variant` | 526 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
+| `disambig-resolved` | 113 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 921 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
@@ -36,7 +36,7 @@ accepted only when the title IS the answer. Nothing is guessed.
 | `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
 | `none` | 1021 | nothing matched; no link |
 
-**11223 of 12612 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11228 of 12617 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -966,7 +966,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (112)
+## Settled from a disambiguation page (113)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -994,6 +994,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `gjp-011` **Ibaraki** → [Ibaraki Prefecture](https://en.wikipedia.org/wiki/Ibaraki_Prefecture) (via the disambiguation page `Ibaraki`)
 - `gjp-014` **Miyagi** → [Miyagi Prefecture](https://en.wikipedia.org/wiki/Miyagi_Prefecture) (via the disambiguation page `Miyagi`)
 - `gjp-019` **Tochigi** → [Tochigi Prefecture](https://en.wikipedia.org/wiki/Tochigi_Prefecture) (via the disambiguation page `Tochigi`)
+- `gjp-022` **Mie** → [Mie Prefecture](https://en.wikipedia.org/wiki/Mie_Prefecture) (via the disambiguation page `Mie`)
 - `gr-012` **Malia** → [Malia, Crete](https://en.wikipedia.org/wiki/Malia,_Crete) (via the disambiguation page `Malia`)
 - `gr-042` **Akrotiri** → [Akrotiri, Crete](https://en.wikipedia.org/wiki/Akrotiri,_Crete) (via the disambiguation page `Akrotiri`)
 - `gr-070` **Midea** → [Midea, Greece](https://en.wikipedia.org/wiki/Midea,_Greece) (via the disambiguation page `Midea`)

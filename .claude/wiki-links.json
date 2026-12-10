@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-10T22:11Z",
+ "generated": "2026-12-10T22:26Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9647,
+  "ok": 9651,
   "redirect-broader": 921,
   "redirect-variant": 526,
   "section-redirect": 203,
   "disambiguation": 159,
   "none": 1021,
-  "disambig-resolved": 112,
+  "disambig-resolved": 113,
   "list-page": 5,
   "search-match": 10,
   "no-article": 8
@@ -98270,6 +98270,42 @@
    "answer": "Okayama Prefecture",
    "title": "Okayama Prefecture",
    "url": "https://en.wikipedia.org/wiki/Okayama_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-021": {
+   "answer": "Fukushima Prefecture",
+   "title": "Fukushima Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Fukushima_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-022": {
+   "answer": "Mie",
+   "title": "Mie Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Mie_Prefecture",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Mie"
+  },
+  "gjp-023": {
+   "answer": "Kumamoto Prefecture",
+   "title": "Kumamoto Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Kumamoto_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-024": {
+   "answer": "Kagoshima Prefecture",
+   "title": "Kagoshima Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Kagoshima_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-025": {
+   "answer": "Okinawa Prefecture",
+   "title": "Okinawa Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Okinawa_Prefecture",
    "via": "glossary",
    "status": "ok"
   }
