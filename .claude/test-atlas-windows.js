@@ -418,12 +418,14 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
     };
     {
       const r = await namesOn("geo-015", ["geo-001", "geo-024", "geo-025"]);   // Nevada; California, Oregon and Arizona studied
-      check("Nevada's window names the studied California, Oregon and Arizona", ["California", "Oregon", "Arizona"].every((n) => r.names.includes(n) || r.dropped.includes(n)) && r.names.length >= 2, JSON.stringify(r));
+      /* since the window opens JUST FITTING Nevada (2026-12-10, fitView), Oregon's name may lie beyond the frame; a studied neighbour in the frame is named or dropped for room */
+      check("Nevada's window names the studied California (Oregon and Arizona named, dropped for room, or beyond the tight frame)", r.names.includes("California") && r.names.every((n) => ["California", "Oregon", "Arizona"].includes(n)), JSON.stringify(r));
       check("...as names alone, with no dot for a shape", r.marks === 0, JSON.stringify(r));
     }
     {
       const r = await namesOn("gw-023", ["gw-019", "gw-519", "gw-523"]);   // France; Germany, Berlin and Paris studied
-      check("France's window names Germany and marks Berlin", r.names.includes("Germany") && r.names.includes("Berlin") && r.marks === 1, JSON.stringify(r));
+      /* Berlin (13.4° E) lies beyond the frame since the window opens JUST FITTING France (east edge 9.6° E; 2026-12-10, fitView): Germany is named, and Berlin, when drawn, marked */
+      check("France's window names Germany (Berlin is beyond the tight frame; marked when it is drawn)", r.names.includes("Germany") && r.marks === (r.names.includes("Berlin") ? 1 : 0), JSON.stringify(r));
       check("...but never Paris, the capital card of the same shape (it would answer the question)", !r.names.includes("Paris") && !r.dropped.includes("Paris"), JSON.stringify(r));
     }
     {
@@ -631,7 +633,7 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
     check("…today's reservations are painted in the strong gold", info.strong > 600, String(info.strong));
     check("…the set carries both parts, and inside today's reservations (4 px clear of their edges) the window is painted (the control: " + info.currentPainted + " of " + info.currentPx + " sampled pixels)", info.parts.join(",") === "current,former" && info.currentPx >= 30 && info.currentPainted >= 0.98 * info.currentPx, JSON.stringify({ parts: info.parts, currentPx: info.currentPx, currentPainted: info.currentPainted }));
     check("…and Oklahoma's former reservations are not drawn: no pixel on their ground differs from the engine's own frame (" + info.formerPainted + " of " + info.formerPx + " sampled pixels; the pale-gold count, now the white outline's antialiased edge, was " + info.light + ")", info.formerPx >= 100 && info.formerPainted === 0, JSON.stringify({ formerPx: info.formerPx, formerPainted: info.formerPainted }));
-    check("…opening on the contiguous United States", Math.abs(info.view.lon + 95.95) < 1 && Math.abs(info.view.lat - 36.95) < 1, JSON.stringify(info.view));
+    check("…opening on the contiguous United States (centred on the projected frame since 2026-12-10, a little north of the box's middle)", Math.abs(info.view.lon + 95.95) < 1 && Math.abs(info.view.lat - 36.95) < 2.5, JSON.stringify(info.view));
     const got = requests.slice(reqs0);
     check("…fetching atlas/data/us-reservations.js once (lazy: not on the eager path)", got.filter((u) => /atlas\/data\/us-reservations\.js$/.test(u)).length === 1, got.filter((u) => /reservations/.test(u)).join(", "));
     const shot = process.env.FOLIO_SHOTS ? path.join(process.env.FOLIO_SHOTS, "us-084-reservations.png") : null;
