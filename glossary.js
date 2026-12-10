@@ -14584,7 +14584,16 @@ window.GLOSSARY = {
 "Barelvi_movement": "",
 "Urdu": "",
 "Jama_Masjid,_Delhi": "",
-"Guru_Nanak": ""
+"Guru_Nanak": "",
+"Child_Marriage_Restraint_Act": "",
+"Stridhan": "",
+"Purdah": "",
+"Devadasi": "",
+"Committee_on_the_Status_of_Women_in_India": "",
+"Midday_Meal_Scheme": "",
+"Curry": "",
+"Vegetarianism": "",
+"Sari": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -31490,7 +31499,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Barelvi_movement": ["Barelvi movement","Barelvi","Barelwi","Barelvis","Barelwis"],
 "Urdu": ["Urdu language"],
 "Jama_Masjid,_Delhi": ["Jama Masjid","Jama Masjid of Delhi","Masjid-i Jahan-Numa","Jami Masjid, Delhi"],
-"Guru_Nanak": ["Nanak","Guru Nanak Dev","Baba Nanak"]
+"Guru_Nanak": ["Nanak","Guru Nanak Dev","Baba Nanak"],
+"Child_Marriage_Restraint_Act": ["Sarda Act","Child Marriage Restraint Act, 1929"],
+"Stridhan": ["Stridhana","Streedhan","Streedhanam"],
+"Purdah": ["Pardah","Parda","Pardanashin"],
+"Devadasi": ["Devadasis","Devadasi system"],
+"Committee_on_the_Status_of_Women_in_India": ["Towards Equality","CSWI"],
+"Midday_Meal_Scheme": ["Mid-day Meal Scheme","Mid-Day Meal Programme"],
+"Curry": ["Curries"],
+"Vegetarianism": ["Vegetarian","Vegetarian diet"],
+"Sari": ["Saree","Saris"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46409,7 +46427,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Barelvi_movement": ["institution","religion","islam","sufism","india"],
 "Urdu": ["concept","language","literature","india","pakistan"],
 "Jama_Masjid,_Delhi": ["building","architecture","religion","mughal","delhi","india"],
-"Guru_Nanak": ["person","religion","sikhism","punjab","india"]
+"Guru_Nanak": ["person","religion","sikhism","punjab","india"],
+"Child_Marriage_Restraint_Act": ["law","marriage","women","social reform","india"],
+"Stridhan": ["concept","law","women","hinduism","india"],
+"Purdah": ["practice","women","religion","islam","india"],
+"Devadasi": ["practice","religion","women","dance","hinduism","india"],
+"Committee_on_the_Status_of_Women_in_India": ["institution","women","law","politics","india"],
+"Midday_Meal_Scheme": ["institution","education","food","children","india"],
+"Curry": ["food","cuisine","trade","india"],
+"Vegetarianism": ["practice","food","religion","ethics"],
+"Sari": ["object","clothing","women","textiles","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

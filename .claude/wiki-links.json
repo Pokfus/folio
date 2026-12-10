@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-10T04:20Z",
+ "generated": "2026-12-10T04:28Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9538,
+  "ok": 9545,
   "redirect-broader": 905,
-  "redirect-variant": 516,
+  "redirect-variant": 517,
   "section-redirect": 203,
   "disambiguation": 159,
-  "none": 1019,
+  "none": 1021,
   "disambig-resolved": 108,
   "list-page": 5,
   "search-match": 10,
@@ -97239,6 +97239,91 @@
    "answer": "Guru Nanak",
    "title": "Guru Nanak",
    "url": "https://en.wikipedia.org/wiki/Guru_Nanak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-871": {
+   "answer": "Child Marriage Restraint Act",
+   "title": "Child Marriage Restraint Act, 1929",
+   "url": "https://en.wikipedia.org/wiki/Child_Marriage_Restraint_Act,_1929",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Child Marriage Restraint Act"
+  },
+  "in-872": {
+   "answer": "Dowry",
+   "title": "Dowry",
+   "url": "https://en.wikipedia.org/wiki/Dowry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-873": {
+   "answer": "Stridhan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stridhana",
+    "Dowry system in India",
+    "Aditi Sharma (actress, born 1996)",
+    "Marriage in Hinduism",
+    "Patola sari"
+   ]
+  },
+  "in-874": {
+   "answer": "Purdah",
+   "title": "Purdah",
+   "url": "https://en.wikipedia.org/wiki/Purdah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-875": {
+   "answer": "Devadasi",
+   "title": "Devadasi",
+   "url": "https://en.wikipedia.org/wiki/Devadasi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-876": {
+   "answer": "Committee on the Status of Women in India",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Women in India",
+    "Women's suffrage in India",
+    "India women's national cricket team",
+    "Pornography in India",
+    "Indian Police Service"
+   ]
+  },
+  "in-877": {
+   "answer": "Midday Meal Scheme",
+   "title": "Midday Meal Scheme",
+   "url": "https://en.wikipedia.org/wiki/Midday_Meal_Scheme",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-878": {
+   "answer": "Curry",
+   "title": "Curry",
+   "url": "https://en.wikipedia.org/wiki/Curry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-879": {
+   "answer": "Vegetarianism",
+   "title": "Vegetarianism",
+   "url": "https://en.wikipedia.org/wiki/Vegetarianism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "in-880": {
+   "answer": "Sari",
+   "title": "Sari",
+   "url": "https://en.wikipedia.org/wiki/Sari",
    "via": "glossary",
    "status": "ok"
   }

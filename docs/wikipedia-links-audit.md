@@ -26,17 +26,17 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9538 | the title is the article |
-| `redirect-variant` | 516 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9545 | the title is the article |
+| `redirect-variant` | 517 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 108 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 905 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
-| `none` | 1019 | nothing matched; no link |
+| `none` | 1021 | nothing matched; no link |
 
-**11084 of 12471 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11092 of 12481 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -1460,7 +1460,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1019)
+## No article found (1021)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2051,6 +2051,8 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `in-702` **Article 17** — search suggests `Constitution of India`, `Article 370 of the Constitution of India`, `President's rule`, `Article 74 of the Constitution of India`, `India`
 - `in-740` **1991 economic reforms** — search suggests `Economic liberalisation in India`, `1991 Indian economic crisis`, `Economy of India`, `Reform and opening up`, `Economic development in India`
 - `in-765` **Six darshanas** — search suggests `Darshana Banik`, `Darshan (Indian religions)`, `Ministry of Railways (India)`, `List of Hindi films of 2026`, `Shad-darshana Darpana`
+- `in-873` **Stridhan** — search suggests `Stridhana`, `Dowry system in India`, `Aditi Sharma (actress, born 1996)`, `Marriage in Hinduism`, `Patola sari`
+- `in-876` **Committee on the Status of Women in India** — search suggests `Women in India`, `Women's suffrage in India`, `India women's national cricket team`, `Pornography in India`, `Indian Police Service`
 - `in-900` **Muziris papyrus** — search suggests `Muziris`, `Ancient Greece–Ancient India relations`, `Nelcynda`, `Thomas the Apostle`, `Sea Peoples`
 - `jp-004` **dual structure model** — search suggests `Tesla Cybertruck`, `Phoenix Wright: Ace Attorney – Dual Destinies`, `PlayStation 2 models`, `Toyota Corolla (E140)`, `Large language model`
 - `jp-007` **Odai Yamamoto I** — search suggests `Ōdai Yamamoto I Site`, `List of Japanese actors`, `Japanese Paleolithic`, `Jōmon pottery`, `Index of Japan-related articles (Y–Z)`
