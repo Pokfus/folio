@@ -50,6 +50,10 @@
       const on = !!(e && e.detail && e.detail.on);
       document.querySelectorAll(".mc-relief").forEach((b) => b.setAttribute("aria-pressed", on ? "true" : "false"));
     });
+    window.addEventListener("atlas2:windowbiome", (e) => {
+      const on = !!(e && e.detail && e.detail.on);
+      document.querySelectorAll(".mc-biome").forEach((b) => b.setAttribute("aria-pressed", on ? "true" : "false"));
+    });
   }
   function startCardWindow(host, X) {
     mark("a2:window-start");
@@ -264,6 +268,8 @@
        strength set there (AtlasEmbed.reliefSetting: the Atlas's saved layers, re-read on change), and never under light mode or on a cellular connection — the idle warm-up's own
        two rules (app.js lightMode / onCellular), since the L0 sheet alone is 9 MB. Find it never asks for it. */
     const onCellular = (() => { try { return !!(typeof navigator !== "undefined" && navigator.connection && navigator.connection.type === "cellular"); } catch (e) { return false; } })();
+    /* THE BIOMES (2026-12-05; off by default since 2026-12-06): a card or glossary window draws the biome tint only when the reader turned the windows' own switch on (AtlasEmbed.biomeSetting); not under light mode, never on the still renderer (atlas-embed.js), never for Find it */
+    const biomeNow = () => !lightReader && !!(window.AtlasEmbed && window.AtlasEmbed.biomeSetting && window.AtlasEmbed.biomeSetting());
     const reliefNow = () => { const r = !lightReader && !onCellular && window.AtlasEmbed && window.AtlasEmbed.reliefSetting ? window.AtlasEmbed.reliefSetting() : null; return r && r.on ? { relief: true, strength: r.strength } : { relief: false }; };
     const subdiv = sibCard ? (CMAP_SUBDIV[(root0 || {}).id] || null) : null;
     /* A HISTORY COLLECTION'S LOCATOR DRAWS NO MODERN BORDER (2026-12-05, the owner: "historical atlas windows should not feature modern borders"): a locator of a History
@@ -1154,7 +1160,7 @@
         win = window.AtlasEmbed.view(cv, {
           zmin: CMAP_ZMIN, zmax: CMAP_ZMAX,
           spec: () => ({
-            layers: Object.assign({ borders: !noModernNow(), provinces: usStates || (!isWar && !pastLayer && !noModernNow() && (layerName !== "world" || !!subdiv)), admin1Box: usStates ? US_STATES_BOX : undefined, admin1Max: 60, neutral: isWar || glossYear != null || memHist || pastOK, rivers: wantWater && !isWar, lakes: wantWater && !isWar, riverFine: isWaterSubject(), peoples: glossPeople || memHist ? "all" : undefined, peopleOnly: glossPeople ? glossFace : memHist ? [].concat.apply([], memGroups).join("|") : undefined }, reliefNow()),
+            layers: Object.assign({ borders: !noModernNow(), provinces: usStates || (!isWar && !pastLayer && !noModernNow() && (layerName !== "world" || !!subdiv)), admin1Box: usStates ? US_STATES_BOX : undefined, admin1Max: 60, neutral: isWar || glossYear != null || memHist || pastOK, rivers: wantWater && !isWar, lakes: wantWater && !isWar, riverFine: isWaterSubject(), peoples: glossPeople || memHist ? "all" : undefined, peopleOnly: glossPeople ? glossFace : memHist ? [].concat.apply([], memGroups).join("|") : undefined }, reliefNow(), { biome: biomeNow() }),
             noModern: noModernNow(),
             year: glossYear != null ? glossYear : pastOK ? pastYear : memHist ? (tlStep() ? tlStep().year : memYear) : tlStep() ? tlStep().year : warYear != null ? warYear : undefined, war: isWar ? sibCard : undefined, history: wantsFront ? "ww2" : undefined, front: !!(tlStep() && tlStep().front), frontDate: tlStep() && tlStep().front ? tlStep().date : null,
             highlights: memHist ? memGroups.map((ids, i) => { const t = memTint(i); return { ids: ids.filter((id) => !painted(id)), rgb: t.rgb.split(",").map(Number), a: t.fillA, line: t.line, lineWidth: 1.1, glow: t.glow, glowBlur: 7, exact: true }; }).filter((h) => h.ids.length) : targets.length && !memHasExt ? [{ ids: targets.map((t) => t.id), rgb: TINT_SEL.rgb.split(",").map(Number), a: TINT_SEL.fillA, line: TINT_SEL.line, lineWidth: 1.3, glow: TINT_SEL.glow, glowBlur: 9, exact: glossYear != null || pastOK }] : [],
@@ -1171,11 +1177,17 @@
           e.stopPropagation(); const w = b.getAttribute("data-mc");
           if (w === "home") win.goHome(); else if (w === "in") win.zoomBy(1.45); else if (w === "out") win.zoomBy(1 / 1.45);
           else if (w === "relief" && W.AtlasEmbed && W.AtlasEmbed.setWindowRelief) W.AtlasEmbed.setWindowRelief(!reliefNow().relief);
+          else if (w === "biome" && W.AtlasEmbed && W.AtlasEmbed.setWindowBiome) W.AtlasEmbed.setWindowBiome(!biomeNow());
         }));
         /* THE RELIEF BUTTON (Oct 2026, on request) ships hidden in the markup and is shown only where relief CAN draw: the engine's WebGL2 path, and not under light mode or on a cellular connection (reliefNow's own rule). */
         const rb = host.querySelector(".mc-relief");
         if (rb && !lightReader && !onCellular && !(W.AtlasEmbed && W.AtlasEmbed.isCanvas2D && W.AtlasEmbed.isCanvas2D())) {
           rb.hidden = false; rb.setAttribute("aria-pressed", reliefNow().relief ? "true" : "false");
+        }
+        /* THE BIOME BUTTON (2026-12-05) ships hidden like the relief's and is shown where the tint can draw: the engine's WebGL2 path, not under light mode */
+        const bb = host.querySelector(".mc-biome");
+        if (bb && !lightReader && !(W.AtlasEmbed && W.AtlasEmbed.isCanvas2D && W.AtlasEmbed.isCanvas2D())) {
+          bb.hidden = false; bb.setAttribute("aria-pressed", biomeNow() ? "true" : "false");
         }
         isReady = true;
     }

@@ -35,17 +35,45 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1599", released: "2026-12-05T20:37Z" };
+window.FOLIO_VERSION = { v: "1.1607", released: "2026-12-10T03:59Z" };
 
 window.CHANGELOG = [
   {
-    d: "2026-12-05",
-    t: "A grey Atlas, colour only for the selection; 114 new glossary terms",
+    d: "2026-12-10",
+    t: "The Atlas by year; two daily games retired; four books",
     items: [
+      "Four new books in the Library: Kropotkin's <b>Memoirs of a Revolutionist</b>, Gogol's <b>Dead Souls</b>, Breasted's <b>Development of Religion and Thought in Ancient Egypt</b> and Maspero's <b>Popular Stories of Ancient Egypt</b>.",
+      "The <b>What year?</b> and <b>Who is this?</b> daily games are retired for now; four games remain on the home page.",
+      "On the Atlas a <b>battle</b> now appears only in its own year, as a large crossed mark with its name beside it.",
+      "The Atlas hides a place in the years before it was founded or first recorded, or after it was abandoned, where a date is known.",
+      "The Atlas draws 34 more states of antiquity, among them <b>Parthia</b>, Armenia and the Satavahanas; tap one to highlight it.",
+      "A past capital on the Atlas now shows its name beside its square, and a year shows the borders of 31 December.",
+      "Around 100 CE Rome's border on the Atlas reaches the Rhine's mouth and Lower Nubia, and a small island belongs to the state around it.",
+    ],
+  },
+  {
+    d: "2026-12-06",
+    t: "Pale and dark card maps, dotted provinces; 22 new glossary terms",
+    items: [
+      "Card and glossary maps drop the colourful biome tint by default and, in a past year, darken the land no state held, as the Atlas does.",
+      "The borders of states and provinces such as Karnataka and Guangdong are now <b>dotted</b> on every map.",
+      "22 new glossary terms, more glossary links on 5 cards, pictures on 3 Ancient Egypt cards and new or moved maps on 5 cards.",
+      "Numbers from 11 up are written as numerals on 4 cards, and book quotations on 23 cards no longer name their translator."
+    ]
+  },
+  {
+    d: "2026-12-05",
+    t: "A grey Atlas coloured by biome; 114 new glossary terms",
+    items: [
+      "On the Atlas, closing a state's drawer now keeps the state <b>selected</b>; tap another state or empty ground to change or clear it.",
+      "The Atlas tidies its names: <b>Corinth</b> and <b>Serbia</b> plainly, no continent, subcontinent or steppe names, and smaller province names.",
+      "On the Atlas, Actium is now marked as a site, and the <b>Polish Corridor</b> is named only in 1920–1939, the years it existed.",
       "Sixteen more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "The Atlas and its windows now draw every state and country in one <b>grey</b>; only the state you select shows its colour.",
+      "The Atlas and its windows now colour the land by <b>biome</b> (forest, grassland, desert, tundra, ice); a Legend switch and a window button turn it off.",
+      "With biomes and relief both on, the Atlas now keeps the <b>mountains</b> clearly visible: deeper shading, and heights tinted over the biome colour.",
       "About 2,750 cards now ask their main question without naming a year or date.",
-      "The first 20 <b>Biology</b> cards are rewritten in plain words for readers new to the subject.",
+      "All 199 <b>Biology</b> cards are rewritten in plain words for readers new to the subject.",
       "One Biology card now names the treaty whose definition of an ecosystem it gives, and quotes it word for word.",
       "Nine China, Japan, Korea and India cards are revised: seven gain pictures, two gain card maps, two gain date lines.",
       "A battle overview now shows a ruling dynasty's crest where a state had no flag.",

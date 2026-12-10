@@ -161,6 +161,10 @@ jobs:
       - name: check-relief-detail (Atlas v2, the relief's 15″ hillshade tiles)
         if: ${{ !cancelled() }}
         run: node .claude/atlas-build/check-relief-detail.js
+      # 2026-12-05: the biome land tint (build-biomes.js): the index, its sources, every class PNG's size and the 6 MB budget.
+      - name: check-biomes (Atlas v2, the biome land tint)
+        if: ${{ !cancelled() }}
+        run: node .claude/atlas-build/check-biomes.js
       # THE GAZETTEER IS A GENERATED FILE TOO (Oct 2026, Phase 1c; docs/atlas-v2-design.md §7 "Phase 1c — as
       # built"). check-gazetteer.js reads atlas/data/gazetteer.js as the browser does and proves its header,
       # its table, that every country's label anchor lies in its own land in the z=4 partition (the United
@@ -340,6 +344,10 @@ jobs:
       - name: check-style
         if: ${{ !cancelled() }}
         run: node .claude/check-style.js
+      # check-style.js reports and exits 0; these two rules FAIL: numerals from 11 up, no translator in a quotation's cite (2026-12-06), against a ledger that only goes down
+      - name: "house-numbers --check (number words from 11 up, translators in quotation cites)"
+        if: ${{ !cancelled() }}
+        run: node .claude/house-numbers.js --check
       # What share?'s pool (pie.js, 2026-10-31): every question carries at least two different sources, cited by markers, in British spelling.
       - name: check-pie
         if: ${{ !cancelled() }}
@@ -824,6 +832,12 @@ jobs:
         env:
           NODE_PATH: ${{ runner.temp }}/pw/node_modules
         run: node .claude/test-atlas-capital-names.js
+
+      - name: test-atlas-years
+        if: ${{ !cancelled() }}
+        env:
+          NODE_PATH: ${{ runner.temp }}/pw/node_modules
+        run: node .claude/test-atlas-years.js
 
       - name: test-quotes-verbatim
         if: ${{ !cancelled() }}

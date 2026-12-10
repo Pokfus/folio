@@ -64,7 +64,8 @@ function readEntities() {
   if (!fs.existsSync(HISTORY)) return [];
   const F = require(path.join(ROOT, "atlas", "atlas-format.js"));
   const T = F.read(new Uint8Array(fs.readFileSync(HISTORY)), { headerOnly: true });
-  return (T.header.entities || []).map((e) => ({ id: e.id, name: e.name, kind: e.kind, key: e.key || e.id.replace(/^pol:/, ""), span: e.span || null, qid: e.qid || "", wiki: e.wiki || "", aliases: [], cards: (e.cards || []).slice(), partners: e.partners || null, at: null, within: "" }));
+  // an UNLINKED state (2026-12-05; .claude/atlas-build/unlinked-series.json) is no registry row: no card, glossary term or war side may resolve to it, so the Personal Atlas never discovers it
+  return (T.header.entities || []).filter((e) => !e.unlinked).map((e) => ({ id: e.id, name: e.name, kind: e.kind, key: e.key || e.id.replace(/^pol:/, ""), span: e.span || null, qid: e.qid || "", wiki: e.wiki || "", aliases: [], cards: (e.cards || []).slice(), partners: e.partners || null, at: null, within: "" }));
 }
 
 /* the LAZY ADMIN-1 LAYER's units (atlas/data/admin1.bin, docs/atlas-v2-admin1-layer.md §3.3; joined 2026-11-15, step 3): the present-day states and provinces

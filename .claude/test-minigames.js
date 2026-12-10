@@ -96,10 +96,12 @@ function registry() {
   };
 }
 
-// the crossword went dormant on 2026-11-28 (see DORMANT_GAMES below), so it has no tile to test here
+// the crossword went dormant on 2026-11-28, What year? and Who is this? on 2026-12-10 (see DORMANT_GAMES below): their wiring
+// (route, title, placard) stays and is checked; the tile checks run on two games still in play
+const WIRED_GAMES = ["whatyear", "whoisthis"];
 const NEW_GAMES = [
-  { key: "whatyear", title: "What year?", id: "g-whatyear" },
-  { key: "whoisthis", title: "Who is this?", id: "g-whoisthis" },   // 2026-11-19
+  { key: "howfar", title: "How far?", id: "g-howfar" },
+  { key: "pie", title: "What share?", id: "g-pie" },
 ];
 
 /* ---------- two years of puzzles, generated in Node ----------
@@ -409,10 +411,10 @@ function crosswordForPage(cells) {
   /* ============================ 1. the registry ============================ */
   {
     const r = registry();
-    NEW_GAMES.forEach((g) => {
-      check("[wiring] " + g.key + " is a route", r.valid.indexOf(g.key) >= 0);
-      check("[wiring] " + g.key + " has its own page title", r.meta.indexOf(g.key) >= 0);
-      check("[wiring] " + g.key + " has a played-today placard name and mark", r.names.indexOf(g.key) >= 0);
+    WIRED_GAMES.forEach((k) => {
+      check("[wiring] " + k + " is a route", r.valid.indexOf(k) >= 0);
+      check("[wiring] " + k + " has its own page title", r.meta.indexOf(k) >= 0);
+      check("[wiring] " + k + " has a played-today placard name and mark", r.names.indexOf(k) >= 0);
     });
     /* The sweep must name every game ON THE GRID — asserted against the tiles the home page actually
        paints rather than against a list copied into this file, so a tenth game added later fails on the
@@ -454,7 +456,7 @@ function crosswordForPage(cells) {
       await p2.addInitScript(() => {
         const d = new Date();
         const t = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-        localStorage.setItem("folio_v1", JSON.stringify({ games: { thread: { date: t, played: true, won: false }, whatyear: { date: t, played: true, won: true } } }));
+        localStorage.setItem("folio_v1", JSON.stringify({ games: { thread: { date: t, played: true, won: false }, pie: { date: t, played: true, won: true } } }));
       });
       await p2.goto(base, { waitUntil: "load" });
       await p2.waitForTimeout(1400);
@@ -473,7 +475,7 @@ function crosswordForPage(cells) {
             glyph: getComputedStyle(el.querySelector(".gt-glyph")).display,
           };
         };
-        return { played: read("g-thread"), perfect: read("g-whatyear"), idle: read("g-findit") };   // Timeline and True or False are dormant (2026-11-28)
+        return { played: read("g-thread"), perfect: read("g-pie"), idle: read("g-findit") };   // Timeline and True or False are dormant (2026-11-28)
       });
       const same = (a, b) => a && b && a.toLowerCase() === b.toLowerCase();
       check("[home] an untouched tile keeps the game's own hue", same(st.idle.accent, st.idle.tile), JSON.stringify(st.idle));
@@ -674,7 +676,7 @@ function crosswordForPage(cells) {
   /* ============================ 3. what year? ============================ */
   let wyYear = null, wyRail = null;
   {
-    const [ctx, page] = await fresh();
+    const [ctx, page] = await fresh(null, true);   // dormant since 2026-12-10; played revived
     watch(page, "[wy]");
     await page.goto(base + "#whatyear", { waitUntil: "load" });
     await page.waitForTimeout(1200);
@@ -743,7 +745,7 @@ function crosswordForPage(cells) {
      every day with nothing on screen to say so. Handed yesterday's answer, a fresh reader must be able to
      land on it exactly — and win on the first guess. */
   if (wyYear) {
-    const [ctx, page] = await fresh();
+    const [ctx, page] = await fresh(null, true);
     watch(page, "[wy2]");
     await page.goto(base + "#whatyear", { waitUntil: "load" });
     await page.waitForTimeout(1200);
@@ -766,12 +768,12 @@ function crosswordForPage(cells) {
     await ctx.close();
   }
 
-  /* ====================== 3a. Timeline, True or False, Who said it? and the crossword are dormant (2026-11-28, on request) ======================
+  /* ====================== 3a. Timeline, True or False, Who said it? and the crossword are dormant (2026-11-28, on request); What year? and Who is this? too (2026-12-10) ======================
      ONE SWITCH: each is in DORMANT_GAMES, so it is out of the sweep (DAILY_GAMES is derived), has no tile, and its address —
      followed mid-session or at boot — lands on home. Its page and pool stay, which the revived sections above prove. */
   {
     const r = registry();
-    const FOUR = [["chrono", "#chrono", ".chrono-item"], ["truefalse", "#truefalse", "#tfopts .opt"], ["whosaid", "#whosaid", ".ws-quote"], ["crossword", "#crossword", ".xw-grid"]];
+    const FOUR = [["chrono", "#chrono", ".chrono-item"], ["truefalse", "#truefalse", "#tfopts .opt"], ["whosaid", "#whosaid", ".ws-quote"], ["crossword", "#crossword", ".xw-grid"], ["whatyear", "#whatyear", "#wy-guess"], ["whoisthis", "#whoisthis", ".wit-game"]];
     for (const [k, hash, sel] of FOUR) {
       check("[dormant] " + k + " is in DORMANT_GAMES and out of the sweep", r.dormant.indexOf(k) >= 0 && r.daily.indexOf(k) < 0);
       const [ctx, page] = await fresh();

@@ -51,6 +51,7 @@ unreachable.length
   ? unreachable.forEach((f) => bad("reachable from CLAUDE.md or the index", "docs/" + f))
   : ok(`all ${files.length} docs/ files are pointed at or indexed`);
 
+const inSubdir = (f) => fs.readdirSync(path.join(__dirname, "..", "docs"), { withFileTypes: true }).some((d) => d.isDirectory() && fs.existsSync(path.join(__dirname, "..", "docs", d.name, f)));
 console.log("\n\x1b[1m3) the index itself\x1b[0m\n");
 if (!index) { bad("docs/README.md exists"); }
 else {
@@ -60,7 +61,7 @@ else {
                  : ok(`the index lists all ${files.length} files`);
   const ghosts = [...new Set(index.match(/`?([a-z0-9-]+\.md)`?/g) || [])]
     .map((s) => s.replace(/`/g, ""))
-    .filter((f) => f !== "README.md" && f !== "CLAUDE.md" && !files.includes(f));
+    .filter((f) => f !== "README.md" && f !== "CLAUDE.md" && !files.includes(f) && !inSubdir(f));   // a file in a folder of docs/ (atlas-year-audits/100.md) is real too
   ghosts.length ? ghosts.forEach((f) => bad("index row names a real file", f))
                 : ok("the index names no file that does not exist");
   ok("the index states the split's rule",

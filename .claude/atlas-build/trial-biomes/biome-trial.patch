@@ -1,0 +1,159 @@
+diff --git a/atlas/atlas-gl.js b/atlas/atlas-gl.js
+index c1c40edb..c8b19d69 100644
+--- a/atlas/atlas-gl.js
++++ b/atlas/atlas-gl.js
+@@ -116,6 +116,17 @@
+       float lon = degrees(atan(w.y, w.x)), lat = degrees(asin(clamp(w.z, -1.0, 1.0)));
+       return vec2((lon + 180.0) / 360.0, (90.0 - lat) / 180.0);
+     }`;
++  /* BIOME TRIAL (2026-12-05, uncommitted): a premultiplied RGBA biome tint over one lon/lat box replaces the height ramp's tint */
++  const GLSL_BIOME = `
++    uniform sampler2D uBio; uniform float uBioOn; uniform vec4 uBioBox;   // lon0, lat1, dlon, dlat
++    vec3 bioTint(vec3 w, vec3 tint) {
++      if (uBioOn < 0.5) return tint;
++      float lon = degrees(atan(w.y, w.x)), lat = degrees(asin(clamp(w.z, -1.0, 1.0)));
++      vec2 b = vec2((lon - uBioBox.x) / uBioBox.z, (uBioBox.y - lat) / uBioBox.w);
++      vec4 s = texture(uBio, b);
++      float a = s.a * step(0.0, b.x) * step(b.x, 1.0) * step(0.0, b.y) * step(b.y, 1.0);
++      return mix(tint, s.rgb / max(s.a, 1e-3), a);
++    }`;
+   // the graticule, every 15°, drawn by the sphere pass and — relief on — by the sea passes that paint over it
+   const GLSL_GRAT = `
+     uniform vec3 uGrat; uniform float uGratOn;
+@@ -208,6 +219,7 @@
+     uniform float uFromRay, uMode, uStrength, uFade;
+     uniform vec3 uOcean, uRim; uniform sampler2D uRamp;
+     ${GLSL_RELIEF}
++    ${GLSL_BIOME}
+     ${GLSL_GRAT}
+     out vec4 o;
+     void main() {
+@@ -232,7 +244,7 @@
+         // land: height clamped at or above zero (the OSM coast decided this pixel is land), tinted by the ramp and lit by the hillshade
+         float hgt = max(hs.x, 0.0);
+         float t = sqrt(clamp(hgt / 6000.0, 0.0, 1.0));
+-        vec3 tint = texture(uRamp, vec2(t * (255.0 / 256.0) + 0.5 / 256.0, 0.5)).rgb;
++        vec3 tint = bioTint(w, texture(uRamp, vec2(t * (255.0 / 256.0) + 0.5 / 256.0, 0.5)).rgb);
+         float lit = 0.35 + 0.95 * hs.y;          // level ground (shade 0.707) ≈ 1.02; a lit slope brighter, a shadowed one darker
+         vec3 c = tint * lit * shade;
+         float a = uStrength * uFade * edge;
+@@ -251,6 +263,7 @@
+     uniform vec2 uCoarseOff, uCoarseScale;
+     uniform sampler2D uDetail, uRamp;
+     ${GLSL_RELIEF}
++    ${GLSL_BIOME}
+     out vec4 o;
+     void main() {
+       float z = vZ; if (z < 0.0) discard;
+@@ -260,7 +273,7 @@
+       float sh = mix(hs.y, texture(uDetail, vUV).r, uMix);
+       float shade = mix(1.0, 0.70, pow(1.0 - z, 2.2));
+       float t = sqrt(clamp(max(hs.x, 0.0) / 6000.0, 0.0, 1.0));
+-      vec3 tint = texture(uRamp, vec2(t * (255.0 / 256.0) + 0.5 / 256.0, 0.5)).rgb;
++      vec3 tint = bioTint(normalize(vWorld), texture(uRamp, vec2(t * (255.0 / 256.0) + 0.5 / 256.0, 0.5)).rgb);
+       vec3 c = tint * (0.35 + 0.95 * sh) * shade;      // the land branch of FS_RELIEF with the finer shade
+       float a = uStrength * uFade * edge;
+       o = vec4(c * a, a);
+@@ -544,6 +557,20 @@
+     const still = { fbo: null, tex: null, rb: null, scratch: null, scratchTex: null, scratchRb: null, w: 0, h: 0, key: "", lastKey: "", on: true, reused: 0, rendered: 0 };   // the still cache: the base while the view does not move
+     const cover = { fbo: null, tex: null, none: null, w: 0, h: 0, on: true };   // the presences' cover for the empty-land darkening (FS_DIM): an R8 target at the canvas's size, made on first use; `none` a 1 × 1 zero texture bound when no presence is on screen
+     let ramp = null, rampTex = null;
++    let bio = null, bioTex = null;   // BIOME TRIAL: { rgba, w, h, box: [lon0, lat1, dlon, dlat] }
++    function uploadBio() {
++      if (!bio) return; if (!bioTex) bioTex = gl.createTexture();
++      gl.bindTexture(gl.TEXTURE_2D, bioTex);
++      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, bio.w, bio.h, 0, gl.RGBA, gl.UNSIGNED_BYTE, bio.rgba);
++      gl.generateMipmap(gl.TEXTURE_2D);
++      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
++      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
++    }
++    function bindBio(P) {
++      const on = !!(bio && bioTex && debug.biome);
++      gl.uniform1f(P.u.uBioOn, on ? 1 : 0);
++      if (on) { gl.activeTexture(gl.TEXTURE5); gl.bindTexture(gl.TEXTURE_2D, bioTex); gl.uniform1i(P.u.uBio, 5); gl.uniform4f(P.u.uBioBox, bio.box[0], bio.box[1], bio.box[2], bio.box[3]); }
++    }
+     let palette = { ocean: [0.70, 0.92, 1.0], land: [0.9, 0.9, 0.92], coast: [0.55, 0.55, 0.6], border: [0.45, 0.45, 0.5], admin1: [0.6, 0.6, 0.66], river: [0.3, 0.55, 0.8], lake: [0.70, 0.92, 1.0], lakeShore: [0.55, 0.55, 0.6], rim: [0.5, 0.5, 0.55], halo: [0.6, 0.65, 0.9], grat: [0.2, 0.2, 0.3], selected: [0.95, 0.75, 0.3] };
+     let prog = null, styleTex = null, emptyVao = null, idFbo = null, idTex = null, lost = false;
+     /* THE PERSONAL ATLAS'S PRESENT DAY (2026-10-18; the owner: modern countries are states like any other): `personal` = { keep: a byte a core face (1 = the reader's), arcMask: a byte an arc (1 = a face of the
+@@ -586,7 +613,7 @@
+     const landChanges = new Map();   // id → { data, gpu } (the dated land-change layer, 2026-10-18)
+     const stats = { frames: 0, lastMs: 0, draws: 0, historyTriangles: 0, historySegments: 0, historyFaces: 0, trianglesDrawn: 0, segmentsDrawn: 0, riverSegments: 0, lakeSegments: 0, lakeTriangles: 0, lakeCulled: 0, lakeSegCulled: 0, reliefPatches: 0, visibleAngle: 0, tilesDrawn: 0, parentsDrawn: 0, waterTilesDrawn: 0, level: 0, coreLevel: -1, waterLevel: -1, restores: 0, reliefL0: -1, gpuBytes: 0, gpuTextureBytes: 0 };   // gpuBytes: every buffer and texture uploaded and not yet deleted (Phase 1d's memory session reads it)
+     const onRestore = typeof opts.onRestore === "function" ? opts.onRestore : null;
+-    const debug = { sphere: true, faces: true, arcs: true, water: true, relief: true, detail: true, cull: true };   // toggles for the perf suite's breakdown; always on in use
++    const debug = { sphere: true, faces: true, arcs: true, water: true, relief: true, detail: true, cull: true, biome: true };   // toggles for the perf suite's breakdown; always on in use
+ 
+     function setup() {
+       lines.fbo = null; lines.tex = null; lines.rb = null; lines.key = "";   // a restored context rebuilds the line layer
+@@ -595,7 +622,7 @@
+       prog = { blit: compile(gl, VS_BLIT, FS_BLIT, "blit"), sphere: compile(gl, VS_SPHERE, FS_SPHERE, "sphere"), face: compile(gl, VS_FACE, FS_FACE, "face"), presence: compile(gl, VS_PRES, FS_PRES, "presence"), extent: compile(gl, VS_FACE, FS_EXTENT, "extent"), arc: compile(gl, VS_ARC, FS_ARC, "arc"), reliefL0: compile(gl, VS_SPHERE, FS_RELIEF, "relief"), reliefPatch: compile(gl, VS_PATCH, FS_RELIEF, "relief patch"), reliefDetail: compile(gl, VS_PATCH, FS_DETAIL, "relief detail"), dim: compile(gl, VS_BLIT, FS_DIM, "dim") };
+       emptyVao = gl.createVertexArray();
+       styleTex = gl.createTexture(); tintTex = gl.createTexture(); keepTex = gl.createTexture(); maskTex = gl.createTexture();
+-      rampTex = gl.createTexture();
++      rampTex = gl.createTexture(); bioTex = null; if (bio) uploadBio();
+       idTex = gl.createTexture();
+       gl.bindTexture(gl.TEXTURE_2D, idTex);
+       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+@@ -884,6 +911,7 @@
+       gl.uniform3fv(P.u.uOcean, palette.ocean); gl.uniform3fv(P.u.uRim, palette.rim); gl.uniform3fv(P.u.uGrat, palette.grat); gl.uniform1f(P.u.uGratOn, view.graticule ? 1 : 0);
+       gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D, Rl.gpu.tex); gl.uniform1i(P.u.uRelief, 2); gl.uniform2f(P.u.uReliefSize, Rl.w, Rl.h);
+       gl.activeTexture(gl.TEXTURE3); gl.bindTexture(gl.TEXTURE_2D, rampTex); gl.uniform1i(P.u.uRamp, 3);
++      bindBio(P);
+       if (Rl.tile) { gl.bindVertexArray(Rl.gpu.ext.vao); gl.drawElements(gl.TRIANGLES, Rl.gpu.ext.count, gl.UNSIGNED_SHORT, 0); gl.bindVertexArray(null); }
+       else { gl.bindVertexArray(emptyVao); gl.drawArrays(gl.TRIANGLES, 0, 6); }
+       stats.draws++;
+@@ -904,6 +932,7 @@
+       gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D, Rl.gpu.tex); gl.uniform1i(P.u.uRelief, 2); gl.uniform2f(P.u.uReliefSize, Rl.w, Rl.h);
+       gl.activeTexture(gl.TEXTURE3); gl.bindTexture(gl.TEXTURE_2D, rampTex); gl.uniform1i(P.u.uRamp, 3);
+       gl.activeTexture(gl.TEXTURE4); gl.bindTexture(gl.TEXTURE_2D, Dl.gpu.tex); gl.uniform1i(P.u.uDetail, 4);
++      bindBio(P);
+       gl.bindVertexArray(Dl.gpu.ext.vao); gl.drawElements(gl.TRIANGLES, Dl.gpu.ext.count, gl.UNSIGNED_SHORT, 0); gl.bindVertexArray(null);
+       gl.activeTexture(gl.TEXTURE0);
+       stats.draws++;
+@@ -1439,6 +1468,7 @@
+       reliefLoaded(key) { const r = relief.get(key); return !!(r && r.gpu); },
+       reliefCount() { return relief.size; },
+       setRamp(bytes) { dataGen++; ramp = bytes; if (!lost) uploadRamp(); },
++      setBiome(b) { dataGen++; bio = b; if (!lost) uploadBio(); },   // BIOME TRIAL
+       /* Phase 2a: the step topology */
+       setHistorySegs() {},   // 2b: the borders travel with each face's mesh; nothing per level
+       historySegsLoaded() { return true; },
+diff --git a/atlas/atlas.js b/atlas/atlas.js
+index 0e991a81..a2825e7f 100644
+--- a/atlas/atlas.js
++++ b/atlas/atlas.js
+@@ -491,6 +491,35 @@
+     let palette = readPalette();
+     R.setPalette(palette);
+     R.setRamp(buildRamp());
++    /* BIOME TRIAL (2026-12-05, uncommitted; .claude/atlas-build/trial-biomes/): localStorage folio.atlas.biomeTrial = a palette name
++       loads a class raster and tints the land inside its box per palette, light or dark by the theme */
++    const biomeTrial = { name: null, cls: null, meta: null, pals: null };
++    function biomeApply() {
++      const T = biomeTrial; if (!T.cls || !R.setBiome) return;
++      if (!T.name) { R.setBiome(null); invalidate(); return; }
++      const lut = T.pals.palettes[T.name][themeTokens().dark ? "dark" : "light"].map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)));
++      const n = T.meta.w * T.meta.h, rgba = new Uint8Array(n * 4);
++      for (let i = 0; i < n; i++) { const v = T.cls[i * 4]; if (!v || !lut[v]) continue; const c = lut[v], o = i * 4; rgba[o] = c[0]; rgba[o + 1] = c[1]; rgba[o + 2] = c[2]; rgba[o + 3] = 255; }
++      R.setBiome({ rgba, w: T.meta.w, h: T.meta.h, box: [T.meta.lon0, T.meta.lat1, T.meta.lon1 - T.meta.lon0, T.meta.lat1 - T.meta.lat0] });
++      invalidate();
++    }
++    async function biomeLoad(name) {
++      const T = biomeTrial; T.name = name || null;
++      if (!T.cls) {
++        T.meta = await (await fetch("atlas/data/biome-trial/classes.json")).json();
++        T.pals = await (await fetch("atlas/data/biome-trial/palettes.json")).json();
++        const bm = await createImageBitmap(await (await fetch("atlas/data/biome-trial/classes.png")).blob(), { colorSpaceConversion: "none", premultiplyAlpha: "none" });
++        const cv = new OffscreenCanvas(bm.width, bm.height), cx = cv.getContext("2d", { colorSpace: "srgb" }); cx.drawImage(bm, 0, 0);
++        T.cls = cx.getImageData(0, 0, bm.width, bm.height).data;
++      }
++      biomeApply();
++    }
++    if (!opts.embed) {
++      window.__biomeTrial = { load: biomeLoad, apply: biomeApply, state: biomeTrial };
++      let want = null; try { want = localStorage.getItem("folio.atlas.biomeTrial"); } catch (e) {}
++      if (want) biomeLoad(want).catch((e) => console.warn("biome trial", e));
++      new MutationObserver(() => biomeApply()).observe(document.body, { attributes: true, attributeFilter: ["class", "data-theme"] });
++    }
+ 
+     /* ---------- view and layers ---------- */
+     /* PHASE 4 — THE EMBEDDED MODE (docs/atlas-v2-design.md §7 "Phase 4 — as built"; atlas/atlas-embed.js drives it). `opts.embed` mounts the very same controller as a HEADLESS HUB for the card windows

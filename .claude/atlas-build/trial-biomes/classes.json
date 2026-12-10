@@ -1,0 +1,35 @@
+{
+ "lon0": -20,
+ "lon1": 50,
+ "lat0": 25,
+ "lat1": 50,
+ "w": 7000,
+ "h": 2500,
+ "step": 0.01,
+ "ecoregions": {
+  "12 Mediterranean Forests, Woodlands & Scrub": 22,
+  "5 Temperate Conifer Forests": 5,
+  "4 Temperate Broadleaf & Mixed Forests": 21,
+  "13 Deserts & Xeric Shrublands": 19,
+  "8 Temperate Grasslands, Savannas & Shrublands": 4,
+  "11 N/A": 1,
+  "14 Mangroves": 2,
+  "10 Montane Grasslands & Shrublands": 1,
+  "9 Flooded Grasslands & Savannas": 3
+ },
+ "glacierPolygons": 40,
+ "dilated": 533833,
+ "histogram": {
+  "0": 5914152,
+  "4": 2746025,
+  "5": 473043,
+  "8": 1185917,
+  "9": 125468,
+  "10": 6022,
+  "12": 2432654,
+  "13": 4607043,
+  "14": 818,
+  "15": 8858
+ },
+ "bytes": 147810
+}

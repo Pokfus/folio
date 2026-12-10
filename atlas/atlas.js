@@ -100,6 +100,16 @@
   const RELIEF_DETAIL_FULL_KM_PER_PX = 1.5;  // …and their shade has replaced L1's at this zoom (a linear fade between: no pop)
   const RELIEF_DETAIL_MAX = 40;              // a view needing more 2.5° tiles than this takes none (each is 0.5 MB on the GPU)
   const RELIEF_DETAIL_CACHE = 56;            // resident detail tiles (about 27 MB of GPU memory at most)
+  /* THE BIOMES (2026-12-05; build-biomes.js, docs/atlas.md §2 "Biomes"): the land's colour by biome in place of the height ramp, on by default,
+     with or without the relief (without it the tint is flat). The whole-world sheet is fetched once the layer is on; the 10° tiles at 0.01° below
+     BIOME_KM_PER_PX for the tiles in view while they are few enough. The colours are the trial's palette A "sage" (trial-biomes/README.md), one
+     set by day and one at night, index = class (1–14 RESOLVE's biomes, 15 permanent ice, 16 rock and ice); hex like every theme colour. */
+  const BIOME_KM_PER_PX = 4;                 // the 10° tiles are wanted below this (B0's 9.8 km texel is under 2.5 px here)
+  const BIOME_TILE_MAX = 28, BIOME_CACHE = 28;   // 1 MB of texture each, in atlas-gl.js's 32-layer array
+  const BIOME_PALETTE = {
+    light: ["#ffffff", "#a9c99a", "#c9d29c", "#b3c79c", "#c4d3a8", "#aec4a0", "#b7c6aa", "#dcd6a0", "#dfdcb0", "#cbd89a", "#d2cfb4", "#d6d8cc", "#d3d4a6", "#ece0bf", "#a8c4b0", "#f8fbfd", "#e4e4e2"],
+    dark: ["#000000", "#334a30", "#48492f", "#3a4734", "#3d4a33", "#344535", "#39443a", "#55502f", "#545137", "#46512e", "#4a4839", "#47483f", "#4a4a30", "#5a4f38", "#2f4337", "#9aa4ab", "#6a6a68"],
+  };
   const LAYERS_KEY = "folio_atlas2_layers_v2";   // v2 (Phase 1c): the legend's fields replace the layers control's
   const PERF_KEY = "folio_atlas2_perf";           // Phase 2a: the About sheet's "Show frame statistics" switch
   /* TIME (Phase 2a; docs/atlas-v2-design.md §2.4, §7 "Phase 2a — as built"). The rail runs from 10,000 BCE to today, piecewise
@@ -168,10 +178,11 @@
     { id: "country-l", face: "atlas", size: 17, weight: 700, caps: true, small: 1, track: 1 },
     { id: "country-m", face: "atlas", size: 13.6, weight: 700, caps: true, small: 1, track: 0.8 },
     { id: "country-s", face: "atlas", size: 11.2, weight: 700, caps: true, small: 1, track: 0.66 },
-    { id: "admin1", face: "atlas", size: 10.5, weight: 600, caps: true, small: 1, track: 0.8 },
+    { id: "admin1", face: "atlas", size: 8.6, weight: 600, caps: true, small: 1, track: 0.6 },   // a province's or state's name is clearly smaller than the smallest country's (2026-12-05, on request: was 10.5 against 11.2)
     { id: "capital", face: "sans", size: 12.5, weight: 700, caps: false, track: 0 },
     { id: "city", face: "sans", size: 11.5, weight: 600, caps: false, track: 0 },
     { id: "town", face: "sans", size: 10, weight: 500, caps: false, track: 0 },
+    { id: "battle", face: "sans", size: 11.5, weight: 700, caps: false, track: 0 },   // a battle's name in its own year (2026-12-05): bold, beside the large saltire
     { id: "water-l", face: "atlas", size: 17, weight: 500, italic: true, caps: false, track: 1.2 },
     { id: "water-m", face: "atlas", size: 13.5, weight: 500, italic: true, caps: false, track: 1 },
     { id: "water-s", face: "atlas", size: 12, weight: 500, italic: true, caps: false, track: 0.6 },
@@ -286,7 +297,7 @@
   }
   // the legend (Phase 1c): borders, provinces, the three name groups, cities, rivers, lakes, relief with its
   // strength, graticule, label density — remembered per reader, behind try/catch like every localStorage read
-  const DEFAULT_LAYERS = { borders: true, provinces: true, countries: true, places: true, physical: true, cities: true, rivers: true, lakes: true, relief: false, strength: 0.7, graticule: false, density: "normal", peoples: "linked" };
+  const DEFAULT_LAYERS = { borders: true, provinces: true, countries: true, places: true, physical: true, cities: true, rivers: true, lakes: true, relief: false, strength: 0.7, graticule: false, density: "normal", peoples: "linked", biomes: true };
   function loadLayers() {
     try { const v = JSON.parse(localStorage.getItem(LAYERS_KEY) || "null"); if (v && typeof v === "object") { const o = Object.assign({}, DEFAULT_LAYERS, v); if (!/^(sparse|normal|dense)$/.test(o.density)) o.density = "normal"; if (!/^(off|linked|all)$/.test(o.peoples)) o.peoples = "linked"; delete o.wars; delete o.fronts; return o; } } catch (e) {}   /* 2026-10-19: wars left the Atlas page: a saved Wars or front-line choice is dropped */
     return Object.assign({}, DEFAULT_LAYERS);
@@ -302,7 +313,7 @@
      worker, so a warm first window is a read and a draw. The revision is a hash of everything that shapes that output (atlas-worker.js, atlas-format.js, vendor/earcut.js and topology.bin's build id);
      `.claude/atlas-build/check-core-cache.js` fails CI when it lags and `--install` rewrites it. A stale or unreadable cache is ignored, never an error; the worker's own `meta` replaces the cached header
      if its build id differs. Since Oct 2026 the Atlas page uses it as well, for its FIRST FRAME ONLY: it is still `ready` when every level has arrived from the worker, but the coarse globe no longer waits for the file. */
-  const CORE_CACHE_REV = "78faa6065a:9bde0dc16ffce93f";
+  const CORE_CACHE_REV = "6b8ca638ac:9bde0dc16ffce93f";
   const idbOpen = () => new Promise((res, rej) => { try { const r = indexedDB.open("folio-atlas2", 1); r.onupgradeneeded = () => r.result.createObjectStore("core"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); r.onblocked = () => rej(new Error("blocked")); } catch (e) { rej(e); } });
   const idbGet = (key) => idbOpen().then((db) => new Promise((res, rej) => { const q = db.transaction("core").objectStore("core").get(key); q.onsuccess = () => { db.close(); res(q.result || null); }; q.onerror = () => { db.close(); rej(q.error); }; }));
   const idbPut = (key, val) => idbOpen().then((db) => new Promise((res, rej) => { const t = db.transaction("core", "readwrite"); t.objectStore("core").put(val, key); t.oncomplete = () => { db.close(); res(true); }; t.onerror = () => { db.close(); rej(t.error); }; t.onabort = () => { db.close(); rej(t.error); }; }));
@@ -315,6 +326,7 @@
     const waterTileUrl = opts.waterTileUrl || "atlas/data/water/";
     const reliefUrl = opts.reliefUrl || "atlas/data/relief/";
     const reliefDetailUrl = opts.reliefDetailUrl || "atlas/data/relief-detail/";
+    const biomeUrl = opts.biomeUrl || "atlas/data/biomes/";
     const gazetteerUrl = opts.gazetteerUrl || "atlas/data/gazetteer.js";
     const H = opts.host || {};
     const studyPanel = H.study && root.AtlasStudy ? `
@@ -375,6 +387,7 @@
             <label><input type="checkbox" data-layer="cities"> Cities</label>
             <label><input type="checkbox" data-layer="rivers"> Rivers</label>
             <label><input type="checkbox" data-layer="lakes"> Lakes</label>
+            <label><input type="checkbox" data-layer="biomes"> Biomes</label>
             <label><input type="checkbox" data-layer="relief"> Relief</label>
             <label class="atlas2-strength"><span>Strength</span><input type="range" data-layer="strength" min="0.2" max="1" step="0.05" aria-label="Relief strength"></label>
             <label><input type="checkbox" data-layer="graticule"> Graticule</label>
@@ -409,7 +422,7 @@
             <div class="atlas2-sheet-head"><strong id="atlas2-about-title">About this map</strong><button type="button" class="atlas2-sheet-close atlas2-about-close" aria-label="Close">×</button></div>
             <p class="atlas2-about-p atlas2-about-use"><b>Folio’s Atlas.</b> Drag the globe, scroll or pinch to zoom, and tap any place for its card — a country’s story, a battle, a city, a people. The <b>year rail</b> along the bottom takes you back through the states the cards teach, as they stood. The switch at the top left — on a phone, under the menu button at the top right — chooses between the plain <b>Map</b>, <b>your atlas</b> (the places on the cards you have studied) and the <b>full atlas</b> (every place any card is about); a place card lists its cards. Search (the magnifier on a phone) finds places, rivers, battles and states of any age. The same globe draws the maps on the cards and plays Find it.</p>
             <p class="atlas2-about-p">The present-day earth from open data: coastlines from OpenStreetMap, borders and places from Natural Earth, lakes from HydroLAKES, relief from ETOPO 2022, names checked against Wikidata. <a class="atlas2-about-credits" href="#credits">Sources and credits</a> lists every source with its licence.</p>
-            <p class="atlas2-about-p atlas2-about-history">The years before today draw <b>the states Folio’s cards teach</b> — their borders from Cliopatria (Seshat), conflated onto today’s coast — not every state of the period: plain land in a past year is a state no card covers yet, or one the source does not draw.</p>
+            <p class="atlas2-about-p atlas2-about-history">The years before today draw <b>the states Folio’s cards teach</b> and some others of their time that no card covers yet — their borders from Cliopatria (Seshat), conflated onto today’s coast — not every state of the period: plain land in a past year is a state not drawn yet, or one the source does not draw. A year shows the borders as they stood on <b>31 December</b> of that year.</p>
             <p class="atlas2-about-p atlas2-about-caution">Every border and coastline here is a reconstruction from those sources, drawn at the resolution each allows and as it stood on the day it was retrieved; a border is a guide to where a boundary runs, not a judgement on where it lies.</p>
             <dl class="atlas2-keys-help" aria-label="Keyboard">
               <div><dt>Drag, arrow keys</dt><dd>turn the globe (Shift: faster)</dd></div>
@@ -499,8 +512,8 @@
        the canvas into the window's own 2D canvas, so any number of windows share one WebGL context. */
     const EMBED = !!opts.embed;
     let embedHook = null;   // atlas-embed.js: told when a tile, a water level or the history has arrived (the hub has no frame loop of its own)
-    const layers = EMBED ? Object.assign({}, DEFAULT_LAYERS, { countries: false, places: false, physical: false, cities: false, relief: false, graticule: false, rivers: false, lakes: false, peoples: "off" }, opts.layers || {}) : loadLayers();
-    const view = { history: null, lon: H.home && isFinite(H.home.lon) ? H.home.lon : 10, lat: H.home && isFinite(H.home.lat) ? H.home.lat : 20, zoom: 1, graticule: layers.graticule, level: 0, admin1: false, borders: layers.borders, kmpp: 24, tiles: [], parents: [], waterTiles: [], rivers: layers.rivers, lakes: layers.lakes, smoothRivers: false, landChanges: [], relief: { on: layers.relief, strength: layers.strength, fade: 1, tiles: [], detail: [], detailMix: 0 }, radius: 100, cx: 0, cy: 0, rot: new Float32Array(9) };
+    const layers = EMBED ? Object.assign({}, DEFAULT_LAYERS, { countries: false, places: false, physical: false, cities: false, relief: false, graticule: false, rivers: false, lakes: false, peoples: "off", biomes: false }, opts.layers || {}) : loadLayers();
+    const view = { history: null, lon: H.home && isFinite(H.home.lon) ? H.home.lon : 10, lat: H.home && isFinite(H.home.lat) ? H.home.lat : 20, zoom: 1, graticule: layers.graticule, level: 0, admin1: false, borders: layers.borders, kmpp: 24, tiles: [], parents: [], waterTiles: [], rivers: layers.rivers, lakes: layers.lakes, smoothRivers: false, landChanges: [], relief: { on: layers.relief, strength: layers.strength, fade: 1, tiles: [], detail: [], detailMix: 0 }, biome: { on: false, tiles: [] }, radius: 100, cx: 0, cy: 0, rot: new Float32Array(9) };
     let cssW = 0, cssH = 0, base = 100, dprNow = 1;
     /* ADAPTIVE DEGRADATION DURING A GESTURE (Phase 1d). The owner's gate holds every frame of a gesture to 100 ms, and on
        a slow GPU a full-screen frame does not fit it: on software GL the globe costs 100–130 ms at full resolution (fill
@@ -747,6 +760,41 @@
       },
       wanted: () => new Set(view.relief.detail), cacheSize: RELIEF_DETAIL_CACHE, drop: (k) => R.dropReliefDetail(k),
     });
+    /* the biomes (2026-12-05): biomes.json, then B0.png; the 10° tiles one grey PNG each, uploaded as they are (atlas-gl.js setBiomeTile) */
+    let biomeIndex = null, biomeStarted = false, biomeFailed = false, biomeB0 = false;
+    const biomeTiles = TileLoader({
+      fetch: (key, ac) => fetch(biomeUrl + "tiles/" + key.slice(2) + ".png", ac ? { signal: ac.signal } : undefined).then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return res.blob(); })
+        .then((blob) => createImageBitmap(blob, { colorSpaceConversion: "none", premultiplyAlpha: "none" }).then((bitmap) => ({ bitmap, bytes: blob.size }))),
+      toWorker: (key, p) => {   // no worker: the bitmap goes to the GPU as it is
+        const [x, y] = key.slice(2).split("-").map(Number);
+        bracket(() => R.setBiomeTile(key, { bitmap: p.bitmap, x, y }), "biomeTile");
+        try { p.bitmap.close(); } catch (e) {}
+        biomeTiles.arrived(key, {});
+      },
+      wanted: () => new Set(view.biome.tiles), cacheSize: BIOME_CACHE, drop: (k) => R.dropBiomeTile(k),
+    });
+    function biomePalette() {
+      const hex = BIOME_PALETTE[themeTokens().dark ? "dark" : "light"], out = new Uint8Array(hex.length * 3);
+      hex.forEach((h, i) => { out[3 * i] = parseInt(h.slice(1, 3), 16); out[3 * i + 1] = parseInt(h.slice(3, 5), 16); out[3 * i + 2] = parseInt(h.slice(5, 7), 16); });
+      return out;
+    }
+    function loadBiomeB0() {
+      biomeB0 = true;
+      fetch(biomeUrl + biomeIndex.b0.file).then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return res.blob(); })
+        .then((blob) => createImageBitmap(blob, { colorSpaceConversion: "none", premultiplyAlpha: "none" }))
+        .then((bm) => { if (disposed) return; bracket(() => R.setBiomeB0({ bitmap: bm, w: bm.width, h: bm.height }), "biomeB0"); try { bm.close(); } catch (e) {} invalidate(); })
+        .catch(() => { biomeFailed = true; invalidate(); });
+    }
+    function startBiome() {
+      biomeStarted = true;
+      if (STATIC2D || FILE || !R.setBiomeB0 || typeof createImageBitmap !== "function") { biomeFailed = true; return; }   // the still view and a file:// page draw no biomes (the relief's two rules)
+      R.setBiomePalette(biomePalette());
+      fetch(biomeUrl + "biomes.json").then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return res.json(); }).then((idx) => {
+        if (disposed) return;
+        biomeIndex = { b0: idx.b0, cols: idx.tiles.cols, rows: idx.tiles.rows, present: new Set(idx.tiles.list.map((t) => t.key)) };
+        loadBiomeB0(); invalidate();
+      }).catch(() => { biomeFailed = true; invalidate(); });
+    }
     function reliefTileOf(key) { const lv = reliefIndex.levels.find((l) => l.level === Number(key.split(":")[0])); const [x, y] = key.split(":")[1].split("-").map(Number); const cols = lv.cols, rows = lv.rows; return { lon0: -180 + 360 * x / cols, lon1: -180 + 360 * (x + 1) / cols, lat0: 90 - 180 * (y + 1) / rows, lat1: 90 - 180 * y / rows }; }
     // relief tiles are indexed north-down (row 0 at 90° N) in relief.json; the grid helper counts rows from the south
     function reliefKeysFor(level) {
@@ -847,7 +895,7 @@
       view.admin1 = layers.provinces && k < (EMBED && layers.admin1Max ? layers.admin1Max : ADMIN1_KM_PER_PX) && (time.present || !!view.admin1Box);   // a card window shows a state's neighbours at its opening zoom (atlas-embed.js sets admin1Max)
       if (!EMBED && view.admin1 && !adm1.started && overAdmin1File()) ensureAdmin1();   // step 3: the page's Provinces lines over a country of admin1.bin fetch it (once)
       view.admin1Layer = view.admin1Box ? null : adm1Draw(k);   // the lazy admin-1 slot (none under a window's admin-1 box: its lines are the box's alone) (docs/atlas-v2-admin1-layer.md §3.2): null until a window, the Provinces lines or the Personal Atlas ask for it
-      view.history = time.view; view.historyLevel = histLevelNow(); if (view.history) { view.history.strokePx = view.level >= 3 ? (LOD_M_RESIDENT[2] / 1000) / k * 2 : 0; view.history.dim = !EMBED && !STATIC2D && !time.present && time.hist && time.hist.ready ? (personalOnly() ? HIST_DIM : HIST_DIM_MAP) : 0; }   // 2026-10-25: Personal only — on Map and Full the empty land was mostly the source's gaps (Tibet and Indochina in 1943, notches in Italy), read as missing patches
+      view.history = time.view; view.historyLevel = histLevelNow(); if (view.history) { view.history.strokePx = view.level >= 3 ? (LOD_M_RESIDENT[2] / 1000) / k * 2 : 0; view.history.dim = !STATIC2D && !time.present && time.hist && time.hist.ready && (!EMBED || time.spot.dim) ? (!EMBED && personalOnly() ? HIST_DIM : HIST_DIM_MAP) : 0; }   // 2026-12-06 (the owner: "make the atlas window maps pale/dark like the atlas page"): a card or glossary window of a past year darkens its empty land as Map and Full do (`time.spot.dim`, atlas-embed.js setSpot) — never a game's board   // 2026-10-25: Personal only — on Map and Full the empty land was mostly the source's gaps (Tibet and Indochina in 1943, notches in Italy), read as missing patches
       view.landDim = !EMBED && time.present && ppKey ? HIST_DIM : 0;   // the Personal Atlas's present day: the countries the reader has not met, darker (refreshPersonalPresent)   // the coast stroke at the tile zooms: the resident level's tolerance, both sides; the empty-land darkening in a past year, the Atlas page only (atlas-gl.js drawHistoryDim)
       view.borders = layers.borders;
       const box = view.level >= 3 || (view.relief.on && k < RELIEF_L1_KM_PER_PX) ? viewBox() : null;
@@ -884,6 +932,14 @@
           view.relief.detail = keys.map((x) => "d:" + x); detailTiles.want(view.relief.detail);
           view.relief.detailMix = Math.max(0, Math.min(1, (RELIEF_DETAIL_KM_PER_PX - k) / (RELIEF_DETAIL_KM_PER_PX - RELIEF_DETAIL_FULL_KM_PER_PX)));
         }
+      }
+      // the biomes (2026-12-05): off during a stage-2 gesture with the relief (one full-disc pass fewer on a slow GPU); the tiles below BIOME_KM_PER_PX
+      view.biome.on = !!layers.biomes && !bias && !STATIC2D && !FILE;
+      if (layers.biomes && !biomeStarted && topologyIn) startBiome();
+      view.biome.tiles = [];
+      if (view.biome.on && biomeIndex && k < BIOME_KM_PER_PX) {
+        const keys = cellsFor(biomeIndex.cols, biomeIndex.rows, biomeIndex.present, box || viewBox());
+        if (keys.length <= BIOME_TILE_MAX) { view.biome.tiles = keys.map((x) => "b:" + x); biomeTiles.want(view.biome.tiles); }
       }
       stats.level = view.level;
       refreshOnScreen();   // with the rotation and the level of THIS view (the change years, [ ] and the "no states" note follow the view)
@@ -923,7 +979,8 @@
     /* ---------- the legend (Phase 1c; the layers control until then) ---------- */
     const inputs = {}; sheet.querySelectorAll("[data-layer]").forEach((i) => { const k = i.getAttribute("data-layer"); if (k === "density" || k === "peoples") (inputs[k] = inputs[k] || []).push(i); else inputs[k] = i; });
     function reflectLayers() {
-      for (const k of ["borders", "provinces", "countries", "places", "physical", "cities", "rivers", "lakes", "relief", "graticule"]) inputs[k].checked = !!layers[k];
+      for (const k of ["borders", "provinces", "countries", "places", "physical", "cities", "rivers", "lakes", "relief", "graticule", "biomes"]) inputs[k].checked = !!layers[k];
+      inputs.biomes.disabled = STATIC2D || FILE;   // the still view and a file:// page draw no biomes
       inputs.strength.value = String(layers.strength); inputs.strength.disabled = !layers.relief || STATIC2D || FILE;
       inputs.relief.disabled = STATIC2D || FILE;   // the still view and a file:// page have no relief (the note in the sheet says why)
       for (const r of inputs.density) r.checked = r.value === layers.density;
@@ -1111,6 +1168,7 @@
       if (!sheet.hidden && sheet.contains(e.target)) { openSheet(false); (PHONE ? menuRows.layers : layersBtn).focus({ preventScroll: true }); return; }   // then the legend, focus back on its button
       if (menuOpen) { showMenu(false); return; }                                            // then the phone's menu
       const inCard = cardEl.contains(e.target);
+      if (inCard && cardOpen) { closeCard(); invalidate(); return; }   // Escape in the card shuts the card only; the selection stays (2026-12-05)
       clearSelection();                                   // closeCard sends focus back to the card's opener
       if (!inCard) canvas.focus({ preventScroll: true });
     });
@@ -1215,7 +1273,8 @@
     /* a restored GL context (Phase 1c): the renderer dropped everything; the worker sends the resident levels
        again from the files it kept, the loaders fetch their tiles again, relief is asked for again */
     function restoreAfterLoss() {
-      landTiles.reset(); waterTiles.reset(); reliefTiles.reset(); detailTiles.reset();
+      landTiles.reset(); waterTiles.reset(); reliefTiles.reset(); detailTiles.reset(); biomeTiles.reset();
+      if (biomeIndex && R.setBiomePalette) { R.setBiomePalette(biomePalette()); loadBiomeB0(); }   // the lost context took the class textures
       time.resident.clear(); time.lru.length = 0; time.wanted.clear();
       postToWorker({ type: "rebuild" });
       if (layers.relief && reliefIndex) reliefTiles.want(["0"]);
@@ -1574,6 +1633,8 @@
       for (const [, l] of time.stepsOf) l.sort((a, b) => a[0] - b[0]);
       time.isFront = H.entities.map((e) => e.kind === "front"); time.frontEnts = []; time.isFront.forEach((b, i) => { if (b) time.frontEnts.push(i); }); time.fronts = H.fronts || null; time.frontPlates = (H.fronts && H.fronts.plates) || []; time.isExt = H.entities.map((e) => e.kind === "extent"); time.isPres = H.entities.map((e) => e.kind === "people" || e.kind === "culture" || e.kind === "extent"); time.presEnts = []; time.isPres.forEach((b, i) => { if (b) time.presEnts.push(i); });
       time.linkedIds = new Set(H.entities.filter((e) => (e.kind === "people" || e.kind === "culture") && (e.cards || []).length).map((e) => e.id));
+      // the states no card links (2026-12-05; history.bin `unlinked`): drawn and selectable on Map and Full — study.js `tappableSet` — never on the Personal Atlas (`aliveShown`: no card, no flag)
+      time.unlinkedIds = H.entities.filter((e) => e.unlinked).map((e) => e.id); if (SU && AS && ST.ready) ST.tappable = AS.tappableSet(ST.idx, ST.mode, ST.flags, time.unlinkedIds);
       // synthetic rows so the labels, the stack and the card know these places
       H.entities.forEach((e, i) => {
         const steps = time.stepsOf.get(i) || [];
@@ -1649,7 +1710,7 @@
     /* EVERY MAP (2026-12-04, third pass; the owner: "no maps or atlas should be left out — the minigames and all atlas windows"): the hub's windows and games fill too.
        `time.spot` is set per window draw by atlas-embed.js (`setSpot`): `grey` when the window shades something (its other states and countries turn grey, as the page's
        do round a selection; Find it and How far? keep the full colours), `present` when it draws no past year (today's countries take their slots) */
-    time.spot = { grey: false, present: true };
+    time.spot = { grey: false, present: true, dim: false };
     const pageFill = () => !time.gameMask && !spotOff;
     const slotRGB = (i) => { const k = slotOf(i); return k < 0 ? null : root.AtlasGL.hex2rgb((histDark ? SLOT_NIGHT : SLOT_DAY)[k]); };
     /* ONE GREY (2026-12-05, the owner: "when states are greyed out, they all have the same shade of grey"): the grey was each slot's own luminance, so the five slots gave five
@@ -1693,7 +1754,9 @@
        reader's. The Map and the Full Atlas draw every state of the year, as before. The Atlas page only: a card window and Find it have no reader. */
     const personalOnly = () => !EMBED && !!SU && ST.ready && ST.mode === "personal";
     const entMine = (i) => { const e = time.ents[i]; if (!e) return false; if (ST.flags.get(e.id) === 2) return true; return Array.isArray(e.partners) && e.partners.some((id) => ST.flags.get(id) === 2); };
-    function aliveShown(y) { const all = aliveAt(y); return personalOnly() ? all.filter((a) => entMine(a.ent)) : all; }
+    /* AN UNLINKED STATE (2026-12-05; history.bin `unlinked`, .claude/atlas-build/unlinked-series.json) is the Atlas PAGE's, on the Map and in the Full Atlas only: a hub —
+       the card windows, Find it, the glossary's window — never draws or names one (the war slices do not carry them either), and Personal never does (no card, so no flag) */
+    function aliveShown(y) { const all = aliveAt(y); if (EMBED) return time.unlinkedIds && time.unlinkedIds.length ? all.filter((a) => !time.ents[a.ent].unlinked) : all; return personalOnly() ? all.filter((a) => entMine(a.ent)) : all; }
     /* THE PERSONAL ATLAS'S PRESENT DAY (2026-10-18; the owner: "modern countries are states like any other"). The present-day country and admin-1 faces follow the same rule as a past year's states: a face
        is drawn plain only if a studied card discovered it (flag 2 of the study layer; an admin-1 face also when its country is the reader's), every other country's ground is the darker EMPTY land, and a
        border or admin-1 line is drawn only where a face of the reader's lies on a side of it — a border shared with a country the reader has not met is the met country's edge. The renderer gets two byte
@@ -2101,6 +2164,7 @@
         if (pendingPlace && stats.ready && selectById(pendingPlace, { open: true, fly: pendingFly, push: false })) pendingPlace = null;
         postToWorker({ type: "gazetteer", table: T });
         loadStudy();   // the study layer's two lazy files, once the gazetteer's rows are in G (Phase 3b)
+        loadPolityNames();   // the dated names (4 KB) carry REGISTRY rows' names too — Serbia's, the IJsselmeer's — which the present day needs without the history file (2026-12-05)
         measureMetrics();
         if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (!disposed) measureMetrics(); });
         // the Spotlight face is inert until asked for (an @font-face loads on first use): ask for it, then measure again with its real advances
@@ -2414,7 +2478,7 @@
       const faint = [], hair = [];
       ctx.globalAlpha = 1;
       for (const g of L.markGroups) {
-        const shape = g.shape, stack = g.stack, h = stack ? (shape === "square" ? A.squareHalf(half, LS) : A.ringHalf(half, LS)) : half * g.scale, lw = markLine(h), e = h + 1, idx = g.idx;   // the drawn size (decision a, 2026-10-18): half for every class but the capital; a stack the ring's size, or the capital square's when its city is a capital (decision d); the outline follows it
+        const shape = g.shape, stack = g.stack, h = stack ? (shape === "square" ? A.squareHalf(half, LS) : A.ringHalf(half, LS)) : shape === "cross" ? A.battleHalf(PHONE, LS) : half * g.scale, lw = markLine(h), e = h + 1, idx = g.idx;   // the saltire is a battle in its own year: the large mark (2026-12-05)   // the drawn size (decision a, 2026-10-18): half for every class but the capital; a stack the ring's size, or the capital square's when its city is a capital (decision d); the outline follows it
         const sp = stack ? null : markSprite(shape, h, lw, g.mine, 0);   // a stack's sprite carries its count: fetched per mark
         for (let k = 0; k < idx.length; k++) {
           const i = idx[k], j = 3 * i, a0 = ax[j], a1 = ax[j + 1], a2 = ax[j + 2];
@@ -2497,12 +2561,15 @@
       if (EMBED || !SU) return true;
       if (typeof id === "string" && id.charCodeAt(0) === 115 && id.startsWith("stk:")) return true;   // a city stack: made only of places with cards
       if (!ST.ready || !ST.tappable) return false;
-      return ST.tappable.has(id);
+      return ST.tappable.has(placeOf(id));   // a battle's mark and name open the place it stands on (2026-12-05)
     }
+    const placeOf = (id) => (root.AtlasStudy && root.AtlasStudy.battlePlace ? root.AtlasStudy.battlePlace(id) : id);   // "btl:<place>:<year>" → the place (study.js)
     const stackMark = (id) => (L.markIndex.has(id) ? L.marks[L.markIndex.get(id)] : null);
     function marksNear(x, y, radius) {
       const A = root.AtlasStudy; if (!A || !L.ln) return [];
-      const near = liveEntries(x, y, radius).filter((e) => tappable(e.m.id));
+      const near0 = liveEntries(x, y, radius).filter((e) => tappable(e.m.id));
+      const bp = new Set(); for (const e of near0) if (e.m.battle) bp.add(placeOf(e.m.id));   // a battle and the mark of the place it stands on are ONE target — both open the place (2026-12-05): never a fan of the two
+      const near = bp.size ? near0.filter((e) => e.m.battle || !bp.has(e.m.id)) : near0;
       return near.length < 2 ? near : A.nearMarks(near, x, y, radius).map((i) => near[i]);
     }
     function fanSig() { return view.lon.toFixed(5) + "," + view.lat.toFixed(5) + "," + view.zoom.toFixed(5) + "," + cssW + "x" + cssH; }
@@ -2510,7 +2577,7 @@
     function openFan(x, y, near) {
       const A = root.AtlasStudy, ctx = lctx, st = STYLE_BY_ID.town || STYLE_BY_ID.city;
       ctx.font = fontOf(st, 12 * LS);
-      const mem = near.slice(0, FAN_MAX).map((e) => { const row = G.byId.get(e.m.id), rn = placeRenames(); const name = e.m.members ? e.m.name + " — " + e.m.count + " places" : row ? A.labelText((rn && (rn[row.kind + "|" + row.name] || rn[row.name])) || row.name, row.aliases).text : e.m.id; return { e, name, x: e.x, y: e.y, w: ctx.measureText(name).width }; });
+      const mem = near.slice(0, FAN_MAX).map((e) => { const row = G.byId.get(e.m.id), rn = placeRenames(); const name = e.m.members ? e.m.name + " — " + e.m.count + " places" : e.m.battle ? e.m.name : row ? A.labelText((rn && (rn[row.kind + "|" + row.name] || rn[row.name])) || row.name, row.aliases).text : e.m.id; return { e, name, x: e.x, y: e.y, w: ctx.measureText(name).width }; });
       const f = A.fanOut(mem, { x, y }, { W: cssW, H: cssH, chrome: L.chrome || [], max: FAN_MAX, half: 9 * LS });
       fan = { x, y, sig: fanSig(), mem, slots: f.slots.map((sl) => Object.assign({}, sl, { mem: mem[sl.i] })), clear: f.clear };
       sel.stack = []; sel.at = null; stackBtn.hidden = true;
@@ -2539,7 +2606,7 @@
       ctx.textAlign = "left";
     }
     function pickMark(m) {
-      const row = G.byId.get(m.id);
+      const row = G.byId.get(placeOf(m.id));
       closeFan(true);
       sel.stack = []; sel.index = 0; sel.at = null; stackBtn.hidden = true;
       if (m.members) { openStack(m); return; }
@@ -2583,7 +2650,7 @@
        unit vectors), kept until the faces or the level change, and stroked here every frame under the marks and the names — the line in the gold, the glow only on a
        settled frame (a gesture frame draws the line alone, as a card window's rim does; `gestureLive`). A point behind the horizon breaks the path. The fill is the
        history style's (SEL_GOLD in `entColour` / `uploadStyle`). The selection lives in `time.selected` and so survives a drag, a zoom and a year change that keeps
-       the entity alive; a year it is not alive in draws nothing and the next year it is draws it again; a tap elsewhere or Close clears it (`clearSelection`). */
+       the entity alive; a year it is not alive in draws nothing and the next year it is draws it again; a tap on stateless ground clears it (`clearSelection`); Close shuts the card and keeps it (2026-12-05). */
     let selRings = null, selRingsPending = null;
     function selectedFaces() { if (EMBED || time.selected < 0 || !time.hist) return []; const out = []; for (const a of time.alive) if (a.ent === time.selected) out.push(a.face); for (const a of time.palive) if (a.ent === time.selected) out.push(a.face); return out; }
     function wantSelRings(faces, core) {
@@ -2666,7 +2733,7 @@
     function stackAt(x, y) {
       const out = [], seen = new Set();
       const add = (row) => { if (row && !seen.has(row.id) && tappable(row.id)) { seen.add(row.id); out.push(row); } };   // only what has a card (the tap rules)
-      for (const h of hitAt(x, y)) add(G.byId.get(h.p.id));
+      for (const h of hitAt(x, y)) add(G.byId.get(placeOf(h.p.id)));
       if (R.levelLoaded(0)) {
         const w = R.pick(view, x, y, "water");
         if (w && w.waterArc != null && arcRiver) { const ri = arcRiver[w.waterArc]; if (ri >= 0) add(G.byRiver.get(ri)); }
@@ -2890,7 +2957,8 @@
       }
       cardOpener = null;
     }
-    el.querySelector(".atlas2-card-close").addEventListener("click", () => clearSelection());
+    /* closing the card keeps the selection (2026-12-05, the owner): the state stays highlighted until another is tapped or a tap lands on stateless ground */
+    el.querySelector(".atlas2-card-close").addEventListener("click", () => { closeCard(); invalidate(); });
     /* THE PHONE'S BOTTOM SHEET (2026-10-18, the popup redesign; docs/atlas-v2-design.md §7 "The popup as a bottom sheet"): the card is docked on the frame's bottom edge
        (above the site's tab bar; the year rail steps aside under it, as it does under the menu) at one of THREE SNAP HEIGHTS — the peek (since 2026-10-19 the height of its
        content: the head and one to three rows, never over the half), the half (50 %) and the full (the frame less the 68 px of the search and menu buttons). A touch on the handle or the head drags it; a
@@ -2944,7 +3012,7 @@
       const d = sheetDrag; sheetDrag = null; if (!d || !d.moved) return;
       cardEl.classList.remove("atlas2-card-dragging"); if (e.cancelable) e.preventDefault();   // no click after a drag
       const dy = (e.changedTouches[0] ? e.changedTouches[0].clientY : d.y0) - d.y0, v = dy / Math.max(1, performance.now() - d.t0), hs = sheetHeights();
-      if (d.h < hs.peek * 0.6 || (d.from === "peek" && v > FLICK && dy > 24)) { clearSelection(); return; }   // pulled down past the peek, or flicked down from it: closed
+      if (d.h < hs.peek * 0.6 || (d.from === "peek" && v > FLICK && dy > 24)) { closeCard(); invalidate(); return; }   // pulled down past the peek, or flicked down from it: closed
       let k = SNAPS.reduce((best, s) => (Math.abs(hs[s] - d.h) < Math.abs(hs[best] - d.h) ? s : best), "peek");
       if (Math.abs(v) > FLICK) { const i = SNAPS.indexOf(d.from), j = SNAPS.indexOf(k); if (v < 0 && j <= i) k = SNAPS[Math.min(2, i + 1)]; else if (v > 0 && j >= i) k = SNAPS[Math.max(0, i - 1)]; }
       setSnap(k);
@@ -3017,7 +3085,7 @@
     function statesAt(y) {
       if (!time.hist || !time.hist.ready || !time.stepsOf) return [];
       const out = [];
-      for (const a of aliveAt(y)) { const e = time.ents[a.ent]; if (!e || e.kind !== "polity") continue; out.push({ face: a.face, id: e.id, n: nameIn(e.id, y, e.name) }); }
+      for (const a of aliveAt(y)) { const e = time.ents[a.ent]; if (!e || e.kind !== "polity" || e.unlinked) continue; out.push({ face: a.face, id: e.id, n: nameIn(e.id, y, e.name) }); }
       return out;
     }
     function faceAnchors(faces, cb, near) {   // `near`: [{ face, lon, lat }] — for a face, the point (its principal's capital) whose nearest piece the anchor is searched in
@@ -3244,10 +3312,10 @@
       if (ids === L.keyIds) return;
       L.keyIds = ids;
       const had = document.activeElement && keysUl.contains(document.activeElement) ? document.activeElement.getAttribute("data-id") : null;
-      keysUl.innerHTML = list.map((p) => { const row = G.byId.get(p.id), sm = row ? null : stackMark(p.id); return `<li><button type="button" data-id="${escText(p.id)}">${escText(sm ? sm.name + ", " + sm.count + " places" : row ? row.name : p.name)}, ${escText(sm ? "several places of one city" : KIND_LABEL[p.kind] || p.kind)}</button></li>`; }).join("");
+      keysUl.innerHTML = list.map((p) => { const row = G.byId.get(p.id), sm = row ? null : stackMark(p.id); const bt = sm && sm.battle; return `<li><button type="button" data-id="${escText(p.id)}">${escText(bt ? sm.name : sm ? sm.name + ", " + sm.count + " places" : row ? row.name : p.name)}, ${escText(bt ? "Battle" : sm ? "several places of one city" : KIND_LABEL[p.kind] || p.kind)}</button></li>`; }).join("");
       if (had) { const b = keysUl.querySelector(`button[data-id="${had.replace(/"/g, '\\"')}"]`); if (b) b.focus({ preventScroll: true }); }
     }
-    keysUl.addEventListener("click", (e) => { const b = e.target.closest("button[data-id]"); if (!b) return; closeFan(); const id = b.getAttribute("data-id"), row = G.byId.get(id); if (row) selectRow(row, { open: true, push: true }); else { const m = stackMark(id); if (m) openStack(m); } });
+    keysUl.addEventListener("click", (e) => { const b = e.target.closest("button[data-id]"); if (!b) return; closeFan(); const id = b.getAttribute("data-id"), row = G.byId.get(placeOf(id)); if (row) selectRow(row, { open: true, push: true }); else { const m = stackMark(id); if (m) openStack(m); } });
     keysUl.addEventListener("focusin", (e) => { const b = e.target.closest("button[data-id]"); focusId = b ? b.getAttribute("data-id") : null; if (focusId) { const row = G.byId.get(focusId); caption.textContent = row ? row.name : ""; } invalidate(); });
     keysUl.addEventListener("focusout", () => { focusId = null; invalidate(); });
 
@@ -3281,7 +3349,7 @@
     const mo = new MutationObserver(() => { if (!el.isConnected) dispose(); });
     mo.observe(viewHost, { childList: true });
     // a theme change (data-theme, or the night class) re-reads the tokens: the palette and the relief ramp follow
-    const themeObs = new MutationObserver(() => { if (!el.isConnected) return; spriteGen++; spriteCache.clear(); palette = readPalette(); R.setPalette(palette); R.setRamp(buildRamp()); labelColours(); if (time.hist) { histColours(); uploadStyle(); if (time.view) time.view.faces = time.alive.map((a) => ({ face: a.face, rgb: entColour(a.ent), hatch: time.ents[a.ent].kind === "contested" ? entColour(entityIndexOfId(time.ents[a.ent].partners[1])) : null, bare: isBare(a.ent) })); } if (G.ready) measureMetrics(); invalidate(); });
+    const themeObs = new MutationObserver(() => { if (!el.isConnected) return; spriteGen++; spriteCache.clear(); palette = readPalette(); R.setPalette(palette); R.setRamp(buildRamp()); if (biomeStarted && R.setBiomePalette) R.setBiomePalette(biomePalette()); labelColours(); if (time.hist) { histColours(); uploadStyle(); if (time.view) time.view.faces = time.alive.map((a) => ({ face: a.face, rgb: entColour(a.ent), hatch: time.ents[a.ent].kind === "contested" ? entColour(entityIndexOfId(time.ents[a.ent].partners[1])) : null, bare: isBare(a.ent) })); } if (G.ready) measureMetrics(); invalidate(); });
     themeObs.observe(document.body, { attributes: true, attributeFilter: ["class", "data-theme", "data-fs"] });   // data-fs: Settings → Text size (the names follow it, labelScaleNow)
     /* ============================================================================================================
        PHASE 3b — THE STUDY LAYER (docs/atlas-v2-design.md §2.8, §7 "Phase 3b — as built")
@@ -3344,6 +3412,8 @@
       }
       // the alias overlay: the period names folded into a gazetteer row (Epidamnos for Durrës), which the file does not own
       for (const [id, names] of Object.entries(T.alias || {})) { const row = G.byId.get(id); if (!row) continue; if (!Array.isArray(row.aliases)) row.aliases = []; for (const nm of names) if (!row.aliases.includes(nm)) row.aliases.push(nm); }
+      // the years overlay (2026-12-05): the generated years of the gazetteer's settlements, which the gazetteer has no column for — read by the study rows (a city's stack follows them)
+      for (const [id, ys] of Object.entries(T.years || {})) { const row = G.byId.get(id); if (row && Array.isArray(ys) && ys.length === 2) row.years = ys; }
       for (const o of G.rows) { o.key = fold(o.name); o.akeys = (o.aliases || []).map(fold); }
       return n;
     }
@@ -3367,7 +3437,7 @@
         if (!POINT_KIND.test(row.kind) && !own) continue;   // a gazetteer area is drawn by the ordinary pass, flagged only
         const par = row.within && typeof row.within === "string" ? G.byId.get(row.within) : null;   // a gazetteer row's `within` is a country index, not a parent place
         if (par) names[par.id] = par.name;
-        rows.push({ id, name: row.name, aliases: Array.isArray(row.aliases) ? row.aliases.slice(0, 8) : [], kind: row.kind, sub: row.sub || "", cap: caps.has(id), lon: row.at[0], lat: row.at[1], n: (ST.idx.cardsOfPlace.get(id) || []).length, pd: !own && POINT_KIND.test(row.kind), within: par ? par.id : "", pk: par ? par.kind : "" });
+        rows.push({ id, name: row.name, aliases: Array.isArray(row.aliases) ? row.aliases.slice(0, 8) : [], kind: row.kind, sub: row.sub || "", cap: caps.has(id), lon: row.at[0], lat: row.at[1], n: (ST.idx.cardsOfPlace.get(id) || []).length, pd: !own && POINT_KIND.test(row.kind), within: par ? par.id : "", pk: par ? par.kind : "", years: Array.isArray(row.years) ? row.years : null });
       }
       postToWorker({ type: "study-rows", rows, names });
     }
@@ -3414,10 +3484,11 @@
     }
     function applyStudy() {
       ST.flags = ST.ready ? AS.flags(ST.idx, ST.st, ST.mode, ST.hidden, info) : new Map();
-      ST.tappable = AS.tappableSet(ST.ready ? ST.idx : null, ST.mode, ST.flags);   // what a tap may open (the tap rules, 2026-10-17)
+      ST.tappable = AS.tappableSet(ST.ready ? ST.idx : null, ST.mode, ST.flags, time.unlinkedIds);   // what a tap may open (the tap rules, 2026-10-17; an unlinked state on Map and Full, 2026-12-05)
       PI.mode = ST.ready ? ST.mode : "map"; PI.flags = ST.flags; refreshPresence();   // 2c: the Personal and Full Atlas decide which peoples a reader sees
       ST.rev++; refreshPersonalPresent();
-      postToWorker({ type: "study-flags", mode: ST.mode === "map" ? "" : ST.mode, entries: [...ST.flags], rev: ST.rev });
+      ST.battles = ST.ready && AS.battleMarks ? AS.battleMarks(ST.idx, ST.st, ST.mode, ST.hidden, info) : [];   // the battles the page may mark in their own year (2026-12-05)
+      postToWorker({ type: "study-flags", mode: ST.mode === "map" ? "" : ST.mode, entries: [...ST.flags], rev: ST.rev, battles: ST.battles });
       renderStudyPanel();
       if (cardOpen && cardRow) appendStudyCards(cardRow);
       invalidateLabels(); requestLayout("study", true);
@@ -3640,9 +3711,10 @@
     const tilesSettled = () => view.tiles.every((k) => R.tileLoaded(k)) && (view.level !== 4 || view.parents.every((k) => R.tileLoaded(k))) && landTiles.pending.size === 0
       && (!view.lakes || !waterStarted || waterFailed || (view.waterTiles.every((k) => R.waterTileLoaded(k)) && waterTiles.pending.size === 0))
       && (!view.relief.on || !reliefStarted || reliefFailed || (!!reliefIndex && R.reliefLoaded("0") && view.relief.tiles.every((k) => R.reliefLoaded(k)) && reliefTiles.pending.size === 0
-        && view.relief.detail.every((k) => R.reliefDetailLoaded(k)) && detailTiles.pending.size === 0));
+        && view.relief.detail.every((k) => R.reliefDetailLoaded(k)) && detailTiles.pending.size === 0))
+      && (!view.biome.on || !biomeStarted || biomeFailed || (!!biomeIndex && R.biomeB0Loaded() && view.biome.tiles.every((k) => R.biomeTileLoaded(k)) && biomeTiles.pending.size === 0));
     const waterSettled = () => (!waterStarted || waterFailed || (!!waterHeader && R.waterLevelLoaded(2))) && landChangesSettled();
-    const controller = { embed: EMBED ? { plan: () => plan(), layout: () => layout(), setRes: (sc) => setRes(sc), el, setHook: (f) => { embedHook = f; }, startAdmin1: () => ensureAdmin1(), startPack: (name) => { ensurePack(name); }, packState: (name) => { const P = packs.get(name); return !P ? null : P.failed ? "failed" : P.ready ? "ready" : "loading"; }, packRings: (name, ids, y, level, cb) => packRings(name, ids, y, level, cb), admin1FacesOf: (id) => admin1FacesOf(id), setAdmin1Tints: (map) => setAdmin1Tints(map), setAdmin1Mask: (set) => setAdmin1Mask(set), admin1Settled: (level) => admin1Settled(level), admin1Failed: () => adm1.failed, admin1Ready: () => !!(adm1.ready && adm1.faceEntity), webgl: !STATIC2D, base: () => base, size: () => [cssW, cssH], rotation: () => { rotation(); return view.rot; }, startHistory: (kind) => ensureHistory(kind), historyKind: () => (histStarted ? histKind : null), historyProgress: () => (time.histTotal ? Math.min(1, (time.histGot || 0) / time.histTotal) : null), historyFailed: () => !!time.failed /* the history file did not arrive (a refused fetch; the file copy of the site has no twin of the whole history): a window that cannot be drawn without it says so (atlas-windows.js `pastLayer`, 2026-11-19) */, warFrame: (id, short, share) => warFrame(id, short, share), warSides: (id, year) => warSidesOf(id, year), statesAt: (y) => statesAt(y), entityRings: (ids, y, level, cb) => entityRings(ids, y, level, cb), faceAnchors: (faces, cb, near) => faceAnchors(faces, cb, near), warColours: () => ({ victor: warRGB.victor.slice(), loser: warRGB.loser.slice() }), refreshPresence: () => refreshPresence(), setTints: (map) => { time.gameTints = map && map.size ? map : null; if (time.view && !time.fade && time.presEnts && time.presEnts.length) time.view.pfaces = presenceDraw(null, 1); if (time.hist) { uploadStyle(); invalidate(); } }, kindOfId: (id) => { const i = time.hist ? entityIndexOfId(id) : -1; const e = i >= 0 && time.ents[i]; return e ? e.kind : null; }, setSpot: (grey, present) => { grey = !!grey; present = !!present; if (time.spot.grey === grey && time.spot.present === present) return; time.spot = { grey, present }; refreshModernBase(); if (time.hist) restyleHist(); invalidate(); }, setFlat: (on) => { on = !!on; if (!!layers.flat !== on || flatBorderOn !== on) { layers.flat = on; flatBorderOn = on; histBorderStyle(); if (time.hist) { restyleHist(); invalidate(); } } }, setMask: (map) => { if (map) { if (!time.gameMask) time.gameStash = time.gameTints; time.gameTints = map; time.gameMask = true; } else if (time.gameMask) { time.gameTints = time.gameStash; time.gameStash = null; time.gameMask = false; } histBorderStyle(); restyleHist(); },
+    const controller = { embed: EMBED ? { plan: () => plan(), layout: () => layout(), setRes: (sc) => setRes(sc), el, setHook: (f) => { embedHook = f; }, startAdmin1: () => ensureAdmin1(), startPack: (name) => { ensurePack(name); }, packState: (name) => { const P = packs.get(name); return !P ? null : P.failed ? "failed" : P.ready ? "ready" : "loading"; }, packRings: (name, ids, y, level, cb) => packRings(name, ids, y, level, cb), admin1FacesOf: (id) => admin1FacesOf(id), setAdmin1Tints: (map) => setAdmin1Tints(map), setAdmin1Mask: (set) => setAdmin1Mask(set), admin1Settled: (level) => admin1Settled(level), admin1Failed: () => adm1.failed, admin1Ready: () => !!(adm1.ready && adm1.faceEntity), webgl: !STATIC2D, base: () => base, size: () => [cssW, cssH], rotation: () => { rotation(); return view.rot; }, startHistory: (kind) => ensureHistory(kind), historyKind: () => (histStarted ? histKind : null), historyProgress: () => (time.histTotal ? Math.min(1, (time.histGot || 0) / time.histTotal) : null), historyFailed: () => !!time.failed /* the history file did not arrive (a refused fetch; the file copy of the site has no twin of the whole history): a window that cannot be drawn without it says so (atlas-windows.js `pastLayer`, 2026-11-19) */, warFrame: (id, short, share) => warFrame(id, short, share), warSides: (id, year) => warSidesOf(id, year), statesAt: (y) => statesAt(y), entityRings: (ids, y, level, cb) => entityRings(ids, y, level, cb), faceAnchors: (faces, cb, near) => faceAnchors(faces, cb, near), warColours: () => ({ victor: warRGB.victor.slice(), loser: warRGB.loser.slice() }), refreshPresence: () => refreshPresence(), setTints: (map) => { time.gameTints = map && map.size ? map : null; if (time.view && !time.fade && time.presEnts && time.presEnts.length) time.view.pfaces = presenceDraw(null, 1); if (time.hist) { uploadStyle(); invalidate(); } }, kindOfId: (id) => { const i = time.hist ? entityIndexOfId(id) : -1; const e = i >= 0 && time.ents[i]; return e ? e.kind : null; }, setSpot: (grey, present, dim) => { grey = !!grey; present = !!present; dim = !!dim; if (time.spot.grey === grey && time.spot.present === present && !!time.spot.dim === dim) return; time.spot = { grey, present, dim }; refreshModernBase(); if (time.hist) restyleHist(); invalidate(); }, setFlat: (on) => { on = !!on; if (!!layers.flat !== on || flatBorderOn !== on) { layers.flat = on; flatBorderOn = on; histBorderStyle(); if (time.hist) { restyleHist(); invalidate(); } } }, setMask: (map) => { if (map) { if (!time.gameMask) time.gameStash = time.gameTints; time.gameTints = map; time.gameMask = true; } else if (time.gameMask) { time.gameTints = time.gameStash; time.gameStash = null; time.gameMask = false; } histBorderStyle(); restyleHist(); },
         lonLatAt: (x, y) => { const p = unproject(x, y); return p ? [p.lon, p.lat] : null; },
         /* the entity ids under a point in the year the controller is at — Find-it's ID-pass scoring: the states (a contested face's two claimants too) in a past year, the country or admin-1 unit in a present one */
         idsAt: (x, y) => {

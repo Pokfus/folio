@@ -70,11 +70,37 @@ const REG = (() => { const by = new Map(); const G = global.window.ATLAS_GAZETTE
 const linksPol = (c, re) => (c.places || []).some((p) => re.test(p));
 /* THE READER: Greek cards that link a state of the classical age (alive in 483 BCE), the Roman cards on the sites of Rome (a city stack), and a few more */
 const greekPol = cards.filter((c) => /^gr-/.test(c.id) && linksPol(c, /^pol:(athens|sparta|achaemenid|persia|thebes|corinth|macedon|argos|aegina|syracuse)/)).slice(0, 30).map((c) => c.id);
-const romeSites = ["pl:q180212", "pl:q10285", "pl:q207808", "pl:q200642", "pl:q34925", "pl:q194103", "pl:q586468", "pl:q192784", "pl:q211295", "pl:q478642", "pl:q281330", "pl:q746102"];
-const romeCards = cards.filter((c) => (c.places || []).some((p) => romeSites.includes(p))).slice(0, 16).map((c) => c.id);
-const farRome = cards.filter((c) => (c.places || []).some((p) => p === "pl:q677935" || p === "pl:q1729630")).slice(0, 3).map((c) => c.id);   // Veii, Monte Cavo: Rome's by the registry, far from its centre
+/* ROME'S PLACES, FROM THE DATA (2026-12-06). This was a list of twelve ids — the Roman Forum (pl:q180212), the Colosseum, the Pantheon … — and on 2026-12-04 the locators were named for their
+   cities (8bd85ce: "Forum Romanum" → "Rome" on 750 cards; the places re-derived in 08db756), so nine of the twelve left the registry and the Forum's popup had no card: §3 timed out and nothing after it
+   ran. The fixture is now whatever places.js files under Rome (the registry's parent) that a card links, most cards first; ROME_PLACE — "the place" of §3, §14 and §15 — is the point place among
+   them with the most cards (the Capitoline Hill today), and the reader has studied HALF of its cards, so its popup always has cards of the reader's and cards that are not. */
+const ROME_CITY = "city:1159151593", FAR_ROME = ["pl:q677935", "pl:q1729630"];   // Veii, Monte Cavo: Rome's by the registry, far from its centre
+const nCards = (id) => (IDX.cardsOfPlace.get(id) || []).length;
+const romeSites = [...REG.values()].filter((r) => r.src === "places" && r.within === ROME_CITY && nCards(r.id) && !FAR_ROME.includes(r.id)).sort((a, b) => nCards(b.id) - nCards(a.id) || (a.id < b.id ? -1 : 1)).map((r) => r.id);
+const ROME_PLACE = romeSites.find((id) => AS.markClass(REG.get(id).kind, REG.get(id).sub || "") && nCards(id) >= 3), ROME_PLACE_NAME = ROME_PLACE ? REG.get(ROME_PLACE).name : "(no place of Rome has three cards)";
+const romePlaceCards = IDX.cardsOfPlace.get(ROME_PLACE) || [], romePlaceOwn = romePlaceCards.slice(0, Math.max(2, Math.floor(romePlaceCards.length / 2)));
+const romeCards = romePlaceOwn.concat(cards.filter((c) => !romePlaceCards.includes(c.id) && (c.places || []).some((p) => romeSites.includes(p))).slice(0, 16 - romePlaceOwn.length).map((c) => c.id));
+const farRome = cards.filter((c) => !romePlaceCards.includes(c.id) && (c.places || []).some((p) => FAR_ROME.includes(p))).slice(0, 3).map((c) => c.id);
 const fcCards = (IDX.cardsOfPlace.get("pl:q170526") || []).slice(0, 1);   // the Fertile Crescent: a region, a name with no dot
-const nameIds = ["pl:q1615560", "pl:q223917", "pl:q189685"].concat([...REG.values()].filter((r) => /^(Malia \(archaeological site\)|Second Battle of El Alamein|Bhimbetka rock shelters)$/.test(r.name)).map((r) => r.id));   // the names (decision f): Caesarea (modern town), Boma, …, Malia, El Alamein, Bhimbetka
+/* THE NAMES' FIXTURES (2026-12-06). "Second Battle of El Alamein" was the second two-line name and §15's long title: its row left the registry with the re-derived places (2026-12-04) and a battle is
+   marked in its own year only (2026-12-05). The two-line battle is now the registry's own dated battle row with the longest name (the Battle of the Caudine Forks, read in ITS year, where the page
+   draws it), and §15's long title is the longest name any card-linked row of places.js has — both read off the data, neither a literal that can go stale in silence. */
+const BATTLE_ROW = [...REG.values()].filter((r) => r.src === "places" && r.sub === "battle" && Array.isArray(r.years) && r.years[0] != null && r.years[0] === r.years[1] && nCards(r.id) && r.name.length > 22 && r.name.length <= 28 && !/[(),]/.test(r.name)).sort((a, b) => b.name.length - a.name.length || (a.id < b.id ? -1 : 1))[0] || null;
+const byLongest = [...REG.values()].filter((r) => r.src === "places" && nCards(r.id)).sort((a, b) => b.name.length - a.name.length || (a.id < b.id ? -1 : 1));
+const LONG_ROW = byLongest.find((r) => r.name.length <= 28) || null;   // El Alamein's length (27): a title that fits whole on two lines at the largest Text size on a 360 px phone
+const LONGEST_ROW = byLongest[0] || null;   // the longest there is: held to two lines and cut after the second
+/* A STACK OF MORE THAN 8 PLACES (2026-12-06). The pager's list is for one (STACK_LIST_MIN), and Rome's square was sized for a two-digit count; since the locators were named for their cities
+   (2026-12-04) no city has such a stack — Rome's is 8, the fullest there is (§8 asserts it, so the day the data has a real one this fixture can go). The rules are still the product's, so §8, §11
+   and §13 serve their pages a card → places index in which a card of the reader's ALSO links the places of Rome that places.js holds and no card links today (its other hills …): real registry
+   rows, a link that is the test's own. Nothing else in the suite sees it. */
+const kmTo = (a, b) => Math.hypot((a[0] - b[0]) * 111.2 * Math.cos(b[1] * Math.PI / 180), (a[1] - b[1]) * 111.2);
+const SPARE_ROME = [...REG.values()].filter((r) => r.src === "places" && !nCards(r.id) && !r.years && r.at && AS.markClass(r.kind, r.sub || "") && kmTo(r.at, REG.get(ROME_CITY).at) < 3).map((r) => r.id).sort();
+const CARD_PLACES_MANY = (() => { const raw = JSON.parse(JSON.stringify(global.window.ATLAS_CARD_PLACES)); raw.digest = "test-atlas-popups-many"; for (const id of SPARE_ROME) { let i = raw.ids.indexOf(id); if (i < 0) i = raw.ids.push(id) - 1; raw.cards[romeCards[0]].push(i); } return "window.ATLAS_CARD_PLACES = " + JSON.stringify(raw) + ";"; })();
+/* a place whose name ends in ", <country or region>" (decision d, 2026-10-17), from the data: the first town or city by id — Kirchberg, Luxembourg (pl:q583718) until its row left the registry on 2026-12-04 */
+const QUALIFIED_ROW = [...REG.values()].filter((r) => r.src === "places" && nCards(r.id) && /^(town|city)$/.test(r.kind) && !r.years && /, /.test(r.name) && !/^(Folsom, New Mexico|Boma, )/.test(r.name)).sort((a, b) => (a.id < b.id ? -1 : 1))[0] || null;
+/* the point place with the most cards (Thebes of Egypt today): §15's many rows */
+const MANY_PLACE = [...REG.values()].filter((r) => r.src === "places" && AS.markClass(r.kind, r.sub || "") && r.sub !== "battle").sort((a, b) => nCards(b.id) - nCards(a.id) || (a.id < b.id ? -1 : 1))[0].id;
+const nameIds = ["pl:q1615560", "pl:q223917", "pl:q189685"].concat([...REG.values()].filter((r) => /^(Malia \(archaeological site\)|Bhimbetka rock shelters)$/.test(r.name)).map((r) => r.id)).concat(BATTLE_ROW ? [BATTLE_ROW.id] : []).concat(QUALIFIED_ROW ? [QUALIFIED_ROW.id] : []);   // the names (decision f): Caesarea (modern town), Boma, …, Malia, Bhimbetka, the long-named battle
 const nameCards = nameIds.map((id) => (IDX.cardsOfPlace.get(id) || [])[0]).filter(Boolean);
 const READER = [...new Set([...greekPol, ...romeCards, ...farRome, ...fcCards, ...nameCards, ...cards.filter((c) => /^gr-/.test(c.id) && c.places && c.places.length).slice(0, 12).map((c) => c.id)])];
 const ST = AS.studied(IDX, READER);
@@ -86,6 +112,7 @@ async function open(browser, ids, o) {
   const ctx = await browser.newContext(o.phone ? { viewport: { width: o.w || 390, height: o.h || 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 } : { viewport: { width: 1280, height: 800 }, deviceScaleFactor: o.dsf || 1 });
   await ctx.addInitScript(seed(ids, o.fontSize));
   await ctx.addInitScript(`localStorage.setItem("folio_tour_v1","1");localStorage.setItem("folio_atlas_tour_v1","1");`);
+  if (o.cardPlaces) await ctx.route("**/atlas/data/card-places.js*", (r) => r.fulfill({ status: 200, contentType: "text/javascript", body: o.cardPlaces }));   // §8's fixture: the card → places index, with more places of Rome linked
   const page = await ctx.newPage();
   const errors = [];
   page.on("pageerror", (e) => errors.push("pageerror: " + String(e).slice(0, 200)));
@@ -129,6 +156,10 @@ const pixel = (page, x, y) => A(page, (c, p) => c.pixelAt(p[0], p[1]), [x, y]);
 const near = (a, b, tol) => a && b && Math.abs(a[0] - b[0]) <= tol && Math.abs(a[1] - b[1]) <= tol && Math.abs(a[2] - b[2]) <= tol;
 const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { recursive: true }); await page.screenshot({ path: path.join(SHOTS, name + ".png") }); };
 
+/* FOLIO_ONLY=5,12 runs those sections alone (for work on one of them); unset, every section runs — which is what CI does */
+const ONLY = (process.env.FOLIO_ONLY || "").split(",").map((v) => parseInt(v, 10)).filter((v) => v > 0);
+const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console.log("  (section " + n + " skipped: FOLIO_ONLY)"); return false; };
+
 (async () => {
   await new Promise((r) => server.listen(PORT, r));
   const browser = await chromium.launch(LAUNCH);
@@ -136,7 +167,7 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 1  Personal membership */
   console.log("\n\x1b[1m1) Personal membership: only the polities a studied card links\x1b[0m\n");
-  {
+  if (want(1)) {
     const { ctx, page, errors } = await open(browser, READER);
     const s0 = await study(page);
     const flagged2 = new Set(s0.flags.filter(([, f]) => f === 2).map(([id]) => id));
@@ -164,11 +195,15 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
     if (probe) {
       const pts = [[0, 0], [0, 14], [0, -14], [14, 0], [-14, 0], [10, 10], [-10, 10], [10, -10], [-10, -10]].map(([dx, dy]) => [probe.sx + dx, probe.sy + dy]);
       const read = async () => { const out = []; for (const p of pts) out.push(await pixel(page, p[0], p[1])); return out; };
+      /* biomes (2026-12-05, on by default; docs/atlas.md §2 "Biomes"): the sums below are a fill at its alpha over the palette's ONE land colour, so the tint is off while these
+         pixels are read and back on after them (test-atlas-neutral.js §4 proves the fill over the tint) */
+      await A(page, (c) => c.setLayers({ biomes: false })); await sleep(400);
       const pPers = await read();
       await mode(page, "full"); const pFull = await read();
       // Spotlight (2026-12-04): in Full the face is the state's own slot colour at the slot alpha over the land (it was the plain land from 2026-10-18 c)
       const slot = await A(page, (c, id) => { const f = c.fillAudit(), h = c.histFill(id); return !h ? null : { a: f.slotAlpha, rgb: [1, 3, 5].map((j) => parseInt(h.slice(j, j + 2), 16)) };   /* monochrome (2026-12-05): its fill, the one grey */ }, probe.id);
       await year(page, 2025); await mode(page, "map"); const pLand = await read();
+      await A(page, (c) => c.setLayers({ biomes: true }));
       const landish = pts.map((_, i) => near(pLand[i], pLand[0], 4) || near(pLand[i], pLand[1], 4));   // the land's own colour: what most points read in the present
       const want = pts.map((_, i) => slot ? pLand[i].slice(0, 3).map((v, j) => Math.round(v + (slot.rgb[j] - v) * slot.a)) : null);
       const inFace = pts.map((_, i) => landish[i] && !!want[i] && near(pFull[i], want[i], 6));   // the face's points: its slot colour in Full (the darker empty land outside the face, a border's stroke, are not)
@@ -185,10 +220,11 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 2  the tap rules */
   console.log("\n\x1b[1m2) the tap rules: a popup only for what has a card; a desert, a bare polity, open water and a plain name do nothing\x1b[0m\n");
-  {
+  if (want(2)) {
     const AF = require("../atlas/atlas-format.js");
     const HH = AF.read(new Uint8Array(fs.readFileSync(path.join(ROOT, "atlas/data/history.bin"))), { headerOnly: true }).header;
-    const entLose = HH.entities.filter((e) => !IDX.cardsOfPlace.has(e.id)), placeLose = [...REG.keys()].filter((id) => !IDX.cardsOfPlace.has(id));
+    const UNLINKED = HH.entities.filter((e) => e.unlinked).map((e) => e.id);   // 2026-12-05: the states no card links stay tappable on the Map and in the Full Atlas (test-atlas-personal.js §6)
+    const entLose = HH.entities.filter((e) => !IDX.cardsOfPlace.has(e.id) && !e.unlinked), placeLose = [...REG.keys()].filter((id) => !IDX.cardsOfPlace.has(id));
     console.log("  \x1b[2m(the numbers: of " + HH.entities.length + " history entities " + entLose.length + " have no card and lose their popup [" + Object.entries(entLose.reduce((a, e) => { a[e.kind] = (a[e.kind] || 0) + 1; return a; }, {})).map(([k, n]) => n + " " + k).join(", ") + "]; of " + REG.size + " registry places " + placeLose.length + " have no card and lose theirs; the data of every one stays)\x1b[0m");
     const { ctx, page, errors } = await open(browser, READER);
     const tapCentre = async (touch) => { const b = await box(page); const x = b.w / 2, y = b.h / 2; await A(page, (c, p) => c.pickAt(p[0], p[1], p[2]), [x, y, !!touch]); await sleep(300); return [x, y]; };
@@ -249,24 +285,24 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
     const tappable = new Set(await A(page, (c) => c.study.tappableIds()));
     const keys = await A(page, (c) => c.study.keys());
     check("the hidden list is one button per name or mark a tap may open — " + keys.length + " buttons, every one tappable (a city stack is made of places with cards)", keys.length > 0 && keys.every((k) => tappable.has(k.id) || /^stk:/.test(k.id)));
-    const tappableFull = AS.tappableSet(IDX, "full", AS.flags(IDX, ST, "full", [], (id) => ({ collId: "x" })));
-    check("…the Full Atlas's tappable set is exactly the ids any card links (" + tappableFull.size + ")", tappable.size === tappableFull.size && [...tappable].every((id) => tappableFull.has(id)));
+    const tappableFull = AS.tappableSet(IDX, "full", AS.flags(IDX, ST, "full", [], (id) => ({ collId: "x" })), UNLINKED);
+    check("…the Full Atlas's tappable set is exactly the ids any card links and the " + UNLINKED.length + " unlinked states of the history (" + tappableFull.size + ")", tappable.size === tappableFull.size && [...tappable].every((id) => tappableFull.has(id)));
     allErrors.push(...errors); await ctx.close();
   }
 
   /* ------------------------------------------------------------------ 3  the popup's rows */
   console.log("\n\x1b[1m3) the popup lists each card as a row: title, deck, due; Personal says how many more the Full Atlas has\x1b[0m\n");
-  {
-    const PLACE = "pl:q180212";   // the Roman Forum: several of the reader's Roman cards are about it, and more that are not
+  if (want(3)) {
+    const PLACE = ROME_PLACE;   // a place of Rome (from the data, see ROME_PLACE): the reader has studied some of its cards, and it has more that the reader has not
     const all = IDX.cardsOfPlace.get(PLACE) || [], own = all.filter((id) => ST.cardSet.has(id)), dueSet = new Set(READER.filter((id, i) => i % 3 === 0));
-    check("the Forum has cards of the reader's and cards that are not (" + own.length + " of " + all.length + ")", own.length >= 2 && all.length > own.length);
+    check(ROME_PLACE_NAME + " has cards of the reader's and cards that are not (" + own.length + " of " + all.length + ")", !!PLACE && own.length >= 2 && all.length > own.length);
     const rows = (page) => page.$$eval(".atlas2-study-cards .atlas2-study-card", (as) => as.map((a) => ({ id: a.getAttribute("data-card"), href: a.getAttribute("href"), title: a.querySelector(".atlas2-study-title").textContent.trim(), deck: (a.querySelector(".atlas2-study-deck") || {}).textContent || "", due: a.getAttribute("data-due") === "1", badge: !!a.querySelector(".atlas2-study-due"), studied: !!a.querySelector(".atlas2-study-mine") })));
     const others = (page) => page.$eval(".atlas2-card", (e) => { const o = e.querySelector(".atlas2-study-others, .atlas2-study-tofull, .atlas2-study-more"); return o ? o.textContent.trim() : ""; });   // 2026-10-19: the "N more cards … Show the Full Atlas" line and the "and N more" button are gone from every popup
     const { ctx, page, errors } = await open(browser, READER);
     const openPlace = async (pg) => { await A(pg, (c, id) => c.select(id, { open: true }), PLACE); await pg.waitForSelector(".atlas2-study-cards", { state: "attached", timeout: 20000 }); await sleep(200); };
     await openPlace(page);
     let r = await rows(page);
-    check("Personal: one row per card of the reader's about the Forum, in the Node order", r.length === own.length && r.every((x, i) => x.id === own[i]), r.map((x) => x.id).join(","));
+    check("Personal: one row per card of the reader's about the place, in the Node order", r.length === own.length && r.every((x, i) => x.id === own[i]), r.map((x) => x.id).join(","));
     check("…each row has a title and a deck chip", r.every((x) => x.title.length > 2 && x.deck.length > 1), r.map((x) => x.deck).join(" / "));
     check("…and says which are due now (the seed makes every third card due)", r.every((x) => x.due === dueSet.has(x.id) && x.badge === x.due), r.map((x) => x.id + (x.due ? " due" : "")).join(", "));
     check("…each row is a link to the card's own page", r.every((x) => x.href === "#card/" + x.id));
@@ -291,7 +327,7 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 4  city stacks and the pager */
   console.log("\n\x1b[1m4) city stacks: one mark with a count for the places of one city within 28 px; the popup pages through them\x1b[0m\n");
-  {
+  if (want(4)) {
     const ROME = "city:1159151593";
     const cities = [...REG.values()].filter((r) => /^(capital|city|town)$/.test(r.kind) && r.at);
     const linkedRows = IDX.ids.filter((id) => !id.startsWith("pol:") && REG.has(id)).map((id) => { const r = REG.get(id), p = r.src === "places" && r.within ? REG.get(r.within) : null; return { id, kind: r.kind, within: p ? p.id : "", pk: p ? p.kind : "", at: r.at }; });
@@ -359,7 +395,7 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 5  a glyph per class */
   console.log("\n\x1b[1m5) glyphs: a shape per class, told apart by shape, legible at 8 px (the capital's square at 16), a 32 px hit area; areas have no mark; the Legend lists them\x1b[0m\n");
-  {
+  if (want(5)) {
     const { ctx, page, errors } = await open(browser, READER, { dsf: 2 });   // 2x since 2026-10-18 b: a glyph is read at 2 device px per CSS px, so its silhouette has the pixels to tell a saltire from a disc under the names' halo
     await mode(page, "full"); await year(page, 2025);
     // the glyphs' pixels: a bitmap of the ink round each mark on the label canvas, compared pairwise (Jaccard) — a shape, not a colour, tells them apart.
@@ -380,7 +416,23 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
       if (!lone) { const l = lv.find((m) => m.cls && m.cls !== "stack" && !lv.some((o) => o !== m && Math.hypot(o.x - m.x, o.y - m.y) < 40)); if (l) lone = { id: l.id, hit: (await A(page, (c, p) => c.study.near(p[0] + 15, p[1], false), [l.x, l.y])).includes(l.id) }; }   // asked in this view, before the next moves it
       mk = mk.concat(await marks(page));
     }
-    check("three views at 1.5 km/px draw marks of the settlement, site, battle and peak classes (and a stack) at 6 px or larger", ["settlement", "site", "battle", "peak", "stack"].every((c) => seenCls[c]), Object.entries(seenCls).map(([c, n]) => c + " " + n).join(", "));
+    /* THE RING'S SAMPLE (2026-12-06): a ring is sampled only where no other mark stands within its box, and with the places re-derived (2026-12-04) none of the three views has such a
+       ring any more (five rings seen, each with a neighbour) — the size check below read "undefined px". The suite now goes on to the cities the DATA gives a stack that is no capital
+       (two or more card-linked places within the city's reach), the fullest first, each centred at the same zoom, until a ring stands clear. */
+    if (!sample.stack) {
+      const cities5 = [...REG.values()].filter((r) => /^(capital|city|town)$/.test(r.kind) && r.at);
+      const rows5 = IDX.ids.filter((id) => !id.startsWith("pol:") && REG.has(id)).map((id) => { const r = REG.get(id), p = r.src === "places" && r.within ? REG.get(r.within) : null; return { id, kind: r.kind, within: p ? p.id : "", pk: p ? p.kind : "", at: r.at }; });
+      const of5 = AS.cityMembership(rows5, cities5, { km: 3 }).of, per5 = new Map(); for (const [id, c] of of5) per5.set(c, (per5.get(c) || 0) + 1);
+      const ringCities = [...per5.entries()].filter(([c, n]) => n >= 2 && REG.get(c) && REG.get(c).kind !== "capital").sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).slice(0, 12).map(([c]) => REG.get(c));
+      for (const city of ringCities) {
+        await view(page, city.at[0], city.at[1], 1.5); await sleep(600); await settle(page); await sleep(300);   // a long jump: the stack is whole only once the layout has settled (read too early it was two of Amritsar's three places with the third's mark on the ring)
+        const lv = await live(page), m = lv.find((q) => q.cls === "stack" && q.city === city.id && q.h >= 3 && !q.ox && !q.oy && !lv.some((o) => o !== q && Math.hypot(o.x - q.x, o.y - q.y) < 2 * q.h + 6));   // the city's own ring, at its true point (a nudged ring draws a hairline, which is not the ring)
+        if (m) { sample.stack = { m, mask: await mask(m) }; console.log("  (the ring sampled is " + m.name + "'s, " + m.count + " places, half-extent " + m.h.toFixed(2) + " px)"); break; }
+      }
+    }
+    // 2026-12-05: `battle` left this list ON PURPOSE. A battle is marked in its own year only (the large saltire; test-atlas-years.js §3 measures its size and
+    // its name) and these three views are today's, so El Alamein's and Dunkirk's saltires are lawfully absent — asserted below
+    check("three views at 1.5 km/px draw marks of the settlement, site and peak classes (and a stack) at 6 px or larger, and no battle: a battle is marked in its own year only (2026-12-05)", ["settlement", "site", "peak", "stack"].every((c) => seenCls[c]) && !seenCls.battle, Object.entries(seenCls).map(([c, n]) => c + " " + n).join(", "));
     check("each sampled glyph has ink (at least 12 outline pixels at 8 px, 16 for the capital's square): " + Object.keys(sample).join(", "), Object.keys(sample).length >= 4 && Object.values(sample).every((s) => s.mask.n >= 12), Object.entries(sample).map(([c, s]) => c + " " + s.mask.n + "px").join(", "));
     // THE DRAWN SIZES (decision a, 2026-10-18; the owner's phone: "circles, diamonds and every other icon except the capital-city squares should be about
     // 50 % smaller"): the ink's span, read off the canvas — a disc's and a diamond's are about half the capital square's (before: the same 15–16 px)
@@ -389,7 +441,13 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
     const HALO_EXTRA = 2.6;   // the names' halo adds 1.3 px each side of every glyph (2026-10-18 b): the ratio of the GLYPHS is the ratio of the spans without it
     const ratio = (c) => spans.capital ? (spans[c] - HALO_EXTRA) / (spans.capital - HALO_EXTRA) : NaN;
     check("the capital's square is drawn at its full size (14–17 px across at 1.5 km/px) and a city's disc and a site's diamond at about half of it (0.35–0.65)", spans.capital >= 14 && spans.capital <= 17 && ["settlement", "site"].every((c) => spans[c] > 0 && ratio(c) >= 0.35 && ratio(c) <= 0.65), Object.entries(spans).map(([c, v]) => c + " " + v + "px").join(", ") + "; disc/capital " + ratio("settlement").toFixed(2) + ", diamond/capital " + ratio("site").toFixed(2));
-    check("…and the city ring stays large enough for its count: 16–20 px of ink across (a 9.5 px half-extent, its 2 px outline inside it: a 9 px bold two-digit figure needs an inner radius of about 7 px)", spans.stack >= 16 && spans.stack <= 20, spans.stack + " px");
+    /* 2026-12-06: (i) × the Text size — Large is the default since Oct 2026 (app.js: `fontSize: "large"`, --fs 1.14) and every mark follows it (`ringHalf(half, scale)`), so the 16–20 px of Medium
+       are 18.2–22.8 px here; the factor is the page's own (`labelScale`). (ii) the ring's HEIGHT: its name stands 3 px to its right or left, so the height is the measure that no name
+       can widen. (iii) the ring sampled is its city's own, at its true point, once the layout has settled (see the loop above). */
+    const LS5 = await A(page, (c) => c.labelScale());
+    const spanY = (mk) => { let y0 = mk.w, y1 = -1; for (let y = 0; y < mk.w; y++) for (let x = 0; x < mk.w; x++) if (mk.bits[y * mk.w + x]) { if (y < y0) y0 = y; if (y > y1) y1 = y; } return y1 < 0 ? 0 : (y1 - y0 + 1) / mk.k; };
+    const ringTall = sample.stack ? spanY(sample.stack.mask) : NaN;
+    check("…and the city ring stays large enough for its count: 16–20 px of ink tall × the Text size (" + LS5 + ": " + (16 * LS5).toFixed(1) + "–" + (20 * LS5).toFixed(1) + " px; a 9.5 px half-extent, its 2 px outline inside it: a 9 px bold two-digit figure needs an inner radius of about 7 px)", LS5 > 0 && ringTall >= 16 * LS5 && ringTall <= 20 * LS5, ringTall + " px tall, " + spans.stack + " px across");
     const pairs = []; const cs = Object.keys(sample); for (let i = 0; i < cs.length; i++) for (let j = i + 1; j < cs.length; j++) pairs.push([cs[i], cs[j], jaccard(sample[cs[i]].mask, sample[cs[j]].mask)]);
     // 2026-10-18 b: 75 % became 88 % on purpose. A mark by day is a FILLED dark glyph of 6 px (its halo aside), where it was a 8 px hollow outline: the fills of a disc, a house and a diamond overlap more than their outlines did (settlement/building 0.84, site/building 0.80 measured at 2 device px per CSS px; the dark theme has always drawn them filled). The classes still differ in size, corners and class (the capital's square, the saltire, the triangle), and the Legend names them.
     check("every pair of classes differs by SHAPE: the filled bitmaps overlap by at most 88 % (Jaccard)", pairs.length >= 6 && pairs.every((p) => p[2] <= 0.88), pairs.map((p) => p[0] + "/" + p[1] + " " + p[2].toFixed(2)).join(", "));
@@ -419,21 +477,23 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 6  the labels' text */
   console.log("\n\x1b[1m6) names: no parenthetical on a label, two lines past 22 characters, the short name past 28; the popup keeps the full name; the 28 px rule holds\x1b[0m\n");
-  {
+  if (want(6)) {
     const { ctx, page, errors } = await open(browser, READER);
     await year(page, 2025);
     const find = (name) => [...REG.values()].find((r) => r.name === name);
     const cases = [
       { name: "Malia (archaeological site)", view: [25.49, 35.293, 0.15], text: "Malia", lines: 1 },   // at the zoom cap: at 1.5 km/px the Cretan sites stand on both its sides and the name is not drawn (decision c, 2026-10-18)
-      { name: "Second Battle of El Alamein", view: [28.9, 30.8, 1.5], text: "Second Battle of El Alamein", lines: 2 },
+      // a battle, read in its own year where the page marks it (2026-12-05): a registry battle row's own generated years, the large saltire and the bold name on the row's own id
+      ...(BATTLE_ROW ? [{ name: BATTLE_ROW.name, view: [BATTLE_ROW.at[0], BATTLE_ROW.at[1], 0.15], text: BATTLE_ROW.name, lines: 2, year: BATTLE_ROW.years[0] }] : [{ name: "a dated battle with a name of 23 to 28 characters", missing: true }]),   // at the zoom cap, as Malia: a name with a mark on both its sides is not drawn (decision c, 2026-10-18)
       { name: "Bhimbetka rock shelters", view: [77.6, 22.9, 1.5], text: "Bhimbetka rock shelters", lines: 2 },
       { name: "Boma, Democratic Republic of the Congo", view: [13.05, -5.85, 1.5], text: "Boma", lines: 1 },
     ];
     for (const c of cases) {
-      const row = find(c.name);
+      const row = c.missing ? null : find(c.name);
       if (!row || !READER.some((id) => (IDX.cardsOfPlace.get(row.id) || []).includes(id))) { check(c.name + ": a card of the reader's is about it", false); continue; }
+      await year(page, c.year != null ? c.year : 2025);
       await view(page, c.view[0], c.view[1], c.view[2]);
-      const lab = (await labels(page)).find((p) => p.id === row.id);
+      const lab = (await labels(page)).find((p) => p.id === (c.lab || row.id));
       check("'" + c.name + "' is labelled \"" + c.text + "\"" + (c.lines === 2 ? " on two lines" : ""), !!lab && lab.text === c.text && lab.rects.length === c.lines && lab.glyphs === c.text.length, lab ? JSON.stringify([lab.text, lab.rects.length, lab.glyphs]) : "not placed");
       if (lab) {
         const h = Math.max(...lab.rects.map((r) => r[3] - r[1])) / 2, gap = Math.min(...lab.rects.map((r) => Math.hypot(Math.max(r[0] - lab.sx, 0, lab.sx - r[2]), Math.max(r[1] - lab.sy, 0, lab.sy - r[3]))));
@@ -449,7 +509,7 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 7  stacks never overlap (decision c, 2026-10-17) */
   console.log("\n\x1b[1m7) stacks never overlap: a ring that would sit on another ring or mark is nudged apart along the centre line (≤ 20 px) with a hairline to its true point — Rome and Vatican City at the closest zoom\x1b[0m\n");
-  {
+  if (want(7)) {
     const ROME = "city:1159151593", VAT = "city:1159127243";
     const { ctx, page, errors } = await open(browser, READER, { phone: true });
     await mode(page, "full"); await year(page, 2025);
@@ -481,12 +541,21 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 8  the stack's list (decision f, 2026-10-17) */
   console.log("\n\x1b[1m8) a stack of more than 8 places lists its places' names above the pager; a tap jumps to the place; the swipe, the arrows and \"n of N\" stay\x1b[0m\n");
-  {
+  if (want(8)) {
     const ROME = "city:1159151593", VAT = "city:1159127243";
-    const { ctx, page, errors } = await open(browser, READER, { phone: true });
+    // THE FIXTURE: CARD_PLACES_MANY (see its note at the head of the file) — asserted here to be needed, and to do what it says
+    const spare = SPARE_ROME;
+    {
+      const cities8 = [...REG.values()].filter((r) => /^(capital|city|town)$/.test(r.kind) && r.at);
+      const rows8 = IDX.ids.filter((id) => !id.startsWith("pol:") && REG.has(id)).map((id) => { const r = REG.get(id), p = r.src === "places" && r.within ? REG.get(r.within) : null; return { id, kind: r.kind, within: p ? p.id : "", pk: p ? p.kind : "", at: r.at }; });
+      const per8 = new Map(); for (const [, c] of AS.cityMembership(rows8, cities8, { km: 3 }).of) per8.set(c, (per8.get(c) || 0) + 1);
+      const most = Math.max(...per8.values());
+      check("the fixture is needed: in the shipped data no city's stack has more than 8 places (the fullest has " + most + "), and places.js has " + spare.length + " more of Rome's that no card links", most <= 8 && spare.length >= 2, spare.map((id) => REG.get(id).name).join(", "));
+    }
+    const { ctx, page, errors } = await open(browser, READER, { phone: true, cardPlaces: CARD_PLACES_MANY });
     await mode(page, "full"); await year(page, 2025); await view(page, 12.49, 41.89, 3);
     const lv = await live(page), sm = lv.find((m) => m.members && m.city === ROME);
-    check("Rome's stack in the Full Atlas holds more than 8 places", !!sm && sm.count > 8, sm ? String(sm.count) : "no stack");
+    check("with them linked, Rome's stack in the Full Atlas holds more than 8 places", !!sm && sm.count > 8 && spare.filter((id) => sm.members.includes(id)).length >= 2, sm ? sm.count + " places, " + spare.filter((id) => sm.members.includes(id)).length + " of the " + spare.length + " linked by the fixture" : "no stack");
     const b = await box(page);
     await page.touchscreen.tap(b.x + sm.x, b.y + sm.y); await sleep(600);
     const st = async () => page.evaluate(() => { const c = document.querySelector(".atlas2").__atlas2, ul = document.querySelector(".atlas2-pager-list"), rows = [...ul.querySelectorAll("button[data-i]")]; return { hidden: ul.hidden, n: rows.length, names: rows.map((r) => r.firstChild.textContent), current: rows.findIndex((r) => r.getAttribute("aria-current") === "true"), scrolls: ul.scrollHeight > ul.clientHeight + 2, h: ul.getBoundingClientRect().height, pagerN: document.querySelector(".atlas2-pager-n").textContent, pagerHidden: document.querySelector(".atlas2-pager").hidden, sel: c.selectedId(), stack: c.study.stack(), listBottom: ul.getBoundingClientRect().bottom, rowTop: document.querySelector(".atlas2-pager-row").getBoundingClientRect().top }; });
@@ -518,7 +587,7 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 9  a name never covers its own mark (decision d, 2026-10-17) */
   console.log("\n\x1b[1m9) a place's name never covers its own mark: in the Full Atlas at Rome, Athens and Jerusalem no label box covers more than 10 % of its own mark's box\x1b[0m\n");
-  {
+  if (want(9)) {
     const { ctx, page, errors } = await open(browser, READER, { phone: true });
     await mode(page, "full"); await year(page, 2025);
     const inter = (r, b) => Math.max(0, Math.min(r[2], b[2]) - Math.max(r[0], b[0])) * Math.max(0, Math.min(r[3], b[3]) - Math.max(r[1], b[1]));
@@ -542,7 +611,7 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 10  the owner's feedback of 2026-10-17: capitals, the house, bare names, the kinds */
   console.log("\n\x1b[1m10) 2026-10-17: a capital is a square and a building a house (b); a label drops its ', <country>' qualifier, the popup keeps it (d); the kinds decided (e)\x1b[0m\n");
-  {
+  if (want(10)) {
     const { ctx, page, errors } = await open(browser, READER);
     await mode(page, "full"); await year(page, 2025);
     const markOf = async (id) => (await marks(page)).find((m) => m.id === id) || null;
@@ -559,8 +628,8 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
     const kc = key.find((k) => k.cls === "capital"), kb = key.find((k) => k.cls === "building");
     check("the Legend lists the capital (a square) and the building (a house) with different glyphs", !!kc && !!kb && kc.d !== kb.d && /capital/i.test(kc.word) && /building/i.test(kb.word), key.map((k) => k.cls).join(","));
     // (d) the bare name on the label, the full name in the popup
-    // Kirchberg at the zoom cap: at 1.5 km/px Luxembourg's marks stand on both its sides and the name is not drawn (decision c, 2026-10-18)
-    for (const c of [{ id: "pl:q583718", name: "Kirchberg, Luxembourg", text: "Kirchberg", view: [6.1456, 49.6275, 0.15] }, { id: "pl:q1435589", name: "Folsom, New Mexico", text: "Folsom", view: [-103.9181, 36.8481, 1.5] }, { id: "pl:q2246183", name: "Cures, Sabinum", text: "Cures", view: [12.6866, 42.1825, 0.7] }]) {
+    // the first is QUALIFIED_ROW (from the data; Kirchberg, Luxembourg until 2026-12-04), at the zoom cap: at 1.5 km/px Luxembourg's marks stand on both its sides and the name is not drawn (decision c, 2026-10-18)
+    for (const c of [...(QUALIFIED_ROW ? [{ id: QUALIFIED_ROW.id, name: QUALIFIED_ROW.name, text: AS.bareName(QUALIFIED_ROW.name), view: [QUALIFIED_ROW.at[0], QUALIFIED_ROW.at[1], 0.15] }] : [{ id: "", name: "(no town of places.js has a qualified name)", text: "", view: [0, 0, 3] }]), { id: "pl:q1435589", name: "Folsom, New Mexico", text: "Folsom", view: [-103.9181, 36.8481, 1.5] }, { id: "pl:q2246183", name: "Cures, Sabinum", text: "Cures", view: [12.6866, 42.1825, 0.7] }]) {
       await view(page, c.view[0], c.view[1], c.view[2]);
       const lab = (await labels(page)).find((p) => p.id === c.id);
       check("'" + c.name + "' is labelled \"" + c.text + "\"", !!lab && lab.text === c.text, lab ? lab.text : "not placed");
@@ -574,7 +643,8 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
     check("Taranto is a living city: a disc (or a capital's square), not a site's diamond", !!tar && (tar.cls === "settlement" || tar.cls === "capital") && tar.marker !== "diamond", JSON.stringify(tar));
     await view(page, 30.6528, -28.3589, 3);
     const isa = await markOf("pl:q3782078");
-    check("Isandlwana is a battle: a saltire", !!isa && isa.cls === "battle" && isa.marker === "cross", JSON.stringify(isa));
+    // 2026-12-05: was "Isandlwana is a battle: a saltire" in today's view. Its class is still the battle's, but a battle is marked in its own year only, so today it has no mark
+    check("Isandlwana is a battle by class (a saltire's) and is not marked today: a battle is marked in its own year only", !isa && (await A(page, (c) => c.study.classOf("pl:q3782078"))) === "battle", JSON.stringify(isa || null));
     await view(page, -108.5172, 37.15, 3);
     const mv = await markOf("pl:q49693597");
     check("Mesa Verde is a site: a diamond", !!mv && mv.cls === "site" && mv.marker === "diamond", JSON.stringify(mv));
@@ -583,8 +653,8 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 11  the popup as a bottom sheet (2026-10-18) */
   console.log("\n\x1b[1m11) the popup is a bottom sheet on a phone: docked on the frame's bottom edge, three snap heights, a touch drag, 56 px rows, no sideways scroll; a 360 px panel on a desktop\x1b[0m\n");
-  for (const [w, h] of [[390, 844], [360, 740]]) {
-    const { ctx, page, errors } = await open(browser, READER, { phone: true, w, h });
+  for (const [w, h] of want(11) ? [[390, 844], [360, 740]] : []) {
+    const { ctx, page, errors } = await open(browser, READER, { phone: true, w, h, cardPlaces: CARD_PLACES_MANY });   // the fixture's stack of more than 8 places, for the pager's list at the peek (below)
     await mode(page, "full"); await year(page, -100); await view(page, 12.5, 41.9, 40);
     await A(page, (c) => c.select("pol:rome", { open: true })); await page.waitForSelector(".atlas2-study-cards", { state: "attached", timeout: 20000 }); await sleep(400);
     const geo = () => page.evaluate(() => { const c = document.querySelector(".atlas2").__atlas2, f = document.querySelector(".atlas2").getBoundingClientRect(), el = document.querySelector(".atlas2-card"), r = el.getBoundingClientRect(), body = el.querySelector(".atlas2-card-body"), rows = [...el.querySelectorAll(".atlas2-study-card")].map((a) => a.getBoundingClientRect().height); const first = body.firstElementChild; return { card: c.card(), sel: c.selectedId(), frame: [f.left, f.top, f.right, f.bottom], rect: [r.left, r.top, r.right, r.bottom], h: r.height, fh: c.frame()[1], rows, firstIsCards: !!first && first.classList.contains("atlas2-study-cards"), extras: el.querySelectorAll(".atlas2-card-chip, .atlas2-card-years, .atlas2-card-kind, .atlas2-card-facts, .atlas2-card-sources, .atlas2-disc, .atlas2-stats, .atlas2-card-desc").length, bodyKids: [...body.children].map((x) => x.className), scrollX: body.scrollWidth - body.clientWidth, docX: document.documentElement.scrollWidth - innerWidth, railShown: getComputedStyle(document.querySelector(".atlas2-rail")).display !== "none", zoomShown: getComputedStyle(document.querySelector(".atlas2-zoom")).display !== "none", heights: c.sheetHeights(), bodyShown: getComputedStyle(body).display !== "none", scrollTop: body.scrollTop }; });
@@ -623,7 +693,7 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
     } else check("a stack at Rome", false, "no ring found");
     allErrors.push(...errors); await ctx.close();
   }
-  {   // the desktop: a 360 px side panel with the same body
+  if (want(11)) {   // the desktop: a 360 px side panel with the same body
     const { ctx, page, errors } = await open(browser, READER); await mode(page, "full"); await year(page, -100); await A(page, (c) => c.select("pol:rome", { open: true })); await sleep(400);
     const d = await page.evaluate(() => { const el = document.querySelector(".atlas2-card"), r = el.getBoundingClientRect(), body = el.querySelector(".atlas2-card-body"); return { w: r.width, snap: document.querySelector(".atlas2").__atlas2.card().snap, firstIsCards: body.firstElementChild.classList.contains("atlas2-study-cards"), chip: (el.querySelector(".atlas2-card-chip") || {}).textContent || "", rows: [...el.querySelectorAll(".atlas2-study-card")].map((a) => a.getBoundingClientRect().height) }; });
     check("a desktop shows a 360 px side panel with the same body (the card rows alone, 56 px at least each, no kind chip — CHANGED 2026-10-19)", Math.abs(d.w - 360) <= 1 && d.snap === null && d.firstIsCards && d.chip === "" && d.rows.every((x) => x >= 56), JSON.stringify(d));
@@ -632,9 +702,10 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 12  whole-state selection (2026-10-18) */
   console.log("\n\x1b[1m12) a tap on empty land inside a state with a card selects the WHOLE state — its own colour kept and lifted, the outline, the others grey (Spotlight, 2026-12-04; gold until then) — kept through a drag and a year change; a state with no card gives nothing; marks and names keep priority; the keyboard route\x1b[0m\n");
-  for (const phone of [false, true]) {
+  for (const phone of want(12) ? [false, true] : []) {
     const who = phone ? "phone" : "desktop";
     const { ctx, page, errors } = await open(browser, READER, phone ? { phone: true } : {});
+    await A(page, (c) => c.setLayers({ biomes: false }));   // the colours below are sums over the palette's ONE land colour (biomes, on by default since 2026-12-05, are test-atlas-biomes.js's and test-atlas-neutral.js §4's)
     await mode(page, "full"); await year(page, -100); await view(page, -4, 40.3, 3);   // Roman Spain in 100 BCE: deep inside Rome's face, few marks
     await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.historyOK && c.historyOK(); }, null, { timeout: 120000 }); await settle(page);
     // a point of empty land: clear of marks, names and controls, inside the face alone — and not on a river's pixel (the Tiber, 1.5–2.4 CSS px wide since
@@ -649,14 +720,25 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
     /* Spotlight (2026-12-04): the selection is no longer gold — the state keeps its own colour, lifted on a shadow and outlined in white (#1b1712 by day until 2026-12-05, the owner: "highlighted areas should have a white outline, not black"),
        and every other state turns grey. `goldInk` (the name kept) counts the outline's opaque pixels on the label canvas (a name's black glyphs are #000, its halo light; their anti-aliased edges over the halo
        give a few hundred pixels of the same dark, so "none" is under 400 and an outline is over 1500 — 500 with the pointer down, at the gesture's resolution) */
-    const goldInk = () => page.evaluate(() => { const cv = document.querySelector(".atlas2-labels"), d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 200 && d[i] >= 250 && d[i + 1] >= 250 && d[i + 2] >= 250) n++; return n; });
-    const tinted = (a, b) => near(a, b, 6) && Math.max(a[0], a[1], a[2]) - Math.min(a[0], a[1], a[2]) >= 20;   // the tapped ground keeps the state's own slot colour (not greyed)
+    /* 2026-12-06, two later decisions this section had not been run against (§3 stopped the suite from 2026-12-04):
+       (i) THE OUTLINE IS 1.2 px, at rest and in a drag (368faf8, 2026-12-05, the owner: half as thick as the 2.4 it was). A 1.2 px line has almost no pixel it covers whole, so the count is of WHITE
+           pixels the line covers by a quarter or more (alpha > 60; white is the outline's alone on this canvas by day: the names' halo is #f7f6fb), in CSS px² (÷ the canvas's own scale², which
+           is lower during a gesture), so one threshold serves the desktop, the phone and the drag: none is under 100, an outline over 800 (1,282 to 4,024 measured over the six readings on a desktop and a phone).
+       (ii) MONOCHROME (c8e7b21, 2026-12-05, the owner: "change all the colored country maps to the monochrome grey country maps (except when a state is highlighted)"): before the tap Rome is the
+           one grey at the slot alpha over the land; selected it shows ITS OWN slot colour at that alpha — `histFill` is the page's answer for both, `over` the sum. */
+    const goldInk = () => page.evaluate(() => { const c = document.querySelector(".atlas2").__atlas2, cv = document.querySelector(".atlas2-labels"), k = cv.width / c.frame()[0], d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 60 && d[i] >= 250 && d[i + 1] >= 250 && d[i + 2] >= 250) n++; return Math.round(n / (k * k)); });
+    const INK_ON = 800, INK_OFF = 100;
+    const fillNow = () => A(page, (c) => { const f = c.fillAudit(), h = c.histFill("pol:rome"), land = c.palette().land; return !h ? null : { hex: h, grey: f.grey, slots: f.slotColours, px: [1, 3, 5].map((j, n) => Math.round(255 * land[n] + (parseInt(h.slice(j, j + 2), 16) - 255 * land[n]) * f.slotAlpha)) }; });
+    const chroma = (a) => Math.max(a[0], a[1], a[2]) - Math.min(a[0], a[1], a[2]);
+    const fill0 = await fillNow();
     const before = await pixel(page, clear[0], clear[1]);
+    check("before the tap Rome is the one grey of every state (monochrome, 2026-12-05): its fill is `fillAudit().grey`, and the pixel is that grey at the slot alpha over the land", !!fill0 && fill0.hex === fill0.grey && near(before, fill0.px, 6), JSON.stringify({ fill: fill0 && fill0.hex, grey: fill0 && fill0.grey, pixel: before, want: fill0 && fill0.px }));
     await tap(clear[0], clear[1]);
     const s1 = await A(page, (c, p) => ({ sel: c.selection(), id: c.selectedId(), card: c.card(), px: c.pixelAt(p[0], p[1]), here: [...document.querySelectorAll(".atlas2-card-here")].filter((e) => !e.hidden).length }), clear);
-    const ink1 = await goldInk();
-    check("the tap selects the whole state: Rome, its popup open, the tapped pixel keeps Rome's own colour", s1.id === "pol:rome" && s1.card.open && s1.card.id === "pol:rome" && tinted(s1.px, before), JSON.stringify({ id: s1.id, before, after: s1.px, card: s1.card }));
-    check("…its outline is stroked on the label canvas, from the face's rings at the view's level; one face under the tap, so no \"Also here\"", s1.sel.rings > 0 && s1.sel.points > 100 && ink1 > 1500 && s1.here === 0, JSON.stringify({ rings: s1.sel.rings, points: s1.sel.points, level: s1.sel.level, goldPixels: ink1 }));
+    const ink1 = await goldInk(), fill1 = await fillNow();
+    const lit = (px) => !!fill1 && fill1.slots.includes(fill1.hex) && fill1.hex !== fill1.grey && near(px, fill1.px, 6) && chroma(px) >= 20 && !near(px, before, 6);   // the tapped ground is Rome's own slot colour at the slot alpha: one of the five, not the grey it was
+    check("the tap selects the whole state: Rome, its popup open, the tapped pixel now Rome's own slot colour (the selection alone has a colour)", s1.id === "pol:rome" && s1.card.open && s1.card.id === "pol:rome" && lit(s1.px), JSON.stringify({ id: s1.id, before, after: s1.px, want: fill1 && fill1.px, fill: fill1 && fill1.hex, card: s1.card }));
+    check("…its outline is stroked on the label canvas, from the face's rings at the view's level; one face under the tap, so no \"Also here\"", s1.sel.rings > 0 && s1.sel.points > 100 && ink1 > INK_ON && s1.here === 0, JSON.stringify({ rings: s1.sel.rings, points: s1.sel.points, level: s1.sel.level, goldPixels: ink1 }));
     // A DRAG keeps it lit: read with the pointer still down (the line alone — the glow waits for the settled frame), then after the release
     const v0 = await A(page, (c) => [c.view.lon, c.view.lat]);
     const d0f = await A(page, (c) => { const [W, H] = c.frame(), ch = c.chromeRects(); const free = (x, y) => !ch.some((r) => x >= r[0] - 8 && x <= r[2] + 8 && y >= r[1] - 8 && y <= r[3] + 8); for (let y = H * 0.3; y < H * 0.75; y += 20) for (let x = 20; x < W - 120; x += 20) if (free(x, y) && free(x + 90, y + 36)) return [x, y]; return null; });   // a start clear of the popup (a desktop's side panel opens over the frame)
@@ -665,41 +747,46 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
     await sleep(150); const mid = await A(page, (c) => ({ id: c.selectedId(), v: [c.view.lon, c.view.lat] })), inkMid = await goldInk();
     await page.mouse.up(); await sleep(900);
     const s2 = await A(page, (c) => ({ id: c.selectedId(), card: c.card().open, ent: c.selection().ent })), ink2 = await goldInk();
-    check("a drag keeps the selection lit: the view moved, the outline is drawn with the pointer down and after the release, the popup stays open", mid.id === "pol:rome" && (mid.v[0] !== v0[0] || mid.v[1] !== v0[1]) && inkMid > 500 && s2.id === "pol:rome" && s2.ent >= 0 && s2.card && ink2 > 1500, JSON.stringify({ mid, v0, inkMid, after: s2, ink2 }));
+    check("a drag keeps the selection lit: the view moved, the outline is drawn with the pointer down and after the release, the popup stays open", mid.id === "pol:rome" && (mid.v[0] !== v0[0] || mid.v[1] !== v0[1]) && inkMid > INK_ON && s2.id === "pol:rome" && s2.ent >= 0 && s2.card && ink2 > INK_ON, JSON.stringify({ mid, v0, inkMid, after: s2, ink2 }));
     // A YEAR CHANGE that keeps the state alive keeps the selection; one that does not draws nothing, and back again it is drawn again
     await year(page, -50); const y1 = await A(page, (c) => ({ id: c.selectedId(), faces: c.selection().faces.length, rings: c.selection().rings })), inkY1 = await goldInk();
     await year(page, 2025); const y2 = await A(page, (c) => ({ id: c.selectedId(), faces: c.selection().faces.length })), inkY2 = await goldInk();
     await year(page, -100); await sleep(600); const y3 = await A(page, (c) => ({ id: c.selectedId(), faces: c.selection().faces.length })), inkY3 = await goldInk();
-    check("a year change that keeps Rome alive keeps it selected and outlined (50 BCE); the present day draws no face of it; 100 BCE again draws it again", y1.id === "pol:rome" && y1.faces > 0 && y1.rings > 0 && inkY1 > 1500 && y2.id === "pol:rome" && y2.faces === 0 && inkY2 < 400 && y3.faces > 0 && inkY3 > 1500, JSON.stringify({ y1, inkY1, y2, inkY2, y3, inkY3 }));
+    check("a year change that keeps Rome alive keeps it selected and outlined (50 BCE); the present day draws no face of it; 100 BCE again draws it again", y1.id === "pol:rome" && y1.faces > 0 && y1.rings > 0 && inkY1 > INK_ON && y2.id === "pol:rome" && y2.faces === 0 && inkY2 < INK_OFF && y3.faces > 0 && inkY3 > INK_ON, JSON.stringify({ y1, inkY1, y2, inkY2, y3, inkY3 }));
+    // CLOSE KEEPS IT (2026-12-05, the owner): the popup's close button shuts the drawer, the state stays selected and outlined
+    await A(page, () => document.querySelector(".atlas2-card-close").click()); await sleep(400);
+    const sc = await A(page, (c) => ({ id: c.selectedId(), card: c.card().open })), inkC = await goldInk();
+    check("the popup's Close shuts the drawer and keeps the state selected and outlined", sc.id === "pol:rome" && !sc.card && inkC > INK_ON, JSON.stringify({ sc, inkC }));
     await view(page, -4, 40.3, 3);   // the view the drag moved, restored: `clear` is the same ground again
     // a tap on empty land ELSEWHERE closes it (a tap on no state, or on land no state covers)
     const sea = await A(page, (c, a) => { const [W, H] = c.frame(), ch = c.chromeRects(); const inChrome = (x, y) => ch.some((r) => x >= r[0] - 8 && x <= r[2] + 8 && y >= r[1] - 8 && y <= r[3] + 8); for (let y = 80; y < H * 0.6; y += 10) for (let x = 20; x < W - 20; x += 10) { if (inChrome(x, y) || c.study.near(x, y, a).length || c.hitAt(x, y).length) continue; if (!c.stackAt(x, y).length) return [x, y]; } return null; }, phone);
-    if (sea) { await tap(sea[0], sea[1]); const s3 = await A(page, (c) => ({ id: c.selectedId(), card: c.card().open })), ink3 = await goldInk(); check("a tap where nothing has a card clears it: no selection, no popup, no outline", s3.id === null && !s3.card && ink3 < 400, JSON.stringify({ s3, ink3 })); }
+    if (sea) { await tap(sea[0], sea[1]); const s3 = await A(page, (c) => ({ id: c.selectedId(), card: c.card().open })), ink3 = await goldInk(); check("a tap where nothing has a card clears it: no selection, no popup, no outline", s3.id === null && !s3.card && ink3 < INK_OFF, JSON.stringify({ s3, ink3 })); }
     // PRIORITY: a mark inside the face is picked, not the state under it
     const mk = await A(page, (c, touch) => { for (const m of c.study.liveMarks()) { if (m.members || !c.study.tappable(m.id)) continue; const near = c.study.near(m.x, m.y, touch); if (near.length !== 1 || near[0] !== m.id) continue; const s = c.stackAt(m.x, m.y); if (s.includes("pol:rome")) return { id: m.id, x: m.x, y: m.y }; } return null; }, phone);
     check("a lone mark lying inside Rome's face", !!mk, JSON.stringify(mk));
-    if (mk) { await tap(mk.x, mk.y); const s4 = await A(page, (c) => ({ id: c.selectedId(), card: c.card() })), ink4 = await goldInk(); check("a tap on it picks the MARK, not the state under it: the place's popup, no state outline", s4.id === mk.id && s4.card.open && s4.card.id === mk.id && ink4 < 400, JSON.stringify({ s4, ink4 })); }
+    if (mk) { await tap(mk.x, mk.y); const s4 = await A(page, (c) => ({ id: c.selectedId(), card: c.card() })), ink4 = await goldInk(); check("a tap on it picks the MARK, not the state under it: the place's popup, no state outline", s4.id === mk.id && s4.card.open && s4.card.id === mk.id && ink4 < INK_OFF, JSON.stringify({ s4, ink4 })); }
     // THE KEYBOARD ROUTE: the hidden list of names holds Rome's; Enter on it makes the same selection
     await A(page, (c) => c.clearSelection()); await sleep(300); await settle(page);
     const key = await page.evaluate(() => { const b = document.querySelector('.atlas2-keys button[data-id="pol:rome"]'); if (!b) return null; b.focus(); return b.textContent; });
     check("the hidden list of names on the map has a button for Rome (named for its row of the year since 2026-10-18: Roman Republic, Roman Empire …)", /^(Rome|Roman Republic|Roman Empire|Western Roman Empire), /.test(key || ""), key);
-    if (key) { await page.keyboard.press("Enter"); await sleep(900); const s5 = await A(page, (c, p) => ({ id: c.selectedId(), card: c.card(), rings: c.selection().rings, px: c.pixelAt(p[0], p[1]) }), clear), ink5 = await goldInk(); check("Enter on it selects the whole state the same way: its own colour, the outline, the popup", s5.id === "pol:rome" && s5.card.open && s5.rings > 0 && ink5 > 1500 && tinted(s5.px, before), JSON.stringify({ id: s5.id, rings: s5.rings, ink5, px: s5.px })); }
+    if (key) { await page.keyboard.press("Enter"); await sleep(900); const s5 = await A(page, (c, p) => ({ id: c.selectedId(), card: c.card(), rings: c.selection().rings, px: c.pixelAt(p[0], p[1]) }), clear), ink5 = await goldInk(); check("Enter on it selects the whole state the same way: its own colour, the outline, the popup", s5.id === "pol:rome" && s5.card.open && s5.rings > 0 && ink5 > INK_ON && lit(s5.px), JSON.stringify({ id: s5.id, rings: s5.rings, ink5, px: s5.px })); }
     // NO CARD, NO SELECTION: in the Personal Atlas Rome is not the reader's (no studied card links it) — the same tap does nothing
     await A(page, (c) => c.clearSelection()); await sleep(200); await mode(page, "personal");
     const ownPol = (await A(page, (c) => c.study.flags())).filter(([id, f]) => f === 2 && id === "pol:rome").length;
     check("the seeded reader has no studied card linking Rome (so in Personal it has no card by the rule)", ownPol === 0);
     const pBefore = await pixel(page, clear[0], clear[1]); await tap(clear[0], clear[1]);
     const s6 = await A(page, (c, p) => ({ id: c.selectedId(), card: c.card().open, stack: c.stackAt(p[0], p[1]), px: c.pixelAt(p[0], p[1]) }), clear), ink6 = await goldInk();
-    check("in the Personal Atlas the same tap inside Rome does nothing: no selection, no popup, no gold, the pixel unchanged", s6.id === null && !s6.card && s6.stack.length === 0 && ink6 < 400 && near(s6.px, pBefore, 6), JSON.stringify({ s6, ink6, pBefore }));
+    check("in the Personal Atlas the same tap inside Rome does nothing: no selection, no popup, no gold, the pixel unchanged", s6.id === null && !s6.card && s6.stack.length === 0 && ink6 < INK_OFF && near(s6.px, pBefore, 6), JSON.stringify({ s6, ink6, pBefore }));
     allErrors.push(...errors); await ctx.close();
   }
 
   /* ------------------------------------------------------------------ 13  a capital's stack is the capital's square with its count (decision d, 2026-10-18) */
   console.log("\n\x1b[1m13) 2026-10-18 d: a stack whose city is a capital is drawn as the capital's SQUARE with the count inside (Rome, Athens); any other city's stack stays the ring\x1b[0m\n");
-  {
+  if (want(13)) {
     const ROME = "city:1159151593", ATHENS_RE = /^city:/;
-    const { ctx, page, errors } = await open(browser, READER, { phone: true });
+    const { ctx, page, errors } = await open(browser, READER, { phone: true, cardPlaces: CARD_PLACES_MANY });   // the fixture's Rome of more than 9 places: the square is sized for a two-digit count
     await mode(page, "full"); await year(page, 2025);
+    const LS13 = await A(page, (c) => c.labelScale());   // the Text size's factor (Large is the default since Oct 2026: 1.11 on a phone): every mark's size follows it
     // the ink inside a stack's glyph: pixels that are neither transparent nor the glyph's fill (the count's digits and the outline), read off the label canvas within the inner square
     const inner = (m) => A(page, (c, m) => { const col = c.colours(), fill = (m.st === 2 ? col.markOwnFill : col.markFill) || col.halo, fr = parseInt(fill.slice(1, 3), 16), fg = parseInt(fill.slice(3, 5), 16), fb = parseInt(fill.slice(5, 7), 16); const cv = document.querySelector(".atlas2-labels"), k = cv.width / c.frame()[0], x = cv.getContext("2d"); const r = Math.max(1, Math.floor((m.h - 3.5) * k)), d = x.getImageData(Math.round(m.x * k) - r, Math.round(m.y * k) - r, 2 * r + 1, 2 * r + 1).data; let ink = 0, fillPx = 0; for (let i = 0; i < d.length; i += 4) { if (d[i + 3] < 100) continue; if (Math.abs(d[i] - fr) + Math.abs(d[i + 1] - fg) + Math.abs(d[i + 2] - fb) <= 60) fillPx++; else ink++; } return { ink, fillPx, k }; }, m);
     for (const [name, lon, lat, k, cityRe] of [["Rome at 1.2 km/px", 12.5, 41.9, 1.2, (m) => m.city === ROME], ["Athens at 0.6 km/px", 23.7275, 37.9838, 0.6, (m) => m.name === "Athens"]]) {
@@ -708,7 +795,7 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
       check(`${name}: the capital's stack is drawn (${stacks.map((m) => m.name + " " + m.count + " " + m.shape).join(", ")})`, !!cap, "no stack for the capital");
       if (!cap) continue;
       check(`${name}: ${cap.name}'s stack (${cap.count} places) is a SQUARE, not a ring`, cap.shape === "square" && cap.cls === "stack", cap.shape + " / " + cap.cls);
-      check(`${name}: the square is 20 px across (half-extent 10, AtlasStudy.squareHalf) — the ring is 19`, Math.abs(cap.h - 10) < 0.01, cap.h + " px half");
+      check(`${name}: the square is 20 px across × the Text size (${LS13}: half-extent ${(10 * LS13).toFixed(2)}, AtlasStudy.squareHalf) — the ring is 19 ×`, LS13 > 0 && Math.abs(cap.h - AS.squareHalf(AS.markHalf(k) * LS13, LS13)) < 0.01 && Math.abs(cap.h - 10 * LS13) < 0.01, cap.h + " px half");
       const px = await inner(cap);
       check(`${name}: the count is written inside it (${px.ink} ink pixels among ${px.fillPx} of the fill within the inner square at ${px.k} device px per CSS px)`, px.ink >= 8 && px.fillPx >= 8, JSON.stringify(px));
       if (name.startsWith("Rome")) check("Rome's count has two digits, which the square is sized for", cap.count >= 10, String(cap.count));
@@ -722,8 +809,8 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 14  the popup is its name and its cards (2026-10-19) */
   console.log("\n\x1b[1m14) every popup holds only its name, a close button and the cards set there — a country, a place, a people and a city stack, in all three modes\x1b[0m\n");
-  {
-    const COUNTRY = "adm0:jpn", PEOPLE = "pol:scythia", PLACE14 = "pl:q180212";
+  if (want(14)) {
+    const COUNTRY = "adm0:jpn", PEOPLE = "pol:scythia", PLACE14 = ROME_PLACE;
     const extra = [COUNTRY, PEOPLE].flatMap((id) => (IDX.cardsOfPlace.get(id) || []).slice(0, 3));
     const READER14 = [...new Set([...READER, ...extra])];
     const mine14 = new Set(READER14);
@@ -818,9 +905,10 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 15  the sheet's format (2026-10-19) */
   console.log("\n\x1b[1m15) the sheet: 56 px rows, a title on two lines before it is cut, the deck beneath, DUE at the right; no sideways overflow at 360, 390 and 412 px at the largest Text size; the peek fits its rows\x1b[0m\n");
-  {
-    const READER15 = [...new Set([...READER, ...(IDX.cardsOfPlace.get("pl:q180212") || []).slice(0, 30), ...(IDX.cardsOfPlace.get("adm0:jpn") || [])])];
-    const LONG = [...REG.values()].find((r) => /^Second Battle of El Alamein$/.test(r.name));
+  if (want(15)) {
+    const READER15 = [...new Set([...READER, ...(IDX.cardsOfPlace.get(MANY_PLACE) || []).slice(0, 30), ...(IDX.cardsOfPlace.get("adm0:jpn") || [])])];   // MANY_PLACE: the place with the most cards (the Roman Forum's 30 until 2026-12-04)
+    const LONG = LONG_ROW;   // the longest name a card-linked place has (El Alamein's row until 2026-12-04)
+    check("the fixtures are there: a place with at least 8 cards (" + REG.get(MANY_PLACE).name + ", " + nCards(MANY_PLACE) + ") and a long name (" + (LONG ? "“" + LONG.name + "”, " + LONG.name.length + " characters" : "none") + ")", nCards(MANY_PLACE) >= 8 && !!LONG && LONG.name.length >= 27);
     const oneCard = [...IDX.cardsOfPlace.entries()].find(([id, cs]) => /^pl:/.test(id) && cs.length === 1 && READER15.includes(cs[0]));
     const probe15 = (page) => page.evaluate(() => {
       const card = document.querySelector(".atlas2-card"), body = card.querySelector(".atlas2-card-body"), cr = card.getBoundingClientRect(), br = body.getBoundingClientRect();
@@ -837,10 +925,10 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
     for (const [w, h] of [[360, 740], [390, 844], [412, 915]]) {
       const { ctx, page, errors } = await open(browser, READER15, { phone: true, w, h, fontSize: "huge" });
       await mode(page, "full");
-      await A(page, (c, id) => c.select(id, { open: true }), "pl:q180212"); await page.waitForSelector(".atlas2-study-cards", { state: "attached", timeout: 20000 }); await sleep(500);
+      await A(page, (c, id) => c.select(id, { open: true }), MANY_PLACE); await page.waitForSelector(".atlas2-study-cards", { state: "attached", timeout: 20000 }); await sleep(500);
       let g = await probe15(page);
       const tag = `${w}×${h}, largest Text size (--fs ${g.fs.trim()})`;
-      check(`${tag}: the Forum's rows (${g.rows.length}) are all at least 56 px tall, full width of the sheet, with hairline dividers between them`, g.rows.length >= 8 && g.rows.every((r) => r.h >= 56 && r.l >= g.card[0] - 0.5 && r.r <= g.card[2] + 0.5) && g.divs.every((d) => d >= 0.5 && d <= 1.5), JSON.stringify({ min: Math.min(...g.rows.map((r) => r.h)), divs: g.divs.slice(0, 3) }));
+      check(`${tag}: the rows of the place with the most cards (${g.rows.length}) are all at least 56 px tall, full width of the sheet, with hairline dividers between them`, g.rows.length >= 8 && g.rows.every((r) => r.h >= 56 && r.l >= g.card[0] - 0.5 && r.r <= g.card[2] + 0.5) && g.divs.every((d) => d >= 0.5 && d <= 1.5), JSON.stringify({ min: Math.min(...g.rows.map((r) => r.h)), divs: g.divs.slice(0, 3) }));
       check(`${tag}: no horizontal overflow — the body, the sheet and the page`, g.bodyX <= 0 && g.cardX <= 0 && g.docX <= 0, JSON.stringify({ body: g.bodyX, card: g.cardX, doc: g.docX }));
       check(`${tag}: a title takes one or two lines and is cut off only after the second (${g.rows.filter((r) => r.titleLines > 2).length} of ${g.rows.length} run past two)`, g.rows.every((r) => r.shown >= Math.min(r.titleLines, 2) && r.shown <= 2 && (r.titleLines <= 2 || r.cut)), JSON.stringify(g.rows.filter((r) => r.shown < Math.min(r.titleLines, 2) || r.shown > 2).slice(0, 2)));
       check(`${tag}: the deck's name is a small muted line beneath the title (under 14 px × Text size)`, g.rows.every((r) => r.deckBelow && r.deckSize > 0 && r.deckSize <= 14 * parseFloat(g.fs) + 0.5 && r.deckFits), JSON.stringify(g.rows[0]));
@@ -849,7 +937,7 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
       check(`${tag}: the name is large (at least 20 px) on at most two lines`, g.titleFs >= 20 && g.titleLines <= 2, JSON.stringify({ fs: g.titleFs, lines: g.titleLines }));
       // the peek fits its content: one row → head and that row; many → head and three rows; never more than the half
       await A(page, (c) => c.clearSelection()); await sleep(200);
-      await A(page, (c, id) => c.select(id, { open: true }), "pl:q180212"); await sleep(500); g = await probe15(page);
+      await A(page, (c, id) => c.select(id, { open: true }), MANY_PLACE); await sleep(500); g = await probe15(page);
       const hs = await A(page, (c) => c.sheetHeights()), hgt = g.card[3] - g.card[1];
       const three = g.rows.slice(0, 3);
       check(`${tag}: at its peek (${Math.round(hgt)} px) the sheet shows the first three rows whole, no sliver of a fourth beyond its edge being the point — and it is no taller than the half (${hs.half})`, g.snap === "peek" && three.every((r) => r.bottom <= g.body[3] + 1) && hgt <= hs.half + 1, JSON.stringify({ snap: g.snap, hgt, half: hs.half, third: three[2] && three[2].bottom, bodyBottom: g.body[3] }));
@@ -858,6 +946,11 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
         await A(page, (c, id) => c.select(id, { open: true }), oneCard[0]); await sleep(500); const g1 = await probe15(page), h1 = g1.card[3] - g1.card[1];
         const fit = g1.gripH + g1.headH + g1.bodyPad[0] + g1.rows.reduce((a, r) => a + r.h, 0) + g1.bodyPad[1] + 2;
         check(`${tag}: a place with ONE card has a peek that fits it (${Math.round(h1)} px for head + 1 row, not ${Math.round(hs.peek)} for three)`, g1.rows.length === 1 && Math.abs(h1 - fit) <= 4 && g1.bodyX <= 0, JSON.stringify({ h1, fit, rows: g1.rows.length }));
+      }
+      if (LONGEST_ROW && LONGEST_ROW !== LONG) {   // the longest name the registry has: two lines and no more, cut after the second, nothing pushed sideways
+        await A(page, (c) => c.clearSelection()); await sleep(200);
+        await A(page, (c, id) => c.select(id, { open: true }), LONGEST_ROW.id); await sleep(500); const g3 = await probe15(page);
+        check(`${tag}: the longest name there is ("${LONGEST_ROW.name}", ${LONGEST_ROW.name.length} characters) is held to two lines`, g3.titleH <= g3.titleLh * 2 + 1 && g3.titleH >= g3.titleLh * Math.min(g3.titleLines, 2) - 1 && g3.bodyX <= 0 && g3.cardX <= 0 && g3.docX <= 0, JSON.stringify({ lines: g3.titleLines, h: g3.titleH, lh: g3.titleLh }));
       }
       if (LONG) {
         await A(page, (c) => c.clearSelection()); await sleep(200);
@@ -870,7 +963,7 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
     for (const theme of ["light", "night"]) {
       const { ctx, page, errors } = await open(browser, READER15, { phone: true });
       if (theme === "night") await page.evaluate(() => document.body.classList.add("night")); await sleep(300);
-      await mode(page, "full"); await A(page, (c, id) => c.select(id, { open: true }), "pl:q180212"); await sleep(600);
+      await mode(page, "full"); await A(page, (c, id) => c.select(id, { open: true }), ROME_PLACE); await sleep(600);
       const cr = await page.evaluate(() => {
         const px = (c) => { const m = /rgba?\(([^)]+)\)/.exec(c).slice(1)[0].split(",").map(Number); return { r: m[0], g: m[1], b: m[2], a: m.length > 3 ? m[3] : 1 }; };
         const bg = (e) => { for (let n = e; n; n = n.parentElement) { const c = px(getComputedStyle(n).backgroundColor); if (c.a > 0.99) return c; } return { r: 255, g: 255, b: 255, a: 1 }; };
@@ -893,7 +986,7 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 16  the legend's switches hide their icons (2026-10-19) */
   console.log("\n\x1b[1m16) Cities, Places and Physical hide their marks — not drawn, not tappable, not in the hidden list, their names gone; a stack keeps only the members whose class is on\x1b[0m\n");
-  {
+  if (want(16)) {
     const READER16 = [...new Set([...READER, ...(IDX.cardsOfPlace.get("pl:q1729630") || []).slice(0, 2)])];
     const SW = { cities: ["capital", "settlement", "stack"], places: ["site", "battle", "building"], physical: ["peak"] };
     const { ctx, page, errors } = await open(browser, READER16);
@@ -904,7 +997,9 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
       const live = c.study.liveMarks(), cls = (id) => c.study.classOf(id);
       return {
         marks: live.map((m) => ({ id: m.id, name: m.name, cls: m.cls, x: m.x, y: m.y, h: m.h, members: m.members, count: m.count, city: m.city, ink: alphaAt(m.x, m.y), mc: m.members ? m.members.map((id) => [id, cls(id)]) : null })),
-        rects: c.labelsLive().flatMap((e) => (e.p.rects || []).map((q) => [q[0] + e.dx, q[1] + e.dy, q[2] + e.dx, q[3] + e.dy])),
+        // a name's boxes — and, for a name laid along a path (a state's, a region's, a sea's: no boxes, its letters one by one), a box of 16 px round each letter: with the hidden class gone such a
+        // name may run over the freed ground (2026-12-06: the letters of a name stood on Mount Helicon's point once the peaks were off, and read as "a mark still drawn")
+        rects: c.labelsLive().flatMap((e) => (e.p.rects || []).map((q) => [q[0] + e.dx, q[1] + e.dy, q[2] + e.dx, q[3] + e.dy]).concat((e.p.glyphs || []).map((q) => [q[0] + e.dx - 16, q[1] + e.dy - 16, q[0] + e.dx + 16, q[1] + e.dy + 16]))),
         names: c.labels().filter((p) => p.text).map((p) => p.id), keys: c.study.keys().map((k) => k.id), layout: c.study.marks().map((m) => m.id),
       };
     });
@@ -934,11 +1029,11 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
       const inkBefore = clean.filter((m) => m.ink > 120).length, stillDrawn = hiddenSingles.filter((m) => s.marks.some((x) => x.id === m.id)).length;
       const centres = await page.evaluate((pts) => { const c = document.querySelector(".atlas2").__atlas2, cv = document.querySelector(".atlas2-labels"), dpr = cv.width / c.frame()[0], g = cv.getContext("2d", { willReadFrequently: true }); return pts.map(([x, y]) => { const d = g.getImageData(Math.round(x * dpr) - 1, Math.round(y * dpr) - 1, 3, 3).data; let a = 0; for (let i = 3; i < d.length; i += 4) a = Math.max(a, d[i]); return a; }); }, clean.map((m) => [m.x, m.y]));
       const empty = centres.filter((a) => a < 120).length;
-      check(`${sw} off: the canvas shows no mark where the hidden ones stood — ${empty} of ${clean.length} clear centres empty (all ${inkBefore} were ink before; ${stillDrawn} still in the layout)`, hiddenSingles.length === 0 || (stillDrawn === 0 && clean.length >= 1 && inkBefore === clean.length && empty >= Math.ceil(clean.length * 0.9)), JSON.stringify(centres.slice(0, 8)));
+      check(`${sw} off: the canvas shows no mark where the hidden ones stood — ${empty} of ${clean.length} clear centres empty (all ${inkBefore} were ink before; ${stillDrawn} still in the layout)`, hiddenSingles.length === 0 || (stillDrawn === 0 && clean.length >= 1 && inkBefore === clean.length && empty >= Math.ceil(clean.length * 0.9)), JSON.stringify(centres.slice(0, 8)) + " " + clean.filter((m, i) => centres[i] >= 120).map((m) => m.id + " " + m.cls + " at " + m.x.toFixed(1) + "," + m.y.toFixed(1) + " — within 16 px: " + s.marks.filter((o) => Math.hypot(o.x - m.x, o.y - m.y) < 16).map((o) => o.id + " " + Math.hypot(o.x - m.x, o.y - m.y).toFixed(1) + " px (half " + o.h.toFixed(1) + ")").join(", ")).join("; "));
       // not tappable: near() and the label hit list find none of them, and a tap on the spot opens none of them
       const nearBad = [];
       for (const m of hiddenSingles) { const r = await page.evaluate(([x, y]) => { const c = document.querySelector(".atlas2").__atlas2; return { near: c.study.near(x, y, true), hit: c.hitAt(x, y) }; }, [m.x, m.y]); if (r.near.includes(m.id) || r.hit.includes(m.id)) nearBad.push(m.id); }
-      for (const m of hiddenSingles.slice(0, 4)) { await A(page, (c, p) => c.pickAt(p[0], p[1], true), [m.x, m.y]); await sleep(150); const id = await A(page, (c) => c.selectedId()); if (id === m.id) nearBad.push("tap:" + m.id); await A(page, (c) => c.clearSelection()); }
+      for (const m of hiddenSingles.slice(0, 4)) { await A(page, (c, p) => c.pickAt(p[0], p[1], true), [m.x, m.y]); await sleep(150); const id = await A(page, (c) => c.selectedId()); if (id === m.id) nearBad.push("tap:" + m.id); await A(page, (c) => { c.clearSelection(); c.study.closeFan(); }); }   // closeFan (2026-12-06): a tap where other marks overlap fans THEM out, and the fan's hairlines stayed on the canvas through the next switch — one ran through Mount Helicon's point and read as "a mark still drawn"
       check(`${sw} off: the hidden marks are not tappable (no hit area, no popup)`, nearBad.length === 0, nearBad.slice(0, 3).join(","));
       const keyBad = s.keys.filter((id) => hiddenIds.has(id)), nameBad = s.names.filter((id) => hiddenIds.has(id));
       check(`${sw} off: none of them is in the hidden accessible list, and their names are not drawn`, keyBad.length === 0 && nameBad.length === 0, JSON.stringify({ keys: keyBad.slice(0, 3), names: nameBad.slice(0, 3) }));
@@ -959,8 +1054,15 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
 
   /* ------------------------------------------------------------------ 17  a capital stack's own name has priority (2026-10-19) */
   console.log("\n\x1b[1m17) a capital stack's own name: Rome at 18 CE is named beside its square, right or left, before any neighbour's name — above or below only at the zoom cap\x1b[0m\n");
-  {
+  if (want(17)) {
     const ROME17 = "city:1159151593";
+    /* 2026-12-06, the fixture from the data. "Ten places or more" was Rome's stack of 18 CE before the locators were named for their cities (2026-12-04); what the rule needs is a capital's STACK
+       (two places or more), and what the data allows is at most the places of Rome that are there in 18 CE: places.js rows of Rome's city membership inside their generated years (a gazetteer
+       city is not drawn in a past year; places by year, 2026-12-05). */
+    const cities17 = [...REG.values()].filter((r) => /^(capital|city|town)$/.test(r.kind) && r.at);
+    const rows17 = IDX.ids.filter((id) => !id.startsWith("pol:") && REG.has(id)).map((id) => { const r = REG.get(id), p = r.src === "places" && r.within ? REG.get(r.within) : null; return { id, kind: r.kind, within: p ? p.id : "", pk: p ? p.kind : "", at: r.at }; });
+    const rome18 = [...AS.cityMembership(rows17, cities17, { km: 3 }).of].filter(([id, c]) => c === ROME17 && REG.get(id).src === "places" && (!Array.isArray(REG.get(id).years) || ((REG.get(id).years[0] == null || 18 >= REG.get(id).years[0]) && (REG.get(id).years[1] == null || 18 <= REG.get(id).years[1])))).map(([id]) => id);
+    const named17 = { light: 0, night: 0 };
     const { ctx, page, errors } = await open(browser, READER, { phone: true });
     await mode(page, "full"); await A(page, (c) => c.labelDebug(true));
     for (const theme of ["light", "night"]) {
@@ -976,11 +1078,19 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
           const others = c.labelsLive().filter((e) => e.p.id !== st.id && e.p.text && e.p.rects && e.p.rects.some((q) => rect && q[0] + e.dx < rect[2] && q[2] + e.dx > rect[0] && q[1] + e.dy < rect[3] && q[3] + e.dy > rect[1])).map((e) => e.p.id);
           const marksOver = c.study.liveMarks().filter((m) => m.id !== st.id && rect && m.x + m.h > rect[0] && m.x - m.h < rect[2] && m.y + m.h > rect[1] && m.y - m.h < rect[3]).map((m) => m.id);
           const firstOther = order.findIndex((id) => !/^stk:/.test(id));
-          return { x: st.x, y: st.y, h: st.h, count: st.count, cap: st.cap, rect, text: lab ? lab.p.text : "", idx: order.indexOf(st.id), firstOther, others, marksOver, ox: st.ox, oy: st.oy, atCap: c.kmPerPx() <= 0.16 };
+          return { x: st.x, y: st.y, h: st.h, count: st.count, members: st.members, cap: st.cap, rect, text: lab ? lab.p.text : "", idx: order.indexOf(st.id), firstOther, others, marksOver, ox: st.ox, oy: st.oy, atCap: c.kmPerPx() <= 0.16, why: (c.labelWhy() || []).filter((w) => w.startsWith("Rome:")) };
         }, ROME17);
         const tag = `${theme}, ${k} km/px`;
-        check(`${tag}: Rome's capital stack is drawn, a square (${r && r.count} places)`, !!r && !r.missing && r.cap && r.count >= 10, JSON.stringify(r && (r.missing ? r : { count: r.count, cap: r.cap })));
+        check(`${tag}: Rome's capital stack is drawn, a square, of places of Rome that are there in 18 CE (${r && r.count} of the ${rome18.length} the data has)`, !!r && !r.missing && r.cap && r.count >= 2 && r.count === r.members.length && r.members.every((id) => rome18.includes(id)), JSON.stringify(r && (r.missing ? r : { count: r.count, cap: r.cap, notOfRome18: r.members.filter((id) => !rome18.includes(id)) })));
         if (!r || r.missing) continue;
+        /* the name, or the worker's own reason for none: a capital stack with a mark on all four sides and no move of 12 px that frees one is lawfully unnamed (test-atlas-capital-names.js part 4;
+           CLAUDE.md "a mark on all four sides") — said, not hidden, and never at more than one of the three zooms (counted below) */
+        if (r.text === "" && !r.rect) {
+          const why = r.why.find((w) => w.startsWith("Rome: study name finds no free side")), mt = why && /\((\d+) tries: (\d+) left the frame, (\d+) met a name or a control, (\d+) met a mark/.exec(why);
+          check(`${tag}: Rome's square has no name because all four sides met a mark (the worker's own reason)`, !!mt && mt[1] === "4" && Number(mt[2]) + Number(mt[3]) + Number(mt[4]) === 4 && Number(mt[4]) >= 3, why ? why.slice(why.indexOf("(")) : "no drop reason: " + r.why.join(" | ").slice(0, 200));
+          continue;
+        }
+        named17[theme]++;
         check(`${tag}: it carries its own name, "Rome"`, r.text === "Rome" && !!r.rect, JSON.stringify({ text: r.text, rect: r.rect }));
         if (!r.rect) continue;
         const cy = (r.rect[1] + r.rect[3]) / 2, gapR = r.rect[0] - (r.x + r.h), gapL = (r.x - r.h) - r.rect[2];
@@ -992,6 +1102,7 @@ const shot = async (page, name) => { if (!SHOTS) return; fs.mkdirSync(SHOTS, { r
       }
       await shot(page, "rome-name-" + theme);
     }
+    check("Rome's square carried its name at two of the three zooms at least, in each theme (light " + named17.light + ", night " + named17.night + ")", named17.light >= 2 && named17.night >= 2);
     allErrors.push(...errors); await ctx.close();
   }
 
