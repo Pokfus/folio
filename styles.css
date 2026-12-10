@@ -11557,6 +11557,13 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
    type), play, "more" — with the step arrows and the speed on a second line behind "more". While the map is dragged or pinched the controls fade to 35 %
    and return 1.5 s after the last finger lifts. Every target is 44 px (the brief asked for 40 at least); every size that is text follows Text size. */
 .atlas2-search-btn, .atlas2-menu-btn, .atlas2-menu, .atlas2-rail-more{display:none;}
+/* FULL-BLEED ON EVERY SCREEN (2026-12-10, on request: "it should be fullscreen, except for the menu"): above 640 px the Atlas was an 800 px rounded card
+   inside the stage's padding, the page background showing round it; now it is the whole page below the top bar, as on a phone below the tab bar */
+@media (min-width:641px){
+  .stage:has(.atlas2){padding:0; max-width:none;}
+  html:has(.atlas2), body:has(.atlas2){overscroll-behavior:none;}
+  .atlas2{border-radius:0; min-height:0; height:calc(100vh - var(--bar-h)); height:calc(100dvh - var(--bar-h));}
+}
 @media (max-width:640px){
   .stage:has(.atlas2){padding:0; max-width:none;}
   html:has(.atlas2), body:has(.atlas2){overscroll-behavior:none;}
