@@ -14576,7 +14576,22 @@ window.GLOSSARY = {
 "Mongols": "",
 "Hulegu_Khan": "",
 "Maymun-Diz": "",
-"Order_of_Assassins": ""
+"Order_of_Assassins": "",
+"Sicinnus": "",
+"Psyttaleia": "",
+"Mount_Aigaleo": "",
+"Ariabignes": "",
+"Artaphernes_(nephew_of_Darius_I)": "",
+"Abusir_Bana": "",
+"Cleveland_Museum_of_Art": "",
+"Phobos_(mythology)": "",
+"Deimos_(deity)": "",
+"Diomedes": "",
+"Aloeus": "",
+"Demodocus_(Odyssey_character)": "",
+"Tegea": "",
+"Helios": "",
+"Mixis": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21617,7 +21632,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sōami": "c. 1455 – 1525",
 "Tokiwa_Gozen": "1138 – c. 1180",
 "9th_National_Congress_of_the_Chinese_Communist_Party": "1969",
-"10th_National_Congress_of_the_Chinese_Communist_Party": "1973"
+"10th_National_Congress_of_the_Chinese_Communist_Party": "1973",
+"Sicinnus": "fl. 480 BCE",
+"Ariabignes": "died 480 BCE",
+"Artaphernes_(nephew_of_Darius_I)": "fl. 490–480 BCE",
+"Cleveland_Museum_of_Art": "founded 1913"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29137,7 +29156,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Michael_VIII_Palaiologos": ["Michael VIII Palaeologus","Michael VIII","Michael Palaeologus","Michael Palaiologos"],
 "Middle_Byzantine_period": ["Middle Byzantine Empire","middle Byzantine period","Middle Byzantine"],
 "Neandertal_(valley)": ["Neander valley","Neander Valley","Neanderthal valley"],
-"Plataea": ["Plataia","Plataeans"],
+"Plataea": ["Plataia","Plataeans","Plataean"],
 "Red_deer": ["Cervus elaphus"],
 "Tanegashima": ["Tanegashima Island"],
 "Theme_(Byzantine_district)": ["theme","thema","themata"],
@@ -31464,7 +31483,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Alchemy": ["alchemist","alchemists"],
 "Tung_oil": ["tung oil"],
 "Hulegu_Khan": ["Hülegü","Hulagu","Hülegü Khan","Hulagu Khan","Hulegu"],
-"Order_of_Assassins": ["Hashashin","Assassins","Nizari Ismailis"]
+"Order_of_Assassins": ["Hashashin","Assassins","Nizari Ismailis"],
+"Psyttaleia": ["Psyttalea"],
+"Mount_Aigaleo": ["Mount Aegaleos","Mount Aegaleo","Aegaleos"],
+"Ariabignes": ["Ariamenes"],
+"Artaphernes_(nephew_of_Darius_I)": ["Artaphernes","Artaphernes son of Artaphernes"],
+"Abusir_Bana": ["Busiris"],
+"Demodocus_(Odyssey_character)": ["Demodocus"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46375,7 +46400,22 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Mongols": ["people","history","mongolia","asia","13th century"],
 "Hulegu_Khan": ["person","history","mongols","iran","13th century"],
 "Maymun-Diz": ["building","castle","history","iran","nizari ismailis"],
-"Order_of_Assassins": ["people","religion","islam","history","iran","syria"]
+"Order_of_Assassins": ["people","religion","islam","history","iran","syria"],
+"Sicinnus": ["person","history","warfare","greece","athens","iran"],
+"Psyttaleia": ["island","geography","history","warfare","greece","attica"],
+"Mount_Aigaleo": ["mountain","geography","history","greece","attica"],
+"Ariabignes": ["person","history","warfare","iran","greece"],
+"Artaphernes_(nephew_of_Darius_I)": ["person","history","warfare","iran","greece"],
+"Abusir_Bana": ["city","history","religion","egypt","delta"],
+"Cleveland_Museum_of_Art": ["institution","art","museum","united states","ohio"],
+"Phobos_(mythology)": ["deity","mythology","religion","greece","ares"],
+"Deimos_(deity)": ["deity","mythology","religion","greece","ares"],
+"Diomedes": ["person","mythology","greece","trojan war","homer"],
+"Aloeus": ["person","mythology","greece","ares","poseidon"],
+"Demodocus_(Odyssey_character)": ["person","mythology","literature","greece","homer"],
+"Tegea": ["city","history","greece","arcadia","peloponnese"],
+"Helios": ["deity","mythology","religion","greece","sun"],
+"Mixis": ["concept","religion","language","greece","ares"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
@@ -46454,7 +46494,8 @@ window.GLOSSARY_TITLES = Object.assign(window.GLOSSARY_TITLES || {}, {
 "Ikenobō_Senkei": "Ikenobō Senkei",
 "Ikenobō_Senkō_II": "Ikenobō Senkō II",
 "Kisegawa": "Kisegawa",
-"Tatehana": "Tatehana"
+"Tatehana": "Tatehana",
+"Mixis": "Mixis"
 });
 
 /* ============================================================================

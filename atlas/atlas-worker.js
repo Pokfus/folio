@@ -1003,7 +1003,11 @@
     // round them, and the marker itself cannot be lost to a name; the capital's own name is placed in its turn
     // (with the study layer on, a PRESENT-DAY capital's dot is not reserved: the reader's own marks take the ground first, and the dot yields)
     const reservedMarker = new Map();
-    for (const c of cands) { if (c.row.kind !== "capital" || (study && !c.hist)) continue; const r = MARKER_R.capital * FS, x = c.a[0], y = c.a[1]; const m = [x - r - 1, y - r - 1, x + r + 1, y + r + 1]; if (fullyOn(m) && free(m)) { take(m, true); reservedMarker.set(c.row.id, m); } }
+    /* …and the index of each reserved square's rect, which the capital's OWN name may lie beside (2026-12-10, on request: "in the normal 'Map' version of
+       the atlas, capital cities are missing their text labels"). With no study layer a capital has no study mark, so `own0` was undefined and the
+       square's padded rect blocked its own name on all four sides — Paris, Berlin, Rome kept only their squares. */
+    const reservedIdx = new Map();
+    for (const c of cands) { if (c.row.kind !== "capital" || (study && !c.hist)) continue; const r = MARKER_R.capital * FS, x = c.a[0], y = c.a[1]; const m = [x - r - 1, y - r - 1, x + r + 1, y + r + 1]; if (fullyOn(m) && free(m)) { reservedIdx.set(c.row.id, rects.length); take(m, true); reservedMarker.set(c.row.id, m); } }
     const union = (list) => { let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity; for (const r of list) { if (r[0] < x0) x0 = r[0]; if (r[1] < y0) y0 = r[1]; if (r[2] > x1) x1 = r[2]; if (r[3] > y1) y1 = r[3]; } return [x0, y0, x1, y1]; };
     /* a straight run of glyphs centred at (x, y) at angle `ang` (radians, screen y down): glyph origins and one rect */
     const straight = (sh, x, y, ang) => {
@@ -1144,6 +1148,7 @@
         const r = MARKER_R[k] * FS, x = c.a[0], y = c.a[1];
         const mrect = [x - r - 1, y - r - 1, x + r + 1, y + r + 1];
         const own = reservedMarker.has(row.id);   // a capital's marker was reserved above and is its own ground
+        const ownSq = own && own0 == null ? reservedIdx.get(row.id) : own0;   // the name may stand beside its own reserved square (no study mark to skip on the plain Map)
         /* A PERIOD CAPITAL'S SQUARE UNDER A STUDY MARK IS THAT MARK (2026-10-18 c; the owner's phone: "inside the capital square of Rome there is a small square that blocks the stack number").
            Rome in the Roman Empire's years is a capital by the history's own statements, so this branch laid a second, 4 px-half square at the polity-index's coordinates for it — and where
            the study layer draws the city's capital square with its count (a stack, 10 px half) or a lone mark of its own, the small one lay over the count (at 0.15 km/px it hid the "8" of
@@ -1158,7 +1163,7 @@
         const g3 = 3 * FS, rr = studyPass && mk0 ? Math.max(r, mk0.h) : r;
         const tries = [[x + rr + g3 + sh.w / 2, y, 0], [x - rr - g3 - sh.w / 2, y, 0]].concat(studyPass && mk0 && !atCap ? [] : [[x, y - rr - g3 - sh.h / 2, 0], [x, y + rr + g3 + sh.h / 2, 0]]);
         let got = null;
-        for (const [tx, ty, ang] of tries) { const g = straight(sh, tx, ty, ang); if (fullyOn(g.rects[0]) && free(g.rects[0], null, own0)) { got = g; break; } }
+        for (const [tx, ty, ang] of tries) { const g = straight(sh, tx, ty, ang); if (fullyOn(g.rects[0]) && free(g.rects[0], null, ownSq)) { got = g; break; } }
         if (!got) {
           // a reserved capital marker whose name finds no free side keeps its marker (task 0a): the square under the empire's
           // name still says where the capital is, and a tap answers with the name; an unreserved one drops as before

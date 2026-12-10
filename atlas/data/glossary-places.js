@@ -5,7 +5,7 @@
    centre, the registry kind ("coord" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"cf33832151997e0f","counts":{"terms":1733,"points":1497,"countries":236,"windows":2616,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"132e7c8fc07b2200","counts":{"terms":1734,"points":1498,"countries":236,"windows":2617,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1501,6 +1501,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"cf33832151997e0f","counts":
 "Taurus_Mountains":"reg:1159103077",
 "Taygetus":"pl:q515809",
 "Tbilisi":"city:1159150961",
+"Tegea":"pl:q645234",
 "Tegucigalpa":"city:1159150583",
 "Tehran":"city:1159151551",
 "Telangana":"adm1:ind:in-ts",
@@ -3983,6 +3984,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"cf33832151997e0f","counts":
 "Taygetus":[22.35,36.954,"range",0,0,0],
 "Tbilisi":[44.789,41.727,"capital",0,0,0],
 "Tea_Horse_Road":[101.957,29.999,"coord",0,0,0],
+"Tegea":[22.429,37.464,"site",0,0,0],
 "Tegucigalpa":[-87.219,14.104,"capital",0,0,0],
 "Tehran":[51.422,35.674,"capital",0,0,0],
 "Telangana":[79.027,17.851,"admin1","adm1:ind:in-ts",0,15.89],
