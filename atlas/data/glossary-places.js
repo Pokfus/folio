@@ -5,7 +5,7 @@
    centre, the registry kind ("coord" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"132e7c8fc07b2200","counts":{"terms":1734,"points":1498,"countries":236,"windows":2617,"faces":441,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"980023490c6c9f19","counts":{"terms":1736,"points":1500,"countries":236,"windows":2619,"faces":441,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1134,6 +1134,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"132e7c8fc07b2200","counts":
 "Ostia_Antica":"pl:q1012797",
 "Ottawa":"city:1159151059",
 "Ouagadougou":"city:1159151173",
+"Oxford":"pl:q34217",
 "Ozarks":"reg:1159103699",
 "Oświęcim":"pl:q7342",
 "Oʻahu":"reg:1159103471",
@@ -1235,6 +1236,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"132e7c8fc07b2200","counts":
 "Psychro_Cave":"pl:q1643807",
 "Pueblo_Grande_Ruin_and_Irrigation_Sites":"pl:q4384906",
 "Puerto_Rico":"adm0:pri",
+"Pune":"city:1159151411",
 "Punjab":"adm1:ind:in-pb",
 "Punjab,_India":"adm1:ind:in-pb",
 "Putrajaya":"pl:q182378",
@@ -3423,6 +3425,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"132e7c8fc07b2200","counts":
 "Ottawa":[-75.702,45.419,"capital",0,0,0],
 "Ottoman_Empire":[39.836,33.913,"polity","pol:ottoman",1595,1.45],
 "Ouagadougou":[-1.527,12.372,"capital",0,0,0],
+"Oxford":[-1.258,51.752,"city",0,0,0],
 "Oxyrhynchus":[30.647,28.531,"coord",0,0,0],
 "Ozarks":[-91.746,36.639,"region",0,0,0],
 "Oświęcim":[19.221,50.038,"city",0,0,0],
@@ -3577,6 +3580,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"132e7c8fc07b2200","counts":
 "Puerto_Rico":[-66.48,18.23,"country","adm0:pri",0,26.81],
 "Puget_Sound":[-122.4,47.6,"coord",0,0,0],
 "Pulvinar_(Roman)":[12.481,41.898,"coord",0,0,0],
+"Pune":[73.848,18.532,"city",0,0,0],
 "Pungnaptoseong":[127.116,37.53,"coord",0,0,0],
 "Punjab":[75.512,30.721,"admin1","adm1:ind:in-pb",0,23.17],
 "Punjab,_India":[75.512,30.721,"admin1","adm1:ind:in-pb",0,23.17],

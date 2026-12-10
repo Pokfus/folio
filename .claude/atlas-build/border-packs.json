@@ -59,7 +59,7 @@
     },
     "russian-empire": {
       "states": {
-        "russian_empire": { "label": "Russian Empire", "cliopatria": ["Russian Empire"], "years": [1724,1796], "cards": ["ru-276","ru-341"], "why": "ru-276: Peter the Great near the end of his reign (1724); ru-341: Catherine the Great's empire in the year of her death (1796)." }
+        "russian_empire": { "label": "Russian Empire", "cliopatria": ["Russian Empire"], "years": [1724,1796,1900], "cards": ["ru-276","ru-296","ru-341"], "why": "ru-276: Peter the Great near the end of his reign (1724); ru-341: Catherine the Great's empire in the year of her death (1796). ru-296: the empire at its greatest extent as Cliopatria maps it (1900–1904)." }
       }
     },
     "silla": {
@@ -74,7 +74,7 @@
     },
     "ussr-pack": {
       "states": {
-        "ussr_pack": { "label": "Union of Soviet Socialist Republics", "cliopatria": ["Union of Soviet Socialist Republics"], "years": [1952,1960,1989], "cards": ["ru-616","ru-697","ru-716"], "why": "ru-697: the state Khrushchev governed ru-616: the state Stalin ruled, the year before his death; ru-716: the state Gorbachev led, in 1989" }
+        "ussr_pack": { "label": "Soviet Union", "cliopatria": ["Union of Soviet Socialist Republics"], "years": [1952,1960,1989], "cards": ["ru-616","ru-697","ru-716"], "why": "ru-697: the state Khrushchev governed ru-616: the state Stalin ruled, the year before his death; ru-716: the state Gorbachev led, in 1989" }
       }
     }
   }
