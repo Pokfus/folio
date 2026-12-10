@@ -24,8 +24,8 @@ and the facts grid, and 📖 **`docs/india-geography-card-plan.md`** is the clos
 admin-1 layer) — **read the sections each deck below points at before writing a card**. This file records only
 the running orders and the decisions particular to Japan.
 
-**Written so far: 16** — `gjp-501` Tokyo and the prefectures `gjp-001`–`gjp-015` (batches 1–3, below). The next
-card is the lowest `gjp-NNN` not in `data.js` — `gjp-016` Nagano:
+**Written so far: 21** — `gjp-501` Tokyo and the prefectures `gjp-001`–`gjp-020` (batches 1–4, below). The next
+card is the lowest `gjp-NNN` not in `data.js` — `gjp-021` Fukushima:
 
     node .claude/next-cards.js gjp- 5
 
@@ -230,6 +230,15 @@ silence; the glossary carries both spellings as aliases where a macron differs (
 - **Dropped for want of an opened source**: Kashima Shrine and the Tengu rising (Ibaraki), Mōri Motonari by name and Mazda
   (Hiroshima), the Ōnin War (Kyoto), Taga Castle's Emishi frontier and the 1876 borders (Miyagi), the 1858 treaty and 1869
   opening of Niigata's port (Niigata).
+
+**Batch 4 (2026-12-10), `gjp-016`–`gjp-020`**: Nagano Prefecture, Gifu Prefecture, Gunma, Tochigi, Okayama Prefecture.
+- **The Yearbook's other tables** carry the physical figures: 1-4 (lakes: Chūzenji), 1-5 (mountains: Okuhotaka, Nagano's 14 of
+  Japan's 21 peaks over 3,000 m) and 1-6 (river systems); each card's S2 citation names the tables it uses. Nagano's 965 mm
+  is the lowest annual rainfall of the 47 stations of table 1-10 (checked).
+- **Glossary**: `Nagano_`, `Gifu_`, `Gunma_`, `Tochigi_` and `Okayama_Prefecture` new.
+- **Dropped for want of an opened source**: Kawanakajima and Zenkōji (Nagano), Nobunaga's naming of Gifu (a capital-card
+  fact anyway) and Shirakawa-gō's inscription year (Gifu), Nakajima Aircraft and the capital's move to Maebashi (Gunma),
+  Kegon Falls and the Ashikaga clan (Tochigi), Bizen ware and Mizushima by name (Okayama).
 
 # The list
 

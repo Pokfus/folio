@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-10T21:27Z",
+ "generated": "2026-12-10T22:11Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9644,
+  "ok": 9647,
   "redirect-broader": 921,
-  "redirect-variant": 525,
+  "redirect-variant": 526,
   "section-redirect": 203,
   "disambiguation": 159,
   "none": 1021,
-  "disambig-resolved": 111,
+  "disambig-resolved": 112,
   "list-page": 5,
   "search-match": 10,
   "no-article": 8
@@ -98233,6 +98233,43 @@
    "answer": "Niigata Prefecture",
    "title": "Niigata Prefecture",
    "url": "https://en.wikipedia.org/wiki/Niigata_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-016": {
+   "answer": "Nagano Prefecture",
+   "title": "Nagano Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Nagano_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-017": {
+   "answer": "Gifu Prefecture",
+   "title": "Gifu Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Gifu_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-018": {
+   "answer": "Gunma",
+   "title": "Gunma Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Gunma_Prefecture",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Gunma"
+  },
+  "gjp-019": {
+   "answer": "Tochigi",
+   "title": "Tochigi Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Tochigi_Prefecture",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Tochigi"
+  },
+  "gjp-020": {
+   "answer": "Okayama Prefecture",
+   "title": "Okayama Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Okayama_Prefecture",
    "via": "glossary",
    "status": "ok"
   }

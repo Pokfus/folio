@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"66ba0d4b0b0ec344","counts":{"terms":1746,"points":1510,"countries":236,"windows":2640,"faces":446,"years":109},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"15fa35f5d9665e70","counts":{"terms":1748,"points":1512,"countries":236,"windows":2642,"faces":448,"years":109},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -550,6 +550,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"66ba0d4b0b0ec344","counts":
 "Gujarat":"adm1:ind:in-gj",
 "Gulf_of_Mexico":"sea:1159115399",
 "Gunib":"pl:q1025918",
+"Gunma_Prefecture":"adm1:jpn:jp-10",
 "Gustavia":"pl:q34112",
 "Guyana":"adm0:guy",
 "Gyeongbokgung":"pl:q482485",
@@ -1561,6 +1562,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"66ba0d4b0b0ec344","counts":
 "Tirana":"city:1159151117",
 "Tiryns":"pl:q217379",
 "Tiwanaku":"pl:q61750",
+"Tochigi_Prefecture":"adm1:jpn:jp-09",
 "Togo":"adm0:tgo",
 "Tokyo":"city:1159151609",
 "Tomb_of_Aegisthus":"pl:q16611485",
@@ -2572,6 +2574,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"66ba0d4b0b0ec344","counts":
 "Gulf_of_Mexico":[-92.446,25.171,"gulf",0,0,0],
 "Gulf_of_Ob":[73.5,68.833,"coord",0,0,0],
 "Gunib":[46.962,42.387,"town",0,0,0],
+"Gunma_Prefecture":[138.95,36.513,"admin1","adm1:jpn:jp-10",0,40,138.377,35.97,139.674,37.039],
 "Gupta_Empire":[78.075,25.021,"polity","pol:gupta",410,2.86,66.654,12.438,92.759,34.872],
 "Gustavia":[-62.849,17.899,"town",0,0,0],
 "Guyana":[-58.94,5.12,"country","adm0:guy",0,9.3,-61.4,1.19,-56.48,8.56],
@@ -4101,6 +4104,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"66ba0d4b0b0ec344","counts":
 "Tiryns":[22.8,37.599,"site",0,0,0],
 "Tiwanaku":[-68.673,-16.555,"site",0,0,0],
 "Tjaru":[32.375,30.935,"coord",0,0,0],
+"Tochigi_Prefecture":[139.818,36.724,"admin1","adm1:jpn:jp-09",0,40,139.306,36.201,140.267,37.144],
 "Togo":[1.06,8.81,"country","adm0:tgo",0,13.62,-0.17,6.1,1.78,11.13],
 "Tokugawa_shogunate":[138.569,36.984,"polity","pol:tokugawa",1865,2.65,123.703,24.269,148.887,50.164],
 "Tokyo":[139.749,35.687,"capital",0,0,0],
