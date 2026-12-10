@@ -35,13 +35,14 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1633", released: "2026-12-10T14:57Z" };
+window.FOLIO_VERSION = { v: "1.1635", released: "2026-12-10T15:43Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-10",
     t: "Country graphs, the Atlas by year, two games retired, 25 books",
     items: [
+      "Nineteen more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "A new <b>Japan</b> geography collection opens with its first card, and the Atlas now draws Japan's 47 <b>prefectures</b> when States and provinces is on.",
       "A card or glossary map that shades a state, a country or an area now opens zoomed so the whole of it <b>just fits the window</b>.",
       "25 new books in the Library, among them the <b>Tale of Genji</b>, the <b>Nihongi</b>, the <b>Heike Monogatari</b>, Nitobe's <b>Bushido</b> and Jung's <b>Psychology of the Unconscious</b>.",
@@ -95,7 +96,7 @@ window.CHANGELOG = [
       "On the Atlas, closing a state's drawer now keeps the state <b>selected</b>; tap another state or empty ground to change or clear it.",
       "The Atlas tidies its names: <b>Corinth</b> and <b>Serbia</b> plainly, no continent, subcontinent or steppe names, and smaller province names.",
       "On the Atlas, Actium is now marked as a site, and the <b>Polish Corridor</b> is named only in 1920–1939, the years it existed.",
-      "Fourteen more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
+      "Sixteen more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "The Atlas and its windows now draw every state and country in one <b>grey</b>; only the state you select shows its colour.",
       "The Atlas and its windows now colour the land by <b>biome</b> (forest, grassland, desert, tundra, ice); a Legend switch and a window button turn it off.",
       "With biomes and relief both on, the Atlas now keeps the <b>mountains</b> clearly visible: deeper shading, and heights tinted over the biome colour.",
