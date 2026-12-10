@@ -33878,6 +33878,8 @@ const BOOKS = {
       [/in his Léfe,/g, "in his Life,", "italic Life"],
       [/business of théChurch/g, "business of the Church", "a speck; the space lost"],
       [/one’s feet onthe brick floor/g, "one’s feet on the brick floor", "the space lost"],
+      [/\bThera-pont\b/g, "Therapont", "the line-end hyphen kept"],
+      [/(?<=with much violence of words, and) J sent/g, " I sent", "I read as J"],
     ],
     ocr: {
       opt: { noteRatio: 0.88, verseInd: 1.7, headExempt: /^CHAP/i, ocrLines: true, pencil: true,

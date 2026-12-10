@@ -1,6 +1,20 @@
 {
  "_about": "The reviewed result of sweeping every glossary link the reader draws in the Library (Nov 2026; .claude/book-gloss-sweep.js, then read against the sentence, book by book). books.<id>.off = wrong throughout that book; offIn = wrong in the listed chapters. doubtful = not applied: a policy question or an open case. book-emend.js writes off/offIn into books/<id>.js.",
  "books": {
+  "avvakum-life": {
+   "off": [
+    ["Yaroslav_the_Wise", "'a deacon of Yaroslav' — the town of Yaroslavl, not the prince of Kiev"]
+   ],
+   "offIn": [
+   ]
+  },
+  "igor-tale": {
+   "off": [
+    ["Rurik", "'To Rurik and David Rostislavic' — Rurik Rostislavich, a prince of the 12th century, not the founder of the dynasty (d. 879)"]
+   ],
+   "offIn": [
+   ]
+  },
   "aesop-fables": {
    "off": [
     ["Hedgehog_(weapon)", "the animal in the fable of the Fox and the Hedgehog — not the anti-submarine mortar"]
