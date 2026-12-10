@@ -14511,7 +14511,22 @@ window.GLOSSARY = {
 "Allegory_of_the_cave": "",
 "Form_of_the_Good": "",
 "Glaucon": "",
-"Speusippus": ""
+"Speusippus": "",
+"Cherkasy_(exonym)": "",
+"Cyrillic_script": "",
+"Edward_Lloyd_V": "",
+"Imperial_Japanese_Army_General_Staff_Office": "",
+"Imperial_Rescript_to_Soldiers_and_Sailors": "",
+"Tōseiha": "",
+"Ugaki_Kazushige": "",
+"Ukrainian_language": "",
+"Bovillae": "",
+"Rimini": "",
+"Statius": "",
+"Salii": "",
+"Ancile": "",
+"Porta_Capena": "",
+"Temple_of_Mars_Ultor": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21539,7 +21554,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dionysius_I_of_Syracuse": "ruled 405 – 367 BCE",
 "Hermippus_of_Smyrna": "fl. late 3rd century BCE",
 "Jerome": "c. 340–420 CE",
-"Maximinus_Daza": "c. 270–313 CE"
+"Maximinus_Daza": "c. 270–313 CE",
+"Edward_Lloyd_V": "1779–1834",
+"Imperial_Japanese_Army_General_Staff_Office": "1878–1945",
+"Imperial_Rescript_to_Soldiers_and_Sailors": "1882",
+"Tōseiha": "1930s",
+"Ugaki_Kazushige": "1868–1956",
+"Statius": "c. 45 – 96 CE",
+"Temple_of_Mars_Ultor": "2 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -22750,7 +22772,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Iguvium": ["Gubbio"],
 "Atiedian_Brotherhood": ["Atiedian Brothers","Atiedii"],
 "Clitumnus": ["Clitunno"],
-"Via_Flaminia": ["Flaminian Way"],
+"Via_Flaminia": ["Flaminian Way","Flaminian way"],
 "Spoletium": ["Spoleto"],
 "Tuder": ["Todi"],
 "Mevania": ["Bevagna"],
@@ -23202,7 +23224,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Empire_of_Japan": ["Imperial Japan","Dai Nippon Teikoku"],
 "Government-General_of_Korea": ["Chōsen Government-General"],
 "Imperial_Japanese_Army": ["Japanese army"],
-"Imperial_Way_Faction": ["Kōdōha","Kodoha"],
+"Imperial_Way_Faction": ["Kōdōha","Kodoha","Imperial Way"],
 "Japanese_colonial_empire": ["Japanese Empire","Japanese overseas empire"],
 "Kwantung_Army": ["Kwantung Garrison"],
 "Lytton_Report": ["Report of the Commission of Enquiry"],
@@ -23211,7 +23233,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Taishō_democracy": ["Taisho democracy"],
 "Basis_of_National_Policy": ["Fundamentals of National Policy"],
 "Battle_of_Shanghai": ["Shanghai 1937"],
-"February_26_Incident": ["2.26 Incident","Ni-niroku Incident"],
+"February_26_Incident": ["2.26 Incident","Ni-niroku Incident","February 26 incident","2-26 incident"],
 "Greater_East_Asia_Co-Prosperity_Sphere": ["Co-Prosperity Sphere"],
 "Japanese_withdrawal_from_the_League_of_Nations": ["Japan's withdrawal from the League of Nations"],
 "Marco_Polo_Bridge_Incident": ["Lugou Bridge Incident","Lukouchiao Incident","Marco Polo Bridge"],
@@ -26610,7 +26632,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Battle_of_the_Terek_River": ["Battle of the Terek"],
 "Edigu": ["Edigei","Yedigei","Idegei"],
 "Khanate_of_Kazan": ["Kazan Khanate","Khanate of Kazan"],
-"Grand_Principality_of_Moscow": ["Grand Duchy of Moscow","Muscovy","Grand Principality of Moscow"],
+"Grand_Principality_of_Moscow": ["Grand Duchy of Moscow","Muscovy","Grand Principality of Moscow","Muscovite"],
 "Daniel_of_Moscow": ["Daniil Aleksandrovich","Daniel of Moscow"],
 "Yury_of_Moscow": ["Yury Danilovich","Yuri Danilovich","Yury of Moscow","Yuri of Moscow"],
 "Metropolis_of_Kiev_and_all_Rus'": ["Metropolis of Kiev and all Rus'","metropolitan of Kiev and all Rus'","Metropolis of Kyiv and all Rus'"],
@@ -27345,7 +27367,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Avvakum": ["Avvakum Petrov","Archpriest Avvakum"],
 "Solovetsky_Monastery_uprising": ["Siege of the Solovetsky Monastery","Solovetsky uprising"],
 "Khmelnytsky_Uprising": ["Khmelnytsky Rising","Cossack-Polish War"],
-"Pereiaslav_Agreement": ["Treaty of Pereyaslav","Pereyaslav Rada","Pereiaslav Rada"],
+"Pereiaslav_Agreement": ["Treaty of Pereyaslav","Pereyaslav Rada","Pereiaslav Rada","Pereiaslav Treaty"],
 "Polish–Russian_War_(1654–1667)": ["Russo-Polish War of 1654–1667","Russo-Polish War (1654–1667)","Thirteen Years' War"],
 "Truce_of_Andrusovo": ["Treaty of Andrusovo","Peace of Andrusovo"],
 "Cossacks": ["Cossack","kozak"],
@@ -31335,7 +31357,21 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Academus": ["Hecademus"],
 "Adeimantus_of_Collytus": ["Adeimantus"],
 "Allegory_of_the_cave": ["allegory of the cave","Plato's cave","cave allegory"],
-"Form_of_the_Good": ["Form of the Good"]
+"Form_of_the_Good": ["Form of the Good"],
+"Cyrillic_script": ["Cyrillic alphabet","Cyrillic"],
+"Edward_Lloyd_V": ["Edward Lloyd V"],
+"Imperial_Japanese_Army_General_Staff_Office": ["Army General Staff","Army General Staff Office","Sanbō Honbu","Sanbo Honbu"],
+"Imperial_Rescript_to_Soldiers_and_Sailors": ["Gunjin Chokuyu","Gunjin Chokuyū","Rescript to Soldiers and Sailors","Imperial Rescript for Military Men"],
+"Tōseiha": ["Control faction","Control Faction","Toseiha"],
+"Ugaki_Kazushige": ["Ugaki Kazushige","Kazushige Ugaki"],
+"Samnite_Wars": ["Samnite wars"],
+"Via_Aemilia": ["Aemilian Way","Aemilian way"],
+"Slavery": ["enslaved people","enslaved person"],
+"Rimini": ["Ariminum"],
+"Statius": ["Publius Papinius Statius"],
+"Salii": ["Salian priests"],
+"Ancile": ["ancilia"],
+"Temple_of_Mars_Ultor": ["temple of Mars Ultor"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46181,7 +46217,22 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Allegory_of_the_cave": ["concept","philosophy","greece","classical"],
 "Form_of_the_Good": ["concept","philosophy","greece","classical"],
 "Glaucon": ["person","philosophy","greece","athens","classical"],
-"Speusippus": ["person","philosophy","greece","athens","classical"]
+"Speusippus": ["person","philosophy","greece","athens","classical"],
+"Cherkasy_(exonym)": ["name","history","ukraine","russia","cossacks","16th century","17th century"],
+"Cyrillic_script": ["script","linguistics","history","slavic","bulgaria","russia","ukraine"],
+"Edward_Lloyd_V": ["person","history","politics","slavery","maryland","united states","19th century"],
+"Imperial_Japanese_Army_General_Staff_Office": ["institution","military","history","japan","imperial japanese army","19th century","20th century"],
+"Imperial_Rescript_to_Soldiers_and_Sailors": ["text","military","history","japan","imperial japanese army","meiji period","19th century"],
+"Tōseiha": ["institution","military","politics","history","japan","imperial japanese army","20th century"],
+"Ugaki_Kazushige": ["person","military","politics","history","japan","imperial japanese army","20th century"],
+"Ukrainian_language": ["language","linguistics","history","ukraine","slavic"],
+"Bovillae": ["place","history","rome","italy","latium","appian way"],
+"Rimini": ["city","history","geography","rome","italy","roman colony"],
+"Statius": ["person","literature","poetry","rome","1st century"],
+"Salii": ["institution","religion","rome","priesthood","mars"],
+"Ancile": ["object","religion","rome","mars","salii"],
+"Porta_Capena": ["building","architecture","history","rome","city gate","appian way"],
+"Temple_of_Mars_Ultor": ["building","architecture","religion","rome","augustus"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
@@ -46254,7 +46305,8 @@ window.GLOSSARY_TITLES = Object.assign(window.GLOSSARY_TITLES || {}, {
 "Nitocris_I_(Divine_Adoratrice)": "Nitocris I",
 "Apis_(deity)": "Apis",
 "Nut_(goddess)": "Nut",
-"Watt_(unit)": "Watt"
+"Watt_(unit)": "Watt",
+"Cherkasy_(exonym)": "Cherkasy (name)"
 });
 
 /* ============================================================================
