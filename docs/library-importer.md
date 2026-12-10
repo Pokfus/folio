@@ -3109,6 +3109,14 @@ as `w<k>.djvu.xml` / `w<k>.pdf` + `w<k>.bbox.html`. The header of the file walks
   title. `ocr.post(got, BOOK)` is the entry's own pass over the voted chapters, before its `reFixes`: the Zhuangzi's
   `zhuangziPost` puts each Book's first words in place of its title rows, sets Legge's paragraph numbers at a
   paragraph's head, drops the footnote figures, reads his Ȝ as d and places the single quotation marks.
+- **Breasted's *Religion and Thought* and Maspero's *Popular Stories* (Dec 2026)** added `figNote` (a RegExp), inert unless
+  declared: their footnotes are set nearly as tall as the text, so the size rule kept them as body; with it, the notes also
+  begin at the first row set off by a gap of `figGap` line spaces (default 1.1) below the top fifth of the page whose
+  first token the pattern accepts (a figure, or the OCR's reading of one: `l`, `x`, `'`, `*`). It only ever moves the
+  notes' start UP from where the size rule put it. Keep `‘` and `“` out of the pattern: a speech that opens a row after a
+  gap at a page's foot is body (Maspero's "‘Oh, our great lord…" was lost that way). A `reFixes` replacement may now be a
+  function, called as `String.replace` calls one; a string is still put in literally, with no `$1` (Ibn Battuta's entry
+  wrote `"$1$2-"` and its shipped text carries that literally, e.g. "al-Malik $1$2-Zahir" — not yet corrected).
 - **The Xunzi no longer reproduces its sealed text on a fresh download** (found Dec 2026, with the engine as it was before
   the options above: six words, "born" → "hom" and the like, and seven emendations that no longer fire). Mozi does.
 

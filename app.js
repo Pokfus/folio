@@ -13691,6 +13691,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Breasted. It reads 6.73:1 on the tightest light paper. (A plum first taken for this row stood 9.2 from Petrie's
      tales, placed the same day.) */
   "James Henry Breasted": "#06451E",
+  /* Dec 2026, adding Maspero's Popular Stories of Ancient Egypt, measured as the rows above (CIE76 over L 12.3–47.8,
+     chroma 18–85, 4.5:1 on the tightest light paper, #CBC9BF; a sweep of the cube at a step of 3 against the 142 inks
+     placed, the blue-violets left out as the generic `--tile` fallback). THE EURIPIDES TEST: held 25 or more from the
+     books read beside this one — Petrie's Egyptian Tales, Erman, Breasted, the Book of the Dead, Ptahhotep and
+     Herodotus — the sweep's best still stands: this deep brick red, 10.9 from Livy, 11.1 from Turner and 11.3 from
+     Descartes, none read beside Maspero; Erman stands 40.5 off, the Book of the Dead 47.8, Petrie 48.6, Breasted 66.7,
+     Ptahhotep 68.8, Herodotus 76.6. It reads 5.77:1 on the tightest light paper. */
+  "Gaston Maspero": "#7E271B",
   /* Nov 2026, adding Bradford's Of Plymouth Plantation, measured as the rows above (CIE76 over L 12.3–47.8, chroma
      18–85, 4.5:1 on all forty-three light papers, cards and second papers; a sweep of the cube at a step of 3
      against the 94 colours placed, which tops out at 13.8). THE EURIPIDES TEST: the sweep's best is this dark
@@ -20124,6 +20132,89 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "Human_eye", "Tao", "Leslie_Groves", "Truth", "Earth", "Council", "Mercenary_War", "Battle_of_Raphia", "York",
         "Seattle", "Sui_dynasty", "Zen", "Ios", "Seres", "Kana", "Battle_of_Telamon", "Europa_(moon)", "Polaris",
         "The_Valley,_Anguilla"],
+    },
+    {
+      id: "breasted-religion-and-thought",
+      title: "Development of Religion and Thought in Ancient Egypt",
+      subtitle: "Lectures Delivered on the Morse Foundation at Union Theological Seminary",
+      author: "James Henry Breasted",
+      /* the Morse Lectures; the preface is dated April 1912 and Scribner printed them that year. A modern scholar's
+         book about the ancient texts, so it is shelved at 1912, not at the texts' dates. */
+      written: "1912",
+      year: 1912,
+      added: "2026-12-10",
+      tradition: "Egypt and Mesopotamia",
+      form: "Scripture and religion",
+      edition: "Development of Religion and Thought in Ancient Egypt, Lectures Delivered on the Morse Foundation at " +
+        "Union Theological Seminary, Charles Scribner's Sons, New York, 1912",
+      /* US public domain (published 1912); Breasted d. 1935, so life plus a hundred runs to the end of 2035 — stated. */
+      rights:
+        "Public domain in the United States: James Henry Breasted published these lectures in New York in 1912. " +
+        "Breasted died in 1935, so the book also cleared the author's life plus seventy years in 2005; where the term " +
+        "is life plus a hundred it remains in copyright until the end of 2035. The Egyptian texts he translates are " +
+        "ancient. The preface, the footnotes and the index are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/developmentofrel00brea",
+      /* NO TRANSCRIPTION EXISTS: read off three OCRs of the 1912 printing and voted word by word (the `ocrvote`
+         layout, .claude/ocr-vote.js, with `figNote` for its footnotes). NO `origLang`: Breasted's English alone. One
+         tab per lecture, titled by the lecture's printed head. */
+      chapterWord: "Lecture",
+      count: 10,
+      total: 10,
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered front matter and all ten lectures (book-gloss-sweep,
+         204 keys, Dec 2026). The GREEKS are the ancient people, PALESTINE, the SUDAN and the SOMALI coast ancient lands,
+         as in the Ancient Records row; Geb "the EARTH-god", "the Two TRUTHS", "TASTE, Knowledge, and Righteousness" (Hu and
+         Sia), a WOLF-god and a DOG- or Jackal-god are titles and epithets; the FEUDAL Age is Breasted's name for the Middle
+         Kingdom; the CAESARS are the Roman emperors; SATIS is the goddess, YEMEN the god Yemen-kau, and the ARABIAN Nights
+         the tales. */
+      glossOff: ["Greece", "State_of_Palestine", "Sudan", "Somalia", "Earth", "Truth", "Taste", "Wolf", "Dog", "Feudalism",
+        "Julius_Caesar", "Sati_(practice)", "Yemen", "Arabian_Peninsula"],
+    },
+    {
+      id: "maspero-popular-stories",
+      title: "Popular Stories of Ancient Egypt",
+      author: "Gaston Maspero",
+      /* Dated, as Erman's anthology is, by the scholar's book and not by the papyri: Les Contes populaires de l'Égypte
+         ancienne first appeared in 1882, and this translation of 1915 is its last revision. */
+      written: "1882–1915",
+      year: 1882,
+      added: "2026-12-10",
+      tradition: "Egypt and Mesopotamia",
+      form: "Tales and fiction",
+      translator: "Mrs. C. H. W. Johns",
+      edition: "H. Grevel & Co., London, and G. P. Putnam's Sons, New York, 1915 (from the fourth French edition, revised by Maspero)",
+      /* US public domain (published 1915); Maspero d. 1916. The book gives the translator no dates, so no life-plus
+         term is claimed for the translation. */
+      rights:
+        "Public domain in the United States: this translation was published in London and New York in 1915. Gaston " +
+        "Maspero died in 1916, so his French original is out of copyright everywhere. The book names its translator only " +
+        "as Mrs. C. H. W. Johns and does not give her dates. The stories themselves are between two and four thousand " +
+        "years old. The translator's preface, the footnotes and the indexes are not reproduced.",
+      sourceName: "Internet Archive",
+      sourceUrl: "https://archive.org/details/bwb_KV-267-797",
+      /* NO TRANSCRIPTION EXISTS: read off three OCRs of the 1915 printing and voted word by word (the `ocrvote`
+         layout, .claude/ocr-vote.js). NO `origLang`: the French is not shelved. One tab per story as the contents list
+         them; each cycle is one tab, its parts under their own heads. */
+      chapterWord: "Story",
+      /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered front matter and all twenty chapters (book-gloss-sweep,
+         239 keys, Dec 2026). The GREEKS and the ETHIOPIANS are ancient peoples, as in Breasted's rows; PARIS, the ACADEMY, the
+         PRINTING Press and the Muse (Musée) stand in bibliographies; the ARABIAN Nights are the tales and the Arabian GULF the
+         Red Sea; "the Regent of the EARTH", "the Lady of PESTILENCE" and "TRUTH frequently suffered" are a title, an epithet
+         and an abstraction; Asien und EUROPA is a book, the Old Egyptian Stories a title, the PENINSULA the Sinaitic one; the
+         CAESARS are the emperors, the Saites the people of Sais, SAKA a town, SATI the name read in a papyrus, D. A. SPERANSKY
+         a translator, CONSOLIDATION a calendar's rubric; LEUCIPPUS, CLEOPATRA and ANTIPATER are romance characters; GREAT
+         BRITAIN is Roman Britain. */
+      glossOff: ["Greece", "Ethiopia", "Paris", "Academy", "Printing_press", "Muses", "Arabian_Peninsula", "Persian_Gulf",
+        "Earth", "Epidemic", "Truth", "Europa_(moon)", "Old_Egyptian", "Peninsula", "Julius_Caesar", "Salitis",
+        "Indo-Scythians", "Sati_(practice)", "Mikhail_Speransky", "Memory_consolidation", "Leucippus", "Cleopatra_VII",
+        "Antipater", "Great_Britain"],
+      count: 20,
+      total: 20,
+      parts: [
+        { n: 1, label: "Introduction", note: "Maspero on the stories as literature" },
+        { n: 2, label: "Complete Stories", note: "12 — the Two Brothers to the cycle of Petubastis" },
+        { n: 3, label: "Fragments", note: "7 — an introductory note and six fragments" },
+      ],
     },
     {
       id: "xunzi",
