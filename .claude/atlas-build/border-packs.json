@@ -42,6 +42,11 @@
         "jinhan": { "label": "Jinhan", "cliopatria": ["Jinhan"], "years": [370], "cards": ["ko-136"], "why": "ko-136: the Jinhan confederacy, from which Silla grew, beside Baekje in 370; Cliopatria has no Silla row before 378" }
       }
     },
+    "nazi-germany": {
+      "states": {
+        "nazi_germany": { "label": "Nazi Germany", "cliopatria": ["Nazi Germany"], "years": [1941], "cards": ["ww2-261"], "why": "ww2-261: Germany beside the Soviet Union in 1941, under the front of Operation Barbarossa month by month" }
+      }
+    },
     "prc": {
       "states": {
         "prc": { "label": "People's Republic of China", "cliopatria": ["People's Republic of China"], "years": [1975], "cards": ["cnh-608"], "why": "cnh-608: the state Mao led, in the last full year of his life" }
@@ -75,6 +80,11 @@
     "ussr-pack": {
       "states": {
         "ussr_pack": { "label": "Soviet Union", "cliopatria": ["Union of Soviet Socialist Republics"], "years": [1952,1960,1989], "cards": ["ru-616","ru-697","ru-716"], "why": "ru-697: the state Khrushchev governed ru-616: the state Stalin ruled, the year before his death; ru-716: the state Gorbachev led, in 1989" }
+      }
+    },
+    "vichy-france": {
+      "states": {
+        "vichy_france": { "label": "Vichy France", "cliopatria": ["Vichy France"], "years": [1940], "cards": ["ww2-171"], "why": "ww2-171: the zone left unoccupied after the Battle of France, under the front of May and June 1940" }
       }
     }
   }

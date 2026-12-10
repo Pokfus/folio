@@ -174,6 +174,8 @@
     const extR = { key: "", asked: "", groups: null };
     // a members window may carry a timeline over its states' own years (`members.span`, 2026-10-29): "y0,y1"
     const memSpan = memYear != null && host.getAttribute("data-map-span") ? host.getAttribute("data-map-span").split(",").map(Number).filter((v) => isFinite(v)) : null;
+    /* a members window's FRONT timeline (2026-12-10, app.js cardMembers `front`): the Second World War front's plates between two dates (YYYYMMDD), from the whole history */
+    const memFront = memYear != null && host.getAttribute("data-map-front") ? host.getAttribute("data-map-front").split(",").map(Number).filter((v) => isFinite(v)) : null;
     const readPts = (a) => (a ? a.trim().split(/\s+/).map((q) => q.split(",").map(Number)).filter((q) => q.length === 2 && isFinite(q[0]) && isFinite(q[1])) : null);
     const readRings = (a) => { if (!a) return null; const out = String(a).split(";").map((r) => readPts(r)).filter((r) => r && r.length >= 3); return out.length ? out : null; };
     const locArea = readRings(host.getAttribute("data-map-area")), locSpine = readPts(host.getAttribute("data-map-spine"));
@@ -1151,7 +1153,27 @@
         }
         if (memHist) host.classList.add("map-members-hist");
         mountWindow(hub, null);
-        if (memHist && memSpan && memSpan.length === 2 && hub.entsTimeline) {
+        if (memHist && memFront && memFront.length === 2 && hub.frontPlateDates) {
+          /* the front's steps: every plate date inside the card's dates, plus the last plate before the first (the line the campaign started from); the pin opens at the halfway point */
+          let off = null, tm = 0;
+          const tryFt = () => {
+            if (stopped || tlSteps.length) { if (off) off(); clearTimeout(tm); return true; }
+            if (!hub.historyOK || !hub.historyOK()) return false;
+            let all = []; try { all = hub.frontPlateDates() || []; } catch (e) { all = []; }
+            if (!all.length) return false;
+            if (off) off(); clearTimeout(tm);
+            const dates = [...new Set(all)].sort((p, q) => p - q), before = dates.filter((d) => d < memFront[0]).pop();
+            const pick = dates.filter((d) => d >= memFront[0] && d <= memFront[1]); if (before != null) pick.unshift(before);
+            const steps = timelineSteps({ front: true, plates: pick }); if (!steps.length) return true;
+            tlSteps = steps; tlSpan = [steps[0].year, steps[steps.length - 1].year];
+            tlIdx = Math.floor((tlSteps.length - 1) / 2);   // the middle plate: a campaign of months inside one year has no "halfway year" for startStep to find
+            host.setAttribute("data-map-year", String(tlSteps[tlIdx].year));
+            mountTimeline(hub); if (win) win.schedule();
+            return true;
+          };
+          if (!tryFt()) { off = hub.onChange(() => { tryFt(); }); tm = setTimeout(() => { if (off) off(); }, 150000); }
+        }
+        else if (memHist && memSpan && memSpan.length === 2 && hub.entsTimeline) {
           /* the members' timeline (2026-10-29): its steps are the years the states change inside the span, asked for once the history has arrived (it loads
              behind the window); the pin opens at the card's own year (`members.year`) where that is a step, else at the halfway point */
           let off = null, tm = 0;
