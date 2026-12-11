@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-10T23:25Z",
+ "generated": "2026-12-11T05:37Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9745,
+  "ok": 9749,
   "redirect-broader": 924,
   "redirect-variant": 531,
   "section-redirect": 203,
   "disambiguation": 159,
   "none": 1037,
-  "disambig-resolved": 117,
+  "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 10,
   "no-article": 8
@@ -99253,6 +99253,42 @@
    "answer": "Tottori Prefecture",
    "title": "Tottori Prefecture",
    "url": "https://en.wikipedia.org/wiki/Tottori_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-502": {
+   "answer": "Yokohama",
+   "title": "Yokohama",
+   "url": "https://en.wikipedia.org/wiki/Yokohama",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-503": {
+   "answer": "Osaka",
+   "title": "Osaka",
+   "url": "https://en.wikipedia.org/wiki/Osaka",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-504": {
+   "answer": "Nagoya",
+   "title": "Nagoya",
+   "url": "https://en.wikipedia.org/wiki/Nagoya",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-505": {
+   "answer": "Saitama",
+   "title": "Saitama (city)",
+   "url": "https://en.wikipedia.org/wiki/Saitama_(city)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-506": {
+   "answer": "Chiba",
+   "title": "Chiba (city)",
+   "url": "https://en.wikipedia.org/wiki/Chiba_(city)",
    "via": "glossary",
    "status": "ok"
   }

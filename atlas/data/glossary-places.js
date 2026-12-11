@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"93f5f24053ea50b9","counts":{"terms":1756,"points":1520,"countries":236,"windows":2662,"faces":455,"years":116},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4a4c02b615dca613","counts":{"terms":1759,"points":1523,"countries":236,"windows":2665,"faces":457,"years":116},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -305,6 +305,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"93f5f24053ea50b9","counts":
 "Cherkessk":"city:1159137059",
 "Chesapeake_Bay":"sea:1159117043",
 "Chhattisgarh":"adm1:ind:in-cg",
+"Chiba_(city)":"adm1:jpn:jp-12",
 "Chicago":"city:1159151491",
 "Chichen_Itza":"pl:q5859",
 "Chile":"adm0:chl",
@@ -1145,6 +1146,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"93f5f24053ea50b9","counts":
 "Orenburg_Oblast":"adm1:rus:ru-ore",
 "Oryol":"adm1:rus:ru-orl",
 "Oryol_Oblast":"adm1:rus:ru-orl",
+"Osaka":"city:1159151537",
 "Oslo":"city:1159151281",
 "Oster_(river)":"pl:q1753659",
 "Ostia_Antica":"pl:q1012797",
@@ -1330,6 +1332,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"93f5f24053ea50b9","counts":
 "Saint_Petersburg":"city:1159151291",
 "Saint_Pierre_and_Miquelon":"adm0:spm",
 "Saint_Vincent_and_the_Grenadines":"adm0:vct",
+"Saitama_(city)":"adm1:jpn:jp-11",
 "Saitama_Prefecture":"pl:q128186",
 "Sakha_Republic":"adm1:rus:ru-sa",
 "Sakhalin_Oblast":"adm1:rus:ru-sak",
@@ -2203,6 +2206,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"93f5f24053ea50b9","counts":
 "Chesapeake_Bay":[-76.092,38.028,"gulf",0,0,0],
 "Chełmno_extermination_camp":[18.749,52.114,"coord",0,0,0],
 "Chhattisgarh":[82.469,22.028,"admin1","adm1:ind:in-cg",0,10.76,80.261,17.776,84.353,24.14],
+"Chiba_(city)":[140.158,35.322,"admin1","adm1:jpn:jp-12",0,40,139.753,34.9,140.88,36.08],
 "Chicago":[-87.752,41.832,"city",0,0,0],
 "Chichen_Itza":[-88.569,20.683,"site",0,0,0],
 "Chidorigafuchi_National_Cemetery":[139.749,35.687,"coord",0,0,0],
@@ -3469,6 +3473,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"93f5f24053ea50b9","counts":
 "Orenburg_Oblast":[56.215,51.516,"admin1","adm1:rus:ru-ore",0,10.31,50.767,50.475,61.664,54.377],
 "Oryol":[36.417,52.878,"admin1","adm1:rus:ru-orl",0,34.94,34.796,51.927,38.038,53.644],
 "Oryol_Oblast":[36.417,52.878,"admin1","adm1:rus:ru-orl",0,34.94,34.796,51.927,38.038,53.644],
+"Osaka":[135.458,34.752,"city",0,0,0],
 "Osaka_Castle":[135.526,34.687,"coord",0,0,0],
 "Oslo":[10.748,59.919,"capital",0,0,0],
 "Oster_(river)":[30.848,50.936,"river",0,0,0],
@@ -3762,6 +3767,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"93f5f24053ea50b9","counts":
 "Saint_Vincent_and_the_Grenadines":[-61.19,13.25,"country","adm0:vct",0,40,-61.46,12.59,-61.12,13.38],
 "Sainte-Marie_among_the_Hurons":[-79.845,44.734,"coord",0,0,0],
 "Sais,_Egypt":[30.768,30.965,"coord",0,0,0],
+"Saitama_(city)":[139.317,36.014,"admin1","adm1:jpn:jp-11",0,40,138.7,35.752,139.875,36.271],
 "Saitama_Prefecture":[139.649,35.857,"region",0,0,0],
 "Sakha_Republic":[130.989,65.596,"admin1","adm1:rus:ru-sa",0,2.95,105.54,55.465,162.847,76.77],
 "Sakhalin":[143,51,"coord",0,0,0],
