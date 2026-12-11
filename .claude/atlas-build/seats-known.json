@@ -572,6 +572,18 @@
     "why": "the raw row leaves it 110.0 km outside"
    }
   ],
+  "pol:visigoths|Visigothic Kingdom|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      711,
+      711
+     ]
+    ],
+    "why": "the raw row leaves it 63.8 km outside"
+   }
+  ],
   "pol:vladimir_suzdal|Vladimir-Suzdal|card": [
    {
     "cause": "source",

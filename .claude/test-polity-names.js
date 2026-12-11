@@ -32,7 +32,7 @@ check("the table names exactly Cliopatria's row runs (polity-row-names.json) apa
 const clio = path.join(ROOT, ".claude/atlas-build/src/cliopatria/cliopatria_polities_only.geojson");
 if (fs.existsSync(clio)) {
   const GJ = JSON.parse(fs.readFileSync(clio, "utf8")), byName = new Map(); for (const f of GJ.features) { const n = f.properties.Name; let l = byName.get(n); if (!l) byName.set(n, l = []); l.push(f.properties); }
-  const spec = Object.assign({}, require("./polity-spec.json").polities, require("./atlas-build/war-series.json").polities);
+  const spec = Object.assign({}, require("./polity-spec.json").polities, require("./atlas-build/war-series.json").polities, require("./atlas-build/unlinked-series.json").polities);
   let bad = 0;
   for (const [id, runs] of Object.entries(ROWS)) { const p = spec[id.slice(4)]; for (const r of runs) { const rows = (byName.get(r[2]) || []).filter((x) => x.FromYear <= r[1] && x.ToYear >= r[0]); const lo = Math.min(...rows.map((x) => x.FromYear)), hi = Math.max(...rows.map((x) => x.ToYear)); if (!rows.length || Math.max(lo, p.years ? p.years[0] : -1e9) !== r[0] || Math.min(hi, p.years ? p.years[1] : 1e9) < r[1]) bad++; } }
   check("every run's years are Cliopatria's own (FromYear of its first row, ToYear of its last)", bad === 0, bad ? bad + " runs differ" : "read from " + path.relative(ROOT, clio));

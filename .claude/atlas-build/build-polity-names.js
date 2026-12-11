@@ -34,7 +34,7 @@ function deriveRows() {
   if (!fs.existsSync(file)) throw new Error("run fetch-sources.js cliopatria first (" + file + ")");
   const GJ = JSON.parse(fs.readFileSync(file, "utf8")), byName = new Map();
   for (const f of GJ.features) { const n = f.properties.Name; let l = byName.get(n); if (!l) byName.set(n, l = []); l.push(f); }
-  const polities = Object.assign({}, JSON.parse(fs.readFileSync(path.join(ROOT, ".claude", "polity-spec.json"), "utf8")).polities, JSON.parse(fs.readFileSync(path.join(HERE, "war-series.json"), "utf8")).polities);
+  const polities = Object.assign({}, JSON.parse(fs.readFileSync(path.join(ROOT, ".claude", "polity-spec.json"), "utf8")).polities, JSON.parse(fs.readFileSync(path.join(HERE, "war-series.json"), "utf8")).polities, JSON.parse(fs.readFileSync(path.join(HERE, "unlinked-series.json"), "utf8")).polities);   // the unlinked series too (2026-12-11, the Lombards of the 600 CE audit: two row names)
   const H = header(), ids = new Set(H.entities.map((e) => e.id)), out = {};
   for (const [key, p] of Object.entries(polities)) {
     if (!p.cliopatria || !ids.has("pol:" + key)) continue;
