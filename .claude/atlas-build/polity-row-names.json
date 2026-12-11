@@ -63,6 +63,18 @@
     "Bornu Empire"
    ]
   ],
+  "pol:lombards": [
+   [
+    480,
+    586,
+    "Lombards"
+   ],
+   [
+    587,
+    774,
+    "Kingdom of Italy"
+   ]
+  ],
   "pol:macedon": [
    [
     -675,
