@@ -463,6 +463,15 @@ with a ring added is never smaller than the row. The earlier fixes probe as befo
 Cliopatria calls Roman and AWMC does not (Muntenia, the Banat, Mauretania south of Sala, Hegra, Colchis): there is no subtracting fix, and AWMC's extent
 is generalised there.
 
+### 8.3 The year audit of 600 CE (2026-12-11): Yemen, from a later Cliopatria row
+
+| fix | years | derived from | what it changes at 600 |
+|---|---|---|---|
+| `sasanian-yemen-577` | 577–601 | Cliopatria's own Sasanian row of 602–611 inside the box 42–53 E, 12–18.2 N (`derive.row`), `over` Aksum and Himyar | Yemen (Sanaa, Marib, Aden) is Sasanian, not contested between Cliopatria's Kingdom of Axum (534–601) and Himyarite (577–601) rows: the Persians held it from c. 570 (Gibbon ch. 46, public domain). 296,136 km², 58 vertices; the Sasanian face 3.03 → 3.32 million km²; slivers of 56 km² (contested) and 167 km² (Himyar) remain at the Hadramawt edge |
+
+The same audit added 56 series (19 linked, 37 unlinked) and ended the Huns with 468 (`polity-spec.json` `years`). `history.bin` 10,898,876 → 11,296,500
+bytes; `check-history.js`'s coarse-crossings base 1,148 → 2,433 (`docs/atlas-year-audits/600.md` N11).
+
 ## 9. Islands with no owner (2026-12-06)
 
 **The fault (finding A4a, systemic S3).** Cliopatria's polygons are generalised, so an island off a state's coast is often in nobody's
