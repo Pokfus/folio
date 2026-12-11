@@ -76,11 +76,11 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 
 <!-- generated:begin (audit-seats.js --write-doc; do not edit by hand) -->
 
-**264 seats** (117 capital statements, 147 card-place years) over the card-linked polities; **121 (polity, seat, step) rows fail**, which is **50 entries over 39 polities** once steps are merged into year intervals.
+**278 seats** (117 capital statements, 161 card-place years) over the card-linked polities; **119 (polity, seat, step) rows fail**, which is **50 entries over 40 polities** once steps are merged into year intervals.
 
 | cause | entries | rows |
 |---|---|---|
-| source | 49 | 117 |
+| source | 49 | 115 |
 | clip | 0 | 0 |
 | snap | 0 | 0 |
 | other | 1 | 4 |
@@ -89,7 +89,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 |---|---|---|---|---|---|---|
 | abbasid | Baghdad (capital, wh-469) | 947 CE–969 CE | 186.1 | 186.1 | source | the raw row leaves it 186.1 km outside |
 | aztec | Tenochtitlan (capital, wh-605) | 1429 CE–1439 CE | 6.4 | 6.4 | source | the raw row leaves it 6.4 km outside |
-| baekje | Wiryeseong (capital, jp-054) | 476 CE–660 CE | 63.4 | 63.5 | source | the raw row leaves it 63.5 km outside; the point lies in goguryeo_kingdom |
+| baekje | Wiryeseong (capital, jp-054) | 476 CE–660 CE | 63.4 | 63.5 | source | the raw row leaves it 63.5 km outside; the point lies in goguryeo_kingdom, silla_kingdom |
 | byzantium | Constantinople (capital, wh-436) | 674 CE–681 CE, 1206 CE–1226 CE | 2.6–435.7 | 6.2 | source | the raw row leaves it 6.2 km outside; **the build adds 7.1 km** |
 | chola | Puhar (capital, wh-547) | 850 CE–897 CE, 1241 CE–1259 CE | 15.2–291.7 | 2.8 | source | the raw row leaves it 79.7 km outside; **the build adds 12.4 km** |
 | fatimid | Cairo (capital, wh-478) | 1169 CE–1171 CE | 856.5 | 857.6 | source | the raw row leaves it 857.6 km outside |
@@ -97,7 +97,6 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | georgia | Tbilisi (capital, wh-454) | 1122 CE–1125 CE, 1236 CE–1240 CE, 1395 CE–1414 CE | 4.0–58.4 | 4.0 | source | the raw row leaves it 4.0 km outside; the point lies in seljuk, mongol |
 | golden_horde | Golden Horde (card, wh-598) | 1341 CE, 1359 CE | 5.1 | 5.1 | source | the raw row leaves it 5.1 km outside; the point lies in genoa |
 | han | Chang'an (capital, cnh-213) | 6 CE–9 CE | 763.8 | 763.8 | source | the raw row leaves it 763.8 km outside; the point lies in xin |
-| han | Xuchang (capital, cnh-213) | 197 CE–220 CE | 58.4–260.1 | 58.5 | source | the raw row leaves it 58.5 km outside |
 | inca | Cusco (capital, wh-612) | 1440 CE–1449 CE, 1540 CE–1571 CE | 7.2–121.8 | 7.2 | source | the raw row leaves it 7.2 km outside; the point lies in spanish_empire |
 | indo_greeks | Alexandria on the Caucasus (capital, gr-784) | 111 BCE–79 BCE, 51 BCE–13 CE | 166.0–443.4 | 166.0 | source | the raw row leaves it 166.0 km outside |
 | jin_state | Jin (card, cnh-153) | 679 BCE | 40.0 | 40.1 | source | the raw row leaves it 40.1 km outside |
@@ -130,6 +129,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | spanish_empire | Madrid (capital, wh-674) | 1809 CE–1811 CE | 78.6–83.2 | 78.6 | source | the raw row leaves it 83.2 km outside |
 | sui | Chang'an (capital, wh-521) | 623 CE–627 CE | 176.6–392.2 | 176.6 | source | the raw row leaves it 176.6 km outside; the point lies in tang |
 | sumer | Sumer (card, wh-172) | 2005 BCE | 109.9 | 110.0 | source | the raw row leaves it 110.0 km outside |
+| visigoths | Visigothic Kingdom (card, rm-626) | 711 CE | 63.8 | 63.8 | source | the raw row leaves it 63.8 km outside |
 | vladimir_suzdal | Vladimir-Suzdal (card, ru-079) | 1200 CE | 10.3 | 10.3 | source | the raw row leaves it 10.3 km outside; the point lies in rus |
 | western_jin | Eastern Jin (card, cnh-313) | 317 CE–318 CE | 130.6 | 131.0 | source | the raw row leaves it 131.0 km outside; the point lies in han_zhao |
 | western_jin | Jin dynasty (card, cnh-293) | 316 CE–317 CE | 125.5 | 125.9 | source | the raw row leaves it 125.9 km outside; the point lies in han_zhao |

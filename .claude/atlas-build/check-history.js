@@ -416,7 +416,10 @@ function run() {
     // the ceiling at full scale (Phase 2b): the 2b build measured COARSE_MEASURED coarse-level crossings over its alive sets (level 0 and
     // level 1; level 2 exact) — bends a coarser level's straightened coast cuts off, the Bay of Cádiz class of residue — and the hard
     // ceiling is a quarter above that; a regression shows, the known residue does not fail CI
-    const COARSE_MEASURED = 1148, COARSE_BUDGET = Math.ceil(COARSE_MEASURED * 1.25); const fine = crossByLod[LODS - 1], coarse = crossBad - fine;
+    // 2026-12-11, the year audit of 600 CE: 53 more series (the Anglo-Saxon and Welsh kingdoms, the Scandinavian minor kingdoms, the Korean, Japanese and
+    // Indochinese states, the Franks, the Lombards …), most of them coastal, took the coarse residue from 1,325 to 2,433 (149 → 199 distinct arc pairs × LOD;
+    // level 2 still exact), so the measured base is the new file's
+    const COARSE_MEASURED = 2433, COARSE_BUDGET = Math.ceil(COARSE_MEASURED * 1.25); const fine = crossByLod[LODS - 1], coarse = crossBad - fine;
     (fine || coarse > COARSE_BUDGET) ? bad("per epoch: no two drawn segments of the alive faces cross at the finest level, and under " + COARSE_BUDGET + " at the coarser levels", `${crossBad} (${crossSites.size} distinct arc pairs × LOD; per LOD ${crossByLod.join("/")}); ${(verbose ? samples : samples.slice(0, 6)).filter((s) => s.startsWith("crossing")).join("; ")}`) : ok("per epoch: no two drawn segments of the alive faces cross at the finest level; coarser levels within budget", `${coarse} coarse-level crossings over all alive sets (budget ${COARSE_BUDGET}; per LOD ${crossByLod.join("/")}, ${crossSites.size} distinct arc pairs × LOD)`);
     contestedBad ? bad("per epoch: a contested face's partners are alive", `${contestedBad}`) : ok("per epoch: a contested face's partners are alive");
   }
@@ -436,6 +439,7 @@ function run() {
       "pol:byzantium|pol:venice|22.7,37.6": "the Venetian enclave at Methoni/Koroni (1395–1429) lies inside the Byzantine Morea, the two borders within 135 m of each other and unshared (a near-coincident pair of source borders)",
       "pol:ottoman|pol:venice|22.7,37.6": "the same Venetian enclave in 1402, bordering the Ottoman row",
       "pol:ussr|pol:estonia_1918|27.5,58.5": "the Soviet row of 1922–1934 and Estonia's meet along the Narva–Pskov line within 135 m without sharing it (a near-coincident pair of source borders)",
+      "pol:scandinavian_kingdoms|self|16.9,68.1": "an unlinked state (the year audit of 600 CE): in Cliopatria's 'Scandinavian minor kingdoms' rows of 793–869 the point lies inside one polygon on both sides of the arc, so the conflation leaves a seam inside the face (as Macedon's above); not traced further",
       "pol:soviet_1920|pol:estonia_1918|27.5,58.5": "the same line in 1920: Cliopatria's Soviet republics of 1920 (the League window's states) and Estonia meet along the Narva–Pskov line within 135 m without sharing it",
     };
     const wx = (x, px) => { let d = x - px; if (d > X180) d -= 2 * X180; else if (d < -X180) d += 2 * X180; return d; };

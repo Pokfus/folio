@@ -4965,28 +4965,6 @@
    },
    "cards": 1
   },
-  "pl:q1407535": {
-   "name": "Venta Icenorum",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q1407535",
-   "at": [
-    1.2909,
-    52.5835
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Venta Icenorum",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q2202509"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q1410335": {
    "name": "Ipatiev Monastery",
    "kind": "site",
@@ -17773,30 +17751,6 @@
     "via": "add-place"
    }
   },
-  "pl:q475497": {
-   "name": "Brauron",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q475497",
-   "at": [
-    23.9937,
-    37.9262
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Brauron",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q1617500",
-     "Q839954",
-     "Q672490"
-    ],
-    "via": "title",
-    "km": 0
-   },
-   "cards": 1
-  },
   "pl:q476033": {
    "name": "Low Countries",
    "kind": "region",
@@ -19727,28 +19681,6 @@
     "km": 3.9
    },
    "cards": 2
-  },
-  "pl:q581494": {
-   "name": "Troezen",
-   "kind": "town",
-   "sub": "",
-   "qid": "Q581494",
-   "at": [
-    23.3631,
-    37.4972
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Troezen",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q532"
-    ],
-    "via": "title",
-    "km": 1.9
-   },
-   "cards": 1
   },
   "pl:q5843680": {
    "name": "Halicarnassus",
